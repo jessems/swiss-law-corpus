@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/5857/show_as_json"
+version: "2019-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/6105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement de la loi sur la scolarité obligatoire
 
 (RLS)
 
-du 19.04.2016 (version entrée en vigueur le 01.01.2019)
+du 19.04.2016 (version entrée en vigueur le 01.08.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -71,7 +71,7 @@ Arrête:
 
 <sup>1</sup> L'inspecteur ou l'inspectrice scolaire du domicile ou de la résidence habituelle de l'élève statue sur requête écrite et motivée des parents, de la direction d'établissement ou de l'autorité de protection de l'enfant. Les parents sont entendus lorsque la requête n'émane pas d'eux.
 
-<sup>2</sup> Avant de décider d'un changement de cercle scolaire, l'inspecteur ou l'inspectrice scolaire prend l'avis des communes et des directions d'établissement concernées. Lorsque ce changement implique également un changement d'arrondissement, il ou elle prend l'avis de l'inspecteur ou de l'inspectrice concerné-e.
+<sup>2</sup> Avant de décider d'un changement de cercle scolaire, l'inspecteur ou l'inspectrice scolaire prend l'avis des communes et des directions d'établissement concernées. Lorsque ce changement implique également un changement d'arrondissement, il ou elle prend l'avis de l'inspecteur ou de l'inspectrice concerné‑e. L'avis des communes n'est cependant pas requis lorsque le changement de cercle scolaire est d'une durée inférieure ou égale à trois mois.
 
 <sup>3</sup> Lorsque le changement de cercle scolaire est demandé en faveur d'un ou d'une élève admis-e au programme «sports-arts-formation», l'avis du Service du sport ou du Conservatoire est également requis.
 
@@ -79,9 +79,9 @@ Arrête:
 
 <sup>5</sup> Avant toute décision de changement de cercle scolaire imposé, l'inspecteur ou l'inspectrice scolaire tient compte du coût et de la faisabilité du transport scolaire suivant le principe de la proportionnalité.
 
-###### Art. 6 Changement de cercle scolaire (art. 14 LS) – Frais des communes (art. 15 LS)
+###### Art. 6 Changement de cercle scolaire (art. 14 LS) – Frais (art. 15 et 16 LS)
 
-<sup>1</sup> Les montants maximaux pouvant être facturés entre communes sont fixés par voie d'ordonnance.
+<sup>1</sup> Les montants maximaux pouvant être facturés entre communes et aux parents sont fixés par voie d'ordonnance.
 
 ###### Art. 7 Changement d'établissement à l'intérieur d'un cercle scolaire
 
@@ -103,15 +103,11 @@ Arrête:
 
 <sup>5</sup> Les communes ne peuvent pas percevoir auprès des parents des élèves extracantonaux d'autres montants que ceux qui sont habituellement perçus auprès des parents du cercle scolaire.
 
-###### Art. 9 Contributions des parents (art. 10 al. 3 LS)
+###### Art. 9 Contributions des parents (art. 10 al. 3 à 6 LS)
 
-<sup>1</sup> Les fournitures scolaires pouvant être facturées en tout ou en partie aux parents sont le petit matériel, les repas pris dans le cadre de l'enseignement de l'économie familiale ainsi que les matériaux utilisés dans le cadre des activités créatrices ou d'activités facultatives.
+<sup>1</sup> …
 
-<sup>2</sup> Les activités scolaires pouvant être facturées en tout ou en partie aux parents sont:
-
-- a) les excursions, courses d'école, classes vertes, semaines thématiques, voyages d'étude, camps ou toute autre forme analogue d'activité;
-- b) les activités sportives telles que demi-journées, journées ou camps de sport;
-- c) les activités culturelles telles que visites d'expositions, spectacles, conférences, cinémas, théâtres ou concerts.
+<sup>2</sup> …
 
 <sup>3</sup> Les montants maximaux pouvant être facturés aux parents sont fixés par voie d'ordonnance.
 
@@ -140,7 +136,7 @@ Arrête:
 
 ###### Art. 14 Reconnaissance – Danger du trajet
 
-<sup>1</sup> Un transport d'élèves de l'école primaire est reconnu, sans égard à la distance à parcourir, si, sur le chemin du domicile ou de la résidence habituelle à l'établissement, la circulation piétonnière est particulièrement dangereuse.
+<sup>1</sup> Un transport d'élèves est reconnu, sans égard à la distance à parcourir, si, sur le chemin du domicile ou de la résidence habituelle à l'établissement, la circulation piétonnière est particulièrement dangereuse.
 
 ###### Art. 15 Reconnaissance – Compétence
 
@@ -158,7 +154,7 @@ Arrête:
 
 <sup>1</sup> Sont gratuits pour les élèves les déplacements, durant le temps scolaire, d'un lieu d'enseignement à un autre, notamment pour se rendre aux lieux de l'éducation physique et sportive, des activités créatrices ou de l'enseignement religieux.
 
-<sup>2</sup> La gratuité ne s'applique pas aux déplacements pour se rendre à une activité scolaire au sens de l'article 9, à une activité facultative et aux structures d'accueil extrascolaire.
+<sup>2</sup> La gratuité ne s'applique pas aux déplacements pour se rendre à une activité facultative au sens de l'article 10 al. 4 de la loi scolaire, à une activité payante proposée lors d'une semaine thématique à options au sens de l'article 10 al. 5 de la loi scolaire et aux structures d'accueil extrascolaire.
 
 <sup>3</sup> Les dispositions relatives aux dispositifs d'apprentissage de la langue partenaire et aux mesures de soutien sont réservées.
 
@@ -230,11 +226,11 @@ Arrête:
 
 <sup>1</sup> Afin d'améliorer et de consolider les connaissances et compétences des élèves dans la langue partenaire, les enseignants et enseignantes peuvent organiser des échanges linguistiques dont les formes varient en fonction de l'âge des élèves. L'échange peut avoir lieu avec un établissement de l'autre partie linguistique du canton, de la Suisse ou de l'étranger.
 
-<sup>2</sup> Lorsque les échanges linguistiques prennent la forme d'un séjour, avec ou sans nuitées, la durée du séjour ne peut dépasser dix jours de classe par année scolaire. Les frais y relatifs, en particulier les frais de repas et de transport, sont à la charge des parents.
+<sup>2</sup> Lorsque les échanges linguistiques prennent la forme d'un séjour, avec ou sans nuitées, la durée du séjour ne peut dépasser dix jours de classe par année scolaire.
 
 <sup>3</sup> La direction d'établissement autorise les séjours linguistiques.
 
-<sup>4</sup> Lorsqu'ils sont organisés en Suisse, les séjours linguistiques sont obligatoires pour les élèves.
+<sup>4</sup> Lorsqu'ils sont organisés en Suisse, les séjours linguistiques sont obligatoires et gratuits pour les élèves. Seuls les frais de repas sont à la charge des parents, dans les limites fixées par le Conseil d'Etat.
 
 ###### Art. 24 Dispositifs d'apprentissage de la langue partenaire (art. 12 al. 2 LS) – 12<sup>e</sup> année linguistique
 
@@ -315,7 +311,7 @@ Arrête:
 - e) de la 5H à la 8H, 28 unités;
 - f) de la 9H à la 11H, 32 à 34 unités, y compris les cours à option.
 
-<sup>2</sup> En 1H et 2H, les élèves ont 8 à 10 unités en commun.
+<sup>2</sup> En 1H et 2H, les élèves ont 8 à 10 unités en commun. Les classes réunissant les élèves du premier cycle (1–4H) au sens de l'article 21 ne sont toutefois pas soumises à cette règle.
 
 <sup>3</sup> Les demi-unités sont possibles.
 
@@ -341,17 +337,19 @@ Arrête:
 
 <sup>4</sup> En cas de vacance dans l'horaire, les élèves restent sous la responsabilité et la surveillance de l'école.
 
-###### Art. 33 Activités scolaires
+###### Art. 33 Activités scolaires (art. 10 al. 2 à 6 LS)
 
 <sup>1</sup> L'enseignement peut être organisé, durant dix jours de classe au maximum par année scolaire, sous forme notamment d'excursions, de courses d'école, de classes vertes, de semaines thématiques, de voyages d'étude, de camps, de journées sportives ou culturelles. Ces activités doivent poursuivre des objectifs en lien avec les plans d'études.
 
-<sup>2</sup> Les activités scolaires font au préalable l'objet d'une demande de financement des directions d'établissement aux communes.
+<sup>2</sup> Les activités scolaires font au préalable l'objet d'une demande de financement des directions d'établissement aux communes dans le cadre de l'élaboration des budgets communaux. Les modalités de la demande sont définies par les communes.
 
 <sup>3</sup> L'enseignant ou l'enseignante informe la direction d'établissement de l'organisation d'une activité. Les conditions d'encadrement et de sécurité des élèves font l'objet d'une attention particulière.
 
 <sup>4</sup> Le conseil des parents et/ou les parents sont informés des activités scolaires. L'accord des parents est nécessaire pour les activités se déroulant à l'étranger.
 
-<sup>5</sup> Sauf dispense individuelle accordée par la direction d'établissement pour des motifs justifiés, tous les élèves y participent. Hormis en cas de maladie ou d'accident, l'élève dispensé-e reste sous la responsabilité et la surveillance de l'école. Le coût et l'organisation d'un transport éventuel dû à un changement d'établissement sont à la charge des parents.
+<sup>5</sup> Sauf dispense individuelle accordée par la direction d'établissement pour des motifs justifiés, tous les élèves y participent. Hormis en cas de maladie ou d'accident, l'élève dispensé-e reste sous la responsabilité et la surveillance de l'école.
+
+<sup>6</sup> La Direction peut émettre des directives ou des recommandations sur les activités scolaires.
 
 ###### Art. 34 Cours facultatifs à l'école du cycle d'orientation
 
@@ -365,7 +363,7 @@ Arrête:
 
 - a) en 1H, 4 à 5 demi-jours de congé;
 - b) en 2H, 2 à 3 demi-jours de congé;
-- c) en 3H, 1 à 2 demi-jours de congé, dont 1 demi-jour est pris chaque semaine séparément par une partie de la classe, puis par l'autre;
+- c) en 3H, 1 à 2 demi-jours de congé, pris chaque semaine séparément par une partie de la classe, puis par l'autre;
 - d) en 4H, 1 demi-jour de congé pris chaque semaine séparément par une partie de la classe, puis par l'autre.
 
 <sup>2</sup> Lorsqu'une semaine comprend un jour férié ou un jour de congé, la planification hebdomadaire de l'alternance est maintenue.
@@ -403,7 +401,19 @@ Arrête:
 
 <sup>4</sup> Les parents sont responsables des congés qu'ils sollicitent pour leurs enfants et assument le suivi des programmes. A la demande de l'école, les élèves rattrapent la matière et les évaluations manquées. Si le congé interfère avec une période d'examens officiels, des mesures spécifiques doivent être prises.
 
-<sup>5</sup> La Direction est compétente pour décider des congés de quatre semaines et plus.
+<sup>5</sup> Les directions d'établissement sont compétentes pour décider des congés jusqu'à quatre semaines ou vingt jours par année scolaire. Au-delà, la Direction est compétente.
+
+###### Art. 38a Fréquentation temporaire d'une école à l'étranger
+
+<sup>1</sup> La fréquentation temporaire d'une école à l'étranger est reconnue par la Direction si:
+
+- a) sa durée est d'au moins un semestre scolaire entier;
+- b) la formation dispensée permet l'atteinte des objectifs fixés par les plans d'études en vigueur;
+- c) une attestation sur la fréquentation régulière des cours et un bulletin scolaire sont fournis au retour.
+
+<sup>2</sup> Des semestres partiels ne sont pas reconnus.
+
+<sup>3</sup> En cas de non-reconnaissance, l'année scolaire de l'élève n'est ni validée ni comptabilisée.
 
 ###### Art. 39 Absence imprévue
 
@@ -418,6 +428,12 @@ Arrête:
 <sup>5</sup> D'autres justifications écrites peuvent être exigées lors d'absences dues à d'autres motifs.
 
 <sup>6</sup> A la demande de l'école, les élèves rattrapent la matière et les évaluations manquées. Si l'absence a interféré avec une période d'examens officiels, des mesures spécifiques doivent être prises.
+
+###### Art. 39a Absences répétées ou de longue durée
+
+<sup>1</sup> Lorsque les absences d'un ou d'une élève, indépendamment du motif, sont si nombreuses qu'elles ne permettent pas de considérer qu'il ou elle a fréquenté régulièrement les cours, en particulier lorsque l'absence a duré plus de soixante jours d'école consécutifs ou non consécutifs, la direction d'établissement peut, après avoir pris l'avis des enseignants et enseignantes concernés, décider de ne pas valider l'année scolaire, laquelle n'est pas comptabilisée.
+
+<sup>2</sup> Cette mesure ne peut être décidée qu'une seule fois au cours de la scolarité obligatoire.
 
 ###### Art. 40 Absences imputables aux parents (art. 32 LS)
 
@@ -455,7 +471,7 @@ Arrête:
 
 <sup>1</sup> Les élèves en 1H et 2H sont regroupés dans une même classe.
 
-<sup>2</sup> Le nombre de classes de chaque cercle scolaire ou établissement au sens de l'article 50 al. 3 de la loi scolaire est déterminé comme il suit:
+<sup>2</sup> Le nombre de classes de chaque cercle scolaire ou établissement au sens de l'article 50 al. 3 de la loi scolaire est établi en fonction du nombre total d'élèves de 1H et 2H comme il suit:
 
 | Nombre d'élèves | Nombre de classes |
 |---|---|
@@ -527,7 +543,13 @@ Arrête:
 
 <sup>4</sup> Lorsqu'une classe dépasse le seuil de 26 élèves, l'ensemble des possibilités d'organisation des classes au sein de l'établissement doit être examiné par l'inspecteur ou l'inspectrice scolaire, qui peut en particulier accorder un appui pédagogique à la classe.
 
-<sup>5</sup> Une classe de soutien, au sens de l'article 86 al. 3, doit comprendre au minimum 6 élèves et au maximum 11 élèves.
+<sup>5</sup> Une classe de soutien, au sens de l'article 86 al. 3, doit comprendre au minimum 6 élèves et au maximum 11 élèves. Le nombre de classes est déterminé comme il suit:
+
+| Nombre d'élèves | Nombre de classes |
+|---|---|
+| de 6 à 11 élèves | 1 classe |
+| de 12 à 22 élèves | 2 classes |
+| ... |  |
 
 ###### Art. 46 Effectifs des classes (art. 26 et 27 LS) – Ecole primaire c) Commission des effectifs scolaires primaires
 
@@ -547,13 +569,40 @@ Arrête:
 
 ###### Art. 48 Effectifs des classes (art. 26 et 27 LS) – Ecole du cycle d'orientation a) Effectifs des types de classes
 
-<sup>1</sup> Une classe prégymnasiale doit comprendre au minimum 15 élèves et au maximum 29 élèves.
+<sup>1</sup> Une classe prégymnasiale doit comprendre au minimum 15 élèves et au maximum 29 élèves. Le nombre de classes est déterminé comme il suit:
 
-<sup>2</sup> Une classe générale doit comprendre au minimum 14 élèves et au maximum 27 élèves.
+| Nombre d'élèves | Nombre de classes |
+|---|---|
+| de 15 à 29 élèves | 1 classe |
+| de 30 à 58 élèves | 2 classes |
+| de 59 à 87 élèves | 3 classes |
+| ... |  |
 
-<sup>3</sup> Une classe à exigences de base doit comprendre au minimum 11 élèves et au maximum 21 élèves.
+<sup>2</sup> Une classe générale doit comprendre au minimum 14 élèves et au maximum 27 élèves. Le nombre de classes est déterminé comme il suit:
 
-<sup>4</sup> Une classe de soutien, au sens de l'article 86 al. 3, doit comprendre au minimum 6 élèves et au maximum 11 élèves.
+| Nombre d'élèves | Nombre de classes |
+|---|---|
+| de 14 à 27 élèves | 1 classe |
+| de 28 à 54 élèves | 2 classes |
+| de 55 à 81 élèves | 3 classes |
+| ... |  |
+
+<sup>3</sup> Une classe à exigences de base doit comprendre au minimum 11 élèves et au maximum 21 élèves. Le nombre de classes est déterminé comme il suit:
+
+| Nombre d'élèves | Nombre de classes |
+|---|---|
+| de 11 à 21 élèves | 1 classe |
+| de 22 à 42 élèves | 2 classes |
+| de 43 à 63 élèves | 3 classes |
+| ... |  |
+
+<sup>4</sup> Une classe de soutien, au sens de l'article 86 al. 3, doit comprendre au minimum 6 élèves et au maximum 11 élèves. Le nombre de classes est déterminé comme il suit:
+
+| Nombre d'élèves | Nombre de classes |
+|---|---|
+| de 6 à 11 élèves | 1 classe |
+| de 12 à 22 élèves | 2 classes |
+| ... |  |
 
 <sup>5</sup> Chaque élève au bénéfice d'une mesure d'aide renforcée de pédagogie spécialisée et intégré-e en classe ordinaire compte pour trois élèves dans sa classe.
 
@@ -573,7 +622,7 @@ Arrête:
 
 <sup>1</sup> La Direction peut accorder un appui pédagogique ou dédoubler la classe pour l'enseignement des activités créatrices et de l'économie familiale dès 16 élèves.
 
-<sup>2</sup> L'enseignement de l'informatique peut être dispensé par demi-classe dès 24 élèves ou, en classe à exigences de base, dès 20 élèves.
+<sup>2</sup> …
 
 ###### Art. 52 Rôle des communes
 
@@ -714,7 +763,7 @@ Arrête:
 - a) lui demander de réparer le dommage;
 - b) lui imposer un travail supplémentaire à domicile ou à l'école;
 - c) l'éloigner momentanément de la classe;
-- d) lui imposer une tâche éducative à assumer pendant ou en dehors du temps scolaire d'une durée maximale de deux heures.
+- d) lui imposer une tâche éducative, à assumer pendant ou en dehors du temps scolaire, d'une durée maximale de deux heures par infraction.
 
 <sup>3</sup> Les mesures éducatives peuvent être cumulées.
 
@@ -729,7 +778,7 @@ Arrête:
 <sup>1</sup> Sont de la compétence de la direction d'établissement les sanctions suivantes:
 
 - a) le blâme;
-- b) une tâche éducative à assumer pendant ou en dehors du temps scolaire d'une durée maximale équivalant à dix-huit heures par infraction;
+- b) une tâche éducative, à assumer pendant ou en dehors du temps scolaire, d'une durée de trois heures à dix-huit heures par infraction;
 - c) la privation ou l'exclusion d'une activité scolaire au sens de l'article 33;
 - d) l'exclusion partielle ou totale des cours d'une durée maximale de deux semaines par année scolaire.
 
@@ -817,7 +866,7 @@ Arrête:
 
 <sup>4</sup> Les capacités transversales sont évaluées par des appréciations.
 
-<sup>5</sup> La signification des appréciations et des notes est précisée dans des directives de la Direction annexées au bulletin scolaire.
+<sup>5</sup> La signification des appréciations et des notes est précisée dans des directives de la Direction.
 
 ###### Art. 76 Tests de référence (art. 37 al. 2 LS)
 
@@ -916,7 +965,7 @@ Arrête:
 
 <sup>1</sup> L'élève peut être mis-e au bénéfice d'une mesure d'aide ordinaire de pédagogie spécialisée lorsque ses difficultés sont liées à un trouble spécifique d'apprentissage ou de développement attesté par un ou une spécialiste agréé-e par la Direction et/ou lorsqu'il ou elle n'atteint pas ou que partiellement les attentes fondamentales des plans d'études.
 
-<sup>2</sup> L'élève peut être soumis-e à des objectifs individualisés, élaborés à partir des objectifs fixés dans les plans d'études. Ils prennent en compte les besoins et capacités de l'élève. L'évaluation des apprentissages se réfère aux objectifs prévus dans le programme individualisé.
+<sup>2</sup> L'élève peut être au bénéfice d'objectifs individualisés, élaborés à partir des objectifs fixés dans les plans d'études. Ils prennent en compte les besoins et capacités de l'élève. L'évaluation des apprentissages se réfère aux objectifs prévus dans le projet pédagogique individualisé.
 
 <sup>3</sup> Les mesures d'aide ordinaires de pédagogie spécialisée peuvent être dispensées individuellement, à un petit groupe d'élèves ou dans une classe de soutien. Dans ce dernier cas, l'inspecteur ou l'inspectrice scolaire doit donner son accord. Les élèves sont le plus possible intégrés à l'enseignement et aux activités des classes ordinaires.
 
@@ -944,11 +993,11 @@ Arrête:
 
 <sup>3</sup> Les mesures de compensation doivent respecter le principe de la proportionnalité.
 
-###### Art. 90 Elèves à haut potentiel intellectuel – Programme individualisé
+###### Art. 90 Elèves à haut potentiel intellectuel – Projet pédagogique individualisé
 
-<sup>1</sup> L'élève reconnu-e à haut potentiel par un ou une spécialiste agréé-e par la Direction peut être mis-e au bénéfice d'un programme individualisé lui permettant d'atteindre des objectifs différents.
+<sup>1</sup> L'élève reconnu-e à haut potentiel par un ou une spécialiste agréé-e par la Direction peut être mis-e au bénéfice d'un projet pédagogique individualisé lui permettant d'atteindre des objectifs différents.
 
-<sup>2</sup> Les objectifs individualisés, élaborés à partir des objectifs fixés dans les plans d'études, prennent en compte les besoins et capacités de l'élève. L'évaluation des apprentissages se réfère aux objectifs prévus dans le programme individualisé.
+<sup>2</sup> Les objectifs individualisés, élaborés à partir des objectifs fixés dans les plans d'études, prennent en compte les besoins et capacités de l'élève. L'évaluation des apprentissages se réfère aux objectifs prévus dans le projet pédagogique individualisé.
 
 <sup>3</sup> Avec l'accord de l'inspecteur ou de l'inspectrice scolaire, les directions d'établissement peuvent réunir, durant une demi-journée par semaine au maximum, des élèves à haut potentiel. Une fois inscrits, les élèves y sont engagés pour toute l'année scolaire. Seules des raisons majeures peuvent permettre à un ou une élève d'interrompre sa participation.
 
@@ -1018,19 +1067,19 @@ Arrête:
 
 <sup>2</sup> La classe relais est une structure journalière qui a pour objectif spécifique d'amener l'élève à acquérir une plus grande maîtrise de ses attitudes et comportements dans le but de réintégrer une classe ordinaire ou, s'il ou si elle accomplit sa dernière année de scolarité obligatoire, d'envisager une formation professionnelle. La scolarisation en classe relais est limitée à quatre mois, renouvelable une fois dans l'année scolaire.
 
-<sup>3</sup> Le programme individualisé est fondé sur une approche pédagogique et éducative permettant à l'élève de poursuivre les apprentissages scolaires fondamentaux fixés dans les plans d'études tout en l'amenant à conduire un travail de réflexion sur lui-même ou elle-même. Des offres de pratiques préprofessionnelles, adaptées à l'âge de l'élève, complètent l'activité de la classe relais.
+<sup>3</sup> Le projet pédagogique individualisé est fondé sur une approche pédagogique et éducative permettant à l'élève de poursuivre les apprentissages scolaires fondamentaux fixés dans les plans d'études tout en l'amenant à conduire un travail de réflexion sur lui-même ou elle-même. Des offres de pratiques préprofessionnelles, adaptées à l'âge de l'élève, complètent l'activité de la classe relais.
 
-<sup>4</sup> L'évaluation des apprentissages se réfère aux objectifs prévus dans le programme individualisé.
+<sup>4</sup> L'évaluation des apprentissages se réfère aux objectifs prévus dans le projet pédagogique individualisé.
 
 <sup>5</sup> Le coût et l'organisation du transport scolaire sont à la charge des communes du cercle scolaire de domicile ou de résidence habituelle de l'élève. Les frais de repas sont à la charge des parents.
 
 <sup>6</sup> Les classes relais sont composées de professionnel-le-s de l'éducation engagés par la Direction et soumis à la législation sur le personnel de l'Etat. Les classes relais font partie intégrante de l'école obligatoire. Elles sont subordonnées aux Services de l'enseignement obligatoire qui définissent leur organisation et leurs attributions.
 
-###### Art. 98 Elèves en rupture scolaire et sans projet professionnel – Programme préprofessionnel
+###### Art. 98 Elèves en rupture scolaire et sans projet professionnel – Projet préprofessionnel
 
-<sup>1</sup> L'élève en rupture scolaire et sans projet professionnel, qui accomplit sa dernière année de scolarité obligatoire, peut être mis-e au bénéfice d'un programme individualisé lui permettant d'atteindre des objectifs axés sur les domaines utiles à une formation professionnelle initiale.
+<sup>1</sup> L'élève en rupture scolaire et sans projet professionnel, qui accomplit sa dernière année de scolarité obligatoire, peut être mis-e au bénéfice d'un projet pédagogique individualisé lui permettant d'atteindre des objectifs axés sur les domaines utiles à une formation professionnelle initiale.
 
-<sup>2</sup> Les objectifs individualisés, élaborés à partir des objectifs fixés dans les plans d'études, prennent en compte les besoins et capacités de l'élève. L'évaluation des apprentissages se réfère aux objectifs prévus dans le programme individualisé.
+<sup>2</sup> Les objectifs individualisés, élaborés à partir des objectifs fixés dans les plans d'études, prennent en compte les besoins et capacités de l'élève. L'évaluation des apprentissages se réfère aux objectifs prévus dans le projet pédagogique individualisé.
 
 <sup>3</sup> Avec l'accord de l'inspecteur ou de l'inspectrice scolaire, les directions d'établissement peuvent réunir, durant une demi-journée par semaine au maximum, des élèves en rupture scolaire et sans projet professionnel.
 
@@ -1058,7 +1107,7 @@ Arrête:
 
 ###### Art. 102 Signalement d'élèves à l'autorité de protection de l'enfant
 
-<sup>1</sup> En application de la législation sur la protection de l'enfant et de l'article 364 du code pénal suisse, le corps enseignant et le personnel socio-éducatif informent la direction d'établissement lorsqu'un ou une élève semble avoir besoin d'aide. La direction d'établissement avise l'autorité de protection de l'enfant et en informe l'inspecteur ou l'inspectrice scolaire.
+<sup>1</sup> En application de la législation sur la protection de l'enfant, le corps enseignant et le personnel socio-éducatif informent la direction d'établissement lorsque des indices concrets existent que l'intégrité physique, psychique ou sexuelle de l'élève est menacée. La direction d'établissement avise l'autorité de protection de l'enfant et en informe l'inspecteur ou l'inspectrice scolaire.
 
 ## 4.4 Traitement des données personnelles des élèves (art. 43 LS)
 
@@ -1102,7 +1151,7 @@ Arrête:
 
 <sup>1</sup> En vue de garantir la qualité des décisions de préorientation (art. 80), les notes du bulletin scolaire des élèves peuvent être communiquées à la fin du premier semestre ou à la fin de la première année du cycle d'orientation aux directions d'établissement primaire dont ils sont issus.
 
-<sup>2</sup> Les directions d'établissement communiquent aux Eglises et aux communautés religieuses reconnues le nom des élèves participant au cours d'enseignement religieux confessionnel ainsi que leur classe et le nom de l'enseignant ou de l'enseignante titulaire.
+<sup>2</sup> Les directions d'établissement communiquent aux Eglises et aux communautés religieuses reconnues le nom des élèves participant au cours d'enseignement religieux confessionnel, les coordonnées de leurs parents ainsi que leur classe et le nom de l'enseignant ou de l'enseignante titulaire.
 
 <sup>3</sup> Lorsque l'élève quitte l'école obligatoire pour entrer dans une formation du degré secondaire 2, ses données personnelles nécessaires à la transition sont communiquées d'une direction d'établissement à l'autre.
 
@@ -1114,11 +1163,13 @@ Arrête:
 
 ###### Art. 108 Conservation, archivage et destruction des données
 
-<sup>1</sup> A l'exception des données relatives à l'identité et au cursus scolaire de l'élève (art. 103 al. 1 let. a à f), qui sont conservées durant cinquante ans, toutes les informations personnelles sont détruites par la direction d'établissement lorsque l'élève quitte l'école publique.
+<sup>1</sup> A l'exception des données relatives à l'identité et au cursus de l'élève (art. 103 al. 1 let. a et f), qui sont conservées durant cinquante ans, toutes les informations personnelles, qu'elles soient contenues dans les banques de données et fichiers d'élèves ou dans des dossiers séparés, sont détruites par la direction d'établissement lorsque l'élève quitte l'école publique.
 
 <sup>2</sup> A l'échéance du délai précité, les données conservées sont proposées aux Archives de l'Etat aux fins d'archivage conformément aux règles ordinaires.
 
 <sup>3</sup> Les données sans intérêt archivistique sont détruites de façon à écarter toute possibilité de reconstitution.
+
+<sup>4</sup> Au besoin, la Direction peut émettre des directives sur l'archivage.
 
 ###### Art. 109 Site Internet des établissements
 
@@ -1238,7 +1289,7 @@ Arrête:
 
 ###### Art. 127 Accompagnement des devoirs
 
-<sup>1</sup> En fonction des besoins recensés, les communes peuvent mettre en place des modalités d'accompagnement des devoirs au sein de l'établissement.
+<sup>1</sup> En fonction des besoins recensés, les communes peuvent mettre en place des modalités d'accompagnement des devoirs.
 
 <sup>2</sup> Cette prestation peut faire l'objet d'une participation financière des parents. Les communes indiquent, le cas échéant, dans leur règlement scolaire le montant maximal pouvant être facturé aux parents.
 
@@ -1356,9 +1407,9 @@ Arrête:
 
 ###### Art. 139 Autorisation (art. 76 LS)
 
-<sup>1</sup> La demande d'autorisation pour l'ouverture d'une école privée doit notamment comprendre les éléments suivants:
+<sup>1</sup> La demande d'autorisation pour l'ouverture d'une école privée doit être déposée au plus tard le 31 décembre pour l'année scolaire suivante. Elle doit comprendre notamment les éléments suivants:
 
-- a) la liste des membres de la direction et du corps enseignant avec un curriculum vitæ, accompagné des titres acquis, et un extrait du casier judiciaire pour chacun d'eux;
+- a) la liste des membres de la direction et du corps enseignant avec un curriculum vitæ, accompagné des titres acquis, d'un extrait du casier judiciaire ainsi que de l'extrait spécial du casier judiciaire pour chacun d'eux;
 - b) la forme juridique et l'appellation de l'école;
 - c) les années d'enseignement concernées;
 - d) la description des locaux et installations scolaires;
@@ -1538,17 +1589,143 @@ Arrête:
 | 19.04.2016 | Art. 15 | introduit | 01.08.2018 | 2016_061 |
 | 19.04.2016 | Art. 16 | introduit | 01.08.2018 | 2016_061 |
 | 18.12.2018 | Art. 157 al. 1 | modifié | 01.01.2019 | 2018_127 |
+| 24.09.2019 | Art. 5 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 6 | titre modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 6 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 9 | titre modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 9 al. 1 | abrogé | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 9 al. 2 | abrogé | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 14 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 17 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 23 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 23 al. 4 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 30 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 33 | titre modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 33 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 33 al. 5 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 33 al. 6 | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 35 al. 1, c) | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 38 al. 5 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 38a | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 39a | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 44 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 45 al. 5 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 45 al. 5, Tableau, "de 6 à 11 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 45 al. 5, Tableau, "de 12 à 22 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 45 al. 5, Tableau, "..." | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 1, Tableau, "de 15 à 29 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 1, Tableau, "de 30 à 58 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 1, Tableau, "de 59 à 87 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 1, Tableau, "..." | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 2, Tableau, "de 14 à 27 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 2, Tableau, "de 28 à 54 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 2, Tableau, "de 55 à 81 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 2, Tableau, "..." | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 3 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 3, Tableau, "de 11 à 21 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 3, Tableau, "de 22 à 42 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 3, Tableau, "de 43 à 63 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 3, Tableau, "..." | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 4 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 4, Tableau, "de 6 à 11 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 4, Tableau, "de 12 à 22 élèves" | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 al. 4, Tableau, "..." | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 51 al. 2 | abrogé | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 67 al. 2, d) | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 68 al. 1, b) | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 75 al. 5 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 86 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 90 | titre modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 90 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 90 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 97 al. 3 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 97 al. 4 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 98 | titre modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 98 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 98 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 102 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 106 al. 2 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 108 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 108 al. 4 | introduit | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 127 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 139 al. 1 | modifié | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 139 al. 1, a) | modifié | 01.08.2019 | 2019_075 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 19.04.2016 | 01.08.2016 | 2016_061 |
+| Art. 5 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 6 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 6 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 9 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 9 al. 1 | abrogé | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 9 al. 2 | abrogé | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 10 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 11 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 12 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 13 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 14 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
+| Art. 14 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 15 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 16 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
+| Art. 17 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 23 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 23 al. 4 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 30 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 al. 5 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 al. 6 | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 35 al. 1, c) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 38 al. 5 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 38a | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 39a | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 44 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 45 al. 5 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 45 al. 5, Tableau, "de 6 à 11 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 45 al. 5, Tableau, "de 12 à 22 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 45 al. 5, Tableau, "..." | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 1, Tableau, "de 15 à 29 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 1, Tableau, "de 30 à 58 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 1, Tableau, "de 59 à 87 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 1, Tableau, "..." | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 2, Tableau, "de 14 à 27 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 2, Tableau, "de 28 à 54 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 2, Tableau, "de 55 à 81 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 2, Tableau, "..." | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 3 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 3, Tableau, "de 11 à 21 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 3, Tableau, "de 22 à 42 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 3, Tableau, "de 43 à 63 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 3, Tableau, "..." | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 4 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 4, Tableau, "de 6 à 11 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 4, Tableau, "de 12 à 22 élèves" | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 al. 4, Tableau, "..." | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 51 al. 2 | abrogé | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 67 al. 2, d) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 68 al. 1, b) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 75 al. 5 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 86 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 90 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 90 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 90 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 97 al. 3 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 97 al. 4 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 98 | titre modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 98 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 98 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 102 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 106 al. 2 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 108 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 108 al. 4 | introduit | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 127 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 139 al. 1 | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 139 al. 1, a) | modifié | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 157 al. 1 | modifié | 18.12.2018 | 01.01.2019 | 2018_127 |
