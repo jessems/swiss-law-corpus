@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "277.11"
 title: "Verordnung über Kantonsbeiträge an unbewegliche Kulturgüter"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/277.11/versions/2437/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/277.11/versions/2770/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17309"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Kantonsbeiträge an unbewegliche Kulturgüter
 
 (VUKG)
 
-vom 19.06.2018 (Stand 01.07.2018)
+vom 19.06.2018 (Stand 01.08.2019)
 
 Die Regierung des Kantons St.Gallen
 
@@ -77,7 +77,7 @@ als Verordnung:[^2]
 <sup>1</sup> Die Ausrichtung eines Kantonsbeitrags, ausgenommen Beiträge an Inventarisierung, Untersuchung und Erforschung durch Dritte, setzt voraus, dass:
 
 - a) das Objekt nach Art. 2 und 3 dieses Erlasses als unbewegliches Kulturgut von kantonaler oder nationaler Bedeutung gilt;
-- b) bei Sakralbauten der Katholische Konfessionsteil oder die Evangelische Kirche wenigstens einen halb so hohen Beitrag wie der Kanton leistet;
+- b)\* bei Sakralbauten im Eigentum einer Institution des katholischen Konfessionsteils, der Evangelischen Kirche, des Bistums St.Gallen oder eines Klosters im Kanton St.Gallen die jeweilige Kantonalkirche wenigstens einen halb so hohen Beitrag wie der Kanton leistet;
 - c) das Beitragsgesuch vollständig vor Beginn der Arbeiten bei der zuständigen kantonalen Stelle eingereicht wird. Wenn der Beitragszweck nicht gefährdet wird, kann die zuständige kantonale Stelle auf begründetes Gesuch hin den Beginn der Arbeiten vor Einreichung des Beitragsgesuchs bewilligen;
 - d) die Arbeiten nicht während der Hängigkeit des Beitragsgesuchs begonnen werden, ausgenommen in Absprache mit der zuständigen kantonalen Stelle;
 - e) die Arbeiten fachgerecht nach anerkannten Grundsätzen ausgeführt und durch die zuständige kantonale Stelle begleitet werden;
@@ -125,7 +125,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Der Kantonsbeitrag beträgt beim Erwerb von unbeweglichen Kulturgütern durch Dritte 10 bis 50 Prozent der für den Erwerb anfallenden Kosten.
 
-<sup>2</sup> Der konkrete Beitragssatz wird durch die zuständige kantonale Stelle aufgrund des besonderen kulturellen Zeugniswerts des Objekts, des öffentlichen Interesses am Erwerb sowie aufgrund der Beteiligung Dritter festgelegt.
+<sup>2</sup> Der konkrete Beitragssatz wird durch die zuständige kantonale Stelle nach dem besonderen kulturellen Zeugniswert des Objekts, dem öffentlichen Interesse am Erwerb sowie der Beteiligung der Gesuchstellerin oder des Gesuchstellers oder Dritter festgelegt.\*
 
 ###### Art. 12 d) Inventarisierung, Untersuchung und Erforschung durch Dritte
 
@@ -183,10 +183,10 @@ als Verordnung:[^2]
 
 <sup>1</sup> Wer um einen Kantonsbeitrag nachsucht, reicht der zuständigen kantonalen Stelle wenigstens das vollständig ausgefüllte Gesuchsformular ein.
 
-<sup>2</sup> Die zuständige kantonale Stelle stellt ein Gesuchsformular zur Verfügung. Sie kann verlangen, dass:
+<sup>2</sup> Die zuständige kantonale Stelle stellt ein Gesuchsformular zur Verfügung. Sie kann:\*
 
-- a) weitere erforderliche Unterlagen eingereicht werden;
-- b) Beitragsgesuche elektronisch eingereicht werden.
+- a)\* verlangen, dass weitere erforderliche Unterlagen eingereicht werden;
+- b)\* ein Verfahren zur elektronischen Einreichung von Beitragsgesuchen einführen.
 
 ###### Art. 19 b) Prüfung
 
@@ -201,6 +201,7 @@ als Verordnung:[^2]
 <sup>2</sup> Sie tritt auf ein Beitragsgesuch nicht ein, wenn:
 
 - a) das betroffene Objekt nicht als unbewegliches Kulturgut von nationaler oder kantonaler Bedeutung nach Art. 2 und 3 dieses Erlasses gilt;
+- a<sup>bis</sup>)\* das Gesuch die Anforderungen an Form und Inhalt nicht erfüllt;
 - b) das Gesuch erst nach Beginn der Arbeiten eingereicht wurde und sie keinen vorzeitigen Baubeginn bewilligt hat;
 - c) übrige Voraussetzungen für die Beitragsausrichtung offensichtlich nicht erfüllt sind.
 
@@ -231,7 +232,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Sie lehnt Gesuche ab, bei denen:
 
-- a) die Voraussetzungen für die Ausrichtung eines Beitrags nicht erfüllt sind;
+- a)\* die Voraussetzungen für die Ausrichtung eines Beitrags nicht erfüllt sind oder
 - b) die Ausrichtung eines Beitrags unter Berücksichtigung der verfügbaren Mittel und der anderen Gesuche nicht möglich ist.
 
 ###### Art. 23 Mitteilung Beschluss
@@ -311,12 +312,26 @@ nGS 2018-052
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2018-052 | 19.06.2018 | 01.07.2018 |
+| Art. 6, Abs. 1, b) | geändert | 2019-048 | 18.06.2019 | 01.08.2019 |
+| Art. 11, Abs. 2 | geändert | 2019-048 | 18.06.2019 | 01.08.2019 |
+| Art. 18, Abs. 2 | geändert | 2019-048 | 18.06.2019 | 01.08.2019 |
+| Art. 18, Abs. 2, a) | geändert | 2019-048 | 18.06.2019 | 01.08.2019 |
+| Art. 18, Abs. 2, b) | geändert | 2019-048 | 18.06.2019 | 01.08.2019 |
+| Art. 19, Abs. 2, a<sup>bis</sup>) | eingefügt | 2019-048 | 18.06.2019 | 01.08.2019 |
+| Art. 22, Abs. 2, a) | geändert | 2019-048 | 18.06.2019 | 01.08.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 19.06.2018 | 01.07.2018 | Erlass | Grunderlass | 2018-052 |
+| 18.06.2019 | 01.08.2019 | Art. 6, Abs. 1, b) | geändert | 2019-048 |
+| 18.06.2019 | 01.08.2019 | Art. 11, Abs. 2 | geändert | 2019-048 |
+| 18.06.2019 | 01.08.2019 | Art. 18, Abs. 2 | geändert | 2019-048 |
+| 18.06.2019 | 01.08.2019 | Art. 18, Abs. 2, a) | geändert | 2019-048 |
+| 18.06.2019 | 01.08.2019 | Art. 18, Abs. 2, b) | geändert | 2019-048 |
+| 18.06.2019 | 01.08.2019 | Art. 19, Abs. 2, a<sup>bis</sup>) | eingefügt | 2019-048 |
+| 18.06.2019 | 01.08.2019 | Art. 22, Abs. 2, a) | geändert | 2019-048 |
 
 [^1]: sGS 277.1.
 [^2]: Abgekürzt VUKG. Im Amtsblatt veröffentlicht am 2. Juli 2018, ABl 2018, 2646 ff.; in Vollzug ab 1. Juli 2018.
