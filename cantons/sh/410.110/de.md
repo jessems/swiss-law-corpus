@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.110"
 title: "Schuldekret"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/72420/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/72421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14328"
 format: "pdf"
 ---
@@ -230,14 +230,19 @@ B.
 
 410.110
 
-Die Primarschule
+Der Kindergarten und die Primarschule 43)
 
-§ 11
+§ 11 43)
+Die Zahl der Lektionen der Schüler beträgt mindestens 17 und darf Zahl der wö21 nicht übersteigen. Die Lektionenzahlen für die einzelnen Schul- chentlichen Unterrichts-lektiojahre ordnet der Lehrplan.
+nen im Kindergarten 43)
+
+§ 11 a 44)
 1 Die Zahl der Lektionen der Schüler beträgt mindestens 16 und darf Zahl der
 30 nicht übersteigen. Die Lektionenzahlen für die einzelnen Schul- wöchentlichen
 Unterrichtsjahre ordnet der Lehrplan.
-lektioen
-2 Durch Zusatzunterricht dürfen die Schüler nicht um mehr als drei
+lektioen in der
+44)
+2 Durch Zusatzunterricht dürfen die Schüler nicht um mehr als drei Primarschule
 Lektionen zusätzlich belastet werden.
 
 § 12
@@ -253,23 +258,19 @@ C.
 Die Orientierungsschule
 
 § 13
-1 Die Schüler werden auf Grund ihrer Fähigkeiten und ihrer Leistun- Eintritt
+1
+Die Schüler werden auf Grund ihrer Fähigkeiten und ihrer Leistun- Eintritt
 gen in die verschiedenen Abteilungen der Orientierungsschule aufgenommen.
-2 Die Einzelheiten des Aufnahmeverfahrens werden durch Verordnung des Erziehungsrates 6) geregelt.
+2
+Die Einzelheiten des Aufnahmeverfahrens werden durch Verordnung des Erziehungsrates 6) geregelt.
 
 § 14
 Übertritte von der einen Abteilung in die andere sind möglich. Sie Durchlässigkeit
 sollen durch die Auswahl der Lehrmittel und die Gestaltung der Lehrpläne erleichtert werden.
-§ 15 42)
-Die freiwillige Wiederholung einer Klasse in der gleichen Abteilung Freiwillige
-ist nur in besonderen Fällen möglich. Die Schulbehörde bzw. Schul- Wiederholung
-von Klassen
-leitung entscheidet über ein entsprechendes Gesuch der Eltern auf
-Grund einer Empfehlung des Lehrers.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 5
 
@@ -277,7 +278,16 @@ Schaffhauser Rechtsbuch 1997
 
 Schuldekret
 
+§ 15 42)
+Freiwillige
+Wiederholung
+von Klassen
+
+Die freiwillige Wiederholung einer Klasse in der gleichen Abteilung
+ist nur in besonderen Fällen möglich. Die Schulbehörde bzw. Schulleitung entscheidet über ein entsprechendes Gesuch der Eltern auf
+Grund einer Empfehlung des Lehrers.
 § 16
+
 Zahl der
 wöchentlichen
 Unterrichtslektionen
@@ -293,7 +303,7 @@ Die Kantonsschule
 Aufnahme
 allgemein
 
-Schüler, die mehr als zwei Jahre älter sind als diejenigen des entsprechenden Schülerjahrganges, werden nur mit Zustimmung der
+1 Schüler, die mehr als zwei Jahre älter sind als diejenigen des entsprechenden Schülerjahrganges, werden nur mit Zustimmung der
 Schulleitung zur Aufnahmeprüfung in die Maturitätsschule und die
 Fachmittelschule zugelassen. 37)
 2 Die Einzelheiten der Aufnahmeverfahren für die verschiedenen Abteilungen der Kantonsschule werden durch Verordnung des Erziehungsrates 8) geregelt.
@@ -304,8 +314,6 @@ Die Aufsichtskommission kann Schülern, die nicht mehr der Schulpflicht unterste
 2
 Die Hospitanten sind nicht der Promotionsordnung unterstellt; sie
 erhalten keine Schulzeugnisse.
-
-1
 
 § 18
 1
@@ -322,10 +330,9 @@ Prüfungen
 
 6
 
-1 Die Ausbildung an der Kantonsschule wird durch Prüfungen abgeschlossen.
+Die Ausbildung an der Kantonsschule wird durch Prüfungen abgeschlossen.
 2 Der Umfang, die Durchführung und die Bestehensbedingungen der
-Abschlussprüfungen werden unter Berücksichtigung des MaturitätsAnerkennungsreglements (MAR) bzw. des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen der Erziehungsdirektorenkonferenz durch Verordnung des Erziehungsrates geregelt. 37)
-3 Die Abschlussprüfungen stehen unter der Aufsicht besonderer Prüfungskommissionen.
+Abschlussprüfungen werden unter Berücksichtigung des MaturitätsAnerkennungsreglements (MAR) bzw. des Reglements über die An1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -333,12 +340,12 @@ Schuldekret
 
 410.110
 
+erkennung der Abschlüsse von Fachmittelschulen der Erziehungsdirektorenkonferenz durch Verordnung des Erziehungsrates geregelt. 37)
+3 Die Abschlussprüfungen stehen unter der Aufsicht besonderer Prüfungskommissionen.
 § 21
-1
-Die Prüfungskommissionen bestehen aus fünf Mitgliedern. In jeder Prüfungsmüssen der Erziehungsrat, die Aufsichtskommission und die Schul- kommissionen
+1 Die Prüfungskommissionen bestehen aus fünf Mitgliedern. In jeder Prüfungsmüssen der Erziehungsrat, die Aufsichtskommission und die Schul- kommissionen
 leitung vertreten sein.
-2
-Vorsitzender ist ein Mitglied des Erziehungsrates. Die Prüfungskommissionen werden vom Erziehungsrat gewählt.
+2 Vorsitzender ist ein Mitglied des Erziehungsrates. Die Prüfungskommissionen werden vom Erziehungsrat gewählt.
 
 § 22 7)
 1 Die Kantonsschule ist der Leitung eines Rektors unterstellt. Der Schulleitung
@@ -364,10 +371,9 @@ entsprechenden Ausbildungsprofils der Maturitätsschule.
 § 25 7)
 Der Unterricht an der Maturitätsschule umfasst vier Schuljahre und Dauer
 schliesst mit einer eidgenössisch anerkannten Maturität ab.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 7
 
@@ -476,7 +482,7 @@ bildung
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 9
 
@@ -521,41 +527,58 @@ b) Pädagogische Hochschule
 2 Die Unterrichtsverpflichtung der Dozierenden der Pädagogischen
 Hochschule und der Lehrer der Kantonsschule für die einzelnen Fächer sowie der Lehrer der Sonderschulen wird, auf Antrag des Erziehungsrates, vom Regierungsrat bestimmt.
 
-Unterrichts- und
-Teamverpflichtung der
-anderen Lehrer
-
-Die wöchentliche Unterrichtsverpflichtung der Lehrer beträgt bei
-vollem Pensum:
-a) Kindergarten
-22 Lektionen + 1 Teamlektion
-b) Primarschule
-für Lehrer mit Klassenlehrerfunktion
-29 Lektionen + 1 Teamlektion
-für Lehrer ohne Klassenlehrerfunktion
-30 Lektionen + 1 Teamlektion
-
 § 44a 27)
+Unterrichts- und
+Teamverpflichtung sowie Entlastung der anderen Lehrer 43)
+
+Die wöchentliche Unterrichts- und Teamverpflichtung sowie die
+Entlastung der Lehrer beträgt bei vollem Pensum: 43)
+a) 43) Kindergarten
+21.25 Lektionen
+für Lehrer mit Klassenlehrer+ 1 Teamlektion
+funktion
++ 1 Entlastungslektion
+1
+
+b) 43)
 
 10
 
-1
+für Lehrer ohne Klassenlehrerfunktion
+Primarschule
+für Lehrer mit Klassenlehrerfunktion
 
+22 Lektionen
++ 1 Teamlektion
+28 Lektionen
++ 1 Teamlektion
++ 2 Entlastungslektionen
 Schaffhauser Rechtsbuch 1997
 
 410.110
 
 Schuldekret
 
-c)
+c) 43)
 
+für Lehrer ohne Klassenlehrerfunktion
 Orientierungsschule
 für Lehrer mit Klassenlehrerfunktion
-28 Lektionen + 1 Teamlektion
-für Lehrer ohne Klassenlehrerfunktion
-29 Lektionen + 1 Teamlektion
-d) Textilarbeit, Werken und Hauswirtschaftsunterricht
-30 Lektionen + 1 Teamlektion
+
+30 Lektionen
++ 1 Teamlektion
+27 Lektionen
++ 1 Teamlektion
++ 2 Entlastungslektionen
+
+für Lehrer ohne Klassenlehrer29 Lektionen
+funktion
++ 1 Teamlektion
+d)
+Textilarbeit, Werken und
+30 Lektionen
+Hauswirtschaftsunterricht
++ 1 Teamlektion
 2 Die Lektion für Teamarbeit und Konferenzen (Teamlektion) ist im
 Stundenplan verbindlich aufzuführen. Bei Teilzeitarbeit steht denjenigen Lehrern, welche konferenzpflichtig sind, eine Teamlektion zu.
 3 In besonderen Fällen können die Schulbehörden bzw. Schulleitung
@@ -567,16 +590,21 @@ Durchfühsen-, Sport- und Ferienlager oder andere Veranstaltungen für öffent- 
 rung von Lagern
 liche Schulen während der Schul- oder Ferienzeit zu leiten.
 § 46 3)
+1
+
 Die Dauer der Unterrichtslektionen beträgt:
 Kindergarten
-a)
 Primarschule
-b)
 Orientierungsschule
-c)
 Kantonsschule
+Pädagogische Hochschule 24)
+
+a)
+b)
+c)
 d)
-e) 25) Pädagogische Hochschule 24)
+e) 25)
+2
 
 60 Minuten
 45 Minuten
@@ -585,17 +613,20 @@ e) 25) Pädagogische Hochschule 24)
 45 Minuten
 
 Dauer der
-Unterrichtslektionen
+Lektionen 43)
+
+Die Dauer der Entlastungslektion beträgt 45 Minuten. 44)
 
 § 47
-1 Lehrer, die das 57. Altersjahr vollendet haben, werden in ihrer wö- Altersentlastung
+Lehrer, die das 57. Altersjahr vollendet haben, werden in ihrer wö- Altersentlastung
 chentlichen Unterrichtsverpflichtung um zwei, solche, die das 60. Altersjahr erreicht haben, um drei Lektionen entlastet. Entlastete Lehrer dürfen keine Überstunden erteilen. 26)
 2
 Lehrer, die auf die Altersentlastung verzichten, haben ein entsprechendes Gesuch an die Schulbehörde bzw. Schulleitung zu richten. 42)
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 11
 
@@ -884,7 +915,7 @@ der Geschäftsordnung des Kantonsrates.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 17
 
@@ -919,6 +950,8 @@ von umfassenden Blockzeiten am Kindergarten und an der Primarschule.
 1. August 2014 (Amtsblatt 2014, S. 855).
 42) Fassung gemäss KRB vom 12. Dezember 2016, in Kraft getreten am
 1. August 2017 (Amtsblatt 2017, S. 561).
+43) Fassung gemäss KRB vom 5. März 2018, in Kraft getreten am 1. August 2019 (Amtsblatt 2019, S. 409).
+44) Eingefügt durch KRB vom 5. März 2018, in Kraft getreten am 1. August 2019 (Amtsblatt 2019, S. 409).
 
 18
 
