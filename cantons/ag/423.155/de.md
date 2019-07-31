@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/5650/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/193696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Handelsmittelschule (V HMS)
-Vom 19. Mai 2010 (Stand 1. August 2018)
+Vom 19. Mai 2010 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -25,8 +25,9 @@ beschliesst:
 § 1
 Geltungsbereich
 1
-Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau
-beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) sowie die Berufsmaturität kaufmännischer Richtung an Handelsmittelschulen. *
+Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses (EFZ)
+Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) sowie die
+Berufsmaturität kaufmännischer Richtung an Handelsmittelschulen. *
 § 2
 Beurteilung
 1
@@ -37,7 +38,6 @@ Das Ergebnis der Beurteilung wird in jedem Fach mit einer ganzen oder halben
 Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 3
 Die Fachlehrpersonen nehmen die Beurteilungen vor.
-
 1)
 2)
 3)
@@ -47,7 +47,7 @@ SAR 423.120
 SR 412.103.1
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2010 S. 156
+2010 S. 156
 
 1
 
@@ -164,8 +164,8 @@ Mal nicht erfüllt, wird aus der Schule entlassen. *
 
 …
 
-3. Eidgenössisches Fähigkeitszeugnis Kauffrau beziehungsweise
-Kaufmann erweiterte Grundbildung (E-Profil)
+3. EFZ Kauffrau beziehungsweise Kaufmann erweiterte
+Grundbildung (E-Profil) *
 § 12
 Qualifikationsverfahren
 1
@@ -174,6 +174,36 @@ sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über
 die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1).
 2
 Das BKS entscheidet auf Antrag der Schulleitung über das Bestehen des schuli schen Teils des Qualifikationsverfahrens. *
+
+3.bis Betrieblicher Praxisaufenthalt (Langzeitpraktikum) und
+Ersatzprüfung *
+§ 12a * Nichteintritt in das Langzeitpraktikum
+1
+Wer selbst mit einer hypothetischen Note 6,0 in der interdisziplinären Projektarbeit
+(IDPA) weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb
+des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil)
+noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt,
+muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf
+ein Eintritt in das Langzeitpraktikum erfolgen.
+2
+Wer nach Wiederholung des letzten Schuljahrs die Bedingungen gemäss Absatz 1
+ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen.
+§ 12b * Ersatzprüfung
+1
+Wer selbst mit einer hypothetischen Note 6,0 in der IDPA die schulischen Bedingungen für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte
+Grundbildung (E-Profil) nicht erfüllt, jedoch diejenigen für das Bestehen des
+Berufsmaturitätsabschlusses, kann eine Ersatzprüfung für alle ungenügenden Fächer
+des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden.
+1)
+
+4
+
+SAR 422.211
+
+423.155
+2
+
+Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
 
 4. Berufsmaturität
 4.1. Abschlussprüfung *
@@ -192,14 +222,6 @@ Die Handelsmittelschulen erstellen eine einheitliche Prüfungswegleitung und unt
 § 13b * Validierung
 1
 Die Validierung der Prüfungsaufgaben obliegt den Handelsmittelschulen in Zusammenarbeit mit den Fachhochschulen.
-
-1)
-
-4
-
-SAR 422.211
-
-423.155
 § 14 *
 
 …
@@ -220,6 +242,10 @@ mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, massgebend.
 Die Grundlagenfächer Französisch beziehungsweise Italienisch und Englisch werden schriftlich geprüft. *
 3
 Die mündlichen Abschlussprüfungen in den Grundlagenfächern Deutsch, Französisch beziehungsweise Italienisch und Englisch dauern je Fach 15 Minuten. *
+
+5
+
+423.155
 § 16a * Anrechnung bereits erbrachter Lernleistungen
 1
 Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann
@@ -248,10 +274,6 @@ hat. *
 3
 Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in den
 betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
-
-5
-
-423.155
 § 20 *
 
 …
@@ -270,6 +292,10 @@ Notengebung und Antrag
 1
 Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung stellt dem BKS Antrag auf Bestehen beziehungsweise Nichtbestehen des
 Berufsmaturitätsabschlusses. *
+
+6
+
+423.155
 § 24 *
 
 …
@@ -287,31 +313,33 @@ Wer den Berufsmaturitätsabschluss nicht bestanden hat, kann wahlweise *
 a) * die Abschlussprüfung in denjenigen Fächern wiederholen, in denen eine ungenügende Note erzielt wurde,
 b) * vor einem zweiten Versuch das letzte Schuljahr wiederholen. Die Abschlussprüfung ist in diesem Fall in allen Fächern zu wiederholen.
 3
-Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des
-eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf ein Eintritt in den betrieblichen Praxisaufent halt (Langzeitpraktikum) erfolgen. *
+Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb
+des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil)
+noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt,
+muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. *
+4
+Wer nach Wiederholung des letzten Schuljahrs und absolviertem Langzeitpraktikum die Bestehensbedingungen nicht erfüllt, wird aus der Schule entlassen. *
 § 27
 Ersatzprüfung
 1
 Wer die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt,
-nicht aber diejenigen für den Erwerb des eidgenössischen Fähigkeitszeugnisses
-Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine
-Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten
-ordentlichen Prüfungsperiode abgelegt werden. *
-
-6
-
-423.155
+nicht aber die schulischen Bedingungen für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine Ersatzprüfung
+für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im
+Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden. *
 2
-
 Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
 § 28
 Erlangung des Berufsmaturitätszeugnisses
 1
-Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das eidgenössische Fähigkeitszeugnis Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) besitzt.
+Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das EFZ Kauffrau beziehungsweise Kaufmann erweiterte
+Grundbildung (E-Profil) besitzt. *
 § 29 *
 
 …
 
+7
+
+423.155
 5. Übergangs- und Schlussbestimmungen
 § 30
 Übergangsbestimmung
@@ -322,16 +350,13 @@ Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsa
 3
 …*
 4
-Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2015/16 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. *
+…*
 5
-Im Falle der Repetition gelten für Schülerinnen und Schüler, die ihre Ausbildung
-im Schuljahr 2014/15 begonnen haben, die Bestimmungen des neuen Rechts. Die
-Erfahrungsnoten werden auf Basis jener Noten berechnet, die während der Repetition und den nachfolgenden Semestern bis Ende der 3. Klasse erreicht werden. Sofern
-bestimmte Fächer nicht belegt werden konnten, sind für den schulischen Teil des
-Qualifikationsverfahrens oder den Berufsmaturitätsabschluss jene Noten massgebend, die in vergleichbaren Fächern vor der Repetition erworben wurden. *
+…*
 6
-Für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2015/16 begonnen
-haben, gilt hinsichtlich der Fremdsprachen das bisherige Recht. *
+…*
+7
+Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. *
 § 31
 Publikation und Inkrafttreten
 1
@@ -344,7 +369,8 @@ Landammann
 BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
-7
+
+8
 
 423.155
 
@@ -412,8 +438,6 @@ Beschluss
 20.05.2015
 20.05.2015
 
-8
-
 Inkrafttreten
 01.08.2011
 01.08.2011
@@ -604,67 +628,69 @@ geändert
 Titel geändert
 
 AGS Fundstelle
-AGS 2011/3-32
-AGS 2011/3-32
-AGS 2011/3-32
-AGS 2011/3-32
-AGS 2011/6-18
-AGS 2011/6-18
-AGS 2013/7-16
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
+2011/3-32
+2011/3-32
+2011/3-32
+2011/3-32
+2011/6-18
+2011/6-18
+2013/7-16
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+
+9
 
 423.155
 Beschluss
@@ -686,6 +712,21 @@ Beschluss
 09.05.2018
 09.05.2018
 09.05.2018
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+
+10
 
 Inkrafttreten
 01.08.2015
@@ -706,6 +747,19 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 § 26 Abs. 1
@@ -726,6 +780,19 @@ Element
 § 19 Abs. 1
 § 19 Abs. 2
 § 19 Abs. 3
+§ 1 Abs. 1
+Titel 3.
+Titel 3.bis
+§ 12a
+§ 12b
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 27 Abs. 1
+§ 28 Abs. 1
+§ 30 Abs. 4
+§ 30 Abs. 5
+§ 30 Abs. 6
+§ 30 Abs. 7
 
 Änderung
 aufgehoben
@@ -746,34 +813,59 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 
 AGS Fundstelle
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2017/5-20
-AGS 2017/5-20
-AGS 2017/5-20
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-
-9
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2017/5-20
+2017/5-20
+2017/5-20
+2018/4-18
+2018/4-18
+2018/4-18
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
 
 423.155
 
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+§ 1 Abs. 1
 § 1 Abs. 1
 § 2a
 Titel 2.
@@ -802,7 +894,11 @@ Titel 2.
 §9
 § 10
 § 11
+Titel 3.
 § 12 Abs. 2
+Titel 3.bis
+§ 12a
+§ 12b
 Titel 4.1.
 § 13 Abs. 1
 § 13 Abs. 2
@@ -829,17 +925,11 @@ Titel 4.1.
 Titel 4.2.
 § 21
 § 22
-§ 23 Abs. 1
-§ 24
-§ 25
-§ 25 Abs. 1
-§ 26
-
-10
 
 Beschluss
 20.05.2015
 20.05.2015
+15.05.2019
 25.09.2013
 20.05.2015
 20.05.2015
@@ -867,7 +957,11 @@ Beschluss
 20.05.2015
 20.05.2015
 11.05.2011
+15.05.2019
 20.05.2015
+15.05.2019
+15.05.2019
+15.05.2019
 20.05.2015
 20.05.2015
 20.05.2015
@@ -890,11 +984,6 @@ Beschluss
 09.05.2018
 20.05.2015
 09.05.2018
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
 20.05.2015
 20.05.2015
 20.05.2015
@@ -903,6 +992,7 @@ Beschluss
 Inkrafttreten
 01.08.2015
 01.08.2015
+01.08.2019
 01.01.2014
 01.08.2015
 01.08.2015
@@ -930,7 +1020,11 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2011
+01.08.2019
 01.08.2015
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2015
 01.08.2015
 01.08.2015
@@ -953,11 +1047,6 @@ Inkrafttreten
 01.08.2018
 01.08.2015
 01.08.2018
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -966,6 +1055,7 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -993,6 +1083,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1020,83 +1114,89 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-geändert
-aufgehoben
-Titel geändert
-geändert
-Titel geändert
 
 AGS Fundstelle
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2013/7-16
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2011/3-32
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2017/5-20
-AGS 2017/5-20
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2018/4-18
-AGS 2015/3-15
-AGS 2018/4-18
-AGS 2015/3-15
-AGS 2018/4-18
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
+2015/3-15
+2015/3-15
+2019/3-14
+2013/7-16
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2011/3-32
+2019/3-14
+2015/3-15
+2019/3-14
+2019/3-14
+2019/3-14
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2017/5-20
+2017/5-20
+2015/3-15
+2015/3-15
+2018/4-18
+2015/3-15
+2018/4-18
+2015/3-15
+2018/4-18
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+
+11
 
 423.155
 Element
+§ 23 Abs. 1
+§ 24
+§ 25
+§ 25 Abs. 1
+§ 26
 § 26 Abs. 1
 § 26 Abs. 2
 § 26 Abs. 2, lit. a)
 § 26 Abs. 2, lit. b)
 § 26 Abs. 3
+§ 26 Abs. 3
+§ 26 Abs. 4
 § 27 Abs. 1
+§ 27 Abs. 1
+§ 28 Abs. 1
 § 29
 § 30 Abs. 1
 § 30 Abs. 1
@@ -1107,8 +1207,14 @@ Element
 § 30 Abs. 3
 § 30 Abs. 3
 § 30 Abs. 4
+§ 30 Abs. 4
+§ 30 Abs. 5
 § 30 Abs. 5
 § 30 Abs. 6
+§ 30 Abs. 6
+§ 30 Abs. 7
+
+12
 
 Beschluss
 20.05.2015
@@ -1118,17 +1224,30 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
-11.05.2011
-02.11.2011
+20.05.2015
+20.05.2015
+20.05.2015
+15.05.2019
+15.05.2019
+20.05.2015
+15.05.2019
+15.05.2019
 20.05.2015
 11.05.2011
 02.11.2011
 20.05.2015
 11.05.2011
+02.11.2011
+20.05.2015
+11.05.2011
 20.05.2015
 20.05.2015
+15.05.2019
 20.05.2015
+15.05.2019
 03.05.2017
+15.05.2019
+15.05.2019
 
 Inkrafttreten
 01.08.2015
@@ -1138,25 +1257,47 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2011
-01.01.2012
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2019
+01.08.2015
+01.08.2019
+01.08.2019
 01.08.2015
 01.08.2011
 01.01.2012
 01.08.2015
 01.08.2011
+01.01.2012
+01.08.2015
+01.08.2011
 01.08.2015
 01.08.2015
+01.08.2019
 01.08.2015
+01.08.2019
 01.08.2017
+01.08.2019
+01.08.2019
 
 Änderung
+geändert
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
 aufgehoben
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1167,27 +1308,42 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 
 AGS Fundstelle
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2011/3-32
-AGS 2011/6-18
-AGS 2015/3-15
-AGS 2011/3-32
-AGS 2011/6-18
-AGS 2015/3-15
-AGS 2011/3-32
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2017/5-20
-
-11
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2015/3-15
+2019/3-14
+2019/3-14
+2015/3-15
+2019/3-14
+2019/3-14
+2015/3-15
+2011/3-32
+2011/6-18
+2015/3-15
+2011/3-32
+2011/6-18
+2015/3-15
+2011/3-32
+2015/3-15
+2015/3-15
+2019/3-14
+2015/3-15
+2019/3-14
+2017/5-20
+2019/3-14
+2019/3-14
