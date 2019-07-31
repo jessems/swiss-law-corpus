@@ -1,326 +1,212 @@
 ---
 jurisdiction: "GR"
 number: "425.110"
-title: "Schulordnung der Bündner Kantonsschule"
+title: "Schulordnung der Bündner Kantonsschule als kantonale Mittelschule am Standort Chur"
 lang: "de"
-version: "2018-08-15"
-source: "https://www.lexfind.ch/tolv/47258/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/263021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8874"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-425.110
+Schulordnung der Bündner Kantonsschule als kantonale Mittelschule am Standort Chur \* (Schulordnung BKS)
 
-Schulordnung der Bündner Kantonsschule (Schulordnung
-BKS)
-Vom 7. August 2018 (Stand 15. August 2018)
+Vom 7. August 2018 (Stand 1. August 2019)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) sowie Art. 19 des Mittelschulgesetzes2)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1] sowie Art. 19 des Mittelschulgesetzes[^2]
+
 von der Regierung erlassen am 7. August 2018
 
-1. Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich
-1
-Die Schulordnung regelt den Schulbetrieb der Bündner Kantonsschule und gilt für
-die Schulleitung, die Lehrpersonen, die Mitarbeitenden sowie die Schülerinnen und
-Schüler.
-2
-Das Areal der Bündner Kantonsschule umfasst die Schulliegenschaften an den
-Standorten Halde, Plessur, Sportanlage Sand, Mensa und Mediothek sowie die Verbindungswege zwischen diesen Schulliegenschaften und dem kantonalen Wohnheim
-Konvikt.
-Art. 2
-Reglemente der Schulleitung
-1
-Die Schulleitung reglementiert insbesondere:
-a)
-die Absenz vom Unterricht und die Gewährung von Urlauben;
-b)
-die Dispensation von Turnen und Sport sowie anderweitige Dispensationen
-nach Rücksprache mit der betroffenen Fachlehrperson;
-c)
-die Organisation von Themenwochen, Fachexkursionen, Klassenanlässen sowie die Ergänzung des Unterrichts mit Fachvorträgen oder fachbezogenen
-Darbietungen;
-d)
-die Gründung von Schulvereinen mit Bezug zur Bündner Kantonsschule sowie von Schülerorganisationen;
+# 1. Allgemeine Bestimmungen
 
-1)
-2)
+###### Art. 1 Geltungsbereich
 
-BR 110.100
-BR 425.000
+<sup>1</sup> Die Schulordnung regelt den Schulbetrieb der Bündner Kantonsschule und gilt für die Schulleitung, die Lehrpersonen, die Mitarbeitenden sowie die Schülerinnen und Schüler.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Das Areal der Bündner Kantonsschule umfasst die Schulliegenschaften an den Standorten Halde, Plessur, Sportanlage Sand, Mensa und Mediothek sowie die Verbindungswege zwischen diesen Schulliegenschaften und dem kantonalen Wohnheim Konvikt.
 
-1
+###### Art. 2 Reglemente der Schulleitung
 
-425.110
-e)
+<sup>1</sup> Die Schulleitung reglementiert insbesondere:
 
-den Umgang mit Instrumenten, Notenmaterial und Uniformen der Musik- und
-Chorformationen;
-f)
-den Aufenthalt von Austauschschülerinnen und -schülern.
-2
-Die Schulleitung erlässt unter Einbezug der Lehrpersonen ein Leitbild, welches auf
-einem Qualitätskonzept basiert, und eine Hausordnung, welche den allgemeinen
-Schulbetrieb regelt.
-Art. 3
-Verhalten
-1
-Schulleitung, Lehrpersonen, Mitarbeitende sowie Schülerinnen und Schüler verhalten sich respektvoll und unterlassen verletzende Äusserungen.
-2
-Die Schülerinnen und Schüler erhalten einen persönlichen Schulausweis und haben
-sich während des Schulbetriebs auf dem Areal der Bündner Kantonsschule jederzeit
-damit auszuweisen.
-3
-Sie haben Weisungen der Schulleitung, der Lehrpersonen sowie der Mitarbeitenden
-zu befolgen.
-Art. 4
-Informationsaustausch
-1
-Die Inhaberinnen und Inhaber der elterlichen Sorge, die Schulleitung und die Klas senlehrperson informieren sich gegenseitig sachlich und transparent über schulische
-Angelegenheiten zum Wohl der Schülerin oder des Schülers.
-2
-Die Klassenlehrperson weist ihre Klasse zu Beginn des Schuljahrs auf die Schulordnung und auf die Reglemente der Schulleitung hin.
-Art. 5
-Unterrichtssprache
-1
-Unterrichtssprache ist die jeweilige Standardsprache. Diese wird in den Lehrplänen
-festgelegt.
-2
-Die kantonale Dreisprachigkeit wird besonders gefördert.
-Art. 6
-Austauschschülerinnen und -schüler
-1
-Austauschschülerinnen und -schüler sind Jugendliche, welche im Rahmen eines
-Austauschprogramms während maximal eines Schuljahrs den Unterricht an der
-Bündner Kantonsschule besuchen.
-2
-Austauschschülerinnen und -schüler haben die Schulordnung und die Reglemente
-der Schulleitung einzuhalten. Sie unterstehen nicht den Promotionsbestimmungen.
-Art. 7
-Obligatorischer Versicherungsschutz
-1
-Der Versicherungsschutz ist Sache der Inhaberinnen und Inhaber der elterlichen
-Sorge beziehungsweise der volljährigen Schülerin oder des volljährigen Schülers.
+- a) \* die Absenz vom Unterricht und die Gewährung von Urlauben für eine Dauer von maximal einem Jahr;
+- b) die Dispensation von Turnen und Sport sowie anderweitige Dispensationen nach Rücksprache mit der betroffenen Fachlehrperson;
+- c) die Organisation von Themenwochen, Fachexkursionen, Klassenanlässen sowie die Ergänzung des Unterrichts mit Fachvorträgen oder fachbezogenen Darbietungen;
+- d) die Gründung von Schulvereinen mit Bezug zur Bündner Kantonsschule sowie von Schülerorganisationen;
+- e) den Umgang mit Instrumenten, Notenmaterial und Uniformen der Musik- und Chorformationen;
+- f) \* den Aufenthalt von Austauschschülerinnen und -schülern;
+- g) \* die Notengebung.
 
-2
+<sup>2</sup> Die Schulleitung erlässt unter Einbezug der Lehrpersonen ein Leitbild, welches auf einem Qualitätskonzept basiert, und eine Hausordnung, welche den allgemeinen Schulbetrieb regelt.
 
-425.110
-Art. 8
-Haftungsausschluss
-1
-Die Schule haftet nicht bei Verlust oder Beschädigung von Gegenständen der Schülerinnen und Schüler, der Lehrpersonen, der Schulleitung und der Mitarbeitenden.
-Art. 9
-Wohnortswechsel
-1
-Wechseln die Inhaberinnen und Inhaber der elterlichen Sorge beziehungsweise die
-volljährige Schülerin oder der volljährige Schüler den Wohnort, ist dies der Schulleitung innert 14 Tagen mitzuteilen.
-Art. 10
-Abteilungswechsel
-1
-Der Abteilungswechsel muss von den Inhaberinnen und Inhabern der elterlichen
-Sorge beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler schriftlich begründet bei der Schulleitung beantragt werden.
+###### Art. 3 Verhalten
 
-2. Schulbetrieb
-Art. 11
-Schulveranstaltungen
-1
-Schulveranstaltungen sind Themenwochen, Fachexkursionen und Klassenanlässe.
-Der Unterricht kann mit Fachvorträgen und fachbezogenen Darbietungen ergänzt
-werden.
-2
-Zur Durchführung eines Klassenanlasses stehen innerhalb von drei Schuljahren
-maximal zwei Unterrichtstage pro Klasse zur Verfügung. Für Themenwochen können maximal zehn Unterrichtstage pro Schuljahr verwendet werden.
-3
-Die Schulleitung kann in begründeten Fällen Ausnahmen bewilligen.
-Art. 12
-Anwesenheit
-1
-Der Unterricht und die Schulveranstaltungen sind pünktlich und vollständig zu besuchen.
-Art. 13
-Fakultative Unterrichtsfächer
-1
-Der Besuch eines fakultativen Unterrichtsfachs bedarf einer schriftlichen Anmeldung durch die Schülerin oder den Schüler. Die Schulleitung legt die Anmeldetermine und Modalitäten fest.
-2
-Eine Abmeldung während des Schuljahrs ist nur aus wichtigen Gründen möglich
-und bedarf eines schriftlich begründeten Gesuchs der Inhaberinnen und Inhaber der
-elterlichen Sorge beziehungsweise der volljährigen Schülerin oder des volljährigen
-Schülers an die Schulleitung. Diese entscheidet abschliessend über das Gesuch.
+<sup>1</sup> Schulleitung, Lehrpersonen, Mitarbeitende sowie Schülerinnen und Schüler verhalten sich respektvoll und unterlassen verletzende Äusserungen.
 
-3
+<sup>2</sup> Die Schülerinnen und Schüler erhalten einen persönlichen Schulausweis und haben sich während des Schulbetriebs auf dem Areal der Bündner Kantonsschule jederzeit damit auszuweisen.
 
-425.110
-Art. 14
-Absenzen vom Unterricht
-1
-Absenzen vom Unterricht von der ersten bis zur dritten Klasse des Gymnasiums erfordern eine schriftlich begründete Entschuldigung, welche von den Inhaberinnen
-und Inhabern der elterlichen Sorge zu unterzeichnen ist.
-2
-Für die letzten drei Jahre vor den schulischen Abschlussprüfungen gilt ein Kontingentsystem.
-Art. 15
-Meldepflicht bei Abwesenheit
-1
-Bleibt eine Schülerin oder ein Schüler mehr als drei Tage dem Unterricht fern, ist
-das Schulsekretariat unverzüglich zu benachrichtigen.
-2
-Bei Erkrankung während einer Abschlussprüfung ist ein ärztliches Zeugnis beizubringen.
-3
-Nichterscheinen zur Abschlussprüfung ohne vorgängig eingereichtes Arztzeugnis
-oder Bewilligung des Amts hat für den nicht absolvierten Prüfungsteil die Bewertung mit der Note 1 zur Folge.
-Art. 16
-Urlaub und Dispensationen
-1
-Urlaubs- sowie Dispensationsgesuche sind von den Inhaberinnen und Inhabern der
-elterlichen Sorge beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler schriftlich begründet beim zuständigen Schulleitungsmitglied einzureichen.
-Art. 17
-Schulaustritt
-1
-Der Schulaustritt muss von den Inhaberinnen und Inhabern der elterlichen Sorge
-beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler der
-Schulleitung schriftlich mitgeteilt werden.
-2
-Über die Ausstellung eines Austrittszeugnisses entscheidet die Schulleitung.
-Art. 18
-Öffentliche Veranstaltungen
-1
-Öffentliche Veranstaltungen und Kundgebungen auf dem Schulareal bedürfen einer
-Bewilligung durch die Schulleitung.
+<sup>3</sup> Sie haben Weisungen der Schulleitung, der Lehrpersonen sowie der Mitarbeitenden zu befolgen.
 
-4
+###### Art. 4 Informationsaustausch
 
-425.110
-3. Schulvereine und Schülerorganisationen
-Art. 19
-Schulvereine
-1
-Gründen Schülerinnen und Schüler einen Verein im Sinne von Artikel 60 ff. des
-Schweizerischen Zivilgesetzbuchs 1), welcher einen direkten Bezug zur Bündner
-Kantonsschule hat, sind die Statuten vor der Vereinsgründung der Schulleitung zur
-Prüfung vorzulegen.
-Art. 20
-Schülerorganisationen
-1
-Zur Förderung der Schülergemeinschaft und zur Vertretung besonderer Anliegen
-der Schülerinnen und Schüler können Schülerorganisationen gegründet werden. Diese können von der Schulleitung zur Beratung beigezogen werden.
+<sup>1</sup> Die Inhaberinnen und Inhaber der elterlichen Sorge, die Schulleitung und die Klassenlehrperson informieren sich gegenseitig sachlich und transparent über schulische Angelegenheiten zum Wohl der Schülerin oder des Schülers.
 
-4. Musik- und Chorformationen
-Art. 21
-Wesen und Leitung
-1
-Zu den schulinternen Musik- und Chorformationen gehören insbesondere die Kadettenmusik, der Kanti-Chor, das Schülerorchester und die Kanti-s-wings Band.
-2
-Die Musik- und Chorformationen werden von einer Musiklehrperson der Bündner
-Kantonsschule oder einer externen Fachperson geleitet.
+<sup>2</sup> Die Klassenlehrperson weist ihre Klasse zu Beginn des Schuljahrs auf die Schulordnung und auf die Reglemente der Schulleitung hin.
 
-5. Disziplinarische Sanktionen
-Art. 22
-Strafarbeit und Verwarnung
-1
-Leichtere Verstösse gegen die Schulordnung oder die Reglemente der Schulleitung
-sowie die Missachtung von Weisungen der Schulleitung, der Lehrpersonen und der
-Mitarbeitenden können durch die Lehrpersonen mit einer Strafarbeit bis maximal
-vier Stunden bestraft werden. Die Schulleitung kann schriftliche Verwarnungen aussprechen.
-Art. 23
-Ultimatum, befristeter und definitiver Schulausschluss
-1
-Die Schulleitung kann den Schulausschluss androhen (Ultimatum) oder einen befristeten oder definitiven Schulausschluss verfügen, falls eine Schülerin oder ein
-Schüler:
-a)
-in schwerwiegender Weise gegen die Schulordnung oder die Reglemente der
-Schulleitung verstösst;
-b)
-die Schulgemeinschaft, Schülerinnen und Schüler, Lehrpersonen oder Mitarbeitende belästigt, beleidigt oder gefährdet;
-1)
+###### Art. 5 Unterrichtssprache
 
-SR 210
+<sup>1</sup> Unterrichtssprache ist die jeweilige Standardsprache. Diese wird in den Lehrplänen festgelegt.
 
-5
+<sup>2</sup> Die kantonale Dreisprachigkeit wird besonders gefördert.
 
-425.110
-c)
+###### Art. 6 Austauschschülerinnen und -schüler
 
-unerlaubte digitale Daten besitzt oder digitale Daten von Drittpersonen missbraucht;
-d)
-Schuleinrichtungen oder Schulmaterial mutwillig beschädigt;
-e)
-Diebstahl auf dem Schulareal begeht;
-f)
-ohne Erlaubnis Suchtmittel auf dem Schulareal oder an Schulveranstaltungen
-konsumiert;
-g)
-Drogen auf dem Schulareal besitzt, erwirbt oder veräussert.
-2
-Beim Ultimatum beträgt die Bewährungsfrist mindestens sechs Monate, wobei die
-Sommerferien nicht angerechnet werden. Bei einer erneuten Zuwiderhandlung im
-Sinne von Artikel 22 Absatz 1 während der Bewährungsfrist verfügt die Schulleitung in der Regel den definitiven Schulausschluss.
-3
-Der befristete Schulausschluss kann für maximal 39 Unterrichtswochen verfügt
-werden.
-Art. 24
-Drogenkonsum
-1
-Bei dringendem Verdacht auf Drogenkonsum kann die Schulleitung einen Drogentest durch den schulärztlichen Dienst anordnen.
-Art. 25
-Aussprache
-1
-Vor der Anordnung eines Ultimatums oder eines befristeten oder definitiven
-Schulausschlusses findet unter der Leitung der Rektorin oder des Rektors mit der
-betroffenen Schülerin oder dem betroffenen Schüler eine Aussprache statt, an wel cher das zuständige Schulleitungsmitglied und die Klassenlehrperson anwesend
-sind. Im Falle minderjähriger Schülerinnen und Schüler sind die Inhaberinnen und
-Inhaber der elterlichen Sorge beizuziehen.
-Art. 26
-Mitteilung disziplinarischer Sanktionen
-1
-Die Inhaberinnen und Inhaber der elterlichen Sorge und die Klassenlehrperson
-werden von der Schulleitung über die Verwarnung, das Ultimatum oder den befristeten beziehungsweise den definitiven Schulausschluss schriftlich informiert.
-2
-Ein Ultimatum, ein befristeter und ein definitiver Schulausschluss sind dem Amt
-mitzuteilen.
-Art. 27
-Rechtsweg
-1
-Verfügungen der Schulleitung können innert zehn Tagen mit Verwaltungsbeschwerde beim Departement angefochten werden.
+<sup>1</sup> Austauschschülerinnen und -schüler sind Jugendliche, welche im Rahmen eines Austauschprogramms während maximal eines Schuljahrs den Unterricht an der Bündner Kantonsschule besuchen.
 
-6
+<sup>2</sup> Austauschschülerinnen und -schüler haben die Schulordnung und die Reglemente der Schulleitung einzuhalten. Sie unterstehen nicht den Promotionsbestimmungen.
 
-425.110
+###### Art. 7 Obligatorischer Versicherungsschutz
+
+<sup>1</sup> Der Versicherungsschutz ist Sache der Inhaberinnen und Inhaber der elterlichen Sorge beziehungsweise der volljährigen Schülerin oder des volljährigen Schülers.
+
+###### Art. 8 Haftungsausschluss
+
+<sup>1</sup> Die Schule haftet nicht bei Verlust oder Beschädigung von Gegenständen der Schülerinnen und Schüler, der Lehrpersonen, der Schulleitung und der Mitarbeitenden.
+
+###### Art. 9 Wohnortswechsel
+
+<sup>1</sup> Wechseln die Inhaberinnen und Inhaber der elterlichen Sorge beziehungsweise die volljährige Schülerin oder der volljährige Schüler den Wohnort, ist dies der Schulleitung innert 14 Tagen mitzuteilen.
+
+###### Art. 10 Abteilungswechsel
+
+<sup>1</sup> Der Abteilungswechsel muss von den Inhaberinnen und Inhabern der elterlichen Sorge beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler schriftlich begründet bei der Schulleitung beantragt werden.
+
+# 2. Schulbetrieb
+
+###### Art. 11 Schulveranstaltungen
+
+<sup>1</sup> Schulveranstaltungen sind Themenwochen, Fachexkursionen und Klassenanlässe. Der Unterricht kann mit Fachvorträgen und fachbezogenen Darbietungen ergänzt werden.
+
+<sup>2</sup> Zur Durchführung eines Klassenanlasses stehen innerhalb von drei Schuljahren maximal zwei Unterrichtstage pro Klasse zur Verfügung. Für Themenwochen können maximal zehn Unterrichtstage pro Schuljahr verwendet werden.
+
+<sup>3</sup> Die Schulleitung kann in begründeten Fällen Ausnahmen bewilligen.
+
+###### Art. 12 Anwesenheit
+
+<sup>1</sup> Der Unterricht und die Schulveranstaltungen sind pünktlich und vollständig zu besuchen.
+
+###### Art. 13 Fakultative Unterrichtsfächer
+
+<sup>1</sup> Der Besuch eines fakultativen Unterrichtsfachs bedarf einer schriftlichen Anmeldung durch die Schülerin oder den Schüler. Die Schulleitung legt die Anmeldetermine und Modalitäten fest.
+
+<sup>2</sup> Eine Abmeldung während des Schuljahrs ist nur aus wichtigen Gründen möglich und bedarf eines schriftlich begründeten Gesuchs der Inhaberinnen und Inhaber der elterlichen Sorge beziehungsweise der volljährigen Schülerin oder des volljährigen Schülers an die Schulleitung. Diese entscheidet abschliessend über das Gesuch.
+
+###### Art. 14 Absenzen vom Unterricht
+
+<sup>1</sup> Absenzen vom Unterricht von der ersten bis zur dritten Klasse des Gymnasiums erfordern eine schriftlich begründete Entschuldigung, welche von den Inhaberinnen und Inhabern der elterlichen Sorge zu unterzeichnen ist.
+
+<sup>2</sup> Für die letzten drei Jahre vor den schulischen Abschlussprüfungen gilt ein Kontingentsystem.
+
+###### Art. 15 Meldepflicht bei Abwesenheit
+
+<sup>1</sup> Bleibt eine Schülerin oder ein Schüler mehr als drei Tage dem Unterricht fern, ist das Schulsekretariat unverzüglich zu benachrichtigen.
+
+<sup>2</sup> Bei Erkrankung während einer Abschlussprüfung ist ein ärztliches Zeugnis beizubringen.
+
+<sup>3</sup> Nichterscheinen zur Abschlussprüfung ohne vorgängig eingereichtes Arztzeugnis oder Bewilligung des Amts hat für den nicht absolvierten Prüfungsteil die Bewertung mit der Note 1 zur Folge.
+
+###### Art. 16 Urlaub und Dispensationen
+
+<sup>1</sup> Urlaubs- sowie Dispensationsgesuche sind von den Inhaberinnen und Inhabern der elterlichen Sorge beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler schriftlich begründet beim zuständigen Schulleitungsmitglied einzureichen.
+
+###### Art. 17 Schulaustritt
+
+<sup>1</sup> Der Schulaustritt muss von den Inhaberinnen und Inhabern der elterlichen Sorge beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler der Schulleitung schriftlich mitgeteilt werden.
+
+<sup>2</sup> Über die Ausstellung eines Austrittszeugnisses entscheidet die Schulleitung.
+
+###### Art. 18 Öffentliche Veranstaltungen
+
+<sup>1</sup> Öffentliche Veranstaltungen und Kundgebungen auf dem Schulareal bedürfen einer Bewilligung durch die Schulleitung.
+
+# 3. Schulvereine und Schülerorganisationen
+
+###### Art. 19 Schulvereine
+
+<sup>1</sup> Gründen Schülerinnen und Schüler einen Verein im Sinne von Artikel 60 ff. des Schweizerischen Zivilgesetzbuchs[^3], welcher einen direkten Bezug zur Bündner Kantonsschule hat, sind die Statuten vor der Vereinsgründung der Schulleitung zur Prüfung vorzulegen.
+
+###### Art. 20 Schülerorganisationen
+
+<sup>1</sup> Zur Förderung der Schülergemeinschaft und zur Vertretung besonderer Anliegen der Schülerinnen und Schüler können Schülerorganisationen gegründet werden. Diese können von der Schulleitung zur Beratung beigezogen werden.
+
+# 4. Musik- und Chorformationen
+
+###### Art. 21 Wesen und Leitung
+
+<sup>1</sup> Zu den schulinternen Musik- und Chorformationen gehören insbesondere die Kadettenmusik, der Kanti-Chor, das Schülerorchester und die Kanti-s-wings Band.
+
+<sup>2</sup> Die Musik- und Chorformationen werden von einer Musiklehrperson der Bündner Kantonsschule oder einer externen Fachperson geleitet.
+
+# 5. Disziplinarische Sanktionen
+
+###### Art. 22 Strafarbeit und Verwarnung
+
+<sup>1</sup> Leichtere Verstösse gegen die Schulordnung oder die Reglemente der Schulleitung sowie die Missachtung von Weisungen der Schulleitung, der Lehrpersonen und der Mitarbeitenden können durch die Lehrpersonen mit einer Strafarbeit bis maximal vier Stunden bestraft werden. Die Schulleitung kann schriftliche Verwarnungen aussprechen.
+
+###### Art. 23 Ultimatum, befristeter und definitiver Schulausschluss
+
+<sup>1</sup> Die Schulleitung kann den Schulausschluss androhen (Ultimatum) oder einen befristeten oder definitiven Schulausschluss verfügen, falls eine Schülerin oder ein Schüler:
+
+- a) in schwerwiegender Weise gegen die Schulordnung oder die Reglemente der Schulleitung verstösst;
+- b) die Schulgemeinschaft, Schülerinnen und Schüler, Lehrpersonen oder Mitarbeitende belästigt, beleidigt oder gefährdet;
+- c) unerlaubte digitale Daten besitzt oder digitale Daten von Drittpersonen missbraucht;
+- d) Schuleinrichtungen oder Schulmaterial mutwillig beschädigt;
+- e) Diebstahl auf dem Schulareal begeht;
+- f) ohne Erlaubnis Suchtmittel auf dem Schulareal oder an Schulveranstaltungen konsumiert;
+- g) Drogen auf dem Schulareal besitzt, erwirbt oder veräussert.
+
+<sup>2</sup> Beim Ultimatum beträgt die Bewährungsfrist mindestens sechs Monate, wobei die Sommerferien nicht angerechnet werden. Bei einer erneuten Zuwiderhandlung im Sinne von Artikel 22 Absatz 1 während der Bewährungsfrist verfügt die Schulleitung in der Regel den definitiven Schulausschluss.
+
+<sup>3</sup> Der befristete Schulausschluss kann für maximal 39 Unterrichtswochen verfügt werden.
+
+###### Art. 24 Drogenkonsum
+
+<sup>1</sup> Bei dringendem Verdacht auf Drogenkonsum kann die Schulleitung einen Drogentest durch den schulärztlichen Dienst anordnen.
+
+###### Art. 25 Aussprache
+
+<sup>1</sup> Vor der Anordnung eines Ultimatums oder eines befristeten oder definitiven Schulausschlusses findet unter der Leitung der Rektorin oder des Rektors mit der betroffenen Schülerin oder dem betroffenen Schüler eine Aussprache statt, an welcher das zuständige Schulleitungsmitglied und die Klassenlehrperson anwesend sind. Im Falle minderjähriger Schülerinnen und Schüler sind die Inhaberinnen und Inhaber der elterlichen Sorge beizuziehen.
+
+###### Art. 26 Mitteilung disziplinarischer Sanktionen
+
+<sup>1</sup> Die Inhaberinnen und Inhaber der elterlichen Sorge und die Klassenlehrperson werden von der Schulleitung über die Verwarnung, das Ultimatum oder den befristeten beziehungsweise den definitiven Schulausschluss schriftlich informiert.
+
+<sup>2</sup> Ein Ultimatum, ein befristeter und ein definitiver Schulausschluss sind dem Amt mitzuteilen.
+
+###### Art. 27 Rechtsweg
+
+<sup>1</sup> Verfügungen der Schulleitung können innert zehn Tagen mit Verwaltungsbeschwerde beim Departement angefochten werden.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-07.08.2018
 
-Inkrafttreten
-15.08.2018
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
-2018-013
-
-7
-
-425.110
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 07.08.2018 | 15.08.2018 | Erlass | Erstfassung | 2018-013 |
+| 25.06.2019 | 01.08.2019 | Erlasstitel | geändert | 2019-009 |
+| 25.06.2019 | 01.08.2019 | Art. 2 Abs. 1, a) | geändert | 2019-009 |
+| 25.06.2019 | 01.08.2019 | Art. 2 Abs. 1, f) | geändert | 2019-009 |
+| 25.06.2019 | 01.08.2019 | Art. 2 Abs. 1, g) | eingefügt | 2019-009 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
 
-8
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.08.2018 | 15.08.2018 | Erstfassung | 2018-013 |
+| Erlasstitel | 25.06.2019 | 01.08.2019 | geändert | 2019-009 |
+| Art. 2 Abs. 1, a) | 25.06.2019 | 01.08.2019 | geändert | 2019-009 |
+| Art. 2 Abs. 1, f) | 25.06.2019 | 01.08.2019 | geändert | 2019-009 |
+| Art. 2 Abs. 1, g) | 25.06.2019 | 01.08.2019 | eingefügt | 2019-009 |
 
-Beschluss
-07.08.2018
-
-Inkrafttreten
-15.08.2018
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
-2018-013
+[^1]: BR 110.100
+[^2]: BR 425.000
+[^3]: SR 210
