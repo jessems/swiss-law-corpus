@@ -3,593 +3,296 @@ jurisdiction: "VD"
 number: "211.22.1"
 title: "RÈGLEMENT d'application de la loi du 20 juin 2006 sur l'accueil de jour des enfants"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/134501/fr"
+version: "2019-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.22.1?id=882dbd90-f400-4f64-80a1-976441c9b725"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24105"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2018 (Actuelle)
-
 RÈGLEMENT
-211.22.1
-d'application de la loi du 20 juin 2006 sur l'accueil de
-jour des enfants
+
+d'application de la loi du 20 juin 2006 sur l'accueil de jour des enfants
+
 (RLAJE)
-du 13 décembre 2006
+
+du 3 avril 2019
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'ordonnance fédérale du 19 octobre 1977 réglant le placement d'enfants à
-des fins d'entretien et en vue d'adoption (OPEE) [A]
-vu la loi du 20 juin 2006 sur l'accueil de jour des enfants (LAJE) [B]
-vu le préavis du Département de la formation et de la jeunesse
+
+vu l'ordonnance fédérale du 19 octobre 1977 sur le placement d'enfants (OPE)
+
+vu la loi du 20 juin 2006 sur l'accueil de jour des enfants (LAJE)
+
+vu le préavis du Département des infrastructures et des ressources humaines
 
 arrête
-[A] Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des fins
 
-d'entretien et en vue d'adoption (RS 211.222.338)
+# Titre I DISPOSITIONS GENERALES
 
-[B] Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
+###### Art. 1 Objet
 
-Titre I
-Art. 1
+<sup>1</sup> Le présent règlement a pour objet de préciser les conditions et la procédure d'octroi, de renouvellement, de retrait et de refus des autorisations découlant de l'OPE et de la LAJE.
 
-Objet
-Objet 1
+<sup>2</sup> Les dispositions d'application concernant la Fondation pour l'accueil de jour des enfants font l'objet d'un règlement particulier.
 
-1 Le présent règlement a pour objet de préciser les dispositions de procédure de la loi du
+###### Art. 2 Terminologie
 
-20 juin 2006 sur l'accueil de jour des enfants (ci-après : LAJE) [B] .
+<sup>1</sup> Toute désignation de personne, de statut, de fonction ou de profession utilisée dans le présent règlement s'applique indifféremment aux femmes et aux hommes.
 
-2 Pour le surplus, l'ordonnance fédérale sur le placement d'enfants (OPE) (ci-après :
+###### Art. 3 Autorités compétentes (art. 6, 6a al. 1, 6b al. 2 et 6d LAJE)
 
-l'ordonnance) [A] est applicable.
+<sup>1</sup> Les autorisations sont délivrées et la surveillance est exercée par :
 
-3 Les dispositions d'application concernant la Fondation pour l'accueil de jour des
+- a. l'Office de l'accueil de jour des enfants (ci-après : l'OAJE), pour l'accueil collectif de jour préscolaire ;
+- b. l'Etablissement intercommunal pour l'accueil collectif de jour parascolaire primaire (ci-après : l'EIAP) ou son délégataire, pour l'accueil collectif de jour parascolaire primaire ;
+- c. la commune ou l'association de communes (ci-après : la commune), pour l'accueil familial de jour.
 
-enfants (art. 33 ss LAJE) font l'objet d'un règlement particulier [C] .
+###### Art. 4 Documents nécessaires (art. 14 OPE)
 
-1 Modifié par le Règlement du 26.06.2013 entré en vigueur le 01.07.2013
+<sup>1</sup> L'autorité compétente dresse la liste des documents constituant le dossier à présenter en vue de la délivrance d'une autorisation et établit les formulaires nécessaires.
 
-1
+<sup>2</sup> Elle peut exiger toute pièce justificative et demander des renseignements complémentaires.
 
-[A] Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des fins
+###### Art. 5 Exploitant ou organisme responsable (art. 13 al. 3 LAJE)
 
-d'entretien et en vue d'adoption (RS 211.222.338)
-[B] Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
-[C] Règlement du 10 avril 2008 de la Fondation pour l'accueil de jour des enfants,
-édicté par la Fondation, disponible auprès du Service de la protection de la
-jeunesse.
+<sup>1</sup> Est un exploitant ou un organisme responsable de l'institution (ci-après : l'exploitant), la personne physique ou morale, qui gère une institution d'accueil collectif de jour.
 
-Art. 1a
+###### Art. 6 Encadrement particulier (art. 52 al. 2 LAJE)
 
-Champ d'application 2
+<sup>1</sup> La collaboration entre le Service en charge de la pédagogie spécialisée et l'OAJE fait l'objet d'une convention pour la prise en charge éducative des enfants à besoins particuliers.
 
-1 Le présent règlement ne s'applique pas aux restaurants scolaires au sens de l'article 9,
+<sup>2</sup> Celle-ci définit notamment les modalités d'accès à la prestation d'aide à l'intégration au sens de l'article 12 de la loi du 1<sup>er</sup> septembre 2015 sur la pédagogie spécialisée (LPS) fournie au sein d'une institution d'accueil collectif de jour.
 
-alinéa 4 LAJE.
+# Titre II ACCUEIL COLLECTIF DE JOUR PRESCOLAIRE ET PARASCOLAIRE PRIMAIRE
 
-Art. 2
+## Chapitre I Procédure d'autorisation
 
-Terminologie
+###### Art. 7 Demande d'octroi ou de renouvellement de l'autorisation d'accueil collectif de jour préscolaire et parascolaire primaire (art. 14 OPE et 6, 6a, et 10 al. 1 LAJE)
 
-1 Toute désignation de personne, de statut, de fonction ou de profession utilisée dans le
+<sup>1</sup> L'institution d'accueil collectif de jour préscolaire et parascolaire primaire (ci-après : l'institution) dépose sa demande d'autorisation ou de renouvellement de l'autorisation auprès de l'autorité compétente au moins deux mois avant le début envisagé de l'activité ou de l'expiration de l'autorisation.
 
-présent réglement s'applique indifféremment aux femmes et aux hommes.
+###### Art. 8 Avis du médecin cantonal (art. 15 al. 1 let. b OPE)
 
-Titre II
+<sup>1</sup> Si, à l'examen du certificat médical exigé conformément à l'OPE, à la LAJE et aux directives pour l'accueil collectif de jour préscolaire ou parascolaire primaire, l'autorité compétente a des doutes sur la capacité d'une personne à diriger une institution en raison de son état de santé, elle peut requérir l'avis du médecin cantonal.
 
-Accueil familial de jour
+###### Art. 9 Conformité des locaux (art. 15 al. 1 let. d et 15 al. 2 OPE)
 
-Chapitre I
+<sup>1</sup> Toute institution doit répondre aux exigences en matière de police du feu.
 
-Procédure d'autorisation provisoire
+<sup>2</sup> L'institution s'assure que le devoir d'annonce au sens de la législation fédérale en matière d'hygiène alimentaire est respecté.
 
-Art. 3
+###### Art. 10 Situation financière (art. 15 al. 1 let. e OPE)
 
-Requête 1, 2
+<sup>1</sup> Pour établir la preuve de sa viabilité économique, l'institution doit fournir :
 
-1 La demande d'autorisation provisoire est adressée par écrit à la commune ou à
+- a. des documents établissant des informations fiables sur son financement et sa structure financière ;
+- b. un plan commercial et financier pour les trois premières années d'exploitation.
 
-l'association de communes compétente (ci-après : la commune) selon le domicile de la
-requérante.
-2 La requérante produit un extrait ordinaire et spécial du casier judiciaire de toute
+<sup>2</sup> L'autorité compétente peut exiger que les comptes de l'institution fassent l'objet d'un contrôle par un réviseur ou un expert-réviseur agréé.
 
-personne âgée de 15 ans révolus vivant dans le même foyer qu'elle.
+###### Art. 11 Délivrance, durée et affichage de l'autorisation (art. 16 OPE)
 
-3 L'Office en charge de l'accueil de jour des enfants (ci-après : l'Office) dresse la liste des
+<sup>1</sup> L'autorisation est délivrée en principe pour une durée de cinq ans à l'institution et mentionne la personne ou les personnes en charge de la direction pédagogique de l'institution (ci-après : la direction).
 
-autres documents qui doivent accompagner la demande et émet, le cas échéant, les
-formules nécessaires.
+<sup>2</sup> L'exploitant reçoit un exemplaire de l'autorisation.
 
-Art. 4
+<sup>3</sup> L'autorisation peut être assortie de charges et conditions.
 
-Examen de la demande 2
+<sup>4</sup> Elle est affichée en évidence dans les locaux de l'institution.
 
-1 S'il apparaît au vu du dossier que certaines conditions prévues par les directives de
+###### Art. 12 Annonces de modifications de l'autorisation (art. 16 al. 3 et 18 al. 1 OPE)
 
-l'Office pour l'accueil familial de jour ne sont d'emblée pas remplies, la commune
-prononce un refus.
+<sup>1</sup> En cas de modification des locaux, du type d'accueil collectif de jour, de la capacité permanente d'accueil, des changements de direction ou d'exploitant, l'institution dépose une demande de modification de l'autorisation auprès de l'autorité compétente.
 
-2 Dans le cas contraire, elle charge la coordinatrice d'effectuer une enquête socio-
+###### Art. 13 Renonciation à l'exploitation
 
-éducative relative à la personne requérante.
+<sup>1</sup> L'exploitant qui entend renoncer à exercer l'activité autorisée en informe sans délai l'autorité compétente et les parents des enfants accueillis.
 
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
-1 Modifié par le Règlement du 26.06.2013 entré en vigueur le 01.07.2013
+###### Art. 14 Emolument pour le traitement des demandes (art. 11a LAJE)
 
-2
+<sup>1</sup> Les autorisations donnent lieu au prélèvement d'un émolument auprès de l'exploitant à but lucratif.
 
-Art. 5
+<sup>2</sup> Cet émolument est de Fr. 100.- à Fr. 500.-.
 
-Enquête socio-éducative 2
+## Chapitre II Etendue de la prestation d'accueil collectif de jour parascolaire primaire
 
-1 La coordinatrice rencontre la requérante à plusieurs reprises dont une fois au moins à
+###### Art. 15 Besoins avérés (art. 4a al. 1 let. b et 7a al. 2 LAJE)
 
-son domicile. Elle s'assure que la requérante possède les qualités personnelles et les
-aptitudes éducatives exigées par les directives de l'Office et peut requérir à cet effet les
-informations ou pièces nécessaires. Dans le cadre de l'enquête, la coordinatrice peut
-rencontrer les personnes vivant dans le foyer de la requérante.
-2 La coordinatrice s'enquiert auprès de l'Office, afin de savoir si la requérante a déjà fait
+<sup>1</sup> Par besoins avérés, on entend la situation dans laquelle les demandes d'accueil le mercredi après-midi pour des enfants scolarisés en 5<sup>e</sup> et 6<sup>e</sup> année primaire déposées auprès de la commune, ou si celle-ci fait partie d'un réseau d'accueil de jour, auprès de ce dernier, atteignent la moitié du nombre maximum d'enfants (le cas échéant arrondi à l'unité supérieure) pouvant être accueillis par une personne encadrante pour cette tranche d'âge selon le cadre de référence en vigueur.
 
-l'objet d'un refus ou d'un retrait d'autorisation ou d'une interdiction en matière d'accueil.
-3…
-4 Au terme de son enquête, la coordinatrice rédige un rapport à l'attention de la
+<sup>2</sup> En cas de besoins avérés constatés durant l'année scolaire mais au plus tard un mois avant la fin de celle-ci, la commune, respectivement le réseau d'accueil de jour, organise un accueil collectif parascolaire primaire le mercredi après-midi pour les enfants scolarisés en 5<sup>e</sup> et 6<sup>e</sup> année primaire au plus tard pour la rentrée scolaire suivante.
 
-commune et donne son préavis. Elle y joint l'engagement écrit de la requérante à
-s'inscrire au cours d'introduction à l'activité d'accueil familial de jour et à le suivre
-pendant la durée de validité de l'autorisation provisoire.
+<sup>3</sup> Le nombre de places d'accueil offertes simultanément doit être au moins équivalent à la moitié du nombre maximum d'enfants (le cas échéant arrondi à l'unité supérieure) pouvant être accueillis par une personne encadrante pour cette tranche d'âge selon le cadre de référence en vigueur.
 
-Art. 6
+## Chapitre III Surveillance
 
-Récusation 2
+###### Art. 16 Objet et étendue de la surveillance (art. 1a al. 1 et 19 al. 1 et 3 OPE)
 
-1 Si un motif de récusation existe, la commune attribue l'enquête à une autre
+<sup>1</sup> L'autorité compétente peut requérir, en tout temps, de l'institution toute information ou pièce nécessaire à sa tâche de surveillance.
 
-coordinatrice avec l'accord de l'autorité dont celle-ci relève.
+<sup>2</sup> Elle procède à des contrôles et visites réguliers, annoncés ou impromptus, des institutions au moins une fois tous les deux ans.
 
-Art. 7
+###### Art. 17 Modification des conditions d'accueil et devoir d'annoncer à l'autorité compétente (art. 18 OPE)
 
-Décision de l'autorité 2
+<sup>1</sup> L'autorité compétente est informée sans délai par la direction de l'institution ou l'exploitant :
 
-1 Sur la base du rapport de la coordinatrice, la commune statue sur l'octroi ou le refus de
+- a. de toute modification importante du taux d'encadrement ou de la capacité permanente d'accueil ;
+- b. de l'intention d'apporter des modifications importantes à l'organisation, à l'équipement ou à l'activité de l'institution, notamment les décisions d'agrandir ou de cesser l'exploitation de l'institution ;
+- c. de tout événement particulier qui a trait à la santé ou à la sécurité des enfants accueillis, surtout les maladies graves, les accidents ou les décès.
 
-l'autorisation provisoire de pratiquer l'accueil familial de jour.
+###### Art. 18 Engagement de nouveau personnel (art. 15 al. 1 let. b OPE et 11 LAJE)
 
-Art. 8
+<sup>1</sup> En cas d'engagement de nouveau personnel, la direction procède aux vérifications exigées par l'OPE, la LAJE et les directives pour l'accueil collectif de jour préscolaire ou parascolaire primaire, le cas échéant, en sollicitant l'intervention de l'autorité compétente.
 
-Charges et conditions 2
+## Chapitre IV Procédure d'interdiction et de fermeture de l'institution
 
-1 L'autorisation provisoire indique l'âge et le nombre d'enfants que sa titulaire est
+###### Art. 19 Enquête en cas de conditions d'accueil collectif de jour insatisfaisantes (art. 14 LAJE)
 
-autorisée à accueillir simultanément.
+<sup>1</sup> Lorsque l'autorité compétente apprend ou constate que les conditions de l'accueil collectif de jour préscolaire ou parascolaire primaire ne sont pas satisfaisantes, elle peut procéder à une enquête pour élucider les circonstances, le déroulement et les causes de cette situation.
 
-2 Elle peut être assortie d'autres charges et conditions, conformément aux directives de
+###### Art. 20 Mesures administratives et information aux parents (art. 20 OPE et 14 LAJE)
 
-l'Office.
+<sup>1</sup> A l'issue de l'enquête, l'autorité compétente prononce en fonction de la gravité ou de la répétition des manquements à l'OPE, à la LAJE ou aux directives pour l'accueil collectif de jour préscolaire ou parascolaire primaire :
 
-Art. 9
+- a. un avertissement à la direction ;
+- b. une fermeture, temporaire ou définitive, de l'institution ;
+- c. une interdiction, temporaire ou définitive, d'accueillir des enfants.
 
-Durée de validité de l'autorisation provisoire 2
+<sup>2</sup> En temps utile, elle informe les parents des enfants accueillis des mesures prises et collabore avec eux afin de trouver une solution pour l'accueil des enfants.
 
-1 L'autorisation provisoire est valable 18 mois, sous réserve de l'alinéa 3.
-2…
-3 Si, pour des raisons indépendantes de sa volonté, la personne au bénéfice de
+# Titre III ACCUEIL FAMILIAL DE JOUR
 
-l'autorisation provisoire n'a pas pu suivre le cours d'introduction à l'activité d'accueil
-familial de jour, l'autorisation peut être prolongée une fois de 6 mois.
+## Chapitre I Procédure d'autorisation provisoire
 
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
+###### Art. 21 Demande d'autorisation (art. 5 OPE et 17 LAJE)
 
-3
+<sup>1</sup> La personne qui souhaite pratiquer l'accueil familial de jour (ci-après : la personne candidate) au sens de l'article 15, alinéa 1 LAJE adresse par écrit sa demande d'autorisation à la commune de son lieu de domicile.
 
-Art. 10
+<sup>2</sup> Elle produit un certificat médical et un extrait ordinaire et spécial de son casier judiciaire établis six mois au plus avant le dépôt de la demande.
 
-Cours d'introduction 2
+<sup>3</sup> Elle fournit un extrait ordinaire du casier judiciaire établi six mois au plus avant le dépôt de la demande de toutes les personnes majeures vivant dans le même foyer.
 
-1 Les coordinatrices communiquent chaque mois la liste des personnes titulaires d'une
+###### Art. 22 Examen de la demande d'autorisation (art. 18 al. 1 LAJE)
 
-autorisation provisoire à l'instance organisatrice des cours d'introduction, désignée par
-l'Office.
+<sup>1</sup> Si l'une des conditions posées pour l'accueil familial de jour par l'OPE, la LAJE et les directives pour l'accueil familial de jour n'est d'emblée pas remplie, la commune refuse l'autorisation.
 
-Chapitre II
-Art. 11
+<sup>2</sup> Elle informe de sa décision la coordinatrice et l'OAJE.
 
-Procédure d'autorisation définitive
+###### Art. 23 Enquête socio-éducative (art. 6e, 17 al. 4 et 23 LAJE)
 
-Mise à jour de l'enquête 2
+<sup>1</sup> Lorsque la commune entre en matière sur la demande d'autorisation, elle charge la coordinatrice d'effectuer une enquête socio-éducative sur la personne candidate.
 
-1 Avant de statuer sur l'octroi ou le refus de l'autorisation définitive, la commune
+<sup>2</sup> La coordinatrice rencontre la personne candidate à plusieurs reprises, dont une fois au moins à son domicile. Elle s'assure que cette personne possède les qualités personnelles et les aptitudes éducatives exigées par les directives pour l'accueil familial de jour. A cet effet, elle peut requérir les informations ou pièces nécessaires et rencontrer les personnes vivant dans le foyer de la personne candidate.
 
-ordonne une mise à jour de l'enquête socio-éducative prévue à l'article 5.
+<sup>3</sup> Lors de l'enquête et dans la mesure nécessaire à la prévention des facteurs de mise en danger ou protection des enfants pouvant être accueillis, la coordinatrice, les autorités compétentes et les services concernés se transmettent les données personnelles et sensibles relatives à la personne candidate et aux personnes vivant dans son foyer, moyennant leur accord respectif.
 
-2 A cet effet, la coordinatrice peut requérir les informations ou pièces qu'elle
+<sup>4</sup> La coordinatrice vérifie auprès de l'OAJE si la personne candidate a déjà fait l'objet d'un refus ou d'un retrait d'autorisation ou d'une interdiction en matière d'accueil familial ou collectif de jour.
 
-estime nécessaires. Au terme de la mise à jour de l'enquête, elle rédige un rapport à
-l'attention de la commune et donne son préavis.
+###### Art. 24 Rapport d'enquête socio-éducative
 
-Art. 12
+<sup>1</sup> A l'issue de l'enquête socio-éducative, la coordinatrice rédige un rapport à l'attention de la commune en y incluant son préavis.
 
-Autorisation définitive 2
+<sup>2</sup> Elle y joint l'engagement écrit de la personne candidate à s'inscrire au cours d'introduction à l'activité d'accueil familial de jour et à le suivre pendant la durée de validité de l'autorisation provisoire.
 
-1 Sur la base du rapport de la coordinatrice, la commune statue sur l'octroi ou le refus de
+###### Art. 25 Décision de la commune
 
-l'autorisation définitive. Elle en informe la coordinatrice.
+<sup>1</sup> La commune statue sur l'octroi ou le refus de l'autorisation provisoire de pratiquer l'accueil familial de jour en tenant compte des pièces du dossier, du rapport de la coordinatrice et de son préavis.
 
-2 Conformément à la LAJE, la commune adresse annuellement à l'Office une liste mise à
+<sup>2</sup> Elle informe de sa décision la coordinatrice et, en cas de refus, l'OAJE.
 
-jour au 31 décembre des autorisations définitives octroyées dans l'année.
+###### Art. 26 Délivrance et durée de l'autorisation provisoire
 
-Art. 13
+<sup>1</sup> L'autorisation provisoire de pratiquer l'accueil familial de jour est délivrée en principe pour une durée de 18 mois et mentionne l'âge et le nombre des enfants qui peuvent être accueillis simultanément.
 
-Durée de l'autorisation définitive
+<sup>2</sup> Elle peut être assortie de charges et conditions.
 
-1 En principe, l'autorisation définitive est délivrée pour une durée de 5 ans. Sa validité
+<sup>3</sup> Si, pour des raisons indépendantes de sa volonté, la titulaire de l'autorisation provisoire n'a pas pu suivre le cours d'introduction à l'activité d'accueil familial de jour, l'autorisation provisoire peut être prolongée sur demande une fois pour une durée de six mois.
 
-peut toutefois être limitée dans le temps ou assortie de charges et conditions.
+###### Art. 27 Cours d'introduction
 
-Art. 14
+<sup>1</sup> Les coordinatrices communiquent chaque mois la liste actualisée des titulaires d'une autorisation provisoire de pratiquer l'accueil familial de jour à l'instance organisatrice des cours d'introduction, désignée par l'OAJE.
 
-Renouvellement de l'autorisation 2
+## Chapitre II Procédure d'autorisation définitive
 
-1 En cas de demande de renouvellement d'une autorisation, la commune contrôle si les
+###### Art. 28 Mise à jour de l'enquête socio-éducative
 
-conditions qui ont prévalu à l'octroi de l'autorisation définitive sont toujours remplies.
+<sup>1</sup> Avant de statuer sur l'octroi ou le refus de l'autorisation définitive de pratiquer l'accueil familial de jour, la commune ordonne une mise à jour de l'enquête socio-éducative prévue à l'article 23.
 
-2 A cet effet, elle peut requérir les informations ou pièces qu'elle estime nécessaires. Elle
+<sup>2</sup> A l'issue de la mise à jour de l'enquête socio-éducative, la coordinatrice rédige un rapport à l'attention de la commune et y joint son préavis.
 
-requiert, dans tous les cas, un extrait ordinaire et spécial du casier judiciaire ainsi qu'un
-certificat médical.
+###### Art. 29 Autorisation définitive (art. 5 OPE)
 
-3 Au surplus, la requérante est tenue d'informer la commune de tout élément significatif
+<sup>1</sup> La commune statue sur l'octroi ou le refus de l'autorisation définitive de pratiquer l'accueil familial de jour en tenant compte des pièces du dossier, du rapport de la coordinatrice et de son préavis.
 
-en relation avec les conditions d'autorisation.
+<sup>2</sup> Elle informe de sa décision la coordinatrice et, en cas de refus, l'OAJE.
 
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
+###### Art. 30 Durée de l'autorisation définitive
 
-4
+<sup>1</sup> L'autorisation définitive de pratiquer l'accueil familial de jour est délivrée en principe pour une durée de cinq ans et mentionne l'âge et le nombre des enfants qui peuvent être accueillis simultanément.
 
-Chapitre III
-Art. 15
+<sup>2</sup> Elle peut être assortie de charges et conditions.
 
-Surveillance
+###### Art. 31 Renouvellement de l'autorisation définitive
 
-Etendue 2
+<sup>1</sup> La titulaire d'une autorisation définitive de pratiquer l'accueil familial de jour adresse par écrit sa demande de renouvellement d'autorisation définitive auprès de la commune deux mois avant l'échéance prévue.
 
-1 La commune charge sa coordinatrice d'effectuer au moins une visite par an au
+## Chapitre III Surveillance
 
-domicile de la personne autorisée à pratiquer l'accueil familial de jour.
+###### Art. 32 Etendue (art. 10 OPE)
 
-2 La coordinatrice peut, en tout temps, se présenter au domicile pour effectuer une visite
+<sup>1</sup> La commune charge la coordinatrice d'effectuer au moins une visite par an au domicile de la titulaire d'une autorisation de pratiquer l'accueil familial de jour.
 
-impromptue, afin de vérifier que les conditions générales ainsi que les charges et
-conditions particulières sont respectées. En cas de refus d'accès au domicile, la
-coordinatrice informe la commune qui peut prendre les mesures nécessaires au sens de
-l'article 17.
+<sup>2</sup> La coordinatrice peut, en tout temps, se présenter au domicile pour effectuer une visite impromptue, afin de vérifier que les conditions générales ainsi que les charges et conditions particulières sont respectées.
 
-Chapitre IV
-Art. 16
+<sup>3</sup> En cas de refus d'accès au domicile, la coordinatrice informe la commune qui peut prendre une décision, notamment de retrait de l'autorisation.
 
-Procédure de suspension et retrait
-d'autorisation
+## Chapitre IV Procédure de suspension et retrait de l'autorisation
 
-Suspension de l'autorisation 2
+###### Art. 33 Suspension de l'autorisation provisoire ou définitive (art. 19 al. 1 LAJE)
 
-1 Lorsque la commune a connaissance qu'une personne autorisée à pratiquer l'accueil
+<sup>1</sup> Lorsque la commune a connaissance que la titulaire d'une autorisation provisoire ou définitive de pratiquer l'accueil familial de jour fait l'objet d'une procédure administrative, civile ou pénale pour des faits pouvant justifier le retrait de l'autorisation, elle peut suspendre ladite autorisation jusqu'à droit connu sur le résultat de la procédure.
 
-familial de jour fait l'objet d'une procédure pénale ou de mesures civiles pour des faits
-pouvant justifier le retrait de l'autorisation, elle peut suspendre l'autorisation provisoire
-ou définitive jusqu'à droit connu.
-2 La suspension d'autorisation équivaut, dans ses effets, à un retrait d'autorisation.
-3 En temps utile, la commune informe les parents des enfants accueillis de la décision
+<sup>2</sup> En temps utile, la commune informe la coordinatrice, l'OAJE et les parents des enfants accueillis de la décision de suspension de l'autorisation provisoire ou définitive et collabore avec eux afin de trouver une solution pour l'accueil des enfants.
 
-de suspension de l'autorisation et collabore avec eux afin de trouver une solution pour
-la poursuite de l'accueil des enfants.
-4 Au plus tard à l'issue de la procédure civile ou pénale ayant motivé la décision de
+<sup>3</sup> A l'issue de la procédure administrative, civile ou pénale ayant motivé la décision de suspension de l'autorisation provisoire ou définitive, la commune réexamine cette dernière et statue.
 
-suspension de l'autorisation, la commune réexamine cette dernière.
+###### Art. 34 Modalités du retrait de l'autorisation provisoire ou définitive
 
-Art. 17
+<sup>1</sup> Si la titulaire d'une autorisation provisoire ou définitive de pratiquer l'accueil familial de jour ne se conforme pas aux conditions résultant du régime d'autorisation, la commune ordonne une enquête qu'elle confie à la coordinatrice, sous réserve d'un cas de péril en la demeure au sens de l'article 19, alinéa 2 LAJE.
 
-Modalités du retrait de l'autorisation provisoire ou définitive 2
+<sup>2</sup> Sur la base des pièces du dossier, du rapport d'enquête de la coordinatrice et de son préavis, la commune impartit à la titulaire d'une autorisation provisoire ou définitive de pratiquer l'accueil familial de jour un délai afin de prendre les mesures nécessaires pour remédier aux manquements constatés.
 
-1 Si une personne autorisée à pratiquer l'accueil familial de jour, à titre provisoire ou
+<sup>3</sup> Si des mesures ne sont pas prises, n'ont pas d'effet ou apparaissent insuffisantes, la commune retire l'autorisation provisoire ou définitive de pratiquer l'accueil familial de jour.
 
-définitif, ne se conforme pas aux obligations résultant du régime d'autorisation, la
-commune ordonne une enquête qu'elle confie à la coordinatrice.
+<sup>4</sup> En temps utile, la commune informe la coordinatrice, l'OAJE et les parents des enfants accueillis des mesures prises et collabore avec eux afin de trouver une solution pour l'accueil des enfants.
 
-2 Sur la base du rapport d'enquête, la commune adresse un avertissement à la personne
+## Chapitre V Procédure d'interdiction
 
-concernée et lui impartit un délai afin de prendre les mesures nécessaires pour remédier
-aux manques constatés.
-3 Si ces mesures n'ont pas d'effet ou apparaissent d'emblée insuffisantes, la commune
+###### Art. 35 Enquête en cas de conditions d'accueil familial de jour insatisfaisantes (art. 20 LAJE)
 
-prononce un retrait d'autorisation.
+<sup>1</sup> Lorsque l'OAJE apprend ou constate que les conditions de l'accueil familial de jour ne sont pas satisfaisantes, il peut procéder à une enquête pour élucider les circonstances, le déroulement et les causes de cette situation.
 
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
+<sup>2</sup> Il en informe la commune et la coordinatrice.
 
-5
+###### Art. 36 Mesures administratives et information aux parents (art. 20 LAJE)
 
-4…
-5 En temps utile, la commune informe les parents des enfants accueillis des mesures
+<sup>1</sup> A l'issue de l'enquête, l'OAJE prononce en fonction de la gravité ou de la répétition des manquements à l'OPE, à la LAJE ou aux directives pour l'accueil familial de jour :
 
-prises en application des alinéas précédents.
+- a. un avertissement ;
+- b. une interdiction, temporaire ou définitive, d'accueillir des enfants.
 
-Art. 18
+<sup>2</sup> En temps utile, il informe la commune, la coordinatrice et les parents des enfants accueillis des mesures prises et collabore avec eux afin de trouver une solution pour l'accueil des enfants.
 
-Communications 2
+# Titre IV DISPOSITIONS TRANSITOIRES ET FINALES
 
-1 Conformément à l'article 6e LAJE, l'Office et la commune s'informent mutuellement, en
+###### Art. 37 Disposition transitoire
 
-particulier des retraits d'autorisation et de tout fait relevant au regard du
-régime d'autorisation et de surveillance.
+<sup>1</sup> L'article 15 est applicable à l'échéance du délai de trois ans prévu par l'article 62c LAJE.
 
-Chapitre V
-Art. 19
+###### Art. 38 Abrogation
 
-Procédure d'interdiction
+<sup>1</sup> Le règlement d'application du 13 décembre 2006 de la loi du 20 juin 2006 sur l'accueil de jour des enfants est abrogé.
 
-Interdiction 2
+###### Art. 39 Entrée en vigueur
 
-1 Si une interdiction au sens de l'article 20 LAJE doit être prononcée, l'Office applique
-
-par analogie la procédure prévue par l'article 17 du présent règlement.
-
-Titre III
-
-accueil collectif de jour prescolaire et
-parascolaire
-
-Chapitre I
-
-Procédure d'autorisation
-
-Art. 20
-
-Demande d'autorisation 2
-
-1 L'institution d'accueil collectif de jour, au sens de l'article 2, alinéa 1 LAJE, adresse sa
-
-demande d'autorisation par écrit à l'autorité compétente au sens de la LAJE ou à son
-délégataire (ci-après : l'autorité compétente) au moins deux mois avant l'ouverture
-prévue.
-2 L'autorité compétente communique à l'institution requérante les directives pour
-
-l'accueil collectif de jour préscolaire et parascolaire primaire. Elle dresse la liste des
-documents constituant le dossier à présenter et émet les formules nécessaires.
-3 L'autorité compétente peut, si nécessaire, requérir d'autres informations ou pièces
-
-conformément à l'ordonnance, à la LAJE et aux directives.
-
-Art. 21
-
-Avis du médecin cantonal 2
-
-1 Si, à l'examen du certificat médical exigé conformément à l'ordonnance, à la LAJE et
-
-aux directives, l'autorité compétente a des doutes sur la capacité d'une personne à
-diriger en raison de son état de santé, elle peut requérir l'avis du médecin cantonal.
-
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-6
-
-Art. 22
-
-Examen de la demande 2
-
-1 Si, au vu du dossier, il apparaît qu'une ou plusieurs des conditions prévues par les
-
-directives pour l'accueil collectif de jour ne sont pas remplies, l'autorité compétente
-invite l'institution requérante à se déterminer et à modifier sa demande. A défaut, elle
-prononce un refus.
-
-Art. 23
-
-Inspection des locaux et autres contrôles 2
-
-1 A la demande de l'autorité compétente, l'Etablissement cantonal d'assurance procède
-
-à une inspection des locaux en conformité avec la loi du 27 mai 1970 sur la prévention
-des incendies et des dangers résultant des éléments naturels (LPIEN) et avec son
-règlement d'application du 17 décembre 2014 concernant les prescriptions sur la
-prévention des incendies (RPPI).
-2 Le chimiste cantonal procède aux vérifications qui lui incombent.
-3 Avant de délivrer l'autorisation, l'autorité compétente procède à une visite des locaux
-
-afin de vérifier que les conditions nécessaires à la sécurité, notamment en
-termes d'aménagements et d'équipements, et à la prise en charge des enfants sont
-remplies.
-
-4 L'autorité compétente s'assure que l'institution requérante a obtenu les autorisations
-
-nécessaires à l'exercice de son activité dans les locaux prévus à cet effet.
-
-Art. 24
-
-Attribution et durée de l'autorisation
-
-1 L'autorisation est délivrée à l'institution et mentionne le nom de la ou des personnes
-
-chargées de la direction et celui de l'exploitant.
-
-2 En principe, l'autorisation est délivrée pour une durée de 5 ans. Sa validité peut,
-
-toutefois, être limitée dans le temps ou assortie de charges et conditions particulières.
-
-Art. 25
-
-Renouvellement de l'autorisation 2
-
-1 Si l'exploitant demande le renouvellement de l'autorisation, parvenue à son échéance,
-
-l'autorité compétente contrôle si les conditions qui ont prévalu à l'octroi de l'autorisation
-sont toujours remplies.
-2 L'autorité compétente peut requérir les informations ou pièces qu'elle
-
-estime nécessaires. Les extraits ordinaire et spécial du casier judiciaire du directeur de
-l'institution ainsi que le certificat médical le concernant sont demandés dans tous les
-cas.
-
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-7
-
-Art. 26
-
-Modification de l'autorisation 2
-
-1 En cas de modification des locaux ou de changement de la ou des personnes chargées
-
-de la direction ou de l'exploitant, celui-ci présente une demande de modification de
-l'autorisation.
-2 L'autorité compétente applique la procédure d'autorisation au sens du présent
-
-règlement dans la mesure nécessaire à l'examen de la demande
-
-3 L'autorité compétente peut requérir les informations ou pièces nécessaires. Les
-
-extraits ordinaire et spécial du casier judiciaire du directeur de l'institution ainsi que le
-certificat médical le concernant sont demandés si l'exploitant prévoit un changement de
-direction.
-
-Art. 27
-
-Emoluments
-
-1 Les émoluments perçus pour la procédure d'autorisation et de surveillance figurent
-
-dans le règlement fixant les émoluments en matière administrative [D] .
-
-[D] Règlement du du 08.01.2001 fixant les émoluments en matière administrative
-
-(BLV 172.55.1)
-
-Chapitre II
-Art. 28
-
-Surveillance
-
-Objet 2
-
-1 L'autorité compétente s'assure régulièrement que les conditions qui ont prévalu à
-
-l'octroi de l'autorisation sont toujours remplies.
-2…
-3…
-
-Art. 29
-
-Modification des conditions d'accueil et devoir d'annoncer au
-service 2
-
-1 En sus de toute modification importante qu'il a l'intention d'apporter à l'organisation, à
-
-l'équipement ou à l'activité de l'établissement, notamment les décisions d'agrandir, de
-transférer ou de cesser l'exploitation, le directeur de l'institution ou, le cas échéant,
-l'exploitant communique à l'autorité compétente toute modification significative du taux
-d'encadrement et de la capacité permanente d'accueil.
-2 En outre, tout événement particulier qui a trait à la santé ou à la sécurité des enfants
-
-accueillis doit être annoncé, surtout les maladies graves, les accidents ou les décès.
-
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-8
-
-Art. 30
-
-Etendue de la surveillance 2
-
-1 Dans le cadre de la surveillance, l'autorité compétente :
-
-a.
-
-procède à des contrôles et visites réguliers, annoncés autant qu'impromptus au
-moins tous les deux ans ;
-
-b.
-
-peut requérir, en tout temps, toute information ou pièce nécessaire pour vérifier
-que les conditions qui ont prévalu à l'octroi de l'autorisation sont toujours
-remplies.
-
-Art. 31
-
-2
-
-1 En cas d'engagement de nouveau personnel, le directeur de l'institution procède aux
-
-vérifications conformément à l'article 11 LAJE et aux directives de l'autorité
-compétente, le cas échéant en sollicitant l'intervention de celle-ci.
-
-Chapitre III
-Art. 31a
-
-Etendue de la prestation d'accueil parascolaire
-primaire
-
-Besoins avérés 2
-
-1 Par besoins avérés au sens de l'article 4a, alinéa 1, lettre b LAJE, on entend la situation
-
-dans laquelle les demandes d'accueil le mercredi après-midi pour des enfants scolarisés
-en 5 ème et 6 ème année primaire déposées auprès de la commune, ou si celle-ci fait
-partie d'un réseau, auprès de ce dernier, atteignent la moitié du nombre maximum
-d'enfants pouvant être accueillis par une personne encadrante pour cette tranche d'âge
-selon le cadre de référence en vigueur.
-2 En cas de besoins avérés constatés durant l'année scolaire mais au plus tard un mois
-
-avant la fin de celle-ci, la commune, respectivement le réseau, organise un accueil
-collectif parascolaire primaire le mercredi après-midi pour les enfants scolarisés en 5
-ème et 6 ème année primaire au plus tard pour la rentrée scolaire suivante.
-
-3 Le nombre de places d'accueil offertes simultanément doit être au moins équivalent à
-
-la moitié du nombre maximum d'enfants pouvant être accueillis par une personne
-encadrante pour cette tranche d'âge selon le cadre de référence en vigueur.
-
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-9
-
-Titre IV
-Art. 32
-
-Titre V
-Art. 33
-
-Voies de recours
-… 1, 2
-
-Dispositions transitoires et finales
-Dispositions transitoires 2
-
-1 Durant la période transitoire mentionnée à l'article 57 LAJE [B] , la demande
-
-d'autorisation de pratiquer l'accueil familial de jour est adressée au service, si l'autorité
-compétente du domicile de la requérante au sens de l'article 3, alinéa 1 du présent
-règlement n'a pas encore engagé de coordinatrice.
-2 Les personnes pratiquant l'accueil familial de jour au bénéfice d'une autorisation
-
-provisoire selon les usages antérieurs à l'entrée en vigueur de la LAJE peuvent obtenir
-une autorisation définitive aux conditions fixées par la LAJE et les directives, sans pour
-autant devoir satisfaire à l'exigence relative au cours d'introduction à l'activité d'accueil
-familial de jour.
-3 L'article 31a du présent règlement est applicable à l'échéance du délai de trois ans
-
-prévus par l'article 2 de la loi du 31 janvier 2017 modifiant la LAJE.
-
-[B] Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
-
-Art. 34
-
-Entrée en vigueur
-
-1 Le Département de la formation et de la jeunesse est chargé de l'exécution du présent
-
-règlement d'application qui entre en vigueur le 1er décembre 2006.
-
-1 Modifié par le Règlement du 26.06.2013 entré en vigueur le 01.07.2013
-2 Modifié par le Règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-10
+<sup>1</sup> Le Département des infrastructures et des ressources humaines est chargé de l'exécution du présent règlement qui entre en vigueur le1er août 2019.
