@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/5857/show_as_json"
+version: "2019-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/6105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zum Gesetz über die obligatorische Schule
 
 (SchR)
 
-vom 19.04.2016 (Fassung in Kraft getreten am 01.01.2019)
+vom 19.04.2016 (Fassung in Kraft getreten am 01.08.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>1</sup> Das für den Wohnsitz oder ständigen Aufenthaltsort der Schülerin oder des Schülers zuständige Schulinspektorat entscheidet auf begründetes schriftliches Gesuch der Eltern, der Schulleitung oder der Kinderschutzbehörde hin über einen Schulkreiswechsel. Geht das Gesuch nicht von den Eltern aus, so werden diese angehört.
 
-<sup>2</sup> Vor dem Entscheid über einen Schulkreiswechsel holt das Schulinspektorat die Stellungnahme der betroffenen Gemeinden und Schulleitungen ein. Zieht der Schulkreiswechsel auch einen Wechsel des Inspektoratskreises nach sich, so holt es die Stellungnahme des betroffenen Schulinspektorats ein.
+<sup>2</sup> Vor dem Entscheid über einen Schulkreiswechsel holt das Schulinspektorat die Stellungnahme der betroffenen Gemeinden und Schulleitungen ein. Zieht der Schulkreiswechsel auch einen Wechsel des Inspektoratskreises nach sich, so wird auch die Stellungnahme des betroffenen Schulinspektorats eingeholt. Erfolgt der Schulkreiswechsel für einen Zeitraum von drei Monaten oder weniger, ist die Stellungnahme der Gemeinden jedoch nicht erforderlich.
 
 <sup>3</sup> Wird der Schulkreiswechsel für eine Schülerin oder einen Schüler verlangt, die oder der ins Förderprogramm «Sport-Kunst-Ausbildung» aufgenommen worden ist, so muss vorab ebenfalls die Stellungnahme des Amts für Sport oder des Konservatoriums eingeholt werden.
 
@@ -79,9 +79,9 @@ beschliesst:
 
 <sup>5</sup> Bei jedem Entscheid über einen angeordneten Schulkreiswechsel berücksichtigt das Schulinspektorat die Durchführbarkeit und die Kosten des Schülertransports unter Berücksichtigung des Verhältnismässigkeitsprinzips.
 
-###### Art. 6 Schulkreiswechsel (Art. 14 SchG) – Kosten der Gemeinden (Art. 15 SchG)
+###### Art. 6 Schulkreiswechsel (Art. 14 SchG) – Kosten (Art. 15 und 16 SchG)
 
-<sup>1</sup> Die Höchstbeträge, die unter Gemeinden verrechnet werden können, werden per Verordnung festgelegt.
+<sup>1</sup> Die Höchstbeträge, die unter den Gemeinden sowie den Eltern verrechnet werden dürfen, werden per Verordnung festgelegt.
 
 ###### Art. 7 Wechsel des Schulhauses innerhalb eines Schulkreises
 
@@ -103,15 +103,11 @@ beschliesst:
 
 <sup>5</sup> Die Gemeinden dürfen bei den Eltern der ausserkantonalen Schülerinnen und Schüler neben den Kosten, die üblicherweise den Eltern des Schulkreises in Rechnung gestellt werden, keine weiteren Kosten erheben.
 
-###### Art. 9 Elternbeiträge (Art. 10 Abs. 3 SchG)
+###### Art. 9 Elternbeiträge (Art. 10 Abs. 3–6 SchG)
 
-<sup>1</sup> Zum Schulmaterial, das ganz oder teilweise den Eltern in Rechnung gestellt werden darf, gehören das Kleinmaterial, die Kosten der im Hauswirtschaftsunterricht eingenommenen Mahlzeiten sowie die Materialkosten für gestalterische oder fakultative Aktivitäten.
+<sup>1</sup> …
 
-<sup>2</sup> Folgende schulische Aktivitäten dürfen ganz oder teilweise den Eltern in Rechnung gestellt werden:
-
-- a) Ausflüge, Schulreisen, Landschulwochen, Projektwochen, Studienreisen, Lager oder ähnliche Schulaktivitäten;
-- b) sportliche Aktivitäten wie Sporthalbtage, Sporttage oder Sportlager;
-- c) kulturelle Aktivitäten wie Ausstellungsbesuche, Vorstellungen, Vorträge, Filme, Theateraufführungen oder Konzerte.
+<sup>2</sup> …
 
 <sup>3</sup> Die Höchstbeiträge, die den Eltern in Rechnung gestellt werden dürfen, werden per Verordnung festgelegt.
 
@@ -140,7 +136,7 @@ beschliesst:
 
 ###### Art. 14 Anerkennung – Gefährlichkeit des Schulweges
 
-<sup>1</sup> Ein Schülertransport in der Primarschule wird ohne Rücksicht auf die zurückzulegende Strecke anerkannt, wenn der Weg vom Wohnort oder ständigen Aufenthaltsort zur Schule für den Fussgängerverkehr besonders gefährlich ist.]
+<sup>1</sup> Ein Schülertransport wird ohne Rücksicht auf die zurückzulegende Strecke anerkannt, wenn der Weg vom Wohnort oder ständigen Aufenthaltsort zur Schule für den Fussgängerverkehr besonders gefährlich ist.
 
 ###### Art. 15 Anerkennung – Zuständigkeit
 
@@ -158,7 +154,7 @@ beschliesst:
 
 <sup>1</sup> Ebenfalls unentgeltlich sind für Schülerinnen und Schüler die Transporte von einem Unterrichtsort zum anderen während der Unterrichtszeit, namentlich zum Unterricht in Turnen und Sport, gestalterischen Aktivitäten und Religion.
 
-<sup>2</sup> Die Unentgeltlichkeit erstreckt sich nicht auf schulische Aktivitäten nach Artikel 9, auf fakultative Aktivitäten sowie auf die ausserschulische Betreuung.
+<sup>2</sup> Die Unentgeltlichkeit erstreckt sich nicht auf freiwillige Aktivitäten nach Artikel 10 Abs. 4 des Schulgesetzes, auf kostenpflichtige Aktivitäten, die im Rahmen einer Projektwoche mit frei wählbaren Angeboten nach Artikel 10 Abs. 5 des Schulgesetzes angeboten werden, und auf die ausserschulische Betreuung.
 
 <sup>3</sup> Die Bestimmungen zur Förderung der Partnersprache sowie über die Unterstützungsmassnahmen bleiben vorbehalten.
 
@@ -230,11 +226,11 @@ beschliesst:
 
 <sup>1</sup> Um die Kenntnisse und Fertigkeiten der Schülerinnen und Schüler in der Partnersprache zu verbessern und zu festigen, können die Lehrpersonen Sprachaustausche in unterschiedlicher Form je nach Alter der Schülerinnen und Schüler organisieren. Der Austausch kann mit einer Schule des anderssprachigen Teils des Kantons oder der Schweiz oder aber im Ausland erfolgen.
 
-<sup>2</sup> Erfolgt der Sprachaustausch in Form eines Aufenthalts, mit oder ohne Übernachtungen, darf die Aufenthaltsdauer nicht länger als zehn Schultage pro Schuljahr betragen. Die damit verbundenen Kosten, insbesondere die Verpflegungs- und Transportkosten, tragen die Eltern.
+<sup>2</sup> Erfolgt der Sprachaustausch in Form eines Aufenthalts, mit oder ohne Übernachtungen, so darf die Aufenthaltsdauer nicht länger als zehn Schultage pro Schuljahr betragen.
 
 <sup>3</sup> Die Schulleitung genehmigt die Sprachaufenthalte.
 
-<sup>4</sup> Finden die Sprachaufenthalte in der Schweiz statt, so sind sie für die Schülerinnen und Schüler obligatorisch.
+<sup>4</sup> Finden die Sprachaufenthalte in der Schweiz statt, so sind sie für die Schülerinnen und Schüler obligatorisch und unentgeltlich. Die Eltern tragen einzig die Verpflegungskosten innerhalb der vom Staatsrat gesetzten Grenzen.
 
 ###### Art. 24 Unterrichtsformen für die Partnersprache (Art. 12 Abs. 2 SchG) – 12. partnersprachliches Schuljahr
 
@@ -315,7 +311,7 @@ beschliesst:
 - e) 5H –8H: 28 Lektionen;
 - f) 9H –11H: 32 bis 34 Lektionen, einschliesslich Wahlfächer.
 
-<sup>2</sup> In der 1H und 2H haben die Schülerinnen und Schüler 8 bis 10 gemeinsame Lektionen.
+<sup>2</sup> In der 1H und 2H haben die Schülerinnen und Schüler 8 bis 10 gemeinsame Unterrichtslektionen. Diese Regel gilt jedoch nicht für Klassen, in denen Schülerinnen und Schüler des ersten Zyklus (1–4H) im Sinne von Artikel 21 gemeinsam unterrichtet werden.
 
 <sup>3</sup> Halbe Lektionen sind möglich.
 
@@ -341,17 +337,19 @@ beschliesst:
 
 <sup>4</sup> Gibt es Vakanzen im Stundenplan, so bleiben die Schülerinnen und Schüler unter der Verantwortung und Aufsicht der Schule.
 
-###### Art. 33 Schulische Aktivitäten
+###### Art. 33 Schulische Aktivitäten (Art. 10 Abs. 2–6 SchG)
 
 <sup>1</sup> Der Unterricht kann namentlich in Form von Schulausflügen, Schulreisen, Landschulwochen, Projektwochen, Studienreisen, Schullagern, Sport- oder Kulturtagen durchgeführt werden, jedoch pro Schuljahr höchstens während 10 Tagen. Diese Aktivitäten müssen Ziele verfolgen, die einen Bezug zu den Lehrplänen aufweisen.
 
-<sup>2</sup> Für die schulischen Aktivitäten stellen die Schulleitungen den Gemeinden vorab ein Finanzierungsgesuch.
+<sup>2</sup> Für die schulischen Aktivitäten stellen die Schulleitungen den Gemeinden im Rahmen der Erstellung der Gemeindevoranschläge vorab ein Finanzierungsgesuch. Die Modalitäten des Gesuchs werden von den Gemeinden festgelegt.
 
 <sup>3</sup> Die Lehrperson informiert die Schulleitung über die Organisation einer Aktivität. Besondere Aufmerksamkeit wird dabei dem Betreuungsverhältnis und der Sicherheit der Schülerinnen und Schüler geschenkt.
 
 <sup>4</sup> Der Elternrat und/oder die Eltern werden über die schulischen Aktivitäten informiert. Für Aktivitäten, die im Ausland stattfinden, ist die Zustimmung der Eltern erforderlich.
 
-<sup>5</sup> Alle Schülerinnen und Schüler nehmen an den schulischen Aktivitäten teil, ausser eine Schülerin oder ein Schüler verfügt über eine individuelle Dispens der Schulleitung aus stichhaltigen Gründen. Die dispensierte Schülerin oder der dispensierte Schüler bleibt, ausser im Fall einer Krankheit oder eines Unfalls, unter der Verantwortung und Aufsicht der Schule. Die Kosten und die Organisation eines allfälligen Schülertransports für einen Wechsel der Schule werden von den Eltern übernommen.
+<sup>5</sup> Alle Schülerinnen und Schüler nehmen an den schulischen Aktivitäten teil, ausser eine Schülerin oder ein Schüler verfügt über eine individuelle Dispens der Schulleitung aus stichhaltigen Gründen. Die dispensierte Schülerin oder der dispensierte Schüler bleibt, ausser im Fall von Krankheit oder Unfall, unter der Verantwortung und Aufsicht der Schule
+
+<sup>6</sup> Die Direktion kann Richtlinien zu den schulischen Aktivitäten erlassen oder Empfehlungen dazu abgeben.
 
 ###### Art. 34 Freifächer an der Orientierungsschule
 
@@ -365,7 +363,7 @@ beschliesst:
 
 - a) 1H: 4 bis 5 freie Wochenhalbtage;
 - b) 2H: 2 bis 3 freie Wochenhalbtage;
-- c) 3H: 1 bis 2 freie Halbtage, wobei jeweils ein Teil der Klasse einen Halbtag pro Woche alternierend schulfrei hat;
+- c) 3H: 1 bis 2 freie Halbtage pro Woche, wobei jeweils ein Teil der Klasse alternierend schulfrei hat;
 - d) 4H: 1 freier Halbtag pro Woche, wobei jeweils ein Teil der Klasse alternierend schulfrei hat.
 
 <sup>2</sup> Bei einer Woche mit einem Feiertag oder einem schulfreien Tag wird der wöchentliche Plan für den alternierenden Unterricht unverändert beibehalten.
@@ -403,7 +401,19 @@ beschliesst:
 
 <sup>4</sup> Die Eltern tragen die Verantwortung für die Urlaube, die sie für ihre Kinder beantragen, und sorgen dafür, dass die Lernprogramme weitergeführt werden. Auf Verlangen der Schule holen die Schülerinnen und Schüler den Stoff und die verpassten Prüfungen nach. Überlagert sich der Urlaub mit einer ordentlichen Prüfungsperiode, so müssen besondere Massnahmen getroffen werden.
 
-<sup>5</sup> Über Urlaube von vier Wochen oder länger entscheidet die Direktion.
+<sup>5</sup> Die Schulleitungen sind für Entscheide über einen Urlaub von bis zu vier Wochen oder 20 Tagen pro Schuljahr zuständig. Über längere Urlaube entscheidet die Direktion.
+
+###### Art. 38a Vorübergehender Besuch einer Schule im Ausland
+
+<sup>1</sup> Der vorübergehende Besuch einer Schule im Ausland wird von der Direktion anerkannt, wenn:
+
+- a) seine Dauer mindestens ein volles Schulsemester beträgt;
+- b) mit der erteilten Ausbildung die Ziele der geltenden Lehrpläne erfüllt werden können;
+- c) nach der Rückkehr eine Bescheinigung über den regelmässigen Unterrichtsbesuch und ein Zeugnis ausgestellt werden.
+
+<sup>2</sup> Teilsemester werden nicht anerkannt.
+
+<sup>3</sup> Im Falle einer Nichtanerkennung wird das Schuljahr der Schülerin oder des Schülers weder validiert noch angerechnet.
 
 ###### Art. 39 Unvorhergesehene Abwesenheit
 
@@ -418,6 +428,12 @@ beschliesst:
 <sup>5</sup> Bei Absenzen aus anderen Gründen können andere schriftliche Bescheinigungen verlangt werden.
 
 <sup>6</sup> Auf Verlangen der Schule holen die Schülerinnen und Schüler den Stoff und die verpassten Prüfungen nach. Überlagert sich die Abwesenheit mit einer ordentlichen Prüfungsperiode, müssen besondere Massnahmen getroffen werden.
+
+###### Art. 39a Wiederholte oder längere Absenzen
+
+<sup>1</sup> Wenn die Absenzen einer Schülerin oder eines Schülers, unabhängig von der Begründung, so zahlreich sind, dass man nicht annehmen kann, dass sie oder er den Unterricht regelmässig besucht hat, insbesondere wenn die Abwesenheit mehr als 60 aufeinanderfolgende oder nicht aufeinanderfolgende Schultage gedauert hat, kann die Schulleitung nach Rücksprache mit den betreffenden Lehrpersonen beschliessen, das Schuljahr nicht zu validieren. Dieses wird nicht angerechnet.
+
+<sup>2</sup> Diese Massnahme kann während der obligatorischen Schulzeit nur einmal verfügt werden.
 
 ###### Art. 40 Absenzen auf Veranlassung der Eltern (Art. 32 SchG)
 
@@ -455,7 +471,7 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler der 1H und 2H werden in einer einzigen Klasse gemeinsam unterrichtet.
 
-<sup>2</sup> Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von Artikel 50 Abs. 3 des Schulgesetzes wird wie folgt bestimmt:
+<sup>2</sup> Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von Artikel 50 Abs. 3 des Schulgesetzes wird auf der Grundlage der Gesamtzahl der Schülerinnen und Schüler der 1H und 2H wie folgt bestimmt:
 
 | Anzahl Schüler/innen | Anzahl Klassen |
 |---|---|
@@ -527,7 +543,13 @@ beschliesst:
 
 <sup>4</sup> Übertrifft eine Klasse die Grenze von 26 Schülerinnen und Schülern, so müssen sämtliche Möglichkeiten zur Klassenorganisation innerhalb einer Schule vom Schulinspektorat geprüft werden. Namentlich kann das Schulinspektorat einer Klasse pädagogischen Stützunterricht gewähren.
 
-<sup>5</sup> Eine Förderklasse im Sinne von Artikel 86 Abs. 3 zählt mindestens 6 und höchstens 11 Schülerinnen und Schüler.
+<sup>5</sup> Eine Förderklasse im Sinne von Artikel 86 Abs. 3 zählt mindestens 6 und höchstens 11 Schülerinnen und Schüler. Die Anzahl Klassen wird wie folgt bestimmt:
+
+| Anzahl Schüler/innen | Anzahl Klassen |
+|---|---|
+| 6 bis 11 Schüler/innen | 1 Klasse |
+| 12 bis 22 Schüler/innen | 2 Klassen |
+| ... |  |
 
 ###### Art. 46 Klassenbestände (Art. 26 und 27 SchG) – Primarschule c) Kommission für Schülerbestände in der Primarschule
 
@@ -547,13 +569,40 @@ beschliesst:
 
 ###### Art. 48 Klassenbestände (Art. 26 und 27 SchG) – Orientierungsschule a) Bestände nach Klassentypus
 
-<sup>1</sup> Eine Progymnasialklasse zählt mindestens 15 und höchstens 29 Schülerinnen und Schüler.
+<sup>1</sup> Eine Progymnasialklasse zählt mindestens 15 und höchstens 29 Schülerinnen und Schüler. Die Anzahl Klassen wird wie folgt bestimmt:
 
-<sup>2</sup> Eine Sekundarklasse zählt mindestens 14 und höchstens 27 Schülerinnen und Schüler.
+| Anzahl Schüler/innen | Anzahl Klassen |
+|---|---|
+| 15 bis 29 Schüler/innen | 1 Klasse |
+| 30 bis 58 Schüler/innen | 2 Klassen |
+| 59 bis 87 Schüler/innen | 3 Klassen |
+| ... |  |
 
-<sup>3</sup> Eine Realklasse zählt mindestens 11 und höchstens 21 Schülerinnen und Schüler.
+<sup>2</sup> Eine Sekundarklasse zählt mindestens 14 und höchstens 27 Schülerinnen und Schüler. Die Anzahl Klassen wird wie folgt bestimmt:
 
-<sup>4</sup> Eine Förderklasse im Sinne von Artikel 86 Abs. 3 zählt mindestens 6 und höchstens 11 Schülerinnen und Schüler.
+| Anzahl Schüler/innen | Anzahl Klassen |
+|---|---|
+| 14 bis 27 Schüler/innen | 1 Klasse |
+| 28 bis 54 Schüler/innen | 2 Klassen |
+| 55 bis 81 Schüler/innen | 3 Klassen |
+| ... |  |
+
+<sup>3</sup> Eine Realklasse zählt mindestens 11 und höchstens 21 Schülerinnen und Schüler. Die Anzahl Klassen wird wie folgt bestimmt:
+
+| Anzahl Schüler/innen | Anzahl Klassen |
+|---|---|
+| 11 bis 21 Schüler/innen | 1 Klasse |
+| 22 bis 42 Schüler/innen | 2 Klassen |
+| 43 bis 63 Schülere/innen | 3 Klassen |
+| ... |  |
+
+<sup>4</sup> Eine Förderklasse im Sinne von Artikel 86 Abs. 3 zählt mindestens 6 und höchstens 11 Schülerinnen und Schüler. Die Anzahl Klassen wird wie folgt bestimmt:
+
+| Anzahl Schüler/innen | Anzahl Klassen |
+|---|---|
+| 6 bis 11 Schüler/innen | 1 Klasse |
+| 12 bis 22 Schüler/innen | 2 Klassen |
+| ... |  |
 
 <sup>5</sup> Jede Schülerin und jeder Schüler, die oder der in eine Regelklasse integriert ist und verstärkte sonderpädagogische Massnahmen erhält, wird im Schulkreis oder in der Schule dreifach gezählt.
 
@@ -573,7 +622,7 @@ beschliesst:
 
 <sup>1</sup> Die Direktion kann bei Klassen ab 16 Schülerinnen und Schüler für den Unterricht in gestalterischen Fächern und in der Hauswirtschaft Stützunterricht gewähren oder die Klasse aufteilen.
 
-<sup>2</sup> Informatik kann ab 24 Schülerinnen und Schülern oder in Realklassen ab 20 Schülerinnen und Schülern in Halbklassen unterrichtet werden.
+<sup>2</sup> …
 
 ###### Art. 52 Aufgaben der Gemeinden
 
@@ -714,7 +763,7 @@ beschliesst:
 - a) von ihr oder ihm verlangen, den Schaden zu beheben;
 - b) ihr oder ihm eine zusätzliche Arbeit zuhause oder in der Schule auferlegen;
 - c) sie oder ihn Schüler vorübergehend aus dem Schulzimmer weisen;
-- d) ihr oder ihm eine erzieherische Aufgabe geben, die während oder ausserhalb der Schulzeit zu erledigen ist und höchstens zwei Stunden dauert.
+- d) ihr oder ihm eine erzieherische Aufgabe geben, die während oder ausserhalb der Schulzeit zu erledigen ist und pro Verstoss höchstens zwei Stunden dauert.
 
 <sup>3</sup> Die erzieherischen Massnahmen können kumuliert werden.
 
@@ -729,7 +778,7 @@ beschliesst:
 <sup>1</sup> Die Schulleitung ist für folgende Disziplinarmassnahmen zuständig:
 
 - a) Verweis;
-- b) erzieherische Aufgabe im Umfang von höchstens 18 Stunden pro Verstoss, die während oder ausserhalb der Schulzeit ausgeführt werden muss;
+- b) erzieherische Aufgabe im Umfang von drei bis achtzehn Stunden pro Verstoss, die während oder ausserhalb der Schulzeit ausgeführt werden muss.
 - c) Wegweisung oder Ausschluss von einer schulischen Aktivität im Sinne von Artikel 33;
 - d) teilweiser oder vollständiger Ausschluss vom Unterricht für höchstens zwei Wochen pro Schuljahr.
 
@@ -817,7 +866,7 @@ beschliesst:
 
 <sup>4</sup> Die überfachlichen Kompetenzen werden durch Beurteilungen bewertet.
 
-<sup>5</sup> Die Bedeutung der Beurteilungen und der Noten wird in den Richtlinien der Direktion zum Schulzeugnis erläutert.
+<sup>5</sup> Die Bedeutung der Beurteilungen und der Noten wird in Richtlinien der Direktion erläutert.
 
 ###### Art. 76 Referenztests (Art. 37 Abs. 2 SchG)
 
@@ -916,7 +965,7 @@ beschliesst:
 
 <sup>1</sup> Der Schülerin oder dem Schüler können niederschwellige sonderpädagogische Massnahmen gewährt werden, wenn ihre oder seine Schwierigkeiten auf besondere, von einer Fachperson, die von der Direktion anerkannt ist, bescheinigte Lern- oder Entwicklungsauffälligkeiten zurückzuführen sind und/oder sie oder er die Grundansprüche der Lehrpläne nicht oder nur teilweise erreicht.
 
-<sup>2</sup> Der Schülerin oder dem Schüler können individuelle Lernziele vorgegeben werden. Diese werden von den in den Lehrplänen festgelegten Zielen abgeleitet. Sie berücksichtigen die Bedürfnisse und Fähigkeiten der Schülerin oder des Schülers. Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Programm festgelegten Lernziele.
+<sup>2</sup> Der Schülerin oder dem Schüler können individuelle Lernziele vorgegeben werden. Diese werden von den in den Lehrplänen festgelegten Zielen abgeleitet. Sie berücksichtigen die Bedürfnisse und Fähigkeiten der Schülerin oder des Schülers. Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Förderplan festgelegten Lernziele.
 
 <sup>3</sup> Die niederschwelligen sonderpädagogischen Massnahmen können individuell, in kleinen Gruppen oder in einer Förderklasse gewährt werden. Im letztgenannten Fall ist die Zustimmung des Schulinspektorats erforderlich. Die Schülerinnen und Schüler sind so oft als möglich in den Unterricht und die Aktivitäten der Regelklassen einzubeziehen.
 
@@ -944,11 +993,11 @@ beschliesst:
 
 <sup>3</sup> Diese Massnahmen zum Nachteilsausgleich müssen dem Grundsatz der Verhältnismässigkeit entsprechen.
 
-###### Art. 90 Hochbegabte Schülerinnen und Schüler – Individuelles Lernprogramm
+###### Art. 90 Hochbegabte Schülerinnen und Schüler – Individueller Förderplan
 
-<sup>1</sup> Einer Schülerin oder einem Schüler, die oder der von einer von der Direktion anerkannten Fachperson als hochbegabt eingestuft wird, kann ein individuelles Lernprogramm mit differenzierten Lernzielen angeboten werden.
+<sup>1</sup> Einer Schülerin oder einem Schüler, die oder der von einer von der Direktion anerkannten Fachperson als hochbegabt eingestuft wird, kann ein individueller Förderplan mit differenzierten Lernzielen angeboten werden.
 
-<sup>2</sup> Die individuellen Lernziele nach Vorgabe der im Lehrplan festgelegten Ziele tragen den Bedürfnissen und Fähigkeiten der Schülerin oder des Schülers Rechnung. Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Programm festgelegten Lernziele.
+<sup>2</sup> Die individuellen Lernziele nach Vorgabe der im Lehrplan festgelegten Ziele tragen den Bedürfnissen und Fähigkeiten der Schülerin oder des Schülers Rechnung. Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Förderplan festgelegten Ziele.
 
 <sup>3</sup> Mit Zustimmung des Schulinspektorats können die Schulleitungen hochbegabte Schülerinnen und Schüler an einem gemeinsamen Unterrichtsort zusammenziehen, jedoch höchstens an einem Halbtag pro Woche. Wer sich für dieses Angebot anmeldet, ist verpflichtet, dieses während des ganzen Schuljahrs zu besuchen. Nur aus zwingenden Gründen ist es einer Schülerin oder einem Schüler gestattet, die Teilnahme abzubrechen.
 
@@ -1018,19 +1067,19 @@ beschliesst:
 
 <sup>2</sup> Die Relaisklasse ist eine Tagesstruktur, deren Zweck darin besteht, die Schülerin oder den Schüler dazu zu bringen, ihre oder seine Einstellungen und ihr oder sein Verhalten zu reflektieren und zu ändern, damit eine Reintegration in die Regelklasse gelingt oder sie oder er im letzten obligatorischen Schuljahr eine berufsvorbereitende Ausbildung anstreben kann. Die Beschulung in einer Relaisklasse ist auf vier Monate beschränkt und kann pro Schuljahr einmal verlängert werden.
 
-<sup>3</sup> Das individuelle Programm stützt sich auf einen pädagogischen und erzieherischen Ansatz, der es der Schülerin oder dem Schüler erlaubt, die grundlegenden Lernziele der Lehrpläne weiterzuverfolgen und gleichzeitig eine Selbstreflexion vorzunehmen. Berufsvorbereitende, dem Alter der Schülerin oder des Schülers angepasste praktische Unterrichtsinhalte ergänzen das Programm der Relaisklasse.
+<sup>3</sup> Der individuelle Förderplan stützt sich auf einen pädagogischen und erzieherischen Ansatz, der es der Schülerin oder dem Schüler erlaubt, die grundlegenden Lernziele der Lehrpläne weiterzuverfolgen und gleichzeitig eine Selbstreflexion vorzunehmen. Berufsvorbereitende, dem Alter der Schülerin oder des Schülers angepasste praktische Unterrichtsinhalte ergänzen das Programm der Relaisklasse.
 
-<sup>4</sup> Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Lernprogramm festgelegten Lernziele.
+<sup>4</sup> Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Förderplan festgelegten Lernziele.
 
 <sup>5</sup> Die Kosten und die Organisation der Schülertransporte übernehmen die Gemeinden des Schulkreises, in dem die Schülerin oder der Schüler ihren oder seinen Wohnsitz oder ständigen Aufenthaltsort hat. Die Verpflegungskosten tragen die Eltern.
 
 <sup>6</sup> Die Relaisklassen werden von sozialpädagogischen Fachpersonen geführt, die von der Direktion angestellt werden und der Gesetzgebung über das Staatspersonal unterstehen. Die Relaisklassen sind Bestandteil der obligatorischen Schule und unterstehen den Ämtern für obligatorischen Unterricht, die ihre Organisation und Aufgaben festlegen.
 
-###### Art. 98 Schülerinnen und Schüler mit ungenügenden Schulleistungen und ohne Anschlusslösung – Berufsvorbereitendes Programm
+###### Art. 98 Schülerinnen und Schüler mit ungenügenden Schulleistungen und ohne Anschlusslösung – Berufsvorbereitender Förderplan
 
-<sup>1</sup> Der Schülerin oder dem Schüler mit ungenügenden Schulleistungen und ohne Anschlusslösung im letzten obligatorischen Schuljahr kann ein individuelles Programm angeboten werden, das ihr oder ihm ermöglicht, nützliche Ziele für eine berufliche Grundausbildung zu erreichen.
+<sup>1</sup> Der Schülerin oder dem Schüler mit ungenügenden Schulleistungen und ohne Anschlusslösung im letzten obligatorischen Schuljahr kann ein individueller Förderplan angeboten werden, der es ihr oder ihm ermöglicht, nützliche Ziele für eine berufliche Grundausbildung zu erreichen.
 
-<sup>2</sup> Die individuellen Lernziele nach Vorgabe der im Lehrplan festgelegten Ziele tragen den Bedürfnissen und Fähigkeiten der Schülerin oder des Schülers Rechnung. Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Programm festgelegten Lernziele.
+<sup>2</sup> Die individuellen Lernziele nach Vorgabe der im Lehrplan festgelegten Ziele tragen den Bedürfnissen und Fähigkeiten der Schülerin oder des Schülers Rechnung. Die Beurteilung der Schulleistungen bezieht sich auf die im individuellen Förderplan festgelegten Ziele.
 
 <sup>3</sup> Mit Zustimmung des Schulinspektorats können die Schulleitungen Schülerinnen und Schüler mit ungenügenden Schulleistungen und ohne Anschlusslösung, während höchstens eines Halbtags pro Woche zusammenziehen.
 
@@ -1058,7 +1107,7 @@ beschliesst:
 
 ###### Art. 102 Meldung von Schülerinnen und Schülern an die Kinderschutzbehörde
 
-<sup>1</sup> In Anwendung der Gesetzgebung über den Kindesschutz sowie Artikel 364 des Schweizerischen Strafgesetzbuchs informieren die Lehrpersonen und die sozialpädagogischen Fachpersonen die Schulleitung, wenn es scheint, dass eine Schülerin oder ein Schüler Hilfe benötigt. Die Schulleitung meldet den Fall der Kinderschutzbehörde und informiert das Schulinspektorat.
+<sup>1</sup> In Anwendung der Gesetzgebung über den Kindesschutz informieren die Lehrpersonen und die sozialpädagogischen Fachpersonen die Schulleitung, wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische oder sexuelle Integrität der Schülerin oder des Schülers gefährdet ist. Die Schulleitung meldet den Fall der Kindesschutzbehörde und informiert das Schulinspektorat.
 
 ## 4.4 Bearbeiten von Personendaten der Schülerinnen und Schüler (Art. 43 SchG)
 
@@ -1102,7 +1151,7 @@ beschliesst:
 
 <sup>1</sup> Um die Qualität der Übertrittsentscheide sicherzustellen (Art. 80), können die Schulzeugnisse der Schülerinnen und Schüler am Ende des ersten oder zweiten Semesters an der Orientierungsschule den betroffenen Primarschulleitungen bekanntgegeben werden.
 
-<sup>2</sup> Die Schulleitungen übermitteln den anerkannten Kirchen und Religionsgemeinschaften die Namen der Schülerinnen und Schüler, die am konfessionellen Religionsunterricht teilnehmen. Sie geben dabei auch die Klasse und die Klassenlehrperson an.
+<sup>2</sup> Die Schulleitungen übermitteln den anerkannten Kirchen und Religionsgemeinschaften die Namen der Schülerinnen und Schüler, die am konfessionellen Religionsunterricht teilnehmen, und geben dabei auch die Anschrift der Eltern, die Klasse und die Klassenlehrperson an.
 
 <sup>3</sup> Wechseln die Schülerinnen und Schüler von der obligatorischen Schule in die Sekundarstufe 2, so werden die für den Übertritt notwendigen Personendaten von einer Schuldirektion zur anderen übermittelt.
 
@@ -1114,11 +1163,13 @@ beschliesst:
 
 ###### Art. 108 Aufbewahrung, Archivierung und Vernichtung der Daten
 
-<sup>1</sup> Mit Ausnahme der Personen- und Schullaufbahndaten der Schülerin oder des Schülers (Art. 103 Abs. 1 Bst. a–f), die für eine Dauer von 50 Jahren aufbewahrt werden, vernichtet die Schulleitung nach Schulaustritt alle Personendaten.
+<sup>1</sup> Mit Ausnahme der Personen- und Schullaufbahndaten der Schülerin oder des Schülers (Art. 103 Abs. 1 Bst. a und f), die für eine Dauer von fünfzig Jahren aufbewahrt werden, vernichtet die Schulleitung nach Schulaustritt alle Personendaten, unabhängig davon, ob diese in Datenbanken und Schülerdateien oder in Papierform vorhanden sind.
 
 <sup>2</sup> Nach Ablauf der oben genannten Frist werden die aufbewahrten Daten gemäss den ordentlichen Regeln dem Staatsarchiv zur Archivierung angeboten.
 
 <sup>3</sup> Nicht archivierungswürdige Daten werden so vernichtet, dass ihre Wiederherstellung nicht mehr möglich ist.
+
+<sup>4</sup> Bei Bedarf kann die Direktion Richtlinien für die Archivierung erlassen.
 
 ###### Art. 109 Website der Schulen
 
@@ -1238,7 +1289,7 @@ beschliesst:
 
 ###### Art. 127 Hausaufgabenbetreuung
 
-<sup>1</sup> Bei nachgewiesenem Bedarf können die Gemeinden eine Hausaufgabenbetreuung an der Schule anbieten.
+<sup>1</sup> Wird ein entsprechender Bedarf festgestellt, so können die Gemeinden eine Hausaufgabenbetreuung anbieten.
 
 <sup>2</sup> Für dieses Angebot kann von den Eltern eine finanzielle Beteiligung verlangt werden. Die Gemeinden legen gegebenenfalls im Gemeindeschulreglement den Höchstbetrag fest, der den Eltern in Rechnung gestellt werden darf.
 
@@ -1356,9 +1407,9 @@ beschliesst:
 
 ###### Art. 139 Bewilligung (Art. 76 SchG)
 
-<sup>1</sup> Für die Erteilung der Bewilligung zur Eröffnung einer Privatschule ist ein Gesuch mit namentlich folgenden Unterlagen einzureichen:
+<sup>1</sup> Für die Erteilung der Bewilligung zur Eröffnung einer Privatschule ist bis 31. Dezember für das folgende Schuljahr ein Gesuch einzureichen. Dem Gesuch müssen namentlich folgende Unterlagen beigelegt werden:
 
-- a) die Liste der Mitglieder der Schulleitung und der Lehrpersonen mit Lebenslauf und erworbenen Ausbildungsabschlüssen sowie ein Auszug aus dem Strafregister für jede einzelne Person;
+- a) die Liste der Mitglieder der Schulleitung und der Lehrpersonen mit Lebenslauf und erworbenen Ausbildungsabschlüssen, ein Strafregisterauszug und ein Sonderprivatauszug aus dem Strafregister für jede einzelne Person;
 - b) die Rechtsform und die Bezeichnung der Schule;
 - c) die betreffenden Schuljahre;
 - d) die Beschreibung der Schulräume und Schulanlagen;
@@ -1538,17 +1589,143 @@ beschliesst:
 | 19.04.2016 | Art. 15 | eingefügt | 01.08.2018 | 2016_061 |
 | 19.04.2016 | Art. 16 | eingefügt | 01.08.2018 | 2016_061 |
 | 18.12.2018 | Art. 157 Abs. 1 | geändert | 01.01.2019 | 2018_127 |
+| 24.09.2019 | Art. 5 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 6 | Titel geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 6 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 9 | Titel geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 9 Abs. 1 | aufgehoben | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 9 Abs. 2 | aufgehoben | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 14 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 17 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 23 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 23 Abs. 4 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 30 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 33 | Titel geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 33 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 33 Abs. 5 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 33 Abs. 6 | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 35 Abs. 1, c) | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 38 Abs. 5 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 38a | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 39a | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 44 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 45 Abs. 5 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 45 Abs. 5, Tabelle, "6 bis 11 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 45 Abs. 5, Tabelle, "12 bis 22 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 45 Abs. 5, Tabelle, "..." | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 1, Tabelle, "15 bis 29 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 1, Tabelle, "30 bis 58 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 1, Tabelle, "59 bis 87 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 1, Tabelle, "..." | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 2, Tabelle, "14 bis 27 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 2, Tabelle, "28 bis 54 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 2, Tabelle, "55 bis 81 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 2, Tabelle, "..." | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 3 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 3, Tabelle, "11 bis 21 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 3, Tabelle, "22 bis 42 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 3, Tabelle, "43 bis 63 Schülere/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 3, Tabelle, "..." | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 4 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 4, Tabelle, "6 bis 11 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 4, Tabelle, "12 bis 22 Schüler/innen" | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 48 Abs. 4, Tabelle, "..." | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 51 Abs. 2 | aufgehoben | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 67 Abs. 2, d) | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 68 Abs. 1, b) | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 75 Abs. 5 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 86 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 90 | Titel geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 90 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 90 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 97 Abs. 3 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 97 Abs. 4 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 98 | Titel geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 98 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 98 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 102 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 106 Abs. 2 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 108 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 108 Abs. 4 | eingefügt | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 127 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 139 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
+| 24.09.2019 | Art. 139 Abs. 1, a) | geändert | 01.08.2019 | 2019_075 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.04.2016 | 01.08.2016 | 2016_061 |
+| Art. 5 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 6 | Titel geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 6 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 9 | Titel geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 9 Abs. 1 | aufgehoben | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 9 Abs. 2 | aufgehoben | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 10 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 11 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 12 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 13 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 14 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
+| Art. 14 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 15 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 16 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
+| Art. 17 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 23 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 23 Abs. 4 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 30 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 | Titel geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 Abs. 5 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 33 Abs. 6 | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 35 Abs. 1, c) | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 38 Abs. 5 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 38a | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 39a | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 44 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 45 Abs. 5 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 45 Abs. 5, Tabelle, "6 bis 11 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 45 Abs. 5, Tabelle, "12 bis 22 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 45 Abs. 5, Tabelle, "..." | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 1, Tabelle, "15 bis 29 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 1, Tabelle, "30 bis 58 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 1, Tabelle, "59 bis 87 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 1, Tabelle, "..." | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 2, Tabelle, "14 bis 27 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 2, Tabelle, "28 bis 54 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 2, Tabelle, "55 bis 81 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 2, Tabelle, "..." | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 3 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 3, Tabelle, "11 bis 21 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 3, Tabelle, "22 bis 42 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 3, Tabelle, "43 bis 63 Schülere/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 3, Tabelle, "..." | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 4 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 4, Tabelle, "6 bis 11 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 4, Tabelle, "12 bis 22 Schüler/innen" | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 48 Abs. 4, Tabelle, "..." | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 51 Abs. 2 | aufgehoben | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 67 Abs. 2, d) | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 68 Abs. 1, b) | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 75 Abs. 5 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 86 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 90 | Titel geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 90 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 90 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 97 Abs. 3 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 97 Abs. 4 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 98 | Titel geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 98 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 98 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 102 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 106 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 108 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 108 Abs. 4 | eingefügt | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 127 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 139 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 139 Abs. 1, a) | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 157 Abs. 1 | geändert | 18.12.2018 | 01.01.2019 | 2018_127 |
