@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/412.105-103.html"
+version: "2019-08-01"
+source: "https://zh.odat.ch/cc/412.105-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -66,21 +66,39 @@ Führt eine Gemeinde Jahreskurse gemäss § 8 VSG[^2], leistet der Kanton Kosten
 - a. Fr. 10 000 für jede Schule mit einem Anteil Fremdsprachiger von mindestens 40% und
 - b. Fr. 1800 für jede Klasse in Schulen mit einem Anteil Fremdsprachiger von 40 bis 60% oder Fr. 2400 für jede Klasse in Schulen mit einem Anteil Fremdsprachiger von mehr als 60%.
 
-<sup>2</sup> Die Kostenanteile sind ausschliesslich für Angebote gemäss § 20 der Volksschulverordnung[^9] zu verwenden.
+<sup>2</sup> Die Kostenanteile sind ausschliesslich für Angebote gemäss § 20 der Volksschulverordnung vom 28. Juni 2006[^9] zu verwenden.[^10]
 
 <sup>3</sup> Sind die Voraussetzungen für die Beitragsberechtigung erfüllt, werden die Kostenanteile für zwei Schuljahre ausgerichtet.
 
-###### § 16 Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende
+###### § 16[^10] Kostenanteile an die Schulung in Aufnahmeklassen Asyl – a. Grundsatz
 
-<sup>1</sup> Der Kanton trägt die Kosten für den Lohn, die berufliche Vorsorge und die Versicherung von Lehrpersonen, die vom Volkschulamt bewilligte Aufnahmeklassen für Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende unterrichten.[^4]
+<sup>1</sup> Der Kanton richtet Kostenanteile an die Schulung in Aufnahmeklassen Asyl aus. Beitragsberechtigte Kosten pro bewilligte Aufnahmeklasse Asyl gemäss § 16 a Abs. 4 der Verordnung über die sonderpädagogischen Massnahmen vom 11. Juli 2007[^11] sind:
 
-<sup>2</sup> Der Kanton leistet überdies jährlich pauschale Kostenanteile von Fr. 360 pro Schülerin oder Schüler.
+- a. die Lohnkosten für das Lehrpersonal, höchstens bis zu demjenigen Lohn, der ausgerichtet würde, wenn die Lehrperson dem Lehrpersonalgesetz[^6] unterstehen würde,
+- b. die Lohnkosten für die Schulleitung im Umfang von 4 Stellenprozenten und für die Schulverwaltungsassistenz im Umfang von 1,75 Stellenprozenten.
 
-<sup>3</sup> ...[^10]
+<sup>2</sup> Bei Schulen, die regelmässig mindestens vier Aufnahmeklassen Asyl führen, sind zusätzlich die Lohnkosten für 20 Stellenprozente der Schulleitung beitragsberechtigt.
 
-<sup>4</sup> Treten Schülerinnen oder Schüler während eines Schuljahres ein oder aus, leistet der Kanton die Kostenanteile anteilmässig.
+<sup>3</sup> Der Kanton leistet überdies jährlich pauschale Kostenanteile von Fr. 720 pro Schülerin oder Schüler. Treten Schülerinnen oder Schüler während eines Schuljahres ein oder aus, leistet der Kanton die Kostenanteile anteilmässig.
 
-###### § 16b[^11] Kostenanteile an die Schulung ausserhalb von Aufnahmeklassen Asyl
+<sup>4</sup> Er übernimmt bei einer Spitalschulung die Versorgertaxe gemäss § 10 der Spitalschulverordnung vom 28. August 2013[^12].
+
+###### § 16a[^13] b. zusätzliche Kostenanteile
+
+<sup>1</sup> Der Kanton richtet zudem im Einzelfall auf Gesuch der Gemeinde zusätzliche Kostenanteile aus, wenn
+
+- a. die Kosten für die Gewährung eines ausreichenden Grundschulunterrichts in einer Aufnahmeklasse Asyl notwendig sind und
+- b. das Volksschulamt die Kosten vorgängig bewilligt hat.
+
+<sup>2</sup> Beitragsberechtigt sind die Kosten für
+
+- a. den Lohn einer Schulassistenz bei besonderen Verhältnissen für bis zu 50 Stellenprozente pro Aufnahmeklasse Asyl,
+- b. Sonderschulungen,
+- c. die Miete zusätzlichen Schulraums, wenn weder im Durchgangszentrum noch in der Gemeinde Schulraum zur Verfügung steht,
+- d. die Einrichtung eines neuen Klassenzimmers mit Geräten,
+- e. Weiterbildungen der Lehrpersonen, in vollem Umfang oder teilweise.
+
+###### § 16b[^14] Kostenanteile an die Schulung ausserhalb von Aufnahmeklassen Asyl
 
 <sup>1</sup> Werden Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende in der Gemeinde, aber ausserhalb von Aufnahmeklassen Asyl beschult, leistet der Kanton jährliche pauschale Kostenanteile von Fr. 8000 auf der Kindergartenstufe und Fr. 12 000 auf den übrigen Stufen.
 
@@ -122,7 +140,7 @@ Der Regierungsrat legt im Einzelfall fest:
 
 ###### § 20 Beitragsgesuche
 
-<sup>1</sup> Beitragsgesuche sind jeweils bis zum 31. Mai beim Volksschulamt einzureichen.[^4]
+<sup>1</sup> Das Volksschulamt legt den Zeitpunkt für die Einreichung der Beitragsgesuche fest.[^10]
 
 <sup>2</sup> Staatsbeiträge werden gekürzt oder verweigert, wenn das Beitragsgesuch nicht rechtzeitig eingegangen ist.
 
@@ -153,8 +171,10 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^7]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 896; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
 [^8]: Aufgehoben durch RRB vom 22. November 2017 (OS 73, 70; ABl 2017-12-01). In Kraft seit 1. August 2018.
 [^9]: LS 412.101.
-[^10]: Aufgehoben durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. Januar 2019.
-[^11]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. Januar 2019.
+[^10]: Fassung gemäss RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. August 2019.
+[^11]: LS 412.103.
 [^12]: LS 412.107.
-[^13]: LS 412.103.
-[^14]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^13]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. August 2019.
+[^14]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. Januar 2019.
+[^15]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^16]: Aufgehoben durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. Januar 2019.
