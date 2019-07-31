@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/102685/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/102690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.04.2019)
+vom 02.11.2011 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -556,12 +556,12 @@ Art. 29
 Minimal- und Maximaltarif
 1
 Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 43'000
-Franken erhoben und beträgt 0.77 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
+Franken erhoben und beträgt 0.78 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
 2
 
 Die Maximalgebühr wird ab einem massgebenden Einkommen von 160'000
 Franken erhoben und beträgt je Betreuungsstunde für Kindertagesstätten
-12.15 Franken und Tagesfamilien 9.34 Franken. *
+12.24 Franken und Tagesfamilien 9.41 Franken. *
 Art. 30
 Gebührenberechnung
 1
@@ -2007,6 +2007,8 @@ Beschluss
 13.02.2019
 13.02.2019
 13.02.2019
+09.10.2019
+09.10.2019
 
 32
 Inkrafttreten
@@ -2036,6 +2038,8 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.08.2019
+01.08.2019
 
 Element
 Art. 34g
@@ -2064,6 +2068,8 @@ Art. T4-3
 Art. T4-4
 Art. T4-5
 Anhang 1a
+Art. 29 Abs. 1
+Art. 29 Abs. 2
 
 Änderung
 eingefügt
@@ -2092,6 +2098,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 19-009
@@ -2120,6 +2128,8 @@ BAG-Fundstelle
 19-009
 19-009
 19-009
+19-053
+19-053
 
 33
 
@@ -2352,6 +2362,8 @@ Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
@@ -2391,8 +2403,6 @@ Art. 37 Abs. 2
 Art. 37 Abs. 2
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, a
-Art. 37 Abs. 2, a
-Art. 37 Abs. 2, a
 
 34
 Beschluss
@@ -2400,6 +2410,7 @@ Beschluss
 06.02.2017
 09.02.2018
 13.02.2019
+09.10.2019
 27.03.2012
 03.03.2014
 27.04.2015
@@ -2407,6 +2418,7 @@ Beschluss
 06.02.2017
 09.02.2018
 13.02.2019
+09.10.2019
 13.02.2019
 13.02.2019
 13.02.2019
@@ -2439,14 +2451,13 @@ Beschluss
 27.04.2015
 25.01.2016
 06.02.2017
-09.02.2018
-08.02.2019
 
 Inkrafttreten
 01.08.2016
 01.01.2017
 01.01.2018
 01.04.2019
+01.08.2019
 01.08.2012
 01.08.2014
 01.08.2015
@@ -2454,6 +2465,7 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.04.2019
+01.08.2019
 01.04.2019
 01.04.2019
 01.04.2019
@@ -2486,10 +2498,10 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2017
-01.01.2018
-01.01.2019
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2533,14 +2545,13 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
 16-010
 17-014
 18-017
 19-009
+19-053
 12-32
 14-33
 15-38
@@ -2548,6 +2559,7 @@ BAG-Fundstelle
 17-014
 18-017
 19-009
+19-053
 19-009
 19-009
 19-009
@@ -2580,11 +2592,11 @@ BAG-Fundstelle
 15-38
 16-010
 17-014
-18-017
-19-005
 
 35
 Element
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
@@ -2614,6 +2626,8 @@ Anhang 1a
 
 860.113
 Beschluss
+09.02.2018
+08.02.2019
 25.01.2016
 06.02.2017
 09.02.2018
@@ -2642,6 +2656,8 @@ Beschluss
 13.02.2019
 
 Inkrafttreten
+01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
@@ -2674,6 +2690,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2698,6 +2716,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+18-017
+19-005
 16-010
 17-014
 18-017
