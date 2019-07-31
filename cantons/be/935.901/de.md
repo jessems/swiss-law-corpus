@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "935.901"
-title: "Verordnung über das Prostitutionsgewerbe"
+title: "Prostitutionsgewerbeverordnung"
 lang: "de"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/133481/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/133484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23789"
 format: "pdf"
 ---
@@ -13,18 +13,19 @@ format: "pdf"
 
 935.901
 
-Verordnung
-über das Prostitutionsgewerbe (PGV)
-vom 05.12.2012 (Stand 01.11.2017)
+Prostitutionsgewerbeverordnung * (PGV)
+vom 05.12.2012 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 19 und 25 des Gesetzes vom 7. Juni 2012 über das Prostitutionsgewerbe (PGG)1),
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
+
+1 Verfahren *
 Art. 1
 Verfahren um Erteilung einer Bewilligung
 1
-Personen, die eine Tätigkeit nach Artikel 5 Absatz 1 PGG ausüben wollen, haben mindestens 60 Tage vor der geplanten Betriebseröffnung um eine Bewilligung zu ersuchen. Sie haben ein von der Bewilligungsbehörde zur Verfügung
+Personen, die eine Tätigkeit nach Artikel 5 Absatz 1 PGG ausüben wollen, haben mindestens 60 Tage vor der geplanten Betriebseröffnung um eine Bewilli gung zu ersuchen. Sie haben ein von der Bewilligungsbehörde zur Verfügung
 gestelltes Formular zu verwenden.
 2
 
@@ -42,7 +43,6 @@ c
 d
 e
 f
-
 1)
 
 Vor- und Nachname, Geschlecht, Geburtsdatum, Heimatort bzw. Staatsangehörigkeit sowie Wohnadresse,
@@ -119,6 +119,8 @@ Gebühren
 Die Gebührenerhebung der Bewilligungsbehörde gemäss Artikel 15 PGG
 richtet sich nach den Bestimmungen der Verordnung vom 22. Februar 1995
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV) 1).
+
+2 Pflichten *
 Art. 5
 
 Pflichten der Bewilligungsinhaberin oder des Bewilligungsinhabers
@@ -146,7 +148,6 @@ sind umgehend vorzunehmen.
 4
 
 Die Bewilligungsbehörde kann Vorgaben über die Form des Registers machen.
-
 1)
 
 BSG 154.21
@@ -163,14 +164,23 @@ dem Zugriff unberechtigter Personen zu schützen. Bei Kontrollen nach Artikel
 Art. 6
 2. Mitteilung und Information
 1
-Änderungen in den persönlichen und betrieblichen Verhältnissen gemäss Artikel 8 PGG bzw. Artikel 2 Absatz 1 bis 3 sind der Bewilligungsbehörde umge hend nach ihrem Bekanntwerden mitzuteilen.
+Änderungen in den persönlichen und betrieblichen Verhältnissen gemäss Artikel 8 PGG bzw. Artikel 2 Absatz 1 bis 3 sind der Bewilligungsbehörde umgehend nach ihrem Bekanntwerden mitzuteilen.
 2
 
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber hat in den Räumlichkeiten, in denen die bewilligungspflichtige Tätigkeit nach Artikel 5 Absatz 1
-Buchstabe a PGG ausgeübt werden soll, gut sichtbar und mehrsprachig Hinweise zu Informationsangeboten sowie Adressen und Telefonnummern der
-Leistungserbringer gemäss Artikel 58 Absatz 2 des Gesetzes vom 11. Juni
-2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 1), die Aufgaben
-nach Artikel 71 Buchstabe e SHG erfüllen, anzuschlagen. Zusätzlich ist die Telefonnummer der Kantonspolizei und der Bewilligungsbehörde aufzuführen.
+Buchstabe a PGG ausgeübt werden soll, gut sichtbar und mehrsprachig anzubringen: *
+a*
+
+b*
+c*
+
+Hinweise zu Informationsangeboten sowie Adressen und Telefonnummern
+der Leistungserbringer gemäss Artikel 58 Absatz 2 des Gesetzes vom 11.
+Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 1), die
+Aufgaben nach Artikel 71 Absatz 1 Buchstabe e SHG erfüllen,
+Hinweise zu Hilfsangeboten für Opfer von Menschenhandel sowie Adressen und Telefonnummern der entsprechenden Leistungserbringer,
+die Telefonnummer der Kantonspolizei und der Bewilligungsbehörde.
+
 Art. 7
 3. Massnahmen im Bereich Sicherheit, Sauberkeit und Hygiene
 1
@@ -188,41 +198,36 @@ den die Prostitution ausübenden Personen Präservative und wasserlösliche Glei
 geeignetes Informationsmaterial zur Verhütung von HIV/Aids und anderen
 sexuell übertragbaren Krankheiten gut sichtbar, mehrsprachig und kostenlos im Betrieb zugänglich ist.
 
+3 Kommission für das Prostitutionsgewerbe *
 Art. 8
-Kommission für das Prostitutionsgewerbe
+*
 1
 Die Kommission für das Prostitutionsgewerbe (KOPG) ist ein beratendes Fachorgan des Kantons und der Gemeinden.
-2
-
-a
-b
-c
 1)
 
-Sie setzt sich zusammen aus Vertreterinnen und Vertretern
-der Kantonspolizei,
-der Staatsanwaltschaft,
-der Regierungsstatthalterämter,
 BSG 860.1
 
 5
+2
 
 935.901
+Sie setzt sich zusammen aus Vertreterinnen und Vertretern
 
+a * der Regierungsstatthalterämter (Vorsitz),
+b * der Kantonspolizei,
+c * der Staatsanwaltschaft,
 d
-e
-f
-g
-h
-3
-
 des Amts für Migration und Personenstand,
+e
 der Gesundheits- und Fürsorgedirektion,
+f
 der Arbeitsmarktbehörde der Volkswirtschaftsdirektion,
+g
 der vom Prostitutionsgewerbe betroffenen Gemeinden,
-der Leistungserbringer gemäss Artikel 58 Absatz 2 SHG.
-Sie
-
+h * der Leistungserbringer gemäss Artikel 58 Absatz 2 SHG,
+i * der Steuerverwaltung.
+3
+Die KOPG *
 a
 
 informiert sich regelmässig über die Entwicklungen im Prostitutionsgewerbe,
@@ -231,31 +236,38 @@ fördert die Koordination der Tätigkeiten der zuständigen Behörden und
 der Leistungserbringer gemäss Artikel 58 Absatz 2 SHG,
 c
 macht der Polizei- und Militärdirektion zuhanden des Regierungsrats Vorschläge für Änderungen der Gesetzgebung,
-d
-evaluiert die Wirksamkeit der im Bereich des Prostitutionsgewerbes getroffenen Massnahmen und erstattet dem Regierungsrat jährlich Bericht.
+d * prüft die Wirksamkeit der im Bereich des Prostitutionsgewerbes getroffenen Massnahmen und erstattet der Polizei- und Militärdirektion bei Bedarf
+oder auf Verlangen Bericht.
 4
-Sie tagt mindestens einmal im Jahr.
+…*
 5
 
-Der Regierungsrat ernennt die Mitglieder und bestimmt den Vorsitz auf Antrag
-der Polizei- und Militärdirektion. Im Übrigen konstituiert sich die Kommission
-selbst.
+Die Polizei- und Militärdirektion ernennt die Mitglieder auf Antrag der Behörden und Stellen gemäss Absatz 2. Im Übrigen konstituiert sich die Kommission
+selbst. *
 6
 
-Die Amtsdauer der Mitglieder beträgt vier Jahre. Die Wiederwahl ist zulässig.
+Die Amtsdauer der Mitglieder beträgt vier Jahre und wird stillschweigend verlängert, wenn die Polizei- und Militärdirektion keine neue Ernennung gemäss
+Absatz 5 vornimmt. *
 
+4 Datenschutz *
 Art. 9
-Elektronische Datensammlung und Datenschutz
+*
 1
 Die Bewilligungsbehörde führt eine elektronische Datensammlung mit folgenden Daten:
 a
 b
+c
 
 Angaben gemäss Artikel 2 Absatz 1 Buchstabe a,
 Angaben gemäss Artikel 2 Absatz 2 Buchstabe a bis c bzw. Artikel 2 Absatz 3,
-c
 verfügte Dauer, Auflagen und Bedingungen der Bewilligung,
+
+935.901
+
+6
+
 d
+
 Angaben über bisherige Kontrollen (Datum, allfällig festgestellte Verfehlungen usw.),
 e
 Angaben zu weiteren nach dem PGG bewilligungspflichtigen Tätigkeiten
@@ -267,19 +279,13 @@ vom 19. Februar 1986 (KDSG)1) für den Datenschutz.
 
 Die Auskunfts- und Einsichtsrechte richten sich nach den Bestimmungen der
 Datenschutzgesetzgebung.
-1)
-
-BSG 152.04
-
-935.901
-
-6
-
 4
 
 Die Bewilligungsbehörde vernichtet die Daten einer Bewilligungsinhaberin
 oder eines Bewilligungsinhabers spätestens zehn Jahre nach Erlöschen der
 Bewilligung.
+
+5 Schlussbestimmungen *
 Art. 10
 Änderung von Erlassen
 1
@@ -292,72 +298,336 @@ POM):
 Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV):
 
 Art. 11
-Inkrafttreten
 1
-Diese Verordnung tritt am 1. April 2013 in Kraft.
+…*
 
+Inkrafttreten
+
+T1 Übergangsbestimmung der Änderung vom 12.06.2019 *
+Art. T1-1 *
+1
+Die zum Zeitpunkt des Inkrafttretens dieser Änderung vom Regierungsrat
+gewählten Mitglieder der KOPG wirken weiterhin in der Kommission mit, soweit
+die zuständigen Behörden und Stellen gemäss Artikel 8 Absatz 2 der Polizeiund Militärdirektion nichts anderes beantragen.
+
+1)
+
+BSG 152.04
+
+7
 Bern, 5. Dezember 2012
 
+935.901
 Im Namen des Regierungsrates
 Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
 
-7
-
 935.901
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
 05.12.2012
 30.08.2017
 30.08.2017
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
 
 Inkrafttreten
 01.04.2013
 01.11.2017
 01.11.2017
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 Erlass
 Art. 7 Abs. 1, c
 Art. 7 Abs. 1, d
+Erlasstitel
+Titel 1
+Titel 2
+Art. 6 Abs. 2
+Art. 6 Abs. 2, a
+Art. 6 Abs. 2, b
+Art. 6 Abs. 2, c
+Titel 3
+Art. 8
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, b
+Art. 8 Abs. 2, c
+Art. 8 Abs. 2, h
+Art. 8 Abs. 2, i
+Art. 8 Abs. 3
+Art. 8 Abs. 3, d
+Art. 8 Abs. 4
+Art. 8 Abs. 5
+Art. 8 Abs. 6
+Titel 4
+Art. 9
+Titel 5
+Art. 11 Abs. 1
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+aufgehoben
+eingefügt
 eingefügt
 
 BAG-Fundstelle
 13-7
 17-043
 17-043
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+
+9
 
 935.901
-
-8
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Titel 1
+Titel 2
+Art. 6 Abs. 2
+Art. 6 Abs. 2, a
+Art. 6 Abs. 2, b
+Art. 6 Abs. 2, c
 Art. 7 Abs. 1, c
 Art. 7 Abs. 1, d
+Titel 3
+Art. 8
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, b
+Art. 8 Abs. 2, c
+Art. 8 Abs. 2, h
+Art. 8 Abs. 2, i
+Art. 8 Abs. 3
+Art. 8 Abs. 3, d
+Art. 8 Abs. 4
+Art. 8 Abs. 5
+Art. 8 Abs. 6
+Titel 4
+Art. 9
+Titel 5
+Art. 11 Abs. 1
+Titel T1
+Art. T1-1
 
 Beschluss
 05.12.2012
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
 30.08.2017
 30.08.2017
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
 
 Inkrafttreten
 01.04.2013
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.11.2017
 01.11.2017
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 13-7
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
 17-043
 17-043
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
