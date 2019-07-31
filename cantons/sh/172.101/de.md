@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/71493/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/71494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -147,7 +147,7 @@ i) Koordinationsstelle öffentlicher Verkehr 7)
 j) Amt für Denkmalpflege und Archäologie 50)
 3 Dem Baudepartement werden zugeordnet: 7)
 a) Elektrizitätswerk des Kantons Schaffhausen AG
-b) Regionale Verkehrsbetriebe Schaffhausen RVSH
+b) … 61)
 1
 
 § 4 3)
@@ -416,6 +416,8 @@ am 1. Januar 2018 (Amtsblatt 2017, S. 2054).
 1. Juli 2019 (Amtsblatt 2019, S. 1067).
 60) Aufgehoben durch RRB vom 25. Juni 2019, in Kraft getreten am
 1. Juli 2019 (Amtsblatt 2019, S. 1067).
+61) Aufgehoben durch RRB vom 6. August 2019, in Kraft getreten am
+1. August 2019 (Amtsblatt 2019, S. 1316).
 
 8
 
