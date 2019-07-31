@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/122288/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/122291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ abschliessen.
 Lehrkräfte der Mittelschulen an. Sie arbeitet dabei mit den von der
 für das Bildungswesen zuständigen Direktion bezeichneten Stellen
 zusammen.
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 1
 
@@ -141,7 +141,7 @@ entlöhnt werden.
 2 Der Universitätsrat kann weitere Kategorien von Angehörigen
 des Mittelbaus bilden und bestehende aufheben.
 
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 3
 
@@ -225,7 +225,7 @@ Studienbetriebs erforderlich ist.
 3. die Koordination mit anderen Hochschulträgern gewährleistet ist.
 3 Die Zulassungsbeschränkungen sind für jedes Studienjahr neu
 anzuordnen.
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 5
 
@@ -314,7 +314,7 @@ und Institute
 2 Die Fakultäten verleihen den Doktortitel und andere akademische Grade nach Massgabe der Prüfungs- und Promotionsordnungen.
 3 Die Fakultäten erlassen Studienordnungen und regeln die Weiterbildung.
 
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 7
 
@@ -397,15 +397,15 @@ gesamtuniversitären Bereich,
 2. Genehmigung des Leitbilds der Universität,
 3. Verabschiedung des Entwicklungs- und Finanzplans,
 4. Verabschiedung der Evaluationsplanung der Universität,
-5. Erlass der Prüfungs-, Promotions- und Habilitationsordnungen der
-Fakultäten,
+5. Erlass der Prüfungs-, Promotions- und Habilitationsordnungen
+der Fakultäten,
 6. Genehmigung der Institutsordnungen,
 7. Wahl und Entlassung der Rektorin oder des Rektors, der Prorektorinnen und Prorektoren sowie der Direktorin oder des Direktors
 Universitäre Medizin,
-8. Genehmigung der Anstellung der Verwaltungsdirektorin oder des
-Verwaltungsdirektors,
+8.28 Genehmigung der Anstellung der Verwaltungsdirektorinnen und
+Verwaltungsdirektoren,
 
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 9
 
@@ -413,22 +413,24 @@ Verwaltungsdirektors,
 
 Universitätsgesetz (UniG)
 
-9. Ernennung, Beförderung und Entlassung der Professorinnen und
+9.
+
+Ernennung, Beförderung und Entlassung der Professorinnen und
 Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle,
 10. Schaffung, Umwandlung und Aufhebung von Fakultäten, Instituten und weiteren Organisationseinheiten der Universität,
 11. Genehmigung von Kompetenzzentren,
 12. Schaffung, Umwandlung und Aufhebung von Lehrstühlen,
 13. Wahl der Rekurskommission für die Universität,
 14. Festlegung der Kontrakte.
-6 Vorbehalten bleibt für die Medizinische Fakultät betreffend
-Ziff. 10, 12 und 14 die Regelung gemäss § 6.
+6 Vorbehalten bleibt für die Medizinische Fakultät betreffend Ziff. 10,
+12 und 14 die Regelung gemäss § 6.
 
 B. Senat, Universitätsleitung, Erweiterte Universitätsleitung
 Senat
 
-§ 30. 1 Der Senat setzt sich zusammen aus den Professorinnen
-und Professoren, den Delegierten der Stände sowie − mit beratender
-Stimme − den emeritierten Professorinnen und Professoren.
+§ 30. 1 Der Senat setzt sich zusammen aus den Professorinnen und
+Professoren, den Verwaltungsdirektorinnen und Verwaltungsdirektoren, den Delegierten der Stände sowie – mit beratender Stimme – den
+emeritierten Professorinnen und Professoren.28
 2 Er stellt zuhanden des Universitätsrates Antrag auf Wahl und
 Entlassung der Rektorin oder des Rektors, der Prorektorinnen und
 Prorektoren sowie der Direktorin oder des Direktors Universitäre
@@ -442,14 +444,12 @@ Universitätsleitung
 1. der Rektorin oder dem Rektor,
 2.25 den Prorektorinnen und Prorektoren sowie der Direktorin oder
 dem Direktor Universitäre Medizin,
-3. der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
+3.28 den Verwaltungsdirektorinnen und Verwaltungsdirektoren.
 2 Die Universitätsleitung ist das operative Leitungsorgan der Universität für den gesamtuniversitären Bereich.
 3 Sie hat insbesondere die folgenden Aufgaben:
 1. Koordination von Forschung, Lehre und Dienstleistungen,
 2. Beschlussfassung über die Organisation, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten vorsieht,
 3. Führung des Finanzhaushalts,
-4. Erlass der Institutsordnungen unter Vorbehalt der Genehmigung
-durch den Universitätsrat,
 
 10
 
@@ -457,9 +457,11 @@ Universitätsgesetz (UniG)
 
 415.11
 
-5.
+4.
 
-Führung der Berufungsverhandlungen und Antragstellung auf
+Erlass der Institutsordnungen unter Vorbehalt der Genehmigung
+durch den Universitätsrat,
+5. Führung der Berufungsverhandlungen und Antragstellung auf
 Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates,
 6.12 Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
 4 Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
@@ -490,7 +492,7 @@ Organe der Universität,
 Titeln,
 7. Wahl der ständigen Kommissionen der Universität.
 
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 11
 
@@ -582,7 +584,7 @@ das Verfahren. Die Verordnung bedarf der Genehmigung des Kantonsrates.
 sowie die Erbringung von Dienstleistungen zugunsten Dritter dürfen und Dienstleistungen
 die Freiheit von Forschung und Lehre nicht beeinträchtigen.
 
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 13
 
@@ -671,7 +673,7 @@ Rekurskommission.
 und Promotionen werden auf Rechtsverletzungen und Verletzungen
 von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 15
 
@@ -766,7 +768,7 @@ seit 1. Januar 2006 (OS 60, 447).
 2010.
 2
 
-1. 4. 19 - 104
+1. 10. 19 - 106
 
 17
 
@@ -791,5 +793,7 @@ Kraft seit 1. August 2018.
 Kraft seit 1. Januar 2019 (ABl 2019-02-01).
 27 Fassung gemäss G vom 14. September 2015 (OS 74, 96; ABl 2014-09-19). In
 Kraft seit 1. Januar 2019 (ABl 2019-02-01).
+28 Fassung gemäss G vom 26. November 2018 (OS 74, 377; ABl 2018-06-01). In
+Kraft seit 1. August 2019.
 
 18
