@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/2523/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/2763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 01.04.2019)
+vom 13.01.1983 (Stand 01.08.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -68,19 +68,7 @@ als Gesetz:[^3]
 
 <sup>3</sup> Der katholische Konfessionsteil kann als Oberstufenschulgemeinde in der politischen Gemeinde St.Gallen eine Sekundarschule und eine Realschule führen.[^5]\*
 
-###### Art. 5\* Gründung
-
-<sup>1</sup> Der Bewilligung der Regierung bedürfen:
-
-- a) die Gründung einer Schulgemeinde,
-- b) die Führung eines neuen Oberstufentyps.
-
-<sup>2</sup> Die Bewilligung wird erteilt, wenn auf Dauer:
-
-- 1. die erwartete Zahl der Schülerinnen und Schüler ein vollständiges Unterrichtsangebot gewährleistet;
-- 2. dem Staat gegenüber der bisherigen Organisation kein wesentlicher zusätzlicher Aufwand entsteht.
-
-<sup>3</sup> Die Regierung regelt das Verfahren durch Verordnung.
+###### Art. 5\* …
 
 ###### Art. 6 Zuteilung von Grenzgebieten
 
@@ -102,7 +90,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Oberstufenschulgemeinde führt die Regelklassen der Realschule und der Sekundarschule sowie Kleinklassen der Realschule.
 
-<sup>2</sup> Die Regierung kann einer Primarschulgemeinde auf Antrag des Schulrates im Interesse der Schülerinnen und Schüler die Führung der Realschule bewilligen.
+<sup>2</sup> …\*
 
 ###### Art. 9<sup>bis</sup>\* …
 
@@ -271,9 +259,15 @@ als Gesetz:[^3]
 
 ###### Art. 29\* 2. in der Oberstufe
 
-<sup>1</sup> In der Oberstufe wird der Unterricht in Jahrgangsklassen erteilt.\*
+<sup>1</sup> In der Oberstufe wird der Unterricht in Jahrgangsklassen erteilt. Der Erziehungsrat kann ausnahmsweise altersdurchmischte Klassen bewilligen, wenn sie den Bestand der Oberstufe im Schulträger und die Qualität des Unterrichts sichern.\*
 
-<sup>2</sup> Ausnahmen bedürfen der Bewilligung der zuständigen Stelle des Staates.
+<sup>2</sup> …\*
+
+<sup>3</sup> In der Oberstufe kann mit Bewilligung der zuständigen Stelle des Staates Unterricht in typengemischten Jahrgangsklassen erteilt werden. Die Bewilligung wird erteilt, wenn für den typengemischten Unterricht ein angemessenes organisatorisches und pädagogisches Konzept vorliegt.\*
+
+<sup>4</sup> In der Oberstufe kann in Niveaugruppen unterrichtet werden.\*
+
+<sup>5</sup> Der Erziehungsrat erlässt Ausführungsbestimmungen.\*
 
 ###### Art. 30\* Beurteilung\*
 
@@ -1252,6 +1246,10 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.\*
 
+###### Art. 146\* Übergangsbestimmung des XX. Nachtrags vom 13. Juni 2018
+
+<sup>1</sup> Gestützt auf Art. 9 Abs. 2 dieses Erlasses von der Regierung erteilte Bewilligungen zur Führung einer Realschule durch eine Primarschulgemeinde behalten ihre Gültigkeit.
+
 **Übergangsbestimmung des XII. Nachtrags vom 26. Juni 2012**[^55]
 
 III.
@@ -1274,9 +1272,11 @@ nGS 18–9
 | Art. 4, Abs. 3 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
 | Art. 4, Abs. 3 | geändert | 2015-076 | 05.08.2014 | 01.01.2016 |
 | Art. 5 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
+| Art. 5 | aufgehoben | 2019-044 | 13.06.2018 | 01.08.2019 |
 | Art. 8, Abs. 1 | geändert | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 8, Abs. 3 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 9 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
+| Art. 9, Abs. 2 | aufgehoben | 2019-044 | 13.06.2018 | 01.08.2019 |
 | Art. 9<sup>bis</sup> | aufgehoben | 42–64 | 21.05.2006 | *keine Angabe* |
 | Art. 10 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 12, Abs. 1 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
@@ -1300,6 +1300,11 @@ nGS 18–9
 | Art. 29 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 29, Abs. 1 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 29, Abs. 1 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
+| Art. 29, Abs. 1 | geändert | 2019-044 | 13.06.2018 | 01.08.2019 |
+| Art. 29, Abs. 2 | aufgehoben | 2019-044 | 13.06.2018 | 01.08.2019 |
+| Art. 29, Abs. 3 | eingefügt | 2019-044 | 13.06.2018 | 01.08.2019 |
+| Art. 29, Abs. 4 | eingefügt | 2019-044 | 13.06.2018 | 01.08.2019 |
+| Art. 29, Abs. 5 | eingefügt | 2019-044 | 13.06.2018 | 01.08.2019 |
 | Art. 30 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 30 | Artikeltitel geändert | 2017-056 | 15.08.2017 | 01.08.2017 |
 | Art. 30, Abs. 1 | geändert | 2017-056 | 15.08.2017 | 01.08.2017 |
@@ -1557,6 +1562,7 @@ nGS 18–9
 | Art. 131, Abs. 1 | geändert | 2018-044 | 30.01.2018 | 01.08.2018 |
 | Art. 132 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 145, Abs. 1 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
+| Art. 146 | eingefügt | 2019-044 | 13.06.2018 | 01.08.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -1849,6 +1855,14 @@ nGS 18–9
 | 30.01.2018 | 01.08.2018 | Art. 96<sup>bis</sup>, Abs. 1, c) | eingefügt | 2018-044 |
 | 30.01.2018 | 01.08.2018 | Art. 97, Abs. 1 | geändert | 2018-044 |
 | 30.01.2018 | 01.08.2018 | Art. 131, Abs. 1 | geändert | 2018-044 |
+| 13.06.2018 | 01.08.2019 | Art. 5 | aufgehoben | 2019-044 |
+| 13.06.2018 | 01.08.2019 | Art. 9, Abs. 2 | aufgehoben | 2019-044 |
+| 13.06.2018 | 01.08.2019 | Art. 29, Abs. 1 | geändert | 2019-044 |
+| 13.06.2018 | 01.08.2019 | Art. 29, Abs. 2 | aufgehoben | 2019-044 |
+| 13.06.2018 | 01.08.2019 | Art. 29, Abs. 3 | eingefügt | 2019-044 |
+| 13.06.2018 | 01.08.2019 | Art. 29, Abs. 4 | eingefügt | 2019-044 |
+| 13.06.2018 | 01.08.2019 | Art. 29, Abs. 5 | eingefügt | 2019-044 |
+| 13.06.2018 | 01.08.2019 | Art. 146 | eingefügt | 2019-044 |
 | 14.08.2018 | 01.01.2019 | Art. 16, Abs. 1 | geändert | 2018-062 |
 | 29.01.2019 | 01.04.2019 | Art. 53<sup>ter</sup> | Artikeltitel geändert | 2019-024 |
 | 29.01.2019 | 01.04.2019 | Art. 53<sup>ter</sup>, Abs. 1 | geändert | 2019-024 |
