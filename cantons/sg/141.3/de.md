@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/2356/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/2768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement der Regierung und der Staatskanzlei\*
 
 (GeschR)
 
-vom 07.12.1951 (Stand 01.01.2018)
+vom 07.12.1951 (Stand 01.08.2019)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -128,7 +128,7 @@ verordnen:[^1]
 - i<sup>bis</sup>) Gleichstellung von Mann und Frau;
 - i<sup>ter</sup>) Integrationsförderung;
 - k) Staats- und Stiftsarchiv sowie Bibliotheken;
-- l) Kultur, Denkmalpflege und Archäologie;
+- l)\* Kulturförderung und Kulturerbe einschliesslich Denkmalpflege und Archäologie;
 - l<sup>bis</sup>) Lotteriefonds-Beitragswesen;
 - m) Amtsbürgschaftsgenossenschaften;
 - n) …
@@ -352,6 +352,7 @@ nGS GS 20, 74
 | Art. 22 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
 | Art. 22, Abs. 1, a) | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 22, Abs. 1, g<sup>sexies</sup>) | eingefügt | 2018-017 | 05.12.2017 | 01.01.2018 |
+| Art. 22, Abs. 1, l) | geändert | 2019-048 | 18.06.2019 | 01.08.2019 |
 | Art. 23 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 23<sup>bis</sup> | eingefügt | 7, 57 | 01.04.1970 | *keine Angabe* |
 | Art. 23<sup>bis</sup> | aufgehoben | 33–1 | 16.12.1997 | *keine Angabe* |
@@ -443,6 +444,7 @@ nGS GS 20, 74
 | 14.03.2017 | 01.04.2017 | Art. 24, Abs. 1, l) | aufgehoben | 2017-023 |
 | 04.04.2017 | 01.01.2018 | Art. 35, Abs. 1, f<sup>bis</sup>) | eingefügt | 2017-054 |
 | 05.12.2017 | 01.01.2018 | Art. 22, Abs. 1, g<sup>sexies</sup>) | eingefügt | 2018-017 |
+| 18.06.2019 | 01.08.2019 | Art. 22, Abs. 1, l) | geändert | 2019-048 |
 
 [^1]: Abgekürzt GeschR. GS 20, 74; bGS 1, 118; nGS 7, 421; nGS 19–75; nGS 39–100. In Vollzug ab 1. Januar 1952.
 [^2]: SR 943.1.
