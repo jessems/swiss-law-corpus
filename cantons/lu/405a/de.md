@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405a"
 title: "Verordnung über die Beurteilung der Lernenden in der Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/61533/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/61535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11628"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405a
 Verordnung
 über die Beurteilung der Lernenden in der
 Volksschule
-vom 15. Mai 2007 (Stand 1. August 2017)
+vom 15. Mai 2007 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 16 Absatz 3 des Gesetzes über die Volksschulbildung vom 22. März
@@ -25,7 +25,8 @@ beschliesst:
 § 1
 
 Zeugnisse
-Zeugnisse geben Auskunft über die Schullaufbahn der Lernenden sowie ab der 3. Klasse der Primarschule zusätzlich über die erbrachten schulischen Leistungen in den Fachbereichen gemäss Lehrplan und über das Lern- und Arbeitsverhalten sowie über das Sozialverhalten. *
+Zeugnisse geben Auskunft über die Schullaufbahn der Lernenden sowie ab der 3. Klasse der Primarschule zusätzlich über die erbrachten schulischen Leistungen in den Fachbereichen gemäss Lehrplan und über das Lern- und Arbeitsverhalten sowie über das
+Sozialverhalten. *
 1
 
 Von der 3. bis 6. Klasse der Primarschule2 und in der Sekundarschule3 werden die entschuldigten und unentschuldigten Abwesenheiten in Halbtagen im Zeugnis vermerkt.
@@ -76,7 +77,7 @@ Das Zeugnis «Ganzheitlich Beurteilen und Fördern» wird jeweils beim Beurteilu
 5
 
 Das Verfahren bei «Ganzheitlich Beurteilen und Fördern» richtet sich im Weiteren
-nach den Vorgaben sowie den Dokumenten für die Fremdbeurteilung und die Selbstbeurteilung der Dienststelle Volksschulbildung 4.
+nach den Vorgaben sowie den Dokumenten für die Fremdbeurteilung und die Selbstbeurteilung der Dienststelle Volksschulbildung4.
 
 § 3
 
@@ -152,7 +153,7 @@ Im Beurteilungsgespräch werden die Lernfortschritte in den fachlichen sowie in 
 3
 
 Die Durchführung des Beurteilungsgesprächs wird mit der Unterschrift der Beteiligten
-im Fremdbeurteilungsdokument bestätigt. *
+bestätigt. *
 
 § 5*
 
@@ -464,18 +465,18 @@ Zeichnet sich ab, dass eine Lernende oder ein Lernender die vorgegebenen Lernzie
 nicht erreichen wird, hat die Lehrperson die Erziehungsberechtigten und die Schulleitung bis spätestens Ende April schriftlich zu informieren. *
 
 § 25
+1
+2
 
 Aufbewahrungspflicht
-Das Fremdbeurteilungsdokument ist von der Schulleitung während zweier Jahre aufzubewahren und anschliessend ordnungsgemäss zu vernichten. *
-1
+
+…*
+
+Die Zeugnisnoten sind von den Schulen während mindestens zwanzig Jahren aufzubewahren.
 
 Nr. 405a
 
 9
-
-2
-
-Die Zeugnisnoten sind von den Schulen während mindestens zwanzig Jahren aufzubewahren.
 
 3 Schlussbestimmungen
 § 26
@@ -549,6 +550,7 @@ Erlass
 § 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 3
 §5
 § 6 Abs. 1
 § 6 Abs. 2
@@ -585,7 +587,6 @@ Titel 2
 § 14
 § 14 Abs. 1
 § 15
-§ 16
 
 Beschlussdatum
 15.05.2007
@@ -611,6 +612,7 @@ Beschlussdatum
 23.08.2016
 23.08.2016
 23.08.2016
+11.06.2019
 07.06.2011
 23.08.2016
 23.08.2016
@@ -647,7 +649,6 @@ Beschlussdatum
 23.08.2016
 23.08.2016
 07.06.2011
-07.06.2011
 
 Inkrafttreten
 01.08.2007
@@ -673,6 +674,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2019
 01.08.2011
 01.08.2017
 01.08.2017
@@ -708,7 +710,6 @@ Inkrafttreten
 01.08.2011
 01.08.2017
 01.08.2017
-01.08.2011
 01.08.2011
 
 Änderung
@@ -735,6 +736,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -771,7 +773,6 @@ geändert
 Titel geändert
 geändert
 aufgehoben
-Titel geändert
 
 Fundstelle G
 G 2007 59
@@ -797,6 +798,7 @@ G 2011 169
 G 2016-34
 G 2016-34
 G 2016-34
+G 2019-021
 G 2011 169
 G 2016-34
 G 2016-34
@@ -833,10 +835,10 @@ G 2011 169
 G 2016-34
 G 2016-34
 G 2011 169
-G 2011 169
 
 Nr. 405a
 Element
+§ 16
 § 16 Abs. 2
 § 16 Abs. 2
 § 16 Abs. 3
@@ -879,12 +881,14 @@ Element
 § 24 Abs. 1
 § 24 Abs. 2
 § 25 Abs. 1
+§ 25 Abs. 1
 § 28
 § 28
 § 28a
 
 11
 Beschlussdatum
+07.06.2011
 07.06.2011
 23.08.2016
 07.06.2011
@@ -927,38 +931,40 @@ Beschlussdatum
 23.08.2016
 23.08.2016
 23.08.2016
+11.06.2019
 07.06.2011
 23.08.2016
 23.08.2016
 
 Inkrafttreten
 01.08.2011
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2012
-01.08.2017
-01.08.2011
-01.08.2011
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2011
 01.08.2011
 01.08.2017
 01.08.2011
 01.08.2017
 01.08.2012
 01.08.2017
+01.08.2011
+01.08.2011
+01.08.2017
+01.08.2011
+01.08.2017
+01.08.2011
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2011
+01.08.2017
+01.08.2011
+01.08.2011
+01.08.2017
+01.08.2011
+01.08.2017
 01.08.2012
 01.08.2017
 01.08.2012
+01.08.2017
+01.08.2012
 01.08.2011
 01.08.2011
 01.08.2017
@@ -974,11 +980,13 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2019
 01.08.2011
 01.08.2017
 01.08.2017
 
 Änderung
+Titel geändert
 geändert
 geändert
 geändert
@@ -1021,11 +1029,13 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
 eingefügt
 
 Fundstelle G
+G 2011 169
 G 2011 169
 G 2016-34
 G 2011 169
@@ -1068,6 +1078,7 @@ G 2011 169
 G 2016-34
 G 2016-34
 G 2016-34
+G 2019-021
 G 2011 169
 G 2016-34
 G 2016-34
@@ -1434,6 +1445,8 @@ Beschlussdatum
 23.08.2016
 23.08.2016
 23.08.2016
+11.06.2019
+11.06.2019
 
 13
 Inkrafttreten
@@ -1482,6 +1495,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2019
+01.08.2019
 
 Element
 § 8 Abs. 4
@@ -1529,6 +1544,8 @@ Titel 2
 § 25 Abs. 1
 § 28
 § 28a
+§ 4 Abs. 3
+§ 25 Abs. 1
 
 Änderung
 geändert
@@ -1576,6 +1593,8 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+aufgehoben
 
 Fundstelle G
 G 2016-34
@@ -1623,3 +1642,5 @@ G 2016-34
 G 2016-34
 G 2016-34
 G 2016-34
+G 2019-021
+G 2019-021
