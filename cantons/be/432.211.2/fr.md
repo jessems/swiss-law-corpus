@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/131467/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/131470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.04.2019)
+du 28.05.2008 (état au 01.08.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -147,8 +147,8 @@ Coûts de traitements normatifs
 Les coûts de traitements normatifs par heure et par enfant se montent à
 a*
 
-10,39 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
-b * 5,20 francs pour les modules d’école à journée continue dont le niveau
+10,46 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 5,23 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 2
 Les coûts de traitements normatifs par heure de prise en charge d’enfants nécessitant des mesures pédagogiques particulières ou un encadrement particulier peuvent atteindre jusqu’à une fois et demi le tarif mentionné à l’alinéa 1,
@@ -292,7 +292,7 @@ la déduction pour enfant prévue à l’article 40, alinéas 3 et 4 de la loi d
 Art. 15 *
 Tarif
 1
-Le tarif minimal pouvant être facturé se monte à 0,77 franc par heure de prise
+Le tarif minimal pouvant être facturé se monte à 0,78 franc par heure de prise
 en charge. *
 2
 
@@ -301,8 +301,8 @@ Le tarif maximal pouvant être facturé par heure de prise en charge se monte
 à
 a*
 
-12,15 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
-b * 6,07 francs pour les modules d’école à journée continue dont le niveau
+12,24 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 6,11 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 3
 Le tarif minimal est facturé jusqu’à un revenu déterminant de 43'000 francs; le
@@ -636,6 +636,11 @@ Décision
 30.01.2018
 30.01.2018
 30.01.2018
+08.02.2019
+08.02.2019
+08.02.2019
+08.02.2019
+08.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
@@ -669,6 +674,11 @@ Entrée en vigueur
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.04.2019
 01.04.2019
 01.04.2019
@@ -706,6 +716,11 @@ Art. 15 al. 1
 Art. 15 al. 2, a
 Art. 15 al. 2, b
 Art. 15 al. 3
+Art. 8 al. 1, a
+Art. 8 al. 1, b
+Art. 15 al. 1
+Art. 15 al. 2, a
+Art. 15 al. 2, b
 Art. 12 al. 3
 Art. 14 al. 1, a
 Art. 14 al. 1, b
@@ -743,6 +758,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 
@@ -768,6 +788,11 @@ introduit
 18-022
 18-022
 18-022
+19-008
+19-008
+19-008
+19-008
+19-008
 19-009
 19-009
 19-009
@@ -793,6 +818,8 @@ Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
+Art. 8 al. 1, a
+Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
@@ -825,8 +852,6 @@ Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 14 al. 1, c
-Art. 14 al. 1, c
-Art. 14 al. 1, c
 
 28.05.2008
 22.04.2009
@@ -835,12 +860,14 @@ Art. 14 al. 1, c
 29.01.2016
 06.02.2017
 30.01.2018
+08.02.2019
 22.04.2009
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
+08.02.2019
 18.01.2012
 18.01.2012
 18.01.2012
@@ -867,8 +894,6 @@ Art. 14 al. 1, c
 20.02.2014
 29.01.2016
 06.02.2017
-30.01.2018
-13.02.2019
 
 Entrée en vigueur
 01.08.2008
@@ -878,12 +903,14 @@ Entrée en vigueur
 01.08.2016
 01.08.2017
 01.08.2018
+01.08.2019
 01.08.2009
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
+01.08.2019
 01.08.2012
 01.08.2012
 01.08.2012
@@ -910,14 +937,14 @@ Entrée en vigueur
 01.08.2014
 01.08.2016
 01.08.2017
-01.08.2018
-01.04.2019
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -956,8 +983,6 @@ introduit
 modifié
 modifié
 modifié
-modifié
-modifié
 
 08-64
 09-48
@@ -966,12 +991,14 @@ modifié
 16-015
 17-016
 18-022
+19-008
 09-48
 12-20
 14-30
 16-015
 17-016
 18-022
+19-008
 12-20
 12-20
 12-20
@@ -998,8 +1025,6 @@ modifié
 14-30
 16-015
 17-016
-18-022
-19-009
 
 432.211.2
 
@@ -1009,6 +1034,8 @@ Elément
 
 Décision
 
+Art. 14 al. 1, c
+Art. 14 al. 1, c
 Art. 14 al. 1, d
 Art. 14 al. 1, d
 Art. 14 al. 1, d
@@ -1020,11 +1047,14 @@ Art. 15 al. 1
 Art. 15 al. 1
 Art. 15 al. 1
 Art. 15 al. 1
+Art. 15 al. 1
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
+Art. 15 al. 2, a
+Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
@@ -1040,6 +1070,8 @@ Titre T1
 Art. T1-1
 Annexe 1
 
+30.01.2018
+13.02.2019
 18.01.2012
 20.02.2014
 29.01.2016
@@ -1051,16 +1083,19 @@ Annexe 1
 29.01.2016
 06.02.2017
 30.01.2018
+08.02.2019
 22.04.2009
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
+08.02.2019
 22.04.2009
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
+08.02.2019
 20.02.2014
 29.01.2016
 06.02.2017
@@ -1072,6 +1107,8 @@ Annexe 1
 18.01.2012
 
 Entrée en vigueur
+01.08.2018
+01.04.2019
 01.08.2012
 01.08.2014
 01.08.2016
@@ -1083,16 +1120,19 @@ Entrée en vigueur
 01.08.2016
 01.08.2017
 01.08.2018
+01.08.2019
 01.08.2009
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
+01.08.2019
 01.08.2009
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
+01.08.2019
 01.08.2014
 01.08.2016
 01.08.2017
@@ -1107,7 +1147,12 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
 introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1138,6 +1183,8 @@ introduit
 introduit
 Contenu modifié
 
+18-022
+19-009
 12-20
 14-30
 16-015
@@ -1149,16 +1196,19 @@ Contenu modifié
 16-015
 17-016
 18-022
+19-008
 09-48
 14-30
 16-015
 17-016
 18-022
+19-008
 09-48
 14-30
 16-015
 17-016
 18-022
+19-008
 14-30
 16-015
 17-016
