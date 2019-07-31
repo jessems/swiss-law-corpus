@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/52506/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/52508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 542a
 Studien- und Prüfungsordnung
 für die Bachelor- und Masterstufe der Kulturund Sozialwissenschaftlichen Fakultät
 der Universität Luzern
-vom 29. Juni 2016 (Stand 1. Mai 2018)
+vom 29. Juni 2016 (Stand 1. August 2019)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -625,8 +625,7 @@ methodischen Fähigkeiten sowie generischen Kompetenzen erworben worden sind.
 
 2
 
-Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen
-Masterprüfung. Die Prüfungsbestandteile für integrierte, spezialisierte, fachspezifische,
+Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, spezialisierte, fachspezifische,
 Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregelt.
 Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb
 eines Prüfungszeitraums absolviert werden. Die Masterarbeit bildet den ersten Teil des
@@ -728,6 +727,21 @@ schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet:
 b.
 Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss
 die Zusammensetzung der Gesamtnote fest.
+bbis. * Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt,
+so errechnet sich die Gesamtnote wie folgt:
+1.
+vier benotete Seminararbeiten, jeweils einfach gewichtet: 4/20
+2.
+Bachelorarbeit, zehnfach gewichtet: 10/20
+3.
+mündliche Bachelorprüfung, zweifach gewichtet: 2/20
+4.
+Note externer Minor, vierfach gewichtet: 4/20
+bter. * Wird nur der Minor in Luzern studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
+1.
+zwei benotete Seminararbeiten, jeweils einfach gewichtet: 2/4
+2.
+schriftliche Bachelorprüfung, zweifach gewichtet: 2/4
 2
 Masterabschluss:
 a.
@@ -765,21 +779,26 @@ Masterarbeit im Schwerpunktfach Rechtswissenschaft:
 2.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
 2.3. Masterarbeit, fünffach gewichtet: 5/20
 2.4. an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, fünffach gewichtet: 5/20
-2.5. mündliche Masterprüfung, vierfach gewichtet: 4/20
-3.
-Masterprüfung im Schwerpunktfach Rechtswissenschaft:
-3.1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
-3.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
-3.3. Masterarbeit, zehnfach gewichtet: 10/20
-3.4. an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
-c.
-Beim integrierten Studiengang Kulturwissenschaften errechnet sich die Gesamtnote wie folgt:
-1. * drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6/20
 
 14
 
 Nr. 542a
+2.5.
+3.
+3.1.
+3.2.
+3.3.
+3.4.
 
+mündliche Masterprüfung, vierfach gewichtet: 4/20
+Masterprüfung im Schwerpunktfach Rechtswissenschaft:
+zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
+eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
+Masterarbeit, zehnfach gewichtet: 10/20
+an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
+c.
+Beim integrierten Studiengang Kulturwissenschaften errechnet sich die Gesamtnote wie folgt:
+1. * drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6/20
 2.
 Masterarbeit, zehnfach gewichtet: 10/20
 3.
@@ -809,8 +828,36 @@ zwei benotete Vorlesungsprüfungen im Modul Ökonomie, jeweils einfach
 gewichtet: 2/12
 4.
 Masterarbeit sechsfach gewichtet: 6/12
+dter. * Beim integrierten Studiengang Lucerne Master in Computational Social Sciences
+(LUMACSS) errechnet sich die Gesamtnote wie folgt:
+1.
+zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
+2.
+Masterarbeit, zehnfach gewichtet: 10/20
+3.
+mündliche Masterprüfung (Verteidigung), vierfach gewichtet: 4/20
 e.
 Bei spezialisierten, fachspezifischen, Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den jeweiligen Verordnungen festgelegt.
+ebis. * Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt,
+so errechnet sich die Gesamtnote wie folgt:
+1.
+zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/21
+2.
+Masterarbeit, zehnfach gewichtet: 10/21
+3.
+mündliche Masterprüfung, vierfach gewichtet: 4/21
+
+Nr. 542a
+
+15
+
+4.
+Note externer Minor, dreifach gewichtet: 3/21
+eter. * Wird nur der Minor in Luzern studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
+1.
+eine benotete Masterseminararbeit, einfach gewichtet: 1/3
+2.
+schriftliche Masterprüfung, zweifach gewichtet: 2/3
 f.
 Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss
 die Zusammensetzung der Gesamtnote fest.
@@ -840,11 +887,6 @@ Studierende anderer Fakultäten und Universitäten erhalten beim erfolgreichen A
 
 Das Abschlusszeugnis enthält die Bezeichnung des Faches und die Gesamtnote und
 wird von der Dekanin oder dem Dekan unterzeichnet.
-
-Nr. 542a
-
-15
-
 3
 
 Mit dem Abschlusszeugnis erhält die Absolventin oder der Absolvent einen Zeugniszusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studiengang sowie
@@ -868,19 +910,23 @@ Bei einem Durchschnitt von 4.75–5.24: magna cum laude,
 Bei einem Durchschnitt von 4.25–4.74: cum laude,
 Bei einem Durchschnitt von 4.00–4.24: rite.
 
+16
+
+Nr. 542a
+
 9 Schlussbestimmungen
 § 50
 
 Gebühren
 Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate
-richten sich nach der Schulgeldverordnung 4.
+richten sich nach der Schulgeldverordnung4.
 1
 
 § 51
 
 Rechtsmittel
 Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann
-nach den Bestimmungen des Universitätsgesetzes 5 und des Gesetzes über die Verwaltungsrechtspflege6 beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
+nach den Bestimmungen des Universitätsgesetzes5 und des Gesetzes über die Verwaltungsrechtspflege6 beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
 1
 
 2
@@ -900,20 +946,6 @@ Vor dem 1. Oktober 2006 begonnene Studien werden unter den Bestimmungen der Stud
 weitergeführt und beendet.
 1
 
-4
-5
-6
-7
-
-SRL Nr. 544
-SRL Nr. 539
-SRL Nr. 40
-G 2011 113 (SRL Nr. 542a)
-
-16
-
-Nr. 542a
-
 2
 
 Vor dem 1. August 2011 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom
@@ -926,9 +958,24 @@ Vor dem 1. August 2016 begonnene Studien werden unter den Bestimmungen der Studi
 
 Die Änderung vom 28. Juni 2017 gilt für Studienbeginn ab 1. August 2017. Zulassungen zum Masterstudiengang Philosophy, Politics and Economics sind ab dem 1. August
 2018 möglich. *
+4bis
 5
 
+4
+5
+6
+7
+
+Die Änderung vom 27. März 2019 gilt für Studienbeginn ab 1. August 2019. *
+
 Teilzeitstudierenden können Ausnahmen erlaubt werden. *
+
+SRL Nr. 544
+SRL Nr. 539
+SRL Nr. 40
+G 2011 113 (SRL Nr. 542a)
+
+Nr. 542a
 
 § 54
 
@@ -936,9 +983,11 @@ Inkrafttreten
 Die Studien- und Prüfungsordnung tritt am 1. August 2016 in Kraft. Sie ist zu veröffentlichen.
 1
 
-Nr. 542a
-
 17
+
+18
+
+Nr. 542a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -955,11 +1004,16 @@ Erlass
 § 40 Abs. 2
 § 41 Abs. 2
 § 46 Abs. 1, a., 4.
+§ 46 Abs. 1, bbis.
+§ 46 Abs. 1, bter.
 § 46 Abs. 2, b.
 § 46 Abs. 2, bbis.
 § 46 Abs. 2, c., 1.
 § 46 Abs. 2, d., 2.
 § 46 Abs. 2, dbis.
+§ 46 Abs. 2, dter.
+§ 46 Abs. 2, ebis.
+§ 46 Abs. 2, eter.
 § 48
 § 49 Abs. 1, a.
 § 49 Abs. 1, b.
@@ -967,6 +1021,7 @@ Erlass
 § 49 Abs. 1, d.
 § 49 Abs. 1, e.
 § 53 Abs. 4
+§ 53 Abs. 4bis
 § 53 Abs. 5
 
 Beschlussdatum
@@ -983,6 +1038,16 @@ Beschlussdatum
 28.06.2017
 28.06.2017
 28.06.2017
+27.03.2019
+27.03.2019
+28.06.2017
+28.06.2017
+28.06.2017
+28.06.2017
+28.06.2017
+27.03.2019
+27.03.2019
+27.03.2019
 28.06.2017
 28.06.2017
 28.06.2017
@@ -990,11 +1055,7 @@ Beschlussdatum
 28.06.2017
 28.06.2017
 28.06.2017
-28.06.2017
-28.06.2017
-28.06.2017
-28.06.2017
-28.06.2017
+27.03.2019
 28.06.2017
 
 Inkrafttreten
@@ -1011,6 +1072,16 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2019
+01.08.2019
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2017
 01.08.2017
 01.08.2017
@@ -1018,11 +1089,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
+01.08.2019
 01.08.2017
 
 Änderung
@@ -1039,10 +1106,15 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -1051,6 +1123,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -1067,6 +1140,16 @@ G 2017-077
 G 2017-077
 G 2017-077
 G 2017-077
+G 2019-014
+G 2019-014
+G 2017-077
+G 2017-077
+G 2017-077
+G 2017-077
+G 2017-077
+G 2019-014
+G 2019-014
+G 2019-014
 G 2017-077
 G 2017-077
 G 2017-077
@@ -1074,16 +1157,12 @@ G 2017-077
 G 2017-077
 G 2017-077
 G 2017-077
+G 2019-014
 G 2017-077
-G 2017-077
-G 2017-077
-G 2017-077
-G 2017-077
-G 2017-077
-
-18
 
 Nr. 542a
+
+19
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1113,6 +1192,12 @@ Beschlussdatum
 28.06.2017
 25.04.2018
 25.04.2018
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
 
 Inkrafttreten
 01.08.2016
@@ -1141,6 +1226,12 @@ Inkrafttreten
 01.08.2017
 01.05.2018
 01.05.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 Erlass
@@ -1169,6 +1260,12 @@ Erlass
 § 53 Abs. 5
 § 33
 § 33 Abs. 3
+§ 46 Abs. 1, bbis.
+§ 46 Abs. 1, bter.
+§ 46 Abs. 2, dter.
+§ 46 Abs. 2, ebis.
+§ 46 Abs. 2, eter.
+§ 53 Abs. 4bis
 
 Änderung
 Erstfassung
@@ -1196,6 +1293,12 @@ geändert
 geändert
 eingefügt
 Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -1225,3 +1328,9 @@ G 2017-077
 G 2017-077
 G 2018-031
 G 2018-031
+G 2019-014
+G 2019-014
+G 2019-014
+G 2019-014
+G 2019-014
+G 2019-014
