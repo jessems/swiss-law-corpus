@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.141"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/89417/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/89419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates über die Rechtsstellung
 der Lehrpersonen an den Berufsfach- und Mittelschulen *
 (RSV BM)
-vom 2. März 2004 (Stand 1. Januar 2019)
+vom 2. März 2004 (Stand 1. August 2019)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -24,7 +24,8 @@ oder Rektorinnen sowie Prorektoren oder Prorektorinnen unterstehen dieser Verord
 Weiterbildung und höherer Berufsbildung sowie für Praxislehrpersonen gelten je
 nach Ausgestaltung des Anstellungsverhältnisses die Bestimmungen dieser Verordnung oder des Obligationenrechts1). *
 2 Als Berufsfachschullehrperson gilt, wer an einer öffentlichen Berufsfachschule in
-Bildungsgängen der beruflichen Grundbildung, der Berufsmaturität oder der höheren Fachschule Pflege sowie in einem Brückenangebot oder dem niederschwelligen
+Bildungsgängen der beruflichen Grundbildung, der Berufsmaturität oder der höheren
+Fachschule Pflege sowie in einem Brückenangebot oder dem niederschwelligen
 Ausbildungsangebot in selbstverantwortlicher Weise unterrichtet. *
 3 Als Mittelschullehrperson gilt, wer an einer öffentlichen Mittelschule in selbstverantwortlicher Weise unterrichtet. *
 4 Lehrpersonen am Bildungs- und Beratungszentrum Arenenberg ohne oder nur mit
@@ -77,7 +78,7 @@ Staatspersonals nicht anwendbar. *
 Zuständigkeiten
 1 Für die Berufsfachschulen sowie deren Lehrpersonen gilt das Amt für Berufsbildung und Berufsberatung als zuständiges Amt, für die Mittelschulen sowie die Mittelschullehrpersonen das Amt für Mittel- und Hochschulen. *
 2 Das Amt ist zuständig für die Entbindung vom Amtsgeheimnis und für Schulleitungsmitglieder ist es Bewilligungsinstanz bei Nebenbeschäftigungen oder öffentlichen Ämtern.
-3 Soweit diese Verordnung nichts anderes bestimmt, gilt für Rektoren und Rektorin nen in personalrechtlicher Hinsicht der Chef oder die Chefin des betreffenden Amtes
+3 Soweit diese Verordnung nichts anderes bestimmt, gilt für Rektoren und Rektorinnen in personalrechtlicher Hinsicht der Chef oder die Chefin des betreffenden Amtes
 als zuständig, für andere Lehrpersonen der Rektor oder die Rektorin. *
 4 Zuständiges Departement ist das Departement für Erziehung und Kultur.
 § 4
@@ -91,15 +92,19 @@ Lehrerfahrung;
 
 2
 
-RSV BM
-
 413.141
 
+RSV BM
+
 § 5
+
 Berufsschullehrbeauftragte
-1 Lehrpersonen mit wenig Unterrichtserfahrung oder ohne anerkanntes Lehrdiplom
+
+Lehrpersonen mit wenig Unterrichtserfahrung oder ohne anerkanntes Lehrdiplom
 für den Einsatz auf der entsprechenden Stufe werden als Lehrbeauftragte 1 angestellt. Über Ausnahmen befindet das Amt im Einzelfall. *
 2 Lehrbeauftragte 2 verfügen über Unterrichtserfahrung sowie ein anerkanntes Lehrdiplom für den Einsatz auf der entsprechenden Stufe. *
+1
+
 § 6
 Mittelschullehrbeauftragte
 1 Lehrbeauftragte 1 verfügen in der Regel über eine abgeschlossene akademische
@@ -121,9 +126,7 @@ während dreier Jahre ununterbrochen über dem oberen Grenzwert, hat die Lehrper
 Mehrfachanstellungen
 1 Von Mehrfachanstellungen wird gesprochen, wenn eine Person gleichzeitig mehrere Dienstverhältnisse oder bezahlte Engagements im Rahmen von Kommissionen,
 im Nebenamt oder als Expertin und Experte beim Kanton inne hat.
-2 Der maximale Beschäftigungsgrad aller kantonalen Anstellungen und Engagements
-darf 110 % nicht übersteigen. In begründeten Fällen können zeitlich beschränkte
-Ausnahmen bewilligt werden.
+2 Der maximale Beschäftigungsgrad aller kantonalen Anstellungen und Engagements darf 110 % nicht übersteigen. In begründeten Fällen können zeitlich beschränkte Ausnahmen bewilligt werden.
 
 3
 
@@ -140,7 +143,7 @@ von Lehrbeauftragten zu Hauptlehrpersonen oder in dringenden Fällen. *
 § 10
 Rechtsnatur der Anstellung
 1 Das Arbeitsverhältnis ist öffentlichrechtlich.
-2 Anstellung und Kündigung sowie weitere Anordnungen im Sinne von § 4 des Gesetzes über die Verwaltungsrechtspflege 1) erfolgen in Form eines Entscheides.
+2 Anstellung und Kündigung sowie weitere Anordnungen im Sinne von § 4 des Gesetzes über die Verwaltungsrechtspflege1) erfolgen in Form eines Entscheides.
 3 Mit Lehrpersonen der Weiterbildung, der höheren Berufsbildung oder mit Praxislehrpersonen können Verträge nach dem Obligationenrecht 2) geschlossen werden. *
 § 11
 Anstellungsinstanz
@@ -172,12 +175,16 @@ SR 220
 RSV BM
 
 § 14
+
 Anstellung Lehrbeauftragte
-1 Lehrbeauftragte 1 im Berufsfachschulbereich werden in der Regel für ein Schuljahr
+
+Lehrbeauftragte 1 im Berufsfachschulbereich werden in der Regel für ein Schuljahr
 angestellt, wobei der Beschäftigungsumfang für jedes Semester individuell festgelegt wird. Lehrbeauftragte 2 im Berufsfachschulbereich werden semesterweise angestellt. *
 2 Lehrbeauftragte im Mittelschulbereich werden semesterweise angestellt. Anstellungen als Lehrbeauftragte 1 können um höchstens drei Semester verlängert werden. *
 3 … *
 4 Nach vier Jahren ununterbrochener Anstellung als Lehrbeauftragte oder Lehrbeauftragter kann eine unbefristete Anstellung vorgenommen werden. *
+1
+
 § 15 *
 
 …*
@@ -256,13 +263,15 @@ Anspruch auf berufliche Beratung durch den Kanton.
 
 6
 
-RSV BM
-
 413.141
 
+RSV BM
+
 § 22
+
 Kündigungsfristen und -termine
-1 Arbeitsverhältnisse können unter Vorbehalt abweichender Regelungen beidseitig
+
+Arbeitsverhältnisse können unter Vorbehalt abweichender Regelungen beidseitig
 unter Einhaltung einer Frist von drei Monaten auf das Ende eines Semesters, das
 heisst auf den 31. Juli oder den 31. Januar, aufgelöst werden. Die Frist beginnt mit
 dem Zugang der Kündigung.
@@ -271,6 +280,8 @@ Tagen beendet werden. Wird eine Stellvertretung im Voraus für mindestens sechs
 Monate eingegangen, beträgt die Kündigungsfrist einen Monat.
 3 Bei Schwangerschaft können Lehrerinnen bis spätestens drei Monate vor dem ärztlich bestimmten Geburtstermin auf das Ende des bezahlten Mutterschaftsurlaubs
 kündigen. *
+1
+
 § 23
 Kündigungsgründe
 1 Die Kündigung darf nicht missbräuchlich sein.
@@ -294,7 +305,7 @@ Frist zur positiven Veränderung anzusetzen.
 Folgen einer ungerechtfertigten oder diskriminierenden Kündigung
 1 Bei missbräuchlichen oder ohne sachlichen Grund ausgesprochenen Kündigungen
 gelten für die Folgen und die Verwirkung der Ansprüche die Bestimmungen des
-Schweizerischen Obligationenrechts 1) über die missbräuchliche Kündigung sinngemäss.
+Schweizerischen Obligationenrechts1) über die missbräuchliche Kündigung sinngemäss.
 2 Die Folgen einer diskriminierenden Kündigung aufgrund des Geschlechts richten
 sich nach den Bestimmungen des Gleichstellungsgesetzes 2) wobei auch eine Entschädigung geltend gemacht werden kann.
 
@@ -307,16 +318,20 @@ SR 151.1
 7
 
 413.141
+§ 25
 
 RSV BM
 
-§ 25
 Fristlose Kündigung
-1 Aus wichtigem Grund kann das Anstellungsverhältnis beidseitig ohne Einhaltung
-von Fristen und Terminen aufgelöst werden. Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein dem Kündigenden nach Treu und Glauben die Fortsetzung des Anstellungsverhältnisses nicht zumutbar ist.
+
+Aus wichtigem Grund kann das Anstellungsverhältnis beidseitig ohne Einhaltung
+von Fristen und Terminen aufgelöst werden. Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein dem Kündigenden nach Treu und Glauben die
+Fortsetzung des Anstellungsverhältnisses nicht zumutbar ist.
 2 Die fristlose Kündigung hat unverzüglich nach Kenntnis des wichtigen Grundes zu
 erfolgen.
 3 Die Folgen der fristlosen Kündigung richten sich nach den entsprechenden Bestimmungen des Schweizerischen Obligationenrechts.
+1
+
 § 26
 Kündigung zur Unzeit
 1 Ausser bei einer fristlosen Kündigung können Lehrpersonen nicht gekündigt werden: *
@@ -366,28 +381,27 @@ Bewilligung
 Unbezahlter Urlaub
 1 Unbezahlter Urlaub kann bis längstens 12 Monate bewilligt werden, wenn der ordentliche Schulbetrieb gewährleistet ist.
 2 Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet er bis längstens
-12 Monate, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
+12 Monate, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlen den Sparbeiträge können durch freiwillige Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
 § 30
 Bezahlter Urlaub
 1 Bezahlter Urlaub wird gewährt für Urlaub aus persönlichen oder familiären Gründen, sofern die entsprechenden Voraussetzungen gegeben sind.
 2 Für J+S-Aus- und -Weiterbildungskurse, für die ein Anspruch auf Entschädigung
 aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub bis zu fünf Tagen pro
 Kalenderjahr gewährt.
-3 Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender
-Tätigkeiten und der entsprechenden Ausbildung kann zusätzlich bis zu fünf Tagen
-pro Kalenderjahr bezahlter Urlaub gewährt werden.
+3 Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender Tätigkeiten und der entsprechenden Ausbildung kann zusätzlich bis zu fünf Tagen pro Kalenderjahr bezahlter Urlaub gewährt werden.
 4 Bezahlter Urlaub kann überdies gewährt werden für ein Bildungssemester und allgemein, wo dies der Urlaubsgrund rechtfertigt, insbesondere bei im Interesse der
 Schule liegender Weiterbildung. *
 
 9
 
 413.141
+§ 31
 
 RSV BM
 
-§ 31
 Bildungssemester
-1 Das Departement kann einer Lehrperson auf Gesuch hin unter folgenden Voraussetzungen ein einmalig besoldetes Bildungssemester gewähren: *
+
+Das Departement kann einer Lehrperson auf Gesuch hin unter folgenden Voraussetzungen ein einmalig besoldetes Bildungssemester gewähren: *
 1. * sie muss mindestens zehn Jahre mit einem durchschnittlichen Pensum von wenigstens 50 % als Hauptlehrperson an einer kantonalen Schule unterrichtet haben, davon die letzten fünf Jahre ohne Unterbruch und unmittelbar vor dem
 Bildungssemester; nach einer Tätigkeit in einer thurgauischen Schulleitung
 kann von den letzten beiden Voraussetzungen abgesehen werden;
@@ -404,10 +418,11 @@ fördern.
 bis zum vollendeten 55. Altersjahr anzutreten. Er ist in der Regel zusammenhängend
 zu beziehen. In begründeten Fällen kann eine Aufteilung bewilligt werden. *
 3 § 46 Absätze 3 und 4 gelten sinngemäss.
-4 Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich
-über die Mindestanforderungen an das Bildungsprogramm, die Kostentragung unter
-den Schulen, die Pensengrenze und Besoldungsberechnung bei Teilübertritten an die
-Pädagogische Hochschule Thurgau und das Verfahren. *
+4 Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich über die Mindestanforderungen an das Bildungsprogramm, die Kostentragung
+unter den Schulen, die Pensengrenze und Besoldungsberechnung bei Teilübertritten
+an die Pädagogische Hochschule Thurgau und das Verfahren. *
+1
+
 § 32
 Finanzierung und Rückzahlung
 1 Die Besoldung richtet sich nach dem durchschnittlichen Beschäftigungsgrad als
@@ -475,13 +490,15 @@ Eltern des Lebenspartners oder der -partnerin
 8.9.
 Schwiegertöchter und -söhne
 1 Tag
-8.10. Lebenspartnerin oder Lebenspartner des Sohnes oder der Tochter 1 Tag
+8.10. Lebenspartnerin oder Lebenspartner des Sohnes oder
+der Tochter
+1 Tag
 8.11. Grosseltern
 1 Tag
 8.12. Begräbnis eines Arbeitskollegen oder einer Arbeitskollegin
 ½ Tag
 3 Unter gleicher Voraussetzung und nämlichem Vorbehalt besteht für die Organisation der Pflege eines Kindes oder Stiefkindes und die Pflege während der Organisationsphase pro Ereignis ein Anspruch auf bis zu zwei Tagen bezahlter Urlaub. Auf
-Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des Kindes vorzu weisen.
+Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des Kindes vorzuweisen.
 4 Bei Vorliegen anderer Gründe, welche die Beanspruchung von Unterrichtszeit notwendig machen, können statt bezahltem Urlaub Lektionenverschiebungen oder unbezahlte Urlaube bewilligt werden.
 § 33a * Schwangerschafts- und Mutterschaftsurlaub
 1 Der Schwangerschaftsurlaub beginnt zwei Wochen vor dem ärztlich bestimmten
@@ -491,13 +508,6 @@ Rektor oder die Rektorin im Einverständnis mit der Lehrerin den Beginn des
 Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende
 um höchstens zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin verschieben.
 3 Unterrichtsfreie Zeit, Ausfälle wegen Krankheit oder Unfall, Urlaube sowie Feierund Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
-4 Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub nach der Besoldungsverordnung des Grossen Rates1) und der Verordnung des Regierungsrates
-zur Besoldungsverordnung2).
-1)
-2)
-
-177.22
-177.223
 
 11
 
@@ -505,25 +515,22 @@ zur Besoldungsverordnung2).
 
 RSV BM
 
+Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub nach der Besoldungsverordnung des Grossen Rates1) und der Verordnung des Regierungsrates
+zur Besoldungsverordnung2).
+4
+
 § 34
 Altersentlastung
-1 Hauptlehrpersonen, welche das 58. Altersjahr vollendet haben, werden auf Gesuch
-hin ab dem folgenden Semester um maximal drei Lektionen pro Woche ohne Besoldungsreduktion entlastet, höchstens jedoch bis zu einem Pensum von drei Lektionen
-unter dem für sie geltenden Pflichtpensum.
-2 Das Departement erlässt Richtlinien zur Berechtigung bei vorgängiger Reduktion
-des Pensums aus gesundheitlichen Gründen, bei nachträglicher Reduktion des Pensums, bei Ausdehnung der Beschäftigung durch Pensenaufstockung und bei Übernahme von Sonderaufgaben, Zusatzlektionen und Nebenerwerben.
-3 Es beachtet folgende Vorgaben:
-1. * Bei besoldungswirksamen Reduktionen aus gesundheitlichen Gründen nach
-vollendetem 54. Altersjahr verschiebt sich die Entlastungsgrenze auf sechs
-Lektionen unter das für die Lehrperson geltende Pflichtpensum;
-2.
-die nachträgliche Reduktion des Pensums führt zur gestaffelten Kürzung der
-Altersentlastung, eine Reduktion um mehr als zwei Drittel des Pensums
-schliesst sie aus.
+1 Hauptlehrpersonen mit einem Beschäftigungsgrad von mindestens 50 %, welche
+das 59. Altersjahr vollendet haben, werden auf Gesuch hin ab dem folgenden Se mester im Umfang von 10 % des aktuellen Beschäftigungsgrads ohne Besoldungsreduktion entlastet. *
+2 Das Departement erlässt Richtlinien zur Berechnung der Altersentlastung bei
+Mehrfachanstellungen im Sinne von § 8a. *
+3 … *
 § 35
 Arbeitszeugnis
 1 Jede Lehrperson hat Anspruch auf Ausstellung eines Arbeitszeugnisses, das sich
-über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr Verhalten ausspricht. *
+über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr
+Verhalten ausspricht. *
 2 Auf besonderes Verlangen hat sich das Zeugnis auf Angaben über Art und Dauer
 des Arbeitsverhältnisses zu beschränken.
 § 36
@@ -535,21 +542,26 @@ des Personalrechts, die sich auf grosse Teile von ihr oder ihre Gesamtheit auswi
 3 Die Information erfolgt über die Rektoren und Rektorinnen.
 § 37
 Mitwirkung
-1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt der Kanton vor
-Erlass, materieller Änderung oder Aufhebung von personalrechtlichen Bestimmungen sowie in grundlegenden Personal-, Führungs- und Organisationsfragen, die sich
-auf grosse Teile der Lehrerschaft oder ihre Gesamtheit auswirken, den Rektorenkonferenzen sowie dem Verband Bildung Thurgau Gelegenheit zur Vernehmlassung. *
+1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt der Kanton
+vor Erlass, materieller Änderung oder Aufhebung von personalrechtlichen Bestimmungen sowie in grundlegenden Personal-, Führungs- und Organisationsfragen, die
+sich auf grosse Teile der Lehrerschaft oder ihre Gesamtheit auswirken, den Rektorenkonferenzen sowie dem Verband Bildung Thurgau Gelegenheit zur Vernehmlassung. *
+2 Die genannten Partner können in ihrem Bereich Anträge auf Erlass und Vollzug
+personalrechtlicher Bestimmungen stellen.
+1)
+2)
 
 12
+
+177.22
+177.223
 
 413.141
 
 RSV BM
 
-Die genannten Partner können in ihrem Bereich Anträge auf Erlass und Vollzug
-personalrechtlicher Bestimmungen stellen.
-3 In Fragen der Arbeitssicherheit und des Gesundheitsschutzes zieht der Kanton sie
+In Fragen der Arbeitssicherheit und des Gesundheitsschutzes zieht der Kanton sie
 zur Mitwirkung bei.
-2
+3
 
 5. Besoldung und weitere finanzielle Leistungen
 § 38
@@ -582,9 +594,9 @@ Frühlingssemesters verlässt. *
 
 RSV BM
 
-Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst sich
-der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten
-beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für unbezahlte Urlaube analog. *
+Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst
+sich der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für
+unbezahlte Urlaube analog. *
 3
 
 § 43
@@ -707,8 +719,10 @@ solche über die Gesamttätigkeit oder das Umfeld.
 RSV BM
 
 § 51
+
 Beurteilung und Folgen
-1 Es gibt die folgenden zwei Beurteilungsstufen:
+
+Es gibt die folgenden zwei Beurteilungsstufen:
 1.
 Prädikat «gut»: Die wesentlichen Leistungs- und Verhaltensanforderungen
 wurden erfüllt;
@@ -719,6 +733,8 @@ Prädikat «ungenügend»: Wesentliche Leistungs- oder Verhaltensanforderungen w
 Die Kosten gehen zu Lasten der Lehrperson. *
 4 Fällt die Beurteilung nach der Überprüfungsphase erneut ungenügend aus, ist eine
 Kündigung auszusprechen.
+1
+
 § 52
 Anhörungsverfahren
 1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen das
@@ -759,8 +775,7 @@ Pflichtlektionenzahl Mittelschulen *
 1 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt
 1. * 23 für Deutsch, Alte Sprachen, moderne Fremdsprachen, Mathematik, naturwissenschaftliche sowie geistes- und sozialwissenschaftliche Fächer, Religion,
 Lebenskunde, Informatik, Allgemeine Didaktik, Schwerpunkt- und Ergänzungsfächer ohne Anteil Instrumentalunterricht;
-2. * 26 für Sport, Bildnerisches Gestalten, Gestaltungslehre, Textiles und Nichttextiles Werken, Musik, Chor, Orchester, Rhythmik, Musik im Klassenunterricht,
-Bürokommunikation, Schreiben;
+2. * 26 für Sport, Bildnerisches Gestalten, Gestaltungslehre, Textiles und Nichttextiles Werken, Musik, Chor, Orchester, Rhythmik, Musik im Klassenunterricht, Bürokommunikation, Schreiben;
 3.
 28 für Instrumentalunterricht an der Pädagogischen Maturitätsschule;
 4.
@@ -782,15 +797,19 @@ von drei Lektionen. *
 
 18
 
-RSV BM
-
 413.141
 
+RSV BM
+
 § 59
+
 Pensenfestlegung
-1 Der Rektor oder die Rektorin nimmt die Pensenzuteilung vor und legt bei Lehrpersonen mit variablem Beschäftigungsgrad den Umfang des Pensums fest. *
+
+Der Rektor oder die Rektorin nimmt die Pensenzuteilung vor und legt bei Lehrpersonen mit variablem Beschäftigungsgrad den Umfang des Pensums fest. *
 2 Abweichungen von den im Stundenplan festgelegten Unterrichtszeiten bedürfen
 der Bewilligung durch den Rektor oder die Rektorin. Die Bewilligung kann mit Bedingungen verbunden werden.
+1
+
 § 60
 Unterricht an anderen Schulen
 1 Können an einer Schule nicht genügend Lektionen zugeteilt werden, kann das Departement Lehrpersonen vorübergehend verpflichten, die fehlenden Lektionen an einer anderen Berufs- oder Mittelschule zu erteilen. *
@@ -818,22 +837,25 @@ Anrechnung für leitende Funktionen
 19
 
 413.141
+§ 63
 
 RSV BM
 
-§ 63
 Zusatzleistungen
-1 Für schulische Aufträge ausserhalb von Unterrichtstätigkeit und Berufsauftrag, die
+
+Für schulische Aufträge ausserhalb von Unterrichtstätigkeit und Berufsauftrag, die
 mit einer erheblichen zeitlichen Zusatzbelastung verbunden sind, kann das Departement eine Pensenentlastung von einer bis vier Wochenlektionen bewilligen. Für
 Schulen mit Lektionenpool gewährt der Rektor oder die Rektorin die Entlastung aus
 diesem.
 2 Für Aufträge von übergeordnetem schulischem Interesse, die mit einer erheblichen
 zeitlichen Zusatzbelastung verbunden sind, kann das Departement eine Pensenentlastung bewilligen.
 3 Das Departement kann Richtlinien erlassen und in Ausnahmefällen statt einer Entlastung Entschädigungen vorsehen.
+1
+
 § 63a * Ablieferung an den Kanton
 1 Gebühren und Entschädigungen aus amtlicher Tätigkeit sowie Besoldungsbeiträge
 vom Bund oder von Dritten fallen grundsätzlich in die Staatskasse.
-2 Für die Bewilligung einer Ausnahme von der Ablieferungspflicht ist bei einer Entschädigung bis Fr. 2 000.– pro Jahr der Departementschef oder die Departementschefin, bei einer höheren Entschädigung der Regierungsrat zuständig. Dabei sind kumulativ folgende Bedingungen zu erfüllen:
+2 Für die Bewilligung einer Ausnahme von der Ablieferungspflicht ist bei einer Ent schädigung bis Fr. 2 000.– pro Jahr der Departementschef oder die Departementschefin, bei einer höheren Entschädigung der Regierungsrat zuständig. Dabei sind kumulativ folgende Bedingungen zu erfüllen:
 1.
 überwiegendes Interesse des Kantons, dass die externe Tätigkeit oder das
 Mandat von einer bestimmten Lehrperson ausgeübt wird;
@@ -850,9 +872,8 @@ im Beruf und den Vorgaben im Berufsauftrag weiterzubilden. *
 3 Der Rektor oder die Rektorin kann den Besuch von Kursen und anderen der Weiterbildung dienenden Veranstaltungen in der unterrichtsfreien Zeit anordnen.
 § 65 *
 Urheberrecht
-1 Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden, steht dem
-Kanton das alleinige Recht auf entgeltliche Verwertung sowie ein Gebrauchsrecht
-für seine Schulen zu.
+1 Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden, steht
+dem Kanton das alleinige Recht auf entgeltliche Verwertung sowie ein Gebrauchsrecht für seine Schulen zu.
 2 Das Eigentum an Werkexemplaren steht dem Kanton zu, wenn er überwiegend für
 die Materialkosten aufgekommen ist. Andernfalls kann er auf seine Kosten Kopien
 erstellen.
@@ -872,9 +893,9 @@ Lohnposition des massgebenden Lohnbandes eingestuft, welche mindestens der bishe
 1bis Führt die Anwendung der Anhänge 1 und 2 dieser Verordnung zu einer tieferen
 Besoldung als im Vormonat, wird in diejenige Lohnposition des massgebenden
 Lohnbandes eingestuft, welche mindestens der bisherigen Besoldung entspricht. Der
-Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohn bandes, wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition weitergeführt. *
+Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohnbandes, wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition weitergeführt. *
 2 Die Besitzstandswahrung nach den Absätzen 1 und 1bis gilt nur bei gleicher Tätigkeit und ununterbrochener Anstellung im thurgauischen Schuldienst. *
-§ 66b * Übergangsbestimmung Altersentlastung2)
+§ 66b * Übergangsbestimmung Altersentlastung
 1 Lehrpersonen, welche im ersten Semester des Schuljahres 2018/19 das 58. Altersjahr vollenden, haben bis zum 31. Januar 2020 Anspruch auf Altersentlastung gemäss bisheriger Regelung.
 2 Der Besitzstand gemäss Absatz 1 gilt nur bei unverändertem Beschäftigungsgrad
 und ununterbrochener Anstellung im Thurgauer Schuldienst.
@@ -895,10 +916,8 @@ und ununterbrochener Anstellung im Thurgauer Schuldienst.
 …
 
 1)
-2)
 
 177.250
-Betrifft Revision von § 34, Inkraftsetzung per 1. August 2019.
 
 21
 
@@ -912,7 +931,7 @@ RSV BM
 9. … *
 § 71
 
-...1)
+…
 
 § 72 *
 
@@ -924,19 +943,13 @@ RSV BM
 
 § 73
 
-...2)
+…
 
 § 74 *
 
 …
 
-1)
-2)
-
 22
-
-Aufhebung bisherigen Rechtes, ABl. 2004, Seite 568.
-Änderung bisherigen Rechtes, ABl. 2004, Seite 570 f. und ABl. 2006, Seite 1200 ff.
 
 413.141
 
@@ -987,6 +1000,7 @@ Erlasstitel
 § 9 Abs. 2
 § 10 Abs. 3
 § 10 Abs. 3
+§ 10 Abs. 3
 
 Beschluss
 02.03.2004
@@ -1032,6 +1046,7 @@ Beschluss
 16.08.2011
 16.05.2006
 16.08.2011
+10.11.2015
 
 Inkrafttreten
 01.06.2004
@@ -1077,6 +1092,7 @@ Inkrafttreten
 01.08.2011
 01.08.2006
 01.08.2011
+01.01.2016
 
 Änderung
 Erstfassung
@@ -1119,6 +1135,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1167,12 +1184,12 @@ ABl. 10/2004
 33/2011
 22/2006
 33/2011
+46/2015
 
 23
 
 413.141
 Element
-§ 10 Abs. 3
 § 11 Abs. 1
 § 11 Abs. 3
 § 13 Abs. 1
@@ -1216,14 +1233,15 @@ Titel 4.
 § 33 Abs. 2
 § 33 Abs. 2, 3.
 § 33a
-§ 34 Abs. 3, 1.
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 3
 
 24
 
 RSV BM
 
 Beschluss
-10.11.2015
 16.08.2011
 10.11.2015
 16.08.2011
@@ -1267,10 +1285,11 @@ Beschluss
 16.08.2011
 25.09.2018
 28.06.2005
-16.08.2011
+03.10.2017
+03.10.2017
+03.10.2017
 
 Inkrafttreten
-01.01.2016
 01.08.2011
 01.01.2016
 01.08.2011
@@ -1314,11 +1333,12 @@ Inkrafttreten
 01.08.2011
 01.01.2019
 01.07.2005
-01.08.2011
+01.08.2019
+01.08.2019
+01.08.2019
 
 Änderung
 geändert
-geändert
 aufgehoben
 geändert
 geändert
@@ -1362,9 +1382,10 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+aufgehoben
 
 Amtsblatt
-46/2015
 33/2011
 46/2015
 33/2011
@@ -1408,13 +1429,16 @@ Amtsblatt
 33/2011
 39/2018
 26/2005
-33/2011
+40/2017
+40/2017
+40/2017
 
 413.141
 
 RSV BM
 
 Element
+§ 34 Abs. 3, 1.
 § 35 Abs. 1
 § 37 Abs. 1
 § 37 Abs. 1
@@ -1463,6 +1487,7 @@ Titel 7.
 
 Beschluss
 16.08.2011
+16.08.2011
 16.05.2006
 10.11.2015
 16.08.2011
@@ -1509,6 +1534,7 @@ Beschluss
 16.08.2011
 
 Inkrafttreten
+01.08.2011
 01.08.2011
 01.08.2006
 01.01.2016
@@ -1562,6 +1588,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1603,6 +1630,7 @@ geändert
 geändert
 
 Amtsblatt
+33/2011
 33/2011
 22/2006
 46/2015
