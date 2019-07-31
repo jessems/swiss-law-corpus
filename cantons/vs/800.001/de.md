@@ -1,41 +1,41 @@
 ---
 jurisdiction: "VS"
 number: "800.001"
-title: "Verordnung, über das elektronische Informationsaustauschsystem im Gesundheitswesen,"
+title: "Verordnung über das elektronische Informationsaustauschsystem im Gesundheitswesen"
 lang: "de"
-version: "2014-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.001/versions/2053/show_as_json"
+version: "2019-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.001/versions/2544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19559"
 format: "lexwork"
 ---
 
 800.001
 
-Verordnung, über das elektronische Informationsaustauschsystem im Gesundheitswesen,
+Verordnung<br>über das elektronische Informationsaustauschsystem im Gesundheitswesen \*
 
-("Infomed" Verordnung)
-
-vom 18.09.2013 (Stand 01.09.2014)
+vom 18.09.2013 (Stand 01.08.2019)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen die Artikel 3 bis 6 des Bundesgesetzes über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG);
 
-eingesehen die Artikel 6 Absatz 3 und 28 Absatz 3 und 4 des Gesundheitsgesetzes vom 14. Februar 2008;
+eingesehen die Artikel 6 Absatz 3 und 28 Absatz 3 und 4 des Gesundheitsgesetzes vom 14. Februar 2008 (GG);
 
-eingesehen seinen Entscheid vom 23. Dezember 2009;
+eingesehen das Bundesgesetz über das elektronische Patientendossier vom 19. Juni 2015 (EPDG);
 
-eingesehen den Entwurf zum Bundesgesetz über das elektronische Patientendossier vom 29. Mai 2013 (EPDG);
+die nächste Formalisierung des interkantonalen Abkommens über den Verband CARA;
 
-auf Vorschlag des Departements für Gesundheit, Soziales und Kultur,
+auf Antrag des für die Gesundheit zuständigen Departements, \*
 
 verordnet:
 
 # 1 Allgemeine Bestimmungen
 
-###### Art. 1 Schaffung eines elektronischen Informationsaustauschsystems im Gesundheitswesen
+###### Art. 1 Gesundheits-Informationsaustauschsystem \*
 
-<sup>1</sup> Zwischen den Gesundheitsfachpersonen und deren Einrichtungen im Kanton wird ein gemeinsames elektronisches Informations- und Datenverarbeitungssystem im Gesundheitswesen geschaffen ("Infomed").
+<sup>1</sup> Ein gemeinschaftliches Gesundheitsinformationssystem durch elektronischen Informationsaustausch wird zwischen den Gesundheitsfachpersonen und deren Gesundheitseinrichtungen im Kanton genutzt. \*
+
+<sup>2</sup> Dieses System basiert auf der Plattform des interkantonalen Verbandes CARA. \*
 
 ###### Art. 2 Zwecke
 
@@ -47,29 +47,29 @@ verordnet:
 
 ###### Art. 3 Gemeinschaft
 
-<sup>1</sup> Für die Umsetzung des elektronischen Informationsaustauschsystems bildet der Kanton Wallis eine einzige organisatorische Einheit aus Gesundheitsfachpersonen und ihren Einrichtungen ("Gemeinschaft").
+<sup>1</sup> Bei der Umsetzung des Informationsaustauschsystems bilden die am interkantonalen Verband CARA beteiligten Kantone eine einzige Organisationseinheit von Gesundheitsfachpersonen und ihren Einrichtungen (Verband CARA). \*
 
-<sup>2</sup> Die Gesundheitsfachpersonen und Gesundheitseinrichtungen des Waadtländer Chablais, deren Patientinnen und Patienten im Wallis wohnen oder behandelt werden und die ins Informationsaustauschsystem eingebunden werden möchten, können ebenfalls Teil der Gemeinschaft bilden. \*
+<sup>2</sup> … \*
 
-###### Art. 4 Verantwortlichkeiten und Aufsicht
+###### Art. 4 Verantwortlichkeiten und Überwachung des Systems \*
 
-<sup>1</sup> Während der Projektumsetzungsphase ist ein vom Staatsrat ernanntes Direktionskomitee für das Informationsaustauschsystem verantwortlich.
+<sup>1</sup> Das Departement ist für die Überwachung des Informationsaustauschsystems verantwortlich. \*
 
-<sup>2</sup> Sobald das Informationsaustauschsystem in Betrieb genommen wird, wird das Direktionskomitee durch eine Stelle ersetzt, die nach Anhörung der Mitglieder der Gemeinschaft vom Staatsrat vorgeschlagen und verabschiedet wird und aus Vertretern und Vertreterinnen aller teilnehmenden Kreise und des Departements für Gesundheit, Soziales und Kultur (nachfolgend: das Departement) besteht.
+<sup>2</sup> Das Departement wird von der Begleitgruppe für die Umsetzung des elektronischen Dossiers (BGED) und seiner beratenden Kommission für den Schutz und die Sicherheit der Daten, welche vom Staatsrat bestimmt werden, unterstützt. \*
 
-<sup>3</sup> Das Departement beaufsichtigt das Informationsaustauschsystem.
+<sup>3</sup> … \*
 
-###### Art. 5 Zertifizierung oder "Label"
+###### Art. 5 Zertifizierung \*
 
-<sup>1</sup> Das Informationsaustauschsystem muss von einer spezialisierten Stelle zertifiziert werden.
+<sup>1</sup> Das Informationsaustauschsystem ist nach den Kriterien und Verfahren des Bundesrechts zertifiziert. \*
 
-<sup>2</sup> Das Informationsaustauschsystem wird gemäss den vom Bundesrecht vorgesehenen Kriterien und Verfahren zertifiziert, sobald diese in Kraft treten.
+<sup>2</sup> … \*
 
 ###### Art. 6 Unterbringung und Betrieb des Informationsaustauschsystems
 
-<sup>1</sup> Unterbringung und Betrieb des Informationsaustauschsystems werden der Stiftung des Zentralinstituts der Walliser Spitäler (ZIWS)(nachfolgend: die Stiftung) anvertraut und von der medizinischen und administrativen Informatikabteilung (SIMA) verwaltet.
+<sup>1</sup> Unterbringung und Betrieb des Informationsaustauschsystems wird dem technischen Partner des Verbandes CARA gemäss Bundesgesetzgebung anvertraut, welches insbesondere die sichere Speicherung von Daten in der Schweiz fordert. \*
 
-<sup>2</sup> Die Unterbringungs- und Betriebsbestimmungen werden in einer Vereinbarung zwischen der Stiftung und dem Departement präzisiert.
+<sup>2</sup> … \*
 
 # 3 Teilnahme am Informationsaustauschsystem
 
@@ -83,9 +83,11 @@ verordnet:
 
 <sup>1</sup> Die Teilnahme am Informationsaustauschsystem verlangt die schriftliche Einwilligung des urteilsfähigen Patienten oder der urteilsfähigen Patientin.
 
-<sup>2</sup> Die Einwilligung muss freiwillig erteilt werden, nachdem die betroffene Person angemessen über die Art und Weise der Datenbearbeitung und deren Auswirkungen informiert wurde.
+<sup>2</sup> Die Einwilligung zur Eröffnung eines elektronischen Dossiers muss freiwillig sein und mit angemessenen Informationen über die Art und Weise der Datenverarbeitung und die daraus resultierenden Folgen einhergehen. \*
 
 <sup>3</sup> Liegt die Einwilligung des Patienten oder der Patientin zur Erstellung eines elektronischen Patientendossiers vor, wird davon ausgegangen, dass die betroffene Person im Behandlungsfall damit einverstanden ist, dass die Gesundheitsfachpersonen darin Daten erfassen.
+
+<sup>3<sup>bis</sup></sup> Die an eine Gesundheitsfachperson erteilte Einwilligung zur Übermittlung von Dokumenten umfasst die vorübergehende Speicherung von Dokumenten und demographischen Daten (Transfermodus). \*
 
 <sup>4</sup> Die Einwilligung kann jederzeit schriftlich widerrufen werden.
 
@@ -139,9 +141,11 @@ verordnet:
 
 ###### Art. 15 Zugriffsliste
 
-<sup>1</sup> Der Patient oder die Patientin kann jederzeit die Liste der Gesundheitsfachpersonen und der Gesundheitseinrichtungen und Institutionen einsehen, die Zugriff auf seine Daten haben oder hatten.
+<sup>1</sup> Der Patient oder die Patientin kann jederzeit die Liste der Gesundheitsfachpersonen und der Gesundheitseinrichtungen und Institutionen erhalten, die Zugriff auf seine Daten haben oder hatten. \*
 
-<sup>2</sup> Die Zugriffsprotokolle müssen während Zehn Jahren aufbewahrt werden.
+<sup>2</sup> Die Zugriffsprotokolle müssen während 10 Jahren aufbewahrt werden. \*
+
+<sup>3</sup> Im Transfermodus werden alle Daten nach 30 Tagen von der Gemeinschafts-Plattform gelöscht. \*
 
 ###### Art. 16 Berichtigung von falschen oder unvollständigen Angaben
 
@@ -149,11 +153,11 @@ verordnet:
 
 # 6 Datenschutz
 
-###### Art. 17 Datenschutz und Datensicherheit
+###### Art. 17 Datenvertraulichkeit \*
 
-<sup>1</sup> Die eingegebenen Daten werden unter Einhaltung der Berufs- und Amtsgeheimnisvorgaben und der Datenschutzgesetzgebung vertraulich behandelt.
+<sup>1</sup> Die gesammelten Daten werden unter Einhaltung der Berufs- und Amtsgeheimnisvorgaben und der Datenschutzgesetzgebung vertraulich behandelt. \*
 
-<sup>2</sup> Um sicherzustellen, dass die geltenden Normen eingehalten werden, arbeitet während der Entwicklungsphase das Direktionskomitee mit der kantonalen Datenschutzbehörde zusammen und während der anschliessenden Betriebsphase, die für das Informationsaustauschsystem verantwortliche Stelle.
+<sup>2</sup> Das Departement arbeitet mit der kantonalen Datenschutzbehörde zusammen, um die Einhaltung der aktuellen Normen sicherzustellen. \*
 
 ###### Art. 18 Verwendung der Daten zu Statistikzwecken
 
@@ -179,6 +183,12 @@ verordnet:
 
 <sup>2</sup> Die Verordnung wird im Amtsblatt veröffentlicht und tritt am 1. Oktober 2013 in Kraft.
 
+# T1 Übergangsbestimmung der Änderung vom 19.06.2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Diese Gesetzgebung ist vorübergehend und gilt bis zum Inkrafttreten des interkantonalen Abkommens über den Verband CARA.
+
 CSW BO/Abl. 39/2013
 
 # Änderungstabelle - Nach Beschluss
@@ -188,11 +198,63 @@ CSW BO/Abl. 39/2013
 | 18.09.2013 | 01.10.2013 | Erlass | Erstfassung | BO/Abl. 39/2013 |
 | 13.08.2014 | 01.09.2014 | Art. 3 Abs. 2 | eingefügt | BO/Abl. 34/2014 |
 | 13.08.2014 | 01.09.2014 | Art. 11a | eingefügt | BO/Abl. 34/2014 |
+| 19.06.2019 | 01.08.2019 | Erlasstitel | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Ingress | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 1 | Titel geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 1 Abs. 1 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 1 Abs. 2 | eingefügt | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 3 Abs. 1 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 3 Abs. 2 | aufgehoben | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 4 | Titel geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 4 Abs. 1 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 4 Abs. 2 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 4 Abs. 3 | aufgehoben | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 5 | Titel geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 5 Abs. 1 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 5 Abs. 2 | aufgehoben | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 6 Abs. 1 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 6 Abs. 2 | aufgehoben | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 8 Abs. 2 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 8 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 15 Abs. 1 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 15 Abs. 2 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 15 Abs. 3 | eingefügt | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 17 | Titel geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 17 Abs. 1 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 17 Abs. 2 | geändert | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Titel T1 | eingefügt | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-059 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 18.09.2013 | 01.10.2013 | Erstfassung | BO/Abl. 39/2013 |
+| Erlasstitel | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Ingress | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 1 | 19.06.2019 | 01.08.2019 | Titel geändert | RO/AGS 2019-059 |
+| Art. 1 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 1 Abs. 2 | 19.06.2019 | 01.08.2019 | eingefügt | RO/AGS 2019-059 |
+| Art. 3 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
 | Art. 3 Abs. 2 | 13.08.2014 | 01.09.2014 | eingefügt | BO/Abl. 34/2014 |
+| Art. 3 Abs. 2 | 19.06.2019 | 01.08.2019 | aufgehoben | RO/AGS 2019-059 |
+| Art. 4 | 19.06.2019 | 01.08.2019 | Titel geändert | RO/AGS 2019-059 |
+| Art. 4 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 4 Abs. 2 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 4 Abs. 3 | 19.06.2019 | 01.08.2019 | aufgehoben | RO/AGS 2019-059 |
+| Art. 5 | 19.06.2019 | 01.08.2019 | Titel geändert | RO/AGS 2019-059 |
+| Art. 5 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 5 Abs. 2 | 19.06.2019 | 01.08.2019 | aufgehoben | RO/AGS 2019-059 |
+| Art. 6 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 6 Abs. 2 | 19.06.2019 | 01.08.2019 | aufgehoben | RO/AGS 2019-059 |
+| Art. 8 Abs. 2 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 8 Abs. 3<sup>bis</sup> | 19.06.2019 | 01.08.2019 | eingefügt | RO/AGS 2019-059 |
 | Art. 11a | 13.08.2014 | 01.09.2014 | eingefügt | BO/Abl. 34/2014 |
+| Art. 15 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 15 Abs. 2 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 15 Abs. 3 | 19.06.2019 | 01.08.2019 | eingefügt | RO/AGS 2019-059 |
+| Art. 17 | 19.06.2019 | 01.08.2019 | Titel geändert | RO/AGS 2019-059 |
+| Art. 17 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Art. 17 Abs. 2 | 19.06.2019 | 01.08.2019 | geändert | RO/AGS 2019-059 |
+| Titel T1 | 19.06.2019 | 01.08.2019 | eingefügt | RO/AGS 2019-059 |
+| Art. T1-1 | 19.06.2019 | 01.08.2019 | eingefügt | RO/AGS 2019-059 |

@@ -1,41 +1,41 @@
 ---
 jurisdiction: "VS"
 number: "800.001"
-title: "Verordnung, über das elektronische Informationsaustauschsystem im Gesundheitswesen,"
+title: "Verordnung über das elektronische Informationsaustauschsystem im Gesundheitswesen"
 lang: "fr"
-version: "2014-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.001/versions/2053/show_as_json"
+version: "2019-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.001/versions/2544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19559"
 format: "lexwork"
 ---
 
 800.001
 
-Ordonnance<br>concernant le système d'échange d'information sanitaire
+Ordonnance<br>concernant le système d'échange d'information sanitaire \*
 
-(Ordonnance "Infomed")
-
-du 18.09.2013 (état 01.09.2014)
+du 18.09.2013 (état 01.08.2019)
 
 Le Conseil d'Etat du canton du Valais
 
 vu les articles 3 à 6 de la loi fédérale sur l'échange d'informations entre les autorités de poursuite pénale de la Confédération et celles des autres Etats Schengen (Loi sur l'échange d'informations Schengen, LEIS);
 
-vu les articles 6 alinéa 3 et 28 alinéas 3 et 4 de la loi sur la santé du 14 février 2008;
+vu les articles 6 alinéa 3 et 28 alinéas 3 et 4 de la loi sur la santé du 14 février 2008 (LS);
 
-vu sa décision du 23 décembre 2009;
+vu la loi fédérale sur le dossier électronique du patient du 19 juin 2015 (LDEP);
 
-vu le projet de loi fédérale sur le dossier électronique du patient du 29 mai 2013 (LDEIP);
+vu la prochaine formalisation de la convention intercantonale sur la communauté CARA;
 
-sur la proposition du Département de la santé, des affaires sociales et de la culture,
+sur la proposition du département en charge de la santé, \*
 
 ordonne:
 
 # 1 Principes généraux
 
-###### Art. 1 Création d'un système d'échange d'information sanitaire
+###### Art. 1 Système d'échange d'information sanitaire \*
 
-<sup>1</sup> Un système communautaire d'information sanitaire par échange électronique d'informations entre les professionnels de la santé et les établissements et institutions sanitaires du canton (système "Infomed") est créé.
+<sup>1</sup> Un système communautaire d'information sanitaire par échange électronique d'informations est utilisé entre les professionnels de la santé et les établissements et institutions sanitaires du canton. \*
+
+<sup>2</sup> Ce système est basé sur la plateforme fournie par l'association intercantonale CARA. \*
 
 ###### Art. 2 Buts
 
@@ -47,29 +47,29 @@ ordonne:
 
 ###### Art. 3 Communauté
 
-<sup>1</sup> Dans la mise en oeuvre du système d'échange d'information, le canton du Valais forme une seule unité organisationnelle de professionnels de la santé et de leurs institutions ("communauté").
+<sup>1</sup> Dans la mise en œuvre du système d'échange d'information, les cantons participant à l'association intercantonale CARA forment une seule unité organisationnelle de professionnels de la santé et de leurs institutions (communauté CARA). \*
 
-<sup>2</sup> Les professionnels de la santé ou les institutions du Chablais vaudois dont les patients domiciliés ou traités en Valais souhaitent intégrer le système d'échange d'information peuvent aussi faire partie de la communauté. \*
+<sup>2</sup> … \*
 
-###### Art. 4 Responsabilités et surveillance du système
+###### Art. 4 Responsabilités et surveillance du système \*
 
-<sup>1</sup> Le comité de direction désigné par le Conseil d'Etat est responsable du système d'échange d'information durant la phase de mise en oeuvre du projet.
+<sup>1</sup> Le département est responsable de la surveillance du système d'échange d'information. \*
 
-<sup>2</sup> Lorsque le système d'information se trouve dans sa phase d'exploitation, le comité de direction est, après consultation des membres de la communauté, remplacé par un organisme proposé et approuvé par le Conseil d'Etat et regroupant des représentants de tous les participants et du Département de la santé, des affaires sociales et de la culture (ci-après: le département).
+<sup>2</sup> Le département est assisté par le Groupe d'accompagnement pour la mise en œuvre du dossier électronique (GADE) en Valais et sa commission consultative de la protection et sécurité des données qui sont désignés par le Conseil d'Etat. \*
 
-<sup>3</sup> Le système d'échange d'information est placé sous la surveillance du département.
+<sup>3</sup> … \*
 
-###### Art. 5 Certification ou "label"
+###### Art. 5 Certification \*
 
-<sup>1</sup> Le système d'échange d'information est certifié ou labellisé par un organisme spécialisé.
+<sup>1</sup> Le système d'échange d'information est certifié selon les critères et les procédures prévues par la législation fédérale. \*
 
-<sup>2</sup> Le système d'échange d'information est certifié selon les critères et les procédures prévues par la législation fédérale lorsqu'elle est en vigueur.
+<sup>2</sup> … \*
 
 ###### Art. 6 Hébergement et exploitation du système d'échange d'information
 
-<sup>1</sup> L'hébergement et l'exploitation du système d'échange d'information sont confiés à la Fondation de l'Institut central des hôpitaux valaisans (ICHV)(ci-après: la fondation) et gérés par le Service d'informatique médicale et administrative (SIMA).
+<sup>1</sup> L'hébergement et l'exploitation du système d'échange d'information sont confiés au partenaire technique de l'association CARA selon la législation fédérale, imposant notamment un stockage sécurisé des données en Suisse. \*
 
-<sup>2</sup> Les conditions d'hébergement et d'exploitation sont précisées dans une convention liant la fondation et le département.
+<sup>2</sup> … \*
 
 # 3 Participation au système d'échange d'information
 
@@ -83,9 +83,11 @@ ordonne:
 
 <sup>1</sup> La participation au système d'échange d'information requiert le consentement écrit du patient ou de la patiente capable de discernement.
 
-<sup>2</sup> Le consentement doit être libre et précédé des informations appropriées sur la manière dont les données sont traitées et sur les conséquences qui en résultent.
+<sup>2</sup> Le consentement pour l'ouverture d'un dossier électronique doit être libre et précédé des informations appropriées sur la manière dont les données sont traitées et sur les conséquences qui en résultent. \*
 
 <sup>3</sup> Le patient ou la patiente qui a donné son consentement à la constitution d'un dossier électronique est présumé accepter que les professionnels de la santé y saisissent des données en cas de traitement médical.
+
+<sup>3<sup>bis</sup></sup> Le consentement donné à un professionnel pour la transmission de documents inclut le stockage temporaire des documents et données démographiques (mode transfert). \*
 
 <sup>4</sup> Le consentement peut être révoqué en tout temps, par écrit.
 
@@ -139,9 +141,11 @@ ordonne:
 
 ###### Art. 15 Liste des accès
 
-<sup>1</sup> Le patient peut en tout temps obtenir la liste des professionnels de la santé et établissements et institutions sanitaires ayant accès ou ayant eu accès aux informations le concernant.
+<sup>1</sup> Le patient peut en tout temps obtenir la liste des professionnels de la santé et établissements et institutions sanitaires ayant accès ou ayant eu accès aux informations le concernant. \*
 
-<sup>2</sup> Les historiques doivent être conservés pendant dix ans.
+<sup>2</sup> Les historiques doivent être conservés pendant dix ans. \*
+
+<sup>3</sup> Dans le cadre du mode transfert, toutes les données sont effacées de la plateforme de la communauté après 30 jours. \*
 
 ###### Art. 16 Rectification de données inexactes ou incomplètes
 
@@ -149,11 +153,11 @@ ordonne:
 
 # 6 Protection des données
 
-###### Art. 17 Confidentialité des données
+###### Art. 17 Confidentialité des données \*
 
-<sup>1</sup> Les données récoltées sont traitées confidentiellement, dans le respect des normes imposant le secret professionnel ou le secret de fonction et de la législation sur la protection des données.
+<sup>1</sup> Les données récoltées sont traitées confidentiellement, dans le respect des normes imposant le secret professionnel ou le secret de fonction et de la législation sur la protection des données. \*
 
-<sup>2</sup> Le comité de direction dans la phase de développement puis l'organisme responsable du système d'échange d'information dans la phase d'exploitation collaborent avec l'autorité cantonale chargée de la protection des données pour assurer le respect des normes en vigueur.
+<sup>2</sup> Le département collabore avec l'autorité cantonale chargée de la protection des données pour assurer le respect des normes en vigueur. \*
 
 ###### Art. 18 Utilisation des données à des fins statistiques
 
@@ -179,6 +183,12 @@ ordonne:
 
 <sup>2</sup> La présente ordonnance est publiée au Bulletin officiel et entre en vigueur le 1<sup>er</sup> octobre 2013.
 
+# T1 Disposition transitoire de la modification du 19.06.2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Cette législation est transitoire et s'applique jusqu'à l'entrée en vigueur de la convention intercantonale sur la communauté CARA.
+
 RCV BO/Abl. 39/2013
 
 # Tableau des modifications par date de décision
@@ -188,11 +198,63 @@ RCV BO/Abl. 39/2013
 | 18.09.2013 | 01.10.2013 | Acte législatif | première version | BO/Abl. 39/2013 |
 | 13.08.2014 | 01.09.2014 | Art. 3 al. 2 | introduit | BO/Abl. 34/2014 |
 | 13.08.2014 | 01.09.2014 | Art. 11a | introduit | BO/Abl. 34/2014 |
+| 19.06.2019 | 01.08.2019 | Titre de l'acte législatif | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Préambule | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 1 | titre modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 1 al. 1 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 1 al. 2 | introduit | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 3 al. 1 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 3 al. 2 | abrogé | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 4 | titre modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 4 al. 1 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 4 al. 2 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 4 al. 3 | abrogé | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 5 | titre modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 5 al. 1 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 5 al. 2 | abrogé | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 6 al. 1 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 6 al. 2 | abrogé | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 8 al. 2 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 8 al. 3<sup>bis</sup> | introduit | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 15 al. 1 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 15 al. 2 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 15 al. 3 | introduit | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 17 | titre modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 17 al. 1 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. 17 al. 2 | modifié | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Titre T1 | introduit | RO/AGS 2019-059 |
+| 19.06.2019 | 01.08.2019 | Art. T1-1 | introduit | RO/AGS 2019-059 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 18.09.2013 | 01.10.2013 | première version | BO/Abl. 39/2013 |
+| Titre de l'acte législatif | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Préambule | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 1 | 19.06.2019 | 01.08.2019 | titre modifié | RO/AGS 2019-059 |
+| Art. 1 al. 1 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 1 al. 2 | 19.06.2019 | 01.08.2019 | introduit | RO/AGS 2019-059 |
+| Art. 3 al. 1 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
 | Art. 3 al. 2 | 13.08.2014 | 01.09.2014 | introduit | BO/Abl. 34/2014 |
+| Art. 3 al. 2 | 19.06.2019 | 01.08.2019 | abrogé | RO/AGS 2019-059 |
+| Art. 4 | 19.06.2019 | 01.08.2019 | titre modifié | RO/AGS 2019-059 |
+| Art. 4 al. 1 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 4 al. 2 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 4 al. 3 | 19.06.2019 | 01.08.2019 | abrogé | RO/AGS 2019-059 |
+| Art. 5 | 19.06.2019 | 01.08.2019 | titre modifié | RO/AGS 2019-059 |
+| Art. 5 al. 1 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 5 al. 2 | 19.06.2019 | 01.08.2019 | abrogé | RO/AGS 2019-059 |
+| Art. 6 al. 1 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 6 al. 2 | 19.06.2019 | 01.08.2019 | abrogé | RO/AGS 2019-059 |
+| Art. 8 al. 2 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 8 al. 3<sup>bis</sup> | 19.06.2019 | 01.08.2019 | introduit | RO/AGS 2019-059 |
 | Art. 11a | 13.08.2014 | 01.09.2014 | introduit | BO/Abl. 34/2014 |
+| Art. 15 al. 1 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 15 al. 2 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 15 al. 3 | 19.06.2019 | 01.08.2019 | introduit | RO/AGS 2019-059 |
+| Art. 17 | 19.06.2019 | 01.08.2019 | titre modifié | RO/AGS 2019-059 |
+| Art. 17 al. 1 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Art. 17 al. 2 | 19.06.2019 | 01.08.2019 | modifié | RO/AGS 2019-059 |
+| Titre T1 | 19.06.2019 | 01.08.2019 | introduit | RO/AGS 2019-059 |
+| Art. T1-1 | 19.06.2019 | 01.08.2019 | introduit | RO/AGS 2019-059 |
