@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.253"
 title: "Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/91139/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/91141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18344"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Ausbildung an
 den Fachmittelschulen der Thurgauischen Kantonsschulen
-vom 25. Januar 2005 (Stand 1. August 2017)
+vom 25. Januar 2005 (Stand 1. August 2019)
 
 1. Unterricht
 § 1
@@ -125,11 +125,13 @@ Note 1: sehr schwach
 
 RRV Ausbildung an den Fachmittelschulen
 
+§ 6
+
 413.253
 
-§ 6
 Definitive Promotion
-1 Eine Schülerin oder ein Schüler wird definitiv befördert, wenn
+
+Eine Schülerin oder ein Schüler wird definitiv befördert, wenn
 1.
 der Notendurchschnitt in den Promotionsfächern mindestens 4 beträgt;
 2.
@@ -137,6 +139,8 @@ höchstens zwei Promotionsnoten ungenügend sind und
 3.
 die Summe der Differenzen der ungenügenden Promotionsnoten zur Note 4
 den Wert 2 nicht übersteigt.
+1
+
 § 7
 Provisorische Promotion
 1 Eine Schülerin oder ein Schüler, die oder der die Bedingungen für eine definitive
@@ -144,8 +148,7 @@ Promotion nicht erfüllt, wird für das nächste Semester provisorisch promovier
 der Fachmittelschule nicht mehr als einmal provisorisch promoviert worden ist.
 § 8
 Nichtpromotion, Repetition
-1 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zuletzt besuchte
-Klasse wiederholen. An der Fachmittelschule kann nur einmal repetiert werden.
+1 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zuletzt besuchte Klasse wiederholen. An der Fachmittelschule kann nur einmal repetiert werden.
 § 9
 Ausnahmsweise Promotion
 1 Ausnahmsweise kann der Konvent aus wichtigen Gründen zugunsten der Schülerin
@@ -182,8 +185,8 @@ eine Fachmittelschulausweisnote verändern.
 
 § 13
 Selbstständige Arbeit FMS
-1 Im dritten Jahr ist unter der Leitung einer Fachlehrperson eine selbstständige Arbeit
-FMS anzufertigen. *
+1 Im dritten Jahr ist unter der Leitung einer Fachlehrperson eine selbstständige
+Arbeit FMS anzufertigen. *
 2 Die selbstständige Arbeit FMS wird mit einer halben oder ganzen Note bewertet.
 Diese zählt als Fachmittelschulausweisnote.
 § 14 *
@@ -229,25 +232,28 @@ Viertelstunde.
 3 … *
 § 17
 Hilfsmittel
-1 Die Schulleitung bezeichnet auf Antrag der Lehrpersonen die erlaubten Hilfsmit tel. *
+1 Die Schulleitung bezeichnet auf Antrag der Lehrpersonen die erlaubten Hilfsmittel. *
 
 4
 
 RRV Ausbildung an den Fachmittelschulen
 
+§ 18
+
 413.253
 
-§ 18
 Prüfungsnote
-1 Falls schriftlich und mündlich geprüft wird, errechnen sich die Prüfungsnoten als
+
+Falls schriftlich und mündlich geprüft wird, errechnen sich die Prüfungsnoten als
 Durchschnitt aus der schriftlichen und der mündlichen Note.
+1
+
 § 19
 Erfahrungsnote
 1 Die Erfahrungsnote ist der Durchschnitt der beiden letzten Zeugnisnoten.
 2 In den Grundlagenfächergruppen, der Fächergruppe Biologie, Physik, Chemie und
 der Fächergruppe Wirtschaft/Recht, Geographie, werden für die Ermittlung der Erfahrungsnoten die einzelnen Fächer gleichgewichtig berücksichtigt. *
-3 In der berufsfeldspezifischen Fächergruppe Bildnerisches Gestalten/Werken, Musik
-wird je die letzte Zeugnisnote gleichgewichtig berücksichtigt. *
+3 In der berufsfeldspezifischen Fächergruppe Bildnerisches Gestalten/Werken, Musik wird je die letzte Zeugnisnote gleichgewichtig berücksichtigt. *
 4 Im Berufsfeld Gesundheit/Pädagogik werden in der Fächergruppe Physik, Chemie
 (im Rahmen von Naturwissenschaften) die beiden Fächer gleichgewichtig berücksichtigt. *
 5 Fehlen bei einzelnen Schülerinnen oder Schülern in einem Fach oder einer Fächergruppe die Grundlagen für die Erfahrungsnote, so sind diese durch eine Prüfung zu
@@ -280,7 +286,7 @@ die Prüfung einmal wiederholen.
 
 RRV Ausbildung an den Fachmittelschulen
 
-Für die Ermittlung der Erfahrungsnoten sind die Zeugnisse aus den nicht wieder holten Semestern und aus dem Wiederholungsjahr massgebend.
+Für die Ermittlung der Erfahrungsnoten sind die Zeugnisse aus den nicht wiederholten Semestern und aus dem Wiederholungsjahr massgebend.
 2
 
 § 23
@@ -290,7 +296,7 @@ Einsichtsrecht
 Fachmittelschulausweis
 1 Wer die Prüfung bestanden hat, erhält den Fachmittelschulausweis, der von der
 Vorsteherin oder dem Vorsteher des Departements für Erziehung und Kultur und der
-Rektorin oder dem Rektor unterzeichnet wird. Er enthält die Fachmittelschulaus weisnoten sowie das Thema der selbstständigen Arbeit FMS.
+Rektorin oder dem Rektor unterzeichnet wird. Er enthält die Fachmittelschulausweisnoten sowie das Thema der selbstständigen Arbeit FMS.
 
 4. Erwerb der Fachmatura Gesundheit *
 § 25 *
@@ -384,7 +390,7 @@ Note der zweiten Prüfung.
 2 Massgebend für die Zulassung ist die Platzierung auf der Rangliste aufgrund des
 Notenschnittes des Zeugnisses vom 5. Semester.
 3 Nicht aufgenommene Schülerinnen und Schüler werden in einer Warteliste nach
-Rangierung geführt. Wird ein Platz frei, wird der oder die erste auf der Liste aufge nommen.
+Rangierung geführt. Wird ein Platz frei, wird der oder die erste auf der Liste aufgenommen.
 § 31a * Vorausgesetzte Leistungen
 1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Pädagogik sind folgende
 Leistungen zu erbringen:
@@ -427,19 +433,25 @@ Selbstlernaufträgen zu erbringen.
 
 RRV Ausbildung an den Fachmittelschulen
 
+§ 31c *
+
 413.253
 
-§ 31c *
 Fachmaturaarbeit
-1 Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
-2 Bei einer ungenügenden Bewertung der schriftlichen Arbeit ist eine einmalige
+
+Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
+Bei einer ungenügenden Bewertung der schriftlichen Arbeit ist eine einmalige
 Nachbesserung möglich. Bei einer Nachbesserung der Arbeit kann höchstens die
 Note 4 erzielt werden. *
+2bis Eine genügende schriftliche Arbeit ist Voraussetzung, um an die Präsentation zugelassen zu werden. *
 3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
 Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
 zu 1/3 gewichtet.
 4 Sollte die Fachmaturaarbeit aufgrund der Präsentation ungenügend werden, kann
 diese vor den Prüfungen noch einmal präsentiert werden. Bei einer erneuten Präsentation kann höchstens die Note 4 erzielt werden. *
+1
+2
+
 § 31d * Zulassung zur Prüfung
 1 Für eine Zulassung zur Prüfung muss die Note für die Fachmaturaarbeit mindestens 4 betragen.
 2 Wer aufgrund einer ungenügenden Note für die Fachmaturaarbeit nicht zur Prüfung
@@ -462,30 +474,28 @@ Naturwissenschaften
 Geistes- und Sozialwissenschaften
 5.1 Geschichte
 5.2 Geografie
-
-schriftlich und mündlich
-schriftlich und mündlich
-schriftlich und mündlich
-mündlich
-mündlich
-mündlich
-mündlich
-mündlich
-
 § 31f *
 Prüfungsdauer
 1 Die Dauer der schriftlichen Prüfungen beträgt
 1.
 Deutsch
-180 Minuten
 2.
 Mathematik
-120 Minuten
 3.
 Englisch
+
+schriftlich und mündlich
+schriftlich und mündlich
+schriftlich und mündlich
+mündlich
+mündlich
+mündlich
+mündlich
+mündlich
+
+180 Minuten
 120 Minuten
-2 Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder Schüler eine
-Viertelstunde.
+120 Minuten
 
 9
 
@@ -493,16 +503,19 @@ Viertelstunde.
 
 RRV Ausbildung an den Fachmittelschulen
 
+Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder Schüler eine
+Viertelstunde.
+2
+
 § 31g * Bewertung der Prüfungsfächer
 1 Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen, die gleichgewichtig berücksichtigt werden, zusammen. Sie werden auf ganze oder halbe Noten gerundet.
-2 Ein anerkanntes extern erworbenes Sprachzertifikat Englisch dispensiert nicht von
-der Prüfung. Für die Note im Zeugnis wird es berücksichtigt. Für die Ermittlung der
-Note gelten die Empfehlungen der Eidgenössischen Berufsmaturitätskommission. Es
-zählt die bessere Note.
+2 Wer über ein extern erworbenes anerkanntes Sprachzertifikat Englisch mindestens
+im Niveau B2 gemäss Gemeinsamem Europäischen Referenzrahmen verfügt, kann
+von der Prüfung dispensiert werden. Für die Umrechnung der Prüfungsergebnisse
+von Punkten in Noten gilt die Empfehlung Nr. 11 der Schweizerischen Berufsbildungsämter-Konferenz (SBBK). *
 § 31h * Bestehen der Prüfung
 1 Die Prüfung ist bestanden, wenn
-1.
-der Notendurchschnitt aller fünf Noten der Prüfungsfächer mindestens 4 beträgt;
+1. * der Notendurchschnitt aller fünf Noten der Prüfungsfächer sowie der Fachmaturaarbeit mindestens 4 beträgt;
 2.
 höchstens zwei Noten der Prüfungsfächer ungenügend sind;
 3.
@@ -520,6 +533,12 @@ Fachmaturazeugnis
 Beurteilung der Fachmaturaarbeit sowie die Noten der Prüfungsfächer.
 2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
 
+10
+
+RRV Ausbildung an den Fachmittelschulen
+
+413.253
+
 5. Erwerb der Fachmatura Soziale Arbeit *
 § 32 *
 Vorausgesetzte Leistungen *
@@ -528,13 +547,6 @@ Vorausgesetzte Leistungen *
 Nachweis von mindestens 40 Wochen Arbeitspraxis, davon mindestens 24
 Wochen in einem Betrieb des Sozialwesens;
 2. * Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
-
-10
-
-RRV Ausbildung an den Fachmittelschulen
-
-413.253
-
 § 33 *
 Bewertung der Fachmaturaarbeit
 1 Die Fachmaturaarbeit mit Bezug zum Praktikum wird von der betreuenden Lehrperson unter Beizug einer Expertin oder eines Experten bewertet.
@@ -559,13 +571,15 @@ Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
 das erfolgreiche Absolvieren des Praktikums sowie das Thema und die Beurteilung
 der Fachmaturaarbeit.
-2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
 
 11
 
 413.253
 
 RRV Ausbildung an den Fachmittelschulen
+
+Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
+2
 
 6. Erwerb der Fachmatura Kommunikation und Information *
 § 38 *
@@ -609,15 +623,19 @@ und die weiteren Nachweise gemäss § 38 erbracht worden sind. *
 
 RRV Ausbildung an den Fachmittelschulen
 
+§ 44 *
+
 413.253
 
-§ 44 *
 Wiederholung der Fachmatura
-1 Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen. *
+
+Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen. *
 2 Eine Wiederholung ist einmal möglich.
 3 Wenn der Nachweis für die Sprachaufenthalte oder Sprachzertifikate nicht erbracht
 wurde, kann dieser im darauffolgenden Fachmaturajahr erbracht werden. Eine genügende Fachmaturaarbeit und ein bestandenes Praktikum müssen nicht wiederholt
 werden.
+1
+
 § 45 *
 Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
@@ -688,6 +706,7 @@ Titel 4.
 § 25 Abs. 1
 § 25 Abs. 1
 § 25 Abs. 1, 1.
+§ 25 Abs. 1, 2.
 
 14
 
@@ -735,6 +754,7 @@ Beschluss
 15.12.2009
 03.05.2016
 03.05.2016
+03.05.2016
 
 Inkrafttreten
 01.08.2005
@@ -780,6 +800,7 @@ Inkrafttreten
 01.01.2010
 01.08.2016
 01.08.2016
+01.08.2016
 
 Änderung
 Erstfassung
@@ -811,6 +832,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -870,13 +892,13 @@ ABl. 4/2005
 51/2009
 19/2016
 19/2016
+19/2016
 
 413.253
 
 RRV Ausbildung an den Fachmittelschulen
 
 Element
-§ 25 Abs. 1, 2.
 § 25 Abs. 1, 3.
 § 26
 § 26
@@ -909,22 +931,23 @@ Titel 4a.
 § 31b
 § 31c
 § 31c Abs. 2
+§ 31c Abs. 2bis
 § 31c Abs. 4
 § 31d
 § 31e
 § 31f
 § 31g
+§ 31g Abs. 2
 § 31h
+§ 31h Abs. 1, 1.
 § 31i
 § 31i Abs. 1
 § 31j
 Titel 5.
 § 32
-§ 32
 
 Beschluss
 03.05.2016
-03.05.2016
 27.05.2008
 14.12.2010
 03.05.2016
@@ -956,22 +979,23 @@ Beschluss
 03.05.2016
 03.05.2016
 02.05.2017
+14.05.2019
 02.05.2017
 03.05.2016
 03.05.2016
 03.05.2016
 03.05.2016
+14.05.2019
 03.05.2016
+14.05.2019
 03.05.2016
 02.05.2017
 03.05.2016
 14.12.2010
 14.12.2010
-03.05.2016
 
 Inkrafttreten
 01.08.2016
-01.08.2016
 31.05.2008
 01.01.2011
 01.08.2016
@@ -1003,18 +1027,20 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.06.2017
+01.08.2019
 01.06.2017
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2019
 01.08.2016
+01.08.2019
 01.08.2016
 01.06.2017
 01.08.2016
 01.01.2011
 01.01.2011
-01.08.2016
 
 Änderung
 geändert
@@ -1022,7 +1048,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1056,16 +1081,17 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
-Titel geändert
 
 Amtsblatt
 19/2016
-19/2016
 22/2008
 50/2010
 19/2016
@@ -1097,23 +1123,26 @@ Amtsblatt
 19/2016
 19/2016
 18/2017
+20/2019
 18/2017
 19/2016
 19/2016
 19/2016
 19/2016
+20/2019
 19/2016
+20/2019
 19/2016
 18/2017
 19/2016
 50/2010
 50/2010
-19/2016
 
 15
 
 413.253
 Element
+§ 32
 § 32 Abs. 1, 2.
 § 33
 § 34
@@ -1151,6 +1180,7 @@ RRV Ausbildung an den Fachmittelschulen
 
 Beschluss
 03.05.2016
+03.05.2016
 14.12.2010
 14.12.2010
 14.12.2010
@@ -1183,6 +1213,7 @@ Beschluss
 
 Inkrafttreten
 01.08.2016
+01.08.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1214,6 +1245,7 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+Titel geändert
 geändert
 eingefügt
 eingefügt
@@ -1246,6 +1278,7 @@ eingefügt
 Inhalt geändert
 
 Amtsblatt
+19/2016
 19/2016
 50/2010
 50/2010
