@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/90928/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/214341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 411.111
 
 Verordnung des Regierungsrates über die Volksschule
-vom 11. Dezember 2007 (Stand 1. August 2018)
+(RRV VG)
+vom 11. Dezember 2007 (Stand 1. August 2019)
 
 1. Aufsicht und kantonale Leistungen
 1.1. … *
@@ -29,8 +30,7 @@ erteilen.
 § 2
 Dienstleistungen
 1 Der Kanton berät und unterstützt Lehrpersonen, Schulleitungen, Behörden und deren Mitglieder in berufsbezogenen Fragen und in schulischen Angelegenheiten, namentlich: *
-1. * …
-2. * …
+1.–2. *…
 3. * in Entwicklungs- und Veränderungsprozessen;
 4. * bei schulischen, erzieherischen oder persönlichen Schwierigkeiten von Schülern oder Schülerinnen;
 5. * mit Vermittlung und Empfehlung pädagogisch-psychologischer, heilpädagogischer oder ärztlicher Massnahmen;
@@ -44,7 +44,7 @@ und Schwächen von Schulen;
 
 411.111
 
-RRV Volksschule (RRV VG)
+RRV VG
 
 8. * in finanziellen Fragen;
 9. * mit Förderung präventiver Massnahmen;
@@ -62,7 +62,8 @@ die Organisationen der Lehrerschaft im Auftrag des Kantons durchführen, namentl
 Schulpsychologische Abklärungen und Beratung
 1 Der Kanton bietet im Zusammenhang mit schulischen Problemen psychologische
 und pädagogische Abklärungen von Schülerinnen und Schülern an.
-2 Werden Untersuchungen oder Besprechungen vor Ort gewünscht, stellen die Schulgemeinden geeignete Räume unentgeltlich zur Verfügung.
+2 Werden Untersuchungen oder Besprechungen vor Ort gewünscht, stellen die
+Schulgemeinden geeignete Räume unentgeltlich zur Verfügung.
 3 Abklärungsberichte und Untersuchungsergebnisse gehen an den Auftraggeber oder
 die Auftraggeberin, die Erziehungsberechtigten und in der Regel an die Lehrperson
 und die Schulleitung.
@@ -82,7 +83,7 @@ ist.
 
 …
 
-RRV Volksschule (RRV VG)
+RRV VG
 
 411.111
 
@@ -119,18 +120,19 @@ führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbaru
 mindestens alle drei Jahre.
 2 Wird die Führung durch ein Behördenmitglied wahrgenommen, muss sich dieses
 entsprechend der Aufgabe in Pädagogik, Personal- und Betriebsführung ausbilden
-und wie eine eingesetzte Schulleitung regelmässig weiterbilden. Das Amt kann einen
-Ausbildungsnachweis verlangen.
+und wie eine eingesetzte Schulleitung regelmässig weiterbilden. Das Amt kann
+einen Ausbildungsnachweis verlangen.
 
 3
 
 411.111
-
-RRV Volksschule (RRV VG)
-
 § 9
+
+RRV VG
+
 Qualität
-1 Die Schulgemeinden
+
+Die Schulgemeinden
 1.
 haben eine Planung der Qualitätssicherung und -entwicklung für Organisation,
 Führung und Unterricht, die sich auf die Schulgemeindeebene und die Schuleinheiten bezieht,
@@ -141,6 +143,8 @@ intern, lassen sie kantonal evaluieren und
 sorgen für die Umsetzung der Planung, Konzepte und Regelungen.
 2 Das Departement kann Vorgaben zur Qualität von Schulorganisation, Unterricht,
 Entwicklung und personeller sowie pädagogischer Führung festlegen. *
+1
+
 § 10
 Rekurse in der Schulgemeinde
 1 Rekursverfahren in der Schulgemeinde sind unentgeltlich.
@@ -149,8 +153,8 @@ Vertretung an Behördensitzungen
 1 In Schulgemeinden ohne eingesetzte Schulleitungen darf eine von der Lehrerschaft
 bestimmte Lehrperson an den Sitzungen der Schulbehörde mit beratender Stimme
 teilnehmen.
-2 Vertretungen an Behördensitzungen wahren in Personalbelangen den Ausstand. Die
-Behörde kann für einzelne Sitzungen weitere Ausschlüsse festlegen.
+2 Vertretungen an Behördensitzungen wahren in Personalbelangen den Ausstand.
+Die Behörde kann für einzelne Sitzungen weitere Ausschlüsse festlegen.
 
 2.2. Schule
 § 12
@@ -166,13 +170,15 @@ Schulbesuche
 
 4
 
-RRV Volksschule (RRV VG)
-
 411.111
 
+RRV VG
+
 § 14
+
 Klassengrösse
-1 Pro Abteilung sind folgende Schülerzahlen anzustreben:
+
+Pro Abteilung sind folgende Schülerzahlen anzustreben:
 1.
 Kindergarten 20;
 2.
@@ -189,6 +195,8 @@ Werken, Textilarbeit, Hauswirtschaftsunterricht an Sonderklassen 8.
 2 Liegen die Schülerzahlen pro Abteilung länger als zwei Jahre mehr als 20 % über
 oder mehr als 40 % unter dem Richtwert, ist eine Genehmigung der Schulaufsicht
 einzuholen.
+1
+
 § 15
 Laufbahnblätter
 1 Die Schulen führen für alle Schüler und Schülerinnen individuelle Laufbahnblätter.
@@ -201,8 +209,7 @@ Pflicht zur Beschulung
 § 17
 Schuljahr und Ferien
 1 Das Schuljahr beginnt am 1. August und endet am 31. Juli.
-2 … *
-3 … *
+2–3 … *
 4 Das Departement legt die Ferientermine fest und erlässt ergänzende Regelungen.
 § 18
 Vorzeitige Entlassung und Beendigung der Schule
@@ -214,13 +221,17 @@ der Schule anordnen oder bewilligen.
 5
 
 411.111
+§ 18a *
 
-RRV Volksschule (RRV VG)
+RRV VG
 
-§ 18a * Finanzielle Beiträge
-1 Die Schulgemeinden können von den Erziehungsberechtigten Beiträge für die Verpflegung während obligatorischer Klassenverlegungen, Exkursionen und Lager sowie anderer Pflichtveranstaltungen im Umfang der zu Hause anfallenden durchschnittlichen Einsparungen erheben. *
-2 Der Beitrag der Erziehungsberechtigten darf je nach Alter des Kindes maximal
-zwischen Fr. 10.– und 16.– pro Verpflegungstag betragen. *
+Finanzielle Beiträge
+
+Die Beiträge der Erziehungsberechtigten für obligatorische Klassenverlegungen,
+Exkursionen, Lager und andere Pflichtveranstaltungen dürfen Fr. 22 pro Tag nicht
+überschreiten. *
+2 … *
+1
 
 3. Schulleitung
 § 19
@@ -241,33 +252,33 @@ einen gleichwertigen Abschluss, mehrjährige Erfahrung mit Bezug zum
 schweizerischen Bildungswesen sowie Führungserfahrung verfügt,
 2.
 eine von der EDK anerkannte Schulleitungsausbildung absolviert hat oder
-sich spätestens bei Anstellungsbeginn zu einer solchen Ausbildung innert dreier Jahre verpflichtet und
-3.
-mindestens 42 Stunden Vertiefungskurse absolviert hat oder sich verpflichtet,
-diese nachzuholen.
+sich spätestens bei Anstellungsbeginn zu einer solchen Ausbildung innert
+dreier Jahre verpflichtet und
+3. * die vom Amt festgelegten Vertiefungskurse absolviert hat oder sich verpflichtet, diese nachzuholen.
 2 Die Anstellungen sind dem Amt zu unterbreiten. Es entscheidet über die Gleichwertigkeit anderer Voraussetzungen oder Ausbildungen.
 § 21
 Schulleitungen mit Unterrichtspensen
 1 Schulleiter und Schulleiterinnen, die in der gleichen Gemeinde an der Volksschule
 oder einem Kindergarten im Teilpensum unterrichten, werden einheitlich in der
 Rechtsstellung als Schulleiter oder Schulleiterin angestellt.
+2 Für den Unterrichtsteil gelten die Pflichten für Volksschul- oder Kindergartenlehrpersonen sinngemäss. Namentlich gilt für diesen Teil der Berufsauftrag wie für eine
+Teilzeitlehrperson.
 
 6
 
-RRV Volksschule (RRV VG)
-
 411.111
 
-Für den Unterrichtsteil gelten die Pflichten für Volksschul- oder Kindergartenlehrpersonen sinngemäss. Namentlich gilt für diesen Teil der Berufsauftrag wie für eine
-Teilzeitlehrperson.
-2
+RRV VG
 
 § 22 *
+
 Besoldung
-1 Schulleiterinnen und Schulleiter werden je nach Vorbildung und Funktion in die
+
+Schulleiterinnen und Schulleiter werden je nach Vorbildung und Funktion in die
 Lohnklassen 21 bis 23 des Staatspersonals eingereiht.
-2 Für den Unterrichtsteil erfolgt die Besoldung gemäss der Lohnklasse, welche dem
-für die entsprechende Lehrtätigkeit vorbehaltenen Lohnband zugrunde liegt.
+2 Für den Unterrichtsteil erfolgt die Besoldung innerhalb des Lohnbandes der entsprechenden Lehrtätigkeit und Schulstufe gemäss § 3 der Verordnung des Grossen
+Rates über die Besoldung der Lehrpersonen1). *
+1
 
 4. Spezielle Bestimmungen zu Stufen
 4.1. Kindergarten
@@ -291,11 +302,15 @@ werden könnte. Als Schulstandort gilt auch eine Tagesschule.
 4 Die Kindergarten- und Primarstufe muss mit einem Pensum von je mindestens
 60 % vertreten sein.
 
+1)
+
+RB 177.250
+
 7
 
 411.111
 
-RRV Volksschule (RRV VG)
+RRV VG
 
 § 23b *
 
@@ -325,13 +340,13 @@ Leistungsspektrums der Sekundarschule, zusammenzustellen.
 § 26
 Wechsel in der Sekundarschule
 1 Für Wechsel von Niveau, Typ und Leistungszug in der Sekundarschule gilt
-§ 24 Absatz 1 sinngemäss.
+§ 24 Abs. 1 sinngemäss.
 2 Wechsel können auf den Beginn jedes Semesters oder auf weitere von der Schulgemeinde festgelegte Termine vorgenommen werden. Im Einverständnis mit den Erziehungsberechtigten sowie bei Sekundarschulen ohne äussere Typengliederung
 oder ohne Niveauführung können sie auch zu anderen Zeitpunkten erfolgen. *
 
 8
 
-RRV Volksschule (RRV VG)
+RRV VG
 
 411.111
 
@@ -340,7 +355,7 @@ Das Departement erlässt ergänzende Bestimmungen zur Promotion und zu Wechseln.
 
 § 27
 Hoher Grad an innerer Differenzierung in der Sekundarschule
-1 In der Sekundarschule kann auf eine äussere Typengliederung oder eine Niveau führung verzichtet werden, wenn
+1 In der Sekundarschule kann auf eine äussere Typengliederung oder eine Niveauführung verzichtet werden, wenn
 1.
 in jeder Klasse das ganze Leistungsspektrum der Regelschule geführt wird;
 2.
@@ -348,7 +363,7 @@ der Unterricht in den Fächern Deutsch, Französisch, Englisch, Mathematik
 und Realien, soweit sie von einem Verzicht betroffen sind, mit mindestens
 zwei Leistungszügen oder einer darüber hinausgehenden Differenzierung geführt wird;
 3.
-die Zugehörigkeit zu einem Leistungszug für die in Ziffer 2 genannten Fächer
+die Zugehörigkeit zu einem Leistungszug für die in Ziff. 2 genannten Fächer
 mindestens auf jeden Zeugniszeitpunkt hin festgestellt wird;
 4.
 für die ganze Schuleinheit in gleicher Weise auf eine äussere Typengliederung
@@ -358,6 +373,8 @@ oder eine Niveauführung verzichtet wird.
 § 28
 Förderung
 1 Kinder sind gemäss ihren individuellen Anlagen angemessen zu fördern.
+1bis Die Schulgemeinde informiert die Erziehungsberechtigten frühzeitig über
+Angebote der vorschulischen Sprachförderung. *
 2 Die Schulgemeinde erlässt ein Förderkonzept, welches folgende Bereiche regelt: *
 1. * Zielsetzung und Festlegung der sonderpädagogischen Massnahmen von der
 frühen Kindheit bis Ende der Schulpflicht sowie der Massnahmen der Begabtenförderung;
@@ -372,14 +389,15 @@ Massnahmen.
 Aufgabenhilfe
 1 Ist ein Schüler oder eine Schülerin regelmässig nicht in der Lage, die Hausaufgaben ordentlich zu erledigen, sorgt die Schulbehörde dafür, dass sie unter Aufsicht
 und in geeigneten Räumlichkeiten gelöst werden können.
-2 Die Erziehungsberechtigten haben die Kosten der Aufgabenhilfe zu übernehmen,
-sofern die Schulbehörde nicht anders entscheidet.
 
 9
 
 411.111
 
-RRV Volksschule (RRV VG)
+RRV VG
+
+Die Erziehungsberechtigten haben sich an den Kosten der Aufgabenhilfe zu beteiligen, sofern die Schulbehörde nicht anders entscheidet. *
+2
 
 § 30
 Nachhilfeunterricht
@@ -407,17 +425,29 @@ Einschulungsklassen
 § 34
 Sonderklassen
 1 Sonderklassen dienen der Förderung von schulbildungsfähigen Kindern mit allgemeiner Lernbehinderung oder Verhaltensauffälligkeiten.
-2 Die Schulung in Sonderklassen kann mit teilweisem Unterricht in der Regelklasse
-verbunden werden.
-§ 35 *
 
 10
 
-…
-
-RRV Volksschule (RRV VG)
-
 411.111
+
+RRV VG
+
+Die Schulung in Sonderklassen kann mit teilweisem Unterricht in der Regelklasse
+verbunden werden.
+2
+
+§ 34a * Integrationskurse
+1 Für fremdsprachige Jugendliche werden an maximal sechs Standorten Integrationskurse 1a angeboten. Die Klassengrösse beträgt mindestens fünf Schüler oder Schülerinnen.
+2 Jugendliche werden ab dem Schuljahr aufgenommen, in dem sie das 13. Altersjahr
+vollenden. Sie besuchen den Kurs spätestens in dem Schuljahr, in dem sie das 16.
+Altersjahr vollenden.
+3 Der Integrationskurs 1a dauert in der Regel längstens ein Jahr und hat insbesondere
+das Erlernen der deutschen Sprache zum Inhalt.
+4 Das Departement schliesst mit den durchführenden Schulgemeinden Leistungsvereinbarungen ab. Die Angebote stehen auch anderen Schulgemeinden offen, die pro
+Integrationsschüler oder -schülerin eine angemessene Abgeltung leisten.
+§ 35 *
+
+…
 
 § 35a * Lernzielanpassungen
 1 Erreicht ein Schüler oder eine Schülerin trotz differenziertem Unterricht und sonderpädagogischen Massnahmen Lernziele nicht, können Lernzielanpassungen bewilligt werden.
@@ -430,36 +460,35 @@ ausgesetzt, kann eine Dispensation von einem Fach erfolgen. *
 1ter In den übrigen Fällen entscheidet die Schulbehörde oder die Schulleitung mit
 dem Einverständnis der Erziehungsberechtigten. Die Dispensation ist der Schulaufsicht vorgängig zur Kenntnis zu bringen. *
 2 Dispensierte Schüler und Schülerinnen sind durch geeignete Massnahmen zu fördern. *
-3 § 35a Absätze 2 und 3 gelten sinngemäss.
+3 § 35a Abs. 2 und Abs. 3 gelten sinngemäss.
+
+11
+
+411.111
 § 36
+
+RRV VG
+
 Arbeitseinsätze
-1 Arbeitseinsätze gelten als pädagogische Massnahme für einzelne Schülerinnen und
+
+Arbeitseinsätze gelten als pädagogische Massnahme für einzelne Schülerinnen und
 Schüler und kommen in der Regel an der Sekundarschule in Frage.
 2 Die Schule begleitet die Arbeitseinsätze und verfolgt die Wirkung der Massnahme
 mit den Erziehungsberechtigten und den Betrieben.
 3 Die Vorgaben des Bundes für Kinder- und Jugendarbeit sind zu beachten.
 4 … *
+1
+
 § 37
 Förderung von Kindern mit besonderen Begabungen *
 1 Der Förderung besonders begabter Kinder ist durch eine individuelle Betreuung
 und durch die Einrichtung spezifischer Programme und Organisationsformen Rechnung zu tragen.
 2 Die Förderung geschieht in der Regel integriert in den Regelklassenunterricht.
-
-11
-
-411.111
-
-RRV Volksschule (RRV VG)
-
-Die Schulgemeinde kann Abweichungen im Stundenplan und Absenzen bewilligen,
-die für die Teilnahme an spezifischen Förderprogrammen unabhängig der Fachrichtung erforderlich sind. Sie hat hierzu die Zustimmung der Schulaufsicht einzuholen,
-soweit in einem Semester durchschnittlich mehr als zwei Wochenlektionen betroffen
-sind. *
-3
-
+3 Die Schulgemeinde kann Abweichungen im Stundenplan und Absenzen bewilligen, die für die Teilnahme an spezifischen Förderprogrammen unabhängig der Fachrichtung erforderlich sind. Sie hat hierzu die Zustimmung der Schulaufsicht einzuholen, soweit in einem Semester durchschnittlich mehr als zwei Wochenlektionen
+betroffen sind. *
 § 38
 Begabtenförderung in Sport und Musik
-1 Das Departement erlässt ein vom Regierungsrat zu genehmigendes Rahmenkon zept für schulergänzende Angebote zur Begabtenförderung in Sport und Musik, das
+1 Das Departement erlässt ein vom Regierungsrat zu genehmigendes Rahmenkonzept für schulergänzende Angebote zur Begabtenförderung in Sport und Musik, das
 namentlich folgende Belange regelt:
 1.
 Beitrag des Kantons und Beiträge der Schulortgemeinde, in der das Kind
@@ -479,10 +508,21 @@ die Stundentafel anpassen.
 1 Das Überspringen einer Klasse kann gestattet werden, wenn zu erwarten ist, dass
 die erforderlichen Leistungen leicht erfüllt werden und die soziale sowie emotionale
 Entwicklung gesund erfolgen.
+
+12
+
+411.111
+
+RRV VG
+
 § 40
+
 Repetition
-1 Repetitionen werden angeordnet, wenn zu erwarten ist, dass mit ihnen Leistungsprobleme oder Rückstände in der persönlichen Entwicklung langfristig beseitigt
+
+Repetitionen werden angeordnet, wenn zu erwarten ist, dass mit ihnen Leistungsprobleme oder Rückstände in der persönlichen Entwicklung langfristig beseitigt
 werden.
+1
+
 § 41 *
 Regelung Kindergarteneintritt
 1 Die Schulgemeinde informiert schriftlich bis zum 1. Januar die Erziehungsberechtigten über den Kindergarteneintritt.
@@ -491,30 +531,36 @@ Kind für den Kindergarten als angemeldet gilt, sofern sie nicht schriftlich bis
 1. März (Eingang Schulgemeinde) die Verschiebung um ein Jahr erklären. Ergänzt
 wird die Information mit dem Hinweis, dass auch bei einer Verschiebung der Kin dergarten zwei Jahre dauert.
 3 Trifft die Erklärung zur Verschiebung des Kindergarteneintritts nach dem 1. März
-bei der Schulgemeinde ein, kann sie unter Vorbehalt von § 42 Absatz 2 nur berücksichtigt werden, sofern dies schulorganisatorisch möglich ist.
-
-12
-
-RRV Volksschule (RRV VG)
-
-411.111
-
+bei der Schulgemeinde ein, kann sie unter Vorbehalt von § 42 Abs. 2 nur berücksichtigt werden, sofern dies schulorganisatorisch möglich ist.
 § 42 *
 Vorverlegen und Hinausschieben von Ein- und Übertritt
 1 Ein Vorverlegen des Eintritts in den Kindergarten oder des Übertritts in die Primarschule erfolgt nach den Regelungen des Überspringens einer Klasse. *
 2 Ein Hinausschieben des Eintritts in den Kindergarten oder des Übertritts in die Primarschule ist möglich, wenn mit dem vorgesehenen Eintritt oder Übertritt die schulische oder persönliche Entwicklung gefährdet wäre.
 3 Ein Ein- oder Übertritt kann in Ausnahmefällen rückgängig gemacht werden. *
+§ 42a * Schulärztliche und schulzahnärztliche Betreuung
+1 Die schulärztliche und die schulzahnärztliche Betreuung umfasst namentlich die
+Beauftragung eines Schularztes oder einer Schulärztin und eines Schulzahnarztes
+oder einer Schulzahnärztin, regelmässige schulärztliche und schulzahnärztliche Untersuchungen sowie den zahnprophylaktischen Unterricht.
+2 Das Departement erlässt eine ergänzende Richtlinie.
 
 6. Religionsunterricht
 § 43 *
 Religionsunterricht
 1 Der Religionsunterricht als konfessionelle Glaubenslehre wird von den Landeskirchen erteilt und in Zusammenarbeit mit den Schulträgern organisiert. Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten werden.
-2 Maximal zwei Lektionen pro Woche können am Vormittag vor oder innerhalb der
+
+13
+
+411.111
+
+RRV VG
+
+Maximal zwei Lektionen pro Woche können am Vormittag vor oder innerhalb der
 Blockzeit oder am Nachmittag in die ordentliche Unterrichtszeit integriert werden.
 Findet der Religionsunterricht während der Blockzeit statt, muss die Betreuung von
 Kindern, die den Religionsunterricht nicht besuchen, durch die Schule sichergestellt
 sein. *
 3 Die Kosten des Religionsunterrichts gehen zu Lasten der Landeskirchen.
+2
 
 7. Private Schulung
 § 44
@@ -528,13 +574,6 @@ die nicht entstanden wären, wenn das Kind eine öffentliche Schule besucht hät
 können die daraus erwachsenden Kosten den Erziehungsberechtigten überbunden
 werden, wenn die Möglichkeit bestanden hätte, ihr Kind an Stelle einer privaten
 Schulung in der öffentlichen Schule unterrichten zu lassen.
-
-13
-
-411.111
-
-RRV Volksschule (RRV VG)
-
 § 45
 Privatschulen
 1 Die Bewilligung für einen Privatschulbetrieb wird erteilt, wenn aufgrund des unterbreiteten Programms der Anschluss an eine weiterführende öffentliche Schule
@@ -549,16 +588,18 @@ Nicht öffentlicher Unterricht
 Kantons erfüllt werden.
 2 Das Departement erlässt eine ergänzende Richtlinie.
 
+14
+
+RRV VG
+
+411.111
+
 8. Schlussbestimmungen
 § 47
 Übergangsregelung Basisstufe *
 1 Schulen, welche die Basisstufe per 1. August 2014 einführen wollen, reichen ihr
 Gesuch bis am 10. Januar 2014 ein. Das Departement entscheidet bis Ende Februar
 2014. *
-1. * …
-2. * …
-3. * …
-4. * …
 2 Die fünf bisherigen Versuchsschulen sind an ihren Standort gebunden und gelten
 durch den Versuch als bewilligt. *
 § 48 *
@@ -573,11 +614,11 @@ Inkrafttreten
 1 Das Gesetz über die Volksschule sowie diese Verordnung treten am 1. Januar 2008
 in Kraft.
 
-14
+15
 
 411.111
 
-RRV Volksschule (RRV VG)
+RRV VG
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -612,18 +653,21 @@ Titel 1.3.
 § 17 Abs. 3
 § 18a
 § 18a Abs. 1
+§ 18a Abs. 1
+§ 18a Abs. 2
 § 18a Abs. 2
 § 19 Abs. 1
 § 19 Abs. 1
 § 20
+§ 20 Abs. 1, 3.
 § 22
+§ 22 Abs. 2
 § 23a
 § 23b
 § 24 Abs. 1
 § 24 Abs. 3
-§ 24 Abs. 4
-§ 26 Abs. 2
-§ 28 Abs. 2
+
+16
 
 Beschluss
 11.12.2007
@@ -657,18 +701,19 @@ Beschluss
 03.05.2016
 03.05.2016
 15.01.2018
+18.06.2019
 15.01.2018
+18.06.2019
 28.09.2010
 12.08.2014
 15.12.2009
+18.06.2019
 15.12.2009
+18.06.2019
 28.05.2013
 28.05.2013
 03.05.2016
 03.05.2016
-06.03.2018
-03.05.2016
-28.09.2010
 
 Inkrafttreten
 01.01.2008
@@ -702,18 +747,19 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 20.01.2018
+01.08.2019
 20.01.2018
+01.08.2019
 01.01.2011
 01.01.2015
 01.01.2010
+01.08.2019
 01.01.2010
+01.08.2019
 01.01.2014
 01.01.2014
 01.08.2016
 01.08.2016
-01.08.2018
-01.08.2016
-01.01.2011
 
 Änderung
 Erstfassung
@@ -749,14 +795,15 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -792,23 +839,29 @@ ABl. 50/2007
 19/2016
 19/2016
 3/2018
+25/2019
 3/2018
+25/2019
 39/2010
 33/2014
 51/2009
+25/2019
 51/2009
+25/2019
 22/2013
 22/2013
 19/2016
 19/2016
-10/2018
-19/2016
-39/2010
-
-15
 
 411.111
+
+RRV VG
+
 Element
+§ 24 Abs. 4
+§ 26 Abs. 2
+§ 28 Abs. 1bis
+§ 28 Abs. 2
 § 28 Abs. 2, 1.
 § 28 Abs. 2, 1.
 § 28 Abs. 2, 1.
@@ -818,6 +871,7 @@ Element
 § 28 Abs. 2, 5.
 § 28 Abs. 2, 6.
 § 28 Abs. 3
+§ 29 Abs. 2
 § 31
 § 31
 § 31 Abs. 1
@@ -827,6 +881,7 @@ Element
 § 32 Abs. 1
 § 32 Abs. 2
 § 32 Abs. 3
+§ 34a
 § 35
 § 35a
 § 35b
@@ -841,6 +896,7 @@ Element
 § 42
 § 42 Abs. 1
 § 42 Abs. 3
+§ 42a
 § 43
 § 43 Abs. 2
 § 47
@@ -848,15 +904,12 @@ Element
 § 47 Abs. 1, 1.
 § 47 Abs. 1, 2.
 § 47 Abs. 1, 3.
-§ 47 Abs. 1, 4.
-§ 47 Abs. 2
-§ 48
-
-16
-
-RRV Volksschule (RRV VG)
 
 Beschluss
+06.03.2018
+03.05.2016
+18.06.2019
+28.09.2010
 28.09.2010
 28.05.2013
 03.05.2016
@@ -866,6 +919,7 @@ Beschluss
 28.09.2010
 28.09.2010
 28.09.2010
+18.06.2019
 28.09.2010
 28.05.2013
 28.05.2013
@@ -875,6 +929,7 @@ Beschluss
 28.05.2013
 28.05.2013
 28.09.2010
+18.06.2019
 03.05.2016
 03.05.2016
 03.05.2016
@@ -889,6 +944,7 @@ Beschluss
 27.09.2011
 03.05.2016
 03.05.2016
+18.06.2019
 15.09.2009
 03.05.2016
 28.05.2013
@@ -896,11 +952,12 @@ Beschluss
 28.05.2013
 28.05.2013
 28.05.2013
-28.05.2013
-28.05.2013
-28.09.2010
 
 Inkrafttreten
+01.08.2018
+01.08.2016
+01.08.2019
+01.01.2011
 01.01.2011
 01.01.2014
 01.08.2016
@@ -910,6 +967,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.08.2019
 01.01.2011
 01.01.2014
 01.01.2014
@@ -919,6 +977,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2011
+01.08.2019
 01.08.2016
 01.08.2016
 01.08.2016
@@ -933,6 +992,7 @@ Inkrafttreten
 01.01.2012
 01.08.2016
 01.08.2016
+01.08.2019
 01.01.2010
 01.08.2016
 01.01.2014
@@ -940,11 +1000,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2011
 
 Änderung
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -954,6 +1015,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
@@ -963,6 +1025,7 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
@@ -977,6 +1040,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 Titel geändert
@@ -984,11 +1048,12 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-eingefügt
-geändert
 
 Amtsblatt
+10/2018
+19/2016
+25/2019
+39/2010
 39/2010
 22/2013
 19/2016
@@ -998,6 +1063,7 @@ Amtsblatt
 39/2010
 39/2010
 39/2010
+25/2019
 39/2010
 22/2013
 22/2013
@@ -1007,6 +1073,7 @@ Amtsblatt
 22/2013
 22/2013
 39/2010
+25/2019
 19/2016
 19/2016
 19/2016
@@ -1021,6 +1088,7 @@ Amtsblatt
 39/2011
 19/2016
 19/2016
+25/2019
 38/2009
 19/2016
 22/2013
@@ -1028,6 +1096,35 @@ Amtsblatt
 22/2013
 22/2013
 22/2013
+
+17
+
+411.111
+Element
+§ 47 Abs. 1, 4.
+§ 47 Abs. 2
+§ 48
+
+18
+
+RRV VG
+
+Beschluss
+28.05.2013
+28.05.2013
+28.09.2010
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2011
+
+Änderung
+aufgehoben
+eingefügt
+geändert
+
+Amtsblatt
 22/2013
 22/2013
 39/2010
