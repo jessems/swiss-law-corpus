@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.5.1"
 title: "Gesetz über die Sonderpädagogik"
 lang: "fr"
-version: "2018-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.5.1/versions/5666/show_as_json"
+version: "2019-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.5.1/versions/7199/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4633"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la pédagogie spécialisée
 
 (LPS)
 
-du 11.10.2017 (version entrée en vigueur le 01.08.2018)
+du 11.10.2017 (version entrée en vigueur le 01.08.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -173,7 +173,7 @@ Décrète:
 
 <sup>4</sup> Le corps enseignant spécialisé et le personnel de la pédagogie spécialisée engagés par les institutions de pédagogie spécialisée sont soumis à une convention collective de travail existante ou, à défaut, à la législation sur le personnel de l'Etat dans la mesure où la présente loi ou des dispositions d'exécution ne fixent pas de prescriptions particulières ou complémentaires. Ils accomplissent leur mission conformément aux principes énoncés dans la présente loi.
 
-<sup>5</sup> Le corps enseignant spécialisé, le personnel de la pédagogie spécialisée ainsi que les thérapeutes engagés par les institutions de pédagogie spécialisée doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Durant une période transitoire expirant le 31 décembre 2026, le candidat ou la candidate retenu‑e doit produire en sus un extrait ordinaire de son casier judiciaire.
+<sup>5</sup> Le corps enseignant spécialisé, le personnel de la pédagogie spécialisée ainsi que les thérapeutes engagés par les institutions de pédagogie spécialisée doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent. Durant une période transitoire expirant le 31 décembre 2041, le candidat ou la candidate retenu-e doit produire en sus un extrait ordinaire de son casier judiciaire.
 
 ###### Art. 15 Autorisation d'enseigner
 
@@ -395,7 +395,13 @@ Décrète:
 
 ###### Art. 42 Participation financière des parents ou de l'élève majeur–e
 
-<sup>1</sup> Une participation des parents ou de l'élève majeur‑e peut être exigée pour les frais des fournitures scolaires et de certaines activités scolaires ou parascolaires ainsi que pour les frais des repas et/ou des nuitées dans les structures de jour ou à caractère résidentiel.
+<sup>1</sup> Une participation des parents ou de l'élève majeur-e peut être exigée pour les frais de repas lors de certaines activités scolaires ainsi que pour les frais de repas et/ou de nuitées dans les structures de jour ou à caractère résidentiel.
+
+<sup>2</sup> Les activités scolaires se déroulant à l'étranger ou celles qui sont proposées sur inscription en dehors des unités d'enseignement hebdomadaires étant facultatives, une contribution peut être demandée aux parents dont les enfants sont inscrits afin de couvrir tout ou partie des frais effectifs.
+
+<sup>3</sup> Les semaines thématiques à options à l'école du cycle d'orientation se déroulant durant le temps scolaire peuvent comprendre des activités payantes, à la condition que les élèves aient le choix d'activités variées gratuites.
+
+<sup>4</sup> Le Conseil d'Etat peut fixer des montants maximaux.
 
 # 5 Voies de droit
 
@@ -463,15 +469,25 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 11.10.2017 | Acte | acte de base | 01.08.2018 | 2017_084 |
+| 27.03.2019 | Art. 14 al. 5 | modifié | 01.08.2019 | 2019_020 |
+| 27.03.2019 | Art. 42 al. 1 | modifié | 01.08.2019 | 2019_020 |
+| 27.03.2019 | Art. 42 al. 2 | introduit | 01.08.2019 | 2019_020 |
+| 27.03.2019 | Art. 42 al. 3 | introduit | 01.08.2019 | 2019_020 |
+| 27.03.2019 | Art. 42 al. 4 | introduit | 01.08.2019 | 2019_020 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.10.2017 | 01.08.2018 | 2017_084 |
+| Art. 14 al. 5 | modifié | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 al. 1 | modifié | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 al. 2 | introduit | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 al. 3 | introduit | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 al. 4 | introduit | 27.03.2019 | 01.08.2019 | 2019_020 |
 
-[^1]: Actuellement: Direction de l'instruction publique, de la culture et du sport.
-[^2]: Actuellement: Direction de l'économie et de l'emploi.
+[^1]: Actuellement: Direction de la formation et des affaires culturelles.
+[^2]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 [^3]: Actuellement: Service de l'enseignement spécialisé et des mesures d'aide.
 [^4]: Actuellement: Service de l'enseignement spécialisé et des mesures d'aide.
 [^5]: Date d'entrée en vigueur: 1<sup>er</sup> août 2018 (ACE 05.12.2017).
