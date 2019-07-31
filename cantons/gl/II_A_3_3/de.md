@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/37811/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/193992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Juli 2019)
+Vom 21. März 2006 (Stand 1. August 2019)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
 Regierungsrates und der Verwaltung 2),
 verordnet:
 
@@ -26,23 +26,21 @@ Art. 1
 
 Geschäftsplanung
 
-1
-
 Der Landammann oder die Frau Landammann legt mit dem Ratsschreiber
 oder der Ratsschreiberin periodisch die Themenschwerpunkte und die wichtigsten Geschäfte fest.
+1
+
 Art. 2
 
 Geschäfte
 
-1
-
 An den Regierungssitzungen berät der Regierungsrat über die ihm unterbreiteten Anträge. Im Weiteren berät er Fragen der Geschäftsvorbereitung,
 erörtert nach Bedarf sonstige aktuelle Angelegenheiten und nimmt als Kollegium von Eingaben Dritter und Mitteilungen Kenntnis.
+1
+
 Art. 3
 
 Anträge zu Handen der Regierungssitzungen
-
-1
 
 Anträge zu Handen der Regierungssitzungen werden in der Form gestellt,
 wie sie der Regierungsrat verabschieden soll. Sie enthalten die erforderlichen Erläuterungen und Beilagen, den allfälligen Hinweis auf die nur zur Einsichtnahme aufgelegten Akten (Art. 10) sowie den Beschlussentwurf. Die
@@ -53,6 +51,8 @@ an die Regierungsmitglieder, den Ratsschreiber oder die Ratsschreiberin
 und die Staatskanzlei. Die Staatskanzlei kann durch Weisung Anträge bezeichnen, die nur ihr zur Aktenauflage übermittelt werden müssen.
 3
 Anträge sind bis spätestens vier Tage vor der Regierungssitzung einzureichen, an der sie behandelt werden sollen.
+1
+
 1)
 2)
 
@@ -64,27 +64,25 @@ SBE IX/6 318
 1
 
 II A/3/3
-4
-
 In besonderen Fällen kann der Regierungsrat auch Anträge behandeln,
 welche die Anforderungen der vorstehenden Absätze nicht erfüllen. Er kann
 für besonders bedeutsame oder umfangreiche Anträge einen früheren Einreichungstermin beschliessen.
+4
+
 Art. 4
 
 Berechtigung zur Antragstellung
-
-1
 
 Antragsberechtigt sind die Mitglieder des Regierungsrates, der Ratsschreiber oder die Ratsschreiberin für die Geschäfte der Staatskanzlei und die Finanzkontrolle nach Massgabe des Finanzhaushaltgesetzes. *
 2
 Der Regierungsrat kann weitere Antragsberechtigungen erteilen. Er kann
 namentlich interdepartementale Arbeitsgruppen beauftragen, Anträge direkt
 zu Handen des Regierungsrates einzureichen.
+1
+
 Art. 5
 
 Verwaltungsinterne Konsultation und Mitberichtverfahren; externe Vernehmlassung
-
-1
 
 Die Departemente und die Staatskanzlei konsultieren bei der Vorbereitung
 ihrer Anträge die Verwaltungseinheiten anderer Departemente, die einen wesentlichen fachlichen Bezug zum Geschäft haben. Differenzen werden im
@@ -94,8 +92,9 @@ Bei Geschäften von grösserer finanzieller Tragweite und bei Wahlgeschäften re
 auf weitere Geschäfte ausdehnen.
 3
 Der Regierungsrat entscheidet über die Durchführung von externen Vernehmlassungen und deren Modalitäten. Er kann anordnen, dass die verwaltungsinterne Konsultation und die externe Vernehmlassung miteinander verbunden werden. *
-Art. 6
 1
+
+Art. 6
 
 Vorprüfung von Erlassen; Gesetzgebungstechnik
 
@@ -103,6 +102,7 @@ Neue Erlasse oder grössere Änderungen von Erlassen sind der Staatskanzlei rech
 rechtlicher und gesetzgeberischer Hinsicht zu übermitteln.
 2
 Die Staatskanzlei kann zur Gestaltung der kantonalen Gesetzgebung Weisungen erlassen.
+1
 
 2
 
@@ -110,8 +110,6 @@ II A/3/3
 Art. 7
 
 Eingaben Dritter
-
-1
 
 Eingaben Dritter an den Regierungsrat werden grundsätzlich vom Ratsschreiber oder von der Ratsschreiberin direkt dem zuständigen Departement oder der Staatskanzlei zur Antragstellung an den Regierungsrat oder
 zur selbstständigen Erledigung überwiesen. Die Überweisung wird auf der
@@ -121,20 +119,22 @@ Aussergewöhnliche Eingaben und solche von besonderer Tragweite werden ohne Übe
 3
 Eingaben gemäss Absatz 2 können auch nach Zusendung der Traktandenliste an die Regierungsmitglieder in die Aktenauflage aufgenommen und an
 der Sitzung erörtert werden.
+1
+
 Art. 8
 
 Antragstellung und Instruktion in Beschwerdeverfahren
 
-1
-
 Verwaltungsbeschwerden an den Regierungsrat werden wie folgt zur Antragstellung überwiesen:
 a.
 Beschwerden gegen kommunale Entscheide unter Vorbehalt von
-Buchstabe b dem Vorsteher oder der Vorsteherin des für den betroffenen Fachbereich zuständigen Departements;
+Buchstabe b dem Vorsteher oder der Vorsteherin des für den
+betroffenen Fachbereich zuständigen Departements;
 b.
-Beschwerden gegen kantonale Entscheide dem Regierungsmitglied,
-welchem die Stellvertretung in der Leitung des für den betroffenen
-Fachbereich zuständigen Departements obliegt; diese Zuweisung erfolgt auch, wenn in derselben Sache ein kantonaler und ein kommunaler Entscheid angefochten sind.
+Beschwerden gegen kantonale Entscheide dem Regierungsmitglied, welchem die Stellvertretung in der Leitung des für den
+betroffenen Fachbereich zuständigen Departements obliegt; diese
+Zuweisung erfolgt auch, wenn in derselben Sache ein kantonaler
+und ein kommunaler Entscheid angefochten sind.
 2
 Die Instruktion der Beschwerdeverfahren wird in der Regel unter der Leitung des antragstellenden Regierungsmitglieds durch den Rechtsdienst der
 Staatskanzlei wahrgenommen. Der Regierungsrat kann Ausnahmen beschliessen.
@@ -142,15 +142,16 @@ Staatskanzlei wahrgenommen. Der Regierungsrat kann Ausnahmen beschliessen.
 Ist ein Entscheid der Staatskanzlei angefochten, erfolgt die Instruktion
 durch das Departement Sicherheit und Justiz und die Antragstellung durch
 den Vorsteher oder die Vorsteherin dieses Departements.
+1
+
 Art. 9
 
 Traktandenliste
 
-1
-
 Die Staatskanzlei erstellt aufgrund der fristgerecht eingegangenen Anträge
 sowie der weiteren anstehenden Sitzungsthemen die Traktandenliste und
 übermittelt sie den Regierungsmitgliedern.
+1
 
 3
 
@@ -159,22 +160,19 @@ Art. 10
 
 Aktenauflage
 
-1
-
-Die Traktandenliste sowie die Unterlagen der an der Sitzung zu behandeln den Geschäfte werden von der Staatskanzlei zur Einsichtnahme der Regierungsmitglieder aufgelegt.
+Die Traktandenliste sowie die Unterlagen der an der Sitzung zu behandelnden Geschäfte werden von der Staatskanzlei zur Einsichtnahme der Regierungsmitglieder aufgelegt.
 2
 Zur Aktenauflage gehören im Weiteren Unterlagen, deren individuelle Zustellung wegen des Umfangs oder aus anderen Gründen nicht sinnvoll ist.
 3
 Ferner werden Unterlagen zur Information und Kenntnisnahme des Regierungsrates aufgelegt.
 4
 Die Aktenauflage erfolgt in der Regel im Rathaus.
+1
 
 1.2. Sitzungen
 Art. 11
 
 Ordentliche und ausserordentliche Sitzungen
-
-1
 
 Für die ordentlichen Sitzungen legt der Regierungsrat einen Regeltag fest
 und erstellt periodisch die Datenplanung.
@@ -183,27 +181,28 @@ Der Regierungsrat kann jederzeit ausserordentliche Sitzungen beschliessen. Ausse
 werden vom Landammann oder von der Frau Landammann einberufen.
 3
 Die Regierungssitzungen finden in der Regel im Rathaus statt.
+1
+
 Art. 12
 
 Teilnahmepflicht
 
-1
-
 Die Regierungsmitglieder sind zur Teilnahme an den Regierungssitzungen
 verpflichtet. Im Verhinderungsfall ist die Staatskanzlei frühzeitig zu benachrichtigen.
+1
+
 Art. 13
 
 Sitzungsbestand
-
-1
 
 An den Regierungssitzungen nimmt ausser den Regierungsmitgliedern der
 Ratsschreiber oder die Ratsschreiberin mit beratender Stimme teil.
 2
 Der Regierungsrat kann fallweise Angestellte des Kantons und ausserhalb
 der Verwaltung stehende Sachkundige beiziehen.
-Art. 14
 1
+
+Art. 14
 
 Handhabung des Ausstands
 
@@ -213,6 +212,7 @@ betreffende Geschäft die Sitzung.
 Vorbehalten bleibt die spezielle Ausstandsregelung gemäss Artikel 13 Absatz 2 des Verwaltungsrechtspflegegesetzes 1) betreffend Beschwerden gegen Departementsentscheide.
 3
 Die Beachtung des Ausstands wird im Beschluss festgehalten.
+1
 
 1)
 
@@ -225,17 +225,15 @@ Art. 15
 
 Vertretung der Geschäfte
 
-1
-
 Die Regierungsmitglieder vertreten die Geschäfte aus dem Aufgabenbereich des Departements, dem sie vorstehen, der Ratsschreiber oder die
 Ratsschreiberin die Geschäfte aus dem Aufgabenbereich der Staatskanzlei.
 Vorbehalten bleibt die Antragstellung in den Beschwerdeverfahren gemäss
 Artikel 8.
+1
+
 Art. 16
 
 Beschlussverfahren
-
-1
 
 Der Landammann oder die Frau Landammann kann Geschäfte mit einer
 Mehrzahl von Einzelanträgen, wie Beiträge oder Einbürgerungen, gesamthaft zur Beratung bringen, wenn kein Regierungsmitglied die Einzelberatung
@@ -250,13 +248,12 @@ gegenüber einem getroffenen Beschluss im Protokoll vermerkt wird.
 4
 Der Regierungsrat kann für weniger wichtige Geschäfte die Beschlussfassung im Zirkularverfahren beschliessen. Verlangt ein Regierungsmitglied die
 Beratung eines solchen Geschäfts im Kollegium, ist es zu traktandieren.
+1
 
 1.3. Nachbereitung der Sitzungen
 Art. 17
 
 Sitzungsprotokoll
-
-1
 
 Im Protokoll der Regierungssitzungen werden die Namen der Anwesenden
 und die Geschäftsnummern der protokollierten Beschlüsse aufgeführt sowie
@@ -270,6 +267,7 @@ antragstellenden Departements in Anspruch nehmen.
 Bei den ablehnenden oder rückweisenden Beschlüssen werden auch allfällige Handlungsanweisungen festgehalten.
 4
 Die Originalprotokolle werden bis zu ihrer Archivierung mit den zugehörigen Akten in der Staatskanzlei aufbewahrt.
+1
 
 5
 
@@ -277,8 +275,6 @@ II A/3/3
 Art. 18
 
 Zeichnungsberechtigung für den Regierungsrat
-
-1
 
 Erstinstanzliche Entscheide betreffend Enteignungen und Staatshaftungsbegehren, Beschwerdeentscheide sowie andere wichtige Beschlüsse und
 Erklärungen des Regierungsrates werden vom Landammann oder der Frau
@@ -291,11 +287,11 @@ Frau Landammann und des Ratsschreibers oder der Ratsschreiberin.
 Im Übrigen werden Verlautbarungen des Regierungsrates vom Ratsschreiber oder der Ratsschreiberin unterzeichnet.
 4
 In Verhinderungs- oder Ausstandsfällen unterzeichnet für den Landammann oder die Frau Landammann und den Ratsschreiber oder die Ratsschreiberin die jeweilige Stellvertretung.
+1
+
 Art. 19
 
 Eröffnung von Beschlüssen
-
-1
 
 Die in Artikel 18 Absatz 1 aufgeführten Verwaltungsentscheide werden in
 Papierform und handschriftlich unterzeichnet zugestellt. Vorlagen an den
@@ -303,11 +299,11 @@ Landrat werden in Papierform übermittelt.
 2
 Im Übrigen kann die Eröffnung von Beschlüssen auch elektronisch und mit
 Faksimileunterschriften erfolgen.
+1
+
 Art. 20
 
 Veröffentlichung von Beschlüssen
-
-1
 
 Die Beschlüsse des Regierungsrates, deren Publikation die Rechtsordnung
 verlangt oder die von allgemeinem Interesse sind, werden mit den Namen
@@ -315,8 +311,9 @@ des Landammanns oder der Frau Landammann und des Ratsschreibers
 oder der Ratsschreiberin im Amtsblatt des Kantons Glarus veröffentlicht.
 2
 Der Regierungsrat kann die Staatskanzlei ermächtigen, bedeutsame Entscheide aus seiner Rechtsprechung in anonymisierter Form zu veröffentlichen.
-Art. 21
 1
+
+Art. 21
 
 Vertretung des Regierungsrates in Rechtsstreitigkeiten
 
@@ -326,6 +323,7 @@ Fachstelle und die Mitarbeitenden des Rechtsdienstes der Staatskanzlei
 können vom Regierungsrat ermächtigt werden, ihn in Rechtsstreitigkeiten zu
 vertreten, namentlich in seinem Namen an Verhandlungen teilzunehmen und
 Rechtsschriften einzureichen. Ein entsprechender Auftrag gilt als Ermächtigung.
+1
 
 6
 
@@ -334,16 +332,13 @@ Art. 22
 
 Aufbereitung von Landratsvorlagen
 
-1
-
 Die Aufbereitung von Landratsvorlagen aufgrund von Beschlüssen landrätlicher Kommissionen und des Landrates ist grundsätzlich Sache des Departements, welches den Antrag beim Regierungsrat eingereicht hat. Der Regierungsrat kann andere Verantwortlichkeiten beschliessen.
+1
 
 2. Organisation der Verwaltung
 Art. 23
 
 Departemente; Zuordnung der Aufgabenbereiche
-
-1
 
 Es bestehen folgende Departemente
 a.
@@ -359,11 +354,11 @@ Sicherheit und Justiz.
 2
 Die Aufgabenbereiche der Departemente und der Staatskanzlei sind im Anhang I umschrieben, welcher integrierender Bestandteil dieser Verordnung
 ist.
+1
+
 Art. 24
 
 Gliederung der Departemente und der Staatskanzlei; Detailorganisation
-
-1
 
 Der Stufe Departemente und Staatskanzlei sind folgende Verwaltungseinheiten nachgeordnet:
 a.
@@ -376,35 +371,35 @@ Fachstellen.
 Die den Departementen und der Staatskanzlei zugehörigen Verwaltungseinheiten sind im Anhang II aufgeführt, welcher integrierender Bestandteil
 dieser Verordnung ist. Er nennt auch die den Departementen und der
 Staatskanzlei administrativ zugewiesenen Verwaltungseinheiten, Verwaltungskommissionen und Aufgabenträger ausserhalb der Verwaltung mit juristischer Persönlichkeit des öffentlichen Rechts.
-Art. 24a * Anpassung der Anhänge
 1
 
-Werden dem Regierungsrat Rechtsänderungen unterbreitet, welche die
-Zuordnung von Aufgabenbereichen oder die Detailorganisation der Verwaltung unmittelbar betreffen, muss die Vorlage auch die entsprechenden Anpassungen der Anhänge zu dieser Verordnung beinhalten.
+Art. 24a * Anpassung der Anhänge
+Werden dem Regierungsrat Rechtsänderungen unterbreitet, welche die Zuordnung von Aufgabenbereichen oder die Detailorganisation der Verwaltung
+unmittelbar betreffen, muss die Vorlage auch die entsprechenden Anpassungen der Anhänge zu dieser Verordnung beinhalten.
+1
+
 Art. 25
 
 Zuständigkeiten der Verwaltungseinheiten
 
+Die einzelnen Zuständigkeiten der Verwaltungseinheiten zur abschliessenden Erledigung von Geschäften ergeben sich aus der Spezialgesetzgebung.
 1
 
-Die einzelnen Zuständigkeiten der Verwaltungseinheiten zur abschliessenden Erledigung von Geschäften ergeben sich aus der Spezialgesetzgebung.
 7
 
 II A/3/3
-2
-
 Soweit diese Zuständigkeiten durch regierungsrätliches Verordnungsrecht
 zuzuweisen sind, werden insbesondere folgende Kriterien berücksichtigt:
 a.
-für die Zuweisung zum Aufgabenbereich eines Departements oder der
-Staatskanzlei das vorhandene Fachwissen, der Sachzusammenhang
-zu bereits bestehenden Zuständigkeiten, die Effizienz der Abläufe, die
-Sicherstellung der Aufsicht und die gleichmässige Arbeitsverteilung;
+für die Zuweisung zum Aufgabenbereich eines Departements oder
+der Staatskanzlei das vorhandene Fachwissen, der Sachzusammenhang zu bereits bestehenden Zuständigkeiten, die Effizienz
+der Abläufe, die Sicherstellung der Aufsicht und die gleichmässige
+Arbeitsverteilung;
 b.
-für die Zuweisung zur Hierarchiestufe die Bedeutung des Geschäfts
-und der vorhandene Beurteilungsspielraum.
+für die Zuweisung zur Hierarchiestufe die Bedeutung des Geschäfts und der vorhandene Beurteilungsspielraum.
+2
+
 Art. 26
-1
 
 Zeichnungsberechtigung für Verwaltungseinheiten
 
@@ -421,50 +416,54 @@ sind zu Handen der Interessierten in angemessener Weise bekannt zu machen.
 4
 Ausgabenbelege müssen von mindestens zwei Personen visiert werden. Folgende Visen sind dabei zwingend erforderlich: *
 a.
-bei Beträgen bis 1000 Franken: des Leiters oder der Leiterin der Fachstelle;
+bei Beträgen bis 1000 Franken: des Leiters oder der Leiterin der
+Fachstelle;
 b.
-bei Beträgen zwischen 1001 und 5000 Franken: des Leiters oder der
-Leiterin der Abteilung;
+bei Beträgen zwischen 1001 und 5000 Franken: des Leiters oder
+der Leiterin der Abteilung;
 c.
-bei Beträgen zwischen 5001 und 10'000 Franken: des Leiters oder der
-Leiterin der Hauptabteilung;
-d.
-bei Beträgen über 10'000 Franken: des Departementsvorstehers oder
-der Departementsvorsteherin bzw. des Ratsschreibers oder der Ratsschreiberin.
-Der Departementsvorsteher oder die Departementsvorsteherin bzw. der
-Ratsschreiber oder die Ratsschreiberin regelt die Stellvertretung und kann
-für bestimmte Aufgabenbereiche anderweitige Visumsberechtigungen einräumen.
+bei Beträgen zwischen 5001 und 10'000 Franken: des Leiters oder
+der Leiterin der Hauptabteilung;
+1
+
 8
 
 II A/3/3
+bei Beträgen über 10'000 Franken: des Departementsvorstehers
+oder der Departementsvorsteherin bzw. des Ratsschreibers oder
+der Ratsschreiberin.
+Der Departementsvorsteher oder die Departementsvorsteherin bzw. der
+Ratsschreiber oder die Ratsschreiberin regelt die Stellvertretung und kann
+für bestimmte Aufgabenbereiche anderweitige Visumsberechtigungen einräumen.
+d.
+
 Art. 27
 
 Eröffnungen und Veröffentlichungen
 
+Für die Eröffnung und die Veröffentlichung von Entscheiden und Verlautbarungen der Verwaltungseinheiten gelten die Artikel 19 und 20 sinngemäss.
 1
 
-Für die Eröffnung und die Veröffentlichung von Entscheiden und Verlautbarungen der Verwaltungseinheiten gelten die Artikel 19 und 20 sinngemäss.
 Art. 28
 
 Vertretung der Verwaltungseinheiten in Rechtsstreitigkeiten
 
-1
-
 Die Vorsteher oder Vorsteherinnen der Departemente und die Leiter oder
 Leiterinnen der übrigen Verwaltungseinheiten können Mitarbeitende ermächtigen, die Verwaltungseinheit in Rechtsstreitigkeiten zu vertreten, namentlich in deren Namen an Verhandlungen teilzunehmen und Rechtsschriften einzureichen.
+1
+
 Art. 29
 
 Zusammenarbeit zwischen Verwaltungseinheiten
 
+Die Verwaltungseinheiten sind zur Zusammenarbeit verpflichtet. Sie hören
+mitinteressierte Verwaltungseinheiten vor ihren Entscheiden an, unterstützen
+und informieren sich gegenseitig und koordinieren ihre Tätigkeiten.
 1
 
-Die Verwaltungseinheiten sind zur Zusammenarbeit verpflichtet. Sie hören
-mitinteressierte Verwaltungseinheiten vor ihren Entscheiden an, unterstützen und informieren sich gegenseitig und koordinieren ihre Tätigkeiten.
 Art. 30
 
 Departementssekretärenkonferenz
-
-1
 
 Die Departementssekretärenkonferenz dient der Koordination der Verwaltungstätigkeit und dem Informationsaustausch. Der Regierungsrat kann ihr
 Aufträge erteilen, namentlich zu Organisations- und Planungsfragen. Sie
@@ -473,57 +472,53 @@ kann von sich aus dem Regierungsrat Vorschläge unterbreiten.
 Sie steht unter der Leitung des Ratsschreibers oder der Ratsschreiberin.
 3
 Zu den Sitzungen werden neben den Departementssekretären und -sekretärinnen nach Bedarf auch andere Personen eingeladen.
+1
 
 3. Planung und Überprüfung der Zielerreichung
 Art. 31
 
 Jahresziele
 
-1
-
 Der Regierungsrat legt gestützt auf sein Legislaturprogramm Jahresziele
 fest. Sie bezeichnen die Massnahmen zur Zielerreichung und die dem Landrat und der Landsgemeinde vorzulegenden Geschäfte. Sie sind Grundlage
 für die Geschäftsplanung gemäss Artikel 1.
 2
 Die Departemente und die Staatskanzlei bestimmen ihre Jahresziele in Abstimmung mit denjenigen des Regierungsrates.
+1
+
+9
+
+II A/3/3
 Art. 32
 
 Controlling
-
-1
 
 Das Controlling ist ein begleitendes Instrument zur Steuerung der Zielerreichung.
 2
 Der Regierungsrat wird bei seinem Controlling durch die Staatskanzlei, in
 Finanzfragen durch das Departement Finanzen und Gesundheit, unterstützt.
-
-9
-
-II A/3/3
 3
-
 Die Departemente und die Staatskanzlei sind für das Controlling in ihrem
 Aufgabenbereich besorgt. Sie stimmen ihr Controlling auf dasjenige des Regierungsrates ab.
+1
+
 Art. 33
 
 Nachweis der Verwaltungstätigkeit; Archivierung
 
-1
-
-Die Verwaltungseinheiten führen den Nachweis über ihre Geschäftstätigkeit aufgrund einer systematischen Aktenführung. Die Staatskanzlei kann
+Die Verwaltungseinheiten führen den Nachweis über ihre Geschäftstätig keit aufgrund einer systematischen Aktenführung. Die Staatskanzlei kann
 hierzu in Absprache mit dem Landesarchiv und der Fachstelle Informatik
 Weisungen erlassen.
 2
-Die Aufbewahrung und Archivierung der Akten richten sich nach der Ar chivgesetzgebung1).
+Die Aufbewahrung und Archivierung der Akten richten sich nach der Archivgesetzgebung1).
+1
 
 4. Information und Kommunikation
 Art. 34
 
 Informations- und Kommunikationszuständigkeiten
 
-1
-
-Der Regierungsrat informiert den Landrat, die Gemeinden und die Öffentlichkeit sowie die Mitarbeitenden der kantonalen Verwaltung über seine Lagebeurteilungen, Planungen und Entscheidungen. Er bezeichnet bei Bedarf
+Der Regierungsrat informiert den Landrat, die Gemeinden und die Öffent lichkeit sowie die Mitarbeitenden der kantonalen Verwaltung über seine Lagebeurteilungen, Planungen und Entscheidungen. Er bezeichnet bei Bedarf
 die für bestimmte Informationen zuständigen Personen. Allgemeines Kommunikationsorgan des Regierungsrates ist die Staatskanzlei.
 2
 Die Departemente und die Staatskanzlei sorgen in Abstimmung mit der regierungsrätlichen Kommunikation für die interne und externe Information
@@ -533,42 +528,44 @@ Die nachgeordneten Verwaltungseinheiten sind in ihrem Verantwortungsbereich die 
 4
 Die Staatskanzlei koordiniert die Information und Kommunikation im Verhältnis zwischen Regierung und nachgeordneten Verwaltungseinheiten.
 5
-Vorbehalten bleiben die Informations- und Kommunikationszuständigkeiten bei ausgegliederten Verwaltungseinheiten nach Massgabe der Spezialgesetzgebung sowie in ausserordentlichen Lagen nach Massgabe der Notrechtsgesetzgebung2).
-Art. 35
+Vorbehalten bleiben die Informations- und Kommunikationszuständigkeiten
+bei ausgegliederten Verwaltungseinheiten nach Massgabe der Spezialgesetzgebung sowie in ausserordentlichen Lagen nach Massgabe der Notrechtsgesetzgebung2).
 1
+
+1)
+2)
+
+10
+
+GS II A/7
+GS V H
+
+II A/3/3
+Art. 35
 
 Konzept zur Information und Kommunikation
 
 Der Regierungsrat erlässt ein Konzept zur internen und externen Information und Kommunikation. Er gibt sich periodisch Rechenschaft ab über die
 Umsetzung und Bewährung des Konzepts.
+1
 
-1)
-2)
-
-GS II A/7
-GS V H
-
-10
-
-II A/3/3
 Art. 36
 
 Amtsbericht an den Landrat
 
-1
-
 Im jährlichen Amtsbericht legen der Regierungsrat sowie die Departemente
 und die Staatskanzlei gegenüber dem Landrat Rechenschaft über ihre Tätigkeit ab. Der Regierungsrat bestimmt im Rahmen der übergeordneten Vorgaben die Modalitäten.
+1
 
 5. Schlussbestimmungen
 Art. 37
 
 Übergangsbestimmung zu Artikel 8
 
-1
-
 Für die bei Inkrafttreten dieser Verordnung in Behandlung stehenden Beschwerdeverfahren bleiben die unter dem alten Recht begründeten Antragsund Instruktionszuständigkeiten bestehen, soweit sich keine Ausstandsgründe ergeben. Müssen hängige Beschwerden neu zugewiesen werden,
 kommt Artikel 8 zur Anwendung.
+1
+
 Art. 38
 1
 
@@ -579,14 +576,12 @@ Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 A1. Anhang I: Aufgabenbereiche der Departemente und der
 Staatskanzlei (Art. 23 Abs. 2)
 Art. A1-1 Staatskanzlei
-1
-
 Zu den Aufgaben der Staatskanzlei gehören insbesondere:
 a.
 Sekretariat und juristische Betreuung Regierungsrat,
 b.
-Koordination der Vorbereitung von Regierungsgeschäften durch die
-Departemente,
+Koordination der Vorbereitung von Regierungsgeschäften durch
+die Departemente,
 c.
 Controlling Regierungsgeschäfte (ohne Finanzen),
 d.
@@ -598,29 +593,36 @@ Wahlen und Abstimmungen,
 g.
 Information, Kommunikation und amtliche Publikationen,
 h.
-juristische Beratung der Departemente ohne eigenes juristisches Personal,
+juristische Beratung der Departemente ohne eigenes juristisches
+Personal,
 i.
 Gesetzessammlung,
-k.
-Sekretariat Gleichstellungskommission und Schlichtungsstelle gemäss
-Gleichstellungsgesetz,
-l.
-Koordinationsstelle Statistik,
-m. Beglaubigungen und Apostillen,
-n. * ……
-o.
-Nutzung des Rathauses und des Rathausplatzes zu privaten Zwecken,
+1
 
 11
 
 II A/3/3
-p. * Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte, Postdienst,
-q. * Telefonie (Budget/Rechnung), Telefonzentrale,
+k.
+l.
+m.
+n. *
+o.
+p. *
+q. *
 r.
-Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
-Art. A1-2 Departement Finanzen und Gesundheit
-1
 
+Sekretariat Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz,
+Koordinationsstelle Statistik,
+Beglaubigungen und Apostillen,
+……
+Nutzung des Rathauses und des Rathausplatzes zu privaten
+Zwecken,
+Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie
+Vervielfältigungsgeräte, Postdienst,
+Telefonie (Budget/Rechnung), Telefonzentrale,
+Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
+
+Art. A1-2 Departement Finanzen und Gesundheit
 Zu den Aufgaben des Departements Finanzen und Gesundheit gehören
 insbesondere:
 a.
@@ -643,10 +645,12 @@ i.
 Personalwesen,
 k.
 Informatik,
-k1. * Telefonie (Beschaffung und technischer Support),
+k1. *
+Telefonie (Beschaffung und technischer Support),
 l.
 Steuerwesen (ohne Motorfahrzeug- und Wasserfahrzeugsteuer),
-m. Gesundheitsförderung und Prävention,
+m.
+Gesundheitsförderung und Prävention,
 n.
 Gesundheitsversorgung einschliesslich Spitalwesen und Spitex,
 o.
@@ -661,29 +665,27 @@ s.
 Lebensmittelkontrolle,
 t.
 Vollzug Krankenversicherungsgesetz,
-u. * Veterinärwesen.
-Art. A1-3 Departement Bildung und Kultur
+u. *
+Veterinärwesen.
 1
 
-Zu den Aufgaben des Departements Bildung und Kultur gehören insbeson dere:
-a. * Volksschule,
-b.
-Sonderschulung,
-c. * Lehrmittelverlag,
-d. * Abklärung,
-e.
-Beratung für Fremdsprachige,
-f.
-schulisches Zusatzangebot,
-g.
-Berufsbildung und Berufsberatung,
-h.
-Mittelschulen,
-i.
-Fach-/Hochschulen, Universitäten,
+Art. A1-3 Departement Bildung und Kultur
+Zu den Aufgaben des Departements Bildung und Kultur gehören insbesondere:
+a. *
+Volksschule,
+1
+
 12
 
 II A/3/3
+b.
+c. *
+d. *
+e.
+f.
+g.
+h.
+i.
 k.
 l.
 m.
@@ -692,6 +694,14 @@ o.
 p.
 q. *
 
+Sonderschulung,
+Lehrmittelverlag,
+Abklärung,
+Beratung für Fremdsprachige,
+schulisches Zusatzangebot,
+Berufsbildung und Berufsberatung,
+Mittelschulen,
+Fach-/Hochschulen, Universitäten,
 Sport,
 Stipendienwesen,
 Landesarchiv,
@@ -701,8 +711,6 @@ Archäologie und naturwissenschaftliche Sammlung.
 Familienfragen
 
 Art. A1-4 Departement Bau und Umwelt
-1
-
 Zu den Aufgaben des Departements Bau und Umwelt gehören insbesondere:
 a.
 Raumplanung und Bauwesen,
@@ -726,7 +734,8 @@ k.
 Luftfahrt,
 l.
 Beschaffungswesen,
-m. Enteignungswesen,
+m.
+Enteignungswesen,
 n.
 amtliche Vermessung und Geoinformation,
 o.
@@ -745,9 +754,12 @@ u.
 Bergbauregal,
 v.
 Jagd und Fischerei.
-Art. A1-5 Departement Volkswirtschaft und Inneres
 1
 
+13
+
+II A/3/3
+Art. A1-5 Departement Volkswirtschaft und Inneres
 Zu den Aufgaben des Departements Volkswirtschaft und Inneres gehören
 insbesondere:
 a.
@@ -758,44 +770,41 @@ c.
 Regionalpolitik,
 d.
 Europafragen,
-e. * Landwirtschaft einschliesslich Pflanzenschutz und Weinbau,
-f. * ……
+e. *
+Landwirtschaft einschliesslich Pflanzenschutz und Weinbau,
+f. *
+……
 g.
 wirtschaftliche Landesversorgung,
-13
-
-II A/3/3
 h.
-i.
-k.
-l.
-m.
-n.
-o.
-p.
-q.
-r.
-s.
-t.
-u.
-
 Handelsregister,
+i.
 Stiftungsaufsicht (klassische Stiftungen),
+k.
 Grundbuch,
+l.
 Sekretariat Schlichtungsbehörde für Mietverhältnisse,
+m.
 Konsumkredit,
+n.
 Arbeitsrecht,
+o.
 arbeitsmarktliche Massnahmen,
+p.
 Arbeitnehmerschutz,
+q.
 Seilbahnen und Skilifte,
+r.
 Sozialwesen, Kindes- und Erwachsenenschutz,
+s.
 Altersbetreuung,
+t.
 Opferhilfe,
+u.
 Sozialversicherungen und Kinderzulagen.
-
-Art. A1-6 Departement Sicherheit und Justiz
 1
 
+Art. A1-6 Departement Sicherheit und Justiz
 Zu den Aufgaben des Departements Sicherheit und Justiz gehören insbesondere:
 a.
 Kantonspolizei,
@@ -805,7 +814,8 @@ c.
 Binnenschifffahrt und Besteuerung Wasserfahrzeuge,
 d.
 Militärverwaltung,
-e. * Aufsicht Bevölkerungsschutz, Zivilschutz,
+e. *
+Aufsicht Bevölkerungsschutz, Zivilschutz,
 f.
 Brandschutz und Feuerwehr,
 g.
@@ -818,73 +828,92 @@ k.
 Waffen, Munition und Sprengstoff,
 l.
 Schuldbetreibung und Konkurs,
-m. Zivilstand und Bürgerrecht,
+m.
+Zivilstand und Bürgerrecht,
 n.
 Aufenthalt und Niederlassung,
 o.
 Ausländerrecht,
 p.
 Personalausweise,
-q. * Aufsicht über die Strafverfolgung,
-r.
-Straf- und Massnahmenvollzug,
-s.
-Begleitung des Rechnungswesens und der Rechtsetzung im Justizbereich,
-t.
-Gebäudeversicherung und Kulturschadenfonds.
+q. *
+Aufsicht über die Strafverfolgung,
+1
 
 14
 
 II A/3/3
+r.
+s.
+t.
+
+Straf- und Massnahmenvollzug,
+Begleitung des Rechnungswesens und der Rechtsetzung im Justizbereich,
+Gebäudeversicherung und Kulturschadenfonds.
+
 A2. Anhang II: Detailorganisation der Departemente und der
 Staatskanzlei (Art. 24 Abs. 2)1)
 Art. A2-1 Staatskanzlei
-1
-
 Die Staatskanzlei ist wie folgt gegliedert:
 a.
 Staatskanzlei
-0.1. Sekretariat Regierungsrat
-0.2. Controlling Regierungsgeschäfte
-0.3. Parlamentsdienst
-0.4. kantonales Wahlbüro
-0.5. Informationsdienst
-0.6. Rechtsdienst
-0.7. Gesetzessammlung
-0.8. Weibeldienst
-0.9. Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-0.10. *
-Gleichstellungskommission und Schlichtungsstelle gemäss
-Gleichstellungsgesetz (gemäss Art. 25 Abs. 2 RVOG administrativ
+0.1.
+Sekretariat Regierungsrat
+0.2.
+Controlling Regierungsgeschäfte
+0.3.
+Parlamentsdienst
+0.4.
+kantonales Wahlbüro
+0.5.
+Informationsdienst
+0.6.
+Rechtsdienst
+0.7.
+Gesetzessammlung
+0.8.
+Weibeldienst
+0.9.
+Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ
 zugewiesen)
-0.11. Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-Art. A2-2 * Departement Finanzen und Gesundheit
+0.10. * Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz (gemäss Art. 25 Abs. 2
+RVOG administrativ zugewiesen)
+0.11.
+Finanzkontrolle
+(gemäss
+Art. 25 Abs. 1
+RVOG
+administrativ zugewiesen)
 1
 
+Art. A2-2 * Departement Finanzen und Gesundheit
 Das Departement Finanzen und Gesundheit ist wie folgt gegliedert:
 a.
 Departementssekretariat
-0.1. Beschwerdewesen
+0.1.
+Beschwerdewesen
 1.
 Abteilung Finanzverwaltung
-1.1. Staatskasse
+1.1.
+Staatskasse
 b.
 Hauptabteilung Personal und Organisation
-0.1. Lohnwesen und Personalsysteme
-0.2. * Anlauf- und Meldestelle (administrativ zugewiesen)
+0.1.
+Lohnwesen und Personalsysteme
+0.2. *
+Anlauf- und Meldestelle (administrativ zugewiesen)
 1.
 Abteilung Informatik
 c.
 Hauptabteilung Steuern
-1. * Abteilung natürliche Personen
-2. * Abteilung juristische Personen
+1. *
+Abteilung natürliche Personen
+2. *
+Abteilung juristische Personen
 3.
 Abteilung Verrechnungssteuer
-4.
-Abteilung Spezialsteuern
-5. * Abteilung Zentrale Dienste
-5.1. Quellensteuer
-5.2. * Prämienverbilligung
+1
+
 1)
 
 Buchstabe: Departementssekretariat/Hauptabteilung; 1. Zahl: Abteilung (0: direkt
@@ -893,203 +922,284 @@ Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
 15
 
 II A/3/3
+
 d.
 
 e. *
 
+4.
+Abteilung Spezialsteuern
+5. *
+Abteilung Zentrale Dienste
+5.1.
+Quellensteuer
+5.2. *
+Prämienverbilligung
 Hauptabteilung Gesundheit
-0.1. Gesundheitspolizei
-0.2. Gesundheitsversorgung
-0.3. Gesundheitsförderung
-0.4. * ……
-0.5. Lebensmittelkontrolle
-0.6. * Kantonstierärztlicher Dienst
+0.1.
+Gesundheitspolizei
+0.2.
+Gesundheitsversorgung
+0.3.
+Gesundheitsförderung
+0.4. *
+……
+0.5.
+Lebensmittelkontrolle
+0.6. *
+Kantonstierärztlicher Dienst
 ……
 
 Art. A2-3 * Departement Bildung und Kultur
-1
-
 Das Departement Bildung und Kultur ist wie folgt gegliedert:
 a.
 Departementssekretariat
-0.1. Beschwerdewesen
-0.2. Ausbildungsbeiträge
+0.1.
+Beschwerdewesen
+0.2.
+Ausbildungsbeiträge
 b.
 Hauptabteilung Volksschule und Sport
-0.1. Sport
-0.2. Sonderpädagogik
-0.3. Beratung für Fremdsprachige/Integration
-0.4. Sportschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-0.5. * Familie
+0.1.
+Sport
+0.2.
+Sonderpädagogik
+0.3. *
+Integration
+0.4. *
+……
+0.5. *
+Familie
 1.
 Abteilung Volksschule
-1.1. Aufsicht und Qualitätsmanagement
-1.2. Lehrmittelverlag
+1.1.
+Aufsicht und Qualitätsmanagement
+1.2.
+Lehrmittelverlag
 2.
 Abteilung Abklärungsstelle
-2.1. Schulpsychologischer Dienst
-2.2. Logopädischer Dienst
+2.1.
+Schulpsychologischer Dienst
+2.2. *
+……
 c.
 Hauptabteilung Höheres Schulwesen und Berufsbildung
-0.1. Berufsbildung
-0.1.1. Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG
-administrativ zugewiesen)
-0.2. Berufsberatung
-0.3. Fach-/Fachhochschulen, Universitäten
-1.
-Kantonsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-2.
-Berufsmaturitätskommission (gemäss Art. 25 Abs. 2 RVOG
-administrativ zugewiesen)
-3. * Gewerblich-industrielle Berufsfachschule (gemäss Art. 25 Abs. 2
+0.1.
+Berufsbildung
+0.1.1. * ……
+0.2.
+Berufsberatung
+0.3.
+Fach-/Fachhochschulen, Universitäten
+1. *
+Kantonsschule mit Sportschule (gemäss Art. 25 Abs. 2
 RVOG administrativ zugewiesen)
-4.
-Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-5.
-Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG
-administrativ zugewiesen)
+2. *
+Berufsbildungskommission
+(gemäss
+Art. 25 Abs. 2
+RVOG administrativ zugewiesen)
+3. *
+Gewerblich-industrielle Berufsfachschule mit Brückenangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+4. *
+Bildungszentrum Gesundheit und Soziales, BZGS (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+1
 
 16
 
 II A/3/3
 d.
 
+5. *
+……
 Hauptabteilung Kultur
-0.1. Landesarchiv
-0.2. Kulturpflege
-0.3. Kommission zur Förderung des kulturellen Lebens (gemäss
-Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-0.4. Naturwissenschaftliche Sammlung
-0.5. Ortsbildschutz und Denkmalpflege
-0.6. Archäologie
+0.1.
+Landesarchiv
+0.2.
+Kulturpflege
+0.3.
+Kommission zur Förderung des kulturellen Lebens (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+0.4.
+Naturwissenschaftliche Sammlung
+0.5.
+Ortsbildschutz und Denkmalpflege
+0.6.
+Archäologie
 1.
 Abteilung Landesbibliothek
 
 Art. A2-4 * Departement Bau und Umwelt
-1
-
 Das Departement Bau und Umwelt ist wie folgt gegliedert:
 a.
 Departementssekretariat
-0.1. Beschwerdewesen
-0.2. Submissionswesen
+0.1.
+Beschwerdewesen
+0.2.
+Submissionswesen
 b.
 Hauptabteilung Tiefbau
-0.1. Tiefbauten
-0.2. Wasserbau
-0.3. * ……
-0.4. Öffentlicher Verkehr
-0.5. Wanderwege
+0.1.
+Tiefbauten
+0.2.
+Wasserbau
+0.3. *
+……
+0.4.
+Öffentlicher Verkehr
+0.5.
+Wanderwege
 1.
 Abteilung Strassenunterhaltsdienst
 c.
 Hauptabteilung Hochbau
 1.
 Abteilung Hochbau
-1.1. Hochbauten
-1.2. Hauswartung
+1.1.
+Hochbauten
+1.2.
+Hauswartung
 2.
 Abteilung Raumentwicklung und Geoinformation
-2.1. Raumentwicklung
-2.2. Geoinformation
-2.3. * Vermessung
+2.1.
+Raumentwicklung
+2.2.
+Geoinformation
+2.3. *
+Vermessung
 d.
 Hauptabteilung Umwelt, Wald und Energie
 1.
 Abteilung Umweltschutz und Energie
-1.1. Umweltschutz
-1.2. Gewässerschutz
-1.3. Natur- und Landschaftsschutz
-1.4. Energie
+1.1.
+Umweltschutz
+1.2.
+Gewässerschutz
+1.3.
+Natur- und Landschaftsschutz
+1.4.
+Energie
 2.
 Abteilung Wald und Naturgefahren
-2.1. Wald
-2.2. Naturgefahren
+2.1.
+Wald
+2.2.
+Naturgefahren
 3.
 Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
-3.1. Kantonale Jägerprüfungskommission (gemäss Art. 25 Abs. 2
-RVOG administrativ zugewiesen)
+3.1.
+Kantonale
+Jägerprüfungskommission
+(gemäss
+Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+1
 
 17
 
 II A/3/3
 Art. A2-5 * Departement Volkswirtschaft und Inneres
-1
-
 Das Departement Volkswirtschaft und Inneres ist wie folgt gegliedert:
 a.
 Departementssekretariat
-0.1. Beschwerdewesen
-0.2. Stiftungsaufsicht
-0.3. Gemeindefragen
-0.4. Entschädigungsbehörde Opferhilfegesetz
-0.5. Schlichtungsbehörde für Mietverhältnisse (administrativ zugewiesen)
-0.6. Einigungsstelle (administrativ zugewiesen)
+0.1.
+Beschwerdewesen
+0.2.
+Stiftungsaufsicht
+0.3.
+Gemeindefragen
+0.4.
+Entschädigungsbehörde Opferhilfegesetz
+0.5.
+Schlichtungsbehörde für Mietverhältnisse (administrativ
+zugewiesen)
+0.6.
+Einigungsstelle (administrativ zugewiesen)
 b.
 Hauptabteilung Wirtschaft und Arbeit
-0.1. Kontaktstelle für Wirtschaft
-0.2. Handelsregister
-0.3. Kantonale Zentralstelle für wirtschaftliche Landesversorgung
+0.1.
+Kontaktstelle für Wirtschaft
+0.2.
+Handelsregister
+0.3.
+Kantonale Zentralstelle für wirtschaftliche Landesversorgung
 1.
 Abteilung Arbeit
-1.1. Kantonale Amtsstelle Arbeit
-1.2. Arbeitslosenkasse
-1.3. Logistik arbeitsmarktliche Massnahmen
-1.4. Arbeitsinspektorat
+1.1.
+Kantonale Amtsstelle Arbeit
+1.2.
+Arbeitslosenkasse
+1.3.
+Logistik arbeitsmarktliche Massnahmen
+1.4.
+Arbeitsinspektorat
 2.
 Abteilung Arbeitsvermittlung (RAV)
 3.
 Abteilung Landwirtschaft
-3.1. Kommission für Strukturverbesserungen und Betriebshilfe
-(administrativ zugewiesen)
-3.2. * Landwirtschaftskommission (administrativ zugewiesen)
-3.3. * ……
-3.4. * ……
+3.1.
+Kommission für Strukturverbesserungen und Betriebshilfe (administrativ zugewiesen)
+3.2. *
+Landwirtschaftskommission (administrativ zugewiesen)
+3.3.–3.4. *
+……
 4.
 Abteilung Grundbuchamt
 c.
 Hauptabteilung Soziales
-0.1. * Zentrale Dienste
-0.2. Heimfragen
-0.3. Asylwesen
-0.4. Kommission für Behindertenbauten
+0.1. *
+Zentrale Dienste
+0.2.
+Heimfragen
+0.3.
+Asylwesen
+0.4.
+Kommission für Behindertenbauten
 1.
 Abteilung Kindes- und Erwachsenenschutz
-1.1. Kindes- und Erwachsenenschutz
-1.2. * Erbschaft
+1.1.
+Kindes- und Erwachsenenschutz
+1.2. *
+Erbschaft
 2.
 Abteilung Soziale Dienste
-2.1. Sozialhilfe (bildet das Grundangebot und wird in drei Stützpunkten Nord, Mitte, Süd angeboten)
-2.2. * Alimentenhilfe
-2.3. Opferberatungsstelle
-2.4. strafrechtliche Mandate
-2.5. zivilrechtliche Mandate
-2.6. Pflegekinder
+2.1.
+Sozialhilfe (bildet das Grundangebot und wird in drei
+Stützpunkten Nord, Mitte, Süd angeboten)
+2.2. *
+Alimentenhilfe
+2.3.
+Opferberatungsstelle
+2.4.
+strafrechtliche Mandate
+2.5.
+zivilrechtliche Mandate
+2.6.
+Pflegekinder
+1
 
 18
 
 II A/3/3
-d. * Sozialversicherungen Glarus (gemäss Art. 25
+d. *
+
+Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG
 administrativ zugewiesen)
-1. * Ausgleichskasse/Familienausgleichskasse
-2. * IV-Stelle
-3. * ……
-4. * Zentrale Dienste
-
-Abs.
-
-3
-
-RVOG
+1. *
+Ausgleichskasse/Familienausgleichskasse
+2. *
+IV-Stelle
+3. *
+……
+4. *
+Zentrale Dienste
 
 Art. A2-6 * Departement Sicherheit und Justiz
-1
-
 Das Departement Sicherheit und Justiz ist wie folgt gegliedert:
 a.
 Departementssekretariat
-0.1. Beschwerdewesen
-0.2. * Zivilstandsinspektorat
+0.1.
+Beschwerdewesen
+0.2. *
+Zivilstandsinspektorat
 b.
 Hauptabteilung Kantonspolizei
 1.
@@ -1100,31 +1210,36 @@ Abteilung Regionalpolizei
 Abteilung Kriminalpolizei
 c.
 Hauptabteilung Militär und Zivilschutz
-0.1. Militärverwaltung und Kreiskommando
-0.2. Zivilschutz
+0.1.
+Militärverwaltung und Kreiskommando
+0.2.
+Zivilschutz
 1.
 Abteilung Militärbetriebe
 d.
 Hauptabteilung Justiz
 1.
 Abteilung Verwaltungspolizei
-1.1. Gewerbepolizei
-1.2. Messwesen
-1.3. Justizvollzug
-1.4. * Gefängnis
+1.1.
+Gewerbepolizei
+1.2.
+Messwesen
+1.3.
+Justizvollzug
+1.4. *
+Gefängnis
 2.
 Abteilung Migration und Passbüro
 3.
 Strassenverkehrs- und Schifffahrtsamt
 4.
 Betreibungs- und Konkursamt
-5. * Zivilstands- und Bürgerrechtsdienst
-5.1. * Zivilstandsamt
+5. *
+Zivilstands- und Bürgerrechtsdienst
+5.1. *
+Zivilstandsamt
 e.
-Hauptabteilung
-Staatsund
-Jugendanwaltschaft
-(gemäss
+Hauptabteilung Staats- und Jugendanwaltschaft (gemäss
 Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 1.
 Abteilung Allgemeines
@@ -1133,22 +1248,19 @@ Abteilung Verkehr und Übertretungen
 3.
 Abteilung Jugend
 f.
-Kantonale
-Sachversicherung
-(gemäss
-Art. 25 Abs. 3
-RVOG
+Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG
 administrativ zugewiesen)
-0.1. Gebäudeversicherung im Monopol
-0.2. Kulturschadenfonds
-0.3. * Versicherung im Wettbewerb
-0.4. * Prävention und Intervention
+0.1.
+Gebäudeversicherung im Monopol
+0.2.
+Kulturschadenfonds
+0.3. *
+Versicherung im Wettbewerb
+0.4. *
+Prävention und Intervention
+1
 
 19
-
-II A/3/3
-
-20
 
 II A/3/3
 
@@ -1533,7 +1645,7 @@ geändert
 
 SBE 2014 22
 
-21
+20
 
 II A/3/3
 Beschluss
@@ -1756,6 +1868,96 @@ geändert
 
 SBE 2019 11
 
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, b., 0.3.
+
+geändert
+
+SBE 2019 27
+
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, b., 0.4.
+
+aufgehoben
+
+SBE 2019 27
+
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, b., 2.2.
+
+aufgehoben
+
+SBE 2019 27
+
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, c., 0.1.1.
+
+aufgehoben
+
+SBE 2019 27
+
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, c., 1.
+
+geändert
+
+SBE 2019 27
+
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, c., 2.
+
+geändert
+
+SBE 2019 27
+
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, c., 3.
+
+geändert
+
+SBE 2019 27
+
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, c., 4.
+
+geändert
+
+SBE 2019 27
+
+18.06.2019
+
+01.08.2019
+
+Art. A2-3 Abs. 1, c., 5.
+
+aufgehoben
+
+SBE 2019 27
+
 25.06.2019
 
 01.07.2019
@@ -1766,7 +1968,7 @@ eingefügt
 
 SBE 2019 13
 
-22
+21
 
 II A/3/3
 
@@ -2091,6 +2293,26 @@ totalrevidiert
 
 SBE XII/1 8
 
+Art. A2-3 Abs. 1, b., 0.3.
+
+18.06.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 27
+
+Art. A2-3 Abs. 1, b., 0.4.
+
+18.06.2019
+
+01.08.2019
+
+aufgehoben
+
+SBE 2019 27
+
 Art. A2-3 Abs. 1, b., 0.5.
 
 02.07.2015
@@ -2101,6 +2323,59 @@ eingefügt
 
 SBE 2015 25
 
+Art. A2-3 Abs. 1, b., 2.2.
+
+18.06.2019
+
+01.08.2019
+
+aufgehoben
+
+SBE 2019 27
+
+Art. A2-3 Abs. 1, c., 0.1.1.
+
+18.06.2019
+
+01.08.2019
+
+aufgehoben
+
+SBE 2019 27
+
+Art. A2-3 Abs. 1, c., 1.
+
+18.06.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 27
+
+22
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. A2-3 Abs. 1, c., 2.
+
+18.06.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 27
+
 Art. A2-3 Abs. 1, c., 3.
 
 22.04.2014
@@ -2110,6 +2385,36 @@ Art. A2-3 Abs. 1, c., 3.
 geändert
 
 SBE 2014 22
+
+Art. A2-3 Abs. 1, c., 3.
+
+18.06.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 27
+
+Art. A2-3 Abs. 1, c., 4.
+
+18.06.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 27
+
+Art. A2-3 Abs. 1, c., 5.
+
+18.06.2019
+
+01.08.2019
+
+aufgehoben
+
+SBE 2019 27
 
 Art. A2-4
 
@@ -2150,19 +2455,6 @@ Art. A2-4 Abs. 1, b., 0.3.
 aufgehoben
 
 SBE 2014 08
-
-23
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-4 Abs. 1, c., 2.3.
 
@@ -2384,4 +2676,4 @@ geändert
 
 SBE 2013 42
 
-24
+23
