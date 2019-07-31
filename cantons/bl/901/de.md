@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/14085/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/221876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 901
 
 Gesundheitsgesetz (GesG)
-Vom 21. Februar 2008 (Stand 1. Januar 2018)
+Vom 21. Februar 2008 (Stand 1. August 2019)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1, § 110 und § 111 der Kantonsverfassung vom
 17. Mai 19841),
@@ -30,7 +30,8 @@ Es zielt darauf ab, die Einwohner und Einwohnerinnen zur Erhaltung und
 Stärkung ihrer Gesundheit zu befähigen und für die Gesundheit günstige
 Lebensbedingungen zu fördern.
 3
-Es fördert das Verantwortungs-, Kosten- und Qualitätsbewusstsein der im Gesundheitswesen tätigen Fachpersonen und der Bevölkerung.
+Es fördert das Verantwortungs-, Kosten- und Qualitätsbewusstsein der im
+Gesundheitswesen tätigen Fachpersonen und der Bevölkerung.
 § 2
 Massnahmen
 1
@@ -45,7 +46,6 @@ Vollzug
 1
 Der Kanton vollzieht dieses Gesetz, sofern nicht ausdrücklich die Gemeinden
 als zuständig erklärt werden.
-
 1) GS 29.276, SGS 100
 2) Vom Landrat mit 4/5-Mehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
 
@@ -115,8 +115,7 @@ GS 36.0808
 e. * ...
 f.
 die Rettungskommission;
-g.
-die Schulgesundheitskommission;
+g. * …
 h.
 die Kommission für Gesundheitsförderung und Prävention.
 2
@@ -131,7 +130,7 @@ vorsehen und die entsprechenden Vereinbarungen abschliessen.
 § 7
 Selbständige Tätigkeit
 1
-Jede selbständige Tätigkeit, die auf Grund der für sie erforderlichen Ausbildung und Erfahrung in den Fachbereich eines Berufes fällt, der in diesem Gesetz geregelt ist, darf nur von Personen erbracht werden, die durch eine Bewilligung der Direktion zur Ausübung dieses Berufes berechtigt sind.
+Jede selbständige Tätigkeit, die auf Grund der für sie erforderlichen Ausbildung und Erfahrung in den Fachbereich eines Berufes fällt, der in diesem Ge setz geregelt ist, darf nur von Personen erbracht werden, die durch eine Bewil ligung der Direktion zur Ausübung dieses Berufes berechtigt sind.
 § 8
 Tätigkeit mit Mitteln der Telekommunikation
 1
@@ -160,9 +159,9 @@ Meldepflichtige Tätigkeiten
 1
 Von der Bewilligungspflicht ausgenommen, jedoch einer Meldepflicht unterstellt sind, Personen, die:
 a.
-über eine ausserkantonale oder ausländische Berufsausübungsbewilligung verfügen und eine bewilligungspflichtige Tätigkeit in Anwendung des
-bilateralen Abkommens vom 21. Juni 1999 über die Personenfreizügigkeit
-während höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton BaselLandschaft ausüben.
+über eine ausserkantonale oder ausländische Berufsausübungsbewilligung verfügen und eine bewilligungspflichtige Tätigkeit in Anwendung
+des bilateralen Abkommens vom 21. Juni 1999 über die Personenfreizügigkeit während höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton
+Basel-Landschaft ausüben.
 b.
 über eine ausserkantonale Berufsausübungsbewilligung verfügen und
 eine bewilligungspflichtige Tätigkeit im Kanton Basel-Landschaft ausüben, ohne eine Geschäftsniederlassung zu eröffnen.
@@ -187,7 +186,7 @@ Tätigkeit als Stellvertreter oder Stellvertreterin in einer Apotheke oder
 Drogerie.
 2
 Stellvertreter und Stellvertreterinnen üben die Tätigkeit während einer zeitlich
-begrenzten Abwesenheit der Bewilligungsinhaberin oder des Bewilligungsinhabers aus. Im Falle des Todes der Bewilligungsinhaberin oder des Bewilligungsinhabers kann deren oder dessen Erben bewilligt werden, die Tätigkeit vorübergehend durch eine Stellvertreterin oder einen Stellvertreter ausüben zu
+begrenzten Abwesenheit der Bewilligungsinhaberin oder des Bewilligungsinhabers aus. Im Falle des Todes der Bewilligungsinhaberin oder des Bewilligungs inhabers kann deren oder dessen Erben bewilligt werden, die Tätigkeit vorübergehend durch eine Stellvertreterin oder einen Stellvertreter ausüben zu
 lassen.
 3
 Assistenten und Assistentinnen üben die Tätigkeit für eine befristete Zeit zur
@@ -225,8 +224,7 @@ b.
 vertrauenswürdig ist.
 2
 Zur Abklärung der Voraussetzung nach Absatz 1 lit. a darf die Direktion im
-Rahmen des Verfahrens betreffend Erteilung, Entzug oder Einschränkung einer Bewilligung eine Begutachtung anordnen. Wird die Bewilligung aufgrund eines Gutachtens nicht erteilt, entzogen, eingeschränkt oder mit Auflagen versehen, können die Kosten der Begutachtung ganz oder teilweise der betreffenden
-Person auferlegt werden.
+Rahmen des Verfahrens betreffend Erteilung, Entzug oder Einschränkung einer Bewilligung eine Begutachtung anordnen. Wird die Bewilligung aufgrund eines Gutachtens nicht erteilt, entzogen, eingeschränkt oder mit Auflagen versehen, können die Kosten der Begutachtung ganz oder teilweise der betreffenden Person auferlegt werden.
 3
 Ab dem 70. Geburtstag ist die Bewilligungsinhaberin oder der Bewilligungsinhaber verpflichtet, den Weiterbestand der Voraussetzung nach Absatz 1 lit. a
 alle 2 Jahre durch ein ärztliches Zeugnis zu belegen.
@@ -285,7 +283,7 @@ Eine Busse kann zusätzlich zu einem Entzug oder einer Einschränkung der
 Bewilligung oder zu einem befristeten Verbot der Berufsausübung angeordnet
 werden.
 3
-Bezüglich der Verjährung gelten die entsprechenden Bestimmungen des Medizinalberufegesetzes1).
+Bezüglich der Verjährung gelten die entsprechenden Bestimmungen des Medizinalberufegesetzes3).
 
 3.4 Amtshilfe und Register
 § 17
@@ -295,7 +293,7 @@ Die Gerichts- und Verwaltungsbehörden melden der Direktion unverzüglich
 Vorfälle, die für einen Entzug oder eine Einschränkung der Bewilligung oder für
 eine Disziplinarmassnahme erheblich sein können.
 
-1) SR 811.11
+3) SR 811.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -336,7 +334,7 @@ Persönliche Berufsausübung
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber hat die bewilligte Tätigkeit persönlich und unmittelbar an der Patientin oder am Patienten auszuüben.
 2
 Einzelne fachliche Tätigkeiten können an Personen delegiert werden, welche
-dafür hinreichend ausgebildet sind. Als hinreichende Ausbildung gilt in der Regel eine Ausbildung, welche zur selbständigen Berufsausübung berechtigt,
+dafür hinreichend ausgebildet sind. Als hinreichende Ausbildung gilt in der Re gel eine Ausbildung, welche zur selbständigen Berufsausübung berechtigt,
 oder ein eidgenössisch anerkannter Berufsabschluss für die entsprechende
 Tätigkeit. Vorbehalten bleibt § 11 sowie die Beschäftigung von Personen im
 Rahmen einer geregelten Ausbildung.
@@ -367,7 +365,8 @@ auch für die Zweigpraxis.
 Apotheker und Apothekerinnen sowie Drogisten und Drogistinnen haben die
 bewilligte Tätigkeit hauptberuflich und persönlich auszuüben.
 2
-Apotheker und Apothekerinnen dürfen nur eine Apotheke, Drogisten und Drogistinnen nur eine Drogerie führen. Sie sind verpflichtet, während der Öffnungszeiten und des Notfalldienstes anwesend zu sein, soweit nicht bei zeitlich begrenzter Abwesenheit ein Stellvertreter oder eine Stellvertreterin mit Bewilligung beigezogen wird.
+Apotheker und Apothekerinnen dürfen nur eine Apotheke, Drogisten und Drogistinnen nur eine Drogerie führen. Sie sind verpflichtet, während der Öffnungszeiten und des Notfalldienstes anwesend zu sein, soweit nicht bei zeitlich
+begrenzter Abwesenheit ein Stellvertreter oder eine Stellvertreterin mit Bewilligung beigezogen wird.
 3
 Die Apothekerin, der Apotheker, die Drogistin oder der Drogist muss sich,
 wenn sie oder er nicht zugleich Eigentümerin oder Eigentümer der Apotheke
@@ -394,12 +393,12 @@ Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität
 schliessen lassen.
 e. * zur Verteidigung in zivil- und strafrechtlichen Verfahren sowie in Verfahren medizinischer Staatshaftung;
 f. * gegenüber der bei medizinischen Massnahmen vertretungsberechtigten
-Person gemäss Art. 378 ZGB1);
+Person gemäss Art. 378 ZGB4);
 *
 g.
 gegenüber den in § 45 Abs. 2 und 3 erwähnten Bezugs- und Fachpersonen während der jeweiligen Behandlungsdauer;
 
-1) SR 210
+4) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -449,7 +448,8 @@ die Infrastruktur erlassen.
 § 26
 Werbung
 1
-Werbung für medizinische und pflegerische Dienstleistungen darf nicht irreführend oder aufdringlich sein. Dies gilt auch für Dienstleistungen, die nach diesem Gesetz nicht bewilligungspflichtig sind.
+Werbung für medizinische und pflegerische Dienstleistungen darf nicht irreführend oder aufdringlich sein. Dies gilt auch für Dienstleistungen, die nach
+diesem Gesetz nicht bewilligungspflichtig sind.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -553,8 +553,7 @@ GS 36.0808
 § 33 *
 Komplementärmedizin
 1
-Die selbständige Ausübung folgender komplementärmedizinischer Tätigkeiten
-an Mensch und Tier ist bewilligungspflichtig:
+Die selbständige Ausübung folgender komplementärmedizinischer Tätigkeiten an Mensch und Tier ist bewilligungspflichtig:
 a.
 Naturheilpraktik;
 b.
@@ -623,8 +622,7 @@ für die Erteilung der Bewilligung näher regeln und Bestimmungen über die Beru
 Spitäler
 1
 Spitäler und Kliniken sowie deren Abteilungen und Disziplinen sind fachlich
-durch Ärztinnen oder Ärzte zu führen, die eine Bewilligung nach diesem Gesetz
-haben.
+durch Ärztinnen oder Ärzte zu führen, die eine Bewilligung nach diesem Gesetz haben.
 2
 Die Spitäler sind berechtigt, Assistentinnen und Assistenten unter der Verantwortung der Ärztinnen und Ärzte mit Bewilligung gemäss Absatz 1 zu beschäftigen, die mindestens über eine dem schweizerischen Hochschulstudium
 gleichwertige Ausbildung verfügen.
@@ -811,7 +809,8 @@ GS 36.0808
 § 45
 Auskünfte
 1
-Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren ausdrücklicher Zustimmung erteilt werden. *
+Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren
+ausdrücklicher Zustimmung erteilt werden. *
 2
 Sofern aus den Umständen nicht auf einen Geheimhaltungswillen der Patientin oder des Patienten geschlossen werden muss, wird die Zustimmung vermutet für:
 a.
@@ -821,7 +820,7 @@ medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärzti
 Behandlung und Betreuung unmittelbar übernehmen.
 3
 Wurden von der Patientin oder vom Patienten keine Personen bezeichnet,
-gelten als Bezugspersonen die Personen gemäss Art. 378 Absatz 1 ZGB1). *
+gelten als Bezugspersonen die Personen gemäss Art. 378 Absatz 1 ZGB5). *
 4
 Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
 § 46
@@ -830,7 +829,7 @@ Pflichten der Patientinnen und Patienten
 Die Patientinnen und Patienten bemühen sich, zum guten Verlauf ihrer Behandlung beizutragen, indem sie den behandelnden Fachpersonen die erforderlichen Auskünfte erteilen und deren Anordnungen befolgen.
 2
 Sie nehmen Rücksicht auf die übrigen Patientinnen und Patienten sowie auf
-das Personal und befolgen die Hausordnung sowie die Weisungen des Personals.
+das Personal und befolgen die Hausordnung sowie die Weisungen des Perso nals.
 3
 Wer seine Pflichten in schwerwiegender Weise verletzt, kann aus einer Praxis
 oder Institution weggewiesen werden.
@@ -844,7 +843,7 @@ Veterinärmedizin
 Im Bereich der Veterinärmedizin werden die Rechte der Tiere im Verhältnis
 zu den behandelnden Fachpersonen durch ihre Halterinnen und Halter ausgeübt.
 
-1) SR 210
+5) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -866,7 +865,7 @@ Weitere Bewilligungen
 1
 Eine Bewilligung der Direktion ist erforderlich:
 a.
-für die Herstellung von Arzneimitteln und die Beimischung von Arzneimit teln zu Futtermitteln;
+für die Herstellung von Arzneimitteln und die Beimischung von Arzneimitteln zu Futtermitteln;
 b.
 für den Versandhandel mit Arzneimitteln, der vom Kanton Basel-Landschaft aus betrieben wird;
 c.
@@ -881,7 +880,7 @@ Voraussetzungen
 1
 Die Bewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
 a.
-über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz1) genügt;
+über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz6) genügt;
 b.
 über das für eine fachgerechte Tätigkeit erforderliche Personal verfügt;
 c.
@@ -889,16 +888,16 @@ c.
 2
 Der Regierungsrat regelt die fachlichen und betrieblichen Voraussetzungen
 für die Erteilung der Bewilligungen im Einzelnen, soweit sich diese nicht aus
-dem Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere die Arzneimittelsicherheit gemäss Heilmittelgesetz 2).
+dem Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere die Arzneimittelsicherheit gemäss Heilmittelgesetz 7).
 3
-Die Direktion kann die Dauer und den Umfang einer Bewilligung einschränken.
+Die Direktion kann die Dauer und den Umfang einer Bewilligung einschrän ken.
 § 51
 Kontrollen
 1
 Die Direktion führt periodisch und bei Bedarf Inspektionen der im Heilmittelbereich tätigen Betriebe durch, soweit der Kanton hierfür zuständig ist. Sie kann
 hierzu externe Fachleute beiziehen.
-1) SR 812.21
-2) SR 812.21
+6) SR 812.21
+7) SR 812.21
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -925,12 +924,12 @@ Bewilligungsentzug
 Die Bewilligungen können entzogen werden, wenn die Voraussetzungen für
 ihre Erteilung nicht mehr vorliegen.
 2
-Der Entzug kann für die ganze oder einen Teil der Tätigkeit und auf bestimm te oder unbestimmte Zeit erfolgen.
+Der Entzug kann für die ganze oder einen Teil der Tätigkeit und auf bestimmte oder unbestimmte Zeit erfolgen.
 § 54
 Heilmittelabgabe im ambulanten Bereich
 1
 Ärztinnen und Ärzte, Chiropraktorinnen und Chiropraktoren, Zahnärztinnen
-und Zahnärzte sowie Tierärztinnen und Tierärzte sind im Rahmen ihrer Befug nis berechtigt, Heilmittel an ihre Patienten abzugeben, sofern sie über eine Bewilligung nach § 48 verfügen.
+und Zahnärzte sowie Tierärztinnen und Tierärzte sind im Rahmen ihrer Befugnis berechtigt, Heilmittel an ihre Patienten abzugeben, sofern sie über eine Bewilligung nach § 48 verfügen.
 2
 Sie müssen über ein Medikamentensortiment verfügen, das eine massvolle
 Verwendung gewährleistet und die Eindämmung der Gesundheitskosten fördert.
@@ -938,8 +937,8 @@ Verwendung gewährleistet und die Eindämmung der Gesundheitskosten fördert.
 Einschränkende Vereinbarungen zwischen den Berufsorganisationen sind zulässig, sofern die Versorgung der Patienten mit Medikamenten gewährleistet
 ist. Die Direktion kann solche Vereinbarungen allgemeinverbindlich erklären.
 4
-Vorbehalten bleiben die direkte Anwendung und die Abgabe von Heilmitteln in
-Notfällen.
+Vorbehalten bleiben die direkte Anwendung und die Abgabe von Heilmitteln
+in Notfällen.
 § 55
 Heilmittelabgabe in Spitälern, Kliniken und Heimen
 1
@@ -977,8 +976,7 @@ staatlicher Aufsicht.
 2
 Für sie gelten hinsichtlich Melde- und Schweigepflicht und Haftung die gleichen Bestimmungen wie für die Mitarbeitenden des Kantons oder der Gemeinden.
 3
-Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung
-haben die Privaten eine Haftpflichtversicherung abzuschliessen.
+Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung haben die Privaten eine Haftpflichtversicherung abzuschliessen.
 
 7.2 Gesundheitsförderung und Prävention
 § 58
@@ -989,7 +987,8 @@ a.
 Sie unterstützt die Behörden von Kanton und Gemeinden sowie private
 Organisationen und Fachleute darin, im Rahmen ihrer Tätigkeiten die Gesundheit der Einwohnerinnen und Einwohner zu verbessern und Lebensbedingungen zu schaffen, die der Gesundheit zuträglich sind;
 b.
-sie unterstützt die Menschen darin, für sich selbst und für andere zu sorgen und selber Entscheidungen über die eigenen Lebensumstände zu fällen;
+sie unterstützt die Menschen darin, für sich selbst und für andere zu sor gen und selber Entscheidungen über die eigenen Lebensumstände zu
+fällen;
 c.
 sie fördert Massnahmen, die Kindern und Jugendlichen ein gesundes
 Aufwachsen ermöglichen und die Eltern in ihrer Erziehungsaufgabe begleiten.
@@ -1017,7 +1016,8 @@ Koordination und Vernetzung der Aktivitäten im Bereich Gesundheitsförderung un
 § 59
 Aufgaben der Gemeinden
 1
-Die Gemeinden sorgen für Gesundheitsförderung und Prävention in ihrem Zuständigkeitsbereich.
+Die Gemeinden sorgen für Gesundheitsförderung und Prävention in ihrem
+Zuständigkeitsbereich.
 2
 Sie koordinieren Angebote, Aktivitäten und Projekte auf kommunaler Ebene
 und arbeiten mit dem Kanton zusammen.
@@ -1051,7 +1051,7 @@ GS 36.0808
 
 901
 
-Die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei für sorgerischer Unterbringung gelten sinngemäss, ausgenommen diejenigen über
+Die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Unterbringung gelten sinngemäss, ausgenommen diejenigen über
 die Begutachtung.
 2
 
@@ -1066,14 +1066,14 @@ Erleiden dieselben Personen durch Arbeitsunterbruch infolge angeordneter
 Massnahmen einen Erwerbsausfall, so kann ihnen der Kanton eine Entschädigung ausrichten.
 3
 Angeordnete mikrobiologische und serologische Untersuchungen gehen zu
-Lasten des Kantons, sofern es sich nicht um Pflichtleistungen der Krankenversicherung handelt.
+Lasten des Kantons, sofern es sich nicht um Pflichtleistungen der Krankenver sicherung handelt.
 § 64
 Impfungen
 1
 Der Kanton fördert die vom Bund empfohlenen Impfungen.
 2
-Der Regierungsrat kann Impfungen für obligatorisch erklären, soweit dies vom
-Bundesrecht vorgesehen ist.
+Der Regierungsrat kann Impfungen für obligatorisch erklären, soweit dies
+vom Bundesrecht vorgesehen ist.
 § 65
 Erregerfördernde Betriebe und Anlagen
 1
@@ -1184,7 +1184,7 @@ Pilzkontrollkurse
 1
 Der Kanton führt periodisch Kurse für die kommunalen Pilzkontrolleurinnen
 und - Pilzkontrolleure durch.
-§ 75a * Inkonvenienzentschädigung für Hebammen 1)
+§ 75a * Inkonvenienzentschädigung für Hebammen 8)
 1
 Der Kanton richtet an selbständig tätige Hebammen eine Inkonvenienzentschädigung für geleistete Bereitschaftsdienste bei Hausgeburten und ambulanten Wochenbettbetreuungen aus.
 2
@@ -1194,10 +1194,10 @@ Kind, die spätestens 96 Stunden nach der Geburt beginnt.
 Die Hebammen dürfen für geleistete Bereitschaftsdienste gemäss Abs. 1 und
 2 keine weitergehenden Vergütungen abrechnen.
 4
-Der Kanton ist nur leistungspflichtig, soweit die Leistung nicht durch die obli gatorische Krankenversicherung abgegolten wird.
+Der Kanton ist nur leistungspflichtig, soweit die Leistung nicht durch die obligatorische Krankenversicherung abgegolten wird.
 5
 Der Regierungsrat bestimmt nach Anhörung der Hebammen die Höhe der Inkonvenienzentschädigung.
-1) Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a
+8) Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a
 auf § 75a, siehe S. 3 von GS 2017.015.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1260,7 +1260,8 @@ a.
 eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
 Besitz der entsprechenden Bewilligung zu sein;
 b.
-eine nach diesem Gesetz anzeigepflichtige Tätigkeit ausübt, ohne die entsprechende Anzeige vorzunehmen;
+eine nach diesem Gesetz anzeigepflichtige Tätigkeit ausübt, ohne die
+entsprechende Anzeige vorzunehmen;
 c.
 diesem Gesetz oder den auf ihm beruhenden Erlassen in anderer Weise
 zuwiderhandelt.
@@ -1277,7 +1278,8 @@ Der Regierungsrat erlässt eine Gebührenverordnung.
 § 84
 Sofortige Vollstreckbarkeit bestimmter Verfügungen
 1
-Verfügungen und Entscheide, welche die Abwendung einer unmittelbaren Gefahr für Mensch und Tier betreffen, sind sofort vollstreckbar.
+Verfügungen und Entscheide, welche die Abwendung einer unmittelbaren
+Gefahr für Mensch und Tier betreffen, sind sofort vollstreckbar.
 2
 Der Beschwerde gegen solche Verfügungen kommt keine aufschiebende Wirkung zu. Auf Gesuch hin kann die Beschwerdeinstanz bei Vorliegen besonderer Umstände den Vollzug der angefochtenen Verfügung aufschieben, wenn
 das Interesse des Gesundheitsschutzes nicht entgegensteht.
@@ -1297,48 +1299,47 @@ GS 36.0808
 Übergangsbestimmung betreffend psychologische Psychotherapie zur Änderung vom 25. April 2013 des Gesundheitsgesetzes
 1
 Personen, welche zum Zeitpunkt des Inkrafttretens von § 32 in der Fassung
-vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Absatz 2 Buchstaben a oder b der Verordnung vom 15. November 19771) über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der
+vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Absatz 2 Buchstaben a oder b der Verordnung vom 15. November 19779) über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der
 Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Absatz 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als
 kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Absatz 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten
 dieses Gesetzes behält.
 § 86
 Änderung des Spitalgesetzes
 1
-Das Spitalgesetz vom 24. Juni 19762) wird wie folgt geändert: ... 3)
+Das Spitalgesetz vom 24. Juni 197610) wird wie folgt geändert: ...11)
 § 87
 Änderung des Umweltschutzgesetzes
 1
-Das Umweltschutzgesetz vom 27. Februar 19914) wird wie folgt geändert: ... 5)
+Das Umweltschutzgesetz vom 27. Februar 1991 12)
+geändert: ...13)
+
+wird
+
+wie
+
+folgt
+
 § 88
 Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
 a.
-das Gesundheitsgesetz vom 10. Dezember 19736);
+das Gesundheitsgesetz vom 10. Dezember 197314);
 b.
-das Epidemiendekret vom 3. Juni 19837).
+das Epidemiendekret vom 3. Juni 198315).
 § 89
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 8).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 16).
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-GS 26.597, SGS 917
-GS 26.187, SGS 930
-GS 36.831
-GS 30.787, SGS 780
-GS 36.832
-GS 25.379, SGS 901
-GS 28.499, SGS 961.1
-Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
+9) GS 26.597, SGS 917
+10) GS 26.187, SGS 930
+11) GS 36.831
+12) GS 30.787, SGS 780
+13) GS 36.832
+14) GS 25.379, SGS 901
+15) GS 28.499, SGS 961.1
+16) Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1348,8 +1349,8 @@ GS 36.0808
 
 28
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1746,7 +1747,7 @@ GS 36.0808
 901
 
 29
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1796,6 +1797,26 @@ Inhalt geändert
 
 GS 2018.005
 
+17.01.2019
+
+01.08.2019
+
+§ 6 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2019.037
+
+17.01.2019
+
+01.08.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.037
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -1807,7 +1828,7 @@ GS 36.0808
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1844,6 +1865,16 @@ GS 38.231
 aufgehoben
 
 GS 38.231
+
+§ 6 Abs. 1, lit. g.
+
+17.01.2019
+
+01.08.2019
+
+aufgehoben
+
+GS 2019.037
 
 § 17 Abs. 3
 
@@ -2185,16 +2216,6 @@ aufgehoben
 
 GS 2017.015
 
-§ 85a
-
-25.04.2013
-
-01.04.2013
-
-eingefügt
-
-GS 38.231
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -2204,13 +2225,23 @@ GS 36.0808
 31
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 85a
+
+25.04.2013
+
+01.04.2013
+
+eingefügt
+
+GS 38.231
 
 Anhang 1
 
@@ -2252,6 +2283,16 @@ Inhalt geändert
 
 GS 2018.005
 
+Anhang 1
+
+17.01.2019
+
+01.08.2019
+
+Inhalt geändert
+
+GS 2019.037
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -2275,8 +2316,9 @@ In Kraft seit
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
+Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung
+zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -2285,6 +2327,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+17.01.2019
+
+2019.037
+
+01.08.2019
+
+LRV 2018-589
 
 16.11.2017
 
