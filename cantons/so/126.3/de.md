@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/78049/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/78052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Juni 2019)
+vom 25. Oktober 2004 (Stand 1. August 2019)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -94,7 +94,7 @@ Dezember 2009 in Kraft; vorbehalten sind ausdrückliche Übergangsbestimmungen i
 Nicht als personalrechtliche Normen im Sinne von Absatz 3 gelten Regelungen über:
 - die Benützung von EDV-Anlagen (Weisung über die Benutzung der Informatiksysteme und -anwendungen in der kantonalen Verwaltung; RRB
 Nr. 2003/1296 vom 1. Juli 2003)
-- den Datenschutz(Verordnung über die Bearbeitung von Personendaten;
+- den Datenschutz (Verordnung über die Bearbeitung von Personendaten;
 BGS 126.161)
 - die Benützung von Parkplätzen (Verordnung über das Parkieren auf
 Staatsareal; RRB Nr. 2000/1243 vom19. Juni 2000)
@@ -1794,16 +1794,27 @@ Der oder die Anspruchsberechtigte hat auf Verlangen des Amtschefs oder der Amtch
 Wird der unbezahlte Urlaub bewilligt, so führt dies zu einer anteilsmässigen Kürzung des 13. Monatslohnes sowie einer Kürzung der Ferien im
 Verhältnis dieses Urlaubs zum Kalenderjahr.
 2
-Die Nichtberufsunfallversicherung ruht nach 30 Tagen ab Urlaubsbeginn.
-Diese kann aber durch eine Abredeversicherung von dem oder der Arbeitnehmenden für maximal 180 Tage weitergeführt werden (Artikel 3 UVG).
-3
-Erkrankung oder Unfall während des unbezahlten Urlaubes begründen
-weder den Abbruch des Urlaubes noch die Ausrichtung von Lohn.
+Die Nichtberufsunfallversicherung ruht nach 31 Tagen ab Urlaubsbeginn.
+Diese kann durch eine Abredeversicherung von dem oder der Arbeitnehmenden für maximal 6 Monate weitergeführt werden (§ 3 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 19811).2)
 1
+
+)
+)
+
+1
+2
+
+SR 832.20.
+§ 125 Absatz 2 Fassung vom 18. Juni 2019.
 
 37
 
 126.3
+Erkrankung oder Unfall während des unbezahlten Urlaubes begründen
+weder den Abbruch des Urlaubes noch die Ausrichtung von Lohn.
+
+3
+
 c. Lohn, Kinderzulage, Spesenentschädigung und Treuprämie1)
 1. Lohn
 1.1. Bestandteile
@@ -1833,9 +1844,6 @@ Lohnsystem aufgrund der Erfahrungsjahre den Minimalbetrag überschreitet.
 § 130. Anlaufstufen
 Dem Grundlohn der Lohnklassen sind drei Anlaufstufen mit 89,5%, 93%
 und 96,5% des Grundlohns vorangestellt.
-§ 131. Anfangslohn
-1
-Der Anfangslohn entspricht dem Grundlohn und einem allfälligen Erfahrungszuschlag in derjenigen Lohnklasse, in welche die Funktion eingereiht
 )
 )
 
@@ -1848,12 +1856,16 @@ Titel Fassung vom 6. Dezember 2005.
 § 128bis eingefügt am 3. Dezember 2007.
 
 126.3
+§ 131. Anfangslohn
+Der Anfangslohn entspricht dem Grundlohn und einem allfälligen Erfahrungszuschlag in derjenigen Lohnklasse, in welche die Funktion eingereiht
 ist. Bei der Festsetzung des Anfangslohnes werden namentlich Erfahrungen in früheren Stellungen und ausgewiesene Fähigkeiten für die neue
 Funktion angemessen berücksichtigt.
 2
 Der Anfangslohn wird in einer Anlaufstufe der massgebenden Lohnklasse
 festgesetzt, wenn der oder die Arbeitnehmende eine längere Einarbeitungszeit benötigt oder die Anforderungen an die Funktion noch nicht
 voll erfüllt.
+1
+
 § 132. Einstiegsklassen
 Der oder die Arbeitnehmende kann ausnahmsweise in einer tieferen
 Lohnklasse (Einstiegsklasse) entlöhnt werden, namentlich wenn
@@ -1891,10 +1903,6 @@ Einzelne Funktionen oder Funktionsgruppen können von der Mitarbeiterund Mitarbe
 4
 Wer nicht nach Absatz 2 beurteilt wird, hat keinen Anspruch auf den
 Leistungsbonus.
-5
-Ein Leistungsbonus darf nur ausbezahlt werden, wenn die Leistung in der
-Beurteilungsperiode mindestens als gut bewertet wird.
-
 )
 )
 
@@ -1907,14 +1915,20 @@ Beurteilungsperiode mindestens als gut bewertet wird.
 39
 
 126.3
+Ein Leistungsbonus darf nur ausbezahlt werden, wenn die Leistung in der
+Beurteilungsperiode mindestens als gut bewertet wird.
+
+5
+
 § 135. 13. Monatslohn
-1
 Die Arbeitnehmenden haben jährlich Anspruch auf einen dreizehnten
 Monatslohn.
 2
 Er beträgt einen Zwölftel des nach § 126 ff. GAV festgelegten Lohnes.
 3
 Bei Ein- oder Austritt im Verlaufe des Kalenderjahres wird er anteilsmässig ausgerichtet.
+1
+
 § 136. Lohnanpassung
 Die jährliche Lohnanpassung (Teuerungszulage und Reallohnerhöhung)
 wird nach § 17 GAV in der GAVKO verhandelt.
@@ -1954,18 +1968,16 @@ Festlegung des Leistungsbonus zuständigen Personen.
 Der oder die Arbeitnehmende kann von dem oder der nächst höheren
 Vorgesetzten den festgesetzten Leistungsbonus überprüfen lassen, wenn
 dieser nicht anerkannt wird. Wenn keine Einigung erzielt werden kann,
-entscheidet der Regierungsrat, bei den vom Kanton massgeblich subventionierten Spitälern der Stiftungsrat endgültig über die Höhe des Leistungsbonus.
-5
-Das Ergebnis der Überprüfung des Leistungsbonus ist schriftlich zusammenzufassen.
-1
+entscheidet der Regierungsrat, bei den vom Kanton massgeblich subventi1
 
 40
 
 126.3
-Der Leistungsbonus wird in der Regel mit dem auf die letzte Beurteilungsperiode folgenden Juni-Lohn ausgerichtet.
-
+onierten Spitälern der Stiftungsrat endgültig über die Höhe des Leistungsbonus.
+5
+Das Ergebnis der Überprüfung des Leistungsbonus ist schriftlich zusammenzufassen.
 6
-
+Der Leistungsbonus wird in der Regel mit dem auf die letzte Beurteilungsperiode folgenden Juni-Lohn ausgerichtet.
 1.3. Funktionszulage
 § 140. Funktionszulage
 Arbeitnehmende, die vorübergehend, aber während mehr als zwei Monaten ununterbrochen Aufgaben einer höheren Funktion ausüben müssen, haben Anspruch auf eine Funktionszulage. Sie bemisst sich nach dem
@@ -1997,10 +2009,7 @@ Für Arbeit, die zwischen 23.00 und 06.00 Uhr geleistet wird, wird ein Zeitzusch
 Es besteht Anspruch auf eine Zulage von 6 Franken pro Stunde für Arbeiten:
 a) von Montag bis Freitag zwischen 19.00 und 7.00 Uhr;
 b) am Samstag, am Sonntag und an Feiertagen rund um die Uhr.
-§ 145. Geldzulage für das Bereithalten
-Die Zulage für Bereitschaftsdienst beträgt während der gesamten Dauer:
-a) des Präsenzdienstes 6 Franken pro Stunde;
-b) des Pikettdienstes 2.50 Franken pro Stunde.
+
 )
 
 1
@@ -2010,6 +2019,10 @@ b) des Pikettdienstes 2.50 Franken pro Stunde.
 41
 
 126.3
+§ 145. Geldzulage für das Bereithalten
+Die Zulage für Bereitschaftsdienst beträgt während der gesamten Dauer:
+a) des Präsenzdienstes 6 Franken pro Stunde;
+b) des Pikettdienstes 2.50 Franken pro Stunde.
 § 146. Einsätze aus Bereitschaftsdiensten
 1
 Die Einsätze gelten als Arbeitszeit:
@@ -2037,10 +2050,6 @@ Arbeitnehmende, denen eine gesetzliche Grundlage Anspruch auf eine
 Zwischenverpflegung gibt, erhalten eine Vergütung von 4 Franken.
 § 149. Vergütungsanspruch im Allgemeinen
 Der Anspruch auf eine Vergütung nach § 148 GAV besteht:
-a) für eine Hauptmahlzeit, wenn der oder die Arbeitnehmende vor 12 Uhr
-beziehungsweise 18 Uhr den Arbeitsort verlassen muss oder nach 13 Uhr
-beziehungsweise 20 Uhr dorthin zurückkehrt;
-
 )
 )
 3
@@ -2058,6 +2067,9 @@ BGS 833.11, 833.12.
 § 148 Absatz 1 Buchstabe a Fassung vom 27. Januar 2009.
 
 126.3
+a) für eine Hauptmahlzeit, wenn der oder die Arbeitnehmende vor 12 Uhr
+beziehungsweise 18 Uhr den Arbeitsort verlassen muss oder nach 13 Uhr
+beziehungsweise 20 Uhr dorthin zurückkehrt;
 b) für das Übernachten, wenn die Rückfahrt am gleichen Tag nicht mehr
 möglich ist oder wenn das Übernachten aus Rücksicht auf die auswärts
 zu behandelnden Geschäfte geboten ist.
@@ -2091,13 +2103,13 @@ b) vom Regierungsrat für besondere Leistungen zum Essen eingeladen wird.
 In allen Fällen nach den Absätzen 2 und 3 sind die vom Departementsvorsteher visierten Rechnungen der Spesenabrechnung beizulegen.
 1
 
+43
+
+126.3
 § 155. Versetzungsentschädigung
 Arbeitnehmende, welche vorübergehend auf einen von ihrem Arbeitsort
 oder Wohnsitz verschiedenen Arbeitsplatz versetzt werden, erhalten eine
 Versetzungsentschädigung, welche die Anstellungsbehörde festlegt.
-43
-
-126.3
 § 156. Tagungen, Konferenzen, Repräsentationen, Kurse
 1
 Das zuständige Departement bzw. die Spitaldirektion erteilt die Bewilligung für die Teilnahme an Tagungen, Konferenzen, Repräsentationen und
@@ -2134,12 +2146,6 @@ Für Dienstfahrten sind die öffentlichen Verkehrsmittel zu benützen, sofern di
 2
 Ist die Benützung des privaten Motorfahrzeuges unumgänglich, werden
 die effektiv gefahrenen Kilometer entschädigt. Massgebend ist die Distanz
-zwischen Arbeitsort und Reiseziel. Liegt der Wohnort näher am Reiseziel
-als der Arbeitsort, wird die kürzere Strecke verrechnet. Die Streckenwahl
-erfolgt unter dem Gesichtspunkt der Sparsamkeit.
-3
-Auf Amtsstellen, die über Dienstfahrzeuge verfügen, sind in erster Linie
-diese zu benützen.
 1
 
 )
@@ -2154,9 +2160,14 @@ diese zu benützen.
 § 160 Absatz 1 Fassung vom 12. März 2013.
 
 126.3
+zwischen Arbeitsort und Reiseziel. Liegt der Wohnort näher am Reiseziel
+als der Arbeitsort, wird die kürzere Strecke verrechnet. Die Streckenwahl
+erfolgt unter dem Gesichtspunkt der Sparsamkeit.
+3
+Auf Amtsstellen, die über Dienstfahrzeuge verfügen, sind in erster Linie
+diese zu benützen.
 4
 Arbeitnehmende sind verpflichtet, andere Arbeitnehmende auf Dienstreisen unentgeltlich mitzuführen.
-
 § 161. Entschädigung für Benützung privater Personenwagen
 Bedeutet die Benützung des privaten Personenwagens gegenüber den
 öffentlichen Verkehrsmitteln eine wesentliche Einsparung an Zeit oder
@@ -2194,11 +2205,7 @@ Das Finanzdepartement entscheidet im Einzelfall.
 Kilometerentschädigungen sind auf besonderen Formularen monatlich in
 Rechnung zu stellen. Die Rechnungsstellung hat folgende Angaben zu
 enthalten:
-a) Anzahl Kilometer für jede Fahrt;
-b) Summe der während der Abrechnungsperiode gefahrenen Kilometer;
-c) Summe der seit Jahresbeginn gefahrenen Kilometer;
-d) Reiseziel und Gegenstand der Rechnungsstellung;
-e) Zeit der Abreise und der Rückkehr.
+
 1
 
 )
@@ -2213,11 +2220,14 @@ e) Zeit der Abreise und der Rückkehr.
 45
 
 126.3
+a) Anzahl Kilometer für jede Fahrt;
+b) Summe der während der Abrechnungsperiode gefahrenen Kilometer;
+c) Summe der seit Jahresbeginn gefahrenen Kilometer;
+d) Reiseziel und Gegenstand der Rechnungsstellung;
+e) Zeit der Abreise und der Rückkehr.
+2
 Die Finanzkontrolle prüft die Rechnungen und weist sie zurück, wenn sie
 den vorgängigen Bestimmungen widersprechen.
-
-2
-
 2.3. Entschädigung für Telefonkosten
 § 166. Grundsatz
 Arbeitnehmende, die dienstliche Telefongespräche von einem Telefonapparat ausserhalb der Verwaltung aus führen müssen, haben Anspruch auf
@@ -2248,10 +2258,7 @@ Tätigkeit erfolgen.
 167quinquies. Entschädigungspflicht
 Die Entschädigung für Privatfahrten mit persönlich zugeteilten Fahrzeugen beträgt pro Kilometer 45 Rappen. Für die privaten Fahrten ist zudem
 auf eigene Kosten eine Vollkaskoversicherung abzuschliessen.
-2
-Die Entschädigung für Privatfahrten mit Poolfahrzeugen beträgt pro
-Kilometer 60 Rappen. Die Kosten für Schäden auf privaten Fahrten sowie
-allfällige Selbstbehalte bei Beanspruchung der vom Kanton abgeschlossenen Haftpflichtversicherung hat der Fahrzeugführer oder die Fahrzeugführerin voll zu übernehmen.
+
 1
 
 )
@@ -2263,6 +2270,12 @@ allfällige Selbstbehalte bei Beanspruchung der vom Kanton abgeschlossenen Haftp
 Kapitel 2.4. §§ 167bis-167sexies eingefügt am 12. März 2007.
 
 126.3
+Die Entschädigung für Privatfahrten mit Poolfahrzeugen beträgt pro
+Kilometer 60 Rappen. Die Kosten für Schäden auf privaten Fahrten sowie
+allfällige Selbstbehalte bei Beanspruchung der vom Kanton abgeschlossenen Haftpflichtversicherung hat der Fahrzeugführer oder die Fahrzeugführerin voll zu übernehmen.
+
+2
+
 167sexies. Fahrtenkontrolle und Meldepflicht
 Private und dienstliche Fahrten sind für jedes Fahrzeug in einem Fahrtenkontrollheft aufzuführen.
 2
@@ -2298,18 +2311,12 @@ Er muss bis zur Entstehung des nächsten Urlaubsanspruchs bezogen werden.
 3
 Erkrankt oder verunfallt der oder die Arbeitnehmende vor oder während
 dem Dienstaltersurlaub, kann der restliche Urlaub nachbezogen werden.
-Der Anstellungsbehörde ist unverzüglich ein Arztzeugnis über die Arbeitsunfähigkeit zuzustellen.1)
 1
-
-)
-
-1
-
-§ 169 Absatz 3 angefügt am 12. März 2007.
 
 47
 
 126.3
+Der Anstellungsbehörde ist unverzüglich ein Arztzeugnis über die Arbeitsunfähigkeit zuzustellen.1)
 § 170. Austritt wegen Invalidität oder Alter
 Scheiden Arbeitnehmende wegen Invalidität oder Alter aus, so haben sie
 Anspruch auf bezahlten Urlaub in folgendem Umfang:
@@ -2342,28 +2349,32 @@ Der Amtschef oder die Amtschefin meldet die Auszahlung der Anstellungsbehörde.
 d. Leistungen bei Krankheit, Unfall, Militärdienst und
 Mutterschaft
 1. Krankheit und Unfall
-§ 173.1) Vorgehen bei Krankheit und Unfall
+§ 173.2) Vorgehen bei Krankheit und Unfall
 1
 Bei Arbeitsverhinderung ist der oder die Vorgesetzte unverzüglich zu
 benachrichtigen.
-2
-Spätestens 5 Kalendertage nach Eintritt der Arbeitsunfähigkeit ist die
-Verhinderung durch ein ärztliches Zeugnis zu bescheinigen. Der oder die
+)
 )
 
 1
+2
 
 48
 
+§ 169 Absatz 3 angefügt am 12. März 2007.
 § 173 Absatz 2-4 Fassung vom 9. Mai 2016.
 
 126.3
+2
+Spätestens 5 Kalendertage nach Eintritt der Arbeitsunfähigkeit ist die
+Verhinderung durch ein ärztliches Zeugnis zu bescheinigen. Der oder die
 Vorgesetzte kann jedoch bereits vorher die Abgabe eines ärztlichen Zeugnisses verlangen.
 3
 Die Anstellungsbehörde kann zur Überprüfung der medizinischen Gründe und des Umfangs der Arbeitsunfähigkeit eine Untersuchung durch einen Vertrauensarzt oder eine Vertrauensärztin anordnen.
 4
 Bei längerer Krankheit muss dem oder der Vorgesetzten monatlich ein
 Zeugnis beigebracht werden.
+
 § 174. Lohnfortzahlung im unbefristeten Anstellungsverhältnis (§ 47 StPG)
 Die Arbeitnehmenden haben bei Krankheit und Unfall Anspruch auf den
 vollen Lohn:1)
@@ -8159,6 +8170,7 @@ Bst. d);
 - 25. Juni 2018 am 1. Juli 2018;
 - 4. Dezember 2018 am 1. Januar 2019;
 - 30. April 2019 am 1. Mai 2019;
-- 21. Mai 2019 am 1. Juni 2019.
+- 21. Mai 2019 am 1. Juni 2019;
+- 18. Juni 2019 am 1. August 2019.
 
 155
