@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.200"
 title: "Verordnung über die überregionalen Strukturen der Orientierungsschule"
 lang: "de"
-version: "2012-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.200/versions/1727/show_as_json"
+version: "2019-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.200/versions/2529/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18757"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die überregionalen Strukturen der Orientierungsschule
 
-vom 12.01.2011 (Stand 01.09.2012)
+vom 12.01.2011 (Stand 01.08.2019)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen die Artikel 8, 43, 56, 58 und 59 des Gesetzes über die Orientierungsschule vom 10. September 2009;
 
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, \*
 
 verordnet:
 
@@ -31,7 +31,7 @@ verordnet:
 
 ###### Art. 2 Grundsatz
 
-<sup>1</sup> Jeder Schüler wird in der Orientierungsschule seiner Wohngemeinde eingeschult.
+<sup>1</sup> Jeder Schüler wird in der Orientierungsschule seiner Wohngemeinde eingeschult. \*
 
 <sup>2</sup> In Ausnahmefällen kann einem Schüler von der zuständigen Behörde der Besuch einer anderen Orientierungsschule erlaubt oder vorgeschrieben werden.
 
@@ -49,7 +49,7 @@ verordnet:
 
 <sup>2</sup> Der Staatsrat definiert die Beteiligung des Kantons, der Gemeinden, der Eltern und der Partner.
 
-<sup>3</sup> Das Departements für Erziehung, Kultur und Sport (nachstehend: DEKS) beschliesst Weisungen und/oder Leistungsaufträge für jede überregionale Struktur und bezeichnet die betroffenen Orientierungsschulen. \*
+<sup>3</sup> Das für die Bildung zuständige Departement (nachstehend: das Departement) beschliesst Weisungen und/oder Leistungsaufträge für jede überregionale Struktur und bezeichnet die betroffenen Orientierungsschulen. \*
 
 ###### Art. 6 \* Schulgeld
 
@@ -57,7 +57,7 @@ verordnet:
 
 ###### Art. 7 Zusammenarbeit
 
-<sup>1</sup> DEKS und Gemeinden arbeiten bei der Organisation der überregionalen Strukturen zusammen.
+<sup>1</sup> Das Departement und Gemeinden arbeiten bei der Organisation der überregionalen Strukturen zusammen. \*
 
 # 2 Überregionale Strukturen für die Entwicklung der Persönlichkeit \*
 
@@ -99,13 +99,13 @@ verordnet:
 
 ###### Art. 11 Partnerschule des Sports - PSS
 
-<sup>1</sup> Das DEKS bestimmt die PSS und teilt ihnen einen Leistungsauftrag zu.
+<sup>1</sup> Das Departement bestimmt die PSS und teilt ihnen einen Leistungsauftrag zu. \*
 
 <sup>2</sup> Der Besuch einer PSS wird nur dann erlaubt, wenn die IM nicht eine zufrieden stellende künstlerische oder sportliche Entwicklung des betroffenen Schülers garantieren.
 
 <sup>3</sup> Der Besuch einer PSS unterliegt der Zustimmung der Kommission S-K-A.
 
-<sup>4</sup> Die PSS setzt die Klauseln des Leistungsauftrags um, der mit dem DEKS vereinbart wurde, und hält sich an diese. \*
+<sup>4</sup> Die PSS setzt die Klauseln des Leistungsauftrags um, der mit dem Departement vereinbart wurde, und hält sich an diese. \*
 
 ###### Art. 12 Aufgaben der Sportverbände und der Kunstausbildungsstätten
 
@@ -113,7 +113,7 @@ verordnet:
 
 <sup>2</sup> Die Kommission S-K-A gibt ihre Stellungnahme zum Konzept ab.
 
-<sup>3</sup> Das Konzept muss vom DEKS genehmigt werden.
+<sup>3</sup> Das Konzept muss vom Departement genehmigt werden. \*
 
 <sup>4</sup> Die Sportverbände und die Kunstausbildungsstätten arbeiten primär mit der S-K-A-Kommission, danach mit den Schuldirektionen der Orientierungsschulen und den PSS zusammen. \*
 
@@ -121,12 +121,12 @@ verordnet:
 
 <sup>1</sup> Die Kommission S-K-A wird vom Staatsrat ernannt.
 
-<sup>2</sup> Sie setzt sich aus Vertretern des DEKS zusammen.
+<sup>2</sup> Sie setzt sich aus Vertretern des Departements zusammen. \*
 
 <sup>3</sup> Die S-K-A-Kommission hat insbesondere folgende Kompetenzen:
 
 - a) sie setzt das vom Staatsrat angenommene kantonale S-K-A-Konzept um;
-- b) \* sie gibt dem DEKS Vormeinungen ab zu den Konzepten der Sportverbände und der Kunstausbildungsstätten;
+- b) \* sie gibt dem Departement Vormeinungen ab zu den Konzepten der Sportverbände und der Kunstausbildungsstätten;
 - c) sie kontrolliert deren Anwendung;
 - d) sie entscheidet über die Massnahmen, die zugunsten eines Schülers umgesetzt werden;
 - e) sie stellt die Information an die verschiedenen Partner sicher.
@@ -141,7 +141,7 @@ verordnet:
 
 <sup>1</sup> Der Kanton gewährt jeder PSS Hilfe, um für die Umsetzung der Massnahmen S-K-A eine optimale Ausgangslage zu schaffen.
 
-<sup>2</sup> Die Auswirkung der Einschulung von Schülern in die PSS wird vom DEKS in der Stundendotation der OS der Wohngemeinde gewichtet.
+<sup>2</sup> Die Auswirkung der Einschulung von Schülern in die PSS wird vom Departement in der Stundendotation der OS der Wohngemeinde gewichtet. \*
 
 ###### Art. 18 Verhalten des Schülers
 
@@ -201,11 +201,13 @@ verordnet:
 
 <sup>2</sup> Alle Schüler im Orientierungsschulalter können einen Antrag auf die Eingliederung in eine Immersionsklasse stellen.
 
-<sup>3</sup> Auf Antrag der Eltern kann ein Schüler seine obligatorische Schulzeit verlängern und ein 10. Schuljahr in einer 3.OS der anderen Sprachregion des Kantons absolvieren.
+<sup>3</sup> Auf Antrag der Eltern kann ein Schüler seine obligatorische Schulzeit verlängern und ein 12. Schuljahr in einer 11OS der anderen Sprachregion des Kantons absolvieren. \*
 
 <sup>4</sup> Der Besuch einer Immersionsklasse ist grundsätzlich nur im Kanton Wallis möglich.
 
-<sup>5</sup> Die Dauer des Besuchs einer Immersionsklasse ist auf ein Schuljahr beschränkt. Es ist nicht möglich, ein zweites Jahr eine Immersionsklasse zu besuchen.
+<sup>5</sup> Die Dauer des Besuchs einer Immersionsklasse ist auf ein Schuljahr beschränkt. \*
+
+<sup>6</sup> Am Ende des Schuljahres in Immersion, kann der Schüler mit dem Einverständnis der Schuldirektion der Gastschule seine obligatorische Schulzeit in der anderen Sprachregion des Kantons weiterführen. Er gilt ab dann als normaler Schüler. Der Schüler profitiert in diesem Fall von den Leistungen, welche in den Artikeln 7a bis 7c der vorliegenden Verordnung beschrieben sind. \*
 
 ###### Art. 28 Verantwortung in der Immersionsklasse
 
@@ -259,7 +261,7 @@ verordnet:
 
 <sup>4</sup> Die Sprachaufenthalte finden ausserhalb der Schulzeit in den Schulferien statt. \*
 
-<sup>5</sup> Aus organisatorischen und effizienztechnischen Gründen können gemäss den vom DEKS festgelegten Modalitäten und entsprechend dem Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen Urlaubstage gewährt werden. 27 Halbtage dürfen nicht überschritten werden.
+<sup>5</sup> Aus organisatorischen und effizienztechnischen Gründen können gemäss den vom Departement festgelegten Modalitäten und entsprechend dem Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen Urlaubstage gewährt werden. 27 Halbtage dürfen nicht überschritten werden. \*
 
 <sup>6</sup> Um Anspruch auf Urlaubstage zu erhalten, wird der zuständigen Behörde ein Programm des immersiven Sprachaufenthalts unterbreitet. \*
 
@@ -297,9 +299,9 @@ verordnet:
 
 ###### Art. 37 Kompetenzen
 
-<sup>1</sup> Das DEKS entscheidet über den Standort und die Anzahl der Vorlehrklassen.
+<sup>1</sup> Das Departement entscheidet über den Standort und die Anzahl der Vorlehrklassen. \*
 
-<sup>2</sup> Die Organisation und die Verwaltung einer Vorlehrklasse überträgt das DEKS der Direktion der betroffenen Orientierungsschule.
+<sup>2</sup> Die Organisation und die Verwaltung einer Vorlehrklasse überträgt das Departement der Direktion der betroffenen Orientierungsschule. \*
 
 ###### Art. 38 Organisation
 
@@ -321,7 +323,7 @@ verordnet:
 
 ###### Art. 41 Schüler
 
-<sup>1</sup> Die Vorlehrklasse richtet sich in erster Linie an Schüler des Hilfs- und Sonderschulwesens und an Schüler der 2. OS, die ihre obligatorische Schulzeit absolviert haben und nicht promoviert wurden.
+<sup>1</sup> Die Vorlehrklasse richtet sich in erster Linie an Schüler des Hilfs- und Sonderschulwesens und an Schüler der 10OS, die ihre obligatorische Schulzeit absolviert haben und nicht promoviert wurden. \*
 
 ###### Art. 42 Zulassung
 
@@ -331,7 +333,7 @@ verordnet:
 
 ###### Art. 43 Finanzierung
 
-<sup>1</sup> Die Wohngemeinde des Schülers übernimmt die Schulkosten. Der Betrag entspricht jenem, den die Gemeinden an die Orientierungsschule bezahlen, der die Vorlehrklasse angegliedert ist.
+<sup>1</sup> Die Wohngemeinde des Schülers übernimmt die Schulkosten. Der Betrag entspricht jenem, den die Gemeinden an die Orientierungsschule bezahlen, der die Vorlehrklasse angegliedert ist. \*
 
 <sup>2</sup> Die Transportkosten zum Schulort gehen zulasten der Wohngemeinde, welche ebenfalls 70 Prozent der Essenskosten übernimmt. \*
 
@@ -382,7 +384,7 @@ verordnet:
 
 ###### Art. 49 Organisation der Anschlussklasse
 
-<sup>1</sup> Das DEKS entscheidet über die Schaffung einer Anschlussklasse.
+<sup>1</sup> Das Departement entscheidet über die Schaffung einer Anschlussklasse. \*
 
 <sup>2</sup> Der Schülerbestand der Anschlussklasse ist begrenzt.
 
@@ -406,7 +408,7 @@ verordnet:
 
 <sup>2</sup> In Zusammenarbeit mit der Fachperson für Verhaltensauffälligkeiten, der kantonalen Einheit und der Schuldirektion der Orientierungsschule und nach Anhörung der Eltern und des Schülers schlägt der Inspektor des Schulkreises den Eltern die Platzierung des Schülers in die Anschlussklasse vor.
 
-<sup>3</sup> Lehnen die Eltern die Platzierung ab, entscheidet das DEKS.
+<sup>3</sup> Lehnen die Eltern die Platzierung ab, entscheidet das Departement. \*
 
 ###### Art. 52 Lehrpersonal der Anschlussklasse und der kantonalen Einheit
 
@@ -422,7 +424,7 @@ verordnet:
 
 <sup>2<sup>bis</sup></sup> Die Eltern übernehmen 30 Prozent der Essenskosten. \*
 
-<sup>3</sup> Für einen reibungslosen Ablauf der Anschlussklasse stellt das DEKS die nötigen Räumlichkeiten zur Verfügung.
+<sup>3</sup> Für einen reibungslosen Ablauf der Anschlussklasse stellt das Departement die nötigen Räumlichkeiten zur Verfügung. \*
 
 <sup>4</sup> Die Besoldung des Lehrpersonals der kantonalen Einheit und der Anschlussklasse sowie die Kosten der Betreuung und Verwaltung der Schüler gehen zu Lasten des ordentlichen Kantonsbudgets.
 
@@ -442,7 +444,7 @@ verordnet:
 
 ###### Art. 56 Streitigkeiten
 
-<sup>1</sup> Die Schwierigkeiten, die bei der Auslegung oder bei der Anwendung dieser Verordnung entstehen können, werden unter Vorbehalt der Beschwerde an den Staatsrat innert dreissig Tagen vom DEKS entschieden.
+<sup>1</sup> Die Schwierigkeiten, die bei der Auslegung oder bei der Anwendung dieser Verordnung entstehen können, werden unter Vorbehalt der Beschwerde an den Staatsrat innert dreissig Tagen vom Departement entschieden. \*
 
 <sup>2</sup> Das Beschwerdeverfahren wird im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 
@@ -510,14 +512,40 @@ CSW BO/Abl. 8/2011
 | 20.06.2012 | 01.09.2012 | Art. 53 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 27/2012 |
 | 20.06.2012 | 01.09.2012 | Titel 4 | geändert | BO/Abl. 27/2012 |
 | 20.06.2017 | 01.09.2012 | Art. 13 Abs. 3, b) | geändert | BO/Abl. 27/2012 |
+| 15.05.2019 | 01.08.2019 | Ingress | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 2 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 5 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 7 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 11 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 11 Abs. 4 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 12 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 13 Abs. 2 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 13 Abs. 3, b) | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 17 Abs. 2 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 27 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 27 Abs. 5 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 27 Abs. 6 | eingefügt | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 32 Abs. 5 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 37 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 37 Abs. 2 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 41 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 43 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 49 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 51 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 53 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 56 Abs. 1 | geändert | RO/AGS 2019-047 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.01.2011 | 01.09.2011 | Erstfassung | BO/Abl. 8/2011 |
+| Ingress | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 2 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 5 Abs. 3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 5 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 6 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
+| Art. 7 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Titel 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Titel 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Titel 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
@@ -529,16 +557,25 @@ CSW BO/Abl. 8/2011
 | Art. 9 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
 | Art. 10 | 20.06.2012 | 01.09.2012 | Titel geändert | BO/Abl. 27/2012 |
 | Art. 10 Abs. 3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 11 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 11 Abs. 4 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 11 Abs. 4 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 12 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 12 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 12 Abs. 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 13 Abs. 2 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 13 Abs. 3, b) | 20.06.2017 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 13 Abs. 3, b) | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 14 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
 | Art. 15 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
 | Art. 16 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 17 Abs. 2 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 18 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Titel 2.3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 27 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 27 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 27 Abs. 5 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 27 Abs. 6 | 15.05.2019 | 01.08.2019 | eingefügt | RO/AGS 2019-047 |
 | Art. 30 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 31 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 31 Abs. 2 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
@@ -549,17 +586,26 @@ CSW BO/Abl. 8/2011
 | Art. 32 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 32 Abs. 3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 32 Abs. 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 32 Abs. 5 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 32 Abs. 6 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 32 Abs. 8 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 32 Abs. 9 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
 | Art. 34 | 20.06.2012 | 01.09.2012 | Titel geändert | BO/Abl. 27/2012 |
 | Titel 3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Titel 3.1 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 37 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 37 Abs. 2 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 41 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 43 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 43 Abs. 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 43 Abs. 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Titel 3.2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 49 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 51 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 52 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 52 Abs. 2 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
 | Art. 53 Abs. 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 53 Abs. 2<sup>bis</sup> | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 53 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Titel 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 56 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
