@@ -1,79 +1,83 @@
 ---
 jurisdiction: "NE"
 number: "410.109"
-title: "Arrêté concernant la mise en place d'une structure de suivi scolaire pour les enfants et adolescents hospitalisés en milieu psychiatrique"
+title: "Arrêté concernant la mise en place d’une structure de suivi scolaire pour les enfants et adolescents hospitalisés"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64259/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/64260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12302"
 format: "pdf"
 ---
 
 410.109
-27
-juin
-2011
+24
+avril
+2019
 
 Arrêté
-concernant la mise en place d'une structure de suivi
-scolaire pour les enfants et adolescents hospitalisés en
-milieu psychiatrique
+concernant la mise en place d’une structure de suivi
+scolaire pour les enfants et adolescents hospitalisés
 
-Etat au
-er
-1 août 2013
+État au
+1er août 2019
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
-vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
-sur la proposition du conseiller d'Etat, chef du Département de l’éducation, de
-la culture et des sports,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831) ;
+vu la loi sur l’organisation scolaire (LOS), du 28 mars 19842) ;
+sur la proposition de la conseillère d'État, cheffe du Département de
+l’éducation et de la famille :
+arrête :
 
 Principe
 
-Article premier Les enfants et adolescents hospitalisés en milieu
-psychiatrique bénéficient d'une structure de suivi scolaire à même d'assurer la
-continuité de l'enseignement et de préparer leur réinsertion dans le cadre de
-leur cursus en scolarité obligatoire et post-obligatoire.
+Article premier 1Les enfants et adolescents hospitalisés dans le département
+de pédiatrie de l’hôpital neuchâtelois (HNE) ou dans l’unité psychiatrique pour
+enfants et adolescents du centre neuchâtelois de psychiatrie (CNPea)
+bénéficient d’une structure de suivi scolaire.
+Cette prestation a pour but de favoriser la continuité de l’enseignement et de
+préparer la réinsertion des élèves dans le cadre de leur cursus en scolarité
+obligatoire et postobligatoire.
+2
 
 Financement
 
-Art. 2 Conformément à la loi sur l'organisation scolaire, du 28 mars 1984, le
-département assure 45% du financement du poste d'enseignement spécialisé
-de la structure de suivi scolaire en milieu psychiatrique. La part communale de
-55% est assumée solidairement par l'ensemble des autorités scolaires
-intercommunales ou communales du cycle 3 au prorata du nombre de leurs
-élèves dans les années 9, 10 et 11 recensés par la statistique officielle de
-l'année scolaire en cours.
+Art. 2 1Conformément à la loi sur l’organisation scolaire (LOS), du 28 mars
+1984, l’État finance 45% des traitements légaux, augmentés des cotisations
+sociales à charge de l'employeur, servis aux membres du corps enseignant
+des structures scolaires prévues par l’article premier.
+La part communale de 55% est assumée solidairement par l’ensemble des
+cercles scolaires au prorata du nombre de leurs élèves dans les années 1 à 11
+recensés par la statistique officielle de l’année scolaire en cours.
+2
 
-Dispositions
-finales
+Application
 
-Art. 33) Le Département de l'éducation et de la famille est responsable de son
+Art. 3 Le Département de l’éducation et de la famille est responsable de son
 application.
-Art. 4
+
+Abrogation
+
+Art. 4 L’arrêté concernant la mise en place d’une structure de suivi scolaire
+pour les enfants et adolescents hospitalisés en milieu psychiatrique, du 27 juin
+20113) est abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 5
 
 1
 
-Le présent arrêté entre en vigueur le 1er août 2011.
+Le présent arrêté entre en vigueur le 1er août 2019.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
-
-FO 2011 N 26
-1)
-RSN 410.23
-2)
-RSN 410.10
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2019 No 17
+1) RSN 410.23
+2) RSN 410.10
+3) FO 2011 N° 26
 
 1
