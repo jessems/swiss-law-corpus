@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.200"
 title: "Verordnung über die überregionalen Strukturen der Orientierungsschule"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/94588/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/94590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18757"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 über die überregionalen Strukturen der
 Orientierungsschule
-vom 12.01.2011 (Stand 01.09.2012)
+vom 12.01.2011 (Stand 01.08.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 8, 43, 56, 58 und 59 des Gesetzes über die Orientierungsschule vom 10. September 2009;
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, *
 verordnet:
 
 1 Allgemeines
@@ -34,7 +34,7 @@ Art. 2
 
 Grundsatz
 
-Jeder Schüler wird in der Orientierungsschule seiner Wohngemeinde eingeschult.
+Jeder Schüler wird in der Orientierungsschule seiner Wohngemeinde eingeschult. *
 1
 
 In Ausnahmefällen kann einem Schüler von der zuständigen Behörde der
@@ -73,9 +73,7 @@ Der Staatsrat definiert die Beteiligung des Kantons, der Gemeinden, der
 Eltern und der Partner.
 2
 
-Das Departements für Erziehung, Kultur und Sport (nachstehend: DEKS)
-beschliesst Weisungen und/oder Leistungsaufträge für jede überregionale
-Struktur und bezeichnet die betroffenen Orientierungsschulen. *
+Das für die Bildung zuständige Departement (nachstehend: das Departement) beschliesst Weisungen und/oder Leistungsaufträge für jede überregionale Struktur und bezeichnet die betroffenen Orientierungsschulen. *
 3
 
 Art. 6 *
@@ -89,8 +87,7 @@ Art. 7
 
 Zusammenarbeit
 
-DEKS und Gemeinden arbeiten bei der Organisation der überregionalen
-Strukturen zusammen.
+Das Departement und Gemeinden arbeiten bei der Organisation der überregionalen Strukturen zusammen. *
 1
 
 2 Überregionale Strukturen für die Entwicklung der
@@ -167,11 +164,11 @@ betreuen.
 
 411.200
 Art. 11
-1
 
 Partnerschule des Sports - PSS
 
-Das DEKS bestimmt die PSS und teilt ihnen einen Leistungsauftrag zu.
+Das Departement bestimmt die PSS und teilt ihnen einen Leistungsauftrag zu. *
+1
 
 Der Besuch einer PSS wird nur dann erlaubt, wenn die IM nicht eine zufrieden stellende künstlerische oder sportliche Entwicklung des betroffenen
 Schülers garantieren.
@@ -181,8 +178,7 @@ Schülers garantieren.
 
 Der Besuch einer PSS unterliegt der Zustimmung der Kommission S-K-A.
 
-Die PSS setzt die Klauseln des Leistungsauftrags um, der mit dem DEKS
-vereinbart wurde, und hält sich an diese. *
+Die PSS setzt die Klauseln des Leistungsauftrags um, der mit dem Departement vereinbart wurde, und hält sich an diese. *
 4
 
 Art. 12
@@ -199,7 +195,7 @@ Die Kommission S-K-A gibt ihre Stellungnahme zum Konzept ab.
 
 3
 
-Das Konzept muss vom DEKS genehmigt werden.
+Das Konzept muss vom Departement genehmigt werden. *
 
 Die Sportverbände und die Kunstausbildungsstätten arbeiten primär mit
 der S-K-A-Kommission, danach mit den Schuldirektionen der Orientierungsschulen und den PSS zusammen. *
@@ -215,7 +211,7 @@ Die Kommission S-K-A wird vom Staatsrat ernannt.
 
 2
 
-Sie setzt sich aus Vertretern des DEKS zusammen.
+Sie setzt sich aus Vertretern des Departements zusammen. *
 
 3
 
@@ -225,7 +221,8 @@ a)
 
 sie setzt das vom Staatsrat angenommene kantonale S-K-A-Konzept
 um;
-b) * sie gibt dem DEKS Vormeinungen ab zu den Konzepten der Sportverbände und der Kunstausbildungsstätten;
+b) * sie gibt dem Departement Vormeinungen ab zu den Konzepten der
+Sportverbände und der Kunstausbildungsstätten;
 c)
 sie kontrolliert deren Anwendung;
 d)
@@ -234,7 +231,6 @@ umgesetzt werden;
 e)
 sie stellt die Information an die verschiedenen Partner sicher.
 Art. 14 *
-
 4
 
 …
@@ -255,8 +251,7 @@ Beteiligung des Kantons
 Der Kanton gewährt jeder PSS Hilfe, um für die Umsetzung der Massnahmen S-K-A eine optimale Ausgangslage zu schaffen.
 1
 
-Die Auswirkung der Einschulung von Schülern in die PSS wird vom DEKS
-in der Stundendotation der OS der Wohngemeinde gewichtet.
+Die Auswirkung der Einschulung von Schülern in die PSS wird vom Departement in der Stundendotation der OS der Wohngemeinde gewichtet. *
 2
 
 Art. 18
@@ -375,17 +370,20 @@ werden. *
 Alle Schüler im Orientierungsschulalter können einen Antrag auf die Eingliederung in eine Immersionsklasse stellen.
 2
 
-Auf Antrag der Eltern kann ein Schüler seine obligatorische Schulzeit verlängern und ein 10. Schuljahr in einer 3.OS der anderen Sprachregion des
-Kantons absolvieren.
+Auf Antrag der Eltern kann ein Schüler seine obligatorische Schulzeit verlängern und ein 12. Schuljahr in einer 11OS der anderen Sprachregion des
+Kantons absolvieren. *
 3
 
 Der Besuch einer Immersionsklasse ist grundsätzlich nur im Kanton Wallis
 möglich.
 4
 
-Die Dauer des Besuchs einer Immersionsklasse ist auf ein Schuljahr beschränkt. Es ist nicht möglich, ein zweites Jahr eine Immersionsklasse zu
-besuchen.
+Die Dauer des Besuchs einer Immersionsklasse ist auf ein Schuljahr beschränkt. *
 5
+
+Am Ende des Schuljahres in Immersion, kann der Schüler mit dem Einverständnis der Schuldirektion der Gastschule seine obligatorische Schulzeit in der anderen Sprachregion des Kantons weiterführen. Er gilt ab dann
+als normaler Schüler. Der Schüler profitiert in diesem Fall von den Leistungen, welche in den Artikeln 7a bis 7c der vorliegenden Verordnung beschrieben sind. *
+6
 
 Art. 28
 
@@ -412,13 +410,13 @@ Noten des 2. Semesters und die Jahresprüfungen berücksichtigt.
 Die Jahresprüfungen sind in der Sprache der Immersionsklasse zu absolvieren.
 2
 
+7
+
+411.200
 3
 
 Die Promotionsbedingungen sind die gleichen wie für die anderen Schüler.
 
-7
-
-411.200
 Art. 30
 
 Immersionsklasse in Form eines Sprachaustausches
@@ -487,13 +485,13 @@ dem eine zertifizierten Bestätigung einer anerkannten Instanz erworben
 wird. *
 1
 
+8
+
+411.200
 Die Bestätigung wird nach Ende des Aufenthalts der Schuldirektion der
 Orientierungsschule vorgelegt.
 2
 
-8
-
-411.200
 Der immersive Sprachaufenthalt kann ebenfalls in Form eines Sprachaustausches organisiert werden. *
 3
 
@@ -502,8 +500,8 @@ statt. *
 4
 
 Aus organisatorischen und effizienztechnischen Gründen können gemäss
-den vom DEKS festgelegten Modalitäten und entsprechend dem Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen Urlaubstage gewährt werden.
-27 Halbtage dürfen nicht überschritten werden.
+den vom Departement festgelegten Modalitäten und entsprechend dem Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen Urlaubstage gewährt werden.
+27 Halbtage dürfen nicht überschritten werden. *
 5
 
 Um Anspruch auf Urlaubstage zu erhalten, wird der zuständigen Behörde
@@ -540,6 +538,9 @@ Die Zulassung zum bilingualen Studiengang liegt in der Zuständigkeit der
 Wohngemeinde.
 4
 
+9
+
+411.200
 Art. 34
 
 Kontrolle *
@@ -548,9 +549,6 @@ Der Inspektor des Schulkreises wacht in Zusammenarbeit mit dem BSA,
 den Schuldirektionen und den Klassenlehrern über den reibungslosen Ablauf des immersiven Unterrichts.
 1
 
-9
-
-411.200
 3 Überregionale Strukturen mit pädagogischem Auftrag *
 3.1 Vorlehrklassen *
 Art. 35
@@ -573,11 +571,11 @@ Art. 37
 
 Kompetenzen
 
-Das DEKS entscheidet über den Standort und die Anzahl der Vorlehrklassen.
+Das Departement entscheidet über den Standort und die Anzahl der Vorlehrklassen. *
 1
 
 Die Organisation und die Verwaltung einer Vorlehrklasse überträgt das
-DEKS der Direktion der betroffenen Orientierungsschule.
+Departement der Direktion der betroffenen Orientierungsschule. *
 2
 
 Art. 38
@@ -597,6 +595,9 @@ Praktika in Betrieben vor.
 Damit die Chancen auf einen Lehrvertrag erhöht werden, wird das Praktikum wenn möglich im selben Betrieb absolviert.
 4
 
+10
+
+411.200
 Art. 39
 
 Lehrpersonal
@@ -605,9 +606,6 @@ Als Klassenlehrer für die Vorlehrklasse werden grundsätzlich Hilfs- und
 Sonderschullehrer eingesetzt.
 1
 
-10
-
-411.200
 Art. 40
 
 Verantwortungen
@@ -620,8 +618,8 @@ Art. 41
 Schüler
 
 Die Vorlehrklasse richtet sich in erster Linie an Schüler des Hilfs- und
-Sonderschulwesens und an Schüler der 2. OS, die ihre obligatorische
-Schulzeit absolviert haben und nicht promoviert wurden.
+Sonderschulwesens und an Schüler der 10OS, die ihre obligatorische
+Schulzeit absolviert haben und nicht promoviert wurden. *
 1
 
 Art. 42
@@ -643,7 +641,7 @@ Finanzierung
 
 Die Wohngemeinde des Schülers übernimmt die Schulkosten. Der Betrag
 entspricht jenem, den die Gemeinden an die Orientierungsschule bezahlen,
-der die Vorlehrklasse angegliedert ist.
+der die Vorlehrklasse angegliedert ist. *
 1
 
 Die Transportkosten zum Schulort gehen zulasten der Wohngemeinde,
@@ -748,7 +746,7 @@ Organisation der Anschlussklasse
 
 1
 
-Das DEKS entscheidet über die Schaffung einer Anschlussklasse.
+Das Departement entscheidet über die Schaffung einer Anschlussklasse. *
 
 2
 
@@ -802,7 +800,7 @@ Schulkreises den Eltern die Platzierung des Schülers in die Anschlussklasse vor
 
 3
 
-Lehnen die Eltern die Platzierung ab, entscheidet das DEKS.
+Lehnen die Eltern die Platzierung ab, entscheidet das Departement. *
 
 Art. 52
 
@@ -833,8 +831,7 @@ Essenskosten zu 70 Prozent. *
 
 Die Eltern übernehmen 30 Prozent der Essenskosten. *
 
-Für einen reibungslosen Ablauf der Anschlussklasse stellt das DEKS die
-nötigen Räumlichkeiten zur Verfügung.
+Für einen reibungslosen Ablauf der Anschlussklasse stellt das Departement die nötigen Räumlichkeiten zur Verfügung. *
 3
 
 Die Besoldung des Lehrpersonals der kantonalen Einheit und der Anschlussklasse sowie die Kosten der Betreuung und Verwaltung der Schüler
@@ -875,7 +872,7 @@ Streitigkeiten
 
 Die Schwierigkeiten, die bei der Auslegung oder bei der Anwendung dieser
 Verordnung entstehen können, werden unter Vorbehalt der Beschwerde an
-den Staatsrat innert dreissig Tagen vom DEKS entschieden.
+den Staatsrat innert dreissig Tagen vom Departement entschieden. *
 1
 
 Das Beschwerdeverfahren wird im Gesetz über das Verwaltungsverfahren
@@ -901,6 +898,10 @@ das Schuljahr 2011-2012 in Kraft.
 2
 
 15
+
+411.200
+
+16
 
 411.200
 
@@ -954,8 +955,9 @@ Beschluss
 20.06.2012
 20.06.2012
 20.06.2017
-
-16
+15.05.2019
+15.05.2019
+15.05.2019
 
 Inkrafttreten
 01.09.2011
@@ -1006,6 +1008,9 @@ Inkrafttreten
 01.09.2012
 01.09.2012
 01.09.2012
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 Erlass
@@ -1056,6 +1061,9 @@ Art. 53 Abs. 2
 Art. 53 Abs. 2bis
 Titel 4
 Art. 13 Abs. 3, b)
+Ingress
+Art. 2 Abs. 1
+Art. 5 Abs. 3
 
 Änderung
 Erstfassung
@@ -1104,6 +1112,9 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -1156,14 +1167,131 @@ BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+
+17
+
+411.200
+Beschluss
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+
+18
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Element
+Art. 7 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 4
+Art. 12 Abs. 3
+Art. 13 Abs. 2
+Art. 13 Abs. 3, b)
+Art. 17 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 5
+Art. 27 Abs. 6
+Art. 32 Abs. 5
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 41 Abs. 1
+Art. 43 Abs. 1
+Art. 49 Abs. 1
+Art. 51 Abs. 3
+Art. 53 Abs. 3
+Art. 56 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Quelle Publikation
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
 
 411.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+Art. 2 Abs. 1
+Art. 5 Abs. 3
 Art. 5 Abs. 3
 Art. 6
+Art. 7 Abs. 1
 Titel 2
 Titel 2
 Titel 2
@@ -1175,16 +1303,25 @@ Titel 2.2
 Art. 9
 Art. 10
 Art. 10 Abs. 3
+Art. 11 Abs. 1
+Art. 11 Abs. 4
 Art. 11 Abs. 4
 Art. 12 Abs. 1
+Art. 12 Abs. 3
 Art. 12 Abs. 4
+Art. 13 Abs. 2
+Art. 13 Abs. 3, b)
 Art. 13 Abs. 3, b)
 Art. 14
 Art. 15
 Art. 16
+Art. 17 Abs. 2
 Art. 18 Abs. 1
 Titel 2.3
 Art. 27 Abs. 1
+Art. 27 Abs. 3
+Art. 27 Abs. 5
+Art. 27 Abs. 6
 Art. 30 Abs. 1
 Art. 31 Abs. 1
 Art. 31 Abs. 2
@@ -1195,23 +1332,19 @@ Art. 31 Abs. 6
 Art. 32 Abs. 1
 Art. 32 Abs. 3
 Art. 32 Abs. 4
+Art. 32 Abs. 5
 Art. 32 Abs. 6
 Art. 32 Abs. 8
 Art. 32 Abs. 9
-Art. 34
-Titel 3
-Titel 3.1
-Art. 43 Abs. 2
-Art. 43 Abs. 4
-Titel 3.2
-Art. 52 Abs. 1
-Art. 52 Abs. 2
-Art. 53 Abs. 2
-Art. 53 Abs. 2bis
-Titel 4
 
 Beschluss
 12.01.2011
+15.05.2019
+15.05.2019
+20.06.2012
+15.05.2019
+20.06.2012
+15.05.2019
 20.06.2012
 20.06.2012
 20.06.2012
@@ -1223,12 +1356,25 @@ Beschluss
 20.06.2012
 20.06.2012
 20.06.2012
+15.05.2019
 20.06.2012
+15.05.2019
 20.06.2012
+15.05.2019
 20.06.2012
-20.06.2012
-20.06.2012
+15.05.2019
 20.06.2017
+15.05.2019
+20.06.2012
+20.06.2012
+20.06.2012
+15.05.2019
+20.06.2012
+20.06.2012
+20.06.2012
+15.05.2019
+15.05.2019
+15.05.2019
 20.06.2012
 20.06.2012
 20.06.2012
@@ -1239,29 +1385,19 @@ Beschluss
 20.06.2012
 20.06.2012
 20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
+15.05.2019
 20.06.2012
 20.06.2012
 20.06.2012
 
 Inkrafttreten
 01.09.2011
+01.08.2019
+01.08.2019
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
 01.09.2012
 01.09.2012
 01.09.2012
@@ -1273,6 +1409,25 @@ Inkrafttreten
 01.09.2012
 01.09.2012
 01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2019
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2019
+01.08.2019
+01.08.2019
 01.09.2012
 01.09.2012
 01.09.2012
@@ -1283,29 +1438,7 @@ Inkrafttreten
 01.09.2012
 01.09.2012
 01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
+01.08.2019
 01.09.2012
 01.09.2012
 01.09.2012
@@ -1313,7 +1446,11 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -1325,43 +1462,48 @@ eingefügt
 totalrevidiert
 Titel geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 8/2011
+RO/AGS 2019-047
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
@@ -1373,6 +1515,25 @@ BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
@@ -1383,31 +1544,117 @@ BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
+RO/AGS 2019-047
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 
-17
+19
+
+411.200
+Element
+Art. 34
+Titel 3
+Titel 3.1
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 41 Abs. 1
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 43 Abs. 4
+Titel 3.2
+Art. 49 Abs. 1
+Art. 51 Abs. 3
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 53 Abs. 2
+Art. 53 Abs. 2bis
+Art. 53 Abs. 3
+Titel 4
+Art. 56 Abs. 1
+
+20
+
+Beschluss
+20.06.2012
+20.06.2012
+20.06.2012
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+20.06.2012
+20.06.2012
+20.06.2012
+15.05.2019
+15.05.2019
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+15.05.2019
+20.06.2012
+15.05.2019
+
+Inkrafttreten
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2019
+01.08.2019
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
+
+Änderung
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+Quelle Publikation
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+RO/AGS 2019-047
+RO/AGS 2019-047
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047

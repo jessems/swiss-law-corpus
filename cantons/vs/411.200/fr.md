@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.200"
 title: "Verordnung über die überregionalen Strukturen der Orientierungsschule"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/94588/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/94590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18757"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 Ordonnance
 concernant les structures suprarégionales du
 cycle d'orientation
-du 12.01.2011 (état 01.09.2012)
+du 12.01.2011 (état 01.08.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 8, 43, 56, 58 et 59 de la loi sur le cycle d’orientation du 10
 septembre 2009;
-sur la proposition du Département de l’éducation, de la culture et du sport,
+sur la proposition du département en charge de la formation, *
 ordonne:
 
 1 Généralités
@@ -35,7 +35,7 @@ Art. 2
 
 Principe
 
-Chaque élève est scolarisé au cycle d’orientation de sa commune de résidence.
+Chaque élève est scolarisé au cycle d’orientation de sa commune de domicile. *
 1
 
 Exceptionnellement, un élève peut être autorisé, voire contraint, par l’autorité compétente, à fréquenter un autre cycle d’orientation.
@@ -74,8 +74,7 @@ Le Conseil d’Etat définit les participations du canton, des communes, des
 parents et des partenaires.
 2
 
-Le Département de l’éducation, de la culture et du sport (ci-après: DECS)
-arrête des directives et/ou des mandats de prestations à chaque structure
+Le département en charge de la formation (ci-après: le département) arrête des directives et/ou des mandats de prestations à chaque structure
 suprarégionale et désigne les cycles d’orientation concernés. *
 3
 
@@ -90,7 +89,7 @@ Art. 7
 
 Collaboration
 
-Le DECS et les communes collaborent à l’organisation des structures suprarégionales.
+Le département et les communes collaborent à l’organisation des structures suprarégionales. *
 1
 
 2 Structures suprarégionales de développement personnel *
@@ -168,15 +167,16 @@ Les MI sont les mesures prioritaires car elles permettent à l’élève de se
 maintenir dans son environnement social et scolaire.
 4
 
-Art. 11
-1
-
-École Partenaire du Sport
-
-Le DECS désigne les EPS et leur attribue un mandat de prestations.
 3
 
 411.200
+Art. 11
+
+École Partenaire du Sport
+
+Le département désigne les EPS et leur attribue un mandat de prestations. *
+1
+
 La fréquentation d’une EPS ne peut s’effectuer que si les MI ne garantissent pas un développement artistique ou sportif satisfaisant de l’élève
 concerné.
 2
@@ -185,7 +185,7 @@ Le droit de fréquenter une EPS est soumis à l’autorisation de la commission 
 3
 
 L’EPS applique et respecte les clauses du mandat de prestations confié
-par le DECS. *
+par le département. *
 4
 
 Art. 12
@@ -201,7 +201,7 @@ Le concept est préavisé par la commission SAF.
 
 3
 
-Le concept doit être adopté par le DECS.
+Le concept doit être adopté par le département. *
 
 Les associations sportives et les institutions de formation artistique collaborent d’abord avec la commission SAF, puis avec les directions des cycles
 d’orientation et les EPS. *
@@ -217,7 +217,7 @@ La commission SAF est nommée par le Conseil d’Etat.
 
 2
 
-Elle se compose de représentants du DECS.
+Elle se compose de représentants du département. *
 
 3
 
@@ -225,7 +225,7 @@ La commission SAF a, notamment, les compétences suivantes:
 
 a)
 elle applique le concept cantonal SAF adopté par le Conseil d'État;
-b) * elle préavise les concepts des associations sportives et des institutions de formation artistique à l'intention du DECS;
+b) * elle préavise les concepts des associations sportives et des institutions de formation artistique à l'intention du département;
 c)
 elle contrôle leur application;
 d)
@@ -233,16 +233,15 @@ elle décide des mesures applicables à l'élève concerné;
 e)
 elle assure l'information aux différents partenaires.
 Art. 14 *
+4
 
 …
 
+411.200
 Art. 15 *
 
 …
 
-4
-
-411.200
 Art. 16 *
 
 …
@@ -254,8 +253,7 @@ Participation du canton
 Le canton alloue, à chaque EPS, des aides afin de créer les conditions favorables à la mise en œuvre des mesures SAF.
 1
 
-Le DECS pondère les effets des départs d’élèves en EPS sur la dotation
-horaire du CO de domicile de l’élève.
+Le département pondère les effets des départs d’élèves en EPS sur la dotation horaire du CO de domicile de l’élève. *
 2
 
 Art. 18
@@ -376,17 +374,22 @@ Tous les élèves en âge de fréquenter le cycle d’orientation peuvent demand
 2
 
 A la demande des parents, un élève peut prolonger sa scolarité obligatoire
-en effectuant une dixième année en 3CO en immersion dans l'autre partie
-linguistique du canton.
+en effectuant une douzième année en 11CO en immersion dans l'autre partie linguistique du canton. *
 3
 
 La fréquentation d’une classe d’immersion n’est possible, en principe, que
 dans le canton du Valais.
 4
 
-La durée de fréquentation d’une classe d’immersion est d’une seule année scolaire. Il n’est pas possible d’effectuer une deuxième année en
-classe d’immersion.
+La durée de fréquentation d’une classe d’immersion est d’une seule année scolaire. *
 5
+
+Au terme de l’année scolaire en classe d’immersion, l’élève, avec l’accord
+de la direction du cycle d’orientation d’accueil, peut poursuivre sa scolarité
+obligatoire dans l’autre partie linguistique du canton. Il est évalué comme
+un élève ordinaire. Il bénéficie toutefois des conditions matérielles décrites
+aux articles 7a à 7c de la présente ordonnance. *
+6
 
 Art. 28
 
@@ -416,6 +419,9 @@ La langue de passation de l’examen final est celle de la classe d’immer sion
 
 Les conditions de promotion sont les mêmes que pour les autres élèves.
 
+7
+
+411.200
 Art. 30
 
 Classe d'immersion sous forme d'échange linguistique
@@ -426,9 +432,6 @@ On parle d’échange linguistique lorsque deux élèves issus de régions lingu
 La procédure d’organisation d’un échange linguistique comprend le préavis de la direction des cycles d’orientation de l’année en cours.
 2
 
-7
-
-411.200
 3
 
 Les familles s’organisent sous leur propre responsabilité.
@@ -491,15 +494,17 @@ Le séjour linguistique en immersion peut s’organiser sous la forme d’un
 échange. *
 3
 
+8
+
+411.200
 Les séjours linguistiques en immersion ont lieu en dehors du temps de
 classe, durant les vacances scolaires. *
 4
 
-8
-
-411.200
 Pour des raisons d’organisation et d’efficience, des congés peuvent être
-accordés selon les modalités définies par le DECS et conformément au règlement sur les congés et mesures disciplinaires applicables dans les limites de la scolarité obligatoire. Ils ne peuvent dépasser 27 demi-journées.
+accordés selon les modalités définies par le département et conformément
+au règlement sur les congés et mesures disciplinaires applicables dans les
+limites de la scolarité obligatoire. Ils ne peuvent dépasser 27 demi-journées. *
 5
 
 Pour obtenir le droit à un congé, un programme du séjour linguistique en
@@ -569,12 +574,11 @@ Art. 37
 
 Compétences
 
-Le DECS décide des emplacements des classes de préapprentissage et
-de leur nombre.
+Le département décide des emplacements des classes de préapprentissage et de leur nombre. *
 1
 
 L’organisation et la gestion d’une classe de préapprentissage sont
-confiées par le DECS à la direction du cycle d’orientation concerné.
+confiées par le département à la direction du cycle d’orientation concerné. *
 2
 
 Art. 38
@@ -617,7 +621,8 @@ Art. 41
 Elèves bénéficiaires
 
 La classe de préapprentissage s’adresse, en priorité, aux élèves relevant
-de l’enseignement spécialisé et aux élèves de 2CO, en fin de scolarité obligatoire et en échec.
+de l’enseignement spécialisé et aux élèves de 10CO, en fin de scolarité
+obligatoire et en échec. *
 1
 
 Art. 42
@@ -638,8 +643,8 @@ Art. 43
 
 Financement
 
-La commune de résidence de l’élève assume les frais d’écolage dont le
-montant correspondra à celui payé par les communes du cycle d’orienta tion site de la classe de préapprentissage.
+La commune de domicile de l’élève assume les frais d’écolage dont le
+montant correspondra à celui payé par les communes du cycle d’orienta tion site de la classe de préapprentissage. *
 1
 
 Les frais de transports jusqu’au lieu de scolarisation sont à la charge de la
@@ -741,7 +746,7 @@ Organisation de la classe relais
 
 1
 
-Le DECS décide de l’ouverture d’une classe relais.
+Le département décide de l’ouverture d’une classe relais. *
 
 2
 
@@ -794,7 +799,7 @@ en classe relais.
 411.200
 3
 
-En cas de refus parental, le DECS décide.
+En cas de refus parental, le département décide. *
 
 Art. 52
 
@@ -826,8 +831,7 @@ les repas à hauteur de 70 pour cent. *
 
 Les parents paient le 30 pour cent des frais de repas. *
 
-Le DECS met à disposition les locaux nécessaires au bon fonctionnement
-de la classe relais.
+Le département met à disposition les locaux nécessaires au bon fonctionnement de la classe relais. *
 3
 
 Le canton prend sur son budget ordinaire le traitement du personnel enseignant de l’unité cantonale et de la classe relais ainsi que les frais liés à
@@ -868,7 +872,8 @@ Art. 56
 Litiges
 
 Les difficultés qui peuvent résulter de l'interprétation ou de l'application de
-la présente ordonnance sont tranchées par le DECS sous réserve de recours au Conseil d'Etat dans les trente jours.
+la présente ordonnance sont tranchées par le département sous réserve de
+recours au Conseil d'Etat dans les trente jours. *
 1
 
 La procédure de recours est régie par la loi sur la procédure et la juridic tion administratives.
@@ -1165,10 +1170,54 @@ BO/Abl. 27/2012
 411.200
 Décision
 20.06.2017
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
 
 Entrée en
 vigueur
 01.09.2012
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Elément
 
@@ -1177,10 +1226,76 @@ Modification
 Source publication
 
 Art. 13 al. 3, b)
+Préambule
+Art. 2 al. 1
+Art. 5 al. 3
+Art. 7 al. 1
+Art. 11 al. 1
+Art. 11 al. 4
+Art. 12 al. 3
+Art. 13 al. 2
+Art. 13 al. 3, b)
+Art. 17 al. 2
+Art. 27 al. 3
+Art. 27 al. 5
+Art. 27 al. 6
+Art. 32 al. 5
+Art. 37 al. 1
+Art. 37 al. 2
+Art. 41 al. 1
+Art. 43 al. 1
+Art. 49 al. 1
+Art. 51 al. 3
+Art. 53 al. 3
+Art. 56 al. 1
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 BO/Abl. 27/2012
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
 
 17
 
@@ -1199,15 +1314,25 @@ Entrée en
 vigueur
 01.09.2011
 
+Préambule
+Art. 2 al. 1
+Art. 5 al. 3
 Art. 5 al. 3
 Art. 6
 
+15.05.2019
+15.05.2019
 20.06.2012
+15.05.2019
 20.06.2012
 
+01.08.2019
+01.08.2019
 01.09.2012
+01.08.2019
 01.09.2012
 
+Art. 7 al. 1
 Titre 2
 Titre 2
 Titre 2
@@ -1218,6 +1343,7 @@ Art. 7c
 Titre 2.2
 Art. 9
 
+15.05.2019
 20.06.2012
 20.06.2012
 20.06.2012
@@ -1228,6 +1354,7 @@ Art. 9
 20.06.2012
 20.06.2012
 
+01.08.2019
 01.09.2012
 01.09.2012
 01.09.2012
@@ -1240,16 +1367,25 @@ Art. 9
 
 Art. 10
 Art. 10 al. 3
+Art. 11 al. 1
+Art. 11 al. 4
 Art. 11 al. 4
 Art. 12 al. 1
+Art. 12 al. 3
 Art. 12 al. 4
+Art. 13 al. 2
+Art. 13 al. 3, b)
 Art. 13 al. 3, b)
 Art. 14
 Art. 15
 Art. 16
+Art. 17 al. 2
 Art. 18 al. 1
 Titre 2.3
 Art. 27 al. 1
+Art. 27 al. 3
+Art. 27 al. 5
+Art. 27 al. 6
 Art. 30 al. 1
 Art. 31 al. 1
 Art. 31 al. 2
@@ -1260,45 +1396,28 @@ Art. 31 al. 6
 Art. 32 al. 1
 Art. 32 al. 3
 Art. 32 al. 4
-Art. 32 al. 6
-Art. 32 al. 8
-Art. 32 al. 9
-Art. 34
-Titre 3
-Titre 3.1
-Art. 43 al. 2
-Art. 43 al. 4
-Titre 3.2
-Art. 52 al. 1
-Art. 52 al. 2
-Art. 53 al. 2
-Art. 53 al. 2bis
 
 20.06.2012
 20.06.2012
+15.05.2019
 20.06.2012
+15.05.2019
 20.06.2012
+15.05.2019
 20.06.2012
+15.05.2019
 20.06.2017
+15.05.2019
 20.06.2012
 20.06.2012
 20.06.2012
+15.05.2019
 20.06.2012
 20.06.2012
 20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
+15.05.2019
+15.05.2019
+15.05.2019
 20.06.2012
 20.06.2012
 20.06.2012
@@ -1312,29 +1431,25 @@ Art. 53 al. 2bis
 
 01.09.2012
 01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
 01.09.2012
 01.09.2012
 01.09.2012
+01.08.2019
 01.09.2012
 01.09.2012
 01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
+01.08.2019
+01.08.2019
+01.08.2019
 01.09.2012
 01.09.2012
 01.09.2012
@@ -1355,8 +1470,12 @@ Source publication
 première
 version
 modifié
+modifié
+modifié
+modifié
 révisé
 totalement
+modifié
 modifié
 modifié
 modifié
@@ -1369,41 +1488,43 @@ révisé
 totalement
 titre modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
 modifié
 introduit
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
 abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
 
 BO/Abl. 8/2011
+RO/AGS 2019-047
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
@@ -1415,31 +1536,25 @@ BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
+RO/AGS 2019-047
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
@@ -1456,20 +1571,130 @@ Elément
 
 Décision
 
+Art. 32 al. 5
+Art. 32 al. 6
+Art. 32 al. 8
+Art. 32 al. 9
+Art. 34
+Titre 3
+Titre 3.1
+Art. 37 al. 1
+Art. 37 al. 2
+Art. 41 al. 1
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 43 al. 4
+Titre 3.2
+Art. 49 al. 1
+Art. 51 al. 3
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 53 al. 2
+Art. 53 al. 2bis
+Art. 53 al. 3
 Titre 4
+Art. 56 al. 1
 
+15.05.2019
 20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+20.06.2012
+20.06.2012
+20.06.2012
+15.05.2019
+15.05.2019
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+15.05.2019
+20.06.2012
+15.05.2019
 
 Entrée en
 vigueur
+01.08.2019
 01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2019
+01.08.2019
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2019
+01.09.2012
+01.08.2019
 
 Modification
 
 Source publication
 
 modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
 
+RO/AGS 2019-047
 BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+RO/AGS 2019-047
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+RO/AGS 2019-047
+RO/AGS 2019-047
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+BO/Abl. 27/2012
+RO/AGS 2019-047
+BO/Abl. 27/2012
+RO/AGS 2019-047
 
 19
