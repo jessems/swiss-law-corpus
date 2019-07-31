@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545c"
 title: "Reglement über das Weiterbildungsangebot (kumulatives Masterprogramm) «Humanitarian Leadership» der Universität Luzern und des Internationalen Komitees des Roten Kreuzes"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/62820/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/62822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11919"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 Masterprogramm) «Humanitarian Leadership» der
 Universität Luzern und des Internationalen
 Komitees des Roten Kreuzes
-vom 15. Dezember 2017 (Stand 1. Januar 2018)
+vom 15. Dezember 2017 (Stand 1. August 2019)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -27,7 +27,7 @@ beschliesst:
 
 Zweck
 «Humanitarian Leadership» ist ein universitäres Weiterbildungsangebot der Universität
-Luzern und des Internationalen Komitees des Roten Kreuzes in Genf (IKRK). Es beinhaltet zwei Zertifikationslehrgänge (Certificate of Advanced Studies) und ein Masterprogramm (Master of Advanced Studies).
+Luzern und des Internationalen Komitees des Roten Kreuzes in Genf (IKRK). Es beinhaltet drei Zertifikationslehrgänge (Certificate of Advanced Studies) und ein Masterprogramm (Master of Advanced Studies). *
 1
 
 2
@@ -159,14 +159,13 @@ Forschung der Universität Luzern einzubeziehen.
 § 6
 
 Umfang und Struktur
-Das Weiterbildungsangebot wird berufsbegleitend durchgeführt. Es umfasst zwei Zertifikatslehrgänge (CAS) und kann mit einem Masterprogramm (MAS) abgeschlossen werden.
+Das Weiterbildungsangebot wird berufsbegleitend durchgeführt. Es umfasst drei Zertifikatslehrgänge (CAS) und kann mit einem Masterprogramm (MAS) abgeschlossen werden. *
 1
 
 2
 
-Die Zertifikatslehrgänge beinhalten je spezifische Schwerpunkte wie etwa «Leadership», «Humanitarian Environment» und «Leading in Complex Environments». Dabei
-stehen die Formen des «Distance Learning», des «Face-to-face Learning» und des
-«Work-based Learning» in einem angemessenen Verhältnis.
+Die Zertifikatslehrgänge beinhalten je spezifische Schwerpunkte wie etwa «Leading by
+Example», «Leading High Performing Multidisciplinary Teams» und «Leading Complex Organisations and Transformations». Dabei stehen die Formen des «Distance Learning», des «Face-to-face Learning» und des «Work-based Learning» in einem angemessenen Verhältnis. *
 3
 
 Das Studienprogramm für den Master of Advanced Studies baut auf den Zertifikatslehrgängen auf (Konsekution) und wird an der Universität Luzern durchgeführt.
@@ -186,7 +185,7 @@ können «sur dossier» zugelassen werden.
 2
 
 Die Zulassung zum Masterprogramm bedingt zusätzlich den erfolgreichen Abschluss
-der beiden Zertifikationslehrgänge.
+der drei Zertifikationslehrgänge. *
 3
 
 Der Vorstand entscheidet über die Zulassung auf Antrag der Programm-Managerin
@@ -253,10 +252,9 @@ Der inhaltliche Schwerpunkt des jeweiligen Zertifikatslehrganges wird auf dem Ze
 Master of Advanced Studies (MAS)
 Für den Erwerb des «Masters of Advanced Studies of the University of Lucerne» muss
 der erfolgreiche Abschluss des Studienganges im Umfang von 60 ECTS-Punkten nachgewiesen werden. Der Studiengang gilt dann als erfolgreich absolviert, wenn alle Voraussetzungen wie folgt erfüllt sind:
-a.
-Abschluss von beiden Zertifikatslehrgängen im Umfang von insgesamt 20 ECTSPunkten,
-b.
-Absolvierung einer dritten Studienphase im Umfang von 40 ECTS-Punkten,
+a. * Abschluss von allen drei Zertifikatslehrgängen im Umfang von insgesamt 30
+ECTS-Punkten,
+b. * Absolvierung einer dritten Studienphase im Umfang von 30 ECTS-Punkten,
 c.
 bestandene mündliche Prüfung,
 d.
@@ -294,7 +292,7 @@ Nr. 545c
 § 14
 
 Rechtspflege
-Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 3 beim Bildungs- und Kulturdepartement des Kantons Luzern Verwaltungsbeschwerde geführt werden.
+Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege3 beim Bildungs- und Kulturdepartement des Kantons Luzern Verwaltungsbeschwerde geführt werden.
 1
 
 2
@@ -312,18 +310,48 @@ Nr. 545c
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 7 Abs. 2
+§ 12 Abs. 1, a.
+§ 12 Abs. 1, b.
 
 Beschlussdatum
 15.12.2017
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
 
 Inkrafttreten
 01.01.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2017-121
+G 2019-030
+G 2019-030
+G 2019-030
+G 2019-030
+G 2019-030
+G 2019-030
 
 8
 
@@ -332,15 +360,45 @@ Nr. 545c
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 15.12.2017
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
 
 Inkrafttreten
 01.01.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 Erlass
+§ 1 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 7 Abs. 2
+§ 12 Abs. 1, a.
+§ 12 Abs. 1, b.
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2017-121
+G 2019-030
+G 2019-030
+G 2019-030
+G 2019-030
+G 2019-030
+G 2019-030
