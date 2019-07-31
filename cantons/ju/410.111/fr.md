@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2019-07-15"
-source: "https://www.lexfind.ch/tolv/47177/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/47178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -674,9 +674,8 @@ c) l'option 3 caractérisée par des langues modernes;
 11
 
 410.111
-d)63) l'option 4 caractérisée par l'enseignement d'activités créatrices et
-techniques, ainsi qu'en dixième et onzième années, par la conduite de
-projets.
+d)63)68) l'option 4 caractérisée par l'enseignement d'activités créatrices et
+techniques.
 2 L'enseignement d'une deuxième langue étrangère fait partie du programme
 
 des options 1, 2 et 3.
@@ -684,9 +683,7 @@ des options 1, 2 et 3.
 
 de quatre groupes d'options, l'enseignement des branches non spécifiques de
 l'option est donné en réunissant les élèves des options 1 et 2, d'une part, et 3
-et 4, d'autre part, sauf en dixième et onzième années durant lesquelles les
-options 3 et 4 sont séparées pour permettre la conduite de projets en option
-4.63)
+et 4, d'autre part.63)68)
 3. Cours
 facultatifs
 (art. 23 LS)
@@ -726,14 +723,13 @@ de leurs conditions d'accès et des débouchés qu'elles permettent. Les
 enseignants, le directeur et le conseiller d'orientation participent à cette
 information.
 
-12
-
-410.111
-
 b) Cours d'appui
 
 Art. 49 1 L'école propose un cours d'appui de durée limitée aux élèves qui
 accèdent à un niveau plus exigeant.
+12
+
+410.111
 2
 
 En cas de changement d'option au cours du degré sept et jusqu'à
@@ -1281,11 +1277,7 @@ de procéder, pour une durée limitée, à un découpage de l'horaire scolaire
 autre qu'en leçons de quarante-cinq minutes et de répartir le temps imparti à
 chaque discipline scolaire selon une autre articulation que celle fixée dans la
 grille horaire hebdomadaire.
-1bis En onzième année et pour la durée de l'année scolaire, il est possible de
-
-procéder, dans l'option 4, à un découpage de l'horaire scolaire en blocs de
-leçons pour permettre la conduite de projets. Une directive du Département
-en précise les modalités.64)
+1bis …69)
 2 L'enseignant ou le groupe d'enseignants concernés informent le directeur de
 
 leur intention. Ce dernier peut prendre l'avis du conseiller pédagogique.
@@ -1295,15 +1287,15 @@ L'autorisation est accordée pour autant que le nouveau découpage ne
 touche pas l'horaire personnel des enseignants non concernés et que le
 nombre de leçons par discipline inscrit à la grille horaire soit respecté au
 terme de quatre semaines.
+4 A l'école primaire, chaque enseignant établit le décompte des heures dans
+
+le journal de classe. A l'école secondaire, le décompte est remis au directeur
+de l'école.
 
 22
 
 410.111
 
-4 A l'école primaire, chaque enseignant établit le décompte des heures dans
-
-le journal de classe. A l'école secondaire, le décompte est remis au directeur
-de l'école.
 5 Le conseiller pédagogique encourage l'application de la présente disposition
 
 pour autant que la qualité de l'enseignement soit garantie. Il peut toutefois
@@ -1347,21 +1339,20 @@ l'enseignant.
 
 compétente pour les congés jusqu'à cinq jours. Pour les congés excédant
 cette durée, la compétence est dévolue au Service de l'enseignement.
-
-23
-
-410.111
-
 Horaires
 harmonisés
 
 Art. 93a44) La commission d'école veille à l'harmonisation des horaires
 scolaires des élèves du cercle sur la base d'horaires-blocs à l'école enfantine
 et à l'école primaire. Le Département édicte les directives nécessaires.
+
+23
+
+410.111
+
 CHAPITRE III : Effectif, ouverture, fermeture et composition des classes
 SECTION 1 : Principes et normes relatifs au nombre de classes et de
 modules du cercle scolaire36)
-
 Principes
 (art. 49 LS)
 
@@ -1403,7 +1394,8 @@ selon le tableau suivant :
 
 Effectif probable des élèves du cercle
 
-Nombre de classes du cercle
+Nombre maximal de classes du
+cercle71)
 
 56 à 74
 
@@ -1490,7 +1482,6 @@ quarante-six élèves et celui d'un module de trois classes cinquante et un
 Le Département arrête chaque année l'organisation de détail de
 l'enseignement par modules pour chaque cercle, après avoir entendu les
 autorités scolaires locales.
-
 25
 
 410.111
@@ -1646,7 +1637,7 @@ et pas plus de treize élèves.
 
 disciplines suivantes : les activités manuelles (ACM, ACT), l'économie
 familiale, les travaux pratiques de biologie, le laboratoire de sciences et
-techniques, l'informatique et la discipline "projets" (option 4).63)
+techniques et l'informatique.63)68)
 b) A l'école
 enfantine
 
@@ -2138,7 +2129,9 @@ informations courantes nécessaires à la gestion des écoles et au suivi de la
 carrière scolaire des élèves. Sont notamment exclues les informations
 relatives au comportement, à la situation familiale ou au dossier médical des
 élèves.
-2 Le catalogue des données est soumis, pour ratification, à la Commission
+2 Le catalogue des données est soumis, pour ratification, à la
+
+Commission
 
 cantonale pour la protection des données.
 3 L'accès à tout ou partie d'une base de données est strictement limité pour
@@ -2894,10 +2887,15 @@ Dimension des
 cercles scolaires
 a) Ecole primaire
 
-Art. 21841) 1 Le cercle scolaire d'école primaire comporte quatre classes, soit
-une classe par cycle.
-2 Dans des cas particuliers, le Département peut autoriser des dérogations.
+Art. 21841)71) 1 Le cercle scolaire d'école primaire comporte au minimum
+quatre classes, soit une classe par demi-cycle.
+2
 
+Le Département autorise des dérogations pour de justes motifs, en
+particulier afin de permettre la création de classes à degrés multiples.
+3 Une classe à degrés multiples s'entend comme une classe comprenant des
+
+élèves de plus de deux degrés différents.
 b) Ecole
 secondaire
 
@@ -2924,6 +2922,11 @@ du cercle scolaire du siège de la classe.
 
 l'article 152, chiffres 1 et 2, de la loi scolaire, sont réparties entre les
 communes de résidence des élèves. En cas de litige, le Département tranche.
+
+51
+
+410.111
+
 Création et
 gestion de
 classes
@@ -2935,10 +2938,6 @@ Art. 221 1 Sur demande des autorités des cercles d'écoles secondaires, le
 Département autorise, en fonction des besoins, l'ouverture de classes
 d'orientation (dixième année).
 2 La classe d'orientation fait partie intégrante de l'école secondaire concernée.
-
-51
-
-410.111
 
 3
 
@@ -2985,6 +2984,10 @@ Art. 224 La commission d'école contrôle les conditions d'hygiène des locaux
 scolaires. Elle peut solliciter la collaboration du médecin scolaire. Le
 nettoyage des locaux scolaires doit être effectué régulièrement.
 
+52
+
+410.111
+
 1 L'autorité compétente du cercle scolaire édicte le règlement
 Tâches du cercle Art. 225
 scolaire,
@@ -2995,11 +2998,6 @@ scolaire local
 2 Le règlement scolaire local arrête les prescriptions laissées à la compétence
 
 des autorités locales.
-
-52
-
-410.111
-
 3
 
 Le Département veille à la conformité du règlement scolaire local à la
@@ -3045,16 +3043,16 @@ d'école désignent elles-mêmes leurs président et vice-président.
 Le directeur du cercle scolaire assure le secrétariat général de la
 commission; il s'occupe en particulier de la documentation, de l'information,
 de l'exécution et du suivi des décisions de la commission.
-3
-
-Le directeur communique la composition de la commission d'école au
-Service de l'enseignement. Il porte également cette composition à la
-connaissance des parents d'élèves.
 
 53
 
 410.111
 
+3
+
+Le directeur communique la composition de la commission d'école au
+Service de l'enseignement. Il porte également cette composition à la
+connaissance des parents d'élèves.
 Délégation de
 compétences
 
@@ -3357,7 +3355,7 @@ de psychologie scolaire
 Art. 257 Les activités et le fonctionnement du Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire font l'objet d'une ordonnance
 particulière.
-CHAPITRE II : Service de santé scolaire et service dentaire scolaire 19)
+CHAPITRE II : Service de santé scolaire et service dentaire scolaire19)
 
 Renvoi
 
@@ -3885,10 +3883,34 @@ pour l'enseignement en sections de classe (art. 106, al. 3, de la présente
 ordonnance); de telles dérogations ne sont autorisées que jusqu'au 31 juillet
 1995.
 
+Projet pilote
+
+Art. 285a70) 1 La discipline "projets", qui se caractérise par le regroupement
+de plusieurs disciplines et la conduite de projets, est mise en œuvre de
+manière expérimentale en onzième année de l'option 4, pendant une année à
+compter de l'entrée en vigueur de la présente disposition.
+
 69
 
 410.111
+2 Pour permettre la mise en œuvre de la discipline "projets", il est dérogé aux
 
+dispositions de la présente ordonnance de la manière suivante :
+a) les options 3 et 4 sont séparées en onzième année pour permettre la
+conduite de projets en option 4 (art. 45, al. 3);
+b) en onzième année et pour le durée de l'année scolaire, il est possible de
+procéder à un découpage de l'horaire scolaire en blocs de leçons pour
+permettre la conduite de projets. Une directive du Département en précise
+les modalités (art. 90, al. 1);
+c) la discipline "projets" peut être enseignée par sections de classe (art. 106,
+al. 4).
+3 Le Département est compétent pour désigner les écoles dans lesquelles la
+
+discipline "projets" est mise en œuvre.
+4
+
+A l'échéance de la période expérimentale, la discipline "projets" et les
+dérogations aux dispositions de la présente ordonnance sont caduques.
 CHAPITRE IV : Entrée en vigueur
 Entrée en
 vigueur
@@ -3906,18 +3928,14 @@ L'organisation de l'enseignement par modules selon l'article 98 déploie ses
 effets au septième degré de l'école secondaire dès l'année scolaire 20062007, aux septième et huitième degrés dès l'année scolaire 2007-2008 et
 pour l'ensemble du cycle secondaire dès l'année scolaire 2008-2009.
 
-Disposition finale et transitoire de la modification du 21 juin 2016
-1 La discipline "projets" prévue par la présente modification est mise en œuvre
-
-de manière expérimentale.
-2 Le Département est compétent pour désigner les écoles dans lesquelles la
-
-discipline "projets" est mise en œuvre.
-3 la présente modification entre en vigueur le 1 er août 2016 et déploie ses
-
-effets jusqu'au 31 juillet 2019.
-
 70
+
+410.111
+
+Disposition finale et transitoire de la modification du 21 juin 2016
+…69)
+
+71
 
 410.111
 
@@ -3929,8 +3947,8 @@ est déterminé selon le tableau suivant :
 Effectif probable des élèves
 du cercle
 
-Nombre de classes
-du cercle
+Nombre maximal de classes
+du cercle71)
 
 253 à 271
 
@@ -4024,7 +4042,7 @@ du cercle
 
 35
 
-71
+72
 
 410.111
 
@@ -4131,7 +4149,7 @@ du cercle
 Remarque : Dès 60 classes, le nombre de classes du tableau figurant cidessus progresse d’une unité par tranche entamée ou entière de
 dix-neuf élèves.
 
-72
+73
 
 410.111
 
@@ -4139,7 +4157,7 @@ dix-neuf élèves.
 
 RSJU 410.11
 RSJU 412.11
-3) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août 1999
+3) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er août 1999
 4) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
 août 1999
 5) Nouvelle teneur selon le ch. I de l'ordonnance du 12 avril 1994, en vigueur depuis le 1 er
@@ -4152,7 +4170,7 @@ mai 1994
 le 1er janvier 2001 (RSJU 611)
 11) RSJU 441.221
 12) RS 832.20
-13) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er janvier
+13) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er janvier
 1999
 14) RSJU 410.252.5
 15) RSJU 173.461
@@ -4192,7 +4210,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 1er août 2009
 2)
 
-73
+74
 
 410.111
 
@@ -4207,7 +4225,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 teneur selon le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le
 1er août 2010
 44) Introduit par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
-45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
+45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1er août 2010
 46) Abrogé par l'article 15 de l'ordonnance du 12 avril 2011 concernant l'intégration des
 étrangers et la lutte contre le racisme, en vigueur depuis le 15 mai 2011 (RSJU 144.1)
 47) Abrogé(s) par l'article 178 de l'ordonnance du 29 novembre 2011 sur le personnel de l'Etat,
@@ -4220,7 +4238,7 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 51) Abrogé(s) par le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le 1 er août 2012
 52) Nouvelle teneur selon le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le
 1er août 2012
-53) Introduit par le ch. l de l'ordonnance du 2 octobre 2012, en vigueur depuis le 1 er janvier
+53) Introduit par le ch. l de l'ordonnance du 2 octobre 2012, en vigueur depuis le 1er janvier
 2013
 54) Nouvelle teneur selon l'article 28 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
@@ -4236,7 +4254,7 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 écoles obligatoires, en vigueur depuis le 1er août 2015 (RSJU 410.252.2)
 61) Abrogé(s) par l'article 16 de l'ordonnance du 24 juin 2015 sur la direction des écoles
 obligatoires, en vigueur depuis le 1er août 2015 (RSJU 410.252.2)
-62) Abrogé par l'article 24 de l'ordonnance du 1 er décembre 2015 relative aux indemnités
+62) Abrogé par l'article 24 de l'ordonnance du 1er décembre 2015 relative aux indemnités
 versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le
 1er août 2016 (RSJU 173.462)
 63) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le
@@ -4244,9 +4262,19 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 64) Introduit par le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le 1er août 2016
 65) Nouvelle teneur selon le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le
 1er septembre 2017
-66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1er septembre
+66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1 er septembre
 2017
 67) Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
 15 juillet 2019
+68) Nouvelle teneur selon le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le
+1er août 2019
+69) Abrogé(e) par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août 2019
+70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août 2019
+71) Nouvelle teneur selon le ch. I de l'ordonnance du 25 juin 2019, en vigueur depuis le
+1er août 2019
 
-74
+75
+
+410.111
+
+76
