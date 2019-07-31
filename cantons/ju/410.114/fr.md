@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.114"
 title: "Ordonnance concernant les mesures pédago-thérapeutiques"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/51252/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/51253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9718"
 format: "pdf"
 ---
@@ -296,10 +296,11 @@ périodicité de celles-ci.
 
 Moratoire
 
-Art. 21 Le Service de l'enseignement n'accrédite plus de prestataires de
-mesures pédago-thérapeutiques supplémentaires jusqu'à l'entrée en
-vigueur du concept jurassien de pédagogie spécialisée, mais au plus tard
-jusqu'au 31 juillet 2019. Ceci vaut également pour leurs employés.
+Art. 217) Sous réserve du départ de thérapeutes accrédités, le Service de
+l'enseignement n'accrédite plus de prestataires de mesures pédagothérapeutiques supplémentaires jusqu'à l'entrée en vigueur de la
+législation mettant en œuvre le concept jurassien de pédagogie
+spécialisée, mais au plus tard jusqu'au 30 septembre 2019. Ceci vaut
+également pour leurs employés.
 
 Voies de droit
 
@@ -335,6 +336,8 @@ Le chancelier : Jean-Christophe Kübler
 
 6)
 
+7)
+
 RSJU 410.105
 RSJU 410.11
 RSJU 811.213
@@ -343,6 +346,8 @@ Introduit par le ch. I de l'ordonnance du 3 juillet 2018, en vigueur depuis le 1
 2018
 Nouvelle teneur selon le ch. I de l'ordonnance du 3 juillet 2018, en vigueur depuis le
 1er août 2018
+Nouvelle teneur selon le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le
+1er août 2019
 
 7
 
