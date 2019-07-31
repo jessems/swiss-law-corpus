@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.51"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/74493/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/74495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14748"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 211.51
 
 Stipendienverordnung
-vom 13. Mai 2003 (Stand 1. August 2015)
+vom 13. Mai 2003 (Stand 1. August 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -37,8 +37,7 @@ a)* die Ausbildung zur Erlangung eines eidgenössischen Fähigkeitszeugnisses
 oder Berufsattests nach der Bundesgesetzgebung über die Berufsbildung sowie
 die Ausbildung zur Erlangung eines eidgenössischen Fähigkeitszeugnisses
 nach erlangtem Berufsattest;4
-b) die Ausbildung an einer Mittelschule zur Erlangung einer Maturität oder eines
-anerkannten Diploms;
+b) die Ausbildung an einer Mittelschule zur Erlangung einer Maturität oder eines anerkannten Diploms;
 bbis)* die Ausbildung an einer höheren Fachschule, wenn sie als Erst- oder Zweitausbildung wenigstens zwei Jahre oder als Weiterbildung wenigstens sechs
 Monate dauert;
 c) das Studium an einer Universität oder Fachhochschule.
@@ -62,8 +61,10 @@ Art. 2
 b) Einzelfall5
 
 Die Stipendienabteilung kann überdies im Einzelfall die Beitragsberechtigung für
-eine Ausbildung feststellen, wenn Aufnahmeverfahren, Lehrplan, Qualifikation der
-Lehrkräfte sowie Art des Abschlusses zweckmässig sind und eine Erst- oder Zweitausbildung wenigstens zwei Jahre oder eine Weiterbildung wenigstens sechs Monate dauert.
+eine Ausbildung feststellen, wenn Aufnahmeverfahren, Lehrplan, Qualifikation
+der Lehrkräfte sowie Art des Abschlusses zweckmässig sind und eine Erst- oder
+Zweitausbildung wenigstens zwei Jahre oder eine Weiterbildung wenigstens sechs
+Monate dauert.
 1
 
 Art. 3
@@ -92,7 +93,7 @@ Art. 6
 f) Anrechnung an die zulässige Ausbildungszeit7
 
 Die Anrechnung an die zulässige Ausbildungszeit von zwölf Jahren richtet sich
-nach dem European Credit Transfer System (ECTS)8. 60 ECTS-Punkte gelten als
+nach dem European Credit Transfer System (ECTS) 8. 60 ECTS-Punkte gelten als
 ein Jahr.
 1
 
@@ -153,7 +154,8 @@ Zweitausbildung und Weiterbildungen10
 
 An eine Zweitausbildung und an Weiterbildungen können Stipendien gewährt
 werden:
-a) wenn die Ausbildung dem beruflichen Einstieg oder Wiedereinstieg dient, insbesondere nach einem längeren Einsatz für die Allgemeinheit oder in Erfüllung von Familienpflichten;
+a) wenn die Ausbildung dem beruflichen Einstieg oder Wiedereinstieg dient,
+insbesondere nach einem längeren Einsatz für die Allgemeinheit oder in Erfüllung von Familienpflichten;
 b) wenn eine zweite Berufsausbildung die erste Berufsausbildung ergänzt;
 c) bei einer unverschuldeten Notlage.
 1
@@ -227,7 +229,11 @@ Art. 16
 b) Material, Lehrmittel und Nebenkosten
 
 Als Kosten für Material und Lehrmittel, das für die Ausbildung notwendig ist,
-und als Nebenkosten werden je Jahr in der Regel höchstens Fr. 2500.-- angerechnet.
+und als Nebenkosten werden:*
+a)* je Jahr in der Regel höchstens Fr. 2'000.– angerechnet;
+b)* im ersten Jahr der ersten Ausbildung auf der Sekundärstufe II und im ersten
+Jahr der ersten Ausbildung auf der Tertiärstufe zusätzlich je Fr. 1'000.– für
+einen Computer angerechnet.
 1
 
 12
@@ -272,7 +278,8 @@ b) Grundbetrag
 
 Der Grundbetrag beträgt für eine Person:.
 a) im Haushalt der Eltern: Fr. 8‘400.--;
-b) im eigenen Haushalt: Fr. 16‘700.-c) im ehelichen Haushalt: Fr. 29‘000.--.
+b)* im eigenen Haushalt: Fr. 20'000.–;
+c) im ehelichen Haushalt: Fr. 29‘000.--.
 1
 
 Der Grundbetrag für den eigenen Haushalt wird angerechnet, wenn:
@@ -395,7 +402,8 @@ Bei der Berechnung des anrechenbaren Vermögens nach Abs. 1 Bst. a dieser Bestim
 a) wird auf die Sozialabzüge nach Art. 64 Abs. 1 des Steuergesetzes vom 9. April
 199814 abgestellt;
 b) kann die Bewertung von Liegenschaften nach dem Steuerrecht des Kantons
-St.Gallen15 vorgenommen werden, wenn die steuerliche Bewertung am Wohnsitz erheblich davon abweicht.
+St.Gallen15 vorgenommen werden, wenn die steuerliche Bewertung am
+Wohnsitz erheblich davon abweicht.
 2
 
 14
@@ -413,8 +421,8 @@ Art. 27*
 c) Abzüge
 
 Vom Reineinkommen der Eltern werden abgezogen:
-a) Fr. 6800.– für jedes unter ihrer elterlichen Sorge oder Obhut stehende Kind bis
-zum Abschluss der obligatorischen Schulzeit;
+a) Fr. 6800.– für jedes unter ihrer elterlichen Sorge oder Obhut stehende Kind
+bis zum Abschluss der obligatorischen Schulzeit;
 b) je Fr. 6800.– bei getrennt lebenden Eltern.
 1
 
@@ -440,7 +448,8 @@ Art. 29
 
 Fehlbetragsrechnung
 
-Das Stipendium entspricht dem Fehlbetrag zwischen den anrechenbaren Ausbildungs- und Lebenshaltungskosten der gesuchstellenden Person einerseits sowie ihrer angerechneten Eigenleistung und dem angerechneten Elternbeitrag anderseits.
+Das Stipendium entspricht dem Fehlbetrag zwischen den anrechenbaren Ausbildungs- und Lebenshaltungskosten der gesuchstellenden Person einerseits sowie
+ihrer angerechneten Eigenleistung und dem angerechneten Elternbeitrag anderseits.
 1
 
 2
@@ -458,7 +467,8 @@ a)* nicht verheiratete Person:
 b) verheiratete Person: Fr. 22‘000.--.
 1
 
-Die jährlichen Höchstansätze werden um Fr. 4000.-- je Kind unter elterlicher Obhut der gesuchstellenden Person erhöht.*
+Die jährlichen Höchstansätze werden um Fr. 4000.-- je Kind unter elterlicher
+Obhut der gesuchstellenden Person erhöht.*
 2
 
 Die jährlichen Höchstansätze werden um die den Betrag von Fr. 4000.-- übersteigenden Schul- und Studiengelder erhöht.
@@ -479,12 +489,10 @@ Ausbildungs- und Lebenshaltungskosten der gesuchstellenden Person einerseits
 sowie ihrer angerechneten Eigenleistung anderseits.
 1
 
-Für zusätzliche Lebenshaltungskosten kann in aussergewöhnlichen Fällen ein
-Zuschlag von höchstens 10 Prozent des Grundbetrages nach Art. 19 dieses Erlasses
-angerechnet werden.*
 1bis
-
 2
+
+…*
 
 Vorbehalten bleiben die Höchstansätze nach Art. 32 dieses Erlasses.
 
@@ -534,12 +542,12 @@ Die Stipendienabteilung bestimmt und veröffentlicht jährlich die Eingabefrist 
 Stipendiengesuche.
 1
 
-9
-
-211.51
 Nach Ablauf der Eingabefrist eingereichte Gesuche werden für die nächste Bemessungsperiode entgegengenommen.
 2
 
+9
+
+211.51
 Art. 36
 
 Auszahlung
@@ -583,30 +591,33 @@ Zinsen und Rückzahlung
 Das Amt für Finanzdienstleistungen stellt für Zinsen und Rückzahlung der Studiendarlehen vor dem Zahlungstermin Rechnung.
 1
 
-Werden Zinsen oder Rückzahlungen von Studiendarlehen nicht rechtzeitig geleistet, mahnt das Amt für Finanzdienstleistungen die pflichtige Person unter Ansetzung einer Verzugsfrist von 30 Tagen. Nach Ablauf der Verzugsfrist wird ein Verzugszins erhoben. Überdies sind die Barauslagen zu erstatten, die dem Kanton aus
-dem Inkasso erwachsen.
+Werden Zinsen oder Rückzahlungen von Studiendarlehen nicht rechtzeitig geleistet, mahnt das Amt für Finanzdienstleistungen die pflichtige Person unter Ansetzung einer Verzugsfrist von 30 Tagen. Nach Ablauf der Verzugsfrist wird ein
+Verzugszins erhoben. Überdies sind die Barauslagen zu erstatten, die dem Kanton
+aus dem Inkasso erwachsen.
 2
 
 IV. Schlussbestimmungen
 Art. 41
 
+(4.)
+
 Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
 a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 1969;16
+b) Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen
+vom 3. Dezember 1974.17
 1
 
 16
+17
 
 10
 
 nGS 26–81 (sGS 211.51).
-
-(4.)
+nGS 28–54 (sGS 211.53).
 
 211.51
-b) Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen
-vom 3. Dezember 1974.17
 Art. 42
 
 Übergangsrecht
@@ -635,16 +646,22 @@ Das Gesuch um Beiträge an eine Ausbildung, für die bereits vor dem 1. August
 bisherigem Recht beurteilt, wenn dieses für die Gesuchstellerin oder den Gesuchsteller günstiger ist. Ausgenommen ist die Berechnung des anrechenbaren Vermögens der Eltern nach Art. 26 Abs. 2 Bst. a dieses Erlasses.
 1
 
+Art. 45*
+
+Übergangsbestimmung des IV. Nachtrags vom 4. Juni 2019
+
+Der Grundbetrag für eine Person im eigenen Haushalt nach Art. 19 Abs. 1 Bst. b
+dieses Erlasses beträgt im Schul- oder Studienjahr 2019/20 Fr. 18‘500.–.
+1
+
 Übergangsbestimmung des II. Nachtrags vom 27. Mai 201418
 Für zusätzliche Lebenshaltungskosten kann bei der Bemessung der Stipendien in
 aussergewöhnlichen Fällen ein Zuschlag von höchstens 10 Prozent des Grundbetrages nach Art. 19 angerechnet werden, wenn bereits vor dem 1. August 2014 für
 eine andere Ausbildungsperiode der gleichen Ausbildung Stipendien ausgerichtet
 wurden.
 
-17
 18
 
-nGS 28–54 (sGS 211.53).
 nGS 2014-047.
 
 11
@@ -665,6 +682,10 @@ Art. 11, Abs. 1
 Art. 12
 Art. 13
 Art. 15, Abs. 1
+Art. 16, Abs. 1
+Art. 16, Abs. 1, a)
+Art. 16, Abs. 1, b)
+Art. 19, Abs. 1, b)
 Art. 21
 Art. 24, Abs. 1
 Art. 24, Abs. 1bis
@@ -677,8 +698,10 @@ Art. 30, Abs. 1, a), 1.
 Art. 30, Abs. 1, a), 2.
 Art. 30, Abs. 2
 Art. 31, Abs. 1bis
+Art. 31, Abs. 1bis
 Art. 40
 Art. 44
+Art. 45
 Anhang 1
 
 Änderungstyp
@@ -694,6 +717,10 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -706,7 +733,9 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+aufgehoben
 geändert
+eingefügt
 eingefügt
 Inhalt geändert
 
@@ -723,6 +752,10 @@ nGS-Fundstelle
 2015-053
 2015-053
 2015-053
+2019-039
+2019-039
+2019-039
+2019-039
 2014-047
 2015-053
 2015-053
@@ -735,8 +768,10 @@ nGS-Fundstelle
 2015-053
 2015-053
 2014-047
+2019-039
 42–101
 2015-053
+2019-039
 2014-047
 
 Erlassdatum
@@ -752,6 +787,10 @@ Erlassdatum
 28.04.2015
 28.04.2015
 28.04.2015
+04.06.2019
+04.06.2019
+04.06.2019
+04.06.2019
 27.05.2014
 28.04.2015
 28.04.2015
@@ -764,8 +803,10 @@ Erlassdatum
 28.04.2015
 28.04.2015
 27.05.2014
+04.06.2019
 30.10.2007
 28.04.2015
+04.06.2019
 27.05.2014
 
 Vollzugsbeginn
@@ -781,6 +822,10 @@ Vollzugsbeginn
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2014
 01.08.2015
 01.08.2015
@@ -793,104 +838,104 @@ keine Angabe
 01.08.2015
 01.08.2015
 01.08.2014
+01.08.2019
 keine Angabe
 01.08.2015
+01.08.2019
 01.08.2014
 
 Änderungstyp
 Grunderlass
 geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-Inhalt geändert
 
 nGS-Fundstelle
 38–41
 42–63
-42–101
-48–47
-2014-047
-2014-047
-2014-047
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 13.05.2003
+01.08.2003
+Erlass
 09.01.2007
+keine Angabe
+Art. 27
+
+12
+
+211.51
+Erlassdatum
 30.10.2007
 11.12.2012
 27.05.2014
 27.05.2014
 27.05.2014
-
-12
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+04.06.2019
+04.06.2019
+04.06.2019
+04.06.2019
+04.06.2019
+04.06.2019
 
 Vollzugsbeginn
-01.08.2003
-keine Angabe
 keine Angabe
 01.01.2013
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Bestimmung
-Erlass
-Art. 27
 Art. 40
 Art. 8
 Art. 21
 Art. 31, Abs. 1bis
 Anhang 1
-
-211.51
-Erlassdatum
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-
-Vollzugsbeginn
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Bestimmung
 Art. 1, Abs. 1, a)
 Art. 1, Abs. 1, bbis)
 Art. 4
@@ -911,9 +956,20 @@ Art. 30, Abs. 1, a), 1.
 Art. 30, Abs. 1, a), 2.
 Art. 30, Abs. 2
 Art. 44
+Art. 16, Abs. 1
+Art. 16, Abs. 1, a)
+Art. 16, Abs. 1, b)
+Art. 19, Abs. 1, b)
+Art. 31, Abs. 1bis
+Art. 45
 
 Änderungstyp
 geändert
+geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -932,9 +988,20 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
 eingefügt
 
 nGS-Fundstelle
+42–101
+48–47
+2014-047
+2014-047
+2014-047
 2015-053
 2015-053
 2015-053
@@ -955,6 +1022,12 @@ nGS-Fundstelle
 2015-053
 2015-053
 2015-053
+2019-039
+2019-039
+2019-039
+2019-039
+2019-039
+2019-039
 
 13
 
