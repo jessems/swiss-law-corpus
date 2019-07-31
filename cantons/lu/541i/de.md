@@ -3,17 +3,17 @@ jurisdiction: "LU"
 number: "541i"
 title: "Rahmenstudienordnung der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/541i/versions/2157/show_as_json"
+version: "2019-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/541i/versions/3431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11837"
 format: "lexwork"
 ---
 
 541i
 
-Rahmenstudienordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern
+Rahmenstudienordnung der Theologischen Fakultät der Universität Luzern \*
 
-vom 24.04.2013 (Stand 01.08.2013)
+vom 24.04.2013 (Stand 01.08.2019)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Bachelor- und Masterstudienangebote
 
-<sup>1</sup> Das Bachelor- und Masterstudienangebot der Fakultät I für Römisch-katholische Theologie der Universität Luzern (nachfolgend Fakultät) umfasst:
+<sup>1</sup> Das Bachelor- und Masterstudienangebot der Theologischen Fakultät der Universität Luzern (nachfolgend Fakultät) umfasst: \*
 
 - a. das kirchlich approbierte Bachelorstudium Theologie als Vollstudium,
 - b. das Bachelorstudium Theologie als Hauptfach-Nebenfach-Studium,
@@ -106,13 +106,13 @@ beschliesst:
 - a. beschliesst die Wegleitungen zur Rahmenstudienordnung und zu den Studien- und Prüfungsordnungen,
 - b. formuliert Studienziele für die Bachelor-, Master- und Nebenfachstudiengänge,
 - c. bestellt die Aufnahmekommission für Personen ohne anerkannte Hochschulzulassung,
-- d. legt mit den Stimmen ihrer Mitglieder, die einen Masterabschluss oder einen äquivalenten Abschluss besitzen, die Noten der Masterarbeiten fest.
+- d. \* …
 
 ###### § 12 Examinatorinnen und Examinatoren
 
 <sup>1</sup> Prüfungen werden durch Professorinnen und Professoren oder durch promovierte Dozentinnen und Dozenten abgenommen.
 
-<sup>2</sup> Andere Dozentinnen und Dozenten können durch die Fakultätsversammlung zur Abnahme von Prüfungen ermächtigt werden.
+<sup>2</sup> Andere Dozentinnen und Dozenten werden durch Erteilung eines Lehrauftrages von der Fakultät zur Abnahme von Prüfungen ermächtigt. \*
 
 ###### § 13 Beisitzerinnen und Beisitzer
 
@@ -148,15 +148,15 @@ beschliesst:
 
 <sup>2</sup> Zur Erlangung des Hörerinnen- oder Hörerstatus ist die Anmeldung bei den Studiendiensten innerhalb der publizierten Frist erforderlich.
 
-# 4 Prüfungen und schriftliche Arbeiten
+# 4 Leistungskontrollen \*
 
-###### § 18 Prüfungen
+###### § 18 Modalitäten \*
 
-<sup>1</sup> Die Fakultät führt Lehrveranstaltungsprüfungen und Masterprüfungen durch.
+<sup>1</sup> Die Fakultät führt Leistungskontrollen gemäss § 26 durch. \*
 
-<sup>2</sup> Die Fakultät unterscheidet zwischen benoteten Lehrveranstaltungsprüfungen und unbenoteten Leistungsnachweisen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Verlauf von benoteten mündlichen Prüfungen wird in einem Protokoll festgehalten. Ebenfalls werden wiederholte unbenotete mündliche Prüfungen protokolliert.
+<sup>3</sup> Der Verlauf von schriftlichen sowie benoteten mündlichen Prüfungen wird in einem Protokoll festgehalten. Ebenfalls werden wiederholte unbenotete mündliche Prüfungen protokolliert. \*
 
 <sup>4</sup> Benotete mündliche Prüfungsleistungen werden von der Examinatorin oder dem Examinator nach Anhören der Beisitzerin oder des Beisitzers bewertet.
 
@@ -229,11 +229,11 @@ beschliesst:
 
 <sup>2</sup> Die Masterarbeit soll die Fähigkeit zu selbständiger wissenschaftlicher Arbeit und zu sprachlich korrekter Darstellung wissenschaftlicher Sachverhalte sowie eine gewisse Eigenständigkeit in der Behandlung der Fragestellung erkennen lassen.
 
-<sup>3</sup> Die Masterarbeit wird von der Fakultätsversammlung auf Antrag der zuständigen Professorin oder des zuständigen Professors sowie einer zweiten Gutachterin oder eines zweiten Gutachters benotet.
+<sup>3</sup> Die Masterarbeit wird von der betreuenden Professorin oder dem betreuenden Professor sowie einer zweiten Gutachterin oder einem zweiten Gutachter benotet. \*
 
-<sup>4</sup> Die zweite Gutachterin oder der zweite Gutachter wird von der zuständigen Professorin oder dem zuständigen Professor vorgeschlagen. Zweite Gutachterinnen und Gutachter müssen promoviert sein und in der Regel der Fakultät angehören. Privatdozentinnen und Privatdozenten sind in Bezug auf die Betreuung von wissenschaftlichen Arbeiten den Professorinnen und Professoren gleichgestellt.
+<sup>4</sup> Die zweite Gutachterin oder der zweite Gutachter wird von der betreuenden Professorin oder dem betreuenden Professor vorgeschlagen. Zweite Gutachterinnen und Gutachter müssen promoviert sein und in der Regel der Fakultät angehören. Privatdozentinnen und Privatdozenten sind in Bezug auf die Betreuung von wissenschaftlichen Arbeiten den Professorinnen und Professoren gleichgestellt. \*
 
-<sup>5</sup> Masterarbeiten dürfen von der Verfasserin oder dem Verfasser nur mit Zustimmung der Fakultätsversammlung und unter Beachtung eventueller Auflagen veröffentlicht werden.
+<sup>5</sup> Masterarbeiten dürfen von der Verfasserin oder dem Verfasser mit dem schriftlichen Einverständnis der betreuenden Professorin oder des betreuenden Professors und unter Beachtung eventueller Auflagen veröffentlicht werden. \*
 
 ###### § 26 Credits
 
@@ -306,11 +306,11 @@ beschliesst:
 
 <sup>3</sup> Mit dem Abschlusszeugnis wird der Absolventin oder dem Absolventen ein Zeugniszusatz ausgehändigt. Er enthält detaillierte Angaben zum absolvierten Studiengang sowie eine Liste der erworbenen Credits und der Noten oder Leistungsbeurteilungen.
 
-###### § 31 Leistungsausweise
+###### § 31 Leistungsbestätigungen \*
 
-<sup>1</sup> Alle Studierenden erhalten für jede erfolgreich erbrachte Studienleistung einen Leistungsausweis.
+<sup>1</sup> Alle Studierenden erhalten für jede erfolgreich erbrachte Studienleistung eine Leistungsbestätigung. \*
 
-<sup>2</sup> Leistungsausweise enthalten den Titel der Lehrveranstaltung oder die Bezeichnung der Studienleistung, die Anzahl der erworbenen Credits und das Ergebnis einer allfälligen Prüfung oder schriftlichen Arbeit. Der Leistungsausweis wird vom zuständigen Dozenten oder der zuständigen Dozentin unterzeichnet.
+<sup>2</sup> … \*
 
 # 5 Schlussbestimmungen
 
@@ -318,17 +318,11 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und privaten Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung)[^2].
 
-###### § 33 Aufhebung bisherigen Rechts
+###### § 33 \* …
 
-<sup>1</sup> Die Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 4. Dezember 2002[^3] wird aufgehoben.
+###### § 34 \* …
 
-###### § 34 Übergangsbestimmungen
-
-<sup>1</sup> Für immatrikulierte Studierende, die ihr Studium nach der Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 4. Dezember 2002[^4] begonnen haben, werden in den Studien- und Prüfungsordnungen der einzelnen Studiengänge Übergangsbestimmungen formuliert.
-
-###### § 35 Inkrafttreten
-
-<sup>1</sup> Die Rahmenstudienordnung tritt am 1. August 2013 in Kraft.
+###### § 35 \* …
 
 G 2013 244
 
@@ -337,14 +331,48 @@ G 2013 244
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.04.2013 | 01.08.2013 | Erstfassung | G 2013 244 |
+| Erlasstitel | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 2 Abs. 1 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 11 Abs. 1, d. | 26.06.2019 | 01.08.2019 | aufgehoben | G 2019-031 |
+| § 12 Abs. 2 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| Titel 4 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 18 | 26.06.2019 | 01.08.2019 | Titel geändert | G 2019-031 |
+| § 18 Abs. 1 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 18 Abs. 2 | 26.06.2019 | 01.08.2019 | aufgehoben | G 2019-031 |
+| § 18 Abs. 3 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 25 Abs. 3 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 25 Abs. 4 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 25 Abs. 5 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 31 | 26.06.2019 | 01.08.2019 | Titel geändert | G 2019-031 |
+| § 31 Abs. 1 | 26.06.2019 | 01.08.2019 | geändert | G 2019-031 |
+| § 31 Abs. 2 | 26.06.2019 | 01.08.2019 | aufgehoben | G 2019-031 |
+| § 33 | 26.06.2019 | 01.08.2019 | aufgehoben | G 2019-031 |
+| § 34 | 26.06.2019 | 01.08.2019 | aufgehoben | G 2019-031 |
+| § 35 | 26.06.2019 | 01.08.2019 | aufgehoben | G 2019-031 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 24.04.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 244 |
+| 26.06.2019 | 01.08.2019 | Erlasstitel | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 2 Abs. 1 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 11 Abs. 1, d. | aufgehoben | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 12 Abs. 2 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | Titel 4 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 18 | Titel geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 18 Abs. 1 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 18 Abs. 2 | aufgehoben | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 18 Abs. 3 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 25 Abs. 3 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 25 Abs. 4 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 25 Abs. 5 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 31 | Titel geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 31 Abs. 1 | geändert | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 31 Abs. 2 | aufgehoben | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 33 | aufgehoben | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 34 | aufgehoben | G 2019-031 |
+| 26.06.2019 | 01.08.2019 | § 35 | aufgehoben | G 2019-031 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 544
-[^3]: G 2002 593 (SRL Nr. 541a)
-[^4]: G 2002 593 (SRL Nr. 541a)
