@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.130"
 title: "Verordnung über die Handelsmittelschule"
 lang: "rm"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/47192/rm"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/191814/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8865"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 425.130
 
 Ordinaziun davart la scola media commerziala * (OSMC)
-dals 08-11-2011 (versiun dals 01-08-2016)
+dals 08-11-2011 (versiun dals 01-08-2019)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 19 da la lescha
 davart las scolas medias en il chantun Grischun2),
@@ -72,18 +72,31 @@ Ils roms da promoziun èn:
 Deutsch, italiano); segunda lingua naziunala (tedesco, franzos, talian); terza
 lingua / englais; matematica;
 2. * ils roms dal sectur central: finanzas e contabilitad; economia e dretg;
-3. * ils roms dal sectur cumplementar: istorgia e politica; tecnica ed ambient I
-(geografia); tecnica ed ambient II (scienzas natiralas);
+3. * ils roms dal sectur cumplementar: istorgia e politica; tecnica ed ambient;
 4. * ils roms d'instrucziun supplementars infurmaziun / communicaziun /
 administraziun; parts praticas integradas (PPI); projects interdisciplinars / rom
 d'integraziun; gimnastica e sport.
 Art. 5
 Promoziun da semester
 1
-La promoziun en il proxim semester ha lieu, sche las notas dals roms da promoziun
-cuntanschan – arrundà sin ina cifra suenter il comma – ina media d'almain 4,0, sche
-la differenza da las notas insuffizientas tar la nota 4,0 na surpassa tut en tut betg la
-valur 2,0 e sch'i n'èn betg vegnidas dadas dapli che trais notas sut 4,0. *
+La promoziun en il proxim semester ha lieu, sche – il medem mument: *
+1. * en ils roms da maturitad professiunala instruids dal sectur da basa, dal sectur
+central e dal sectur cumplementar tenor l'artitgel 4 alinea 1 cifras 1–3:
+a)
+la media da tut las notas da promoziun importa almain 4,0;
+b)
+la differenza da las notas da promoziun insuffizientas tar la nota 4 na
+surpassa tut en tut betg la valur da 2,0; e
+c)
+betg dapli che duas notas da promoziun èn sut 4,0;
+2. * en tut ils roms da promoziun instruids tenor l'artitgel 4 alinea 1 cifras 1–4:
+a)
+la media da tut las notas da promoziun importa almain 4,0;
+b)
+la differenza da las notas da promoziun insuffizientas tar la nota 4 na
+surpassa tut en tut betg la valur da 2,0; e
+c)
+betg dapli che trais notas da promoziun èn sut 4,0.
 2
 Tgi che n'ademplescha betg questas premissas, vegn promovì provisoricamain.
 Suenter ina promoziun provisorica ston las cundiziuns da promoziun vegnir
@@ -93,6 +106,9 @@ semesters.
 Fin a la terminaziun da la scolaziun èsi pussaivel da repeter maximalmain ina giada
 in onn d'instrucziun. *
 
+2
+
+425.130
 3. Certificat da furmaziun scolastica
 Art. 6
 Termin dals examens
@@ -102,17 +118,14 @@ Ils examens en scrit ed a bucca han lieu avant las vacanzas da stad a la fin dal
 2
 Il departament fixescha il termin dals examens resguardond las prescripziuns da la
 confederaziun. *
-
-2
-
-425.130
 Art. 7
 Admissiun
 1
-L'admissiun pretenda la frequentaziun d'ina scola media commerziala en il chantun
-Grischun per regla durant almain ils 2 ultims onns avant la terminaziun da la part
-scolastica da la furmaziun ed almain ina promoziun provisorica en l'ultim semester
-avant ils examens finals da scola. *
+Sch'i n'è betg avant maun ina permissiun excepziunala dal departament che
+concerna la frequentaziun da la scola, pretenda l'admissiun la frequentaziun d'ina
+scola media commerziala en il chantun Grischun durant almain ils 2 ultims onns
+avant la terminaziun da la part scolastica da la furmaziun ed almain ina promoziun
+provisorica en l'ultim semester avant ils examens finals da scola. *
 Art. 8
 Integraziun da las scolas autas spezialisadas
 1
@@ -137,24 +150,34 @@ Las notas dals roms vegnan dadas tenor las suandantas disposiziuns dal dretg
 federal. *
 1. * …
 2. * …
+1bis
+La direcziun da la scola relascha in reglament davart il lavurar en moda
+interdisciplinara. Quel cuntegna ils concepts per realisar ils moduls davart il lavurar
+en moda interdisciplinara en tut ils roms sco er davart la lavur da project
+interdisciplinara che vegn terminada cun ina preschentaziun durant il praticum
+manaschial dad 1 onn. *
 2
 Diploms da lingua ch'èn renconuschids da l'uffizi federal cumpetent pon furmar ina
 part da la nota dal rom en ils roms correspundents. *
+
 3
+
+425.130
+3
+
 La nota totala per la maturitad professiunala è la media da tut las notas dals roms
 che quintan, arrundada sin ina cifra suenter il comma. *
 Art. 11
 Certificat da notas provisoric *
 1
-Il certificat da notas provisoric vegn emess da la scola media commerziala suenter
-avair absolvì ils examens finals da scola e cuntegna las notas dals roms per la
-maturitad professiunala sco er las notas da la part scolastica per l'attestat federal da
-qualificaziun, las notas d'ulteriurs roms sco er la nota per gimnastica e per sport. Ils
-diploms externs da lingua acquistads vegnan menziunads. *
+Il certificat da notas provisoric vegn emess da la scola media commerziala
+immediatamain suenter avair absolvì ils examens finals da scola e cuntegna las notas
+dals roms per la maturitad professiunala, cun excepziun da la nota per il lavurar en
+moda interdisciplinara, sco er las notas da la part scolastica per l'attestat federal da
+qualificaziun, cun excepziun da la nota per lavurs da project. La cumprova da
+cumpetenzas per parts praticas integradas (CC PPI) sco er ils diploms externs da
+lingua acquistads vegnan menziunads. *
 
-3
-
-425.130
 4. Certificat da scolaziun manaschial
 Art. 12
 Praticum
@@ -169,7 +192,8 @@ scola sustegna las emprendistas ed ils emprendists a tschertgar ina plazza da
 praticum.
 3
 Durant il praticum vegnan las emprendistas ed ils emprendists accumpagnads d'ina
-persuna d'instrucziun da la scola.
+persuna d'instrucziun da la scola ch'è er responsabla per valitar la preschentaziun da
+la lavur da project interdisciplinara durant il praticum. *
 Art. 13
 Giudicament da las prestaziuns
 1
@@ -180,18 +204,20 @@ las disposiziuns dal dretg federal. *
 3. * …
 4. * …
 2
-Las prestaziuns en quests quatter secturs vegnan valitadas tenor las disposiziuns da
-la confederaziun.
+…*
 
+4
+
+425.130
 5. Attestat federal da qualificaziun e maturitad professiunala
 Art. 14
 Attestat federal da qualificaziun
 1
-Tgi che terminescha cun success la part scolastica e la part manaschiala che vegnan
-valitadas tenor las disposiziuns da la confederaziun e ch'èn necessarias per l'attestat
-federal da qualificaziun ed ademplescha il praticum manaschial d'in onn, survegn
-l'attestat federal da qualificaziun da commerzianta/commerziant, furmaziun
-extendida. *
+Tgi che terminescha cun success la part scolastica e la part manaschiala da la
+procedura da qualificaziun, che vegnan valitadas tenor las disposiziuns da la
+confederaziun e ch'èn necessarias per l'attestat federal da qualificaziun, ed
+ademplescha il praticum manaschial d'in onn, survegn l'attestat federal da
+qualificaziun da commerzianta/commerziant, furmaziun extendida. *
 2
 En il certificat da notas per l'attestat federal da qualificaziun vegnan marcadas
 correspundentamain las notas che sa basan sin l'instrucziun per la maturitad
@@ -204,27 +230,40 @@ Normas da reussida per la maturitad professiunala *
 1
 La reussida da l'examen da maturitad professiunala sa drizza tenor las disposiziuns
 dal dretg federal. *
-4
-
-425.130
 Art. 15a *
 Cumissiuns d'examen
 1
-Suenter la terminaziun dals examens finals da scola sa raduna la cumissiun
-scolastica d'examen tenor l'artitgel 26 da l'ordinaziun davart il gimnasi sin invitaziun
-da la direcziun dals examens. Ella examinescha las notas e decida definitivamain
-davart la reussida u la nunreussida dals examens finals da scola per l'attestat federal
-da qualificaziun sco er davart la reussida da la maturitad professiunala.
+Directamain suenter la terminaziun dals examens finals da scola sa raduna la
+cumissiun scolastica d'examen tenor l'artitgel 30 da l'ordinaziun davart il gimnasi1)
+sin invitaziun da la direcziun dals examens. Ella validescha las notas dals examens
+finals da scola sco er las notas dals roms per la maturitad professiunala e la part
+scolastica da la procedura da qualificaziun per l'attestat federal da qualificaziun. *
+1bis
+Cur che la nota per la lavur da project interdisciplinara è avant maun,
+constatescha la direcziun dals examens, sche las premissas per reussir la part
+scolastica da la procedura da qualificaziun per l'attestat federal da qualificaziun e la
+maturitad professiunala èn ademplidas e communitgescha quai en scrit a las scolaras
+pertutgadas ed als scolars pertutgads. *
 2
-Suenter la terminaziun dals examens finals manaschials sa raduna la cumissiun
-cirquitala d'examen per las professiuns da commerzi. Ella examinescha las notas e
-decida – en il rom da sia regulaziun da cas da dubi – definitivamain davart la
-reussida u la nunreussida dals examens finals manaschials per l'attestat federal da
-qualificaziun sco er davart la surdada da l'attestat federal da qualificaziun.
+Suenter la terminaziun da la part manaschiala da la procedura da qualificaziun per
+l'attestat federal da qualificaziun eruescha la direcziun dals examens ils resultats da
+l'examen per las proceduras da qualificaziun da las professiuns che vegnan
+instruidas en las scolas professiunalas spezialisadas commerzialas en il chantun
+Grischun e constatescha, sche l'examen per l'attestat federal da qualificaziun vala sco
+reussì u sco betg reussì. *
 3
-Decisiuns da la cumissiun scolastica d'examen sco er da la cumissiun cirquitala
-d'examen per las professiuns da commerzi pon vegnir contestadas entaifer 10 dis tar
-il departament d'educaziun, cultura e protecziun da l'ambient.
+Las decisiuns da la direcziun dals examens sco er da la direcziun dals examens per
+las proceduras da qualificaziun da las professiuns che vegnan instruidas en las scolas
+professiunalas spezialisadas commerzialas pon vegnir contestadas tar il departament
+entaifer 10 dis. *
+
+1)
+
+DG 425.050
+
+5
+
+425.130
 Art. 16
 Repetiziun dals examens *
 1
@@ -235,28 +274,22 @@ Art. 17
 Attestat federal da qualificaziun senza maturitad professiunala
 1
 En cas d'ina nunreussida tar la maturitad professiunala vegnan las notas da la part
-scolastica midadas a norma da la confederaziun en notas per l'attestat federal da
-qualificaziun.
+scolastica midadas a norma da las prescripziuns dal dretg federal en notas per
+l'attestat federal da qualificaziun. *
 2
 Sche las disposiziuns per l'attestat federal da qualificaziun vegnan ademplidas
 suenter che las notas èn vegnidas midadas, vegn concedì l'attestat federal da
-qualificaziun, furmaziun extendida.
+qualificaziun, furmaziun extendida. *
 
 6. Disposiziuns finalas
 Art. 18
 Execuziun
 1
 L'execuziun è chaussa da l'uffizi.
-Art. 19
-Disposiziun transitorica
-1
-Per scolaras e scolars che frequentan l'onn da scola 2016/17 la terza classa da la
-scola media commerziala valan las disposiziuns vertentas da l'ordinaziun davart la
-scola media commerziala en il chantun Grischun. *
+Art. 19 *
 
-5
+…
 
-425.130
 Art. 20
 Entrada en vigur, aboliziun dal dretg vertent
 1
@@ -312,6 +345,23 @@ Conclus
 05-07-2016
 05-07-2016
 05-07-2016
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
 
 Entrada en vigur
 01-08-2011
@@ -352,6 +402,23 @@ Entrada en vigur
 01-08-2016
 01-08-2016
 01-08-2016
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
 
 Element
 relasch
@@ -392,6 +459,23 @@ Art. 16
 Art. 16 al. 1
 Art. 16 al. 2
 Art. 19 al. 1
+Art. 4 al. 1, 3.
+Art. 5 al. 1
+Art. 5 al. 1, 1.
+Art. 5 al. 1, 2.
+Art. 7 al. 1
+Art. 10 al. 1bis
+Art. 11 al. 1
+Art. 12 al. 3
+Art. 13 al. 2
+Art. 14 al. 1
+Art. 15a al. 1
+Art. 15a al. 1bis
+Art. 15a al. 2
+Art. 15a al. 3
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 19
 
 Modificaziun
 emprima versiun
@@ -432,6 +516,23 @@ midada dal titel
 midada
 aboliziun
 midada
+midada
+midada
+integraziun
+integraziun
+midada
+integraziun
+midada
+midada
+aboliziun
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+aboliziun
 
 Publicaziun en la CUL
 2016-016
@@ -471,6 +572,23 @@ Publicaziun en la CUL
 2016-016
 2016-016
 2016-016
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
+2019-009
 
 7
 
@@ -485,10 +603,15 @@ Art. 3 al. 1
 Art. 4 al. 1, 1.
 Art. 4 al. 1, 2.
 Art. 4 al. 1, 3.
+Art. 4 al. 1, 3.
 Art. 4 al. 1, 4.
 Art. 5 al. 1
+Art. 5 al. 1
+Art. 5 al. 1, 1.
+Art. 5 al. 1, 2.
 Art. 5 al. 3
 Art. 6 al. 2
+Art. 7 al. 1
 Art. 7 al. 1
 Art. 9 al. 1
 Art. 9 al. 2
@@ -497,24 +620,36 @@ Art. 10
 Art. 10 al. 1
 Art. 10 al. 1, 1.
 Art. 10 al. 1, 2.
+Art. 10 al. 1bis
 Art. 10 al. 2
 Art. 10 al. 3
 Art. 11
 Art. 11 al. 1
+Art. 11 al. 1
+Art. 12 al. 3
 Art. 13 al. 1
 Art. 13 al. 1, 1.
 Art. 13 al. 1, 2.
 Art. 13 al. 1, 3.
 Art. 13 al. 1, 4.
+Art. 13 al. 2
+Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 2
 Art. 14 al. 3
 Art. 15
 Art. 15 al. 1
 Art. 15a
+Art. 15a al. 1
+Art. 15a al. 1bis
+Art. 15a al. 2
+Art. 15a al. 3
 Art. 16
 Art. 16 al. 1
 Art. 16 al. 2
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 19
 Art. 19 al. 1
 
 8
@@ -527,6 +662,16 @@ Conclus
 05-07-2016
 05-07-2016
 05-07-2016
+25-06-2019
+05-07-2016
+05-07-2016
+25-06-2019
+25-06-2019
+25-06-2019
+05-07-2016
+05-07-2016
+05-07-2016
+25-06-2019
 05-07-2016
 05-07-2016
 05-07-2016
@@ -534,29 +679,36 @@ Conclus
 05-07-2016
 05-07-2016
 05-07-2016
+25-06-2019
+05-07-2016
+05-07-2016
+05-07-2016
+05-07-2016
+25-06-2019
+25-06-2019
 05-07-2016
 05-07-2016
 05-07-2016
 05-07-2016
 05-07-2016
+25-06-2019
+05-07-2016
+25-06-2019
 05-07-2016
 05-07-2016
 05-07-2016
 05-07-2016
 05-07-2016
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
 05-07-2016
 05-07-2016
 05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
+25-06-2019
+25-06-2019
+25-06-2019
 05-07-2016
 
 Entrada en vigur
@@ -567,6 +719,16 @@ Entrada en vigur
 01-08-2016
 01-08-2016
 01-08-2016
+01-08-2019
+01-08-2016
+01-08-2016
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2019
 01-08-2016
 01-08-2016
 01-08-2016
@@ -574,29 +736,36 @@ Entrada en vigur
 01-08-2016
 01-08-2016
 01-08-2016
+01-08-2019
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2016
+01-08-2019
+01-08-2019
 01-08-2016
 01-08-2016
 01-08-2016
 01-08-2016
 01-08-2016
+01-08-2019
+01-08-2016
+01-08-2019
 01-08-2016
 01-08-2016
 01-08-2016
 01-08-2016
 01-08-2016
+01-08-2019
+01-08-2019
+01-08-2019
+01-08-2019
 01-08-2016
 01-08-2016
 01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
+01-08-2019
+01-08-2019
+01-08-2019
 01-08-2016
 
 Modificaziun
@@ -607,9 +776,14 @@ midada
 midada
 midada
 midada
-integraziun
 midada
 integraziun
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada
 midada
 midada
 midada
@@ -619,22 +793,34 @@ midada dal titel
 midada
 aboliziun
 aboliziun
+integraziun
 midada
 integraziun
 midada dal titel
 midada
 midada
+midada
+midada
 aboliziun
 aboliziun
 aboliziun
 aboliziun
+aboliziun
+midada
 midada
 integraziun
 integraziun
 midada dal titel
 midada
 integraziun
+midada
+integraziun
+midada
+midada
 midada dal titel
+midada
+aboliziun
+midada
 midada
 aboliziun
 midada
@@ -646,6 +832,16 @@ Publicaziun en la CUL
 2016-016
 2016-016
 2016-016
+2019-009
+2016-016
+2016-016
+2019-009
+2019-009
+2019-009
+2016-016
+2016-016
+2016-016
+2019-009
 2016-016
 2016-016
 2016-016
@@ -653,27 +849,34 @@ Publicaziun en la CUL
 2016-016
 2016-016
 2016-016
+2019-009
+2016-016
+2016-016
+2016-016
+2016-016
+2019-009
+2019-009
 2016-016
 2016-016
 2016-016
 2016-016
 2016-016
+2019-009
+2016-016
+2019-009
 2016-016
 2016-016
 2016-016
 2016-016
 2016-016
+2019-009
+2019-009
+2019-009
+2019-009
 2016-016
 2016-016
 2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
+2019-009
+2019-009
+2019-009
 2016-016
