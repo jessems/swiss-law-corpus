@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.1/versions/2480/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.1/versions/2780/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 09.04.1998 (Stand 01.01.2019)
+vom 09.04.1998 (Stand 01.08.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -81,7 +81,7 @@ als Gesetz:[^4]
 - a)\* 130 Prozent der einfachen Steuer von den festen Zuschlägen zu den Gewinn- und Kapitalsteuern;
 - b) 120 Prozent der einfachen Steuer von den festen Zuschlägen zu den Grundstückgewinnsteuern.
 
-<sup>2</sup> Führt der katholische Konfessionsteil in St.Gallen eine Sekundar- oder Realschule, erhält er einen angemessenen Anteil an den der politischen Gemeinde St.Gallen zukommenden Gemeindeanteilen.
+<sup>2</sup> …\*
 
 ###### Art. 9 c) Ausgleichsbeiträge an Kirchgemeinden
 
@@ -2621,19 +2621,25 @@ c) ...
 
 <sup>1</sup> Für die Beurteilung von Straftaten, die in Steuerperioden vor dem 1. Januar 2017 begangen wurden, ist das neue Recht anwendbar, wenn dieses milder ist als das in jenen Steuerperioden geltende Recht.
 
-**Übergangsbestimmung des III. Nachtrags vom 28. September 2008**[^58]
+###### Art. 323\* Übergangsbestimmung des XV. Nachtrags vom 24. April 2019[^58]
+
+<sup>1</sup> Wurden juristische Personen nach Art. 92 oder Art. 93 dieses Erlasses in der Fassung vor Vollzugsbeginn dieses Nachtrags besteuert, werden die bei Vollzugsbeginn dieses Nachtrags bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Fall ihrer Realisierung innert den nächsten fünf Jahren gesondert besteuert. Die einfache Steuer beträgt 0,5 Prozent.
+
+<sup>2</sup> Die Höhe der bei Vollzugsbeginn dieses Nachtrags von der juristischen Person geltend gemachten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts ist von der Veranlagungsbehörde durch Verfügung festzusetzen.
+
+**Übergangsbestimmung des III. Nachtrags vom 28. September 2008**[^59]
 
 II.
 
 Verluste gelten nach Art. 86 Abs. 1 dieses Erlasses als berücksichtigt, wenn für eine Steuerperiode die Minimalsteuer nach Art. 100 dieses Erlasses nach bisherigem Recht entrichtet wurde.
 
-**Übergangsbestimmung des VI. Nachtrags vom 28. Juli 2009**[^59]
+**Übergangsbestimmung des VI. Nachtrags vom 28. Juli 2009**[^60]
 
 III.
 
 Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, wird Art. 203bis dieses Erlasses nicht angewendet.
 
-**Übergangsbestimmung des VIII. Nachtrags vom 27. November 2011**[^60]
+**Übergangsbestimmung des VIII. Nachtrags vom 27. November 2011**[^61]
 
 III.
 
@@ -2656,6 +2662,7 @@ nGS 33–116
 | Art. 7 | geändert | 43–159 | 28.09.2008 | *keine Angabe* |
 | Art. 8 | geändert | 44–119 | 28.07.2009 | *keine Angabe* |
 | Art. 8, Abs. 1, a) | geändert | 44–119 | 01.01.2010 | *keine Angabe* |
+| Art. 8, Abs. 2 | aufgehoben | 2018-073 | 14.08.2018 | 01.08.2019 |
 | Art. 9, Abs. 1 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 9, Abs. 2 | geändert | 2015-089 | 04.08.2015 | 01.01.2016 |
 | Art. 9, Abs. 2 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
@@ -2912,6 +2919,7 @@ nGS 33–116
 | Art. 320 | eingefügt | 2014-074 | 05.08.2014 | 01.01.2015 |
 | Art. 321 | eingefügt | 2015-089 | 04.08.2015 | 01.01.2016 |
 | Art. 322 | eingefügt | 2018-073 | 14.08.2018 | 01.01.2019 |
+| Art. 323 | eingefügt | 2019-042 | 24.04.2019 | 19.05.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -3145,6 +3153,7 @@ nGS 33–116
 | 14.08.2018 | 01.01.2019 | Art. 3, Abs. 1 | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 6, Abs. 2, a) | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 6, Abs. 2, b) | geändert | 2018-062 |
+| 14.08.2018 | 01.08.2019 | Art. 8, Abs. 2 | aufgehoben | 2018-073 |
 | 14.08.2018 | 01.01.2019 | Art. 9, Abs. 1 | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 9, Abs. 2 | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 14, Abs. 1, b) | geändert | 2018-073 |
@@ -3184,6 +3193,7 @@ nGS 33–116
 | 14.08.2018 | 01.01.2019 | Art. 275, Abs. 1 | geändert | 2018-073 |
 | 14.08.2018 | 01.01.2019 | Art. 275, Abs. 2 | geändert | 2018-073 |
 | 14.08.2018 | 01.01.2019 | Art. 322 | eingefügt | 2018-073 |
+| 24.04.2019 | 19.05.2019 | Art. 323 | eingefügt | 2019-042 |
 
 [^1]: ABl 1997, 937.
 [^2]: ABl 1997, 1405.
@@ -3242,6 +3252,7 @@ nGS 33–116
 [^55]: nGS 41–18 (sGS 811.110).
 [^56]: nGS 2014-074.
 [^57]: nGS 2015-089.
-[^58]: nGS 43–159.
-[^59]: nGS 44–119.
-[^60]: nGS 47–24.
+[^58]: nGS 2019-042.
+[^59]: nGS 43–159.
+[^60]: nGS 44–119.
+[^61]: nGS 47–24.
