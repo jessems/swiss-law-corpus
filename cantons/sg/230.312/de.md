@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "230.312"
 title: "Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen"
 lang: "de"
-version: "2007-10-26"
-source: "https://www.lexfind.ch/tolv/238198/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/262849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16799"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Gesetzessammlung des Kantons St.Gallen
 
 Reglement
 über die Anerkennung der Abschlüsse von Fachmittelschulen
-vom 12. Juni 2003 (Stand 26. Oktober 2007)
+vom 25. Oktober 2018 (Stand 1. August 2019)
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
-gestützt auf die Art. 2, 4 und 6 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (Diplomvereinbarung) und auf das EDK-Statut vom 2. März 1995,
+gestützt auf die Art. 2, 4 und 6 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (Diplomanerkennungsvereinbarung) und auf das EDK-Statut vom 3. März 2005,
 beschliesst:1
 
 I. Allgemeine Bestimmungen
@@ -37,56 +37,103 @@ Art. 2
 
 Fachmittelschulen
 
-Fachmittelschulen im Sinne dieses Reglements sind Vollzeitschulen der Sekundarstufe II, die:
-a) eine vertiefte Allgemeinbildung vermitteln;
-b) die Persönlichkeitsentwicklung durch Stärkung von Sozial- und Selbstkompetenz fördern;
-c) berufsfeldbezogene Fächer anbieten;
-d) den Berufsentscheid unterstützen;
-e) auf Studiengänge im nichtuniversitären Tertiärbereich vorbereiten;
-f) einen Fachmittelschulausweis und ein Fachmaturitätszeugnis mit Ausrichtung auf ein bestimmtes Berufsfeld beziehungsweise mit Ausrichtung auf bestimmte Studiengänge im nichtuniversitären Tertiärbereich verleihen.
+Fachmittelschulen im Sinne dieses Reglements sind allgemeinbildende Vollzeitschulen der Sekundarstufe II, die Fachmittelschulausweise und gegebenenfalls
+Fachmaturitätszeugnisse mit Ausrichtung auf bestimmte Berufsfelder verleihen.
 1
-
-1
-
-in Vollzug ab 1. August 2004
-
-nGS 43–117
-
-230.312
-Die Studiengänge an Fachmittelschulen können sich insbesondere auf Berufsfelder oder Studiengänge in den Bereichen Gesundheit, Soziales, Pädagogik, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst,
-Musik und Theater sowie Angewandte Psychologie beziehen.
-2
 
 Fachmittelschulen im Sinne dieses Reglements können auch kantonale oder
-kantonal anerkannte Vollzeit- oder Teilzeitschulen für Erwachsene sein.2
-3
+kantonal anerkannte Vollzeit- oder Teilzeitschulen für Erwachsene sein.
+2
 
 Art. 3
+
+Berufsfelder
+
+Die Berufsfelder an Fachmittelschulen umfassen die Bereiche:
+a) Gesundheit bzw. Gesundheit/Naturwissenschaften;
+b) Soziale Arbeit;
+c) Pädagogik;
+d) Kommunikation und Information;
+e) Gestaltung und Kunst sowie
+f) Musik und/oder Theater.
+1
+
+1
+
+In Vollzug ab 1. August 2019.
+
+nGS 2026-031
+
+230.312
+Die Kombination von maximal zwei Berufsfeldern ist möglich. Die Ausbildung
+bis zum Fachmittelschulausweis hat in diesem Fall beide Berufsfelder abzudecken.
+2
+
+Die Kantone entscheiden über das Angebot an den Fachmittelschulen in ihrer
+Trägerschaft.
+3
+
+Art. 4
+
+Wechsel des gewählten Berufsfeldes
+
+Der Wechsel des Berufsfeldes während der Ausbildung ist nach Massgabe der Bestimmungen der Trägerkantone möglich. Dies gilt auch für den Wechsel des
+Berufsfeldes nach Erhalt des Fachmittelschulausweises im Hinblick auf das Absolvieren der Fachmaturität in einem anderen Berufsfeld.
+1
+
+Für die weitere Ausbildung vorausgesetzte, fehlende Kompetenzen sind in jedem
+Fall zu kompensieren beziehungsweise zu erwerben.
+2
+
+Art. 5
 
 Wirkung der Anerkennung
 
 Der Abschluss an einer Fachmittelschule öffnet:
 a) mit dem Fachmittelschulausweis den Zugang zu bestimmten Höheren Fachschulen;
-b) mit dem Fachmaturitätszeugnis den Zugang zu bestimmten Fachhochschulstudiengängen; und
-c) erweitert durch ergänzende Allgemeinbildung den Zugang zu Pädagogischen
-Hochschulstudiengängen.
+b) mit dem Fachmaturitätszeugnis den Zugang zu bestimmten Fachhochschulstudiengängen und
+c) mit dem Fachmaturitätszeugnis Pädagogik die Zulassung zu bestimmten
+Pädagogischen Hochschulstudiengängen.
 1
 
-II. Anerkennnungsvoraussetzungen
+II. Anerkennungsvoraussetzungen
 1. Ausbildung
-Art. 4
+Art. 6
 
 (2.)
 (2.1.)
 
-Ziel der Ausbildung3
+Ziel der Ausbildung
 
 Der Bildungsauftrag der Fachmittelschulen beinhaltet im Wesentlichen die Vermittlung einer vertieften Allgemeinbildung, die Einführung in eines oder zwei
 Berufsfelder sowie die Förderung von Selbst- und Sozialkompetenz im Hinblick
 auf den Erwerb eines Fachmittelschulausweises oder eines Fachmaturitätszeugnisses für den Zugang zu tertiären Berufsbildungen.
 1
 
-Art. 5
+Wer einen Fachmittelschulausweis erworben hat, ist durch die ihr oder ihm vermittelte, vertiefte Allgemeinbildung sowie die geförderte Selbst- und Sozialkompetenz insbesondere befähigt, in einem weiteren Schritt:
+a) Berufsbildungen an höheren Fachschulen zu besuchen, die eine vertiefte Allgemeinbildung und persönliche Reife voraussetzen und über einen FMS-Ausweis zugänglich sind;
+2
+
+2
+
+230.312
+b) ein Fachmaturitätszeugnis als Voraussetzung für die Zulassung zu Fachhochschulen beziehungsweise Pädagogischen Hochschulen zu erlangen.
+Ziel der Fachmaturität ist es, die während der Ausbildung zum Fachmittelschulausweis erworbenen Kenntnisse, die soziale Kompetenz und die Persönlichkeitsbildung im Rahmen von zusätzlichen Leistungen weiter zu entwickeln, und dabei
+insbesondere:
+a) eine vertiefte Vorstellung von der Arbeitswelt des gewählten Berufsfeldes zu
+erhalten;
+b) grundlegende Kenntnisse und praktische Erfahrungen im Umgang mit Menschen und Themen zu erwerben;
+c) Erfahrungen mit alltäglichen, fächerübergreifenden Fragestellungen bezüglich
+Organisation, Administration und Teamarbeit zu sammeln;
+d) im Umgang mit anspruchsvollen und komplexen Situationen zu wachsen und
+sich selbst in solchen Situationen kennenzulernen;
+e) Verbindungen zwischen den erlangten theoretischen Kenntnissen und in der
+Praxis beobachteten Situationen herzustellen und
+f) bei der Fachmaturität Pädagogik die allgemeinbildenden Fächer, die für die
+weiterführende pädagogische Ausbildung relevant sind, zu vertiefen.
+3
+
+Art. 7
 
 Lehrpläne
 
@@ -94,93 +141,109 @@ Die Ausbildung richtet sich nach einem vom Kanton erlassenen oder genehmigten Le
 1
 
 Der Lehrplan stützt sich auf den Rahmenlehrplan der EDK für Fachmittelschulen
-und umfasst die Fächer der Lernbereiche im Rahmen der Allgemeinbildung und
-die Fächer der Berufsfelder.
+und umfasst die Fächer der Lernbereiche im Rahmen der Allgemeinbildung im
+Umfang von mindestens 50 Prozent sowie die Fächer der Berufsfelder im Umfang
+von mindestens 20 Prozent.
 2
 
-2
+Bei der Festlegung der Grundsätze für das ausserschulische Praktikum beziehungsweise für spezifische Leistungen im gewählten Berufsfeld im Sinne von
+Art. 10 müssen die Anforderungen der tertiären Ausbildungsinstitutionen berücksichtigt werden.
 3
 
-2
-
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-
-230.312
-Er berücksichtigt bei der Festlegung der Bestimmungen für ausgewiesene Praktika im gewählten Berufsfeld beziehungsweise für praktische individuelle Leistungen im Sinne von Art. 17 die Anforderungen der tertiären Ausbildungsinstitutionen.
-3
-
-Art. 6
+Art. 8
 
 Allgemeinbildung
 
-In den vier Lernbereichen Sprachen und Kommunikation, Mathematik und Naturwissenschaften, Sozialwissenschaften sowie Musische Aktivitäten und Sport
-wird mit dem Ziel des Erwerbs einer für die Höheren Fachschulen, Fachhochschulen oder Pädagogischen Hochschulen notwendigen Studierfähigkeit eine vertiefte
-Allgemeinbildung vermittelt.
+In den fünf Lernbereichen:
+a) Sprachen;
+b) Mathematik, Naturwissenschaften, Informatik;
+c) Geistes- und Sozialwissenschaften;
+d) Musische Fächer;
 1
 
+3
+
+230.312
+e) Sport
+wird mit dem Ziel des Erwerbs einer für die Höheren Fachschulen, Fachhochschulen oder Pädagogischen Hochschulen notwendigen Studierfähigkeit eine vertiefte
+Allgemeinbildung vermittelt.
 Jedem der Lernbereiche werden bestimmte Grundlagenfächer zugeordnet, die je
 nach Fach während einem, zwei oder drei Jahren besucht werden.
 2
 
-Art. 7
+Art. 9
 
 Berufsfeldbezogener Unterricht
 
-Der berufsfeldbezogene Unterricht ermöglicht eine Auseinandersetzung mit allgemeinen Gegebenheiten der Berufssituation. Er sensibilisiert für berufsspezifische
-Fragestellungen und ermöglicht erste konkrete Erfahrungen mit der beruflichen
-Tätigkeit.
+Der berufsfeldbezogene Unterricht vermittelt die für das Berufsfeld notwendigen
+Kenntnisse und ermöglicht eine Auseinandersetzung mit allgemeinen Gegebenheiten der Berufssituation. Er sensibilisiert für berufsspezifische Fragestellungen
+und ermöglicht erste konkrete Erfahrungen mit der beruflichen Tätigkeit.
 1
 
-Das berufsfeldbezogene Unterrichtsangebot beinhaltet zur Hauptsache zielgerichtete Wahlangebote, für die sich die Schülerinnen und Schüler je nach gewähltem Berufsfeld zu entscheiden haben.
+Das berufsfeldbezogene Unterrichtsangebot beinhaltet zur Hauptsache auf den
+Beruf ausgerichtete Angebote, welche die Schülerinnen und Schüler je nach
+gewähltem Berufsfeld zu absolvieren haben.
 2
 
-Art. 8
+Art. 10
 
-Praktikum
+Praktika oder ausgewiesene spezifische Leistungen
 
-Obligatorischer Bestandteil der Ausbildung an Fachmittelschulen ist ein betreutes ausserschulisches Praktikum von mindestens 2 Wochen, welches der Stärkung
-der Sozial- und Selbstkompetenz dient und als Orientierungspraktikum vor der
-Berufswahl den Entscheid für ein bestimmtes Berufsfeld unterstützen kann.
+Obligatorischer Bestandteil der Ausbildung zum Fachmittelschulausweis ist ein
+betreutes ausserschulisches Praktikum von mindestens zwei Wochen, welches der
+Stärkung der Sozial- und Selbstkompetenz dient und als Orientierungspraktikum
+vor der Berufswahl den Entscheid für ein bestimmtes Berufsfeld unterstützen
+kann.
 1
 
-Für den Erwerb der Fachmaturität kommen ausgewiesene Praktika im gewählten
-Berufsfeld von mindestens 12 und höchstens 40 Wochen Dauer oder ausgewiesene
-praktische Leistungen von mindestens 120 Lektionen Dauer hinzu.
+Für den Erwerb der Fachmaturität kommen unter Vorbehalt der Voraussetzungen für den Erwerb der Fachmaturität Pädagogik ausgewiesene Praktika im
+gewählten Berufsfeld von mindestens 24 und höchstens 40 Wochen Dauer oder
+ausgewiesene spezifische Leistungen von mindestens 120 Lektionen Dauer hinzu.
 2
 
-3
-
-230.312
 2. Dauer der Fachmittelschule, Qualifikation der Lehrpersonen,
 Unterrichtsgestaltung und Infrastruktur
-Art. 9
+Art. 11
 
 (2.2.)
 
-Dauer der Ausbildung4
+Dauer der Ausbildung
 
 Die Ausbildung an Fachmittelschulen schliesst in der Regel an die obligatorische
 Schulzeit an und dauert bis zum Erwerb des Fachmittelschulausweises drei Jahre.
 1
 
+Der Erwerb des Fachmaturitätszeugnisses erfolgt in der Regel unmittelbar nach
+Erhalt des Fachmittelschulausweises. In begründeten Fällen kann ein zeitlicher
+Unterbruch von höchstens drei Jahren nach Erhalt des Fachmittelschulausweises
+akzeptiert werden.
 2
 
-Für den Erwerb des Fachmaturitätszeugnisses ist Art. 17 anwendbar.
+4
 
-Art. 10
+230.312
+Art. 12
 
 Qualifikation der Lehrpersonen
 
-Der Unterricht ist von Lehrpersonen zu erteilen, die das Diplom für das Höhere
-Lehramt oder eine andere, fachlich und pädagogisch gleichwertige Ausbildung abgeschlossen haben.
+Der Unterricht ist von Lehrpersonen zu erteilen, die:
+a) über ein Lehrdiplom für Maturitätsschulen oder
+b) über ein Lehrdiplom für Berufsmaturitätsschulen mit Masterabschluss im zu
+unterrichtenden Fach oder
+c) über eine andere, fachlich und pädagogisch gleichwertige Ausbildung
+verfügen.
 1
 
+Die Kantone, die einen Antrag auf Anerkennung von zweisprachigen Abschlüssen einreichen, gewährleisten, dass die sprachliche und didaktische Qualifikation
+der dabei beteiligten Lehrkräfte den Anforderungen des Immersionsunterrichts
+genügt.
 2
+
+3
 
 Die Schulen fördern die Weiterbildung ihrer Lehrkräfte.
 
-Art. 11
+Art. 13
 
 Unterrichtsgestaltung und Infrastruktur
 
@@ -188,8 +251,50 @@ Die Schulen gestalten im Rahmen der Qualitätssicherung den Unterricht, die
 Arbeitsformen und die Infrastruktur im Hinblick auf das zu erreichende Ausbildungsziel.
 1
 
+Art. 14
+
+Zweisprachige Abschlüsse
+
+Die Kantone können unter Berücksichtigung der im vorliegenden Reglement definierten Mindestanforderungen Ausbildungsgänge anbieten, die zu einem zweisprachigen Abschluss führen.
+1
+
+Als Immersionssprache ist eine schweizerische Landessprache oder Englisch anzubieten.
+2
+
+Für den Unterricht im Rahmen eines Angebots zum zweisprachigen Fachmittelschulausweis gelten folgende Grundsätze:
+a) neben dem Unterricht in den Sprachen sind mindestens zwei im Fachmittelschulausweis benotete Fächer in der zweiten Sprache zu unterrichten und zu
+bewerten (Immersionsunterricht);
+b) die minimale Stundenzahl für den Immersionsunterricht nach Bst. a beträgt
+600 Stunden;
+c) die maximale Gesamt-Stundenzahl für den Immersionsunterricht darf die
+Hälfte der gesamten Stundendotation nicht überschreiten;
+d) mindestens zwei im Fachmittelschulausweis benotete Fächer, davon mindestens eines des Lernbereichs Geistes- und Sozialwissenschaften, werden in der
+zweiten Sprache geprüft.
+3
+
+5
+
+230.312
+Der Immersionsunterricht nach Abs. 3 kann ganz oder teilweise an einer schweizerischen Fachmittelschule im Zielsprachgebiet absolviert werden. Der entsprechende Aufenthalt muss von mindestens drei Wochen Dauer sein und kann bei
+der Berechnung der Gesamt-Stundenzahl mit maximal 30 Lektionen pro Woche
+angerechnet werden.
+4
+
+Für Angebote zu zweisprachigen Fachmaturitätszeugnissen gelten folgende
+Grundsätze:
+a) Voraussetzung für die Aufnahme in ein Angebot zu einer zweisprachigen
+Fachmaturität ist ein zweisprachiger Fachmittelschulausweis oder der Nachweis des Niveaus B2 in der Zielsprache;
+b) die minimale Stundenzahl für die Tätigkeit oder den Unterricht in der Immersionssprache beträgt 200 Stunden;
+c) die Fachmaturitätsarbeit wird mit 100 Immersionsstunden berechnet, sofern
+sie in der Immersionssprache verfasst ist oder mit 20 Immersionsstunden, sofern sie in der Erstsprache verfasst ist, aber in der Immersionssprache mündlich präsentiert wird;
+d) ein berufsspezifisches Praktikum in der Immersionssprache kann mit höchstens 42 Stunden pro Woche berechnet werden.
+5
+
+In den vom Immersionsunterricht betroffenen Fächern muss das Ausbildungsniveau hinsichtlich der Bildungsziele, der Ausbildungsinhalte und der Bewertungskriterien aufrechterhalten werden.
+6
+
 3. Fachmittelschulausweis und Fachmaturitätszeugnis
-Art. 12
+Art. 15
 
 (2.3.)
 
@@ -200,52 +305,33 @@ die Erteilung des Fachmittelschulausweises und des Fachmaturitätszeugnisses sow
 1
 
 A. Fachmittelschulausweis
-Art. 13
+Art. 16
 
-(1.3.1.)
+(2.3.1.)
 
 Abschluss mit Fachmittelschulausweis
 
-Der Abschluss mit Fachmittelschulausweis umfasst mindestens 9 Noten, nämlich
-in:
+Der Abschluss mit Fachmittelschulausweis umfasst mindestens neun Noten,
+nämlich in:
 a) einer ersten Landessprache;
 b) einer zweiten Landessprache;
 c) einer dritten Sprache;
 d) Mathematik;
 1
 
-4
-
-4
-
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
+6
 
 230.312
 e)
 
-je einem Fach oder integrierten Fach aus den drei Lernbereichen Naturwissenschaften, Sozialwissenschaften sowie Musische Aktivitäten und Sport;
-f) einem berufsfeldbzogenen Fach gemäss gewähltem Berufsfeld, welches nicht
-identisch ist mit den Fächern nach Unterabsatz a bis e und
-g) einer selbstständigen Arbeit.
-In den Fächern, in welchen eine Abschlussprüfung abgelegt wird, entspricht die
-Note dem arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote. In allen
-andern Fächern entspricht sie der Erfahrungsnote. Die Erfahrungsnote ergibt sich
-aus dem arithmetischen Mittel der Zeugnisnoten des letzten Jahres, in welchem
-das jeweilige Fach unterrichtet worden ist.
-2
-
-Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig:
-a) der Durchschnitt aus allen Fachnoten mindestens 4,0 erreicht;
-b) höchstens drei Fachnoten ungenügend sind und
-c) die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0
-Punkte beträgt.
-3
-
-Erfolgt die Leistungsbewertung nicht in Form von Noten, sondern in anderen
-schriftlichen Beurteilungsformen, sind die vorstehenden Bestimmungen sinngemäss anzuwenden.
-4
-
-Art. 14
+einem weiteren Fach oder integrierten Fach aus dem Lernbereich Mathematik, Naturwissenschaften, Informatik;
+f) einem Fach oder integrierten Fach aus dem Lernbereich Geistes- und Sozialwissenschaften;
+g) einem Fach oder integrierten Fach aus den beiden Lernbereichen Musische
+Fächer und Sport;
+h) einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht
+identisch ist mit den Fächern nach Bst. a bis g, und
+i) einer selbstständigen Arbeit.
+Art. 17
 
 Selbstständige Arbeit
 
@@ -256,234 +342,231 @@ Das Verfassen der selbstständigen Arbeit und die Präsentation erfolgen innerha
 eines klar definierten Zeitraums und werden von einer oder mehreren Lehrpersonen begleitet.
 2
 
-Art. 15
+Art. 18
 
 Abschlussprüfung
 
-Geprüft werden mindestens 6 Fächer, nämlich:
+Geprüft werden mindestens sechs Fächer, nämlich:
 a) eine erste Landessprache;
-b) eine Fremdsprache;
-c) Mathematik und
-d) drei Fächer aus den vier Lernbereichen Sprachen, Naturwissenschaften, Gesellschaftswissenschaften sowie Musische Aktivitäten und Sport.
+b) eine zweite Landes- oder eine Fremdsprache;
+c) Mathematik;
+d) ein berufsfeldbezogenes Fach sowie
+e) zwei weitere Fächer, wovon eines ein weiteres berufsfeldbezogenes Fach sein
+kann.
 1
 
-Mindestens eines und höchstens zwei der Fächer nach Abs. 1 Bst. d müssen
-berufsfeldbezogene Fächer sein.
+Die Prüfung wird in der ersten Landessprache und einer Fremdsprache schriftlich und mündlich, in Mathematik mindestens schriftlich, in den übrigen Fächern
+mindestens schriftlich oder mündlich oder praktisch durchgeführt.
 2
 
-5
+Art. 19
+
+Bewertung
+
+In den Fächern, in welchen eine Abschlussprüfung abgelegt wird, entspricht die
+Note dem arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote. In allen
+anderen Fächern entspricht sie der Erfahrungsnote.
+1
+
+Die Erfahrungsnote ergibt sich aufgrund der Leistungen des letzten Jahres, in
+welchem das jeweilige Fach unterrichtet worden ist.
+2
+
+7
 
 230.312
-Die Prüfung wird in der ersten Landessprache und einer Fremdsprache schriftlich und mündlich, in Mathematik schriftlich, in den übrigen Fächern schriftlich
-oder mündlich oder praktisch durchgeführt.
+Die Prüfungsnote entspricht der Note der Abschlussprüfung; in Fächern, in denen die Abschlussprüfung aus mehreren Teilen besteht, ergibt sich die Prüfungsnote aus dem arithmetischen Mittel der Teilnoten.
 3
 
-Art. 16
+Im Fachmittelschulausweis werden die Leistungen in den Fächern nach Art. 16 in
+ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten
+unter 4 stehen für ungenügende Leistungen.
+4
+
+Art. 20
+
+Anrechnung bereits erbrachter Lernleistungen in den Ausbildungen an
+Fachmittelschulen für Erwachsene
+
+Wer in einem Fach über die erforderlichen Kenntnisse und Fähigkeiten verfügt,
+kann sowohl vom entsprechenden Unterricht wie auch von den entsprechenden
+Abschlussprüfungen dispensiert werden. In diesen Fällen wird im Semesterzeugnis
+der Vermerk «dispensiert», im Fachmittelschulausweis der Vermerk «erfüllt»
+angebracht.
+1
+
+Art. 21
+
+Bestehen des Abschlusses
+
+Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig:
+a) der Durchschnitt aus allen Fachnoten mindestens 4,0 erreicht;
+b) höchstens drei Fachnoten ungenügend sind und
+c) die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0
+Punkte beträgt.
+1
+
+An Fachmittelschulen für Erwachsene werden die Vermerke nach Art. 20 für die
+Erteilung des Fachmittelschulausweises nicht mitberechnet.
+2
+
+Art. 22
 
 Fachmittelschulausweis
 
 Der Fachmittelschulausweis enthält:
 a) die Bezeichnung der Schule und des Sitzkantons der Schule;
 b) die persönlichen Angaben der Absolventin oder des Absolventen;
-c) den Vermerk gesamtschweizerisch anerkannter Fachmittelschulausweis;
-d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
-f) das Thema und die Bewertung der selbstständigen Arbeit;
-g) die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
+c) den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»;
+d) die Bezeichnung des Berufsfeldes beziehungsweise der Berufsfelder;
+e) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
+f) die Bestätigung und Bewertung der berufsfeldbezogenen Fächer;
+g) das Thema und die Bewertung der selbstständigen Arbeit;
+h) gegebenenfalls einen Hinweis auf die Zweisprachigkeit des Ausweises mit Angabe der zweiten Sprache und der Fächer;
+i) die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
 sowie
-h) den Ort und das Datum.
+j) den Ort und das Datum.
 1
 
-B. Fachmaturität
-Art. 17
+8
+
+230.312
+B. Fachmaturitätszeugnis
+Art. 23
 
 (2.3.2.)
 
-Abschluss mit Fachmaturität5
+Abschluss mit Fachmaturitätszeugnis
 
-Das Fachmaturitätszeugnis umfasst:
+Der Abschluss mit Fachmaturitätszeugnis umfasst:
 a) den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld;
-b) die zusätzlichen Leistungen im gewählten Berufsfeld nach den Art. 17bis bis
-17octies und
+b) die zusätzlichen Leistungen im gewählten Berufsfeld nach Art. 24 und
 c) eine eigenständige Fachmaturitätsarbeit im gewählten Berufsfeld in Form einer spezifischen Arbeit aus dem Bereich der zusätzlichen Leistungen, die
 schriftlich oder praktisch vorzulegen und schriftlich oder mündlich zu verteidigen ist.
 1
 
-Die zusätzlichen Leistungen zum Fachmittelschulausweis nach Abs. 1 sind nicht
-Teil der dreijährigen Ausbildung; für die Berufsfelder Musik, Theater und Kunst
-(Gestaltung und Bildende Kunst) ist bei Vorliegen einer ausserordentlichen künstlerischen Begabung eine abweichende Regelung zulässig. Zusatzleistungen müssen
-nachweisbar und nachvollziehbar sein, die Begleitung und Validierung dieser Leistungen obliegt den Fachmittelschulen in Zusammenarbeit mit den Fachhochschulen und den Praktikumsverantwortlichen.
+Die zusätzlichen Leistungen zum Fachmittelschulausweis nach Abs. 1 Bst. b sind
+nicht Teil der dreijährigen Ausbildung; für die Berufsfelder Gestaltung und Kunst
+sowie Musik und Theater ist bei Vorliegen einer ausserordentlichen künstlerischen
+Begabung eine abweichende Regelung zulässig.
 2
 
-Die Ziele der zusätzlichen Leistungen nach Abs. 1 Bst. b, deren Dauer, Struktur
-und Organisation kann der Vorstand der EDK für jedes Berufsfeld in Richtlinien
-festlegen.
+Zusätzliche Leistungen müssen nachweisbar und nachvollziehbar sein; die Begleitung und Validierung dieser Leistungen obliegt der Trägerschaft der Fachmittelschulen in Zusammenarbeit mit den für die zusätzlichen Leistungen zuständigen Institutionen.
 3
 
-5
+Art. 24
 
-6
+Zusätzliche Leistungen für die Fachmaturität
 
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
+Die zusätzlichen Leistungen in den Berufsfeldern Gesundheit beziehungsweise
+Gesundheit/Naturwissenschaften, Soziale Arbeit, Kommunikation und Information sowie Gestaltung und Kunst umfassen mindestens 24 Wochen anerkannte und validierte Praxis in einer Institution des gewählten Berufsfeldes beziehungsweise in begründeten Fällen eine gleichwertige Tätigkeit sowie mindestens
+acht Wochen zur Vorbereitung, Begleitung und Auswertung des Praktikums sowie
+zum Verfassen der Fachmaturitätsarbeit.
+1
+
+Im Berufsfeld Kommunikation und Information sind zu den Leistungen nach
+Abs. 1 fortgeschrittene Sprachkenntnisse in mindestens zwei Fremdsprachen (Niveau B2 in Deutsch, Französisch, Italienisch, Spanisch oder Englisch) sowie ein
+mehrwöchiger Sprachaufenthalt nachzuweisen.
+2
+
+Die zusätzlichen Leistungen im Berufsfeld Musik und Theater umfassen 120 Lektionen Instrumental-, Gesangs- oder Theaterunterricht oder das erfolgreiche Absolvieren des jeweiligen Vorkurses.
+3
+
+9
 
 230.312
-Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des
-Fachmittelschulausweises gegeben sind und die zusätzlichen Leistungen sowie die
-Fachmaturitätsarbeit mindestens mit «genügend» bewertet werden.
+Die zusätzlichen Leistungen im Berufsfeld Pädagogik umfassen Unterricht in den
+Fächern Erstsprache, zweite Sprache, Mathematik, Naturwissenschaften sowie
+Geistes- und Sozialwissenschaften. Sie schliessen mit einer Prüfung ab, zu deren
+Zulassung das Verfassen und erfolgreiche Präsentieren einer Fachmaturitätsarbeit
+Voraussetzung ist. Das Nähere zu den zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik wird in Richtlinien im Anhang geregelt.
 4
 
-Art. 17bis
+Art. 25
 
-Zusätzliche Leistung im Berufsfeld Gesundheit6
+Bestehen der Fachmaturität
 
-Die zusätzliche Leistung im Berufsfeld Gesundheit ist ein begleiteter, strukturierter und ausgewerteter Einsatz in einer Institution des Gesundheitswesens.
+Die Fachmaturität ist bestanden, wenn der Fachmittelschulausweis vorliegt und
+die zusätzlichen Leistungen sowie die Fachmaturitätsarbeit mindestens mit «genügend» bewertet werden.
 1
 
-Art. 17ter
-
-Zusätzliche Leistung im Berufsfeld Soziale Arbeit7
-
-Die zusätzliche Leistung im Berufsfeld Soziale Arbeit ist ein begleiteter, strukturierter und ausgewerteter Einsatz in einer Institution im Sozialbereich.
-1
-
-Art. 17quater Zusätzliche Leistung im Berufsfeld Angewandte Psychologie8
-Die zusätzliche Leistung im Berufsfeld Angewandte Psychologie ist ein begleiteter, strukturierter und ausgewerteter Einsatz in einer von der entsprechenden
-Fachhochschule bezeichneten Institution.
-1
-
-Art. 17quinquies Zusätzliche Leistung im Berufsfeld Kommunikation und Information9
-Die zusätzliche Leistung im Berufsfeld Kommunikation und Information sind
-ein Vorstudienpraktikum beziehungsweise ein Fremdsprachenaufenthalt sowie
-dem Gemeinsamen europäischen Referenzrahmen für Sprachen (GER) entsprechend fortgeschrittene Kenntnisse in mindestens zwei Fremdsprachen.
-1
-
-Art. 17sexies
-
-Zusätzliche Leistung im Berufsfeld Musik und Theater10
-
-Die zusätzliche Leistung im Berufsfeld Musik und Theater umfasst Instrumental-,
-Gesangs- oder Theaterunterricht.
-1
-
-Art. 17septies Zusätzliche Leistung im Berufsfeld Gestaltung und Kunst11
-Die zusätzliche Leistung im Berufsfeld Gestaltung und Kunst ist das erfolgreiche
-Absolvieren des gestalterischen Vorkurses oder eines berufsspezifischen Praktikums.
-1
-
-6
-7
-8
-9
-10
-11
-
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-
-7
-
-230.312
-Art. 17octies
-
-Zusätzliche Leistung im Berufsfeld Pädagogik12
-
-Die zusätzliche Leistung im Berufsfeld Pädagogik umfasst Unterricht in den Fächern Erstsprache, zweite Sprache, Mathematik, Naturwissenschaften sowie
-Geistes- und Sozialwissenschaften. Sie schliesst mit einer Prüfung ab, zu deren Zulassung das Verfassen und erfolgreiche Präsentieren einer Fachmaturitätsarbeit
-Voraussetzung ist.
-1
-
-Art. 18
+Art. 26
 
 Fachmaturitätszeugnis
 
 Das Fachmaturitätszeugnis enthält:
 a) die Bezeichnung der Schule und des Sitzkantons der Schule;
 b) die persönlichen Angaben der Absolventin oder des Absolventen;
-c) den Vermerk gesamtschweizerisch anerkanntes Fachmaturitätszeugnis;
-d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
-f) die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
-g) die Bestätigung und Beurteilung der praktischen Leistungen beziehungsweise
-der zusätzlichen Allgemeinbildung für den Zugang zu den Pädagogischen
-Hochschulen;
-h) das Thema und die Beurteilung der Fachmaturitätsarbeit;
-i) die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
+c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
+d) die Bezeichnung des Berufsfeldes;
+e) die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
+f) die Bestätigung und Bewertung der berufsfeldbezogenen Fächer;
+g) die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
+h) die Bestätigung und Beurteilung der zusätzlichen Leistungen für die Fachmaturität;
+i) das Thema und die Beurteilung der Fachmaturitätsarbeit;
+j) gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit Angabe der zweiten Sprache und der Fächer;
+k) die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
 sowie
-j) den Ort und das Datum.
+l) den Ort und das Datum.
 1
 
+Zuständig für die Erteilung des Fachmaturitätszeugnisses ist die ausbildende
+Fachmittelschule.
+2
+
 III. Anerkennungsverfahren
-Art. 19
+Art. 27
 
 (3.)
 
 Anerkennungskommission
 
-Die Begutachtung der Gesuche um Anerkennung und die periodische Überprüfung der Anerkennungsvoraussetzungen sind Aufgabe einer Anerkennungskommission.
+Der Vorstand der EDK setzt zur Begutachtung der Gesuche um Anerkennung
+und zur Überprüfung von Ausbildungsgängen eine Anerkennungskommission
+ein. Die drei Sprachregionen müssen angemessen vertreten sein.
 1
 
-Der Vorstand der EDK ernennt eine Anerkennungskommission mit höchstens
-sieben Mitgliedern und regelt deren Vorsitz. Die drei Sprachregionen der Schweiz
-müssen angemessen berücksichtigt sein.
 2
 
-Das Generalsekretariat der EDK führt die Geschäftsstelle der Anerkennungskommission.
-3
+Das Generalsekretariat der EDK amtet als Geschäftsstelle.
 
-12
-
-8
-
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
+10
 
 230.312
-Art. 20
+Art. 28
 
-Anerkennungsgesuch
+Verfahren
 
-Das Anerkennungsgesuch wird von einem oder mehreren Kantonen an die EDK
-gerichtet. Dem Gesuch sind alle zur Überprüfung notwendigen Unterlagen beizulegen.
+Die Anerkennungskommission überprüft einen Ausbildungsgang auf Gesuch eines oder mehrerer Kantone und stellt dem Vorstand der EDK nach Massgabe des
+Überprüfungsergebnisses Antrag.
 1
 
-Im Rahmen der Gesuchsprüfung kann die Anerkennungskommission dem Unterricht und den Prüfungen beiwohnen und/oder ergänzende Unterlagen anfordern.
+Sie kann im Rahmen des Überprüfungsverfahrens dem Unterricht und den Prüfungen beiwohnen.
 2
 
-Art. 21
-
-Entscheid
-
-Der Vorstand der EDK entscheidet auf Antrag der Anerkennungskommission
-über die Anerkennung oder die Ablehnung eines Gesuches.
-1
-
-Wird ein Gesuch abgelehnt, ist der Entscheid zu begründen. Ausserdem sind jene
-Massnahmen festzuhalten, die zu einer späteren Anerkennung führen könnten.
-2
-
-Erfüllt ein Fachmittelschulabschluss oder ein Fachmaturitätsabschluss die Anerkennungsvoraussetzungen nicht mehr, stellt der Vorstand der EDK dem betreffenden Kanton eine angemessene Frist zur Behebung der Mängel. Gleichzeitig wird
-die Trägerschaft der Schule orientiert.
+Der Vorstand entscheidet über die Anerkennung und allfällige Auflagen oder die
+Nichtanerkennung eines Fachmittelschulabschlusses. Er entzieht die Anerkennung, sofern die Voraussetzungen dafür nicht mehr gegeben sind.
 3
 
-Art. 22
+Werden an anerkannten Ausbildungsgängen Änderungen vorgenommen, die im
+Hinblick auf die Anerkennungsvoraussetzungen relevant sind, sind diese der Anerkennungskommission mitzuteilen. Wesentliche Änderungen führen zu einer
+Überprüfung der Voraussetzungen für die Anerkennung des Ausbildungsgangs.
+4
 
-Entzug der Anerkennung
+Der Trägerkanton oder die Trägerkantone werden von der Anerkennungskommission spätestens zehn Jahre nach der Anerkennung aufgefordert, ein Dossier zur
+Überprüfung der Voraussetzungen für die Anerkennung des Ausbildungsgangs
+einzureichen. Der Vorstand entscheidet über die Bestätigung der Anerkennung.
+5
 
-Werden allfällige Mängel innert der gesetzten Frist nicht behoben, kann der Vorstand der EDK die Anerkennung entziehen. Der Entscheid ist zu begründen.
-1
-
-Art. 23
+Art. 29
 
 Schulversuche
 
 Die Anerkennungskommission kann Abweichungen von den Bestimmungen des
-vorliegenden Reglementes gestatten, um den Schulen zeitlich befristete Schulversuche zu ermöglichen.
+vorliegenden Reglements gestatten, um den Schulen zeitlich befristete Schulversuche zu ermöglichen.
 1
 
-Art. 24
+Art. 30
 
 Verzeichnis
 
@@ -491,58 +574,61 @@ Die EDK führt ein Verzeichnis der anerkannten Fachmittelschulausweise und
 Fachmaturitätszeugnisse.
 1
 
-9
-
-230.312
-
 IV. Schlussbestimmungen
-Art. 25
+Art. 31
 
 (4.)
 
-Rechtsschutz13
+Rechtsschutz
 
-Gegen Entscheide der Anerkennungsbehörde kann ein Kanton gestützt auf
-Art. 120 des Bundesgerichtsgesetzes14 beim Bundesgericht Klage einreichen.
+Gegen Entscheide der Anerkennungsbehörde steht den Kantonen als Rechtsmittel die Klage nach Art. 120 des Bundesgesetzes über das Bundesgericht2 zur Verfügung.
 1
 
-Art. 26
-
-Aufhebung bisherigen Rechts
-
-Die Richtlinien für die Anerkennung der Diplome von Diplommittelschulen
-vom 11. Juni 1987 werden aufgehoben.
-1
-
-Art. 27
-
-Übergangsbestimmungen
-
-Die gestützt auf die Richtlinien für die Anerkennung der Diplome von Diplommittelschulen vom 11. Juni 1987 erfolgten Anerkennungen bleiben nach dem Inkrafttreten des vorliegenden Anerkennungsreglementes noch drei Jahre gültig.
-1
-
-Spätestens drei Jahre nach Inkrafttreten nach Art. 28 haben die nach Abs. 1 anerkannten Diplommittelschulen gestützt auf das vorliegende Anerkennungsreglement ein Gesuch um Anerkennung als Fachmittelschule einzureichen.
 2
 
-Schülerinnen und Schüler, die ihre Ausbildung gestützt auf die Richtlinien für
-die Anerkennung der Diplome von Diplommittelschulen vom 11. Juni 1987 beginnen, können nach der Anerkennung der Schule als Fachmittelschule die Ausbildung gestützt auf das vorliegende Reglement beenden. Die Schule regelt den
-Übergang in die Fachmittelschule.
-3
+SR 173.110.
 
-Art. 28
+11
+
+230.312
+Art. 32
+
+Hängige Verfahren
+
+Verfahren, die bei Inkrafttreten dieses Reglements hängig sind, werden nach altem Recht abgeschlossen.
 1
 
-Inkrafttreten
+Art. 33
 
-Dieses Reglement tritt am 1. August 2004 in Kraft.
+Anerkennungen nach bisherigem Recht
 
-13
-14
+Nach bisherigem Recht ausgesprochene Anerkennungen bleiben bestehen und
+gelten auch nach neuem Recht.
+1
 
-10
+Die Überprüfung entsprechender Ausbildungsgänge nach Art. 28 Abs. 4 und 5
+erfolgt nach neuem Recht. In jedem Fall stellen der Trägerkanton beziehungsweise
+die Trägerkantone sicher, dass die Ausbildungsgänge bis spätestens zum 1. August
+20233 an das neue Recht angepasst sind.
+2
 
-Änderung vom 26. Oktober 2007; sofort in Kraft getreten.
-SR 173.110.
+Art. 34
+
+4
+
+Art. 35
+
+5
+
+3
+4
+5
+
+12
+
+Änderung vom 25. Juni 2020, sofort in Kraft getreten.
+Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+Der Vollzugsbeginn wird nicht aufgeführt.
 
 230.312
 
@@ -554,22 +640,360 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-43–117
+2026-031
 
 Erlassdatum Vollzugsbeginn
-12.06.2003
-01.08.2004
+25.10.2018
+01.08.2019
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-12.06.2003
-01.08.2004
+25.10.2018
+01.08.2019
 Erlass
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-43–117
+2026-031
 
-11
+13
+
+230.312
+Anhang
+
+Richtlinien
+über die zusätzlichen Leistungen für die Fachmaturität
+im Berufsfeld Pädagogik
+
+1		Allgemeines
+1.1		 Geltungsbereich
+Die Richtlinien legen die Dauer, die Struktur und die Organisation der zusätzlichen Leis­
+tungen für die Fachmaturität im Berufsfeld Pädagogik fest und definieren damit die Mini­
+malanforderungen, die mit der Fachmaturität erreicht werden müssen. Die Aufteilung der
+fachlichen und überfachlichen Kompetenzen sowie der konkreten Stoffinhalte auf die bei­
+den Stufen (Fachmittelschule und Fachmaturitätslehrgang) obliegt den einzelnen Schulen.
+1.2		 Zulassung zum Lehrgang
+Zum Lehrgang der Fachmaturität Pädagogik werden Schülerinnen und Schüler zugelassen,
+die über den Fachmittelschulausweis im Berufsfeld Pädagogik verfügen.
+1.3		 Dauer des Lehrgangs
+Der Lehrgang zur Fachmaturität dauert mindestens ein Semester.
+
+2		Fächer
+2.1		 Allgemeines
+Im Rahmen der zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik
+werden in Ergänzung zum Unterricht für den Fachmittelschulausweis in den unter Ziff.
+2.3 ff. aufgeführten Fächern Themen vertieft und geprüft, die für die weiterführende päda­
+gogische Ausbildung relevant sind.
+2.2		 Lernkonzept
+Das Lernkonzept basiert auf dem Erlernen von Kompetenzen in den Bereichen Wissen und
+Kenntnisse, Fähigkeiten und Fertigkeiten sowie Einstellungen innerhalb folgender Grundsätze:
+• der Präsenzunterricht in den Prüfungsfächern beträgt ca. 50 Prozent des Gesamtaufwan­
+des des Kurses; die Schülerinnen und Schüler setzen für Vor- und Nachbereitung des
+Unterrichts ca. 25 Prozent des Gesamtaufwandes ein, und die restlichen 25 Prozent des
+Gesamtaufwandes werden für die Arbeit an Selbstlernaufträgen genutzt;
+
+230.312
+• Selbstlernaufträge in den einzelnen Fächern dienen der Vertiefung und Sicherung der
+vermittelten Lerninhalte;
+• die Lehrpersonen begleiten die Lernprozesse durch fachliche Beratung und Unterstüt­
+zung;
+• die Schülerinnen und Schüler reflektieren und dokumentieren ihren Lernprozess zum
+Beispiel in Form eines Lernportfolios. Sie achten auf sorgfältiges und strukturiertes Ar­
+beiten und sie setzen adäquate Lernstrategien und Lerntechniken ein.
+2.3		 Erstsprache
+Im Bereich Wissen und Kenntnisse:
+• kennen die Schülerinnen und Schüler die Strukturen der Erstsprache in den Bereichen
+Wort (Wortart, Wortbildung, Wortbedeutung), Syntagma (Satzglied, Phraseologie, Idiomatismus) und Syntax (Satzgefüge, Satzgliedstellung);
+• die Grundformen des zwischenmenschlichen Kommunizierens und
+• verfügen sie über einen Überblick über die Geschichte der betreffenden Literatur vom
+Barock bis in die Gegenwart und kennen die wichtigsten literarischen und journalistischen Textformen.
+Im Bereich Fähigkeiten und Fertigkeiten können die Schülerinnen und Schüler:
+• im Textverständnis Texte funktional, historisch sowie formal einordnen und sie aufgrund
+dieser Merkmale beurteilen;
+• in der Textproduktion aufgrund vorgegebener Informationen Texte sachgerecht, wirkungs­
+orientiert und sprachlich korrekt formulieren und Textentwürfe nach diesen Kriterien
+beurteilen und optimieren und
+• in der mündlichen Ausdrucksfähigkeit sich in der Standardsprache flüssig, korrekt und
+differenziert ausdrücken.
+Bezüglich ihrer Einstellungen:
+• versetzen sich die Schülerinnen und Schüler in die psychische und soziale Situation von
+Akteuren, verstehen deren Handeln und übertragen solche Erfahrungen auf schulische
+Problemsituationen und
+• interessieren sie sich für sprachliche Phänomene und wenden die Sprache als Reflexionsund Ausdrucksmittel an.
+2.4		 Zweite Landessprache oder Englisch
+In den Bereichen Wissen und Kenntnisse sowie Fähigkeiten und Fertigkeiten:
+• verfügen die Schülerinnen und Schüler über eine Sprachkompetenz auf dem Niveau B2
+des Gemeinsamen Europäischen Referenzrahmens (GER).
+Bezüglich ihrer Einstellungen:
+• begegnen die Schülerinnen und Schüler anderssprachigen Personen und anderen Kultu­
+ren mit Offenheit;
+• nehmen sie gerne an Alltagsgesprächen in der betreffenden Fremdsprache teil und
+• übernehmen sie neue Sprachmuster.
+
+230.312
+2.5		 Mathematik
+Im Bereich Wissen und Kenntnisse:
+• kennen die Schülerinnen und Schüler wichtige mathematische Gesetze und Regeln, Be­
+griffe und Symbole, insbesondere in den Bereichen:
+– reelle Zahlen;
+– Gleichungen und Gleichungssysteme;
+– Funktionen und Abbildungen;
+– Planimetrie, Stereometrie und Trigonometrie sowie
+– Statistik und Wahrscheinlichkeitsrechnung;
+• beherrschen sie die mathematische Sprache (Terminologie und Schreibweise) und Formen
+der Modellbildung;
+• kennen sie die Bedeutung der Mathematik für das Verständnis von Erscheinungen der
+Natur, der Technik, der Kommunikation, der Künste und der Gesellschaft sowie für die
+sachliche Urteilsfindung und
+• kennen und beurteilen sie die Bedeutung sowie Anwendungsformen der Mathematik in
+spezifischen technischen, wirtschaftlichen, gewerblichen und gestalterischen Gebieten.
+Im Bereich Fähigkeiten/Fertigkeiten:
+• begründen und beurteilen die Schülerinnen und Schüler präzise und machen fachlich
+korrekte mündliche und schriftliche Aussagen zu mathematischen Inhalten;
+• formalisieren sie Sachverhalte mathematisch korrekt;
+• sind sie sicher im formalen Umgang mit Zahlen, Grössen, Zuordnungen, Figuren und
+Körpern und können Ergebnisse abschätzen und Fehler analysieren;
+• wenden sie mathematische Gesetze und Regeln, Begriffe und Symbole richtig an;
+• können sie Problemlösestrategien auf analoge Situationen und Probleme anwenden und
+sie an neuen Situationen ausprobieren und überprüfen;
+• arbeiten sie mit Modellen unterschiedlichen Abstraktionsgrades und
+• setzen sie technische Hilfsmittel (Computer, Taschenrechner) sinnvoll ein.
+Bezüglich ihrer Einstellungen:
+• zeigen die Schülerinnen und Schüler Neugier und Interesse an mathematischen Frage­
+stellungen;
+• bekunden sie Offenheit und Selbstvertrauen im Umgang mit neuen und unbekannten
+Problemen und
+• setzen sie sich kritisch mit mathematischen Ergebnissen auseinander.
+2.6		 Naturwissenschaften
+2.6.1	Biologie, wobei die jeweiligen Inhalte sich an die Gegebenheiten
+der Region anlehnen sollen
+Im Bereich Wissen und Kenntnisse:
+• können die Schülerinnen und Schüler aus den fünf Reichen der Lebewesen je ein Bei­
+spiel mit seinen wesentlichen Merkmalen aufzeigen;
+
+230.312
+• kennen sie die wichtigsten einheimischen Vertreter der Algen, Flechten, Moose, Farn­
+artigen und Blütenpflanzen mit ihren Merkmalen und ihrer Ökologie;
+• kennen sie die wichtigsten einheimischen Vertreter der Wirbellosen und Wirbeltiere mit
+ihren Merkmalen;
+• kennen sie verschiedene Beobachtungsmethoden und
+• haben sie Grundkenntnisse der Verhaltensbiologie und der Tierhaltung.
+Im Bereich Fähigkeiten und Fertigkeiten:
+• machen die Schülerinnen und Schüler fachlich korrekte mündliche und schriftliche Aus­
+sagen zu biologischen Inhalten und begründen sowie beurteilen sie diese präzise;
+• können sie Problemlösestrategien auf analoge Situationen und Probleme anwenden und
+sie an neuen Situationen ausprobieren und überprüfen;
+• können sie mit Hilfe von Modellen biologische Sachverhalte erläutern;
+• können sie verschiedene biologische Grundgedanken mit einfachen Versuchen darstel­
+len und erläutern und
+• schätzen sie Ergebnisse ab und analysieren Fehler.
+Bezüglich ihrer Einstellungen:
+• zeigen die Schülerinnen und Schüler Neugier und Interesse an biologischen Fragestel­
+lungen;
+• bekunden sie Offenheit und Selbstvertrauen im Umgang mit neuen und unbekannten
+Problemen im Bereich der Biologie und der Gesundheit und
+• setzen sie sich mit biologischen Erkenntnissen kritisch auseinander.
+2.6.2
+
+Chemie
+
+Im Bereich Wissen und Kenntnisse kennen die Schülerinnen und Schüler:
+• grundlegende Begriffe, Phänomene und Gesetze der Chemie sowie
+• mehrere Teilchenmodelle, die verschiedene chemische Bindungs- und Reaktionstypen
+im Bereich der anorganischen und organischen Chemie darstellen.
+Im Bereich Fähigkeiten und Fertigkeiten können die Schülerinnen und Schüler:
+• chemische Phänomene beobachten, beschreiben und interpretieren;
+• die chemische Formelsprache lesen und anwenden;
+• Experimente nach Anleitung selbstständig durchführen und die Resultate interpretieren
+sowie
+• einfache chemische Aufgaben lösen.
+Bezüglich ihrer Einstellungen:
+• zeigen die Schülerinnen und Schüler Neugier und Interesse an chemischen Fragestel­
+lungen;
+• bekunden sie Offenheit und haben sie Selbstvertrauen im Umgang mit neuen und unbe­
+kannten Problemen im Bereich der Chemie und
+• setzen sie sich mit chemischen Erkenntnissen und der Anwendung chemischer For­
+schung kritisch auseinander.
+
+230.312
+2.6.3
+
+Physik
+
+Im Bereich Wissen und Kenntnisse:
+• verfügen die Schülerinnen und Schüler über Grundkenntnisse in physikalischen Sach­
+verhalten und Prozessen;
+• erkennen sie das Zusammenspiel zwischen Naturgesetzen und technischen Anwendungen;
+• verfügen sie über die notwendige Terminologie zur Beschreibung von physikalischen
+Vorgängen und
+• kennen sie Messgeräte und Messmethoden.
+Im Bereich Fähigkeiten und Fertigkeiten:
+• erkennen die Schülerinnen und Schüler Analogien, verknüpfen Erfahrungen aus dem
+Alltag und experimentelle Ergebnisse mit theoretischem Wissen;
+• lösen sie Probleme numerisch, verwenden sie Einheiten konsequent und überprüfen sie
+die Resultate auf ihre Plausibilität;
+• sind sie fähig zum Denken in Systemzusammenhängen;
+• können sie physikalische Sachverhalte aus dem Alltag erklären und grafisch beziehungs­
+weise mathematisch darstellen und
+• können sie einfache praktische Experimente durchführen und erklären.
+Bezüglich ihrer Einstellungen:
+• sind die Schülerinnen und Schüler neugierig gegenüber der Natur und der Technik;
+• hinterfragen sie kritisch die Folgen der Anwendung physikalischer Forschung auf Natur,
+Wirtschaft und Gesellschaft und
+• setzen sie sich mit physikalischen Erkenntnissen und der Anwendung physikalischer
+Forschung kritisch auseinander.
+2.7		 Geistes- und Sozialwissenschaften
+Geschichte und Geografie sind Teil der Geistes- und Sozialwissenschaften und befassen
+sich mit dem Funktionieren unserer Gesellschaft. Sie tun dies aus verschiedenen Blickwin­
+keln, und es ist ihr Ziel, vorhandene Wechselwirkungen – zum Beispiel zwischen globalen
+Herausforderungen und lokalen Handlungsspielräumen – sichtbar zu machen. Die im
+weitesten Sinn anthropologische Auseinandersetzung mit zeitlichen, räumlichen, ökono­
+mischen und ökologischen Fragestellungen führt zu einer Vertiefung der Reflexion des
+sozialen Lebens.
+2.7.1
+
+Geschichte
+
+Im Bereich Wissen und Kenntnisse:
+• kennen die Schülerinnen und Schüler die wesentlichen Themen der Urgeschichte, der
+Antike und des Mittelalters, wie sie sich in der näheren geografischen Umgebung mani­
+festieren.
+
+230.312
+Im Bereich Fähigkeiten und Fertigkeiten:
+• verstehen die Schülerinnen und Schüler historische Zeitzeugnisse in ihrem Kontext;
+• kennen sie die historischen Fachbegriffe und wenden sie korrekt an.
+Bezüglich ihrer Einstellungen:
+• nehmen die Schülerinnen und Schüler anhand der behandelten Themen die histori­
+schen Dimensionen der Gegenwart wahr;
+• begreifen sie die Darstellung historischer Phänomene als Erklärungsversuche des Men­
+schen und
+• setzen sie sich mit der Geschichte und der historischen Forschung kritisch auseinander.
+2.7.2
+
+Geografie
+
+Im Bereich Wissen und Kenntnisse kennen die Schülerinnen und Schüler:
+• die regionale naturräumliche Gliederung unter sozialer, wirtschaftlicher und kultureller
+Perspektive und
+• die geografische Fachterminologie.
+Im Bereich Fähigkeiten und Fertigkeiten:
+• können sich die Schülerinnen und Schüler räumlich orientieren;
+• können sie geografische Sachverhalte in Natur und Medien erkennen, interpretieren und
+auf geeignete Anwendungsbereiche übertragen;
+• verstehen sie Ursache-Wirkung-Zusammenhänge in der Interaktion des Menschen mit
+seiner Umwelt und
+• verstehen sie die geografischen Fachbegriffe und wenden sie diese korrekt an.
+Bezüglich ihrer Einstellungen:
+• entwickeln die Schülerinnen und Schüler Interesse und ein kritisches Verständnis für
+die räumlichen Zusammenhänge und Entwicklungen ihrer Region.
+
+3		Fachmaturitätsarbeit
+3.1		 Allgemeines
+Mit der Fachmaturitätsarbeit stellen die Schülerinnen und Schüler unter Beweis, ein frei ge­
+wähltes Thema selbstständig bearbeiten zu können, ihre Methodenkompetenz selbststän­
+dig einzusetzen und fähig zu sein, ihre Erkenntnisse zu reflektieren.
+3.2		 Fachmaturitätsarbeit
+Im Bereich Wissen und Kenntnisse:
+• verschaffen sich Schülerinnen und Schüler einen Überblick über eine Thematik und
+erarbeiten sich vertiefte Kenntnisse in einem bestimmten Fachbereich.
+
+230.312
+Im Bereich Fähigkeiten und Fertigkeiten können die Schülerinnen und Schüler:
+• sich innerhalb der gewählten Thematik eine angemessene Aufgabe stellen, eigene Ziele
+definieren und ein methodisch sinnvolles Vorgehen wählen;
+• sich Informationen und Materialien beschaffen, diese sichten und verarbeiten;
+• eigene Beobachtungen, Experimente oder ein Quellenstudium zur Beantwortung der
+Fragestellungen nutzen;
+• eigene Beobachtungen mit objektiven Fakten vergleichen und Tatsachen und Meinungen
+auseinanderhalten;
+• ihre Beziehung zum Thema beschreiben und auf geeignete Weise zum Ausdruck bringen;
+• die Ergebnisse der Arbeit logisch gliedern, korrekt formulieren, gestalten und angemes­
+sen präsentieren;
+• ihre Arbeit nach vorgegebenen formalen Kriterien innerhalb eines vorgegebenen Zeit­
+rahmens ausrichten und
+• ihr Vorgehen und ihre Arbeit kritisch auswerten.
+Mit Bezug auf ihre Einstellungen:
+• beschreiben die Schülerinnen und Schüler ihre Beziehung zum Thema und bringen sie
+auf geeignete Weise zum Ausdruck;
+• beurteilen sie ihr eigenes Lernverhalten kritisch und erarbeiten selbstständig allfällige
+Verbesserungsvorschläge;
+• nutzen sie die Erkenntnisse aus ihren Beobachtungen für ihr eigenes Lernen im Kurs und
+wenden sie praktisch an und
+• entwickeln sie ein elementares Verständnis für Lernschwierigkeiten und reagieren sie
+angemessen darauf.
+3.3		 Bewertung
+Die Fachmaturitätsarbeit wird mit einer Gesamtnote zwischen eins und sechs bewertet,
+wobei der schriftliche Teil zu zwei Dritteln, der mündliche Teil zu einem Drittel gewichtet
+wird.
+Für eine Zulassung zu den Prüfungen nach Ziff. 4 muss die Fachmaturitätsarbeit mindes­
+tens mit «genügend» bewertet sein.
+
+4		Prüfungen
+4.1		 Zweck der Prüfungen
+Mit den Prüfungen weisen sich die Schülerinnen und Schüler aus über die Erfüllung der in
+diesen Richtlinien aufgeführten Anforderungen sowie über die Reife, die für das Studium
+an einer Pädagogischen Hochschule für den Studiengang Vorschul- und Primarstufe erfor­
+derlich sind.
+
+230.312
+4.2		 Prüfungsfächer
+Prüfungsfächer sind:
+a) Erstsprache;
+b) Zweite Landessprache oder Englisch;
+c) Mathematik;
+d) Naturwissenschaften, bestehend aus Biologie, Chemie und Physik, sowie
+e) Geistes- und Sozialwissenschaften, bestehend aus Geschichte und Geografie.
+Wer in einer zweiten Landessprache oder in Englisch ein international anerkanntes Spra­
+chenzertifikat auf mindestens Niveau B2 GER erworben hat, kann vom Unterricht und
+von der Prüfung befreit werden; die im Zertifikat nachgewiesenen Leistungen werden in
+die Prüfungsnote umgerechnet.1
+4.3		 Prüfungsmodalitäten
+Allgemeines
+Die Prüfungen orientieren sich an einem Kompetenzmodell, das aus Wissen und Kenntnissen, Fähigkeiten und Fertigkeiten sowie Einstellungen besteht. Diese Kompetenzen werden
+anhand exemplarisch ausgewählter Themen geprüft.
+Gegenstand der mündlichen Prüfungen können auch persönliche Arbeits- und Lernport­
+folios sein.
+Für die mündlichen Prüfungen kann eine Vorbereitungszeit von 15 Minuten gewährt werden.
+Art und Dauer der Prüfungen
+a) Erstsprache: 180 Minuten schriftlich und 15 Minuten mündlich
+Zweite Landessprache oder Englisch: 120 Minuten schriftlich und 15 Minuten mündlich
+b)	
+c) Mathematik: 120 Minuten schriftlich und 15 Minuten mündlich
+d) Naturwissenschaften:
+– Biologie: 15 Minuten mündlich oder 60 Minuten schriftlich
+– Chemie: 15 Minuten mündlich oder 60 Minuten schriftlich
+– Physik: 15 Minuten mündlich oder 60 Minuten schriftlich
+e) Geistes- und Sozialwissenschaften:
+– Geschichte: 15 Minuten mündlich oder 60 Minuten schriftlich
+– Geografie: 15 Minuten mündlich oder 60 Minuten schriftlich
+Bewertung
+Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen
+zusammen. Sie werden auf ganze oder halbe Noten gerundet.
+
+1	Die Aide-Mémoire IV der Eidgenössischen Berufsmaturitätskommission (EBMK) vom 23. März 2006:
+«Empfehlung an die Schulen betreffend den Einbezug externer Sprachdiplome in den Berufsmaturi­
+tätsabschluss» findet Anwendung.
+
+230.312
+
+5
+
+Erteilung der Fachmaturität
+
+5.1 Bestehensvoraussetzungen
+Für die Erteilung des Fachmaturitätszeugnisses gelten folgende Voraussetzungen:
+a)	der Durchschnitt aller fünf Noten der Prüfungsfächer und der Fachmaturitätsarbeit
+beträgt mindestens 4;
+b) höchstens zwei Noten der Prüfungsfächer sind ungenügend und
+c)	die Summe der Notenabweichung der fünf Prüfungsfächer von 4 nach unten beträgt
+nicht mehr als 1 Punkt.
+5.2 Wiederholung der Fachmaturität
+Wer die Fachmaturität nicht bestanden hat, kann die Prüfungen einmal an der nächsten
+Prüfungssession wiederholen. Die Wiederholung umfasst sämtliche Fächer, in welchen kei­
+ne genügenden Noten erreicht wurden.
+5.3 Rechtsmittel
+Die Rechtsmittel gegen nicht bestandene Fachmaturitäten richten sich nach kantonalem
+Recht.
