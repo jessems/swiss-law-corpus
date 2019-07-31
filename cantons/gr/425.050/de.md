@@ -3,652 +3,376 @@ jurisdiction: "GR"
 number: "425.050"
 title: "Verordnung über das Gymnasium"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47392/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/191812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8894"
 format: "pdf"
 ---
 
 425.050
 
-Verordnung über das Gymnasium * (GymV)
-Vom 6. Juli 1999 (Stand 1. August 2015)
+Verordnung über das Gymnasium (GymV)
+Vom 25. Juni 2019 (Stand 1. August 2019)
 
-Von der Regierung erlassen am 6. Juli 1999
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
+von der Regierung erlassen am 25. Juni 2019
 
 1. Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung regelt für das nach den Bestimmungen des Maturitätsanerkennungsreglements (MAR) und den Vorgaben der Schweizerischen Maturitätskommission geführte Gymnasium insbesondere die Promotion in die nächsthöhere Klasse
-und die Maturitätsprüfungen. *
+Diese Verordnung regelt für das Gymnasium, das nach den Bestimmungen der Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (MaturitätsAnerkennungsverordnung, MAV)2), des Reglements der Schweizerischen Konferenz
+der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen
+Maturitätsausweisen (MAR) und den Vorgaben der Schweizerischen Maturitätskommission (SMK) geführt wird, insbesondere die Promotion in die nächsthöhere Klasse, die Maturitätsprüfungen und die Ausgestaltung der Maturitätsausweise.
 2
 Reglemente privater Mittelschulen, welche von Bestimmungen im Geltungsbereich
 dieser Verordnung abweichen, bedürfen der Genehmigung durch die Regierung.
 Art. 2
-Ausbildungsdauer, Freizügigkeit
+Ausbildungsdauer
 1
-Die Maturitätsausbildung dauert sechs oder vier Jahre und kann an der Bündner
-Kantonsschule oder einer privaten Mittelschule absolviert werden.
+Die Maturitätsausbildung am Gymnasium dauert sechs oder vier Jahre und kann an
+einer kantonalen oder einer privaten Mittelschule absolviert werden.
 2
-An einem Bündner Gymnasium, an einem unter dem Patronat des Kantons stehenden Gymnasium oder im Rahmen eines Austauschjahres erbrachte Ausbildungsleistungen können nach den Vorgaben des Amtes angerechnet werden. Die Abschlussklasse kann nicht als Austauschjahr absolviert werden. *
-3
-Die ersten beiden Ausbildungsjahre der sechsjährigen Gymnasialausbildung werden als Untergymnasium bezeichnet. Im Anschluss an das Untergymnasium folgt die
-Gymnasialausbildung am vierjährigen Gymnasium. *
+Die ersten beiden Ausbildungsjahre des sechsjährigen Gymnasiums werden als Untergymnasium bezeichnet. Im Anschluss an das Untergymnasium folgt das vierjährige Gymnasium.
 Art. 3
-Zweite Landessprache
+Beurlaubungen und Anrechnung von Ausbildungsleistungen
 1
-Zweite Landessprache gemäss Maturitätsanerkennungsreglement 1) ist für Bündner
-Schülerinnen und Schüler in der Regel eine Kantonssprache. Als romanische Schriftsprache gelangt Rumantsch Grischun zur Anwendung.
-
+Über Gesuche für Beurlaubungen von mehr als einem Jahr entscheidet das Amt.
+2
+Während der Abschlussklasse ist die Teilnahme an einem Austauschprogramm
+nicht möglich.
 1)
+2)
 
-AGS 1995, 3359
+BR 110.100
+SR 413.11
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 425.050
-Art. 4
-Zweisprachige Maturitätslehrgänge und Immersionsunterricht *
-1
-Die Bündner Kantonsschule führt nach den Vorgaben des Departements zweisprachige Maturitätslehrgänge in den Kantonssprachen und kann einen zweisprachigen
-Lehrgang mit Englisch führen. Die privaten Mittelschulen können zweisprachige
-Maturitätslehrgänge in den Kantonssprachen und Englisch anbieten. *
-2
-Die Mittelschulen können nach den Vorgaben des Departements mit einer Maturitätsnote versehene Fächer immersiv sowohl in einer Kantonssprache als auch in
-Englisch führen. *
 3
-Schülerinnen und Schüler können anstelle eines zweisprachigen Maturitätslehrganges oder in Ergänzung dazu maximal zwei immersiv unterrichtete Fächer belegen. *
-4
-…*
-5
-…*
-Art. 5
-Fort- und Weiterbildung
-1
-Die Lehrpersonen haben sich regelmässig fort- und weiterzubilden. *
-2
-…*
 
-2. Promotion
+Die Schulleitung entscheidet nach den Vorgaben des Amts über die Anrechnung
+von Ausbildungsleistungen.
+Art. 4
+Zweite Landessprache
+1
+Zweite Landessprache gemäss MAV/MAR ist für Bündner Schülerinnen und Schüler am Untergymnasium eine Kantonssprache. Rätoromanische Schriftsprache im
+Sachunterricht ist Rumantsch Grischun oder ein Idiom.
+Art. 5
+Zweisprachige Maturitätslehrgänge
+1
+Kantonale und private Mittelschulen können zweisprachige Maturitätslehrgänge in
+den Kantonssprachen und Englisch führen, wobei die Bestimmungen der SMK gelten.
+2
+Schülerinnen und Schüler, welche einen zweisprachigen Maturitätslehrgang besuchen, können zusätzlich maximal zwei immersiv unterrichtete Fächer belegen.
 Art. 6
-Zeugnis, Bericht
+Immersionsunterricht
 1
-Zweimal im Jahr wird ein Zeugnis ausgestellt. Es enthält die Beurteilung der Leistungen und des Betragens der Schülerin oder des Schülers. Die Zeugnisse sind von
-jenen Personen zu unterzeichnen, welche die elterliche Sorge innehaben, oder von
-den volljährigen Schülerinnen und Schülern. *
+Kantonale und private Mittelschulen können nach den Vorgaben des Departements
+mit einer Maturitätsnote versehene Fächer immersiv sowohl in einer Kantonssprache
+als auch in Englisch führen.
 2
-Personen, welche die elterliche Sorge innehaben, sowie Schülerinnen und Schüler
-können zudem durch schriftliche Berichte der Schulleitung orientiert werden. *
+Schülerinnen und Schüler können anstelle eines zweisprachigen Maturitätslehrgangs maximal zwei immersiv unterrichtete Fächer belegen.
 Art. 7
-Leistungen
+Maturitad bilingua grischuna und maturità bilingue grigionese
 1
-Für die Beurteilung der Leistungen werden im Zeugnis ganze und halbe Noten verwendet. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende
-Leistungen. *
-2
-Für einzelne, nicht promotionswirksame Fächer kann auf die Erteilung von Noten
-verzichtet werden.
-3
-Die Schulleitung erlässt schulinterne Weisungen für die Notengebung.
+Der vierjährige Maturitätslehrgang maturitad bilingua grischuna beziehungsweise
+maturità bilingue grigionese beginnt im ersten Ausbildungsjahr des vierjährigen
+Gymnasiums und umfasst jährlich vier Jahreslektionen in der Erstsprache Rätoromanisch beziehungsweise Italienisch und zwei Jahreslektionen immersiven Unterrichts
+in einem der Fächer Biologie, Geschichte oder Geografie in der entsprechenden
+Sprache.
 Art. 8
-Betragen
+Nachteilsausgleich
 1
-Bemerkungen über das Betragen werden im Zeugnis eingetragen, wenn die Schulleitung oder die Konferenz der klasseneigenen Lehrpersonen einen entsprechenden
-Beschluss fasst.
+Die Schulleitung entscheidet nach den Vorgaben des Amts auf Gesuch hin über die
+Gewährung des Nachteilsausgleichs bei zeugnisrelevanten Leistungsnachweisen.
+2
+Das Amt entscheidet auf Gesuch hin über die Gewährung des Nachteilsausgleichs
+bei den Maturitätsprüfungen.
 
 2
 
 425.050
+2. Promotion
+Art. 9
+Zeugnis, Bericht
+1
+Jeweils am Ende eines Semesters wird ein Zeugnis ausgestellt und der Schülerin
+oder dem Schüler zur Kenntnis gebracht. Es enthält mindestens die Beurteilung der
+Leistungen in den promotionswirksamen Fächern sowie eine Bemerkung über allfälliges mangelhaftes Betragen der Schülerin oder des Schülers.
 2
-
-Unbefriedigendes Betragen wird mit «nicht immer befriedigend» oder «unbefriedigend» umschrieben. *
-Art. 9 *
-
-…
-
+Personen, welche die elterliche Sorge innehaben, sowie Schülerinnen und Schüler
+können durch schriftliche Berichte der Schulleitung orientiert werden.
+3
+Immersiv unterrichtete Fächer sowie promotionswirksame Fächer, für welche eine
+Dispensation vorliegt, werden in den Zeugnissen entsprechend ausgewiesen.
 Art. 10
+Leistungen
+1
+Für die Beurteilung der Leistungen werden im Zeugnis ganze und halbe Noten verwendet. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende
+Leistungen.
+2
+Für einzelne, nicht promotionswirksame Fächer kann auf die Erteilung von Noten
+verzichtet werden.
+3
+Die Schulleitung erlässt ein schulinternes Reglement über die Notengebung.
+Art. 11
+Mangelhaftes Betragen
+1
+Bemerkungen über mangelhaftes Betragen werden im Zeugnis eingetragen, wenn
+die Schulleitung oder die Konferenz der klasseneigenen Lehrpersonen einen entsprechenden Beschluss fasst.
+2
+Mangelhaftes Betragen wird mit «nicht immer befriedigend» oder «unbefriedigend» umschrieben.
+Art. 12
+Basale fachliche Kompetenzen für allgemeine Studierfähigkeit
+1
+Die basalen erstsprachlichen und mathematischen Kompetenzen für allgemeine
+Studierfähigkeit werden in der Regel im ersten bis dritten Ausbildungsjahr des vierjährigen Gymnasiums schriftlich geprüft und benotet. Die erreichte Note fliesst im
+entsprechenden Fach in die Berechnung des Notendurchschnitts des zweiten Zeug nisses ein.
+2
+Für Schülerinnen und Schüler mit Erstsprache Rätoromanisch oder Italienisch werden die basalen erstsprachlichen Kompetenzen in Deutsch geprüft.
+3
+Mit Noten unter 4 sind die basalen Kompetenzen im entsprechenden Fach nicht erfüllt und die Prüfung ist im darauffolgenden Semester zu wiederholen. Die Note der
+Wiederholungsprüfung fliesst im entsprechenden Fach nicht in die Berechnung des
+Notendurchschnitts ein.
+
+3
+
+425.050
+4
+
+Die Erfüllung oder Nichterfüllung der basalen erstsprachlichen und mathematischen Kompetenzen für allgemeine Studierfähigkeit wird in der Regel im ersten
+Zeugnis des zweiten, dritten und vierten Ausbildungsjahrs des vierjährigen Gymnasiums eingetragen.
+Art. 13
 Berechnungsgrundlage, Promotionsnote
 1
 Als Berechnungsgrundlage für die Promotion am Gymnasium werden die Noten
 des ersten und zweiten Zeugnisses verwendet.
 2
-Die Promotionsnote pro Fach wird als nicht gerundeter Durchschnitt der Note des
-ersten und der Note des zweiten Zeugnisses berechnet. *
-Art. 10a *
+Die Promotionsnote pro Fach wird als nicht gerundeter Durchschnitt der Noten des
+ersten und des zweiten Zeugnisses berechnet.
+Art. 14
 Sprachzertifikate, interdisziplinäre Arbeit
 1
-In der Abschlussklasse werden im zweiten Zeugnis Prüfungsleistungen externer
-Sprachzertifikate zu 50 Prozent in die Note des entsprechenden Sprachfaches eingerechnet. Das Amt erlässt Vorgaben für die Umrechnung der Bewertung der externen
-Zertifikatsleistung in eine Note. *
+In der Abschlussklasse werden im Grundlagenfach Englisch Prüfungsleistungen
+externer Sprachzertifikate zu 50 Prozent in die Note des zweiten Zeugnisses einge rechnet. Das Amt erlässt Vorgaben für die Umrechnung der Bewertung der externen
+Zertifikatsleistung in eine Note.
 2
-Die in der vierten oder fünften Klasse verfasste interdisziplinäre Arbeit wird benotet und im zweiten Zeugnis zu 25 Prozent in die Note des Schwerpunktfaches jenes
-Schuljahres eingerechnet, in dem die Arbeit verfasst wurde. *
-Art. 11
+Schülerinnen und Schüler mit Erstsprache Italienisch haben innerhalb der letzten
+beiden Ausbildungsjahre des vierjährigen Gymnasiums obligatorisch eine externe
+Sprachzertifikatsprüfung in Deutsch auf Niveau C1 gemäss gemeinsamem europäischem Referenzrahmen für Sprachen zu absolvieren.
+3
+Die im zweiten oder dritten Ausbildungsjahr des vierjährigen Gymnasiums verfasste interdisziplinäre Arbeit wird benotet und zu 25 Prozent in die Note des zweiten
+Zeugnisses eines der beteiligten Fächer jenes Schuljahrs eingerechnet, in dem die
+Arbeit verfasst wurde. Die Schulleitung teilt der Schülerin beziehungsweise dem
+Schüler vor Beginn der interdisziplinären Arbeit mit, in welches der beteiligten Fächer die Note eingerechnet wird.
+Art. 15
 Promotionsfächer
 1
 Promotionsfächer am Gymnasium sind die Grundlagen-, Schwerpunkt- und Ergänzungsfächer.
 2
-Weitere Promotionsfächer sind Turnen und Sport, Einführung in Wirtschaft und
-Recht, Einführung in Physik und Chemie sowie Latein jeweils in jenen Schuljahren,
-in denen diese Fächer unterrichtet werden. *
+Weitere Promotionsfächer sind Informatik, Einführung in Wirtschaft und Recht,
+Turnen und Sport, Einführung in Physik und Chemie sowie Latein jeweils in den
+Schuljahren, in denen diese Fächer unterrichtet werden.
 3
 Die Maturaarbeit gilt als weiteres Promotionsfach und deren Note wird im zweiten
-Zeugnis der Abschlussklasse ausgewiesen. *
-Art. 11a *
+Zeugnis der Abschlussklasse ausgewiesen.
+4
+Spätestens ab dem zweiten Ausbildungsjahr des vierjährigen Gymnasiums ist von
+den Schülerinnen und Schülern im Fachbereich Kunst entweder das Grundlagenfach
+Bildnerisches Gestalten oder das Grundlagenfach Musik zu belegen.
 
-…
-
-Art. 12
-Promotionsbedingungen
-1
-Die Promotion ist erreicht, falls: *
-a) * die doppelte Summe aller Notenabweichungen der Promotionsnoten von 4
-nach unten nicht grösser ist als die Summe aller Notenabweichungen der Promotionsnoten von 4 nach oben;
-b) * im zweiten Zeugnis in den Promotionsfächern am Untergymnasium nicht
-mehr als drei Noten, danach nicht mehr als vier Noten, unter 4 vorliegen; und
-c) * keine Note den Wert 2.5 unterschreitet.
-
-3
+4
 
 425.050
-Art. 13
+Art. 16
+Promotionsbedingungen
+1
+Die Promotion ist erreicht, falls:
+a)
+die doppelte Summe aller Notenabweichungen der Promotionsnoten von 4
+nach unten nicht grösser ist als die Summe aller Notenabweichungen der Promotionsnoten von 4 nach oben;
+b)
+im zweiten Zeugnis in den Promotionsfächern am Untergymnasium nicht
+mehr als drei Noten, danach nicht mehr als vier Noten unter 4 vorliegen; und
+c)
+keine Promotionsnote den Wert 2,5 unterschreitet.
+2
+Entscheide betreffend Nichtpromotion werden den Personen, welche die elterliche
+Sorge innehaben, oder den volljährigen Schülerinnen und Schülern schriftlich eröffnet.
+Art. 17
 Repetition
 1
-Wer bis zur Abschlussklasse zweimal nicht promoviert wird, scheidet aus dem
-Gymnasium aus. *
+Wer bis zur Abschlussklasse zwei Mal nicht promoviert wird, scheidet aus dem
+Gymnasium aus.
 2
-Die Abschlussklasse kann einmal wiederholt werden. *
-3
-Wer unmittelbar nach der zweiten Sekundarklasse die dritte Gymnasialklasse absolviert, kann diese Klasse einmal wiederholen, wobei keine Anrechnung als Repetition wegen einer Nichtpromotion erfolgt. *
+Die Abschlussklasse kann ein Mal wiederholt werden.
 
 3. Maturitätsprüfung
-Art. 14
-Zeitpunkt der Maturitätsprüfung
+Art. 18
+Zeitpunkt der Maturitätsprüfungen
 1
-Die schriftlichen und mündlichen Prüfungen finden vor den Sommerferien statt.
-Die Prüfungsfächer Bildnerisches Gestalten und Musik können ein Jahr vor der Maturitätsprüfung abgeschlossen werden. *
+Die schriftlichen und mündlichen Maturitätsprüfungen finden vor den Sommerferien statt.
 2
-Den Zeitpunkt der schriftlichen und mündlichen Prüfungen bestimmt das Departement. *
-Art. 15 *
+Den Zeitpunkt der schriftlichen und mündlichen Maturitätsprüfungen bestimmt das
+Departement.
+Art. 19
 Zulassungsvoraussetzungen
 1
 Sofern betreffend Schulbesuch keine Ausnahmebewilligung des Departements vorliegt, erfordert die Zulassung den Besuch einer Mittelschule im Kanton Graubünden
 während mindestens der letzten zwei Jahre vor der Maturitätsprüfung und für eine
-Promotion ausreichende Leistungen in der Abschlussklasse. *
-Art. 16
+Promotion ausreichende Leistungen in der Abschlussklasse.
+Art. 20
 Maturaarbeit
 1
-Schülerinnen und Schüler müssen alleine oder in einer Gruppe eine den Bestimmungen des Maturitätsanerkennungsreglementes 1) entsprechende, eigenständige
-schriftliche oder schriftlich kommentierte Maturaarbeit erstellen und mündlich präsentieren.
+Schülerinnen und Schüler müssen alleine oder in einer Gruppe eine den Bestimmungen des MAV/MAR entsprechende eigenständige schriftliche oder schriftlich
+kommentierte Maturaarbeit erstellen und mündlich präsentieren.
 2
 Die schriftlichen und mündlichen Leistungen der Maturaarbeit werden einzeln bewertet. Die Promotionsnote für die Maturaarbeit wird als gewichteter und auf ganze
 und halbe Noten gerundeter Durchschnitt aus der schriftlichen und der mündlichen
-Leistung berechnet. Die schriftliche Leistung wird mit drei Viertel und die mündliche Leistung mit einem Viertel gewichtet. *
-3
-Bei Nichteinhaltung des von der Schulleitung festgelegten Abgabetermins für die
-schriftliche Maturaarbeit wird diese mit der Note 1 bewertet. *
-
-1)
-
-4
-
-AGS 1995, 3359
+Leistung berechnet. Die schriftliche Leistung wird mit drei Vierteln und die mündliche Leistung mit einem Viertel gewichtet.
+5
 
 425.050
-Art. 17
+3
+
+Bei Nichteinhaltung des von der Schulleitung festgelegten Abgabetermins für die
+schriftliche oder schriftlich kommentierte Maturaarbeit wird diese mit der Note 1 bewertet.
+4
+Enthalten wesentliche Teile der schriftlichen oder schriftlich kommentierten Maturaarbeit fremdes geistiges Eigentum unter Umgehung der geltenden Zitierregeln,
+wird die schriftliche oder schriftlich kommentierte Maturaarbeit mit der Note 1 be wertet.
+Art. 21
 Maturitätsfächer
 1
-Die Maturitätsfächer richten sich nach den Bestimmungen des Maturitätsanerkennungsreglementes2) und dieser Verordnung.
+Die Maturitätsfächer richten sich nach den Bestimmungen des MAV/MAR. Davon
+kann höchstens ein Grundlagenfach frühestens im dritten Ausbildungsjahr des vierjährigen Gymnasiums abgeschlossen werden.
 2
-Die Prüfungsinhalte für die Maturitätsprüfungen umfassen die Lerninhalte der
-Lehrpläne der letzten beiden Jahre vor dem Abschluss. *
-Art. 18
+Die Prüfungsinhalte für die Maturitätsprüfung umfassen die Lerninhalte der Lehrpläne der letzten beiden Ausbildungsjahre des vierjährigen Gymnasiums.
+Art. 22
 Prüfungsfächer
 1
-Schriftlich geprüft werden die Erstsprache, die zweite Landessprache, Mathematik,
-das Schwerpunktfach und ein weiteres Grundlagenfach, das sich nicht mit den anderen schriftlichen Prüfungsfächern überschneidet.
-2
-Das fünfte schriftlich geprüfte Fach wird durch das Amt auf Antrag der Schulleitung bestimmt. *
-3
-Mündlich geprüft werden die Erstsprache, die zweite Landessprache, Mathematik,
-das Schwerpunktfach und das Ergänzungsfach.
-Art. 19
+Schriftlich und mündlich geprüft werden die Erstsprache, die zweite Landessprache, Mathematik, das Schwerpunktfach sowie das Ergänzungsfach.
+Art. 23
 Expertinnen und Experten
 1
-Zur Beaufsichtigung der Prüfungen setzt das Departement in erster Linie Fachexpertinnen und Fachexperten ein. *
+Zur Beaufsichtigung der Maturitätsprüfungen setzt das Amt in der Regel Fachexpertinnen und Fachexperten ein. Als Expertinnen und Experten können vom Amt
+insbesondere Lehrpersonen der kantonalen und privaten Mittelschulen eingesetzt
+werden.
 2
-Die Expertinnen und Experten verfügen über ein Weisungsrecht in den die Prüfung
-betreffenden Belangen.
+Die Expertinnen und Experten verfügen über ein Weisungsrecht in den die Maturitätsprüfungen betreffenden Belangen.
 3
 Die Expertinnen und Experten beurteilen die schriftlichen Aufgabenstellungen und
-nehmen an den mündlichen Prüfungen sowie den Prüfungskonferenzen teil. Sie können an schriftlichen Prüfungen teilnehmen.
+nehmen an den mündlichen Maturitätsprüfungen sowie den Prüfungskonferenzen
+teil. Sie können an schriftlichen Maturitätsprüfungen teilnehmen.
 4
-Die Expertinnen und Experten erstatten dem Amt im Anschluss an die Prüfungen
-schriftlich Bericht. *
-Art. 20 *
+Die Expertinnen und Experten erstatten dem Amt im Anschluss an die Maturitätsprüfungen schriftlich Bericht.
+Art. 24
 Hilfsmittel
 1
-An der Prüfung sind Hilfsmittel zulässig.
+Das Amt erlässt Bestimmungen über die an den Maturitätsprüfungen zulässigen
+Hilfsmittel.
 2
-Das Amt bestimmt die an den Prüfungen zulässigen Hilfsmittel. Die Schulleitung
-informiert die Kandidatinnen und Kandidaten entsprechend.
-Art. 20a *
-Nachteilsausgleich
+Die Schulleitung stellt sicher, dass die Kandidatinnen und Kandidaten vor Beginn
+der Maturitätsprüfung über die zulässigen Hilfsmittel informiert werden.
+Art. 25
+Durchführung der Maturitätsprüfung
 1
-Das Amt erlässt Bestimmungen zur Gewährung des Nachteilsausgleichs.
-Art. 21
-Durchführung der Prüfung
-1
-Während der schriftlichen Prüfungen werden die Kandidatinnen und Kandidaten in
-der Regel von Lehrpersonen beaufsichtigt. *
-
-2)
-
-AGS 1995, 3359
-
-5
+Während der schriftlichen Maturitätsprüfungen werden die Kandidatinnen und
+Kandidaten in der Regel von Lehrpersonen beaufsichtigt.
+6
 
 425.050
 2
 
 Die schriftlichen Prüfungsarbeiten werden von den Lehrpersonen korrigiert und bewertet. Die Schulleitung stellt die korrigierten und bewerteten Prüfungsarbeiten vor
-den mündlichen Prüfungen den Expertinnen und Experten zu. *
+den mündlichen Maturitätsprüfungen den Expertinnen und Experten zu.
 3
-An Schulen mit mehreren parallel geführten Abschlussklassen sind die schriftlichen Prüfungen als einheitliche Hausprüfungen durchzuführen. Für die schriftliche
-Prüfung im Schwerpunktfach kann das Amt in Teilbereichen unterschiedliche Aufgabenstellungen bewilligen. *
-Art. 22
+An Schulen mit mehreren parallel geführten Abschlussklassen sind die schriftlichen Maturitätsprüfungen in der Regel als einheitliche Hausprüfungen durchzuführen. Über Ausnahmen entscheidet das Amt auf Antrag der Schulleitung.
+Art. 26
 Unredlichkeiten
 1
-Die Benützung unerlaubter Hilfsmittel sowie jede Unredlichkeit hat den Ausschluss von der Maturitätsprüfung zur Folge. Bereits abgelegte Prüfungen werden
-nicht bewertet und die Maturitätsprüfung gilt als nicht bestanden. *
+Unredlichkeiten, insbesondere die Verwendung unerlaubter Hilfsmittel, die unerlaubte Kommunikation mit Dritten sowie die Missachtung der Prüfungsanweisungen, oder der Versuch zur Begehung einer Unredlichkeit haben den Ausschluss von
+der Maturitätsprüfung zur Folge. Bereits abgelegte Maturitätsprüfungen werden
+nicht bewertet und die Maturität gilt als nicht bestanden.
 2
-Diese Bestimmung wird den Kandidatinnen und Kandidaten vor Beginn der Maturitätsprüfung mündlich bekannt gegeben. *
-Art. 23 *
-
-…
-
-Art. 24
+Die Schulleitung stellt sicher, dass diese Bestimmungen den Kandidatinnen und
+Kandidaten vor Beginn der Maturitätsprüfung bekannt gegeben werden.
+Art. 27
+Noten der Maturitätsprüfungen
+1
+Die schriftlichen Maturitätsprüfungen werden mit Viertelnoten, halben und ganzen
+Noten, die mündlichen Maturitätsprüfungen mit halben und ganzen Noten bewertet.
+2
+In Fächern, die an der Maturitätsprüfung sowohl schriftlich als auch mündlich geprüft werden, ergibt sich die Note aus dem nicht gerundeten Durchschnitt der Noten
+der schriftlichen und der mündlichen Prüfung.
+Art. 28
 Maturitätsnoten
 1
-Die Maturitätsnoten werden gemäss den Bestimmungen des Maturitätsanerkennungsreglementes1) gesetzt. *
-Art. 25
-Bestehensnormen *
+Die Maturitätsnoten werden gemäss den Bestimmungen des MAV/MAR gesetzt.
+Art. 29
+Bestehensnormen
 1
-Es gelten die Bestehensnormen des Maturitätsanerkennungsreglementes 2).
-Art. 26
+Es gelten die Bestehensnormen des MAV/MAR.
+Art. 30
 Prüfungskommission
 1
-Über das Bestehen beziehungsweise das Nichtbestehen der Maturitätsprüfung entscheidet eine Prüfungskommission, welche aus der Prüfungsleiterin oder dem Prüfungsleiter, den Expertinnen und Experten sowie den prüfenden Lehrpersonen besteht. *
-Art. 27
-Wiederholung der Prüfung
-1
-Kandidatinnen oder Kandidaten, welche die Maturitätsprüfung nicht bestanden haben, werden am Ende des folgenden Schuljahres zu einer zweiten Maturitätsprüfung
-zugelassen. Sie werden grundsätzlich in allen Prüfungsfächern geprüft. *
-2
-…*
-3
-Die Bewertung der Maturaarbeit sowie die Note eines vor der Abschlussklasse mit
-einer Maturitätsprüfung abgeschlossenen Faches können auf Antrag der Kandidatinnen oder Kandidaten an die Schulleitung übernommen werden. *
-1)
-2)
-
-6
-
-AGS 1995, 3359
-AGS 1995, 3359
-
-425.050
-Art. 28 *
-
-…
-
-Art. 29
-Ausgestaltung des Maturitätsausweises
-1
-Es gelten die Bestimmungen des Maturitätsanerkennungsreglementes 1).
-
-4. Schlussbestimmung
+Über das Bestehen beziehungsweise das Nichtbestehen der Maturität entscheidet
+eine Prüfungskommission, welche aus der Prüfungsleiterin oder dem Prüfungsleiter,
+den Expertinnen und Experten sowie den prüfenden Lehrpersonen besteht.
 Art. 31
-Inkrafttreten
+Wiederholung der Maturitätsprüfung
 1
-Diese Verordnung tritt am 1. August 1999 in Kraft.
-2
-Der Vollzug dieser Verordnung obliegt dem Amt. *
-
-1)
-
-AGS 1995, 3359
+Kandidatinnen oder Kandidaten, welche die Maturität nicht bestanden haben, werden am Ende des folgenden Schuljahres zu einer zweiten Maturitätsprüfung zugelassen. Sie werden in allen Prüfungsfächern geprüft.
 
 7
+
+425.050
+2
+
+Wer nach Nichtbestehen der Maturität die Abschlussklasse wiederholt, muss für die
+Zulassung zu einer zweiten Maturitätsprüfung die Voraussetzungen gemäss Artikel 19 erfüllen.
+3
+Die Bewertung der Maturaarbeit wird auf Antrag der Kandidatinnen und Kandidaten an die Schulleitung übernommen.
+Art. 32
+Ausgestaltung des Maturitätsausweises
+1
+Der Besuch von immersiv unterrichteten Fächern wird im Maturitätsausweis aufgeführt.
+2
+Im Maturitätsausweis können zusätzliche Einträge, insbesondere die Note für Turnen und Sport sowie während der letzten beiden Jahre der Maturitätsausbildung er langte Sprachzertifikate, aufgeführt werden.
+Art. 33
+Unterschrift
+1
+Die Maturitätsausweise werden von der Departementsvorsteherin beziehungsweise
+dem Departementsvorsteher sowie der beziehungsweise dem Leitenden der jeweiligen Mittelschule unterzeichnet.
+
+4. Schlussbestimmung
+Art. 34
+Vollzug
+1
+Der Vollzug dieser Verordnung obliegt dem Amt.
+
+8
 
 425.050
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-06.07.1999
-22.06.2004
-10.08.2004
-10.08.2004
-01.03.2005
-01.03.2005
-01.03.2005
-02.08.2008
-02.09.2008
-02.09.2008
-02.09.2008
-02.09.2008
-02.09.2008
-02.09.2008
-07.07.2009
-07.07.2009
-07.07.2009
-07.07.2009
-07.07.2009
-20.09.2011
-11.12.2012
-09.07.2013
-09.07.2013
-09.07.2013
-09.07.2013
-09.07.2013
-09.07.2013
-09.07.2013
-09.07.2013
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-
-8
+25.06.2019
 
 Inkrafttreten
-01.08.1999
-01.08.2004
-15.08.2004
-15.08.2004
-01.03.2005
-01.03.2005
-01.03.2005
-01.01.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.10.2011
-01.01.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
+01.08.2019
 
 Element
 Erlass
-Art. 11 Abs. 3
-Art. 19 Abs. 1
-Art. 28
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 27 Abs. 1
-Erlasstitel
-Art. 13 Abs. 3
-Art. 16 Abs. 2
-Art. 18 Abs. 2
-Art. 21 Abs. 3
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 10a
-Art. 11 Abs. 2
-Art. 15
-Art. 20
-Art. 31 Abs. 2
-Art. 11a
-Art. 6 Abs. 1
-Art. 1 Abs. 1
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 16 Abs. 3
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 4 Abs. 3
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 7 Abs. 1
-Art. 8 Abs. 2
-Art. 9
-Art. 10 Abs. 2
-Art. 10a Abs. 1
-Art. 10a Abs. 2
-Art. 11 Abs. 3
-Art. 12 Abs. 1
-Art. 12 Abs. 1, a)
-Art. 12 Abs. 1, b)
-Art. 12 Abs. 1, c)
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 15 Abs. 1
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 17 Abs. 2
-Art. 18 Abs. 2
-Art. 19 Abs. 4
-Art. 20a
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 23
 
 Änderung
 Erstfassung
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 AGS Fundstelle
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-
-425.050
-Beschluss
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-
-Inkrafttreten
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Element
-Art. 24 Abs. 1
-Art. 25
-Art. 26 Abs. 1
-Art. 27 Abs. 1
-Art. 27 Abs. 3
-
-Änderung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
+2019-009
 
 9
 
@@ -657,327 +381,17 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Erlasstitel
-Art. 1 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 7 Abs. 1
-Art. 8 Abs. 2
-Art. 9
-Art. 10 Abs. 2
-Art. 10a
-Art. 10a Abs. 1
-Art. 10a Abs. 2
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 3
-Art. 11a
-Art. 12 Abs. 1
-Art. 12 Abs. 1, a)
-Art. 12 Abs. 1, b)
-Art. 12 Abs. 1, c)
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 13 Abs. 3
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 15
-Art. 15 Abs. 1
-Art. 16 Abs. 2
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 16 Abs. 3
-Art. 17 Abs. 2
-Art. 18 Abs. 2
-Art. 18 Abs. 2
-Art. 19 Abs. 1
-Art. 19 Abs. 4
-Art. 20
-Art. 20a
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 23
-Art. 24 Abs. 1
-Art. 25
-Art. 26 Abs. 1
-Art. 27 Abs. 1
-Art. 27 Abs. 1
 
 10
 
 Beschluss
-06.07.1999
-02.08.2008
-09.07.2013
-30.06.2015
-30.06.2015
-09.07.2013
-09.07.2013
-09.07.2013
-09.07.2013
-30.06.2015
-09.07.2013
-09.07.2013
-30.06.2015
-30.06.2015
-11.12.2012
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-07.07.2009
-30.06.2015
-30.06.2015
-07.07.2009
-22.06.2004
-30.06.2015
-20.09.2011
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-01.03.2005
-01.03.2005
-02.09.2008
-30.06.2015
-30.06.2015
-07.07.2009
-30.06.2015
-02.09.2008
-30.06.2015
-09.07.2013
-30.06.2015
-30.06.2015
-02.09.2008
-30.06.2015
-10.08.2004
-30.06.2015
-07.07.2009
-30.06.2015
-30.06.2015
-30.06.2015
-02.09.2008
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-01.03.2005
-30.06.2015
+25.06.2019
 
 Inkrafttreten
-01.08.1999
-01.01.2009
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2015
-01.08.2013
-01.08.2013
-01.08.2015
-01.08.2015
-01.01.2013
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2009
-01.08.2015
-01.08.2015
-01.08.2009
-01.08.2004
-01.08.2015
-01.10.2011
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.03.2005
-01.03.2005
-01.08.2009
-01.08.2015
-01.08.2015
-01.08.2009
-01.08.2015
-01.08.2009
-01.08.2015
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2009
-01.08.2015
-15.08.2004
-01.08.2015
-01.08.2009
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2009
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.03.2005
-01.08.2015
+01.08.2019
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
 
 AGS Fundstelle
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-2015-027
-
-425.050
-Element
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 27 Abs. 3
-Art. 28
-Art. 31 Abs. 2
-
-Beschluss
-02.09.2008
-02.09.2008
-30.06.2015
-10.08.2004
-07.07.2009
-
-Inkrafttreten
-01.08.2009
-01.08.2009
-01.08.2015
-15.08.2004
-01.08.2009
-
-Änderung
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-
-AGS Fundstelle
-2015-027
--
-
-11
+2019-009
