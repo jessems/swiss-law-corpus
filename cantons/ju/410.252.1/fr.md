@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.252.1"
 title: "Ordonnance concernant le programme horaire des enseignants de la scolarité obligatoire"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/49445/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/49446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9331"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ leçons au maximum peut être autorisée pour les enseignants nommés à
 plein temps. Dans ce cas, le nombre de leçons obligatoires doit être observé
 en moyenne, pour l'enseignant concerné, sur une période de six ans.
 3 Les directeurs d'école veillent au respect de ces dispositions.
-4 Le Département de de la formation, de la culture et des sports 10) arrête, par
+4 Le Département de de la formation, de la culture et des sports10) arrête, par
 
 voie de directives, les règles applicables lorsqu'un enseignant cesse son
 activité avec un excédent ou un manque d'heures par rapport au nombre de
@@ -137,15 +137,18 @@ d'enseignement à plein temps, au sens de l'article 5, est réduit d'une leçon.
 
 b) dès 60 ans
 
-Art. 10a9) En lieu et place de l'allégement prévu à l'article 10 et dès le début
-de l'année scolaire qui suit celle au cours de laquelle l'enseignant atteint l'âge
-de 60 ans, le programme hebdomadaire d'enseignement à plein temps, au
-sens de l'article 5, est réduit :
+Art. 10a9) 1 En lieu et place de l'allégement prévu à l'article 10 et dès le
+début de l'année scolaire qui suit celle au cours de laquelle l'enseignant
+atteint l'âge de 60 ans, le programme hebdomadaire d'enseignement à plein
+temps, au sens de l'article 5, est réduit :
 a) de 1.25 leçon, si l'enseignant est au bénéfice d'un taux d'activité compris
 entre 1 et 89 %;
 b) de 2 leçons, si l'enseignant est au bénéfice d'un taux d'activité compris
 entre 90 et 100 %.
+2
 
+Le tableau figurant en annexe détermine le taux d'occupation de
+l'enseignant.11)
 c) disposition
 transitoire
 
@@ -159,6 +162,10 @@ abrogatoire
 Art. 11 L'ordonnance du 6 décembre 1978 fixant le nombre des leçons
 obligatoires des enseignants est abrogée.
 
+3
+
+410.252.1
+
 Entrée en
 vigueur
 
@@ -170,7 +177,97 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
+4
+
+410.252.1
+
+Annexe11)
+Taux d'occupation de l'enseignant au sens de l'article 10a
+Nombre total de leçons
+dispensées par semaine
+1
+1/26.75
+2
+2/26.75
 3
+3/26.75
+4
+4/26.75
+5
+5/26.75
+6
+6/26.75
+7
+7/26.75
+8
+8/26.75
+9
+9/26.75
+10
+10/26.75
+11
+11/26.75
+12
+12/26.75
+13
+13/26.75
+14
+14/26.75
+15
+15/26.75
+16
+16/26.75
+17
+17/26.75
+18
+18/26.75
+19
+19/26.75
+20
+20/26.75
+21
+21/26.75
+22
+22/26.75
+23
+23/26.75
+24
+24/26.75
+25
+25/26
+26
+26/26
+
+Taux d'occupation
+en %
+3.74
+7.48
+11.21
+14.95
+18.69
+22.43
+26.17
+29.91
+33.64
+37.38
+41.12
+44.86
+48.60
+52.34
+56.07
+59.81
+63.55
+67.29
+71.03
+74.77
+78.50
+82.24
+85.98
+89.72
+96.15
+100.00
+
+5
 
 410.252.1
 
@@ -196,6 +293,8 @@ depuis le 1er janvier 2015 (RSJU 413.254)
 9) Introduit par le ch. I de l'ordonnance du 30 juin 2015, en vigueur depuis le 1 er août 2016
 10) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 27 avril 2016, en vigueur depuis le 1er août 2016
+11) Introduit(e) par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1 er août
+2019
 2)
 
-4
+6
