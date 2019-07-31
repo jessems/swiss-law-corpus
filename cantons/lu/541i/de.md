@@ -3,15 +3,16 @@ jurisdiction: "LU"
 number: "541i"
 title: "Rahmenstudienordnung der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62580/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/184868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11837"
 format: "pdf"
 ---
 
 Nr. 541i
-Rahmenstudienordnung der Fakultät I für Römischkatholische Theologie der Universität Luzern
-vom 24. April 2013 (Stand 1. August 2013)
+Rahmenstudienordnung der Theologischen Fakultät
+der Universität Luzern *
+vom 24. April 2013 (Stand 1. August 2019)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -29,7 +30,8 @@ Religion – Wirtschaft – Politik. Die Studien- und Prüfungsordnungen der ein
 § 2
 
 Bachelor- und Masterstudienangebote
-Das Bachelor- und Masterstudienangebot der Fakultät I für Römisch-katholische Theologie der Universität Luzern (nachfolgend Fakultät) umfasst:
+Das Bachelor- und Masterstudienangebot der Theologischen Fakultät der Universität
+Luzern (nachfolgend Fakultät) umfasst: *
 a.
 das kirchlich approbierte Bachelorstudium Theologie als Vollstudium,
 b.
@@ -173,8 +175,7 @@ b.
 formuliert Studienziele für die Bachelor-, Master- und Nebenfachstudiengänge,
 c.
 bestellt die Aufnahmekommission für Personen ohne anerkannte Hochschulzulassung,
-d.
-legt mit den Stimmen ihrer Mitglieder, die einen Masterabschluss oder einen äquivalenten Abschluss besitzen, die Noten der Masterarbeiten fest.
+d. * …
 1
 
 § 12
@@ -185,7 +186,8 @@ Prüfungen werden durch Professorinnen und Professoren oder durch promovierte Do
 
 2
 
-Andere Dozentinnen und Dozenten können durch die Fakultätsversammlung zur Abnahme von Prüfungen ermächtigt werden.
+Andere Dozentinnen und Dozenten werden durch Erteilung eines Lehrauftrages von
+der Fakultät zur Abnahme von Prüfungen ermächtigt. *
 
 § 13
 
@@ -256,19 +258,20 @@ Nr. 541i
 
 5
 
-4 Prüfungen und schriftliche Arbeiten
+4 Leistungskontrollen *
 § 18
 1
-
-Prüfungen
-Die Fakultät führt Lehrveranstaltungsprüfungen und Masterprüfungen durch.
-
 2
 
-Die Fakultät unterscheidet zwischen benoteten Lehrveranstaltungsprüfungen und unbenoteten Leistungsnachweisen.
+Modalitäten *
+Die Fakultät führt Leistungskontrollen gemäss § 26 durch. *
+…*
+
 3
 
-Der Verlauf von benoteten mündlichen Prüfungen wird in einem Protokoll festgehalten. Ebenfalls werden wiederholte unbenotete mündliche Prüfungen protokolliert.
+Der Verlauf von schriftlichen sowie benoteten mündlichen Prüfungen wird in einem
+Protokoll festgehalten. Ebenfalls werden wiederholte unbenotete mündliche Prüfungen
+protokolliert. *
 4
 
 Benotete mündliche Prüfungsleistungen werden von der Examinatorin oder dem Examinator nach Anhören der Beisitzerin oder des Beisitzers bewertet.
@@ -407,17 +410,17 @@ sprachlich korrekter Darstellung wissenschaftlicher Sachverhalte sowie eine gewi
 Eigenständigkeit in der Behandlung der Fragestellung erkennen lassen.
 3
 
-Die Masterarbeit wird von der Fakultätsversammlung auf Antrag der zuständigen Professorin oder des zuständigen Professors sowie einer zweiten Gutachterin oder eines
-zweiten Gutachters benotet.
+Die Masterarbeit wird von der betreuenden Professorin oder dem betreuenden Professor sowie einer zweiten Gutachterin oder einem zweiten Gutachter benotet. *
 4
 
-Die zweite Gutachterin oder der zweite Gutachter wird von der zuständigen Professorin oder dem zuständigen Professor vorgeschlagen. Zweite Gutachterinnen und Gutachter müssen promoviert sein und in der Regel der Fakultät angehören. Privatdozentinnen
+Die zweite Gutachterin oder der zweite Gutachter wird von der betreuenden Professorin oder dem betreuenden Professor vorgeschlagen. Zweite Gutachterinnen und Gutachter müssen promoviert sein und in der Regel der Fakultät angehören. Privatdozentinnen
 und Privatdozenten sind in Bezug auf die Betreuung von wissenschaftlichen Arbeiten
-den Professorinnen und Professoren gleichgestellt.
+den Professorinnen und Professoren gleichgestellt. *
 5
 
-Masterarbeiten dürfen von der Verfasserin oder dem Verfasser nur mit Zustimmung der
-Fakultätsversammlung und unter Beachtung eventueller Auflagen veröffentlicht werden.
+Masterarbeiten dürfen von der Verfasserin oder dem Verfasser mit dem schriftlichen
+Einverständnis der betreuenden Professorin oder des betreuenden Professors und unter
+Beachtung eventueller Auflagen veröffentlicht werden. *
 
 § 26
 
@@ -562,15 +565,13 @@ eine Liste der erworbenen Credits und der Noten oder Leistungsbeurteilungen.
 
 § 31
 
-Leistungsausweise
-Alle Studierenden erhalten für jede erfolgreich erbrachte Studienleistung einen Leistungsausweis.
+Leistungsbestätigungen *
+Alle Studierenden erhalten für jede erfolgreich erbrachte Studienleistung eine Leistungsbestätigung. *
 1
 
 2
 
-Leistungsausweise enthalten den Titel der Lehrveranstaltung oder die Bezeichnung der
-Studienleistung, die Anzahl der erworbenen Credits und das Ergebnis einer allfälligen
-Prüfung oder schriftlichen Arbeit. Der Leistungsausweis wird vom zuständigen Dozenten oder der zuständigen Dozentin unterzeichnet.
+…*
 
 5 Schlussbestimmungen
 § 32
@@ -580,77 +581,238 @@ Die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der Verordnu
 über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und privaten Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung)2.
 1
 
-§ 33
+§ 33 *
 
-Aufhebung bisherigen Rechts
-Die Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie
-der Universität Luzern vom 4. Dezember 20023 wird aufgehoben.
-1
+…
+
+§ 34 *
+
+…
+
+§ 35 *
+
+…
 
 2
-3
 
 SRL Nr. 544
-G 2002 593 (SRL Nr. 541a)
 
 10
 
 Nr. 541i
 
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Erlasstitel
+§ 2 Abs. 1
+§ 11 Abs. 1, d.
+§ 12 Abs. 2
+Titel 4
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 25 Abs. 3
+§ 25 Abs. 4
+§ 25 Abs. 5
+§ 31
+§ 31 Abs. 1
+§ 31 Abs. 2
+§ 33
 § 34
-
-Übergangsbestimmungen
-Für immatrikulierte Studierende, die ihr Studium nach der Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom
-4. Dezember 20024 begonnen haben, werden in den Studien- und Prüfungsordnungen
-der einzelnen Studiengänge Übergangsbestimmungen formuliert.
-1
-
 § 35
-1
 
-4
+Beschlussdatum
+24.04.2013
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
 
 Inkrafttreten
-Die Rahmenstudienordnung tritt am 1. August 2013 in Kraft.
+01.08.2013
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
-G 2002 593 (SRL Nr. 541a)
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+Fundstelle G
+G 2013 244
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
 
 Nr. 541i
 
 11
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-24.04.2013
-
-Inkrafttreten
-01.08.2013
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2013 244
-
-12
-
-Nr. 541i
-
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 24.04.2013
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
 
 Inkrafttreten
 01.08.2013
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 Erlass
+Erlasstitel
+§ 2 Abs. 1
+§ 11 Abs. 1, d.
+§ 12 Abs. 2
+Titel 4
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 25 Abs. 3
+§ 25 Abs. 4
+§ 25 Abs. 5
+§ 31
+§ 31 Abs. 1
+§ 31 Abs. 2
+§ 33
+§ 34
+§ 35
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Fundstelle G
 G 2013 244
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
+G 2019-031
