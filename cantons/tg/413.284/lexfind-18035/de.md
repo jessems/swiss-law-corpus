@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.284"
 title: "Personalreglement der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/89302/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/89303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18035"
 format: "pdf"
 ---
@@ -13,8 +13,10 @@ format: "pdf"
 
 Personalreglement der Thurgauisch-Schaffhauserischen
 Maturitätsschule für Erwachsene
-vom 4. Dezember 2013 (Stand 1. Februar 2014)
+vom 4. Dezember 2013 (Stand 1. August 2019)
 
+Erlassen von der Aufsichtskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene gestützt auf § 6 Abs. 2 lit. a der Vereinbarung über die
+Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene (RB 413.28). *
 § 1
 Geltungsbereich
 1 Dieses Reglement legt die Anstellungsbedingungen für die öffentlich-rechtlich
@@ -35,13 +37,38 @@ Ergänzendes Recht
 den Prorektor oder die Prorektorin sowie den Leiter oder die Leiterin Administration
 die personalrechtlichen Bestimmungen für das Staatspersonal des Kantons Thurgau
 sinngemäss.
-2 Für Lehrpersonen gelten die Bestimmungen für die Lehrpersonen an thurgauischen
-Mittelschulen sinngemäss, soweit dieses Reglement nichts Abweichendes regelt.
+2 Für Lehrpersonen gelten, soweit dieses Reglement nichts Abweichendes regelt,
+sinngemäss: *
+1. * § 1 und § 8 - § 11 der Verordnung des Grossen Rates über die Besoldung der
+Lehrpersonen sowie
+2. * die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen, ausser die §§
+31-32, 34, 37-40, 43-52 sowie 55-63.
+§ 2bis *
+Schulleitung
+1 Die Schulleitung besteht aus dem Rektor oder der Rektorin, einem Prorektor oder
+einer Prorektorin und einem Leiter oder einer Leiterin Administration.
+
+* Änderungstabelle am Schluss des Erlasses
+
+1
+
+413.284
 § 3
-Anstellung
-1 Rektor und Rektorin sowie Prorektor oder Prorektorin werden von der Aufsichtskommission mit schriftlichem Entscheid angestellt.
+
+Personalreglement Maturitätsschule für Erwachsene TG/SH
+
+Anstellung und Personalführung *
+
+Rektor und Rektorin sowie Prorektor oder Prorektorin werden von der Aufsichtskommission mit schriftlichem Entscheid angestellt.
 2 Leiter oder Leiterin Administration und Lehrpersonen werden vom Rektor oder
 von der Rektorin mit schriftlichem Entscheid angestellt.
+3 Für die allgemeine Personalführung sind zuständig: *
+1.
+Die Aufsichtskommission gegenüber dem Rektor oder der Rektorin;
+2.
+Der Rektor oder die Rektorin gegenüber den übrigen Mitgliedern der Schulleitung und gegenüber den Lehrpersonen.
+1
+
 § 4
 Lehrpersonen
 1 Als Lehrpersonen können angestellt werden:
@@ -52,36 +79,45 @@ Personen, welche über eine Ausbildung mit Master oder einen gleichwertigen
 Abschluss verfügen;
 3.
 Studentinnen und Studenten.
+2 Über Ausnahmen entscheidet der Präsident oder die Präsidentin der Aufsichtskommission im Einzelfall. *
+§ 5
+Dauer der Anstellung
+1 Anstellungen können befristet oder unbefristet erfolgen. *
+2 Befristete Anstellungsverhältnisse sind für nachfolgende Mitarbeiter und Mitarbeiterinnen wie folgt möglich: *
+1. * Lehrpersonen in der Maturitätsausbildung werden für die Dauer von mindestens einem Semester befristet angestellt. Für den Passerellenkurs erfolgt die
+Anstellung für mindestens eine Kursdauer. Ohne Unterbruch können Lehrpersonen längstens für sechs Semester oder die Dauer von drei Passerellenkursen
+befristet angestellt werden.
+2. * Die übrigen Mitarbeiter und Mitarbeiterinnen können bis zu zwei Jahre befristet angestellt werden. Eine Befristung ist insbesondere bei zeitlich eingrenzbaren Projekten, zur Überbrückung von ausserordentlichem Arbeitsanfall oder
+längerer Absenzen infolge Krankheit oder Unfall vorzusehen.
+2bis Die Weiterführung oder Nichtweiterführung von befristeten Anstellungen wird
+der Lehrperson nach Vorliegen der definitiven Klassenzahlen und Fächerführung
+schriftlich bis zum 30. Juni für das Herbstsemester beziehungsweise bis zum 31. Dezember für das Frühlingssemester mitgeteilt, bei Passerellenkursen bis 30. Juni. *
+3 … *
 
-* Änderungstabelle am Schluss des Erlasses
-
-1
-
-413.284
+2
 
 Personalreglement Maturitätsschule für Erwachsene TG/SH
 
-Über Ausnahmen entscheidet der Präsident der Aufsichtskommission im Einzelfall.
-2
-
-§ 5
-Dauer der Anstellung
-1 Lehrpersonen werden jeweils für ein Semester angestellt. Für die Passerellenkurse
-erfolgt die Anstellung auf Kursdauer.
-2 Weiterführung oder Nichtweiterführung von Anstellungen werden der Lehrperson
-nach Vorliegen der definitiven Klassenzahlen und Fächerführung schriftlich bis 30.
-Juni für das Herbstsemester beziehungsweise 31. Dezember für das Frühlingssemester mitgeteilt, bei Passerellenkursen bis 30. Juni.
-3 Die Anstellung aller anderen Mitarbeiterinnen und Mitarbeiter ist in der Regel unbefristet. Die Kündigungsfristen richten sich nach § 19 der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals1).
 § 6
+
+413.284
+
 Pensum und Beschäftigungsgrad
-1 Das Pensum jeder Lehrperson wird vom Rektor oder von der Rektorin jeweils für
-ein Semester festgelegt.
-2 Für alle anderen Mitarbeiterinnen und Mitarbeiter ist der im Anstellungsentscheid
-festgelegte Beschäftigungsgrad massgebend.
+
+Das Pensum der befristet angestellten Lehrpersonen wird vom Rektor oder von der
+Rektorin jeweils für ein Semester oder eine Kursdauer festgelegt. *
+1bis Für unbefristet angestellte Lehrpersonen wird vom Rektor oder der Rektorin eine
+Pensenbandbreite festgelegt. Diese ist so festzulegen, dass zwischen dem oberen und
+dem unterem Wert nicht mehr als 20% einer vollen Anstellung liegt. Das aktuelle
+Pensum wird vom Rektor oder der Rektorin bis 30. Juni für das Herbstsemester beziehungsweise bis 31. Dezember für das Frühlingssemester schriftlich mitgeteilt. *
+2 Für alle übrigen Mitarbeiterinnen und Mitarbeiter ist der im Anstellungsentscheid
+festgelegte Beschäftigungsgrad massgebend. *
+1
+
 § 7
 Besoldung
 1 Die Einreihung der Besoldung des Rektors oder der Rektorin, des Prorektors oder
-Prorektorin und des Leiters oder der Leiterin Administration richtet sich in Anlehnung an die Besoldungsverordnung2) nach den Einreihungsgrundsätzen für das
+Prorektorin und des Leiters oder der Leiterin Administration richtet sich in Anlehnung an die Besoldungsverordnung1) nach den Einreihungsgrundsätzen für das
 Staatspersonal.
 2 Es gelten folgende Zuordnungen:
 1.
@@ -99,26 +135,15 @@ der Berufserfahrung gemäss Tabelle im Anhang.
 § 8
 Rechtsschutz
 1 Gegen personalrechtliche Entscheide des Rektors oder der Rektorin steht der Rekurs bei der Aufsichtskommission offen.
-1)
-2)
-
-2
-
-177.112
-177.22
-
-Personalreglement Maturitätsschule für Erwachsene TG/SH
-
-413.284
-
-Personalrechtliche Entscheide der Aufsichtskommission können mit Rekurs bei der
+2 Personalrechtliche Entscheide der Aufsichtskommission können mit Rekurs bei der
 Rekurskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene angefochten werden.
-2
+§ 9*
 
-§ 9
-Inkrafttreten
-1 Dieses Reglement tritt am 1. Februar 2014 in Kraft und ersetzt das Reglement vom
-9. November 2010.
+1)
+
+…
+
+RB 177.22
 
 3
 
@@ -129,20 +154,110 @@ Personalreglement Maturitätsschule für Erwachsene TG/SH
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Ingress
+§ 2 Abs. 2
+§ 2 Abs. 2, 1.
+§ 2 Abs. 2, 2.
+§ 2bis
+§3
+§ 3 Abs. 3
+§ 4 Abs. 2
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 2, 1.
+§ 5 Abs. 2, 2.
+§ 5 Abs. 2bis
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 6 Abs. 2
+§9
 
 4
 
 Beschluss
 04.12.2013
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
+24.05.2019
 
 Inkrafttreten
 01.02.2014
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
 
 Amtsblatt
 4/2014
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
+29/2019
 
 413.284
 Anhang
