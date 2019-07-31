@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/134299/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/134300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die
 Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
-vom 01.07.2015 (Stand 01.08.2018)
+vom 01.07.2015 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Bern, der Staatsrat des Kantons Neuenburg,
 die Regierung des Kantons Jura,
@@ -306,6 +306,20 @@ Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
 Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles > Fréquentation d’une école extracantonale > Conventions sur les contributions aux frais d'enseignement
+Art. A1-4 *
+1
+Die Änderung vom 28. Januar 2019 des Anhangs zur BEJUNE-Vereinbarung
+wird nur in Form eines Verweises veröffentlicht.
+Er kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles > Fréquentation d’une école extracantonale > Conventions sur les contributions aux frais d'enseignement
+
+439.15-1
+
+8
 
 Neuenburg, 6. Juli 2015
 Im Namen des Staatsrates
@@ -320,28 +334,32 @@ Im Namen des Regierungsrates
 Der Präsident: Hans-Jürg Käser
 Der Staatsschreiber: Christoph Auer
 
-439.15-1
+9
 
-8
+439.15-1
 
 Änderungstabelle - nach Beschluss
 Beschluss
 01.07.2015
 05.04.2017
 20.04.2018
+28.01.2019
 
 Inkrafttreten
 01.08.2015
 01.08.2017
 01.08.2018
+01.08.2019
 
 Element
 Erlass
 Art. A1-2
 Art. A1-3
+Art. A1-4
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 eingefügt
 
@@ -349,29 +367,34 @@ BAG-Fundstelle
 15-51
 17-037
 18-046
-
-9
+19-024
 
 439.15-1
+
+10
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. A1-2
 Art. A1-3
+Art. A1-4
 
 Beschluss
 01.07.2015
 05.04.2017
 20.04.2018
+28.01.2019
 
 Inkrafttreten
 01.08.2015
 01.08.2017
 01.08.2018
+01.08.2019
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 eingefügt
 
@@ -379,3 +402,4 @@ BAG-Fundstelle
 15-51
 17-037
 18-046
+19-024

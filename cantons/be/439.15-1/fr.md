@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/134299/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/134300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais
 d'enseignement (Convention BEJUNE)
-du 01.07.2015 (état au 01.08.2018)
+du 01.07.2015 (état au 01.08.2019)
 
 Le Conseil-exécutif du Canton de Berne, Le Gouvernement de la République
 et Canton du Jura, Le Conseil d'Etat de la République et canton de Neuchâtel,
@@ -324,7 +324,23 @@ Elle est également disponible sur Internet à l’adresse suivante:
 http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles >
 Fréquentation d’une école extracantonale > Conventions sur les contributions
 aux frais d'enseignement
+Art. A1-4 *
+1
+La modification du 28 janvier 2019 de l’annexe à la Convention BEJUNE est
+uniquement publiée sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet à l’adresse suivante:
+http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles >
+Fréquentation d’une école extracantonale > Conventions sur les contributions
+aux frais d'enseignement
 
+439.15-1
+
+8
 Neuchâtel, le 6 juillet 2015
 Au nom du Conseil d’Etat,
 la présidente: Monika Maire-Hefti
@@ -338,20 +354,22 @@ Au nom du Conseil-exécutif,
 le président: Hans-Jürg Käser
 le chancelier: Christoph Auer
 
-439.15-1
+9
 
-8
+439.15-1
 
 Tableau des modifications par date de décision
 Décision
 01.07.2015
 05.04.2017
 20.04.2018
+28.01.2019
 
 Entrée en vigueur
 01.08.2015
 01.08.2017
 01.08.2018
+01.08.2019
 
 Elément
 
@@ -362,18 +380,21 @@ Référence ROB
 Texte législatif
 Art. A1-2
 Art. A1-3
+Art. A1-4
 
 première version
+introduit
 introduit
 introduit
 
 15-51
 17-037
 18-046
-
-9
+19-024
 
 439.15-1
+
+10
 
 Tableau des modifications par disposition
 Elément
@@ -383,15 +404,18 @@ Décision
 Texte législatif
 Art. A1-2
 Art. A1-3
+Art. A1-4
 
 01.07.2015
 05.04.2017
 20.04.2018
+28.01.2019
 
 Entrée en vigueur
 01.08.2015
 01.08.2017
 01.08.2018
+01.08.2019
 
 Modification
 
@@ -400,7 +424,9 @@ Référence ROB
 première version
 introduit
 introduit
+introduit
 
 15-51
 17-037
 18-046
+19-024
