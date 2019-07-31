@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/459"
 title: "Ordinanza del 22 giugno 2011 sulle fondazioni d'investimento (OFond)"
 short: "OFond"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20140701-it-pdf-a.pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20190801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20190801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle fondazioni d’investimento
 831.403.2
 
 (OFond)
-del 10 e 22 giugno 2011 (Stato 1° luglio 2014)
+del 10 e 22 giugno 2011 (Stato 1° agosto 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 53k della legge federale del 25 giugno 19821
@@ -64,7 +64,7 @@ RS 831.40
 
 831.403.2
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Sezione 2: Assemblea degli investitori
 Art. 3
@@ -91,14 +91,9 @@ delibera sulle proposte di modifica degli statuti rivolte all’autorità di vig
 
 b.
 
-approva la modifica del regolamento della fondazione e dei regolamenti speciali, comprese le direttive di investimento, fatte salve eventuali deleghe
-della competenza normativa al consiglio di fondazione (art. 13 cpv. 3);
+approva la modifica del regolamento della fondazione e dei regolamenti speciali, comprese le direttive di investimento, fatte salve eventuali deleghe della competenza normativa al consiglio di fondazione (art. 13 cpv. 3);
 
-c.
-
-nomina i membri del consiglio di fondazione, fatto salvo il diritto di nomina
-riconosciuto ai fondatori (art. 5 cpv. 2);
-
+c.3 nomina i membri del consiglio di fondazione;
 d.
 
 nomina l’ufficio di revisione;
@@ -132,21 +127,31 @@ Composizione e nomina
 (art. 53k lett. c LPP)
 
 1 Il consiglio di fondazione si compone di almeno tre membri esperti del settore.
-2 Gli statuti possono riconoscere ai fondatori il diritto di nominare una minoranza
+2 I membri e il presidente del consiglio di fondazione sono nominati dall’assemblea
 
-dei membri del consiglio di fondazione.
-
+degli investitori. I fondatori, i loro successori legali e le persone economicamente
+legate ai fondatori possono essere rappresentati al massimo da un terzo dei membri
 2
+3
 
 2
 
 RS 220
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
 
 Fondazioni d’investimento. O
 
-Art. 6
-
 831.403.2
+
+del consiglio di fondazione. Negli statuti, l’assemblea degli investitori può delegare
+al consiglio di fondazione il proprio diritto di eleggere il presidente.4
+3 Il primo consiglio di fondazione è nominato dai fondatori. Gli statuti possono
+
+riconoscere ai fondatori o ai loro successori legali il diritto di nominare un sostituto
+in caso di uscita anticipata di un membro dal consiglio di fondazione. Il mandato del
+nuovo membro dura fino alla successiva seduta dell’assemblea degli investitori.5
+Art. 6
 
 Compiti e poteri
 (art. 53k lett. c LPP)
@@ -158,12 +163,17 @@ all’assemblea degli investitori dalla legge o dagli statuti.
 
 consiglio di fondazione assicura segnatamente un’adeguata organizzazione
 d’esercizio.
+
+3 Provvede a un controllo interno adeguato alle dimensioni e alla complessità della
+
+fondazione d’investimento e assicura il debito controllo delle persone a cui sono
+stati affidati compiti delegati. Garantisce l’indipendenza degli organi di controllo.6
 Art. 7
 
 Delega di compiti
 (art. 53k lett. c LPP)
 
-1 Gli articoli 51b capoverso 1 LPP e 48f48l dell’ordinanza del 18 aprile 19843 sulla
+1 Gli articoli 51b capoverso 1 LPP e 48f48l dell’ordinanza del 18 aprile 19847 sulla
 
 previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP 2), eccetto
 gli articoli 48h capoverso 1 e 48i capoverso 1, si applicano per analogia alle persone
@@ -184,17 +194,34 @@ c.
 
 l’articolo 12 è rispettato;
 
-d.
+d.8 …
+3 I compiti delegati a terzi possono essere subdelegati solo se il consiglio di fonda-
 
-in caso di subdelega, le disposizioni sulla delega dei compiti si applicano per
-analogia. La subdelega deve permettere il controllo da parte della fondazione
-e dell’ufficio di revisione e necessita della previa approvazione del consiglio
-di fondazione. Eccetto nel quadro di un gruppo di società, è esclusa un’ulteriore subdelega;
+zione vi ha previamente acconsentito e se sono rispettate le disposizioni sulla delega
+di compiti. La fondazione e l’ufficio di revisione devono poter continuare a controllare e verificare i compiti delegati.9
 
-3 Il consiglio di fondazione assicura il debito controllo delle persone a cui sono stati
+4
+5
+6
+7
+8
+9
 
-affidati compiti e vigila sull’indipendenza degli organi di controllo.
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+RS 831.441.1
+Abrogata dal n. I dell’O del 21 giu. 2019, con effetto dal 1° ago. 2019 (RU 2019 2221).
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+
+3
+
+831.403.2
 Art. 8
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Prevenzione dei conflitti di interessi e negozi giuridici
 con persone vicine
@@ -202,24 +229,19 @@ con persone vicine
 
 1 Gli articoli 51b capoverso 2 e 51c LPP, nonché gli articoli 48h capoverso 2 e 48i
 
-capoverso 2 OPP 24 si applicano per analogia.
-2 Le persone incaricate della gestione, dell’amministrazione o dell’amministrazione
+capoverso 2 OPP 210 si applicano per analogia.
+2 Le persone incaricate dell’amministrazione o dell’amministrazione del patrimonio
 
-patrimoniale della fondazione d’investimento costituiscono al massimo un terzo dei
-membri del consiglio di fondazione. I membri del consiglio di fondazione non hanno
-diritto di voto negli affari in cui abbiano un interesse personale.
+della fondazione d’investimento non possono essere nominate al consiglio di fondazione. Se il consiglio di fondazione delega la gestione a terzi, questi non possono
+essere rappresentati nel consiglio di fondazione.11
+3 Nell’esercizio della loro attività, i membri del consiglio di fondazione non sono
 
-3
-4
+vincolati a istruzioni dei fondatori o dei loro successori legali. Non hanno diritto di
+voto negli affari in cui abbiano un interesse personale.12
+4 L’assemblea degli investitori approva il regolamento sulla prevenzione dei conflitti
 
-RS 831.441.1
-RS 831.441.1
-
-3
-
-831.403.2
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+di interessi e sui negozi giuridici con persone vicine. Negli statuti può delegare
+questo diritto al consiglio di fondazione.13
 
 Sezione 4: Ufficio di revisione
 Art. 9
@@ -229,7 +251,7 @@ Condizioni
 
 Possono esercitare la funzione di ufficio di revisione soltanto le imprese che sono
 state abilitate dall’Autorità federale di sorveglianza dei revisori in quanto imprese di
-revisione sotto sorveglianza statale ai sensi della legge del 16 dicembre 20055 sui
+revisione sotto sorveglianza statale ai sensi della legge del 16 dicembre 200514 sui
 revisori.
 Art. 10
 
@@ -246,8 +268,30 @@ inoltre che l’articolo 41 capoverso 4 sia rispettato.
 3 L’ufficio di revisione esamina inoltre le motivazioni fornite dalle fondazioni in
 
 forza dell’articolo 41 capoversi 3 e 4 della presente ordinanza in combinato disposto
-con gli articoli 92 e 93 dell’ordinanza del 22 novembre 20066 sugli investimenti
+con gli articoli 92 e 93 dell’ordinanza del 22 novembre 200615 sugli investimenti
 collettivi (OICol).
+
+10
+11
+12
+13
+14
+15
+
+4
+
+RS 831.441.1
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+RS 221.302
+RS 951.311
+
+Fondazioni d’investimento. O
+
+831.403.2
+
 4 In caso di scioglimento di un gruppo d’investimento, l’ufficio di revisione deve
 
 confermarne il regolare svolgimento al consiglio di fondazione.
@@ -265,23 +309,13 @@ Art. 11
 
 designa almeno due persone fisiche o una persona giuridica con sede in Svizzera
 quale perito incaricato delle stime.
-
-5
-6
-
-4
-
-RS 221.302
-RS 951.311
-
-Fondazioni d’investimento. O
-
-831.403.2
-
 2 Le perizie condotte da periti esteri su investimenti immobiliari all’estero devono
 
 essere verificate da una persona di cui al capoverso 1 che accerti la corretta applicazione dei principi di valutazione previsti nel regolamento e la plausibilità del risultato della perizia estera.
-3 I periti devono disporre delle qualifiche richieste ed essere indipendenti.
+3 I periti devono disporre delle qualifiche richieste ed essere indipendenti. In singoli
+
+casi l’autorità di vigilanza può impartire istruzioni al riguardo alle fondazioni
+d’investimento.16
 
 Sezione 6: Banca depositaria
 (art. 53k lett. c e d LPP)
@@ -289,12 +323,29 @@ Sezione 6: Banca depositaria
 Art. 12
 1 La banca depositaria deve essere una banca ai sensi dell’articolo 1 capoverso 1
 
-della legge dell’8 novembre 19347 sulle banche.
+della legge dell’8 novembre 193417 sulle banche (LBCR) o una succursale di una
+banca estera secondo l’articolo 2 capoverso 1 lettera a LBCR.18
 2 La fondazione può autorizzare la banca depositaria a trasferire parti del patrimonio
 
 d’investimento a depositari terzi o collettivi in Svizzera e all’estero, sempre che sia
 garantita la debita diligenza nella scelta e nell’istruzione dei depositari, nonché nel
 controllo degli stessi.
+
+16
+17
+18
+
+Per. introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+RS 952.0
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+
+5
+
+831.403.2
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Sezione 7: Atti regolatori della fondazione ed esame preliminare
 Art. 13
@@ -313,14 +364,7 @@ le loro norme.
 3 Gli statuti possono delegare al consiglio di fondazione il compito di disciplinare i
 
 settori seguenti:
-
-7
-
-a.
-
-la prevenzione dei conflitti di interessi e i negozi giuridici con persone
-vicine (art. 8);
-
+a.19 …
 b.
 
 i periti incaricati delle stime (art. 11);
@@ -340,14 +384,6 @@ la gestione e l’organizzazione dettagliata (art. 15);
 f.
 
 gli emolumenti e le spese (art. 16);
-
-RS 952.0
-
-5
-
-831.403.2
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 g.
 
@@ -377,6 +413,17 @@ Gestione e organizzazione dettagliata
 fondazione, compresi i compiti di controllo e i poteri di delega. La disciplina
 dell’organizzazione dettagliata concretizza tali norme di principio e specifica i
 compiti che il consiglio di fondazione non può delegare.
+
+19
+
+6
+
+Abrogata dal n. I dell’O del 21 giu. 2019, con effetto dal 1° ago. 2019 (RU 2019 2221).
+
+Fondazioni d’investimento. O
+
+831.403.2
+
 2 La disciplina dell’organizzazione dettagliata definisce i diritti e gli obblighi delle
 altre persone incaricate della gestione, nonché il controllo delle stesse.
 3 Deve essere adeguata alle caratteristiche della fondazione.
@@ -418,13 +465,6 @@ immobili all’estero.
 2 L’autorità di vigilanza comunica alla fondazione, per scritto ed entro un mese,
 
 l’eventuale rinuncia all’esame preliminare.
-
-6
-
-Fondazioni d’investimento. O
-
-831.403.2
-
 3 Al termine dell’esame preliminare è rilasciato un attestato di verifica.
 4 I gruppi d’investimento di cui al capoverso 1 lettera c possono essere costituiti
 
@@ -444,7 +484,13 @@ investitori.
 
 mento poco liquidi, gli statuti o il regolamento possono consentire la cessione di
 diritti tra gli investitori con il previo consenso dell’organo di gestione.
+
+7
+
+831.403.2
 Art. 19
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Impegni all’investimento
 (art. 53k lett. e LPP)
@@ -463,8 +509,26 @@ corrisposto in contanti.
 2 Gli statuti o il regolamento possono ammettere conferimenti in natura se sono
 
 compatibili con la strategia d’investimento e non pregiudicano gli interessi degli altri
-investitori del gruppo d’investimento. Salvo nel caso degli investimenti in private
-equity, i beni conferiti devono essere negoziati in borsa o in un altro mercato regolamentato e aperto al pubblico.
+investitori del gruppo d’investimento.20
+2bis Il valore equo dei beni conferiti non negoziati in borsa o in un altro mercato
+
+regolamentato è:
+a.
+
+calcolato sulla base dei ricavi o dei flussi di denaro attesi capitalizzati, tenuto
+conto di un tasso di attualizzazione adeguato ai rischi;
+
+b.
+
+stimato mediante il raffronto di valore con oggetti simili; o
+
+c.
+
+calcolato mediante un altro metodo generalmente riconosciuto.21
+
+2ter Questo valore è verificato da almeno un perito indipendente e qualificato.22
+2quater Per le quote di fondi non quotati e i diritti di gruppi d’investimento ci si basa
+sul rispettivo valore netto di inventario.23
 3 L’organo di gestione redige un rapporto in cui elenca i singoli conferimenti in
 
 natura degli investitori, indicando il loro valore di mercato al giorno del trasferimento e i diritti emessi quale corrispettivo.
@@ -477,17 +541,28 @@ Restrizioni all’emissione e al riscatto di diritti
 
 incaricati della gestione a sospendere provvisoriamente l’emissione di diritti
 nell’interesse degli investitori di un gruppo d’investimento.
-
-7
-
-831.403.2
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 2 Gli statuti o il regolamento possono prevedere che, al momento della loro costitu-
 
 zione, i gruppi d’investimento con investimenti poco liquidi possano essere limitati
 nel tempo e chiusi quanto a possibilità di riscatto dal consiglio di fondazione. Gli
+
+20
+21
+22
+23
+
+8
+
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+
+Fondazioni d’investimento. O
+
+831.403.2
+
 statuti o il regolamento devono inoltre chiudere quanto a possibilità di riscatto i
 gruppi d’investimento di cui all’articolo 28 capoverso 3.
 3 Nel caso dei gruppi d’investimento chiusi di cui al capoverso 2, gli statuti o il
@@ -529,24 +604,27 @@ Investimento del patrimonio di base
 
 1 Per quanto gli articoli 24 e 25 non dispongano altrimenti, all’investimento del
 
-patrimonio di base si applicano gli articoli 49a e 53–56a OPP 28.
+patrimonio di base si applicano gli articoli 49a e 53–56a OPP 224.
 2 È parimenti ammesso il deposito illimitato presso una banca ai sensi dell’articolo 1
 
-capoverso 1 della legge dell’8 novembre 19349 sulle banche.
+capoverso 1 LBCR25 o una succursale di una banca estera secondo l’articolo 2
+capoverso 1 lettera a LBCR.26
 
-8
-9
-
-8
+24
+25
+26
 
 RS 831.441.1
 RS 952.0
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
 
-Fondazioni d’investimento. O
-
-Art. 24
+9
 
 831.403.2
+Art. 24
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Filiali nel patrimonio di base
 (art. 53k lett. b-d LPP)
@@ -556,11 +634,9 @@ Filiali nel patrimonio di base
 trolla in quanto unica proprietaria.
 2 Le filiali nel patrimonio di base devono soddisfare le condizioni seguenti:
 
-a.
-
-devono essere una società anonima con sede in Svizzera; la sede può essere
-ubicata all’estero soltanto se ciò è nell’interesse preponderante degli investitori;
-
+a.27 devono essere una società anonima o una società a garanzia limitata con
+sede in Svizzera; la sede può essere ubicata all’estero soltanto se ciò è
+nell’interesse degli investitori;
 b.
 
 l’acquisto o la costituzione della società richiede l’approvazione dell’assemblea degli investitori della fondazione;
@@ -599,12 +675,25 @@ Partecipazioni nel patrimonio di base
 1 Più fondazioni possono partecipare congiuntamente a una società anonima svizzera
 
 non quotata in borsa, a condizione che in tal modo ne detengano l’intero capitale
-azionario. La partecipazione di ciascuna fondazione deve essere almeno del 20 per
-cento.
+azionario.28
 2 Una rappresentanza nel consiglio di amministrazione va concessa alla fondazione
 
 partecipante che ne faccia richiesta.
 3 Per il rimanente si applica per analogia l’articolo 24 capoversi 2 e 3.
+
+27
+28
+
+10
+
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+
+Fondazioni d’investimento. O
+
+831.403.2
 
 Sezione 10: Patrimonio d’investimento
 Art. 26
@@ -612,33 +701,22 @@ Art. 26
 Disposizioni generali
 (art. 53k lett. d LPP)
 
-1 Se la presente ordinanza non dispone altrimenti, gli articoli 49–56a OPP 210,
-eccetto l’articolo 50 capoversi 2, 4 e 5, si applicano per analogia al patrimonio
-d’investimento.
+1 Se
 
-10
-
-RS 831.441.1
-
-9
-
-831.403.2
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
+la presente ordinanza non dispone altrimenti, gli articoli 49–56a OPP 229,
+eccetto l’articolo 50 capoversi 2 e 4, si applicano per analogia al patrimonio
+d’investimento.30
 2 Il principio dell’adeguata ripartizione dei rischi si applica a tutti i gruppi d’investi-
 
 mento nel quadro del loro focus di investimento.
-3 Nei gruppi d’investimento che fondano la loro strategia su un indice usuale, eccetto
+3 Il rischio di controparte inerente ai crediti di un gruppo d’investimento va limitato
 
-nei gruppi di investimento misti, possono essere superati il limite d’investimento per
-debitore e quello per partecipazioni a società di cui agli articoli 54 e 54a OPP 2. Le
-direttive devono menzionare un indice e lo scarto massimo percentuale rispetto a
-tale indice. L’autorità di vigilanza può impartire istruzioni al riguardo.
-4 Il rischio di controparte inerente ai crediti di un gruppo d’investimento va limitato
+al 10 per cento del patrimonio per ciascun debitore. Sono ammesse deroghe per i
+crediti nei confronti della Confederazione e degli istituti svizzeri di emissione di
+obbligazioni fondiarie.31
+4 Sono vietati i gruppi d’investimento che possono creare l’obbligo di effettuare
 
-al 10 per cento del patrimonio per ciascun debitore, eccetto nei casi di cui al capoverso 3. Sono ammesse deroghe per i crediti nei confronti della Confederazione e
-degli istituti svizzeri di emissione di obbligazioni fondiarie.
+versamenti suppletivi.32
 5 La
 
 fondazione assicura che in ogni gruppo d’investimento vi sia un’adeguata
@@ -659,6 +737,54 @@ d’investimento o, in assenza di un prospetto, nell’allegato del conto annual
 9 In singoli casi motivati, l’autorità di vigilanza può autorizzare deroghe alle dispo-
 
 sizioni della presente sezione e subordinarle a condizioni.
+
+29
+30
+31
+32
+
+RS 831.441.1
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+
+11
+
+831.403.2
+Art. 26a33
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+Superamento del limite d’investimento per debitore e di quello
+per partecipazioni a società
+(art. 53k lett. d LPP)
+
+1 Il limite previsto per i crediti nei confronti del singolo debitore e quello per parte-
+
+cipazioni a società di cui agli articoli 54 e 54a OPP 234 possono essere superati dai
+gruppi d’investimento, se questi ultimi:
+a.
+
+fondano la loro strategia su un indice usuale; le direttive d’investimento
+devono menzionare un indice e lo scarto massimo percentuale rispetto a tale
+indice; o
+
+b.
+
+in base alle loro direttive d’investimento limitano il rischio di controparte al
+massimo al 20 per cento del patrimonio per singola controparte e ripartiscono il patrimonio su almeno dodici controparti; il gruppo d’investimento deve
+pubblicare almeno trimestralmente, entro un mese dalla fine del trimestre, le
+quote patrimoniali di ciascuna controparte.
+
+2 La fondazione deve pubblicare almeno una volta a trimestre i superamenti dei
+
+limiti di cui agli articoli 54 e 54a OPP 2 da parte di questi gruppi d’investimento.
+3 Il Dipartimento federale dell’interno può precisare i requisiti di cui ai capoversi 1
+
+e 2.
 Art. 27
 
 Gruppi d’investimento immobiliare
@@ -667,9 +793,6 @@ Gruppi d’investimento immobiliare
 1 I seguenti investimenti dei gruppi d’investimento immobiliare sono autorizzati alle
 
 condizioni indicate di seguito:
-
-10
-
 a.
 
 i beni fondiari non edificati, sempre che siano urbanizzati e adempiano le
@@ -691,16 +814,26 @@ d.
 i beni fondiari siti all’estero in una forma analoga al diritto di superficie,
 sempre che possano essere trasferiti e registrati.
 
+2 Per quanto lo consenta il focus del gruppo d’investimento, gli investimenti vanno
+ripartiti in modo adeguato secondo le regioni, l’ubicazione e il tipo di utilizzazione.
+3 I terreni edificabili, gli immobili in costruzione e gli oggetti che richiedono un
+
+risanamento non possono eccedere complessivamente il 30 per cento del patrimonio
+
+33
+34
+
+12
+
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+RS 831.441.1
+
 Fondazioni d’investimento. O
 
 831.403.2
 
-2 Per quanto lo consenta il focus del gruppo d’investimento, gli investimenti vanno
-ripartiti in modo adeguato secondo le regioni, l’ubicazione e il tipo di utilizzazione.
-3 Salvo se un gruppo d’investimento non limita l’attività ai progetti di costruzione, i
-
-terreni edificabili, gli immobili in costruzione e gli oggetti che richiedono un risanamento non possono eccedere complessivamente il 30 per cento del patrimonio del
-gruppo d’investimento.
+del gruppo d’investimento. Sono eccettuati i gruppi d’investimento che investono
+esclusivamente in progetti di costruzione; essi possono conservare le opere finite.35
 4 Il valore venale di un bene fondiario non può eccedere il 15 per cento del patrimo-
 
 nio del gruppo d’investimento. I complessi abitativi costruiti secondo gli stessi
@@ -709,7 +842,7 @@ principi edilizi e le particelle adiacenti sono considerati un unico bene fondia
 
 i beni fondiari detenuti da un gruppo d’investimento direttamente, mediante filiali
 secondo l’articolo 33 o mediante investimenti collettivi, l’onere non può nondimeno
-eccedere un terzo del valore venale dei beni fondiari.11
+eccedere un terzo del valore venale dei beni fondiari.36
 6 La quota di costituzione in pegno può essere aumentata al 50 per cento, in via
 
 eccezionale e temporaneamente, se questo:
@@ -723,11 +856,11 @@ b.
 
 c.
 
-è nell’interesse degli investitori.12
+è nell’interesse degli investitori.37
 
 7 Il valore degli investimenti collettivi la cui quota di costituzione in pegno supera il
 
-50 per cento non può eccedere il 20 per cento del patrimonio del gruppo d’investimento.13
+50 per cento non può eccedere il 20 per cento del patrimonio del gruppo d’investimento.38
 Art. 28
 
 Gruppi d’investimento alternativo
@@ -750,50 +883,59 @@ in insurance linked securities;
 
 d.
 
-in liquidità.
+in liquidità;
 
+e.39 in infrastrutture;
+f.40 in crediti secondo l’articolo 53 capoverso 3 OPP 241.
 2 In casi motivati l’autorità di vigilanza può ammettere altre eccezioni, segnatamente
 
 per i managed accounts.
-3 I gruppi d’investimento in private equity la cui diversificazione è operata nell’arco
 
-di un periodo determinato sono ammessi soltanto se hanno una durata determinata e
-sono chiusi.
+35
+36
+37
+38
+39
+40
+41
 
-11
-12
-13
-
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
 Nuovo testo giusta il n. II dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014
 (RU 2014 1585).
 Introdotto dal n. II dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
 Introdotto dal n. II dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1585).
+Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+RS 831.441.1
 
-11
+13
 
 831.403.2
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+3 I gruppi d’investimento in private equity la cui diversificazione è operata nell’arco
+
+di un periodo determinato sono ammessi soltanto se hanno una durata determinata e
+sono chiusi.
 4 I fondi strategici di un gruppo d’investimento che opera nel settore degli investi-
 
 menti speculativi (hedge funds) o in quello delle infrastrutture possono raccogliere
 capitale di terzi, sempre che non si tratti di fondi di fondi. Nei gruppi d’investimento
-che operano nel settore delle infrastrutture, la quota finanziata da capitale di terzi del
-capitale detenuto mediante fondi strategici non può eccedere il 40 per cento del
-patrimonio del gruppo d’investimento e la quota di capitale di terzi di ogni singolo
-fondo strategico non può eccedere il 60 per cento.
+che operano nel settore delle infrastrutture, la quota di capitale di terzi del capitale
+detenuto mediante fondi strategici non può eccedere il 40 per cento del patrimonio
+del gruppo d’investimento e la quota di capitale di terzi di ogni singolo fondo strategico non può eccedere il 60 per cento.42
 Art. 29
 
 Gruppi d’investimento misti
 (art. 53k lett. d LPP)
 
-1 Ai gruppi d’investimento misti si applicano i principi di ripartizione seguenti:
+1 Ai gruppi d’investimento misti si applicano i principi seguenti:43
 
 a.
 
-le obbligazioni sono ripartite in modo adeguato secondo le branche, le
-regioni e le scadenze;
+le obbligazioni sono ripartite in modo adeguato secondo le branche, le regioni e le scadenze;
 
 b.
 
@@ -801,16 +943,41 @@ le azioni sono ripartite in modo adeguato secondo le branche e le regioni;
 
 c.
 
-gli investimenti immobiliari sono ripartiti in modo adeguato secondo le
-regioni e il tipo di utilizzazione; possono essere circoscritti alla Svizzera e
-agli immobili abitativi.
+gli investimenti immobiliari sono ripartiti in modo adeguato secondo le regioni e il tipo di utilizzazione; possono essere circoscritti alla Svizzera e agli
+immobili abitativi;
 
+d.44 in caso di superamento del limite previsto per i crediti nei confronti del singolo debitore e di quello per partecipazioni a società (art. 26a):
+1. il superamento del limite deve risultare esplicitamente dal nome del
+gruppo d’investimento o dal suo complemento,
+2. le direttive d’investimento devono stabilire quali limiti possono essere
+superati e in che misura, e
+3. dalle pubblicazioni periodiche e dal rapporto annuale deve risultare
+chiaramente quali limiti sono stati superati e in che misura;
+e.45 i limiti di cui all’articolo 55 OPP 2 possono essere superati, se sono adempiute le condizioni di cui alla lettera d e la quota degli investimenti alternativi non supera il 25 per cento del patrimonio del gruppo d’investimento.
 2 L’articolo 27 si applica per analogia agli investimenti immobiliari.
 3 Gli investimenti alternativi sono autorizzati mediante:
 
 a.
 
+42
+43
+44
+45
+
+14
+
 i gruppi d’investimento secondo l’articolo 28;
+
+Nuovo testo del per. giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+
+Fondazioni d’investimento. O
+
+831.403.2
 
 b.
 
@@ -830,9 +997,8 @@ Investimenti collettivi
 
 1 Il patrimonio d’investimento può essere collocato soltanto in investimenti collettivi
 
-diversificati in modo appropriato secondo l’articolo 56 capoverso 2 OPP 214 e
-assoggettati ad adeguati obblighi d’informazione. In singoli casi motivati l’autorità
-di vigilanza può, in virtù dell’articolo 26 capoverso 9, concedere deroghe a gruppi
+diversificati in modo appropriato secondo l’articolo 56 capoverso 2 OPP 246 e assoggettati ad adeguati obblighi d’informazione. In singoli casi motivati l’autorità di
+vigilanza può, in virtù dell’articolo 26 capoverso 9, concedere deroghe a gruppi
 d’investimento che operano nel settore degli investimenti alternativi o degli immobili all’estero.
 2 Non sono ammessi gli investimenti collettivi che comportano per l’investitore
 obblighi di effettuare versamenti suppletivi o di fornire garanzie.
@@ -841,31 +1007,27 @@ obblighi di effettuare versamenti suppletivi o di fornire garanzie.
 monio del gruppo d’investimento, salvo se l’investimento collettivo:
 a.
 
-14
-
-12
-
 è assoggettato alla vigilanza della FINMA o è stato autorizzato da
 quest’ultima alla distribuzione in Svizzera;
-RS 831.441.1
-
-Fondazioni d’investimento. O
 
 b.
 
-831.403.2
-
 è stato lanciato da fondazioni d’investimento svizzere.
 
-4 Il ricorso a investimenti collettivi non può pregiudicare il rispetto delle direttive di
+3bis La quota di un investimento collettivo estero può eccedere il 20 per cento del
 
+patrimonio del gruppo d’investimento, se questo investimento è stato autorizzato da
+un’autorità di vigilanza estera con cui la FINMA ha concluso un accordo ai sensi
+dell’articolo 120 capoverso 2 lettera e della legge del 23 giugno 200647 sugli investimenti collettivi.48
+4 Il ricorso a investimenti collettivi non può pregiudicare il rispetto delle direttive di
 investimento né la salvaguardia della responsabilità gestionale.
+
 Art. 31
 
 Prestiti di valori mobiliari e operazioni di pensione
 (art. 53k lett. d LPP)
 
-1 La legge del 23 giugno 200615 sugli investimenti collettivi e le relative disposizioni
+1 La legge del 23 giugno 200649 sugli investimenti collettivi e le relative disposizioni
 
 d’esecuzione si applicano per analogia ai prestiti di valori mobiliari e alle operazioni
 di pensione. Il limite di cui all’articolo 26 capoverso 4 non è applicabile.
@@ -873,7 +1035,23 @@ di pensione. Il limite di cui all’articolo 26 capoverso 4 non è applicabile.
 
 operazioni di pensione in cui una fondazione d’investimento agisce quale
 cedente non sono autorizzate.
+
+46
+47
+48
+49
+
+RS 831.441.1
+RS 951.31
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+RS 951.31
+
+15
+
+831.403.2
 Art. 32
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Filiali nel patrimonio d’investimento
 (art. 53k lett. c e d LPP)
@@ -888,9 +1066,11 @@ a.
 
 nei gruppi d’investimento immobiliare;
 
-b.
+b.50
 
-nei gruppi d’investimento con capitale di rischio.
+nei gruppi d’investimento operanti nel settore degli investimenti alternativi,
+se la necessità di una filiale avente carattere d’investimento è comprovata
+nell’ambito della procedura d’esame preliminare.
 
 3 Le direttive di investimento disciplinano l’ammissibilità e i limiti di tali partecipa-
 
@@ -921,16 +1101,6 @@ non può di norma eccedere il 50 per cento del patrimonio del gruppo d’investi
 4 Il gruppo d’investimento o le sue società holding possono concedere mutui alle
 
 proprie filiali.
-15
-
-RS 951.31
-
-13
-
-831.403.2
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 5 Il gruppo d’investimento o le sue società holding possono prestare garanzie o
 
 contrarre fideiussioni a favore delle proprie filiali. Tali garanzie e fideiussioni non
@@ -941,7 +1111,19 @@ ponte.
 6 Per valutare se sono stati rispettati gli articoli 26 e 27 nonché le disposizioni delle
 
 direttive di investimento occorre tenere conto degli investimenti detenuti nelle filiali.
+
+50
+
+16
+
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+
+Fondazioni d’investimento. O
+
 Art. 34
+
+831.403.2
 
 Impegni all’investimento della fondazione
 (art. 53k lett. d LPP)
@@ -968,11 +1150,8 @@ a.
 
 gli organi della fondazione;
 
-b.
-
-il nome e la funzione dei periti, compresi i periti incaricati delle stime
-(art. 11), dei consulenti in investimenti e dei gestori di investimenti;
-
+b.51 il nome e la funzione dei periti, compresi i periti incaricati delle stime
+(art. 11), dei consulenti in investimenti e degli amministratori di patrimoni;
 c.
 
 il conto annuale, conformemente agli articoli 38–41;
@@ -993,10 +1172,13 @@ g.
 
 il rinvio a prospetti;
 
-h.
+h.52
 
-il superamento dei limiti d’investimento per debitore e di quello per partecipazioni a società secondo l’articolo 26 capoverso 3.
+i superamenti del limite previsto per i crediti nei confronti del singolo debitore e di quello per partecipazioni a società da parte di gruppi d’investimento
+secondo l’articolo 26a capoverso 1;
 
+i.53 i superamenti dei limiti da parte di gruppi d’investimento misti secondo
+l’articolo 29 capoverso 1 lettera e.
 3 L’autorità
 
 di vigilanza può esigere la pubblicazione di ulteriori informazioni
@@ -1006,13 +1188,22 @@ nell’interesse degli investitori.
 
 con cadenza quantomeno trimestrale, gli indicatori di cui all’articolo 38 capoverso 7.
 
-14
+51
+52
+53
 
-Fondazioni d’investimento. O
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
+Introdotta dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
 
-Art. 36
+17
 
 831.403.2
+Art. 36
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Richiesta di informazioni
 (art. 53k lett. e, nonché 62 cpv. 1 lett. b LPP)
@@ -1032,10 +1223,10 @@ Pubblicazioni e obbligo di pubblicare un prospetto
 1 Le pubblicazioni devono essere presentate in una forma appropriata. L’autorità di
 
 vigilanza può porre condizioni al riguardo.
-2 Prima di costituire gruppi d’investimento con immobili, investimenti alternativi o
+2 Per i gruppi d’investimento con immobili, investimenti alternativi o obbligazioni
 
-obbligazioni ad alto rendimento, nonché nei casi di cui all’articolo 21 capoverso 2,
-la fondazione deve pubblicare un prospetto prima dell’apertura della fase di sottoscrizione. Le modifiche del prospetto devono parimenti essere pubblicate.
+ad alto rendimento, nonché nei casi di cui all’articolo 21 capoverso 2, la fondazione
+deve pubblicare un prospetto. Nel caso dei gruppi d’investimento di nuova costituzione, il prospetto deve essere pubblicato prima dell’apertura della fase di sottoscrizione. Le modifiche del prospetto devono parimenti essere pubblicate.54
 3 L’autorità di vigilanza può porre condizioni riguardo al prospetto ed esigere la
 
 pubblicazione dello stesso per altri gruppi d’investimento che comportano rischi
@@ -1060,21 +1251,26 @@ Disposizioni generali
 
 1 Alle fondazioni d’investimento si applicano le norme sulla contabilità e sul rendi-
 
-conto di cui all’articolo 47 OPP 216.
-2 Per il patrimonio di base e per ciascun gruppo d’investimento va tenuta una contabilità separata.
-3 L’autorità di vigilanza può porre ulteriori condizioni circa l’articolazione del conto
+conto di cui all’articolo 47 OPP 255.
+2 Per il patrimonio di base e per ciascun gruppo d’investimento va tenuta una conta-
 
-annuale. In quest’ultimo il conto patrimoniale, il conto economico e l’allegato devono essere designati come tali.
-16
+bilità separata.
+54
+55
 
+18
+
+Nuovo testo giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
 RS 831.441.1
 
-15
+Fondazioni d’investimento. O
 
 831.403.2
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+3 L’autorità di vigilanza può porre ulteriori condizioni circa l’articolazione del conto
 
+annuale. In quest’ultimo il conto patrimoniale, il conto economico e l’allegato devono essere designati come tali.
 4 Nel caso dei gruppi d’investimento, le variazioni del patrimonio netto d’investi-
 
 mento durante l’esercizio e l’utilizzo del risultato devono essere esposti in modo
@@ -1124,7 +1320,13 @@ espressamente segnalata.
 
 rimborsi alla fondazione vanno accreditati integralmente al relativo gruppo
 d’investimento.
+
+19
+
+831.403.2
 Art. 41
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Valutazione
 (art. 53k lett. d, 65a cpv. 5 e 71 cpv. 1 LPP)
@@ -1132,25 +1334,18 @@ Valutazione
 1 Il patrimonio netto di un gruppo d’investimento si compone del valore dei singoli
 
 attivi e degli eventuali interessi decorsi, al netto degli eventuali impegni. Nel caso
-
-16
-
-Fondazioni d’investimento. O
-
-831.403.2
-
 degli investimenti immobiliari, sono dedotte le imposte che dovranno verosimilmente essere pagate al momento dell’alienazione dei beni fondiari.
-2 L’articolo 48 primo periodo OPP 217 è applicabile alla valutazione di attivi e
+2 L’articolo 48 primo periodo OPP 256 è applicabile alla valutazione di attivi e
 passivi delle fondazioni. In materia di valutazione degli investimenti, l’autorità di
-vigilanza può prescrivere criteri e dichiarare determinanti gli articoli 57 e 58
-dell’ordinanza FINMA del 21 dicembre 200618 sugli investimenti collettivi.
+vigilanza può prescrivere criteri e dichiarare determinanti gli articoli 84 e 85
+dell’ordinanza FINMA del 27 agosto 201457 sugli investimenti collettivi.58
 3 Se si operano investimenti diretti in immobili, gli statuti devono indicarne il meto-
 
 do di valutazione. La valutazione degli immobili all’estero deve conformarsi a
 standard internazionali riconosciuti. Una volta all’anno la fondazione fa stimare il
 valore venale dei beni fondiari dai periti di cui all’articolo 11. In assenza di palesi
 variazioni sostanziali, tale valore può essere ripreso per le date di riferimento di cui
-al capoverso 6. L’articolo 93 capoversi 2 e 4 OICol19 si applica per analogia.
+al capoverso 6. L’articolo 93 capoversi 2 e 4 OICol59 si applica per analogia.
 4 In caso di conferimenti in natura, una delle persone di cui all’articolo 11 capo-
 
 verso 1 deve stimare il prezzo degli immobili secondo il metodo di valutazione
@@ -1169,32 +1364,37 @@ Art. 42
 Scioglimento della fondazione
 (art. 53k lett. c LPP)
 
-1 Lo scioglimento della fondazione è retto dagli articoli 88 e 89 del Codice civile20.
+1 Lo scioglimento della fondazione è retto dagli articoli 88 e 89 del Codice civile60.
+
 Esso è disposto dall’autorità di vigilanza.
 2 Alla liquidazione, il patrimonio d’investimento è ripartito tra gli investitori in
 
 ragione dei diritti da essi detenuti.
-3 Il ricavato della liquidazione del patrimonio di base, al netto degli impegni, è
 
-ripartito tra gli investitori esistenti in occasione dell’ultima assemblea degli investitori in ragione della quota del patrimonio d’investimento detenuta da ciascun investitore. Se il ricavato della liquidazione è di modesta entità, l’autorità di vigilanza può
-autorizzarne altre forme di utilizzo.
+56
+57
+58
+59
+60
 
-17
-18
-19
 20
 
 RS 831.441.1
 RS 951.312
+Nuovo testo del per. giusta il n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2221).
 RS 951.311
 RS 210
 
-17
+Fondazioni d’investimento. O
 
 831.403.2
-Art. 43
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+3 Il ricavato della liquidazione del patrimonio di base, al netto degli impegni, è
+
+ripartito tra gli investitori esistenti in occasione dell’ultima assemblea degli investitori in ragione della quota del patrimonio d’investimento detenuta da ciascun investitore. Se il ricavato della liquidazione è di modesta entità, l’autorità di vigilanza può
+autorizzarne altre forme di utilizzo.
+Art. 43
 
 Scioglimento di gruppi d’investimento
 (art. 53k lett. c e d LPP)
@@ -1213,7 +1413,7 @@ Disposizione transitoria
 
 Le fondazioni d’investimento esistenti devono adeguare i loro statuti alla presente
 ordinanza entro il 31 dicembre 2013.
-Art. 44a21
+Art. 44a61
 
 Disposizioni transitorie della modifica del 6 giugno 2014
 
@@ -1223,15 +1423,36 @@ monio e i loro statuti alla modifica della presente ordinanza del 6 giugno 2014 
 il 31 dicembre 2014.
 2 La prima verifica secondo le nuove disposizioni è effettuata per l’esercizio 2015.
 
+Art. 44b62
+
+Disposizioni transitorie della modifica del 21 giugno 2019
+
+1 Le fondazioni d’investimento esistenti devono adeguare i loro atti regolatori alle
+
+nuove disposizioni entro due anni dall’entrata in vigore della modifica del 21 giugno
+2019.
+2 Per quanto concerne le disposizioni sulla composizione e sulla nomina del consi-
+
+glio di fondazione di cui all’articolo 5 e quelle sulla prevenzione dei conflitti di
+interessi e sui negozi giuridici con persone vicine di cui all’articolo 8 capoversi 2 e 4
+è accordato un periodo transitorio di due anni.
 Art. 45
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-21
-
-18
+61
+62
 
 Introdotto dal n. II dell’O del 6 giu. 2014 sulla previdenza professionale per la vecchiaia,
 i superstiti e l’invalidità, in vigore dal 1° lug. 2014 (RU 2014 1585).
+Introdotto dal n. I dell’O del 21 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2221).
+
+21
+
+831.403.2
+
+22
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
