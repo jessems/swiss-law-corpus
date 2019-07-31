@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/12014/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/188786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. Januar 2019)
+Vom 19. Dezember 2000 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 5, § 6 Buchstaben b, c und e, § 13 Absatz 2, § 16 Absatz 2,
-§ 19 Absatz 4, § 41 Absatz 4 und § 42 Absatz 3 des Gesetzes vom 25. September 19971) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter
-des Kantons (Personalgesetz),
+gestützt auf § 5, § 6 Bst. b, c und e, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 4,
+§ 41 Abs. 4 und § 42 Abs. 3 des Gesetzes vom 25. September 19971) über die
+Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -46,7 +46,7 @@ der 2. Landschreiberin oder des 2. Landschreibers;
 c.
 der Staatsarchivarin oder des Staatsarchivars.
 
-1) GS 32.1008, SGS 150
+1) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -79,7 +79,7 @@ das Personalamt nach einheitlichen Grundsätzen vorgenommen.
 Arbeitsvertrag
 1
 Die Anstellungsbehörde stellt den Arbeitsvertrag gemäss den Vorgaben des
-Personalamtes aus, sofern nicht Gesetz oder Verordnung eine andere Stelle
+Personalamts aus, sofern nicht Gesetz oder Verordnung eine andere Stelle
 hierfür bezeichnen.
 2
 Der Arbeitsvertrag und Änderungen desselben sind nach Abschluss den dezentralen Personaldiensten und dem Personalamt in Kopie oder in elektronischer Form zuzustellen. *
@@ -230,7 +230,7 @@ c * Kündigung des Arbeitsverhältnisses.
 2
 Beim unterrichtenden Personal der öffentlichen Schulen des Kantons und der
 Einwohnergemeinden sowie bei den Schulleitungen der Primarstufe und der
-Musikschule muss zudem die Massnahme der Nichtgewährung des Erfahrungsstufenanstiegs in Erwägung gezogen werden, beim übrigen Personal erfolgt gestützt auf § 27 Absatz 1bis kein Erfahrungsstufenanstieg. *
+Musikschule muss zudem die Massnahme der Nichtgewährung des Erfahrungsstufenanstiegs in Erwägung gezogen werden, beim übrigen Personal erfolgt gestützt auf § 27 Abs. 1bis kein Erfahrungsstufenanstieg. *
 § 13 *
 Controlling
 1
@@ -354,10 +354,10 @@ Das Personalamt ist im Auftrag der Anstellungsbehörde, für Lehrpersonen im
 Auftrag der Bildungs-, Kultur- und Sportdirektion, zur Feststellung der Anspruchsberechtigung für Erziehungszulagen zuständig.
 § 25a * Aufteilung der Erziehungszulagen
 1
-Haben nach § 29 Absatz 7 des Dekrets vom 8. Juni 20001) zum Personalgesetz beide Elternteile Anspruch auf eine Erziehungszulage, wird ihnen diese
-anhand ihres Pensums und Lohnansatzes ausbezahlt. *
+Haben nach § 29 Abs. 7 des Dekrets vom 8. Juni 20001) zum Personalgesetz
+beide Elternteile Anspruch auf eine Erziehungszulage, wird ihnen diese anhand ihres Pensums und Lohnansatzes ausbezahlt. *
 
-1) GS 33.1248, SGS 150.1
+1) SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -369,12 +369,12 @@ GS 33.1471
 
 2
 
-Ergeben die Arbeitspensen der beiden Elternteile mehr als 100%, besteht ein
+Ergeben die Arbeitspensen der beiden Elternteile mehr als 100 %, besteht ein
 Anspruch auf eine Erziehungszulage wie folgt:
 a.
 Dem Elternteil mit dem höheren, vertraglichen Arbeitspensum wird die Erziehungszulage anhand seines Pensums und Lohnansatzes ausbezahlt;
 b.
-die allfällige Differenz zu einem 100%-Pensum wird dem 2. Elternteil anhand dessen Pensums und Lohnansatzes ausbezahlt.
+die allfällige Differenz zu einem 100-%-Pensum wird dem 2. Elternteil anhand dessen Pensums und Lohnansatzes ausbezahlt.
 § 26
 Einreihung in eine andere Lohnklasse
 1
@@ -440,8 +440,7 @@ sind
 mindestens
 der
 Einreihungsplan,
-die
-Modellumschreibungen und der Fragebogen zur Stellenanalyse.
+die Modellumschreibungen und der Fragebogen zur Stellenanalyse.
 3
 Der Bericht des Personalamtes hat einen begründeten Einreihungsentscheid
 zu enthalten.
@@ -483,7 +482,7 @@ GS 33.1471
 Das Personalamt kann gegenüber den dezentralen Personalstellen Richtlinien zur Handhabung des Personalrechts erlassen.
 3
 Für die Besetzung von offenen Stellen durch Mitarbeitende, denen aufgrund
-von § 19 Absatz 3 Buchstabe b des Gesetzes gekündigt worden ist oder werden müsste, steht dem Personalamt ein Mitspracherecht zu.
+von § 19 Abs. 3 Bst. b des Gesetzes1) gekündigt worden ist oder werden müsste, steht dem Personalamt ein Mitspracherecht zu.
 1.8 Meldung von Missständen *
 § 32a * Definition
 1
@@ -491,7 +490,7 @@ Ein Missstand liegt vor, wenn gegen rechtliche Bestimmungen oder gegen
 das öffentliche Interesse verstossen wird.
 § 32b * Verfahren
 1
-Das Verfahren richtet sich nach den Bestimmungen der §§ 8-11 des Gesetzes vom 23. Juni 19881) über den Ombudsman.
+Das Verfahren richtet sich nach den Bestimmungen der §§ 8–11 des Gesetzes vom 23. Juni 19882) über den Ombudsman.
 § 32c * Meldung an die Öffentlichkeit
 1
 Die Meldung eines Missstands an die Öffentlichkeit darf erst dann erfolgen,
@@ -513,7 +512,8 @@ Wer aufgrund einer zulässigen Meldung von einer Benachteiligung betroffen
 ist, kann an den Ombudsman gelangen oder direkt bei der Anstellungsbehörde
 beantragen, diese zu beseitigen.
 
-1) GS 29.704, SGS 160
+1) SGS 150
+2) SGS 160
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -574,8 +574,8 @@ g. *
 
 externe Stages;
 Projektarbeit;
-Erweiterung des Tätigkeitsfelds durch job enrichment, job enlargement
-oder job rotation;
+Erweiterung des Tätigkeitsfelds durch Job Enrichment, Job Enlargement
+oder Job Rotation;
 h. * interne Stages;
 i. * E-Learning und Blended Learning.
 2
@@ -583,12 +583,12 @@ Personalentwicklungsmassnahmen können angeordnet oder nicht angeordnet sein. *
 3
 …*
 § 37
-Personalentwicklungsmassnahmen des Personalamtes *
+Personalentwicklungsmassnahmen des Personalamts *
 1
 Das Personalamt stellt Personalentwicklungsmassnahmen bereit, welche
 Führungskräfte und Mitarbeitende in ihrer beruflichen oder persönlichen Entwicklung fördern. *
 2
-Die Personalentwicklungsmassnahmen des Personalamtes umfassen insbesondere: *
+Die Personalentwicklungsmassnahmen des Personalamts umfassen insbesondere: *
 a. * Seminarprogramm;
 b. * Führungsentwicklung;
 c. * Coaching für Führungskräfte
@@ -611,8 +611,8 @@ externe Stages;
 c.
 Projektarbeit;
 d:
-Erweiterung des Tätigkeitsfelds durch job enrichment, job enlargement
-oder job rotation;
+Erweiterung des Tätigkeitsfelds durch Job Enrichment, Job Enlargement
+oder Job Rotation;
 e.
 interne Stages;
 f.
@@ -701,7 +701,7 @@ Grund fernbleiben, haben im Falle eines teilweisen Fernbleibens einen angemessen
 Fernbleibens den gesamten Unterstützungsbeitrag zurückzuerstatten. *
 4
 Mitarbeiterinnen und Mitarbeiter, die eine nicht angeordnete, vom Arbeitgeber
-mit weniger als CHF 7‘000 unterstützte Personalentwicklungsmassnahme
+mit weniger als CHF 7‘000.– unterstützte Personalentwicklungsmassnahme
 ohne sachlichen Grund definitiv nicht bestehen, haben einen angemessenen
 Anteil der entstandenen Kosten zurückzuerstatten. *
 § 43 *
@@ -712,7 +712,7 @@ Die Anstellungsbehörden, für Lehrpersonen die Bildungs-, Kultur- und Sportdire
 Verpflichtung bei nicht angeordneter Weiterbildung *
 1
 Unterstützt der Arbeitgeber eine nicht angeordnete Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters mit Geld und/oder mit Zeit im Gegenwert von
-CHF 7‘000 oder mehr, ist eine Arbeits- und Rückzahlungsverpflichtung abzuschliessen. *
+CHF 7‘000.– oder mehr, ist eine Arbeits- und Rückzahlungsverpflichtung abzuschliessen. *
 2
 …*
 3
@@ -743,17 +743,17 @@ während maximal 3 Jahren nach Beendigung der Weiterbildung im Arbeitsverhältni
 2
 Die Arbeitsverpflichtung berechnet sich entsprechend der Höhe der Unterstützung wie folgt:
 a.
-ab CHF 7'000
+ab CHF 7'000.–
 1 Jahr;
 b.
-ab CHF 10'000
+ab CHF 10'000.–
 2 Jahre;
 c.
-ab CHF 15'000
+ab CHF 15'000.–
 3 Jahre.
 3
-Die Verpflichtungszeit beginnt ab dem Abschlussdatum der Weiterbildung,
-d.h. ab der letzten Prüfung oder bei fehlender Prüfung ab dem letzten Kurstag
+Die Verpflichtungszeit beginnt ab dem Abschlussdatum der Weiterbildung, d.
+h. ab der letzten Prüfung oder bei fehlender Prüfung ab dem letzten Kurstag
 der Weiterbildung.
 4
 Weiterbildungen, die aus mehreren Modulen bestehen, gelten als 1 Weiterbildung.
@@ -761,8 +761,8 @@ Weiterbildungen, die aus mehreren Modulen bestehen, gelten als 1 Weiterbildung.
 1
 Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
 Auflösung des Arbeitsverhältnisses durch die Anstellungsbehörde aus Gründen, die bei der Mitarbeiterin oder dem Mitarbeiter liegen, wie insbesondere
-gemäss § 19 Absatz 3 Buchstaben c, d und e oder § 20 des Personalgesetzes1) bewirken eine Rückzahlungspflicht, wenn es sich nicht um einen direkten
-kantonsinternen Wechsel handelt.
+gemäss § 19 Abs. 3 Bst. c, d und e oder § 20 des Personalgesetzes1) bewirken
+eine Rückzahlungspflicht, wenn es sich nicht um einen direkten kantonsinternen Wechsel handelt.
 2
 Der rückzahlbare Betrag ermittelt sich aus dem gesamten Unterstützungsbetrag, welcher für die Weiterbildung zur Verfügung gestellt worden ist, abzüglich
 eines allfälligen pro-rata-Anteils für jeden abgeschlossenen Monat der Verpflichtungszeit.
@@ -780,7 +780,7 @@ und/oder Geld, die Dauer der Arbeitsverpflichtung und die Rückzahlungsverpflich
 Die Unterstützung des Arbeitgebers setzt sich zusammen aus:
 a.
 finanzielle Beiträge und/oder
-1) GS 32.1008, SGS 150
+1) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -818,7 +818,7 @@ Ist der Ferienbezug aus betrieblichen oder anderen wichtigen Gründen nicht
 vor Beendigung des Arbeitsverhältnisses möglich, so kann die Anstellungsbehörde eine Entschädigung für nicht bezogene Ferientage gewähren. Berechnungsgrundlage für die Auszahlung ist das Jahresgehalt exklusive aller Zulagen.
 5
 Haben Mitarbeiterinnen und Mitarbeiter mehr Ferien bezogen, als ihnen zustehen, erfolgt eine entsprechende Lohnkürzung oder, sofern möglich, eine
-Kürzung des Ferienanspruches im folgenden Kalenderjahr.
+Kürzung des Ferienanspruchs im folgenden Kalenderjahr.
 6
 Die Anstellungsbehörde kontrolliert den Ferienbezug.
 
@@ -829,7 +829,7 @@ Grundsatz
 1
 Jeder Urlaub bedarf einer Bewilligung.
 2
-Auf die Bedürfnisse des Betriebes oder der Schule ist Rücksicht zu nehmen.
+Auf die Bedürfnisse des Betriebs oder der Schule ist Rücksicht zu nehmen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -891,7 +891,7 @@ i. * ...
 k.
 Dienstjubiläum: ab dem 25-jährigen Dienstjubiläum im Sinne von § 46
 des Personaldekrets vom 8. Juni 20001): 1 Arbeitstag.
-1) GS 33.1248, SGS 150.1
+1) SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -903,8 +903,7 @@ GS 33.1471
 
 2
 
-Soweit das Ereignis gemäss Absatz 1 Buchstaben a-i in die Ferien, auf Freioder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der
-Kurzurlaub gemäss Buchstabe k ist innerhalb eines Jahres nachholbar.
+Soweit das Ereignis gemäss Abs. 1 Bst. a–i in die Ferien, auf Frei- oder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der Kurzur laub gemäss Bst. k ist innerhalb 1 Jahres nachholbar.
 3
 Für Bewilligungen dieser Kurzurlaube sind die direkten Vorgesetzten und bei
 Lehrpersonen die Schulleitungen zuständig. *
@@ -924,7 +923,7 @@ Teilnahme an Berufs- und höheren Fachprüfungen als Expertin oder Experte: bis 
 Bezahlter Urlaub für mit unbefristetem Arbeitsvertrag Beschäftigte
 1
 Frühestens nach Erfüllung von 5 Dienstjahren kann Mitarbeiterinnen bzw. Mitarbeitern ein bezahlter Urlaub für insgesamt höchstens 6 Monate bewilligt werden, sofern der Urlaubszweck einem im öffentlichen Interesse liegenden Bedürfnis entspricht. Ein weiterer bezahlter Urlaub kann jeweils frühestens nach
-Ablauf von 10 Dienstjahren, vom Antritt des letzten Urlaubes an gerechnet,
+Ablauf von 10 Dienstjahren, vom Antritt des letzten Urlaubs an gerechnet,
 gewährt werden.
 2
 Zuständig für die Bewilligung bezahlten Urlaubes sind:
@@ -939,7 +938,7 @@ von mehr als 1 Monat;
 c.
 bei Lehrpersonen im Volksschulbereich auf Antrag der Anstellungsbehörde das Amt für Volksschulen im Rahmen des budgetierten Urlaubkontingentes;
 d.
-bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung die Anstellungsbehörde im Rahmen des budgetierten Urlaubskontingentes.
+bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung die Anstellungsbehörde im Rahmen des budgetierten Urlaubskontingents.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -954,30 +953,31 @@ GS 33.1471
 Arbeits- und Rückzahlungsverpflichtung bei unbezahltem Urlaub
 1
 Mitarbeiterinnen und Mitarbeitern, denen bezahlter Urlaub im Wert von mehr
-als CHF 3'000 gewährt wird, haben eine Arbeitsverpflichtung abzuschliessen.
+als CHF 3'000.– gewährt wird, haben eine Arbeitsverpflichtung abzuschliessen.
 2
 Mit der Arbeits- und Rückzahlungsverpflichtung bindet sich die Mitarbeiterin
 oder der Mitarbeiter während maximal 3 Jahren nach Beendigung des bezahlten Urlaubs im Arbeitsverhältnis mit dem Kanton zu verbleiben.
 3
 Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
-Auflösung des Arbeitsverhältnisses gemäss § 19 Absatz 3 Buchstaben c, d
-und e oder § 20 des Personalgesetzes1) durch die Anstellungsbehörde bewirken eine Rückerstattungspflicht.
+Auflösung des Arbeitsverhältnisses gemäss § 19 Abs. 3 Bst. c, d und e oder
+§ 20 des Personalgesetzes1) durch die Anstellungsbehörde bewirken eine
+Rückerstattungspflicht.
 4
 Der rückzahlbare Betrag ermittelt sich aus dem Nettolohn für die bezahlte
-Arbeitszeit abzüglich CHF 3'000.
+Arbeitszeit abzüglich CHF 3'000.–.
 5
-Die Rückzahlung des CHF 3'000 übersteigenden Teils der gesamten vom
+Die Rückzahlung des CHF 3'000.– übersteigenden Teils der gesamten vom
 Kanton übernommenen Kosten beträgt bei Auflösung des Arbeitsverhältnisses
 je nach Nutzen, den der Arbeitgeber aus dem bezahlten Urlaub ziehen kann:
 a.
 im 1. Jahr
-zwischen 80 und 100%;
+zwischen 80 und 100 %;
 b.
 nach 1 und bis zu 2 Jahren
-zwischen 60 und 80%;
+zwischen 60 und 80 %;
 c.
 nach 2 Jahren und bis zu 3 Jahren
-zwischen 20 und 40%.
+zwischen 20 und 40 %.
 6
 Der konkrete Umfang der Arbeitsverpflichtung ist zwischen der Anstellungsbehörde, bei Lehrpersonen der Bildungs-, Kultur- und Sportdirektion, und der
 Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln.
@@ -995,9 +995,9 @@ Zuständig für die Bewilligung unbezahlten Urlaubs ist die Anstellungsbehörde,
 3
 Die Leistung von Prämien für die Versicherungen im Zusammenhang mit der
 Anstellung ist Sache der Mitarbeiterin oder des Mitarbeiters. Vorbehalten bleibt
-Absatz 4. *
+Abs. 4. *
 
-1) GS 32.1008, SGS 150
+1) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1010,7 +1010,8 @@ GS 33.1471
 4
 
 Bei unbezahltem Urlaub bis zu 1 Monat beteiligt sich der Arbeitgeber im bisherigen Umfang an den Beiträgen an die Basellandschaftliche Pensionskasse.
-Bei längerem unbezahltem Urlaub gilt für die ganze Urlaubsdauer Absatz 3 Satz 1. *
+Bei längerem unbezahltem Urlaub gilt für die ganze Urlaubsdauer
+Abs. 3 Satz 1. *
 
 5 Nebenbeschäftigungen
 § 53
@@ -1068,7 +1069,7 @@ die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektio
 2.
 die Leiterin oder der Leiter der Stabsstelle Gemeinden,
 3.
-die Vorsteherin oder der Vorsteher des Statistischen Amtes,
+die Vorsteherin oder der Vorsteher des Statistischen Amts,
 4.
 die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
 *
@@ -1082,7 +1083,7 @@ des Amtes für Volksschulen;
 c.
 Sozialhilfebehörde:
 1.
-die Vorsteherin oder der Vorsteher des Kantonalen Sozialamtes,
+die Vorsteherin oder der Vorsteher des Kantonalen Sozialamts,
 2.
 die Leiterin oder der Leiter der Abteilung Unterstützungen;
 *
@@ -1115,7 +1116,7 @@ Rechnungsprüfungskommission:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
 2.
-die Vorsteherin oder der Vorsteher des Statistischen Amtes,
+die Vorsteherin oder der Vorsteher des Statistischen Amts,
 3.
 die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
 Geschäftsprüfungskommission:
@@ -1134,7 +1135,7 @@ Der Kanton stellt eine bestimmte Anzahl Arbeitsplätze für Personen zur Verfüg
 2
 Die Finanzierung erfolgt über das Budget des Personalamtes. Das Personalamt kann einen der Leistungsfähigkeit des oder der Mitarbeitenden entsprechenden Betrag dem sie oder ihn beschäftigenden Betrieb belasten.
 3
-Die Anstellung erfolgt befristet auf maximal 2 Jahre. Im Anschluss daran entscheidet das Personalamt unter Berücksichtigung aller Umstände über den Abschluss eines neuen Arbeitsvertrages.
+Die Anstellung erfolgt befristet auf maximal 2 Jahre. Im Anschluss daran entscheidet das Personalamt unter Berücksichtigung aller Umstände über den Abschluss eines neuen Arbeitsvertrags.
 § 57 *
 Folgen der Teilinvalidisierung bei Mitarbeitenden
 1
@@ -1232,10 +1233,10 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 3)
 4)
 
-GS 33.56, SGS 150.11
-GS 25.357, SGS 157.93
-GS 26.693, SGS 157.72
-GS 22.727, SGS 157.51
+GS 33.56
+GS 25.357
+GS 26.693
+GS 22.727
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2997,6 +2998,16 @@ GS 2018.010
 15.01.2019
 
 01.01.2019
+
+Anhang I
+
+Inhalt geändert
+
+GS 2019.001
+
+15.01.2019
+
+01.08.2019
 
 Anhang I
 
@@ -4766,6 +4777,16 @@ Anhang I
 15.01.2019
 
 01.01.2019
+
+Inhalt geändert
+
+GS 2019.001
+
+Anhang I
+
+15.01.2019
+
+01.08.2019
 
 Inhalt geändert
 
@@ -9738,16 +9759,16 @@ Hinweise
 − Lehrperson für Integrative Förderung
 Ausbildung - Erfahrung
 − Bachelor of Arts in Pre-Primary and Primary Education oder in Primary Education und
-1 Jahr Berufserfahrung
+2 Jahre Berufserfahrung
 oder
 −
 
 Für die musikalischen Fächer Musikalischer Grundkurs/Musik: Bachelor of Arts in Musik und Bewegung und
-1 Jahr Berufserfahrung
+2 Jahre Berufserfahrung
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-08/2016
+08/2019
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9894,6 +9915,43 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 Kanton Basel-Landschaft
 Modellumschreibungen
 
+Schulsozialarbeit Sek I
+
+407.14b
+
+Aufgaben - Selbständigkeit – Verantwortung
+Abklären und Beurteilen von sozialen Problemstellungen im Schulbereich sowie Planen, Durchführen und
+Evaluieren von Unterstützungsmassnahmen für einzelne und Gruppen
+− Beraten, Coachen und Begleiten von Kindern/Jugendlichen, Erziehungsberechtigten sowie weiteren
+Bezugspersonen bei komplexen persönlichen, sozialen und erzieherischen Problemstellungen
+− Beraten von Lehrpersonen und Schulleitungen
+− Intervention in Krisen und Konfliktsituationen
+− Einleiten von freiwilligen wie angeordneten Kindesschutzmassnahmen
+− Planen und Durchführen von Projekten, Elternveranstaltungen und Weiterbildungen für Lehrpersonen
+− Schriftliche Berichterstattung
+− Interdisziplinäre Zusammenarbeit
+
+Vorwiegend ausführende Funktion
+Die Aufgaben sind nur allgemein umschrieben und müssen im Rahmen der generellen Vorschriften
+selbständig erledigt werden.
+Fachliche Unterstellung von Mitarbeiter/innen möglich.
+Organisatorische Eingliederung
+− Dem Amt für Kind, Jugend und Behindertenangebote (AKJB) unterstellt
+Besondere Anforderungen
+− Erhebliche Verantwortung und psychische Beanspruchung
+Hinweise
+
+Ausbildung - Erfahrung
+− Bachelor und CAS (Nachdiplomstudi-um FH/Uni) in Schulsozialarbeit und
+3 Jahre Berufserfahrung
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+08/2019
+
+Kanton Basel-Landschaft
+Modellumschreibungen
+
 Lehrperson Sek II Gymnasium/FMS
 
 408.09b
@@ -9932,11 +9990,58 @@ Hinweise
 − Klassen-/Fachlehrperson Gymnasium/FMS
 Ausbildung - Erfahrung
 − Master im Unterrichtsfach bzw. in den Unterrichtsfächern und
-− Lehrdiplom für Maturitätsschulen (1 Jahr) und
-− 4 Jahre Berufserfahrung
+Lehrdiplom für Maturitätsschulen (1 Jahr) und
+4 Jahre Berufserfahrung
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-08/2016
+08/2019
+
+Kanton Basel-Landschaft
+Modellumschreibungen
+
+Lehrperson Sek II Individual- und Gruppenunterricht
+
+408.11c
+
+Aufgaben - Selbständigkeit - Verantwortung
+Selbständiges Planen und Durchführen von Unterricht in mindestens einem ordentlichen Fach,
+Führungsaufgaben im Fachbereich oder im Rahmen der Schulentwicklung
+− Pädagogischer Auftrag und Erziehungsauftrag ganzheitlich entsprechend den Voraussetzungen im
+Rahmen des Lehrplans umsetzen
+− Ausarbeiten und Gestalten von Unterrichtseinheiten und -materialien, Erstellen von pädagogisch und
+methodisch begründeten Jahres-, Quartals-, Wochen- und Tagesplänen
+− Hinführen zum Fachmittelschul-, Fachmaturitäts- oder Maturitätsabschluss
+− Gesamtbeurteilung der Schülerinnen und Schülern bzw. promotionsrelevante Beurteilungen im eigenen
+Unterricht
+− Durchführung und Abnahme Abschlussprüfungen sowie selbständigen Arbeiten bzw. Prüfungsarbeiten
+− Moderation bei der Bearbeitung von Fragen in den Bereichen Beurteilung, Beförderung, Zeugnis,
+Übertritt sowie schulischen Problemstellungen und Ausarbeitung der dazu möglichen Entscheide
+− Organisation und Durchführung von Exkursionen, Schulreisen, Lagern und Festen
+− Konfrontationsaufgaben gegenüber Schülerinnen und Schülern sowie Erziehungsberechtigten
+− Begleitung und Beratung der Schülerinnen und Schüler sowie der Erziehungsberechtigten
+− Tätigkeit im Umfeld der Schule: Elternabende, Sprechstunden etc.
+− Mitwirkung an Gesamtaufgaben und Aktivitäten der Schule
+− Erstellen von fachlich begründeten Dokumentationen und Auswertungen für die Aufsichtsbehörden
+− Leitung und Mitwirkung an Fachbereichsaufgaben und Fachschaftskonferenzen
+Ausführende Funktion
+Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben des Stufenlehrplanes, des
+Schulprogramms und des Berufsauftrages selbständig gelöst werden.
+Organisatorische Eingliederung
+− Der Schulleitung unterstellt
+Besondere Anforderungen
+− Stufenspezifische Verantwortung für die Schüler/innen im Rahmen der Obhutspflicht
+− Ausgeprägte Kommunikationsfähigkeit gegenüber Eltern
+Hinweise
+− Lehrperson im Instrumentalunterricht
+− Lehrperson für Integrative Förderung
+Ausbildung – Erfahrung
+− Master im Unterrichtsfach bzw. in den Unterrichtsfächern und
+Lehrdiplom für Maturitätsschulen (1 Jahr) und
+1 Jahr Berufserfahrung
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+08/2019
 
 Kanton Basel-Landschaft
 Modellumschreibungen
@@ -9974,7 +10079,7 @@ vgl. Personaldekret § 5
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-07/2010
+08/2019
 
 Kanton Basel-Landschaft
 Modellumschreibungen
