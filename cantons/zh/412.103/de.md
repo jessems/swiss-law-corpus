@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/132382/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/132384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt ausgeprägter
 dieser Verordnung genannten Massnahmen hinausgehende Angebote Begabung
 zur Verfügung stellen.
 
-1. 7. 17 - 97
+1. 7. 19 - 105
 
 1
 
@@ -114,8 +114,8 @@ Deutschkompetenzen für den Unterricht in der Regelklasse verfügen.
 2 Die Bildungsdirektion legt fest, bis zu welchem Stand der Deutschkompetenzen Schülerinnen und Schüler Anspruch auf DaZ-Unterricht
 haben. Sie bestimmt das Verfahren, mit dem die Deutschkompetenzen
 ermittelt werden.
-§ 13.12 1 Der DaZ-Unterricht erfolgt als Aufnahmeunterricht ge- b. Form
-mäss § 15 oder in Aufnahmeklassen gemäss § 16.
+§ 13. 1 Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss b. Form
+§ 15 oder in Aufnahmeklassen gemäss §§ 16 und 16 a.15
 2 Auf der Primar- und der Sekundarstufe wird nach Anfangsunterricht und Aufbauunterricht unterschieden. Der Anfangsunterricht richtet sich an Schülerinnen und Schüler, die über keine oder sehr geringe
 Deutschkompetenzen verfügen.
 § 14.12 1 Für eine Schülerin oder einen Schüler mit Anspruch auf c. Umfang
@@ -124,7 +124,7 @@ a. zwei Lektionen pro Woche auf der Kindergartenstufe,
 b. eine Lektion pro Tag im Anfangsunterricht,
 c. zwei Lektionen pro Woche im Aufbauunterricht.
 
-1. 7. 17 - 97
+1. 7. 19 - 105
 
 3
 
@@ -175,6 +175,18 @@ Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
+§ 16 a.14 1 Die Gemeinden können für alle Stufen Aufnahmeklassen Aufnahmeführen, in denen ausschliesslich Schülerinnen und Schüler aus Durch- klassen Asyl
+gangszentren für Asylsuchende beschult werden (Aufnahmeklassen
+Asyl). Die Schulpflege ordnet die Aufnahmeklassen Asyl in der Regel
+einer Schule zu.
+2 Die Schülerinnen und Schüler werden einer Aufnahmeklasse Asyl
+in der Regel für längstens ein Jahr zugeteilt. Sie erhalten DaZ-Unterricht und Unterricht in anderen Fächern.
+3 Der Unterricht kann vom ordentlichen Lehrplan gemäss Volksschulgesetzgebung abweichen, insbesondere bezüglich Lektionentafel
+und Unterrichtsinhalten. Das Volksschulamt erlässt einen Rahmenlehrplan.
+4 Das Volksschulamt bewilligt Aufnahmeklassen Asyl auf Gesuch
+der Gemeinde für in der Regel ein Schuljahr, wenn die Klassengrösse
+gemäss § 16 Abs. 5 voraussichtlich gegeben ist. Bei geänderten Verhältnissen sind Anpassungen während des Schuljahres möglich.
+
 D. Einschulungs- und Kleinklassen
 § 17. 1 In Einschulungsklassen werden noch nicht schulbereite EinschulungsKinder nach dem Kindergarten auf den Besuch der ersten Klasse der klassen
 Primarstufe vorbereitet. Sie dauern ein Jahr.
@@ -194,20 +206,8 @@ angemessen gefördert werden kann.
 2 Lehrpersonen an Kleinklassen richten ihren Unterricht vor dem
 Übertritt auf den Unterricht derjenigen Regelklasse aus, in welche die
 Schülerin oder der Schüler übertreten wird.
-3 Die Schülerinnen und Schüler besuchen nach Möglichkeit teilweise eine Kleinklasse und teilweise diejenige Regelklasse, in die sie
-voraussichtlich übertreten werden.
 
-E. Sonderschulung
-§ 20. Sonderschulung findet in Sonderschulen, als integrierte Son- Arten
-derschulung oder als Einzelunterricht statt.
-§ 21. 1 Öffentliche und private Sonderschulen benötigen eine Be- Bewilligung
-willigung des Volksschulamts.9
-2 Diese wird erteilt, wenn
-a.9 die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
-b. das an der Sonderschule tätige Personal über die zur Erfüllung
-ihrer Aufgaben notwendige Ausbildung verfügt,
-
-1. 7. 17 - 97
+1. 7. 19 - 105
 
 5
 
@@ -215,11 +215,26 @@ ihrer Aufgaben notwendige Ausbildung verfügt,
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
-c.
+3 Die Schülerinnen und Schüler besuchen nach Möglichkeit teilweise eine Kleinklasse und teilweise diejenige Regelklasse, in die sie
+voraussichtlich übertreten werden.
 
-geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
+E. Sonderschulung
+Arten
+
+§ 20. Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als Einzelunterricht statt.
+
+Bewilligung
+
+§ 21. 1 Öffentliche und private Sonderschulen benötigen eine Bewilligung des Volksschulamts.9
+2 Diese wird erteilt, wenn
+9
+a. die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
+b. das an der Sonderschule tätige Personal über die zur Erfüllung
+ihrer Aufgaben notwendige Ausbildung verfügt,
+c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 3 Im Übrigen finden die §§ 69–71 der Volksschulverordnung4 Anwendung.
+
 Versorgungsplanung
 
 § 21 a.11 1 Das Volksschulamt schätzt periodisch für jede Behinderungsart in einem Versorgungsplan den künftigen Bedarf an Sonderschulplätzen. Es berücksichtigt hierfür insbesondere den bisherigen
@@ -237,24 +252,6 @@ Schüler bisher besuchte oder ohne Sonderschulbedürftigkeit besuchen
 würde.
 3 Die nach Abs. 2 zuständige Schule trägt die Verantwortung für die
 Durchführung der Sonderschulung und sorgt insbesondere für die erforderliche Tagesstruktur.
-4 Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen.
-Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in
-Zusammenarbeit mit der Regelschule.
-5 Das Volksschulamt regelt die Einzelheiten.9
-
-Einzelunterricht
-
-§ 23. 1 In Ausnahmefällen erhalten Schülerinnen und Schüler, die
-nicht in einer Gruppe unterrichtet werden können, Einzelunterricht.
-2 Schülerinnen und Schüler mit Verhaltensschwierigkeiten dürfen
-bis zur Festlegung einer geeigneten Schulung während längstens sechs
-Monaten einzeln unterrichtet werden.
-
-3. Abschnitt: Verfahren und Überprüfung
-Standortbestimmung
-
-§ 24. 1 Die Prüfung einer sonderpädagogischen Massnahme setzt
-eine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehrpersonen oder der Eltern.
 
 6
 
@@ -262,8 +259,21 @@ Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
-2 In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.9
+4 Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen.
+Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in
+Zusammenarbeit mit der Regelschule.
+5 Das Volksschulamt regelt die Einzelheiten.9
 
+§ 23. 1 In Ausnahmefällen erhalten Schülerinnen und Schüler, die Einzelunterricht
+nicht in einer Gruppe unterrichtet werden können, Einzelunterricht.
+2 Schülerinnen und Schüler mit Verhaltensschwierigkeiten dürfen
+bis zur Festlegung einer geeigneten Schulung während längstens sechs
+Monaten einzeln unterrichtet werden.
+
+3. Abschnitt: Verfahren und Überprüfung
+§ 24. 1 Die Prüfung einer sonderpädagogischen Massnahme setzt Standorteine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehr- bestimmung
+personen oder der Eltern.
+2 In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.9
 § 25. 1 Eine schulpsychologische Abklärung wird durchgeführt, Abklärung
 wenn:
 a. die Schülerin oder der Schüler einer Sonderschulung zugewiesen
@@ -280,7 +290,18 @@ Empfehlung über Art und Umfang einer allfälligen Massnahme.6
 die Organe der Jugendfürsorge einzubeziehen.
 6 Das Volksschulamt bezeichnet Fachleute für die Abklärungen
 gemäss Abs. 3.9
-§ 26. 1 Nach Durchführung der Standortbestimmung und einer Entscheidung
+
+1. 7. 19 - 105
+
+7
+
+412.103
+
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
+
+Entscheidung
+
+§ 26. 1 Nach Durchführung der Standortbestimmung und einer
 allfälligen Abklärung unterbreiten die Lehrpersonen und die Eltern
 der Schulleitung einen Vorschlag für die anzuordnende Massnahme.
 Die Abklärung darf nicht mehr als zwei Jahre zurückliegen. Mit der
@@ -291,19 +312,14 @@ Schulpflege. Sie kann ergänzende Abklärungen anordnen.
 3 Die Entscheidung hält fest, welche Massnahme angeordnet und
 wann sie überprüft wird.
 4 Eine Sonderschulung bedarf stets der Zustimmung der Schulpflege.
-§ 27. 1 Die Zuweisung von einer Regel- in eine Kleinklasse wird Besondere Fälle
+
+Besondere Fälle
+
+§ 27. 1 Die Zuweisung von einer Regel- in eine Kleinklasse wird
 erst vorgenommen, nachdem die Schülerin oder der Schüler während
 mindestens vier Monaten in einer parallel geführten Regelklasse oder,
 wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde
 unterrichtet wurde.
-1. 7. 17 - 97
-
-7
-
-412.103
-
-Verordnung über die sonderpädagogischen Massnahmen (VSM)
-
 2 Von der Beobachtungszeit kann abgesehen werden, wenn aufgrund der konkreten Umstände die notwendige schulische Förderung
 offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen nicht
 zumutbar ist.
@@ -324,20 +340,19 @@ Ausbildung
 § 29.6 1 Lehrpersonen an Einschulungs- und Kleinklassen, Förderlehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein
 von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit
 Vertiefungsrichtung Schulische Heilpädagogik.
-2 Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen
-a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
-b.12 einen Abschluss eines zertifizierten Lehrganges in DaZ für die
-Volksschule.
-3 Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
-4 Das Volksschulamt prüft vor der Anstellung des leitenden Personals einer Sonderschule und eines Schulheims, ob die Ausbildungsanforderungen erfüllt sind. Zum leitenden Personal gehören insbesondere die Gesamtleitung, die Schulleitung, die Internatsleitung und die
-Therapieleitung. Die Bildungsdirektion legt die Ausbildungsanforderungen fest.
-
 8
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
+2 Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen oder Aufnahmeklassen Asyl unterrichten, benötigen15
+a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
+b.12 einen Abschluss eines zertifizierten Lehrganges in DaZ für die
+Volksschule.
+3 Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
+4 Das Volksschulamt prüft vor der Anstellung des leitenden Personals einer Sonderschule und eines Schulheims, ob die Ausbildungsanforderungen erfüllt sind. Zum leitenden Personal gehören insbesondere die Gesamtleitung, die Schulleitung, die Internatsleitung und die
+Therapieleitung. Die Bildungsdirektion legt die Ausbildungsanforderungen fest.
 5 Das Volksschulamt kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination
 mit Berufserfahrung als genügende Ausbildung anerkennen.
 6 Das Volksschulamt kann im Einzelfall einer Person die Zulassung
@@ -354,6 +369,15 @@ begründeten Fällen kann die Frist verlängert werden.
 5. Abschnitt: Schlussbestimmung
 § 30. 1 Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 Inkrafttreten
 (18. August 2008) in Kraft.
+
+1. 7. 19 - 105
+
+9
+
+412.103
+
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
+
 2 Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum
 VSG vom 28. Juni 20063 gelten die Bestimmungen dieser Verordnung
 a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09,
@@ -370,19 +394,7 @@ LS 412.100.
 3 LS 412.100.2.
 4 LS 412.101.
 5 LS 412.31. Heute: Lehrpersonalgesetz.
-2
-
-1. 7. 17 - 97
-
-9
-
-412.103
-
-6
-
-Verordnung über die sonderpädagogischen Massnahmen (VSM)
-
-Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In
+6 Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In
 Kraft seit 1. Februar 2010.
 7 Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft
 seit 23. August 2010.
@@ -398,5 +410,10 @@ Kraft seit 1. August 2016.
 Kraft seit 1. August 2016.
 13 Fassung gemäss RRB vom 18. März 2015 (OS 71, 78; ABl 2015-03-27). In Kraft
 seit 1. August 2017.
+14 Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In
+Kraft seit 1. August 2019.
+15 Fassung gemässs RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In
+Kraft seit 1. August 2019.
+2
 
 10
