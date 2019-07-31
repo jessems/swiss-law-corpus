@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.412"
 title: "Laufbahnreglement für die Volksschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/81224/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/81225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16440"
 format: "pdf"
 ---
 
 413.412
 Laufbahnreglement für die Volksschule
-Vom 18. März 2016 (Stand 1. August 2018)
+Vom 18. März 2016 (Stand 1. August 2019)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September
@@ -193,8 +193,8 @@ einmal eine Verlangsamung der Schullaufbahn bzw. die Wiederholung einer Klasse m
 Benotete Fächer und Zeugnistermine
 1
 In der ersten bis dritten Klasse der Primarschule werden die Leistungen in
-den Fächern Deutsch, Natur/Mensch/Gesellschaft und Mathematik am Ende
-des Schuljahres im Zeugnis ausgewiesen.*
+den Fächern Deutsch inklusive Natur/Mensch/Gesellschaft und Mathematik
+am Ende des Schuljahres im Zeugnis ausgewiesen.*
 2
 In der vierten Klasse der Primarschule werden die Leistungen in allen Fächern gemäss Anhang 2 am Ende jedes Schuljahres im Zeugnis ausgewiesen.
 3
@@ -209,8 +209,8 @@ a)
 In der ersten bis vierten Klasse jeweils zwischen Dezember und Februar;
 b)
 in der fünften Klasse zwischen Januar und März;
-c)
-in der sechsten Klasse im November oder Dezember.
+c)*
+in der sechsten Klasse zwischen Oktober und Dezember.
 2
 Die Klassenlehrperson führt bei Bedarf weitere Standortgespräche durch.
 
@@ -325,8 +325,9 @@ Arbeits-, Lern- und Sozialverhalten.
 § 28
 Zweites Standortgespräch
 1
-Im Standortgespräch der sechsten Klasse, das im November oder Dezember stattfindet, bespricht die Klassenlehrperson mit den Erziehungsberechtigten und den Schülerinnen und Schülern die fachlichen Leistungen, die
-Leistungsentwicklung und das Arbeits-, Lern- und Sozialverhalten der fünften und sechsten Klasse.
+Im Standortgespräch der sechsten Klasse, das zwischen Oktober und Dezember stattfindet, bespricht die Klassenlehrperson mit den Erziehungsberechtigten und den Schülerinnen und Schülern die fachlichen Leistungen,
+die Leistungsentwicklung und das Arbeits-, Lern- und Sozialverhalten der
+fünften und sechsten Klasse.*
 2
 Die Klassenlehrperson nimmt eine Gesamteinschätzung vor und setzt diese in Bezug zu den Anforderungsprofilen der Sekundarschulniveaus B, E
 und P. Sie informiert die Erziehungsberechtigten über die Zuteilungstendenz zu einem der Anforderungsniveaus der Sekundarschule.
@@ -738,6 +739,18 @@ Element
 § 61 Abs. 2
 Anhang 1
 
+06.06.2019
+06.06.2019
+06.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+
+§ 15 Abs. 1
+§ 16 Abs. 1, c)
+§ 28 Abs. 1
+
 14
 
 Änderung
@@ -754,6 +767,9 @@ geändert
 geändert
 eingefügt
 Name und Inhalt geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2018, 16
@@ -768,13 +784,19 @@ GS 2018, 16
 GS 2018, 16
 GS 2018, 16
 GS 2018, 16
+GS 2019, 23
+GS 2019, 23
+GS 2019, 23
 
 413.412
 * Änderungstabelle - Nach Artikel
 Element
 § 15 Abs. 1
+§ 15 Abs. 1
+§ 16 Abs. 1, c)
 § 19 Abs. 1, a)
 § 26 Abs. 1
+§ 28 Abs. 1
 § 31 Abs. 1
 § 41 Abs. 1, a)
 § 44
@@ -783,8 +805,11 @@ Element
 
 Beschluss
 06.07.2018
+06.06.2019
+06.06.2019
 06.07.2018
 06.07.2018
+06.06.2019
 06.07.2018
 06.07.2018
 06.07.2018
@@ -793,8 +818,11 @@ Beschluss
 
 Inkrafttreten
 01.08.2018
+01.08.2019
+01.08.2019
 01.08.2018
 01.08.2018
+01.08.2019
 01.08.2018
 01.08.2018
 01.08.2018
@@ -822,6 +850,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 Sachüberschrift
@@ -833,8 +864,11 @@ Name und Inhalt geändert
 
 GS Fundstelle
 GS 2018, 16
+GS 2019, 23
+GS 2019, 23
 GS 2018, 16
 GS 2018, 16
+GS 2019, 23
 GS 2018, 16
 GS 2018, 16
 GS 2018, 16
