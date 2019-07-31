@@ -3,23 +3,26 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/18803/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/18805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
 
 412.0.1
 Gesetz über den Mittelschulunterricht (MSG)
-vom 11.04.1991 (Fassung in Kraft getreten am 01.08.2016)
+vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2019)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf die Artikel 17 und 18 der Staatsverfassung;
-gestützt auf die die Handelsmittelschulen betreffenden Bestimmungen des
-Bundesgesetzes vom 19. April 1978 über die Berufsbildung;
-gestützt auf die Verordnung vom 22. Mai 1968 über die Anerkennung von
-Maturitätsausweisen;
-nach Einsicht in die Botschaft des Staatsrates vom 23. August 1988;
+gestützt auf die Bestimmungen der Bundesgesetzgebung über die Berufsbildung, welche die Handelsmittelschulen und die Berufsmaturität betreffen;
+gestützt auf die Verordnung des schweizerischen Bundesrates vom 15. Januar
+1995 über die Anerkennung von gymnasialen Maturitätsausweisen;
+gestützt auf das Reglement vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der
+Abschlüsse von Fachmittelschulen;
+gestützt auf die Artikel 6 Abs. 4 und 5, 65 Abs. 1, 66 und 67 der Verfassung
+des Kantons Freiburg vom 16. Mai 2004;
+nach Einsicht in die Botschaft 2017-DICS-6 des Staatsrats vom 4. September
+2018;
 auf Antrag dieser Behörde,
 
 beschliesst:
@@ -30,1646 +33,1132 @@ Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
 1
-Dieses Gesetz ist auf den Mittelschulunterricht anwendbar, der an den öffentlichen Schulen erteilt wird.
+Dieses Gesetz gilt für den Mittelschulunterricht, der an den öffentlichen
+Schulen, die der für Erziehung zuständigen Direktion 1) (die Direktion) unterstehen, erteilt wird.
 2
-Der Mittelschulunterricht schliesst an den während der obligatorischen
-Schulzeit erteilten Unterricht an und umfasst:
-a) das Gymnasialstudium;
-b) …
-c) das Handelsstudium;
-d) die allgemeine Vorbereitungsausbildung im Hinblick auf eine berufliche Ausbildung oder auf Studien.
-3
-Das vorliegende Gesetz regelt ausserdem die Aufsicht über den privaten
-Mittelschulunterricht.
-Art. 2
-Vom Gesetz nicht geregelte Bildungsgänge
-1
-Dieses Gesetz ist nicht anwendbar:
-a) auf die Berufslehre und die berufliche Weiterbildung, die namentlich
-durch das Bundesgesetz über die Berufsbildung geregelt werden;
+Der Mittelschulunterricht schliesst grundsätzlich an den obligatorischen
+Grundschulunterricht an und umfasst:
+a) die Gymnasialbildung;
+b) die vollzeitliche Handelsschulausbildung;
+c) die Fachmittelschulausbildung;
+d) besondere Bildungsgänge, die auf den Eintritt in bestimmte Hochschulen vorbereiten.
+1)
+
+Heute: Direktion für Erziehung, Kultur und Sport.
+
 1
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
 
-b)
-c)
-d)
+Die Schaffung und der Betrieb des Interkantonalen Gymnasiums der Region
+Broye werden in einer Spezialgesetzgebung geregelt.
+4
+In diesem Gesetz wird ausserdem die Aufsicht über den privaten Mittelschulunterricht geregelt.
+3
 
-auf den landwirtschaftlichen Unterricht und die landwirtschaftliche
-Berufsbildung;
-auf die Ausbildung des Pflegepersonals;
-auf die Ausbildung des Lehrpersonals.
-
-Art. 3
-Öffentliche Schulen
+Art. 2
+Öffentliche Mittelschulen
 1
-Die kantonalen öffentlichen Mittelschulen sind:
-a) die Kollegien St. Michael, Gambach und Heilig Kreuz sowie das
-Kollegium des Südens;
-b) …
-c) die Fachmittelschule Freiburg.
+Die kantonalen öffentlichen Mittelschulen, die der Direktion unterstehen,
+sind:
+a) das Kollegium Sankt Michael in Freiburg;
+b) das Kollegium Heilig Kreuz in Freiburg;
+c) das Kollegium Gambach in Freiburg;
+d) das Kollegium des Südens in Bulle;
+e) die Fachmittelschule Freiburg.
 2
 Der Staatsrat kann, wenn es die Umstände rechtfertigen, weitere Schulen
-oder Klassen in anderen Schulen eröffnen.
-Art. 4
+oder Klassen in anderen Schulen eröffnen oder bestehende aufheben.
+Art. 3
 Gegenstand
 1
-Das vorliegende Gesetz hat zum Gegenstand:
-a) die Ausrichtung und die Ziele des Unterrichts;
-b) die Rechte und Pflichten der Schüler und ihrer Eltern;
-c) das Dienstverhältnis der Lehrer;
-d) die Gliederung des Unterrichts und den allgemeinen Schulbetrieb;
+Dieses Gesetz hat zum Gegenstand:
+a) die Ausrichtung und die Ziele des Mittelschulunterrichts;
+b) die Gliederung des Unterrichts und den allgemeinen Schulbetrieb;
+c) die Rechte und Pflichten der Schülerinnen und Schüler und ihrer Eltern;
+d) die Funktion und das Dienstverhältnis der Lehrpersonen;
 e) die Organisation der Schulen;
 f)
 die Organisation und die Aufgaben der Schulbehörden;
-g) die Finanzierung des Unterrichts;
+g) die Finanzierung der Schulen;
 h) die Aufsicht über den privaten Unterricht;
 i)
-die Schuldienste;
+die Beratungsdienste;
 j)
-die Rechtsmittel.
-Art. 5
+die Rechtsmittel;
+k) die Rolle der kantonalen Schulbehörden.
+Art. 4
 Aufgabe der Schule und Ausrichtung des Unterrichts
 1
-Die Schule gewährleistet in Zusammenarbeit mit den Eltern die Ausbildung der Schüler und unterstützt die Eltern bei der Erziehung ihrer Kinder.
-Sie berücksichtigt die zunehmende Fähigkeit der Schüler, Verantwortung zu
-übernehmen.
-2
-Der Unterricht beruht auf dem christlichen Menschenbild und der Achtung
-der Grundrechte des Menschen.
+Die Mittelschule gewährleistet die Bildung der Schülerinnen und Schüler
+und unterstützt die Eltern in ihrer Erziehungsverantwortung. Sie berücksichtigt die zunehmende Fähigkeit der Schülerinnen und Schüler, Eigenverantwortung zu übernehmen.
 
 2
 
 412.0.1
 
-Mittelschulunterricht – G
-3
+Mittelschulunterricht - G
 
-Die Schule trägt dazu bei, dass der Schüler sein Land in seiner kulturellen
-Vielfalt kennenlernt und dass er, im Lichte der Werte und Grundsätze, auf
-denen der Unterricht beruht, der gesamten menschlichen Gemeinschaft gegenüber eine offene Geisteshaltung entwickelt.
-Art. 6
+Die Mittelschule ist in der christlichen und humanistischen Tradition verankert und beruht auf der Achtung der Grundrechte sowie auf dem Grundsatz
+der Wechselseitigkeit von Rechten und Pflichten.
+3
+Die Schule trägt dazu bei, dass die Schülerinnen und Schüler unser Land in
+seiner kulturellen Vielfalt kennenlernen und dass sie im Lichte der Werte, der
+Grundsätze und der Ziele, auf denen der Unterricht beruht, gegenseitiges
+Verständnis sowie eine offene Geisteshaltung gegenüber der menschlichen
+Gemeinschaft als Ganzem entwickeln.
+4
+Die Mittelschule achtet die konfessionelle und politische Neutralität.
+2
+
+Art. 5
 Ziele des Unterrichts
 1
 Der Mittelschulunterricht trägt dazu bei:
-a) dem Schüler eine Allgemeinbildung zu vermitteln;
-b) seine geistige Reife, sein Urteilsvermögen und die Entfaltung seiner
-Persönlichkeit zu fördern;
-c) seine intellektuellen Fähigkeiten, seinen Willen, sein Empfindungsvermögen, seine Schöpfungskraft und seine körperlichen Fähigkeiten zu
-entfalten;
-d) sein Verantwortungsbewusstsein sich selbst, seinen Mitmenschen und
-der Gesellschaft gegenüber zu stärken;
-e) je nach der Art des Unterrichts ihn auf das Hochschulstudium vorzubereiten, ihn beruflich auszubilden oder seine Allgemeinbildung zu vertiefen.
-Art. 7
+a) den Schülerinnen und Schülern eine breite und vertiefte Allgemeinbildung zu vermitteln;
+b) ihre geistige Reife und Offenheit, ihr eigenständiges Urteilsvermögen
+und ihre Persönlichkeit zu entfalten;
+c) ihre intellektuellen und sozialen Kompetenzen, ihren Willen, ihr Empfindungsvermögen, ihre Kreativität und ihre physischen Fähigkeiten zu
+fördern;
+d) ihr Engagement und ihr Verantwortungsbewusstsein gegenüber sich
+selbst, ihren Mitmenschen, der Gesellschaft, der Umwelt und den künftigen Generationen zu stärken;
+e) sie je nach Art des Unterrichts auf Bildungsgänge der Tertiärstufe vorzubereiten, beruflich auszubilden oder ihre allgemeine Ausbildung zu
+vertiefen.
+Art. 6
 Unterrichtssprache
 1
-Der Unterricht wird an jeder Schule in den beiden Amtssprachen des
-Kantons erteilt.
+Für die beiden Sprachgemeinschaften des Kantons wird ein gleichwertiges
+Ausbildungsangebot gewährleistet.
 2
-Am Kollegium des Südens wird der Unterricht in der französischen Sprache erteilt.
+Die Ausbildung wird an jeder Schule in den beiden offiziellen Sprachen des
+Kantons angeboten. Am Kollegium des Südens wird der Unterricht grundsätzlich in französischer Sprache erteilt.
 3
-Im Falle einer Schul- oder Klasseneröffnung (Art. 3 Abs. 2) wird die Unterrichtssprache vom Staatsrat bestimmt.
-Art. 8
-Erwachsenenbildung
-1
-Die öffentlichen Mittelschulen können, soweit es die Erfüllung ihrer Aufgaben zulässt, auf Entscheid des Staatsrates in den Dienst der Erwachsenen bildung gestellt werden.
-2
-
-Gliederung des Unterrichts
-
-Art. 9
-Gymnasialstudium – Ziel
-1
-Das Gymnasialstudium hat als besonderes Ziel, die Schüler auf das Hochschulstudium vorzubereiten.
-2
-Das Gymnasialstudium führt zur Erlangung des Maturitätsausweises.
+Das Schwergewicht liegt auf dem Studium der Unterrichtssprache und der
+zugehörigen Kultur.
+4
+Bei einer Schul- oder Klasseneröffnung (Art. 2 Abs. 2) bestimmt der Staatsrat die Unterrichtssprache.
 
 3
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
+
+Art. 7
+Förderung der Zweisprachigkeit
+1
+Um die Zweisprachigkeit zu fördern und die Kenntnisse der Kultur der
+anderen Sprachgemeinschaft im Kanton zu vertiefen, bieten die Mittelschulen namentlich besondere Unterrichtsformen an, führen zweisprachige Klassen und beteiligen sich an Austauschprogrammen.
+2
+Die Direktion erlässt Bestimmungen über die Unterrichtsangebote, die Zulassungsbedingungen und die Voraussetzungen für die Verleihung zweisprachiger Mittelschulausweise.
+Art. 8
+Erwachsenenbildung
+1
+Die öffentlichen Mittelschulen können, soweit es die Erfüllung ihrer Aufgaben zulässt, auf Beschluss des Staatsrats Bildungsangebote für Erwachsene
+anbieten.
+Art. 9
+Zusammenarbeit
+1
+Die Direktion fördert die Zusammenarbeit und die Koordination unter den
+Mittelschulen sowie mit den vor- und nachgängigen Bildungseinrichtungen.
+2
+
+Ausbildungsgänge
 
 Art. 10
-Gymnasialstudium – Gliederung
+Gymnasialbildung
 1
-Das Gymnasialstudium erfolgt an den kantonalen Kollegien.
+Die Gymnasialbildung hat zum Ziel, den Schülerinnen und Schülern eine
+vertiefte Allgemeinbildung zu vermitteln, die auf tertiäre, namentlich universitäre Studien vorbereitet.
 2
-Der Staatsrat regelt die Organisation der kantonalen Kollegien und bestimmt die an jedem Kollegium angebotenen Studientypen.
+Die Gymnasialbildung erfolgt an den kantonalen Kollegien und führt zur
+Erlangung des Maturitätsausweises.
+3
+Der Staatsrat regelt die Gymnasialbildung.
 Art. 11
-
-…
-
-Art. 12
-
-…
-
-Art. 13
-
-…
-
-Art. 14
-Handelsstudium
+Vollzeitliche Handelsschulausbildung
 1
-Das Handelsstudium hat als besonderes Ziel, eine kaufmännische Berufsausbildung zu vermitteln.
+Die vollzeitliche Handelsschulausbildung hat zum Ziel, eine kaufmännische
+Berufsausbildung zu vermitteln und auf Bildungsgänge der Tertiärstufe in
+diesem Studienbereich vorzubereiten.
 2
-Es führt zur Erlangung des Handelsdiploms und der Handelsberufsmaturi tät im Sinne des Bundesgesetzes über die Berufsbildung.
+Sie führt, insbesondere durch das Absolvieren eines Langzeitpraktikums,
+zur Erlangung des eidgenössischen Fähigkeitszeugnisses und der kaufmännischen Berufsmaturität im Sinne des Bundesgesetzes über die Berufsbildung.
 3
-Der Staatsrat bestimmt die Schulen, die diesen Bildungsgang anbieten.
-Art. 15
-Allgemeine Vorbereitungsausbildung
-1
-Die allgemeine Vorbereitungsausbildung hat zum Ziel, die Schüler auf
-eine berufliche Ausbildung oder auf ein Studium in bestimmten Bereichen
-vorzubereiten.
-2
-Dieser Bildungsgang führt zur Erlangung eines Diploms. Der Staatsrat bestimmt die Organisation der Schule.
-3
-Die allgemeine Vorbereitungsausbildung erfolgt an den Fachmittelschulen.
-Art. 16
-Zusätzliche Bildungsgänge
-1
-Bei Bedarf kann der Staatsrat für Inhaber eines Mittelschuldiploms zusätzliche Bildungsmöglichkeiten schaffen.
-Art. 17
-Dauer der Bildungsgänge
-1
-Die Studiendauer für jeden Bildungsgang wird vom Staatsrat bestimmt.
-3
-
-Allgemeiner Schulbetrieb
-
-Art. 18
-Schuljahr
-1
-Das administrative Schuljahr beginnt am 1. August und endet am 31. Juli.
+Der Staatsrat bestimmt die Mittelschulen, die diesen Ausbildungsgang anbieten und regelt die vollzeitliche Handelsschulausbildung.
 
 4
 
 412.0.1
 
-Mittelschulunterricht – G
-2
+Mittelschulunterricht - G
 
-Das Schuljahr umfasst mindestens 37 Wochen, aber wenigstens 180 Schultage. Der Unterricht beginnt zwischen dem 15. August und dem 15. September.
+Art. 12
+Fachmittelschulausbildung
+1
+Die Fachmittelschulausbildung hat zum Ziel, die Schülerinnen und Schüler
+auf eine höhere berufliche Fachausbildung oder auf ein Studium an einer
+Fachhochschule oder einer pädagogischen Hochschule vorzubereiten.
+2
+Der Bildungsgang führt zur Erlangung des Fachmittelschulausweises und
+zur Fachmaturität.
 3
-Die Direktion, die für die Allgemeinbildung auf der Sekundarstufe 2 zuständig ist 1) (die Direktion), erstellt den Schulkalender und erlässt Bestimmungen über die Dauer der Lektionen und deren wöchentliche Anzahl.
-Art. 19
-Schulfreie Tage und Sonderurlaube
+Der Staatsrat bestimmt die Standorte der Fachmittelschulen und die Berufsfelder, in denen ein Fachmittelschulausweis oder eine Fachmaturität angeboten werden, und regelt die Fachmittelschulausbildung.
+Art. 13
+Zusätzliche Bildungsgänge
 1
-Die Schüler haben am Samstag, am Sonntag und an den gesetzlichen Feiertagen schulfrei.
+Bei Bedarf kann der Staatsrat zusätzliche Bildungsgänge schaffen, namentlich im Hinblick auf den Zugang zu den Hochschulen.
 2
-Der Staatsrat erlässt Bestimmungen über die Gewährung von Sonderurlauben zugunsten von Klassen oder Schülern.
-Art. 20
-Lehrpläne
+Er regelt diese Bildungsgänge.
+Art. 14
+Dauer der Bildungsgänge
 1
-Die Direktion bestimmt die Lehrpläne und setzt die Anzahl der wöchentlichen Lektionen für jedes Unterrichtsfach fest.
+Die Gymnasialbildung dauert vier Jahre.
 2
-Die Lehrpläne werden veröffentlicht.
-Art. 21
-Muttersprache und zweite Sprache
-1
-Das Schwergewicht bildet das Studium der Muttersprache des Schülers sowie der Kultur der Sprachgemeinschaft, welcher er angehört.
-2
-Die Kenntnis der Sprache und der Kultur der andern Sprachgemeinschaft
-des Kantons wird gefördert.
-Art. 22
-Seelsorge und Religionsunterricht
-1
-An den Schulen besteht ein Seelsorgedienst, der von den anerkannten Kir chen ausgeübt wird. Die Organisation dieses Dienstes wird durch Vereinbarung geregelt.
-2
-Die anerkannten Kirchen haben das Recht, an den Schulen Religionsunterricht zu erteilen. Zu diesem Zweck steht ihnen eine gewisse Zeit im wöchentlichen Stundenplan zur Verfügung. Sie können für ihren Unterricht die
-Schulräumlichkeiten benützen. Der Staat kann sich an der Vergütung des
-Religionsunterrichts beteiligen. Die Anwendung dieser Bestimmung wird
-durch Vereinbarung geregelt.
+Der Staatsrat legt die Studiendauer für jeden Bildungsgang fest.
 3
-Der Religionsunterricht wird als Freifach angeboten.
-Art. 23
-Klassenbestände
-1
-Der Staatsrat erlässt Bestimmungen über die Klassenbestände.
-1)
+Für Schülerinnen und Schüler mit besonderen Fähigkeiten oder Bedürfnissen kann die ordentliche Studiendauer verkürzt oder verlängert werden.
+3
 
-Heute: Direktion für Erziehung, Kultur und Sport.
+Allgemeiner Schulbetrieb
+
+Art. 15
+Schuljahr
+1
+Das administrative Schuljahr beginnt am 1. August und endet am 31. Juli.
+2
+Das Schuljahr umfasst zwei Semester mit insgesamt mindestens 37 Wochen
+und wenigstens 180 Schultagen.
+3
+Der Unterricht beginnt zwischen dem 15. August und dem 15. September.
+4
+Die Direktion erstellt den Schulkalender.
+Art. 16
+Schulfreie Tage, Sonderurlaube und Absenzen
+1
+Die Schülerinnen und Schüler haben am Samstag, am Sonntag und an den
+gesetzlichen Feiertagen schulfrei.
+2
+Wenn besondere Umstände es rechtfertigen, können Schülerinnen und
+Schüler sowie Lehrpersonen ausnahmsweise auch am Samstag aufgeboten
+werden.
 
 5
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
 
-Art. 24
-Schulmaterial
+Der Staatsrat erlässt Bestimmungen über die Gewährung von Sonderurlauben für Mittelschulen, Klassen oder Schülerinnen und Schüler sowie zum
+Absenzenwesen.
+3
+
+Art. 17
+Lehrpläne
 1
-Die Schule stellt den Schülern das Schulmaterial zu bestmöglichen Bedingungen zur Verfügung.
+Die Direktion erlässt die Lehrpläne und setzt die Anzahl der wöchentlichen
+Lektionen für jedes Unterrichtsfach fest. Dazu orientiert sie sich an den eidgenössischen und den interkantonalen Vorgaben sowie an den Empfehlungen
+der Mittelschuldirektorenkonferenz und denjenigen der Fachschaften.
 2
-Die Kosten des Schulmaterials gehen zu Lasten der Eltern.
-Art. 25
-Schulbibliothek und -mediathek
-1
-Jede Schule führt eine Schulbibliothek und eine Schulmediathek.
-Art. 26
-Essraum
-1
-Eine Schule kann bei Bedarf und auf Beschluss des Staatsrates über einen
-Essraum verfügen.
-Art. 27
+Die Lehrpläne werden veröffentlicht.
+Art. 18
 Abschlussprüfungen
 1
-Der Staatsrat legt die Voraussetzungen für die Erlangung der Diplome fest.
+Der Staatsrat legt die Voraussetzungen für die Erlangung der Mittelschulausweise fest und regelt die Organisation der Abschlussprüfungen sowie die
+Bedingungen für deren Wiederholung.
 2
-Die Direktion regelt die Organisation der Abschlussprüfungen.
-Art. 28
-Benützung der Schulräumlichkeiten durch Dritte
+Die Direktion bestimmt die Einzelheiten der Durchführung der Prüfungen.
+Art. 19
+Lehrmittel
 1
-Die Benützung der Schulräumlichkeiten durch Dritte kann bewilligt werden, wenn der Schule daraus kein Schaden entsteht.
+Die Schuldirektorin oder der Schuldirektor bezeichnet auf Vorschlag der
+Fachschaften die zugelassenen Lehrmittel.
 2
-Zuständig für die Erteilung der Bewilligung ist die Schuldirektion.
-3
-Der Staatsrat erlässt die erforderlichen Ausführungsbestimmungen und legt
-die Voraussetzungen der Erhebung einer Benützungsgebühr fest.
-4
-4.1
+Ausnahmsweise kann das Amt, das für die Sekundarstufe 2 zuständig ist 2)
+(das Amt) in Zusammenarbeit mit der Mittelschuldirektorenkonferenz für
+einzelne Fächer die Lehrmittel bestimmen.
+Art. 20
+Qualitätssicherung und –entwicklung
+1
+Die Mittelschulen setzen auf der Grundlage eines von der Direktion in Zusammenarbeit mit der Mittelschuldirektorenkonferenz erarbeiteten Konzepts
+Massnahmen zur Qualitätssicherung und -entwicklung um.
+Art. 21
+Projekte zur Schulentwicklung
+1
+Um die Qualität der Mittelschulen zu gewährleisten und weiterzuentwickeln
+und um mit der gesellschaftlichen Entwicklung Schritt zu halten, kann die
+Direktion pädagogische Projekte bewilligen oder durchführen, die unter
+anderem dazu dienen, neue Lehrmittel, Unterrichtsmethoden oder Schulstrukturen zu erproben.
+2
+Ein Projekt muss zeitlich befristet sein und zudem begleitet und evaluiert
+werden.
 
-Eltern und Schüler
-Eltern
+2)
 
-Art. 29
-Begriff
-1
-Als Eltern im Sinne dieses Gesetzes gelten die Personen, die unmittelbar
-oder als Vertreter die elterliche Gewalt über einen Schüler ausüben.
-Art. 30
-Zusammenarbeit zwischen Eltern und Schule – Im Allgemeinen
-1
-Eltern und Schule arbeiten gemäss ihren jeweiligen Verantwortlichkeiten
-bei der Erziehung und bei der Ausbildung der Schüler zusammen.
-2
-Die Eltern werden von der Schuldirektion über den allgemeinen Gang der
-Schule informiert.
-3
-Sie sind in den Schulkommissionen vertreten.
+Heute: Amt für Unterricht der Sekundarstufe.
 
 6
 
 412.0.1
 
-Mittelschulunterricht – G
-4
+Mittelschulunterricht - G
 
+Weicht ein Projekt von reglementarischen Bestimmungen ab, so muss es
+vorgängig vom Staatsrat bewilligt werden. Er legt in der Folge die Zielsetzung, den Inhalt, den Geltungsbereich, die Dauer und die Evaluationsmodalitäten fest.
+3
+
+Art. 22
+Wissenschaftliche Studien und Umfragen
+1
+Zu Forschungszwecken oder zur Durchführung von wissenschaftlichen Umfragen kann die Direktion den Zugang zu Schülerinnen und Schülern, Lehrpersonen, Klassen oder Schulen erlauben:
+a) wenn die Ziele mit den Interessen der Schule vereinbar sind und der
+Unterricht dadurch nicht gestört wird;
+b) und sofern die Privatsphäre der einzelnen Personen gewährleistet wird.
+Art. 23
+Klassenbestände
+1
+Der Staatsrat erlässt Bestimmungen über die Klassenbestände.
+Art. 24
+Schulbibliothek und –mediathek
+1
+Jede Mittelschule führt eine Schulbibliothek und -mediathek.
+Art. 25
+Verpflegungsräume und –angebote
+1
+Jede Mittelschule stellt den Schülerinnen und Schüler einen Raum zur
+Selbstverpflegung zur Verfügung.
+2
+Eine Mittelschule kann bei Bedarf und auf Beschluss des Staatsrats eine
+Mensa anbieten.
+Art. 26
+Benützung der Schulräumlichkeiten durch Dritte
+1
+Die Benützung der Schulräumlichkeiten durch Dritte kann bewilligt werden,
+sofern der ordentliche Schulbetrieb dadurch nicht beeinträchtigt wird.
+2
+Die Schuldirektorin oder der Schuldirektor ist zuständig für die Erteilung
+der Bewilligung.
+3
+Die Direktion regelt die Nutzungsbedingungen und legt die Benützungsgebühren fest.
+Art. 27
+Schulordnung
+1
+Jede Schule erlässt eine interne Schulordnung, die ergänzende Vorschriften
+über den Schulbetrieb und die Hausordnung enthält.
+2
+Die Schulordnung wird nach Stellungnahme der Schulkommission von der
+Schuldirektorin oder vom Schuldirektor genehmigt. Sie bedarf zudem der
+Genehmigung durch die Direktion.
+7
+
+412.0.1
+
+Mittelschulunterricht - G
+
+4 Eltern, Schülerinnen und Schüler
+4.1 Eltern
+Art. 28
+Begriff
+1
+Als Eltern im Sinne dieses Gesetzes gelten Personen, die gemäss Schweizerischem Zivilgesetzbuch unmittelbar oder als Vertreter die elterliche Sorge
+über eine Schülerin oder einen Schüler ausüben.
+Art. 29
+Zusammenarbeit zwischen Eltern und Schule – Im Allgemeinen
+1
+Eltern Minderjähriger und Mittelschulen arbeiten gemäss ihren jeweiligen
+Verantwortlichkeiten bei der Bildung und der Erziehung der Schülerinnen
+und Schüler zusammen. Sie sind zur gegenseitigen Information verpflichtet.
+2
+Eltern volljähriger Schülerinnen und Schüler werden über die schulische
+Entwicklung ihres Kindes angemessen informiert, ausser die betroffene
+Schülerin oder der betroffene Schüler verweigert dies schriftlich.
+3
+Die Eltern sind in der Schulkommission vertreten.
+4
 Die Direktion fördert die Zusammenarbeit zwischen Eltern und Schule und
-erlässt diesbezügliche Weisungen.
-Art. 31
+kann diesbezügliche Richtlinien erlassen.
+Art. 30
 
 Zusammenarbeit zwischen Eltern und Schule – Elternvereinigungen
 1
 Die von der Direktion anerkannten Elternvereinigungen werden von dieser
 zu den Gesetzes- oder Reglementsentwürfen, die für die Eltern von besonderem Interesse sind, angehört.
-4.2
-
-Schüler
-
-Art. 32
+2
+Die Elternvereinigungen werden von der Schuldirektorin oder vom Schuldirektor über den allgemeinen Gang der Schule informiert.
+4.2 Schülerinnen und Schüler
+Art. 31
 Aufnahme – Im Allgemeinen
 1
-Jeder im Kanton wohnhafte Schüler hat das Recht auf Aufnahme in eine
-Mittelschule, wenn er über die nötigen Kenntnisse und Fähigkeiten verfügt,
-um dem gewählten Unterricht zu folgen.
+Im Kanton wohnhafte Schülerinnen und Schüler können in eine Mittelschule aufgenommen werden, wenn sie über die nötigen Kenntnisse und Fähigkeiten verfügen, um dem gewählten Bildungsgang zu folgen.
 2
-Schüler, die nicht im Kanton wohnhaft sind, können unter den gleichen
-Voraussetzungen aufgenommen werden, soweit es die Aufnahmefähigkeit
-der betreffenden Schulen erlaubt. Allfällige interkantonale Vereinbarungen
-bleiben vorbehalten.
+Schülerinnen und Schüler, die nicht im Kanton wohnhaft sind und welche
+die gleichen Voraussetzungen erfüllen, können aufgenommen werden, sofern
+die Aufnahmekapazität der betreffenden Schulen dies zulässt. Vorbehalten
+bleiben die interkantonalen Vereinbarungen.
 3
-Die Durchlässigkeit zwischen den Mittelschulen wird namentlich in den
-beiden ersten Jahren erleichtert. Die Direktion erlässt Bestimmungen über
-die Bedingungen und Einzelheiten für den Übertritt von einer Mittelschule
-zu einer anderen.
-4
-Ein von einer Schule ausgeschlossener Schüler kann in eine andere Schule
-aufgenommen werden, es sei denn, dies laufe den Interessen dieser Schule
-zuwider.
-Art. 33
-Aufnahme – Aufnahmeprüfung
-1
-Erlauben es die Schulergebnisse nicht, festzustellen, ob der Schüler über
-die verlangten Kenntnisse und Fähigkeiten verfügt, so legt er eine Aufnahmeprüfung ab.
-2
-…
-3
-Die Direktion erlässt die erforderlichen Ausführungsbestimmungen.
-Art. 34
-Information, Anfragen und Vorschläge
-1
-Die Schüler werden von der Schuldirektion über die Fragen informiert, die
-sie betreffen.
-
-7
-
-412.0.1
-
-Mittelschulunterricht – G
-2
-
-Ein Schüler hat das Recht, allein oder zusammen mit andern Schülern eine
-Anfrage oder einen Vorschlag zu unterbreiten. Dasselbe Recht steht den von
-der Schuldirektion anerkannten Schülervereinigungen zu.
-Art. 35
-Pflichten der Schüler
-1
-Die Schüler sind gehalten, den Unterricht zu besuchen, ernsthaft und regelmässig zu arbeiten und aktiv am Schulleben teilzunehmen.
-2
-Sie haben die Anweisungen zu befolgen, die die Lehrer und die Schulbehörden ihnen im Rahmen der Zuständigkeiten, die ihrem Amt übertragen
-sind, und unter Achtung der Persönlichkeit des Schülers erteilen.
-3
-Die Schüler haben sich anständig zu verhalten und auf andere Rücksicht
-zu nehmen.
-Art. 36
-Beurteilung
-1
-Die Schularbeit wird periodisch beurteilt. Die Beurteilung ist dem Schüler
-und seinen Eltern mitzuteilen.
-2
-Die Direktion erlässt die erforderlichen Ausführungsbestimmungen.
-Art. 37
-Beförderung
-1
-Die Beförderung eines Schülers hängt von seinen Schulergebnissen ab.
-2
-…
-3
-Der Staatsrat erlässt Bestimmungen über die Voraussetzungen und das Verfahren der Beförderung.
-Art. 38
-Prävention
-1
-Die Lehrer und die Behörden jeder Schule sensibilisieren in Zusammenar beit mit den Eltern die Schüler namentlich für die Gesundheitsvorsorge und
-gegen schädliche Verhaltensweisen, insbesondere Drogenabhängigkeit und
-Gewalt, sowie für die Verschuldungsproblematik und die öffentlichen und
-administrativen Verpflichtungen. Dies geschieht nach Programmen, die von
-der Direktion in Zusammenarbeit mit der Direktion, die für Gesundheitsförderung und Prävention zuständig ist 2), erarbeitet und aktualisiert werden.
-2
-Die Direktion ist dafür besorgt, dass die Schulräumlichkeiten hygienisch
-und den Bedürfnissen angepasst sind und den üblichen Sicherheitsvorschriften entsprechen.
-
-2)
-
-Heute: Direktion für Gesundheit und Soziales.
-
+Der Staatsrat kann eine Altersobergrenze für die Aufnahme festlegen.
 8
 
 412.0.1
 
-Mittelschulunterricht – G
-
-Art. 39
-Schutz der Privatsphäre
-1
-Es ist den Mitgliedern der Schulbehörden, den Lehrern und den Mitarbei tern der Schuldienste untersagt, Informationen über Gegebenheiten aus der
-Privatsphäre der Schüler oder ihrer Angehörigen, die sie in Ausübung ihrer
-Tätigkeit erhalten haben, zu verbreiten.
-Art. 40
-Disziplinarmassnahmen
-1
-Gegen den Schüler, der schuldhaft Gesetzes- oder Reglementsbestimmungen verletzt, der insbesondere dem Unterricht fernbleibt, die Anordnungen
-der Lehrer oder der Schulbehörden missachtet, den Unterricht stört oder
-sich unanständig aufführt, werden Disziplinarmassnahmen getroffen.
-2
-Die Disziplinarmassnahmen müssen erzieherischen Charakter haben. Sie
-werden nach Anhören des Schülers und, wenn nötig, der Eltern ausgesprochen.
-3
-Die schwerste Massnahme ist der Ausschluss. Er wird von der Schuldirektion ausgesprochen.
+Mittelschulunterricht - G
 4
-Der Staatsrat erlässt Bestimmungen über die Massnahmen, die Zuständigkeit und das Verfahren in Disziplinarfragen.
-Art. 41
-Vorläufiges Verbot des Schulbesuchs
-1
-Unabhängig von jeglichem Disziplinarverfahren kann die Schuldirektion
-vorläufig und mit sofortiger Wirkung anordnen, dass ein Schüler, wenn es
-sein Wohl oder dasjenige der Schule erfordert, die Schule nicht besuchen
-darf.
-Art. 42
-Form der Entscheide
-1
-Jeder Entscheid, der die Stellung eines Schülers beeinträchtigt oder zu beeinträchtigen vermag, unterliegt der Schriftform.
-5
 
-Lehrer
+Die Direktion legt die Aufnahmebedingungen für die Mittelschulen fest.
 
-Art. 43
-Aufgaben – Ausbildung und Erziehung
+Art. 32
+Aufnahme – Durchlässigkeit
 1
-Der Lehrer ist beauftragt, die ihm anvertrauten Schüler auszubilden und zu
-erziehen. Er erfüllt diese Aufgabe unter der Leitung der Schulbehörden und
-in Zusammenarbeit mit den Eltern.
+Die Durchlässigkeit zwischen den Bildungsgängen wird namentlich in den
+beiden ersten Jahren erleichtert.
 2
-Er leitet die Klasse und nimmt seine Verantwortlichkeiten als Lehrer und
-Erzieher gemäss den Grundsätzen wahr, die im vorliegenden Gesetz umschrieben sind.
+Die Direktion erlässt Bestimmungen über die Bedingungen und Modalitäten
+für den Wechsel von einem Bildungsgang zu einem anderen.
+Art. 33
+Aufnahme – Wiederaufnahme nach Ausschluss
+1
+Eine oder ein von einer Mittelschule ausgeschlossene Schülerin oder ausgeschlossener Schüler kann in eine andere Mittelschule aufgenommen werden,
+sofern dies den Interessen dieser Schule nicht zuwiderläuft.
+Art. 34
+Aufnahme – Aufnahmeprüfung
+1
+In den Aufnahmebedingungen kann eine Prüfung vorgesehen werden.
+2
+Die Schülerin oder der Schüler legt eine Prüfung ab, wenn ihre oder seine in
+einem anderen Kanton, Land oder an einer Privatschule erlangte Vorbildung
+nicht als gleichwertig anerkannt wird.
+3
+Die Direktion erlässt die erforderlichen Ausführungsbestimmungen.
+Art. 35
+Aufnahme – Zulassungsbeschränkungen
+1
+Wenn die Nachfrage für bestimmte Bildungsgänge die Verfügbarkeit der
+Ausbildungsplätze überschreitet, kann die Zulassung ausnahmsweise beschränkt werden.
+2
+Auf Antrag der Direktion erlässt der Staatsrat die Zulassungsbeschränkungen und legt die Selektionskriterien fest.
+Art. 36
+Rechte der Schülerinnen und Schüler
+1
+Alle Schülerinnen und Schüler haben ein Recht auf Achtung ihrer Persönlichkeit. Keine Schülerin und kein Schüler darf diskriminiert werden.
+2
+Bei allen wichtigen Entscheiden, die eine Schülerin oder einen Schüler direkt betreffen, wird sie oder er angehört.
+3
+Schülerinnen und Schüler haben das Recht, dem Direktionsrat allein oder
+gemeinsam mit einer Schülergruppe eine Anfrage oder einen Vorschlag zu
+unterbreiten.
+4
+Sie nehmen an der Qualitätsentwicklung und an den Projekten zur Schulentwicklung teil.
 
 9
 
 412.0.1
 
-Mittelschulunterricht – G
-3
+Mittelschulunterricht - G
 
-Er arbeitet mit seinen Berufskollegen zusammen und nimmt aktiv am
-Schulleben teil.
-4
-Er enthält sich den Schülern gegenüber jeglicher ideologischen Propaganda und jeglicher diskriminierenden Handlung.
-Art. 44
-Aufgaben – Andere Aufgaben
+Mit der Unterstützung der Schule können sie einen Schülerrat bilden, dessen
+Beziehung zum Direktionsrat in Statuten geregelt wird. Die Statuten müssen
+von der Schulkommission, nach Stellungnahme des Direktionsrats, genehmigt werden.
+5
+
+Art. 37
+Pflichten der Schülerinnen und Schüler
 1
-Die Schuldirektion kann den Lehrer, der über die erforderlichen Fähigkeiten und Berufskenntnisse verfügt, mit der Aufgabe eines Klassenlehrers
-oder, soweit die Ziele oder der Betrieb der Schule es rechtfertigen, mit einer
-anderen Sonderaufgabe betrauen.
+Die Schülerinnen und Schüler sind zum Besuch der obligatorischen und der
+von ihnen gewählten Freifächer sowie der von der Schuldirektorin oder vom
+Schuldirektor als obligatorisch erklärten Schulanlässe verpflichtet.
 2
-Der Lehrer ist um seine ständige Fortbildung besorgt.
-Art. 45
-Dienstverhältnis
-1
-Die Lehrer unterstehen der Gesetzgebung über das Staatspersonal.
-2
-Sie werden in der Regel an einer einzigen Schule angestellt.
-Art. 46
-Anstellung und Ernennung
-1
-Die Lehrer werden auf Antrag der Schuldirektion und der Schulkommission von der Direktion angestellt.
-2
-Für die Anstellung der Lehrer für eine bestimmte Dauer oder für eine
-Stellvertretung ist die Schuldirektion zuständig.
+Sie setzen sich nach Kräften für ihren schulischen Erfolg und ihre persönliche Entwicklung ein.
 3
-Die Bewerber müssen über eine angemessene wissenschaftliche und
-pädagogische Ausbildung verfügen.
-Art. 47
-Anstellungsdauer
+Sie beachten die Vorschriften der Schulordnung und befolgen die Anordnungen des Schulpersonals und der Schulbehörden.
+4
+Sie begegnen den Lehrpersonen, dem Schulpersonal und den Schulbehörden
+sowie ihren Mitschülerinnen und Mitschülern mit Anstand und Respekt.
+Art. 38
+Förder- und Unterstützungsmassnahmen
 1
-Die Lehrer können für eine bestimmte oder eine unbestimmte Dauer angestellt werden.
-Art. 48
-Rücktritt
-1
-Die für eine unbestimmte Dauer angestellten Lehrer können unter Einhaltung einer sechsmonatigen Frist kündigen.
+Die Mittelschulen unterstützen Schülerinnen und Schüler mit besonderen
+Fähigkeiten oder Bedürfnissen mit geeigneten pädagogischen Massnahmen
+individueller und kollektiver Natur oder mit einer angepassten Unterrichtsoder Prüfungsorganisation.
 2
-Der Rücktritt wird auf Ende eines Schuljahres erklärt. Ein Rücktritt auf
-einen anderen Zeitpunkt kann eingereicht werden, wenn wichtige Gründe
-vorliegen oder die Parteien ihn vereinbaren.
-Art. 49
-Vernehmlassung vor der Entlassung
+Die Mitglieder des Direktionsrats arbeiten mit den Erwachsenen- und Kindesschutzbehörden zusammen, wenn die Entwicklung einer oder eines Jugendlichen gefährdet scheint.
+3
+Der Staatsrat erlässt Vorschriften über die Förder- und Unterstützungsmassnahmen sowie die Zuständigkeit und das Verfahren für die Gewährung solcher Massnahmen.
+Art. 39
+Beurteilung
 1
-Bevor die Behörde das Dienstverhältnis eines Lehrers auflöst, holt sie die
-gleichen Anträge ein, die für die Anstellung vorgesehen sind.
+Die Schularbeit ist Gegenstand einer regelmässigen und nachvollziehbaren
+Beurteilung, die der Schülerin oder dem Schüler mitgeteilt wird.
+2
+Die Leistungen der Schülerinnen und Schüler werden jeweils am Ende des
+Semesters und des Schuljahres in einem Zeugnis mit Noten bewertet.
+3
+Die Direktion erlässt die erforderlichen Ausführungsbestimmungen.
+Art. 40
+Promotion und Wiederholung
+1
+Die Promotion einer Schülerin oder eines Schülers hängt von ihren oder seinen Schulergebnissen ab.
 
 10
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
 
-Art. 50
-Vollamt, Entlastung und Entschädigung
-1
-Der Staatsrat bestimmt, wie viele Lektionen eine vollamtliche Tätigkeit
-umfasst und in welchen Fällen eine besondere Aufgabe zu einer Entlastung
-oder einer Entschädigung Anlass gibt.
-Art. 51
-Ferien
-1
-Die Lehrer haben Anrecht auf mindestens sieben Wochen Ferien, wovon
-vier aufeinanderfolgende Wochen im Sommer.
-Art. 52
-Fortbildungskurse
-1
-Die Direktion kann die Lehrer unter Vorbehalt von Artikel 51 zum Besuch
-von Fortbildungskursen verpflichten.
-2
-Der Staat übernimmt die Kosten der obligatorischen Fortbildungskurse
-und ihres Besuches. Er kann die Kosten freiwilliger Fortbildungskurse und
-ihres Besuches ganz oder teilweise übernehmen oder solche Kurse subventionieren.
+Der Staatsrat erlässt Bestimmungen über die Voraussetzungen und das Verfahren der Promotion.
 3
-Die Direktion erlässt die Ausführungsbestimmungen für die obligatorische
-und die freiwillige Fortbildung.
-Art. 53
-Anhörung der Lehrer
-1
-Die Lehrer sind von den Behörden ihrer Schule in wichtigen Angelegen heiten anzuhören.
+Für den Fall der Nichtpromotion setzt er die Bedingungen und Modalitäten
+der Wiederholung fest.
 2
-Sie können den Schulbehörden Vorschläge unterbreiten.
-3
-Ein Vertreter der Lehrer nimmt an den Sitzungen der Schulkommission
-mit beratender Stimme teil.
-Art. 54
-Berufsverbände
+
+Art. 41
+Prävention
 1
-Die vom Staatsrat anerkannten Berufsverbände werden von der Direktion
-in wichtigen Angelegenheiten von allgemeiner Bedeutung und in den Angelegenheiten, die das Dienstverhältnis der Lehrer betreffen, angehört. Sie
-können der Direktion Vorschläge unterbreiten.
+Die Lehrpersonen und der Direktionsrat jeder Schule leisten in Zusammenarbeit mit den Eltern Aufklärungsarbeit. Sie sensibilisieren die Schülerinnen
+und Schüler namentlich für die Gesundheitsvorsorge und gegen schädliche
+Verhaltensweisen, insbesondere Drogenabhängigkeit und Gewalt gegen sich
+selbst oder andere, sowie für die Verschuldungsproblematik und die öffentlichen und administrativen Verpflichtungen; für diese Aufklärungsarbeit werden von der Direktion in Zusammenarbeit mit der Direktion, die für Gesundheitsförderung und Prävention zuständig ist 3), Programme erarbeitet und aktualisiert.
 2
-Die Direktion kann ihnen besondere Aufgaben übertragen, namentlich die
-Organisation von Fortbildungskursen.
-6
-
-Organisation der Schulen
-
-Art. 55
-Rechtsstellung der Schulen
+Der Direktionsrat sorgt in Zusammenarbeit mit den zuständigen kantonalen
+Ämtern dafür, dass die Schulräumlichkeiten angemessen instandgehalten
+werden und den geltenden Sicherheits- und Hygienevorschriften sowie den
+ergonomischen Anforderungen entsprechen.
+Art. 42
+Schutz der Privatsphäre
 1
-Die Mittelschulen sind staatliche Anstalten ohne Rechtspersönlichkeit.
+Den Lehrpersonen, dem administrativen und dem technischen Personal, den
+Mitarbeitenden der Beratungsdienste sowie den Mitgliedern der Schulbehörden ist es untersagt, Informationen aus dem Privatbereich der Schülerinnen
+und Schüler oder ihrer Angehörigen, die sie in Ausübung ihrer Tätigkeit erfahren haben, an unberechtigte Dritte weiterzugeben.
+Art. 43
+Datenbanken oder Schülerdateien
+1
+Das Erstellen von Datenbanken oder Dateien über die Schülerinnen und
+Schüler ist nur erlaubt, wenn damit ihr schulischer Werdegang verfolgt werden kann, die Steuerung und Verwaltung des Schulsystems erleichtert werden, statistische Zwecke verfolgt werden oder wenn sie der Durchführung einer wissenschaftlichen Untersuchung dienen.
+2
+Der Staatsrat erlässt Bestimmungen über den Inhalt der Datenbanken und
+Dateien und regelt die Zugriffsmodalitäten und die Datenübermittlung sowie
+die Archivierung und die Vernichtung der Daten.
+
+3)
+
+Heute: Direktion für Gesundheit und Soziales.
 
 11
 
 412.0.1
 
-Mittelschulunterricht – G
-2
+Mittelschulunterricht - G
 
-Sie gehören der Direktion an.
-
-Art. 56
-Schulbehörden
-1
-Für jede Schule bestehen die folgenden Schulbehörden:
-a) eine Schulkommission;
-b) eine Schuldirektion.
-2
-Der Staatsrat setzt je nach Bedarf einen oder mehrere Vorsteher ein.
-Art. 57
-Schulkommission – Zusammensetzung
-1
-Die Schulkommission setzt sich aus einem Präsidenten und sechs bis zehn
-Mitgliedern zusammen, die vom Staatsrat ernannt werden. Der Kommission
-müssen Eltern und, in den Schulen, wo der Unterricht in beiden Amtssprachen des Kantons erteilt wird, Vertreter beider Sprachgemeinschaften angehören.
-2
-Der Vertreter der Lehrer nimmt mit beratender Stimme an den Sitzungen
-teil. Er wird vom Staatsrat auf Antrag seiner Kollegen ernannt. An Beratungen über das Dienstverhältnis oder die Tätigkeit bestimmter Lehrer oder
-Vorsteher nimmt er nicht teil.
-3
-Die Schuldirektion nimmt mit beratender Stimme an den Sitzungen teil.
-Die Schulkommission kann auch ohne die Schuldirektion zu Beratungen
-zusammmentreten; macht sie von dieser Möglichkeit Gebrauch, nimmt der
-Vertreter der Lehrer an den Sitzungen nicht teil.
+Die AHV-Nummer (AHVN13) soll allein zur Personenidentifikation, insbesondere in Verbindung mit der kantonalen Informatikplattform der
+Einwohnerkontrollregister, und zur Übermittlung der erforderlichen Daten
+ans Bundesamt für Statistik verwendet werden.
 4
-Der Direktionsvorsteher oder der von ihm bezeichnete Vertreter kann an
-den Sitzungen der Schulkommission mit beratender Stimme teilnehmen.
-5
-Der Staatsrat erlässt Bestimmungen über den Betrieb der Schulkommissi on.
-Art. 58
-Schulkommission – Befugnisse
-1
-Die Schulkommission ist ein beratendes Organ der Direktion. Sie kann
-auch von der Schuldirektion zu Rate gezogen werden.
-2
-Die Schulkommission ist um einen guten Schulbetrieb besorgt.
+Die Personendaten können über ein Abrufverfahren nach Artikel 10 Abs. 2
+des Gesetzes vom 25. November 1994 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
 3
-Die Einzelheiten der Befugnisse der Schulkommission werden vom Staatsrat festgelegt.
-Art. 59
 
-Schulkommission – Konferenz der Schulkommissionspräsidenten
+Art. 44
+Disziplinarmassnahmen
 1
-Der Direktionsvorsteher oder der von ihm bezeichnete Vertreter beruft die
-Konferenz der Schulkommissionspräsidenten ein.
+Gegen Schülerinnen und Schüler, die schuldhaft gegen gesetzliche oder reglementarische Vorschriften verstossen, insbesondere unentschuldigt dem
+Unterricht fernbleiben, die Anweisungen des Schulpersonals oder der Schulbehörden missachten, den Unterricht oder den Schulbetrieb stören oder betrügerische Mittel einsetzen, werden Disziplinarmassnahmen getroffen.
+2
+Disziplinarmassnahmen müssen ein erzieherisches Ziel verfolgen. Sie wahren die Würde sowie die physische und psychische Integrität der Schülerin
+oder des Schülers.
+3
+Disziplinarmassnahmen werden nach Anhören der Schülerin oder des Schülers und, wenn nötig, der Eltern der minderjährigen Schülerin oder des minderjährigen Schülers ausgesprochen.
+4
+Die schwerste Massnahme ist der Ausschluss. Er wird von der Schuldirektorin oder vom Schuldirektor ausgesprochen.
+5
+Der Staatsrat erlässt Bestimmungen über die Disziplinarmassnahmen, die
+Zuständigkeit und das Disziplinarverfahren.
+Art. 45
+Vorläufiges Schulhausverbot
+1
+Unabhängig von jeglichem Disziplinarverfahren kann die Schuldirektorin
+oder der Schuldirektor vorläufig und mit sofortiger Wirkung anordnen, dass
+eine Schülerin oder ein Schüler das Schulareal nicht betreten darf, wenn es
+ihr oder sein Wohl, dasjenige der Mitschülerinnen und Mitschüler oder des
+Schulpersonals, deren Sicherheit oder die Aufrechterhaltung eines geordneten
+Schulbetriebs erfordern.
+2
+Das vorläufige Schulhausverbot darf nicht für länger als 10 Schultage ausgesprochen werden.
 
 12
 
 412.0.1
 
-Mittelschulunterricht – G
-2
+Mittelschulunterricht - G
 
-Die Konferenz ist ein beratendes Organ der Direktion.
-
-Art. 60
-Schuldirektion
+5 Lehrpersonen
+Art. 46
+Funktion
 1
-Die Schule wird von einem Schuldirektor geleitet.
+Die Lehrpersonen haben den Auftrag, die ihnen anvertrauten Schülerinnen
+und Schüler zu bilden und die Eltern in deren Erziehungsverantwortung zu
+unterstützen. Sie erfüllen diese Aufgabe unter der Leitung der Schulbehörden
+und in Zusammenarbeit mit den Eltern.
 2
-Der Direktor eines Kollegiums wird Rektor genannt.
+Sie führen die Klasse nach den Grundsätzen und Zielen dieses Gesetzes,
+den Zielsetzungen der Lehrpläne und dem vom Staatsrat genehmigten Funktionsbeschrieb.
 3
-…
-Art. 61
-Direktoren – Dienstverhältnis
-1
-Die Schuldirektoren (die Direktoren) unterstehen der Gesetzgebung über
-das Staatspersonal.
-2
-Die Ernennung der Direktoren erfolgt für eine Periode von vier Jahren, die
-am 1. September des ersten Jahres der allgemeinen Amtsperiode des Staates
-beginnt.
-3
-Die Direktoren unterstehen dem Amt, das für die Sekundarstufe 2 zuständig ist 3).
-Art. 62
-Direktoren – Befugnisse
-1
-Der Schuldirektor leitet die Schule in pädagogischer und administrativer
-Hinsicht. Er ist gegenüber dem Amt verantwortlich, das für die Sekundarstufe 2 zuständig ist.
-2
-Er hat namentlich folgende Aufgaben und Befugnisse:
-a) Er ist in seiner Schule für den Unterricht, insbesondere für die Einhaltung der Lehrpläne, und für die Erziehung verantwortlich.
-b) Er reicht seinen Antrag für die Anstellung oder Ernennung von Lehrern oder Vorstehern ein.
-c) Er teilt jedem Lehrer die Lektionen zu.
-d) Er bezeichnet für jede Klasse einen Klassenlehrer.
-e) Er berät die Lehrer bei der Erfüllung ihrer Aufgabe.
-f)
-Er überprüft die Unterrichtsqualität und den Klassenbetrieb.
-g) Er sorgt für die Zusammenarbeit zwischen Schule und Eltern.
-h) Er trifft die Entscheide, die gemäss den Reglementen in seine Zuständigkeit fallen.
-3
-Der Schuldirektor wendet einen Teil seiner Arbeitszeit für die Lehrtätigkeit
-auf.
+Die Lehrpersonen arbeiten miteinander, mit dem Direktionsrat und mit den
+Fachpersonen der Beratungsdienste zusammen, nehmen aktiv am Schulleben
+und an der Entwicklung ihrer Schule teil und tragen zu einem guten Schulklima bei.
 4
-…
-3)
-
-Heute: Amt für Unterricht der Sekundarstufe 2.
+Sie achten die persönliche Integrität der Schülerinnen und Schüler und vermeiden jede Form von Diskriminierung und Propaganda.
+Art. 47
+Dienstverhältnis und Ausbildung
+1
+Die Lehrpersonen unterstehen der Gesetzgebung über das Staatspersonal,
+soweit in diesem Gesetz keine besonderen Vorschriften festgelegt sind.
+2
+Die Lehrpersonen müssen ein von der Schweizerischen Konferenz der
+kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für die Sekundarstufe II besitzen, das sie zum Unterricht der erteilten Fächer befähigt.
+Weitergehende Anforderungen aus übergeordnetem Recht bleiben vorbehalten. Die Direktion kann Ausnahmen vorsehen, insbesondere für Stellvertretungen.
+3
+In Ausnahmefällen, insbesondere bei einem Mangel an Lehrkräften, entscheidet die Direktion über die Anerkennung von Ausbildungen, die nicht
+den Bedingungen nach Absatz 2 entsprechen, und über die Rechte und
+Pflichten, die eine solche Anerkennung beinhaltet.
+Art. 48
+Unterrichtsberechtigung
+1
+Bei der Anstellung erhält die Lehrperson die Unterrichtsberechtigung. Der
+Anstellungsvertrag gilt als Unterrichtsberechtigung.
+2
+Die Unterrichtsberechtigung endet mit dem Ablauf des Vertrags oder mit
+ihrem Entzug, unabhängig davon, welche Behörde die Massnahme ausgesprochen hat.
 
 13
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
 
-Art. 63
-Direktoren – Administrative Mitarbeiter
+Art. 49
+Entzug der Unterrichtsberechtigung
 1
-Den Direktoren stehen nach Bedarf administrative Mitarbeiter zur Verfügung, die ihnen unmittelbar unterstellt sind.
+Die Direktion kann die Unterrichtsberechtigung vorübergehend oder endgültig entziehen, wenn eine Lehrperson schwerwiegende Handlungen begangen hat, die mit ihrer Funktion unvereinbar sind oder welche die Sicherheit
+oder den Ruf der Schule erheblich gefährden können, oder wenn die Lehrperson namentlich infolge von Suchtproblemen oder psychischen Störungen
+nicht mehr in der Lage ist, ihre Funktion auszuüben.
 2
-Die administrativen Mitarbeiter unterstehen der Gesetzgebung über das
-Staatspersonal.
-Art. 64
-Direktoren – Zusammenarbeit unter den Direktoren
-1
-Die Direktoren bilden eine Konferenz.
-2
-Die Konferenz dient der gegenseitigen Information der Direktoren und der
-Koordination ihrer Tätigkeiten.
+Die Unterrichtsberechtigung kann nur im Anschluss an ein Verwaltungsverfahren gemäss der Gesetzgebung über das Staatspersonal oder nach einem
+Rücktritt aus einem Grund nach Absatz 1 entzogen werden.
 3
-Die Rektoren bilden ausserdem eine eigene Konferenz zur Besprechung
-besonderer Fragen des Gymnasialstudiums.
+Der Entzug der Unterrichtsberechtigung kann der EDK zur Aufnahme in die
+interkantonale Liste von Lehrpersonen, denen die Unterrichtsberechtigung
+entzogen wurde, gemeldet werden.
 4
-Die Direktion hört die Konferenzen in wichtigen Angelegenheiten an; sie
-kann ihnen ausserdem besondere Aufgaben übertragen. Der Dienstchef des
-für die Sekundarstufe 2 zuständigen Amtes nimmt an den Sitzungen der
-Konferenzen teil.
-Art. 65
-Vorsteher – Dienstverhältnis
+Das Eintragen und Löschen, die Rechtsmittel und der Zugang zur Liste werden in der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen geregelt.
+Art. 50
+Berufsverbände
 1
-Die Vorsteher unterstehen der Gesetzgebung über das Staatspersonal. Sie
-werden auf Antrag der Schuldirektion und der Schulkommission angestellt.
-Art. 66
-Vorsteher – Befugnisse
-1
-Die Vorsteher, die in der Ausübung ihrer Befugnisse dem Direktor unterstehen, wirken unter dessen Verantwortung bei der Leitung der Schule mit.
+Die vom Staatsrat anerkannten Berufsverbände werden in wichtigen schulischen Angelegenheiten von allgemeiner Bedeutung und in den Angelegenheiten, die das Dienstverhältnis der Lehrpersonen betreffen, von der Direktion angehört. Sie werden zudem zu gesetzlichen und reglementarischen Vorlagen, die für sie von besonderem Interesse sind, befragt.
 2
-Sie wenden einen Teil ihrer Arbeitszeit für die Lehrtätigkeit auf.
-3
-Der Staatsrat setzt die allgemeinen Befugnisse der Vorsteher fest. Die jeweiligen besonderen Befugnisse der Vorsteher werden für jede Schule von
-der Direktion festgesetzt.
-7
+Sie können der Direktion Anträge unterbreiten.
+6
 
-Finanzierung der Schulen
+Organisation der Schulen
 
-Art. 67
-Grundsatz
+Art. 51
+Rechtsstellung der Schulen und ihres Personals
 1
-Die Investitions- und die Betriebskosten der Mittelschulen werden vom
-Staat getragen.
-
+Die Mittelschulen sind staatliche Anstalten ohne Rechtspersönlichkeit.
+2
+Sie sind der Direktion unterstellt.
+3
+Das gesamte Personal der Schule untersteht der Gesetzgebung über das
+Staatspersonal.
+Art. 52
+Schulbehörden und Organe
+1
+Jede Mittelschule hat folgende Schulbehörden und Organe:
+a) eine Schulkommission;
+b) einen Direktionsrat;
+c) eine Schuldirektorin oder ein Schuldirektor;
 14
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
 
-Art. 68
-Schulgelder und Gebühren
-1
-Für den Besuch einer Mittelschule wird ein Schulgeld erhoben; für Schüler, deren Eltern nicht im Kanton wohnhaft sind, bleiben die interkantonalen
-Abkommen vorbehalten.
+d) eine Lehrpersonenkonferenz;
+e) Fachschaften.
 2
-Für die besonderen Leistungen der Schule und für die Abschlussprüfungen
-werden Gebühren erhoben.
+Der Staatsrat regelt die nähere Organisation, die Arbeitsweise und die einzelnen Zuständigkeiten der Schulbehörden und Organe; die folgenden Bestimmungen bleiben vorbehalten.
+Art. 53
+Schulkommission – Zusammensetzung und Arbeitsweise
+1
+Die Schulkommission setzt sich aus einer Präsidentin oder einem Präsidenten und sechs bis zehn stimmberechtigten Mitgliedern zusammen, die von der
+Direktion ernannt werden. Der Kommission müssen Vertreterinnen und Vertreter der Eltern und, in den Schulen, in denen der Unterricht in beiden Amtssprachen des Kantons erteilt wird, Vertreterinnen und Vertreter beider
+Sprachgemeinschaften angehören.
+2
+Die Amtsvorsteherin oder der Amtsvorsteher kann an den Sitzungen der
+Schulkommission mit beratender Stimme teilnehmen.
 3
-Die Schulgelder und die Gebühren gehen zu Lasten der Eltern; sie werden
-vom Staatsrat festgesetzt und von der Schule erhoben.
-8
-
-Privater Unterricht
-
-Art. 69
-Meldepflicht
+Die Schuldirektorin oder der Schuldirektor nimmt mit beratender Stimme an
+den Sitzungen teil. Die Schulkommission kann auch ohne sie oder ihn beraten. Macht sie von dieser Möglichkeit Gebrauch, so nehmen die Vertreterinnen und Vertreter der Lehrer- und Schülerschaft nicht an den Beratungen teil.
+4
+Eine Vertreterin oder ein Vertreter der Lehrerschaft, die oder der von der
+Lehrpersonenkonferenz ernannt wird, nimmt mit beratender Stimme an den
+Sitzungen teil. An Beratungen über das Dienstverhältnis oder die Tätigkeit
+des Schulpersonals nimmt sie oder er nicht teil.
+5
+Eine volljährige Vertreterin oder ein volljähriger Vertreter der Schülerschaft, die oder der vom Schülerrat ernannt wird, kann mit beratender Stimme an den Sitzungen teilnehmen, sofern ein solcher Rat an der Schule besteht. An Beratungen über das Dienstverhältnis oder die Tätigkeit des Schulpersonals nimmt sie oder er nicht teil.
+Art. 54
+Schulkommission – Befugnisse
 1
-Die Eröffnung einer privaten Mittelschule ist der Direktion zu melden.
+Die Schulkommission ist ein beratendes Organ der Direktion. Sie kann auch
+vom Direktionsrat zu Rate gezogen werden.
 2
-Die Privatschule gibt an, welche Bildungsgänge sie anbietet und welche
-Diplome sie ausstellt.
-Art. 70
-Aufsicht
-1
-Die Direktion übt die Oberaufsicht über die Privatschulen aus.
-2
-Sie kann den Betrieb einer Privatschule ganz oder teilweise untersagen,
-wenn die öffentliche Ordnung dies erfordert.
-Art. 71
-Subventionen
-1
-Der Staat kann eine Privatschule namentlich dann subventionieren, wenn
-der von dieser Schule angebotene Bildungsgang von keiner öffentlichen
-Schule des Kantons abgedeckt wird oder wenn sie vom Staat mit der Aufgabe betraut wird, einen bestimmten Bildungsgang anzubieten.
-2
-Der Subventionsentscheid wird vom Staatsrat gefällt. Er kann an Bedingungen geknüpft und mit besonderen Auflagen für die Schule, namentlich in
-bezug auf ihren Betrieb, auf die Zulassung der Schüler und auf die staatliche Aufsicht, verbunden werden.
-9
-
-Schuldienste
-
-Art. 72
-Schul- und Berufsberatung
-1
-Das Amt, das für die Schul- und Berufsberatung zuständig ist 4), berät die
-Schüler und ihre Eltern gemäss der Sondergesetzgebung.
-
-4)
-
-Heute: Amt für Berufsberatung und Erwachsenenbildung.
+Die Schulkommission setzt sich für einen guten Schulbetrieb und die gesellschaftliche Verankerung der Schule ein.
+3
+Der Staatsrat legt die Befugnisse der Schulkommission fest.
 
 15
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
 
-Art. 73
-Psychologischer Beratungsdienst
+Art. 55
+
+Schulkommission – Konferenz der Schulkommissionspräsidentinnen und präsidenten
 1
-Den Schülern, Eltern und Lehrern steht ein Psychologischer Beratungsdienst zur Verfügung.
-Art. 74
-
-…
-
-Art. 75
-Lehrmittelverwaltung
-1
-Die Kantonale Lehrmittelverwaltung hat die Lieferung von Unterrichtsmaterial zum Zweck. Sie kann sich an der Herausgabe offizieller Lehrbücher
-beteiligen.
-10
-
-Rechtsmittel
-
-Art. 76
-
-Entscheide in bezug auf die Stellung der Schüler – Entscheide
-der Lehrer und der Vorsteher
-1
-Gegen jeden Entscheid eines Lehrers oder eines Vorstehers, der die Stellung eines Schülers beeinträchtigt oder zu beeinträchtigen vermag, kann
-von den Eltern oder vom Schüler bei der Schuldirektion innert zehn Tagen
-schriftlich Einsprache erhoben werden. Ein minderjähriger Schüler kann jedoch nur mit Zustimmung seiner Eltern selber Einsprache erheben.
+Die Direktion kann nach Bedarf eine Konferenz der Schulkommissionspräsidentinnen und -präsidenten einsetzen.
 2
-…
-3
-Die Schuldirektion entscheidet innert kurzer Frist.
-4
-Der Staatsrat regelt das Einspracheverfahren.
-Art. 77
+Die Konferenz ist ein beratendes Organ der Direktion.
+Art. 56
+Direktionsrat
+1
+Der Direktionsrat ist ein Koordinations- und Kooperationsorgan, dem die
+Schuldirektorin oder der Schuldirektor, die Vorsteherinnen und Vorsteher
+und die Verwalterin oder der Verwalter angehören.
+Art. 57
 
-Entscheide in bezug auf die Stellung der Schüler – Entscheide
-der Direktoren
+Schuldirektorinnen und Schuldirektoren – Anforderungen und
+Status
 1
-Gegen jeden Entscheid eines Schuldirektors, der die Stellung eines Schülers beeinträchtigt oder zu beeinträchtigen vermag, kann von den Eltern
-oder vom Schüler bei der Direktion innert zehn Tagen Beschwerde einge reicht werden. Ein minderjähriger Schüler kann jedoch nur mit Zustimmung
-seiner Eltern selber Beschwerde einreichen.
+Die Schuldirektorinnen und Schuldirektoren müssen über ein von der EDK
+anerkanntes Lehrdiplom für die Sekundarstufe II, über mehrere Jahre Unterrichtserfahrung und über eine angemessene Zusatzausbildung verfügen.
 2
-…
+Sie werden nach Stellungnahme der Schulkommission von der Direktion
+angestellt.
 3
-…
+Die Schuldirektorinnen und Schuldirektoren unterstehen dem Amt.
 4
-…
-Art. 78
-Entscheide betreffend die Abschlussprüfungen
+Die Schuldirektorin oder der Schuldirektor eines Kollegiums wird Rektorin
+oder Rektor genannt.
+Art. 58
+Schuldirektorinnen und Schuldirektoren – Befugnisse
 1
-Gegen jeden Entscheid, der die Abschlussprüfungen betrifft, kann innert
-fünf Tagen bei der Instanz, welche über die Ausstellung des Diploms entscheidet, Einsprache erhoben werden.
+Die Schuldirektorinnen und Schuldirektoren sind verantwortlich für die
+Qualität und Entwicklung, die Organisation, den Betrieb, die pädagogische
+und administrative Leitung, die Personalführung und die Zusammenarbeit
+mit den Partnern der Schule, gegenüber denen sie die Schule vertreten.
+2
+Sie führen ihre Schule nach den Grundsätzen dieses Gesetzes und dem vom
+Staatsrat genehmigten Funktionsbeschrieb.
+3
+Sie achten insbesondere auf ein gutes Schulklima und auf das Wohlbefinden
+der an der Schule tätigen Personen.
+4
+Sie treffen die Entscheide, für die sie gemäss den Ausführungsbestimmungen zuständig sind.
+5
+Sie können bestimmte Aufgaben und Befugnisse an die Vorsteherinnen und
+Vorsteher delegieren.
+6
+Sie können einen Teil ihrer Arbeitszeit für die Lehrtätigkeit aufwenden.
+
 16
 
 412.0.1
 
-Mittelschulunterricht – G
-2
+Mittelschulunterricht - G
 
-Gegen den Einspracheentscheid kann innert zehn Tagen bei der Direktion
-Beschwerde eingereicht werden.
-3
-…
-Art. 78a Entscheide der Direktion
+Art. 59
+Vorsteherinnen und Vorsteher – Anforderungen und Anstellung
 1
-Gegen die Entscheide der Direktion kann beim Kantonsgericht Beschwerde erhoben werden.
+Vorsteherinnen und Vorsteher müssen über ein von der EDK anerkanntes
+Lehrdiplom für die Sekundarstufe II, über mehrere Jahre Unterrichtserfahrung und über eine angemessene Zusatzausbildung verfügen.
 2
-…
-Art. 79
-Rechtsmittelbelehrung
+Sie werden auf Antrag der Schuldirektorin oder des Schuldirektors und nach
+Stellungnahme der Schulkommission von der Direktion angestellt.
+Art. 60
+Vorsteherinnen und Vorsteher – Befugnisse
 1
-Jeder schriftliche Entscheid eines Lehrers, eines Vorstehers oder eines Direktors, der die Stellung eines Schülers beeinträchtigt, und jeder Entscheid,
-der die Abschlussprüfungen betrifft, muss einen Hinweis auf die Einspra che- oder Beschwerdemöglichkeit und auf die entsprechende Frist enthalten.
-Art. 80
-Aufsichtsbeschwerde der Eltern und der Schüler
-1
-Besteht keine Einsprache- oder Beschwerdemöglichkeit, so können die Eltern und der Schüler wegen Handlungen oder Unterlassungen eines Lehrers,
-eines Vorstehers oder eines Direktors, die sie persönlich und schwerwiegend
-treffen und die gegen Bestimmungen des vorliegenden Gesetzes oder von
-Reglementen verstossen, Aufsichtsbeschwerde einreichen.
+Die Vorsteherinnen und Vorsteher, die in der Ausübung ihrer Befugnisse
+der Schuldirektorin oder dem Schuldirektor unterstehen, wirken unter deren
+oder dessen Verantwortung bei der pädagogischen und administrativen Leitung der Schule sowie bei der Führung der Lehrpersonen mit.
 2
-Die Beschwerdeinstanz beurteilt, ob die Beschwerde begründet ist, und
-teilt dies dem Beschwerdeführer mit.
+Sie führen ihre Aufgaben nach den Grundsätzen dieses Gesetzes und dem
+vom Staatsrat genehmigten Funktionsbeschrieb aus. Der Staatsrat setzt ihre
+allgemeinen Befugnisse fest.
 3
-Dem Urheber einer leichtfertigen oder missbräuchlichen Aufsichtsbeschwerde können die Verfahrenskosten auferlegt werden.
+Sie wenden einen Teil ihrer Arbeitszeit für die Lehrtätigkeit auf.
+Art. 61
+Verwalterinnen und Verwalter
+1
+Die Verwalterinnen und Verwalter, die in der Ausübung ihrer Befugnisse
+der Schuldirektorin oder dem Schuldirektor unterstehen, wirken unter deren
+oder dessen Verantwortung bei der administrativen Leitung der Schule mit.
+2
+Sie sind verantwortlich für die Führung des administrativen und technischen
+Personals.
+Art. 62
+Administrative und technische Mitarbeiterinnen und Mitarbeiter
+1
+Die administrativen und die technischen Mitarbeiterinnen und Mitarbeiter
+unterstützen den Direktionsrat bei der administrativen und technischen Führung und Verwaltung der Schule.
+2
+Sie unterstehen direkt der Verwalterin oder dem Verwalter.
+Art. 63
+Zusammenarbeit der Schuldirektorinnen und Schuldirektoren
+1
+Die Schuldirektorinnen und Schuldirektoren bilden die Konferenz der
+Schuldirektorinnen und Schuldirektoren der Mittelschulen.
+2
+Die Konferenz dient namentlich der Koordination und dem gegenseitigen
+Informationsaustausch unter den Mittelschulen.
+3
+Die Direktion hört die Konferenz in wichtigen Angelegenheiten an und legt
+die strategische und pädagogische Ausrichtung unter deren Mitwirkung fest.
+Sie kann ihr ausserdem besondere Aufgaben übertragen.
 4
-Der Beschwerdeführer kann gegen den Entscheid, der die Aufsichtsbe schwerde als unzulässig erklärt oder abweist oder ihm Verfahrenskosten auferlegt, innert zehn Tagen Beschwerde erheben.
-5
-Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das Verfahren.
-Art. 81
-Gesuche, Aufsichtsbeschwerden und Beschwerden der Lehrer
-1
-Die Gesuche, Aufsichtsbeschwerden und Beschwerden der Lehrer sind in
-der Gesetzgebung über das Dienstverhältnis des Staatspersonals geregelt.
-
+Das Amt nimmt an den Sitzungen der Konferenz teil.
 17
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
+5
 
-11
+Der Staatsrat legt die Befugnisse der Konferenz fest.
 
-Kantonale Schulbehörden
-
-Art. 82
-Staatsrat
+Art. 64
+Lehrpersonenkonferenz
 1
-Der Staatsrat übt die Oberaufsicht über den Mittelschulunterricht aus.
+Die Lehrpersonenkonferenz ist ein beratendes Organ des Direktionsrats,
+dem alle Lehrpersonen der Schule angehören.
 2
-Er übt die Befugnisse aus, die ihm das vorliegende Gesetz und die Reglemente verleihen.
+Sie befasst sich insbesondere mit pädagogischen Fragen sowie mit Fragen
+der Schulentwicklung und Schulorganisation.
 3
-Er erlässt die erforderlichen Ausführungsbestimmungen. Er kann die Zuständigkeit zum Erlass von Ausführungsbestimmungen in besonderen Bereichen auf die Direktion übertragen.
-Art. 83
-Direktion
+Sie kann dem Direktionsrat Vorschläge unterbreiten.
+4
+Sie ernennt ihre Vertreterin oder ihren Vertreter in der Schulkommission.
+Art. 65
+Fachschaften
 1
-Die Direktion 5) ist für den Mittelschulunterricht verantwortlich; sie fördert
-dessen Entwicklung.
+Alle Lehrpersonen des gleichen Fachs einer Schule bilden eine Fachschaft.
 2
-Sie sorgt dafür, dass die Schulen die Aufgaben, die ihnen durch das vorliegende Gesetz und die Reglemente übertragen werden, erfüllen.
+Die Fachschaft ist ein beratendes Organ des Direktionsrats, behandelt namentlich didaktische Fragen und schlägt der Schuldirektorin oder dem Schuldirektor die zugelassenen Lehrmittel vor.
 3
-Sie übt ferner die Befugnisse aus, die das Gesetz oder die Reglemente
-nicht ausdrücklich einer anderen Behörde vorbehalten.
-12
+Fachschaften können auf kantonaler Ebene organisiert werden.
+7
 
-Schlussbestimmungen
+Finanzierung der Schulen
 
-Art. 84
-Änderung des Gesetzes vom 14. Februar 1951
+Art. 66
+Grundsatz
 1
-Das Gesetz vom 14. Februar 1951 über den Mittelschul- und Sekundarunterricht wird wie folgt geändert:
-...
-Art. 84a Übergangsbestimmung (Art. 18 Abs. 1)
+Der Staat trägt die Investitions- und Betriebskosten der Mittelschulen.
+Art. 67
+Schulgelder und Gebühren
 1
-Der Vertrag der vor dem 1. August 2016 angestellten Lehrer endet jeweils
-an einem 31. August.
-Art. 85
-Vollzug und Inkrafttreten
-1
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
+Für den Besuch der Mittelschulen wird ein Schulgeld erhoben.
 2
-Er bestimmt den Zeitpunkt des Inkrafttretens. 6)
-
-5)
-6)
-
-Heute: Direktion für Erziehung, Kultur und Sport.
-Datum des Inkrafttretens: 1. September 1992 (StRB 20.08.1991)
+Für Schülerinnen und Schüler, deren Eltern nicht im Kanton wohnhaft sind,
+können höhere Schulgelder in Rechnung gestellt werden; die interkantonalen
+Schulgeldvereinbarungen müssen eingehalten werden.
+3
+Für Aufnahme- und Prüfungsverfahren können Gebühren erhoben werden.
+4
+Der Staatsrat legt die Höhe der Schulgelder und Gebühren fest.
+5
+Allfällige Bestimmungen zur Unentgeltlichkeit aus übergeordnetem Recht
+bleiben vorbehalten.
+Art. 68
+Übernahme der Kosten durch die Schülerinnen und Schüler
+1
+Die Schülerinnen und Schüler tragen die Kosten für Lehrmittel, Schulmaterial und persönliche Effekten sowie für schulische Veranstaltungen und Exkursionen.
 
 18
 
 412.0.1
 
-Mittelschulunterricht – G
+Mittelschulunterricht - G
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-11.04.1991
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-07.10.1992
-18.11.1994
-16.02.1996
-17.09.1998
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
+Allfällige Fahrkosten für den Schulbesuch sowie die auswärtige Verpflegung gehen ebenfalls zu ihren Lasten.
+2
 
-Berührtes Element
-Erlass
-Art. 77
-Art. 78
-Art. 78a
-Art. 80
-Art. 68
-Art. 14
-Art. 38
-Art. 78a
-Art. 1
-Art. 2
-Art. 3
-Art. 11
-Art. 12
-Art. 13
-Art. 33
-Art. 37
-Art. 60
-Art. 61
-Art. 62
-Art. 74
-Art. 3
-Art. 18
-Art. 18
-Art. 20
-Art. 27
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 36
-Art. 38
-Art. 38
-Art. 46
-Art. 52
-Art. 54
-Art. 55
-Art. 57
-Art. 58
-Art. 59
-Art. 61
-Art. 61
-Art. 62
-Art. 64
-Art. 66
 Art. 69
-Art. 70
-Art. 72
-Art. 75
-Art. 77
+Ausserkantonaler Schulbesuch
+1
+Der Staat kann das Schulgeld für den Besuch ausserkantonaler Mittelschulen ganz oder teilweise übernehmen, wenn besondere Umstände dies rechtfertigen.
+2
+Die Bestimmungen der interkantonalen Vereinbarungen bleiben vorbehalten.
+8
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Privatschulen
+
+Art. 70
+Aufsicht
+1
+Die Eröffnung einer privaten Mittelschule muss der Direktion gemeldet
+werden.
+2
+Die Privatschule gibt an, welche Bildungsgänge sie anbietet und welche
+Ausweise sie ausstellt.
+3
+Die Direktion übt die Oberaufsicht über die Privatschulen aus.
+4
+Sie kann den Betrieb einer Privatschule ganz oder teilweise untersagen,
+wenn die öffentliche Ordnung dies erfordert.
+Art. 71
+Übernahme der Kosten der Privatschule
+1
+Die Schülerinnen und Schüler tragen die Kosten für eine Privatschule.
+Art. 72
+Kantonale Subventionen
+1
+Der Staat kann ausnahmsweise eine im Kanton ansässige Privatschule subventionieren, wenn diese einen Bildungsgang anbietet, der von keiner öffentlichen Schule des Kantons abgedeckt wird oder wenn sie vom Staat mit der
+Aufgabe betraut wird, einen spezifischen Bildungsgang anzubieten.
+2
+Der Subventionsentscheid wird vom Staatsrat gefällt. Er wird an Bedingungen geknüpft und ist mit besonderen Auflagen für die Privatschule, namentlich in Bezug auf ihren Betrieb, ihre administrative und finanzielle Führung,
+die Qualifikation ihrer Lehrpersonen und deren Entlöhnung, die Zulassung
+der Schülerinnen und Schüler und die staatliche Aufsicht, verbunden.
+3
+Beteiligt sich der Staat an den Kosten einer Privatschule, so schliesst die Direktion mit dem privaten Anbieter eine Leistungsvereinbarung ab, die das
+Bildungsangebot, die damit verbundenen Qualitätsvorgaben sowie das notwendige Berichts- und Kontrollwesen regelt.
 
 19
 
-Inkrafttreten
-01.09.1992
-01.09.1992
-01.09.1992
-01.09.1992
-01.09.1992
-01.09.1992
-01.09.1994
-10.06.1996
-01.01.1999
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-
-Quelle (ASF seit 2002)
-BL/AGS 1991 f 148 / d 148
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1992 f 399 / d 400
-BL/AGS 1994 f 574 / d 579
-BL/AGS 1996 f 116 / d 118
-BL/AGS 1998 f 462 / d 469
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-
 412.0.1
 
-Mittelschulunterricht – G
-Beschluss
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-11.12.2002
-11.12.2002
-11.12.2002
-11.12.2002
-11.12.2002
-11.12.2002
-14.11.2007
-20.08.2008
-20.08.2008
-09.10.2008
-05.02.2016
-05.02.2016
-05.02.2016
+Mittelschulunterricht - G
 
-Berührtes Element
-Art. 78
-Art. 78a
-Art. 82
-Art. 83
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 61
-Art. 65
-Art. 78a
-Art. 3
-Art. 15
+9 Beratungsdienste
+Art. 73
+Studien- und Berufsberatung
+1
+Das Amt, das für die Studien- und Berufsberatung zuständig ist 4), berät die
+Schülerinnen und Schüler sowie ihre Eltern entsprechend der Spezialgesetzgebung.
+Art. 74
+Weitere Beratungsdienste
+1
+Die Angehörigen der Mittelschulen können weitere Beratungsdienste in Anspruch nehmen, deren Bedingungen und Modalitäten der Staatsrat festlegt.
+Art. 75
+Seelsorge
+1
+An den Mittelschulen kann ein Seelsorgedienst angeboten werden, der von
+den anerkannten Kirchen angeboten und durch eine Vereinbarung mit ihnen
+geregelt wird.
+10
+
+Rechtsmittel
+
 Art. 76
-Art. 18
-Art. 38
-Art. 84a
+Form der Entscheide
+1
+Jeder Entscheid, der die Stellung einer Schülerin oder eines Schülers beeinträchtigt oder zu beeinträchtigen vermag, muss schriftlich erfolgen und eine
+Rechtsmittelbelehrung enthalten.
+2
+Die Lehrpersonen werden über Entscheide informiert, die ihre Schülerinnen
+und Schüler betreffen.
+Art. 77
 
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
+Entscheide, welche die Stellung der Schülerinnen und Schüler
+betreffen – Entscheide der Lehrpersonen oder der Vorsteherinnen und Vorsteher
+1
+Gegen jeden Entscheid einer Lehrperson, einer Vorsteherin oder eines Vorstehers, der die Stellung einer Schülerin oder eines Schülers beeinträchtigt
+oder zu beeinträchtigen vermag, kann von den Eltern oder von der volljährigen Schülerin oder vom volljährigen Schüler bei der Schuldirektorin oder
+beim Schuldirektor innert zehn Tagen schriftlich Einsprache erhoben werden.
+2
+Die Schuldirektorin oder der Schuldirektor entscheidet möglichst rasch.
+3
+Der Staatsrat regelt das Einspracheverfahren.
 
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.07.2008
-01.07.2008
-01.01.2009
-01.08.2016
-01.08.2016
-01.08.2016
+4)
 
-Quelle (ASF seit 2002)
-2002_120
-2002_120
-2002_120
-2002_120
-2002_149
-2002_149
-2002_149
-2002_149
-2002_149
-2002_149
-2007_107 + 2008_001
-2008_091
-2008_091
-2008_118
-2016_016
-2016_017
-2016_016
-
-Inkrafttreten
-01.09.1992
-01.02.2000
-01.02.2000
-01.02.2000
-01.01.2003
-01.07.2008
-01.02.2000
-01.02.2000
-01.02.2000
-01.09.1994
-01.07.2008
-01.01.2003
-01.01.2003
-01.08.2016
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.02.2000
-01.01.2003
-01.01.2003
-01.02.2000
-10.06.1996
-01.01.2003
-01.01.2003
-01.08.2016
-01.01.2003
-
-Quelle (ASF seit 2002)
-BL/AGS 1991 f 148 / d 148
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-2002_120
-2008_091
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1994 f 574 / d 579
-2008_091
-2002_120
-2002_120
-2016_016
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-BL/AGS 1999 f 350 / d 355
-2002_120
-2002_120
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1996 f 116 / d 118
-2002_120
-2002_120
-2016_017
-2002_120
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 3
-Art. 3
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 18
-Art. 18
-Art. 18
-Art. 20
-Art. 27
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 33
-Art. 36
-Art. 37
-Art. 38
-Art. 38
-Art. 38
-Art. 38
-Art. 46
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-11.04.1991
-04.10.1999
-04.10.1999
-04.10.1999
-14.11.2002
-20.08.2008
-04.10.1999
-04.10.1999
-04.10.1999
-18.11.1994
-20.08.2008
-14.11.2002
-14.11.2002
-05.02.2016
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-04.10.1999
-14.11.2002
-14.11.2002
-04.10.1999
-16.02.1996
-14.11.2002
-14.11.2002
-05.02.2016
-14.11.2002
+Heute: Amt für Berufsberatung und Erwachsenenbildung.
 
 20
 
 412.0.1
 
-Mittelschulunterricht – G
-Berührtes Element
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 52
-Art. 54
-Art. 55
-Art. 57
-Art. 58
-Art. 59
-Art. 60
-Art. 61
-Art. 61
-Art. 61
-Art. 61
-Art. 62
-Art. 62
-Art. 64
-Art. 65
-Art. 66
-Art. 68
-Art. 69
-Art. 70
-Art. 72
-Art. 74
-Art. 75
-Art. 76
-Art. 77
-Art. 77
+Mittelschulunterricht - G
+
 Art. 78
-Art. 78
-Art. 78a
-Art. 78a
-Art. 78a
-Art. 78a
+
+Entscheide, welche die Stellung der Schülerinnen und Schüler
+betreffen – Entscheide der Schuldirektorinnen und Schuldirektoren
+1
+Gegen jeden Entscheid einer Schuldirektorin oder eines Schuldirektors, der
+die Stellung einer Schülerin oder eines Schülers beeinträchtigt oder zu beeinträchtigen vermag, kann von den Eltern oder von der volljährigen Schülerin
+oder vom volljährigen Schüler bei der Direktion innert zehn Tagen Beschwerde eingereicht werden.
+2
+Ohne gegenteiligen Beschluss der Direktion hat die Beschwerde keine aufschiebende Wirkung.
+Art. 79
+Entscheide, welche die Abschlussprüfungen betreffen
+1
+Gegen jeden Entscheid, der die Abschlussprüfungen betrifft, kann innert
+fünf Tagen bei der Behörde, die über die Ausstellung des Ausweises entscheidet, Einsprache erhoben werden.
+2
+Gegen den Einspracheentscheid kann innert zehn Tagen bei der Direktion
+Beschwerde eingereicht werden.
 Art. 80
-Art. 82
-Art. 83
-Art. 84a
+Entscheide der Direktion
+1
+Gegen die Entscheide der Direktion kann beim Kantonsgericht innert 30 Tagen Beschwerde erhoben werden.
+Art. 81
 
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Beschluss
-11.12.2002
-11.12.2002
-11.12.2002
-11.12.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-04.10.1999
-04.10.1999
-14.11.2002
-14.11.2002
-11.12.2002
-04.10.1999
-14.11.2002
-14.11.2002
-11.12.2002
-14.11.2002
-07.10.1992
-14.11.2002
-14.11.2002
-14.11.2002
-04.10.1999
-14.11.2002
-09.10.2008
-25.09.1991
-14.11.2002
-25.09.1991
-14.11.2002
-25.09.1991
-17.09.1998
-14.11.2002
-14.11.2007
-25.09.1991
-14.11.2002
-14.11.2002
-05.02.2016
+Aufsichtsbeschwerde der Eltern und der Schülerinnen und Schüler
+1
+Sind die Rechtsmittel der Einsprache oder Beschwerde nicht gegeben, so
+können die Eltern und die volljährige Schülerin oder der volljährige Schüler
+gegen Handlungen oder Unterlassungen einer Lehrperson, einer Vorsteherin
+oder eines Vorstehers sowie einer Schuldirektorin oder eines Schuldirektors,
+die sie persönlich und schwerwiegend treffen und die gegen Bestimmungen
+dieses Gesetzes oder gegen Reglemente verstossen, Aufsichtsbeschwerde
+einreichen.
+2
+Die Beschwerdeinstanz beurteilt, ob die Beschwerde begründet ist, und teilt
+dies der Beschwerdeführerin oder dem Beschwerdeführer mit.
+3
+Der Urheberin oder dem Urheber einer leichtfertigen oder missbräuchlichen
+Aufsichtsbeschwerde können die Verfahrenskosten auferlegt werden.
+4
+Die beschwerdeführende Partei kann gegen den Entscheid, der die Aufsichtsbeschwerde als unzulässig oder unbegründet erklärt oder der Partei
+Verfahrenskosten auferlegt, innert zehn Tagen Beschwerde erheben.
+5
+Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das Verfahren.
 
 21
 
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.02.2000
-01.02.2000
-01.01.2003
-01.01.2003
-01.01.2003
-01.02.2000
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.09.1992
-01.01.2003
-01.01.2003
-01.01.2003
-01.02.2000
-01.01.2003
-01.01.2009
-01.09.1992
-01.01.2003
-01.09.1992
-01.01.2003
-01.09.1992
-01.01.1999
-01.01.2003
-01.01.2008
-01.09.1992
-01.01.2003
-01.01.2003
-01.08.2016
+412.0.1
 
-Quelle (ASF seit 2002)
-2002_149
-2002_149
-2002_149
-2002_149
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-2002_120
-2002_120
-2002_149
-BL/AGS 1999 f 350 / d 355
-2002_120
-2002_120
-2002_149
-2002_120
-BL/AGS 1992 f 399 / d 400
-2002_120
-2002_120
-2002_120
-BL/AGS 1999 f 350 / d 355
-2002_120
-2008_118
-BL/AGS 1991 f 448 / d 455
-2002_120
-BL/AGS 1991 f 448 / d 455
-2002_120
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 462 / d 469
-2002_120
-2007_107 + 2008_001
-BL/AGS 1991 f 448 / d 455
-2002_120
-2002_120
-2016_016
+Mittelschulunterricht - G
+
+Art. 82
+Personalentscheide
+1
+Die Beschwerden über das Dienstverhältnis des Personals werden in der
+Gesetzgebung über das Staatspersonal geregelt.
+Art. 83
+Strafbestimmung
+1
+Wer den Schulunterricht oder den Schulbetrieb stört, namentlich durch das
+unberechtigte Eindringen auf das Schulgelände, wird auf Anzeige der Oberamtsperson mit einer Busse von 100 bis 5000 Franken bestraft.
+2
+Sobald der Entscheid der Oberamtsperson definitiv und rechtskräftig ist,
+wird er der Direktion mitgeteilt.
+11
+
+Kantonale Behörden
+
+Art. 84
+Staatsrat
+1
+Der Staatsrat übt die Oberaufsicht über die Mittelschulen aus.
+2
+Er übt die Zuständigkeiten aus, die ihm durch dieses Gesetz und seine Ausführungsbestimmungen übertragen werden.
+3
+Er erlässt die erforderlichen Ausführungsbestimmungen. Er kann diese Zuständigkeit in besonderen Bereichen auf die Direktion übertragen.
+4
+Er trifft Massnahmen zur Förderung der interkantonalen Zusammenarbeit
+und Koordination.
+Art. 85
+Direktion
+1
+Die Direktion ist für den Mittelschulunterricht verantwortlich; sie sichert die
+Qualität der Bildung und fördert ihre Entwicklung durch ein kontinuierliches
+und wissenschaftlich fundiertes Monitoring des gesamten Mittelschulsystems.
+2
+Sie ist zuständig für die allgemeine Führung der Mittelschulen und legt die
+strategische und pädagogische Ausrichtung fest.
+3
+Sie sorgt für die Kontinuität und Kohärenz der Unterrichtsprogramme und
+einen gut abgestimmten Übergang zwischen der obligatorischen Schule und
+den Hochschulen.
+4
+Sie ist entweder direkt oder durch die Schulbehörden für die Personalführung verantwortlich.
+5
+Sie bestimmt den Infrastrukturbedarf für die Mittelschulen.
+
+22
+
+412.0.1
+
+Mittelschulunterricht - G
+
+Besondere Aufmerksamkeit widmet sie der kantonalen und der interkantonalen Zusammenarbeit und Koordination sowie dem Verhältnis und der Verständigung zwischen den kantonalen und den nationalen Sprachgemeinschaften.
+7
+Sie übt die Zuständigkeiten, die ihr der Staatsrat zuweist und die nach der
+Mittelschulgesetzgebung nicht ausdrücklich einer anderen Behörde vorbehalten sind, aus.
+8
+Zur Erfüllung ihrer Aufgaben steht der Direktion das Amt zur Verfügung.
+6
+
+12 Schlussbestimmungen
+Art. 86
+Administratives Schuljahr (Art. 15)
+1
+Der Vertrag der vor dem 31. Juli 2016 angestellten Lehrpersonen endet an
+einem 31. August.
+Art. 87
+Unterrichtsberechtigung (Art. 48)
+1
+Die zum Zeitpunkt des Inkrafttretens dieses Gesetz angestellten Lehrpersonen erhalten von Amtes wegen eine Unterrichtsberechtigung.
+Art. 88
+Aufhebung bisherigen Rechts
+1
+Das Gesetz vom 11. April 1991 über den Mittelschulunterricht (SGF
+412.0.1) wird aufgehoben.
+Art. 89
+Referendum und Inkrafttreten
+1
+Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem
+Finanzreferendum.
+2
+Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest. 5)
+
+5)
+
+Datum des Inkrafttretens: 1. August 2019 (StRB 28.01.2019).
+
+23
+
+412.0.1
+
+Mittelschulunterricht - G
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+11.12.2018
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2019
+2018_121
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+11.12.2018
+
+24
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2019
+2018_121

@@ -3,22 +3,24 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/18803/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/18805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
 
 412.0.1
 Loi sur l'enseignement secondaire supérieur (LESS)
-du 11.04.1991 (version entrée en vigueur le 01.08.2016)
+du 11.12.2018 (version entrée en vigueur le 01.08.2019)
 
 Le Grand Conseil du canton de Fribourg
-Vu les articles 17 et 18 de la Constitution cantonale;
-Vu les dispositions relatives aux écoles de commerce, contenues dans la loi
-fédérale du 19 avril 1978 sur la formation professionnelle;
-Vu l'ordonnance du 22 mai 1968 sur la reconnaissance de certificats de maturité;
-Vu le message du Conseil d'Etat du 23 août 1988;
+Vu les dispositions relatives aux écoles de commerce et à la maturité professionnelle contenues dans la législation fédérale sur la formation professionnelle;
+Vu l'ordonnance du 15 février 1995 du Conseil fédéral sur la reconnaissance
+des certificats de maturité gymnasiale (ORM);
+Vu le règlement du 12 juin 2003 de la Conférence suisse des directeurs can tonaux de l'instruction publique (CDIP) concernant la reconnaissance des certificats délivrés par les écoles de culture générale;
+Vu les articles 6 al. 4 et 5, 65 al. 1, 66 et 67 de la Constitution du canton de
+Fribourg du 16 mai 2004;
+Vu le message 2017-DICS-6 du Conseil d'Etat du 4 septembre 2018;
 Sur la proposition de cette autorité,
 
 Décrète:
@@ -30,1667 +32,1152 @@ Art. 1
 Champ d'application
 1
 La présente loi s'applique à l'enseignement secondaire supérieur dispensé
-dans les écoles publiques.
+dans les écoles publiques dépendant de la Direction chargée de l'instruction
+publique 1) (ci-après: la Direction).
 2
-L'enseignement secondaire supérieur fait suite à l'enseignement donné en
-scolarité obligatoire et comprend:
-a) les études gymnasiales;
-b) …
-c) les études commerciales;
-d) la formation générale préparatoire à une formation professionnelle ou
-à des études.
-3
-La présente loi règle en outre la surveillance de l'enseignement secondaire
-supérieur privé.
-Art. 2
-Formations non régies par la loi
-1
-La présente loi ne s'applique pas:
-a) aux apprentissages et au perfectionnement professionnel visés notamment par la loi fédérale sur la formation professionnelle;
+L'enseignement secondaire supérieur fait suite en principe à l'enseignement
+de base obligatoire et comprend:
+a) la formation gymnasiale;
+b) la formation commerciale en école à plein temps;
+c) la formation en école de culture générale;
+d) des filières de formation spéciales préparant à l'entrée dans certaines
+hautes écoles.
+1)
+
+Actuellement: Direction de l'instruction publique, de la culture et du sport.
+
 1
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
 
-b)
-c)
-d)
+La création et le fonctionnement du Gymnase intercantonal de la Broye sont
+régis par la législation spéciale.
+4
+La présente loi règle en outre la surveillance de l'enseignement secondaire
+supérieur privé.
+3
 
-à l'enseignement agricole et à la formation professionnelle agricole;
-à la formation du personnel soignant;
-à la formation du personnel enseignant.
-
-Art. 3
-Ecoles publiques
+Art. 2
+Ecoles publiques du degré secondaire supérieur
 1
-Les écoles publiques cantonales du degré secondaire supérieur sont:
-a) les collèges Saint-Michel, de Gambach, Sainte-Croix et du Sud;
-b) …
-c) l'Ecole de culture générale de Fribourg.
+Les écoles publiques cantonales du degré secondaire supérieur dépendant de
+la Direction sont:
+a) le Collège Saint-Michel, à Fribourg;
+b) le Collège Sainte-Croix, à Fribourg;
+c) le Collège de Gambach, à Fribourg;
+d) le Collège du Sud, à Bulle;
+e) l'Ecole de culture générale de Fribourg.
 2
 Le Conseil d'Etat peut ouvrir d'autres écoles, ou des classes dans d'autres
-écoles, lorsque les circonstances le justifient.
-Art. 4
+écoles, lorsque les circonstances le justifient. Il peut également les fermer.
+Art. 3
 Objet
 1
 La présente loi a pour objet:
-a) l'orientation et les buts de l'enseignement;
-b) les droits et les obligations des élèves et de leurs parents;
-c) le statut des professeurs;
-d) la structure de l'enseignement et le fonctionnement général de l'école;
+a) l'orientation et les buts de l'enseignement du degré secondaire supérieur;
+b) la structure de l'enseignement et le fonctionnement général de l'école;
+c) les droits et les obligations des élèves et de leurs parents;
+d) la fonction et le statut du corps enseignant;
 e) l'organisation des écoles;
 f)
 l'organisation et les tâches des autorités scolaires;
-g) le financement de l'enseignement;
+g) le financement des écoles;
 h) la surveillance de l'enseignement privé;
 i)
-les services auxiliaires;
+les services de conseil;
 j)
-les voies de droit.
-Art. 5
+les voies de droit;
+k) le rôle des autorités scolaires cantonales.
+Art. 4
 Rôle de l'école et orientation de l'enseignement
 1
-L'école assure l'instruction des élèves en collaboration avec leurs parents
-et elle seconde ceux-ci dans l'éducation de leurs enfants. Elle tient compte
-de l'aptitude croissante des élèves à assumer des responsabilités.
-2
-L'enseignement est fondé sur la conception chrétienne de la personne et
-sur le respect de ses droits fondamentaux.
-3
-L'école amène l'élève à connaître son pays dans sa diversité culturelle et à
-s'ouvrir sur l'ensemble de la communauté humaine, à la lumière des valeurs
-et des principes sur lesquels l'enseignement est fondé.
+L'école du degré secondaire supérieur assure la formation des élèves et seconde les parents dans leur responsabilité éducative. Elle tient compte de l'aptitude croissante des élèves à assumer des responsabilités.
 
 2
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
 
-Art. 6
+Ancrée dans une tradition chrétienne et humaniste, l'école du degré secondaire supérieur est fondée sur le respect des droits fondamentaux et sur le
+principe de réciprocité entre droits et devoirs.
+3
+L'école amène les élèves à connaître notre pays dans sa diversité culturelle
+et dans la compréhension mutuelle, ainsi qu'à s'ouvrir sur l'ensemble de la
+communauté humaine, à la lumière des valeurs, des principes et des buts sur
+lesquels l'enseignement est fondé.
+4
+L'école du degré secondaire supérieur respecte la neutralité confessionnelle
+et politique.
+2
+
+Art. 5
 Buts de l'enseignement
 1
-L'enseignement secondaire supérieur contribue:
-a) à donner à l'élève une formation générale;
-b) à promouvoir la maturité de son esprit, l'indépendance de son jugement et l'épanouissement de sa personnalité;
-c) à développer ses facultés intellectuelles, sa volonté, sa sensibilité, sa
-créativité et ses aptitudes physiques;
-d) à renforcer le sens de ses responsabilités envers lui-même, autrui et la
-société;
-e) selon le type d'enseignement, à le préparer aux études supérieures, à
-lui donner une formation professionnelle ou à approfondir sa formation générale.
-Art. 7
+L'enseignement secondaire supérieur contribue à:
+a) donner aux élèves une culture générale vaste et approfondie;
+b) promouvoir la maturité et l'ouverture d'esprit, l'indépendance de jugement et l'épanouissement de la personnalité;
+c) développer leurs facultés intellectuelles et sociales, leur volonté, leur
+sensibilité, leur créativité et leurs aptitudes physiques;
+d) renforcer leur capacité d'engagement et leur sens des responsabilités envers eux-mêmes, autrui, la société, l'environnement et les générations
+futures;
+e) selon le type d'enseignement, à les préparer aux études tertiaires, à leur
+donner une formation professionnelle ou à approfondir leur formation
+générale.
+Art. 6
 Langue de l'enseignement
 1
-L'enseignement est donné dans chaque école dans les deux langues officielles du canton.
+Une offre de formation équivalente pour les deux communautés linguistiques du canton est garantie.
 2
-Au Collège du Sud, l'enseignement est donné en langue française.
+L'enseignement est donné dans chaque école dans les deux langues officielles du canton. Au Collège du Sud, l'enseignement est donné en principe
+en langue française.
 3
-Dans le cas d'ouverture d'école ou de classe (art. 3 al. 2), le Conseil d'Etat
+L'accent est mis sur l'étude de la langue d'enseignement et de la culture qui
+lui est associée.
+4
+Dans le cas d'ouverture d'écoles ou de classes (art. 2 al. 2), le Conseil d'Etat
 détermine la langue de l'enseignement.
+
+3
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
+Art. 7
+Promotion du bilinguisme
+1
+Afin de promouvoir le bilinguisme et d'approfondir la connaissance de la
+culture de l'autre communauté linguistique du canton, les écoles du degré secondaire supérieur proposent notamment des formes spéciales d'enseignement, instaurent des classes bilingues et participent à des programmes
+d'échanges.
+2
+La Direction élabore des dispositions relatives aux offres d'enseignement
+ainsi qu'aux conditions d'admission et d'octroi d'un certificat d'études bilingue.
 Art. 8
 Formation des adultes
 1
-Les écoles publiques du degré secondaire supérieur peuvent, sur décision
-du Conseil d'Etat, servir à la formation des adultes, dans la mesure où l'accomplissement de leurs tâches le permet.
-2
-
-Structure de l'enseignement
-
+Les écoles du degré secondaire supérieur peuvent, sur décision du Conseil
+d'Etat, proposer des formations pour adultes, dans la mesure où l'accomplissement de leurs tâches le permet.
 Art. 9
-Etudes gymnasiales – But
+Collaboration
 1
-Les études gymnasiales ont pour but spécifique de préparer les élèves aux
-études supérieures.
+La Direction favorise la collaboration et la coordination entre les écoles du
+degré secondaire supérieur et avec les instituts de formation œuvrant en
+amont et en aval.
 2
-Les études gymnasiales conduisent au certificat de maturité.
+
+Voies de formation
+
 Art. 10
-Etudes gymnasiales – Structure
+Formation gymnasiale
 1
-Les études gymnasiales se font dans les collèges cantonaux.
+La formation gymnasiale a pour but d'offrir une formation générale approfondie préparant aux études tertiaires, notamment universitaires.
 2
-Le Conseil d'Etat détermine l'organisation des collèges cantonaux et les
-types d'études que comprend chaque collège.
+La formation gymnasiale a lieu dans les collèges cantonaux et conduit au
+certificat de maturité gymnasiale.
+3
+Le Conseil d'Etat règle la formation gymnasiale.
 Art. 11
-
-…
-3
-
-412.0.1
-
-Enseignement secondaire supérieur – L
-
-Art. 12
-
-…
-
-Art. 13
-
-…
-
-Art. 14
-Etudes commerciales
+Formation commerciale en école à plein temps
 1
-Les études commerciales ont pour but spécifique de donner une formation
-commerciale professionnelle.
+La formation commerciale en école à plein temps a pour but d'offrir une formation professionnelle commerciale et de préparer aux études tertiaires dans
+ce domaine.
 2
-Elles conduisent soit au diplôme d'études commerciales, soit à la maturité
-professionnelle commerciale, au sens de la loi fédérale sur la formation professionnelle.
+Moyennant notamment l'accomplissement d'un stage de longue durée, elle
+conduit au certificat fédéral de capacité et au certificat fédéral de maturité
+professionnelle, au sens de la loi fédérale sur la formation professionnelle.
 3
-Le Conseil d'Etat détermine les écoles où se font ces études.
-Art. 15
-Formation générale préparatoire
-1
-La formation générale préparatoire a pour but spécifique de préparer les
-élèves à suivre une formation professionnelle ou à accéder à des études dans
-certains domaines.
-2
-Cette formation conduit à un diplôme. Le Conseil d'Etat détermine l'organisation de l'école.
-3
-La formation est donnée par les écoles de culture générale.
-Art. 16
-Voies de formation complémentaires
-1
-Le Conseil d'Etat peut, au besoin, organiser des voies de formation complémentaires à l'intention de titulaires d'un diplôme de degré secondaire supérieur.
-Art. 17
-Durée des études
-1
-Le Conseil d'Etat détermine la durée des études pour chaque formation.
-3
-
-Fonctionnement général de l'école
-
-Art. 18
-Année scolaire
-1
-L'année scolaire administrative commence le 1 er août et finit le 31 juillet.
-2
-L'année scolaire comprend au moins 37 semaines, mais au moins 180 jours
-de classe. La rentrée des classes a lieu entre le 15 août et le 15 septembre.
+Le Conseil d'Etat détermine les écoles du degré secondaire supérieur où se
+font ces études et règle la formation commerciale en école à plein temps.
 
 4
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
+
+Art. 12
+Formation en école de culture générale
+1
+La formation en école de culture générale a pour but de préparer à une for mation dans une école supérieure, dans une haute école spécialisée ou dans
+une haute école pédagogique.
+2
+Cette formation conduit au certificat de culture générale ainsi qu'au certificat de maturité spécialisée.
+3
+Le Conseil d'Etat détermine les sites des écoles de culture générale ainsi que
+les domaines professionnels dans lesquels un certificat de culture générale ou
+un certificat de maturité spécialisée peuvent être proposés et règle la formation en école de culture générale.
+Art. 13
+Voies de formation complémentaire
+1
+Le Conseil d'Etat peut, au besoin, organiser des voies de formation complémentaire, notamment pour l'accès aux hautes écoles.
+2
+Il règle ces voies de formation.
+Art. 14
+Durée des voies de formation
+1
+La formation gymnasiale dure quatre ans.
+2
+Le Conseil d'Etat détermine la durée des études des autres voies de formation.
+3
+La durée d'une voie de formation peut être raccourcie ou prolongée de manière individuelle pour des élèves ayant des aptitudes ou des besoins particuliers.
 3
 
-La Direction compétente en matière d'enseignement du degré secondaire 2
-de formation générale 1) (ci-après: la Direction) établit le calendrier scolaire
-et édicte des dispositions sur le nombre et la durée des leçons hebdomadaires.
-Art. 19
-Jours de congé et congés spéciaux
+Fonctionnement général de l'école
+
+Art. 15
+Année scolaire
+1
+L'année scolaire administrative commence le 1er août et finit le 31 juillet.
+2
+L'année scolaire comprend deux semestres totalisant au moins 37 semaines,
+mais 180 jours de classe au minimum.
+3
+La rentrée des classes a lieu entre le 15 août et le 15 septembre.
+4
+La Direction établit le calendrier scolaire.
+Art. 16
+Jours de congé, congés spéciaux et absences
 1
 Les élèves ont congé le samedi, le dimanche et les jours légalement fériés.
 2
-Le Conseil d'Etat édicte des dispositions sur l'octroi de congés spéciaux à
-des classes ou à des élèves.
-Art. 20
+Lorsque des circonstances spéciales le justifient, des élèves et des membres
+du corps enseignant peuvent être exceptionnellement appelés en classe le samedi.
+5
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
+Le Conseil d'Etat édicte des dispositions sur l'octroi de congés spéciaux aux
+écoles, à des classes ou à des élèves ainsi que sur le régime des absences.
+3
+
+Art. 17
 Plans d'études
 1
-La Direction fixe les plans d'études et le nombre de leçons hebdomadaires
-attribué à chaque branche d'enseignement.
+La Direction édicte les plans d'études et fixe le nombre de leçons hebdomadaires attribué à chaque branche d'enseignement; pour ce faire, elle se fonde
+sur les prescriptions fédérales et intercantonales ainsi que sur les recommandations de la conférence des directeurs et directrices des écoles du degré secondaire supérieur et sur celles des conférences de branche.
 2
 Les plans d'études sont publiés.
+Art. 18
+Examens finals
+1
+Le Conseil d'Etat fixe les conditions d'obtention des certificats des écoles du
+degré secondaire supérieur et règle l'organisation des examens finals ainsi
+que les conditions de répétition.
+2
+La Direction règle les modalités de l'exécution des examens.
+Art. 19
+Moyens d'enseignement
+1
+Le directeur ou la directrice spécifie, sur la proposition des conférences de
+branche, les moyens d'enseignement autorisés.
+2
+Exceptionnellement, le service compétent pour le degré secondaire supérieur 2) (ci-après: le Service) peut, en collaboration avec la conférence des directeurs et directrices des écoles du degré secondaire supérieur, déterminer
+pour certaines branches des moyens d'enseignement.
+Art. 20
+Maintien et développement de la qualité
+1
+Les écoles du degré secondaire supérieur mettent en œuvre des mesures
+pour le maintien et le développement de la qualité sur la base d'un concept
+défini par la Direction en collaboration avec la conférence des directeurs et
+directrices des écoles du degré secondaire supérieur.
 Art. 21
-Langue maternelle et deuxième langue
+Projets de développement de l'école
 1
-L'accent est mis sur l'étude de la langue maternelle de l'élève et de la
-culture de la communauté linguistique à laquelle il appartient.
+Afin de maintenir et développer la qualité des écoles du degré secondaire
+supérieur et de répondre à l'évolution de la société, la Direction peut autoriser
+ou mettre en œuvre des projets pédagogiques destinés notamment à expérimenter des moyens d'enseignement, des méthodes ou des structures scolaires.
 2
-La connaissance de la langue et de la culture de l'autre communauté lin guistique du canton est favorisée.
-Art. 22
-Aumônerie et enseignement religieux
-1
-Les écoles comprennent une aumônerie exercée par les Eglises reconnues.
-L'organisation de ce service est réglée par convention.
-2
-Les Eglises reconnues ont le droit de donner des cours d'enseignement religieux dans les écoles. A cet effet, elles disposent d'un temps compris dans
-l'horaire hebdomadaire et peuvent utiliser les locaux scolaires. L'Etat peut
-participer à la rémunération de l'enseignement religieux. L'application de la
-présente disposition est réglée par convention.
+Le projet doit être limité dans le temps, suivi et évalué.
+
+2)
+
+Actuellement: Service de l'enseignement secondaire du deuxième degré.
+
+6
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
+Lorsqu'un projet déroge à des dispositions réglementaires, l'autorisation
+préalable du Conseil d'Etat est requise. Celui-ci en détermine alors le but, le
+contenu, le champ d'application, la durée ainsi que les modalités d'évaluation.
 3
-Les cours d'enseignement religieux sont facultatifs.
+
+Art. 22
+Recherches et enquêtes scientifiques
+1
+A des fins de recherches ou d'enquêtes scientifiques, la Direction peut autoriser l'accès à des élèves, des enseignants ou enseignantes, des classes ou des
+écoles:
+a) à condition que les objectifs soient compatibles avec les intérêts de
+l'école et que l'enseignement n'en soit pas perturbé;
+b) et à condition que le respect de la sphère privée de chacun et chacune
+soit garanti.
 Art. 23
 Effectif des classes
 1
 Le Conseil d'Etat édicte des dispositions sur l'effectif des classes.
 Art. 24
-Matériel scolaire
+Bibliothèque et médiathèque scolaire
 1
-L'école met à la disposition des élèves le matériel scolaire aux meilleures
-conditions.
-1)
+Chaque école du degré secondaire supérieur gère une bibliothèque et médiathèque scolaire.
+Art. 25
+Réfectoires et offre de restauration
+1
+Chaque école du degré secondaire supérieur met à disposition un réfectoire
+où les élèves peuvent se restaurer.
+2
+Une école peut, au besoin et sur décision du Conseil d'Etat, disposer d'une
+mensa.
+Art. 26
+Utilisation des locaux scolaires par des tiers
+1
+L'utilisation des locaux scolaires par des tiers peut être autorisée lorsque le
+fonctionnement ordinaire de l'école n'en est pas entravé.
+2
+Le directeur ou la directrice est compétent-e pour délivrer l'autorisation.
+3
+La Direction règle les conditions et les taxes d'utilisation.
+Art. 27
+Règlement d'école
+1
+Chaque école se dote d'un règlement interne contenant les prescriptions
+complémentaires relatives au fonctionnement de l'école et à l'ordre intérieur.
+2
+Le règlement d'école est adopté par le directeur ou la directrice, sur le préavis de la commission d'école. Il est soumis à l'approbation de la Direction.
 
-Actuellement: Direction de l'instruction publique, de la culture et du sport.
-
-5
+7
 
 412.0.1
 
-Enseignement secondaire supérieur – L
-2
+Enseignement secondaire supérieur - L
 
-Les frais de matériel scolaire sont à la charge des parents.
-
-Art. 25
-Bibliothèque et médiathèque scolaires
-1
-Chaque école crée et entretient une bibliothèque et une médiathèque scolaires.
-Art. 26
-Réfectoire
-1
-Une école peut, au besoin et sur décision du Conseil d'Etat, disposer d'un
-réfectoire.
-Art. 27
-Examens finals
-1
-Le Conseil d'Etat fixe les conditions d'obtention des diplômes.
-2
-La Direction règle l'organisation des examens finals.
-Art. 28
-Utilisation des locaux scolaires par des tiers
-1
-L'utilisation des locaux scolaires par des tiers peut être autorisée lorsqu'il
-n'en résulte aucun préjudice pour l'école.
-2
-La direction de l'école est compétente pour délivrer l'autorisation.
-3
-Le Conseil d'Etat édicte les dispositions d'exécution nécessaires et détermine les conditions de perception d'une taxe d'utilisation.
 4
 4.1
 
 Parents et élèves
 Parents
 
-Art. 29
+Art. 28
 Définition
 1
-Sont considérées comme parents au sens de la présente loi les personnes
-qui exercent, directement ou par représentation, l'autorité parentale à l'égard
-d'un élève.
-Art. 30
+Sont considérées comme parents au sens de la présente loi les personnes qui
+exercent, conformément aux dispositions du Code civil suisse, directement
+ou par représentation, l'autorité parentale à l'égard d'un ou d'une élève.
+Art. 29
 Collaboration entre les parents et l'école – En général
 1
-Les parents et l'école collaborent selon leurs responsabilités respectives à
-l'éducation et à l'instruction des élèves.
+Les parents d'élèves mineurs et les écoles du degré secondaire supérieur collaborent selon leurs responsabilités respectives à l'éducation et à la formation
+des élèves. Ils sont tenus de s'informer mutuellement.
 2
-Les parents sont informés, par la direction de l'école, sur la marche générale de l'école.
+Les parents d'élèves majeurs sont informés de manière appropriée sur le développement scolaire de leur enfant, à moins que l'élève en question ne s'y
+oppose par écrit.
 3
-Ils sont représentés dans les commissions d'école.
+Les parents sont représentés dans la commission d'école.
 4
-La Direction favorise la collaboration entre les parents et l'école et donne
-des directives à ce sujet.
-6
-
-412.0.1
-
-Enseignement secondaire supérieur – L
-
-Art. 31
+La Direction favorise la collaboration entre les parents et l'école et peut
+édicter des directives à ce sujet.
+Art. 30
 
 Collaboration entre les parents et l'école – Associations de parents
 1
 Les associations de parents reconnues par la Direction sont consultées par
-cette dernière sur les projets de loi ou de règlement qui présentent un intérêt
+cette dernière sur les projets de lois ou de règlements qui présentent un intérêt
 particulier pour les parents.
-4.2
-
-Elèves
-
-Art. 32
+2
+Les associations de parents d'élèves sont informées, par le directeur ou la directrice, sur la marche générale de l'établissement.
+4.2 Elèves
+Art. 31
 Admission – En général
 1
-Tout élève domicilié dans le canton a le droit d'être admis dans une école
-du degré secondaire supérieur s'il a les connaissances et les aptitudes néces saires pour suivre l'enseignement choisi.
+Les élèves domiciliés dans le canton peuvent être admis dans une école du
+degré secondaire supérieur s'ils ont les connaissances et les aptitudes nécessaires pour suivre la formation choisie.
 2
-Les élèves non domiciliés dans le canton peuvent être admis aux mêmes
-conditions, dans la mesure où la capacité d'accueil des écoles concernées le
-permet. Sont réservés d'éventuels accords intercantonaux.
+Les élèves non domiciliés dans le canton, qui remplissent ces mêmes conditions, peuvent être admis si la capacité d'accueil des écoles concernées le permet. Sont réservés les accords intercantonaux.
 3
-La perméabilité entre les écoles du degré secondaire supérieur est facilitée,
-notamment durant les deux premières années. La Direction édicte des dispositions sur les conditions et les modalités de passage entre les écoles.
-4
-L'élève exclu d'une école peut être admis dans une autre école, sauf si l'in térêt de celle-ci s'y oppose.
-Art. 33
-Admission – Examen d'admission
-1
-L'élève passe un examen d'admission lorsque ses résultats scolaires ne per mettent pas de déterminer s'il a les connaissances et les aptitudes requises.
-2
-…
-3
-La Direction édicte les dispositions d'exécution nécessaires.
-Art. 34
-Information, demandes et propositions
-1
-Les élèves sont informés par la direction de l'école sur les questions les
-concernant.
-2
-L'élève, seul ou avec d'autres élèves, et les associations d'élèves reconnues
-par la direction de l'école ont le droit de formuler une demande ou de faire
-une proposition.
-Art. 35
-Obligations des élèves
-1
-Les élèves sont tenus de fréquenter les cours, de travailler avec sérieux et
-régularité et de participer activement à la vie de l'école.
-
-7
-
-412.0.1
-
-Enseignement secondaire supérieur – L
-2
-
-Ils sont tenus de suivre les instructions que les professeurs et les autorités
-scolaires leur donnent dans les limites des compétences attribuées à leur
-fonction et dans le respect de la personnalité de l'élève.
-3
-Les élèves se comportent de manière correcte et ils ont des égards pour au trui.
-Art. 36
-Evaluation
-1
-Le travail scolaire est l'objet d'une évaluation périodique, communiquée à
-l'élève et à ses parents.
-2
-La Direction édicte les dispositions d'exécution nécessaires.
-Art. 37
-Promotion
-1
-La promotion d'un élève dépend de ses résultats scolaires.
-2
-…
-3
-Le Conseil d'Etat édicte des dispositions sur les conditions et la procédure
-de promotion.
-Art. 38
-Prévention
-1
-Les professeurs et les autorités de chaque école, en collaboration avec les
-parents, sensibilisent les élèves notamment à la prévention en matière de
-santé et contre les comportements nocifs, en particulier les toxicomanies et
-la violence, ainsi qu'à la problématique de l'endettement et aux obligations
-publiques et administratives, selon des programmes établis et mis à jour par
-la Direction, en collaboration avec la Direction chargée de la promotion de
-la santé et de la prévention 2).
-2
-La Direction veille à ce que les locaux scolaires soient salubres et adaptés
-aux besoins et qu'ils répondent aux normes usuelles de sécurité.
-Art. 39
-Protection du domaine privé
-1
-Il est interdit aux membres des autorités scolaires, aux professeurs et au
-personnel des services auxiliaires de divulguer des informations qu'ils ont
-reçues dans l'exercice de leurs fonctions sur des faits relevant du domaine
-privé des élèves ou de leurs proches.
-
-2)
-
-Actuellement: Direction de la santé et des affaires sociales.
+Le Conseil d'Etat peut fixer un âge limite pour l'admission.
 
 8
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
 
-Art. 40
-Sanctions disciplinaires
-1
-L'élève qui, de manière fautive, viole des dispositions légales ou régle mentaires, notamment ne se rend pas en classe, ne se conforme pas aux
-ordres des professeurs ou des autorités scolaires, perturbe l'enseignement ou
-se comporte de manière incorrecte, est passible de sanctions disciplinaires.
-2
-Les sanctions disciplinaires doivent avoir un caractère éducatif. Elles sont
-prononcées après audition de l'élève et, au besoin, des parents.
-3
-La sanction la plus grave est l'exclusion. Elle est prononcée par la direction de l'école.
+La Direction fixe les conditions d'admission aux écoles du degré secondaire
+supérieur.
 4
-Le Conseil d'Etat édicte des dispositions sur les sanctions, la compétence
-et la procédure disciplinaires.
-Art. 41
-Interdiction provisoire de fréquenter l'école
-1
-Indépendamment de toute procédure disciplinaire, la direction de l'école
-peut décider provisoirement et avec effet immédiat qu'un élève ne fréquente
-pas l'école, lorsque le bien de l'élève ou de l'école l'exige.
-Art. 42
-Forme des décisions
-1
-Toute décision qui affecte ou peut affecter le statut d'un élève est soumise
-à la forme écrite.
-5
 
-Professeurs
-
-Art. 43
-Fonction – Instruction et éducation
+Art. 32
+Admission – Perméabilité
 1
-Le professeur est chargé de l'instruction et de l'éducation des élèves qui lui
-sont confiés. Il accomplit cette tâche sous la direction des autorités scolaires
-et en collaboration avec les parents.
+La perméabilité entre les voies de formation est facilitée, notamment durant
+les deux premières années.
 2
-Il dirige la classe et assume ses responsabilités d'enseignant et d'éducateur
-conformément aux principes énoncés dans la présente loi.
-3
-Il collabore avec ses collègues et participe activement à la vie de son
-école.
-4
-Il s'abstient à l'égard des élèves de toute propagande idéologique et de tout
-acte discriminatoire.
-Art. 44
-Fonction – Autres tâches
+La Direction édicte des dispositions régissant les conditions et les modalités
+de passage entre les voies de formation.
+Art. 33
+Admission – Réadmission après exclusion
 1
-La direction d'école peut confier au professeur qui a les aptitudes et les
-connaissances professionnelles nécessaires la charge de professeur de classe
-ou, dans la mesure où les buts ou le fonctionnement de l'école le justifient,
-une autre tâche particulière.
+L'élève exclu-e d'une école du degré secondaire supérieur peut être admis-e
+dans une autre école de ce degré, sauf si l'intérêt de celle-ci s'y oppose.
+Art. 34
+Admission – Examen d'admission
+1
+Les conditions d'admission peuvent prévoir un examen.
+2
+L'élève admissible passe un examen si la formation préalable acquise dans
+un autre canton, dans un autre pays ou dans une école privée n'est pas considérée comme équivalente.
+3
+La Direction édicte les dispositions d'exécution nécessaires.
+Art. 35
+Admission – Restrictions en matière d'admission
+1
+Lorsque la demande pour certaines filières de formation est plus grande que
+la disponibilité des places de formation, l'admission peut exceptionnellement
+faire l'objet de restrictions.
+2
+Sur la proposition de la Direction, le Conseil d'Etat édicte des restrictions en
+matière d'admission et fixe les critères de sélection.
+Art. 36
+Droits des élèves
+1
+Chaque élève a droit au respect de sa personnalité. Aucun ni aucune élève
+ne doit subir de discrimination.
+2
+Dans toutes les décisions importantes qui le ou la concernent directement,
+l'avis de l'élève est requis.
+3
+Les élèves, à titre individuel ou collectif, ont le droit de formuler une demande ou de faire une proposition au conseil de direction.
+4
+Ils participent au développement de la qualité et aux projets relatifs à l'évolution de l'école.
+
 9
 
 412.0.1
 
-Enseignement secondaire supérieur – L
-2
+Enseignement secondaire supérieur - L
 
-Le professeur veille à sa formation permanente.
+Avec le soutien de l'école, ils peuvent former un conseil des élèves, dont les
+relations avec le conseil de direction doivent être réglées dans des statuts. Les
+statuts doivent recevoir l'approbation de la commission d'école, sur le préavis
+du conseil de direction.
+5
 
-Art. 45
-Statut
+Art. 37
+Obligations des élèves
 1
-Les professeurs sont soumis à la législation sur le personnel de l'Etat.
+Les élèves sont tenus de fréquenter les cours obligatoires et les cours facultatifs qu'ils ont choisis ainsi que les manifestations scolaires déclarées obligatoires par le directeur ou la directrice.
 2
-Ils sont engagés, en principe, dans une seule école.
-Art. 46
-Engagement et nomination
-1
-Les professeurs sont engagés par la Direction, sur le préavis de la direction
-de l'école et de la commission d'école.
-2
-L'engagement des professeurs pour une durée limitée ou pour un rempla cement relève de la direction de l'école.
+Ils ont la responsabilité de mettre tout en œuvre pour assurer leur succès
+scolaire et leur développement personnel.
 3
-Les candidats doivent être au bénéfice d'une formation scientifique et pédagogique adéquate.
-Art. 47
-Durée d'engagement
+Ils doivent respecter les prescriptions du règlement de l'école et se conformer aux instructions que le personnel de l'école et les autorités scolaires leur
+donnent.
+4
+Ils font preuve de savoir-vivre et de respect tant envers le corps enseignant,
+le personnel de l'école et les autorités scolaires qu'envers leurs camarades.
+Art. 38
+Mesures d'encouragement et de soutien
 1
-L'engagement des professeurs peut se faire pour une durée déterminée ou
-pour une durée indéterminée.
-Art. 48
-Démission
-1
-Les professeurs engagés pour une durée indéterminée peuvent démissionner moyennant le respect d'un délai de résiliation de six mois.
+Les écoles du degré secondaire supérieur soutiennent les élèves présentant
+des aptitudes ou des besoins particuliers par des mesures pédagogiques appropriées, individuelles ou collectives ou par une organisation particulière de
+l'enseignement ou des examens.
 2
-La démission est présentée pour la fin d'une année scolaire administrative.
-Elle peut être présentée pour un autre terme en cas de justes motifs ou si les
-parties en conviennent.
-Art. 49
-Préavis en cas de licenciement
+Les membres du conseil de direction collaborent avec les autorités de protection de l'enfant et de l'adulte si le développement d'un ou d'une jeune paraît
+menacé.
+3
+Le Conseil d'Etat édicte des dispositions sur les mesures d'encouragement et
+de soutien, la compétence et la procédure d'octroi.
+Art. 39
+Evaluation
 1
-Avant de mettre fin aux rapports de service d'un professeur, l'autorité
-prend les mêmes préavis que ceux qui sont prescrits pour l'engagement.
-Art. 50
-Activité complète, décharge et indemnisation
+Le travail scolaire fait l'objet d'une évaluation régulière et transparente, qui
+est communiquée à l'élève.
+2
+A la fin du semestre et de l'année scolaire, les prestations des élèves sont
+évaluées dans un bulletin au moyen de notes.
+3
+La Direction édicte les dispositions d'exécution nécessaires.
+Art. 40
+Promotion et répétition
 1
-Le Conseil d'Etat détermine combien de leçons comprend une activité
-complète et dans quels cas une tâche particulière donne lieu à une décharge
-ou à une indemnisation.
-Art. 51
-Vacances
-1
-Les professeurs ont droit à sept semaines de vacances au moins, dont
-quatre semaines consécutives en été.
-
+La promotion d'un ou d'une élève dépend de ses résultats scolaires.
+2
+Le Conseil d'Etat édicte des dispositions réglant les conditions et la procédure de promotion.
 10
 
 412.0.1
 
-Enseignement secondaire supérieur – L
-
-Art. 52
-Cours de perfectionnement
-1
-La Direction peut astreindre les professeurs à suivre des cours de perfectionnement, sous réserve de l'article 51.
-2
-L'Etat prend en charge les frais des cours de perfectionnement obligatoires
-et de leur fréquentation. Il peut prendre en charge tout ou partie des frais
-des cours de perfectionnement facultatifs et de leur fréquentation ou subventionner de tels cours.
+Enseignement secondaire supérieur - L
 3
-La Direction édicte les dispositions d'exécution relatives au perfectionne ment obligatoire et facultatif.
-Art. 53
-Consultation des professeurs
+
+Il fixe les conditions et modalités de la répétition en cas de non-promotion.
+
+Art. 41
+Prévention
 1
-Les professeurs doivent être consultés par les autorités de leur école dans
-les affaires importantes.
+Le corps enseignant et le conseil de direction de chaque école, en collaboration avec les parents, sensibilisent les élèves notamment à la prévention en
+matière de santé et contre les comportements nocifs, en particulier les toxicomanies et la violence contre soi-même ou autrui, ainsi qu'au problème de l'endettement et aux obligations publiques et administratives, selon des programmes établis et mis à jour par la Direction, en collaboration avec la Direction chargée de la promotion de la santé et de la prévention 3).
 2
-Ils peuvent soumettre des propositions aux autorités scolaires.
+Le conseil de direction, en collaboration avec les services cantonaux compétents, veille à ce que les locaux scolaires soient entretenus de façon appropriée et soient conformes aux normes usuelles en matière de sécurité, d'hygiène et d'ergonomie.
+Art. 42
+Protection du domaine privé
+1
+Il est interdit au personnel enseignant, administratif, technique et des services de conseil ainsi qu'aux membres des autorités scolaires de divulguer à
+des tierces personnes non autorisées des informations qu'ils ont reçues dans
+l'exercice de leur fonction sur des faits relevant du domaine privé des élèves
+ou de leurs proches.
+Art. 43
+Banques de données ou fichiers d'élèves
+1
+La création de banques de données ou de fichiers concernant les élèves n'est
+autorisée que pour assurer le suivi de leur parcours scolaire, faciliter le pilotage du système scolaire et sa gestion administrative, établir des statistiques
+ou servir à des fins de recherches scientifiques.
+2
+Le Conseil d'Etat détermine le contenu des banques de données ou des fichiers, les modalités d'accès et de transmission des données ainsi que les
+conditions de leur archivage ou destruction.
 3
-Un représentant des professeurs participe aux séances de la commission
-d'école avec voix consultative.
-Art. 54
-Associations professionnelles
-1
-Les associations professionnelles reconnues par le Conseil d'Etat sont
-consultées par la Direction dans les affaires importantes et de portée générale et dans les affaires concernant le statut des professeurs. Elles peuvent
-soumettre des propositions à la Direction.
-2
-La Direction peut leur confier des tâches spéciales, notamment l'organisa tion de cours de perfectionnement.
-6
+L'utilisation du numéro AVS (NAVS13) est réservée à l'identification des
+personnes, notamment en lien avec la plate-forme informatique cantonale
+contenant les données des registres des habitants, ainsi qu'à la transmission
+des données requises par le système d'information statistique suisse.
+4
+Les données personnelles peuvent être rendues accessibles au moyen d'une
+procédure d'appel électronique au sens de l'article 10 al. 2 de la loi du 25 novembre 1994 sur la protection des données. Le Conseil d'Etat en fixe les modalités d'application.
 
-Organisation des écoles
+3)
 
-Art. 55
-Statut des écoles
-1
-Les écoles du degré secondaire supérieur sont des établissements d'Etat
-sans personnalité morale.
-2
-Elles relèvent de la Direction.
-Art. 56
-Autorités scolaires
-1
-Chaque école est pourvue des autorités scolaires suivantes:
-a) une commission d'école;
-b) une direction de l'école.
-2
-Le Conseil d'Etat institue, selon les besoins, un ou plusieurs proviseurs.
+Actuellement: Direction de la santé et des affaires sociales.
 
 11
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
 
-Art. 57
-Commission d'école – Composition
+Art. 44
+Sanctions disciplinaires
 1
-La commission d'école se compose d'un président et de six à dix membres
-nommés par le Conseil d'Etat. La commission doit comprendre des parents
-et, dans les écoles où l'enseignement est donné dans les deux langues offi cielles du canton, des représentants des deux communautés linguistiques.
+L'élève qui, de manière fautive, viole des dispositions légales ou réglementaires, notamment ne se rend pas en classe sans excuse valable, ne se
+conforme pas aux ordres du personnel de l'école ou des autorités scolaires,
+perturbe l'enseignement ou le fonctionnement de l'école ou utilise des moyens
+frauduleux, est passible de sanctions disciplinaires.
 2
-Le représentant des professeurs participe aux séances avec voix consulta tive. Il est nommé par le Conseil d'Etat, sur préavis de ses collègues; il ne
-participe pas aux délibérations concernant le statut ou l'activité de professeurs ou de proviseurs déterminés.
+Les sanctions disciplinaires doivent avoir un caractère éducatif. Elles respectent la dignité ainsi que l'intégrité physique et psychique de l'élève.
 3
-La direction de l'école participe aux séances avec voix consultative. La
-commission d'école a la faculté de délibérer sans la direction de l'école;
-lorsqu'il est fait usage de cette faculté, le représentant des professeurs ne
-participe pas aux séances.
+Les sanctions disciplinaires sont prononcées après audition de l'élève et, au
+besoin, des parents de l'élève mineur-e.
 4
-Le conseiller d'Etat-Directeur ou le représentant qu'il désigne peut prendre
-part aux séances de la commission d'école avec voix consultative.
+La sanction la plus grave est l'exclusion. Elle est prononcée par le directeur
+ou la directrice.
 5
-Le Conseil d'Etat édicte des dispositions sur le fonctionnement de la commission d'école.
-Art. 58
-Commission d'école – Attributions
+Le Conseil d'Etat édicte des dispositions sur les sanctions disciplinaires, la
+compétence et la procédure.
+Art. 45
+Interdiction provisoire de fréquenter l'école
 1
-La commission d'école est un organe consultatif de la Direction. La direc tion de l'école peut également la consulter.
+Indépendamment de toute procédure disciplinaire, le directeur ou la directrice peut décider provisoirement et avec effet immédiat qu'un ou une élève
+ne peut pas pénétrer dans l'aire de l'école lorsque son bien, celui de ses camarades ou du personnel de l'école, leur sécurité ou le maintien d'un bon fonctionnement de l'école l'exigent.
 2
-La commission d'école veille à la bonne marche de l'école.
+L'interdiction provisoire ne peut pas durer plus de dix jours de classe.
+5 Enseignants et enseignantes
+Art. 46
+Fonction
+1
+Les enseignants et enseignantes sont chargés de la formation des élèves et
+secondent les parents dans leur responsabilité éducative. Ils accomplissent
+cette tâche sous la direction des autorités scolaires et en collaboration avec
+les parents.
+2
+Ils conduisent leur classe conformément aux principes et buts énoncés dans
+la présente loi, aux objectifs des plans d'études et aux descriptifs de fonction
+approuvés par le Conseil d'Etat.
 3
-Le détail des attributions de la commission d'école est fixé par le Conseil
-d'Etat.
-Art. 59
-
-Commission d'école – Conférence des présidents de commission d'école
-1
-Le conseiller d'Etat-Directeur ou le représentant qu'il désigne réunit les
-présidents de commission d'école en conférence.
-2
-La conférence est un organe consultatif de la Direction.
-Art. 60
-Direction de l'école
-1
-La direction de l'école est assumée par un directeur d'école.
-2
-Le directeur d'un collège est dénommé recteur.
-3
-…
+Ils collaborent entre eux, avec le conseil de direction et avec les services de
+conseil, participent activement à la vie et au développement de leur école et
+contribuent à y créer un bon climat.
+4
+A l'égard des élèves, ils respectent leur personne et s'abstiennent de tout acte
+discriminatoire et de toute forme de propagande.
 
 12
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
 
-Art. 61
-Directeurs – Statut
+Art. 47
+Statut et formation
 1
-Les directeurs d'école (ci-après: les directeurs) sont soumis à la législation
-sur le personnel de l'Etat.
+Les enseignants et enseignantes sont soumis à la législation sur le personnel
+de l'Etat dans la mesure où la présente loi ne fixe pas de prescriptions particulières.
 2
-La nomination des directeurs se fait pour une période de quatre ans à
-compter du 1er septembre de la première année de la période administrative
-générale de l'Etat.
+Ils doivent être titulaires du diplôme d'enseignement du degré secondaire
+supérieur reconnu par la Conférence suisse des directeurs cantonaux de l'instruction publique (ci-après: CDIP), qui les qualifie pour enseigner les
+branches qui leur sont attribuées. D'autres exigences découlant du droit supérieur demeurent réservées. La Direction peut prévoir des exceptions, en particulier pour les remplacements.
 3
-Les directeurs sont subordonnés au service chargé de l'enseignement secondaire du deuxième degré 3).
-Art. 62
-Directeurs – Attributions
+A titre exceptionnel, en cas de pénurie notamment, la Direction décide de la
+reconnaissance de formations ne correspondant pas aux conditions de l'alinéa
+2 et des droits et obligations que confère cette reconnaissance.
+Art. 48
+Autorisation d'enseigner
 1
-Le directeur d'école dirige l'école sur le plan pédagogique et sur le plan
-administratif et il en est responsable envers le service chargé de l'enseignement secondaire du deuxième degré.
+Lors de son engagement, l'enseignant ou l'enseignante est mis-e au bénéfice
+d'une autorisation d'enseigner. Le contrat d'engagement vaut autorisation
+d'enseigner.
 2
-Il a en particulier les attributions suivantes:
-a) il est responsable dans son école de l'instruction, notamment de l'ap plication des plans d'études, et de l'éducation;
-b) il donne son préavis sur l'engagement et la nomination des professeurs
-et des proviseurs;
-c) il attribue les leçons à chaque professeur;
-d) il désigne pour chaque classe un professeur de classe;
-e) il conseille les professeurs dans l'accomplissement de leurs tâches;
-f)
-il contrôle la qualité de l'enseignement et la bonne marche des classes;
-g) il assure la collaboration entre l'école et les parents;
-h) il prend les décisions que les règlements placent dans sa compétence.
+L'autorisation d'enseigner prend fin à l'échéance du contrat ou en cas de retrait, quelle que soit l'autorité qui a prononcé la mesure.
+Art. 49
+Retrait de l'autorisation d'enseigner
+1
+L'autorisation d'enseigner peut être retirée temporairement ou définitivement par la Direction lorsque l'enseignant ou l'enseignante a commis des
+actes graves incompatibles avec la fonction ou susceptibles de porter gravement atteinte à la sécurité ou à la considération de l'école ou lorsque l'enseignant ou l'enseignante n'est plus en mesure de remplir sa fonction en raison
+notamment de dépendances ou de troubles de la santé mentale.
+2
+L'autorisation d'enseigner ne peut être retirée qu'à la suite d'une procédure
+administrative conforme à la législation sur le personnel de l'Etat ou d'une démission résultant d'un motif mentionné à l'alinéa 1.
 3
-Le directeur d'école consacre une partie de son temps à l'enseignement.
+Le retrait de l'autorisation d'enseigner peut être communiqué à la CDIP, en
+vue d'une inscription sur la liste intercantonale des enseignants et enseignantes auxquels a été retiré le droit d'enseigner.
 4
-…
-Art. 63
-Directeurs – Collaborateurs administratifs
-1
-Les directeurs bénéficient, au besoin, des services de collaborateurs administratifs qui leur sont directement subordonnés.
-2
-Les collaborateurs administratifs sont soumis à la législation sur le personnel de l'Etat.
-Art. 64
-Directeurs – Collaboration entre les directeurs
-1
-Les directeurs forment une conférence.
-3)
-
-Actuellement: Service de l'enseignement secondaire du deuxième degré.
+La procédure d'inscription et de radiation, la voie de droit et l'accès à la liste
+sont réglés par l'Accord intercantonal sur la reconnaissance des diplômes de
+fin d'études.
 
 13
 
 412.0.1
 
-Enseignement secondaire supérieur – L
-2
+Enseignement secondaire supérieur - L
 
-La conférence sert à l'information réciproque des directeurs et à la coordi nation de leurs activités.
-3
-Les recteurs forment en outre une conférence spéciale pour la discussion
-des problèmes particuliers aux études gymnasiales.
-4
-Les conférences sont consultées dans les affaires importantes par la Direction, qui peut en outre les charger de travaux spéciaux. Le chef du service
-chargé de l'enseignement secondaire du deuxième degré prend part aux
-séances des conférences.
-Art. 65
-Proviseurs – Statut
+Art. 50
+Associations professionnelles
 1
-Les proviseurs sont soumis à la législation sur le personnel de l'Etat. Ils
-sont engagés sur le préavis de la direction de l'école et de la commission
-d'école.
-Art. 66
-Proviseurs – Attributions
-1
-Les proviseurs collaborent à la direction de l'école sous l'autorité et sous la
-responsabilité du directeur.
+Les associations professionnelles reconnues par le Conseil d'Etat sont
+consultées par la Direction dans les affaires scolaires importantes de portée
+générale et dans celles qui concernent le statut du corps enseignant. Elles sont
+également consultées sur les projets de lois ou de règlements qui présentent
+pour elles un intérêt particulier.
 2
-Ils consacrent une partie de leur temps à l'enseignement.
-3
-Le Conseil d'Etat fixe les attributions générales des proviseurs. Les attributions des proviseurs propres à chaque école sont fixées par la Direction.
-7
+Elles peuvent soumettre des propositions à la Direction.
+6
 
-Financement des écoles
+Organisation des écoles
 
-Art. 67
-Principe
+Art. 51
+Statut des écoles et de leur personnel
 1
-L'Etat supporte les frais d'investissement et les frais de fonctionnement des
-écoles du degré secondaire supérieur.
-Art. 68
-Ecolages et taxes
-1
-La fréquentation d'une école du degré secondaire supérieur est soumise à
-un écolage, sous réserve d'accords intercantonaux pour un élève dont les parents ne sont pas domiciliés dans le canton.
+Les écoles du degré secondaire supérieur sont des établissements d'Etat sans
+personnalité juridique.
 2
-Les prestations particulières de l'école et les examens finals font l'objet de
-taxes.
+Elles relèvent de la Direction.
 3
-Les écolages et les taxes sont à la charge des parents; ils sont fixés par le
-Conseil d'Etat et perçus par l'école.
+L'ensemble de leur personnel est soumis à la législation sur le personnel de
+l'Etat.
+Art. 52
+Autorités scolaires et organes
+1
+Chaque école du degré secondaire supérieur est pourvue des autorités scolaires et organes suivants:
+a) une commission d'école;
+b) un conseil de direction;
+c) un directeur ou une directrice;
+d) une conférence des enseignants et enseignantes;
+e) des conférences de branche.
+2
+Le Conseil d'Etat règle, sous réserve des dispositions qui suivent, le détail
+de l'organisation, le mode de travail et les compétences respectives des autorités scolaires et organes.
+Art. 53
+Commission d'école – Composition et fonctionnement
+1
+La commission d'école se compose d'un président ou d'une présidente et de
+six à dix membres avec voix délibérative nommés par la Direction. La commission doit comprendre des membres représentant les parents et, dans les
+écoles où l'enseignement est donné dans les deux langues officielles du canton, des membres représentant les deux communautés linguistiques.
+2
+Le ou la chef-fe du Service peut prendre part aux séances de la commission
+d'école avec voix consultative.
 
 14
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
 
-8
+Le directeur ou la directrice participe aux séances avec voix consultative. La
+commission d'école a la faculté de délibérer sans le directeur ou la directrice.
+Lorsqu'il est fait usage de cette faculté, les personnes représentant le corps
+enseignant et les élèves ne participent pas aux délibérations.
+4
+Une personne représentant le corps enseignant, désignée par la conférence
+des enseignants et enseignantes, participe aux séances avec voix consultative.
+Elle ne participe pas aux délibérations concernant le statut ou l'activité du
+personnel de l'école.
+5
+Une personne majeure représentant les élèves, désignée par le conseil des
+élèves, peut participer aux séances avec voix consultative à condition qu'un
+tel conseil existe à l'école. Elle ne participe pas aux délibérations concernant
+le statut ou l'activité du personnel de l'école.
+3
 
-Enseignement privé
-
-Art. 69
-Obligation d'annoncer
+Art. 54
+Commission d'école – Attributions
 1
-L'ouverture d'une école privée du degré secondaire supérieur doit être annoncée à la Direction.
+La commission d'école est un organe consultatif de la Direction. Le conseil
+de direction peut également la consulter.
 2
-L'école privée indique quelle formation elle offre et quels diplômes elle
-délivre.
-Art. 70
-Surveillance
+La commission d'école veille au bon fonctionnement de l'école et à son ancrage dans la société.
+3
+Le Conseil d'Etat fixe les attributions de la commission d'école.
+Art. 55
+
+Commission d'école – Conférence des présidents et présidentes
+de commissions d'école
 1
-La Direction exerce la haute surveillance sur les écoles privées.
+La Direction peut, si besoin est, instituer une conférence des présidents et
+présidentes de commissions d'école.
 2
-Elle peut interdire l'exploitation d'une école privée, en tout ou en partie,
-lorsque l'ordre public l'exige.
-Art. 71
-Subventions
+La conférence est un organe consultatif de la Direction.
+Art. 56
+Conseil de direction
 1
-L'Etat peut subventionner une école privée, notamment lorsque la forma tion dispensée par cette école n'est pas offerte par une école publique du
-canton ou lorsque l'Etat confie à une école privée la tâche de dispenser une
-formation.
+Le conseil de direction est un organe de coordination et de coopération
+composé du directeur ou de la directrice, des proviseur-e-s ainsi que de l'administrateur ou de l'administratrice.
+Art. 57
+Directeurs et directrices – Exigences et statut
+1
+Les directeurs et directrices doivent disposer d'un diplôme d'enseignement
+du degré secondaire supérieur reconnu par la CDIP, de plusieurs années d'expérience dans l'enseignement ainsi que d'une formation complémentaire appropriée.
 2
-La décision d'attribuer une subvention est prise par le Conseil d'Etat; elle
-peut être assortie de conditions et comprendre des charges particulières pour
-l'école, relatives notamment à son fonctionnement, à l'admission des élèves
-et à la surveillance de l'Etat.
-9
-
-Services auxiliaires
-
-Art. 72
-Orientation scolaire et professionnelle
-1
-Le service chargé de l'orientation scolaire et professionnelle 4) conseille
-les élèves et leurs parents, conformément à la législation spéciale.
-Art. 73
-Service de consultation psychologique
-1
-Un service de consultation psychologique est mis à la disposition des
-élèves, des parents et des enseignants.
-Art. 74
-
-…
-
-Art. 75
-Office du matériel scolaire
-1
-L'Office cantonal du matériel scolaire a pour but la fourniture de matériel
-scolaire et il peut participer à l'édition de manuels officiels.
-4)
-
-Actuellement: Service de l'orientation professionnelle et de la formation des adultes.
-
+La Direction les engage sur le préavis de la commission d'école.
+3
+Les directeurs et directrices sont subordonnés au Service.
+4
+Le directeur ou la directrice d'un collège est dénommé-e recteur ou rectrice.
 15
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
+
+Art. 58
+Directeurs et directrices – Attributions
+1
+Les directeurs et directrices sont responsables de la qualité et du développement, de l'organisation, du fonctionnement et de la gestion pédagogique et
+administrative de leur établissement, de la conduite du personnel ainsi que de
+la collaboration avec les partenaires de l'école auprès desquels ils représentent l'établissement.
+2
+Ils dirigent leur établissement conformément aux principes énoncés dans la
+présente loi et au descriptif de fonction approuvé par le Conseil d'Etat.
+3
+Ils portent une attention particulière à la qualité du climat régnant au sein de
+l'établissement et au bien-être des personnes qui y travaillent.
+4
+Ils rendent les décisions relevant de leur compétence conformément aux dispositions d'exécution.
+5
+Ils peuvent déléguer certaines tâches et attributions aux proviseur-e-s.
+6
+Ils peuvent affecter une partie de leur temps de travail à l'activité d'enseignement.
+Art. 59
+Proviseur–e–s – Exigences et engagement
+1
+Les proviseur-e-s doivent disposer d'un diplôme d'enseignement du degré
+secondaire supérieur reconnu par la CDIP, de plusieurs années d'expérience
+dans l'enseignement ainsi que d'une formation complémentaire appropriée.
+2
+Ils sont engagés par la Direction sur la proposition du directeur ou de la directrice et sur le préavis de la commission d'école.
+Art. 60
+Proviseur–e–s – Attributions
+1
+Les proviseur-e-s, qui sont subordonnés dans l'exécution de leurs attributions au directeur ou à la directrice, collaborent, sous la responsabilité de celui-ci ou de celle-ci, à la gestion pédagogique et administrative de l'école ainsi qu'à la conduite du corps enseignant.
+2
+Ils accomplissent leur fonction conformément aux principes énoncés dans la
+présente loi et au descriptif de fonction approuvé par le Conseil d'Etat. Ce
+dernier fixe leurs attributions générales.
+3
+Ils consacrent une partie de leur temps de travail à l'enseignement.
+Art. 61
+Administrateurs et administratrices
+1
+Les administrateurs et administratrices, qui sont subordonnés dans l'exécution de leurs attributions au directeur ou à la directrice, collaborent, sous la
+responsabilité de celui-ci ou de celle-ci, à la direction administrative de
+l'école.
+2
+Ils sont responsables de la conduite du personnel administratif et technique.
+16
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
+Art. 62
+Collaborateurs et collaboratrices administratifs et techniques
+1
+Les collaborateurs et collaboratrices administratifs et techniques soutiennent
+le conseil de direction dans la conduite et la gestion administrative et technique de l'école.
+2
+Ils sont directement subordonnés à l'administrateur ou à l'administratrice.
+Art. 63
+Collaboration entre les directeurs et directrices
+1
+Les directeurs et directrices forment la conférence des directeurs et directrices des écoles du degré secondaire supérieur.
+2
+La conférence sert notamment à la coordination et à l'échange d'informations entre les écoles du degré secondaire supérieur.
+3
+La Direction consulte la conférence dans des affaires importantes et décide
+de l'orientation stratégique et pédagogique avec sa collaboration; elle peut en
+outre lui confier des tâches spéciales.
+4
+Le Service participe aux séances de la conférence.
+5
+Le Conseil d'Etat fixe les attributions de la conférence.
+Art. 64
+Conférence des enseignants et enseignantes
+1
+La conférence des enseignants et enseignantes est un organe consultatif du
+conseil de direction, composé de tous les enseignants et de toutes les enseignantes de l'établissement.
+2
+Elle traite en particulier des questions pédagogiques ou en rapport avec le
+développement et l'organisation de l'école.
+3
+Elle peut soumettre des propositions au conseil de direction.
+4
+Elle désigne son représentant ou sa représentante au sein de la commission
+d'école.
+Art. 65
+Conférences de branche
+1
+Tous les enseignants et toutes les enseignantes d'une même branche au sein
+d'une école forment une conférence de branche.
+2
+La conférence est un organe consultatif du conseil de direction, traite notamment des questions didactiques et propose au directeur ou à la directrice
+les moyens d'enseignement autorisés.
+3
+Des conférences de branche peuvent être organisées au niveau cantonal.
+
+17
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
+7
+
+Financement des écoles
+
+Art. 66
+Principes
+1
+L'Etat supporte les frais d'investissement et les frais de fonctionnement des
+écoles du degré secondaire supérieur.
+Art. 67
+Ecolages et taxes
+1
+La fréquentation d'une école du degré secondaire supérieur est soumise à un
+écolage.
+2
+Un écolage plus élevé peut, dans le respect des accords intercantonaux, être
+prélevé pour les élèves dont les parents ne sont pas domiciliés dans le canton.
+3
+Des taxes peuvent être prélevées pour la procédure d'admission et d'examen.
+4
+Le Conseil d'Etat fixe le montant des écolages et des taxes.
+5
+Sont réservées les éventuelles dispositions du droit supérieur relatives à la
+gratuité.
+Art. 68
+Prise en charge des coûts par les élèves
+1
+Les élèves assument les coûts des moyens d'enseignement, du matériel scolaire et des effets personnels ainsi que ceux qui sont liés aux manifestations et
+excursions scolaires.
+2
+D'éventuels frais de déplacement pour se rendre à l'école et dépenses pour
+des repas sont également à leur charge.
+Art. 69
+Fréquentation d'une école hors du canton
+1
+L'Etat peut prendre en charge, en tout ou partie, l'écolage pour la fréquentation d'une école du degré secondaire supérieur hors du canton lorsque des circonstances particulières le justifient.
+2
+Les dispositions des accords intercantonaux demeurent réservées.
+8 Ecoles privées
+Art. 70
+Surveillance
+1
+L'ouverture d'une école privée du degré secondaire supérieur doit être annoncée à la Direction.
+2
+L'école privée indique quelles formations elle offre et quels certificats elle
+délivre.
+3
+
+La Direction exerce la haute surveillance sur les écoles privées.
+
+18
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
+Elle peut interdire l'exploitation d'une école privée, en tout ou partie,
+lorsque l'ordre public l'exige.
+4
+
+Art. 71
+Prise en charge des coûts de l'école privée
+1
+Les élèves assument les coûts d'une formation en école privée.
+Art. 72
+Subventions cantonales
+1
+L'Etat peut exceptionnellement subventionner une école privée établie dans
+le canton, lorsqu'une formation dispensée par cette école n'est pas offerte par
+une école publique du canton ou lorsque l'Etat confie à une école privée la
+tâche de dispenser une formation spécifique.
+2
+La décision d'attribuer une subvention est prise par le Conseil d'Etat; elle est
+assortie de conditions et comprend des charges particulières pour l'école privée, relatives notamment à son fonctionnement, à sa gestion administrative et
+financière, à la qualification de ses enseignants et enseignantes ainsi qu'à leur
+rémunération, à l'admission des élèves et à la surveillance de l'Etat.
+3
+Si l'Etat participe aux coûts d'une école privée, la Direction conclut avec les
+prestataires privés des conventions de prestations qui règlent l'offre de formation à fournir, les prescriptions qui y sont liées en matière de qualité ainsi que
+les rapports et contrôles nécessaires.
+9 Services de conseil
+Art. 73
+Orientation scolaire et professionnelle
+1
+Le service chargé de l'orientation scolaire et professionnelle 4) conseille les
+élèves et leurs parents, conformément à la législation spéciale.
+Art. 74
+Autres services de conseil
+1
+Les membres des établissements scolaires peuvent bénéficier d'autres services de conseil dont les modalités et les conditions sont fixées par le Conseil
+d'Etat.
+Art. 75
+Aumônerie
+1
+Les écoles du degré secondaire supérieur peuvent comprendre une aumônerie exercée par les Eglises reconnues et réglée avec elles par convention.
+
+4)
+
+Actuellement: Service de l'orientation professionnelle et de la formation des adultes.
+
+19
+
+412.0.1
+
+Enseignement secondaire supérieur - L
 
 10
 
 Voies de droit
 
 Art. 76
-
-Décisions relatives au statut des élèves – Décisions des professeurs et des proviseurs
+Forme des décisions
 1
-Toute décision d'un professeur ou d'un proviseur, qui affecte ou peut affecter le statut d'un élève, peut, dans les dix jours, faire l'objet d'une réclama tion écrite des parents ou de l'élève à la direction de l'école. L'élève mineur
-ne peut toutefois déposer lui-même une réclamation qu'avec l'accord de ses
-parents.
+Toute décision qui affecte ou peut affecter le statut d'un ou d'une élève est
+soumise à la forme écrite et doit indiquer la voie de droit.
 2
-…
-3
-La direction de l'école statue à bref délai.
-4
-Le Conseil d'Etat règle la procédure de réclamation.
+Le corps enseignant est informé des décisions relatives à ses élèves.
 Art. 77
 
-Décisions relatives au statut des élèves – Décisions des directeurs
+Décisions relatives au statut des élèves – Décisions des enseignants et enseignantes ou des proviseur–e–s
 1
-Toute décision d'un directeur d'école, qui affecte ou peut affecter le statut
-d'un élève, peut, dans les dix jours, faire l'objet d'un recours des parents ou
-de l'élève à la Direction. L'élève mineur ne peut toutefois recourir lui-même
-qu'avec l'accord de ses parents.
+Toute décision d'un enseignant ou d'une enseignante ou d'un ou d'une proviseur-e qui affecte ou peut affecter le statut d'un ou d'une élève peut, dans les
+dix jours, faire l'objet d'une réclamation écrite des parents ou de l'élève majeur-e au directeur ou à la directrice.
 2
-…
+Le directeur ou la directrice statue à bref délai.
 3
-…
-4
-…
+Le Conseil d'Etat règle la procédure de réclamation.
 Art. 78
+
+Décisions relatives au statut des élèves – Décisions des directeurs et directrices
+1
+Toute décision d'un directeur ou d'une directrice qui affecte ou peut affecter
+le statut d'un ou d'une élève peut, dans les dix jours, faire l'objet d'un recours
+écrit des parents ou de l'élève majeur-e à la Direction.
+2
+Sauf décision contraire de la Direction, le recours n'a pas d'effet suspensif.
+Art. 79
 Décisions relatives aux examens finals
 1
 Toute décision relative aux examens finals peut, dans les cinq jours, faire
-l'objet d'une réclamation à l'autorité qui décide de l'octroi du diplôme.
+l'objet d'une réclamation à l'autorité qui décide de l'octroi du certificat.
 2
-La décision sur réclamation peut faire l'objet, dans les 10 jours, d'un recours à la Direction.
-3
-…
-Art. 78a Décisions de la Direction
-1
-Les décisions de la Direction peuvent faire l'objet d'un recours au Tribunal
-cantonal.
-2
-…
-
-16
-
-412.0.1
-
-Enseignement secondaire supérieur – L
-
-Art. 79
-Indication des voies de droit
-1
-Toute décision écrite d'un professeur, d'un proviseur ou d'un directeur affectant le statut d'un élève et toute décision relative aux examens finals doit
-indiquer la voie et le délai de réclamation ou de recours.
+La décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours à la Direction.
 Art. 80
+Décisions de la Direction
+1
+Les décisions de la Direction peuvent, dans les trente jours, faire l'objet d'un
+recours au Tribunal cantonal.
+Art. 81
 Plainte des parents et des élèves
 1
-Lorsque la voie de la réclamation ou du recours n'est pas ouverte, les pa rents et l'élève peuvent porter plainte contre les actes ou les omissions d'un
-professeur, d'un proviseur ou d'un directeur qui les atteignent personnelle ment et gravement et qui violent des dispositions de la présente loi ou des
-règlements.
-2
-L'autorité de plainte statue sur le bien-fondé de la plainte et en informe le
-plaignant.
-3
-Les frais de procédure peuvent être mis à la charge de l'auteur d'une
-plainte téméraire ou abusive.
-4
-Le plaignant peut, dans les dix jours, recourir contre la décision qui dé clare la plainte irrecevable ou mal fondée ou qui met des frais de procédure
-à sa charge.
-5
-Le Conseil d'Etat désigne les autorités de plainte et règle la procédure.
-Art. 81
-Requêtes, plaintes et recours des professeurs
-1
-Les requêtes, plaintes et recours des professeurs sont réglés par la législation sur le statut du personnel de l'Etat.
-11
-
-Autorités scolaires cantonales
-
-Art. 82
-Conseil d'Etat
-1
-Le Conseil d'Etat exerce la haute surveillance sur l'enseignement secondaire supérieur.
-2
-Il exerce les compétences que lui confèrent la présente loi et les règle ments.
-3
-Il édicte les dispositions d'exécution nécessaires et peut déléguer à la Direction la compétence d'édicter des dispositions d'exécution dans des do maines particuliers.
-Art. 83
-Direction
-1
-La Direction 5) est responsable de l'enseignement secondaire supérieur; elle
-en favorise le développement.
-5)
-
-Actuellement: Direction de l'instruction publique, de la culture et du sport.
-
-17
+Lorsque la voie de la réclamation ou du recours n'est pas ouverte, les parents ou l'élève majeur-e peuvent porter plainte contre les actes ou les omissions d'un enseignant ou d'une enseignante, d'un ou d'une proviseur-e ou d'un
+directeur ou d'une directrice qui les atteignent personnellement et gravement
+et qui violent des dispositions de la présente loi ou des règlements.
+20
 
 412.0.1
 
-Enseignement secondaire supérieur – L
+Enseignement secondaire supérieur - L
+
+L'autorité de plainte statue sur le bien-fondé de la plainte et en informe le
+plaignant ou la plaignante.
+3
+Les frais de procédure peuvent être mis à la charge de l'auteur-e d'une
+plainte téméraire ou abusive.
+4
+Le plaignant ou la plaignante peut, dans les dix jours, recourir contre la décision qui déclare la plainte irrecevable ou mal fondée ou qui met des frais de
+procédure à sa charge.
+5
+Le Conseil d'Etat désigne les autorités de plainte et règle la procédure.
 2
 
-Elle veille à l'accomplissement par les écoles des tâches qui leur incombent en vertu de la présente loi et des règlements.
+Art. 82
+Décisions en matière de personnel
+1
+Les contestations relatives aux rapports de travail du personnel sont tranchées conformément à la législation sur le personnel de l'Etat.
+Art. 83
+Disposition pénale
+1
+La personne qui perturbe l'enseignement ou le bon fonctionnement de
+l'école, notamment en pénétrant sans droit dans le périmètre scolaire, est, sur
+plainte, punie d'une amende de 100 à 5000 francs prononcée par le préfet.
+2
+La décision du préfet est communiquée à la Direction lorsqu'elle est devenue définitive et exécutoire.
+11
+
+Autorités cantonales
+
+Art. 84
+Conseil d'Etat
+1
+Le Conseil d'Etat exerce la haute surveillance sur les écoles du degré secondaire supérieur.
+2
+Il exerce les compétences que lui confèrent la présente loi et les dispositions
+d'exécution y relatives.
 3
-Elle exerce en outre les compétences que la loi ou le règlement ne ré servent pas expressément à une autre autorité.
+Il édicte les dispositions d'exécution nécessaires. Il peut déléguer à la Direction la compétence d'édicter les dispositions d'exécution dans des domaines
+particuliers.
+4
+Il prend des mesures pour promouvoir la collaboration et la coordination sur
+le plan intercantonal.
+Art. 85
+Direction
+1
+La Direction est responsable de l'enseignement secondaire supérieur; elle
+s'assure de la qualité de la formation et favorise son développement en effectuant un monitorage continu et scientifiquement étayé de l'ensemble du système scolaire du degré secondaire supérieur.
+
+21
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
+Elle est responsable de la gestion générale des écoles du degré secondaire
+supérieur et définit l'orientation stratégique et pédagogique.
+3
+Elle veille à la continuité et à la cohérence des plans d'études ainsi qu'à une
+transition harmonieuse entre l'école obligatoire et les études tertiaires.
+4
+Elle est responsable, directement ou par l'intermédiaire des autorités scolaires, de la gestion du personnel.
+5
+Elle définit les besoins en infrastructures pour les écoles du degré secondaire supérieur.
+6
+Elle attache une attention particulière à la collaboration et à la coordination
+sur le plan intercantonal ainsi qu'aux rapports et à la compréhension entre les
+communautés linguistiques cantonales et nationales.
+7
+Elle exerce les compétences que le Conseil d'Etat lui attribue et qui ne sont
+pas expressément réservées à une autre autorité en vertu de la législation sur
+les écoles du degré secondaire supérieur.
+8
+Pour remplir ses tâches, la Direction dispose du Service.
+2
+
+22
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
 12
 
 Dispositions finales
 
-Art. 84
-Modification de la loi du 14 février 1951
+Art. 86
+Année scolaire administrative (art. 15)
 1
-La loi du 14 février 1951 sur l'enseignement secondaire est modifiée
-comme suit:
-...
-Art. 84a Disposition transitoire (art. 18 al. 1)
+Le contrat des enseignants et enseignantes engagés avant le 31 juillet 2016
+prend fin un 31 août.
+Art. 87
+Autorisation d'enseigner (art. 48)
 1
-Le contrat des enseignants engagés avant le 1 er août 2016 prend fin un 31
-août.
-Art. 85
-Exécution et entrée en vigueur
+Les enseignants et enseignantes engagés au moment de l'entrée en vigueur
+de la présente loi obtiennent d'office l'autorisation d'enseigner.
+Art. 88
+Abrogation
 1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi.
+La loi du 11 avril 1991 sur l'enseignement secondaire supérieur (RSF
+412.0.1) est abrogée.
+Art. 89
+Referendum et entrée en vigueur
+1
+La présente loi est soumise au referendum législatif. Elle n'est pas soumise
+au referendum financier.
 2
-Il fixe la date de son entrée en vigueur. 6)
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 5)
 
-6)
+5)
 
-Date d'entrée en vigueur: 1er septembre 1992 (ACE 20.08.1991).
+Date d'entrée en vigueur: 1er août 2019 (ACE 28.01.2019).
 
-18
+23
 
 412.0.1
 
-Enseignement secondaire supérieur – L
-
+Enseignement secondaire supérieur - L
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-11.04.1991
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-07.10.1992
-18.11.1994
-16.02.1996
-17.09.1998
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-04.10.1999
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
+11.12.2018
 
 Acte
-Art. 77
-Art. 78
-Art. 78a
-Art. 80
-Art. 68
-Art. 14
-Art. 38
-Art. 78a
-Art. 1
-Art. 2
-Art. 3
-Art. 11
-Art. 12
-Art. 13
-Art. 33
-Art. 37
-Art. 60
-Art. 61
-Art. 62
-Art. 74
-Art. 3
-Art. 18
-Art. 18
-Art. 20
-Art. 27
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 36
-Art. 38
-Art. 38
-Art. 46
-Art. 52
-Art. 54
-Art. 55
-Art. 57
-Art. 58
-Art. 59
-Art. 61
-Art. 61
-Art. 62
-Art. 64
-Art. 66
-Art. 69
-Art. 70
-Art. 72
-Art. 75
 
 Type de
 modification
 acte de base
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-19
 
 Entrée en
 vigueur
-01.09.1992
-01.09.1992
-01.09.1992
-01.09.1992
-01.09.1992
-01.09.1992
-01.09.1994
-10.06.1996
-01.01.1999
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.02.2000
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-
-Source (ROF depuis 2002)
-BL/AGS 1991 f 148 / d 148
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1992 f 399 / d 400
-BL/AGS 1994 f 574 / d 579
-BL/AGS 1996 f 116 / d 118
-BL/AGS 1998 f 462 / d 469
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-
-412.0.1
-
-Enseignement secondaire supérieur – L
-Adoption
-
-Elément touché
-
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-11.12.2002
-11.12.2002
-11.12.2002
-11.12.2002
-11.12.2002
-11.12.2002
-14.11.2007
-20.08.2008
-20.08.2008
-09.10.2008
-05.02.2016
-05.02.2016
-05.02.2016
-
-Art. 77
-Art. 78
-Art. 78a
-Art. 82
-Art. 83
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 61
-Art. 65
-Art. 78a
-Art. 3
-Art. 15
-Art. 76
-Art. 18
-Art. 38
-Art. 84a
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-
-Entrée en
-vigueur
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.07.2008
-01.07.2008
-01.01.2009
-01.08.2016
-01.08.2016
-01.08.2016
+01.08.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.09.1992
-01.02.2000
-01.02.2000
-01.02.2000
-01.01.2003
-01.07.2008
-01.02.2000
-01.02.2000
-01.02.2000
-01.09.1994
-01.07.2008
-01.01.2003
-01.01.2003
-01.08.2016
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.02.2000
-01.01.2003
-01.01.2003
-01.02.2000
-10.06.1996
-01.01.2003
+01.08.2019
 
 Source (ROF depuis 2002)
 
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_149
-2002_149
-2002_149
-2002_149
-2002_149
-2002_149
-2007_107 + 2008_001
-2008_091
-2008_091
-2008_118
-2016_016
-2016_017
-2016_016
+2018_121
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1
-Art. 2
-Art. 3
-Art. 3
-Art. 3
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 18
-Art. 18
-Art. 18
-Art. 20
-Art. 27
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 33
-Art. 36
-Art. 37
-Art. 38
-Art. 38
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Adoption
-11.04.1991
-04.10.1999
-04.10.1999
-04.10.1999
-14.11.2002
-20.08.2008
-04.10.1999
-04.10.1999
-04.10.1999
-18.11.1994
-20.08.2008
-14.11.2002
-14.11.2002
-05.02.2016
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-04.10.1999
-14.11.2002
-14.11.2002
-04.10.1999
-16.02.1996
-14.11.2002
+11.12.2018
 
-20
+24
 
-BL/AGS 1991 f 148 / d 148
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-2002_120
-2008_091
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1994 f 574 / d 579
-2008_091
-2002_120
-2002_120
-2016_016
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-BL/AGS 1999 f 350 / d 355
-2002_120
-2002_120
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1996 f 116 / d 118
-2002_120
-
-412.0.1
-
-Enseignement secondaire supérieur – L
-Elément touché
-Art. 38
-Art. 38
-Art. 46
-Art. 46
-Art. 47
-Art. 48
-Art. 49
-Art. 52
-Art. 54
-Art. 55
-Art. 57
-Art. 58
-Art. 59
-Art. 60
-Art. 61
-Art. 61
-Art. 61
-Art. 61
-Art. 62
-Art. 62
-Art. 64
-Art. 65
-Art. 66
-Art. 68
-Art. 69
-Art. 70
-Art. 72
-Art. 74
-Art. 75
-Art. 76
-Art. 77
-Art. 77
-Art. 78
-Art. 78
-Art. 78a
-Art. 78a
-Art. 78a
-Art. 78a
-Art. 80
-Art. 82
-Art. 83
-Art. 84a
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-
-Adoption
-14.11.2002
-05.02.2016
-14.11.2002
-11.12.2002
-11.12.2002
-11.12.2002
-11.12.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-04.10.1999
-04.10.1999
-14.11.2002
-14.11.2002
-11.12.2002
-04.10.1999
-14.11.2002
-14.11.2002
-11.12.2002
-14.11.2002
-07.10.1992
-14.11.2002
-14.11.2002
-14.11.2002
-04.10.1999
-14.11.2002
-09.10.2008
-25.09.1991
-14.11.2002
-25.09.1991
-14.11.2002
-25.09.1991
-17.09.1998
-14.11.2002
-14.11.2007
-25.09.1991
-14.11.2002
-14.11.2002
-05.02.2016
-
-21
-
-Entrée en
-vigueur
-01.01.2003
-01.08.2016
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.02.2000
-01.02.2000
-01.01.2003
-01.01.2003
-01.01.2003
-01.02.2000
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.09.1992
-01.01.2003
-01.01.2003
-01.01.2003
-01.02.2000
-01.01.2003
-01.01.2009
-01.09.1992
-01.01.2003
-01.09.1992
-01.01.2003
-01.09.1992
-01.01.1999
-01.01.2003
-01.01.2008
-01.09.1992
-01.01.2003
-01.01.2003
-01.08.2016
-
-Source (ROF depuis 2002)
-2002_120
-2016_017
-2002_120
-2002_149
-2002_149
-2002_149
-2002_149
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-BL/AGS 1999 f 350 / d 355
-BL/AGS 1999 f 350 / d 355
-2002_120
-2002_120
-2002_149
-BL/AGS 1999 f 350 / d 355
-2002_120
-2002_120
-2002_149
-2002_120
-BL/AGS 1992 f 399 / d 400
-2002_120
-2002_120
-2002_120
-BL/AGS 1999 f 350 / d 355
-2002_120
-2008_118
-BL/AGS 1991 f 448 / d 455
-2002_120
-BL/AGS 1991 f 448 / d 455
-2002_120
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 462 / d 469
-2002_120
-2007_107 + 2008_001
-BL/AGS 1991 f 448 / d 455
-2002_120
-2002_120
-2016_016
+2018_121
