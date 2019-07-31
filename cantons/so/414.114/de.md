@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.114"
 title: "Verordnung über die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2018-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.114/versions/4699/show_as_json"
+version: "2019-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.114/versions/4823/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16098"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die gymnasialen Maturitätsschulen\*
 
 (Gymnasiumsverordnung; GymV)
 
-Vom 30.06.1997 (Stand 01.08.2018)
+Vom 30.06.1997 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -122,7 +122,7 @@ beschliesst:
 - b)\* …
 - c) Informatik;
 - d) Sport;
-- e)\* Einführung in Wirtschaft und Recht.
+- e)\* Wirtschaft und Recht.
 
 <sup>2</sup> …\*
 
@@ -132,11 +132,11 @@ beschliesst:
 
 <sup>2</sup> In den zweisprachigen Maturitätslehrgängen wird der Unterricht in ausgewählten Fächern in der Immersionssprache erteilt.
 
-###### § 9 Lernen am Projekt und Blockunterricht
+###### § 9 Selbständiges Arbeiten, Interdisziplinarität und überfachliche Kompetenzen\*
 
-<sup>1</sup> Zur Förderung des selbständigen Arbeitens und für fächerübergreifende Projekte sieht die Stundentafel eine bestimmte Anzahl Lektionen vor. Diese als Lernen am Projekt bezeichneten Lektionen dürfen nicht einem einzelnen Fach zugeordnet werden.
+<sup>1</sup> Die Schüler und Schülerinnen entwickeln bis zum Abschluss des Bildungsgangs die Kompetenzen für die selbständige Organisation ihres Arbeits- und Lernprozesses, ihre interdisziplinäre Methodenkompetenz sowie die weiteren überfachlichen Kompetenzen.\*
 
-<sup>2</sup> Zur Förderung des interdisziplinären Lernens können Lektionen verschiedener Fächer zusammengefasst und für Blockunterricht verwendet werden.
+<sup>2</sup> Die Förderung der Selbständigkeit, des interdisziplinären Lernens und der überfachlichen Kompetenzen obliegt allen Fächern. Die zur Vermittlung geeigneten Gefässe werden durch die Schulleitung festgelegt.\*
 
 ###### § 10\* Freikurse
 
@@ -263,6 +263,10 @@ GS 94, 202
 | 03.06.2014 | 01.08.2015 | § 15 Abs. 1 | geändert | GS 2014, 25 |
 | 21.11.2017 | 01.08.2018 | § 5 Abs. 1, i) | geändert | GS 2017, 51 |
 | 21.11.2017 | 01.08.2018 | § 5 Abs. 1, j) | eingefügt | GS 2017, 51 |
+| 26.03.2019 | 01.08.2019 | § 8 Abs. 1, e) | geändert | GS 2019, 3 |
+| 26.03.2019 | 01.08.2019 | § 9 | Sachüberschrift geändert | GS 2019, 3 |
+| 26.03.2019 | 01.08.2019 | § 9 Abs. 1 | geändert | GS 2019, 3 |
+| 26.03.2019 | 01.08.2019 | § 9 Abs. 2 | geändert | GS 2019, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -293,8 +297,12 @@ GS 94, 202
 | § 8 Abs. 1, a) | 27.04.2010 | 01.08.2010 | geändert | - |
 | § 8 Abs. 1, b) | 11.04.2000 | 01.08.2000 | aufgehoben | - |
 | § 8 Abs. 1, e) | 06.05.2008 | 01.08.2008 | eingefügt | - |
+| § 8 Abs. 1, e) | 26.03.2019 | 01.08.2019 | geändert | GS 2019, 3 |
 | § 8 Abs. 2 | 11.04.2000 | 01.08.2000 | aufgehoben | - |
 | § 8<sup>bis</sup> | 02.04.2013 | 01.08.2013 | eingefügt | GS 2013, 10 |
+| § 9 | 26.03.2019 | 01.08.2019 | Sachüberschrift geändert | GS 2019, 3 |
+| § 9 Abs. 1 | 26.03.2019 | 01.08.2019 | geändert | GS 2019, 3 |
+| § 9 Abs. 2 | 26.03.2019 | 01.08.2019 | geändert | GS 2019, 3 |
 | § 10 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
 | § 10 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
 | § 12 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
