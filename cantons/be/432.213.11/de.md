@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über die Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/115656/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/202059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Beurteilung und Schullaufbahnentscheide in der Volksschule
 (DVBS)
-vom 06.03.2018 (Stand 01.08.2018)
+vom 06.03.2018 (Stand 01.08.2019)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 27 Absatz 1 Buchstaben c und d der Volksschulverordnung
@@ -24,7 +24,7 @@ vom 10. Januar 2013 (VSV)1),
 beschliesst:
 
 1. Allgemeines
-1.1 Beide Kantonsteile
+1.1 … *
 Art. 1
 Geltungsbereich
 1
@@ -41,7 +41,7 @@ Beurteilung
 Die Beurteilung ist
 a
 b
-c
+c*
 d
 
 förderorientiert,
@@ -66,7 +66,7 @@ BSG 432.211.1
 
 2
 
-Sie umfasst die fachlichen und die überfachlichen Kompetenzen.
+Sie umfasst die fachlichen und die überfachlichen Kompetenzen. *
 
 3
 
@@ -83,7 +83,7 @@ Die Lehrkräfte bestimmen die Lernziele ihres Unterrichts.
 Art. 6
 Selbstbeurteilung
 1
-Die Schülerinnen und Schüler beurteilen ihre fachlichen und ihre überfachlichen Kompetenzen regelmässig selbst.
+Die Schülerinnen und Schüler beurteilen ihre fachlichen und ihre überfachlichen Kompetenzen regelmässig selbst. *
 2
 
 Die Klassenlehrkraft sorgt dafür, dass die Selbstbeurteilungen mit der Schülerin oder dem Schüler besprochen werden.
@@ -126,7 +126,7 @@ BSG 170.711
 
 432.213.11
 
-1.2 Deutschsprachiger Kantonsteil
+1.2 … *
 Art. 9
 Schullaufbahn
 1
@@ -142,12 +142,13 @@ Schüler ins nächstfolgende Kindergarten- oder Schuljahr über. Vorbehalten
 bleiben die Absätze 4 und 5.
 4
 
-Am Ende des 2., 4., 5. und 6. Schuljahres auf der Primarstufe und am Ende
-des 7., 8. und 9. Schuljahres auf der Sekundarstufe I wird ein Beurteilungsbericht abgegeben und ein Entscheid über den Übertritt ins nächste Schuljahr gefällt.
+Am Ende des 2., 4., 5. und 6. Schuljahres auf der Primarstufe (4H, 6H, 7H
+und 8H) und am Ende des 7., 8. und 9. Schuljahres auf der Sekundarstufe I
+(9H, 10H und 11H) werden ein Beurteilungsbericht abgegeben und ein Entscheid über den Übertritt ins nächste Schuljahr gefällt. *
 5
 
 Im Weiteren werden Schullaufbahnentscheide gefällt, sobald es aufgrund der
-fachlichen oder überfachlichen Kompetenzen, aufgrund des Entwicklungsstandes oder aufgrund anderer Umstände angezeigt ist.
+fachlichen oder überfachlichen Kompetenzen, aufgrund des Entwicklungsstands oder aufgrund anderer Umstände angezeigt ist. *
 Art. 10
 Standortgespräch
 1
@@ -170,8 +171,7 @@ Beobachtungen zum Entwicklungsstand,
 c
 Informationen über den Lernprozess und die Leistungen in den fachlichen
 Kompetenzen und
-d
-Beobachtungen zu den überfachlichen Kompetenzen.
+d * Beobachtungen zu den überfachlichen Kompetenzen.
 4
 Grundlage des Gesprächs bilden die Beobachtungen der Lehrkräfte, die
 schulischen Arbeiten, die Selbstbeurteilungen der Schülerin oder des Schülers
@@ -179,7 +179,7 @@ sowie die Beobachtungen der Eltern.
 5
 
 Die Durchführung des Standortgesprächs und allfällige Absprachen werden
-schriftlich festgehalten.
+schriftlich festgehalten. *
 Art. 11
 Schullaufbahnentscheide
 1
@@ -197,133 +197,39 @@ c
 d
 e
 f
-g
-h
-i
+g*
 
 das Überspringen eines Schuljahres,
 das Wiederholen eines Schuljahres,
 die zweijährige Einschulung in der Regelklasse,
 die Zuweisung zu einer besonderen Klasse,
 die Rückführung aus einer besonderen Klasse in die Regelklasse,
-die Zuweisung zu einem Schultyp oder Niveaufach der Sekundarstufe I,
-das Verbleiben in einem Schultyp oder Niveaufach der Sekundarstufe I,
-den Wechsel in einen anderen Schultyp oder in ein anderes Niveaufach
+die Zuweisung zu einem Niveau oder einem Schultyp bzw. einer section
 der Sekundarstufe I,
+h * das Verbleiben in einem Niveau oder einem Schultyp bzw. einer section
+der Sekundarstufe I,
+i * den Wechsel in ein anderes Niveau oder einen anderen Schultyp bzw.
+eine andere section der Sekundarstufe I,
 k
 die Aufnahme in die weiterführenden Bildungsgänge gemäss der entsprechenden Gesetzgebung.
 2
 Die Schulleitung trifft die Schullaufbahnentscheide.
 
-1.3 Französischsprachiger Kantonsteil
-Art. 12
-Schullaufbahn
-1
-Die Schullaufbahn dauert in der Regel elf Jahre.
-2
+1.3 … *
+Art. 12–15 *
 
-In jedem Schuljahr wird ein Elterngespräch durchgeführt.
-
-3
-
-Am Ende des 2. Jahres des Kindergartens (2H), am Ende jedes Schuljahres
-auf der Primarstufe und am Ende jedes Semesters auf der Sekundarstufe I
-wird ein Standortbericht bzw. ein Beurteilungsbericht abgegeben und ein Entscheid über den Übertritt ins nächste Schuljahr oder Semester gefällt.
-4
-
-Wird eine Basisstufe oder ein Cycle élémentaire geführt, wird am Ende des 1.
-Schuljahres auf der Primarstufe (3H) kein Entscheid über den Übertritt ins
-nächste Schuljahr gefällt.
-5
-
-Im Weiteren werden Schullaufbahnentscheide gefällt, sobald es aufgrund der
-fachlichen Kompetenzen, des Arbeits- und Lernverhaltens oder aufgrund anderer Umstände angezeigt ist.
-Art. 13
-Elterngespräch
-1
-Die Klassenlehrkraft lädt die Eltern und in der Regel die Schülerin oder den
-Schüler einmal jährlich zum Elterngespräch ein.
-2
-
-Sie führt, allenfalls unter Einbezug weiterer Lehrkräfte, das Elterngespräch
-durch.
-3
-
-Das Gespräch dient der Information über die schulische Entwicklung und das
-Verhalten, insbesondere das Sozialverhalten, der Schülerin oder des Schülers.
-
-5
-
-432.213.11
-
-4
-
-Grundlage des Gesprächs bilden die Beobachtungen der Lehrkräfte, die
-Arbeiten und die Selbstbeurteilungen der Schülerin oder des Schülers sowie allenfalls der Standortbericht oder der Beurteilungsbericht.
-Art. 14
-Zeitpunkt des Elterngesprächs
-1
-Im Kindergarten und auf der Primarstufe findet das Elterngespräch in der
-zweiten Hälfte des ersten Semesters statt.
-2
-
-Auf der Sekundarstufe I ist der Zeitpunkt des Elterngesprächs für die Klassenlehrkraft frei wählbar.
-Art. 15
-Schullaufbahnentscheide
-1
-Schullaufbahnentscheide betreffen insbesondere:
-a
-b
-c
-d
-e
-f
-g
-h
-
-den Übertritt ins nächste Schuljahr oder Semester,
-das Überspringen eines Schuljahres,
-das Wiederholen eines Schuljahres,
-die zweijährige Einschulung in der Regelklasse,
-die Zuweisung zu einer besonderen Klasse,
-die Rückführung aus der besonderen Klasse in die Regelklasse,
-den Übertritt vom Kindergarten in die Primarstufe,
-den Übertritt von der Basisstufe oder dem Cycle élémentaire in das 3.
-Schuljahr auf der Primarstufe (5H),
-i
-die Zuweisung zu einem Schultyp oder Niveaufach der Sekundarstufe I,
-k
-das Verbleiben in einem Schultyp oder Niveaufach der Sekundarstufe,
-l
-den Wechsel in einen anderen Schultyp oder in ein anderes Niveaufach
-der Sekundarstufe I,
-m die Aufnahme in die weiterführenden Bildungsgänge gemäss der entsprechenden Gesetzgebung.
-2
-Die Schulleitung trifft die Schullaufbahnentscheide.
+…
 
 2 Standortbestimmung im Kindergarten
-2.1 Deutschsprachiger Kantonsteil
+2.1 … *
 Art. 16
 1
 Zur Standortbestimmung wird jährlich ein Standortgespräch durchgeführt.
 
-432.213.11
+2.2 … *
+Art. 17 *
 
-6
-
-2.2 Französischsprachiger Kantonsteil
-Art. 17
-1
-Zur Standortbestimmung wird jährlich ein Standortbericht erstellt. Im ersten
-Jahr des Kindergartens (1H) kann die Standortbestimmung mündlich im Rahmen des Elterngesprächs stattfinden.
-2
-
-Der Standortbericht bezieht sich auf die Fachbereiche sowie das Arbeits-,
-Lern- und Sozialverhalten.
-3
-
-Die Zuständigkeiten für den Standortbericht sowie die Einsicht und Rückgabe
-richten sich nach den Bestimmungen für den Beurteilungsbericht.
+…
 
 3 Beurteilung auf der Primarstufe und der Sekundarstufe I
 3.1 Beide Kantonsteile
@@ -333,12 +239,18 @@ Ziel der Beurteilung
 Die Beurteilung hat zum Ziel,
 a
 b
-c
 
 der Schülerin oder dem Schüler prozessbegleitende Rückmeldungen zu
 geben, um den Lernerfolg zu unterstützen (formativ),
 der Schülerin oder dem Schüler bilanzierende Rückmeldungen zu geben
 und damit eine Standortbestimmung zu machen (summativ),
+
+5
+
+432.213.11
+
+c
+
 die Schülerin oder den Schüler im Hinblick auf die weitere Schullaufbahn
 zu beurteilen (prognostisch).
 
@@ -354,23 +266,16 @@ Die Bewilligung von individuellen Lernzielen erfolgt gemäss der Verordnung
 vom 19. September 2007 über die besonderen Massnahmen in der Volksschule (BMV)1).
 2
 
-a
-b
-1)
-
 Es wird unterschieden zwischen
+
+a
+
 erweiterten individuellen Lernzielen für Schülerinnen und Schüler, die
 dauernd erheblich mehr erreichen, als die Lernziele verlangen, und
+b
 reduzierten individuellen Lernzielen für Schülerinnen und Schüler, welche
 die Lernziele fortgesetzt und in erheblichem Masse nicht erreichen.
-BSG 432.271.1
-
-7
-
-432.213.11
-
 3
-
 Für eine periodische Überprüfung der angeordneten Massnahmen ist die
 Schulleitung zuständig.
 Art. 21
@@ -393,6 +298,14 @@ auf Noten verzichtet werden.
 Für Schülerinnen und Schüler mit reduzierten individuellen Lernzielen gelten
 die Lernziele des besuchten Schuljahres als nicht erreicht.
 
+1)
+
+BSG 432.271.1
+
+432.213.11
+
+6
+
 3.2 Deutschsprachiger Kantonsteil
 Art. 22
 Beurteilungsformen
@@ -414,11 +327,6 @@ genügend,
 ungenügend.
 2
 Die Noten richten sich nach folgenden Kriterien:
-
-432.213.11
-
-8
-
 Note
 
 Erreichen der Lernziele des Unterrichts
@@ -457,6 +365,28 @@ betreffenden Zeitpunkt
 erwartet werden2), in
 allen Kompetenzbereichen
 
+1)
+
+2)
+
+am Ende des 2. und 6. Schuljahres auf der Primarstufe und am Ende des 9. Schuljahres auf der
+Sekundarstufe I gilt der Grundanspruch
+am Ende des 2. und 6. Schuljahres auf der Primarstufe und am Ende des 9. Schuljahres auf der
+Sekundarstufe I gilt der Grundanspruch
+
+7
+
+432.213.11
+
+Note
+
+Erreichen der Lernziele des Unterrichts
+
+Lösen von Aufgaben
+
+Erreichen von Kompetenzstufen gemäss
+Lehrplan
+
 4 genügend
 
 erreicht grundlegende
@@ -467,7 +397,7 @@ Grundansprüchen zureichend
 
 erreicht die Kompetenzstufen, die im
 betreffenden Zeitpunkt
-erwartet werden3), in
+erwartet werden1), in
 den meisten Kompetenzbereichen
 
 3 ungenügend
@@ -482,9 +412,40 @@ Grundansprüchen unzureichend
 
 erreicht die Kompetenzstufen, die im
 betreffenden Zeitpunkt
-erwartet werden4), in
+erwartet werden2), in
 mehreren Kompetenzbereichen nicht
 
+2 schwach
+
+erreicht grundlegende
+Lernziele in den meisten Kompetenzbereichen nicht
+
+löst nahezu keine Aufgaben mit Grundansprüchen
+
+erreicht die Kompetenzstufen, die im
+betreffenden Zeitpunkt
+erwartet werden3), in
+den meisten Kompetenzbereichen nicht
+
+1 sehr schwach
+
+erreicht grundlegende löst keine Aufgaben
+Lernziele in allen Kom- mit Grundansprüchen
+petenzbereichen nicht
+
+erreicht die Kompetenzstufen, die im
+betreffenden Zeitpunkt
+erwartet werden4), in
+allen Kompetenzbereichen nicht
+
+3
+
+Es werden ganze oder halbe Noten erteilt. 6 ist die höchste, 1 die tiefste Note.
+Noten unter 4 bezeichnen ungenügende Leistungen.
+Art. 24
+Beurteilungsbericht
+1
+Die Klassenlehrkraft verfasst unter Einbezug der übrigen an der Klasse unterrichtenden Lehrkräfte den Beurteilungsbericht.
 1)
 
 2)
@@ -502,101 +463,40 @@ Sekundarstufe I gilt der Grundanspruch
 am Ende des 2. und 6. Schuljahres auf der Primarstufe und am Ende des 9. Schuljahres auf der
 Sekundarstufe I gilt der Grundanspruch
 
-9
-
 432.213.11
-
-Note
-
-Erreichen der Lernziele des Unterrichts
-
-Lösen von Aufgaben
-
-Erreichen von Kompetenzstufen gemäss
-Lehrplan
-
-2 schwach
-
-erreicht grundlegende
-Lernziele in den meisten Kompetenzbereichen nicht
-
-löst nahezu keine Aufgaben mit Grundansprüchen
-
-erreicht die Kompetenzstufen, die im
-betreffenden Zeitpunkt
-erwartet werden1), in
-den meisten Kompetenzbereichen nicht
-
-1 sehr schwach
-
-erreicht grundlegende löst keine Aufgaben
-Lernziele in allen Kom- mit Grundansprüchen
-petenzbereichen nicht
-
-erreicht die Kompetenzstufen, die im
-betreffenden Zeitpunkt
-erwartet werden2), in
-allen Kompetenzbereichen nicht
-
-3
-
-Es werden ganze oder halbe Noten erteilt. 6 ist die höchste, 1 die tiefste Note.
-Noten unter 4 bezeichnen ungenügende Leistungen.
-Art. 24
-Beurteilungsbericht
-1
-Die Klassenlehrkraft verfasst unter Einbezug der übrigen an der Klasse unterrichtenden Lehrkräfte den Beurteilungsbericht.
 2
 
-a
-b
-c
-d
-e
-f
-g
-h
-
-1)
-
-2)
+8
 
 Der Beurteilungsbericht enthält die nötigen Angaben
+
+a*
+
 zur Anzahl der bisher besuchten Kindergarten- und Schuljahre und zum
-Pensum des besuchten Schuljahrs,
-zum besuchten Unterricht (Schultyp),
+Pensum des besuchten Schuljahres,
+b * zum besuchten Unterricht (Klassentyp),
+c
 gegebenenfalls zum Unterricht in heimatlicher Sprache und Kultur (HSK),
+d
 zum Standortgespräch,
-zur Beurteilung der fachlichen Kompetenzen in den obligatorischen Fächern bezogen auf das vergangene Schuljahr,
+e * zur Beurteilung der fachlichen Kompetenzen in den obligatorischen Fächern bezogen auf das vergangene Schuljahr (Ausnahmen: «Medien und
+Informatik» sowie «Ethik, Religionen, Gemeinschaft»),
+f
 zum fakultativen Unterricht,
+g
 gegebenenfalls zum zusätzlichen Bericht,
+h
 zum Schullaufbahnentscheid oder zu den Schullaufbahnentscheiden,
-
-am Ende des 2. und 6. Schuljahres auf der Primarstufe und am Ende des 9. Schuljahres auf der
-Sekundarstufe I gilt der Grundanspruch
-am Ende des 2. und 6. Schuljahres auf der Primarstufe und am Ende des 9. Schuljahres auf der
-Sekundarstufe I gilt der Grundanspruch
-
-432.213.11
-
-10
-
 i
-
 zu den Absenzen und Dispensationen gemäss Artikel 11 der Direktionsverordnung vom 16. März 2007 über Absenzen und Dispensationen in der
-Volksschule (DVAD)3).
+Volksschule (DVAD)1).
 3
 Im Beurteilungsbericht am Ende des 2. Schuljahres auf der Primarstufe werden die fachlichen Kompetenzen danach beurteilt, ob die Schülerin oder der
 Schüler dem Grundanspruch gemäss Lehrplan genügt oder nicht.
 4
 
 Im Beurteilungsbericht am Ende des 4., 5. und 6. Schuljahres auf der Primarstufe und des 7., 8. und 9. Schuljahres auf der Sekundarstufe I werden die
-fachlichen Kompetenzen im Sinne einer Gesamtbeurteilung mit Noten beurteilt
-(Ausnahme «Medien
-und Informatik» sowie
-«Ethik,
-Religionen,
-Gemeinschaft»).
+fachlichen Kompetenzen im Sinne einer Gesamtbeurteilung mit Noten beurteilt. *
 5
 
 Für Schülerinnen und Schüler, die mit individuellen Lernzielen unterrichtet
@@ -614,6 +514,15 @@ Art. 26
 Erhalt und Rückgabe des Beurteilungsberichts
 1
 Die Eltern sowie die Schülerin oder der Schüler bestätigen mit ihrer Unterschrift, dass sie den Beurteilungsbericht erhalten und eingesehen haben.
+
+1)
+
+BSG 432.213.12
+
+9
+
+432.213.11
+
 2
 
 Die Schülerin oder der Schüler gibt den Beurteilungsbericht zu Beginn des
@@ -623,19 +532,12 @@ folgenden Schuljahres der Klassenlehrkraft zurück.
 Art. 27
 Beurteilungsformen
 1
-Die fachlichen Kompetenzen werden in Textform und falls nötig mit Kommentaren und ab dem 3. Schuljahr auf der Primarstufe (5H) auch mit Noten beurteilt. Im Fach Deutsch wird im 3. Schuljahr (5H) mit Worten, ab dem 4. Schuljahr (6H) mit Noten beurteilt.
+Die fachlichen Kompetenzen werden in Textform und falls nötig mit Kommentaren und ab dem 3. Schuljahr auf der Primarstufe (5H) auch mit Noten beurteilt. Im Fach Deutsch wird im 3. Schuljahr auf der Primarstufe (5H) mit Worten,
+ab dem 4. Schuljahr (6H) mit Noten beurteilt. *
 2
 
-3)
-
-Das Arbeits-, Lern- und Sozialverhalten wird beurteilt.
-
-BSG 432.213.12
-
-11
-
-432.213.11
-
+Die überfachlichen Kompetenzen werden mit Prädikaten und falls nötig mit
+Kommentaren beurteilt. *
 Art. 28
 Kriterien
 1
@@ -651,74 +553,66 @@ Lernziele erreicht,
 Lernziele nur teilweise erreicht.
 2
 Die Noten richten sich nach folgenden Kriterien:
-6
+6*
 
 Die Schülerin oder der Schüler übertrifft die definierten Lernziele bei weitem und erfüllt deutlich mehr als die festgelegten Grundanforderungen.
-5
-Die Schülerin oder der Schüler übertrifft die definierten Lernziele und erfüllt mehr als die festgelegten Grundanforderungen.
-4
-Die Schülerin oder der Schüler erreicht die definierten Lernziele und erfüllt
+5 * Die Schülerin oder der Schüler übertrifft die definierten Lernziele und erfüllt mehr als die festgelegten Grundanforderungen.
+4 * Die Schülerin oder der Schüler erreicht die definierten Lernziele und erfüllt
 die Grundanforderungen.
-3
-Die Schülerin oder der Schüler erreicht die definierten Lernziele nur teilweise und erfüllt die Grundanforderungen knapp nicht.
-2
-Die Schülerin oder der Schüler erreicht die meisten der definierten Lernziele nicht und erfüllt die Grundanforderungen deutlich nicht.
-1
-Die Schülerin oder der Schüler erreicht praktisch keines der definierten
+3 * Die Schülerin oder der Schüler erreicht die definierten Lernziele nur teilweise und erfüllt die Grundanforderungen knapp nicht.
+2 * Die Schülerin oder der Schüler erreicht die meisten der definierten Lernziele nicht und erfüllt die Grundanforderungen deutlich nicht.
+1 * Die Schülerin oder der Schüler erreicht praktisch keines der definierten
 Lernziele und erfüllt die Grundanforderungen bei weitem nicht.
 3
 Es werden ganze oder halbe Noten erteilt. 6 ist die höchste, 1 die tiefste Note.
 Noten unter 4 bezeichnen ungenügende Leistungen.
+4
+
+Die Prädikate äussern sich zur Häufigkeit des gezeigten Verhaltens. *
+
+432.213.11
+
+10
+
 Art. 29
 Beurteilungsbericht
 1
 Die Klassenlehrkraft verfasst unter Einbezug der übrigen an der Klasse unterrichtenden Lehrkräfte den Beurteilungsbericht.
 2
 
-a
-b
-c
-d
-e
-f
-
 Der Beurteilungsbericht enthält die nötigen Angaben
+
+a
+
 zur Anzahl der bisher besuchten Kindergarten- und Schuljahre und zum
 Pensum des besuchten Schuljahres,
-zum besuchten Unterricht (Schultyp),
+b * zum besuchten Unterricht (Klassentyp),
+c
 gegebenenfalls zum Unterricht in heimatlicher Sprache und Kultur (HSK),
-zum Elterngespräch,
-auf der Primarstufe zur Beurteilung der fachlichen Kompetenzen in den
-obligatorischen Fächern sowie des Arbeits- und Lernverhaltens bezogen
-auf das vergangene Schuljahr,
-auf der Sekundarstufe I zur Beurteilung der fachlichen Kompetenzen in
-den obligatorischen Fächern sowie des Arbeits- und Lernverhaltens bezogen auf das vergangene Semester,
-
-432.213.11
-
-12
-
+d * zum Standortgespräch,
+e * zur Beurteilung der fachlichen Kompetenzen in den obligatorischen Fächern (Ausnahme: «Education numérique») sowie der überfachlichen
+Kompetenzen bezogen auf das vergangene Schuljahr,
+f* …
 g
-h
-i
-k
-
 zum fakultativen Unterricht,
+h
 gegebenenfalls zum zusätzlichen Bericht,
+i
 zum Schullaufbahnentscheid oder zu den Schullaufbahnentscheiden,
+k
 zu den Absenzen und Dispensationen gemäss Artikel 11 DVAD1).
 3
-Im Beurteilungsbericht am Ende des 1. und 2. Schuljahres auf der Primarstufe (3H und 4H) werden die fachlichen Kompetenzen in Textform und falls nötig
-mit Kommentaren beurteilt.
+Im Beurteilungsbericht am Ende des 2. Schuljahres auf der Primarstufe (4H)
+werden die fachlichen Kompetenzen in Textform und falls nötig mit Kommentaren beurteilt. *
 4
 
-Im Beurteilungsbericht am Ende der weiteren Schuljahre auf der Primarstufe
-und der Semester auf der Sekundarstufe I werden die fachlichen Kompetenzen
-im Sinne einer Gesamtbeurteilung mit Noten beurteilt. Am Ende des 3. Schuljahres auf der Primarstufe (5H) wird das Fach Deutsch mit Textformen beurteilt.
+Im Beurteilungsbericht am Ende des 4., 5. und 6. Schuljahres auf der Primarstufe (6H, 7H und 8H) und am Ende jedes Schuljahres auf der Sekundarstufe I
+werden die fachlichen Kompetenzen im Sinne einer Gesamtbeurteilung mit
+Noten beurteilt. *
 5
 
-Das Arbeits- und Lernverhalten wird in den obligatorischen Fächern fächerübergreifend in den Bereichen Motivation, Sorgfalt und Zusammenarbeit nach
-der Häufigkeit des gezeigten Verhaltens beurteilt. Weicht die Beurteilung in einem Fach oder Teilgebiet davon deutlich ab, wird dies vermerkt.
+In jedem Beurteilungsbericht werden die überfachlichen Kompetenzen fächerübergreifend mit Prädikaten und falls nötig mit Kommentaren beurteilt. Weichen die überfachlichen Kompetenzen in einem Fach oder Teilgebiet deutlich
+von den anderen Fächern oder Teilgebieten ab, wird dies im Beurteilungsbericht vermerkt. *
 6
 
 Für Schülerinnen und Schüler, die mit individuellen Lernzielen unterrichtet
@@ -726,6 +620,15 @@ werden, wird ein zusätzlicher Bericht ausgestellt.
 7
 
 Die Schulleitung beschliesst den Beurteilungsbericht auf Antrag der Klassenlehrkraft.
+
+1)
+
+BSG 432.213.12
+
+11
+
+432.213.11
+
 Art. 30
 Zuständigkeit für den Beurteilungsbericht bei Schulwechsel
 1
@@ -745,15 +648,6 @@ folgenden Schuljahres bzw. Semesters der Klassenlehrkraft zurück.
 Art. 32
 1
 Grundsätzlich treten Schülerinnen und Schüler ins folgende Schuljahr über.
-
-1)
-
-BSG 432.213.12
-
-13
-
-432.213.11
-
 2
 
 Erreicht die Schülerin oder der Schüler in der Mehrheit der obligatorischen
@@ -761,25 +655,31 @@ Fächer keine genügende Leistung und ist eine Zuweisung zu einer besonderen
 Klasse nicht angezeigt, wiederholt sie oder er das Schuljahr. Die Schulleitung
 kann den Übertritt ins nächste Schuljahr dennoch bewilligen, sofern
 a
-b
+b*
 
 im deutschsprachigen Kantonsteil: die begründete Annahme besteht,
 dass die Schülerin oder der Schüler den Anforderungen des nächsten
 Schuljahres zu genügen vermag,
-im französischsprachigen Kantonsteil: das Arbeits- und Lernverhalten der
-Schülerin oder des Schülers insgesamt dies rechtfertigen.
+im französischsprachigen Kantonsteil: die überfachlichen Kompetenzen
+der Schülerin oder des Schülers dies rechtfertigen.
 
 5 Übertritt in die Sekundarstufe I
 5.1 Beide Kantonsteile
 Art. 33
 Ziel des Übertrittverfahrens
 1
-Ziel des Übertrittverfahrens ist es, Schülerinnen und Schüler entsprechend ihren Fähigkeiten und ihrer mutmasslichen Entwicklung demjenigen Schultyp
-und gegebenenfalls denjenigen Niveaufächern der Sekundarstufe I zuzuweisen, in denen sie am besten gefördert werden.
+Ziel des Übertrittverfahrens ist es, Schülerinnen und Schüler entsprechend ihren Fähigkeiten und ihrer mutmasslichen Entwicklung demjenigen Niveau oder
+demjenigen Schultyp bzw. derjenigen section der Sekundarstufe I zuzuweisen,
+in denen sie am besten gefördert werden. *
 Art. 34
 Abweichungen
 1
 Die Schulleitung kann von den Vorschriften zum Übertrittsverfahren abweichen, wenn wichtige Gründe vorliegen und die Eltern einverstanden sind.
+
+432.213.11
+
+12
+
 Art. 35
 Einzubeziehende Schülerinnen und Schüler
 1
@@ -794,17 +694,13 @@ im ersten Semester über die Leistungen der Schülerinnen und Schüler.
 
 Diese Orientierung richtet sich nach den Kriterien des Übertrittberichts.
 
-5.2 Deuschsprachiger Kantonsteil
+5.2 Deutschsprachiger Kantonsteil *
 Art. 37
 Übertrittsbericht
 1
 Die Klassenlehrkraft verfasst unter Einbezug der übrigen an der Klasse unterrichtenden Lehrkräfte am Ende des ersten Semesters des 6. Schuljahres auf
 der Primarstufe den Übertrittsbericht.
-
-432.213.11
 2
-
-14
 
 Der Übertrittsbericht enthält die nötigen Angaben
 
@@ -834,11 +730,15 @@ oder des Schülers
 1
 Aufgrund des Beurteilungsberichts am Ende des 5. Schuljahres auf der Primarstufe sowie aufgrund des Übertrittsberichts schätzt die Klassenlehrkraft die
 mutmassliche Entwicklung der Schülerin oder des Schülers ein und weist sie
-oder ihn dem Schultyp und gegebenenfalls den Niveaufächern der Sekundarstufe I zu.
+oder ihn dem Schultyp und gegebenenfalls dem jeweiligen Niveau in den Fächern Deutsch, Französisch und Mathematik zu. *
 2
 
 Die Schülerin oder der Schüler ergänzt diese Einschätzung mit ihrer oder seiner eignen.
+
+13
 3
+
+432.213.11
 
 Die Klassenlehrkraft erstellt ein entsprechendes Übertrittsprotokoll.
 
@@ -858,11 +758,6 @@ Schülers selbst.
 2
 Die Eltern ergänzen das Übertrittsprotokoll mit der Zuweisung der Schülerin
 oder des Schülers aus ihrer Sicht.
-
-15
-
-432.213.11
-
 Art. 40
 Übertrittsgespräch und Kriterien für den Zuweisungsantrag
 1
@@ -875,7 +770,7 @@ Das Übertrittsgespräch kann das Standortgespräch im 6. Schuljahr ersetzen.
 3
 
 Ziel des Übertrittsgespräch ist es, zu einem gemeinsamen Zuweisungsantrag
-zu einem Schultyp der Sekundarstufe I zu gelangen.
+zu einem Schultyp der Sekundarstufe I zu gelangen. *
 4
 
 Der Zuweisungsantrag erfolgt aufgrund der Einschätzung der mutmasslichen
@@ -904,6 +799,11 @@ Kein gemeinsamer Zuweisungsantrag
 1
 Kommt kein gemeinsamer Zuweisungsantrag zustande, können die Eltern ihr
 Kind bis spätestens am 20. Februar bei der Schulleitung zu einer Kontrollprüfung anmelden.
+
+432.213.11
+
+14
+
 2
 
 Verzichten die Eltern auf die Kontrollprüfung, leitet die Klassenlehrkraft das
@@ -916,10 +816,6 @@ des Schülers in den Fächern Deutsch, Französisch und Mathematik beurteilt.
 2
 
 Das Ergebnis der Kontrollprüfung ist massgebend für den Übertrittsentscheid.
-
-432.213.11
-
-16
 
 Art. 44
 
@@ -939,10 +835,10 @@ Die Zuweisung in das Realschul-, das Sekundarschul- oder das spezielle Sekundars
 
 Wer in mindestens zwei der Fächer Deutsch, Französisch oder Mathematik
 dem Sekundarschul- oder dem speziellen Sekundarschulniveau zugewiesen
-ist, gilt als Schülerin oder Schüler des entsprechenden Schultyps.
+ist, gilt als Schülerin oder Schüler des entsprechenden Schultyps. *
 3
 
-Der Übertritt erfolgt in den Realschultyp oder den Sekundarschultyp.
+Der Übertritt erfolgt in den Realschultyp oder den Sekundarschultyp. *
 
 4
 
@@ -957,42 +853,41 @@ in den übrigen Fällen bis Ende März.
 Art. 46
 Übertrittsbericht
 1
-Die Klassenlehrkraft verfasst unter Einbezug der übrigen an der Klasse unterrichtenden Lehrkräfte den Übertrittsbericht.
+Die Klassenlehrkraft verfasst unter Einbezug der übrigen an der Klasse unterrichtenden Lehrkräfte den Übertrittsbericht am Ende des ersten Semesters des
+6. Schuljahres auf der Primarstufe (8H) . *
+
+15
 2
 
-a
+432.213.11
 
 Der Übertrittsbericht enthält die nötigen Angaben
+
+a
 
 zur Anzahl der bisher besuchten Kindergarten- und Schuljahre und zum
 Pensum des besuchten Schuljahres,
 b
 zur Beurteilung der fachlichen Kompetenzen in den Fächern Französisch,
 Deutsch und Mathematik bezogen auf das vergangene Semester,
-c
-zur Beurteilung des Arbeits- und Lernverhaltens in allen Fächern,
+c * zur Beurteilung der überfachlichen Kompetenzen bezogen auf das vergangene Semester,
 d
 gegebenenfalls zum zusätzlichen Bericht bei besonderen Umständen.
 3
 Die fachlichen Kompetenzen werden in Textform «Lernziele bei weitem übertroffen», «Lernziele übertroffen», «Lernziele erreicht», «Lernziele nur teilweise
 erreicht» beurteilt, wobei die Kriterien für Noten (Art. 28 Abs. 2) massgebend
 sind.
-
-17
-
-432.213.11
-
 4
 
-Das Arbeits- und Lernverhalten wird in den Bereichen Motivation, Sorgfalt und
-Zusammenarbeit nach der Häufigkeit des gezeigten Verhaltens beurteilt.
+Die überfachlichen Kompetenzen werden fächerübergreifend nach der Häufigkeit des gezeigten Verhaltens mit Prädikaten beurteilt. *
 Art. 47
 Übertrittsprotokoll: Einschätzung der Lehrkräfte
 1
 Aufgrund der Beurteilung im Übertrittsbericht schätzt die Klassenlehrkraft die
 mutmassliche Entwicklung der Schülerin oder des Schülers ein und weist sie
-oder ihn provisorisch dem Schultyp und den Niveaufächern der Sekundarstufe
-I zu.
+oder ihn provisorisch dem jeweiligen Niveau in den Fächern Französisch,
+Deutsch und Mathematik und der entsprechenden section der Sekundarstufe I
+zu. *
 2
 
 Sie erstellt ein entsprechendes Übertrittsprotokoll.
@@ -1018,10 +913,19 @@ Art. 49
 1
 Vor Mitte Februar des 6. Schuljahres auf der Primarstufe (8H) führt die Klassenlehrkraft, allenfalls unter Einbezug weiterer Lehrkräfte, mit den Eltern und
 der Schülerin oder dem Schüler ein Übertrittsgespräch durch.
+
+432.213.11
+
+16
+
+1a
+
+Das Übertrittsgespräch kann das Standortgespräch im 6. Schuljahr auf der
+Primarstufe (8H) ersetzen. *
 2
 
-Ziel des Übertrittsgespräch ist es, über die provisorische Zuweisung zu einem
-Schultyp der Sekundarstufe I zu informieren.
+Ziel des Übertrittsgesprächs ist es, über die provisorische Zuweisung zu einer
+section der Sekundarstufe I zu informieren. *
 3
 
 Die provisorische Zuweisung erfolgt aufgrund der Einschätzung der mutmasslichen Entwicklung der Schülerin oder des Schülers.
@@ -1032,11 +936,6 @@ durch die Klassenlehrkraft (Art. 48 Abs. 1).
 5
 
 Die provisorische Zuweisung ist den Eltern bis Ende Februar schriftlich zukommen zu lassen. Gegen diese provisorische Zuweisung kann nicht Beschwerde erhoben werden.
-
-432.213.11
-
-18
-
 Art. 50
 Probesemester
 1
@@ -1053,7 +952,7 @@ je in das Niveau C («exigences élémentaires»), in das Niveau B («exigences
 moyennes») oder in das Niveau A («exigences élevées»).
 2
 
-Die Zuweisung zur Section erfolgt gemäss Artikel 60.
+Die Zuweisung zur section erfolgt gemäss Artikel 60. *
 
 3
 
@@ -1065,78 +964,80 @@ Art. 52
 Wiederholen mit Schultypwechsel im 7. Schuljahr
 1
 Schülerinnen und Schüler des Realschultyps können das 7. Schuljahr im Sekundarschultyp wiederholen, wenn die begründete Annahme besteht, dass sie
-den erhöhten Anforderungen zu genügen vermögen.
+den erhöhten Anforderungen zu genügen vermögen. *
+
+17
+
+432.213.11
+
 2
 
 Wird die Schülerin oder der Schüler dem Sekundarschultyp zugewiesen, so
 besucht sie oder er in dem zu wiederholenden Schuljahr den Unterricht in allen
-Fächern auf dem Sekundarschulniveau.
+Fächern auf dem Sekundarschulniveau. *
 3
 
-Für den Übertritt am Ende des wiederholten Schuljahres gelten die ordentlichen Promotionsbestimmungen im Sekundarschultyp.
+Für den Übertritt am Ende des wiederholten Schuljahres gelten die ordentlichen Promotionsbestimmungen im Sekundarschultyp. *
 4
 
 Ist ein Verbleib im Sekundarschultyp am Ende des wiederholten Schuljahres
-nicht möglich, wechselt die Schülerin oder der Schüler ins 8. Schuljahr des Realschultyps.
-
-19
-
-432.213.11
-
+nicht möglich, wechselt die Schülerin oder der Schüler ins 8. Schuljahr des Realschultyps. *
 Art. 53
-Promotionen im Sekundarschultyp
+Promotionen im Sekundarschultyp *
 1
 Eine Schülerin oder ein Schüler des Sekundarschul- oder des speziellen Sekundarschultyps wird promoviert und tritt in das nächste Schuljahr des gleichen
 Schultyps über, wenn im Beurteilungsbericht höchstens drei ungenügende
 Noten vorliegen. In den Fächern Deutsch, Französisch und Mathematik darf
-höchstens eine ungenügende Note vorliegen.
+höchstens eine ungenügende Note vorliegen. *
 2
 
 Erfüllt eine Schülerin oder ein Schüler diese Bedingungen nicht, wechselt sie
 oder er in den tieferen Schultyp oder wiederholt das letzte Schuljahr desselben
-Schultyps.
+Schultyps. *
 Art. 54
-Promotionen im Realschultyp
+Promotionen im Realschultyp *
 1
 Eine Schülerin oder ein Schüler des Realschultyps wird promoviert und tritt in
 das nächste Schuljahr über, wenn im Beurteilungsbericht die Mehrheit der
-Noten genügend ist.
+Noten genügend ist. *
 2
 
 Erfüllt eine Schülerin oder ein Schüler diese Bedingungen nicht, wiederholt
-sie oder er das letzte Schuljahr desselben Schultyps.
+sie oder er das letzte Schuljahr desselben Schultyps. *
 Art. 55
-Wechsel in einen höheren Schultyp
+Wechsel in einen höheren Schultyp *
 1
 Eine Schülerin oder ein Schüler wechselt in den nächsthöheren Schultyp,
-wenn die begründete Annahme besteht, dass sie oder er den erhöhten Anforderungen zu genügen vermag.
+wenn die begründete Annahme besteht, dass sie oder er den erhöhten Anforderungen zu genügen vermag. *
 Art. 56
 
-Niveau- und Schultypwechsel in Schulen mit Zusammenarbeitsformen
+Niveau- und Schultypwechsel in Schulen mit Zusammenarbeitsformen *
 1
 Erreicht die Schülerin oder der Schüler am Ende des Schuljahres in einem
 der Fächer Deutsch, Französisch oder Mathematik keine genügende Note,
 wechselt sie oder er im betreffenden Fach
 a
-b
 
 vom speziellen Sekundarschulniveau in das Sekundarschulniveau oder
+
+432.213.11
+
+18
+
+b
+
 vom Sekundarschulniveau in das Realschulniveau.
-2
 Wer in mindestens zwei der Fächer Deutsch, Französisch oder Mathematik
 dem Sekundarschul- bzw. speziellen Sekundarschulniveau zugewiesen ist und
 die Bedingungen von Artikel 53 Absatz 1 erfüllt, gilt als Schülerin oder Schüler
-des entsprechenden Schultyps.
+des entsprechenden Schultyps. *
+2
+
 3
 
 Eine Schülerin oder ein Schüler wechselt in das nächsthöhere Niveau eines
 Fachs, wenn die begründete Annahme besteht, dass sie oder er den erhöhten
 Anforderungen zu genügen vermag.
-
-432.213.11
-
-20
-
 Art. 57
 Besondere Fälle
 1
@@ -1149,9 +1050,9 @@ Die Aufnahme in die weiterführenden Bildungsgänge richtet sich nach der entspr
 
 6.2 Französischsprachiger Kantonsteil
 Art. 59
-Schultyp
+Sections *
 1
-Die Sekundarstufe I besteht aus drei verschiedenen Schultypen:
+Die Sekundarstufe I besteht aus drei verschiedenen sections: *
 a
 b
 c
@@ -1161,7 +1062,7 @@ section m = section moderne,
 section g = section générale.
 
 Art. 60
-Zuweisung zu den Niveaus und Schultypen
+Zuweisung zu den Niveaus und sections *
 1
 Die Schülerinnen und Schüler werden in den Niveaufächern Französisch,
 Deutsch und Mathematik je dem Niveau A, B oder C zugewiesen.
@@ -1177,54 +1078,62 @@ zur section m, wenn sie oder er in mindestens zwei Niveaufächern dem
 Niveau B zugewiesen ist,
 zur section g, wenn sie oder er in mindestens zwei Niveaufächern dem Niveau C zugewiesen ist.
 
+19
+
+432.213.11
+
 Art. 61
-Wechsel der Niveaus
+Promotion und Niveauwechsel *
 1
-Grundsätzlich treten Schülerinnen und Schüler in das folgende Semester mit
-dem gleichen Niveau pro Niveaufach über.
+Grundsätzlich werden Schülerinnen und Schüler promoviert und treten in
+das folgende Schuljahr mit dem gleichen Niveau pro Niveaufach über. *
 2
 
 Eine Schülerin oder ein Schüler wechselt in das nächsthöhere Niveau pro Niveaufach, wenn die begründete Annahme besteht, dass sie oder er den erhöhten Anforderungen zu genügen vermag.
 3
 
-Er oder sie wechselt in das nächsttiefere Niveau pro Niveaufach, wenn sie
-oder er in einem Semester keine genügende Note erreicht.
-
-21
-
-432.213.11
-
+Sie oder er wechselt in das nächsttiefere Niveau pro Niveaufach, wenn sie
+oder er am Ende des Schuljahres den Anforderungen des jeweiligen Niveaus
+nicht genügt. *
 Art. 62
-Wechsel des Schultyps
+Promotion und Wechsel der section *
 1
-Grundsätzlich treten Schülerinnen und Schüler in das folgende Semester der
-gleichen section über.
+Grundsätzlich treten Schülerinnen und Schüler in das folgende Schuljahr der
+gleichen section über. *
 2
 
 Eine Schülerin oder ein Schüler wechselt in die nächsthöhere section, wenn
 sie oder er in den Niveaufächern die Anforderungen der nächsthöheren section
-erreicht und während des folgenden Semesters erfüllt.
+erreicht und *
+a*
+
+für den Wechsel in die section p nicht mehr als eine ungenügende Note in
+den übrigen obligatorischen Fächern hat oder
+b * für den Wechsel in die section m nicht mehr als zwei ungenügende Noten
+in den übrigen obligatorischen Fächern hat.
 3
-
 Eine Schülerin oder ein Schüler wechselt in die nächsttiefere section, wenn
-sie oder er die folgenden Anforderungen während zwei aufeinander folgenden
-Semestern nicht erfüllt:
-a
+sie oder er die folgenden Anforderungen am Ende des Schuljahres nicht erfüllt: *
+a*
 
-section p: mindestens zwei Niveaus A, kein Niveau C und in den übrigen
-obligatorischen Fächern höchstens in einem Fach eine ungenügende
-Note,
-b
-section m: mindestens zwei Niveaus B und in den übrigen obligatorischen
-Fächern höchstens in zwei Fächern eine ungenügende Note.
+section p: mindestens zwei Niveaus A, kein Niveau C in den Niveaufächern und in den übrigen obligatorischen Fächern höchstens in einem
+Fach eine ungenügende Note,
+b * section m: mindestens zwei Niveaus B in den Niveaufächern und in den
+übrigen obligatorischen Fächern höchstens in zwei Fächern eine ungenügende Note.
 4
 Anstelle eines Wechsels in die nächsttiefere section gemäss Absatz 3 kann
-eine Schülerin oder ein Schüler die letzten zwei Semester im bisherigen Niveau und der bisherigen section wiederholen.
+eine Schülerin oder ein Schüler das Schuljahr im bisherigen Niveau und der
+bisherigen section wiederholen. *
 5
 
-Eine Schülerin oder ein Schüler der section g wiederholt die letzten zwei Semester, wenn sie oder er die folgenden Anforderungen während zwei aufeinander folgenden Semestern nicht erfüllt: zwei Niveaus C mit je mindestens der
-Note 4 und in den übrigen obligatorischen Fächern höchstens in vier Fächern
-eine ungenügende Note.
+Eine Schülerin oder ein Schüler der section g wiederholt das Schuljahr, wenn
+sie oder er die folgenden Anforderungen nicht erfüllt: zwei Niveaus C mit je
+mindestens der Note 4 in den Niveaufächern und in den übrigen obligatorischen Fächern höchstens in vier Fächern eine ungenügende Note. *
+
+432.213.11
+
+20
+
 Art. 63
 Besondere Fälle
 1
@@ -1242,15 +1151,9 @@ Diese Direktionsverordnung ist anwendbar
 a
 
 im Kindergarten, in der Primarstufe und im 7. Schuljahr auf der Sekundarstufe I (9H): ab dem 1. August 2018,
-
-432.213.11
-
-22
-
 b
-c
-
 im 8. Schuljahr auf der Sekundarstufe I (10H): ab dem 1. August 2019,
+c
 im 9. Schuljahr auf der Sekundarstufe I (11H): ab dem 1. August 2020.
 2
 Das bisherige Recht ist anwendbar:
@@ -1271,22 +1174,15 @@ Folgende Erlasse werden geändert:
 3.
 
 Direktionsverordnung vom 20. Oktober 2014 über die Verwaltung und Archivierung der Unterlagen von öffentlich-rechtlichen Körperschaften nach
-Gemeindegesetz und deren Anstalten (ArchDV Gemeinden) 1),
-Direktionsverordnung vom 30. August 2008 über die besonderen Massnahmen im Kindergarten und in der Volksschule (BMDV) 2),
+Gemeindegesetz und deren Anstalten (ArchDV Gemeinden)1),
+Direktionsverordnung vom 30. August 2008 über die besonderen Massnahmen im Kindergarten und in der Volksschule (BMDV)2),
 Mittelschuldirektionsverordnung vom 16. Juni 2017 (MiSDV)3).
 
 Art. 67
 Aufhebung eines Erlasses
 1
 Die Direktionsverordnung vom 14. Mai 2013 über die Beurteilung und
-Schullaufbahnentscheide in der Volksschule (DVBS)4) wird aufgehoben.
-Art. 68
-Inkrafttreten
-1
-Diese Direktionsverordnung tritt am 1. August 2018 in Kraft.
-
-Bern, 6. März 2018
-
+Schullaufbahnentscheide in der Volksschule (DVBS) 4) wird aufgehoben.
 1)
 2)
 3)
@@ -1297,27 +1193,507 @@ BSG 432.271.11
 BSG 433.121.1
 BSG 432.213.11
 
-Der Erziehungsdirektor: Pulver
-
-23
+21
 
 432.213.11
+
+Art. 68
+Inkrafttreten
+1
+Diese Direktionsverordnung tritt am 1. August 2018 in Kraft.
+
+T1 Übergangsbestimmung der Änderung vom 21.06.2019 *
+Art. T1-1 *
+1
+Diese Änderung ist anwendbar
+a
+b
+c
+
+im Kindergarten und in der Primarstufe: ab dem 1. August 2019,
+im ersten Schuljahr auf der Sekundarstufe I (9H): ab dem 1. August 2020,
+im zweiten Schuljahr auf der Sekundarstufe I (10H): ab dem 1. August
+2021,
+d
+im dritten Schuljahr auf der Sekundarstufe I (11H): ab dem 1. August
+2022.
+2
+Das bisherige Recht ist anwendbar
+a
+b
+c
+d
+
+im Kindergarten und in der Primarstufe: bis zum 31. Juli 2019,
+im ersten Schuljahr auf der Sekundarstufe I (9H): bis zum 31. Juli 2020,
+im zweiten Schuljahr auf der Sekundarstufe I (10H): bis zum 31. Juli 2021,
+im dritten Schuljahr auf der Sekundarstufe I (11H): bis zum 31. Juli 2022.
+
+Bern, 6. März 2018
+
+Der Erziehungsdirektor: Pulver
+
+432.213.11
+
+22
 
 Änderungstabelle - nach Beschluss
 Beschluss
 06.03.2018
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
 
 Inkrafttreten
 01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 Erlass
+Titel 1.1
+Art. 3 Abs. 1, c
+Art. 4 Abs. 2
+Art. 6 Abs. 1
+Titel 1.2
+Art. 9 Abs. 4
+Art. 9 Abs. 5
+Art. 10 Abs. 3, d
+Art. 10 Abs. 5
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 11 Abs. 1, i
+Titel 1.3
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Titel 2.1
+Titel 2.2
+Art. 17
+Art. 24 Abs. 2, a
+Art. 24 Abs. 2, b
+Art. 24 Abs. 2, e
+Art. 24 Abs. 4
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 28 Abs. 2, 6
+Art. 28 Abs. 2, 5
+Art. 28 Abs. 2, 4
+Art. 28 Abs. 2, 3
+Art. 28 Abs. 2, 2
+Art. 28 Abs. 2, 1
+Art. 28 Abs. 4
+Art. 29 Abs. 2, b
+Art. 29 Abs. 2, d
+Art. 29 Abs. 2, e
+Art. 29 Abs. 2, f
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 29 Abs. 5
+Art. 32 Abs. 2, b
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-033
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+
+23
+Beschluss
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+
+432.213.11
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Element
+Art. 33 Abs. 1
+Titel 5.2
+Art. 38 Abs. 1
+Art. 40 Abs. 3
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 46 Abs. 1
+Art. 46 Abs. 2, c
+Art. 46 Abs. 4
+Art. 47 Abs. 1
+Art. 49 Abs. 1a
+Art. 49 Abs. 2
+Art. 51 Abs. 2
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 3
+Art. 52 Abs. 4
+Art. 53
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 54
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 55
+Art. 55 Abs. 1
+Art. 56
+Art. 56 Abs. 2
+Art. 59
+Art. 59 Abs. 1
+Art. 60
+Art. 61
+Art. 61 Abs. 1
+Art. 61 Abs. 3
+Art. 62
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 62 Abs. 2, a
+Art. 62 Abs. 2, b
+Art. 62 Abs. 3
+Art. 62 Abs. 3, a
+Art. 62 Abs. 3, b
+Art. 62 Abs. 4
+Art. 62 Abs. 5
+Titel T1
+Art. T1-1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
 
 432.213.11
 
@@ -1326,15 +1702,461 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Titel 1.1
+Art. 3 Abs. 1, c
+Art. 4 Abs. 2
+Art. 6 Abs. 1
+Titel 1.2
+Art. 9 Abs. 4
+Art. 9 Abs. 5
+Art. 10 Abs. 3, d
+Art. 10 Abs. 5
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 11 Abs. 1, i
+Titel 1.3
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Titel 2.1
+Titel 2.2
+Art. 17
+Art. 24 Abs. 2, a
+Art. 24 Abs. 2, b
+Art. 24 Abs. 2, e
+Art. 24 Abs. 4
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 28 Abs. 2, 6
+Art. 28 Abs. 2, 5
+Art. 28 Abs. 2, 4
+Art. 28 Abs. 2, 3
+Art. 28 Abs. 2, 2
+Art. 28 Abs. 2, 1
+Art. 28 Abs. 4
+Art. 29 Abs. 2, b
+Art. 29 Abs. 2, d
+Art. 29 Abs. 2, e
+Art. 29 Abs. 2, f
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 29 Abs. 5
+Art. 32 Abs. 2, b
 
 Beschluss
 06.03.2018
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
 
 Inkrafttreten
 01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-033
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+
+25
+Element
+Art. 33 Abs. 1
+Titel 5.2
+Art. 38 Abs. 1
+Art. 40 Abs. 3
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 46 Abs. 1
+Art. 46 Abs. 2, c
+Art. 46 Abs. 4
+Art. 47 Abs. 1
+Art. 49 Abs. 1a
+Art. 49 Abs. 2
+Art. 51 Abs. 2
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 3
+Art. 52 Abs. 4
+Art. 53
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 54
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 55
+Art. 55 Abs. 1
+Art. 56
+Art. 56 Abs. 2
+Art. 59
+Art. 59 Abs. 1
+Art. 60
+Art. 61
+Art. 61 Abs. 1
+Art. 61 Abs. 3
+Art. 62
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 62 Abs. 2, a
+Art. 62 Abs. 2, b
+Art. 62 Abs. 3
+Art. 62 Abs. 3, a
+Art. 62 Abs. 3, b
+Art. 62 Abs. 4
+Art. 62 Abs. 5
+Titel T1
+Art. T1-1
+
+432.213.11
+Beschluss
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+21.06.2019
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+19-043
+
+432.213.11
+
+26
