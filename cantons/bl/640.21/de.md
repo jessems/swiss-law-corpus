@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/7600/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/7603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. März 2019)
+Vom 11. Juni 2013 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 20021),
@@ -2270,6 +2270,16 @@ geändert
 
 GS 2019.009
 
+04.06.2019
+
+01.08.2019
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2019.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -3273,6 +3283,16 @@ Inhalt geändert
 
 GS 2018.045
 
+Anhang 2
+
+04.06.2019
+
+01.08.2019
+
+Inhalt geändert
+
+GS 2019.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -3393,62 +3413,42 @@ P
 1/7
 
 A. Anhang zur Verordnung über die schulische Laufbahn (SGS 640.21)
-Übersicht der für die Promotion, resp. für den Übertritt relevanten Fächer
+Übersicht der für die Promotion resp. für den Übertritt relevanten Fächer
+
+  Musik
 
   Sport
 
 x
-x
-x
 
-  Musik
-
-  Physik
-
-  Biologie
-
-  Chemie
-x
-x
-x
-
-  Werken
-
-x
-x
 x
 
 x
+
 x
+
 x
+
 x
+
 x
+
 x
+
 x
+
 x
+
+x
+
 x
 
   Textiles Gestalen
 
-x
-x
-
-x
-x
-x
+  Technisches Gestalten
 
   Bildnerisches Gestalten
 
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
 x
 
   Hauswirtschaft
@@ -3457,44 +3457,39 @@ x
 
 x
 
+  Physik
+
+x
+
+11.
+
+  Chemie
+
+x
+x
+
+  Biologie
+
 x
 x
 
   Geografie
 
 x
-
-x
-x
-x
-x
-x
-x
-x
-x
 x
 
   Geschichte
 
 x
-x
-x
-x
-x
-x
-x
-x
-x
+x x x
+x x
+x x x x x
+x x
+x x x
+Keine Promotion im letzten Sekundarschuljahr
 
   MINT
 
-x
-x
-x
-x
-x
-x
-x
 x
 x
 
@@ -3502,119 +3497,33 @@ x
 
   Englisch
 
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
   LINGUA mit Italienisch
 
   Französisch
-
-A
-E
-P
-A
-E
-P
-A
-E
-P
+x
+x
 
   LINGUA mit Latein
 
   Deutsch
 
-11.
-
-  Leistungszug
-
-  Sekundarschuljahr
-1. SEK
-
-10.
-
-2. SEK
+9. x
+10. x
 
   Schuljahre
-9.
 
-3. SEK
-
-  Sekundarstufe I
-
-  Schulstufe
+SEK I (AEP)   Schulstufe
 
 A2 Sekundarstufe I
-Apassungen gem. Entscheid BR vom 18.10.2017 zur Stundentafel der Sekundarschule
+Anpassungen gem. Entscheid BR vom 18.10.2017 zur Stundentafel der Sekundarschule
 x = promotions- oder übertrittsrelevant
 
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
 x
 
 Die Bewertung der Themen des Moduls Medien und Informatik können in die Fachnoten
 Deutsch bzw. Mathematik einfliessen.
 Nicht benotet werden:
-- das Fach Ethik - Religion - Gemeinschaft
+- das Fach Ethik, Religionen, Gemeinschaft
 - das Fach Berufliche Orientierung
 - die Projektarbeit im Rahmen des Abschlusszertifikats
 - die Freifächer
