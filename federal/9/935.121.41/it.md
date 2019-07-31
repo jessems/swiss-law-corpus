@@ -4,466 +4,280 @@ sr: "935.121.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/388"
 title: "Statuto del 18 giugno 2015 della Società svizzera di credito alberghiero (SCA) (Statuto SCA)"
 lang: "it"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/388/20150801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-388-20150801-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/388/20190801/it/xml/fedlex-data-admin-ch-eli-cc-2015-388-20190801-it-xml-5.xml"
+format: "akn"
 ---
 
 935.121.41
-Statuto
-della Società svizzera di credito alberghiero (SCA)
+
+Statuto<br>della Società svizzera di credito alberghiero
+
 (Statuto SCA)
-del 18 giugno 2015 (Stato 1° agosto 2015)
+
+del 18 giugno 2015 (Stato 1° agosto 2019)
+
 Approvato dal Consiglio federale il 18 febbraio 2015
 
-L’assemblea generale della SCA,
-visto l’articolo 15 capoverso 1 lettera a dell’ordinanza del 18 febbraio 20151 sulla
-promozione del settore alberghiero (ordinanza),
+L’assemblea generale della Società svizzera di credito alberghiero (SCA),
+
+visto l’articolo 15 capoverso 1 lettera a dell’ordinanza del 18 febbraio 2015[^1] sulla promozione del settore alberghiero (ordinanza),
+
 emana:
 
-Sezione 1: Nome, sede e scopo della Società
-Art. 1
+# Sezione 1: Nome, sede e scopo della Società
 
-Nome e sede
+###### Art. 1 Nome e sede
 
-1 Sotto il nome di:
+<sup>1</sup>
 
-«Società svizzera di credito alberghiero SCA»
-«Schweizerische Gesellschaft für Hotelkredit SGH»
-«Société suisse de crédit hôtelier SCH»
-è istituita una società cooperativa del diritto pubblico ai sensi dell’articolo 829 del
-Codice delle obbligazioni2 (CO). La società ha sede a Zurigo ed è iscritta nel registro di commercio.
-2 Per quanto la legge federale del 20 giugno 20033 sulla promozione del settore
+Sotto il nome di:
 
-alberghiero (legge), l’ordinanza e il presente statuto non dispongano altrimenti, sono
-applicabili le disposizioni del CO che disciplinano la società cooperativa di diritto
-privato (art. 828–920).
-Art. 2
+- [tab] «Società svizzera di credito alberghiero SCA»
+- [tab] «Schweizerische Gesellschaft für Hotelkredit SGH»
+- [tab] «Société suisse de crédit hôtelier SCH»
 
-Scopo e durata della Società
+è istituita una società cooperativa del diritto pubblico ai sensi dell’articolo 829 del Codice delle obbligazioni[^2] (CO). La società ha sede a Zurigo ed è iscritta nel registro di commercio.
 
-1 La Società, a titolo sussidiario rispetto ai finanziatori privati, concede mutui al
+<sup>2</sup> Per quanto la legge federale del 20 giugno 2003[^3] sulla promozione del settore alberghiero (legge), l’ordinanza e il presente statuto non dispongano altrimenti, sono applicabili le disposizioni del CO che disciplinano la società cooperativa di diritto privato (art. 828–920).
 
-settore alberghiero nell’intento di mantenerne e aumentarne la competitività e la
-sostenibilità.
-2 Essa può offrire ad attori privati e a enti territoriali di diritto pubblico consulenza in
+###### Art. 2 Scopo e durata della Società
 
-materia di investimento, finanziamento e relative questioni strategiche concernenti il
-settore alberghiero.
+<sup>1</sup> La Società, a titolo sussidiario rispetto ai finanziatori privati, concede mutui al settore alberghiero nell’intento di mantenerne e aumentarne la competitività e la sostenibilità.
 
-RU 2015 2073
-1
-RS 935.121
-2
-RS 220
-3
-RS 935.12
+<sup>2</sup> Essa può offrire ad attori privati e a enti territoriali di diritto pubblico consulenza in materia di investimento, finanziamento e relative questioni strategiche concernenti il settore alberghiero.
 
-1
+<sup>3</sup> La Società non persegue scopi di lucro.
 
-935.121.41
+<sup>4</sup> La Società è istituita a tempo indeterminato.
 
-Servizi
+# Sezione 2: Adesione
 
-3 La Società non persegue scopi di lucro.
-4 La Società è istituita a tempo indeterminato.
-
-Sezione 2: Adesione
-Art. 3
-
-Membri
+###### Art. 3 Membri
 
 Possono aderire alla Società in qualità di membri:
-a.
 
-persone fisiche, comunità di persone e società di persone che hanno il loro
-domicilio in Svizzera;
+- a. persone fisiche, comunità di persone e società di persone che hanno il loro domicilio in Svizzera;
+- b. persone giuridiche con sede in Svizzera, comprese le associazioni professionali ed economiche;
+- c. enti di diritto pubblico.
 
-b.
+###### Art. 4 Acquisizione della qualità di membro
 
-persone giuridiche con sede in Svizzera, comprese le associazioni professionali ed economiche;
+<sup>1</sup> La qualità di membro è acquisita firmando o rilevando certificati di partecipazione. Essa sottostà all’approvazione dell’amministrazione della Società (amministrazione).
 
-c.
+<sup>2</sup> Se l’approvazione è rifiutata, il candidato può impugnare la decisione dell’amministrazione davanti all’assemblea generale entro 30 giorni dalla notifica. La decisione dell’assemblea generale è definitiva.
 
-enti di diritto pubblico.
+###### Art. 5 Registro dei membri
 
-Art. 4
+La Società tiene un registro dei membri. È considerato membro soltanto chi è iscritto in tale registro.
 
-Acquisizione della qualità di membro
+###### Art. 6 Certificati di partecipazione
 
-1 La qualità di membro è acquisita firmando o rilevando certificati di partecipazione.
+<sup>1</sup> Il valore nominale dei certificati di partecipazione è di 500 franchi. Per diverse quote di partecipazione possono essere rilasciati certificati.
 
-Essa sottostà all’approvazione dell’amministrazione della Società (amministrazione).
-2 Se l’approvazione è rifiutata, il candidato può impugnare la decisione dell’amministrazione davanti all’assemblea generale entro 30 giorni dalla notifica. La decisione dell’assemblea generale è definitiva.
+<sup>2</sup> I certificati di partecipazione fruttano interessi per quanto il risultato annuale lo consenta. L’interesse non può superare il 4 per cento all’anno.
 
-Art. 5
+###### Art. 7 Responsabilità
 
-Registro dei membri
+<sup>1</sup> Per gli impegni della Società rispondono esclusivamente il capitale costituito dalle quote di partecipazione e le riserve.
 
-La Società tiene un registro dei membri. È considerato membro soltanto chi è iscritto
-in tale registro.
-Art. 6
+<sup>2</sup> Ogni responsabilità personale dei membri è esclusa.
 
-Certificati di partecipazione
+###### Art. 8 Revoca dell’adesione
 
-1 Il valore nominale dei certificati di partecipazione è di 500 franchi. Per diverse
+<sup>1</sup> È possibile revocare la propria adesione alla Società soltanto per la fine di un anno d’esercizio.
 
-quote di partecipazione possono essere rilasciati certificati.
-2 I certificati di partecipazione fruttano interessi per quanto il risultato annuale lo
+<sup>2</sup> Il termine di preavviso è di un anno.
 
-consenta. L’interesse non può superare il 4 per cento all’anno.
-Art. 7
+<sup>3</sup> La revoca va notificata per iscritto.
 
-Responsabilità
+###### Art. 9 Esclusione di un membro
 
-1 Per gli impegni della Società rispondono esclusivamente il capitale costituito dalle
+<sup>1</sup> L’amministrazione può escludere un membro se vi sono validi motivi per farlo.
 
-quote di partecipazione e le riserve.
-2 Ogni responsabilità personale dei membri è esclusa.
+<sup>2</sup> La decisione di esclusione può essere impugnata entro tre mesi dalla notifica presentando un ricorso scritto e motivato all’assemblea generale.
 
-2
+<sup>3</sup> Il ricorso deve essere presentato all’amministrazione.
 
-935.121.41
+<sup>4</sup> È fatto salvo il diritto di contestare l’esclusione davanti al giudice conformemente all’articolo 846 capoverso 3 CO[^4].
 
-Statuto SCA
-
-Art. 8
-
-Revoca dell’adesione
-
-1 È possibile revocare la propria adesione alla Società soltanto per la fine di un anno
-
-d’esercizio.
-2 Il termine di preavviso è di un anno.
-3 La revoca va notificata per iscritto.
-
-Art. 9
-
-Esclusione di un membro
-
-1 L’amministrazione può escludere un membro se vi sono validi motivi per farlo.
-2 La decisione di esclusione può essere impugnata entro tre mesi dalla notifica
-presentando un ricorso scritto e motivato all’assemblea generale.
-3 Il ricorso deve essere presentato all’amministrazione.
-4 È fatto salvo il diritto di contestare l’esclusione davanti al giudice conformemente
-
-all’articolo 846 capoverso 3 CO4.
-Art. 10
-
-Estinzione della qualità di membro
+###### Art. 10 Estinzione della qualità di membro
 
 La qualità di membro si estingue:
-a.
 
-mediante il trasferimento, approvato dall’amministrazione, di tutte le quote
-di partecipazione o di tutti i certificati a un altro membro o a terzi;
+- a. mediante il trasferimento, approvato dall’amministrazione, di tutte le quote di partecipazione o di tutti i certificati a un altro membro o a terzi;
+- b. per decesso, in caso di persone fisiche;
+- c. per scioglimento, in caso di persone giuridiche e di enti di diritto pubblico.
 
-b.
+###### Art. 11 Rimborso dei certificati di partecipazione, compensazione <br>con crediti della Società
 
-per decesso, in caso di persone fisiche;
+<sup>1</sup> I membri uscenti hanno diritto al rimborso dei loro certificati di partecipazione in proporzione all’attivo netto che figura a bilancio al momento in cui scade il termine di preavviso, in cui l’esclusione diviene effettiva o la qualità di membro si estingue, ma al massimo fino a un importo equivalente ai versamenti effettuati. I membri uscenti non hanno il diritto di far valere ulteriori pretese nei confronti del patrimonio della Società.
 
-c.
+<sup>2</sup> L’amministrazione rimborsa i certificati di partecipazione entro tre anni dalla scadenza del termine di preavviso, dall’esclusione effettiva o dall’estinzione della qualità di membro.
 
-per scioglimento, in caso di persone giuridiche e di enti di diritto pubblico.
+<sup>3</sup> I crediti della Società nei confronti dei membri uscenti possono essere compensati con i certificati di partecipazione da rimborsare.
 
-Art. 11
+<sup>4</sup> I certificati di partecipazione sono rimborsati soltanto quando il membro uscente o escluso ha adempiuto tutti i suoi impegni nei confronti della Società.
 
-Rimborso dei certificati di partecipazione, compensazione
-con crediti della Società
+# Sezione 3: Organi della Società
 
-1 I membri uscenti hanno diritto al rimborso dei loro certificati di partecipazione in
+###### Art. 12 Assemblea generale: convocazione
 
-proporzione all’attivo netto che figura a bilancio al momento in cui scade il termine
-di preavviso, in cui l’esclusione diviene effettiva o la qualità di membro si estingue,
-ma al massimo fino a un importo equivalente ai versamenti effettuati. I membri
-uscenti non hanno il diritto di far valere ulteriori pretese nei confronti del patrimonio
-della Società.
-2 L’amministrazione
+<sup>1</sup> L’assemblea generale ordinaria si svolge una volta all’anno entro sei mesi dalla chiusura dell’esercizio finanziario. È convocata dall’amministrazione.
 
-rimborsa i certificati di partecipazione entro tre anni dalla
-scadenza del termine di preavviso, dall’esclusione effettiva o dall’estinzione della
-qualità di membro.
+<sup>2</sup> L’invito deve essere pubblicato nel Foglio ufficiale svizzero di commercio almeno dieci giorni prima dello svolgimento dell’assemblea generale. Vi devono essere indicati il luogo, l’ora e i punti all’ordine del giorno. Non si può deliberare su punti che non figurano all’ordine del giorno. È eccettuata la proposta, fatta durante l’assemblea generale, di convocare un’assemblea generale straordinaria.
 
-3 I crediti della Società nei confronti dei membri uscenti possono essere compensati
+<sup>3</sup> Al più tardi dieci giorni prima dell’assemblea generale occorre depositare presso la sede della Società il rapporto di gestione, il conto annuale e il rapporto dell’organo di revisione per permetterne la consultazione ai membri.
 
-con i certificati di partecipazione da rimborsare.
-4 I certificati di partecipazione sono rimborsati soltanto quando il membro uscente o
+<sup>4</sup> Le assemblee generali straordinarie sono convocate se l’amministrazione lo ritiene necessario oppure se lo chiede l’organo di revisione o un numero di membri tale da rappresentare almeno il 10 per cento del capitale sociale.
 
-escluso ha adempiuto tutti i suoi impegni nei confronti della Società.
+###### Art. 13 Assemblea generale: svolgimento
 
-4
+<sup>1</sup> L’assemblea generale si svolge in Svizzera. Il luogo preciso è stabilito dall’amministrazione.
 
-RS 220
+<sup>2</sup> La presidenza è assunta dal presidente o dal vicepresidente. Se entrambi sono impediti, la presidenza è assunta da un altro membro designato dall’amministrazione.
 
-3
+<sup>3</sup>
 
-935.121.41
+Il presidente designa:
 
-Servizi
+- a. un segretario;
+- b. gli scrutatori.
 
-Sezione 3: Organi della Società
-Art. 12
+<sup>4</sup> Gli scrutatori non possono essere membri dell’amministrazione.
 
-Assemblea generale: convocazione
+<sup>5</sup>
 
-1 L’assemblea generale ordinaria si svolge una volta all’anno entro sei mesi dalla
+Durante l’assemblea generale è redatto un verbale. Questo è firmato:
 
-chiusura dell’esercizio finanziario. È convocata dall’amministrazione.
-2 L’invito deve essere pubblicato nel Foglio ufficiale svizzero di commercio almeno
+- a. dal presidente;
+- b. dal segretario;
+- c. dagli scrutatori.
 
-dieci giorni prima dello svolgimento dell’assemblea generale. Vi devono essere
-indicati il luogo, l’ora e i punti all’ordine del giorno. Non si può deliberare su punti
-che non figurano all’ordine del giorno. È eccettuata la proposta, fatta durante
-l’assemblea generale, di convocare un’assemblea generale straordinaria.
-3 Al più tardi dieci giorni prima dell’assemblea generale occorre depositare presso la
+###### Art. 14[^5] Assemblea generale: diritto di voto e rappresentanza
 
-sede della Società il rapporto di gestione, il conto annuale e il rapporto dell’organo
-di revisione per permetterne la consultazione ai membri.
-4 Le assemblee generali straordinarie sono convocate se l’amministrazione lo ritiene
+<sup>1</sup> Ogni membro dispone all’assemblea generale di un numero di voti equivalente a quello dei certificati di partecipazione che possiede.
 
-necessario oppure se lo chiede l’organo di revisione o un numero di membri tale da
-rappresentare almeno il 10 per cento del capitale sociale.
-Art. 13
+<sup>2</sup> Ogni membro può farsi rappresentare da un altro membro o da un rappresentante indipendente. In entrambi i casi è necessaria una procura scritta.
 
-Assemblea generale: svolgimento
+<sup>3</sup> Un membro ne può rappresentare al massimo altri cinque.
 
-1 L’assemblea generale si svolge in Svizzera. Il luogo preciso è stabilito dall’ammi-
+<sup>4</sup> L’amministrazione elegge una persona fisica o giuridica oppure una società di persone come rappresentante indipendente il cui mandato si estingue al termine della successiva assemblea generale ordinaria. È ammessa la rielezione.
 
-nistrazione.
-2 La presidenza è assunta dal presidente o dal vicepresidente. Se entrambi sono
+<sup>5</sup> L’indipendenza del rappresentante indipendente non deve essere compromessa né di fatto né in apparenza. Le disposizioni sull’indipendenza dell’ufficio di revisione nell’ambito della revisione ordinaria si applicano per analogia (art. 728 cpv. 2–6 CO[^6]).
 
-impediti, la presidenza è assunta da un altro membro designato dall’amministrazione.
-3 Il presidente designa:
+###### Art. 15 Assemblea generale: deliberazioni
 
-a.
+<sup>1</sup> L’assemblea generale delibera validamente indipendentemente dal numero dei votanti presenti o rappresentati.
 
-un segretario;
+<sup>2</sup> Le deliberazioni sono prese a maggioranza assoluta dei votanti presenti o rappresentati. Per l’adozione o la modifica dello statuto è necessaria la maggioranza di due terzi dei votanti presenti o rappresentati. Per la deliberazione relativa allo scioglimento della Società è determinante l’articolo 24 capoversi 1 e 2.
 
-b.
+<sup>3</sup> Le elezioni e le votazioni avvengono a scrutinio palese, sempre che il presidente o la maggioranza dei votanti presenti o rappresentati non esiga un’elezione o una votazione segreta.
 
-gli scrutatori.
+<sup>4</sup> Se in un’elezione non è raggiunta la maggioranza assoluta, nel secondo turno la decisione è presa a maggioranza relativa.
 
-4 Gli scrutatori non possono essere membri dell’amministrazione.
-5 Durante l’assemblea generale è redatto un verbale. Questo è firmato:
+###### Art. 16 Amministrazione: durata del mandato
 
-a.
+<sup>1</sup> Il mandato dei membri dell’amministrazione dura quattro anni. Le elezioni suppletive valgono per la durata residua del mandato.
 
-dal presidente;
+<sup>2</sup> La qualità di membro dell’amministrazione si estingue in occasione dell’assemblea generale immediatamente successiva al compimento del 70° anno di età.
 
-b.
+###### Art. 17 Amministrazione: convocazione
 
-dal segretario;
+L’amministrazione è convocata dal presidente o dal vicepresidente ogni qualvolta gli affari lo richiedono con indicazione di luogo, ora e punti all’ordine del giorno. Sulle discussioni è tenuto un verbale. Questo è firmato:
 
-c.
+- a. dal presidente;
+- b. dall’estensore del verbale.
 
-dagli scrutatori.
+###### Art. 18 Amministrazione: deliberazione
 
-Art. 14
+<sup>1</sup> L’amministrazione delibera validamente quando è presente la maggioranza dei suoi membri.
 
-Assemblea generale: diritto di voto e rappresentanza
+<sup>2</sup> Le delibere sono prese a maggioranza assoluta dei membri presenti.
 
-1 Ogni membro dispone all’assemblea generale di un numero di voti equivalente a
+<sup>3</sup> Il presidente partecipa alla votazione. A parità di voti, il suo voto conta doppio.
 
-quello dei certificati di partecipazione che possiede.
-2 Ogni membro può farsi rappresentare da un altro. Questi deve disporre di una
+<sup>4</sup> In casi urgenti le decisioni possono essere prese per iscritto, senza bisogno di convocare una riunione.
 
-procura scritta.
-3 Un membro ne può rappresentare al massimo altri cinque.
+###### Art. 19 Organo di revisione: compiti
 
-4
+L’organo di revisione verifica il conto annuale e presenta all’assemblea generale un rapporto scritto.
 
-935.121.41
+# Sezione 4: Direzione
 
-Statuto SCA
+###### Art. 20
 
-Art. 15
+<sup>1</sup> La direzione è composta da un direttore e da almeno un sostituto.
 
-Assemblea generale: deliberazioni
+<sup>2</sup> La direzione organizza l’attività interna e si occupa degli affari correnti.
 
-1 L’assemblea
+<sup>3</sup> Fatte salve le competenze attribuite ai vari organi dalla legge[^7], dall’ordinanza, dallo statuto, dal regolamento interno o da decisioni particolari, la direzione rappresenta la Società nei confronti di terzi.
 
-generale delibera validamente indipendentemente dal numero dei
-votanti presenti o rappresentati.
+<sup>4</sup> Gli obblighi e le competenze della direzione sono disciplinati nel regolamento interno.
 
-2 Le
+# Sezione 5: Disposizioni finanziarie
 
-deliberazioni sono prese a maggioranza assoluta dei votanti presenti o
-rappresentati. Per l’adozione o la modifica dello statuto è necessaria la maggioranza
-di due terzi dei votanti presenti o rappresentati. Per la deliberazione relativa allo
-scioglimento della Società è determinante l’articolo 24 capoversi 1 e 2.
-
-3 Le elezioni e le votazioni avvengono a scrutinio palese, sempre che il presidente o
-
-la maggioranza dei votanti presenti o rappresentati non esiga un’elezione o una
-votazione segreta.
-4 Se in un’elezione non è raggiunta la maggioranza assoluta, nel secondo turno la
-
-decisione è presa a maggioranza relativa.
-Art. 16
-
-Amministrazione: durata del mandato
-
-1 Il mandato dei membri dell’amministrazione dura quattro anni. Le elezioni supple-
-
-tive valgono per la durata residua del mandato.
-2 La qualità di membro dell’amministrazione si estingue in occasione dell’assemblea
-
-generale immediatamente successiva al compimento del 70° anno di età.
-Art. 17
-
-Amministrazione: convocazione
-
-L’amministrazione è convocata dal presidente o dal vicepresidente ogni qualvolta gli
-affari lo richiedono con indicazione di luogo, ora e punti all’ordine del giorno. Sulle
-discussioni è tenuto un verbale. Questo è firmato:
-a.
-
-dal presidente;
-
-b.
-
-dall’estensore del verbale.
-
-Art. 18
-
-Amministrazione: deliberazione
-
-1 L’amministrazione delibera validamente quando è presente la maggioranza dei
-
-suoi membri.
-2 Le delibere sono prese a maggioranza assoluta dei membri presenti.
-3 Il presidente partecipa alla votazione. A parità di voti, il suo voto conta doppio.
-4 In casi urgenti le decisioni possono essere prese per iscritto, senza bisogno di
-
-convocare una riunione.
-Art. 19
-
-Organo di revisione: compiti
-
-L’organo di revisione verifica il conto annuale e presenta all’assemblea generale un
-rapporto scritto.
-
-5
-
-935.121.41
-
-Servizi
-
-Sezione 4: Direzione
-Art. 20
-1 La direzione è composta da un direttore e da almeno un sostituto.
-2 La direzione organizza l’attività interna e si occupa degli affari correnti.
-3 Fatte salve le competenze attribuite ai vari organi dalla legge5, dall’ordinanza,
-
-dallo statuto, dal regolamento interno o da decisioni particolari, la direzione rappresenta la Società nei confronti di terzi.
-4 Gli obblighi e le competenze della direzione sono disciplinati nel regolamento
-
-interno.
-
-Sezione 5: Disposizioni finanziarie
-Art. 21
-
-Capitale sociale
+###### Art. 21 Capitale sociale
 
 Il capitale sociale si compone:
-a.
 
-del capitale costituito dai certificati di partecipazione;
+- a. del capitale costituito dai certificati di partecipazione;
+- b. delle riserve;
+- c. del riporto del risultato dell’anno precedente.
 
-b.
+###### Art. 22 Alimentazione e impiego delle riserve
 
-delle riserve;
+<sup>1</sup>
 
-c.
+Alle riserve occorre destinare:
 
-del riporto del risultato dell’anno precedente.
+- a. l’importo stabilito secondo l’articolo 15 capoverso 1 lettera d dell’ordinanza;
+- b. eventuali donazioni e lasciti.
 
-Art. 22
+<sup>2</sup> Le riserve servono a coprire le perdite e, secondo l’articolo 860 capoverso 3 CO[^8], a prendere misure che in tempi di cattivo andamento degli affari rendano possibile il conseguimento del fine sociale.
 
-Alimentazione e impiego delle riserve
+###### Art. 23 Chiusura dei conti
 
-1 Alle riserve occorre destinare:
+L’esercizio della Società coincide con l’anno civile. La chiusura dei conti annuali è effettuata il 31 dicembre.
 
-a.
+# Sezione 6: Scioglimento e liquidazione
 
-l’importo stabilito secondo l’articolo 15 capoverso 1 lettera d dell’ordinanza;
+###### Art. 24 Deliberazione di sciogliere la Società
 
-b.
+<sup>1</sup> La deliberazione relativa allo scioglimento della Società può essere presa soltanto se almeno due terzi di tutti i votanti sono presenti o rappresentati e se tre quarti di essi approvano lo scioglimento.
 
-eventuali donazioni e lasciti.
+<sup>2</sup> Se l’assemblea generale non è in grado di deliberare validamente, entro due mesi deve svolgersi una seconda assemblea generale. Quest’ultima, indipendentemente dal numero dei votanti presenti o rappresentati, può decidere lo scioglimento con una maggioranza di tre quarti dei voti espressi.
 
-2 Le riserve servono a coprire le perdite e, secondo l’articolo 860 capoverso 3 CO6, a
+###### Art. 25 Liquidazione
 
-prendere misure che in tempi di cattivo andamento degli affari rendano possibile il
-conseguimento del fine sociale.
-Art. 23
+<sup>1</sup> La procedura di liquidazione è disciplinata dall’articolo 17 della legge[^9].
 
-Chiusura dei conti
+<sup>2</sup> La liquidazione della Società è effettuata dall’amministrazione. Quest’ultima può affidare tale compito a un liquidatore.
 
-L’esercizio della Società coincide con l’anno civile. La chiusura dei conti annuali è
-effettuata il 31 dicembre.
+<sup>3</sup> Un eventuale saldo attivo è trasferito alla Confederazione.
 
-5
-6
+# Sezione 7: Comunicazioni
 
-6
+###### Art. 26
 
-RS 935.12
-RS 220
+Le comunicazioni della Società ai suoi membri sono pubblicate nel Foglio ufficiale svizzero di commercio.
 
-935.121.41
+# Sezione 8: Disposizioni finali
 
-Statuto SCA
-
-Sezione 6: Scioglimento e liquidazione
-Art. 24
-
-Deliberazione di sciogliere la Società
-
-1 La deliberazione relativa allo scioglimento della Società può essere presa soltanto
-
-se almeno due terzi di tutti i votanti sono presenti o rappresentati e se tre quarti di
-essi approvano lo scioglimento.
-2 Se l’assemblea generale non è in grado di deliberare validamente, entro due mesi
-
-deve svolgersi una seconda assemblea generale. Quest’ultima, indipendentemente
-dal numero dei votanti presenti o rappresentati, può decidere lo scioglimento con
-una maggioranza di tre quarti dei voti espressi.
-Art. 25
-
-Liquidazione
-
-1 La procedura di liquidazione è disciplinata dall’articolo 17 della legge7.
-2 La liquidazione della Società è effettuata dall’amministrazione. Quest’ultima può
-
-affidare tale compito a un liquidatore.
-3 Un eventuale saldo attivo è trasferito alla Confederazione.
-
-Sezione 7: Comunicazioni
-Art. 26
-Le comunicazioni della Società ai suoi membri sono pubblicate nel Foglio ufficiale
-svizzero di commercio.
-
-Sezione 8: Disposizioni finali
-Art. 27
-
-Abrogazione di un altro atto normativo
+###### Art. 27 Abrogazione di un altro atto normativo
 
 Lo statuto della SCA del 4 maggio 2005 è abrogato.
-Art. 28
 
-Entrata in vigore
+###### Art. 28 Entrata in vigore
 
 Il presente statuto entra in vigore il 1° agosto 2015.
 
-7
-
-RS 935.12
-
-7
-
-935.121.41
-
-8
-
-Servizi
+[^1]: RS 935.121
+[^2]: RS 220
+[^3]: RS 935.12
+[^4]: RS 220
+[^5]: Nuovo testo giusta il n. I della dec. dell’Assemblea generale della SCA del 27 giu. 2019, Approvata dal CF il 15 mar. 2019, in vigore dal 1° ago. 2019 (RU 2019 2067).
+[^6]: RS 220
+[^7]: RS 935.12
+[^8]: RS 220
+[^9]: RS 935.12
