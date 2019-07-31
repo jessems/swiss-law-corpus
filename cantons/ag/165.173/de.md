@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.173"
 title: "Verordnung über Prüfungsentschädigungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/2197/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/241565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/776"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über Prüfungsentschädigungen
-Vom 20. Dezember 2000 (Stand 1. Januar 2013)
+Vom 20. Dezember 2000 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 4 Abs. 3 und § 6 des Dekretes über Spesen, Sitzungsgelder und übrige
@@ -22,56 +22,36 @@ beschliesst:
 § 1
 Entschädigungen für Prüfungsabnahmen
 1
-Die Entschädigung der Prüfungskommissionsmitglieder sowie der Prüfungsexpertinnen und -experten beträgt
+Die Entschädigung der Prüfungskommissionsmitglieder sowie der Prüfungsexpertinnen und -experten beträgt für Prüfungen an Mittelschulen gemäss Auftrag Fr. 60.–
+pro Stunde. *
 a) * …
-b) * für Prüfungen an kantonalen Schulen:
-1.
-pauschal Fr. 320.– für den ganzen Tag,
-2.
-pauschal Fr. 160.– für den halben Tag,
-3.
-Fr. 45.– für Kurzeinsätze bis höchstens eine Stunde.
+b) * …
 c) * …
 2
-Abgegolten werden die Prüfungsvorbereitung, die Prüfungsabnahme, die Korrekturen, die Bewertung von Prüfungen, das Erstellen von Gutachten und die Sitzungsteilnahmen im Rahmen von Prüfungen.
-§ 2*
-Entschädigungen für Prüfungsvorbereitungen
-Beschränkt sich die Mitarbeit ausschliesslich auf die Prüfungsvorbereitung, wird
-eine Entschädigung entsprechend der Tätigkeit gemäss § 1 Abs. 1 lit. b und c von
-Fr. 45.– beziehungsweise Fr. 34.– pro Stunde ausgerichtet.
-
-1
-
-§ 3
 …*
+§ 2*
 
-Änderung geltenden Rechts
+…
 
+§ 3*
+
+…
+
+§ 4
+Publikation und Inkrafttreten
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
+2001 in Kraft.
 
 1)
 
 SAR 165.170
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2001 S. 5
 
 1
 
 165.173
-2
-
-Die Verordnung über die Entschädigung der Expertentätigkeit an Prüfungen im
-Rahmen der Berufsbildungsgesetzgebung vom 14. Januar 1991 1) wird wie folgt
-geändert:
-Text im betreffenden Erlass eingefügt.
-
-§ 4
-Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
-2001 in Kraft.
-1
-
 Aarau, 20. Dezember 2000
 
 Regierungsrat Aargau
@@ -80,49 +60,75 @@ WERTLI
 Staatsschreiber
 PFIRTER
 
-1)
-
 2
-
-AGS Bd. 13 S. 417; aufgehoben (AGS 2007 S. 420)
 
 165.173
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+20.12.2000
 05.11.2003
 05.11.2003
 07.11.2007
 04.07.2012
 04.07.2012
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
 
 Inkrafttreten
+01.04.2001
 01.01.2004
 01.01.2004
 01.01.2008
 01.01.2013
 01.01.2013
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
+Erlass
 § 1 Abs. 1, lit. b)
 §2
 § 1 Abs. 1, lit. c)
 § 1 Abs. 1, lit. a)
 § 3 Abs. 1
+§ 1 Abs. 1
+§ 1 Abs. 1, lit. b)
+§ 1 Abs. 2
+§2
+§3
 
 Änderung
+Erstfassung
 geändert
 totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
-AGS 2003 S. 319
-AGS 2003 S. 319
-AGS 2007 S. 419
-AGS 2012/4-12
-AGS 2012/4-12
+2001 S. 5
+2003 S. 319
+2003 S. 319
+2007 S. 419
+2012/4-12
+2012/4-12
+2019/3-12
+2019/3-12
+2019/3-12
+2019/3-12
+2019/3-12
 
 3
 
@@ -130,38 +136,68 @@ AGS 2012/4-12
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 1 Abs. 1
 § 1 Abs. 1, lit. a)
 § 1 Abs. 1, lit. b)
+§ 1 Abs. 1, lit. b)
 § 1 Abs. 1, lit. c)
+§ 1 Abs. 2
 §2
+§2
+§3
 § 3 Abs. 1
 
 4
 
 Beschluss
+20.12.2000
+15.05.2019
 04.07.2012
 05.11.2003
+15.05.2019
 07.11.2007
+15.05.2019
 05.11.2003
+15.05.2019
+15.05.2019
 04.07.2012
 
 Inkrafttreten
+01.04.2001
+01.08.2019
 01.01.2013
 01.01.2004
+01.08.2019
 01.01.2008
+01.08.2019
 01.01.2004
+01.08.2019
+01.08.2019
 01.01.2013
 
 Änderung
+Erstfassung
+geändert
 aufgehoben
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
+aufgehoben
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
-AGS 2012/4-12
-AGS 2003 S. 319
-AGS 2007 S. 419
-AGS 2003 S. 319
-AGS 2012/4-12
+2001 S. 5
+2019/3-12
+2012/4-12
+2003 S. 319
+2019/3-12
+2007 S. 419
+2019/3-12
+2003 S. 319
+2019/3-12
+2019/3-12
+2012/4-12
