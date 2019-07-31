@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2367/show_as_json"
+version: "2019-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.01.2019)
+Vom 17.03.2009 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -423,6 +423,13 @@ beschliesst:
 
 <sup>1</sup> Die Erziehungsberechtigten sind verpflichtet, die zuständige Lehrperson frühzeitig über besondere Umstände zu informieren, die ihre nicht volljährigen Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
 
+###### § 41a \* Kostenbeiträge
+
+<sup>1</sup> Die Erziehungsberechtigten tragen mit ihren Beiträgen die Kosten für Unterrichtsmittel und Schulveranstaltungen, sofern diese gemäss Lehrvertrag nicht durch die Lehrbetriebe übernommen werden. Dazu zählen insbesondere:
+
+- a. die Lehr- und Lernmittel in analoger und digitaler Form, Unterrichtshilfen und Schulmaterialien, inklusive elektronische Geräte wie Laptops oder Mobile Devices;
+- b. die Schulveranstaltungen in- und ausserhalb des Unterrichts.
+
 ## 3.10 Lehrbetriebe
 
 ###### § 42 Informationspflicht
@@ -772,6 +779,7 @@ GS 36.1022
 | 23.10.2018 | 01.01.2019 | § 12 Abs. 2, Bst. b. | geändert | GS 2018.068 |
 | 23.10.2018 | 01.01.2019 | § 12 Abs. 2, Bst. c. | geändert | GS 2018.068 |
 | 23.10.2018 | 01.01.2019 | § 12 Abs. 3 | geändert | GS 2018.068 |
+| 18.06.2019 | 01.08.2019 | § 41a | eingefügt | GS 2019.031 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -800,6 +808,7 @@ GS 36.1022
 | § 36 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 37 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 38 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
+| § 41a | 18.06.2019 | 01.08.2019 | eingefügt | GS 2019.031 |
 | § 49 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
 | Titel 4.1a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 51a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
