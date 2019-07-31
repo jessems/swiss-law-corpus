@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/10"
 title: "Verordnung über die Promotion am Gymnasium der Kantonsschule"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/35005/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/35007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7046"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/4/10
 Verordnung über die Promotion am Gymnasium der
 Kantonsschule *
-Vom 16. September 1996 (Stand 1. September 2014)
+Vom 16. September 1996 (Stand 1. August 2019)
 
 Der Regierungsrat,
 gestützt auf die Schulordnung der Kantonsschule 1),
@@ -23,14 +23,12 @@ Art. 1
 
 Geltungsbereich
 
+Die folgenden Bestimmungen gelten für alle in die Kantonsschule aufgenommenen Lernenden der Unter-, Mittel- und Oberstufe des Gymnasiums.
 1
 
-Die folgenden Bestimmungen gelten für alle in die Kantonsschule aufgenommenen Lernenden der Unter-, Mittel- und Oberstufe des Gymnasiums.
 Art. 2
 
 Zeugnisse und Zwischenberichte
-
-1
 
 Die Lernenden der 1. bis 3. Klassen erhalten auf Ende des Semesters ein
 Zeugnis, welches über die Leistungen im abgelaufenen Semester Aufschluss gibt. *
@@ -39,17 +37,18 @@ Die Lernenden der 4. bis 6. Klassen erhalten auf Ende des ersten Semesters schri
 Jahreszeugnis, welches über die Leistungen im abgelaufenen Schuljahr Aufschluss gibt. *
 3
 In besonderen Fällen, wie längere Abwesenheit infolge Krankheit oder Urlaub, kann von der Abgabe eines Zeugnisses oder Zwischenberichtes abgesehen werden. Hierüber entscheidet die Schulleitung. *
+1
+
 Art. 3
 
 Notengebung
 
-1
-
-Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend,
+Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeu tung bewertet: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend,
 2 = schwach, 1 = sehr schwach.
 2
 In den Fächern, die nicht für die Promotion zählen, kann an Stelle der Note
 im Zeugnis «besucht» eingetragen werden. *
+1
 
 1)
 
@@ -64,8 +63,6 @@ IV B/4/10
 Art. 4
 
 Massgebende Fächer
-
-1
 
 Für die Promotionen sind die folgenden Fächer massgebend, soweit sie
 gemäss Stundentafel besucht werden mussten: *
@@ -83,8 +80,8 @@ Französisch
 9. * Musik
 10. * Bildnerisches Gestalten
 11. * Kultur und Sprache der Antike
-12. * Naturwissenschaftlicher Projektunterricht (eingeschlossen die
-Note der Informatik)
+12. * Naturwissenschaftlicher Projektunterricht
+13. * Informatik
 b.
 3. bis 5. Klasse
 1.
@@ -106,13 +103,14 @@ Geografie
 10. Musik
 11. Bildnerisches Gestalten
 12. * Wirtschaft und Recht
-13. * Methodikunterricht
+13. * Informatik
 14. * Schwerpunktfach
 15. * Ergänzungsfach
 2
 …… *
-Art. 5 *
 1
+
+Art. 5 *
 
 Promotionsbedingungen
 
@@ -122,6 +120,8 @@ a.
 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
 grösser sein darf als die Summe aller Notenabweichungen von 4 nach
 oben; und
+1
+
 2
 
 IV B/4/10
@@ -133,8 +133,6 @@ Art. 6
 
 Promotionsrhythmus
 
-1
-
 Die Promotionen fallen für die 1. bis 3. Klassen auf die Zeugnistermine (Semesterende); für die 4. und 5. Klassen auf das Ende des Schuljahres; für die
 6. Klasse gibt es aufgrund der Zeugnisse keine Promotionsentscheide. *
 2
@@ -145,11 +143,11 @@ Erfüllen provisorisch promovierte Lernende am Ende der nächsten Zeugnisperiode
 Wenn die Promotionsbedingungen am Ende der 2. bis 5. Klassen nicht erfüllt sind, erfolgt direkte Nichtpromotion. *
 5
 …… *
+1
+
 Art. 7 *
 
 Repetition
-
-1
 
 Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
 2
@@ -162,15 +160,16 @@ Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zäh
 4
 Wird bei der Repetition einer Klasse der Mittel- oder Oberstufe das bisherige Wahlangebot nicht durchgeführt, so muss ein neues Wahlfach gewählt
 und nachgearbeitet werden. *
+1
+
 Art. 8
 
 Entscheidungsinstanz
 
-1
-
 Über die Promotionen entscheidet der Klassenkonvent.
 Bei Vorliegen besonderer Umstände kann der Klassenkonvent zugunsten
 der Lernenden von den Vorschriften der Artikel 5, 6 und 7 abweichen.
+1
 2
 
 3. Besonderes
@@ -178,16 +177,13 @@ Art. 9
 
 Wahlfächerwechsel
 
-1
-
 Ein Wechsel des Grundlagenfachs Latein zu Englisch kann während der 3.
 und 4. Klasse auf ein schriftliches, begründetes Gesuch hin durch die Schulleitung jeweils auf Ende eines Semesters bewilligt werden.
+1
 
 3
 
 IV B/4/10
-2
-
 Am Ende des ersten Semesters der 4. Klasse kann ein Wechsel des
 Schwerpunktfaches auf ein schriftliches, begründetes Gesuch hin durch die
 Schulleitung bewilligt werden.
@@ -196,11 +192,11 @@ Nach der 4. Klasse ist ein Wechsel des Schwerpunktfachs unzulässig, es
 sei denn, er werde durch eine Repetition erzwungen.
 4
 Ergänzungs- und Integrationsfach können nur infolge einer Repetition gewechselt werden.
+2
+
 Art. 10
 
 Abwesenheit
-
-1
 
 Lernende, die drei bis sechs Monate von der Schule abwesend sind, treten
 bei der Rückkehr mit bisherigem Promotionsstand wieder in die gleiche
@@ -211,6 +207,8 @@ Lernende, die mehr als sechs Monate von der Schule abwesend sind, treten bei der
 Die Rückkehr muss spätestens ein Jahr vor der Maturität erfolgen.
 4
 Bei Vorliegen besonderer Umstände kann der Klassenkonvent der ursprünglichen Klasse von den Bestimmungen des Absatzes 2 abweichen.
+1
+
 Art. 11
 1
 
@@ -222,10 +220,9 @@ Art. 12
 
 Berichterstattung
 
-1
-
 Dem Kantonsschulrat ist schriftlich über die Promotionsentscheide, über
 Wechsel des Schwerpunktfachs oder über mehrmonatige Abwesenheit Bericht zu erstatten.
+1
 
 4. Schlussbestimmungen
 Art. 13 *
@@ -236,18 +233,18 @@ Art. 14
 
 Inkrafttreten; Aufhebung bisherigen Rechts
 
-1
-
 Diese Verordnung tritt auf den 12. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom
 14. November 1989 für die Maturitätsabteilungen der Kantonsschule. *
-Art. 15 *
 1
+
+Art. 15 *
 
 Übergangsbestimmung zur Änderung vom 28. Juni 2011
 
 Die Änderung von Artikel 4, 7 und 9 gilt nicht für Lernende, welche im
 Schuljahr 2011/12 die 4. oder 5. Klasse besuchen. Für Lernende, die in eine
 andere Klasse wechseln, gelten die für diese Stufe massgebenden Vorschiften. Über die Modalitäten entscheidet die Schulleitung. *
+1
 
 4
 
@@ -450,7 +447,7 @@ SBE VIII/5 273
 
 Art. 4 Abs. 1, a., 11.
 
-eingefügt
+geändert
 
 SBE VIII/5 273
 
@@ -460,7 +457,7 @@ SBE VIII/5 273
 
 Art. 4 Abs. 1, a., 11.
 
-geändert
+eingefügt
 
 SBE VIII/5 273
 
@@ -807,6 +804,36 @@ geändert
 
 SBE 2014 55
 
+04.07.2019
+
+01.08.2019
+
+Art. 4 Abs. 1, a., 12.
+
+geändert
+
+SBE 2019 15
+
+04.07.2019
+
+01.08.2019
+
+Art. 4 Abs. 1, a., 13.
+
+eingefügt
+
+SBE 2019 15
+
+04.07.2019
+
+01.08.2019
+
+Art. 4 Abs. 1, b., 13.
+
+geändert
+
+SBE 2019 15
+
 6
 
 IV B/4/10
@@ -1102,6 +1129,26 @@ eingefügt
 
 SBE XI/1 1
 
+Art. 4 Abs. 1, a., 12.
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 15
+
+Art. 4 Abs. 1, a., 13.
+
+04.07.2019
+
+01.08.2019
+
+eingefügt
+
+SBE 2019 15
+
 Art. 4 Abs. 1, b., 3.
 
 28.06.2011
@@ -1152,6 +1199,16 @@ geändert
 
 SBE XII/2 146
 
+Art. 4 Abs. 1, b., 13.
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 15
+
 Art. 4 Abs. 1, b., 14.
 
 06.07.2006
@@ -1161,6 +1218,19 @@ Art. 4 Abs. 1, b., 14.
 eingefügt
 
 SBE X/3 128
+
+7
+
+IV B/4/10
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 4 Abs. 1, b., 14.
 
@@ -1191,19 +1261,6 @@ Art. 4 Abs. 2
 aufgehoben
 
 SBE XI/1 1
-
-7
-
-IV B/4/10
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 5
 
