@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.118"
 title: "Kantonsratsbeschluss betreffend Integrationsklassen auf der Primarstufe für Kinder aus dem Asyl und Flüchtlingsbereich"
 lang: "de"
-version: "2016-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.118/versions/2937/show_as_json"
+version: "2019-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.118/versions/2938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21624"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss betreffend Integrationsklassen auf der Primarstufe für Kinder aus dem Asyl- und Flüchtlingsbereich
 
-Vom 24. November 2016 (Stand 1. August 2016)
+Vom 24. November 2016 (Stand 1. August 2019)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Vergütung
 
-<sup>1</sup> Für eine Integrationsklasse wird einer Standortgemeinde Fr. 20'000.- pro Monat vergütet.
+<sup>1</sup> Für eine Integrationsklasse werden einer Standortgemeinde Fr. 25'000.- pro Monat vergütet. \*
 
 ###### § 3 Kostenverteilung
 
@@ -52,12 +52,14 @@ GS 2017/008
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 24.11.2016 | 01.08.2016 | Erlass | Erstfassung | GS 2017/008 |
+| 27.06.2019 | 01.08.2019 | § 2 Abs. 1 | geändert | GS 2019/051 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.11.2016 | 01.08.2016 | Erstfassung | GS 2017/008 |
+| § 2 Abs. 1 | 27.06.2019 | 01.08.2019 | geändert | GS 2019/051 |
 
 [^1]: BGS 111.1
 [^2]: BGS 412.11
