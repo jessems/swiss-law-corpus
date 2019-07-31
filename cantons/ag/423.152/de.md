@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/3437/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/193695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Promotion und die Maturität an den Mittelschulen
 (Maturitätsverordnung)
-Vom 23. Juni 1999 (Stand 1. August 2018)
+Vom 23. Juni 1999 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 50 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -46,7 +46,7 @@ Eine allfällige Probezeit dauert bis zum Ende des 1. Semesters.
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 1999 S. 141
+1999 S. 141
 
 1
 
@@ -81,7 +81,7 @@ Promotionsfächer
 Promotionsfächer bis Ende der 2. Klasse sind:
 a) * die Grundlagenfächer beziehungsweise die Fachbereiche Deutsch, Französisch (oder in der 2. Klasse das Freifach Italienisch), Englisch, Mathematik,
 Bildnerisches Gestalten oder Musik (mit Instrumentalunterricht), Physik (nur
-in der 2. Klasse), Chemie, Biologie, Geschichte, Geografie, die obligatorischen Fächer Einführung in Wirtschaft und Recht (zählt nicht für den Promotionsentscheid am Ende der Probezeit) sowie Informatik, und
+in der 2. Klasse), Chemie, Biologie, Geschichte, Geografie, die obligatorischen Fächer Einführung in Wirtschaft und Recht (zählt nicht für den Promo tionsentscheid am Ende der Probezeit) sowie Informatik, und
 b)
 das Akzentfach.
 2
@@ -148,11 +148,14 @@ Nichtbeförderung
 1
 Wer am Ende eines Schuljahres die Voraussetzungen von § 6 erstmals nicht erfüllt,
 wird nicht befördert.
-2
-Eine freiwillige Repetition gilt als Nichtbeförderung.
+
 3
 
 423.152
+2
+
+Eine freiwillige Repetition gilt als Nichtbeförderung.
+
 § 8
 Entlassung
 1
@@ -190,23 +193,22 @@ Prüfungstermin, Zulassung
 Die Maturitätsprüfung findet am Ende des Lehrgangs statt. *
 2
 Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahrs in der Regel an
-derjenigen Mittelschule, an welcher die Prüfung abgelegt wird, sowie die fristge rechte Abgabe der Maturaarbeit und deren Präsentation voraus. *
+derjenigen Mittelschule, an welcher die Prüfung abgelegt wird, sowie die fristgerechte Abgabe der Maturaarbeit und deren Präsentation voraus. *
+
+4
+
+423.152
 § 13
 Prüfungsziel, Inhalte und Anforderungen
 1
 Die Schülerinnen und Schüler haben sich durch die Maturitätsprüfung über die von
 der Schule vermittelten Kenntnisse, über allgemeine Bildung und Hochschulreife
 auszuweisen. *
-4
-
-423.152
 2
-
 Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
+3
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den
 Lehrplanzielen.
-3
-
 § 14 * Prüfungsfächer
 1
 Prüfungsfächer sind:
@@ -264,13 +266,13 @@ Zeugnisnoten des Wiederholungsjahres für die Maturität.
 3.2. Organisation
 § 18 * Maturitätsprüfungskommission
 1
-Der Erziehungsrat ernennt auf die Dauer von vier Jahren eine Maturitätsprüfungs kommission, bestehend aus
+Der Erziehungsrat ernennt auf die Dauer von vier Jahren eine Maturitätsprüfungskommission, bestehend aus
 a)
 zwei Mitgliedern des Erziehungsrats, welche das Präsidium und Vizepräsidium innehaben,
 b)
 12 bis 16 Mitgliedern als Ressortleiterinnen beziehungsweise Ressortleiter,
 c)
-je einer Vertreterin oder einem Vertreter der Rektorenkonferenz und des De partements Bildung, Kultur und Sport mit beratender Stimme.
+je einer Vertreterin oder einem Vertreter der Rektorenkonferenz und des Departements Bildung, Kultur und Sport mit beratender Stimme.
 2
 Die Maturitätsprüfungskommission ist insbesondere zuständig für
 a)
@@ -303,7 +305,6 @@ Schulen,
 c)
 Berichterstattung über den Verlauf der Prüfungen an den einzelnen Schulen
 zuhanden der Maturitätsprüfungskommission.
-
 6
 
 423.152
@@ -397,16 +398,17 @@ wiederholen. Schülerinnen und Schüler des Lehrgangs für Spitzensportlerinnen 
 2
 Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Maturitätsfächern und Fachbereichen dispensieren lassen, in welchen sie beim ersten Versuch
 mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch. *
-2bis
-Die Studierenden müssen keine neue Maturaarbeit erstellen, wenn beim ersten
-Versuch die Arbeit mindestens mit der Note 5 bewertet worden ist. *
+
 8
 
 423.152
+2bis
+
+Den Schülerinnen und Schülern steht es frei, eine zweite Maturaarbeit zu verfassen. Nachbesserungen an der zuerst erstellten Maturaarbeit sind nicht zulässig. Im
+Falle des Verfassens einer zweiten Maturaarbeit zählt die für diese Arbeit erzielte
+Note als Maturitätsnote. *
 3
-
 Eine dritte Maturitätsprüfung ist nicht gestattet.
-
 § 28
 Maturitätsausweis
 1
@@ -441,27 +443,21 @@ d)
 die Noten in den Freifächern Französisch, Italienisch und Griechisch, sofern
 sie bis zur Maturität besucht wurden.
 
+9
+
+423.152
 5. Übergangs- und Schlussbestimmungen
 § 29
 Aufhebung bisherigen Rechts
 1
 Die Verordnung über die Maturitätsprüfungen an den Aargauischen Mittelschulen
 vom 27. Oktober 1975 1) ist aufgehoben.
-
-1)
-
-AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41; 1995 S. 1
-
-9
-
-423.152
 2
-
-Die Verordnung über den Erwerb eines eidgenössisch anerkannten Maturitätszeugnisses am Pädagogisch-sozialen Gymnasium vom 15. Mai 1996 1) wird aufgehoben. *
+Die Verordnung über den Erwerb eines eidgenössisch anerkannten Maturitätszeugnisses am Pädagogisch-sozialen Gymnasium vom 15. Mai 1996 2) wird aufgehoben. *
 § 30
 Änderung bisherigen Rechts
 1
-Die Verordnung über die Promotion an den Mittelschulen vom 18. März 1974 2)
+Die Verordnung über die Promotion an den Mittelschulen vom 18. März 1974 3)
 wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 31
@@ -493,6 +489,17 @@ Publikation und Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 1999 in Kraft.
 
+1)
+2)
+3)
+
+10
+
+AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41; 1995 S. 1
+AGS 1996 S. 116
+AGS Bd. 8 S. 689; aufgehoben (AGS 2000 S. 101)
+
+423.152
 Aarau, 23. Juni 1999
 
 Regierungsrat Aargau
@@ -501,13 +508,7 @@ PFISTERER
 Staatsschreiber
 PFIRTER
 
-1)
-2)
-
-10
-
-AGS 1996 S. 116
-AGS Bd. 8 S. 689; aufgehoben (AGS 2000 S. 101)
+11
 
 423.152
 
@@ -575,6 +576,8 @@ Beschluss
 20.10.2010
 20.10.2010
 
+12
+
 Inkrafttreten
 01.08.2002
 01.08.2002
@@ -765,69 +768,67 @@ geändert
 geändert
 
 AGS Fundstelle
-AGS 2002 S. 173
-AGS 2002 S. 173
-AGS 2002 S. 173
-AGS 2002 S. 173
-AGS 2003 S. 129
-AGS 2003 S. 129
-AGS 2003 S. 129
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2008 S. 101
-AGS 2008 S. 101
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2011/3-14
-AGS 2011/3-14
-AGS 2011/3-14
-
-11
+2002 S. 173
+2002 S. 173
+2002 S. 173
+2002 S. 173
+2003 S. 129
+2003 S. 129
+2003 S. 129
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2008 S. 101
+2008 S. 101
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2011/3-14
+2011/3-14
+2011/3-14
 
 423.152
 Beschluss
@@ -850,8 +851,7 @@ Beschluss
 09.05.2018
 09.05.2018
 09.05.2018
-
-12
+15.05.2019
 
 Inkrafttreten
 01.08.2011
@@ -873,6 +873,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2019
 
 Element
 § 15 Abs. 4
@@ -894,6 +895,7 @@ Element
 § 12 Abs. 2
 § 17 Abs. 1
 § 17 Abs. 2
+§ 27 Abs. 2bis
 
 Änderung
 geändert
@@ -915,27 +917,31 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
-AGS 2011/3-14
-AGS 2011/3-14
-AGS 2013/1-5
-AGS 2013/1-5
-AGS 2013/7-16
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
+2011/3-14
+2011/3-14
+2013/1-05
+2013/1-05
+2013/7-16
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2017/5-21
+2017/5-21
+2017/5-21
+2018/4-18
+2018/4-18
+2018/4-18
+2019/3-14
+
+13
 
 423.152
 
@@ -1000,8 +1006,10 @@ Ingress
 § 27 Abs. 1
 § 27 Abs. 2
 § 27 Abs. 2bis
+§ 27 Abs. 2bis
 § 28 Abs. 1
-§ 28 Abs. 2, lit. f)
+
+14
 
 Beschluss
 19.05.2010
@@ -1063,7 +1071,7 @@ Beschluss
 19.05.2010
 16.04.2003
 14.05.2008
-14.05.2008
+15.05.2019
 14.05.2008
 
 Inkrafttreten
@@ -1126,7 +1134,7 @@ Inkrafttreten
 01.08.2010
 01.07.2003
 01.08.2008
-01.08.2008
+01.08.2019
 01.08.2008
 
 Änderung
@@ -1193,72 +1201,71 @@ geändert
 geändert
 
 AGS Fundstelle
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2008 S. 101
-AGS 2013/7-16
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2008 S. 158
-AGS 2016/3-3
-AGS 2017/5-21
-AGS 2008 S. 158
-AGS 2017/5-21
-AGS 2010 S. 152
-AGS 2017/5-21
-AGS 2010 S. 152
-AGS 2016/3-3
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2008 S. 101
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2010 S. 152
-AGS 2018/4-18
-AGS 2010 S. 152
-AGS 2002 S. 173
-AGS 2002 S. 173
-AGS 2011/3-14
-AGS 2011/3-14
-AGS 2007 S. 67
-AGS 2011/3-14
-AGS 2007 S. 67
-AGS 2011/3-14
-AGS 2007 S. 67
-AGS 2011/3-14
-AGS 2002 S. 173
-AGS 2007 S. 67
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2016/3-3
-AGS 2008 S. 158
-AGS 2010 S. 152
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2002 S. 173
-AGS 2008 S. 158
-AGS 2010 S. 152
-AGS 2013/1-5
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2007 S. 67
-AGS 2016/3-3
-AGS 2008 S. 158
-AGS 2007 S. 67
-AGS 2010 S. 152
-AGS 2003 S. 129
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-
-13
+2010 S. 152
+2010 S. 152
+2008 S. 101
+2013/7-16
+2010 S. 152
+2010 S. 152
+2008 S. 158
+2016/3-03
+2017/5-21
+2008 S. 158
+2017/5-21
+2010 S. 152
+2017/5-21
+2010 S. 152
+2016/3-03
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2008 S. 101
+2010 S. 152
+2010 S. 152
+2010 S. 152
+2018/4-18
+2010 S. 152
+2002 S. 173
+2002 S. 173
+2011/3-14
+2011/3-14
+2007 S. 67
+2011/3-14
+2007 S. 67
+2011/3-14
+2007 S. 67
+2011/3-14
+2002 S. 173
+2007 S. 67
+2018/4-18
+2018/4-18
+2007 S. 67
+2007 S. 67
+2007 S. 67
+2016/3-03
+2008 S. 158
+2010 S. 152
+2008 S. 158
+2008 S. 158
+2002 S. 173
+2008 S. 158
+2010 S. 152
+2013/1-05
+2008 S. 158
+2008 S. 158
+2007 S. 67
+2016/3-03
+2008 S. 158
+2007 S. 67
+2010 S. 152
+2003 S. 129
+2008 S. 158
+2019/3-14
+2008 S. 158
 
 423.152
 Element
+§ 28 Abs. 2, lit. f)
 § 28 Abs. 2, lit. g)
 § 28 Abs. 2, lit. h)
 § 28 Abs. 2, lit. i)
@@ -1279,9 +1286,8 @@ Element
 § 31 Abs. 8
 § 31 Abs. 9
 
-14
-
 Beschluss
+14.05.2008
 14.05.2008
 02.05.2007
 02.05.2007
@@ -1303,6 +1309,7 @@ Beschluss
 28.10.2015
 
 Inkrafttreten
+01.08.2008
 01.08.2008
 01.08.2007
 01.08.2007
@@ -1327,6 +1334,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1345,22 +1353,25 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
-AGS 2008 S. 158
-AGS 2007 S. 67
-AGS 2007 S. 67
-AGS 2003 S. 129
-AGS 2008 S. 158
-AGS 2010 S. 152
-AGS 2003 S. 129
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2016/3-3
-AGS 2008 S. 158
-AGS 2016/3-3
-AGS 2008 S. 158
-AGS 2016/3-3
-AGS 2013/1-5
-AGS 2016/3-3
+2008 S. 158
+2008 S. 158
+2007 S. 67
+2007 S. 67
+2003 S. 129
+2008 S. 158
+2010 S. 152
+2003 S. 129
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2008 S. 158
+2016/3-03
+2008 S. 158
+2016/3-03
+2008 S. 158
+2016/3-03
+2013/1-05
+2016/3-03
+
+15
