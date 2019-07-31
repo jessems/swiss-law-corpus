@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.11"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.11/versions/1500/show_as_json"
+version: "2019-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.11/versions/2101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17505"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über die Volksschule
 
-vom 29.08.2007 (Stand 01.01.2018)
+(VG)
+
+vom 29.08.2007 (Stand 01.08.2019)
 
 # 1. Allgemeine Bestimmungen
 
@@ -255,11 +257,11 @@ vom 29.08.2007 (Stand 01.01.2018)
 
 <sup>2</sup> Wenn triftige Gründe vorliegen, kann das Departement die vorzeitige Entlassung aus der Schulpflicht bewilligen.
 
-###### § 39 Finanzielle Beiträge[^1]
+###### § 39 Finanzielle Beiträge \*
 
-<sup>1</sup> Für obligatorische Klassenverlegungen, Exkursionen und Lager sowie andere Pflichtveranstaltungen können Beiträge erhoben werden. \*
+<sup>1</sup> Die Schulgemeinden können von den Erziehungsberechtigten Beiträge für obligatorische Klassenverlegungen, Exkursionen, Lager und andere Pflichtveranstaltungen im Umfang der zu Hause anfallenden durchschnittlichen Einsparungen erheben. \*
 
-<sup>2</sup> In besonderen Fällen können Schüler und Schülerinnen zum Besuch von Sprachkursen verpflichtet werden. Den Erziehungsberechtigten kann dafür und für allenfalls beizuziehende Dolmetscherdienste eine Kostenbeteiligung auferlegt werden. \*
+<sup>2</sup> … \*
 
 # 4. Schüler und Schülerinnen
 
@@ -432,7 +434,7 @@ vom 29.08.2007 (Stand 01.01.2018)
 
 ###### § 60 Organisation und Verfahren
 
-<sup>1</sup> Das Gesetz über die Gemeinden[^2] und das Gesetz über das Stimm- und Wahlrecht[^3] finden für Schulgemeinden Anwendung, soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Das Gesetz über die Gemeinden[^1] und das Gesetz über das Stimm- und Wahlrecht[^2] finden für Schulgemeinden Anwendung, soweit dieses Gesetz nichts anderes bestimmt.
 
 <sup>2</sup> Neue und geänderte Schulgemeindeordnungen bedürfen der Bewilligung durch das Departement. \*
 
@@ -442,7 +444,7 @@ vom 29.08.2007 (Stand 01.01.2018)
 
 <sup>2</sup> Unter den gleichen Voraussetzungen kann der Regierungsrat solche Änderungen anordnen und die Auflagen oder Bedingungen dazu festlegen. Die beteiligten Schulgemeinden sind anzuhören.
 
-<sup>3</sup> Der Kanton fördert insbesondere den Zusammenschluss von Primarschulgemeinden und die Bildung von Volksschulgemeinden, welche den Zielen von Absatz 1 entsprechen.
+<sup>3</sup> Der Kanton fördert insbesondere den Zusammenschluss von Primarschulgemeinden und die Bildung von Volksschulgemeinden, welche den Zielen von Abs. 1 entsprechen.
 
 ###### § 62 Übertragung der Aufgaben der Schulgemeinde an die Politische Gemeinde
 
@@ -498,7 +500,7 @@ vom 29.08.2007 (Stand 01.01.2018)
 
 ###### § 68b \* Übergangsbestimmung Ferien
 
-<sup>1</sup> Die Einführung der neuen Ferienregelung gemäss § 35 Absatz 2 erfolgt innert zwei Jahren.
+<sup>1</sup> Die Einführung der neuen Ferienregelung gemäss § 35 Abs. 2 erfolgt innert zwei Jahren.
 
 ###### § 69 Aufhebung bisherigen Rechtes
 
@@ -506,7 +508,7 @@ vom 29.08.2007 (Stand 01.01.2018)
 
 ###### § 70 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^4].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^3].
 
 ABl. 36/2007
 
@@ -532,8 +534,11 @@ ABl. 36/2007
 | § 35 Abs. 2 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 35 Abs. 3 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
 | § 37 Abs. 1 | 10.11.2010 | 01.01.2012 | geändert | ABl. 51/2010 |
+| § 39 | 01.10.2018 | 01.08.2019 | Titel geändert | ABl. 40/2018 |
 | § 39 Abs. 1 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
+| § 39 Abs. 1 | 01.10.2018 | 01.08.2019 | geändert | ABl. 40/2018 |
 | § 39 Abs. 2 | 18.11.2015 | 01.08.2016 | eingefügt | ABl. 48/2015 |
+| § 39 Abs. 2 | 01.10.2018 | 01.08.2019 | aufgehoben | ABl. 40/2018 |
 | § 41 | 03.03.2010 | 01.01.2011 | geändert | ABl. 10/2010 |
 | § 41a | 03.03.2010 | 01.01.2011 | eingefügt | ABl. 10/2010 |
 | § 41a Abs. 2 | 18.11.2015 | 01.08.2016 | geändert | ABl. 48/2015 |
@@ -563,7 +568,6 @@ ABl. 36/2007
 | § 68a | 18.11.2015 | 01.08.2016 | aufgehoben | ABl. 48/2015 |
 | § 68b | 18.11.2015 | 01.08.2016 | eingefügt | ABl. 48/2015 |
 
-[^1]: § 39 aufgehoben, BGE 2C_206/2016 vom 7. Dezember 2017.
-[^2]: 131.1
-[^3]: 161.1
-[^4]: In Kraft gesetzt auf den 1. Januar 2008.
+[^1]: RB 131.1
+[^2]: RB 161.1
+[^3]: In Kraft gesetzt auf den 1. Januar 2008.
