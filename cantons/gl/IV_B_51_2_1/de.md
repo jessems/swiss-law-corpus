@@ -3,120 +3,92 @@ jurisdiction: "GL"
 number: "IV B/51/2/1"
 title: "Verordnung über die Steuerung und die Aufgaben in der Berufsbildung"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/39092/de"
+version: "2019-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/2/1/versions/2117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7670"
-format: "pdf"
+format: "lexwork"
 ---
 
 IV B/51/2/1
-Verordnung über die Steuerung und die Aufgaben in der
-Berufsbildung
+
+Verordnung über die Steuerung und die Aufgaben in der Berufsbildung
+
 (Berufsbildungsverordnung, BBV)
-Vom 28. Juni 2017 (Stand 1. September 2017)
+
+Vom 28.06.2017 (Stand 01.08.2019)
 
 Der Landrat,
-gestützt auf Artikel 5 des Einführungsgesetzes zum Bundesgesetz über die
-Berufsbildung1),
+
+gestützt auf Artikel 5 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^1],
+
 erlässt:
-Art. 1
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1
+<sup>1</sup> Diese Verordnung regelt die Steuerung und die Zuordnung von Aufgaben der kantonalen Schulen und der weiteren auf Kantonsgebiet tätigen Bildungsanbieter.
 
-Diese Verordnung regelt die Steuerung und die Zuordnung von Aufgaben
-der kantonalen Schulen und der weiteren auf Kantonsgebiet tätigen Bildungsanbieter.
-2
-Sie gilt für den Bereich:
-a.
-der beruflichen Grundbildung;
-b.
-der beruflichen Weiterbildung;
-c.
-der höheren Berufsbildung.
-Art. 2
+<sup>2</sup> Sie gilt für den Bereich:
 
-Angebote im Kanton
+- a. der beruflichen Grundbildung;
+- b. der beruflichen Weiterbildung;
+- c. der höheren Berufsbildung.
 
-1
+###### Art. 2 Angebote im Kanton
 
-Bildungsgänge mit hoher Nachfrage sind soweit wie möglich vom Kanton
-selber oder im Auftrag durch Dritte anzubieten.
-2
-Inhalt und Standort der Angebote sind so auszurichten, dass mit einem
-wirtschaftlich günstigen Betrieb dem Bedarf entsprochen werden kann.
-3
-Die Führung der kaufmännischen Berufsfachschule wird an den Kaufmännischen Verband übertragen.
-Art. 3
-1
+<sup>1</sup> Bildungsgänge mit hoher Nachfrage sind soweit wie möglich vom Kanton selber oder im Auftrag durch Dritte anzubieten.
 
-Zuordnung der Bildungsangebote
+<sup>2</sup> Inhalt und Standort der Angebote sind so auszurichten, dass mit einem wirtschaftlich günstigen Betrieb dem Bedarf entsprochen werden kann.
 
-Der Regierungsrat legt die Bildungsgänge an den kantonalen Schulen fest.
+<sup>3</sup> Die Führung der kaufmännischen Berufsfachschule wird an den Kaufmännischen Verband übertragen.
 
-Art. 4
+###### Art. 3 Zuordnung der Bildungsangebote
 
-Leistungsaufträge
+<sup>1</sup> Der Regierungsrat legt die Bildungsgänge an den kantonalen Schulen fest.
 
-1
+###### Art. 4 Leistungsaufträge
 
-Der Regierungsrat kann mit Bildungsanbietern Leistungsaufträge über die
-im Kanton anzubietenden Bildungsgänge abschliessen.
-Art. 5
+<sup>1</sup> Der Regierungsrat kann mit Bildungsanbietern Leistungsaufträge über die im Kanton anzubietenden Bildungsgänge abschliessen.
 
-Auftragsgegenstand
+###### Art. 5 Auftragsgegenstand
 
-1
+<sup>1</sup> Die Leistungsaufträge regeln insbesondere:
 
-Die Leistungsaufträge regeln insbesondere:
-a.
-die anzubietenden Bildungsgänge;
-b.
-die Grundzüge der Organisation von Schulen, die von Gesetzes wegen
-im Kanton zu führen und einer selbständigen Trägerschaft übertragen
-sind;
-1)
+- a. die anzubietenden Bildungsgänge;
+- b. die Grundzüge der Organisation von Schulen, die von Gesetzes wegen im Kanton zu führen und einer selbständigen Trägerschaft übertragen sind;
+- c. das Verfahren zur Festlegung der Höhe der Abgeltung;
+- d. die Qualitätssicherung;
+- e. Rechnungslegung und Berichterstattung.
 
-GS IV B/51/1
+###### Art. 6 Genehmigung durch den Landrat
+
+<sup>1</sup> Der Abschluss oder die Anpassung von Leistungsaufträgen unterliegt der Genehmigung des Landrats, wenn sich der Kanton zu erheblichen Leistungen über die Tarife von interkantonalen Vereinbarungen hinaus verpflichtet.
+
+<sup>2</sup> Eine Mehrleistung gilt als erheblich, wenn sie jährlich wiederkehrend den Betrag von 40 000 Franken überschreitet.
+
+<sup>3</sup> Die in Artikel 2 Absatz 1 des EG BBG genannten Schulen sind vom Genehmigungsvorbehalt ausgenommen.
+
+###### Art. 7 Berufsbildungskommission
+
+<sup>1</sup> Die kantonale Berufsbildungskommission amtet als Prüfungskommission. \*
+
+<sup>2</sup> Der Regierungsrat regelt die Zusammensetzung sowie die weiteren Aufgaben der Kommission. \*
 
 SBE 2017 19
 
-1
+# Änderungstabelle - Nach Beschluss
 
-IV B/51/2/1
-c.
-d.
-e.
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 28.06.2017 | 01.09.2017 | Erlass | Erstfassung | SBE 2017 19 |
+| 24.10.2018 | 01.08.2019 | Art. 7 Abs. 1 | geändert | SBE 2019 26 |
+| 24.10.2018 | 01.08.2019 | Art. 7 Abs. 2 | geändert | SBE 2019 26 |
 
-das Verfahren zur Festlegung der Höhe der Abgeltung;
-die Qualitätssicherung;
-Rechnungslegung und Berichterstattung.
+# Änderungstabelle - Nach Artikel
 
-Art. 6
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.06.2017 | 01.09.2017 | Erstfassung | SBE 2017 19 |
+| Art. 7 Abs. 1 | 24.10.2018 | 01.08.2019 | geändert | SBE 2019 26 |
+| Art. 7 Abs. 2 | 24.10.2018 | 01.08.2019 | geändert | SBE 2019 26 |
 
-Genehmigung durch den Landrat
-
-1
-
-Der Abschluss oder die Anpassung von Leistungsaufträgen unterliegt der
-Genehmigung des Landrats, wenn sich der Kanton zu erheblichen Leistungen über die Tarife von interkantonalen Vereinbarungen hinaus verpflichtet.
-2
-Eine Mehrleistung gilt als erheblich, wenn sie jährlich wiederkehrend den
-Betrag von 40 000 Franken überschreitet.
-3
-Die in Artikel 2 Absatz 1 des EG BBG genannten Schulen sind vom Genehmigungsvorbehalt ausgenommen.
-Art. 7
-1
-
-Berufsbildungskommission
-
-Die kantonale Berufsbildungskommission amtet als Prüfungskommission
-für die Lehrabschluss- und Berufsmaturitätsprüfungen. Der Regierungsrat
-kann ihr weitere Aufgaben zuweisen.
-2
-Die Kommission wird aus Delegierten der Berufsfachschulen sowie der
-kantonalen Amtsstelle gebildet. Jede Aufsichtskommission bestimmt ein
-Mitglied aus dem Kreis der Organisationen der Arbeitswelt und eine Vertretung ihrer Schulleitung.
-
-2
+[^1]: GS IV B/51/1
