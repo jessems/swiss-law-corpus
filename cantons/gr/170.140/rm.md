@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50179/rm"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/207187/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
-dals 08-12-2005 (versiun dals 01-01-2018)
+dals 08-12-2005 (versiun dals 01-08-2019)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 32 al. 1 da la constituziun chantunala 2) e sin l'art. 69 da la lescha
@@ -836,11 +836,11 @@ la participaziun a sesidas da cumissiun ordaifer la sessiun (art. 41), dentant
 maximalmain per duas sesidas per sessiun. La presidenta u il president da la fracziun
 trametta la glista da preschientscha al departament da finanzas e vischnancas. *
 2
-Ultra da quai survegnan las fracziuns annualmain ina indemnisaziun da basa da
-4000 francs ed ina indemnisaziun da 300 francs per mintga commembra e
-commember da fracziun. Il dretg d'ina indemnisaziun da 300 francs han er quellas
-commembras e quels commembers dal cussegl grond che n'appartegnan betg ad ina
-fracziun.
+Per sustegnair lur activitad parlamentara survegnan las fracziuns ultra da quai
+mintg'onn ina indemnisaziun da basa da 12 000 francs ed ina indemnisaziun da 500
+francs per mintga commembra e commember da la fracziun. Il dretg da
+l'indemnisaziun da 500 francs han er quellas commembras e quels commembers dal
+cussegl grond che n'appartegnan betg ad ina fracziun. *
 
 3. Urden general da procedura
 3.1. DISPOSIZIUNS GENERALAS
@@ -1513,6 +1513,7 @@ Conclus
 19-10-2016
 19-10-2016
 04-12-2018
+30-08-2019
 
 Entrada en vigur
 01-08-2006
@@ -1557,6 +1558,7 @@ Entrada en vigur
 01-11-2016
 01-11-2016
 01-01-2018
+01-08-2019
 
 Element
 relasch
@@ -1601,6 +1603,7 @@ Art. 40 al. 1
 Art. 40 al. 2
 Art. 40 al. 3
 Art. 37 al. 1
+Art. 43 al. 2
 
 Modificaziun
 emprima versiun
@@ -1645,6 +1648,7 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2007, 1043
@@ -1656,6 +1660,7 @@ Publicaziun en la CUL
 2016-024
 2016-024
 2018-018
+2019-020
 
 27
 
@@ -1690,6 +1695,7 @@ Art. 41 al. 3
 Art. 41a
 Art. 42
 Art. 43 al. 1
+Art. 43 al. 2
 Art. 46a
 Art. 62
 Art. 62 al. 1
@@ -1736,6 +1742,7 @@ Conclus
 18-04-2012
 18-04-2012
 12-06-2014
+30-08-2019
 23-04-2013
 18-04-2012
 18-04-2012
@@ -1780,6 +1787,7 @@ Entrada en vigur
 01-08-2012
 01-08-2012
 01-08-2014
+01-08-2019
 01-06-2013
 01-08-2012
 01-08-2012
@@ -1824,6 +1832,7 @@ aboliziun
 integraziun
 midada dal titel
 midada
+midada
 integraziun
 midada dal titel
 midada
@@ -1849,5 +1858,6 @@ Publicaziun en la CUL
 2016-024
 2016-024
 2016-024
+2019-020
 2015-014
 -

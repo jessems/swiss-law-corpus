@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50179/it"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/207187/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 gennaio 2018)
+del 8 dicembre 2005 (stato 1 agosto 2019)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
-visti l'art. 32 cpv. 1 della Costituzione cantonale2) e l'art. 69 della legge sul Gran
+Il Gran Consiglio del Cantone dei Grigioni1),
+visti l'art. 32 cpv. 1 della Costituzione cantonale 2) e l'art. 69 della legge sul Gran
 Consiglio3);
 visto il rapporto della Conferenza dei presidenti del 19 settembre 2005,
 decide:
@@ -64,7 +64,7 @@ CSC 170.100
 
 La Segreteria del Gran Consiglio pubblica di volta in volta nel Foglio ufficiale cantonale la data dell'apertura delle sessioni.
 5
-Il Gran Consiglio viene convocato per eventuali ulteriori sessioni a norma dell'arti colo 6 capoverso 2 della legge sul Gran Consiglio1).
+Il Gran Consiglio viene convocato per eventuali ulteriori sessioni a norma dell'articolo 6 capoverso 2 della legge sul Gran Consiglio1).
 6
 Gli affari non sbrigati vengono riportati sull'elenco delle trattande della sessione seguente.
 Art. 2
@@ -117,7 +117,7 @@ Consiglio (eletto/-a quale membro del Gran Consiglio), giura innanzi a Dio di ad
 prestato ripetendo: „Lo giuro“.
 2
 La formula della promessa solenne è la seguente: „Lei, eletto/-a quale Presidente
-del Gran Consiglio (eletto/-a quale membro del Gran Consiglio), promette di adempiere tutti i doveri del suo ufficio secondo scienza e coscienza.“ La promessa solenne viene prestata ripetendo: „Lo prometto“.
+del Gran Consiglio (eletto/-a quale membro del Gran Consiglio), promette di adempiere tutti i doveri del suo ufficio secondo scienza e coscienza.“ La promessa solen ne viene prestata ripetendo: „Lo prometto“.
 Art. 8
 Festeggiamenti per il presidente del Gran Consiglio
 1
@@ -298,7 +298,7 @@ Se le commissioni giungono a nuove cognizioni o proposte, prima della conclusion
 Art. 18
 Rapporto
 1
-Nella misura in cui la commissione non decida altrimenti, il relatore in Gran Consiglio è il presidente della commissione.
+Nella misura in cui la commissione non decida altrimenti, il relatore in Gran Consi glio è il presidente della commissione.
 
 2.4.2. Commissioni permanenti
 Art. 19
@@ -370,7 +370,7 @@ verifica l'andamento della trattazione di incarichi accolti e se necessario prop
 e)
 controlla se si è tenuto conto delle osservazioni da essa fatte in precedenti rapporti di attività;
 f)
-istruisce ai sensi dell'articolo 56 della legge sul Gran Consiglio 1) i ricorsi di vigilanza contro il Governo indirizzati al Gran Consiglio.
+istruisce ai sensi dell'articolo 56 della legge sul Gran Consiglio1) i ricorsi di vigilanza contro il Governo indirizzati al Gran Consiglio.
 3
 La Commissione della gestione in qualità di istanza di verifica delle finanze:
 a)
@@ -388,7 +388,7 @@ c)
 esamina nell'ambito dell'alta vigilanza i rapporti di gestione/conti an-nuali di
 istituzioni indipendenti di diritto pubblico alle quali il Cantone versa importanti sussidi;
 d)
-presenta un rapporto aggiuntivo sul piano finanziario;
+presenta un corapporto sul piano finanziario;
 e) * …
 4
 La Commissione della gestione può inoltre:
@@ -426,7 +426,7 @@ La Commissione della gestione redige annualmente un rapporto sulla propria attiv
 2
 In merito ad affari particolarmente importanti la Commissione della gestione informa il Gran Consiglio durante l'anno e se necessario formula proposte.
 3
-La Conferenza dei presidenti, i membri del Governo, la Segreteria del Gran Consiglio e la Cancelleria dello Stato ricevono per informazione una lista delle trattande
+La Conferenza dei presidenti, i membri del Governo, la Segreteria del Gran Consi glio e la Cancelleria dello Stato ricevono per informazione una lista delle trattande
 della seduta della commissione plenaria.
 4
 Vengono informati mediante estratti dei protocolli, il Governo in merito a decisioni
@@ -442,7 +442,7 @@ Commissione di giustizia e sicurezza
 1. Grandezza, compiti e competenze
 1
 La Commissione di giustizia e sicurezza esamina e sorveglia l'attività dei tribunali
-cantonali, nonché delle commissioni di vigilanza sui notai e sugli avvocati ed esami na in via preliminare i loro rapporti di gestione. Essa si compone di 11 membri.
+cantonali, nonché delle commissioni di vigilanza sui notai e sugli avvocati ed esamina in via preliminare i loro rapporti di gestione. Essa si compone di 11 membri.
 2
 Essa esamina in via preliminare all'indirizzo del Gran Consiglio in particolare le
 seguenti pratiche:
@@ -521,7 +521,7 @@ sue sedute membri del Gran Consiglio e del Governo come pure i collaboratori dip
 Art. 29
 Commissioni preparatorie
 1
-Su proposta dalla Conferenza dei presidenti il Gran Consiglio nomina le commis sioni preparatorie. È garantito il diritto di presentare candidati fra i membri del Gran
+Su proposta dalla Conferenza dei presidenti il Gran Consiglio nomina le commissioni preparatorie. È garantito il diritto di presentare candidati fra i membri del Gran
 Consiglio.
 Art. 30
 Commissione parlamentare d'inchiesta
@@ -609,7 +609,7 @@ stessi hanno sostenuto dinanzi al Gran Consiglio.
 170.140
 3
 
-La Commissione di redazione decide in merito alle proposte di rettifica e all'appro vazione formale del protocollo.
+La Commissione di redazione decide in merito alle proposte di rettifica e all'approvazione formale del protocollo.
 
 2.6. INDENNITÀ DEI DEPUTATI E DELLE FRAZIONI
 2.6.1. Deputati
@@ -679,7 +679,7 @@ un'indennità a titolo di presidenza di 1000 franchi all'anno. *
 2
 Per la partecipazione a sedute di commissioni al di fuori della sessione, il rimborso
 spese ammonta a 60 franchi. Se dopo la conclusione della seduta della commissione
-il domicilio non può essere raggiunto usando i mezzi di trasporto pubblici, il rimbor so spese ammonta a 210 franchi. Lo stesso vale per un deputato il quale, usando i
+il domicilio non può essere raggiunto usando i mezzi di trasporto pubblici, il rimborso spese ammonta a 210 franchi. Lo stesso vale per un deputato il quale, usando i
 mezzi di trasporto pubblici, non può presentarsi puntualmente alla seduta della commissione.
 3
 …*
@@ -717,9 +717,9 @@ deputati percepiscono diarie, rimborsi spese, rimborsi per spese di viaggio e in
 al di fuori della sessione (art. 41), al massimo però per due sedute ogni sessione. Il
 presidente della frazione trasmette la lista delle presenze al Dipartimento delle finanze e dei comuni. *
 2
-Le frazioni ricevono inoltre annualmente un'indennità di base di 4 000 franchi e
-un'indennità di 300 franchi per ogni membro della frazione. Anche i deputati al Gran
-Consiglio che non fanno parte di una frazione hanno diritto all'indennità di 300 fran chi.
+A supporto della propria attività parlamentare, le frazioni ricevono inoltre annualmente un'indennità di base di 12 000 franchi e un'indennità di 500 franchi per ogni
+membro della frazione. Anche i deputati al Gran Consiglio che non fanno parte di
+una frazione hanno diritto all'indennità di 500 franchi. *
 
 3. Regolamento di procedura generale
 3.1. DISPOSIZIONI GENERALI
@@ -863,7 +863,7 @@ Ad eccezione dei relatori delle commissioni e del rappresentante del Governo gli
 oratori non possono di regola parlare per più di dieci minuti ciascuno e per più di
 due volte sulla stessa questione.
 2
-La proposta di chiudere la discussione su un determinato oggetto deve essere vota ta senza ulteriore discussione. Se il Gran Consiglio la approva con una maggioranza
+La proposta di chiudere la discussione su un determinato oggetto deve essere votata senza ulteriore discussione. Se il Gran Consiglio la approva con una maggioranza
 di due terzi, solo gli oratori già annunciati ed i membri del Governo ottengono anco ra la parola. È fatto salvo l'articolo 57.
 3
 Il Gran Consiglio può decidere con una maggioranza di due terzi eccezioni alle restrizioni di cui al capoverso 1.
@@ -889,7 +889,7 @@ dei presidenti, limitare il dibattito e le richieste di parola.
 Art. 59
 Introduzione
 1
-Prima della votazione il presidente comunica al Gran Consiglio il testo delle proposte presentate e ordina in quale modo si debba votare. Obiezioni al riguardo sono
+Prima della votazione il presidente comunica al Gran Consiglio il testo delle propo ste presentate e ordina in quale modo si debba votare. Obiezioni al riguardo sono
 evase immediatamente dal Consiglio.
 Art. 60
 Pluralità di proposte
@@ -1068,7 +1068,7 @@ Procedura
 Durante ogni sessione si tiene un'ora delle domande.
 2
 Le domande al Governo devono essere inoltrate in forma scritta alla Segreteria del
-Gran Consiglio al più tardi una settimana prima dell'inizio della sessione. Quest'ulti ma le inoltra al Governo. Le domande inoltrate vengono consegnate al Gran Consiglio all'inizio della sessione. Non avviene una lettura in Gran Consiglio. *
+Gran Consiglio al più tardi una settimana prima dell'inizio della sessione. Quest'ultima le inoltra al Governo. Le domande inoltrate vengono consegnate al Gran Consiglio all'inizio della sessione. Non avviene una lettura in Gran Consiglio. *
 3
 La risposta da parte del Governo avviene oralmente nella stessa sessione. È consentita una domanda ulteriore.
 
@@ -1115,7 +1115,7 @@ La commissione:
 a)
 esamina in via preliminare il progetto presentato. Essa può proporre delle modifiche o presentare un controprogetto;
 b)
-può chiedere per la preparazione la collaborazione del Dipartimento compe tente, tuttavia il Governo rimane libero per quanto concerne la sua presa di posizione;
+può chiedere per la preparazione la collaborazione del Dipartimento competente, tuttavia il Governo rimane libero per quanto concerne la sua presa di posizione;
 c)
 sottopone l'esito delle sue deliberazioni al Governo e se necessario alle cerchie
 interessate per una presa di posizione;
@@ -1177,11 +1177,11 @@ Art. 80
 Diritto applicabile
 1
 Le questioni che non sono disciplinate nel regolamento organico del Gran Consiglio, si giudicano per analogia secondo le disposizioni della legge sull'esercizio dei
-diritti politici nel Cantone dei Grigioni 1).
+diritti politici nel Cantone dei Grigioni1).
 Art. 81
 Scrutatori e comunicazione dei risultati
 1
-La Conferenza dei presidenti nomina speciali scrutatori per l'accertamento dei risultati dell'elezione.
+La Conferenza dei presidenti nomina speciali scrutatori per l'accertamento dei ri sultati dell'elezione.
 2
 L'elezione rispettivamente la rielezione deve essere comunicata per iscritto agli
 eletti, qualora essi non siano membri del Governo o del Gran Consiglio.
@@ -1196,7 +1196,7 @@ La formula del giuramento è la seguente: „Voi, eletti quali membri del Govern
 giurate innanzi a Dio di adempiere tutti i doveri del vostro ufficio secondo scienza e
 coscienza“. Testo del giuramento: „Lo giuro.“
 3
-La formula della promessa solenne è la seguente: „Voi, eletti quali membri del Governo, promettete di adempiere tutti i doveri del vostro ufficio secondo scienza e co scienza“. Testo della promessa solenne: „Lo prometto.“
+La formula della promessa solenne è la seguente: „Voi, eletti quali membri del Go verno, promettete di adempiere tutti i doveri del vostro ufficio secondo scienza e co scienza“. Testo della promessa solenne: „Lo prometto.“
 Art. 83
 Presidenti dei tribunali
 1
@@ -1294,6 +1294,7 @@ Decisione
 19.10.2016
 19.10.2016
 04.12.2018
+30.08.2019
 
 26
 
@@ -1340,6 +1341,7 @@ Entrata in vigore
 01.11.2016
 01.11.2016
 01.01.2018
+01.08.2019
 
 Elemento
 atto normativo
@@ -1384,6 +1386,7 @@ Art. 40 cpv. 1
 Art. 40 cpv. 2
 Art. 40 cpv. 3
 Art. 37 cpv. 1
+Art. 43 cpv. 2
 
 Cambiamento
 prima versione
@@ -1428,6 +1431,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2007, 1043
@@ -1439,6 +1443,7 @@ Rimando AGS
 2016-024
 2016-024
 2018-018
+2019-020
 
 170.140
 
@@ -1471,6 +1476,7 @@ Art. 41 cpv. 3
 Art. 41a
 Art. 42
 Art. 43 cpv. 1
+Art. 43 cpv. 2
 Art. 46a
 Art. 62
 Art. 62 cpv. 1
@@ -1515,6 +1521,7 @@ Decisione
 18.04.2012
 18.04.2012
 12.06.2014
+30.08.2019
 23.04.2013
 18.04.2012
 18.04.2012
@@ -1559,6 +1566,7 @@ Entrata in vigore
 01.08.2012
 01.08.2012
 01.08.2014
+01.08.2019
 01.06.2013
 01.08.2012
 01.08.2012
@@ -1603,6 +1611,7 @@ abrogazione
 introduzione
 modifica titolo
 modifica
+modifica
 introduzione
 modifica titolo
 modifica
@@ -1628,6 +1637,7 @@ Rimando AGS
 2016-024
 2016-024
 2016-024
+2019-020
 2015-014
 -
 
