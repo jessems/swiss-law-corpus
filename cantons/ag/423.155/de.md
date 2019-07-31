@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/2621/show_as_json"
+version: "2019-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/2734/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Handelsmittelschule
 
 (V HMS)
 
-Vom 19.05.2010 (Stand 01.08.2018)
+Vom 19.05.2010 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) sowie die Berufsmaturität kaufmännischer Richtung an Handelsmittelschulen. \*
+<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) sowie die Berufsmaturität kaufmännischer Richtung an Handelsmittelschulen. \*
 
 ###### § 2 Beurteilung
 
@@ -115,13 +115,27 @@ beschliesst:
 
 ###### § 11 \* …
 
-# 3. Eidgenössisches Fähigkeitszeugnis Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil)
+# 3. EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) \*
 
 ###### § 12 Qualifikationsverfahren
 
 <sup>1</sup> Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^4].
 
 <sup>2</sup> Das BKS entscheidet auf Antrag der Schulleitung über das Bestehen des schulischen Teils des Qualifikationsverfahrens. \*
+
+# 3.<sup>bis</sup> Betrieblicher Praxisaufenthalt (Langzeitpraktikum) und Ersatzprüfung \*
+
+###### § 12a \* Nichteintritt in das Langzeitpraktikum
+
+<sup>1</sup> Wer selbst mit einer hypothetischen Note 6,0 in der interdisziplinären Projektarbeit (IDPA) weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf ein Eintritt in das Langzeitpraktikum erfolgen.
+
+<sup>2</sup> Wer nach Wiederholung des letzten Schuljahrs die Bedingungen gemäss Absatz 1 ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen.
+
+###### § 12b \* Ersatzprüfung
+
+<sup>1</sup> Wer selbst mit einer hypothetischen Note 6,0 in der IDPA die schulischen Bedingungen für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) nicht erfüllt, jedoch diejenigen für das Bestehen des Berufsmaturitätsabschlusses, kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden.
+
+<sup>2</sup> Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
 
 # 4. Berufsmaturität
 
@@ -204,17 +218,19 @@ beschliesst:
 - a) \* die Abschlussprüfung in denjenigen Fächern wiederholen, in denen eine ungenügende Note erzielt wurde,
 - b) \* vor einem zweiten Versuch das letzte Schuljahr wiederholen. Die Abschlussprüfung ist in diesem Fall in allen Fächern zu wiederholen.
 
-<sup>3</sup> Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf ein Eintritt in den betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. \*
+<sup>3</sup> Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. \*
+
+<sup>4</sup> Wer nach Wiederholung des letzten Schuljahrs und absolviertem Langzeitpraktikum die Bestehensbedingungen nicht erfüllt, wird aus der Schule entlassen. \*
 
 ###### § 27 Ersatzprüfung
 
-<sup>1</sup> Wer die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, nicht aber diejenigen für den Erwerb des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden. \*
+<sup>1</sup> Wer die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, nicht aber die schulischen Bedingungen für den Erwerb des EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden. \*
 
 <sup>2</sup> Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
 
 ###### § 28 Erlangung des Berufsmaturitätszeugnisses
 
-<sup>1</sup> Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das eidgenössische Fähigkeitszeugnis Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) besitzt.
+<sup>1</sup> Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das EFZ Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) besitzt. \*
 
 ###### § 29 \* …
 
@@ -228,11 +244,13 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2015/16 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Im Falle der Repetition gelten für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2014/15 begonnen haben, die Bestimmungen des neuen Rechts. Die Erfahrungsnoten werden auf Basis jener Noten berechnet, die während der Repetition und den nachfolgenden Semestern bis Ende der 3. Klasse erreicht werden. Sofern bestimmte Fächer nicht belegt werden konnten, sind für den schulischen Teil des Qualifikationsverfahrens oder den Berufsmaturitätsabschluss jene Noten massgebend, die in vergleichbaren Fächern vor der Repetition erworben wurden. \*
+<sup>5</sup> … \*
 
-<sup>6</sup> Für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2015/16 begonnen haben, gilt hinsichtlich der Fremdsprachen das bisherige Recht. \*
+<sup>6</sup> … \*
+
+<sup>7</sup> Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
 
 ###### § 31 Publikation und Inkrafttreten
 
@@ -336,6 +354,19 @@ Dr. Grünenfelder
 | 09.05.2018 | 01.08.2018 | § 19 Abs. 1 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 19 Abs. 2 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 19 Abs. 3 | geändert | 2018/4-18 |
+| 15.05.2019 | 01.08.2019 | § 1 Abs. 1 | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | Titel 3. | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | Titel 3.<sup>bis</sup> | eingefügt | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 12a | eingefügt | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 12b | eingefügt | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 26 Abs. 3 | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 26 Abs. 4 | eingefügt | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 27 Abs. 1 | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 28 Abs. 1 | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 30 Abs. 4 | aufgehoben | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 30 Abs. 5 | aufgehoben | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 30 Abs. 6 | aufgehoben | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 30 Abs. 7 | eingefügt | 2019/3-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -344,6 +375,7 @@ Dr. Grünenfelder
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 156 |
 | Ingress | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 1 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 1 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
 | Titel 2. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 3 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
@@ -371,7 +403,11 @@ Dr. Grünenfelder
 | § 9 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 10 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 11 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-32 |
+| Titel 3. | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 12 Abs. 2 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| Titel 3.<sup>bis</sup> | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| § 12a | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| § 12b | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
 | Titel 4.1. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 13 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 13 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
@@ -408,7 +444,11 @@ Dr. Grünenfelder
 | § 26 Abs. 2, lit. a) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 26 Abs. 2, lit. b) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 | § 26 Abs. 3 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 26 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
+| § 26 Abs. 4 | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
 | § 27 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 27 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
+| § 28 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 29 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 30 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-32 |
 | § 30 Abs. 1 | 02.11.2011 | 01.01.2012 | geändert | 2011/6-18 |
@@ -419,8 +459,12 @@ Dr. Grünenfelder
 | § 30 Abs. 3 | 11.05.2011 | 01.08.2011 | eingefügt | 2011/3-32 |
 | § 30 Abs. 3 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 30 Abs. 4 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 30 Abs. 4 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-14 |
 | § 30 Abs. 5 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 30 Abs. 5 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-14 |
 | § 30 Abs. 6 | 03.05.2017 | 01.08.2017 | eingefügt | 2017/5-20 |
+| § 30 Abs. 6 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-14 |
+| § 30 Abs. 7 | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
 
 [^1]: SAR 422.200
 [^2]: SAR 423.120
