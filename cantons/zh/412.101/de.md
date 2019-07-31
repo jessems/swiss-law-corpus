@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/412.101-101.html"
+version: "2019-08-01"
+source: "https://zh.odat.ch/cc/412.101-106.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -312,27 +312,17 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Der Stundenplan gilt in der Regel für ein Schuljahr und nennt Ort und Zeit von Unterricht und Betreuung. Halbe Lektionen sind nicht zulässig.
 
-<sup>3</sup> Die Unterrichts- oder Betreuungszeiten am Vormittag dauern grundsätzlich von 8 bis 12 Uhr. Sofern es die Organisation einer Schule erfordert, kann die Schulpflege die Unterrichts- oder Betreuungszeiten um höchstens 20 Minuten pro Vormittag verkürzen. Grössere Abweichungen für besondere Schulanlässe bleiben vorbehalten.
+<sup>3</sup> Die Blockzeiten dauern grundsätzlich von 8 bis 12 Uhr. Sofern es die Organisation einer Schule erfordert, kann die Schulpflege die Blockzeiten um höchstens 20 Minuten pro Vormittag verkürzen. Grössere Abweichungen für besondere Schulanlässe bleiben vorbehalten.[^13]
 
 <sup>4</sup> Kann eine Lehrperson den Unterricht nicht erteilen, ist eine Stellvertretung zu organisieren oder eine anderweitige Betreuung zu gewährleisten.
 
-###### § 27 Tagesstrukturen (§ 27 Abs. 3 VSG)
-
-<sup>1</sup> Die Gemeinden erheben den Bedarf an Tagesstrukturen über Befragungen oder über die allgemeine Elternmitwirkung.
-
-<sup>2</sup> Sie stellen in der Zeit zwischen 7.30 Uhr und 18.00 Uhr dem tatsächlichen Bedarf entsprechende weiter gehende Tagesstrukturen zur Verfügung.[^3]
-
-<sup>3</sup> Besteht für gewisse Zeiten bei weniger als zehn Schülerinnen oder Schülern pro Schule Bedarf an weiter gehenden Tagesstrukturen, sind Lösungen im Einzelfall zulässig.[^3]
-
-<sup>4</sup> Können Schülerinnen und Schüler den Weg zwischen Schule und weiter gehenden Tagesstrukturen aufgrund der Länge oder Gefährlichkeit nicht selbstständig zurücklegen, ordnet die Schulpflege geeignete Massnahmen an.[^13]
-
-<sup>5</sup> Die Elternbeiträge für alle Leistungen im Zusammenhang mit Tagesstrukturen dürfen höchstens kostendeckend sein.[^13]
+###### § 27[^14]
 
 ###### § 28 Absenzen (§ 28 VSG)
 
 <sup>1</sup> Bleibt eine Schülerin oder ein Schüler wegen Krankheit oder aus anderen unvorhersehbaren Gründen dem Unterricht ganz oder teilweise fern, benachrichtigen die Eltern unverzüglich die Schule.
 
-<sup>2</sup> Bei vorhersehbaren Absenzen ersuchen die Eltern rechtzeitig um Dispensation. Dauert die Absenz mehr als zwölf Schulwochen, ist die Schülerin oder der Schüler von der Schule abzumelden.[^13]
+<sup>2</sup> Bei vorhersehbaren Absenzen ersuchen die Eltern rechtzeitig um Dispensation. Dauert die Absenz mehr als zwölf Schulwochen, ist die Schülerin oder der Schüler von der Schule abzumelden.[^15]
 
 ###### § 29 Dispensation (§ 28 VSG) – a. für einen bestimmten Zeitraum
 
@@ -347,9 +337,9 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 - e. aussergewöhnlicher Förderbedarf von besonderen künstlerischen und sportlichen Begabungen,
 - f. Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
 
-<sup>3</sup> ...[^14]
+<sup>3</sup> ...[^16]
 
-###### § 29a[^15] b. für bestimmte Fächer
+###### § 29a[^17] b. für bestimmte Fächer
 
 <sup>1</sup> Die Gemeinden können Schülerinnen und Schüler ausnahmsweise vorübergehend oder dauernd von bestimmten Fächern oder Teilen davon dispensieren.
 
@@ -384,7 +374,150 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>3</sup> In die Schulferien fallende Feiertage werden nicht kompensiert.
 
-### C. Beurteilung und Promotion
+### C. Tagesstrukturen[^18]
+
+###### § 32a[^18] Angebot (§ 30 a VSG)
+
+<sup>1</sup> Die Gemeinden stellen in der Zeit zwischen 7.30 Uhr und 18 Uhr Tagesstrukturen zur Verfügung, die dem tatsächlichen Bedarf entsprechen.
+
+<sup>2</sup> Besteht bei einer Schule für gewisse Zeiten ein Bedarf für weniger als zehn Schülerinnen oder Schüler, sind Lösungen im Einzelfall zulässig.
+
+<sup>3</sup> Können Schülerinnen und Schüler den Weg zwischen Schule und Tagesstrukturen aufgrund der Länge oder Gefährlichkeit nicht selbstständig zurücklegen, ordnet die Schulpflege geeignete Massnahmen an.
+
+<sup>4</sup> Die Elternbeiträge für alle Leistungen im Zusammenhang mit Tagesstrukturen dürfen höchstens kostendeckend sein.
+
+###### § 32b[^18] Betreuungsschlüssel (§ 30 e VSG) – a. Anwendbarkeit
+
+<sup>1</sup> Der Betreuungsschlüssel gemäss § 30 e VSG gilt für Tagesstrukturen auf der Kindergarten- und Primarstufe, welche die Zeit nach den Blockzeiten abdecken.
+
+<sup>2</sup> Für private Tagesstrukturen und von Gemeinden geführte Tagesstrukturen, die nicht Teil einer Tagesschule sind, gilt der Betreuungsschlüssel gemäss § 30 e VSG nur, wenn eine Betreuung im Umfang von § 30 c Abs. 2 und 3 VSG angeboten wird. Für die Berechnung des Umfangs werden nur die Angebote nach den Blockzeiten berücksichtigt.
+
+###### § 32c[^18] b. besondere Betreuungsansprüche
+
+Als Kinder mit besonderen Betreuungsansprüchen gemäss § 30 e Abs. 1 VSG gelten insbesondere Kinder der Kindergartenstufe.
+
+###### § 32d[^18] c. grössere Gruppen
+
+Wird von den Gruppengrössen abgewichen,
+
+- a. ist zu gewährleisten, dass die Schülerinnen und Schüler ihrem Entwicklungsstand entsprechend betreut werden und sich jederzeit an ihnen vertraute Betreuungspersonen wenden können,
+- b. ist den Bedürfnissen der betreuten Kinder nach Zugehörigkeit, Orientierung und Ruhe sowie ihren unterschiedlichen Interessen mit besonderen Massnahmen Rechnung zu tragen.
+
+###### § 32e[^18] d. Tagesschulen
+
+<sup>1</sup> Tagesschulen können bei den folgenden Angeboten von den Vorgaben gemäss § 30 e Abs. 2 VSG abweichen:
+
+- a. Mittagsverpflegung,
+- b. Kursen,
+- c. offenen Angeboten in Einzelfällen.
+
+<sup>2</sup> Sie können unabhängig vom Angebot die alleinige Betreuung einer Klasse einer Lehrperson übertragen, die diese Klasse regelmässig unterrichtet.
+
+###### § 32f[^18] Berufsausbildung (§ 30 e Abs. 2 VSG)
+
+<sup>1</sup> Als ausgebildete Betreuungspersonen gelten Personen mit einem der folgenden inländischen Ausbildungsabschlüsse:
+
+- a. Eidgenössisches Fähigkeitszeugnis als Fachfrau bzw. Fachmann Betreuung,
+- b. Diplom als Kindererzieherin bzw. Kindererzieher HF,
+- c. Diplom als Sozialpädagogin bzw. Sozialpädagoge HF,
+- d. Unterrichtsberechtigung als Lehrperson für die Volksschule im Kanton Zürich,
+- e. Hochschuldiplom als Sozialpädagogin bzw. Sozialpädagoge oder Hochschuldiplom in Sozialer Arbeit,
+- f. Hochschuldiplom in Erziehungswissenschaften oder klinischer Heilpädagogik oder Psychologie,
+- g. von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkanntes Diplom als Sonderpädagogin bzw. Sonderpädagoge, Logopädin bzw. Logopäde oder Psychomotorikerin bzw. Psychomotoriker.
+
+<sup>2</sup> Die Ausbildungsabschlüsse gemäss lit. e und f genügen den Anforderungen nur, wenn sie mindestens 60 Kreditpunkte voraussetzen.
+
+<sup>3</sup> Das Volksschulamt kann
+
+- a. Ausbildungsabschlüsse anerkennen, die den Ausbildungen gemäss Abs. 1 entsprechen,
+- b. im Einzelfall Personen als ausgebildete Betreuungspersonen zulassen, deren abgeschlossene Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Verbindung mit ihrer Berufserfahrung es als gleichwertig zu den Abschlüssen gemäss Abs. 1 erachtet.
+
+<sup>4</sup> Ausländische Ausbildungen müssen von der zuständigen eidgenössischen oder kantonalen Stelle als gleichwertig anerkannt sein. Die in Deutschland abgeschlossene Ausbildung als staatlich anerkannte Erzieherin bzw. staatlich anerkannter Erzieher gilt als gleichwertig.
+
+###### § 32g[^18] Bewilligungspflichtige Kinderhorte (§§ 30 c und 30 d VSG) – a. Bewilligung
+
+<sup>1</sup> Die Trägerschaft reicht mit dem Bewilligungsgesuch ein:
+
+- a. das pädagogische Konzept,
+- b. Angaben zur Organisation,
+- c. Angaben zum eingesetzten Personal,
+- d. Angaben zu den Örtlichkeiten und deren Ausstattung,
+- e. das Sicherheitskonzept,
+- f. das Finanzierungskonzept.
+
+<sup>2</sup> Die Trägerschaft muss die Bewilligung und deren Erneuerung spätestens drei Monate beantragen vor
+
+- a. der vorgesehenen Eröffnung,
+- b. dem Ablauf der Bewilligung bei befristeten Bewilligungen,
+- c. der Änderung, aufgrund deren die Anpassung beantragt wird.
+
+<sup>3</sup> Die Standortgemeinde nimmt vor der ersten Bewilligungserteilung im Kinderhort einen Augenschein vor.
+
+<sup>4</sup> Sind die Bewilligungsvoraussetzungen nur teilweise erfüllt, kann die Bewilligung befristet oder mit Auflagen verbunden werden.
+
+<sup>5</sup> Sind die Bewilligungsvoraussetzungen nicht mehr erfüllt, wird die Bewilligung in der Regel auf Ende des Schuljahres entzogen. In dringenden Fällen ist ein sofortiger Entzug möglich.
+
+###### § 32h[^18] b. pädagogisches Konzept
+
+Die Trägerschaft erlässt ein pädagogisches Konzept. Dieses enthält insbesondere
+
+- a. die pädagogischen Leitideen,
+- b. die Ziele der Betreuung,
+- c. die Ausgestaltung des Angebots,
+- d. die Zusammenarbeit mit den Eltern und der Schule,
+- e. allfällige Massnahmen gemäss § 32 d.
+
+###### § 32i[^18] c. Organisation
+
+Die Unterlagen zur Organisation enthalten insbesondere
+
+Angaben
+
+- a. zur Trägerschaft,
+- b. zur Anzahl und Grösse der Gruppen,
+- c. zu den Öffnungszeiten,
+- d. zu den Aufnahme- und Abmeldemodalitäten,
+- e. zur Höhe der Elternbeiträge.
+
+###### § 32j[^18] d. Personal
+
+<sup>1</sup> Die Trägerschaft belegt, dass
+
+- a. ausreichend Personal, insbesondere mit den erforderlichen Ausbildungen gemäss § 32 f, angestellt ist,
+- b. vor der Einstellung der Mitarbeitenden und danach alle vier Jahre ein aktueller Strafregisterauszug eingeholt wurde,
+- c. bei Kinderhorten mit mehr als 22 Plätzen ein ausreichendes Pensum für die pädagogische und personelle Leitung zur Verfügung steht.
+
+<sup>2</sup> Die Leitung des Kinderhortes verfügt über eine Ausbildung gemäss § 32 f und über die erforderlichen Fähigkeiten in der Personalführung.
+
+###### § 32k[^18] e. Örtlichkeiten und Ausstattung
+
+<sup>1</sup> Der Kinderhort verfügt in der Regel über mindestens zwei flexibel nutzbare, gut überschaubare Aufenthaltsräume mit ausreichend Tageslicht. Zusätzlich stehen die erforderlichen Nebenräume zur Verfügung.
+
+<sup>2</sup> Die Aufenthaltsräume und deren Ausstattung sind kindgerecht und sicher. Sie ermöglichen unterschiedliche Aktivitäten, insbesondere das Spiel und das Bewegungsspiel, das gemeinsame Essen und das ungestörte Lösen von Hausaufgaben. Rückzugmöglichkeiten sind vorhanden.
+
+<sup>3</sup> In den Aufenthaltsräumen stehen pro Platz mindestens vier Quadratmeter Fläche zur Verfügung.
+
+<sup>4</sup> In unmittelbarer Nähe sind angemessene Spielmöglichkeiten im Freien und Sportmöglichkeiten vorhanden.
+
+###### § 32l[^18] f. Sicherheit
+
+<sup>1</sup> Die Trägerschaft erlässt ein Sicherheitskonzept. Dieses enthält insbesondere
+
+- a. das Vorgehen bei medizinischen und anderen Notfällen,
+- b. Regelungen zum Übergang der Verantwortung für die Kinder zwischen Eltern, Schule und Kinderhort,
+- c. Grundsätze zur Hygiene.
+
+<sup>2</sup> Sie belegt darin die Abnahme durch die Bau- und Feuerpolizei und die Anmeldung beim Lebensmittelinspektorat.
+
+###### § 32m[^18] g. Finanzen und Versicherung
+
+<sup>1</sup> Die Trägerschaft reicht mit dem erstmaligen Bewilligungsgesuch einen Finanzplan für die ersten drei Betriebsjahre des Kinderhortes ein.
+
+<sup>2</sup> Im Rahmen der Bewilligungserneuerung reicht sie eine aktuelle Jahresrechnung und ein Budget ein.
+
+<sup>3</sup> Für den Betrieb des Kinderhortes besteht eine angemessene Versicherung.
+
+### D.[^13] Beurteilung und Promotion
 
 ###### § 33 Schullaufbahnentscheide (§ 32 VSG)
 
@@ -470,7 +603,7 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 44 Schulpflege (§ 42 VSG)
 
-<sup>1</sup> Lehrpersonen mit einem Pensum von zehn oder mehr Wochenlektionen werden jährlich während mindestens einer Lektion von einem Mitglied der Schulpflege besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^13]
+<sup>1</sup> Lehrpersonen mit einem Pensum von zehn oder mehr Wochenlektionen werden jährlich während mindestens einer Lektion von einem Mitglied der Schulpflege besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^15]
 
 <sup>2</sup> Die Schulpflege kann die in § 42 Abs. 3 VSG aufgeführten Kompetenzen nicht an ein anderes Organ delegieren. Sie kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, dem Schulsekretariat oder einer anderen von ihr angestellten Person übertragen.
 
@@ -482,7 +615,7 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 46 Schulkonferenz (§ 45 VSG)
 
-<sup>1</sup> Der Schulkonferenz gehören die Schulleitung und alle Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an der entsprechenden Schule an.[^16]
+<sup>1</sup> Der Schulkonferenz gehören die Schulleitung und alle Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an der entsprechenden Schule an.[^19]
 
 <sup>2</sup> Die Schulpflege regelt die Teilnahme und das Stimmrecht weiterer Mitarbeiterinnen und Mitarbeiter an den Sitzungen der Schulkonferenz.
 
@@ -492,10 +625,10 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 Die Qualitätssicherung erfolgt über
 
-- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^17] vom 1. Juli 2002,
+- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^20] vom 1. Juli 2002,
 - b. die schulinterne Qualitätssicherung,
 - c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^18][^19].
+- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^21][^22].
 
 ###### § 48[^12] Schulinterne Qualitätssicherung
 
@@ -528,7 +661,7 @@ Die Qualitätssicherung erfolgt über
 
 <sup>2</sup> Die Beurteilungsteams werden so zusammengesetzt, dass die für die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
 
-###### § 51[^20] c. Berichterstattung
+###### § 51[^23] c. Berichterstattung
 
 <sup>1</sup> Die Fachstelle erstellt einen Bericht über die Ergebnisse der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
 
@@ -542,7 +675,7 @@ Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpf
 
 <sup>1</sup> Lehrpersonen, Schulleitung und Schulpflege arbeiten mit der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
 
-<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^20]
+<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^23]
 
 ## 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 
@@ -721,7 +854,7 @@ Anordnungen der Schulleitung gemäss § 74 VSG, nicht aber deren Begründung, m�
 
 ###### § 76[^5] Aufhebung bisherigen Rechts
 
-Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^21] wird auf den 17. August 2008 aufgehoben.
+Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^24] wird auf den 17. August 2008 aufgehoben.
 
 ###### § 77 Inkrafttreten
 
@@ -741,6 +874,12 @@ Diese Verordnung tritt wie folgt in Kraft:
 
 <sup>3</sup> Die Gemeinde trägt die Kosten der Untersuchung durch eine Privatärztin oder einen Privatarzt gemäss § 17 c Abs. 3, bis sie eine Schulärztin oder einen Schularzt bezeichnet hat.
 
+# Übergangsbestimmung zur Änderung vom 12. Juni 2019
+
+(OS 74, 343)
+
+Die Gemeinden setzen §§ 32 b–32 f für die von ihnen geführten Kinderhorte und Tagesschulen bis 31. Juli 2021 um.
+
 [^1]: OS 61, 224; Begründung siehe ABl 2006, 796.
 [^2]: LS 412.100.
 [^3]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
@@ -753,14 +892,17 @@ Diese Verordnung tritt wie folgt in Kraft:
 [^10]: SR 832.112.31.
 [^11]: LS 818.11.
 [^12]: Inkrafttreten: 20. August 2007.
-[^13]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^14]: Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^15]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^16]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft seit 1. August 2017.
-[^17]: LS 410.1.
-[^18]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^19]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^20]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
-[^21]: LS 412.111.
-[^22]: SR 210.
-[^23]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
+[^13]: Fassung gemäss RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
+[^14]: Aufgehoben durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
+[^15]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^16]: Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^17]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^18]: Eingefügt durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
+[^19]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft seit 1. August 2017.
+[^20]: LS 410.1.
+[^21]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^22]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^23]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
+[^24]: LS 412.111.
+[^25]: SR 210.
+[^26]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
