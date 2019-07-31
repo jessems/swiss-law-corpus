@@ -3,564 +3,575 @@ jurisdiction: "VD"
 number: "400.02.1"
 title: "RÈGLEMENT d'application de la loi du 7 juin 2011 sur l'enseignement obligatoire"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/136083/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/206794/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24291"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2017 (Actuelle)
+Entrée en vigueur dès le 01.08.2019 jusqu'au 31.07.2021 (Actuelle)
+Document généré le : 04.06.2021
 
 RÈGLEMENT
-d'application de la loi du 7 juin 2011 sur
-l'enseignement obligatoire
+400.02.1
+d'application de la loi du 7 juin 2011 sur l'enseignement
+obligatoire
 (RLEO)
 du 2 juillet 2012
-
-400.02.1
-
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 7 juin 2011 sur l'enseignement obligatoire
+vu la loi du 7 juin 2011 sur l'enseignement obligatoire [A]
 vu le préavis du Département de la formation, de la jeunesse et de la culture
-
 arrête
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Chapitre I
 Art. 1
 
-Dispositions générales
-Autorités (LEO art. 1)
+Dispositions générales 1
+Autorités (LEO art. 1) 1
 
-1 Le département en charge de la formation (ci-après : le département) est l'autorité
+1 Le département en charge de la formation (ci-après : le département)[B] est l'autorité compétente pour
 
-compétente pour mettre en œuvre le présent règlement, dans la mesure où celui-ci n'en
-dispose pas autrement.
-2 Le chef du département peut déléguer des compétences à la Direction générale de
+mettre en œuvre le présent règlement, dans la mesure où celui-ci n'en dispose pas autrement.
 
-l'enseignement obligatoire (ci-après : la DGEO) en application de la loi
-du 11 février 1970 sur l'organisation du Conseil d'Etat.
+2 Le chef du département peut déléguer des compétences à la Direction générale de l'enseignement
+
+obligatoire (ci-après : la DGEO) en application de la loi du 11 février 1970 sur l'organisation du Conseil
+d'Etat[C].
+[B] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[C] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 
 Art. 2
 
-Terminologie (LEO art. 4)
+Terminologie (LEO art. 4) 1
 
-1 La désignation des fonctions et des titres indiqués dans le présent règlement
+1 La désignation des fonctions et des titres indiqués dans le présent règlement s'applique
 
-s'applique indifféremment aux femmes et aux hommes.
+indifféremment aux femmes et aux hommes.
 
-2 Dans le cadre du présent règlement, le terme autorité communale désigne également
+2 Dans le cadre du présent règlement, le terme autorité communale désigne également l'autorité qui
 
-l'autorité qui représente un ensemble de communes, au sens de l'article 107a de la loi
-du 28 février 1956 sur les communes.
+représente un ensemble de communes, au sens de l'article 107a de la loi du 28 février 1956 sur les
+communes[D].
+[D] Loi du 28.02.1956 sur les communes (BLV 175.11)
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
 1
 
 Chapitre II
 Art. 3
 
-Finalités et objectifs de l'école
+Finalités et objectifs de l'école 1
 
-Découpage des objectifs d'apprentissages (LEO art. 6)
+Découpage des objectifs d'apprentissages (LEO art. 6) 1
 
-1 Le département décline les objectifs d'apprentissages du plan d'études en objectifs
+1 Le département décline les objectifs d'apprentissages du plan d'études en objectifs annuels dans les
 
-annuels dans les domaines où cela s'avère pertinent. Les établissements sont chargés
-de la mise en œuvre.
+domaines où cela s'avère pertinent. Les établissements sont chargés de la mise en œuvre.
 
 Art. 4
 
-Ethique et cultures religieuses (LEO art. 6 al. 3)
+Ethique et cultures religieuses (LEO art. 6 al. 3) 1
 
-1 L'enseignement éthique et cultures religieuses est dispensé à tous les élèves, dans le
+1 L'enseignement éthique et cultures religieuses est dispensé à tous les élèves, dans le respect des
 
-respect des convictions de chacun. Il est dénué de tout prosélytisme.
+convictions de chacun. Il est dénué de tout prosélytisme.
 
-2 Cette discipline est mentionnée dans la grille horaire. Elle est associée à une autre
+2 Cette discipline est mentionnée dans la grille horaire. Elle est associée à une autre discipline, selon
 
-discipline, selon les objectifs du plan d'études romand (ci-après : PER).
+les objectifs du plan d'études romand (ci-après : PER).
 
 Art. 5
 
-Développement de compétences exceptionnelles (LEO art. 7)
+Développement de compétences exceptionnelles (LEO art. 7) 1
 
-1 Lorsqu'un élève consacre un temps important à l'exercice d'un sport de compétition, à
+1 Lorsqu'un élève consacre un temps important à l'exercice d'un sport de compétition, à une activité
 
-une activité musicale, artistique ou intellectuelle exigeant un entraînement intensif, il
-peut être mis au bénéfice d'un aménagement de son temps scolaire.
+musicale, artistique ou intellectuelle exigeant un entraînement intensif, il peut être mis au bénéfice d'un
+aménagement de son temps scolaire.
+2 Cet aménagement peut prendre la forme d'un allègement pour autant qu'il ne porte pas atteinte au
 
-2 Cet aménagement peut prendre la forme d'un allègement pour autant qu'il ne porte pas
+bon déroulement de la scolarité, qui demeure prioritaire.
 
-atteinte au bon déroulement de la scolarité, qui demeure prioritaire.
+3 La demande est adressée par les parents au directeur de l'établissement scolaire (ci-après : le
 
-3 La demande est adressée par les parents au directeur de l'établissement scolaire (ci-
+directeur), qui décide de l'octroi et le cas échéant de l'ampleur de l'allègement, ainsi que des disciplines
+concernées, dans le cadre fixé par le département.
+4 La participation aux projets "Sport-Art-Etudes" demeure réservée. Le département fixe les conditions
 
-après : le directeur), qui décide de l'octroi et le cas échéant de l'ampleur de l'allègement,
-ainsi que des disciplines concernées, dans le cadre fixé par le département.
-4 La participation aux projets "Sport-Art-Etudes" demeure réservée. Le département fixe
-
-les conditions de cette participation, après consultation des services concernés, ainsi
-que les allègements horaires et les éventuels appuis scolaires dispensés.
+de cette participation, après consultation des services concernés, ainsi que les allègements horaires et
+les éventuels appuis scolaires dispensés.
 
 Art. 6
 
-Participation aux cours de langue et culture d'origine (LEO art. 8)
+Participation aux cours de langue et culture d'origine (LEO art. 8) 1
 
-1 Le directeur facilite l'accès aux locaux scolaires pour l'enseignement de langue et
+1 Le directeur facilite l'accès aux locaux scolaires pour l'enseignement de langue et culture d'origine (ci-
 
-culture d'origine (ci-après : LCO) mis à disposition par les communes, conformément à
-l'article 27, alinéa 3 de la loi. Il transmet aux parents concernés l'information utile.
-2 Les résultats de l'évaluation du travail réalisé lors des cours LCO peuvent être inscrits
+après : LCO) mis à disposition par les communes, conformément à l'article 27, alinéa 3 de la loi[A]. Il
+transmet aux parents concernés l'information utile.
 
-dans l'agenda de l'élève par les enseignants qui les dispensent.
+2 Les résultats de l'évaluation du travail réalisé lors des cours LCO peuvent être inscrits dans l'agenda
+
+de l'élève par les enseignants qui les dispensent.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 7
 
-Propagande (LEO art. 9 et 11)
+Propagande (LEO art. 9 et 11) 1
 
-1 Les élèves ne peuvent pas être utilisés pour la transmission à leurs parents
+1 Les élèves ne peuvent pas être utilisés pour la transmission à leurs parents d'informations à caractère
 
-d'informations à caractère de propagande politique, syndicale, religieuse ou
-commerciale. Ils ne peuvent être enrôlés dans des manifestations visant ces buts.
+de propagande politique, syndicale, religieuse ou commerciale. Ils ne peuvent être enrôlés dans des
+manifestations visant ces buts.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
 2
 
 Art. 8
 
-Egalité (LEO art. 10)
+Egalité (LEO art. 10) 1
 
-1 En collaboration avec le Bureau de l'Egalité, le département met en place des projets
+1 En collaboration avec le Bureau de l'Egalité, le département met en place des projets collectifs visant
 
-collectifs visant à promouvoir l'égalité de droit et de fait entre filles et garçons. Il
-encourage le corps enseignant à développer des initiatives dans ce sens, plus
-particulièrement en matière d'orientation scolaire et professionnelle.
+à promouvoir l'égalité de droit et de fait entre filles et garçons. Il encourage le corps enseignant à
+développer des initiatives dans ce sens, plus particulièrement en matière d'orientation scolaire et
+professionnelle.
+2 Le département soutient, par l'information et la communication, des actions visant à réduire les
 
-2 Le département soutient, par l'information et la communication, des actions visant à
-
-réduire les inégalités, notamment celles liées à l'origine sociale ou ethnique des élèves
-ou à leur orientation sexuelle.
+inégalités, notamment celles liées à l'origine sociale ou ethnique des élèves ou à leur orientation
+sexuelle.
 
 Chapitre III
 Art. 9
 
-Compétences et responsabilités des autorités
+Compétences et responsabilités des autorités 1
 
-Rapport du Conseil d'Etat au Grand Conseil (LEO art. 13 al. 2)
+Rapport du Conseil d'Etat au Grand Conseil (LEO art. 13 al. 2) 1
 
-1 Chaque année, dans le cadre de l'examen des comptes, le Conseil d'Etat présente au
+1 Chaque année, dans le cadre de l'examen des comptes, le Conseil d'Etat présente au Grand Conseil un
 
-Grand Conseil un rapport assorti d'indicateurs sur le fonctionnement de l'école
-obligatoire.
+rapport assorti d'indicateurs sur le fonctionnement de l'école obligatoire.
 
 Art. 10
 
-Engagement des directeurs (LEO art. 15)
+Engagement des directeurs (LEO art. 15) 1
 
-1 Chaque poste vacant de directeur est soumis préalablement à un concours interne à la
+1 Chaque poste vacant de directeur est soumis préalablement à un concours interne à la DGEO, selon
 
-DGEO, selon une procédure simplifiée. Si celle-ci n'aboutit pas, le poste est mis au
-concours publiquement.
+une procédure simplifiée. Si celle-ci n'aboutit pas, le poste est mis au concours publiquement.
 
-2 Les dispositions de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud
+2 Les dispositions de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[E] s'appliquent au
 
-s'appliquent au surplus.
+surplus.
+
+[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 11
 
-Titres et conditions exigés pour les directeurs d'établissements
-scolaires (LEO art. 15)
+Titres et conditions exigés pour les directeurs d'établissements scolaires (LEO art.
+15) 1
 
-1 Les directeurs doivent être porteurs d'un titre requis pour l'enseignement et justifier de
+1 Les directeurs doivent être porteurs d'un titre requis pour l'enseignement et justifier de connaissances
 
-connaissances en matière de gestion, selon les conditions fixées par le département.
-2 Dans des cas exceptionnels, le département peut accepter des candidatures de
+en matière de gestion, selon les conditions fixées par le département.
 
-personnes dont la pratique professionnelle équivaut à ces exigences.
+2 Dans des cas exceptionnels, le département peut accepter des candidatures de personnes dont la
+
+pratique professionnelle équivaut à ces exigences.
 
 Art. 12
 
-Objectifs stratégiques (LEO art. 16 al. 1)
+Objectifs stratégiques (LEO art. 16 al. 1) 1
 
-1 Au début de chaque période législative et après avoir consulté les directeurs, le
+1 Au début de chaque période législative et après avoir consulté les directeurs, le département définit
 
-département définit les objectifs stratégiques à atteindre au cours de la législature. Il
-les communique aux établissements scolaires (ci-après : les établissements), qui sont
-chargés de prendre les mesures utiles à leur mise en œuvre.
-2 Au terme de la législature, le département dresse un état des lieux. Il communique les
+les objectifs stratégiques à atteindre au cours de la législature. Il les communique aux établissements
+scolaires (ci-après : les établissements), qui sont chargés de prendre les mesures utiles à leur mise en
+œuvre.
+2 Au terme de la législature, le département dresse un état des lieux. Il communique les résultats à
 
-résultats à chaque établissement concerné. Au besoin, il propose une aide aux
-établissements en difficulté.
+chaque établissement concerné. Au besoin, il propose une aide aux établissements en difficulté.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
 3
 
 Art. 13
 
-Nature du projet pédagogique (LEO art. 17)
+Nature du projet pédagogique (LEO art. 17) 1
 
-1 Est considéré comme projet pédagogique, au sens de l'article 17 de la loi, un projet
+1 Est considéré comme projet pédagogique, au sens de l'article 17 de la loi[E], un projet dont les buts
 
-dont les buts sont en adéquation avec les objectifs du PER et qui concourt à les faire
-atteindre, soit par un groupe identifié d'élèves, soit par tous les élèves d'un
-établissement, d'une région ou de l'ensemble du canton.
-2 Le département peut mettre en place, en collaboration avec les établissements, des
+sont en adéquation avec les objectifs du PER et qui concourt à les faire atteindre, soit par un groupe
+identifié d'élèves, soit par tous les élèves d'un établissement, d'une région ou de l'ensemble du canton.
+2 Le département peut mettre en place, en collaboration avec les établissements, des projets
 
-projets pédagogiques d'envergure cantonale. Il peut en confier la mise en oeuvre aux
-directeurs.
+pédagogiques d'envergure cantonale. Il peut en confier la mise en oeuvre aux directeurs.
+[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 14
 
-Procédure relative aux projets pédagogiques (LEO art. 17)
+Procédure relative aux projets pédagogiques (LEO art. 17) 1
 
-1 Lorsqu'ils nécessitent des ressources supplémentaires, les projets pédagogiques sont
+1 Lorsqu'ils nécessitent des ressources supplémentaires, les projets pédagogiques sont soumis à
 
-soumis à l'autorisation du service qui les attribue.
+l'autorisation du service qui les attribue.
 
-2 Les projets pédagogiques qui demandent une dérogation aux dispositions du
+2 Les projets pédagogiques qui demandent une dérogation aux dispositions du règlement, à la grille
 
-règlement, à la grille horaire ou au plan d'études sont présentés au département par le
-directeur, avec indication des buts, des moyens nécessaires, de la durée, des effets
-attendus et des modalités d'évaluation. Leur mise en œuvre ne peut intervenir qu'une
-fois l'autorisation délivrée par l'instance compétente.
-3 Les projets pédagogiques soumis à autorisation font l'objet d'un rapport régulier des
+horaire ou au plan d'études sont présentés au département par le directeur, avec indication des buts,
+des moyens nécessaires, de la durée, des effets attendus et des modalités d'évaluation. Leur mise en
+œuvre ne peut intervenir qu'une fois l'autorisation délivrée par l'instance compétente.
+3 Les projets pédagogiques soumis à autorisation font l'objet d'un rapport régulier des établissements à
 
-établissements à la DGEO. Ils sont limités dans le temps.
+la DGEO. Ils sont limités dans le temps.
 
 Art. 15
 
-Délégués dans les organes de coordination (LEO art. 19 et 20)
+Délégués dans les organes de coordination (LEO art. 19 et 20) 1
 
-1 Lorsqu'ils représentent le canton, les collaborateurs du département qui participent à
+1 Lorsqu'ils représentent le canton, les collaborateurs du département qui participent à des organes ou
 
-des organes ou à des commissions de coordination au plan intercantonal sont
-mandatés par le département.
+à des commissions de coordination au plan intercantonal sont mandatés par le département.
+2 Lorsqu'ils représentent la DGEO, les collaborateurs qui participent à des organes ou à des
 
-2 Lorsqu'ils représentent la DGEO, les collaborateurs qui participent à des organes ou à
+commissions de coordination interservices ou interdépartementaux sont mandatés par le directeur
+général de l'enseignement obligatoire (ci-après : le directeur général).
+3 Les collaborateurs chargés de mandats de coordination assurent la liaison entre l'autorité qui les a
 
-des commissions de coordination interservices ou interdépartementaux sont mandatés
-par le directeur général de l'enseignement obligatoire (ci-après : le directeur général).
-3 Les collaborateurs chargés de mandats de coordination assurent la liaison entre
-
-l'autorité qui les a mandatés et les instances de coordination. Ils rendent compte
-régulièrement de leur action.
+mandatés et les instances de coordination. Ils rendent compte régulièrement de leur action.
 
 Art. 16
 
-Bons offices (LEO art. 22)
+Bons offices (LEO art. 22) 1
 
 1 En cas de difficultés qui surgissent :
 
+1
+
 a.
 
-entre les parents et les enseignants, les uns ou les autres peuvent s'adresser par
-écrit au directeur. Le directeur tente une conciliation. Si le conflit n'est pas résolu
-à satisfaction, le directeur saisit le département ;
+entre les parents et les enseignants, les uns ou les autres peuvent s'adresser par écrit au directeur.
+Le directeur tente une conciliation. Si le conflit n'est pas résolu à satisfaction, le directeur saisit le
+département ;
 
 b.
 
-entre les parents ou les enseignants et le directeur, les uns ou les autres peuvent
-s'adresser par écrit au département ;
-
-4
+entre les parents ou les enseignants et le directeur, les uns ou les autres peuvent s'adresser par écrit
+au département ;
 
 c.
 
-entre les enseignants ou le directeur et les autorités communales ou le conseil
-d'établissement, les uns ou les autres peuvent s'adresser par écrit au
-département.
+entre les enseignants ou le directeur et les autorités communales ou le conseil d'établissement, les
+uns ou les autres peuvent s'adresser par écrit au département.
 
-2 Le département tente une conciliation ou désigne un médiateur ou un organe de
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-médiation. Il peut déléguer cette tâche à la DGEO.
+4
+
+2 Le département tente une conciliation ou désigne un médiateur ou un organe de médiation. Il peut
+
+déléguer cette tâche à la DGEO.
 
 Art. 17
 
-Intervention de tiers auprès des élèves (LEO art. 24 al. 2)
+Intervention de tiers auprès des élèves (LEO art. 24 al. 2) 1
 
-1 Hormis le personnel de l'établissement désigné à l'article 48 de la loi et les étudiants
+1 Hormis le personnel de l'établissement désigné à l'article 48 de la loi[A] et les étudiants de la Haute
 
-de la Haute Ecole Pédagogique (ci-après : HEP) en cours de stage, les intervenants
-appelés à délivrer des prestations aux élèves de l'école obligatoire doivent obtenir une
-autorisation préalable du directeur, qui se porte garant de la pertinence de leurs
-interventions.
-2 Un enseignant ne peut solliciter des intervenants extérieurs sans l'autorisation
+Ecole Pédagogique (ci-après : HEP) en cours de stage, les intervenants appelés à délivrer des
+prestations aux élèves de l'école obligatoire doivent obtenir une autorisation préalable du directeur, qui
+se porte garant de la pertinence de leurs interventions.
+2 Un enseignant ne peut solliciter des intervenants extérieurs sans l'autorisation préalable du directeur.
+3 En cas de doute sur l'opportunité ou la qualité d'une intervention, le directeur transmet la demande au
 
-préalable du directeur.
+directeur général.
 
-3 En cas de doute sur l'opportunité ou la qualité d'une intervention, le directeur transmet
+4 Le département fixe dans une directive le cadre des interventions qui peuvent être admises.
 
-la demande au directeur général.
-
-4 Le département fixe dans une directive le cadre des interventions qui peuvent être
-
-admises.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 18
 
-Collaboration Canton-Communes (LEO art. 27)
+Collaboration Canton-Communes (LEO art. 27) 1
 
-1 Dans le cadre de la répartition des tâches fixée par la loi, le canton et les communes se
+1 Dans le cadre de la répartition des tâches fixée par la loi[A], le canton et les communes se concertent
 
-concertent en vue d'offrir aux élèves les services nécessaires au bon déroulement de
-l'enseignement et de la vie scolaire.
+en vue d'offrir aux élèves les services nécessaires au bon déroulement de l'enseignement et de la vie
+scolaire.
+2 Le directeur informe les autorités communales concernées de tout événement ayant un impact sur
 
-2 Le directeur informe les autorités communales concernées de tout événement ayant
+l'organisation des structures de prise en charge parascolaire des élèves, ainsi que des dégâts aux
+locaux et au mobilier nécessitant réparation ou remplacement.
 
-un impact sur l'organisation des structures de prise en charge parascolaire des élèves,
-ainsi que des dégâts aux locaux et au mobilier nécessitant réparation ou remplacement.
-3 Le règlement prévu à l'article 27, alinéa 4 de la loi prend la forme d'un règlement
+3 Le règlement prévu à l'article 27, alinéa 4 de la loi prend la forme d'un règlement spécifique sur les
 
-spécifique sur les constructions scolaires.
+constructions scolaires.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 19
 
-Regroupement des locaux scolaires (LEO art. 27)
+Regroupement des locaux scolaires (LEO art. 27) 1
 
-1 Dans la mesure du possible, les communes veillent à grouper les locaux et
+1 Dans la mesure du possible, les communes veillent à grouper les locaux et installations scolaires de
 
-installations scolaires de manière à éviter aux élèves des déplacements durant le temps
-consacré à l'enseignement.
+manière à éviter aux élèves des déplacements durant le temps consacré à l'enseignement.
 
 Art. 20
 
-Périmètre scolaire de l'établissement (LEO art. 27)
+Périmètre scolaire de l'établissement (LEO art. 27) 1
 
-1 Le périmètre scolaire de chaque établissement est défini dans le règlement interne de
+1 Le périmètre scolaire de chaque établissement est défini dans le règlement interne de l'établissement,
 
-l'établissement, après consultation des communes.
+après consultation des communes.
+
+2 Ce périmètre délimite l'aire dans laquelle les élèves sont placés sous la responsabilité de l'institution
+
+scolaire.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
 5
 
-2 Ce périmètre délimite l'aire dans laquelle les élèves sont placés sous la responsabilité
-
-de l'institution scolaire.
-
 Art. 21
 
-Maintenance des locaux et installations (LEO art. 27)
+Maintenance des locaux et installations (LEO art. 27) 1
 
-1 Le personnel des établissements prend soin du bâtiment, des salles de classe, des
+1 Le personnel des établissements prend soin du bâtiment, des salles de classe, des installations et de
 
-installations et de la cour, dans le périmètre scolaire. Il veille à ce que les élèves en
-fassent autant.
+la cour, dans le périmètre scolaire. Il veille à ce que les élèves en fassent autant.
 
 Art. 22
 
-Réparations ou améliorations ordonnées par le Conseil d'Etat (LEO
-art. 27)
+Réparations ou améliorations ordonnées par le Conseil d'Etat (LEO art. 27) 1
 
-1 Lorsque l'état des locaux ou du mobilier scolaires présente un danger pour les élèves
+1 Lorsque l'état des locaux ou du mobilier scolaires présente un danger pour les élèves ou n'est
 
-ou n'est manifestement pas adapté à l'enseignement et que l'autorité communale refuse
-ou néglige d'entreprendre les travaux indispensables, le Conseil d'Etat peut ordonner les
-réparations ou améliorations nécessaires. Dans ce cas, les frais sont mis à la charge de
-la ou des communes concernées.
+manifestement pas adapté à l'enseignement et que l'autorité communale refuse ou néglige
+d'entreprendre les travaux indispensables, le Conseil d'Etat peut ordonner les réparations ou
+améliorations nécessaires. Dans ce cas, les frais sont mis à la charge de la ou des communes
+concernées.
 
 Art. 23
 
-Devoirs surveillés (LEO art. 29)
+Devoirs surveillés (LEO art. 29) 1
 
-1 Les communes mettent à disposition les locaux et infrastructures nécessaires à la
+1 Les communes mettent à disposition les locaux et infrastructures nécessaires à la mise en place des
 
-mise en place des devoirs surveillés, qui sont proposés au moins trois jours ouvrables
-durant la semaine.
-2 Au début de l'année scolaire, elles peuvent demander au directeur de recueillir les
+devoirs surveillés, qui sont proposés au moins trois jours ouvrables durant la semaine.
 
-inscriptions des élèves dont les parents souhaitent qu'ils effectuent leurs devoirs sous
-surveillance.
-3 Les communes engagent le personnel ayant les compétences requises et le rétribuent,
+2 Au début de l'année scolaire, elles peuvent demander au directeur de recueillir les inscriptions des
 
-y compris lorsque l'organisation des devoirs surveillés est confiée au directeur ou que le
-personnel chargé de cette mission fait partie du corps enseignant.
+élèves dont les parents souhaitent qu'ils effectuent leurs devoirs sous surveillance.
+
+3 Les communes engagent le personnel ayant les compétences requises et le rétribuent, y compris
+
+lorsque l'organisation des devoirs surveillés est confiée au directeur ou que le personnel chargé de
+cette mission fait partie du corps enseignant.
 
 Art. 24
 
-Repas (LEO art. 30)
+Repas (LEO art. 30) 1
 
-1 Lorsque les repas de midi sont organisés dans un restaurant scolaire, l'autorité
+1 Lorsque les repas de midi sont organisés dans un restaurant scolaire, l'autorité communale est
 
-communale est responsable de la surveillance des enfants entre la fin des cours de la
-matinée et le début des cours de l'après-midi.
-2 Lorsqu'un élève ne peut pas rentrer chez lui pour le repas de midi pour les raisons
+responsable de la surveillance des enfants entre la fin des cours de la matinée et le début des cours de
+l'après-midi.
+2 Lorsqu'un élève ne peut pas rentrer chez lui pour le repas de midi pour les raisons indiquées à
 
-indiquées à l'article 30, alinéa 1 de la loi, une indemnité de repas lui est allouée. Le
-montant de cette indemnité est fixé dans une directive élaborée après consultation des
-associations de communes.
+l'article 30, alinéa 1 de la loi[A], une indemnité de repas lui est allouée. Le montant de cette indemnité est
+fixé dans une directive élaborée après consultation des associations de communes.
 3 L'article 30, alinéa 2 de la loi demeure réservé.
 
-6
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 25
 
-Organisation interne du conseil d'établissement (LEO art. 31)
+Organisation interne du conseil d'établissement (LEO art. 31) 1
 
-1 Le président du conseil d'établissement transmet au département et à la préfecture la
+1 Le président du conseil d'établissement transmet au département et à la préfecture la liste des
 
-liste des membres du conseil mentionnant leurs fonctions respectives.
+membres du conseil mentionnant leurs fonctions respectives.
 
 Art. 26
 
-Procès-verbaux des séances du conseil d'établissement (LEO art.
-33)
+Procès-verbaux des séances du conseil d'établissement (LEO art. 33) 1
 
-1 Le conseil d'établissement tient un registre des procès-verbaux de ses séances. Ceux-
+1 Le conseil d'établissement tient un registre des procès-verbaux de ses séances. Ceux-ci sont publics
 
-ci sont publics sous réserve des dispositions de la loi du 11 septembre 2007 sur la
-protection des données personnelles.
+sous réserve des dispositions de la loi du 11 septembre 2007 sur la protection des données
+personnelles[F].
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+6
+
+[F] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
 
 Chapitre IV
 Art. 27
 
-Etablissement scolaire
+Etablissement scolaire 1
 
 Composition des établissements (LEO art. 40)
 
-1 A la demande des autorités communales et sur préavis des directions, le département
+1 A la demande des autorités communales et sur préavis des directions, le département peut autoriser
 
-peut autoriser une organisation différente de celle prévue à l'article 40, alinéas 1 à 4 de
-la loi.
+une organisation différente de celle prévue à l'article 40, alinéas 1 à 4 de la loi[A].
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 28
 
-Données personnelles des élèves (LEO art. 44)
+Données personnelles des élèves (LEO art. 44) 1
 
-1 Lorsqu'un élève quitte un établissement scolaire pour rejoindre un autre établissement
+1 Lorsqu'un élève quitte un établissement scolaire pour rejoindre un autre établissement de la DGEO,
 
-de la DGEO, son dossier personnel est transmis intégralement au directeur du nouvel
-établissement.
+son dossier personnel est transmis intégralement au directeur du nouvel établissement.
 
-2 Lorsqu'un élève passe d'un établissement de la DGEO à une école privée, son dossier
+2 Lorsqu'un élève passe d'un établissement de la DGEO à une école privée, son dossier personnel est
 
-personnel est transmis sur demande et avec l'autorisation des parents. Une copie du
-dossier est conservée dans l'établissement de la DGEO.
+transmis sur demande et avec l'autorisation des parents. Une copie du dossier est conservée dans
+l'établissement de la DGEO.
+3 Lorsqu'un élève quitte un établissement de la DGEO pour être scolarisé à domicile, son dossier
 
-3 Lorsqu'un élève quitte un établissement de la DGEO pour être scolarisé à domicile, son
+personnel est transmis aux parents sur leur demande. Une copie du dossier est conservée dans
+l'établissement de la DGEO.
+4 Lorsque l'élève quitte un établissement de la DGEO pour entrer dans un établissement de
 
-dossier personnel est transmis aux parents sur leur demande. Une copie du dossier est
-conservée dans l'établissement de la DGEO.
+l'enseignement postobligatoire, le directeur veille à transmettre au directeur du nouvel établissement
+tous les documents et informations utiles à la gestion de la transition entre les deux ordres
+d'enseignement.
+5 Lorsqu'un élève passe d'un établissement de la DGEO à une école d'un autre canton, son dossier
 
-4 Lorsque l'élève quitte un établissement de la DGEO pour entrer dans un établissement
-
-de l'enseignement postobligatoire, le directeur veille à transmettre au directeur du
-nouvel établissement tous les documents et informations utiles à la gestion de la
-transition entre les deux ordres d'enseignement.
-
-5 Lorsqu'un élève passe d'un établissement de la DGEO à une école d'un autre canton,
-
-son dossier personnel est transmis par le département, aux conditions prévues à
-l'alinéa 4.
+personnel est transmis par le département, aux conditions prévues à l'alinéa 4.
 
 6 Une directive indique les modalités d'accès au dossier au sein des établissements.
 
-7
-
 Art. 29
 
-Suivi de la gestion des établissements scolaires (LEO art. 45 al. 5)
+Suivi de la gestion des établissements scolaires (LEO art. 45 al. 5) 1
 
-1 Au terme de chaque année scolaire, le directeur communique à la DGEO un rapport
+1 Au terme de chaque année scolaire, le directeur communique à la DGEO un rapport indiquant les
 
-indiquant les résultats obtenus par son établissement, en relation notamment avec les
-objectifs stratégiques fixés.
+résultats obtenus par son établissement, en relation notamment avec les objectifs stratégiques fixés.
 
 Art. 30
 
-Doyens (LEO art. 46)
+Doyens (LEO art. 46) 1
 
-1 Le département fixe le nombre de périodes de décanat dont peut disposer chaque
+1 Le département fixe le nombre de périodes de décanat dont peut disposer chaque établissement. Il
 
-établissement. Il tient compte du nombre total d'élèves, des contraintes géographiques
-ainsi que des spécificités de chaque établissement.
-2 Le directeur attribue ces périodes à un ou plusieurs enseignants. Il soumet leur cahier
+tient compte du nombre total d'élèves, des contraintes géographiques ainsi que des spécificités de
+chaque établissement.
 
-des charges à l'approbation du directeur général, qui engage les doyens par un avenant
-à leur contrat.
-3 Le département fixe le nombre de périodes d'enseignement dont un doyen peut être
+2 Le directeur attribue ces périodes à un ou plusieurs enseignants. Il soumet leur cahier des charges à
 
-libéré pour accomplir ses tâches, ainsi que le montant de l'indemnité annuelle lié à cette
-fonction, selon le taux d'activité.
+l'approbation du directeur général, qui engage les doyens par un avenant à leur contrat.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+7
+
+3 Le département fixe le nombre de périodes d'enseignement dont un doyen peut être libéré pour
+
+accomplir ses tâches, ainsi que le montant de l'indemnité annuelle lié à cette fonction, selon le taux
+d'activité.
 4 Le mandat de doyen est limité dans le temps et renouvelable.
 
 Art. 31
 
-Conférence des maîtres (LEO art. 49)
+Conférence des maîtres (LEO art. 49) 1
 
-1 La conférence des maîtres regroupe le conseil de direction et le personnel enseignant
+1 La conférence des maîtres regroupe le conseil de direction et le personnel enseignant de
 
-de l'établissement. Elle est présidée par le directeur ou, en cas d'indisponibilité, par un
-doyen. Un secrétaire tient le procès-verbal de chaque séance. Les procès-verbaux sont
-réunis et conservés par le directeur. Ils sont à la disposition des membres de la
-conférence et du département, qui peuvent les consulter en tout temps.
+l'établissement. Elle est présidée par le directeur ou, en cas d'indisponibilité, par un doyen. Un
+secrétaire tient le procès-verbal de chaque séance. Les procès-verbaux sont réunis et conservés par le
+directeur. Ils sont à la disposition des membres de la conférence et du département, qui peuvent les
+consulter en tout temps.
+2 La conférence des maîtres peut inviter les conseils d'élèves prévus à l'article 117 de la loi[A] à exprimer
 
-2 La conférence des maîtres peut inviter les conseils d'élèves prévus à l'article 117 de la
+leur avis.
 
-loi à exprimer leur avis.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 32
 
-Conférence des professionnels actifs au sein de l'établissement
-(LEO art. 49 al. 3)
+Conférence des professionnels actifs au sein de l'établissement (LEO art. 49 al. 3)
+1
 
-1 La conférence des professionnels actifs au sein de l'établissement peut notamment
+1 La conférence des professionnels actifs au sein de l'établissement peut notamment comprendre,
 
-comprendre, outre les membres de la conférence des maîtres, les psychologues,
-psychomotriciens et logopédistes en milieu scolaire intervenant dans l'établissement
-(PPLS), les enseignants ou le personnel chargés des mesures renforcées, le médecin et
-l'infirmière scolaires, les conseillers en orientation scolaire et professionnelle, les
-enseignants LCO, les responsables de l'accueil préscolaire et parascolaire, le personnel
-administratif, les bibliothécaires, ainsi que le personnel de conciergerie.
-2 Le directeur, qui préside cette conférence, en détermine la composition selon les
-
-besoins.
-
-8
+outre les membres de la conférence des maîtres, les psychologues, psychomotriciens et logopédistes
+en milieu scolaire intervenant dans l'établissement (PPLS), les enseignants ou le personnel chargés
+des mesures renforcées, le médecin et l'infirmière scolaires, les conseillers en orientation scolaire et
+professionnelle, les enseignants LCO, les responsables de l'accueil préscolaire et parascolaire, le
+personnel administratif, les bibliothécaires, ainsi que le personnel de conciergerie.
+2 Le directeur, qui préside cette conférence, en détermine la composition selon les besoins.
 
 Art. 33
 
-Conseil de classe (LEO art. 50)
+Conseil de classe (LEO art. 50) 1
 
-1 Le conseil de classe est présidé, selon les circonstances et les objets traités, par le
+1 Le conseil de classe est présidé, selon les circonstances et les objets traités, par le directeur, un
 
-directeur, un doyen ou l'enseignant titulaire de la maîtrise de classe. Ses préavis sont
-rédigés à l'intention du conseil de direction.
+doyen ou l'enseignant titulaire de la maîtrise de classe. Ses préavis sont rédigés à l'intention du conseil
+de direction.
 
 Art. 34
 
-Participation aux conférences et aux conseils de classe (LEO art.
-51)
+Participation aux conférences et aux conseils de classe (LEO art. 51) 1
 
-1 La participation aux conférences des maîtres, aux conférences des professionnels
+1 La participation aux conférences des maîtres, aux conférences des professionnels actifs au sein de
 
-actifs au sein de l'établissement et aux conseils de classe est obligatoire pour les
-enseignants.
+l'établissement et aux conseils de classe est obligatoire pour les enseignants.
 
-2 En principe, sauf autorisation du département, ces séances ont lieu en dehors des
+2 En principe, sauf autorisation du département, ces séances ont lieu en dehors des heures de cours.
+3 Le directeur règle la participation aux conseils de classe des enseignants qui travaillent dans
 
-heures de cours.
+plusieurs classes.
 
-3 Le directeur règle la participation aux conseils de classe des enseignants qui
+4 Lorsqu'un enseignant travaille dans plusieurs établissements, les directeurs concernés s'entendent
 
-travaillent dans plusieurs classes.
+pour régler sa participation prioritaire aux conférences et aux conseils auxquels sa présence est
+requise.
+1
 
-4 Lorsqu'un enseignant travaille dans plusieurs établissements, les directeurs concernés
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-s'entendent pour régler sa participation prioritaire aux conférences et aux conseils
-auxquels sa présence est requise.
+8
 
 Art. 35
 
-Chefs de file (LEO art. 52)
+Chefs de file (LEO art. 52) 1
 
-1 Le directeur peut désigner, après consultation des enseignants concernés, un ou
+1 Le directeur peut désigner, après consultation des enseignants concernés, un ou plusieurs
 
-plusieurs enseignants à qui il confie les tâches de chef de file de discipline. Ces tâches
-ont notamment pour objet :
+enseignants à qui il confie les tâches de chef de file de discipline. Ces tâches ont notamment pour
+objet :
 a.
 
 d'assurer la gestion du matériel spécifique à la discipline, ainsi que son budget ;
 
 b.
 
-de présider à l'élaboration des épreuves communes et d'examens dans
-l'établissement ;
+de présider à l'élaboration des épreuves communes et d'examens dans l'établissement ;
 
 c.
 
@@ -572,210 +583,216 @@ de collaborer avec les chefs de file des autres disciplines ;
 
 e.
 
-d'accompagner les étudiants de la HEP en cours de stage, les maîtres débutants
-ou les remplaçants ;
+d'accompagner les étudiants de la HEP en cours de stage, les maîtres débutants ou les
+remplaçants ;
 
 f.
 
 de participer à des actions régionales ou cantonales.
 
-2 La fonction de chef de file requiert un titre d'enseignement reconnu et une expérience
+2 La fonction de chef de file requiert un titre d'enseignement reconnu et une expérience professionnelle
 
-professionnelle avérée.
+avérée.
 
 3 Le mandat de chef de file est limité dans le temps et renouvelable.
 
-9
-
 Art. 36
 
-Praticiens formateurs (LEO art. 52)
+Praticiens formateurs (LEO art. 52) 1
 
-1 La loi du 12 décembre 2007 sur la HEP définit le mandat et le statut des praticiens
+1 La loi du 12 décembre 2007 sur la HEP[G] définit le mandat et le statut des praticiens formateurs.
+2 La répartition et la gestion régionale des praticiens formateurs font l'objet de directives du
 
-formateurs.
+département.
 
-2 La répartition et la gestion régionale des praticiens formateurs font l'objet de directives
-
-du département.
+[G] Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
 
 Art. 37
 
-Médiateurs et délégués à la promotion de la santé et la prévention
-en milieu scolaire (PSPS) (LEO art. 52)
+Médiateurs et délégués à la promotion de la santé et la prévention en milieu
+scolaire (PSPS) (LEO art. 52) 1
 
-1 Un règlement spécifique définit le mandat et le statut des médiateurs et des délégués
-
-PSPS.
+1 Un règlement spécifique définit le mandat et le statut des médiateurs et des délégués PSPS.
 
 Art. 38
 
-Maîtrise de classe (LEO art. 53)
+Maîtrise de classe (LEO art. 53) 1
 
-1 Pour accomplir les tâches prévues par la loi, le titulaire de la maîtrise de classe de
+1 Pour accomplir les tâches prévues par la loi[A], le titulaire de la maîtrise de classe de la 1ère à
 
-la 1ère à la 11ème années bénéficie d'une période hebdomadaire de décharge de son
-temps d'enseignement.
-2 En cas de duo pédagogique, à la demande des enseignants concernés, le directeur
+la 11ème années bénéficie d'une période hebdomadaire de décharge de son temps d'enseignement.
+2 En cas de duo pédagogique, à la demande des enseignants concernés, le directeur peut répartir la
 
-peut répartir la période de décharge entre les deux enseignants.
+période de décharge entre les deux enseignants.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+9
 
 Chapitre V
 Art. 39
 
-Fréquentation de l'école
+Fréquentation de l'école 1
 
-Contrôle de l'obligation scolaire (LEO art. 55)
+Contrôle de l'obligation scolaire (LEO art. 55) 1
 
-1 Le contrôle de l'obligation scolaire s'effectue tout au long de l'année scolaire par le
+1 Le contrôle de l'obligation scolaire s'effectue tout au long de l'année scolaire par le directeur, sous
 
-directeur, sous réserve des dispositions de l'article 55 de la loi.
+réserve des dispositions de l'article 55 de la loi[A].
 2 Le département en fixe la procédure.
 
-3 Le directeur doit être informé du nom et du domicile des élèves en âge de scolarité
+3 Le directeur doit être informé du nom et du domicile des élèves en âge de scolarité obligatoire qui
 
-obligatoire qui entrent dans une école privée ou qui la quittent.
+entrent dans une école privée ou qui la quittent.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 40
 
-Enseignement à domicile (LEO art. 54)
+Enseignement à domicile (LEO art. 54) 1
 
-1 Les parents qui souhaitent scolariser leur enfant à domicile en informent par écrit le
+1 Les parents qui souhaitent scolariser leur enfant à domicile en informent par écrit le directeur de
 
-directeur de l'établissement dans lequel il devrait être scolarisé. Le directeur en nantit le
-département.
-2 Le département s'assure, au moins une fois par année, que l'enseignement dispensé à
+l'établissement dans lequel il devrait être scolarisé. Le directeur en nantit le département.
 
-domicile est suffisant.
+2 Le département s'assure, au moins une fois par année, que l'enseignement dispensé à domicile est
 
-3 En cas d'insuffisance avérée, le département peut décider une scolarisation dans un
+suffisant.
 
-établissement de la DGEO.
+3 En cas d'insuffisance avérée, le département peut décider une scolarisation dans un établissement de
 
-10
+la DGEO.
 
 Art. 41
 
-Obligation d'informer (LEO art. 56)
+Obligation d'informer (LEO art. 56) 1
 
-1 Lorsque l'élève inscrit dans un établissement est scolarisé dans une institution de
+1 Lorsque l'élève inscrit dans un établissement est scolarisé dans une institution de pédagogie
 
-pédagogie spécialisée, celle-ci informe chaque année le directeur de l'établissement
-d'origine de la situation dudit élève.
+spécialisée, celle-ci informe chaque année le directeur de l'établissement d'origine de la situation dudit
+élève.
 
 Art. 42
 
-Libération anticipée (LEO art. 58 et 60)
+Libération anticipée (LEO art. 58 et 60) 1
 
-1 A la demande écrite des parents, l'élève qui a atteint l'âge de 15 ans révolus
+1 A la demande écrite des parents, l'élève qui a atteint l'âge de 15 ans révolus au 31 juillet mais qui n'a
 
-au 31 juillet mais qui n'a pas effectué sa dernière année de scolarité dans une classe
-de 11ème année peut être libéré de la scolarité obligatoire à la fin de l'année scolaire par
-le conseil de direction.
-2 La demande est acceptée, sauf exception justifiée, notamment si l'élève n'a aucun
+pas effectué sa dernière année de scolarité dans une classe de 11ème année peut être libéré de la
+scolarité obligatoire à la fin de l'année scolaire par le conseil de direction.
 
-projet de formation subséquente.
+2 La demande est acceptée, sauf exception justifiée, notamment si l'élève n'a aucun projet de formation
+
+subséquente.
 
 Art. 43
 
-Comportement et assiduité (LEO art. 60 al. 2)
+Comportement et assiduité (LEO art. 60 al. 2) 1
 
-1 Le département peut renvoyer définitivement un élève qui poursuit sa scolarité au-delà
+1 Le département peut renvoyer définitivement un élève qui poursuit sa scolarité au-delà de l'âge
 
-de l'âge de 15 ans révolus si son attitude est clairement répréhensible ou son travail
-manifestement insuffisant.
+de 15 ans révolus si son attitude est clairement répréhensible ou son travail manifestement insuffisant.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+10
 
 Art. 44
 
-Redoublement (LEO art. 60)
+Redoublement (LEO art. 60) 1
 
-1 L'élève qui a déjà redoublé deux fois ou qui atteint l'âge de 15 ans révolus lorsqu'il est
+1 L'élève qui a déjà redoublé deux fois ou qui atteint l'âge de 15 ans révolus lorsqu'il est en 9ème ou
 
-en 9ème ou en 10ème année peut poursuivre sa scolarité même s'il ne remplit pas les
-conditions de promotion requises. Des appuis lui sont dispensés dans les disciplines de
-base où il est le plus en difficulté.
+en 10ème année peut poursuivre sa scolarité même s'il ne remplit pas les conditions de promotion
+requises. Des appuis lui sont dispensés dans les disciplines de base où il est le plus en difficulté.
 2 Un élève ne peut pas accomplir trois fois une même année de programme scolaire.
 
 Art. 45
 
-Redoublement volontaire (LEO art. 60)
+Redoublement volontaire (LEO art. 60) 1
 
-1 Exceptionnellement, à l'issue de la 11ème année, le conseil de direction peut autoriser
+1 Exceptionnellement, à l'issue de la 11ème année, le conseil de direction peut autoriser un élève
 
-un élève porteur d'un certificat à redoubler cette année si ce choix paraît adéquat pour la
-suite de son parcours de formation.
+porteur d'un certificat à redoubler cette année si ce choix paraît adéquat pour la suite de son parcours
+de formation.
 2 Les parents doivent présenter une demande écrite motivée.
 3 La demande est soumise au conseil de classe pour préavis.
 
 Art. 46
 
-Accès aux raccordements 1 et 2 (LEO art. 61)
+Accès aux raccordements 1 et 2 (LEO art. 61) 1
 
 1 Tout élève qui a obtenu le certificat de la voie générale peut être admis en classe de
 
 raccordement 1 ou de raccordement 2 s'il remplit les conditions suivantes :
 a.
 
-il a au maximum 17 ans révolus au 31 juillet, respectivement 18 ans s'il a passé
-par une classe de rattrapage ;
-
-11
+il a au maximum 17 ans révolus au 31 juillet, respectivement 18 ans s'il a passé par une classe de
+rattrapage ;
 
 b.
 
-il a obtenu les résultats fixés dans le cadre général de l'évaluation tel que défini à
-l'article 77 du présent règlement.
+il a obtenu les résultats fixés dans le cadre général de l'évaluation tel que défini à l'article 77 du
+présent règlement.
 
-2 Dans des cas exceptionnels et après examen du dossier de l'élève, le département peut
+2 Dans des cas exceptionnels et après examen du dossier de l'élève, le département peut déroger à ces
 
-déroger à ces conditions.
+conditions.
 
 3 L'élève ne peut pas redoubler l'année de raccordement.
 
 Art. 47
 
-Accès aux classes de rattrapage (LEO art. 61)
+Accès aux classes de rattrapage (LEO art. 61) 1
 
-1 L'élève qui n'a pas obtenu le certificat au terme de sa scolarité obligatoire peut être
+1 L'élève qui n'a pas obtenu le certificat au terme de sa scolarité obligatoire peut être admis dans une
 
-admis dans une classe de rattrapage s'il a au minimum 16 ans révolus et au
-maximum 17 ans révolus au 31 juillet.
+classe de rattrapage s'il a au minimum 16 ans révolus et au maximum 17 ans révolus au 31 juillet.
 2 L'élève ne peut pas redoubler l'année de rattrapage.
 
 Art. 48
 
-Admission à l'école publique en cours de scolarité (LEO art. 62)
+Admission à l'école publique en cours de scolarité (LEO art. 62) 1
 
-1 Lors de l'admission dans l'école publique d'un élève scolarisé dans une école privée, à
+1 Lors de l'admission dans l'école publique d'un élève scolarisé dans une école privée, à domicile, dans
 
-domicile, dans une institution de pédagogie spécialisée ou dans une école extérieure au
-canton, le conseil de direction décide son attribution à une classe en fonction de son
-âge, de son dossier scolaire et des compétences dont il peut faire preuve.
-2 Si, dans un délai de trois mois, il s'avère que l'élève n'a pas été placé dans la classe
+une institution de pédagogie spécialisée ou dans une école extérieure au canton, le conseil de direction
+décide son attribution à une classe en fonction de son âge, de son dossier scolaire et des compétences
+dont il peut faire preuve.
+2 Si, dans un délai de trois mois, il s'avère que l'élève n'a pas été placé dans la classe adéquate, il est
 
-adéquate, il est transféré dans une classe correspondant mieux à ses capacités.
+transféré dans une classe correspondant mieux à ses capacités.
 
-3 Au degré secondaire, un examen cantonal permet de déterminer si l'élève peut être
+1
 
-admis en voie prégymnasiale. Le département fournit aux établissements les épreuves
-d'examen permettant d'évaluer les compétences scolaires des élèves. En voie générale,
-une mise en niveaux provisoire est décidée par le conseil de direction en fonction des
-évaluations dont il dispose.
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+11
+
+3 Au degré secondaire, un examen cantonal permet de déterminer si l'élève peut être admis en voie
+
+prégymnasiale. Le département fournit aux établissements les épreuves d'examen permettant
+d'évaluer les compétences scolaires des élèves. En voie générale, une mise en niveaux provisoire est
+décidée par le conseil de direction en fonction des évaluations dont il dispose.
 
 Art. 49
 
-Modalités de dérogation au lieu de scolarisation (LEO art. 63 al. 3)
+Modalités de dérogation au lieu de scolarisation (LEO art. 63 al. 3) 1
 
-1 La demande de dérogation au lieu de scolarisation prévu par la loi est adressée par le
+1 La demande de dérogation au lieu de scolarisation prévu par la loi[A] est adressée par le directeur au
 
-directeur au département, qui statue, après avoir pris connaissance du préavis de la ou
-des communes concernées.
+département, qui statue, après avoir pris connaissance du préavis de la ou des communes concernées.
 2 Elle n'est pas nécessaire dans les cas suivants :
 
 a.
 
-l'élève fréquente une classe de raccordement ou de rattrapage à caractère
-régional ;
+l'élève fréquente une classe de raccordement ou de rattrapage à caractère régional ;
 
 b.
 
@@ -783,64 +800,66 @@ il participe à un projet cantonal "Sport-Art-Etudes" ;
 
 c.
 
-il est scolarisé en institution de pédagogie spécialisée ou fréquente une classe
-de pédagogie spécialisée régionale ;
+il est scolarisé en institution de pédagogie spécialisée ou fréquente une classe de pédagogie
+spécialisée régionale ;
 
 d.
 
 il fréquente une structure socio-éducative temporaire ou permanente.
 
-12
+3 Les conditions financières liées aux situations prévues à l'alinéa 2 sont fixées à l'article 133 de la loi.
 
-3 Les conditions financières liées aux situations prévues à l'alinéa 2 sont fixées à
-
-l'article 133 de la loi.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Chapitre VI
 Art. 50
 
 Organisation générale
 
-Enseignants porteurs de titres académiques au deuxième cycle
-primaire (LEO art. 67)
+Enseignants porteurs de titres académiques au deuxième cycle primaire (LEO art.
+67) 1
 
-1 Les enseignants des années 7 et 8 porteurs des titres requis pour l'enseignement au
+1 Les enseignants des années 7 et 8 porteurs des titres requis pour l'enseignement au degré secondaire
 
-degré secondaire conservent les conditions statutaires correspondant à leur titre.
-2 Il en est de même pour les enseignants porteurs de ces titres qui enseignent
+conservent les conditions statutaires correspondant à leur titre.
 
-l'allemand aux années 5 et 6 du degré primaire.
+2 Il en est de même pour les enseignants porteurs de ces titres qui enseignent l'allemand aux
+
+années 5 et 6 du degré primaire.
 
 Art. 51
 
-Année scolaire (LEO art. 68 et 69)
+Année scolaire (LEO art. 68 et 69) 1
 
-1 Le temps d'enseignement prévu durant l'année scolaire peut varier d'une année à
+1 Le temps d'enseignement prévu durant l'année scolaire peut varier d'une année à l'autre en fonction
 
-l'autre en fonction des fêtes religieuses. Il est compensé dans le cadre du calendrier
-pluriannuel des vacances coordonné au plan intercantonal, de manière à assurer en
-moyenne au moins 38 semaines et au moins 186 jours d'école par année sur une
-période de 5 ans.
+des fêtes religieuses. Il est compensé dans le cadre du calendrier pluriannuel des vacances coordonné
+au plan intercantonal, de manière à assurer en moyenne au moins 38 semaines et au moins 186 jours
+d'école par année sur une période de 5 ans.
 
 Art. 52
 
-Jours fériés (LEO art. 69)
+Jours fériés (LEO art. 69) 1
 
-1 Sont considérés comme jours fériés : les 1er et 2 janvier, le Vendredi-Saint, le lundi de
+1 Sont considérés comme jours fériés : les 1er et 2 janvier, le Vendredi-Saint, le lundi de Pâques, le jeudi
 
-Pâques, le jeudi et le vendredi de l'Ascension, le lundi de Pentecôte, le 1er août, le lundi
-du Jeûne fédéral et Noël.
-2 S'ils coïncident avec les vacances scolaires, ces jours fériés ne donnent pas droit à
+et le vendredi de l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûne fédéral et Noël.
 
-compensation.
+2 S'ils coïncident avec les vacances scolaires, ces jours fériés ne donnent pas droit à compensation.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+12
 
 Art. 53
 
-Congés collectifs (LEO art. 69 al. 3)
+Congés collectifs (LEO art. 69 al. 3) 1
 
-1 En début d'année scolaire, le directeur transmet aux parents le calendrier de l'année
+1 En début d'année scolaire, le directeur transmet aux parents le calendrier de l'année scolaire, en
 
-scolaire, en précisant notamment les dates :
+précisant notamment les dates :
 a.
 
 du début et de la fin des vacances ;
@@ -849,119 +868,111 @@ b.
 
 des manifestations prévisibles qui justifient une mise en congé des élèves.
 
-2 Deux journées pédagogiques peuvent être organisées par les établissements au cours
+2 Deux journées pédagogiques peuvent être organisées par les établissements au cours de l'année
 
-de l'année scolaire. Elles ont lieu en principe le mercredi. Les élèves sont mis en congé.
-3 Les élèves sont également mis en congé lors d'opérations de formation continue
+scolaire. Elles ont lieu en principe le mercredi. Les élèves sont mis en congé.
 
-obligatoire et de grande envergure des enseignants.
+3 Les élèves sont également mis en congé lors d'opérations de formation continue obligatoire et de
 
-4 L'établissement garantit la prise en charge des élèves et informe systématiquement
+grande envergure des enseignants.
 
-les parents des modalités de celle-ci lors de toute annonce de mise en congé.
+4 L'établissement garantit la prise en charge des élèves et informe systématiquement les parents des
 
-13
+modalités de celle-ci lors de toute annonce de mise en congé.
 
-5 Les autorités communales et les réseaux d'accueil de jour sont informés au plus tôt de
+5 Les autorités communales et les réseaux d'accueil de jour sont informés au plus tôt de la mise en
 
-la mise en congé des élèves.
+congé des élèves.
 
 Art. 54
 
-Congés individuels des élèves (LEO art. 69 al. 3)
+Congés individuels des élèves (LEO art. 69 al. 3) 1
 
-1 Sur demande écrite et motivée des parents, le directeur peut accorder jusqu'à dix-huit
+1 Sur demande écrite et motivée des parents, le directeur peut accorder jusqu'à dix-huit demi-journées
 
-demi-journées de congé à un élève au cours d'une année scolaire. Il en examine le bienfondé, dans l'intérêt de l'élève et de l'institution. En principe, il n'est pas accordé de
-congé immédiatement avant ou après les vacances.
-2 Sauf cas d'urgence ou situation imprévisible, la demande doit être adressée au
+de congé à un élève au cours d'une année scolaire. Il en examine le bien-fondé, dans l'intérêt de l'élève
+et de l'institution. En principe, il n'est pas accordé de congé immédiatement avant ou après les
+vacances.
+2 Sauf cas d'urgence ou situation imprévisible, la demande doit être adressée au moins deux semaines
 
-moins deux semaines à l'avance.
+à l'avance.
 
-3 Lorsque la demande des parents dépasse l'équivalent de dix-huit demi-journées de
+3 Lorsque la demande des parents dépasse l'équivalent de dix-huit demi-journées de congé, elle est
 
-congé, elle est transmise au département pour décision. L'autorisation peut être
-assortie de conditions relatives à la poursuite de la formation scolaire de l'élève.
-Demeurent réservées les dispenses de cours accordées par le directeur à un élève qui
-suit un traitement médical ou pédago-thérapeutique, ou qui bénéficie d'un
-aménagement horaire consenti en vertu de l'article 5 du présent règlement.
-4 En règle générale, un congé de longue durée n'est pas accordé au cours de deux
+transmise au département pour décision. L'autorisation peut être assortie de conditions relatives à la
+poursuite de la formation scolaire de l'élève. Demeurent réservées les dispenses de cours accordées
+par le directeur à un élève qui suit un traitement médical ou pédago-thérapeutique, ou qui bénéficie
+d'un aménagement horaire consenti en vertu de l'article 5 du présent règlement.
+4 En règle générale, un congé de longue durée n'est pas accordé au cours de deux années scolaires
 
-années scolaires consécutives.
+consécutives.
 
 5 Une directive détermine les motifs pour lesquels un congé peut être accordé.
 
 Art. 55
 
-Temps scolaire (LEO art. 70)
+Temps scolaire (LEO art. 70) 1
 
-1 Est considéré comme temps scolaire, pour chaque élève, le temps correspondant aux
+1 Est considéré comme temps scolaire, pour chaque élève, le temps correspondant aux périodes
 
-périodes prévues à son horaire, récréations, pauses et déplacements entre les cours
-inclus, conformément à l'article 70 de la loi. Il comprend également le temps inhérent
-aux activités mentionnées aux articles 74 et 75 de la loi.
+prévues à son horaire, récréations, pauses et déplacements entre les cours inclus, conformément à
+l'article 70 de la loi[A]. Il comprend également le temps inhérent aux activités mentionnées aux
+articles 74 et 75 de la loi.
+2 Pour les enseignants, le temps scolaire prévu à l'alinéa 1 comprend les cinq minutes avant l'heure du
 
-2 Pour les enseignants, le temps scolaire prévu à l'alinéa 1 comprend les cinq minutes
+début des cours du matin et de l'après-midi.
+1
 
-avant l'heure du début des cours du matin et de l'après-midi.
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-3 Durant le temps scolaire indiqué à l'alinéa 1, les élèves sont placés sous la
+13
 
-responsabilité de l'école.
+3 Durant le temps scolaire indiqué à l'alinéa 1, les élèves sont placés sous la responsabilité de l'école.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 56
 
-Horaire scolaire quotidien des élèves (LEO art. 70 al. 2) 2
+Horaire scolaire quotidien des élèves (LEO art. 70 al. 2) 3
 
-1 A l'exception des années 7 et 8, les classes du degré primaire commencent au plus tôt
+1 A l'exception des années 7 et 8, les classes du degré primaire commencent au plus tôt à 8 h 15 et se
 
-à 8 h 15 et se terminent au plus tard à 16 h 30. Les élèves bénéficient d'une heure au
-moins pour la pause de midi.
+terminent au plus tard à 16 h 30. Les élèves bénéficient d'une heure au moins pour la pause de midi.
 
-2 Les classes des années 7 et 8 et celles du degré secondaire commencent au plus tôt
+2 Les classes des années 7 et 8 et celles du degré secondaire commencent au plus tôt à 7 h 30 le matin
 
-à 7 h 30 le matin et se terminent au plus tard à 17 h. Les élèves bénéficient d'une heure
-au moins pour la pause de midi.
-2 Modifié par le Règlement du 28.08.2013 entré en vigueur le 01.08.2013
+et se terminent au plus tard à 17 h. Les élèves bénéficient d'une heure au moins pour la pause de midi.
+3 Les journées et demi-journées sportives et certaines activités hors établissement demeurent
 
-14
+réservées.
 
-3 Les journées et demi-journées sportives et certaines activités hors établissement
+4 Une journée complète d'école ne compte pas plus de huit périodes, dont en principe quatre ou cinq le
 
-demeurent réservées.
-
-4 Une journée complète d'école ne compte pas plus de huit périodes, dont en
-
-principe quatre ou cinq le matin et deux ou trois l'après-midi. Au cours de la demijournée, les périodes sont consécutives.
+matin et deux ou trois l'après-midi. Au cours de la demi-journée, les périodes sont consécutives.
 5 Toute organisation différente est soumise à l'approbation préalable du département.
 
 Art. 57
 
-Information et remplacement en cas de maladie ou d'accident (LEO
-art. 70)
+Information et remplacement en cas de maladie ou d'accident (LEO art. 70) 1
 
-1 Le directeur informe dans les meilleurs délais les parents de toute modification
+1 Le directeur informe dans les meilleurs délais les parents de toute modification apportée à l'horaire de
 
-apportée à l'horaire de leur enfant.
+leur enfant.
 
-2 En cas d'absence d'un enseignant, il prend les mesures utiles à son remplacement et
+2 En cas d'absence d'un enseignant, il prend les mesures utiles à son remplacement et s'assure au
 
-s'assure au minimum que les élèves sont placés sous la responsabilité d'un
-professionnel de l'établissement.
+minimum que les élèves sont placés sous la responsabilité d'un professionnel de l'établissement.
 
 Art. 58
 
-Récréations (LEO art. 71)
+Récréations (LEO art. 71) 1
 
-1 Le département fixe la durée minimale des récréations, ainsi que le principe de leur
-
-répartition.
-
+1 Le département fixe la durée minimale des récréations, ainsi que le principe de leur répartition.
 2 Le conseil de direction est responsable de l'organisation de leur surveillance.
 
 Art. 59
 
-Devoirs (LEO art. 73)
+Devoirs (LEO art. 73) 1
 
 1 Les devoirs donnés par les enseignants respectent les critères suivants :
 
@@ -985,42 +996,44 @@ e.
 
 ils sont vérifiés régulièrement par les enseignants.
 
-2 Les établissements veillent à l'harmonisation des pratiques. Au degré secondaire, ils
+2 Les établissements veillent à l'harmonisation des pratiques. Au degré secondaire, ils veillent
 
-veillent également à une bonne coordination entre les enseignants en charge des
-mêmes élèves.
+également à une bonne coordination entre les enseignants en charge des mêmes élèves.
 
-3 Les devoirs sont annoncés aux élèves au moins deux jours à l'avance, spécificités
+3
+1
 
-horaires réservées.
+Modifié par le règlement du 28.08.2013 entré en vigueur le 01.08.2013
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-4 Il n'est donné aucun devoir pour le lundi et pendant les congés ou les vacances
+14
 
-scolaires.
-
-15
+3 Les devoirs sont annoncés aux élèves au moins deux jours à l'avance, spécificités horaires réservées.
+4 Il n'est donné aucun devoir pour le lundi et pendant les congés ou les vacances scolaires.
 
 Art. 60
 
-Cours facultatifs (LEO art. 74 al. 3)
+Cours facultatifs (LEO art. 74 al. 3) 1
 
-1 En règle générale, les cours facultatifs organisés par les établissements permettent
+1 En règle générale, les cours facultatifs organisés par les établissements permettent d'approfondir ou
 
-d'approfondir ou d'élargir le champ des apprentissages. Le grec ancien et l'italien en
-font notamment partie. Ces deux disciplines font l'objet d'une évaluation communiquée
-aux élèves et aux parents, ainsi que d'une attestation de fréquentation des cours
-délivrée au terme de la scolarité.
-2 Les établissements organisent les cours facultatifs en dehors de la grille horaire. Ces
+d'élargir le champ des apprentissages. Le grec ancien et l'italien en font notamment partie. Ces deux
+disciplines font l'objet d'une évaluation communiquée aux élèves et aux parents, ainsi que d'une
+attestation de fréquentation des cours délivrée au terme de la scolarité.
 
-cours peuvent déroger aux dispositions prévues à l'article 56 du présent règlement.
+2 Les établissements organisent les cours facultatifs en dehors de la grille horaire. Ces cours peuvent
+
+déroger aux dispositions prévues à l'article 56 du présent règlement.
+
 3 Les établissements soumettent la liste des cours facultatifs au département.
-4 A l'exception des cours de grec et d'italien, les cours facultatifs sont financés par
+4 A l'exception des cours de grec et d'italien, les cours facultatifs sont financés par l'enveloppe
 
-l'enveloppe mentionnée à l'article 140 de la loi. Ils sont gratuits pour les élèves.
+mentionnée à l'article 140 de la loi[A]. Ils sont gratuits pour les élèves.
 
-5 Le sport scolaire facultatif (SSF) est régi par la législation sur l'éducation physique et
+5 Le sport scolaire facultatif (SSF) est régi par la législation sur l'éducation physique et le sport[H].
 
-le sport.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+[H] Loi du 18.12.2012 sur l'éducation physique et les sports (BLV 415.01)
 
 Art. 61
 
@@ -1034,8 +1047,7 @@ entre 18 et 20 élèves au degré primaire ;
 
 b.
 
-entre 18 et 20 élèves en voie générale du degré secondaire, ainsi que dans les
-groupes de niveaux ;
+entre 18 et 20 élèves en voie générale du degré secondaire, ainsi que dans les groupes de niveaux ;
 
 c.
 
@@ -1047,123 +1059,128 @@ entre 18 et 20 élèves dans les classes de raccordement ou de rattrapage ;
 
 e.
 
-entre 9 et 11 élèves dans les classes qui ne comportent que des élèves relevant
-des articles 99 et 102 de la loi.
+entre 9 et 11 élèves dans les classes qui ne comportent que des élèves relevant des
+articles 99 et 102 de la loi[A].
 
-2 En cours d'année scolaire, des mesures d'accompagnement sont mises en oeuvre
+2 En cours d'année scolaire, des mesures d'accompagnement sont mises en oeuvre lorsque l'effectif
 
-lorsque l'effectif dépasse durablement de deux unités le nombre d'élèves prévu à
-l'alinéa 1. Elles peuvent aller jusqu'au dédoublement d'une classe.
+dépasse durablement de deux unités le nombre d'élèves prévu à l'alinéa 1. Elles peuvent aller jusqu'au
+dédoublement d'une classe.
+3 Lorsqu'un ou plusieurs élèves au bénéfice de mesures renforcées de pédagogie spécialisée sont
 
-3 Lorsqu'un ou plusieurs élèves au bénéfice de mesures renforcées de pédagogie
+intégrés dans une classe régulière et que leur présence exige une attention importante de la part du ou
+des enseignants, le directeur prend, en collaboration avec le responsable de la pédagogie spécialisée
+concerné, des mesures adéquates d'encadrement, telles que la diminution de l'effectif de la classe ou
+un co-enseignement.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
-spécialisée sont intégrés dans une classe régulière et que leur présence exige une
-attention importante de la part du ou des enseignants, le directeur prend, en
-collaboration avec le responsable de la pédagogie spécialisée concerné, des mesures
-adéquates d'encadrement, telles que la diminution de l'effectif de la classe ou un coenseignement.
+1
 
-16
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+15
 
 Chapitre VII
 Art. 62
 
-Degré primaire
+Degré primaire 1
 
-Classes multiâges (LEO art. 80)
+Classes multiâges (LEO art. 80) 1
 
-1 Le conseil de direction peut, après avoir entendu les enseignants concernés, regrouper
+1 Le conseil de direction peut, après avoir entendu les enseignants concernés, regrouper dans des
 
-dans des classes multiâges les élèves de 3ème et 4ème années du premier cycle
-primaire.
+classes multiâges les élèves de 3ème et 4ème années du premier cycle primaire.
 
-2 Les élèves regroupés en classes multiâges suivent le programme prévu pour les élèves
+2 Les élèves regroupés en classes multiâges suivent le programme prévu pour les élèves de leur âge.
+3 Dès la 5ème année, le regroupement en classes multiâges est subordonné à l'autorisation préalable
 
-de leur âge.
-
-3 Dès la 5ème année, le regroupement en classes multiâges est subordonné à
-
-l'autorisation préalable du département.
+du département.
 
 Chapitre VIII
 Art. 63
 
-Degré secondaire
+Degré secondaire 1
 
-Temps d'enseignement au degré secondaire I (LEO art. 84)
+Temps d'enseignement au degré secondaire I (LEO art. 84) 1
 
-1 Le Conseil d'Etat peut augmenter le temps d'enseignement des élèves au degré
+1 Le Conseil d'Etat peut augmenter le temps d'enseignement des élèves au degré secondaire I lorsque
 
-secondaire I lorsque deux des conditions suivantes au moins sont remplies :
+deux des conditions suivantes au moins sont remplies :
 a.
 
-la grille horaire ne permet pas d'absorber un nombre de périodes satisfaisant en
-français, mathématiques et allemand sans renoncer à d'autres disciplines ;
+la grille horaire ne permet pas d'absorber un nombre de périodes satisfaisant en français,
+mathématiques et allemand sans renoncer à d'autres disciplines ;
 
 b.
 
-les résultats du canton aux enquêtes intercantonales ou internationales ne sont
-pas jugés suffisants, de manière répétée, dans une ou plusieurs disciplines ;
+les résultats du canton aux enquêtes intercantonales ou internationales ne sont pas jugés
+suffisants, de manière répétée, dans une ou plusieurs disciplines ;
 
 c.
 
-le temps consacré à l'enseignement dans le canton est inférieur à la moyenne du
-temps qu'y consacrent les autres cantons romands.
+le temps consacré à l'enseignement dans le canton est inférieur à la moyenne du temps qu'y
+consacrent les autres cantons romands.
 
-2 L'augmentation porte sur une ou sur deux périodes hebdomadaires supplémentaires,
+2 L'augmentation porte sur une ou sur deux périodes hebdomadaires supplémentaires, pour une ou
 
-pour une ou plusieurs années du degré secondaire.
+plusieurs années du degré secondaire.
 
 Art. 64
 
-Enseignement consolidé sous la forme d'appuis individualisés ou en
-groupes (LEO art. 86 al. 3) 4
+Enseignement consolidé sous la forme d'appuis individualisés ou en groupes (LEO
+art. 86 al. 3) 1, 5
 
-1 Les élèves qui reçoivent un enseignement consolidé sous la forme d'appuis peuvent
+1 Les élèves qui reçoivent un enseignement consolidé sous la forme d'appuis peuvent être dispensés
 
-être dispensés de l'enseignement de certaines disciplines de la grille horaire, à
-l'exception du français et des mathématiques. Sauf situation exceptionnelle, ils ne
-peuvent pas non plus être dispensés de l'enseignement de l'allemand. Le conseil de
-direction veille à diversifier les disciplines dont les élèves sont exemptés. Il notifie sa
-décision aux parents.
+de l'enseignement de certaines disciplines de la grille horaire, à l'exception du français et des
+mathématiques. Sauf situation exceptionnelle, ils ne peuvent pas non plus être dispensés de
+l'enseignement de l'allemand. Le conseil de direction veille à diversifier les disciplines dont les élèves
+sont exemptés. Il notifie sa décision aux parents.
+2 Au besoin, ces élèves peuvent être mis au bénéfice d'un programme personnalisé, tel que prévu aux
 
-2 Au besoin, ces élèves peuvent être mis au bénéfice d'un programme personnalisé, tel
+articles 91, alinéa 4 et 104 de la loi[A].
 
-que prévu aux articles 91, alinéa 4 et 104 de la loi.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
-4 Modifié par le Règlement du 22.03.2017 entré en vigueur le 01.08.2017
+1
+5
 
-17
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.03.2017 entré en vigueur le 01.08.2017
+
+16
 
 Art. 65
 
-Enseignement consolidé sous la forme d'un enseignement
-spécifique (LEO art. 86 al. 3)
+Enseignement consolidé sous la forme d'un enseignement spécifique (LEO art. 86
+al. 3) 1
 
-1 Les élèves qui reçoivent un enseignement consolidé sous la forme d'un enseignement
+1 Les élèves qui reçoivent un enseignement consolidé sous la forme d'un enseignement spécifique
 
-spécifique dans certaines disciplines de base (français, mathématiques et
-allemand) ont une grille horaire spécifique. Celle-ci accorde davantage de temps à
-ces disciplines.
+dans certaines disciplines de base (français, mathématiques et allemand) ont une grille horaire
+spécifique. Celle-ci accorde davantage de temps à ces disciplines.
 
-2 Au besoin, ces élèves peuvent être mis au bénéfice d'un programme personnalisé, tel
+2 Au besoin, ces élèves peuvent être mis au bénéfice d'un programme personnalisé, tel que prévu aux
 
-que prévu aux articles 91, alinéa 4 et 104 de la loi.
+articles 91, alinéa 4 et 104 de la loi[A].
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 66
 
-Procédure d'orientation dans les voies et les niveaux (LEO art. 88 et
-89) 2, 3
+Procédure d'orientation dans les voies et les niveaux (LEO art. 88 et 89) 1, 3, 4
 
-1 A la fin du 1er semestre de la 8ème année, les enseignants rencontrent
+1 A la fin du 1er semestre de la 8ème année, les enseignants rencontrent individuellement les parents
 
-individuellement les parents pour une analyse de la situation scolaire de leur enfant.
-2 En avril et en mai, tous les élèves de 8ème année sont soumis à une épreuve cantonale
+pour une analyse de la situation scolaire de leur enfant.
 
-de référence (ci-après : ECR) en français, en mathématiques et en allemand.
+2 En avril et en mai, tous les élèves de 8ème année sont soumis à une épreuve cantonale de référence
 
-3 A la fin de l'année scolaire, sur préavis du conseil de classe, le conseil de direction
+(ci-après : ECR) en français, en mathématiques et en allemand.
 
-décide, sur la base des résultats obtenus aux ECR et en fin d'année :
+3 A la fin de l'année scolaire, sur préavis du conseil de classe, le conseil de direction décide, sur la base
+
+des résultats obtenus aux ECR et en fin d'année :
 a.
 
 de la promotion ;
@@ -1176,299 +1193,313 @@ c.
 
 du niveau attribué aux élèves orientés en voie générale.
 
-4 Le conseil de direction communique cette décision aux parents, ainsi qu'au directeur
+4 Le conseil de direction communique cette décision aux parents, ainsi qu'au directeur de
 
-de l'établissement secondaire qui accueillera l'élève en 9ème année.
+l'établissement secondaire qui accueillera l'élève en 9ème année.
 
 Art. 67
 
-Passage d'un niveau ou d'une voie à l'autre (LEO art. 90)
+Passage d'un niveau ou d'une voie à l'autre (LEO art. 90) 1
 
-1 Le conseil de direction entend l'élève et ses parents avant toute décision de passage
+1 Le conseil de direction entend l'élève et ses parents avant toute décision de passage d'un niveau ou
 
-d'un niveau ou d'une voie à l'autre. Il peut déléguer cette tâche à l'enseignant plus
-particulièrement concerné.
+d'une voie à l'autre. Il peut déléguer cette tâche à l'enseignant plus particulièrement concerné.
 
 Art. 68
 
-Présentation des options (LEO art. 92) 2
+Présentation des options (LEO art. 92) 1, 3
 
-1 En fin de 8ème année, le directeur organise une présentation des options spécifiques
+1 En fin de 8ème année, le directeur organise une présentation des options spécifiques (OS) et des
 
-(OS) et des options de compétences orientées métiers (OCOM) prévues par la loi, à
-l'intention des élèves et de leurs parents.
+options de compétences orientées métiers (OCOM) prévues par la loi[A], à l'intention des élèves et de
+leurs parents.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
-2 Modifié par le Règlement du 28.08.2013 entré en vigueur le 01.08.2013
-3 Modifié par le Règlement du 24.06.2015 entré en vigueur le 01.08.2015
+1
+3
+4
 
-18
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 28.08.2013 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.06.2015 entré en vigueur le 01.08.2015
+
+17
 
 Art. 69
 
-Options spécifiques (OS) (LEO art. 93)
+Options spécifiques (OS) (LEO art. 93) 1
 
-1 Les parents des élèves orientés en voie prégymnasiale indiquent l'option qui sera
+1 Les parents des élèves orientés en voie prégymnasiale indiquent l'option qui sera suivie par leur
 
-suivie par leur enfant tout au long du degré secondaire.
+enfant tout au long du degré secondaire.
 
-2 Sous réserve de l'article 94, alinéa 3 de la loi, les élèves de la voie générale peuvent
+2 Sous réserve de l'article 94, alinéa 3 de la loi[A], les élèves de la voie générale peuvent également suivre
 
-également suivre une option spécifique.
+une option spécifique.
 
-3 L'option spécifique fait l'objet d'une évaluation. En cas de résultats manifestement
+3 L'option spécifique fait l'objet d'une évaluation. En cas de résultats manifestement insuffisants au
 
-insuffisants au terme du premier semestre de la 9ème année, les parents des élèves de
-la voie générale peuvent demander de remplacer l'option spécifique par des options de
-compétences orientées métiers. Si les résultats sont insuffisants durant deux
-semestres consécutifs en 9ème et 10ème années, les parents des élèves de la voie
-générale choisissent les options de compétences orientées métiers qui remplacent
-l'option spécifique.
+terme du premier semestre de la 9ème année, les parents des élèves de la voie générale peuvent
+demander de remplacer l'option spécifique par des options de compétences orientées métiers. Si les
+résultats sont insuffisants durant deux semestres consécutifs en 9ème et 10ème années, les parents
+des élèves de la voie générale choisissent les options de compétences orientées métiers qui
+remplacent l'option spécifique.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 70
 
-Options de compétences orientées métiers (OCOM) (LEO art. 94) 2, 4
+Options de compétences orientées métiers (OCOM) (LEO art. 94) 3, 5
 
 1 Les options de compétences orientées métiers comportent deux groupes :
 
 a. le groupe formation générale :
- ce groupe vise à accompagner progressivement les élèves dans leur choix
-professionnel en développant la maîtrise orale et écrite de la langue française et
-les outils mathématiques, au travers de projets en lien avec l'approche du monde
-professionnel et les médias, images et technologies de l'information et de la
-communication (MITIC) ;
- il est confié au maître de classe qui y intègre les activités en lien avec la
-conduite de la classe.
+ ce groupe vise à accompagner progressivement les élèves dans leur choix professionnel en
+développant la maîtrise orale et écrite de la langue française et les outils mathématiques, au
+travers de projets en lien avec l'approche du monde professionnel et les médias, images et
+technologies de l'information et de la communication (MITIC) ;
+ il est confié au maître de classe qui y intègre les activités en lien avec la conduite de la classe.
 b. le groupe des options artisanales, artistiques, commerciales ou technologiques :
- ces options visent à compléter la formation des élèves dans les disciplines
-artistiques, artisanales, commerciales et technologiques, notamment dans le
-domaine des médias et de l'image.
-2 Le département fixe le cadre des options de compétences orientées métiers. Les
+ ces options visent à compléter la formation des élèves dans les disciplines artistiques,
+artisanales, commerciales et technologiques, notamment dans le domaine des médias et de
+l'image.
+2 Le département fixe le cadre des options de compétences orientées métiers. Les directeurs les
 
-directeurs les organisent après avoir soumis leurs objectifs et leur contenu à la
-validation du département.
+organisent après avoir soumis leurs objectifs et leur contenu à la validation du département.
 
-3 Chaque groupe d'options comporte deux périodes et est organisé en général sur
+3 Chaque groupe d'options comporte deux périodes et est organisé en général sur plusieurs années.
 
-plusieurs années. Les élèves suivent un enseignement dans chacun des deux groupes.
+Les élèves suivent un enseignement dans chacun des deux groupes.
 
-2 Modifié par le Règlement du 28.08.2013 entré en vigueur le 01.08.2013
-4 Modifié par le Règlement du 22.03.2017 entré en vigueur le 01.08.2017
+1
+3
+5
 
-19
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 28.08.2013 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.03.2017 entré en vigueur le 01.08.2017
+
+18
 
 Chapitre IX
 Art. 71
 
-Pédagogie différenciée
+Pédagogie différenciée 1
 
-Appui pédagogique (LEO art. 99)
+Appui pédagogique (LEO art. 99) 1
 
-1 Les élèves susceptibles de bénéficier de mesures d'appui pédagogique sont signalés
+1 Les élèves susceptibles de bénéficier de mesures d'appui pédagogique sont signalés au conseil de
 
-au conseil de direction par les enseignants.
+direction par les enseignants.
 
-2 Le conseil de direction décide de l'octroi de l'appui, du nombre de périodes accordées
+2 Le conseil de direction décide de l'octroi de l'appui, du nombre de périodes accordées et des
 
-et des modalités de la prise en charge. Les enseignants concernés sont entendus quant
-au choix de ces modalités.
-3 Le directeur peut déléguer l'organisation et le suivi de ces mesures à un doyen ou à un
+modalités de la prise en charge. Les enseignants concernés sont entendus quant au choix de ces
+modalités.
+3 Le directeur peut déléguer l'organisation et le suivi de ces mesures à un doyen ou à un enseignant
 
-enseignant mandaté à cet effet. Le suivi de ces mesures ne peut pas être confié à
-l'enseignant qui délivre la prestation.
-4 Lorsque le financement des appuis ne peut pas être assuré dans le cadre de
+mandaté à cet effet. Le suivi de ces mesures ne peut pas être confié à l'enseignant qui délivre la
+prestation.
 
-l'enveloppe ordinaire, le directeur adresse au département une demande de financement
-hors enveloppe en se conformant aux directives du département.
-5 En règle générale, les appuis ont lieu sur le temps prévu à la grille horaire. Dès
+4 Lorsque le financement des appuis ne peut pas être assuré dans le cadre de l'enveloppe ordinaire, le
 
-la 7ème année, avec l'accord des parents, ils peuvent être dispensés en dehors du
-temps prévu à la grille horaire.
+directeur adresse au département une demande de financement hors enveloppe en se conformant aux
+directives du département.
+5 En règle générale, les appuis ont lieu sur le temps prévu à la grille horaire. Dès la 7ème année, avec
+
+l'accord des parents, ils peuvent être dispensés en dehors du temps prévu à la grille horaire.
 
 Art. 72
 
 Pédagogie spécialisée
+
 a) Mesures ordinaires (LEO art. 100)
 
-1 Les procédures d'accès aux prestations décrites à l'article 71 du présent règlement
+1 Les procédures d'accès aux prestations décrites à l'article 71 du présent règlement sont applicables
 
-sont applicables par analogie aux mesures ordinaires d'enseignement spécialisé.
+par analogie aux mesures ordinaires d'enseignement spécialisé.
 
-2 Les procédures relatives aux mesures ordinaires de psychologie, de psychomotricité et
+2 Les procédures relatives aux mesures ordinaires de psychologie, de psychomotricité et de logopédie
 
-de logopédie en milieu scolaire sont définies dans la législation spécifique.
+en milieu scolaire sont définies dans la législation spécifique.
 
-3 Chaque établissement fixe les modalités de la collaboration entre les enseignants et
+3 Chaque établissement fixe les modalités de la collaboration entre les enseignants et les
 
-les professionnels qui dispensent les mesures ordinaires à ses élèves.
+professionnels qui dispensent les mesures ordinaires à ses élèves.
 
-Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est suspendue
-jusqu'à l'entrée en vigueur de la loi cantonale relative à la pédagogie spécialisée.
+Aux termes de l'article 118, alinéa 2, l'entrée en vigueur de l'alinéa 2 est suspendue jusqu'à l'entrée en
+vigueur de la loi cantonale relative à la pédagogie spécialisée[I].
+[I] Loi du 01.09.2015 sur la pédagogie spécialisée(BLV 417.31)
 
 Art. 73
 
-b) Mesures renforcées (LEO art. 101)
+b) Mesures renforcées (LEO art. 101) 1
 
-1 La procédure d'octroi des mesures renforcées de pédagogie spécialisée est définie
+1 La procédure d'octroi des mesures renforcées de pédagogie spécialisée est définie dans la législation
 
-dans la législation spécifique.
+spécifique.
 
-2 Lorsqu'une mesure renforcée prévoit la scolarisation d'un élève au sein d'une classe
+2 Lorsqu'une mesure renforcée prévoit la scolarisation d'un élève au sein d'une classe régulière, l'avis
 
-régulière, l'avis du directeur et des enseignants concernés est sollicité et pris en compte,
-notamment en ce qui concerne les moyens qui devraient accompagner la mesure.
+du directeur et des enseignants concernés est sollicité et pris en compte, notamment en ce qui
+concerne les moyens qui devraient accompagner la mesure.
 
-20
+1
 
-3 L'enseignant de classe régulière qui accueille un élève au bénéfice d'une mesure
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-renforcée et son collègue enseignant spécialisé assument conjointement la
-responsabilité du suivi scolaire de l'élève et des relations avec ses parents.
+19
+
+3 L'enseignant de classe régulière qui accueille un élève au bénéfice d'une mesure renforcée et son
+
+collègue enseignant spécialisé assument conjointement la responsabilité du suivi scolaire de l'élève et
+des relations avec ses parents.
 
 Art. 74
 
 Cours intensifs de français (LEO art. 102)
 
-1 Les cours intensifs de français sont dispensés individuellement, en groupes ou en
+1 Les cours intensifs de français sont dispensés individuellement, en groupes ou en classes d'accueil,
 
-classes d'accueil, sur le temps d'enseignement prévu à la grille horaire. Les élèves qui
-bénéficient de cours intensifs de français fréquentent la classe régulière au moins
-durant deux tiers du temps prévu à la grille horaire.
+sur le temps d'enseignement prévu à la grille horaire. Les élèves qui bénéficient de cours intensifs de
+français fréquentent la classe régulière au moins durant deux tiers du temps prévu à la grille horaire.
 2 Une directive fixe la grille horaire des classes d'accueil.
-3 Le conseil de direction décide de l'ouverture de cours intensifs de français, du nombre
+3 Le conseil de direction décide de l'ouverture de cours intensifs de français, du nombre de périodes
 
-de périodes accordées et des modalités de la prise en charge des élèves. Les
-enseignants concernés sont entendus quant au choix des modalités.
-
+accordées et des modalités de la prise en charge des élèves. Les enseignants concernés sont
+entendus quant au choix des modalités.
 4 Le financement de ces mesures est assuré par une enveloppe cantonale spécifique.
 
 Art. 75
 
 Interprètes (LEO art. 102)
 
-1 Les établissements peuvent recourir à des interprètes pour leur communication avec
+1 Les établissements peuvent recourir à des interprètes pour leur communication avec les familles des
 
-les familles des élèves allophones, sans frais pour les parents.
+élèves allophones, sans frais pour les parents.
 
 Art. 76
 
-Modules d'activités temporaires (MATAS) (LEO art. 103)
+Modules d'activités temporaires (MATAS) (LEO art. 103) 1
 
-1 Sur préavis du conseil de classe et après avoir entendu les parents, le directeur peut
+1 Sur préavis du conseil de classe et après avoir entendu les parents, le directeur peut décider d'intégrer
 
-décider d'intégrer un élève dans un module d'activités temporaires et alternatives à la
-scolarité (MATAS). Une directive règle la procédure.
+un élève dans un module d'activités temporaires et alternatives à la scolarité (MATAS). Une directive
+règle la procédure.
 
-2 La prise en charge dans un MATAS dure trois mois, renouvelables une fois. Elle vise la
+2 La prise en charge dans un MATAS dure trois mois, renouvelables une fois. Elle vise la poursuite de la
 
-poursuite de la scolarité de l'élève.
+scolarité de l'élève.
 
 3 L'élève reste rattaché à la classe de son établissement d'origine.
-4 Une convention passée entre les services concernés fixe les modalités de financement
+4 Une convention passée entre les services concernés fixe les modalités de financement de ces
 
-de ces structures.
+structures.
 
 Chapitre X
 Art. 77
 
-Evaluation
+Evaluation 1
 
-Cadre général de l'évaluation (CGE) (LEO art. 107)
+Cadre général de l'évaluation (CGE) (LEO art. 107) 1
 
-1 Le département édicte une directive intitulée Cadre Général de l'Evaluation (ci-après :
+1 Le département édicte une directive intitulée Cadre Général de l'Evaluation (ci-après : CGE), qui fixe les
 
-CGE), qui fixe les procédures à suivre en matière d'évaluation, les conditions de
-promotion, d'orientation et de certification, et qui définit les résultats à atteindre, les cas
-limites et les circonstances particulières.
+procédures à suivre en matière d'évaluation, les conditions de promotion, d'orientation et de
+certification, et qui définit les résultats à atteindre, les cas limites et les circonstances particulières.
 
-21
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+20
 
 Art. 78
 
-Evaluation du travail des élèves (LEO art. 107) 2
+Evaluation du travail des élèves (LEO art. 107) 1, 3
 
-1 Chaque enseignant met en place les démarches pédagogiques nécessaires aux
+1 Chaque enseignant met en place les démarches pédagogiques nécessaires aux apprentissages des
 
-apprentissages des élèves dans le cadre du plan d'études et évalue régulièrement leur
-progression.
-2 Les décisions concernant la promotion, l'orientation dans les voies et les niveaux, le
+élèves dans le cadre du plan d'études et évalue régulièrement leur progression.
 
-passage d'une voie ou d'un niveau à l'autre ainsi que la certification de l'élève sont
-prises par le conseil de direction. A la demande des parents, le conseil de direction
-apprécie les circonstances particulières. Dans le cadre de la promotion, du passage
-d'une voie à l'autre et de la certification, le conseil de direction statue d'office sur les cas
-limites.
-3 Avant toute décision, le conseil de direction sollicite le préavis du conseil de classe,
+2 Les décisions concernant la promotion, l'orientation dans les voies et les niveaux, le passage d'une
 
-ainsi que des parents dans les situations prévues dans la loi ou dans le présent
-règlement.
+voie ou d'un niveau à l'autre ainsi que la certification de l'élève sont prises par le conseil de direction. A
+la demande des parents, le conseil de direction apprécie les circonstances particulières. Dans le cadre
+de la promotion, du passage d'une voie à l'autre et de la certification, le conseil de direction statue
+d'office sur les cas limites.
+3 Avant toute décision, le conseil de direction sollicite le préavis du conseil de classe, ainsi que des
+
+parents dans les situations prévues dans la loi[A] ou dans le présent règlement.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 79
 
-Fondement des décisions (LEO art. 107)
+Fondement des décisions (LEO art. 107) 1
 
-1 Les décisions concernant le déroulement de la scolarité de l'élève se fondent sur les
+1 Les décisions concernant le déroulement de la scolarité de l'élève se fondent sur les résultats de son
 
-résultats de son travail. Elles sont motivées et respectent notamment les principes de
-proportionnalité, d'égalité de traitement et de transparence.
+travail. Elles sont motivées et respectent notamment les principes de proportionnalité, d'égalité de
+traitement et de transparence.
 
 Art. 80
 
 Appréciation spécifique du comportement (LEO art. 109 et 118)
 
-1 Les appréciations spécifiques du comportement de l'élève sont communiquées aux
+1 Les appréciations spécifiques du comportement de l'élève sont communiquées aux parents sous la
 
-parents sous la forme de commentaires oraux ou écrits. En fonction des besoins, elles
-donnent lieu à des entretiens favorisant la collaboration entre l'enseignant et les parents
-en matière éducative.
-2 Les comportements inadéquats indiqués à l'article 104 du présent règlement donnent
+forme de commentaires oraux ou écrits. En fonction des besoins, elles donnent lieu à des entretiens
+favorisant la collaboration entre l'enseignant et les parents en matière éducative.
+2 Les comportements inadéquats indiqués à l'article 104 du présent règlement donnent lieu à des
 
-lieu à des sanctions.
+sanctions.
 
 Art. 81
 
 Décisions de promotion (LEO art. 108)
 
-1 Au degré primaire, les décisions de promotion interviennent au terme de la 4ème, de
+1 Au degré primaire, les décisions de promotion interviennent au terme de la 4ème, de la 6ème
 
-la 6ème et de la 8ème années.
+la 8ème années.
 
 2 Au degré secondaire, les décisions de promotion interviennent en fin de 9ème
 
-de 10ème années. La 11ème année se conclut par les décisions relatives à la
-certification.
+La 11ème année se conclut par les décisions relatives à la certification.
 
-et
+et de
+
+et de 10ème années.
 
 3 L'élève qui n'est pas promu redouble dans l'année de programme qu'il vient d'effectuer.
 
-2 Modifié par le Règlement du 28.08.2013 entré en vigueur le 01.08.2013
-
-22
-
 Art. 82
 
-Fréquence des évaluations et communication des résultats (LEO art.
-107)
+Fréquence des évaluations et communication des résultats (LEO art. 107) 1
 
-1 Les résultats du travail des élèves sont évalués tout au long de l'année scolaire et
+1 Les résultats du travail des élèves sont évalués tout au long de l'année scolaire et communiqués aux
 
-communiqués aux parents par l'agenda chaque semaine, les deux premières années de
-scolarité étant réservées.
-2 Un point de situation est communiqué aux parents au terme de chaque semestre. Le
+parents par l'agenda chaque semaine, les deux premières années de scolarité étant réservées.
 
-CGE fixe les procédures.
+2 Un point de situation est communiqué aux parents au terme de chaque semestre. Le CGE fixe les
+
+procédures.
+
+1
+3
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 28.08.2013 entré en vigueur le 01.08.2013
+
+21
 
 Art. 83
 
 Signification des appréciations et des notes (LEO art. 109)
 
-1 En 1ère et 2ème années, l'évaluation est communiquée sous la forme de
-
-commentaires.
+1 En 1ère et 2ème années, l'évaluation est communiquée sous la forme de commentaires.
 2 En 3ème
 
-et 4ème années, les résultats du travail de l'élève sont communiqués aux
-parents sous la forme des appréciations suivantes :
+et 4ème années, les résultats du travail de l'élève sont communiqués aux parents sous la
+forme des appréciations suivantes :
 a.
 
 objectifs largement atteints (LA) ;
@@ -1489,61 +1520,63 @@ e.
 
 objectifs non atteints (NA).
 
-3 Dès la 5ème année, le résultat du travail de l'élève est communiqué sous la forme de
+3 Dès la 5ème année, le résultat du travail de l'élève est communiqué sous la forme de notes,
 
-notes, conformément à l'article 109, alinéa 3, lettre b) de la loi.
+conformément à l'article 109, alinéa 3, lettre b) de la loi[A].
 
-4 L'appréciation "objectifs atteints" et la note 4 correspondent au seuil de suffisance
+4 L'appréciation "objectifs atteints" et la note 4 correspondent au seuil de suffisance dans l'atteinte des
 
-dans l'atteinte des objectifs.
+objectifs.
 
-5 Les appréciations ou les notes sont réservées à l'évaluation du travail scolaire. Elles ne
+5 Les appréciations ou les notes sont réservées à l'évaluation du travail scolaire. Elles ne peuvent pas
 
-peuvent pas être utilisées pour sanctionner un comportement, au sens de
-l'article 104 du présent règlement.
+être utilisées pour sanctionner un comportement, au sens de l'article 104 du présent règlement.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 84
 
-Moyennes de disciplines (LEO art. 109) 2
+Moyennes de disciplines (LEO art. 109) 3
 
-1 La moyenne de chaque discipline se calcule tout au long de l'année, au demi-point, sur
+1 La moyenne de chaque discipline se calcule tout au long de l'année, au demi-point, sur la base des
 
-la base des notes obtenues aux épreuves significatives réalisées en classe. La dernière
-moyenne précédant la décision fait foi.
-2 Une épreuve significative permet de mesurer l'atteinte d'un ou plusieurs objectifs du
+notes obtenues aux épreuves significatives réalisées en classe. La dernière moyenne précédant la
+décision fait foi.
 
-plan d'études. Elle peut être constituée de plusieurs travaux ponctuels, conformément
-au dispositif prévu par le CGE. Sauf en 8ème année, les ECR sont prises en compte
-comme une épreuve significative dans chaque branche considérée.
+2 Une épreuve significative permet de mesurer l'atteinte d'un ou plusieurs objectifs du plan d'études.
 
-2 Modifié par le Règlement du 28.08.2013 entré en vigueur le 01.08.2013
+Elle peut être constituée de plusieurs travaux ponctuels, conformément au dispositif prévu par le CGE.
+Sauf en 8ème année, les ECR sont prises en compte comme une épreuve significative dans chaque
+branche considérée.
+3 Les résultats obtenus en fin de 8ème année au sens de l'article 88, alinéa 1, lettre a) de la loi[A] sont
 
-23
+calculés à la décimale.
 
-3 Les résultats obtenus en fin de 8ème année au sens de l'article 88, alinéa 1, lettre a) de
-
-la loi sont calculés à la décimale.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 85
 
-Groupes de disciplines (LEO art. 109) 2
+Groupes de disciplines (LEO art. 109) 3
 
-1 Dès la 6ème année, les décisions concernant le parcours de l'élève se fondent sur les
+1 Dès la 6ème année, les décisions concernant le parcours de l'élève se fondent sur les résultats
 
-résultats obtenus dans deux groupes de disciplines :
+obtenus dans deux groupes de disciplines :
 a.
 
-le groupe I : français, mathématiques, allemand, géographie, histoire et sciences
-de la nature ; les trois dernières disciplines sont regroupées sous la
-dénomination connaissance de l'environnement ;
+3
+
+le groupe I : français, mathématiques, allemand, géographie, histoire et sciences de la nature ; les
+trois dernières disciplines sont regroupées sous la dénomination connaissance de l'environnement ;
+
+Modifié par le règlement du 28.08.2013 entré en vigueur le 01.08.2013
+
+22
 
 b.
 
 le groupe II : arts visuels, musique et activités créatrices et manuelles.
 
-2 Dès la 8ème année, elles se fondent sur les résultats obtenus dans trois groupes de
+2 Dès la 8ème année, elles se fondent sur les résultats obtenus dans trois groupes de disciplines :
 
-disciplines :
 a.
 
 le groupe I : français, mathématiques, allemand et sciences de la nature ;
@@ -1554,125 +1587,121 @@ le groupe II : géographie, histoire et anglais, sous réserve de l'article 116 
 
 c.
 
-le groupe III : arts visuels, musique et activités créatrices et manuelles ou
-cuisine.
+le groupe III : arts visuels, musique et activités créatrices et manuelles ou cuisine.
 
-3 Dès la 9ème année, le groupe I décrit à l'alinéa 2 est complété par l'option ou les
+3 Dès la 9ème année, le groupe I décrit à l'alinéa 2 est complété par l'option ou les options suivies par
 
-options suivies par l'élève.
+l'élève.
 
 4 En 11ème année, le groupe II est complété par la citoyenneté.
-5 Le CGE indique le nombre de points que l'élève doit avoir obtenu dans chaque groupe
+5 Le CGE indique le nombre de points que l'élève doit avoir obtenu dans chaque groupe de disciplines.
 
-de disciplines. Ce nombre de points s'obtient par l'addition des moyennes de chaque
-discipline du groupe.
-6 Les résultats obtenus aux disciplines telles qu'éthique et cultures religieuses et
+Ce nombre de points s'obtient par l'addition des moyennes de chaque discipline du groupe.
 
-citoyenneté sont pris en compte dans les résultats des disciplines auxquelles elles sont
-associées dans la grille horaire.
+6 Les résultats obtenus aux disciplines telles qu'éthique et cultures religieuses et citoyenneté sont pris
+
+en compte dans les résultats des disciplines auxquelles elles sont associées dans la grille horaire.
 
 Art. 86
 
 Conditions de promotion (LEO art. 108)
 
-1 Pour être promu de la 4ème à la 5ème année, de la 6ème à la 7ème année et chaque
+1 Pour être promu de la 4ème à la 5ème année, de la 6ème à la 7ème année et chaque année dès
 
-année dès la 8ème année, l'élève doit avoir atteint le seuil de suffisance déterminé par le
-CGE, sous réserve des cas limites et des circonstances particulières.
+la 8ème année, l'élève doit avoir atteint le seuil de suffisance déterminé par le CGE, sous réserve des
+cas limites et des circonstances particulières.
 
 Art. 87
 
-Accès aux voies du degré secondaire (LEO art. 88)
+Accès aux voies du degré secondaire (LEO art. 88) 1
 
-1 Pour accéder à la voie prégymnasiale, l'élève promu en 9ème année doit remplir les
+1 Pour accéder à la voie prégymnasiale, l'élève promu en 9ème année doit remplir les conditions fixées
 
-conditions fixées dans le CGE pour les disciplines des groupes I et II.
+dans le CGE pour les disciplines des groupes I et II.
 
-2 Modifié par le Règlement du 28.08.2013 entré en vigueur le 01.08.2013
+2 L'élève qui ne remplit pas ces conditions est admis en voie générale où il est alors orienté dans les
 
-24
+niveaux.
 
-2 L'élève qui ne remplit pas ces conditions est admis en voie générale où il est alors
+3 Le nombre de points des disciplines qui seront enseignées à niveaux dès la 9ème année prend en
 
-orienté dans les niveaux.
-
-3 Le nombre de points des disciplines qui seront enseignées à niveaux dès
-
-la 9ème année prend en compte les résultats obtenus aux ECR, conformément à
-l'article 88, alinéa 2 de la loi.
+compte les résultats obtenus aux ECR, conformément à l'article 88, alinéa 2 de la loi[A].
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 88
 
-Accès aux niveaux en voie générale (LEO art. 89)
+Accès aux niveaux en voie générale (LEO art. 89) 1
 
-1 Pour accéder au niveau 2 en français, en mathématiques ou en allemand, l'élève de la
+1 Pour accéder au niveau 2 en français, en mathématiques ou en allemand, l'élève de la voie générale
 
-voie générale doit remplir les conditions fixées dans le CGE pour chacune de ces
-disciplines. Les résultats obtenus aux ECR sont pris en compte, conformément à
-l'article 89, alinéa 3 de la loi.
-2 L'élève qui n'obtient pas les résultats permettant l'accès au niveau 2 suit
+doit remplir les conditions fixées dans le CGE pour chacune de ces disciplines. Les résultats obtenus
+aux ECR sont pris en compte, conformément à l'article 89, alinéa 3 de la loi[A].
+2 L'élève qui n'obtient pas les résultats permettant l'accès au niveau 2 suit l'enseignement de
 
-l'enseignement de niveau 1 dans la discipline concernée.
+niveau 1 dans la discipline concernée.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+23
 
 Art. 89
 
 Obtention du certificat (LEO art. 91)
 
-1 Le certificat de fin d'études est délivré aux élèves qui ont fait la preuve de la maîtrise
+1 Le certificat de fin d'études est délivré aux élèves qui ont fait la preuve de la maîtrise des objectifs
 
-des objectifs d'apprentissages du plan d'études, particulièrement ceux du degré
-secondaire. Cette maîtrise est notamment démontrée au travers d'un examen final.
-2 Le CGE précise, pour chaque voie et chaque niveau, les disciplines soumises à
+d'apprentissages du plan d'études, particulièrement ceux du degré secondaire. Cette maîtrise est
+notamment démontrée au travers d'un examen final.
 
-examen, les modalités de passage des épreuves et de prise en compte des résultats.
-Les disciplines dont l'élève a été exempté pour les motifs évoqués aux
-articles 64 et 65 du présent règlement ne sont pas prises en compte pour l'obtention du
-certificat. Elles sont mentionnées dans le document annexé au certificat.
-3 Le département fixe les conditions et les modalités d'octroi du certificat à l'élève qui a
+2 Le CGE précise, pour chaque voie et chaque niveau, les disciplines soumises à examen, les modalités
 
-suivi un programme personnalisé.
+de passage des épreuves et de prise en compte des résultats. Les disciplines dont l'élève a été
+exempté pour les motifs évoqués aux articles 64 et 65 du présent règlement ne sont pas prises en
+compte pour l'obtention du certificat. Elles sont mentionnées dans le document annexé au certificat.
+3 Le département fixe les conditions et les modalités d'octroi du certificat à l'élève qui a suivi un
+
+programme personnalisé.
 
 4 Le département peut proposer ou imposer tout ou partie de certaines épreuves.
-5 L'élève qui n'a pas obtenu des résultats suffisants reçoit une attestation de fin de
-
-scolarité.
+5 L'élève qui n'a pas obtenu des résultats suffisants reçoit une attestation de fin de scolarité.
 
 Art. 90
 
 Jury d'examens (LEO art. 91)
 
 1 Un jury apprécie les épreuves écrites et orales des examens de fin de scolarité.
-2 En règle générale, il est constitué de l'enseignant de la discipline concernée, qui
+2 En règle générale, il est constitué de l'enseignant de la discipline concernée, qui fonctionne
 
-fonctionne comme examinateur, et d'un expert désigné par le directeur.
+comme examinateur, et d'un expert désigné par le directeur.
 
-3 L'expert est en principe choisi en dehors du corps enseignant de l'établissement. Le
+3 L'expert est en principe choisi en dehors du corps enseignant de l'établissement. Le département fixe
 
-département fixe le mode de rétribution.
-
-25
+le mode de rétribution.
 
 Art. 91
 
 Echec à l'issue de la voie générale (LEO art. 95)
 
-1 Sous réserve de l'article 47 du présent règlement et aux conditions fixées par le CGE,
+1 Sous réserve de l'article 47 du présent règlement et aux conditions fixées par le CGE, l'élève de la voie
 
-l'élève de la voie générale qui n'a pas obtenu le certificat au terme de la 11ème année de
-programme peut soit redoubler, soit effectuer une année en classe de rattrapage.
+générale qui n'a pas obtenu le certificat au terme de la 11ème année de programme peut soit redoubler,
+soit effectuer une année en classe de rattrapage.
 
 Art. 92
 
 Echec à l'issue de la voie prégymnasiale (LEO art. 91 al. 3)
 
-1 Aux conditions indiquées dans le CGE et dans le Règlement du 13 août 2008 des
+1 Aux conditions indiquées dans le CGE et dans le Règlement du 13 août 2008 des gymnases (ci-
 
-gymnases (ci-après : RGY), l'élève de la voie prégymnasiale qui n'a pas obtenu le
-certificat au terme de la 11ème année peut :
+après : RGY)[J], l'élève de la voie prégymnasiale qui n'a pas obtenu le certificat au terme de
+la 11ème année peut :
 a.
 
-accéder à l'Ecole de culture générale et de commerce (ci-après : ECGC) des
-gymnases ;
+accéder à l'Ecole de culture générale et de commerce (ci-après : ECGC) des gymnases ;
 
 b.
 
@@ -1680,210 +1709,212 @@ redoubler la 11ème année dans cette voie ;
 
 c.
 
-obtenir un certificat de la voie générale et, le cas échéant, accéder à une classe
-de raccordement 2.
+obtenir un certificat de la voie générale et, le cas échéant, accéder à une classe de raccordement 2.
 
 2 Le conseil de direction apprécie les cas limites et les circonstances particulières.
 
+[J] Règlement des gymnases du 13.08.2008 (BLV 412.11.1)
+
+24
+
 Art. 93
 
-Accès à l'Ecole de maturité et à l'Ecole de culture générale et de
-commerce (LEO art. 85 al. 1 lettre b)
+Accès à l'Ecole de maturité et à l'Ecole de culture générale et de commerce (LEO
+art. 85 al. 1 lettre b)
 
-1 Les conditions d'accès à l'Ecole de maturité et à l'Ecole de culture générale et de
+1 Les conditions d'accès à l'Ecole de maturité et à l'Ecole de culture générale et de commerce des
 
-commerce des élèves porteurs d'un certificat de la voie générale sont fixées dans le
-RGY.
+élèves porteurs d'un certificat de la voie générale sont fixées dans le RGY.
 
 Art. 94
 
-Evaluation et décisions concernant les élèves relevant de l'art. 107,
-al. 3 LEO, y compris les élèves allophones 4
+Evaluation et décisions concernant les élèves relevant de l'art. 107, al. 3 LEO, y
+compris les élèves allophones 5
 
-1 Des dispositions particulières sont adoptées pour l'évaluation du travail des élèves qui
+1 Des dispositions particulières sont adoptées pour l'évaluation du travail des élèves qui arrivent dans
 
-arrivent dans le canton en cours de scolarité et qui doivent apprendre le français.
+le canton en cours de scolarité et qui doivent apprendre le français.
 
-1bis Il en va de même pour les autres circonstances particulières ou les situations de
+1bis Il en va de même pour les autres circonstances particulières ou les situations de handicap.
+2 La promotion, l'orientation dans les voies et dans les niveaux, le passage d'une voie ou d'un niveau à
 
-handicap.
-
-2 La promotion, l'orientation dans les voies et dans les niveaux, le passage d'une voie ou
-
-d'un niveau à l'autre et la certification de ces élèves sont examinés cas par cas par le
-conseil de direction.
-
-4 Modifié par le Règlement du 22.03.2017 entré en vigueur le 01.08.2017
-
-26
+l'autre et la certification de ces élèves sont examinés cas par cas par le conseil de direction.
 
 Art. 95
 
 Documents officiels (LEO art. 110)
 
-1 L'agenda constitue le document de communication privilégié entre l'école et les
+1 L'agenda constitue le document de communication privilégié entre l'école et les parents. Il est soumis
 
-parents. Il est soumis chaque semaine à leur signature. Le département définit les
-modalités de communication avec les parents des élèves de 1ère et 2ème années (école
-enfantine).
-2 Le livret scolaire contient les résultats obtenus par l'élève en fin d'année ou au
+chaque semaine à leur signature. Le département définit les modalités de communication avec les
+parents des élèves de 1ère et 2ème années (école enfantine).
 
-terme d'un cycle de deux ans de la 2ème à la 8ème années, en fin de semestre et en fin
-d'année pour les années suivantes. Il précise les décisions qui en découlent. Il est
-soumis à la signature des parents et est obligatoirement transmis d'une année ou d'un
-cycle à l'autre.
-3 Le livret d'évaluation de l'éducation physique et sportive est un document officiel
+2 Le livret scolaire contient les résultats obtenus par l'élève en fin d'année ou au terme d'un cycle de
 
-d'évaluation. Il est soumis à la signature des parents et est obligatoirement transmis
-d'une année ou d'un cycle à l'autre.
-4 Le dossier d'évaluation comprend au moins le livret scolaire et les ECR. En fin de
+deux ans de la 2ème à la 8ème années, en fin de semestre et en fin d'année pour les années suivantes.
+Il précise les décisions qui en découlent. Il est soumis à la signature des parents et est obligatoirement
+transmis d'une année ou d'un cycle à l'autre.
+3 Le livret d'évaluation de l'éducation physique et sportive est un document officiel d'évaluation. Il est
 
-scolarité, il devient la propriété de l'élève.
+soumis à la signature des parents et est obligatoirement transmis d'une année ou d'un cycle à l'autre.
+4 Le dossier d'évaluation comprend au moins le livret scolaire et les ECR. En fin de scolarité, il devient la
 
-5 Dès la 3ème année, les enseignants tiennent un registre des appréciations ou des
+propriété de l'élève.
 
-notes, qui fait référence en cas de litige entre parties.
+5 Dès la 3ème année, les enseignants tiennent un registre des appréciations ou des notes, qui fait
 
-6 L'établissement garde copie du contenu du livret scolaire et des informations
+référence en cas de litige entre parties.
 
-administratives, selon les règles fixées par les dispositions de la loi du 14 juin 2011 sur
-l'archivage.
+6 L'établissement garde copie du contenu du livret scolaire et des informations administratives, selon
+
+les règles fixées par les dispositions de la loi du 14 juin 2011 sur l'archivage[K].
+[K] Loi du 14.06.2011 sur l'archivage (BLV 432.11)
 
 Art. 96
 
 Epreuves cantonales de référence (LEO art. 113)
 
-1 Le département désigne les élèves concernés par les ECR, détermine les disciplines
+1 Le département désigne les élèves concernés par les ECR, détermine les disciplines sur lesquelles
 
-sur lesquelles elles portent, les modalités de passation et de correction, les critères et
-les barèmes d'évaluation, ainsi que les modalités de prise en compte des résultats sous
-réserve de l'article 88, alinéa 2 de la loi. Tous les élèves concernés y sont soumis
-simultanément.
-2 Les établissements sont chargés de la passation des épreuves, de leur correction et de
+elles portent, les modalités de passation et de correction, les critères et les barèmes d'évaluation, ainsi
+que les modalités de prise en compte des résultats sous réserve de l'article 88, alinéa 2 de la loi[A]. Tous
+les élèves concernés y sont soumis simultanément.
 
-la transmission des résultats au département, ainsi qu'aux élèves et à leurs parents.
+5
 
-3 Les épreuves sont remises sous pli fermé au directeur qui prend toutes les mesures
+Modifié par le règlement du 22.03.2017 entré en vigueur le 01.08.2017
 
-permettant de garantir leur confidentialité. Elles ne sont distribuées aux enseignants
-que le jour de leur passation.
+25
 
-4 En début d'année scolaire, le département fournit aux établissements, et par eux aux
+2 Les établissements sont chargés de la passation des épreuves, de leur correction et de la
 
-enseignants, les informations générales en lien avec lesdites épreuves.
+transmission des résultats au département, ainsi qu'aux élèves et à leurs parents.
 
-27
+3 Les épreuves sont remises sous pli fermé au directeur qui prend toutes les mesures permettant de
+
+garantir leur confidentialité. Elles ne sont distribuées aux enseignants que le jour de leur passation.
+
+4 En début d'année scolaire, le département fournit aux établissements, et par eux aux enseignants, les
+
+informations générales en lien avec lesdites épreuves.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 97
 
 Recherche (LEO art. 114)
 
-1 Le département fixe les conditions auxquelles il autorise l'accès aux établissements à
+1 Le département fixe les conditions auxquelles il autorise l'accès aux établissements à des fins de
 
-des fins de recherche. Il se réserve le droit de prendre connaissance de leurs résultats.
-La collaboration régulière entre la DGEO et ses partenaires institutionnels chargés de la
-recherche dans le domaine de la formation est réglée par voie de convention.
-2 Il communique aux enseignants, sous une forme appropriée, les résultats des
+recherche. Il se réserve le droit de prendre connaissance de leurs résultats. La collaboration régulière
+entre la DGEO et ses partenaires institutionnels chargés de la recherche dans le domaine de la
+formation est réglée par voie de convention.
+2 Il communique aux enseignants, sous une forme appropriée, les résultats des recherches utiles à
 
-recherches utiles à leurs pratiques professionnelles.
+leurs pratiques professionnelles.
 
 Chapitre XI
 Art. 98
 
-Devoirs et droits des élèves et des parents
+Devoirs et droits des élèves et des parents 1
 
 Participation des élèves (LEO art. 117)
 
-1 Les élèves peuvent s'exprimer, par les conseils prévus à l'article 117 de la loi, sur les
+1 Les élèves peuvent s'exprimer, par les conseils prévus à l'article 117 de la loi[A], sur les projets
 
-projets concernant la vie de l'établissement. Ils peuvent émettre des propositions ou
-élaborer des projets dans les domaines culturels, sportifs ou intellectuels à l'intention
-du conseil de direction ou de la conférence des maîtres.
+concernant la vie de l'établissement. Ils peuvent émettre des propositions ou élaborer des projets dans
+les domaines culturels, sportifs ou intellectuels à l'intention du conseil de direction ou de la conférence
+des maîtres.
 2 Ils peuvent être reçus et entendus par le conseil d'établissement.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 99
 
 Absences des élèves et arrivées tardives (LEO art. 115)
 
-1 Le directeur met en place une procédure permettant aux parents comme aux
+1 Le directeur met en place une procédure permettant aux parents comme aux enseignants de signaler
 
-enseignants de signaler rapidement l'absence d'un élève en classe. Il en informe les
-parents en début d'année scolaire.
-2 Un certificat médical est exigé en cas d'absence pour maladie ou accident excédant
+rapidement l'absence d'un élève en classe. Il en informe les parents en début d'année scolaire.
 
-une semaine ou en cas d'absences répétées. En cas de doute sur le bien-fondé d'un
-certificat médical, le directeur peut demander au médecin cantonal une vérification
-auprès du médecin signataire dudit certificat.
-3 Les enseignants signalent les absences non justifiées et les arrivées tardives des
+2 Un certificat médical est exigé en cas d'absence pour maladie ou accident excédant une semaine ou
 
-élèves à leurs parents puis, en cas de récidive, au directeur, qui transmet au préfet le
-rapport des absences non justifiées et des arrivées tardives, qu'elles soient imputables
-ou non aux parents.
-4 Les enseignants veillent à ce que l'élève dispose des informations et du matériel lui
+en cas d'absences répétées. En cas de doute sur le bien-fondé d'un certificat médical, le directeur peut
+demander au médecin cantonal une vérification auprès du médecin signataire dudit certificat.
+3 Les enseignants signalent les absences non justifiées et les arrivées tardives des élèves à leurs
 
-permettant de combler les lacunes dues à une absence de l'école.
+parents puis, en cas de récidive, au directeur, qui transmet au préfet le rapport des absences non
+justifiées et des arrivées tardives, qu'elles soient imputables ou non aux parents.
+
+4 Les enseignants veillent à ce que l'élève dispose des informations et du matériel lui permettant de
+
+combler les lacunes dues à une absence de l'école.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+26
 
 Art. 100
 
-Attitude des élèves (LEO art. 115)
+Attitude des élèves (LEO art. 115) 1
 
-1 Les élèves développent une attitude constructive et respectueuse d'autrui. Ils
+1 Les élèves développent une attitude constructive et respectueuse d'autrui. Ils s'abstiennent de tout
 
-s'abstiennent de tout acte de violence physique, verbale, psychologique ou à caractère
-raciste, sexiste ou homophobe, de même que de tout propos méprisant se rapportant à
-l'apparence physique ou à l'appartenance sociale, religieuse ou ethnique des autres
-élèves, des adultes qui les entourent, ou de toute autre personne.
-
-28
+acte de violence physique, verbale, psychologique ou à caractère raciste, sexiste ou homophobe, de
+même que de tout propos méprisant se rapportant à l'apparence physique ou à l'appartenance sociale,
+religieuse ou ethnique des autres élèves, des adultes qui les entourent, ou de toute autre personne.
 
 Art. 101
 
-Conséquences financières des déprédations commises (LEO art.
-137)
+Conséquences financières des déprédations commises (LEO art. 137) 1
 
-1 Les élèves prennent soin des locaux, du mobilier et du matériel mis à leur disposition.
+1 Les élèves prennent soin des locaux, du mobilier et du matériel mis à leur disposition. Ils sont
 
-Ils sont responsables des dégâts qu'ils causent intentionnellement ou par négligence et
-peuvent être punis, conformément aux dispositions légales et règlementaires.
+responsables des dégâts qu'ils causent intentionnellement ou par négligence et peuvent être punis,
+conformément aux dispositions légales et règlementaires.
 2 Les frais de réparation ou de remplacement peuvent être mis à la charge des parents.
 
 Art. 102
 
-Alcool, tabac, drogue (LEO art. 115)
+Alcool, tabac, drogue (LEO art. 115) 1
 
 1 Les élèves ne consomment ni alcool, ni stupéfiants ; ils ne fument pas.
-2 Le conseil de direction prend toute mesure utile pour que ces interdictions soient
+2 Le conseil de direction prend toute mesure utile pour que ces interdictions soient respectées par les
 
-respectées par les élèves.
+élèves.
 
 Art. 103
 
-Objets confisqués (LEO art. 119)
+Objets confisqués (LEO art. 119) 1
 
 1 Les objets confisqués sont rendus :
 
 a.
 
-aux parents lorsqu'il s'agit d'un objet dangereux ou susceptible de porter atteinte
-à la dignité ou à l'intégrité corporelle des élèves, des enseignants ou de l'école ;
+aux parents lorsqu'il s'agit d'un objet dangereux ou susceptible de porter atteinte à la dignité ou à
+l'intégrité corporelle des élèves, des enseignants ou de l'école ;
 
 b.
 
 à l'élève ou aux parents lorsqu'ils ont été confisqués pour d'autres motifs.
 
-2 La restitution a lieu soit au terme de la journée de classe, soit au plus tard au cours de
+2 La restitution a lieu soit au terme de la journée de classe, soit au plus tard au cours de la semaine qui
 
-la semaine qui suit la confiscation. L'enseignant en prévient l'élève et, cas échéant, les
-parents.
+suit la confiscation. L'enseignant en prévient l'élève et, cas échéant, les parents.
 3 Les dispositions du droit pénal sont réservées.
 
 Art. 104
 
 Comportements justifiant une sanction (LEO art. 118)
 
-1 Des sanctions disciplinaires peuvent être infligées pour toute infraction aux règles en
+1 Des sanctions disciplinaires peuvent être infligées pour toute infraction aux règles en vigueur,
 
-vigueur, notamment en cas de :
+notamment en cas de :
+
+1
+
 a.
 
 oublis répétés ;
@@ -1904,6 +1935,10 @@ e.
 
 tricherie ou plagiat ;
 
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+27
+
 f.
 
 indiscipline ;
@@ -1915,8 +1950,6 @@ insolence ;
 h.
 
 consommation de tabac, alcool, stupéfiants ;
-
-29
 
 i.
 
@@ -1936,10 +1969,9 @@ Art. 105
 
 Travaux supplémentaires (LEO art. 122)
 
-1 Les travaux scolaires supplémentaires et les travaux imposés en faveur de l'école ont
+1 Les travaux scolaires supplémentaires et les travaux imposés en faveur de l'école ont une valeur
 
-une valeur éducative. Ils sont en rapport avec les infractions commises et visent en
-principe leur réparation.
+éducative. Ils sont en rapport avec les infractions commises et visent en principe leur réparation.
 2 Le conseil de direction décide les modalités de leur exécution.
 3 Les décisions portant sur les travaux supplémentaires sont sans recours.
 
@@ -1947,138 +1979,132 @@ Art. 106
 
 Arrêts et suspensions (LEO art. 123, 124 et 125)
 
-1 Les arrêts sont surveillés par un enseignant désigné par le directeur. Ils ont lieu en
+1 Les arrêts sont surveillés par un enseignant désigné par le directeur. Ils ont lieu en dehors des heures
 
-dehors des heures de classe ou, dans les cas graves, le samedi.
+de classe ou, dans les cas graves, le samedi.
 
 2 La mise à l'écart de l'élève, hors de la classe, lors d'une suspension temporaire doit être
 
-exceptionnelle. Le cas échéant, l'enseignant s'assure que l'élève ne reste pas sans
-surveillance.
+exceptionnelle. Le cas échéant, l'enseignant s'assure que l'élève ne reste pas sans surveillance.
 3 Les décisions portant sur les arrêts sont sans recours.
 
 Art. 107
 
 Procédures (LEO art. 126)
 
-1 Lorsque les réprimandes, les travaux supplémentaires ou les arrêts infligés par
+1 Lorsque les réprimandes, les travaux supplémentaires ou les arrêts infligés par l'enseignant ou le
 
-l'enseignant ou le conseil de direction restent sans effet, le directeur convoque les
-parents ou les personnes responsables de l'enfant. Au besoin, il les oriente vers des
-organismes socio-éducatifs.
-2 Les communes ne sont pas tenues de mettre en place un transport scolaire pour qu'un
+conseil de direction restent sans effet, le directeur convoque les parents ou les personnes
+responsables de l'enfant. Au besoin, il les oriente vers des organismes socio-éducatifs.
 
-élève puisse exécuter une sanction.
+2 Les communes ne sont pas tenues de mettre en place un transport scolaire pour qu'un élève puisse
+
+exécuter une sanction.
 
 Art. 108
 
 Renvoi (LEO art. 124)
 
-1 Le département informe le service chargé de la protection de la jeunesse de tout renvoi
+1 Le département informe le service chargé de la protection de la jeunesse de tout renvoi définitif d'un
 
-définitif d'un élève.
+élève.
 
-2 A défaut de prise en charge par la famille, ce service décide les mesures socio-
+2 A défaut de prise en charge par la famille, ce service décide les mesures socio-éducatives qui doivent
 
-éducatives qui doivent être dispensées à l'élève et s'assure de la poursuite de son
-instruction.
+être dispensées à l'élève et s'assure de la poursuite de son instruction.
 
-30
+28
 
 Art. 109
 
 Modalités relatives aux droits des parents (LEO art. 129)
 
-1 Au début de l'année scolaire, chaque enseignant fournit aux parents de ses élèves ses
+1 Au début de l'année scolaire, chaque enseignant fournit aux parents de ses élèves ses coordonnées et
 
-coordonnées et les moments auxquels il peut être joignable. En cas de demande
-d'entretien de la part des parents et en accord avec eux, il fixe un rendez-vous qui a lieu
-en principe dans les dix jours qui suivent la demande.
-2 Hors des cas d'urgence, la convocation à une séance collective organisée par l'école
+les moments auxquels il peut être joignable. En cas de demande d'entretien de la part des parents et en
+accord avec eux, il fixe un rendez-vous qui a lieu en principe dans les dix jours qui suivent la demande.
+2 Hors des cas d'urgence, la convocation à une séance collective organisée par l'école est adressée aux
 
-est adressée aux parents au moins trois semaines à l'avance.
+parents au moins trois semaines à l'avance.
 
-3 Une directive fixe le cadre des séances d'information prévues à l'article 129, alinéa 3 de
+3 Une directive fixe le cadre des séances d'information prévues à l'article 129, alinéa 3 de la loi[A].
 
-la loi.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 110
 
 Associations de parents (LEO art. 129)
 
-1 Le département encourage la collaboration entre l'école et les parents, qu'il considère
+1 Le département encourage la collaboration entre l'école et les parents, qu'il considère comme des
 
-comme des interlocuteurs privilégiés.
+interlocuteurs privilégiés.
 
-2 Il dresse la liste de toutes les associations représentatives des parents. Celles-ci sont
+2 Il dresse la liste de toutes les associations représentatives des parents. Celles-ci sont consultées
 
-consultées conformément aux dispositions de l'article 129. alinéa 6 de la loi. Elles sont
-informées régulièrement des grandes orientations de l'école.
-3 Les établissements tiennent à la disposition des parents la liste des associations
+conformément aux dispositions de l'article 129. alinéa 6 de la loi[A]. Elles sont informées régulièrement
+des grandes orientations de l'école.
+3 Les établissements tiennent à la disposition des parents la liste des associations locales et
 
-locales et cantonales qui les représentent.
+cantonales qui les représentent.
+
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Chapitre XII
 Art. 111
 
 Financement
 
-Montants forfaitaires pour les frais à la charge des communes (LEO
-art. 133)
+Montants forfaitaires pour les frais à la charge des communes (LEO art. 133)
 
-1 Le département établit, d'entente avec les représentants de l'ensemble des communes,
+1 Le département établit, d'entente avec les représentants de l'ensemble des communes, le montant
 
-le montant forfaitaire correspondant à la mise à disposition des locaux, installations et
-matériel nécessaires à l'enseignement qui peut être mis à la charge de la commune de
-domicile d'un élève accueilli par un autre établissement dans les cas prévus par la loi.
+forfaitaire correspondant à la mise à disposition des locaux, installations et matériel nécessaires à
+l'enseignement qui peut être mis à la charge de la commune de domicile d'un élève accueilli par un
+autre établissement dans les cas prévus par la loi[A].
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 112
 
-Accompagnement des courses d'école, camps et voyages d'études
-(LEO art. 132 al. 1 lettre f)
+Accompagnement des courses d'école, camps et voyages d'études (LEO art. 132
+al. 1 lettre f)
 
-1 Une directive fixe les modalités de participation des enseignants aux courses d'école,
+1 Une directive fixe les modalités de participation des enseignants aux courses d'école, aux camps et
 
-aux camps et aux voyages d'études et d'engagement des accompagnants.
+aux voyages d'études et d'engagement des accompagnants.
 
-2 On entend par accompagnant, dans le cadre du présent règlement, toute personne qui
+2 On entend par accompagnant, dans le cadre du présent règlement, toute personne qui seconde
 
-seconde l'enseignant dans ses tâches.
+l'enseignant dans ses tâches.
 
-31
+29
 
 Art. 113
 
-Modalités de financement des courses d'école, camps et voyages
-d'études (LEO art. 132 al. 1 lettre f)
+Modalités de financement des courses d'école, camps et voyages d'études (LEO
+art. 132 al. 1 lettre f) 6
 
-1 Une directive fixe les modalités de financement des courses d'école, camps et voyages
+1 Le montant maximum de la contribution qui peut être demandée aux parents est compris entre 10 et
 
-d'études, notamment le montant maximum de la contribution qui peut être demandée
-aux parents.
+16 francs par jour en fonction de l'âge de l'élève. Une directive fixe les modalités de financement des
+courses d'école, camps et voyages d'études.
 
 Art. 114
 
-Frais relatifs aux fournitures et moyens d'enseignement à la charge
-des parents (LEO art. 137)
+Frais relatifs aux fournitures et moyens d'enseignement à la charge des parents
+(LEO art. 137) 1, 6
 
-1 Sont considérés comme équipements et effets personnels tous les objets ne faisant
+1 Sont considérés comme équipements et effets personnels tous les objets ne faisant pas partie de la
 
-pas partie de la liste des fournitures établie chaque année par le département,
-conformément à l'article 136 de la loi. Cette liste est publiée par le département au
-moins quinze jours avant la rentrée scolaire.
+liste des fournitures établie chaque année par le département, conformément à l'article 136 de la loi[A].
+Cette liste est publiée par le département au moins quinze jours avant la rentrée scolaire.
+2 Le conseil de direction veille à fournir aux élèves les fournitures gratuites auxquelles ils ont droit.
+3 Les enseignants soumettent à l'autorisation du directeur toute demande concernant l'achat de
 
-2 Le conseil de direction veille à fournir aux élèves les fournitures gratuites auxquelles
+ressources didactiques complémentaires ou de fournitures spéciales dont ils peuvent avoir besoin
+pour leur enseignement.
+4 ...
 
-ils ont droit.
-
-3 Les enseignants soumettent à l'autorisation du directeur toute demande concernant
-
-l'achat de ressources didactiques complémentaires ou de fournitures spéciales dont ils
-peuvent avoir besoin pour leur enseignement.
-4 Le département fixe, dans une directive, le montant maximum qui peut être demandé
-
-aux parents.
+[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Chapitre XIII
 Art. 115
@@ -2087,62 +2113,66 @@ Dispositions transitoires et finales
 
 Mesures transitoires (LEO art. 148)
 
-1 Le département prend toutes les mesures transitoires nécessaires pour assurer la
+1 Le département prend toutes les mesures transitoires nécessaires pour assurer la mise en place
 
-mise en place progressive de la nouvelle réglementation.
+progressive de la nouvelle réglementation.
 
-2 L'arrêté du 21 mars 2012 fixant l'entrée en vigueur de la loi du 7 juin 2011 sur
+2 L'arrêté du 21 mars 2012 fixant l'entrée en vigueur de la loi du 7 juin 2011 sur l'enseignement
 
-l'enseignement obligatoire et les mesures transitoires destinées à régler la continuité du
-parcours des élèves au sein de l'école obligatoire est réservé.
+obligatoire et les mesures transitoires destinées à régler la continuité du parcours des élèves au sein
+de l'école obligatoire est réservé.
 
 Art. 116
 
 Dispositions concernant l'enseignement des langues (LEO art. 148)
 
-1 Tant qu'un enseignement de l'allemand n'est pas formalisé en 5ème et 6ème années,
+1 Tant qu'un enseignement de l'allemand n'est pas formalisé en 5ème et 6ème années, cette discipline
 
-cette discipline n'apparaît pas à la grille horaire et n'est pas prise en compte dans les
-conditions de promotion.
-
+n'apparaît pas à la grille horaire et n'est pas prise en compte dans les conditions de promotion.
 2 Tant que l'enseignement de l'anglais n'a pas été introduit à la grille horaire des élèves
 
-de 7ème et 8ème années, cette discipline n'est pas prise en compte dans les conditions
-de promotion.
+de 7ème et 8ème années, cette discipline n'est pas prise en compte dans les conditions de promotion.
 
-32
+6
+1
+
+Modifié par le règlement du 20.03.2019 entré en vigueur le 01.08.2019
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+30
 
 Art. 117
 
-Abrogation (LEO art. 149) 1
+Abrogation (LEO art. 149) 2
 
-1 Les dispositions du règlement du 25 juin 1997 d'application de la loi scolaire
+1 Les dispositions du règlement du 25 juin 1997 d'application de la loi scolaire du 12 juin 1984 sont
 
-du 12 juin 1984 sont abrogées, sous réserve de celles citées aux alinéas suivants.
-2 Les articles 56, 104, 105, 108, 109, 109a, 110, 111a, 111b, 115, 117b, 117c, 118, 119,
+abrogées, sous réserve de celles citées aux alinéas suivants.
 
-120, 121, 121a, 121c, 121d, 123, 124, 125, 126, 127, 128, 129, 130, 131, 136, 137a, 137b,
-137c, 137d et 137e du règlement du 25 juin 1997 d'application de la loi scolaire
-du 12 juin 1984 sont maintenus en vigueur en attendant qu'une loi spécifique au
-personnel enseignant soit promulguée.
-3 Les articles 64, 64a, 65, 66, 66a, 66b, 67, 67a, 67b, 68, 68a, 68b, 68c, 68d et 69 du
+2 Les articles 56, 104, 105, 108, 109, 109a, 110, 111a, 111b, 115, 117b, 117c, 118, 119, 120, 121, 121a,
 
-règlement du 25 juin 1997 d'application de la loi scolaire du 12 juin 1984 sont
-maintenus en vigueur jusqu'à l'entrée en vigueur de la loi cantonale relative à la
-pédagogie spécialisée.
+121c, 121d, 123, 124, 125, 126, 127, 128, 129, 130, 131, 136, 137a, 137b, 137c, 137d et 137e du
+règlement du 25 juin 1997 d'application de la loi scolaire du 12 juin 1984 sont maintenus en vigueur en
+attendant qu'une loi spécifique au personnel enseignant soit promulguée.
+3 Les articles 64, 64a, 65, 66, 66a, 66b, 67, 67a, 67b, 68, 68a, 68b, 68c, 68d et 69 du règlement
+
+du 25 juin 1997 d'application de la loi scolaire du 12 juin 1984 sont maintenus en vigueur jusqu'à
+l'entrée en vigueur de la loi cantonale relative à la pédagogie spécialisée.
 
 Art. 118
 
-Mise en vigueur (LEO art. 150) 1
+Mise en vigueur (LEO art. 150) 2
 
-1 Le Département de la formation, de la jeunesse et de la culture est chargé de
+1 Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent
 
-l'exécution du présent règlement qui entre en vigueur le 1er août 2013, sous réserve de
-l'article 66 qui entre en vigueur le 1er septembre 2012.
-2 L'entrée en vigueur de l'article 72, alinéa 2 du présent règlement est suspendue jusqu'à
+règlement qui entre en vigueur le 1er août 2013, sous réserve de l'article 66 qui entre en vigueur le 1er
+septembre 2012.
+2 L'entrée en vigueur de l'article 72, alinéa 2 du présent règlement est suspendue jusqu'à l'entrée en
 
-l'entrée en vigueur de la loi cantonale relative à la pédagogie spécialisée.
+vigueur de la loi cantonale relative à la pédagogie spécialisée.
 
-1 Modifié par le Règlement du 21.08.2013 entré en vigueur le 01.08.2013
+2
 
-33
+Modifié par le règlement du 21.08.2013 entré en vigueur le 01.08.2013
+
+31
