@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/80997/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/81002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16389"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 811.1
 
 Steuergesetz
-vom 9. April 1998 (Stand 1. Januar 2019)
+vom 9. April 1998 (Stand 1. August 2019)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 13. Mai 19971 sowie von der Nachtragsbotschaft vom 24. Juni 19972 und von der 2. Nachtragsbotschaft vom 16. Dezember 19973 Kenntnis genommen und erlässt
@@ -132,9 +132,9 @@ a)* 130 Prozent der einfachen Steuer von den festen Zuschlägen zu den Gewinnund
 b) 120 Prozent der einfachen Steuer von den festen Zuschlägen zu den Grundstückgewinnsteuern.
 1
 
-Führt der katholische Konfessionsteil in St.Gallen eine Sekundar- oder Realschule, erhält er einen angemessenen Anteil an den der politischen Gemeinde
-St.Gallen zukommenden Gemeindeanteilen.
 2
+
+…*
 
 Art. 9
 
@@ -174,15 +174,20 @@ Gegenrecht
 Die Regierung kann mit anderen Kantonen oder mit ausländischen Staaten Gegenrechtsvereinbarungen über Steuerbefreiungen oder andere gegenseitige Beschränkungen der Steuerhoheit abschliessen.
 1
 
-3
-
-811.1
 Art. 12bis*
 
 Eingetragene Partnerschaft
 
 Die Stellung eingetragener Partnerinnen oder Partner 5 entspricht in diesem Erlass derjenigen von Ehegatten.
 1
+
+5
+
+Eidg. Partnerschaftsgesetz vom 18. Juni 2004, SR 211.231.
+
+3
+
+811.1
 
 ZWEITER TEIL: STAATSSTEUERN
 Erster Abschnitt: Einkommens- und Vermögenssteuern
@@ -228,24 +233,20 @@ wenn sie:
 a) im Kanton eine Erwerbstätigkeit ausüben;
 b) als Mitglieder der Verwaltung oder Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im Kanton Tantiemen, Sitzungsgelder, feste
 Entschädigungen, Mitarbeiterbeteiligungen oder ähnliche Vergütungen beziehen;
-2
-
-5
-
-4
-
-Eidg. Partnerschaftsgesetz vom 18. Juni 2004, SR 211.231.
-
-811.1
-c)
-
-Gläubiger oder Nutzniesser von Forderungen sind, die durch Grund- oder
+c) Gläubiger oder Nutzniesser von Forderungen sind, die durch Grund- oder
 Faustpfand auf Grundstücken im Kanton gesichert sind;
 d) im Kanton gelegene Grundstücke vermitteln;
 e) Pensionen, Ruhegehälter oder andere Leistungen erhalten, die aufgrund eines
 früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber
 oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden;
-f) Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge
+2
+
+4
+
+811.1
+f)
+
+Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge
 mit Sitz oder Betriebsstätte im Kanton erhalten;
 g) für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeugs oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten.
 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens oder ein freier Beruf ganz oder teilweise ausgeübt wird.
@@ -279,9 +280,6 @@ der im Betriebsstättestaat verrechenbaren Gewinne eine Nachsteuer erhoben. Die
 Verluste aus dieser Betriebsstätte werden in diesem Fall in der Schweiz nachträglich nur satzbestimmend berücksichtigt. In allen übrigen Fällen werden Auslandverluste ausschliesslich satzbestimmend berücksichtigt.
 2
 
-5
-
-811.1
 Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
 versteuern für Geschäftsbetriebe, Betriebsstätten und Grundstücke im Kanton wenigstens das im Kanton erzielte Einkommen und das im Kanton gelegene Vermögen.
 3
@@ -290,6 +288,9 @@ Art. 17*
 
 …
 
+5
+
+811.1
 Art. 18
 
 Steuerberechnung bei anteiliger Steuerpflicht
@@ -333,14 +334,6 @@ Beginn des Jahres, in dem sie volljährig werden, dem Inhaber der elterlichen So
 zugerechnet.
 2
 
-6
-
-6
-
-BG über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom
-14. Dezember 1990, SR 642.14.
-
-811.1
 Einkommen und Vermögen von Kindern unter gemeinsamer elterlicher Sorge
 nicht gemeinsam besteuerter Eltern werden jenem Elternteil zugerechnet, dem der
 Kinderabzug nach Art. 48 Abs. 1 Bst. a dieses Gesetzes zusteht.
@@ -351,6 +344,14 @@ a) Minderjährige, die nicht unter elterlicher Sorge stehen;
 b) Kinder für Einkommen aus Erwerbstätigkeit und für Grundstückgewinne.
 4
 
+6
+
+6
+
+BG über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom
+14. Dezember 1990, SR 642.14.
+
+811.1
 Art. 21*
 
 Personengemeinschaften
@@ -394,13 +395,6 @@ Vermögen mit unklaren Anspruchsverhältnissen
 Sind Ansprüche auf ein Vermögen nicht gegeben, ungewiss oder nicht nachweisbar, wird es als Ganzes nach den für natürliche Personen geltenden Regeln besteuert.
 1
 
-7
-
-SR 951.31.
-
-7
-
-811.1
 Art. 24*
 
 Steuernachfolge
@@ -409,6 +403,13 @@ Stirbt der Steuerpflichtige, treten seine Erben in seine Rechte und Pflichten ei
 Sie haften solidarisch für die vom Erblasser geschuldeten Steuern bis zur Höhe ihrer Erbteile, einschliesslich der Vorempfänge.
 1
 
+7
+
+SR 951.31.
+
+7
+
+811.1
 Der überlebende Ehegatte haftet mit seinem Erbteil und mit dem Betrag, den er
 aufgrund ehelichen Güterrechts über den nach schweizerischem Recht ermittelten
 gesetzlichen Anteil hinaus erhält.
@@ -446,13 +447,6 @@ Erbschaftsverwalter und der Willensvollstrecker. Die Haftung entfällt, wenn der
 Haftende nachweist, dass er alle nach den Umständen gebotene Sorgfalt angewendet hat.
 3
 
-8
-
-8
-
-SR 211.231.
-
-811.1
 Art. 26
 
 Besteuerung nach dem Aufwand
@@ -460,11 +454,18 @@ a) Berechtigte Personen
 
 Natürliche Personen haben das Recht, anstelle der Einkommens- und Vermögenssteuer eine Steuer nach dem Aufwand zu entrichten, wenn sie:*
 a)* nicht das Schweizer Bürgerrecht haben;
+1
+
+8
+
+8
+
+SR 211.231.
+
+811.1
 b)* erstmals oder nach wenigstens zehnjähriger Unterbrechung unbeschränkt
 steuerpflichtig sind und
 c)* in der Schweiz keine Erwerbstätigkeit ausüben.
-1
-
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, müssen beide
 die Voraussetzungen nach Abs. 1 dieser Bestimmung erfüllen.*
 2
@@ -501,15 +502,15 @@ fliessen;
 f) der Einkünfte, für die der Steuerpflichtige aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.
 4
 
-9
-
-811.1
 Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet, wenn
 die Schweiz diese Einkünfte allein oder mit anderen Einkünften zum Satz des Gesamteinkommens besteuert, so wird die Steuer nicht nur nach den in Abs. 4 dieser
 Bestimmung bezeichneten Einkünften, sondern auch nach allen aufgrund des
 betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteilen aus dem Quellenstaat bemessen.*
 5
 
+9
+
+811.1
 Die Regierung erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften.*
 6
 
@@ -554,13 +555,6 @@ Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke,
 Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile.
 1
 
-9
-
-10
-
-BG über die von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge vom 22. Juni 2007, SR 192.12.
-
-811.1
 Die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, stellen unabhängig von deren
 Höhe keinen anderen geldwerten Vorteil im Sinne von Abs. 1 dieser Bestimmung
 dar.*
@@ -570,9 +564,16 @@ Als echte Mitarbeiterbeteiligungen gelten:
 a) Aktien, Genussscheine, Partizipationsscheine, Genossenschaftsanteile oder
 Beteiligungen anderer Art, welche die Arbeitgeberin, deren Muttergesellschaft
 oder eine andere Konzerngesellschaft den Mitarbeitern abgibt;
-b) Optionen auf den Erwerb von Beteiligungen nach Bst. a dieser Bestimmung.
 2
 
+9
+
+10
+
+BG über die von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge vom 22. Juni 2007, SR 192.12.
+
+811.1
+b) Optionen auf den Erwerb von Beteiligungen nach Bst. a dieser Bestimmung.
 Als unechte Mitarbeiterbeteiligungen gelten Anwartschaften auf blosse Bargeldabfindungen.
 3
 
@@ -602,9 +603,6 @@ Art. 30ter*
 Geldwerte Vorteile aus unechten Mitarbeiterbeteiligungen sind im Zeitpunkt ihres Zuflusses steuerbar.
 1
 
-11
-
-811.1
 Art. 31*
 
 c) Selbständige Erwerbstätigkeit
@@ -613,6 +611,9 @@ c) Selbständige Erwerbstätigkeit
 Steuerbar sind alle Einkünfte aus einem Handels-, Industrie-, Gewerbe-, Landund Forstwirtschaftsbetrieb, aus einem freien Beruf sowie aus jeder anderen selbständigen Erwerbstätigkeit.
 1
 
+11
+
+811.1
 Zu den Einkünften aus selbständiger Erwerbstätigkeit zählen auch alle Kapitalgewinne aus Veräusserung, Verwertung oder buchmässiger Aufwertung von Geschäftsvermögen. Der Veräusserung gleichgestellt ist die Überführung von Geschäftsvermögen in das Privatvermögen oder in ausländische Betriebe oder
 Betriebsstätten. Als Geschäftsvermögen gelten alle Vermögenswerte, die ganz oder
 vorwiegend der selbständigen Erwerbstätigkeit dienen. Gleiches gilt für Beteiligungen von wenigstens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft, wenn der Eigentümer sie im Zeitpunkt des Erwerbs
@@ -641,9 +642,6 @@ c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von
 Umstrukturierungen im Sinn von Art. 88 Abs. 1 dieses Erlasses oder von fusionsähnlichen Zusammenschlüssen.
 1
 
-12
-
-811.1
 Bei einer Umstrukturierung nach Abs. 1 Bst. b dieser Bestimmung werden die
 übertragenen stillen Reserven im Verfahren nach Art. 199 ff. dieses Erlasses nachträglich besteuert, soweit während den der Umstrukturierung nachfolgenden fünf
 Jahren Beteiligungs- oder Mitgliedschaftsrechte zu einem über dem übertragenen
@@ -652,6 +650,9 @@ kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven gelten
 machen.
 2
 
+12
+
+811.1
 Die Besteuerung der stillen Reserven kann, solange die Steuerpflicht im Kanton
 besteht, unterbleiben, wenn eine Personenunternehmung als Folge der Umstrukturierung ganz oder teilweise in eine Holding- oder Domizilgesellschaft überführt
 wird.
@@ -4235,7 +4236,8 @@ Stundung und Erlass
 Steuerpflichtigen, die in Not geraten sind oder für welche die Bezahlung der
 Steuern, der Zinsen, der Bussen oder der Kosten eine grosse Härte bedeutet, kann
 der geschuldete Betrag gestundet oder ganz oder teilweise erlassen werden. Für
-den Erlass werden Art. 167 bis Art. 167f des Bundesgesetzes über die direkte Bun dessteuer vom 14. Dezember 199037 sachgemäss angewendet.*
+den Erlass werden Art. 167 bis Art. 167f des Bundesgesetzes über die direkte
+Bundessteuer vom 14. Dezember 199037 sachgemäss angewendet.*
 1
 
 Gesuche um Stundung und Erlass sind innert der Zahlungsfrist schriftlich und
@@ -5440,34 +5442,48 @@ begangen wurden, ist das neue Recht anwendbar, wenn dieses milder ist als das in
 jenen Steuerperioden geltende Recht.
 1
 
-Übergangsbestimmung des III. Nachtrags vom 28. September 200858
-II.
-Verluste gelten nach Art. 86 Abs. 1 dieses Erlasses als berücksichtigt, wenn für eine
-Steuerperiode die Minimalsteuer nach Art. 100 dieses Erlasses nach bisherigem
 56
 57
-58
 
 100
 
 nGS 2014-074.
 nGS 2015-089.
-nGS 43–159.
 
 811.1
+Art. 323*
+
+Übergangsbestimmung des XV. Nachtrags vom 24. April 2019 58
+
+Wurden juristische Personen nach Art. 92 oder Art. 93 dieses Erlasses in der Fassung vor Vollzugsbeginn dieses Nachtrags besteuert, werden die bei Vollzugsbeginn dieses Nachtrags bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Fall
+ihrer Realisierung innert den nächsten fünf Jahren gesondert besteuert. Die einfache Steuer beträgt 0,5 Prozent.
+1
+
+Die Höhe der bei Vollzugsbeginn dieses Nachtrags von der juristischen Person
+geltend gemachten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts ist von der Veranlagungsbehörde durch Verfügung festzusetzen.
+2
+
+Übergangsbestimmung des III. Nachtrags vom 28. September 200859
+II.
+Verluste gelten nach Art. 86 Abs. 1 dieses Erlasses als berücksichtigt, wenn für eine
+Steuerperiode die Minimalsteuer nach Art. 100 dieses Erlasses nach bisherigem
 Recht entrichtet wurde.
-Übergangsbestimmung des VI. Nachtrags vom 28. Juli 200959
+Übergangsbestimmung des VI. Nachtrags vom 28. Juli 200960
 III.
 Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, wird Art. 203bis dieses
 Erlasses nicht angewendet.
-Übergangsbestimmung des VIII. Nachtrags vom 27. November 201160
+Übergangsbestimmung des VIII. Nachtrags vom 27. November 201161
 III.
 Für Personen, die bei Vollzugsbeginn dieses Nachtrags nach dem Aufwand besteuert werden, wird noch während drei Jahren Art. 27 des Steuergesetzes vom
 9. April 1998 in der Fassung vor Erlass dieses Nachtrags angewendet.
 
+58
 59
 60
+61
 
+nGS 2019-042.
+nGS 43–159.
 nGS 44–119.
 nGS 47–24.
 
@@ -5488,6 +5504,7 @@ Art. 6, Abs. 2, b)
 Art. 7
 Art. 8
 Art. 8, Abs. 1, a)
+Art. 8, Abs. 2
 Art. 9, Abs. 1
 Art. 9, Abs. 2
 Art. 9, Abs. 2
@@ -5515,7 +5532,6 @@ Art. 27
 Art. 27, Abs. 1
 Art. 27, Abs. 4
 Art. 27, Abs. 5
-Art. 27, Abs. 6
 
 102
 
@@ -5531,6 +5547,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -5558,7 +5575,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 33–116
@@ -5585,6 +5601,7 @@ keine Angabe
 43–159
 44–119
 44–119
+2018-073
 2018-062
 2015-089
 2018-062
@@ -5612,7 +5629,6 @@ keine Angabe
 2015-089
 2015-089
 2015-089
-2015-089
 
 14.08.2018
 04.08.2015
@@ -5621,6 +5637,7 @@ keine Angabe
 28.09.2008
 28.07.2009
 01.01.2010
+14.08.2018
 14.08.2018
 04.08.2015
 14.08.2018
@@ -5648,7 +5665,6 @@ keine Angabe
 04.08.2015
 04.08.2015
 04.08.2015
-04.08.2015
 
 01.01.2019
 01.01.2016
@@ -5657,6 +5673,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2019
 01.01.2019
 01.01.2016
 01.01.2019
@@ -5681,13 +5698,13 @@ keine Angabe
 01.01.2016
 01.01.2016
 keine Angabe
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 
 811.1
 Bestimmung
+Art. 27, Abs. 6
 Art. 28
 Art. 30
 Art. 30, Abs. 1bis
@@ -5730,9 +5747,9 @@ Art. 46, Abs. 1, c)
 Art. 48
 Art. 49
 Art. 49
-Art. 50
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 eingefügt
@@ -5775,9 +5792,9 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 nGS-Fundstelle
+2015-089
 44–119
 47–147
 2015-089
@@ -5820,9 +5837,9 @@ nGS-Fundstelle
 44–120
 35–63
 41–85
-47–147
 
 Erlassdatum
+04.08.2015
 28.07.2009
 26.06.2012
 04.08.2015
@@ -5865,9 +5882,9 @@ Erlassdatum
 16.06.2009
 26.05.2000
 24.09.2006
-26.06.2012
 
 Vollzugsbeginn
+01.01.2016
 keine Angabe
 01.01.2013
 01.01.2016
@@ -5910,12 +5927,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
 
 103
 
 811.1
 Bestimmung
+Art. 50
 Art. 52
 Art. 52, Abs. 2
 Art. 52bis
@@ -5958,13 +5975,13 @@ Art. 95, Abs. 2
 Art. 95, Abs. 3
 Art. 95bis
 Art. 98
-Art. 99
 
 104
 
 Änderungstyp
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -6004,10 +6021,10 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-geändert
 geändert
 
 nGS-Fundstelle
+47–147
 41–85
 2015-089
 43–159
@@ -6050,9 +6067,9 @@ nGS-Fundstelle
 2018-073
 2018-073
 43–159
-43–159
 
 Erlassdatum
+26.06.2012
 24.09.2006
 04.08.2015
 28.09.2008
@@ -6094,10 +6111,10 @@ Erlassdatum
 14.08.2018
 14.08.2018
 14.08.2018
-28.09.2008
 28.09.2008
 
 Vollzugsbeginn
+01.01.2013
 keine Angabe
 01.01.2016
 keine Angabe
@@ -6139,11 +6156,11 @@ keine Angabe
 01.01.2019
 01.01.2019
 01.01.2019
-keine Angabe
 keine Angabe
 
 811.1
 Bestimmung
+Art. 99
 Gliederungstitel 2.2.3bis.
 Art. 99bis
 Art. 100
@@ -6186,9 +6203,9 @@ Art. 178
 Art. 178bis
 Art. 179
 Art. 180
-Art. 184
 
 Änderungstyp
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -6230,10 +6247,10 @@ geändert
 geändert
 eingefügt
 aufgehoben
-geändert
 geändert
 
 nGS-Fundstelle
+43–159
 2014-074
 2014-074
 43–159
@@ -6276,9 +6293,9 @@ nGS-Fundstelle
 35–64
 2018-073
 35–64
-47–147
 
 Erlassdatum
+28.09.2008
 05.08.2014
 05.08.2014
 28.09.2008
@@ -6321,9 +6338,9 @@ Erlassdatum
 09.11.2000
 14.08.2018
 09.11.2000
-26.06.2012
 
 Vollzugsbeginn
+keine Angabe
 01.01.2015
 01.01.2015
 keine Angabe
@@ -6366,12 +6383,12 @@ keine Angabe
 keine Angabe
 01.01.2019
 keine Angabe
-01.01.2013
 
 105
 
 811.1
 Bestimmung
+Art. 184
 Art. 184bis
 Art. 192
 Art. 195
@@ -6414,11 +6431,11 @@ Art. 256
 Art. 257
 Art. 259
 Art. 260
-Art. 261
 
 106
 
 Änderungstyp
+geändert
 eingefügt
 geändert
 geändert
@@ -6457,13 +6474,13 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+47–147
 43–159
 41–85
 35–63
@@ -6506,9 +6523,9 @@ nGS-Fundstelle
 45–102
 43–159
 45–102
-45–102
 
 Erlassdatum
+26.06.2012
 28.09.2008
 24.09.2006
 26.05.2000
@@ -6550,10 +6567,10 @@ Erlassdatum
 03.08.2010
 03.08.2010
 28.09.2008
-03.08.2010
 03.08.2010
 
 Vollzugsbeginn
+01.01.2013
 keine Angabe
 keine Angabe
 keine Angabe
@@ -6584,7 +6601,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -6600,6 +6616,7 @@ keine Angabe
 
 811.1
 Bestimmung
+Art. 261
 Art. 262
 Art. 263, Abs. 1, a)
 Art. 263, Abs. 1, b)
@@ -6642,12 +6659,12 @@ Art. 304
 Art. 305
 Art. 306
 Art. 307
-Art. 308
 
 Änderungstyp
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -6664,7 +6681,6 @@ geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6691,6 +6707,7 @@ aufgehoben
 
 nGS-Fundstelle
 45–102
+45–102
 2018-073
 2018-073
 2018-073
@@ -6709,7 +6726,6 @@ nGS-Fundstelle
 47–147
 35–64
 35–64
-47–147
 47–147
 47–147
 47–147
@@ -6736,6 +6752,7 @@ nGS-Fundstelle
 
 Erlassdatum
 03.08.2010
+03.08.2010
 14.08.2018
 14.08.2018
 14.08.2018
@@ -6754,7 +6771,6 @@ Erlassdatum
 26.06.2012
 09.11.2000
 09.11.2000
-26.06.2012
 26.06.2012
 26.06.2012
 26.06.2012
@@ -6781,6 +6797,7 @@ Erlassdatum
 
 Vollzugsbeginn
 keine Angabe
+keine Angabe
 01.01.2019
 01.01.2019
 01.01.2019
@@ -6799,7 +6816,6 @@ keine Angabe
 01.01.2013
 keine Angabe
 keine Angabe
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -6828,6 +6844,7 @@ keine Angabe
 
 811.1
 Bestimmung
+Art. 308
 Art. 309
 Art. 310
 Art. 311
@@ -6841,8 +6858,10 @@ Art. 317
 Art. 320
 Art. 321
 Art. 322
+Art. 323
 
 Änderungstyp
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6856,8 +6875,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 nGS-Fundstelle
+47–147
 47–147
 47–147
 47–147
@@ -6871,8 +6892,10 @@ nGS-Fundstelle
 2014-074
 2015-089
 2018-073
+2019-042
 
 Erlassdatum
+26.06.2012
 26.06.2012
 26.06.2012
 26.06.2012
@@ -6886,8 +6909,10 @@ Erlassdatum
 05.08.2014
 04.08.2015
 14.08.2018
+24.04.2019
 
 Vollzugsbeginn
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -6901,6 +6926,7 @@ keine Angabe
 01.01.2015
 01.01.2016
 01.01.2019
+19.05.2019
 
 Änderungstyp
 Grunderlass
@@ -6927,8 +6953,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
 33–116
@@ -6955,8 +6979,6 @@ nGS-Fundstelle
 35–63
 35–63
 41–85
-35–63
-36–75
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -6984,15 +7006,11 @@ Erlassdatum
 26.05.2000
 26.05.2000
 26.05.2000
-26.05.2000
-24.09.2000
 
 108
 
 Vollzugsbeginn
 01.01.1999
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -7042,11 +7060,11 @@ Art. 197
 Art. 203
 Art. 205
 Art. 222
-Art. 233
-Art. 10
 
 811.1
 Erlassdatum
+26.05.2000
+24.09.2000
 09.11.2000
 09.11.2000
 09.11.2000
@@ -7077,8 +7095,6 @@ Erlassdatum
 24.09.2006
 24.09.2006
 10.06.2008
-28.09.2008
-28.09.2008
 28.09.2008
 28.09.2008
 28.09.2008
@@ -7137,6 +7153,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 233
+Art. 10
 Art. 57
 Art. 58
 Art. 61
@@ -7178,11 +7196,11 @@ Art. 34
 Art. 43
 Art. 52bis
 Art. 53
-Art. 55
-Art. 65
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -7222,11 +7240,11 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
+35–63
+36–75
 35–64
 35–64
 35–64
@@ -7257,8 +7275,6 @@ nGS-Fundstelle
 41–85
 41–85
 43–140
-43–159
-43–159
 43–159
 43–159
 43–159
@@ -7301,6 +7317,8 @@ Erlassdatum
 28.09.2008
 28.09.2008
 28.09.2008
+28.09.2008
+28.09.2008
 16.06.2009
 28.07.2009
 28.07.2009
@@ -7316,8 +7334,6 @@ Erlassdatum
 28.07.2009
 28.07.2009
 28.07.2009
-28.07.2009
-01.01.2010
 
 110
 
@@ -7367,6 +7383,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 55
+Art. 65
 Art. 70
 Art. 82
 Art. 86
@@ -7408,8 +7426,6 @@ Art. 254
 Art. 254bis
 Art. 272
 Art. 273
-Art. 317
-Art. 8, Abs. 1, a)
 
 Änderungstyp
 geändert
@@ -7422,6 +7438,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -7451,12 +7469,12 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+43–159
+43–159
 43–159
 43–159
 43–159
@@ -7498,11 +7516,11 @@ nGS-Fundstelle
 44–119
 44–119
 44–119
-44–119
-44–119
 
 811.1
 Erlassdatum
+28.07.2009
+01.01.2010
 03.08.2010
 03.08.2010
 03.08.2010
@@ -7513,8 +7531,6 @@ Erlassdatum
 03.08.2010
 27.11.2011
 24.04.2012
-26.06.2012
-26.06.2012
 26.06.2012
 26.06.2012
 26.06.2012
@@ -7557,8 +7573,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
-01.01.2013
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -7593,6 +7609,8 @@ keine Angabe
 01.01.2013
 
 Bestimmung
+Art. 317
+Art. 8, Abs. 1, a)
 Art. 256
 Art. 257
 Art. 260
@@ -7634,8 +7652,6 @@ Art. 287
 Art. 288
 Art. 289
 Art. 290
-Art. 291
-Art. 292
 
 Änderungstyp
 geändert
@@ -7651,6 +7667,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -7672,8 +7690,6 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -7683,6 +7699,8 @@ aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+44–119
+44–119
 45–102
 45–102
 45–102
@@ -7693,8 +7711,6 @@ nGS-Fundstelle
 45–102
 47–24
 47–149
-47–147
-47–147
 47–147
 47–147
 47–147
@@ -7755,11 +7771,11 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
+26.06.2012
+26.06.2012
 05.08.2014
 05.08.2014
 05.08.2014
-04.08.2015
-04.08.2015
 04.08.2015
 04.08.2015
 04.08.2015
@@ -7802,11 +7818,11 @@ Vollzugsbeginn
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -7823,6 +7839,8 @@ Vollzugsbeginn
 01.01.2016
 
 Bestimmung
+Art. 291
+Art. 292
 Art. 293
 Art. 294
 Art. 295
@@ -7864,8 +7882,6 @@ Art. 27, Abs. 6
 Art. 30, Abs. 1bis
 Art. 33, Abs. 1, c)
 Art. 34, Abs. 3
-Art. 34, Abs. 4
-Art. 36, Abs. 1, e)
 
 Änderungstyp
 aufgehoben
@@ -7892,6 +7908,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -7908,8 +7926,6 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
@@ -7937,11 +7953,11 @@ nGS-Fundstelle
 47–147
 47–147
 47–147
+47–147
+47–147
 2014-074
 2014-074
 2014-074
-2015-089
-2015-089
 2015-089
 2015-089
 2015-089
@@ -7959,6 +7975,8 @@ nGS-Fundstelle
 
 811.1
 Erlassdatum
+04.08.2015
+04.08.2015
 04.08.2015
 04.08.2015
 04.08.2015
@@ -8012,11 +8030,15 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
 01.10.2017
 01.10.2017
 01.01.2019
 
 Bestimmung
+Art. 34, Abs. 4
+Art. 36, Abs. 1, e)
 Art. 36, Abs. 1, f)
 Art. 37, Abs. 1, l)
 Art. 37, Abs. 1, m)
@@ -8059,15 +8081,11 @@ Art. 3
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
-14.08.2018
 
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
+01.08.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -8082,6 +8100,7 @@ Art. 3
 Art. 3, Abs. 1
 Art. 6, Abs. 2, a)
 Art. 6, Abs. 2, b)
+Art. 8, Abs. 2
 Art. 9, Abs. 1
 Art. 9, Abs. 2
 Art. 14, Abs. 1, b)
@@ -8092,11 +8111,10 @@ Art. 45, Abs. 1, j)
 Art. 72, Abs. 1, c)
 Art. 72, Abs. 1, d)
 Art. 80, Abs. 1, c)
-Art. 84, Abs. 2, c)
-Art. 95, Abs. 1
-Art. 95, Abs. 2
 
 Änderungstyp
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -8127,19 +8145,17 @@ Artikeltitel geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 nGS-Fundstelle
 2015-089
@@ -8164,6 +8180,8 @@ nGS-Fundstelle
 2015-089
 2015-089
 2015-089
+2015-089
+2015-089
 2015-074
 2015-074
 2017-049
@@ -8172,6 +8190,7 @@ nGS-Fundstelle
 2018-062
 2018-062
 2018-062
+2018-073
 2018-062
 2018-062
 2018-073
@@ -8182,9 +8201,6 @@ nGS-Fundstelle
 2018-073
 2018-073
 2018-062
-2018-073
-2018-073
-2018-073
 
 113
 
@@ -8216,6 +8232,10 @@ Erlassdatum
 14.08.2018
 14.08.2018
 14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+24.04.2019
 
 114
 
@@ -8246,8 +8266,15 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+19.05.2019
 
 Bestimmung
+Art. 84, Abs. 2, c)
+Art. 95, Abs. 1
+Art. 95, Abs. 2
 Art. 95, Abs. 3
 Art. 95bis
 Art. 107, Abs. 2
@@ -8274,8 +8301,12 @@ Art. 273, Abs. 1
 Art. 275, Abs. 1
 Art. 275, Abs. 2
 Art. 322
+Art. 323
 
 Änderungstyp
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -8302,10 +8333,27 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 
 nGS-Fundstelle
 2018-073
 2018-073
+2018-073
+2018-073
+2018-073
+2018-062
+2018-073
+2018-073
+2018-073
+2018-073
+2018-073
+2018-073
+2018-073
+2018-073
+2018-062
+2018-062
+2018-062
+2018-062
 2018-062
 2018-073
 2018-073
@@ -8315,18 +8363,6 @@ nGS-Fundstelle
 2018-073
 2018-073
 2018-073
-2018-062
-2018-062
-2018-062
-2018-062
-2018-062
 2018-073
 2018-073
-2018-073
-2018-073
-2018-073
-2018-073
-2018-073
-2018-073
-2018-073
-2018-073
+2019-042
