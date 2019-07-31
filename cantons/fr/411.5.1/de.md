@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.5.1"
 title: "Gesetz über die Sonderpädagogik"
 lang: "de"
-version: "2018-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.5.1/versions/5666/show_as_json"
+version: "2019-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.5.1/versions/7199/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4633"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Sonderpädagogik
 
 (SPG)
 
-vom 11.10.2017 (Fassung in Kraft getreten am 01.08.2018)
+vom 11.10.2017 (Fassung in Kraft getreten am 01.08.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -173,7 +173,7 @@ beschliesst:
 
 <sup>4</sup> Die von den sonderpädagogischen Einrichtungen angestellten schulischen Heilpädagoginnen und Heilpädagogen sowie sonderpädagogischen Fachpersonen unterstehen einem bestehenden Gesamtarbeitsvertrag oder, wenn kein solcher besteht, der Gesetzgebung über das Staatspersonal, soweit in diesem Gesetz oder in den Ausführungsbestimmungen keine besonderen oder ergänzenden Vorschriften festgelegt werden. Sie erfüllen ihre Aufgaben gemäss den in diesem Gesetz festgelegten Grundsätzen.
 
-<sup>5</sup> Die schulischen Heilpädagoginnen und Heilpädagogen, das sonderpädagogische Fachpersonal sowie die von den sonderpädagogischen Einrichtungen angestellten Therapeutinnen und Therapeuten müssen bei ihrer Anstellung einen Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen. Während einer Übergangsperiode bis 31. Dezember 2026 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug vorlegen.
+<sup>5</sup> Die schulischen Heilpädagoginnen und Heilpädagogen, das sonderpädagogische Fachpersonal sowie die von den sonderpädagogischen Einrichtungen angestellten Therapeutinnen und Therapeuten müssen bei ihrer Anstellung einen Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen. Während einer Übergangsperiode bis 31. Dezember 2041 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug vorlegen.
 
 ###### Art. 15 Unterrichtsberechtigung
 
@@ -395,7 +395,13 @@ beschliesst:
 
 ###### Art. 42 Finanzielle Beteiligung der Eltern oder der volljährigen Schülerinnen und Schüler
 
-<sup>1</sup> Von den Eltern oder den volljährigen Schülerinnen und Schülern kann eine finanzielle Beteiligung an den Kosten des Schulmaterials und bestimmter schulischer oder ausserschulischer Aktivitäten sowie an den Kosten der Mahlzeiten und/oder der Übernachtungen in Tagesstrukturen oder Strukturen zur stationären Unterbringung verlangt werden.
+<sup>1</sup> Von den Eltern oder der volljährigen Schülerin bzw. dem volljährigen Schüler kann eine finanzielle Beteiligung an den Verpflegungskosten bei bestimmten schulischen Aktivitäten sowie an den Kosten der Mahlzeiten und/oder der Übernachtungen in Tagesstrukturen oder Strukturen zur stationären Unterbringung verlangt werden.
+
+<sup>2</sup> Für schulische Aktivitäten, die im Ausland stattfinden, oder für freiwillige Aktivitäten, die ausserhalb der wöchentlichen Unterrichtslektionen auf Anmeldung angeboten werden, kann von den Eltern, deren Kinder dafür angemeldet sind, eine Kostenbeteiligung verlangt werden, um die tatsächlichen Kosten ganz oder teilweise zu decken.
+
+<sup>3</sup> Die Projektwochen mit frei wählbaren Angeboten an den Orientierungsschulen, die während der Unterrichtszeit stattfinden, können kostenpflichtige Aktivitäten umfassen, sofern den Schülerinnen und Schülern eine breite Auswahl unentgeltlicher Aktivitäten zur Verfügung steht.
+
+<sup>4</sup> Der Staatsrat kann Höchstbeträge festlegen
 
 # 5 Rechtsmittel
 
@@ -463,15 +469,25 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 11.10.2017 | Erlass | Grunderlass | 01.08.2018 | 2017_084 |
+| 27.03.2019 | Art. 14 Abs. 5 | geändert | 01.08.2019 | 2019_020 |
+| 27.03.2019 | Art. 42 Abs. 1 | geändert | 01.08.2019 | 2019_020 |
+| 27.03.2019 | Art. 42 Abs. 2 | eingefügt | 01.08.2019 | 2019_020 |
+| 27.03.2019 | Art. 42 Abs. 3 | eingefügt | 01.08.2019 | 2019_020 |
+| 27.03.2019 | Art. 42 Abs. 4 | eingefügt | 01.08.2019 | 2019_020 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.10.2017 | 01.08.2018 | 2017_084 |
+| Art. 14 Abs. 5 | geändert | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 Abs. 1 | geändert | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 Abs. 2 | eingefügt | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 Abs. 3 | eingefügt | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 Abs. 4 | eingefügt | 27.03.2019 | 01.08.2019 | 2019_020 |
 
-[^1]: Heute: Direktion für Erziehung, Kultur und Sport.
-[^2]: Heute: Volkswirtschaftsdirektion.
+[^1]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
+[^2]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^3]: Heute: Amt für Sonderpädagogik.
 [^4]: Heute: Amt für Sonderpädagogik.
 [^5]: Datum des Inkrafttretens: 1. August 2018 (StRB 05.12.2017).
