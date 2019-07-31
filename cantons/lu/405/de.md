@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2018-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3275/show_as_json"
+version: "2019-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Volksschulbildung
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2018)
+vom 16.12.2008 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -139,7 +139,7 @@ beschliesst:
 - d. für Klassen der Niveaus A und B der Sekundarschule mindestens 15 und höchstens 24 Lernende,
 - e. für Klassen des Niveaus C der Sekundarschule mindestens 12 und höchstens 20 Lernende,
 - f. für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lernende,
-- g. \* ab der 3. Primarklasse in den Fächern Technisches Gestalten und Hauswirtschaft mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
+- g. \* im Fach Textiles und Technisches Gestalten ab der 3. Klasse der Primarschule und im Fach Wirtschaft, Arbeit, Haushalt in der 2. Klasse der Sekundarschule sowie im Wahlpflichtfach Wirtschaft, Arbeit, Haushalt in der 3. Klasse der Sekundarschule mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
 
 <sup>2</sup> Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 2007[^3].
 
@@ -164,7 +164,7 @@ beschliesst:
 
 <sup>4</sup> Allgemeines Schulmaterial, wie zum Beispiel Schreibhefte und Bleistifte, oder für bestimmte Fächer notwendiges Unterrichtsmaterial wird von der Schulstandortsgemeinde zur Verfügung gestellt.
 
-<sup>5</sup> Für die Verpflegung der Lernenden im Hauswirtschaftsunterricht und während obligatorischen Schulveranstaltungen sowie für die Herstellung von Gegenständen im Textilen und Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden. \*
+<sup>5</sup> Für die Verpflegung der Lernenden im Fach Wirtschaft, Arbeit, Haushalt und während obligatorischen Schulveranstaltungen sowie für die Herstellung von Gegenständen im Textilen und Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden. \*
 
 <sup>6</sup> Die Dienststelle Volksschulbildung erlässt Vorgaben zur Höhe der Gemeindebeiträge an die obligatorischen Schulveranstaltungen. \*
 
@@ -186,6 +186,8 @@ beschliesst:
 ###### § 10 Dispensationen vom Unterricht
 
 <sup>1</sup> Lernende können auf begründetes Gesuch der Erziehungsberechtigten hin vom Unterricht ganz oder teilweise dispensiert werden.
+
+<sup>1<sup>bis</sup></sup> Dispensationen vom Fremdsprachenunterricht werden nur für eine Fremdsprache und frühestens ab der 5. Klasse der Primarschule bewilligt. \*
 
 <sup>2</sup> Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die Schulleitung zuständig. Die Bildungskommission erlässt Richtlinien. \*
 
@@ -343,7 +345,7 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 
 ###### § 23a \* Elemente des Qualitätsmanagements
 
-<sup>1</sup> Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, interne Evaluation sowie Weiterbildung.
+<sup>1</sup> Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, Leistungsmessungen, interne Evaluation sowie Weiterbildung. \*
 
 <sup>2</sup> Die Dienststelle Volksschulbildung kann für die einzelnen Elemente Mindeststandards festlegen.
 
@@ -357,13 +359,13 @@ Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenp
 
 ###### § 25 Externe Evaluation
 
-<sup>1</sup> Die Dienststelle Volksschulbildung führt alle fünf Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch. \*
+<sup>1</sup> Die Dienststelle Volksschulbildung führt alle sechs Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch. \*
 
 <sup>2</sup> Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation.
 
 <sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Bildungskommission einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung. \*
 
-<sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Bildungskommission einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist. \*
+<sup>4</sup> Gestützt auf die Evaluationsergebnisse setzt die Schulleitung in Absprache mit der Bildungskommission die Entwicklungsziele um. \*
 
 # 7 Finanzielles
 
@@ -488,14 +490,17 @@ G 2008 478
 | § 7 Abs. 1, c. | 06.01.2015 | 01.08.2016 | geändert | G 2015 20 |
 | § 7 Abs. 1, g. | 05.03.2013 | 01.04.2013 | geändert | G 2013 59 |
 | § 7 Abs. 1, g. | 01.05.2018 | 01.08.2018 | geändert | G 2018-029 |
+| § 7 Abs. 1, g. | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 7 Abs. 3 | 01.05.2018 | 01.08.2018 | geändert | G 2018-029 |
 | § 7 Abs. 3, a. | 01.05.2018 | 01.08.2018 | eingefügt | G 2018-029 |
 | § 7 Abs. 3, b. | 01.05.2018 | 01.08.2018 | eingefügt | G 2018-029 |
 | § 8 | 26.06.2018 | 01.08.2018 | Titel geändert | G 2018-043 |
 | § 8 Abs. 1 | 26.06.2018 | 01.08.2018 | geändert | G 2018-043 |
 | § 8 Abs. 5 | 26.06.2018 | 01.08.2018 | geändert | G 2018-043 |
+| § 8 Abs. 5 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 8 Abs. 6 | 26.06.2018 | 01.08.2018 | eingefügt | G 2018-043 |
 | § 8a | 29.11.2011 | 01.08.2012 | eingefügt | G 2011 369 |
+| § 10 Abs. 1<sup>bis</sup> | 11.06.2019 | 01.08.2019 | eingefügt | G 2019-021 |
 | § 10 Abs. 2 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 12 Abs. 2 | 24.05.2011 | 01.08.2011 | geändert | G 2011 162 |
 | § 12 Abs. 3 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
@@ -508,12 +513,15 @@ G 2008 478
 | § 22c | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-037 |
 | § 23 | 24.05.2016 | 01.08.2016 | aufgehoben | G 2016 83 |
 | § 23a | 29.09.2009 | 01.01.2010 | eingefügt | G 2009 283 |
+| § 23a Abs. 1 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 24 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 24 Abs. 3 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 25 Abs. 1 | 05.03.2013 | 01.04.2013 | geändert | G 2013 59 |
+| § 25 Abs. 1 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 25 Abs. 3 | 05.03.2013 | 01.04.2013 | geändert | G 2013 59 |
 | § 25 Abs. 3 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 25 Abs. 4 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
+| § 25 Abs. 4 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 26 | 05.03.2013 | 01.04.2013 | geändert | G 2013 59 |
 | § 26 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | G 2017-112 |
 | § 26 Abs. 1<sup>bis</sup> | 12.12.2017 | 01.01.2018 | eingefügt | G 2017-112 |
@@ -597,6 +605,12 @@ G 2008 478
 | 26.06.2018 | 01.08.2018 | § 8 Abs. 1 | geändert | G 2018-043 |
 | 26.06.2018 | 01.08.2018 | § 8 Abs. 5 | geändert | G 2018-043 |
 | 26.06.2018 | 01.08.2018 | § 8 Abs. 6 | eingefügt | G 2018-043 |
+| 11.06.2019 | 01.08.2019 | § 7 Abs. 1, g. | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 8 Abs. 5 | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 10 Abs. 1<sup>bis</sup> | eingefügt | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 23a Abs. 1 | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 25 Abs. 1 | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 25 Abs. 4 | geändert | G 2019-021 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
