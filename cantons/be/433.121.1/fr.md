@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/131852/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/131857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur les écoles moyennes (ODEM)
-du 16.06.2017 (état au 01.08.2018)
+du 16.06.2017 (état au 01.08.2019)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 88, alinéa 1 de l’ordonnance du 7 novembre 2007 sur les écoles
@@ -62,8 +62,14 @@ RSB 433.121
 Art. 3
 Périodes d’évaluation dans les filières pluriannuelles
 1
-Dans les filières pluriannuelles, les élèves sont évalués à la fin de chaque année scolaire ainsi qu’à la fin du premier semestre de la première année de la
-formation. L’article 58 est réservé.
+Dans les filières pluriannuelles, les élèves sont évalués à la fin de chaque année scolaire. *
+2
+
+Les élèves sont aussi évalués à la fin du premier semestre de la première année de la formation, sauf s’ils répètent cette année. *
+3
+
+L’article 58 est réservé. *
+
 Art. 4
 Notes de bulletin
 1
@@ -102,16 +108,17 @@ En cas d’organisation particulière de l’enseignement, telle que l’enseign
 sous forme de blocs, les alinéas 3 et 4 s’appliquent par analogie.
 6
 
-Aucune note de bulletin n’est attribuée si, dans une discipline, en dépit d’aver tissements et sans motif valable, des travaux ne sont pas exécutés ou remis
+Aucune note de bulletin n’est attribuée si, dans une discipline, en dépit d’avertissements et sans motif valable, des travaux ne sont pas exécutés ou remis
 dans les délais impartis, rendant impossible toute évaluation.
-7
-
-Pour de justes motifs, le délai de remise des travaux peut être repoussé de
-sorte qu’une note de bulletin puisse être attribuée.
 
 3
 
 433.121.1
+
+7
+
+Pour de justes motifs, le délai de remise des travaux peut être repoussé de
+sorte qu’une note de bulletin puisse être attribuée.
 
 1.3 Examens
 Art. 5
@@ -203,8 +210,8 @@ orales. Ils prennent les mesures appropriées pour que le déroulement des
 5
 
 Les enseignants et les enseignantes font passer leur épreuve orale en présence d’un expert ou d’une experte. L’expert ou l’experte est habilitée à poser
-des questions supplémentaires au candidat ou à la candidate au cours de
-l’épreuve.
+des questions complémentaires au candidat ou à la candidate au cours de
+l’épreuve. L’article 110, alinéa 2a est réservé. *
 6
 
 Les épreuves écrites et orales sont évaluées conjointement par l’enseignant
@@ -275,18 +282,18 @@ Les décisions d’admission ne sont valables que pour la prochaine date d’adm
 
 Peuvent se présenter à la procédure d’admission pour la filière gymnasiale et
 la filière d’école de culture générale (filière ECG) les candidats et les candidates
-qui n’ont pas eu 17 ans avant le 1er mai de l’année durant laquelle ils
+qui n’ont pas eu 17 ans avant le 1 er mai de l’année durant laquelle ils
 veulent intégrer la première année de la formation gymnasiale dans la
 partie germanophone du canton;
 b
-qui n’ont pas eu 18 ans avant le 1er mai de l’année durant laquelle ils
+qui n’ont pas eu 18 ans avant le 1 er mai de l’année durant laquelle ils
 veulent intégrer la filière ECG ou, dans la partie francophone du canton, la
 deuxième année de la formation gymnasiale;
 c
-qui n’ont pas eu 19 ans avant le 1er mai de l’année durant laquelle ils
+qui n’ont pas eu 19 ans avant le 1 er mai de l’année durant laquelle ils
 veulent intégrer l’avant-dernière année de la formation visée.
 6
-S’agissant des admissions à la filière ECG, il est possible de déroger aux dispositions de l’alinéa 3 pour de justes motifs.
+S’agissant des admissions à la filière ECG, il est possible de déroger aux dispositions de l’alinéa 5 pour de justes motifs. *
 a
 
 7
@@ -443,6 +450,21 @@ non-promotion repose sur de justes motifs non liés à l’enseignement.
 
 Si l’évaluation globale des prestations est insuffisante à la fin de l’année redoublée, l’élève doit quitter la filière. Une évaluation insuffisante à la fin de la
 dernière année de formation est sans effet.
+Art. 19a * Orientation vers une autre année scolaire
+1
+Pour de justes motifs, la direction d’école peut orienter un ou une élève vers
+une autre année scolaire de la même filière de formation.
+2
+
+Les absences de longue durée pour cause de maladie ou d’accident sont en
+particulier considérées comme des justes motifs.
+3
+
+L’orientation d’un ou d’une élève vers une autre année scolaire pour de justes
+motifs est également possible en cours d’année, indépendamment des dispositions en matière de période probatoire et de promotion.
+4
+
+Le redoublement n’est alors pas comptabilisé au titre de redoublement ordinaire.
 
 1.7 Bulletins et rapports
 Art. 20
@@ -451,17 +473,22 @@ Bulletin
 Dans les filières pluriannuelles, l’élève reçoit un bulletin à la fin de chaque période d’évaluation.
 2
 
-Le bulletin contient
-
 a
-
-les notes de bulletin des disciplines déterminantes pour l’évaluation globale des prestations;
 b
-dans certaines disciplines, la mention éventuelle «évalué d’après des objectifs d’apprentissage individuels»;
 c
+
+Le bulletin contient
+les notes de bulletin des disciplines déterminantes pour l’évaluation globale des prestations;
+dans certaines disciplines, la mention éventuelle «évalué d’après des objectifs d’apprentissage individuels»;
 dans la formation gymnasiale, en sport, la mention éventuelle «dispensé»,
 si une dispense est nécessaire pour des raisons médicales ou si une dispense a été délivrée dans le cadre de l’encouragement des talents particuliers;
+
+433.121.1
+
+10
+
 d
+
 les notes de bulletin ou l’attestation de la fréquentation d’autres cours obligatoires et de disciplines facultatives;
 e
 la mention «bulletin suffisant» ou «bulletin insuffisant» en fonction de
@@ -478,17 +505,11 @@ du maître ou de la maîtresse de classe.
 Le bulletin peut également contenir:
 a
 b
-
-les notes des branches,
-des remarques relatives à l’attitude face au travail et à l’apprentissage,
-
-433.121.1
-
-10
-
 c
 d
 
+les notes des branches,
+des remarques relatives à l’attitude face au travail et à l’apprentissage,
 la mention correspondante en cas de maturité bilingue,
 une mention spécifique en cas de fréquentation d’un programme d’encouragement de talents particuliers.
 4
@@ -521,20 +542,22 @@ Délais de conservation
 Les délais pendant lesquels les écoles conservent les documents importants
 sont les suivants:
 a
-b
-c
 
 travaux de maturité, travaux personnels effectués dans le cadre de l’école
 de culture générale et travaux de maturité spécialisée: dix ans,
+
+11
+
+433.121.1
+
+b
+c
+
 bulletins semestriels et annuels: 15 ans,
 titres de fin d’études (certificats de maturité, d’école de culture générale,
 de maturité spécialisée et de l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat
 de maturité spécialisée reconnu à l’échelle suisse d’être admis aux hautes
 écoles universitaires): 70 ans.
-
-11
-
-433.121.1
 
 2 Formations gymnasiales
 2.1 Admissions
@@ -559,31 +582,33 @@ Art. 24
 Procédure de recommandation
 1
 L’admission en première année de la formation gymnasiale sur la base d’une
-recommandation se fonde sur l’évaluation des compétences et de l’attitude
-face au travail et à l’apprentissage dans les disciplines suivantes:
+recommandation se fonde sur l’évaluation des compétences disciplinaires
+d’une part et des compétences méthodologiques et personnelles d’autre part
+dans les disciplines suivantes: *
 a
 b
 c
-d
+d*
 
 première langue (allemand),
 deuxième langue nationale (français),
 mathématiques,
-«Natur-Mensch-Mitwelt», en vue de l'enseignement en biologie, chimie,
-physique, histoire et géographie.
+«Natur-Mensch-Gesellschaft», en vue de l'enseignement en biologie, chimie, physique, histoire et géographie.
+
+433.121.1
+
+12
+
 2
+
 L’autorité compétente de l’école publique dont provient l’élève statue par voie
-de décision sur son admission à la formation gymnasiale sur la base d’une recommandation et notifie cette décision aux parents à la fin du premier semestre de la deuxième ou de la troisième année du degré secondaire I.
+de décision sur son admission à la formation gymnasiale sur la base d’une re commandation et notifie cette décision aux parents à la fin du premier semestre de la deuxième ou de la troisième année du degré secondaire I.
 3
 
 Si l’autorité compétente n’émet pas de recommandation, elle inscrit l’élève
 jusqu’à mi-février à l’examen d’admission auprès du gymnase compétent à la
 demande des parents.
-
-433.121.1
 4
-
-12
 
 Les détails de la procédure de recommandation figurent à l’annexe 2.
 
@@ -598,11 +623,16 @@ Les dispositions relatives à la procédure d’examen figurent à l’annexe 3.
 Art. 26
 Décision d’admission sur la base de l’examen
 1
-L’autorité compétente de l’école publique dont provient l’élève décide de son
-admission sur la base du résultat obtenu à l’examen d’admission.
-2
+L’admission de l’élève est décidée, sur la base du résultat obtenu à l’examen
+d’admission, par *
+a*
+b*
 
-Elle statue par voie de décision, qu’elle notifie aux parents.
+l’autorité compétente de l’école publique dont provient l’élève ou
+la direction de l’école faisant passer l’examen d’admission pour les cas
+décrits à l'article 23, alinéa 3.
+2
+La décision d’admission est notifiée aux parents. *
 
 2.1.2 Autres formes d’admission au début de la formation gymnasiale
 dans la partie germanophone du canton
@@ -619,6 +649,11 @@ Art. 28
 Décision d’admission
 1
 La direction de l’école faisant passer l’examen est l’autorité cantonale compétente pour l’examen d’admission.
+
+13
+
+433.121.1
+
 2
 
 Elle décide de l’admission en se basant sur le résultat obtenu à l’examen
@@ -626,10 +661,6 @@ d’admission.
 3
 
 Elle statue par voie de décision, qu’elle notifie aux parents.
-
-13
-
-433.121.1
 
 2.1.3 Evaluation des élèves de deuxième et troisième années du degré
 secondaire I des écoles publiques du canton de Berne et admission à la
@@ -667,19 +698,18 @@ L’évaluation de l’élève en troisième année du degré secondaire I d’u
 publique dans la perspective de son admission en deuxième année de la formation gymnasiale repose sur
 a
 b
-c
-
 1)
 
 ses compétences en français, allemand et mathématiques,
 ses compétences dans les autres disciplines,
-son attitude face au travail et à l’apprentissage.
-
 RSB 432.213.11
 
 433.121.1
+c
 
 14
+
+son attitude face au travail et à l’apprentissage.
 
 Art. 32
 Admission sans examen, inscription à l’examen d’admission
@@ -968,7 +998,7 @@ pour les admissions et le passage dans le domaine de vocation Musique,
 un résultat positif au test d’aptitudes organisé avec le concours d’experts
 et d’expertes de la section correspondante d’une haute école;
 b
-pour les admissions et le passage dans le domaine de vocation Arts vi suels et arts appliqués, un résultat positif au test d’aptitudes organisé
+pour les admissions et le passage dans le domaine de vocation Arts visuels et arts appliqués, un résultat positif au test d’aptitudes organisé
 avec le concours d’experts et d’expertes de la section correspondante
 d’une haute école;
 c
@@ -1005,12 +1035,15 @@ Les dispositions relatives à la procédure d’examen figurent aux annexes 6a e
 6b.
 3
 
-Les admissions au début du quatrième semestre sont possibles uniquement
-sans examen. Les dispositions de l’article 43 s’appliquent par analogie.
+Les titulaires d’un certificat reconnu de maturité professionnelle ou spécialisée sont admis au début du quatrième semestre. Les admissions se font sans
+examen et sont assorties d'une période probatoire d'un semestre. *
 
 2.2 Notes de bulletin, bulletin et promotions
 2.2.1 Filières gymnasiales ordinaires
 Art. 50
+
+Notes de bulletin déterminantes pour l’évaluation des prestations
+globales *
 1
 Les notes de bulletin des disciplines suivantes permettent de déterminer si les
 prestations fournies durant une période d’évaluation sont considérées comme
@@ -1029,33 +1062,58 @@ f
 chimie,
 g
 physique,
+g1 * informatique,
 h
 histoire,
 i
 géographie,
-k
-introduction à l’économie et au droit,
+k * économie et droit,
 l
 arts visuels ou musique,
 m option spécifique,
 n
 option complémentaire.
+
+21
+
+433.121.1
+
 2
+
 L’évaluation globale des prestations est suffisante si, parmi les notes des disciplines visées à l’alinéa 1,
 a
-b
 
 le double de la somme de tous les écarts vers le bas par rapport à la note
 4 n’est pas supérieur à la somme simple de tous les écarts vers le haut
 par rapport à cette même note, et que
+b
 quatre notes au plus sont inférieures à 4.
-
-21
 3
-
-433.121.1
-
 Au surplus, les promotions sont régies par l’article 18.
+Art. 50a * Changement de disciplines
+1
+Pour de justes motifs, les changements suivants sont possibles, sur demande, à la fin du premier semestre de la première année ou à la fin de la pre mière ou de la deuxième année:
+a
+b
+c
+
+changement d’option spécifique,
+changement entre les disciplines arts visuels et musique,
+changement de troisième langue.
+2
+La direction d’école peut autoriser le changement si
+a
+
+l’élève prouve qu’il ou elle a acquis la matière dispensée jusque-là dans la
+nouvelle discipline, et que
+b
+des places sont encore disponibles dans une classe proposant la discipline correspondante.
+3
+Quiconque change de discipline à la fin du premier semestre de la première
+année doit passer un examen portant sur la matière enseignée au premier semestre.
+4
+
+La direction d’école statue par voie de décision.
 
 2.2.2 Filières conduisant à une maturité bilingue
 Art. 51
@@ -1065,6 +1123,11 @@ Les prescriptions relatives aux bulletins et aux promotions applicables aux fili
 
 Un bulletin insuffisant entraîne l’exclusion de la filière conduisant à une maturité bilingue. L’année scolaire peut être répétée dans une filière gymnasiale ordinaire aux conditions fixées à l’article 19. Ce redoublement est comptabilisé
 au titre de redoublement ordinaire.
+
+433.121.1
+
+22
+
 3
 
 La direction d’école peut autoriser au plus un redoublement dans la filière à
@@ -1098,11 +1161,6 @@ Les résultats ou progrès enregistrés dans le domaine de vocation sont évalu�
 L’élève est promu dans la filière à vocation particulière si, dans le domaine de
 vocation, la moyenne des notes partielles déterminantes est supérieure ou
 égale à 4,5.
-
-433.121.1
-
-22
-
 5
 
 Dans des cas justifiés, une promotion dans la filière à vocation particulière est
@@ -1116,6 +1174,11 @@ Les résultats ou les progrès dans la discipline sportive concernée sont éval
 d’entente avec les responsables de l’école. Les réunions de bilan servent en
 particulier à établir les chances de succès de l’élève dans la poursuite d’une
 carrière sportive.
+
+23
+
+433.121.1
+
 2
 
 L’élève est promu dans la filière à vocation particulière si les résultats et les
@@ -1148,11 +1211,6 @@ Promotion des élèves possédant des talents particuliers dans les
 filières gymnasiales ordinaires
 1
 Les articles 52 à 55 s’appliquent par analogie aux élèves bénéficiant d’un encouragement des talents particuliers dans les filières gymnasiales ordinaires.
-
-23
-
-433.121.1
-
 2
 
 Si la durée de la filière gymnasiale ordinaire a été portée à plus de quatre ans
@@ -1172,7 +1230,11 @@ Généralités
 Les prescriptions relatives aux bulletins et aux promotions dans les filières
 gymnasiales ordinaires s’appliquent aux formations spécifiquement axées sur
 les besoins des adultes sous réserve des dispositions qui suivent.
+
+433.121.1
 2
+
+24
 
 Une évaluation formative est réalisée en cas de besoin.
 
@@ -1202,13 +1264,7 @@ a
 pour les personnes admises au quatrième semestre en vertu de l’article
 49, alinéa 3, une prolongation de la période probatoire à l’ensemble de
 l’année scolaire ou un redoublement au début du troisième semestre;
-
-433.121.1
-
-24
-
 b
-
 pour les personnes admises au quatrième semestre malgré un bulletin insuffisant pour le troisième semestre, un redoublement au début du troisième semestre.
 5
 Un bulletin portant sur les quatrième et cinquième semestres est établi à la fin
@@ -1222,9 +1278,47 @@ Possibilité de redoublement
 1
 Les examens permettant d’accéder au deuxième et au troisième semestres
 peuvent être répétés une fois.
+
+25
+
+433.121.1
+
 2
 
 A compter du début du troisième semestre, les personnes non promues préalablement admises à titre définitif ont le droit de répéter une année de formation, les redoublements prononcés en vertu de l’article 58, alinéa 4 étant toutefois pris en compte.
+
+2.2.5 Compétences disciplinaires de base requises pour les études
+supérieures *
+Art. 59a *
+1
+Les compétences disciplinaires de base requises pour les études supérieures
+publiées dans le plan d’études cantonal pour la formation gymnasiale en vigueur dans la partie du canton correspondante permettent aux élèves d’entamer avec succès leurs études.
+2
+
+Les élèves s’attachent à acquérir ces compétences au cours de la formation
+gymnasiale, avec le soutien de l’école.
+3
+
+Chaque école règle dans un plan
+
+a
+b
+
+les moments auxquels l’acquisition des compétences doit être évaluée;
+si et dans quelle mesure le résultat des évaluations est pris en compte
+dans le calcul des notes de branche et
+c
+les mesures de soutien prévues pour aider les élèves à acquérir ces compétences.
+4
+Les élèves qui n’ont pas acquis les compétences requises sont tenus de fréquenter les mesures de soutien prévues par l’école.
+5
+
+Si, malgré la fréquentation des mesures de soutien, l’élève n’acquiert pas les
+compétences requises, il ou elle suit de nouveau les mesures de soutien; si
+après avoir fréquenté à plusieurs reprises les mesures de soutien, l’élève n’a
+toujours pas acquis les compétences requises, la direction d’école réalise un
+entretien de bilan avec l’élève et, s’il ou elle est mineure, avec ses parents pour
+envisager la suite de la formation gymnasiale.
 
 2.3 Travail de maturité et examens de maturité
 Art. 60
@@ -1235,6 +1329,11 @@ La note attribuée pour le travail de maturité prend en compte la démarche sui
 
 Elle est communiquée au candidat ou à la candidate par voie de décision au
 plus tard six semaines avant le début des examens de maturité.
+
+433.121.1
+
+26
+
 Art. 61
 Inscription aux examens de maturité
 1
@@ -1251,17 +1350,11 @@ Admission à passer les examens de maturité
 Peut se présenter aux examens de maturité quiconque
 a
 b
-
-a fréquenté l’école au moins durant la dernière année scolaire;
-a obtenu un bulletin complet pour cette année scolaire;
-
-25
-
-433.121.1
-
 c
 d
 
+a fréquenté l’école au moins durant la dernière année scolaire;
+a obtenu un bulletin complet pour cette année scolaire;
 a rendu un travail de maturité évaluable et
 s’est acquitté de la taxe d’examen.
 2
@@ -1299,6 +1392,11 @@ Commission cantonale de maturité
 1
 La Commission cantonale de maturité (CCM) est la commission d’examen
 compétente pour les examens de maturité.
+
+27
+
+433.121.1
+
 2
 
 Elle édicte des directives sur le déroulement des examens de maturité, leur
@@ -1311,15 +1409,6 @@ acquis la maturité générale requise pour entreprendre des études supérieure
 (art. 5 de l’ordonnance du Conseil fédéral / du règlement de la CDIP des 16
 janvier et 15 février 1995 sur la reconnaissance des certificats de maturité
 gymnasiale [RRM]1)).
-
-1)
-
-RSB 439.181.1
-
-433.121.1
-
-26
-
 2
 
 Ils permettent de vérifier d’une part si le candidat ou la candidate est capable
@@ -1357,6 +1446,14 @@ Dans les filières soutenant des talents particuliers, les examens de maturité
 sont répartis sur deux sessions d’examens. La première a lieu une année
 avant la fin de la formation et concerne les disciplines dont l’enseignement est
 terminé selon la grille horaire.
+1)
+
+RSB 439.181.1
+
+433.121.1
+
+28
+
 3
 
 Si le soutien des talents particuliers a lieu dans une filière ordinaire, les examens de maturité peuvent être répartis sur deux sessions d’examens.
@@ -1367,17 +1464,26 @@ langue et les mathématiques sont évaluées dans le cadre de la seconde.
 5
 
 Même s’ils sont répartis sur deux sessions d’examens, les examens de maturité sont considérés comme un tout.
+6
 
-27
-
-433.121.1
-
+Les candidats et candidates qui échouent aux examens de maturité répètent
+la dernière année de formation dans le cadre de la filière gymnasiale ordinaire
+correspondante. *
 Art. 69
 Notes de contrôle continu et notes d’examen
 1
 Une note de contrôle continu est attribuée pour chaque discipline de maturité,
-à l’exception du travail de maturité. Elle correspond à la note de bulletin de la
-dernière année scolaire durant laquelle la discipline a été enseignée.
+à l’exception du travail de maturité. *
+1a
+
+La note de contrôle continu correspond à la note de bulletin de la dernière
+année scolaire durant laquelle la discipline a été enseignée. *
+1b
+
+Si les écoles moyennes privées délivrant un certificat de maturité reconnu
+établissent des bulletins semestriels, la note de contrôle continu est attribuée à
+partir des notes individuelles obtenues durant la dernière année scolaire. Le
+calcul se fonde sur l’article 4, alinéas 1, 2 et 4. *
 2
 
 Dans les écoles moyennes privées délivrant un certificat de maturité reconnu,
@@ -1402,6 +1508,11 @@ La note de maturité attribuée pour le travail de maturité est la note communi
 Dans les autres disciplines de maturité, la note de maturité correspond à la
 note de contrôle continu arrondie au point ou au demi-point. Les notes X,25 et
 X,75 sont arrondies vers le haut.
+
+29
+
+433.121.1
+
 Art. 71
 Critères de réussite
 1
@@ -1426,11 +1537,6 @@ ont suivi une filière gymnasiale à vocation particulière.
 3
 
 Il comporte une mention spéciale pour les élèves qui bénéficient d’une réglementation spéciale au sens de l’article 11, alinéa 1, lettre a.
-
-433.121.1
-
-28
-
 4
 
 Il comporte une mention spéciale pour les élèves qui ont suivi jusqu’au bout
@@ -1444,6 +1550,10 @@ Duplicata
 1
 Les certificats de maturité égarés sont remplacés par un duplicata signé par
 le chef ou la cheffe de la Section des écoles moyennes.
+
+433.121.1
+
+30
 
 3 Formation en école de culture générale (ECG)
 3.1 Filières ECG
@@ -1476,10 +1586,6 @@ b
 dans la partie germanophone du canton, au plus tard début décembre et,
 dans la partie francophone du canton, au plus tard fin janvier.
 
-29
-
-433.121.1
-
 Art. 75
 
 Procédure de recommandation dans la partie germanophone du
@@ -1487,15 +1593,21 @@ canton
 1
 L’admission des élèves à une filière ECG sur la base d’une recommandation
 repose sur l’évaluation
-a
-
-des compétences en allemand, en français, en mathématiques et dans la
-discipline «Natur-Mensch-Mitwelt»,
-b
-de l’attitude face au travail et à l’apprentissage en allemand et en mathé matiques et
+a*
+b*
 c
+
+des compétences disciplinaires en allemand, en français, en mathématiques et dans la discipline «Natur-Mensch-Gesellschaft»,
+des compétences méthodologiques et personnelles en allemand et en
+mathématiques, et
 de l’aptitude à fréquenter la filière de formation et à travailler dans les domaines professionnels concernés.
+
+31
+
+433.121.1
+
 2
+
 L'aptitude à fréquenter la filière de formation et à travailler dans les domaines
 professionnels concernés comprend une évaluation
 a
@@ -1525,11 +1637,6 @@ du canton
 L’évaluation concerne les élèves de la section moderne (section m) et de la
 section préparant aux écoles de maturité (section p) et porte sur le français,
 l’allemand et les mathématiques.
-
-433.121.1
-
-30
-
 2
 
 L’élève est admis sans examen sur la base de l’évaluation s’il n’a pas obtenu
@@ -1548,12 +1655,16 @@ niveau BBB: 14 points.
 3
 Si une ou plusieurs notes sont insuffisantes, l’élève est admis à condition d’atteindre le total exigé pour le ou les niveaux inférieurs.
 4
+5
 
 L’élève est admis pour une période probatoire d’un semestre.
 
-5
-
 Sur la base de l’évaluation, l’autorité compétente de l’école publique dont provient l’élève statue par voie de décision, qu’elle notifie aux parents.
+
+433.121.1
+
+32
+
 6
 
 Si l’admission n’est pas possible sans examen, les parents peuvent inscrire
@@ -1584,12 +1695,7 @@ Elle statue par voie de décision, qu’elle notifie aux parents.
 Art. 79
 Restrictions d’admission
 1
-En cas de restrictions d’admission aux filières ECG au sens de l’article 21, alinéa 2 OEM, les candidats et les candidates ayant reçu une décision de recom mandation positive sont tous crédités d’un point lors de l’examen d’admission.
-
-31
-
-433.121.1
-
+En cas de restrictions d’admission aux filières ECG au sens de l’article 21, alinéa 2 OEM, les candidats et les candidates ayant reçu une décision de recommandation positive sont tous crédités d’un point lors de l’examen d’admission.
 2
 
 Si le nombre d’élèves à admettre dépasse la capacité d’accueil, les candidats
@@ -1605,6 +1711,11 @@ pour une période probatoire. Les dispositions de l’article 15 s’appliquent.
 Les dispositions ordinaires relatives à la promotion s’appliquent aux élèves de
 la partie francophone du canton admis de manière définitive à une filière ECG
 en vertu de l’article 77.
+
+33
+
+433.121.1
+
 3
 
 Les élèves de la partie francophone du canton admis à une filière ECG pour
@@ -1635,15 +1746,15 @@ Les candidats et les candidates sont admis sur la base d’un examen d’admissi
 pour la partie germanophone et à l’annexe 7c pour la partie francophone du
 canton. Les articles 78 à 80 s’appliquent par analogie.
 
-433.121.1
-
-32
-
 3.1.1.3 Admission des élèves possédant des talents particuliers dans
 les filières ECG ordinaires
 Art. 83
 1
 Les dispositions de l’article 47 sont applicables par analogie à l’encouragement de talents particuliers dans les filières ECG ordinaires.
+
+433.121.1
+
+34
 
 3.1.2 Notes de bulletin, bulletin et promotions
 Art. 84
@@ -1686,11 +1797,6 @@ dans les disciplines visées à l’alinéa 1, lettres a à d ainsi que dans les
 branches des domaines disciplinaires visés aux lettres e à g et aux alinéas 2 et 3 trois notes au plus sont inférieures à 4.
 5
 Au surplus, les promotions sont régies par l’article 18.
-
-33
-
-433.121.1
-
 Art. 85
 
 Elèves possédant des talents particuliers scolarisés dans les filières ECG ordinaires
@@ -1701,6 +1807,11 @@ sous réserve des dispositions qui suivent.
 
 La promotion des élèves possédant des talents particuliers dans les filières
 ECG ordinaires est régie par analogie par les articles 53 à 55.
+
+35
+
+433.121.1
+
 3
 
 Si la durée de la formation a été portée à plus de trois ans pour soutenir des
@@ -1743,24 +1854,23 @@ Admission à passer les examens du certificat ECG
 Peut se présenter aux examens du certificat ECG quiconque
 a
 b
-
-a fréquenté l’école durant la dernière année scolaire;
-a obtenu un bulletin complet pour cette année scolaire;
-
-433.121.1
-
-34
-
 c
 d
 e
 
+a fréquenté l’école durant la dernière année scolaire;
+a obtenu un bulletin complet pour cette année scolaire;
 a rendu un travail personnel évaluable;
 a terminé les stages obligatoires et
 s’est acquitté de la taxe d’examen.
 2
 La direction d’école statue sur l’admission à passer les examens du certificat
 ECG.
+
+433.121.1
+
+36
+
 Art. 89
 Répétition des examens du certificat ECG
 1
@@ -1783,7 +1893,7 @@ qu’il ou elle se soit acquittée de la taxe d’examen.
 La direction de l’école dans laquelle l’élève a répété son année scolaire statue sur son admission à repasser les examens du certificat ECG.
 4
 
-Toute personne ayant échoué deux fois à des examens du certificat ECG re connus sur le plan suisse perd le droit de se représenter à une autre session
+Toute personne ayant échoué deux fois à des examens du certificat ECG reconnus sur le plan suisse perd le droit de se représenter à une autre session
 d’examens du certificat ECG reconnus au niveau cantonal.
 Art. 90
 
@@ -1802,11 +1912,6 @@ Les examens du certificat ECG ont pour but de déterminer si le candidat ou la
 candidate est suffisamment préparée aux écoles supérieures dans le ou les
 domaines professionnels choisis et s’il ou elle a acquis, sur le plan de la culture
 générale, la maturité nécessaire à l’entrée dans une haute école spécialisée.
-
-35
-
-433.121.1
-
 2
 
 Ils permettent de vérifier d’une part si le candidat ou la candidate est capable
@@ -1815,6 +1920,11 @@ candidat ou de la candidate.
 3
 
 Les examens du certificat ECG mettent l’accent sur le programme d’enseignement des deux dernières années scolaires.
+
+37
+
+433.121.1
+
 4
 
 Si la discipline d’examen comporte plusieurs branches, les épreuves et l’évaluation doivent porter sur chacune d’entre elles.
@@ -1864,17 +1974,27 @@ figurent à l’annexe 9.
 
 Si un choix est possible entre deux disciplines, celui-ci est effectué par l’élève.
 
-433.121.1
-
-36
-
 Art. 94
 Notes de contrôle continu et notes d’examen
 1
 Une note de contrôle continu est attribuée pour chaque discipline du certificat
-ECG. Elle correspond à la moyenne arithmétique non arrondie de toutes les
-notes de bulletin de la dernière année scolaire comptant pour la discipline en
-question du certificat ECG.
+ECG. *
+1a
+
+La note de contrôle continu correspond à la moyenne arithmétique non arrondie de toutes les notes de bulletin de la dernière année scolaire comptant
+pour la discipline en question du certificat ECG. *
+
+433.121.1
+
+38
+
+1b
+
+Si les écoles moyennes privées délivrant un certificat ECG reconnu établissent des bulletins semestriels, une note est tout d’abord attribuée pour
+chaque discipline déterminante pour le bulletin à partir des notes individuelles
+obtenues durant la dernière année scolaire et la note de contrôle continu est la
+moyenne arithmétique de ces notes. Le calcul se fonde sur l’article 4, alinéas
+1, 2 et 4. *
 2
 
 Dans les écoles moyennes privées délivrant un certificat ECG reconnu, la direction d’école arrête les notes de contrôle continu par voie de décision avant
@@ -1917,12 +2037,11 @@ Certificat ECG
 L’école délivre les certificats ECG conformément à l’article 16 du Règlement
 de la Conférence suisse des directeurs cantonaux de l'instruction publique du
 12 juin 2003 sur la reconnaissance des certificats des écoles de culture générale1).
-
 1)
 
 RSB 439.181.1
 
-37
+39
 
 433.121.1
 
@@ -1979,7 +2098,7 @@ l’admission a lieu au plus tard un an après l’obtention du certificat ECG.
 
 433.121.1
 
-38
+40
 
 4
 
@@ -2028,7 +2147,7 @@ semaines.
 La direction de l’école de culture générale statue sur la reconnaissance du
 stage.
 
-39
+41
 
 433.121.1
 
@@ -2040,7 +2159,7 @@ Dans la filière de maturité spécialisée orientation Pédagogie, le travail �
 maturité spécialisée et sa soutenance orale font chacun l’objet d’une note.
 2
 
-Dans les filières de maturité spécialisée orientation Santé et orientation Tra vail social, le travail écrit de maturité spécialisée et les prestations fournies durant le stage sont évalués.
+Dans les filières de maturité spécialisée orientation Santé et orientation Travail social, le travail écrit de maturité spécialisée et les prestations fournies durant le stage sont évalués.
 Art. 102
 
 Evaluation du stage dans les filières de maturité spécialisée orientation Santé et orientation Travail social
@@ -2049,7 +2168,7 @@ Lorsque la maturité spécialisée orientation Santé n’est pas intégrée à 
 que si le cours préparatoire correspondant a été suivi en entier.
 2
 
-Dans les filières de maturité spécialisée orientation Santé et orientation Tra vail social, l’évaluation du stage porte sur l’aptitude à s’occuper des personnes
+Dans les filières de maturité spécialisée orientation Santé et orientation Travail social, l’évaluation du stage porte sur l’aptitude à s’occuper des personnes
 qui nécessitent une prise en charge ou des soins, à prendre ses distances, à
 s’intégrer dans l’entreprise et à en comprendre les mécanismes.
 3
@@ -2082,7 +2201,7 @@ par voie de décision.
 
 433.121.1
 
-40
+42
 
 Art. 104
 
@@ -2104,7 +2223,7 @@ Art. 105
 Evaluation du travail de maturité spécialisée dans les filières de
 maturité spécialisée orientation Santé et orientation Travail social
 1
-Dans les filières de maturité spécialisée orientation Santé et orientation Tra vail social, peut remettre le travail écrit de maturité spécialisée quiconque a accompli un stage considéré au moins comme suffisant dans le domaine considéré.
+Dans les filières de maturité spécialisée orientation Santé et orientation Travail social, peut remettre le travail écrit de maturité spécialisée quiconque a accompli un stage considéré au moins comme suffisant dans le domaine considéré.
 2
 
 L’évaluation du travail écrit de maturité spécialisée est effectuée par l’enseignant ou l’enseignante qui encadre le travail au sein de l’école de culture générale et par un expert ou une experte du domaine considéré.
@@ -2126,7 +2245,7 @@ Le candidat ou la candidate à la maturité spécialisée orientation Santé ou
 orientation Travail social est admise à passer les examens de maturité spécialisée s’il ou elle a obtenu une évaluation suffisante pour son stage et son travail
 écrit de maturité et si la taxe d’examen a été acquittée.
 
-41
+43
 
 433.121.1
 
@@ -2137,9 +2256,9 @@ condition
 a
 
 qu’il ou elle ait effectué un stage préparatoire de six semaines dans le domaine pédagogique;
-b
-qu’il ou elle ait suivi le cours intensif dans la discipline artistique, la note
-attribuée pour ce cours ne figurant pas dans le certificat ECG;
+b * qu’il ou elle ait été présente à au moins 90 pour cent des leçons de
+chaque discipline d’examen, de chaque branche et du cours intensif dans
+la discipline artistique;
 c
 qu’il ou elle ait obtenu une note générale au moins suffisante pour le tra vail de maturité spécialisée et
 d
@@ -2148,19 +2267,23 @@ qu’il ou elle se soit acquittée de la taxe d’examen.
 Dans la partie francophone du canton, le candidat ou la candidate est admise
 à passer les examens de maturité spécialisée orientation Pédagogie à condition
 a
-b
-
-c
-d
 
 qu’il ou elle ait effectué un séjour linguistique de quatre semaines dans
 une région alémanique;
+b
 qu’il ou elle ait effectué un stage pédagogique de quatre semaines s’il ou
 elle est titulaire d’un certificat ECG dans le domaine professionnel Pédagogie et Travail social ou un stage pédagogique de six semaines s’il ou
 elle est titulaire d’un certificat ECG dans un autre domaine professionnel;
+b1 * qu’il ou elle ait été présente à au moins 90 pour cent des leçons de
+chaque discipline d’examen, de chaque branche et de la discipline artistique;
+c
 qu’il ou elle ait obtenu une note générale au moins suffisante pour le tra vail de maturité spécialisée et
+d
 qu’il ou elle se soit acquittée de la taxe d’examen.
-
+4
+Si, pour des motifs impérieux, le candidat ou la candidate n’a pas assisté au
+nombre de leçons requis, il ou elle peut quand même être admise sous réserve
+de prestations supplémentaires. *
 Art. 108
 Répétition des examens de maturité spécialisée
 1
@@ -2168,11 +2291,15 @@ Tout élève ayant échoué aux examens de maturité spécialisée la première
 fois a le droit de répéter la filière de maturité spécialisée dans l’école qu’il ou
 elle a fréquentée jusque-là ou dans une autre école. Cette disposition s’applique aussi lorsque l’élève a déjà répété l’examen conformément à l’article
 110, alinéa 4.
+
+433.121.1
 2
 
-a
+44
 
 L’élève peut se représenter aux examens de maturité spécialisée à condition
+
+a
 
 qu’il ou elle ait répété l’enseignement dans toutes les disciplines de la formation préparant à la maturité spécialisée orientation Pédagogie;
 b
@@ -2180,11 +2307,6 @@ qu’il ou elle répète la totalité de la formation préparant à la maturité
 conditions y afférentes.
 3
 Toute personne ayant échoué deux fois à des examens de maturité spécialisée reconnus à l’échelle suisse perd le droit de se représenter à une autre session d’examens de maturité spécialisée reconnus à l’échelle cantonale.
-
-433.121.1
-
-42
-
 Art. 109
 
 Commission cantonale d’examen pour les écoles de culture générale (CCECG)
@@ -2204,8 +2326,11 @@ Les examens de maturité spécialisée orientation Santé ou orientation Travail
 social se composent d’une présentation orale du travail écrit de maturité spécialisée et d’un entretien consécutif.
 2
 
-Les examens de maturité spécialisée sont oraux et durent 30 minutes.
+La présentation orale et l'entretien durent au total 30 minutes. *
 
+2a
+
+Les examens de maturité spécialisée sont conduits conjointement par un enseignant ou une enseignante et par un expert ou une experte. *
 3
 
 L’évaluation porte en particulier sur la clarté de la présentation et sur la capacité à raisonner et à analyser les problématiques ainsi que sur la force de l’argumentation lors de l’entretien.
@@ -2218,6 +2343,11 @@ Examens de maturité spécialisée orientation Pédagogie
 1
 Les disciplines d’examen ainsi que le type d’examen et la durée des épreuves
 figurent à l’annexe 10.
+
+45
+
+433.121.1
+
 2
 
 Les notes des cinq disciplines d’examen se composent des notes partielles
@@ -2233,10 +2363,6 @@ la moyenne des cinq notes des disciplines d’examen et de la note du travail de
 deux notes de disciplines d’examen au plus sont insuffisantes et si
 la somme des écarts vers le bas par rapport à 4 pour les cinq disciplines
 d’examen n’est pas supérieure à un point.
-
-43
-
-433.121.1
 
 Art. 112
 Certificat de maturité spécialisée
@@ -2273,7 +2399,7 @@ signé par le chef ou la cheffe de la Section des écoles moyennes.
 
 433.121.1
 
-44
+46
 
 4 Autres formations générales débouchant sur des diplômes
 d’enseignement général du degré secondaire II reconnus et
@@ -2310,7 +2436,7 @@ hautes écoles universitaires1).
 
 RS 413.14
 
-45
+47
 
 433.121.1
 
@@ -2356,7 +2482,7 @@ moyennes.
 
 433.121.1
 
-46
+48
 
 4.2 Cours préparant à l’admission à des formations de hautes écoles
 spécifiques
@@ -2407,7 +2533,7 @@ Début de l’année scolaire
 Sur le plan administratif, l’année scolaire commence en règle générale le 1er
 août dans les écoles moyennes.
 
-47
+49
 
 433.121.1
 
@@ -2432,7 +2558,7 @@ la première ou la deuxième langue
 1
 La procédure d’admission est adaptée pour les élèves qui n’ont commencé à
 suivre l’enseignement dans la première ou la deuxième langue qu’à partir de la
-dernière année du degré primaire ou ultérieurement.
+dernière année du degré primaire ou ultérieurement. Les demandes d’adaptation doivent être déposées en même temps que l’inscription. *
 2
 
 La direction d’école peut arrêter des objectifs d’apprentissage individuels
@@ -2448,17 +2574,18 @@ Art. 128
 Intégration des élèves en situation de handicap
 1
 Lors de la procédure d’admission, la direction d’école responsable peut accorder aux élèves en situation de handicap des mesures de compensation des
-désavantages.
+désavantages. Les demandes de mesures doivent être déposées en même
+temps que l’inscription. *
+
+433.121.1
+
+50
+
 2
 
 La direction d’école peut, après consultation du corps enseignant, autoriser
 des mesures de compensation des désavantages pour l’évaluation des prestations durant la formation. Elle peut en particulier autoriser des moyens auxiliaires spécifiques et adapter l’organisation et la durée des épreuves. Elle peut
 aussi prolonger selon les cas la durée de la formation. Ces mesures particulières sont fixées par écrit.
-
-433.121.1
-
-48
-
 3
 
 La direction d’école signale en temps utile aux élèves concernés la possibilité
@@ -2500,6 +2627,11 @@ Absences
 1
 Est considérée comme une absence le fait de manquer l’enseignement sans
 y avoir été autorisé par la direction d’école sur la base d’une demande préa lable motivée, que l’absence soit prévisible ou non.
+
+51
+
+433.121.1
+
 2
 
 Les absences doivent être annoncées au maître ou à la maîtresse de classe
@@ -2510,17 +2642,11 @@ de celle-ci dans les huit jours suivant la reprise de l’enseignement.
 Les absences sont considérées comme excusées en particulier pour les motifs suivants:
 a
 b
-
-maladie,
-accident,
-
-49
-
-433.121.1
-
 c
 d
 
+maladie,
+accident,
 rendez-vous chez le médecin ou le dentiste,
 décès dans la famille.
 4
@@ -2554,6 +2680,9 @@ g
 h
 i
 k
+l
+m
+n
 
 la convocation à des examens,
 les convocations officielles,
@@ -2566,14 +2695,18 @@ des obligations religieuses,
 des raisons de santé ou un handicap physique,
 le temps libre accordé individuellement pour encourager le développement de talents particuliers, notamment sur le plan intellectuel, sportif ou
 artistique,
-l
 la participation à des cours,
-m la participation à des manifestations culturelles, politiques ou sportives
+la participation à des manifestations culturelles, politiques ou sportives
 particulières ou importantes,
-n
 l’accomplissement d’engagements spéciaux sur mandat de l’école.
+
+433.121.1
 4
+
+52
+
 Les dispenses sont octroyées en règle générale pour une durée limitée.
+
 5
 
 Les demi-journées visées à l’article 130 prises par les élèves peuvent être
@@ -2581,10 +2714,6 @@ considérées comme des dispenses par la direction d’école.
 6
 
 La direction d’école statue sur les demandes de dispense.
-
-433.121.1
-
-50
 
 Art. 133
 Conséquences en cas d’absences non excusées et non motivées
@@ -2611,7 +2740,7 @@ s’appliquent par analogie.
 6.1 Financement des cantines et internats
 Art. 135
 1
-Afin de décider si une cantine peut être exploitée selon le principe de la couverture des coûts, les chiffres indicatifs suivants sont recueillis:
+Afin de décider si une cantine peut être exploitée selon le principe de la cou verture des coûts, les chiffres indicatifs suivants sont recueillis:
 a
 b
 c
@@ -2627,17 +2756,17 @@ la branche. Les particularités locales peuvent être prises en compte.
 
 Le calcul du degré de couverture des coûts doit être effectué sur la base d’un
 modèle de calcul prédéfini.
-4
-
-Pour les internats, les coûts directs (sans valeur locative) doivent être couverts.
-
 1)
 
 RSB 433.12
 
-51
+53
 
 433.121.1
+
+4
+
+Pour les internats, les coûts directs (sans valeur locative) doivent être couverts.
 
 6.2 Indemnités et frais
 Art. 136
@@ -2646,7 +2775,7 @@ Commissions d’examen
 Le président ou la présidente de la CCM perçoit des indemnités journalières
 et un dédommagement de ses frais conformément à l’ordonnance du 2 juillet
 1980 concernant les indemnités journalières et de déplacement des membres
-des commissions cantonales2) ainsi qu’une indemnité annuelle de 3000 francs
+des commissions cantonales1) ainsi qu’une indemnité annuelle de 3000 francs
 pour l’encadrement des examens de maturité gymnasiale et de 900 francs pour
 l’encadrement de l’examen complémentaire.
 2
@@ -2677,20 +2806,21 @@ plus de 1800 candidats et candidates à l'examen: 3000 francs
 5
 Les autres membres des commissions d’examen sont indemnisés conformément à l’ordonnance concernant les indemnités journalières et de déplacement
 des membres des commissions cantonales.
-
-2)
+1)
 
 RSB 152.256
 
 433.121.1
 
-52
+54
 
 Art. 137
 Experts et expertes
 1
 L’indemnité des experts et des expertes mobilisés par la commission d’examen est de 14 francs par épreuve de deux heures, de 20 francs par épreuve
-de trois heures et de 26 francs par épreuve de quatre heures. Le montant versé est au moins égal au montant versé pour huit épreuves.
+de trois heures et de 26 francs par épreuve de quatre heures, par candidat ou
+candidate. Le montant versé est au moins égal au montant versé pour huit
+épreuves. *
 2
 
 L’indemnité des experts et des expertes est de 18 francs par candidat ou candidate pour les épreuves orales, le montant versé par demi-journée d’examen
@@ -2728,7 +2858,7 @@ l’étranger perçoivent une indemnité forfaitaire de 3000 francs. Celle-ci re
 la correction des travaux et la participation aux épreuves écrites et orales ainsi
 que la rédaction d’un rapport à l’attention de la CCM. Les frais effectifs sont indemnisés en sus.
 
-53
+55
 
 433.121.1
 
@@ -2781,7 +2911,7 @@ RSB 432.213.11
 
 433.121.1
 
-54
+56
 
 Art. 146
 Abrogation d'un acte législatif
@@ -2792,6 +2922,48 @@ Art. 147
 Entrée en vigueur
 1
 La présente ordonnance de Direction entre en vigueur le 1 er août 2017.
+
+T1 Dispositions transitoires de la modification du 26 juin 2019 *
+Art. T1-1 *
+1
+Les conditions d'admission fixées dans la présente modification sont applicables à compter du 1er août 2020 pour
+a
+
+les admissions au début de la formation gymnasiale des élèves de la partie germanophone du canton qui fréquentent la troisième année du degré
+secondaire I dans une école publique bernoise;
+b
+les admissions au début de la filière en ECG des élèves de la partie germanophone du canton qui fréquentent la troisième année du degré secondaire I.
+2
+La disposition relative à la discipline informatique (art. 50, al. 1, lit. g1) est applicable comme suit:
+a
+
+pour la première année de la formation gymnasiale dans la partie germanophone du canton: à compter du 1er août 2019,
+b
+pour la deuxième année de la formation gymnasiale: à compter du
+1er août 2020.
+3
+La disposition relative aux compétences disciplinaires de base requises pour
+les études supérieures (art. 59a) est applicable comme suit:
+a
+b
+c
+d
+
+2)
+
+pour la première année de la formation gymnasiale dans la partie germanophone du canton: à compter du 1er août 2019,
+pour la deuxième année de la formation gymnasiale: à compter du
+1er août 2020,
+pour la troisième année de la formation gymnasiale: à compter du 1 er août
+2021,
+pour la quatrième année de la formation gymnasiale: à compter du
+1er août 2022.
+
+RSB 433.121.1
+
+57
+
+433.121.1
 
 A1 Annexe 1: Remarques dans le bulletin (art. 15 et 18)
 Art. A1-1
@@ -2841,99 +3013,97 @@ La remarque «Bulletin incomplet, exclu-e» est inscrite sur les bulletins incom
 
 Les dispositions relatives aux remarques s’appliquent par analogie aux formations spécifiquement axées sur les besoins des adultes.
 
-2)
-
-RSB 433.121.1
-
-55
-
-433.121.1
-
 A2 Annexe 2: Détails sur la procédure de recommandation pour la
 fréquentation de la première année de la formation gymnasiale
 dans la partie germanophone du canton (art. 24)
 Art. A2-1 Généralités
 1
-L’évaluation de l’aptitude à fréquenter la première année de la formation gym nasiale se fonde sur les principes suivants:
-a
+L’évaluation de l’aptitude à fréquenter la première année de la formation gymnasiale se fonde sur les principes suivants:
+a*
+b*
 
-sont déterminantes pour l’évaluation les compétences de l’élève ainsi que
-son attitude face au travail et à l’apprentissage dans les disciplines mentionnées à l’article 24;
-b
-l’évaluation porte sur la période allant du 1 er août à la mi-janvier;
-c
-l’évaluation des compétences ainsi que de l’attitude face au travail et à
-l’apprentissage est effectuée sur une fiche d’évaluation officielle par les
-enseignants et enseignantes dispensant l’enseignement dans les disciplines mentionnées;
-d
-l’évaluation des enseignants et enseignantes des disciplines, pour ce qui
-est des compétences ainsi que de l’attitude face au travail et à l’apprentissage, débouche pour chaque discipline sur une recommandation formulée
-sur la base des appréciations suivantes (sans appréciations intermédiaires):
+l’évaluation des compétences disciplinaires (évaluation des acquis) d’une
+part et des compétences méthodologiques et personnelles dans les disciplines mentionnées à l’article 24 d’autre part est déterminante;
+l’évaluation porte sur la période allant du 1 er août à la mi-janvier de l’année scolaire en cours;
+
+433.121.1
+
+58
+
+c*
+
+l’évaluation des compétences disciplinaires d’une part et des compétences méthodologiques et personnelles d’autre part est effectuée sur les
+documents d’évaluation officiels par les enseignants et enseignantes dispensant l’enseignement dans les disciplines mentionnées;
+d * l’évaluation des enseignants et enseignantes des disciplines, pour ce qui
+est des compétences disciplinaires d’une part et des compétences méthodologiques et personnelles d’autre part, débouche pour chaque discipline
+sur une recommandation formulée sur la base des appréciations suivantes (sans appréciations intermédiaires):
 1. Recommandé-e.
 2. Non recommandé-e.
 2
 Ces principes ne délient pas les enseignants et enseignantes de l’obligation,
 dans le cadre de l’évaluation, d’examiner avec attention le cas individuel et de
 motiver si nécessaire leur décision.
-Art. A2-2 Recommandation concernant les compétences
+Art. A2-2 Recommandation concernant les compétences disciplinaires *
 1
 Sont déterminantes pour la recommandation les exigences concernant l’enseignement gymnasial dans la discipline correspondante. La recommandation
-pour la discipline en question doit être directement consignée dans la fiche
-d’évaluation.
+pour la discipline en question doit être directement consignée dans le document d’évaluation officiel. *
 2
 
 Pour les élèves qui ont accompli une partie de la scolarité obligatoire dans
 une autre langue que la langue d’enseignement ou qui ont suivi l’enseignement
 dans la deuxième langue nationale pendant moins de trois ans, il y a lieu de tenir compte, de manière appropriée, de cette particularité pour l’évaluation des
-compétences dans la première langue ou la deuxième langue nationale.
-
-433.121.1
-
-56
-
+compétences disciplinaires dans la première langue ou la deuxième langue nationale. *
 Art. A2-3
 
-Recommandation concernant l’attitude face au travail et à l’apprentissage
+Recommandation concernant les compétences méthodologiques
+et personnelles *
 1
 La recommandation se fonde sur six appréciations formulées pour chaque
 discipline et concernant les domaines suivants:
-a
-b
-c
-d
-e
-f
+a*
+b*
+c*
+d*
+e*
 
-la motivation à apprendre et l’engagement personnel,
-la concentration, l’attention et la persévérance,
-la capacité d’appréhension et de compréhension,
-la capacité à appliquer et à effectuer des transferts,
-le style d’apprentissage et la capacité à résoudre des problèmes,
-la mise en pratique.
+le plaisir de s’investir et la volonté d’apprendre;
+la capacité à planifier les processus d’apprentissage et à y réfléchir;
+la capacité à exprimer l’acquis avec ses propres mots;
+la capacité à reconnaître ses erreurs et à appliquer des conseils;
+la capacité à recourir à des stratégies pour traiter des problématiques
+complexes;
+
+59
+
+433.121.1
+
+f*
+
+la capacité à travailler de façon autonome, avec détermination et concentration.
 2
 Chaque appréciation est validée par la mention «Recommandé-e» ou «Non
 recommandé-e».
 3
 
-La recommandation concernant l’attitude face au travail et à l’apprentissage
-est délivrée sur la base des six appréciations formulées dans la discipline
-concernée.
+La recommandation concernant les compétences méthodologiques et personnelles est délivrée sur la base des six appréciations formulées dans chaque
+discipline. *
 4
 
 Pour pouvoir obtenir l’appréciation globale «Recommandé-e» dans une discipline, l’élève doit avoir obtenu l'appréciation «Recommandé-e» dans au moins
 quatre des six domaines évalués.
 5
 
-La recommandation doit être consignée dans la fiche d’évaluation pour
-chaque discipline.
+La recommandation doit être consignée dans le document d’évaluation officiel
+pour chaque discipline. *
 Art. A2-4 Proposition d’admission à la formation gymnasiale
 1
 La proposition se fonde sur chacune des recommandations formulées pour
-les compétences et pour l’attitude face au travail et à l’apprentissage.
+les compétences disciplinaires d’une part et pour les compétences méthodologiques et personnelles d’autre part. *
 2
 
-Les recommandations concernant les compétences ainsi que l’attitude face
-au travail et à l’apprentissage dans les quatre disciplines sont additionnées.
+Les recommandations concernant les compétences disciplinaires d’une part
+et les compétences méthodologiques et personnelles d’autre part formulées
+pour les quatre disciplines sont additionnées. *
 3
 
 Pour pouvoir être admis en première année de la formation gymnasiale,
@@ -2944,13 +3114,10 @@ A3 Annexe 3: Procédure d’examen pour l’admission en première
 année de la formation gymnasiale dans la partie germanophone du
 canton (art. 25)
 Art. A3-1
-1
 
 Type d’examen et durée
 
-57
-
-433.121.1
+1
 
 N°
 
@@ -2958,42 +3125,105 @@ Discipline d’examen
 
 Examen écrit
 
+Examen oral *
+
 1
 
 Allemand1)
 
 120 min
 
+–
+
+1)
+
+Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
+dans la première langue depuis la dernière année du degré primaire ou ultérieurement) peuvent
+choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas la durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
+
+433.121.1
+
+60
+
+N°
+
+Discipline d’examen
+
+Examen écrit
+
+Examen oral *
+
 2
 
-Français2)
+Français1)
 
-60 min3)
+60 min *
+
+5 min2)
 
 3
 
-Mathématiques 1 (capacité
+Mathématiques 13) *
+
 60 min
-d’abstraction, connaissances et
-aptitudes)
+
+–
 
 4
 
-Mathématiques 2 (capacité de
-logique et de raisonnement
-mathématique, capacité à résoudre des problèmes)
+Mathématiques 24) *
 
 60 min
 
+–
+
 Art. A3-2 Conditions d’admission
 1
-Quiconque obtient à l’examen d’admission au moins 16 points avec les quatre
-notes d’examen et n’a pas plus de deux notes inférieures à 4 est admis.
+Tous les candidats et les candidates passent un examen écrit dans les quatre
+disciplines d’examen et un examen oral en français en fonction du résultat obtenu à l’examen écrit dans cette discipline. *
+2
+
+Est admis à l'examen oral de français quiconque, sur la base des notes obtenues en allemand, en mathématiques 1 et en mathématiques 2 ainsi que de la
+moyenne arithmétique entre la note de l’examen écrit de français et une note
+hypothétique de 6 à l’examen oral de français, *
+a
+b
+
+obtient au moins 16 points et
+n’a pas plus de deux notes inférieures à 4.
+3
+La note de l’examen de français correspond *
+a
+
+à la note de l’examen écrit pour les candidats et candidates qui n’ont pas
+été admis à l’examen oral;
+b
+à la moyenne arithmétique entre la note de l’examen écrit et la note de
+l’examen oral (0,25 et 0,75 sont arrondis vers le haut) pour les candidats
+et candidates qui ont été admis à l’examen oral.
+4
+Quiconque obtient au moins 16 points et n’a pas plus de deux notes infé rieures à 4 est admis à la filière gymnasiale. *
 Art. A3-3 Epreuves de l’examen d’admission
 1
 Les épreuves de l’examen d’admission se fondent sur le plan d’études de
 l’école obligatoire, degrés primaire et secondaire I, et tiennent compte des exigences du niveau secondaire. Elles sont publiées chaque année.
+
+1)
+
+2)
+3)
+4)
+
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
+Examen par groupes de trois pendant 15 minutes; l'article A3-2 est réservé.
+Examen portant sur les opérations et les désignations.
+Examen portant sur la recherche, l'argumentation, la mathématisation et la représentation.
+
+61
 2
+
+433.121.1
 
 Elles tiennent compte du fait,
 
@@ -3005,23 +3235,6 @@ b
 pour les élèves de troisième année du degré secondaire I, que les objectifs et les contenus du plan d’études pour cette année scolaire ont été traités au moins pour moitié au moment de l’examen d’admission.
 3
 Aucune préparation particulière des élèves n’est assurée par le corps enseignant en vue des examens d’admission.
-
-1)
-
-2)
-
-3)
-
-Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
-dans la première langue depuis la dernière année du degré primaire ou ultérieurement) peuvent
-choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas la durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
-Un bref examen oral en français ou, le cas échéant, en anglais complète l’examen écrit.
-
-433.121.1
-
-58
 
 A4 Annexe 4: Procédure d’examen pour l’admission à la formation
 gymnasiale et l’admission des élèves de la «section préparant aux
@@ -3070,10 +3283,6 @@ Mathématiques
 Tous les candidats et les candidates subissent une épreuve écrite dans les
 trois disciplines d’examen et, selon le résultat de l’épreuve écrite, une épreuve
 orale complémentaire.
-Art. A4-2 Recommandation
-1
-Pour les élèves des «sections préparant aux écoles de maturité (section p)»,
-qui ne peuvent pas être admis sans examen en deuxième année de la formation gymnasiale, la direction d’école peut, sur préavis du maître ou de la maîtresse de classe, délivrer une recommandation pour la poursuite de la formation gymnasiale, dans la mesure où l’élève semble pouvoir remplir les conditions correspondantes, compte tenu de sa motivation à apprendre, de sa capacité d’appréhension et de compréhension et de sa capacité à appliquer et à effectuer des transferts.
 
 1)
 2)
@@ -3087,10 +3296,14 @@ choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas
 Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
 dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en allemand ou en anglais.
 
-59
-
 433.121.1
 
+62
+
+Art. A4-2 Recommandation
+1
+Pour les élèves des «sections préparant aux écoles de maturité (section p)»,
+qui ne peuvent pas être admis sans examen en deuxième année de la formation gymnasiale, la direction d’école peut, sur préavis du maître ou de la maî tresse de classe, délivrer une recommandation pour la poursuite de la formation gymnasiale, dans la mesure où l’élève semble pouvoir remplir les conditions correspondantes, compte tenu de sa motivation à apprendre, de sa capacité d’appréhension et de compréhension et de sa capacité à appliquer et à effectuer des transferts.
 Art. A4-3 Conditions d’admission
 1
 Quiconque obtient dans les épreuves écrites de l’examen d’admission moins
@@ -3136,6 +3349,22 @@ Première langue (allemand ou français)2)
 
 –
 
+1)
+
+Il est possible de prévoir une durée de préparation de 15 minutes.
+
+63
+
+433.121.1
+
+N°
+
+Discipline d’examen
+
+Examen écrit
+
+Examen oral)
+
 2
 
 Deuxième langue nationale (français ou allemand)3)
@@ -3151,29 +3380,6 @@ Mathématiques
 120 min
 
 –
-
-1)
-2)
-
-3)
-
-Il est possible de prévoir une durée de préparation de 15 minutes.
-Les candidats et les candidates ayant des connaissances limitées dans la première langue (enseignement depuis le début du degré secondaire I ou ultérieurement) peuvent choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas la durée de l’enseignement dans la
-première langue est prise en compte dans l’évaluation.
-Les candidats et les candidates ayant des connaissances limitées dans la deuxième langue nationale (enseignement depuis le début du degré secondaire I ou ultérieurement) peuvent choisir
-s’ils préfèrent être interrogés dans la deuxième langue nationale ou en anglais.
-
-433.121.1
-
-60
-
-N°
-
-Discipline d’examen
-
-Examen écrit
-
-Examen oral)
 
 4
 
@@ -3233,6 +3439,27 @@ Biologie
 
 –
 
+2)
+
+3)
+
+Les candidats et les candidates ayant des connaissances limitées dans la première langue (enseignement depuis le début du degré secondaire I ou ultérieurement) peuvent choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas la durée de l’enseignement dans la
+première langue est prise en compte dans l’évaluation.
+Les candidats et les candidates ayant des connaissances limitées dans la deuxième langue nationale (enseignement depuis le début du degré secondaire I ou ultérieurement) peuvent choisir
+s’ils préfèrent être interrogés dans la deuxième langue nationale ou en anglais.
+
+433.121.1
+
+64
+
+N°
+
+Discipline d’examen
+
+Examen écrit
+
+Examen oral
+
 4
 
 Histoire
@@ -3249,10 +3476,6 @@ Art. A6a-3 Epreuves de l’examen d’admission
 1
 L’école communique sur demande les épreuves de l’examen d’admission.
 Elles correspondent à la matière étudiée au cours du premier semestre.
-
-61
-
-433.121.1
 
 A6b Annexe 6b: Procédure d’examen pour l’admission et la
 promotion dans les formations gymnasiales spécifiquement axées
@@ -3325,6 +3548,11 @@ Art. A6b-2 Conditions d’admission
 1
 Quiconque obtient dans les épreuves écrites de l’examen d’admission au
 moins 24 points avec les six notes d’examen et n’a pas plus de deux notes inférieures à 4 est admis.
+
+65
+
+433.121.1
+
 2
 
 Quiconque obtient dans les épreuves écrites de l’examen d’admission moins
@@ -3340,10 +3568,6 @@ Art. A6b-3 Epreuves de l’examen d’admission
 1
 L’école communique sur demande les épreuves de l’examen d’admission.
 Elles correspondent à la matière étudiée au cours des deux premiers semestres.
-
-433.121.1
-
-62
 
 A7a Annexe 7a: Procédure d'examen pour l'admission en première
 année d’une filière ECG dans la partie germanophone du canton
@@ -3392,6 +3616,19 @@ dans la branche professionnelle choisie
 
 15 min
 
+1)
+
+2)
+
+Pour les candidats et les candidates ayant des connaissances limitées en allemand (enseignement dans la première langue depuis la dernière année du degré primaire ou ultérieurement), la
+durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
+
+433.121.1
+
+66
+
 Art. A7a-2 Conditions d’admission
 1
 Quiconque obtient à l’examen d’admission au moins 16 points avec les quatre
@@ -3403,19 +3640,6 @@ l'école obligatoire jusqu’au premier semestre de la troisième année du degr
 secondaire I compris et tiennent compte des exigences du niveau secondaire.
 Pour les candidats et les candidates qui ont terminé le degré secondaire I, les
 épreuves d’examen portent sur l’ensemble du programme de la troisième année du degré secondaire I.
-
-1)
-
-2)
-
-Pour les candidats et les candidates ayant des connaissances limitées en allemand (enseignement dans la première langue depuis la dernière année du degré primaire ou ultérieurement), la
-durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
-
-63
-
-433.121.1
 
 A7b Annexe 7b: Procédure d’examen pour l’admission en
 deuxième année d’une filière ECG dans la partie germanophone du
@@ -3459,7 +3683,7 @@ Mathématiques
 
 Biologie
 
-120 min
+60 min *
 
 –
 
@@ -3471,6 +3695,19 @@ dans la branche professionnelle choisie
 –
 
 15 min
+
+1)
+
+2)
+
+Pour les candidats et les candidates ayant des connaissances limitées en allemand (enseignement dans la première langue depuis la dernière année du degré primaire ou ultérieurement), la
+durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
+
+67
+
+433.121.1
 
 Art. A7b-2 Conditions d’admission
 1
@@ -3485,18 +3722,6 @@ la première ou de la deuxième année d’une filière ECG dans la
 partie francophone du canton (art. 78 et 82)
 Art. A7c-1 Type d’examen et durée
 1
-1)
-
-2)
-
-Pour les candidats et les candidates ayant des connaissances limitées en allemand (enseignement dans la première langue depuis la dernière année du degré primaire ou ultérieurement), la
-durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
-
-433.121.1
-
-64
 
 N°
 
@@ -3532,6 +3757,20 @@ se fondent sur le plan d’études de l’école obligatoire jusqu’au premier 
 de la troisième année du degré secondaire I compris et tiennent compte des
 exigences du niveau B. Pour les candidats et les candidates qui ont terminé le
 degré secondaire I, les épreuves de l’examen portent sur l’ensemble du programme de la troisième année du degré secondaire I.
+1)
+
+2)
+
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la première langue depuis la dernière année du degré primaire ou ultérieurement) peuvent
+choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas la durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
+Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
+dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en allemand ou en anglais.
+
+433.121.1
+
+68
+
 2
 
 Les épreuves de l’examen d’admission en deuxième année d’une filière ECG
@@ -3546,37 +3785,16 @@ N°
 
 Discipline d’examen
 
+Examen écrit
+
+Examen oral
+
 1
 
 Première langue (fran- 240 min
 çais ou allemand)
 
-1)
-
-2)
-
-Examen écrit
-
-Examen oral
 15 min
-
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la première langue depuis la dernière année du degré primaire ou ultérieurement) peuvent
-choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas la durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
-Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
-dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en allemand ou en anglais.
-
-65
-
-433.121.1
-
-N°
-
-Discipline d’examen
-
-Examen écrit
-
-Examen oral
 
 2
 
@@ -3619,6 +3837,24 @@ ou latin)
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 11 sont réservées.
 
+1)
+
+2)
+3)
+4)
+5)
+
+Si l’épreuve orale dans les langues modernes a lieu de façon groupée, la durée de l’épreuve
+pour le groupe est fixée de telle manière que chaque candidat ou candidate dispose de 15 minutes.
+Si l’examen porte sur les arts visuels, l’épreuve écrite dure 240 minutes.
+Si l’épreuve orale est pratique, elle dure 20 minutes.
+Si l’examen porte sur les arts visuels, l’épreuve écrite dure 240 minutes.
+Si l’épreuve orale est pratique, elle dure 20 minutes.
+
+69
+
+433.121.1
+
 A9 Annexe 9: Disciplines d’examen, type d’examen et durée des
 épreuves pour les examens du certificat ECG (art. 93)
 A9.1 Partie germanophone du canton
@@ -3630,6 +3866,8 @@ Santé et Travail social
 1
 
 N°
+
+Domaine disciplinaire
 
 Discipline d’exa- Examen écrit
 men
@@ -3659,35 +3897,6 @@ Mathématiques
 120 min
 
 15 min
-
-1)
-
-2)
-3)
-4)
-5)
-
-Domaine disciplinaire
-
-Si l’épreuve orale dans les langues modernes a lieu de façon groupée, la durée de l’épreuve
-pour le groupe est fixée de telle manière que chaque candidat ou candidate dispose de 15 minutes.
-Si l’examen porte sur les arts visuels, l’épreuve écrite dure 240 minutes.
-Si l’épreuve orale est pratique, elle dure 20 minutes.
-Si l’examen porte sur les arts visuels, l’épreuve écrite dure 240 minutes.
-Si l’épreuve orale est pratique, elle dure 20 minutes.
-
-433.121.1
-
-66
-
-N°
-
-Domaine disciplinaire
-
-Discipline d’exa- Examen écrit
-men
-
-Examen oral
 
 4
 
@@ -3731,6 +3940,7 @@ Santé
 1
 
 N°
+1
 
 Domaine disciplinaire
 
@@ -3739,13 +3949,22 @@ men
 
 Examen oral
 
-1
-
 Français
+
+15 min
 
 240 min
 
-15 min
+433.121.1
+N°
+
+70
+Domaine disciplinaire
+
+Discipline d’exa- Examen écrit
+men
+
+Examen oral
 
 2
 
@@ -3789,14 +4008,12 @@ Domaine professionnel Santé
 
 15 min
 
-2
-
 Biologie humaine
 
-67
+2
+
 Art. A9-3
 
-433.121.1
 Examens du certificat ECG incluant le domaine professionnel Pédagogie et travail social
 
 1
@@ -3866,6 +4083,10 @@ cial
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 11 sont réservées.
 
+71
+
+433.121.1
+
 A10 Annexe 10: Disciplines d’examen, type d’examen et durée des
 épreuves pour les examens de maturité spécialisée orientation
 Pédagogie (art. 111)
@@ -3877,8 +4098,6 @@ N°
 Domaine disciplinaire / discipline d'examen
 
 1
-
-Branche
 
 Examen écrit
 
@@ -3911,21 +4130,11 @@ Mathématiques
 
 Sciences expérimentales
 
+Biologie
+
 -
 
 15 min
-
-Biologie
-
-433.121.1
-N°
-
-68
-Branche
-
-Examen écrit
-
-Examen oral
 
 5
 
@@ -3955,7 +4164,7 @@ Physique
 8
 2
 
-Domaine disciplinaire / discipline d'examen
+Branche
 
 Sciences sociales Histoire
 Géographie
@@ -3963,18 +4172,96 @@ Géographie
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 11 sont réservées.
 
-69
-
 433.121.1
+
+72
 
 Tableau des modifications par date de décision
 Décision
 16.06.2017
 06.03.2018
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
 
 Entrée en vigueur
 01.08.2017
 01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Elément
 
@@ -3984,16 +4271,299 @@ Référence ROB
 
 Texte législatif
 Art. 29 al. 1
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 10 al. 5
+Art. 13 al. 6
+Art. 19a
+Art. 24 al. 1
+Art. 24 al. 1, d
+Art. 26 al. 1
+Art. 26 al. 1, a
+Art. 26 al. 1, b
+Art. 26 al. 2
+Art. 49 al. 3
+Art. 50
+Art. 50 al. 1, g1
+Art. 50 al. 1, k
+Art. 50a
+Titre 2.2.5
+Art. 59a
+Art. 68 al. 6
+Art. 69 al. 1
+Art. 69 al. 1a
+Art. 69 al. 1b
+Art. 75 al. 1, a
+Art. 75 al. 1, b
+Art. 94 al. 1
+Art. 94 al. 1a
+Art. 94 al. 1b
+Art. 107 al. 2, b
+Art. 107 al. 3, b1
+Art. 107 al. 4
+Art. 110 al. 2
+Art. 110 al. 2a
+Art. 127 al. 1
+Art. 128 al. 1
+Art. 137 al. 1
+Titre T1
+Art. T1-1
+Art. A2-1 al. 1, a
 
 première version
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+titre modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
 modifié
 
 17-033
 18-033
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+
+73
+Décision
 
 433.121.1
 
-70
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+Entrée en vigueur
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+
+01.08.2019
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A2-1 al. 1, b
+Art. A2-1 al. 1, c
+Art. A2-1 al. 1, d
+Art. A2-2
+Art. A2-2 al. 1
+Art. A2-2 al. 2
+Art. A2-3
+Art. A2-3 al. 1, a
+Art. A2-3 al. 1, b
+Art. A2-3 al. 1, c
+Art. A2-3 al. 1, d
+Art. A2-3 al. 1, e
+Art. A2-3 al. 1, f
+Art. A2-3 al. 3
+Art. A2-3 al. 5
+Art. A2-4 al. 1
+Art. A2-4 al. 2
+Art. A3-1 al. 1, Tableau, "Examen
+oral"
+Art. A3-1 al. 1, Tableau, "2" / "Examen écrit"
+Art. A3-1 al. 1, Tableau, "3" / "Discipline d’examen"
+Art. A3-1 al. 1, Tableau, "4" / "Discipline d’examen"
+Art. A3-2 al. 1
+Art. A3-2 al. 2
+Art. A3-2 al. 3
+Art. A3-2 al. 4
+Art. A7b-1 al. 1,
+Tableau, "4" /
+"Examen écrit"
+
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+
+modifié
+
+19-045
+
+modifié
+
+19-045
+
+modifié
+
+19-045
+
+modifié
+introduit
+introduit
+introduit
+modifié
+
+19-045
+19-045
+19-045
+19-045
+19-045
+
+433.121.1
+
+74
 
 Tableau des modifications par disposition
 Elément
@@ -4001,14 +4571,131 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 10 al. 5
+Art. 13 al. 6
+Art. 19a
+Art. 24 al. 1
+Art. 24 al. 1, d
+Art. 26 al. 1
+Art. 26 al. 1, a
+Art. 26 al. 1, b
+Art. 26 al. 2
 Art. 29 al. 1
+Art. 49 al. 3
+Art. 50
+Art. 50 al. 1, g1
+Art. 50 al. 1, k
+Art. 50a
+Titre 2.2.5
+Art. 59a
+Art. 68 al. 6
+Art. 69 al. 1
+Art. 69 al. 1a
+Art. 69 al. 1b
+Art. 75 al. 1, a
+Art. 75 al. 1, b
+Art. 94 al. 1
+Art. 94 al. 1a
+Art. 94 al. 1b
+Art. 107 al. 2, b
+Art. 107 al. 3, b1
+Art. 107 al. 4
+Art. 110 al. 2
+Art. 110 al. 2a
+Art. 127 al. 1
+Art. 128 al. 1
+Art. 137 al. 1
+Titre T1
+Art. T1-1
+Art. A2-1 al. 1, a
 
 16.06.2017
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
 06.03.2018
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
 
 Entrée en vigueur
 01.08.2017
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Modification
 
@@ -4016,6 +4703,251 @@ Référence ROB
 
 première version
 modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+titre modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
 
 17-033
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
 18-033
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+
+75
+
+433.121.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+Entrée en vigueur
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Art. A2-1 al. 1, b
+Art. A2-1 al. 1, c
+Art. A2-1 al. 1, d
+Art. A2-2
+Art. A2-2 al. 1
+Art. A2-2 al. 2
+Art. A2-3
+Art. A2-3 al. 1, a
+Art. A2-3 al. 1, b
+Art. A2-3 al. 1, c
+Art. A2-3 al. 1, d
+Art. A2-3 al. 1, e
+Art. A2-3 al. 1, f
+Art. A2-3 al. 3
+Art. A2-3 al. 5
+Art. A2-4 al. 1
+Art. A2-4 al. 2
+Art. A3-1 al. 1, Tableau, "Examen
+oral"
+Art. A3-1 al. 1, Tableau, "2" / "Examen écrit"
+Art. A3-1 al. 1, Tableau, "3" / "Discipline d’examen"
+Art. A3-1 al. 1, Tableau, "4" / "Discipline d’examen"
+Art. A3-2 al. 1
+Art. A3-2 al. 2
+Art. A3-2 al. 3
+Art. A3-2 al. 4
+Art. A7b-1 al. 1,
+Tableau, "4" /
+"Examen écrit"
+
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+19-045
+
+26.06.2019
+
+01.08.2019
+
+modifié
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+modifié
+
+19-045
+
+26.06.2019
+
+01.08.2019
+
+modifié
+
+19-045
+
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+modifié
+introduit
+introduit
+introduit
+modifié
+
+19-045
+19-045
+19-045
+19-045
+19-045
