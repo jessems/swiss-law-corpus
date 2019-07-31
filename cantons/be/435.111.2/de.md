@@ -3,91 +3,66 @@ jurisdiction: "BE"
 number: "435.111.2"
 title: "Direktionsverordnung über den Lehrplan Berufsvorbereitendes Schuljahr"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/134382/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/253753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24071"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Direktionsverordnung über den Lehrplan Berufsvorbereitendes Schuljahr
 
-435.111.2
-
-Direktionsverordnung
-über den Lehrplan Berufsvorbereitendes Schuljahr
-vom 30.06.2017 (Stand 01.08.2017)
+vom 30.06.2017 (Stand 01.08.2019)
 
 Die Erziehungsdirektion des Kantons Bern,
-gestützt auf Artikel 12 des Gesetzes vom 14. Juni 2005 über die Berufsbildung,
-die Weiterbildung und die Berufsberatung (BerG) 1) und Artikel 35 Absatz 2 der
-Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung
-und die Berufsberatung (BerV)2),
+
+gestützt auf Artikel 12 des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG)[^1] und Artikel 35 Absatz 2 der Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)[^2],
+
 beschliesst:
-Art. 1
-1
-Der im Anhang 1 veröffentlichte Lehrplan Berufsvorbereitendes Schuljahr vom
-11. März 2015, einschliesslich der Änderungen vom 30. Juni 2017, regelt die
-verbindlichen Inhalte der Ausbildung und gilt für kantonale Bildungsanbieter.
 
-A1 Anhang 1
-Art. A1-1
-1
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom
-18. Januar 1993 (PuG)3) in der Bernischen Amtlichen Gesetzessammlung nur
-in der Form eines Verweises veröffentlicht.
+###### Art. 1
+
+<sup>1</sup> Der im Anhang 1 veröffentlichte Lehrplan Berufsvorbereitendes Schuljahr vom 11. März 2015, einschliesslich der Änderungen vom 30. Juni 2017, regelt die verbindlichen Inhalte der Ausbildung und gilt für kantonale Bildungsanbieter.
+
+# A1 Anhang 1 Lehrplan Berufsvorbereitendes Schuljahr \*
+
+###### Art. A1-1 Erstfassung \*
+
+<sup>1</sup> Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^3] in der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+
 Er ist auf Internet verfügbar unter:
-www.erz.be.ch → Berufsbildung → Brückenangebote → Das Berufsvorbereitende Schuljahr (BVS)
 
-Bern, 30. Juni 2017
+https://www.erz.be.ch > Berufsbildung > Brückenangebote. \*
 
-1)
+###### Art. A1-2 \* Änderung vom 11. Juni 2019
 
-Der Erziehungsdirektor: Pulver
+<sup>1</sup> Die Änderung vom 11. Juni 2019 des Anhangs 1 wird nur in der Form eines Verweises veröffentlicht.
 
-BSG 435.11
-BSG 435.111
-3)
-BSG 103.1
-* Änderungstabellen am Schluss des Erlasses
-17-035
-2)
+Sie ist auf Internet verfügbar unter:
 
-435.111.2
+https://www.erz.be.ch > Berufsbildung > Brückenangebote.
 
-2
+Bern, 30. Juni 2017 Der Erziehungsdirektor: Pulver
 
 Änderungstabelle - nach Beschluss
-Beschluss
-30.06.2017
 
-Inkrafttreten
-01.08.2017
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-17-035
-
-3
-
-435.111.2
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 30.06.2017 | 01.08.2017 | Erlass | Erstfassung | 17-035 |
+| 11.06.2019 | 01.08.2019 | Titel A1 | geändert | 19-040 |
+| 11.06.2019 | 01.08.2019 | Art. A1-1 | Titel geändert | 19-040 |
+| 11.06.2019 | 01.08.2019 | Art. A1-1 Abs. 1 | geändert | 19-040 |
+| 11.06.2019 | 01.08.2019 | Art. A1-2 | eingefügt | 19-040 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-30.06.2017
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.06.2017 | 01.08.2017 | Erstfassung | 17-035 |
+| Titel A1 | 11.06.2019 | 01.08.2019 | geändert | 19-040 |
+| Art. A1-1 | 11.06.2019 | 01.08.2019 | Titel geändert | 19-040 |
+| Art. A1-1 Abs. 1 | 11.06.2019 | 01.08.2019 | geändert | 19-040 |
+| Art. A1-2 | 11.06.2019 | 01.08.2019 | eingefügt | 19-040 |
 
-Inkrafttreten
-01.08.2017
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-17-035
+[^1]: BSG 435.11
+[^2]: BSG 435.111
+[^3]: BSG 103.1
