@@ -4,666 +4,306 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2017-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20170815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20170815-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20190801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-251-20190801-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance du DEFR
-concernant les dérogations à l’interdiction
-du travail de nuit et du dimanche pendant la
-formation professionnelle initiale
-
 822.115.4
 
-du 21 avril 2011 (Etat le 15 août 2017)
+Ordonnance du DEFR<br>concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale
 
-Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
-vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection des
-jeunes travailleurs2,
+du 21 avril 2011 (Etat le 1<sup>er</sup> août 2019)
+
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)*[^1]*,
+
+vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs[^2],
+
 arrête:
 
-Art. 1
+###### Art. 1 Exemption de l’obligation de requérir une autorisation
 
-Exemption de l’obligation de requérir une autorisation
+Les formations professionnelles initiales mentionnées dans les articles suivants bénéficient d’une dérogation à l’interdiction du travail de nuit ou du dimanche et sont exemptées à ce titre de l’obligation de requérir une autorisation pour autant que l’occupation concernée se situe dans les limites indiquées.
 
-Les formations professionnelles initiales mentionnées dans les articles suivants
-bénéficient d’une dérogation à l’interdiction du travail de nuit ou du dimanche et
-sont exemptées à ce titre de l’obligation de requérir une autorisation pour autant que
-l’occupation concernée se situe dans les limites indiquées.
-Art. 2
+###### Art. 2 Hôtellerie-restauration et économie domestique
 
-Hôtellerie-restauration et économie domestique
+<sup>1</sup>
 
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-a.
+- a. gestionnaire en intendance CFC;
+- b. employée en intendance AFP/employé en intendance AFP;
+- c. employée en hôtellerie AFP/employé en hôtellerie AFP;
+- d. spécialiste en hôtellerie CFC;
+- e. employée en restauration AFP/employé en restauration AFP;
+- f. spécialiste en restauration CFC;
+- g. cuisinière CFC/cuisinier CFC;
+- h. employée de cuisine AFP/employé de cuisine AFP;
+- i.[^3] employée de commerce CFC/employé de commerce CFC (formation initiale de base et formation initiale élargie) dans la branche de formation et d’examen hôtellerie-gastronomie-tourisme;
+- j.[^4] spécialiste en restauration de système CFC;
+- k.[^5] spécialiste en communication hôtelière CFC.
 
-gestionnaire en intendance CFC;
+<sup>2</sup>
 
-b.
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation âgées d’au moins 16 ans révolus:
 
-employée en intendance AFP/employé en intendance AFP;
+- a. les personnes en formation sont autorisées à travailler jusqu’à 23 heures et, dix nuits par an, jusqu’à 1 heure au maximum;
+- b. elles sont autorisées à travailler jusqu’à 20 heures les veilles de cours donnés par l’école professionnelle et les veilles de cours interentreprises.
 
-c.
+<sup>3</sup>
 
-employée en hôtellerie AFP/employé en hôtellerie AFP;
+Les dispositions suivantes s’appliquent à l’occupation le dimanche de personnes en formation âgées d’au moins 16 ans révolus:
 
-d.
+- a. outre les dimanches de périodes de vacances, au moins douze dimanches par an doivent être libres. Dans les entreprises dont l’activité est saisonnière, ces dimanches peuvent être répartis de manière irrégulière sur l’année;
+- b. les entreprises qui ferment deux jours par semaine doivent accorder, outre les dimanches de périodes de vacances, au moins un dimanche de congé par trimestre. Si un jour de cours à l’école professionnelle ou de cours interentreprises tombe sur un des deux jours de fermeture hebdomadaire, l’entreprise doit accorder, outre les dimanches de périodes de vacances, au moins douze dimanches de congé par an.
 
-spécialiste en hôtellerie CFC;
+###### Art. 3 Boulangerie, pâtisserie et confiserie
 
-e.
+<sup>1</sup>
 
-employée en restauration AFP/employé en restauration AFP;
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-f.
+- a. boulangère-pâtissière-confiseuse CFC/boulanger-pâtissier-confiseur CFC;
+- b. boulangère-pâtissière-confiseuse AFP/boulanger-pâtissier-confiseur AFP.
 
-spécialiste en restauration CFC;
+<sup>2</sup>
 
-g.
+Les personnes en formation sont autorisées à travailler la nuit dans les limites ci‑dessous:
 
-cuisinière CFC/cuisinier CFC;
+- a. dès 16 ans révolus: au maximum cinq nuits par semaine à partir de 4 heures (à partir de 3 heures les veilles de dimanches et de jours fériés);
+- b. dès 17 ans révolus: au maximum cinq nuits par semaine à partir de 3 heures (à partir de 2 heures les veilles de dimanches et de jours fériés).
 
-h.
+<sup>3</sup>
 
-employée de cuisine AFP/employé de cuisine AFP;
+Les personnes en formation sont autorisées à travailler le dimanche dans les limites ci-dessous:
 
-i.3
+- a. dès 16 ans révolus: au maximum un dimanche par mois;
+- b. dès 17 ans révolus: au maximum deux dimanches par mois.
 
-employée de commerce CFC/employé de commerce CFC (formation initiale
-de base et formation initiale élargie) dans la branche de formation et
-d’examen hôtellerie-gastronomie-tourisme;
+###### Art. 4 Commerce de détail dans la boulangerie, la pâtisserie et la confiserie
 
-RO 2011 1661
-1
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
-2
-RS 822.115
-3
-Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le
-1er mai 2013 (RO 2013 1057).
+<sup>1</sup>
 
-1
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-822.115.4
-j.4
+- a. gestionnaire du commerce de détail CFC dans la branche de formation et d’examen boulangerie/pâtisserie/confiserie;
+- b. assistante du commerce de détail AFP/assistant du commerce de détail AFP dans la branche de formation et d’examen boulangerie/pâtisserie/confiserie.
 
-Protection des travailleurs
+<sup>2</sup>
 
-spécialiste en restauration de système CFC;
+Les personnes en formation sont autorisées à travailler le dimanche dans les limites ci-dessous:
 
-k.5 spécialiste en communication hôtelière CFC.
-2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
+- a. dès 16 ans révolus: au maximum un dimanche par mois;
+- b. dès 17 ans révolus: au maximum deux dimanches par mois.
 
-formation âgées d’au moins 16 ans révolus:
-a.
+###### Art. 5 Branche de la technologie laitière[^6]
 
-les personnes en formation sont autorisées à travailler jusqu’à 23 heures et,
-dix nuits par an, jusqu’à 1 heure au maximum;
+<sup>1</sup>
 
-b.
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-elles sont autorisées à travailler jusqu’à 20 heures les veilles de cours donnés
-par l’école professionnelle et les veilles de cours interentreprises.
+- a.[^7] technologue du lait CFC;
+- b. employée en industrie laitière AFP/employé en industrie laitière AFP.
 
-3 Les dispositions suivantes s’appliquent à l’occupation le dimanche de personnes en
+<sup>2</sup>
 
-formation âgées d’au moins 16 ans révolus:
-a.
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation âgées d’au moins 17 ans révolus:
 
-outre les dimanches de périodes de vacances, au moins douze dimanches par
-an doivent être libres. Dans les entreprises dont l’activité est saisonnière, ces
-dimanches peuvent être répartis de manière irrégulière sur l’année;
+- a. les personnes en formation sont autorisées à travailler au maximum cinq nuits par semaine à partir de 3 heures et au maximum 48 nuits par an;
+- b. une période de travail de nuit peut durer quatre semaines consécutives au maximum;
+- c. une période de travail de nuit doit être suivie d’une période de travail de jour d’une durée au moins égale.
 
-b.
+<sup>3</sup>
 
-les entreprises qui ferment deux jours par semaine doivent accorder, outre
-les dimanches de périodes de vacances, au moins un dimanche de congé par
-trimestre. Si un jour de cours à l’école professionnelle ou de cours interentreprises tombe sur un des deux jours de fermeture hebdomadaire, l’entreprise doit accorder, outre les dimanches de périodes de vacances, au moins
-douze dimanches de congé par an.
+Les dispositions suivantes s’appliquent à l’occupation le dimanche de personnes en formation:
 
-Art. 3
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum un dimanche par mois et au maximum six dimanches par an;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum deux dimanches par mois et au maximum douze dimanches par an.[^8]
 
-Boulangerie, pâtisserie et confiserie
+###### Art. 6 Branche de la technologie des denrées alimentaires
 
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
+<sup>1</sup>
 
-a.
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-boulangère-pâtissière-confiseuse CFC/boulanger-pâtissier-confiseur CFC;
+- a.[^9] technologue en denrées alimentaires CFC;
+- b. praticienne en denrées alimentaires AFP/praticien en denrées alimentaires AFP.
 
-b.
+<sup>2</sup>
 
-boulangère-pâtissière-confiseuse AFP/boulanger-pâtissier-confiseur AFP.
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans le domaine spécifique produits de boulangerie:[^10]
 
-2 Les personnes en formation sont autorisées à travailler la nuit dans les limites
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 90 nuits par an, dont 25 nuits jusqu’à 1 heure et 25 nuits à partir de 3 heures;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 100 nuits par an, dont 25 nuits jusqu’à 1 heure et 25 nuits à partir de 3 heures;
+- c. une période de travail de nuit peut durer six semaines consécutives au maximum;
+- d. une période de travail de nuit doit être suivie d’une période de travail de jour d’une durée au moins égale.
 
-ci-dessous:
-a.
+<sup>3</sup>
 
-dès 16 ans révolus: au maximum cinq nuits par semaine à partir de 4 heures
-(à partir de 3 heures les veilles de dimanches et de jours fériés);
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans les autres domaines spécifiques:[^11]
 
-b.
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 50 nuits par an, dont douze nuits jusqu’à 1 heure et douze nuits à partir de 3 heures;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 60 nuits par an, dont quinze nuits jusqu’à 1 heure et quinze nuits à partir de 3 heures;
+- c. une période de travail de nuit peut durer six semaines consécutives au maximum;
+- d. une période de travail de nuit doit être suivie d’une période de travail de jour d’une durée au moins égale.
 
-dès 17 ans révolus: au maximum cinq nuits par semaine à partir de 3 heures
-(à partir de 2 heures les veilles de dimanches et de jours fériés).
+###### Art. 7 Domaine des installations de production et d’emballage
 
-3 Les personnes en formation sont autorisées à travailler le dimanche dans les limites
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans la formation professionnelle initiale d’opératrice de machines automatisées CFC/opérateur de machines automatisées CFC:
 
-ci-dessous:
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 30 nuits par an;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 50 nuits par an;
+- c. une semaine de travail de nuit doit être suivie d’au moins une semaine de travail de jour.
 
-4
-5
+###### Art. 8 Branche de la boucherie-charcuterie
 
-2
+<sup>1</sup>
 
-a.
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-dès 16 ans révolus: au maximum un dimanche par mois;
+- a. bouchère-charcutière CFC/boucher-charcutier CFC;
+- b. assistante en boucherie et charcuterie AFP/assistant en boucherie et charcuterie AFP.
 
-b.
+<sup>2</sup> Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum deux nuits par semaine jusqu’à 23 heures ou à partir de 4 heures.
 
-dès 17 ans révolus: au maximum deux dimanches par mois.
+###### Art. 9 Garde d’animaux et soins aux animaux
 
-Introduite par le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le
-1er mai 2013 (RO 2013 1057).
-Introduite par le ch. I de l’O du DEFR du 19 juil. 2017, en vigueur depuis le 15 août 2017
-(RO 2017 3821).
+<sup>1</sup>
 
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale. O du DEFR
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-Art. 4
+- a. professionnelle du cheval CFC/professionnel du cheval CFC (soins aux chevaux, monte classique, chevaux d’allures, sport de course, monte western);
+- b. gardienne de cheval AFP/gardien de cheval AFP;
+- c. gardienne d’animaux CFC/gardien d’animaux CFC.
 
-822.115.4
+<sup>2</sup> Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum un dimanche sur deux et au maximum la moitié des jours fériés de l’année assimilés à un dimanche.
 
-Commerce de détail dans la boulangerie, la pâtisserie et la confiserie
+###### Art. 10 Secteur de la santé
 
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
+<sup>1</sup>
 
-a.
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-gestionnaire du commerce de détail CFC dans la branche de formation et
-d’examen boulangerie/pâtisserie/confiserie;
+- a. assistante en soins et santé communautaire CFC/assistant en soins et santé communautaire CFC;
+- b. assistante socio-éducative CFC/assistant socio-éducatif CFC;
+- c.[^12] ...
+- d. assistante médicale CFC/assistant médical CFC;
+- e. assistante en médecine vétérinaire CFC/assistant en médecine vétérinaire CFC;
+- f.[^13] aide en soins et accompagnement AFP.
 
-b.
+<sup>2</sup> Les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix nuits par an.
 
-assistante du commerce de détail AFP/assistant du commerce de détail AFP
-dans la branche de formation et d’examen boulangerie/pâtisserie/confiserie.
+<sup>3</sup> Les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum un dimanche ou jour férié assimilé à un dimanche par mois, mais au maximum deux jours fériés autres que des dimanches par an.
 
-2 Les personnes en formation sont autorisées à travailler le dimanche dans les limites
+###### Art. 11[^14] Construction de voies ferrées
 
-ci-dessous:
-a.
+<sup>1</sup>
 
-dès 16 ans révolus: au maximum un dimanche par mois;
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-b.
+- a. constructrice de voies ferrées CFC/constructeur de voies ferrées CFC (champ professionnel construction de voies de communication);
+- b. assistante-constructrice de voies ferrées AFP/assistant-constructeur de voies ferrées AFP (champ professionnel construction de voies de communication).
 
-dès 17 ans révolus: au maximum deux dimanches par mois.
+<sup>2</sup>
 
-Art. 5
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation:
 
-Branche de la technologie laitière industrielle
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum six nuits par semaine, au maximum quinze nuits en l’espace de deux mois et au maximum 40 nuits par an;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum six nuits par semaine, au maximum quinze nuits en l’espace de deux mois et au maximum 60 nuits par an;
+- c. une semaine comportant du travail de nuit doit être suivie d’au moins une semaine sans travail de nuit.
 
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
+###### Art. 11a[^15] Électricité de réseau
 
-a.
+<sup>1</sup>
 
-technologue en industrie laitière CFC;
+Les dispositions suivantes s’appliquent aux personnes en formation dans la formation professionnelle initiale d’électricienne de réseau CFC/électricien de réseau CFC dans le domaine spécifique de l’énergie et dans celui des télécommunications:
 
-b.
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum quatre nuits par semaine, au maximum six nuits en l’espace de deux mois et au maximum 18 nuits par an;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum quatre nuits par semaine, au maximum huit nuits en l’espace de deux mois et au maximum 24 nuits par an;
+- c. une semaine comportant du travail de nuit doit être suivie d’au moins une semaine sans travail de nuit.
 
-employée en industrie laitière AFP/employé en industrie laitière AFP.
+<sup>2</sup>
 
-2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
+Les dispositions suivantes s’appliquent aux personnes en formation dans la formation professionnelle initiale d’électricienne de réseau CFC/électricien de réseau CFC dans le domaine spécifique des lignes de contact:
 
-formation âgées d’au moins 17 ans révolus:
-a.
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum quatre nuits par semaine, au maximum quinze nuits en l’espace de deux mois et au maximum 40 nuits par an;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum quatre nuits par semaine, au maximum quinze nuits en l’espace de deux mois et au maximum 52 nuits par an;
+- c. une semaine comportant du travail de nuit doit être suivie d’au moins une semaine sans travail de nuit.
 
-les personnes en formation sont autorisées à travailler au maximum cinq
-nuits par semaine à partir de 3 heures et au maximum 48 nuits par an;
+###### Art. 11b[^16] Transports publics
 
-b.
+<sup>1</sup>
 
-une période de travail de nuit peut durer quatre semaines consécutives au
-maximum;
+Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-c.
+- a. agente de transports publics CFC/agent de transports publics CFC;
+- b. employée de commerce CFC/employé de commerce CFC (formation initiale de base et formation initiale élargie) dans la branche de formation et d’examen des transports publics, dans les domaines du conseil et de la vente.
 
-une période de travail de nuit doit être suivie d’une période de travail de jour
-d’une durée au moins égale.
+<sup>2</sup>
 
-Art. 6
+Les personnes en formation visées à l’al. 1, let. a, peuvent travailler la nuit comme suit, dès l’âge de 16 ans révolus:
 
-Branche de la technologie des denrées alimentaires
+- a. au maximum deux nuits par mois à partir de 4 h 30 et au maximum huit nuits par an à partir de 4 h 30, et
+- b. au maximum quatre nuits par mois et au maximum 32 nuits par an, dont au maximum trois nuits par mois jusqu’à 24 heures et au maximum une nuit par mois jusqu’à 2 heures.
 
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
+<sup>3</sup>
 
-a.6 technologue en denrées alimentaires CFC;
-b.
+Les personnes en formation visées à l’al. 1 peuvent travailler comme suit le dimanche et les jours fériés assimilés à un dimanche:
 
-praticienne en denrées alimentaires AFP/praticien en denrées alimentaires
-AFP.
+- a. dès 16 ans révolus: au maximum quatre dimanches ou jours fériés par an;
+- b. dès 17 ans révolus: au maximum deux dimanches ou jours fériés par mois et au maximum douze dimanches ou jours fériés par an, dont au maximum deux jours fériés par an autres que des dimanches.
 
-2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
+###### Art. 11c[^17] Logistique
 
-formation dans le domaine spécifique produits de boulangerie:7
-a.
+<sup>1</sup>
 
-6
-7
+Les personnes en formation dans les formations professionnelles initiales suivantes sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix nuits par an dès l’âge de 16 ans révolus:
 
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum 90 nuits par
-an, dont 25 nuits jusqu’à 1 heure et 25 nuits à partir de 3 heures;
-Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le
-1er mai 2013 (RO 2013 1057).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le
-1er mai 2013 (RO 2013 1057).
+- a. logisticienne CFC/logisticien CFC avec orientation distribution et stockage;
+- b. logisticienne AFP/logisticien AFP.
 
-3
+<sup>2</sup> Les personnes en formation qui suivent une formation professionnelle initiale de logisticienne CFC/logisticien CFC avec orientation transport sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix nuits par an dès l’âge de 17 ans révolus.
 
-822.115.4
+###### Art. 12 Technique de la scène
 
-Protection des travailleurs
+<sup>1</sup>
 
-b.
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans la formation professionnelle initiale de techniscéniste CFC:
 
-les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum 100 nuits par
-an, dont 25 nuits jusqu’à 1 heure et 25 nuits à partir de 3 heures;
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum dix nuits par an;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 30 nuits par an;
+- c. une semaine comportant du travail de nuit doit être suivie d’au moins une semaine sans travail de nuit.
 
-c.
+<sup>2</sup>
 
-une période de travail de nuit peut durer six semaines consécutives au
-maximum;
+Les dispositions suivantes s’appliquent à l’occupation de personnes en formation le dimanche et les jours fériés assimilés à un dimanche:
 
-d.
+- a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum un dimanche ou jour férié par mois, mais au maximum deux jours fériés autres que des dimanches par an;
+- b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum deux dimanches ou jours fériés par mois, mais au maximum deux jours fériés autres que des dimanches par an.
 
-une période de travail de nuit doit être suivie d’une période de travail de jour
-d’une durée au moins égale.
+###### Art. 13 Abrogation du droit en vigueur
 
-3 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
+L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale[^18] est abrogée.
 
-formation dans les autres domaines spécifiques:8
-a.
-
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum 50 nuits par
-an, dont douze nuits jusqu’à 1 heure et douze nuits à partir de 3 heures;
-
-b.
-
-les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum 60 nuits par
-an, dont quinze nuits jusqu’à 1 heure et quinze nuits à partir de 3 heures;
-
-c.
-
-une période de travail de nuit peut durer six semaines consécutives au
-maximum;
-
-d.
-
-une période de travail de nuit doit être suivie d’une période de travail de jour
-d’une durée au moins égale.
-
-Art. 7
-
-Domaine des installations de production et d’emballage
-
-Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans la formation professionnelle initiale d’opératrice de machines automatisées
-CFC/opérateur de machines automatisées CFC:
-a.
-
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum 30 nuits par
-an;
-
-b.
-
-les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum 50 nuits par
-an;
-
-c.
-
-une semaine de travail de nuit doit être suivie d’au moins une semaine de
-travail de jour.
-
-Art. 8
-
-Branche de la boucherie-charcuterie
-
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
-
-8
-
-4
-
-a.
-
-bouchère-charcutière CFC/boucher-charcutier CFC;
-
-b.
-
-assistante en boucherie et charcuterie AFP/assistant en boucherie et charcuterie AFP.
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le
-1er mai 2013 (RO 2013 1057).
-
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale. O du DEFR
-
-822.115.4
-
-2 Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-
-travailler au maximum deux nuits par semaine jusqu’à 23 heures ou à partir de
-4 heures.
-Art. 9
-
-Garde d’animaux et soins aux animaux
-
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
-
-a.
-
-professionnelle du cheval CFC/professionnel du cheval CFC (soins aux chevaux, monte classique, chevaux d’allures, sport de course, monte western);
-
-b.
-
-gardienne de cheval AFP/gardien de cheval AFP;
-
-c.
-
-gardienne d’animaux CFC/gardien d’animaux CFC.
-
-2 Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-
-travailler au maximum un dimanche sur deux et au maximum la moitié des jours
-fériés de l’année assimilés à un dimanche.
-Art. 10
-
-Secteur de la santé
-
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
-
-a.
-
-assistante en soins et santé communautaire CFC/assistant en soins et santé
-communautaire CFC;
-
-b.
-
-assistante socio-éducative CFC/assistant socio-éducatif CFC;
-
-c.9 …
-d.
-
-assistante médicale CFC/assistant médical CFC;
-
-e.
-
-assistante en médecine vétérinaire CFC/assistant en médecine vétérinaire
-CFC;
-
-f.10 aide en soins et accompagnement AFP.
-2 Les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-
-travailler au maximum deux nuits par semaine et au maximum dix nuits par an.
-3 Les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-
-travailler au maximum un dimanche ou jour férié assimilé à un dimanche par mois,
-mais au maximum deux jours fériés autres que des dimanches par an.
-Art. 1111
-
-Construction de voies ferrées
-
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
-
-9
-10
-11
-
-Abrogée par le ch. I de l’O du DEFR du 26 mars 2013, avec effet au 1er mai 2013
-(RO 2013 1057).
-Introduit par le ch. I de l’O du DEFR du 3 fév. 2012, en vigueur depuis le 1er avr. 2012
-(RO 2012 927)
-Nouvelle teneur selon le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le
-1er mai 2015 (RO 2015 1087).
-
-5
-
-822.115.4
-
-Protection des travailleurs
-
-a.
-
-constructrice de voies ferrées CFC/constructeur de voies ferrées CFC
-(champ professionnel construction de voies de communication);
-
-b.
-
-assistante-constructrice de voies ferrées AFP/assistant-constructeur de voies
-ferrées AFP (champ professionnel construction de voies de communication).
-
-2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
-
-formation:
-a.
-
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum six nuits par semaine, au maximum quinze nuits en
-l’espace de deux mois et au maximum 40 nuits par an;
-
-b.
-
-les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-travailler au maximum six nuits par semaine, au maximum quinze nuits en
-l’espace de deux mois et au maximum 60 nuits par an;
-
-c.
-
-une semaine comportant du travail de nuit doit être suivie d’au moins une
-semaine sans travail de nuit.
-
-Art. 11a12
-
-Electricité de réseau
-
-1 Les dispositions suivantes s’appliquent aux personnes en formation dans la forma-
-
-tion professionnelle initiale d’électricienne de réseau CFC/électricien de réseau CFC
-dans le domaine spécifique de l’énergie et dans celui des télécommunications:
-a.
-
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum quatre nuits par semaine, au maximum six nuits en
-l’espace de deux mois et au maximum 18 nuits par an;
-
-b.
-
-les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-travailler au maximum quatre nuits par semaine, au maximum huit nuits en
-l’espace de deux mois et au maximum 24 nuits par an;
-
-c.
-
-une semaine comportant du travail de nuit doit être suivie d’au moins une
-semaine sans travail de nuit.
-
-2 Les dispositions suivantes s’appliquent aux personnes en formation dans la forma-
-
-tion professionnelle initiale d’électricienne de réseau CFC/électricien de réseau CFC
-dans le domaine spécifique des lignes de contact:
-
-12
-
-6
-
-a.
-
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum quatre nuits par semaine, au maximum quinze nuits
-en l’espace de deux mois et au maximum 40 nuits par an;
-
-b.
-
-les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-travailler au maximum quatre nuits par semaine, au maximum quinze nuits
-en l’espace de deux mois et au maximum 52 nuits par an;
-
-c.
-
-une semaine comportant du travail de nuit doit être suivie d’au moins une
-semaine sans travail de nuit.
-
-Introduit par le ch. I de l’O du DEFR du 29 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3859).
-
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale. O du DEFR
-
-Art. 11b13
-
-822.115.4
-
-Transports publics
-
-1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
-
-a.
-
-agente de transports publics CFC/agent de transports publics CFC;
-
-b.
-
-employée de commerce CFC/employé de commerce CFC (formation initiale
-de base et formation initiale élargie) dans la branche de formation et d’examen des transports publics, dans les domaines du conseil et de la vente.
-
-2 Les personnes en formation visées à l’al. 1, let. a, peuvent travailler la nuit comme
-
-suit, dès l’âge de 16 ans révolus:
-a.
-
-au maximum deux nuits par mois à partir de 4 h 30 et au maximum huit
-nuits par an à partir de 4 h 30; et
-
-b.
-
-au maximum quatre nuits par mois et au maximum 32 nuits par an, dont au
-maximum trois nuits par mois jusqu’à 24 heures et au maximum une nuit par
-mois jusqu’à 2 heures.
-
-3 Les
-
-personnes en formation visées à l’al. 1 peuvent travailler comme suit le
-dimanche et les jours fériés assimilés à un dimanche:
-a.
-
-dès 16 ans révolus: au maximum quatre dimanches ou jours fériés par an;
-
-b.
-
-dès 17 ans révolus: au maximum deux dimanches ou jours fériés par mois et
-au maximum douze dimanches ou jours fériés par an, dont au maximum
-deux jours fériés par an autres que des dimanches.
-
-Art. 11c14
-
-Logistique
-
-1 Les personnes en formation dans les formations professionnelles initiales suivantes
-
-sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix
-nuits par an dès l’âge de 16 ans révolus:
-a.
-
-logisticienne CFC/logisticien CFC avec orientation distribution et stockage;
-
-b.
-
-logisticienne AFP/logisticien AFP.
-
-2 Les personnes en formation qui suivent une formation professionnelle initiale de
-
-logisticienne CFC/logisticien CFC avec orientation transport sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix nuits par an dès
-l’âge de 17 ans révolus.
-Art. 12
-
-Technique de la scène
-
-1 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
-
-formation dans la formation professionnelle initiale de techniscéniste CFC:
-
-13
-14
-
-Introduit par le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le 1er mai 2015
-(RO 2015 1087).
-Introduit par le ch. I de l’O du DEFR du 2 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1411).
-
-7
-
-822.115.4
-
-Protection des travailleurs
-
-a.
-
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum dix nuits par
-an;
-
-b.
-
-les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum 30 nuits par
-an;
-
-c.
-
-une semaine comportant du travail de nuit doit être suivie d’au moins une
-semaine sans travail de nuit.
-
-2 Les dispositions suivantes s’appliquent à l’occupation de personnes en formation le
-
-dimanche et les jours fériés assimilés à un dimanche:
-a.
-
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum un dimanche ou jour férié par mois, mais au maximum deux jours fériés autres que des dimanches par an;
-
-b.
-
-les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
-travailler au maximum deux dimanches ou jours fériés par mois, mais au
-maximum deux jours fériés autres que des dimanches par an.
-
-Art. 13
-
-Abrogation du droit en vigueur
-
-L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction
-du travail de nuit et du dimanche pendant la formation professionnelle initiale15 est
-abrogée.
-Art. 14
-
-Entrée en vigueur
+###### Art. 14 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
-15
-
-8
-
-[RO 2008 2473, 2009 1613, 2010 533 1507]
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^2]: RS 822.115
+[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
+[^4]: Introduite par le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
+[^5]: Introduite par le ch. I de l’O du DEFR du 19 juil. 2017, en vigueur depuis le 15 août 2017 (RO 2017 3821).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DEFR du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2089).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DEFR du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2089).
+[^8]: Introduit par le ch. I de l’O du DEFR du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2089).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
+[^12]: Abrogée par le ch. I de l’O du DEFR du 26 mars 2013, avec effet au 1er mai 2013 (RO 2013 1057).
+[^13]: Introduit par le ch. I de l’O du DEFR du 3 fév. 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 927)
+[^14]: Nouvelle teneur selon le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1087).
+[^15]: Introduit par le ch. I de l’O du DEFR du 29 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3859).
+[^16]: Introduit par le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1087).
+[^17]: Introduit par le ch. I de l’O du DEFR du 2 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1411).
+[^18]: [RO 2008 2473, 2009 1613, 2010 533 1507]
