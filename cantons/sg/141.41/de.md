@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/79391/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/79392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Juni 2019)
+vom 4. Januar 2011 (Stand 1. August 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -213,6 +213,8 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 5
@@ -222,8 +224,6 @@ Anhang 5
 Anhang 6
 Anhang 6
 Anhang 6
-Anhang 7
-Anhang 7
 
 Änderungstyp
 Grunderlass
@@ -301,8 +301,8 @@ Vollzugsbeginn
 2018-001
 2018-001
 2014-020
-2015-041
 2015-042
+2015-041
 2016-001
 2017-023
 2017-046
@@ -317,6 +317,8 @@ Vollzugsbeginn
 2019-002
 2019-020
 2019-036
+2019-048
+2019-047
 2015-020
 2018-001
 2015-019
@@ -326,8 +328,6 @@ Vollzugsbeginn
 2017-033
 2017-046
 2018-001
-2013-016
-2016-055
 
 05.12.2017
 05.12.2017
@@ -348,6 +348,8 @@ Vollzugsbeginn
 30.10.2018
 11.12.2018
 16.04.2019
+18.06.2019
+18.06.2019
 03.02.2015
 05.12.2017
 27.01.2015
@@ -357,8 +359,6 @@ Vollzugsbeginn
 16.05.2017
 27.06.2017
 05.12.2017
-08.10.2013
-17.05.2016
 
 01.01.2018
 01.01.2018
@@ -379,6 +379,8 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.06.2019
+01.08.2019
+01.08.2019
 01.01.2015
 01.01.2018
 01.01.2015
@@ -388,13 +390,13 @@ Vollzugsbeginn
 01.07.2017
 01.10.2017
 01.01.2018
-01.11.2013
-01.06.2016
 
 5
 
 141.41
 Bestimmung
+Anhang 7
+Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
@@ -407,8 +409,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2013-016
+2016-055
 2017-008
 2018-001
 2019-036
@@ -416,6 +422,8 @@ nGS-Fundstelle
 2018-001
 
 Erlassdatum
+08.10.2013
+17.05.2016
 22.11.2016
 05.12.2017
 16.04.2019
@@ -423,6 +431,8 @@ Erlassdatum
 05.12.2017
 
 Vollzugsbeginn
+01.11.2013
+01.06.2016
 01.01.2017
 01.01.2018
 01.06.2019
@@ -460,8 +470,6 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -586,23 +594,15 @@ Art. 6
 
 05.12.2017
 05.12.2017
-05.12.2017
-05.12.2017
 
-01.01.2018
-01.01.2018
 01.01.2018
 01.01.2018
 
 Art. 6, Abs. 1
 Art. 6a
-Anhang 2
-Anhang 3
 
 6
 
-2018-001
-2018-001
 2018-001
 2018-001
 2018-001
@@ -617,13 +617,19 @@ Erlassdatum
 05.12.2017
 05.12.2017
 05.12.2017
+05.12.2017
+05.12.2017
 19.06.2018
 30.10.2018
 11.12.2018
 16.04.2019
 16.04.2019
+18.06.2019
+18.06.2019
 
 Vollzugsbeginn
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -635,8 +641,12 @@ Vollzugsbeginn
 01.01.2019
 01.06.2019
 01.06.2019
+01.08.2019
+01.08.2019
 
 Bestimmung
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 4
 Anhang 5
@@ -648,6 +658,8 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 7
+Anhang 3
+Anhang 3
 
 Änderungstyp
 Inhalt geändert
@@ -661,8 +673,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-001
+2018-001
 2018-017
 2018-001
 2018-001
@@ -674,6 +692,8 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
+2019-048
+2019-047
 
 7
 
@@ -3583,30 +3603,121 @@ Archäologie
 
 DI.B.05.0328
 
+…
+
+…
+
+…
+
+…
+
+DI.B.05.0429
+
 Amt für Kultur
 
-Vereinbarungen
-über die Beteiligung
-der Gemeinden
-an den Kosten für
-die Sicherung und
-Untersuchung
-von archäologischen
-Denkmälern
+Massnahmen
+und Entscheide
+betreffend
+archäologische
+Funde
+
+Art. 22, Art. 23
+und Art. 24 des
+Kulturerbegesetzes
 
 Leiterin oder Leiter
-Amt für Kultur
-
-Art. 10 Bst. d
-der Verordnung
-zum Planungsund Baugesetz
+der Abteilung
+Archäologie
 
 24 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
 25 SR 211.412.41.
 26 sGS 914.1.
 27	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
 vom 19. Juni 2018, nGS 2018-052.
-28	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+28	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048.
+29	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048.
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+DI.B.05.0530
+
+Amt für Kultur
+
+Massnahmen
+und Entscheide
+betreffend
+archäologische
+Denkmäler und
+Fundstellen
+
+Art. 27 und 28 des
+Kulturerbegesetzes
+
+Leiterin oder Leiter
+der Abteilung
+Archäologie
+
+DI.B.05.0630
+
+Amt für Kultur
+
+Massnahmen
+und Entscheide
+betreffend bewegliches und immaterielles Kulturerbe
+
+Art. 8 Abs. 2–4
+sowie Art. 15 des
+Kulturerbegesetzes,
+Art. 4 Abs. 2,
+Art. 17 Abs. 2,
+Art. 18 Abs. 3,
+Art. 20–26 der
+Kulturerbeverordnung
+
+Leiterin oder Leiter
+oder Fachperson
+Kulturerbe
+
+DI.B.05.0731
+
+Amt für Kultur
+
+Massnahmen
+und Entscheide
+betreffend
+Kantonsbeiträge
+
+Art. 13 Abs. 3,
+Art. 15, Art. 16,
+Art. 17, Art. 20,
+Art. 21, Art. 22
+und Art. 23 der
+Kulturförderungsverordnung
+
+Leiterin oder Leiter
+oder Fachperson
+Kulturförderung
+
+30	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048.
+31	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
+2019-047.
 
 141.41
 Anhang
