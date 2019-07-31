@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/134067/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/188237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Regionales Schulabkommen über die gegenseitige Aufnahme von
 Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
-vom 23.11.2007 (Stand 01.08.2018)
+vom 23.11.2007 (Stand 01.08.2019)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
@@ -325,33 +325,33 @@ gleicher Weise bleibt der Anspruch auf Gleichstellung erhalten.
 A1 Anhang 1: Kantonsbeiträge (Art. 7 RSA 2009)
 Art. A1-1
 
-Beitragsstufe 7.1: Vorschulstufe
+Beitragsstufe 7.1: Volksschule *
 
 1
 
 Schulstufen, -typen und Ausbildungsgänge
 
-Kantonsbeiträge pro Schujahr in CHF1)
+Kantonsbeiträge pro Schujahr / pro Semester in CHF1) *
 
-Kindergärten
+Kindergarten (inkl. Basisstufe) *
 
-7200
+10'100 / 5'050 *
 
 Art. A1-2 Beitragsstufe 7.2: Volksschule
 1
-7.2.1 Primarstufe
+7.2.1 Primarstufe (inkl. Basisstufe) *
 Schulstufen, -typen und Ausbildungsgänge
 
-Kantonsbeiträge pro Schujahr in CHF2)
+Kantonsbeiträge pro Schujahr / pro Semester in CHF2) *
 
 Regelklassen
 
-10'300
+13'600 / 6'800 *
 
 Angebote für besondere Klassen (Zuschlag
-50% zum Regeltarif)3)
+50% zum Regeltarif)3) *
 
-15'400
+20'400 / 10'200 *
 
 1)
 2)
@@ -367,77 +367,75 @@ Zuschlag 50%; für Angebote mit heilpädagogischem Zusatzangebot (z.B. Kleinklas
 
 Schulstufen, -typen und Ausbildungsgänge
 
-Kantonsbeiträge pro Schujahr in CHF)
+Kantonsbeiträge pro Schujahr / pro Semester in CHF) *
+
+Angebote für besonders Begabte (Zuschlag
+10% zum Regeltarif)1)
+
+15'000 / 7'500 *
+
+2
+
+7.2.2 Sekundarstufe I *
+
+Schulstufen, -typen und Ausbildungsgänge
+
+Kantonsbeiträge pro Schujahr / pro Semester in CHF2) *
+
+Regelklassen (Real-, Sekundar- und spezielle
+Sekundarklassen) *
+
+18'000 / 9'000 *
+
+Angebote für besondere Klassen (Zuschlag
+50% zum Regeltarif)3) *
+
+27'000 / 13'500 *
+
+Fremdsprachliches Schuljahr (Unterricht im 9.
+Schuljahr) *
+
+18'000 / 9'000 *
+
+Nachholbildung (Link zum Beruf)
+
+18'000 / 9'000 *
 
 Angebote für besonders Begabte (Zuschlag
 10% zum Regeltarif)4)
 
-11'300
-
-2
-
-7.2.2 Sekundarstufe I
-
-Schulstufen, -typen und Ausbildungsgänge
-
-Kantonsbeiträge pro Schujahr in CHF4)
-
-Regelklassen (Real-, Sekundar- und spezielle
-Sekundarklassen)
-
-14'100
-
-Angebote für besondere Klassen (Zuschlag
-50% zum Regeltarif)5)
-
-21'100
-
-Fremdsprachliches Schuljahr (Unterricht im 9.
-Schuljahr)
-
-14'100
-
-Nachholbildung (Link zum Beruf)
-
-14'100
-
-Angebote für besonders Begabte (Zuschlag
-10% zum Regeltarif)6)
-
-15'500
+19'800 / 9'900 *
 
 Gymnasialer Unterricht innerhalb der Schulpflicht
 
-14'100
+18'000 / 9'000 *
 
 Art. A1-3
 
-Beitragsstufe 7.3: Sekundarstufe II (allgemein bildende Schulen)
+Beitragsstufe 7.3: Sekundarstufe II (allgemein bildende Schulen) *
 
 1
 
 Schulstufen, -typen und Ausbildungsgänge
 
-Kantonsbeiträge pro Schujahr in CHF7)
+Kantonsbeiträge pro Schujahr / pro Semester in CHF5) *
 
 Allgemeine Vorkurse, Berufsvorbereitende
 Schuljahre, Integrationsangebote (IBK und IIK)
 
-14'100
+18'000 / 9'000 *
 
 Maturitätsschulen
 
-19'600
+20'400 / 10'200 *
 
-Maturitätsschulen für Erwachsene, Vollzeit (VZ) 19'600
-Maturitätsschulen für Erwachsene, Teilzeit (TZ), 700
-pro JWL
+Maturitätsschulen für Erwachsene, Vollzeit (VZ) 20'400 / 10'200 *
 
-4)
+1)
+2)
+3)
 4)
 5)
-6)
-7)
 
 Zuschlag 10%; entspricht 20% (= 1/5) des Zuschlags für besondere Klassen
 Beiträge auf CHF 100 gerundet
@@ -451,27 +449,33 @@ Beiträge auf CHF 100 gerundet
 
 Schulstufen, -typen und Ausbildungsgänge
 
-Kantonsbeiträge pro Schujahr in CHF)
+Kantonsbeiträge pro Schujahr / pro Semester in CHF) *
 
+Maturitätsschulen für Erwachsene, Teilzeit (TZ), 700 / 350 *
+pro JWL/SWL2) *
 Fachmittel- und Fachmaturitätsschulen (FMS);
 Ausbildung bis zum Fachmittelschulausweis
 
-19'600
+18'000 / 9'000 *
 
 Fachmittel- und Fachmaturitätsschulen (FMS);
-Ausbildung zur Fachmaturität, pro JWL
+Ausbildung zur Fachmaturität, pro JWL/SWL3) *
 
-700
+600 / 300 *
 
 Vorbereitungen auf Hochschulstudiengänge,
-pro JWL
+pro JWL/SWL4) *
 
-700
+700 / 350 *
 
 Angebote für besonders Begabte (Zuschlag
-10% zum Regeltarif)1)
+10% zum Regeltarif)5), Maturitätsschulen *
 
-21'500
+22'400 / 11'200 *
+
+Angebote für besonders Begabte (Zuschlag
+19'800 / 9'900
+10% zum Regeltarif)6), Fachmittel-/ Fachmaturitätsschulen (FMS) *
 
 Art. A1-4
 
@@ -481,20 +485,38 @@ Beitragsstufe 7.4: Tertiäre vom Bund nicht anerkannte Bildungsgänge
 
 Schulstufen, -typen und Ausbildungsgänge
 
-Kantonsbeiträge pro Schujahr in CHF2)
+Kantonsbeiträge pro Schujahr / pro Semester in CHF *
 
-Allgemein bildende Angebote, Vollzeit (VZ)3)
+Allgemein bildende Angebote, Vollzeit (VZ) *
 
-9'440
+--- *
 
-Allgemein bildende Angebote, berufsbegleitend
-(bb)4)
+Allgemein bildende Angebote, Teilzeit (TZ) *
 
-315
+700 / 3507) *
 
-Allgemein bildende Angebote, modular (mod.)5)
+Allgemein bildende Angebote berufsbegleitend
+(modular) *
 
-9
+--- *
+
+2)
+3)
+4)
+5)
+6)
+7)
+
+Pro Jahreswochenlektion bzw. Semesterwochenlektion (JWL/SWL); Basis 28 JWL
+Pro Jahreswochenlektion bzw. Semesterwochenlektion (JWL/SWL); Basis 28 JWL
+Pro Jahreswochenlektion bzw. Semesterwochenlektion (JWL/SWL); Basis 28 JWL
+Zuschlag 10%; entspricht 20% (= 1/5) des Zuschlags für besondere Klassen
+Zuschlag 10%; entspricht 20% (= 1/5) des Zuschlags für besondere Klassen
+Beitrag RSA gem. Tarifposition 7.3 (Vorbereitung auf Hochschulstudiengänge)
+
+439.14-1
+
+10
 
 A2 Anhang 2
 Art. A2-1 *
@@ -502,27 +524,6 @@ Art. A2-1 *
 Der Anhang II zum RSA 2009 wird nur in der Form eines Verweises veröffentlicht.
 Er kann bei folgender Stelle bezogen werden:
 Erziehungsdirektion des Kantons Bern
-1)
-2)
-3)
-
-4)
-
-5)
-
-Zuschlag 10%; entspricht 20% (= 1/5) des Zuschlags für besondere Klassen
-Beiträge auf CHF 100 gerundet
-Gem. Tarif (Beiträge auf CHF 5 gerundet) der interkantonalen Fachschulvereinbarung (FSV) der
-EDK (letzte Gültigkeit: Schuljahr 2007/08)
-Gem. Tarif (Beiträge auf CHF 5 gerundet) der interkantonalen Fachschulvereinbarung (FSV) der
-EDK (letzte Gültigkeit: Schuljahr 2007/08)
-Gem. Tarif (Beiträge auf CHF 5 gerundet) der interkantonalen Fachschulvereinbarung (FSV) der
-EDK (letzte Gültigkeit: Schuljahr 2007/08)
-
-439.14-1
-
-10
-
 Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
@@ -543,16 +544,16 @@ Art. A2-3 *
 1
 Die Änderung vom 7. April 2017 des Anhangs II des RSA 2009 wird nur in
 Form eines Verweises publiziert.
-Sie kann bei folgender Stelle bezogen werden:
-Erziehungsdirektion des Kantons Bern
-Generalsekretariat
-Sulgeneckstrasse 70
-3005 Bern
 
 11
 
 439.14-1
 
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
 Sie ist auch auf Internet verfügbar unter:
 http://nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-7
 Art. A2-4 *
@@ -566,6 +567,22 @@ Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter:
 http://nwedk.d-edk.ch/rsa-listen-sj-1819
+Art. A2-5 *
+1
+Die Änderung vom 10. April 2019 des Anhangs II des RSA 2009 wird nur in
+Form eines Verweises publiziert.
+
+439.14-1
+
+12
+
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter:
+http://www.nwedk.ch/rsa-listen-sj-1920
 
 Aarau , 23. November 2007
 
@@ -576,9 +593,9 @@ Regionalsekretär: Walter Weibel
 Der Kanton Bern stimmt dem Beitritt des Kantons Jura zum RSA 2009 auf den
 1. August 2010 zu. Dieser Beschluss tritt am 1. Juni 2010 in Kraft.
 
-439.14-1
+13
 
-12
+439.14-1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -591,7 +608,8 @@ Beschluss
 25.02.2015
 25.02.2016
 07.04.2017
-10.04.2018
+12.12.2017
+12.12.2017
 
 Inkrafttreten
 01.06.2010
@@ -603,7 +621,26 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.08.2017
-01.08.2018
+01.08.2019
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+12.12.2017
+
+01.08.2019
+01.08.2019
+
+12.12.2017
+
+01.08.2019
 
 Element
 Erlass
@@ -615,7 +652,26 @@ Art. A2-1
 Art. A2-1
 Art. A2-2
 Art. A2-3
-Art. A2-4
+Art. A1-1
+Art. A1-1 Abs. 1,
+Tabelle, "Kindergarten (inkl. Basisstufe)"
+Art. A1-1 Abs. 1,
+Tabelle, "Kindergarten (inkl. Basisstufe)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-1 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-2 Abs. 1
+Art. A1-2 Abs. 1,
+Tabelle, "Regelklassen" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
 
 Änderung
 Erstfassung
@@ -627,7 +683,8 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
+Titel geändert
+umbenannt
 
 BAG-Fundstelle
 09-67
@@ -639,15 +696,1107 @@ BAG-Fundstelle
 15-29
 16-034
 17-022
-18-035
+20-046
+20-046
 
-13
+geändert
+
+20-046
+
+umbenannt
+
+20-046
+
+geändert
+geändert
+
+20-046
+20-046
+
+umbenannt
+
+20-046
 
 439.14-1
+
+14
+
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+12.12.2017
+
+01.08.2019
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+Element
+Art. A1-2 Abs. 1,
+Tabelle, "Angebote für besondere
+Klassen (Zuschlag 50% zum
+Regeltarif)"
+Art. A1-2 Abs. 1,
+Tabelle, "Angebote für besondere
+Klassen (Zuschlag 50% zum
+Regeltarif)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 1,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 2
+Art. A1-2 Abs. 2,
+Tabelle, "Regelklassen (Real-,
+Sekundar- und
+spezielle Sekundarklassen)"
+Art. A1-2 Abs. 2,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Regelklassen (Real-,
+Sekundar- und
+spezielle Sekundarklassen)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+20-046
+
+geändert
+
+20-046
+
+geändert
+
+20-046
+
+geändert
+umbenannt
+
+20-046
+20-046
+
+umbenannt
+
+20-046
+
+geändert
+
+20-046
+
+15
+
+439.14-1
+
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+Element
+Art. A1-2 Abs. 2,
+Tabelle, "Angebote für besondere
+Klassen (Zuschlag 50% zum
+Regeltarif)"
+Art. A1-2 Abs. 2,
+Tabelle, "Angebote für besondere
+Klassen (Zuschlag 50% zum
+Regeltarif)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Fremdsprachliches
+Schuljahr (Unterricht im 9. Schuljahr)"
+Art. A1-2 Abs. 2,
+Tabelle, "Fremdsprachliches
+Schuljahr (Unterricht im 9. Schuljahr)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Nachholbildung (Link zum
+Beruf)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+20-046
+
+geändert
+
+20-046
+
+umbenannt
+
+20-046
+
+geändert
+
+20-046
+
+geändert
+
+20-046
+
+geändert
+
+20-046
+
+439.14-1
+
+16
+
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+12.12.2017
+12.12.2017
+
+01.08.2019
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+Element
+Art. A1-2 Abs. 2,
+Tabelle, "Gymnasialer Unterricht
+innerhalb der
+Schulpflicht" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3
+Art. A1-3 Abs. 1,
+Tabelle, "Allgemeine Vorkurse,
+Berufsvorbereitende Schuljahre,
+Integrationsangebote (IBK und
+IIK)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Maturitätsschulen" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Maturitätsschulen für
+Erwachsene, Vollzeit (VZ)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Maturitätsschulen für
+Erwachsene, Teilzeit (TZ), pro
+JWL/SWL"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-046
+
+Titel geändert
+geändert
+
+20-046
+20-046
+
+umbenannt
+
+20-046
+
+geändert
+
+20-046
+
+geändert
+
+20-046
+
+umbenannt
+
+20-046
+
+17
+
+439.14-1
+
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+Element
+Art. A1-3 Abs. 1,
+Tabelle, "Maturitätsschulen für
+Erwachsene, Teilzeit (TZ), pro
+JWL/SWL" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Fachmittel- und Fachmaturitätsschulen
+(FMS); Ausbildung bis zum
+Fachmittelschulausweis" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Fachmittel- und Fachmaturitätsschulen
+(FMS); Ausbildung zur Fachmaturität, pro
+JWL/SWL"
+Art. A1-3 Abs. 1,
+Tabelle, "Fachmittel- und Fachmaturitätsschulen
+(FMS); Ausbildung zur Fachmaturität, pro
+JWL/SWL" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Vorbereitungen auf
+Hochschulstudiengänge, pro
+JWL/SWL"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-046
+
+geändert
+
+20-046
+
+umbenannt
+
+20-046
+
+geändert
+
+20-046
+
+umbenannt
+
+20-046
+
+439.14-1
+
+18
+
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+Element
+Art. A1-3 Abs. 1,
+Tabelle, "Vorbereitungen auf
+Hochschulstudiengänge, pro
+JWL/SWL" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif), Maturitätsschulen"
+Art. A1-3 Abs. 1,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif), Maturitätsschulen" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif), Fachmittel-/ Fachmaturitätsschulen
+(FMS)"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote, Vollzeit
+(VZ)"
+Art. A1-4 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-046
+
+umbenannt
+
+20-046
+
+geändert
+
+20-046
+
+eingefügt
+
+20-046
+
+umbenannt
+
+20-046
+
+umbenannt
+
+20-046
+
+19
+
+439.14-1
+
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+10.04.2018
+10.04.2019
+
+01.08.2018
+01.08.2019
+
+Element
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote, Vollzeit
+(VZ)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote, Teilzeit
+(TZ)"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote, Teilzeit
+(TZ)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote berufsbegleitend (modular)"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote berufsbegleitend (modular)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A2-4
+Art. A2-5
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-046
+
+umbenannt
+
+20-046
+
+geändert
+
+20-046
+
+umbenannt
+
+20-046
+
+geändert
+
+20-046
+
+eingefügt
+eingefügt
+
+18-035
+19-060
+
+439.14-1
+
+20
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. A1-1
+Art. A1-1 Abs. 1,
+Tabelle, "Kindergarten (inkl. Basisstufe)"
+Art. A1-1 Abs. 1,
+Tabelle, "Kindergarten (inkl. Basisstufe)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-1 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-2 Abs. 1
+Art. A1-2 Abs. 1,
+Tabelle, "Regelklassen" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-2 Abs. 1,
+Tabelle, "Angebote für besondere
+Klassen (Zuschlag 50% zum
+Regeltarif)"
+
+Beschluss
+23.11.2007
+12.12.2017
+12.12.2017
+
+Inkrafttreten
+01.06.2010
+01.08.2019
+01.08.2019
+
+Änderung
+Erstfassung
+Titel geändert
+umbenannt
+
+BAG-Fundstelle
+09-67
+20-046
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+12.12.2017
+
+01.08.2019
+01.08.2019
+
+geändert
+geändert
+
+20-046
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+21
+Element
+Art. A1-2 Abs. 1,
+Tabelle, "Angebote für besondere
+Klassen (Zuschlag 50% zum
+Regeltarif)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 1,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 2
+Art. A1-2 Abs. 2,
+Tabelle, "Regelklassen (Real-,
+Sekundar- und
+spezielle Sekundarklassen)"
+Art. A1-2 Abs. 2,
+Tabelle, "Regelklassen (Real-,
+Sekundar- und
+spezielle Sekundarklassen)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Angebote für besondere
+Klassen (Zuschlag 50% zum
+Regeltarif)"
+
+439.14-1
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+12.12.2017
+
+01.08.2019
+01.08.2019
+
+geändert
+umbenannt
+
+20-046
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+439.14-1
+Element
+Art. A1-2 Abs. 2,
+Tabelle, "Angebote für besondere
+Klassen (Zuschlag 50% zum
+Regeltarif)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Fremdsprachliches
+Schuljahr (Unterricht im 9. Schuljahr)"
+Art. A1-2 Abs. 2,
+Tabelle, "Fremdsprachliches
+Schuljahr (Unterricht im 9. Schuljahr)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Nachholbildung (Link zum
+Beruf)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-2 Abs. 2,
+Tabelle, "Gymnasialer Unterricht
+innerhalb der
+Schulpflicht" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+
+22
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+23
+Element
+Art. A1-3
+Art. A1-3 Abs. 1,
+Tabelle, "Allgemeine Vorkurse,
+Berufsvorbereitende Schuljahre,
+Integrationsangebote (IBK und
+IIK)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Maturitätsschulen" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Maturitätsschulen für
+Erwachsene, Vollzeit (VZ)" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Maturitätsschulen für
+Erwachsene, Teilzeit (TZ), pro
+JWL/SWL"
+Art. A1-3 Abs. 1,
+Tabelle, "Maturitätsschulen für
+Erwachsene, Teilzeit (TZ), pro
+JWL/SWL" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+
+439.14-1
+Beschluss
+12.12.2017
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+
+Änderung
+Titel geändert
+geändert
+
+BAG-Fundstelle
+20-046
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+439.14-1
+Element
+Art. A1-3 Abs. 1,
+Tabelle, "Fachmittel- und Fachmaturitätsschulen
+(FMS); Ausbildung bis zum
+Fachmittelschulausweis" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Fachmittel- und Fachmaturitätsschulen
+(FMS); Ausbildung zur Fachmaturität, pro
+JWL/SWL"
+Art. A1-3 Abs. 1,
+Tabelle, "Fachmittel- und Fachmaturitätsschulen
+(FMS); Ausbildung zur Fachmaturität, pro
+JWL/SWL" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Vorbereitungen auf
+Hochschulstudiengänge, pro
+JWL/SWL"
+Art. A1-3 Abs. 1,
+Tabelle, "Vorbereitungen auf
+Hochschulstudiengänge, pro
+JWL/SWL" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+
+24
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+25
+Element
+Art. A1-3 Abs. 1,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif), Maturitätsschulen"
+Art. A1-3 Abs. 1,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif), Maturitätsschulen" /
+"Kantonsbeiträge
+pro Schujahr / pro
+Semester in CHF"
+Art. A1-3 Abs. 1,
+Tabelle, "Angebote für besonders
+Begabte (Zuschlag 10% zum
+Regeltarif), Fachmittel-/ Fachmaturitätsschulen
+(FMS)"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote, Vollzeit
+(VZ)"
+Art. A1-4 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote, Vollzeit
+(VZ)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+
+439.14-1
+Beschluss
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+eingefügt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+439.14-1
+Element
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote, Teilzeit
+(TZ)"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote, Teilzeit
+(TZ)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote berufsbegleitend (modular)"
+Art. A1-4 Abs. 1,
+Tabelle, "Allgemein bildende
+Angebote berufsbegleitend (modular)" / "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
 Art. A2-1
 Art. A2-1
 Art. A2-1
@@ -657,9 +1806,45 @@ Art. A2-1
 Art. A2-2
 Art. A2-3
 Art. A2-4
+Art. A2-5
 
+26
 Beschluss
-23.11.2007
+12.12.2017
+
+Inkrafttreten
+01.08.2019
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+umbenannt
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+geändert
+
+20-046
+
 28.04.2010
 20.05.2011
 04.05.2012
@@ -669,9 +1854,8 @@ Beschluss
 25.02.2016
 07.04.2017
 10.04.2018
+10.04.2019
 
-Inkrafttreten
-01.06.2010
 01.06.2010
 01.08.2011
 01.08.2012
@@ -681,21 +1865,19 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2018
+01.08.2019
 
-Änderung
-Erstfassung
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 
-BAG-Fundstelle
-09-67
 10-36
 11-58
 12-42
@@ -705,3 +1887,4 @@ BAG-Fundstelle
 16-034
 17-022
 18-035
+19-060
