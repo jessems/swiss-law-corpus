@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/11205/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/183046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Finanzausgleichsverordnung (FAV)
-Vom 15. März 2016 (Stand 1. Januar 2019)
+Vom 15. März 2016 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -78,7 +78,9 @@ die Kompensationsleistungen,
 g. * die Solidaritätsbeiträge,
 h. * die Kosten der Spitalbeschulung von Kindergärtnern und Primarschülern
 gemäss den §§ 10a bzw. 16a der Verordnung vom 13. Mai 20032) für den
-Kindergarten und die Primarschule.
+Kindergarten und die Primarschule,
+i. * die Kosten für die Mitglieder der Vorstände der Schulleitungskonferenzen
+Primarstufe und Musikschulen gemäss den §§ 11 bzw. 18a der Verordnung vom 13. Mai 20033) für die Schulleitungen und die Schulsekretariate.
 2
 Die Beiträge werden den Einwohnergemeinden Anfang August ausgerichtet
 bzw. belastet.
@@ -86,7 +88,7 @@ bzw. belastet.
 Bemessungsgrundlagen für EL-Beiträge der Gemeinden
 1
 Der gemäss § 13 des Ergänzungsleistungsgesetzes zur AHV und IV vom
-15. Februar 19733) auf die Einwohnergemeinden entfallende Anteil an die Aufwendungen für die Ergänzungsleistungen richtet sich nach der Staatsrechnung
+15. Februar 19734) auf die Einwohnergemeinden entfallende Anteil an die Aufwendungen für die Ergänzungsleistungen richtet sich nach der Staatsrechnung
 des Rechnungsjahres.
 2
 Die Einwohnerzahl richtet sich nach der mittleren Wohnbevölkerung gemäss
@@ -103,9 +105,6 @@ Entwurf der Jahresrechnung in elektronischer Form. Zudem reicht sie diesen
 sowie eine Zusammenstellung der Daten für die Finanzausgleichsberechnung
 in Papierform ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Amt die
 Steuererträge ein.
-3
-Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der
-Gemeinderechnungsverordnung vom 14. Februar 20124) nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
 
 1)
 2)
@@ -114,8 +113,8 @@ Gemeinderechnungsverordnung vom 14. Februar 20124) nicht korrekt vor, korrigiert
 
 SGS 833
 SGS 641.11
+SGS 647.12
 SGS 833
-SGS 180.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -125,8 +124,11 @@ GS 2016.007
 
 185.11
 
-4
+3
 
+Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der
+Gemeinderechnungsverordnung vom 14. Februar 20121) nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
+4
 Besteht zwischen dem gemeinderätlichen Entwurf der Jahresrechnung und
 der Jahresrechnung eine erhebliche Differenz bei den für die Steuerkraft
 massgebenden Beträgen, wird die Differenz bei der Festlegung der Steuerkraft
@@ -161,24 +163,8 @@ d.
 Finanzplan, ausgehend vom vergangenen Rechnungsjahr;
 e.
 Art und Anteil der Eigenfinanzierung.
-§ 9
-Prüfung des Gesuchs
-1
-Das Gesuch wird hinsichtlich folgender Kriterien geprüft:
-a.
-Notwendigkeit und Angemessenheit des Bedarfs,
-b.
-Einhaltung der Gemeinderechnungsverordnung vom 14. Februar 20122),
-c.
-Ursachen eines allfälligen Haushaltsungleichgewichts,
-d.
-Art und Anteil der Eigenfinanzierung,
-e.
-interkommunaler Belastungsvergleich insbesondere hinsichtlich Steuern
-und Gebühren.
-2
-Das Amt lädt die Gesuchstellerin zu einem Gespräch ein.
-2) SGS 180.10
+
+1) SGS 180.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -188,6 +174,23 @@ GS 2016.007
 
 185.11
 
+§ 9
+Prüfung des Gesuchs
+1
+Das Gesuch wird hinsichtlich folgender Kriterien geprüft:
+a.
+Notwendigkeit und Angemessenheit des Bedarfs,
+b.
+Einhaltung der Gemeinderechnungsverordnung vom 14. Februar 20121),
+c.
+Ursachen eines allfälligen Haushaltsungleichgewichts,
+d.
+Art und Anteil der Eigenfinanzierung,
+e.
+interkommunaler Belastungsvergleich insbesondere hinsichtlich Steuern
+und Gebühren.
+2
+Das Amt lädt die Gesuchstellerin zu einem Gespräch ein.
 § 10
 Berichterstattung
 1
@@ -203,7 +206,7 @@ festgelegt.
 Die nicht-deutschsprachigen Schülerinnen und Schüler werden 1,5-fach
 gewichtet, die deutschsprachigen einfach.
 3
-Berechnungsgrundlagen für die gewichtete Kindergarten- und Primarschülerzahl gemäss § 11 Abs. 2 Bst. a FAG1) sind die Lernendenstatistik des Kantons
+Berechnungsgrundlagen für die gewichtete Kindergarten- und Primarschülerzahl gemäss § 11 Abs. 2 Bst. a FAG2) sind die Lernendenstatistik des Kantons
 Basel-Landschaft sowie die Einwohnerzahl am Ende des Rechnungsjahres gemäss der kantonalen Bevölkerungsstatistik.
 4
 Die betroffenen Einwohnergemeinden erhalten pro gewichteter Schülerin
@@ -219,27 +222,9 @@ für
 die
 Bevölkerungsdichte
 gemäss
-§ 11 Abs. 2 Bst. b FAG2) sind die mittlere Wohnbevölkerung gemäss der kantonalen Bevölkerungsstatistik sowie die Gesamtgemeindefläche gemäss der Arealstatistik des Kantons Basel-Landschaft. Die Bevölkerungsdichte wird bis zu
+§ 11 Abs. 2 Bst. b FAG3) sind die mittlere Wohnbevölkerung gemäss der kantonalen Bevölkerungsstatistik sowie die Gesamtgemeindefläche gemäss der Arealstatistik des Kantons Basel-Landschaft. Die Bevölkerungsdichte wird bis zu
 80 % des kantonalen Durchschnitts berücksichtigt und zu 80 % gewichtet.
-3
-Berechnungsgrundlagen
-für
-die
-geographische
-Lage
-gemäss
-§ 11 Abs. 2 Bst. b FAG3) sind die Fahrdistanzen zwischen den Ortszentren und
-den Sekundarschulstandorten der einzelnen Gemeinden. Die Distanz zur Sekundarschule wird ab dem kantonalen Durchschnitt berücksichtigt und zu 20 %
-gewichtet.
-4
-Die Lastabgeltung wird hälftig nach der Einwohnerzahl und hälftig nach der
-Gesamtfläche der betroffenen Einwohnergemeinden ausgerichtet.
-§ 13
-Sozialhilfe
-1
-Die Lastenabgeltung für die Sozialhilfe wird jährlich bei CHF 8,38 Millionen
-festgelegt.
-1) SGS 185
+1) SGS 180.10
 2) SGS 185
 3) SGS 185
 
@@ -251,8 +236,25 @@ GS 2016.007
 
 185.11
 
-2
+3
 
+Berechnungsgrundlagen
+für
+die
+geographische
+Lage
+gemäss
+§ 11 Abs. 2 Bst. b FAG1) sind die Fahrdistanzen zwischen den Ortszentren und
+den Sekundarschulstandorten der einzelnen Gemeinden. Die Distanz zur Sekundarschule wird ab dem kantonalen Durchschnitt berücksichtigt und zu 20 %
+gewichtet.
+4
+Die Lastabgeltung wird hälftig nach der Einwohnerzahl und hälftig nach der
+Gesamtfläche der betroffenen Einwohnergemeinden ausgerichtet.
+§ 13
+Sozialhilfe
+1
+Die Lastenabgeltung für die Sozialhilfe wird jährlich bei CHF 8,38 Mio. festgelegt.
+2
 Berechnungsgrundlage für die Lastenabgeltung für die Sozialhilfe ist der
 Sozialindex.
 3
@@ -274,7 +276,7 @@ multipliziert mit der Einwohnerzahl.
 Nicht-Siedlungsfläche
 1
 Die Lastenabgeltung für die Nicht-Siedlungsfläche wird jährlich bei
-CHF 2,56 Millionen festgelegt.
+CHF 2,56 Mio. festgelegt.
 2
 Berechnungsgrundlage für die Lastenabgeltung für die Nicht-Siedlungsfläche
 ist die Arealstatistik des Kantons Basel-Landschaft.
@@ -282,6 +284,17 @@ ist die Arealstatistik des Kantons Basel-Landschaft.
 Die betroffenen Einwohnergemeinden erhalten pro Hektar Nicht-Siedlungsfläche über dem Durchschnitt den gleichen Betrag.
 
 4a Kompensationsleistungen *
+
+1) SGS 185
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.007
+
+6
+
+185.11
+
 § 14a *
 
 Gemeindeanteil an der Kompensationsleistung für die Ergänzungsleistungen
@@ -296,20 +309,7 @@ Einwohner und Einwohnerinnen in wirtschaftlichen Verhältnissen unter
 CHF 50‘000.– wird die Anzahl hochbetagter Einwohner und Einwohnerinnen
 um die mit dem Faktor 1,5 verstärkte prozentuale Differenz zum Durchschnitt
 erhöht.
-
-1) SGS 185
-2) SGS 185
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.007
-
-6
-
-185.11
-
 4
-
 Einwohnergemeinden mit einem unterdurchschnittlichen Anteil hochbetagter
 Einwohner und Einwohnerinnen in wirtschaftlichen Verhältnissen unter
 CHF 50‘000.– wird die Anzahl hochbetagter Einwohnerinnen und Einwohner
@@ -347,35 +347,8 @@ Augst
 4.
 Bennwil
 69 506
-5.
-Birsfelden
-449 258
-6.
-Böckten
-35 373
-7.
-Bretzwil
-211 141
-8.
-Brislach
-279 856
-9.
-Bubendorf
-206 734
-10. Buckten
-201 040
-11. Burg i.L.
-27 780
-12. Buus
-9 340
-13. Diegten
-212 481
-14. Diepflingen
-99 271
-15. Dittingen
-76 025
-16. Ettingen
-251 004
+1) SGS 185
+2) SGS 185
 3) SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
@@ -385,6 +358,18 @@ GS 2016.007
 185.11
 
 7
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
 17.
 18.
 19.
@@ -411,19 +396,19 @@ GS 2016.007
 40.
 41.
 42.
-43.
-44.
-45.
-46.
-47.
-48.
-49.
-50.
-51.
-52.
-53.
-54.
 
+Birsfelden
+Böckten
+Bretzwil
+Brislach
+Bubendorf
+Buckten
+Burg i.L.
+Buus
+Diegten
+Diepflingen
+Dittingen
+Ettingen
 Frenkendorf
 Füllinsdorf
 Gelterkinden
@@ -450,21 +435,21 @@ Pratteln
 Reigoldswil
 Rickenbach
 Roggenburg
-Röschenz
-Rothenfluh
-Rümlingen
-Rünenberg
-Tecknau
-Tenniken
-Titterten
-Wahlen
-Waldenburg
-Wenslingen
-Wintersingen
-Wittinsburg
 
 * Änderungstabellen am Schluss des Erlasses
 
+449 258
+35 373
+211 141
+279 856
+206 734
+201 040
+27 780
+9 340
+212 481
+99 271
+76 025
+251 004
 452 360
 234 716
 508 025
@@ -491,6 +476,47 @@ Wittinsburg
 235 374
 104 120
 44 953
+GS 2016.007
+
+185.11
+
+8
+43.
+44.
+45.
+46.
+47.
+48.
+49.
+50.
+51.
+52.
+53.
+54.
+55.
+56.
+57.
+58.
+
+Röschenz
+Rothenfluh
+Rümlingen
+Rünenberg
+Tecknau
+Tenniken
+Titterten
+Wahlen
+Waldenburg
+Wenslingen
+Wintersingen
+Wittinsburg
+Zeglingen
+Ziefen
+Zunzgen
+Zwingen
+
+* Änderungstabellen am Schluss des Erlasses
+
 49 590
 91 484
 102 708
@@ -503,23 +529,6 @@ Wittinsburg
 96 064
 82 728
 34 586
-GS 2016.007
-
-185.11
-
-8
-55.
-56.
-57.
-58.
-
-Zeglingen
-Ziefen
-Zunzgen
-Zwingen
-
-* Änderungstabellen am Schluss des Erlasses
-
 115 299
 138 085
 300 770
@@ -722,6 +731,26 @@ geändert
 
 GS 2019.029
 
+28.01.2020
+
+01.08.2019
+
+§ 4 Abs. 1, lit. h.
+
+geändert
+
+GS 2020.012
+
+28.01.2020
+
+01.08.2019
+
+§ 4 Abs. 1, lit. i.
+
+eingefügt
+
+GS 2020.012
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.007
@@ -820,6 +849,26 @@ GS 2019.029
 eingefügt
 
 GS 2019.029
+
+§ 4 Abs. 1, lit. h.
+
+28.01.2020
+
+01.08.2019
+
+geändert
+
+GS 2020.012
+
+§ 4 Abs. 1, lit. i.
+
+28.01.2020
+
+01.08.2019
+
+eingefügt
+
+GS 2020.012
 
 § 7 Abs. 1
 
