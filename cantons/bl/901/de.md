@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/2123/show_as_json"
+version: "2019-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/2450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.01.2018)
+Vom 21.02.2008 (Stand 01.08.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -81,7 +81,7 @@ beschliesst:[^2]
 - d. die Kommission für stationäre Drogentherapien;
 - e. \* ...
 - f. die Rettungskommission;
-- g. die Schulgesundheitskommission;
+- g. \* …
 - h. die Kommission für Gesundheitsförderung und Prävention.
 
 <sup>2</sup> Der Regierungsrat ordnet die Zusammensetzung und Tätigkeit der Kommissionen. Er kann ihnen in ihren Fachbereichen eigenständige Entscheidbefugnisse zuweisen.
@@ -806,7 +806,7 @@ GS 36.0808
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3837)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5122)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -854,6 +854,8 @@ GS 36.0808
 | 16.11.2017 | 01.01.2018 | § 38 Abs. 3, Bst. a. | aufgehoben | GS 2018.005 |
 | 16.11.2017 | 01.01.2018 | § 79 | aufgehoben | GS 2018.005 |
 | 16.11.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.005 |
+| 17.01.2019 | 01.08.2019 | § 6 Abs. 1, Bst. g. | aufgehoben | GS 2019.037 |
+| 17.01.2019 | 01.08.2019 | Anhang 1 | Inhalt geändert | GS 2019.037 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -862,6 +864,7 @@ GS 36.0808
 | Erlass | 21.02.2008 | 01.01.2009 | Erstfassung | GS 36.0808 |
 | § 6 Abs. 1, Bst. a. | 25.04.2013 | 01.01.2014 | aufgehoben | GS 38.231 |
 | § 6 Abs. 1, Bst. e. | 25.04.2013 | 01.04.2013 | aufgehoben | GS 38.231 |
+| § 6 Abs. 1, Bst. g. | 17.01.2019 | 01.08.2019 | aufgehoben | GS 2019.037 |
 | § 17 Abs. 3 | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
 | § 22 Abs. 2, Bst. c. | 28.09.2017 | 01.01.2018 | geändert | GS 2017.072 |
 | § 22 Abs. 2, Bst. e. | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
@@ -901,6 +904,7 @@ GS 36.0808
 | Anhang 1 | 01.12.2016 | 01.01.2016 | Inhalt geändert | GS 2017.015 |
 | Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.072 |
 | Anhang 1 | 16.11.2017 | 01.01.2018 | Inhalt geändert | GS 2018.005 |
+| Anhang 1 | 17.01.2019 | 01.08.2019 | Inhalt geändert | GS 2019.037 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
