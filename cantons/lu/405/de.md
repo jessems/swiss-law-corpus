@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/53942/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/53943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung, VBV)
-vom 16. Dezember 2008 (Stand 1. August 2018)
+vom 16. Dezember 2008 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom
@@ -197,7 +197,7 @@ Nr. 405
 
 Wohnort
 
-Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999 2
+Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 19992
 gilt der Aufenthaltsort der Lernenden.
 1
 
@@ -250,9 +250,6 @@ für Klassen des Niveaus C der Sekundarschule mindestens 12 und höchstens 20
 Lernende,
 f.
 für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lernende,
-g. * ab der 3. Primarklasse in den Fächern Technisches Gestalten und Hauswirtschaft
-mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens
-6 und höchstens 12 Lernende.
 1
 
 2
@@ -263,8 +260,12 @@ Nr. 405
 
 5
 
-2
+g. *
 
+im Fach Textiles und Technisches Gestalten ab der 3. Klasse der Primarschule und
+im Fach Wirtschaft, Arbeit, Haushalt in der 2. Klasse der Sekundarschule sowie
+im Wahlpflichtfach Wirtschaft, Arbeit, Haushalt in der 3. Klasse der Sekundarschule mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
+2
 Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 20073.
 3
 
@@ -302,20 +303,12 @@ Allgemeines Schulmaterial, wie zum Beispiel Schreibhefte und Bleistifte, oder f�
 zur Verfügung gestellt.
 5
 
-Für die Verpflegung der Lernenden im Hauswirtschaftsunterricht und während obligatorischen Schulveranstaltungen sowie für die Herstellung von Gegenständen im Textilen
-und Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden. *
+Für die Verpflegung der Lernenden im Fach Wirtschaft, Arbeit, Haushalt und während obligatorischen Schulveranstaltungen sowie für die Herstellung von Gegenständen
+im Textilen und Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden. *
 6
 
 Die Dienststelle Volksschulbildung erlässt Vorgaben zur Höhe der Gemeindebeiträge
 an die obligatorischen Schulveranstaltungen. *
-
-§ 8a *
-
-Kantonale Lehrmittelkommission
-Die Kantonale Lehrmittelkommission umfasst sieben bis neun Mitglieder, die durch
-den Regierungsrat gewählt werden.
-1
-
 3
 
 SRL Nr. 409
@@ -323,6 +316,13 @@ SRL Nr. 409
 6
 
 Nr. 405
+
+§ 8a *
+
+Kantonale Lehrmittelkommission
+Die Kantonale Lehrmittelkommission umfasst sieben bis neun Mitglieder, die durch
+den Regierungsrat gewählt werden.
+1
 
 2
 
@@ -350,6 +350,10 @@ Dispensationen vom Unterricht
 Lernende können auf begründetes Gesuch der Erziehungsberechtigten hin vom Unterricht ganz oder teilweise dispensiert werden.
 1
 
+1bis
+
+Dispensationen vom Fremdsprachenunterricht werden nur für eine Fremdsprache und
+frühestens ab der 5. Klasse der Primarschule bewilligt. *
 2
 
 Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die
@@ -376,6 +380,10 @@ Sicherheit
 Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
 1
 
+Nr. 405
+
+7
+
 2
 
 Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, müssen von mindestens einer erwachsenen Person überwacht werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen
@@ -383,10 +391,6 @@ letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre
 3
 
 Die Bildungskommission ordnet auf Antrag der Schulleitung ausserordentliche organisatorische Sicherheitsmassnahmen an. *
-
-Nr. 405
-
-7
 
 § 13
 
@@ -430,6 +434,10 @@ Die Gemeinden erheben den Bedarf an schul- und familienergänzenden Tagesstruktu
 Die Gemeinden können die Angebote selbst oder mit anderen Gemeinden erbringen
 oder durch Private erbringen lassen.
 
+8
+
+Nr. 405
+
 § 14a *
 
 Frühe Sprachförderung
@@ -446,10 +454,6 @@ Verfügung.
 
 Die Gemeinden können von den Erziehungsberechtigten einen einkommensabhängigen
 Beitrag verlangen, der höchstens die Hälfte der Kosten deckt.
-
-8
-
-Nr. 405
 
 3 Private Anbieterinnen
 § 15
@@ -486,6 +490,10 @@ Lernende, die eine Privatschule besuchen oder privat unterrichtet werden, haben 
 notwendigen Abklärungen.
 1
 
+Nr. 405
+
+9
+
 4 Disziplinar- und Strafordnung
 § 17
 
@@ -507,24 +515,19 @@ c.
 zusätzliche Hausaufgaben,
 d.
 zusätzliche Arbeit (z.B. im Sozialbereich) in der schulfreien Zeit,
-1
-
-Nr. 405
-
-9
-
 e.
-f.
-g.
-
 schriftlicher Verweis,
+f.
 Versetzung in eine andere Klasse,
+g.
 Unterrichtsausschluss bis höchstens vier Schulwochen pro Schuljahr bei gleichzeitiger Beschäftigung (Time-out),
 h.
 auf mehrere Tage oder Wochen befristeter vollständiger oder teilweiser Schulausschluss.
 2
 Beim Time-out sorgt die Schule für eine angemessene Betreuung und Beschäftigung
 der Lernenden. Die Dienststelle Volksschulbildung erlässt Weisungen.
+1
+
 3
 
 Der Schulausschluss dauert in der Regel höchstens sechs Schulwochen pro Schuljahr.
@@ -551,6 +554,10 @@ zusätzliche Arbeiten in der schulfreien Zeit sowie schriftliche Verweise zu ver
 
 Der Schulleitung stehen alle Disziplinarkompetenzen zu.
 
+10
+
+Nr. 405
+
 § 20
 
 Einzug von Gegenständen
@@ -570,10 +577,6 @@ Erziehungsberechtigte, die für unentschuldigte Schulversäumnisse von Lernenden
 Schulleitung mit einer Ordnungsbusse bis zu 1500 Franken gebüsst werden. Im Wiederholungsfall können die verantwortlichen Erziehungsberechtigten, sofern sie von der
 Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Bildungskommission mit einer Busse bis zu 3000 Franken bestraft werden. *
 1
-
-10
-
-Nr. 405
 
 2
 
@@ -609,6 +612,10 @@ Dienststelle Volksschulbildung kann bestimmte Angebote für obligatorisch erklä
 
 Die Schulleitung legt nach Absprache mit der Lehrperson Art und Umfang ihrer Weiterbildung fest.
 
+Nr. 405
+
+11
+
 § 22b *
 1
 
@@ -634,10 +641,6 @@ Die Dienststelle Volksschulbildung bezeichnet die Weiterbildungsangebote, bei de
 Besuch die Stellvertretungskosten durch den Kanton übernommen werden.
 1
 
-Nr. 405
-
-11
-
 2
 
 Lehrpersonen, die während ihrer Unterrichtszeit an einer Weiterbildung gemäss Absatz 1 teilnehmen, sind im Umfang ihres Unterrichtspensums besoldet.
@@ -655,7 +658,7 @@ dem luzernischen Schuldienst ausscheiden.
 § 23a *
 
 Elemente des Qualitätsmanagements
-Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, interne Evaluation sowie Weiterbildung.
+Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, Leistungsmessungen, interne Evaluation sowie Weiterbildung. *
 1
 
 2
@@ -669,6 +672,10 @@ Interne Evaluation
 Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der Bildungskommission genehmigten mehrjährigen Planung durch. *
 1
 
+12
+
+Nr. 405
+
 2
 
 Sie berücksichtigt dabei die verschiedenen Bereiche der Schule und bezieht sowohl die
@@ -680,7 +687,7 @@ Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleit
 § 25
 
 Externe Evaluation
-Die Dienststelle Volksschulbildung führt alle fünf Jahre eine externe Evaluation der
+Die Dienststelle Volksschulbildung führt alle sechs Jahre eine externe Evaluation der
 einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch. *
 1
 
@@ -690,15 +697,9 @@ Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Un
 3
 
 Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Bildungskommission einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung. *
-
-12
-
-Nr. 405
-
 4
 
-Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der
-Bildungskommission einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist. *
+Gestützt auf die Evaluationsergebnisse setzt die Schulleitung in Absprache mit der Bildungskommission die Entwicklungsziele um. *
 
 7 Finanzielles
 § 26 *
@@ -722,10 +723,16 @@ nichtschulische Zwecke vorzunehmen, sofern die Gemeinde keine direkte Umlage
 auf andere Aufgabenbereiche ausweist.
 e.
 Von den Kosten der allgemeinen Verwaltung, die Leistungen für die Schule erbringt, dürfen fünf Prozent eingerechnet werden, sofern die Gemeinde keine entsprechende Zeit- und Leistungserfassung führt.
+a.
+
+Nr. 405
+
+13
+
 2
+
 Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des
 Vorjahres massgebend.
-a.
 
 § 27
 
@@ -742,10 +749,6 @@ Kantonsbeitrages ausgerichtet. *
 3
 
 Die Beiträge werden monatlich ausgezahlt.
-
-Nr. 405
-
-13
 
 § 28
 
@@ -800,12 +803,17 @@ und sollen durchschnittlich einen Viertel der Kosten decken.
 
 …
 
+14
+
+Nr. 405
+
 § 30
 1
-2
 
 Beiträge an private Anbieterinnen
 Der Kanton kann Privatschulen auf Gesuch hin Beiträge ausrichten.
+
+2
 
 Die jährlichen Kantonsbeiträge an Privatschulen betragen pro Lernende und Lernenden *
 a.
@@ -820,13 +828,7 @@ a.
 einem öffentlichen Bedürfnis entspricht und die Volksschule entlastet,
 b.
 die in der Betriebsbewilligung aufgeführten Auflagen erfüllt,
-
-14
-
-Nr. 405
-
 c.
-
 während mindestens vier Jahren nach Erteilung der Betriebsbewilligung erfolgreich tätig war.
 
 § 31 *
@@ -857,6 +859,12 @@ Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang
 Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den
 zweijährigen Kindergarten eingeführt hat. *
 
+4
+
+SRL Nr. 40
+
+Nr. 405
+
 § 34
 
 Aufhebung eines Erlasses
@@ -866,18 +874,18 @@ Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordn
 § 35
 1
 
-4
 5
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
-SRL Nr. 40
 G 1999 369 (SRL Nr. 405)
 
-Nr. 405
-
 15
+
+16
+
+Nr. 405
 
 Änderungstabelle - nach Paragraf
 Element
@@ -909,14 +917,17 @@ Erlass
 § 7 Abs. 1, c.
 § 7 Abs. 1, g.
 § 7 Abs. 1, g.
+§ 7 Abs. 1, g.
 § 7 Abs. 3
 § 7 Abs. 3, a.
 § 7 Abs. 3, b.
 §8
 § 8 Abs. 1
 § 8 Abs. 5
+§ 8 Abs. 5
 § 8 Abs. 6
 § 8a
+§ 10 Abs. 1bis
 § 10 Abs. 2
 § 12 Abs. 2
 § 12 Abs. 3
@@ -929,18 +940,15 @@ Erlass
 § 22c
 § 23
 § 23a
+§ 23a Abs. 1
 § 24 Abs. 1
 § 24 Abs. 3
+§ 25 Abs. 1
 § 25 Abs. 1
 § 25 Abs. 3
 § 25 Abs. 3
 § 25 Abs. 4
-§ 26
-§ 26 Abs. 1
-§ 26 Abs. 1bis
-§ 27 Abs. 2
-§ 28a
-§ 29
+§ 25 Abs. 4
 
 Beschlussdatum
 16.12.2008
@@ -971,14 +979,17 @@ Beschlussdatum
 06.01.2015
 05.03.2013
 01.05.2018
+11.06.2019
 01.05.2018
 01.05.2018
 01.05.2018
 26.06.2018
 26.06.2018
 26.06.2018
+11.06.2019
 26.06.2018
 29.11.2011
+11.06.2019
 24.05.2016
 24.05.2011
 24.05.2016
@@ -991,18 +1002,15 @@ Beschlussdatum
 14.02.2017
 24.05.2016
 29.09.2009
+11.06.2019
 24.05.2016
 24.05.2016
 05.03.2013
+11.06.2019
 05.03.2013
 24.05.2016
 24.05.2016
-05.03.2013
-12.12.2017
-12.12.2017
-24.05.2011
-24.05.2016
-12.04.2011
+11.06.2019
 
 Inkrafttreten
 01.01.2009
@@ -1033,14 +1041,17 @@ Inkrafttreten
 01.08.2016
 01.04.2013
 01.08.2018
+01.08.2019
 01.08.2018
 01.08.2018
 01.08.2018
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2019
 01.08.2018
 01.08.2012
+01.08.2019
 01.08.2016
 01.08.2011
 01.08.2016
@@ -1053,18 +1064,15 @@ Inkrafttreten
 01.08.2017
 01.08.2016
 01.01.2010
+01.08.2019
 01.08.2016
 01.08.2016
 01.04.2013
+01.08.2019
 01.04.2013
 01.08.2016
 01.08.2016
-01.04.2013
-01.01.2018
-01.01.2018
-01.08.2011
-01.08.2016
-01.08.2011
+01.08.2019
 
 Änderung
 Erstfassung
@@ -1096,11 +1104,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1123,9 +1134,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 
 Fundstelle G
@@ -1157,14 +1165,17 @@ G 2015 20
 G 2015 20
 G 2013 59
 G 2018-029
+G 2019-021
 G 2018-029
 G 2018-029
 G 2018-029
 G 2018-043
 G 2018-043
 G 2018-043
+G 2019-021
 G 2018-043
 G 2011 369
+G 2019-021
 G 2016 83
 G 2011 162
 G 2016 83
@@ -1177,21 +1188,24 @@ G 2017-037
 G 2017-037
 G 2016 83
 G 2009 283
+G 2019-021
 G 2016 83
 G 2016 83
 G 2013 59
+G 2019-021
 G 2013 59
 G 2016 83
 G 2016 83
-G 2013 59
-G 2017-112
-G 2017-112
-G 2011 162
-G 2016 83
-G 2011 135
+G 2019-021
 
-16
+Nr. 405
 Element
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 1bis
+§ 27 Abs. 2
+§ 28a
+§ 29
 § 29
 § 30 Abs. 2
 § 31
@@ -1199,8 +1213,14 @@ Element
 § 33 Abs. 2
 § 33 Abs. 3
 
-Nr. 405
+17
 Beschlussdatum
+05.03.2013
+12.12.2017
+12.12.2017
+24.05.2011
+24.05.2016
+12.04.2011
 24.05.2016
 05.03.2013
 06.01.2015
@@ -1209,6 +1229,12 @@ Beschlussdatum
 24.05.2011
 
 Inkrafttreten
+01.04.2013
+01.01.2018
+01.01.2018
+01.08.2011
+01.08.2016
+01.08.2011
 01.08.2016
 01.04.2013
 01.01.2015
@@ -1217,6 +1243,12 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -1225,6 +1257,12 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2013 59
+G 2017-112
+G 2017-112
+G 2011 162
+G 2016 83
+G 2011 135
 G 2016 83
 G 2013 59
 G 2015 20
@@ -1232,9 +1270,9 @@ G 2011 162
 G 2011 162
 G 2011 162
 
-Nr. 405
+18
 
-17
+Nr. 405
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1547,7 +1585,7 @@ G 2018-029
 G 2018-029
 G 2018-029
 
-18
+Nr. 405
 Beschlussdatum
 01.05.2018
 01.05.2018
@@ -1555,8 +1593,14 @@ Beschlussdatum
 26.06.2018
 26.06.2018
 26.06.2018
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
+11.06.2019
 
-Nr. 405
+19
 Inkrafttreten
 01.08.2018
 01.08.2018
@@ -1564,6 +1608,12 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 § 7 Abs. 3, a.
@@ -1572,6 +1622,12 @@ Element
 § 8 Abs. 1
 § 8 Abs. 5
 § 8 Abs. 6
+§ 7 Abs. 1, g.
+§ 8 Abs. 5
+§ 10 Abs. 1bis
+§ 23a Abs. 1
+§ 25 Abs. 1
+§ 25 Abs. 4
 
 Änderung
 eingefügt
@@ -1580,6 +1636,12 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2018-029
@@ -1588,3 +1650,9 @@ G 2018-043
 G 2018-043
 G 2018-043
 G 2018-043
+G 2019-021
+G 2019-021
+G 2019-021
+G 2019-021
+G 2019-021
+G 2019-021
