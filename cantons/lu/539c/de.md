@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3194/show_as_json"
+version: "2019-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Universität Luzern
 
-vom 12.12.2001 (Stand 01.01.2018)
+vom 12.12.2001 (Stand 01.08.2019)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -187,7 +187,7 @@ Es bestehen folgende Zuständigkeiten: \*
 - k. errichtet Kommissionen zur Erarbeitung und Wahrnehmung gesamtuniversitärer Aufgaben,
 - l. wählt Angehörige der Universität in wissenschafts- und hochschulpolitische Gremien sowie Kommissionen und Delegationen auf Universitätsebene,
 - m. \* beantragt dem Universitätsrat die Studien-, Prüfungs-, Promotions- und Habilitationsordnungen,
-- n. genehmigt die Fakultätsreglemente,
+- n. \* genehmigt die Fakultäts- und Departementsreglemente,
 - o. \* verleiht den Titel eines Ehrensenators oder einer Ehrensenatorin der Universität; er regelt das Nähere in einem Reglement.
 
 <sup>3</sup> Der Senat versammelt sich auf Anordnung der Rektorin oder des Rektors oder auf Verlangen von mindestens drei stimmberechtigten Mitgliedern. Die Rektorin oder der Rektor leitet die Senatssitzung.
@@ -303,6 +303,16 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>3</sup> Titel können entzogen werden, wenn die Trägerin oder der Träger in schwerwiegender Weise gegen die Regeln der wissenschaftlichen Lauterkeit verstossen hat.
 
+### 2.2.1a Departemente \*
+
+###### § 19a \* Organisation und Aufgaben
+
+<sup>1</sup> Die Departemente sind der Rektorin oder dem Rektor unterstellt.
+
+<sup>2</sup> Sie regeln die Organisation und Wahl der Leitung in einem Reglement. Reglement und Wahl der Leitung bedürfen der Genehmigung durch die Rektorin oder den Rektor.
+
+<sup>3</sup> Den Departementen obliegen die Aufgaben gemäss § 15.
+
 ### 2.2.2 Seminare
 
 ###### § 20 Organisation und Aufgaben
@@ -344,11 +354,9 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>1</sup> Die Forschungskommission der Universität Luzern entscheidet über die Zuteilung der Mittel aus dem Forschungsfonds der Universität Luzern. Sie kann sich zu Gesuchen an den Schweizerischen Nationalfonds und an andere Institutionen der Forschungsförderung äussern.
 
-<sup>2</sup> Die Forschungskommission besteht aus mindestens elf Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind.
+<sup>2</sup> Die Forschungskommission besteht aus mindestens 13 Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten und Departemente mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
 
-Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
-
-<sup>3</sup> Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten und der Rektorin oder des Rektors beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes der Forschungskommission darf die Dauer von zwölf Jahren nicht überschreiten. \*
+<sup>3</sup> Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten, der Departemente und der Rektorin oder des Rektors beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes der Forschungskommission darf die Dauer von zwölf Jahren nicht überschreiten. \*
 
 ###### § 23a \* Forschungskommission SNF
 
@@ -366,17 +374,17 @@ Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prore
 
 <sup>1</sup> Die Lehrkommission befasst sich mit Fragen der Entwicklung der Lehre und der Hochschuldidaktik. Sie beurteilt und fördert neue Lehrformen und die Entwicklung neuer Technologien für die Lehre. Sie erarbeitet insbesondere Grundsätze für gute Lehre. \*
 
-<sup>2</sup> Die Lehrkommission besteht aus mindestens sieben Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten mit je einer Professorin oder einem Professor, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
+<sup>2</sup> Die Lehrkommission besteht aus mindestens acht Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten und Departemente mit je einer Professorin oder einem Professor, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
 
-<sup>3</sup> Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
+<sup>3</sup> Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten und der Departemente beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. \*
 
 ###### § 25 Gleichstellungskommission
 
 <sup>1</sup> Die Gleichstellungskommission begleitet und fördert die nachhaltige Verankerung der Chancengleichheit als Querschnittaufgabe im Sinne der Qualitätsentwicklung in allen Aufgabenbereichen der Universität. \*
 
-<sup>2</sup> Die Gleichstellungskommission besteht aus mindestens sieben Mitgliedern, wobei die Fakultäten, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte, die Generalsekretärin oder der Generalsekretär und die Leiterin oder der Leiter des Personaldienstes Einsitz nehmen. Weitere Personen können auf Antrag der Rektorin oder des Rektors zur Wahl vorgeschlagen werden. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
+<sup>2</sup> Die Gleichstellungskommission besteht aus mindestens acht Mitgliedern, wobei die Fakultäten, die Departemente, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte, die Generalsekretärin oder der Generalsekretär und die Leiterin oder der Leiter des Personaldienstes Einsitz nehmen. Weitere Personen können auf Antrag der Rektorin oder des Rektors zur Wahl vorgeschlagen werden. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
 
-<sup>3</sup> Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten, der einzelnen Gruppierungen und der Rektorin oder des Rektors auf eine Amtsdauer von zwei Jahren. Eine Wiederwahl ist möglich; die gesamte Amtszeit eines Mitglieds der Gleichstellungskommission darf die Dauer von acht Jahren nicht überschreiten. Für die Mitglieder von Amtes wegen gemäss Absatz 2 gilt keine Amtszeitbeschränkung. \*
+<sup>3</sup> Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten, der Departemente, der einzelnen Gruppierungen und der Rektorin oder des Rektors auf eine Amtsdauer von zwei Jahren. Eine Wiederwahl ist möglich; die gesamte Amtszeit eines Mitglieds der Gleichstellungskommission darf die Dauer von acht Jahren nicht überschreiten. Für die Mitglieder von Amtes wegen gemäss Absatz 2 gilt keine Amtszeitbeschränkung. \*
 
 ## 2.3a Ombudsstelle \*
 
@@ -716,6 +724,7 @@ G 2002 65
 | § 13 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 13 Abs. 2, e. | 22.02.2013 | 01.08.2013 | aufgehoben | G 2013 196 |
 | § 13 Abs. 2, m. | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 13 Abs. 2, n. | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | § 13 Abs. 2, o. | 27.06.2007 | 01.07.2007 | eingefügt | G 2007 215 |
 | § 14 Abs. 3 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 14 Abs. 3, a. | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
@@ -733,13 +742,17 @@ G 2002 65
 | Titel 2.2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 16 | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
 | § 18 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| Titel 2.2.1a | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-013 |
+| § 19a | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-013 |
 | § 20 Abs. 3 | 18.01.2017 | 01.03.2017 | aufgehoben | G 2017-015 |
 | § 21 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 21 Abs. 3 | 22.02.2013 | 01.08.2013 | aufgehoben | G 2013 196 |
 | § 23 | 21.09.2005 | 01.10.2005 | geändert | G 2005 319 |
 | § 23 Abs. 2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 23 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 23 Abs. 2 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | § 23 Abs. 3 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 23 Abs. 3 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | § 23a | 21.09.2005 | 01.10.2005 | eingefügt | G 2005 319 |
 | § 23a Abs. 3 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 23a Abs. 3 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
@@ -748,11 +761,15 @@ G 2002 65
 | § 24 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 24 Abs. 2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 24 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 24 Abs. 2 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
+| § 24 Abs. 3 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | § 25 Abs. 1 | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
 | § 25 Abs. 1 | 15.12.2017 | 01.01.2018 | geändert | G 2017-120 |
 | § 25 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 25 Abs. 2 | 15.12.2017 | 01.01.2018 | geändert | G 2017-120 |
+| § 25 Abs. 2 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | § 25 Abs. 3 | 15.12.2017 | 01.01.2018 | geändert | G 2017-120 |
+| § 25 Abs. 3 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | Titel 2.3a | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
 | § 25a | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
 | Titel 2.4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
@@ -856,6 +873,15 @@ G 2002 65
 | 15.12.2017 | 01.01.2018 | § 25 Abs. 1 | geändert | G 2017-120 |
 | 15.12.2017 | 01.01.2018 | § 25 Abs. 2 | geändert | G 2017-120 |
 | 15.12.2017 | 01.01.2018 | § 25 Abs. 3 | geändert | G 2017-120 |
+| 27.03.2019 | 01.08.2019 | § 13 Abs. 2, n. | geändert | G 2019-013 |
+| 27.03.2019 | 01.08.2019 | Titel 2.2.1a | eingefügt | G 2019-013 |
+| 27.03.2019 | 01.08.2019 | § 19a | eingefügt | G 2019-013 |
+| 27.03.2019 | 01.08.2019 | § 23 Abs. 2 | geändert | G 2019-013 |
+| 27.03.2019 | 01.08.2019 | § 23 Abs. 3 | geändert | G 2019-013 |
+| 27.03.2019 | 01.08.2019 | § 24 Abs. 2 | geändert | G 2019-013 |
+| 27.03.2019 | 01.08.2019 | § 24 Abs. 3 | geändert | G 2019-013 |
+| 27.03.2019 | 01.08.2019 | § 25 Abs. 2 | geändert | G 2019-013 |
+| 27.03.2019 | 01.08.2019 | § 25 Abs. 3 | geändert | G 2019-013 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539
