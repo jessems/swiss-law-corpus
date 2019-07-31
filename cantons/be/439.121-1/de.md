@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.121-1"
 title: "Convention entre le Canton de Berne et la République et Canton du Jura concernant les écolages liés aux fréquentations scolaires transfrontalières dans le cadre de la scolarité obligatoire"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/134475/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/134477/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24107"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Convention entre le Canton de Berne et la République et Canton du Jura
 concernant les écolages liés aux fréquentations scolaires
 transfrontalières dans le cadre de la scolarité obligatoire
-vom 17.08.1983 (Stand 01.08.2016)
+vom 17.08.1983 (Stand 01.08.2019)
 
 Préambule
 Quelques situations géographiques particulières (par exemple distance, accès)
@@ -40,7 +40,7 @@ Vu le caractère restreint des cas de fréquentation scolaire transfrontalière,
 écolage est calculé sur la base des frais moyens de fonctionnement d’une école en excluant notamment les frais résultant des traitements du corps enseignant.
 2
 
-A partir de l'année scolaire 2016-2017, ces écolages n'excéderont pas les
+A partir de l'année scolaire 2019-2020, ces écolages n'excéderont pas les
 montants suivants: *
 a
 b
@@ -141,6 +141,7 @@ Beschluss
 25.09.2009
 15.10.2012
 10.08.2015
+25.05.2018
 
 Inkrafttreten
 01.08.1983
@@ -153,9 +154,11 @@ Inkrafttreten
 01.08.2010
 01.08.2013
 01.08.2016
+01.08.2019
 
 Element
 Erlass
+Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 2
@@ -177,10 +180,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
 16-052
--
+18-045
 
 5
 
@@ -189,6 +193,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 2
@@ -210,6 +215,7 @@ Beschluss
 25.09.2009
 15.10.2012
 10.08.2015
+25.05.2018
 
 Inkrafttreten
 01.08.1983
@@ -222,6 +228,7 @@ Inkrafttreten
 01.08.2010
 01.08.2013
 01.08.2016
+01.08.2019
 
 Änderung
 Erstfassung
@@ -234,7 +241,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
 16-052
--
+18-045

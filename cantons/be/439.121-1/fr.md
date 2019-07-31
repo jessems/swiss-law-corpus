@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.121-1"
 title: "Convention entre le Canton de Berne et la République et Canton du Jura concernant les écolages liés aux fréquentations scolaires transfrontalières dans le cadre de la scolarité obligatoire"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/134475/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/134477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24107"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Convention entre le Canton de Berne et la République et Canton du Jura
 concernant les écolages liés aux fréquentations scolaires
 transfrontalières dans le cadre de la scolarité obligatoire
-du 17.08.1983 (état au 01.08.2016)
+du 17.08.1983 (état au 01.08.2019)
 
 Préambule
 Quelques situations géographiques particulières (par exemple distance, accès)
@@ -25,14 +25,11 @@ du Jura rencontrent des difficultés à accomplir tout ou partie de leur scolari
 obligatoire dans le canton dont ils sont ressortissants. Il arrive donc que des
 élèves bernois soient amenés à effectuer leur scolarité obligatoire dans le Jura,
 que des élèves jurassiens doivent suivre des écoles bernoises. Soucieux de
-régler de manière claire et uniforme les diverses implications de cette
-fréquentation transfrontalière, le Conseil-exécutif du Canton de Berne et le
-Gouvernement de la République et Canton du Jura ont décidé d’adhérer à la
-présente convention.
+régler de manière claire et uniforme les diverses implications de cette fréquentation transfrontalière, le Conseil-exécutif du Canton de Berne et le Gouvernement de la République et Canton du Jura ont décidé d’adhérer à la présente
+convention.
 Art. 1
 1
-La fréquentation scolaire transfrontalière est subordonnée à l’accord
-préalable de la commune où l’élève concerné séjourne de manière durable.
+La fréquentation scolaire transfrontalière est subordonnée à l’accord préalable de la commune où l’élève concerné séjourne de manière durable.
 Art. 2
 1
 Par son accord, la commune de domicile s’engage à verser à la commune
@@ -41,11 +38,10 @@ Art. 3
 1
 Vu le caractère restreint des cas de fréquentation scolaire transfrontalière, cet
 écolage est calculé sur la base des frais moyens de fonctionnement d’une
-école en excluant notamment les frais résultant des traitements du corps
-enseignant.
+école en excluant notamment les frais résultant des traitements du corps enseignant.
 2
 
-A partir de l'année scolaire 2016-2017, ces écolages n'excéderont pas les
+A partir de l'année scolaire 2019-2020, ces écolages n'excéderont pas les
 montants suivants: *
 a
 b
@@ -68,21 +64,17 @@ Degré secondaire:
 
 3
 
-Ces montants seront au besoin réévalués tous les trois ans d’un commun
-accord entre la Direction de l’Instruction publique du Canton de Berne et le
-Département de l’Education et des Affaires sociales de la République et
-Canton du Jura. La décision de réévaluer les montants des écolages intervient
-huit mois avant chaque échéance de la convention.
+Ces montants seront au besoin réévalués tous les trois ans d’un commun accord entre la Direction de l’Instruction publique du Canton de Berne et le Département de l’Education et des Affaires sociales de la République et Canton
+du Jura. La décision de réévaluer les montants des écolages intervient huit
+mois avant chaque échéance de la convention.
 4
 
 La décision d’autoriser un élève à fréquenter l’école dans une commune de
-l’autre canton et la décision d’accueillir un élève d’une commune de l’autre
-canton ne peuvent être en aucun cas subordonnées à un accord sur le
-montant de l’écolage.
+l’autre canton et la décision d’accueillir un élève d’une commune de l’autre canton ne peuvent être en aucun cas subordonnées à un accord sur le montant de
+l’écolage.
 Art. 4
 1
-Les litiges éventuels entre les communes ou entre les parents et une
-commune sont réglés de la manière suivante:
+Les litiges éventuels entre les communes ou entre les parents et une commune sont réglés de la manière suivante:
 1.
 2.
 3.
@@ -90,11 +82,8 @@ commune sont réglés de la manière suivante:
 Les litiges entre les communes portant sur le montant de l'écolage sont
 tranchés par l'autorité scolaire cantonale dont dépend la commune de
 l'accueil.
-La même règle sera appliquée lorsqu'une commune d'accueil refuse
-d'accepter un élève.
-La décision appartient à l'autorité scolaire cantonale dont dépend la
-commune de domicile lorsque celle-ci refuse de donner son accord à une
-fréquentation scolaire transfrontalière ou refuse de verser un écolage dû à
+La même règle sera appliquée lorsqu'une commune d'accueil refuse d'accepter un élève.
+La décision appartient à l'autorité scolaire cantonale dont dépend la commune de domicile lorsque celle-ci refuse de donner son accord à une fréquentation scolaire transfrontalière ou refuse de verser un écolage dû à
 ce titre.
 
 Art. 5
@@ -111,8 +100,7 @@ Le règlement financier prévu à l’article 3 s’applique à tous les cas dem
 en suspens depuis 1979.
 Art. 7
 1
-La présente convention ne concerne pas la fréquentation de la division
-prégymnasiale du gymnase régional de Laufental – Thierstein.
+La présente convention ne concerne pas la fréquentation de la division prégymnasiale du gymnase régional de Laufental – Thierstein.
 
 3
 
@@ -120,11 +108,9 @@ prégymnasiale du gymnase régional de Laufental – Thierstein.
 
 Art. 8
 1
-La présente convention, qui sera portée à la connaissance de toutes les
-communes concernées des cantons de Berne et du Jura, entre en vigueur le
-1er août 1983 et est conclue jusqu’au 31 juillet 1986. Elle est renouvelable
-tacitement par période de trois années. Elle peut être dénoncée à l’échéance
-de chaque période avec un préavis de six mois.
+La présente convention, qui sera portée à la connaissance de toutes les communes concernées des cantons de Berne et du Jura, entre en vigueur le
+1er août 1983 et est conclue jusqu’au 31 juillet 1986. Elle est renouvelable tacitement par période de trois années. Elle peut être dénoncée à l’échéance de
+chaque période avec un préavis de six mois.
 
 Berne, le 17 août 1983
 Au nom du Conseil-exécutif du Canton de
@@ -153,9 +139,9 @@ Décision
 25.09.2009
 15.10.2012
 10.08.2015
+25.05.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1983
 01.01.1990
 01.08.1995
@@ -166,6 +152,7 @@ vigueur
 01.08.2010
 01.08.2013
 01.08.2016
+01.08.2019
 
 Elément
 
@@ -174,6 +161,7 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 3 al. 2
 Art. 3 al. 2
 Art. 3 al. 2
 Art. 3 al. 2
@@ -194,9 +182,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 16-052
--
+18-045
 
 5
 
@@ -217,6 +206,7 @@ Art. 3 al. 2
 Art. 3 al. 2
 Art. 3 al. 2
 Art. 3 al. 2
+Art. 3 al. 2
 
 17.08.1983
 31.03.1989
@@ -228,9 +218,9 @@ Art. 3 al. 2
 25.09.2009
 15.10.2012
 10.08.2015
+25.05.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1983
 01.01.1990
 01.08.1995
@@ -241,6 +231,7 @@ vigueur
 01.08.2010
 01.08.2013
 01.08.2016
+01.08.2019
 
 Modification
 
@@ -256,6 +247,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 16-052
--
+18-045
