@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2019-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2095/show_as_json"
+version: "2019-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.07.2019)
+Vom 21.03.2006 (Stand 01.08.2019)
 
 Der Regierungsrat,
 
@@ -514,25 +514,25 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - b. Hauptabteilung Volksschule und Sport
   -  Sport
   -  Sonderpädagogik
-  -  Beratung für Fremdsprachige/Integration
-  -  Sportschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  Integration
+  -  …
   -  Familie
   -  Abteilung Volksschule
   -  Aufsicht und Qualitätsmanagement
   -  Lehrmittelverlag
   -  Abteilung Abklärungsstelle
   -  Schulpsychologischer Dienst
-  -  Logopädischer Dienst
+  -  …
 - c. Hauptabteilung Höheres Schulwesen und Berufsbildung
   -  Berufsbildung
-  -  Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  …
   -  Berufsberatung
   -  Fach-/Fachhochschulen, Universitäten
-  -  Kantonsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  -  Berufsmaturitätskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  -  Gewerblich-industrielle Berufsfachschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  -  Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  -  Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  Kantonsschule mit Sportschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  Gewerblich-industrielle Berufsfachschule mit Brückenangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  Bildungszentrum Gesundheit und Soziales, BZGS (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  …
 - d. Hauptabteilung Kultur
   -  Landesarchiv
   -  Kulturpflege
@@ -724,6 +724,15 @@ SBE IX/6 318
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5. | geändert | SBE 2018 51 |
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5.1. | eingefügt | SBE 2018 51 |
 | 18.06.2019 | 01.07.2019 | Art. A2-5 Abs. 1, c., 1.2. | geändert | SBE 2019 11 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, b., 0.3. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, b., 0.4. | aufgehoben | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, b., 2.2. | aufgehoben | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 0.1.1. | aufgehoben | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 1. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 2. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 3. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 4. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 5. | aufgehoben | SBE 2019 27 |
 | 25.06.2019 | 01.07.2019 | Art. A2-6 Abs. 1, d., 1.4. | eingefügt | SBE 2019 13 |
 
 # Änderungstabelle - Nach Artikel
@@ -762,8 +771,17 @@ SBE IX/6 318
 | Art. A2-2 Abs. 1, d., 0.6. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
 | Art. A2-2 Abs. 1, e. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 22 |
 | Art. A2-3 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
+| Art. A2-3 Abs. 1, b., 0.3. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
+| Art. A2-3 Abs. 1, b., 0.4. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
 | Art. A2-3 Abs. 1, b., 0.5. | 02.07.2015 | 01.08.2015 | eingefügt | SBE 2015 25 |
+| Art. A2-3 Abs. 1, b., 2.2. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
+| Art. A2-3 Abs. 1, c., 0.1.1. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
+| Art. A2-3 Abs. 1, c., 1. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
+| Art. A2-3 Abs. 1, c., 2. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
 | Art. A2-3 Abs. 1, c., 3. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-3 Abs. 1, c., 3. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
+| Art. A2-3 Abs. 1, c., 4. | 18.06.2019 | 01.08.2019 | geändert | SBE 2019 27 |
+| Art. A2-3 Abs. 1, c., 5. | 18.06.2019 | 01.08.2019 | aufgehoben | SBE 2019 27 |
 | Art. A2-4 | 24.03.2009 | 24.03.2009 | totalrevidiert | SBE XI/2 132 |
 | Art. A2-4 | 08.03.2011 | 01.06.2011 | totalrevidiert | SBE XII/1 74 |
 | Art. A2-4 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
