@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "416.311"
 title: "Ordonnance concernant les subsides de formation"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/50571/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/50572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9557"
 format: "pdf"
 ---
@@ -694,15 +694,14 @@ Dépenses
 1. Principes
 
 Art. 50 1 Les dépenses de la personne en formation sont calculées en tenant
-compte des frais de formation, des frais de transport, des frais de repas et de
-logement lorsqu'ils sont justifiés par l'éloignement du lieu de formation, ainsi
-que d'un forfait pour d'autres frais.
+compte des frais de formation, des frais de transport, des frais de repas
+lorsqu'ils sont justifiés par l'éloignement du lieu de formation, des frais de
+logement et d'entretien à l'extérieur du domicile familial lorsqu'ils sont justifiés
+au sens de l'article 54, ainsi que d'un forfait pour d'autres frais.5)
 2 La
 
 Section des bourses et prêts d’études peut exceptionnellement tenir
-compte des impôts payés par la personne en formation sauf s’ils sont déjà pris
-en compte dans le calcul d’une autre manière, en particulier dans la
-détermination du salaire antérieur.
+compte des impôts payés par la personne en formation.5)
 3 Une
 
 modification des dépenses de la personne en formation peut être
@@ -743,26 +742,31 @@ formation.
 2 Dans des cas exceptionnels justifiés par des impératifs de la formation, une
 
 participation aux frais de repas du soir est également prise en compte.
-5. Frais en cas
-d’éloignement du
-lieu de formation
+5. Frais de
+logement et
+d'entretien à
+l'extérieur du
+domicile familial
 
-Art. 54 1 Les frais engendrés par l'entretien et le logement sont justifiés par
-l'éloignement du lieu de formation lorsque la personne ne peut raisonnablement
-pas rentrer quotidiennement à son domicile et que le logement se trouve à
-proximité du lieu de formation. Exceptionnellement et pour des motifs
-impérieux, un logement à l’extérieur du domicile familial peut être pris en
-compte même s’il n’est pas justifié par l’éloignement du lieu de formation.
-2 Un forfait pour la pension complète est pris en compte en lieu et place des
+Art. 545) 1 Les frais engendrés par l'entretien et le logement à l'extérieur du
+domicile familial sont justifiés lorsque la personne en formation suit une
+formation hors canton ou si elle a terminé une première formation permettant
+l'exercice d'une profession et a été financièrement indépendante pendant trois
+années consécutives.
+2 Exceptionnellement et pour des motifs impérieux, un logement à l’extérieur du
+
+domicile familial peut être pris en compte même si les conditions fixées à
+l'alinéa 1 ne sont pas remplies.
+3 Les frais effectifs de logement, charges comprises, sont pris en considération
+
+jusqu'à concurrence du forfait maximal autorisé.
+4 Un forfait pour la pension complète est pris en compte en lieu et place des
 
 frais de repas.
-3 Les frais de logement, charges comprises, sont pris en considération selon
+5 Une modification des frais de logement et d'entretien à l'extérieur du domicile
 
-les frais effectifs jusqu'à concurrence du forfait maximal autorisé.
-4 Une modification des frais en cas d’éloignement du lieu de formation peut être
-
-prise en compte même si elle est postérieure à la date de l’état de fait
-déterminant au sens de l’article 66.
+familial peut être prise en compte même si elle est postérieure à la date de l’état
+de fait déterminant au sens de l’article 66.
 6. Forfait pour
 autres frais
 
@@ -786,6 +790,10 @@ Art. 57 Lorsque la personne en formation ne dispose d’aucun revenu au sens
 des articles 58 à 60, il est tenu compte d'un montant forfaitaire qui peut être
 fonction de l’âge.
 
+14
+
+416.311
+
 2. Indemnités
 journalières
 
@@ -794,43 +802,22 @@ Les montants nets des indemnités journalières de
 l'assurance- chômage, de l’assurance-maladie, de l'assurance-accidents et de
 l'assurance-invalidité sont pris en compte comme revenu.
 
-14
+3. Apprentissage, stage et
+contrat de travail
 
-416.311
-
-3. Apprentissage
-et stage
-
-Art. 59 Les revenus bruts de la personne en formation provenant d'un contrat
-d'apprentissage ou de stage sont pris en compte dans les proportions
-suivantes :
-a) 80 % si elle a moins de 25 ans;
-b) 50 % si elle a plus de 25 ans;
-c) 80 % si elle est mariée, en partenariat enregistré ou en concubinage.
-
-4. Autres
-revenus
-
-Art. 60 1 La part des autres revenus bruts de la personne en formation, en
-particulier le salaire de vacances, qui dépasse la différence entre les frais
-reconnus et le montant du subside selon les articles 51 à 55, est prise en
+Art. 595) 1 Les revenus bruts de la personne en formation durant l'année de
+formation provenant d'un contrat d'apprentissage, d'un contrat de stage ou d'un
+contrat de travail, y compris le salaire de vacances, sont cumulés et pris en
 compte dans les proportions suivantes :
 a) 80 % si elle a moins de 25 ans;
 b) 50 % si elle a plus de 25 ans;
 c) 80 % si elle est mariée, en partenariat enregistré ou en concubinage.
-2 Si ces revenus sont réalisés durant l’année de formation et qu’ils ne peuvent
+2 Si certains revenus réalisés durant l'année de formation ne peuvent pas être
 
-pas être fixés de manière suffisamment précise durant celle-ci, ils seront pris
-en compte lors de l’année suivante.
-5. Salaire
-antérieur
-
-Art. 61 Le revenu total de la taxation fiscale précédant le début de l’année de
-formation est pris en compte. S’agissant des déductions, les articles 41 et 42
-sont applicables par analogie. Le solde est pris en compte à raison de 80 % et
-le résultat est réparti sur la durée ordinaire de la formation.
-
-6. Revenu du
+fixés de manière suffisamment précise durant celle-ci, ils sont pris en compte
+lors de l'année suivante.
+Art. 60 et 616)
+4. Revenu du
 conjoint, du
 partenaire
 enregistré ou du
@@ -843,7 +830,7 @@ enregistré ou du concubin et ajouté au revenu de la personne en formation.
 
 minimal est pris en compte. En présence d’enfants à charge jusqu’en deuxième
 année primaire, ce revenu n’est pas pris en compte.
-7. Revenu de la
+5. Revenu de la
 personne ayant
 charge d’enfants
 
@@ -1040,11 +1027,17 @@ Le chancelier : Jean-Christophe Kübler
 2)
 3)
 4)
+5)
+
+6)
 
 RSJU 416.31
 RS 210
 RS 281.1
 RSJU 175.1
+Nouvelle teneur selon le ch. I de l'ordonnance du 4 juin 2019, en vigueur depuis le 1 er août
+2019
+Abrogés par le ch. I de l'ordonnance du 4 juin 2019, en vigueur depuis le 1 er août 2019
 
 19
 
