@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.173"
 title: "Verordnung über Prüfungsentschädigungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.173/versions/1582/show_as_json"
+version: "2019-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.173/versions/2730/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/776"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Prüfungsentschädigungen
 
-Vom 20.12.2000 (Stand 01.01.2013)
+Vom 20.12.2000 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,28 +23,17 @@ beschliesst:
 
 ###### § 1 Entschädigungen für Prüfungsabnahmen
 
-<sup>1</sup> Die Entschädigung der Prüfungskommissionsmitglieder sowie der Prüfungsexpertinnen und -experten beträgt
+<sup>1</sup> Die Entschädigung der Prüfungskommissionsmitglieder sowie der Prüfungsexpertinnen und -experten beträgt für Prüfungen an Mittelschulen gemäss Auftrag Fr. 60.– pro Stunde. \*
 
 - a) \* …
-- b) \* für Prüfungen an kantonalen Schulen:
-  -  pauschal Fr. 320.– für den ganzen Tag,
-  -  pauschal Fr. 160.– für den halben Tag,
-  -  Fr. 45.– für Kurzeinsätze bis höchstens eine Stunde.
+- b) \* …
 - c) \* …
 
-<sup>2</sup> Abgegolten werden die Prüfungsvorbereitung, die Prüfungsabnahme, die Korrekturen, die Bewertung von Prüfungen, das Erstellen von Gutachten und die Sitzungsteilnahmen im Rahmen von Prüfungen.
+<sup>2</sup> … \*
 
-###### § 2 \* Entschädigungen für Prüfungsvorbereitungen
+###### § 2 \* …
 
-<sup>1</sup> Beschränkt sich die Mitarbeit ausschliesslich auf die Prüfungsvorbereitung, wird eine Entschädigung entsprechend der Tätigkeit gemäss § 1 Abs. 1 lit. b und c von Fr. 45.– beziehungsweise Fr. 34.– pro Stunde ausgerichtet.
-
-###### § 3 Änderung geltenden Rechts
-
-<sup>1</sup> … \*
-
-<sup>2</sup> Die Verordnung über die Entschädigung der Expertentätigkeit an Prüfungen im Rahmen der Berufsbildungsgesetzgebung vom 14. Januar 1991[^2] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
+###### § 3 \* …
 
 ###### § 4 Publikation und Inkrafttreten
 
@@ -74,17 +63,26 @@ Pfirter
 | 07.11.2007 | 01.01.2008 | § 1 Abs. 1, lit. c) | aufgehoben | 2007 S. 419 |
 | 04.07.2012 | 01.01.2013 | § 1 Abs. 1, lit. a) | aufgehoben | 2012/4-12 |
 | 04.07.2012 | 01.01.2013 | § 3 Abs. 1 | aufgehoben | 2012/4-12 |
+| 15.05.2019 | 01.08.2019 | § 1 Abs. 1 | geändert | 2019/3-12 |
+| 15.05.2019 | 01.08.2019 | § 1 Abs. 1, lit. b) | aufgehoben | 2019/3-12 |
+| 15.05.2019 | 01.08.2019 | § 1 Abs. 2 | aufgehoben | 2019/3-12 |
+| 15.05.2019 | 01.08.2019 | § 2 | aufgehoben | 2019/3-12 |
+| 15.05.2019 | 01.08.2019 | § 3 | aufgehoben | 2019/3-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.2000 | 01.04.2001 | Erstfassung | 2001 S. 5 |
+| § 1 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-12 |
 | § 1 Abs. 1, lit. a) | 04.07.2012 | 01.01.2013 | aufgehoben | 2012/4-12 |
 | § 1 Abs. 1, lit. b) | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 319 |
+| § 1 Abs. 1, lit. b) | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-12 |
 | § 1 Abs. 1, lit. c) | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 419 |
+| § 1 Abs. 2 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-12 |
 | § 2 | 05.11.2003 | 01.01.2004 | totalrevidiert | 2003 S. 319 |
+| § 2 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-12 |
+| § 3 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-12 |
 | § 3 Abs. 1 | 04.07.2012 | 01.01.2013 | aufgehoben | 2012/4-12 |
 
 [^1]: SAR 165.170
-[^2]: AGS Bd. 13 S. 417; aufgehoben (AGS 2007 S. 420)
