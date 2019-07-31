@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/53039/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/53041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Juli 2019)
+vom 24. September 2002 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -1589,18 +1589,22 @@ Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nich
 1
 
 16 Sonderbestimmungen
-16.1 Sonderbestimmungen für die Lehrpersonen und
-die Fachpersonen der schulischen Dienste
+16.1 Sonderbestimmungen für Lehrpersonen sowie für die
+Schulleitungen und die Fachpersonen der schulischen
+Dienste der kantonalen Schulen *
 § 75
 
 Geltung der Personalverordnung
-Für die Lehrpersonen und die Fachpersonen der Schulischen Dienste sind die Bestimmungen dieser Verordnung anzuwenden, unter Vorbehalt der Ausnahmen gemäss den
-folgenden Absätzen sowie der Sonderbestimmungen der §§ 76 ff. *
-1
-
+Die Bestimmungen dieser Verordnung sind, unter Vorbehalt der Ausnahmen gemäss
+den folgenden Absätzen sowie der Sonderbestimmungen der §§ 76–83, anzuwenden
+für *
+a. * die Lehrpersonen der öffentlichen Schulen des Kantons und der Gemeinden,
+b. * die Schulleitungen der kantonalen Schulen, ausgenommen die Sonderschulen und
+Sonderschulheime des Kantons,
+c. * die Fachpersonen der schulischen Dienste der kantonalen Schulen, ausgenommen
+die Sonderschulen und Sonderschulheime des Kantons.
 2
-
-Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste keine Anwendung:
+Folgende Bestimmungen dieser Verordnung finden für die Angestellten gemäss Absatz 1 keine Anwendung: *
 a.
 § 11 Absätze 1–3 Grundsatz zur Arbeitszeit,
 abis. * § 11a Arbeitszeitmodelle,
@@ -1611,6 +1615,12 @@ c.
 § 13 Allgemeine tägliche Arbeitszeit,
 d.
 § 14 Arbeitszeitsaldo,
+1
+
+28
+
+Nr. 52
+
 e.
 § 15 Ausgleich des Arbeitszeitsaldos,
 f.
@@ -1622,15 +1632,10 @@ h.
 i. * § 19 Arbeitszeiterfassung,
 j.
 § 34 Ordentlicher Ferienanspruch,
-
-28
-
-Nr. 52
-
 k.
 § 35 Anteilsmässiger Ferienanspruch.
 3
-Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste sinngemäss Anwendung:
+Folgende Bestimmungen dieser Verordnung finden für die Angestellten gemäss Absatz 1 sinngemäss Anwendung: *
 a.
 § 36 Ferienbezug,
 b.
@@ -1670,6 +1675,11 @@ frühzeitig bekannt. *
 
 Die Jahresarbeitszeit einer Lehrperson im Vollamt entspricht der von der Dienststelle
 Personal errechneten jährlichen Soll-Arbeitszeit.
+
+Nr. 52
+
+29
+
 4
 
 Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen
@@ -1677,15 +1687,6 @@ Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu lei
 pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe
 kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben
 basieren.12 *
-12
-
-Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der
-schulischen Dienste auf den 1. August 2006 in Kraft.
-
-Nr. 52
-
-29
-
 5
 
 Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt. *
@@ -1723,6 +1724,16 @@ die Absätze 3 und 4. *
 3
 
 Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. *
+
+12
+
+Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der
+schulischen Dienste auf den 1. August 2006 in Kraft.
+
+30
+
+Nr. 52
+
 4
 
 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen
@@ -1739,14 +1750,7 @@ Lehrpersonen, die neben ihrer Unterrichtstätigkeit zusätzlich zum Berufsauftra
 
 2
 
-13
-
 Die generellen Entlastungen werden im Anhang 2 zu dieser Verordnung geregelt.
-SRL Nr. 74
-
-30
-
-Nr. 52
 
 § 81 *
 
@@ -1784,13 +1788,57 @@ Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schul
 § 83
 1
 
+13
+
 Berufliche Weiterbildung *
 Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson. *
+
+SRL Nr. 74
+
+Nr. 52
+
+31
 
 2
 
 Sie soll im mehrjährigen Mittel fünf Prozent der Arbeitszeit einer Lehrperson an den
 Volksschulen sowie an den Berufs- und Mittelschulen umfassen und in der Regel während der unterrichtsfreien Zeit stattfinden. Die schulinterne Weiterbildung findet ausserhalb der Unterrichtszeit statt. *
+
+16.1a Sonderbestimmungen für die Schulleitungen, die
+Fachpersonen der schulischen Dienste und weitere
+Angestellte der Volksschulen *
+§ 83a *
+
+Geltung der Personalverordnung
+Die Bestimmungen dieser Verordnung sind, unter Vorbehalt der Ausnahmen gemäss
+den Absätzen 3–5, für die Schulleitungen, die Fachpersonen der schulischen Dienste sowie die weiteren Angestellten der kommunalen und kantonalen Volksschulen anzuwenden.
+1
+
+2
+
+Als weitere Angestellte der Volksschulen gelten die Fachpersonen der Tagesstrukturen,
+Sozialpädagoginnen und Sozialpädagogen, Klassenassistentinnen und Klassenassistenten sowie die Angestellten der kantonalen Fachstelle für Früherziehung und Sinnesbehinderungen.
+3
+
+Die Bestimmungen zum Beurteilungs- und Fördergespräch gemäss den §§ 62–65 finden sinngemäss Anwendung, wobei die Beurteilung nicht lohnwirksam ist.
+4
+
+Schulleiterinnen und Schulleiter und die zuständige Behörde können einvernehmlich
+Vertrauensarbeitszeit vereinbaren. § 11d findet sinngemäss Anwendung.
+5
+
+Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
+
+§ 83b *
+
+Berechnung des Pensums der Schulleitung
+Das Pensum der Schulleitung einer Volksschule berechnet sich gemäss Anhang 2 dieser
+Verordnung.
+1
+
+32
+
+Nr. 52
 
 16.2 Sonderbestimmungen für die Angestellten in
 landwirtschaftlichen Betrieben und Haushalten
@@ -1800,13 +1848,6 @@ landwirtschaftlichen Betrieben und Haushalten
 Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten
 richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche
 Arbeitsverhältnis vom 5. Mai 200014.
-14
-
-SRL Nr. 854a
-
-Nr. 52
-
-31
 
 17 Schlussbestimmungen
 § 85
@@ -1839,19 +1880,13 @@ Anstellungsverhältnisse aus der Zeit vor Inkrafttreten des Personalgesetzes vom
 26. Juni 2001 sind an die gemäss § 9 Absatz 2 des Personalgesetzes geltende Höchstdauer von Lehraufträgen und anderen befristeten Arbeitsverhältnissen nicht anrechenbar.
 1
 
-§ 89
-
-Inkrafttreten
-Die Verordnung tritt für das Staatspersonal am 1. Januar 2003, für die Lehrpersonen
-der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. Oktober 2003 und für die übrigen Lehrpersonen und die Fachpersonen der schulischen
-Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
-1
-
+14
 15
 16
 17
 18
 
+SRL Nr. 854a
 K 1989 1378 und G 1990 77 (SRL Nr. 52)
 G 1995 344 (SRL Nr. 56)
 SRL Nr. 75
@@ -1859,7 +1894,19 @@ Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die 
 am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss § 86
 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
 
-32
+Nr. 52
+
+§ 89
+
+33
+
+Inkrafttreten
+Die Verordnung tritt für das Staatspersonal am 1. Januar 2003, für die Lehrpersonen
+der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. Oktober 2003 und für die übrigen Lehrpersonen und die Fachpersonen der schulischen
+Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
+1
+
+34
 
 Nr. 52
 
@@ -2196,12 +2243,19 @@ Titel 9
 § 66 Abs. 2, c.
 § 67 Abs. 4
 § 72 Abs. 4
+Titel 16.1
 § 75 Abs. 1
+§ 75 Abs. 1
+§ 75 Abs. 1, a.
+§ 75 Abs. 1, b.
+§ 75 Abs. 1, c.
+§ 75 Abs. 2
 § 75 Abs. 2, abis.
 § 75 Abs. 2, ater.
 § 75 Abs. 2, b.
 § 75 Abs. 2, bbis.
 § 75 Abs. 2, i.
+§ 75 Abs. 3
 § 76
 § 77 Abs. 2
 § 77 Abs. 4
@@ -2216,14 +2270,19 @@ Titel 9
 § 83
 § 83 Abs. 1
 § 83 Abs. 2
+Titel 16.1a
+§ 83a
+§ 83b
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
 
-33
+35
 Beschlussdatum
 07.06.2005
 04.04.2017
@@ -2245,12 +2304,19 @@ Beschlussdatum
 16.01.2018
 13.02.2009
 14.12.2010
+15.01.2019
 11.04.2006
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
 18.09.2018
 18.09.2018
 18.09.2018
 18.09.2018
 18.09.2018
+15.01.2019
 10.06.2008
 05.03.2013
 17.06.2005
@@ -2265,12 +2331,17 @@ Beschlussdatum
 14.02.2017
 14.02.2017
 14.02.2017
+15.01.2019
+15.01.2019
+15.01.2019
 24.03.2015
 14.04.2016
 10.01.2017
+15.01.2019
 04.12.2012
 24.05.2016
 24.05.2016
+15.01.2019
 
 Inkrafttreten
 01.07.2005
@@ -2293,12 +2364,19 @@ Inkrafttreten
 01.02.2018
 01.03.2009
 01.01.2011
+01.08.2019
 01.08.2006
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.08.2019
 01.08.2008
 01.04.2013
 01.08.2006
@@ -2313,12 +2391,17 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2015
 12.06.2016
 01.08.2017
+01.08.2019
 01.08.2015
-01.08.2016
 01.01.2017
+01.08.2016
+01.08.2019
 
 Änderung
 geändert
@@ -2342,10 +2425,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -2361,12 +2451,17 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
 
 Fundstelle G
 G 2005 127
@@ -2389,12 +2484,19 @@ G 2018-008
 G 2018-008
 G 2009 55
 G 2010 358
+G 2019-003
 G 2006 91
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
 G 2018-054
 G 2018-054
 G 2018-054
 G 2018-054
 G 2018-054
+G 2019-003
 G 2008 225
 G 2013 57
 G 2005 148
@@ -2409,14 +2511,19 @@ G 2017-010
 G 2017-037
 G 2017-037
 G 2017-037
+G 2019-003
+G 2019-003
+G 2019-003
 G 2015 109
 G 2016 113
 G 2017-007
+G 2019-003
 G 2012 377
 G 2016 83
 G 2016 83
+G 2019-003
 
-34
+36
 
 Nr. 52
 
@@ -2733,7 +2840,7 @@ G 2017-010
 
 Nr. 52
 
-35
+37
 
 Beschlussdatum
 17.01.2017
@@ -2790,6 +2897,18 @@ Inkrafttreten
 18.09.2018
 18.09.2018
 20.11.2018
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
+15.01.2019
 11.06.2019
 
 01.08.2017
@@ -2829,6 +2948,18 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.07.2019
 
 Element
@@ -2877,6 +3008,18 @@ Element
 § 75 Abs. 2, bbis.
 § 75 Abs. 2, i.
 § 8a Abs. 1
+Titel 16.1
+§ 75 Abs. 1
+§ 75 Abs. 1, a.
+§ 75 Abs. 1, b.
+§ 75 Abs. 1, c.
+§ 75 Abs. 2
+§ 75 Abs. 3
+Titel 16.1a
+§ 83a
+§ 83b
+Anhang 1
+Anhang 2
 § 31 Abs. 2, b.
 
 Änderung
@@ -2934,6 +3077,18 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Name und Inhalt geändert
 aufgehoben
 
 G 2017-010
@@ -2973,63 +3128,65 @@ G 2018-054
 G 2018-054
 G 2018-054
 G 2018-073
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
+G 2019-003
 G 2019-020
 
 Nr. 52-A1
 
 1
 Anhang 1
-(Stand 01.08.2017)
+(Stand 01.08.2019)
 
 Unterrichtsverpflichtungen (§ 77 Absatz 3)
 A. Volksschulen
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 –
+–
+–
+–
+–
+–
+–
+–
 
 Lehrpersonen für den Kindergarten
+30 Lektionen zu 45 Minuten
 Lehrpersonen für die Primarschule
+30 Lektionen zu 45 Minuten
 (inkl. Lehrpersonen für die Sonderschulen)
-–
 Lehrpersonen für die Sekundarschule
+29 Lektionen zu 45 Minuten
 (inkl. Lehrpersonen für die Sonderschulen)
-–
-Lehrpersonen für die Fächer Technisches
-Gestalten, Hauswirtschaft und Sport
-–
-...
-–
+Lehrpersonen für die Fächer Textiles und
+30 Lektionen zu 45 Minuten
+Technisches Gestalten sowie Bewegung und Sport
 Lehrpersonen in Gruppen- und Einzelunterricht
-–
+30 Lektionen zu 45 Minuten
 Lehrpersonen für Integrative Förderung
+30 Lektionen zu 45 Minuten
 im Kindergarten und in der Primarschule
-–
 Lehrpersonen für Integrative Förderung
+29 Lektionen zu 45 Minuten
 in der Sekundarschule
-–
 Lehrpersonen für die Musikschule
-–
+38 Lektionen zu 45 Minuten
 Lehrpersonen für Musik und Bewegung
-–
-Betreuerin/Betreuer in Tagesstrukturen
-–
-Für Fachpersonen der schulischen Dienste beträgt
-der Zeitanteil für den Aufgabenbereich Kind und
-Bezugspersonen 75 Prozent der
-Normalarbeitszeit.
+30 Lektionen zu 45 Minuten
+
 Entlastung für Klassenlehrpersonen der Regelklassen
 Entlastung für Klassenlehrpersonen der Sonderschulen
-
-30 Lektionen zu 45 Minuten
-30 Lektionen zu 45 Minuten
-29 Lektionen zu 45 Minuten
-30 Lektionen zu 45 Minuten
-30 Lektionen zu 45 Minuten
-30 Lektionen zu 45 Minuten
-29 Lektionen zu 45 Minuten
-38 Lektionen zu 45 Minuten
-30 Lektionen zu 45 Minuten
-30 Lektionen zu 45 Minuten
 
 2 Lektionen pro Woche
 1 Lektion pro Woche
@@ -3090,17 +3247,14 @@ Brückenangeboten
 Entlastung für
 –
 –
+–
 
 Klassenlehrpersonen an Brückenangeboten
 kombinierte Angebote
-
-–
-
 schulische Angebote
 
-1/4 Lektion pro Woche und
+1/4 Lektion pro Woche und Klasse
 
-Klasse
 1 Lektion pro Woche und Klasse
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
@@ -3206,9 +3360,9 @@ Nr. 52-A2
 
 1
 Anhang 2
-(Stand 01.01.2017)
+(Stand 01.08.2019)
 
-Entlastungen an kantonalen Schulen (§ 80)
+Entlastungen (§ 80)
 A. Kantonsschulen
 Schulleitungen an Kantonsschulen:
 Die Basisentlastung beträgt
@@ -3300,13 +3454,19 @@ Nr. 52-A2
 B. Berufsschulen
 Entlastungspool an Berufsschulen:
 Die Basisentlastung beträgt pro Vollzeitpensum
-– an der Berufsschule mit bis zu 10 Vollzeitpensen
-– an der Berufsschule mit 11 bis 20 Vollzeitpensen
-– an der Berufsschule mit 21 bis 30 Vollzeitpensen
-– an der Berufsschule mit 31 bis 40 Vollzeitpensen
-– an der Berufsschule mit 41 bis 50 Vollzeitpensen
-– an der Berufsschule mit über 50 Vollzeitpensen
-Die Zusatzentlastung beträgt pro Lehrperson
+–
+–
+–
+–
+–
+–
+
+an der Berufsschule mit bis zu 10 Vollzeitpensen
+an der Berufsschule mit 11 bis 20 Vollzeitpensen
+an der Berufsschule mit 21 bis 30 Vollzeitpensen
+an der Berufsschule mit 31 bis 40 Vollzeitpensen
+an der Berufsschule mit 41 bis 50 Vollzeitpensen
+an der Berufsschule mit über 50 Vollzeitpensen
 
 1,8
 1,6
@@ -3315,52 +3475,28 @@ Die Zusatzentlastung beträgt pro Lehrperson
 1,3
 1,2
 
-–
-–
+Lektionen
+Lektionen
+Lektionen
+Lektionen
+Lektionen
+Lektionen
 
-0,25 Lektionen
-0,2 Lektionen
+Die Zusatzentlastung beträgt pro Lehrperson
+–
+–
 
 an der Berufsschule mit bis zu 30 Lehrpersonen
 an der Berufsschule mit über 30 Lehrpersonen
 
-Lektionen
-Lektionen
-Lektionen
-Lektionen
-Lektionen
-Lektionen
+0,25 Lektionen
+0,2 Lektionen
 
 Bei der Berechnung der Basisentlastung entspricht ein Vollzeitpensum 25 Pflichtlektionen.
 Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
 
-Entlastungen an Volksschulen (§ 80)
-Schulleitung
-–
-–
-
-pro Klasse
-zusätzliches Sockelpensum in Gemeinden mit
-– bis zu 60 Lernenden
-– 61 bis 120 Lernenden
-– 121 bis 180 Lernenden
-
-11⁄2
-
-Lektionen
-
-2
-21⁄2
-3
-
-Lektionen
-Lektionen
-Lektionen
-
-Integrative Förderung, integrative Sonderschulung, Tagesstrukturen und schulische
-Dienste sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt
-Richtlinien.
-Sonderfunktionen (Schulpool)
+C. Volksschulen
+Entlastung Sonderfunktionen (Schulpool)
 –
 
 pro Klasse
@@ -3371,3 +3507,24 @@ Lektion
 
 Integrative Förderung und schulische Dienste sind speziell zu berücksichtigen. Die
 Schulleitung ist für die Verwendung des Schulpools verantwortlich.
+
+Berechnung der Schulleitungspensen an der
+Volksschule (§ 83b)
+–
+–
+
+pro Klasse
+zusätzliches Sockelpensum in Gemeinden mit
+– bis zu 60 Lernenden
+– 61 bis 120 Lernenden
+– 121 bis 180 Lernenden
+
+5,25 Stellenprozente
+7
+Stellenprozente
+8,75 Stellenprozente
+10,5 Stellenprozente
+
+Integrative Förderung, integrative Sonderschulung, Tagesstrukturen und schulische
+Dienste sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt
+Richtlinien.
