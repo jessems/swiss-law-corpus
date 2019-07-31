@@ -3,970 +3,288 @@ jurisdiction: "GR"
 number: "425.000"
 title: "Gesetz über die Mittelschulen im Kanton Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47479/it"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/263024/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8908"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-425.000
+Legge concernente le scuole medie superiori del Cantone dei Grigioni (Legge sulle scuole medie superiori, LSMS)
 
-Legge concernente le scuole medie del Cantone dei Grigioni
-(Legge sulle scuole medie)
-del 7 ottobre 1962 (stato 1 gennaio 2016)
+del 23 ottobre 2018 (stato 1 agosto 2019)
 
-accettata dal Popolo il 7 ottobre 19621)
+Il Gran Consiglio del Cantone dei Grigioni[^1],
 
-1. Disposizioni generali
-Art. 1
-Scopo
-1
-Il Cantone provvede all'insegnamento medio tramite la gestione della Scuola cantonale grigione. *
-2
-Esso appoggia inoltre con speciali sussidi l'insegnamento nelle scuole medie private situate sul suo territorio.
-Art. 1bis *
-Parificazione dei sessi
-1
-Le designazioni di persone, funzioni e professioni nella presente legge si riferiscono ad ambedue i sessi, nella misura in cui dal senso della legge non risulti altrimenti.
-Art. 2 *
-Vigilanza e coordinamento
-1
-Esercitano la vigilanza sulle scuole medie grigioni:
-1. * la Commissione di vigilanza sulle scuole medie;
-2.
-il Dipartimento dell'educazione;
-3.
-il Governo.
-2
-Il coordinamento tra le scuole medie private nonché tra queste e la Scuola cantonale spetta al Dipartimento dell'educazione il quale conferisce incarichi alla Conferenza dei direttori delle scuole medie. *
+visto l'art. 89 cpv. 3 della Costituzione cantonale[^2],
 
-1)
+visto il messaggio del Governo del 19 giugno 2018[^3],
 
-M 26 mar. 1962, 7; PGC 1962, 114
+decide:
 
-* Tabelle con le modifiche in fondo all'atto normativo
+# 1. Disposizioni generali
 
-1
+###### Art. 1 Oggetto
 
-425.000
-Art. 2bis *
-Revoca dell'autorizzazione all'insegnamento
-1
-Il Dipartimento può revocare l'autorizzazione all'insegnamento e annotare la revoca
-nel diploma di insegnante, se manca l'idoneità all'insegnamento. In caso di sostanziali modifiche della situazione, il Dipartimento può annullare la revoca e rilasciare
-alla persona interessata un diploma di insegnante senza annotazione.
-2
-Il Dipartimento può rendere note alle autorità scolastiche cantonali di assunzione la
-revoca e la nuova concessione dell'autorizzazione all'insegnamento e le notifica
-all'ufficio incaricato della gestione di una lista nazionale degli insegnanti ai quali è
-stata ritirata l'autorizzazione all'insegnamento.
-3
-…*
-Art. 3
-Servizio medico scolastico
-1
-In tutte le scuole medie si effettua il servizio medico secondo le disposizioni della
-Confederazione e del Cantone.1) Le visite di controllo sono obbligatorie.
-Art. 3bis *
-Sussidi comunali
-1
-I comuni versano un sussidio per gli allievi residenti nel comune che seguono
-l'istruzione scolastica di base nella prima e nella seconda classe del liceo della durata
-di sei anni in una scuola media nel Cantone. L'importo dei sussidi si conforma alle
-spese complessive per allievo del grado superiore della scuola popolare dedotta la
-forfetaria cantonale per la scuola secondaria e ammonta a 14 550 franchi.
-2
-I comuni versano il sussidio per gli allievi della Scuola cantonale grigione all'Uffi cio competente per le scuole medie e quello per gli allievi delle scuole medie private
-alle scuole medie interessate.
-3
-L'ammontare del sussidio corrisponde allo stato dell'indice nazionale dei prezzi al
-consumo di 104,2 punti (indice base dicembre 2005). Il Governo stabilisce la compensazione del rincaro.
-Art. 3ter *
-Collaborazione
-1
-Nel campo d'applicazione della presente legge, il Governo decide in merito alla stipulazione di accordi di diritto amministrativo, in particolare in merito ad accordi sul le tasse scolastiche, nonché ad accordi sulla collaborazione e sul coordinamento con
-altri Cantoni e con l'estero, incluso il relativo finanziamento.
-2
-Il Cantone si fa carico delle spese che risultano da accordi di diritto amministrati vo.
-Art. 3quater * Bisogni educativi speciali
-1
-Gli allievi con bisogni educativi speciali hanno diritto a misure di sostegno confor memente all'articolo 43 capoverso 2 lettere a – c della legge scolastica.
-1)
+<sup>1</sup> La presente legge disciplina la gestione e il finanziamento delle scuole medie superiori nonché il riconoscimento dei loro diplomi secondo le direttive della Confederazione e della Conferenza svizzera dei direttori cantonali della pubblica educazione.
 
-2
+###### Art. 2 Definizioni
 
-Cfr. l'ordinanza governativa sul servizio medico scolastico, CSC 421.800
+<sup>1</sup> Le scuole medie superiori ai sensi della presente legge gestiscono almeno una delle seguenti sezioni:
 
-425.000
-Art. 3quinquies * Talenti particolari
-1
-Le scuole medie possono sostenere gli allievi dotati di particolari talenti, segnatamente nello sport. Il programma di sostegno va inoltrato al Governo per approvazione.
+- a) liceo;
+- b) scuola specializzata;
+- c) scuola media di commercio;
+- d) scuola media di informatica.
 
-2. La Scuola cantonale grigione
-Art. 4 *
-Incarico *
-1
-Nelle sue sezioni, la Scuola cantonale, con sede a Coira, impartisce agli allievi un
-insegnamento medio quale preparazione agli studi universitari. *
-a) * …
-b) * …
-2
-Essa promuove su fondamento cristiano il loro sviluppo intellettuale, spirituale e fisico. Al di sopra delle differenze in campo culturale, linguistico e confessionale essa
-pone l'accento sui fattori di reciproca comprensione e sui caratteri comuni e deve poter essere frequentata dagli appartenenti a tutte le confessioni senza pregiudizio della
-loro libertà di credenza e di coscienza. *
-Art. 5 *
-Organizzazione
-1
-La Scuola cantonale comprende:
-a)
-il ginnasio della durata di sei rispettivamente quattro anni;
-b)
-la scuola media di commercio;
-c) * la scuola specializzata.
-2
-…*
-Art. 6 *
-Scopo del ginnasio
-1
-Il ginnasio impartisce vaste nozioni di cultura generale e prepara agli studi presso
-un'università o una scuola politecnica federale. La formazione termina con la maturità liceale.
-2
-Il Governo emana disposizioni relative alla qualità della formazione e disciplina la
-procedura di ammissione unitaria. Esso può disporre misure volte a confrontare le
-prestazioni scolastiche.
-Art. 7
-Obiettivo della scuola media di commercio *
-1
-La scuola media di commercio prepara gli allievi alle professioni commerciali e
-trasmette loro, oltre alle conoscenze specifiche di base, un'adeguata cultura generale.
-Essa si conclude conformemente alla legislazione della Confederazione e del Cantone con l'attestato federale di capacità di impiegato di commercio con maturità professionale. *
-2
-…*
-3
+<sup>2</sup> Si distingue tra scuole medie superiori con ente responsabile cantonale (scuole medie superiori cantonali) e scuole medie superiori senza ente responsabile cantonale con mandato di prestazioni cantonale (scuole medie superiori private).
 
-425.000
-Art. 7bis *
-Obiettivo della scuola specializzata *
-1
-La scuola specializzata conferisce una cultura generale pratica come preparazione
-ai successivi studi presso scuole universitarie professionali di lavoro sociale e di professioni sanitarie, nonché presso alte scuole pedagogiche. La formazione si conclude
-con il certificato di scuola specializzata e la maturità specializzata. *
-2
-…*
-Art. 8 *
+<sup>3</sup> Gli allievi grigionesi sono persone in formazione che frequentano una scuola media superiore, che dimorano nel Cantone dei Grigioni con il consenso del rappresentante legale e hanno almeno un genitore il cui domicilio civile si trova nel Cantone. Al posto del domicilio civile dei genitori, in caso di loro decesso fa stato il domicilio civile del figlio.
 
-…
+###### Art. 3 Offerta decentralizzata di scuole medie superiori
 
-Art. 9 *
+<sup>1</sup> Tenendo conto di considerazioni di politica linguistica, regionale ed economica, il Cantone bada a un'offerta decentralizzata di scuole medie superiori per allievi grigionesi attraverso le seguenti misure:
 
-…
+- a) gestendo scuole medie superiori cantonali in una o più sedi;
+- b) erogando a scuole medie superiori private contributi per allievi grigionesi;
+- c) garantendo pari opportunità di accesso a una formazione di scuola media superiore ad allievi di lingua madre tedesca, romancia e italiana.
 
-Art. 10
-Tassa scolastica
-1
-Gli allievi sono tenuti a versare una tassa scolastica stabilita dal Governo in una tariffa graduale. Agli allievi bisognosi la tassa scolastica può essere rilasciata. 1)
-2
-Per la frequenza della prima e della seconda classe del liceo della durata di sei anni,
-che rientrano nell'istruzione scolastica di base, non va versata una tassa scolastica. *
-Art. 11 *
-Convitto
-1
-Il Cantone gestisce o finanzia uno o più convitti nei quali gli allievi della Scuola
-cantonale possono avere vitto e alloggio in ambiente familiare contro versamento di
-una retta modesta.2)
-Art. 12 *
+<sup>2</sup> Sulla base di considerazioni di politica linguistica, regionale ed economica, il Gran Consiglio decide in merito alla fondazione e alla soppressione di scuole medie superiori cantonali o di sedi distaccate di scuole medie superiori cantonali esistenti. Esso disciplina il finanziamento di nuove scuole medie superiori cantonali.
 
-…
+<sup>3</sup> Il Gran Consiglio decide in merito all'introduzione di ulteriori sezioni o alla soppressione di sezioni esistenti conformemente all'articolo 2 capoverso 1.
 
-3. Le scuole medie private
-Art. 13
-Nozione
-1
-Sono scuole medie private ai sensi della presente legge tutte quelle non dipendenti
-dal Cantone.
+###### Art. 4 Mandato e coordinamento
 
-1)
+<sup>1</sup> Le scuole medie superiori garantiscono un'offerta formativa strutturata secondo le prescrizioni federali e cantonali, la quale:
 
-2)
+- a) prepari gli allievi a formazioni universitarie e ad altre formazioni superiori e trasmetta loro una cultura generale vasta e approfondita;
+- b) prepari gli allievi a compiti impegnativi nella società e nel mondo del lavoro.
 
-4
+<sup>2</sup> Le scuole medie superiori garantiscono la collaborazione nei punti di sovrapposizione con la scuola popolare e tengono conto delle formazioni bilingui nelle lingue cantonali nella scuola popolare.
 
-Vedi l'ordinanza governativa sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione, CSC 425.120
-Vedi ordinanza governativa sui pensionati delle scuole cantonali, CSC 420.200
+<sup>3</sup> Il compito di coordinamento tra le scuole medie superiori spetta all'Ufficio.
 
-425.000
-Art. 14
-Riconoscimento di attestati *
-1
-Il Governo può riconoscere i diplomi di maturità e di scuola specializzata conseguiti presso scuole medie private, se sono garantite una ripartizione regionale equilibrata delle scuole medie e la loro esistenza, se la scuola offre garanzie per una buona
-educazione e formazione e se le sue condizioni di ammissione e promozione nonché
-i programmi d'insegnamento sono sostanzialmente conformi alle disposizioni concernenti la Scuola cantonale. Programmi d'insegnamento e regolamenti d'esame necessitano dell'approvazione del Governo. *
-2
-Gli esami finali hanno luogo nelle scuole medie private. Il Dipartimento dell'educazione vi delega esperti cantonali. *
-3
-Gli attestati riconosciuti dal Cantone vengono firmati dall'autorità cantonale competente conformemente al diritto di rango superiore. *
-4
-Il Governo può richiedere alle autorità federali competenti di riconoscere anche in
-sede federale titoli di studio riconosciuti dal Cantone. *
-Art. 14bis *
-Scuole medie di commercio
-1
-Le scuole medie di commercio presso scuole medie private si concludono almeno
-con un attestato federale di capacità.
-2
-Il Governo può riconoscere dal punto di vista del diritto a sussidi le scuole medie di
-commercio, se sono rispettate le disposizioni del diritto federale e cantonale relative
-alla formazione professionale e alla cultura generale, se le condizioni di ammissione
-e di diploma corrispondono alle direttive cantonali e se la stabilità della scuola è garantita.
-3
-Il sussidio cantonale per allievo corrisponde al sussidio per allievo versato a scuole
-medie private.
-Art. 15 *
+###### Art. 5 Periodo scolastico annuale, vacanze, durata delle lezioni
 
-Sussidi
-a) Norma fondamentale
-1
-Il Cantone agevola la frequenza delle scuole medie private con titoli di studio rispettivamente certificati di conclusione di studi da esso riconosciuti oppure per i
-quali è stata avviata la procedura di riconoscimento, accordando alle stesse sussidi
-annui.
-Art. 16 *
-b) Presupposti
-1
-I sussidi vengono concessi agli allievi che dimorano durevolmente nel Cantone dei
-Grigioni col consenso del rappresentante legale e per quanto almeno un genitore abbia domicilio di diritto civile nel Cantone. Al posto del domicilio dei genitori alla
-loro morte subentra il domicilio di diritto civile del figlio.
-2
-Agli allievi per i quali il Cantone versa tali sussidi le scuole private possono richie dere una tassa scolastica nell'ambito dell'ordinanza governativa sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione.
+<sup>1</sup> Il periodo scolastico annuale è di 39 settimane. La procedura di ammissione e gli esami finali vengono svolti entro questo periodo scolastico.
 
-5
+<sup>2</sup> Il Dipartimento stabilisce le vacanze per le scuole medie superiori cantonali.
 
-425.000
-Art. 17
-c) Computo
-1
-Il Cantone versa annualmente alle scuole medie private per ciascun allievo ai sensi
-dell'articolo 16 un sussidio composto dalla forfetaria d'esercizio e dalla forfetaria
-d'investimento. La forfetaria d'esercizio corrisponde alle spese nette che risultano al
-Cantone per un allievo della Scuola cantonale e a una forfetaria per spese ammini strative. La forfetaria d'investimento è a destinazione vincolata e ammonta a
-3009 franchi (stato 31 dicembre 2012, indice svizzero dei prezzi delle costruzioni
-nell'edilizia, indice base ottobre 2010 = 100 punti). Per l'inizio dell'anno scolastico
-nel quale sarà posto in esercizio un eventuale nuovo edificio con mensa/mediateca,
-la forfetaria d'investimento salirà a 3487 franchi. *
-2
-Le scuole ricevono una forfetaria supplementare che con l'aumento del numero di
-allievi si riduce in modo lineare dal 15 per cento in caso di 30 allievi aventi diritto a
-sussidi fino al 2 per cento in caso di 300 allievi aventi diritto a sussidi. Per scuole
-con oltre 300 allievi aventi diritto a sussidi, la forfetaria supplementare ammonta al
-2 per cento. *
-3
-Il sussidio per allievi che danno origine a un sussidio comunale si riduce in misura
-di questo sussidio comunale. *
-4
-Per l'insegnamento nella prima lingua romancio o italiano in combinazione con una
-materia immersiva nella corrispondente lingua viene versata una forfetaria per le lingue dell'ammontare di 39 000 franchi per ciascun anno di scolarità (stato 31 dicembre 2013, indice nazionale dei prezzi al consumo, indice base dicembre 2010 =
-100 punti). *
-5
-Alle scuole medie i cui programmi di sostegno conformemente all'articolo 3quinquies
-sono stati approvati viene versata una forfetaria per talenti pari a 1000 franchi per allievo partecipante. *
-6
-La forfetaria d'esercizio viene ricalcolata ogni anno. La forfetaria d'investimento
-viene adeguata annualmente all'indice svizzero dei prezzi delle costruzioni. Le forfetarie per le lingue e per talenti vengono adeguate annualmente al rincaro secondo le
-direttive del Governo. *
-Art. 17bis *
-Sussidi a scuole di maturità per adulti
-1
-Il Cantone può concedere dei sussidi a delle scuole di maturità per adulti riconosciute a livello federale, a favore di diplomandi con domicilio di diritto civile nel
-Cantone dei Grigioni. I sussidi vengono concessi nei limiti dei mezzi stanziati annualmente nel preventivo.
-Art. 17ter *
-Sussidi a scuole medie nel Cantone del Ticino
-1
-Il Cantone può concedere per allievi con almeno un genitore che ha il domicilio di
-diritto civile nel Cantone dei Grigioni sussidi a scuole medie del Cantone Ticino. I
-sussidi vengono concessi in via definitiva nei limiti dei mezzi stanziati annualmente
-nel preventivo. *
+<sup>3</sup> Una lezione dura almeno 40 minuti. Si devono evitare cancellazioni di lezioni.
 
-6
+###### Art. 6 Vigilanza
 
-425.000
-Art. 18
-Modifica dei sussidi, sanzioni *
-1
-Se il Cantone dovesse fondare scuole medie proprie in vallate già provviste di
-scuole medie private, il Gran Consiglio potrà ridurre o revocare i sussidi di queste
-ultime. *
-2
-I sussidi possono essere ridotti o revocati dal Governo se in una scuola media privata la gestione o la qualità dell'insegnamento sono insoddisfacenti. *
-3
-Le scuole medie che disattendono intenzionalmente alla presente legge o ad atti
-normativi basati su di essa sono punite dal Dipartimento con una multa fino a
-100 000 franchi. *
+<sup>1</sup> La vigilanza sulle scuole medie superiori del Cantone dei Grigioni spetta:
 
-4. Vie legali *
-Art. 18bis *
-Vie legali
-1
-Nella procedura di ricorso il Dipartimento giudica:
-a)
-le decisioni concernenti il mancato superamento dell’esame di ammissione
-alle scuole medie grigionesi;
-b)
-le decisioni concernenti la mancata promozione nelle scuole medie grigionesi;
-c)
-le decisioni concernenti il mancato superamento dell’esame finale nelle scuole
-medie grigionesi.
-2
-Il termine di ricorso è di dieci giorni. *
+- a) alla Commissione di vigilanza sulle scuole medie superiori;
+- b) all'Ufficio;
+- c) al Dipartimento;
+- d) al Governo.
 
-5. Esecuzione ed entrata in vigore *
-Art. 19
-Esecuzione
-1
-Il Governo regola l'esecuzione della presente legge.
-Art. 19bis *
+<sup>2</sup> Il Governo nomina i membri della Commissione di vigilanza e ne disciplina i compiti.
 
-Modifica del diritto previgente1)
+<sup>3</sup> Il Dipartimento e l'Ufficio fungono da autorità di vigilanza.
 
-Art. 20
-Entrata in vigore
-1
-La presente legge entra in vigore per l'anno scolastico 1962-1963, una volta accettata dal Popolo.
-2
-Da tal momento sono abrogate tutte le disposizioni in contraddizione con essa.
+###### Art. 7 Garanzia della qualità
 
-1)
+<sup>1</sup> Il Governo emana disposizioni atte a garantire la qualità della formazione. Esso può disporre misure per confrontare le prestazioni scolastiche degli allievi.
 
-Le modifiche del diritto previgente non vengono indicate.
+<sup>2</sup> Il Governo disciplina la procedura di ammissione alle scuole medie superiori.
 
-7
+<sup>3</sup> Gli esami finali si tengono nelle scuole medie superiori. L'Ufficio designa gli esperti per questi esami.
 
-425.000
+###### Art. 8 Riconoscimento a livello nazionale
+
+<sup>1</sup> Il Governo può richiedere presso le istanze competenti il riconoscimento a livello nazionale dei diplomi riconosciuti dal Cantone.
+
+###### Art. 9 Dati statistici
+
+<sup>1</sup> Le scuole medie superiori sono tenute a fornire alle autorità di vigilanza i dati necessari per l'adempimento del mandato e per la garanzia della qualità.
+
+<sup>2</sup> Il Dipartimento può pubblicare i dati rilevati dalle autorità di vigilanza tenendo conto delle disposizioni in materia di protezione dei dati.
+
+###### Art. 10 Mandato di prestazioni 1. Principio
+
+<sup>1</sup> Le scuole medie superiori necessitano di un mandato di prestazioni.
+
+<sup>2</sup> Il mandato di prestazioni a scuole medie superiori private viene conferito dal Governo, di norma per quattro anni.
+
+<sup>3</sup> Il mandato di prestazioni a scuole medie superiori cantonali viene conferito annualmente dall'Ufficio.
+
+###### Art. 11 2. Contenuto
+
+<sup>1</sup> Il mandato di prestazioni stabilisce le condizioni per il riconoscimento dei diplomi finali, disciplina in particolare il preventivo nonché la presentazione dei conti e stabilisce la verifica del raggiungimento degli obiettivi.
+
+<sup>2</sup> Il Governo può stabilire l'obbligo per scuole medie superiori di promuovere in maniera particolare la lingua romancia o italiana.
+
+###### Art. 12 3. Condizioni
+
+<sup>1</sup> A una scuola media superiore senza ente responsabile cantonale può essere conferito un mandato di prestazioni se essa dimostra che:
+
+- a) l'attività è garantita per la durata del mandato di prestazioni;
+- b) la formazione trasmessa soddisfa i requisiti posti dalla legge e le disposizioni di promozione nonché i piani di studio corrispondono in sostanza alle disposizioni valide per le scuole medie superiori cantonali;
+- c) è data garanzia della qualità della formazione;
+- d) la sede si trova nel Cantone dei Grigioni;
+- e) esistono o possono essere costituite entro quattro anni dal conferimento del mandato di prestazioni riserve a destinazione vincolata nella misura del 15 per cento delle spese salariali annue, comprese le prestazioni sociali, a copertura di spese correnti in caso di difficoltà finanziarie.
+
+<sup>2</sup> A integrazione del capoverso 1, per nuove scuole medie superiori senza ente responsabile cantonale deve essere fornita prova della sussistenza del bisogno motivato da ragioni di politica linguistica, regionale ed economica.
+
+###### Art. 13 4. Revoca
+
+<sup>1</sup> Il Governo revoca il mandato di prestazioni a una scuola media superiore privata se non è più soddisfatta una condizione di cui all'articolo 12.
+
+###### Art. 14 Bisogni educativi speciali
+
+<sup>1</sup> Gli allievi con bisogni educativi speciali hanno diritto a misure di sostegno conformemente all'articolo 43 capoverso 2 lettere a - c della legge per le scuole popolari del Cantone dei Grigioni[^4].
+
+###### Art. 15 Talenti particolari
+
+<sup>1</sup> Le scuole medie superiori possono sostenere allievi dotati di particolari talenti, in particolare nei settori sport, musica, arti figurative nonché matematica e scienze naturali. Il programma di sostegno va inoltrato al Governo per approvazione.
+
+###### Art. 16 Servizio medico scolastico
+
+<sup>1</sup> Il servizio medico scolastico viene svolto nelle scuole medie superiori secondo le disposizioni della Confederazione e del Cantone. Le visite di controllo sono obbligatorie.
+
+<sup>2</sup> Le scuole medie superiori si assumono i costi delle visite di controllo.
+
+<sup>3</sup> Le scuole medie superiori designano il medico scolastico e ogni anno comunicano l'avvenuta designazione all'Ufficio.
+
+###### Art. 17 Collaborazione
+
+<sup>1</sup> Nel campo d'applicazione della presente legge, il Governo decide in merito alla stipulazione di accordi di diritto amministrativo, in particolare in merito ad accordi sulle tasse scolastiche, nonché ad accordi sulla collaborazione e sul coordinamento con altri Cantoni e con l'estero, incluso il relativo finanziamento.
+
+###### Art. 18 Divieto di insegnare
+
+<sup>1</sup> Se manca l'idoneità all'insegnamento, il Dipartimento può vietare a insegnanti di impartire lezioni nelle scuole medie superiori del Cantone. In caso di sostanziale cambiamento della situazione, esso può revocare il divieto.
+
+<sup>2</sup> Esso notifica il divieto e la sua revoca alle autorità scolastiche competenti per le assunzioni all'interno del Cantone e all'autorità competente a livello nazionale.
+
+# 2. Scuole medie superiori cantonali
+
+###### Art. 19 Offerta di formazione di scuole medie superiori cantonali
+
+<sup>1</sup> Le scuole medie superiori cantonali possono proporre le seguenti formazioni:
+
+- a) il liceo della durata di sei rispettivamente quattro anni;
+- b) la scuola media di commercio con maturità professionale;
+- c) la scuola specializzata con maturità specializzata;
+- d) la scuola media di informatica con maturità professionale.
+
+<sup>2</sup> Il Governo determina l'offerta di formazione delle scuole medie superiori cantonali. Nel fare ciò esso tiene conto delle esigenze della formazione nelle lingue cantonali.
+
+###### Art. 20 Piani di studio e organizzazione
+
+<sup>1</sup> I piani di studio nonché le strutture organizzative di scuole medie superiori cantonali vengono emanati dal Governo.
+
+###### Art. 21 Pensionato cantonale
+
+<sup>1</sup> Nella sede di Coira il Cantone gestisce un pensionato in cui gli allievi grigionesi ricevono vitto e alloggio a prezzi adeguati all'interno di una comunità domestica.
+
+# 3. Scuole medie superiori private
+
+###### Art. 22 Riconoscimento
+
+<sup>1</sup> I diplomi sono riconosciuti dal Cantone.
+
+<sup>2</sup> I piani di studio e le disposizioni di promozione richiedono l'approvazione del Governo.
+
+###### Art. 23 Situazione di difficoltà finanziaria
+
+<sup>1</sup> In caso di difficoltà finanziarie, la direzione strategica di una scuola media superiore privata è tenuta a informare senza indugio il Dipartimento.
+
+<sup>2</sup> In caso di difficoltà finanziarie comprovate, il Governo può sostenere una scuola media superiore privata con contributi particolari.
+
+<sup>3</sup> Per una scuola media superiore privata che si trova in difficoltà finanziarie, in conformità alle disposizioni della presente legge sulla base di considerazioni di politica linguistica, regionale ed economica il Gran Consiglio decide in via definitiva in merito al mantenimento della sede scolastica come parte dell'offerta decentralizzata di scuole medie superiori.
+
+# 4. Finanziamento
+
+###### Art. 24 Tassa scolastica degli allievi grigionesi
+
+<sup>1</sup> Il Governo stabilisce l'ammontare della tassa scolastica.
+
+<sup>2</sup> Per la frequenza della prima e della seconda classe del liceo della durata di sei anni non va versata alcuna tassa scolastica.
+
+###### Art. 25 Forfetaria di base
+
+<sup>1</sup> Per ciascun allievo grigionese, il Cantone eroga annualmente alle scuole medie superiori private una forfetaria di base composta dalla forfetaria d'esercizio e dalla forfetaria d'investimento.
+
+<sup>2</sup> La forfetaria d'esercizio corrisponde ai costi netti risultanti al Cantone per un allievo della scuola media superiore cantonale nella sede di Coira, in aggiunta a una forfetaria per costi amministrativi il cui ammontare è stabilito dal Governo.
+
+<sup>3</sup> La forfetaria d'investimento ammonta a 3487 franchi (indice svizzero dei prezzi delle costruzioni di 99,8 punti, indice base ottobre 2015).
+
+###### Art. 26 Forfetaria supplementare
+
+<sup>1</sup> Le scuole medie superiori private ricevono una forfetaria supplementare che con l'aumento del numero di allievi si riduce in modo lineare da al massimo il 15 per cento della forfetaria di base in caso di 30 allievi grigionesi fino ad al massimo il 2 per cento della forfetaria di base in caso di 300 allievi grigionesi. Per scuole medie superiori private con oltre 300 allievi grigionesi, la forfetaria supplementare ammonta al massimo al 2 per cento della forfetaria di base.
+
+###### Art. 27 Forfetaria per le lingue
+
+<sup>1</sup> Per l'insegnamento nella prima lingua romancio o italiano in combinazione con una materia immersiva nella corrispondente lingua, il Governo può versare alle scuole medie superiori private per allievi grigionesi una forfetaria per le lingue per ciascuna sezione pari al massimo a 39 000 franchi (stato dell'indice nazionale dei prezzi al consumo di 102,8 punti, indice base 2015).
+
+###### Art. 28 Forfetaria per talenti
+
+<sup>1</sup> Il Governo può versare ogni anno alle scuole medie superiori private i cui programmi di sostegno sono stati approvati una forfetaria per talenti per ciascun allievo grigionese partecipante pari al massimo a 1000 franchi (stato dell'indice nazionale dei prezzi al consumo di 102,8 punti, indice base 2015).
+
+###### Art. 29 Contributi comunali
+
+<sup>1</sup> Il comune di domicilio dei genitori o di un genitore di allievi grigionesi eroga un contributo comunale per allievi grigionesi che frequentano la prima o la seconda classe del liceo della durata di sei anni presso una scuola media superiore del Cantone. L'ammontare del contributo cantonale si conforma alle spese complessive per allievo del grado secondario I, dedotta la forfetaria cantonale per la scuola secondaria e ammonta a 14 550 franchi (stato dell'indice nazionale dei prezzi al consumo di 102,8 punti, indice base 2015).
+
+<sup>2</sup> Per allievi di prima o seconda classe che frequentano il liceo della durata di sei anni presso una scuola media superiore del Cantone dei Grigioni i cui genitori eleggono entrambi domicilio civile fuori Cantone nel corso dell'anno scolastico, i comuni versano il contributo comunale fino alla fine del corrispondente anno scolastico.
+
+<sup>3</sup> Per allievi grigionesi che danno origine a un contributo comunale, il totale della forfetaria di base e della forfetaria supplementare si riduce in misura di questo contributo comunale.
+
+###### Art. 30 Contributi a pensionati di scuole medie superiori private
+
+<sup>1</sup> Per allievi grigionesi il Governo può versare contributi a scuole medie superiori private destinati alla costruzione, alla manutenzione, all'arredo e all'esercizio di pensionati, a condizione che la scuola media superiore privata dimostri che vi è bisogno del pensionato.
+
+###### Art. 31 Indicizzazione
+
+<sup>1</sup> La forfetaria d'esercizio viene calcolata e stabilita ex novo ogni anno.
+
+<sup>2</sup> La forfetaria d'investimento viene adeguata ogni anno all'indice svizzero dei prezzi delle costruzioni.
+
+<sup>3</sup> Il Governo può adeguare al rincaro gli importi per il contributo comunale, la forfetaria per le lingue nonché la forfetaria per talenti per l'anno di formazione seguente. Fa stato il livello dell'indice nazionale dei prezzi al consumo a fine novembre.
+
+###### Art. 32 Contributi a scuole di maturità per adulti
+
+<sup>1</sup> Il Cantone può concedere contributi a scuole di maturità per adulti riconosciute a livello federale per persone in formazione con domicilio di diritto civile nel Cantone dei Grigioni.
+
+###### Art. 33 Contributi a scuole medie superiori del Cantone Ticino
+
+<sup>1</sup> Il Cantone può concedere contributi a scuole medie superiori del Cantone Ticino per allievi grigionesi.
+
+# 5. Rimedi giuridici
+
+###### Art. 34 Vie legali
+
+<sup>1</sup> Nella procedura di ricorso il Dipartimento giudica:
+
+- a) le decisioni concernenti il mancato superamento della procedura di ammissione cantonale alle scuole medie superiori;
+- b) le decisioni concernenti la mancata promozione presso scuole medie superiori;
+- c) le decisioni concernenti il mancato superamento dell'esame finale presso scuole medie superiori;
+- d) le decisioni concernenti l'esclusione dalla scuola media superiore.
+
+<sup>2</sup> Il termine di ricorso è di dieci giorni.
+
+# 6. Disposizione finale
+
+###### Art. 35 Riconoscimenti esistenti
+
+<sup>1</sup> I diplomi della Scuola cantonale grigione, che viene gestita come scuola media superiore cantonale nella sede di Coira, sono riconosciuti dal Cantone.
+
+<sup>2</sup> I riconoscimenti cantonali rilasciati dal Governo per i diplomi delle scuole medie superiori private rimangono validi finché non sarà disponibile un mandato di prestazioni conformemente all'articolo 10, tuttavia al massimo per quattro anni dall'entrata in vigore della presente legge.
 
 Tabella modifiche - Secondo decisione
-Decisione
-07.10.1962
-28.09.1986
-28.09.1986
-28.09.1986
-28.09.1986
-12.03.1995
-12.03.1995
-27.09.1998
-27.09.1998
-27.09.1998
-27.09.1998
-27.09.1998
-10.08.2004
-10.08.2004
-10.08.2004
-12.08.2004
-21.10.2004
-21.10.2004
-25.08.2005
-25.04.2006
-21.12.2006
-22.04.2008
-22.04.2008
-22.04.2008
-22.04.2008
-22.04.2008
-22.04.2008
-22.04.2008
-02.09.2008
-02.09.2008
-25.09.2012
-25.09.2012
-18.11.2014
-18.11.2014
-18.11.2014
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
 
-8
-
-Entrata in vigore
-07.10.1962
-01.08.1987
-01.08.1987
-01.08.1987
-01.08.1987
-01.01.1996
-01.01.1996
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-01.08.1999
-15.08.2004
-15.08.2004
-15.08.2004
-01.09.2005
-01.03.2005
-01.03.2005
-01.09.2005
-01.01.2007
-01.01.2007
-01.09.2008
-01.09.2008
-01.09.2008
-01.09.2008
-01.09.2008
-01.09.2008
-01.09.2008
-01.09.2008
-01.09.2008
-01.12.2012
-01.12.2012
-01.01.2016
-01.01.2016
-01.01.2016
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Elemento
-atto normativo
-Art. 7 cpv. 1
-Art. 12
-Art. 15
-Art. 16
-Art. 4
-Art. 14 cpv. 4
-Art. 1bis
-Art. 2
-Art. 11
-Art. 14 cpv. 2
-Art. 17 cpv. 1
-Titolo 4.
-Art. 18bis
-Titolo 5.
-Art. 1 cpv. 1
-Art. 2 cpv. 1, 1.
-Art. 9
-Art. 8
-Art. 2bis
-Art. 2bis cpv. 3
-Art. 2 cpv. 2
-Art. 5
-Art. 6
-Art. 7
-Art. 7 cpv. 2
-Art. 7bis
-Art. 14 cpv. 1
-Art. 18bis cpv. 2
-Art. 19bis
-Art. 17bis
-Art. 17ter
-Art. 3bis
-Art. 10 cpv. 2
-Art. 17 cpv. 3
-Art. 3ter
-Art. 3quater
-Art. 3quinquies
-Art. 4
-Art. 4 cpv. 1
-Art. 4 cpv. 1, a)
-Art. 4 cpv. 1, b)
-Art. 4 cpv. 2
-Art. 5 cpv. 1, c)
-Art. 5 cpv. 2
-Art. 7 cpv. 1
-Art. 7bis
-Art. 7bis cpv. 1
-Art. 7bis cpv. 2
-Art. 14
-Art. 14 cpv. 1
-Art. 14 cpv. 3
-Art. 14bis
-Art. 17 cpv. 1
-Art. 17 cpv. 2
-Art. 17 cpv. 4
-Art. 17 cpv. 5
-Art. 17 cpv. 6
-Art. 17ter cpv. 1
-Art. 18
-Art. 18 cpv. 1
-
-Cambiamento
-prima versione
-modifica
-abrogazione
-revisione totale
-revisione totale
-revisione totale
-modifica
-introduzione
-revisione totale
-revisione totale
-modifica
-modifica
-introduzione
-introduzione
-modifica
-modifica
-modifica
-abrogazione
-abrogazione
-introduzione
-abrogazione
-modifica
-revisione totale
-revisione totale
-modifica titolo
-abrogazione
-revisione totale
-modifica
-modifica
-introduzione
-revisione totale
-revisione totale
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica titolo
-modifica
-abrogazione
-abrogazione
-introduzione
-modifica
-abrogazione
-modifica
-modifica titolo
-modifica
-abrogazione
-modifica titolo
-modifica
-modifica
-introduzione
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-modifica titolo
-modifica
-
-Rimando AGS
-2005, 2724
-2005, 2724
-2006, 1797
-2006, 3315
-2014-031
-2014-031
-2014-031
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-
-425.000
-Decisione
-30.06.2015
-30.06.2015
-
-Entrata in vigore
-01.08.2015
-01.08.2015
-
-Elemento
-Art. 18 cpv. 2
-Art. 18 cpv. 3
-
-Cambiamento
-modifica
-introduzione
-
-Rimando AGS
-2015-023
-2015-023
-
-9
-
-425.000
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 23.10.2018 | 01.08.2019 | atto normativo | prima versione | 2019-012 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 1 cpv. 1
-Art. 1bis
-Art. 2
-Art. 2 cpv. 1, 1.
-Art. 2 cpv. 2
-Art. 2bis
-Art. 2bis cpv. 3
-Art. 3bis
-Art. 3ter
-Art. 3quater
-Art. 3quinquies
-Art. 4
-Art. 4
-Art. 4 cpv. 1
-Art. 4 cpv. 1, a)
-Art. 4 cpv. 1, b)
-Art. 4 cpv. 2
-Art. 5
-Art. 5 cpv. 1, c)
-Art. 5 cpv. 2
-Art. 6
-Art. 7
-Art. 7 cpv. 1
-Art. 7 cpv. 1
-Art. 7 cpv. 2
-Art. 7bis
-Art. 7bis
-Art. 7bis cpv. 1
-Art. 7bis cpv. 2
-Art. 8
-Art. 9
-Art. 10 cpv. 2
-Art. 11
-Art. 12
-Art. 14
-Art. 14 cpv. 1
-Art. 14 cpv. 1
-Art. 14 cpv. 2
-Art. 14 cpv. 3
-Art. 14 cpv. 4
-Art. 14bis
-Art. 15
-Art. 16
-Art. 17 cpv. 1
-Art. 17 cpv. 1
-Art. 17 cpv. 2
-Art. 17 cpv. 3
-Art. 17 cpv. 4
-Art. 17 cpv. 5
-Art. 17 cpv. 6
-Art. 17bis
-Art. 17ter
-Art. 17ter cpv. 1
-Art. 18
-Art. 18 cpv. 1
-Art. 18 cpv. 2
-Art. 18 cpv. 3
-Titolo 4.
-Art. 18bis
-Art. 18bis cpv. 2
 
-10
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 23.10.2018 | 01.08.2019 | prima versione | 2019-012 |
 
-Decisione
-07.10.1962
-12.08.2004
-27.09.1998
-27.09.1998
-21.10.2004
-22.04.2008
-25.04.2006
-21.12.2006
-18.11.2014
-30.06.2015
-30.06.2015
-30.06.2015
-12.03.1995
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-22.04.2008
-30.06.2015
-30.06.2015
-22.04.2008
-22.04.2008
-28.09.1986
-30.06.2015
-22.04.2008
-22.04.2008
-30.06.2015
-30.06.2015
-30.06.2015
-25.08.2005
-21.10.2004
-18.11.2014
-27.09.1998
-28.09.1986
-30.06.2015
-22.04.2008
-30.06.2015
-27.09.1998
-30.06.2015
-12.03.1995
-30.06.2015
-28.09.1986
-28.09.1986
-27.09.1998
-30.06.2015
-30.06.2015
-18.11.2014
-30.06.2015
-30.06.2015
-30.06.2015
-25.09.2012
-25.09.2012
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-10.08.2004
-10.08.2004
-02.09.2008
-
-Entrata in vigore
-07.10.1962
-01.09.2005
-01.08.1999
-01.08.1999
-01.03.2005
-01.09.2008
-01.01.2007
-01.01.2007
-01.01.2016
-01.08.2015
-01.08.2015
-01.08.2015
-01.01.1996
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.09.2008
-01.08.2015
-01.08.2015
-01.09.2008
-01.09.2008
-01.08.1987
-01.08.2015
-01.09.2008
-01.09.2008
-01.08.2015
-01.08.2015
-01.08.2015
-01.09.2005
-01.03.2005
-01.01.2016
-01.08.1999
-01.08.1987
-01.08.2015
-01.09.2008
-01.08.2015
-01.08.1999
-01.08.2015
-01.01.1996
-01.08.2015
-01.08.1987
-01.08.1987
-01.08.1999
-01.08.2015
-01.08.2015
-01.01.2016
-01.08.2015
-01.08.2015
-01.08.2015
-01.12.2012
-01.12.2012
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-15.08.2004
-15.08.2004
-01.09.2008
-
-Cambiamento
-prima versione
-modifica
-introduzione
-revisione totale
-modifica
-modifica
-introduzione
-abrogazione
-introduzione
-introduzione
-introduzione
-introduzione
-revisione totale
-modifica titolo
-modifica
-abrogazione
-abrogazione
-introduzione
-revisione totale
-modifica
-abrogazione
-revisione totale
-modifica titolo
-modifica
-modifica
-abrogazione
-revisione totale
-modifica titolo
-modifica
-abrogazione
-abrogazione
-abrogazione
-introduzione
-revisione totale
-abrogazione
-modifica titolo
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-revisione totale
-revisione totale
-modifica
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-revisione totale
-revisione totale
-modifica
-modifica titolo
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-
-Rimando AGS
-2005, 2724
-2006, 1797
-2006, 3315
-2014-031
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2005, 2724
-2014-031
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2014-031
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
-2015-023
--
-
-425.000
-Elemento
-Titolo 5.
-Art. 19bis
-
-Decisione
-10.08.2004
-02.09.2008
-
-Entrata in vigore
-15.08.2004
-01.09.2008
-
-Cambiamento
-modifica
-introduzione
-
-Rimando AGS
--
-
-11
+[^1]: PGC 2018/2019, 247
+[^2]: CSC 110.100
+[^3]: pagina 265
+[^4]: CSC 421.000
