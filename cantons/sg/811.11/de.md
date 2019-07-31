@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.11"
 title: "Steuerverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.11/versions/2485/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.11/versions/2515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 20.10.1998 (Stand 01.01.2019)
+vom 20.10.1998 (Stand 01.08.2019)
 
 Die Regierung des Kantons St.Gallen
 
@@ -47,14 +47,7 @@ als Verordnung:[^2]
 
 <sup>3</sup> Die Ausscheidung der Gemeindeanteile am Zuschlag zu den Gewinn- und Kapitalsteuern erfolgt in Fällen nach Art. 99<sup>bis</sup> des Steuergesetzes vom 9. April 1998[^3], in denen zudem weder ein steuerbarer Gewinn noch ein steuerbares Kapital vorliegt, zu gleichen Teilen unter den politischen Gemeinden, zu denen eine steuerrechtliche Zugehörigkeit besteht.\*
 
-###### Art. 4\* b) Anteil des katholischen Konfessionsteils an den Gemeindeanteilen der politischen Gemeinde St.Gallen
-
-<sup>1</sup> Angemessene Anteile des katholischen Konfessionsteils an den Gemeindeanteilen der politischen Gemeinde St.Gallen nach Art. 8 Abs. 2 des Steuergesetzes sind:
-
-- a) 14 Prozent für die Führung einer Sekundarschule;
-- b) 7 Prozent für die Führung einer Realschule.
-
-<sup>2</sup> Die Anteile werden jährlich nach der Anzahl Schüler mit Wohnsitz in der politischen Gemeinde St.Gallen aufgeteilt.
+###### Art. 4\* …
 
 ###### Art. 5 c) Anteile thurgauischer Schulgemeinden
 
@@ -834,6 +827,7 @@ nGS 33–117
 | Art. 3 | geändert | 44–27 | 23.12.2008 | *keine Angabe* |
 | Art. 3, Abs. 3 | eingefügt | 2015-043 | 16.12.2014 | 01.01.2015 |
 | Art. 4 | geändert | 47–25 | 13.12.2011 | *keine Angabe* |
+| Art. 4 | aufgehoben | 2019-014 | 04.12.2018 | 01.08.2019 |
 | Art. 9 | geändert | 47–25 | 13.12.2011 | *keine Angabe* |
 | Art. 9, Abs. 1 | geändert | 2016-034 | 15.12.2015 | 01.01.2016 |
 | Art. 12 | geändert | 42–23 | 12.12.2006 | *keine Angabe* |
@@ -1051,6 +1045,7 @@ nGS 33–117
 | 04.12.2018 | 01.01.2019 | Art. 1, Abs. 2 | geändert | 2019-014 |
 | 04.12.2018 | 01.01.2019 | Art. 2, Abs. 1 | geändert | 2019-014 |
 | 04.12.2018 | 01.01.2019 | Art. 2, Abs. 2 | geändert | 2019-014 |
+| 04.12.2018 | 01.08.2019 | Art. 4 | aufgehoben | 2019-014 |
 | 04.12.2018 | 01.01.2019 | Art. 29<sup>quinquies</sup> | eingefügt | 2019-015 |
 | 04.12.2018 | 01.01.2019 | Art. 78, Abs. 1, h) | geändert | 2019-014 |
 | 04.12.2018 | 01.01.2019 | Art. 78, Abs. 1, i) | eingefügt | 2019-014 |
