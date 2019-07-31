@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/2/1"
 title: "Verordnung über die Steuerung und die Aufgaben in der Berufsbildung"
 lang: "de"
-version: "2017-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/2/1/versions/1954/show_as_json"
+version: "2019-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/2/1/versions/2117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7670"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Steuerung und die Aufgaben in der Berufsbildung
 
 (Berufsbildungsverordnung, BBV)
 
-Vom 28.06.2017 (Stand 01.09.2017)
+Vom 28.06.2017 (Stand 01.08.2019)
 
 Der Landrat,
 
@@ -69,9 +69,9 @@ erlässt:
 
 ###### Art. 7 Berufsbildungskommission
 
-<sup>1</sup> Die kantonale Berufsbildungskommission amtet als Prüfungskommission für die Lehrabschluss- und Berufsmaturitätsprüfungen. Der Regierungsrat kann ihr weitere Aufgaben zuweisen.
+<sup>1</sup> Die kantonale Berufsbildungskommission amtet als Prüfungskommission. \*
 
-<sup>2</sup> Die Kommission wird aus Delegierten der Berufsfachschulen sowie der kantonalen Amtsstelle gebildet. Jede Aufsichtskommission bestimmt ein Mitglied aus dem Kreis der Organisationen der Arbeitswelt und eine Vertretung ihrer Schulleitung.
+<sup>2</sup> Der Regierungsrat regelt die Zusammensetzung sowie die weiteren Aufgaben der Kommission. \*
 
 SBE 2017 19
 
@@ -80,11 +80,15 @@ SBE 2017 19
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 28.06.2017 | 01.09.2017 | Erlass | Erstfassung | SBE 2017 19 |
+| 24.10.2018 | 01.08.2019 | Art. 7 Abs. 1 | geändert | SBE 2019 26 |
+| 24.10.2018 | 01.08.2019 | Art. 7 Abs. 2 | geändert | SBE 2019 26 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2017 | 01.09.2017 | Erstfassung | SBE 2017 19 |
+| Art. 7 Abs. 1 | 24.10.2018 | 01.08.2019 | geändert | SBE 2019 26 |
+| Art. 7 Abs. 2 | 24.10.2018 | 01.08.2019 | geändert | SBE 2019 26 |
 
 [^1]: GS IV B/51/1
