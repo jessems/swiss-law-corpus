@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.163"
 title: "Verordnung über den Vorkurs Pädagogik"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/2258/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/2260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/785"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Vorkurs Pädagogik (V Vorkurs Pädagogik)
-Vom 21. Mai 2003 (Stand 1. August 2018)
+Vom 21. Mai 2003 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) sowie die §§ 34
@@ -66,17 +66,17 @@ Schulleitung darauf aufmerksam zu machen.
 Die Zulassungsprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
 hat.
 § 3*
-Beginn
+Beginn und Dauer *
 1
-Die Schulleitung der AME legt den Beginn des Vorkurses unter Berücksichtigung
-des Datums der Aufnahmeprüfung an die Pädagogische Hochschule FHNW fest. *
+Der Vorkurs beginnt am zweiten Montag im August und dauert 27 Wochen (ohne
+Schulferien). *
 § 4
 Ausbildungsform; Kursangebot
 1
 Die Ausbildung setzt sich aus Direktunterricht und Selbststudium zusammen. Der
 Direktunterricht findet in der Regel an zwei Wochentagen statt.
 2
-Die einzelnen Ausbildungsmodule sind im Anhang festgelegt.
+Die einzelnen Fächer und Wochenlektionen sind im Anhang festgelegt. *
 § 5
 Kostentragung *
 1
@@ -144,6 +144,11 @@ Beschluss
 09.05.2018
 09.05.2018
 09.05.2018
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
+15.05.2019
 
 4
 
@@ -168,6 +173,11 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 §1
@@ -190,6 +200,11 @@ Ingress
 § 2a
 § 2b
 § 3 Abs. 1
+§3
+§ 3 Abs. 1
+§ 4 Abs. 2
+Anhang 1
+Anhang 2
 
 Änderung
 totalrevidiert
@@ -212,6 +227,11 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2006 S. 53
@@ -234,6 +254,11 @@ AGS 2018/4-18
 AGS 2018/4-18
 AGS 2018/4-18
 AGS 2018/4-18
+AGS 2019/3-14
+AGS 2019/3-14
+AGS 2019/3-14
+AGS 2019/3-14
+AGS 2019/3-14
 
 453.163
 
@@ -252,13 +277,18 @@ Ingress
 § 2a
 § 2b
 §3
+§3
 § 3 Abs. 1
+§ 3 Abs. 1
+§ 4 Abs. 2
 §5
 § 5 Abs. 1
 § 5 Abs. 1
 § 5 Abs. 2
 § 5 Abs. 2
 §6
+Anhang 1
+Anhang 2
 
 Beschluss
 19.05.2010
@@ -274,13 +304,18 @@ Beschluss
 09.05.2018
 09.05.2018
 05.07.2006
+15.05.2019
 09.05.2018
+15.05.2019
+15.05.2019
 03.05.2017
 21.01.2015
 03.05.2017
 21.01.2015
 03.05.2017
 05.07.2006
+15.05.2019
+15.05.2019
 
 Inkrafttreten
 01.08.2010
@@ -296,13 +331,18 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.09.2006
+01.08.2019
 01.08.2018
+01.08.2019
+01.08.2019
 01.08.2017
 01.08.2015
 01.08.2017
 01.08.2015
 01.08.2017
 01.09.2006
+01.08.2019
+01.08.2019
 
 Änderung
 geändert
@@ -318,6 +358,9 @@ eingefügt
 eingefügt
 eingefügt
 totalrevidiert
+Titel geändert
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -325,6 +368,8 @@ geändert
 geändert
 aufgehoben
 totalrevidiert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2010 S. 193
@@ -340,154 +385,69 @@ AGS 2018/4-18
 AGS 2018/4-18
 AGS 2018/4-18
 AGS 2006 S. 53
+AGS 2019/3-14
 AGS 2018/4-18
+AGS 2019/3-14
+AGS 2019/3-14
 AGS 2017/5-21
 AGS 2015/2-3
 AGS 2017/5-21
 AGS 2015/2-3
 AGS 2017/5-21
 AGS 2006 S. 53
+AGS 2019/3-14
+AGS 2019/3-14
 
 5
 
 453.163
+Anhang 2 * (Stand 1. August 2019)
 
-Anhang
+Stundentafel Vorkurs Pädagogik
 
-Anhang
-Modulbereiche
-
-Module*
-
-Anzahl
-Wochenlektionen
-
+Fach
 Deutsch
-
-1
-2
-3
-4
-
-(8 Wochen)
-(9 Wochen)
-(9 Wochen)
-(9 Wochen)**
-
-3
-3
-3
-3
-
 Mathematik
-
-1
-2
-3
-
-(11 Wochen)
-(14 Wochen)
-(10 Wochen)**
-
-2
-2
-2
-
-(9 Wochen)
-(11 Wochen)
-(6 Wochen)
-(9 Wochen)
-
-2
-2
-2
-2
-
-Fremdsprachen
-Französisch oder Englisch 1
-2
-3
-4
-Geistes- und
-Sozialwissenschaften
+Fremdsprachen:
+Französisch oder Englisch
+Geistes- und Sozialwissenschaften:
 Geschichte
-
-1
-2
-
-(27 Wochen)
-(8 Wochen)**
-
-1
-1
-
 Geografie
-
-1
-2
-
-(27 Wochen)
-(8 Wochen)**
-
-1
-1
-
+Naturwissenschaften:
 Biologie
-
-1
-2
-
-(25 Wochen)
-(10 Wochen)**
-
-1
-1
-
 Chemie
-
-1
-2
-
-(25 Wochen)
-(10 Wochen)**
-
-1
-1
-
 Physik
+Musische Fächer und Sport:
+Bildnerisches Gestalten
+Musik
+Sport
+Total Wochenlektionen
+1)
 
-1
-2
-
-(25 Wochen)
-(10 Wochen)**
-
-1
-1
-
-Naturwissenschaften
+2)
 
 *
 
-Bei kleineren Kursgruppen kann der Umfang der einzelnen Module auf Antrag der
-Rektorin respektive des Rektors und nach Rücksprache mit der Pädagogischen
-Hochschule FHNW durch das Departement Bildung, Kultur und Sport reduziert
-1)
-werden.
+Anzahl
+Wochenlektionen 1)
+3
+2
+2/3 2)
+1
+1
+1
+1
+1
+1
+1
+1
+15/16 2)
 
-** Bereitet auf die Zusatzanforderungen vor, welche die Aufnahmeprüfung des
-Diplomstudiengangs Lehrperson Sekundarstufe I im Vergleich zur Aufnahmeprüfung
-des Diplomstudiengangs Lehrperson Kindergartenstufe respektive Lehrperson
-Primarstufe stellt.
-1)
+Die Anzahl Wochenlektionen bezieht sich auf die Dauer des Lehrgangs
+von 27 Wochen.
+Im 3. Quartal des Lehrgangs, während 7 Wochen.
 
-Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. September 2006 (AGS 2006
-S. 53).
+Anhang 2 zur Verordnung über den Vorkurs Pädagogik (V Vorkurs Pädagogik) vom
+21. Mai 2003 (SAR 453.163)
 
 1
-
-453.163
-
-2
-
-Anhang
