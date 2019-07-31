@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/131130/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/131133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ bengebäude und die für den Schulunterricht erforderlichen Aussenanlagen.
 Empfehlungen über Mindestanforderungen, Richtraumflächen und weitere Erfordernisse an Schulhausanlagen.
 4 Bei der Subventionierung von besonderen Privatschulen im Sinne
 von § 72 VSG3 sind die Empfehlungen gemäss Abs. 3 verbindlich.
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 1
 
@@ -145,7 +145,7 @@ a. es für sie oder ihn oder für die Lehrpersonen unzumutbar ist, dass Schulort
 die Schülerin oder der Schüler weiterhin die angestammte Klasse Abs. 3 VSG)
 besucht,
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 3
 
@@ -240,7 +240,7 @@ Richtlinien.
 den Schulen sowie den Fachstellen in Fragen der Gesundheitsberatung, Gesundheitserziehung, Gesundheitsförderung und Prävention
 zusammen.
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 5
 
@@ -321,7 +321,7 @@ Unterricht zu verwenden.
 3 Können die Lehrmittel nur mit technischer Ausstattung, insbesondere Informatikmitteln oder audiovisuellen Geräten, benützt werden,
 kann die Bildungsdirektion qualitative und quantitative Mindestanforderungen an die Ausstattung festlegen.
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 7
 
@@ -405,32 +405,18 @@ VSG)
 2 Der Stundenplan gilt in der Regel für ein Schuljahr und nennt Ort
 und Zeit von Unterricht und Betreuung. Halbe Lektionen sind nicht
 zulässig.
-3 Die Unterrichts- oder Betreuungszeiten am Vormittag dauern
-grundsätzlich von 8 bis 12 Uhr. Sofern es die Organisation einer Schule
-erfordert, kann die Schulpflege die Unterrichts- oder Betreuungszeiten um höchstens 20 Minuten pro Vormittag verkürzen. Grössere
-Abweichungen für besondere Schulanlässe bleiben vorbehalten.
+3 Die Blockzeiten dauern grundsätzlich von 8 bis 12 Uhr. Sofern es
+die Organisation einer Schule erfordert, kann die Schulpflege die Blockzeiten um höchstens 20 Minuten pro Vormittag verkürzen. Grössere Abweichungen für besondere Schulanlässe bleiben vorbehalten.25
 4 Kann eine Lehrperson den Unterricht nicht erteilen, ist eine Stellvertretung zu organisieren oder eine anderweitige Betreuung zu gewährleisten.
-§ 27. 1 Die Gemeinden erheben den Bedarf an Tagesstrukturen Tagesstrukturen (§ 27 Abs. 3
-über Befragungen oder über die allgemeine Elternmitwirkung.
-VSG)
+§ 27.26
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 9
 
 412.101
 
 Volksschulverordnung (VSV)
-
-2 Sie stellen in der Zeit zwischen 7.30 Uhr und 18.00 Uhr dem tatsächlichen Bedarf entsprechende weiter gehende Tagesstrukturen zur
-Verfügung.13
-3 Besteht für gewisse Zeiten bei weniger als zehn Schülerinnen
-oder Schülern pro Schule Bedarf an weiter gehenden Tagesstrukturen,
-sind Lösungen im Einzelfall zulässig.13
-4 Können Schülerinnen und Schüler den Weg zwischen Schule und
-weiter gehenden Tagesstrukturen aufgrund der Länge oder Gefährlichkeit nicht selbstständig zurücklegen, ordnet die Schulpflege geeignete Massnahmen an.20
-5 Die Elternbeiträge für alle Leistungen im Zusammenhang mit
-Tagesstrukturen dürfen höchstens kostendeckend sein.20
 
 Absenzen
 (§ 28 VSG)
@@ -468,6 +454,18 @@ Fächer
 oder Teilen davon dispensieren.
 2 Die Dispensation erfolgt zugunsten eines Unterrichts in anderen
 Fächern oder Lerninhalten.
+3 Eine Dispensation setzt eine Gesamtbeurteilung im Sinne von
+§ 33 Abs. 2 und 3 voraus.
+
+Jokertage
+
+§ 30.10 1 Die Schülerinnen und Schüler können dem Unterricht
+während zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgründen fernbleiben (Jokertage).
+2 Die Gemeinden können bestimmen, dass
+a. sämtliche auf die Kindergartenstufe, auf die 1.–3. Primarklasse, auf
+die 4.–6. Primarklasse beziehungsweise auf die Sekundarstufe fallenden Jokertage auch zusammengefasst bezogen werden können,
+b. bei besonderen Schulanlässen wie Besuchs- oder Sporttagen keine
+Jokertage bezogen werden können.
 
 10
 
@@ -475,20 +473,11 @@ Volksschulverordnung (VSV)
 
 412.101
 
-3 Eine Dispensation setzt eine Gesamtbeurteilung im Sinne von
-§ 33 Abs. 2 und 3 voraus.
-
-§ 30.10 1 Die Schülerinnen und Schüler können dem Unterricht Jokertage
-während zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgründen fernbleiben (Jokertage).
-2 Die Gemeinden können bestimmen, dass
-a. sämtliche auf die Kindergartenstufe, auf die 1.–3. Primarklasse, auf
-die 4.–6. Primarklasse beziehungsweise auf die Sekundarstufe fallenden Jokertage auch zusammengefasst bezogen werden können,
-b. bei besonderen Schulanlässen wie Besuchs- oder Sporttagen keine
-Jokertage bezogen werden können.
 3 Die Eltern teilen den Bezug von Jokertagen vorgängig mit. Jeder
 bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem Tag der
 Unterricht nur während eines Halbtags stattfindet. Nicht bezogene
 Jokertage verfallen.
+
 § 31. 1 Die Gemeinden führen in jedem Schuljahr mindestens Besuchstage
 zwei öffentliche Besuchshalbtage durch. Diese können auch an Sams- und besondere
 Schulanlässe an
@@ -506,15 +495,23 @@ Lehrpersonen obligatorisch. Sie werden nicht kompensiert.
 Jahr für schulfrei erklären. Solche Tage dürfen nicht zu einer zusätzlichen Ferienwoche führen.13
 3 In die Schulferien fallende Feiertage werden nicht kompensiert.
 
-C. Beurteilung und Promotion
-§ 33. 1 Schullaufbahnentscheide sind Promotions- und Übertritts- Schullaufbahnentscheide
-entscheide.
-(§ 32 VSG)
-2 Bei der Gesamtbeurteilung für solche Entscheide werden neben
-den kognitiven Fähigkeiten sowie dem Arbeits-, Lern- und Sozialverhalten auch die persönliche Entwicklung der Schülerinnen und
-Schüler berücksichtigt.
+C. Tagesstrukturen24
+§ 32 a.24 1 Die Gemeinden stellen in der Zeit zwischen 7.30 Uhr und Angebot
+18 Uhr Tagesstrukturen zur Verfügung, die dem tatsächlichen Bedarf (§ 30 a VSG)
+entsprechen.
+2 Besteht bei einer Schule für gewisse Zeiten ein Bedarf für weniger
+als zehn Schülerinnen oder Schüler, sind Lösungen im Einzelfall zulässig.
+3 Können Schülerinnen und Schüler den Weg zwischen Schule und
+Tagesstrukturen aufgrund der Länge oder Gefährlichkeit nicht selbstständig zurücklegen, ordnet die Schulpflege geeignete Massnahmen an.
+4 Die Elternbeiträge für alle Leistungen im Zusammenhang mit
+Tagesstrukturen dürfen höchstens kostendeckend sein.
+§ 32 b.24 1 Der Betreuungsschlüssel gemäss § 30 e VSG gilt für BetreuungsTagesstrukturen auf der Kindergarten- und Primarstufe, welche die schlüssel
+(§ 30 e VSG)
+Zeit nach den Blockzeiten abdecken.
 
-1. 7. 18 - 101
+a. Anwendbarkeit
+
+1. 10. 19 - 106
 
 11
 
@@ -522,36 +519,195 @@ Schüler berücksichtigt.
 
 Volksschulverordnung (VSV)
 
+2 Für private Tagesstrukturen und von Gemeinden geführte Tagesstrukturen, die nicht Teil einer Tagesschule sind, gilt der Betreuungsschlüssel gemäss § 30 e VSG nur, wenn eine Betreuung im Umfang von
+§ 30 c Abs. 2 und 3 VSG angeboten wird. Für die Berechnung des Umfangs werden nur die Angebote nach den Blockzeiten berücksichtigt.
+
+b. besondere
+Betreuungsansprüche
+
+§ 32 c.24 Als Kinder mit besonderen Betreuungsansprüchen gemäss
+§ 30 e Abs. 1 VSG gelten insbesondere Kinder der Kindergartenstufe.
+
+c. grössere
+Gruppen
+
+§ 32 d.24 Wird von den Gruppengrössen abgewichen,
+a. ist zu gewährleisten, dass die Schülerinnen und Schüler ihrem Entwicklungsstand entsprechend betreut werden und sich jederzeit an
+ihnen vertraute Betreuungspersonen wenden können,
+b. ist den Bedürfnissen der betreuten Kinder nach Zugehörigkeit,
+Orientierung und Ruhe sowie ihren unterschiedlichen Interessen mit
+besonderen Massnahmen Rechnung zu tragen.
+
+d. Tagesschulen
+
+§ 32 e.24 1 Tagesschulen können bei den folgenden Angeboten von
+den Vorgaben gemäss § 30 e Abs. 2 VSG abweichen:
+a. Mittagsverpflegung,
+b. Kursen,
+c. offenen Angeboten in Einzelfällen.
+2 Sie können unabhängig vom Angebot die alleinige Betreuung einer
+Klasse einer Lehrperson übertragen, die diese Klasse regelmässig unterrichtet.
+
+Berufsausbildung
+(§ 30 e Abs. 2
+VSG)
+
+§ 32 f.24 1 Als ausgebildete Betreuungspersonen gelten Personen
+mit einem der folgenden inländischen Ausbildungsabschlüsse:
+a. Eidgenössisches Fähigkeitszeugnis als Fachfrau bzw. Fachmann Betreuung,
+b. Diplom als Kindererzieherin bzw. Kindererzieher HF,
+c. Diplom als Sozialpädagogin bzw. Sozialpädagoge HF,
+d. Unterrichtsberechtigung als Lehrperson für die Volksschule im Kanton Zürich,
+e. Hochschuldiplom als Sozialpädagogin bzw. Sozialpädagoge oder
+Hochschuldiplom in Sozialer Arbeit,
+f. Hochschuldiplom in Erziehungswissenschaften oder klinischer Heilpädagogik oder Psychologie,
+g. von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkanntes Diplom als Sonderpädagogin bzw. Sonderpädagoge, Logopädin bzw. Logopäde oder Psychomotorikerin bzw. Psychomotoriker.
+12
+
+Volksschulverordnung (VSV)
+
+412.101
+
+2 Die Ausbildungsabschlüsse gemäss lit. e und f genügen den Anforderungen nur, wenn sie mindestens 60 Kreditpunkte voraussetzen.
+3 Das Volksschulamt kann
+a. Ausbildungsabschlüsse anerkennen, die den Ausbildungen gemäss
+Abs. 1 entsprechen,
+b. im Einzelfall Personen als ausgebildete Betreuungspersonen zulassen, deren abgeschlossene Ausbildungen oder berufsspezifische Ausund Weiterbildungen in Verbindung mit ihrer Berufserfahrung es als
+gleichwertig zu den Abschlüssen gemäss Abs. 1 erachtet.
+4 Ausländische Ausbildungen müssen von der zuständigen eidgenössischen oder kantonalen Stelle als gleichwertig anerkannt sein. Die in
+Deutschland abgeschlossene Ausbildung als staatlich anerkannte Erzieherin bzw. staatlich anerkannter Erzieher gilt als gleichwertig.
+
+§ 32 g.24 1 Die Trägerschaft reicht mit dem Bewilligungsgesuch ein: Bewilligungspflichtige
+a. das pädagogische Konzept,
+Kinderhorte
+(§§ 30 c
+b. Angaben zur Organisation,
+und 30 d VSG)
+c. Angaben zum eingesetzten Personal,
+a. Bewilligung
+d. Angaben zu den Örtlichkeiten und deren Ausstattung,
+e. das Sicherheitskonzept,
+f. das Finanzierungskonzept.
+2 Die Trägerschaft muss die Bewilligung und deren Erneuerung spätestens drei Monate beantragen vor
+a. der vorgesehenen Eröffnung,
+b. dem Ablauf der Bewilligung bei befristeten Bewilligungen,
+c. der Änderung, aufgrund deren die Anpassung beantragt wird.
+3 Die Standortgemeinde nimmt vor der ersten Bewilligungserteilung
+im Kinderhort einen Augenschein vor.
+4 Sind die Bewilligungsvoraussetzungen nur teilweise erfüllt, kann
+die Bewilligung befristet oder mit Auflagen verbunden werden.
+5 Sind die Bewilligungsvoraussetzungen nicht mehr erfüllt, wird die
+Bewilligung in der Regel auf Ende des Schuljahres entzogen. In dringenden Fällen ist ein sofortiger Entzug möglich.
+§ 32 h.24 Die Trägerschaft erlässt ein pädagogisches Konzept. Die- b. pädagogisches Konzept
+ses enthält insbesondere
+a. die pädagogischen Leitideen,
+b. die Ziele der Betreuung,
+c. die Ausgestaltung des Angebots,
+
+1. 10. 19 - 106
+
+13
+
+412.101
+
+Volksschulverordnung (VSV)
+
+d. die Zusammenarbeit mit den Eltern und der Schule,
+e. allfällige Massnahmen gemäss § 32 d.
+c. Organisation
+
+§ 32 i.24 Die Unterlagen zur Organisation enthalten insbesondere
+Angaben
+a. zur Trägerschaft,
+b. zur Anzahl und Grösse der Gruppen,
+c. zu den Öffnungszeiten,
+d. zu den Aufnahme- und Abmeldemodalitäten,
+e. zur Höhe der Elternbeiträge.
+
+d. Personal
+
+§ 32 j.24 1 Die Trägerschaft belegt, dass
+a. ausreichend Personal, insbesondere mit den erforderlichen Ausbildungen gemäss § 32 f, angestellt ist,
+b. vor der Einstellung der Mitarbeitenden und danach alle vier Jahre
+ein aktueller Strafregisterauszug eingeholt wurde,
+c. bei Kinderhorten mit mehr als 22 Plätzen ein ausreichendes Pensum
+für die pädagogische und personelle Leitung zur Verfügung steht.
+2 Die Leitung des Kinderhortes verfügt über eine Ausbildung gemäss
+§ 32 f und über die erforderlichen Fähigkeiten in der Personalführung.
+
+e. Örtlichkeiten
+und Ausstattung
+
+§ 32 k.24 1 Der Kinderhort verfügt in der Regel über mindestens
+zwei flexibel nutzbare, gut überschaubare Aufenthaltsräume mit ausreichend Tageslicht. Zusätzlich stehen die erforderlichen Nebenräume
+zur Verfügung.
+2 Die Aufenthaltsräume und deren Ausstattung sind kindgerecht und
+sicher. Sie ermöglichen unterschiedliche Aktivitäten, insbesondere das
+Spiel und das Bewegungsspiel, das gemeinsame Essen und das ungestörte
+Lösen von Hausaufgaben. Rückzugmöglichkeiten sind vorhanden.
+3 In den Aufenthaltsräumen stehen pro Platz mindestens vier Quadratmeter Fläche zur Verfügung.
+4 In unmittelbarer Nähe sind angemessene Spielmöglichkeiten im
+Freien und Sportmöglichkeiten vorhanden.
+
+f. Sicherheit
+
+§ 32 l.24 1 Die Trägerschaft erlässt ein Sicherheitskonzept. Dieses
+enthält insbesondere
+a. das Vorgehen bei medizinischen und anderen Notfällen,
+b. Regelungen zum Übergang der Verantwortung für die Kinder zwischen Eltern, Schule und Kinderhort,
+c. Grundsätze zur Hygiene.
+2 Sie belegt darin die Abnahme durch die Bau- und Feuerpolizei und
+die Anmeldung beim Lebensmittelinspektorat.
+14
+
+Volksschulverordnung (VSV)
+
+412.101
+
+§ 32 m.24 1 Die Trägerschaft reicht mit dem erstmaligen Bewilli- g. Finanzen und
+gungsgesuch einen Finanzplan für die ersten drei Betriebsjahre des Kin- Versicherung
+derhortes ein.
+2 Im Rahmen der Bewilligungserneuerung reicht sie eine aktuelle
+Jahresrechnung und ein Budget ein.
+3 Für den Betrieb des Kinderhortes besteht eine angemessene Versicherung.
+
+D.25 Beurteilung und Promotion
+§ 33. 1 Schullaufbahnentscheide sind Promotions- und Übertritts- Schullaufbahnentscheide
+entscheide.
+(§ 32 VSG)
+2 Bei der Gesamtbeurteilung für solche Entscheide werden neben
+den kognitiven Fähigkeiten sowie dem Arbeits-, Lern- und Sozialverhalten auch die persönliche Entwicklung der Schülerinnen und
+Schüler berücksichtigt.
 3 Die Gesamtbeurteilung beruht auf Beobachtungen und Lernkontrollen. In der Regel werden die Beurteilungen aller mit der Schülerin oder dem Schüler befasster Lehrpersonen einbezogen. Die Beurteilungen der Fachlehrpersonen werden eingeholt, wenn sie für den
 Entscheid massgebend sind.
-
-Zeitpunkt und
+§ 34. 1 Schullaufbahnentscheide ergehen in der Regel mit Wirkung Zeitpunkt und
 Verfahren
-
-§ 34. 1 Schullaufbahnentscheide ergehen in der Regel mit Wirkung
 auf den Schuljahresanfang.
 2 Die Entscheide werden bis Ende April getroffen. Können sich die
 Beteiligten nicht einigen, überweist die Schulleitung die Akten bis
 spätestens Ende April der Schulpflege zur Entscheidung.
 3 Die Schulpflege hört die Beteiligten an. Sie kann Fachpersonen
 beiziehen und weitere Abklärungen vornehmen oder anordnen. Prüfungen sind nicht zulässig.
-
-Promotion auf
-der Kindergartenstufe
-
 § 35. 1 Auf der Kindergartenstufe erfolgt keine Promotion.
-2 Der Übertritt in die Primarstufe nach zwei Jahren erfolgt stillschweigend. Für den Übertritt in die Primarstufe nach einem Jahr oder
+Promotion auf
+2 Der Übertritt in die Primarstufe nach zwei Jahren erfolgt still- der Kindergartenstufe
+schweigend. Für den Übertritt in die Primarstufe nach einem Jahr oder
 den Entscheid, dass eine Schülerin oder ein Schüler ein drittes Jahr im
 Kindergarten bleibt, gelten die §§ 33 und 34. Lernkontrollen werden
 nicht durchgeführt.
-
-Promotion in
-die nächste
-Klasse
-
-§ 36. 1 Die Schülerinnen und Schüler, die auf der Primar- oder der
-Sekundarstufe dem Unterricht zu folgen vermögen, besuchen im folgenden Schuljahr die nächste Klasse. Die Promotion erfolgt in diesen
+§ 36. 1 Die Schülerinnen und Schüler, die auf der Primar- oder der Promotion in
+Sekundarstufe dem Unterricht zu folgen vermögen, besuchen im fol- die nächste
+genden Schuljahr die nächste Klasse. Die Promotion erfolgt in diesen Klasse
 Fällen stillschweigend.
+
+1. 10. 19 - 106
+
+15
+
+412.101
+
+Volksschulverordnung (VSV)
+
 2 Erscheint die Promotion gefährdet, werden die Eltern frühzeitig,
 spätestens nach Ablauf des ersten Schulhalbjahres, benachrichtigt.
 
@@ -568,18 +724,19 @@ können nur wiederholt werden, wenn aussergewöhnliche Umstände vorliegen und d
 der Schüler an der Primarstufe provisorisch promoviert werden, unter
 Ansetzung einer angemessenen Bewährungszeit.
 
-12
+Überspringen
+einer Klasse
 
-Volksschulverordnung (VSV)
-
-412.101
-
-§ 38. Ist aufgrund der Leistung und des Entwicklungsstandes Überspringen
-einer Schülerin oder eines Schülers zu erwarten, dass sie oder er dem einer Klasse
+§ 38. Ist aufgrund der Leistung und des Entwicklungsstandes
+einer Schülerin oder eines Schülers zu erwarten, dass sie oder er dem
 entsprechenden Unterricht wird folgen können, kann sie oder er auf
 der Primar- und der Sekundarstufe eine Klasse überspringen.
-§ 39. 1 Entscheide betreffend den Übertritt an die Sekundarstufe Übertritt an die
-werden anlässlich eines Gesprächs vorbereitet, an dem wenigstens die Sekundarstufe
+
+Übertritt an die
+Sekundarstufe
+
+§ 39. 1 Entscheide betreffend den Übertritt an die Sekundarstufe
+werden anlässlich eines Gesprächs vorbereitet, an dem wenigstens die
 Klassenlehrperson und ein Elternteil teilnehmen.
 2 Sind sich die Klassenlehrperson und die Eltern nicht einig, findet
 ein weiteres Gespräch statt, an dem auch die Schulleitung und eine
@@ -589,10 +746,22 @@ zur Entscheidung.
 4 Die Zuteilung zu einer der Abteilungen erfolgt aufgrund einer
 Gesamtbeurteilung. Werden Anforderungsstufen geführt, erfolgt die
 Zuteilung zu einer der Anforderungsstufen nur aufgrund einer Leistungsbeurteilung im betreffenden Fach.
-§ 40. 1 Ein Wechsel in eine andere Abteilung oder in eine andere Wechsel innerAnforderungsstufe kann in der ersten Klasse auf Ende November, halb der SekunMitte April und Anfang Schuljahr, in den übrigen Klassen auf Ende darstufe
+
+Wechsel innerhalb der Sekundarstufe
+
+§ 40. 1 Ein Wechsel in eine andere Abteilung oder in eine andere
+Anforderungsstufe kann in der ersten Klasse auf Ende November,
+Mitte April und Anfang Schuljahr, in den übrigen Klassen auf Ende
 Januar und Anfang Schuljahr erfolgen.
 2 Für einen Wechsel in eine andere Abteilung gelten die Verfahren
 gemäss § 33 Abs. 2 und 3 sowie § 34 Abs. 2 und 3 sinngemäss.
+
+16
+
+Volksschulverordnung (VSV)
+
+412.101
+
 3 Ein Wechsel in eine andere Anforderungsstufe wird von der
 Lehrperson, welche die bisherige Anforderungsstufe unterrichtet, den
 Eltern und der Schulleitung beschlossen. Der Entscheid kann auf dem
@@ -605,43 +774,34 @@ Abs. 1 VSG)
 der Eltern sowie der Schülerinnen und Schüler.
 2 Die Städte Zürich und Winterthur können für ihre Schulkreise
 separate Organisationsstatuten festlegen.
-
-1. 7. 18 - 101
-
-13
-
-412.101
-
-Volksschulverordnung (VSV)
-
-Schulprogramm
-(§ 43 Abs. 4
-VSG)
-
-§ 42. 1 Das Schulprogramm konkretisiert im Rahmen des Lehrplans den Bildungs- und Erziehungsauftrag. Es enthält die pädagogischen Schwerpunkte der Schule und umschreibt Wege und Mittel, wie
+§ 42. 1 Das Schulprogramm konkretisiert im Rahmen des Lehr- Schulprogramm
+plans den Bildungs- und Erziehungsauftrag. Es enthält die pädago- (§ 43 Abs. 4
+gischen Schwerpunkte der Schule und umschreibt Wege und Mittel, wie VSG)
 diese erreicht werden, sowie die Kriterien, anhand welcher die Zielerreichung überprüft wird.
 2 Die Schulpflege bestimmt, für welche Periode innerhalb eines
 Rahmens von drei bis fünf Jahren die Schulprogramme erlassen werden. Sie kann Rahmenbedingungen festlegen, die bei der Festsetzung
 der Programme zu beachten sind. Sie veröffentlicht die Programme.
-
-Jahresplanung,
-Umsetzungsbeschlüsse
-
-§ 43. 1 Zur Umsetzung des Schulprogramms legt die Schulkonferenz weitere konkrete Aktivitäten und Projekte in einer Jahresplanung
+§ 43. 1 Zur Umsetzung des Schulprogramms legt die Schulkonfe- Jahresplanung,
+renz weitere konkrete Aktivitäten und Projekte in einer Jahresplanung Umsetzungsbeschlüsse
 und in einzelnen Umsetzungsbeschlüssen fest.
 2 Die Jahresplanung und die Umsetzungsbeschlüsse können neben
 der Planung organisatorische oder inhaltliche Bestimmungen enthalten und sind für die Lehrpersonen verbindlich. Methodische Bestimmungen sind nur zulässig und verbindlich, soweit sie zum Erreichen
 der Ziele des Schulprogramms notwendig sind.
 3 Bei der Festlegung von Anzahl und Art der Umsetzungsmassnahmen ist den Lehrpersonen genügender Freiraum zur individuellen
 Unterrichtsgestaltung zu belassen.
-
-Schulpflege
-(§ 42 VSG)
-
-§ 44. 1 Lehrpersonen mit einem Pensum von zehn oder mehr
-Wochenlektionen werden jährlich während mindestens einer Lektion
+§ 44. 1 Lehrpersonen mit einem Pensum von zehn oder mehr Schulpflege
+Wochenlektionen werden jährlich während mindestens einer Lektion (§ 42 VSG)
 von einem Mitglied der Schulpflege besucht. Vorbehalten bleiben die
 Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.20
+
+1. 10. 19 - 106
+
+17
+
+412.101
+
+Volksschulverordnung (VSV)
+
 2 Die Schulpflege kann die in § 42 Abs. 3 VSG aufgeführten Kompetenzen nicht an ein anderes Organ delegieren. Sie kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, dem Schulsekretariat oder einer anderen von ihr
 angestellten Person übertragen.
 
@@ -660,38 +820,35 @@ Schulkonferenz
 § 46. 1 Der Schulkonferenz gehören die Schulleitung und alle
 Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an
 der entsprechenden Schule an.22
-
-14
-
-Volksschulverordnung (VSV)
-
-412.101
-
 2 Die Schulpflege regelt die Teilnahme und das Stimmrecht weiterer Mitarbeiterinnen und Mitarbeiter an den Sitzungen der Schulkonferenz.
 
 4. Abschnitt: Qualitätssicherung10
-a.
-b.
-c.
-d.
+Instrumente
 
 § 47.10 Die Qualitätssicherung erfolgt über
-Instrumente
-die Erhebung von Bildungsdaten an der Volksschule gemäss § 6
+a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6
 des Bildungsgesetzes2 vom 1. Juli 2002,
-die schulinterne Qualitätssicherung,
-die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung5, 6.
+b. die schulinterne Qualitätssicherung,
+c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
+d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung5, 6.
 
-§ 48.10 1 Zu Beginn oder vor Ende eines Schuljahres überprüft die Schulinterne
-QualitätsSchule, ob die vorgängige Jahresplanung eingehalten worden ist.
-sicherung
+Schulinterne
+Qualitätssicherung
+
+§ 48.10 1 Zu Beginn oder vor Ende eines Schuljahres überprüft die
+Schule, ob die vorgängige Jahresplanung eingehalten worden ist.
 2 Vor Erlass eines neuen Schulprogramms nimmt sie eine Standortbestimmung vor. Sie erhebt dabei den Zustand der Schule und
 bezeichnet Entwicklungsschwerpunkte für die Periode des nächsten
 Schulprogramms.
 3 Die systematisch erfassten Meinungen von Eltern sowie Schülerinnen und Schülern und der Rechenschaftsbericht über die Zielerreichung des Schulprogramms wird mit einbezogen. Die Rückmeldungen
 der Eltern können im Rahmen der allgemeinen Elternmitwirkung eingeholt werden.
 4 Der Bildungsrat regelt die Einzelheiten.
+18
+
+Volksschulverordnung (VSV)
+
+412.101
+
 § 49.10 1 Die Schule erstellt als Grundlage für die externe Schul- Externe
 beurteilung einen Bericht. Dieser umfasst Informationen und Doku- Beurteilung
 mente zur Situation, zur Organisation, zu den pädagogischen Schwer- (§ 48 VSG)
@@ -704,15 +861,6 @@ a. ein- bis dreitägige Schulbesuche,
 b. Beobachtungen des Schullebens,
 c. Einsicht in den Bericht gemäss Abs. 1 sowie weiterer Dokumente
 und Daten der Schule und Klassen,
-
-1. 7. 18 - 101
-
-15
-
-412.101
-
-Volksschulverordnung (VSV)
-
 d. Gespräche mit Lehrpersonen, Schülerinnen und Schülern, Eltern,
 Mitgliedern der Schulpflege sowie weiteren an der Schule beteiligten Personen. Es können auch schriftliche Stellungnahmen eingeholt werden.
 3 Die Mitglieder der Fachstelle für Schulbeurteilung setzen zur
@@ -721,45 +869,39 @@ und beziehen die Wahrnehmungen von verschiedenen Schulbeteiligten ein. Das Beurt
 einem Bericht zusammen.
 4 Der Bildungsrat regelt das Weitere zum Inhalt und das Verfahren
 der externen Beurteilung.
-b. Beurteilungsteam
-
-§ 50.10 1 Die Schulen werden von zwei oder drei Mitgliedern der
+§ 50.10 1 Die Schulen werden von zwei oder drei Mitgliedern der b. Beurteilungsteam
 Fachstelle für Schulbeurteilung beurteilt.
 2 Die Beurteilungsteams werden so zusammengesetzt, dass die für
 die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
-
-c. Berichterstattung
-
-§ 51.15 1 Die Fachstelle erstellt einen Bericht über die Ergebnisse
-der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
+§ 51.15 1 Die Fachstelle erstellt einen Bericht über die Ergebnisse c. Berichtder Schulbeurteilung. Dieser wird der Schule und der Schulpflege zuge- erstattung
+stellt.
 2 Die Schule und die Schulpflege können zum Beurteilungsbericht
 zuhanden der Fachstelle schriftlich Stellung nehmen. Die Stellungnahmen sind Bestandteil des Beurteilungsberichts.
-
-d. Wesentliche
-Qualitätsmängel
-
-§ 52.10 Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpflege die Fachstelle innert vier Monaten nach Erhalt
+§ 52.10 Stellt die Fachstelle wesentliche Qualitätsmängel fest, infor- d. Wesentliche
+miert die Schulpflege die Fachstelle innert vier Monaten nach Erhalt Qualitätsmängel
 des Beurteilungsberichts über die ergriffenen Massnahmen.
+§ 53.10 1 Lehrpersonen, Schulleitung und Schulpflege arbeiten mit e. Zusammender Fachstelle für Schulbeurteilung zusammen. Sie halten sich ins- arbeit mit der
+besondere für Gespräche zur Verfügung und gewähren dem Beurtei- Fachstelle
+lungsteam die für die Beurteilung erforderliche Akteneinsicht.
+1. 10. 19 - 106
 
-e. Zusammenarbeit mit der
-Fachstelle
-
-§ 53.10 1 Lehrpersonen, Schulleitung und Schulpflege arbeiten mit
-der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
-2 Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer
-Personen. Sie wird dabei von der Fachstelle unterstützt.15
-
-16
-
-Volksschulverordnung (VSV)
+19
 
 412.101
 
+Volksschulverordnung (VSV)
+
+2 Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer
+Personen. Sie wird dabei von der Fachstelle unterstützt.15
+
 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 A. Schülerinnen und Schüler
-§ 54. 1 Die Schülerinnen und Schüler begegnen den Lehrperso- Verhalten der
-nen und den übrigen an der Schule tätigen Personen mit Achtung. Sie Schülerinnen
-haben die Weisungen der Lehrpersonen zu befolgen und alles zu und Schüler
+Verhalten der
+Schülerinnen
+und Schüler
+
+§ 54. 1 Die Schülerinnen und Schüler begegnen den Lehrpersonen und den übrigen an der Schule tätigen Personen mit Achtung. Sie
+haben die Weisungen der Lehrpersonen zu befolgen und alles zu
 unterlassen, was sie selber oder andere Personen körperlich oder seelisch gefährden könnte. Sie gehen sorgsam mit Ausstattung und Material um.
 2 Schülerinnen und Schülern ist es untersagt,
 a. Alkohol, Raucherwaren und andere Suchtmittel in die Schulanlagen und an schulische Anlässe mitzubringen und dort zu konsumieren,
@@ -771,158 +913,20 @@ und an schulische Anlässe mitzubringen. Gefährliche Gegenstände sind
 solche, die geeignet sind, Personen zu gefährden oder einzuschüchtern.
 5 Schulleitung und Lehrpersonen ziehen Gegenstände nach Abs. 2
 und 4 ein. Sie informieren wenn nötig die Eltern.
-§ 55. Die Haltung der Lehrpersonen gegenüber den Schülerin- Haltung der
-nen und Schülern ist durch Anerkennung, Verständnis, Konsequenz Lehrpersonen
+
+Haltung der
+Lehrpersonen
+
+§ 55. Die Haltung der Lehrpersonen gegenüber den Schülerinnen und Schülern ist durch Anerkennung, Verständnis, Konsequenz
 und Achtung geprägt. Schwierigkeiten sind in erster Linie im persönlichen Gespräch zu lösen.
-§ 56. 1 Können Schwierigkeiten mit Schülerinnen und Schülern Disziplinarnicht im Gespräch oder durch Anweisungen im Rahmen des Unter- massnahmen
-richts gelöst werden, kann die Lehrperson Schülerinnen und Schüler (§ 52 VSG)
+
+Disziplinarmassnahmen
+(§ 52 VSG)
+
+§ 56. 1 Können Schwierigkeiten mit Schülerinnen und Schülern
+nicht im Gespräch oder durch Anweisungen im Rahmen des Unterrichts gelöst werden, kann die Lehrperson Schülerinnen und Schüler
 a. für kurze Zeit aus dem Schulzimmer weisen,
 b. mit einer sinnvollen, möglichst im Zusammenhang mit der Verfehlung stehenden Zusatzarbeit betrauen,
-c. nach Mitteilung an die Eltern und bei Anwesenheit einer Lehrperson während der unterrichtsfreien Zeit zur Anwesenheit in der
-Schule verpflichten.
-
-1. 7. 18 - 101
-
-17
-
-412.101
-
-Volksschulverordnung (VSV)
-
-2 Erfolgt keine Besserung oder hat sich eine Schülerin oder ein
-Schüler eine schwere Disziplinarverfehlung zuschulden kommen lassen, orientiert die Lehrperson die Schulleitung. Diese prüft eine Massnahme nach § 52 Abs. 1 lit. a VSG, oder sie orientiert die Schulpflege
-und beantragt dieser eine Massnahme nach § 52 Abs. 1 lit. b VSG.
-3 Disziplinarmassnahmen werden unter Berücksichtigung des Alters der Schülerinnen und Schüler und der Umstände des Einzelfalls
-festgelegt.
-
-Vorübergehende
-Wegweisung
-
-§ 57. 1 Soll eine Schülerin oder ein Schüler vorübergehend vom
-Unterricht weggewiesen werden, ist bei der Festlegung der Dauer und
-des Zeitpunkts dieser Massnahme auch zu berücksichtigen, ob die
-Schülerin oder der Schüler angemessen betreut oder beschäftigt werden kann.
-2 Die Eltern sind möglichst frühzeitig über die geplante Wegweisung zu informieren.
-
-Betreuung und
-Beschäftigung
-
-§ 58. 1 Werden Schülerinnen oder Schüler vorübergehend vom
-Unterricht weggewiesen oder gemäss § 52 Abs. 1 lit. b Ziff. 4 VSG entlassen, liegt die Verantwortung für deren Betreuung oder Beschäftigung bei den Eltern. Diese werden dabei von der Schulpflege und der
-Schulleitung unterstützt.
-2 Kommen die Eltern ihren Verpflichtungen nicht nach, orientiert
-die Schulpflege die für Kindesschutzmassnahmen zuständigen Behörden.
-
-B. Eltern
-Information
-a. Im
-Allgemeinen
-
-§ 59. 1 Die Gemeinde orientiert die Eltern rechtzeitig über die
-Schulorganisation, insbesondere über die Zuteilung zu einer Schule
-oder Klasse sowie über den Unterrichtsort und die Unterrichtszeiten.
-2 Werden Schülerinnen und Schüler einer neuen Klasse zugeteilt,
-wird die Zuteilung den Eltern vor den Sommerferien mitgeteilt.
-
-b. Ereignisse in
-den Schulen
-
-§ 60. 1 Die Lehrpersonen informieren die Eltern der Schülerinnen und Schüler ihrer Klasse regelmässig über die Anlässe und Ereignisse in der Schule und über organisatorische Belange.
-2 Aussergewöhnliche Ereignisse werden sofort mitgeteilt.
-3 Die erste Kontaktnahme erfolgt unmittelbar vor oder nach Übernahme einer neuen Klasse, wenn möglich in Form einer Elternzusammenkunft.
-
-18
-
-Volksschulverordnung (VSV)
-
-412.101
-
-§ 61. Die Lehrpersonen und die Eltern einer Schülerin oder eines c. Im Einzelfall
-Schülers informieren sich gegenseitig bei auftretenden Schwierigkeiten, aussergewöhnlichen Ereignissen oder aussergewöhnlicher Entwicklung von Leistung und Verhalten, insbesondere wenn eine wesentlich schlechtere Qualifikation im Zeugnis zu erwarten ist.
-§ 62. 1 Mitwirkungspflichtige Beschlüsse gemäss § 56 Abs. 1 VSG Individuelle
-sind Schullaufbahnentscheide sowie die Anordnung, Änderung oder Mitwirkung
-Aufhebung von sonderpädagogischen Massnahmen und von im Ge- (§ 56 VSG)
-a. Fälle
-setz vorgesehenen disziplinarischen Massnahmen.
-2 Bei den übrigen Anordnungen wirken die Eltern nicht mit. Dies
-gilt insbesondere bei Anordnungen organisatorischer Art wie der
-Zuteilung zu einer Schule oder einer Klasse, bei Weisungen im Schulalltag, bei der Notengebung und der Schülerbeurteilung.
-§ 63. Stehen mitwirkungspflichtige Beschlüsse oder wichtige Infor- b. Teilnahme
-mationen an oder können Schwierigkeiten mit einer Schülerin oder an Elterneinem Schüler nicht in der Klasse gelöst werden, sind die Eltern berech- gesprächen
-tigt und verpflichtet, an Gesprächen teilzunehmen.
-§ 64. 1 Bedürfen grundlegende Schwierigkeiten von allgemeiner c. Obligatorische
-Tragweite in einer Schule oder Klasse der Erörterung und Problem- Elternveranstallösung mit den Eltern, kann die Schulleitung entsprechende Veranstal- tungen
-tungen für alle Eltern einer Klasse oder einer Schule obligatorisch
-erklären. Bei mehreren Erziehungsberechtigten erstreckt sich das
-Obligatorium nur auf einen Elternteil.
-2 Die Schulleitung informiert die Schulpflege rechtzeitig über die
-vorgesehene Veranstaltung.
-§ 65.11 1 Das Organisationsstatut regelt die Form der allgemeinen Mitwirkung im
-Allgemeinen
-Mitwirkung der Eltern.
-(§ 55 VSG)
-2 Die Eltern oder eine Vertretung der Eltern werden bei der Erarbeitung des Schulprogramms angehört. Das Organisationsstatut kann
-weitergehende Mitwirkungsrechte einräumen.
-3 Die Eltern können nicht zur allgemeinen Mitwirkung verpflichtet
-werden.
-4 Die Schule stellt den Eltern zur Wahrnehmung ihrer Mitwirkungsrechte unentgeltlich Räume zur Verfügung.
-§ 66. 1 Die Eltern sowie Dritte, denen die Schülerinnen und Schü- Elternpflichten
-(§ 57 VSG)
-ler anvertraut sind, sind dafür verantwortlich, dass diese
-a. den obligatorischen und den fakultativen Unterricht regelmässig
-und ausgeruht besuchen,
-
-1. 7. 18 - 101
-
-19
-
-412.101
-
-Volksschulverordnung (VSV)
-
-b. für den Unterricht und für die üblichen besonderen Anlässe wie
-Schulreisen oder Exkursionen zweckmässig bekleidet und ausgerüstet sind,
-c. unter geeigneten Bedingungen die Hausaufgaben erledigen können.
-2 Die Verantwortung für die Schülerinnen und Schüler auf dem
-Schulweg liegt bei den Eltern.
-
-3. Teil: Privatschulen und Privatunterricht10
-Privatschulen
-(§ 68 VSG)
-a. Gleichwertigkeit
-
-§ 67.10 1 Die Privatschulen gewährleisten, dass die Schülerinnen
-und Schüler in ihrer Leistung, Persönlichkeitsbildung sowie körperlichen und seelischen Entwicklung in einer Weise gefördert werden,
-die mit der Volksschulbildung vergleichbar ist.
-2 Privatschulen orientieren sich an den Grundsätzen gemäss § 2
-VSG und am Lehrplan. Sie können im Rahmen von § 68 Abs. 3 VSG
-Schwerpunkte setzen, insbesondere inhaltlicher, pädagogischer, weltanschaulicher, religiöser oder konfessioneller Art.
-
-b. Bewilligungspflicht
-
-§ 68.10 1 Der Bewilligungspflicht unterliegen alle Formen der privaten Schulung, die nicht als Privatunterricht gelten.
-2 Das Volksschulamt erteilt die Bewilligung, wenn16
-a. die Privatschule die Grundsätze gemäss § 68 VSG einhält,
-b. die Lehrpersonen für ihre Tätigkeit genügend ausgebildet sind,
-c. für die Erteilung des Unterrichtes geeignete Räumlichkeiten samt
-Nebeneinrichtungen zur Verfügung stehen.
-
-c. Auflagen,
-Befristung,
-Entzug
-
-§ 69.10 1 Mit der Bewilligung können Auflagen verbunden werden,
-insbesondere in Bezug auf die Lektionentafel, die Lehrpersonen und
-die Räumlichkeiten.
-2 Die Bewilligung kann befristet werden.
-3 Sind die Bewilligungsvoraussetzungen nicht mehr gegeben, kann
-die Bewilligung auf Ende eines Schuljahres, in wichtigen Fällen jederzeit, entzogen werden.
-
-d. Offenlegungspflicht
-
-§ 70.16 1 Die Privatschulen geben dem Volksschulamt bekannt:
-a. die Namen der Personen, welche Eigentums- oder Mitwirkungsrechte in der Trägerschaft ausüben, insbesondere Teilhaber von
-Gesellschaften sowie Mitglieder von Vereinen und Genossenschaften,
 
 20
 
@@ -930,6 +934,143 @@ Volksschulverordnung (VSV)
 
 412.101
 
+c. nach Mitteilung an die Eltern und bei Anwesenheit einer Lehrperson während der unterrichtsfreien Zeit zur Anwesenheit in der
+Schule verpflichten.
+2 Erfolgt keine Besserung oder hat sich eine Schülerin oder ein
+Schüler eine schwere Disziplinarverfehlung zuschulden kommen lassen, orientiert die Lehrperson die Schulleitung. Diese prüft eine Massnahme nach § 52 Abs. 1 lit. a VSG, oder sie orientiert die Schulpflege
+und beantragt dieser eine Massnahme nach § 52 Abs. 1 lit. b VSG.
+3 Disziplinarmassnahmen werden unter Berücksichtigung des Alters der Schülerinnen und Schüler und der Umstände des Einzelfalls
+festgelegt.
+§ 57. 1 Soll eine Schülerin oder ein Schüler vorübergehend vom VorüberUnterricht weggewiesen werden, ist bei der Festlegung der Dauer und gehende
+des Zeitpunkts dieser Massnahme auch zu berücksichtigen, ob die Wegweisung
+Schülerin oder der Schüler angemessen betreut oder beschäftigt werden kann.
+2 Die Eltern sind möglichst frühzeitig über die geplante Wegweisung zu informieren.
+§ 58. 1 Werden Schülerinnen oder Schüler vorübergehend vom Betreuung und
+Unterricht weggewiesen oder gemäss § 52 Abs. 1 lit. b Ziff. 4 VSG ent- Beschäftigung
+lassen, liegt die Verantwortung für deren Betreuung oder Beschäftigung bei den Eltern. Diese werden dabei von der Schulpflege und der
+Schulleitung unterstützt.
+2 Kommen die Eltern ihren Verpflichtungen nicht nach, orientiert
+die Schulpflege die für Kindesschutzmassnahmen zuständigen Behörden.
+
+B. Eltern
+§ 59. 1 Die Gemeinde orientiert die Eltern rechtzeitig über die Information
+Schulorganisation, insbesondere über die Zuteilung zu einer Schule a. Im
+oder Klasse sowie über den Unterrichtsort und die Unterrichtszeiten. Allgemeinen
+2 Werden Schülerinnen und Schüler einer neuen Klasse zugeteilt,
+wird die Zuteilung den Eltern vor den Sommerferien mitgeteilt.
+§ 60. 1 Die Lehrpersonen informieren die Eltern der Schülerin- b. Ereignisse in
+nen und Schüler ihrer Klasse regelmässig über die Anlässe und Ereig- den Schulen
+nisse in der Schule und über organisatorische Belange.
+2 Aussergewöhnliche Ereignisse werden sofort mitgeteilt.
+
+1. 10. 19 - 106
+
+21
+
+412.101
+
+Volksschulverordnung (VSV)
+
+3 Die erste Kontaktnahme erfolgt unmittelbar vor oder nach Übernahme einer neuen Klasse, wenn möglich in Form einer Elternzusammenkunft.
+
+c. Im Einzelfall
+
+§ 61. Die Lehrpersonen und die Eltern einer Schülerin oder eines
+Schülers informieren sich gegenseitig bei auftretenden Schwierigkeiten, aussergewöhnlichen Ereignissen oder aussergewöhnlicher Entwicklung von Leistung und Verhalten, insbesondere wenn eine wesentlich schlechtere Qualifikation im Zeugnis zu erwarten ist.
+
+Individuelle
+Mitwirkung
+(§ 56 VSG)
+a. Fälle
+
+§ 62. 1 Mitwirkungspflichtige Beschlüsse gemäss § 56 Abs. 1 VSG
+sind Schullaufbahnentscheide sowie die Anordnung, Änderung oder
+Aufhebung von sonderpädagogischen Massnahmen und von im Gesetz vorgesehenen disziplinarischen Massnahmen.
+2 Bei den übrigen Anordnungen wirken die Eltern nicht mit. Dies
+gilt insbesondere bei Anordnungen organisatorischer Art wie der
+Zuteilung zu einer Schule oder einer Klasse, bei Weisungen im Schulalltag, bei der Notengebung und der Schülerbeurteilung.
+
+b. Teilnahme
+an Elterngesprächen
+
+§ 63. Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder können Schwierigkeiten mit einer Schülerin oder
+einem Schüler nicht in der Klasse gelöst werden, sind die Eltern berechtigt und verpflichtet, an Gesprächen teilzunehmen.
+
+c. Obligatorische
+Elternveranstaltungen
+
+§ 64. 1 Bedürfen grundlegende Schwierigkeiten von allgemeiner
+Tragweite in einer Schule oder Klasse der Erörterung und Problemlösung mit den Eltern, kann die Schulleitung entsprechende Veranstaltungen für alle Eltern einer Klasse oder einer Schule obligatorisch
+erklären. Bei mehreren Erziehungsberechtigten erstreckt sich das
+Obligatorium nur auf einen Elternteil.
+2 Die Schulleitung informiert die Schulpflege rechtzeitig über die
+vorgesehene Veranstaltung.
+
+Mitwirkung im
+Allgemeinen
+(§ 55 VSG)
+
+§ 65.11 1 Das Organisationsstatut regelt die Form der allgemeinen
+Mitwirkung der Eltern.
+2 Die Eltern oder eine Vertretung der Eltern werden bei der Erarbeitung des Schulprogramms angehört. Das Organisationsstatut kann
+weitergehende Mitwirkungsrechte einräumen.
+3 Die Eltern können nicht zur allgemeinen Mitwirkung verpflichtet
+werden.
+4 Die Schule stellt den Eltern zur Wahrnehmung ihrer Mitwirkungsrechte unentgeltlich Räume zur Verfügung.
+
+22
+
+Volksschulverordnung (VSV)
+
+412.101
+
+§ 66. 1 Die Eltern sowie Dritte, denen die Schülerinnen und Schü- Elternpflichten
+(§ 57 VSG)
+ler anvertraut sind, sind dafür verantwortlich, dass diese
+a. den obligatorischen und den fakultativen Unterricht regelmässig
+und ausgeruht besuchen,
+b. für den Unterricht und für die üblichen besonderen Anlässe wie
+Schulreisen oder Exkursionen zweckmässig bekleidet und ausgerüstet sind,
+c. unter geeigneten Bedingungen die Hausaufgaben erledigen können.
+2 Die Verantwortung für die Schülerinnen und Schüler auf dem
+Schulweg liegt bei den Eltern.
+
+3. Teil: Privatschulen und Privatunterricht10
+§ 67.10 1 Die Privatschulen gewährleisten, dass die Schülerinnen Privatschulen
+und Schüler in ihrer Leistung, Persönlichkeitsbildung sowie körper- (§ 68 VSG)
+lichen und seelischen Entwicklung in einer Weise gefördert werden, a. Gleichwertigkeit
+die mit der Volksschulbildung vergleichbar ist.
+2 Privatschulen orientieren sich an den Grundsätzen gemäss § 2
+VSG und am Lehrplan. Sie können im Rahmen von § 68 Abs. 3 VSG
+Schwerpunkte setzen, insbesondere inhaltlicher, pädagogischer, weltanschaulicher, religiöser oder konfessioneller Art.
+§ 68.10 1 Der Bewilligungspflicht unterliegen alle Formen der pri- b. Bewilligungspflicht
+vaten Schulung, die nicht als Privatunterricht gelten.
+2 Das Volksschulamt erteilt die Bewilligung, wenn16
+a. die Privatschule die Grundsätze gemäss § 68 VSG einhält,
+b. die Lehrpersonen für ihre Tätigkeit genügend ausgebildet sind,
+c. für die Erteilung des Unterrichtes geeignete Räumlichkeiten samt
+Nebeneinrichtungen zur Verfügung stehen.
+§ 69.10 1 Mit der Bewilligung können Auflagen verbunden werden, c. Auflagen,
+insbesondere in Bezug auf die Lektionentafel, die Lehrpersonen und Befristung,
+Entzug
+die Räumlichkeiten.
+2 Die Bewilligung kann befristet werden.
+3 Sind die Bewilligungsvoraussetzungen nicht mehr gegeben, kann
+die Bewilligung auf Ende eines Schuljahres, in wichtigen Fällen jederzeit, entzogen werden.
+
+1. 10. 19 - 106
+
+23
+
+412.101
+
+Volksschulverordnung (VSV)
+
+d. Offenlegungspflicht
+
+§ 70.16 1 Die Privatschulen geben dem Volksschulamt bekannt:
+a. die Namen der Personen, welche Eigentums- oder Mitwirkungsrechte in der Trägerschaft ausüben, insbesondere Teilhaber von
+Gesellschaften sowie Mitglieder von Vereinen und Genossenschaften,
 b. die Namen der Personen, die in der Schule pädagogische oder
 administrative Leitungsfunktionen ausüben,
 c. Verbindungen der Trägerschaft zu ideellen Vereinigungen.
@@ -938,21 +1079,32 @@ c. Verbindungen der Trägerschaft zu ideellen Vereinigungen.
 ein öffentliches Register. Es kann überdies die Schule verpflichten,
 diese Angaben in geeigneter Weise zu veröffentlichen, insbesondere in
 Werbe- und Informationsbroschüren zu erwähnen.
-§ 71.10 Nimmt eine Privatschule Schülerinnen und Schüler auf e. Meldepflicht
+
+e. Meldepflicht
+
+§ 71.10 Nimmt eine Privatschule Schülerinnen und Schüler auf
 oder entlässt sie solche, melden die zuständigen Organe der Trägerschaft der Schule dies der Schulpflege des Wohnorts der betreffenden
 Schülerinnen und Schüler.
-§ 72.16 1 Die Aufsicht durch das Volksschulamt erfolgt mittels f. Aufsicht
-Berichterstattung oder mittels Schulbesuchen. Die Schulen sind ver- (§ 70 VSG)
-pflichtet, dem Volksschulamt Einsicht in die Unterlagen zu gewähren.
+
+f. Aufsicht
+(§ 70 VSG)
+
+§ 72.16 1 Die Aufsicht durch das Volksschulamt erfolgt mittels
+Berichterstattung oder mittels Schulbesuchen. Die Schulen sind verpflichtet, dem Volksschulamt Einsicht in die Unterlagen zu gewähren.
 2 Bestehen Zweifel, ob eine Schule die Lernziele erreicht oder die
 Bewilligungsvoraussetzungen noch erfüllt sind, kann das Volksschulamt eine externe Beurteilung anordnen.
 3 Die Fachstelle für Schulbeurteilung beurteilt im Rahmen ihrer
 Kapazität Privatschulen auf deren Begehren und gegen Übernahme
 der Kosten.
-§ 73. 1 Die Eltern reichen dem Volksschulamt und der Schul- Privatunterricht
-pflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein (§ 69 VSG)
-Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über a. Im
-die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf Allgemeinen
+
+Privatunterricht
+(§ 69 VSG)
+a. Im
+Allgemeinen
+
+§ 73. 1 Die Eltern reichen dem Volksschulamt und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein
+Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über
+die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf
 den Stundenplan. Das Volksschulamt kann Auflagen machen oder
 Weisungen erteilen.16
 2 Bei gleichzeitiger Unterrichtung von höchstens drei Schülerinnen
@@ -960,32 +1112,28 @@ oder Schülern müssen mindestens die Hälfte, bei vier und fünf Schülerinnen 
 3 Eine Schülerin oder ein Schüler darf während der Schulpflicht
 insgesamt nicht mehr als ein Jahr von Personen ohne abgeschlossene
 Lehrerausbildung unterrichtet werden.
+
+24
+
+Volksschulverordnung (VSV)
+
+412.101
+
 § 74.10 1 Die Bildungsdirektion regelt die Aufsicht.
 b. Aufsicht
 2 Bestehen Anzeichen dafür, dass im Privatunterricht die Lernziele
 nicht erreicht werden oder andere Missstände vorliegen, kann das
 Volksschulamt Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.16
-1. 7. 18 - 101
-
-21
-
-412.101
-
-Volksschulverordnung (VSV)
 
 4. Teil: Aufsicht, Rechtsschutz und Strafbestimmungen
-Anordnungen
-der Schulleitung
-(§ 74 VSG)
-
-§ 75. Anordnungen der Schulleitung gemäss § 74 VSG, nicht aber
-deren Begründung, müssen schriftlich erfolgen und den Hinweis enthalten, dass innert zehn Tagen schriftlich ein Entscheid der Schulpflege
+§ 75. Anordnungen der Schulleitung gemäss § 74 VSG, nicht aber Anordnungen
+deren Begründung, müssen schriftlich erfolgen und den Hinweis ent- der Schulleitung
+halten, dass innert zehn Tagen schriftlich ein Entscheid der Schulpflege (§ 74 VSG)
 verlangt werden kann.
 
 5. Teil: Schlussbestimmungen
-Aufhebung bisherigen Rechts
-
-§ 76.11 Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 19004 wird auf den 17. August 2008 aufgehoben.
+§ 76.11 Die Verordnung über die Volksschule und die Vorschul- Aufhebung bisherigen Rechts
+stufe vom 31. März 19004 wird auf den 17. August 2008 aufgehoben.
 § 77. Diese Verordnung tritt wie folgt in Kraft:
 
 Inkrafttreten
@@ -1002,6 +1150,17 @@ c. auf Beginn des Schuljahres 2008/09 (18. August 2008):
 2 Die Gemeinden bezeichnen bis spätestens 31. Juli 2017 eine Schulärztin oder einen Schularzt.
 3 Die Gemeinde trägt die Kosten der Untersuchung durch eine Privatärztin oder einen Privatarzt gemäss § 17 c Abs. 3, bis sie eine Schulärztin oder einen Schularzt bezeichnet hat.
 
+1. 10. 19 - 106
+
+25
+
+412.101
+
+Volksschulverordnung (VSV)
+
+Übergangsbestimmung zur Änderung vom 12. Juni 2019 (OS 74, 343)
+Die Gemeinden setzen §§ 32 b–32 f für die von ihnen geführten Kinderhorte und Tagesschulen bis 31. Juli 2021 um.
+
 1
 
 OS 61, 224; Begründung siehe ABl 2006, 796.
@@ -1009,18 +1168,8 @@ LS 410.1.
 3 LS 412.100.
 4 LS 412.111.
 5 LS 412.31. Heute: Lehrpersonalgesetz.
-2
-
-22
-
-Volksschulverordnung (VSV)
-
-412.101
-
-6
-
-LS 412.311. Heute: Lehrpersonalverordnung.
-LS 818.11.
+6 LS 412.311. Heute: Lehrpersonalverordnung.
+7 LS 818.11.
 8 SR 210.
 9 SR 832.112.31.
 10 Inkrafttreten: 20. August 2007.
@@ -1045,12 +1194,26 @@ Kraft seit 1. August 2016.
 Kraft seit 1. August 2016.
 21 Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11).
 In Kraft seit 1. August 2016.
-22 Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft
+2
+
+26
+
+Volksschulverordnung (VSV)
+
+412.101
+
+22
+
+Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft
 seit 1. August 2017.
 23 Fassung gemäss RRB vom 22. November 2017 (OS 73, 72; ABl 2017-12-01).
 In Kraft seit 1. August 2018.
-7
+24 Eingefügt durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft
+seit 1. August 2019.
+25 Fassung gemäss RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft
+seit 1. August 2019.
+26 Aufgehoben durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In
+Kraft seit 1. August 2019.
+1. 10. 19 - 106
 
-1. 7. 18 - 101
-
-23
+27
