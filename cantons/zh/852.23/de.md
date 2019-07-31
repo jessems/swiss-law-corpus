@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.23"
 title: "Verordnung über die Bewilligungen im Bereich der ausserfamiliären Betreuung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128783/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/128784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22942"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ a. die Auswahl der Pflege- und Heimplätze und
 b. die Zusammenarbeit mit den Beteiligten.
 § 4.12
 
-1. 4. 14 - 84
+1. 10. 19 - 106
 
 1
 
@@ -88,16 +88,20 @@ Meldepflicht
 ist nur zu melden, soweit keine Bewilligungspflicht gemäss § 10 a des
 Gesetzes besteht.
 
-C.11 Bewilligung von Kinder- und Jugendheimen, Kinderkrippen
-und Kinderhorten
-Kinderhorte
-und
+C. Bewilligung von Kinder- und Jugendheimen sowie Kinderkrippen13
 Kinderkrippen
 a. Begriff
 
-§ 9.11 Kinderhorte und Kinderkrippen sind Einrichtungen gemäss
-Art. 13 Abs. 1 Bst. b PAVO, die mehr als fünf Kinder aufnehmen können und während mindestens fünf halben Tagen pro Woche geöffnet
-sind.
+§ 9.13 Kinderkrippen sind Einrichtungen gemäss Art. 13 Abs. 1
+Bst. b PAVO, die mehr als fünf Kinder aufnehmen können und während
+mindestens fünf halben Tagen pro Woche geöffnet sind.
+
+b. Bewilligungspflicht und
+-voraussetzungen
+
+§ 10.13 1 Die Fürsorgebehörde der Standortgemeinde bewilligt den
+Betrieb von Kinderkrippen. Die Standortgemeinde kann eine andere
+Behörde als zuständig bezeichnen.
 
 2
 
@@ -105,43 +109,30 @@ Bewilligungen der ausserfamiliären Betreuung (V BAB)
 
 852.23
 
-§ 10. 1 Die Fürsorgebehörde der Standortgemeinde bewilligt den b. BewilligungsBetrieb von Kinderhorten und Kinderkrippen. Die Standortgemeinde pflicht und
--vorauskann eine andere Behörde als zuständig bezeichnen.9
-setzungen
-2 Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind
-nicht bewilligungspflichtig.
-3 Die Bewilligung wird erteilt, wenn die Kinderkrippe oder der
-Kinderhort zusätzlich zu den Voraussetzungen von Art. 15 PAVO die
-sozialpädagogischen Grundsätze und die räumlichen Anforderungen
-erfüllt. Die Bildungsdirektion erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen und Kinderhorten.11
+2 Die Bewilligung wird erteilt, wenn die Kinderkrippe zusätzlich zu
+den Voraussetzungen von Art. 15 PAVO die sozialpädagogischen Grundsätze und die räumlichen Anforderungen erfüllt. Die Bildungsdirektion
+erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen.
+
 § 10 a. 1 Das Amt bewilligt der Trägerschaft den Betrieb von BewilligungsKinder- und Jugendheimen, wenn diese die Voraussetzungen gemäss pflicht und
 -vorausArt. 15 PAVO erfüllen.11
 setzungen für
 2 Mit dem Bewilligungsgesuch ist ein Konzept einzureichen, das Kinder- und
-zusätzlich zu den Angaben gemäss Art. 14 PAVO5 Auskunft gibt über: Jugendheime
+zusätzlich zu den Angaben gemäss Art. 14 PAVO Auskunft gibt über: Jugendheime
 a. die sozialpädagogischen Grundsätze,
 b. das Qualitätsmanagement.
 3 Die Bildungsdirektion erlässt Ausführungsvorschriften zu den
 Bewilligungsvoraussetzungen.
-§ 11. 1 Die Aufsicht über die Kinder- und Jugendheime richtet sich Aufsicht
-nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober 19624.
-2 Kinderhorte und Kinderkrippen unterstehen der Aufsicht der
-Fürsorgebehörde der Standortgemeinde. Die Standortgemeinde kann
-eine andere Behörde als zuständig bezeichnen.9
-3 Von Schul- oder Einheitsgemeinden geführte Kinderhorte unterstehen der Aufsicht der Schulpflegen.
+§ 11.13 1 Die Aufsicht über die Kinder- und Jugendheime richtet sich Aufsicht
+nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober
+19624.
+2 Kinderkrippen unterstehen der Aufsicht der Fürsorgebehörde der
+Standortgemeinde. Die Standortgemeinde kann eine andere Behörde
+als zuständig bezeichnen.
 § 11 a.8 1 Die Standortgemeinden können die Erteilung der Bewil- Übertragung
 ligung gemäss § 10 Abs. 1 zusammen mit der Aufsicht gemäss § 11 Abs. 2 der Aufgaben
 auf das Amt
 dem Amt übertragen.
 2 Die Standortgemeinde erstattet dem Amt die Kosten.
-
-1. 4. 14 - 84
-
-3
-
-852.23
-
-Bewilligungen der ausserfamiliären Betreuung (V BAB)
 
 D.11 Übergangsbestimmung
 § 12. 1 Private Organisationen und Einzelpersonen dürfen ihre
@@ -149,6 +140,14 @@ Vermittlungstätigkeit gemäss § 1 während eines Jahres nach Inkrafttreten von
 im Zeitpunkt des Inkrafttretens von § 10 a des Gesetzes seit mindestens zwei Jahren eine solche Tätigkeit ausgeübt haben.
 2 Gesuche für eine Bewilligung sind spätestens sechs Monate nach
 Inkrafttreten von § 10 a des Gesetzes einzureichen.
+
+1. 10. 19 - 106
+
+3
+
+852.23
+
+Bewilligungen der ausserfamiliären Betreuung (V BAB)
 
 Übergangsbestimmung zur Änderung vom 7. Januar 2014 (OS 69, 33)
 Vor Inkrafttreten der Änderung vom 7. Januar 2014 erteilte Bewilligungen gemäss § 10 a des Gesetzes bleiben gültig. Die Erklärung gemäss Art. 20 b Abs. 1 Bst. c PAVO ist dem Amt spätestens drei Monate
@@ -175,6 +174,8 @@ Kraft seit 1. Januar 2014.
 Kraft seit 1. Januar 2014.
 12 Aufgehoben durch RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In
 Kraft seit 1. Januar 2014.
+13 Fassung gemäss RRB vom 12. Juni 2019 (OS 74, 348; ABl 2019-06-21). In Kraft
+seit 1. August 2019.
 2
 
 4
