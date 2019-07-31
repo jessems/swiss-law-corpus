@@ -3,23 +3,21 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2018-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/2192/show_as_json"
+version: "2019-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/2709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
 
 643.11
 
-Verordnung<br>über das Gymnasium \*
+Verordnung<br>über das Gymnasium (Maturitätsschule und Fachmittelschule) \*
 
-(Maturitätsschule und Fachmittelschule)
-
-Vom 13.05.2003 (Stand 01.07.2018)
+Vom 13.05.2003 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
 beschliesst:
 
@@ -87,7 +85,7 @@ beschliesst:
 
 <sup>1</sup> Schülerinnen und Schüler, welche vor Beendigung des Gymnasiums austreten, melden sich bei der Schulleitung schriftlich ab.
 
-<sup>2</sup> Vorzeitig austretende Schülerinnen und Schüler erhalten auf ihren Wunsch von der Schulleitung eine schriftliche Bestätigung für die Zeit ihres Schulbesuches am Gymnasium und die zuletzt besuchte Klasse.
+<sup>2</sup> Vorzeitig austretende Schülerinnen und Schüler erhalten auf ihren Wunsch von der Schulleitung eine schriftliche Bestätigung für die Zeit ihres Schulbesuchs am Gymnasium und die zuletzt besuchte Klasse.
 
 # 2 Klassen- und Kursbildung
 
@@ -142,7 +140,7 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf Zuteilung zu einem basellandschaftlichen Gymnasium bzw. einer basellandschaftlichen Fachmittelschule, in der Regel zu demjenigen bzw. derjenigen, welches bzw. welche ihrem Wohnort am nächsten liegt. \*
 
-<sup>2</sup> Sie haben unter Vorbehalt von § 8 Absatz 2 Anspruch auf Zuteilung zu einem gewünschten Maturitätsprofil. \*
+<sup>2</sup> Sie haben unter Vorbehalt von § 8 Abs. 2 Anspruch auf Zuteilung zu einem gewünschten Maturitätsprofil. \*
 
 <sup>3</sup> Den Wünschen der Schülerinnen und Schüler in Bezug auf den Schulort wird nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. \*
 
@@ -153,7 +151,7 @@ beschliesst:
 <sup>1</sup> Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses folgende Kursgrössen einzuhalten (( )\* gilt für das Regionale Gymnasium Laufen-Thierstein): \*
 
 - a. Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)\*, max. 12;
-- b. Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden : min. 8 (6)\*, max. 24;
+- b. Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden: min. 8 (6)\*, max. 24;
 - c. übrige Freifächer: min. 10 (8)\*;
 - d. Ergänzungsfach- und Wahlkurse: Durchschnitt 12 (8)\*.
 
@@ -178,19 +176,19 @@ beschliesst:
 
 <sup>3</sup> Bei den Berufsfeldfächern und den Berufsfeld-Ergänzungskursen sind folgende Zahlen einzuhalten:
 
-- a. Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden;
-- b. die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24 Schülerinnen und Schüler;
-- c. \* gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden; die Berufsfeld-Ergänzungskurse Werken, Pädagogik / Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt;
-- d. folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
+- a. Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden.
+- b. Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24 Schülerinnen und Schüler.
+- c. \* Gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden; die Berufsfeld-Ergänzungskurse Werken, Pädagogik / Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt.
+- d. Folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
   -  Werken (Berufsfeld Pädagogik, Soziales, Kunst),
   -  Chemie-Praktikum (Berufsfeld Gesundheit),
   -  Physik-Praktikum (Berufsfeld Gesundheit),
   -  Gestalten am Computer (Berufsfeld Kunst),
   -  Hauswirtschaft (Berufsfeld-Ergänzungskurs),
   -  Textiles Gestalten (Berufsfeld-Ergänzungskurs),
-  -  Laborarbeit (Berufsfeld-Ergänzungskurs);
-- e. für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl über alle Kurse mindestens 10 Schülerinnen und Schüler; Kurse, die mit andern Berufsfeld-Fächern oder Freifächern zusammengelegt werden, werden geführt, falls die entsprechenden Fächer zustande gekommen sind;
-- f. \* der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur mittleren Teilnehmerzahl.
+  -  Laborarbeit (Berufsfeld-Ergänzungskurs).
+- e. Für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl über alle Kurse mindestens 10 Schülerinnen und Schüler; Kurse, die mit andern Berufsfeld-Fächern oder Freifächern zusammengelegt werden, werden geführt, falls die entsprechenden Fächer zustande gekommen sind.
+- f. \* Der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung von Bst. e im Einzelunterricht erteilt und zählt nicht mit zur mittleren Teilnehmerzahl.
 
 <sup>4</sup> Für den Methodenzentrierten Unterricht stehen zusätzlich 0,5 Jahreslektionen als Pool für die Arbeit am Portfolio, selbst organisierten Lernen und Lernberatung zur Verfügung. \*
 
@@ -255,11 +253,11 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler, Erziehungsberechtigten, das nichtunterrichtende Schulpersonal, die Behörden und die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen.
 
-<sup>2</sup> Die Schulleitung führt die interne Evaluation im Auftrag des Schulrates durch.
+<sup>2</sup> Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
 
 <sup>3</sup> Das System der internen Evaluation wird im Rahmen des Schulprogramms durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
 
-<sup>4</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+<sup>4</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
 
 ## 3.3 Externe Evaluation
 
@@ -308,7 +306,7 @@ beschliesst:
 
 <sup>1</sup> Die Schülerinnen und Schüler können befristet vom Schulbesuch beurlaubt werden, wenn besondere Gründe vorliegen.
 
-<sup>2</sup> Die Schulleitung entscheidet darüber aufgrund eines schriftlichen Gesuches der Erziehungsberechtigten bzw. der volljährigen Schülerinnen oder Schüler. Beurlaubungen von mehr als 2 Wochen bringt sie dem Schulrat zur Kenntnis.
+<sup>2</sup> Die Schulleitung entscheidet darüber aufgrund eines schriftlichen Gesuchs der Erziehungsberechtigten bzw. der volljährigen Schülerinnen oder Schüler. Beurlaubungen von mehr als 2 Wochen bringt sie dem Schulrat zur Kenntnis.
 
 <sup>3</sup> Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Praxis innerhalb der Schule.
 
@@ -336,6 +334,15 @@ beschliesst:
 
 <sup>1</sup> Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre nicht volljährigen Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
 
+###### § 27a \* Kostenbeiträge
+
+<sup>1</sup> Die Erziehungsberechtigten tragen mit ihren Beiträgen die Kosten für Unterrichtsmittel und Schulveranstaltungen. Dazu zählen insbesondere:
+
+- a. die Lehr- und Lernmittel in analoger und digitaler Form, Unterrichtshilfen und Schulmaterialien, inklusive elektronische Geräte wie Laptops oder Mobile Devices;
+- b. die Schulveranstaltungen in- und ausserhalb des Unterrichts.
+
+<sup>2</sup> Die Schulleitungskonferenz Gymnasien legt ein Kostendach für diese Beiträge sowie die Mindestanforderungen an die elektronischen Geräte fest.
+
 ## 4.3 Lehrerinnen und Lehrer
 
 ###### § 28 Zusammensetzung des Lehrerinnen- und Lehrerkonvents
@@ -346,10 +353,10 @@ beschliesst:
 
 <sup>1</sup> Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 
-- a. Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
-- b. er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus und überarbeitet diese regelmässig;
-- c. er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
-- d. er nimmt zu wichtigen Fragen der Schule Stellung.
+- a. Er nimmt zuhanden des Schulrats Stellung zur Organisation der Schulleitung.
+- b. Er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus und überarbeitet diese regelmässig.
+- c. Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
+- d. Er nimmt zu wichtigen Fragen der Schule Stellung.
 
 ###### § 30 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 
@@ -375,11 +382,11 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungen haben folgenden Auftrag:
 
-- a. Sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
-- b. sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
-- c. sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
-- d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
-- e. sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden zusammen.
+- a. Sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig.
+- b. Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
+- c. Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
+- d. Sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen.
+- e. Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden zusammen.
 
 <sup>2</sup> Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem nichtunterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
 
@@ -399,26 +406,26 @@ beschliesst:
 
 <sup>1</sup> Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 
-- a. Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
-- b. sie genehmigt die Stundenpläne;
-- c. sie besucht die Lehrerinnen und Lehrer im Unterricht;
-- d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten;
-- e. sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
-- f. sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
-- g. sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch;
-- h. sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
-- i. sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei;
-- j. sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
-- k. sie kann den Besuch von Schulanlässen ausserhalb der Unterrichtszeit für obligatorisch erklären;
-- l. sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in Schulfragen;
-- m. sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
-- n. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und Anlässen beurlauben;
-- o. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
-- p. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
-- q. \* sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Maturitätsschule und die Fachmittelschule;
-- r. sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
-- s. sie leitet das Sekretariat der Schule;
-- t. sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
+- a. Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu.
+- b. Sie genehmigt die Stundenpläne.
+- c. Sie besucht die Lehrerinnen und Lehrer im Unterricht.
+- d. Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten.
+- e. Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
+- f. Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
+- g. Sie führt im Auftrag des Schulrats die interne Evaluation der Schule durch.
+- h. Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Evaluation um.
+- i. Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei.
+- j. Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
+- k. Sie kann den Besuch von Schulanlässen ausserhalb der Unterrichtszeit für obligatorisch erklären.
+- l. Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in Schulfragen.
+- m. Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
+- n. Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und Anlässen beurlauben.
+- o. Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab.
+- p. Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern.
+- q. \* Sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Maturitätsschule und die Fachmittelschule.
+- r. Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
+- s. Sie leitet das Sekretariat der Schule.
+- t. Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
 
 <sup>2</sup> Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
 
@@ -448,13 +455,14 @@ beschliesst:
 - l. die regelmässige Konsultation der Interessenvertreter und Organe der Gymnasiallehrerinnen- und Gymnasiallehrer über ihre das Bildungsangebot betreffenden Absichten;
 - m. die Sicherstellung der Information der Öffentlichkeit über die Ausbildungen an den Gymnasien (Maturitätsschule und Fachmittelschule);
 - n. die Vertretung der Gymnasien in sie betreffenden Fragen auf regionaler und schweizerischer Ebene sowie gegenüber Zubringer- und Abnehmerschulen;
-- o. die Koordination der Bildungsgänge mit den Abteilungen P und E der Sekundarschulen.
+- o. \* die Koordination der Bildungsgänge mit den Abteilungen P und E der Sekundarschulen;
+- p. \* die Festlegung des Kostendachs für Kostenbeiträge der Erziehungsberechtigten für Unterrichtsmittel, Schulveranstaltungen und Dienstleistungen.
 
 ###### § 35b \* Leitungskonferenz der Fachmittelschulen
 
 <sup>1</sup> Die Leiterinnen oder Leiter der Fachmittelschulen bilden die Leitungskonferenz der Fachmittelschulen.
 
-<sup>2</sup> Die Leitung der Konferenz wird in zweijährigem Turnus von einer Leiterin oder einem Leiter einer Fachmittelschule wahrgenommen.
+<sup>2</sup> Die Leitung der Konferenz wird in 2-jährigem Turnus von einer Leiterin oder einem Leiter einer Fachmittelschule wahrgenommen.
 
 <sup>3</sup> Die Leitungskonferenz der Fachmittelschulen berät und unterstützt die Hauptabteilungsleitung Mittelschulen der Dienstelle Berufsbildung, Mittelschulen und Hochschulen.
 
@@ -470,9 +478,9 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
 
-- a. \* Er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die Budgetanträge zuhanden der Dienststelle Gymnasien;
-- b. er legt auf Antrag der Schulleitung deren Organisation fest;
-- c. er unterstützt die Lehrkräfte in ihrem Auftrag.
+- a. \* Er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die Budgetanträge zuhanden der Dienststelle Gymnasien.
+- b. Er legt auf Antrag der Schulleitung deren Organisation fest.
+- c. Er unterstützt die Lehrkräfte in ihrem Auftrag.
 
 <sup>2</sup> Die Schulräte der Gymnasien können sich zur Koordination ihrer Aufgaben zu gemeinsamen Sitzungen treffen, die von der Präsidentin oder dem Präsidenten des Schulrats desjenigen Gymnasiums geleitet werden, das den Vorsitz der Schulleitungskonferenz innehat.
 
@@ -480,17 +488,17 @@ beschliesst:
 
 ###### § 39 Unterrichtsbesuche
 
-<sup>1</sup> Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
+<sup>1</sup> Die Mitglieder des Schulrats können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
 
 <sup>2</sup> Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer Lehrerinnen und Lehrer.
 
 ###### § 40 Lehrerinnen- und Lehrervertretung
 
-<sup>1</sup> Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist möglich.
+<sup>1</sup> Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist möglich.
 
 ###### § 41 Schülerinnen- und Schülervertretung
 
-<sup>1</sup> Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von 1 Jahr gewählt werden. Eine Wiederwahl ist möglich.
+<sup>1</sup> Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 1 Jahr gewählt werden. Eine Wiederwahl ist möglich.
 
 # 6 Disziplinarwesen
 
@@ -508,7 +516,7 @@ beschliesst:
 - h. vorübergehendes Einziehen von Gegenständen, welche die körperliche, seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 - i. Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
 
-<sup>2</sup> Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
+<sup>2</sup> Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichts der Schülerin oder dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
 
 <sup>3</sup> Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren Schülers in eine andere Klasse für die Dauer des Verfahrens beantragen. Die Schulleitung verfügt die sofortige provisorische Versetzung, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung gelangt, dass eine solche gerechtfertigt ist.
 
@@ -521,9 +529,9 @@ beschliesst:
 - b. befristeter Ausschluss von einzelnen Schulfächern;
 - c. Schulausschluss bis zu 10 Schultagen;
 - d. \* Versetzung in eine Parallelklasse oder in eine andere Schule;
-- e. \* Androhung des Antrages an den Schulrat auf definitiven Schulausschluss.
+- e. \* Androhung des Antrags an den Schulrat auf definitiven Schulausschluss.
 
-###### § 43a \* Massnahmen des Schulrates
+###### § 43a \* Massnahmen des Schulrats
 
 <sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung einen definitiven Schulausschluss anordnen.
 
@@ -531,13 +539,13 @@ beschliesst:
 
 <sup>1</sup> Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieherisch wirken und verhältnismässig sein.
 
-<sup>2</sup> Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebes festgesetzt.
+<sup>2</sup> Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin oder des Schülers, nach den Umständen des Falls und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
 
 ###### § 43c \* Rechtliches Gehör
 
-<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 42 Absatz 1 Buchstaben d-i, § 43 und § 43a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
+<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 42 Abs. 1 Bst. d–i, § 43 und § 43a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
 
-<sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und den Schulrat gemäss § 43 Buchstaben b-e und § 43a sind bei minderjährigen Schülerinnen und Schülern auch die Erziehungsberechtigten anzuhören. Bei volljährigen Schülerinnen und Schülern werden die Eltern oder Inhaberinnen oder Inhaber eines vormundschaftlichen Mandats, das die persönliche Fürsorge umfasst, informiert.
+<sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und den Schulrat gemäss § 43 Bst. b–e und § 43a sind bei minderjährigen Schülerinnen und Schülern auch die Erziehungsberechtigten anzuhören. Bei volljährigen Schülerinnen und Schülern werden die Eltern oder Inhaberinnen oder Inhaber eines vormundschaftlichen Mandats, das die persönliche Fürsorge umfasst, informiert.
 
 # 7 Schlussbestimmungen
 
@@ -639,6 +647,9 @@ GS 34.0985
 | 10.04.2018 | 01.07.2018 | Titel 5.1a | eingefügt | GS 2018.026 |
 | 10.04.2018 | 01.07.2018 | § 35a | eingefügt | GS 2018.026 |
 | 10.04.2018 | 01.07.2018 | § 35b | eingefügt | GS 2018.026 |
+| 18.06.2019 | 01.08.2019 | § 27a | eingefügt | GS 2019.030 |
+| 18.06.2019 | 01.08.2019 | § 35a Abs. 3, Bst. o. | geändert | GS 2019.030 |
+| 18.06.2019 | 01.08.2019 | § 35a Abs. 3, Bst. p. | eingefügt | GS 2019.030 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -700,11 +711,14 @@ GS 34.0985
 | § 14 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.095 |
 | § 14 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.095 |
 | § 21 | 11.05.2004 | 01.08.2004 | totalrevidiert | GS 35.145 |
+| § 27a | 18.06.2019 | 01.08.2019 | eingefügt | GS 2019.030 |
 | § 33 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
 | § 34 Abs. 1, Bst. q. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 35 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
 | Titel 5.1a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 35a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
+| § 35a Abs. 3, Bst. o. | 18.06.2019 | 01.08.2019 | geändert | GS 2019.030 |
+| § 35a Abs. 3, Bst. p. | 18.06.2019 | 01.08.2019 | eingefügt | GS 2019.030 |
 | § 35b | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 37 Abs. 1, Bst. a. | 27.04.2010 | 01.08.2010 | geändert | GS 37.69 |
 | § 38 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
@@ -721,11 +735,11 @@ GS 34.0985
 | § 43c | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.530 |
 | § 44a | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.530 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 37.189, SGS 649.2
-[^3]: GS 34.543, SGS 643.12
-[^4]: GS 34.548, SGS 649.212
-[^5]: GS 29.29, SGS 643.11
-[^6]: GS 34.617, SGS 643.111
-[^7]: GS 29.567, SGS 643.14
+[^1]: SGS 100
+[^2]: SGS 649.2
+[^3]: SGS 643.12
+[^4]: SGS 649.212
+[^5]: GS 29.29
+[^6]: GS 34.617
+[^7]: GS 29.567
 [^8]: GS 35.145
