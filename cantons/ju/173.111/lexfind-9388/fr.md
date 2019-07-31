@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2019-07-15"
-source: "https://www.lexfind.ch/tolv/49682/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/49683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -1446,6 +1446,9 @@ chacun d'au moins 10 %.
 
 année complète à compter de son entrée en vigueur; il est valable pour une
 année scolaire au minimum pour les enseignants.
+3bis Pour les enseignants, la réduction du taux d'occupation ne peut intervenir
+
+qu'au début d'un semestre scolaire.25)
 4 Le Gouvernement statue sur l'admission de l'intéressé dans le programme
 
 d'allégement lié à l'âge et sur les paliers. Au surplus, une convention est
@@ -2213,7 +2216,9 @@ Décompte
 
 Art. 142 1 Les frais engendrés par des cours de perfectionnement et de
 formation sont portés sur les décomptes de frais de l'employé.
-2 Pour les cours qui ont fait l'objet d'une décision du département, ils sont
+2 Pour les cours qui ont fait l'objet d'une décision du département,
+
+ils sont
 
 portés sur un décompte particulier au moyen d'un formulaire ad hoc.
 
@@ -2430,7 +2435,7 @@ les enseignants
 
 Art. 156 1 Lorsque l’organisation de l’enseignement l’exige, le Service de
 l'enseignement et le Service de la formation postobligatoire peuvent transférer
-leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement.23)
+leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement. 23)
 2
 
 L'enseignant ainsi que les commissions d'écoles et les directions de
@@ -2965,6 +2970,7 @@ le 15 juillet 2019
 23) Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
 15 juillet 2019
 24) Introduit par le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le 15 juillet 2019
+25) Introduit par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1er août 2019
 8)
 
 53
