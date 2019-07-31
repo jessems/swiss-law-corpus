@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/1510/show_as_json"
+version: "2019-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/2102/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Volksschule
 
-vom 11.12.2007 (Stand 01.08.2018)
+(RRV VG)
+
+vom 11.12.2007 (Stand 01.08.2019)
 
 # 1. Aufsicht und kantonale Leistungen
 
@@ -106,7 +108,7 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 <sup>1</sup> Die Schulgemeinden
 
-- 1. haben eine Planung der Qualitätssicherung und -entwicklung für Organisation, Führung und Unterricht, die sich auf die Schulgemeindeebene und die Schul-einheiten bezieht,
+- 1. haben eine Planung der Qualitätssicherung und -entwicklung für Organisation, Führung und Unterricht, die sich auf die Schulgemeindeebene und die Schuleinheiten bezieht,
 - 2. evaluieren ihre Organisation, die Führung sowie den Unterricht regelmässig intern, lassen sie kantonal evaluieren und
 - 3. sorgen für die Umsetzung der Planung, Konzepte und Regelungen.
 
@@ -182,9 +184,9 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 ###### § 18a \* Finanzielle Beiträge
 
-<sup>1</sup> Die Schulgemeinden können von den Erziehungsberechtigten Beiträge für die Verpflegung während obligatorischer Klassenverlegungen, Exkursionen und Lager sowie anderer Pflichtveranstaltungen im Umfang der zu Hause anfallenden durchschnittlichen Einsparungen erheben. \*
+<sup>1</sup> Die Beiträge der Erziehungsberechtigten für obligatorische Klassenverlegungen, Exkursionen, Lager und andere Pflichtveranstaltungen dürfen Fr. 22 pro Tag nicht überschreiten. \*
 
-<sup>2</sup> Der Beitrag der Erziehungsberechtigten darf je nach Alter des Kindes maximal zwischen Fr. 10.– und 16.– pro Verpflegungstag betragen. \*
+<sup>2</sup> … \*
 
 # 3. Schulleitung
 
@@ -202,7 +204,7 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 - 1. über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für die Volksschule sowie mindestens über fünf Jahre Unterrichtserfahrung verfügt oder über einen Hochschul- oder einen gleichwertigen Abschluss, mehrjährige Erfahrung mit Bezug zum schweizerischen Bildungswesen sowie Führungserfahrung verfügt,
 - 2. eine von der EDK anerkannte Schulleitungsausbildung absolviert hat oder sich spätestens bei Anstellungsbeginn zu einer solchen Ausbildung innert dreier Jahre verpflichtet und
-- 3. mindestens 42 Stunden Vertiefungskurse absolviert hat oder sich verpflichtet, diese nachzuholen.
+- 3. \* die vom Amt festgelegten Vertiefungskurse absolviert hat oder sich verpflichtet, diese nachzuholen.
 
 <sup>2</sup> Die Anstellungen sind dem Amt zu unterbreiten. Es entscheidet über die Gleichwertigkeit anderer Voraussetzungen oder Ausbildungen.
 
@@ -216,7 +218,7 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 <sup>1</sup> Schulleiterinnen und Schulleiter werden je nach Vorbildung und Funktion in die Lohnklassen 21 bis 23 des Staatspersonals eingereiht.
 
-<sup>2</sup> Für den Unterrichtsteil erfolgt die Besoldung gemäss der Lohnklasse, welche dem für die entsprechende Lehrtätigkeit vorbehaltenen Lohnband zugrunde liegt.
+<sup>2</sup> Für den Unterrichtsteil erfolgt die Besoldung innerhalb des Lohnbandes der entsprechenden Lehrtätigkeit und Schulstufe gemäss § 3 der Verordnung des Grossen Rates über die Besoldung der Lehrpersonen[^1]. \*
 
 # 4. Spezielle Bestimmungen zu Stufen
 
@@ -264,7 +266,7 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 ###### § 26 Wechsel in der Sekundarschule
 
-<sup>1</sup> Für Wechsel von Niveau, Typ und Leistungszug in der Sekundarschule gilt § 24 Absatz 1 sinngemäss.
+<sup>1</sup> Für Wechsel von Niveau, Typ und Leistungszug in der Sekundarschule gilt § 24 Abs. 1 sinngemäss.
 
 <sup>2</sup> Wechsel können auf den Beginn jedes Semesters oder auf weitere von der Schulgemeinde festgelegte Termine vorgenommen werden. Im Einverständnis mit den Erziehungsberechtigten sowie bei Sekundarschulen ohne äussere Typengliederung oder ohne Niveauführung können sie auch zu anderen Zeitpunkten erfolgen. \*
 
@@ -276,7 +278,7 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 - 1. in jeder Klasse das ganze Leistungsspektrum der Regelschule geführt wird;
 - 2. der Unterricht in den Fächern Deutsch, Französisch, Englisch, Mathematik und Realien, soweit sie von einem Verzicht betroffen sind, mit mindestens zwei Leistungszügen oder einer darüber hinausgehenden Differenzierung geführt wird;
-- 3. die Zugehörigkeit zu einem Leistungszug für die in Ziffer 2 genannten Fächer mindestens auf jeden Zeugniszeitpunkt hin festgestellt wird;
+- 3. die Zugehörigkeit zu einem Leistungszug für die in Ziff. 2 genannten Fächer mindestens auf jeden Zeugniszeitpunkt hin festgestellt wird;
 - 4. für die ganze Schuleinheit in gleicher Weise auf eine äussere Typengliederung oder eine Niveauführung verzichtet wird.
 
 # 5. Pädagogische Massnahmen
@@ -284,6 +286,8 @@ vom 11.12.2007 (Stand 01.08.2018)
 ###### § 28 Förderung
 
 <sup>1</sup> Kinder sind gemäss ihren individuellen Anlagen angemessen zu fördern.
+
+<sup>1<sup>bis</sup></sup> Die Schulgemeinde informiert die Erziehungsberechtigten frühzeitig über Angebote der vorschulischen Sprachförderung. \*
 
 <sup>2</sup> Die Schulgemeinde erlässt ein Förderkonzept, welches folgende Bereiche regelt: \*
 
@@ -300,7 +304,7 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 <sup>1</sup> Ist ein Schüler oder eine Schülerin regelmässig nicht in der Lage, die Hausaufgaben ordentlich zu erledigen, sorgt die Schulbehörde dafür, dass sie unter Aufsicht und in geeigneten Räumlichkeiten gelöst werden können.
 
-<sup>2</sup> Die Erziehungsberechtigten haben die Kosten der Aufgabenhilfe zu übernehmen, sofern die Schulbehörde nicht anders entscheidet.
+<sup>2</sup> Die Erziehungsberechtigten haben sich an den Kosten der Aufgabenhilfe zu beteiligen, sofern die Schulbehörde nicht anders entscheidet. \*
 
 ###### § 30 Nachhilfeunterricht
 
@@ -334,6 +338,16 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 <sup>2</sup> Die Schulung in Sonderklassen kann mit teilweisem Unterricht in der Regelklasse verbunden werden.
 
+###### § 34a \* Integrationskurse
+
+<sup>1</sup> Für fremdsprachige Jugendliche werden an maximal sechs Standorten Integrationskurse 1a angeboten. Die Klassengrösse beträgt mindestens fünf Schüler oder Schülerinnen.
+
+<sup>2</sup> Jugendliche werden ab dem Schuljahr aufgenommen, in dem sie das 13. Altersjahr vollenden. Sie besuchen den Kurs spätestens in dem Schuljahr, in dem sie das 16. Altersjahr vollenden.
+
+<sup>3</sup> Der Integrationskurs 1a dauert in der Regel längstens ein Jahr und hat insbesondere das Erlernen der deutschen Sprache zum Inhalt.
+
+<sup>4</sup> Das Departement schliesst mit den durchführenden Schulgemeinden Leistungsvereinbarungen ab. Die Angebote stehen auch anderen Schulgemeinden offen, die pro Integrationsschüler oder -schülerin eine angemessene Abgeltung leisten.
+
 ###### § 35 \* …
 
 ###### § 35a \* Lernzielanpassungen
@@ -354,7 +368,7 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 <sup>2</sup> Dispensierte Schüler und Schülerinnen sind durch geeignete Massnahmen zu fördern. \*
 
-<sup>3</sup> § 35a Absätze 2 und 3 gelten sinngemäss.
+<sup>3</sup> § 35a Abs. 2 und Abs. 3 gelten sinngemäss.
 
 ###### § 36 Arbeitseinsätze
 
@@ -400,7 +414,7 @@ vom 11.12.2007 (Stand 01.08.2018)
 
 <sup>2</sup> Mit dieser Information wird den Erziehungsberechtigten bekannt gegeben, dass ihr Kind für den Kindergarten als angemeldet gilt, sofern sie nicht schriftlich bis zum 1. März (Eingang Schulgemeinde) die Verschiebung um ein Jahr erklären. Ergänzt wird die Information mit dem Hinweis, dass auch bei einer Verschiebung der Kindergarten zwei Jahre dauert.
 
-<sup>3</sup> Trifft die Erklärung zur Verschiebung des Kindergarteneintritts nach dem 1. März bei der Schulgemeinde ein, kann sie unter Vorbehalt von § 42 Absatz 2 nur berücksichtigt werden, sofern dies schulorganisatorisch möglich ist.
+<sup>3</sup> Trifft die Erklärung zur Verschiebung des Kindergarteneintritts nach dem 1. März bei der Schulgemeinde ein, kann sie unter Vorbehalt von § 42 Abs. 2 nur berücksichtigt werden, sofern dies schulorganisatorisch möglich ist.
 
 ###### § 42 \* Vorverlegen und Hinausschieben von Ein- und Übertritt
 
@@ -409,6 +423,12 @@ vom 11.12.2007 (Stand 01.08.2018)
 <sup>2</sup> Ein Hinausschieben des Eintritts in den Kindergarten oder des Übertritts in die Primarschule ist möglich, wenn mit dem vorgesehenen Eintritt oder Übertritt die schulische oder persönliche Entwicklung gefährdet wäre.
 
 <sup>3</sup> Ein Ein- oder Übertritt kann in Ausnahmefällen rückgängig gemacht werden. \*
+
+###### § 42a \* Schulärztliche und schulzahnärztliche Betreuung
+
+<sup>1</sup> Die schulärztliche und die schulzahnärztliche Betreuung umfasst namentlich die Beauftragung eines Schularztes oder einer Schulärztin und eines Schulzahnarztes oder einer Schulzahnärztin, regelmässige schulärztliche und schulzahnärztliche Untersuchungen sowie den zahnprophylaktischen Unterricht.
+
+<sup>2</sup> Das Departement erlässt eine ergänzende Richtlinie.
 
 # 6. Religionsunterricht
 
@@ -501,17 +521,22 @@ ABl. 50/2007
 | § 17 Abs. 3 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
 | § 18a | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
 | § 18a Abs. 1 | 15.01.2018 | 20.01.2018 | geändert | 3/2018 |
+| § 18a Abs. 1 | 18.06.2019 | 01.08.2019 | geändert | 25/2019 |
 | § 18a Abs. 2 | 15.01.2018 | 20.01.2018 | geändert | 3/2018 |
+| § 18a Abs. 2 | 18.06.2019 | 01.08.2019 | aufgehoben | 25/2019 |
 | § 19 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 19 Abs. 1 | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 20 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
+| § 20 Abs. 1, 3. | 18.06.2019 | 01.08.2019 | geändert | 25/2019 |
 | § 22 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
+| § 22 Abs. 2 | 18.06.2019 | 01.08.2019 | geändert | 25/2019 |
 | § 23a | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 23b | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 24 Abs. 1 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 24 Abs. 3 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 24 Abs. 4 | 06.03.2018 | 01.08.2018 | geändert | 10/2018 |
 | § 26 Abs. 2 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 28 Abs. 1<sup>bis</sup> | 18.06.2019 | 01.08.2019 | eingefügt | 25/2019 |
 | § 28 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 28 Abs. 2, 1. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 2, 1. | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
@@ -522,6 +547,7 @@ ABl. 50/2007
 | § 28 Abs. 2, 5. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 2, 6. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 3 | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
+| § 29 Abs. 2 | 18.06.2019 | 01.08.2019 | geändert | 25/2019 |
 | § 31 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 31 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 31 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
@@ -531,6 +557,7 @@ ABl. 50/2007
 | § 32 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
 | § 32 Abs. 2 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
 | § 32 Abs. 3 | 28.09.2010 | 01.01.2011 | aufgehoben | 39/2010 |
+| § 34a | 18.06.2019 | 01.08.2019 | eingefügt | 25/2019 |
 | § 35 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
 | § 35a | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
 | § 35b | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
@@ -545,6 +572,7 @@ ABl. 50/2007
 | § 42 | 27.09.2011 | 01.01.2012 | geändert | 39/2011 |
 | § 42 Abs. 1 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 42 Abs. 3 | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
+| § 42a | 18.06.2019 | 01.08.2019 | eingefügt | 25/2019 |
 | § 43 | 15.09.2009 | 01.01.2010 | geändert | 38/2009 |
 | § 43 Abs. 2 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 47 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
@@ -555,3 +583,5 @@ ABl. 50/2007
 | § 47 Abs. 1, 4. | 28.05.2013 | 01.01.2014 | aufgehoben | 22/2013 |
 | § 47 Abs. 2 | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 48 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
+
+[^1]: RB 177.250
