@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/48781/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/48782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -760,29 +760,9 @@ b) les commissions d'experts.
 
 172.111
 
-SECTION 13 : Centre jurassien d'enseignement et de formation
-Attributions
-
-Art. 56 Le Centre jurassien d'enseignement et de formation a les
-attributions suivantes :
-a) élaboration, en collaboration avec le Service juridique, de la législation
-qui relève de ses attributions;
-b) dispensation de l'enseignement de niveau secondaire II pour les filières
-de formation à plein temps en école ou dans le cadre d'apprentissage
-en alternance et de niveau tertiaire, à l'exclusion de l'enseignement
-incombant aux hautes écoles;
-c) formation des adultes;
-d) coordination avec le Service de l'enseignement, le Service de la
-formation des niveaux secondaire ll et tertiaire ainsi que le Centre
-d'orientation scolaire et professionnelle et de psychologie scolaire;
-e) toute autre attribution conférée par la législation.
-
-Commissions
-
-Art. 57 Les commissions de division sont adjointes au Centre jurassien
-d'enseignement et de formation.
+SECTION 13: …9)
+Art. 56 et 579)
 SECTION 14 : Service de l'enseignement
-
 Attributions
 
 Art. 58 Le Service de l'enseignement a les attributions suivantes :
@@ -806,12 +786,9 @@ d'enseignement et de formation, le Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire, le Service de la santé
 publique, la personne déléguée à l’égalité entre femmes et hommes
 ainsi que l’Office des sports;
-
-15
-
-172.111
 i) éducation et formation des handicapés;
 j) toute autre attribution conférée par la législation.
+
 Conseil,
 commissions et
 conférences
@@ -821,35 +798,37 @@ a) le Conseil scolaire;
 b) la commission de l’enseignement;
 c) la commission de coordination des mesures de pédagogie
 compensatoire;
-d) la commission d’orientation en matière de prolongation de la scolarité
-obligatoire et des mesures de préparation à la formation générale et à
-la formation professionnelle initiale;
+d) …9);
 e) la commission consultative pour la scolarisation des enfants de
 migrants;
 f) les conférences des directeurs des cercles scolaires primaires et
 secondaires.
-SECTION 15 : Office de l'environnement
 
+15
+
+172.111
+
+SECTION 15 : Office de l'environnement
 Attributions
 
 Art. 60 L'Office de l'environnement a les attributions suivantes :
 a) élaboration, en collaboration avec le Service juridique, de la législation
 qui relève de ses attributions;
-b) exécution des tâches découlant de la législation fédérale et cantonale;
-c) examen des projets et des demandes de subventions dans les
+a) exécution des tâches découlant de la législation fédérale et cantonale;
+b) examen des projets et des demandes de subventions dans les
 domaines précités;
-d) exercice et surveillance de la police dans les domaines relevant de sa
+c) exercice et surveillance de la police dans les domaines relevant de sa
 compétence;
-e) exécution des mesures de protection des réserves naturelles et des
+d) exécution des mesures de protection des réserves naturelles et des
 objets d'importance nationale ou régionale;
-f) gestion et surveillance des forêts de l'Etat, sous réserve de l'article 28a
+e) gestion et surveillance des forêts de l'Etat, sous réserve de l'article 28a
 de la loi sur les forêts5);
-g) surveillance technique et financière de la gestion des forêts appartenant
+f) surveillance technique et financière de la gestion des forêts appartenant
 à d'autres collectivités publiques et haute surveillance sur les forêts
 privées;
-h) surveillance des gravières et des carrières;
-i) administration de la régale des mines;
-j) toute autre attribution conférée par la législation.
+g) surveillance des gravières et des carrières;
+h) administration de la régale des mines;
+i) toute autre attribution conférée par la législation.
 
 Commissions
 
@@ -857,10 +836,6 @@ Art. 61 A l'Office de l'environnement sont adjointes :
 a) la commission de la protection de la nature et du paysage;
 b) la commission de la faune;
 c) la commission de la pêche.
-
-16
-
-172.111
 
 Arrondissement
 forestier
@@ -879,6 +854,10 @@ b) conseils techniques et de gestion aux propriétaires de forêts publiques;
 c) collaboration à la planification et à la surveillance des travaux forestiers;
 d) collaboration à la surveillance des mesures subventionnées;
 e) participation à l'aménagement forestier;
+
+16
+
+172.111
 f) collaboration à l'exercice de la police forestière;
 g) surveillance des triages et coordination de leurs activités;
 h) encadrement technique des gardes forestiers de triage;
@@ -891,56 +870,94 @@ Sièges
 
 Art. 63 L'Office de l'environnement et l'arrondissement forestier ont leur
 siège à Saint-Ursanne.
-SECTION 16 : Service de la formation des niveaux secondaire II et
-tertiaire
+SECTION 16 : Service de la formation postobligatoire10)
 
 Attributions
 
-Art. 64 Le Service de la formation des niveaux secondaire II et tertiaire a
-les attributions suivantes :
-a) élaboration, en collaboration avec le Service juridique, de la législation
+Art. 6410) Le Service de la formation postobligatoire a les attributions
+suivantes :
+a) mise en œuvre de la politique de formation des niveaux secondaire II et
+tertiaire;
+b) élaboration, en collaboration avec le Service juridique, de la législation
 qui relève de ses attributions;
-b) élaboration, en collaboration avec la Trésorerie générale, des plans
+c) élaboration, en collaboration avec la Trésorerie générale, des plans
 financiers et du budget de l’enseignement de la postscolarité et de la
 formation et traitement des affaires financières y relatives;
-c) surveillance des apprentissages et contrôle des contrats
+d) surveillance des apprentissages et contrôle des contrats
 d’apprentissage;
-d) organisation et direction des examens de fin d’apprentissage;
-e) traitement des subventions à affecter aux écoles privées des niveaux
+e) organisation et direction des examens de fin d’apprentissage;
+f) traitement des subventions à affecter aux écoles privées des niveaux
 secondaire II et tertiaire;
-f) coordination avec le Service de l'enseignement, le Centre jurassien
-d'enseignement et de formation, le Centre d'orientation scolaire et
-professionnelle et de psychologie scolaire, le Service de la santé
-publique, la personne déléguée à l'égalité entre femmes et hommes
-ainsi que l'Office des sports;
-g) traitement des dossiers concernant les hautes écoles;
+g) coordination avec le Service de l'enseignement, le Centre d'orientation
+scolaire et professionnelle et de psychologie scolaire, le Service de la
+santé publique, la personne déléguée à l'égalité entre femmes et
+hommes ainsi que l'Office des sports;
+h) traitement des dossiers concernant les hautes écoles;
+i) suivi du parcours des personnes jurassiennes en formation;
+j) organisation des mesures de préparation à la formation générale et à la
+formation professionnelle initiale;
+k) pilotage des formations dispensées dans les divisions au sens de
+l'article 64a, lettres b à f;
+l) assurer et entretenir les relations avec les entités et institutions
+publiques et privées actives dans les domaines de la formation tertiaire
+et continue;
+m) assurer le suivi et le développement de la formation continue;
+n) toute autre attribution conférée par la législation.
 
 17
 
 172.111
-h) suivi du parcours de formation des étudiants jurassiens;
-i) toute autre attribution conférée par la législation.
+
+Subdivisions
+
+Art. 64a11) 1 Le Service de la formation postobligatoire comprend les
+subdivisions suivantes :
+a) la Section des bourses et prêts d'études;
+b) la division technique;
+c) la division commerciale;
+d) la division artisanale;
+e) la division santé-social-arts;
+f) la division lycéenne;
+g) l'unité de formation continue.
+
+Attributions des
+divisions
+
+2
+
+Attributions
+de l'unité de
+formation
+continue
+
+3
+
+Les divisions dispensent les formations relevant de leur domaine
+respectif.
+L'unité de formation continue dispense les prestations de la formation
+continue.
+4 Le Département détermine l'appellation de l'unité de formation continue.
+
 Section des
 bourses et prêts
 d'études
 
-Art. 65 1 La Section des bourses et prêts d'études est rattachée
-administrativement au Service de la formation des niveaux secondaire II et
-tertiaire.
-2 Elle a les attributions suivantes :
-
+Art. 6510) La Section des bourses et prêts d'études a les attributions
+suivantes :
 a) application de la législation concernant les subsides de formation;
 b) toute autre attribution conférée par la législation.
+
 Conseil et
 commissions
 
-Art. 66 Au Service de la formation des niveaux secondaire II et tertiaire
-sont adjoints :
+Art. 6610) Au Service de la formation postobligatoire sont adjoints :
 a) le Conseil de la formation;
 b) la commission des examens professionnels de fin d'apprentissage;
 c) la commission des équivalences des certificats d’aptitudes
 pédagogiques;
-d) la commission de maturité gymnasiale.
+d) la commission de maturité gymnasiale;
+e) les commissions de division;
+f) la commission de régulation en matière de transition.
 SECTION 17 : Service de l'information et de la communication
 
 Attributions
@@ -951,6 +968,9 @@ a) élaboration, en collaboration avec le Service juridique, de la législation
 qui relève de ses attributions;
 b) conception, rédaction et diffusion des informations relatives à l'activité
 gouvernementale et administrative;
+18
+
+172.111
 c) organisation des conférences de presse relatives à l'activité du
 Gouvernement et de ses départements, du Parlement et de
 l'administration;
@@ -967,9 +987,6 @@ voie de convention, confier l'exécution de cette tâche à un organisme
 public ou privé;
 i) exécution de toute autre tâche confiée par le Gouvernement ou par le
 chef d'un département;
-18
-
-172.111
 j) toute autre attribution conférée par la législation.
 SECTION 18 : Service de l'informatique
 Attributions
@@ -1001,9 +1018,11 @@ Le Service des infrastructures comprend les subdivisions
 suivantes :
 a) la Section des bâtiments et des domaines;
 b) la Section des constructions routières;
+19
+
+172.111
 c) la Section de l'entretien des routes;
 d) la Section des équipements d'exploitation et de sécurité.
-
 Section des
 bâtiments et
 des domaines
@@ -1016,10 +1035,6 @@ cantonale (administration, écoles, autorités judiciaires);
 c) direction des travaux de construction et d'entretien des bâtiments de
 l'Etat;
 d) toute autre attribution conférée par la législation.
-
-19
-
-172.111
 
 Section des
 constructions
@@ -1066,6 +1081,10 @@ Attributions
 Art. 75 Le Service juridique a les attributions suivantes :
 a) élaboration de la législation en collaboration avec les autorités et
 organes intéressés;
+
+20
+
+172.111
 b) préparation de la publication des lois, décrets, ordonnances, arrêtés,
 règlements, instructions, directives et autres actes publics émanant du
 Parlement, du Gouvernement et de l'administration cantonale;
@@ -1078,10 +1097,6 @@ partie;
 f) à la demande du département auquel est rattaché le Service du registre
 foncier et du registre du commerce, surveillance administrative de ce
 dernier;
-
-20
-
-172.111
 g) tâches de l’autorité de surveillance des fondations ressortissant au
 Canton;
 h) surveillance des notaires;
@@ -1118,6 +1133,10 @@ d) orientation professionnelle au service des élèves, des jeunes et des
 adultes;
 e) toute autre attribution conférée par la législation.
 
+21
+
+172.111
+
 Siège
 
 Art. 78
@@ -1130,12 +1149,8 @@ Commission
 Art. 79 La commission d'orientation scolaire et professionnelle est adjointe
 au Centre d'orientation scolaire et professionnelle et de psychologie
 scolaire.
-
-21
-
-172.111
-
 SECTION 22 : Secrétariat du Parlement
+
 Attributions
 
 Art. 80 Le Secrétariat du Parlement a les attributions suivantes :
@@ -1171,6 +1186,10 @@ g) police de la circulation;
 h) police judiciaire;
 i) toute autre attribution conférée par la législation.
 
+22
+
+172.111
+
 Etat-major
 
 Art. 83 1 La police cantonale dispose d'un état-major, dont la composition
@@ -1181,11 +1200,6 @@ a) conseil et aide au commandant de la police cantonale;
 b) coordination de l'activité au sein de la police cantonale;
 c) propositions sur des sujets qui concernent le corps de police;
 d) toute autre attribution conférée par la législation.
-
-22
-
-172.111
-
 Commandement
 
 Art. 84 Le commandant de la police cantonale dirige le service.
@@ -1223,6 +1237,10 @@ ressortissant à la répression des infractions;
 b) commandement d'arrondissement;
 c) administration de la taxe d'exemption de l'obligation de servir;
 d) toute autre attribution conférée par la législation.
+
+23
+
+172.111
 3 Elle a son siège à Alle.
 
 SECTION 24 : Service de la population
@@ -1233,9 +1251,6 @@ suivantes :
 a) élaboration, en collaboration avec le Service juridique, de la législation
 qui relève de ses attributions;
 b) autorité inférieure de surveillance en matière d'état civil;
-23
-
-172.111
 c) surveillance administrative de l'Office de l'état civil;
 d) tâches confiées par la Confédération en lien avec le système
 informatisé de l'état civil;
@@ -1253,6 +1268,7 @@ k) tenue du registre cantonal des habitants;
 l) établissement des passeports et des cartes d'identité;
 m) légalisation des actes officiels;
 n) toute autre attribution conférée par la législation.
+
 Office de l'état
 civil
 
@@ -1270,6 +1286,10 @@ faillites
 
 Art. 88 1 Un office des poursuites et faillites est tenu dans chaque district.
 2 Chaque office est dirigé par un préposé.
+
+24
+
+172.111
 3 Les offices ont leur siège à Delémont, à Porrentruy et à Saignelégier.
 4 La
 
@@ -1288,10 +1308,6 @@ poursuites et faillites.
 2 La législation fixe les attributions du préposé et le fonctionnement des
 
 registres.
-24
-
-172.111
-
 SECTION 26 : Autorité de protection de l'enfant et de l'adulte
 Attributions
 
@@ -1321,6 +1337,10 @@ Art. 91 1 Le Service du registre foncier et du registre du commerce
 assume la tenue du registre foncier et du registre du commerce. Il est
 dirigé par le conservateur du registre foncier qui exerce aussi la fonction de
 préposé du registre du commerce.
+
+25
+
+172.111
 2 Le
 
 territoire cantonal forme un seul arrondissement pour la tenue du
@@ -1336,9 +1356,6 @@ Attributions
 Art. 92 Le Service des ressources humaines a les attributions suivantes :
 a) élaboration, en collaboration avec le Service juridique, de la législation
 qui relève de ses attributions;
-25
-
-172.111
 b) mise en œuvre de la politique du personnel de l'Etat;
 c) conseil et suivi des collaborateurs;
 d) gestion des ressources humaines : gestion prévisionnelle du personnel,
@@ -1364,6 +1381,7 @@ réorganisations, d'études de regroupement ou de collaboration;
 h) relations avec les partenaires sociaux;
 i) toute autre attribution conférée par la législation.
 SECTION 29 : Service de la santé publique
+
 Attributions
 
 Art. 93 Le Service de la santé publique a les attributions suivantes :
@@ -1382,9 +1400,11 @@ construction
 et
 d'aménagement
 d'établissements hospitaliers et d'autres institutions de soins;
+26
+
+172.111
 f) secrétariat du médecin cantonal et du pharmacien cantonal;
 g) toute autre attribution conférée par la législation.
-
 Médecin
 cantonal
 
@@ -1397,9 +1417,6 @@ hospitaliers et autres institutions de soins;
 d) surveillance des professions médicales et paramédicales;
 e) médecine scolaire et service dentaire scolaire;
 f) toute autre attribution conférée par la législation.
-26
-
-172.111
 
 Pharmacien
 cantonal
@@ -1437,8 +1454,12 @@ santé publique
 Art. 97 Au Service de la santé publique sont adjoints :
 a) le Conseil de la santé publique;
 b) la commission du service médical et dentaire scolaire.
-SECTION 30 : Office des sports
 
+27
+
+172.111
+
+SECTION 30 : Office des sports
 Attributions
 
 Art. 98 L'Office des sports a les attributions suivantes :
@@ -1454,10 +1475,8 @@ perfectionnement;
 g) gestion du matériel sportif;
 h) surveillance et prise en charge des contrôles médico-sportifs, ainsi que
 des cas relevant des assurances;
-27
-
-172.111
 i) toute autre attribution conférée par la législation.
+
 Siège
 
 Art. 99 L'Office des sports a son siège à Porrentruy.
@@ -1483,8 +1502,12 @@ e) organisation de la comptabilité financière et analytique de l'Etat;
 f) gestion des liquidités, des débiteurs et des fournisseurs;
 g) contrôle budgétaire;
 h) toute autre attribution conférée par la législation.
-SECTION 32 : Office des véhicules
 
+28
+
+172.111
+
+SECTION 32 : Office des véhicules
 Attributions
 
 Art. 102 L'Office des véhicules a les attributions suivantes :
@@ -1501,12 +1524,8 @@ g) contrôle de l'activité des moniteurs de conduite et des experts aux
 examens;
 h) délivrance et retrait des permis de conduire;
 i) toute autre attribution conférée par la législation.
-
-28
-
-172.111
-
 CHAPITRE V : Délégués
+
 Délégués
 
 Art. 103 1 Un poste de délégué est créé dans les domaines suivants :
@@ -1527,6 +1546,11 @@ personnel.
 prévu à
 l'article 30, alinéa 2, de la loi d'organisation du Gouvernement et de
 l'administration cantonale1).
+
+29
+
+172.111
+
 CHAPITRE VI : Dispositions transitoires et finales
 Adaptation de la
 dénomination
@@ -1552,17 +1576,13 @@ Art. 105 Les tâches que la législation confie à un département sont
 exercées par le département qui comprend l’unité administrative
 compétente à raison de la matière ou, à défaut, par celui défini par le
 Gouvernement, conformément à l'article 32, alinéa 1, de la loi
-d'organisation du Gouvernement et de l'administration cantonale 1).
+d'organisation du Gouvernement et de l'administration cantonale1).
 
 Abrogation du
 droit en vigueur
 
 Art. 106 Le décret d'organisation du Gouvernement et de l'administration
 cantonale du 25 octobre 1990 est abrogé.
-
-29
-
-172.111
 
 Entrée en
 vigueur
@@ -1578,22 +1598,32 @@ Le secrétaire : Jean-Baptiste Maître
 1)
 2)
 3)
-4)
-5)
-6)
-
-7)
-8)
 
 RSJU 172.11
 RSJU 175.1
 RSJU 611
-RS 220
-RSJU 921.11
-Toutes les dispositions sauf l'article 75, lettre j : 1er août 2016
-Article 75, lettre j : 1er janvier 2017
-RS 210
-Nouvelle teneur selon le ch. I du décret du 23 novembre 2016, en vigueur depuis le
-1er mars 2017
 
 30
+
+172.111
+
+4)
+
+RS 220
+RSJU 921.11
+6) Toutes les dispositions sauf l'article 75, lettre j : 1 er août 2016
+Article 75, lettre j : 1er janvier 2017
+7) RS 210
+8) Nouvelle teneur selon le ch. I du décret du 23 novembre 2016, en vigueur depuis le
+1er mars 2017
+9) Abrogé(e)(s) par le ch. I du décret du 17 avril 2019, en vigueur depuis le 1 er août 2019
+10) Nouvelle teneur selon le ch. I du décret du 17 avril 2019, en vigueur depuis le 1 er août
+2019
+11) Introduit par le ch. I du décret du 17 avril 2019, en vigueur depuis le 1 er août 2019
+5)
+
+31
+
+172.111
+
+32
