@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2018-01-30"
-source: "https://www.lexfind.ch/tolv/181219/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/181220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 962.11
 
 Strafprozessverordnung
-vom 23. November 2010 (Stand 30. Januar 2018)
+vom 23. November 2010 (Stand 1. August 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -22,7 +22,7 @@ in Ausführung von Art. 6 Abs. 3, Art. 22, Art. 30, Art. 33 Abs. 3, Art. 49 Abs.
 Art. 63 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 20101
 als Verordnung:2
 
-I. Staatsanwaltschaf
+I. Staatsanwaltschaft
 Art. 1
 
 (1.)
@@ -106,7 +106,8 @@ Art. 4
 Beratungsstelle
 a) Bezeichnung
 
-Beratungsstelle nach dem eidgenössischen Opferhilfegesetz 6 ist die Beratungsstelle Opferhilfe der Stiftung für Opfer strafbarer Handlungen mit Sitz in St.Gallen.
+Beratungsstelle nach dem eidgenössischen Opferhilfegesetz 6 ist die Beratungsstelle Opferhilfe der Stiftung für Opfer strafbarer Handlungen mit Sitz in
+St.Gallen.
 1
 
 Art. 5
@@ -168,10 +169,13 @@ Art. 7
 
 Anwaltsliste
 
-Die Staatsanwaltschaft führt in Zusammenarbeit mit dem St.Gallischen Anwaltsverband eine Liste der im Kanton St.Gallen tätigen Rechtsanwältinnen und Rechtsanwälte, die bereit sind, notwendige und amtliche Verteidigungen auch als Anwältinnen und Anwälte der ersten Stunde zu führen.
+Die Staatsanwaltschaft führt in Zusammenarbeit mit dem St.Gallischen Anwaltsverband eine Liste der im Kanton St.Gallen tätigen Rechtsanwältinnen und
+Rechtsanwälte, die bereit sind, notwendige und amtliche Verteidigungen auch als
+Anwältinnen und Anwälte der ersten Stunde zu führen.
 1
 
-Bestimmt die beschuldigte Person selber keine Verteidigung, überträgt die Verfahrensleitung die notwendige oder amtliche Verteidigung in der Regel der Rechtsanwältin oder dem Rechtsanwalt, die oder der Pikettdienst leistet.
+Bestimmt die beschuldigte Person selber keine Verteidigung, überträgt die Verfahrensleitung die notwendige oder amtliche Verteidigung in der Regel der
+Rechtsanwältin oder dem Rechtsanwalt, die oder der Pikettdienst leistet.
 2
 
 IV. Einbezug von Amtsstellen
@@ -181,12 +185,11 @@ Art. 8*
 
 Mitteilungspflicht
 
-Nach Art. 33 Abs. 1 und 2 des Einführungsgesetzes zur Schweizerischen Strafund Jugendstrafprozessordnung vom 3. August 20109 macht die Staatsanwaltschaft
-insbesondere Mitteilung:
+Nach Art. 33 Abs. 1 und 2 des Einführungsgesetzes zur Schweizerischen Strafund Jugendstrafprozessordnung vom 3. August 2010 9 macht die Staatsanwaltschaft insbesondere Mitteilung:
 a) dem Volkswirtschaftsdepartement bei Widerhandlungen gegen Bestimmungen über:
 1. den Tierschutz im Bereich der Landwirtschaft;
 2. die Jagd und Fischerei;
-3. den Natur- und Heimatschutz;
+3.* den Naturschutz;
 4. die Bekanntgabe von Preisen und das Bundesgesetz über das Gewerbe der
 Reisenden;
 5. die Arbeit in Industrie, Gewerbe und Handel;
@@ -199,7 +202,9 @@ Reisenden;
 b) dem Departement des Innern:
 1. wenn eine Person, die für eine bewilligungspflichtige Einrichtung oder in
 einer solchen tätig ist, angeschuldigt ist wegen eines strafbaren Verhaltens, das in der Einrichtung betreute Personen beeinträchtigen könnte;
-2. bei Widerhandlungen gegen Bestimmungen über die Sozialversicherung.
+2.* bei Widerhandlungen gegen Bestimmungen über die Sozialversicherung;
+3.* bei Widerhandlungen gegen Bestimmungen über den Heimatschutz;
+4.* bei Widerhandlungen gegen Bestimmungen über das Kulturerbe.
 1
 
 9
@@ -290,10 +295,12 @@ Art. 10
 
 Zuständigkeit
 
-Zur Bussenerhebung auf der Stelle sind ermächtigt:11
-a) nach den eidgenössischen Vorschriften über die Ordnungsbussen im Strassenverkehr:12
-1. in der Stadt St.Gallen die kantonalen und städtischen Polizeiorgane, wenn
-sie die Dienstuniform tragen. Für die Bussenerhebung im ruhenden Verkehr ist das Tragen der Dienstuniform nicht erforderlich;
+Zur Bussenerhebung auf der Stelle sind ermächtigt: 11
+a) nach den eidgenössischen Vorschriften über die Ordnungsbussen im
+Strassenverkehr:12
+1. in der Stadt St.Gallen die kantonalen und städtischen Polizeiorgane,
+wenn sie die Dienstuniform tragen. Für die Bussenerhebung im ruhenden
+Verkehr ist das Tragen der Dienstuniform nicht erforderlich;
 1
 
 10
@@ -309,8 +316,7 @@ Eidg Ordnungsbussengesetz vom 24. Juni 1970, SR 741.03.
 962.11
 2.
 
-im übrigen Kantonsgebiet die kantonalen und kommunalen Polizeiorgane
-sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs. Das Tragen der Dienstuniform ist nicht erforderlich;
+im übrigen Kantonsgebiet die kantonalen und kommunalen Polizeiorgane sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs. Das Tragen der Dienstuniform ist nicht erforderlich;
 b) nach dem Anhang zu diesem Erlass die Organe des Staates sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs.
 Art. 11
 
@@ -320,11 +326,12 @@ Bezahlt die fehlbare Person die Busse sofort, erhält sie eine Quittung, die ihr
 Namen nicht nennt.
 1
 
-Bezahlt sie die Busse nicht sofort, erhält sie ein Bedenkfristformular. Zahlt sie in nert Frist, wird dieses vernichtet. Andernfalls erfolgt die Anzeige an die Staatsanwaltschaft.
+Bezahlt sie die Busse nicht sofort, erhält sie ein Bedenkfristformular. Zahlt sie innert Frist, wird dieses vernichtet. Andernfalls erfolgt die Anzeige an die Staatsanwaltschaft.
 2
 
-Hat die fehlbare Person keinen Wohnsitz in der Schweiz und bezahlt sie die Busse
-nicht sofort, hinterlegt sie den Betrag oder leistet eine andere angemessene Sicherheit.
+Hat die fehlbare Person keinen Wohnsitz in der Schweiz und bezahlt sie die
+Busse nicht sofort, hinterlegt sie den Betrag oder leistet eine andere angemessene
+Sicherheit.
 3
 
 VI. Vollzug
@@ -348,14 +355,13 @@ Art. 13
 Justizvollzugskommission
 
 Die Justizvollzugskommission berät und unterstützt das Amt für Justizvollzug in
-allgemeinen Fragen des Vollzugswesens. Das Amt informiert die Kommission über
-wesentliche Entwicklungen und Planungen.
+allgemeinen Fragen des Vollzugswesens. Das Amt informiert die Kommission
+über wesentliche Entwicklungen und Planungen.
 1
 
 Die Justizvollzugskommission besteht aus wenigstens sieben Mitgliedern. Die
-Mitglieder werden von der Regierung gewählt. Die Vorsteherin oder der Vorsteher
-des Sicherheits- und Justizdepartementes präsidiert die Kommission von Amtes
-wegen.
+Mitglieder werden von der Regierung gewählt. Die Vorsteherin oder der Vorsteher des Sicherheits- und Justizdepartementes präsidiert die Kommission von
+Amtes wegen.
 2
 
 13
@@ -402,16 +408,14 @@ Art. 16
 
 Grundsatz
 
-Das Sicherheits- und Justizdepartement vollzieht die unbedingten Freiheitsstrafen
-und die freiheitsentziehenden Massnahmen und erlässt die dafür notwendigen
+Das Sicherheits- und Justizdepartement vollzieht die unbedingten Freiheitsstrafen und die freiheitsentziehenden Massnahmen und erlässt die dafür notwendigen
 Verfügungen.
 1
 
 Der Vollzug wird unter dem Vorbehalt überwiegender Sicherheitsinteressen auf
 die schrittweise Rückkehr in die Freiheit ausgerichtet. Das soziale Verhalten der
 verurteilten Person wird gefördert mit dem Ziel, eigenverantwortliches Verhalten
-unter Achtung der Rechte von Drittpersonen und der Regeln des gesellschaftlichen
-Zusammenlebens zu erreichen und damit Rückfälle zu vermeiden.
+unter Achtung der Rechte von Drittpersonen und der Regeln des gesellschaftlichen Zusammenlebens zu erreichen und damit Rückfälle zu vermeiden.
 2
 
 14
@@ -437,9 +441,9 @@ Vollzugsbefehl
 
 Das Sicherheits- und Justizdepartement bestimmt Antrittsort und -zeitpunkt, reserviert den Platz in der geeigneten Vollzugseinrichtung und fordert die verurteilte
 Person, die sich in Freiheit befindet, zum Antritt der Strafe oder Massnahme auf.
-Vorbehalten bleiben die Aufforderung zum Antritt einer Ersatzfreiheitsstrafe durch
-die Staatsanwaltschaft sowie der sofortige Vollzug der Sanktion bei Fluchtgefahr,
-erheblicher Gefährdung der Öffentlichkeit oder wenn die Erfüllung des Massnahmenzwecks anders nicht gewährleistet werden kann.17
+Vorbehalten bleiben die Aufforderung zum Antritt einer Ersatzfreiheitsstrafe
+durch die Staatsanwaltschaft sowie der sofortige Vollzug der Sanktion bei Fluchtgefahr, erheblicher Gefährdung der Öffentlichkeit oder wenn die Erfüllung des
+Massnahmenzwecks anders nicht gewährleistet werden kann. 17
 1
 
 Leistet die verurteilte Person der Aufforderung keine Folge, beauftragt es die Polizei mit der Festnahme und Zuführung. Die Polizei darf Häuser, Wohnungen und
@@ -485,8 +489,8 @@ Vgl. Art. 244 Abs. 2 Bst. a der Schweizerischen Strafprozessordnung vom 5. Oktob
 Die Vollzugsplanung, der Risikoorientierte Sanktionenvollzug, die Bewilligung
 von Ausgang, Urlaub, des Arbeitsexternats, des Wohn- und Arbeitsexternats, der
 elektronischen Überwachung anstelle des Arbeits- oder Wohnexternats und der
-bedingten Entlassung, die Höhe des Arbeitsentgelts und dessen Verwendung sowie
-der Umgang mit gefährlichen Tätern richten sich nach den entsprechenden Richtlinien der Ostschweizerischen Strafvollzugskommission.*
+bedingten Entlassung, die Höhe des Arbeitsentgelts und dessen Verwendung sowie der Umgang mit gefährlichen Tätern richten sich nach den entsprechenden
+Richtlinien der Ostschweizerischen Strafvollzugskommission.*
 2
 
 3. Besondere Vollzugsformen*
@@ -508,10 +512,10 @@ a) keine Fluchtgefahr besteht;
 b) nicht zu erwarten ist, dass die verurteilte Person während des Vollzugs weitere
 Straftaten begeht;
 c)* die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat und keine
-Landesverweisung gegen sie angeordnet wurde;19
+Landesverweisung gegen sie angeordnet wurde; 19
 d)* die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit
-oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von wenigstens 20 Stunden je Woche nachgehen kann. Haus- und Erziehungsarbeit
-sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
+oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von
+wenigstens 20 Stunden je Woche nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
 e)* die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen dieser
 Vollzugsform und die Hausordnung der Vollzugseinrichtung einhält;
 f) dem Vollzug in dieser Form keine betrieblichen Gründe entgegenstehen.
@@ -529,7 +533,7 @@ Art. 21a*
 
 b) elektronische Überwachung
 
-Freiheitsstrafen von nicht weniger als 20 Tagen und nicht mehr als zwölf Mona ten werden auf Gesuch der verurteilten Person in Form der elektronischen Überwachung vollzogen, wenn:
+Freiheitsstrafen von nicht weniger als 20 Tagen und nicht mehr als zwölf Monaten werden auf Gesuch der verurteilten Person in Form der elektronischen Überwachung vollzogen, wenn:
 a) keine Fluchtgefahr besteht;
 1
 
@@ -543,7 +547,7 @@ Art. 66a und Art. 66abis des Schweizerischen Strafgesetzbuches, SR 311.0.
 b) nicht zu erwarten ist, dass die verurteilte Person während des Vollzugs weitere
 Straftaten begeht;
 c) die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat und keine
-Landesverweisung gegen sie angeordnet wurde;20
+Landesverweisung gegen sie angeordnet wurde; 20
 d) die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit
 oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von
 mindestens 20 Stunden je Woche nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
@@ -568,14 +572,13 @@ Art. 21b*
 
 c) gemeinnützige Arbeit
 
-Freiheitsstrafen und nach Anrechnung der Untersuchungshaft verbleibende Reststrafen von nicht mehr als sechs Monaten sowie Geldstrafen und Bussen werden
-auf Gesuch der verurteilten Person in Form der gemeinnützigen Arbeit vollzogen,
-wenn:
+Freiheitsstrafen und nach Anrechnung der Untersuchungshaft verbleibende
+Reststrafen von nicht mehr als sechs Monaten sowie Geldstrafen und Bussen werden auf Gesuch der verurteilten Person in Form der gemeinnützigen Arbeit vollzogen, wenn:
 a) keine Fluchtgefahr besteht;
 b) nicht zu erwarten ist, dass die verurteilte Person während des Vollzugs weitere
 Straftaten begeht;
 c) die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat und keine
-Landesverweisung gegen sie angeordnet wurde;21
+Landesverweisung gegen sie angeordnet wurde; 21
 d) die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen dieser
 Vollzugsform und des Einsatzbetriebs einhält;
 1
@@ -613,7 +616,8 @@ besonderen Vollzugsform. Es legt den Vollzugsbeginn und die Rahmenbedingungen de
 1
 
 Das Amt für Justizvollzug stellt die Information der verurteilten Person über die
-verschiedenen Vollzugsformen sicher. Es setzt dieser eine Frist zur Einreichung eines begründeten Gesuchs und der nötigen Unterlagen an und weist auf die Rechtsfolgen hin, wenn die Frist nicht eingehalten wird.*
+verschiedenen Vollzugsformen sicher. Es setzt dieser eine Frist zur Einreichung eines begründeten Gesuchs und der nötigen Unterlagen an und weist auf die
+Rechtsfolgen hin, wenn die Frist nicht eingehalten wird.*
 2
 
 3
@@ -632,7 +636,8 @@ a) bei unselbständiger Erwerbstätigkeit: eine Bestätigung der Arbeitgeberin o
 des Arbeitgebers oder einen Arbeitsvertrag je mit Angabe von Arbeitsort und
 Arbeitszeiten sowie eine aktuelle Lohnabrechnung;
 b) bei selbständiger Erwerbstätigkeit: einen Nachweis für die selbständige Erwerbstätigkeit sowie Angaben über Arbeitsort und Arbeitszeiten;
-c) wenn sie sich in Ausbildung befindet: eine Ausbildungsbescheinigung mit Angaben zur Ausbildungsstätte und zu den Unterrichtszeiten;
+c) wenn sie sich in Ausbildung befindet: eine Ausbildungsbescheinigung mit
+Angaben zur Ausbildungsstätte und zu den Unterrichtszeiten;
 d) wenn sie sich in einem Arbeitsloseneinsatzprogramm befindet: eine Bescheinigung der durchführenden Stelle mit den Einsatzzeiten;
 e) bei Haus- und Erziehungsarbeit: ein Wochenprogramm.
 1
@@ -687,7 +692,8 @@ Art. 22c*
 
 d) gemeinnützige Arbeit
 
-Die verurteilte Person reicht dem Amt für Justizvollzug eine Vereinbarung mit einem Einsatzbetrieb ein. Diese enthält:
+Die verurteilte Person reicht dem Amt für Justizvollzug eine Vereinbarung mit
+einem Einsatzbetrieb ein. Diese enthält:
 a) den Namen der verurteilten Person;
 1
 
@@ -722,8 +728,9 @@ Die Vollzugseinrichtung erstellt mit der verurteilten Person einen Vollzugsplan.
 Dieser enthält insbesondere die auf die Arbeitszeit abgestimmte Aus- und Einrückungszeit.
 2
 
-Je Arbeitstag steht der verurteilten Person ein Zeitfenster von höchstens 14 Stunden zur Verfügung für Arbeit oder Ausbildung, Verpflegung, Einkäufe, Arztbesuche und Behördengänge sowie für die Teilnahme an Therapien ausserhalb der Vollzugseinrichtung. Je Woche verbringt die verurteilte Person wenigstens einen Tag
-vollständig in der Vollzugseinrichtung.
+Je Arbeitstag steht der verurteilten Person ein Zeitfenster von höchstens 14 Stunden zur Verfügung für Arbeit oder Ausbildung, Verpflegung, Einkäufe, Arztbesuche und Behördengänge sowie für die Teilnahme an Therapien ausserhalb der
+Vollzugseinrichtung. Je Woche verbringt die verurteilte Person wenigstens einen
+Tag vollständig in der Vollzugseinrichtung.
 3
 
 Im Übrigen richtet sich der Vollzug nach der Hausordnung der Vollzugseinrichtung.
@@ -847,8 +854,7 @@ Art. 4 Abs. 1 Bst. abis der Verordnung über die Bewährungshilfe, sGS 962.17.
 
 962.11
 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der
-Vollzug der elektronischen Überwachung unterbrochen und bei einer Verurteilung
-abgebrochen werden.
+Vollzug der elektronischen Überwachung unterbrochen und bei einer Verurteilung abgebrochen werden.
 3
 
 Wird die elektronische Überwachung abgebrochen, wird die restliche Freiheitsstrafe im Normalvollzug oder, wenn die Voraussetzungen erfüllt sind, in Form der
@@ -885,8 +891,7 @@ Art. 28
 
 2. Versicherung*
 
-Der Kanton kommt für die Folgen von Unfällen auf, welche die verurteilte Person
-während der Leistung der gemeinnützigen Arbeit erleidet, soweit keine andere
+Der Kanton kommt für die Folgen von Unfällen auf, welche die verurteilte Person während der Leistung der gemeinnützigen Arbeit erleidet, soweit keine andere
 Versicherungsdeckung besteht und der Unfall nicht vorsätzlich herbeigeführt worden ist. Bei grober Fahrlässigkeit können die Leistungen herabgesetzt werden. 24*
 1
 
@@ -914,8 +919,8 @@ Art. 62 Abs. 2 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstr
 962.11
 abis)* die Bewilligungsvoraussetzungen bei Vollzugsbeginn oder während der
 Arbeitsleistung nicht mehr erfüllt sind;
-b)* die verurteilte Person den Einsatzplan mit der Institution trotz Mahnung nicht
-einhält;
+b)* die verurteilte Person den Einsatzplan mit der Institution trotz Mahnung
+nicht einhält;
 c)* die verurteilte Person die festgelegten Bedingungen und Auflagen trotz Mahnung nicht einhält, namentlich wenn sie zu Einsätzen unter Alkohol- oder
 Drogeneinfluss erscheint, anvertraute Gegenstände nicht sorgfältig behandelt,
 Sachen mutwillig beschädigt, Anordnungen missachtet oder sich gegenüber
@@ -936,8 +941,8 @@ Vollzug der gemeinnützigen Arbeit unterbrochen und bei einer Verurteilung abgeb
 4
 
 Wird die gemeinnützige Arbeit abgebrochen, wird die:*
-a) restliche Freiheitsstrafe im Normalvollzug oder, wenn die Voraussetzungen erfüllt sind, in Form der Halbgefangenschaft vollzogen. Bei freiwilligem Verzicht
-auf die gemeinnützige Arbeit ist Halbgefangenschaft ausgeschlossen;
+a) restliche Freiheitsstrafe im Normalvollzug oder, wenn die Voraussetzungen
+erfüllt sind, in Form der Halbgefangenschaft vollzogen. Bei freiwilligem Verzicht auf die gemeinnützige Arbeit ist Halbgefangenschaft ausgeschlossen;
 b) offene Geldstrafe oder Busse vollstreckt.
 5
 
@@ -1025,8 +1030,7 @@ oder des Jugendlichen angepasst sein. Mit der Arbeitsleistung soll ein Beitrag z
 Wiedergutmachung geleistet werden.
 1
 
-Die tägliche Arbeitszeit beträgt höchstens acht Stunden. Schicht- und Nachtarbeit
-sind ausgeschlossen.
+Die tägliche Arbeitszeit beträgt höchstens acht Stunden. Schicht- und Nachtarbeit sind ausgeschlossen.
 2
 
 Art. 35
@@ -1055,9 +1059,9 @@ Die Koordinationsstelle25 erfüllt alle Aufgaben im Zusammenhang mit dem automat
 1
 
 Die Gerichte, die Untersuchungsämter, die Jugendanwaltschaft und das Amt für
-Justizvollzug melden der Koordinationsstelle alle Verfügungen und Entscheide, die
-nach Art. 3 ff. der eidgenössischen Verordnung über das Strafregister vom 29. September 200626 in das Register einzutragen sind, innert sieben Tagen nach Eintritt
-der Rechtskraft.
+Justizvollzug melden der Koordinationsstelle alle Verfügungen und Entscheide,
+die nach Art. 3 ff. der eidgenössischen Verordnung über das Strafregister vom 29.
+September 200626 in das Register einzutragen sind, innert sieben Tagen nach Eintritt der Rechtskraft.
 2
 
 25
@@ -1073,8 +1077,7 @@ Art. 37*
 
 Verkehr mit dem automatisierten Strafregister
 
-Die Koordinationsstelle trägt eintragungspflichtige Entscheide im automatisierten
-Strafregister ein. Sie kann andere Stellen zur direkten Eintragung ermächtigen.
+Die Koordinationsstelle trägt eintragungspflichtige Entscheide im automatisierten Strafregister ein. Sie kann andere Stellen zur direkten Eintragung ermächtigen.
 1
 
 Zur Erfüllung ihrer gesetzlichen Aufgaben können Daten aus dem automatisierten Register direkt abfragen:
@@ -1110,7 +1113,7 @@ Behörde die Zustimmung ein.
 2
 
 Die Meldung an die zentrale Stelle erfolgt innert zwanzig Tagen nach Eintritt des
-für die Löschung massgeblichen Ereignisses.31
+für die Löschung massgeblichen Ereignisses. 31
 3
 
 27
@@ -1196,8 +1199,12 @@ Bestimmung
 Erlass
 Art. 3, Abs. 2
 Art. 8
+Art. 8, Abs. 1, a), 3.
 Art. 8, Abs. 1, a), 10.
 Art. 8, Abs. 1, a), 11.
+Art. 8, Abs. 1, b), 2.
+Art. 8, Abs. 1, b), 3.
+Art. 8, Abs. 1, b), 4.
 Art. 8, Abs. 1, d), 1.
 Art. 8, Abs. 4
 Art. 14, Abs. 1, a)
@@ -1226,14 +1233,16 @@ Art. 22c
 Art. 22d
 Art. 23
 Art. 24
-Art. 24, Abs. 1
-Art. 24, Abs. 1, b)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
@@ -1263,15 +1272,17 @@ eingefügt
 eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
-geändert
-geändert
 
 nGS-Fundstelle
 46–46
 2018-029
 48–47
+2019-048
 2018-029
 2018-029
+2019-048
+2019-048
+2019-048
 2018-029
 2018-029
 2018-029
@@ -1286,8 +1297,12 @@ Erlassdatum
 23.11.2010
 06.02.2018
 11.12.2012
+18.06.2019
 06.02.2018
 06.02.2018
+18.06.2019
+18.06.2019
+18.06.2019
 06.02.2018
 06.02.2018
 06.02.2018
@@ -1302,8 +1317,12 @@ Vollzugsbeginn
 01.01.2011
 30.01.2018
 01.01.2013
+01.08.2019
 30.01.2018
 30.01.2018
+01.08.2019
+01.08.2019
+01.08.2019
 30.01.2018
 30.01.2018
 01.01.2018
@@ -1378,21 +1397,14 @@ Vollzugsbeginn
 
 06.02.2018
 
-01.01.2018
-
-2018-029
-2018-029
-
-06.02.2018
-06.02.2018
-
-01.01.2018
 01.01.2018
 
 23
 
 962.11
 Bestimmung
+Art. 24, Abs. 1
+Art. 24, Abs. 1, b)
 Art. 24, Abs. 2, 1.
 Art. 24, Abs. 4
 Art. 24a
@@ -1423,6 +1435,8 @@ Anhang 1
 
 Änderungstyp
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1460,6 +1474,8 @@ nGS-Fundstelle
 2018-029
 2018-029
 2018-029
+2018-029
+2018-029
 
 Erlassdatum
 06.02.2018
@@ -1471,8 +1487,12 @@ Erlassdatum
 06.02.2018
 06.02.2018
 06.02.2018
+06.02.2018
+06.02.2018
 
 Vollzugsbeginn
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1554,7 +1574,6 @@ Inhalt geändert
 Inhalt geändert
 geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 46–46
@@ -1562,7 +1581,6 @@ nGS-Fundstelle
 48–47
 2013-010
 2013-016
-2018-029
 2018-029
 2018-029
 
@@ -1573,7 +1591,6 @@ Erlassdatum
 11.12.2012
 20.08.2013
 08.10.2013
-06.02.2018
 06.02.2018
 06.02.2018
 
@@ -1587,7 +1604,6 @@ keine Angabe
 01.11.2013
 30.01.2018
 30.01.2018
-30.01.2018
 
 Bestimmung
 Erlass
@@ -1597,10 +1613,10 @@ Anhang 1
 Anhang 1
 Art. 3, Abs. 2
 Art. 8, Abs. 1, a), 10.
-Art. 8, Abs. 1, a), 11.
 
 962.11
 Erlassdatum
+06.02.2018
 06.02.2018
 06.02.2018
 06.02.2018
@@ -1614,6 +1630,7 @@ Erlassdatum
 Vollzugsbeginn
 30.01.2018
 30.01.2018
+30.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1623,6 +1640,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Art. 8, Abs. 1, a), 11.
 Art. 8, Abs. 1, d), 1.
 Art. 8, Abs. 4
 Art. 14, Abs. 1, a)
@@ -1709,7 +1727,9 @@ Art. 24
 06.02.2018
 06.02.2018
 06.02.2018
+06.02.2018
 
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1731,8 +1751,10 @@ Art. 24c
 Gliederungstitel 6.4.
 Art. 25
 Art. 26
+Art. 27
 
 Änderungstyp
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -1771,8 +1793,11 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+Artikeltitel geändert
 
 nGS-Fundstelle
+2018-029
+2018-029
 2018-029
 2018-029
 2018-029
@@ -1815,22 +1840,13 @@ nGS-Fundstelle
 25
 
 962.11
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 06.02.2018
 01.01.2018
-
-Bestimmung
-Art. 27
-
-06.02.2018
-06.02.2018
-
-01.01.2018
-01.01.2018
-
 Art. 27, Abs. 1
+06.02.2018
+01.01.2018
 Art. 28
-
 06.02.2018
 06.02.2018
 
@@ -1851,6 +1867,10 @@ Art. 29
 06.02.2018
 06.02.2018
 06.02.2018
+18.06.2019
+18.06.2019
+18.06.2019
+18.06.2019
 
 01.01.2018
 01.01.2018
@@ -1863,6 +1883,10 @@ Art. 29
 01.01.2018
 01.01.2018
 01.01.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Art. 29, Abs. 1
 Art. 29, Abs. 1, a)
@@ -1875,11 +1899,14 @@ Art. 29, Abs. 4
 Art. 29, Abs. 5
 Art. 29a
 Art. 38, Abs. 1
+Art. 8, Abs. 1, a), 3.
+Art. 8, Abs. 1, b), 2.
+Art. 8, Abs. 1, b), 3.
+Art. 8, Abs. 1, b), 4.
 
 26
 
 Änderungstyp
-Artikeltitel geändert
 geändert
 Artikeltitel geändert
 geändert
@@ -1895,6 +1922,10 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2018-029
@@ -1912,7 +1943,10 @@ nGS-Fundstelle
 2018-029
 2018-029
 2018-029
-2018-029
+2019-048
+2019-048
+2019-048
+2019-048
 
 962.11
 Anhang
