@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.114"
 title: "Reglement betreffend das Übertrittsverfahren"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.114/versions/1472/show_as_json"
+version: "2019-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.114/versions/1996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20367"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend das Übertrittsverfahren \*
 
-Vom 17. Dezember 1991 (Stand 1. Januar 2016)
+Vom 17. Dezember 1991 (Stand 1. August 2019)
 
 Der Bildungsrat des Kantons Zug,
 
@@ -57,15 +57,11 @@ beschliesst:
 
 <sup>3</sup> Die diesbezüglichen Feststellungen sind von der Lehrperson in den Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen (nachfolgend Beobachtungs- und Beurteilungsunterlagen genannt) festzuhalten. \*
 
-<sup>4</sup> Für den Eintritt ins Langzeitgymnasium gilt ein Orientierungswert von 5.2, welcher sich aus dem Durchschnitt der Fächer Deutsch, Mathematik sowie Mensch und Umwelt bildet. \*
+<sup>4</sup> Für den Eintritt ins Langzeitgymnasium gilt ein Orientierungswert von 5.2, welcher sich aus dem Durchschnitt der Fächer bzw. Fachbereiche Deutsch, Mathematik sowie «Natur, Mensch, Gesellschaft» bildet. \*
 
 <sup>5</sup> Die Durchschnittsnote gemäss Absatz 4 wird ausgewiesen. \*
 
-###### § 4<sup>bis</sup> \* Standardaufgaben
-
-<sup>1</sup> Den Lehrpersonen stehen im Sinne einer Hilfestellung Standardaufgaben zur Überprüfung der Lernziele und der eigenen Notengebung zur Verfügung.
-
-<sup>2</sup> Ergebnisse der Standardaufgaben dürfen nicht zur Berechnung der Zeugnisnoten verwendet werden.
+###### § 4<sup>bis</sup> \* …
 
 ###### § 5 Meldung an die Übertrittskommission I \*
 
@@ -242,6 +238,8 @@ GS 23, 895
 | 02.09.2015 | 01.01.2016 | § 4 Abs. 4 | eingefügt | GS 2015/049 |
 | 02.09.2015 | 01.01.2016 | § 4 Abs. 5 | eingefügt | GS 2015/049 |
 | 02.09.2015 | 01.01.2016 | § 19 | eingefügt | GS 2015/049 |
+| 05.09.2018 | 01.08.2019 | § 4 Abs. 4 | geändert | GS 2019/041 |
+| 05.09.2018 | 01.08.2019 | § 4<sup>bis</sup> | aufgehoben | GS 2019/041 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -267,8 +265,10 @@ GS 23, 895
 | § 4 Abs. 2, b) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 4 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 4 Abs. 4 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/049 |
+| § 4 Abs. 4 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
 | § 4 Abs. 5 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/049 |
 | § 4<sup>bis</sup> | 18.02.2003 | 01.03.2003 | eingefügt | GS 27, 653 |
+| § 4<sup>bis</sup> | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
 | § 5 | 20.03.2013 | 01.08.2013 | Titel geändert | GS 2013/045 |
 | § 5 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 5 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
