@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2019-05-17"
-source: "https://www.lexfind.ch/tolv/106627/it"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/106632/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -599,7 +599,6 @@ attuazione dei contenuti e delle finalità del piano di studio, i sussidi didatt
 metodologiche e i criteri di valutazione degli apprendimenti degli allievi.
 2I docenti che operano nei gruppi disciplinari lo fanno in base alle disposizioni della direzione di
 istituto, considerate le indicazioni del collegio dei direttori e degli esperti di materia.
-
 Valutazione degli allievi
 1Nel corso dell’anno il docente valuta periodicamente il grado di raggiungimento delle
 Art. 43
@@ -611,12 +610,12 @@ individuale dei singoli partecipanti.
 per il quale si tiene anche conto dei progressi dell’allievo.
 4Ogni valutazione viene comunicata all’allievo. Se espressa numericamente la nota 6 rappresenta
 il meglio e la nota 4 la sufficienza; è concesso l’uso dei quarti e dei mezzi punti.
+5L’allievo deve conoscere i motivi della valutazione e ricevere indicazioni utili per migliorare le
+proprie competenze disciplinari e trasversali.
 
 9
 
 412.110
-5L’allievo deve conoscere i motivi della valutazione e ricevere indicazioni utili per migliorare le
-proprie competenze disciplinari e trasversali.
 6La correzione degli elaborati scritti avviene a breve termine dal loro svolgimento, e comunque in
 tempo utile perché gli allievi possano tenerne conto prima delle successive prove di verifica. Il testo
 dell’elaborato scritto resta in consegna all’allievo.
@@ -670,17 +669,17 @@ autonomamente, per un massimo equivalente a 4,5 settimane scolastiche annuali, p
 speciali che includano iniziative di appoggio all’insegnamento quali:
 a) attività di revisione, esercitazione, approfondimento e sviluppo;
 b) attività culturali, didattiche o sportive di uno o più giorni esterne alla sede;
-c) momenti di insegnamento fondati su progetti pluri- o interdisciplinari;
+c) momenti di insegnamento fondati su progetti pluri o interdisciplinari;
 d) attività di animazione quali spettacoli, giornate d’istituto, proposte culturali, interventi nel
 territorio ecc.
 4La partecipazione finanziaria delle famiglie per le attività di cui al cpv. 3 lett. b) per i costi di vitto e
 alloggio non supera 16 franchi al giorno; per le prestazioni opzionali inserite nel quadro di un’attività
+didattica, culturale o sportiva esterna alla sede può essere chiesta una partecipazione
+supplementare non superiore a 10 franchi al giorno.
 
 10
 
 412.110
-didattica, culturale o sportiva esterna alla sede può essere chiesta una partecipazione
-supplementare non superiore a 10 franchi al giorno.
 Attività scolastiche a domicilio
 1Le attività scolastiche a domicilio consistono in compiti scritti, studio personale e attività
 Art. 47
@@ -739,13 +738,13 @@ di classe può concedere una sola deroga alla norma del cpv. 1, ritenuto comunqu
 delle note alla fine della III non può ammettere più di una insufficienza nei corsi in questione e che
 la nota ottenuta nel corso di base corrispondente non sia inferiore a 4,5.
 Cambiamento di curricolo
-11
-
-412.110
 1Nelle classi III e IV è possibile modificare le scelte iniziali in tedesco e matematica entro
 Art. 52
 la fine di febbraio, per decisione concorde del consiglio di classe e della famiglia. In caso di
 disaccordo il passaggio non può aver luogo.
+11
+
+412.110
 2Salvo casi eccezionali, la scelta delle opzioni è vincolante per l’intero anno scolastico.
 
 Casi di adattamento del curricolo
@@ -803,14 +802,15 @@ c) 2 unità a tempo pieno, di cui almeno 1,5 per il sostegno pedagogico, negli i
 sezioni;
 d) 2,5 unità a tempo pieno, di cui almeno 2 per il sostegno pedagogico, negli istituti da 19 a 23
 sezioni;
+e) 3 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti da 24 a 26
+sezioni;
+
 12
 
 412.110
-e)
+f)
 
-3 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti da 24 a 26
-sezioni;
-f) 3,5 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti oltre 26
+3,5 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti oltre 26
 sezioni.
 2In casi particolari la distribuzione dei tempi tra il sostegno pedagogico e la differenziazione
 curricolare è decisa di comune accordo tra la direzione di istituto e il capogruppo; in caso di
@@ -869,12 +869,14 @@ previsto dall’art. 79b della legge sull’ordinamento degli impiegati dello St
 marzo 1995 e comprende tutte le attività dirette e indirette a favore degli allievi seguiti, nonché la
 partecipazione ai lavori del gruppo regionale a tutti i livelli.
 L’educatore regionale
+1L’educatore regionale:
+Art. 62
 13
 
 412.110
-1L’educatore regionale:
-Art. 62
-a) collabora nella realizzazione dei progetti educativi elaborati dal consiglio permanente del
+a)
+
+collabora nella realizzazione dei progetti educativi elaborati dal consiglio permanente del
 disadattamento;
 b) attua le misure di ordine socio-educativo per gli allievi con gravi difficoltà d’adattamento
 scolastico e di comportamento nel quadro dei progetti decisi dal consiglio permanente del
@@ -887,7 +889,6 @@ ai singoli istituti scolastici.
 degli impiegati dello Stato e dei docenti del 15 marzo 1995 e comprende tutte le attività dirette e
 indirette a favore degli allievi seguiti, nonché la partecipazione ai lavori del gruppo regionale a tutti i
 livelli.
-
 Il logopedista
 1Il logopedista:
 Art. 63
@@ -932,14 +933,12 @@ cause delle difficoltà e delle possibilità di sviluppo delle attitudini e del 
 dell’allievo;
 b) la ripetizione risulti la soluzione più appropriata per permettere all’allievo di riprendere un corso
 di studi regolare.
-
+2La decisione di cui al cpv. 1 può essere presa dal consiglio di classe una sola volta nel corso della
+scuola media, salvo il caso di assenze giustificate prolungate. Votano solo i docenti effettivi
+dell’allievo, se del caso il docente di sostegno pedagogico, il docente o l’operatore della
 14
 
 412.110
-2La decisione di cui al cpv. 1 può essere presa dal consiglio di classe una sola volta nel corso della
-
-scuola media, salvo il caso di assenze giustificate prolungate. Votano solo i docenti effettivi
-dell’allievo, se del caso il docente di sostegno pedagogico, il docente o l’operatore della
 differenziazione curricolare, l’educatore, il docenti di lingua e integrazione che hanno seguito con
 regolarità l’allievo; il docente che insegna più discipline ha diritto ad un solo voto.
 3Nel caso di promozione con una o più insufficienze, i genitori dell’allievo possono presentare una
@@ -994,16 +993,16 @@ L’esame comporta prove in italiano (scritto e orale), matematica (scritto e or
 (orale e prova scritta in alternativa a quella di tedesco), tedesco (orale e prova scritta in alternativa
 a quella di inglese), storia e geografia (orale) e scienze naturali (orale).
 Organizzazione degli esami
+1Gli esami hanno luogo annualmente in un istituto di scuola media designato dalla
+Art. 70
+Sezione; l’organizzazione è affidata alla direzione di istituto, la quale istituisce un’apposita
+commissione d’esame di cui fanno parte il direttore e due docenti per ogni disciplina d’esame.
 7
 
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 15
 
 412.110
-1Gli esami hanno luogo annualmente in un istituto di scuola media designato dalla
-Art. 70
-Sezione; l’organizzazione è affidata alla direzione di istituto, la quale istituisce un’apposita
-commissione d’esame di cui fanno parte il direttore e due docenti per ogni disciplina d’esame.
 2Il direttore procede a un colloquio preliminare volto a conoscere le esperienze acquisite dai
 candidati sul piano scolastico e professionale.
 3Gli esperti di materia esercitano la supervisione sulla preparazione delle prove d’esame e sulla
@@ -1060,6 +1059,8 @@ corso di base e rispetta le condizioni di cui al cpv. 1 lett. a) e c), ottiene i
 scuole medie superiori senza esame d’ammissione.
 4Nel caso in cui siano rispettate le condizioni di cui al cpv. 1 lett. a) e b) e la nota di italiano sia
 almeno 4, il consiglio di classe può concedere il diritto d’iscrizione senza esame di ammissione alle
+scuole medie superiori tenendo conto del profilo delle note, delle potenzialità dell’allievo e di
+eventuali situazioni particolari.
 8
 
 16
@@ -1067,8 +1068,6 @@ almeno 4, il consiglio di classe può concedere il diritto d’iscrizione senza 
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 
 412.110
-scuole medie superiori tenendo conto del profilo delle note, delle potenzialità dell’allievo e di
-eventuali situazioni particolari.
 5Le deroghe di cui ai cpv. 2 e 4 non sono cumulabili. La decisione del consiglio di classe viene
 iscritta nel registro della scuola e nell’attestato di fine anno scolastico dell’allievo; le singole note
 non vengono modificate.
@@ -1078,6 +1077,7 @@ scuole medie superiori del 15 giugno 2016.
 7Le possibilità di iscrizione ai diversi curricoli delle scuole medie superiori secondo la frequenza dei
 corsi di latino e di francese e le note ottenute sono definite dal regolamento delle scuole medie
 superiori del 15 giugno 2016.
+
 TITOLO VII
 Disposizioni finali
 Ricerca e valutazione
@@ -1099,16 +1099,29 @@ delle leggi ed entra in vigore il 2 agosto 2018.
 2La separazione tra le discipline storia e educazione civica, alla cittadinanza e alla democrazia di
 cui al piano settimanale allegato entra in vigore nell’anno scolastico 2018/2019 per le classi I e III e
 per le rimanenti classi nell’anno scolastico successivo.
-
 Pubblicato nel BU 2018, 222.
-
-Allegato
-Scuola media – Piano settimanale
+Allegato9
+Scuola media - Piano settimanale
 Discipline
 Italiano
 Matematica
 Francese
 Tedesco
+Inglese
+StoriaB
+Ed. civica, alla cittadinanza e alla democraziaB
+Geografia
+Scienze naturali
+Ed. visiva
+Ed. musicale
+Ed. alle arti plastiche
+Ed. fisica
+Istruzione religiosa
+Storia delle religioni
+Ora di classe
+Opzione d’orientamento
+Opzione capacità espressive e tecniche
+9
 
 Classi
 I
@@ -1121,116 +1134,124 @@ II
 3
 –
 3
+–
+–
+2
+2
+C
+
+C
+
+2
+3
+2
+2
+2
+3
+1
+
+2
+2
+2
+2
+2
+3
+1
 
 III
 6
 5
 –
 3
+2.5
+2
+0.5D
+2
+4E
+2
+1
+–
+3
+1
+
+1A
+–
+–
+
+1
+–
+–
+
+1
+–
+–
 
 IV
 6F
 5
 –
 3
+3
+1.5
+0.5D
+2
+3F
+–
+–
+–
+3
+1
+1
+2
+2
+
+Allegato modificato dal R 3.7.2019; in vigore dal 1.8.2019 - BU 2019, 249.
 17
 
 412.110
-Inglese
-–
-–
-2.5 3
-StoriaB
-2
-2
-2
-1.5
-Ed. civica, alla cittadinanza e alla C
-C
-0.5D 0.5D
-democraziaB
-Geografia
-2
-2
-2
-2
-E
-Scienze naturali
-3
-2
-4
-3F
-Ed. visiva
-2
-2
-2
-–
-Ed. musicale
-2
-2
-1
-–
-Ed. alle arti plastiche
-2
-2
-–
-–
-Ed. fisica
-3
-3
-3
-3
-Istruzione religiosa
-1
-1
-1
-1
-Ora di classe
-1A
-1
-1
-1
-Opzione d’orientamento
-–
-–
-–
-2
-Opzione capacità espressive e
-–
-–
-–
-2
-tecniche
 Opzione latino
-–
-–
-2
-4
 Opzione francese
-–
-–
-2
-2
 Totale
+A.
+B.
+C.
+
+D.
+E.
+
+F.
+
+18
+
+–
+–
 33
+
+–
+–
 33
+
+2
+2
 33
+
+4
+2
 33
-A. Tutti gli allievi seguono il corso di alfabetizzazione informatica della durata di 12 ore; il corso ha
+
+Tutti gli allievi seguono il corso di alfabetizzazione informatica della durata di 12 ore; il corso ha
 luogo di regola durante il primo semestre ed è impartito da un docente dell’istituto scolastico.
-B. L’insegnamento della storia e dell’educazione civica, alla cittadinanza e alla democrazia è
+L’insegnamento della storia e dell’educazione civica, alla cittadinanza e alla democrazia è
 impartito dal medesimo docente.
-C. L’insegnamento di un’ora settimanale della durata di 10 settimane è incluso nelle ore di storia
+L’insegnamento di un’ora settimanale della durata di 10 settimane è incluso nelle ore di storia
 ed è completato da una giornata organizzata dal docente di educazione civica, alla cittadinanza
 e alla democrazia, per un onere complessivo di 18 ore annue. La giornata è inclusa nelle 4,5
 settimane di cui all’art. 46 cpv. 3.
-D. L’insegnamento si completa con 2.5 giornate organizzate dalla direzione di istituto, per un onere
+L’insegnamento si completa con 2.5 giornate organizzate dalla direzione di istituto, per un onere
 complessivo di 18 ore annue. Le giornate sono incluse nelle 4,5 settimane di cui all’art. 46 cpv.
 3.
-E. Incluso il corso di educazione alimentare di 2 ore settimanali per 12 settimane che ha luogo per
+Incluso il corso di educazione alimentare di 2 ore settimanali per 12 settimane che ha luogo per
 mezze sezioni; le mezze sezioni che non seguono il corso sono impegnate nel laboratorio di
 scienze naturali. Il corso comprende anche 2 ore settimanali fuori orario per il consumo dei
 pasti e il rigoverno.
-F. Di cui 2 di laboratorio.
-
-18
+Di cui 2 di laboratorio.
