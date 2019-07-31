@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV B/4/4"
 title: "Verordnung über die Aufnahme in die Kantonsschule"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/34253/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/34256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6932"
 format: "pdf"
 ---
 
 IV B/4/4
 Verordnung über die Aufnahme in die Kantonsschule *
-Vom 6. Juni 1995 (Stand 1. Oktober 2016)
+Vom 6. Juni 1995 (Stand 1. August 2019)
 
 Der Regierungsrat,
 gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule1),
@@ -22,32 +22,28 @@ Art. 1
 
 Geltungsbereich
 
+Die folgenden Bestimmungen gelten für alle Aufnahmen in die Kantonsschule gemäss den Artikeln 6 und 7 der Schulordnung.
 1
 
-Die folgenden Bestimmungen gelten für alle Aufnahmen in die Kantonsschule gemäss den Artikeln 6 und 7 der Schulordnung.
 Art. 2
 
 Aufnahmeberechtigung
 
-1
-
-Anspruch auf Aufnahme in die Kantonsschule haben Schülerinnen und
-Schüler mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen
-gemäss dieser Verordnung erfüllen. *
+Anspruch auf Aufnahme in die Kantonsschule haben Lernende mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss dieser
+Verordnung erfüllen. *
 2
-Auswärtige Schülerinnen und Schüler, welche die Aufnahmebedingungen
-erfüllen, können aufgenommen werden, soweit dies die Klassengrössen erlauben. Sind weniger Plätze als auswärtige Bewerberinnen und Bewerber
-vorhanden, erfolgt die Auswahl aufgrund der Eignung.
+Auswärtige Lernende, welche die Aufnahmebedingungen erfüllen, können
+aufgenommen werden, soweit dies die Klassengrössen erlauben. Sind weniger Plätze als auswärtige Bewerberinnen und Bewerber vorhanden, erfolgt
+die Auswahl aufgrund der Eignung. *
 3
 Vorbehalten bleiben anderslautende interkantonale Vereinbarungen. *
+1
 
 2. Aufnahmebedingungen und Aufnahmeverfahren
 2.1. Ordentliche Aufnahme
 Art. 3
 
 Vorbildung
-
-1
 
 Der Eintritt in die 1. Klasse des Untergymnasiums erfolgt aus der 6. Klasse
 der Primarschule. *
@@ -57,14 +53,16 @@ Der Eintritt in die 3. Klasse der Maturitätsschule setzt die Absolvierung der
 3
 Der Eintritt in die 4. Klasse der Fachmittelschule (FMS) setzt die Absolvierung der 3. Klasse der Sekundarschule oder eine gleichwertige Ausbildung
 voraus. *
+1
+
 Art. 4 *
 
 Eignung für das Gymnasium *
 
-1
-
 Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen
 Lehrmittel der glarnerischen Schulen massgebend.
+1
+
 1)
 
 GS IV B/4/2
@@ -74,17 +72,15 @@ SBE VI/1 98
 1
 
 IV B/4/4
-2
-
 Die Eignungsbewertung besteht zu zwei Teilen aus einer Beurteilung der
 abgebenden Schule und zu fünf Teilen aus einer Aufnahmeprüfung.
 3
 Die Anforderungen sind erfüllt, wenn bei einer möglichen Gesamtpunktezahl von 42 mindestens 30 Punkte erreicht werden.
+2
+
 Art. 4a *
 
 Eignung für die Fachmittelschule *
-
-1
 
 Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen
 Lehrmittel der glarnerischen Schulen massgebend.
@@ -93,11 +89,11 @@ Die Eignungsbewertung besteht zu gleichen Teilen aus einer Beurteilung
 der abgebenden Schule und einer Aufnahmeprüfung.
 3
 Die Anforderungen sind erfüllt, wenn bei einer möglichen Gesamtpunktezahl von 36 mindestens 27 Punkte erreicht werden.
+1
+
 Art. 5 *
 
 Beurteilung der abgebenden Schule für das Gymnasium *
-
-1
 
 Die Lernenden bringen aus der abgebenden Schule eine Beurteilung der
 Fachleistung mit.
@@ -105,23 +101,21 @@ Fachleistung mit.
 Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Es zählen
 grundsätzlich die Fächer, welche am Gymnasium promotionswirksam sind. *
 3
-Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige
-Beurteilungen der abgebenden Schule beigezogen. *
+Für auswärtige Lernende werden möglichst gleichartige Beurteilungen der
+abgebenden Schule beigezogen. *
 4
 Über Einzelheiten entscheidet die Schulleitung. *
-Art. 5a *
 1
+
+Art. 5a *
 
 Beurteilung der abgebenden Schule für die Fachmittelschule *
 
-Die Schülerinnen und Schüler bringen aus der abgebenden Schule eine
-Beurteilung mit, die sich aus den drei Noten für
-a.
-Fachleistung,
-b.
-Arbeitsverhalten,
-c.
-Schüler-/Schülerinnenpersönlichkeit zu gleichen Teilen zusammensetzt.
+Die Lernenden bringen aus der abgebenden Schule eine Beurteilung mit,
+die sich aus folgenden Noten zusammensetzt: *
+a. * Fachleistung;
+b. * Arbeitsverhalten;
+c. * Persönlichkeit.
 2
 Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Es zählen
 grundsätzlich die Fächer, welche an der Fachmittelschule promotionswirksam sind.
@@ -129,13 +123,14 @@ grundsätzlich die Fächer, welche an der Fachmittelschule promotionswirksam sin
 3
 Die Note «Arbeitsverhalten» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens die Einstellung zum Lernen.
 4
-Die Note «Schüler-/Schülerinnenpersönlichkeit» beurteilt mit Hilfe eines
-entsprechenden Beurteilungsbogens vor allem Sozialverhalten und Motivation.
+Die Note «Persönlichkeit» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens vor allem Sozialverhalten und Motivation. *
 5
-Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige
-Beurteilungen der abgebenden Schule beigezogen. *
+Für auswärtige Lernende werden möglichst gleichartige Beurteilungen der
+abgebenden Schule beigezogen. *
 6
 Über Einzelheiten entscheidet die Schulleitung. *
+1
+
 2
 
 IV B/4/4
@@ -143,23 +138,19 @@ Art. 6
 
 Aufnahmeprüfung
 
-1
-
-Schriftliche Prüfungsfächer für das Gymnasium sowie für die Fachmittelschule sind Deutsch und Mathematik. Die mündliche Prüfung besteht aus
-einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und
-Umwelt, Musik oder Bildnerisches Gestalten durch die Wahlarbeit festgelegt
-wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. *
+Schriftliche Prüfungsfächer für das Gymnasium sowie für die Fachmittelschule sind Deutsch und Mathematik. Die mündliche Prüfung besteht aus einem Gespräch, dessen wählbares Thema aus dem Bereich Natur, Mensch,
+Gesellschaft (NMG), Musik oder Bildnerisches Gestalten durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. *
 2
 …… *
 3
 …… *
 4
 Die Wahlarbeit wird nicht benotet.
+1
+
 Art. 7
 
 Anmeldung; Durchführung der Aufnahmeprüfung
-
-1
 
 Die Schulleitung legt die Anmelde- und Prüfungstermine fest. Sie werden
 im Amtsblatt des Kantons Glarus bekannt gegeben. *
@@ -172,6 +163,8 @@ Lehrkräften der Kantonsschule und der abgebenden Stufen durchgeführt. *
 3
 Für Lernende aus dem Kanton Glarus ist die Aufnahmeprüfung kostenlos.
 Für ausserkantonale Lernende beträgt die Prüfungsgebühr 200 Franken. *
+1
+
 Art. 8
 1
 
@@ -187,44 +180,48 @@ Art. 9
 
 Besondere Umstände
 
-1
-
 Bei Vorliegen ausserordentlicher und begründeter Umstände kann die
 Schulleitung Aufnahmen trotz Nichterfüllung der Aufnahmebedingungen bewilligen. Über solche Fälle ist dem Kantonsschulrat Bericht zu erstatten.
+1
 
 2.2. Ausserordentliche Aufnahme
 Art. 10
 
 Übertritt *
 
-1
-
-Schülerinnen und Schüler aus staatlich anerkannten Mittelschulen werden
-gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen. *
+Lernende aus staatlich anerkannten Mittelschulen werden gemäss ihrem
+Promotionsstand in die Kantonsschule aufgenommen. *
 2
 Die Schulleitung kann auch einer Aufnahme zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist. *
 3
 …… *
-Art. 11 *
-
-……
+1
 
 3
 
 IV B/4/4
+Lernende des Gymnasiums der Kantonsschule Glarus, welche am Ende der
+3. Klasse die Promotionsbedingungen erfüllen, werden prüfungsfrei in die
+Fachmittelschule aufgenommen. *
+4
+
+Art. 11 *
+
+……
+
 Art. 12
-1
 
 Letztes Schuljahr
+
+1
 
 Eine Aufnahme nach Beginn des letzten Schuljahres ist nicht möglich.
 
 3. Definitive Aufnahme
 Art. 13 *
-1
-
 Die ordentliche Aufnahme in die 1. und 3. Klasse sowie in die FMS erfolgt
 definitiv.
+1
 
 4. Schlussbestimmungen
 Art. 14 *
@@ -239,11 +236,10 @@ Art. 16
 
 Inkrafttreten; Aufhebung bisherigen Rechts
 
-1
-
 Die vorliegende Verordung tritt am 1. August 1995 in Kraft. Sie ersetzt alle
 bisher gültigen Vorschriften, insbesondere das Aufnahmereglement der
 Kantonsschule vom 21. November 1989. *
+1
 
 4
 
@@ -773,6 +769,126 @@ geändert
 
 SBE 2016 27
 
+04.07.2019
+
+01.08.2019
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 2 Abs. 2
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 5 Abs. 3
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 5a Abs. 1
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 5a Abs. 1, a.
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 5a Abs. 1, b.
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 5a Abs. 1, c.
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 5a Abs. 4
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 5a Abs. 5
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2019 14
+
+04.07.2019
+
+01.08.2019
+
+Art. 10 Abs. 4
+
+eingefügt
+
+SBE 2019 14
+
 6
 
 IV B/4/4
@@ -807,6 +923,26 @@ Art. 2 Abs. 1
 geändert
 
 SBE 2014 55
+
+Art. 2 Abs. 1
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
+Art. 2 Abs. 2
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
 
 Art. 2 Abs. 3
 
@@ -948,6 +1084,16 @@ geändert
 
 SBE 2016 27
 
+Art. 5 Abs. 3
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
 Art. 5 Abs. 4
 
 27.09.2016
@@ -978,7 +1124,67 @@ Sachüberschrift geänd.
 
 SBE 2016 27
 
+Art. 5a Abs. 1
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
+Art. 5a Abs. 1, a.
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
+Art. 5a Abs. 1, b.
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
+Art. 5a Abs. 1, c.
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
 Art. 5a Abs. 2
+
+27.09.2016
+
+01.10.2016
+
+geändert
+
+SBE 2016 27
+
+Art. 5a Abs. 4
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
+Art. 5a Abs. 5
 
 27.09.2016
 
@@ -990,13 +1196,13 @@ SBE 2016 27
 
 Art. 5a Abs. 5
 
-27.09.2016
+04.07.2019
 
-01.10.2016
+01.08.2019
 
 geändert
 
-SBE 2016 27
+SBE 2019 14
 
 Art. 5a Abs. 6
 
@@ -1028,6 +1234,16 @@ geändert
 
 SBE 2016 27
 
+Art. 6 Abs. 1
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
 Art. 6 Abs. 2
 
 04.07.2013
@@ -1057,6 +1273,19 @@ Art. 6 Abs. 3
 geändert
 
 SBE 2013 30
+
+7
+
+IV B/4/4
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 6 Abs. 3
 
@@ -1158,19 +1387,6 @@ eingefügt
 
 SBE IX/3 181
 
-7
-
-IV B/4/4
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 8a
 
 23.10.2007
@@ -1231,6 +1447,16 @@ geändert
 
 SBE 2013 30
 
+Art. 10 Abs. 1
+
+04.07.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 14
+
 Art. 10 Abs. 2
 
 04.07.2013
@@ -1250,6 +1476,16 @@ Art. 10 Abs. 3
 aufgehoben
 
 SBE 2013 30
+
+Art. 10 Abs. 4
+
+04.07.2019
+
+01.08.2019
+
+eingefügt
+
+SBE 2019 14
 
 Art. 11
 
