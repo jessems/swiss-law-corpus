@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405b"
 title: "Verordnung über die Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405b/versions/3114/show_as_json"
+version: "2019-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405b/versions/3422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11633"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Übertrittsverfahren in der Volksschule
 
-vom 15.05.2007 (Stand 01.08.2017)
+vom 15.05.2007 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Im Beurteilungsgespräch bespricht die Klassenlehrperson die Beurteilungsergebnisse der oder des Lernenden mit den Erziehungsberechtigten. Die Lernenden sind in das Gespräch miteinzubeziehen. \*
 
-<sup>2</sup> Die Durchführung des Gesprächs zwischen Klassenlehrperson, Erziehungsberechtigten und Lernenden ist schriftlich zu bestätigen und das Fremdbeurteilungsdokument von der Klassenlehrperson, den Erziehungsberechtigten und im Fall eines Übertritts in ein Kurzzeitgymnasium von den Lernenden zu unterzeichnen. \*
+<sup>2</sup> Die Durchführung des Beurteilungsgesprächs wird mit der Unterschrift der Beteiligten bestätigt. \*
 
 <sup>3</sup> Für den Übertritt in die Sekundarschule oder in das Langzeitgymnasium ist das Beurteilungsgespräch im 2. Semester der 5. Klasse und nach dem 1. Semester der 6. Klasse durchzuführen. \*
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ###### § 8 Übertrittsbestätigung
 
-<sup>1</sup> Sind sich die Klassenlehrperson, die Erziehungsberechtigten und die oder der Lernende über die Zuweisung einig, unterzeichnen sie diesen Entscheid im Übertrittsdossier. Die Klassenlehrperson leitet das Übertrittsdossier und das Fremdbeurteilungsdokument über die eigene Schulleitung zur Bestätigung an die Schulleitung der abnehmenden Schule weiter. Beim Übertritt in das Kurzzeitgymnasium sind zudem das Selbstbeurteilungsdokument und der Bogen zur Darstellung der Überlegungen zur Laufbahnwahl weiterzuleiten. \*
+<sup>1</sup> Sind sich die Klassenlehrperson, die Erziehungsberechtigten und die oder der Lernende über die Zuweisung einig, unterzeichnen sie diesen Entscheid im Übertrittsdossier. Die Klassenlehrperson leitet das Übertrittsdossier über die eigene Schulleitung zur Bestätigung an die Schulleitung der abnehmenden Schule weiter. Beim Übertritt in das Kurzzeitgymnasium ist zudem der Bogen zur Darstellung der Überlegungen zur Laufbahnwahl weiterzuleiten. \*
 
 <sup>2</sup> Stimmen die Beurteilungsgrundlagen und der Übertrittsentscheid offensichtlich nicht überein, kann die Schulleitung der abnehmenden Schule die Bestätigung verweigern und die Beurteilungsgrundlagen mit der Empfehlung eines weiteren Gesprächs zwischen den am Entscheid Beteiligten zurückweisen.
 
@@ -115,7 +115,7 @@ beschliesst:
 
 ###### § 13 Aufbewahrungsfrist für Übertrittsakten
 
-<sup>1</sup> Beim Übertritt von der Primarschule in die Sekundarschule oder in das Langzeitgymnasium sind das Übertrittsformular und das Fremdbeurteilungsdokument von der Klassenlehrperson während dreier Jahre aufzubewahren. \*
+<sup>1</sup> Beim Übertritt von der Primarschule in die Sekundarschule oder in das Langzeitgymnasium sind die Übertrittsakten von der Klassenlehrperson während dreier Jahre aufzubewahren. \*
 
 <sup>2</sup> Beim Übertritt in ein Kurzzeitgymnasium sind die Übertrittsakten von der Schulleitung des Kurzzeitgymnasiums und bei Nichtaufnahme von der Schulleitung der Sekundarschule während dreier Jahre aufzubewahren und anschliessend ordnungsgemäss zu vernichten. \*
 
@@ -331,6 +331,7 @@ G 2007 69
 | § 6 | 23.08.2016 | 01.08.2017 | Titel geändert | G 2016-35 |
 | § 6 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 6 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
+| § 6 Abs. 2 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 6 Abs. 3 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 6 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 6 Abs. 4 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
@@ -339,6 +340,7 @@ G 2007 69
 | § 7 Abs. 3 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 8 Abs. 1 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 8 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
+| § 8 Abs. 1 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 8 Abs. 4 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 9 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 10 Abs. 1 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
@@ -346,6 +348,7 @@ G 2007 69
 | § 11 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | § 13 Abs. 1 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 13 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
+| § 13 Abs. 1 | 11.06.2019 | 01.08.2019 | geändert | G 2019-021 |
 | § 13 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-35 |
 | Titel 2 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
 | § 14 | 07.06.2011 | 01.08.2012 | geändert | G 2011 174 |
@@ -492,6 +495,9 @@ G 2007 69
 | 23.08.2016 | 01.08.2017 | § 29 | aufgehoben | G 2016-35 |
 | 23.08.2016 | 01.08.2017 | § 33 Abs. 1 | aufgehoben | G 2016-35 |
 | 23.08.2016 | 01.08.2017 | § 33a | eingefügt | G 2016-35 |
+| 11.06.2019 | 01.08.2019 | § 6 Abs. 2 | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 8 Abs. 1 | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 13 Abs. 1 | geändert | G 2019-021 |
 
 [^1]: SRL Nr. 400a
 [^2]: Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 383), wurde die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
