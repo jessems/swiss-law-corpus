@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190701-de-pdf-a.pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juli 2019)
+vom 4. April 2007 (Stand am 1. August 2019)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -770,8 +770,8 @@ gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 201
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016
 (AS 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017
 (AS 2017 6665), der OZD vom 24. Okt. 2018 (AS 2018 3813), vom 4. Dez. 2018
-(AS 2018 4947), vom 22. Mai 2019 (AS 2019 1609) und vom 20. Juni 2019, in Kraft seit
-1. Juli 2019 (AS 2019 2065).
+(AS 2018 4947), vom 22. Mai 2019 (AS 2019 1609), vom 20. Juni 2019 (AS 2019 2065)
+und vom 23. Juli 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2339).
 
 631.012
 
@@ -1238,10 +1238,10 @@ brutto
 
 frei
 1.50
-5.50
-5.50
+6.—
+6.—
 7.––
-5.50
+6.—
 20.—
 20.—
 20.—
@@ -1421,7 +1421,7 @@ brutto
 40.—
 —.35
 10.—
-10.80
+11.40
 
 15
 

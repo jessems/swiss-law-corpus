@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190701-it-pdf-a.pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° luglio 2019)
+del 4 aprile 2007 (Stato 1° agosto 2019)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -769,13 +769,12 @@ peso lordo
 —.10
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
-dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016
-(RU 2016 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016
-(RU 2016 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017
-(RU 2017 6665), dell’O della DGD del 24 ott. 2018 (RU 2018 3813), dell’O del DFF del
-25 ott. 2018 (RU 2018 4043), delle O della DGD del 4 dic. 2018 (RU 2018 4947), del
-22 mag. 2019 (RU 2019 1609) e del 20 giu. 2019, in vigore dal 1° lug. 2019
-(RU 2019 2065).
+dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2016
+4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
+4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
+6665), dell’O del DFF del 25 ott. 2018 (RU 2018 4043), delle O della DGD del 4 dic.
+2018 (RU 2018 4947), del 22 mag. 2019 (RU 2019 1609), del 20 giu. 2019 (RU 2019
+2065) e del 23 lug. 2019, in vigore dal 1° ago. 2019 (RU 2019 2339).
 
 11
 
@@ -1175,16 +1174,19 @@ di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
 per la fabbricazione
 di derrate alimentari,
 con residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 per l’alimentazione
 umana, senza residui per il
 foraggiamento
@@ -1281,13 +1283,13 @@ esente
 
 1.50
 
-5.50
+6.––
 
-5.50
+6.––
 
 7.––
 
-5.50
+6.––
 
 20.—
 20.—
@@ -1523,7 +1525,8 @@ foraggiamento
 Altri cereali lavorati, di orzo
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 Altri cereali lavorati di orzo
 per l’alimentazione
 umana, senza residui per il
@@ -1568,7 +1571,7 @@ peso lordo
 —.35
 
 10.—
-10.80
+11.40
 
 10.—
 10.—
@@ -2774,18 +2777,18 @@ per la cottura o il consumo
 
 3.––
 
+Polpe
+
 per l’ulteriore lavorazione
 industriale
-
-—.10
-
-Polpe
 
 6.––
 
 3.—
 3.—
 4.50
+
+—.10
 
 RS 632.421.0
 RS 632.319
