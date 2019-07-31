@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/7098/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/183050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,9 +15,10 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. August 2017)
+Vom 13. Mai 2003 (Stand 1. August 2019)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
 beschliesst:
 
@@ -38,17 +39,20 @@ administrativen Belange ihrer Schulen zuständig;
 b.
 sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 c.
-sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
+sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
+Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
 d.
 sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
 e.
 sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
 zusammen.
 2
-Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und den Mitarbeiterinnen und Mitarbeitern der Schulsekretariate in personellen, pädagogischen, organisatorischen und administrativen Fragen weisungsberechtigt. *
+Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und den
+Mitarbeiterinnen und Mitarbeitern der Schulsekretariate in personellen,
+pädagogischen, organisatorischen und administrativen Fragen weisungsberechtigt. *
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
-1) GS 29.276, SGS 100
+1) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -102,8 +106,7 @@ ein Lehrdiplom für die zu leitende Schule oder eine gleichwertige Ausbildung in
 b.
 eine anerkannte Schulleitungsausbildung oder eine gleichwertige Führungsausbildung in einem ausserschulischen Bereich.
 2
-Die Ausbildung gemäss Absatz 1 Buchstabe b kann auch unmittelbar nach
-der Anstellung erworben werden.
+Die Ausbildung gemäss Abs. 1 Bst. b kann auch unmittelbar nach der Anstellung erworben werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -163,14 +166,13 @@ GS 34.1027
 647.12
 
 4
+2 ter
 
-Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100% liegen. Ein Schulleitungsmitglied kann sich
+Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied kann sich
 in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb
 des Schuljahres kompensiert werden. *
 3
 Die Leitungszeit wird alle 2 Schuljahre durch das Amt für Volksschulen überprüft und ist bei veränderten Verhältnissen aufgrund der Klassenzahl des Vorjahres auf den 1. August anzupassen.
-2 ter
-
 § 10 *
 Lektionensockel
 1
@@ -198,13 +200,27 @@ Schulrat befristete Mehrpensen oder Überstunden für die Schulleitung anordnen.
 …*
 3
 Bei der Integrativen Schulungsform (ISF) entspricht die Leitungszeitzuteilung
-der Anzahl indizierter Förderlektionen geteilt durch die Pflichtlektionen der jeweiligen Schulstufe multipliziert mit dem entsprechenden Leitungsansatz gemäss den Absätzen 1 und 2. *
+der Anzahl indizierter Förderlektionen geteilt durch die Pflichtlektionen der jeweiligen Schulstufe multipliziert mit dem entsprechenden Leitungsansatz gemäss den Abs. 1 und 2. *
 4
 Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf eine
 weitere Erhöhung der Leitungszeit. *
+5
+Für die Mitglieder des Vorstands der Schulleitungskonferenz Primarstufe stehen insgesamt folgende Stellenprozente zur Verfügung: 25 % zulasten des
+Kantons und 25 % zulasten der Trägerschaft. *
+6
+Die Kosten im Vorjahr zulasten der Trägerschaft werden nach Massgabe der
+Einwohnerzahl auf die Gemeinden verteilt. *
 § 12 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+5
+
+647.12
 
 § 13 *
 
@@ -213,45 +229,35 @@ Lohneinreihung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
 Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre
 Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
 a. * …
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-5
-
-647.12
-
-b. *
-c.
-
-Kindergarten mit Schulischer Heilpädagogik (SHP)
+b. * Kindergarten mit Schulischer Heilpädagogik (SHP)
 Lohnklasse 11;
-Primarschule ohne Integrative Schulungsform (ISF) und Kleinklassen
-(KK)
+c.
+Primarschule ohne Integrative Schulungsform (ISF) und
+Kleinklassen (KK)
 Lohnklasse 11;
 d.
-Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK)
+Primarschule mit Integrativer Schulungsform (ISF) und
+Kleinklassen (KK)
 Lohnklasse 10;
 e. * …
 2
-Die Einreihung in die höhere Lohnklasse gemäss Buchstaben b und d setzt
-voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens
-14 Lektionen SHP, ISF oder KK-Unterricht in Anspruch nehmen. *
+Die Einreihung in die höhere Lohnklasse gemäss Bst. b und d setzt voraus,
+dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14 Lektionen SHP, ISF oder KK-Unterricht in Anspruch nehmen. *
 3
 Wird die SHP, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in die entsprechend
 höhere Lohnklasse eingereiht. *
 4
-Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50% als
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als
 Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die
-Lohnklassen gemäss Absatz 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
+Lohnklassen gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
 Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. *
 4 bis
 Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
 Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum. *
 5
-Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50% als
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als
 Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
-Lohnklassen gemäss Absatz 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+Lohnklassen gemäss Abs. 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
 3.1bis Sekundarschule *
 § 13a * Stellenplan
 1
@@ -259,27 +265,22 @@ Den Schulen der Sekundarstufe I stehen für Schulleitungsaufgaben folgende
 Stellenprozente zur Verfügung:
 a.
 Aesch, Frenkendorf, Oberwil und Waldenburgertal
-je 160%;
+je 160 %;
 b.
-Allschwil, Binningen, Gelternkinden, Laufen-Zwingen, Muttenz, Pratteln,
-Reinach und Therwil
-je 190%;
+Allschwil, Binningen, Gelternkinden, Laufen-Zwingen, Muttenz, Pratteln, Reinach und Therwil
+je 190 %;
 c.
 Arlesheim-Münchenstein
 210 %;
 d.
 Birsfelden und Reigoldswil
-je 130%;
+je 130 %;
 e.
 Liestal
-270%;
+270 %;
 f.
 Sissach
-240%.
-2
-Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100% liegen. Ein Schulleitungsmitglied kann sich
-in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb
-des Schuljahres kompensiert werden.
+240 %.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -288,22 +289,30 @@ GS 34.1027
 
 647.12
 
+2
+
+Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied kann sich
+in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb
+des Schuljahres kompensiert werden.
+3
+Für die Mitglieder des Vorstands der Schulleitungskonferenz Sekundarstufe I
+stehen insgesamt 50 Stellenprozente zur Verfügung. *
 § 13b * Lohneinreihung
 1
 Schulleitungsmitglieder der Sekundarstufe I mit pädagogischer Ausbildung
 sind in die Lohnklasse 9 eingereiht.
 2
-Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50% als
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als
 Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die
-Lohnklassen gemäss Absatz 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
+Lohnklassen gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
 Schule wahrnehmen, an der sie auch als Schulleitung tätig sind.
 3
 Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
 Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum.
 4
-Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50% als
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als
 Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
-Lohnklassen gemäss Absatz 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+Lohnklassen gemäss Abs. 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
 3.2 Berufsfachschulen, Gymnasien
 § 14 *
 Amtsauftrag
@@ -317,28 +326,9 @@ Unterrichtsverpflichtung
 Die Rektorinnen und Rektoren der Berufsfachschulen und Gymnasien haben
 bei einem Vollpensum eine Unterrichtsverpflichtung von durchschnittlich 4 Lektionen pro Woche. Sie können diese an ein anderes Schulleitungsmitglied delegieren.
 2
-Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung der Berufsfachschulen und Gymnasien haben bei einem Vollpensum durchschnittlich eine
-Unterrichtsverpflichtung von 6 Lektionen pro Woche.
-§ 16 *
-Stellenplan
-1
-Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende
-Stellenprozente zur Verfügung:
-a.
-Berufsfachschulen Liestal, Münchenstein und Muttenz
-je 240%;
-b.
-Berufsfachschule Muttenz für die Führung der Kantonalen Techniker / innenschule für Informatik (KTSI)
-30%;
-c.
-Gymnasien Muttenz, Münchenstein, Oberwil
-je 295%;
-d.
-Gymnasium Liestal
-365%;
-e.
-Gymnasium Laufental-Thierstein
-225%;
+Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung der
+Berufsfachschulen und Gymnasien haben bei einem Vollpensum durchschnittlich eine Unterrichtsverpflichtung von 6 Lektionen pro Woche.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -347,15 +337,34 @@ GS 34.1027
 
 647.12
 
+§ 16 *
+Stellenplan
+1
+Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende
+Stellenprozente zur Verfügung:
+a.
+Berufsfachschulen Liestal, Münchenstein und Muttenz
+je 240 %;
+b.
+Berufsfachschule Muttenz für die Führung der Kantonalen
+Techniker / innenschule für Informatik (KTSI)
+30 %;
+c.
+Gymnasien Muttenz, Münchenstein, Oberwil
+je 295 %;
+d.
+Gymnasium Liestal
+365 %;
+e.
+Gymnasium Laufental-Thierstein
+225 %;
 f.
-
 Amt für Berufsbildung und Berufsberatung für die besonderen Schulleitungsaufgaben
-100%.
+100 %.
 2
 Dem Gymnasium, dessen Rektorin oder Rektor die Dienstelle Gymnasien
-leitet, stehen zusätzliche Personalressourcen im Umfang von maximal 70% zur
-Verfügung. Diese können in der Schulleitung oder im administrativen Bereich
-eingesetzt werden.
+leitet, stehen zusätzliche Personalressourcen im Umfang von maximal 70 %
+zur Verfügung. Diese können in der Schulleitung oder im administrativen Bereich eingesetzt werden.
 § 17 *
 Lohneinreihung
 1
@@ -370,11 +379,27 @@ Auftrag
 1
 Der Auftrag der Schulleitungsmitglieder der Musikschulen wird durch den
 Schulrat in Absprache mit der Trägerschaft festgelegt.
+§ 18a * Leitungszeit Schulleitungskonferenz
+1
+Für die Mitglieder des Vorstands der Schulleitungskonferenz Musikschulen
+stehen insgesamt folgende Stellenprozente zur Verfügung: 5 % zulasten des
+Kantons und 5 % zulasten der Trägerschaft.
+2
+Die Kosten im Vorjahr zulasten der Trägerschaft werden nach Massgabe der
+Einwohnerzahl auf die Gemeinden verteilt.
 § 19 *
 Lohneinreihung
 1
 Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
 werden je nach Ausbildung in die Lohnklasse 10 oder 11 eingereiht.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+8
+
+647.12
 
 4 Aufgaben
 § 20
@@ -399,16 +424,7 @@ Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
 g.
 sie führt im Auftrag des Schulrates die interne Evaluation der Schule
 durch;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-8
-
-647.12
-
 h.
-
 sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
 i.
 sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
@@ -431,7 +447,7 @@ o.
 sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
 p.
-sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
+sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Ab rechnung der Schule und führt die Budgetkontrolle;
 q.
 sie leitet das Sekretariat der Schule;
 r.
@@ -439,6 +455,13 @@ sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schularten und Schulen ergänzt werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+9
+
+647.12
 
 5 Unterrichtsbesuche
 § 21
@@ -456,17 +479,8 @@ d.
 auf Wunsch der Lehrerinnen und Lehrer.
 2
 Die Unterrichtsbesuche finden in der Regel angekündigt statt. Die Schulleitungsmitglieder und die Lehrerinnen und Lehrer können vorgängig Beobachtungskriterien vereinbaren.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-9
-
-647.12
-
-Die Schulleitungsmitglieder halten die Eindrücke der Unterrichtsbesuche zuhanden der betreffenden Lehrerinnen und Lehrer schriftlich fest und besprechen diese mit ihnen. Das Schriftstück wird in die Personalakten abgelegt.
 3
-
+Die Schulleitungsmitglieder halten die Eindrücke der Unterrichtsbesuche zuhanden der betreffenden Lehrerinnen und Lehrer schriftlich fest und besprechen diese mit ihnen. Das Schriftstück wird in die Personalakten abgelegt.
 § 22
 Unterrichtsbesuche durch Fachpersonen
 1
@@ -478,7 +492,7 @@ Die Unterrichtsbesuche von Fachpersonen erfolgen aufgrund vorbesprochener Beurte
 Die Eindrücke von den Unterrichtsbesuchen werden durch die Fachpersonen
 zuhanden der Schulleitung, der Lehrerinnen und Lehrer und deren Personalakten schriftlich festgehalten.
 4
-Die für die Schulart zuständige Dienststelle erlässt über den Unterrichtsbesuch von Fachpersonen Richtlinien und sorgt für deren Aus- und Weiterbil dung.
+Die für die Schulart zuständige Dienststelle erlässt über den Unterrichtsbesuch von Fachpersonen Richtlinien und sorgt für deren Aus- und Weiterbildung.
 § 23
 Unterrichtsbesuche durch Mitglieder des Schulrates
 1
@@ -487,6 +501,14 @@ Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
 2
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+10
+
+647.12
 
 6 Mitarbeiterinnen- und Mitarbeitergespräch
 6.1 Durchführung *
@@ -502,22 +524,12 @@ oder der Mitarbeiterin oder des Mitarbeiters.
 2
 Ort und Termin des Mitarbeiterinnen- und Mitarbeitergesprächs werden einvernehmlich angesetzt. Spezielle Gesprächsgegenstände werden im Voraus
 schriftlich ausgetauscht.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-10
-
 § 25 *
 Mitarbeiterinnen und Mitarbeiter der Schulsekretariate
 1
 Das Mitarbeiterinnen- und Mitarbeitergespräch mit den Mitarbeiterinnen und
 Mitarbeitern der Schulsekretariate wird gemäss der Personalgesetzgebung,
-welcher die betreffende Mitarbeiterin oder der betreffende Mitarbeiter unterstellt
-ist, durchgeführt.
+welcher die betreffende Mitarbeiterin oder der betreffende Mitarbeiter unterstellt ist, durchgeführt.
 6.2 Mitarbeiterinnen- und Mitarbeitergespräch mit Lehrerinnen und
 Lehrern
 § 26 *
@@ -543,7 +555,15 @@ f.
 die individuelle Zielvereinbarung;
 g.
 die Arbeitsbedingungen an der Schule.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+11
 2
+
 Die Lehrerinnen und Lehrer haben das Recht, aus ihrer Sicht die Leistungen
 der Schulleitung zu beurteilen.
 § 28
@@ -565,14 +585,6 @@ Das Ergebnis des Zweitgesprächs wird schriftlich festgehalten. *
 § 30 *
 
 …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-11
-
-647.12
 
 § 31
 
@@ -597,6 +609,14 @@ des Schulrats, der Bildungs-, Kultur- und Sportdirektion und des allenfalls invo
 2
 Im Übrigen gelten die Bestimmungen der Personalgesetzgebung.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+12
+
+647.12
+
 7 Schulsekretariate *
 § 32a * Primarstufe *
 1
@@ -617,14 +637,6 @@ a.
 1 Klasse für 14-27 Lektionen;
 b.
 2 Klassen für 28-55 Lektionen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-12
-
-647.12
-
 c.
 3 Klassen für 56-83 Lektionen.
 3
@@ -644,35 +656,15 @@ Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in die Lohnklasse
 1
 Den Schulen der Sekundarstufe I stehen für Schulsekretariatsaufgaben folgende Stellenprozente zur Verfügung: *
 a. * Aesch, Frenkendorf, Oberwil und Waldenburgertal
-je 70%;
-*
-b.
-Allschwil, Binningen, Gelterkinden, Laufen-Zwingen, Muttenz, Pratteln,
-Reinach und Therwil
-je 90%;
+je 70 %;
+b. * Allschwil, Binningen, Gelterkinden, Laufen-Zwingen, Muttenz, Pratteln, Reinach und Therwil
+je 90 %;
 c. * Arlesheim-Münchenstein
-100%;
+100 %;
 *
 d.
 Birsfelden und Reigoldswil
-je 50%;
-e. * Liestal
-120%;
-f. * Sissach
-110%.
-2
-*
-…
-3
-…*
-4
-…*
-§ 32e * Befristete Umwandlung
-1
-Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung
-beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnklassendifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer
-befristet und Bedarf einer schriftlichen Anzeige mit Begründung an den Perso naldienst der BKSD.
-
+je 50 %;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -680,6 +672,24 @@ GS 34.1027
 13
 
 647.12
+
+e. * Liestal
+f. * Sissach
+2
+…*
+3
+…*
+4
+…*
+
+120 %;
+110 %.
+
+§ 32e * Befristete Umwandlung
+1
+Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung
+beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnklassendifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer
+befristet und Bedarf einer schriftlichen Anzeige mit Begründung an den Perso naldienst der BKSD.
 
 8 Schlussbestimmungen *
 § 33
@@ -696,8 +706,8 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-1) GS 34.232, SGS 647.13
-2) GS 27.615, SGS 647.12
+1) GS 34.232
+2) GS 27.615
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1612,6 +1622,46 @@ aufgehoben
 
 GS 2017.025
 
+28.01.2020
+
+01.08.2019
+
+§ 11 Abs. 5
+
+eingefügt
+
+GS 2020.012
+
+28.01.2020
+
+01.08.2019
+
+§ 11 Abs. 6
+
+eingefügt
+
+GS 2020.012
+
+28.01.2020
+
+01.08.2019
+
+§ 13a Abs. 3
+
+eingefügt
+
+GS 2020.012
+
+28.01.2020
+
+01.08.2019
+
+§ 18a
+
+eingefügt
+
+GS 2020.012
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -1941,6 +1991,26 @@ geändert
 
 GS 2017.025
 
+§ 11 Abs. 5
+
+28.01.2020
+
+01.08.2019
+
+eingefügt
+
+GS 2020.012
+
+§ 11 Abs. 6
+
+28.01.2020
+
+01.08.2019
+
+eingefügt
+
+GS 2020.012
+
 § 12
 
 13.11.2012
@@ -1991,6 +2061,23 @@ aufgehoben
 
 GS 2017.025
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13 Abs. 2
 
 04.04.2017
@@ -2010,23 +2097,6 @@ GS 2017.025
 geändert
 
 GS 2017.025
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-18
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 4
 
@@ -2067,6 +2137,16 @@ GS 2017.025
 eingefügt
 
 GS 2017.025
+
+§ 13a Abs. 3
+
+28.01.2020
+
+01.08.2019
+
+eingefügt
+
+GS 2020.012
 
 § 13b
 
@@ -2127,6 +2207,16 @@ GS 37.21
 totalrevidiert
 
 GS 37.21
+
+§ 18a
+
+28.01.2020
+
+01.08.2019
+
+eingefügt
+
+GS 2020.012
 
 § 19
 
@@ -2398,6 +2488,23 @@ geändert
 
 GS 2017.025
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32d Abs. 1, lit. a.
 
 04.04.2017
@@ -2437,23 +2544,6 @@ GS 2017.025
 eingefügt
 
 GS 2017.025
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-19
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 32d Abs. 1, lit. e.
 
