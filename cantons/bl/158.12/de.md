@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2018-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/2151/show_as_json"
+version: "2019-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/2421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen
 
-Vom 23.03.2010 (Stand 01.04.2018)
+Vom 23.03.2010 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -239,9 +239,11 @@ beschliesst:
 
 ###### § 20 Bildungsrat
 
-<sup>1</sup> Die Mitglieder des Bildungsrates erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Präsidiums CHF 35 pro Stunde vergütet.
+<sup>1</sup> Die Mitglieder des Bildungsrates erhalten für Plenarsitzungen sowie für Sitzungen von Subkommissionen im Auftrag des Bildungsrates CHF 49.50 pro Stunde vergütet. \*
 
-<sup>2</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 70 pro Plenarsitzung vergütet.
+<sup>2</sup> Das Aktenstudium sowie alle anderen Verrichtungen der Mitglieder werden mit CHF 100 pro Plenarsitzung vergütet. \*
+
+<sup>3</sup> Die Vergütung der Arbeit des Präsidiums einer bildungsrätlichen Kommission im Auftrag des Bildungsrates, welches ein Mitglied des Bildungsrates übernimmt, wird mit dem Entscheid zum Projektauftrag der Bildungs-, Kultur- und Sportdirektion geregelt. \*
 
 ###### § 21 Tripartite Kommission Flankierende Massnahmen
 
@@ -371,6 +373,9 @@ GS 37.0044
 | 03.03.2015 | 01.04.2015 | § 26 | aufgehoben | GS 2015.013 |
 | 13.03.2018 | 01.04.2018 | § 30a | eingefügt | GS 2018.013 |
 | 13.03.2018 | 01.04.2018 | § 31 Abs. 1, Bst. f. | aufgehoben | GS 2018.013 |
+| 04.06.2019 | 01.08.2019 | § 20 Abs. 1 | geändert | GS 2019.025 |
+| 04.06.2019 | 01.08.2019 | § 20 Abs. 2 | geändert | GS 2019.025 |
+| 04.06.2019 | 01.08.2019 | § 20 Abs. 3 | eingefügt | GS 2019.025 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -384,6 +389,9 @@ GS 37.0044
 | § 8e | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
 | § 8f | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
 | § 16 | 04.12.2012 | 01.01.2013 | aufgehoben | wg. GS 37.1145 |
+| § 20 Abs. 1 | 04.06.2019 | 01.08.2019 | geändert | GS 2019.025 |
+| § 20 Abs. 2 | 04.06.2019 | 01.08.2019 | geändert | GS 2019.025 |
+| § 20 Abs. 3 | 04.06.2019 | 01.08.2019 | eingefügt | GS 2019.025 |
 | § 25 | 19.06.2012 | 01.07.2012 | totalrevidiert | GS 37.1098 |
 | § 26 | 03.03.2015 | 01.04.2015 | aufgehoben | GS 2015.013 |
 | § 30a | 13.03.2018 | 01.04.2018 | eingefügt | GS 2018.013 |
