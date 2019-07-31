@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/90334/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/90337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Rechtsstellung
 der Lehrpersonen an den Volksschulen * (RSV VS)
-vom 25. Januar 2005 (Stand 1. Januar 2019)
+vom 25. Januar 2005 (Stand 1. August 2019)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -30,16 +30,14 @@ eine befristete Dauer von einzelnen Bestimmungen abweichen.
 Lehrbefähigung
 1 Für den Unterricht auf einer bestimmten Stufe ist ein von der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom,
-das hierzu berechtigt, oder ein gleichwertiger Abschluss erforderlich. Vorübergehend
-können auch Personen mit einem stufenfremden anerkannten Lehrdiplom oder einem gleichwertigen Abschluss eingesetzt werden.
+das hierzu berechtigt, oder ein gleichwertiger Abschluss erforderlich. Vorübergehend können auch Personen mit einem stufenfremden anerkannten Lehrdiplom oder
+einem gleichwertigen Abschluss eingesetzt werden.
 2 Das Departement für Erziehung und Kultur entscheidet über die Gleichwertigkeit.
 Es kann hierzu Richtlinien erlassen.
-3 Unter Vorbehalt vorübergehender Einsätze dürfen Lehrpersonen nur in den Fächern
-eingesetzt werden, für die sie eine Lehrbefähigung haben. *
+3 Unter Vorbehalt vorübergehender Einsätze dürfen Lehrpersonen nur in den Fächern eingesetzt werden, für die sie eine Lehrbefähigung haben. *
 3bis Personen in Ausbildung zu EDK-anerkannten Stufendiplomen können vorübergehend eingesetzt werden. *
 4 Andere Personen können zur Überbrückung ausgewiesener Notsituationen und mit
 Bewilligung des Amtes für Volksschule eingesetzt werden. *
-5 Für den Unterricht an der Basisstufe ist ein von der EDK anerkanntes Kindergarten- oder Primarlehrdiplom nötig sowie eine vom Amt vorgegebene Weiterbildung. *
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -48,6 +46,9 @@ Bewilligung des Amtes für Volksschule eingesetzt werden. *
 411.114
 
 RSV VS
+
+Für den Unterricht an der Basisstufe ist ein von der EDK anerkanntes Kindergar ten- oder Primarlehrdiplom nötig sowie eine vom Amt vorgegebene Weiterbildung. *
+5
 
 § 4*
 Teilzeitbeschäftigung und Aus- oder Eintritt während des Schuljahres
@@ -65,7 +66,7 @@ Dauerstellen mit bisher befristet beschäftigten Lehrpersonen oder bei Stellvert
 § 6
 Rechtsnatur der Anstellung
 1 Das Arbeitsverhältnis ist öffentlichrechtlich.
-2 Anstellung und Kündigung sowie weitere Anordnungen im Sinne von § 4 des Gesetzes über die Verwaltungsrechtspflege 1) erfolgen in Form eines Entscheides.
+2 Anstellung und Kündigung sowie weitere Anordnungen im Sinne von § 4 des Gesetzes über die Verwaltungsrechtspflege1) erfolgen in Form eines Entscheides.
 § 7
 Anstellung
 1 Die Anstellung erfolgt in der Schulgemeinde.
@@ -73,23 +74,25 @@ Anstellung
 3 Unterrichtet eine Lehrperson in mehreren Schulgemeinden, wird sie in jeder
 Gemeinde angestellt. *
 4 … *
-§ 8*
-Anstellungsdauer
-1 Anstellungen werden befristet vorgenommen bei Lehrstellen mit absehbarer zeitlicher Begrenzung und bei Stellvertretungen für die Dauer des Ausfalls der zu vertretenden Lehrperson.
 
 1)
 
 2
 
-170.1
-
-RSV VS
+RB 170.1
 
 411.114
 
-Eine befristete Anstellung ist grundsätzlich für längstens zwei Jahre zulässig. Eine
+RSV VS
+
+§ 8*
+
+Anstellungsdauer
+
+Anstellungen werden befristet vorgenommen bei Lehrstellen mit absehbarer zeitlicher Begrenzung und bei Stellvertretungen für die Dauer des Ausfalls der zu vertretenden Lehrperson.
+2 Eine befristete Anstellung ist grundsätzlich für längstens zwei Jahre zulässig. Eine
 Fortführung kann nur als unbefristetes Anstellungsverhältnis erfolgen.
-2
+1
 
 § 9
 Berufseinführung
@@ -114,41 +117,35 @@ eingesetzt werden. *
 4 … *
 5 … *
 
+3
+
+411.114
+
+RSV VS
+
 3. Beendigung des Arbeitsverhältnisses
 § 12
 Ende des Arbeitsverhältnisses
 1 Das Arbeitsverhältnis endet:
 1.
 mit Fristablauf bei einer befristeten Anstellung;
-
-3
-
-411.114
 2.
-3.
-
-4. *
-5.
-6.
-7.
-8. *
-9. *
-
-RSV VS
-
 mit Ablauf der maximalen Lohnfortzahlung infolge von Unfall oder Krankheit
 im Sinne von § 20 der Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals1), unter Beachtung der Wiederherstellung;
+3.
 bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall in der Regel auf Ende des Semesters, in welchem das 64. Altersjahr vollendet wurde, sofern während eines Jahres Leistungen zufolge Krankheit oder Unfall ausbezahlt wurden;
-mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann weitergeführt werden, wenn dies im Interesse der Schule liegt,
+4. * mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann weitergeführt werden, wenn dies im Interesse der Schule liegt,
 wobei es zu befristen ist;
+5.
 bei gegenseitiger Absprache mit dem vereinbarten Termin;
+6.
 bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorgesehenen oder
 vereinbarten Termins;
+7.
 bei fristloser Kündigung mit dem Empfang der Mitteilung;
-bei Stellvertretungen mit der Rückkehr der vertretenen Lehrperson;
-mit dem Tod der Lehrperson.
-
+8. * bei Stellvertretungen mit der Rückkehr der vertretenen Lehrperson;
+9. * mit dem Tod der Lehrperson.
 § 13
 Auflösung bei fortbestehender Arbeitsunfähigkeit
 1 Im Falle der Auflösung infolge Erschöpfung der Lohnfortzahlungspflicht ist bei
@@ -164,27 +161,28 @@ Altersrücktritt
 vollendeten 65. Altersjahr zurückzutreten. Die Altersleistungen richten sich nach
 dem Reglement der Pensionskasse2). *
 2 Die Erklärung des Altersrücktrittes erfolgt in Form einer Kündigung und unter Beachtung der Kündigungsfristen.
-3 Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter Altersrücktritt im Sinne einer Teilpensionierung bewilligt werden.
-§ 15
-Kündigung
-1 Unbefristete oder befristete Arbeitsverhältnisse können beidseitig gekündigt werden.
+
 1)
 2)
 
 4
 
-177.22
-177.42
+RB 177.22
+RB 177.42
 
 RSV VS
 
 411.114
 
-Kündigungen der Lehrpersonen sind in schriftlicher Form bei der Anstellungsinstanz einzureichen. *
+Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter Altersrücktritt im Sinne einer Teilpensionierung bewilligt werden.
+3
+
+§ 15
+Kündigung
+1 Unbefristete oder befristete Arbeitsverhältnisse können beidseitig gekündigt werden.
+2 Kündigungen der Lehrpersonen sind in schriftlicher Form bei der Anstellungsinstanz einzureichen. *
 3 Im Falle einer Kündigung aus betrieblichen oder wirtschaftlichen Gründen besteht
 Anspruch auf berufliche Beratung durch den Kanton.
-2
-
 § 16
 Kündigungsfristen und -termine
 1 Arbeitsverhältnisse können unter Vorbehalt abweichender Regelungen beidseitig
@@ -213,14 +211,16 @@ Verletzung arbeitsrechtlicher Pflichten;
 fehlende Eignung oder Wegfall beziehungsweise Nichterfüllen gesetzlicher
 oder vereinbarter Anstellungsvoraussetzungen;
 5. * fehlende Qualifikation für die Schulstufe oder das unterrichtete Fach.
-3 Bevor eine Kündigung aufgrund von Mängeln in der Leistung oder im Verhalten
-ausgesprochen wird, ist ein Gespräch zu führen und in der Regel eine Frist zur positiven Veränderung anzusetzen.
 
 5
 
 411.114
 
 RSV VS
+
+Bevor eine Kündigung aufgrund von Mängeln in der Leistung oder im Verhalten
+ausgesprochen wird, ist ein Gespräch zu führen und in der Regel eine Frist zur positiven Veränderung anzusetzen.
+3
 
 § 18
 Kündigung bei verbundenen Anstellungen
@@ -231,7 +231,7 @@ auf Semesterende zu beachten. Im Übrigen sind die Bestimmungen von § 16 anwend
 Folgen einer ungerechtfertigten oder diskriminierenden Kündigung
 1 Bei missbräuchlichen oder ohne sachlichen Grund ausgesprochenen Kündigungen
 gelten für die Folgen und die Verwirkung der Ansprüche die Bestimmungen des
-Schweizerischen Obligationenrechts 1) über die missbräuchliche Kündigung sinngemäss.
+Schweizerischen Obligationenrechts1) über die missbräuchliche Kündigung sinngemäss.
 2 Die Folgen einer diskriminierenden Kündigung aufgrund des Geschlechts richten
 sich nach den Bestimmungen des Gleichstellungsgesetzes 2), wobei auch eine Entschädigung geltend gemacht werden kann.
 § 20
@@ -242,13 +242,6 @@ dessen Vorhandensein die Fortsetzung des Arbeitsverhältnisses nach Treu und Gla
 2 Die fristlose Kündigung hat unverzüglich nach Kenntnis des wichtigen Grundes zu
 erfolgen.
 3 Die Folgen der fristlosen Kündigung richten sich nach den entsprechenden Bestimmungen des Schweizerischen Obligationenrechts.
-§ 21
-Kündigung zur Unzeit
-1 Ausser bei einer fristlosen Kündigung können Lehrpersonen nicht gekündigt werden: *
-1.
-während schweizerischem obligatorischen Militär- oder Schutzdienst oder
-schweizerischem Zivildienst sowie bei einer Dauer der Dienstleistung von
-mehr als elf Kalendertagen während vier Wochen vorher und nachher;
 
 1)
 2)
@@ -258,12 +251,20 @@ mehr als elf Kalendertagen während vier Wochen vorher und nachher;
 SR 220
 SR 151.1
 
-RSV VS
-
 411.114
 
-2.
+RSV VS
 
+§ 21
+
+Kündigung zur Unzeit
+
+Ausser bei einer fristlosen Kündigung können Lehrpersonen nicht gekündigt werden: *
+1.
+während schweizerischem obligatorischen Militär- oder Schutzdienst oder
+schweizerischem Zivildienst sowie bei einer Dauer der Dienstleistung von
+mehr als elf Kalendertagen während vier Wochen vorher und nachher;
+2.
 während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung
 durch Unfall oder Krankheit ohne eigenes, mindestens grobfahrlässiges Verschulden, und zwar während längstens zwei Jahren beziehungsweise bis der
 Lohnfortzahlungsanspruch bei Krankheit und Unfall erlischt;
@@ -281,13 +282,16 @@ Dienstverhältnis endet formlos auf das Monatsende. *
 4 Im Anschluss an eine Sperrfrist kann unter Berücksichtigung einer Frist von drei
 Monaten ohne Beachtung des Semesterendes gekündigt werden, wenn die Sperrfrist
 die rechtzeitige Kündigung auf ein Semesterende verhindert hat.
+1
+
 § 22
 Abgangsentschädigung in Härtefällen *
-1 Einer Lehrperson, deren Arbeitsverhältnis durch die Schulgemeinde gekündigt oder
-auf Veranlassung der Schulgemeinde im gegenseitigen Einvernehmen aufgelöst
-wird, ohne dass sie dazu durch ihre Leistungen oder ihr Verhalten begründeten An lass gegeben hat, kann eine Abgangsentschädigung ausgerichtet werden, wenn sie *
+1 Einer Lehrperson, deren Arbeitsverhältnis durch die Schulgemeinde gekündigt
+oder auf Veranlassung der Schulgemeinde im gegenseitigen Einvernehmen aufgelöst
+wird, ohne dass sie dazu durch ihre Leistungen oder ihr Verhalten begründeten Anlass gegeben hat, kann eine Abgangsentschädigung ausgerichtet werden, wenn sie *
 1. * bis zur Auflösung während mindestens fünf Jahren ununterbrochen im thurgauischen Schuldienst gestanden hat und
-2. * im Zeitpunkt der Auflösung des Arbeitsverhältnisses das 55. Altersjahr vollendet und das 63. Altersjahr noch nicht vollendet hat.
+2. * im Zeitpunkt der Auflösung des Arbeitsverhältnisses das 55. Altersjahr
+vollendet und das 63. Altersjahr noch nicht vollendet hat.
 2 Für die Abgangsentschädigung gilt: *
 1.
 sie wird vom Departement nach Anhörung der Schulgemeinde nach den Umständen des Einzelfalles festgelegt;
@@ -296,8 +300,6 @@ sie beträgt im Regelfall bis höchstens sechs, in Ausnahmefällen bis höchsten
 12 Monatslöhne;
 3. * es sind insbesondere das wirtschaftliche Fortkommen, die Dienstzeit sowie die
 persönlichen Verhältnisse zu berücksichtigen;
-4. * als Bemessungsgrundlage gilt eine Monatsgrundbesoldung (1/12 des Jahreslohnes), bei wechselndem Beschäftigungsgrad ist der durchschnittliche Beschäftigungsgrad der letzten fünf Jahre massgeblich;
-5. * die Ausrichtung einer Abgangsentschädigung von mehr als sechs Monatslöhnen bedarf zusätzlich der Zustimmung des Regierungsrates;
 
 7
 
@@ -305,19 +307,23 @@ persönlichen Verhältnisse zu berücksichtigen;
 
 RSV VS
 
-6.
+4. *
 
+als Bemessungsgrundlage gilt eine Monatsgrundbesoldung (1/12 des Jahreslohnes), bei wechselndem Beschäftigungsgrad ist der durchschnittliche Beschäftigungsgrad der letzten fünf Jahre massgeblich;
+5. * die Ausrichtung einer Abgangsentschädigung von mehr als sechs Monatslöhnen bedarf zusätzlich der Zustimmung des Regierungsrates;
+6.
 Gesuche sind spätestens bis zur Beendigung des Dienstverhältnisses beim Departement einzureichen; eine spätere Gesuchstellung lässt den Anspruch verwirken.
-2bis Keine Abgangsentschädigung wird ausgerichtet, wenn eine zumutbare Anschlussbeschäftigung vorliegt oder seitens der Schulgemeinde eine andere zumutbare Stelle
-angeboten wurde. Die gesuchstellende Person kann aufgefordert werden, den Nachweis zu erbringen, dass sie sich intensiv um eine neue Stelle bemüht hat. *
+2bis Keine Abgangsentschädigung wird ausgerichtet, wenn eine zumutbare Anschlussbeschäftigung vorliegt oder seitens der Schulgemeinde eine andere zumutbare Stelle angeboten wurde. Die gesuchstellende Person kann aufgefordert werden,
+den Nachweis zu erbringen, dass sie sich intensiv um eine neue Stelle bemüht hat. *
 3 Bei einvernehmlicher Versetzung in den Ruhestand kann unter der Voraussetzung,
 dass die Lehrperson bei Beendigung des Arbeitsverhältnisses das 60. Altersjahr
-vollendet hat, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine Vorzusatzrente gewährt werden. Ausnahmsweise ist
-dies schon ab vollendetem 58. Altersjahr möglich. Der Regierungsrat regelt die Einzelheiten. *
+vollendet hat, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine Vorzusatzrente gewährt werden. Ausnahmsweise
+ist dies schon ab vollendetem 58. Altersjahr möglich. Der Regierungsrat regelt die
+Einzelheiten. *
 4 Bei einer Wiederanstellung im thurgauischen Schuldienst innerhalb zweier Jahre
-nach Auflösung des Arbeitsverhältnisses entscheidet das Departement auf Antrag der
-Schulgemeinde, welche die Abgangsentschädigung ausgerichtet hat, über die volle
-oder teilweise Rückerstattung der Entschädigung und die Verteilung zwischen
+nach Auflösung des Arbeitsverhältnisses entscheidet das Departement auf Antrag
+der Schulgemeinde, welche die Abgangsentschädigung ausgerichtet hat, über die
+volle oder teilweise Rückerstattung der Entschädigung und die Verteilung zwischen
 Kanton und Gemeinde.
 § 23
 Einvernehmliche Auflösung
@@ -331,8 +337,6 @@ Schutz der Persönlichkeit
 nimmt auf deren Gesundheit gebührend Rücksicht und fördert sie mit geeigneten
 betrieblichen Massnahmen. *
 2 Sie sorgt durch geeignete Massnahmen für den Schutz gegen psychische und physische Belästigungen, insbesondere gegen sexuelle Belästigung, Mobbing und Diskriminierung.
-3 Bei Verdacht auf Belästigungen, Mobbing oder Diskriminierung ist auf Hinweis
-der Betroffenen den Vorwürfen nachzugehen, und es sind die geeigneten Massnahmen in die Wege zu leiten. Der Kanton gewährt den Betroffenen Beratung und Unterstützung.
 
 8
 
@@ -340,10 +344,14 @@ RSV VS
 
 411.114
 
+Bei Verdacht auf Belästigungen, Mobbing oder Diskriminierung ist auf Hinweis
+der Betroffenen den Vorwürfen nachzugehen, und es sind die geeigneten Massnahmen in die Wege zu leiten. Der Kanton gewährt den Betroffenen Beratung und Un terstützung.
+3
+
 § 25
 Rechtliche Unterstützung
 1 Die Schulgemeinde unterstützt die Lehrperson, wenn diese im Zusammenhang mit
-der Erfüllung ihrer Aufgaben auf dem Rechtsweg belangt wird oder sich die Be schreitung des Rechtsweges als notwendig und angemessen erweist. *
+der Erfüllung ihrer Aufgaben auf dem Rechtsweg belangt wird oder sich die Beschreitung des Rechtsweges als notwendig und angemessen erweist. *
 2 Dieser Anspruch entfällt bei geringfügigen Übertretungen oder wenn die Lehrperson eine schwerwiegende und offenkundige Pflichtverletzung begangen hat. Sie
 kann entfallen, wenn die Schulgemeinde, der Kanton oder deren Vertreter Gegenpartei ist oder beiden Parteien Rechtsschutz zu gewähren wäre. *
 3 Ergibt sich ein schuldhaftes Verhalten der Lehrperson, kann eine Kostenrückerstattung angeordnet werden. *
@@ -351,7 +359,7 @@ kann entfallen, wenn die Schulgemeinde, der Kanton oder deren Vertreter Gegenpar
 Datenschutz
 1 Die Schulgemeinde darf Daten über eine Lehrperson bearbeiten, die für das
 Arbeitsverhältnis notwendig sind. Sie führt für jede Lehrperson Personalakten. Berichte über die Lehrperson bilden Bestandteil der Personalakten. *
-2 Die Lehrperson hat ein Recht auf Einsicht in die sie betreffenden Akten, auf Berichtigung oder Vernichtung unrichtiger Personaldaten, auf Anbringung eines Vermerkes, wenn weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen werden kann, und auf die Sperrung von Personendaten. *
+2 Die Lehrperson hat ein Recht auf Einsicht in die sie betreffenden Akten, auf Be richtigung oder Vernichtung unrichtiger Personaldaten, auf Anbringung eines Vermerkes, wenn weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen werden kann, und auf die Sperrung von Personendaten. *
 3 Die Einsicht kann verweigert oder eingeschränkt werden, wenn wichtige öffentliche Interessen oder offensichtlich schutzwürdige private Interessen Dritter es verlangen. Eine Verweigerung oder Einschränkung ist zu begründen.
 4 Im Übrigen gilt das kantonale Gesetz über den Datenschutz 1) und die zugehörige
 Verordnung2).
@@ -359,26 +367,28 @@ Verordnung2).
 Vorsorge für Alter, Invalidität und Tod
 1 Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod
 richtet sich nach dem Reglement der Pensionskasse3).
-§ 28
-Unfallversicherung
-1 Die Lehrpersonen sind gemäss den Bestimmungen des Bundesgesetzes über die
-Unfallversicherung4) gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert. *
-2 Für die Versicherung gegen Nichtberufsunfälle leisten sie den gleichen Prämienanteil wie das Staatspersonal.
+
 1)
 2)
 3)
-4)
 
-170.7
-170.71
-177.42
-SR 832.20
+RB 170.7
+RB 170.71
+RB 177.42
 
 9
 
 411.114
+§ 28
 
 RSV VS
+
+Unfallversicherung
+
+Die Lehrpersonen sind gemäss den Bestimmungen des Bundesgesetzes über die
+Unfallversicherung4) gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert. *
+2 Für die Versicherung gegen Nichtberufsunfälle leisten sie den gleichen Prämienanteil wie das Staatspersonal.
+1
 
 § 29 *
 Beratung
@@ -398,26 +408,30 @@ Bewilligung
 Unbezahlter Urlaub
 1 Unbezahlter Urlaub kann bis längstens 12 Monate bewilligt werden, wenn der ordentliche Schulbetrieb gewährleistet ist.
 2 Bei unbezahltem Urlaub leistet die Schulgemeinde ihren Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet sie bis längstens
-12 Monate, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
+12 Monate, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlen den Sparbeiträge können durch freiwillige Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
 § 33
 Bezahlter Urlaub
 1 Bezahlter Urlaub wird gewährt für Schulbesuche der Lehrpersonen und Urlaub aus
 persönlichen oder familiären Gründen, sofern die entsprechenden Voraussetzungen
 gegeben sind. *
-2 Für J+S-Aus- und Weiterbildungskurse, für die ein Anspruch auf Entschädigung
-aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub bis zu fünf Tagen pro
-Kalenderjahr gewährt.
-3 Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender
-Tätigkeiten und der entsprechenden Ausbildung kann zusätzlich bis zu fünf Tagen
-pro Kalenderjahr bezahlter Urlaub gewährt werden.
-4 Bezahlter Urlaub kann überdies gewährt werden für das Bildungssemester und allgemein, wo dies der Urlaubsgrund rechtfertigt, insbesondere bei im Interesse der
-Schulgemeinde liegender Weiterbildung. *
+
+4)
 
 10
+
+SR 832.20
 
 RSV VS
 
 411.114
+
+Für J+S-Aus- und Weiterbildungskurse, für die ein Anspruch auf Entschädigung
+aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub bis zu fünf Tagen pro
+Kalenderjahr gewährt.
+3 Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender Tätigkeiten und der entsprechenden Ausbildung kann zusätzlich bis zu fünf Tagen pro Kalenderjahr bezahlter Urlaub gewährt werden.
+4 Bezahlter Urlaub kann überdies gewährt werden für das Bildungssemester und allgemein, wo dies der Urlaubsgrund rechtfertigt, insbesondere bei im Interesse der
+Schulgemeinde liegender Weiterbildung. *
+2
 
 § 34 *
 Schulbesuch der Lehrpersonen
@@ -442,24 +456,26 @@ fördern.
 bis zum vollendeten 55. Altersjahr anzutreten. Es ist in der Regel zusammenhängend
 zu beziehen. In begründeten Fällen kann eine Aufteilung bewilligt werden. *
 3 § 49 Absätze 2 und 3 gelten sinngemäss.
-4 Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich
-über die Mindestanforderungen an das Bildungsprogramm, die Kostentragung unter
-den Schulen und das Verfahren. *
-§ 36
-Finanzierung und Rückzahlung
-1 Die Besoldung richtet sich nach dem durchschnittlichen Beschäftigungsgrad während der letzten zehn im Kanton Thurgau geleisteten Kalenderjahre vor dem Bil dungssemester. Die Spesen für das Bildungssemester trägt die Lehrperson. *
-2 Für die Rückzahlung gilt § 50 sinngemäss.
-§ 37
-Urlaub aus persönlichen und familiären Gründen
-1 Die Lehrperson verrichtet persönliche oder familiäre Angelegenheiten grundsätzlich ausserhalb der Unterrichtszeiten. *
+4 Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich über die Mindestanforderungen an das Bildungsprogramm, die Kostentragung
+unter den Schulen und das Verfahren. *
 
 11
 
 411.114
+§ 36
 
 RSV VS
 
-Muss Unterrichtszeit beansprucht werden, steht der Lehrperson unter Vorbehalt
+Finanzierung und Rückzahlung
+
+Die Besoldung richtet sich nach dem durchschnittlichen Beschäftigungsgrad während der letzten zehn im Kanton Thurgau geleisteten Kalenderjahre vor dem Bildungssemester. Die Spesen für das Bildungssemester trägt die Lehrperson. *
+2 Für die Rückzahlung gilt § 50 sinngemäss.
+1
+
+§ 37
+Urlaub aus persönlichen und familiären Gründen
+1 Die Lehrperson verrichtet persönliche oder familiäre Angelegenheiten grundsätzlich ausserhalb der Unterrichtszeiten. *
+2 Muss Unterrichtszeit beansprucht werden, steht der Lehrperson unter Vorbehalt
 weiterreichender Urlaube in besonderen Fällen für die nachstehend aufgeführten Ereignisse bezahlter Urlaub in folgendem Umfang zu: *
 1.
 Eigene Hochzeit
@@ -510,21 +526,15 @@ Eltern des Lebenspartners oder der -partnerin
 8.9.
 Schwiegertöchter und -söhne
 1 Tag
-8.10. Lebenspartnerin oder Lebenspartner des Sohnes oder der Tochter 1 Tag
+8.10. Lebenspartnerin oder Lebenspartner des Sohnes oder
+der Tochter
+1 Tag
 8.11. Grosseltern
 1 Tag
 8.12. Begräbnis eines Arbeitskollegen oder einer Arbeitskollegin
 ½ Tag
-3 Unter gleicher Voraussetzung und nämlichem Vorbehalt besteht für die Organisation der Pflege eines Kindes oder Stiefkindes und die Pflege während der Organisationsphase pro Ereignis ein Anspruch auf bis zu zwei Tage bezahlten Urlaub. Auf Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des Kindes vorzuweisen.
-4 Bei Vorliegen anderer Gründe, welche die Beanspruchung von Unterrichtszeit notwendig machen, können statt bezahltem Urlaub Lektionenverschiebungen oder unbezahlte Urlaube bewilligt werden.
-2
-
-§ 37a * Schwangerschafts- und Mutterschaftsurlaub
-1 Der Schwangerschaftsurlaub beginnt zwei Wochen vor dem ärztlich bestimmten
-Niederkunftstermin.
-2 Um Kurzeinsätze der Lehrerin oder einer Stellvertretung zu vermeiden, kann die
-Schulgemeinde im Einverständnis mit der Lehrerin den Beginn des Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende um höchstens
-zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin verschieben.
+3 Unter gleicher Voraussetzung und nämlichem Vorbehalt besteht für die Organisation der Pflege eines Kindes oder Stiefkindes und die Pflege während der Organisationsphase pro Ereignis ein Anspruch auf bis zu zwei Tage bezahlten Urlaub. Auf
+Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des Kindes vorzuweisen.
 
 12
 
@@ -532,52 +542,54 @@ RSV VS
 
 411.114
 
-Unterrichtsfreie Zeit, Ausfälle wegen Krankheit oder Unfall, Urlaube sowie Feierund Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
+Bei Vorliegen anderer Gründe, welche die Beanspruchung von Unterrichtszeit notwendig machen, können statt bezahltem Urlaub Lektionenverschiebungen oder unbezahlte Urlaube bewilligt werden.
+4
+
+§ 37a * Schwangerschafts- und Mutterschaftsurlaub
+1 Der Schwangerschaftsurlaub beginnt zwei Wochen vor dem ärztlich bestimmten
+Niederkunftstermin.
+2 Um Kurzeinsätze der Lehrerin oder einer Stellvertretung zu vermeiden, kann die
+Schulgemeinde im Einverständnis mit der Lehrerin den Beginn des Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende um höchstens
+zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin verschieben.
+3 Unterrichtsfreie Zeit, Ausfälle wegen Krankheit oder Unfall, Urlaube sowie Feierund Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
 4 Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub nach der Besoldungsverordnung des Grossen Rates1) und der Verordnung des Regierungsrates
 zur Besoldungsverordnung2).
-3
-
 § 38
 Altersentlastung
-1 Lehrpersonen, welche das 58. Altersjahr vollendet haben, werden auf Gesuch hin
-ab dem folgenden Semester um maximal drei Lektionen pro Woche ohne Besoldungsreduktion entlastet, höchstens jedoch bis zu einem Pensum von drei Lektionen
-unter dem für sie geltenden Pflichtpensum. *
-2 Das Departement erlässt Richtlinien zur Berechtigung bei vorgängiger Reduktion
-des Pensums aus gesundheitlichen Gründen, bei nachträglicher Reduktion des Pensums, bei Ausdehnung der Beschäftigung durch Pensenaufstockung und bei Übernahme von Sonderaufgaben, Zusatzlektionen und Nebenerwerben.
-3 Es beachtet folgende Vorgaben:
-1. * bei besoldungswirksamen Reduktionen aus gesundheitlichen Gründen nach
-vollendetem 54. Altersjahr verschiebt sich die Entlastungsgrenze auf sechs
-Lektionen unter das für die Lehrperson geltende Pflichtpensum;
-2.
-die nachträgliche Reduktion des Pensums führt zur gestaffelten Kürzung der
-Altersentlastung, eine Reduktion um mehr als zwei Drittel eines Vollpensums
-schliesst sie aus.
+1 Lehrpersonen, die das 59. Altersjahr vollendet haben, erhalten auf Gesuch hin ab
+dem folgenden Semester eine Altersentlastung ohne Besoldungsreduktion, sofern sie
+mit einem Pensum von mindestens 15 Lektionen unterrichten. Diese umfasst je nach
+Pensum bis zu drei Lektionen pro Woche. *
+2 Das Departement erlässt Richtlinien zur Festlegung des Anspruchs und zur Anrechnung verschiedener Tätigkeiten. *
+3 Ab Einräumung einer Altersentlastung dürfen Zusatzlektionen, die nicht kompensiert werden können, nicht mehr erteilt werden. *
+1. * …
+2. * …
 § 39
 Arbeitszeugnis
 1 Jede Lehrperson hat Anspruch auf Ausstellung eines Arbeitszeugnisses, das sich
-über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr Verhalten ausspricht. *
+über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr
+Verhalten ausspricht. *
 2 Auf ihr besonderes Verlangen hat sich das Zeugnis auf Angaben über Art und Dauer des Arbeitsverhältnisses zu beschränken.
-§ 40
-Information
-1 Der Kanton informiert die Lehrerschaft in geeigneter Form, in der Regel im Voraus
-durch Veröffentlichung im Schulblatt, über grundlegende Veränderungen, Entscheide
-und Massnahmen im Bereich des Personalrechts, die sich auf grosse Teile von ihr
-oder ihre Gesamtheit auswirken.
-
 1)
 2)
 
-177.22
-177.223
+RB 177.22
+RB 177.223
 
 13
 
 411.114
+§ 40
 
 RSV VS
 
-Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
-2
+Information
+
+Der Kanton informiert die Lehrerschaft in geeigneter Form, in der Regel im Voraus
+durch Veröffentlichung im Schulblatt, über grundlegende Veränderungen, Entscheide und Massnahmen im Bereich des Personalrechts, die sich auf grosse Teile von ihr
+oder ihre Gesamtheit auswirken.
+2 Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
+1
 
 § 41
 Mitwirkung
@@ -598,29 +610,29 @@ Rates über die Besoldung der Lehrpersonen 1) und dem Anhang. Der Anhang untersc
 Heilpädagogik. Als Stufenlehrdiplom gilt ein ordentlicher, EDK-anerkannter Abschluss für die Vorschulstufe, Primarstufe, Sekundarstufe I oder II. Als Stufenlehrdiplom gilt auch das Lehrdiplom Textilarbeit/Werken oder Hauswirtschaft. Als Fachlehrdiplom gilt ein Lehrdiplom in einem Fach. Für Personen mit nicht aufgeführten
 Abschlüssen sowie für Personen in Ausbildung zu EDK-anerkannten Stufendiplomen regelt das Departement die Besoldung durch Richtlinie. *
 2 Lehrpersonen mit Abschlüssen, welche zum Unterricht auf einer höheren Stufe berechtigen, werden nach der für den Einsatzbereich erforderlichen Ausbildung eingereiht. *
-2bis Personen mit altrechtlichen Lehrdiplomen, die eine anerkannte Lehrbefähigung in
-einem zusätzlichen Unterrichtsfach erwerben, werden für den Unterricht im neuen
-Fach gemäss ihrem ursprünglichen Lehrdiplom eingereiht, vorbehältlich einer besonderen Regelung im Anhang. Als anerkannt gelten Facherweiterungen, die der
-Ausbildung zum regulären Stufendiplom entsprechen und die Zulassungsvoraussetzungen der EDK erfüllen, sowie altrechtliche Nachqualifikationen mit Lehrberechtigung im Fach Englisch Sekundarstufe I des Kantons Thurgau. *
 
 1)
 
 14
 
-177.250
+RB 177.250
 
 RSV VS
 
 411.114
 
-Personen, welche auf der Sekundarstufe I ohne anerkanntes Lehrdiplom unterrichten und für das unterrichtete Fach über einen anerkannten Ausbildungsabschluss auf
+Personen mit altrechtlichen Lehrdiplomen, die eine anerkannte Lehrbefähigung in
+einem zusätzlichen Unterrichtsfach erwerben, werden für den Unterricht im neuen
+Fach gemäss ihrem ursprünglichen Lehrdiplom eingereiht, vorbehältlich einer besonderen Regelung im Anhang. Als anerkannt gelten Facherweiterungen, die der
+Ausbildung zum regulären Stufendiplom entsprechen und die Zulassungsvoraussetzungen der EDK erfüllen, sowie altrechtliche Nachqualifikationen mit Lehrberechtigung im Fach Englisch Sekundarstufe I des Kantons Thurgau. *
+3 Personen, welche auf der Sekundarstufe I ohne anerkanntes Lehrdiplom unterrichten und für das unterrichtete Fach über einen anerkannten Ausbildungsabschluss auf
 Tertiärstufe verfügen, werden für dieses Fach in das Lohnband 4 eingereiht. *
 4 Lehrpersonen, welche auf der Sekundarstufe I mit einem tieferen, stufenfremden
 anerkannten Lehrdiplom unterrichten und für das unterrichtete Fach über einen anerkannten Master verfügen, werden für dieses Fach in das Lohnband 5 eingereiht. *
 5 Für alle übrigen Personen ohne anerkanntes Lehrdiplom beträgt die Entschädigung
 jeweils 85 % von Lohnband 2 bei Unterricht auf Kindergartenstufe, Basisstufe und
 Primarstufe und von Lohnband 3 bei Unterricht auf Sekundarstufe I. *
-3
+2bis
 
 § 43 *
 Einstufung
@@ -635,13 +647,7 @@ Anstellungsverhältnisses behandelt. *
 Stütz- und Förderlehrpersonen sowie bei Personen, welche ihre eigenen Kinder
 betreuen, geschieht pro Kalenderjahr die Anrechnung zur Hälfte. Befristete Anstellungsverhältnisse von mindestens zwei Jahren im thurgauischen Schuldienst oder bei
 demselben ausserkantonalen Arbeitgeber werden analog eines unbefristeten Anstellungsverhältnisses behandelt. *
-4 Personen nach Absatz 2 mit befristeten Anstellungen erhalten die volle Anrechnung
-pro 400 erteilte Lektionen, bei Personen nach Absatz 3 die hälftige Anrechnung pro
-600 Arbeitsstunden. *
-5 Verschiedene Berufserfahrungen nach den Absätzen 2, 3 und 4 können nicht kumuliert werden, es gilt jeweils die höhere Anrechnung. Tätigkeiten während einer Erstausbildung werden nicht angerechnet. *
-§ 43a * Verfahren
-1 Einreihung und Einstufung erfolgen auf Anstellungsbeginn auf Grundlage der von
-der Schulgemeinde eingereichten Unterlagen.
+4 Personen nach Absatz 2 mit befristeten Anstellungen erhalten die volle Anrechnung pro 400 erteilte Lektionen, bei Personen nach Absatz 3 die hälftige Anrechnung pro 600 Arbeitsstunden. *
 
 15
 
@@ -649,12 +655,17 @@ der Schulgemeinde eingereichten Unterlagen.
 
 RSV VS
 
-Bei Erwerb eines Abschlusses erfolgt eine mögliche Anpassung der Einreihung und
-Einstufung im Folgemonat der Ausstellung des Diploms.
+Verschiedene Berufserfahrungen nach den Absätzen 2, 3 und 4 können nicht kumuliert werden, es gilt jeweils die höhere Anrechnung. Tätigkeiten während einer
+Erstausbildung werden nicht angerechnet. *
+5
+
+§ 43a * Verfahren
+1 Einreihung und Einstufung erfolgen auf Anstellungsbeginn auf Grundlage der von
+der Schulgemeinde eingereichten Unterlagen.
+2 Bei Erwerb eines Abschlusses erfolgt eine mögliche Anpassung der Einreihung
+und Einstufung im Folgemonat der Ausstellung des Diploms.
 3 Nachträglich eingereichte Unterlagen berechtigen zu einer neuen Einreihung und
 Einstufung ab dem Folgemonat der Einreichung.
-2
-
 § 44
 Bedeutung der Grundbesoldung
 1 Die Grundbesoldung deckt die Unterrichtstätigkeit im Rahmen des Pflichtpensums
@@ -677,18 +688,19 @@ Beginn und Ende des Besoldungsanspruchs
 2 Der Besoldungsanspruch einer Lehrperson endet am 31. Januar, wenn sie die Stelle
 auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die Stelle auf Ende des
 Frühlingssemesters verlässt. *
-3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst sich
-der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten
-beziehungsweise noch zu erteilenden Unterrichtswochen. Eine Unterrichtswoche
-entspricht dem Jahreslohn dividiert durch 39.2. *
-4 Für unbezahlte Urlaube sowie für Pensenwechsel während des Semesters gilt die
-Regelung gemäss Absatz 3 analog. Bei unbezahlten Urlauben bis und mit acht Unterrichtswochen erfolgt der Abzug nur zu 85 %. *
 
 16
 
 RSV VS
 
 411.114
+
+Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst
+sich der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten beziehungsweise noch zu erteilenden Unterrichtswochen. Eine Unterrichtswoche
+entspricht dem Jahreslohn dividiert durch 39.2. *
+4 Für unbezahlte Urlaube sowie für Pensenwechsel während des Semesters gilt die
+Regelung gemäss Absatz 3 analog. Bei unbezahlten Urlauben bis und mit acht Unterrichtswochen erfolgt der Abzug nur zu 85 %. *
+3
 
 § 46a * Grundlagen flexibles Besoldungssystem
 1 Die Lohnbänder werden in vier Abschnitte geteilt:
@@ -701,7 +713,7 @@ Dritter Abschnitt: Lohnposition 09 bis 18;
 4.
 Vierter Abschnitt: Lohnposition 19 und höher.
 2 Mitarbeiterbeurteilungen erfolgen gemäss § 8 der Verordnung des Regierungsrates
-über die Volksschule 1). Eine Mitarbeiterbeurteilung ist in jedem Fall in der letzten
+über die Volksschule1). Eine Mitarbeiterbeurteilung ist in jedem Fall in der letzten
 Lohnposition des ersten, zweiten und dritten Abschnitts durchzuführen. *
 3 Es gibt zwei Beurteilungsstufen:
 1.
@@ -721,26 +733,29 @@ bleibt der Anstieg auf die übernächste Lohnposition ausgesetzt. *
 4 Nach erfolglos durchgeführten Massnahmen zur Verbesserung der Leistung und
 des Verhaltens kann auch innerhalb eines Abschnittes der Anstieg in die nächste
 Lohnposition ausgesetzt werden.
-§ 46c *
-Anhörungsverfahren
-1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen beim
-Departement das Gespräch mit einem Ausschuss verlangen, der sich aus je zwei Vertretern des Verbandes Bildung Thurgau und des Verbandes Thurgauer Schulgemeinden (VTGS) zusammensetzt. Der Ausschuss wird vom Departement für jedes Verfahren neu ernannt. *
 
 1)
 
-411.111
+RB 411.111
 
 17
 
 411.114
+§ 46c *
 
 RSV VS
 
-Der Ausschuss prüft das eingereichte Begehren. Er kann die Lehrperson, die für die
+Anhörungsverfahren
+
+Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen beim
+Departement das Gespräch mit einem Ausschuss verlangen, der sich aus je zwei
+Vertretern des Verbandes Bildung Thurgau und des Verbandes Thurgauer Schulgemeinden (VTGS) zusammensetzt. Der Ausschuss wird vom Departement für jedes
+Verfahren neu ernannt. *
+2 Der Ausschuss prüft das eingereichte Begehren. Er kann die Lehrperson, die für die
 Personalführung zuständige Person oder ausnahmsweise aussenstehende Fachpersonen anhören.
 3 Er erlässt eine schriftliche Empfehlung zu Handen der Schulbehörde, die auch der
 Lehrperson mitgeteilt wird. Die Schulbehörde entscheidet abschliessend. *
-2
+1
 
 § 47
 Spesen
@@ -763,22 +778,24 @@ ab Fr. 30 001.– drei Schuljahre. *
 2 Bei einer Änderung des Beschäftigungsgrades wird die Pflichtzeit bis auf maximal
 vier Schuljahre proportional verlängert, wobei der Schuldienst für angebrochene Semester vollständig zu leisten ist.
 3 Unbezahlte Urlaube von über 30 Tagen führen zu einer Verlängerung der Pflichtzeit bis auf maximal vier Schuljahre, wobei der Schuldienst für angebrochene Semester vollständig zu leisten ist. *
-§ 50
-Rückzahlung der Beiträge
-1 Bei Nichtantritt oder Abbruch der Weiterbildung sind die aufgelaufenen Beiträge
-zurückzuzahlen.
-2 Bei Auflösung des Dienstverhältnisses vor Ablauf der Weiterbildung sind die Beiträge vollständig zurückzuzahlen, danach bei Bestehen einer Pflichtzeit anteilsmässig für die nicht geleistete Zeit. *
 
 18
 
-RSV VS
-
 411.114
 
-Das Departement befindet über die Verteilung zwischen Kanton und Gemeinde und
-kann aus wichtigen Gründen, namentlich wenn das Arbeitsverhältnis aufgrund
+RSV VS
+
+§ 50
+
+Rückzahlung der Beiträge
+
+Bei Nichtantritt oder Abbruch der Weiterbildung sind die aufgelaufenen Beiträge
+zurückzuzahlen.
+2 Bei Auflösung des Dienstverhältnisses vor Ablauf der Weiterbildung sind die Beiträge vollständig zurückzuzahlen, danach bei Bestehen einer Pflichtzeit anteilsmässig für die nicht geleistete Zeit. *
+3 Das Departement befindet über die Verteilung zwischen Kanton und Gemeinde
+und kann aus wichtigen Gründen, namentlich wenn das Arbeitsverhältnis aufgrund
 betrieblicher Gründe aufgelöst wurde, den Rückzahlungsbetrag kürzen oder erlassen.
-3
+1
 
 6. Pflichten der Lehrpersonen *
 § 51
@@ -812,8 +829,6 @@ Pflichtlektionenzahl
 2. * für Lehrpersonen des Kindergartens, der Basisstufe, der Primarstufe und der
 Sonderklasse Primarstufe: 30 Lektionen zu 45 Minuten;
 3. * …
-4. * für Schulische Heilpädagogen und Heilpädagoginnen: 30 Lektionen zu 45 Minuten.
-2 Lehrpersonen mit Klassenlehrerfunktion wird eine Lektion an das Pensum angerechnet. *
 
 19
 
@@ -821,6 +836,10 @@ Sonderklasse Primarstufe: 30 Lektionen zu 45 Minuten;
 
 RSV VS
 
+4. *
+
+für Schulische Heilpädagogen und Heilpädagoginnen: 30 Lektionen zu 45 Minuten.
+2 Lehrpersonen mit Klassenlehrerfunktion wird eine Lektion an das Pensum angerechnet. *
 § 53
 Festlegung Unterrichtszeiten und Pensen
 1 Die Festlegung der Unterrichtszeiten und des Beschäftigungsgrades bei Lehrpersonen mit variablem Beschäftigungsgrad erfolgen durch einfache arbeitsrechtliche
@@ -842,19 +861,21 @@ vorübergehend von der Arbeitsleistung freigestellt werden. *
 3 Ohne anderslautende Vereinbarung werden die Einkünfte aus einer anderen Erwerbstätigkeit während der Freistellung an den Lohn angerechnet.
 4 Bei Antritt einer neuen Stelle während laufender Kündigungsfrist ist die Auflösung
 des Arbeitsverhältnisses nachträglich so festzusetzen, dass nicht zwei Arbeitsverhältnisse gleichzeitig bestehen.
-§ 56
-Weiterbildung
-1 Die Lehrperson ist verpflichtet, sich entsprechend den Bedürfnissen des Unterrichts
-und den Anforderungen des Berufsauftrages weiterzubilden. *
 
 20
 
-RSV VS
-
 411.114
 
-Die Weiterbildung findet in der unterrichtsfreien Zeit statt. Das Amt kann Ausnahmen bewilligen.
-2
+RSV VS
+
+§ 56
+
+Weiterbildung
+
+Die Lehrperson ist verpflichtet, sich entsprechend den Bedürfnissen des Unterrichts
+und den Anforderungen des Berufsauftrages weiterzubilden. *
+2 Die Weiterbildung findet in der unterrichtsfreien Zeit statt. Das Amt kann Ausnahmen bewilligen.
+1
 
 § 57
 Nebenbeschäftigung, öffentliche Ämter
@@ -881,14 +902,16 @@ Berufsgeheimnis
 1 Die Lehrperson ist zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten
 sind. *
 2 Die Pflicht zur Verschwiegenheit bleibt auch nach Beendigung des Arbeitsverhältnisses bestehen.
-3 Die Einsichtnahme in amtliche Akten, deren Weitergabe oder die Weiterleitung geheim zu haltender Informationen ist nur gestattet, soweit es der Geschäftsgang be dingt oder ein Gesetz dazu ermächtigt und im Falle der Weitergabe als Partei, Zeuge
-oder Zeugin, gerichtliche Sachverständige oder Auskunftsperson, soweit die Anstellungsinstanz dazu ermächtigt hat.
 
 21
 
 411.114
 
 RSV VS
+
+Die Einsichtnahme in amtliche Akten, deren Weitergabe oder die Weiterleitung geheim zu haltender Informationen ist nur gestattet, soweit es der Geschäftsgang be dingt oder ein Gesetz dazu ermächtigt und im Falle der Weitergabe als Partei, Zeuge
+oder Zeugin, gerichtliche Sachverständige oder Auskunftsperson, soweit die Anstellungsinstanz dazu ermächtigt hat.
+3
 
 § 60
 Geschenkannahmeverbot
@@ -909,26 +932,27 @@ Schulgemeinde das alleinige Recht auf entgeltliche Verwertung sowie ein Gebrauch
 Kopien erstellen.
 § 63
 Verantwortlichkeit
-1 Die vermögens- und strafrechtliche Verantwortlichkeit richtet sich nach dem Gesetz über die Verantwortlichkeit 1).
+1 Die vermögens- und strafrechtliche Verantwortlichkeit richtet sich nach dem Gesetz über die Verantwortlichkeit1).
 
 7. Übergangs- und Schlussbestimmungen
 § 64 *
-Übergangsrecht2)
-1 Lehrpersonen, welche im ersten Semester des Schuljahres 2018/19 das 58. Altersjahr vollenden, haben bis zum 31. Januar 2020 Anspruch auf Altersentlastung gemäss bisheriger Regelung. *
-2 Der Besitzstand gemäss Absatz 1 gilt nur bei unverändertem Beschäftigungsgrad
-und ununterbrochener Anstellung im Thurgauer Schuldienst. *
-
+Übergangsrecht
+1 Lehrpersonen, die im ersten Semester des Schuljahres 2018/19 das 58. Altersjahr
+vollenden, haben bis zum 31. Januar 2020 Anspruch auf Altersentlastung gemäss
+bisheriger Regelung. *
 1)
-2)
 
 22
 
-170.3
-Betrifft Revision von § 38, Inkraftsetzung per 1. August 2019.
+RB 170.3
 
 411.114
 
 RSV VS
+
+Der Besitzstand gemäss Absatz 1 gilt nur bei unverändertem Beschäftigungsgrad
+und ununterbrochener Anstellung im Thurgauer Schuldienst. *
+2
 
 § 65 *
 Übergangsbestimmung Einreihung, Einstufung und Pflichtlektionenzahl
@@ -961,14 +985,20 @@ und Hauswirtschaft gemäss § 52 gilt ab 1. August 2015. *
 …
 
 § 67
-Inkraftsetzung
-1 Diese Verordnung tritt auf den 1. August 2005 in Kraft.
+
+…
 
 1)
 
-177.250
+RB 177.250
 
 23
+
+411.114
+
+24
+
+RSV VS
 
 411.114
 
@@ -1019,8 +1049,7 @@ Erlasstitel
 § 16 Abs. 4
 § 17 Abs. 2, 5.
 § 18 Abs. 1
-
-24
+§ 18 Abs. 1
 
 Beschluss
 25.01.2005
@@ -1066,6 +1095,7 @@ Beschluss
 01.11.2011
 01.11.2011
 16.09.2014
+03.10.2017
 
 Inkrafttreten
 01.08.2005
@@ -1111,6 +1141,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2015
+01.01.2018
 
 Änderung
 Erstfassung
@@ -1155,6 +1186,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 Amtsblatt
@@ -1201,13 +1233,12 @@ ABl. 5/2005
 44/2011
 44/2011
 38/2014
+40/2017
+
+25
 
 411.114
-
-RSV VS
-
 Element
-§ 18 Abs. 1
 § 21 Abs. 1
 § 21 Abs. 3
 § 22
@@ -1250,11 +1281,16 @@ Titel 4.
 § 37 Abs. 2, 3.
 § 37a
 § 38 Abs. 1
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 3
 § 38 Abs. 3, 1.
-§ 39 Abs. 1
+
+26
+
+RSV VS
 
 Beschluss
-03.10.2017
 17.11.2009
 16.01.2006
 28.11.2017
@@ -1297,11 +1333,12 @@ Beschluss
 25.09.2018
 28.06.2005
 17.11.2009
-17.11.2009
+03.10.2017
+03.10.2017
+03.10.2017
 17.11.2009
 
 Inkrafttreten
-01.01.2018
 21.11.2009
 01.01.2006
 01.01.2018
@@ -1344,13 +1381,14 @@ Inkrafttreten
 01.01.2019
 01.07.2005
 21.11.2009
-21.11.2009
+01.08.2019
+01.08.2019
+01.08.2019
 21.11.2009
 
 Änderung
 geändert
 geändert
-geändert
 Titel geändert
 geändert
 geändert
@@ -1390,12 +1428,13 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 
 Amtsblatt
-40/2017
 47/2009
 3/2006
 48/2017
@@ -1438,13 +1477,19 @@ Amtsblatt
 39/2018
 26/2005
 47/2009
+40/2017
+40/2017
+40/2017
 47/2009
-47/2009
-
-25
 
 411.114
+
+RSV VS
+
 Element
+§ 38 Abs. 3, 1.
+§ 38 Abs. 3, 2.
+§ 39 Abs. 1
 § 41 Abs. 1
 § 41 Abs. 1
 § 41 Abs. 1
@@ -1488,14 +1533,11 @@ Element
 § 48 Abs. 3
 § 49 Abs. 1
 § 49 Abs. 3
-§ 50 Abs. 2
-Titel 6.
-
-26
-
-RSV VS
 
 Beschluss
+03.10.2017
+03.10.2017
+17.11.2009
 16.05.2006
 01.11.2011
 03.10.2017
@@ -1539,10 +1581,11 @@ Beschluss
 03.10.2017
 17.11.2009
 27.11.2007
-16.01.2006
-17.11.2009
 
 Inkrafttreten
+01.08.2019
+01.08.2019
+21.11.2009
 01.08.2006
 01.01.2012
 01.01.2018
@@ -1586,10 +1629,11 @@ Inkrafttreten
 01.01.2018
 21.11.2009
 01.01.2008
-01.01.2006
-21.11.2009
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1633,10 +1677,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 Amtsblatt
+40/2017
+40/2017
+47/2009
 22/2006
 44/2011
 40/2017
@@ -1680,14 +1725,13 @@ Amtsblatt
 40/2017
 47/2009
 48/2007
-3/2006
-47/2009
+
+27
 
 411.114
-
-RSV VS
-
 Element
+§ 50 Abs. 2
+Titel 6.
 § 51 Abs. 1
 § 51 Abs. 2, 6.
 § 51 Abs. 2, 8.
@@ -1732,9 +1776,14 @@ Element
 § 66a
 § 66a
 § 66b
-§ 66b
+
+28
+
+RSV VS
 
 Beschluss
+16.01.2006
+17.11.2009
 17.11.2009
 01.11.2011
 17.11.2009
@@ -1779,9 +1828,10 @@ Beschluss
 17.11.2009
 03.10.2017
 29.05.2007
-01.11.2011
 
 Inkrafttreten
+01.01.2006
+21.11.2009
 21.11.2009
 01.01.2012
 21.11.2009
@@ -1826,9 +1876,10 @@ Inkrafttreten
 21.11.2009
 01.01.2018
 02.06.2007
-01.01.2012
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1873,9 +1924,10 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
-geändert
 
 Amtsblatt
+3/2006
+47/2009
 47/2009
 44/2011
 47/2009
@@ -1920,9 +1972,6 @@ Amtsblatt
 47/2009
 40/2017
 22/2007
-44/2011
-
-27
 
 411.114
 
@@ -1930,13 +1979,16 @@ RSV VS
 
 Element
 § 66b
+§ 66b
 Anhang 1
 
 Beschluss
+01.11.2011
 16.09.2014
 28.05.2013
 
 Inkrafttreten
+01.01.2012
 01.01.2015
 01.01.2014
 
@@ -1952,9 +2004,8 @@ Anhang 1
 
 01.01.2017
 
-28
-
 Änderung
+geändert
 aufgehoben
 Name und Inhalt
 geändert
@@ -1963,10 +2014,13 @@ geändert
 Inhalt geändert
 
 Amtsblatt
+44/2011
 38/2014
 22/2013
 38/2014
 33/2016
+
+29
 
 411.114
 Anhang1)
