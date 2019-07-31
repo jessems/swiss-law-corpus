@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/79254/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/79256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Promotion und Entlassung für die
 Maturitätsschulen des Kantons
 Solothurn* (Promotionsreglement
 Maturitätsschulen)
-Vom 30. März 1998 (Stand 1. August 2017)
+Vom 30. März 1998 (Stand 1. August 2019)
 
 Das Erziehungs-Departement1) des Kantons Solothurn
 gestützt auf § 12 Absatz 1 des Gesetzes über die Kantonsschule Solothurn
@@ -37,6 +37,7 @@ Das Reglement gilt für die Maturitätsschulen in Olten und Solothurn.
 Rechtsmittel
 Gegen Verfügungen auf Grund dieses Reglementes kann innert 10 Tagen
 beim Departement für Bildung und Kultur Beschwerde eingereicht werden.
+
 1
 
 2. Aufnahme und Wechsel einzelner Fächer*
@@ -106,6 +107,7 @@ werden definitiv aufgenommen, wenn sie am Ende des ersten Semesters
 die Bedingungen nach § 29 erfüllen. Erfüllen sie diese nicht, entscheidet
 die Klassenkonferenz, ob sie die Maturitätsschule verlassen müssen oder
 ob sie in eine untere Klasse zurückversetzt werden.*
+
 1
 
 § 10
@@ -254,48 +256,46 @@ Zeugnisse werden im ersten und zweiten Jahr des Ausbildungsganges am
 Ende jeden Semesters, im dritten und vierten Jahr am Ende des Schuljahres
 erteilt.
 § 22bis* Zeugnistermine Sonderklassen
-1
 Zeugnisse werden im ersten und zweiten Jahr des Ausbildungsgangs am
 Ende jeden Semesters, im dritten, vierten und fünften Jahr am Ende des
 Schuljahrs erteilt.
+
+1
+
 § 23
 Zwischenberichte während des Semesters
 Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
 Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, von unmündigen Schülern
-und Schülerinnen auch deren Erziehungsberechtigte, wie folgt schriftlich
-benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten und vierten Jahr nach dem 1. Semester.
-
+und Schülerinnen auch deren Erziehungsberechtigte, wie folgt von der
+Klassenlehrperson benachrichtigt: Im ersten und zweiten Jahr nach der
+1. Hälfte des Semesters, im dritten und vierten Jahr nach dem 1. Semester.*
 1
 
 § 23bis* Zwischenberichte während des Semesters Sonderklassen
+1
 Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
 Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, bei unmündigen Schülern
-und Schülerinnen auch deren Erziehungsberechtigte, wie folgt schriftlich
-benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten, vierten und fünften Jahr nach dem 1. Semester.
-
-1
-
+und Schülerinnen auch deren Erziehungsberechtigte, wie folgt von der
+Klassenlehrperson benachrichtigt: Im ersten und zweiten Jahr nach der
+1. Hälfte des Semesters, im dritten, vierten und fünften Jahr nach dem
+1. Semester.*
 § 24
 Beurteilung der Leistung
+1
 Für die Zeugnisnoten und Zwischenberichte können grössere und kleinere Arbeiten bewertet werden. Es können schriftliche und mündliche Leistungen berücksichtigt werden. Die Schüler und Schülerinnen werden vorgängig über die Art und Weise, wie ihre Leistungen bewertet und gewichtet werden, informiert.
 2
-Werden Semesterzeugnisse erteilt, so sind mindestens so viele Bewertungen (Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen) vorzunehmen, wie das Fach Wochenstunden zählt. Mindestens die
-Hälfte der Bewertungen hat sich auf Klausuren zu stützen.
+Für die Zeugnisse sind mindestens so viele Bewertungen (schriftliche Prüfungen, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen) vorzunehmen, wie das Fach Wochenstunden zählt. Mindestens die Hälfte der
+Bewertungen hat sich auf schriftliche Prüfungen zu stützen.*
 3
-Werden Jahreszeugnisse erteilt, so sind mindestens zwei Bewertungen
-mehr vorzunehmen, als das Fach Wochenstunden zählt. Die minimale Zahl
-der Klausuren entspricht dabei der Anzahl Wochenstunden des entsprechenden Faches.
+…*
 4
 Noten für Leistungen, die nach der Notenabgabe am Ende des ersten
 Semesters eines Schuljahres erteilt werden, zählen für die nächste Zeugnisperiode.
-1
-
 § 25
 Gruppenarbeiten
+1
 Beabsichtigt eine einzelne Lehrkraft oder eine Gruppe von Lehrkräften,
 für eine Gruppenarbeit Noten zu erteilen, so müssen die Beurteilungskriterien bei der Auftragserteilung festgelegt werden. Insbesondere muss festgelegt werden, wie die Anteile der einzelnen Teilnehmer und Teilnehmerinnen bewertet werden.
-
-1
 
 5
 
@@ -328,8 +328,8 @@ h)
 Geschichte;
 i)
 Geographie;
-j)
-Einführung in Wirtschaft und Recht;
+j)*
+Wirtschaft und Recht;
 k)
 Musik;
 l)
@@ -338,8 +338,10 @@ m)
 Schwerpunktfach;
 n)
 Sport;
-o)
-Religion / Ethik.
+o)*
+Religion / Ethik;
+p)*
+Informatik.
 2
 Für Schüler oder Schülerinnen ohne Französischkenntnisse trifft der Rektor oder die Rektorin eine Sonderregelung.*
 3
@@ -353,7 +355,6 @@ Maturitäts-Anerkennungsverordnung MAV werden vorbehalten.*
 
 § 28
 Promotionstermine
-1
 Es gelten folgende Promotionstermine:
 a)
 1. Jahr: Ende des 1. und 2. Semesters;
@@ -361,6 +362,9 @@ b)
 2. Jahr: Ende des 1. und 2. Semesters;
 c)
 3. Jahr: Ende des Schuljahres.
+
+1
+
 § 28bis* Promotionstermine Sonderklassen
 1
 Es gelten folgende Promotionstermine:
@@ -370,8 +374,6 @@ b)
 2. Jahr: Ende des 1. und 2. Semesters;
 c)
 3. Jahr: Ende des Schuljahrs;
-d)
-4. Jahr: Ende des Schuljahrs.
 1)
 
 6
@@ -379,9 +381,12 @@ d)
 Die Aufzählung wurde gemäss RRB Nr. 2010/980 vom 1. Juni 2010 angepasst.
 
 414.441.5
+d)
+
+4. Jahr: Ende des Schuljahrs.
+
 § 29
 Promotionsbedingungen
-1
 Für die Promotion müssen die Noten in den Promotionsfächern nach § 27
 folgenden Bedingungen genügen:
 a)
@@ -393,20 +398,22 @@ Die Summe der 5 tiefsten Noten muss mindestens 19 Punkte ergeben.
 c)
 Die Summe aller Abweichungen von 4 nach unten darf höchstens 2,5
 Punkte betragen.
+
+1
+
 § 30
 Definitive Beförderung
 1
 Schüler und Schülerinnen, die beim Zeugnistermin die Promotionsbedingungen erfüllen, werden definitiv befördert. Zeugnisvermerk: definitiv.
 § 31
 Versetzung ins Provisorium und Zurückversetzung
-1
 Schüler und Schülerinnen im Definitivum, die beim Zeugnistermin die
 Promotionsbedingungen nicht erfüllen, werden ins Provisorium versetzt.
 Zeugnisvermerk: provisorisch.
 2
-Schüler und Schülerinnen im Provisorium müssen beim nächsten und
-beim übernächsten Zeugnistermin die Promotionsbedingungen erfüllen,
-andernfalls müssen sie repetieren. Zeugnisvermerk: zurückversetzt.
+Schüler und Schülerinnen im Provisorium müssen beim nächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls müssen sie repetieren. Zeugnisvermerk: zurückversetzt.*
+1
+
 § 32
 Regelung für das Ende des 2. und 3. Schuljahres
 1
@@ -421,8 +428,9 @@ Schüler oder Schülerinnen die Promotionsbedingungen erfüllen, andernfalls mü
 § 33
 Repetenten und Repetentinnen
 1
-Repetenten oder Repetentinnen müssen beim nächsten und beim übernächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls
-müssen sie die Schule verlassen. Zeugnisvermerk: tritt aus.
+Repetenten oder Repetentinnen müssen beim nächsten Zeugnistermin
+die Promotionsbedingungen erfüllen, andernfalls müssen sie die Schule
+verlassen. Zeugnisvermerk: tritt aus.*
 2
 Es ist nur eine Repetition zulässig.
 3
@@ -435,7 +443,6 @@ Ist eine Repetition in einem fünfjährigen Maturitätslehrgang der Sonderklasse
 Härtefälle
 Die Klassenkonferenz kann in Härtefällen zugunsten des Schülers oder
 der Schülerin von den Regelungen in den §§ 29 - 33 abweichen.
-
 1
 
 7
@@ -581,8 +588,8 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
-01.08.2012
 01.08.2013
+01.08.2012
 01.08.2012
 01.08.2012
 01.08.2012
@@ -687,8 +694,8 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 Sachüberschrift
@@ -802,6 +809,15 @@ Titel 2.
 23.05.2017
 23.05.2017
 23.05.2017
+10.12.2018
+10.12.2018
+10.12.2018
+10.12.2018
+10.12.2018
+10.12.2018
+10.12.2018
+10.12.2018
+10.12.2018
 
 01.08.2013
 01.08.2013
@@ -826,6 +842,15 @@ Titel 2.
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 § 20 Abs. 1
 § 20 Abs. 2
@@ -850,6 +875,15 @@ Titel 2.
 § 15 Abs. 1, b)
 § 15 Abs. 2
 § 17
+§ 23 Abs. 1
+§ 23bis Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 27 Abs. 1, j)
+§ 27 Abs. 1, o)
+§ 27 Abs. 1, p)
+§ 31 Abs. 2
+§ 33 Abs. 1
 
 10
 
@@ -896,6 +930,15 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 2012, 33
@@ -937,6 +980,15 @@ GS 2017, 28
 GS 2017, 28
 GS 2017, 28
 GS 2017, 28
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
 
 414.441.5
 * Änderungstabelle - Nach Artikel
@@ -1244,15 +1296,24 @@ Inkrafttreten
 § 20 Abs. 2bis
 § 20 Abs. 3
 § 22bis
+§ 23 Abs. 1
 § 23bis
+§ 23bis Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
 § 27 Abs. 1
 § 27 Abs. 1
+§ 27 Abs. 1, j)
+§ 27 Abs. 1, o)
+§ 27 Abs. 1, p)
 § 27 Abs. 2
 § 27 Abs. 3
 § 27 Abs. 4
 § 28bis
 § 29 Abs. 1, b)
+§ 31 Abs. 2
 § 32bis
+§ 33 Abs. 1
 § 33 Abs. 3
 § 33 Abs. 4
 § 37
@@ -1269,15 +1330,24 @@ Inkrafttreten
 01.07.2013
 21.05.2012
 31.05.2006
+10.12.2018
 31.05.2006
+10.12.2018
+10.12.2018
+10.12.2018
 06.04.2000
 01.07.2013
+10.12.2018
+10.12.2018
+10.12.2018
 06.04.2000
 10.12.2001
 30.07.2003
 31.05.2006
 30.07.2003
+10.12.2018
 31.05.2006
+10.12.2018
 30.07.2003
 31.05.2006
 30.07.2003
@@ -1294,15 +1364,24 @@ Inkrafttreten
 01.08.2013
 01.08.2012
 01.08.2006
+01.08.2019
 01.08.2006
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2000
 01.08.2013
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2000
 01.08.2002
 01.08.2003
 01.08.2006
 01.08.2003
+01.08.2019
 01.08.2006
+01.08.2019
 01.08.2003
 01.08.2006
 01.08.2003
@@ -1339,15 +1418,24 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 totalrevidiert
@@ -1372,7 +1460,16 @@ GS 2013, 24
 GS 2013, 24
 GS 2013, 24
 GS 2012, 33
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
 GS 2013, 24
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
+GS 2018, 31
 GS 2015, 9
 GS 2012, 33
 GS 2012, 33
