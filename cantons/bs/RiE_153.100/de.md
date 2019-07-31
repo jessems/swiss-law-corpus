@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 153.100"
 title: "Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung"
 lang: "de"
-version: "2017-05-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.100/versions/4155/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.100/versions/4682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4847"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung
 
 (Organisationsreglement, OgR)
 
-Vom 17. Dezember 2002 (Stand 29. Mai 2017)
+Vom 17. Dezember 2002 (Stand 1. August 2019)
 
 Der Gemeinderat Riehen,
 
@@ -353,7 +353,7 @@ erlässt:
 
 ###### § 27b \* Leitungstreffen
 
-<sup>1</sup> Am Leitungstreffen nehmen alle Kostenstellen- und Produktverantwortlichen der Gemeindeverwaltung inklusive die Leitung Gemeindeschulen und die Schulleitungen teil.
+<sup>1</sup> Am Leitungstreffen nehmen alle Kostenstellen- und Produktverantwortlichen der Gemeindeverwaltung inklusive Schulleitungen teil. \*
 
 <sup>2</sup> Das Leitungstreffen dient
 
@@ -515,7 +515,7 @@ erlässt:
 
 - a) bei Beträgen über 50'000 Franken im Einzelfall der Gemeinderat,
 - b) bei Beträgen über 25'000 bis 50'000 Franken im Einzelfall die Gemeindepräsidentin oder der Gemeindepräsident, mit Zustimmung des für den betreffenden Geschäftskreis zuständigen Mitglieds des Gemeinderats,
-- c) \* bei Beträgen bis 25‘000 Franken im Einzelfall die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitenden oder die Leitung der Gemeindeschulen, jeweils begrenzt auf ihren Aufgaben- und Verantwortungsbereich.
+- c) \* bei Beträgen bis 25‘000 Franken im Einzelfall die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitenden, jeweils begrenzt auf ihren Aufgaben- und Verantwortungsbereich.
 
 <sup>2</sup> Besteht im Fall von Abs. 1 lit. b Uneinigkeit, entscheidet der Gemeinderat.
 
@@ -689,6 +689,8 @@ KB 04.01.2003
 | 16.05.2017 | 29.05.2017 | § 27 Abs. 4 | aufgehoben | KB 24.05.2017 |
 | 16.05.2017 | 29.05.2017 | § 27a | eingefügt | KB 24.05.2017 |
 | 16.05.2017 | 29.05.2017 | § 27b | eingefügt | KB 24.05.2017 |
+| 02.07.2019 | 01.08.2019 | § 27b Abs. 1 | geändert | KB 06.07.2019 |
+| 02.07.2019 | 01.08.2019 | § 42 Abs. 1, lit. c) | geändert | KB 06.07.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -764,6 +766,7 @@ KB 04.01.2003
 | § 27 Abs. 4 | 16.05.2017 | 29.05.2017 | aufgehoben | KB 24.05.2017 |
 | § 27a | 16.05.2017 | 29.05.2017 | eingefügt | KB 24.05.2017 |
 | § 27b | 16.05.2017 | 29.05.2017 | eingefügt | KB 24.05.2017 |
+| § 27b Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
 | § 28 Abs. 2, lit. a) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 28 Abs. 2, lit. b) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 28 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
@@ -794,6 +797,7 @@ KB 04.01.2003
 | § 40 | 05.11.2013 | 14.11.2013 | Titel geändert | - |
 | § 42 Abs. 1, lit. c) | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 42 Abs. 1, lit. c) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 42 Abs. 1, lit. c) | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
 | § 42 Abs. 3, lit. d) | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 49 Abs. 3 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
 
