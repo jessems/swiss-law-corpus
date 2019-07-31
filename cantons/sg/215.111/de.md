@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.111"
 title: "Aufnahmereglement des Untergymnasiums"
 lang: "de"
-version: "1998-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.111/versions/137/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.111/versions/2813/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17012"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Aufnahmereglement des Untergymnasiums
 
-vom 24.06.1998 (Stand 01.10.1998)
+vom 24.06.1998 (Stand 01.08.2019)
 
 Der Erziehungsrat des Kantons St.Gallen
 
@@ -21,7 +21,7 @@ erlässt
 
 in Ausführung von Art. 35 des Mittelschulgesetzes vom 12. Juni 1980[^1]
 
-als Reglement:[^2][^3]
+als Reglement:[^2],[^3]
 
 # (1.) I. Allgemeine Bestimmungen
 
@@ -141,7 +141,7 @@ als Reglement:[^2][^3]
 
 ###### Art. 17 Probezeit
 
-<sup>1</sup> Die Aufnahme erfolgt auf eine Probezeit von zehn Schulwochen.
+<sup>1</sup> Die Aufnahme erfolgt auf eine Probezeit von einem Semester.\*
 
 ###### Art. 18 Definitive Aufnahme
 
@@ -160,19 +160,21 @@ nGS 46–105
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–105 | 24.06.1998 | 01.10.1998 |
+| Art. 17, Abs. 1 | geändert | 2019-078 | 22.08.2019 | 01.08.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 24.06.1998 | 01.10.1998 | Erlass | Grunderlass | 46–105 |
+| 22.08.2019 | 01.08.2019 | Art. 17, Abs. 1 | geändert | 2019-078 |
 
 [^1]: sGS 215.1.
 [^2]: Der Erlass trug vormals die systematische Ordnungsnummer 215.32 und wurde auf den 1. Januar 2012 aus systematischen Gründen umnummeriert.
 [^3]: Im Amtlichen Schulblatt veröffentlicht am 15. August 1998, SchBl 1998, Nr. 7–8; von der Regierung genehmigt am 4. August 1998; in Vollzug ab 1. Oktober 1998.
 [^4]: Vgl. Art. 35 Abs. 2 MSG, sGS 215.1.
-[^5]: Vgl. Art. 8MSG, sGS 215.1.
-[^6]: Vgl. Art. 72MSG, sGS 215.1.
+[^5]: Vgl. Art. 8 MSG, sGS 215.1.
+[^6]: Vgl. Art. 72 MSG, sGS 215.1.
 [^7]: Art. 35 Abs. 2 MSG, sGS 215.1.
 [^8]: Promotionsreglement des Untergymnasiums, SchBl 1998, Nr. 7–8.
 [^9]: Art. 35 Abs. 3 MSG, sGS 215.1.
