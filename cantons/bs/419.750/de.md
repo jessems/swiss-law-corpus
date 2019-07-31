@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.750"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/188012/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/188239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4625"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ in der beruflichen Grundbildung
 (Berufsfachschulvereinbarung, BFSV)
 1)
 
-Vom 22. Juni 2006 (Stand 1. August 2017)
+Vom 22. Juni 2006 (Stand 1. August 2019)
 
 I. Allgemeine Bestimmungen
 Art. 1
@@ -827,5 +827,174 @@ Stichdatum für die Ermittlung der Schülerzahl ist der 15. November.
 9)
 
 Gemäss Empfehlung SBBK-Vorstand vom 15. März 2012 betreffend interkantonale Abgeltung von Validierungsverfahren.
+
+2
+
+Anhang 5 419.750
+
+Berufsfachschulvereinbarung
+
+Anhang zur Interkantonalen Vereinbarung über die Beiträge an die
+Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) 1)
+Schuljahr 2019/2020
+1. Angebote und Tarife
+Umfang
+
+Brückenangebote
+
+Schulischer Anteil
+1 - 2,5 Tage pro Woche
+
+7’800
+
+Schulischer Anteil
+3 - 5 Tage pro Woche
+
+14’600
+
+Berufsfachschule
+
+3)
+
+Einzeljahreslektion
+
+Hinweise
+
+Tarif 2) pro
+Schuljahr
+
+Angebotsbereich
+
+4)
+
+Teilzeit 5)
+
+Vollzeit
+Berufsmaturität
+nach der Lehre
+
+1 - 7 Jahreslektionen
+
+970 pro
+Jahreslektion
+
+Duale Lehre (1 - 2 Tage) oder
+Nachholbildung gemäss
+Art. 32 BBV
+
+7’800
+
+Lehrwerkstätten, HMS, Basislehrjahr
+
+14’600
+
+Vollzeit 1 Jahr 6)
+14’600
+berufsbegleitend,
+2 Jahre 6)
+7’800
+
+überbetriebliche
+Kurse (üK)
+
+Pauschale pro
+üK-Teilnehmertag 7)
+
+Reglement zur Subventionierung
+von üK vom 16. 09. 2010
+
+http://www.
+sbbk.ch/dyn/
+21108.php
+
+Interkantonale
+Fachkurse (IFK)
+
+Tarif festgelegt aufgrund Vorjahresrechnung
+
+Leistungsvereinbarungen zwischen
+Anbieter und SBBK
+
+http://www.
+sbbk.ch/dyn/
+20862.php
+
+Qualifikationsverfahren 8)
+
+Pauschale für administ- Reguläres Verfahren gemäss
+rativen Aufwand
+Art. 30 BBV
+
+150 pro Qualifikationsver-
+
+1)
+
+Entscheid der Vereinbarungskantone BFSV vom 27. Oktober 2017, Inkrafttreten per 1. August 2019.
+Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für die Jahre 2013 bis 2015. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe von 10% der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
+3)
+Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den Tarifen enthalten. Dieses umfasst folgende Leistungen, die für die
+Lernenden unentgeltlich zu erbringen sind:
+- lehrbegleitende Berufsmaturität
+- individuelle Begleitung (bei EBA-Ausbildungen)
+- üK (bei Vollzeitausbildungen)
+4)
+Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur Anwendung.
+5)
+In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche
+Tarif fällig. Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
+6)
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer CHF 14’600).
+7)
+Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
+8)
+Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2012, Inkrafttreten per 1. August 2013.
+2)
+
+1
+
+Anhang 5 419.750
+
+Berufsfachschulvereinbarung
+
+Angebotsbereich
+
+Umfang
+
+Hinweise
+
+Tarif 2) pro
+Schuljahr
+fahren
+
+Teilpauschalen pro
+Phase 9)
+
+Validierungsverfahren gemäss
+Art. 31 BBV
+
+Maximal
+7’800 pro
+Validierungsverfahren
+
+2. Stichdatum
+Stichdatum für die Ermittlung der Schülerzahl ist der 15. November. Lernende, die nach Auflösung
+des Lehrvertrags vor dem Stichtag den Berufsfachschulunterricht während einer vom Schulortkanton
+bestimmten Zeit weiterhin besuchen, werden interkantonal nicht verrechnet.
+
+3. Zahlungspflichtiger Kanton bei einer nicht formalisierten Bildung (ohne Lehrvertrag) 10)
+Wird der Weg zum Qualifikationsverfahren im Rahmen einer «nicht formalisierten Bildung» gemäss
+Art. 17 Abs. 5 BBG bzw. «ausserhalb eines geregelten Bildungsganges» gemäss Art. 32 BBV 11)
+(= ohne Lehrvertrag) absolviert, gilt für die Angebote und Tarife gemäss Abschnitt 1 in diesem Anhang derjenige Kanton als zahlungspflichtig, in welchem die Kandidatin/der Kandidat seinen aktuellen
+zivilrechtlichen Wohnsitz hat. Stichtag ist der Tag der Zulassung zum Qualifikationsverfahren.
+
+9)
+10)
+
+Gemäss Empfehlung SBBK-Vorstand vom 15. März 2012 betreffend interkantonale Abgeltung von Validierungsverfahren.
+Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2018; sofort in Kraft getreten.
+«Nicht formalisierte Bildung» bzw. «ausserhalb eines geregelten Bildungsganges» schliesst per definitionem die ergänzende Bildung bei der Validierung
+von Bildungsleistungen mit ein. Dies ist auch der Fall, wenn eine Schule bereits bestehende formalisierte Gefässe benutzt, um die ergänzende Bildung anzubieten.
+
+11)
 
 2
