@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.11"
 title: "Steuerverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/80350/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/80352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16243"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 811.11
 
 Steuerverordnung
-vom 20. Oktober 1998 (Stand 1. Januar 2019)
+vom 20. Oktober 1998 (Stand 1. August 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -80,16 +80,7 @@ zu gleichen Teilen unter den politischen Gemeinden, zu denen eine steuerrechtlic
 
 Art. 4*
 
-b) Anteil des katholischen Konfessionsteils an den Gemeindeanteilen
-der politischen Gemeinde St.Gallen
-
-Angemessene Anteile des katholischen Konfessionsteils an den Gemeindeanteilen der politischen Gemeinde St.Gallen nach Art. 8 Abs. 2 des Steuergesetzes sind:
-a) 14 Prozent für die Führung einer Sekundarschule;
-b) 7 Prozent für die Führung einer Realschule.
-1
-
-Die Anteile werden jährlich nach der Anzahl Schüler mit Wohnsitz in der politischen Gemeinde St.Gallen aufgeteilt.
-2
+…
 
 Art. 5
 
@@ -410,10 +401,8 @@ Verlusten dient, die nach Art. 42 des Steuergesetzes verrechenbar sind. Vorbehal
 3
 
 13
-14
 
 Vgl. Anhang zur eidgV über den Abzug von Berufskosten der unselbständigen Erwerbstätig keit bei der direkten Bundessteuer vom 10. Februar 1993, SR 642.118.1.
-Vgl. Art. 662 ff., 764 Abs. 2, Art. 805 und 858 Abs. 2 sowie Art. 960 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom
 
 7
 
@@ -468,9 +457,12 @@ zur Abschreibung auf dem Ersatzobjekt verwendet werden. Die Frist wird erstreckt
 Zulässig ist auch die Übertragung stiller Reserven auf ein Ersatzobjekt, dessen Erwerb bereits im vorangegangenen Geschäftsjahr erfolgte.
 2
 
-30. März 1911, SR 220.
+14
 
 8
+
+Vgl. Art. 662 ff., 764 Abs. 2, Art. 805 und 858 Abs. 2 sowie Art. 960 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom
+30. März 1911, SR 220.
 
 811.11
 Die stillen Reserven eines veräusserten Anlageobjekts können nur soweit auf ein
@@ -1750,6 +1742,7 @@ Art. 2, Abs. 2
 Art. 3
 Art. 3, Abs. 3
 Art. 4
+Art. 4
 Art. 9
 Art. 9, Abs. 1
 Art. 12
@@ -1777,7 +1770,6 @@ Art. 29quater
 Art. 29quinquies
 Art. 30
 Art. 30a
-Art. 30bis
 
 32
 
@@ -1791,6 +1783,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1817,7 +1810,6 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
-eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -1837,6 +1829,7 @@ Erlassdatum Vollzugsbeginn
 44–27
 2015-043
 47–25
+2019-014
 47–25
 2016-034
 42–23
@@ -1854,6 +1847,7 @@ Erlassdatum Vollzugsbeginn
 23.12.2008
 16.12.2014
 13.12.2011
+04.12.2018
 13.12.2011
 15.12.2015
 12.12.2006
@@ -1871,6 +1865,7 @@ Erlassdatum Vollzugsbeginn
 keine Angabe
 01.01.2015
 keine Angabe
+01.08.2019
 keine Angabe
 01.01.2016
 keine Angabe
@@ -1912,7 +1907,6 @@ keine Angabe
 2019-015
 48–41
 47–25
-36–23
 
 15.12.2015
 15.12.2015
@@ -1927,7 +1921,6 @@ keine Angabe
 04.12.2018
 04.12.2012
 13.12.2011
-05.12.2000
 
 01.01.2016
 01.01.2016
@@ -1942,10 +1935,10 @@ keine Angabe
 01.01.2019
 01.01.2013
 keine Angabe
-keine Angabe
 
 811.11
 Bestimmung
+Art. 30bis
 Art. 32bis
 Art. 32ter
 Art. 32quater
@@ -1988,9 +1981,9 @@ Art. 61ter
 Art. 61quater
 Art. 63
 Art. 65bis
-Art. 75
 
 Änderungstyp
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -2033,9 +2026,9 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
-geändert
 
 nGS-Fundstelle
+36–23
 36–20
 36–20
 44–27
@@ -2051,6 +2044,7 @@ nGS-Fundstelle
 2016-034
 
 Erlassdatum
+05.12.2000
 12.12.2000
 12.12.2000
 23.12.2008
@@ -2066,6 +2060,7 @@ Erlassdatum
 15.12.2015
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2109,7 +2104,6 @@ keine Angabe
 44–27
 48–41
 44–27
-47–25
 
 12.12.2006
 04.12.2012
@@ -2140,7 +2134,6 @@ keine Angabe
 23.12.2008
 04.12.2012
 23.12.2008
-13.12.2011
 
 keine Angabe
 01.01.2013
@@ -2170,13 +2163,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
-keine Angabe
 keine Angabe
 
 33
 
 811.11
 Bestimmung
+Art. 75
 Art. 77a
 Art. 77b
 Art. 77c
@@ -2211,6 +2204,7 @@ Art. 98ter
 Art. 99
 
 Änderungstyp
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2245,6 +2239,7 @@ aufgehoben
 geändert
 
 nGS-Fundstelle
+47–25
 2016-034
 2016-034
 2016-034
@@ -2272,6 +2267,7 @@ nGS-Fundstelle
 48–41
 
 Erlassdatum
+13.12.2011
 15.12.2015
 15.12.2015
 15.12.2015
@@ -2299,6 +2295,7 @@ Erlassdatum
 04.12.2012
 
 Vollzugsbeginn
+keine Angabe
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2355,14 +2352,12 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
 
 nGS-Fundstelle
 33–117
 36–23
 36–23
 36–23
-36–20
 36–20
 
 * Änderungstabelle - Nach Erlassdatum
@@ -2372,13 +2367,11 @@ Erlassdatum
 05.12.2000
 05.12.2000
 12.12.2000
-12.12.2000
 
 34
 
 Vollzugsbeginn
 01.01.1999
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2390,10 +2383,10 @@ Art. 30bis
 Art. 79bis
 Art. 98bis
 Art. 17
-Art. 32bis
 
 811.11
 Erlassdatum
+12.12.2000
 12.12.2000
 12.12.2000
 12.12.2000
@@ -2436,7 +2429,6 @@ Erlassdatum
 23.12.2008
 23.12.2008
 23.12.2008
-23.12.2008
 
 Vollzugsbeginn
 keine Angabe
@@ -2484,6 +2476,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 32bis
 Art. 32ter
 Art. 59bis
 Art. 80bis
@@ -2526,12 +2519,12 @@ Art. 65bis
 Art. 79a
 Art. 79ter
 Art. 79quater
-Art. 86
 
 Änderungstyp
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2571,9 +2564,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 
 nGS-Fundstelle
+36–20
 36–20
 36–20
 36–20
@@ -2616,12 +2609,12 @@ nGS-Fundstelle
 44–27
 44–27
 44–27
-44–27
 
 35
 
 811.11
 Erlassdatum
+23.12.2008
 11.01.2011
 13.12.2011
 13.12.2011
@@ -2647,6 +2640,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2660,6 +2654,7 @@ keine Angabe
 01.01.2013
 
 Bestimmung
+Art. 86
 Art. 78
 Art. 4
 Art. 9
@@ -2753,12 +2748,6 @@ Art. 14, Abs. 2
 Art. 14, Abs. 3
 Art. 18
 
-15.12.2015
-
-01.01.2016
-
-Art. 18, Abs. 1
-
 36
 
 Änderungstyp
@@ -2766,6 +2755,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2802,9 +2792,9 @@ Artikeltitel geändert
 eingefügt
 eingefügt
 Artikeltitel geändert
-aufgehoben
 
 nGS-Fundstelle
+44–27
 46–60
 47–25
 47–25
@@ -2845,10 +2835,10 @@ nGS-Fundstelle
 2016-034
 2016-034
 2016-034
-2016-034
 
 811.11
 Erlassdatum
+15.12.2015
 15.12.2015
 15.12.2015
 15.12.2015
@@ -2861,8 +2851,10 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
 
 Bestimmung
+Art. 18, Abs. 1
 Art. 18, Abs. 1bis
 Art. 18, Abs. 2
 Art. 18, Abs. 3
@@ -2909,11 +2901,13 @@ Art. 1
 04.12.2018
 04.12.2018
 04.12.2018
+04.12.2018
 
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.08.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2922,11 +2916,13 @@ Art. 1, Abs. 1
 Art. 1, Abs. 2
 Art. 2, Abs. 1
 Art. 2, Abs. 2
+Art. 4
 Art. 29quinquies
 Art. 78, Abs. 1, h)
 Art. 78, Abs. 1, i)
 
 Änderungstyp
+aufgehoben
 eingefügt
 aufgehoben
 geändert
@@ -2946,6 +2942,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -2965,6 +2962,8 @@ nGS-Fundstelle
 2016-034
 2016-034
 2016-034
+2016-034
+2019-014
 2019-014
 2019-014
 2019-014
