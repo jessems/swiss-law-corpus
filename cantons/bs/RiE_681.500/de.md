@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 681.500"
 title: "Reglement betreffend die ausserschulische Nutzung der Schulanlagen"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20681.500/versions/4157/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20681.500/versions/4681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5251"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 681.500
 
 Reglement betreffend die ausserschulische Nutzung der Schulanlagen
 
-Vom 9. Mai 2017 (Stand 1. Juli 2017)
+Vom 9. Mai 2017 (Stand 1. August 2019)
 
 Der Gemeinderat Riehen,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulsportanlagen stehen während der Unterrichtszeit auch den vom Kanton geführten Schulangeboten in Riehen zur Verfügung.
 
-<sup>3</sup> Die Schulleitungen der vom Kanton geführten Schulangebote melden bis Anfang Mai ihre Belegungswünsche für das neue Schuljahr der Leitung Gemeindeschulen. Diese koordiniert die Belegungswünsche mit den Pensen der Schulstandorte und meldet die Pensenbelegungen der Schulen der zuständigen Verwaltungsabteilung.
+<sup>3</sup> Die Schulleitungen der vom Kanton geführten Schulangebote melden bis Anfang Mai ihre Belegungswünsche für das neue Schuljahr dem Bereich Verwaltung Gemeindeschulen. Dieser koordiniert die Belegungswünsche mit den Pensen der Schulstandorte und meldet die Pensenbelegungen der Schulen der für die Belegungen zuständigen Verwaltungsabteilung. \*
 
 <sup>4</sup> Einzelne Schulanlagen können anderen Nutzerinnen und Nutzern zu vereinbarten Zeiten im Rahmen einer Bewilligung gemäss § 2 überlassen werden, soweit sie nicht von den Gemeindeschulen beansprucht werden. Die zuständige Verwaltungsabteilung nimmt in solchen Fällen mit der zuständigen Schulhauswartung Rücksprache.
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>3</sup> Für Teile der nutzbaren Schulanlagen kann die Nutzung zeitlich und örtlich eingeschränkt werden.
 
-<sup>4</sup> Verfügt ein Schulstandort über eine Aula, ist sie an einem Abend pro Woche für die Schule reserviert. Die zuständige Schulleitung meldet ihren Belegungswunsch im Rahmen der Pensenlegung bei der Leitung Gemeindeschulen an.
+<sup>4</sup> Verfügt ein Schulstandort über eine Aula, ist sie an einem Abend pro Woche für die Schule reserviert. Die zuständige Schulleitung meldet ihren Belegungswunsch im Rahmen der Pensenlegung beim Bereich Verwaltung Gemeindeschulen an. \*
 
 <sup>5</sup> Zuschauerinnen und Zuschauern kann der Zutritt gewährt werden. Für diesen Zutritt kann eine Eintrittsgebühr verlangt werden.
 
@@ -91,7 +91,7 @@ beschliesst:
 
 ###### § 9 Nutzungsordnung und weitere Bedingungen
 
-<sup>1</sup> Die zuständige Verwaltungsabteilung erlässt die Nutzungsordnung für die ausserschulische Nutzung. Sie nimmt mit der Leitung Gemeindeschulen Rücksprache.
+<sup>1</sup> Die zuständige Verwaltungsabteilung erlässt die Nutzungsordnung für die ausserschulische Nutzung. Sie nimmt mit dem Bereich Verwaltung Gemeindeschulen Rücksprache. \*
 
 <sup>2</sup> Die bewilligten oder gemäss Mietvertrag vereinbarten Belegungszeiten, die zulässige Höchstbelegung, die vorgeschriebenen feuerpolizeilichen Massnahmen und die Nachtruhe sind zwingend einzuhalten.
 
@@ -156,12 +156,18 @@ KB 17.05.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 09.05.2017 | 01.07.2017 | Erlass | Erstfassung | KB 17.05.2017 |
+| 02.07.2019 | 01.08.2019 | § 3 Abs. 3 | geändert | KB 06.07.2019 |
+| 02.07.2019 | 01.08.2019 | § 4 Abs. 4 | geändert | KB 06.07.2019 |
+| 02.07.2019 | 01.08.2019 | § 9 Abs. 1 | geändert | KB 06.07.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.2017 | 01.07.2017 | Erstfassung | KB 17.05.2017 |
+| § 3 Abs. 3 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
+| § 4 Abs. 4 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
+| § 9 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
 
 [^1]: RiE 111.100.
 [^2]: SG 153.800.
