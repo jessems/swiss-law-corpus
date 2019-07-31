@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/412.103-097.html"
+version: "2019-08-01"
+source: "https://zh.odat.ch/cc/412.103-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -104,9 +104,9 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>2</sup> Die Bildungsdirektion legt fest, bis zu welchem Stand der Deutschkompetenzen Schülerinnen und Schüler Anspruch auf DaZ-Unterricht haben. Sie bestimmt das Verfahren, mit dem die Deutschkompetenzen ermittelt werden.
 
-###### § 13[^9] b. Form
+###### § 13 b. Form
 
-<sup>1</sup> Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss § 15 oder in Aufnahmeklassen gemäss § 16.
+<sup>1</sup> Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss § 15 oder in Aufnahmeklassen gemäss §§ 16 und 16 a.[^10]
 
 <sup>2</sup> Auf der Primar- und der Sekundarstufe wird nach Anfangsunterricht und Aufbauunterricht unterschieden. Der Anfangsunterricht richtet sich an Schülerinnen und Schüler, die über keine oder sehr geringe Deutschkompetenzen verfügen.
 
@@ -148,6 +148,16 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 - a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
 - b. eine angemessene Schulung gleichwohl gewährleistet ist.
+
+###### § 16a[^11] Aufnahmeklassen Asyl
+
+<sup>1</sup> Die Gemeinden können für alle Stufen Aufnahmeklassen führen, in denen ausschliesslich Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende beschult werden (Aufnahmeklassen Asyl). Die Schulpflege ordnet die Aufnahmeklassen Asyl in der Regel einer Schule zu.
+
+<sup>2</sup> Die Schülerinnen und Schüler werden einer Aufnahmeklasse Asyl in der Regel für längstens ein Jahr zugeteilt. Sie erhalten DaZ-Unterricht und Unterricht in anderen Fächern.
+
+<sup>3</sup> Der Unterricht kann vom ordentlichen Lehrplan gemäss Volksschulgesetzgebung abweichen, insbesondere bezüglich Lektionentafel und Unterrichtsinhalten. Das Volksschulamt erlässt einen Rahmenlehrplan.
+
+<sup>4</sup> Das Volksschulamt bewilligt Aufnahmeklassen Asyl auf Gesuch der Gemeinde für in der Regel ein Schuljahr, wenn die Klassengrösse gemäss § 16 Abs. 5 voraussichtlich gegeben ist. Bei geänderten Verhältnissen sind Anpassungen während des Schuljahres möglich.
 
 ## D. Einschulungs- und Kleinklassen
 
@@ -191,15 +201,15 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 - d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^10] Anwendung.
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^12] Anwendung.
 
-###### § 21a[^11] Versorgungsplanung
+###### § 21a[^13] Versorgungsplanung
 
 <sup>1</sup> Das Volksschulamt schätzt periodisch für jede Behinderungsart in einem Versorgungsplan den künftigen Bedarf an Sonderschulplätzen. Es berücksichtigt hierfür insbesondere den bisherigen Bedarf und die Entwicklung der Gesamtschülerzahl.
 
 <sup>2</sup> Es teilt die gemäss Versorgungsplan notwendigen Plätze den bewilligten Sonderschulen zu.
 
-###### § 22[^12] Integrierte Sonderschulung
+###### § 22[^14] Integrierte Sonderschulung
 
 <sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
 
@@ -261,7 +271,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^12]
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^14]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -273,7 +283,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Lehrpersonen an Einschulungs- und Kleinklassen, Förderlehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit Vertiefungsrichtung Schulische Heilpädagogik.
 
-<sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen
+<sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen oder Aufnahmeklassen Asyl unterrichten, benötigen[^10]
 
 - a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
 - b. [^9] einen Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
@@ -299,7 +309,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^13] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^15] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -315,7 +325,9 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 [^7]: LS 412.31. Heute: Lehrpersonalgesetz.
 [^8]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
 [^9]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^10]: LS 412.101.
-[^11]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^12]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
-[^13]: LS 412.100.2.
+[^10]: Fassung gemässs RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.
+[^11]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.
+[^12]: LS 412.101.
+[^13]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^14]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^15]: LS 412.100.2.
