@@ -3,138 +3,100 @@ jurisdiction: "BE"
 number: "433.121.2"
 title: "Direktionsverordnung über den Lehrplan 17 für den gymnasialen Bildungsgang"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/134492/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/253823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24112"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Direktionsverordnung über den Lehrplan 17 für den gymnasialen Bildungsgang
 
-433.121.2
-
-Direktionsverordnung
-über den Lehrplan 17 für den gymnasialen Bildungsgang
-vom 25.08.2016 (Stand 01.08.2017)
+vom 25.08.2016 (Stand 01.08.2019)
 
 Die Erziehungsdirektion des Kantons Bern,
-gestützt auf Artikel 12 Absatz 2 des Mittelschulgesetzes vom 27. März 2007
-(MiSG)1) und auf Artikel 6 der Mittelschulverordnung vom 7. November 2007
-(MiSV)2),
+
+gestützt auf Artikel 12 Absatz 2 des Mittelschulgesetzes vom 27. März 2007 (MiSG)[^1] und auf Artikel 6 der Mittelschulverordnung vom 7. November 2007 (MiSV)[^2],
+
 beschliesst:
-Art. 1
-Geltungsbereich
-1
-Der im Anhang 1 veröffentlichte Lehrplan 17 für den gymnasialen Bildungsgang regelt den vierjährigen gymnasialen Bildungsgang für den deutschsprachigen Teil des Kantons Bern an den kantonalen Gymnasien, an der Berner
-Maturitätsschule für Erwachsene sowie an den privaten Gymnasien mit kantonal anerkannter Maturität.
-2
 
-Für die kantonalen Gymnasien sind alle Lehrplanvorgaben verbindlich.
+###### Art. 1 Geltungsbereich
 
-3
+<sup>1</sup> Der im Anhang 1 veröffentlichte Lehrplan 17 für den gymnasialen Bildungsgang regelt den vierjährigen gymnasialen Bildungsgang für den deutschsprachigen Teil des Kantons Bern an den kantonalen Gymnasien, an der Berner Maturitätsschule für Erwachsene sowie an den privaten Gymnasien mit kantonal anerkannter Maturität.
 
-Für die privaten Gymnasien mit kantonal anerkanntem Maturitätsabschluss ist
-die Gesamtheit der im allgemeinen Teil und in den Fachlehrplänen festgehaltenen Lehrplanziele verbindlich. Bei der Aufteilung der Ziele auf die Ausbildungsjahre sind die privaten Gymnasien hingegen frei.
-Art. 2
-Inkrafttreten
-1
-Der Lehrplan 17 für den gymnasialen Bildungsgang tritt wie folgt in Kraft:
-a
-b
-c
-d
+<sup>2</sup> Für die kantonalen Gymnasien sind alle Lehrplanvorgaben verbindlich.
 
-für das erste gymnasiale Ausbildungsjahr: 1. August 2017,
-für das zweite gymnasiale Ausbildungsjahr: 1. August 2018,
-für das dritte gymnasiale Ausbildungsjahr: 1. August 2019,
-für das vierte gymnasiale Ausbildungsjahr: 1. August 2020.
+<sup>3</sup> Für die privaten Gymnasien mit kantonal anerkanntem Maturitätsabschluss ist die Gesamtheit der im allgemeinen Teil und in den Fachlehrplänen festgehaltenen Lehrplanziele verbindlich. Bei der Aufteilung der Ziele auf die Ausbildungsjahre sind die privaten Gymnasien hingegen frei.
 
-Art. 3
-Übergangsbestimmung
-1
-Schülerinnen und Schüler, die sich auf Schuljahresbeginn 2017/2018 bereits
-im gymnasialen Bildungsgang befinden, können diesen nach bisherigem Recht
-abschliessen.
-1)
+###### Art. 2 Inkrafttreten
 
-BSG 433.12
-BSG 433.121
-* Änderungstabellen am Schluss des Erlasses
-16-058
-2)
+<sup>1</sup> Der Lehrplan 17 für den gymnasialen Bildungsgang tritt wie folgt in Kraft:
 
-433.121.2
+- a für das erste gymnasiale Ausbildungsjahr: 1. August 2017,
+- b für das zweite gymnasiale Ausbildungsjahr: 1. August 2018,
+- c für das dritte gymnasiale Ausbildungsjahr: 1. August 2019,
+- d für das vierte gymnasiale Ausbildungsjahr: 1. August 2020.
 
-2
+###### Art. 3 Übergangsbestimmung
 
-Art. 4
-Aufhebung
-1
-Der Lehrplan gymnasialer Bildungsgang 9. bis 12. Schuljahr vom 29. Juli
-2005 wird wie folgt aufgehoben:
-a
-b
-c
-d
+<sup>1</sup> Schülerinnen und Schüler, die sich auf Schuljahresbeginn 2017/2018 bereits im gymnasialen Bildungsgang befinden, können diesen nach bisherigem Recht abschliessen.
 
-für das 9. Schuljahr: 31. Juli 2017,
-für das 10. Schuljahr: 31. Juli 2018,
-für das 11. Schuljahr: 31. Juli 2019,
-für das 12. Schuljahr: 31. Juli 2020.
+###### Art. 4 Aufhebung
 
-A1 Anhang 1 Lehrplan 17 für den gymnasialen Bildungsgang
-Art. A1-1
-1
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom
-18. Januar 1993 (PuG)1) in der Bernischen Amtlichen Gesetzessammlung nur
-in der Form eines Verweises veröffentlicht.
+<sup>1</sup> Der Lehrplan gymnasialer Bildungsgang 9. bis 12. Schuljahr vom 29. Juli 2005 wird wie folgt aufgehoben:
+
+- a für das 9. Schuljahr: 31. Juli 2017,
+- b für das 10. Schuljahr: 31. Juli 2018,
+- c für das 11. Schuljahr: 31. Juli 2019,
+- d für das 12. Schuljahr: 31. Juli 2020.
+
+# A1 Anhang 1 Lehrplan 17 für den gymnasialen Bildungsgang
+
+###### Art. A1-1 Erstfassung \*
+
+<sup>1</sup> Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^3] in der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+
 Er ist auf Internet verfügbar unter:
+
 www.erz.be.ch.
 
-Bern, 25. August 2016
+###### Art. A1-2 \* Änderung vom 26. Juni 2019
 
-1)
+<sup>1</sup> Die Änderung vom 26. Juni 2019 des Anhangs 1 Lehrplan 17 für den gymnasialen Bildungsgang wird nur in Form eines Verweises veröffentlicht.
 
-BSG 103.1
+Sie ist auf Internet verfügbar unter:
 
-Der Erziehungsdirektor: Pulver
+www.erz.be.ch.
 
-3
+<sup>2</sup> Die Vorgaben zum Fach Informatik sind wie folgt anwendbar:
 
-433.121.2
+- a für das erste gymnasiale Ausbildungsjahr: ab dem 1. August 2019,
+- b für das zweite gymnasiale Ausbildungsjahr: ab dem 1. August 2020.
+
+<sup>3</sup> Die Vorgaben zu den basalen fachlichen Studierkompetenzen sind wie folgt anwendbar:
+
+- a für das erste gymnasiale Ausbildungsjahr: ab dem 1. August 2019,
+- b für das zweite gymnasiale Ausbildungsjahr: ab dem 1. August 2020,
+- c für das dritte gymnasiale Ausbildungsjahr: ab dem 1. August 2021,
+- d für das vierte gymnasiale Ausbildungsjahr: ab dem 1. August 2022.
+
+Bern, 25. August 2016 Der Erziehungsdirektor: Pulver
 
 Änderungstabelle - nach Beschluss
-Beschluss
-25.08.2016
 
-Inkrafttreten
-01.08.2017
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-16-058
-
-433.121.2
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 25.08.2016 | 01.08.2017 | Erlass | Erstfassung | 16-058 |
+| 26.06.2019 | 01.08.2019 | Art. A1-1 | Titel geändert | 19-042 |
+| 26.06.2019 | 01.08.2019 | Art. A1-2 | eingefügt | 19-042 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-25.08.2016
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.08.2016 | 01.08.2017 | Erstfassung | 16-058 |
+| Art. A1-1 | 26.06.2019 | 01.08.2019 | Titel geändert | 19-042 |
+| Art. A1-2 | 26.06.2019 | 01.08.2019 | eingefügt | 19-042 |
 
-Inkrafttreten
-01.08.2017
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-16-058
+[^1]: BSG 433.12
+[^2]: BSG 433.121
+[^3]: BSG 103.1
