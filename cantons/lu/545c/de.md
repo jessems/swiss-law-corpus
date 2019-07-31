@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545c"
 title: "Reglement über das Weiterbildungsangebot (kumulatives Masterprogramm) «Humanitarian Leadership» der Universität Luzern und des Internationalen Komitees des Roten Kreuzes"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/545c/versions/3196/show_as_json"
+version: "2019-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/545c/versions/3430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11919"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über das Weiterbildungsangebot (kumulatives Masterprogramm) «Humanitarian Leadership» der Universität Luzern und des Internationalen Komitees des Roten Kreuzes
 
-vom 15.12.2017 (Stand 01.01.2018)
+vom 15.12.2017 (Stand 01.08.2019)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> «Humanitarian Leadership» ist ein universitäres Weiterbildungsangebot der Universität Luzern und des Internationalen Komitees des Roten Kreuzes in Genf (IKRK). Es beinhaltet zwei Zertifikationslehrgänge (Certificate of Advanced Studies) und ein Masterprogramm (Master of Advanced Studies).
+<sup>1</sup> «Humanitarian Leadership» ist ein universitäres Weiterbildungsangebot der Universität Luzern und des Internationalen Komitees des Roten Kreuzes in Genf (IKRK). Es beinhaltet drei Zertifikationslehrgänge (Certificate of Advanced Studies) und ein Masterprogramm (Master of Advanced Studies). \*
 
 <sup>2</sup> Das Weiterbildungsprogramm befähigt qualifizierte Fach- und Führungspersonen, leistungsstarke und multidisziplinäre Teams in dynamischen, komplexen Situationen zu führen, und zielt darauf ab, die Handlungskompetenz in humanitären Missionen durch Reflexion von Führung, Verhalten und situationsbedingtem Handeln zu stärken.
 
@@ -89,9 +89,9 @@ beschliesst:
 
 ###### § 6 Umfang und Struktur
 
-<sup>1</sup> Das Weiterbildungsangebot wird berufsbegleitend durchgeführt. Es umfasst zwei Zertifikatslehrgänge (CAS) und kann mit einem Masterprogramm (MAS) abgeschlossen werden.
+<sup>1</sup> Das Weiterbildungsangebot wird berufsbegleitend durchgeführt. Es umfasst drei Zertifikatslehrgänge (CAS) und kann mit einem Masterprogramm (MAS) abgeschlossen werden. \*
 
-<sup>2</sup> Die Zertifikatslehrgänge beinhalten je spezifische Schwerpunkte wie etwa «Leadership», «Humanitarian Environment» und «Leading in Complex Environments». Dabei stehen die Formen des «Distance Learning», des «Face-to-face Learning» und des «Work-based Learning» in einem angemessenen Verhältnis.
+<sup>2</sup> Die Zertifikatslehrgänge beinhalten je spezifische Schwerpunkte wie etwa «Leading by Example», «Leading High Performing Multidisciplinary Teams» und «Leading Complex Organisations and Transformations». Dabei stehen die Formen des «Distance Learning», des «Face-to-face Learning» und des «Work-based Learning» in einem angemessenen Verhältnis. \*
 
 <sup>3</sup> Das Studienprogramm für den Master of Advanced Studies baut auf den Zertifikatslehrgängen auf (Konsekution) und wird an der Universität Luzern durchgeführt.
 
@@ -99,7 +99,7 @@ beschliesst:
 
 <sup>1</sup> Zu den Zertifikationslehrgängen und zum Masterprogramm kann zugelassen werden, wer über ein abgeschlossenes Universitäts- oder Fachhochschulstudium (inkl. Pädagogische Hochschulen) verfügt. Höchstens 20 Prozent der Teilnehmerinnen und Teilnehmer können «sur dossier» zugelassen werden.
 
-<sup>2</sup> Die Zulassung zum Masterprogramm bedingt zusätzlich den erfolgreichen Abschluss der beiden Zertifikationslehrgänge.
+<sup>2</sup> Die Zulassung zum Masterprogramm bedingt zusätzlich den erfolgreichen Abschluss der drei Zertifikationslehrgänge. \*
 
 <sup>3</sup> Der Vorstand entscheidet über die Zulassung auf Antrag der Programm-Managerin oder des Programm-Managers.
 
@@ -137,8 +137,8 @@ beschliesst:
 
 <sup>1</sup> Für den Erwerb des «Masters of Advanced Studies of the University of Lucerne» muss der erfolgreiche Abschluss des Studienganges im Umfang von 60 ECTS-Punkten nachgewiesen werden. Der Studiengang gilt dann als erfolgreich absolviert, wenn alle Voraussetzungen wie folgt erfüllt sind:
 
-- a. Abschluss von beiden Zertifikatslehrgängen im Umfang von insgesamt 20 ECTS-Punkten,
-- b. Absolvierung einer dritten Studienphase im Umfang von 40 ECTS-Punkten,
+- a. \* Abschluss von allen drei Zertifikatslehrgängen im Umfang von insgesamt 30 ECTS-Punkten,
+- b. \* Absolvierung einer dritten Studienphase im Umfang von 30 ECTS-Punkten,
 - c. bestandene mündliche Prüfung,
 - d. angenommene Masterarbeit.
 
@@ -171,12 +171,24 @@ G 2017-121
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 15.12.2017 | 01.01.2018 | Erstfassung | G 2017-121 |
+| § 1 Abs. 1 | 26.06.2019 | 01.08.2019 | geändert | G 2019-030 |
+| § 6 Abs. 1 | 26.06.2019 | 01.08.2019 | geändert | G 2019-030 |
+| § 6 Abs. 2 | 26.06.2019 | 01.08.2019 | geändert | G 2019-030 |
+| § 7 Abs. 2 | 26.06.2019 | 01.08.2019 | geändert | G 2019-030 |
+| § 12 Abs. 1, a. | 26.06.2019 | 01.08.2019 | geändert | G 2019-030 |
+| § 12 Abs. 1, b. | 26.06.2019 | 01.08.2019 | geändert | G 2019-030 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 15.12.2017 | 01.01.2018 | Erlass | Erstfassung | G 2017-121 |
+| 26.06.2019 | 01.08.2019 | § 1 Abs. 1 | geändert | G 2019-030 |
+| 26.06.2019 | 01.08.2019 | § 6 Abs. 1 | geändert | G 2019-030 |
+| 26.06.2019 | 01.08.2019 | § 6 Abs. 2 | geändert | G 2019-030 |
+| 26.06.2019 | 01.08.2019 | § 7 Abs. 2 | geändert | G 2019-030 |
+| 26.06.2019 | 01.08.2019 | § 12 Abs. 1, a. | geändert | G 2019-030 |
+| 26.06.2019 | 01.08.2019 | § 12 Abs. 1, b. | geändert | G 2019-030 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539i
