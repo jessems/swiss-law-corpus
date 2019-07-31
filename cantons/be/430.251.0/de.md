@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/116809/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/116815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.08.2018)
+vom 28.03.2007 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -2950,6 +2950,7 @@ Beschluss
 05.07.2017
 30.05.2018
 30.05.2018
+19.09.2018
 
 42
 Inkrafttreten
@@ -2965,6 +2966,7 @@ Inkrafttreten
 01.08.2017
 01.08.2018
 01.08.2018
+01.08.2019
 
 Element
 Anhang 1
@@ -2979,6 +2981,7 @@ Anhang 3A
 Titel 9.2b
 Anhang 1
 Anhang 1A
+Anhang 4
 
 Änderung
 Inhalt geändert
@@ -2991,6 +2994,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -3007,6 +3011,7 @@ BAG-Fundstelle
 17-036
 18-044
 18-044
+18-067
 
 43
 
@@ -4195,6 +4200,7 @@ Anhang 4
 Anhang 4
 Anhang 4
 Anhang 4
+Anhang 4
 
 48
 Beschluss
@@ -4210,6 +4216,7 @@ Beschluss
 03.03.2010
 26.02.2014
 26.10.2016
+19.09.2018
 
 Inkrafttreten
 01.08.2014
@@ -4224,8 +4231,10 @@ Inkrafttreten
 01.08.2010
 01.08.2015
 01.08.2017
+01.08.2019
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4252,6 +4261,7 @@ BAG-Fundstelle
 10-27
 14-31
 16-071
+18-067
 
 1
 
@@ -5036,7 +5046,7 @@ gegenüber privaten Angeboten konkurrenzfähig sind.
 430.251.0-A4
 
 Anhang 4 zu den Artikeln 91 und 92
-(Stand 01.08.2017)
+(Stand 01.08.2019)
 
 Berechnung und Grundsätze für die Pools für die Volksschule
 1. Ressourcen für Schulleitungen (Schulleitungspool)
@@ -5057,21 +5067,21 @@ Die Beschäftigungsgradprozente dieser Schulleitungspools werden jeweils
 für vier Jahre berechnet und festgelegt.
 Eine Anpassung innerhalb der vierjährigen Laufzeit erfolgt auf Beginn des
 neuen Schuljahres, wenn die ungerundeten Beschäftigungsgradprozente
-des Schulleitungspools folgende Bandbreiten über- bzw. unterschreiten:
+des neuen Schuljahres gegenüber den gerundeten des aktuellen Schuljahres folgende Bandbreiten über- bzw. unterschreiten:
 
 2
 
 430.251.0-A4
-+/– 5 Beschäftigungsgradprozente für Schulleitungspools bis 60 Beschäftigungsgradprozente,
-+/– 10Beschäftigungsgradprozente für Schulleitungspools ab 60 Beschäftigungsgradprozente.
++/– 3 Beschäftigungsgradprozente für Schulleitungspools bis 60 Beschäftigungsgradprozente,
++/– 6Beschäftigungsgradprozente für Schulleitungspools ab 60 Beschäftigungsgradprozente.
 Die Formel bezieht sich auf 39 Schulwochen pro Jahr. Das Amt für Kindergarten, Volksschule und Beratung gibt den Umrechnungsfaktor zur Berechnung der Grösse des Schulleitungspools bei einer anderen Anzahl
 Schulwochen pro Jahr vor.
 
 1.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulleitungspool bei zweisprachigen Schulen durch eine Erhöhung des Faktors a
 um 0,03 vergrössern.
 1.5 Die Schulkommission entscheidet auf Antrag der Schulleitung über die Aufteilung der zur Verfügung stehenden Ressourcen auf die einzelnen Schulleitungsmitglieder. Die Schulkommission kann dem Schulleitungspool zugewiesene Beschäftigungsgradprozente auf Antrag der Schulleitung in den
-Schulpool verschieben. Die verschobenen Beschäftigungsgradprozente
-werden mit dem Faktor 1,3 multipliziert. Eine solche Verschiebung kann jeweils auf Semesterbeginn bewilligt bzw. rückgängig gemacht werden.
+Pool für Spezialaufgaben verschieben. Die verschobenen Beschäftigungsgradprozente werden mit dem Faktor 1,3 multipliziert. Eine solche Verschiebung kann jeweils auf Semesterbeginn bewilligt bzw. rückgängig gemacht
+werden.
 1.6 Der Schulleitungspool wird unabhängig von der gewährten Altersentlastung
 berechnet.
 
@@ -5084,13 +5094,12 @@ erfüllen.
 festgelegt. Die Berechnung erfolgt anhand folgender Formel: d × 0,106 + e ×
 0,194 = Leitungspool Spezialunterricht in Beschäftigungsgradprozenten
 d = Anzahl Lektionen für Spezialunterricht gemäss Pensenmeldung
-e = Anzahl Lehrkräfte für Spezialunterricht gemäss Pensenmeldung
-(exkl. eine Person mit Schulleitungsfunktion)
 
 3
 
 430.251.0-A4
-
+e = Anzahl Lehrkräfte für Spezialunterricht gemäss Pensenmeldung
+(exkl. eine Person mit Schulleitungsfunktion)
 Massgebend für die Berechnung der Grösse des Leitungspools Spezialunterricht sind die am 1. Juni per 1. August gemeldeten Werte der Pensenmeldung.
 Die nach dieser Formel berechneten Beschäftigungsgradprozente des Leitungspools Spezialunterricht werden mathematisch auf 5 Prozent auf- oder
 abgerundet. Ausgenommen sind Beschäftigungsgradprozente unter 2,5
@@ -5098,27 +5107,28 @@ Prozent.
 Die Beschäftigungsgradprozente des Leitungspools Spezialunterricht werden jeweils für vier Jahre berechnet und festgelegt.
 Eine Anpassung innerhalb der vierjährigen Laufzeit erfolgt auf Beginn des
 neuen Schuljahres, wenn die ungerundeten Beschäftigungsgradprozente
-des Leitungspools Spezialunterricht folgende Bandbreiten über- bzw. unterschreiten:
-+/– 5 Beschäftigungsgradprozente für Leitungspools Spezialunterricht bis 60
+des neuen Schuljahres gegenüber den gerundeten des aktuellen Schuljahres folgende Bandbreiten über- bzw. unterschreiten:
++/– 3 Beschäftigungsgradprozente für Leitungspools Spezialunterricht bis 60
 Beschäftigungsgradprozente,
-+/– 10 Beschäftigungsgradprozente für Leitungspools Spezialunterricht ab
-60 Beschäftigungsgradprozente.
++/– 6 Beschäftigungsgradprozente für Leitungspools Spezialunterricht ab 60
+Beschäftigungsgradprozente.
 Die Formel bezieht sich auf 39 Schulwochen pro Jahr. Das Amt für Kindergarten, Volksschule und Beratung gibt den Umrechnungsfaktor zur Berechnung der Grösse des Leitungspools Spezialunterricht bei einer anderen Anzahl Schulwochen pro Jahr vor.
+
 2.4 Den näheren Ablauf bezüglich Freigabe und Beanspruchung der Beschäftigungsgradprozente des Leitungspools Spezialunterricht legt das Amt für
 Kindergarten, Volksschule und Beratung fest.
 
 3. Ressourcen für Spezialaufgaben (Pool für Spezialaufgaben)
 3.1 Der Pool für Spezialaufgaben wird in Beschäftigungsgradprozenten festgelegt. Er macht 60 Prozent des Schulleitungspools gemäss Ziffer 1.3 aus.
-3.2 Das Amt für Kindergarten, Volksschule und Beratung kann den Pool für
-Spezialaufgaben bei Schulen vergrössern, wenn diese Unterricht in der anderen Landessprache als der Unterrichtssprache in einzelnen Fächern
-durchführen oder einen Klassenaustausch in einer anderen Landessprache
-organisieren:
 
 4
 
 430.251.0-A4
+
+3.2 Das Amt für Kindergarten, Volksschule und Beratung kann den Pool für
+Spezialaufgaben bei Schulen vergrössern, wenn diese Unterricht in der anderen Landessprache als der Unterrichtssprache in einzelnen Fächern
+durchführen oder einen Klassenaustausch in einer anderen Landessprache
+organisieren:
 – bis neun beteiligte Klassen um zusätzliche 3,5 Prozent pro Schule,
 – ab zehn beteiligte Klassen um zusätzliche 7 Prozent pro Schule.
-
 3.3 Die Umwandlung der Beschäftigungsgradprozente des Pools für Spezialaufgaben in Beschäftigungsgradprozente des Schulleitungspools ist ausgeschlossen.
 3.4 Die Schulleitung entscheidet über die Aufteilung der Beschäftigungsgradprozente auf die einzelnen Lehrkräfte und legt die Aufgaben in Stellenbeschreibungen fest.

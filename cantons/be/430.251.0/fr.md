@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/116809/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/116815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.08.2018)
+du 28.03.2007 (état au 01.08.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -3046,6 +3046,7 @@ Décision
 05.07.2017
 30.05.2018
 30.05.2018
+19.09.2018
 
 44
 Entrée en vigueur
@@ -3066,6 +3067,7 @@ Entrée en vigueur
 01.08.2017
 01.08.2018
 01.08.2018
+01.08.2019
 
 Elément
 
@@ -3090,6 +3092,7 @@ Annexe 3A
 Titre 9.2b
 Annexe 1
 Annexe 1A
+Annexe 4
 
 modifié
 introduit
@@ -3106,6 +3109,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 
@@ -3126,6 +3130,7 @@ Contenu modifié
 17-036
 18-044
 18-044
+18-067
 
 45
 
@@ -4328,6 +4333,7 @@ Annexe 4
 Annexe 4
 Annexe 4
 Annexe 4
+Annexe 4
 
 26.02.2014
 26.10.2016
@@ -4346,6 +4352,7 @@ Annexe 4
 03.03.2010
 26.02.2014
 26.10.2016
+19.09.2018
 
 Entrée en vigueur
 01.08.2014
@@ -4365,12 +4372,14 @@ Entrée en vigueur
 01.08.2010
 01.08.2015
 01.08.2017
+01.08.2019
 
 Modification
 
 Référence ROB
 
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4405,6 +4414,7 @@ Contenu modifié
 10-27
 14-31
 16-071
+18-067
 
 1
 
@@ -5352,7 +5362,7 @@ est augmenté conformément à l’ordonnance de Direction.
 430.251.0-A4
 
 Annexe 4 aux articles 91 et 92
-(état au 01.08.2017)
+(état au 01.08.2019)
 
 Pools de l’école obligatoire: calcul et principe
 1. Pool de direction
@@ -5387,22 +5397,24 @@ Le pourcentage de degré d’occupation du pool de direction est calculé et
 
 430.251.0-A4
 Durant cette période, le pourcentage de degré d’occupation du pool de direction est ajusté pour le début de l’année scolaire suivante si l’écart entre
-le pourcentage de degré d’occupation non arrondi de référence et le nouveau pourcentage de degré d’occupation est supérieur aux valeurs ciaprès:
-5 pour cent de degré d’occupation pour les pools de direction égaux ou inférieurs à 60 pour cent de degré d’occupation,
-10 pour cent de degré d’occupation pour les pools de direction supérieurs
-à 60 pour cent de degré d’occupation.
-
+le pourcentage de degré d’occupation non arrondi établi pour l’année scolaire suivante et le pourcentage de degré d’occupation arrondi établi pour
+l’année scolaire en cours est supérieur aux valeurs ci-après:
+3 pour cent de degré d’occupation pour les pools de direction égaux ou inférieurs à 60 pour cent de degré d’occupation,
+6 pour cent de degré d’occupation pour les pools de direction supérieurs à
+60 pour cent de degré d’occupation.
 La formule porte sur 39 semaines d’école par an. L’Office de
 l’enseignement préscolaire et obligatoire, du conseil et de l’orientation fixe
 le facteur de conversion à appliquer pour calculer le pool de direction si le
 nombre de semaines d’école par an est différent.
+
 1.4 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
 l’orientation peut augmenter le pool de direction des écoles bilingues en relevant le facteur a de 0,03.
 1.5 Sur proposition de la direction de l’école, la commission scolaire décide de
 la répartition des ressources disponibles entre les différents membres de la
 direction d’école. Toujours sur proposition de la direction de l’école, elle
-peut transférer au pool général les pourcentages de degré d’occupation attribués au pool de direction. Les pourcentages transférés sont multipliés
-par le facteur 1,3. Un tel transfert peut être autorisé ou annulé pour le début d’un semestre.
+peut transférer au pool destiné aux tâches spéciales les pourcentages de
+degré d’occupation attribués au pool de direction. Les pourcentages transférés sont multipliés par le facteur 1,3. Un tel transfert peut être autorisé ou
+annulé pour le début d’un semestre.
 1.6 Le pool de direction est calculé indépendamment de la décharge horaire
 pour raison d’âge.
 
@@ -5436,12 +5448,13 @@ Le pourcentage du degré d’occupation du pool de direction est calculé et
 établi pour quatre ans.
 Durant cette période, le pourcentage de degré d’occupation du pool de direction de l’enseignement spécialisé est ajusté pour le début de l’année
 scolaire suivante si l’écart entre le pourcentage de degré d’occupation non
-arrondi de référence et le nouveau pourcentage de degré d’occupation est
-supérieur aux valeurs ci-après:
-5 pour cent de degré d’occupation pour les pools de direction de
+arrondi établi pour l’année scolaire suivante et le pourcentage de degré
+d’occupation arrondi établi pour l’année scolaire en cours est supérieur aux
+valeurs ci-après:
+3 pour cent de degré d’occupation pour les pools de direction de
 l’enseignement spécialisé égaux ou inférieurs à 60 pour cent de degré
 d’occupation.
-10 pour cent de degré d’occupation pour les pools de direction de
+6 pour cent de degré d’occupation pour les pools de direction de
 l’enseignement spécialisé supérieurs à 60 pour cent de degré
 d’occupation.
 La formule porte sur 39 semaines d’école par an. L’Office de
