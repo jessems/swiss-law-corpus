@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20190101-it-pdf-a.pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20190801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20190801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale amministrativo federale
 173.320.1
 
 (RTAF)
-del 17 aprile 2008 (Stato 1° gennaio 2019)
+del 17 aprile 2008 (Stato 1° agosto 2019)
 
 Il Tribunale amministrativo federale,
 visto l’articolo 16 capoverso 1 lettera a della legge del 17 giugno 20051
@@ -154,7 +154,7 @@ Corte plenaria al più tardi cinque giorni prima della nomina.
 
 2
 
-Abrogato dal n. I della D del TAF del 17 nov. 2015, con effetto dal 1° lug. 2016
+Abrogato dal n. I della Dec. del TAF del 17 nov. 2015, con effetto dal 1° lug. 2016
 (RU 2016 1373).
 
 Tribunale amministrativo federale. R
@@ -452,7 +452,7 @@ f.
 esercitare la funzione di superiore gerarchico del capo della cancelleria della
 corte;
 
-Introdotta dal n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+Introdotta dal n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
 
 Tribunale amministrativo federale. R
@@ -540,8 +540,8 @@ Comitato di conciliazione7
 
 1 Per la risoluzione di conflitti tra i giudici è costituito un Comitato di conciliazione.
 
-Esso si compone del presidente del Tribunale amministrativo federale e di altri
-cinque membri.
+Esso si compone del presidente del Tribunale amministrativo federale e di altri sei
+membri.8
 2 I membri sono eletti dalla Corte plenaria; la durata della carica è disciplinata
 
 dall’articolo 9 capoverso 1 LTAF. Essi non fanno parte della Commissione amministrativa e non presiedono una corte.
@@ -556,11 +556,11 @@ conciliazione presenta la relativa proposta.
 5 Il Comitato di conciliazione emana il regolamento riguardante la procedura e lo
 
 presenta per approvazione alla Corte plenaria.
-Art. 16a8
+Art. 16a9
 
 Commissione di conciliazione
 
-1 La Commissione di conciliazione secondo la legge federale del 24 marzo 19959
+1 La Commissione di conciliazione secondo la legge federale del 24 marzo 199510
 
 sulla parità dei sessi si compone di un presidente e un vicepresidente di sesso diverso nonché di quattro membri e quattro membri supplenti che rappresentano pariteticamente il datore di lavoro e i lavoratori. Essa conta un numero uguale di donne e di
 uomini.
@@ -575,22 +575,22 @@ plenti di sesso diverso, tra cui almeno uno scelto al proprio interno.
 
 sesso diverso. Questi sono nominati dalla Commissione amministrativa. Possono
 essere nominati anche specialisti esterni.
-5 La rappresentanza delle varie lingue ufficiali va presa adeguatamente in considera-
-
-zione nell’ambito della nomina di tutti i membri.
 
 6
 7
 8
 9
+10
 
 8
 
 Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017
 (RU 2017 3401).
-Introdotto dal n. I della D del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017
+Introdotto dal n. I della Dec. del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017
 (RU 2017 3401).
-Introdotto dal n. I della D del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017
+Nuovo testo giusta il n. I della Dec. del TAF del 25 giu. 2019, in vigore dal 1° ago. 2019
+(RU 2019 2203).
+Introdotto dal n. I della Dec. del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017
 (RU 2017 3401).
 RS 151.1
 
@@ -598,12 +598,15 @@ Tribunale amministrativo federale. R
 
 173.320.1
 
+5 La rappresentanza delle varie lingue ufficiali va presa adeguatamente in considera-
+
+zione nell’ambito della nomina di tutti i membri.
 6 La durata del mandato dei membri, compreso quello del presidente e del vicepresi-
 
 dente è di quattro anni. La rielezione è ammessa una sola volta.
 7 La procedura è retta per analogia dalle disposizioni dell’ordinanza del 10 dicembre
 
-200410 sulla commissione di conciliazione secondo la legge sulla parità dei sessi.
+200411 sulla commissione di conciliazione secondo la legge sulla parità dei sessi.
 
 Sezione 7: Firme
 Art. 17
@@ -613,7 +616,7 @@ collettivamente negli affari di competenza della Corte plenaria o della Commissi
 amministrativa.
 2 Il presidente della Conferenza dei presidenti e il segretario generale firmano collet-
 
-tivamente negli affari di competenza della Conferenza dei presidenti.11
+tivamente negli affari di competenza della Conferenza dei presidenti.12
 3 Il presidente del Tribunale amministrativo federale firma individualmente laddove
 
 l’affare è di sua esclusiva competenza.
@@ -627,7 +630,7 @@ Art. 18
 
 Numero e composizione
 
-1 Il Tribunale amministrativo federale consta di sei corti.12
+1 Il Tribunale amministrativo federale consta di sei corti.13
 2 Le corti sono composte dai giudici attribuiti loro dalla Corte plenaria.
 3 La Commissione amministrativa può ordinare ai giudici di prestare il loro concorso
 
@@ -642,15 +645,14 @@ corti per due anni e ne rende pubblica la composizione.
 2 Le domande di trasferimento ad un’altra corte vanno indirizzate alla Commissione
 
 amministrativa. Quest’ultima invita le corti interessate ad esprimersi in merito.
-
-10
 11
 12
+13
 
 RS 172.327.1
-Nuovo testo giusta il n. I della D del TAF del 12 dic. 2017, in vigore dal 1° gen. 2018
+Nuovo testo giusta il n. I della Dec. del TAF del 12 dic. 2017, in vigore dal 1° gen. 2018
 (RU 2018 3).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
 
 9
@@ -673,7 +675,7 @@ Art. 21
 Organizzazione
 
 Le corti si organizzano autonomamente nella misura in cui i compiti e l’organizzazione non siano definiti dalla LTAF o dal presente regolamento.
-Art. 2213
+Art. 2214
 
 Corti riunite
 
@@ -690,32 +692,32 @@ votazione; altrimenti, la decisione gli spetta.
 5 La Conferenza dei presidenti regola la procedura delle corti riunite in una direttiva.
 6 Le corti IV, V e VI regolano la procedura delle corti IV, V e VI riunite. A questa
 
-procedura non si applica il capoverso 1.14
+procedura non si applica il capoverso 1.15
 Art. 23
 
 Competenze
 
 1 La prima corte giudica le cause che riguardano principalmente le infrastrutture,
 
-l’ambiente, i tributi e il personale, come pure i procedimenti secondo la legge federale del 25 settembre 201515 sulle attività informative. Esercita la vigilanza
-sull’attività delle Commissioni di stima e dei loro presidenti.16
+l’ambiente, i tributi e il personale, come pure i procedimenti secondo la legge federale del 25 settembre 201516 sulle attività informative. Esercita la vigilanza
+sull’attività delle Commissioni di stima e dei loro presidenti.17
 2 La seconda corte giudica le cause che riguardano principalmente l’economia, la
 
 concorrenza e la formazione. Essa è competente a trattare i ricorsi contro le misure
 
-13
 14
 15
 16
+17
 
 10
 
-Nuovo testo giusta il n. I della D del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014
+Nuovo testo giusta il n. I della Dec. del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014
 (RU 2014 695).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
 RS 121
-Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° set. 2017
+Nuovo testo giusta il n. I della Dec. del TAF del 21 mar. 2017, in vigore dal 1° set. 2017
 (RU 2017 3805).
 
 Tribunale amministrativo federale. R
@@ -723,17 +725,17 @@ Tribunale amministrativo federale. R
 173.320.1
 
 di acquisizione soggette ad autorizzazione ai sensi della legge federale sulle attività
-informative.17
+informative.18
 3 La terza corte giudica le cause che riguardano principalmente le assicurazioni
 
-sociali e la sanità.18
+sociali e la sanità.19
 4 La quarta e la quinta corte giudicano le cause che riguardano principalmente il
 
-diritto d’asilo.19
+diritto d’asilo.20
 5 La sesta corte giudica le cause che riguardano principalmente il diritto degli strani-
 
-eri e la cittadinanza.20
-6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.21
+eri e la cittadinanza.21
+6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.22
 
 Art. 24
 
@@ -766,21 +768,21 @@ amministrativa.
 
 zione necessita dell’approvazione della Commissione amministrativa.
 
-17
 18
 19
 20
 21
+22
 
-Nuovo testo giusta il n. I della D del TAF del 6 nov. 2018, in vigore dal 1° gen. 2019
+Nuovo testo giusta il n. I della Dec. del TAF del 6 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 4305).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
-Introdotto dal n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+Introdotto dal n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
 
 11
@@ -956,7 +958,7 @@ corte non partecipi come ulteriore membro in virtù del regolamento della
 corte.
 
 3bis Il collegio giudicante può comprendere membri di corti diverse, in particolare se
-si tratta di statuire su quesiti concernenti ambiti giuridici comuni.22
+si tratta di statuire su quesiti concernenti ambiti giuridici comuni.23
 4 Le corti stabiliscono se e in che forma la composizione del collegio giudicante è
 
 resa nota alle parti.
@@ -983,11 +985,11 @@ Approvazione della motivazione della sentenza
 
 care la motivazione della sentenza soltanto con il consenso di tutti i giudici interessati, riservate le modifiche di carattere meramente redazionale.
 
-22
+23
 
 14
 
-Introdotto dal n. I della D del TAF del 19 set. 2017, in vigore dal 1° dic. 2017
+Introdotto dal n. I della Dec. del TAF del 19 set. 2017, in vigore dal 1° dic. 2017
 (RU 2017 5767).
 
 Tribunale amministrativo federale. R
@@ -1034,18 +1036,18 @@ Art. 38
 
 Diritto previgente: abrogazione e modifica
 
-1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200623 è
+1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200624 è
 
 abrogato.
-2 …24
+2 …25
 
 Art. 39
 
 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200225 sul Parla23
-24
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200226 sul Parla24
 25
+26
 
 [RU 2006 5287]
 La mod. può essere consultata alla RU 2008 2189.
@@ -1074,7 +1076,7 @@ Disposizioni transitorie degli articoli 32 e 35
 1 Ai procedimenti pendenti si applica il nuovo diritto.
 2 I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento
 
-dell’11 dicembre 200626 del Tribunale amministrativo federale prima dell’entrata in
+dell’11 dicembre 200627 del Tribunale amministrativo federale prima dell’entrata in
 vigore del presente regolamento rimangono intatti.
 Art. 42
 
@@ -1082,7 +1084,7 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
-26
+27
 
 16
 
@@ -1092,7 +1094,7 @@ Il presente regolamento entra in vigore il 1° giugno 2008.
 
 Tribunale amministrativo federale. R
 
-Allegato27
+Allegato28
 (art. 23 cpv. 6)
 
 Ripartizione delle cause
@@ -1102,7 +1104,7 @@ Prima corte
 
 La prima corte giudica le cause in materia di:
 
-27
+28
 
 –
 
@@ -1199,9 +1201,8 @@ circolazione e trasporti;
 –
 
 protezione dell’ambiente e delle acque;
-Nuovo testo giusta il n. II della D del TAF del 17 nov. 2015 (RU 2016 1373). Aggiornato
-dal n. II delle D del TAF del 21 mar. 2017 (RU 2017 3805) e del 6 nov. 2018, in vigore
-dal 1° gen. 2019 (RU 2018 4305).
+Nuovo testo giusta il n. II della Dec. del TAF del 17 nov. 2015 (RU 2016 1373). Aggiornato dal n. II delle Dec. del TAF del 21 mar. 2017 (RU 2017 3805) e del 6 nov. 2018, in
+vigore dal 1° gen. 2019 (RU 2018 4305).
 
 17
 
@@ -1475,8 +1476,8 @@ Sesta corte
 nanza, in quanto non siano competenti la quarta o la quinta corte.
 2 La sesta corte giudica inoltre le cause in materia di:
 
-28
 29
+30
 
 20
 
@@ -1516,7 +1517,7 @@ all’estero;
 
 –
 
-aiuto sociale giusta la legge federale del 26 settembre 201428 concernente
+aiuto sociale giusta la legge federale del 26 settembre 201429 concernente
 persone e istituzioni svizzere all’estero;
 
 –
@@ -1526,7 +1527,7 @@ soggiorno all’aeroporto (diritto degli stranieri);
 
 –
 
-divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199729
+divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199730
 sulle misure per la salvaguardia della sicurezza interna;
 
 –
