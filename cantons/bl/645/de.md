@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "645"
 title: "Schulgesundheitsgesetz"
 lang: "de"
-version: "1997-08-11"
-source: "https://www.lexfind.ch/tolv/7219/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/227358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1996"
 format: "pdf"
 ---
@@ -13,186 +13,243 @@ format: "pdf"
 
 645
 
-Schulgesundheitsgesetz *
-Vom 12. Dezember 1955 (Stand 11. August 1997)
+Schulgesundheitsgesetz
+Vom 17. Januar 2019 (Stand 1. August 2019)
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
+beschliesst:2)
 
-Der Landrat des Kantons Basel-Landschaft beschliesst auf Antrag des Regierungsrates als Gesetz:1)
-
-1 Allgemeines
+1 Allgemeine Bestimmungen
 § 1
-Organisation und Aufgabe
+Zweck
 1
-Der gesundheitliche Dienst in den Schulen umfasst den schulärztlichen und
-den schulzahnärztlichen Dienst. Er hat die Aufgabe, die Gesundheit der Schüler zu überwachen und zu fördern. Der gesamte gesundheitliche Dienst in den
-Schulen ist der Sanitätsdirektion unterstellt. *
+Dieses Gesetz regelt die Organisation der schulgesundheitlichen Untersuchungen und die Aufgaben der Schulärztinnen und Schulärzte an den Schulen.
 2
-Der schulzahnärztliche Dienst ist Bestandteil der Kinder- und Jugendzahnpflege und wird in einem separaten Gesetz geregelt. *
+Es bezweckt eine möglichst frühe Erkennung gesundheitlicher Beeinträchtigungen der Schülerinnen und Schüler und die Schaffung einer für das Lernen
+günstigen Umgebung in der Schule.
 § 2
-Unterstellung unter das Gesetz
+Geltungsbereich
 1
-Der gesundheitliche Dienst umfasst sämtliche privaten und öffentlichen Schulen der Primar- und Realschulstufe. Staat und Gemeinden sowie private Inhaber solcher Schulen haben den gesundheitlichen Dienst gemäss den Bestimmungen dieses Gesetzes einzurichten. Sämtliche Schüler, der ganze Lehrkörper, die Angestellten der Heime und privaten Schulen sowie die Schulabwarte
-sind dem gesundheitlichen Dienst unterstellt. Zum Lehrkörper gehören auch
-die Pfarrer der drei Landeskirchen, sofern sie innerhalb der Schulräume oder
-des Stundenplanes Religionsunterricht erteilen. Die Kindergärten und Privatschulen sind nur dem schulärztlichen Dienst angeschlossen.
-1bis
-... *
+Dieses Gesetz gilt für die öffentlichen und privaten Schulen, welche Ausbildungen während der obligatorischen Schulzeit anbieten.
 2
-Dem Landrat steht das Recht zu, den gesundheitlichen Dienst in geeigneter
-Weise auf nicht mehr schulpflichtige Jugendliche, die in einem Lehrverhältnis
-stehen oder eine öffentliche Schule besuchen, sowie auf die betreffenden Lehrpersonen auszudehnen. Er regelt auch die Kostendeckung im Sinne der §§ 17
-und 18.
+Für alle übrigen öffentlichen und privaten Schulen, welche dem Bildungsgesetz unterstehen, gilt dieses Gesetz mit Ausnahme der Bestimmungen über die
+schulgesundheitlichen Untersuchungen.
+3
+Dieses Gesetz regelt ferner die Übernahme der Kosten der vom Bund angeordneten medizinischen Untersuchungen von angehenden Lernenden.
 
-1) In der Volksabstimmung vom 4. März 1956 angenommen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 21.55
-
-2
-
-645
-
-2 Der schulärztliche Dienst
-2.1 Organisation
+2 Organisation
 § 3
-Aufsicht
+Direktion
 1
-In den öffentlichen Schulen führen die zuständigen Schulpflegen die Aufsicht.
-Die Vorschriften für die Schulpflegen gelten sinngemäss auch für die Aufsichtskommissionen der Heime sowie für Private, denen Heim- oder Privatschulen
-unterstellt sind.
-§ 4*
-Wahl der Schulärzte
-1
-Die ärztlichen Untersuchungen werden von eidgenössisch diplomierten
-Ärzten durchgeführt. Diese werden von der Sanitätsdirektion auf Vorschlag der
-Schulpflegen gewählt.
-§ 5
-Schulärztliche Beratung der Schulpflegen
-1
-Der Schularzt ist berechtigt und auf Verlangen der Schulpflege verpflichtet, an
-deren Verhandlungen über Gegenstände der Gesundheitspflege in der Schule
-mit beratender Stimme teilzunehmen.
-2.2 Untersuchung, Schulhygiene, Sanierungsmassnahmen
-§ 6
-Schüleruntersuchungen durch die Schulärzte, Freie Arztwahl
-1
-Die Schüler werden während der obligatorischen Schulzeit periodisch auf ihren allgemeinen Gesundheitszustand untersucht. Die erste Untersuchung hat
-im 1. Schuljahr zu erfolgen. Für die Erfassung tuberkulöser Erkrankungen sind
-spezielle Kontrollen durchzuführen. *
-2
-Ausnahmsweise können Eltern ihre Kinder anstatt vom Schularzt durch einen
-andern eidgenössisch diplomierten Arzt kontrollieren lassen. Die Kosten hiefür
-haben sie selbst zu tragen. Das Ergebnis der Untersuchung ist vom untersuchenden Arzt dem Schularzte umgehend schriftlich mitzuteilen.
-§ 7
-Ärztlicher Kontrolldienst
-1
-Der Schularzt steht den Schulpflegen und der Lehrerschaft auch ausserhalb
-der periodischen Untersuchungen zu Kontrollen zur Verfügung. Beim Auftreten
-ansteckender Krankheiten trifft er in Verbindung mit der Schulpflege die notwendigen Massnahmen. Die Anordnungen der Sanitätsdirektion bleiben vorbehalten.
+Die für das Gesundheitswesen zuständige Direktion («Direktion») vollzieht
+dieses Gesetz, soweit dieses kein anderes Vollzugsorgan bezeichnet.
+1) SGS 100
+2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. März 2019. Mit Verfügung der
+Landeskanzlei vom 25. März 2019 für rechtskräftig erklärt.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 21.55
+GS 2019.037
 
 645
+
+2
+
+Die Direktion:
+a.
+übt die Aufsicht über die Schulärztinnen und Schulärzte sowie über die
+Schulen beim Vollzug dieses Gesetzes aus;
+b.
+legt auf Antrag der Schulgesundheitskommission den Umfang und den
+Ablauf der schulgesundheitlichen Untersuchungen sowie die Laufkarten
+und Formulare fest;
+c.
+wählt die Schulärztinnen und Schulärzte.
+2
+
+§ 4
+Schulgesundheitskommission, Wahl
+1
+Die Schulgesundheitskommission wird vom Regierungsrat auf eine Amtsperiode von 4 Jahren gewählt.
+2
+Der Kommission gehören mindestens 2 Ärztinnen oder Ärzte, je 1 Vertreterin
+oder 1 Vertreter eines Schulrats, einer Schulleitung und der Gemeinden sowie
+je 1 Vertreterin oder 1 Vertreter der für das Gesundheitswesen und der für die
+Bildung zuständigen Direktion an.
+3
+Die Kommission konstituiert sich selbst, wobei der Vorsitz von einer Ärztin
+oder einem Arzt übernommen wird.
+§ 5
+Schulgesundheitskommission, Aufgaben
+1
+Die Schulgesundheitskommission hat insbesondere folgende Aufgaben im
+Bereich Gesundheit in der Schule:
+a.
+Antragstellung an die Direktion über den Umfang und den Ablauf der
+schulgesundheitlichen Untersuchungen;
+b.
+Unterstützung und Beratung der Direktion;
+c.
+Abgabe von Empfehlungen an die Schulen;
+d.
+Mitwirkung bei der Planung und Durchführung von Erhebungen.
+§ 6
+Schulleitungen und Schulräte, Aufgaben
+1
+Die Schulleitung trägt die Verantwortung für die Umsetzung der Vorgaben
+dieses Gesetzes an ihrer Schule.
+2
+Sie trifft insbesondere die notwendigen Massnahmen zur Sicherstellung
+angemessener hygienischer Verhältnisse in den Schulhäusern.
+3
+Der Schulrat kontrolliert die Umsetzung und schlägt der Direktion die
+Schulärztinnen und Schulärzte zur Wahl vor.
+4
+In den privaten Heimen und den Privatschulen werden die Aufgaben der
+Schulleitung und des Schulrats sinngemäss von den entsprechenden Schulleitungen und Organen der Trägerschaft wahrgenommen.
+§ 7
+Schulärztinnen und Schulärzte, Wahl
+1
+Jede Schule verfügt über mindestens 1 Schulärztin oder 1 Schularzt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.037
 
 3
+
+645
+
+Die Schulärztinnen und Schulärzte werden von der Direktion auf Antrag des
+Schulrats gewählt.
+3
+Wählbar sind Ärztinnen und Ärzte mit Bewilligung zur Berufsausübung in
+eigener fachlicher Verantwortung im Kanton oder in einem Nachbarkanton.
+2
 
 § 8
-Kontrolle der hygienischen Verhältnisse
+Schulärztinnen und Schulärzte, Aufgaben
 1
-Die Aufsicht über die hygienischen Verhältnisse in den Schulen und Kindergärten untersteht der Schulpflege. Der Reinigung der Unterrichtsräume, Gänge
-und Abortanlagen ist besondere Aufmerksamkeit zu schenken.
-§ 9
-Untersuchung der Lehrpersonals und der Angestellten
-1
-Lehrpersonen und Angestellte, die gemäss § 2 dem Gesetz unterstellt sind,
-haben sich vor dem Dienstantritt und periodisch alle zwei Jahre einer ärztlichen
-Untersuchung zu unterziehen.
-
-3 ... *
-§ 10 *
-
-…
-
-§ 11 *
-
-…
-
-§ 12 *
-
-…
-
-§ 13 *
-
-…
-
-§ 14 *
-
-…
-
-§ 15 *
-
-…
-
-§ 16 *
-
-…
-
-4 Kostenverteilung
-4.1 Schulärztlicher Dienst
-§ 17 *
-Untersuchungskosten, Drucksachen
-1
-Die Kosten für die Untersuchungen der dem schulärztlichen Dienst unterstellten Personen gehen zulasten des Schulträgers.
-2
-Privaten Kinder- und Erziehungsheimen sowie Privatschulen vergütet der
-Kanton die Hälfte dieser Kosten.
-3
-Der Kanton übernimmt die Kosten für die Drucksachen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 21.55
-
-645
-
-4
-4
-
-Die Kosten der vom Bund angeordneten ärztlichen Untersuchungen von Lehrlingen in Betrieben im Kantonsgebiet gehen zulasten: *
+Die Schulärztin oder der Schularzt:
 a.
-des Lehrbetriebes, wenn dieser über einen werkärztlichen Dienst verfügt;
+führt die schulgesundheitlichen Untersuchungen durch;
 b.
-der Lehrbetriebe des Kantons und der Einwohner- und Bürgergemeinden;
+steht der Schule für die Beratung in gesundheitlichen Fragen im Allgemeinen sowie zu einzelnen Schülerinnen und Schülern im Besonderen zur
+Verfügung;
 c.
-des Kantons in den übrigen Fällen.
+trifft beim Auftreten ansteckender Krankheiten in Zusammenarbeit mit der
+Kantonsärztin oder dem Kantonsarzt und der Schulleitung die notwendigen Massnahmen.
+
+3 Schulgesundheitliche Untersuchungen
+§ 9
+Untersuchungen
+1
+Die schulgesundheitlichen Untersuchungen finden beim Schuleintritt und
+während der obligatorischen Schulzeit insgesamt dreimal statt.
+2
+Sie umfassen:
+a.
+eine Untersuchung des allgemeinen Gesundheitszustands;
+b.
+eine Beratung der Erziehungsberechtigten oder der Schülerinnen und
+Schüler;
+c.
+eine Kontrolle des Impfstatus.
+3
+In der Sekundarschule finden die Untersuchung des Gesundheitszustandes
+und die Beratung nur auf Wunsch der Schülerin oder des Schülers statt.
+4
+Die Erziehungsberechtigten können wählen, ob sie die Untersuchungen auf
+eigene Kosten von einer Ärztin oder einem Arzt der eigenen Wahl mit Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung oder von der
+Schulärztin oder dem Schularzt durchführen lassen.
 5
-Medizinische Eignungsuntersuchungen vor dem Lehrstellenantritt gehen zulasten des Lehrlings oder des künftigen Lehrbetriebes. *
-2. ... *
-§ 18 *
-
-…
-
-5 Inkraftsetzung und Vollzug
-§ 19
+Der Regierungsrat regelt den Zeitpunkt und die Rahmenbedingungen der Untersuchungen.
+§ 10
+Dokumentation, Schweigepflicht
 1
-Beschwerden gegen den schulärztlichen Dienst sind innert 10 Tagen an den
-Regierungsrat zu richten. *
-§ 20
-1
-Dieses Gesetz unterliegt der Volksabstimmung 1). Der Landrat setzt es in
-Kraft2). Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-1) In der Volksabstimmung vom 4. März 1956 angenommen.
-2) In Kraft sei 1. Mai 1956.
-
+Die Ärztin oder der Arzt:
+a.
+dokumentiert das Ergebnis der Untersuchungen;
+b.
+teilt auffällige Befunde und allfällige Empfehlungen den Erziehungsberechtigten beziehungsweise der Schülerin oder dem Schüler mit;
 * Änderungstabellen am Schluss des Erlasses
 
-GS 21.55
+GS 2019.037
+
+4
 
 645
 
+c.
+bestätigt die Durchführung der Untersuchungen gegenüber der Schule.
+2
+Die Mitarbeitenden der Schule, welche Daten der schulgesundheitlichen Untersuchungen bearbeiten, unterstehen der Schweigepflicht.
+3
+Der Regierungsrat regelt die Einzelheiten.
+§ 11
+Verantwortung der Erziehungsberechtigten
+1
+Bei auffälligen Befunden sind die Erziehungsberechtigten für weitere ärztliche
+Abklärungen und Behandlungen sowie für deren Finanzierung verantwortlich.
+2
+Die Erziehungsberechtigten orientieren die Schule über Befunde, welche für
+den Unterricht und die Schulveranstaltungen von Bedeutung sein könnten.
+
+4 Kosten
+§ 12
+Schulträger
+1
+Der Schulträger übernimmt die Kosten der Schulärztinnen und Schulärzte für:
+a.
+die schulgesundheitlichen Untersuchungen, sofern diese nicht gemäss
+§ 9 Abs. 4 von den Erziehungsberechtigten getragen werden;
+b.
+die Beratung der Schule in gesundheitlichen Fragen;
+c.
+den Aufwand beim Auftreten ansteckender Krankheiten.
+2
+Der Regierungsrat legt die Tarife und Abrechnungsmodalitäten fest.
+3
+Der Schulträger übernimmt die Kosten für die Sicherstellung der hygienischen
+Verhältnisse in den Schulhäusern sowie für die notwendigen Massnahmen
+beim Auftreten ansteckender Krankheiten.
+§ 13
+Ärztliche Untersuchungen von Lernenden
+1
+Der Kanton übernimmt die Kosten der vom Bund angeordneten medizinischen Eignungsuntersuchungen vor Beginn der beruflichen Grundbildung in
+Betrieben im Kantonsgebiet.
+2
+Der Regierungsrat regelt die Einzelheiten.
+§ 14
+Drucksachen
+1
+Der Kanton stellt die Drucksachen unentgeltlich zur Verfügung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.037
+
 5
+
+645
+
+5 Schlussbestimmungen
+§ 15
+Rechtspflege
+1
+Gegen Verfügungen der Schulleitung kann innert 10 Tagen seit ihrer Eröffnung beim Schulrat Beschwerde erhoben werden.
+2
+Gegen Verfügungen und Entscheide der Direktion und des Schulrates kann
+innert 10 Tagen seit ihrer Eröffnung beim Regierungsrat Beschwerde erhoben
+werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.037
+
+645
+
+6
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -205,233 +262,23 @@ Wirkung
 
 Publiziert mit
 
-12.12.1955
+17.01.2019
 
-01.05.1956
+01.08.2019
 
 Erlass
 
 Erstfassung
 
-GS 21.55
-
-10.12.1973
-
-01.07.1974
-
-§ 1 Abs. 1
-
-geändert
-
-GS 25.391
-
-05.06.1978
-
-01.07.1979
-
-§4
-
-totalrevidiert
-
-GS 26.804
-
-26.04.1979
-
-14.04.1980
-
-§ 6 Abs. 1
-
-geändert
-
-GS 27.203
-
-23.06.1982
-
-01.01.1983
-
-§ 17
-
-totalrevidiert
-
-GS 28.159
-
-08.05.1989
-
-01.01.1990
-
-Erlasstitel
-
-geändert
-
-GS 30.160
-
-08.05.1989
-
-01.01.1990
-
-§ 17 Abs. 4
-
-geändert
-
-GS 30.160
-
-08.05.1989
-
-01.01.1990
-
-§ 17 Abs. 5
-
-geändert
-
-GS 30.160
-
-19.09.1996
-
-11.08.1997
-
-§ 1 Abs. 2
-
-eingefügt
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 2 Abs. 1bis
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-Titel 3
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 10
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 11
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 12
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 13
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 14
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 15
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 16
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-Titel 2.
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 18
-
-aufgehoben
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 19 Abs. 1
-
-geändert
-
-GS 32.718
-
-19.09.1996
-
-11.08.1997
-
-§ 19 Abs. 1
-
-geändert
-
-GS 32.718
+GS 2019.037
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 21.55
+GS 2019.037
 
 645
 
-6
+7
 
 Änderungstabelle - Nach Artikel
 Element
@@ -446,227 +293,17 @@ Publiziert mit
 
 Erlass
 
-12.12.1955
+17.01.2019
 
-01.05.1956
+01.08.2019
 
 Erstfassung
 
-GS 21.55
-
-Erlasstitel
-
-08.05.1989
-
-01.01.1990
-
-geändert
-
-GS 30.160
-
-§ 1 Abs. 1
-
-10.12.1973
-
-01.07.1974
-
-geändert
-
-GS 25.391
-
-§ 1 Abs. 2
-
-19.09.1996
-
-11.08.1997
-
-eingefügt
-
-GS 32.718
-
-§ 2 Abs. 1bis
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§4
-
-05.06.1978
-
-01.07.1979
-
-totalrevidiert
-
-GS 26.804
-
-§ 6 Abs. 1
-
-26.04.1979
-
-14.04.1980
-
-geändert
-
-GS 27.203
-
-Titel 3
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 10
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 11
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 12
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 13
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 14
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 15
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 16
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 17
-
-23.06.1982
-
-01.01.1983
-
-totalrevidiert
-
-GS 28.159
-
-§ 17 Abs. 4
-
-08.05.1989
-
-01.01.1990
-
-geändert
-
-GS 30.160
-
-§ 17 Abs. 5
-
-08.05.1989
-
-01.01.1990
-
-geändert
-
-GS 30.160
-
-Titel 2.
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 18
-
-19.09.1996
-
-11.08.1997
-
-aufgehoben
-
-GS 32.718
-
-§ 19 Abs. 1
-
-19.09.1996
-
-11.08.1997
-
-geändert
-
-GS 32.718
-
-§ 19 Abs. 1
-
-19.09.1996
-
-11.08.1997
-
-geändert
-
-GS 32.718
+GS 2019.037
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 21.55
+GS 2019.037
 
 Erlasstitel
 
@@ -678,18 +315,20 @@ SGS-Nr.
 
 GS-Nr.
 
-21.55
+2019.037
 
-Erlassdatum 12. Dezember 1955
+Erlassdatum 17. Januar 2019
 In Kraft seit
 
-1. Mai 1956
+1. August 2019
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2.
+Lesung), woselbst weitere Links auf die entsprechende
+Landratsvorlage, auf den Kommissionsbericht an den Landrat und
+das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch
+absteigend)
 Datum
 
 GS-Nr.
@@ -697,6 +336,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+17.01.2019
+
+2019.037
+
+01.08.2019
+
+LRV 2018-589, Totalrevision
 
 19.09.1996
 
@@ -735,3 +382,9 @@ LRV 1996-016
 25.391
 
 1. Juli 1974
+
+12.12.1955
+
+21.55
+
+1. Mai 1956
