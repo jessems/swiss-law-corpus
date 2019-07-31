@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "935.901"
-title: "Verordnung über das Prostitutionsgewerbe"
+title: "Prostitutionsgewerbeverordnung"
 lang: "fr"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/133481/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/133484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23789"
 format: "pdf"
 ---
@@ -14,14 +14,16 @@ format: "pdf"
 935.901
 
 Ordonnance
-sur l’exercice de la prostitution (OEP)
-du 05.12.2012 (état au 01.11.2017)
+sur l’exercice de la prostitution * (OEP)
+du 05.12.2012 (état au 01.08.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 19 et 25 de la loi du 7 juin 2012 sur l’exercice de la prostitution
 (LEP)1),
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
+
+1 Procédure *
 Art. 1
 Procédure de demande d’autorisation
 1
@@ -44,7 +46,6 @@ c
 d
 e
 f
-
 1)
 
 nom, prénom, sexe, date de naissance, adresse, lieu d’origine ou, pour
@@ -129,6 +130,8 @@ Emolument
 L’émolument perçu par l’autorité compétente pour l’autorisation en vertu de
 l’article 15 LEP est déterminé selon les prescriptions de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur
 les émoluments; OEmo)1).
+
+2 Devoirs *
 Art. 5
 
 Devoirs des titulaires d’une autorisation
@@ -160,7 +163,6 @@ y sont reportées sans délai.
 
 L’autorité compétente pour l’autorisation peut poser des exigences quant à la
 forme du registre.
-
 1)
 
 RSB 154.21
@@ -183,12 +185,20 @@ l’autorité compétente pour l’autorisation.
 2
 
 Dans les locaux accueillant l’activité soumise à autorisation au sens de l’article 5, alinéa 1, lettre a LEP, la personne titulaire de l’autorisation affiche, de
-façon bien visible et en plusieurs langues, les offres d’informations ainsi que
-les adresses et numéros de téléphones des fournisseurs de prestations définis
-à l’article 58, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 1) qui
-proposent les services prévus à l’article 71, lettre e LASoc. Elle indique de plus
-les numéros de téléphone de la Police cantonale et de l’autorité compétente
-pour l’autorisation.
+façon bien visible et en plusieurs langues, *
+a*
+
+b*
+c*
+
+les offres d’informations ainsi que les adresses et numéros de téléphone
+des fournisseurs de prestations définis à l’article 58, alinéa 2 de la loi du
+11 juin 2001 sur l’aide sociale (LASoc) 1) qui proposent les services prévus
+à l’article 71, alinéa 1, lettre e LASoc;
+les offres d’aide destinées aux victimes de la traite d’êtres humains, ainsi
+que les adresses et numéros de téléphone des fournisseurs de prestations correspondants;
+les numéros de téléphone de la Police cantonale et de l’autorité qui octroie l’autorisation.
+
 Art. 7
 
 3. Mesures dans les domaines de la sécurité, de la propreté et de
@@ -200,6 +210,8 @@ b
 c*
 d*
 
+1)
+
 les locaux, le mobilier et la literie sont régulièrement nettoyés;
 les personnes exerçant la prostitution disposent d’un espace suffisant et
 d’installations sanitaires offrant la possibilité de se doucher;
@@ -208,40 +220,36 @@ de ces personnes gratuitement;
 pour prévenir la transmission du VIH/sida et d'autres maladies sexuellement transmissibles, du matériel d'information approprié est mis à disposition en plusieurs langues gratuitement dans les locaux, de manière bien
 visible.
 
-Art. 8
-Commission sur l’exercice de la prostitution
-1
-La Commission sur l’exercice de la prostitution (ComEP) siège en tant qu’organe de conseil spécialisé pour le canton et les communes.
-2
-
-a
-b
-c
-1)
-
-Elle est composée de personnes représentant
-la Police cantonale,
-le Ministère public,
-les préfectures,
 RSB 860.1
 
 5
 
 935.901
 
-d
-e
-f
-g
-h
+3 Commission sur l’exercice de la prostitution *
+Art. 8
+*
+1
+La Commission sur l’exercice de la prostitution (ComEP) siège en tant qu’organe de conseil spécialisé pour le canton et les communes.
+2
 
+Elle est composée de personnes représentant
+
+a * les préfectures (présidence),
+b * la Police cantonale,
+c * le Ministère public,
+d
 l’Office de la population et des migrations,
+e
 la Direction de la santé publique et de la prévoyance sociale,
+f
 l’autorité du marché du travail de la Direction de l’économie publique,
+g
 les communes concernées par l’activité de prostitution,
-les fournisseurs de prestations définis à l’article 58, alinéa 2 LASoc.
+h * les fournisseurs de prestations définis à l’article 58, alinéa 2 LASoc,
+i * l’Intendance des impôts.
 3
-Elle
+La ComEP *
 a
 
 s’informe régulièrement des derniers développements dans le domaine de
@@ -252,21 +260,25 @@ fournisseurs de prestations définis à l’article 58, alinéa 2 LASoc;
 c
 fait des propositions à la Direction de la police et des affaires militaires en
 vue de modifications de la législation par le Conseil-exécutif;
-d
-évalue l’efficacité des mesures prises dans le domaine de l’exercice de la
-prostitution et présente un rapport annuel au Conseil-exécutif.
+d * contrôle l’efficacité des mesures prises dans le domaine de l’exercice de
+la prostitution et, en cas de besoin ou sur demande, en fait rapport à la Direction de la police et des affaires militaires.
 4
-Elle siège au minimum une fois par année.
+…*
 5
 
-Le Conseil-exécutif en nomme les membres et désigne la présidence sur proposition de la Direction de la police et des affaires militaires. Pour le surplus, la
-commission se constitue elle-même.
+La Direction de la police et des affaires militaires en nomme les membres sur
+proposition des autorités et services visés à l’alinéa 2. Pour le surplus, la commission se constitue elle-même. *
 6
 
-La période de fonction des membres est de quatre ans et le mandat peut être
-renouvelé.
+La période de fonction des membres est de quatre ans et le mandat est prolongé tacitement, dans la mesure où la Direction de la police et des affaires militaires ne procède pas à une nouvelle nomination au sens de l’alinéa 5. *
+
+935.901
+
+6
+
+4 Protection des données *
 Art. 9
-Collecte de données électroniques et protection des données
+*
 1
 L’autorité compétente pour l’autorisation gère une base de données électronique contenant les informations suivantes:
 a
@@ -285,14 +297,6 @@ L’Office de gestion et de surveillance de la Direction de la justice, des affa
 communales et des affaires ecclésiastiques est responsable de la protection
 des données, conformément à l’article 8, alinéa 2 de la loi du 19 février 1986
 sur la protection des données (LCPD)1).
-1)
-
-RSB 152.04
-
-935.901
-
-6
-
 3
 
 Le droit d’obtenir des renseignements et de consulter des documents est soumis aux dispositions de la législation relative à la protection des données.
@@ -301,6 +305,8 @@ Le droit d’obtenir des renseignements et de consulter des documents est soumis
 L’autorité compétente pour l’autorisation supprime les données relatives à
 une personne titulaire de l’autorisation au plus tard dix ans après expiration de
 l’autorisation.
+
+5 Dispositions finales *
 Art. 10
 Modification d’actes législatifs
 1
@@ -309,41 +315,106 @@ Les actes législatifs suivants sont modifiés:
 2.
 
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la police et des affaires militaires (Ordonnance d’organisation
-POM, OO POM):1)
+POM, OO POM):2)
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (Ordonnance sur les émoluments; OEmo):2)
+cantonale (Ordonnance sur les émoluments; OEmo): 3)
 
 Art. 11
-Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1er avril 2013.
-
-Berne, le 5 décembre 2012
+…*
 
 1)
 2)
+3)
 
+Entrée en vigueur
+
+RSB 152.04
 RSB 152.221.141
 RSB 154.21
+
+7
+
+935.901
+
+T1 Disposition transitoire de la modification du 12.06.2019 *
+Art. T1-1 *
+1
+Les membres de la ComEP nommés par le Conseil-exécutif restent en fonction au moment de l’entrée en vigueur de la présente modification, dans la mesure où les autorités et services visés à l’article 8, alinéa 2 ne soumettent pas
+d'autre proposition à la Direction de la police et des affaires militaires.
+
+Berne, le 5 décembre 2012
 
 Au nom du Conseil-exécutif,
 le président: Rickenbacher
 le chancelier: Nuspliger
 
-7
-
 935.901
+
+8
 
 Tableau des modifications par date de décision
 Décision
 05.12.2012
 30.08.2017
 30.08.2017
+12.06.2019
 
 Entrée en vigueur
 01.04.2013
 01.11.2017
 01.11.2017
+01.08.2019
+
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Elément
 
@@ -354,45 +425,251 @@ Référence ROB
 Texte législatif
 Art. 7 al. 1, c
 Art. 7 al. 1, d
+Titre de l'acte législatif
+Titre 1
+Titre 2
+Art. 6 al. 2
+Art. 6 al. 2, a
+Art. 6 al. 2, b
+Art. 6 al. 2, c
+Titre 3
+Art. 8
+Art. 8 al. 2, a
+Art. 8 al. 2, b
+Art. 8 al. 2, c
+Art. 8 al. 2, h
+Art. 8 al. 2, i
+Art. 8 al. 3
+Art. 8 al. 3, d
+Art. 8 al. 4
+Art. 8 al. 5
+Art. 8 al. 6
+Titre 4
+Art. 9
+Titre 5
+Art. 11 al. 1
+Titre T1
+Art. T1-1
 
 première version
 modifié
 introduit
+modifié
 
 13-7
 17-043
 17-043
+19-038
+
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+titre modifié
+introduit
+abrogé
+introduit
+introduit
+
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+
+9
 
 935.901
-
-8
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
-Texte législatif
-Art. 7 al. 1, c
-Art. 7 al. 1, d
-
-05.12.2012
-30.08.2017
-30.08.2017
-
-Entrée en vigueur
-01.04.2013
-01.11.2017
-01.11.2017
-
 Modification
 
 Référence ROB
 
+05.12.2012
+12.06.2019
+
+Entrée en vigueur
+01.04.2013
+01.08.2019
+
+Texte législatif
+Titre de l'acte législatif
+Titre 1
+Titre 2
+Art. 6 al. 2
+Art. 6 al. 2, a
+Art. 6 al. 2, b
+Art. 6 al. 2, c
+Art. 7 al. 1, c
+Art. 7 al. 1, d
+Titre 3
+Art. 8
+Art. 8 al. 2, a
+Art. 8 al. 2, b
+Art. 8 al. 2, c
+Art. 8 al. 2, h
+Art. 8 al. 2, i
+Art. 8 al. 3
+Art. 8 al. 3, d
+Art. 8 al. 4
+Art. 8 al. 5
+Art. 8 al. 6
+Titre 4
+Art. 9
+Titre 5
+Art. 11 al. 1
+Titre T1
+Art. T1-1
+
 première version
 modifié
-introduit
 
 13-7
+19-038
+
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+30.08.2017
+30.08.2017
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
+
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.11.2017
+01.11.2017
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+titre modifié
+introduit
+abrogé
+introduit
+introduit
+
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
 17-043
 17-043
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
+19-038
