@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.31"
 title: "Verordnung über das Rettungswesen"
 lang: "de"
-version: "2018-07-01"
-source: "https://zh.odat.ch/cc/813.31-101.html"
+version: "2019-08-01"
+source: "https://zh.odat.ch/cc/813.31-106.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24077"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,13 +26,15 @@ verfügt:
 
 Die Rettungseinsätze und Verlegungstransporte werden nach Massgabe des Gesundheitszustandes der Patientin oder des Patienten in die Kategorien A bis F gemäss Anhang 1 eingeteilt.
 
-###### § 2 Einsätze der Kategorien A bis D
+###### § 2[^4] Einsätze der Kategorien A bis D
 
 <sup>1</sup> Einsätze der Kategorien A bis D sowie Isolettentransporte nach § 39 Abs. 2 werden durch die Einsatzleitzentrale (ELZ) disponiert.
 
-<sup>2</sup> Die ELZ bietet die Einsatzmittel direkt auf. Sie kann weitere Ressourcen aufbieten.
+<sup>2</sup> Die ELZ bietet die Einsatzmittel direkt oder über die verantwortliche Leitstelle des Luftrettungsdienstes auf. Sie kann weitere Ressourcen aufbieten.
 
-<sup>3</sup> Rettungsdienste setzen für ihre Alarmierung und die Kommunikation die von der ELZ festgelegten technischen Mittel ein.
+<sup>3</sup> Soweit es um die Flugsicherheit geht, erfolgt die Koordination durch die Leitstelle des jeweiligen Luftrettungsdienstes.
+
+<sup>4</sup> Rettungsdienste setzen für ihre Alarmierung und die Kommunikation die von der ELZ festgelegten technischen Mittel ein.
 
 ###### § 3 Einsätze der Kategorien D und E
 
@@ -55,6 +57,8 @@ Die Rettungseinsätze und Verlegungstransporte werden nach Massgabe des Gesundhe
 
 <sup>2</sup> Bei nicht planbaren, dringlichen Verlegungen können Notärztinnen und Notärzte eingesetzt werden.
 
+<sup>3</sup> Verlegungen mit Rettungshelikoptern erfolgen in Begleitung des Rettungsteams des Rettungshelikopters.[^5]
+
 ###### § 6 Zustandsverschlechterung während Verlegung
 
 <sup>1</sup> Verschlechtert sich der Zustand einer Patientin oder eines Patienten während einer Verlegung der Kategorie E so, dass medizinische Massnahmen erforderlich sind, die über die Befugnisse eines Verlegungsdienstes hinausgehen, informiert das Verlegungsteam die ELZ über den Zustand der Patientin oder des Patienten sowie über den Standort und den Zielort.
@@ -65,7 +69,11 @@ Die Rettungseinsätze und Verlegungstransporte werden nach Massgabe des Gesundhe
 
 ###### § 7 Einsatz des bestmöglichen Einsatzmittels
 
-<sup>1</sup> Die ELZ disponiert bei Rettungseinsätzen der Kategorie A und denjenigen der Kategorie B, bei denen die Patientin oder der Patient vital gefährdet ist, das bestmögliche Einsatzmittel, unabhängig von der Gebietszuständigkeit.
+<sup>1</sup> Die ELZ disponiert das bestmögliche Einsatzmittel unabhängig von der Gebietszuständigkeit:[^4]
+
+- a. bei Rettungseinsätzen der Kategorie A,
+- b. bei Rettungseinsätzen der Kategorie B, bei denen die Patientin oder der Patient vital gefährdet ist,
+- c. bei Luftrettungseinsätzen.
 
 <sup>2</sup> Bei den übrigen Einsätzen bietet die ELZ ein Rettungsfahrzeug des für den Einsatzort örtlich zuständigen Rettungsdienstes auf.
 
@@ -80,7 +88,7 @@ Die Rettungseinsätze und Verlegungstransporte werden nach Massgabe des Gesundhe
 
 ###### § 9 Verschiebung von Einsatzmitteln in Warteräume
 
-<sup>1</sup> Die ELZ kann Einsatzmittel auch ohne Vorliegen eines Einsatzes verschieben oder ihnen für eine bestimmte Zeit Warteräume zuweisen.
+<sup>1</sup> Die ELZ kann bodengebundene Einsatzmittel auch ohne Vorliegen eines Einsatzes verschieben oder ihnen für eine bestimmte Zeit Warteräume zuweisen.[^4]
 
 <sup>2</sup> Die zugewiesenen Warteräume können auch ausserhalb der Gebietszuständigkeit der Rettungsdienste liegen.
 
@@ -88,9 +96,15 @@ Die Rettungseinsätze und Verlegungstransporte werden nach Massgabe des Gesundhe
 
 Die ELZ setzt diejenigen Notärztinnen und Notärzte ein, die am schnellsten am Einsatzort sind.
 
-###### § 11 Nächst-Best-Spital
+###### § 11[^4] Nächst-Best-Spital
 
-Die Direktion legt fest, bei welchen Diagnosen die Rettungsdienste die Patientin oder den Patienten in dasjenige Spital zu fahren haben, das am schnellsten erreicht werden kann, das genügend Kapazitäten hat, um die Patientin oder den Patienten zu versorgen, und das über die für die Versorgung erforderlichen Leistungsaufträge verfügt.
+<sup>1</sup> Die Direktion legt fest, bei welchen Diagnosen die Rettungsdienste die Patientin oder den Patienten in das Nächst-Best-Spital zu transportieren haben.
+
+<sup>2</sup> Als Nächst-Best-Spital gilt das Spital, das
+
+- a. am schnellsten erreicht werden kann,
+- b. genügend Kapazitäten hat, um die Patientin oder den Patienten zu versorgen, und
+- c. über die für die Versorgung erforderlichen Leistungsaufträge verfügt.
 
 ###### § 12 Patientenübergabe an Notfallstationen
 
@@ -116,8 +130,7 @@ Die Übergabe von Patientinnen und Patienten von den Rettungsdiensten an die Not
 Der Rettungsdienst wird medizinisch geleitet von einer Ärztin oder einem Arzt, die oder der
 
 - a. eine Berufsausübungsbewilligung für den Kanton Zürich hat,
-- b. über den Fähigkeitsausweis Notärztin/Notarzt SGNOR verfügt und
-- c. eine klinische Tätigkeit in einem Spital ausübt.
+- b. über den Fähigkeitsausweis Notärztin/Notarzt SGNOR verfügt und c.[^4] in der Regel eine klinische Tätigkeit in einem Spital ausübt.
 
 ###### § 15 b. Pflichten
 
@@ -143,33 +156,37 @@ Der Rettungsdienst wird medizinisch geleitet von einer Ärztin oder einem Arzt, 
 - d. sind einzeln zu bezeichnen und
 - e. müssen auf anerkannten medizinischen Richtlinien basieren.
 
-###### § 17 Operative Leitung – a. fachliche Voraussetzungen
+###### § 17[^4] Operative Leitung – a. fachliche Voraussetzungen
 
-Der Rettungsdienst wird operativ von der ärztlichen Leitung geführt oder von einer Person, die eine Ausbildung zur dipl. Rettungssanitäterin HF oder zum dipl. Rettungssanitäter HF oder eine als gleichwertig anerkannte Ausbildung abgeschlossen hat.
+Bodengebundene Rettungsdienste werden operativ von der ärztlichen Leitung geführt oder von einer Person, die eine Ausbildung zur dipl. Rettungssanitäterin HF oder zum dipl. Rettungssanitäter HF oder eine als gleichwertig anerkannte Ausbildung abgeschlossen hat.
 
 ###### § 18 b. Pflichten
 
-<sup>1</sup> Die operative Leitung ist dafür verantwortlich, dass der Rettungsdienst die Anforderungen gemäss §§ 19–31 einhält.
+<sup>1</sup> Die operative Leitung von bodengebundenen und Luftrettungsdiensten ist dafür verantwortlich, dass der Rettungsdienst die Anforderungen gemäss §§ 19–31 einhält.[^4]
 
 <sup>2</sup> Sie gewährleistet telefonischen Support für nicht medizinische Fragestellungen während der Einsätze.
 
-###### § 19 Vorhalteleistungen und Einsatzbereitschaft
+###### § 19[^4] Vorhalteleistungen und Einsatzbereitschaft
 
-<sup>1</sup> Rettungsdienste sind verpflichtet, genügend Kapazitäten vorzuhalten und die Hilfsfristen einzuhalten.
+<sup>1</sup> Bodengebundene Rettungsdienste sind verpflichtet, genügend Kapazitäten vorzuhalten und die Hilfsfristen einzuhalten.
 
 <sup>2</sup> Rettungsdienste stehen rund um die Uhr für Einsätze bereit (24h-Verfügbarkeit).
 
 <sup>3</sup> Die Gesundheitsdirektion legt die Hilfsfristen fest und beurteilt, ob sie eingehalten sind und ob die Rettungsdienste genügend Vorhalteleistungen erbringen.
 
-###### § 20 Anforderungen an Personal/ Rettungsteam
+<sup>4</sup> Die Luftrettungsdienste informieren die ELZ fortwährend über die geplante und ungeplante Nichtverfügbarkeit der Einsatzmittel.
 
-<sup>1</sup> Das auf einem Rettungsmittel eingesetzte Rettungsteam umfasst mindestens zwei Personen, die über ein eidgenössisches oder ein eidgenössisch anerkanntes Diplom als Rettungssanitäterin oder -sanitäter HF verfügen.
+###### § 20[^4] Anforderungen an Personal und Rettungsteam
+
+<sup>1</sup> Das auf einem bodengebundenen Rettungsmittel eingesetzte Rettungsteam umfasst mindestens zwei Personen, die über ein eidgenössisches oder ein eidgenössisch anerkanntes Diplom als Rettungssanitäterin oder -sanitäter HF verfügen.
 
 <sup>2</sup> Eine der Personen darf sich in Ausbildung zum Diplom als Rettungssanitäterin oder -sanitäter HF befinden.
 
-<sup>3</sup> Eine Berufsbildnerin oder ein Berufsbildner im Sinne von Art. 45 des Berufsbildungsgesetzes (BBG)[^4] darf höchstens zwei Auszubildende betreuen und muss pro betreute/n Auszubildende/n ein Arbeitspensum von mindestens 0,3 Vollzeitäquivalenten aufweisen.
+<sup>3</sup> Eine Berufsbildnerin oder ein Berufsbildner im Sinne von Art. 45 des Berufsbildungsgesetzes (BBG)[^6] darf höchstens zwei Auszubildende betreuen und muss pro betreute/n Auszubildende/n ein Arbeitspensum von mindestens 0,3 Vollzeitäquivalenten aufweisen.
 
-<sup>4</sup> Rettungsdienste stellen sicher, dass ihre Mitarbeitenden in der Anwendung der mitgeführten medizinischen Geräte geschult sind.
+<sup>4</sup> Bei Luftrettungsmitteln umfasst das Rettungsteam mindestens eine Notärztin oder einen Notarzt mit Fähigkeitsausweis Notärztin/Notarzt SGNOR sowie eine Rettungssanitäterin oder einen Rettungssanitäter HF mit eidgenössischem oder eidgenössisch anerkanntem Diplom.
+
+<sup>5</sup> Rettungsdienste stellen sicher, dass ihre Mitarbeitenden in der Anwendung der mitgeführten medizinischen Geräte geschult sind.
 
 ###### § 21 Weiterbildung
 
@@ -179,7 +196,7 @@ Der Rettungsdienst wird operativ von der ärztlichen Leitung geführt oder von e
 
 ###### § 22 Richtwerte für die Stellenbesetzung bei einem Zweischichtbetrieb
 
-<sup>1</sup> Ein Zweischichtbetrieb benötigt mindestens 2,55 Stellenäquivalente pro Stelle und Schicht.
+<sup>1</sup> Ein Zweischichtbetrieb der Bodenrettung benötigt mindestens 2,55 Stellenäquivalente pro Stelle und Schicht.[^4]
 
 <sup>2</sup> Bei einer durchschnittlichen Jahresarbeitszeit von 220 Arbeitstagen zu 8,4 Stunden benötigt ein Rettungstransportwagen 10,2 Stellenäquivalente.
 
@@ -207,11 +224,36 @@ Notarzteinsatzfahrzeuge (NEF) und ihre medizinische Ausrüstung entsprechen mind
 
 Rettungsdienste verfügen über ein Beatmungsgerät mit Intensivstandard (präklinisches IPS-Beatmungsgerät), das ein erweitertes Monitoring wie invasive Blutdruckmessung und Capnometrie beherrscht. Dieses Beatmungsgerät muss den Einsatzteams innerhalb von 30 Minuten für IPS-/Schockraum-Verlegungen zur Verfügung stehen.
 
-###### § 26 d. Spezialtransporte
+###### § 26[^4] d. medizinische Ausrüstung und Betreuung
 
-<sup>1</sup> Spezialtransporte dürfen nur mit einem Rettungstransportwagen durchgeführt werden, dessen Ausrüstung den begleitenden ärztlichen und/oder pflegerischen Fachkräften des Spitals eine fachgerechte Betreuung der Patientin oder des Patienten ermöglicht.
+<sup>1</sup> Die Ausrüstung der Rettungsmittel muss den begleitenden ärztlichen oder pflegerischen Fachkräften eine fachgerechte Betreuung der Patientin oder des Patienten ermöglichen.
 
-<sup>2</sup> Der Rettungsdienst ist dafür verantwortlich, allfällig erforderliche Spezialgeräte bestmöglich zu befestigen.
+<sup>2</sup> Bei geplanten Transporten gewährleistet das verlegende Spital die Betreuung der Patientin oder des Patienten durch ärztliches oder pflegerisches Fachpersonal, wenn das Team des Rettungsmittels erklärt, dass es die Patientenbetreuung nicht allein gewährleisten kann und
+
+- a. die Patientin oder der Patient intensivmedizinischer Betreuung bedarf oder
+- b. spezielles Equipment zum Einsatz kommt, das nicht zur Basisausrüstung des Rettungsmittels gehört.
+
+<sup>3</sup> Der Rettungsdienst ist dafür verantwortlich, dass die Spezialausrüstung nach Abs. 2 lit. b bestmöglich und in Übereinstimmung mit den einschlägigen technisch-rechtlichen Vorgaben befestigt wird.
+
+###### § 26a[^5] e. Rettungshelikopter (RTH)
+
+<sup>1</sup> Rettungshelikopter entsprechen den europäischen Normen EN 13718-1: 2014-12 und EN 13718-2 : 2015-05.
+
+<sup>2</sup> Die technische Ausrüstung erlaubt den elektronischen Datenaustausch mit dem Spital insbesondere über die Patientin oder den Patienten und betreffend die Anmeldung beim Spital.
+
+<sup>3</sup> Rettungshelikopter verfügen über technische Geräte, die ihren Standort und ihre Verfügbarkeit fortwährend der ELZ übermitteln. Die Standortbestimmung erfolgt automatisch. Der Verfügbarkeitsstatus wird durch die Pilotin oder den Piloten und das Rettungsteam aktuell gehalten.
+
+###### § 26b[^5] Luftrettungseinsätze
+
+<sup>1</sup> Einsätze der Luftrettung erfolgen unter Einhaltung der luftrechtlichen Vorgaben des Bundesamtes für Zivilluftfahrt (BAZL) und der European Aviation Safety Agency (EASA).
+
+<sup>2</sup> Bei einem Status 5, 6 oder 7 gemäss Anhang 3 geht die ELZ davon aus, dass der Rettungshelikopter einsatzbereit ist und der Start innert weniger Minuten erfolgen kann.
+
+<sup>3</sup> Kann ein Luftrettungsunternehmen einen angeordneten Einsatz nicht sofort mit dem von der ELZ vorgesehenen Rettungshelikopter ausführen, teilt es dies umgehend der ELZ mit. Die ELZ disponiert den Einsatz neu.
+
+<sup>4</sup> Während des Einsatzes kommuniziert die ELZ mit der Besatzung des Rettungshelikopters über den R-Kanal. Die Einweisung am Landeplatz kann über Polycom erfolgen.
+
+<sup>5</sup> Die Luftrettungsunternehmen stellen sicher, dass ein Rettungshelikopter einen besetzten Landeplatz bei Bedarf ohne unnötigen Zeitverlust freigeben kann.
 
 ###### § 27 Betriebshandbuch
 
@@ -219,19 +261,19 @@ Rettungsdienste verfügen über ein Beatmungsgerät mit Intensivstandard (präkl
 
 <sup>2</sup> Das Betriebshandbuch ist laufend zu aktualisieren.
 
-###### § 28 Datenerfassung
+###### § 28[^4] Datenerfassung
 
 <sup>1</sup> Die Rettungsdienste erfassen sämtliche Einsatzdaten in einem elektronisch geführten Einsatzprotokoll.
 
 <sup>2</sup> Das Einsatzprotokoll enthält mindestens eine Zeiterfassung und weitere von der Gesundheitsdirektion festgelegte Daten.
 
-<sup>3</sup> Der Rettungsdienst führt die Kostendaten nach den Vorgaben der Koordinationskonferenz Leistungserbringer Ambulanz (KLA), Reporting-Set, Fassung vom 30. September 2014.
+<sup>3</sup> Bodengebundene Rettungsdienste führen die Kostendaten nach den Vorgaben der Koordinationskonferenz Leistungserbringer Ambulanz (KLA), Reporting-Set, Fassung vom 30. September 2014.
 
-<sup>4</sup> Der Rettungsdienst erhebt die Kennzahlen gemäss Vorgaben der Gesundheitsdirektion.
+<sup>4</sup> Rettungsdienste erheben die Kennzahlen gemäss Vorgaben der Gesundheitsdirektion.
 
-###### § 29 Bekleidungsrichtlinien
+###### § 29[^4] Bekleidungsrichtlinien
 
-Der Rettungsdienst hält die Richtlinien für die persönliche Schutzausrüstung von Personal im sanitätsdienstlichen Einsatz (Bekleidungsrichtlinien) des IVR (Ausgabe 2017) und die Norm EN ISO 20471: 2013 ein.
+Bodengebundene Rettungsdienste halten die Richtlinien für die persönliche Schutzausrüstung von Personal in sanitätsdienstlichen Einsatz (Bekleidungsrichtlinien) des IVR (Ausgabe 2017) und die Norm EN ISO 20471: 2013 ein.
 
 ###### § 30 Schulung First-Responder
 
@@ -351,7 +393,7 @@ Der Verlegungsdienst wird operativ geleitet von einer Transportsanitäterin oder
 
 ###### § 45 c. Entschädigung
 
-Die Entschädigung der Mitglieder des Expertengremiums richtet sich nach § 55 Abs. 2, 3, 5 und 6 der Vollzugsverordnung zum Personalgesetz[^5].
+Die Entschädigung der Mitglieder des Expertengremiums richtet sich nach § 55 Abs. 2, 3, 5 und 6 der Vollzugsverordnung zum Personalgesetz[^7].
 
 ###### § 46 Mittel – a. Jahresbericht
 
@@ -382,13 +424,13 @@ Die Entschädigung der Mitglieder des Expertengremiums richtet sich nach § 55 A
 
 <sup>8</sup> Über die Besuche wird ein Protokoll geführt. Es dient dem Expertengremium als Grundlage für seine Empfehlungen zuhanden der Gesundheitsdirektion.
 
-###### § 48 c. Inspektionen
+###### § 48[^4] c. Inspektionen
 
 <sup>1</sup> Die Gesundheitsdirektion kann das Expertengremium mit der Durchführung von unangemeldeten Inspektionen beauftragen.
 
-<sup>2</sup> Die Mitglieder des Expertengremiums können insbesondere die Wache des Rettungs- oder Verlegungsdienstes und die Einsatzmittel inspizieren. Sie können Einsätze begleiten und die Patientenübergabe im Spital kontrollieren.
+<sup>2</sup> Die Mitglieder des Expertengremiums können insbesondere die Wache des Rettungs- oder Verlegungsdienstes und die Einsatzmittel inspizieren. Sie können bodengebundene Einsätze begleiten und die Patientenübergabe im Spital kontrollieren.
 
-<sup>3</sup> Rettungsdienst-Mittel können in Absprache mit der ELZ zur Inspektion disponiert werden.
+<sup>3</sup> Bodengebundene Rettungsdienst-Mittel können in Absprache mit der ELZ zur Inspektion disponiert werden.
 
 <sup>4</sup> Die Rettungs- und Verlegungsdienste haben bei den Inspektionen mitzuwirken.
 
@@ -412,7 +454,7 @@ Die Vorhalteleistungen gemäss § 19 Abs. 1 und 3 werden frühestens nach Vorlie
 
 ###### § 52 Ausrüstung der Krankentransportwagen
 
-Solange Krankentransportwagen, die nicht mit Blaulicht und Wechselklanghorn ausgerüstet sind, in den Anwendungsbereich der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2)[^6] fallen, gilt:
+Solange Krankentransportwagen, die nicht mit Blaulicht und Wechselklanghorn ausgerüstet sind, in den Anwendungsbereich der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2)[^8] fallen, gilt:
 
 - a. Krankentransportwagen dürfen über Blaulicht und Wechselklanghorn verfügen.
 - b. Blaulicht und Wechselklanghorn dürfen nur auf Anordnung der ELZ eingesetzt werden
@@ -423,20 +465,20 @@ Solange Krankentransportwagen, die nicht mit Blaulicht und Wechselklanghorn ausg
 
 Die Rettungsdienste haben die Einsatzprotokolle gemäss § 28 Abs. 1 spätestens ab dem 1. Januar 2020 elektronisch zu führen.
 
-# Anhang 1
+# Anhang 1[^4]
 
 # Kategorien der Rettungseinsätze und Verlegungstransporte (§ 1)
 
 | Dienstleister | Kategorie | Gesundheitszustand Patientin/ Patient | Modalitäten des Einsatzes | Disposition des Einsatzes |
 |---|---|---|---|---|
-| RettungsDienste (bewilligungspflichtig) | A | Vitale Gefährdung | Primär-Einsatz (Rettungseinsatz) mit Sondersignal und Aufgebot Notarzt | ELZ |
+| Rettungsdienste (bewilligungspflichtig) | A | Vitale Gefährdung | Primär-Einsatz (Rettungseinsatz) mit Sondersignal und Aufgebot Notarzt | ELZ |
 | B | Vitale Gefährdung oder mögliche vitale Gefährdung | Primär-Einsatz (Rettungseinsatz) mit Sondersignal | ELZ |  |
 | C | Unklare Situation aufgrund eines akuten Ereignisses (Patientin/ Patient von zu Hause, Alters- und Pflegeheim); Fürsorgerische Unterbringung | Primär-Einsatz (Rettungseinsatz) | ELZ |  |
 | D | Verlegung von komplexer Patientin oder komplexem Patienten (ärztlich definiert) ab stationärer Einrichtung (Spital, Geburtshaus) oder ambulantem OP-Zentrum; Fürsorgerische Unterbringung | Sekundär-Einsatz (mit oder ohne Sondersignal / mit oder ohne Arzt möglich) | ELZ |  |
-| Verlegungsdienste (bewilligungspflichtig) | E | Patientin/Patient mit Bedarf an einfacher medizinischer Unterstützung ab stationärer Einrichtung (Spital, Geburtshaus) oder ambulantem OP-Zentrum und/oder mit medizinisch indiziertem Bedarf zum Liegendtransport | Sekundär- Einsatz; Fahrzeug ohne Sondersignal; zulässige Massnahmen: Infusion ohne Medikamente, Monitoring BD und SPO<sub>2</sub> | ELZ bei Einsatz eines Rettungstransportwagens |
+| Verlegungsdienste (bewilligungspflichtig) | E | Patientin/Patient mit Bedarf an einfacher medizinischer Unterstützung ab stationärer Einrichtung (Spital, Geburtshaus) oder ambulantem OP-Zentrum und/oder mit medizinisch indiziertem Bedarf zum Liegendtransport | Sekundär- Einsatz; Fahrzeug ohne Sondersignal; zulässige Massnahmen: Infusion ohne Medikamente, Monitoring BD, SPO<sub>2</sub> und Sauerstoffabgabe | ELZ bei Einsatz eines Rettungstransportwagens |
 | Taxi oder Behinderten-fahrdienst (bewilligungsfrei) | F | Personen mit eingeschränkter Mobilität, aber ohne Bedarf an spezifischer medizinischer Unterstützung während des (sitzenden oder liegenden) Transports (Fortführung Dauertherapie zulässig) | keine gesundheitspolizeilichen Vorgaben |  |
 
-## Anhang 2
+## Anhang 2[^4]
 
 # Weiterbildung des Rettungspersonals (§ 21)
 
@@ -444,11 +486,11 @@ Die Rettungsdienste haben die Einsatzprotokolle gemäss § 28 Abs. 1 spätestens
 |---|---|---|
 | Rettungssanitäter/in | 40/Jahr | Beispiele für externe Kurse (min. 16 Std): – Fahrsicherheitstraining/ Weiterbildung bezüglich Transporte mit Sondersignal und Personentransporte – Traumatologie (PHTLS oder Äquivalent), Auffrischungskurs gemäss Vorgaben des Anbieters – Medizin (AMLS oder Äquivalent), Auffrischungskurs gemäss Vorgaben des Anbieters – Kardiologie (ACLS oder Äquivalent), Auffrischungskurs gemäss Vorgaben des Anbieters – Pädiatrie (PHTLS oder Äquivalent), Auffrischungskurs gemäss Vorgaben des Anbieters – Bewältigung Grossereignis («Grossereignis – 1. Team vor Ort» oder Äquivalent), Auffrischungskurs gemäss Vorgaben des Anbieters |
 | Andere betriebsinterne/externe Weiterbildungen (anrechenbar sind max. 24 Std.): Rettungsspezifische Themen nach Bedarf (u.a. Ausbildung Gerätekenntnisse, Anästhesiepraktikum) |  |  |
-| Berufsbildner/in (Zusatzfunktion) | 285 (einmalig) | SVEB 1 / «Lernveranstaltung mit Erwachsenen durchführen» |
+| Berufsbildner/in (Zusatzfunktion) | 285 (einmalig) | Zertifikat des Schweizerischen Verbandes für Weiterbildung SVEB 1 |
 
 ## Anhang 3
 
-# Begriffsdefinitionen für Jahresbericht (§ 46 Abs. 2)
+# Begriffsdefinitionen für Jahresbericht (§§ 26 b Abs. 2 und 46 Abs. 2)[^4]
 
 ## Zuständigkeitsgebiet
 
@@ -494,6 +536,8 @@ Status zu einem Zeitpunkt in Minuten und Sekunden
 [^1]: OS 73, 280; Begründung siehe ABl 2018-04-20.
 [^2]: Inkrafttreten: 1. Juli 2018.
 [^3]: LS 810.1.
-[^4]: SR 412.10.
-[^5]: LS 177.111.
-[^6]: SR 822.222.
+[^4]: Fassung gemäss Vfg. vom 25. April 2019 (OS 74, 380; ABl 2019-05-17). In Kraft seit 1. August 2019.
+[^5]: Eingefügt durch Vfg. vom 25. April 2019 (OS 74, 380; ABl 2019-05-17). In Kraft seit 1. August 2019.
+[^6]: SR 412.10.
+[^7]: LS 177.111.
+[^8]: SR 822.222.
