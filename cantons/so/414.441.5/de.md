@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2017-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/4598/show_as_json"
+version: "2019-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/4802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitä
 
 (Promotionsreglement Maturitätsschulen)
 
-Vom 30.03.1998 (Stand 01.08.2017)
+Vom 30.03.1998 (Stand 01.08.2019)
 
 Das Erziehungs-Departement[^1] des Kantons Solothurn
 
@@ -177,19 +177,19 @@ verfügt:
 
 ###### § 23 Zwischenberichte während des Semesters
 
-<sup>1</sup> Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, von unmündigen Schülern und Schülerinnen auch deren Erziehungsberechtigte, wie folgt schriftlich benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten und vierten Jahr nach dem 1. Semester.
+<sup>1</sup> Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, von unmündigen Schülern und Schülerinnen auch deren Erziehungsberechtigte, wie folgt von der Klassenlehrperson benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten und vierten Jahr nach dem 1. Semester.\*
 
 ###### § 23<sup>bis</sup>\* Zwischenberichte während des Semesters Sonderklassen
 
-<sup>1</sup> Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, bei unmündigen Schülern und Schülerinnen auch deren Erziehungsberechtigte, wie folgt schriftlich benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten, vierten und fünften Jahr nach dem 1. Semester.
+<sup>1</sup> Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, bei unmündigen Schülern und Schülerinnen auch deren Erziehungsberechtigte, wie folgt von der Klassenlehrperson benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten, vierten und fünften Jahr nach dem 1. Semester.\*
 
 ###### § 24 Beurteilung der Leistung
 
 <sup>1</sup> Für die Zeugnisnoten und Zwischenberichte können grössere und kleinere Arbeiten bewertet werden. Es können schriftliche und mündliche Leistungen berücksichtigt werden. Die Schüler und Schülerinnen werden vorgängig über die Art und Weise, wie ihre Leistungen bewertet und gewichtet werden, informiert.
 
-<sup>2</sup> Werden Semesterzeugnisse erteilt, so sind mindestens so viele Bewertungen (Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen) vorzunehmen, wie das Fach Wochenstunden zählt. Mindestens die Hälfte der Bewertungen hat sich auf Klausuren zu stützen.
+<sup>2</sup> Für die Zeugnisse sind mindestens so viele Bewertungen (schriftliche Prüfungen, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen) vorzunehmen, wie das Fach Wochenstunden zählt. Mindestens die Hälfte der Bewertungen hat sich auf schriftliche Prüfungen zu stützen.\*
 
-<sup>3</sup> Werden Jahreszeugnisse erteilt, so sind mindestens zwei Bewertungen mehr vorzunehmen, als das Fach Wochenstunden zählt. Die minimale Zahl der Klausuren entspricht dabei der Anzahl Wochenstunden des entsprechenden Faches.
+<sup>3</sup> …\*
 
 <sup>4</sup> Noten für Leistungen, die nach der Notenabgabe am Ende des ersten Semesters eines Schuljahres erteilt werden, zählen für die nächste Zeugnisperiode.
 
@@ -214,12 +214,13 @@ verfügt:
 - g) Biologie;
 - h) Geschichte;
 - i) Geographie;
-- j) Einführung in Wirtschaft und Recht;
+- j)\* Wirtschaft und Recht;
 - k) Musik;
 - l) Bildnerisches Gestalten;
 - m) Schwerpunktfach;
 - n) Sport;
-- o) Religion / Ethik.
+- o)\* Religion / Ethik;
+- p)\* Informatik.
 
 <sup>2</sup> Für Schüler oder Schülerinnen ohne Französischkenntnisse trifft der Rektor oder die Rektorin eine Sonderregelung.\*
 
@@ -260,7 +261,7 @@ verfügt:
 
 <sup>1</sup> Schüler und Schülerinnen im Definitivum, die beim Zeugnistermin die Promotionsbedingungen nicht erfüllen, werden ins Provisorium versetzt. Zeugnisvermerk: provisorisch.
 
-<sup>2</sup> Schüler und Schülerinnen im Provisorium müssen beim nächsten und beim übernächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls müssen sie repetieren. Zeugnisvermerk: zurückversetzt.
+<sup>2</sup> Schüler und Schülerinnen im Provisorium müssen beim nächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls müssen sie repetieren. Zeugnisvermerk: zurückversetzt.\*
 
 ###### § 32 Regelung für das Ende des 2. und 3. Schuljahres
 
@@ -272,7 +273,7 @@ verfügt:
 
 ###### § 33 Repetenten und Repetentinnen
 
-<sup>1</sup> Repetenten oder Repetentinnen müssen beim nächsten und beim übernächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls müssen sie die Schule verlassen. Zeugnisvermerk: tritt aus.
+<sup>1</sup> Repetenten oder Repetentinnen müssen beim nächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls müssen sie die Schule verlassen. Zeugnisvermerk: tritt aus.\*
 
 <sup>2</sup> Es ist nur eine Repetition zulässig.
 
@@ -413,6 +414,15 @@ GS 94, 440
 | 23.05.2017 | 01.08.2017 | § 15 Abs. 1, b) | eingefügt | GS 2017, 28 |
 | 23.05.2017 | 01.08.2017 | § 15 Abs. 2 | eingefügt | GS 2017, 28 |
 | 23.05.2017 | 01.08.2017 | § 17 | aufgehoben | GS 2017, 28 |
+| 10.12.2018 | 01.08.2019 | § 23 Abs. 1 | geändert | GS 2018, 31 |
+| 10.12.2018 | 01.08.2019 | § 23<sup>bis</sup> Abs. 1 | geändert | GS 2018, 31 |
+| 10.12.2018 | 01.08.2019 | § 24 Abs. 2 | geändert | GS 2018, 31 |
+| 10.12.2018 | 01.08.2019 | § 24 Abs. 3 | aufgehoben | GS 2018, 31 |
+| 10.12.2018 | 01.08.2019 | § 27 Abs. 1, j) | geändert | GS 2018, 31 |
+| 10.12.2018 | 01.08.2019 | § 27 Abs. 1, o) | geändert | GS 2018, 31 |
+| 10.12.2018 | 01.08.2019 | § 27 Abs. 1, p) | eingefügt | GS 2018, 31 |
+| 10.12.2018 | 01.08.2019 | § 31 Abs. 2 | geändert | GS 2018, 31 |
+| 10.12.2018 | 01.08.2019 | § 33 Abs. 1 | geändert | GS 2018, 31 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -486,15 +496,24 @@ GS 94, 440
 | § 20 Abs. 2<sup>bis</sup> | 01.07.2013 | 01.08.2013 | eingefügt | GS 2013, 24 |
 | § 20 Abs. 3 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 22<sup>bis</sup> | 31.05.2006 | 01.08.2006 | eingefügt | - |
+| § 23 Abs. 1 | 10.12.2018 | 01.08.2019 | geändert | GS 2018, 31 |
 | § 23<sup>bis</sup> | 31.05.2006 | 01.08.2006 | eingefügt | - |
+| § 23<sup>bis</sup> Abs. 1 | 10.12.2018 | 01.08.2019 | geändert | GS 2018, 31 |
+| § 24 Abs. 2 | 10.12.2018 | 01.08.2019 | geändert | GS 2018, 31 |
+| § 24 Abs. 3 | 10.12.2018 | 01.08.2019 | aufgehoben | GS 2018, 31 |
 | § 27 Abs. 1 | 06.04.2000 | 01.08.2000 | geändert | - |
 | § 27 Abs. 1 | 01.07.2013 | 01.08.2013 | geändert | GS 2013, 24 |
+| § 27 Abs. 1, j) | 10.12.2018 | 01.08.2019 | geändert | GS 2018, 31 |
+| § 27 Abs. 1, o) | 10.12.2018 | 01.08.2019 | geändert | GS 2018, 31 |
+| § 27 Abs. 1, p) | 10.12.2018 | 01.08.2019 | eingefügt | GS 2018, 31 |
 | § 27 Abs. 2 | 06.04.2000 | 01.08.2000 | geändert | - |
 | § 27 Abs. 3 | 10.12.2001 | 01.08.2002 | geändert | - |
 | § 27 Abs. 4 | 30.07.2003 | 01.08.2003 | eingefügt | - |
 | § 28<sup>bis</sup> | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 29 Abs. 1, b) | 30.07.2003 | 01.08.2003 | geändert | - |
+| § 31 Abs. 2 | 10.12.2018 | 01.08.2019 | geändert | GS 2018, 31 |
 | § 32<sup>bis</sup> | 31.05.2006 | 01.08.2006 | eingefügt | - |
+| § 33 Abs. 1 | 10.12.2018 | 01.08.2019 | geändert | GS 2018, 31 |
 | § 33 Abs. 3 | 30.07.2003 | 01.08.2003 | geändert | - |
 | § 33 Abs. 4 | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 37 | 30.07.2003 | 01.08.2003 | totalrevidiert | - |
