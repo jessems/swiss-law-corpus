@@ -5,2901 +5,1055 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20181101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20190801/de/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20190801-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Schutz vor Störfällen
-
 814.012
+
+Verordnung<br>über den Schutz vor Störfällen
 
 (Störfallverordnung, StFV)
-vom 27. Februar 1991 (Stand am 1. November 2018)
+
+vom 27. Februar 1991 (Stand am 1. August 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 10 Absatz 4 und 39 Absatz 1 des Bundesgesetzes
-vom 7. Oktober 19831 über den Umweltschutz (USG)
-und den Artikel 47 Absatz 1 des Gewässerschutzgesetzes vom 24. Januar 19912,3
+
+gestützt auf die Artikel 10 Absatz 4 und 39 Absatz 1 des Bundesgesetzes <br>vom 7. Oktober 1983[^1] über den Umweltschutz (USG) <br>und den Artikel 47 Absatz 1 des Gewässerschutzgesetzes vom 24. Januar 1991[^2],[^3]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
-
-Zweck und Geltungsbereich
-
-1 Diese Verordnung soll die Bevölkerung und die Umwelt vor schweren Schädigun-
-
-gen infolge von Störfällen schützen.
-2 Sie gilt für:
-
-a.4 Betriebe, in denen die Mengenschwellen für Stoffe, Zubereitungen oder
-Sonderabfälle nach Anhang 1.1 überschritten werden;
-b.5 Betriebe, in denen mit gentechnisch veränderten, pathogenen oder einschliessungspflichtigen gebietsfremden Organismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung vom 9. Mai 20126 der
-Klasse 3 oder 4 zuzuordnen ist;
-c.7 Eisenbahnanlagen nach Anhang 1.2a;
-d.
-
-Durchgangsstrassen nach der Verordnung vom 6. Juni 19838 über die
-Durchgangsstrassen, auf denen gefährliche Güter nach der Verordnung vom
-
-AS 1991 748
-1
-SR 814.01
-2
-SR 814.20
-3
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-4
-Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-5
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-6
-SR 814.912
-7
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-8
-[AS 1983 678. AS 1992 341 Art. 7]. Heute: die Durchgangsstrassenverordnung vom
-18. Dez. 1991 (SR 741.272).
-
-1
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-17. April 19859 über die Beförderung gefährlicher Güter auf der Strasse
-(SDR) oder den entsprechenden internationalen Übereinkommen transportiert oder umgeschlagen werden;
-e.
-
-den Rhein, auf dem gefährliche Güter nach der Verordnung vom 29. April
-197010 über die Beförderung gefährlicher Güter auf dem Rhein (ADNR)
-transportiert oder umgeschlagen werden;
-
-f.11 Rohrleitungsanlagen nach der Rohrleitungsverordnung vom 2. Februar
-200012, welche die Kriterien nach Anhang 1.3 erfüllen.
-2bis Die Vollzugsbehörde kann Betriebe nach Absatz 2 Buchstabe b vom Geltungsbereich dieser Verordnung ausnehmen, die:
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-a.
+###### Art. 1 Zweck und Geltungsbereich
 
-einzig Tätigkeiten der Klasse 3 mit Organismen nach Anhang 1.4 durchführen, die sich aufgrund ihrer Eigenschaften in der Bevölkerung oder in der
-Umwelt nicht unkontrollierbar verbreiten können; und
-
-b.
-
-aufgrund ihres Gefahrenpotenzials die Bevölkerung oder die Umwelt nicht
-schwer schädigen können.13
-
-3 Die Vollzugsbehörde kann folgende Betriebe, Verkehrswege oder Rohrleitungs-
-
-anlagen im Einzelfall der Verordnung unterstellen, wenn sie aufgrund ihres Gefahrenpotenzials die Bevölkerung oder die Umwelt schwer schädigen könnten:14
-a.15 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen;
-b.16 Betriebe, in denen mit gentechnisch veränderten, pathogenen oder einschliessungspflichtigen gebietsfremden Organismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung der Klasse 2 zuzuordnen
-ist, nach Anhörung der Eidgenössischen Fachkommission für biologische
-Sicherheit (EFBS);
-c.
-
-9
-
-10
-11
-12
-13
-14
-15
-
-16
-
-2
-
-Verkehrswege ausserhalb von Betrieben, auf denen gefährliche Güter nach
-Absatz 2 transportiert oder umgeschlagen werden;
-
-[AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Anhang 1 Ziff. II 11 4866,
-1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 und Art. 6, 1999 751 Ziff. II, 2002 419 1183.
-AS 2002 4212 Art. 29 Abs. 1]. Heute: die V vom 29. Nov. 2002 (SR 741.621).
-[AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Heute: die V vom
-2. März 2010 (SR 747.224.141).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-SR 746.11
-Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-
-Störfallverordnung
+<sup>1</sup> Diese Verordnung soll die Bevölkerung und die Umwelt vor schweren Schädigungen infolge von Störfällen schützen.
 
-814.012
+<sup>2</sup>
 
-d.17 Rohrleitungsanlagen nach der Rohrleitungsverordnung vom 2. Februar 2000,
-welche die Kriterien nach Anhang 1.3 nicht erfüllen.18
-4 Diese Verordnung gilt nicht für Anlagen und Transporte, die der Kernenergie- und
+Sie gilt für:
 
-der Strahlenschutzgesetzgebung unterstellt sind, soweit sie die Bevölkerung oder die
-Umwelt aufgrund ihrer Strahlung schädigen könnten.19
-5 Für Betriebe oder Verkehrswege, die bei ausserordentlichen Ereignissen die Be-
+- a.[^4] Betriebe, in denen die Mengenschwellen für Stoffe, Zubereitungen oder Sonderabfälle nach Anhang 1.1 überschritten werden;
+- b.[^5] Betriebe, in denen mit gentechnisch veränderten, pathogenen oder einschliessungspflichtigen gebietsfremden Organismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung vom 9. Mai 2012[^6] der Klasse 3 oder 4 zuzuordnen ist;
+- c.[^7] Eisenbahnanlagen nach Anhang 1.2*a*;
+- d. Durchgangsstrassen nach der Verordnung vom 6. Juni 1983[^8] über die Durchgangsstrassen, auf denen gefährliche Güter nach der Verordnung vom 17. April 1985[^9] über die Beförderung gefährlicher Güter auf der Strasse (SDR) oder den entsprechenden internationalen Übereinkommen transportiert oder umgeschlagen werden;
+- e. den Rhein, auf dem gefährliche Güter nach der Verordnung vom 29. April 1970[^10] über die Beförderung gefährlicher Güter auf dem Rhein (ADNR) transportiert oder umgeschlagen werden;
+- f.[^11] Rohrleitungsanlagen nach der Rohrleitungsverordnung vom 26. Juni 2019[^12], welche die Kriterien nach Anhang 1.3 erfüllen.
 
-völkerung oder die Umwelt auf eine andere Weise als aufgrund ihrer Stoffe, Zubereitungen, Sonderabfälle, gefährlicher Güter oder aufgrund gentechnisch veränderter, pathogener oder einschliessungspflichtiger gebietsfremder Organismen schwer
-schädigen könnten, sind die Vorschriften von Artikel 10 USG direkt anwendbar.20
-Art. 2
+<sup>2bis</sup>
 
-Begriffe
+Die Vollzugsbehörde kann Betriebe nach Absatz 2 Buchstabe b vom Geltungsbereich dieser Verordnung ausnehmen, die:
 
-1 Ein Betrieb umfasst Anlagen nach Artikel 7 Absatz 7 USG, die in einem engen
+- a. einzig Tätigkeiten der Klasse 3 mit Organismen nach Anhang 1.4 durchführen, die sich aufgrund ihrer Eigenschaften in der Bevölkerung oder in der Umwelt nicht unkontrollierbar verbreiten können; und
+- b. aufgrund ihres Gefahrenpotenzials die Bevölkerung oder die Umwelt nicht schwer schädigen können.[^13]
 
-räumlichen und betrieblichen Zusammenhang zueinander stehen (Betriebsareal).
-2 …21
-3 Als
+<sup>3</sup>
 
-Gefahrenpotenzial gilt die Gesamtheit der Einwirkungen, die infolge der
-Mengen und Eigenschaften der Stoffe, Zubereitungen, Sonderabfälle, Organismen
-oder gefährlichen Güter entstehen können.22
+Die Vollzugsbehörde kann folgende Betriebe, Verkehrswege oder Rohrleitungsanlagen im Einzelfall der Verordnung unterstellen, wenn sie aufgrund ihres Gefahrenpotenzials die Bevölkerung oder die Umwelt schwer schädigen könnten:[^14]
 
-4 Als Störfall gilt ein ausserordentliches Ereignis in einem Betrieb, auf einem Ver-
+- a.[^15] Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen;
+- b.[^16] Betriebe, in denen mit gentechnisch veränderten, pathogenen oder einschliessungspflichtigen gebietsfremden Organismen eine Tätigkeit durchgeführt wird, die nach der Einschliessungsverordnung der Klasse 2 zuzuordnen ist, nach Anhörung der Eidgenössischen Fachkommission für biologische Sicherheit (EFBS);
+- c. Verkehrswege ausserhalb von Betrieben, auf denen gefährliche Güter nach Absatz 2 transportiert oder umgeschlagen werden;
+- d.[^17] Rohrleitungsanlagen nach der Rohrleitungsverordnung, welche die Kriterien nach Anhang 1.3 nicht erfüllen.[^18]
 
-kehrsweg oder an einer Rohrleitungsanlage, bei dem erhebliche Einwirkungen
-auftreten:23
-a.
+<sup>4</sup> Diese Verordnung gilt nicht für Anlagen und Transporte, die der Kernenergie- und der Strahlenschutzgesetzgebung unterstellt sind, soweit sie die Bevölkerung oder die Umwelt aufgrund ihrer Strahlung schädigen könnten.[^19]
 
-ausserhalb des Betriebsareals;
+<sup>5</sup> Für Betriebe oder Verkehrswege, die bei ausserordentlichen Ereignissen die Bevölkerung oder die Umwelt auf eine andere Weise als aufgrund ihrer Stoffe, Zubereitungen, Sonderabfälle, gefährlicher Güter oder aufgrund gentechnisch veränderter, pathogener oder einschliessungspflichtiger gebietsfremder Organismen schwer schädigen könnten, sind die Vorschriften von Artikel 10 USG direkt anwendbar.[^20]
 
-b.
+###### Art. 2 Begriffe
 
-auf oder ausserhalb des Verkehrswegs;
+<sup>1</sup> Ein Betrieb umfasst Anlagen nach Artikel 7 Absatz 7 USG, die in einem engen räumlichen und betrieblichen Zusammenhang zueinander stehen (Betriebsareal).
 
-c.24 ausserhalb der Rohrleitungsanlage.
-5 Das Risiko wird bestimmt durch das Ausmass der möglichen Schädigungen der
-
-Bevölkerung oder der Umwelt infolge von Störfällen und der Wahrscheinlichkeit,
-mit der diese eintreten.
+<sup>2</sup> …[^21]
 
-17
-18
-19
-20
-21
-22
-23
-24
+<sup>3</sup> Als Gefahrenpotenzial gilt die Gesamtheit der Einwirkungen, die infolge der Mengen und Eigenschaften der Stoffe, Zubereitungen, Sonderabfälle, Organismen oder gefährlichen Güter entstehen können.[^22]
 
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (AS 1999 2783).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
+<sup>4</sup>
 
-3
+Als Störfall gilt ein ausserordentliches Ereignis in einem Betrieb, auf einem Verkehrsweg oder an einer Rohrleitungsanlage, bei dem erhebliche Einwirkungen auftreten:[^23]
 
-814.012
+- a. ausserhalb des Betriebsareals;
+- b. auf oder ausserhalb des Verkehrswegs;
+- c.[^24] ausserhalb der Rohrleitungsanlage.
 
-Schutz des ökologischen Gleichgewichts
+<sup>5</sup> Das Risiko wird bestimmt durch das Ausmass der möglichen Schädigungen der Bevölkerung oder der Umwelt infolge von Störfällen und der Wahrscheinlichkeit, mit der diese eintreten.
 
-2. Abschnitt: Grundsätze der Vorsorge
-Art. 3
+# 2. Abschnitt: Grundsätze der Vorsorge
 
-Sicherheitsmassnahmen25
+###### Art. 3 Sicherheitsmassnahmen[^25]
 
-1 Der Inhaber eines Betriebs, eines Verkehrswegs oder einer Rohrleitungsanlage
+<sup>1</sup> Der Inhaber eines Betriebs, eines Verkehrswegs oder einer Rohrleitungsanlage muss alle zur Verminderung des Risikos geeigneten Massnahmen treffen, die nach dem Stand der Sicherheitstechnik verfügbar, aufgrund seiner Erfahrung ergänzt und wirtschaftlich tragbar sind. Dazu gehören Massnahmen, mit denen das Gefahrenpotential herabgesetzt, Störfälle verhindert und deren Einwirkungen begrenzt werden.[^26]
 
-muss alle zur Verminderung des Risikos geeigneten Massnahmen treffen, die nach
-dem Stand der Sicherheitstechnik verfügbar, aufgrund seiner Erfahrung ergänzt und
-wirtschaftlich tragbar sind. Dazu gehören Massnahmen, mit denen das Gefahrenpotential herabgesetzt, Störfälle verhindert und deren Einwirkungen begrenzt werden.26
-2 Bei der Wahl der Massnahmen müssen betriebliche und umgebungsbedingte Ursa-
+<sup>2</sup> Bei der Wahl der Massnahmen müssen betriebliche und umgebungsbedingte Ursachen für Störfälle sowie Eingriffe Unbefugter berücksichtigt werden.
 
-chen für Störfälle sowie Eingriffe Unbefugter berücksichtigt werden.
-3 Beim Treffen der Massnahmen ist nach den Vorgaben von Anhang 2.1 vorzuge-
+<sup>3</sup> Beim Treffen der Massnahmen ist nach den Vorgaben von Anhang 2.1 vorzugehen, und es sind insbesondere die Massnahmen nach den Anhängen 2.2–2.5 zu berücksichtigen.[^27]
 
-hen, und es sind insbesondere die Massnahmen nach den Anhängen 2.2–2.5 zu
-berücksichtigen.27
-Art. 428
-Art. 5
+###### Art. 4[^28]
 
-Kurzbericht des Inhabers
+###### Art. 5 Kurzbericht des Inhabers
 
-1 Der Inhaber eines Betriebs muss der Vollzugsbehörde einen Kurzbericht einrei-
+<sup>1</sup>
 
-chen. Dieser umfasst:
-a.
+Der Inhaber eines Betriebs muss der Vollzugsbehörde einen Kurzbericht einreichen. Dieser umfasst:
 
-eine knappe Beschreibung des Betriebs mit Übersichtsplan und Angaben zur
-Umgebung;
+- a. eine knappe Beschreibung des Betriebs mit Übersichtsplan und Angaben zur Umgebung;
+- b.[^29] eine Liste der Höchstmengen der im Betrieb vorhandenen Stoffe, Zubereitungen oder Sonderabfälle, welche nach Anhang 1.1 die Mengenschwellen überschreiten, sowie die anwendbaren Mengenschwellen;
+- c.[^30] die Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 2012[^31];
+- d. die Grundlagen allfälliger Sach- und Betriebshaftpflichtversicherungsverträge;
+- e. Angaben über die Sicherheitsmassnahmen;
+- f. eine Einschätzung des Ausmasses der möglichen Schädigungen der Bevölkerung oder der Umwelt infolge von Störfällen.
 
-b.29 eine Liste der Höchstmengen der im Betrieb vorhandenen Stoffe, Zubereitungen oder Sonderabfälle, welche nach Anhang 1.1 die Mengenschwellen
-überschreiten, sowie die anwendbaren Mengenschwellen;
-c.30 die Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 201231;
+<sup>2</sup>
 
-25
-26
-27
-28
-29
+Der Inhaber eines Verkehrswegs muss der Vollzugsbehörde einen Kurzbericht einreichen. Dieser umfasst:
 
-30
-31
+- a. eine knappe Beschreibung der baulichen und technischen Gestaltung des Verkehrswegs mit Übersichtsplan und Angaben zur Umgebung;
+- b. Angaben über das Verkehrsaufkommen, die Verkehrsstruktur und das Unfallgeschehen auf dem Verkehrsweg;
+- c. Angaben über die Sicherheitsmassnahmen;
+- d. eine Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren Schädigungen der Bevölkerung oder der Umwelt.
 
-4
+<sup>3</sup>
 
-d.
+Der Inhaber einer Rohrleitungsanlage muss der Vollzugsbehörde einen Kurzbericht einreichen. Dieser umfasst:
 
-die Grundlagen allfälliger Sach- und Betriebshaftpflichtversicherungsverträge;
+- a. eine knappe Beschreibung der baulichen und technischen Gestaltung der Rohrleitungsanlage mit Übersichtsplan und Angaben zur Umgebung;
+- b. Angaben über die Art, die Zusammensetzung und den Aggregatszustand der beförderten Stoffe und Zubereitungen sowie über den genehmigten Betriebsdruck und das Unfallgeschehen;
+- c. Angaben über die Sicherheitsmassnahmen;
+- d. eine Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren Schädigungen der Bevölkerung oder der Umwelt.[^32]
 
-e.
+<sup>4</sup> …[^33]
 
-Angaben über die Sicherheitsmassnahmen;
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
-Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-Fassung gemäss Anhang 5 Ziff. 7 der Einschliessungsverordnung vom 9. Mai 2012, in
-Kraft seit 1. Juni 2012 (AS 2012 2777).
-SR 814.912
+<sup>5</sup> Die Vollzugsbehörde befreit den Inhaber einer Durchgangsstrasse von der Pflicht einen Kurzbericht einzureichen, wenn sie aufgrund der ihr vorliegenden Angaben die Annahme, dass die Wahrscheinlichkeit von Störfällen mit schweren Schädigungen hinreichend klein ist, auch ohne Kurzbericht als zulässig beurteilen kann.[^34]
 
-Störfallverordnung
+###### Art. 6 Beurteilung des Kurzberichts, Risikoermittlung
 
-f.
+<sup>1</sup> Die Vollzugsbehörde prüft, ob der Kurzbericht vollständig und richtig ist.
 
-814.012
+<sup>2</sup>
 
-eine Einschätzung des Ausmasses der möglichen Schädigungen der Bevölkerung oder der Umwelt infolge von Störfällen.
+Insbesondere prüft sie:
 
-2 Der Inhaber eines Verkehrswegs muss der Vollzugsbehörde einen Kurzbericht ein-
+- a. bei Betrieben, ob die Einschätzung des Ausmasses der möglichen Schädigungen (Art. 5 Abs. 1 Bst. f) plausibel ist;
+- b. bei Verkehrswegen, ob die Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren Schädigungen (Art. 5 Abs. 2 Bst. d) plausibel ist;
+- c.[^35] bei Rohrleitungsanlagen, ob die Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren Schädigungen (Art. 5 Abs. 3 Bst. d) plausibel ist.
 
-reichen. Dieser umfasst:
-a.
+<sup>3</sup>
 
-eine knappe Beschreibung der baulichen und technischen Gestaltung des
-Verkehrswegs mit Übersichtsplan und Angaben zur Umgebung;
+Sie beurteilt, nach einer allfälligen Besichtigung vor Ort, ob die Annahme zulässig ist, dass:
 
-b.
+- a. bei Betrieben schwere Schädigungen für die Bevölkerung oder die Umwelt infolge von Störfällen nicht zu erwarten sind;
+- b. bei Verkehrswegen die Wahrscheinlichkeit, mit der ein Störfall mit schweren Schädigungen eintritt, hinreichend klein ist;
+- c.[^36] bei Rohrleitungsanlagen die Wahrscheinlichkeit, mit der ein Störfall mit schweren Schädigungen eintritt, hinreichend klein ist.
 
-Angaben über das Verkehrsaufkommen, die Verkehrsstruktur und das Unfallgeschehen auf dem Verkehrsweg;
+<sup>3bis</sup> Die Vollzugsbehörde hält die Ergebnisse ihrer Beurteilung schriftlich fest.[^37]
 
-c.
+<sup>4</sup> Ist eine Annahme nach Absatz 3 nicht zulässig, so verfügt sie, dass der Inhaber eine Risikoermittlung nach Anhang 4 erstellen und bei ihr einreichen muss.[^38]
 
-Angaben über die Sicherheitsmassnahmen;
+###### Art. 7 Beurteilung der Risikoermittlung
 
-d.
+<sup>1</sup> Die Vollzugsbehörde prüft die Risikoermittlung und beurteilt, ob das Risiko tragbar ist. Sie hält ihre Beurteilung schriftlich fest.[^39]
 
-eine Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren
-Schädigungen der Bevölkerung oder der Umwelt.
+<sup>2</sup>
 
-3 Der
+Bei der Beurteilung der Tragbarkeit des Risikos berücksichtigt sie die Risiken in der Umgebung und beachtet namentlich, dass die Wahrscheinlichkeit, mit der ein Störfall eintritt, umso geringer sein muss, je:
 
-Inhaber einer Rohrleitungsanlage muss der Vollzugsbehörde einen Kurzbericht einreichen. Dieser umfasst:
-a.
+- a.[^40] schwerer die Schutzbedürfnisse der Bevölkerung oder der Umwelt vor schweren Schädigungen infolge von Störfällen gegenüber den privaten und öffentlichen Interessen an einem Betrieb, einem Verkehrsweg oder einer Rohrleitungsanlage wiegen;
+- b. grösser das Ausmass der möglichen Schädigungen der Bevölkerung oder der Umwelt ist.
 
-eine knappe Beschreibung der baulichen und technischen Gestaltung der
-Rohrleitungsanlage mit Übersichtsplan und Angaben zur Umgebung;
+###### Art. 8 Zusätzliche Sicherheitsmassnahmen
 
-b.
+<sup>1</sup> Ist das Risiko nicht tragbar, so ordnet die Vollzugsbehörde die erforderlichen zusätzlichen Massnahmen an. Zu diesen gehören nötigenfalls auch Betriebs- und Verkehrsbeschränkungen sowie Betriebs- und Verkehrsverbote.
 
-Angaben über die Art, die Zusammensetzung und den Aggregatszustand der
-beförderten Stoffe und Zubereitungen sowie über den genehmigten Betriebsdruck und das Unfallgeschehen;
+<sup>2</sup> Bei Massnahmen, die in die Zuständigkeit eines anderen Gemeinwesens fallen, stellt die Vollzugsbehörde der zuständigen Behörde die entsprechenden Anträge. Der Bundesrat koordiniert wenn nötig die Anordnung der Massnahmen.
 
-c.
+###### Art. 8a[^41] Änderung der Verhältnisse
 
-Angaben über die Sicherheitsmassnahmen;
+<sup>1</sup> Wenn der Inhaber einen Kurzbericht, aber keine Risikoermittlung erstellt hat und sich die Verhältnisse danach wesentlich ändern oder relevante neue Erkenntnisse vorliegen, muss er den Kurzbericht ergänzen und der Vollzugsbehörde erneut einreichen.
 
-d.
+<sup>2</sup>
 
-eine Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren
-Schädigungen der Bevölkerung oder der Umwelt.32
+Wenn der Inhaber eine Risikoermittlung erstellt hat und sich danach die Verhältnisse wesentlich ändern oder relevante neue Erkenntnisse vorliegen, muss er:
 
-4 …33
-5 Die Vollzugsbehörde befreit den Inhaber einer Durchgangsstrasse von der Pflicht
+- a. die Risikoermittlung ergänzen und der Vollzugsbehörde erneut einreichen;
+- b.
+  anstelle der Risikoermittlung den Kurzbericht ergänzen und der Vollzugsbehörde neu einreichen, wenn:
+  - 1. eine schwere Schädigung für die Bevölkerung oder die Umwelt infolge von Störfällen nicht mehr zu erwarten ist,
+  - 2. bei Verkehrswegen und Rohrleitungsanlagen die Wahrscheinlichkeit, mit der ein Störfall mit schweren Schädigungen eintritt, hinreichend klein ist.
 
-einen Kurzbericht einzureichen, wenn sie aufgrund der ihr vorliegenden Angaben
-die Annahme, dass die Wahrscheinlichkeit von Störfällen mit schweren Schädigungen hinreichend klein ist, auch ohne Kurzbericht als zulässig beurteilen kann.34
-Art. 6
+###### Art. 8b[^42] Kontrollen
 
-Beurteilung des Kurzberichts, Risikoermittlung
+<sup>1</sup> Zur Prüfung, ob der Inhaber seinen Pflichten nach dieser Verordnung nachkommt, führt die Vollzugsbehörde regelmässige Kontrollen vor Ort durch. Sie hält ihre Beurteilung schriftlich fest.
 
-1 Die Vollzugsbehörde prüft, ob der Kurzbericht vollständig und richtig ist.
-2 Insbesondere prüft sie:
+<sup>2</sup> Die Vollzugsbehörde legt die Häufigkeit der Kontrollen in Abhängigkeit vom Gefahrenpotenzial, der Art und Komplexität des Betriebs, Verkehrswegs oder der Rohrleitungsanlage sowie der Ergebnisse früherer Kontrollen fest.
 
-32
-33
-34
+###### Art. 9 und 10[^43]
 
-a.
+# 3. Abschnitt: Bewältigung von Störfällen
 
-bei Betrieben, ob die Einschätzung des Ausmasses der möglichen Schädigungen (Art. 5 Abs. 1 Bst. f) plausibel ist;
+###### Art. 11
 
-b.
+<sup>1</sup> Der Inhaber muss alle Anstrengungen unternehmen, um Störfälle zu bewältigen.
 
-bei Verkehrswegen, ob die Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren Schädigungen (Art. 5 Abs. 2 Bst. d) plausibel ist;
+<sup>2</sup>
 
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 749). Aufgehoben durch
-Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
-Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
+Er muss insbesondere:
 
-5
+- a. Störfälle unverzüglich bekämpfen und der Meldestelle melden;
+- b. unverzüglich den Ereignisort sichern und weitere Einwirkungen verhindern;
+- c. entstandene Einwirkungen baldmöglichst beseitigen.
 
-814.012
+<sup>3</sup>
 
-Schutz des ökologischen Gleichgewichts
+Er muss der Vollzugsbehörde innert dreier Monate nach dem Störfall einen Bericht einreichen. Der Bericht umfasst:
 
-c.35 bei Rohrleitungsanlagen, ob die Einschätzung der Wahrscheinlichkeit eines
-Störfalls mit schweren Schädigungen (Art. 5 Abs. 3 Bst. d) plausibel ist.
-3 Sie beurteilt, nach einer allfälligen Besichtigung vor Ort, ob die Annahme zulässig
+- a. eine Beschreibung des Ablaufs, der Einwirkungen und der Bewältigung des Störfalls;
+- b. Angaben über die Wirksamkeit der Sicherheitsmassnahmen;
+- c. eine Auswertung des Störfalls.
 
-ist, dass:
-a.
+<sup>4</sup> Kann der Inhaber den Bericht nicht fristgerecht erstellen, so muss er der Vollzugsbehörde ein begründetes Gesuch um Fristverlängerung und einen Zwischenbericht über den Stand der Abklärungen einreichen.
 
-bei Betrieben schwere Schädigungen für die Bevölkerung oder die Umwelt
-infolge von Störfällen nicht zu erwarten sind;
+# 3a. Abschnitt: Koordination mit raumwirksamen Tätigkeiten[^44]
 
-b.
+###### Art. 11a[^45] …[^46]
 
-bei Verkehrswegen die Wahrscheinlichkeit, mit der ein Störfall mit schweren Schädigungen eintritt, hinreichend klein ist;
+<sup>1</sup> Die Kantone berücksichtigen die Störfallvorsorge in der Richt- und Nutzungsplanung sowie bei ihren übrigen raumwirksamen Tätigkeiten.[^47]
 
-c.36 bei Rohrleitungsanlagen die Wahrscheinlichkeit, mit der ein Störfall mit
-schweren Schädigungen eintritt, hinreichend klein ist.
-3bis Die Vollzugsbehörde hält die Ergebnisse ihrer Beurteilung schriftlich fest.37
-4 Ist eine Annahme nach Absatz 3 nicht zulässig, so verfügt sie, dass der Inhaber
+<sup>2</sup> Die Vollzugsbehörde bezeichnet bei Betrieben, Verkehrswegen und Rohrleitungsanlagen den angrenzenden Bereich, in dem die Erstellung neuer Bauten und Anlagen zu einer erheblichen Erhöhung des Risikos führen kann.
 
-eine Risikoermittlung nach Anhang 4 erstellen und bei ihr einreichen muss.38
-Art. 7
+<sup>3</sup> Bevor die zuständige Behörde über eine Änderung einer Richt- oder Nutzungsplanung in einem Bereich nach Absatz 2 entscheidet, holt sie zur Beurteilung des Risikos bei der Vollzugsbehörde eine Stellungnahme ein.
 
-Beurteilung der Risikoermittlung
+# 4. Abschnitt:[^48] Aufgaben der Kantone
 
-1 Die Vollzugsbehörde prüft die Risikoermittlung und beurteilt, ob das Risiko trag-
+###### Art. 12 Meldestelle
 
-bar ist. Sie hält ihre Beurteilung schriftlich fest.39
-2 Bei der Beurteilung der Tragbarkeit des Risikos berücksichtigt sie die Risiken in
+<sup>1</sup> Die Kantone bezeichnen eine Meldestelle. Diese hat die Aufgabe, die Meldung von Störfällen jederzeit entgegenzunehmen und die Ereignisdienste unverzüglich zu benachrichtigen.
 
-der Umgebung und beachtet namentlich, dass die Wahrscheinlichkeit, mit der ein
-Störfall eintritt, umso geringer sein muss, je:
-a.40 schwerer die Schutzbedürfnisse der Bevölkerung oder der Umwelt vor
-schweren Schädigungen infolge von Störfällen gegenüber den privaten und
-öffentlichen Interessen an einem Betrieb, einem Verkehrsweg oder einer
-Rohrleitungsanlage wiegen;
-b.
+<sup>2</sup> Die Kantone sorgen zudem dafür, dass eine zentrale Stelle bezeichnet wird, welche die Meldung von Störfällen unverzüglich an die Alarmstelle NAZ (ASNAZ) bei der Nationalen Alarmzentrale (NAZ) weiterleitet.[^49]
 
-Art. 8
+###### Art. 13[^50] Information und Alarmierung
 
-grösser das Ausmass der möglichen Schädigungen der Bevölkerung oder der
-Umwelt ist.
-Zusätzliche Sicherheitsmassnahmen
+<sup>1</sup>
 
-1 Ist das Risiko nicht tragbar, so ordnet die Vollzugsbehörde die erforderlichen
+Die Kantone informieren die Öffentlichkeit über:
 
-zusätzlichen Massnahmen an. Zu diesen gehören nötigenfalls auch Betriebs- und
-Verkehrsbeschränkungen sowie Betriebs- und Verkehrsverbote.
-35
-36
-37
-38
-39
-40
+- a. die geografische Lage der Betriebe und Verkehrswege;
+- b. die angrenzenden Bereiche gemäss Artikel 11*a* Absatz 2.
 
-6
+<sup>2</sup> Die Kantone sorgen dafür, dass die betroffene Bevölkerung bei einem Störfall rechtzeitig informiert und gegebenenfalls alarmiert wird sowie Verhaltensanweisungen erhält.
 
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I. der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
+<sup>3</sup> Sie sorgen zudem dafür, dass die Nachbarkantone und die Nachbarstaaten rechtzeitig informiert und gegebenenfalls alarmiert werden, wenn Störfälle erhebliche Einwirkungen über die Kantons- oder Landesgrenze hinaus haben können.
 
-Störfallverordnung
-
-814.012
-
-2 Bei Massnahmen, die in die Zuständigkeit eines anderen Gemeinwesens fallen,
-
-stellt die Vollzugsbehörde der zuständigen Behörde die entsprechenden Anträge.
-Der Bundesrat koordiniert wenn nötig die Anordnung der Massnahmen.
-Art. 8a41
-
-Änderung der Verhältnisse
-
-1 Wenn der Inhaber einen Kurzbericht, aber keine Risikoermittlung erstellt hat und
-
-sich die Verhältnisse danach wesentlich ändern oder relevante neue Erkenntnisse
-vorliegen, muss er den Kurzbericht ergänzen und der Vollzugsbehörde erneut einreichen.
-2 Wenn der Inhaber eine Risikoermittlung erstellt hat und sich danach die Verhält-
-
-nisse wesentlich ändern oder relevante neue Erkenntnisse vorliegen, muss er:
-a.
-
-die Risikoermittlung ergänzen und der Vollzugsbehörde erneut einreichen;
-
-b.
-
-anstelle der Risikoermittlung den Kurzbericht ergänzen und der Vollzugsbehörde neu einreichen, wenn:
-1. eine schwere Schädigung für die Bevölkerung oder die Umwelt infolge
-von Störfällen nicht mehr zu erwarten ist,
-2. bei Verkehrswegen und Rohrleitungsanlagen die Wahrscheinlichkeit,
-mit der ein Störfall mit schweren Schädigungen eintritt, hinreichend
-klein ist.
-
-Art. 8b42
-
-Kontrollen
-
-1 Zur Prüfung, ob der Inhaber seinen Pflichten nach dieser Verordnung nachkommt,
-
-führt die Vollzugsbehörde regelmässige Kontrollen vor Ort durch. Sie hält ihre
-Beurteilung schriftlich fest.
-2 Die Vollzugsbehörde legt die Häufigkeit der Kontrollen in Abhängigkeit vom
-
-Gefahrenpotenzial, der Art und Komplexität des Betriebs, Verkehrswegs oder der
-Rohrleitungsanlage sowie der Ergebnisse früherer Kontrollen fest.
-Art. 9 und 1043
-
-3. Abschnitt: Bewältigung von Störfällen
-Art. 11
-1 Der Inhaber muss alle Anstrengungen unternehmen, um Störfälle zu bewältigen.
-2 Er muss insbesondere:
-41
-42
-43
-
-Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
-
-7
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-a.
-
-Störfälle unverzüglich bekämpfen und der Meldestelle melden;
-
-b.
-
-unverzüglich den Ereignisort sichern und weitere Einwirkungen verhindern;
-
-c.
-
-entstandene Einwirkungen baldmöglichst beseitigen.
-
-3 Er muss der Vollzugsbehörde innert dreier Monate nach dem Störfall einen Bericht
-
-einreichen. Der Bericht umfasst:
-a.
-
-eine Beschreibung des Ablaufs, der Einwirkungen und der Bewältigung des
-Störfalls;
-
-b.
-
-Angaben über die Wirksamkeit der Sicherheitsmassnahmen;
-
-c.
-
-eine Auswertung des Störfalls.
-
-4 Kann der Inhaber den Bericht nicht fristgerecht erstellen, so muss er der Vollzugs-
-
-behörde ein begründetes Gesuch um Fristverlängerung und einen Zwischenbericht
-über den Stand der Abklärungen einreichen.
-
-3a. Abschnitt: Koordination mit raumwirksamen Tätigkeiten44
-Art. 11a45
-
-…46
-
-1 Die Kantone berücksichtigen die Störfallvorsorge in der Richt- und Nutzungspla-
-
-nung sowie bei ihren übrigen raumwirksamen Tätigkeiten.47
-2 Die Vollzugsbehörde bezeichnet bei Betrieben, Verkehrswegen und Rohrleitungs-
-
-anlagen den angrenzenden Bereich, in dem die Erstellung neuer Bauten und Anlagen
-zu einer erheblichen Erhöhung des Risikos führen kann.
-3 Bevor die zuständige Behörde über eine Änderung einer Richt- oder Nutzungs-
-
-planung in einem Bereich nach Absatz 2 entscheidet, holt sie zur Beurteilung des
-Risikos bei der Vollzugsbehörde eine Stellungnahme ein.
-
-4. Abschnitt:48 Aufgaben der Kantone
-Art. 12
-
-Meldestelle
-
-1 Die Kantone bezeichnen eine Meldestelle. Diese hat die Aufgabe, die Meldung von
-
-Störfällen jederzeit entgegenzunehmen und die Ereignisdienste unverzüglich zu benachrichtigen.
-44
-45
-46
-47
-48
-
-8
-
-Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
-(AS 2018 3505).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Aufgehoben durch Ziff. I der V vom 21. Sept. 2018, mit Wirkung seit 1. Nov. 2018
-(AS 2018 3505).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
-(AS 2018 3505).
-Ursprünglich: vor Art. 11a.
-
-Störfallverordnung
-
-814.012
-
-2 Die Kantone sorgen zudem dafür, dass eine zentrale Stelle bezeichnet wird, welche
-
-die Meldung von Störfällen unverzüglich an die Alarmstelle NAZ (ASNAZ) bei der
-Nationalen Alarmzentrale (NAZ) weiterleitet.49
-Art. 1350
-
-Information und Alarmierung
-
-1 Die Kantone informieren die Öffentlichkeit über:
-
-a.
-
-die geografische Lage der Betriebe und Verkehrswege;
-
-b.
-
-die angrenzenden Bereiche gemäss Artikel 11a Absatz 2.
-
-2 Die Kantone sorgen dafür, dass die betroffene Bevölkerung bei einem Störfall
-
-rechtzeitig informiert und gegebenenfalls alarmiert wird sowie Verhaltensanweisungen erhält.
-3 Sie sorgen zudem dafür, dass die Nachbarkantone und die Nachbarstaaten rechtzei-
-
-tig informiert und gegebenenfalls alarmiert werden, wenn Störfälle erhebliche Einwirkungen über die Kantons- oder Landesgrenze hinaus haben können.
-Art. 14
-
-Koordination der Ereignisdienste
+###### Art. 14 Koordination der Ereignisdienste
 
 Die Kantone koordinieren die Ereignisdienste mit der Einsatzplanung der Inhaber.
-Art. 1551
 
-Koordination der Kontrollen
+###### Art. 15[^51] Koordination der Kontrollen
 
-Die Kantone koordinieren bei Betrieben und Verkehrswegen soweit möglich die
-Kontrollen, die sie aufgrund dieses und anderer Erlasse durchführen.
-Art. 16
+Die Kantone koordinieren bei Betrieben und Verkehrswegen soweit möglich die Kontrollen, die sie aufgrund dieses und anderer Erlasse durchführen.
 
-Information des BAFU52
+###### Art. 16 Information des BAFU[^52]
 
-1 Die Kantone informieren das Bundesamt für Umwelt (BAFU) periodisch in Form
+<sup>1</sup> Die Kantone informieren das Bundesamt für Umwelt (BAFU) periodisch in Form einer Übersicht über die auf ihrem Gebiet vorhandenen Gefahrenpotentiale und Risiken (Risikokataster) sowie über die getroffenen Massnahmen.[^53]
 
-einer Übersicht über die auf ihrem Gebiet vorhandenen Gefahrenpotentiale und
-Risiken (Risikokataster) sowie über die getroffenen Massnahmen.53
-2 Zu diesem Zweck stellen ihnen die zuständigen Stellen des Bundes und der Kan-
+<sup>2</sup> Zu diesem Zweck stellen ihnen die zuständigen Stellen des Bundes und der Kantone auf Anfrage die erforderlichen Angaben zur Verfügung.
 
-tone auf Anfrage die erforderlichen Angaben zur Verfügung.
-3 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
+<sup>3</sup> Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
 
-49
-50
-51
-52
-53
+# 5. Abschnitt: Aufgaben des Bundes
 
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
+###### Art. 17 Datensammlung des BAFU[^54]
 
-9
+<sup>1</sup> Die zuständigen Stellen des Bundes und der Kantone teilen dem BAFU auf Anfrage die Angaben mit, die sie in Anwendung dieser Verordnung erhoben haben.
 
-814.012
+<sup>2</sup> Das BAFU sorgt für die Verarbeitung der Angaben und stellt sie den zuständigen Stellen zur Verfügung, soweit dies für die Anwendung dieser Verordnung erforderlich ist.
 
-Schutz des ökologischen Gleichgewichts
+<sup>3</sup> Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
 
-5. Abschnitt: Aufgaben des Bundes
-Art. 17
+###### Art. 18 und 19[^55]
 
-Datensammlung des BAFU54
+###### Art. 20[^56] Information
 
-1 Die zuständigen Stellen des Bundes und der Kantone teilen dem BAFU auf Anfra-
+<sup>1</sup>
 
-ge die Angaben mit, die sie in Anwendung dieser Verordnung erhoben haben.
-2 Das BAFU sorgt für die Verarbeitung der Angaben und stellt sie den zuständigen
+Die zuständigen Stellen des Bundes informieren die Öffentlichkeit über:
 
-Stellen zur Verfügung, soweit dies für die Anwendung dieser Verordnung erforderlich ist.
-3 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
+- a. die geografische Lage der Betriebe, Verkehrswege und Rohrleitungsanlagen;
+- b. die angrenzenden Bereiche gemäss Artikel 11*a* Absatz 2.
 
-Art. 18 und 1955
-Art. 2056
+<sup>2</sup> Bei Störfällen, die erhebliche Einwirkungen über die Landesgrenze hinaus haben können, informieren die zuständigen Stellen des Bundes die interessierten schweizerischen Vertretungen im Ausland und die betroffenen ausländischen Behörden.
 
-Information
+###### Art. 21[^57]
 
-1 Die zuständigen Stellen des Bundes informieren die Öffentlichkeit über:
+###### Art. 22 Richtlinien
 
-a.
+Das BAFU veröffentlicht bei Bedarf Richtlinien, welche die wesentlichen Bestimmungen der Verordnung erläutern; dazu gehören insbesondere die Bestimmungen über den Geltungsbereich, die Sicherheitsmassnahmen, die Erstellung des Kurzberichts und der Risikoermittlung sowie deren Prüfung und Beurteilung.
 
-die geografische Lage der Betriebe, Verkehrswege und Rohrleitungsanlagen;
+# 6. Abschnitt: Schlussbestimmungen
 
-b.
+###### Art. 23[^58] Vollzug
 
-die angrenzenden Bereiche gemäss Artikel 11a Absatz 2.
+<sup>1</sup> Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem Bund überträgt.
 
-2 Bei Störfällen, die erhebliche Einwirkungen über die Landesgrenze hinaus haben
+<sup>2</sup> Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
 
-können, informieren die zuständigen Stellen des Bundes die interessierten schweizerischen Vertretungen im Ausland und die betroffenen ausländischen Behörden.
-Art. 2157
-Art. 22
+<sup>3</sup> Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^59] als Fachstelle des Bundes bezeichnet ist.[^60]
 
-Richtlinien
+###### Art. 23a[^61] Änderung von Anhängen
 
-Das BAFU veröffentlicht bei Bedarf Richtlinien, welche die wesentlichen Bestimmungen der Verordnung erläutern; dazu gehören insbesondere die Bestimmungen
-über den Geltungsbereich, die Sicherheitsmassnahmen, die Erstellung des Kurzberichts und der Risikoermittlung sowie deren Prüfung und Beurteilung.
+<sup>1</sup> Das UVEK kann, nach Anhörung der Betroffenen und soweit dies gemäss dem Stand der Sicherheitstechnik, dem Gefahrenpotenzial und dem Gefahrgutaufkommen erforderlich ist, die Anhänge 1.1 Ziff 3 und 1.2*a* dieser Verordnung anpassen.
 
-54
-55
-56
-57
+<sup>2</sup> Das UVEK passt im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung sowie dem Eidgenössischen Departement des Innern und nach Anhörung der EFBS die Liste von Anhang 1.4 an, wenn es zu neuen Erkenntnissen über die Eigenschaften bestimmter Organismen gelangt.
 
-10
+###### Art. 24 Änderung bisherigen Rechts
 
-Ausdruck gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
+…[^62]
 
-Störfallverordnung
+###### Art. 25[^63]
 
-814.012
+###### Art. 25a[^64] Übergangsbestimmungen zur Änderung vom 13. Februar 2013
 
-6. Abschnitt: Schlussbestimmungen
-Art. 2358
+<sup>1</sup> Der Inhaber einer Rohrleitungsanlage muss der Vollzugsbehörde den Kurzbericht (Art. 5 Abs. 3) spätestens 5 Jahre nach Inkrafttreten dieser Verordnungsänderung einreichen.
 
-Vollzug
+<sup>2</sup> Die Vollzugsbehörde befreit die Auskunftspflichtigen von ihrer Pflicht nach Absatz 1, wenn sie bereits über entsprechende Angaben verfügt.
 
-1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
-
-Bund überträgt.
-2 Wenden
-
-Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so
-vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der
-Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten
-bleiben vorbehalten.
-
-3 Das
-
-BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200859 als Fachstelle des Bundes bezeichnet ist.60
-Art. 23a61
-
-Änderung von Anhängen
-
-1 Das UVEK kann, nach Anhörung der Betroffenen und soweit dies gemäss dem
-
-Stand der Sicherheitstechnik, dem Gefahrenpotenzial und dem Gefahrgutaufkommen erforderlich ist, die Anhänge 1.1 Ziff 3 und 1.2a dieser Verordnung anpassen.
-2 Das UVEK passt im Einvernehmen mit dem Eidgenössischen Departement für
-
-Wirtschaft, Bildung und Forschung sowie dem Eidgenössischen Departement des
-Innern und nach Anhörung der EFBS die Liste von Anhang 1.4 an, wenn es zu
-neuen Erkenntnissen über die Eigenschaften bestimmter Organismen gelangt.
-Art. 24
-
-Änderung bisherigen Rechts
-
-…62
-Art. 2563
-
-58
-
-59
-60
-61
-62
-63
-
-Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
-(AS 2000 703).
-SR 510.620
-Eingefügt durch Anhang 2 Ziff. 5 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (AS 2008 2809).
-Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Die Änderungen können unter AS 1991 748 konsultiert werden.
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
-
-11
-
-814.012
-Art. 25a64
-
-Schutz des ökologischen Gleichgewichts
-
-Übergangsbestimmungen zur Änderung vom 13. Februar 2013
-
-1 Der Inhaber einer Rohrleitungsanlage muss der Vollzugsbehörde den Kurzbericht
-
-(Art. 5 Abs. 3) spätestens 5 Jahre nach Inkrafttreten dieser Verordnungsänderung
-einreichen.
-2 Die Vollzugsbehörde befreit die Auskunftspflichtigen von ihrer Pflicht nach Ab-
-
-satz 1, wenn sie bereits über entsprechende Angaben verfügt.
-Art. 25b65
-
-Übergangsbestimmungen zur Änderung vom 29. April 2015
+###### Art. 25b[^65] Übergangsbestimmungen zur Änderung vom 29. April 2015
 
 Inhaber von Betrieben, die mit der Änderung vom 29. April 2015 neu in den Geltungsbereich dieser Verordnung fallen, müssen der Vollzugsbehörde den Kurzbericht spätestens drei Jahre nach Inkrafttreten der Verordnungsänderung einreichen.
-Art. 26
 
-Inkrafttreten
+###### Art. 26 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1991 in Kraft.
 
-64
-65
-
-12
-
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Eingefügt durch Ziff. I. der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-
-Störfallverordnung
-
-814.012
 Anhang 1
 
-Geltungsbereich und Kurzbericht
-Anhang 1.166
+# Geltungsbereich und Kurzbericht
+
+Anhang 1.1
+
 (Art. 1 und 5)
 
-Mengenschwellen für Stoffe, Zubereitungen oder Sonderabfälle
-1
+# Mengenschwellen für Stoffe, Zubereitungen oder Sonderabfälle
+
+## 1 …
+
+## 2 Ermittlung der Mengenschwellen
+
+### 21 Stoffe oder Zubereitungen
+
+<sup>1</sup> Für Stoffe oder Zubereitungen, die in der Tabelle von Ziffer 3 aufgeführt sind, gelten die dort festgelegten Mengenschwellen.
+
+<sup>2</sup> Für die übrigen Stoffe oder Zubereitungen ermittelt der Inhaber die Mengenschwelle nach den in Ziffer 4 gemäss Anhang I der Verordnung (EG) Nr. 1272/2008[^66] festgelegten Kriterien und den in Ziffer 5 festgelegten Kriterien für hochaktive Stoffe und Zubereitungen. Massgebend ist die tiefste der so ermittelten Mengenschwellen.
+
+<sup>3</sup> Die Mengenschwelle für ein Kriterium oder für einen Bereich muss nicht ermittelt werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverhältnismässigem Aufwand beschafft werden können.
+
+### 22 Sonderabfälle
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 2005[^67] über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere:
+
+- a. Gesundheitsgefahren;
+- b. physikalische Gefahren;
+- c. Umweltgefahren;
+- d. andere Gefahren.
+
+## 3 Stoffe und Zubereitungen mit festgelegten Mengenschwellen
+
+| Nr. | Stoffbezeichnung | CAS Nr.<sup>1</sup> | MS (kg)<sup>2</sup> |
+|---|---|---|---|
+| 1 | Acetylen | 74-86-2 | 5 000 |
+| 2 | 4-Aminodipehnyl und seine Salze<sup>3</sup> |  | 500 |
+| 3 | Ammoniumnitrat-Dünger mit einem Stickstoffanteil ≥ 25 % |  | 20 000 |
+| 4 | Ammoniumnitrat-Dünger mit einem Stickstoffanteil ≥ 25 % und nachweislich negativem Detonations- und Schwelfähigkeitstest |  | 200 000 |
+| 5 | Arsen(III)oxid, Arsen(III)säure und ihre Salze | 1327-53-3 | 100 |
+| 6 | Arsen(V)oxid, Arsen(V)säure und/oder ihre Salze | 1303-28-2 | 1 000 |
+| 7 | Benzidin und seine Salze<sup>3</sup> |  | 500 |
+| 8 | Benzin (Normalbenzin, Superbenzin) |  | 200 000 |
+| 9 | Chlor | 7782-50-5 | 200 |
+| 10 | Chrom (VI) und seine Salze |  | 200 |
+| 11 | 1,2-Dibrom-3-chlorpropan<sup>3</sup> | 96-12-8 | 500 |
+| 12 | 1,2-Dibromethan<sup>3</sup> | 106-93-4 | 500 |
+| 13 | Diethylsulfat<sup>3</sup> | 64-67-5 | 500 |
+| 14 | Dimethylcarbamoylchlorid<sup>3</sup> | 79-44-7 | 500 |
+| 15 | 1,2-Dimethylhydrazin<sup>3</sup> | 540-73-8 | 500 |
+| 16 | Ethanol-Kraftstoffe<sup>4</sup> |  | 200 000 |
+| 17 | Heizöl, Dieselöl |  | 500 000 |
+| 18 | Hexamethylphosphortriamid<sup>3</sup> | 680-31-9 | 500 |
+| 19 | Hydrazin<sup>3</sup> | 302-01-2 | 500 |
+| 20 | Kerosin |  | 200 000 |
+| 21 | Methylisocyanat | 624-83-9 | 150 |
+| 22 | 2-Naphtylamin und seine Salze<sup>3</sup> |  | 500 |
+| 23 | Nickelverbindungen; atemgängig, pulverförmig |  | 1 000 |
+| 24 | 4-Nitrodiphenyl<sup>3</sup> | 92-93-3 | 500 |
+| 25 | 1,3-Propansulton<sup>3</sup> | 1120-71-4 | 500 |
+| 26 | Schwefeldichlorid | 10545-99-0 | 1 000 |
+| 27 | Wasserstoff | 1333-74-0 | 5 000 |
+| <sup>1</sup> Identifikationsnummer eines Stoffes im *Chemical Abstract System*<sup>2</sup> MS(kg) = Mengenschwelle in kg<sup>3</sup> Karzinogene oder Zubereitungen, welche diese Karzinogene in Konzentrationen von über 5 Gewichtsprozent enthalten<sup>4</sup> Ethanol-Kraftstoffe mit unterschiedlichen Anteilen Ethanol im Benzin |  |  |  |
+
+## 4 Kriterien zur Ermittlung der Mengenschwellen
+
+### 41 Gesundheitsgefahren
+
+| Kriterien | Werte für Kriterien |  |  |  |
+|---|---|---|---|---|
+|  | MS<sup>1</sup> = 200 kg | MS<sup>1</sup> = 2000 kg | MS<sup>1</sup> = 20 000 kg | MS<sup>1</sup> = 200 000 kg |
+| Einstufung/Kennzeichnung<sup>2</sup> | H330 | H300<sup>3</sup>, H310, H331, H370 | H301<sup>3</sup>, H302<sup>3</sup>, H311, H 312, H314<sup>4</sup>, H 332, H371 |  |
+| <sup>1</sup>MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11**<sup>3</sup> Falls der Stoff oder die Zubereitung nachweislich weder inhalativ noch dermal toxisch ist, so gilt für die CLP-Kategorien 1+2 (H300) eine Mengenschwelle von 20 000 kg und für die CLP-Kategorien 3+4 (H301/H302) eine Mengenschwelle von 200 000 kg.<sup>4</sup> Ätzende Stoffe und Zubereitungen (H314), welche zugleich als «Gase unter Druck» (H280/ H281) und/oder als oxidierende Gase, Flüssigkeiten oder Feststoffe (H270/H 271/H272) eingestuft und gekennzeichnet sind, haben eine Mengenschwelle von 2000 kg, falls sie nicht aufgrund eines anderen Kriteriums eine tiefere Mengenschwelle haben. |  |  |  |  |
+
+### 42 Physikalische Gefahren
+
+| Kriterien | Werte für Kriterien |  |  |  |
+|---|---|---|---|---|
+|  | MS<sup>1</sup> = 200 kg | MS<sup>1</sup> = 2000 kg | MS<sup>1</sup> = 20 000 kg | MS<sup>1</sup> = 50 000 kg |
+| Einstufung/Kennzeichnung<sup>2</sup> |  | H200<sup>3</sup>, H201<sup>3</sup>, H202<sup>3</sup>, H203<sup>3</sup>, H240, H241 | H220, H221, H224, H225, H226, H242, H250, H251, H252, H260, H261, H270, H271, H272 | H222<sup>4</sup>, H223<sup>4</sup>, <br>H228 |
+| <sup>1</sup>MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11**<sup>3</sup> Die Mengenschwelle bezieht sich auf die Nettomenge an aktivem Explosivstoff.<sup>4</sup> Zur Bestimmung, ob eine Mengenschwelle überschritten ist, sind die gelagerten Mengen an brennbaren Aerosolpackungen der entsprechenden CLP-Kategorien bezogen auf die Nettomasse zu addieren. |  |  |  |  |
+
+### 43 Umweltgefahren
+
+| Kriterien | Werte für Kriterien |  |  |  |
+|---|---|---|---|---|
+|  | MS<sup>1</sup> = 200 kg | MS<sup>1</sup> = 2000 kg | MS<sup>1</sup> = 20 000 kg | MS<sup>1</sup> = 200 000 kg |
+| Einstufung/Kennzeichnung<sup>2</sup> |  | H400, H410 | H411 |  |
+| <sup>1</sup>MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11** |  |  |  |  |
+
+### 44 Andere Gefahren
+
+| Kriterien | Werte für Kriterien |  |  |  |
+|---|---|---|---|---|
+|  | MS<sup>1</sup> = 200 kg | MS<sup>1</sup> = 2000 kg | MS<sup>1</sup> = 20 000 kg | MS<sup>1</sup> = 200 000 kg |
+| Einstufung/Kennzeichnung<sup>2</sup> | EUH032 | EUH014, EUH029, EUH031 |  |  |
+| <sup>1</sup>MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11** |  |  |  |  |
+
+## 5 Hochaktive Stoffe (HAS)
+
+| Kriterien<sup>1</sup> | Werte für Kriterien |  |  |  |
+|---|---|---|---|---|
+|  | MS<sup>2</sup> = 20 kg |  |  |  |
+| a. Inhalations-Arbeits-platzgrenzwerte in der Luft<sup>3</sup> | < 10 μg/m<sup>3</sup> |  |  |  |
+| b. Effekt-Dosis (ED50)<sup>4</sup> | ≤ 10 mg |  |  |  |
+| c. CMR-Stoffe mit Störfallpotential | Kategorie 1A und 1B |  |  |  |
+| <sup>1</sup> Es gelten die aufgeführten Kriterien, wobei die Reihenfolge der Kriterien (Buchstaben) eine Priorisierung ausdrückt d.h. falls ein Wert gemäss Kriterium a vorliegt, spielen die Kriterien b und c keine Rolle mehr.Kommt der Inhaber für einen Stoff/eine Zubereitung, welche/r eine der Kriterien erfüllt, aufgrund seiner Selbstbeurteilung zum Schluss, dass eine Schädigung der Bevölkerung bei einer Einmalexposition auszuschliessen ist oder dass der schlimmste Effekt des Stoffes/der Zubereitung nicht störfallrelevant ist, so gilt der Stoff/die Zubereitung nicht als HAS im Sinne der Störfallverordnung. Zur Beurteilung, ob ein Effekt störfallrelevant ist, gilt die Definition der «Temporary Emergency Exposure Limits (TEEL-2)».Nicht in den Geltungsbereich der Störfallverordnung fallen Betriebe, die mit HAS nur in Form von gebrauchsfertigen Produkten (Fertigprodukten) umgehen, die für den Eigengebrauch oder für die Abgabe an berufliche oder gewerbliche Verbraucher oder die breite Öffentlichkeit bestimmt sind.<sup>2</sup> MS = Mengenschwelle<sup>3</sup> MAK, TLV, OEL, IOEL, etc.<sup>4</sup> Entspricht einer Effekt-Dosis ED<sub>50</sub> von 0.17 mg/kg bei einem Körpergewicht von 60 kg. Die Effekt-Dosis bezieht sich auf den schlimmsten Effekt des Stoffes/der Zubereitung gemäss Selbstbeurteilung des Inhabers. |  |  |  |  |
+
+Anhang 1.2
 
-…
+Anhang 1.2a
 
-2
-21
-
-Ermittlung der Mengenschwellen
-Stoffe oder Zubereitungen
-
-1 Für Stoffe oder Zubereitungen, die in der Tabelle von Ziffer 3 aufgeführt sind, gel-
-
-ten die dort festgelegten Mengenschwellen.
-2 Für
-
-die übrigen Stoffe oder Zubereitungen ermittelt der Inhaber die Mengenschwelle nach den in Ziffer 4 gemäss Anhang I der Verordnung (EG) Nr.
-1272/200867 festgelegten Kriterien und den in Ziffer 5 festgelegten Kriterien für
-hochaktive Stoffe und Zubereitungen. Massgebend ist die tiefste der so ermittelten
-Mengenschwellen.
-
-3 Die Mengenschwelle für ein Kriterium oder für einen Bereich muss nicht ermittelt
-
-werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverhältnismässigem Aufwand beschafft werden können.
-
-22
-
-Sonderabfälle
-
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 200568 über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere:
-
-66
-
-67
-
-68
-
-a.
-
-Gesundheitsgefahren;
-
-b.
-
-physikalische Gefahren;
-
-Fassung gemäass Ziff. II Abs. 2 der V vom 29. April 2015 (AS 2015 1337). Bereinigt
-gemäss Ziff. II Abs. 1 der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
-(AS 2018 3505).
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
-Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
-und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
-S. 1; zuletzt geändert durch Verordnung (EU) 2016/1179, ABl. L 195 vom 20.7.2016,
-S. 11.
-SR 814.610
-
-13
-
-814.012
-c.
-
-Umweltgefahren;
-
-d.
-
-andere Gefahren.
-
-Schutz des ökologischen Gleichgewichts
-
-3
-
-Stoffe und Zubereitungen mit festgelegten Mengenschwellen
-
-Nr.
-
-Stoffbezeichnung
-
-CAS Nr.1
-
-MS (kg)2
-
-1
-2
-3
-4
-
-Acetylen
-4-Aminodipehnyl und seine Salze3
-Ammoniumnitrat-Dünger mit einem Stickstoffanteil ≥ 25 %
-Ammoniumnitrat-Dünger mit einem Stickstoffanteil ≥ 25 %
-und nachweislich negativem Detonations- und Schwelfähigkeitstest
-Arsen(III)oxid, Arsen(III)säure und ihre Salze
-Arsen(V)oxid, Arsen(V)säure und/oder ihre Salze
-Benzidin und seine Salze3
-Benzin (Normalbenzin, Superbenzin)
-Chlor
-Chrom (VI) und seine Salze
-1,2-Dibrom-3-chlorpropan3
-1,2-Dibromethan3
-Diethylsulfat3
-Dimethylcarbamoylchlorid3
-1,2-Dimethylhydrazin3
-Ethanol-Kraftstoffe4
-Heizöl, Dieselöl
-Hexamethylphosphortriamid3
-Hydrazin3
-Kerosin
-Methylisocyanat
-2-Naphtylamin und seine Salze3
-Nickelverbindungen; atemgängig, pulverförmig
-4-Nitrodiphenyl3
-1,3-Propansulton3
-Schwefeldichlorid
-Wasserstoff
-
-74-86-2
-
-5 000
-500
-20 000
-200 000
-
-1327-53-3
-1303-28-2
-
-100
-1 000
-500
-200 000
-200
-200
-500
-500
-500
-500
-500
-200 000
-500 000
-500
-500
-200 000
-150
-500
-1 000
-500
-500
-1 000
-5 000
-
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-1
-2
-3
-4
-
-14
-
-7782-50-5
-96-12-8
-106-93-4
-64-67-5
-79-44-7
-540-73-8
-
-680-31-9
-302-01-2
-624-83-9
-
-92-93-3
-1120-71-4
-10545-99-0
-1333-74-0
-
-Identifikationsnummer eines Stoffes im Chemical Abstract System
-MS(kg) = Mengenschwelle in kg
-Karzinogene oder Zubereitungen, welche diese Karzinogene in Konzentrationen von über
-5 Gewichtsprozent enthalten
-Ethanol-Kraftstoffe mit unterschiedlichen Anteilen Ethanol im Benzin
-
-814.012
-
-Störfallverordnung
-
-4
-41
-
-Kriterien zur Ermittlung der Mengenschwellen
-Gesundheitsgefahren
-
-Kriterien
-
-Werte für Kriterien
-
-Einstufung/Kennzeichnung2
-
-1
-2
-3
-
-4
-
-MS1 = 200 kg
-
-MS1 = 2000 kg
-
-MS1 = 20 000 kg
-
-H330
-
-H3003, H310,
-
-H3013, H3023,
-
-Physikalische Gefahren
-
-Kriterien
-
-Werte für Kriterien
-MS1 = 200 kg
-
-Einstufung/Kennzeichnung2
-
-MS1 = 2000 kg
-
-MS1 = 20 000 kg
-
-MS1 = 50 000 kg
-
-H2003, H2013,
-H2023, H2033,
-H240, H241
-
-H220, H221,
-H224, H225,
-H226, H242,
-H250, H251,
-H252, H260,
-H261, H270,
-H271, H272
-
-H2224, H2234,
-H228
-
-MS = Mengenschwelle
-Chemikalienverordnung, SR 813.11
-Die Mengenschwelle bezieht sich auf die Nettomenge an aktivem Explosivstoff.
-Zur Bestimmung, ob eine Mengenschwelle überschritten ist, sind die gelagerten Mengen an
-brennbaren Aerosolpackungen der entsprechenden CLP-Kategorien bezogen auf die Nettomasse zu addieren.
-
-43
-
-Umweltgefahren
-
-Kriterien
-
-Werte für Kriterien
-MS1 = 200 kg
-
-Einstufung/Kennzeichnung2
-1
-2
-
-H311, H 312,
-H3144, H 332,
-H371
-
-MS = Mengenschwelle
-Chemikalienverordnung, SR 813.11
-Falls der Stoff oder die Zubereitung nachweislich weder inhalativ noch dermal toxisch ist,
-so gilt für die CLP-Kategorien 1+2 (H300) eine Mengenschwelle von 20 000 kg und für die
-CLP-Kategorien 3+4 (H301/H302) eine Mengenschwelle von 200 000 kg.
-Ätzende Stoffe und Zubereitungen (H314), welche zugleich als «Gase unter Druck» (H280/
-H281) und/oder als oxidierende Gase, Flüssigkeiten oder Feststoffe (H270/H 271/H272)
-eingestuft und gekennzeichnet sind, haben eine Mengenschwelle von 2000 kg, falls sie
-nicht aufgrund eines anderen Kriteriums eine tiefere Mengenschwelle haben.
-
-42
-
-1
-2
-3
-4
-
-H331, H370
-
-MS1 = 200 000 kg
-
-MS1 = 2000 kg
-
-MS1 = 20 000 kg
-
-H400, H410
-
-H411
-
-MS1 = 200 000 kg
-
-MS = Mengenschwelle
-Chemikalienverordnung, SR 813.11
-
-15
-
-814.012
-
-44
-
-Andere Gefahren
-
-Kriterien
-
-Werte für Kriterien
-
-Einstufung/Kennzeichnung2
-
-1
-2
-
-Schutz des ökologischen Gleichgewichts
-
-MS1 = 200 kg
-
-MS1 = 2000 kg
-
-EUH032
-
-EUH014,
-EUH029,
-EUH031
-
-MS1 = 20 000 kg
-
-MS1 = 200 000 kg
-
-MS = Mengenschwelle
-Chemikalienverordnung, SR 813.11
-
-5
-
-Hochaktive Stoffe (HAS)
-
-Kriterien1
-
-Werte für
-Kriterien
-MS2 = 20 kg
-
-a. Inhalations-Arbeitsplatzgrenzwerte in der
-Luft3
-b. Effekt-Dosis (ED50)4
-c. CMR-Stoffe mit Störfallpotential
-1
-
-2
-3
-4
-
-16
-
-< 10 μg/m3
-≤ 10 mg
-Kategorie 1A
-und 1B
-
-Es gelten die aufgeführten Kriterien, wobei die Reihenfolge der Kriterien (Buchstaben) eine
-Priorisierung ausdrückt d.h. falls ein Wert gemäss Kriterium a vorliegt, spielen die Kriterien b und c keine Rolle mehr.
-Kommt der Inhaber für einen Stoff/eine Zubereitung, welche/r eine der Kriterien erfüllt,
-aufgrund seiner Selbstbeurteilung zum Schluss, dass eine Schädigung der Bevölkerung bei
-einer Einmalexposition auszuschliessen ist oder dass der schlimmste Effekt des Stoffes/der
-Zubereitung nicht störfallrelevant ist, so gilt der Stoff/die Zubereitung nicht als HAS im
-Sinne der Störfallverordnung. Zur Beurteilung, ob ein Effekt störfallrelevant ist, gilt die Definition der «Temporary Emergency Exposure Limits (TEEL-2)».
-Nicht in den Geltungsbereich der Störfallverordnung fallen Betriebe, die mit HAS nur in
-Form von gebrauchsfertigen Produkten (Fertigprodukten) umgehen, die für den Eigengebrauch oder für die Abgabe an berufliche oder gewerbliche Verbraucher oder die breite Öffentlichkeit bestimmt sind.
-MS = Mengenschwelle
-MAK, TLV, OEL, IOEL, etc.
-Entspricht einer Effekt-Dosis ED50 von 0.17 mg/kg bei einem Körpergewicht von 60 kg.
-Die Effekt-Dosis bezieht sich auf den schlimmsten Effekt des Stoffes/der Zubereitung gemäss Selbstbeurteilung des Inhabers.
-
-Störfallverordnung
-
-814.012
-Anhang 1.269
-
-69
-
-Aufgehoben durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
-mit Wirkung seit 1. Nov. 1999 (AS 1999 2783).
-
-17
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 1.2a70
 (Art. 1)
 
-Geltungsbereich für Eisenbahnanlagen
-1
+# Geltungsbereich für Eisenbahnanlagen
 
-Streckenabschnitte
+## 1 Streckenabschnitte
 
-Der Störfallverordnung unterstellt sind die Streckenabschnitte zwischen den folgenden Betriebspunkten (ohne Streckenabschnitte auf ausländischem Hoheitsgebiet).
-Die Betriebspunkte beruhen auf dem Geobasisdatenidentifikator 98.1 nach der Verordnung vom 21. Mai 200871 über Geoinformation (GeoIV).
-Kilome- von
-trierungs- Betriebslinie
-punkt
+Der Störfallverordnung unterstellt sind die Streckenabschnitte zwischen den folgenden Betriebspunkten (ohne Streckenabschnitte auf ausländischem Hoheitsgebiet). Die Betriebspunkte beruhen auf dem Geobasisdatenidentifikator 98.1 nach der Verordnung vom 21. Mai 2008[^68] über Geoinformation (GeoIV).
 
-bis Betriebspunkt
+| Kilometrierungslinie | von Betriebs- punkt | bis Betriebspunkt | Gebräuchlicher Name der Kilometrierungslinie auf der die Betriebspunkte liegen |
+|---|---|---|---|
+| 100 | LS | STDG | Lausanne – Simplon Tunnel I – Iselle |
+| 109 | BRTU | STDG(109) | Simplon Tunnel II |
+| 131 | PDS | MTH | Les Paluds – St-Gingolph (Frontière) |
+| 150 | LS | SJ | Lausanne – Genève-Aéroport |
+| 151 | SJ | LPFR | Genève St-Jean – La Plaine-Frontière |
+| 152 | SJ | GEPB | St-Jean – Genève-Eaux-Vives – Annemasse |
+| 154 | FUBI | JON | Furet – Jonction |
+| 160 | RENO | LTSE | Renens VD Ouest – Lausanne-Triage sect. |
+| 161 | LTF | LONA | Lausanne-Triage F – Lonay A (bif) |
+| 162 | LTP | LONB | Lausanne-Triage P1 – Lonay B |
+| 164 | LECR | DENA | Lécheires – Denges A |
+| 166 | RENO | LT | Renens VD Ouest – Lausanne-Triage Est |
+| 169 | LTSE | BY | Lausanne-Triage sect. – Bussigny |
+| 170 | LTE | LTS | Lausanne-Triage (Est – Sud) |
+| 200 | RENO | DAIB | Renens VD Ouest – Vallorbe |
+| 206 | RENO | BYE(206) | Renens VD Ouest – Bussigny Est |
+| 210 | DAIB | BI | Daillens – Biel/Bienne |
+| 260 | ZOLN | BIAE | Zollikofen Nord – Biel/Bienne Aebistr. |
+| 265 | BIMA | BIO | Biel Mett Abzweigung – Biel/Bienne Ost |
+| 266 | MAD | BIRW | Madretsch – Biel/Bienne RB West |
+| 290 | WKD | THEG | Bern Wylerfeld – Thun |
+| 291 | LGUS | WKD | Löchligut – Wankdorf |
+| 299 | THAB | THSC | Thun Abzweigung – Thun GB – Thun Schadau |
+| 300 | SPNI | BRLO | Spiez – Kandersteg – Brig |
+| 302 | MGTN | MGTN(302) | Zweiter Mittalgrabentunnel |
+| 310 | THEG | SPNI | Thun – Spiez – Interlaken Ost |
+| 330 | WENE | STGE | Wengi-Ey – Lötschberg – St.German (Ost) |
+| 331 | FERD | STGE(331) | Wengi-Ey – Lötschberg – St.German (West) |
+| 332 | FRS | FRNP | Frutigen – Frutigen Nordportal (Ost) |
+| 400 | LGUT | RTRW | Löchligut – Wanzwil – Rothrist West |
+| 410 | OL | BI | Olten – Solothurn – Biel/Bienne |
+| 450 | OLS | LGUS | Olten Süd – Bern |
+| 451 | ABO | RTR(451) | Aarburg-Oftringen – Rothrist Gleis 1 |
+| 453 | BFG | RTR(453) | Rothrist Ost – Rothrist Gleis 4 |
+| 455 | UHDB | AESP | Unterhalden BE – Aespli |
+| 456 | OHBD | AESP | Oberhard BE – Aespli |
+| 457 | OHBD | MAT | Hardfeld (Spw) – Mattstetten |
+| 459 | RUTT | LGUT(459) | Rütti – Löchligut |
+| 500 | MU | RBG | Basel SBB – Olten – Luzern |
+| 510 | BSFR | BSW | Mulhouse-Ville – Basel SBB |
+| 511 | BSO | BSNK | Basel SBB – Basel GB – Basel RB |
+| 514 | BSW | BSO | SNCF Verbindungslinie |
+| 518 | 8519315 | BAD | Müllheim (Baden) – Basel Bad Bhf |
+| 520 | GELN | BAD | Gellert – Basel Bad DB |
+| 521 | BSNK | MU | Umfahrung Süd: Basel SBB RB I – Muttenz |
+| 522 | GELN | BSNK | Umfahrung Nord: Gellert – Pratteln |
+| 523 | BAD | BSKE | Basel Bad RB – Kleinhünigen Hafen |
+| 525 | BSNK | BSAU | Basel SBB RB – Basel Auhafen |
+| 531 | OLN | OLO | Olten Verbindungslinie |
+| 540 | OL | WOES | Olten – Wöschnau |
+| 594 | RYSP | POZZ | GBT West |
+| 595 | RYSP | GIDI | GBT Ost |
+| 600 | IMW | CHIE | Immensee – Bellinzona – Chiasso |
+| 601 | RYAB | ERNA(601) | Rynächt – Erstfeld Nord Gleis links |
+| 604 | BRUA | SKN(604) | Brunnen – Sisikon (Gleis links) |
+| 605 | SK | GRUO(605) | Sisikon – Gruonbach (Gleis links) |
+| 606 | ALSA | ALME(606) | Al Sasso – Al Motto (binario sinistro) |
+| 607 | MCEN | RIBN(607) | Mt. Ceneri – Rivera (binario destro) |
+| 608 | MASN | LGN(608) | Massagno – Lugano (binario destro) |
+| 630 | GIUS | CDO | Giubiasco – Locarno |
+| 631 | CDO | PINC | Cadenazzo – Pino confine |
+| 638 | BASM | CHSM | Balerna SM – Chiasso Smistamento |
+| 639 | CHIE | CHSM | Monte Olimpino II – Chiasso Smistamento |
+| 640 | BG | RU | Brugg – Rupperswil |
+| 641 | RUO | RU(641) | Rupperswil Ost – Rupperswil Gleis rechts |
+| 647 | BG | HDKN | Brugg – Hendschiken Nord |
+| 648 | BGS | BGN | Brugg Süd – Brugg Nord (VL) |
+| 649 | AA | WOET(649) | Aarau – Wöschnau Tunnel alt |
+| 650 | KLWW | WOES | Killwangen West – Lenzburg – Däniken Ost |
+| 653 | GEXO | IMW | Gexi Ost – Rotkreuz – Immensee West |
+| 691 | RBL | KLWW | RBL Kopf Zürich – Killwangen West |
+| 692 | RBLZ | RBLD | RBL Nord |
+| 693 | RBLD | RBLE | RBL Mitte |
+| 698 | KLWW | HBLO(698) | Killwangen West -411- Heitersbergl. Ost |
+| 699 | SDO | EFG(699) | Neuer Bözbergtunnel |
+| 700 | BG | PRO | Brugg – Pratteln Ost |
+| 701 | EGL | STSO | Eglisau – Koblenz – Stein Säckingen Ost |
+| 703 | ZSEO | GMT | ZH Oerlikon Nord – Wettingen – Gruemet |
+| 704 | WUER | KLWW | Würenlos – Killwangen West (RBL) |
+| 706 | ZSEO | OPS | Zürich Seebach – Glattbrugg Süd |
+| 710 | ZASO | BG | Zürich HB – Brugg AG |
+| 711 | ZASN | ZASS | ZH Hardbrücke – Kollermühle |
+| 715 | ZASO | HRD | Zürich Altstetten Ost – Zürich Hard |
+| 718 | ZAU | ZASS | ZH Aussersihl – ZH Altstetten Süd |
+| 720 | ZAU | ZB | ZH Langstrasse – Thalwil – Ziegelbrücke |
+| 721 | TW | TWS(721) | Thalwil – Thalwil Süd |
+| 722 | ZAU | NIDS | ZH Langstrasse – Nidelbad – Litti |
+| 723 | NIDS | TWNO | Nidelbad Süd – Thalwil Nord |
+| 725 | NIDB | NIDO | Nidelbad – Nidelbad Ost |
+| 751 | HUER | WNO | ZH Langstr. – Wallisellen – Winterthur |
+| 752 | ZOEN | HUER | Zürich Oerlikon Nord – Hürlistein (Abzw) |
+| 757 | KL | DORF | Kloten – Dorfnest (Überwerfung) |
+| 760 | ZHDB | BUE | Zürich Hardbrücke – Bülach |
+| 762 | NH | SH | Winterthur Nord – Schaffhausen RB Ost |
+| 763 | BAD | 8519316 | Basel Bad Bhf – Waldshut – Schaffhausen |
+| 764 | SH | EULG | Schaffhausen – Singen – Konstanz |
+| 770 | BUE | NH | Bülach – Eglisau – Neuhausen |
+| 824 | RH | KGHR | Romanshorn – Konstanz |
+| 830 | WIL | WF | Wil – Weinfelden |
+| 840 | WF | RH | Winterthur Nord – Romanshorn |
+| 850 | GSS | WNO | St.Gallen – Winterthur Nord |
+| 880 | TRUE | HAG | Sargans Ost – St.Gallen |
+| 881 | SASL | TRUE | Sargans Schl. West – Schleife – Trübbach |
+| 890 | SASO | ZB | Sargans Ost – Ziegelbrücke |
+| 900 | SASO | CHW | Sargans Ost – Chur West (Gleisende) |
 
-100
-109
-131
-150
-151
-152
-154
-160
-161
-162
-164
-166
-169
-170
-200
-206
-210
-260
-265
-266
-290
-291
-299
-300
-302
-310
-
-STDG
-Lausanne – Simplon Tunnel I – Iselle
-STDG(109) Simplon Tunnel II
-MTH
-Les Paluds – St-Gingolph (Frontière)
-SJ
-Lausanne – Genève-Aéroport
-LPFR
-Genève St-Jean – La Plaine-Frontière
-GEPB
-St-Jean – Genève-Eaux-Vives – Annemasse
-JON
-Furet – Jonction
-LTSE
-Renens VD Ouest – Lausanne-Triage sect.
-LONA
-Lausanne-Triage F – Lonay A (bif)
-LONB
-Lausanne-Triage P1 – Lonay B
-DENA
-Lécheires – Denges A
-LT
-Renens VD Ouest – Lausanne-Triage Est
-BY
-Lausanne-Triage sect. – Bussigny
-LTS
-Lausanne-Triage (Est – Sud)
-DAIB
-Renens VD Ouest – Vallorbe
-Renens VD Ouest – Bussigny Est
-BYE(206)
-BI
-Daillens – Biel/Bienne
-BIAE
-Zollikofen Nord – Biel/Bienne Aebistr.
-BIO
-Biel Mett Abzweigung – Biel/Bienne Ost
-BIRW
-Madretsch – Biel/Bienne RB West
-THEG
-Bern Wylerfeld – Thun
-WKD
-Löchligut – Wankdorf
-THSC
-Thun Abzweigung – Thun GB – Thun Schadau
-BRLO
-Spiez – Kandersteg – Brig
-MGTN(302) Zweiter Mittalgrabentunnel
-SPNI
-Thun – Spiez – Interlaken Ost
-
-70
-
-71
-
-18
-
-LS
-BRTU
-PDS
-LS
-SJ
-SJ
-FUBI
-RENO
-LTF
-LTP
-LECR
-RENO
-LTSE
-LTE
-RENO
-RENO
-DAIB
-ZOLN
-BIMA
-MAD
-WKD
-LGUS
-THAB
-SPNI
-MGTN
-THEG
-
-Gebräuchlicher Name der Kilometrierungslinie auf der die Betriebspunkte
-liegen
-
-Eingefügt durch Ziff. II Abs. 1 der V vom 29. April 2015 (AS 2015 1337). Fassung
-gemäss Ziff. II Abs. 2 der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
-(AS 2018 3505).
-SR 510.620
-
-814.012
-
-Störfallverordnung
-
-Kilome- von
-trierungs- Betriebslinie
-punkt
-
-330
-331
-332
-400
-410
-450
-451
-453
-455
-456
-457
-459
-500
-510
-511
-514
-518
-520
-521
-522
-523
-525
-531
-540
-594
-595
-600
-601
-604
-605
-606
-607
-608
-630
-631
-638
-639
-640
-641
-647
-648
-
-bis Betriebspunkt
-
-Gebräuchlicher Name der Kilometrierungslinie auf der die Betriebspunkte
-liegen
-
-WENE STGE
-Wengi-Ey – Lötschberg – St.German (Ost)
-FERD STGE(331) Wengi-Ey – Lötschberg – St.German (West)
-FRS
-FRNP
-Frutigen – Frutigen Nordportal (Ost)
-LGUT RTRW
-Löchligut – Wanzwil – Rothrist West
-OL
-BI
-Olten – Solothurn – Biel/Bienne
-OLS
-LGUS
-Olten Süd – Bern
-Aarburg-Oftringen – Rothrist Gleis 1
-ABO
-RTR(451)
-BFG
-RTR(453)
-Rothrist Ost – Rothrist Gleis 4
-UHDB AESP
-Unterhalden BE – Aespli
-OHBD AESP
-Oberhard BE – Aespli
-OHBD MAT
-Hardfeld (Spw) – Mattstetten
-RUTT LGUT(459) Rütti – Löchligut
-MU
-RBG
-Basel SBB – Olten – Luzern
-BSFR BSW
-Mulhouse-Ville – Basel SBB
-BSO
-BSNK
-Basel SBB – Basel GB – Basel RB
-BSW
-BSO
-SNCF Verbindungslinie
-8519315 BAD
-Müllheim (Baden) – Basel Bad Bhf
-GELN BAD
-Gellert – Basel Bad DB
-Umfahrung Süd: Basel SBB RB I – Muttenz
-BSNK MU
-GELN BSNK
-Umfahrung Nord: Gellert – Pratteln
-BAD
-BSKE
-Basel Bad RB – Kleinhünigen Hafen
-Basel SBB RB – Basel Auhafen
-BSNK BSAU
-OLN
-OLO
-Olten Verbindungslinie
-OL
-WOES
-Olten – Wöschnau
-RYSP POZZ
-GBT West
-RYSP GIDI
-GBT Ost
-IMW
-CHIE
-Immensee – Bellinzona – Chiasso
-RYAB ERNA(601) Rynächt – Erstfeld Nord Gleis links
-BRUA SKN(604) Brunnen – Sisikon (Gleis links)
-SK
-GRUO(605) Sisikon – Gruonbach (Gleis links)
-ALSA ALME(606) Al Sasso – Al Motto (binario sinistro)
-MCEN RIBN(607) Mt. Ceneri – Rivera (binario destro)
-MASN LGN(608) Massagno – Lugano (binario destro)
-GIUS
-CDO
-Giubiasco – Locarno
-CDO
-PINC
-Cadenazzo – Pino confine
-BASM CHSM
-Balerna SM – Chiasso Smistamento
-CHIE
-CHSM
-Monte Olimpino II – Chiasso Smistamento
-BG
-RU
-Brugg – Rupperswil
-RUO
-RU(641)
-Rupperswil Ost – Rupperswil Gleis rechts
-BG
-HDKN
-Brugg – Hendschiken Nord
-BGS
-BGN
-Brugg Süd – Brugg Nord (VL)
-
-19
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Kilome- von
-trierungs- Betriebslinie
-punkt
-
-649
-650
-653
-691
-692
-693
-698
-699
-700
-701
-703
-704
-706
-710
-711
-715
-718
-720
-721
-722
-723
-725
-751
-752
-757
-760
-762
-763
-764
-770
-824
-830
-840
-850
-880
-881
-890
-900
-
-20
-
-bis Betriebspunkt
-
-Gebräuchlicher Name der Kilometrierungslinie auf der die Betriebspunkte
-liegen
-
-AA
-WOET(649) Aarau – Wöschnau Tunnel alt
-KLWW WOES
-Killwangen West – Lenzburg – Däniken Ost
-GEXO IMW
-Gexi Ost – Rotkreuz – Immensee West
-RBL
-KLWW
-RBL Kopf Zürich – Killwangen West
-RBLZ RBLD
-RBL Nord
-RBLD RBLE
-RBL Mitte
-KLWW HBLO(698) Killwangen West -411- Heitersbergl. Ost
-SDO
-EFG(699)
-Neuer Bözbergtunnel
-BG
-PRO
-Brugg – Pratteln Ost
-EGL
-STSO
-Eglisau – Koblenz – Stein Säckingen Ost
-ZSEO GMT
-ZH Oerlikon Nord – Wettingen – Gruemet
-WUER KLWW
-Würenlos – Killwangen West (RBL)
-ZSEO OPS
-Zürich Seebach – Glattbrugg Süd
-ZASO BG
-Zürich HB – Brugg AG
-ZASN ZASS
-ZH Hardbrücke – Kollermühle
-ZASO HRD
-Zürich Altstetten Ost – Zürich Hard
-ZAU
-ZASS
-ZH Aussersihl – ZH Altstetten Süd
-ZAU
-ZB
-ZH Langstrasse – Thalwil – Ziegelbrücke
-TW
-TWS(721) Thalwil – Thalwil Süd
-ZAU
-NIDS
-ZH Langstrasse – Nidelbad – Litti
-NIDS
-TWNO
-Nidelbad Süd – Thalwil Nord
-NIDB NIDO
-Nidelbad – Nidelbad Ost
-HUER WNO
-ZH Langstr. – Wallisellen – Winterthur
-ZOEN HUER
-Zürich Oerlikon Nord – Hürlistein (Abzw)
-KL
-DORF
-Kloten – Dorfnest (Überwerfung)
-ZHDB BUE
-Zürich Hardbrücke – Bülach
-NH
-SH
-Winterthur Nord – Schaffhausen RB Ost
-BAD
-8519316
-Basel Bad Bhf – Waldshut – Schaffhausen
-SH
-EULG
-Schaffhausen – Singen – Konstanz
-BUE
-NH
-Bülach – Eglisau – Neuhausen
-RH
-KGHR
-Romanshorn – Konstanz
-WIL
-WF
-Wil – Weinfelden
-WF
-RH
-Winterthur Nord – Romanshorn
-GSS
-WNO
-St.Gallen – Winterthur Nord
-TRUE HAG
-Sargans Ost – St.Gallen
-SASL TRUE
-Sargans Schl. West – Schleife – Trübbach
-SASO ZB
-Sargans Ost – Ziegelbrücke
-SASO CHW
-Sargans Ost – Chur West (Gleisende)
-
-Störfallverordnung
-
-2
-
-814.012
-
-Güterverkehrsanlagen
+## 2 Güterverkehrsanlagen
 
 Der Störfallverordnung unterstellt sind folgende Güterverkehrsanlagen:
-–
 
-Basel SBB RB (BSRB)
+- – Basel SBB RB (BSRB)
+- – Zürich RB Limmattal (RBL)
+- – Lausanne-Triage (LT)
+- – Chiasso Smistamento (CHSM)
+- – Genève-La-Praille
 
-–
+Anhang 1.3
 
-Zürich RB Limmattal (RBL)
-
-–
-
-Lausanne-Triage (LT)
-
-–
-
-Chiasso Smistamento (CHSM)
-
-–
-
-Genève-La-Praille
-
-21
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 1.372
 (Art. 1)
 
-Kriterien bei Rohrleitungsanlagen
-1 Rohrleitungsanlagen zur Beförderung gasförmiger Brenn- und Treibstoffe fallen in
+# Kriterien bei Rohrleitungsanlagen
 
-den Geltungsbereich dieser Verordnung, wenn sie folgende Kriterien erfüllen:
-a.
+<sup>1</sup> Rohrleitungsanlagen zur Beförderung gasförmiger Brenn- und Treibstoffe fallen in den Geltungsbereich dieser Verordnung, wenn sie folgende Kriterien erfüllen:
 
-der genehmigte Betriebsdruck ist grösser als 5 bar und kleiner oder gleich
-25 bar und das Produkt aus dem genehmigten Betriebsdruck in Pascal (Pa)
-und dem Aussendurchmesser in m ist grösser als 500 000 Pa m (500 bar cm)
-(bei den Angaben ist der Druck als Überdruck zu verstehen); oder
+- a. der genehmigte Betriebsdruck ist grösser als 5 bar und kleiner oder gleich 25 bar und das Produkt aus dem genehmigten Betriebsdruck in Pascal (Pa) und dem Aussendurchmesser in m ist grösser als 500 000 Pa m (500 bar cm) (bei den Angaben ist der Druck als Überdruck zu verstehen); oder
+- b. der genehmigte Betriebsdruck ist grösser als 25 bar und das Produkt aus dem genehmigten Betriebsdruck in Pascal (Pa) und dem Aussendurchmesser in m ist grösser als 1 000 000 Pa m (1000 bar cm) (bei den Angaben ist der Druck als Überdruck zu verstehen).
 
-b.
+<sup>2</sup> Rohrleitungsanlagen zur Beförderung flüssiger Brenn- oder Treibstoffe fallen in den Geltungsbereich dieser Verordnung, wenn bei einem genehmigten Betriebsdruck von grösser als 5 bar das Produkt aus dem genehmigten Betriebsdruck in Pascal (Pa) und dem Aussendurchmesser in m grösser als 200 000 Pa m (200 bar cm) ist (bei den Angaben ist der Druck als Überdruck zu verstehen).
 
-der genehmigte Betriebsdruck ist grösser als 25 bar und das Produkt aus dem
-genehmigten Betriebsdruck in Pascal (Pa) und dem Aussendurchmesser in m
-ist grösser als 1 000 000 Pa m (1000 bar cm) (bei den Angaben ist der Druck
-als Überdruck zu verstehen).
+Anhang 1.4
 
-2 Rohrleitungsanlagen zur Beförderung flüssiger Brenn- oder Treibstoffe fallen in
+(Art. 1 Abs. 2<sup>bis</sup>)
 
-den Geltungsbereich dieser Verordnung, wenn bei einem genehmigten Betriebsdruck von grösser als 5 bar das Produkt aus dem genehmigten Betriebsdruck in
-Pascal (Pa) und dem Aussendurchmesser in m grösser als 200 000 Pa m (200 bar
-cm) ist (bei den Angaben ist der Druck als Überdruck zu verstehen).
+# Liste der Organismen, die sich aufgrund ihrer Eigenschaften in der Bevölkerung oder in der Umwelt nicht unkontrollierbar verbreiten können
 
-72
+| Deutscher Name | Nom français | Nome italiano | English name | Bemerkungen |
+|---|---|---|---|---|
+| Östliche Pferdeenzephalomyelitis | Virus de l’encéphalite équine de l’Est | Virus dell’encefalite equina dell’Est | Eastern equine encephalitis virus | Nur wenn nicht mit Insekten-Vektoren gearbeitet wird |
+| Hepatitis B Virus | Virus de l’hépatite B | Virus dell’epatite B | Hepatitis B virus |  |
+| Hepatitis C Virus | Virus de l’hépatite C | Virus dell’epatite C | Hepatitis C virus |  |
+| Hepatitis D Virus | Virus de l’hépatite D | Virus dell’epatite D | Hepatitis D virus |  |
+| Hepatitis E Virus | Virus de l’hépatite E | Virus dell’epatite E | Hepatitis E virus |  |
+| Hepatitis G Virus | Virus de l’hépatite G | Virus dell’epatite G | Hepatitis G virus |  |
+| Humane Immundefizienz‑Virus | Virus de l’immunodéficience humaine | Virus dell’immunodeficienza umana | Human immunodeficiency virus |  |
+| Gelbfieber-Virus | Virus de la fièvre jaune | Virus della febbre gialla | Yellow fever virus | Nur wenn nicht mit Insekten-Vektoren gearbeitet wird |
+| Trypanosomen | Trypanosoma | Trypanosoma | Trypanosoma | Falls mit Insekten-Vektoren gearbeitet wird |
+| Plasmodien | Plasmodium | Plasmodium | Plasmodium | Falls mit Insekten-Vektoren gearbeitet wird |
+| Humanes T-lymphotropes Virus 1 und 2 | Virus T-lymphotropique humain 1 et 2 | Virus T-linfotropico dell’uomo 1 e 2 | Human T-lymphotropic virus 1 and 2 |  |
+| Frühsommer-Meningoenzephalitis (FSME) | Virus de la méningo-encéphalite à tiques, (VMET) | Virus meningoencefalite da zecche (FSME) | Tick-borne encephalitis virus (TBE) | Nur wenn nicht mit Insekten-Vektoren gearbeitet wird |
+| Bovine spongiforme Enzephalopathie (BSE) | Encéphalopathie spongiforme bovine (ESB) | Encefalopatia spongiforme bovina (BSE) | Bovine spongiform encephalopathy (BSE) |  |
+| Transmissible Spongiforme Enzephalopathie (TSE) | Encéphalopathies spongiformes transmissibles (EST) | Encefalopatie spongiformi trasmissibili (TSE) | Transmissible spongiform encephalopathies (TSEs) |  |
+| Louping ill Virus | Louping ill Virus | Louping ill Virus | Louping ill Virus | Nur wenn nicht mit Insekten-Vektoren gearbeitet wird |
 
-22
+Anhang 2
 
-Eingefügt durch Ziff. II der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
+# Treffen von Sicherheitsmassnahmen
 
-814.012
-
-Störfallverordnung
-
-Anhang 1.473
-(Art. 1 Abs. 2bis)
-
-Liste der Organismen, die sich aufgrund ihrer Eigenschaften in der Bevölkerung oder in der Umwelt
-nicht unkontrollierbar verbreiten können
-Deutscher Name
-
-Nom français
-
-Nome italiano
-
-English name
-
-Bemerkungen
-
-Östliche Pferdeenzephalomyelitis
-Hepatitis B Virus
-Hepatitis C Virus
-Hepatitis D Virus
-Hepatitis E Virus
-Hepatitis G Virus
-Humane Immundefizienz-Virus
-Gelbfieber-Virus
-
-Virus de l’encéphalite équine de l’Est
-Virus de l’hépatite B
-Virus de l’hépatite C
-Virus de l’hépatite D
-Virus de l’hépatite E
-Virus de l’hépatite G
-Virus de l’immunodéficience humaine
-Virus de la fièvre jaune
-
-Virus dell’encefalite equina
-dell’Est
-Virus dell’epatite B
-Virus dell’epatite C
-Virus dell’epatite D
-Virus dell’epatite E
-Virus dell’epatite G
-Virus dell’immunodeficienza umana
-Virus della febbre gialla
-
-Eastern equine encephalitis
-virus
-Hepatitis B virus
-Hepatitis C virus
-Hepatitis D virus
-Hepatitis E virus
-Hepatitis G virus
-Human immunodeficiency virus
-Yellow fever virus
-
-Nur wenn nicht mit Insekten-Vektoren
-gearbeitet wird
-
-Trypanosomen
-Plasmodien
-Humanes T-lymphotropes
-Virus 1 und 2
-Frühsommer-Meningoenzephalitis (FSME)
-Bovine spongiforme Enzephalopathie (BSE)
-
-Trypanosoma
-Plasmodium
-Virus T-lymphotropique
-humain 1 et 2
-Virus de la méningo-encéphalite à tiques, (VMET)
-Encéphalopathie spongiforme bovine (ESB)
-
-Trypanosoma
-Plasmodium
-Virus T-linfotropico
-dell’uomo 1 e 2
-Virus meningoencefalite
-da zecche (FSME)
-Encefalopatia spongiforme
-bovina (BSE)
-
-Trypanosoma
-Plasmodium
-Human T-lymphotropic
-virus 1 and 2
-Tick-borne encephalitis
-virus (TBE)
-Bovine spongiform encephalopathy (BSE)
-
-73
-
-23
-
-Nur wenn nicht mit Insekten-Vektoren
-gearbeitet wird
-Falls mit Insekten-Vektoren gearbeitet wird
-Falls mit Insekten-Vektoren gearbeitet wird
-
-Nur wenn nicht mit Insekten-Vektoren
-gearbeitet wird
-
-Eingefügt durch Ziff. II Abs. 1 der V vom 29. April 2015 (AS 2015 1337). Fassung gemäss Ziff. II Abs. 2 der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
-(AS 2018 3505).
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Deutscher Name
-
-Nom français
-
-Nome italiano
-
-Transmissible Spongiforme Encéphalopathies spongiEncefalopatie spongiformi
-Enzephalopathie (TSE)
-formes transmissibles (EST) trasmissibili (TSE)
-Louping ill Virus
-Louping ill Virus
-Louping ill Virus
-
-24
-
-English name
-
-Transmissible spongiform
-encephalopathies (TSEs)
-Louping ill Virus
-
-Bemerkungen
-
-Nur wenn nicht mit Insekten-Vektoren
-gearbeitet wird
-
-Störfallverordnung
-
-814.012
-Anhang 274
-
-Treffen von Sicherheitsmassnahmen
 Anhang 2.1
+
 (Art. 3)
 
-Vorgehen für Betriebe, Verkehrswege und Rohrleitungsanlagen
-Der Inhaber eines Betriebs, Verkehrswegs oder einer Rohrleitungsanlage muss beim
-Treffen der Sicherheitsmassnahmen:
+# Vorgehen für Betriebe, Verkehrswege und Rohrleitungsanlagen
 
-74
+Der Inhaber eines Betriebs, Verkehrswegs oder einer Rohrleitungsanlage muss beim Treffen der Sicherheitsmassnahmen:
 
-a.
-
-einen geeigneten Standort bzw. eine geeignete Linienführung auswählen und
-die erforderlichen Sicherheitsabstände einhalten;
-
-b.
-
-die Organisation festlegen;
-
-c.
-
-die Ausbildung des Personals und die Information von Dritten regeln;
-
-d.
-
-die Abläufe zur Ermittlung und Bewertung möglicher Störfallszenarien festlegen;
-
-e.
-
-die Abläufe der Massnahmenplanung und -realisierung festlegen;
-
-f.
-
-die Überwachung, Wartung und Überprüfung der bedeutsamen Anlageteile
-regeln;
-
-g.
-
-die Abläufe für die Einsatzplanung festlegen;
-
-h.
-
-die systematische Überprüfung der Organisation und der Abläufe sowie den
-Umgang mit Änderungen (innerhalb und ausserhalb der Anlagen) regeln;
-
-i.
-
-die wesentlichen Ergebnisse nach den Buchstaben b–h dokumentieren.
-
-Fassung gemäss Ziff. II Abs. 2 der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-
-25
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
+- a. einen geeigneten Standort bzw. eine geeignete Linienführung auswählen und die erforderlichen Sicherheitsabstände einhalten;
+- b. die Organisation festlegen;
+- c. die Ausbildung des Personals und die Information von Dritten regeln;
+- d. die Abläufe zur Ermittlung und Bewertung möglicher Störfallszenarien festlegen;
+- e. die Abläufe der Massnahmenplanung und -realisierung festlegen;
+- f. die Überwachung, Wartung und Überprüfung der bedeutsamen Anlageteile regeln;
+- g. die Abläufe für die Einsatzplanung festlegen;
+- h. die systematische Überprüfung der Organisation und der Abläufe sowie den Umgang mit Änderungen (innerhalb und ausserhalb der Anlagen) regeln;
+- i. die wesentlichen Ergebnisse nach den Buchstaben b–h dokumentieren.
 
 Anhang 2.2
+
 (Art. 3)
 
-Massnahmen für Betriebe mit Stoffen, Zubereitungen
-oder Sonderabfällen
-Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss
-beim Treffen der Sicherheitsmassnahmen:
+# Massnahmen für Betriebe mit Stoffen, Zubereitungen<br>oder Sonderabfällen
 
-26
+Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss beim Treffen der Sicherheitsmassnahmen:
 
-a.
+- a. gefährliche Stoffe oder Zubereitungen soweit möglich durch weniger gefährliche ersetzen oder ihre Mengen beschränken und gefährliche Prozesse, Verfahren oder Betriebsabläufe soweit möglich vermeiden;
+- b. tragende Gebäudeteile so gestalten, dass durch die bei einem Störfall zu erwartenden Beanspruchungen keine weiteren schwerwiegenden Einwirkungen entstehen;
+- c. die Anlagen mit ausreichenden Warn- und Alarmeinrichtungen ausrüsten;
+- d. die Anlagen mit geeigneten und zuverlässigen Mess-, Steuer- und Regeleinrichtungen ausrüsten, die, soweit dies sicherheitstechnisch geboten ist, jeweils mehrfach vorhanden, verschiedenartig und voneinander unabhängig sind;
+- e. die Anlagen mit den erforderlichen sicherheitstechnischen Einrichtungen ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen treffen;
+- f. die Einrichtungen und den Betrieb der sicherheitstechnisch bedeutsamen Anlageteile überwachen, regelmässig warten, periodisch überprüfen und die Kontrollnachweise dokumentieren;
+- g. Stoffe, Zubereitungen oder Sonderabfälle unter Berücksichtigung ihrer Eigenschaften geordnet lagern und in einem aktuellen Verzeichnis mit Mengen und Standort erfassen;
+- h. genügend und geeignetes Personal einsetzen, es über die risikoreichen Verfahren und Prozesse im Betrieb informieren, es im Hinblick auf die Verhinderung, Begrenzung und Bewältigung von Störfällen ausbilden und für den Wissenserhalt bei personellen Änderungen sorgen;
+- i. bedeutsame Störungen im Betrieb, ihre Ursachen und die getroffenen Massnahmen dokumentieren sowie die Dokumentation ausreichend lange aufbewahren;
+- j. den Zutritt zum Betrieb regeln;
+- k. in angemessenem Umfang eigene Einsatzmittel für die Bewältigung von Störfällen bereit stellen, eine Einsatzplanung für Störfälle erarbeiten und mit den öffentlichen Ereignisdiensten absprechen sowie auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
 
-gefährliche Stoffe oder Zubereitungen soweit möglich durch weniger gefährliche ersetzen oder ihre Mengen beschränken und gefährliche Prozesse, Verfahren oder Betriebsabläufe soweit möglich vermeiden;
-
-b.
-
-tragende Gebäudeteile so gestalten, dass durch die bei einem Störfall zu erwartenden Beanspruchungen keine weiteren schwerwiegenden Einwirkungen entstehen;
-
-c.
-
-die Anlagen mit ausreichenden Warn- und Alarmeinrichtungen ausrüsten;
-
-d.
-
-die Anlagen mit geeigneten und zuverlässigen Mess-, Steuer- und Regeleinrichtungen ausrüsten, die, soweit dies sicherheitstechnisch geboten ist, jeweils mehrfach vorhanden, verschiedenartig und voneinander unabhängig
-sind;
-
-e.
-
-die Anlagen mit den erforderlichen sicherheitstechnischen Einrichtungen
-ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen treffen;
-
-f.
-
-die Einrichtungen und den Betrieb der sicherheitstechnisch bedeutsamen
-Anlageteile überwachen, regelmässig warten, periodisch überprüfen und die
-Kontrollnachweise dokumentieren;
-
-g.
-
-Stoffe, Zubereitungen oder Sonderabfälle unter Berücksichtigung ihrer Eigenschaften geordnet lagern und in einem aktuellen Verzeichnis mit Mengen
-und Standort erfassen;
-
-h.
-
-genügend und geeignetes Personal einsetzen, es über die risikoreichen Verfahren und Prozesse im Betrieb informieren, es im Hinblick auf die Verhinderung, Begrenzung und Bewältigung von Störfällen ausbilden und für den
-Wissenserhalt bei personellen Änderungen sorgen;
-
-i.
-
-bedeutsame Störungen im Betrieb, ihre Ursachen und die getroffenen Massnahmen dokumentieren sowie die Dokumentation ausreichend lange aufbewahren;
-
-j.
-
-den Zutritt zum Betrieb regeln;
-
-k.
-
-in angemessenem Umfang eigene Einsatzmittel für die Bewältigung von
-Störfällen bereit stellen, eine Einsatzplanung für Störfälle erarbeiten und mit
-den öffentlichen Ereignisdiensten absprechen sowie auf der Basis dieser
-Einsatzplanung periodisch Übungen durchführen.
-
-Störfallverordnung
-
-814.012
 Anhang 2.3
+
 (Art. 3)
 
-Massnahmen für Betriebe mit Organismen
-Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten,
-pathogenen oder einschliessungspflichtigen gebietsfremden Organismen durchgeführt wird, muss beim Treffen der Sicherheitsmassnahmen:
-a.
+# Massnahmen für Betriebe mit Organismen
 
-gefährliche Organismen soweit möglich durch weniger gefährliche ersetzen;
+Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten, pathogenen oder einschliessungspflichtigen gebietsfremden Organismen durchgeführt wird, muss beim Treffen der Sicherheitsmassnahmen:
 
-b.
-
-die Anlagen mit geeigneten und zuverlässigen Mess-, Steuer- und Regeleinrichtungen ausrüsten, die, soweit dies sicherheitstechnisch geboten ist, jeweils mehrfach vorhanden, verschiedenartig und voneinander unabhängig
-sind;
-
-c.
-
-die Anlagen mit den erforderlichen sicherheitstechnischen Einrichtungen
-ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen treffen;
-
-d.
-
-die Einrichtungen und den Betrieb der sicherheitstechnisch bedeutsamen
-Anlageteile überwachen, regelmässig warten, periodisch überprüfen und die
-Kontrollnachweise dokumentieren;
-
-e.
-
-die Anlagen mit ausreichenden Warn- und Alarmeinrichtungen ausrüsten;
-
-f.
-
-Organismen oder Sonderabfälle unter Berücksichtigung ihrer Eigenschaften
-geordnet lagern und in einem aktuellen Verzeichnis die Mengen der Organismen oder Sonderabfälle und deren Arbeits- und Aufbewahrungsorte erfassen;
-
-g.
-
-das Personal über risikoreiche Verfahren und Prozesse im Betrieb informieren und es im Hinblick auf die Verhinderung, Begrenzung und Bewältigung
-von Störfällen ausbilden;
-
-h.
-
-bedeutsame Störungen im Betrieb, ihre Ursachen sowie die getroffenen
-Massnahmen dokumentieren und die Dokumentation ausreichend lange aufbewahren;
-
-i.
-
-in angemessenem Umfang eigene Einsatzmittel für die Bewältigung von
-Störfällen bereit stellen, eine Einsatzplanung für Störfälle erarbeiten, mit den
-öffentlichen Ereignisdiensten absprechen sowie auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
-
-27
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
+- a. gefährliche Organismen soweit möglich durch weniger gefährliche ersetzen;
+- b. die Anlagen mit geeigneten und zuverlässigen Mess-, Steuer- und Regeleinrichtungen ausrüsten, die, soweit dies sicherheitstechnisch geboten ist, jeweils mehrfach vorhanden, verschiedenartig und voneinander unabhängig sind;
+- c. die Anlagen mit den erforderlichen sicherheitstechnischen Einrichtungen ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen treffen;
+- d. die Einrichtungen und den Betrieb der sicherheitstechnisch bedeutsamen Anlageteile überwachen, regelmässig warten, periodisch überprüfen und die Kontrollnachweise dokumentieren;
+- e. die Anlagen mit ausreichenden Warn- und Alarmeinrichtungen ausrüsten;
+- f. Organismen oder Sonderabfälle unter Berücksichtigung ihrer Eigenschaften geordnet lagern und in einem aktuellen Verzeichnis die Mengen der Organismen oder Sonderabfälle und deren Arbeits- und Aufbewahrungsorte erfassen;
+- g. das Personal über risikoreiche Verfahren und Prozesse im Betrieb informieren und es im Hinblick auf die Verhinderung, Begrenzung und Bewältigung von Störfällen ausbilden;
+- h. bedeutsame Störungen im Betrieb, ihre Ursachen sowie die getroffenen Massnahmen dokumentieren und die Dokumentation ausreichend lange aufbewahren;
+- i. in angemessenem Umfang eigene Einsatzmittel für die Bewältigung von Störfällen bereit stellen, eine Einsatzplanung für Störfälle erarbeiten, mit den öffentlichen Ereignisdiensten absprechen sowie auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
 
 Anhang 2.4
+
 (Art. 3)
 
-Massnahmen für Verkehrswege
+# Massnahmen für Verkehrswege
+
 Der Inhaber eines Verkehrswegs muss beim Treffen der Sicherheitsmassnahmen:
 
-28
+- a. den Verkehrsweg baulich so gestalten, dass durch die bei einem Störfall zu erwartenden Beanspruchungen keine weiteren schwerwiegenden Einwirkungen entstehen;
+- b. den Verkehrsweg mit den erforderlichen sicherheitstechnischen Einrichtungen ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen treffen;
+- c. den Verkehrsweg mit ausreichenden Warn- und Alarmeinrichtungen ausrüsten;
+- d. die Einrichtungen und den Betrieb der sicherheitstechnisch bedeutsamen Teile des Verkehrswegs überwachen und regelmässig warten;
+- e. die erforderlichen verkehrslenkenden oder -beschränkenden Massnahmen für den Transport gefährlicher Güter treffen;
+- f. die verfügbaren Informationen über den Transport gefährlicher Güter sammeln, auswerten und an das betroffene Personal weitergeben;
+- g. zusammen mit den Ereignisdiensten eine Einsatzplanung für Störfälle erarbeiten und auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
 
-a.
-
-den Verkehrsweg baulich so gestalten, dass durch die bei einem Störfall zu
-erwartenden Beanspruchungen keine weiteren schwerwiegenden Einwirkungen entstehen;
-
-b.
-
-den Verkehrsweg mit den erforderlichen sicherheitstechnischen Einrichtungen ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen treffen;
-
-c.
-
-den Verkehrsweg mit ausreichenden Warn- und Alarmeinrichtungen ausrüsten;
-
-d.
-
-die Einrichtungen und den Betrieb der sicherheitstechnisch bedeutsamen
-Teile des Verkehrswegs überwachen und regelmässig warten;
-
-e.
-
-die erforderlichen verkehrslenkenden oder -beschränkenden Massnahmen
-für den Transport gefährlicher Güter treffen;
-
-f.
-
-die verfügbaren Informationen über den Transport gefährlicher Güter sammeln, auswerten und an das betroffene Personal weitergeben;
-
-g.
-
-zusammen mit den Ereignisdiensten eine Einsatzplanung für Störfälle erarbeiten und auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
-
-Störfallverordnung
-
-814.012
 Anhang 2.5
+
 (Art. 3)
 
-Massnahmen für Rohrleitungsanlagen
+# Massnahmen für Rohrleitungsanlagen
+
 Der Inhaber einer Rohrleitungsanlage muss beim Treffen der Sicherheitsmassnahmen:
-a.
 
-die Rohrleitungsanlage unter Berücksichtigung der Umgebung mit den erforderlichen sicherheitstechnischen Einrichtungen ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen
-treffen;
+- a. die Rohrleitungsanlage unter Berücksichtigung der Umgebung mit den erforderlichen sicherheitstechnischen Einrichtungen ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen treffen;
+- b. die verfügbaren Informationen über die Gefahren der transportierten Brenn- und Treibstoffe sammeln, auswerten und an betroffene Dritte (z.B. Personal, Ereignisdienste und Grundeigentümer) weitergeben.
 
-b.
-
-die verfügbaren Informationen über die Gefahren der transportierten Brennund Treibstoffe sammeln, auswerten und an betroffene Dritte (z.B. Personal,
-Ereignisdienste und Grundeigentümer) weitergeben.
-
-29
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 375
-
-75
-
-30
-
-Aufgehoben durch Ziff. II Abs. 3 der V vom 29. April 2015, mit Wirkung seit 1. Juni
-2015 (AS 2015 1337)
-
-814.012
-
-Störfallverordnung
+Anhang 3
 
 Anhang 4
 
-Risikoermittlung
-Anhang 4.176
+# Risikoermittlung
+
+Anhang 4.1
+
 (Art. 6)
 
-Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
-1
+# Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
 
-Grundsätze
+## 1 Grundsätze
 
-1 Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde
+<sup>1</sup> Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde benötigt, um das vom Betrieb ausgehende Risiko für die Bevölkerung oder die Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
 
-benötigt, um das vom Betrieb ausgehende Risiko für die Bevölkerung oder die
-Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
-2 In begründeten Fällen können einzelne Angaben weggelassen oder durch andere,
+<sup>2</sup> In begründeten Fällen können einzelne Angaben weggelassen oder durch andere, gleich gute oder besser geeignete ersetzt werden.
 
-gleich gute oder besser geeignete ersetzt werden.
-3 Umfang
+<sup>3</sup> Umfang und Detaillierungsgrad der einzelnen Angaben richten sich nach den jeweiligen Umständen, insbesondere sind die Art des Betriebs, dessen Gefahrenpotential und dessen Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen.
 
-und Detaillierungsgrad der einzelnen Angaben richten sich nach den
-jeweiligen Umständen, insbesondere sind die Art des Betriebs, dessen Gefahrenpotential und dessen Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen.
+<sup>4</sup> Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfahrungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind für die Vollzugsbehörde bereitzuhalten.
 
-4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfah-
+## 2 Grunddaten
 
-rungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
-für die Vollzugsbehörde bereitzuhalten.
+### 21 Betrieb und Umgebung
 
-2
-21
+- – Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener Bewilligungen, Plangenehmigungen oder Konzessionen,
+- – Charakterisierung des Betriebs (Hauptaktivitäten, Organisationsstruktur, Personalbestand usw.),
+- – Angaben zur Umgebung mit Übersichtsplan,
+- – Einteilung des Betriebs in Untersuchungseinheiten und deren Begründung.
 
-Grunddaten
-Betrieb und Umgebung
-–
+### 22 Liste der vorhandenen Stoffe, Zubereitungen oder <br>Sonderabfälle pro Untersuchungseinheit
 
-Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener
-Bewilligungen, Plangenehmigungen oder Konzessionen,
+- – Bezeichnung (chemische Name, CAS-Nummer, Handelsname usw.),
+- – maximale Menge,
+- – Ortsangabe,
+- – Angaben zu den physikalisch-chemischen Eigenschaften.
 
-–
+### 23 Beschreibung der Anlagen pro Untersuchungseinheit
 
-Charakterisierung des Betriebs (Hauptaktivitäten, Organisationsstruktur,
-Personalbestand usw.),
+- – Baustruktur,
+- – Verfahren und Prozesse,
+- – Lagerhaltung,
+- – Anlieferung und Abtransport,
+- – Ver- und Entsorgung,
+- – Anlagenspezifische Störfälle.
 
-–
+### 24 Sicherheitsmassnahmen pro Untersuchungseinheit
 
-Angaben zur Umgebung mit Übersichtsplan,
+- – Berücksichtigte Regelwerke und Erfahrung,
+- – Massnahmen zur Herabsetzung des Gefahrenpotentials,
+- – Massnahmen zur Verhinderung von Störfällen,
+- – Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
 
-–
+## 3 Analyse pro Untersuchungseinheit
 
-Einteilung des Betriebs in Untersuchungseinheiten und deren Begründung.
+### 31 Methoden
 
-22
+- – Beschreibung der verwendeten Methoden.
 
-Liste der vorhandenen Stoffe, Zubereitungen oder
-Sonderabfälle pro Untersuchungseinheit
-–
+### 32 Gefahrenpotentiale
 
-76
+- – Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
 
-Bezeichnung (chemische Name, CAS-Nummer, Handelsname usw.),
+### 33 Wesentliche Störfallszenarien
 
-Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+#### 331 Freisetzungsvorgänge
 
-31
+- – mögliche Ursachen,
+- – Darstellung wesentlicher Freisetzungsvorgänge,
+- – Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der Sicherheitsmassnahmen.
 
-814.012
-–
+#### 332 Wirkung der Freisetzung
 
-maximale Menge,
+- – Darstellung der Wirkungen anhand von Ausbreitungsüberlegungen,
+- – Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der Sicherheitsmassnahmen.
 
-–
+#### 333 Folgen für Bevölkerung und Umwelt
 
-Ortsangabe,
+- – Darstellung des Ausmasses der möglichen Schädigungen der Bevölkerung oder der Umwelt,
+- – Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der Sicherheitsmassnahmen.
 
-–
+## 4 Schlussfolgerungen
 
-Angaben zu den physikalisch-chemischen Eigenschaften.
+- – Darlegung des Risikos pro Untersuchungseinheit unter Berücksichtigung der Sicherheitsmassnahmen,
+- – Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 
-–
+## 5 Zusammenfassung der Risikoermittlung
 
-Baustruktur,
+- – Charakterisierung des Betriebs und der wesentlichen Gefahrenpotentiale,
+- – Beschreibung der Sicherheitsmassnahmen,
+- – Beschreibung der wesentlichen Störfallszenarien,
+- – Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 
-23
+Anhang 4.2
 
-Beschreibung der Anlagen pro Untersuchungseinheit
-–
-
-Verfahren und Prozesse,
-
-–
-
-Lagerhaltung,
-
-–
-
-Anlieferung und Abtransport,
-
-–
-
-Ver- und Entsorgung,
-
-–
-
-Anlagenspezifische Störfälle.
-
-–
-
-Berücksichtigte Regelwerke und Erfahrung,
-
-–
-
-Massnahmen zur Herabsetzung des Gefahrenpotentials,
-
-–
-
-Massnahmen zur Verhinderung von Störfällen,
-
-–
-
-Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
-
-24
-
-Sicherheitsmassnahmen pro Untersuchungseinheit
-
-3
-31
-
-Analyse pro Untersuchungseinheit
-Methoden
-–
-
-Beschreibung der verwendeten Methoden.
-
-–
-
-Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
-
-32
-
-Gefahrenpotentiale
-
-33
-331
-
-32
-
-Schutz des ökologischen Gleichgewichts
-
-Wesentliche Störfallszenarien
-Freisetzungsvorgänge
-
-–
-
-mögliche Ursachen,
-
-–
-
-Darstellung wesentlicher Freisetzungsvorgänge,
-
-–
-
-Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
-Sicherheitsmassnahmen.
-
-Störfallverordnung
-
-332
-
-814.012
-
-Wirkung der Freisetzung
-
-–
-
-Darstellung der Wirkungen anhand von Ausbreitungsüberlegungen,
-
-–
-
-Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
-Sicherheitsmassnahmen.
-
-333
-
-Folgen für Bevölkerung und Umwelt
-
-–
-
-Darstellung des Ausmasses der möglichen Schädigungen der Bevölkerung
-oder der Umwelt,
-
-–
-
-Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
-Sicherheitsmassnahmen.
-
-4
-
-Schlussfolgerungen
-–
-
-Darlegung des Risikos pro Untersuchungseinheit unter Berücksichtigung der
-Sicherheitsmassnahmen,
-
-–
-
-Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
-
-5
-
-Zusammenfassung der Risikoermittlung
-–
-
-Charakterisierung des Betriebs und der wesentlichen Gefahrenpotentiale,
-
-–
-
-Beschreibung der Sicherheitsmassnahmen,
-
-–
-
-Beschreibung der wesentlichen Störfallszenarien,
-
-–
-
-Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
-
-33
-
-814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 4.277
 (Art. 6)
 
-Betriebe mit Organismen
-1
+# Betriebe mit Organismen
 
-Grundsätze
+## 1 Grundsätze
 
-1 Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde
+<sup>1</sup> Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde benötigt, um das vom Betrieb ausgehende Risiko für die Bevölkerung oder die Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
 
-benötigt, um das vom Betrieb ausgehende Risiko für die Bevölkerung oder die
-Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
-2 In begründeten Fällen können einzelne Angaben weggelassen oder durch andere,
+<sup>2</sup> In begründeten Fällen können einzelne Angaben weggelassen oder durch andere, gleich gute oder besser geeignete ersetzt werden.
 
-gleich gute oder besser geeignete ersetzt werden.
-3 Umfang
+<sup>3</sup> Umfang und Detaillierungsgrad der einzelnen Angaben richten sich nach den jeweiligen Umständen, insbesondere sind die Art des Betriebs, dessen Gefahrenpotentials und dessen Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen. Angaben, die mit einem Stern (*) bezeichnet sind, gelten in der Regel nur für Produktionsanlagen.
 
-und Detaillierungsgrad der einzelnen Angaben richten sich nach den
-jeweiligen Umständen, insbesondere sind die Art des Betriebs, dessen Gefahrenpotentials und dessen Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen. Angaben, die mit einem Stern (*) bezeichnet sind, gelten in der Regel nur für
-Produktionsanlagen.
+<sup>4</sup> Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfahrungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind für die Vollzugsbehörde bereitzuhalten.
 
-4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfah-
+## 2 Grunddaten
 
-rungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
-für die Vollzugsbehörde bereitzuhalten.
+### 21 Betrieb und Umgebung
 
-2
-21
+- – Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener Bewilligungen oder Plangenehmigungen,
+- – Charakterisierung des Betriebs,
+- – Namen der verantwortlichen Personen,
+- – Angaben zur Umgebung mit Übersichtsplan.
 
-Grunddaten
-Betrieb und Umgebung
-–
+### 22 Tätigkeiten mit Organismen
 
-Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener
-Bewilligungen oder Plangenehmigungen,
+- – Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 2012[^69], insbesondere Identität und Eigenschaften der Organismen sowie Art und Umfang der Tätigkeit,
+- – Zweck der Verwendung in geschlossenen Systemen,
+- – Kulturvolumina,
+- * Art des angestrebten Produkts sowie der Nebenprodukte, die bei der Tätigkeit erzeugt werden oder werden können.
 
-–
+### 23 Anlagen
 
-Charakterisierung des Betriebs,
+- – Beschreibung der Teile der Anlagen,
+- * Höchstzahl der Personen, die in der Anlage arbeiten, und der Personen, die unmittelbar mit den Organismen arbeiten.
 
-–
+### 24 Abfälle, Abwasser und Abluft
 
-Namen der verantwortlichen Personen,
+- – Art und Menge der Abfälle und des Abwassers, die sich aus der Verwendung der Organismen ergeben,
+- – endgültige Form und Bestimmung der inaktivierten Abfälle.
 
-–
+### 25 Sicherheitsmassnahmen
 
-Angaben zur Umgebung mit Übersichtsplan.
+- – Klasse der Tätigkeit nach der Einschliessungsverordnung,
+- – Massnahmen nach der Einschliessungsverordnung,
+- – Massnahmen zur Verhinderung von Störfällen,
+- – Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
 
-22
+## 3 Analyse
 
-77
+### 31 Methoden
 
-78
+- – Beschreibung der verwendeten Methoden.
 
-34
+### 32 Gefahrenpotentiale
 
-Tätigkeiten mit Organismen
-–
+- – Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
 
-Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 201278, insbesondere Identität und Eigenschaften
-der Organismen sowie Art und Umfang der Tätigkeit,
+### 33 Wesentliche Störfallszenarien
 
-–
+- – mögliche Ursachen für Störfälle,
+- – Darstellung wesentlicher Freisetzungsvorgänge und ihrer Wirkung anhand von Ausbreitungsüberlegungen,
+- – Darstellung des Ausmasses der möglichen Schädigungen der Bevölkerung oder der Umwelt,
+- – Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der Sicherheitsmassnahmen.
 
-Zweck der Verwendung in geschlossenen Systemen,
+## 4 Schlussfolgerungen
 
-Bereinigt gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
-(AS 1999 2783), Anhang 5 Ziff. 7 der Einschliessungsverordnung vom 9. Mai 2012
-(AS 2012 2777) und Ziff. II Abs. 2 der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-SR 814.912
+- – Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
+- – Einschätzung des vom Betrieb ausgehenden Risikos.
 
-Störfallverordnung
+## 5 Zusammenfassung der Risikoermittlung
 
-814.012
+- – Charakterisierung des Betriebs und der wesentlichen Gefahrenpotentiale,
+- – Beschreibung der Sicherheitsmassnahmen,
+- – Beschreibung der wesentlichen Störfallszenarien,
+- – Einschätzung des vom Betrieb ausgehenden Risikos.
 
-–
-
-Kulturvolumina,
-
-*
-
-Art des angestrebten Produkts sowie der Nebenprodukte, die bei der Tätigkeit erzeugt werden oder werden können.
-
-–
-
-Beschreibung der Teile der Anlagen,
-
-*
-
-Höchstzahl der Personen, die in der Anlage arbeiten, und der Personen, die
-unmittelbar mit den Organismen arbeiten.
-
-23
-
-Anlagen
-
-24
-
-Abfälle, Abwasser und Abluft
-–
-
-Art und Menge der Abfälle und des Abwassers, die sich aus der Verwendung der Organismen ergeben,
-
-–
-
-endgültige Form und Bestimmung der inaktivierten Abfälle.
-
-–
-
-Klasse der Tätigkeit nach der Einschliessungsverordnung,
-
-–
-
-Massnahmen nach der Einschliessungsverordnung,
-
-–
-
-Massnahmen zur Verhinderung von Störfällen,
-
-–
-
-Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
-
-25
-
-Sicherheitsmassnahmen
-
-3
-31
-
-Analyse
-Methoden
-–
-
-Beschreibung der verwendeten Methoden.
-
-–
-
-Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
-
-–
-
-mögliche Ursachen für Störfälle,
-
-–
-
-Darstellung wesentlicher Freisetzungsvorgänge und ihrer Wirkung anhand
-von Ausbreitungsüberlegungen,
-
-–
-
-Darstellung des Ausmasses der möglichen Schädigungen der Bevölkerung
-oder der Umwelt,
-
-32
-
-Gefahrenpotentiale
-
-33
-
-Wesentliche Störfallszenarien
-
-35
-
-814.012
-–
-
-4
-
-Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
-Sicherheitsmassnahmen.
-
-Schlussfolgerungen
-–
-
-Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
-
-–
-
-Einschätzung des vom Betrieb ausgehenden Risikos.
-
-5
-
-36
-
-Schutz des ökologischen Gleichgewichts
-
-Zusammenfassung der Risikoermittlung
-–
-
-Charakterisierung des Betriebs und der wesentlichen Gefahrenpotentiale,
-
-–
-
-Beschreibung der Sicherheitsmassnahmen,
-
-–
-
-Beschreibung der wesentlichen Störfallszenarien,
-
-–
-
-Einschätzung des vom Betrieb ausgehenden Risikos.
-
-Störfallverordnung
-
-814.012
 Anhang 4.3
+
 (Art. 6)
 
-Verkehrswege
-1
+# Verkehrswege
 
-Grundsätze
+## 1 Grundsätze
 
-1 Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde
+<sup>1</sup> Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde benötigt, um das vom Verkehrsweg ausgehende Risiko für die Bevölkerung oder die Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2-5 aufgeführt sind.
 
-benötigt, um das vom Verkehrsweg ausgehende Risiko für die Bevölkerung oder die
-Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2-5 aufgeführt sind.
-2 In begründeten Fällen können einzelne Angaben weggelassen oder durch andere,
+<sup>2</sup> In begründeten Fällen können einzelne Angaben weggelassen oder durch andere, gleich gute oder besser geeignete ersetzt werden.
 
-gleich gute oder besser geeignete ersetzt werden.
-3 Umfang
+<sup>3</sup> Umfang und Detaillierungsgrad der einzelnen Angaben richten sich nach den jeweiligen Umständen, insbesondere sind die Besonderheiten, die Lage und die Umgebung des Verkehrswegs, das Verkehrsaufkommen, die Verkehrsstruktur und das Unfallgeschehen sowie die Sicherheitsmassnahmen zu berücksichtigen.
 
-und Detaillierungsgrad der einzelnen Angaben richten sich nach den
-jeweiligen Umständen, insbesondere sind die Besonderheiten, die Lage und die
-Umgebung des Verkehrswegs, das Verkehrsaufkommen, die Verkehrsstruktur und
-das Unfallgeschehen sowie die Sicherheitsmassnahmen zu berücksichtigen.
+<sup>4</sup> Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfahrungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind für die Vollzugsbehörde bereitzuhalten.
 
-4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfah-
+## 2 Grunddaten
 
-rungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
-für die Vollzugsbehörde bereitzuhalten.
+### 21 Verkehrsweg und Umgebung
 
-2
-21
+- – Bezeichnung des Verkehrswegs mit Situationsplan,
+- – Angaben zur baulichen, technischen und organisatorischen Gestaltung des Verkehrswegs,
+- – Angaben zu den sicherheitstechnischen Einrichtungen,
+- – Angaben zur Umgebung mit Übersichtsplan.
 
-Grunddaten
-Verkehrsweg und Umgebung
-–
+### 22 Verkehrsaufkommen, Verkehrsstruktur <br>und Unfallgeschehen
 
-Bezeichnung des Verkehrswegs mit Situationsplan,
+- – Angaben zum Verkehr wie gesamtes Verkehrsaufkommen, Anteil Güterschwerverkehr,
+- – Angaben über Anteil des Transports gefährlicher Güter am gesamten Güterschwerverkehr,
+- – Angaben über Unfallrate, Unfallschwerpunkte und generelles Unfallgeschehen.
 
-–
+### 23 Sicherheitsmassnahmen
 
-Angaben zur baulichen, technischen und organisatorischen Gestaltung des
-Verkehrswegs,
+- – berücksichtigte Regelwerke und Erfahrung,
+- – Massnahmen zur Herabsetzung des Gefahrenpotentials,
+- – Massnahmen zur Verhinderung von Störfällen,
+- – Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
 
-–
+## 3 Analyse
 
-Angaben zu den sicherheitstechnischen Einrichtungen,
+### 31 Methoden
 
-–
+- – Beschreibung der verwendeten Methoden,
+- – Beschreibung der Erhebungsmethode für die Festlegung des Anteils Transport gefährlicher Güter.
 
-Angaben zur Umgebung mit Übersichtsplan.
+### 32 Gefahrenpotentiale
 
-22
+- – Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
 
-Verkehrsaufkommen, Verkehrsstruktur
-und Unfallgeschehen
-–
+### 33 Wesentliche Störfallszenarien
 
-Angaben zum Verkehr wie gesamtes Verkehrsaufkommen, Anteil Güterschwerverkehr,
+- – mögliche Ursachen für Störfälle,
+- – Darstellung wesentlicher Freisetzungsvorgänge und ihrer Wirkung anhand von Ausbreitungsüberlegungen,
+- – Darstellung des Ausmasses der möglichen Schädigungen der Bevölkerung oder der Umwelt,
+- – Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der Sicherheitsmassnahmen.
 
-–
+## 4 Schlussfolgerungen
 
-Angaben über Anteil des Transports gefährlicher Güter am gesamten Güterschwerverkehr,
+- – Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
+- – Einschätzung des vom Verkehrsweg ausgehenden Risikos.
 
-–
+## 5 Zusammenfassung der Risikoermittlung
 
-Angaben über Unfallrate, Unfallschwerpunkte und generelles Unfallgeschehen.
+- – Charakterisierung des Betriebs und der wesentlichen Gefahrenpotentiale,
+- – Beschreibung der Sicherheitsmassnahmen,
+- – Beschreibung der wesentlichen Störfallszenarien,
+- – Einschätzung des vom Verkehrsweg ausgehenden Risikos.
 
-37
+Anhang 4.4
 
-814.012
-
-23
-
-Sicherheitsmassnahmen
-–
-
-berücksichtigte Regelwerke und Erfahrung,
-
-–
-
-Massnahmen zur Herabsetzung des Gefahrenpotentials,
-
-–
-
-Massnahmen zur Verhinderung von Störfällen,
-
-–
-
-Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
-
-3
-31
-
-Analyse
-Methoden
-–
-
-Beschreibung der verwendeten Methoden,
-
-–
-
-Beschreibung der Erhebungsmethode für die Festlegung des Anteils Transport gefährlicher Güter.
-
-–
-
-Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
-
-–
-
-mögliche Ursachen für Störfälle,
-
-–
-
-Darstellung wesentlicher Freisetzungsvorgänge und ihrer Wirkung anhand
-von Ausbreitungsüberlegungen,
-
-–
-
-Darstellung des Ausmasses der möglichen Schädigungen der Bevölkerung
-oder der Umwelt,
-
-–
-
-Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
-Sicherheitsmassnahmen.
-
-32
-
-Gefahrenpotentiale
-
-33
-
-Wesentliche Störfallszenarien
-
-4
-
-Schlussfolgerungen
-–
-
-Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
-
-–
-
-Einschätzung des vom Verkehrsweg ausgehenden Risikos.
-
-5
-
-38
-
-Schutz des ökologischen Gleichgewichts
-
-Zusammenfassung der Risikoermittlung
-–
-
-Charakterisierung des Betriebs und der wesentlichen Gefahrenpotentiale,
-
-–
-
-Beschreibung der Sicherheitsmassnahmen,
-
-–
-
-Beschreibung der wesentlichen Störfallszenarien,
-
-–
-
-Einschätzung des vom Verkehrsweg ausgehenden Risikos.
-
-814.012
-
-Störfallverordnung
-
-Anhang 4.479
 (Art. 6)
 
-Rohrleitungsanlagen
-1
+# Rohrleitungsanlagen
 
-Grundsätze
+## 1 Grundsätze
 
-1 Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde
+<sup>1</sup> Die Risikoermittlung muss alle Angaben enthalten, welche die Vollzugsbehörde benötigt, um das von der Rohrleitungsanlage ausgehende Risiko für die Bevölkerung oder die Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören insbesondere alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
 
-benötigt, um das von der Rohrleitungsanlage ausgehende Risiko für die Bevölkerung
-oder die Umwelt gemäss Artikel 7 prüfen und beurteilen zu können. Dazu gehören
-insbesondere alle Angaben, die in den Ziffern 2–5 aufgeführt sind.
-2 In begründeten Fällen können einzelne Angaben weggelassen oder durch andere,
+<sup>2</sup> In begründeten Fällen können einzelne Angaben weggelassen oder durch andere, gleich gute oder besser geeignete ersetzt werden.
 
-gleich gute oder besser geeignete ersetzt werden.
-3 Umfang
+<sup>3</sup> Umfang und Detaillierungsgrad der einzelnen Angaben richten sich nach den jeweiligen Umständen, insbesondere sind die Art der Rohrleitungsanlage, deren Gefahrenpotential und deren Umgebung sowie die Sicherheitsmassnahmen zu berücksichtigen.
 
-und Detaillierungsgrad der einzelnen Angaben richten sich nach den
-jeweiligen Umständen, insbesondere sind die Art der Rohrleitungsanlage, deren
-Gefahrenpotential und deren Umgebung sowie die Sicherheitsmassnahmen zu
-berücksichtigen.
+<sup>4</sup> Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfahrungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind für die Vollzugsbehörde bereitzuhalten.
 
-4 Die Grundlagen der Risikoermittlung, insbesondere Versuchsergebnisse, Erfah-
+## 2 Grunddaten
 
-rungsdaten, Literaturquellen, Resultate von Berechnungen und Detailanalysen sind
-für die Vollzugsbehörde bereitzuhalten.
+### 21 Rohrleitungsanlage und Umgebung
 
-2
-21
+- – Bezeichnung der Rohrleitungsanlage mit Strecken- resp. Situationsplan,
+- – Angaben zur baulichen, technischen und organisatorischen Gestaltung der Rohrleitungsanlage,
+- – Angaben zu den sicherheitstechnischen Einrichtungen,
+- – Angaben zur Umgebung mit Übersichtsplan.
 
-Grunddaten
-Rohrleitungsanlage und Umgebung
-–
+### 22 Sicherheitsmassnahmen
 
-Bezeichnung der Rohrleitungsanlage mit Strecken- resp. Situationsplan,
+- – Regeln der Technik,
+- – Massnahmen zur Herabsetzung des Gefahrenpotentials,
+- – Massnahmen zur Verhinderung von Störfällen,
+- – Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
 
-–
+## 3 Analyse
 
-Angaben zur baulichen, technischen und organisatorischen Gestaltung der
-Rohrleitungsanlage,
+### 31 Methoden
 
-–
+- – Beschreibung der verwendeten Methoden.
 
-Angaben zu den sicherheitstechnischen Einrichtungen,
+### 32 Gefahrenpotentiale
 
-–
+- – Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
 
-Angaben zur Umgebung mit Übersichtsplan.
+### 33 Wesentliche Störfallszenarien
 
-–
+- – mögliche Ursachen für Störfälle,
+- – Darstellung wesentlicher Freisetzungsvorgänge und ihrer Wirkung anhand von Ausbreitungsüberlegungen,
+- – Darstellung des Ausmasses der möglichen Schädigungen der Bevölkerung oder der Umwelt,
+- – Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der Sicherheitsmassnahmen.
 
-Regeln der Technik,
+## 4 Schlussfolgerungen
 
-–
+- – Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
+- – Einschätzung des von der Rohrleitungsanlage ausgehenden Risikos.
 
-Massnahmen zur Herabsetzung des Gefahrenpotentials,
+## 5 Zusammenfassung der Risikoermittlung
 
-–
+- – Charakterisierung der Rohrleitungsanlage und der wesentlichen Gefahrenpotentiale,
+- – Beschreibung der Sicherheitsmassnahmen,
+- – Beschreibung der wesentlichen Störfallszenarien,
+- – Einschätzung des von der Rohrleitungsanlage ausgehenden Risikos.
 
-Massnahmen zur Verhinderung von Störfällen,
-
-–
-
-Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
-
-22
-
-79
-
-Sicherheitsmassnahmen
-
-Eingefügt durch Ziff. II der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-
-39
-
-814.012
-
-3
-31
-
-Analyse
-Methoden
-–
-
-Beschreibung der verwendeten Methoden.
-
-–
-
-Übersicht über die wesentlichen Gefahrenpotentiale und deren Charakterisierung.
-
-–
-
-mögliche Ursachen für Störfälle,
-
-–
-
-Darstellung wesentlicher Freisetzungsvorgänge und ihrer Wirkung anhand
-von Ausbreitungsüberlegungen,
-
-–
-
-Darstellung des Ausmasses der möglichen Schädigungen der Bevölkerung
-oder der Umwelt,
-
-–
-
-Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
-Sicherheitsmassnahmen.
-
-32
-
-Gefahrenpotentiale
-
-33
-
-Wesentliche Störfallszenarien
-
-4
-
-Schlussfolgerungen
-–
-
-Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
-
-–
-
-Einschätzung des von der Rohrleitungsanlage ausgehenden Risikos.
-
-5
-
-40
-
-Schutz des ökologischen Gleichgewichts
-
-Zusammenfassung der Risikoermittlung
-–
-
-Charakterisierung der Rohrleitungsanlage und der wesentlichen Gefahrenpotentiale,
-
-–
-
-Beschreibung der Sicherheitsmassnahmen,
-
-–
-
-Beschreibung der wesentlichen Störfallszenarien,
-
-–
-
-Einschätzung des von der Rohrleitungsanlage ausgehenden Risikos.
+[^1]: SR 814.01
+[^2]: SR 814.20
+[^3]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^4]: Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^5]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^6]: SR 814.912
+[^7]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^8]: [AS 1983 678. AS 1992 341 Art. 7]. Heute: die Durchgangsstrassenverordnung vom 18. Dez. 1991 (SR 741.272).
+[^9]: [AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Anhang 1 Ziff. II 11 4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 und Art. 6, 1999 751 Ziff. II, 2002 419 1183. AS 2002 4212 Art. 29 Abs. 1]. Heute: die V vom 29. Nov. 2002 (SR 741.621).
+[^10]: [AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Heute: die V vom 2. März 2010 (SR 747.224.141).
+[^11]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 749). Fassung gemäss Anhang Ziff. 2 der Rohrleitungsverordnung vom 26. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2205).
+[^12]: SR 746.11
+[^13]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^14]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^15]: Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^16]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^17]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 749). Fassung gemäss Anhang Ziff. 2 der Rohrleitungsverordnung vom 26. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2205).
+[^18]: Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999 2783).
+[^19]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^20]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^21]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^22]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^23]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^24]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^25]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^26]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^27]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^28]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^29]: Fassung gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^30]: Fassung gemäss Anhang 5 Ziff. 7 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^31]: SR 814.912
+[^32]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^33]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 749). Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^34]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^35]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^36]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^37]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^38]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^39]: Fassung gemäss Ziff. I. der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^40]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^41]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^42]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^43]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^44]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3505).
+[^45]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^46]: Aufgehoben durch Ziff. I der V vom 21. Sept. 2018, mit Wirkung seit 1. Nov. 2018 (AS 2018 3505).
+[^47]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3505).
+[^48]: Ursprünglich: vor Art. 11a.
+[^49]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^50]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^51]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^52]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^53]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^54]: Ausdruck gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^55]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^56]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^57]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^58]: Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^59]: SR 510.620
+[^60]: Eingefügt durch Anhang 2 Ziff. 5 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^61]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^62]: Die Änderungen können unter AS 1991 748 konsultiert werden.
+[^63]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^64]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^65]: Eingefügt durch Ziff. I. der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^66]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2016/1179, ABl. L 195 vom 20.7.2016, S. 11.
+[^67]: SR 814.610
+[^68]: SR 510.620
+[^69]: SR 814.912
