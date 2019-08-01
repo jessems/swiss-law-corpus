@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2019-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190308-de-pdf-a.pdf"
+version: "2019-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190802/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190802-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2017
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 8. März 2019)
+(Stand am 2. August 2019)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Quecksilber aufgrund seines weiträumigen Transports in der
@@ -2294,7 +2294,7 @@ alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
 Quecksilber. Übereink. von Minamata
 
-Geltungsbereich am 8. März 20198
+Geltungsbereich am 2. August 20198
 Vertragsstaaten
 
 Ratifikation
@@ -2339,9 +2339,8 @@ Honduras
 Indien*
 Indonesien
 Iran*
+Irland
 Island
-Jamaika*
-Japan
 
 2. Mai
 2017 B
@@ -2406,12 +2405,10 @@ Japan
 22. September 2017
 16. Juni
 2017
+18. März
+2019
 3. Mai
 2018 B
-19. Juli
-2017
-2. Februar
-2016
 
 16. August
 2017
@@ -2477,16 +2474,16 @@ Japan
 16. September 2018
 21. Dezember 2017
 14. September 2017
+16. Juni
+2019
 1. August
 2018
-17. Oktober
-2017
-16. August
-2017
 
 8
 
-AS 2017 3917 5133, 2018 1353 3439, 2019 967. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 3917 5133, 2018 1353 3439, 2019 967 2557.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 47
 
@@ -2501,6 +2498,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Jamaika*
+Japan
 Jordanien
 Kanada*
 Kiribati
@@ -2524,6 +2523,7 @@ Mexiko
 Moldau*
 Monaco
 Mongolei
+Montenegro
 Namibia*
 Nicaragua
 Niederlande* b
@@ -2531,6 +2531,7 @@ Niger
 Nigeria
 Norwegen*
 Österreich*
+Palästina
 Palau
 Panama
 Paraguay
@@ -2542,11 +2543,11 @@ Sambia
 Samoa
 São Tomé und Príncipe
 Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Seychellen*
 
+19. Juli
+2017
+2. Februar
+2016
 12. November 2015
 7. April
 2017
@@ -2583,6 +2584,8 @@ Seychellen*
 2017
 24. September 2014
 28. September 2015
+10. Juni
+2019
 6. September 2017 B
 29. Oktober
 2014
@@ -2596,6 +2599,8 @@ Seychellen*
 2017
 12. Juni
 2017
+18. März
+2019 B
 21. Juni
 2017
 29. September 2015
@@ -2616,15 +2621,11 @@ Seychellen*
 2018 B
 27. Februar
 2019 B
-18. Mai
-2017
-25. Mai
-2016
-3. März
-2016
-13. Januar
-2015
 
+17. Oktober
+2017
+16. August
+2017
 16. August
 2017
 16. August
@@ -2665,6 +2666,7 @@ Seychellen*
 2017
 16. August
 2017
+8. September 2019
 5. Dezember 2017
 16. August
 2017
@@ -2676,6 +2678,8 @@ Seychellen*
 16. August
 2017
 10. September 2017
+16. Juni
+2019
 19. September 2017
 16. August
 2017
@@ -2693,14 +2697,6 @@ Seychellen*
 28. November 2018
 28. Mai
 2019
-16. August
-2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
 
 48
 
@@ -2715,6 +2711,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Schweden
+Schweiz
+Senegal
+Seychellen*
 Sierra Leone
 Singapur
 Slowakei
@@ -2722,13 +2722,15 @@ Slowenien
 Sri Lanka
 St. Kitts und Nevis
 St. Lucia
-Suriname*
+Südafrika
+Suriname
 Syrien
 Thailand*
 Togo
 Tonga
 Tschad
 Tschechische Republik*
+Tuvalu
 Ungarn
 Uruguay
 Vanuatu
@@ -2737,6 +2739,14 @@ Vereinigtes Königreich
 Vereinigte Staaten*
 Vietnam
 
+18. Mai
+2017
+25. Mai
+2016
+3. März
+2016
+13. Januar
+2015
 1. November 2016
 22. September 2017
 31. Mai
@@ -2749,6 +2759,8 @@ Vietnam
 2017 B
 23. Januar
 2019 B
+29. April
+2019
 2. August
 2018 B
 26. Juli
@@ -2762,6 +2774,8 @@ Vietnam
 24. September 2015
 19. Juni
 2017
+7. Juni
+2019 B
 18. Mai
 2017
 24. September 2014
@@ -2777,6 +2791,14 @@ Vietnam
 
 16. August
 2017
+16. August
+2017
+16. August
+2017
+16. August
+2017
+16. August
+2017
 21. Dezember 2017
 29. August
 2017
@@ -2785,6 +2807,8 @@ Vietnam
 22. August
 2017
 23. April
+2019
+28. Juli
 2019
 31. Oktober
 2018
@@ -2798,6 +2822,7 @@ Vietnam
 16. August
 2017
 17. September 2017
+5. September 2019
 16. August
 2017
 16. August
@@ -2813,9 +2838,9 @@ Vietnam
 21. September 2017
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des
+Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
 a Das Übereinkommen gilt nicht für Grönland und die Färöer.
 b Für das Königreich in Europa.
 
