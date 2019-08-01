@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2019-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190308-fr-pdf-a.pdf"
+version: "2019-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 mai 2017
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 8 mars 2019)
+(Etat le 2 août 2019)
 
 Les Parties à la présente Convention,
 reconnaissant que le mercure est une substance chimique préoccupante à l’échelle
@@ -36,7 +36,7 @@ contraignant sur le mercure, propre à éliminer les risques que ce dernier pré
 pour la santé humaine et l’environnement,
 rappelant la réaffirmation par la Conférence des Nations Unies sur le développement
 durable des principes de la Déclaration de Rio sur l’environnement et le développement incluant, entre autres, les responsabilités communes mais différenciées, et
-reconnaissant les situations et capacités respectives des Etats ainsi que la nécessité
+reconnaissant les situations et capacités respectives des États ainsi que la nécessité
 d’agir au niveau mondial,
 conscientes des préoccupations en matière de santé, en particulier dans les pays en
 développement, résultant d’une exposition au mercure des populations vulnérables,
@@ -151,7 +151,7 @@ intentionnellement;
 
 g)
 
-par «Partie», on entend un Etat ou une organisation régionale d’intégration
+par «Partie», on entend un État ou une organisation régionale d’intégration
 économique qui a consenti à être lié par la présente Convention et à l’égard
 duquel la Convention est en vigueur;
 
@@ -167,8 +167,8 @@ mercure;
 
 j)
 
-par «organisation régionale d’intégration économique», on entend une organisation constituée d’Etats souverains d’une région donnée, à laquelle ses
-Etats membres ont transféré des compétences en ce qui concerne les questions régies par la présente Convention et qui a été dûment autorisée, conformément à ses procédures internes, à signer, ratifier, accepter ou approuver
+par «organisation régionale d’intégration économique», on entend une organisation constituée d’États souverains d’une région donnée, à laquelle ses
+États membres ont transféré des compétences en ce qui concerne les questions régies par la présente Convention et qui a été dûment autorisée, conformément à ses procédures internes, à signer, ratifier, accepter ou approuver
 la présente Convention, ou à y adhérer, et
 
 3
@@ -217,7 +217,7 @@ de mercure qui étaient menées sur son territoire à la date d’entrée en vig
 Convention à son égard que pendant une période maximale de 15 ans après cette
 date. Au cours de cette période, le mercure ainsi obtenu ne peut servir qu’à fabriquer
 des produits contenant du mercure ajouté, conformément à l’art. 4, ou être utilisé
-dans des procédés visés à l’art. 5. A défaut, il doit être éliminé conformément aux
+dans des procédés visés à l’art. 5. À défaut, il doit être éliminé conformément aux
 dispositions de l’art. 11, par des opérations qui ne débouchent pas sur la récupération, le recyclage, la régénération, la réutilisation directe ou toute autre utilisation.
 5. Chaque Partie:
 
@@ -249,27 +249,27 @@ l’art. 10, ou
 
 b)
 
-à destination d’un Etat non Partie qui a donné son consentement écrit à la
+à destination d’un État non Partie qui a donné son consentement écrit à la
 Partie exportatrice, y compris une attestation du fait que:
-i) cet Etat non Partie a pris des mesures pour garantir la protection de la
+i) cet État non Partie a pris des mesures pour garantir la protection de la
 santé humaine et de l’environnement et l’application des dispositions
 des art. 10 et 11, et
 ii) le mercure sera uniquement destiné à une utilisation permise à une Partie au titre de la présente Convention ou à un stockage provisoire écologiquement rationnel comme indiqué à l’art. 10.
 
 7. Une Partie exportatrice peut se baser sur une notification générale transmise au
-Secrétariat par l’Etat importateur Partie ou non Partie, en tant que consentement écrit
-tel que requis au par. 6. Une telle notification générale établit les modalités et conditions du consentement de l’Etat importateur Partie ou non Partie. La notification
-peut être révoquée à tout moment par cet Etat Partie ou non Partie. Le Secrétariat
+Secrétariat par l’État importateur Partie ou non Partie, en tant que consentement écrit
+tel que requis au par. 6. Une telle notification générale établit les modalités et conditions du consentement de l’État importateur Partie ou non Partie. La notification
+peut être révoquée à tout moment par cet État Partie ou non Partie. Le Secrétariat
 tient un registre public de toutes ces notifications.
-8. Chaque Partie fait en sorte qu’il n’y ait aucune importation de mercure en provenance d’un Etat non Partie auquel elle donnera son consentement écrit à moins que
-l’Etat non Partie lui ait certifié que le mercure ne provient pas de sources identifiées
+8. Chaque Partie fait en sorte qu’il n’y ait aucune importation de mercure en provenance d’un État non Partie auquel elle donnera son consentement écrit à moins que
+l’État non Partie lui ait certifié que le mercure ne provient pas de sources identifiées
 comme non autorisées au titre du par. 3 ou de l’al. b) du par. 5.
 9. Une Partie qui soumet une notification générale de consentement au titre du
 par. 7 peut décider de ne pas appliquer le par. 8, à condition que des restrictions
 étendues portant sur les exportations de mercure et des mesures nationales soient en
 place pour faire en sorte que le mercure importé soit géré d’une manière écologiquement rationnelle. La Partie transmet au Secrétariat une notification concernant
 cette décision, qui contient des informations décrivant ses restrictions à l’exportation
-et ses mesures de réglementation nationales ainsi que des informations sur les quantités de mercure et les pays d’origine du mercure importé d’Etats non Parties. Le
+et ses mesures de réglementation nationales ainsi que des informations sur les quantités de mercure et les pays d’origine du mercure importé d’États non Parties. Le
 Secrétariat tient un registre public de toutes ces notifications. Le Comité de mise en
 œuvre et du respect des obligations examine et évalue l’ensemble des notifications et
 des informations à l’appui de ces dernières conformément à l’art. 15 et peut faire des
@@ -344,7 +344,7 @@ Mercure. Conv. de Minamata
 
 3. Chaque Partie prend des mesures à l’égard des produits contenant du mercure
 ajouté inscrits dans la deuxième partie de l’Annexe A, conformément aux dispositions de cette annexe.
-4. A partir d’informations fournies par les Parties, le Secrétariat recueille et tient à
+4. À partir d’informations fournies par les Parties, le Secrétariat recueille et tient à
 jour des informations sur les produits contenant du mercure ajouté et sur leurs solutions de remplacement, et met ces informations à la disposition du public. Le Secrétariat met également à la disposition du public toute autre information pertinente
 communiquée par les Parties.
 5. Chaque Partie prend des mesures pour empêcher que des produits contenant du
@@ -402,7 +402,7 @@ conformément à l’art. 6.
 3. Chaque Partie prend des mesures pour limiter l’utilisation de mercure ou de
 composés du mercure dans les procédés énumérés dans la deuxième partie de
 l’Annexe B conformément aux dispositions de cette annexe.
-4. A partir d’informations fournies par les Parties, le Secrétariat recueille et tient à
+4. À partir d’informations fournies par les Parties, le Secrétariat recueille et tient à
 jour des informations sur les procédés utilisant du mercure ou des composés du
 mercure et leurs solutions de remplacement, et met ces informations à la disposition
 du public. Le Secrétariat met également à la disposition du public toute autre information pertinente communiquée par les Parties.
@@ -475,7 +475,7 @@ Art. 6
 
 Dérogations accessibles aux Parties sur demande
 
-1. Tout Etat ou organisation régionale d’intégration économique peut faire enregistrer une ou plusieurs dérogations aux dates d’abandon définitif figurant dans
+1. Tout État ou organisation régionale d’intégration économique peut faire enregistrer une ou plusieurs dérogations aux dates d’abandon définitif figurant dans
 l’Annexe A et l’Annexe B, ci-après dénommée «dérogation», moyennant notification écrite adressée au Secrétariat:
 a)
 
@@ -490,7 +490,7 @@ d’entrée en vigueur de l’amendement concerné pour cette Partie.
 Un tel enregistrement est accompagné d’une déclaration expliquant les raisons pour
 lesquelles la Partie a besoin de la dérogation.
 2. Une dérogation peut être enregistrée soit pour une catégorie figurant à
-l’Annexe A ou B soit pour une sous-catégorie identifiée par tout Etat ou organisation
+l’Annexe A ou B soit pour une sous-catégorie identifiée par tout État ou organisation
 régionale d’intégration économique.
 3. Chaque Partie qui a une ou plusieurs dérogations est inscrite dans un registre
 établi et tenu à jour par le Secrétariat, qui le rend accessible au public.
@@ -513,7 +513,7 @@ la date d’expiration de chaque dérogation.
 
 Protection de l’équilibre écologique
 
-5. A moins qu’une période plus courte ne soit indiquée dans le registre par une
+5. À moins qu’une période plus courte ne soit indiquée dans le registre par une
 Partie, toutes les dérogations en vertu du par. 1 expirent cinq ans après la date
 d’abandon définitif pertinente figurant à l’Annexe A ou B.
 6. La Conférence des Parties peut, à la demande d’une Partie, décider de proroger
@@ -538,10 +538,10 @@ définitif.
 7. Une Partie peut à tout moment, sur notification écrite adressée au Secrétariat,
 faire annuler une dérogation. L’annulation de la dérogation prend effet à la date
 indiquée dans la notification.
-8. Nonobstant le par. 1, aucun Etat ni aucune organisation régionale d’intégration
+8. Nonobstant le par. 1, aucun État ni aucune organisation régionale d’intégration
 économique ne peut faire enregistrer une dérogation après cinq ans à compter de la
 date d’abandon définitif du produit ou procédé concerné inscrit à l’Annexe A ou B, à
-moins qu’une ou plusieurs Parties soient encore enregistrées au titre d’une dérogation afférente à ce produit ou procédé, ayant bénéficié d’une prorogation conformément au par. 6. Dans ce cas, un Etat ou une organisation régionale d’intégration
+moins qu’une ou plusieurs Parties soient encore enregistrées au titre d’une dérogation afférente à ce produit ou procédé, ayant bénéficié d’une prorogation conformément au par. 6. Dans ce cas, un État ou une organisation régionale d’intégration
 économique peut, aux moments spécifiés aux al. a) et b) du par. 1, faire enregistrer
 une dérogation pour ce produit ou procédé, qui expire dix ans après la date
 d’abandon définitif pertinente.
@@ -621,7 +621,7 @@ technologies de remplacement viables aux plans environnemental, technique, socia
 
 Art. 8
 
-Emissions
+Émissions
 
 1. Le présent article porte sur le contrôle et, dans la mesure du possible, sur la
 réduction des émissions atmosphériques de mercure et composés du mercure, souvent exprimées en «quantité totale de mercure», à l’aide de mesures de contrôle
@@ -998,7 +998,7 @@ en développement dans la mise en œuvre de la présente Convention pour ce qui 
 des ressources financières, de l’assistance technique et du transfert de technologies.
 4. Lorsqu’elles prennent des mesures concernant le financement, les Parties tiennent
 pleinement compte des besoins spécifiques et de la situation particulière des Parties
-comptant parmi les petits Etats insulaires en développement ou les pays les moins
+comptant parmi les petits États insulaires en développement ou les pays les moins
 avancés.
 5. Il est institué par les présentes un mécanisme destiné à fournir en temps voulu des
 ressources financières adéquates et prévisibles pour aider les Parties qui sont des
@@ -1061,7 +1061,7 @@ et transfert de technologies
 
 1. Les Parties coopèrent en vue de fournir, dans les limites de leurs capacités respectives, un renforcement des capacités et une assistance technique appropriés, en
 temps utile, aux Parties qui sont des pays en développement, en particulier aux pays
-les moins avancés et aux petits Etats insulaires en développement, et aux Parties qui
+les moins avancés et aux petits États insulaires en développement, et aux Parties qui
 18
 
 Mercure. Conv. de Minamata
@@ -1080,7 +1080,7 @@ leurs capacités, encouragent et facilitent, avec le soutien du secteur privé e
 parties prenantes concernées, selon qu’il convient, la mise au point, le transfert et la
 diffusion de technologies de remplacement écologiquement rationnelles de pointe,
 ainsi que l’accès à ces technologies, au bénéfice des Parties qui sont des pays en
-développement, en particulier les pays les moins avancés et les petits Etats insulaires
+développement, en particulier les pays les moins avancés et les petits États insulaires
 en développement, et des Parties qui sont des pays à économie en transition, en vue
 de renforcer leur capacité de mise en œuvre effective de la présente Convention.
 4. La Conférence des Parties, au plus tard à sa deuxième réunion et, par la suite, à
@@ -1202,7 +1202,7 @@ mondiale de la Santé, l’Organisation internationale du Travail et d’autres 
 
 Art. 17
 
-Echange d’informations
+Échange d’informations
 
 1. Chaque Partie facilite l’échange:
 a)
@@ -1349,7 +1349,7 @@ mise en œuvre, la révision et la mise à jour de leurs plans de mise en œuvre
 4. Les Parties peuvent également se concerter sur des plans régionaux afin de faciliter la mise en œuvre de la présente Convention.
 Art. 21
 
-Etablissement de rapports
+Établissement de rapports
 
 1. Chaque Partie fait rapport à la Conférence des Parties, par l’intermédiaire du
 Secrétariat, sur les mesures qu’elle a prises pour mettre en œuvre les dispositions de
@@ -1369,7 +1369,7 @@ souhaitable d’une coordination avec les autres conventions pertinentes relativ
 produits chimiques et aux déchets pour la communication des informations.
 Art. 22
 
-Evaluation de l’efficacité
+Évaluation de l’efficacité
 
 1. La Conférence des Parties évalue l’efficacité de la présente Convention au plus
 tard six ans après sa date d’entrée en vigueur et, par la suite, périodiquement, à des
@@ -1456,7 +1456,7 @@ f)
 
 examine les Annexes A et B conformément aux art. 4 et 5.
 
-6. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, de même que tout Etat qui n’est pas Partie à la
+6. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, de même que tout État qui n’est pas Partie à la
 présente Convention, peuvent se faire représenter aux réunions de la Conférence des
 Parties en qualité d’observateurs. Tout organe ou organisme, national ou international, gouvernemental ou non gouvernemental, compétent dans les domaines visés par
 la présente Convention et qui a informé le Secrétariat de son souhait de se faire
@@ -1637,13 +1637,13 @@ Droit de vote
 dispose d’une voix.
 2. Les organisations régionales d’intégration économique disposent, pour exercer
 leur droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre
-de voix égal au nombre de leurs Etats membres qui sont Parties à la présente Convention. Elles n’exercent pas leur droit de vote si l’un de leurs Etats membres exerce
+de voix égal au nombre de leurs États membres qui sont Parties à la présente Convention. Elles n’exercent pas leur droit de vote si l’un de leurs États membres exerce
 le sien, et inversement.
 Art. 29
 
 Signature
 
-La présente Convention est ouverte à la signature de tous les Etats et organisations
+La présente Convention est ouverte à la signature de tous les États et organisations
 régionales d’intégration économique à Kumamoto (Japon) les 10 et 11 octobre 2013,
 
 28
@@ -1658,22 +1658,22 @@ Art. 30
 
 Ratification, acceptation, approbation ou adhésion
 
-1. La présente Convention est soumise à la ratification, à l’acceptation ou à l’approbation des Etats et des organisations régionales d’intégration économique. Elle est
-ouverte à l’adhésion des Etats et des organisations régionales d’intégration économique à compter du jour qui suit la date où elle cesse d’être ouverte à la signature.
+1. La présente Convention est soumise à la ratification, à l’acceptation ou à l’approbation des États et des organisations régionales d’intégration économique. Elle est
+ouverte à l’adhésion des États et des organisations régionales d’intégration économique à compter du jour qui suit la date où elle cesse d’être ouverte à la signature.
 Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
 déposés auprès du Dépositaire.
 2. Toute organisation régionale d’intégration économique qui devient Partie à la
-présente Convention sans qu’aucun de ses Etats membres n’y soit Partie est liée par
-toutes les obligations énoncées dans la Convention. Lorsqu’un ou plusieurs Etats
+présente Convention sans qu’aucun de ses États membres n’y soit Partie est liée par
+toutes les obligations énoncées dans la Convention. Lorsqu’un ou plusieurs États
 membres d’une de ces organisations sont Parties à la Convention, l’organisation et
-ses Etats membres décident de leurs responsabilités respectives en ce qui concerne
+ses États membres décident de leurs responsabilités respectives en ce qui concerne
 l’exécution des obligations qui leur incombent en vertu de la Convention. En pareil
-cas, l’organisation et ses Etats membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
+cas, l’organisation et ses États membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
 3. Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations régionales d’intégration économique indiquent l’étendue de
 leur compétence à l’égard des questions régies par la présente Convention. En outre,
 ces organisations informent le Dépositaire, qui en informe à son tour les Parties, de
 toute modification pertinente de l’étendue de leur compétence.
-4. Chaque Etat ou organisation régionale d’intégration économique est encouragé à
+4. Chaque État ou organisation régionale d’intégration économique est encouragé à
 transmettre au Secrétariat, au moment de sa ratification, de son acceptation ou de
 son approbation de la Convention ou de son adhésion à celle-ci, des informations sur
 les mesures qu’il ou elle a prises pour mettre en œuvre la Convention.
@@ -1687,10 +1687,10 @@ Entrée en vigueur
 
 1. La présente Convention entre en vigueur le quatre-vingt-dixième jour suivant la
 date du dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-2. Pour chaque Etat ou organisation régionale d’intégration économique qui ratifie,
+2. Pour chaque État ou organisation régionale d’intégration économique qui ratifie,
 accepte ou approuve la Convention, ou y adhère, après le dépôt du cinquantième
 instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention entre en vigueur le quatre-vingt-dixième jour suivant la date du dépôt, par cet
-Etat ou cette organisation, de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+État ou cette organisation, de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
 29
 
@@ -1699,7 +1699,7 @@ Etat ou cette organisation, de son instrument de ratification, d’acceptation, 
 Protection de l’équilibre écologique
 
 3. Aux fins des par. 1 et 2, tout instrument déposé par une organisation régionale
-d’intégration économique n’est pas considéré comme venant s’ajouter aux instruments déjà déposés par les Etats membres de cette organisation.
+d’intégration économique n’est pas considéré comme venant s’ajouter aux instruments déjà déposés par les États membres de cette organisation.
 Art. 32
 
 Réserves
@@ -1709,7 +1709,7 @@ Art. 33
 
 Retrait
 
-1. A l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur de
+1. À l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur de
 la présente Convention à l’égard d’une Partie, cette dernière peut à tout moment se
 retirer de la Convention par notification écrite adressée au Dépositaire.
 2. Tout retrait prend effet à l’expiration d’un délai d’un an à compter de la date de
@@ -2201,7 +2201,7 @@ Art. 5
 Sauf si les parties au différend en conviennent autrement, le tribunal arbitral établit
 ses propres règles de procédure.
 Art. 6
-A la demande de l’une des parties au différend, le tribunal arbitral peut recommander les mesures conservatoires indispensables.
+À la demande de l’une des parties au différend, le tribunal arbitral peut recommander les mesures conservatoires indispensables.
 Art. 7
 Les parties au différend facilitent le déroulement des travaux du tribunal arbitral et,
 en particulier, utilisent tous les moyens à leur disposition pour:
@@ -2219,7 +2219,7 @@ Les parties au différend et les arbitres sont tenus de protéger la confidentia
 tout renseignement ou document qu’ils obtiennent à titre confidentiel au cours de la
 procédure du tribunal arbitral.
 Art. 9
-A moins que le tribunal arbitral n’en décide autrement en raison des circonstances
+À moins que le tribunal arbitral n’en décide autrement en raison des circonstances
 particulières de l’affaire, les frais du tribunal sont supportés à parts égales par les
 parties au différend. Le tribunal tient un relevé de tous ses frais et en fournit un état
 final aux parties.
@@ -2323,7 +2323,7 @@ Art. 8
 La commission de conciliation prend ses décisions à la majorité des voix de ses
 membres.
 Art. 9
-A moins que le différend n’ait déjà été résolu, la commission de conciliation présente, au plus tard douze mois après sa création, un rapport contenant ses recommandations pour le règlement du différend, que les parties au différend examinent de
+À moins que le différend n’ait déjà été résolu, la commission de conciliation présente, au plus tard douze mois après sa création, un rapport contenant ses recommandations pour le règlement du différend, que les parties au différend examinent de
 bonne foi.
 Art. 10
 En cas de désaccord au sujet de la compétence de la commission de conciliation
@@ -2340,13 +2340,14 @@ relevé de tous ses frais et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 8 mars 20196
-Etats parties
+Champ d’application le 2 août 20196
+États parties
 
 Ratification
 Adhésion (A)
 
 Afghanistan
+Afrique du Sud
 Allemagne*
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -2354,12 +2355,12 @@ Argentine*
 Arménie*
 Autriche*
 Belgique
+Bénin
 Bolivie
 Botswana
 Brésil
 Bulgarie
 Burkina Faso
-Bénin
 Canada*
 Chili
 Chine
@@ -2371,11 +2372,11 @@ Cuba*
 Danemark a
 Djibouti
 El Salvador
-Emirats arabes unis
-Equateur
+Émirats arabes unis
+Équateur
 Estonie
 Eswatini
-Etats-Unis*
+États-Unis*
 Finlande
 France
 Gabon
@@ -2384,9 +2385,9 @@ Ghana
 Guinée
 Guinée-Bissau
 Guyana
-Honduras
 
 2 mai
+29 avril
 15 septembre
 23 septembre
 27 février
@@ -2394,12 +2395,12 @@ Honduras
 13 décembre
 12 juin
 26 février
+7 novembre
 26 janvier
 3 juin
 8 août
 18 mai
 10 avril
-7 novembre
 7 avril
 27 août
 31 août
@@ -2424,7 +2425,6 @@ Honduras
 21 octobre
 22 octobre
 24 septembre
-22 mars
 
 6
 
@@ -2433,6 +2433,7 @@ Honduras
 Entrée en vigueur
 
 2017 A
+2019
 2017
 2016 A
 2019 A
@@ -2441,11 +2442,11 @@ Entrée en vigueur
 2017
 2018
 2016
+2016
 2016 A
 2017
 2017
 2017
-2016
 2017
 2018
 2016
@@ -2470,9 +2471,9 @@ Entrée en vigueur
 2014
 2018
 2014
-2017
 
 16 août
+28 juillet
 14 décembre
 16 août
 28 mai
@@ -2482,8 +2483,8 @@ Entrée en vigueur
 27 mai
 16 août
 16 août
-6 novembre
 16 août
+6 novembre
 16 août
 16 août
 16 août
@@ -2510,9 +2511,9 @@ Entrée en vigueur
 16 août
 20 janvier
 16 août
-16 août
 
 2017
+2019
 2017
 2017
 2019
@@ -2550,9 +2551,8 @@ Entrée en vigueur
 2017
 2019
 2017
-2017
 
-RO 2017 3917 5133, 2018 1353 3439, 2019 967.
+RO 2017 3917 5133, 2018 1353 3439, 2019 967 2557.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2560,16 +2560,18 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Mercure. Conv. de Minamata
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Honduras
 Hongrie
 Îles Marshall
 Inde*
 Indonésie
 Iran*
+Irlande
 Islande
 Jamaïque*
 Japon
@@ -2592,30 +2594,30 @@ Mexique
 Moldova*
 Monaco
 Mongolie
+Monténégro
 Namibie*
 Nicaragua
 Niger
 Nigéria
 Norvège*
 Palaos
+Palestine
 Panama
 Paraguay
 Pays-Bas* b
+Pérou*
 Portugal
 République dominicaine
-Pérou*
-Roumanie
-Royaume-Uni
-Rwanda
 République tchèque*
-Saint-Kitts-et-Nevis
-Sainte-Lucie
+Roumanie
 
+22 mars
 18 mai
 29 janvier
 18 juin
 22 septembre
 16 juin
+18 mars
 3 mai
 19 juillet
 2 février
@@ -2638,32 +2640,32 @@ Sainte-Lucie
 20 juin
 24 septembre
 28 septembre
+10 juin
 6 septembre
 29 octobre
 9 juin
 1er février
 12 mai
 21 juin
+18 mars
 29 septembre
 26 juin
 18 mai
+21 janvier
 28 août
 20 mars
-21 janvier
-18 mai
-23 mars
-29 juin
 19 juin
-24 mai
-23 janvier
+18 mai
 
 Entrée en vigueur
 
+2017
 2017
 2019 A
 2018
 2017
 2017
+2019
 2018 A
 2017
 2016
@@ -2686,30 +2688,30 @@ Entrée en vigueur
 2017
 2014
 2015
+2019
 2017 A
 2014
 2017
 2018
 2017
 2017
+2019 A
 2015
 2018
 2017
+2016
 2018 A
 2018
-2016
 2017
-2018
-2017 A
 2017
-2017 A
-2019 A
 
+16 août
 16 août
 29 avril
 16 septembre
 21 décembre
 14 septembre
+16 juin
 1er août
 17 octobre
 16 août
@@ -2732,49 +2734,33 @@ Entrée en vigueur
 18 septembre
 16 août
 16 août
+8 septembre
 5 décembre
 16 août
 7 septembre
 2 mai
 16 août
 19 septembre
+16 juin
 16 août
 24 septembre
 16 août
+16 août
 26 novembre
 18 juin
-16 août
-16 août
-21 juin
-27 septembre
 17 septembre
-22 août
-23 avril
+16 août
 
 2017
+2017
+2019
+2018
+2017
+2017
 2019
 2018
 2017
 2017
-2018
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2018
-2017
-2018
-2017
-2017
-2017
-2017
-2017
-2017
-2017
 2017
 2017
 2017
@@ -2783,30 +2769,48 @@ Entrée en vigueur
 2017
 2018
 2017
-2017
-2017
-2018
-2017
-2018
 2018
 2017
 2017
-2018
+2017
+2017
+2017
+2017
+2017
 2017
 2017
 2017
 2019
+2017
+2017
+2017
+2018
+2017
+2017
+2019
+2017
+2018
+2017
+2017
+2018
+2018
+2017
+2017
 45
 
 0.814.82
 
 Protection de l’équilibre écologique
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Royaume-Uni
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -2818,18 +2822,23 @@ Slovénie
 Sri Lanka
 Suisse
 Suède
-Suriname*
+Suriname
 Syrie
 Tchad
 Thaïlande*
 Togo
 Tonga
+Tuvalu
 Union européenne*
 Uruguay
 Vanuatu
 Vietnam
 Zambie
 
+23 mars
+29 juin
+23 janvier
+24 mai
 24 septembre
 30 août
 3 mars
@@ -2847,6 +2856,7 @@ Zambie
 22 juin
 3 février
 22 octobre
+7 juin
 18 mai
 24 septembre
 16 octobre
@@ -2855,6 +2865,10 @@ Zambie
 
 Entrée en vigueur
 
+2018
+2017 A
+2019 A
+2017 A
 2015
 2018 A
 2016
@@ -2872,12 +2886,17 @@ Entrée en vigueur
 2017 A
 2017
 2018 A
+2019 A
 2017
 2014
 2018 A
 2017
 2016
 
+21 juin
+27 septembre
+23 avril
+22 août
 16 août
 28 novembre
 16 août
@@ -2895,12 +2914,17 @@ Entrée en vigueur
 20 septembre
 16 août
 20 janvier
+5 septembre
 16 août
 16 août
 14 janvier
 21 septembre
 16 août
 
+2018
+2017
+2019
+2017
 2017
 2018
 2017
@@ -2917,6 +2941,7 @@ Entrée en vigueur
 2017
 2017
 2017
+2019
 2019
 2017
 2017
@@ -2927,7 +2952,9 @@ Entrée en vigueur
 * Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 a La Convention ne s’applique pas au Groenland et aux Îles Féroé.
 b Pour le Royaume en Europe.
 
