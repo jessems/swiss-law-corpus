@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2019-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190308/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190308-it-pdf-a.pdf"
+version: "2019-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190802/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190802-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 25 maggio 2017
 Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 8 marzo 2019)
+(Stato 2 agosto 2019)
 
 Le parti della presente convenzione,
 riconoscendo che il mercurio è una sostanza chimica che suscita preoccupazioni a
@@ -55,7 +55,7 @@ RU 2017 3915
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 sottolineando l’importanza del sostegno finanziario, tecnico, tecnologico e di sviluppo di capacità, in particolare per i paesi in via di sviluppo e le economie in transizione, al fine di rafforzare le capacità nazionali di gestione del mercurio e promuovere
 un’efficace attuazione della convenzione;
@@ -171,7 +171,7 @@ tra cui, ma non solo, gli usi di cui agli articoli 3, 4, 5, 6 e 7.
 0.814.82
 Art. 3
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Fonti di approvvigionamento e commercio di mercurio
 
@@ -284,7 +284,7 @@ in relazione al presente articolo, in particolare per quanto riguarda il paragra
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 lettera a), il paragrafo 6 e il paragrafo 8 e elabora e adotta gli elementi necessari
 della certificazione di cui al paragrafo 6, lettera b), e al paragrafo 8.
@@ -393,7 +393,7 @@ mercurio e alle loro alternative, e rendono tali informazioni accessibili al pub
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 segretariato mette a disposizione del pubblico anche altre informazioni utili comunicate dalle parti.
 5. Ciascuna parte che possiede uno o più impianti che utilizzano mercurio o composti di mercurio nei processi di fabbricazione di cui all’allegato B:
@@ -516,7 +516,7 @@ smaltimento dei rifiuti di mercurio in modo ecologicamente corretto.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Una deroga può essere prorogata soltanto una volta, per prodotto e per data di eliminazione progressiva.
 7. In qualsiasi momento una parte può, mediante notifica scritta al segretariato,
@@ -646,7 +646,7 @@ emissioni di mercurio o di composti di mercurio, da una fonte puntuale.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 3. Una parte che dispone di fonti pertinenti adotta le misure necessarie per controllare le emissioni e può predisporre un piano nazionale che definisca le misure da
 adottare a tal fine e gli obiettivi, le finalità e i risultati attesi. Il piano è trasmesso alla
@@ -776,7 +776,7 @@ dell’articolo 20, può includervi il piano elaborato a norma del presente para
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 a)
 
@@ -901,7 +901,7 @@ degli orientamenti di cui al paragrafo 3, lettera a).
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 capacità mondiali, regionali e nazionali ai fini della gestione ecologicamente corretta
 dei rifiuti di mercurio.
@@ -1015,7 +1015,7 @@ di transizione. Sulla base di questo esame, essa adotta misure adeguate per migl
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 compreso il settore privato, e punta a mobilitare tali risorse per le attività che sostiene.
 Art. 14
@@ -1131,7 +1131,7 @@ ai composti di mercurio; e
 0.814.82
 d)
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 istituire e rafforzare, ove opportuno, le capacità istituzionali e dei professionisti della salute per la prevenzione, la diagnosi, il trattamento e il monitoraggio dei rischi per la salute connessi all’esposizione al mercurio e ai composti di mercurio.
 
@@ -1241,7 +1241,7 @@ la modellizzazione e il monitoraggio, su basi geograficamente rappresentative, d
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 rabili e nei comparti ambientali, in particolare nel biota, come i pesci, i
 mammiferi marini, le tartarughe marine e gli uccelli, e la collaborazione per
@@ -1360,7 +1360,7 @@ conferenza stessa e ai suoi eventuali organi ausiliari, nonché le disposizioni 
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 5. La conferenza delle parti tiene sotto costante controllo ed esame l’attuazione
 della presente convenzione. Essa espleta le funzioni che le sono conferite dalla
@@ -1494,7 +1494,7 @@ controversia convengono diversamente.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 della controversia mediante la procedura di cui al paragrafo 1 nei dodici mesi successivi alla notifica dell’esistenza della controversia da una parte all’altra, la controversia può essere deferita ad una commissione di conciliazione su richiesta di una
 delle parti in causa. La procedura di cui alla parte II dell’allegato E si applica alla
@@ -1600,7 +1600,7 @@ regionale a partire dal giorno successivo a quello in cui non è più aperta all
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Gli strumenti di ratifica, accettazione, approvazione o adesione vengono depositati
 presso il depositario.
@@ -1677,7 +1677,7 @@ Fatto a Kumamoto, Giappone, il dieci ottobre duemilatredici.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato A
 
@@ -1807,7 +1807,7 @@ non considerati.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Parte II: Prodotti soggetti all’articolo 4, paragrafo 3
 Prodotti con aggiunta
@@ -1930,7 +1930,7 @@ eliminare l’utilizzo del mercurio ai sensi dell’articolo 21.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Processi che prevedono
 l’utilizzo di mercurio
@@ -2046,7 +2046,7 @@ strategie per prevenire l’esposizione delle popolazioni vulnerabili, in partic
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 j)
 
@@ -2103,7 +2103,7 @@ rame e l’oro industriale.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato E
 
@@ -2186,7 +2186,7 @@ nella procedura con il consenso del tribunale arbitrale.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Art. 11
 Il tribunale arbitrale può conoscere e decidere delle domande riconvenzionali direttamente connesse all’oggetto della controversia.
@@ -2258,7 +2258,7 @@ salvo diversa decisione delle parti.
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2. La commissione di conciliazione può, in qualsiasi momento nel corso del procedimento, presentare proposte o raccomandazioni per la risoluzione della controversia.
 Art. 7
@@ -2287,7 +2287,7 @@ delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
 Mercurio. Conv. di Minamata
 
-Campo d’applicazione l’8 marzo 20196
+Campo d’applicazione il 2 agosto 20196
 Stati partecipanti
 
 Ratifica
@@ -2497,15 +2497,15 @@ Entrata in vigore
 2017
 2017
 
-RU 2017 3917 5133 e 2018 1353 3439 e 2019 967.
+RU 2017 3917 5133, 2018 1353 3439, 2019 967 2557.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+del DFAE www.dfae.admin.ch/trattati).
 
 43
 
 0.814.82
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
@@ -2520,6 +2520,7 @@ Honduras
 India*
 Indonesia
 Iran*
+Irlanda
 Islanda
 Kiribati
 Kuwait
@@ -2540,6 +2541,7 @@ Messico
 Moldova*
 Monaco
 Mongolia
+Montenegro
 Namibia*
 Nicaragua
 Niger
@@ -2547,6 +2549,7 @@ Nigeria
 Norvegia*
 Paesi Bassi* b
 Palau
+Palestina
 Panama
 Paraguay
 Perù*
@@ -2554,9 +2557,6 @@ Portogallo
 Regno Unito
 Romania
 Ruanda
-Saint Kitts e Nevis
-Samoa
-Santa Lucia
 
 12 novembre
 21 ottobre
@@ -2566,6 +2566,7 @@ Santa Lucia
 18 giugno
 22 settembre
 16 giugno
+18 marzo
 3 maggio
 28 luglio
 3 dicembre
@@ -2586,6 +2587,7 @@ Santa Lucia
 20 giugno
 24 settembre
 28 settembre
+10 giugno
 6 settembre
 29 ottobre
 9 giugno
@@ -2593,6 +2595,7 @@ Santa Lucia
 12 maggio
 18 maggio
 21 giugno
+18 marzo
 29 settembre
 26 giugno
 21 gennaio
@@ -2600,9 +2603,6 @@ Santa Lucia
 23 marzo
 18 maggio
 29 giugno
-24 maggio
-24 settembre
-23 gennaio
 
 44
 
@@ -2616,6 +2616,7 @@ Entrata in vigore
 2018
 2017
 2017
+2019
 2018 A
 2017 A
 2015
@@ -2636,6 +2637,7 @@ Entrata in vigore
 2017
 2014
 2015
+2019
 2017 A
 2014
 2017
@@ -2643,6 +2645,7 @@ Entrata in vigore
 2017
 2017
 2017
+2019 A
 2015
 2018
 2016
@@ -2650,9 +2653,6 @@ Entrata in vigore
 2018
 2017
 2017 A
-2017 A
-2015
-2019 A
 
 16 agosto
 16 agosto
@@ -2662,6 +2662,7 @@ Entrata in vigore
 16 settembre
 21 dicembre
 14 settembre
+16 giugno
 1° agosto
 26 ottobre
 16 agosto
@@ -2682,6 +2683,7 @@ Entrata in vigore
 18 settembre
 16 agosto
 16 agosto
+8 settembre
 5 dicembre
 16 agosto
 7 settembre
@@ -2689,6 +2691,7 @@ Entrata in vigore
 16 agosto
 16 agosto
 19 settembre
+16 giugno
 16 agosto
 24 settembre
 16 agosto
@@ -2696,9 +2699,6 @@ Entrata in vigore
 21 giugno
 16 agosto
 27 settembre
-22 agosto
-16 agosto
-23 aprile
 
 2017
 2017
@@ -2708,6 +2708,7 @@ Entrata in vigore
 2018
 2017
 2017
+2019
 2018
 2017
 2017
@@ -2728,23 +2729,22 @@ Entrata in vigore
 2017
 2017
 2017
+2019
 2017
 2017
 2017
 2018
-2017
-2017
-2017
-2017
-2018
-2017
-2018
-2018
-2017
 2017
 2017
 2017
 2019
+2017
+2018
+2017
+2018
+2018
+2017
+2017
 
 0.814.82
 
@@ -2757,6 +2757,9 @@ Adesione (A)
 
 Entrata in vigore
 
+Saint Kitts e Nevis
+Samoa
+Santa Lucia
 São Tomé e Príncipe
 Seicelle*
 Senegal
@@ -2767,12 +2770,14 @@ Slovacchia
 Slovenia
 Sri Lanka
 Stati Uniti*
-Suriname*
+Sudafrica
+Suriname
 Svezia
 Svizzera
 Thailandia*
 Togo
 Tonga
+Tuvalu
 Ungheria
 Unione europea*
 Uruguay
@@ -2780,6 +2785,11 @@ Vanuatu
 Vietnam
 Zambia
 
+24 maggio
+2017 A
+24 settembre 2015
+23 gennaio
+2019 A
 30 agosto
 2018 A
 13 gennaio
@@ -2797,6 +2807,8 @@ Zambia
 19 giugno
 2017
 6 novembre 2013
+29 aprile
+2019
 2 agosto
 2018 A
 18 maggio
@@ -2809,6 +2821,8 @@ Zambia
 2017
 22 ottobre
 2018 A
+7 giugno
+2019 A
 18 maggio
 2017
 18 maggio
@@ -2821,6 +2835,9 @@ Zambia
 11 marzo
 2016
 
+22 agosto
+16 agosto
+23 aprile
 28 novembre
 16 agosto
 16 agosto
@@ -2831,12 +2848,14 @@ Zambia
 21 settembre
 17 settembre
 16 agosto
+28 luglio
 31 ottobre
 16 agosto
 16 agosto
 20 settembre
 16 agosto
 20 gennaio
+5 settembre
 16 agosto
 16 agosto
 16 agosto
@@ -2844,6 +2863,9 @@ Zambia
 21 settembre
 16 agosto
 
+2017
+2017
+2019
 2018
 2017
 2017
@@ -2854,11 +2876,13 @@ Zambia
 2017
 2017
 2017
+2019
 2018
 2017
 2017
 2017
 2017
+2019
 2019
 2017
 2017
@@ -2868,11 +2892,11 @@ Zambia
 2017
 
 * Riserve e dichiarazioni
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La convenzione non s’applica alla Groenlandia e alle Isole Feroe.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Conv. non s’applica alla Groenlandia e alle Isole Feroe.
 b Per il Regno in Europa.
 
 45
@@ -2881,4 +2905,4 @@ b Per il Regno in Europa.
 
 46
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
