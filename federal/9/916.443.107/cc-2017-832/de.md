@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2019-07-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190725/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190725-de-pdf-a.pdf"
+version: "2019-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190807/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190807-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 25. Juli 2019)
+vom 18. Dezember 2017 (Stand am 7. August 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -103,14 +103,6 @@ Betroffene Mitgliedstaaten und Gebiete
 Die betroffenen Mitgliedstaaten sind im Anhang festgelegt. Im Anhang werden
 zudem die Verweise auf die EU-Erlasse aufgeführt, in denen die Gebiete nach
 Artikel 2 Absatz 1 Buchstaben a und b festgelegt sind.
-Art. 4
-
-Einfuhr aus im Durchführungsbeschluss 2014/709/EU14 geregelten
-Gebieten
-
-Abweichend von Artikel 2 Absatz 1 Buchstabe a ist die Einfuhr von lebenden Tieren
-und von Tierprodukten aus den im Durchführungsbeschluss 2014/709/EU geregelten
-Gebieten erlaubt, wenn:15
 
 7
 8
@@ -121,7 +113,6 @@ Gebieten erlaubt, wenn:15
 
 12
 13
-14
 
 2
 
@@ -129,10 +120,10 @@ Eingefügt durch Ziff. I der V des BLV vom 13. Juni 2018, in Kraft seit 15. Juni
 (AS 2018 2327).
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
-Fassung gemäss Ziff. I der V des BLV vom 23. Juli 2019, in Kraft seit 25. Juli 2019
-(AS 2019 2267).
+Fassung gemäss Ziff. I der V des BLV vom 5. Aug. 2019, in Kraft seit 7. Aug. 2019
+(AS 2019 2467).
 Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
-2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1247, ABl. L 194 vom 22.7.2019, S. 27.
+2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1270, ABl. L 200 vom 29.7.2019, S. 44.
 Richtlinie 2002/60/EG des Rates vom 27. Juni 2002 zur Festlegung von besonderen
 Vorschriften für die Bekämpfung der Afrikanischen Schweinepest sowie zur Änderungen
 der Richtlinie 92/119/EWG hinsichtlich der Teschener Krankheit und der Afrikanischen
@@ -142,13 +133,20 @@ Fassung gemäss Ziff. I der V des BLV vom 5. Nov. 2018, in Kraft seit 7. Nov. 20
 (AS 2018 3901).
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
-Siehe Fussnote zu Art. 2 Bst. a.
 
 Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
 im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
 
+Art. 4
+
 916.443.107
 
+Einfuhr aus im Durchführungsbeschluss 2014/709/EU14 geregelten
+Gebieten
+
+Abweichend von Artikel 2 Absatz 1 Buchstabe a ist die Einfuhr von lebenden Tieren
+und von Tierprodukten aus den im Durchführungsbeschluss 2014/709/EU geregelten
+Gebieten erlaubt, wenn:15
 a.
 
 die Bedingungen nach dem Durchführungsbeschluss 2014/709/EU für die
@@ -182,12 +180,8 @@ Durchfuhr und Ausfuhr von freilebenden Wildschweinen
 2 Die Ausfuhr von freilebenden Wildschweinen in Mitgliedstaaten der EU, nach
 
 Island und nach Norwegen ist verboten.
-Art. 7
 
-Aufhebung eines anderen Erlasses
-
-Die Verordnung des BLV vom 21. Oktober 201423 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union wird aufgehoben.
-
+14
 15
 16
 17
@@ -196,8 +190,8 @@ Die Verordnung des BLV vom 21. Oktober 201423 über Massnahmen zur Verhinderung 
 20
 21
 22
-23
 
+Siehe Fussnote zu Art. 2 Bst. a.
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
@@ -210,20 +204,28 @@ Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
 Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
 Eingefügt durch Ziff. I der V des BLV vom 13. Juni 2018, in Kraft seit 15. Juni 2018
 (AS 2018 2327).
-[AS 2014 3355, 2016 7, 2017 5257]
 
 3
 
 916.443.107
-Art. 8
+Art. 7
 
 Landwirtschaftliche Produktion
+
+Aufhebung eines anderen Erlasses
+
+Die Verordnung des BLV vom 21. Oktober 201423 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union wird aufgehoben.
+Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 20. Dezember 2017 in Kraft.
 
+23
+
 4
+
+[AS 2014 3355, 2016 7, 2017 5257]
 
 Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
 im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
@@ -251,8 +253,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/1247, ABl. L 194 vom
-22.7.2019, S. 27.
+durch Durchführungsbeschluss (EU) 2019/1270, ABl. L 200 vom
+29.7.2019, S. 44.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -279,12 +281,13 @@ Durchführungsbeschlusses 2014/709/EU:
 Belgien
 Bulgarien
 Estland
+Lettland
+Litauen
 
 24
 
-Fassung gemäss Ziff. I der V des BLV vom 18. Febr. 2019 (AS 2019 693). Bereinigt
-gemäss Ziff. II der V des BLV vom 23. Juli 2019, in Kraft seit 25. Juli 2019
-(AS 2019 2267).
+Fassung gemäss Ziff. II der V des BLV vom 5. Aug. 2019, in Kraft seit 7. Aug. 2019
+(AS 2019 2467).
 
 5
 
@@ -292,8 +295,6 @@ gemäss Ziff. II der V des BLV vom 23. Juli 2019, in Kraft seit 25. Juli 2019
 
 Landwirtschaftliche Produktion
 
-Lettland
-Litauen
 Polen
 Rumänien
 Ungarn
@@ -324,31 +325,48 @@ In folgendem Mitgliedstaat der EU bestehen Gebiete nach dem Anhang Teil IV des
 Durchführungsbeschlusses 2014/709/EU:
 Italien
 
-6
-
-Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
-im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
-
 2
-
-916.443.107
 
 Seuchengebiete
 
 Es gibt keine Mitgliedstaaten der EU mit Seuchengebieten nach der Richtlinie
 2002/60/EG25, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
 
+25
+
+6
+
+Siehe Fussnote zu Art. 2 Bst. b.
+
+Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
+im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
+
 3
+
+916.443.107
 
 Schutzzonen und Überwachungszonen
 
-Es gibt keine Mitgliedstaaten der EU mit Schutzzonen und Überwachungszonen
-nach der Richtlinie 2002/60/EG26, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+Die Mitgliedstaaten der EU sowie die Schutzzonen und Überwachungszonen nach
+der Richtlinie 2002/60/EG26, die ausserhalb der unter Ziffer 1 genannten Gebiete
+liegen, sind in folgendem Durchführungbeschluss festgelegt:
+EU-Grunderlass
 
-25
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
+mit Publikationsdaten
+
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2019/1273 der Kommission vom
+(EU) 2019/1273
+26. Juli 2019 betreffend bestimmte vorläufige Massnahmen
+zum Schutz vor der Afrikanischen Schweinepest in der Slowakei,
+Fassung gemäss ABl. L 201 vom 30.7.2019, S. 6.
+
+In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
+festgelegt:
+Slowakei
+
 26
 
-Siehe Fussnote zu Art. 2 Bst. b.
 Siehe Fussnote zu Art. 2 Bst. b.
 
 7
