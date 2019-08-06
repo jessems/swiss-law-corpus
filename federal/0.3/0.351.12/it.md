@@ -4,63 +4,63 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Secondo Protocollo addizionale dell' 8 novembre 2001 alla Convenzione europea di assistenza giudiziaria in materia penale"
 lang: "it"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20160721-it-pdf-a.pdf"
+version: "2019-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20190807/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20190807-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.351.12
 
-Traduzione1
+Traduzione
 
 Secondo Protocollo addizionale
 alla Convenzione europea di assistenza giudiziaria
 in materia penale
 Concluso a Strasburgo l’8 novembre 2001
-Approvato dall’Assemblea federale il 19 marzo 20042
+Approvato dall’Assemblea federale il 19 marzo 20041
 Strumento di ratifica depositato dalla Svizzera il 4 ottobre 2004
 Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-(Stato 21 luglio 2016)
+(Stato 7 agosto 2019)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari del presente Protocollo,
-considerato il loro impegno in virtù dello Statuto del Consiglio d’Europa3;
+considerato il loro impegno in virtù dello Statuto del Consiglio d’Europa2;
 desiderosi di contribuire maggiormente a proteggere i diritti dell’uomo e a difendere
 lo Stato di diritto e il tessuto democratico della società;
 considerato che a tale scopo è auspicabile rafforzare le proprie capacità individuali e
 collettive al fine di reagire alla criminalità;
 determinati a migliorare e completare per certi aspetti la Convenzione europea di
-assistenza giudiziaria in materia penale, fatta a Strasburgo il 20 aprile 19594 (in
+assistenza giudiziaria in materia penale, fatta a Strasburgo il 20 aprile 19593 (in
 seguito denominata «la Convenzione»), e il suo Protocollo addizionale, fatto a
-Strasburgo il 17 marzo 19785;
+Strasburgo il 17 marzo 19784;
 tenuto conto della Convenzione per la salvaguardia dei diritti dell’uomo e delle
-libertà fondamentali, fatta a Roma il 4 novembre 19506, e della Convenzione per la
+libertà fondamentali, fatta a Roma il 4 novembre 19505, e della Convenzione per la
 protezione delle persone in relazione all’elaborazione automatica dei dati a carattere
-personale, fatta a Strasburgo il 28 gennaio 19817,
+personale, fatta a Strasburgo il 28 gennaio 19816,
 hanno convenuto quanto segue:
 
-Capitolo I:
+Capitolo I
 Art. 1
 
 Campo d’applicazione
 
 L’articolo 1 della Convenzione è sostituito dalle disposizioni seguenti:
-
+«1. Le Parti si obbligano ad accordarsi reciprocamente, secondo le disposizioni
+della presente Convenzione e nel termine più breve, l’assistenza giudiziaria più
+ampia
 RU 2005 333; FF 2003 2789
 1
-Dal testo originale francese.
-2
 RU 2005 331
-3
+2
 RS 0.192.030
-4
+3
 RS 0.351.1
-5
+4
 Non pubblicato nella RU.
-6
+5
 RS 0.101
-7
+6
 RS 0.235.1
 
 1
@@ -69,9 +69,6 @@ RS 0.235.1
 
 Assistenza giudiziaria
 
-«1. Le Parti si obbligano ad accordarsi reciprocamente, secondo le disposizioni
-della presente Convenzione e nel termine più breve, l’assistenza giudiziaria più
-ampia
 possibile in qualsiasi procedura concernente reati la cui repressione, al momento in
 cui l’assistenza giudiziaria è domandata, è di competenza delle autorità giudiziarie
 della Parte richiedente.
@@ -112,15 +109,15 @@ Il trasferimento può essere rifiutato:
 della Parte richiesta;
 (c) se il suo trasferimento è suscettibile di prolungare la sua detenzione o
 (d) se altre considerazioni imperative si oppongono al suo trasferimento nel territorio della Parte richiedente.
-2
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
-0.351.12
-
 2. Fatte salve le disposizioni dell’articolo 2 della presente Convenzione, in un caso
 previsto nel paragrafo precedente il transito della persona detenuta attraverso il
 territorio di uno Stato terzo è accordato su domanda corredata di tutti i documenti
+2
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 utili, trasmessi dal Ministero di Giustizia della Parte richiedente al Ministero di
 Giustizia della Parte richiesta del transito. Qualsiasi Parte può rifiutare di accordare
 il transito ai suoi cittadini.
@@ -154,18 +151,17 @@ servizio. Le domande previste nel paragrafo 2 dell’articolo 13 della presente 
 autorità competenti. Ogni Stato contraente può, in qualsiasi momento, mediante
 dichiarazione trasmessa al Segretario Generale del Consiglio d’Europa, indicare
 quali autorità considera competenti ai fini del presente paragrafo.
-
+7. In casi urgenti e se è ammessa dalla presente Convenzione, la trasmissione diretta
+può essere effettuata per il tramite dell’Organizzazione internazionale di Polizia
+criminale (Interpol).
+8. Ogni Parte può, in qualsiasi momento, mediante dichiarazione trasmessa al
+Segretario Generale del Consiglio d’Europa, dichiarare salvo il diritto di sottoporre
 3
 
 0.351.12
 
 Assistenza giudiziaria
 
-7. In casi urgenti e se è ammessa dalla presente Convenzione, la trasmissione diretta
-può essere effettuata per il tramite dell’Organizzazione internazionale di Polizia
-criminale (Interpol).
-8. Ogni Parte può, in qualsiasi momento, mediante dichiarazione trasmessa al
-Segretario Generale del Consiglio d’Europa, dichiarare salvo il diritto di sottoporre
 l’esecuzione delle domande d’assistenza giudiziaria, o di alcune di esse, a una o più
 delle condizioni seguenti:
 (a) una copia della domanda deve essere trasmessa all’autorità centrale
@@ -198,18 +194,17 @@ presente Convenzione o dell’articolo 11 della presente Convenzione;
 (c) le spese importanti o straordinarie.
 2. Tuttavia, i costi per stabilire il collegamento video o telefonico, mettere a disposizione il collegamento video o telefonico nella Parte richiesta, retribuire gli interpreti da essa forniti, corrispondere le indennità ai testimoni e coprire le loro spese di
 viaggio nella Parte richiesta sono rimborsati dalla Parte richiedente alla Parte richiesta, a meno che le Parti non convengano altrimenti.
-
-4
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
-0.351.12
-
 3. Le Parti si consultano al fine di determinare le condizioni di pagamento delle
 spese che possono essere chieste in virtù delle disposizioni del paragrafo 1 lettera c
 del presente articolo.
 4. Le disposizioni del presente articolo non pregiudicano l’applicazione delle disposizioni dell’articolo 10 paragrafo 3 della presente Convenzione.»
+4
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
 Art. 6
+
+0.351.12
 
 Autorità giudiziarie
 
@@ -220,7 +215,7 @@ Segretario Generale del Consiglio d’Europa, quali autorità considera come aut
 giudiziarie ai fini della presente Convenzione. Successivamente può, in qualsiasi
 momento e secondo le medesime modalità, modificare i termini della sua dichiarazione.»
 
-Capitolo II:
+Capitolo II
 Art. 7
 
 Esecuzione differita delle domande
@@ -249,13 +244,6 @@ Audizione mediante videoconferenza
 1. Se una persona che si trova nel territorio di una Parte deve essere ascoltata
 in qualità di testimone o di perito dalle autorità giudiziarie di un’altra Parte,
 quest’ultima può chiedere, qualora per la persona in questione non sia opportuno o
-
-5
-
-0.351.12
-
-Assistenza giudiziaria
-
 possibile comparire personalmente nel suo territorio, che l’audizione si svolga
 mediante videoconferenza conformemente ai paragrafi da 2–7.
 2. La Parte richiesta consente all’audizione per videoconferenza se il ricorso a
@@ -264,6 +252,12 @@ che disponga degli strumenti tecnici per effettuare l’audizione. Qualora la Pa
 richiesta non disponga degli strumenti tecnici per realizzare la videoconferenza,
 questi le possono essere messi a disposizione dalla Parte richiedente con l’accordo di
 quest’ultima.
+5
+
+0.351.12
+
+Assistenza giudiziaria
+
 3. Le domande di audizione mediante videoconferenza contengono, oltre alle
 informazioni di cui all’articolo 14 della Convenzione, l’indicazione del motivo per
 cui non è opportuna o possibile la presenza del testimone o del perito, e il nome
@@ -293,13 +287,6 @@ Parte richiesta all’autorità competente della Parte richiedente.
 7. Ogni Parte prende le misure necessarie affinché, nelle audizioni di testimoni o
 periti effettuate nel suo territorio conformemente al presente articolo, se questi
 rifiutano di testimoniare pur avendone l’obbligo o non testimoniano il vero, il suo
-
-6
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
-0.351.12
-
 diritto nazionale si applichi come si applicherebbe se l’audizione avesse avuto luogo
 nell’ambito di un procedimento nazionale.
 8. Le Parti possono inoltre applicare, a loro discrezione, le disposizioni del presente
@@ -307,6 +294,12 @@ articolo, se è il caso e con il consenso delle loro competenti autorità giudiz
 audizioni mediante videoconferenza cui partecipa l’accusato o la persona indiziata.
 In tal caso, la decisione di tenere la videoconferenza e le modalità del suo svolgimento devono essere oggetto di un accordo fra le Parti interessate ed essere conformi al loro diritto nazionale e ai pertinenti strumenti internazionali. Le audizioni cui
 partecipa l’accusato o l’indiziato possono svolgersi soltanto con il loro consenso.
+6
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 9. Ogni Stato contraente può, in qualsiasi momento, mediante dichiarazione trasmessa al Segretario Generale del Consiglio d’Europa, dichiarare che non intende
 avvalersi della facoltà, di cui al paragrafo 8 del presente articolo, di applicare le
 disposizioni del presente articolo anche alle audizioni mediante videoconferenza cui
@@ -338,12 +331,6 @@ Trasmissione spontanea d’informazioni
 
 1. Fatte salve le proprie indagini o procedure, le autorità competenti di una Parte
 possono, senza domanda preliminare, trasmettere alle autorità competenti di un’altra
-7
-
-0.351.12
-
-Assistenza giudiziaria
-
 Parte informazioni raccolte nel quadro di una propria indagine, se ritengono che la
 comunicazione delle informazioni possa aiutare la Parte destinataria a intraprendere
 o condurre a buon fine indagini o procedure oppure che dalle informazioni possa
@@ -352,6 +339,13 @@ suoi Protocolli.
 2. La Parte che fornisce l’informazione può, conformemente al suo diritto interno,
 imporre alla Parte destinataria condizioni per l’uso di tali informazioni.
 3. L’autorità destinataria è tenuta a osservare tali condizioni.
+
+7
+
+0.351.12
+
+Assistenza giudiziaria
+
 4. Tuttavia, ogni Stato contraente può, in qualsiasi momento, mediante dichiarazione trasmessa al Segretario Generale del Consiglio d’Europa, dichiarare che si riserva
 il diritto di non sottomettersi alle condizioni imposte in virtù delle disposizioni del
 paragrafo 2 del presente articolo dalla Parte che fornisce l’informazione, a meno di
@@ -386,13 +380,6 @@ termine entro il quale deve essere ritrasferita nel territorio della Parte richi
 3. Se ai fini del trasferimento è richiesto il consenso della persona interessata, viene
 fornita prontamente alla Parte richiesta una dichiarazione di consenso o una copia
 della stessa.
-
-8
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
-0.351.12
-
 4. La persona trasferita deve restare in detenzione nel territorio della Parte richiesta
 e, all’occorrenza, nel territorio della Parte di transito, a meno che la Parte richiedente
 non ne chieda la messa in libertà.
@@ -401,6 +388,13 @@ detenzione che la persona in questione deve o dovrà scontare nel territorio del
 Parte richiedente.
 6. L’articolo 11 paragrafo 2 e l’articolo 12 della Convenzione si applicano per
 analogia.
+
+8
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 7. Ogni Parte può, in qualsiasi momento, mediante dichiarazione trasmessa al
 Segretario Generale del Consiglio d’Europa, dichiarare che, per giungere a un
 accordo giusta il paragrafo 1 del presente articolo, è richiesto il consenso giusta il
@@ -440,20 +434,19 @@ Notifica a mezzo posta
 1. Le autorità giudiziarie competenti di ogni Parte possono inviare direttamente, a
 mezzo posta, gli atti processuali e le decisioni giudiziarie alle persone che si trovano
 nel territorio di ogni altra Parte.
-
-9
-
-0.351.12
-
-Assistenza giudiziaria
-
 2. Gli atti procedurali e le decisioni giudiziarie sono corredati di un avviso in cui è
 specificato che il destinatario può ottenere informazioni dall’autorità specificata
 nell’avviso circa i suoi diritti e obblighi riguardo alla notifica degli atti. A detto
 avviso si applicano le disposizioni dell’articolo 15 paragrafo 3 del presente Protocollo.
 3. Le disposizioni degli articoli 8, 9 e 12 della Convenzione si applicano per analogia alla notifica a mezzo posta.
 4. Le disposizioni dell’articolo 15 paragrafi 1, 2 e 3 del presente Protocollo si applicano parimenti alla notifica a mezzo posta.
+
+9
+
+0.351.12
 Art. 17
+
+Assistenza giudiziaria
 
 Osservazione transfrontaliera
 
@@ -481,13 +474,6 @@ seguito alla comunicazione di cui al punto a, o alla domanda di cui al punto b o
 se l’autorizzazione non è stata ottenuta entro cinque ore dall’attraversamento del
 confine.
 3. L’osservazione di cui ai paragrafi 1 e 2 può avvenire soltanto alle seguenti condizioni:
-
-10
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
-0.351.12
-
 (a) gli agenti osservatori devono conformarsi alle disposizioni del presente articolo e al diritto della Parte nel cui territorio operano; devono ottemperare
 alle ingiunzioni delle autorità localmente competenti;
 (b) fatte salve le situazioni di cui al paragrafo 2, gli agenti durante l’osservazione si muniscono di un documento attestante che l’autorizzazione è stata
@@ -497,6 +483,13 @@ momento la loro qualità ufficiale;
 (d) durante l’osservazione, gli agenti osservatori possono portare la propria
 arma di servizio, salvo esplicita decisione contraria della Parte richiesta;
 l’uso è vietato tranne in caso di legittima difesa;
+
+10
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 (e) è vietata l’entrata nelle abitazioni e nei luoghi non accessibili al pubblico;
 (f) gli agenti osservatori non possono né interpellare né fermare la persona
 osservata;
@@ -547,11 +540,6 @@ rapimento e presa d’ostaggio,
 –
 
 tratta di essere umani,
-11
-
-0.351.12
-
-Assistenza giudiziaria
 
 –
 
@@ -577,7 +565,12 @@ traffico di stranieri,
 
 abuso sessuale di fanciulli.
 
+11
+
+0.351.12
 Art. 18
+
+Assistenza giudiziaria
 
 Consegna sorvegliata
 
@@ -610,12 +603,6 @@ prendere disposizioni al fine di garantire la sicurezza degli agenti infiltrati 
 falsa identità.
 4. Ogni Parte, al momento della firma o del deposito dello strumento di ratificazione, accettazione, approvazione o adesione, indica, mediante dichiarazione trasmessa
 al Segretario Generale del Consiglio d’Europa, quali autorità designa come competenti ai fini del paragrafo 2 del presente articolo. Successivamente può, in qualsiasi
-12
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
-0.351.12
-
 momento e secondo le medesime modalità, modificare i termini della sua dichiarazione.
 Art. 20
 
@@ -626,6 +613,12 @@ una squadra investigativa, per uno scopo determinato e una durata limitata che p
 essere prorogata con l’accordo di tutte le Parti, per svolgere indagini penali in una o
 più Parti che costituiscono la squadra. La composizione della squadra è indicata
 nell’accordo.
+12
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 Una squadra investigativa comune può in particolare essere costituita quando:
 (a) le indagini condotte da una Parte su reati comportano inchieste difficili e di
 notevole portata che concernono altre Parti;
@@ -653,12 +646,6 @@ presenti nella Parte dell’intervento quando sono adottate misure investigative
 conformità con il diritto della Parte nel cui territorio la squadra opera.
 6. I membri distaccati della squadra investigativa comune possono, in conformità
 con il diritto della Parte dell’intervento, essere incaricati dell’esecuzione di talune
-13
-
-0.351.12
-
-Assistenza giudiziaria
-
 misure investigative dal responsabile della squadra, qualora ciò sia stato approvato
 dalle autorità competenti della Parte dell’intervento e della Parte che li ha distaccati.
 7. Se alla squadra investigativa comune necessita che in una delle Parti che hanno
@@ -668,6 +655,12 @@ sono esaminate in tale Parte alle condizioni che si applicherebbero qualora foss
 richieste nell’ambito di un’indagine svolta a livello nazionale.
 8. Se la squadra investigativa comune ha bisogno dell’assistenza di una Parte che
 non ha partecipato alla costituzione della squadra, ovvero di uno Stato terzo, le
+13
+
+0.351.12
+
+Assistenza giudiziaria
+
 autorità competenti dello Stato di intervento ne possono fare richiesta alle autorità
 competenti dell’altro Stato interessato conformemente agli strumenti o disposizioni
 pertinenti.
@@ -697,14 +690,7 @@ persone diverse dai rappresentanti delle autorità competenti delle Parti che co
 conferiti ai membri o ai membri distaccati della squadra in virtù del presente articolo
 non si applicano a tali persone a meno che l’accordo non stabilisca espressamente
 altrimenti.
-
-14
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
 Art. 21
-
-0.351.12
 
 Responsabilità penale riguardo ai funzionari
 
@@ -719,6 +705,12 @@ Responsabilità civile riguardo ai funzionari
 1. Quando, conformemente agli articoli 17–20, i funzionari di una Parte operano nel
 territorio di un’altra Parte, la prima Parte è responsabile dei danni da essi causati
 nell’adempimento della missione, conformemente al diritto della Parte nel cui territorio essi operano.
+14
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 2. La Parte nel cui territorio sono causati i danni di cui al paragrafo 1 provvede alla
 riparazione di tali danni alle condizioni applicabili ai danni causati dai propri agenti.
 3. La Parte i cui funzionari abbiano causato danni a terzi nel territorio di un’altra
@@ -752,12 +744,7 @@ Confidenzialità
 La Parte richiedente può domandare alla Parte richiesta di garantire la confidenzialità della domanda e del suo contenuto, salvo nella misura in cui ciò sia incompatibile
 con l’esecuzione della domanda. Se la Parte richiesta non può conformarsi agli
 imperativi della confidenzialità ne informa senza indugio la Parte richiedente.
-15
-
-0.351.12
 Art. 26
-
-Assistenza giudiziaria
 
 Protezione dei dati
 
@@ -768,6 +755,12 @@ possono essere utilizzati dalla Parte a cui sono stati trasmessi soltanto:
 (b) ai fini di altre procedure giudiziarie o amministrative direttamente connesse
 con le procedure di cui al punto a;
 (c) ai fini di prevenire un pericolo grave e immediato per la sicurezza pubblica.
+15
+
+0.351.12
+
+Assistenza giudiziaria
+
 2. Siffatti dati possono però essere utilizzati per qualsiasi altro fine, con preliminare
 consenso, sia della Parte che ha trasmesso i dati, sia della persona interessata.
 3. Ogni Parte può rifiutare di trasmettere dati ottenuti in seguito all’esecuzione di
@@ -803,26 +796,25 @@ Rapporti con altri trattati
 Le disposizioni del presente Protocollo non ostano alle norme più particolareggiate
 contenute negli accordi bilaterali o multilaterali conclusi tra le Parti in applicazione
 dell’articolo 26 paragrafo 3 della Convenzione.
-
-16
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
 Art. 29
-
-0.351.12
 
 Componimento amichevole
 
 Il «Comité européen pour les problèmes criminels» segue l’interpretazione e l’applicazione della Convenzione e dei suoi Protocolli e agevola all’occorrenza il componimento amichevole di qualsiasi difficoltà d’applicazione.
 
-Capitolo III:
+Capitolo III
 Art. 30
 
 Firma ed entrata in vigore
 
 1. Il presente Protocollo è aperto alla firma degli Stati membri del Consiglio d’Europa che sono Parte alla Convenzione o che l’hanno firmata. Sottostà a ratificazione,
 accettazione o approvazione. Un firmatario non può ratificare, accettare o approvare
+16
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 il presente Protocollo senza aver precedentemente o nel medesimo tempo ratificato,
 accettato o approvato la Convenzione. Gli strumenti di ratificazione, accettazione o
 approvazione vanno depositati presso il Segretario Generale del Consiglio d’Europa.
@@ -853,13 +845,6 @@ presente Protocollo a qualsiasi altro territorio specificato nella dichiarazione
 Riguardo a quest’ultimo territorio, il Protocollo entra in vigore il primo giorno del
 mese seguente alla scadenza di un periodo di tre mesi dalla data di ricezione della
 dichiarazione da parte del Segretario Generale.
-
-17
-
-0.351.12
-
-Assistenza giudiziaria
-
 3. Qualsiasi dichiarazione fatta in virtù dei due paragrafi precedenti può essere
 ritirata, per quanto concerne ogni territorio designato in detta dichiarazione, mediante notificazione trasmessa al Segretario Generale del Consiglio d’Europa. Tale ritiro
 ha effetto il primo giorno del mese seguente alla scadenza di un periodo di tre mesi
@@ -873,6 +858,13 @@ Parte non esprima l’intenzione contraria al momento della firma o del deposito
 strumento di ratificazione, accettazione, approvazione o adesione. Ciò vale anche
 per qualsiasi dichiarazione fatta in proposito o in virtù di una disposizione della
 Convenzione o del suo Protocollo.
+
+17
+
+0.351.12
+
+Assistenza giudiziaria
+
 2. Ogni Stato può, al momento della firma o del deposito dello strumento di ratificazione, accettazione, approvazione o adesione, dichiarare di avvalersi del diritto di
 non accettare, in tutto o in parte, uno o più degli articoli 16–20. Non sono ammesse
 altre riserve.
@@ -901,19 +893,19 @@ Il Segretario Generale del Consiglio d’Europa notifica agli Stati membri del C
 (a) ogni firma
 (b) il deposito di ogni strumento di ratificazione, accettazione, approvazione o
 adesione;
-
-18
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
-
-0.351.12
-
 (c) ogni data d’entrata in vigore del presente Protocollo, conformemente agli
 articoli 30 e 31;
 (d) ogni altro atto, dichiarazione, notificazione o comunicazione concernente il
 presente Protocollo.
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato il
 presente Protocollo.
+
+18
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 Fatto a Strasburgo, l’8 novembre 2001, nelle lingue francese e inglese, i cui testi
 fanno ugualmente fede, in un solo esemplare, depositato all’archivio del Consiglio
 d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmette copia certificata conforme a ciascuno Stato membro del Consiglio d’Europa come anche a ciascuno Stato non membro che ha aderito alla Convenzione.
@@ -925,7 +917,7 @@ d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmette copia c
 
 Assistenza giudiziaria
 
-Campo d’applicazione il 21 luglio 20168
+Campo d’applicazione il 7 agosto 20197
 Stati partecipanti
 
 Ratifica
@@ -933,6 +925,7 @@ Adesione (A)
 
 Albania
 Armenia*
+Austria*
 Belgio*
 Bosnia ed Erzegovina*
 Bulgaria*
@@ -942,6 +935,7 @@ Cipro*
 Croazia*
 Danimarca*
 Estonia*
+Finlandia*
 Francia*
 Georgia*
 Germania*
@@ -949,7 +943,7 @@ Irlanda*
 Israele*
 Lettonia*
 Lituania*
-Macedonia*
+Macedonia del Nord*
 Malta*
 Moldova*
 Montenegro*
@@ -962,12 +956,15 @@ Romania*
 Serbia*
 Slovacchia*
 Slovenia*
+Spagna*
 Svezia*
 Svizzera*
+Turchia*
 Ucraina*
 
 20 giugno
 8 dicembre
+10 novembre
 9 marzo
 7 novembre
 11 maggio
@@ -977,6 +974,7 @@ Ucraina*
 28 marzo
 15 gennaio
 9 settembre
+16 aprile
 6 febbraio
 10 gennaio
 20 febbraio
@@ -997,14 +995,21 @@ Ucraina*
 26 aprile
 11 gennaio
 26 marzo
+26 marzo
 20 gennaio
 4 ottobre
+11 luglio
 14 settembre
+
+7
+
+20
 
 Entrata in vigore
 
 2002
 2010
+2017
 2009
 2007
 2004
@@ -1014,6 +1019,7 @@ Entrata in vigore
 2007
 2003
 2004
+2014
 2012
 2014
 2015
@@ -1034,13 +1040,17 @@ Entrata in vigore
 2007
 2005
 2013
+2018
 2014
 2004
+2016
 2011
 
 1° gennaio 2004
 1° aprile
 2011
+1° marzo
+2018
 1° luglio
 2009
 1° marzo
@@ -1055,6 +1065,8 @@ Entrata in vigore
 2007
 1° febbraio 2004
 1° gennaio 2005
+1° agosto
+2014
 1° giugno
 2012
 1° maggio
@@ -1091,28 +1103,43 @@ Entrata in vigore
 2005
 1° luglio
 2013
+1° luglio
+2018
 1° maggio
 2014
 1° febbraio 2005
+1° novembre 2016
 1° gennaio 2012
 
-* Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-8
-
-20
-
-RU 2005 333, 2007 1377, 2010 3119, 2013 1319 e 2016 2855.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (/www.dfae.admin.ch/trattati).
-
-Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
+RU 2005 333, 2007 1377, 2010 3119, 2013 1319, 2016 2855 e 2019 2579.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.351.12
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria
+
+9 gennaio
+
+Entrata in vigore
+
+2018
+
+1° maggio
+
+2018
+
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer >
+Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Dichiarazioni
 Svizzera
@@ -1160,7 +1187,12 @@ i giudici istruttori federali;
 
 l’Ufficio federale di giustizia;
 
+21
+
+0.351.12
 –
+
+Assistenza giudiziaria
 
 le autorità abilitate dal diritto cantonale o federale a istruire cause penali, a
 emettere decreti d’accusa e a prendere decisioni in un procedimento connesso a una causa penale.
@@ -1178,11 +1210,6 @@ l’Ufficio federale di polizia, a Berna;
 –
 
 i comandi cantonali di polizia.
-21
-
-0.351.12
-
-Assistenza giudiziaria
 
 Le domande presentate alla Svizzera secondo l’articolo 17 paragrafi 1 e 2 devono
 essere indirizzate:
@@ -1228,9 +1255,21 @@ La Svizzera esige che i dati personali da essa trasmessi a un’altra Parte allo
 cui all’articolo 26 paragrafo 1 lettere a e b, possono essere utilizzati senza il consenso della persona interessata soltanto con l’accordo dell’Ufficio federale di giustizia,
 ai fini di una procedura per la quale la Svizzera avrebbe potuto, secondo la Convenzione o il Protocollo, rifiutare o limitare la trasmissione o l’utilizzazione di dati
 personali.
+22
+
+Assistenza giudiziaria in materia penale. Secondo Prot. add.
+
+0.351.12
+
 Art. 27 (Autorità amministrative)
 La Svizzera dichiara che sono considerate autorità amministrative svizzere ai sensi
 dell’articolo 1 paragrafo 3 della Convenzione i servizi amministrativi della Confederazione e dei Cantoni i quali, in virtù del diritto federale o cantonale, possono perseguire reati e, conclusa l’inchiesta, chiedere l’apertura di una procedura giudiziaria
 che può sfociare in una condanna penale.
 
-22
+23
+
+0.351.12
+
+24
+
+Assistenza giudiziaria
