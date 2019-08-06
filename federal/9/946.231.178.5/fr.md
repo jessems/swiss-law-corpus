@@ -4,15 +4,15 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordonnance du 28 mars 2018 instituant des mesures à l'encontre du Venezuela"
 lang: "fr"
-version: "2018-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20181116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20181116-fr-pdf-a.pdf"
+version: "2019-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20190807/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20190807-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.178.5
 Ordonnance
 instituant des mesures à l’encontre du Venezuela
-du 28 mars 2018 (Etat le 16 novembre 2018)
+du 28 mars 2018 (Etat le 7 août 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -29,13 +29,11 @@ a.
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les dettes et reconnaissances de dette, les titres et titres
-de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les
-connaissements, les contrats d’assurance, les documents de titrisation de
-parts à des fonds ou à d’autres ressources financières et tout autre instrument
-de financement des exportations;
+de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou
+autres revenus ou plus-values engendrés par des biens en capital; les crédits,
+les droits à des compensations, les cautions, les garanties d’exécution de
+contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
+fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 
 b.
 
@@ -331,11 +329,9 @@ par les sanctions financières
 
 6
 
-La présente annexe n’est publiée ni au RO ni au RS (RO 2018 2571 4005). Le texte de
-l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
-Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
-économique > Relations économiques > Contrôles à l’exportation et sanction >
-Sanctions/Embargos > Sanctions de la Suisse
+La présente annexe n’est pas publiée au RO (RO 2018 2571 4005, 2019 2473). Le texte
+de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
+Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
 
 Mesures à l’encontre du Venezuela. O
 
