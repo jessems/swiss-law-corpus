@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Deuxième Protocole additionnel du 8 novembre 2001 à la Convention européenne d'entraide judiciaire en matière pénale"
 lang: "fr"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20160721-fr-pdf-a.pdf"
+version: "2019-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20190807/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20190807-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,12 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 4 octobre 2004
 Entré en vigueur pour la Suisse le 1er février 2005
 
-(Etat le 21 juillet 2016)
+(Etat le 7 août 2019)
 
-Les Etats membres du Conseil de l’Europe,
+Les États membres du Conseil de l’Europe,
 signataires du présent Protocole,
 étant donné leurs engagements en vertu du Statut du Conseil de l’Europe2;
-désireux de contribuer davantage à protéger les droits de l’homme, à défendre l’Etat
+désireux de contribuer davantage à protéger les droits de l’homme, à défendre l’État
 de droit et à soutenir le tissu démocratique de la société;
 considérant qu’il est souhaitable à cet effet de renforcer leur capacité individuelle et
 collective à réagir à la criminalité;
@@ -47,8 +47,7 @@ Champ d’application
 L’art. 1 de la Convention est remplacé par les dispositions suivantes:
 «1. Les Parties s’engagent à s’accorder mutuellement, selon les dispositions de la
 présente Convention et dans les meilleurs délais, l’entraide judiciaire la plus large
-possible dans toute procédure visant des infractions dont la répression est, au
-RO 2005 333; FF 2003 2873
+possible dans toute procédure visant des infractions dont la répression est, au moRO 2005 333; FF 2003 2873
 1
 RO 2005 331
 2
@@ -68,7 +67,7 @@ RS 0.235.1
 
 Entraide judiciaire
 
-moment où l’entraide est demandée, de la compétence des autorités judiciaires de la
+ment où l’entraide est demandée, de la compétence des autorités judiciaires de la
 Partie requérante.
 2. La présente Convention ne s’applique ni à l’exécution des décisions d’arrestation
 et des condamnations ni aux infractions militaires qui ne constituent pas des infractions de droit commun.
@@ -107,7 +106,7 @@ Le transfèrement pourra être refusé:
 (d) si d’autres considérations impérieuses s’opposent à son transfèrement sur le
 territoire de la Partie requérante.
 2. Sous réserve des dispositions de l’art. 2 de la présente Convention, dans un cas
-prévu au par. 1, le transit de la personne détenue par un territoire d’un Etat tiers sera
+prévu au par. 1, le transit de la personne détenue par un territoire d’un État tiers sera
 accordé sur demande, accompagnée de tous les documents utiles, adressée par le
 Ministère de la Justice de la Partie requérante au Ministère de la Justice de la Partie
 
@@ -147,7 +146,7 @@ ce service. Les demandes prévues au par. 2 de l’art. 13 de la présente Conve
 seront adressées par le Ministère de la Justice de la Partie requérante au Ministère de
 la Justice de la Partie requise.
 6. Les demandes de copie des sentences et mesures visées à l’art. 4 du Protocole
-additionnel à la Convention peuvent être adressées directement aux autorités compétentes. Tout Etat contractant pourra, à tout moment, par déclaration adressée au
+additionnel à la Convention peuvent être adressées directement aux autorités compétentes. Tout État contractant pourra, à tout moment, par déclaration adressée au
 Secrétaire Général du Conseil de l’Europe, indiquer les autorités qu’il considérera
 compétentes aux fins du présent paragraphe.
 7. En cas d’urgence et lorsque la transmission directe est admise par la présente
@@ -170,7 +169,7 @@ communiquée en même temps à son Ministère de la Justice;
 présente Convention ou de ses Protocoles, peuvent être faites par voie de moyens
 électroniques de communication, ou par tout autre moyen de télécommunication, à
 condition que la Partie requérante soit prête à produire à tout moment, sur demande,
-une trace écrite de l’expédition ainsi que l’original. Cependant, tout Etat contractant
+une trace écrite de l’expédition ainsi que l’original. Cependant, tout État contractant
 peut, à tout moment, par déclaration adressée au Secrétaire Général du Conseil de
 l’Europe, indiquer les conditions dans lesquelles il est prêt à accepter et à mettre en
 exécution des demandes reçues par voie électronique ou tout autre moyen de télécommunication.
@@ -191,8 +190,7 @@ application des art. 13 ou 14 du Deuxième Protocole additionnel à la présente
 liés à la mise à disposition de la liaison vidéo ou téléphonique dans la Partie requise,
 la rémunération des interprètes qu’elle fournit et les indemnités versées aux témoins
 ainsi que leurs frais de déplacement dans la Partie requise sont remboursés par la
-Partie requérante à la Partie requise, à moins que les Parties n’en conviennent
-autrement.
+Partie requérante à la Partie requise, à moins que les Parties n’en conviennent autrement.
 3. Les Parties se consultent en vue de déterminer les conditions de paiement des
 frais susceptibles d’être réclamés en vertu des dispositions du par. 1, let. c, du présent article.
 
@@ -209,7 +207,7 @@ Art. 6
 Autorités judiciaires
 
 L’art. 24 de la Convention est remplacé par les dispositions suivantes:
-«Tout Etat, au moment de la signature ou au moment du dépôt de son instrument de
+«Tout État, au moment de la signature ou au moment du dépôt de son instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, par déclaration adressée au
 Secrétaire Général du Conseil de l’Europe, indiquera quelles autorités il considérera
 comme des autorités judiciaires aux fins de la présente Convention. Par la suite il
@@ -264,18 +262,15 @@ selon les formes prévues par sa législation.
 5. Les règles suivantes s’appliquent à l’audition par vidéoconférence:
 (a) l’audition a lieu en présence d’une autorité judiciaire de la Partie requise,
 assistée au besoin d’un interprète; cette autorité est aussi responsable de
-l’identification de la personne entendue et du respect des principes fondamentaux du droit de la Partie requise. Si l’autorité judiciaire de la Partie
-requise estime que les principes fondamentaux du droit de la Partie requise
-ne sont pas respectés pendant l’audition, elle prend immédiatement les
-mesures nécessaires pour veiller à ce que l’audition se poursuive conformément auxdits principes;
+l’identification de la personne entendue et du respect des principes fondamentaux du droit de la Partie requise. Si l’autorité judiciaire de la Partie requise estime que les principes fondamentaux du droit de la Partie requise ne
+sont pas respectés pendant l’audition, elle prend immédiatement les mesures
+nécessaires pour veiller à ce que l’audition se poursuive conformément auxdits principes;
 (b) les autorités compétentes des Parties requérante et requise conviennent, le
 cas échéant, des mesures relatives à la protection de la personne à entendre;
-(c) l’audition est effectuée directement par l’autorité judiciaire de la Partie
-requérante, ou sous sa direction, conformément à son droit interne;
+(c) l’audition est effectuée directement par l’autorité judiciaire de la Partie requérante, ou sous sa direction, conformément à son droit interne;
 (d) à la demande de la Partie requérante ou de la personne à entendre, la Partie
 requise veille à ce que cette personne soit, au besoin, assistée d’un interprète;
-(e) la personne à entendre peut invoquer le droit de ne pas témoigner qui lui
-serait reconnu par la loi soit de la Partie requise soit de la Partie requérante.
+(e) la personne à entendre peut invoquer le droit de ne pas témoigner qui lui serait reconnu par la loi soit de la Partie requise soit de la Partie requérante.
 6. Sans préjudice de toutes les mesures convenues en ce qui concerne la protection
 des personnes, l’autorité judiciaire de la Partie requise établit, à l’issue de l’audition,
 un procès-verbal indiquant la date et le lieu de l’audition, l’identité de la personne
@@ -300,7 +295,7 @@ et la manière dont elle se déroule doivent faire l’objet d’un accord entre
 concernées et être conformes à leur droit national et aux instruments internationaux
 en la matière. Les auditions auxquelles participe la personne poursuivie pénalement
 ou le suspect ne peuvent avoir lieu que s’ils y consentent.
-9. Tout Etat contractant peut, à tout moment, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer qu’il n’entend pas se prévaloir de la
+9. Tout État contractant peut, à tout moment, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer qu’il n’entend pas se prévaloir de la
 faculté, prévue au par. 8 du présent article, d’appliquer également les dispositions du
 présent article aux auditions par vidéoconférence auxquelles participe la personne
 poursuivie pénalement ou le suspect.
@@ -325,7 +320,7 @@ Parties concernées. Lorsqu’elle accepte ces modalités, la Partie requise s�
 (a) à notifier au témoin ou à l’expert concerné l’heure et le lieu de l’audition;
 (b) à veiller à l’identification du témoin ou de l’expert;
 (c) à vérifier que le témoin ou l’expert accepte l’audition par conférence téléphonique.
-6. L’Etat requis peut donner son consentement sous réserve de l’application, en tout
+6. L’État requis peut donner son consentement sous réserve de l’application, en tout
 ou en partie, des dispositions pertinentes de l’art. 9, par. 5 et 7.
 Art. 11
 
@@ -344,7 +339,7 @@ Entraide judiciaire
 des procédures, ou lorsque ces informations pourraient aboutir à une demande formulée par cette Partie en vertu de la Convention ou de ses Protocoles.
 2. La Partie qui fournit l’information peut, conformément à son droit national, soumettre à certaines conditions son utilisation par la Partie destinataire.
 3. La Partie destinataire est tenue de respecter ces conditions.
-4. Toutefois, tout Etat contractant peut, à tout moment, par une déclaration adressée
+4. Toutefois, tout État contractant peut, à tout moment, par une déclaration adressée
 au Secrétaire Général du Conseil de l’Europe, déclarer qu’il se réserve le droit de ne
 pas se soumettre aux conditions imposées en vertu des dispositions du par. 2 du présent article par la Partie qui fournit l’information, à moins qu’il ne soit avisé au préalable de la nature de l’information à fournir et qu’il accepte que cette dernière lui
 soit transmise.
@@ -363,8 +358,7 @@ affectés.
 3. Au cas où la Partie requise renonce au renvoi des objets avant leur remise à la
 Partie requérante, elle ne fait valoir aucun droit de gage ni aucun autre droit de
 recours découlant de la législation fiscale ou douanière sur ces objets.
-4. Une renonciation conformément au par. 2 n’affecte pas le droit de la Partie
-requise de percevoir auprès du propriétaire légitime des taxes ou droits de douane.
+4. Une renonciation conformément au par. 2 n’affecte pas le droit de la Partie requise de percevoir auprès du propriétaire légitime des taxes ou droits de douane.
 Art. 13
 
 Transfèrement temporaire de personnes détenues, sur le territoire de
@@ -390,7 +384,7 @@ Entraide judiciaire en matière pénale. 2e Prot. add.
 de la détention que doit ou devra subir la personne concernée sur le territoire de la
 Partie requérante.
 6. L’art. 11, par. 2, et l’art. 12 de la Convention s’appliquent par analogie.
-7. Tout Etat contractant peut, à tout moment, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer que, pour la réalisation de l’accord
+7. Tout État contractant peut, à tout moment, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer que, pour la réalisation de l’accord
 visé au par. 1 du présent article, le consentement visé au par. 3 du présent article sera
 exigé, ou qu’il le sera dans certaines conditions précisées dans la déclaration.
 Art. 14
@@ -411,9 +405,7 @@ en vertu de l’art. 7 de la Convention ou de l’art. 3 de son Protocole additi
 langue, ou les langues, dans laquelle, ou dans lesquelles, ils ont été produits.
 3. Nonobstant les dispositions de l’art. 16 de la Convention, si l’autorité qui est à
 l’origine des documents sait, ou a des raisons de considérer, que le destinataire ne
-connaît qu’une autre langue, les documents, ou au moins les passages les plus
-importants de ceux-ci, doivent être accompagnés d’une traduction dans cette autre
-langue.
+connaît qu’une autre langue, les documents, ou au moins les passages les plus importants de ceux-ci, doivent être accompagnés d’une traduction dans cette autre langue.
 4. Nonobstant les dispositions de l’art. 16 de la Convention, les actes de procédure
 et les décisions judiciaires doivent être accompagnés, à l’intention des autorités de la
 Partie requise, d’un court sommaire de leur contenu traduit dans la langue, ou l’une
@@ -456,8 +448,7 @@ par. 6, dans les conditions ci-après:
 (a) le franchissement de la frontière sera communiqué immédiatement durant
 l’observation à l’autorité de la Partie désignée au par. 4, sur le territoire de
 laquelle l’observation continue;
-(b) une demande d’entraide judiciaire présentée conformément au par. 1 et
-exposant les motifs justifiant le franchissement de la frontière, sans autorisation préalable, sera transmise sans délai.
+(b) une demande d’entraide judiciaire présentée conformément au par. 1 et exposant les motifs justifiant le franchissement de la frontière, sans autorisation préalable, sera transmise sans délai.
 L’observation sera arrêtée dès que la Partie sur le territoire de laquelle elle a lieu le
 demande, suite à la communication visée au point (a), ou à la demande visée au
 point (b), ou si l’autorisation n’est pas obtenue cinq heures après le franchissement
@@ -479,12 +470,10 @@ Entraide judiciaire en matière pénale. 2e Prot. add.
 (d) Les agents observateurs peuvent emporter leur arme de service pendant
 l’observation, sauf décision contraire expresse de la Partie requise; son utilisation est interdite sauf en cas de légitime défense.
 (e) L’entrée dans les domiciles et les lieux non accessibles au public est interdite.
-(f) Les agents observateurs ne peuvent ni interpeller ni arrêter la personne
-observée.
+(f) Les agents observateurs ne peuvent ni interpeller ni arrêter la personne observée.
 (g) Toute opération fera l’objet d’un rapport aux autorités de la Partie sur le territoire de laquelle elle est intervenue; la comparution personnelle des agents
 observateurs peut être requise.
-(h) Les autorités de la Partie dont les agents observateurs sont originaires apportent, lorsqu’il est demandé par les autorités de la Partie sur le territoire de
-laquelle l’observation a eu lieu, leur concours à l’enquête consécutive à
+(h) Les autorités de la Partie dont les agents observateurs sont originaires apportent, lorsqu’il est demandé par les autorités de la Partie sur le territoire de laquelle l’observation a eu lieu, leur concours à l’enquête consécutive à
 l’opération à laquelle ils ont participé, y compris aux procédures judiciaires.
 4. Toute Partie, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par déclaration
 adressée au Secrétaire Général du Conseil de l’Europe, indiquera, d’une part, quels
@@ -595,7 +584,7 @@ suite, toute Partie peut, à tout moment et de la même manière, changer les te
 sa déclaration.
 Art. 20
 
-Equipes communes d’enquête
+Équipes communes d’enquête
 
 1. Les autorités compétentes de deux Parties au moins peuvent, d’un commun
 accord, créer une équipe commune d’enquête, avec un objectif précis et pour une
@@ -623,8 +612,7 @@ des propositions relatives à la composition de l’équipe.
 dans les conditions générales suivantes:
 (a) le responsable de l’équipe est un représentant de l’autorité compétente – participant aux enquêtes pénales – de la Partie sur le territoire de laquelle
 l’équipe intervient. Le responsable de l’équipe agit dans les limites des compétences qui sont les siennes au regard du droit national;
-(b) l’équipe mène ses opérations conformément au droit de la Partie sur le territoire de laquelle elle intervient. Les membres de l’équipe et les membres
-détachés de l’équipe exécutent leurs tâches sous la responsabilité de la personne visée au point (a), en tenant compte des conditions fixées par leurs
+(b) l’équipe mène ses opérations conformément au droit de la Partie sur le territoire de laquelle elle intervient. Les membres de l’équipe et les membres détachés de l’équipe exécutent leurs tâches sous la responsabilité de la personne visée au point (a), en tenant compte des conditions fixées par leurs
 propres autorités dans l’accord relatif à la création de l’équipe;
 (c) la Partie sur le territoire de laquelle l’équipe intervient crée les conditions
 organisationnelles nécessaires pour lui permettre de le faire.
@@ -651,8 +639,8 @@ Entraide judiciaire
 mesures. Ces mesures sont considérées dans la Partie en question selon les conditions qui s’appliqueraient si elles étaient demandées dans le cadre d’une enquête
 nationale.
 8. Lorsque l’équipe commune d’enquête a besoin de l’aide d’une Partie autre que
-celles qui l’ont créée, ou d’un Etat tiers, la demande d’entraide peut être adressée par
-les autorités compétentes de l’Etat d’intervention à leurs homologues de l’autre Etat
+celles qui l’ont créée, ou d’un État tiers, la demande d’entraide peut être adressée par
+les autorités compétentes de l’État d’intervention à leurs homologues de l’autre État
 concerné, conformément aux instruments ou arrangements pertinents.
 9. Un membre détaché auprès de l’équipe commune d’enquête peut, conformément
 à son droit national et dans les limites de ses compétences, fournir à l’équipe des
@@ -667,8 +655,7 @@ Parties concernées, peuvent être utilisées aux fins suivantes:
 réserve du consentement préalable de la Partie où l’information a été obtenue. Le consentement ne peut être refusé que dans les cas où une telle utilisation représenterait un danger pour les enquêtes pénales menées dans la
 Partie concernée, ou pour lesquels cette Partie pourrait refuser l’entraide;
 (c) pour prévenir un danger immédiat et sérieux pour la sécurité publique et
-sans préjudice des dispositions du point (b) si, par la suite, une enquête
-pénale est ouverte;
+sans préjudice des dispositions du point (b) si, par la suite, une enquête pénale est ouverte;
 (d) à d’autres fins, pour autant que cela ait été convenu par les Parties qui ont
 créé l’équipe.
 11. Les dispositions du présent article ne portent pas atteinte à d’autres dispositions
@@ -720,7 +707,7 @@ Art. 24
 
 Mesures provisoires
 
-1. A la demande de la Partie requérante, la Partie requise, en conformité avec sa loi
+1. À la demande de la Partie requérante, la Partie requise, en conformité avec sa loi
 nationale, peut ordonner des mesures provisoires en vue de préserver des moyens de
 preuve, de maintenir une situation existante, ou de protéger des intérêts juridiques
 menacés.
@@ -808,31 +795,29 @@ Art. 30
 
 Signature et entrée en vigueur
 
-1. Le présent Protocole est ouvert à la signature des Etats membres du Conseil de
-l’Europe qui sont Parties à la Convention ou qui l’ont signée. Il est soumis à ratification, acceptation ou approbation. Un signataire ne peut ratifier, accepter ou
-approuver le présent Protocole sans avoir antérieurement ou simultanément ratifié,
-accepté ou approuvé la Convention. Les instruments de ratification, d’acceptation ou
+1. Le présent Protocole est ouvert à la signature des États membres du Conseil de
+l’Europe qui sont Parties à la Convention ou qui l’ont signée. Il est soumis à ratification, acceptation ou approbation. Un signataire ne peut ratifier, accepter ou approuver le présent Protocole sans avoir antérieurement ou simultanément ratifié, accepté ou approuvé la Convention. Les instruments de ratification, d’acceptation ou
 d’approbation sont à déposer près le Secrétaire Général du Conseil de l’Europe.
 2. Le présent Protocole entrera en vigueur le premier jour du mois suivant l’expiration d’une période de trois mois après le dépôt du troisième instrument de ratification, d’acceptation ou d’approbation.
-3. Pour tout Etat signataire qui déposera ultérieurement son instrument de ratification, d’acceptation ou d’approbation, le Protocole entrera en vigueur le premier jour
+3. Pour tout État signataire qui déposera ultérieurement son instrument de ratification, d’acceptation ou d’approbation, le Protocole entrera en vigueur le premier jour
 du mois qui suit l’expiration d’une période de trois mois après la date de dépôt.
 Art. 31
 
 Adhésion
 
-1. Tout Etat non membre ayant adhéré à la Convention pourra adhérer au présent
+1. Tout État non membre ayant adhéré à la Convention pourra adhérer au présent
 Protocole après l’entrée en vigueur de celui-ci.
 2. Une telle adhésion se fera par le dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
-3. Pour tout Etat adhérent, le Protocole entrera en vigueur le premier jour du mois
+3. Pour tout État adhérent, le Protocole entrera en vigueur le premier jour du mois
 qui suit l’expiration d’une période de trois mois après la date de dépôt de l’instrument d’adhésion.
 Art. 32
 
 Application territoriale
 
-1. Tout Etat pourra, lorsqu’il signera le présent Protocole ou déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, spécifier le ou les
+1. Tout État pourra, lorsqu’il signera le présent Protocole ou déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, spécifier le ou les
 territoires au(x)quel(s) s’appliquera ledit Protocole.
-2. Tout Etat pourra, à n’importe quelle date ultérieure, par déclaration adressée au
-Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire spécifié dans cette déclaration. A l’égard dudit territoire, le
+2. Tout État pourra, à n’importe quelle date ultérieure, par déclaration adressée au
+Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire spécifié dans cette déclaration. À l’égard dudit territoire, le
 Protocole entrera en vigueur le premier jour du mois suivant l’expiration d’une
 période de trois mois après la date de réception de la déclaration par le Secrétaire
 Général.
@@ -854,9 +839,9 @@ Réserves
 1. Toute réserve formulée par une Partie à l’égard d’une disposition de la Convention ou de son Protocole s’applique également au présent Protocole, à moins que
 cette Partie n’exprime l’intention contraire au moment de la signature ou au moment
 du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion. Il en est de même pour toute déclaration faite à l’égard ou en vertu d’une disposition de la Convention ou de son Protocole.
-2. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer se prévaloir du droit de ne pas accepter, en tout ou en partie, un ou plusieurs des art. 16 à 20.
+2. Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer se prévaloir du droit de ne pas accepter, en tout ou en partie, un ou plusieurs des art. 16 à 20.
 Aucune autre réserve n’est admise.
-3. Tout Etat peut retirer tout ou partie des réserves qu’il a faites conformément aux
+3. Tout État peut retirer tout ou partie des réserves qu’il a faites conformément aux
 paragraphes précédents, en adressant à cet effet au Secrétaire Général du Conseil de
 l’Europe une déclaration prenant effet à la date de sa réception.
 4. La Partie qui a formulé une réserve au sujet d’un des articles mentionnés au
@@ -877,8 +862,8 @@ Art. 35
 
 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifie aux Etats membres du Conseil
-de l’Europe et à tout Etat ayant adhéré au présent Protocole:
+Le Secrétaire Général du Conseil de l’Europe notifie aux États membres du Conseil
+de l’Europe et à tout État ayant adhéré au présent Protocole:
 (a) toute signature;
 (b) le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion;
@@ -894,8 +879,8 @@ Entraide judiciaire en matière pénale. 2e Prot. add.
 au présent Protocole.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
 Fait à Strasbourg, le 8 novembre 2001, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
-Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe
-ainsi qu’à tout Etat non membre ayant adhéré à la Convention.
+Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe
+ainsi qu’à tout État non membre ayant adhéré à la Convention.
 (Suivent les signatures)
 
 19
@@ -904,8 +889,8 @@ ainsi qu’à tout Etat non membre ayant adhéré à la Convention.
 
 Entraide judiciaire
 
-Champ d’application le 21 juillet 20167
-Etats parties
+Champ d’application le 7 août 20197
+États parties
 
 Ratification
 Adhésion (A)
@@ -913,6 +898,7 @@ Adhésion (A)
 Albanie
 Allemagne*
 Arménie*
+Autriche*
 Belgique*
 Bosnie et Herzégovine*
 Bulgarie*
@@ -920,14 +906,17 @@ Chili*
 Chypre*
 Croatie*
 Danemark*
+Espagne*
 Estonie*
+Finlande*
 France*
 Géorgie*
+Hongrie
 Irlande*
 Israël*
 Lettonie*
 Lituanie*
-Macédoine*
+Macédoine du Nord*
 Malte*
 Moldova*
 Monténégro*
@@ -943,11 +932,13 @@ Slovaquie*
 Slovénie*
 Suède*
 Suisse*
+Turquie*
 Ukraine*
 
 20 juin
 20 février
 8 décembre
+10 novembre
 9 mars
 7 novembre
 11 mai
@@ -955,9 +946,12 @@ Ukraine*
 12 février
 28 mars
 15 janvier
+26 mars
 9 septembre
+16 avril
 6 février
 10 janvier
+9 janvier
 26 juillet
 20 mars
 30 mars
@@ -978,13 +972,19 @@ Ukraine*
 26 mars
 20 janvier
 4 octobre
+11 juillet
 14 septembre
+
+7
+
+20
 
 Entrée en vigueur
 
 2002
 2015
 2010
+2017
 2009
 2007
 2004
@@ -992,9 +992,12 @@ Entrée en vigueur
 2015
 2007
 2003
+2018
 2004
+2014
 2012
 2014
+2018
 2011
 2006 A
 2004
@@ -1015,11 +1018,13 @@ Entrée en vigueur
 2013
 2014
 2004
+2016
 2011
 
 1er février
 1er juin
 1er avril
+1er mars
 1er juillet
 1er mars
 1er septembre
@@ -1027,8 +1032,11 @@ Entrée en vigueur
 1er juin
 1er juillet
 1er février
+1er juillet
 1er janvier
+1er août
 1er juin
+1er mai
 1er mai
 1er novembre
 1er juillet
@@ -1050,11 +1058,13 @@ Entrée en vigueur
 1er juillet
 1er mai
 1er février
+1er novembre
 1er janvier
 
 2004
 2015
 2011
+2018
 2009
 2008
 2004
@@ -1062,9 +1072,12 @@ Entrée en vigueur
 2015
 2007
 2004
+2018
 2005
+2014
 2012
 2014
+2018
 2011
 2006
 2004
@@ -1085,24 +1098,35 @@ Entrée en vigueur
 2013
 2014
 2005
+2016
 2012
 
-* Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-7
-
-20
-
-RO 2005 333 1821, 2007 1377, 2010 3119, 2013 1319, 2016 2855.
+RO 2005 333 1821, 2007 1377, 2010 3119, 2013 1319, 2016 2855, 2019 2579.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Entraide judiciaire en matière pénale. 2e Prot. add.
 
+États parties
+
+Ratification
+Adhésion (A)
+
 0.351.12
+
+Entrée en vigueur
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du
+Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou
+obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+21
+
+0.351.12
+
+Entraide judiciaire
 
 Réserves et déclarations
 Suisse
@@ -1112,7 +1136,7 @@ et police, à Berne, est l’autorité centrale compétente, au sens de l’art.
 Convention), pour adresser et recevoir:
 –
 
-les demandes d’entraide judiciaire, sauf si la demande est présentée directement à l’autorité compétente de l’Etat requis selon l’art. 4, par. 1, 3 et 4;
+les demandes d’entraide judiciaire, sauf si la demande est présentée directement à l’autorité compétente de l’État requis selon l’art. 4, par. 1, 3 et 4;
 
 –
 
@@ -1123,7 +1147,7 @@ l’art. 4, par. 2;
 
 les demandes d’extraits du casier judiciaire, selon l’art. 4, par. 5.
 
-Lorsqu’en cas d’urgence, une demande d’entraide judiciaire est présentée directement à l’autorité compétente de l’Etat requis, une copie de la demande et de la
+Lorsqu’en cas d’urgence, une demande d’entraide judiciaire est présentée directement à l’autorité compétente de l’État requis, une copie de la demande et de la
 réponse doit être communiquée à l’Office fédéral de la justice.
 Pour obtenir les coordonnées de l’Office fédéral de la justice et pour déterminer
 l’autorité judiciaire suisse compétente à raison du lieu à laquelle les demandes
@@ -1160,6 +1184,9 @@ http://www.rhf.admin.ch/etc/medialib/data/rhf.Par.0003.File.tmp/direktverkehr-f.
 Art. 17, par. 4 (Observation transfrontalière)
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les
 demandes au titre de l’art. 17:
+
+22
+
 –
 
 l’Office fédéral de la police, à Berne;
@@ -1168,17 +1195,15 @@ l’Office fédéral de la police, à Berne;
 
 les commandements de la police des cantons.
 
-21
+Entraide judiciaire en matière pénale. 2e Prot. add.
 
 0.351.12
-
-Entraide judiciaire
 
 Les demandes présentées à la Suisse au titre de l’art. 17, par. 1 et 2, doivent être
 adressées:
 –
 
-aux autorités de poursuite pénale de la Confédération; ou
+aux autorités de poursuite pénale de la Confédération, ou
 
 –
 
@@ -1226,6 +1251,12 @@ infractions et qui sont habilités, lorsque l’enquête est terminée, à deman
 
 8
 
-22
-
 RO 2005 1821
+
+23
+
+0.351.12
+
+24
+
+Entraide judiciaire

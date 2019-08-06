@@ -4,35 +4,35 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Zweites Zusatzprotokoll vom 8. November 2001 zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20160721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20160721-de-pdf-a.pdf"
+version: "2019-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20190807/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20190807-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.351.12
 
-Übersetzung1
+Übersetzung
 
 Zweites Zusatzprotokoll
 zum Europäischen Übereinkommen
 über die Rechtshilfe in Strafsachen
 Abgeschlossen in Strassburg am 8. November 2001
-Von der Bundesversammlung genehmigt am 19. März 20042
+Von der Bundesversammlung genehmigt am 19. März 20041
 Ratifikationsurkunde von der Schweiz hinterlegt am 4. Oktober 2004
 Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 21. Juli 2016)
+(Stand am 7. August 2019)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Protokoll unterzeichnen,
-eingedenk ihrer Verpflichtungen aus der Satzung des Europarats3;
+eingedenk ihrer Verpflichtungen aus der Satzung des Europarats2;
 von dem Wunsch geleitet, weiter zum Schutz der Menschenrechte, zur Aufrechterhaltung der Rechtsstaatlichkeit und zur Unterstützung des demokratischen Gefüges
 der Gesellschaft beizutragen;
 in der Erwägung, dass es zu diesem Zweck wünschenswert ist, ihre individuelle und
 kollektive Fähigkeit, der Kriminalität zu begegnen, zu stärken;
-entschlossen, das am 20. April 19594 in Strassburg beschlossene Europäische Übereinkommen über die Rechtshilfe in Strafsachen (im Folgenden als «Übereinkommen» bezeichnet) sowie das am 17. März 19785 in Strassburg beschlossene Zusatzprotokoll hierzu in bestimmten Punkten zu verbessern und zu ergänzen;
-unter Berücksichtigung der am 4. November 19506 in Rom beschlossenen Konvention zum Schutz der Menschenrechte und Grundfreiheiten sowie des am 28. Januar
-19817 in Strassburg beschlossenen Übereinkommens zum Schutz des Menschen bei
+entschlossen, das am 20. April 19593 in Strassburg beschlossene Europäische Übereinkommen über die Rechtshilfe in Strafsachen (im Folgenden als «Übereinkommen» bezeichnet) sowie das am 17. März 19784 in Strassburg beschlossene Zusatzprotokoll hierzu in bestimmten Punkten zu verbessern und zu ergänzen;
+unter Berücksichtigung der am 4. November 19505 in Rom beschlossenen Konvention zum Schutz der Menschenrechte und Grundfreiheiten sowie des am 28. Januar
+19816 in Strassburg beschlossenen Übereinkommens zum Schutz des Menschen bei
 der automatischen Verarbeitung personenbezogener Daten,
 sind wie folgt übereingekommen:
 
@@ -43,20 +43,18 @@ Geltungsbereich
 
 Artikel 1 des Übereinkommens wird durch folgende Bestimmungen ersetzt:
 «1. Die Vertragsparteien verpflichten sich, einander in Übereinstimmung mit diesem Übereinkommen innerhalb kürzester Frist und so weit wie möglich Rechtshilfe
-AS 2005 333; BBl 2003 3267
+zu leisten in allen Verfahren hinsichtlich strafbarer Handlungen, zu deren VerfolAS 2005 333; BBl 2003 3267
 1
-Übersetzung des französischen Originaltexts.
-2
 AS 2005 331
-3
+2
 SR 0.192.030
-4
+3
 SR 0.351.1
-5
+4
 In der AS nicht veröffentlicht.
-6
+5
 SR 0.101
-7
+6
 SR 0.235.1
 
 1
@@ -65,7 +63,7 @@ SR 0.235.1
 
 Rechtshilfe
 
-zu leisten in allen Verfahren hinsichtlich strafbarer Handlungen, zu deren Verfolgung in dem Zeitpunkt, in dem um Rechtshilfe ersucht wird, die Justizbehörden der
+gung in dem Zeitpunkt, in dem um Rechtshilfe ersucht wird, die Justizbehörden der
 ersuchenden Vertragspartei zuständig sind.
 2. Dieses Übereinkommen findet keine Anwendung auf Verhaftungen, auf die
 Vollstreckung verurteilender Erkenntnisse sowie auf militärische strafbare Handlungen, die nicht nach gemeinem Recht strafbar sind.
@@ -102,7 +100,7 @@ Die Überstellung kann abgelehnt werden:
 
 2
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 0.351.12
 
@@ -151,7 +149,7 @@ folgenden Bedingungen zu unterwerfen:
 Behörde zu übermitteln;
 (b) ausser in dringenden Fällen sind Ersuchen der in der Erklärung bezeichneten
 zentralen Behörde zu übermitteln;
-(c) im Falle einer unmittelbaren Übermittlung wegen Dringlichkeit8 ist eine Abschrift gleichzeitig ihrem Justizministerium zu übermitteln;
+(c) im Falle einer unmittelbaren Übermittlung wegen Dringlichkeit7 ist eine Abschrift gleichzeitig ihrem Justizministerium zu übermitteln;
 (d) bestimmte oder alle Rechtshilfeersuchen sind ihr auf einem anderen als dem
 in diesem Artikel vorgesehenen Weg zu übermitteln.
 9. Rechtshilfeersuchen oder sonstige Mitteilungen nach diesem Übereinkommen
@@ -174,13 +172,13 @@ der Anwendung dieses Übereinkommens oder seiner Protokolle; hiervon ausgenommen
 Zusatzprotokolls zu diesem Übereinkommen oder Artikel 11 dieses Übereinkommens verursachte Kosten;
 (c) erhebliche oder aussergewöhnliche Kosten.
 
-8
+7
 
 4
 
 Deutschland: Eilbedürftigkeit
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 0.351.12
 
@@ -232,7 +230,7 @@ Art. 9
 
 Rechtshilfe
 
-Einvernahme9 per Videokonferenz
+Einvernahme8 per Videokonferenz
 
 1. Befindet sich eine Person im Hoheitsgebiet einer Vertragspartei und soll diese
 Person als Zeuge oder Sachverständiger von den Justizbehörden einer anderen
@@ -262,14 +260,14 @@ der ersuchenden Vertragspartei nach deren innerstaatlichen Rechtsvorschriften du
 Person sorgt die ersuchte Vertragspartei dafür, dass die einzuvernehmende
 Person bei Bedarf von einem Dolmetscher unterstützt wird;
 
-9
+8
 
 6
 
 Deutschland: Anstelle von «Einvernahme» bzw. «einvernehmen» wird «Vernehmung»
 bzw. «vernehmen» verwendet (gilt für den ganzen Text).
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 0.351.12
 
@@ -333,7 +331,7 @@ Art. 11
 Ohne Ersuchen übermittelte Informationen
 
 1. Unbeschadet ihrer eigenen Ermittlungen oder Verfahren können die zuständigen
-Behörden einer Vertragspartei ohne vorgängiges10 Ersuchen den zuständigen Behörden einer anderen Vertragspartei Informationen übermitteln, die sie im Rahmen ihrer
+Behörden einer Vertragspartei ohne vorgängiges9 Ersuchen den zuständigen Behörden einer anderen Vertragspartei Informationen übermitteln, die sie im Rahmen ihrer
 eigenen Ermittlungen gesammelt haben, wenn sie der Meinung sind, dass diese
 Informationen der empfangenden Vertragspartei helfen könnten, Ermittlungen oder
 Verfahren einzuleiten oder durchzuführen, oder wenn diese Informationen zu einem
@@ -356,13 +354,13 @@ rechtmässigen Eigentümer zur Verfügung stellen.
 2. Bei der Anwendung der Artikel 3 und 6 des Übereinkommens kann die ersuchte
 Vertragspartei auf die Rückgabe der Gegenstände verzichten, und zwar entweder vor
 oder nach deren Übergabe an die ersuchende Vertragspartei, wenn dadurch die
-10
+9
 
 8
 
 Deutschland: vorheriges (gilt für den ganzen Text)
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 0.351.12
 
@@ -457,7 +455,7 @@ Auf Verlangen ist die Observation den Beamten der Vertragspartei, in deren Hohei
 
 10
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 0.351.12
 
@@ -564,7 +562,7 @@ unerlaubter Verkehr mit giftigen und schädlichen Abfällen;
 
 –
 
-Menschenschmuggel11;
+Menschenschmuggel10;
 
 –
 
@@ -581,13 +579,13 @@ werden können.
 2. Die Entscheidung über die Durchführung kontrollierter Lieferungen wird in
 jedem Einzelfall von den zuständigen Behörden der ersuchten Vertragspartei unter
 Beachtung ihres innerstaatlichen Rechts getroffen.
-11
+10
 
 12
 
 Deutschland: Schleusung von Ausländern
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 0.351.12
 
@@ -675,7 +673,7 @@ Massgabe des Rechts der Vertragspartei, in deren Hoheitsgebiet der Einsatz der
 Gruppe erfolgt, vom Gruppenleiter mit der Durchführung bestimmter Ermittlungsmassnahmen betraut werden, sofern dies von den zuständigen Behörden der Einsatzvertragspartei und von der entsendenden Vertragspartei gebilligt worden ist.
 14
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 0.351.12
 
@@ -768,7 +766,7 @@ stattgeben.
 
 16
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 Art. 25
 
@@ -868,7 +866,7 @@ Protokoll beitreten, nachdem es in Kraft getreten ist.
 
 18
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
 0.351.12
 
@@ -941,9 +939,9 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 0.351.12
 
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
 
-Geltungsbereich am 21. Juli 201612
+Geltungsbereich am 7. August 201911
 Vertragsstaaten
 
 Ratifikation
@@ -959,6 +957,7 @@ Chile*
 Dänemark*
 Deutschland*
 Estland*
+Finnland*
 Frankreich*
 Georgien*
 Irland*
@@ -967,11 +966,12 @@ Kroatien*
 Lettland*
 Litauen*
 Malta*
-Mazedonien*
 Moldau*
 Montenegro*
 Niederlande*
+Nordmazedonien*
 Norwegen*
+Österreich*
 Polen*
 Portugal*
 Rumänien*
@@ -980,10 +980,11 @@ Schweiz*
 Serbien*
 Slowakei*
 Slowenien*
+Spanien*
 Tschechische Republik*
+Türkei*
 Ukraine*
-Vereinigtes Königreich*
-Zypern*
+Ungarn
 
 20. Juni
 2002
@@ -1000,6 +1001,8 @@ Zypern*
 20. Februar
 2015
 9. September 2004
+16. April
+2014
 6. Februar
 2012
 10. Januar
@@ -1016,13 +1019,14 @@ Zypern*
 2004
 12. April
 2012
-16. Dezember 2008
 8. August
 2013
 20. Oktober
 2008
 20. Dezember 2010
+16. Dezember 2008
 6. November 2012
+10. November 2017
 9. Oktober
 2003
 16. Januar
@@ -1038,13 +1042,15 @@ Zypern*
 2005
 26. März
 2013
+26. März
+2018
 1. März
 2006
+11. Juli
+2016
 14. September 2011
-30. Juni
-2010
-12. Februar
-2015
+9. Januar
+2018
 
 1. Februar
 2004
@@ -1062,6 +1068,8 @@ Zypern*
 2015
 1. Januar
 2005
+1. August
+2014
 1. Juni
 2012
 1. Mai
@@ -1077,15 +1085,17 @@ Zypern*
 2004
 1. August
 2012
-1. April
-2009
 1. Dezember 2013
 1. Februar
 2009
 1. April
 2011
+1. April
+2009
 1. März
 2013
+1. März
+2018
 1. Februar
 2004
 1. Mai
@@ -1103,23 +1113,18 @@ Zypern*
 1. Juli
 2013
 1. Juli
+2018
+1. Juli
 2006
+1. November 2016
 1. Januar
 2012
-1. Oktober
-2010
-1. Juni
-2015
+1. Mai
+2018
 
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
-Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+11
 
-12
-
-AS 2005 333, 2007 1377, 2010 3119, 2013 1319, 2016 2855.
+AS 2005 333, 2007 1377, 2010 3119, 2013 1319, 2016 2855, 2019 2579.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1128,6 +1133,33 @@ EDA (www.eda.admin.ch/vertraege).
 0.351.12
 
 Rechtshilfe
+
+Vertragsstaaten
+
+Ratifikation
+
+Vereinigtes Königreich*
+Zypern*
+
+30. Juni
+12. Februar
+
+Inkrafttreten
+
+2010
+2015
+
+1. Oktober
+1. Juni
+
+2010
+2015
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
+werden.
 
 Erklärungen
 Schweiz
@@ -1156,6 +1188,9 @@ Schweiz unter folgender Internetadresse abgerufen werden:
 http://www.elorge.admin.ch/
 Art. 6 (Justizbehörden)
 Die Schweiz erklärt, dass als schweizerische Justizbehörden im Sinne des Übereinkommens und des Protokolls gelten:
+
+22
+
 –
 
 die Gerichte, ihre Kammern oder Abteilungen,
@@ -1178,15 +1213,16 @@ die nach kantonalem oder eidgenössischem Recht mit der Instruktion von
 Straffällen betrauten, zur Ausstellung von Strafbefehlen ermächtigten oder
 Entscheide in Verfahren strafrechtlicher Angelegenheiten fällenden Behörden.
 
+Rechtshilfe in Strafsachen. Zweites Zusatzprot.
+
+0.351.12
+
 Das genaue Verzeichnis der schweizerischen Justizbehörden ist unter folgender
 Internetadresse abrufbar:
 http://www.rhf.admin.ch/etc/medialib/data/rhf.Par.0002.File.tmp/direktverkehrd.pdf
 Art. 17 Abs. 4 (Grenzüberschreitende Observation)
 Die Schweiz erklärt, dass für die Erledigung von Ersuchen nach Artikel 17 folgende
 Behörden zuständig sind:
-
-22
-
 –
 
 das Bundesamt für Polizei in Bern;
@@ -1194,10 +1230,6 @@ das Bundesamt für Polizei in Bern;
 –
 
 die Polizeikommandos der Kantone.
-
-Rechtshilfe in Strafsachen. Zweites Zusatzprotokoll
-
-0.351.12
 
 Ersuchen an die Schweiz nach Artikel 17 Absätze 1 und 2 sind zu richten:
 –
@@ -1239,6 +1271,13 @@ Die Schweiz verlangt, dass personenbezogene Daten, die sie einer Vertragspartei 
 die in Artikel 26 Absatz 1 Buchstaben a und b genannten Zwecke übermittelt, ohne
 Einwilligung der betroffenen Person nur nach Zustimmung des Bundesamtes für
 Justiz in einem Verfahren verwendet werden dürfen, für das die Schweiz die Übermittlung oder Verwendung der personenbezogenen Daten nach dem Übereinkommen oder dem Protokoll hätte verweigern oder einschränken können.
+
+23
+
+0.351.12
+
+Rechtshilfe
+
 Art. 27 (Verwaltungsbehörden)
 Die Schweiz erklärt, dass als schweizerische Verwaltungsbehörden nach Artikel 1
 Absatz 3 des Übereinkommens die Amtsstellen des Bundes und der Kantone gelten,
@@ -1246,10 +1285,4 @@ die nach kantonalem oder eidgenössischem Recht strafbare Handlungen verfolgen
 und nach Abschluss der Untersuchung die Eröffnung eines Gerichtsverfahrens
 beantragen können, das zu einer strafrechtlichen Verurteilung führen kann.
 
-23
-
-0.351.12
-
 24
-
-Rechtshilfe
