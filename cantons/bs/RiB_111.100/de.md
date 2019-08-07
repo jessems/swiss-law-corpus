@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde Riehen"
 lang: "de"
-version: "2013-03-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiB%20111.100/versions/2541/show_as_json"
+version: "2019-08-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiB%20111.100/versions/4695/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4894"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiB 111.100
 
 Gemeindeordnung der Bürgergemeinde Riehen[^1]
 
-Vom 10. Juni 1985 (Stand 24. März 2013)
+Vom 10. Juni 1985 (Stand 8. August 2019)
 
 Die Bürgerversammlung der Bürgergemeinde Riehen,
 
@@ -107,7 +107,7 @@ gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^2], erlässt für 
 - 5. Wahl der Mitglieder des Bürgerrates und des Präsidenten;
 - 6. \* Wahl der Revisionsstelle auf die Amtsdauer des Bürgerrates;
 - 7. \* …
-- 8. \* Erteilung des Bürgerrechts gemäss den §§ 18 und 19 des kantonalen Bürgerrechtsgesetzes vom 29. April 1992;
+- 8. \* …
 - 9. Genehmigung der vom Bürgerrat abgeschlossenen wichtigen Verträge;
 - 10. Beschlussfassung über die Aufnahme von Darlehen;
 - 11. \* Bewilligung von Ausgaben, soweit sie die Summe von CHF 25'000 übersteigen;
@@ -143,7 +143,7 @@ gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^2], erlässt für 
 - 2. Leitung und Geschäftsführung der Bürgergemeinde;
 - 3. Einberufung der Bürgerversammlung;
 - 4. Behandlung der Bürgerrechtsbegehren;
-- 5. \* Erteilung des Bürgerrechts gemäss den §§ 17, 22 und 23 des kantonalen Bürgerrechtsgesetzes vom 29. April 1992;
+- 5. \* Erteilung des Bürgerrechts;
 - 6. \* …
 - 7. \* Wahl von Delegierten in die der Bürgergemeinde zugeordneten Stiftungen und der gemäss § 3 Abs. 1 Ziff. 5 übertragenen Aufgaben;
 - 8. Einstellung des erforderlichen Personals und Festlegung der Anstellungsbedingungen;
@@ -190,13 +190,13 @@ gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^2], erlässt für 
 - 1. \* CHF 25'000 für die einzelne Ausgabe
 - 2. CHF 50'000 für Ankauf, Verkauf und Verpfändung von Grundstücken pro Objekt.
 
-###### § 24 \* Bürgerratskanzlei
+###### § 24 Bürgerratskanzlei \*
 
-<sup>1</sup> Die Schreiberin oder der Schreiber wird aus dem nach § 5 Stimmberechtigten vom Bürgerrat auf seine Amtsdauer gewählt.
+<sup>1</sup> Der Bürgerrat wählt jeweils auf seine Amtszeit eine Schreiberin oder einen Schreiber. Wählbar sind alle Bürgerinnen und Bürger sowie in Riehen stimmberechtigte Einwohnerinnen und Einwohner. \*
 
-<sup>2</sup> Ihr oder ihm obliegt die Führung der Protokolle der Bürgerversammlung und des Bürgerrates, die Besorgung der Kanzleigeschäfte der Bürgergemeinde sowie die Besorgung des Archivs der Bürgergemeinde.
+<sup>2</sup> Ihr oder ihm obliegt die Führung der Protokolle der Bürgerversammlung und des Bürgerrates, die Besorgung der Kanzleigeschäfte der Bürgergemeinde sowie die Besorgung des Archivs der Bürgergemeinde. \*
 
-<sup>3</sup> Durch Beschluss des Bürgerrates können der Bügerratskanzlei weitere Geschäfte übertragen werden.
+<sup>3</sup> Durch Beschluss des Bürgerrates können der Bürgerratskanzlei weitere Geschäfte übertragen werden. \*
 
 ## (III.)C. Revisionsstelle \*
 
@@ -236,7 +236,7 @@ gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^2], erlässt für 
 
 <sup>1</sup> Das Rechnungsjahr entspricht dem Kalenderjahr. Nach Ablauf des Rechnungsjahres ist die Jahresrechnung zu erstellen.
 
-<sup>2</sup> Nach der Prüfung durch den Bürgerrat und den Revisionsstelle ist die Jahresrechnung innerhalb von sechs Monaten nach Ablauf des Rechnungsjahres der Bürgerversammlung zur Genehmigung vorzulegen. \*
+<sup>2</sup> Nach der Prüfung durch den Bürgerrat und die Revisionsstelle ist die Jahresrechnung innerhalb von sechs Monaten nach Ablauf des Rechnungsjahres der Bürgerversammlung zur Genehmigung vorzulegen. \*
 
 # V. Schlussbestimmung
 
@@ -252,8 +252,6 @@ KB 09.11.1985
 |---|---|---|---|---|
 | 10.06.1985 | 01.01.1986 | Erlass | Erstfassung | KB 09.11.1985 |
 | 17.04.1989 | 21.06.1989 | § 5 | totalrevidiert | - |
-| 16.11.1992 | 01.01.1993 | § 11 Abs. 1, lit. 8. | geändert | - |
-| 16.11.1992 | 01.01.1993 | § 17 Abs. 1, lit. 5. | geändert | - |
 | 05.05.2008 | 05.04.2009 | § 2 | totalrevidiert | - |
 | 05.05.2008 | 05.04.2009 | § 3 Abs. 1, lit. 3. | aufgehoben | - |
 | 05.05.2008 | 05.04.2009 | § 4 Abs. 2 | eingefügt | - |
@@ -267,7 +265,8 @@ KB 09.11.1985
 | 05.05.2008 | 05.04.2009 | § 22 Abs. 1 | geändert | - |
 | 05.05.2008 | 05.04.2009 | § 22 Abs. 1, lit. 5. | aufgehoben | - |
 | 05.05.2008 | 05.04.2009 | § 23 Abs. 1, lit. 1. | geändert | - |
-| 05.05.2008 | 05.04.2009 | § 24 | totalrevidiert | - |
+| 05.05.2008 | 05.04.2009 | § 24 | Titel geändert | - |
+| 05.05.2008 | 05.04.2009 | § 24 Abs. 2 | geändert | - |
 | 05.05.2008 | 05.04.2009 | Titel (III.)C. | geändert | - |
 | 05.05.2008 | 05.04.2009 | § 25 | totalrevidiert | - |
 | 05.05.2008 | 05.04.2009 | § 26 | totalrevidiert | - |
@@ -275,7 +274,11 @@ KB 09.11.1985
 | 05.05.2008 | 05.04.2009 | § 28 | aufgehoben | - |
 | 03.05.2010 | 04.07.2010 | § 15 | totalrevidiert | - |
 | 07.05.2012 | 24.03.2013 | § 11 Abs. 1, lit. 11. | geändert | - |
-| 07.05.2012 | 24.03.2013 | § 31 Abs. 2 | geändert | - |
+| 29.04.2019 | 08.08.2019 | § 11 Abs. 1, lit. 8. | aufgehoben | KB 03.08.2019 |
+| 29.04.2019 | 08.08.2019 | § 17 Abs. 1, lit. 5. | geändert | KB 03.08.2019 |
+| 29.04.2019 | 08.08.2019 | § 24 Abs. 1 | geändert | KB 03.08.2019 |
+| 29.04.2019 | 08.08.2019 | § 24 Abs. 3 | geändert | KB 03.08.2019 |
+| 29.04.2019 | 08.08.2019 | § 31 Abs. 2 | geändert | KB 03.08.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -288,10 +291,10 @@ KB 09.11.1985
 | § 5 | 17.04.1989 | 21.06.1989 | totalrevidiert | - |
 | § 11 Abs. 1, lit. 6. | 05.05.2008 | 05.04.2009 | geändert | - |
 | § 11 Abs. 1, lit. 7. | 05.05.2008 | 05.04.2009 | aufgehoben | - |
-| § 11 Abs. 1, lit. 8. | 16.11.1992 | 01.01.1993 | geändert | - |
+| § 11 Abs. 1, lit. 8. | 29.04.2019 | 08.08.2019 | aufgehoben | KB 03.08.2019 |
 | § 11 Abs. 1, lit. 11. | 07.05.2012 | 24.03.2013 | geändert | - |
 | § 15 | 03.05.2010 | 04.07.2010 | totalrevidiert | - |
-| § 17 Abs. 1, lit. 5. | 16.11.1992 | 01.01.1993 | geändert | - |
+| § 17 Abs. 1, lit. 5. | 29.04.2019 | 08.08.2019 | geändert | KB 03.08.2019 |
 | § 17 Abs. 1, lit. 6. | 05.05.2008 | 05.04.2009 | aufgehoben | - |
 | § 17 Abs. 1, lit. 7. | 05.05.2008 | 05.04.2009 | geändert | - |
 | § 17 Abs. 1, lit. 9. | 05.05.2008 | 05.04.2009 | geändert | - |
@@ -300,13 +303,16 @@ KB 09.11.1985
 | § 22 Abs. 1 | 05.05.2008 | 05.04.2009 | geändert | - |
 | § 22 Abs. 1, lit. 5. | 05.05.2008 | 05.04.2009 | aufgehoben | - |
 | § 23 Abs. 1, lit. 1. | 05.05.2008 | 05.04.2009 | geändert | - |
-| § 24 | 05.05.2008 | 05.04.2009 | totalrevidiert | - |
+| § 24 | 05.05.2008 | 05.04.2009 | Titel geändert | - |
+| § 24 Abs. 1 | 29.04.2019 | 08.08.2019 | geändert | KB 03.08.2019 |
+| § 24 Abs. 2 | 05.05.2008 | 05.04.2009 | geändert | - |
+| § 24 Abs. 3 | 29.04.2019 | 08.08.2019 | geändert | KB 03.08.2019 |
 | Titel (III.)C. | 05.05.2008 | 05.04.2009 | geändert | - |
 | § 25 | 05.05.2008 | 05.04.2009 | totalrevidiert | - |
 | § 26 | 05.05.2008 | 05.04.2009 | totalrevidiert | - |
 | § 27 | 05.05.2008 | 05.04.2009 | aufgehoben | - |
 | § 28 | 05.05.2008 | 05.04.2009 | aufgehoben | - |
-| § 31 Abs. 2 | 07.05.2012 | 24.03.2013 | geändert | - |
+| § 31 Abs. 2 | 29.04.2019 | 08.08.2019 | geändert | KB 03.08.2019 |
 
 [^1]: Vom Regierungsrat genehmigt am 20. 8. 1985.
 [^2]: SG 170.100.
