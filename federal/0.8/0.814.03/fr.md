@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2018-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20181218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20181218-fr-pdf-a.pdf"
+version: "2019-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20190809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20190809-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 18 décembre 2018)
+(Etat le 9 août 2019)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -45,12 +45,13 @@ Convention de Bâle sur le contrôle des mouvements transfrontières de déchets
 son art. 11,
 
 RO 2004 2797; FF 2002 6751
-1
 RO 2004 2795
-2
 RS 0.916.21
-3
 RS 0.814.05
+
+1
+2
+3
 
 1
 
@@ -63,18 +64,18 @@ déclarant que toutes les Parties sont animées par un souci de précaution qui 
 reconnaissant que la présente Convention et d’autres accords internationaux dans le
 domaine du commerce et de l’environnement concourent au même objectif,
 réaffirmant que, conformément à la Charte des Nations Unies4 et aux principes
-du droit international, les Etats ont le droit souverain d’exploiter leurs propres ressources selon leurs politiques en matière d’environnement et de développement et le
+du droit international, les États ont le droit souverain d’exploiter leurs propres ressources selon leurs politiques en matière d’environnement et de développement et le
 devoir de veiller à ce que les activités menées dans les limites de leur juridiction ou
-sous leur contrôle ne causent pas de dommages à l’environnement d’autres Etats ou
+sous leur contrôle ne causent pas de dommages à l’environnement d’autres États ou
 de zones ne relevant d’aucune juridiction nationale,
 tenant compte de la situation et des besoins particuliers des pays en développement,
 notamment les moins avancés parmi eux, et des pays à économie en transition, en
 particulier de la nécessité de renforcer leurs moyens nationaux de gestion des substances chimiques, grâce notamment au transfert de technologie, à la fourniture d’une
 aide financière et technique et à la promotion de la coopération entre les Parties,
 tenant pleinement compte du Programme d’action pour le développement durable
-des petits Etats insulaires en développement, adopté à la Barbade le 6 mai 1994,
+des petits États insulaires en développement, adopté à la Barbade le 6 mai 1994,
 notant les capacités respectives des pays développés et en développement, ainsi que
-les responsabilités communes mais différenciées des Etats, telles qu’énoncées dans
+les responsabilités communes mais différenciées des États, telles qu’énoncées dans
 le Principe 7 de la Déclaration de Rio sur l’environnement et le développement,
 reconnaissant l’importante contribution que peuvent apporter le secteur privé et les
 organisations non gouvernementales en vue de la réduction, voire l’élimination, des
@@ -117,13 +118,13 @@ Définitions
 Aux fins de la présente Convention:
 a.
 
-«Partie» s’entend d’un Etat ou d’une organisation régionale d’intégration
+«Partie» s’entend d’un État ou d’une organisation régionale d’intégration
 économique ayant consenti à être lié par la présente Convention, et pour lequel la Convention est en vigueur;
 
 b.
 
-«Organisation régionale d’intégration économique» s’entend d’une organisation constituée par des Etats souverains d’une région donnée à laquelle ses
-Etats membres ont transféré leurs compétences sur les questions régies par la
+«Organisation régionale d’intégration économique» s’entend d’une organisation constituée par des États souverains d’une région donnée à laquelle ses
+États membres ont transféré leurs compétences sur les questions régies par la
 présente Convention, et qui a été dûment autorisée, conformément à ses procédures internes, à signer, ratifier, accepter ou approuver la Convention, ou à
 y adhérer;
 
@@ -179,8 +180,8 @@ i) en vue d’une élimination écologiquement rationnelle telle que prévue à
 l’al. d) du par. 1 de l’art. 6,
 ii) vers une Partie qui est autorisée à utiliser cette substance chimique en
 vertu de l’annexe A ou de l’annexe B, ou
-iii) vers un Etat non Partie à la présente Convention, sur certification annuelle à la Partie exportatrice. Cette certification doit préciser l’utilisation prévue de la substance chimique et comprendre une déclaration à
-l’effet que l’Etat d’importation s’engage, s’agissant de cette substance
+iii) vers un État non Partie à la présente Convention, sur certification annuelle à la Partie exportatrice. Cette certification doit préciser l’utilisation prévue de la substance chimique et comprendre une déclaration à
+l’effet que l’État d’importation s’engage, s’agissant de cette substance
 chimique, à:
 a. protéger la santé humaine et l’environnement en prenant les mesures nécessaires pour réduire au minimum ou prévenir les rejets,
 b. respecter les dispositions du par. 1 de l’art. 6,
@@ -197,15 +198,15 @@ ne bénéficie plus de dérogation spécifique concernant la production et l’u
 
 d.
 
-aux fins du présent paragraphe, l’expression «Etat non Partie à la présente
+aux fins du présent paragraphe, l’expression «État non Partie à la présente
 Convention» comprend, s’agissant d’une substance chimique donnée, tout
-Etat ou organisation régionale d’intégration économique qui n’a pas accepté
+État ou organisation régionale d’intégration économique qui n’a pas accepté
 d’être tenu par les dispositions de la Convention pour cette substance chimique.
 
 3 Chaque Partie qui applique un ou des régimes de réglementation et d’évaluation
-
 des nouveaux pesticides ou des nouvelles substances chimiques industrielles prend
 des mesures de réglementation visant à prévenir la production et l’utilisation de
+
 4
 
 0.814.03
@@ -216,7 +217,6 @@ nouveaux pesticides ou de nouvelles substances chimiques industrielles qui, comp
 tenu des critères énoncés au par. 1 de l’Annexe D, présentent les caractéristiques de
 polluants organiques persistants.
 4 Chaque Partie qui applique un ou des régimes de réglementation et d’évaluation
-
 des pesticides ou des substances chimiques industrielles prend, s’il y a lieu, en
 considération dans le cadre de ces régimes les critères énoncés au par. 1 de l’annexe
 D lorsqu’elle procède à une évaluation des pesticides ou des substances chimiques
@@ -225,7 +225,6 @@ industrielles en circulation.
 
 pas aux quantités d’une substance chimique destinées à être utilisées pour la recherche en laboratoire ou comme étalon de référence.
 6 Toute Partie bénéficiant d’une dérogation spécifique conformément à l’annexe A
-
 ou d’une dérogation spécifique ou dans un but acceptable conformément à
 l’annexe B prend des mesures appropriées pour faire en sorte que toute production
 ou utilisation au titre de ladite dérogation ou dans ce but est effectuée de manière à
@@ -234,6 +233,7 @@ l’environnement. Dans le cas d’utilisations au titre de dérogations ou dans
 acceptables donnant lieu à des rejets intentionnels dans l’environnement dans des
 conditions d’utilisation normale, ces rejets seront réduits au minimum nécessaire,
 compte tenu des normes et directives applicables.
+
 Art. 4
 
 Registre des dérogations spécifiques
@@ -259,17 +259,20 @@ c.
 
 une liste des dates d’expiration pour chaque dérogation spécifique enregistrée.
 
-3 Tout Etat qui devient Partie peut, moyennant notification écrite adressée au Secré-
+3 Tout État qui devient Partie peut, moyennant notification écrite adressée au Secré-
 
 tariat, faire enregistrer un ou plusieurs types de dérogations spécifiques prévues à
 l’annexe A ou à l’annexe B.
-4 A moins qu’une date antérieure ne soit indiquée dans le registre par une Partie, ou
+
+4 À moins qu’une date antérieure ne soit indiquée dans le registre par une Partie, ou
 
 qu’une prorogation ne soit accordée conformément au par. 7, toutes les dérogations
 spécifiques enregistrées expirent cinq ans après la date d’entrée en vigueur de la présente Convention en ce qui concerne une substance chimique donnée.
-5 A sa première réunion, la Conférence des Parties arrête un processus d’examen des
+
+5 À sa première réunion, la Conférence des Parties arrête un processus d’examen des
 
 inscriptions au registre.
+
 5
 
 0.814.03
@@ -281,14 +284,13 @@ Protection de l’équilibre écologique
 au Secrétariat un rapport attestant que l’enregistrement de cette dérogation reste nécessaire. Le Secrétariat distribue ce rapport à toutes les Parties. L’examen de la dérogation s’effectue sur la base de toutes les informations disponibles. La Conférence
 des Parties peut faire à ce sujet toute recommandation qu’elle estime appropriée à la
 Partie concernée.
+
 7 Sur demande de la Partie concernée, la Conférence des Parties peut décider de pro-
 
 roger une dérogation spécifique pour une période pouvant aller jusqu’à cinq ans. En
 rendant sa décision, la Conférence des Parties prend dûment en compte la situation
 particulière des Parties qui sont des pays en développement ou à économie en transition.
-8 Une Partie peut, à tout moment, retirer son inscription au registre pour une déroga-
-
-tion spécifique, sur notification écrite adressée au Secrétariat. Le retrait prend effet à
+8 Une Partie peut, à tout moment, retirer son inscription au registre pour une dérogation spécifique, sur notification écrite adressée au Secrétariat. Le retrait prend effet à
 la date indiquée dans la notification.
 9 Lorsque plus aucune Partie n’est enregistrée pour un type particulier de dérogation
 
@@ -368,22 +370,19 @@ Dans l’application des meilleures techniques disponibles et des meilleures
 pratiques environnementales, les Parties devraient tenir compte des directives générales sur les mesures de prévention et de réduction des rejets figurant à l’annexe C ainsi que des directives sur les meilleures techniques disponibles et les meilleures pratiques environnementales qui seront adoptées
 par décision de la Conférence des Parties;
 
-f.
-
-aux fins du présent paragraphe et de l’annexe C:
-
 7
 
 0.814.03
 
 Protection de l’équilibre écologique
 
-i)
+f.
 
-par «meilleures techniques disponibles», on entend le stade de développement le plus efficace et avancé des activités et de leurs modes
+aux fins du présent paragraphe et de l’annexe C:
+i) par «meilleures techniques disponibles», on entend le stade de développement le plus efficace et avancé des activités et de leurs modes
 d’exploitation, démontrant l’aptitude pratique de techniques particulières à constituer, en principe, la base de limitations des rejets visant à
 prévenir et, lorsque cela s’avère impossible, à réduire de manière générale les rejets des substances chimiques énumérées à la partie I de
-l’annexe C et leur impact sur l’environnement dans son ensemble. A cet
+l’annexe C et leur impact sur l’environnement dans son ensemble. À cet
 égard,
 ii) par «techniques», on entend aussi bien la technologie utilisée que la façon dont l’installation est conçue, construite, entretenue, exploitée et
 mise hors service,
@@ -403,13 +402,15 @@ a. de la présente Convention à l’égard de la Partie concernée, ou
 b. d’un amendement à l’annexe C pour la Partie concernée, lorsque la
 source est soumise aux dispositions de la présente Convention
 uniquement en vertu de cet amendement.
-g.
 
-Art. 6
+g.
 
 des valeurs limites de rejets ou des normes de fonctionnement peuvent être
 utilisées par une Partie pour s’acquitter de ses obligations en matière de
 meilleures techniques disponibles en vertu du présent paragraphe.
+
+Art. 6
+
 Mesures propres à réduire ou éliminer les rejets émanant de stocks
 et déchets
 
@@ -521,10 +522,11 @@ dans une décision à cet effet.
 d’organisations mondiales, régionales et sous-régionales, et consultent leurs parties
 prenantes nationales, notamment les associations féminines et les organisations œuvrant dans le domaine de la santé des enfants, afin de faciliter l’élaboration,
 l’application et l’actualisation de leurs plans de mise en œuvre.
-3 Les Parties s’efforcent d’utiliser et, si nécessaire, de mettre en place des moyens
 
+3 Les Parties s’efforcent d’utiliser et, si nécessaire, de mettre en place des moyens
 d’intégration des plans nationaux de mise en œuvre pour les polluants organiques
 persistants dans leurs stratégies de développement durable, selon qu’il convient.
+
 Art. 8
 
 Inscription de substances chimiques aux annexes A, B et C
@@ -576,9 +578,8 @@ que la Conférence des Parties a décidé de donner suite à la proposition, le 
 procède à un nouvel examen de la proposition, en tenant compte de toute information supplémentaire pertinente qui a été reçue, et établit un projet de descriptif des
 risques conformément à l’annexe E. Il communique ce projet, par l’intermédiaire du
 Secrétariat, à toutes les Parties et aux observateurs, recueille leurs observations techniques et, compte tenu de ces observations, complète le descriptif des risques.
-7 Si, sur la base du descriptif des risques établi conformément à l’annexe E, le Comi-
+7 Si, sur la base du descriptif des risques établi conformément à l’annexe E, le Comité décide:
 
-té décide:
 a.
 
 que la substance chimique est susceptible, du fait de sa propagation à longue
@@ -621,7 +622,7 @@ aux annexes A, B et/ou C, en spécifiant les mesures de réglementation de cette
 substance.
 Art. 9
 
-Echange d’informations
+Échange d’informations
 
 1 Chaque Partie facilite ou entreprend l’échange d’informations se rapportant:
 
@@ -637,13 +638,16 @@ et sociaux.
 2 Les Parties échangent les informations visées au par. 1 directement ou par l’inter-
 
 médiaire du Secrétariat.
+
 3 Chaque Partie désigne un correspondant national pour l’échange de ces informa-
 
 tions.
+
 4 Le Secrétariat joue le rôle de centre d’échange pour les informations sur les pol-
 
 luants organiques persistants, y compris celles communiquées par les Parties et par
 des organisations intergouvernementales et non gouvernementales.
+
 5 Aux fins de la présente Convention, les informations concernant la santé et la sécu-
 
 rité des personnes ainsi que la salubrité et la protection de l’environnement ne sont
@@ -794,16 +798,18 @@ Assistance technique
 
 que appropriée à la demande de Parties qui sont des pays en développement ou à
 économie en transition est essentielle pour appliquer avec succès la présente Convention.
+
 2 Les Parties coopèrent pour fournir en temps utile une assistance technique appro-
 
 priée aux Parties qui sont des pays en développement ou à économie en transition
 afin de les aider, compte tenu de leurs besoins particuliers, à développer et à renforcer leurs moyens de s’acquitter de leurs obligations au titre de la Convention.
-3 A cet égard, l’assistance technique devant être fournie par les pays développés
+3 À cet égard, l’assistance technique devant être fournie par les pays développés
 
 Parties, et d’autres Parties dans la mesure de leurs moyens, comprend, selon qu’il
 convient et comme convenu d’un commun accord, la fourniture d’une assistance
 technique pour le renforcement des capacités aux fins d’exécution des obligations au
 titre de la Convention. La Conférence des Parties donnera des directives supplémentaires en la matière.
+
 4 Les Parties prennent, le cas échéant, des dispositions pour fournir une assistance
 
 technique et favoriser le transfert de technologie aux Parties qui sont des pays en
@@ -820,7 +826,7 @@ s’acquitter de leurs obligations au titre de la Convention. La Conférence des
 donnera des directives supplémentaires en la matière.
 5 Aux fins du présent article, les Parties tiennent pleinement compte des besoins spé-
 
-cifiques et de la situation particulière des pays les moins avancés et des petits Etats
+cifiques et de la situation particulière des pays les moins avancés et des petits États
 insulaires en développement lorsqu’elles prennent des décisions concernant
 l’assistance technique.
 Art. 13
@@ -832,7 +838,6 @@ Ressources financières et mécanismes de financement
 incitations d’ordre financier au titre des activités nationales qui visent à la réalisation
 de l’objectif de la présente Convention, conformément à ses plans, priorités et programmes nationaux.
 2 Les pays développés Parties fournissent des ressources financières nouvelles et
-
 additionnelles pour permettre aux Parties qui sont des pays en développement ou à
 économie en transition de couvrir la totalité des surcoûts convenus de l’application
 des mesures leur permettant de s’acquitter de leurs obligations au titre de la Convention, comme convenu entre une Partie bénéficiaire et une entité participant au mécanisme décrit au par. 6. D’autres Parties peuvent également, à titre volontaire et dans
@@ -841,7 +846,6 @@ d’autres sources devraient également être encouragées. Dans l’exécution 
 engagements, il est tenu compte de la nécessité d’un financement adéquat, prévisible
 et en temps utile et de l’importance d’un partage des charges entre les Parties contribuantes.
 3 Les pays développés Parties, et d’autres Parties dans la mesure de leurs moyens et
-
 conformément à leurs plans, priorités et programmes nationaux, peuvent aussi fournir, et les Parties qui sont des pays en développement ou à économie en transition
 obtenir des ressources financières pour les aider dans l’application de la présente
 Convention par d’autres sources et voies bilatérales, régionales ou multilatérales.
@@ -855,10 +859,10 @@ pauvreté sont, pour les pays en développement Parties, la priorité absolue, c
 dûment tenu de la nécessité de protéger la santé humaine et l’environnement.
 5 Les Parties tiennent pleinement compte des besoins spécifiques et de la situation
 
-particulière des pays les moins avancés et des petits Etats insulaires en développement lorsqu’elles prennent des décisions concernant le financement.
+particulière des pays les moins avancés et des petits États insulaires en développement lorsqu’elles prennent des décisions concernant le financement.
 6 Il est défini par les présentes un mécanisme pour la fourniture aux Parties qui sont
-
 des pays en développement ou à économie en transition de ressources financières
+
 15
 
 0.814.03
@@ -871,10 +875,10 @@ des Parties, à laquelle il rendra compte. Sa gestion sera confiée à un ou plu
 organismes fournissant une assistance financière et technique multilatérale, régionale et bilatérale. Les contributions au mécanisme s’ajouteront à d’autres transferts
 financiers aux Parties qui sont des pays en développement ou à économie en transition, comme indiqué au par. 2 et conformément aux dispositions dudit paragraphe.
 7 Conformément aux objectifs de la présente Convention et au par. 6, la Conférence
-
 des Parties adopte, à sa première réunion, des directives appropriées à donner au
 mécanisme et convient avec l’organisme ou les organismes participant au mécanisme de financement des arrangements visant à donner effet à ces directives. Ces
 directives porteront notamment sur les points suivants:
+
 a.
 
 la définition des priorités en matière de politiques, de stratégies et de programmes, ainsi que de critères et directives clairs et détaillés concernant les
@@ -948,15 +952,15 @@ ou une estimation plausible de ces quantités;
 
 b.
 
-dans la mesure du possible, une liste des Etats d’où elle a importé chaque
-substance, et des Etats vers lesquels elle a exporté chaque substance.
+dans la mesure du possible, une liste des États d’où elle a importé chaque
+substance, et des États vers lesquels elle a exporté chaque substance.
 
 3 Ces informations sont communiquées périodiquement et selon une présentation à
 
 déterminer par la Conférence des Parties à sa première réunion.
 Art. 16
 
-Evaluation de l’efficacité
+Évaluation de l’efficacité
 
 1 Quatre ans après la date d’entrée en vigueur de la présente Convention, et périodi-
 
@@ -1020,11 +1024,12 @@ Règlement des différends
 
 ou de l’application de la présente Convention par voie de négociation ou par tout
 autre moyen pacifique de leur choix.
+
 2 Lorsqu’elle ratifie, accepte ou approuve la Convention ou y adhère, ou à tout autre
+
 moment par la suite, toute Partie qui n’est pas une organisation régionale d’intégration économique peut déclarer dans un instrument écrit soumis au dépositaire
 que, pour tout différend concernant l’interprétation ou l’application de la Convention, elle reconnaît comme obligatoires l’un ou les deux moyens de règlement des
 différends ci-après à l’égard de toute Partie acceptant la même obligation:
-
 a.
 
 l’arbitrage, conformément aux procédures qu’adoptera dès que possible la
@@ -1038,8 +1043,8 @@ la soumission du différend à la Cour internationale de Justice.
 
 faire une déclaration analogue concernant l’arbitrage, conformément à la procédure
 visée à l’al. a) du par. 2.
-4 Toute déclaration faite en application du par. 2 ou 3 reste en vigueur jusqu’à
 
+4 Toute déclaration faite en application du par. 2 ou 3 reste en vigueur jusqu’à
 l’expiration du délai stipulé dans cette déclaration ou jusqu’à l’expiration d’un délai
 de trois mois à compter du dépôt de la notification écrite de sa révocation auprès du
 dépositaire.
@@ -1055,12 +1060,12 @@ tribunal arbitral ou la Cour internationale de Justice, à moins que les parties
 Convention-POP
 
 6 Si les parties à un différend n’ont pas accepté le même moyen de règlement ou
-
 l’une des procédures prévues au par. 2, et si elles ne sont pas parvenues à régler leur
 différend dans les douze mois qui suivent la notification par une partie à une autre
 partie de l’existence d’un différend entre elles, celui-ci est soumis à une commission
 de conciliation, à la demande de l’une quelconque des parties au différend. La commission de conciliation présente un rapport assorti de recommandations. Des procédures supplémentaires concernant la commission de conciliation figureront dans une
 annexe que la Conférence des Parties adoptera au plus tard à sa deuxième réunion.
+
 Art. 19
 
 Conférence des Parties
@@ -1072,16 +1077,16 @@ exécutif du Programme des Nations Unies pour l’environnement un an au plus ta
 après l’entrée en vigueur de la présente Convention. Par la suite, les réunions ordinaires de la Conférence des Parties se tiendront à des intervalles réguliers à décider
 par la Conférence.
 3 Des réunions extraordinaires de la Conférence des Parties peuvent avoir lieu à tout
-
 autre moment si la Conférence le juge nécessaire, ou à la demande écrite d’une Partie, sous réserve que cette demande soit appuyée par un tiers au moins des Parties.
 4 La Conférence des Parties arrête et adopte par consensus, à sa première réunion,
 
 son règlement intérieur et ses règles de gestion financière et ceux de tout organe
 subsidiaire, ainsi que les dispositions financières régissant le fonctionnement du Secrétariat.
-5 La Conférence des Parties suit et évalue en permanence l’application de la présente
 
+5 La Conférence des Parties suit et évalue en permanence l’application de la présente
 Convention. Elle s’acquitte des fonctions qui lui sont assignées par la Convention et,
 à cette fin:
+
 a.
 
 crée, conformément aux dispositions du par. 6, les organes subsidiaires
@@ -1106,7 +1111,7 @@ de la Convention.
 6 La Conférence des Parties crée, à sa première réunion, un organe subsidiaire dé-
 
 nommé Comité d’étude des polluants organiques persistants, qui exerce les fonctions
-qui lui sont confiées en vertu de la Convention. A cet égard:
+qui lui sont confiées en vertu de la Convention. À cet égard:
 a.
 
 les membres du Comité d’étude des polluants organiques persistants sont
@@ -1130,12 +1135,11 @@ consensus. Lorsque tous ses efforts restent vains et qu’aucun consensus n’es
 possible, ses recommandations sont adoptées, en dernier recours, à la majorité des deux tiers des membres présents et votants.
 
 7 La Conférence des Parties évalue, à sa troisième réunion, la nécessité du maintien
-
 de la procédure prévue à l’al. b) du par. 2 de l’art. 3, en examinant notamment son
 efficacité.
 8 L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence inter-
 
-nationale de l’énergie atomique, de même que tout Etat qui n’est pas Partie à la présente Convention, peuvent se faire représenter aux réunions de la Conférence des
+nationale de l’énergie atomique, de même que tout État qui n’est pas Partie à la présente Convention, peuvent se faire représenter aux réunions de la Conférence des
 Parties en qualité d’observateurs. Tout organe ou organisme, national ou international, gouvernemental ou non gouvernemental, compétent dans les domaines visés par
 la Convention et qui a informé le Secrétariat de son désir de se faire représenter à
 une réunion de la Conférence des Parties en qualité d’observateur peut être admis à
@@ -1202,11 +1206,13 @@ rence des Parties. Le texte de toute proposition d’amendement est communiqué 
 Parties par le Secrétariat six mois au moins avant la réunion à laquelle il est présenté
 pour adoption. Le Secrétariat communique aussi les propositions d’amendement aux
 signataires de la Convention et, à titre d’information, au dépositaire.
+
 3 Les Parties n’épargnent aucun effort pour parvenir à un accord par consensus sur
 
 toute proposition d’amendement à la présente Convention. Si tous les efforts en ce
 sens sont demeurés vains, l’amendement est adopté en dernier recours par un vote à
 la majorité des trois quarts des Parties présentes et votantes.
+
 4 Le dépositaire communique l’amendement à toutes les Parties aux fins de ratifica-
 
 tion, d’acceptation ou d’approbation.
@@ -1226,6 +1232,7 @@ sauf disposition contraire expresse, toute référence à la Convention constitu
 2 Toute nouvelle annexe a exclusivement trait à des questions de procédure ou à des
 
 questions à caractère scientifique, technique ou administratif.
+
 3 La proposition, l’adoption et l’entrée en vigueur d’annexes supplémentaires à la
 
 Convention sont régies par la procédure suivante:
@@ -1262,9 +1269,8 @@ l’annexe A, B ou C n’entre pas en vigueur à l’égard d’une Partie qui a
 auquel cas l’amendement entre en vigueur pour cette Partie le quatre-vingt-dixième
 jour suivant la date de dépôt auprès du dépositaire de son instrument de ratification,
 d’acceptation ou d’approbation dudit amendement ou d’adhésion à celui-ci.
-5 La procédure ci-après s’applique à la proposition, à l’adoption et à l’entrée en vi-
+5 La procédure ci-après s’applique à la proposition, à l’adoption et à l’entrée en vigueur de tout amendement à l’annexe D, E ou F:
 
-gueur de tout amendement à l’annexe D, E ou F:
 a.
 
 les amendements sont proposés selon la procédure prévue aux par. 1 et 2 de
@@ -1291,17 +1297,18 @@ Droit de vote
 1 Chaque Partie à la Convention dispose d’une voix, sous réserve des dispositions du
 
 par. 2.
+
 2 Les organisations régionales d’intégration économique disposent, pour exercer leur
 
 droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre de
-voix égal au nombre de leurs Etats membres qui sont Parties à la Convention. Elles
-n’exercent pas leur droit de vote si l’un quelconque de leurs Etats membres exerce le
+voix égal au nombre de leurs États membres qui sont Parties à la Convention. Elles
+n’exercent pas leur droit de vote si l’un quelconque de leurs États membres exerce le
 sien, et inversement.
 Art. 24
 
 Signature
 
-La présente Convention est ouverte à la signature de tous les Etats et organisations
+La présente Convention est ouverte à la signature de tous les États et organisations
 régionales d’intégration économique à Stockholm, le 23 mai 2001, et au Siège de
 l’Organisation des Nations Unies, à New York, du 24 mai 2001 au 22 mai 2002.
 
@@ -1317,15 +1324,16 @@ Ratification, acceptation, approbation ou adhésion
 
 1 La présente Convention est soumise à la ratification, à l’acceptation ou à l’appro-
 
-bation des Etats et des organisations régionales d’intégration économique. Elle est
-ouverte à l’adhésion des Etats et des organisations régionales d’intégration économique le lendemain du jour où elle cesse d’être ouverte à la signature. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés auprès du dépositaire.
+bation des États et des organisations régionales d’intégration économique. Elle est
+ouverte à l’adhésion des États et des organisations régionales d’intégration économique le lendemain du jour où elle cesse d’être ouverte à la signature. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés auprès du dépositaire.
 2 Toute organisation régionale d’intégration économique qui devient Partie à la pré-
 
-sente Convention sans qu’aucun de ses Etats membres n’y soit Partie est liée par
-toutes les obligations énoncées dans la Convention. Lorsqu’un ou plusieurs Etats
+sente Convention sans qu’aucun de ses États membres n’y soit Partie est liée par
+toutes les obligations énoncées dans la Convention. Lorsqu’un ou plusieurs États
 membres d’une de ces organisations sont Parties à la Convention, l’organisation et
-ses Etats membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution des obligations qui leur incombent en vertu de la Convention. En
-pareil cas, l’organisation et ses Etats membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
+ses États membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution des obligations qui leur incombent en vertu de la Convention. En
+pareil cas, l’organisation et ses États membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
+
 3 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion,
 
 les organisations régionales d’intégration économique indiquent l’étendue de leur
@@ -1342,17 +1350,18 @@ Entrée en vigueur
 1 La présente Convention entre en vigueur le quatre-vingt-dixième jour suivant la
 
 date du dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-2 A l’égard de chaque Etat ou organisation régionale d’intégration économique qui la
+
+2 À l’égard de chaque État ou organisation régionale d’intégration économique qui la
 
 ratifie, l’accepte, l’approuve ou y adhère après le dépôt du cinquantième instrument
 de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention entre en
-vigueur le quatre-vingt-dixième jour suivant la date du dépôt par cet Etat ou cette
+vigueur le quatre-vingt-dixième jour suivant la date du dépôt par cet État ou cette
 organisation de son instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion.
 3 Aux fins des par. 1 et 2, l’instrument déposé par une organisation régionale d’inté-
 
 gration économique n’est pas considéré comme venant s’ajouter aux instruments
-déjà déposés par les Etats membres de ladite organisation.
+déjà déposés par les États membres de ladite organisation.
 Art. 27
 
 Réserves
@@ -1368,7 +1377,7 @@ Protection de l’équilibre écologique
 
 Dénonciation
 
-1 A l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur de la
+1 À l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur de la
 
 présente Convention à l’égard d’une Partie, ladite Partie peut à tout moment dénoncer la Convention par notification écrite donnée au dépositaire.
 2 La dénonciation prend effet à l’expiration d’un délai d’un an à compter de la date
@@ -1398,7 +1407,7 @@ Convention-POP
 
 Annexe A5
 
-Elimination
+Élimination
 Partie I
 Substance chimique
 
@@ -1450,16 +1459,16 @@ Termiticide sur les routes
 Additif dans les adhésifs pour
 contre-plaqués
 
-Utilisation
-
 Chlordécone*
 No de CAS: 143-50-0
+
+Production
+Utilisation
 
 5
 
 6
 
-Production
 Utilisation
 
 Néant
@@ -1608,7 +1617,8 @@ Néant
 Articles, conformément aux dispositions de la partie IV de la présente
 Annexe
 
-Production
+Hexachlorobenzène
+No de CAS: 118-74-1
 
 Telle qu’autorisée pour les Parties
 inscrites sur le registre
@@ -1617,9 +1627,7 @@ Solvant dans les pesticides
 Intermédiaire en circuit fermé sur
 un site déterminé7
 
-Hexachlorobenzène
-No de CAS: 118-74-1
-
+Production
 Utilisation
 
 Hexachlorobutadiène
@@ -1828,7 +1836,7 @@ iii) La présente note, qui ne s’applique pas aux substances chimiques dont le
 nom est suivi d’un astérisque dans la colonne «Substance chimique» de la
 partie I de la présente annexe, ne doit pas être considérée comme constituant
 une dérogation spécifique concernant la production et l’utilisation aux fins
-du par. 2 de l’art. 3. Etant donné que des quantités appréciables de la substance chimique ne sont pas censées atteindre les êtres humains et l’environnement lors de la production et de l’utilisation d’un intermédiaire en circuit
+du par. 2 de l’art. 3. Étant donné que des quantités appréciables de la substance chimique ne sont pas censées atteindre les êtres humains et l’environnement lors de la production et de l’utilisation d’un intermédiaire en circuit
 fermé sur un site déterminé, une Partie qui en notifie le Secrétariat peut autoriser la production et l’utilisation, comme intermédiaire en circuit fermé sur
 un site déterminé, de quantités d’une substance chimique inscrite à la présente annexe chimiquement transformées lors de la fabrication d’autres substances chimiques qui, compte tenu des critères énoncés au par. 1 de l’annexe
 D, ne présentent pas les caractéristiques d’un polluant organique persistant.
@@ -2004,7 +2012,7 @@ c.
 
 la Partie ait signifié au Secrétariat son intention de recourir à la présente dérogation.
 
-2 A sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
+2 À sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
 
 deux, la Conférence des Parties évaluera les progrès faits par les Parties dans la
 réalisation de leur objectif ultime d’éliminer l’hexabromodiphényléther et l’heptabromodiphényléther contenus dans les articles et déterminera s’il est nécessaire de
@@ -2038,7 +2046,7 @@ c.
 
 la Partie ait signifié au Secrétariat son intention de recourir à la présente dérogation.
 
-2 A sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
+2 À sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
 
 deux, la Conférence des Parties évaluera les progrès faits par les Parties dans la
 réalisation de leur objectif ultime d’éliminer le tétrabromodiphényléther et le pentabromodiphényléther contenus dans les articles et déterminera s’il est nécessaire de
@@ -2175,6 +2183,7 @@ Décabromodiphényléther
 
 les Parties ayant notifié au Secrétariat leur intention d’en produire ou d’en utiliser,
 conformément à l’art. 4.
+
 2 Des dérogations spécifiques pour les pièces destinées aux véhicules peuvent être
 
 accordées pour la production et l’utilisation du décabromodiphényléther commercial
@@ -2215,10 +2224,12 @@ garniture, tapis.
 
 expireront à la fin de la vie utile des véhicules d’anciennes générations ou en 2036,
 selon que l’un ou l’autre se produise en premier.
+
 4 Les dérogations spécifiques concernant les pièces spécifiées au par. 2 (b) ci-dessus
 
 expireront à la fin de la vie utile des véhicules ou en 2036, selon que l’un ou l’autre
 se produise en premier.
+
 5 Les dérogations spécifiques concernant les pièces de rechange destinées aux types
 
 d’aéronefs pour lesquels une demande d’approbation a été présentée avant décembre
@@ -2272,7 +2283,7 @@ Mise à jour selon les D no SC-4/10 à SC-4/18 de la Conférence des Parties ado
 8 mai 2009, en vigueur depuis le 26 août 2010 (RO 2011 4405). Conformément au par. 4
 de l’art. 22 de la Conv., les mod. sont entrées en vigueur pour le Canada le 4 avr. 2011 et
 pour l’Espagne le 14 nov. 2011. La Nouvelle-Zélande a soumis une notification au dépositaire conformément aux al. b et c du par. 3, et au par. 4 de l’art. 22 de la Conv. Les
-amendements ne sont pas entrés en vigueur pour cet Etat partie.
+amendements ne sont pas entrés en vigueur pour cet État partie.
 Il convient de souligner qu’en date du 17 mai 2009, aucune Partie n’était enregistrée pour
 les dérogations spécifiques listées à l’Annexe B concernant le DDT. Par conséquent, conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrement ne peut
 être accepté pour cette dérogation spécifique, laquelle est indiquée en italique dans le tableau ci-dessus.
@@ -2307,7 +2318,6 @@ Telle qu’autorisée pour les Parties
 inscrites au registre
 
 a Par exemple:
-
 perfluorooctane sulfonate de
 potassium
 (No de CAS: 2795-39-3);
@@ -2409,7 +2419,7 @@ Partie. Le Secrétariat met ces notifications à la disposition du public.
 Protection de l’équilibre écologique
 
 iii) La présente note ne doit pas être considérée comme constituant une dérogation spécifique concernant la production ou l’utilisation aux fins du par. 2 de
-l’art. 3. Etant donné que des quantités appréciables de la substance chimique
+l’art. 3. Étant donné que des quantités appréciables de la substance chimique
 ne sont pas censées atteindre les êtres humains et l’environnement lors de la
 production et de l’utilisation d’un intermédiaire en circuit fermé sur un site
 déterminé, une Partie qui en notifie le Secrétariat peut autoriser la production et l’utilisation, comme intermédiaire en circuit fermé sur un site déterminé, de quantités d’une substance chimique inscrite à la présente annexe
@@ -2436,13 +2446,13 @@ DDT (1-1-1-trichloro-2,2bis(4-chlorophényl)éthane)
 
 ont notifié au Secrétariat leur intention de produire et/ou d’utiliser du DDT. Un registre DDT accessible au public est établi par les présentes. Le Secrétariat tient le
 registre DDT.
+
 2 Chaque Partie qui produit et/ou utilise du DDT limite cette production et/ou cette
 
 utilisation à la lutte contre les vecteurs pathogènes conformément aux recommandations et lignes directrices de l’Organisation mondiale de la santé relatives à
 l’utilisation du DDT et ce, pour autant que la Partie en question ne dispose pas de
 solutions de rechange locales sûres, efficaces et abordables.
 3 Dans le cas où une Partie ne figurant pas sur le registre DDT détermine qu’elle a
-
 besoin de DDT pour la lutte contre les vecteurs pathogènes, elle le notifie au Secrétariat aussitôt que possible pour être immédiatement inscrite sur le registre DDT.
 Elle le notifie en même temps à l’Organisation mondiale de la santé.
 
@@ -2486,7 +2496,7 @@ santé humaine et l’environnement, convenir à la lutte contre la maladie
 compte tenu de la situation de chaque Partie, et être étayées par des données
 de surveillance.
 
-6 A partir de sa première réunion, et au moins tous les trois ans par la suite, la Confé-
+6 À partir de sa première réunion, et au moins tous les trois ans par la suite, la Confé-
 
 rence des Parties évalue, en consultation avec l’Organisation mondiale de la santé, si
 le DDT reste nécessaire pour la lutte contre les vecteurs pathogènes, sur la base des
@@ -2529,8 +2539,8 @@ acceptable. Il est créé par les présentes un Registre des buts acceptables ac
 au public. La tenue de ce Registre est assurée par le Secrétariat. Toute Partie non
 inscrite au Registre qui constate qu’elle a besoin de recourir à l’acide perfluorooctane sulfonique, à ses sels ou au fluorure de perfluorooctane sulfonyle dans un but
 acceptable figurant dans la première partie de la présente annexe le signale au Secrétariat dès que possible afin de pouvoir être immédiatement portée au Registre.
-2 Les Parties qui produisent ou utilisent ces substances tiennent compte, s’il y a lieu,
 
+2 Les Parties qui produisent ou utilisent ces substances tiennent compte, s’il y a lieu,
 des orientations fournies dans les passages pertinents des directives générales sur les
 meilleures techniques disponibles et les meilleures pratiques environnementales
 figurant dans la partie V de l’Annexe C à la Convention.
@@ -2539,8 +2549,8 @@ rapport sur ses progrès dans l’élimination de l’acide perfluorooctane sulf
 ses sels et du fluorure de perfluorooctane sulfonyle et soumet des informations sur
 ces progrès à la Conférence des Parties dans le cadre de la communication d’informations en vertu de l’art. 15 de la Convention.
 4 Dans l’objectif de réduire et, à terme, d’éliminer l’utilisation et/ou la production de
-ces substances, la Conférence des Parties encourage:
 
+ces substances, la Conférence des Parties encourage:
 a.
 
 Toute Partie utilisant ces substances à prendre des mesures en vue d’éliminer
@@ -2558,13 +2568,12 @@ substances, en rapport avec la situation de ces pays. Les facteurs à privilégi
 les incidences sur l’environnement de ces solutions de remplacement.
 
 5 La Conférence des Parties évalue si ces substances restent nécessaires pour les
-
 divers buts acceptables et dérogations spécifiques précédents, en se basant sur les
 informations scientifiques, techniques, environnementales et économiques disponibles, notamment:
 
-42
-
 a.
+
+42
 
 Les informations fournies dans les rapports visés au par. 3;
 
@@ -2589,15 +2598,15 @@ pays à recourir à ces solutions de remplacement en toute sécurité.
 
 la suite, tous les quatre ans, à l’occasion d’une réunion ordinaire de la Conférence
 des Parties.
-7 En raison de la complexité de leur utilisation et des nombreux secteurs de la socié-
 
-té qu’elles touchent, il pourrait exister d’autres applications de ces substances dont
+7 En raison de la complexité de leur utilisation et des nombreux secteurs de la société qu’elles touchent, il pourrait exister d’autres applications de ces substances dont
 les pays ne sont pas au courant. Les Parties qui ont connaissance de telles utilisations
 sont encouragées à en informer le Secrétariat dès que possible.
 8 Toute Partie peut à tout moment se retirer du Registre des buts acceptables sur
 
 notification écrite adressée au Secrétariat. Le retrait prend effet à la date indiquée
 dans la notification.
+
 9 Les dispositions de la note iii) de la première partie de l’Annexe B ne s’appliquent
 
 pas à ces substances.
@@ -2750,9 +2759,7 @@ reliés par deux atomes d’oxygène dans le cas des polychlorodibenzo-рdioxine
 des polychlorodibenzofuranes, et dont les atomes d’hydrogène peuvent être
 remplacés par un nombre d’atomes de chlore allant jusqu’à huit.
 
-2 Dans la présente annexe, la toxicité des polychlorodibenzo-р-dioxines et dibenzo-
-
-furanes est exprimée à l’aide de la notion d’équivalence toxique, qui définit l’activité
+2 Dans la présente annexe, la toxicité des polychlorodibenzo-р-dioxines et dibenzofuranes est exprimée à l’aide de la notion d’équivalence toxique, qui définit l’activité
 toxique relative de type dioxine de différents congénères des polychlorodibenzo-рdioxines et dibenzofuranes et des polychlorobiphényles coplanaires par rapport au 2,
 3, 7, 8-tétrachlorodibenzo-p-dioxine. Les facteurs d’équivalence toxique à utiliser
 aux fins de la présente Convention doivent être conformes aux normes internationales agréées, à commencer par les facteurs d’équivalence toxique pour les mammifères publiés en 1998 par l’Organisation mondiales pour la santé concernant les polychlorodibenzo-р-dioxines et dibenzofuranes et les polychlorobiphényles coplanaires.
@@ -2770,10 +2777,9 @@ environnementales
 Il conviendrait de donner la priorité à l’examen des méthodes permettant de prévenir
 la formation et le rejet des substances chimiques énumérées à la partie I. Parmi les
 mesures utiles, on peut citer les suivantes:
+a.
 
 46
-
-a.
 
 utilisation d’une technologie produisant peu de déchets;
 
@@ -2798,14 +2804,15 @@ f.
 
 amélioration des méthodes de gestion des déchets dans le but de mettre fin à
 leur combustion à ciel ouvert ou sous d’autres formes incontrôlées, y compris dans les décharges. Lors de l’étude des propositions de construction de
+nouvelles installations d’élimination des déchets, il conviendrait de prendre
+en compte des solutions de remplacement telles que les activités visant à ré-
 
 Convention-POP
 
 0.814.03
 
-nouvelles installations d’élimination des déchets, il conviendrait de prendre
-en compte des solutions de remplacement telles que les activités visant à réduire au minimum la production de déchets municipaux et médicaux, y
-compris la récupération des ressources, la réutilisation, le recyclage, la séparation des déchets et la promotion de produits générant moins de déchets. A
+duire au minimum la production de déchets municipaux et médicaux, y
+compris la récupération des ressources, la réutilisation, le recyclage, la séparation des déchets et la promotion de produits générant moins de déchets. À
 cet égard, les préoccupations de santé publique devraient être soigneusement
 prises en compte;
 g.
@@ -2845,13 +2852,13 @@ mesures générales de réduction des rejets: Lors de l’examen de propositions
 de construction de nouvelles installations ou de modification substantielle
 des installations existantes à l’aide de procédés entraînant des rejets des
 substances chimiques énumérées à la présente annexe, il faudrait examiner
+en priorité les procédés, techniques ou méthodes de remplacement qui présentent la même utilité mais qui évitent la formation et le rejet de ces substances chimiques. Dans les cas de construction ou de modification substantielle de telles installations, outre les mesures de prévention évoquées à la
 47
 
 0.814.03
 
 Protection de l’équilibre écologique
 
-en priorité les procédés, techniques ou méthodes de remplacement qui présentent la même utilité mais qui évitent la formation et le rejet de ces substances chimiques. Dans les cas de construction ou de modification substantielle de telles installations, outre les mesures de prévention évoquées à la
 section A de la partie V, on pourrait envisager les mesures de réduction
 ci-après pour déterminer les meilleures techniques disponibles:
 i) recours à de meilleures méthodes pour le nettoyage des gaz de combustion, telles que l’oxydation thermique ou catalytique, la précipitation
@@ -2938,6 +2945,7 @@ ii) données de toxicité ou d’écotoxicité indiquant que la substance peut
 
 pation, y compris, si possible, une comparaison des données de toxicité ou d’écotoxicité faisant apparaître les concentrations détectées de la substance chimique résultant de sa propagation à longue distance dans l’environnement, ou prévues du fait
 de cette propagation, et une brève déclaration faisant ressortir la nécessité d’une réglementation mondiale.
+
 3 La Partie qui soumet la proposition, dans la mesure du possible et compte tenu de
 
 ses moyens, fournit des informations supplémentaires à l’appui de l’examen de la
@@ -2954,7 +2962,7 @@ Annexe E
 Informations requises pour le descriptif des risques
 Le but de l’examen est d’évaluer si une substance chimique est susceptible, du fait
 de sa propagation à longue distance dans l’environnement, d’avoir des effets nocifs
-importants sur la santé humaine et/ou l’environnement, justifiant l’adoption de mesures au niveau mondial. A cette fin, un descriptif des risques qui complète et évalue
+importants sur la santé humaine et/ou l’environnement, justifiant l’adoption de mesures au niveau mondial. À cette fin, un descriptif des risques qui complète et évalue
 les informations visées à l’annexe D est élaboré; ce descriptif comporte, dans la mesure du possible, les types d’informations suivants:
 a.
 
@@ -3007,7 +3015,7 @@ Informations se rapportant aux considérations
 socio-économiques
 Une évaluation des éventuelles mesures de réglementation de substances chimiques
 qu’il est envisagé d’inscrire au titre de la présente Convention devrait être entreprise,
-en tenant compte de toutes les possibilités, y compris la gestion et l’élimination. A
+en tenant compte de toutes les possibilités, y compris la gestion et l’élimination. À
 cette fin, des informations pertinentes devraient être fournies sur les incidences socio-économiques des éventuelles mesures de réglementation, pour permettre à la
 Conférence des Parties de prendre une décision. Ces informations devraient tenir
 dûment compte des capacités et des situations différentes des Parties, et devraient
@@ -3114,14 +3122,14 @@ Art. 5
 Sauf si les parties au différend en décident autrement, le tribunal arbitral établit ses
 propres règles de procédure.
 Art. 6
-A la demande de l’une des parties, le tribunal arbitral peut indiquer les mesures
+À la demande de l’une des parties, le tribunal arbitral peut indiquer les mesures
 conservatoires indispensables.
 Art. 7
 Les parties au différend facilitent la tâche du tribunal arbitral et, en particulier,
 utilisent tous les moyens à leur disposition pour:
 a)
 
-fournir au tribunal tous les documents, renseignements et facilités nécessaires; et
+fournir au tribunal tous les documents, renseignements et facilités nécessaires, et
 
 b)
 
@@ -3131,7 +3139,7 @@ d’enregistrer leur déposition.
 Art. 8
 Les parties et les arbitres sont tenus de protéger la confidentialité de tout renseignement qu’ils obtiennent à titre confidentiel au cours de la procédure du tribunal arbitral.
 Art. 9
-A moins que le tribunal arbitral n’en décide autrement en raison des circonstances
+À moins que le tribunal arbitral n’en décide autrement en raison des circonstances
 particulières de l’affaire, les frais du tribunal sont supportés à parts égales par les
 parties au différend. Le tribunal tient un relevé de tous ses frais et en fournit un état
 final aux parties.
@@ -3211,7 +3219,7 @@ commission, celle-ci n’a pas choisi son Président, le Secrétaire général d
 l’Organisation des Nations Unies procède, à la requête d’une partie, à sa désignation
 dans un nouveau délai de deux mois.
 Art. 5
-1. A moins que les parties au différend n’en décident autrement, la commission de
+1. À moins que les parties au différend n’en décident autrement, la commission de
 conciliation établit ses propres règles de procédure.
 2. Les parties et les membres de la commission sont tenus de protéger la confidentialité de tout renseignement qu’ils obtiennent à titre confidentiel au cours de la
 procédure de conciliation.
@@ -3242,8 +3250,8 @@ et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 3 juin 201412
-Etats parties
+Champ d’application le 9 août 201912
+États parties
 
 Ratification
 Adhésion (A)
@@ -3449,8 +3457,8 @@ Entrée en vigueur
 2005
 2009
 
-RO 2004 2837 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299,
-2012 435, 2014 1427.
+RO 2004 2797 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299,
+2012 435, 2014 1427, 2019 2595.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -3458,7 +3466,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Convention-POP
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -3473,17 +3481,18 @@ Côte d’Ivoire
 Croatie
 Cuba
 Danemark a
-Iles Féroé
+Îles Féroé
 Djibouti
 Dominique
-Egypte
+Égypte
 El Salvador*
-Emirats arabes unis
-Equateur
-Erythrée
+Émirats arabes unis
+Équateur
+Érythrée
 Espagne*
 Estonie*
-Ethiopie
+Eswatini
+Éthiopie
 Fidji
 Finlande
 France
@@ -3498,16 +3507,15 @@ Guinée-Bissau
 Guyana
 Honduras
 Hongrie
-Iles Cook
-Iles Marshall
-Iles Salomon
+Îles Cook
+Îles Marshall
+Îles Salomon
 Inde*
 Indonésie
 Iran
+Iraq
 Irlande
 Islande
-Jamaïque
-Japon
 
 23 février
 12 février
@@ -3529,6 +3537,7 @@ Japon
 10 mars
 28 mai
 7 novembre
+13 janvier
 9 janvier
 20 juin
 3 septembre
@@ -3550,10 +3559,9 @@ Japon
 13 janvier
 28 septembre
 6 février
+8 mars
 5 août
 29 mai
-1er juin
-30 août
 
 Entrée en vigueur
 
@@ -3577,6 +3585,7 @@ Entrée en vigueur
 2005 A
 2004
 2008 A
+2006 A
 2003
 2001
 2002
@@ -3598,10 +3607,9 @@ Entrée en vigueur
 2006
 2009
 2006
+2016 A
 2010
 2002
-2007
-2002 A
 
 24 mai
 13 mai
@@ -3623,6 +3631,7 @@ Entrée en vigueur
 8 juin
 26 août
 5 février
+13 avril
 17 mai
 17 mai
 17 mai
@@ -3644,9 +3653,8 @@ Entrée en vigueur
 13 avril
 27 décembre
 7 mai
+6 juin
 3 novembre
-17 mai
-30 août
 17 mai
 
 2007
@@ -3669,6 +3677,7 @@ Entrée en vigueur
 2005
 2004
 2009
+2006
 2004
 2004
 2004
@@ -3690,9 +3699,8 @@ Entrée en vigueur
 2006
 2009
 2006
+2016
 2010
-2004
-2007
 2004
 59
 
@@ -3700,11 +3708,13 @@ Entrée en vigueur
 
 Protection de l’équilibre écologique
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Jamaïque
+Japon
 Jordanie
 Kazakhstan
 Kenya
@@ -3720,7 +3730,7 @@ Libye
 Liechtenstein*
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Madagascar
 Malawi
 Maldives
@@ -3747,10 +3757,10 @@ Norvège
 Nouvelle-Zélande b
 Oman
 Ouganda
-Pakistan
-Palaos
-Panama
+Ouzbékistan*
 
+1er juin
+30 août
 8 novembre
 9 novembre
 24 septembre
@@ -3793,14 +3803,14 @@ Panama
 24 septembre
 19 janvier
 20 juillet
-17 avril
-8 septembre
-5 mars
+28 juin
 
 60
 
 Entrée en vigueur
 
+2007
+2002 A
 2004
 2007
 2004
@@ -3843,10 +3853,10 @@ Entrée en vigueur
 2004
 2005
 2004 A
-2008
-2011
-2003
+2019 A
 
+30 août
+17 mai
 6 février
 7 février
 23 décembre
@@ -3889,10 +3899,10 @@ Entrée en vigueur
 23 décembre
 19 avril
 18 octobre
-16 juillet
-7 décembre
-17 mai
+26 septembre
 
+2007
+2004
 2005
 2008
 2004
@@ -3935,19 +3945,21 @@ Entrée en vigueur
 2004
 2005
 2004
-2008
-2011
-2004
+2019
 
 0.814.03
 
 Convention-POP
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Pakistan
+Palaos
+Palestine
+Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* c
@@ -3981,7 +3993,6 @@ Sri Lanka
 Suède
 Suisse
 Suriname
-Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -3990,10 +4001,11 @@ Thaïlande
 Togo
 Tonga
 Trinité-et-Tobago
-Tunisie
-Turquie
-Tuvalu
 
+17 avril
+8 septembre
+29 décembre
+5 mars
 7 octobre
 1er avril
 28 janvier
@@ -4027,7 +4039,6 @@ Tuvalu
 8 mai
 30 juillet
 20 septembre
-13 janvier
 5 août
 8 février
 30 avril
@@ -4036,12 +4047,13 @@ Tuvalu
 22 juillet
 23 octobre
 13 décembre
-17 juin
-14 octobre
-19 janvier
 
 Entrée en vigueur
 
+2008
+2011
+2017 A
+2003
 2003
 2004
 2002
@@ -4075,7 +4087,6 @@ Entrée en vigueur
 2002
 2003
 2011
-2006 A
 2005
 2007
 2004
@@ -4084,10 +4095,11 @@ Entrée en vigueur
 2004
 2009
 2002 A
-2004
-2009
-2004 A
 
+16 juillet
+7 décembre
+29 mars
+17 mai
 17 mai
 30 juin
 17 mai
@@ -4121,7 +4133,6 @@ Entrée en vigueur
 17 mai
 17 mai
 19 décembre
-13 avril
 3 novembre
 9 mai
 29 juillet
@@ -4130,10 +4141,11 @@ Entrée en vigueur
 20 octobre
 21 janvier
 17 mai
-15 septembre
-12 janvier
-17 mai
 
+2008
+2011
+2018
+2004
 2004
 2004
 2004
@@ -4167,15 +4179,11 @@ Entrée en vigueur
 2004
 2004
 2011
-2006
 2005
 2007
 2004
 2004
 2005
-2004
-2010
-2004
 2004
 2010
 2004
@@ -4185,11 +4193,14 @@ Entrée en vigueur
 
 Protection de l’équilibre écologique
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Tunisie
+Turquie
+Tuvalu
 Ukraine
 Union européenne (UE)*
 Uruguay
@@ -4200,6 +4211,9 @@ Yémen
 Zambie
 Zimbabwe
 
+17 juin
+14 octobre
+19 janvier
 25 septembre
 16 novembre
 9 février
@@ -4212,6 +4226,9 @@ Zimbabwe
 
 Entrée en vigueur
 
+2004
+2009
+2004 A
 2007
 2004
 2004
@@ -4222,6 +4239,9 @@ Entrée en vigueur
 2006
 2012
 
+15 septembre
+12 janvier
+17 mai
 24 décembre
 14 février
 17 mai
@@ -4232,6 +4252,9 @@ Entrée en vigueur
 5 octobre
 30 mai
 
+2004
+2010
+2004
 2007
 2005
 2004
@@ -4245,7 +4268,9 @@ Entrée en vigueur
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 a La Convention ne s’applique pas au Groenland.
 b La Convention ne s’applique pas aux Tokélaou.
 c Pour le Royaume en Europe.
