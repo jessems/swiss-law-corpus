@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2018-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20181218/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20181218-it-pdf-a.pdf"
+version: "2019-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20190809/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20190809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20031
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 18 dicembre 2018)
+(Stato 9 agosto 2019)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -3266,7 +3266,7 @@ ne fornisce un estratto finale alle.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 3 giugno 201412
+Campo d’applicazione il 9 agosto 201912
 Stati partecipanti
 
 Ratifica
@@ -3434,11 +3434,6 @@ Entrata in vigore
 11 novembre
 5 giugno
 
-Completa quelli in RU 2004 2797 4353, 2005 4443, 2006 849, 2007 597 5089,
-2009 3725, 2010 2299, 2012 435 e 2014 1427.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
 2013
 2005
 2006
@@ -3478,6 +3473,11 @@ DFAE (www.dfae.admin.ch/trattati).
 2004
 2005
 
+RU 2004 2797 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299, 2012
+435, 2014 1427 e 2019 2595.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
 0.814.03
 
 Conv. POP
@@ -3507,6 +3507,7 @@ El Salvador*
 Emirati Arabi Uniti
 Eritrea
 Estonia*
+Eswatini
 Etiopia
 Figi
 Filippine
@@ -3530,8 +3531,7 @@ Honduras
 India*
 Indonesia
 Iran
-Irlanda
-Islanda
+Iraq
 
 22 ottobre
 23 febbraio
@@ -3553,6 +3553,7 @@ Islanda
 11 luglio
 10 marzo
 7 novembre
+13 gennaio
 9 gennaio
 20 giugno
 27 febbraio
@@ -3576,8 +3577,7 @@ Islanda
 13 gennaio
 28 settembre
 6 febbraio
-5 agosto
-29 maggio
+8 marzo
 
 Entrata in vigore
 
@@ -3601,6 +3601,7 @@ Entrata in vigore
 2002
 2005 A
 2008 A
+2006 A
 2003
 2001
 2004
@@ -3624,8 +3625,7 @@ Entrata in vigore
 2006
 2009
 2006
-2010
-2002
+2016 A
 
 20 gennaio
 24 maggio
@@ -3647,6 +3647,7 @@ Entrata in vigore
 17 maggio
 8 giugno
 5 febbraio
+13 aprile
 17 maggio
 17 maggio
 27 maggio
@@ -3670,8 +3671,7 @@ Entrata in vigore
 13 aprile
 27 dicembre
 7 maggio
-3 novembre
-17 maggio
+6 giugno
 
 2009
 2007
@@ -3693,6 +3693,7 @@ Entrata in vigore
 2004
 2005
 2009
+2006
 2004
 2004
 2004
@@ -3716,8 +3717,7 @@ Entrata in vigore
 2006
 2009
 2006
-2010
-2004
+2016
 59
 
 0.814.03
@@ -3729,6 +3729,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Irlanda
+Islanda
 Isole Cook
 Isole Marshall
 Kazakistan
@@ -3745,7 +3747,7 @@ Libia
 Liechtenstein*
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Madagascar
 Malawi
 Maldive
@@ -3772,9 +3774,9 @@ Norvegia
 Nuova Zelanda b
 Oman
 Paesi Bassi* c
-Pakistan
-Palau
 
+5 agosto
+29 maggio
 29 giugno
 27 gennaio
 9 novembre
@@ -3818,13 +3820,13 @@ Palau
 24 settembre
 19 gennaio
 28 gennaio
-17 aprile
-8 settembre
 
 60
 
 Entrata in vigore
 
+2010
+2002
 2004 A
 2003 A
 2007
@@ -3868,9 +3870,9 @@ Entrata in vigore
 2004
 2005
 2002
-2008
-2011
 
+3 novembre
+17 maggio
 27 settembre
 17 maggio
 7 febbraio
@@ -3914,9 +3916,9 @@ Entrata in vigore
 23 dicembre
 19 aprile
 17 maggio
-16 luglio
-7 dicembre
 
+2010
+2004
 2004
 2004
 2008
@@ -3960,8 +3962,6 @@ Entrata in vigore
 2004
 2005
 2004
-2008
-2011
 
 0.814.03
 
@@ -3972,6 +3972,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Pakistan
+Palau
+Palestina
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -4005,7 +4008,6 @@ Sudan
 Suriname
 Svezia
 Svizzera
-Swaziland
 Tagikistan
 Tanzania
 Thailandia
@@ -4015,9 +4017,10 @@ Trinidad e Tobago
 Tunisia
 Turchia
 Tuvalu
-Ucraina
-Uganda
 
+17 aprile
+8 settembre
+29 dicembre
 5 marzo
 7 ottobre
 1° aprile
@@ -4051,7 +4054,6 @@ Uganda
 20 settembre
 8 maggio
 30 luglio
-13 gennaio
 8 febbraio
 30 aprile
 31 gennaio
@@ -4061,11 +4063,12 @@ Uganda
 17 giugno
 14 ottobre
 19 gennaio
-25 settembre
-20 luglio
 
 Entrata in vigore
 
+2008
+2011
+2017 A
 2003
 2003
 2004
@@ -4099,7 +4102,6 @@ Entrata in vigore
 2011
 2002
 2003
-2006 A
 2007
 2004
 2005
@@ -4109,9 +4111,10 @@ Entrata in vigore
 2004
 2009
 2004 A
-2007
-2004 A
 
+16 luglio
+7 dicembre
+29 marzo
 17 maggio
 17 maggio
 30 giugno
@@ -4145,7 +4148,6 @@ Entrata in vigore
 19 dicembre
 17 maggio
 17 maggio
-13 aprile
 9 maggio
 29 luglio
 1° maggio
@@ -4155,9 +4157,10 @@ Entrata in vigore
 15 settembre
 12 gennaio
 17 maggio
-24 dicembre
-18 ottobre
 
+2008
+2011
+2018
 2004
 2004
 2004
@@ -4191,7 +4194,6 @@ Entrata in vigore
 2011
 2004
 2004
-2006
 2007
 2004
 2005
@@ -4200,8 +4202,6 @@ Entrata in vigore
 2004
 2004
 2010
-2004
-2007
 2004
 61
 
@@ -4214,9 +4214,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ucraina
+Uganda
 Ungheria
 Unione Europea*
 Uruguay
+Uzbekistan*
 Vanuatu*
 Venezuela*
 Vietnam
@@ -4224,9 +4227,12 @@ Yemen
 Zambia
 Zimbabwe
 
+25 settembre
+20 luglio
 14 marzo
 16 novembre
 9 febbraio
+28 giugno
 16 settembre
 19 aprile
 22 luglio
@@ -4244,9 +4250,12 @@ c
 
 Entrata in vigore
 
+2007
+2004 A
 2008
 2004
 2004
+2019 A
 2005
 2005
 2002
@@ -4254,9 +4263,12 @@ Entrata in vigore
 2006
 2012
 
+24 dicembre
+18 ottobre
 12 giugno
 14 febbraio
 17 maggio
+26 settembre
 15 dicembre
 18 luglio
 17 maggio
@@ -4264,9 +4276,12 @@ Entrata in vigore
 5 ottobre
 30 maggio
 
+2007
+2004
 2008
 2005
 2004
+2019
 2005
 2005
 2004
@@ -4274,10 +4289,11 @@ Entrata in vigore
 2006
 2012
 
-Le riserve e dichiarazioni non sono pubblicate nella RU.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des
+Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto interna-zionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Conv. non si applica alla Groenlandia.
 La Conv. non vale per Tokelau.
 Al Regno in Europa.

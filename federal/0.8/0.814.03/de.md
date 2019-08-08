@@ -4,13 +4,14 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2018-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20181218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20181218-de-pdf-a.pdf"
+version: "2019-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20190809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20190809-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.814.03
 Übersetzung
+
+0.814.03
 
 Stockholmer Übereinkommen
 über persistente organische Schadstoffe
@@ -20,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20031
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 18. Dezember 2018)
+(Stand am 9. August 2019)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -3247,7 +3248,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 3. Juni 201412
+Geltungsbereich am 9. August 201912
 Vertragsstaaten
 
 Ratifikation
@@ -3289,7 +3290,7 @@ Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarka
+Dänemark a
 Färöer
 Deutschland
 Dominica
@@ -3445,8 +3446,8 @@ Dschibuti
 2004
 
 AS 2004 2797 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299,
-2012 435 und 2014 1427. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2012 435, 2014 1427 und 2019 2595. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.03
 
@@ -3464,6 +3465,7 @@ Ecuador
 El Salvador*
 Eritrea
 Estland*
+Eswatini
 Europäische Union*
 Fidschi
 Finnland
@@ -3480,6 +3482,7 @@ Guyana
 Honduras
 Indien*
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -3502,8 +3505,6 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)*
-Kroatien
-Kuba
 
 7. Juni
 2004
@@ -3512,6 +3513,8 @@ Kuba
 10. März
 2005 B
 7. November 2008 B
+13. Januar
+2006 B
 16. November 2004
 20. Juni
 2001
@@ -3539,6 +3542,8 @@ Kuba
 13. Januar
 2006
 28. September 2009
+8. März
+2016 B
 6. Februar
 2006
 5. August
@@ -3577,9 +3582,6 @@ Kuba
 2002 B
 25. Januar
 2007
-30. Januar
-2007
-21. Dezember 2007
 
 5. September 2004
 25. August
@@ -3588,6 +3590,8 @@ Kuba
 2005
 5. Februar
 2009
+13. April
+2006
 14. Februar
 2005
 17. Mai
@@ -3617,6 +3621,8 @@ Kuba
 13. April
 2006
 27. Dezember 2009
+6. Juni
+2016
 7. Mai
 2006
 3. November 2010
@@ -3657,10 +3663,6 @@ Kuba
 2004
 25. April
 2007
-30. April
-2007
-20. März
-2008
 63
 
 0.814.03
@@ -3675,6 +3677,8 @@ Inkrafttreten
 
 Beitritt (B)
 
+Kroatien
+Kuba
 Kuwait
 Laos
 Lesotho
@@ -3693,7 +3697,6 @@ Marokko
 Marshallinseln
 Mauretanien
 Mauritius*
-Mazedonien
 Mexiko
 Mikronesien*
 Moldau*
@@ -3705,22 +3708,24 @@ Myanmar
 Namibia
 Nauru
 Nepal
-Neuseelandb
+Neuseeland b
 Nicaragua
 Niederlande* c
 Niger
 Nigeria
 Niue
+Nordmazedonien
 Norwegen
 Oman
 Österreich*
 Pakistan
+Palästina
 Palau
-Panama
-Papua-Neuguinea
-Paraguay
 64
 
+30. Januar
+2007
+21. Dezember 2007
 12. Juni
 2006
 28. Juni
@@ -3753,8 +3758,6 @@ Paraguay
 2005
 13. Juli
 2004
-27. Mai
-2004
 10. Februar
 2003
 15. Juli
@@ -3786,6 +3789,8 @@ Paraguay
 24. Mai
 2004
 2. September 2005
+27. Mai
+2004
 11. Juli
 2002
 19. Januar
@@ -3794,14 +3799,13 @@ Paraguay
 2002
 17. April
 2008
+29. Dezember 2017 B
 8. September 2011
-5. März
-2003
-7. Oktober
-2003
-1. April
-2004
 
+30. April
+2007
+20. März
+2008
 10. September 2006
 26. September 2006
 17. Mai
@@ -3834,8 +3838,6 @@ Paraguay
 2005
 11. Oktober
 2004
-25. August
-2004
 17. Mai
 2004
 13. Oktober
@@ -3867,6 +3869,8 @@ Paraguay
 22. August
 2004
 1. Dezember 2005
+25. August
+2004
 17. Mai
 2004
 19. April
@@ -3875,13 +3879,9 @@ Paraguay
 2004
 16. Juli
 2008
+29. März
+2018
 7. Dezember 2011
-17. Mai
-2004
-17. Mai
-2004
-30. Juni
-2004
 
 0.814.03
 
@@ -3895,6 +3895,9 @@ Inkrafttreten
 
 Beitritt (B)
 
+Panama
+Papua-Neuguinea
+Paraguay
 Peru
 Philippinen
 Polen
@@ -3926,7 +3929,6 @@ St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
-Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -3937,9 +3939,13 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
-Türkei
-Tuvalu
 
+5. März
+2003
+7. Oktober
+2003
+1. April
+2004
 14. September 2005
 27. Februar
 2004
@@ -3996,8 +4002,6 @@ Tuvalu
 29. August
 2006
 20. September 2011
-13. Januar
-2006 B
 5. August
 2005
 8. Februar
@@ -4017,11 +4021,13 @@ Tuvalu
 2002
 17. Juni
 2004
-14. Oktober
-2009
-19. Januar
-2004 B
 
+17. Mai
+2004
+17. Mai
+2004
+30. Juni
+2004
 13. Dezember 2005
 27. Mai
 2004
@@ -4078,8 +4084,6 @@ Tuvalu
 2004
 27. November 2006
 19. Dezember 2011
-13. April
-2006
 3. November 2005
 9. Mai
 2007
@@ -4098,10 +4102,6 @@ Tuvalu
 17. Mai
 2004
 15. September 2004
-12. Januar
-2010
-17. Mai
-2004
 65
 
 0.814.03
@@ -4116,10 +4116,13 @@ Inkrafttreten
 
 Beitritt (B)
 
+Türkei
+Tuvalu
 Uganda
 Ukraine
 Ungarn
 Uruguay
+Usbekistan*
 Vanuatu*
 Venezuela*
 Vereinigte Arabische Emirate
@@ -4135,6 +4138,10 @@ c
 
 66
 
+14. Oktober
+2009
+19. Januar
+2004 B
 20. Juli
 2004 B
 25. September 2007
@@ -4142,6 +4149,8 @@ c
 2008
 9. Februar
 2004
+28. Juni
+2019 B
 16. September 2005
 19. April
 2005
@@ -4156,6 +4165,10 @@ c
 7. März
 2005 B
 
+12. Januar
+2010
+17. Mai
+2004
 18. Oktober
 2004
 24. Dezember 2007
@@ -4163,6 +4176,7 @@ c
 2008
 17. Mai
 2004
+26. September 2019
 15. Dezember 2005
 18. Juli
 2005
@@ -4177,9 +4191,8 @@ c
 5. Juni
 2005
 
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
 Das Übereinkommen gilt nicht für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
