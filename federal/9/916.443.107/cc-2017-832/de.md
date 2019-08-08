@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2019-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190807/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190807-de-pdf-a.pdf"
+version: "2019-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190809-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 7. August 2019)
+vom 18. Dezember 2017 (Stand am 9. August 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -120,10 +120,11 @@ Eingefügt durch Ziff. I der V des BLV vom 13. Juni 2018, in Kraft seit 15. Juni
 (AS 2018 2327).
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
-Fassung gemäss Ziff. I der V des BLV vom 5. Aug. 2019, in Kraft seit 7. Aug. 2019
-(AS 2019 2467).
-Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
-2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1270, ABl. L 200 vom 29.7.2019, S. 44.
+Fassung gemäss Ziff. I der V des BLV vom 7. Aug. 2019, in Kraft seit 9. Aug. 2019
+(AS 2019 2475).
+Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in
+bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
+2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1327, ABl. L 206 vom 6.8.2019, S. 31.
 Richtlinie 2002/60/EG des Rates vom 27. Juni 2002 zur Festlegung von besonderen
 Vorschriften für die Bekämpfung der Afrikanischen Schweinepest sowie zur Änderungen
 der Richtlinie 92/119/EWG hinsichtlich der Teschener Krankheit und der Afrikanischen
@@ -253,8 +254,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/1270, ABl. L 200 vom
-29.7.2019, S. 44.
+durch Durchführungsbeschluss (EU) 2019/1327, ABl. L 206 vom
+6.8.2019, S. 31.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -281,13 +282,12 @@ Durchführungsbeschlusses 2014/709/EU:
 Belgien
 Bulgarien
 Estland
-Lettland
-Litauen
 
 24
 
-Fassung gemäss Ziff. II der V des BLV vom 5. Aug. 2019, in Kraft seit 7. Aug. 2019
-(AS 2019 2467).
+Fassung gemäss Ziff. II der V des BLV vom 5. Aug. 2019 (AS 2019 2467). Bereinigt
+gemäss Ziff. II der V des BLV vom 7. Aug. 2019, in Kraft seit 9. Aug. 2019
+(AS 2019 2475).
 
 5
 
@@ -295,6 +295,8 @@ Fassung gemäss Ziff. II der V des BLV vom 5. Aug. 2019, in Kraft seit 7. Aug. 2
 
 Landwirtschaftliche Produktion
 
+Lettland
+Litauen
 Polen
 Rumänien
 Ungarn
@@ -325,25 +327,21 @@ In folgendem Mitgliedstaat der EU bestehen Gebiete nach dem Anhang Teil IV des
 Durchführungsbeschlusses 2014/709/EU:
 Italien
 
+6
+
+Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
+im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
+
 2
+
+916.443.107
 
 Seuchengebiete
 
 Es gibt keine Mitgliedstaaten der EU mit Seuchengebieten nach der Richtlinie
 2002/60/EG25, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
 
-25
-
-6
-
-Siehe Fussnote zu Art. 2 Bst. b.
-
-Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
-im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
-
 3
-
-916.443.107
 
 Schutzzonen und Überwachungszonen
 
@@ -365,8 +363,10 @@ In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
 festgelegt:
 Slowakei
 
+25
 26
 
+Siehe Fussnote zu Art. 2 Bst. b.
 Siehe Fussnote zu Art. 2 Bst. b.
 
 7
