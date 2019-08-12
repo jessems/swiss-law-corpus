@@ -1,261 +1,359 @@
 ---
 jurisdiction: "SG"
 number: "813.51"
-title: "Dekret über die Ausgleichsbeiträge an die katholischen Kirchgemeinden"
+title: "Dekret über den Finanzausgleich (Ausgleichsdekret)"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/813.51/versions/1160/show_as_json"
+version: "2019-08-13"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/813.51/versions/2793/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15173"
 format: "lexwork"
 ---
 
 813.51
 
-Dekret<br>über die Ausgleichsbeiträge an die katholischen Kirchgemeinden (Ausgleichsdekret)
+Dekret<br>über den Finanzausgleich (Ausgleichsdekret)
 
-vom 22.06.1982 (Stand 14.06.2011)
+(AuD)
+
+vom 18.06.2019 (Stand 13.08.2019)
 
 Das Katholische Kollegium des Kantons St.Gallen
 
 erlässt
 
-in Anwendung von Art. 24 Abs. 1 und Art. 58 der Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen vom 18. September 1979[^1] und
+gestützt auf Art. 24 Abs. 1 und Art. 58 der Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen vom 18. September 1979 sowie Art. 9 Abs. 2 des Steuergesetzes vom 9. April 1998
 
-gestützt auf Art. 200 Abs. 3 des kantonalen Steuergesetzes vom 23. Juni 1970[^2]
-
-als Dekret:[^3]
+als Dekret:[^1]
 
 # (1.) I. Allgemeine Bestimmungen
 
-###### Art. 1 Ausgleichsreserve
+###### Art. 1 Beitragsarten
 
-<sup>1</sup> Der Konfessionsteil unterhält eine Ausgleichsreserve zugunsten der Kirchgemeinden.
+<sup>1</sup> Im Rahmen des Finanzausgleichs werden an Kirchgemeinden ausgerichtet:
 
-<sup>2</sup> Der Reserve werden die Ausgleichsbeiträge gemäss staatlicher Steuergesetzgebung[^4] zugewiesen.
+- a) Ausgleichsbeiträge für:
+  -  den Ressourcenausgleich;
+  -  den Lastenausgleich Personal;
+  -  den Lastenausgleich Liegenschaften des Verwaltungsvermögens;
+- b) Investitionsbeiträge;
+- c) Beiträge an besondere Aufwendungen;
+- d) Vereinigungsbeiträge.
 
-<sup>3</sup> Mit der Reserve werden Ausgleichsbeiträge an die Kirchgemeinden gewährleistet und langfristig sichergestellt.
+<sup>2</sup> Ausgleichsbeiträge können kumuliert ausgerichtet werden.
 
-###### Art. 2 Ausgleichsbeiträge
+<sup>3</sup> Investitionsbeiträge sowie Beiträge an besondere Aufwendungen und Vereinigungsbeiträge werden unabhängig von einer Ausgleichsberechtigung und von der Leistung von Ausgleichsbeiträgen ausgerichtet.
 
-<sup>1</sup> Ausgleichsbeiträge werden den mit hohen Steuern belasteten Kirchgemeinden ausgerichtet. Dabei ist die Höhe des Gesamtgemeindesteuerfusses zu berücksichtigen.
+###### Art. 2 Beiträge an Zweck- und Gemeindeverbände
 
-<sup>2</sup> Sie dienen zur Finanzierung der Kirchgemeindeaufgaben im Rahmen eines sparsamen Haushaltes.
+<sup>1</sup> Ausgleichsbeiträge für den Lastenausgleich Personal und Beiträge an besondere Aufwendungen können an Zweck- und Gemeindeverbände ausgerichtet werden.
 
-###### Art. 2<sup>bis</sup>\* Finanzierung gemeindeübergreifender Aufgaben
+<sup>2</sup> Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften insbesondere über die Voraussetzungen für die Ausrichtung und die Berechnung von Beiträgen.
 
-<sup>1</sup> Aus Mitteln des Finanzausgleichs können zur Entlastung der Kirchgemeinden folgende regionalen und überregionalen Kirchgemeindeaufgaben finanziert oder mitfinanziert werden:
+###### Art. 3 Zweckgebundenheit von Beiträgen
 
-- a) Anteile des Katholischen Konfessionsteils an die Spitalseelsorge;
-- b) Anteile des Katholischen Konfessionsteils an die Gefängnisseelsorge;
-- c) Anteile des Katholischen Konfessionsteils an die Anderssprachigen-Seelsorge;
-- d) Anteile des Katholischen Konfessionsteils an den Kirchlichen Sozialdienst an Berufsschulen.
+<sup>1</sup> Ausgleichsbeiträge des Lastenausgleichs Liegenschaften des Verwaltungsvermögens sowie Beiträge an besondere Aufwendungen und Investitionsbeiträge werden zweckgebunden, Ausgleichsbeiträge des Ressourcenausgleichs und des Lastenausgleichs Personal werden ohne Zweckbindung ausgerichtet.
 
-###### Art. 3\* Beitragsarten
+<sup>2</sup> Über die Verwendung der Vereinigungsbeiträge entscheiden die beteiligten Kirchgemeinden nach freiem Ermessen.
 
-<sup>1</sup> Ausgleichsbeiträge sind:
+###### Art. 4 Gemeindeübergreifende Aufgabenerfüllung und Vorteilsausgleich
 
-- a) Personalkostenbeiträge;
-- b) Betriebsbeiträge;
-- c) Steuerfussbeiträge;
-- d) Abschreibungsbeiträge;
-- e) Vereinigungsbeiträge.
+<sup>1</sup> Der Katholische Konfessionsteil kann aus Mitteln des Finanzausgleichs:
 
-<sup>2</sup> Personalkosten- und Betriebsbeiträge können nicht neben Steuerfussbeiträgen bezogen werden.
+- a) die gemeindeübergreifende Erfüllung von Kirchgemeindeaufgaben finanzieren oder mitfinanzieren;
+- b) Aufwendungen von Kirchgemeinden bei Erfüllung von Kirchgemeindeaufgaben abgelten, wenn anderen Kirchgemeinden aus der Erfüllung dieser Aufgaben besondere Vorteile erwachsen.
 
-###### Art. 4 Zuständigkeit a) Kollegium
+<sup>2</sup> Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften.
 
-<sup>1</sup> Das Kollegium beschliesst jährlich mit dem Voranschlag des Konfessionsteils über den Gesamtbetrag der Ausgleichsbeiträge.
+###### Art. 5 Verwendung und Rückerstattung von Beiträgen
 
-<sup>2</sup> Dieser Gesamtbetrag dient dem Administrationsrat als Richtlinie für seine Beschlüsse.
+<sup>1</sup> Die Kirchgemeinden verwenden die ihnen ausgerichteten Beiträge im Rahmen eines sparsamen Haushalts.
 
-<sup>3</sup> Erfordert der Vollzug dieser Beschlüsse zusätzliche Mittel, begründet der Administrationsrat dies im Amtsbericht.
+<sup>2</sup> Soweit Kirchgemeinden aus der Ausrichtung von Ausgleichsbeiträgen einen Ertragsüberschuss erzielen, legen sie diesen in die Reserve für den Rechnungsausgleich ein.
 
-###### Art. 5 b) Administrationsrat
+<sup>3</sup> Unrechtmässig erhaltene Beiträge sind zurückzuerstatten.
 
-<sup>1</sup> Der Administrationsrat beschliesst jährlich:
+###### Art. 6 Ausgleichsreserve
 
-- a) den minimalen Gesamtgemeindesteuerfuss als Voraussetzung des Anspruchs auf Ausgleichsbeiträge;
-- b) die Abstufung der Personalkostenbeiträge;
-- c) den für Betriebs-, Steuerfuss- und Abschreibungsbeiträge massgebenden Grenzsteuerfuss, welcher den durchschnittlichen Kirchgemeindesteuerfuss nicht überschreiten soll;
-- d) die Ansätze der an Abschreibungsbeiträge gebundenen steuerlichen Eigenleistung.
+<sup>1</sup> Der Katholische Konfessionsteil führt eine Ausgleichsreserve.
 
-<sup>2</sup> Diese Beschlüsse werden dem Kollegium und den Kirchgemeinden mitgeteilt.
+<sup>2</sup> Die Ausgleichsreserve wird durch die Einlage der Beiträge des Kantons nach Art. 9 des Steuergesetzes vom 9. April 1998[^2] geäufnet.
 
-###### Art. 6 Gesamtgemeindesteuerfuss
+<sup>3</sup> Die Beiträge nach diesem Dekret werden zulasten der Ausgleichsreserve ausgerichtet.
 
-<sup>1</sup> Der Gesamtgemeindesteuerfuss einer Kirchgemeinde ergibt sich aus den Steuerfüssen der politischen Gemeinde, der Schul- und der Kirchgemeinde mit Einschluss der Zentralsteuer des Konfessionsteils.
+# (2.) II. Ausgleichsbeiträge
 
-<sup>2</sup> Massgebend ist der Gesamtgemeindesteuerfuss des Vorjahres.
+## (2.1.) 1. Allgemeine Bestimmung
 
-<sup>3</sup> Bei der Festsetzung des minimalen Gesamtgemeindesteuerfusses ist die Entwicklung der durchschnittlichen Gesamtsteuerbelastung aller Kirchgemeinden zu berücksichtigen.
+###### Art. 7 Ermittlung der Bemessungsgrössen für die Ausgleichsberechtigung
 
-###### Art. 7 Verrechnung und Rückerstattung
+<sup>1</sup> Die Bemessungsgrössen für die Ausgleichsberechtigung des Ressourcenausgleichs und des Lastenausgleichs Personal werden nach dem Durchschnitt der drei Rechnungsjahre, die der Berechnung des Ausgleichsbeitrags vorangegangen sind, ermittelt.
 
-<sup>1</sup> Soweit ein Rechnungsvorschlag aufgrund von Ausgleichsbeiträgen erzielt wird, ist er auf Ausgleichsbeiträge der folgenden drei Jahre anzurechnen.
+## (2.2.) 2. Ressourcenausgleich
 
-<sup>2</sup> Unrechtmässig erhaltene Ausgleichsbeiträge sind rückzuerstatten.
+###### Art. 8. Grundsatz
 
-# (2.) II. Personalkostenbeiträge
+<sup>1</sup> Der Ressourcenausgleich erhöht die Mittelausstattung der Kirchgemeinden mit geringer Steuerkraft.
 
-###### Art. 8 Personalkosten
+<sup>2</sup> Er sieht den Ausgleich der Steuerkraft der Kirchgemeinden je Katholikin oder Katholik vor.
 
-<sup>1</sup> Die Personalkosten umfassen die Nettoaufwendungen der Kirchgemeinde für Gehälter und Personalversicherungen mit Ausschluss der Kirchgemeindeverwaltung.
+<sup>3</sup> Der Administrationsrat erlässt durch Reglement Vorschriften über die Berechnung der Steuerkraft.
 
-<sup>2</sup> Massgebend sind die in der zuletzt abgelegten Jahresrechnung ausgewiesenen Personalkosten.
+###### Art. 9 Ausgleichsberechtigung
 
-###### Art. 9 Personalkostenfaktor
+<sup>1</sup> Die Kirchgemeinde ist ausgleichsberechtigt, wenn ihre durchschnittliche Steuerkraft je Katholikin oder Katholik tiefer ist als die durchschnittliche Steuerkraft aller Katholikinnen und Katholiken des Katholischen Konfessionsteils.
 
-<sup>1</sup> Der Personalkostenfaktor ergibt sich aus der Multiplikation der Personalkosten mit dem Gesamtgemeindesteuerfuss, dividiert durch den Ertrag der einfachen Steuer der Kirchgemeinde.
+###### Art. 10 Ausgleichsbeitrag
 
-###### Art. 10 Bemessung
+<sup>1</sup> Für die Berechnung des Ausgleichsbeitrags wird die Differenz zwischen den nach Art. 9 dieses Dekrets ermittelten Werten der Steuerkraft mit der Zahl der Katholikinnen und Katholiken der ausgleichsberechtigten Kirchgemeinde multipliziert.
 
-<sup>1</sup> Die Personalkostenbeiträge werden in Prozenten der Personalkosten ausgerichtet.
+<sup>2</sup> Der ausgleichsberechtigten Kirchgemeinde wird ein Ausgleichsbeitrag in der Höhe eines prozentualen Anteils am Ergebnis nach Abs. 1 dieser Bestimmung, jedoch höchstens der Maximalbetrag, ausgerichtet.
 
-<sup>2</sup> Sie werden nach der Höhe der Personalkostenfaktoren abgestuft. Dabei ist der Durchschnitt der Personalkostenfaktoren aller Kirchgemeinden zu berücksichtigen.
+<sup>3</sup> Der Administrationsrat legt durch Reglement fest:
 
-<sup>3</sup> Die Personalkostenbeiträge sind so zu bemessen, dass in der Regel höchstens ein Viertel der Kirchgemeinden Steuerfussbeiträge bezieht.
+- a) die für den Ausgleichsbeitrag massgebenden prozentualen Anteile. Er bestimmt je einen Prozentsatz für:
+  -  Kirchgemeinden mit weniger als 1'000 Katholikinnen und Katholiken;
+  -  Kirchgemeinden mit 1'000 bis 2'000 Katholikinnen und Katholiken;
+  -  Kirchgemeinden mit mehr als 2'000 Katholikinnen und Katholiken;
+- b) den Maximalbetrag des Ausgleichsbeitrags in Prozenten der Steuerkraft.
 
-# (3.) III. Betriebsbeiträge
+## (2.3.) 3. Lastenausgleich Personal
 
 ###### Art. 11 Grundsatz
 
-<sup>1</sup> Betriebsbeiträge werden ausgerichtet, wenn der Steuerbedarf unter Berücksichtigung des Personalkostenbeitrages mit dem Ertrag des Grenzsteuerfusses[^5] nicht gedeckt werden kann.
+<sup>1</sup> Der Lastenausgleich Personal gleicht übermässige Belastungen der Kirchgemeinden infolge eines hohen Personalaufwands aus.
 
-###### Art. 12 Bemessung
+<sup>2</sup> Er sieht die Ausrichtung von Beiträgen an den überdurchschnittlichen Personalaufwand je Katholikin oder Katholik vor.
 
-<sup>1</sup> Der Betriebsbeitrag bemisst sich nach dem im Voranschlag ausgewiesenen Aufwandüberschuss. Er beträgt höchstens fünf Steuerprozente gemäss Steuerplan.
+###### Art. 12 Ausgleichsberechtigung
 
-<sup>2</sup> Der Administrationsrat kann für Kirchgemeinden mit geringem Ertrag der einfachen Steuer den Betriebsbeitrag bis auf höchstens zehn Steuerprozente erhöhen.
+<sup>1</sup> Die Kirchgemeinde ist ausgleichsberechtigt, wenn ihr tatsächlicher durchschnittlicher Personalaufwand je Katholikin oder Katholik höher ist als der tatsächliche durchschnittliche Personalaufwand. Dieser bemisst sich nach der Anzahl aller Katholikinnen und Katholiken des Katholischen Konfessionsteils.
 
-###### Art. 13 Aufwandüberschuss
+<sup>2</sup> Der Administrationsrat kann durch Reglement festlegen, dass anstelle des tatsächlichen Personalaufwands die jährlichen Stellenpläne Grundlage des Lastenausgleichs Personal bilden.
 
-<sup>1</sup> Bei der Berechnung des massgebenden Aufwandüberschusses sind im Voranschlag zu berücksichtigen:
+###### Art. 13 Ausgleichsbeitrag
 
-- a) der mutmassliche Aufwand der Verwaltungsrechnung ohne Verzinsung und Abschreibung von Investitionen und ohne freiwillige Einlagen in Fonde, Reserven und Rückstellungen;
-- b) die Erträge der Verwaltungsrechnung unter Einschluss der Bezüge aus Reserven und Rückstellungen;
-- c) der Steuerertrag gemäss Steuerplan;
-- d) allfällige Personalkostenbeiträge.
+<sup>1</sup> Für die Berechnung des Ausgleichsbeitrags wird die Differenz zwischen den nach Art. 12 dieses Dekrets ermittelten Werten des Personalaufwands mit der Zahl der Katholikinnen und Katholiken der ausgleichsberechtigten Kirchgemeinde multipliziert.
 
-# (4.) IV. Steuerfussbeiträge
+<sup>2</sup> Der ausgleichsberechtigten Kirchgemeinde wird ein Ausgleichsbeitrag in der Höhe des nach Abs. 1 dieser Bestimmung ermittelten Betrags, jedoch höchstens der Maximalbetrag, ausgerichtet.
+
+<sup>3</sup> Der Administrationsrat legt durch Reglement den Maximalbetrag des Ausgleichsbeitrags in Prozenten des Personalaufwands fest.
+
+## (2.4.) 4. Lastenausgleich Liegenschaften des Verwaltungsvermögens
 
 ###### Art. 14 Grundsatz
 
-<sup>1</sup> Steuerfussbeiträge werden ausgerichtet, wenn der Steuerbedarf trotz Ausrichtung von Personalkosten- und Betriebsbeiträgen mit dem Ertrag des Grenzsteuerfusses[^6] nicht gedeckt werden könnte.
+<sup>1</sup> Der Lastenausgleich Liegenschaften des Verwaltungsvermögens gleicht übermässige Belastungen der Kirchgemeinden infolge eines hohen Aufwandes für den ordentlichen Unterhalt der Liegenschaften des Verwaltungsvermögens (im Folgenden: Verwaltungsliegenschaften) aus.
 
-###### Art. 15 Bemessung
+###### Art. 15 Ausgleichsberechtigung
 
-<sup>1</sup> Der Steuerfussbeitrag bemisst sich nach dem anrechenbaren Steuerbedarf aufgrund des Voranschlages.
+<sup>1</sup> Grundlage der Ausgleichsberechtigung bildet der Mittelbedarf zur Finanzierung des Unterhalts der Verwaltungsliegenschaften der Kirchgemeinde.
 
-<sup>2</sup> Als anrechenbarer Steuerbedarf gilt jener Teil des Aufwandes, der durch den Steuerertrag und durch den Steuerfussbeitrag zu decken ist.
+<sup>2</sup> Der Mittelbedarf wird in Prozenten des Neuwerts der Verwaltungsliegenschaften gemäss Schätzung der Gebäudeversicherung des Kantons St.Gallen berechnet. Der Administrationsrat legt durch Reglement den Prozentsatz fest.
 
-<sup>3</sup> Für die Aufstellung des Voranschlages und die Berechnung des anrechenbaren Steuerbedarfes erlässt der Administrationsrat jährliche Weisungen.
+<sup>3</sup> Die Kirchgemeinde ist ausgleichsberechtigt, wenn ihr durchschnittlicher Mittelbedarf je Katholikin oder Katholik höher ist als der durchschnittliche Mittelbedarf. Dieser bemisst sich nach der Anzahl aller Katholikinnen und Katholiken des Katholischen Konfessionsteils.
 
-###### Art. 16 Kontrolle
+###### Art. 16 Ausgleichsbeitrag a) Berechnung
 
-<sup>1</sup> Kirchgemeinden, die Anspruch auf einen Steuerfussbeitrag erheben, haben Jahresrechnung und Voranschlag vor der Beschlussfassung der Bürgerschaft der Administration zur Kontrolle einzureichen.
+<sup>1</sup> Grundlage der Berechnung des Ausgleichsbeitrags bildet die Zahl der nach Massgabe des unterschiedlich hohen Unterhaltsaufwands mit Faktoren bewerteten Verwaltungsliegenschaften.
 
-<sup>2</sup> Die Kontrolle umfasst insbesondere die Angemessenheit der vollzogenen und geplanten Aufwendungen sowie des vorgesehenen Steuerplanes.
+<sup>2</sup> Der Administrationsrat legt durch Reglement die für Kirchen, Kapellen, Pfarrhäuser sowie Pfarreizentren und andere Verwaltungsliegenschaften massgebenden Faktoren fest. Daraus werden das Faktorentotal je Kirchgemeinde aufgrund der Zahl ihrer Verwaltungsliegenschaften und daraus das Faktorentotal aller Kirchgemeinden ermittelt.
 
-<sup>3</sup> Ergibt die Kontrolle Beanstandungen, wird der veranschlagte Steuerfussbeitrag geändert oder verweigert.
+<sup>3</sup> Der Mittelbedarf aller Kirchgemeinden nach Art. 15 Abs. 2 dieses Dekrets wird durch das Faktorentotal aller Kirchgemeinden dividiert, was den Mittelbedarf je Faktor ergibt.
 
-# (5.) V. Abschreibungsbeiträge
+###### Art. 17 b) Höhe
 
-###### Art. 17 Grundsatz
+<sup>1</sup> Der ausgleichsberechtigten Kirchgemeinde wird ein Ausgleichsbeitrag in der Höhe ihres Faktorentotals, das mit dem Mittelbedarf je Faktor nach Art. 16 Abs. 3 dieses Dekrets multipliziert wird, ausgerichtet.
 
-<sup>1</sup> Abschreibungsbeiträge werden ausgerichtet, wenn aufgrund von Investitionen jährliche Zinszahlungen und Abschreibungen des Verwaltungsvermögens vorgenommen werden.
+<sup>2</sup> Übersteigt der Ausgleichsbeitrag die für den ordentlichen Unterhalt benötigten Mittel, verwendet die ausgleichsberechtigte Kirchgemeinde die Differenz zur Äufnung der Pflichtreserve Verwaltungsliegenschaften.
 
-<sup>2</sup> Voraussetzungen für den Bezug von Abschreibungsbeiträgen sind:
+###### Art. 18 Pflichtreserve Verwaltungsliegenschaften
 
-- a) die Genehmigung des Kreditbeschlusses und des Abschreibungsplanes durch den Administrationsrat vor der Beschlussfassung der Bürgerschaft;
-- b)\* die Erhebung des Grenzsteuerfusses[^7] und einer zumutbaren steuerlichen Eigenleistung von höchstens zehn Prozent der einfachen Steuer.
+<sup>1</sup> Die Kirchgemeinde führt eine Pflichtreserve Verwaltungsliegenschaften.
 
-<sup>3</sup> Der Administrationsrat kann nachträglich die vorgesehene Abschreibungsdauer verkürzen oder verlängern. Eine Verlängerung über 25 Jahre hinaus ist nur ausnahmsweise aus wichtigen Gründen zulässig.\*
+<sup>2</sup> Sie verwendet die Pflichtreserve zur Finanzierung:
 
-###### Art. 18 Bemessung
+- a) des baulichen Unterhalts der Verwaltungsliegenschaften;
+- b) der Investitionen für Neubauten von Verwaltungsliegenschaften.
 
-<sup>1</sup> Der Abschreibungsbeitrag entspricht dem planmässigen Abschreibungsbetrag einschliesslich Schuldzinsen, vermindert um den Ertrag der steuerlichen Eigenleistung gemäss Steuerplan.
+###### Art. 19 Meldepflicht
 
-<sup>2</sup> Eine Veränderung des Gesamtgemeindesteuerfusses, die nicht auf die Kirchgemeinde zurückgeht, bleibt ohne Einfluss auf die Höhe der beschlossenen steuerlichen Eigenleistung und auf den Abschreibungsbeitrag.\*
+<sup>1</sup> Die ausgleichsberechtigte Kirchgemeinde meldet der Katholischen Administration unaufgefordert die ihr von der Gebäudeversicherung des Kantons St.Gallen übermittelten Schätzungswerte und deren Änderungen.
 
-<sup>3</sup> Für neue Kreditbeschlüsse während der Tilgung bereits beschlossener Investitionen wird die eingetretene Veränderung des Gesamtgemeindesteuerfusses bei der Festlegung der Abschreibungsbeiträge berücksichtigt.\*
+## (2.5.) 5. Anpassung der Beitragshöhe
 
-###### Art. 19 Ergänzende Vorschriften
+###### Art. 20 Technischer Steuerfuss
 
-<sup>1</sup> Der Administrationsrat erlässt ergänzende Vorschriften über Investitionen von Kirchgemeinden, die Abschreibungsbeiträge beanspruchen.
+<sup>1</sup> Das Katholische Kollegium legt den oberen und den unteren technischen Steuerfuss fest.
 
-# (5<sup>bis</sup>.) V<sup>bis</sup>. Vereinigungsbeiträge\*
+<sup>2</sup> Der technische Steuerfuss dient als Berechnungsgrösse für die Anpassung der Beitragshöhe.
 
-###### Art. 19<sup>bis</sup>\* Grundsatz
+###### Art. 21 Kürzung und Erhöhung der Ausgleichsbeiträge a) Grundsätze
 
-<sup>1</sup> Für die Vereinigung von Kirchgemeinden werden Beiträge an die administrativen Kosten der Vereinigungsvorbereitung einerseits und befristete Steuerfussausgleichsbeiträge an vereinigte Kirchgemeinden anderseits ausgerichtet. Zusätzlich können Entschuldungsbeiträge ausgerichtet werden.
+<sup>1</sup> Ergibt die Berechnung der einer Kirchgemeinde zustehenden Ausgleichsbeiträge, dass sie mit deren Ausrichtung einen tieferen Steuerfuss als den unteren technischen Steuerfuss festlegen könnte, werden die Ausgleichsbeiträge gekürzt.
 
-<sup>2</sup> Der Administrationsrat legt die Details in einem Reglement fest.
+<sup>2</sup> Ergibt die Berechnung der einer Kirchgemeinde zustehenden Ausgleichsbeiträge, dass sie trotz deren Ausrichtung einen höheren Steuerfuss als den oberen technischen Steuerfuss festlegen müsste, werden die Ausgleichsbeiträge erhöht.
 
-# (6.) VI. Aufsicht
+<sup>3</sup> Die Zentralsteuer sowie Spezialsteuern werden nicht berücksichtigt.
 
-###### Art. 20 Administrationsrat
+###### Art. 22 b) Umfang
 
-<sup>1</sup> Der Administrationsrat überwacht den Vollzug der Vorschriften über die Ausgleichsbeiträge.
+<sup>1</sup> Kürzung und Erhöhung der Ausgleichsbeiträge erfolgen anteilmässig nach Massgabe der einzelnen der Kirchgemeinde auszurichtenden Ausgleichsbeiträge für den Ressourcenausgleich, den Lastenausgleich Personal und den Lastenausgleich Liegenschaften des Verwaltungsvermögens.
 
-<sup>2</sup> Er kann besondere Kontrollen anordnen.
+# (3.) III. Investitionsbeiträge
 
-###### Art. 21 Einsprachen
+###### Art. 23 Grundsatz
 
-<sup>1</sup> Soweit der Administrationsrat die Bemessung der Ausgleichsbeiträge der Administration überträgt[^8], sind Einsprachen innert 30 Tagen dem Administrationsrat einzureichen.
+<sup>1</sup> Investitionsbeiträge werden an bauliche Investitionen in Verwaltungsliegenschaften, die nicht über die Pflichtreserve Verwaltungsliegenschaften finanziert werden können und zu aktivieren sind, ausgerichtet.
 
-<sup>2</sup> Beschlüsse des Administrationsrates über die Bemessung der Ausgleichsbeiträge sind endgültig.
+###### Art. 24 Beitragsgesuch
 
-# (7.) VII. Schlussbestimmungen
+<sup>1</sup> Die Kirchgemeinde unterbreitet dem Administrationsrat das Gesuch um Ausrichtung eines Investitionsbeitrags.
 
-###### Art. 22 Aufhebung bisherigen Rechts
+<sup>2</sup> Sie beschreibt im Gesuch das die Investition auslösende Vorhaben und legt den Kostenvoranschlag bei.
 
-<sup>1</sup> Das Reglement über die Verteilung der staatlichen Ausgleichsbeiträge an die katholischen Kirchgemeinden des Kantons St.Gallen vom 7. Juni 1946[^9] wird aufgehoben.
+###### Art. 25 Beitrag a) Berechnung
 
-###### Art. 23 Fakultatives Referendum
+<sup>1</sup> Grundlage der Berechnung des Investitionsbeitrags bildet der massgebende Beitragssatz.
 
-<sup>1</sup> Dieses Dekret über die Ausgleichsbeiträge an die katholischen Kirchgemeinden (Ausgleichsdekret) wird gemäss Art. 13 Abs. 1 lit. b der Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen vom 18. September 1979[^10] dem fakultativen Referendum unterstellt.
+<sup>2</sup> Der Administrationsrat legt durch Reglement einen maximalen und einen minimalen massgebenden Beitragssatz fest.
 
-###### Art. 24 Rechtskraft und Vollzug
+###### Art. 26 b) Höhe
 
-<sup>1</sup> Dieses Dekret tritt mit der Genehmigung durch den Regierungsrat des Kantons St.Gallen in Rechtskraft und wird vom Administrationsrat in Vollzug gesetzt.
+<sup>1</sup> Der Investitionsbeitrag entspricht der Höhe der im Kostenvoranschlag vorgesehenen Investition in Anwendung des massgebenden, vom Administrationsrat im Einzelfall innerhalb des maximalen und minimalen festgelegten Beitragssatzes.
 
-nGS 17–92
+<sup>2</sup> Der Administrationsrat berücksichtigt bei Festlegung des Beitrags:
+
+- a) die Bedeutung der Verwaltungsliegenschaft;
+- b) die Höhe der Pflichtreserve Verwaltungsliegenschaften;
+- c) die Auswirkungen auf den Steuerfuss und eine allfällige Spezialsteuer;
+- d) allfällige Denkmalpflegebeiträge Dritter.
+
+<sup>3</sup> Denkmalpflegebeiträge des Katholischen Konfessionsteils sind im Investitionsbeitrag enthalten.
+
+<sup>4</sup> Der Administrationsrat kann die Kostenbeteiligung auf einen anrechenbaren Teil der Gesamtkosten beschränken sowie Auflagen und Bedingungen festlegen.
+
+# (4.) IV. Beiträge an besondere Aufwendungen
+
+###### Art. 27 Grundsatz
+
+<sup>1</sup> Der Katholische Konfessionsteil leistet Beiträge zum teilweisen Ausgleich von besonderen Aufwendungen der Kirchgemeinden.
+
+<sup>2</sup> Besondere Aufwendungen entstehen bei der Finanzierung von aussergewöhnlichen Vorhaben insbesondere in den Bereichen Diakonie, Seelsorge und religiös-kirchliches Leben sowie Kultur.
+
+<sup>3</sup> Die Kirchgemeinde ist beitragsberechtigt, wenn die besonderen Aufwendungen:
+
+- a) keine anderen Beiträge nach diesem Dekret auslösen. Ausgenommen sind Ausgleichsbeiträge für den Ressourcenausgleich;
+- b) eine Erhöhung des Steuerfusses der Kirchgemeinde um mehr als einen Prozentpunkt bewirken.
+
+###### Art. 28 Beitrag a) Gesuch
+
+<sup>1</sup> Die Kirchgemeinde unterbreitet dem Administrationsrat das Gesuch um Ausrichtung eines Beitrags.
+
+<sup>2</sup> Sie beschreibt im Gesuch das Vorhaben und legt ein Budget bei.
+
+###### Art. 29 b) Beschlussfassung und Höhe
+
+<sup>1</sup> Der Administrationsrat beschliesst über Ausrichtung und Höhe des Beitrags.
+
+<sup>2</sup> Er kann Auflagen und Bedingungen festlegen.
+
+<sup>3</sup> Der Beitrag beläuft sich höchstens auf die Hälfte der anrechenbaren Aufwendungen.
+
+# (5.) V. Vereinigungsbeiträge
+
+###### Art. 30 Grundsatz
+
+<sup>1</sup> Den an einer Gemeindevereinigung beteiligten Kirchgemeinden werden Beiträge an die administrativen Kosten der Vorbereitung der Vereinigung ausgerichtet.
+
+<sup>2</sup> Vereinigten Kirchgemeinden werden befristete Steuerfussausgleichsbeiträge ausgerichtet. Zusätzlich können Entschuldungsbeiträge ausgerichtet werden.
+
+###### Art. 31 Steuerfussausgleichsbeiträge und Entschuldungsbeiträge
+
+<sup>1</sup> Grundlage der Berechnung der Steuerfussausgleichsbeiträge bilden die tatsächlichen Aufwendungen während der fünf der Vereinigung vorangegangenen Rechnungsjahre sowie die Steuerkraft.
+
+<sup>2</sup> Über die Ausrichtung von Entschuldungsbeiträgen und deren Höhe beschliesst der Administrationsrat im Einzelfall aufgrund des tatsächlichen Schuldenstands.
+
+###### Art. 32 Ergänzende Vorschriften
+
+<sup>1</sup> Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften insbesondere über die Beitragsberechtigung sowie die Bemessungsgrundlagen und die Berechnung der Vereinigungsbeiträge.
+
+# (6.) VI. Mitwirkung der Kirchgemeinden und Rechtspflege
+
+###### Art. 33 Mitwirkungspflicht a) Grundsatz
+
+<sup>1</sup> Die Kirchgemeinden wirken bei der Durchführung des Finanzausgleichs mit.
+
+<sup>2</sup> Sie erteilen der Administration die erforderlichen Auskünfte und stellen auf Verlangen die erforderlichen Daten und Unterlagen bereit.
+
+<sup>3</sup> Werden Beiträge an Zweck- oder Gemeindeverbände ausgerichtet, obliegt die Mitwirkungspflicht neben den beteiligten Kirchgemeinden auch den zuständigen Verbandsorganen.
+
+###### Art. 34 b) Folgen bei ungenügender Mitwirkung
+
+<sup>1</sup> Der Administrationsrat oder, soweit der Entscheid über die Ausrichtung von Beiträgen übertragen wurde, die Administration kann Beiträge kürzen oder verweigern, wenn die Kirchgemeinde der Verpflichtung nach Art. 33 dieses Dekrets trotz Mahnung nicht oder nur ungenügend nachkommt.
+
+<sup>2</sup> Die Mahnung wird mit einer nicht erstreckbaren Frist, innert welcher die Auskünfte zu erteilen oder die Daten und Unterlagen bereitzustellen sind, und mit der Androhung versehen, dass bei fruchtloser Mahnung die Ausrichtung der Beiträge unterbleibt oder diese gekürzt werden.
+
+###### Art. 35 Rekurs
+
+<sup>1</sup> Überträgt der Administrationsrat die Zuständigkeit zum Entscheid über die Ausrichtung von Beiträgen an die Administration[^3], kann gegen deren Entscheid innert 30 Tagen Rekurs beim Administrationsrat erhoben werden.[^4]
+
+# (7.) VII. Übergangsbestimmungen
+
+###### Art. 36 Erstmalige Ausrichtung von Ausgleichsbeiträgen
+
+<sup>1</sup> Der Administrationsrat stellt sicher, dass die Berechnungsgrundlagen für die erstmalige Ausrichtung der Ausgleichsbeiträge nach diesem Dekret vor dem 1. Januar 2020 vorliegen.
+
+<sup>2</sup> Er kann die Kirchgemeinden zur Mitwirkung, insbesondere zur Bereitstellung der erforderlichen Informationen, verpflichten und ihnen hierfür nötigenfalls Frist ansetzen.
+
+###### Art. 37 Abschreibungsbeiträge
+
+<sup>1</sup> Zugesicherte Abschreibungsbeiträge nach Art. 17 bis 19 des Dekrets über Ausgleichsbeiträge an die katholischen Kirchgemeinden (Ausgleichsdekret) vom 22. Juni 1982 werden per Vollzugsbeginn des vorliegenden Dekrets ausfinanziert und den beitragsberechtigten Kirchgemeinden mit einer Einmalzahlung ausbezahlt.
+
+<sup>2</sup> Soweit bei der Zusicherung von Abschreibungsbeiträgen nach Art. 17 Abs. 2 Bst. b des Ausgleichsdekrets vom 22. Juni 1982 in Verbindung mit Art. 6 Abs. 1 und Art. 10 Abs. 1 des Reglements zum Dekret über die Ausgleichsbeiträge an die katholischen Kirchgemeinden (Ausgleichsreglement) vom 13. Dezember 2011 eine steuerliche Eigenleistung («Bausteuer») festgelegt wurde, wird von dem bei Vollzugsbeginn des vorliegenden Dekrets noch nicht ausbezahlten Betrag eine steuerliche Eigenleistung von 1 Prozent je Investitionsprojekt für die verbleibende Abschreibungsdauer abgezogen.
+
+<sup>3</sup> Für die Ausfinanzierung können Mittel der Reserve für den Rechnungsausgleich der Kirchgemeinde herangezogen werden.
+
+###### Art. 38 Ausgleich der Reserve für den Rechnungsausgleich
+
+<sup>1</sup> Soweit der Betrag der Reserve für den Rechnungsausgleich 10 Prozent des budgetierten Aufwands der Kirchgemeinde bei Vollzugsbeginn dieses Dekrets nicht erreicht, wird die Differenz aus Mitteln des Finanzausgleichs als Einmalzahlung ausgerichtet.
+
+###### Art. 39 Bildung der Pflichtreserve Verwaltungsliegenschaften
+
+<sup>1</sup> Die Pflichtreserve Verwaltungsliegenschaften nach Art. 18 dieses Dekrets wird per Vollzugsbeginn dieses Dekrets gebildet.
+
+<sup>2</sup> Der Anfangsbestand beträgt 1 Prozent des Neuwerts aller Verwaltungsliegenschaften der Kirchgemeinde.
+
+<sup>3</sup> Die Pflichtreserve wird mit Mitteln der Reserve für den Rechnungsausgleich gebildet. Reichen diese nicht, wird die Differenz aus Mitteln des Finanzausgleichs als Einmalzahlung ausgerichtet.
+
+###### Art. 40 Verfahren
+
+<sup>1</sup> Die Administration ermittelt die Höhe der Beträge nach Art. 37 bis 39 dieses Dekrets und eröffnet diese den Kirchgemeinden durch Verfügung.
+
+# (8.) VIII. Schlussbestimmungen
+
+###### Art. 41 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Dekret über Ausgleichsbeiträge an die katholischen Kirchgemeinden vom 22. Juni 1982 wird aufgehoben.
+
+###### Art. 42 Fakultatives Referendum
+
+<sup>1</sup> Dieses Dekret untersteht nach Art. 13<sup>bis</sup> Abs. 1 Bst. a der Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen vom 18. September 1979 dem fakultativen Referendum.
+
+nGS 2019-063
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 17–92 | 22.06.1982 | 01.01.1983 |
-| Art. 2<sup>bis</sup> | eingefügt | 46–117 | 14.06.2011 | *keine Angabe* |
-| Art. 3 | geändert | 46–117 | 14.06.2011 | *keine Angabe* |
-| Art. 17, Abs. 2, b) | geändert | 27–72 | 14.08.1992 | *keine Angabe* |
-| Art. 17, Abs. 3 | geändert | 27–72 | 14.08.1992 | *keine Angabe* |
-| Art. 18, Abs. 2 | geändert | 27–72 | 14.08.1992 | *keine Angabe* |
-| Art. 18, Abs. 3 | eingefügt | 27–72 | 14.08.1992 | *keine Angabe* |
-| Gliederungstitel 5<sup>bis</sup>. | eingefügt | 46–117 | 14.06.2011 | *keine Angabe* |
-| Art. 19<sup>bis</sup> | eingefügt | 46–117 | 14.06.2011 | *keine Angabe* |
+| Erlass | Grunderlass | 2019-063 | 18.06.2019 | 13.08.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 22.06.1982 | 01.01.1983 | Erlass | Grunderlass | 17–92 |
-| 14.08.1992 | *keine Angabe* | Art. 17, Abs. 2, b) | geändert | 27–72 |
-| 14.08.1992 | *keine Angabe* | Art. 17, Abs. 3 | geändert | 27–72 |
-| 14.08.1992 | *keine Angabe* | Art. 18, Abs. 2 | geändert | 27–72 |
-| 14.08.1992 | *keine Angabe* | Art. 18, Abs. 3 | eingefügt | 27–72 |
-| 14.06.2011 | *keine Angabe* | Art. 2<sup>bis</sup> | eingefügt | 46–117 |
-| 14.06.2011 | *keine Angabe* | Art. 3 | geändert | 46–117 |
-| 14.06.2011 | *keine Angabe* | Gliederungstitel 5<sup>bis</sup>. | eingefügt | 46–117 |
-| 14.06.2011 | *keine Angabe* | Art. 19<sup>bis</sup> | eingefügt | 46–117 |
+| 18.06.2019 | 13.08.2019 | Erlass | Grunderlass | 2019-063 |
 
-[^1]: sGS 173.5.
+[^1]: Abgekürzt AuD. In Vollzug ab 13. August 2019 (Art. 7 sowie Art. 8 Abs. 3, Art. 10 Abs. 3, Art. 13 Abs. 3, Art. 15 Abs. 2 zweiter Satz, Art. 16 Abs. 2, Art. 20 Abs. 1, Art. 25 Abs. 2 und Art. 36) bzw. 1. Januar 2020 (übrige Bestimmungen).
 [^2]: sGS 811.1.
-[^3]: Vom Katholischen Kollegium erlassen am 22. Juni 1982; nach unbenützter Referendumsfrist vom Regierungsrat genehmigt am 7. September 1982; in Vollzug ab 1. Januar 1983.
-[^4]: Art. 200 Abs. 1 StG, sGS 811.1.
-[^5]: Art. 5 Abs. 1 lit. c dieses Dekretes.
-[^6]: Art. 5 Abs. 1 lit. c dieses Dekretes.
-[^7]: Art. 5 Abs. 1 lit. c dieses Dekretes.
-[^8]: Art. 45 Abs. 3 VKK, sGS 173.5.
-[^9]: bGS 4, 154 (sGS 813.51).
-[^10]: sGS 173.5.
+[^3]: Art. 45 Abs. 3 der Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen.
+[^4]: Art. 6 Abs. 2 des Gesetzes über die öffentlich-rechtlich anerkannten Religionsgemeinschaften.
