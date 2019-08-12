@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit"
 lang: "de"
-version: "2017-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20170815/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20170815-de-pdf-a.pdf"
+version: "2019-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20190813/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20190813-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19961
 Schweizerische Ratifikationsurkunde hinterlegt am 12. September 1996
 In Kraft getreten für die Schweiz am 11. Dezember 1996
 
-(Stand am 15. August 2017)
+(Stand am 13. August 2019)
 
 Präambel
 Die Vertragsparteien
@@ -46,9 +46,6 @@ vi) eingedenk des Übereinkommens von 19802 über den physischen Schutz von
 Kernmaterial, des Übereinkommens von 19863 über die frühzeitige Benachrichtigung bei nuklearen Unfällen und des Übereinkommens von 19864 über
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen;
 vii) in Bekräftigung der Bedeutung internationaler Zusammenarbeit zur Verbesserung der nuklearen Sicherheit durch bestehende zweiseitige und mehrseitige Mechanismen und die Schaffung dieses wegbereitenden Übereinkommens;
-viii) in der Erkenntnis, dass dieses Übereinkommen eine Verpflichtung zur Anwendung von Grundsätzen der Sicherheit für Kernanlagen und nicht so sehr
-von Sicherheitsanforderungen im einzelnen schafft und dass es international
-ausgearbeitete Sicherheitsrichtlinien gibt, die von Zeit zu Zeit auf den neuesten Stand gebracht werden und somit richtungweisend sein können, wie mit
 
 AS 1997 2380; BBl 1995 IV 1343
 1
@@ -66,6 +63,9 @@ SR 0.732.321.2
 
 Kernenergie
 
+viii) in der Erkenntnis, dass dieses Übereinkommen eine Verpflichtung zur Anwendung von Grundsätzen der Sicherheit für Kernanlagen und nicht so sehr
+von Sicherheitsanforderungen im einzelnen schafft und dass es international
+ausgearbeitete Sicherheitsrichtlinien gibt, die von Zeit zu Zeit auf den neuesten Stand gebracht werden und somit richtungweisend sein können, wie mit
 gegenwärtigen Möglichkeiten ein hoher Sicherheitsstand erreicht werden
 kann;
 ix) in Bekräftigung der Notwendigkeit, sofort mit der Ausarbeitung eines internationalen Übereinkommens über die Sicherheit im Umgang mit radioaktiven Abfällen zu beginnen, sobald der laufende Prozess der Entwicklung von
@@ -100,28 +100,26 @@ Art. 2
 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens bedeutet
+i)
 
 2
-
-i)
 
 «Kernanlage» für jede Vertragspartei jedes ortsgebundene zivile Kernkraftwerk unter ihrer Hoheitsgewalt einschliesslich solcher Lagerungs-, Handhabungs- und Bearbeitungseinrichtungen für radioaktives Material, die sich
 auf demselben Gelände befinden und mit dem Betrieb des Kernkraftwerks
 unmittelbar zusammenhängen. Ein solches Werk gilt nicht mehr als Kernanlage, sobald alle nuklearen Brennelemente endgültig aus dem Reaktorkern
-entfernt, in Übereinstimmung mit genehmigten Verfahren sicher gelagert
-worden sind und die staatliche Stelle einem Stillegungsprogramm zugestimmt hat;
-
-ii)
-
-«staatliche Stelle» für jede Vertragspartei eine oder mehrere Stellen, die von
-dieser Vertragspartei mit der rechtlichen Befugnis ausgestattet sind, Geneh-
 
 Nukleare Sicherheit. Übereink.
 
 0.732.020
 
-migungen zu erteilen und Standortwahl, Auslegung, Bau, Inbetriebnahme,
+entfernt, in Übereinstimmung mit genehmigten Verfahren sicher gelagert
+worden sind und die staatliche Stelle einem Stillegungsprogramm zugestimmt hat;
+ii)
+
+«staatliche Stelle» für jede Vertragspartei eine oder mehrere Stellen, die von
+dieser Vertragspartei mit der rechtlichen Befugnis ausgestattet sind, Genehmigungen zu erteilen und Standortwahl, Auslegung, Bau, Inbetriebnahme,
 Betrieb oder Stilllegung von Kernanlagen zu regeln;
+
 iii) «Genehmigung» jede dem Antragsteller von der staatlichen Stelle erteilte
 Ermächtigung, die diesem die Verantwortung für Standortwahl, Auslegung,
 Bau, Inbetriebnahme, Betrieb und Stilllegung einer Kernanlage überträgt.
@@ -658,7 +656,7 @@ Geschehen zu Wien am 17. Juni 1994.
 
 Kernenergie
 
-Geltungsbereich am 15. August 20175
+Geltungsbereich am 13. August 20195
 Vertragsstaaten
 
 Ratifikation
@@ -683,7 +681,7 @@ Dänemark*
 Deutschland
 Estland
 Europäische Atomgemeinschaft
-(EURATOM)
+(EURATOM)*
 Finnland
 Frankreich
 Ghana
@@ -850,8 +848,8 @@ Libyen
 
 14
 
-Diese Veröffentlichung ergänzt die früheren in AS 1997 2380, 2003 3314, 2007 2053,
-2010 2189, 2012 381, 2015 1229, 2017 4079. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1997 2380, 2003 3314, 2007 2053, 2010 2189, 2012 381, 2015 1229, 2017 4079 und
+2019 2593. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.732.020
 
@@ -869,7 +867,7 @@ Luxemburg
 Madagaskar
 Mali
 Malta
-Mazedonien
+Marokko
 Mexiko
 Moldau
 Montenegro
@@ -877,6 +875,7 @@ Myanmar
 Niederlande*
 Niger
 Nigeria
+Nordmazedonien
 Norwegen
 Oman
 Österreich**
@@ -891,12 +890,15 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
+Serbien
 Singapur
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
 Südafrika
+Syrien
+Thailand
 Tschechische Republik
 Tunesien
 Türkei
@@ -905,10 +907,6 @@ Ungarn
 Uruguay
 Vereinigte Arabische Emirate
 Vereinigte Staaten
-Vereinigtes Königreich*
-Guernsey
-Insel Man
-Jersey
 
 12. Juni
 1996
@@ -919,8 +917,8 @@ Jersey
 13. Mai
 1996
 15. November 2007 B
-15. März
-2006 B
+21. Mai
+2019
 26. Juli
 1996
 7. Mai
@@ -933,6 +931,8 @@ Jersey
 5. Dezember 2016 B
 4. April
 2007
+15. März
+2006 B
 29. September 1994
 28. Mai
 2013 B
@@ -956,6 +956,7 @@ Jersey
 11. September 1995
 12. September 1996
 24. Dezember 2008 B
+18. Dezember 2017 B
 15. Dezember 1997 B
 7. März
 1995
@@ -965,6 +966,9 @@ Jersey
 11. August
 1999 B
 24. Dezember 1996
+18. September 2017
+3. Juli
+2018 B
 18. September 1995
 21. April
 2010
@@ -979,14 +983,6 @@ Jersey
 2009 B
 11. April
 1999
-17. Januar
-1996
-17. Januar
-1996
-17. Januar
-1996
-17. Januar
-1996
 
 24. Oktober
 1996
@@ -998,8 +994,8 @@ Jersey
 1996
 13. Februar
 2008
-13. Juni
-2006
+19. August
+2019
 24. Oktober
 1996
 5. August
@@ -1007,13 +1003,15 @@ Jersey
 22. Juli
 2015
 6. März
-2016
+2017
 13. Januar
 1997
 5. März
 2017
 3. Juli
 2007
+13. Juni
+2006
 24. Oktober
 1996
 26. August
@@ -1038,6 +1036,8 @@ Jersey
 11. Dezember 1996
 24. März
 2009
+18. März
+2018
 15. März
 1998
 24. Oktober
@@ -1049,6 +1049,9 @@ Jersey
 9. November 1999
 24. März
 1997
+17. Dezember 2017
+1. Oktober
+2018
 24. Oktober
 1996
 20. Juli
@@ -1064,14 +1067,6 @@ Jersey
 2009
 10. Juli
 1999
-24. Oktober
-1996
-24. Oktober
-1996
-24. Oktober
-1996
-24. Oktober
-1996
 15
 
 0.732.020
@@ -1083,30 +1078,46 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Vereinigtes Königreich*
+Guernsey
+Insel Man
+Jersey
 Vietnam
 Zypern
 
+17. Januar
+17. Januar
+17. Januar
+17. Januar
 16. April
 17. März
 
-*
-**
-
-16
-
 Inkrafttreten
 
+1996
+1996
+1996
+1996
 2010 B
 1999 B
 
+24. Oktober
+24. Oktober
+24. Oktober
+24. Oktober
 15. Juli
 15. Juni
 
+1996
+1996
+1996
+1996
 2010
 1999
 
-Vorbehalte und Erklärungen
-Einwendung.
-Die Vorbehalte Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+* Vorbehalte und Erklärungen
+** Einwendung.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
+
+16

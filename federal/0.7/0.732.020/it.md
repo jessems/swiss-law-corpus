@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convenzione del 17 giugno 1994 sulla sicurezza nucleare"
 lang: "it"
-version: "2017-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20170815/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20170815-it-pdf-a.pdf"
+version: "2019-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20190813/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20190813-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 giugno 19961
 Ratificata dalla Svizzera con strumento depositato il 12 settembre 1996
 Entrata in vigore per la Svizzera l’11 dicembre 1996
 
-(Stato 15 agosto 2017)
+(Stato 13 agosto 2019)
 
 Preambolo
 Le Parti contraenti,
@@ -675,7 +675,9 @@ Fatto a Vienna, il 17 giugno 1994.
 
 Energia nucleare
 
-Campo d’applicazione il 15 agosto 20175
+Campo d’applicazione il 13 agosto 20195
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -701,7 +703,7 @@ Cile
 Cina
 Cipro
 Comunità Europea dell’Energia
-Atomica (EURATOM)
+Atomica (EURATOM)*
 Corea (Sud)
 Croazia
 Cuba
@@ -885,9 +887,8 @@ Italia
 
 14
 
-Entrata in vigore
-
-RU 1997 2380, 2003 3314, 2007 2053, 2010 2189, 2012 381, 2015 1229 e 2017 4079.
+RU 1997 2380, 2003 3314, 2007 2053, 2010 2189, 2012 381, 2015 1229, 2017 4079 e
+2019 2593.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
@@ -907,10 +908,11 @@ Libano
 Libia
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Madagascar
 Mali
 Malta
+Marocco
 Messico
 Moldova
 Montenegro
@@ -932,7 +934,9 @@ Jersey
 Romania
 Russia
 Senegal
+Serbia
 Singapore
+Siria
 Slovacchia
 Slovenia
 Spagna
@@ -941,10 +945,7 @@ Stati Uniti
 Sudafrica
 Svezia
 Svizzera
-Tunisia
-Turchia
-Ucraina*
-Ungheria
+Thailandia
 
 10 marzo
 11 maggio
@@ -957,6 +958,7 @@ Ungheria
 3 marzo
 13 maggio
 15 novembre
+21 maggio
 26 luglio
 7 maggio
 23 aprile
@@ -978,7 +980,9 @@ Ungheria
 1° giugno
 12 luglio
 24 dicembre
+18 dicembre
 15 dicembre
+18 settembre
 7 marzo
 20 novembre
 4 luglio
@@ -987,10 +991,7 @@ Ungheria
 24 dicembre
 11 settembre
 12 settembre
-21 aprile
-8 marzo
-8 aprile
-18 marzo
+3 luglio
 
 Entrata in vigore
 
@@ -1005,6 +1006,7 @@ Entrata in vigore
 2017 A
 1996
 2007 A
+2019
 1996
 1998 A
 2015 A
@@ -1026,7 +1028,9 @@ Entrata in vigore
 1995
 1996
 2008 A
+2017 A
 1997 A
+2017
 1995
 1996
 1995
@@ -1035,10 +1039,7 @@ Entrata in vigore
 1996
 1995
 1996
-2010
-1995
-1998
-1996
+2018 A
 
 8 giugno
 9 agosto
@@ -1051,6 +1052,7 @@ Entrata in vigore
 1° giugno
 24 ottobre
 13 febbraio
+19 agosto
 24 ottobre
 5 agosto
 22 luglio
@@ -1072,7 +1074,9 @@ Entrata in vigore
 24 ottobre
 24 ottobre
 24 marzo
+18 marzo
 15 marzo
+17 dicembre
 24 ottobre
 18 febbraio
 24 ottobre
@@ -1081,10 +1085,7 @@ Entrata in vigore
 24 marzo
 24 ottobre
 11 dicembre
-20 luglio
-24 ottobre
-7 luglio
-24 ottobre
+1° ottobre
 
 2010
 2006
@@ -1097,10 +1098,11 @@ Entrata in vigore
 2017
 1996
 2008
+2019
 1996
 1998
 2015
-2016
+2017
 2017
 2007
 1996
@@ -1118,7 +1120,9 @@ Entrata in vigore
 1996
 1996
 2009
+2018
 1998
+2017
 1996
 1997
 1996
@@ -1127,10 +1131,7 @@ Entrata in vigore
 1997
 1996
 1996
-2010
-1996
-1998
-1996
+2018
 15
 
 0.732.020
@@ -1142,9 +1143,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tunisia
+Turchia
+Ucraina*
+Ungheria
 Uruguay
 Vietnam
 
+21 aprile
+8 marzo
+8 aprile
+18 marzo
 3 settembre
 16 aprile
 
@@ -1155,17 +1164,31 @@ Vietnam
 
 Entrata in vigore
 
+2010
+1995
+1998
+1996
 2003
 2010 A
 
+20 luglio
+24 ottobre
+7 luglio
+24 ottobre
 2 dicembre
 15 luglio
 
+2010
+1996
+1998
+1996
 2003
 2010
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE, Sezione
-trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
