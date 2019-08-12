@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2019-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190717/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190717-fr-pdf-a.pdf"
+version: "2019-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190813-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 17 juillet 2019)
+du 8 juin 2012 (Etat le 13 août 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -2093,11 +2093,11 @@ par les sanctions financières
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 583 1369 3675, 2014 1891 2477
 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
-2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201). L’annexe peut
-être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
-sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations
-économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions
-de la Suisse.
+2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201 2561). L’annexe
+peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
+consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique >
+Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos >
+Sanctions de la Suisse.
 
 Mesures à l’encontre de la Syrie. O
 
@@ -2106,80 +2106,94 @@ Annexe 835
 (art. 9)
 
 Articles de luxe
-No du tarif
+N° du tarif
 
-Designation
+Désignation
 
-0101 21 00
+0101 21
+
+Chevaux de pure race
+
 ex 1604 31 00,
 ex 1604 32 00
+
+Caviar et succédanés du caviar, si les prix de vente sont supérieurs à
+25 CHF par 100 grammes
+
 2003 90 10
+
+Truffes
+
 ex 2204 21 bis
 ex 2204 29,
 ex 2208, ex 2205
-ex 2402 10 00
 
-Chevaux de pure race
-Caviar et succédanés du caviar, si les prix de vente sont supérieurs à
-25 CHF par 100 grammes
-Truffes
 Vins, eaux-de-vie et boissons spiritueuses dont le prix de vente est
 supérieur à 65 CHF par litre
 
-ex 3303 00 10,
-ex 3303 00 90,
+ex 2402 10 00
+
+Cigares et cigarillos dont le prix de vente unitaire est supérieur à
+15 CHF
+
+ex 3303 00 00,
 ex 3304,
 ex 3307,
 ex 3401
+
+Parfums et eaux de toilette, dont le prix de vente est supérieur à 90
+CHF par 50 ml et cosmétiques, y compris produits de beauté et de
+maquillage, dont le prix de vente unitaire est supérieur à 90 CHF
+
 ex 4201 00 00,
 ex. 4202,
-ex. 4205 00 90
-ex 4203, ex 4303,
+ex. 4205 00 99
+
+Articles de maroquinerie, de sellerie et de voyage, sacs à main et
+articles similaires, dont le prix de vente unitaire est supérieur à 250
+CHF
+
+ex 4203,
+ex 4303,
 ex 61, ex 62,
 ex 6401, ex 6402,
 ex 6403, ex 6404,
 ex 6405, ex 6504,
-ex 6605 00,
 ex 6506 99,
 ex 6601 91 00
-ex 6601 99,,
+ex 6601 99 00,
 ex 6602 00 00
+
+Vêtements, accessoires du vêtement et chaussures, dont le prix de
+vente unitaire est supérieur à 750 CHF
+
 7101, 7102, 7103,
 7104 20, 7104 90,
 7105, 7106, 7107,
 7108, 7109, 7110,
 7111, 7113, 7114,
 7115, 7116
+
+Perles, pierres gemmes précieuses ou fines, ouvrages en perles,
+bijouterie et joaillerie, articles d’orfèvrerie
+
 ex 4907 00,
 7118 10,
 ex 7118 90
-7114, ex 7115,
-ex 8214, ex 8215,
-ex 9370
-6911 10 00,
-ex 6912 00 30,
-ex 6912 00 50
-35
-
-Cigares et cigarillos dont le prix de vente unitaire est supérieur à
-15 CHF
-Parfums et eaux de toilette, dont le prix de vente est supérieur à 90 CHF
-par 50 ml et cosmétiques, y compris produits de beauté et de maquillage, dont le prix de vente unitaire est supérieur à 90 CHF
-Articles de maroquinerie, de sellerie et de voyage, sacs à main et articles
-similaires, dont le prix de vente unitaire est supérieur à 250 CHF
-Vêtements, accessoires du vêtement et chaussures, dont le prix de vente
-unitaire est supérieur à 750 CHF
-
-Perles, pierres gemmes précieuses ou fines, ouvrages en perles, bijouterie et joaillerie, articles d’orfèvrerie
 
 Pièces de monnaie et billets n’ayant pas cours légal
+
+7114, ex 7115,
+ex 8214, ex 8215,
+ex 9307
+
 Couverts en métaux précieux ou en plaqué ou doublés de métaux
 précieux
-Articles pour le service de la table en porcelaine, en grès ou en faïence
-ou poterie fine dont le prix de vente unitaire est supérieur à 600 CHF
 
-Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 16 juil. 2012, en vigueur depuis le
-18 juil. 2012 (RO 2012 4061).
+35
+
+Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 12 août 2019, en vigueur depuis le
+13 août 2019 (RO 2019 2561).
 
 39
 
@@ -2187,11 +2201,18 @@ Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 16 juil. 2012, en vigue
 
 Commerce extérieur
 
-No du tarif
+N° du tarif
 
-Designation
+Désignation
 
-ex 7009 91 00,
+6911 10,
+ex 6912 00 11,
+ex 6912 00 90
+
+Articles pour le service de la table en porcelaine, en grès ou en faïence
+ou poterie fine dont le prix de vente unitaire est supérieur à 600 CHF
+
+ex 7009 91,
 ex 7009 92 00,
 ex 7010,
 ex 7013 22,
@@ -2201,10 +2222,14 @@ ex 7013 91,
 ex 7018 10,
 ex 7018 90,
 ex 7020 00 80,
-ex 9405 10 50,
-ex 9405 20 50,
+ex 9405 10 00,
+ex 9405 20 00,
 ex 9405 50,
 ex 9405 91
+
+Articles en cristal au plomb dont le prix de vente unitaire est supérieur
+à 250 CHF
+
 ex 8603,
 ex 8605 00 00,
 ex 8702,
@@ -2212,9 +2237,9 @@ ex 8703, ex 8711,
 ex 8712 00,
 ex 8716 10,
 ex 8716 40 00,
-ex 8716 80 00,
+ex 8716 80,
 ex 8716 90,
-ex 8801 00,
+ex 8801,
 ex 8802 11 00,
 ex 8802 12 00,
 ex 8802 20 00,
@@ -2223,40 +2248,40 @@ ex 8802 40 00,
 ex 8805 10,
 ex 8901 10,
 ex 8903
+
+Véhicules de luxe pour le transport aérien, terrestre et maritime, ainsi
+que leurs accessoires et pièces de rechange, dans le cas des véhicules
+neufs, si les prix de vente sont supérieurs à 30 000 CHF; dans le cas
+des véhicules d’occasion, si les prix de vente sont supérieurs à 20 000
+CHF
+
 ex 9101, ex 9102,
 ex 9103, ex 9104,
 ex 9105, ex 9108,
 ex 9109, ex 9110,
 ex 9111, ex 9112,
 ex 9113, ex 9114
-97
-
-Articles en cristal au plomb dont le prix de vente unitaire est supérieur à
-250 CHF
-
-40
-
-Véhicules de luxe pour le transport aérien, terrestre et maritime, ainsi
-que leurs accessoires et pièces de rechange, dans le cas des véhicules
-neufs, si les prix de vente sont supérieurs à 30 000 CHF; dans le cas des
-véhicules d’occasion, si les prix de vente sont supérieurs à 20 000 CHF
 
 Horloges et montres et leurs parties, dont le prix de vente unitaire
 dépasse 1000 CHF
 
+97
+
 Objets d’art, de collection ou d’antiquité
+
+40
 
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
-No du tarif
+N° du tarif
 
-Designation
+Désignation
 
 ex 4015 19 00,
 ex 4015 90 00,
-ex 6112 20 00,
+ex 6112 20,
 ex 6112 31,
 ex 6112 39,
 ex 6112 41,
@@ -2264,22 +2289,22 @@ ex 6112 49,
 ex 6113 00,
 ex 6114,
 ex 6210 20 00,
-ex 6210 30 00,
+ex 6210 30,
 ex 6210 40 00,
-ex 6210 50 00,
-ex 6211 11 00,
-ex 6211 12 00,
+ex 6210 50,
+ex 6211 11,
+ex 6211 12,
 ex 6211 20,
-ex 6211 32 90,
-ex 6211 33 90,
-ex 6211 39 00,
+ex 6211 32 00,
+ex 6211 33 00,
+ex 6211 39,
 ex 6211 42 90,
-ex 6211 43 90,
-ex 6211 49 00,
+ex 6211 43 00,
+ex 6211 49,
 ex 6402 12,
 ex 6403 12 00,
 ex 6404 11 00,
-ex 6404 19 90,
+ex 6404 19 00,
 ex 9004 90,
 ex 9020,
 ex 9506 11,
@@ -2291,18 +2316,18 @@ ex 9506 31 00,
 ex 9506 32 00,
 ex 9506 39,
 ex 9507
-ex 9504 20,
 
 Articles et équipements de ski, de golf, et de sports nautiques dont le
 prix de vente unitaire est supérieur à 600 CHF
 
+ex 9504 20,
 ex 9504 30,
 ex 9504 40 00,
-ex 9504 90 80
+ex 9504 90 00
 
-Articles et équipements pour les billards, les jeux de quilles automatiques (bowlings, par ex.), les jeux de casino et les jeux fonctionnant par
-l’introduction d’une pièce de monnaie ou d’un billet de banque, dont le
-prix de vente unitaire est supérieur à 600 CHF
+Articles et équipements pour les billards, les jeux de quilles automatiques (bowlings, par ex.), les jeux de casino et les jeux fonctionnant
+par l’introduction d’une pièce de monnaie ou d’un billet de banque,
+dont le prix de vente unitaire est supérieur à 600 CHF
 
 41
 
