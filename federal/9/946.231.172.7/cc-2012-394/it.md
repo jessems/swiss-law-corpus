@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2019-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190717/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190717-it-pdf-a.pdf"
+version: "2019-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190813-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 17 luglio 2019)
+dell’8 giugno 2012 (Stato 13 agosto 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -1130,11 +1130,8 @@ Numero di riferimento nell’allegato 2 OBDI
 
 IX.A2.001 Cappe aspiranti fissate a pavimento (di tipo walk-in) aventi
 una larghezza nominale minima di 2,5 metri.
-IX.A2.002 Maschera respiratoria completa alimentata in aria purificata
-diversa da quelle specificate in 1A004 o 2B352fl.
-
-1A004a
-
+IX.A2.002 Maschera respiratoria completa alimentata in aria purificata diver- 1A004a
+sa da quelle specificate in 1A004 o 2B352fl.
 IX.A2.003 Cabine di sicurezza biologica di classe II o isolatori con prestazioni di caratteristiche similari.
 
 2B352f2
@@ -1200,9 +1197,7 @@ I materiali utilizzati per guarnizioni, dispositivi di tenuta e altre
 applicazioni di funzioni di tenuta non determinano le condizioni
 di controllo degli scambiatori di calore.
 e. colonne di distillazione o torri di assorbimento di diametro
-interno superiore a 0,1 m aventi tutte le superfici in diretto
-contatto con i fluidi da trattare costruite con uno dei materiali
-seguenti:
+interno superiore a 0,1 m aventi tutte le superfici in diretto contatto con i fluidi da trattare costruite con uno dei materiali seguenti:
 1. acciai inossidabili con tenore in cromo pari o superiore al
 10,5 % e in carbonio pari o inferiore all’1,2 %;
 f. valvole di dimensioni nominali superiori a 10 mm e involucri
@@ -1231,9 +1226,7 @@ condizioni di controllo della valvola.
 i diametri di entrata e di uscita.
 g. pompe dotate di tenuta multipla e senza tenuta, aventi una
 portata massima specificata dal costruttore superiore a
-0,6 m3/ora aventi tutte le superfici in diretto contatto con le
-sostanze chimiche da trattare costruite con uno dei materiali
-seguenti:
+0,6 m3/ora aventi tutte le superfici in diretto contatto con le sostanze chimiche da trattare costruite con uno dei materiali seguenti:
 1. acciai inossidabili con tenore in cromo pari o superiore al
 10,5 % e in carbonio pari o inferiore all’1,2 %;
 h. pompe a vuoto aventi portata massima specificata dal costruttore superiore a 1 m3/ora (alla temperatura standard di 273 K
@@ -1262,6 +1255,9 @@ di tenuta e altre applicazioni di funzioni di tenuta non determinano le condizio
 grafite.
 3. I «ferrosilicì sono leghe di ferro e silicio contenenti in peso
 l’8 % o più di silicio.
+Per i materiali elencati alle voci precedenti, il termine «lega»
+se non accompagnato da una specifica concentrazione elementare indica quelle leghe in cui il metallo identificato è presente
+in percentuale maggiore in peso rispetto a qualsiasi altro ele-
 
 20
 
@@ -1278,9 +1274,7 @@ Designazione
 
 Numero di riferimento nell’allegato 2 OBDI
 
-Per i materiali elencati alle voci precedenti, il termine «lega»
-se non accompagnato da una specifica concentrazione elementare indica quelle leghe in cui il metallo identificato è presente
-in percentuale maggiore in peso rispetto a qualsiasi altro elemento.
+mento.
 IX.A2.009 Apparecchiature, componenti e mezzi di produzione di sostanze
 chimiche diversi da quelli specificati in 2B350 dell’allegato 2
 OBDI o A2.008:
@@ -1323,6 +1317,8 @@ valvole di diametro nominale di almeno 10 mm e involucri (corpi
 delle valvole) o sfere o tappi progettati per tali valvole in cui tutte
 le superfici in diretto contatto con le sostanze chimiche contenute o
 da trattare sono costruite con uno dei materiali seguenti:
+acciai inossidabili contenenti in peso almeno il 20 % di nichelio e il
+19 % di cromo;
 
 21
 
@@ -1337,8 +1333,6 @@ Designazione
 
 Numero di riferimento nell’allegato 2 OBDI
 
-acciai inossidabili contenenti in peso almeno il 20 % di nichelio e il
-19 % di cromo;
 Nota tecnica:
 La «dimensione nominale» è definita come il più piccolo tra
 i diametri di entrata e di uscita.
@@ -1957,11 +1951,8 @@ interessate dalle sanzioni finanziarie
 
 L’all. non é pubblicato nella RU (RU 2013 255 583 1369 3675, 2014 1891 2477 2941
 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493, 2017 2169
-3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201). È possibile ordinare il
-contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
-cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
-> Sanzioni/Embarghi > Sanzioni della Svizzera.
+3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201 2561). È possibile ordinare
+il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 Provvedimenti nei confronti della Siria. O
 
@@ -1975,11 +1966,13 @@ doganale:
 
 Designazione delle merci
 
-0101 21 00
+0101 21
+
+Cavalli di razza pura
+
 ex 1604 31 00,
 ex 1604 32 00
 
-Cavalli di razza pura
 Caviale e suoi succedanei; nel caso dei succedanei del caviale, se i
 prezzi di vendita sono superiori a 25 CHF per 100 grammi
 
@@ -1990,62 +1983,70 @@ Tartufi
 ex 2204 21 bis
 ex 2204 29,
 ex 2208, ex 2205
-ex 2402 10 00
 
 Vini, acquaviti ed altre bevande contenenti alcole di distillazione il cui
 prezzo di vendita è superiore a 65 CHF per litro
 
-ex 3303 00 10,
-ex 3303 00 90,
+ex 2402 10 00
+
+Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
+
+ex 3303 00 00,
 ex 3304,
 ex 3307,
 ex 3401
+
+Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore
+a 90 CH per 50 ml, e cosmetici, compresi prodotti di bellezza e per il
+trucco, il cui prezzo unitario di vendita è superiore a 90 CHF ciascuno
+
 ex 4201 00 00,
 ex. 4202,
-ex. 4205 00 90
-ex 4203, ex 4303,
+ex. 4205 00 99
+
+Pelletteria, selleria, articoli da viaggio, borsette e articoli simili, il cui
+prezzo unitario di vendita è superiore a 250 CHF
+
+ex 4203,
+ex 4303,
 ex 61, ex 62,
 ex 6401, ex 6402,
 ex 6403, ex 6404,
 ex 6405, ex 6504,
-ex 6605 00,
 ex 6506 99,
-ex 6601 91 00,
-ex 6601 99,
+ex 6601 91 00
+ex 6601 99 00,
 ex 6602 00 00
+
+Indumenti, accessori di abbigliamento e calzature, il cui prezzo unitario di vendita è superiore a 750 CHF
+
 7101, 7102, 7103,
 7104 20, 7104 90,
 7105, 7106, 7107,
 7108, 7109, 7110,
 7111, 7113, 7114,
 7115, 7116
+
+Perle, pietre preziose e semipreziose, articoli di perle, di gioielleria o
+di oreficeria
+
 ex 4907 00,
 7118 10,
 ex 7118 90
-7114, ex 7115,
-ex 8214, ex 8215,
-ex 9370
-
-35
-
-Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
-Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore
-a 90 CH per 50 ml, e cosmetici, compresi prodotti di bellezza e per il
-trucco, il cui prezzo unitario di vendita è superiore a 90 CHF ciascuno
-Pelletteria, selleria, articoli da viaggio, borsette e articoli simili, il cui
-prezzo unitario di vendita è superiore a 250 CHF
-Indumenti, accessori di abbigliamento e calzature, il cui prezzo unitario
-di vendita è superiore a 750 CHF
-
-Perle, pietre preziose e semipreziose, articoli di perle, di gioielleria o di
-oreficeria
 
 Monete e banconote non aventi corso legale
+
+7114, ex 7115,
+ex 8214, ex 8215,
+ex 9307
+
 Articoli di coltelleria di metalli preziosi o placcati/ricoperti di metalli
 preziosi
 
-Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 16 lug. 2012, in vigore dal
-18 lug. 2012 (RU 2012 4061).
+35
+
+Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 12 ago. 2019, in vigore dal
+13 ago. 2019 (RU 2019 2561).
 
 37
 
@@ -2058,14 +2059,14 @@ doganale:
 
 Designazione delle merci
 
-6911 10 00,
-ex 6912 00 30,
-ex 6912 00 50
+6911 10,
+ex 6912 00 11,
+ex 6912 00 90
 
-Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui prezzo
-unitario di vendita è superiore a 600 CHF
+Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui
+prezzo unitario di vendita è superiore a 600 CHF
 
-ex 7009 91 00,
+ex 7009 91,
 ex 7009 92 00,
 ex 7010,
 ex 7013 22,
@@ -2075,21 +2076,24 @@ ex 7013 91,
 ex 7018 10,
 ex 7018 90,
 ex 7020 00 80,
-ex 9405 10 50,
-ex 9405 20 50,
+ex 9405 10 00,
+ex 9405 20 00,
 ex 9405 50,
 ex 9405 91
+
+Articoli di cristallo al piombo il cui prezzo unitario di vendita è
+superiore a 250 CHF
+
 ex 8603,
 ex 8605 00 00,
 ex 8702,
-ex 8703, ex
-8711, ex 8712
-00,
+ex 8703, ex 8711,
+ex 8712 00,
 ex 8716 10,
 ex 8716 40 00,
-ex 8716 80 00,
+ex 8716 80,
 ex 8716 90,
-ex 8801 00,
+ex 8801,
 ex 8802 11 00,
 ex 8802 12 00,
 ex 8802 20 00,
@@ -2098,24 +2102,32 @@ ex 8802 40 00,
 ex 8805 10,
 ex 8901 10,
 ex 8903
-ex 9101, ex
-9102, ex 9103,
-ex 9104, ex
-9105, ex 9108,
-ex 9109, ex
-9110, ex 9111,
-ex 9112, ex
-9113, ex 9114
-
-Articoli di cristallo al piombo il cui prezzo unitario di vendita è superiore a 250 CHF
 
 Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone,
 e loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
-superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di vendita
-sono superiori a 20 000 CHF
+superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di
+vendita sono superiori a 20 000 CHF
+
+ex 9101, ex 9102,
+ex 9103, ex 9104,
+ex 9105, ex 9108,
+ex 9109, ex 9110,
+ex 9111, ex 9112,
+ex 9113, ex 9114
 
 Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore
 a 1000 CHF
+
+38
+
+Provvedimenti nei confronti della Siria. O
+
+946.231.172.7
+
+Voce di tariffa
+doganale:
+
+Designazione delle merci
 
 97
 
@@ -2123,40 +2135,30 @@ Oggetti d’arte, da collezione o di antichità
 
 ex 4015 19 00,
 ex 4015 90 00,
-ex 6112 20 00,
+ex 6112 20,
 ex 6112 31,
 ex 6112 39,
 ex 6112 41,
 ex 6112 49,
 ex 6113 00,
-
-Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
-
-38
-
-Provvedimenti nei confronti della Siria. O
-
-Voce di tariffa
-doganale:
-
 ex 6114,
 ex 6210 20 00,
-ex 6210 30 00,
+ex 6210 30,
 ex 6210 40 00,
-ex 6210 50 00,
-ex 6211 11 00,
-ex 6211 12 00,
+ex 6210 50,
+ex 6211 11,
+ex 6211 12,
 ex 6211 20,
-ex 6211 32 90,
-ex 6211 33 90,
-ex 6211 39 00,
+ex 6211 32 00,
+ex 6211 33 00,
+ex 6211 39,
 ex 6211 42 90,
-ex 6211 43 90,
-ex 6211 49 00,
+ex 6211 43 00,
+ex 6211 49,
 ex 6402 12,
 ex 6403 12 00,
 ex 6404 11 00,
-ex 6404 19 90,
+ex 6404 19 00,
 ex 9004 90,
 ex 9020,
 ex 9506 11,
@@ -2168,14 +2170,14 @@ ex 9506 31 00,
 ex 9506 32 00,
 ex 9506 39,
 ex 9507
+
+Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed
+acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
+
 ex 9504 20,
 ex 9504 30,
 ex 9504 40 00,
-ex 9504 90 80
-
-946.231.172.7
-
-Designazione delle merci
+ex 9504 90 00
 
 Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi
 per casinò ed i giochi azionati da monete o banconote, se il prezzo
