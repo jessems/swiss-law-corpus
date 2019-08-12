@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2019-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190717/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190717-de-pdf-a.pdf"
+version: "2019-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190813/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190813-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 17. Juli 2019)
+vom 8. Juni 2012 (Stand am 13. August 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -1955,8 +1955,10 @@ Finanzsanktionen richten
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2013 255 583 1369 3675, 2014 1891
 2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
-2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201). Der Text kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201 2561). Der Text
+kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
+Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos >
+Sanktionsmassnahmen eingesehen werden.
 
 Massnahmen gegenüber Syrien. V
 
@@ -1969,74 +1971,87 @@ Zolltarif-Nr.
 
 Bezeichnung
 
-0101 21 00
+0101 21
+
+Reinrassige Pferde
+
 ex 1604 31 00,
 ex 1604 32 00
+
+Kaviar und Kaviarersatz; im Falle von Kaviarersatz: mit einem Verkaufspreis von mehr als Fr. 25.–/100 g
+
 2003 90 10
+
+Trüffel
+
 ex 2204 21 bis
 ex 2204 29,
 ex 2208, ex 2205
-ex 2402 10 00
 
-Reinrassige Pferde
-Kaviar und Kaviarersatz; im Falle von Kaviarersatz: mit einem Verkaufspreis von mehr als Fr. 25.–/100 g
-Trüffel
 Wein, Branntwein und andere alkoholhaltige Getränke mit einem
 Verkaufspreis von mehr als Fr. 65.–/l
 
-ex 3303 00 10,
-ex 3303 00 90,
+ex 2402 10 00
+
+Zigarren und Zigarillos mit einem Verkaufspreis von mehr als
+Fr. 15.–/Stück
+
+ex 3303 00 00,
 ex 3304,
 ex 3307,
 ex 3401
+
+Parfum und Toilettenwasser mit einem Verkaufspreis von mehr als
+Fr. 90.–/50 ml und Kosmetikartikel, inkl. Schönheits- und Schminkprodukte, mit einem Verkaufspreis von mehr als Fr. 90.–/Stück
+
 ex 4201 00 00,
 ex. 4202,
-ex. 4205 00 90
-ex 4203, ex 4303,
+ex. 4205 00 99
+
+Leder-, Sattler- und Reiseartikel, Handtaschen und ähnliche Artikelmit
+einem Verkaufspreis von mehr als Fr. 250.–/Stück
+
+ex 4203,
+ex 4303,
 ex 61, ex 62,
 ex 6401, ex 6402,
 ex 6403, ex 6404,
 ex 6405, ex 6504,
-ex 6605 00,
 ex 6506 99,
 ex 6601 91 00
-ex 6601 99,,
+ex 6601 99 00,
 ex 6602 00 00
+
+Kleidungsstücke, Accessoires und Schuhe mit einem Verkaufspreis
+von mehr als Fr. 750.–/Stück bzw. Paar
+
 7101, 7102, 7103,
 7104 20, 7104 90,
 7105, 7106, 7107,
 7108, 7109, 7110,
 7111, 7113, 7114,
 7115, 7116
+
+Perlen, Edel- und Schmucksteine, Artikel aus Perlen, Gold- und
+Silber- schmiedewaren
+
 ex 4907 00,
 7118 10,
 ex 7118 90
-7114, ex 7115,
-ex 8214, ex 8215,
-ex 9370
-6911 10 00,
-ex 6912 00 30,
-ex 6912 00 50
-35
-
-Zigarren und Zigarillos mit einem Verkaufspreis von mehr als
-Fr. 15.–/Stück
-Parfum und Toilettenwasser mit einem Verkaufspreis von mehr als
-Fr. 90.–/50 ml und Kosmetikartikel, inkl. Schönheits- und Schminkprodukte, mit einem Verkaufspreis von mehr als Fr. 90.–/Stück
-Leder-, Sattler- und Reiseartikel, Handtaschen und ähnliche Artikel mit
-einem Verkaufspreis von mehr als Fr. 250.–/Stück
-Kleidungsstücke, Accessoires und Schuhe mit einem Verkaufspreis von
-mehr als Fr. 750.–/Stück bzw. Paar
-
-Perlen, Edel- und Schmucksteine, Artikel aus Perlen, Gold- und Silberschmiedewaren
 
 Münzen und Banknoten, ausgenommen gesetzliche Zahlungsmittel
+
+7114, ex 7115,
+ex 8214, ex 8215,
+ex 9307
+
 Bestecke aus Edelmetallen und mit Edelmetallen überzogene oder
 plattierte Bestecke
-Geschirr aus Porzellan, Steingut oder feinen Erden mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
 
-Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 16. Juli 2012, in Kraft seit
-18. Juli 2012 (AS 2012 4061).
+35
+
+Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 12. Aug. 2019, in Kraft seit
+13. Aug. 2019 (AS 2019 2561).
 
 37
 
@@ -2048,7 +2063,13 @@ Zolltarif-Nr.
 
 Bezeichnung
 
-ex 7009 91 00,
+6911 10,
+ex 6912 00 11,
+ex 6912 00 90
+
+Geschirr aus Porzellan, Steingut oder feinen Erden mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
+
+ex 7009 91,
 ex 7009 92 00,
 ex 7010,
 ex 7013 22,
@@ -2058,10 +2079,14 @@ ex 7013 91,
 ex 7018 10,
 ex 7018 90,
 ex 7020 00 80,
-ex 9405 10 50,
-ex 9405 20 50,
+ex 9405 10 00,
+ex 9405 20 00,
 ex 9405 50,
 ex 9405 91
+
+Glaswaren aus Bleikristall mit einem Verkaufspreis von mehr als
+Fr. 250.–/Stück
+
 ex 8603,
 ex 8605 00 00,
 ex 8702,
@@ -2069,9 +2094,9 @@ ex 8703, ex 8711,
 ex 8712 00,
 ex 8716 10,
 ex 8716 40 00,
-ex 8716 80 00,
+ex 8716 80,
 ex 8716 90,
-ex 8801 00,
+ex 8801,
 ex 8802 11 00,
 ex 8802 12 00,
 ex 8802 20 00,
@@ -2080,6 +2105,12 @@ ex 8802 40 00,
 ex 8805 10,
 ex 8901 10,
 ex 8903
+
+Fahrzeuge für Luft-, Strassen- oder Wasserverkehr sowie Teile und
+Zubehör dazu; im Falle neuer Fahrzeuge: mit einem Verkaufspreis
+von mehr als Fr. 30 000.–; im Falle gebrauchter Fahrzeuge: mit einem
+Verkaufspreis von mehr als Fr. 20 000.–
+
 ex 9101, ex 9102,
 ex 9103, ex 9104,
 ex 9105, ex 9108,
@@ -2087,14 +2118,16 @@ ex 9109, ex 9110,
 ex 9111, ex 9112,
 ex 9113, ex 9114
 
-Glaswaren aus Bleikristall mit einem Verkaufspreis von mehr als
-Fr. 250.–/Stück
+Uhren und Teile davon mit einem Verkaufspreis von mehr als
+Fr. 1000.–/Stück
 
 97
 
+Kunstgegenstände, Sammlungsstücke und Antiquitäten
+
 ex 4015 19 00,
 ex 4015 90 00,
-ex 6112 20 00,
+ex 6112 20,
 ex 6112 31,
 ex 6112 39,
 ex 6112 41,
@@ -2102,41 +2135,36 @@ ex 6112 49,
 ex 6113 00,
 ex 6114,
 ex 6210 20 00,
-ex 6210 30 00,
-ex 6210 40 00,
-ex 6210 50 00,
-ex 6211 11 00,
-ex 6211 12 00,
-ex 6211 20,
+ex 6210 30,
+
+Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit
+einem Verkaufspreis von mehr als Fr. 600.–/Stück
 
 38
-
-Fahrzeuge für Luft-, Strassen- oder Wasserverkehr sowie Teile und
-Zubehör dazu; im Falle neuer Fahrzeuge: mit einem Verkaufspreis von
-mehr als Fr. 30 000.–; im Falle gebrauchter Fahrzeuge: mit einem
-Verkaufspreis von mehr als Fr. 20 000.–
-
-Uhren und Teile davon mit einem Verkaufspreis von mehr als
-Fr. 1000.–/Stück
-
-Kunstgegenstände, Sammlungsstücke und Antiquitäten
-Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
-Verkaufspreis von mehr als Fr. 600.–/Stück
 
 Massnahmen gegenüber Syrien. V
 
 Zolltarif-Nr.
 
-ex 6211 32 90,
-ex 6211 33 90,
-ex 6211 39 00,
+946.231.172.7
+
+Bezeichnung
+
+ex 6210 40 00,
+ex 6210 50,
+ex 6211 11,
+ex 6211 12,
+ex 6211 20,
+ex 6211 32 00,
+ex 6211 33 00,
+ex 6211 39,
 ex 6211 42 90,
-ex 6211 43 90,
-ex 6211 49 00,
+ex 6211 43 00,
+ex 6211 49,
 ex 6402 12,
 ex 6403 12 00,
 ex 6404 11 00,
-ex 6404 19 90,
+ex 6404 19 00,
 ex 9004 90,
 ex 9020,
 ex 9506 11,
@@ -2151,15 +2179,12 @@ ex 9507
 ex 9504 20,
 ex 9504 30,
 ex 9504 40 00,
-ex 9504 90 80
-
-946.231.172.7
-
-Bezeichnung
+ex 9504 90 00
 
 Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen
 (z.B. Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten
-betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
+betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–
+/Stück
 
 39
 
