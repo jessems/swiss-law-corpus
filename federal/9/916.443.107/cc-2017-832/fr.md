@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2019-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190809-fr-pdf-a.pdf"
+version: "2019-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190814/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190814-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 9 août 2019)
+du 18 décembre 2017 (Etat le 14 août 2019)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -282,9 +282,9 @@ Hongrie
 
 4
 
-Nouvelle teneur selon le ch. II de l’O de l'OSAV du 5 août 2019, en vigueur depuis le
-7 août 2019 (RO 2019 2467). Mise à jour selon le ch. II de l’O de l’OSAV du
-7 août 2019, en vigueur depuis le 9 août 2019 (RO 2019 2475).
+Nouvelle teneur selon le ch. II de l’O de l’OSAV du 5 août 2019 (RO 2019 2467). Mise à
+jour selon le ch. II de l’O de l’OSAV du 7 août 2019 (RO 2019 2475) et le ch. I de l’O de
+l’OSAV du 12 août 2019, en vigueur depuis le 14 août 2019 (RO 2019 2559).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
@@ -348,12 +348,12 @@ Acte de l’UE
 Titre et date de publication de l’acte et dates de publication des actes modificateurs
 
 Décision d’exécution
-(UE) 2019/1273
+(UE) 2019/1334
 
-Décision d’exécution (UE) 2019/1273 de la Commission du 26 juillet
-2019 concernant certaines mesures provisoires de protection contre
-la peste porcine africaine en Slovaquie, version du JO L 201
-du 30.7.2019, p. 6.
+Décision d’exécution (UE) 2019/1334 de la Commission du 7 août
+2019 concernant certaines mesures de protection contre la peste
+porcine africaine en Slovaquie, version du JO L 208 du 8.8.2019,
+p. 44.
 
 Des zones de protection et de surveillance ont été délimitées dans l’État membre de
 l’UE suivant:
