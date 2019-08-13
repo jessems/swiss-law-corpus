@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190709-it-pdf-a.pdf"
+version: "2019-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190814/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190814-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Adottato dalla 28a riunione delle Parti a Kigali il 15 ottobre 2016
 Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
 Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 9 luglio 2019)
+(Stato 14 agosto 2019)
 
 Traduzione
 Art. 1
@@ -47,7 +47,6 @@ seguente lettera a) punto ii):
 «ii. occorra adeguare i potenziali di riscaldamento globale specificati per le
 sostanze del gruppo I dell’Allegato A, dell’Allegato C e dell’Allegato F
 e, se occorre, quali adeguamenti dovrebbero essere apportati; e»
-
 RU 2018 5421
 1
 RS 0.814.021
@@ -807,10 +806,8 @@ attesa dell’entrata in vigore dell’emendamento.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 9 luglio 20195
+Campo d’applicazione il 14 agosto 20195
 Stati partecipanti
-
-Ratifica
 
 Albania
 Andorra
@@ -824,7 +821,9 @@ Bulgaria
 Burkina Faso
 Canada
 Ceca, Repubblica
+Ciad
 Cile
+Cipro
 Comore
 Corea (Nord)
 Costa Rica
@@ -839,6 +838,7 @@ Finlandia
 Francia
 Gabon
 Germania
+Ghana
 Giappone
 Grecia
 Grenada
@@ -850,8 +850,11 @@ Kiribati
 Laos
 Lettonia
 Lituania
-Lussemburgo
-Malawi
+5
+
+12
+
+Ratifica
 
 18 gennaio
 23 gennaio
@@ -865,7 +868,9 @@ Malawi
 26 luglio
 3 novembre
 27 settembre
+26 marzo
 19 settembre
+22 luglio
 16 novembre
 21 settembre
 23 maggio
@@ -880,6 +885,7 @@ Malawi
 29 marzo
 28 febbraio
 14 novembre
+2 agosto
 18 dicembre
 5 ottobre
 29 maggio
@@ -891,12 +897,6 @@ Malawi
 16 novembre
 17 agosto
 24 luglio
-16 novembre
-21 novembre
-
-5
-
-12
 
 Entrata in vigore
 
@@ -912,7 +912,9 @@ Entrata in vigore
 2018
 2017
 2018
+2019
 2017
+2019
 2017
 2017
 2018
@@ -927,6 +929,7 @@ Entrata in vigore
 2018
 2018
 2017
+2019
 2018
 2018
 2018
@@ -938,8 +941,6 @@ Entrata in vigore
 2017
 2018
 2018
-2017
-2017
 
 18 aprile
 23 aprile
@@ -953,7 +954,9 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
+24 giugno
 1° gennaio
+20 ottobre
 1° gennaio
 1° gennaio
 1° gennaio
@@ -968,6 +971,7 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
+31 ottobre
 1° gennaio
 1° gennaio
 1° gennaio
@@ -979,13 +983,12 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
-1° gennaio
-1° gennaio
 
-RU 2018 5421, 2019 601 2255.
+RU 2018 5421, 2019 601 2255 e 2663.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
+2019
 2019
 2019
 2019
@@ -1030,14 +1033,10 @@ del DFAE (www.dfae.admin.ch/trattati).
 Sostanze che impoveriscono lo strato di ozono.
 Emendamento al Prot. di Montreal
 
-0.814.021.5
-
 Stati partecipanti
 
-Ratifica
-
-Entrata in vigore
-
+Lussemburgo
+Malawi
 Maldive
 Mali
 Messico
@@ -1052,6 +1051,7 @@ Paesi Bassi
 Palau
 Panama
 Paraguay
+Perù
 Polonia
 Portogallo
 Regno Unito
@@ -1061,6 +1061,7 @@ Senegal
 Slovacchia
 Slovenia
 Sri Lanka
+Sudafrica
 Svezia
 Svizzera
 Togo
@@ -1073,6 +1074,14 @@ Unione europea*
 Uruguay
 Vanuatu
 
+0.814.021.5
+
+Ratifica
+
+Entrata in vigore
+
+16 novembre 2017
+21 novembre 2017
 13 novembre 2017
 31 marzo
 2017
@@ -1095,6 +1104,8 @@ Vanuatu
 2017
 28 settembre 2018
 1° novembre 2018
+7 agosto
+2019
 7 gennaio
 2019
 17 luglio
@@ -1109,6 +1120,8 @@ Vanuatu
 16 novembre 2017
 7 dicembre 2018
 28 settembre 2018
+1° agosto
+2019
 17 novembre 2017
 7 novembre 2018
 8 marzo
@@ -1128,6 +1141,8 @@ Vanuatu
 1° gennaio
 1° gennaio
 1° gennaio
+1° gennaio
+1° gennaio
 22 luglio
 14 agosto
 1° gennaio
@@ -1138,6 +1153,7 @@ Vanuatu
 1° gennaio
 1° gennaio
 1° gennaio
+5 novembre
 7 aprile
 1° gennaio
 1° gennaio
@@ -1147,6 +1163,7 @@ Vanuatu
 1° gennaio
 1° gennaio
 1° gennaio
+30 ottobre
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1159,6 +1176,10 @@ Vanuatu
 1° gennaio
 1° gennaio
 
+2019
+2019
+2019
+2019
 2019
 2019
 2019
@@ -1198,7 +1219,8 @@ Vanuatu
 Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
-Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
 a L’ Emendamento al Prot. di Montreal non si applica alla Groenlandia.
 
 13

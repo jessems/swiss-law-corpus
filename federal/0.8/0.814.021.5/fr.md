@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190709-fr-pdf-a.pdf"
+version: "2019-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190814/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190814-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Adopté à la 28ème Réunion des Parties à Kigali le 15 octobre 2016
 Instrument de ratification déposé par la Suisse le 7 novembre 2018
 Entré en vigueur pour la Suisse le 1er janvier 2019
 
-(Etat le 9 juillet 2019)
+(Etat le 14 août 2019)
 
 Texte original
 Art. 1
@@ -47,6 +47,8 @@ Ajouter après l’al. a) i) du par. 9 de l’art. 2 du Protocole un al. a) ii) 
 pour les substances du groupe I de l’Annexe A, de l’Annexe C et de
 l’Annexe F et, dans l’affirmative, quels devraient être les ajustements à
 apporter; et»
+Art. 2J
+L’article suivant est ajouté à la suite de l’art. 2I du Protocole:
 RO 2018 5421
 1
 RS 0.814.021
@@ -54,12 +56,9 @@ RS 0.814.021
 1
 
 0.814.021.5
+«Art. 2J
 
 Protection de l’équilibre écologique
-
-Art. 2J
-L’article suivant est ajouté à la suite de l’art. 2I du Protocole:
-«Art. 2J
 
 Hydrofluorocarbones
 
@@ -127,10 +126,8 @@ pourcentage, indiqué pour les années spécifiées ci-après aux al. a) à e), 
 moyenne annuelle de ses niveaux calculés de production des substances réglementées de l’Annexe F pour les années 2011, 2012 et 2013, plus 15 % de son niveau
 calculé de production des substances réglementées du groupe I de l’Annexe C,
 comme indiqué au par. 2 de l’art. 2F, exprimé en équivalent CO2:
-2
 
-Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal
+2
 
 a)
 
@@ -143,6 +140,9 @@ b)
 c)
 
 2029 à 2033: 30 %;
+
+Substances qui appauvrissent la couche d’ozone.
+Am. au Prot. de Montréal
 
 d)
 
@@ -200,18 +200,16 @@ Art. 3
 Le préambule de l’art. 3 du Protocole est remplacé par le texte qui suit:
 «1. Aux fins des art. 2, 2A à 2J et 5, chaque Partie détermine, pour chacun des
 groupes de substances des Annexes A, B, C, E ou F, les niveaux calculés:»
-
-3
-
-0.814.021.5
-
-Protection de l’équilibre écologique
-
 À la fin de l’al. a) i) de l’art. 3 du Protocole, ajouter: «, sauf comme spécifié au
 par. 2;»
 Le texte suivant est ajouté à la fin de l’art. 3 du Protocole:
 «; et
+3
+
+0.814.021.5
 d)
+
+Protection de l’équilibre écologique
 
 des émissions de substances du groupe II de l’Annexe F engendrées par
 chaque installation de production de substances du groupe I de l’Annexe C
@@ -243,17 +241,18 @@ Le paragraphe suivant est ajouté à la suite du par. 2 de l’art. 4B du Protoc
 «2bis. Chaque Partie établit et met en oeuvre, d’ici le 1er janvier 2019 ou dans un
 délai de trois mois à compter de la date d’entrée en vigueur du présent paragraphe en
 ce qui la concerne, la date la plus éloignée étant retenue, un système d’octroi de
-4
-
-Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal
-
-0.814.021.5
-
 licences pour les importations et les exportations de substances réglementées nouvelles, utilisées, recyclées ou régénérées de l’Annexe F. Toute Partie visée au par. 1
 de l’art. 5 qui décide qu’elle n’est pas en mesure d’établir et de mettre en oeuvre un
 tel système d’ici au 1er janvier 2019 peut reporter au 1er janvier 2021 l’adoption de
 ces mesures.»
+
+4
+
+Substances qui appauvrissent la couche d’ozone.
+Am. au Prot. de Montréal
+
+0.814.021.5
+
 Art. 5
 Au par. 4 de l’art. 5 du Protocole, remplacer: «2I» par: «2J».
 Aux par. 5 et 6 de l’art. 5 du Protocole, remplacer: «art. 2I» par: «art. 2I et 2J».
@@ -291,11 +290,6 @@ consommation de référence au titre de l’art. 2J, à utiliser la moyenne de s
 niveaux calculés de consommation des substances réglementées de l’Annexe
 F pour les années 2020, 2021 et 2022, plus 65 % de sa consommation de référence pour les substances réglementées du groupe I de l’Annexe C, comme
 indiqué au par. 8ter du présent article;
-5
-
-0.814.021.5
-
-Protection de l’équilibre écologique
 
 d)
 
@@ -303,9 +297,15 @@ Nonobstant l’al. c) ci-dessus, les Parties peuvent décider qu’une Partie vi
 au par. 1 du présent article est autorisée, pour calculer sa consommation de
 référence au titre de l’art. 2J, à utiliser la moyenne de ses niveaux calculés
 de consommation des substances réglementées de l’Annexe F pour les années 2024, 2025 et 2026, plus 65 % de sa consommation de référence pour
+
+5
+
+0.814.021.5
+
+Protection de l’équilibre écologique
+
 les substances réglementées du groupe I de l’Annexe C, comme indiqué au
 par. 8ter du présent article;
-
 e)
 
 Chaque Partie visée au par. 1 du présent article qui produit des substances
@@ -344,16 +344,17 @@ Le paragraphe suivant est ajouté à la suite du par. 3bis de l’art. 7 du Prot
 «3ter. Chaque Partie fournit au Secrétariat des données statistiques sur ses émissions
 annuelles des substances réglementées du groupe II de l’Annexe F pour chaque
 installation de production, conformément au par. 1 d) de l’art. 3 du Protocole.»
+Art. 7, par. 4
+Au par. 4 de l’art. 7, après: «données statistiques sur» et «fournit des données sur»,
+ajouter: «la production,»
+
 6
 
 0.814.021.5
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal
+Am. au Prot. de Montréal
 
-Art. 7, par. 4
-Au par. 4 de l’art. 7, après: «données statistiques sur» et «fournit des données sur»,
-ajouter: «la production,»
 Art. 10, par. 1
 Au par. 1 de l’art. 10 du Protocole, remplacer: «et art. 2I» par: «, art. 2I et art. 2J».
 Le texte suivant est ajouté à la fin du par. 1 de l’art. 10 du Protocole:
@@ -405,12 +406,6 @@ Potentiel de réchauffement global sur
 10000
 7370
 
-7
-
-0.814.021.5
-
-Protection de l’équilibre écologique
-
 Annexe C et Annexe F
 Le tableau ci-après remplace le tableau correspondant au groupe I de l’Annexe C
 du Protocole:
@@ -426,37 +421,75 @@ couche d’ozone*
 global sur 100
 ans***
 
-Groupe I
 (HCFC-21)**
-CHFCl2
-CHF2Cl
 (HCFC-22)**
-CH2FCl
 (HCFC-31)
-C2HFCl4
 (HCFC-121)
-C2HF2Cl3
 (HCFC-122)
-C2HF3Cl2
 (HCFC-123)
-CHCl2CF3
 (HCFC-123)**
-C2HF4Cl
 (HCFC-124)
 (HCFC-124)**
+
+1
+1
+1
+2
+3
+3
+—
+2
+—
+
+Groupe I
+CHFCl2
+CHF2Cl
+CH2FCl
+C2HFCl4
+C2HF2Cl3
+C2HF3Cl2
+CHCl2CF3
+C2HF4Cl
 CHFClCF3
+
+0,04
+0,055
+0,02
+0,01 –0,04
+0,02 –0,08
+0,02 –0,06
+0,02
+0,02 –0,04
+0,022
+
+151
+1810
+
+77
+609
+
+7
+
+0.814.021.5
+
+Groupe
+
+Protection de l’équilibre écologique
+
+Substance
+
 C2H2FCl3
 (HCFC-131)
 C2H2F2Cl2
 (HCFC-132)
-(HCFC-133)
 C2H2F3Cl
+(HCFC-133)
 C2H3FCl2
 (HCFC-141)
 CH3CFCl2
 (HCFC-141b)**
-(HCFC-142)
 C2H3F2Cl
+(HCFC-142)
 CH3CF2Cl
 (HCFC-142b)**
 C2H4FCl
@@ -478,22 +511,22 @@ C3HF6Cl
 (HCFC-226)
 C3H2FCl5
 (HCFC-231)
-C3H2F2Cl4
 (HCFC-232)
+C3H2F2Cl4
 C3H2F3Cl3
 (HCFC-233)
 C3H2F4Cl2
 (HCFC-234)
-C3H2F5Cl
 (HCFC-235)
+C3H2F5Cl
 C3H3FCl4
 (HCFC-241)
 C3H3F2Cl3
 (HCFC-242)
 C3H3F3Cl2
 (HCFC-243)
-(HCFC-244)
 C3H3F4Cl
+(HCFC-244)
 C3H4FCl3
 (HCFC-251)
 C3H4F2Cl2
@@ -502,17 +535,20 @@ C3H4F3Cl
 (HCFC-253)
 C3H5FCl2
 (HCFC-261)
-8
+C3H5F2Cl
+(HCFC-262)
+C3H6FCl
+(HCFC-271)
+*
 
-1
-1
-1
-2
-3
-3
-—
-2
-—
+Nombre
+Potentiel
+Potentiel de
+d’isomères d’appauvrissement de la réchauffement
+couche d’ozone*
+global sur 100
+ans***
+
 3
 4
 3
@@ -542,16 +578,9 @@ C3H5FCl2
 16
 12
 9
+9
+5
 
-0,04
-0,055
-0,02
-0,01 –0,04
-0,02 –0,08
-0,02 –0,06
-0,02
-0,02 –0,04
-0,022
 0,007–0,05
 0,008–0,05
 0,02 –0,06
@@ -581,49 +610,14 @@ C3H5FCl2
 0,005–0,04
 0,003–0,03
 0,002–0,02
-
-151
-1810
-
-77
-609
+0,002–0,02
+0,001–0,03
 
 725
 2310
 
 122
 595
-
-0.814.021.5
-
-Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal
-
-Groupe
-
-Substance
-
-Nombre
-Potentiel
-Potentiel de
-d’isomères d’appauvrissement de la réchauffement
-couche d’ozone*
-global sur 100
-ans***
-
-C3H5F2Cl
-C3H6FCl
-
-(HCFC-262)
-(HCFC-271)
-
-9
-5
-
-0,002–0,02
-0,001–0,03
-
-*
 
 Lorsqu’une fourchette est indiquée pour les valeurs du potentiel d’appauvrissement de la
 couche d’ozone, c’est la valeur la plus élevée de cette fourchette qui est utilisée aux fins
@@ -639,6 +633,26 @@ la couche d’ozone le plus faible.
 le potentiel d’appauvrissement de la couche d’ozone doivent être utilisées aux fins du
 Protocole.
 *** S’agissant des substances pour lesquelles aucun PRG n’est indiqué, la valeur zéro a été
+
+8
+
+0.814.021.5
+
+Substances qui appauvrissent la couche d’ozone.
+Am. au Prot. de Montréal
+
+Groupe
+
+Substance
+
+Nombre
+Potentiel
+Potentiel de
+d’isomères d’appauvrissement de la réchauffement
+couche d’ozone*
+global sur 100
+ans***
+
 appliquée par défaut jusqu’à ce qu’une valeur du PRG soit incluse au moyen de la procédure prévue au par. 9 a) ii) de l’art. 2.
 
 L’annexe ci-après est ajoutée au Protocole après l’Annexe E:
@@ -667,6 +681,9 @@ CF3CHFCHFCF2CF3
 CH2F2
 CHF2CF3
 CH3CF3
+CH3F
+CH2FCH2F
+CH3CHF2
 
 HFC-134
 HFC-134a
@@ -682,6 +699,9 @@ HFC-43-10mee
 HFC-32
 HFC-125
 HFC-143a
+HFC-41
+HFC-152
+HFC-152a
 
 1100
 1430
@@ -697,28 +717,6 @@ HFC-143a
 675
 3500
 4470
-
-9
-
-0.814.021.5
-
-Protection de l’équilibre écologique
-
-Groupe
-
-Substance
-
-Potentiel de réchauffement global
-sur 100 ans
-
-CH3F
-CH2FCH2F
-CH3CHF2
-
-HFC-41
-HFC-152
-HFC-152a
-
 92
 53
 124
@@ -736,7 +734,15 @@ Relations avec l’Amendement de 1999
 
 Aucun État ni organisation régionale d’intégration économique ne peut déposer un
 instrument de ratification, d’acceptation ou d’approbation du présent Amendement
-ou d’adhésion au présent Amendement, s’il n’a pas précédemment, ou simultanément, déposé un tel instrument à l’Amendement adopté par la onzième Réunion des
+ou d’adhésion au présent Amendement, s’il n’a pas précédemment, ou simultané-
+
+9
+
+0.814.021.5
+
+Protection de l’équilibre écologique
+
+ment, déposé un tel instrument à l’Amendement adopté par la onzième Réunion des
 Parties à Beijing2, le 3 décembre 1999.
 Art. 3
 
@@ -761,21 +767,6 @@ commerciaux avec les États non Parties au Protocole), qui figurent à l’art. 
 présent Amendement, entrent en vigueur le 1er janvier 2033, sous réserve du dépôt
 d’au moins soixante-dix instruments de ratification, d’acceptation ou d’approbation
 de l’Amendement par des États ou des organisations régionales d’intégration économique qui sont Parties au Protocole de Montréal relatif à des substances qui
-2
-3
-4
-
-10
-
-RS 0.814.021.4
-RS 0.814.01
-RS 0.814.011
-
-Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal
-
-0.814.021.5
-
 appauvrissent la couche d’ozone. Si, à cette date, cette condition n’a pas été respectée, le présent Amendement entre en vigueur le quatre-vingt-dixième jour suivant la
 date à laquelle cette condition a été remplie.
 3. Aux fins des par. 1 et 2 ci-dessus, aucun instrument déposé par une organisation
@@ -790,6 +781,21 @@ Application provisoire
 
 Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amendement
 pour ce qui la concerne, déclarer qu’elle appliquera à titre provisoire toute mesure de
+2
+3
+4
+
+10
+
+RS 0.814.021.4
+RS 0.814.01
+RS 0.814.011
+
+Substances qui appauvrissent la couche d’ozone.
+Am. au Prot. de Montréal
+
+0.814.021.5
+
 réglementation énoncée à l’art. 2J et qu’elle s’acquittera de l’obligation correspondante de communiquer des données au titre de l’art. 7 en attendant l’entrée en vigueur de l’Amendement.
 (Suivent les signatures)
 
@@ -799,11 +805,12 @@ réglementation énoncée à l’art. 2J et qu’elle s’acquittera de l’obli
 
 Protection de l’équilibre écologique
 
-Champ d’application le 9 juillet 20195
+Champ d’application le 14 août 20195
 États parties
 
 Ratification
 
+Afrique du Sud
 Albanie
 Allemagne
 Andorre
@@ -812,11 +819,12 @@ Australie
 Autriche
 Barbade
 Belgique
+Bénin
 Bulgarie
 Burkina Faso
-Bénin
 Canada
 Chili
+Chypre
 Comores
 Corée (Nord)
 Costa Rica
@@ -830,8 +838,9 @@ Estonie
 Finlande
 France
 Gabon
-Grenade
+Ghana
 Grèce
+Grenade
 Guinée-Bissau
 Hongrie
 Honduras
@@ -839,12 +848,8 @@ Honduras
 Irlande
 Japon
 Kiribati
-Laos
-Lettonie
-Lituanie
-Luxembourg
-Malawi
 
+1er août
 18 janvier
 14 novembre
 23 janvier
@@ -853,11 +858,12 @@ Malawi
 27 septembre
 19 avril
 4 juin
+19 mars
 1er mai
 26 juillet
-19 mars
 3 novembre
 19 septembre
+22 juillet
 16 novembre
 21 septembre
 23 mai
@@ -871,8 +877,9 @@ Malawi
 14 novembre
 29 mars
 28 février
-29 mai
+2 août
 5 octobre
+29 mai
 22 octobre
 14 septembre
 28 janvier
@@ -880,11 +887,6 @@ Malawi
 12 mars
 18 décembre
 26 octobre
-16 novembre
-17 août
-24 juillet
-16 novembre
-21 novembre
 
 5
 
@@ -893,6 +895,7 @@ Malawi
 Entrée en vigueur
 
 2019
+2019
 2017
 2019
 2019
@@ -905,6 +908,7 @@ Entrée en vigueur
 2018
 2017
 2017
+2019
 2017
 2017
 2018
@@ -918,6 +922,7 @@ Entrée en vigueur
 2017
 2018
 2018
+2019
 2018
 2018
 2018
@@ -927,12 +932,8 @@ Entrée en vigueur
 2018
 2018
 2018
-2017
-2018
-2018
-2017
-2017
 
+30 octobre
 18 avril
 1er janvier
 23 avril
@@ -946,6 +947,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+20 octobre
 1er janvier
 1er janvier
 1er janvier
@@ -959,6 +961,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+31 octobre
 1er janvier
 1er janvier
 1er janvier
@@ -968,11 +971,6 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
 
 2019
 2019
@@ -1012,22 +1010,25 @@ Entrée en vigueur
 2019
 2019
 2019
-2019
-2019
 
-RO 2018 5421, 2019 601 2255.
+RO 2018 5421, 2019 601 2255 2663.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.814.021.5
 
 Substances qui appauvrissent la couche d’ozone.
-Amendement au Prot. de Montréal
+Am. au Prot. de Montréal
 
 États parties
 
 Ratification
 
+Laos
+Lettonie
+Lituanie
+Luxembourg
+Malawi
 Maldives
 Mali
 Mexique
@@ -1043,26 +1044,32 @@ Palaos
 Panama
 Paraguay
 Pays-Bas
+Pérou
 Pologne
 Portugal
+République tchèque
 Royaume-Uni
 Rwanda
-République tchèque
 Samoa
+Sénégal
 Slovaquie
 Slovénie
 Sri Lanka
 Suisse
 Suède
-Sénégal
+Tchad
 Togo
 Tonga
 Trinité-et-Tobago
 Tuvalu
 Union européenne*
 Uruguay
-Vanuatu
 
+16 novembre
+17 août
+24 juillet
+16 novembre
+21 novembre
 13 novembre
 31 mars
 25 septembre
@@ -1078,29 +1085,35 @@ Vanuatu
 28 septembre
 1er novembre
 8 février
+7 août
 7 janvier
 17 juillet
+27 septembre
 14 novembre
 23 mai
-27 septembre
 23 mars
+31 août
 16 novembre
 7 décembre
 28 septembre
 7 novembre
 17 novembre
-31 août
+26 mars
 8 mars
 17 septembre
 17 novembre
 21 septembre
 27 septembre
 12 septembre
-20 avril
 
 Entrée en vigueur
 
 2017
+2018
+2018
+2017
+2017
+2017
 2017
 2018
 2017
@@ -1116,13 +1129,11 @@ Entrée en vigueur
 2018
 2018
 2019
-2018
-2017
-2017
+2019
 2018
 2018
 2017
-2018
+2017
 2018
 2018
 2017
@@ -1130,11 +1141,19 @@ Entrée en vigueur
 2018
 2018
 2017
-2017
+2019
 2018
+2018
+2017
+2017
 2018
 2018
 
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -1150,6 +1169,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+5 novembre
 7 avril
 1er janvier
 1er janvier
@@ -1162,7 +1182,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
-1er janvier
+24 juin
 1er janvier
 1er janvier
 1er janvier
@@ -1204,19 +1224,41 @@ Entrée en vigueur
 2019
 2019
 2019
-
-* Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
-> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux, 3003
-Berne.
-a L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.
+2019
+2019
+2019
+2019
+2019
+2019
 
 13
 
 0.814.021.5
 
-14
-
 Protection de l’équilibre écologique
+
+États parties
+
+Ratification
+
+Vanuatu
+
+20 avril
+
+Entrée en vigueur
+
+2018
+
+1er janvier
+
+2019
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+a L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.
+
+14
