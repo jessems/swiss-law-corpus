@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190709-de-pdf-a.pdf"
+version: "2019-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190814/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190814-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Angenommen in Kigali am 15. Oktober 2016 an der 28. Tagung der Vertragsparteien
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 9. Juli 2019)
+(Stand am 14. August 2019)
 
 Übersetzung
 Art. 1
@@ -773,7 +773,7 @@ entsprechenden Berichtspflichten nach Artikel 7 vorläufig anwenden wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 9. Juli 20195
+Geltungsbereich am 14. August 20195
 Vertragsstaaten
 
 Ratifikation
@@ -801,6 +801,7 @@ Europäische Union*
 Finnland
 Frankreich
 Gabun
+Ghana
 Grenada
 Griechenland
 Guinea-Bissau
@@ -856,6 +857,8 @@ Mali
 2018
 28. Februar
 2018
+2. August
+2019
 29. Mai
 2018
 5. Oktober
@@ -928,6 +931,8 @@ Mali
 2019
 1. Januar
 2019
+31. Oktober
+2019
 1. Januar
 2019
 1. Januar
@@ -970,9 +975,8 @@ Mali
 
 12
 
-Diese Veröffentlichung ergänzt die früheren in AS 2018 5421 und 2019 601 2255.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+AS 2018 5421, 2019 601 2255 2663. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.021.5
 
@@ -999,6 +1003,7 @@ Norwegen
 Palau
 Panama
 Paraguay
+Peru
 Polen
 Portugal
 Ruanda
@@ -1009,9 +1014,11 @@ Senegal
 Slowakei
 Slowenien
 Sri Lanka
+Südafrika
 Togo
 Tonga
 Trinidad und Tobago
+Tschad
 Tschechische Republik
 Tuvalu
 Uganda
@@ -1019,6 +1026,7 @@ Ungarn
 Uruguay
 Vanuatu
 Vereinigtes Königreich
+Zypern
 
 15. Mai
 2017
@@ -1042,6 +1050,8 @@ Vereinigtes Königreich
 2017
 28. September 2018
 1. November 2018
+7. August
+2019
 7. Januar
 2019
 17. Juli
@@ -1057,10 +1067,14 @@ Vereinigtes Königreich
 16. November 2017
 7. Dezember 2018
 28. September 2018
+1. August
+2019
 8. März
 2018
 17. September 2018
 17. November 2017
+26. März
+2019
 27. September 2018
 21. September 2017
 21. Juni
@@ -1070,75 +1084,83 @@ Vereinigtes Königreich
 20. April
 2018
 14. November 2017
-
-1. Januar
-1. Januar
-1. Januar
 22. Juli
-14. August
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-7. April
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
+2019
 
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+22. Juli
 2019
+14. August
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+5. November 2019
+7. April
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+30. Oktober
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+24. Juni
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
 2019
+1. Januar
+2019
+1. Januar
+2019
+1. Januar
+2019
+20. Oktober
 2019
 
 * Vorbehalte und Erklärungen.
