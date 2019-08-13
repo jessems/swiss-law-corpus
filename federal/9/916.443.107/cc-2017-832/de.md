@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2019-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190809-de-pdf-a.pdf"
+version: "2019-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190814/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190814-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 9. August 2019)
+vom 18. Dezember 2017 (Stand am 14. August 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -286,8 +286,8 @@ Estland
 24
 
 Fassung gemäss Ziff. II der V des BLV vom 5. Aug. 2019 (AS 2019 2467). Bereinigt
-gemäss Ziff. II der V des BLV vom 7. Aug. 2019, in Kraft seit 9. Aug. 2019
-(AS 2019 2475).
+gemäss Ziff. II der V des BLV vom 7. Aug. 2019 (AS 2019 2475) und Ziff. I der V des
+BLV vom 12. Aug. 2019, in Kraft seit 14. Aug. 2019 (AS 2019 2559).
 
 5
 
@@ -353,11 +353,11 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
 mit Publikationsdaten
 
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2019/1273 der Kommission vom
-(EU) 2019/1273
-26. Juli 2019 betreffend bestimmte vorläufige Massnahmen
-zum Schutz vor der Afrikanischen Schweinepest in der Slowakei,
-Fassung gemäss ABl. L 201 vom 30.7.2019, S. 6.
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2019/1334 der Kommission vom
+(EU) 2019/1334
+7. August 2019 betreffend bestimmte Massnahmen zum Schutz vor
+der Afrikanischen Schweinepest in der Slowakei, Fassung gemäss
+ABl. L 208 vom 8.8.2019, S. 44.
 
 In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
 festgelegt:
