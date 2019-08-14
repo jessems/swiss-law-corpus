@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.250"
 title: "Regolamento per l’ottenimento del certificato d’abilitazione alla caccia"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/117518/it"
+version: "2019-08-15"
+source: "https://www.lexfind.ch/tolv/117519/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21373"
 format: "pdf"
 ---
@@ -17,14 +17,13 @@ per l’ottenimento del certificato d’abilitazione alla caccia
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
-la Legge federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 20 giugno
+la legge federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 20 giugno
 1986 (LCP);1
-l’Ordinanza federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 29
-febbraio 1988 (OCP);2
-la Legge cantonale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici dell’11
-dicembre 1990 (LCC);
-il Regolamento cantonale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici
-dell’11 agosto 1992 (RALCC), in particolare l’art. 24,
+l’ordinanza sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 29 febbraio
+1988 (OCP);2
+la legge sulla caccia e la protezione dei mammiferi e degli uccelli selvatici dell’11 dicembre 1990;
+il regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici dell’11 luglio
+2006, in particolare l’art. 243,
 decreta:
 CAPITOLO I
 Norme generali
@@ -54,11 +53,13 @@ Domanda per l’ottenimento
 del certificato di abilitazione
 1Può richiedere l’ottenimento del certificato d’abilitazione colui che:
 Art. 4
-a) ha compiuto i 16 anni;3
+a) ha compiuto i 17 anni;4
 b) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
 RS 922.0
 RS 922.01
-3 Lett. modificata dal R 12.9.2006; in vigore dal 15.9.2006 - BU 2006, 325.
+3 Ingresso modificato dal R 3.7.2019; in vigore dal 15.8.2019 - BU 2019, 249.
+4 Lett. modificata dal R 3.7.2019; in vigore dal 15.8.2019 - BU 2019, 249; precedente modifica: BU 2006,
+325.
 1
 2
 
@@ -75,16 +76,16 @@ a) una fotografia formato passaporto recente;
 b) copia della ricevuta di versamento del premio attestante la copertura assicurativa per la
 responsabilità civile per una somma minima di fr. 2,0 mio.
 3L'UCP verificata la ricevibilità della domanda, invia al richiedente la tessera d'iscrizione, il materiale
-teorico e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste all'art. 8 cpv. 1.4
-4La tassa d’iscrizione è fissata a fr. 400.--, oltre al costo del materiale didattico pari a fr. 150.--.5
+teorico e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste all'art. 8 cpv. 1.5
+4La tassa d’iscrizione è fissata a fr. 400.--, oltre al costo del materiale didattico pari a fr. 150.--.6
 Rimborso della tassa d’iscrizione
 1In caso di rinuncia per motivi di forza maggiore e quando ne sia fatta richiesta
 Art. 5
 documentata all’UCP entro la prima giornata di formazione, la tassa d’iscrizione è rimborsata in
-ragione di fr. 350.-- (deduzione di fr. 50.-- per copertura delle spese amministrative).6
-2L’importo di fr. 150.-- (costo del materiale) non viene rimborsato.7
+ragione di fr. 350.-- (deduzione di fr. 50.-- per copertura delle spese amministrative).7
+2L’importo di fr. 150.-- (costo del materiale) non viene rimborsato.8
 Ottenimento del certificato di abilitazione
-Art. 68
+Art. 69
 Il certificato di abilitazione viene rilasciato a colui che:
 a) ha partecipato a tutte le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie
 previste all'art. 8;
@@ -94,14 +95,14 @@ Giornate di formazione, di cura della selvaggina e di lavoro
 Giornate di formazione, di cura
 della selvaggina e di lavoro
 a) definizione
-Art. 79
+Art. 710
 Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie possono
 comprendere in particolare censimenti diurni e notturni, valorizzazione biotopi, aiuto ai posti di
 controllo, tiro e maneggio dell’arma, trattamento e igiene delle carni, giornate teoriche.
 b) organizzazione, numero delle giornate,
 tessera di iscrizione
 1Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie sono
-Art. 810
+Art. 811
 organizzate dall’UCP, il quale può delegarne il compito alla Federazione venatoria.
 2La Federazione e le singole società venatorie possono organizzare delle ulteriori giornate di
 formazione la cui frequenza è facoltativa.
@@ -113,15 +114,15 @@ Esame di abilitazione
 Cpv. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
 Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedente modifica: BU 2013,
 120.
-6 Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442.
-7 Cpv. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
-8 Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-9 Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedente modifica: BU 1997,
+7 Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442.
+8 Cpv. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
+9 Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+10 Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedente modifica: BU 1997,
 157.
-10 Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedenti modifiche: BU 1997,
+11 Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedenti modifiche: BU 1997,
 157; BU 1999, 50.
-4
 5
+6
 
 2
 
@@ -129,11 +130,10 @@ Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; prec
 Ammissione all’esame di abilitazione
 1È ammesso all’esame di abilitazione colui che:
 Art. 9
-a) ha compiuto i 17 anni;11
-b) è in possesso di una tessera personale d’iscrizione valida;12
-c) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
-d) se privato del diritto di cacciare, la privazione scade entro il 31 dicembre dell’anno in cui viene
-inoltrata la richiesta.
+a) è in possesso di una tessera personale d’iscrizione valida;
+b) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
+c) se privato del diritto di cacciare, la privazione scade entro il 31 dicembre dell’anno in cui viene
+inoltrata la richiesta.12
 2L’iscrizione all’esame o alle singole sessioni avviene tramite l’invio per lettera raccomandata all’UCP
 della tessera d’iscrizione entro il 30 aprile di ogni anno.13
 Validità della tessera d’iscrizione
@@ -172,25 +172,23 @@ selvaggina, riconoscimento delle tracce e delle impronte degli animali;
 c) etica venatoria, equipaggiamento del cacciatore;
 d) rapporto bosco-selvaggina, riconoscimento e prevenzione dei danni alla foresta ed all’agricoltura,
 cura dei biotopi;
-Lett. modificata dal R 12.9.2006; in vigore dal 15.9.2006 - BU 2006, 325.
-Lett. modificata dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+e) cani da caccia;
+Cpv. modificato dal R 3.7.2019; in vigore dal 15.8.2019 - BU 2019, 249; precedenti modifiche: BU 1999,
+50; BU 2006, 325.
 13 Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 14 Art. modificato dal R 28.1.2003; in vigore dal 31.1.2003 - BU 2003, 50; precedente modifica: BU 1999,
 50.
 15 Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 16 Art. modificato dal R 23.2.2005; in vigore dal 25.2.2005 - BU 2005, 73.
 17 Art. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
-11
 12
 
 3
 
 922.250
-e)
 f)
 g)
 
-cani da caccia;
 igiene delle carni;
 conoscenza, maneggio, porto e manutenzione dell’arma, munizioni e balistica, stima delle
 distanze, trappole.
@@ -242,6 +240,7 @@ b) è concessa la possibilità di ripetere una volta tutta la sessione di tiro n
 giornata.21
 3In caso di ripetizione della sessione di tiro il candidato deve presentarsi a tutte le prove fissate
 quell’anno dalla Commissione.
+
 Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 20 Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
@@ -252,7 +251,6 @@ Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 4
 
 922.250
-
 Presenza e comportamento durante
 la sessione d’esame
 1L’esame è considerato non superato se il candidato non si è presentato ad una sessione
