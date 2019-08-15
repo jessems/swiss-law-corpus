@@ -3,27 +3,25 @@ jurisdiction: "SH"
 number: "817.403"
 title: "Reblagenverzeichnis"
 lang: "de"
-version: "2018-09-21"
-source: "https://www.lexfind.ch/tolv/71448/de"
+version: "2019-08-16"
+source: "https://www.lexfind.ch/tolv/71451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14141"
 format: "pdf"
 ---
 
 817.403
-
 Reblagenverzeichnis
-vom 12. September 2018
+vom 12. August 2019
 
 Das Volkswirtschaftsdepartement,
 gestützt auf § 23 der kantonalen Weinverordnung vom 3. November
-2009 1)
+2009 1),
 verfügt:
-
 1.
-In das Lagenverzeichnis werden aufgenommen:
+Das Lagenverzeichnis beinhaltet:
 Weinbezeichnungen nach Lagen
 Gemeinde
-oder Ortschaft
+oder Ortschaft 3)
 
 Bezeichnung
 
@@ -61,10 +59,23 @@ Schlemmweg
 713, 715, 717–726, 728–736,
 738–746
 
+Buck
+(Hallau)
+
+1190, 1191, 1193-1195,
+1197-1199,
+
 Chatzenbärg
 
 899–901, 903–906, 930, 931,
 933, 934, 958–961, 997
+
+Chilcheweg
+
+190, 191, 866, 867, 869, 919,
+920, 922–924, 926, 943–948,
+950, 951, 981–986, 988, 989,
+991, 1133, 2267
 
 Dörflingen
 
@@ -73,10 +84,10 @@ Gächlingen
 Hallau
 (Hallau/Oberhallau)
 
-Amtsblatt 2018, S. 1602
+Amtsblatt 2019, S. 1363
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2020
 
 1
 
@@ -91,20 +102,21 @@ Oberhallau
 
 2
 
-Chilcheweg
-
-190, 191, 866, 867, 869, 919,
-920, 922–924, 926, 943–948,
-950, 951, 981–986, 988, 989,
-991, 1133, 2267
-
 Chölle
 
-891–896
+891–896, 910
 
 Chrättlimacher
 
 877, 879–886
+
+Flooz
+
+897
+
+Gätterli
+
+916
 
 Haalde
 
@@ -118,15 +130,19 @@ Heerenberg
 
 Münderet
 
-1106–1108, 1123, 1124, 1137,
-1139, 1141, 1142, 1163, 1165,
-1167–1169, 1171, 1173–1175,
-1179
+1106–1108, 1110, 1123, 1124,
+1137, 1139, 1141, 1142, 1163,
+1165, 1167–1169, 1171, 1173–
+1175, 1179
 
 Rappenhalde
 
 1084, 1086–1088, 1093–1096,
 1098–1101
+
+Röötibärgbuck
+
+1423, 1440, 1441
 
 Schellenweg
 
@@ -140,6 +156,10 @@ Schumpen
 1401–1403, 1412, 1413,
 1768–1771, 1774–1782,
 1786–1789, 1791, 1792
+
+Tacher
+
+1549, 1566-1568
 
 Watelenbuck
 
@@ -162,9 +182,9 @@ Lätten
 249–254, 256, 258–262, 265–
 271
 
-Vögili, im Vögeli
+Churzewäg
 
-314, 316, 317, 319–322, 401
+492-496, 498, 693
 
 Hasenacker
 
@@ -176,6 +196,18 @@ Schaffhauser Rechtsbuch 1997
 817.403
 
 Reblagenverzeichnis
+
+Rööti
+
+251
+
+Schlemmwäg
+
+230-232
+
+Vögili, im Vögeli
+
+314, 316, 317, 319–322, 401
 
 Rüdlingen
 
@@ -268,24 +300,11 @@ Flüe
 1026, 1114–1117, 1120, 1121,
 2390
 
-Stoffler
-
-430, 434–437, 440, 453–457,
-459, 464–471, 473, 475–479,
-3479
-
-Wygärtli
-
-207, 209, 210, 300
-
 Thayngen
-
-Thayngen
-(Altdorf)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2020
 
 3
 
@@ -293,10 +312,20 @@ Schaffhauser Rechtsbuch 1997
 
 Reblagenverzeichnis
 
-Wilchingen
+Stoffler
+
+430, 434–437, 440, 453–457,
+459, 464–471, 473, 475–479,
+3479
+
+Thayngen
+(Altdorf)
+
+Wygärtli
+
+207, 209, 210, 300
 
 Wilchingen
-(Osterfingen)
 
 Buebehalde
 
@@ -325,6 +354,7 @@ Badreben
 6438–6440
 
 Buck
+(Osterfingen)
 
 6002–6009, 6011, 6014, 6018,
 6021–6025
@@ -339,17 +369,21 @@ Stuhl, Stuhlgasse
 6124–6131, 6133, 6134, 6267,
 6268
 
+Wilchingen
+(Osterfingen)
+
 2.
 Für Schaffhauser Weine dürfen Lagebezeichnungen nur dann verwendet werden, wenn sie in dieses Verzeichnis aufgenommen worden sind.
-
 3.
+1
 Diese Verfügung tritt mit der Veröffentlichung im Amtsblatt 2) in Kraft
 und ist in die kantonale Gesetzessammlung aufzunehmen.
-Sie ersetzt das Reblagenverzeichnis vom 15. April 1988.
+2
+Sie ersetzt das Reblagenverzeichnis vom 12. September 2018.
 
 Fussnoten:
 1) SHR 817.402.
-2) In Kraft getreten am 21. September 2018 (Amtsblatt 2018, S. 1602).
+2) In Kraft getreten am 16. August 2019 (Amtsblatt 2019, S. 1363).
 
 4
 
