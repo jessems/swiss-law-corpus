@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190814/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190814-it-pdf-a.pdf"
+version: "2019-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190817-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 14 agosto 2019)
+del 18 dicembre 2017 (Stato 17 agosto 2019)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -128,13 +128,13 @@ Introdotto dal n. I dell’O dell’USAV del 13 giu. 2018, in vigore dal 15 giu.
 (RU 2018 2327).
 Nuovo testo giusta il n. I dell’O dell’USAV del 17 ott. 2018, in vigore dal
 19 ott. 2018 (RU 2018 3455).
-Nuovo testo giusta il n. I dell’O dell’USAV del 7 ago. 2019, in vigore dal 9 ago. 2019
-(RU 2019 2475).
+Nuovo testo giusta il n. I dell’O dell’USAV del 15 ago. 2019, in vigore dal 17 ago. 2019
+(RU 2019 2565).
 Decisione di esecuzione 2014/709/UE della Commissione, del 9 ottobre 2014, recante
 misure di protezione contro la peste suina africana in taluni Stati membri e che abroga
 la decisione di esecuzione 2014/178/UE della Commissione, GU L 295 dell’11.10.2014,
-pag. 63; modificata da ultimo dalla decisione di esecuzione (UE) 2019/1327, GU L 206
-del 6.8.2019, pag. 31.
+pag. 63; modificata da ultimo dalla decisione di esecuzione (UE) 2019/1336, GU L 209I
+del 9.8.2019, pag. 1.
 Direttiva 2002/60/CE del Consiglio, del 27 giugno 2002, recante disposizioni specifiche
 per la lotta contro la peste suina africana e recante modifica della direttiva 92/119/CEE
 per quanto riguarda la malattia di Teschen e la peste suina africana, GU L 192 del
@@ -246,8 +246,8 @@ Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione,
 del 9 ottobre 2014, recante misure di protezione contro la peste
 suina africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63;
-modificata da ultimo dalla decisione di esecuzione (UE) 2019/1327,
-GU L 206 del 6.8.2019, pag. 31.
+modificata da ultimo dalla decisione di esecuzione (UE) 2019/1336,
+GU L 209I del 9.8.2019, pag. 1.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -277,8 +277,8 @@ Polonia
 4
 
 Nuovo testo giusta il n. II dell’O dell’USAV del 5 ago. 2019 (RU 2019 2467). Aggiornato
-dal n. II dell’O dell’USAV del 7 ago. 2019 (RU 2019 2475), e dal n. I dell’O dell’USAV
-del 12 ago. 2019, in vigore dal 14 ago. 2019 (RU 2019 2559).
+dal n. I dell’O dell’USAV del 12 ago. 2019 (RU 2019 2559) e dal n. II dell’O dell’USAV
+del 15 ago. 2019, in vigore dal 17 ago. 2019 (RU 2019 2565).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
