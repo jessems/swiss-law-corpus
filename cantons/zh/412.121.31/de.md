@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.121.31"
 title: "Reglement über die Ausstellung der Schulzeugnisse"
 lang: "de"
-version: "2018-08-20"
-source: "https://zh.odat.ch/cc/412.121.31-102.html"
+version: "2019-08-19"
+source: "https://zh.odat.ch/cc/412.121.31-106.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21941"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -56,9 +56,11 @@ Die Klassenlehrpersonen der 2. bis 6. Klasse der Primarstufe und der Sekundarstu
 
 <sup>1</sup> In der 2. und 3. Klasse der Primarstufe wird in Deutsch, ab der 4. Klasse zusätzlich in Englisch und ab der 5. Klasse in Französisch je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je vier Kompetenzbereichen, die im Zeugnis am Ende des Schuljahres abgebildet werden.[^3]
 
-<sup>2</sup> Auf der Sekundarstufe wird die Notengebung in Mathematik und in Realien differenziert. In den Sprachen wird je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je vier Teilbereichen, die im Zeugnis am Ende des Schuljahres abgebildet werden.
+<sup>2</sup> Auf der Sekundarstufe wird die Notengebung in Mathematik und Räume, Zeiten, Gesellschaft differenziert. In den Sprachen wird je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je vier Kompetenzbereichen, die im Zeugnis am Ende des Schuljahres abgebildet werden.[^6]
 
-<sup>3</sup> Die Abschlussarbeit wird im Zeugnis der 3. Klasse der Sekundarstufe auf Ende Schuljahr benotet.[^6]
+<sup>3</sup> Die Abschlussarbeit im Projektunterricht wird im Zeugnis der 3. Klasse der Sekundarstufe auf Ende Schuljahr benotet.[^6]
+
+<sup>4</sup> Auf der Sekundarstufe wird die Berufliche Orientierung im Zeugnis mit «nicht benotet» ausgewiesen.[^6]
 
 ###### § 8 Kurse in heimatlicher Sprache und Kultur
 
@@ -131,8 +133,9 @@ Für die 6. Klasse der Primarstufe und die Sekundarstufe gelten bis zum 18. Augu
 [^3]: Fassung gemäss B vom 4. Dezember 2017 (OS 73, 164; ABl 2018-02-02). In Kraft seit 20. August 2018.
 [^4]: Fassung gemäss B vom 18. April 2013 (OS 68, 256; ABl 2013-05-17). In Kraft seit 19. August 2013.
 [^5]: Aufgehoben durch B vom 4. Dezember 2017 (OS 73, 164; ABl 2018-02-02). In Kraft seit 20. August 2018.
-[^6]: Eingefügt durch B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
+[^6]: Fassung gemäss B vom 4. Dezember 2017 (OS 73, 164; ABl 2018-02-02). In Kraft seit 19. August 2019.
 [^7]: Eingefügt durch B vom 4. Dezember 2017 (OS 73, 164; ABl 2018-02-02). In Kraft seit 20. August 2018.
 [^8]: Fassung gemäss B vom 19. März 2012 (OS 67, 176; ABl 2012, 578). In Kraft seit 19. August 2013 (OS 68, 256).
 [^9]: Fassung gemäss B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
 [^10]: Eingefügt durch B vom 27. April 2009 (OS 64, 250). In Kraft seit 1. Juni 2009.
+[^11]: Eingefügt durch B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
