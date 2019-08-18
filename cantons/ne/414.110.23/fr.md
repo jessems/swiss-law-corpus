@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des filières de formation initiale des écoles techniques"
 lang: "fr"
-version: "2018-03-20"
-source: "https://www.lexfind.ch/tolv/63963/fr"
+version: "2019-08-19"
+source: "https://www.lexfind.ch/tolv/63964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ octobre
 Règlement
 des filières de formation initiale des écoles techniques
 
-État au
-20 mars 2018
+État en
+août 2019
 
 La conseillère d'État, cheffe du département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -52,36 +52,27 @@ Le présent règlement régit les filières de formation initiale
 
 a) à l’École technique du CIFOM (CIFOM-ET) ;
 b) à l’École technique du CPLN (CPLN-ET).
-2
-
 Il définit le système de notation, les conditions d’admission, de promotion et
 d’obtention des titres.
-3
+2
 
 La direction de l’école est responsable de son application.
+
+3
 
 But
 
 Art. 2 La formation professionnelle initiale, assurée à travers l’apprentissage,
 procure l’habileté et les connaissances qu’exige l’exercice d’une profession.
 Elle élargit la culture générale, favorise l’épanouissement de la personnalité et
-o
-
-FO 2017 N 49
-1)
-RS 412.10
-2)
-RSN 414.10
-3)
-RSN 414.110
-4)
-RSN 414.11
-5)
-RSN 414.110.01
-6)
-RSN 414.110.14
-7)
-RSN 414.110.26
+FO 2017 No 49
+1) RS 412.10
+2) RSN 414.10
+3) RSN 414.110
+4) RSN 414.11
+5) RSN 414.110.01
+6) RSN 414.110.14
+7) RSN 414.110.26
 
 1
 
@@ -100,28 +91,28 @@ formation
 
 Art. 4
 
-1
-
 L’apprentissage se compose de deux volets :
+
+1
 
 a) une formation pratique acquise dans les ateliers de l’école ou en
 entreprise ;
 b) un enseignement comprenant les branches de culture générale, d’éducation
 physique et sportive, et de connaissances professionnelles.
-2
-
 Des branches supplémentaires obligatoires peuvent être mises à l’horaire des
 formations en école à plein temps.
+2
+
 Plan de formation
 
 Art. 5 1La répartition des objectifs de formation entre la formation pratique et
 l’enseignement est définie dans les plans de formation soumis à l’approbation
 du Secrétariat d’État à la formation, à la recherche et à l’innovation (ci-après :
 SEFRI).
-2
-
 Des cours d’appui peuvent être organisés durant la formation. Ces cours
 s’ajoutent à ceux qui figurent au plan de formation.
+2
+
 Règlement
 d’établissement
 
@@ -134,27 +125,26 @@ Principe
 
 Art. 7 1Pour suivre une formation initiale technique, les candidat-e-s doivent
 être âgé-e-s de 15 ans révolus et être libéré-e-s de la scolarité obligatoire.
-2
-
 En-dessous de 15 ans, ils ou elles doivent bénéficier d’une autorisation de
 l’office de l’inspection du travail.
+2
+
 Conditions
 d’admission
 
 Art. 88) 1Les apprenti-e-s en formation duale doivent être au bénéfice d’un
 contrat d’apprentissage.
-2
-
 Les conditions d’admission en filière de formation professionnelle à plein
 temps sont les suivantes :
+2
+
 a) être promu-e en fin de 11e année ;
 b) avoir obtenu en fin d’année au moins 16 points calculés dans les 4
 disciplines suivantes : français (FRA), mathématiques (MAT), allemand
 (ALL) et sciences de la nature (SCN) ;
-3
-
 Pour s’inscrire, l’élève doit avoir réuni au 1er semestre de 11e au minimum les
 conditions fixées par directive du département. Ces conditions font partie
+3
 
 8)
 
@@ -181,18 +171,18 @@ Facteur de pondération
 
 1,5
 
-5
-
 Les élèves provenant d’une école officielle d’un autre canton sont admis en
 qualité d’élèves réguliers s’ils satisfont aux conditions de leur canton.
-6
+5
 
 L’admission des élèves issus d’une école non reconnue est traitée dans une
 directive séparée du département.
-7
+6
 
 Les conditions d’admission en filière maturité sont régies par le règlement
 général des filières de maturité professionnelle.
+7
+
 Examen
 d’admission
 
@@ -216,10 +206,10 @@ la matière.
 
 Le contrat est signé avant la rentrée scolaire. Il ne peut être modifié ou résilié
 que par écrit.
-3
-
 Les apprenti-e-s ayant signé un contrat d’apprentissage tardivement peuvent
 être accepté-e-s jusqu’au 30 septembre, sous réserve des places disponibles.
+3
+
 4
 
 Le contrat est validé par le service des formations postobligatoires et de
@@ -229,16 +219,16 @@ Période probatoire
 Art. 12 1Le premier semestre de la formation en école à plein temps constitue
 une période probatoire au terme de laquelle les conditions de promotion
 prévues par le présent règlement doivent être remplies.
-2
-
 Si au terme de la période probatoire, cette condition n’est pas réalisée, la
 personne en formation ne peut en principe pas poursuivre en école à plein
 temps.
-3
+2
 
 La direction de l’école statue sur chaque dossier en fonction des résultats des
 personnes en formation et de leur investissement. Le préavis du conseil de
 classe peut être requis.
+3
+
 Changement
 d’orientation
 
@@ -274,8 +264,6 @@ Elle peut être mise au bénéfice de dispenses de cours accordées par la
 direction de l’école ou de procédures de qualification accordées par le SFPO,
 si elle peut justifier de connaissances étendues dans une ou plusieurs
 branches figurant au plan de formation.
-1
-
 En cas d’absences trop fréquentes, de manque d’assiduité manifeste
 ou de problèmes disciplinaires, la direction de l’école peut rompre le contrat de
 formation.
@@ -283,10 +271,11 @@ formation.
 Rupture du contrat Art. 16
 ou exclusion
 
-2
+1
 
 Dans l’apprentissage en mode dual, l’exclusion ne peut être prononcée
 qu’avec l’accord du SFPO.
+2
 
 TITRE III
 Système de notation
@@ -342,12 +331,12 @@ Art. 19 1Les résultats sont consignés dans une liste de notes détaillées
 consultable en tout temps sur le guichet sécurisé unique cantonal par la
 personne en formation, son représentant légal ou sa représentante légale et
 ses parents si elle est mineure.
-2
-
 Conformément à l’arrêté concernant l’accès aux prestations du service de
 l’enseignement obligatoire et du service des formations postobligatoires et de
 l’orientation, du 30 octobre 201310), l’accès à cette liste peut être accordé à
 certaines conditions :
+2
+
 a) aux parents de la personne majeure en formation ;
 b) au formateur ou à la formatrice en entreprise.
 Bulletin semestriel
@@ -389,11 +378,11 @@ supérieur à partir de septante-cinq centièmes.
 
 Certaines branches peuvent être regroupées, selon les plans de formation
 spécifiques aux professions, pour le calcul de la moyenne.
-3
-
 Le calcul de la moyenne d’un regroupement de branches correspond à la
 moyenne arithmétique avec ou sans pondération de toutes les notes des
 branches qui composent ce regroupement.
+3
+
 4
 
 La moyenne annuelle de branche ou de regroupement de branches est
@@ -409,11 +398,11 @@ Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 jan
 5
 
 414.110.23
-5
-
 Pour les branches de l’enseignement de la culture générale (« société » et
 « langue et communication »), en dernière année de formation la note
 semestrielle équivaut à la note annuelle.
+5
+
 6
 
 La moyenne générale est calculée sur la base des moyennes annuelles de
@@ -423,22 +412,21 @@ TITRE IV
 Promotion
 Promotion
 
-Art. 23 1Pour être promue, la personne en formation en école à plein temps
+Art. 2312) 1Pour être promue, la personne en formation en école à plein temps
 doit remplir les conditions cumulatives suivantes :
 a) une moyenne générale annuelle de 4.0 au moins ;
 b) une moyenne de 4.0 au moins dans toutes les branches pratiques ;
 c) pas plus de trois notes de branches inférieures à 4.0 ;
 d) aucune note de branches inférieure à 3.0.
+En dérogation à l’alinéa 1, les conditions de promotion des informaticiens-nes
+et médiamaticiens-nes sont définies par une directive interne du SFPO.
 2
-
-En dérogation à l’alinéa 1, les conditions de promotion des informaticiens et
-informaticiennes en formation modulaire sont définies par une directive interne
-du SFPO.
-3
 
 Pour l’apprenti-e en mode dual, si les conditions des lettres a), c) et d) de
 l’alinéa 1, ne sont pas remplies, l’entreprise formatrice et le SFPO en sont
 informés.
+3
+
 Promotion
 exceptionnelle
 
@@ -452,23 +440,23 @@ Art. 25 1En cas de non-promotion, la direction de l’école rend une décision
 pour les élèves en école à plein temps :
 a) de non-promotion avec répétition de l’année scolaire ;
 b) de non-promotion avec exclusion de la formation.
-2
-
 En mode dual, il appartient à l’entreprise formatrice de prendre une décision.
+
+2
 
 Répétition d’une
 année
 
 Art. 26 1En cas de non-promotion en école à plein temps, une année scolaire
 ne peut être répétée qu’une seule fois.
-2
-
 La répétition de deux années successives n’est pas autorisée.
 
-3
+2
 
 En mode dual, un avenant au contrat doit être transmis par l’entreprise tant au
 SFPO qu’à l’école.
+3
+
 Rupture du contrat Art. 27 Si les résultats d’un élève en école à plein temps sont très
 en cas de résultats
 insuffisants, la direction de l’école peut rompre le contrat de formation en tout
@@ -481,10 +469,13 @@ Procédure de qualification - titres
 Procédures de
 qualification
 
-6
-
 Art. 28 1Au terme de leur apprentissage, les personnes en formation se
 présentent aux procédures de qualification pour l’obtention du certificat fédéral
+12)
+
+6
+
+Teneur selon A du 12 août 2019 (FO 2019 N° 33) avec effet à la rentrée scolaire 2019-2020
 
 414.110.23
 de capacité (CFC) ou de l’attestation fédérale de formation professionnelle
@@ -501,18 +492,18 @@ Art. 29 1Pour être admis-e-s à l’examen final de culture générale, les
 candidat-e-s doivent avoir déposé leur travail personnel d’approfondissement
 (TPA) dans les délais fixés. Le CFC n’est délivré qu’aux candidat-e-s qui se
 sont présenté-e-s à la procédure de qualification complète.
-2
-
 Pour qu’un TPA soit considéré déposé, il doit être conforme aux consignes du
 guide méthodique. Un travail manifestement tiré d’un livre, d’internet ou d’un
 autre travail (plagiat), est considéré comme travail non déposé.
+2
+
 Répétition de la
 procédure de
 qualification
 
 Art. 30 Les conditions de répétition de la procédure de qualification sont
 régies par l’article 33 de l’ordonnance fédérale sur la formation professionnelle
-(OFPr), du 19 novembre 200312), ainsi que par les ordonnances sur la
+(OFPr), du 19 novembre 200313), ainsi que par les ordonnances sur la
 formation professionnelle initiale.
 
 Titre délivré
@@ -539,7 +530,7 @@ l’éducation et de la famille (DEF).
 
 Le recours doit être adressé par écrit, dans les trente jours dès la
 communication de la décision, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197913).
+juridiction administratives (LPJA), du 27 juin 197914).
 
 TITRE VII
 Dispositions transitoires et finales
@@ -555,8 +546,8 @@ supérieures à la capacité d’accueil.
 Abrogation
 
 Art. 34 Le présent règlement abroge :
-12)
 13)
+14)
 
 RS 412.101
 RSN 152.130
@@ -565,9 +556,9 @@ RSN 152.130
 
 414.110.23
 a) le règlement des études des personnes en formation au CIFOM-ET
-(admission, promotion, procédure de qualification), du 30 juin 200914) ;
+(admission, promotion, procédure de qualification), du 30 juin 200915) ;
 b) le règlement de l’École technique du CPLN, filière de formation initiale en
-école à plein temps, du 10 août 200915).
+école à plein temps, du 10 août 200916).
 Entrée en vigueur
 
 Art. 35
@@ -581,8 +572,8 @@ Le présent règlement entre en vigueur le 1er février 2018.
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-14)
 15)
+16)
 
 8
 
