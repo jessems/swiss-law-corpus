@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Verordnung des EDI vom 16. Dezember 2016 betreffend die Information über Lebensmittel (LIV)"
 short: "LIV"
 lang: "de"
-version: "2018-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20180612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20180612-de-pdf-a.pdf"
+version: "2019-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20190820/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20190820-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ betreffend die Information über Lebensmittel
 817.022.16
 
 (LIV)
-vom 16. Dezember 2016 (Stand am 12. Juni 2018)
+vom 16. Dezember 2016 (Stand am 20. August 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 12 Absätze 3 und 4, 36 Absätze 3 und 4, 37 Absatz 3 und 4,
@@ -3128,7 +3128,7 @@ Vitaminen und Mineralstoffen
 
 Vitamine und Mineralstoffe, die angegeben werden können, sowie ihre
 Nährstoffbezugswerte (nutrient reference values, NRV)
-Vitamin A (μg)
+Vitamin A (µg)
 
 800
 
@@ -3136,7 +3136,7 @@ Chlorid (mg)
 
 800
 
-Vitamin D (μg)
+Vitamin D (µg)
 
 5
 
@@ -3152,7 +3152,7 @@ Phosphor (mg)
 
 700
 
-Vitamin K (μg)
+Vitamin K (µg)
 
 75
 
@@ -3193,35 +3193,35 @@ Mangan (mg)
 2
 
 Vitamin B6 (mg)
-Folsäure (μg)
+Folsäure (µg)
 
 Fluorid (mg)
 
 3.5
 
-Selen (μg)
+Selen (µg)
 
 55
 
-Vitamin B12 (μg)
+Vitamin B12 (µg)
 
 2.5
 
-Chrom (μg)
+Chrom (µg)
 
 40
 
-Biotin (μg)
+Biotin (µg)
 
 50
 
-Molybdän (μg)
+Molybdän (µg)
 
 50
 
 6
 
-Jod (μg)
+Jod (µg)
 
 150
 
@@ -3305,7 +3305,7 @@ Anhang 11
 
 Darstellung der Nährwertdeklaration
 In der Nährwertdeklaration sind für die Energiewerte «Kilojoule» (kJ) und «Kilokalorien» (kcal) und für die Masse «Gramm» (g), «Milligramm» (mg) oder
-«Mikrogramm» (μg) folgende Masseinheiten zu verwenden, wobei die entsprechenden Angaben in der nachstehenden Reihenfolge erfolgen müssen:
+«Mikrogramm» (µg) folgende Masseinheiten zu verwenden, wobei die entsprechenden Angaben in der nachstehenden Reihenfolge erfolgen müssen:
 Energie
 
 kJ/kcal
@@ -3400,7 +3400,7 @@ Erythritol
 Information über Lebensmittel. V des EDI
 
 817.022.16
-Anhang 13
+Anhang 1330
 (Art. 29 Abs. 3)
 
 Nährwertbezogene Angaben und Voraussetzungen
@@ -3458,6 +3458,11 @@ Fettarm
 
 Die Angabe, ein Lebensmittel sei fettarm, sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, ist nur
 zulässig, wenn das Produkt:
+
+30
+
+Die Berichtigung vom 20. Aug. 2019 betrifft nur den französischen und italienischen Text
+(AS 2019 2627).
 
 53
 
@@ -3524,16 +3529,15 @@ Hoher Gehalt an mehrfach ungesättigten Fettsäuren
 Die Angabe, ein Lebensmittel habe einen hohen Gehalt an mehrfach ungesättigten
 Fettsäuren, sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten
 voraussichtlich dieselbe Bedeutung hat, ist nur zulässig, wenn mindestens
+45 Prozent der im Produkt enthaltenen Fettsäuren aus mehrfach ungesättigten Fettsäuren stammen und wenn die mehrfach ungesättigten Fettsäuren über 20 Prozent
+der Energie des Produktes liefern.
 54
 
 Information über Lebensmittel. V des EDI
 
-817.022.16
-
-45 Prozent der im Produkt enthaltenen Fettsäuren aus mehrfach ungesättigten Fettsäuren stammen und wenn die mehrfach ungesättigten Fettsäuren über 20 Prozent
-der Energie des Produktes liefern.
-
 10
+
+817.022.16
 
 Hoher Gehalt an ungesättigten Fettsäuren
 
@@ -3582,13 +3586,7 @@ Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe
 Bedeutung hat, ist nur zulässig, wenn die Summe der gesättigten Fettsäuren und der
 Trans-Fettsäuren 0,1 g je 100 g oder 100 ml nicht übersteigt.
 
-55
-
-817.022.16
-
 14
-
-Lebensmittel und Gebrauchsgegenstände
 
 Frei von Trans-Fettsäuren
 
@@ -3596,7 +3594,13 @@ Die Angabe, ein Lebensmittel sei frei von Trans-Fettsäuren, sowie jegliche Anga
 die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung
 hat, ist nur zulässig, wenn die Summe der gesättigten Fettsäuren und der TransFettsäuren 0,1 g je 100 g oder 100 ml nicht übersteigt.
 
+55
+
+817.022.16
+
 15
+
+Lebensmittel und Gebrauchsgegenstände
 
 Cholesterinarm
 
@@ -3647,12 +3651,6 @@ Ein Hinweis wie «zahnschonend» oder «zahnfreundlich» ist nur erlaubt,
 wenn die entsprechende Eigenschaft durch ein zahnmedizinisches Gutachten
 nachgewiesen ist.
 
-56
-
-Information über Lebensmittel. V des EDI
-
-817.022.16
-
 19
 
 Ohne Zuckerzusatz
@@ -3668,6 +3666,12 @@ Enthält das Lebensmittel von Natur aus Zucker, so muss das Etikett auch
 den folgenden Hinweis enthalten: «enthält von Natur aus Zucker» oder
 «enthält von Natur aus Zuckerarten».
 
+56
+
+Information über Lebensmittel. V des EDI
+
+817.022.16
+
 20
 
 Natriumarm oder kochsalzarm
@@ -3682,7 +3686,7 @@ Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bed
 20.2
 
 Bei anderen Wässern als natürliches Mineral- und Quellwasser nach Artikel
-5 und Artikel 12 der Verordnung des EDI vom 16. Dezember 201630 über
+5 und Artikel 12 der Verordnung des EDI vom 16. Dezember 201631 über
 Getränke darf der Wert 2 mg Natrium pro 100 ml nicht übersteigen.
 
 20.3
@@ -3712,17 +3716,7 @@ Angabe nicht verwendet werden.
 Streuwürzen, Würzen und Senf dürfen als sehr natriumarm oder sehr kochsalzarm bezeichnet werden, wenn ihr Natriumgehalt oder ihr gleichwertiger
 Gehalt an Kochsalz nicht mehr als 0,12 g pro 100 g beträgt.
 
-30
-
-SR 817.022.12
-
-57
-
-817.022.16
-
 22
-
-Lebensmittel und Gebrauchsgegenstände
 
 Natriumfrei oder kochsalzfrei
 
@@ -3741,7 +3735,17 @@ Natrium oder Kochsalz oder irgendeine andere Zutat enthält, der Natrium oder
 Kochsalz zugesetzt wurde, und das Produkt nicht mehr als 0,12 g Natrium oder den
 entsprechenden Gehalt an Kochsalz pro 100 g oder 100 ml enthält.
 
+31
+
+SR 817.022.12
+
+57
+
+817.022.16
+
 24
+
+Lebensmittel und Gebrauchsgegenstände
 
 Ballaststoffquelle
 
@@ -3773,13 +3777,7 @@ Hoher Proteingehalt
 Die Angabe, ein Lebensmittel habe einen hohen Proteingehalt, sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, ist nur zulässig, wenn auf den Proteinanteil mindestens 20 Prozent des
 gesamten Energiewerts des Lebensmittels entfallen.
 
-58
-
-Information über Lebensmittel. V des EDI
-
 28
-
-817.022.16
 
 «Quelle von» [Name des Vitamins oder des Mineralstoffs nach
 Art. 23 Abs. 1 Buchstabe f]
@@ -3799,7 +3797,13 @@ nach Artikel 23 Abs. 1 Buchstabe f, sowie jegliche Angabe, die für die Konsumen
 wenn das Produkt mindestens das Doppelte der signifikanten Menge nach Anhang
 10 enthält.
 
+58
+
+Information über Lebensmittel. V des EDI
+
 30
+
+817.022.16
 
 «Enthält» [Name des Nährstoffs oder einer anderen Substanz]
 
@@ -3834,12 +3838,6 @@ Reduzierung des Anteils mindestens 30 Prozent gegenüber einem vergleichbaren Pr
 Für Mikronährstoffe ist ein 10-prozentiger Unterschied der Referenzmengen
 nach Anhang 10 zulässig.
 
-59
-
-817.022.16
-
-Lebensmittel und Gebrauchsgegenstände
-
 32.3
 
 Für Natrium oder den entsprechenden Gehalt an Salz ist ein 25-prozentiger
@@ -3868,8 +3866,13 @@ Leicht oder Light
 33.1
 
 Die Angabe, ein Produkt sei «leicht» oder «Light», sowie jegliche Angabe,
-die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, muss dieselben Bedingungen erfüllen wie die Angabe «reduziert».
+die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Be59
 
+817.022.16
+
+Lebensmittel und Gebrauchsgegenstände
+
+deutung hat, muss dieselben Bedingungen erfüllen wie die Angabe «reduziert».
 33.2
 
 Die Angabe muss ausserdem mit einem Hinweis auf die Eigenschaften
@@ -3896,10 +3899,10 @@ b. höchstens 1 g pro 100 g Trockenmasse beträgt.
 
 35.2
 
-Eiweissarme Teigwaren können, in Abweichung von Teigwaren nach Artikel 70–72 der Verordnung des EDI vom 16. Dezember 201631 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz, wechselnde Anteile
+Eiweissarme Teigwaren können, in Abweichung von Teigwaren nach Artikel 70–72 der Verordnung des EDI vom 16. Dezember 201632 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz, wechselnde Anteile
 an Stärke enthalten.
 
-31
+32
 
 60
 
@@ -3937,11 +3940,11 @@ die die Mindestanforderungen an eine ALA-Quelle nach
 Anhang 13 Ziffer 6 dieser Verordnung erfüllen. Information an die Konsumentinnen und Konsumenten, dass sich
 die positive Wirkung bei einer täglichen Aufnahme von
 2 g ALA einstellt.
-α-Linolensäure
+-Linolensäure
 Essenzielle Fettsäuren werden für ein gesunInformation an die Konsumentinnen und Konsumenten,
 (ALA) und Linolsäu- des Wachstum und eine gesunde Entwicklung dass sich die positive Wirkung bei einer täglichen Aufre (LA)
 bei Kindern benötigt.
-nahme von 2 g α-Linolensäure (ALA) und einer täglichen
+nahme von 2 g -Linolensäure (ALA) und einer täglichen
 Aufnahme von 10 g Linolsäure (LA) einstellt.
 Arabinoxylan (AX), Die Aufnahme von Arabinoxylan als Bestand- Die Angabe darf nur für Lebensmittel verwendet werden,
 hergestellt aus Wei- teil einer Mahlzeit trägt dazu bei, dass der
@@ -4186,14 +4189,14 @@ Calcium und Vitamin D tragen dazu bei,
 Bei Nahrungsergänzungsmitteln
 verwendet werden, die mindestens 400 mg Calcium und mit Calcium und Vitamin D darf
 den Verlust an Knochenmineralstoffen bei
-15 μg Vitamin D je angegebene Portion enthalten.
+15 µg Vitamin D je angegebene Portion enthalten.
 postmenopausalen Frauen zu verringern. Eidie Angabe nur für solche verne geringe Knochenmineraldichte ist ein Risiko- Damit die Angabe zulässig ist, ist darüber zu informiewendet werden, die für Frauen ab
 faktor für durch Osteoporose bedingte Kno50 Jahren bestimmt sind.
 ren, dass sich die Angabe insbesondere an Frauen ab
 chenbrüche.
 50 Jahren richtet und dass sich die positive Wirkung
 bei einer täglichen Einnahme von mindestens 1200 mg
-Calcium und 20 μg Vitamin D aus allen Quellen einstellt.
+Calcium und 20 µg Vitamin D aus allen Quellen einstellt.
 Calcium und Vitamin D werden für ein gesun- Diese Angabe darf nur für Lebensmittel verwendet werdes Wachstum und eine gesunde Entwicklung den, die die Mindestanforderungen an eine Calcium- und
 der Knochen bei Kindern benötigt.
 Vitamin-D-Quelle nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
@@ -4736,7 +4739,7 @@ Jod trägt zur Erhaltung normaler Haut bei.
 
 Jod
 
-32
+33
 
 Verwendungsbedingungen
 
@@ -4763,7 +4766,7 @@ Kakaopulver) oder bei dunkler Schokolade verwendet
 werden, die mindestens eine tägliche Aufnahme von
 200 mg Kakaoflavanolen mit einem Polymerisationsgrad
 von 1–10 liefern.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201332 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201333 geschützt.
 Die Angabe darf nur für Kapseln oder Tabletten mit
 Kakaoextrakt mit einem hohen Anteil an Flavanolen
 verwendet werden, die mindestens eine tägliche Aufnahme
@@ -4812,7 +4815,7 @@ Muskelfunktion (Kontraktion) bei.
 
 Kohlenhydrate
 
-33
+34
 
 75
 
@@ -4820,7 +4823,7 @@ Verwendungsbedingungen
 
 Einschränkungen/Warnhinweise
 
-nung (EU) 2015/53933 geschützt.
+nung (EU) 2015/53934 geschützt.
 Die Angabe darf nur für Lebensmittel verwendet werden,
 die die Mindestanforderungen an eine Kaliumquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
@@ -4931,7 +4934,7 @@ Kupfer
 Kupfer
 Lactase
 
-34
+35
 
 77
 
@@ -4963,7 +4966,7 @@ die die Mindestanforderungen an eine Kupferquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Bei Personen, die Probleme mit der VerdauDie Angabe darf nur verwendet werden für Nahrungsung von Lactose haben, verbessert Lactase die ergänzungsmittel mit einem Mindestgehalt von
 Lactoseverdauung.
-4500 FCC34-Einheiten in Verbindung mit der an die
+4500 FCC35-Einheiten in Verbindung mit der an die
 Zielgruppe gerichteten Empfehlung der Einnahme bei
 jeder lactosehaltigen Mahlzeit.
 
@@ -4994,7 +4997,7 @@ Die Angabe darf nur bei Lebensmitteln verwendet werden, bei denen die verdaulich
 mindestens 55 % dieser Kohlenhydrate aus verdaulicher
 Stärke bestehen, wobei diese zu mindestens 40 % aus SDS
 besteht.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201335 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201336 geschützt.
 Die Verdauung der im Produkt enthaltenen
 Lebende JoghurtDamit die Angabe zulässig ist, sollte der Joghurt oder
 kulturen
@@ -5033,7 +5036,7 @@ hohen Gehalt an langsam verdaulicher Stärke
 einer Mahlzeit weniger stark an als beim Verzehr von Erzeugnissen mit geringem
 SDS-Gehalt.
 
-35
+36
 
 78
 
@@ -5127,7 +5130,7 @@ Mangan
 Mangan
 Mangan
 
-36
+37
 
 80
 
@@ -5146,7 +5149,7 @@ teilung.
 die die Mindestanforderungen an eine Magnesiumquelle
 nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Das Ersetzen von einer der täglichen MahlDamit die Angabe zulässig ist, sollte das Lebensmittel den
-zeiten im Rahmen einer kalorienarmen Ernäh- Anforderungen von Art .31 Bst. b VLBE36 entsprechen.
+zeiten im Rahmen einer kalorienarmen Ernäh- Anforderungen von Art .31 Bst. b VLBE37 entsprechen.
 rung durch einen solchen Mahlzeitersatz trägt Um die angegebene Wirkung zu erzielen, sollte täglich
 dazu bei, das Gewicht nach Gewichtsabnahme eine Mahlzeit durch einen solchen Mahlzeitersatz ersetzt
 werden.
@@ -5201,9 +5204,9 @@ Die Angabe darf nur für Lebensmittel verwendet werden,
 deren Verzehr eine tägliche Aufnahme von mindestens
 12 g nativem Zichorieninulin liefert, einer nicht fraktionierten Mischung von Monosacchariden (< 10 %), Disacchariden, inulinartigen Fructanen und aus Zichorienwurzeln gewonnenem Inulin mit einem mittleren
 Polymerisationsgrad von ≥ 9.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) 2015/231437 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) 2015/231438 geschützt.
 
-37
+38
 
 81
 
@@ -5244,11 +5247,11 @@ Niacin trägt zu einem normalen Energiestoffwechsel bei.
 Neuformulierte säuerliche Getränke dürfen nur dann mit
 der Angabe versehen werden, wenn sie der Beschreibung
 des Lebensmittels entsprechen, zu dem die Angabe gemacht wird.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201338 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201339 geschützt.
 
 Niacin
 
-38
+39
 
 82
 
@@ -6127,13 +6130,13 @@ Einschränkungen/Warnhinweise
 
 Die Angabe darf nur für Nahrungsergänzungsmittel
 Bei Nahrungsergänzungsmitteln
-verwendet werden, die mindestens 15 μg Vitamin D je
+verwendet werden, die mindestens 15 µg Vitamin D je
 mit Vitamin D darf die Angabe
 angegebene Portion enthalten.
 nur für solche verwendet werden,
 die für Männer und Frauen ab
 Es ist darüber zu informieren, dass sich die positive
-Wirkung bei einer täglichen Aufnahme von 20 μg Vita- 60 Jahren bestimmt sind.
+Wirkung bei einer täglichen Aufnahme von 20 µg Vita- 60 Jahren bestimmt sind.
 min D aus allen Quellen einstellt.
 Vitamin D trägt zu einer normalen Funktion
 Die Angabe darf nur für Lebensmittel verwendet werden,
@@ -6142,7 +6145,7 @@ die die Mindestanforderungen an eine Vitamin-D-Quelle
 nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Vitamin E trägt dazu bei, die Zellen vor oxidati- Die Angabe darf nur für Lebensmittel verwendet werden,
 vem Stress zu schützen.
-die die Mindestanforderungen an eine Vitamin-K-Quelle
+die die Mindestanforderungen an eine Vitamin-E-Quelle
 nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Vitamin K trägt zu einer normalen BlutDie Angabe darf nur für Lebensmittel verwendet werden,
 gerinnung bei.
@@ -6187,7 +6190,7 @@ Weizenkleie
 Weizenkleie trägt zur Beschleunigung
 der Darmpassage bei.
 
-39
+40
 
 97
 
@@ -6199,7 +6202,7 @@ Die Angabe darf nur für Wasser
 verwendet werden, das den
 Anforderungen der Verordnung
 des EDI vom 16. Dezember
-201639 über Trinkwasser sowie
+201640 über Trinkwasser sowie
 Wasser in öffentlich zugänglichen
 Bädern und Duschanlagen entspricht.
 Damit die Angabe zulässig ist, sind die Konsumentinnen Die Angabe darf nur für Wasser
@@ -6364,7 +6367,7 @@ die die Mindestanforderungen an eine Zinkquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Zuckerersatzstoffe,
 Der Verzehr von Lebensmitteln oder Geträn- Damit die Angabe zulässig ist, sollten Zuckerarten in Led. h. stark süssende ken, die anstelle von Zucker den Zuckerbensmitteln oder Getränken durch Zuckerersatzstoffe, d. h.
-Verbindungen; Xy- ersatzstoff X [Name des Zuckersatzstoffs])40 stark süssende Verbindungen wie Xylit, Sorbit, Mannit,
+Verbindungen; Xy- ersatzstoff X [Name des Zuckersatzstoffs])41 stark süssende Verbindungen wie Xylit, Sorbit, Mannit,
 oder die anderen Zuckerarten D-Tagatose
 lit, Sorbit, Mannit,
 Maltit, Lactit, Isomalt, Erythrit, Sucralose oder Polydextrose,
@@ -6382,7 +6385,7 @@ der Zuckergehalt um mindestens den Anteil reduziert ist, der
 nach Anhang 13 Ziffer 32 dieser Verordnung für einen
 reduzierten Anteil an einem Nährstoff gefordert wird.
 
-40
+41
 
 100
 
@@ -6403,7 +6406,7 @@ telbestandteile, Lebensmittelinhaltsstoffe, Lebensmittelkategorien
 Verwendungsbedingungen
 
 Zuckerersatzstoffe,
-Der Verzehr von Lebensmitteln oder Getränd. h. stark süssende ken, die anstelle von Zucker den ZuckerVerbindungen; Xy- ersatzstoff X (Name des Zuckerersatzstoffs)41
+Der Verzehr von Lebensmitteln oder Getränd. h. stark süssende ken, die anstelle von Zucker den ZuckerVerbindungen; Xy- ersatzstoff X (Name des Zuckerersatzstoffs)42
 lit, Sorbit, Manbzw. die anderen Zuckerarten D-Tagatose
 nit, Maltit, Lacoder Isomaltulose enthalten, trägt zur Erhaltit, Isomalt, Erythrit, tung der Zahnmineralisierung bei.
 Sucralose und Polydextrose; D-Tagatose
@@ -6443,7 +6446,7 @@ Zuckerfreier Kaugummi
 
 Zuckerfreier Kaugummi trägt zur Neutralisierung der Säuren des Zahnbelags bei.
 
-41
+42
 
 101
 
