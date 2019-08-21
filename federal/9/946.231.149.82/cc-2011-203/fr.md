@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2018-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20180816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20180816-fr-pdf-a.pdf"
+version: "2019-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20190822/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20190822-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 16 août 2018)
+du 30 mars 2011 (Etat le 22 août 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -41,7 +41,7 @@ armés, et l’octroi de moyens financiers liés à la vente, à la fourniture, 
 relation avec des activités militaires en Libye sont interdits.
 4 L’achat, l’importation, le transit, le transport et le courtage, à partir de la Libye, de
 biens d’équipement militaires et de biens cités à l’annexe 1 sont interdits.
-5 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
+5 Le Secrétariat d’État à l’économie (SECO) peut, après consultation des services
 
 compétents du Département fédéral des affaires étrangères (DFAE) et, le cas
 échéant, en conformité avec les décisions du comité compétent du Conseil de sécurité de l’ONU, autoriser des exceptions aux interdictions prévues aux al. 1 à 4 pour:
@@ -177,7 +177,7 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées aux annexes 4 et 5.
-2 Le Secrétariat d’Etat aux migrations (SEM)3 peut, en conformité avec les décisions
+2 Le Secrétariat d’État aux migrations (SEM)3 peut, en conformité avec les décisions
 
 du comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations
 pour des personnes physiques visées à l’annexe 4.
@@ -190,7 +190,7 @@ s’il existe des motifs humanitaires avérés;
 
 b.
 
-si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant la Libye; ou
+si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant la Libye, ou
 
 c.
 
@@ -375,8 +375,7 @@ l’incendie, comme suit:
 des fins anti-émeutes;
 2.2 véhicules spécialement conçus ou modifiés pour être électrifiés en vue
 de repousser des assaillants;
-2.3 véhicules spécialement conçus ou modifiés pour l’enlèvement de
-barricades;
+2.3 véhicules spécialement conçus ou modifiés pour l’enlèvement de barricades;
 2.4 véhicules spécialement conçus pour le transport ou le transfèrement de
 prisonniers et/ou de détenus;
 2.5 véhicules et remorques spécialement conçus pour la mise en place de
@@ -505,7 +504,7 @@ s’ils renferment un agent chimique;
 
 14
 
-Equipements spécialement conçus pour la production des biens cités dans la
+Équipements spécialement conçus pour la production des biens cités dans la
 présente liste.
 
 15
@@ -555,8 +554,7 @@ Economie extérieure et Coopération économique > Contrôles à l’exportation
 > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 Cette annexe n’est pas publiée au RO (RO 2013 255 957 2073, 2014 541, 2015 985 2971,
-2016 477, 2017 2805, 2018 3023). Elle peut être commandée au SECO, secteur
-Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch >
+2016 477, 2017 2805, 2018 3023, 2019 2629). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch >
 Thèmes > Politique économique extérieure > Sanctions / Embargos.
 
 9
@@ -604,5 +602,5 @@ Economie extérieure et Coopération économique > Contrôles à l’exportation
 > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 Cette annexe n’est pas publiée au RO (RO 2013 255 2073, 2015 985 2971, 2016 477,
-2017 2805, 2018 3023). Elle peut être commandée au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
+2017 2805, 2018 3023, 2019 2629). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Thèmes >
+Politique économique extérieure > Sanctions / Embargos.

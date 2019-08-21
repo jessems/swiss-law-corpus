@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2018-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20180816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20180816-de-pdf-a.pdf"
+version: "2019-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20190822/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20190822-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 16. August 2018)
+vom 30. März 2011 (Stand am 22. August 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -559,11 +559,9 @@ Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktio
 > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
 Holzikofenweg 36, 3003 Bern, bestellt werden.
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2073, 2014 541,
-2015 985 2971, 2016 477, 2017 2805, 2018 3023). Der Inhalt des Anhangs kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
-Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos >
-Sanktionsmassnahmen eingesehen werden.
+2015 985 2971, 2016 477, 2017 2805, 2018 3023, 2019 2629). Der Inhalt des Anhangs
+kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 9
 
@@ -603,6 +601,6 @@ Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktio
 > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
 Holzikofenweg 36, 3003 Bern, bestellt werden.
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 2073, 2015 985 2971,
-2016 477, 2017 2805, 2018 3023). Der Inhalt des Anhangs kann beim SECO, Ressort
-Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+2016 477, 2017 2805, 2018 3023, 2019 2629). Der Inhalt des Anhangs kann beim SECO,
+Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
