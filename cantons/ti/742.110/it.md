@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "742.110"
 title: "Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico"
 lang: "it"
-version: "2018-03-30"
-source: "https://www.lexfind.ch/tolv/130238/it"
+version: "2019-08-23"
+source: "https://www.lexfind.ch/tolv/130241/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23150"
 format: "pdf"
 ---
@@ -30,9 +30,8 @@ a) Composizione
 Art. 2
 a. 1 rappresentante del Consiglio di Stato;
 b. 1 rappresentante dell’Azienda Elettrica Ticinese (AET);
-c. 5 rappresentanti degli altri operatori ticinesi attivi nella gestione delle reti elettriche,
-equamente suddivisi secondo le differenti tipologie di dimensione aziendale e la
-localizzazione geografica.
+c. 5 rappresentanti degli altri operatori ticinesi attivi nella gestione delle reti elettriche, equamente
+suddivisi secondo le differenti tipologie di dimensione aziendale e la localizzazione geografica.
 2I membri del CTC sono nominati dal Consiglio di Stato, su proposta dell’AET e degli altri operatori
 ticinesi attivi nella gestione delle reti elettriche per quanto riguarda i rispettivi rappresentanti.
 b) Compiti
@@ -61,16 +60,16 @@ o di frazioni in cui sono tenute a garantire l’allacciamento alla rete elettri
 sono specificati nell’allegato.
 2Il comprensorio speciale assegnato ad AET corrisponde alla situazione esistente al 31 dicembre
 2008 ed è pure indicato nell’allegato.
-3I comprensori di distribuzione sono aggiornati in funzione dei cambiamenti approvati nei rapporti
-di gestione delle reti.
+3I comprensori di distribuzione sono aggiornati in funzione dei cambiamenti approvati nei rapporti di
+gestione delle reti.
 
+b) Eccezioni
 1
 
 Art. modificato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 1
 
 742.110
-b) Eccezioni
 Art. 6
 Sul territorio dei Comuni, delle frazioni o del comprensorio speciale di AET indicati
 nell’allegato, l’obbligo di garantire l’allacciamento per il relativo gestore di rete non sussiste per:
@@ -80,8 +79,8 @@ b. singoli consumatori finali e imprese generatrici di energia elettrica per i q
 l’obbligo di allacciamento a carico di un altro gestore fuori dal proprio comprensorio.
 Fuori comprensorio
 Art. 7
-La ponderazione globale degli interessi necessaria per stabilire l’obbligo di
-allacciamento per il gestore di rete al di fuori del proprio comprensorio tiene conto in particolare:
+La ponderazione globale degli interessi necessaria per stabilire l’obbligo di allacciamento
+per il gestore di rete al di fuori del proprio comprensorio tiene conto in particolare:
 a. della fattibilità tecnica di altri possibili allacciamenti,
 b. dell’utilizzo razionale delle infrastrutture esistenti,
 c. della sostenibilità economica per le possibili varianti.
@@ -100,9 +99,9 @@ Tassa metrica3
 Art. 104 La tassa metrica annuale è decisa dal Consiglio di Stato entro il 31 agosto di ogni anno
 per l’anno successivo ed è notificata agli interessati.
 Determinazione superfici stradali
-Art. 10a5 1Le superfici stradali cantonali e comunali sono accertate dai geometri revisori
-comunali e costituiscono la base di calcolo per la determinazione della tassa per l’uso speciale
-delle strade pubbliche cantonali e comunali ai sensi dell’art.14 cpv. 3 LA-LAEI.
+Art. 10a5 1Le superfici stradali cantonali e comunali sono accertate dai geometri revisori comunali
+e costituiscono la base di calcolo per la determinazione della tassa per l’uso speciale delle strade
+pubbliche cantonali e comunali ai sensi dell’art.14 cpv. 3 LA-LAEI.
 2I Comuni e l’Ufficio cantonale del demanio segnalano all’Ufficio dell’energia (UEn) le modifiche
 delle superfici delle strade comunali e cantonali sulla base di un aggiornamento periodico allestito
 dal proprio geometra revisore.
@@ -111,8 +110,8 @@ computo dell’anno successivo.
 Tassa
 
 Art. 10b6 La tassa è stabilita sulla base della superficie stradale di cui all’art. 10a
-moltiplicata per la tassa annuale metrica di cui all’art. 10 ed è notificata agli interessati
-entro il 31 agosto.
+moltiplicata per la tassa annuale metrica di cui all’art. 10 ed è notificata agli interessati entro
+il 31 agosto.
 Dati per il computo della tassa ai consumatori finali
 Art. 10c7 1I gestori di rete inoltrano all’UEn entro il 30 giugno di ogni anno i dati che riguardano
 l’anno civile precedente (anno di riferimento) relativi:
@@ -122,7 +121,9 @@ dell’art. 5 e dell’Allegato, comprensivi dei consumi propri (perdite di rete
 •
 al numero di clienti finali con un consumo superiore a 8 GWh annui e quantitativi globali di
 energia elettrica loro fatturata eccedente gli 8 GWh/annui.
-
+2Il quantitativo di energia elettrica fatturata ai fini del calcolo del fattore di addossamento relativo
+all’anno successivo di fatturazione è determinato sulla base dei dati dell’anno di riferimento del cpv.
+1, sottraendo al quantitativo globale di elettricità fatturata le eccedenze superiori a 8 GWh.
 Art. abrogato dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Nota marginale modificata dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 4 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
@@ -137,41 +138,38 @@ Nota marginale modificata dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 58
 2
 
 742.110
-2Il quantitativo di energia elettrica fatturata ai fini del calcolo del fattore di addossamento relativo
 
-all’anno successivo di fatturazione è determinato sulla base dei dati dell’anno di riferimento del
-cpv. 1, sottraendo al quantitativo globale di elettricità fatturata le eccedenze superiori a 8 GWh.
 Computo della tassa ai consumatori finali
 Art. 10d8 1Il fattore di addossamento è calcolato dividendo l’importo totale della tassa di cui all’art.
 10b per il quantitativo di energia elettrica fatturata secondo l’art. 10c cpv. 2, tenuto debitamente conto
 di un fattore di correzione in funzione delle fluttuazioni annuali quantitative.
 2Il fattore di addossamento viene stabilito entro il 31 agosto per l’anno successivo sulla base dei
 dati dell’anno precedente e viene notificato agli interessati.9
-3L’addossamento al consumatore finale deve essere indicato separatamente dai gestori di rete
-nella fattura al cliente finale, secondo le disposizioni della legislazione federale vigente in materia,
-e deve essere computato fino a un quantitativo globale di elettricità fatturata di 8 GWh.
+3L’addossamento al consumatore finale deve essere indicato separatamente dai gestori di rete nella
+fattura al cliente finale, secondo le disposizioni della legislazione federale vigente in materia, e deve
+essere computato fino a un quantitativo globale di elettricità fatturata di 8 GWh.
 Riscossione
-Art. 10e10 1La tassa d’uso per le strade di proprietà cantonale e comunale prevista dall’art. 22
-cpv. 5 LA-LAEl è riscossa dal Cantone mediante decisione del Consiglio di Stato, che riversa ai
-singoli Comuni la tassa di loro pertinenza in base alla superficie di strada di loro proprietà.
+Art. 10e10 1La tassa d’uso per le strade di proprietà cantonale e comunale prevista dall’art. 22 cpv.
+5 LA-LAEl è riscossa dal Cantone mediante decisione del Consiglio di Stato, che riversa ai singoli
+Comuni la tassa di loro pertinenza in base alla superficie di strada di loro proprietà.
 2I gestori di rete possono riscuotere dai consumatori finali la tassa loro computata ai sensi dell’art.
 14 cpv. 2-4 LA-LAEl.
 3Il Dipartimento trasmette ai gestori di rete le richieste di acconto per la riscossione della tassa in
-tre rate con pagamento per fine aprile, fine agosto e fine dicembre, calcolate sulla base del 98%
-del quantitativo di energia elettrica fatturata ai sensi dell’art. 10c cpv. 2.11
+tre rate con pagamento per fine aprile, fine agosto e fine dicembre, calcolate sulla base del 98% del
+quantitativo di energia elettrica fatturata ai sensi dell’art. 10c cpv. 2.11
 4In seguito il Dipartimento allestisce i relativi conguagli all’attenzione dei gestori di rete entro il 31
 agosto dell’anno successivo.
 Versamento
-Art. 10f12 I riversamenti ai Comuni vengono effettuati in due rate semestrali tramite il conto
-corrente Stato-Comuni nel mese di giugno e di dicembre.
+Art. 10f12 I riversamenti ai Comuni vengono effettuati in due rate semestrali tramite il conto corrente
+Stato-Comuni nel mese di giugno e di dicembre.
 Controversie e contestazioni
 Art. 11
 Le controversie e le contestazioni sono decise dal Consiglio di Stato, riservate le
 competenze attribuite alla Commissione dell’energia elettrica (ElCom).
 Entrata in vigore
 Art. 12
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore.13
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra immediatamente in vigore.13
 
 Allegato14
 Conformemente all’articolo 5 del Regolamento di applicazione della (LA-LAEl), i gestori di rete ed i
@@ -191,6 +189,10 @@ Ascona
 Bedretto
 Capriasca, Isone, Massagno
 Agno, Alto Malcantone, Aranno, Arogno, Astano, Bedano,
+Bedigliora, Bioggio, Bissone, Breggia, Brusino Arsizio,
+Cademario, Cadempino, Canobbio, Caslano, Castel San
+Pietro, Coldrerio, Collina d’Oro, Comano, Croglio, Cureglia,
+Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso,
 
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
@@ -199,8 +201,8 @@ Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
 12 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
 587.
 13 Entrata in vigore: 30 novembre 2010; BU 2016, 499.
-14 Allegato modificato dal R 28.3.2018; in vigore dal 30.3.2018 - BU 2018, 109; precedenti modifiche: BU
-2013, 587; BU 2014, 38; BU 2014, 464; BU 2016, 93; BU 2016, 185; BU 2016, 266.
+14 Allegato modificato dal R 21.8.2019; in vigore dal 23.8.2019 - BU 2019; 303 precedenti modifiche: BU
+2013, 587; BU 2014, 38; BU 2014, 464; BU 2016, 93; BU 2016, 185; BU 2016, 266; BU 2018, 109.
 8
 9
 
@@ -220,10 +222,6 @@ Pubblicato nel BU 2010, 497.
 
 4
 
-Bedigliora, Bioggio, Bissone, Breggia, Brusino Arsizio,
-Cademario, Cadempino, Canobbio, Caslano, Castel San
-Pietro, Coldrerio, Collina d’Oro, Comano, Croglio, Cureglia,
-Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso,
 Manno, Maroggia, Melano, Melide, Mendrisio (solo frazioni di
 Besazio, Capolago, Meride e Tremona), Mezzovico, Miglieglia,
 Monteceneri, Monteggio, Morcote, Muzzano, Neggio,
@@ -236,16 +234,15 @@ Tremona)
 Arbedo-Castione, Bellinzona, Cadenazzo, Lumino,
 Sant’Antonino
 Stabio
-Faido (esclusa frazione di Sobrio)
+Faido
 Acquarossa, Avegno-Gordevio, Biasca, Blenio, Bodio, Bosco
 Gurin, Brione s/Minusio, Brione Verzasca, Brissago, Campo
 V.M., Centovalli, Cerentino, Cevio, Corippo, Cugnasco-Gerra,
-Dalpe, Faido (solo frazione di Sobrio), Frasco, Gambarogno,
-Giornico, Gordola, Lavertezzo, Lavizzara, Linescio, Locarno,
-Losone, Maggia, Mergoscia, Minusio, Muralto, Onsernone,
-Orselina, Personico, Pollegio, Prato Leventina, Quinto, Riviera,
-Ronco s/Ascona, Serravalle, Sonogno, Tenero-Contra, Terre di
-Pedemonte, Vogorno
+Dalpe, Frasco, Gambarogno, Giornico, Gordola, Lavertezzo,
+Lavizzara, Linescio, Locarno, Losone, Maggia, Mergoscia,
+Minusio, Muralto, Onsernone, Orselina, Personico, Pollegio,
+Prato Leventina, Quinto, Riviera, Ronco s/Ascona, Serravalle,
+Sonogno, Tenero-Contra, Terre di Pedemonte, Vogorno
 Il comprensorio speciale di AET è quello stabilito dall’art. 4 cpv.
 2 e 3 della legge e comprende in particolare:
 – ex rete USTRA (Strade nazionali)
