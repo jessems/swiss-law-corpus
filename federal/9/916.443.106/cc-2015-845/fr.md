@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190731/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190731-fr-pdf-a.pdf"
+version: "2019-08-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190824/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190824-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 31 juillet 2019)
+du 18 novembre 2015 (Etat le 24 août 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -255,8 +255,9 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347), du 14 fév. 2019
 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 20 mars 2019 (RO 2019 973),
 du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
-(RO 2019 1955), du 1er juil. 2019 (RO 2019 2017), du 25 juil. 2019 (RO 2019 2271) et
-du 29 juil. 2019, en vigueur depuis le 31 juil. 2019 (RO 2019 2375).
+(RO 2019 1955), du 1er juil. 2019 (RO 2019 2017), du 25 juil. 2019 (RO 2019 2271), du
+29 juil. 2019 (RO 2019 2375) et du 22 août 2019, en vigueur depuis le 24 août 2019
+(RO 2019 2631).
 
 4
 
@@ -550,7 +551,7 @@ JO L 55 du 25.2.2006, p. 44.
 
 Décision 2006/199/CE de la Commission du 22 février 2006 fixant les
 conditions particulières pour l’importation des produits de la pêche
-originaires des Etats-Unis d’Amérique, version du JO L 71 du
+originaires des États-Unis d’Amérique, version du JO L 71 du
 10.3.2006, p. 17.
 
 39. Directive
@@ -591,7 +592,7 @@ p. 25.
 43. Décision
 2007/453/CE
 
-Décision 2007/453/CE de la Commission du 29 juin 2007 déterminant le statut au regard de l’ESB des Etats membres ou des pays tiers,
+Décision 2007/453/CE de la Commission du 29 juin 2007 déterminant le statut au regard de l’ESB des États membres ou des pays tiers,
 ou de leurs régions, en fonction de leur risque d’ESB, JO L 172 du
 30.6.2007, p. 84; modifiée en dernier lieu par la décision d’exécution
 (UE) 2017/1396, JO L 197 du 28.7.2017, p. 9.
@@ -629,7 +630,7 @@ du 27.6.2019, p. 93.
 46. Décision
 2008/636/CE
 
-Décision 2008/636/CE de la Commission du 22 juillet 2008 établissant la liste des pays tiers en provenance desquels les Etats membres
+Décision 2008/636/CE de la Commission du 22 juillet 2008 établissant la liste des pays tiers en provenance desquels les États membres
 autorisent les importations d’ovules et d’embryons de l’espèce porcine, version du JO L 206 du 2.8.2008, p. 32.
 
 47. …
@@ -1014,6 +1015,19 @@ portant dispositions d’application transitoires relatives aux conditions
 sanitaires d’importation des denrées alimentaires contenant à la fois
 des produits d’origine végétale et des produits transformés d’origine
 animale (produits composés), version du JO L 125 du 14.5.2019, p. 11.
+
+91. Décision
+d’exécution (UE)
+2019/1351
+
+Décision d’exécution (UE) 2019/1351 de la Commission du
+19 août 2019 fixant des conditions particulières pour les importations
+dans l’Union et le transit par celle-ci de produits à base de viande ainsi
+que d’estomacs, de vessies et de boyaux traités obtenus à partir
+d’animaux de l’espèce porcine provenant de la République de Serbie à
+la suite de l’apparition de la peste porcine africaine dans ce pays, et
+modifiant la décision d’exécution 2013/426/UE, version du JO L 216I
+du 20.8.2019, p. 1.
 
 13
 
