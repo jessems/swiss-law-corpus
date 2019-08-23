@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190731/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190731-it-pdf-a.pdf"
+version: "2019-08-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190824/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190824-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 31 luglio 2019)
+del 18 novembre 2015 (Stato 24 agosto 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -248,8 +248,8 @@ del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 
 2018 4291), del 21 gen. 2019 (RU 2019 347), del 14 feb. 2019 (RU 2019 617), del
 27 feb. 2019 (RU 2019 763), del 20 mar. 2019 (RU 2019 973), del 27 mar. 2019 (RU
 2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
-1° lug. 2019 (RU 2019 2017), del 25 lug. 2019 (RU 2019 2271) e del 29 lug. 2019, in
-vigore dal 31 lug. 2019 (RU 2019 2375).
+1° lug. 2019 (RU 2019 2017), del 25 lug. 2019 (RU 2019 2271), del 29 lug. 2019 (RU
+2019 2375) e del 22 ago. 2019, in vigore dal 24 ago. 2019 (RU 2019 2631).
 
 4
 
@@ -974,6 +974,18 @@ materia di sanità pubblica relative alle importazioni di alimenti
 contenenti prodotti di origine vegetale e prodotti trasformati di origine
 animale (prodotti composti), versione della GU L 125 del 14.5.2019,
 pag. 11.
+91. Decisione di
+esecuzione (UE)
+2019/1351
+
+Decisione di esecuzione (UE) 2019/1351 della Commissione, del
+19 agosto 2019, che stabilisce condizioni speciali per le importazioni
+nell’Unione e il transito attraverso di essa di prodotti a base di carne e
+stomaci, vesciche e intestini trattati ottenuti da animali della specie
+suina provenienti dalla Repubblica di Serbia in seguito all’insorgenza
+della peste suina africana in tale paese e che modifica la decisione di
+esecuzione 2013/426/UE, versione della GU L 216I del 20.8.2019,
+pag. 1.
 
 13
 
