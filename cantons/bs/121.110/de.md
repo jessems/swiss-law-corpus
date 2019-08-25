@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.110"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/4312/show_as_json"
+version: "2019-08-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/4697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4448"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Bürgerrechtsgesetz
 
 (BüRV)
 
-Vom 12. Dezember 2017 (Stand 1. Januar 2018)
+Vom 12. Dezember 2017 (Stand 26. August 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3 Sprachnachweis
 
-<sup>1</sup> Die Bürgergemeinden können die Durchführung der Sprachstandanalyse an öffentliche oder private Anbieterinnen und Anbieter delegieren oder eine der Bürgergemeinden mit der Durchführung betrauen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die folgenden Zertifikate entsprechen den allgemein anerkannten Qualitätsstandards für Sprachtestverfahren gemäss § 8 Abs. 2 Bst. d BüRG:
 
@@ -50,7 +50,7 @@ beschliesst:
 - c) Zertifikate des Österreichischen Sprachdiploms Deutsch (ÖSD);
 - d) Sprachnachweise fide.
 
-<sup>3</sup> Persönliche Verhältnisse gemäss § 12 BüRG werden im Einzelfall bei der Sprachstandanalyse auf begründetes Gesuch hin berücksichtigt, indem ein Nachteilsausgleich gewährt wird, durch Herabsetzung der sprachlichen Anforderungen auf eine tiefere Kompetenzstufe oder durch die teilweise oder vollständige Befreiung vom Nachweis der mündlichen und schriftlichen Kenntnisse.
+<sup>3</sup> … \*
 
 <sup>4</sup> Allfällige Kosten für das Beibringen des Sprachnachweises gehen vollumfänglich zulasten der Bewerberinnen und Bewerber.
 
@@ -333,11 +333,15 @@ KB 16.12.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 12.12.2017 | 01.01.2018 | Erlass | Erstfassung | KB 16.12.2017 |
+| 13.08.2019 | 26.08.2019 | § 3 Abs. 1 | aufgehoben | KB 21.08.2019 |
+| 13.08.2019 | 26.08.2019 | § 3 Abs. 3 | aufgehoben | KB 21.08.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | KB 16.12.2017 |
+| § 3 Abs. 1 | 13.08.2019 | 26.08.2019 | aufgehoben | KB 21.08.2019 |
+| § 3 Abs. 3 | 13.08.2019 | 26.08.2019 | aufgehoben | KB 21.08.2019 |
 
 [^1]: SG 121.100.
