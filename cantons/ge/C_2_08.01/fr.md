@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/170045/fr"
+version: "2019-08-28"
+source: "https://www.lexfind.ch/tolv/200022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ C 2 08.01
 
 Tableau historique
 du 13 décembre 2000
-(Entrée en vigueur : 1 er janvier 2001)
+(Entrée en vigueur : 1er janvier 2001)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
@@ -90,10 +90,10 @@ Les niveaux de certification sont au nombre de deux :
 a) le certificat : pour son obtention, il faut justifier, par une évaluation, des qualifications exigées par un module. Délivré par l’institut de formation, le certificat est un document
 officiel au sens de l’article 7, alinéa 3;(12)
 b) le diplôme : pour son obtention, tous les certificats de modules composant le diplôme doivent être acquis.
+
 Art. 9 Organisation et présentation de l’offre de formation
 1 Dans un système de certification par unités capitalisables, l’offre de formation se présente sous la forme :
 a) de modules autonomes qui conduisent à l’obtention d’un certificat; ou
-
 b) de l’association de plusieurs modules qui conduisent à l’obtention d’un diplôme.
 2 La description des modules doit contenir les éléments suivants :
 a) le titre et le prérequis;
@@ -142,8 +142,7 @@ d) les institutions de formation et les centres d'enseignement professionnel con
 Chapitre V(3) Dispositif « Femme et emploi » et information
 Art. 16(3) Dispositif « Femme et emploi »
 1 En application de l’article 5, alinéa 4, de la loi, il est mis en place un dispositif « Femme et emploi » qui est placé sous la responsabilité de l’office, lequel en assume la coordination
-avec le concours des partenaires concernés (établissements et institutions, entreprises, bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences
-domestiques, office cantonal de l’emploi).(15)
+avec le concours des partenaires concernés (établissements et institutions, entreprises, bureau de promotion de l’égalité et de prévention des violences, office cantonal de l’emploi).(18)
 2 Le dispositif « Femme et emploi » est chargé d’orienter les femmes intéressées vers les différentes structures de formation et d’insertion.
 Art. 17(3) Information et conseil (12)
 1 L’office assure une information systématique au sens de l’article 7 de la loi.
@@ -172,6 +171,7 @@ Art. 20(3) Procédure
 2 La participation financière est attribuée :
 a) sur la base d’un programme initié par la fondation (6);
 b) à la demande d’une entreprise privée, d’une association professionnelle ou d’associations professionnelles agissant paritairement. Elles sont tenues de mettre en place un
+
 système par unités capitalisables au sens de l’article 10, alinéa 2, du présent règlement.
 3 Les personnels des entreprises concernées par les actions de formation continue financée par la fondation (6) au sens de l'article 19, alinéa 2, du présent règlement, doivent pouvoir
 suivre les cours, pour moitié, durant le temps de travail, sans retenue de salaire, ni compensation des heures manquées. L'accord des entreprises privées est requis lorsque l'action de
@@ -179,7 +179,6 @@ formation continue est initiée par une association professionnelle ou des assoc
 4 Pour décider de l’octroi de la participation financière, il est tenu compte des critères suivants :
 a) la conséquence de l’action de formation continue en termes de maintien d’emplois ou d’emplois à créer;
 b) l’adaptation de l’action de formation continue aux innovations contenues dans la loi.
-
 5 Il est pris en considération les autres aides financières qui peuvent être accordées par l’Etat.
 6 Sont applicables par analogie l'article 71 de la loi sur la formation professionnelle, du 15 juin 2007, et les articles 69 à 73 du règlement d'application de la loi sur la formation
 professionnelle, du 17 mars 2008.(5)
@@ -246,6 +245,7 @@ Art. 31(3) Rapport quadriennal d’évaluation
 2 A cet effet l’office, en collaboration avec les services compétents concernés, recueille toutes les informations nécessaires, notamment auprès des bénéficiaires du chèque annuel de
 formation.
 Art. 32(3) Rapport annuel des institutions de formation
+
 1 En vue de l’élaboration du rapport annuel prévu à l’article 12, alinéa 2, de la loi, les établissements et les institutions agréés remettent à l’office, au terme de chaque année civile, un
 dossier concernant l’ensemble des personnes qui ont suivi le cours, dont les bénéficiaires du chèque annuel de formation.
 2 Le dossier contient notamment les éléments suivants :
@@ -257,7 +257,6 @@ d) la durée des formations suivies.
 Art. 33(7) Vérification du suivi effectif des cours, mise en conformité et restitution du chèque (12)
 1 Les établissements et institutions agréés au sens de l'article 22 du présent règlement tiennent à la disposition de l'office :
 a) les feuilles de présence contenant le nom des personnes ayant suivi un cours qu'ils dispensent et dont la fréquentation a donné lieu à la délivrance d'un chèque annuel de
-
 formation;
 b) l'évaluation-qualité dûment complétée en fin de formation.
 2 Chaque année, l'office organise l'audit d'un ou de plusieurs établissements et institutions visés à l'alinéa 1. L'office définit par la voie d’une directive les modalités de l'audit et le
@@ -291,6 +290,27 @@ R d'application de la loi sur la formation continue des adultes
 13.12.2000
 
 01.01.2001
+
+1. n.t. : 14/3
+2. n.t. : 5/3
+3. n. : (d. : chap. IV du titre II >> chap. V du titre II) chap. IV du titre II;
+(d. : 11-28 >> 16-33) 11-15;
+n.t. : 20/3, 23, 27/2, 28/1
+4. n.t. : 1/1, 5/2b
+5. n.t. : intitulé du règlement, 20/6;
+a. : 14, 15
+6. n.t. : 19/3;
+Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
+7. n. : 21/2, (d. : 33 >> 35) 33, 34
+8. n.t. : 5/3
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4)
+10. a. : 28/2
+11. n.t. : rectification selon 7C/1, B 2 05 (1/3)
+12. n. : 24/4, 24/5;
+n.t. : 4/1a, 4/2b, 7/2, 7/3, 8/a, chap. IV du titre II, 11/2, 11/4, 12, 13, 17 (note), 21/2 phr. 1, 21/2a, 22, 23, 24 (note), 24/3, 26/2, 31/1, 33 (note), 33/5, 34;
+a. : 4/2c
+13. n.t. : rectification selon 7C/1, B 2 05 (16/1)
+14. n.t. : 5/1 phr. 1, 5/3
 
 19.09.2001
 28.08.2002
@@ -326,38 +346,29 @@ R d'application de la loi sur la formation continue des adultes
 
 04.03.2013
 04.06.2014
-19.08.2015
-04.09.2018
-16.01.2019
 
 04.03.2013
 05.03.2014
-01.09.2015
-04.09.2018
-01.02.2019
 
-Modifications :
-1. n.t. : 14/3
-2. n.t. : 5/3
-3. n. : (d. : chap. IV du titre II >> chap. V du titre II) chap. IV du titre II;
-(d. : 11-28 >> 16-33) 11-15;
-n.t. : 20/3, 23, 27/2, 28/1
-4. n.t. : 1/1, 5/2b
-5. n.t. : intitulé du règlement, 20/6;
-a. : 14, 15
-6. n.t. : 19/3;
-Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
-7. n. : 21/2, (d. : 33 >> 35) 33, 34
-8. n.t. : 5/3
-9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4)
-10. a. : 28/2
-11. n.t. : rectification selon 7C/1, B 2 05 (1/3)
-12. n. : 24/4, 24/5;
-n.t. : 4/1a, 4/2b, 7/2, 7/3, 8/a, chap. IV du titre II, 11/2, 11/4, 12, 13, 17 (note), 21/2 phr. 1, 21/2a, 22, 23, 24 (note), 24/3, 26/2, 31/1, 33 (note), 33/5, 34;
-a. : 4/2c
-13. n.t. : rectification selon 7C/1, B 2 05 (16/1)
-14. n.t. : 5/1 phr. 1, 5/3
 15. n.t. : 16/1
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4, 23/1b, 23/2)
+
+19.08.2015
+04.09.2018
+
+01.09.2015
+04.09.2018
+
 17. n.t. : 21, 22/1b, 26/1, 26/2, 27, 28, 29/1, 29/3, 31/1, 34/1;
 a. : 23, 26/4
+18. n.t. : 16/1
+
+16.01.2019
+
+01.02.2019
+
+21.08.2019
+
+28.08.2019
+
+Modifications :
