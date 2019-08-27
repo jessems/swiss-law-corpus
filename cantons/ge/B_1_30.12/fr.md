@@ -1,18 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "B 1 30.12"
-title: "Règlement concernant la promotion de l'égalité entre femmes et hommes et la prévention des violences domestiques"
+title: "Règlement pour la promotion de l'égalité et la prévention des violences"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/174095/fr"
+version: "2019-08-28"
+source: "https://www.lexfind.ch/tolv/190221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31301"
 format: "pdf"
 ---
 
-Règlement concernant la promotion de l'égalité
-entre femmes et hommes et la prévention des
-violences domestiques(1)
-(RPEgPVD)
+Règlement pour la promotion de l'égalité et la
+prévention des violences(4)
+(RPEPV)
 
 B 1 30.12
 
@@ -40,15 +39,16 @@ e) les assurances et les équipements sociaux;
 f) la sphère politique.
 3 Il œuvre à la prévention des violences, qu’elles soient domestiques, liées au sexe, à l'orientation sexuelle ou à l'identité de genre. (1)
 4 Il œuvre également pour la prévention des discriminations en raison de l'orientation sexuelle et de l'identité de genre. (2)
-Art. 2 (1) Moyens
-Pour mettre en œuvre la politique d'égalité intégrée et la prévention des violences domestiques, le Grand Conseil et le Conseil d'Etat s'appuient sur les organes suivants :
-a) le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques (ci-après : bureau);
+Art. 2 (4) Moyens
+Pour mettre en œuvre la politique d'égalité intégrée et de prévention des discriminations et des violences, qu'elles soient domestiques, fondées sur le sexe, l'orientation sexuelle,
+l'identité de genre ou l'expression de genre, le Grand Conseil et le Conseil d'Etat s'appuient sur les organes suivants :
+a) le bureau de promotion de l'égalité et de prévention des violences (ci‑après : bureau);
 b) la commission consultative de l'égalité entre femmes et hommes (ci‑après : la commission);
 c) la commission consultative sur les violences domestiques, instituée par la loi sur les violences domestiques, du 16 septembre 2005;
-d) les départements, offices et services chargés de la mise en œuvre pratique du principe de l'égalité entre femmes et hommes et de la prévention des violences domestiques.
+d) la commission consultative sur les thématiques liées à l'orientation sexuelle, l'identité de genre et l'expression de genre, instituée par un arrêté, du 27 février 2019;
+e) les départements, offices et services chargés de la mise en œuvre pratique du principe de l'égalité entre femmes et hommes et de la prévention des violences domestiques.
 
-Chapitre II(1) Bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences
-domestiques
+Chapitre II(4) Bureau de promotion de l'égalité et de prévention des violences
 Art. 3 Rattachement
 Le bureau est rattaché au département des finances et des ressources humaines (3).
 Art. 4 (1) Mission
@@ -93,11 +93,11 @@ personnel de l'Etat) et département de l'instruction publique, de la formation 
 b) de 3 représentantes et représentants des associations féminines genevoises;
 c) d'une représentante ou d'un représentant de chaque parti siégeant au Grand Conseil, proposés par ces partis;
 d) de 2 représentantes et représentants des organisations professionnelles faîtières du canton, proposés par l'Union des associations patronales genevoises et la Communauté
+
 genevoise d'action syndicale;
 e) de 3 déléguées et délégués à l'égalité, de la Ville de Genève, de l'Université de Genève et des Hautes écoles du canton de Genève;
 f) d'une représentante ou d’un représentant de l'Association des communes genevoises;
 g) d'une représentante ou d'un représentant de la Fédération genevoise des associations LGBT. (2)
-
 Art. 8 Mandat
 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition des départements, associations féminines, partis politiques et organisations professionnelles pour
 une période de 5 ans.
@@ -122,18 +122,17 @@ RSG
 
 Intitulé
 
-Date d'adoption
-
 B 1 30.12
 
-R concernant la promotion de l'égalité entre femmes et hommes et la prévention des violences
-domestiques
+R pour la promotion de l'égalité et la prévention des violences
+
+Date d'adoption
+
+Entrée en vigueur
 
 05.03.2014
 
 12.03.2014
-
-Entrée en vigueur
 
 19.08.2015
 
@@ -141,12 +140,15 @@ Entrée en vigueur
 
 27.04.2016
 04.09.2018
+21.08.2019
 
 04.05.2016
 04.09.2018
+28.08.2019
 
 Modifications :
 1. n. : 3°cons., 4°cons.;
 n.t. : intitulé du règlement, 1/1, 1/3, 2, chap. II, 4, 9/1
 2. n. : 1/4, 7/g
 3. n.t. : rectification selon 7C/1, B 2 05 (3, 7/a)
+4. n.t. : intitulé du règlement, 2, chap. II
