@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2019-07-24"
-source: "https://www.lexfind.ch/tolv/169822/fr"
+version: "2019-08-28"
+source: "https://www.lexfind.ch/tolv/169823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ d) la direction générale de l’office du personnel de l’Etat, qui comprend 
 1° la direction administration et finances,
 2° la direction du développement des ressources humaines;
 e) l’office cantonal de la statistique;
-f) le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques;
+f) le bureau de promotion de l’égalité et de prévention des violences; (9)
 g) l’office cantonal des poursuites, qui comprend :
 1° la direction de la préexécution,
 2° la direction des saisies et séquestres,
@@ -429,11 +429,13 @@ Entrée en vigueur
 27.02.2019
 12.06.2019
 17.07.2019
+21.08.2019
 
 01.02.2019
 06.03.2019
 19.06.2019
 24.07.2019
+28.08.2019
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
@@ -449,3 +451,4 @@ a. : 9/1d
 6. n. : 5/1h 5°; n.t. : 5/1d 3°, 5/1h 4°, 9/1d
 7. n.t. : 4/1g, 5/1a
 8. n.t. : 2/1
+9. n.t. : 3/1f
