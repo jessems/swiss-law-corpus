@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2019-05-11"
-source: "https://www.lexfind.ch/tolv/179789/fr"
+version: "2019-08-28"
+source: "https://www.lexfind.ch/tolv/179790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -34,7 +34,8 @@ b) la commission d'experts pour la détermination des taux de capitalisation pou
 c) la commission consultative en matière d'impôt à la source;
 d) le conseil de la statistique cantonale;
 e) la commission consultative de l'égalité entre femmes et hommes;
-f) la commission consultative sur les violences domestiques.
+f) la commission consultative sur les violences domestiques;
+g) la commission consultative sur les thématiques liées à l’orientation sexuelle, l’identité de genre et l’expression de genre. (50)
 Art. 3 (44) Département de l’instruction publique, de la formation et de la jeunesse
 Dépendent du département de l’instruction publique, de la formation et de la jeunesse :
 a) la commission consultative de l'école inclusive;
@@ -108,8 +109,8 @@ h) la commission consultative tripartite chargée d'établir des recommandations
 à la LGZD, à la LGL ou à la LUP;
 i) la commission consultative sur les questions énergétiques;
 j) la commission du standard énergétique;
-k) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
 
+k) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
 l) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
 m) la commission des monuments, de la nature et des sites;
 n) la commission cantonale de nomenclature;
@@ -410,6 +411,7 @@ Entrée en vigueur
 28.11.2018
 01.12.2018
 08.05.2019
+21.08.2019
 
 03.08.2016
 03.08.2016
@@ -424,6 +426,7 @@ Entrée en vigueur
 05.12.2018
 01.12.2018
 11.05.2019
+28.08.2019
 
 Modifications :
 1. n. : 7/k
@@ -480,3 +483,4 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 47. a. : 7/o, 7/p, 7/q ( d. : 7/r-z >> 7/o-w)
 48. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
 49. n.t. : 4, 7
+50. n. : 2/g
