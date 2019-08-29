@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2019-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190817/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190817-de-pdf-a.pdf"
+version: "2019-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190830/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190830-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 17. August 2019)
+vom 18. Dezember 2017 (Stand am 30. August 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -120,10 +120,10 @@ Eingefügt durch Ziff. I der V des BLV vom 13. Juni 2018, in Kraft seit 15. Juni
 (AS 2018 2327).
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
-Fassung gemäss Ziff. I der V des BLV vom 15. Aug. 2019, in Kraft seit 17. Aug. 2019
-(AS 2019 2565).
+Fassung gemäss Ziff. I der V des BLV vom 27. Aug. 2019, in Kraft seit 30. Aug. 2019
+(AS 2019 2665).
 Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
-2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1336, ABl. L 209I vom 9.8.2019, S. 1.
+2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1373, ABl. L 220 vom 23.8.2019, S. 6.
 Richtlinie 2002/60/EG des Rates vom 27. Juni 2002 zur Festlegung von besonderen
 Vorschriften für die Bekämpfung der Afrikanischen Schweinepest sowie zur Änderungen
 der Richtlinie 92/119/EWG hinsichtlich der Teschener Krankheit und der Afrikanischen
@@ -253,8 +253,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/1336, ABl. L 209I vom
-9.8.2019, S. 1.
+durch Durchführungsbeschluss (EU) 2019/1373, ABl. L 220 vom
+23.8.2019, S. 6.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -281,12 +281,11 @@ Durchführungsbeschlusses 2014/709/EU:
 Belgien
 Bulgarien
 Estland
-
+Lettland
 24
 
-Fassung gemäss Ziff. II der V des BLV vom 5. Aug. 2019 (AS 2019 2467). Bereinigt
-gemäss Ziff. I der V des BLV vom 12. Aug. 2019 (AS 2019 2559) und Ziff. II der V des
-BLV vom 15. Aug. 2019, in Kraft seit 17. Aug 2019 (AS 2019 2565).
+Fassung gemäss Ziff. II der V des BLV vom 27. Aug. 2019, in Kraft seit 30. Aug. 2019
+(AS 2019 2665).
 
 5
 
@@ -294,10 +293,10 @@ BLV vom 15. Aug. 2019, in Kraft seit 17. Aug 2019 (AS 2019 2565).
 
 Landwirtschaftliche Produktion
 
-Lettland
 Litauen
 Polen
 Rumänien
+Slowakei
 Ungarn
 
 Mitgliedstaaten mit Gebieten in Teil II
@@ -320,6 +319,7 @@ Lettland
 Litauen
 Polen
 Rumänien
+Slowakei
 
 Mitgliedstaaten mit Gebieten in Teil IV
 In folgendem Mitgliedstaat der EU bestehen Gebiete nach dem Anhang Teil IV des
@@ -344,23 +344,8 @@ Es gibt keine Mitgliedstaaten der EU mit Seuchengebieten nach der Richtlinie
 
 Schutzzonen und Überwachungszonen
 
-Die Mitgliedstaaten der EU sowie die Schutzzonen und Überwachungszonen nach
-der Richtlinie 2002/60/EG26, die ausserhalb der unter Ziffer 1 genannten Gebiete
-liegen, sind in folgendem Durchführungbeschluss festgelegt:
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
-mit Publikationsdaten
-
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2019/1334 der Kommission vom
-(EU) 2019/1334
-7. August 2019 betreffend bestimmte Massnahmen zum Schutz vor
-der Afrikanischen Schweinepest in der Slowakei, Fassung gemäss
-ABl. L 208 vom 8.8.2019, S. 44.
-
-In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
-festgelegt:
-Slowakei
+Es gibt keine Mitgliedstaaten der EU mit Schutzzonen und Überwachungszonen
+nach der Richtlinie 2002/60/EG26, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
 
 25
 26
