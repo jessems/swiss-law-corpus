@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.110"
 title: "Regolamento della legge cantonale di applicazione alla legislazione federale sulla circolazione stradale e la tassa sul traffico pesante"
 lang: "it"
-version: "2019-05-10"
-source: "https://www.lexfind.ch/tolv/117143/it"
+version: "2019-08-30"
+source: "https://www.lexfind.ch/tolv/117144/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21314"
 format: "pdf"
 ---
@@ -615,8 +615,15 @@ Art. 37
 subordinate ad una autorizzazione della Sezione della circolazione, Ufficio amministrativo, la quale
 ne fissa le condizioni dopo aver sentito il parere della polizia cantonale, dei Municipi interessati e,
 se richiesto dalle circostanze, di altre autorità.
-2L’autorizzazione comprende anche la decisione concernente la chiusura delle strade interessate,
-già esaminata ed autorizzata dalla Polizia cantonale.69
+2La domanda deve essere presentata alla Sezione della circolazione, Ufficio amministrativo, entro
+il termine di:
+–
+6 mesi per le manifestazioni motoristiche
+–
+2 mesi per le altre manifestazioni
+dalla data prescelta.69
+3L’autorizzazione comprende anche la decisione concernente la chiusura delle strade interessate,
+già esaminata ed autorizzata dalla polizia cantonale.70
 Responsabilità
 Art. 38
 Indipendentemente dall’autorizzazione della Sezione della circolazione, Ufficio
@@ -635,7 +642,7 @@ circolazione, Ufficio amministrativo, entro il 30 gennaio di ogni anno in modo d
 alla stessa, in collaborazione con la Federazione ciclistica ticinese ed alla polizia stradale, di allestire
 il calendario annuale ufficiale.
 2L’iscrizione nel calendario annuale ufficiale non esenta dall’obbligo di richiedere l’autorizzazione
-conformemente all’art. 37 cpv. 2.70
+conformemente all’art. 37 cpv. 2.71
 b) Contingente
 Art. 41
 Sulle strade pubbliche cantonali e comunali possono essere organizzate:
@@ -647,27 +654,30 @@ d) 15 gare per cicloamatori, gentlemen e similari.
 Rifiuto dell’autorizzazione
 1L’autorizzazione é rifiutata:
 Art. 42
-a) se non sono ossequiate le condizioni previste dall’art. 52 cpv. 3 LCStr;71
+a) se non sono ossequiate le condizioni previste dall’art. 52 cpv. 3 LCStr;72
 b) se le gare sono organizzate durante il mese di luglio e agosto su strade principali.
 2La Sezione della circolazione, Ufficio amministrativo, può concedere deroghe a quanto previsto al
 cpv. 1 lett. b) se la quasi totalità del percorso si svolge su strade secondarie e se le condizioni
 stradali e di traffico lo permettono.
+68
+
+Art. introdotto dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+69 Cpv. modificato dal R 28.8.2019; in vigore dal 30.8.2019 - BU 2019, 308; precedente modifica: BU 2019,
+
+147.
+70 Cpv. introdotto dal R 28.8.2019; in vigore dal 30.8.2019 - BU 2019, 308.
+71 Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+72 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+10
+
+760.110
+
 Misure di polizia
 Art. 43
 Per motivi di sicurezza o per urgenti necessità del traffico, la polizia può ordinare la
 sospensione, l’interruzione o la modifica di manifestazioni sportive autorizzate dalla Sezione della
 circolazione, Ufficio amministrativo.
-
-Art. introdotto dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-Cpv. modificato dal R 8.5.2019; in vigore dal 10.5.2019 - BU 2019, 147.
-70 Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-71 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-68
-69
-
-10
-
-760.110
 Tassa
 1Per ogni autorizzazione é prelevata una tassa conformemente al Regolamento di
 Art. 44
@@ -698,9 +708,9 @@ Art. 47
 concernenti gli incidenti, le violazioni alla legislazione federale sulla circolazione stradale, o infrazioni
 ad altre leggi che hanno un’influenza sull’idoneità alla guida.
 2La Sezione della circolazione trasmette al Ministero pubblico ed al Magistrato dei minorenni gli atti
-di loro competenza.72
-Procedura in materia contravvenzionale73
-Art. 4874 1…
+di loro competenza.73
+Procedura in materia contravvenzionale74
+Art. 4875 1…
 2Le denunce private, pervenute alla Sezione della circolazione, Ufficio giuridico, sono trasmesse
 alla polizia cantonale per procedere all’inchiesta ed all’allestimento del relativo rapporto. La polizia
 cantonale e le polizie comunali procedono all’allestimento del rapporto in modo autonomo qualora
@@ -711,35 +721,34 @@ Procedura in materia di misure amministrative
 Art. 49
 consultare gli atti e di giustificarsi oralmente o per iscritto, nei termini stabiliti dalla Sezione della
 circolazione, Ufficio giuridico.
-2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.75
+2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.76
 Capitolo II
 Medici fiduciari e periti
+
+Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+75 Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+76 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
+73
+74
+
+11
+
+760.110
 Medici fiduciari
 1Il Consiglio di Stato designa una lista di medici fiduciari autorizzati ad effettuare le visite
 Art. 50
 di controllo prescritte dalle leggi federali e una di medici incaricati di rilasciare i certificati di idoneità
 a condurre per conducenti o allievi conducenti oggetto di provvedimenti amministrativi di sicurezza,
 o le cui licenze di condurre sono vincolate a condizioni mediche speciali.
-
-Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-74 Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-75 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
-72
-73
-
-11
-
-760.110
 2La Sezione della circolazione emana le necessarie direttive all’indirizzo dei medici fiduciari e della
 polizia.
-
 Periti
 Art. 51
 Il Consiglio di Stato designa uno o più periti chiamati a stabilire il grado di idoneità a
 condurre dei conducenti nell’ambito di un provvedimento amministrativo di sicurezza.
 Procedura
-Art. 5276 Per quanto riguarda la procedura, sono applicabili per analogia le norme sull’assunzione
+Art. 5277 Per quanto riguarda la procedura, sono applicabili per analogia le norme sull’assunzione
 delle prove previste dalla legge sulla procedura amministrativa del 24 settembre 2013.
 Indennità
 Art. 53
@@ -754,7 +763,7 @@ TITOLO IV
 Disposizioni finali
 Art. 55
 
-…77
+…78
 
 Disposizioni abrogative
 Art. 56
@@ -764,14 +773,14 @@ formato delle targhe del 22 novembre 1994.
 Entrata in vigore
 Art. 57
 Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra immediatamente in vigore.78
+esecutivi del Cantone Ticino ed entra immediatamente in vigore.79
 
 Pubblicato nel BU 1999, 76.
 
 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
 Art. abrogato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-78 Entrata in vigore: 5 marzo 1999 - BU 1999, 76.
-76
+79 Entrata in vigore: 5 marzo 1999 - BU 1999, 76.
 77
+78
 
 12
