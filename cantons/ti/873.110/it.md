@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "873.110"
 title: "Regolamento d’applicazione della legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane"
 lang: "it"
-version: "2012-08-31"
-source: "https://www.lexfind.ch/tolv/119666/it"
+version: "2019-08-30"
+source: "https://www.lexfind.ch/tolv/119669/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21686"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ format: "pdf"
 Regolamento
 d’applicazione della legge concernente il promovimento, il coordinamento
 e il finanziamento delle attività a favore delle persone anziane
+(RLAnz)1
 (del 22 agosto 2012)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -25,10 +26,9 @@ Competenze
 Dipartimento della sanità e della socialità
 1Il Dipartimento della sanità e della socialità (in seguito Dipartimento) applica la Legge
 Art. 1
-concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle
-persone anziane del 30 novembre 2010 (LAnz); esso si avvale della Divisione dell’azione sociale e
-delle famiglie (in seguito Divisione) e dell’Ufficio degli anziani e delle cure a domicilio (in seguito
-Ufficio).
+concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone
+anziane del 30 novembre 2010 (LAnz); esso si avvale della Divisione dell’azione sociale e delle
+famiglie (in seguito Divisione) e dell’Ufficio degli anziani e delle cure a domicilio (in seguito Ufficio).
 2Il Dipartimento è in particolare competente per:
 a) emanare e revocare le decisioni di riconoscimento ai sensi della LAnz;
 b) coordinare a livello strategico le risorse e le prestazioni previste dalla LAnz;
@@ -63,16 +63,19 @@ Finanziamento
 Strutture sociosanitarie
 Art. 4
 Possono beneficiare di contributi le seguenti strutture sociosanitarie:
-a) strutture medicalizzate per persone anziane parzialmente o completamente non
-autosufficienti che manifestano un bisogno di cura, assistenza o sostegno in un ambiente
-protetto;
+1
+
+Titolo modificato dal R 28.8.2019; in vigore dal 30.8.2019 - BU 2019, 309.
 1
 
 873.110
+a)
 b)
 
-appartamenti protetti per persone anziane autosufficienti o parzialmente non autosufficienti
-che manifestano un bisogno di cura, assistenza o sostegno in un ambiente protetto.
+strutture medicalizzate per persone anziane parzialmente o completamente non autosufficienti
+che manifestano un bisogno di cura, assistenza o sostegno in un ambiente protetto;
+appartamenti protetti per persone anziane autosufficienti o parzialmente non autosufficienti che
+manifestano un bisogno di cura, assistenza o sostegno in un ambiente protetto.
 
 Organizzazione delle strutture sociosanitarie
 1Le strutture sociosanitarie accolgono, nei limiti stabiliti dall’autorizzazione ai sensi
@@ -81,9 +84,9 @@ dell’art. 80 della Legge sanitaria del 18 aprile 1989, le persone anziane ai s
 2Le strutture possono accogliere persone che non rientrino nella definizione di persone anziane ai
 sensi dell’art. 3 LAnz, previa autorizzazione dell’Ufficio.
 Personale
-1Le strutture sociosanitarie riconosciute dispongono di personale adeguato, sia dal
+1Le strutture sociosanitarie riconosciute dispongono di personale adeguato, sia dal punto
 Art. 6
-punto di vista quantitativo che dal punto di vista delle conoscenze professionali.
+di vista quantitativo che dal punto di vista delle conoscenze professionali.
 2Il personale deve poter garantire l’erogazione di prestazioni di qualità, nel rispetto delle normative
 vigenti e di quanto previsto dal contratto di prestazione.
 Direttore
@@ -100,23 +103,22 @@ quanto previsto dal bando di concorso.
 candidati ritenuti idonei dall’Ufficio; la nomina deve essere ratificata dal Consiglio di Stato.
 Procedura di riconoscimento
 Art. 8
-L’Ufficio stabilisce le modalità di presentazione dell’istanza di riconoscimento, i termini
-e la documentazione necessaria.
+L’Ufficio stabilisce le modalità di presentazione dell’istanza di riconoscimento, i termini e
+la documentazione necessaria.
 Finanziamento per la costruzione
 Art. 9
 I contributi per la costruzione, la ristrutturazione e l’ampliamento (compresi le
 attrezzature e l’arredamento di base) di strutture sociosanitarie sono concessi se:
 a) le attività svolte rientrano nel quadro della pianificazione cantonale e
-b) le opere proposte sono conformi alle normative vigenti e alle direttive tecniche del
-Dipartimento.
+b) le opere proposte sono conformi alle normative vigenti e alle direttive tecniche del Dipartimento.
 Finanziamento per l’esercizio
 1Il contributo globale è strutturato in una parte standard e in una parte individualizzata.
 Art. 10
 Struttura del contributo globale e istanza
 di finanziamento
-2La parte standard è calcolata sulla base dei costi-obiettivo delle prestazioni definiti dalla
-Divisione; tali costi possono essere differenziati per tipo di prestazione e in base alla quantità e
-alla qualità delle prestazioni erogate; la parte individualizzata è calcolata sulla base dei costi non
+2La parte standard è calcolata sulla base dei costi-obiettivo delle prestazioni definiti dalla Divisione;
+tali costi possono essere differenziati per tipo di prestazione e in base alla quantità e alla qualità
+delle prestazioni erogate; la parte individualizzata è calcolata sulla base dei costi non
 standardizzabili e tiene conto di eventuali situazioni particolari di singole strutture.
 3L’Ufficio stabilisce le modalità di presentazione dell’istanza di finanziamento, i termini e la
 documentazione necessaria.
@@ -124,28 +126,27 @@ Determinazione del contributo globale
 1Per stabilire il contributo globale si prendono in considerazione unicamente i costi
 Art. 11
 funzionali al perseguimento degli scopi previsti dalla LAnz e dal presente regolamento.
-2Agli enti di diritto privato, tenuto conto della loro situazione finanziaria, possono essere
-riconosciuti:
+2Alle strutture sociosanitarie riconosciute ai sensi dell’art. 6 LAnz possono essere finanziati:
 a) gli interessi ipotecari e il rimborso del debito ipotecario versato a terzi, considerato che gli
-interessi ipotecari non possono essere superiori a quanto applicato dalla Banca dello Stato
-per le ipoteche di 1° grado al momento della stipulazione del contratto con l’istituto di credito,
-mentre il rimborso del debito ipotecario può essere riconosciuto nella misura massima del 3%
-sul valore iniziale del debito riconosciuto;
-b) le quote di rimborso annuale dei prestiti stanziati ai sensi della Legge federale sull’aiuto agli
-investimenti nelle regioni montane del 21 marzo 1997 (abrogata dalla Legge federale sulla
+interessi ipotecari non possono essere superiori a quanto applicato dalla Banca dello Stato per
+le ipoteche di 1° grado al momento della stipulazione del contratto con l’istituto di credito,
+mentre il rimborso del debito ipotecario può essere riconosciuto di principio nella misura
+massima del 3% sul valore iniziale del debito riconosciuto;
+b) le quote di rimborso annuale dei prestiti stanziati ai sensi della legge federale sull’aiuto agli
+investimenti nelle regioni montane del 21 marzo 1997 (abrogata dalla legge federale sulla
 2
 
 873.110
-politica regionale del 6 ottobre 2006) e della Legge di applicazione e di complemento della
-Legge federale sull’aiuto agli investimenti nelle regioni montane del 17 ottobre 1977 (abrogata
-dalla Legge d’applicazione della Legge federale sulla politica regionale del 6 ottobre 2006).
+politica regionale del 6 ottobre 2006) e della legge di applicazione e di complemento della legge
+federale sull’aiuto agli investimenti nelle regioni montane del 17 ottobre 1977 (abrogata dalla
+legge d’applicazione della legge federale sulla politica regionale del 22 giugno 2009).2
 3Per il riconoscimento dei costi del personale il limite massimo è rappresentato da quanto previsto
 per i dipendenti dello Stato con funzione analoga.
 4Le entrate sono stabilite in base agli art. 11, 16 e 17 LAnz.
 Adeguamento del contributo globale
-1Il contratto di prestazione può prevedere adeguamenti del contributo globale allo
+1Il contratto di prestazione può prevedere adeguamenti del contributo globale allo scopo
 Art. 12
-scopo di:
+di:
 a) mantenere un’adeguata correlazione tra contributo, quantità e qualità delle prestazioni e tra
 entrate stimate ed entrate effettive
 b) considerare eventi esogeni rispetto alla gestione della struttura.
@@ -155,15 +156,15 @@ Garanzie di equilibrio finanziario
 1Le strutture sociosanitarie riconosciute adottano le misure necessarie per sostenere
 Art. 13
 l’equilibrio finanziario di medio e lungo periodo.
-2A tale scopo si dotano di strumenti adeguati, in particolare con la costituzione di un fondo di
-riserva per la copertura dei rischi aziendali.
+2A tale scopo si dotano di strumenti adeguati, in particolare con la costituzione di un fondo di riserva
+per la copertura dei rischi aziendali.
 3Il contratto di prestazione definisce le modalità di costituzione di tali garanzie e il loro utilizzo.
 Contratto di prestazione
 1Il contratto di prestazione deve essere in forma scritta.
 Art. 14
 2Esso definisce annualmente il contributo globale, precisando condizioni e obiettivi qualitativi e
-quantitativi che sono alla base del calcolo di tale contributo, così come le modalità di versamento
-di tale contributo; di regola il contributo globale è versato nell’anno di esercizio in rate definite dal
+quantitativi che sono alla base del calcolo di tale contributo, così come le modalità di versamento di
+tale contributo; di regola il contributo globale è versato nell’anno di esercizio in rate definite dal
 contratto.
 3Il contratto indica il numero di posti letto autorizzati ai sensi dell’art. 80 Legge sanitaria.
 Partecipazione dei Comuni all’onere a carico
@@ -177,27 +178,30 @@ valore residuo riconosciuto;
 c) la quota giornaliera di rimborso che si ottiene dividendo l’importo complessivo degli interessi e
 degli ammortamenti ipotecari a carico dell’ente proprietario della struttura per il numero delle
 giornate di occupazione annuali potenziali.
-2Il numero delle giornate di occupazione annuali si ottiene moltiplicando il numero di posti letto
-della struttura per 365 giorni.
+2Il numero delle giornate di occupazione annuali si ottiene moltiplicando il numero di posti letto della
+struttura per 365 giorni.
 Capitolo terzo
 Procedura di finanziamento per l’acquisto di terreni, di edifici, la costruzione,
 la ristrutturazione e l’ampliamento
 A. Contributi superiori ai 500’000.– franchi
 Domanda preliminare
-1Prima di procedere all’acquisto di terreni o edifici destinati alla realizzazione di
+1Prima di procedere all’acquisto di terreni o edifici destinati alla realizzazione di strutture
 Art. 16
-strutture sociosanitarie, o all’elaborazione di progetti per la costruzione, la ristrutturazione e
-l’ampliamento delle stesse, una domanda preliminare di finanziamento deve essere presentata al
-Dipartimento.
+sociosanitarie, o all’elaborazione di progetti per la costruzione, la ristrutturazione e l’ampliamento
+delle stesse, una domanda preliminare di finanziamento deve essere presentata al Dipartimento.
 2Tale domanda deve includere la documentazione seguente:
 a) la descrizione di massima del progetto;
 b) il numero di posti letto previsti e la tipologia degli stessi;
 c) il costo stimato;
 d) il piano di copertura finanziario.
-Progetto definitivo e documentazione
+
+2
+
+Cpv. modificato dal R 28.8.2019; in vigore dal 30.8.2019 - BU 2019, 309.
 3
 
 873.110
+Progetto definitivo e documentazione
 1Se la domanda preliminare di finanziamento viene accolta, una domanda definitiva di
 Art. 17
 finanziamento deve essere presentata al Dipartimento.
@@ -206,7 +210,6 @@ a) il progetto definitivo;
 b) la relazione tecnica;
 c) il preventivo dettagliato;
 d) il piano di finanziamento.
-
 Inizio lavori
 Art. 18
 L’inizio dei lavori è subordinato all’accoglimento della domanda definitiva di
@@ -248,15 +251,21 @@ Disposizioni finali
 Norma abrogativa
 Art. 23
 Il Regolamento della legge concernente il promovimento, il coordinamento e il
-sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973, del 8
-gennaio 2008, è abrogato.
+sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973, del 8 gennaio
+2008, è abrogato.
 Entrata in vigore
 Art. 24
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore.1
-Pubblicato nel BU 2012, 407.
-1
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra immediatamente in vigore.3
+
+3
 
 4
 
 Entrata in vigore: 31 agosto 2012 - BU 2012, 407.
+
+873.110
+
+Pubblicato nel BU 2012, 407.
+
+5
