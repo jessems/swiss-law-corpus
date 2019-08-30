@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190101-de-pdf-a.pdf"
+version: "2019-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190831/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190831-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Finanzmarktinfrastrukturen und
 das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung, FinfraV)
-vom 25. November 2015 (Stand am 1. Januar 2019)
+vom 25. November 2015 (Stand am 31. August 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Finanzmarktinfrastrukturgesetz vom 19. Juni 20151 (FinfraG),
@@ -72,8 +72,6 @@ b.
 
 Referenzwerten wie Währungen, Zinsen und Indizes.
 
-3 Nicht als Derivate gelten:
-
 AS 2015 5413
 1
 SR 958.1
@@ -83,6 +81,8 @@ SR 958.1
 958.11
 
 Finanzmarktinfrastrukturen
+
+3 Nicht als Derivate gelten:
 
 a.
 
@@ -144,13 +144,14 @@ Bewilligungsgesuch
 Finanzmarktinfrastruktur reicht der Eidgenössischen Finanzmarktaufsicht
 (FINMA) ein Bewilligungsgesuch ein. Dieses enthält alle Angaben, die zu seiner
 Beurteilung erforderlich sind, namentlich Angaben über:
-a.
 
 2
 
-den Geschäftsbereich (Art. 6);
-
 Finanzmarktinfrastrukturverordnung
+
+a.
+
+den Geschäftsbereich (Art. 6);
 
 b.
 
@@ -232,7 +233,6 @@ den. Ausgenommen sind allgemeine Weisungen und Entscheide im Rahmen der
 Konzernüberwachung, sofern die Finanzmarktinfrastruktur Teil einer Finanzgruppe
 bildet, die einer angemessenen konsolidierten Aufsicht durch eine ausländische
 Finanzmarktaufsichtsbehörde untersteht.
-
 3
 
 958.11
@@ -4016,7 +4016,7 @@ Finanzmarktinfrastrukturverordnung
 
 958.11
 
-31. August 2019 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
+30. September 2020 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
 Reduzierung von Risiken eingehen.42
 2 Das Eidgenössische Departement des Innern kann die Frist nach Absatz 1 erstre-
 
@@ -4034,8 +4034,8 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 42
 
-Fassung gemäss Ziff. I der V des EDI vom 26. Juli 2018, in Kraft seit 16. Aug. 2018
-(AS 2018 2995).
+Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2019, in Kraft seit 31. Aug. 2019
+(AS 2019 2577).
 
 57
 
