@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190101-fr-pdf-a.pdf"
+version: "2019-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190831-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les infrastructures des marchés financiers et
 le comportement sur le marché en matière de négociation
 de valeurs mobilières et de dérivés
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
-du 25 novembre 2015 (Etat le 1er janvier 2019)
+du 25 novembre 2015 (Etat le 31 août 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)1,
@@ -70,8 +70,7 @@ pas créées spécialement pour certaines contreparties.
 
 a.
 
-d’actifs comme les actions, les obligations, les matières premières et les
-métaux précieux;
+d’actifs comme les actions, les obligations, les matières premières et les métaux précieux;
 
 RO 2015 5413
 1
@@ -158,8 +157,7 @@ Demande d’autorisation
 
 1 L’infrastructure des marchés financiers dépose auprès de l’Autorité fédérale de
 
-surveillance des marchés financiers (FINMA) une demande d’autorisation qui contient toutes les informations nécessaires à son traitement. Celles-ci concernent
-notamment:
+surveillance des marchés financiers (FINMA) une demande d’autorisation qui contient toutes les informations nécessaires à son traitement. Celles-ci concernent notamment:
 a.
 
 le champ d’activité (art. 6);
@@ -494,8 +492,7 @@ d’autres participants;
 c.
 
 chez les dépositaires centraux:
-1. l’exploitation d’un organe dépositaire central ou d’un système de
-règlement des opérations sur valeurs mobilières,
+1. l’exploitation d’un organe dépositaire central ou d’un système de règlement des opérations sur valeurs mobilières,
 2. la comptabilisation initiale de valeurs mobilières sur un compte de
 titres,
 3. la réconciliation de portefeuilles;
@@ -607,8 +604,7 @@ permettre un contrôle fiable des accès;
 
 c.
 
-prévoir des mesures à même d’identifier les failles de sécurité et d’y
-répondre de manière adéquate.
+prévoir des mesures à même d’identifier les failles de sécurité et d’y répondre de manière adéquate.
 
 2 L’infrastructure des marchés financiers prend les mesures appropriées afin que les
 
@@ -720,9 +716,8 @@ les règles et procédures applicables en cas de défaillance d’un participant
 
 f.
 
-les règles et procédures requises pour détenir, enregistrer et transférer de
-façon distincte les garanties, les créances et les engagements de participants
-et de participants indirects;
+les règles et procédures requises pour détenir, enregistrer et transférer de façon distincte les garanties, les créances et les engagements de participants et
+de participants indirects;
 
 g.
 
@@ -785,8 +780,7 @@ amélioration et décentralisation structurelles:
 1. la structure juridique axée sur les unités d’affaires (business-aligned
 legal entities),
 2. la création d’unités de service juridiquement indépendantes,
-3. la suppression ou l’allégement des obligations d’assistance de fait,
-notamment par la création d’une structure de conduite indépendante,
+3. la suppression ou l’allégement des obligations d’assistance de fait, notamment par la création d’une structure de conduite indépendante,
 4. la réduction des asymétries géographiques ou bilancielles;
 
 b.
@@ -912,8 +906,7 @@ Transparence pré-négociation
 
 1 La plate-forme de négociation publie en continu, pendant les heures de négociation
 
-normales, les informations relatives à la transparence pré-négociation pour les
-actions qui sont communiquées par l’intermédiaire de ses systèmes de négociation.
+normales, les informations relatives à la transparence pré-négociation pour les actions qui sont communiquées par l’intermédiaire de ses systèmes de négociation.
 2 Doivent être rendus publics pour chaque action les cinq meilleurs cours acheteur et
 
 vendeur et le volume des ordres.
@@ -1032,7 +1025,7 @@ la Banque centrale européenne (BCE);
 
 c.
 
-les institutions d’un Etat qui sont chargées de gérer la dette publique ou qui
+les institutions d’un État qui sont chargées de gérer la dette publique ou qui
 y participent;
 RS 952.03
 
@@ -1339,8 +1332,7 @@ b.
 
 958.11
 
-qu’elles sont conclues par la succursale d’un négociant en valeurs
-mobilières suisses ou par un participant étranger admis, et
+qu’elles sont conclues par la succursale d’un négociant en valeurs mobilières suisses ou par un participant étranger admis, et
 que la succursale ou le participant étranger sont autorisés par l’autorité
 de surveillance étrangère compétente à pratiquer la négociation ou sont
 soumis à l’obligation de déclarer dans le pays concerné ou dans leur
@@ -1515,7 +1507,7 @@ communique à la FINMA un plan précisant comment elle entend atteindre à nouve
 6
 
 RS 952.03
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 2 de l’O du 11 mai 2016, en vigueur depuis le
 1er juil. 2016 (RO 2016 1725).
 
 21
@@ -1552,9 +1544,7 @@ des opérations de change;
 
 c.
 
-les limites non couvertes (lignes de crédit) fixées par contrat, ouvertes et
-utilisables sans nouvelle décision d’octroi de crédit, dans la monnaie de
-référence, auprès d’un établissement financier solvable;
+les limites non couvertes (lignes de crédit) fixées par contrat, ouvertes et utilisables sans nouvelle décision d’octroi de crédit, dans la monnaie de référence, auprès d’un établissement financier solvable;
 
 d.
 
@@ -1719,9 +1709,7 @@ des opérations de change;
 
 c.
 
-les limites non couvertes (lignes de crédit) fixées par contrat, ouvertes et
-utilisables sans nouvelle décision d’octroi de crédit, dans la monnaie de
-référence, auprès d’un établissement financier solvable;
+les limites non couvertes (lignes de crédit) fixées par contrat, ouvertes et utilisables sans nouvelle décision d’octroi de crédit, dans la monnaie de référence, auprès d’un établissement financier solvable;
 
 d.
 
@@ -1732,7 +1720,7 @@ e.
 
 les garanties au sens de l’art. 64 LIMF et les actifs qu’il est possible de convertir en temps opportun en avoirs en espèces dans la monnaie de référence
 RS 952.03
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 2 de l’O du 11 mai 2016, en vigueur depuis le
 1er juil. 2016 (RO 2016 1725).
 RS 952.03
 
@@ -2048,8 +2036,7 @@ Fonds propres
 (art. 82 LIMF)
 
 Les fonds propres des systèmes de paiement d’importance systémique doivent
-suffire à la mise en œuvre du plan visé à l’art. 72, mais au moins à couvrir les
-dépenses d’exploitation courantes pendant six mois.
+suffire à la mise en œuvre du plan visé à l’art. 72, mais au moins à couvrir les dépenses d’exploitation courantes pendant six mois.
 Art. 70
 
 Liquidités
@@ -2268,13 +2255,13 @@ le MES;
 
 e.
 
-les organismes d’un Etat chargés de la gestion de la dette publique ou qui y
+les organismes d’un État chargés de la gestion de la dette publique ou qui y
 participent;
 
 f.
 
 établissements financiers institués par un gouvernement central ou le gouvernement d’une collectivité territoriale subordonnée en vue d’accorder,
-sous mandat de l’Etat, des prêts bonifiés sur une base non concurrentielle et
+sous mandat de l’État, des prêts bonifiés sur une base non concurrentielle et
 non lucrative.
 
 2 Les opérations sur dérivés avec des banques centrales étrangères et avec les orga-
@@ -2407,8 +2394,7 @@ avec d’autres contreparties financières qui ne sont pas petites, ou
 
 c.
 
-au terme d’un délai de dix-huit mois pour toutes les autres opérations sur
-dérivés nouvellement conclues.
+au terme d’un délai de dix-huit mois pour toutes les autres opérations sur dérivés nouvellement conclues.
 
 Art. 86
 
@@ -2599,12 +2585,12 @@ Dans les opérations transfrontalières, la compensation par l’intermédiaire 
 contrepartie centrale n’est pas nécessaire pour autant que la contrepartie étrangère:
 a.
 
-ait son siège dans un Etat dont le droit a été reconnu comme équivalent par
+ait son siège dans un État dont le droit a été reconnu comme équivalent par
 la FINMA, et
 
 b.
 
-ne soit pas soumise à l’obligation de compenser selon le droit de cet Etat.
+ne soit pas soumise à l’obligation de compenser selon le droit de cet État.
 
 Art. 91
 
@@ -2770,7 +2756,7 @@ internes des risques.
 était disproportionné par rapport à la réduction du risque de contrepartie à en attendre.
 Art. 99
 
-Evaluation des opérations en cours
+Évaluation des opérations en cours
 (art. 109 LIMF)
 
 1 Les conditions de marché ne permettant pas d’évaluer une opération sur dérivés de
@@ -2888,12 +2874,11 @@ Infrastructures des marchés financiers
 
 des petites contreparties non financières participent à l’opération.
 
-2 Il est possible de renoncer à un échange de marges initiales lorsque celles-ci
+2 Il est possible de renoncer à un échange de marges initiales lorsque celles-ci de-
 
-devraient être fournies pour les composantes monétaires de dérivés sur devises dont
-le montant nominal et les intérêts libellés dans une monnaie sont échangés à un
-moment prédéfini et selon une méthode fixée à l’avance contre un montant nominal
-et des intérêts exprimés dans une autre monnaie.
+vraient être fournies pour les composantes monétaires de dérivés sur devises dont le
+montant nominal et les intérêts libellés dans une monnaie sont échangés à un moment prédéfini et selon une méthode fixée à l’avance contre un montant nominal et
+des intérêts exprimés dans une autre monnaie.
 3 Si l’une des contreparties d’une opération sur dérivés est un émetteur d’obligations
 
 garanties ou l’entité qui détient la propriété juridique d’un panier de couverture
@@ -3182,8 +3167,7 @@ Infrastructures des marchés financiers
 
 2.
 
-les fonds en valeurs mobilières investissent exclusivement dans des
-actifs au sens des let. a à g, ou des dérivés qui couvrent de tels actifs.
+les fonds en valeurs mobilières investissent exclusivement dans des actifs au sens des let. a à g, ou des dérivés qui couvrent de tels actifs.
 
 2 Sont réputées de haute qualité les garanties très liquides, dont la valeur reste stable
 
@@ -3249,7 +3233,7 @@ a.
 
 44
 
-ait son siège dans un Etat dont le droit a été reconnu comme équivalent par
+ait son siège dans un État dont le droit a été reconnu comme équivalent par
 la FINMA, et
 Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
 (RO 2017 3715).
@@ -3262,7 +3246,7 @@ b.
 
 958.11
 
-ne soit pas tenue d’échanger des garanties en vertu du droit de cet Etat.
+ne soit pas tenue d’échanger des garanties en vertu du droit de cet État.
 
 2bis La contrepartie suisse peut renoncer à fournir des marges initiales et variables à
 
@@ -3377,12 +3361,12 @@ système organisé de négociation n’est pas nécessaire pour autant que la co
 étrangère:
 a.
 
-ait son siège dans un Etat dont le droit a été reconnu comme équivalent par
+ait son siège dans un État dont le droit a été reconnu comme équivalent par
 la FINMA;
 
 b.
 
-ne soit pas tenue de négocier en vertu du droit de cet Etat.
+ne soit pas tenue de négocier en vertu du droit de cet État.
 
 Art. 112
 
@@ -3510,7 +3494,7 @@ L’art. 115 est applicable aux offres publiques d’acquisition en ce qui conce
 cotation principale.
 Art. 117
 
-Emoluments pour l’examen de l’offre
+Émoluments pour l’examen de l’offre
 (art. 126, al. 5, LIMF)
 
 1 Lors de la soumission de l’offre à la commission, chaque offrant paie un émolu-
@@ -3554,7 +3538,7 @@ qualifié cause une charge supplémentaire à la commission, celle-ci peut mettr
 montant payé par l’offrant.
 Art. 118
 
-Emoluments pour d’autres décisions
+Émoluments pour d’autres décisions
 (art. 126, al. 5, LIMF)
 
 1 La commission prélève également un émolument lorsqu’elle statue sur d’autres
@@ -3674,9 +3658,8 @@ fixings d’ouverture et de clôture;
 
 f.
 
-si les ventes de titres de participation propres pendant le programme de
-rachat sont exécutées uniquement pour répondre aux plans de participation
-des collaborateurs ou remplissent les conditions suivantes:
+si les ventes de titres de participation propres pendant le programme de rachat sont exécutées uniquement pour répondre aux plans de participation des
+collaborateurs ou remplissent les conditions suivantes:
 1. elles sont annoncées à la bourse le jour de bourse suivant leur exécution,
 2. elles sont publiées par l’émetteur au plus tard le cinquième jour de
 bourse suivant leur exécution, et
@@ -3764,13 +3747,13 @@ c.
 lorsque les derniers comptes consolidés publiés ont été arrêtés à une date qui
 remonte à plus de neuf mois.
 
-2 Est réservé le rachat au prix du marché par:
-
 51
 
 958.11
 
 Infrastructures des marchés financiers
+
+2 Est réservé le rachat au prix du marché par:
 
 a.
 
@@ -3871,8 +3854,7 @@ la décision n’ait pas été prise sur la base d’une information d’initié
 
 b.
 
-les opérations sur valeurs mobilières réalisées dans le cadre de tâches
-publiques et non à des fins de placement par:
+les opérations sur valeurs mobilières réalisées dans le cadre de tâches publiques et non à des fins de placement par:
 1. la Confédération, les cantons ou les communes,
 2. la BNS,
 3. la BRI, et
@@ -3894,7 +3876,7 @@ la BCE;
 
 c.
 
-les services d’un Etat chargés de la gestion de la dette publique ou qui y sont
+les services d’un État chargés de la gestion de la dette publique ou qui y sont
 associés;
 
 d.
@@ -4020,7 +4002,7 @@ Art. 131
 
 Obligations de réduire les risques
 
-1 A compter de l’entrée en vigueur de la présente ordonnance, les obligations de
+1 À compter de l’entrée en vigueur de la présente ordonnance, les obligations de
 
 confirmation à temps, de rapprochement de portefeuilles, de règlement des différends et de compression de portefeuille visées à l’art. 108, let. a à d, LIMF, sont
 applicables:
@@ -4035,7 +4017,7 @@ b.
 après dix-huit mois pour toutes les autres opérations sur dérivés en cours à
 ce moment-là.
 
-2 A compter de l’entrée en vigueur de la présente ordonnance, l’obligation d’évaluer
+2 À compter de l’entrée en vigueur de la présente ordonnance, l’obligation d’évaluer
 
 les opérations sur dérivés en cours énoncée à l’art. 109 LIMF est applicable après
 douze mois pour les opérations sur dérivés en cours à ce moment-là.
@@ -4122,7 +4104,8 @@ Institutions de prévoyance et fondations de placement
 1 En ce qui concerne les institutions de prévoyance et les fondations de placement au
 
 sens des art. 48 à 60a de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité41, l’obligation de compenser énoncée à
-l’art. 97 LIMF n’est pas applicable, jusqu’au 31 août 2019, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.42
+l’art. 97 LIMF n’est pas applicable, jusqu’au 30 septembre 2020, aux opérations sur
+dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.42
 2 Le Département fédéral de l’intérieur peut prolonger le délai fixé à l’al. 1 pour
 
 tenir compte des normes internationales reconnues et de l’évolution du droit étranger.
@@ -4147,8 +4130,8 @@ Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 
 Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
 (RO 2017 3715).
 RS 831.40
-Nouvelle teneur selon le ch. I de l’O du DFI du 26 juil. 2018, en vigueur depuis le
-16 août 2018 (RO 2018 2995).
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 juin 2019, en vigueur depuis le
+31 août 2019 (RO 2019 2577).
 
 O sur l’infrastructure des marchés financiers
 
@@ -4663,7 +4646,7 @@ ISIN selon la norme ISO 6166:2013
 L’ordre des valeurs autorisées correspond à la valeur à attendre en foncSi l’ISIN n’est pas disponible: code pays
 tion de sa disponibilité.
 selon la norme ISO 3166:2013 si
-l’émetteur de l’actif sous-jacent est un Etat
+l’émetteur de l’actif sous-jacent est un État
 Si l’ISIN et le code pays ne sont pas
 disponibles: UPI selon les normes internationales reconnues
 Si l’ISIN, le code pays et l’UPI ne sont pas
@@ -4727,7 +4710,7 @@ N
 B = acheteuse
 S = vendeuse
 
-A déterminer selon les normes
+À déterminer selon les normes
 internationales reconnues
 
 18 Réduction chiffrée des
@@ -4877,7 +4860,7 @@ R
 
 N
 
-Monnaie selon la norme ISO 4217:2008 ou A indiquer obligatoirement si la
+Monnaie selon la norme ISO 4217:2008 ou À indiquer obligatoirement si la
 d’autres normes internationales reconnues valeur nominale 2 a été déclarée
 Pour les dérivés sur taux d’intérêt, il
 s’agit de la valeur nominale du
@@ -4893,7 +4876,7 @@ R
 
 N
 
-Monnaie selon la norme ISO 4217:2008 ou A indiquer obligatoirement si le
+Monnaie selon la norme ISO 4217:2008 ou À indiquer obligatoirement si le
 d’autres normes internationales reconnues contrat est réglé en espèces
 
 958.11
@@ -5043,7 +5026,7 @@ F
 35 Valeur de marché du
 contrat
 
-Evaluation du contrat au prix
+Évaluation du contrat au prix
 du marché ou par rapport à un
 modèle de valorisation
 
@@ -5097,7 +5080,7 @@ F
 
 O
 
-Monnaie selon la norme ISO 4217:2008 ou A indiquer obligatoirement s’il s’agit
+Monnaie selon la norme ISO 4217:2008 ou À indiquer obligatoirement s’il s’agit
 d’autres normes internationales reconnues d’une déclaration d’évaluation
 
 Date de la dernière évaluation
@@ -5114,10 +5097,10 @@ O
 Format de date selon la norme
 ISO 8601:2004
 
-A indiquer obligatoirement s’il s’agit
+À indiquer obligatoirement s’il s’agit
 d’une déclaration d’évaluation
 
-A indiquer obligatoirement s’il s’agit
+À indiquer obligatoirement s’il s’agit
 d’une déclaration d’évaluation
 
 958.11
@@ -5168,7 +5151,7 @@ O
 Format d’heure selon la norme
 ISO 8601:2004
 
-A indiquer obligatoirement s’il s’agit
+À indiquer obligatoirement s’il s’agit
 d’une déclaration d’évaluation
 L’indication peut se faire soit en
 temps mondial coordonné (UTC) soit
@@ -5185,7 +5168,7 @@ M = prix du marché
 O = prix par rapport à un modèle de
 valorisation
 
-A indiquer obligatoirement s’il s’agit
+À indiquer obligatoirement s’il s’agit
 d’une déclaration d’évaluation
 
 O
@@ -5354,7 +5337,7 @@ F
 N
 
 Legal Entity Identifier (LEI) valable
-A indiquer obligatoirement s’il s’agit
+À indiquer obligatoirement s’il s’agit
 composé de 20 caractères
 d’une transaction compensée de
 Si le LEI n’est pas disponible: BIC selon la manière centralisée
@@ -5407,7 +5390,7 @@ N
 F = taux fixe
 L = taux variable
 
-A indiquer obligatoirement s’il s’agit
+À indiquer obligatoirement s’il s’agit
 d’une transaction compensée de
 manière centralisée
 
@@ -5446,8 +5429,7 @@ R
 Indication du taux d’intérêt
 fixe applicable au volet 2 ou
 du taux d’intérêt de référence
-utilisé pour la fixation périodique du taux d’intérêt
-variable, si applicable
+utilisé pour la fixation périodique du taux d’intérêt variable, si applicable
 
 R
 
@@ -5754,7 +5736,7 @@ Valeurs autorisées
 
 N
 
-Energie
+Énergie
 
 62 Lieu ou zone de livraison
 
@@ -6149,7 +6131,7 @@ O
 N = La transaction est déclarée pour la
 première fois
 
-A utiliser pour la première déclaration d’une transaction ou d’une
+À utiliser pour la première déclaration d’une transaction ou d’une
 position si le type de déclaration «X»
 n’est pas applicable.
 Une opération sur dérivés de gré à
@@ -6254,7 +6236,7 @@ Par exemple, la double déclaration de
 la même transaction avec des «ID de
 conclusion de transaction» différents.
 
-C = Echéance ou résiliation anticipées du
+C = Échéance ou résiliation anticipées du
 contrat
 
 Une échéance définie à l’avance n’est
@@ -6536,8 +6518,7 @@ indiquées pour chaque catégorie de titres.
 1.2
 
 La délimitation entre les catégories de titres doit tenir compte de la nature de
-l’émetteur, de sa notation, de l’échéance résiduelle et de la duration modifiée. Les estimations de volatilité doivent être représentatives des titres
-effectivement contenus dans cette catégorie.
+l’émetteur, de sa notation, de l’échéance résiduelle et de la duration modifiée. Les estimations de volatilité doivent être représentatives des titres effectivement contenus dans cette catégorie.
 
 1.3
 
