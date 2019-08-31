@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "150.100"
 title: "Legge sull’esercizio dei diritti politici"
 lang: "it"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/117786/it"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/117789/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21400"
 format: "pdf"
 ---
@@ -13,1810 +13,1534 @@ format: "pdf"
 
 Legge
 sull’esercizio dei diritti politici
-(LEDP)1
-(del 7 ottobre 1998)
+(LEDP)
+(del 19 novembre 2018)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 26 maggio 1998 no. 4754 del Consiglio di Stato,
+–
+–
+–
+
+visto il messaggio 20 aprile 2016 n. 7185 del Consiglio di Stato;
+visto il rapporto 20 settembre 2018 n. 7185R della Commissione speciale Costituzione e diritti
+politici;
+visto il rapporto aggiuntivo 13 novembre 2018 n. 7185RA della Commissione di redazione,
 decreta:
 TITOLO I
 Campo di applicazione
+
 Campo di applicazione; definizione
-1La presente legge si applica alle votazioni ed alle elezioni popolari cantonali e
+1La presente legge si applica alle votazioni e alle elezioni popolari cantonali e comunali,
 Art. 1
-comunali, all’esercizio del diritto di iniziativa e di referendum in materia cantonale nonché alla
-domanda di revoca del Consiglio di Stato.
-2Essa si applica alle votazioni federali e all’elezione del Consiglio nazionale, come pure
-all’esercizio del diritto di iniziativa e di referendum in materia federale, riservate le disposizioni
-della legislazione federale.
-3E’ votazione o elezione cantonale ai sensi della legge quella che ha luogo nell’intero Cantone o
-nel Circolo.
+all’esercizio del diritto di iniziativa e di referendum in materia cantonale nonché alla domanda di
+revoca del Consiglio di Stato e del Municipio.
+2Essa si applica alle votazioni popolari federali, all’elezione del Consiglio nazionale e all’esercizio
+del diritto di iniziativa e di referendum in materia federale, riservate le disposizioni della legislazione
+federale.
+3È votazione o elezione cantonale ai sensi della legge quella che ha luogo nell’intero Cantone o nel
+Circolo.
+4La presente legge si applica anche alle votazioni consultive, riservate le leggi speciali.
 TITOLO II
 Diritti politici
-Diritto di voto; condizioni:
+Diritto di voto
 a) in materia comunale
 Art. 2
 Ha diritto di voto in materia comunale:
 a) ogni cittadino svizzero di diciotto anni compiuti, domiciliato da tre mesi in un Comune del
 Cantone;
-b) ogni cittadino ticinese all’estero di diciotto anni compiuti.
+b) ogni cittadino ticinese all’estero di diciotto anni compiuti il cui Comune di voto ai sensi della
+legislazione federale è nel Cantone.
 b) in materia cantonale
 Art. 3
 Ha diritto di voto in materia cantonale:
-a) ogni cittadino svizzero di diciotto anni compiuti domiciliato da cinque giorni in un Comune del
+a) ogni cittadino svizzero di diciotto anni compiuti, domiciliato da cinque giorni in un Comune del
 Cantone;
-b) ogni cittadino ticinese all’estero di diciotto anni compiuti.
+b) ogni cittadino ticinese all’estero di diciotto anni compiuti il cui Comune di voto ai sensi della
+legislazione federale è nel Cantone.
 c) in materia federale
 Art. 4
 Ha diritto di voto in materia federale:
-a) ogni cittadino svizzero di diciotto anni compiuti con domicilio politico in un Comune del
-Cantone, che sia in possesso dei diritti politici e non li eserciti in nessun altro Cantone;
-b) ogni cittadino svizzero all’estero secondo le norme della legislazione federale.
-Cambiamento di domicilio
-1Nel caso di cambiamento di domicilio, i tre mesi, rispettivamente i cinque giorni, per
+a) ogni cittadino svizzero di diciotto anni compiuti con domicilio politico in un Comune del Cantone,
+che sia in possesso dei diritti politici e non li eserciti in nessun altro Cantone;
+b) ogni cittadino svizzero all’estero di diciotto anni compiuti il cui Comune di voto ai sensi della
+legislazione federale è nel Cantone.
+Catalogo elettorale
+a) principio
+1Il Municipio tiene il catalogo elettorale degli aventi diritto di voto in materia federale,
 Art. 5
-l’acquisto del diritto di voto in materia comunale e cantonale decorrono dal giorno in cui il cittadino
-si annuncia al Municipio del Comune ove intende domiciliarsi sottoscrivendo la notifica di arrivo.
-2Il cittadino che cambia domicilio nel Cantone, durante i tre mesi necessari per l’acquisto del diritto
-di voto in materia comunale, rispettivamente durante i cinque giorni necessari per l’acquisto del
-diritto di voto in materia cantonale, esercita tale diritto nel Comune del precedente domicilio.
-
-1
-
-Titolo modificato dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483.
+cantonale e comunale.
+2Il catalogo elettorale è tenuto in forma elettronica ed è costantemente aggiornato fino al quinto
+giorno prima di ogni votazione o elezione.
 1
 
 150.100
+3Gli aventi diritto di voto nel Comune hanno diritto di consultare il catalogo elettorale.
+4Il regolamento disciplina la forma, il contenuto, i modi di consultazione e la conservazione del
 
-Catalogo elettorale
-a) principio
+catalogo elettorale.
+b) iscrizione e radiazione
 1L’avente diritto di voto è iscritto nel catalogo elettorale del Comune di domicilio.
 Art. 6
-2Nessun cittadino può essere radiato dal catalogo elettorale di un Comune se non risulta prima
-iscritto in quello di un altro.
-3Il catalogo è pubblico. Il regolamento ne disciplina la forma, il contenuto e i modi di consultazione.
-b) pubblicazione
-Art. 72
-I municipi, riservata facoltà di delega decisionale ai servizi dell’amministrazione
-comunale ai sensi della legge organica comunale, pubblicano annualmente durante tutto il mese
-di gennaio e negli orari di apertura della cancelleria comunale il catalogo elettorale aggiornato al
-31 dicembre. Vi sono iscritti d’ufficio i cittadini aventi diritto di voto in materia federale, cantonale e
-comunale e quelli che acquistano tale diritto nell’anno per il quale il catalogo è allestito.
-c) aggiornamento
-1Il catalogo deve essere costantemente aggiornato fino al quinto giorno prima di ogni
-Art. 83
-votazione o elezione.
-2Il municipio, riservata facoltà di delega decisionale ai servizi dell’amministrazione comunale ai
-sensi della legge organica comunale, pubblica ogni variazione mediante avviso all’albo comunale
-per quindici giorni consecutivi con l’indicazione dei mezzi e dei termini di ricorso di cui agli art. 161
-e 162.
-3Dell’iscrizione e della radiazione viene data inoltre comunicazione scritta al cittadino interessato.
-d) Svizzeri all’estero
-Art. 8a4 1I Comuni tengono il catalogo elettorale degli Svizzeri all’estero in forma elettronica.
-2Il Consiglio di Stato emana le disposizioni esecutive.
+2Il cittadino svizzero all’estero è iscritto nel Comune di voto determinato secondo la legislazione
+federale.
+3Nessun cittadino può essere radiato dal catalogo elettorale di un Comune se non risulta iscritto in
+quello di un altro.
+4Dell’iscrizione e della radiazione viene data comunicazione scritta al cittadino interessato.
+c) cambiamento di domicilio
+1Nel caso di cambiamento di domicilio, il termine di attesa per l’acquisto del diritto di voto
+Art. 7
+in materia comunale e cantonale decorre dal giorno in cui il cittadino si annuncia al Municipio del
+Comune dove intende domiciliarsi sottoscrivendo la notifica di arrivo.
+2Il cittadino che cambia domicilio nel Cantone, durante il termine di attesa esercita il diritto di voto
+nel Comune del precedente domicilio.
+d) pubblicazione
+Art. 8
+Il Municipio, riservata la delega ai servizi dell’amministrazione comunale, pubblica:
+a) il catalogo elettorale aggiornato al 31 dicembre ogni anno durante tutto il mese di gennaio, negli
+orari di apertura della cancelleria comunale, con avviso all’albo comunale; la pubblicazione
+include i cittadini che acquisiscono il diritto di voto nell’anno per il quale il catalogo è allestito;
+b) ogni variazione del catalogo elettorale per un periodo di quindici giorni all’albo comunale.
 Diritto di eleggibilità
 a) elezioni cantonali
-1Nelle elezioni popolari cantonali è eleggibile ogni cittadino svizzero di diciotto anni
+1Nelle elezioni cantonali è eleggibile ogni cittadino svizzero di diciotto anni compiuti; sono
 Art. 9
-compiuti.
-2L’eletto non domiciliato in un Comune del Cantone deve prendervi domicilio entro tre mesi dal
-giorno della proclamazione degli eletti.
+riservate le norme sull’ineleggibilità e sull’esclusione dai diritti politici.
+2L’eletto non domiciliato in un Comune del Cantone deve prendervi domicilio entro tre mesi dalla
+pubblicazione dei risultati.
 3Il mancato rispetto del termine comporta la decadenza dalla carica.
 b) elezioni comunali
 Art. 10
-Nelle elezioni popolari comunali è eleggibile ogni cittadino svizzero di diciotto anni
-compiuti domiciliato da tre mesi nel Comune.
-c) ineleggibilità
-Art. 10a5 1È ineleggibile il cittadino condannato alla pena detentiva o alla pena pecuniaria per
+Nelle elezioni comunali è eleggibile ogni cittadino svizzero di diciotto anni compiuti
+domiciliato da tre mesi nel Comune; sono riservate le norme sull’ineleggibilità e sull’esclusione dai
+diritti politici.
+Ineleggibilità
+1È ineleggibile il cittadino condannato alla pena detentiva o alla pena pecuniaria per
+Art. 11
 crimini o delitti contrari alla dignità della carica; la disposizione non si applica all’elezione del
 Consiglio comunale.
-2Per l’accertamento dell’ineleggibilità fanno stato le condanne che figurano nell’estratto del
+2Per l’accertamento dell’ineleggibilità sono determinanti le condanne che figurano nell’estratto del
 casellario giudiziale ai sensi dell’articolo 371 del Codice penale svizzero.
-3Il Consiglio di Stato o, nelle elezioni comunali, il Municipio decide sull’ineleggibilità al momento
-del deposito delle candidature.
-4Contro la decisione sull’ineleggibilità è dato ricorso al Tribunale cantonale amministrativo entro il
-termine di tre giorni.
+3Il Consiglio di Stato o, nelle elezioni comunali, il Municipio decide sull’ineleggibilità.
 Esclusione dai diritti politici
-a) principio
-Art. 11
-E’ escluso dai diritti politici l’interdetto per infermità o debolezza mentali e incapace di
-discernimento.
-
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 639.
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 639.
-4 Art. introdotto dalla L 20.4.2009; in vigore dal 1.7.2009 - BU 2010, 383.
-5 Art. introdotto dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 50.
-2
-3
-
+Art. 12
+Sono escluse dai diritti politici le persone che a causa di durevole incapacità di
+discernimento sono sottoposte a curatela generale o sono rappresentate da una persona che hanno
+designato con mandato precauzionale.
+TITOLO III
+Esercizio del diritto di voto
+Capitolo primo
+Luogo di voto
+Principio
+1Il cittadino esercita il diritto di voto nel Comune di domicilio o, nel caso di cittadino
+Art. 13
+svizzero all’estero, nel Comune di voto definito dalla legislazione federale, riservate le eccezioni
+stabilite dalla legge.
 2
 
 150.100
+2Il Municipio attribuisce l’avente diritto di voto a un ufficio elettorale; esso può consentire l’esercizio
+del diritto di voto in un altro ufficio elettorale, purché, nel caso siano istituiti circondari elettorali, il
+voto sia computato nel circondario elettorale cui è attribuito l’avente diritto di voto.
 
-b) accertamento della capacità di discernimento
-Art. 12
-L’accertamento della capacità di discernimento avviene d’ufficio:
-a) in caso di interdetto collocato in una Unità terapeutica riabilitativa (UTR), dall’équipe
-interdisciplinare;
-b) in caso di interdetto non collocato in una UTR, dal direttore del settore ai sensi della legge
-sull’assistenza sociopsichiatrica, sentita, se necessario, la delegazione tutoria competente.
-c) ricorso
-Art. 13
-Contro la decisione, di cui all’art. 12, è dato ricorso, entro cinque giorni, alla
-Commissione giuridica prevista dalla legge sull’assistenza sociopsichiatrica.
-d) notifica
-Art. 14
-Le decisioni cresciute in giudicato sono immediatamente notificate al Comune di
-domicilio dell’interessato.
-TITOLO III
-Esercizio del diritto di voto
-Capitolo I
-Luogo
-Principio
-Art. 15
-
-Il cittadino esercita il diritto di voto nel Comune di domicilio.
-
-Ticinesi all’estero
-Art. 16
-Il cittadino ticinese all’estero esercita il diritto di voto nel Comune di attinenza, a meno
-che abbia fatto richiesta di iscrizione nel catalogo elettorale del suo ultimo domicilio o del Comune
-della famiglia al momento della notifica di partenza all’estero.
-Eccezione: voto nel Comune di residenza
-Art. 17
-In caso di votazioni e di elezioni cantonali a circondario unico o di votazioni o di elezioni
-federali, l’elettore ha facoltà di esercitare il diritto di voto nel Comune dove giustifica di risiedere,
-purché ne faccia domanda al Municipio del Comune di residenza entro le ore 18.00 del martedì
-antecedente la votazione presentando l’attestazione di capacità elettorale rilasciata dal Comune di
-domicilio.
-Capitolo II
+Capitolo secondo
 Convocazione delle assemblee
 Convocazione per le votazioni o le elezioni
 a) cantonali e federali
-1Il Consiglio di Stato convoca le assemblee dei Comuni mediante decreto pubblicato
-Art. 18
-nel Foglio ufficiale:
-a) per le votazioni al più tardi trenta giorni prima del giorno della votazione;
-b) per le elezioni al più tardi sessanta giorni prima del giorno dell’elezione.
-2Il decreto indica lo scopo della convocazione, la data, l’ora, il luogo delle operazioni di voto e, in
-caso di elezione, il numero dei candidati da eleggere e il termine di presentazione delle proposte
-di candidati.
-3Nei mesi di luglio e di agosto non possono aver luogo elezioni o votazioni in materia cantonale.
-4Il Consiglio di Stato fissa la data di convocazione delle assemblee coordinandola con altre
-votazioni o elezioni.6
+1Il Consiglio di Stato convoca le assemblee dei Comuni mediante decreto pubblicato nel
+Art. 14
+Foglio ufficiale:
+a) per le votazioni, al più tardi trenta giorni prima del giorno della votazione;
+b) per le elezioni, al più tardi sessanta giorni prima del giorno dell’elezione.
+2Il decreto indica lo scopo della convocazione e la data delle operazioni di voto e, in caso di elezione,
+il numero dei candidati da eleggere e il termine di presentazione delle proposte di candidati e la
+documentazione da depositare.
+3Il Municipio pubblica all’albo comunale almeno trenta giorni prima del giorno della votazione o
+dell’elezione la data, l’ora e il luogo delle operazioni di voto.
+4Nei mesi di luglio e di agosto non possono avere luogo elezioni o votazioni in materia cantonale.
+5Il Consiglio di Stato fissa la data di convocazione delle assemblee coordinandola con altre votazioni
+o elezioni; di regola alle elezioni non vengono abbinate votazioni.
 b) comunali
-1Il Municipio convoca l’assemblea mediante risoluzione da pubblicare all’albo:
-Art. 19
-a) per le votazioni al più tardi trenta giorni prima del giorno della votazione;
-b) per le elezioni al più tardi sessanta giorni prima del giorno dell’elezione.
+1Il Municipio convoca l’assemblea mediante risoluzione da pubblicare all’albo comunale:
+Art. 15
+a) per le votazioni, al più tardi trenta giorni prima del giorno della votazione;
+b) per le elezioni, al più tardi sessanta giorni prima del giorno dell’elezione.
 2La risoluzione indica lo scopo della convocazione, la data, l’ora, il luogo delle operazioni di voto e,
-in caso di elezione, il numero dei candidati da eleggere e il termine di presentazione delle
-proposte di candidati.
-3Nei mesi di luglio e di agosto non possono aver luogo elezioni o votazioni in materia comunale.
-6
+in caso di elezione, il numero dei candidati da eleggere, il termine di presentazione delle proposte
+di candidati e la documentazione da depositare.
+3Nei mesi di luglio e di agosto non possono avere luogo elezioni o votazioni in materia comunale.
+4Il Municipio fissa la data di convocazione dell’assemblea coordinandola con altre votazioni o
+elezioni; di regola alle elezioni non vengono abbinate votazioni.
+Capitolo terzo
+Locali di voto
+Edifici e locali di voto
+1Le operazioni di voto e di spoglio si svolgono nella sede del Municipio o in altri edifici
+Art. 16
+pubblici designati dal Municipio.
+2Ogni ufficio elettorale deve disporre di almeno una cabina e di un’urna di voto.
+Capitolo quarto
+Materiale di voto
+Preparazione
+1L’autorità competente per la votazione o l’elezione prepara il materiale di voto e se ne
+Art. 17
+assume i costi, riservato il capoverso 2.
+2Il materiale di voto messo a disposizione dal Cantone è pagato da questo; le spese di invio sono
+assunte dal Comune.
+3Nelle votazioni, il materiale di voto comprende le schede e i testi posti in votazione con le
+spiegazioni, le quali devono essere redatte in modo succinto e oggettivo.
+4Nelle elezioni, il materiale di voto comprende le schede e le istruzioni sulle modalità di voto.
+5Il Consiglio di Stato e il Municipio custodiscono il materiale di voto in modo sicuro.
+6Il Consiglio di Stato può emanare ulteriori prescrizioni sul materiale di voto e sulla sua custodia.
+Invio
+1La cancelleria comunale invia al domicilio di ogni avente diritto di voto il materiale di
+Art. 18
+voto in modo che questo lo riceva al minimo tre e al massimo quattro settimane prima del giorno
+della votazione o dell’elezione.
+2Nel caso di elezione del Sindaco o di turno di ballottaggio, il termine minimo del capoverso 1 è
+ridotto a dieci giorni.
 
-Cpv. introdotto dalla L 23.2.2010; in vigore dal 1.7.2010 - BU 2010, 153.
 3
 
 150.100
-4Il Municipio fissa la data di convocazione dell’assemblea coordinandola con altre votazioni o
 
-elezioni.7
-Capitolo III
-Uffici elettorali - locali di voto
-Competenze
-1L’ufficio elettorale presiede alle operazioni di voto e di spoglio nel Comune, assicura la
+Capitolo quinto
+Operazioni di voto
+Giorni e orari di voto
+1Le operazioni di voto hanno luogo la domenica dalle ore 10.00 a mezzogiorno; gli uffici
+Art. 19
+elettorali possono essere aperti a partire dal giovedì precedente.
+2Il Municipio stabilisce i giorni e gli orari di voto.
+3Il Consiglio di Stato può fissare degli orari minimi di apertura degli uffici elettorali.
+Accesso ai locali di voto
+1Durante le operazioni di voto, l’accesso ai locali di voto è consentito solo agli aventi
 Art. 20
-regolarità delle operazioni elettorali, decide sulle questioni che gli vengono sottoposte dai delegati,
-si pronuncia sulla validità delle schede, esegue la ricapitolazione e la proclamazione dei risultati.
-2Ogni ufficio elettorale comunale deve tenere il verbale delle operazioni di voto e di spoglio e
-allestire l’elenco dei votanti.
-3Sono riservati i casi in cui parte delle funzioni è attribuita agli uffici cantonali di spoglio.
-4L’ufficio elettorale può chiedere, per il mantenimento dell’ordine, l’assistenza degli uscieri e degli
-agenti comunali e se necessario della polizia cantonale.
-Composizione e funzionamento
-1L’ufficio elettorale si compone di un presidente e di due membri designati dal
+diritto di voto per il tempo necessario per esercitare il loro diritto, ai membri degli uffici elettorali, ai
+loro ausiliari e ai delegati.
+2Nei locali di voto e negli accessi ad essi è vietata qualsiasi attività di propaganda.
+Capitolo sesto
+Esercizio del voto
+Voto di persona all’ufficio elettorale
+1L’avente diritto di voto, prima di deporre di persona la scheda nell’urna, presentandosi
 Art. 21
-Municipio avuto riguardo della rappresentanza dei gruppi politici.
-2Il Municipio designa inoltre i supplenti dell’ufficio elettorale.
-3La carica di membro e di supplente è obbligatoria.
-4Il regolamento disciplina il funzionamento dell’ufficio elettorale.
-Numero; ufficio principale
-1Il Municipio fissa, mediante risoluzione da pubblicare all’albo, il numero degli uffici
+all’ufficio elettorale, dichiara e, se necessario, documenta la propria identità e consegna la carta di
+legittimazione.
+2L’ufficio elettorale provvede affinché vi sia a disposizione sufficiente materiale di voto e affinché
+l’elettore possa compilare la scheda in una cabina.
+Voto accompagnato
 Art. 22
-elettorali, tenendo conto delle frazioni, dei quartieri o dei circondari e ne stabilisce la giurisdizione
-in base al numero degli iscritti in catalogo.
-2Nelle elezioni con spoglio cantonale il numero degli uffici elettorali è stabilito dal Consiglio di
-Stato.
-3Il cittadino esercita il diritto di voto presso l’ufficio elettorale della sua giurisdizione.
-4Nei Comuni aventi più uffici, il Municipio designa l’ufficio elettorale principale cui incombe di
-stabilire il risultato complessivo del Comune e di modificare eventuali manifesti errori di conteggio
-dei voti, rifacendo, ove fosse necessario, lo spoglio delle schede.
-Delegati
-1In caso di elezioni, i gruppi che hanno depositato una lista hanno diritto di essere
+L’avente diritto di voto che per evidente incapacità fisica non è in grado di esprimere il
+voto da solo può essere autorizzato dall’ufficio elettorale a farsi accompagnare in cabina.
+Voto per corrispondenza
+1Il voto per corrispondenza è esercitato mediante l’invio alla cancelleria comunale delle
 Art. 23
-rappresentati presso gli uffici elettorali.
-2Pari diritto è conferito in caso di votazioni ai gruppi politici ed ai comitati di sostegno costituitisi
-per l’occasione.
-3I delegati hanno diritto di rilevare eventuali irregolarità e di chiedere rimedio all’ufficio elettorale.
-Le osservazioni ed i reclami dei delegati sono registrati a verbale.
-Edifici e locali di voto
-1Le operazioni di voto e di spoglio di ogni votazione ed elezione si svolgono alla sede
+schede votate, riposte nelle apposite buste, e della carta di legittimazione compilata e firmata.
+2Il voto per corrispondenza può essere esercitato anche consegnando la busta alla cancelleria
+comunale o, laddove il Comune la prevede, deponendola nella cassetta delle lettere comunale.
+Voto elettronico
+1Il Consiglio di Stato può, con l’autorizzazione del Consiglio federale e d’intesa con i
 Art. 24
-del Municipio o in altro edificio pubblico designato dal Municipio.
-2Ogni ufficio elettorale deve disporre di almeno una cabina e di un’urna di voto.
-Capitolo IV
-Materiale di voto
-Preparazione del materiale di voto8
-Art. 259 1L’autorità competente per la votazione o l’elezione prepara il materiale di voto e se ne
-assume i costi.
-2Nelle votazioni, il materiale di voto comprende le schede e i testi posti in votazione con le
-spiegazioni, le quali devono essere redatte in modo succinto e oggettivo.
-3Nelle elezioni, il materiale di voto comprende le schede e le istruzioni sulle modalità di voto.
-4Il Consiglio di Stato può emanare ulteriori prescrizioni sul materiale di voto.
-Cpv. introdotto dalla L 23.2.2010; in vigore dal 1.7.2010 - BU 2010, 153.
-Nota marginale modificata dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483.
-9 Art. modificato dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483.
-7
-8
+Comuni interessati, ammettere la sperimentazione del voto elettronico, limitandola sotto il profilo
+territoriale, temporale e materiale.
+2Il voto elettronico è ammesso se sono prese tutte le misure efficaci e adeguate volte a garantire
+che:
+a) possano partecipare allo scrutinio soltanto gli aventi diritto di voto (controllo della legittimazione
+al voto);
+b) ciascun avente diritto di voto disponga di un solo voto e possa votare soltanto una volta (unicità
+del voto);
+c) terzi non possano intercettare, modificare o deviare in modo sistematico ed efficace voti
+espressi per via elettronica (garanzia dell’espressione fedele e sicura della volontà popolare);
+d) terzi non possano venire a conoscenza del contenuto di voti espressi per via elettronica
+(segreto del voto);
+e) possa essere escluso qualsiasi abuso sistematico (scrutinio conforme alle norme).
+3Le disposizioni emanate dalla Confederazione in materia di voto elettronico si applicano per
+analogia anche alle votazioni e elezioni del diritto cantonale.
+4Il Consiglio di Stato emana le norme di applicazione. Esso può derogare alle disposizioni della
+presente legge laddove necessario per tenere conto delle particolarità del voto elettronico e delle
+disposizioni federali.
+Capitolo settimo
+Espressione del voto
 
 4
 
 150.100
-
-Invio del materiale di voto10
-Art. 2611 La cancelleria comunale invia al domicilio di ogni avente diritto di voto al più tardi tre
-settimane prima del giorno della votazione o dell’elezione il materiale di voto; il termine ultimo per
-l’invio è di cinque giorni nel caso di elezione del Sindaco o di turno di ballottaggio.
-Capitolo V
-Operazioni di voto
-Giorni e orari di voto12
-Art. 2713 1Le operazioni di voto hanno luogo la domenica dalle ore 10.00 a mezzogiorno; gli uffici
-elettorali possono essere aperti a partire dal giovedì precedente.
-2Il Municipio stabilisce i giorni e gli orari di voto.
-3Il Consiglio di Stato può fissare degli orari minimi di apertura degli uffici elettorali.
-4…14
-Custodia delle schede e dei dati delle
-operazioni di voto
+Votazioni
+Art. 25
+Il voto si esprime con la formula «sì» o «no» nelle lingue nazionali; nel caso di votazioni
+con domanda sussidiaria o varianti, il regolamento ne disciplina le modalità.
+Elezioni
+a) in generale
+1L’elettore vota apponendo una croce nella casella che affianca il nome dei candidati
+Art. 26
+prescelti e, nelle elezioni con il sistema proporzionale, nella casella che affianca la denominazione
+della lista; la scheda intestata è valida anche se non è espresso alcun voto preferenziale.
+2In ogni scheda il numero massimo dei voti che l’elettore può esprimere è uguale al numero dei
+seggi da attribuire.
+b) con il sistema proporzionale
+1Con il voto espresso a favore di una lista, è attribuito un voto a tutti i candidati di questa
+Art. 27
+lista; nel caso di scheda non intestata, per ogni voto preferenziale espresso, viene attribuito un voto
+non emesso alla lista di appartenenza del candidato.
+2L’elettore può rinunciare ad attribuire il voto alla lista; in questo caso la scheda è valida purché sia
+espresso almeno un voto preferenziale a un candidato.
+3La scheda intestata a più liste è valida e considerata quale scheda senza intestazione purché sia
+espresso almeno un voto preferenziale a un candidato.
+4Se in una scheda intestata a una lista il numero di voti preferenziali supera il numero massimo, i
+voti preferenziali sono annullati.
+TITOLO IV
+Uffici elettorali
+Composizione e funzionamento
+1L’ufficio elettorale si compone di un presidente, di due membri e di tre membri supplenti,
 Art. 28
-Alla sospensione delle operazioni di voto l’ufficio elettorale mette sotto custodia il
-materiale di voto, le schede ed i dati relativi ai votanti.
-Di tale formalità viene fatta menzione a verbale.
-Capitolo VI
-Espressione del voto
-Principio
-1L’avente diritto di voto si presenta all’ufficio elettorale, dichiara e, se necessario,
+designati dal Municipio avuto riguardo della rappresentanza dei gruppi politici tra gli iscritti nel
+catalogo elettorale comunale; in caso di necessità il Municipio può fare capo a funzionari del
+Comune, anche se non iscritti nel catalogo elettorale comunale.
+2Durante le operazioni di voto devono essere presenti almeno due membri dell’ufficio elettorale.
+3Le cariche sono obbligatorie.
+4Il regolamento disciplina il funzionamento dell’ufficio elettorale.
+Numero; ufficio elettorale principale
+1Il Municipio fissa, mediante risoluzione da pubblicare all’albo comunale almeno trenta
 Art. 29
-documenta la propria identità; egli consegna inoltre la carta di legittimazione.
-Se occorre, ottenuto il materiale di voto, si reca in cabina per esprimere il voto.15
-2In seguito, va direttamente all’urna e su invito del presidente vi depone la scheda; dopo di che
-lascia immediatamente il locale e l’edificio dove si svolgono le operazioni di voto.
-Agevolazioni
-a) voto accompagnato
+giorni prima dell’elezione o della votazione, il numero e la composizione degli uffici elettorali.
+2Nelle elezioni con spoglio cantonale il numero degli uffici elettorali è stabilito dal Consiglio di Stato.
+3Nei Comuni con più uffici, il Municipio designa l’ufficio elettorale principale cui incombe di stabilire
+il risultato complessivo del Comune e di modificare eventuali manifesti errori di conteggio dei voti,
+ripetendo, qualora fosse necessario, lo spoglio delle schede.
+Delegati
+1In caso di elezione, i proponenti di ciascuna lista o candidatura hanno diritto di designare
 Art. 30
-Il cittadino che per evidente incapacità fisica non è in grado di esprimere il voto da solo
-può essere autorizzato dall’ufficio elettorale a farsi accompagnare in cabina.
-b) …
+un delegato che partecipa alle attività dell’ufficio elettorale e un supplente.
+2In caso di votazione, il diritto è conferito ai comitati di sostegno costituitisi per l’occasione.
+3Il nome del delegato e del supplente deve essere notificato al presidente dell’ufficio elettorale per
+il tramite del Municipio al più tardi dieci giorni prima del giorno della votazione o dell’elezione.
+4Può essere designato quale delegato chi è iscritto nel catalogo elettorale nel Comune; in caso di
+elezione o votazione cantonale, può essere designato quale delegato chi ha diritto di voto in materia
+cantonale.
+5I delegati hanno diritto di rilevare eventuali irregolarità e di far figurare nel verbale le loro
+osservazioni e contestazioni.
+Compiti
+1L’ufficio elettorale dirige i lavori preparatori e le operazioni di voto e di spoglio nel
 Art. 31
-
-…16
-
-c) voto per corrispondenza17
-Art. 3218 1L’avente diritto di voto può votare per corrispondenza a partire dal momento in cui
-riceve il materiale di voto.
-2Il voto per corrispondenza può essere esercitato anche consegnando la scheda alla cancelleria
-comunale o, laddove il Comune la prevede, deponendo la scheda nella cassetta delle lettere
-comunale.
-Nota marginale modificata dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483.
-Art. modificato dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483.
-12 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.1.2007 - BU 2006, 311.
-13 Art. modificato dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 49; precedenti modifiche: BU
-2005, 138; BU 2006, 311.
-14 Cpv. abrogato dalla L 26.1.2016; in vigore dal 1.4.2016 - BU 2016, 151.
-15 Cpv. modificato dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483; precedente modifica: BU
-2005, 138.
-16 Art. abrogato dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483; precedenti modifiche: BU
-2004, 447; BU 2006, 311.
-17 Nota marginale modificata dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483; precedente
-modifica: BU 2005, 138.
-18 Art. modificato dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483; precedenti modifiche: BU
-2004, 447; BU 2005, 138.
-10
-11
-
+Comune, assicura la regolarità di tali attività, custodisce il materiale di voto in modo sicuro, decide
+sulle questioni che gli vengono sottoposte dai delegati e si pronuncia sulla validità delle schede; le
+decisioni sono prese a maggioranza.
+2L’ufficio elettorale può delegare i lavori preparatori a funzionari del Comune.
 5
 
 150.100
-3Il voto per corrispondenza è valido solo se accompagnato dalla carta di legittimazione compilata
+3L’ufficio elettorale tiene il verbale delle operazioni di voto e di spoglio e allestisce l’elenco dei
+votanti.
+4Sono riservate le competenze degli uffici cantonali di spoglio.
+5L’ufficio elettorale può chiedere, per il mantenimento dell’ordine, l’assistenza degli uscieri e degli
+agenti comunali e se necessario della polizia cantonale.
 
-e firmata.
-4Le schede pervenute dopo la chiusura delle operazioni di voto non sono prese in considerazione.
-Art. 32a
-
-…19
-
-Disposizioni di applicazione per il voto agevolato20
-Art. 3321 Il Consiglio di Stato emana le norme che disciplinano il voto agevolato.
-Ticinesi all’estero
+TITOLO V
+Spoglio e accertamento del risultato
+Competenza
+1Nelle votazioni, nelle elezioni con il sistema maggioritario e nelle elezioni del Consiglio
+Art. 32
+nazionale lo spoglio è effettuato dal Comune.
+2Negli altri casi lo spoglio è effettuato dal Cantone.
+3Dal momento in cui rientrano le buste di trasmissione, l’ufficio elettorale le può aprire per registrare
+l’avente diritto di voto.
+4La mattina della domenica del voto, l’ufficio elettorale può aprire le buste di voto contenenti le
+schede e, quando prescritto, numerare le schede.
+5Lo spoglio avviene a porte chiuse da mezzogiorno della domenica del voto.
+6Il Consiglio di Stato può emanare disposizioni sulle operazioni di spoglio.
+Compiti dell’ufficio elettorale
+a) nelle votazioni e nelle elezioni con spoglio comunale
+1Dopo la chiusura delle operazioni di voto,
+Art. 33
+a) l’ufficio elettorale:
+– effettua lo spoglio delle schede;
+– adotta le decisioni di sua competenza;
+– stabilisce i risultati;
+– redige il verbale delle operazioni di voto e di spoglio;
+– consegna il verbale e il materiale di voto al Municipio;
+b) l’ufficio elettorale principale, sulla base dei verbali degli uffici elettorali:
+– stabilisce il risultato complessivo nel Comune;
+– redige il verbale;
+– stabilisce la graduatoria dei candidati e proclama gli eletti;
+– nel caso di elezioni e votazioni federali e cantonali, comunica immediatamente i risultati
+nelle modalità stabilite dalla Cancelleria dello Stato.
+2Nel caso di votazioni comunali e di elezioni comunali con il sistema maggioritario, l’ufficio elettorale
+ordina la pubblicazione dei risultati all’albo comunale.
+3Negli altri casi di votazione o elezione con spoglio comunale, trasmette un esemplare originale del
+verbale all’autorità designata dal Consiglio di Stato.
+4Se è designato un ufficio elettorale principale, questo si occupa della comunicazione dei risultati
+alla Cancelleria dello Stato e delle incombenze dei capoversi 2 e 3.
+b) nelle elezioni con spoglio cantonale
+1L’ufficio elettorale conta le schede, verificandone la corrispondenza con il numero degli
 Art. 34
-Per il ticinese all’estero si applicano per analogia le disposizioni federali in materia di
-voto per corrispondenza, fatta eccezione per le votazioni ed elezioni comunali, per le quali il voto
-per corrispondenza non è ammesso.
-Espressione del voto
-1. nelle votazioni
+elettori, le numera, segnala le schede non regolari e redige il verbale.
+2L’ufficio elettorale trasmette un esemplare originale del verbale, l’elenco dei votanti e le schede
+votate all’autorità cantonale competente per lo spoglio.
+3Un esemplare originale del verbale viene trasmesso al Municipio.
+Composizione e compiti dell’ufficio cantonale di spoglio
+1Gli uffici cantonali di spoglio si compongono di un presidente, che deve essere un
 Art. 35
-Il voto si esprime con la formula “si” o “no” nelle lingue nazionali; nel caso di votazioni
-con domanda eventuale o varianti, il regolamento ne disciplina le modalità.
-2. nelle elezioni
-a) a maggioranza assoluta
-Art. 3622 1L’elettore vota apponendo una croce nella casella che affianca il nome dei candidati
-prescelti.
-2In ogni scheda il limite massimo dei voti che l’elettore può esprimere è uguale al numero dei
-seggi da attribuire.
-3Per ogni candidato può essere espresso al massimo un voto. Il cumulo e/o la cancellazione del
-nome di candidati non costituiscono motivi di nullità della scheda.
-b) con la proporzionale
-1L’elettore vota di proprio pugno facendo uso delle seguenti possibilità:
-Art. 37
-a) con intestazione della lista:
-- esprimendo il voto per la lista prescelta, apponendo una croce nella casella che affianca la
-denominazione della lista prescelta con voto personale automatico a tutti i candidati di
-questa lista;
-- esprimendo il voto per la lista prescelta e dando inoltre voti preferenziali a candidati di
-questa lista e/o di altre liste, apponendo una croce nella casella che affianca il nome dei
-candidati prescelti;
-b) senza intestazione della lista:
-- esprimendo voti a singoli candidati, senza dare il voto ad una lista, apponendo una croce
-nella casella che affianca il nome dei candidati prescelti;
-- la scheda che non reca il voto di scheda senza intestazione e non è votata a nessuna
-lista, la scheda intestata a più liste e la scheda intestata a una o più liste che reca
-contemporaneamente il voto di scheda senza intestazione sono considerate quali schede
-senza intestazione.23
-2Per ogni scheda il limite massimo dei voti preferenziali è uguale al numero dei seggi da
-attribuire.24
-3Per la lista con intestazione, se i voti preferenziali superano il numero massimo, tutte le
-preferenze si hanno come non espresse.25
-4...26
-Art. abrogato dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483; precedenti modifiche: BU
-2005, 138; BU 2010, 505.
-20 Nota marginale modificata dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483.
-21 Art. modificato dalla L 15.4.2013; in vigore dal 1.1.2015 - BU 2013, 483; precedente modifica: BU
-2005, 138.
-22 Art. modificato dalla L 24.3.2003; in vigore dal 1.6.2003 - BU 2003, 189.
-23 Lett. reintrodotta dalla L 14.12.2005; in vigore dal 1.1.2007 - BU 2006, 44; precedente modifica: FU
-1999, 5138.
-24 Cpv. modificato dalla L 3.6.2002; in vigore dal 1.1.2007 - BU 2002, 306 e BU 2005, 77.
-25 Cpv. modificato dalla L 14.12.2005; in vigore dal 1.1.2007 - BU 2006, 44; precedente modifica: BU
-2002, 305.
-26 Cpv. abrogato dalla L 28.2.2000; in vigore dal 14.4.2000 - BU 2000, 119.
-19
+magistrato dell’ordine giudiziario, e di due membri; il Consiglio di Stato fissa il numero degli uffici
+cantonali di spoglio e ne designa i componenti.
+2I candidati non possono far parte degli uffici di spoglio.
+3L’ufficio cantonale di spoglio:
+–
+verifica i verbali degli uffici elettorali;
+–
+effettua lo spoglio delle schede;
+–
+redige il verbale delle operazioni di spoglio.
+4Il Consiglio di Stato ne stabilisce ogni altra modalità di funzionamento.
 
 6
 
 150.100
-
-TITOLO IV
-Spoglio
-Principio:
-spoglio cantonale, spoglio comunale
-1Lo spoglio cantonale avviene per le elezioni con il sistema proporzionale.
+Consiglio di Stato
+Art. 36
+Ad eccezione dei casi di competenza dell’ufficio elettorale (art. 33 cpv. 2) e dell’Ufficio
+cantonale di accertamento (art. 37 cpv. 1), il Consiglio di Stato:
+–
+stabilisce i risultati;
+–
+nelle elezioni stabilisce la graduatoria dei candidati e proclama gli eletti;
+–
+rilascia le credenziali;
+–
+pubblica i risultati nel Foglio ufficiale.
+Ufficio cantonale di accertamento
+a) composizione
+1Nei casi di votazione sulla domanda di revoca del Consiglio di Stato, di elezioni con
+Art. 37
+spoglio cantonale e di elezione complementare del Consiglio di Stato, l’Ufficio cantonale di
+accertamento è costituito alla sede del Governo da tre giudici e uno o più supplenti del Tribunale di
+appello da esso designati e fa capo al personale indicato dal Consiglio di Stato.
+2La composizione dell’Ufficio cantonale di accertamento è pubblicata nel Foglio ufficiale almeno
+trenta giorni prima dell’elezione.
+3In caso di elezione, i proponenti di ciascuna lista hanno diritto di designare un delegato che assiste
+alle attività dell’ufficio e un supplente; il rappresentante della lista notifica il nome del delegato e del
+supplente all’Ufficio cantonale di accertamento al più tardi dieci giorni prima del giorno dell’elezione.
+4I delegati hanno diritto di rilevare eventuali irregolarità e di far figurare nel verbale le loro
+osservazioni e contestazioni.
+b) compiti
 Art. 38
-2Lo spoglio comunale avviene per tutte le votazioni, per le elezioni con il sistema maggioritario e
-per gli altri casi previsti dalla legge. Per l’elezione del Consiglio nazionale lo spoglio può avvenire
-in forma raggruppata per più Comuni.
-3Per l’elezione del Consiglio nazionale, lo spoglio può avvenire sulla base di un programma
-informatico stabilito dal Consiglio di Stato, omologato dalla Cancelleria federale, e in forma
-raggruppata per più Comuni.
-4Lo spoglio avviene a porte chiuse da mezzogiorno della domenica del voto. L’ufficio elettorale
-può cominciare i lavori preparatori per lo spoglio prima di tale termine, purché lo spoglio delle
-schede non sia ancora effettuato e sia garantita la segretezza del voto.27
-5Per lavori preparatori si intendono, in particolare:
-a) l’apertura delle buste di trasmissione del voto per corrispondenza e la registrazione
-dell’avente diritto di voto;
-b) l’apertura delle buste interne contenenti le schede;
-c) l’eventuale numerazione delle schede.28
-6I lavori preparatori delle lettere b) e c) del capoverso 5 possono essere anticipati solo dalla
-mattina della domenica del voto.29
-7Il regolamento stabilisce ogni altra modalità relativa alle operazioni di spoglio.30
-Costi dello spoglio per le elezioni comunali
-Art. 38a31 1I costi dello spoglio cantonale per le elezioni comunali sono messi a carico dei comuni,
-in ragione del numero dei votanti in ogni singolo comune.
-2I costi si compongono delle indennità versate ai magistrati e al personale addetti alle operazioni
-di spoglio e delle spese vive cagionate da queste ultime.
-Operazioni di spoglio
-1. spoglio comunale
+L’Ufficio cantonale di accertamento:
+–
+vigila sulle operazioni di spoglio;
+–
+decide sulle questioni che gli vengono sottoposte dagli uffici cantonali di spoglio e dai delegati;
+–
+stabilisce i risultati;
+–
+redige il verbale delle operazioni di spoglio;
+–
+nelle elezioni con il sistema proporzionale esegue la ripartizione dei seggi tra le liste e tra i
+circondari elettorali;
+–
+stabilisce la graduatoria dei candidati e proclama gli eletti;
+–
+nelle elezioni cantonali e nella votazione sulla revoca del Consiglio di Stato pubblica i risultati
+nel Foglio ufficiale;
+–
+nelle elezioni comunali ordina la pubblicazione dei risultati all’albo comunale.
+Computo dei voti nelle elezioni con il sistema proporzionale
+1Per ogni lista è calcolato il numero di voti, costituito dalla somma dei voti emessi e dei
 Art. 39
-L’ufficio elettorale, terminate le operazioni di voto, procede:
-a) al conteggio delle schede rinvenute nell’urna, verificando se il loro numero corrisponde a
-quello dei votanti;
-b) a numerare le schede e a pronunciarsi sulle medesime;
-c) a verbalizzare le decisioni adottate.
-2. spoglio cantonale
-a) ufficio elettorale
+voti non emessi.
+2I voti emessi sono costituiti dalla somma:
+–
+dei voti preferenziali espressi a favore dei candidati della lista;
+–
+dei voti attribuiti a tutti i candidati della lista sulla scheda intestata.
+3I voti non emessi sono costituiti dalla somma:
+–
+dei voti preferenziali spettanti alla lista che non sono stati espressi; per le liste incomplete, cioè
+con un numero di candidati inferiore al numero degli eleggendi, ai fini del computo dei voti non
+emessi viene considerato inoltre, per ogni scheda, il numero dei candidati che non sono stati
+proposti;
+–
+dei voti attribuiti alla lista di appartenenza del candidato votato sulla scheda non intestata.
+4Per ogni candidato è calcolato il numero di voti, costituito dalla somma:
+–
+dei voti preferenziali attribuiti al candidato;
+–
+dei voti attribuiti al candidato sulle schede intestate alla sua lista di appartenenza.
+5La scheda ha valore pari al doppio del numero dei seggi; il valore della scheda non intestata è
+ridotto del numero dei voti non espressi.
+Schede non computabili
 Art. 40
-L’ufficio elettorale procede:
-a) a stabilire il numero delle schede rinvenute nell’urna, verificando se il loro numero corrisponde
-a quello dei votanti;
-b) a numerare le schede;
-c) a verbalizzare le operazioni effettuate.
-b) ufficio di spoglio cantonale
-1Ogni ufficio cantonale di spoglio è costituito di tre membri. Il presidente dev’essere un
+Le schede bianche e le schede nulle non sono computabili per la determinazione del
+risultato.
+Nullità delle schede
+1Sono nulle le schede che:
 Art. 41
-magistrato dell’ordine giudiziario.
-2Non possono assumere funzione alcuna negli uffici di spoglio i candidati alla elezione per la quale
-l’ufficio è costituito.
-3L’ufficio cantonale di spoglio procede:
-a) alla verifica del conteggio degli uffici elettorali;
-b) al rilevamento ed alla ripresa dei dati contenuti nelle schede.
-Cpv. modificato dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 49.
-Cpv. modificato dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 49.
-29 Cpv. introdotto dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 49.
-30 Cpv. introdotto dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 49.
-31 Art. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 94.
-27
-28
-
+a) portano segni di riconoscimento o recano espressioni estranee alla votazione o all’elezione;
+b) non sono ufficiali;
+c) sono illeggibili;
 7
 
 150.100
-4Il Consiglio di Stato ne stabilisce ogni altra modalità di funzionamento.
-
-Conteggio delle schede e dei voti nel caso
-di spoglio cantonale
-1L’ufficio cantonale di spoglio procede al conteggio delle schede e dei voti.
-Art. 42
-2Il conteggio avviene considerando:
-a) i voti emessi, cioè i suffragi ottenuti dai singoli candidati sulla lista di gruppo, più quelli
-preferenziali ottenuti su altra lista;
-b) i voti non emessi, cioè i suffragi preferenziali spettanti a ogni lista e che non sono stati
-espressi. Per le liste incomplete, cioè con un numero di candidati inferiore al numero degli
-eleggendi, ai fini del computo dei voti non emessi viene considerato inoltre, per ogni scheda, il
-numero dei candidati che non sono stati proposti;
-c) i voti ottenuti da singoli candidati sulla scheda non intestata.32
-3I voti non espressi, in bianco sulla scheda non intestata, non vengono considerati nel conteggio.33
-4Ad ogni lista si attribuiscono tanti voti quanti sono i voti emessi, più il numero dei voti non emessi
-sulle liste intestate, più i voti ottenuti da propri candidati e il numero di voti non emessi sulle
-schede senza intestazione.34
-5Per l’allestimento della graduatoria dei candidati è attribuito ad ogni candidato un numero di
-schede conseguite dal gruppo cui il candidato medesimo appartiene, oltre ai suffragi preferenziali
-conseguiti dallo stesso candidato.
-6La scheda ha valore pari al numero dei seggi aumentata dei preferenziali di cui dispone.
-Schede non computabili
-Art. 43
-Nelle votazioni ed elezioni le schede bianche e nulle non sono computabili per la
-determinazione del risultato.
-Nullità delle schede
-1Sono nulle le schede che:
-Art. 44
-a) portano segni di riconoscimento;
-b) recano espressioni estranee alla votazione o all’elezione;
-c) non sono ufficiali;
-d) sono illeggibili;
-e) sono completate o modificate non a mano;
-f) nelle elezioni con il sistema proporzionale, non sono intestate a una lista e il numero di voti
-preferenziali supera quello dei seggi da attribuire;35
-g) nel voto per corrispondenza sono contenute in buste di trasmissione non ufficiali o non sono
-accompagnate dalla carta di legittimazione compilata e firmata.36
-2Nelle elezioni con il sistema maggioritario, sono inoltre nulle le schede che:
-a) portano nome di persona che non è tra i candidati;
+d) sono compilate o modificate non a mano;
+e) nel voto per corrispondenza sono contenute in buste di trasmissione non ufficiali.
+2Nelle elezioni con il sistema maggioritario sono inoltre nulle le schede che:
+a) portano il nome di persona che non è tra i candidati;
 b) portano un numero di candidati superiore al numero degli eleggendi.
-Trasmissione del materiale di voto:
-a) in generale
-1L’ufficio elettorale, terminate le operazioni di spoglio, trasmette all’ufficio cantonale i
-Art. 45
-risultati del Comune ed il materiale della votazione o dell’elezione federale o cantonale.
-2L’ufficio elettorale trasmette copia dell’elenco dei votanti e del verbale al Municipio.
-3Le norme per la custodia del materiale di voto durante le operazioni di trasmissione e di spoglio
-sono stabilite dal Consiglio di Stato.
-
-Lett. reintrodotta dalla L 3.6.2002; in vigore dal 1.1.2007 - BU 2002, 306 e BU 2005, 77; precedente
-abrogazione: FU 1999, 5138.
-33 Cpv. reintrodotto dalla L 3.6.2002; in vigore dal 1.1.2007 - BU 2002, 306 e BU 2005, 77; precedente
-abrogazione: FU 1999, 5138.
-34 Cpv. modificato dalla L 3.6.2002; in vigore dal 1.1.2007 - BU 2002, 306 e BU 2005, 77; precedente
-modifica: FU 1999, 5138.
-35 Lett. modificata dalla L 14.12.2005; in vigore dal 1.1.2007 - BU 2006, 44; precedenti modifiche: BU
-2000, 119; BU 2002, 305.
-36 Lett. modificata dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 138.
-32
+3Nelle elezioni con il sistema proporzionale sono inoltre nulle le schede non intestate, sulle quali
+non è espresso alcun voto preferenziale o è espresso un numero di voti preferenziali superiore a
+quello dei seggi da attribuire.
+4Nell’elezione del Consiglio nazionale è considerato nullo il voto espresso mediante l’inserimento di
+più schede nella busta.
+5Non sono considerate ai fini dello spoglio le schede:
+a) arrivate all’ufficio elettorale dopo la chiusura delle operazioni di voto;
+b) votate per corrispondenza non accompagnate dalla carta di legittimazione compilata e firmata.
+Pubblicazione dei risultati
+1La pubblicazione dei risultati nel Foglio ufficiale e all’albo comunale comprende:
+Art. 42
+a) nelle votazioni e nelle elezioni:
+– il numero degli aventi diritto di voto;
+– il numero dei votanti;
+– il numero delle schede valide, nulle e bianche;
+b) nelle votazioni:
+– il numero di «sì» e di «no» e, nel caso di domanda sussidiaria o di domanda con varianti, il
+numero di voti espressi per ciascuna proposta e di quelli «senza risposta»;
+c) nelle elezioni con il sistema maggioritario:
+– il numero di voti corrispondente alla maggioranza assoluta e il numero di voti necessario per
+l’ammissione al turno di ballottaggio;
+– il numero dei voti ottenuti da ciascun candidato e gli eletti;
+d) nelle elezioni con il sistema proporzionale:
+– il numero delle schede intestate a ciascuna lista e delle schede non intestate;
+– il numero dei voti emessi e non emessi ottenuti da ciascuna lista;
+– il quoziente elettorale e il calcolo della ripartizione;
+– il numero dei seggi ottenuti da ciascuna lista;
+– la ripartizione dei seggi nei circondari elettorali;
+– la graduatoria dei candidati con il numero dei voti ottenuti;
+– gli eletti.
+2Nelle elezioni con il sistema proporzionale, sono inoltre pubblicati per l’intero Cantone e, nelle
+elezioni comunali, per l’intero Comune:
+–
+per ogni lista, il numero delle schede valide, suddivise in schede invariate, variate con
+preferenze espresse solo a candidati della lista prescelta, variate con preferenze a candidati
+della lista prescelta e di altre liste, variate con preferenze espresse solo a candidati di altre liste;
+–
+per ogni lista, il numero dei voti preferenziali attribuiti a ogni altra lista e ricevuti da ogni altra
+lista;
+–
+per ogni candidato, il numero dei voti preferenziali ottenuti dalla propria e da ogni altra lista.
+3II Consiglio di Stato può inoltre prevedere che siano pubblicati in particolare:
+–
+i motivi di nullità delle schede;
+–
+il numero di votanti suddiviso per il modo di esercizio del voto;
+–
+il numero degli Svizzeri all’estero aventi diritto di voto e votanti;
+–
+le combinazioni di voto nel caso di iniziativa popolare con controprogetto o di domanda con
+varianti.
+4Il Consiglio di Stato stabilisce il modo di pubblicazione dei dati di cui ai capoversi 2 e 3.
+Conservazione e distruzione del materiale di voto
+1Nelle elezioni con spoglio cantonale il materiale di voto è conservato dal Consiglio di
+Art. 43
+Stato o dall’autorità da questo designata e nelle votazioni e nelle elezioni con spoglio comunale dal
+Municipio; il materiale di voto deve essere conservato in modo sicuro e tenuto a disposizione del
+Consiglio di Stato.
+2L’avente diritto di voto non ha diritto di esaminare il materiale di voto.
+3Il materiale di voto, che comprende i dati elaborati in forma elettronica, è distrutto dopo la crescita
+in giudicato dei risultati; i verbali sono conservati.
+4Il Consiglio di Stato può emanare disposizioni sulla conservazione e sulla distruzione.
 
 8
 
 150.100
-b) nelle elezioni con spoglio cantonale
-Art. 46
-Nelle elezioni con spoglio cantonale l’ufficio elettorale, terminate le operazioni di sua
-competenza e prima di sciogliersi, trasmette all’ufficio cantonale di spoglio il verbale delle suddette
-operazioni, l’elenco dei votanti e le schede votate e non votate rinvenute nell’urna.
-Proclamazione dei risultati:
-a) nelle votazioni e nelle elezioni
-comunali complementari
-1Ultimate le operazioni, il presidente dell’ufficio procede alla lettura del verbale
-Art. 47
-elettorale e alla proclamazione dei risultati.
-2Nelle elezioni complementari stabilisce inoltre:
-a) i candidati eletti e rilascia loro le credenziali;
-b) la lista dei subentranti secondo l’ordine dei voti personali ottenuti.
-b) nelle altre votazioni o elezioni
-1A spoglio ultimato l’ufficio cantonale di accertamento procede alla proclamazione dei
-Art. 48
-risultati.
-2Nelle elezioni stabilisce inoltre:
-a) i candidati eletti e rilascia loro le credenziali;
-b) la lista dei subentranti secondo l’ordine dei voti personali ottenuti.
-Pubblicazione dei risultati:
-a) nelle votazioni e nelle elezioni
-comunali complementari
-Art. 49
-Il verbale delle operazioni e la proclamazione dei risultati sono pubblicati dal Sindaco
-all’albo comunale il giorno successivo alla proclamazione.
-b) nelle altre votazioni o elezioni
-Art. 50
-Il verbale delle operazioni dell’ufficio cantonale di accertamento e la proclamazione dei
-risultati sono pubblicati dall’ufficio di accertamento entro otto giorni nel Foglio ufficiale dal
-presidente.
-Ufficio cantonale d’accertamento:
-a) compiti
-1L’ufficio cantonale di accertamento, costituito a norma degli articoli seguenti, ad
-Art. 51
-eccezione delle votazioni comunali, dell’elezione del Sindaco e delle elezioni complementari
-comunali, ha il compito:
-a) di decidere sulle questioni relative alle schede contestate nelle operazioni di spoglio davanti
-agli uffici elettorali comunali;
-b) di stabilire i risultati della votazione o dell’elezione;
-c) di procedere alla proclamazione dei risultati e dei candidati eletti in caso di elezione e alla
-pubblicazione dei risultati;
-d) nei casi di elezione con il sistema proporzionale di determinare il quoziente elettorale ed
-eseguire la ripartizione fra i diversi gruppi.
-2Ogni altra questione, per cui fosse eventualmente pendente ricorso, è decisa dall’autorità
-competente investita del ricorso medesimo.
-b) risultati da pubblicare
-1Per risultati da pubblicare s’intendono:
-Art. 52
-a) il numero dei votanti;
-b) il numero delle schede valide, nulle, in bianco e contestate con i motivi;
-c) nelle elezioni con la proporzionale, il numero delle schede senza intestazione, con
-intestazione, variate e invariate;
-d) il numero dei suffragi ottenuti dalle singole liste presentate;
-e) il quoziente elettorale;
-f) il numero dei seggi ottenuti da ciascuna lista;
-g) la graduatoria dei candidati con il numero dei suffragi ottenuti (eletti e non eletti).
-2Nelle elezioni del Gran Consiglio, del Consiglio di Stato e del Consiglio nazionale i risultati da
-pubblicare conseguiti nell’intero Cantone comprendono inoltre:
-a) i dati complessivi delle schede valide, suddivise in schede invariate, variate con preferenze
-espresse unicamente a candidati della lista prescelta, variate con preferenze anche a
-candidati di altre liste, variate con preferenze espresse solo a candidati di altre liste;
-9
-
-150.100
-b)
-c)
-
-i dati di cui alla lett. a), suddivisi per ogni lista presentata;
-il numero complessivo per ogni lista dei voti preferenziali attribuiti a ogni altra lista e ricevuti
-da ogni altra lista;
-d) il numero complessivo per ogni candidato dei voti preferenziali ottenuti dalla propria e da ogni
-altra lista.37
-3Il cpv. 2 è applicabile anche ai risultati per le elezioni dei Consigli comunali e dei Municipi.38
-c) composizione
-Art. 53
-L’ufficio cantonale di accertamento è costituito dal Consiglio di Stato, tranne nei casi di
-votazione sulla domanda di revoca del Consiglio di Stato e di elezioni con spoglio cantonale; per
-quest’ultime l’ufficio cantonale di accertamento è costituito alla sede del Governo da tre giudici del
-Tribunale d’appello da esso designati.
-d) delegati dei gruppi, personale ausiliario
-Art. 54
-Alle deliberazioni dell’ufficio cantonale di accertamento possono partecipare oltre ai
-membri dell’ufficio, il personale designato dal Consiglio di Stato e un delegato per ogni lista o
-gruppo.
-Ai delegati si applica l’art. 23 cpv. 3.
-Conservazione del materiale di voto
-1Il materiale delle votazioni ed elezioni è trasmesso, a spoglio ultimato, in plico sigillato
-Art. 55
-alla Cancelleria dello Stato.
-2Il materiale delle votazioni ed elezioni comunali complementari è custodito dal Municipio.
-In caso di ricorso, il materiale è a disposizione del Consiglio di Stato.
-Distruzione del materiale
-Art. 56
-Il materiale di voto è distrutto dopo un mese dalla pubblicazione dei risultati a cura
-dell’autorità competente per la custodia, se non sono pendenti ricorsi.
-In caso di ricorso, il materiale è distrutto entro un mese dall’intimazione della decisione definitiva.
-Prima di procedere alla distruzione del materiale, di cui viene tenuto verbale, si deve constatare
-che il materiale non è stato manomesso.
-TITOLO V
+TITOLO VI
 Elezioni
-Capitolo I
-Presentazione delle candidature
-Obbligatorietà della proposta
-1Nelle elezioni è prescritta la presentazione della proposta di candidati.
-Art. 57
+Capitolo primo
+Presentazione delle proposte di lista e di candidatura
+Principio
+1Nelle elezioni è prescritta la presentazione della proposta di lista e di candidatura; la
+Art. 44
+proposta deve indicare a quale elezione si riferisce.
 2Nelle elezioni con il sistema proporzionale ogni proposta deve recare una denominazione che la
-distingua dalle altre.
-3Nelle elezioni con il sistema della maggioranza assoluta l’indicazione del gruppo proponente è
-facoltativa.39
+distingua dalle altre o da partiti esistenti.
+3Nelle elezioni con il sistema maggioritario l’indicazione della denominazione è facoltativa.
+4Le proposte di lista e di candidatura depositate non possono più essere completate o modificate,
+riservate le eccezioni stabilite dalla legge.
 Proponenti
 1La proposta deve essere firmata:
-Art. 58
-a) per le elezioni comunali da cinque elettori nei Comuni aventi meno di trecento elettori; da
-dieci elettori nei Comuni tra trecento e mille elettori; da venti elettori nei Comuni aventi mille e
-più elettori;
+Art. 45
+a) per le elezioni comunali:
+– da cinque elettori nei Comuni fino a trecento elettori;
+– da dieci elettori nei Comuni con oltre trecento fino a mille elettori;
+– da venti elettori nei Comuni con oltre mille fino a diecimila elettori;
+– da trenta elettori nei Comuni con oltre diecimila elettori;
 b) per le elezioni del Consiglio degli Stati, del Gran Consiglio e del Consiglio di Stato e della
 Costituente da cinquanta elettori;
 c) per ogni altra elezione da trenta elettori.
-2Un elettore non può firmare più di una proposta, né ritirare la sua firma dopo il deposito.
-3Se un elettore ha firmato più di una proposta il suo nome è mantenuto sulla prima proposta
+2I proponenti devono firmare la proposta e indicare di proprio pugno il cognome, il nome, la data
+completa di nascita e il domicilio.
+3Un elettore non può firmare più di una proposta, né ritirare la sua firma dopo il deposito.
+4Se un elettore ha firmato più di una proposta il suo nome è mantenuto sulla prima proposta
 depositata.
-4I proponenti devono firmare la proposta e indicare di proprio pugno il cognome, nome, data
-completa di nascita e domicilio.40
-Cpv. modificato dalla L 18.4.2012; in vigore dal 22.6.2012 - BU 2012, 233.
-Cpv. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 297.
-39 Cpv. introdotto dalla L 24.3.2003; in vigore dal 1.6.2003 - BU 2003, 189.
-40 Cpv. modificato dalla L 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 384.
-37
-38
+Rappresentanza dei proponenti
+1Il primo proponente è il rappresentante autorizzato ad agire e firmare in nome dei
+Art. 46
+proponenti e a ricevere le comunicazioni ufficiali, riservate le eccezioni stabilite dalla legge.
+2Il secondo proponente è il supplente del primo proponente e rappresenta i proponenti se il primo
+proponente è impedito.
+Candidature
+1Nessuna proposta può contenere un numero di candidati superiore a quello degli
+Art. 47
+eleggendi.
+2I candidati devono essere unicamente designati con cognome, nome, data di nascita e domicilio.
+3Alla proposta devono essere uniti i seguenti documenti in originale:
+–
+la dichiarazione di accettazione firmata dal candidato;
+–
+l’estratto del casellario giudiziale nelle elezioni cantonali ai sensi dell’articolo 1 capoverso 3 e
+nell’elezione del Municipio; il regolamento disciplina i particolari.
+4Il medesimo candidato non può essere proposto da più liste; un candidato non può figurare tra i
+proponenti della propria o di un’altra lista.
+5Se un candidato è proposto da più liste o figura tra i proponenti di un’altra lista, la sua candidatura
+è stralciata da tutte le liste e il suo nome è stralciato dai proponenti.
+6Se un candidato figura tra i proponenti della propria lista, il suo nome è stralciato dai proponenti.
+Deposito della proposta
+1La proposta di lista o di candidatura deve essere depositata in originale.
+Art. 48
+2Per ogni proposta viene rilasciata una dichiarazione attestante l’ora, la data e il numero progressivo
+del deposito.
+3All’atto del deposito è dovuta una cauzione in contanti di:
+–
+300 franchi per le proposte che richiedono dieci firmatari;
+–
+500 franchi per le proposte che richiedono venti e trenta firmatari;
+–
+2’000 franchi per le proposte che richiedono cinquanta firmatari.
+4Nelle elezioni con il sistema proporzionale la cauzione è restituita se la lista ottiene almeno il due
+per cento dei voti validi o se un suo candidato è eletto o se l’elezione avviene in forma tacita o è
+
+9
+
+150.100
+prorogata; nelle elezioni con il sistema maggioritario la cauzione è restituita se il candidato è stato
+eletto o se è ammesso al turno di ballottaggio o se l’elezione avviene in forma tacita.
+Esame della proposta
+1Il Consiglio di Stato o, nelle elezioni comunali, il Sindaco esamina le proposte e assegna
+Art. 49
+al rappresentante dei proponenti un termine fino alle ore 18.00 del giorno in cui esse diventano
+definitive:
+a) per modificare denominazioni che si prestano a confusione;
+b) per stralciare candidati eccedenti;
+c) per depositare la cauzione e ogni documento prescritto dalla legge;
+d) per rimediare a semplici vizi formali.
+2La mancata correzione della proposta o il mancato deposito dei documenti prescritti o della
+cauzione da parte del rappresentante dei proponenti entro il termine assegnato comporta lo stralcio
+della stessa. L’imperfetta designazione di un candidato o il mancato deposito dei documenti che lo
+riguardano entro il termine assegnato e nella forma prescritta dalla legge comporta solo lo stralcio
+dello stesso. Se la proposta contiene un numero di candidati superiore, l’autorità competente ne
+stralcia gli ultimi eccedenti.
+3Le decisioni adottate sulla base dei capoversi 1 e 2 sono considerate notificate al momento del loro
+deposito nella Cancelleria dello Stato o, nelle elezioni comunali, nella cancelleria comunale; una
+copia è notificata al rappresentante dei proponenti per iscritto o, con il suo consenso, in forma
+elettronica.
+4I candidati stralciati d’ufficio non possono essere sostituiti; sono riservate le disposizioni
+dell’elezione del Consiglio nazionale.
+5Nelle elezioni con il sistema proporzionale, nel caso di presentazione di una sola proposta con un
+numero di candidati inferiore ai seggi da attribuire, tre quinti dei proponenti possono completare la
+proposta entro il termine di quindici giorni; devono essere allegati i documenti di cui all’articolo 47
+capoverso 3; se la proposta non è completata, è fissata una nuova data secondo la procedura per
+l’elezione prorogata.
+Ritiro di proposte e candidati
+Art. 50
+I tre quinti dei proponenti o il loro rappresentante a ciò espressamente autorizzato, con
+il consenso dei candidati, possono dichiarare per iscritto di ritirare la proposta o ridurre il numero dei
+candidati unicamente per permettere l’elezione tacita, entro le ore 18.00 del secondo lunedì
+successivo alla scadenza del termine di deposito delle proposte.
+Liste e candidature
+1Le proposte di lista e di candidatura diventano definitive alle ore 18.00 del secondo
+Art. 51
+lunedì successivo a quello di deposito.
+2Le proposte definitive prendono il nome di liste.
+3Il Consiglio di Stato o, nelle elezioni comunali, il Municipio determina mediante sorteggio l’ordine di
+successione delle liste e, nel caso di elezione con il sistema maggioritario, delle candidature.
+4In caso di elezioni contemporanee, alla lista è attribuito lo stesso rango per ogni elezione.
+5L’ordine di successione dei candidati di ogni lista è stabilito dai proponenti con la presentazione
+della proposta.
+6Il Consiglio di Stato può emanare disposizioni di esecuzione e prevedere eccezioni ai capoversi 35.
+Pubblicazione delle liste e delle candidature
+1Le liste e le candidature, comprendenti i nomi dei proponenti, sono pubblicate dalla
+Art. 52
+Cancelleria dello Stato nel Foglio ufficiale o, nel caso di elezioni comunali, dal Sindaco all’albo
+comunale.
+2Esse possono essere pubblicate in forma elettronica.
+Norme di applicazione
+Art. 53
+Il Consiglio di Stato disciplina le modalità della presentazione delle proposte e stabilisce
+il luogo e il termine per il deposito.
+Capitolo secondo
+Disposizioni generali
 
 10
 
 150.100
-
-Rappresentanza dei proponenti
-1I proponenti devono designare un loro rappresentante autorizzato ad agire e firmare in
+Elezione tacita
+1Se il numero dei candidati è pari a quello dei seggi da assegnare, tutti i candidati sono
+Art. 54
+proclamati eletti.
+2Nelle elezioni con il sistema maggioritario, i candidati sono proclamati eletti anche se il loro numero
+è inferiore a quello dei seggi da assegnare; in questo caso, è indetta un’elezione complementare.
+3Le proposte di liste e di candidati, la proclamazione dell’elezione e la revoca dell’assemblea sono
+pubblicate all’albo comunale nel caso di elezioni comunali e nel Foglio ufficiale negli altri casi.
+Elezione prorogata
+1Se non sono depositate candidature o se, nelle elezioni con il sistema proporzionale, il
+Art. 55
+numero dei candidati è inferiore a quello dei seggi da assegnare, l’elezione è annullata e il Consiglio
+di Stato o, nelle elezioni comunali con il sistema maggioritario, il Municipio fissa una nuova data per
+l’elezione e il termine di presentazione delle proposte; per il resto si applicano le norme delle elezioni
+generali.
+2Se il nuovo termine di presentazione delle proposte trascorre infruttuosamente, il Consiglio di Stato
+adotta le misure necessarie.
+Facoltà di designazione dopo la ripartizione
+1Se a una lista è assegnato un numero di seggi superiore a quello dei suoi candidati, i
+Art. 56
+tre quinti dei proponenti della lista hanno la facoltà di completarla fino al numero di seggi che le sono
+stati attribuiti entro dieci giorni dalla pubblicazione dei risultati; la proposta di completazione deve
+essere depositata con la dichiarazione di accettazione e, nei casi previsti dalla legge, l’estratto del
+casellario giudiziale.
+2La pubblicazione delle proposte e la proclamazione degli eletti è effettuata dal Consiglio di Stato o,
+nelle elezioni comunali, dal Municipio.
+3Se le proposte non sono state completate o lo sono state solo in parte, per i seggi ancora vacanti
+è indetta un’elezione complementare da parte del Consiglio di Stato o, nelle elezioni comunali, del
+Municipio.
+Candidati eletti e subentranti
+1Fra i candidati della lista sono eletti, nei limiti dei seggi assegnati alla lista o al
+Art. 57
+circondario elettorale, coloro che hanno ottenuto il numero maggiore di voti.
+2In caso di parità di voti determinante per l’elezione e in caso di parità di voti tra i subentranti, la
+graduatoria è stabilita per sorteggio.
+Dimissioni e rinuncia al subingresso
+Art. 58
+L’eletto che si dimette o che rinuncia alla carica per l’esercizio del diritto di opzione e il
+candidato che rinuncia al subingresso perdono il diritto di subentrare per l’intero periodo di elezione.
+Subingresso
+a) nelle elezioni con il sistema proporzionale
+1Nel caso di vacanza in una carica con elezione con il sistema proporzionale è
 Art. 59
-loro nome, a ricevere validamente le comunicazioni ufficiali, riservate le eccezioni stabilite dalla
-legge.
-2In mancanza di tale designazione si ritiene quale rappresentante il primo proponente.
-Candidature
-1Ogni proposta non può contenere un numero di candidati superiore a quello degli
+proclamato eletto il primo dei candidati subentranti, a meno che depositi la dichiarazione di rinuncia
+entro il termine di dieci giorni dalla notifica del subingresso; sono riservate le norme speciali.
+2Se non vi sono subentranti, tre quinti dei proponenti possono presentare una proposta di
+candidatura nelle forme previste per la presentazione di proposte nel caso di elezioni generali entro
+il termine di trenta giorni fissato al rappresentante della lista dal Consiglio di Stato o, nelle elezioni
+comunali, dal Municipio.
+3Nel caso di candidati attribuiti a un circondario, si applicano per analogia i capoversi 1 e 2.
+4Se i proponenti non fanno uso della facoltà di designazione il Consiglio di Stato o, nelle elezioni
+comunali secondo l’articolo 62, il Municipio indice un’elezione complementare.
+b) nelle elezioni con il sistema maggioritario
 Art. 60
-eleggendi, né un candidato può figurare su più liste.
-2I candidati devono essere unicamente designati con cognome, nome, data completa di nascita e
-domicilio.
-3Alla proposta devono essere uniti i seguenti documenti in originale:
-la dichiarazione di accettazione firmata dal candidato;
-l’estratto del casellario giudiziale nelle elezioni cantonali ai sensi dell’art. 1 cpv. 3 e
-nell’elezione del Municipio; il regolamento disciplina i particolari.41
-4I candidati non possono firmare la proposta sulla quale essi sono designati, né quelle di altre liste
-per lo stesso potere.42
-5Se un candidato è designato su due o più proposte alle quali ha dato la sua adesione o figura
-quale candidato su una lista e risulta contemporaneamente firmatario di un’altra, la candidatura
-rispettivamente la proposta sono stralciate da tutte le liste.43
-Presentazione della proposta:
-a) deposito, cauzione
-1La proposta di candidati deve essere depositata in originale nel luogo ed entro il
+Nel caso di vacanza in una carica con elezione con il sistema maggioritario, il Consiglio
+di Stato o, nelle elezioni comunali, il Municipio indice un’elezione complementare.
+Elezione complementare
+a) con il sistema proporzionale
+1Ha luogo con il sistema proporzionale l’elezione complementare di due o più membri
 Art. 61
-termine fissati nel regolamento.44
-2Per ogni proposta viene rilasciata una dichiarazione attestante l’ora, la data e il numero
-progressivo del deposito.
-3All’atto del deposito è dovuta una cauzione in contanti di:
-fr. 300.-- per le proposte che richiedono dieci firmatari;
-fr. 500.-- per le proposte che richiedono venti e trenta firmatari;
-fr. 2000.-- per le proposte che richiedono cinquanta firmatari.45
-4La cauzione è restituita se la lista raggiunge il 2% delle schede valide o se almeno un suo
-candidato è risultato eletto.46
-b) esame
-1Il Consiglio di Stato o nelle elezioni comunali il Sindaco esamina le proposte ed
-Art. 62
-assegna al rappresentante dei proponenti un termine di tre giorni:
-a) per modificare denominazioni che si prestano a confusione;
-b) per sostituire candidati stralciati d’ufficio, siccome ineleggibili;
-c) per stralciare candidati eccedenti;
-d) per completare la proposta nel caso di presentazione di una sola proposta con un numero
-inferiore agli eleggendi;
-e) per depositare la cauzione e ogni documento prescritto dalla legge;47
-f) per rimediare a semplici vizi formali.48
-2I candidati proposti per la sostituzione o la completazione devono depositare i documenti indicati
-nell’art. 60 cpv. 3.49
-3La mancata correzione in tempo utile della proposta o il mancato deposito dei documenti
-prescritti o della cauzione da parte del rappresentante dei proponenti comporta lo stralcio della
-stessa. L’imperfetta designazione di un candidato o il mancato deposito dei documenti che lo
-Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 756; precedente modifica: BU
-2006, 553.
-42 Cpv. modificato dalla L 10.12.2001; in vigore dal 8.2.2002 - BU 2002, 32.
-43 Cpv. modificato dalla L 10.12.2001; in vigore dal 8.2.2002 - BU 2002, 32.
-44 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 756.
-45 Entrata in vigore art. 61 cpv. 3 e 4: 1.7.1999 - FU 1999, 5138.
-46 Entrata in vigore art. 61 cpv. 3 e 4: 1.7.1999 - FU 1999, 5138.
-47 Lett. modificata dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 756.
-48 Lett. introdotta dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 756.
-49 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 756.
-41
+delle autorità elette con il sistema proporzionale.
 
 11
 
 150.100
-riguardano nei tempi e nella forma prescritti dalla legge comporta tuttavia solo lo stralcio dello
-stesso. Se la proposta contiene un numero di candidati superiore, l’autorità competente ne stralcia
-gli ultimi eccedenti.50
-4La decisione di rettificazione o di stralcio di una proposta dev’essere immediatamente notificata
-per iscritto al rappresentante del gruppo, succintamente motivata con l’indicazione del diritto di
-ricorso secondo l’art. 163 della presente legge.
-c) ritiro di proposte e candidati
+2Le elezioni complementari si tengono secondo le norme delle elezioni generali, con le seguenti
+variazioni:
+a) in tutte le elezioni, il quoziente elettorale è il numero intero immediatamente superiore al
+risultato della divisione della somma dei voti di tutte le liste per il numero dei seggi da
+assegnare, aumentato di uno;
+b) per la ripartizione dei seggi si applica l’articolo 71;
+c) non sono istituiti circondari elettorali.
+
+b) con il sistema maggioritario
+1Ha luogo con il sistema maggioritario l’elezione complementare:
+Art. 62
+a) di un membro delle autorità elette con il sistema proporzionale;
+b) dei membri di autorità elette con il sistema maggioritario.
+2Le elezioni complementari si tengono secondo le norme delle elezioni generali.
+3La data delle elezioni complementari comunali con il sistema maggioritario è fissata dal Municipio.
+Maggioranza assoluta
+1La maggioranza assoluta equivale al numero di voti che raddoppiato dà un totale
 Art. 63
-I proponenti o il loro rappresentante a ciò espressamente autorizzato, con il consenso
-dei candidati, possono dichiarare per iscritto di ritirare la proposta o ridurre il numero dei candidati
-unicamente per permettere l’elezione tacita, entro le ore 18.00 del lunedì successivo alla
-scadenza del termine di presentazione delle proposte.
-d) rinuncia alla candidatura
+superiore di almeno un’unità a quello delle schede valide.
+2Sono eletti i candidati che hanno ricevuto un numero di voti pari o superiore a quello della
+maggioranza assoluta; se la maggioranza assoluta è stata raggiunta da un numero di candidati
+superiore a quello dei seggi da assegnare, sono eletti i candidati che hanno ottenuto il numero
+maggiore di voti, finché tutti i seggi sono stati assegnati.
+Ripetizione delle operazioni di voto con il sistema della maggioranza relativa
+1Nelle elezioni con il sistema maggioritario, se non tutti i seggi sono stati assegnati al
 Art. 64
-Ogni candidato può dichiarare al Consiglio di Stato nelle elezioni cantonali e al Sindaco
-nelle elezioni comunali, per iscritto entro tre giorni dal termine ultimo di deposito delle proposte
-che rinuncia alla sua candidatura; in questo caso il nome è stralciato d’ufficio dalla proposta.
+primo turno, le operazioni di voto sono ripetute la quarta domenica successiva con il sistema della
+maggioranza relativa (turno di ballottaggio).
+2Il Consiglio di Stato avvisa mediante pubblicazione nel Foglio ufficiale e, nelle elezioni comunali, il
+Municipio mediante pubblicazione all’albo comunale gli aventi diritto di voto sulla ripetizione delle
+operazioni di voto e sui candidati che vi partecipano.
+3Nelle elezioni con il sistema della maggioranza relativa sono eletti i candidati che hanno ottenuto il
+numero maggiore di voti, finché tutti i seggi sono stati assegnati.
+4I candidati che al primo turno non ottengono un numero di voti pari almeno al cinque per cento
+delle schede valide sono esclusi dal turno di ballottaggio; se risulta ammesso al turno di ballottaggio
+un numero di candidati non superiore a quello dei seggi da assegnare, questi candidati sono eletti
+e gli eventuali ulteriori seggi sono attribuiti nel turno di ballottaggio, al quale sono ammessi tutti gli
+altri candidati.
+5Se nella seconda operazione di voto si constata parità di voti decisiva per l’elezione fra due o più
+candidati, l’elezione è determinata per sorteggio.
+Ritiro di candidature prima della ripetizione delle operazioni di voto
+1Nelle elezioni con il sistema maggioritario il candidato, tre quinti dei proponenti di una
 Art. 65
-
-…51
-
-Liste
-1Le proposte di candidati devono essere definitivamente stabilite entro le ore 18.00 del
+lista o il loro rappresentante a ciò espressamente autorizzato possono depositare la comunicazione
+del ritiro della candidatura entro le ore 18.00 del giovedì successivo alla domenica delle operazioni
+di voto.
+2Se il numero dei candidati rimanenti non è superiore a quello dei seggi da assegnare si applicano
+le disposizioni dell’elezione tacita.
+Decesso di un candidato
+1Se un candidato decede prima che le liste diventino definitive, il suo nome è stralciato.
 Art. 66
-lunedì successivo a quello di deposito. Tale termine vale anche per le proposte di candidature per
-l’elezione del Consiglio nazionale.
-2Le proposte definitivamente stabilite prendono il nome di liste.
-3Il Consiglio di Stato e i Municipi nelle elezioni comunali determinano di volta in volta mediante
-sorteggio l’ordine di successione nelle schede dei vari gruppi, rispettivamente delle candidature
-nel caso di elezione con il sistema della maggioranza assoluta.52
-4In caso di elezioni contemporanee, un gruppo ha diritto allo stesso rango per le liste presentate
-per i due consessi. Il Consiglio di Stato ne fissa le modalità.
-5I candidati ricevono, un numero progressivo a partire dal numero 1 tenuto conto dell’ordine di
-successione dei vari gruppi. L’ordine di successione dei candidati in ogni gruppo è stabilito dai
-proponenti con la presentazione della proposta. Se i proponenti non provvedono alla numerazione
-vale l’ordine alfabetico.
-
-Pubblicazione delle liste
+Entro il momento in cui le liste diventano definitive, i tre quinti dei proponenti o il rappresentante
+della lista possono presentare un candidato sostituto, con la dichiarazione di accettazione e, quando
+prescritto, l’estratto del casellario giudiziale; se vi sono vizi le nuove candidature sono stralciate.
+2Se un candidato decede dopo che le liste sono divenute definitive, il suo nome è stralciato solo se
+richiesto dai tre quinti dei proponenti o dal rappresentante della lista, purché i lavori di stampa del
+materiale di voto lo permettano; in questo caso non è ammessa la sostituzione del candidato.
+3Queste disposizioni si applicano per analogia anche alle elezioni con il sistema maggioritario.
+Entrata in carica delle persone elette
+1Gli eletti assumono la carica al momento del rilascio della dichiarazione di fedeltà alla
 Art. 67
-Le liste sono pubblicate con nome dei proponenti nel Foglio ufficiale a cura della
-Cancelleria dello Stato, oppure, nel caso di elezioni comunali, all’albo a cura del Sindaco o di chi
-ne fa le veci.
-Capitolo II
-Elezioni tacite, vacanze
-Elezioni tacite
-1Se il numero dei candidati proposti non supera quello degli eleggendi la consultazione
-Art. 68
-popolare non ha luogo.
-2Di ciò si dà avviso nel Foglio ufficiale nelle elezioni cantonali o all’albo comunale nel caso di
-elezioni comunali, pubblicando il nome dei candidati non appena le proposte sono definitive.
-Mancata presentazione di candidature,
-elezioni prorogate
-1Se nei termini non vengono proposti candidati, il Consiglio di Stato fissa una nuova
-Art. 69
-data per l’elezione, il termine di presentazione delle proposte e le modalità delle operazioni di voto
-e di spoglio dell’elezione prorogata.
-2Se il nuovo termine di presentazione delle proposte trascorre infruttuosamente, il Consiglio di
-Stato adotta le misure necessarie.
-Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 756.
-Art. abrogato dalla L 16.12.2002; in vigore dal 1.1.2004 - BU 2003, 71.
-52 Cpv. modificato dalla L 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 384; precedente modifica: BU
-2003, 189.
-50
-51
-
+Costituzione e alle leggi.
 12
 
 150.100
+2Al momento dell’entrata in carica dei membri di un’autorità di nuova elezione, quelli uscenti cessano
 
-Vacanza e successione:
-a) nelle elezioni con il sistema proporzionale
-1Se durante il periodo di elezione un seggio diventa vacante per decesso, dimissioni o
-Art. 70
-altra causa, subentra il candidato del gruppo cui apparteneva il sostituendo e che ha ottenuto,
-nelle elezioni generali, il maggior numero di voti.
-2Qualora la lista fosse esaurita o nel caso in cui le elezioni generali fossero avvenute in forma tacita, il
-Consiglio di Stato o il Municipio per le elezioni comunali assegna un termine non prorogabile di trenta
-giorni a tutti i proponenti interessati per designare il subentrante, nelle forme previste per la
-presentazione di proposte nel caso di elezioni generali.
-3I proponenti possono procurare le firme di altri elettori in luogo di quelle non più ottenibili per
-impossibilità materiali o giuridiche.
-4Si fa luogo a votazione quando vengono proposti più candidati da parte dei proponenti, o se la
-proposta non è sottoscritta da almeno un terzo dei precedenti proponenti.
-5Se i proponenti non fanno uso della facoltà di designazione si procede alla presentazione delle
-candidature come nel caso di elezioni generali, nei termini fissati dal Municipio o dal Consiglio di
-Stato.
-b) nelle elezioni a maggioranza
-Art. 71
-Nel caso di elezione con il sistema della maggioranza, compresa l’elezione dei due
-deputati al Consiglio degli Stati, si procede alla presentazione delle candidature come per le
-elezioni generali, nei termini fissati dal Municipio o dal Consiglio di Stato.
-Capitolo III
+la funzione.
+3Sono riservate le disposizioni speciali.
+
+Capitolo terzo
 Elezione del Gran Consiglio
-Ripartizione, quoziente elettorale
-1Per l’elezione del Gran Consiglio la ripartizione dei seggi fra i vari gruppi si effettua in
-Art. 72
-base al quoziente elettorale dei voti ottenuti dai singoli gruppi diviso per novanta; se detta somma
-non è esattamente divisibile, si tiene conto della frazione sino alla seconda cifra decimale.
-2Ciascun gruppo ha diritto di avere tanti seggi quante volte il quoziente elettorale è contenuto nel
-numero dei voti da esso conseguiti.
-3Le liste che non hanno raggiunto il quoziente non partecipano alla ripartizione.
-4I deputati non assegnati per quoziente intero vengono attribuiti ai gruppi aventi le maggiori
-frazioni.
-5In caso di parità di frazione la precedenza spetta al gruppo che ha ottenuto il maggior numero di
-voti; se i gruppi a parità di frazione hanno pari voti, decide la sorte.
-6I seggi che non possono essere assegnati per quoziente o per frazione vengono attribuiti al
-gruppo che oltre il quoziente ha ottenuto la maggior frazione.
+Ripartizione
+1La somma dei voti di tutte le liste è divisa per novanta. Se il risultato non è un numero
+Art. 68
+intero, esso è approssimato al numero intero superiore. Il numero ottenuto costituisce il quoziente
+elettorale.
+2Le liste che non hanno raggiunto il quoziente non partecipano alla ripartizione.
+3Nella prima ripartizione, a ciascuna lista sono assegnati tanti seggi quante volte il quoziente
+elettorale è contenuto nel totale dei suoi voti.
+4Nella seconda ripartizione, i seggi non ancora assegnati sono attribuiti alle liste aventi le maggiori
+frazioni. La maggiore frazione è costituita dal numero di voti della lista meno il numero dei seggi già
+assegnati moltiplicato per il quoziente elettorale.
+5In caso di parità di frazione, il seggio è assegnato alla lista che ha ottenuto il numero maggiore di
+voti; se le liste a parità di frazione hanno pari voti, il seggio è attribuito per sorteggio.
+6I seggi non assegnati nella prima e nella seconda ripartizione sono attribuiti alle liste con il numero
+maggiore di voti.
 Rappresentanza regionale
-1E’ riconosciuto il diritto dei gruppi alla rappresentanza regionale nella nomina del Gran
-Art. 73
-Consiglio.
-2A tale scopo sono stabiliti i seguenti circondari:
+1Al fine di garantire una rappresentanza regionale, le liste possono suddividere le
+Art. 69
+candidature in circondari elettorali.
+2Sono stabiliti i seguenti circondari:
 1. Distretto di Mendrisio;
-2. Comune di Lugano;53
-3. Circoli di Vezia, Capriasca, e Taverne;54
-4. Circoli di Agno, Magliasina, Sessa, Breno, Ceresio e Paradiso;55
-5. Distretto di Vallemaggia;
-6. Distretto di Locarno;
+2. Comune di Lugano;
+3. Circoli di Vezia, Capriasca e Taverne;
+4. Circoli di Agno, Magliasina, Sessa, Breno, Ceresio e Paradiso;
+5. Distretto di Locarno;
+6. Distretto di Vallemaggia;
 7. Distretto di Bellinzona;
 8. Distretto di Riviera;
 9. Distretto di Blenio;
 10. Distretto di Leventina.
-Cifra modificata dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 49; precedente modifica: BU
-2006, 507.
-54 Cifra modificata dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 49; precedente modifica: BU
-2006, 507.
-55 Cifra modificata dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 49; precedente modifica: BU
-2006, 507.
-53
+3Per ogni circondario elettorale è calcolato il numero di voti, costituito dai voti emessi e non emessi
+a favore della lista nelle schede votate nel circondario elettorale.
+4La somma dei voti di tutti i circondari è divisa per il numero dei seggi assegnati alla lista. Se il
+risultato non è un numero intero, esso è approssimato al numero intero superiore. Il numero ottenuto
+costituisce il quoziente elettorale per la ripartizione dei seggi tra i circondari della lista.
+5Nella prima ripartizione, a ciascun circondario sono assegnati tanti seggi quante volte il quoziente
+elettorale è contenuto nel totale dei suoi voti.
+6Nella seconda ripartizione, i seggi non ancora assegnati sono attribuiti:
+a) qualora il numero dei seggi sia pari o superiore al numero dei circondari della lista, ai circondari
+che, pur non avendo raggiunto il quoziente, hanno raccolto un numero di voti pari almeno a un
+terzo del quoziente elettorale;
+b) alle liste aventi le maggiori frazioni; la maggiore frazione è costituita dal numero di voti del
+circondario meno il numero dei seggi già assegnati moltiplicato per il quoziente elettorale.
+7L’articolo 68 capoversi 5 e 6 è applicabile per analogia.
+Rilascio delle credenziali
+1Le credenziali sono rilasciate dall’Ufficio cantonale di accertamento.
+Art. 70
+2In caso di subingresso o di elezione complementare con il sistema maggioritario, esse sono
+rilasciate dall’Ufficio presidenziale del Gran Consiglio.
+Capitolo quarto
+Elezione del Consiglio di Stato
 
 13
 
 150.100
-3Se un gruppo ha assegnato nella lista a tutti o a parte dei candidati il circondario, i seggi spettanti
-
-al gruppo per l’intero vengono così ripartiti:
-a) qualora il numero dei seggi è pari o superiore al numero dei circondari della lista, in un primo
-riparto si attribuisce un eletto ad ogni circondario che abbia raccolto almeno un terzo del
-quoziente elettorale;
-b) i seggi restanti sono attribuiti a ciascuno dei circondari in proporzione ai voti conseguiti dal
-gruppo nel circondario, applicando il quoziente elettorale stabilito dall’art. 72;
-c) eseguita la ripartizione secondo le lett. a) e b), i seggi ancora spettanti al gruppo sono
-assegnati alle maggiori frazioni dei circondari che hanno raggiunto il quoziente.56
-Facoltà di designazione dopo la ripartizione
-1Se una lista contiene un numero di candidati inferiore a quello dei seggi che le
+Ripartizione
+1La somma dei voti di tutte le liste è divisa per sei. Il numero intero immediatamente
+Art. 71
+superiore al risultato della divisione costituisce il quoziente elettorale.
+2Nella prima ripartizione, a ciascuna lista sono assegnati tanti seggi quante volte il quoziente
+elettorale è contenuto nel totale dei suoi voti.
+3Nelle ripartizioni successive, i seggi non ancora assegnati vengono attribuiti alle liste secondo la
+procedura seguente finché tutti i seggi sono stati attribuiti:
+a) il numero dei voti della lista è diviso per il numero dei seggi già assegnatile, aumentato di uno;
+b) la lista che ottiene il maggiore quoziente ottiene il seggio.
+4In caso di parità di quozienti, il seggio è assegnato alla lista con il numero maggiore di voti; in caso
+di ulteriore parità, il seggio è attribuito per sorteggio.
+Dichiarazione di fedeltà e rilascio delle credenziali
+1I candidati eletti nel Consiglio di Stato rilasciano la dichiarazione di fedeltà alla
+Art. 72
+Costituzione e alle leggi firmando l’attestato che viene loro consegnato dal presidente del Tribunale
+di appello entro otto giorni dalla pubblicazione dei risultati o, in caso di subingresso, dal deposito
+dell’accettazione del subingresso.
+2Con il rilascio della dichiarazione di fedeltà gli eletti entrano in carica e gli uscenti cessano la
+funzione.
+3Le credenziali sono rilasciate dall’Ufficio cantonale di accertamento o, in caso di subingresso, dal
+presidente del Tribunale di appello.
+Capitolo quinto
+Elezione dei deputati al Consiglio degli Stati
+Sistema di elezione
+1I deputati al Consiglio degli Stati sono eletti dal popolo ogni quattro anni con il sistema
+Art. 73
+maggioritario.
+2L’elezione ha luogo in un circondario unico costituito dall’intero Cantone, contemporaneamente
+all’elezione dei deputati al Consiglio nazionale.
+Capitolo sesto
+Elezione dei giudici di pace e dei loro supplenti
+Sistema di elezione
 Art. 74
-spettano, i proponenti della lista o il loro rappresentante a ciò espressamente autorizzato, possono
-completarla fino al numero di seggi che le sono stati assegnati entro tre giorni dalla proclamazione
-dei risultati con atto da inoltrare al presidente dell’ufficio cantonale di accertamento accompagnato
-dall’adesione scritta dei nuovi candidati.
-2Il presidente procede all’esame della notifica come nel caso di deposito di una lista e alla
-proclamazione degli eletti secondo le norme che regolano l’elezione tacita.
-3Se non si intendesse o non si potesse completare la lista, si procede all’elezione complementare
-conformemente a quanto stabilito dall’art. 78.
-Proclamazione degli eletti
-1Stabilito per ogni gruppo il numero dei seggi spettanti a ciascun circondario ed alle
+I giudici di pace e i giudici di pace supplenti sono eletti dal popolo nel comprensorio
+corrispondente alla loro giurisdizione, con il sistema maggioritario.
+Data dell’elezione
 Art. 75
-candidature cantonali, l’ufficio proclama eletti i candidati che hanno ottenuto il maggior numero di
-voti.
-2L’elenco dei subentranti di ogni gruppo è suddiviso in candidati di circondario e candidati
-cantonali.
-Dimissioni
+Le elezioni dei giudici di pace e dei loro supplenti hanno luogo ogni dieci anni entro il 30
+aprile, in una data fissata dal Consiglio di Stato.
+Capitolo settimo
+Elezione del Consiglio comunale e del Municipio
+Elezione del Consiglio comunale
+a) ripartizione
+1La somma dei voti di tutte le liste è divisa per il numero dei seggi da assegnare. Se il
 Art. 76
-L’eletto che si dimette e il candidato che rinuncia al subingresso sono stralciati
-dall’elenco.
-Subingresso di deputati
-1In caso di vacanza viene proclamato eletto il primo dei candidati subentranti nel
-Art. 77
-circondario, se il sostituendo era stato assegnato al circondario, ed il primo dei candidati
-subentranti cantonali, se il sostituendo era candidato cantonale.
-2Se l’elenco dei subentranti nel circondario è esaurito, si proclama eletto il primo dei candidati
-cantonali subentranti; se tutti i candidati cantonali sono stati proclamati eletti, spetta al gruppo di
-designare il subentrante.
-3Le credenziali sono rilasciate dall’ufficio presidenziale del Gran Consiglio.
-Elezione in difetto di subentranti
-Art. 78
-In difetto di subentranti, qualora i proponenti non facessero uso della facoltà di
-designazione loro spettante, si procede all’elezione complementare ritenuto che:
-a) l’elezione complementare di un solo deputato avviene a maggioranza assoluta;
-b) l’elezione complementare di due o più deputati, avviene secondo le norme relative alle
-elezioni generali con l’inflessione che il quoziente, in tal caso, è dato dal totale dei voti di
-gruppo diviso per il numero dei deputati da eleggere più uno, e che alla ripartizione
-partecipano anche i gruppi che hanno ottenuto un numero di suffragi superiore alla metà del
-quoziente.
-Elezione tacita
-Art. 79
-In caso di elezione tacita i candidati sono proclamati eletti in seduta pubblica dal
-Consiglio di Stato, che rilascia loro le credenziali.
-Capitolo IV
-Elezione del Consiglio di Stato
-
-56
+risultato non è un numero intero, esso è approssimato al numero intero superiore. Il numero ottenuto
+costituisce il quoziente elettorale.
+2Le liste che non hanno raggiunto il quoziente non partecipano alla ripartizione.
+3Nella prima ripartizione, a ciascuna lista sono assegnati tanti seggi quante volte il quoziente
+elettorale è contenuto nel totale dei suoi voti.
+4Nella seconda ripartizione, i seggi non ancora assegnati vengono attribuiti alle liste aventi le
+maggiori frazioni. La maggiore frazione è costituita dal numero di voti della lista meno il numero dei
+seggi già assegnati moltiplicato per il quoziente elettorale.
+5In caso di parità di frazione, il seggio è assegnato alla lista che ha ottenuto il numero maggiore di
+voti; se le liste a parità di frazione hanno pari voti, il seggio è attribuito per sorteggio.
+6I seggi non assegnati nella prima e nella seconda ripartizione sono attribuiti alle liste con il numero
+maggiore di voti.
 
 14
 
-Lett. modificata dalla L 16.10.2006; in vigore dal 1.1.2007 - BU 2006, 507.
-
 150.100
-Ripartizione, quoziente elettorale
-1Per l’elezione del Consiglio di Stato la ripartizione dei seggi fra i gruppi si effettua in
+b) circondari
+1Al fine di garantire una rappresentanza locale, se il regolamento comunale lo prevede,
+Art. 77
+nell’elezione del Consiglio comunale le liste possono suddividere le candidature tra i circondari
+elettorali.
+2I circondari devono essere stabiliti nel regolamento comunale.
+3La ripartizione dei seggi tra i circondari avviene secondo la procedura dell’articolo 69 capoversi 37.
+Elezione del Municipio: ripartizione
+1La somma dei voti di tutte le liste è divisa per il numero dei seggi da assegnare,
+Art. 78
+aumentato di uno. Il numero intero immediatamente superiore al risultato della divisione costituisce
+il quoziente elettorale.
+2Nella prima ripartizione, a ciascuna lista sono assegnati tanti seggi quante volte il quoziente
+elettorale è contenuto nel totale dei suoi voti.
+3Nelle ripartizioni successive, i seggi non ancora assegnati vengono attribuiti alle liste secondo la
+procedura seguente finché tutti i seggi sono stati attribuiti:
+a) il numero dei voti della lista è diviso per il numero dei seggi già assegnatile, aumentato di uno;
+b) la lista che ottiene il maggiore quoziente ottiene il seggio.
+4In caso di parità di quozienti, il seggio è assegnato alla lista con il numero maggiore di voti; in caso
+di ulteriore parità, il seggio è attribuito per sorteggio.
+Designazione dei membri supplenti del Municipio
+1Se i supplenti sono più di due, le cariche di membro supplente del Municipio sono
+Art. 79
+assegnate alle liste proporzionalmente ai voti ottenuti nell’elezione del Municipio, applicando per
+analogia l’articolo 78.
+2Se i supplenti sono due, i seggi sono assegnati alla lista che ha ottenuto la maggioranza assoluta
+dei voti; se ciò non è il caso, i seggi sono assegnati alle due liste che hanno conseguito il numero
+maggiore di voti.
+3Nel caso di elezione tacita, la ripartizione è effettuata per analogia sulla base dei seggi assegnati
+alle liste; nel caso in cui le liste hanno pari diritto e non vi è accordo tra i proponenti delle liste, i
+seggi sono attribuiti per sorteggio.
+4Entro cinque giorni dalla pubblicazione dei risultati, tre quinti dei proponenti o il loro
+rappresentante a ciò espressamente autorizzato designano i nomi dei membri supplenti del
+Municipio spettanti alla lista.
+5Nel caso di vacanza, tre quinti dei proponenti o il rappresentante autorizzato ai sensi del
+capoverso 4 possono designare il nome del sostituto entro il termine di trenta giorni fissato al
+rappresentante della lista dal Municipio.
+6Se entro il termine fissato non viene fatto uso del diritto di designare i membri supplenti, tale diritto
+è assegnato, secondo i medesimi principi dei capoversi precedenti, alle altre liste.
+Dichiarazione di fedeltà e rilascio delle credenziali
+a) Consiglio comunale
+1I candidati eletti nel Consiglio comunale rilasciano la dichiarazione di fedeltà alla
 Art. 80
-base al quoziente risultante dalla divisione della somma dei voti validi ottenuti dai singoli gruppi
-per il numero dei seggi da assegnare aumentati di uno.
-2Ad ogni gruppo sono assegnati tanti seggi quante volte il quoziente è contenuto nel totale dei
-suoi voti.
-3I seggi restanti sono ripartiti dividendo il numero dei voti ottenuti da ogni gruppo per quello dei
-seggi già assegnatigli aumentato di uno, ritenuto:
-a) che al gruppo che ottiene il maggior quoziente è assegnato un ulteriore seggio;
-b) che l’operazione va ripetuta fino alla ripartizione di tutti i seggi.
-4In caso di parità delle frazioni, la precedenza è data al gruppo maggiore; se i gruppi con pari
-frazioni hanno anche pari voti, decide la sorte.
-Facoltà di designazione dopo la ripartizione
+Costituzione e alle leggi firmando l’attestato che viene loro consegnato dal presidente del Consiglio
+comunale nella seduta costitutiva o in una seduta successiva.
+2Le credenziali dei membri del Consiglio comunale sono rilasciate dall’Ufficio cantonale di
+accertamento; in caso di subingresso o di elezione complementare con il sistema maggioritario,
+esse sono rilasciate dal Municipio.
+b) Municipio
+1I candidati eletti nel Municipio rilasciano la dichiarazione di fedeltà alla Costituzione e
 Art. 81
-Sono applicabili per analogia le disposizioni di cui agli art. 74 e 78, nel caso in cui una
-lista porti un numero di candidati inferiore a quello dei seggi che le spettano.
-Proclamazione degli eletti
-Art. 82
-Stabilito il numero dei seggi spettanti ad ogni gruppo, si proclamano eletti per ogni
-gruppo i candidati che hanno ottenuto il maggior numero di voti.
-Dimissioni
-Art. 83
-L’eletto che si dimette e il candidato che rinuncia al subingresso sono stralciati
-dall’elenco.
-Elezione in difetto di subentranti
-Art. 84
-In difetto di subentranti, qualora i proponenti non facessero uso della facoltà di
-designazione, si procede all’elezione complementare ritenuto che:
-a) l’elezione complementare di non più di due Consiglieri di Stato avviene a maggioranza
-assoluta;
-b) l’elezione complementare di tre o più Consiglieri di Stato avviene secondo le norme stabilite
-per le elezioni generali.
-Elezione tacita
-Art. 85
-In caso di nomina tacita i candidati vengono proclamati eletti in seduta pubblica dal
-presidente del Tribunale d’appello, che rilascia loro le credenziali.
-Dichiarazione di fedeltà alla Costituzione e alle leggi
-1I Consiglieri di Stato rilasciano la dichiarazione di fedeltà alla Costituzione ed alle leggi
-Art. 86
-firmando il relativo attestato che viene loro consegnato dal presidente del Tribunale di appello
-entro otto giorni dalla data della proclamazione.
-2Essi entrano immediatamente in funzione dopo tale atto, contemporaneamente cessano le
-funzioni dei Consiglieri di Stato non eletti.
-Art. 87
-
-…57
-Capitolo V
-Elezione dei deputati al Consiglio degli Stati
-
-Metodo di elezione
-1I deputati al Consiglio degli Stati sono eletti dal popolo ogni quattro anni col sistema
-Art. 88
-della maggioranza assoluta al primo turno.
-2Essi sono sempre rieleggibili.
-3L’elezione ha luogo in un circondario unico costituito dall’intero Cantone, contemporaneamente
-all’elezione dei deputati al Consiglio nazionale.
-
-Art. abrogato dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 50; precedente modifica: BU 2007,
-16.
-57
+alle leggi firmando l’attestato che viene loro consegnato dal giudice di pace entro otto giorni dalla
+pubblicazione dei risultati.
+2Con il rilascio della dichiarazione di fedeltà gli eletti entrano in carica e gli uscenti, compresi il
+Sindaco e i membri supplenti del Municipio, cessano la funzione.
+3Le credenziali dei membri del Municipio sono rilasciate dall’Ufficio cantonale di accertamento; in
+caso di subingresso o di elezione complementare con il sistema maggioritario, esse sono rilasciate
+dal giudice di pace.
 
 15
 
 150.100
-Elezione tacita
-1In caso di elezione tacita i candidati vengono proclamati eletti dal Consiglio di Stato,
-Art. 89
-che rilascia loro le credenziali.
-2La proclamazione ha luogo in seduta pubblica il giorno successivo alla data prevista per
-l’elezione, rispettivamente a quella del subingresso.
-Capitolo VI
-Elezione dei Giudici di pace e dei loro supplenti
-Sistemi di elezione58
-1I Giudici di pace e i supplenti Giudici di pace sono eletti dal popolo per circondari
-Art. 90
-elettorali corrispondenti alla loro giurisdizione, col sistema della maggioranza assoluta.
-2La proclamazione degli eletti avviene analogamente alle disposizioni di cui all’art. 79.
-Art. 91
-
-...59
-
-Data dell’elezione
-Art. 92
-Le elezioni dei Giudici di pace e dei loro supplenti hanno luogo entro il 30 aprile, in una
-data fissata dal Consiglio di Stato.
-Capitolo VII
-Elezione del Consiglio comunale e del Municipio
-Elezione del Consiglio comunale;
-quoziente elettorale, ripartizione60
-1Per l’elezione del Consiglio comunale, la ripartizione dei seggi fra i gruppi si effettua in
-Art. 93
-base al quoziente elettorale, costituito dalla somma dei voti conseguiti dai singoli gruppi per il
-Consiglio comunale divisa per il numero dei seggi; se detta somma non è esattamente divisibile, si
-tiene conto della frazione sino alla seconda cifra decimale.61
-2Ciascun gruppo ha diritto di avere tanti seggi quante volte il quoziente elettorale è contenuto nel
-numero dei voti da esso conseguiti.
-3Le liste che non hanno raggiunto il quoziente non partecipano alla ripartizione.
-4I seggi non assegnati per quoziente intero vengono attribuiti ai gruppi aventi le maggiori frazioni.
-5In caso di parità di frazione, la precedenza spetta al gruppo che ha ottenuto il maggior numero di
-voti; se i gruppi a parità di frazione hanno pari voti, decide la sorte.
-6I seggi che non possono essere assegnati per quoziente o per frazione vengono attribuiti al
-gruppo che oltre il quoziente ha ottenuto la maggior frazione.
-Circondari62
-Art. 93a63 1Per l’elezione del Consiglio comunale, il Regolamento comunale può riconoscere il
-diritto dei gruppi alla rappresentanza locale.
-2A tale scopo il Regolamento comunale può stabilire circondari elettorali.
-3La ripartizione dei seggi avviene come all’art. 73.
-4All'istituzione, soppressione o modifica dei circondari si applicano le disposizioni vigenti per il
-numero di consiglieri comunali.
-
-Nota marginale modificata dalla L 26.1.2009; in vigore dal 1.1.2009 - BU 2009, 159.
-Art. abrogato dalla L 26.1.2009; in vigore dal 1.1.2009 - BU 2009, 159.
-60 Nota marginale modificata dalla L 16.12.2002; in vigore dal 1.1.2004 - BU 2003, 72.
-61 Cpv. modificato dalla L 16.12.2002; in vigore dal 1.1.2004 - BU 2003, 72.
-62 Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 60.
-63 Art. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 60.
-58
-59
-
+Capitolo ottavo
+Elezione del Sindaco
+Data e sistema di elezione
+1Il Sindaco viene eletto fra i membri del Municipio con il sistema maggioritario, la quarta
+Art. 82
+domenica successiva a quella fissata per l’elezione del Municipio.
+2Nel caso di elezione tacita del Municipio, l’elezione del Sindaco ha luogo la domenica in cui è
+fissata l’elezione per il Municipio.
+Convocazione dell’assemblea
+1L’avviso di convocazione dell’assemblea con l’indicazione della data dell’elezione e del
+Art. 83
+termine per la presentazione delle proposte di candidati è pubblicato all’albo comunale con i risultati
+dell’elezione del Municipio o, nel caso di elezione tacita, con la pubblicazione del nome degli eletti;
+l’articolo 15 capoverso 1 lettera b non è applicabile.
+2Le proposte di candidatura alla carica di Sindaco devono essere depositate entro le ore 18.00 del
+giovedì successivo all’elezione del Municipio.
+3Nel caso di elezione tacita del Municipio, le proposte di candidatura devono essere depositate entro
+le ore 18.00 del lunedì successivo alla pubblicazione degli eletti.
+4Le proposte di candidatura diventano definitive alle ore 18.00 del lunedì successivo al giorno di
+deposito; entro questo termine possono essere depositate la dichiarazione di rinuncia e il ritiro della
+candidatura.
+5Nell’elezione del Sindaco non è dovuta la cauzione.
+Sindaco ad interim
+1Prima dell’elezione del Sindaco le sue funzioni sono assunte dal membro del Municipio
+Art. 84
+che ha ottenuto il numero maggiore di voti.
+2In caso di parità di voti tra due o più membri del Municipio e in caso di elezione tacita, le funzioni
+sono assunte dal Sindaco in carica nel precedente quadriennio se figura fra gli eletti e, in caso
+contrario, dal membro più anziano per carica, subordinatamente per età. Se tutti i membri del
+Municipio sono di nuova elezione, le funzioni di Sindaco sono assunte dal membro più anziano per
+età.
+Dichiarazione di fedeltà e rilascio delle credenziali
+1Il candidato eletto alla carica di Sindaco rilascia la dichiarazione di fedeltà alla
+Art. 85
+Costituzione e alle leggi firmando l’attestato consegnatogli dal giudice di pace entro otto giorni dalla
+pubblicazione dei risultati.
+2Le credenziali sono rilasciate dal giudice di pace.
+Capitolo nono
+Disposizioni varie
+Incompatibilità per parentela
+1Se risultano contemporaneamente eletti sulla medesima lista o su liste diverse due o
+Art. 86
+più candidati in grado di parentela incompatibile, è proclamato eletto quello che ha ottenuto il numero
+maggiore di voti.
+2In caso di parità di voti, l’elezione viene determinata per sorteggio dal Consiglio di Stato o
+dall’Ufficio cantonale di accertamento o, nelle elezioni comunali, dal Municipio.
+3Se in occasione di un subingresso o di un’elezione complementare risulta eletto un candidato in
+grado di parentela incompatibile con una persona già in carica, rimane in carica quest’ultima.
+4Se risultano eletti un candidato alla carica principale e un candidato a quella di supplente in grado
+di parentela incompatibile, entra in carica il primo, anche se eletto in un’elezione complementare.
+5Il candidato escluso viene inserito come primo subentrante della lista dei non eletti.
+6Qualora l’incompatibilità sopraggiunga successivamente, si applicano per analogia i capoversi 14.
+7Sono riservati gli ulteriori casi di incompatibilità per parentela previsti nelle leggi speciali.
+Incompatibilità per funzione
+1Nell’elezione del Gran Consiglio, l’eletto o il subentrante che occupa una funzione
+Art. 87
+incompatibile o l’eletto nel caso in cui l’incompatibilità sopraggiunga successivamente decade dalla
+carica sei mesi dopo l’accertamento dell’incompatibilità, a meno che questa nel frattempo sia
+caduta.
 16
 
 150.100
-Elezione del Municipio;
-quoziente elettorale, ripartizione
-Art. 93b64 1Per l’elezione del Municipio la ripartizione dei seggi fra i gruppi si effettua in base al
-quoziente risultante dalla divisione della somma dei voti validi ottenuti dai singoli gruppi per il
-numero dei seggi da assegnare aumentati di uno.
-2Ad ogni gruppo sono assegnati tanti seggi quante volte il quoziente è contenuto nel totale dei
-suoi voti.
-3I seggi restanti sono ripartiti dividendo il numero dei voti ottenuti da ogni gruppo per quello dei
-seggi già assegnatigli aumentato di uno, ritenuto:
-a) che al gruppo che ottiene il maggior quoziente è assegnato un ulteriore seggio;
-b) che l’operazione va ripetuta fino alla ripartizione di tutti i seggi.
-4In caso di parità delle frazioni, la precedenza è data al gruppo maggiore; se i gruppi con pari
-frazioni hanno anche pari voti, decide la sorte.
-Designazione dei supplenti municipali
-Art. 9465 1Le cariche di supplenti municipali sono assegnate ai gruppi che hanno presentato liste
-proporzionalmente ai suffragi ottenuti nell’elezione del Municipio e secondo l’art. 93b.66
-2Se i supplenti sono due, i seggi sono assegnati alla lista che ha ottenuto la maggioranza assoluta
-dei voti; se ciò non è il caso, i seggi sono assegnati alle due liste che hanno conseguito il maggior
-numero di voti.
-3Entro tre giorni dalla proclamazione dei risultati, i proponenti o il loro rappresentante a ciò
-espressamente autorizzato designano i nomi dei supplenti municipali spettanti al gruppo.
-Facoltà di ulteriore designazione
-1Se il numero dei candidati proposti è inferiore a quello dei seggi spettanti al gruppo, i
-Art. 95
-proponenti o il loro rappresentante a ciò espressamente autorizzato possono completarlo entro
-dieci giorni dalla proclamazione, mediante notifica alla cancelleria comunale, accompagnato
-dall’adesione scritta dei nuovi candidati.
-2Se non si intendesse o non si potesse completare la lista, si procede all’elezione complementare
-conformemente a quanto stabilito dall’art. 96.
-Norme speciali
-Art. 96
-Nel caso di elezione di consiglieri comunali o di municipali in difetto di subentranti, si
-applicano gli art. 78 e 84.
-Proclamazione degli eletti
-Art. 97
-Stabilito il numero dei seggi spettanti ad ogni singolo gruppo, si proclamano eletti per
-ogni gruppo i candidati che hanno ottenuto il maggior numero di voti per la carica di consigliere
-comunale e di municipale.
-Elezione tacita
-1In caso di elezione tacita, il Giudice di pace, entro il sabato successivo alla data
-Art. 98
-prevista per l’elezione, alla data del subingresso o dalla designazione per difetto di subentrante,
-proclama eletti in seduta pubblica i municipali e supplenti che rilasciano la dichiarazione di fedeltà
-alla Costituzione ed alle leggi.
-2Il Giudice di pace rilascia le credenziali ai municipali eletti.
-3Il Municipio nei tre giorni successivi proclama eletti i consiglieri comunali e rilascia loro le
-credenziali.
-Dichiarazione di fedeltà alla Costituzione ed alle leggi
-1I municipali ed i supplenti rilasciano la dichiarazione di fedeltà alla Costituzione ed alle
-Art. 99
-leggi firmando il relativo attestato che viene loro consegnato dal Giudice di pace, entro tre giorni
-dalla data della proclamazione.
-2Essi entrano immediatamente in funzione dopo il rilascio della dichiarazione di fedeltà alla
-Costituzione e alle leggi; contemporaneamente cessano le funzioni dei municipali e dei supplenti
-non eletti.
-Numero dell’art. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 60; introdotto dalla
-L 16.12.2002 - BU 2003, 72.
-65 Art. modificato dalla L 31.1.2000; in vigore dal 7.4.2000 - BU 2000, 107.
-66 Cpv. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 60.
-64
+2Sono riservati i casi di incompatibilità per funzione previsti nelle leggi speciali.
+
+Incompatibilità per carica e diritto di opzione
+1L’autorità che rilascia le credenziali fissa all’eletto che occupa una carica incompatibile
+Art. 88
+un termine di cinque giorni per depositare alla Cancelleria dello Stato o alla cancelleria comunale la
+dichiarazione di esercizio del diritto di opzione.
+2Se l’eletto non opta, si ritiene abbia rinunciato alla carica o alle cariche di più recente elezione.
+3Il rilascio della dichiarazione di fedeltà alla Costituzione e alle leggi equivale ad opzione.
+Dichiarazione di fedeltà alla Costituzione e alle leggi
+Art. 89
+L’eletto a una carica secondo la presente legge rilascia la dichiarazione di fedeltà alla
+Costituzione e alle leggi e firma l’attestato che gli viene consegnato dall’autorità designata, del
+seguente tenore:
+«Mi impegno sul mio onore a osservare fedelmente le Costituzioni federale e cantonale e le leggi e
+ad adempiere coscienziosamente tutti i doveri del mio ufficio».
+Notifica dei contributi
+a) obbligo di notifica
+1I partiti politici cantonali e le loro sezioni notificano alla Cancelleria dello Stato entro il
+Art. 90
+31 gennaio il nome dei singoli donatori e l’ammontare dei contributi eccedenti complessivamente
+l’importo di 10’000 franchi ricevuti nel corso dell’anno precedente; per sezioni si intendono in
+particolare le associazioni riconosciute dal partito o che hanno un rapporto stretto con lo stesso,
+nonché i suoi organi territoriali sovracomunali.
+2I candidati alle elezioni cantonali notificano alla Cancelleria dello Stato il nome dei singoli donatori
+e l’ammontare dei contributi eccedenti complessivamente l’importo di 5’000 franchi entro il termine
+di tre giorni da quando le liste e le candidature sono divenute definitive; se il contributo è versato
+dopo tale momento, il termine di tre giorni decorre dal momento del versamento.
+3I comitati di sostegno per una votazione cantonale notificano alla Cancelleria dello Stato il nome
+dei singoli donatori e l’ammontare dei contributi eccedenti complessivamente l’importo di 5’000
+franchi entro il termine di tre giorni dalla pubblicazione del decreto di convocazione nel Foglio
+ufficiale; se il contributo è versato dopo tale momento, il termine di tre giorni decorre dal momento
+del versamento.
+4La Cancelleria dello Stato pubblica le notifiche nel Foglio ufficiale.
+5I capoversi 1-3 si applicano per analogia anche ai partiti politici comunali e alle loro sezioni, ai
+candidati alle elezioni comunali e ai comitati di sostegno per una votazione comunale; le notifiche
+sono comunicate alla cancelleria comunale, la quale le pubblica all’albo comunale per un periodo di
+quindici giorni.
+b) sanzioni
+1Chi contravviene all’obbligo di notifica è punito con la multa fino a 10’000 franchi,
+Art. 91
+riservato il capoverso 2.
+2Il partito politico cantonale o la sua sezione che contravviene all’obbligo di cui all’articolo 90
+capoverso 1 viene privato in tutto o in parte del contributo versato al suo gruppo parlamentare sulla
+base della legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato del 24 febbraio 2015; se
+il partito politico non beneficia del contributo al gruppo parlamentare, è applicabile il capoverso 1.
+La decisione è di competenza dell’Ufficio presidenziale del Gran Consiglio, la cui decisione è
+impugnabile davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura
+amministrativa del 24 settembre 2013.
+3Riservato il capoverso 2, nel caso dell’articolo 90 capoversi 1-3 il perseguimento incombe al
+Consiglio di Stato; è applicabile la legge di procedura per le contravvenzioni del 20 aprile 2010.
+4Nel caso dell’articolo 90 capoverso 5 il perseguimento incombe al Municipio; sono applicabili gli
+articoli 145 e seguenti della legge organica comunale del 10 marzo 1987.
+Finanziamento di campagne da parte degli enti pubblici
+1Il Consiglio di Stato e gli enti cantonali di diritto pubblico informano entro tre giorni
+Art. 92
+mediante comunicazione pubblica sulla decisione di versamento di qualsiasi contributo per il
+finanziamento della campagna di una votazione.
+2Il Municipio e gli enti comunali di diritto pubblico informano entro tre giorni mediante pubblicazione
+all’albo comunale sulla decisione di versamento di qualsiasi contributo per il finanziamento della
+campagna di una votazione.
 
 17
 
 150.100
-
-Dimissioni
-Art. 100 L’eletto che si dimette ed il candidato che rinuncia al subingresso sono stralciati
-dall’elenco.
-Capitolo VIII
-Elezione del Sindaco
-Elezione
-a) sistema, data
-Art. 101 1Il Sindaco viene eletto fra i municipali per scrutinio segreto, col sistema della
-maggioranza assoluta, la quarta domenica successiva a quella fissata per l’elezione del
-Municipio.67
-2Egli sta in carica fino al giorno in cui entra in funzione il Municipio di nuova elezione ed è sempre
-rieleggibile.
-b) convocazione dell’assemblea
-Art. 102 1L’avviso di convocazione dell’assemblea con l’indicazione della data dell’elezione e
-del termine per la presentazione delle proposte di candidati è esposto all’albo il lunedì successivo
-alla data fissata per l’elezione del Municipio.
-2Le proposte dei candidati alla carica di Sindaco devono essere presentate alla cancelleria
-comunale entro le ore 18.00 del secondo lunedì successivo all’elezione del Municipio, secondo le
-disposizioni generali di cui alla presente legge.
-Elezione tacita
-Art. 103 1In caso di elezione tacita, il Municipio trasmette gli atti al Giudice di pace, che
-procede, in seduta pubblica, entro tre giorni dalla data prevista per l’elezione, alla proclamazione
-del Sindaco, che rilascia la dichiarazione di fedeltà alla Costituzione ed alle leggi.
-2Il Giudice di pace rilascia le credenziali all’eletto.
-Sindaco ad interim
-Art. 104 1Prima dell’elezione del Sindaco le sue funzioni sono assolte dal municipale che ha
-ottenuto il maggior numero di voti.
-2In caso di parità di voti tra due o più municipali e in caso di elezione tacita, le funzioni sono
-assolte dal Sindaco in carica nel precedente quadriennio se figura fra gli eletti e, in caso contrario,
-dal municipale più anziano per carica, subordinatamente per età. Se tutti i municipali sono di
-nuova elezione, le funzioni di Sindaco provvisorio sono assolte dal municipale più anziano per età.
-Capitolo IX
-Disposizioni varie
-Maggioranza assoluta, definizione
-Art. 105 1La maggioranza assoluta equivale al numero di voti che raddoppiato dà un totale
-superiore di almeno un’unità a quello delle schede valide e computabili.68
-2Per il calcolo della maggioranza assoluta le schede bianche e le schede nulle non sono
-computate.
-Difetto della maggioranza assoluta,
-ulteriori operazioni di voto
-Art. 106 1Nelle elezioni col sistema della maggioranza assoluta, se quest’ultima non è raggiunta
-si ripetono le operazioni di voto la quarta domenica successiva col sistema della maggioranza
-relativa. 69
-2Di ciò viene dato avviso nel Foglio ufficiale in caso di elezioni cantonali e all’albo comunale in
-caso di elezioni comunali.
-Sono esclusi dal turno di ballottaggio i candidati che non ottengono al primo turno un numero di
-voti superiori al 5% delle schede valide e computabili.
-3Se nella seconda operazione di voto si constata parità di voti fra due o più candidati:
-Cpv. modificato dalla L 4.11.2002; in vigore dal 1.2.2003 - BU 2003, 5.
-Cpv. modificato dalla L 24.3.2003; in vigore dal 1.6.2003 - BU 2003, 189.
-69 Cpv. modificato dalla L 4.11.2002; in vigore dal 1.2.2003 - BU 2003, 5.
-67
-68
-
+TITOLO VII
+Iniziativa popolare
+Promotori
+1La domanda di iniziativa popolare deve essere presentata alla Cancelleria dello Stato
+Art. 93
+da almeno cinque e al massimo venti promotori che costituiscono il comitato di iniziativa.
+2Il primo promotore è il rappresentante dei promotori autorizzato ad agire e firmare in loro nome e
+a ricevere le comunicazioni ufficiali, riservate le eccezioni stabilite dalla legge.
+Esame della domanda
+1La Cancelleria dello Stato accerta se la domanda corrisponde alle esigenze formali della
+Art. 94
+legge.
+2Se il titolo o il contenuto dell’iniziativa sono incompleti o si prestano a confusione, la Cancelleria
+dello Stato assegna al rappresentante un termine di dieci giorni per la correzione.
+3In caso di mancata correzione o quando il titolo o il contenuto dell’iniziativa sono contrari all’ordine
+pubblico, la domanda è respinta con decisione della Cancelleria dello Stato.
+4Se la domanda di iniziativa adempie i requisiti, la Cancelleria dello Stato la pubblica nel Foglio
+ufficiale, indicando i nomi dei promotori e fissando il periodo di raccolta delle firme.
+5È riservato l’esame di ricevibilità da parte del Gran Consiglio.
+Requisiti della lista
+1La lista delle firme deve contenere le seguenti indicazioni:
+Art. 95
+a) la denominazione del Comune nel quale i firmatari della lista hanno diritto di voto;
+b) il titolo e il testo dell’iniziativa; nel caso di iniziativa presentata nella forma elaborata, anziché il
+testo, può essere riportato un breve riassunto;
+c) l’indicazione della data di pubblicazione della domanda di iniziativa nel Foglio ufficiale;
+d) una clausola di ritiro incondizionato a favore dei promotori;
+e) i nomi dei promotori, indicando il loro rappresentante;
+f) la punibilità con una pena detentiva sino a tre anni o con una pena pecuniaria di chi commette
+i reati di corruzione elettorale (art. 281 Codice penale svizzero) o di frode elettorale (art. 282
+Codice penale svizzero).
+2La lista che non adempie i requisiti del capoverso 1 è nulla.
+Apposizione della firma
+1L’avente diritto di voto appone la propria firma autografa accanto alle sue generalità, le
+Art. 96
+quali devono figurare scritte a mano e leggibili su una lista intestata al proprio Comune di domicilio.
+2L’avente diritto di voto incapace di scrivere può fare iscrivere il proprio nome e cognome da una
+persona di sua scelta. Questi firma in suo nome e mantiene il silenzio sul contenuto delle istruzioni
+ricevute; in questo caso nella colonna «firma autografa», iscrive in stampatello il proprio nome con
+l’indicazione «per ordine» e appone la propria firma.
+3Egli può firmare una sola volta la stessa domanda.
+4Chiunque contravviene a quanto prescritto dal capoverso 3 è punito dalla Cancelleria dello Stato
+con una multa fino ad un massimo di 1’000 franchi, riservate le sanzioni previste dal Codice penale
+svizzero.
+Raccolta delle firme
+1La raccolta delle firme è libera.
+Art. 97
+2I promotori possono depositare le liste nelle cancellerie comunali affinché vengano messe a
+disposizione dei cittadini, nelle ore di apertura della cancelleria comunale.
+3La cancelleria comunale annuncia entro il giorno successivo l’avvenuto deposito, nonché gli orari
+di apertura della cancelleria comunale, mediante pubblicazione all’albo.
+4L’uso del suolo pubblico per la raccolta organizzata delle firme richiede l’autorizzazione preventiva
+del Municipio, che stabilisce le condizioni di tempo e di luogo per la raccolta. L’uso del suolo pubblico
+a tale scopo, come pure il rilascio della necessaria autorizzazione, sono esentati da qualsiasi
+emolumento e sono favoriti in specie in occasione di votazioni o elezioni.
+5Le firme apposte non possono essere ritirate.
+Attestazione di validità delle firme
+1Il funzionario del Comune:
+Art. 98
+a) attesta la validità delle firme depositate entro il termine, apposte dai cittadini iscritti nel Comune
+con diritto di voto in materia cantonale;
 18
 
 150.100
-a)
-
 b)
+c)
+d)
 
-se il seggio da occupare è uno solo, l’operazione di voto viene ripetuta a maggioranza relativa
-la seconda domenica successiva limitatamente ai candidati che hanno ottenuto l’ugual
-numero di voti. Verificandosi ancora parità nella terza operazione di voto, l’elezione viene
-determinata per sorteggio;
-se i seggi da occupare sono più di uno, l’elezione viene determinata per sorteggio.
-
-Ritiro di candidature a operazioni di voto avvenute
-Art. 107 1Nelle elezioni con il sistema della maggioranza assoluta i proponenti di una lista o il
-loro rappresentante a ciò espressamente autorizzato possono ritirare le proposte entro le ore
-18.00 del secondo lunedì successivo alla domenica delle operazioni di voto.
-Entro il medesimo termine un candidato può rinunciare alla candidatura.
-2In questo caso si procede all’immediata pubblicazione nelle forme d’uso.
-3Si procede alla nomina in forma tacita quando per il ritiro di proposte, il numero dei candidati non
-supera quello degli eleggendi.
-Maggioranza relativa
-Art. 108 Nelle elezioni col sistema della maggioranza relativa sono eletti i candidati che hanno
-ottenuto il maggior numero di voti validi computabili.
-Art. 108a …70
-Decesso di un candidato
-Art. 109 1Se un candidato decede prima che le liste diventino definitive, l’autorità competente
-assegna al rappresentante del gruppo interessato un termine di tre giorni per provvedere alla sua
-sostituzione e procede alla pubblicazione del nome del nuovo candidato nelle forme d’uso.
-2In difetto di sostituzione si presume che il gruppo interessato rinuncia a porre una nuova
-candidatura.
-Parità di voti fra i candidati
-Art. 110 In caso di parità di voti fra i candidati dello stesso gruppo, se il loro numero supera
-quello degli eletti spettanti al gruppo medesimo, l’ordine di elezione viene determinato per
-sorteggio.
-Incompatibilità per parentela:
-a) nelle elezioni generali
-Art. 111 1Se risultano eletti due o più candidati in grado di parentela incompatibile appartenenti
-ad un medesimo gruppo o a gruppi diversi, è proclamato eletto quello che ha ottenuto il maggior
-numero di voti.
-b) parità di voti
-2In caso di parità di voti, l’elezione viene determinata per sorteggio.
-c) nelle elezioni complementari
-3Verificandosi incompatibilità per parentela a seguito di elezione complementare, la priorità spetta
-a chi è già in carica.
-d) fra membro e supplente
-4Se risultano eletti un candidato alla carica principale ed un supplente in grado di parentela
-incompatibile, appartengano essi al medesimo o a diversi gruppi, si esclude il supplente.
-e) rango dell’escluso
-5L’escluso viene inserito come primo subentrante della lista dei non eletti.
-Incompatibilità per funzione
-Art. 111a71
-È incompatibile con la carica di deputato al Gran Consiglio la funzione di docente
-assunto presso scuole cantonali sulla base di un incarico o di una nomina che superino il 50 per
-cento di grado di occupazione.
-
-Art. abrogato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 60; introdotto dalla L 31.1.2000;
-in vigore dal 7.4.2000 - BU 2000, 107.
-71 Art. introdotto dalla L 4.11.2002; in vigore dal 31.12.2002 - BU 2002, 502.
-70
-
-19
-
-150.100
-Dichiarazione di fedeltà alla Costituzione ed alle leggi
-Art. 112 L’eletto ad una carica secondo la presente legge rilascia la dichiarazione di fedeltà alla
-Costituzione ed alle leggi, firmando il relativo attestato che gli viene consegnato dall’Autorità
-designata, del seguente tenore:
-“Dichiaro di essere fedele alle Costituzioni federale e cantonale, alle leggi e di adempiere
-coscienziosamente tutti i doveri del mio ufficio”.
-Opzione
-Art. 113 1L’ufficio che procede alla proclamazione fissa un termine di cinque giorni agli eletti che
-occupano una carica incompatibile con quella di nuova elezione per esercitare il loro diritto di
-opzione.
-2Se l’eletto non opta, si ritiene abbia rinunciato alla carica o alle cariche di più recente elezione.
-3Il rilascio della dichiarazione di fedeltà alla Costituzione ed alle leggi equivale ad opzione.
-4L’eletto che rinuncia alla carica per opzione è stralciato dall’elenco dei subentranti.
-Finanziamento dei gruppi politici e delle
-campagne elettorali cantonali
-a) partiti e movimenti politici
-Art. 114 1I partiti e i movimenti politici comunicano annualmente alla Cancelleria dello Stato
-l’ammontare dei finanziamenti che eccedono la somma di fr. 10’000.-- annua e l’identità dei
-donatori.
-2La Cancelleria dello Stato provvede a pubblicare immediatamente i dati nel Foglio ufficiale.
-3Il partito o il movimento politico che contravviene all’obbligo di cui al cpv. 1 viene privato in tutto o
-in parte del contributo previsto dal decreto legislativo concernente il finanziamento dei gruppi
-parlamentari con decisione del Consiglio di Stato.
-b) candidati e promotori di iniziative e referendum
-Art. 115 1Entro il termine di trenta giorni antecedente la data dell’elezione ogni candidato alle
-elezioni cantonali deve comunicare alla Cancelleria dello Stato l’ammontare dei finanziamenti che
-eccedono la somma di fr. 5’000.-- e l’identità dei donatori.
-2…72
-3La Cancelleria dello Stato provvede a pubblicare immediatamente i dati nel Foglio ufficiale.
-4Chi contravviene all’obbligo di cui ai cpv. 1 e 2 è punibile con una multa fino a fr. 7'000.-- inflitta
-dal Consiglio di Stato. È applicabile la legge del 20 aprile 2010 di procedura per le
-contravvenzioni.73
-5Le disposizioni di cui ai cpv. da 1 a 4 si applicano anche ai promotori di iniziative e referendum
-sul piano cantonale, rispettivamente ai comitati di sostegno.
-TITOLO VI
-Iniziativa popolare
-Capitolo I
-Norme comuni
-Presentazione della domanda
-Art. 116 1I cittadini che intendono proporre un’iniziativa popolare devono depositare il testo,
-firmato da almeno cinque promotori, alla Cancelleria dello Stato, che procede, previo esame
-preliminare, alla pubblicazione nel Foglio ufficiale.
-2I promotori devono designare un loro rappresentante.
-Esame della domanda
-Art. 117 1Prima della pubblicazione, la Cancelleria dello Stato accerta se la domanda
-corrisponde alle esigenze formali della legge.
-2Se il titolo o il contenuto dell’iniziativa sono incompleti o si prestano a confusione, la Cancelleria
-dello Stato fissa al rappresentante un termine di otto giorni per la rettifica.
-3In caso di mancata rettifica o quando il titolo o il contenuto dell’iniziativa sono contrari all’ordine
-pubblico la domanda è respinta con decisione della cancelleria.
-4E’ riservato l’esame di ricevibilità da parte del Gran Consiglio.
-
-72
-73
-
-20
-
-Cpv. annullato dalla sentenza 1.7.1999 del Tribunale federale; in vigore dal 1.7.1999 - FU 1999, 5138.
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-
-150.100
-Requisiti della lista
-Art. 118 1La lista delle firme deve contenere le seguenti indicazioni:
-a) la denominazione del Comune nel quale i firmatari della lista hanno diritto di voto;
-b) il testo dell’iniziativa. Se si tratta di iniziativa con progetto elaborato, non occorre che lo stesso
-sia riprodotto sulla lista;
-c) l’indicazione con numero e data del Foglio ufficiale nel quale la domanda è stata pubblicata;
-d) una clausola di ritiro incondizionato;
-e) i nomi dei promotori autorizzati a fare la dichiarazione di ritiro;
-f) il testo dell’art. 120.
-2L’inosservanza di una qualunque delle formalità che precedono è motivo di nullità della lista. È
-pure nulla la lista sulla quale manca l’attestazione dell’autorità comunale prescritta nell’art. 122.
-Firme: numero e termine per la raccolta
-Art. 119 1La raccolta delle firme deve avvenire entro sessanta giorni dalla data di pubblicazione
-del testo nel Foglio ufficiale.
-2L’iniziativa che chiede la riforma totale o parziale della Costituzione deve raccogliere l’adesione di
-almeno diecimila cittadini.
-3L’iniziativa in materia legislativa deve raccogliere l’adesione di almeno settemila cittadini.
-4Le date d’inizio e di scadenza dei termini sono pubblicate nel Foglio ufficiale
-contemporaneamente alla domanda.
-Apposizione della firma
-Art. 120 1L’avente diritto di voto appone la propria firma autografa accanto alle sue generalità, le
-quali devono figurare scritte a mano e leggibili su una lista intestata al proprio Comune di
-domicilio.
-L’avente diritto di voto incapace di scrivere può fare iscrivere il proprio nome e cognome da una
-persona di sua scelta. Questi firma in nome dell’incapace e mantiene il silenzio sul contenuto delle
-istruzioni ricevute; in questo caso nella colonna «firma autografa», iscrive in stampatello il proprio
-nome con l’indicazione «per ordine» e appone la propria firma.74
-2Egli può firmare una sola volta la stessa domanda.75
-3Chiunque contravviene a quanto prescritto dal cpv. 2 è punito dalla Cancelleria dello Stato con
-una multa fino ad un massimo di fr. 1’000.--, riservate le penalità previste dal Codice penale.
-Raccolta delle firme
-Art. 121 1La raccolta delle firme è libera.
-2I promotori possono deporre le liste presso i Municipi affinché vengano messe a disposizione dei
-cittadini, nelle ore di apertura della cancelleria comunale.
-3Il Sindaco annuncia entro ventiquattro ore l’avvenuto deposito, nonché gli orari di apertura della
-cancelleria comunale, mediante pubblicazione all’albo.
-4L’uso del suolo pubblico per la raccolta organizzata delle firme, in specie in occasione di votazioni
-o elezioni, richiede l’autorizzazione preventiva del Municipio, che stabilisce le condizioni di tempo
-e di luogo per la raccolta.
-L’uso del suolo pubblico a tal scopo, come pure il rilascio della necessaria autorizzazione, sono
-esentati da qualsiasi emolumento.76
-Attestazione di validità delle firme
-Art. 122 1Il funzionario attestatore esamina se le firme apposte su ogni lista sono di cittadini
-aventi diritto di voto in materia cantonale ed iscritti nel catalogo elettorale del Comune.
-2Stralcia:
-a) le firme plurime, eccetto una;
-b) le firme di cittadini non identificabili;
-c) le firme apposte su liste mancanti dei requisiti di cui all’art. 118;
-d) le firme di non aventi diritto di voto;
-e) le firme consegnate tardivamente.
-3Annulla gli spazi non riempiti da firme.
-4Attesta il numero di firme valide.
-
-Cpv. modificato dalla L 13.12.2006; in vigore dal 1.3.2007 - BU 2007, 61.
-Cpv. modificato dalla L 19.9.2006; in vigore dal 1.1.2007 - BU 2006, 481.
-76 Cpv. modificato dalla L 26.2.2007; in vigore dal 1.5.2007 - BU 2007, 143.
-74
-75
-
-21
-
-150.100
-5Denuncia alla Cancelleria dello Stato le irregolarità constatate in occasione dell’attestazione del
-
-diritto di voto.
+annulla gli spazi non riempiti da firme;
+attesta il numero di firme valide;
+segnala alla Cancelleria dello Stato le irregolarità constatate in occasione dell’attestazione del
+diritto di voto;
+e) registra le firme già vidimate.
+2È nulla:
+a) la firma illeggibile;
+b) la firma di persona non identificabile;
+c) la firma ripetuta;
+d) la firma di stessa mano;
+e) la sottoscrizione che riporta il nome o la firma non manoscritta;
+f) la firma di persona non iscritta nel catalogo elettorale;
+g) la sottoscrizione senza la firma autografa;
+h) la sottoscrizione che riporta la data di nascita errata;
+i)
+la firma già stralciata al momento del deposito della lista.
+3La lista e le firme senza l’attestazione comunale sono nulle.
 Termine per la consegna delle liste
-Art. 123 1Le liste con le firme devono essere depositate dai promotori alla Cancelleria dello
-Stato o presso le cancellerie comunali entro le ore 18.00 dell’ultimo giorno valido per la raccolta
-delle firme.
-2I promotori o i loro rappresentanti possono ritirare le liste depositate in Municipio. Se le liste non
-sono ritirate, il Municipio deve trasmettere entro cinque giorni direttamente alla Cancelleria dello
-Stato tutte quelle consegnate entro le ore 18.00 dell’ultimo giorno utile per la raccolta delle firme.
-3Liste depositate dopo le ore 18.00 dell’ultimo giorno valido per la raccolta delle firme non possono
-più essere considerate.
+1Le liste con le firme devono essere depositate dai promotori alla Cancelleria dello Stato
+Art. 99
+o presso le cancellerie comunali entro le ore 18.00 dell’ultimo giorno valido per la raccolta delle
+firme.
+2Il Municipio trasmette entro cinque giorni direttamente alla Cancelleria dello Stato le liste
+consegnate entro le ore 18.00 dell’ultimo giorno utile per la raccolta delle firme.
+3Le liste depositate dopo le ore 18.00 dell’ultimo giorno valido per la raccolta delle firme sono nulle.
 Accertamento del risultato
-Art. 124 1La Cancelleria dello Stato, entro trenta giorni dalla scadenza del termine di raccolta
-delle firme, accerta se la domanda d’iniziativa ha raggiunto il numero prescritto di firme valide.
-2Essa può procedere presso l’interessato a controlli dell’effettiva, personale sottoscrizione della
-lista.
+Art. 100 1La Cancelleria dello Stato, entro trenta giorni dalla scadenza del termine di raccolta
+delle firme, accerta se la domanda di iniziativa ha raggiunto il numero prescritto di firme valide.
+2Essa può procedere presso l’interessato a controlli dell’effettiva personale sottoscrizione della lista.
 Pubblicazione del risultato
-Art. 125 1La Cancelleria dello Stato pubblica nel Foglio ufficiale il risultato della domanda. Se la
+Art. 101 1La Cancelleria dello Stato pubblica nel Foglio ufficiale il risultato della domanda. Se la
 domanda è riuscita, trasmette gli atti al Gran Consiglio; se il numero delle firme non è raggiunto,
 dichiara la domanda non riuscita.
 2Su richiesta dei promotori la Cancelleria dello Stato è tenuta a mettere loro a disposizione per
 visione le liste con le firme stralciate.
 3Trattandosi di una domanda per la riforma totale della Costituzione, il Consiglio di Stato fissa la
 data della votazione preliminare.
-Procedura in caso di più domande
-Art. 126 1In caso di coesistenza di più domande d’iniziativa popolare, ognuna di esse dovrà
-essere trattata separatamente e sottoposta alla votazione popolare in ordine di data.
-2La priorità è determinata dalla data di presentazione del testo della domanda alla Cancelleria
-dello Stato.
+Ricevibilità
+Art. 102 Il Gran Consiglio esamina preliminarmente la ricevibilità della domanda, verificandone la
+conformità al diritto superiore, l’unità della forma e della materia e l’attuabilità entro un anno dalla
+pubblicazione nel Foglio ufficiale del risultato della domanda.
 Ritiro della domanda
-Art. 127 1La domanda d’iniziativa per la revisione totale della Costituzione può essere ritirata
-sino allo svolgimento della votazione preliminare.
-2Le domande di iniziativa legislativa e di revisione parziale della Costituzione possono essere
-ritirate in qualsiasi tempo ma al più tardi entro otto giorni dalla pubblicazione nel Foglio ufficiale
-delle deliberazioni del Gran Consiglio.
-3Il ritiro dell’iniziativa è annunciato nel Foglio ufficiale.
-Capitolo II
-Norme particolari
-Iniziative costituzionali:
+Art. 103 1La domanda di iniziativa per la revisione totale della Costituzione può essere ritirata fino
+al giorno della pubblicazione del decreto di convocazione nel Foglio ufficiale.
+2La domanda di iniziativa legislativa e la domanda di iniziativa per la revisione parziale della
+Costituzione possono essere ritirate fino a dieci giorni dopo la pubblicazione nel Foglio ufficiale della
+decisione del Gran Consiglio.
+3La dichiarazione di ritiro deve essere sottoscritta dalla maggioranza assoluta dei promotori aventi
+ancora diritto di voto e depositata entro le ore 18.00 del giorno di scadenza.
+4Il ritiro dell’iniziativa è pubblicato nel Foglio ufficiale.
+Iniziativa costituzionale
 a) riforma totale
-Art. 128 1Se la domanda d’iniziativa chiede la riforma totale della Costituzione, il Consiglio di
-Stato dovrà sottoporre preliminarmente e contemporaneamente al popolo il quesito, se intende o
-no rivedere la Costituzione e, in caso affermativo, se il progetto debba essere elaborato dal Gran
-Consiglio o da una Costituente, la quale in tale caso sarà nominata con le norme stabilite per
-l’elezione del Gran Consiglio.
-2Il Gran Consiglio, rispettivamente la Costituente, deve allestire il progetto di riforma totale entro il
-termine di cinque anni, dalla pubblicazione dei risultati della votazione preliminare nel Foglio
-ufficiale.
+Art. 104 1Se la domanda di iniziativa chiede la riforma totale della Costituzione, il Consiglio di
+Stato dovrà sottoporre preliminarmente e contemporaneamente al popolo il quesito, se intende o no
+rivedere la Costituzione e, in caso affermativo, se il progetto debba essere elaborato dal Gran
+Consiglio o da una Costituente, la quale in tale caso sarà eletta con le norme stabilite per l’elezione
+del Gran Consiglio.
+19
+
+150.100
+2Il Gran Consiglio o la Costituente allestisce il progetto di riforma totale entro il termine di cinque
+anni dalla pubblicazione dei risultati della votazione preliminare nel Foglio ufficiale.
+
+b) riforma parziale
+Art. 105 1La domanda di iniziativa può essere presentata in forma di proposta generica o di
+progetto elaborato.
+2Se la domanda di iniziativa per l’adozione o per la modifica o abrogazione di più articoli riguarda
+materie differenti, ciascuna di queste dovrà formare oggetto di una domanda particolare di iniziativa.
+3La Cancelleria dello Stato trasmette la domanda di iniziativa al Gran Consiglio e al Consiglio di
+Stato contemporaneamente alla pubblicazione del risultato nel Foglio ufficiale.
+4Il Consiglio di Stato comunica entro due mesi se intende esprimersi con un rapporto entro un
+termine di nove mesi dalla pubblicazione nel Foglio ufficiale del risultato della domanda di iniziativa.
+c) procedura
+Art. 106 1Se l’iniziativa è presentata in forma generica, il Gran Consiglio elabora il progetto di
+riforma parziale nel senso della domanda, avvalendosi della collaborazione del Consiglio di Stato.
+2Il Gran Consiglio può contrapporre al progetto di iniziativa popolare un proprio progetto sulla stessa
+materia, da sottoporre contemporaneamente alla votazione popolare.
+3Se l’iniziativa è presentata in forma elaborata e il Gran Consiglio aderisce al progetto, esso viene
+sottoposto alla votazione popolare per l’accettazione o il rifiuto. Se non vi aderisce, il Gran Consiglio
+può elaborare un proprio progetto sulla stessa materia, da sottoporre alla votazione popolare
+contemporaneamente a quello dei promotori dell’iniziativa.
+4Il Consiglio di Stato può chiedere una seconda lettura sul controprogetto.
+5In ogni caso, il Gran Consiglio dovrà elaborare un progetto nel senso della domanda di iniziativa,
+dichiarare di accogliere o di respingere la domanda o di opporvi un suo controprogetto entro diciotto
+mesi dalla pubblicazione nel Foglio ufficiale del risultato della domanda di iniziativa.
+6Le decisioni del Gran Consiglio sono pubblicate nel Foglio ufficiale a cura del Consiglio di Stato,
+entro otto giorni, con l’indicazione della data della votazione.
+Iniziativa legislativa
+a) modalità
+Art. 107 1L’iniziativa può essere presentata in forma di proposta generica o di progetto elaborato.
+2Ogni domanda di iniziativa deve comprendere un solo oggetto. Se la domanda si riferisce a materie
+diverse, ciascuna di esse deve essere oggetto di un’iniziativa distinta.
+3La Cancelleria dello Stato trasmette la domanda di iniziativa al Gran Consiglio e al Consiglio di
+Stato contemporaneamente alla pubblicazione del risultato nel Foglio ufficiale.
+4Il Consiglio di Stato comunica entro due mesi se intende esprimersi con un rapporto entro un
+termine di nove mesi dalla pubblicazione nel Foglio ufficiale del risultato della domanda di iniziativa.
+b) procedura
+Art. 108 1Se la domanda di iniziativa popolare non è accolta dal Gran Consiglio, essa viene
+sottoposta al voto popolare.
+2Se la domanda di iniziativa è presentata in forma generica, il Gran Consiglio elabora un progetto
+nel senso della domanda, avvalendosi della collaborazione del Consiglio di Stato.
+3Qualunque sia la forma della domanda di iniziativa, il Gran Consiglio può raccomandarne al popolo
+l’accettazione o la reiezione oppure proporgli di adottare un suo controprogetto sulla stessa materia.
+4Il Consiglio di Stato può chiedere una seconda lettura sul controprogetto.
+5In ogni caso, il Gran Consiglio deve pronunciarsi entro diciotto mesi dalla pubblicazione nel Foglio
+ufficiale del risultato della domanda di iniziativa.
+c) ritiro
+Art. 109 1Non si procede a votazione quando la maggioranza assoluta dei promotori aventi
+ancora diritto di voto ritira la domanda di iniziativa o quando essa è accettata dal Gran Consiglio.
+2È riservato il diritto di referendum.
+Domanda di riforma totale della Costituzione
+Art. 110 1La votazione preliminare sulla domanda di riforma totale della Costituzione deve
+avvenire entro sessanta giorni dalla pubblicazione dei risultati della raccolta delle firme.
+2Nella votazione sono posti i quesiti seguenti:
+«Volete la riforma totale della Costituzione?».
+e in caso affermativo:
+20
+
+150.100
+«Volete che il progetto sia elaborato dal Gran Consiglio o dalla Costituente?».
+3Se la maggioranza si pronuncia in favore della Costituente, il Consiglio di Stato convoca le
+assemblee per l’elezione della Costituente secondo le modalità per l’elezione del Gran Consiglio.
+Domanda di riforma parziale della Costituzione e di iniziativa legislativa: votazione
+Art. 111 1La votazione sulla domanda di riforma parziale della Costituzione e sulla domanda di
+iniziativa legislativa deve aver luogo entro sessanta giorni dalla conclusione delle deliberazioni del
+Gran Consiglio.
+2Se all’iniziativa popolare il Gran Consiglio contrappone un proprio progetto, i cittadini aventi diritto
+di voto devono decidere, in un’unica votazione, se preferiscono l’iniziativa o il controprogetto rispetto
+al diritto vigente; hanno pure la facoltà di accettare o respingere entrambe le proposte e di esprimere
+la loro preferenza nel caso in cui iniziativa e controprogetto vengano accettati.
+3La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle
+domande lasciate senza risposta.
+4Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della domanda
+sussidiaria. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il numero
+maggiore di voti.
+TITOLO VIII
+Referendum
+Requisiti della lista
+Art. 112 La lista delle firme deve contenere le seguenti indicazioni:
+a) la denominazione del Comune nel quale i firmatari della lista hanno diritto di voto;
+b) il titolo dell’atto contro il quale il referendum è proposto;
+c) l’indicazione, con data e numero del Foglio ufficiale, nel quale il testo è stato pubblicato;
+d) la punibilità con una pena detentiva sino a tre anni o con una pena pecuniaria di chi commette
+i reati di corruzione elettorale (art. 281 Codice penale svizzero) o di frode elettorale (art. 282
+Codice penale svizzero).
+Procedura: norme applicabili
+Art. 113 1La raccolta delle firme, l’attestazione comunale, l’accertamento e il controllo delle firme
+avvengono nei modi e nelle forme prescritti per le iniziative.
+2I motivi di nullità delle firme sono quelli stabiliti per le iniziative.
+3Non è ammesso il ritiro della domanda di referendum.
+Pubblicazione del risultato
+Art. 114 1La Cancelleria dello Stato pubblica nel Foglio ufficiale il risultato della domanda.
+2Se il numero prescritto di firme non è raggiunto, la domanda è dichiarata non riuscita.
+3Se il numero di firme è raggiunto, il Consiglio di Stato fissa la data della votazione.
+TITOLO IX
+Iniziativa legislativa e referendum dei Comuni
+Autorità competente
+Art. 115 1La presentazione dell’iniziativa legislativa e del referendum dei Comuni è decisa
+dall’Assemblea comunale o dal Consiglio comunale.
+2Il regolamento comunale può delegare la decisione al Municipio.
+Iniziativa
+a) presentazione della domanda
+Art. 116 1I Comuni che intendono proporre un’iniziativa legislativa devono depositare il testo,
+firmato da almeno tre Comuni promotori, alla Cancelleria dello Stato, che procede, previo esame
+preliminare, alla pubblicazione nel Foglio ufficiale.
+2I promotori devono designare un loro rappresentante.
+3La domanda deve contenere una clausola di ritiro incondizionato e indicare i Comuni promotori
+autorizzati a presentare la dichiarazione di ritiro.
+b) esame della domanda
+Art. 117 Per l’esame della domanda valgono le disposizioni dell’articolo 94.
+
+21
+
+150.100
+Deposito delle adesioni
+Art. 118 Le adesioni dei Comuni devono essere depositate alla Cancelleria dello Stato.
+Altre disposizioni
+Art. 119 1Valgono per analogia le norme sulle iniziative e sui referendum popolari.
+2Il regolamento stabilisce le ulteriori modalità.
+TITOLO X
+Revoca del Consiglio di Stato e del Municipio
+Presentazione della proposta di revoca
+Art. 120 1La proposta di revoca del Consiglio di Stato deve essere firmata da cinquanta elettori;
+essa è presentata all’Ufficio presidenziale del Gran Consiglio ed è pubblicata nel Foglio ufficiale.
+2La proposta di revoca del Municipio deve essere firmata dal numero di elettori prescritto nell’articolo
+45 capoverso 1 lettera a; essa è presentata al Municipio ed è pubblicata all’albo comunale.
+3La proposta di revoca può essere motivata; il Consiglio di Stato e il Municipio hanno il diritto di
+pubblicare ufficialmente le proprie osservazioni.
+Requisiti della lista
+Art. 121 La lista delle firme deve contenere le seguenti indicazioni:
+a) il testo della domanda;
+b) l’indicazione della data di pubblicazione nel Foglio ufficiale o all’albo comunale;
+c) la punibilità con una pena detentiva sino a tre anni o con una pena pecuniaria di chi commette
+i reati di corruzione elettorale (art. 281 Codice penale svizzero) o di frode elettorale (art. 282
+Codice penale svizzero).
+Deposito delle firme
+Art. 122 1Le firme della domanda di revoca del Consiglio di Stato e del Municipio devono essere
+depositate alla Cancelleria dello Stato.
+2Per la domanda di revoca del Municipio, nel computo del numero di firme si tiene conto dei cittadini
+iscritti nel catalogo elettorale al momento della pubblicazione della proposta di revoca all’albo
+comunale, esclusi i cittadini all’estero.
+Accertamento e pubblicazione del risultato della domanda
+Art. 123 1L’Ufficio presidenziale del Gran Consiglio accerta e pubblica il risultato della domanda
+di revoca del Consiglio di Stato nel Foglio ufficiale.
+2La Cancelleria dello Stato, avvalendosi della collaborazione della cancelleria comunale, accerta il
+risultato della domanda di revoca del Municipio e ne fa eseguire la pubblicazione all’albo comunale.
+3Gli articoli 100 e 101 sono applicabili per analogia.
+Votazione
+Art. 124
+
+Il Consiglio di Stato o il Municipio fissa la data della votazione.
+
+Elezione del nuovo Consiglio di Stato o Municipio
+Art. 125 1Se la domanda di revoca del Consiglio di Stato è accolta, l’Ufficio presidenziale del Gran
+Consiglio fissa la data dell’elezione e convoca le assemblee; l’elezione ha luogo entro tre mesi dalla
+pubblicazione del risultato della votazione.
+2Se la domanda di revoca del Municipio è accolta, il Consiglio di Stato fissa la data dell’elezione e
+il Municipio convoca l’assemblea; l’elezione ha luogo entro tre mesi dalla pubblicazione del risultato
+della votazione.
+3Per l’elezione del Sindaco si applicano gli articoli 82 e seguenti.
+Assunzione della carica e periodo di elezione
+Art. 126 1Il Consiglio di Stato e il Municipio revocato restano in funzione sino all’entrata in carica
+dei nuovi membri.
+2I nuovi eletti restano in carica fino allo scadere del periodo in corso.
+Diritto suppletorio
+Art. 127 Sono applicabili per analogia le norme in materia di referendum.
 
 22
 
 150.100
-Iniziative costituzionali
-b) riforma parziale77
-Art. 12978 1La domanda di iniziativa può essere presentata in forma di proposta generica o di
-progetto elaborato.
-2Se la domanda d’iniziativa per l’adozione o per la modificazione o abrogazione di più articoli è
-relativa a materie differenti, ciascuna di queste dovrà formare oggetto di una domanda particolare
-d’iniziativa.
-3La Cancelleria dello Stato trasmette la domanda d’iniziativa al Gran Consiglio e al Consiglio di
-Stato contemporaneamente alla pubblicazione del risultato nel Foglio ufficiale.
-4Il Consiglio di Stato comunica entro due mesi se intende esprimersi con un rapporto entro un
-termine di nove mesi dalla pubblicazione nel Foglio ufficiale del risultato della domanda
-d’iniziativa.
-Ricevibilità
-Art. 130 Se il numero di firme è raggiunto il Gran Consiglio esamina preliminarmente la
-ricevibilità della domanda di iniziativa, verificandone la conformità al diritto superiore, l’unità della
-forma e della materia e l’attuabilità entro un anno dalla pubblicazione nel Foglio ufficiale del
-risultato della domanda.
-Procedura
-a) iniziativa generica o elaborata79
-Art. 13180 1Se l’iniziativa è presentata in forma generica, il Gran Consiglio è tenuto a elaborare il
-progetto di riforma parziale nel senso della domanda e si avvale a tal fine del Consiglio di Stato.81
-1bisÈ in facoltà del Gran Consiglio di contrapporre al progetto di iniziativa popolare un progetto
-proprio sulla stessa materia, da sottoporre contemporaneamente alla votazione popolare.82
-2Se l’iniziativa è presentata in forma elaborata e il Gran Consiglio aderisce al progetto, esso viene
-sottoposto alla votazione popolare per l’accettazione o il rifiuto. Se non vi aderisce, il Gran
-Consiglio può elaborare un progetto proprio sulla stessa materia, da sottoporre alla votazione
-popolare contemporaneamente a quello dei promotori dell’iniziativa.
-3Se il Consiglio di Stato non dà la sua adesione al controprogetto, esso dovrà essere sottoposto a
-una seconda lettura a norma della Costituzione.
-4In ogni caso, il Gran Consiglio dovrà elaborare un progetto nel senso della domanda d’iniziativa,
-dichiarare di accogliere o di respingere la domanda o di opporvi un suo controprogetto entro 18
-mesi dalla pubblicazione nel Foglio ufficiale del risultato della domanda d’iniziativa.
-5Le decisioni del Gran Consiglio sono pubblicate nel Foglio ufficiale a cura del Consiglio di Stato,
-entro otto giorni, con l’indicazione della data della votazione.
-b) caso particolare con varianti83
-Art. 13284 1La domanda di iniziativa generica o elaborata può contenere su singoli oggetti al
-massimo due varianti.
-2Nel primo caso il Gran Consiglio è tenuto a elaborare il progetto di riforma nel senso della
-domanda.
-3In entrambi i casi, il Gran Consiglio può contrapporre alle varianti un progetto proprio sulla stessa
-materia.
-4Per il resto, sono applicabili le disposizioni dell’art. 131.
-Iniziativa legislativa
-a) modalità85
-Art. 13386 1L’iniziativa può essere presentata in forma di proposta generica o di progetto
-elaborato.
-Nota marginale modificata dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-Art. modificato dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-79 Nota marginale modificata dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-80 Art. modificato dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-81 Cpv. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 293.
-82 Cpv. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 293.
-83 Nota marginale modificata dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-84 Art. modificato dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-85 Nota marginale modificata dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-86 Art. modificato dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-77
-78
+TITOLO XI
+Pubblicazioni
+Pubblicazioni
+a) in generale
+Art. 128 1Le pubblicazioni del Consiglio di Stato e dell’Ufficio cantonale di accertamento sono
+effettuate nel Foglio ufficiale.
+2Le pubblicazioni del Municipio, del Sindaco e dell’ufficio elettorale sono effettuate all’albo
+comunale.
+3Sono riservate le disposizioni speciali.
+b) nei casi di urgenza
+Art. 129 Nei casi di urgenza, il Consiglio di Stato può disporre che la pubblicazione determinante
+sia effettuata con altre modalità.
+TITOLO XII
+Termini e rimedi di diritto
+Capitolo primo
+Termini
+Termini
+a) in generale
+Art. 130 1I termini stabiliti dalla presente legge non possono essere né interrotti né sospesi né
+prorogati; non vi sono ferie.
+2Quando la legge prescrive il deposito di un atto, il termine è rispettato quando l’autorità riceve tale
+atto entro le ore 18.00 del giorno della scadenza; negli altri casi si applicano i principi generali della
+procedura amministrativa.
+3Se l’ultimo giorno del termine scade in sabato, in domenica o in un giorno ufficialmente riconosciuto
+come festivo, la scadenza del termine è protratta al prossimo giorno feriale.
+4Nei termini espressi in giorni non viene computato quello dell’intimazione, della pubblicazione o del
+fatto per cui si ricorre.
+b) nella presentazione delle candidature
+Art. 131 Le proposte di candidati, le modifiche delle proposte medesime, le notifiche di candidati,
+nonché le dichiarazioni di ritiro di una proposta devono essere depositate a mano all’autorità o
+all’ufficio competente entro le ore 18.00 del termine di scadenza.
+Capitolo secondo
+Rimedi di diritto
+Ricorso contro il catalogo elettorale
+Art. 132 1Ogni cittadino attivo del Comune può interporre ricorso al Consiglio di Stato contro il
+catalogo elettorale federale, cantonale e comunale del proprio Comune durante il periodo di
+pubblicazione.
+2Contro le decisioni del Consiglio di Stato in materia di catalogo elettorale cantonale e comunale è
+dato ricorso al Tribunale cantonale amministrativo entro il termine di quindici giorni.
+Ricorso contro gli atti della procedura preparatoria
+Art. 133 1Per atti della procedura preparatoria si intendono quelli compiuti fino alla chiusura delle
+operazioni di voto.
+2Contro ogni atto del Municipio o del Sindaco o di un’istanza subordinata nella procedura
+preparatoria delle votazioni o elezioni e in materia di iniziativa, referendum o revoca può essere
+interposto ricorso al Tribunale cantonale amministrativo.
+3Contro ogni atto del Consiglio di Stato o di un’istanza subordinata nella procedura preparatoria
+delle votazioni o elezioni e in materia di iniziativa, referendum o revoca può essere interposto
+reclamo al Consiglio di Stato; la decisione su reclamo è definitiva, riservato il diritto federale.
+4Contro la decisione del Consiglio di Stato in materia di ineleggibilità è dato ricorso al Tribunale
+cantonale amministrativo.
+5Il termine è di tre giorni a decorrere da quello in cui è stato compiuto l’atto che si intende impugnare
+o dalla scoperta del motivo di impugnazione.
 
 23
 
 150.100
-2Ogni domanda di iniziativa deve comprendere un solo oggetto. Se la domanda si riferisce a
+6Il Tribunale cantonale amministrativo o il Consiglio di Stato, previa sommaria indagine, decreta i
+provvedimenti d’urgenza, riservato il ricorso secondo l’articolo 134.
 
-materie diverse, ciascuna di esse deve essere oggetto di un’iniziativa distinta.
-3La Cancelleria dello Stato trasmette la domanda d’iniziativa al Gran Consiglio e al Consiglio di
-Stato contemporaneamente alla pubblicazione del risultato nel Foglio ufficiale.
-4Il Consiglio di Stato comunica entro due mesi se intende esprimersi con un rapporto entro un
-termine di nove mesi dalla pubblicazione nel Foglio ufficiale del risultato della domanda
-d’iniziativa.
-b) ricevibilità
-Art. 134 Il Gran Consiglio esamina preliminarmente la ricevibilità della domanda, verificandone
-la conformità al diritto superiore, l’unità della forma e della materia e l’attuabilità entro un anno
-dalla pubblicazione nel Foglio ufficiale del risultato della domanda.
-c) procedura
-Art. 13587 1Se la domanda di iniziativa popolare in forma elaborata non è accolta dal Gran
-Consiglio, essa viene sottoposta al voto popolare.
-2Se la domanda di iniziativa è presentata in forma generica, il Gran Consiglio è tenuto a elaborare
-un progetto nel senso della domanda e si avvale a tal fine del Consiglio di Stato.88
-3Qualunque sia la forma della domanda di iniziativa, il Gran Consiglio può raccomandarne al
-popolo l’accettazione o la reiezione oppure proporgli di adottare un suo controprogetto sulla stessa
-materia.
-4Se il Consiglio di Stato non dà la sua adesione al controprogetto, esso dovrà essere sottoposto a
-una seconda lettura a norma della Costituzione.
-5In ogni caso, il Gran Consiglio deve pronunciarsi entro 18 mesi dalla pubblicazione nel Foglio
-ufficiale del risultato della domanda d’iniziativa.
-6Le decisioni del Gran Consiglio sono pubblicate nel Foglio ufficiale a cura del Consiglio di Stato,
-entro otto giorni, con l’indicazione della data della votazione.
-Capitolo III
-Delle votazioni sulle domande di iniziativa
-Domanda di riforma totale della Costituzione
-Art. 136 1La votazione preliminare sulla domanda di riforma totale della Costituzione deve
-avvenire entro sessanta giorni dalla pubblicazione dei risultati della raccolta delle firme.
-2Viene sottoposto a votazione popolare il quesito:
-“Volete la riforma totale della Costituzione?”
-e in caso affermativo:
-a) volete che il progetto sia elaborato dal Gran Consiglio?
-oppure
-b) volete che il progetto sia elaborato dalla Costituente?
-3Se la maggioranza si pronuncia in favore della Costituente, il Consiglio di Stato convoca le
-assemblee per l’elezione della Costituente secondo le modalità per l’elezione del Gran Consiglio.
-Domanda di riforma parziale della Costituzione
-e di iniziativa legislativa: votazione
-Art. 137 1La votazione sulla domanda di riforma parziale della Costituzione e sulla domanda di
-iniziativa legislativa deve aver luogo entro sessanta giorni dalla conclusione delle deliberazioni del
-Gran Consiglio.89
-2Se all’iniziativa popolare il Gran Consiglio contrappone un proprio progetto, i cittadini aventi diritto
-di voto devono decidere, in un’unica votazione, se preferiscono l’iniziativa o il controprogetto
-rispetto al diritto vigente; hanno pure la facoltà di accettare o respingere entrambe le proposte e di
-esprimere la loro preferenza nel caso in cui iniziativa e controprogetto vengano accettati.
-3Se la votazione sulla domanda di riforma parziale della Costituzione contiene delle varianti e il
-Gran Consiglio non contrappone un proprio progetto, i cittadini aventi diritto di voto devono
-decidere, in un’unica votazione, se preferiscono la prima o la seconda variante rispetto al diritto
-vigente; hanno pure la facoltà di accettare o respingere entrambe le varianti e di esprimere la loro
-preferenza nel caso in cui entrambe le varianti vengano accettate.
-Art. modificato dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-Cpv. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 293.
-89 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.1.2014 - BU 2013, 505.
-87
-88
+Ricorso contro i risultati delle votazioni e delle elezioni
+Art. 134 1Le decisioni del Consiglio di Stato e dell’Ufficio cantonale di accertamento sono
+definitive, riservato il diritto federale.
+2I ricorsi contro le decisioni di altre autorità devono essere inoltrati al Tribunale cantonale
+amministrativo entro dieci giorni dalla pubblicazione dei risultati.
+3I ricorsi contro i risultati delle elezioni non sospendono l’entrata in carica delle persone elette.
+Ricorso contro le votazioni federali e le elezioni del Consiglio nazionale
+Art. 135 I ricorsi contro le votazioni federali o l’elezione del Consiglio nazionale devono essere
+inoltrati al Consiglio di Stato entro tre giorni dalla scoperta del motivo di impugnazione, ma al più
+tardi il terzo giorno dopo la pubblicazione dei risultati nel Foglio ufficiale.
+Impugnabilità delle decisioni
+Art. 136 Il Consiglio di Stato decide in modo definitivo, salvo diversa disposizione della legge.
+TITOLO XIII
+Sanzioni disciplinari
+Sanzioni disciplinari
+Art. 137 1Il Consiglio di Stato può infliggere multe disciplinari fino a un massimo di 5’000 franchi
+ai membri del Municipio e degli uffici elettorali colpevoli di inosservanza della presente legge e delle
+norme di applicazione.
+2Le infrazioni commesse dagli aventi diritto di voto sono punibili dal Consiglio di Stato con una multa
+fino a un massimo di 1’000 franchi.
+3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+4È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
+Obbligatorietà della carica
+Art. 138 1Ogni eletto dal popolo a una carica pubblica ha l’obbligo di accettarla, a meno che non
+vi ostino ragioni di salute o altri motivi giustificati.
+2Il Consiglio di Stato, e il Gran Consiglio per l’elezione del Governo, può infliggere una multa fino a
+un massimo di 5’000 franchi all’eletto o al subentrante che non accetta la carica senza giustificati
+motivi.
+3Contro le decisioni del Consiglio di Stato o del Gran Consiglio è dato ricorso al Tribunale cantonale
+amministrativo.
+4È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
+TITOLO XIV
+Strumenti tecnici e informatici
+Impiego di strumenti per le operazioni di spoglio
+Art. 139 Per le operazioni di spoglio, il Consiglio di Stato può prevedere l’impiego di strumenti
+tecnici e informatici; sono riservate le disposizioni federali.
+TITOLO XV
+Disposizioni finali
+Disposizioni esecutive
+Art. 140 Il Consiglio di Stato emana le disposizioni di esecuzione della legge.
+Abrogazione del diritto previgente
+Art. 141 La legge sull’esercizio dei diritti politici del 7 ottobre 1998 è abrogata.
+Entrata in vigore
+Art. 142 1Trascorsi i termini per l’esercizio del diritto di referendum e ricevuta l’approvazione della
+Confederazione,1 la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino ufficiale
+delle leggi.
+1
 
 24
 
+Approvata dalla Cancelleria federale: il 30 aprile 2019 - BU 2019, 265.
+
 150.100
-4La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle
+2Il Consiglio di Stato ne fissa l’entrata in vigore.2
 
-domande lasciate senza risposta.
-5Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza
-domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il
-maggior numero di voti del popolo.
-Domanda di riforma parziale della Costituzione
-con varianti e controprogetto: doppio turno
-Art. 138 Nel caso dell’art. 132 cpv. 3 la votazione avviene in due turni. Nel primo turno i cittadini
-aventi diritto di voto devono decidere se preferiscono una o l’altra variante.
-Nel secondo turno, da tenersi entro sessanta giorni, i cittadini aventi diritto di voto devono
-decidere, in un’unica votazione, se preferiscono la variante risultata vincente o il controprogetto
-del Gran Consiglio rispetto al diritto vigente; hanno pure la facoltà di accettare o respingere
-entrambe le proposte e di esprimere la loro preferenza nel caso in cui variante e controprogetto
-vengano accettati.
-Accertamento dei risultati
-Art. 139 1Il Consiglio di Stato mediante decreto accerta l’esito della votazione e pubblica la
-ricapitolazione dei risultati nel Foglio ufficiale.
-2La pubblicazione dell’atto legislativo accettato avviene nella forma e nei termini previsti dalla
-legge.
-Iniziativa legislativa: procedura speciale
-Art. 140 1Non si procede a votazione quando i promotori ritirano la domanda di iniziativa entro
-otto giorni dalla pubblicazione nel Foglio ufficiale della deliberazione del Gran Consiglio e quando
-il Gran Consiglio dichiara di accettare il progetto popolare.
-2È riservato il diritto di referendum.
-TITOLO VII
-Referendum
-Termine per la raccolta delle firme
-Art. 141 1La domanda di referendum deve raccogliere l’adesione di almeno settemila cittadini
-nel termine di quarantacinque giorni dalla pubblicazione nel Foglio ufficiale dell’atto soggetto a
-referendum.
-2La data di scadenza del termine di quarantacinque giorni per la raccolta delle firme è pubblicata
-nel Foglio ufficiale contemporaneamente all’atto legislativo.
-Proponibilità
-Art. 142 1Sottostanno al voto popolare:
-a) Le leggi e i decreti legislativi di carattere obbligatorio generale;
-b) gli atti che comportano una spesa unica superiore a fr. 1'000’000.-- o una spesa annua
-superiore a fr. 250’000.-- per almeno quattro anni;
-c) gli atti di adesione a una convenzione di diritto pubblico di carattere legislativo.
-2Ogni domanda di referendum deve riferirsi a un solo atto legislativo.
-Requisiti della lista
-Art. 143 La lista delle firme deve contenere le seguenti indicazioni:
-a) la denominazione del Comune nel quale i firmatari della lista hanno diritto di voto;
-b) il titolo dell’atto contro il quale il referendum è proposto;
-c) l’indicazione, con data e numero del Foglio ufficiale, nel quale il testo è stato pubblicato;
-d) il testo dell’art. 120.
-Procedura: norme applicabili
-Art. 144 1La raccolta delle firme, l’attestazione municipale, l’accertamento e il controllo delle
-firme avvengono nei modi e nelle forme prescritti per le iniziative.
-2I motivi di nullità delle firme sono quelli stabiliti per le iniziative.
-3Non è ammesso il ritiro della domanda di referendum.
+DISPOSIZIONE TRANSITORIA (BU 2019, 265)
+Il cittadino ticinese all’estero rimane iscritto nel catalogo elettorale comunale e cantonale
+conformemente al diritto previgente fino al 31 dicembre dell’anno successivo all’approvazione da
+parte del Popolo della modifica dell’articolo 30 della Costituzione della Repubblica e Cantone Ticino
+del 14 dicembre 1997.
 
+Pubblicata nel BU 2019, 265.
+
+2
+
+Entrata in vigore: 1° settembre 2019 - BU 2019, 265.
 25
-
-150.100
-Pubblicazione del risultato
-Art. 145 1La Cancelleria dello Stato pubblica nel Foglio ufficiale il risultato della domanda.
-2Se il numero prescritto di firme non è raggiunto, la domanda è dichiarata non riuscita.
-3Se il numero di firme è raggiunto, il Consiglio di Stato fissa la data della votazione.
-Votazione
-Art. 146 1Le votazioni in materia di referendum devono aver luogo entro sessanta giorni dalla
-pubblicazione nel Foglio ufficiale dei risultati della domanda.
-2Il Consiglio di Stato accerta mediante decreto l’esito della votazione e pubblica i risultati nel
-Foglio ufficiale.
-3Se la legge o il decreto legislativo sottoposto a votazione popolare ha raccolto la maggioranza dei
-voti validi, il Consiglio di Stato ne ordina la pubblicazione nel Bollettino ufficiale delle leggi e degli
-atti esecutivi.
-TITOLO VIII
-Iniziativa legislativa e referendum dei Comuni
-Autorità competente
-Art. 147 1La presentazione dell’iniziativa legislativa e del referendum dei Comuni è decisa
-dall’Assemblea comunale o dal Consiglio comunale.
-2Per la presentazione del referendum dei Comuni, il regolamento comunale può prevedere la
-delega della decisione al Municipio.
-Iniziativa.
-Presentazione della domanda
-Art. 148 1I Comuni che intendono proporre un’iniziativa legislativa devono depositare il testo,
-firmato da almeno tre Municipi promotori, alla Cancelleria dello Stato, che procede, previo esame
-preliminare, alla pubblicazione nel Foglio ufficiale.
-2I promotori devono designare un loro rappresentante.
-3La domanda deve contenere una clausola di ritiro incondizionato e i nomi dei promotori
-autorizzati a fare la dichiarazione di ritiro.
-Esame della domanda
-Art. 149 Per l’esame della domanda valgono le disposizioni dell’art. 117.
-Raccolta e termine per la consegna delle adesioni
-Art. 150 1La raccolta delle adesioni deve avvenire entro sessanta giorni dalla data di
-pubblicazione del testo nel Foglio ufficiale.
-2Le adesioni dei Comuni devono essere depositate dai promotori alla Cancelleria dello Stato entro
-le 18.00 dell’ultimo giorno valido per la presentazione dell’iniziativa.
-Referendum
-Art. 151 La domanda di referendum deve essere depositata alla Cancelleria dello Stato, munita
-delle decisioni degli organi comunali competenti, entro le 18.00 dell’ultimo giorno valido per la sua
-presentazione, vale a dire entro quarantacinque giorni dalla pubblicazione nel Foglio ufficiale.
-Altre disposizioni
-Art. 152 1Valgono per analogia le norme dei Titoli VI e VII.
-2Il regolamento stabilisce le ulteriori modalità.
-TITOLO IX
-Della revoca del Consiglio di Stato e del municipio90
-Presentazione della proposta di revoca91
-Art. 15392 1La proposta di revoca del Consiglio di Stato deve essere firmata da cinquanta elettori;
-essa è presentata all’ufficio presidenziale del Gran Consiglio ed è pubblicata nel Foglio ufficiale.
-
-Sottotitolo modificato dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-Nota marginale modificata dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-92 Art. modificato dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-90
-91
-
-26
-
-150.100
-2La
-
-proposta di revoca del municipio deve essere firmata dal numero di elettori prescritto
-nell’articolo 58 capoverso 1 lettera a; essa è presentata al municipio ed è pubblicata all’albo
-comunale.
-3La proposta di revoca può essere motivata; il Consiglio di Stato e il municipio hanno il diritto di
-pubblicare ufficialmente le proprie osservazioni.
-Requisiti della lista93
-Art. 15494 La lista delle firme deve contenere le seguenti indicazioni:
-a) il testo della domanda;
-b) l’indicazione della data di pubblicazione nel Foglio ufficiale o all’albo comunale;
-c) il testo dell’art. 120.
-Deposito della domanda95
-Art. 15596 1Le domande di revoca del Consiglio di Stato e del municipio devono essere depositate
-alla Cancelleria dello Stato.
-2Per la domanda di revoca del municipio, nel computo del numero di firme si tiene conto dei
-cittadini iscritti nel catalogo elettorale al momento della pubblicazione della proposta di revoca
-all’albo comunale, esclusi i cittadini all’estero.
-Accertamento e pubblicazione del risultato
-della domanda97
-Art. 15698 1L’ufficio presidenziale del Gran Consiglio accerta e pubblica il risultato della domanda
-di revoca del Consiglio di Stato nel Foglio ufficiale.
-2La Cancelleria dello Stato, avvalendosi della collaborazione della cancelleria comunale, accerta il
-risultato della domanda di revoca del municipio e ne fa eseguire la pubblicazione all’albo
-comunale.
-3Gli art. 124 e 125 sono applicabili per analogia.
-Elezione del nuovo Consiglio di Stato
-o municipio99
-Art. 157100 1Se la domanda di revoca del Consiglio di Stato è accolta, l’ufficio presidenziale del
-Gran Consiglio fissa la data dell’elezione e convoca le assemblee; l’elezione ha luogo entro tre
-mesi dalla pubblicazione del risultato della votazione.
-2Se la domanda di revoca del municipio è accolta, il Consiglio di Stato fissa la data dell’elezione e
-il municipio convoca l’assemblea conformemente all’articolo 19; l’elezione ha luogo entro tre mesi
-dalla pubblicazione del risultato della votazione.
-3Per l’elezione del Sindaco si applicano gli art. 101 e seguenti.
-Assunzione della carica e periodo
-di nomina101
-Art. 158102 1Il Consiglio di Stato e il municipio revocato restano in funzione sino all’entrata in carica
-dei nuovi membri.
-2I nuovi eletti restano in carica fino allo scadere del periodo in corso.
-TITOLO X
-Termini, rimedi di diritto e disposizioni penali
-Capitolo I
-Termini
-
-Nota marginale modificata dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-Art. modificato dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-95 Nota marginale modificata dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-96 Art. modificato dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-97 Nota marginale modificata dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94; BU 2013, 17.
-98 Art. modificato dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94; BU 2013, 17.
-99 Nota marginale modificata dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-100 Art. modificato dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-101 Nota marginale modificata dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-102 Art. modificato dalla L 15.12.2010; in vigore dal 4.2.2011 - BU 2011, 94.
-93
-94
-
-27
-
-150.100
-Termini
-a) in generale
-Art. 159 1I termini stabiliti dalla presente legge non possono essere né interrotti né sospesi. Essi
-si reputano ossequiati quando la consegna dell’atto è fatta all’autorità entro le ore 18.00 del giorno
-della scadenza, rispettivamente all’ufficio postale entro la mezzanotte del giorno della scadenza.
-2Il termine che scade in domenica, o in altro giorno festivo ufficiale, è prorogato al giorno feriale
-immediatamente successivo.
-3Nei termini espressi in giorni non viene computato quello dell’intimazione, della pubblicazione o
-del fatto per cui si ricorre.
-b) nella presentazione delle candidature
-Art. 160 Le proposte di candidati, le modificazioni delle proposte medesime, le notifiche di
-candidati, nonché le dichiarazioni di ritiro di una proposta devono essere depositate a mano
-all’autorità o all’ufficio competente entro le ore 18.00 del termine ultimo di scadenza.
-Capitolo II
-Rimedi di diritto
-I. Ricorso
-1. contro il catalogo elettorale:
-a) principio
-Art. 161 1Ogni cittadino attivo del Comune può interporre ricorso al Consiglio di Stato contro il
-catalogo elettorale federale, cantonale e comunale del proprio Comune.
-2Contro le decisioni del Consiglio di Stato in materia di catalogo elettorale cantonale e comunale è
-dato ricorso al Tribunale cantonale amministrativo.103
-b) termini
-Art. 162 Contro il catalogo elettorale si può ricorrere entro i seguenti termini:
-a) nel caso di pubblicazione annuale, durante il periodo di esposizione;
-b) nel caso di variazione, durante l’intero periodo di pubblicazione della variante medesima.
-2. contro gli atti della procedura preparatoria
-Art. 163104 1Contro ogni atto del Municipio o del Sindaco nella procedura preparatoria delle
-votazioni o elezioni come pure di raccolta di firme per iniziative o referendum può essere
-interposto ricorso al Tribunale cantonale amministrativo.
-2Contro ogni atto del Consiglio di Stato nella procedura preparatoria delle votazioni o elezioni
-come pure di raccolta di firme per iniziative o referendum può essere interposto reclamo al
-Consiglio di Stato.
-3Per atti di procedura preparatoria si intendono quelli compresi tra la convocazione delle
-assemblee e la chiusura delle operazioni di voto.
-4Il termine è di tre giorni a contare da quello in cui fu compiuto l’atto che si intende impugnare; non
-vi sono ferie.105
-5Il Tribunale cantonale amministrativo o il Consiglio di Stato, previa sommaria indagine, decreta i
-provvedimenti d’urgenza con decisione inappellabile, riservato il ricorso a norma degli art. 164 e
-165.
-3. contro votazioni ed elezioni106
-Art. 164107 1I ricorsi contro le decisioni dell’ufficio cantonale di accertamento devono essere
-inoltrati al Gran Consiglio entro quindici giorni dalla pubblicazione dei risultati.
-2I ricorsi contro altre votazioni o elezioni devono essere inoltrati al Tribunale cantonale
-amministrativo entro quindici giorni dalla pubblicazione dei risultati.
-3I ricorsi contro la validità delle elezioni non sospendono l’entrata in carica delle persone elette.
-4Non vi sono ferie.108
-
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-105 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 470.
-106 Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-107 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-108 Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 470.
-103
-104
-
-28
-
-150.100
-4. ...
-Art. 165
-
-…109
-
-5. contro votazioni o elezioni federali
-Art. 166 I ricorsi contro le operazioni concernenti una votazione o elezione federale devono
-essere inoltrati al Consiglio di Stato entro tre giorni dalla scoperta del motivo di impugnazione, ma
-al più tardi il terzo giorno dopo la pubblicazione dei risultati nel Foglio ufficiale.
-6. Impugnabilità delle decisioni
-Art. 166a110
-Il Gran Consiglio e il Consiglio di Stato decidono i ricorsi in modo definitivo, salvo
-diversa disposizione della legge.
-II. Sanzioni disciplinari
-Art. 167 1Il Consiglio di Stato può infliggere multe disciplinari fino ad un massimo di fr. 5’000.-ai membri del Municipio e degli uffici elettorali colpevoli di inosservanza della presente legge e
-delle relative norme di applicazione.
-2Le infrazioni commesse dagli aventi diritto di voto sono punibili con una multa fino ad un massimo
-di fr. 1’000.-- dal Consiglio di Stato.111
-3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.112
-III. Obbligatorietà della carica
-Art. 168 1Ogni eletto dal popolo ad una carica pubblica ha l’obbligo di accettarla a meno che
-non vi ostino ragioni di salute o altri motivi giustificati.
-2Il Consiglio di Stato, e il Gran Consiglio per l’elezione del Governo, può infliggere una multa fino
-ad un massimo di fr. 5’000.-- all’eletto o al subentrante che non accetta la carica senza giustificati
-motivi.
-3Contro le decisioni del Consiglio di Stato o del Gran Consiglio è dato ricorso al Tribunale
-cantonale amministrativo.
-Art. 169
-
-…113
-TITOLO XI
-Disposizioni transitorie e finali
-
-Disposizioni di applicazione;
-impiego di ausili tecnici
-Art. 170 Il Consiglio di Stato può emanare disposizioni per accertare con mezzi tecnici i risultati
-delle elezioni e votazioni; in particolare per la ripresa automatica dei voti, il calcolo del quoziente
-elettorale, la ripartizione dei seggi e l’elenco degli eletti e dei non eletti.
-Norma transitoria: pubblicazione dei
-dati statistici per l’elezione del Consiglio nazionale
-Art. 170a114
-La pubblicazione dei dati statistici a norma dell’art. 52 cpv. 2 relative al Consiglio
-nazionale include anche i risultati delle elezioni 2011.
-Disposizione finale
-Art. 171 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge,
-unitamente al suo allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del
-Cantone Ticino.
-Il Consiglio di Stato ne fissa la data dell’entrata in vigore.115
-Pubblicata nel BU 1998, 365.
-Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-111 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-112 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-113 Art. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 251.
-114 Art. introdotto dalla L 18.4.2012; in vigore dal 22.6.2012 - BU 2012, 233.
-115 Entrata in vigore: 1° gennaio 1999 - BU 1998, 394.
-109
-110
-
-29
