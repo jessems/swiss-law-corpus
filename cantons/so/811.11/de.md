@@ -3,725 +3,83 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/80038/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/80040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "pdf"
 ---
 
 811.11
-Gesundheitsgesetz
-Vom 27. Januar 1999 (Stand 1. Januar 2014)
+Gesundheitsgesetz (GesG)
+Vom 19. Dezember 2018 (Stand 1. September 2019)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 100 und 101 der Kantonsverfassung vom 8. Juni 19861)
+gestützt auf Artikel 100 und 101 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 19861)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-19. August 1997
+29. Mai 2018 (RRB Nr. 2018/820)
 beschliesst:
 
-1. Allgemeines
+1. Allgemeine Bestimmungen
 § 1
-Geltungsbereich und Zweck
-Dieses Gesetz regelt das öffentliche Gesundheitswesen.
+Geltungsbereich
+Dieses Gesetz regelt das öffentliche Gesundheitswesen im Kanton Solothurn.
 2
-Der inner- und interkantonalen Zusammenarbeit sind besondere Beachtung zu schenken.
-3
-Vorbehalten bleiben die besonderen Vorschriften eidgenössischer, interkantonaler und kantonaler Erlasse.
-
+Vorbehalten bleiben die besonderen Vorschriften eidgenössischer Erlasse
+oder interkantonaler Vereinbarungen sowie besondere kantonale Vorschriften.
 1
 
-2. Organisation und Zuständigkeit
-2.1. Kantonale Gesundheitsbehörden
 § 2
-1. Regierungsrat
-Der Regierungsrat übt die Oberaufsicht über das öffentliche Gesundheitswesen im Kanton aus.
+Zweck
 1
-
-§ 3
-2. Departement
-1
-Das zuständige Departement leitet und überwacht das öffentliche Gesundheitswesen.
+Dieses Gesetz bezweckt die Erhaltung, die Förderung, den Schutz und die
+Wiederherstellung der Gesundheit der Bevölkerung durch Massnahmen
+der Gesundheitsversorgung und -förderung sowie der Prävention und
+durch gesundheitspolizeiliche Massnahmen.
 2
-Es vollzieht die eidgenössischen, interkantonalen und kantonalen Erlasse
-und Staatsverträge auf dem Gebiete des Gesundheitswesens und trifft die
-notwendigen Massnahmen und Verfügungen, sofern diese Aufgaben nicht
-ausdrücklich anderen Behörden oder Organen übertragen sind.
+Durch die Wahrnehmung ihrer Eigenverantwortung für ihre Gesundheit trägt die Bevölkerung angemessen zur Erreichung der Ziele dieses
+Gesetzes bei.
+§ 3
+Zusammenarbeit
+1
+Der inner- und interkantonalen Zusammenarbeit ist besondere Beachtung zu schenken.
+2
+Der Kanton und die Gemeinden können beim Vollzug dieses Gesetzes mit
+anderen öffentlich-rechtlichen Körperschaften, öffentlich-rechtlichen oder
+privaten Institutionen, Organisationen und Einrichtungen sowie mit weiteren Personen zusammenarbeiten.
 
 1)
 
 BGS 111.1.
 
-GS 94, 739
+GS 2018, 34
 
 1
 
 811.11
-2.2. Gesundheitsbehörden der Einwohnergemeinden
+2. Organisation und Zuständigkeiten
+2.1. Kantonale Gesundheitsbehörden
 § 4
-Gemeinderat
+Regierungsrat
 1
-Der Gemeinderat vollzieht die Bestimmungen über das öffentliche Gesundheitswesen, soweit die Gemeinden aufgrund dieses Gesetzes am Vollzug beteiligt sind.
-2
-Er kann seine Befugnisse an Kommissionen, die Gemeindeverwaltung
-oder an eine beauftragte Person delegieren. In diesem Fall übt er die Aufsicht aus.
-
-3. Förderung der Gesundheit und Verhütung
-von Krankheiten und Unfällen
+Der Regierungsrat übt die Aufsicht über das öffentliche Gesundheitswesen aus.
 § 5
-1. Grundsatz
-Kanton und Einwohnergemeinden unterstützen die Gesundheitsvorsorge.
-Diese dient insbesondere der Gesundheitsförderung und Gesundheitserziehung, der Verhütung von Krankheiten und Unfällen sowie der Früherkennung von Krankheiten und Gesundheitsgefährdungen.
+Departement
+Das Departement nimmt alle Aufgaben des Kantons im Bereich des öffentlichen Gesundheitswesens wahr, soweit diese nicht ausdrücklich anderen Behörden oder Organen übertragen sind.
+2
+Es vollzieht in seinem Aufgabenbereich die eidgenössischen, interkantonalen und kantonalen Erlasse sowie die Staatsverträge, veranlasst die erforderlichen Massnahmen und erlässt die notwendigen Verfügungen.
 1
 
 § 6
-
-2. Kanton
-a) Gesundheitsvorsorge
-1
-Das Departement kann selbständig oder in Zusammenarbeit mit anderen
-öffentlich-rechtlichen Körperschaften oder mit öffentlichen und privaten
-Institutionen Massnahmen zur Förderung der Gesundheit und zur Verhütung von Krankheiten und Unfällen anregen, koordinieren, umsetzen und
-evaluieren.
-2
-Es kann Einrichtungen und Massnahmen öffentlicher oder privater Trägerschaften, die der Gesundheitsvorsorge dienen durch Beiträge unterstützen.
-§ 6bis* b) Tabakprävention
-Der Verkauf von Tabakwaren an Kinder und Jugendliche unter 16 Jahren
-ist verboten. Das Verkaufspersonal kann in Zweifelsfällen einen Ausweis
-verlangen, um das Alter des Kunden zu überprüfen.
-2
-Der Verkauf von Tabakwaren über Automaten ist verboten. Vom Verbot
-ausgenommen sind Automaten, bei denen geeignete Massnahmen den
-Verkauf an Kinder und Jugendliche unter 16 Jahren verunmöglichen.
-3
-Werbung und Sponsoring für Tabak ist verboten
-a)
-auf öffentlichem Grund;
-b)
-auf privatem Grund, der vom öffentlichen Grund eingesehen werden kann;
-c)
-in Kinovorführungen;
-d)
-an Kultur- und Sportveranstaltungen.
-1
-
-2
-
-811.11
-4
-
-In geschlossenen Räumen, die der Öffentlichkeit zugänglich sind, wie in
-Gebäuden der öffentlichen Verwaltung, in Spitälern, Heimen, Kultur- und
-Sportstätten, Schulen, Kindergärten und anderen Bildungsstätten und in
-allen Bereichen der Gastronomie ist das Rauchen verboten. Getrennte und
-entsprechend gekennzeichnete Räume mit ausreichender Belüftung können für Rauchende vorgesehen werden.
-
-§ 7
-b) Forschung
-Der Kanton kann in Zusammenarbeit mit anderen öffentlich-rechtlichen
-Körperschaften oder mit öffentlichen oder privaten Institutionen im Dienste der Gesundheit wissenschaftliche Untersuchungen betreiben.
-2
-Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung kann der Kanton ein Krebsregister führen. Darin werden alle erforderlichen Daten über Krebserkrankungen im Kanton Solothurn systematisch erfasst, insbesondere Neuerkrankungen, Stadium und Verlauf der
-Erkrankungen sowie Informationen über durchgeführte Therapien und
-Lebensqualität.*
-3
-Der Regierungsrat bezeichnet den Betreiber des Krebsregisters. Der Regierungsrat kann die Registerführung einer im Kanton Solothurn tätigen
-öffentlichen oder privaten Institution übertragen oder den Anschluss an
-ein ausserkantonales Register beschliessen.*
-4
-Im Krebsregister können folgende Daten erfasst werden:*
-a)
-Name und Vorname;
-b)
-Geburtsdatum;
-c)
-Adresse;
-d)
-Geschlecht;
-e)
-Beruf;
-f)
-AHV-Versichertennummer;
-g)
-Datum der Diagnose;
-h)
-Lokalisation, Histologie, Dignität und Grading;
-i)
-Basis der Diagnose;
-j)
-Anlass der Konsultation, die zur Diagnose führte;
-k)
-Stadium der Ausdehnung der Erkrankung bei Diagnose;
-l)
-Erst-Therapien;
-m)
-Vitalstatus.
-5
-Der Betreiber des Krebsregisters trifft die für die Gewährleistung der Datensicherheit erforderlichen technischen und organisatorischen Massnahmen und regelt die Zugriffsberechtigung seiner Mitarbeitenden. Der Regierungsrat kann den Betreiber ermächtigen, die nicht anonymisierten
-Daten an andere von der öffentlichen Hand geführte Krebsregister weiterzuleiten.*
-1
-
-§ 8
-c) Besondere Vorkehren gegen Gesundheitsschädigungen
-Der Regierungsrat erlässt zur Verhütung von Gesundheitsschädigungen
-die erforderlichen gesundheitspolizeilichen Vorschriften, insbesondere
-über:
-a)
-Bau, Unterhalt und Benützung allgemein zugänglicher Einrichtungen;
-b)
-die Ausübung von Gewerben.
-
-1
-
-3
-
-811.11
-§ 9
-
-3. Aufgaben der Einwohnergemeinden: Schulärztlicher Dienst,
-Schulzahnpflege
-1
-Die Einwohnergemeinden sorgen für die ärztliche Überwachung der Gesundheit aller Kinder im letzten vorschulpflichtigen Jahr sowie der Kinder
-und Jugendlichen in allen Schulen und Anstalten ihres Gebietes. Für die
-vom Kanton betriebenen Schulen und Anstalten trifft der Regierungsrat
-die entsprechenden Regelungen.
-2
-Die Einwohnergemeinden sorgen für die Schulzahnpflege. Die Durchführung wird durch die Spezialgesetzgebung geregelt.
-
-3bis Versorgungssicherheit*
-§ 9bis* Versorgungssicherheit
-Die Spitalversorgung bzw. die stationäre Pflege in Heimen und die ambulante Pflege zu Hause erfolgen nach den Bestimmungen des Spitalgesetzes1) bzw. des Sozialgesetzes2).
-2
-Die ambulante Gesundheitsversorgung der Bevölkerung wird prioritär
-durch private Leistungserbringer sichergestellt. Öffentliche Leistungsanbieter nehmen im Rahmen von Leistungsaufträgen und gesetzlichen Rahmenvorgaben ergänzende Funktionen wahr.
-3
-In Bereichen, in denen eine bedarfsgerechte Versorgung der Bevölkerung
-anderweitig nicht gewährleistet ist, kann der Kanton den Aufbau und Betrieb ambulanter Einrichtungen mit finanziellen Beiträgen und anderen
-geeigneten Massnahmen unterstützen.
-1
-
-4. Heilpersonen
-4.1. Gemeinsame Bestimmungen
-§ 10
-1. Bewilligungspflicht
-Einer Bewilligung des Departementes bedarf, wer unter eigener fachlicher Verantwortung gegen Entgelt, insbesondere berufsmässig:
-a)
-Krankheiten, Verletzungen oder andere Störungen der körperlichen
-oder seelischen Gesundheit feststellt oder behandelt,
-b)
-die Geburtshilfe ausübt,
-c)
-Heilmittel herstellt, prüft, lagert oder im Gross- oder Kleinhandel
-abgibt oder vertreibt.
-2
-Unter die Bewilligungspflicht fallen namentlich die in § 22 aufgeführten
-medizinischen Berufe, die Psychotherapeuten und Psychotherapeutinnen
-(§ 26), die Heilpraktiker und Heilpraktikerinnen, Homöopathen und Homöopathinnen (§ 27) sowie die anderen Berufe der Gesundheitspflege
-nach § 28.
-
-1
-
-1)
-2)
-
-4
-
-BGS 811.11.
-BGS 831.1.
-
-811.11
-§ 11
-2. Aufsicht, Meldepflicht
-1
-Der Aufsicht durch und der Meldepflicht an das Departement unterstehen alle weiteren berufsmässigen oder sonst entgeltlichen Tätigkeiten, die
-sich mit körperlichen oder seelischen Funktionsstörungen befassen.
-§ 12
-3. Ausnahmen der Bewilligungspflicht
-Keine Bewilligung ist notwendig:
-a)
-für die in anderen Kantonen praxisberechtigten Heilpersonen, die in
-besonderen Fällen vom behandelnden Bewilligungsinhaber oder
-von der behandelnden Bewilligungsinhaberin beigezogen werden;
-b)
-für die im Grenzgebiet benachbarter Kantone wohnhaften und dort
-praxisberechtigten Heilpersonen für die Berufstätigkeit, die sie von
-ihrem Wohnort aus im Kanton Solothurn ausüben.
-1
-
-§ 13
-4. Erteilung der Bewilligung
-1
-Die Bewilligung wird erteilt, wenn der Gesuchsteller oder die Gesuchstellerin:
-a)
-handlungsfähig ist;
-b)*
-vertrauenswürdig ist sowie körperlich und geistig Gewähr bietet für
-eine einwandfreie Berufsausübung;
-c)
-die durch dieses Gesetz bzw. durch die Vollzugsgesetzgebung verlangten fachlichen Voraussetzungen erfüllt.
-2
-Die Bewilligung wird verweigert, wenn ein Entzugsgrund gemäss § 14
-vorliegt.
-§ 14
-5. Entzug der Bewilligung
-Die Bewilligung wird entzogen:
-a)
-wenn eine der Voraussetzungen für die Erteilung nicht mehr erfüllt
-ist;
-b)
-bei schwerwiegender oder wiederholter Verletzung von Berufspflichten;
-c)
-wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin infolge eines Strafurteils des öffentlichen Vertrauens unwürdig erscheint;
-d)
-bei schwerwiegender falscher Rechnungsstellung zu Lasten der Patienten und Patientinnen oder deren Kostenträger nach erfolgloser
-Verwarnung;
-e)
-bei schwerwiegenden Widerhandlungen gegen dieses Gesetz.
-2
-Der Entzug kann für die ganze oder einen Teil der Berufstätigkeit auf
-bestimmte Zeit oder dauernd erfolgen.
-3
-In leichteren Fällen kann eine Verwarnung mit Androhung des Bewilligungsentzugs ausgesprochen werden.
-1
-
-§ 14bis* Disziplinarmassnahmen
-Bei Verletzung der Vorschriften dieses Gesetzes oder der darauf gestützten Ausführungsbestimmungen kann die Aufsichtsbehörde folgende Disziplinarmassnahmen anordnen:
-a)
-Verwarnung;
-b)
-Busse bis 20'000 Franken;
-1
-
-5
-
-811.11
-c)
-
-Verbot der Berufsausübung für die ganze oder einen Teil der Berufstätigkeit auf bestimmte Zeit oder dauernd.
-2
-Die Gerichts- und Verwaltungsbehörden melden der Aufsichtsbehörde
-Vorfälle, welche die Vorschriften dieses Gesetzes oder der darauf gestützten Ausführungsbestimmungen verletzen oder bei denen ein entsprechender erhärteter Verdacht besteht.
-§ 15* 6. Berufsausübung
-1
-Die Inhaber und Inhaberinnen einer Bewilligung haben die bewilligte
-Tätigkeit persönlich und mit aller Sorgfalt auszuüben.
-2
-Bei Verhinderung aus persönlichen Gründen (Krankheit, Ferien, etc.) ist
-vorübergehend die Vertretung durch eine Person zulässig, welche die fachlichen und persönlichen Voraussetzungen dieses Gesetzes, der Vollzugsoder der Spezialgesetzgebung erfüllt.
-3
-Die Anstellung von Mitarbeiterinnen und Mitarbeitern der gleichen Berufsgattung, welche die fachlichen Voraussetzungen dieses Gesetzes, der
-Vollzugs- oder der Spezialgesetzgebung erfüllen ist zulässig; der Regierungsrat legt die maximale Anzahl der möglichen Anstellungen sowie die
-Stellenprozente fest.
-4
-Der Regierungsrat regelt die Tätigkeit der Stellvertreter und Stellvertreterinnen sowie der Mitarbeiter und Mitarbeiterinnen auf dem Verordnungsweg.
-§ 16*
-
-…
-
-§ 17
-8. Fortbildung
-1
-Die Inhaber und Inhaberinnen einer Bewilligung sind zur Fortbildung
-verpflichtet.
-§ 18
-9. Berufsgeheimnis*
-Die Inhaber und Inhaberinnen einer Bewilligung sowie ihre Hilfspersonen
-haben über Geheimnisse, die ihnen infolge ihres Berufes anvertraut worden sind sowie über Wahrnehmungen, die sie in Ausübung des Berufes
-gemacht haben, zu schweigen.
-2
-Sie sind vom Berufsgeheimnis befreit:*
-a)
-bei Einwilligung des oder der Berechtigten;
-b)
-bei schriftlicher Bewilligung des Departementes als Aufsichtsbehörde im Sinne von Art. 321 Ziffer 2 StGB;
-c)
-wenn eine gesetzliche Anzeigepflicht oder ein gesetzliches Anzeigerecht besteht (§ 19);
-d)*
-zur Durchsetzung von Honorarforderungen in Betreibungs- und
-Gerichtsverfahren gegenüber den Geheimnisberechtigten oder zur
-Verteidigung in zivil- und strafrechtlichen Verfahren sowie in Verfahren medizinischer Staatshaftung. Die Befreiung vom Berufsgeheimnis erstreckt sich nur auf Daten, die prozessual von Bedeutung
-sind;
-3
-Die Aussageverweigerungsrechte des Bundesrechts bleiben vorbehalten.*
-1
-
-6
-
-811.11
-§ 19
-10. Anzeigepflicht und Anzeigerecht
-1
-Die Inhaber und Inhaberinnen einer Bewilligung haben aussergewöhnliche Todesfälle unverzüglich den zuständigen Behörden zu melden. Sie sind
-ermächtigt, die Kindes- und Erwachsenenschutzbehörde zu benachrichtigen, wenn eine Person hilfsbedürftig erscheint.*
-2
-Sie sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf eine
-Straftat schliessen lassen.*
-2bis
-Sie sind zu Meldungen für wissenschaftliche Untersuchungen gemäss §
-7, insbesondere für die Erstellung und Führung des Krebsregisters, verpflichtet, sofern die betroffene Person der Weitergabe der Daten ausdrücklich zugestimmt hat.*
-3
-Vorbehalten bleiben die spezialrechtlichen Meldepflichten.
-§ 20
-11. Aufzeichnungspflicht
-1
-Die Inhaber und Inhaberinnen einer Bewilligung haben über ihre Berufstätigkeit fortlaufend Aufzeichnungen zu führen.
-2
-Die Eintragungen müssen das Wesentliche über die einzelnen Behandlungsfälle enthalten.
-3
-Die medizinischen Akten sind während 10 Jahren aufzubewahren.
-§ 21
-12. Bekanntmachungen
-1
-Die Ausübung eines Heilberufes darf nur bekanntmachen, wer die zur
-Berufsausübung erforderliche Bewilligung besitzt.
-2
-Die Bekanntmachungen dürfen nicht zu Täuschungen Anlass geben. Der
-Regierungsrat kann weitere einschränkende Vorschriften erlassen.
-
-4.2. Medizinalpersonen
-§ 22
-
-1. Gemeinsame Bestimmungen
-a) Begriff
-1
-Medizinalpersonen im Sinne dieses Gesetzes sind: Ärzte und Ärztinnen,
-Zahnärzte und Zahnärztinnen, Tierärzte und Tierärztinnen, Apotheker und
-Apothekerinnen sowie Chiropraktoren und Chiropraktorinnen.
-§ 23
-b) Fachliche Voraussetzungen für die Bewilligung
-1
-Die Bewilligung zur Berufsausübung als Medizinalperson wird Bewerberinnen und Bewerbern erteilt, welche die Voraussetzungen der Bundesgesetzgebung über die universitären Medizinalberufe erfüllen, sowie Inhaberinnen und Inhabern gleichwertiger ausländischer Diplome nach den bundesrechtlichen Bestimmungen und Staatsverträgen.*
-2
-Im Interesse des öffentlichen Gesundheitswesens kann in Ausnahmefällen
-die Berufsausübungsbewilligung auch Personen mit einem gleichwertigen
-anderen Diplom erteilt werden. Die Bewilligungen können mit Auflagen
-über Art, Dauer und Ort der Tätigkeit verbunden werden.
-§ 24
-c) Beistandspflicht und Notfalldienst
-1
-Die Medizinalpersonen sind verpflichtet, in dringenden Fällen Beistand zu
-leisten.
-7
-
-811.11
-2
-
-Ärzte und Ärztinnen sowie Zahnärzte und Zahnärztinnen sind verpflichtet, sich an einem regionalen Notfalldienst zu beteiligen. Das Departement
-kann Weisungen erlassen, insbesondere weitere Medizinalpersonen zur
-Teilnahme an einem regionalen Notfalldienst verpflichten.*
-3
-Die vom Regierungsrat bezeichneten Berufsverbände sind ermächtigt, bei
-allen notfalldienstpflichtigen Angehörigen ihrer Berufsgruppe, welche
-keinen Notfalldienst leisten, eine zweckgebundene Ersatzabgabe zu erheben.*
-4
-Die Ersatzabgabe beträgt 300 Franken bis 1'000 Franken pro Notfalldienst
-und maximal 15'000 Franken pro Jahr. Die Höhe richtet sich nach dem Umfang der von den Angehörigen der Berufsgruppe jährlich zu leistenden
-Notfalldienste.*
-5
-Der Regierungsrat regelt die Einzelheiten der Ersatzabgabe, insbesondere
-Bemessung und Verwendung, in einer Verordnung.*
-6
-Verfügungen der Berufsverbände über die Ersatzabgabe können innert
-10 Tagen mit Beschwerde beim Departement angefochten werden.*
-§ 25
-
-2. Tarifanwendung für unterstützungsbedürftige Patienten und
-Patientinnen
-1
-Die Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Chiropraktoren und Chiropraktorinnen sind verpflichtet, unterstützungsbedürftige
-Patienten und Patientinnen zu Lasten des zuständigen Gemeinwesens nach
-dem Krankenkassentarif bzw. Sozialtarif zu behandeln.
-
-4.3. Psychotherapeuten und Psychotherapeutinnen
-§ 26
-1
-Die Bewilligung zur Berufsausübung als Psychotherapeut oder Psychotherapeutin wird Bewerbern und Bewerberinnen ohne Arztdiplom erteilt, die
-sich über ein abgeschlossenes Hochschulstudium in Psychologie einschliesslich Psychopathologie sowie eine abgeschlossene anerkannte Zusatzausbildung in Psychotherapie für Erwachsene oder Kinder und Jugendliche
-ausweisen können.
-2
-Der Regierungsrat regelt die ausnahmsweise Anerkennung einer von
-Absatz 1 abweichenden Grundausbildung sowie die weiteren Einzelheiten
-für die Bewilligungserteilung durch Verordnung.
-3
-Nach Inkrafttreten des Psychologieberufegesetzes wird die Bewilligung
-zur Berufsausübung als Psychotherapeut oder Psychotherapeutin Bewerberinnen und Bewerbern erteilt, welche die Voraussetzungen der Bundesgesetzgebung über die Psychologieberufe erfüllen.*
-
-8
-
-811.11
-4.4. Heilpraktiker und Heilpraktikerinnen, Homöopathen
-und Homöopathinnen
-§ 27
-1
-Die Bewilligung zur Berufsausübung als Heilpraktiker oder Heilpraktikerin sowie als nichtärztlicher Homöopath oder nichtärztliche Homöopathin
-wird Personen erteilt, die sich über eine umfassende Ausbildung ausweisen
-können. Der Regierungsrat regelt die Zulassungsbedingungen und die
-Berufsausübung durch Verordnung.
-
-4.5. Andere Berufe der Gesundheitspflege
-§ 28
-Voraussetzungen für die Bewilligung, Berufsausübung
-1
-Der Regierungsrat bezeichnet die anderen Berufe der Gesundheitspflege
-im Sinne dieses Gesetzes (§ 10 Abs. 2) und regelt die fachlichen Voraussetzungen für die Erteilung der Berufsausübungsbewilligung und die Berufsausübung durch Verordnung.
-
-5. Patientenrechte
-§ 29
-1. Geltungsbereich
-1
-Die in diesem Abschnitt festgehaltenen Patientenrechte gelten sowohl
-für die Untersuchung und Behandlung von Patienten und Patientinnen in
-den öffentlichen und privaten Spitälern (§§ 44, 48), in den Alters- und
-Pflegeheimen, in der ambulanten Krankenpflege als auch bei den Bewilligungsinhabern oder Bewilligungsinhaberinnen gemäss §§ 22, 26, 27 und
-28 dieses Gesetzes.
-§ 30
-2. Allgemeine Grundsätze
-1
-Untersuchung und Behandlung von Patienten und Patientinnen haben
-sich nach den anerkannten Berufsgrundsätzen, der Verhältnismässigkeit
-und der Wirtschaftlichkeit zu richten.
-2
-Die Patienten und Patientinnen haben Anspruch auf Achtung ihrer persönlichen Freiheit und ihrer Würde.
-3
-Die Patienten und Patientinnen haben das Recht auf Information und
-Selbstbestimmung.
-4
-Vorbehalten bleiben die Zwangsmassnahmen, die dieses Gesetz oder andere Gesetze ausdrücklich vorsehen.
-§ 31
-3. Aufklärung
-Die Heilperson muss die Patienten und Patientinnen mit der gebotenen
-Sorgfalt, in verständlicher und geeigneter Form sowie wahrheitsgemäss
-aufklären über:
-a)
-die diagnostischen Untersuchungen und die Diagnosen;
-b)
-die vorgeschlagene sowie andere mögliche Therapien, allenfalls der
-Erfahrungsmedizin;
-c)
-die Risiken und die Nebenwirkungen;
-1
-
-9
-
-811.11
-d)
-
-die voraussichtliche Entwicklung des Gesundheitszustandes mit oder
-ohne vorgeschlagene Therapie;
-e)
-die Kostenfolgen.
-2
-Der Umfang der Aufklärung richtet sich nach dem Willen der aufzuklärenden Person und nach den Umständen des Einzelfalls.
-§ 32
-4. Einsicht in die Krankengeschichte
-1
-Die Patienten und Patientinnen bzw. ihre Vertreter oder Vertreterinnen
-können ihre Krankengeschichte und deren Unterlagen einsehen oder Kopien davon verlangen.
-2
-Das Einsichtsrecht besteht nicht für persönliche Notizen der Heilpersonen
-sowie für persönliche Angaben von Dritten.
-§ 33
-5. Auskunft an Dritte
-Dritten darf Auskunft über die Patienten und Patientinnen nur mit deren
-Einverständnis erteilt werden.
-2
-Sofern aus den Umständen nicht auf einen Geheimhaltungswillen des
-Patienten oder der Patientin geschlossen werden muss, wird die Zustimmung vermutet für:
-a)
-Auskünfte an die nächsten Angehörigen und an den Lebenspartner
-oder die Lebenspartnerin;
-b)
-medizinisch notwendige Auskünfte an Heilpersonen, die zuweisen,
-mitbehandeln, nachbehandeln oder an der Therapie beteiligt sind.
-3
-Vorbehalten bleiben die gesetzlichen Auskunftspflichten.
-1
-
-§ 34
-
-6. Zustimmung des Patienten oder der Patientin
-a) Grundsatz
-1
-Sämtliche medizinischen und pflegerischen Massnahmen (insbesondere
-körperliche Eingriffe, Untersuchungen und Behandlungen) bedürfen der
-Zustimmung der Patienten und Patientinnen.
-§ 35
-Urteilsfähige Patienten und Patientinnen unter Beistandschaft*
-Sind urteilsfähige Patienten oder Patientinnen verbeiständet, ist bei grösseren oder mit erheblichem Risiko verbundenen medizinischen Eingriffen
-ihr Beistand oder ihre Beiständin zu informieren.*
-2
-Wenn der Patient oder die Patientin es aus wichtigen Gründen verlangt,
-können Informationen unterbleiben, soweit diese nicht für die Mandatsführung zwingend notwendig sind. Der Arzt oder die Ärztin hält im Patientendossier fest, aus welchen Gründen eine Information unterblieben
-ist.*
-3
-Bei Personen unter umfassender Beistandschaft ist der Beistand oder die
-Beiständin in jedem Falle über wesentliche medizinische Eingriffe zu informieren.*
-4
-…*
-1
-
-§ 36
-Urteilsfähige, minderjährige Patienten und Patientinnen*
-1
-Sind urteilsfähige Patienten oder Patientinnen minderjährig, ist bei grösseren oder mit erheblichem Risiko verbundenen medizinischen Eingriffen
-die gesetzliche Vertretung zu informieren.*
-
-10
-
-811.11
-2
-
-Wenn der Patient oder die Patientin es aus wichtigen Gründen verlangt,
-können Informationen unterbleiben. Der Arzt oder die Ärztin hält im Patientendossier fest, aus welchen Gründen eine Information unterblieben
-ist.*
-
-§ 36bis* Besonderer Schutz urteilsunfähiger oder minderjähriger Personen*
-1
-Urteilsunfähigen oder minderjährigen Personen dürfen keine Organe,
-Gewebe und Zellen entnommen werden.*
-2
-Ausnahmen gemäss Artikel 13 Absatz 2 Buchstabe I des Bundesgesetzes
-über die Transplantation von Organen, Geweben und Zellen1) werden
-durch das Departement des Innern erteilt. Der Regierungsrat regelt das
-Verfahren auf dem Verordnungsweg.
-§ 37
-
-7. Ablehnung durch den Patienten oder die Patientin, Patientenverfügung
-1
-Lehnt der Patient oder die Patientin bzw. der Vertreter oder die Vertreterin eine medizinische Massnahme ab, haben sie dies auf Verlangen der
-behandelnden Heilperson unterschriftlich zu bestätigen und sie bzw. den
-Spitalträger von der Haftung zu entbinden.
-2
-Für die Patientenverfügung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches2).*
-3
-…*
-
-§ 38
-8. Ablehnung durch die Heilperson
-Heilpersonen können in begründeten Fällen diagnostische, therapeutische oder prophylaktische Massnahmen ablehnen.
-1
-
-§ 39
-9. Unterricht und Forschung
-1
-Die Patienten und Patientinnen dürfen nur mit ihrer Einwilligung in Unterricht und Forschung einbezogen werden. Persönlichkeit und Intimsphäre der Patienten und Patientinnen sind zu wahren.
-§ 40
-10. Sterben
-Die Patienten und Patientinnen haben das Recht auf menschenwürdiges
-Sterben.
-1
-
-§ 41
-11. Obduktion
-1
-Ohne klare Willensäusserung des Patienten oder der Patientin bedarf
-eine Obduktion der Zustimmung der nächsten Angehörigen und des Lebenspartners oder der Lebenspartnerin. Das Departement kann jedoch die
-Obduktion zur Sicherung der Diagnose anordnen, insbesondere wenn Verdacht auf eine übertragbare Krankheit besteht.
-2
-Vorbehalten bleibt die Obduktion nach Artikel 253 der Schweizerischen
-Strafprozessordnung.*
-
-1)
-2)
-
-SR 810.21.
-SR 210.
-
-11
-
-811.11
-§ 42
-12. Beanstandung und Beschwerde
-Beanstandungen und Beschwerden über Verstösse gegen die Patientenrechte sind zu richten an:
-a)
-das Departement gegenüber den Bewilligungsinhabern und inhaberinnen gemäss §§ 22, 26, 27 und 28, bei Privatspitälern, Alters- und Pflegeheimen sowie Spitex-Organisationen;
-b)*
-die Solothurner Spitäler AG gegenüber ihrem Personal.
-2
-Vorbehalten bleiben strafrechtliche Massnahmen sowie Klagen nach dem
-Verantwortlichkeitsgesetz bei öffentlichen Institutionen bzw. zivilrechtliche Klagen in den übrigen Fällen.
-1
-
-6. Spitäler, Laboratorien und
-Ausbildungsstätten für Berufe der
-Gesundheitspflege
-6.1. Spitäler
-§ 43
-I. Begriff
-Spitäler sind Einrichtungen, die unter ärztlicher Leitung zur Aufnahme,
-Untersuchung, Behandlung und Pflege kranker oder verletzter Personen
-oder zur Geburtshilfe dienen.
-
-1
-
-§ 44*
-
-…
-
-§ 45*
-
-…
-
-§ 46*
-
-…
-
-§ 47*
-
-…
-
-§ 48
-IV. Private Spitäler
-Der Betrieb privater Spitäler und teilstationärer Einrichtungen bedarf
-einer Bewilligung des Departementes.
-2
-Die Bewilligung wird erteilt, wenn
-a)
-die medizinische und pflegerische Versorgung der Patienten und
-Patientinnen sichergestellt ist;
-b)
-die baulichen Verhältnisse und die Ausrüstungen der vorgesehenen
-Verwendung entsprechen;
-c)
-der interne Notfalldienst im Rahmen ihres medizinischen Konzeptes
-gewährleistet ist.
-3
-Ist eine dieser Voraussetzungen nicht mehr gegeben, wird die Bewilligung nach erfolgloser Verwarnung entzogen.
-1
-
-12
-
-811.11
-§ 49
-
-V. Besondere Patientenrechte und -pflichten für Spitäler und andere stationäre und teilstationäre Einrichtungen
-1. Allgemeines
-a) Schweige-, Anzeige- und Aufzeichnungspflicht
-1
-Die Bestimmungen dieses Gesetzes über die Schweige-, Anzeige- und
-Aufzeichnungspflicht (§§ 18-20) gelten sinngemäss für das Personal von
-Spitälern und anderen stationären und teilstationären Einrichtungen.
-§ 50
-b) Grundsätzliche Patientenrechte und -pflichten
-Folgende Bereiche sind in einer Verordnung zu regeln: Besuchsrechte, die
-Beanspruchung seelsorgerischer und fürsorgerischer Betreuung, allgemeine Pflichten, sowie die Eintrittsinformation.
-
-1
-
-§ 51
-c) Entlassung
-Der Patient oder die Patientin dürfen gegen ihren Willen im Spital nur
-zurückbehalten werden, wenn besondere gesetzliche Voraussetzungen
-vorliegen.
-2
-Besteht der Patient oder die Patientin gegen den ärztlichen Rat auf Entlassung, kann das Spital eine unterschriftliche Bestätigung verlangen.
-
-1
-
-§ 51bis* d) Ethikkommission
-Der Regierungsrat wählt eine kantonale Ethikkommission und nimmt die
-Aufsicht über die Ethikkommission wahr.*
-2
-Der Regierungsrat kann zusammen mit anderen Kantonen eine gemeinsame Ethikkommission bezeichnen. Die Vereinbarung über eine gemeinsame Ethikkommission regelt insbesondere:*
+Ethikkommission
+Der Regierungsrat wählt eine kantonale Ethikkommission, welche die
+Aufgaben gemäss den Artikeln 45 ff. des Bundesgesetzes über die Forschung
+am
+Menschen (Humanforschungsgesetz,
+HFG)
+vom
+30. September 20111) erfüllt. Er kann den Beitritt zu einer interkantonalen
+Ethikkommission beschliessen. Die Vereinbarung über eine interkantonale
+Ethikkommission regelt insbesondere:
 a)
 die Zusammensetzung, die Aufgaben und die Kompetenzen der
 Ethikkommission;
@@ -737,73 +95,187 @@ sich die Höhe der Gebühren nach dem Zeit- und Arbeitsaufwand
 und der Komplexität der Gesuche richtet;
 f)
 die Aufsicht durch ein interkantonales Aufsichtsorgan.
+2
+Das Departement setzt zusammen mit den zuständigen Departementen
+der übrigen Vereinbarungskantone ein interkantonales Aufsichtsorgan ein,
+wählt dessen Mitglieder und genehmigt die Reglemente über die Organisation, das Verfahren und die Kompetenzen des Aufsichtsorgans.
 3
-Der Regierungsrat wählt die Mitglieder des interkantonalen Aufsichtsorgans und genehmigt die Reglemente über die Organisation, das Verfahren
-und die Kompetenzen des Aufsichtsorgans.*
-4
-Richten sich Rechtsschutz und Verfahren nach dem Recht des Kantons
-Solothurn, können Verfügungen der gemeinsamen Ethikkommission innert
-10 Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden.*
+Sofern sich der Rechtsschutz und das Verfahren nach dem Recht des Kantons Solothurn richten, können Verfügungen der Ethikkommission innert
+10 Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden.
 1
 
-§ 51ter* e) Visuelle Überwachung
-Zur Sicherheit der Patienten und Patientinnen können Spitäler folgende
-Überwachungen durchführen:
-a)
-auf den Intensivpflegestationen mit Echtzeitübertragung ohne Speicherung;
-b)
-bei den Notfallzutritten mit Aufzeichnung und Speicherung bis zu
-96 Stunden.
+1)
 
-1
+2
 
-13
+SR 810.30.
 
 811.11
-§ 52
-
-2. Besondere Bestimmungen für psychisch- und suchtkranke Personen
-a) Freiwilliger Klinikeintritt
+2.2. Kommunale Gesundheitsbehörden
+§ 7
+Gemeinderat
 1
-Der freiwillige Eintritt in eine Klinik für psychisch Kranke bedarf eines
-ärztlichen Zeugnisses und der schriftlichen Zustimmung der kranken Person.
-§ 53
-b) Zwangsweise Einweisung
-Für die zwangsweise Unterbringung in eine psychiatrische Klinik oder
-eine andere ärztlich geleitete Institution und die Verweigerung der Entlassung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches1)
-sowie die kantonalen Einführungsbestimmungen.*
-1
-
-§ 54
-c) Einschränkung der Bewegungsfreiheit*
-1
-Für Einschränkungen der Bewegungsfreiheit von urteilsunfähigen Patienten und Patientinnen gelten sinngemäss die Bestimmungen des Schweizerischen Zivilgesetzbuches2) über Wohn- und Pflegeeinrichtungen.*
+Der Gemeinderat nimmt jene Aufgaben im Bereich des öffentlichen Gesundheitswesens wahr, welche den Gemeinden gesetzlich zugewiesen
+werden.
 2
-Zuständig zur Anordnung von bewegungseinschränkenden Massnahmen
-gemäss Artikel 438 des Schweizerischen Zivilgesetzbuches3) sind in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärzte und Kaderärztinnen sowie die Heimärzte und Heimärztinnen.*
+Er kann seine Befugnisse an Kommissionen, die Gemeindeverwaltung
+oder an eine beauftragte Person delegieren. In diesem Fall übt er die Aufsicht aus.
+
+3. Berufe des Gesundheitswesens
+3.1. Allgemeine Bestimmungen
+§ 8
+Bewilligungspflicht
+Einer Berufsausübungsbewilligung des Departements bedarf, wer
+in eigener fachlicher Verantwortung eine Tätigkeit im Bereich des Gesundheitswesens ausübt, die:
+a)
+unter das Bundesgesetz über die universitären Medizinalberufe
+(Medizinalberufegesetz, MedBG) vom 23. Juni 20061) fällt;
+b)
+unter das Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 20112) fällt;
+c)
+unter das Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG) vom 30. September 20163) fällt;
+d)
+gemäss der Krankenversicherungsgesetzgebung zur Gruppe der
+Leistungserbringer zählt;
+e)
+im Anhang der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (IKV) vom 18. Februar 19934) aufgeführt wird, wobei Augenoptiker und Augenoptikerinnen sowie
+Podologen und Podologinnen mit einem eidgenössischen Fähigkeitszeugnis ausgenommen sind;
+f)
+gemäss weiteren bundesrechtlichen oder interkantonalen Vorschriften als bewilligungspflichtig bezeichnet wird oder in einem entsprechenden Register aufgeführt ist.
+2
+Logopäden und Logopädinnen unterstehen insoweit der Bewilligungspflicht, als sie medizinisch-therapeutisch tätig sind und Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung erbringen.
 3
-In Einrichtungen ohne ärztliche Leitung sind Massnahmen zur Einschränkung der Bewegungsfreiheit von Kaderpersonen aus dem pflegerischen
-Bereich anzuordnen. Die Einrichtungen bezeichnen die dafür zuständigen
-Funktionen und melden dies der Kindes- und Erwachsenenschutzbehörde
-am Sitz der Einrichtung. Der behandelnde Arzt oder die behandelnde Ärztin ist vor der Anordnung der Massnahme zwingend miteinzubeziehen.*
+Inhaber und Inhaberinnen einer Berufsausübungsbewilligung können mit
+Bewilligung des Departements eine Zweigpraxis führen. Die persönliche
+Berufsausübung ist für die Zweigpraxis erforderlich.
+1
+
+1)
+2)
+3)
+4)
+
+SR 811.11.
+SR 935.81.
+SR 811.21.
+BGS 411.251.
+
+3
+
+811.11
+Der Regierungsrat kann in einer Verordnung weitere Tätigkeiten im Bereich des Gesundheitswesens, die geeignet sind, die Gesundheit der Bevölkerung zu gefährden, einer Bewilligungspflicht unterstellen oder einzelne
+Tätigkeiten von der Bewilligungspflicht befreien, sofern dies mit dem
+übergeordneten Recht in Einklang steht.
+
 4
-…*
-§ 54bis* d) Anordnungen von Behandlungen
-Für Behandlungen von Patienten und Patientinnen ohne deren Zustimmung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches4)
-über die fürsorgerische Unterbringung.
+
+§ 9
+Ausnahmen von der Bewilligungspflicht
+1
+Inhaber und Inhaberinnen einer ausländischen Berufsausübungsbewilligung, die gemäss Artikel 5 des bilateralen Übereinkommens vom
+21. Juni 1999 über die Freizügigkeit1) eine bewilligungspflichtige Tätigkeit
+während höchstens 90 Arbeitstagen im Kanton Solothurn ausüben möchten, benötigen keine Berufsausübungsbewilligung. Einschränkungen und
+Auflagen ihrer Bewilligungen gelten auch für diese Tätigkeiten. Die betreffenden Personen haben sich vor der Aufnahme ihrer Tätigkeit beim
+Departement zu melden.
 2
-In Einrichtungen mit ärztlicher Leitung gelten als Chefärzte und Chefärztinnen der Abteilung gemäss Artikel 434 des Schweizerischen Zivilgesetzbuches5) die diensthabenden Kaderärzte und Kaderärztinnen und die Heimärzte und Heimärztinnen.
+Das Departement prüft die Voraussetzungen für die Aufnahme der Tätigkeit in einem beschleunigten, kostenlosen Verfahren und teilt der betreffenden Person mit, ob sie die betreffende Tätigkeit aufnehmen darf.
 3
-In Einrichtungen ohne ärztliche Leitung sind Behandlungen ohne Zustimmung des Patienten oder der Patientin ausgeschlossen.
+Auf Inhaber und Inhaberinnen ausserkantonaler Berufsausübungsbewilligungen, die im Kanton Solothurn keine Zweigpraxis eröffnen möchten, gelangt das Verfahren gemäss den Absätzen 1 und 2 unabhängig von
+der Dauer der Berufsausübung sinngemäss zur Anwendung.
+4
+Keine
+Berufsausübungsbewilligung
+benötigen
+angestellte Mitarbeitende, die unter der fachlichen Verantwortung und direkten
+Aufsicht des Inhabers oder der Inhaberin einer Berufsausübungsbewilligung der gleichen Berufsgattung stehen. Bei Ärzten und Ärztinnen hat die
+beaufsichtigende Person über den gleichen Facharzttitel zu verfügen.
+§ 10
+Auskunfts- und Meldepflicht
+Alle weiteren berufsmässig oder sonst entgeltlichen Tätigkeiten, die der
+Beseitigung von gesundheitlichen Störungen oder der Verbesserung des
+Gesundheitszustands von Menschen und Tieren dienen, unterstehen der
+Aufsicht des Departements.
+2
+Personen, die eine bewilligungsfreie Tätigkeit gemäss Absatz 1 ausüben,
+sind gegenüber dem Departement auskunfts- und meldepflichtig.
+3
+Drohen im Bereich bewilligungsfreier Tätigkeiten Gesundheitsgefährdungen, kann das Departement die betreffenden Tätigkeiten und Handlungen verbieten. Es kann die betreffende Tätigkeit auch lediglich einschränken oder deren Weiterführung von bestimmten Voraussetzungen
+abhängig machen.
+4
+Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte melden dem Departement sämtliche für ein Verbot oder eine Einschränkung erheblichen Vorfälle und Wahrnehmungen.
 1
 
-§ 55
-e) Beschränkung der Kontakte*
-Der mündliche oder schriftliche Verkehr des Patienten oder der Patientin
-mit ihren Angehörigen und Dritten kann ärztlicher Kontrolle unterstellt
-und eingeschränkt werden, sofern es zum Schutz des Patienten oder der
-Patientin sowie Drittpersonen notwendig ist. Davon ausgenommen ist der
-Verkehr mit Behörden und Rechtsvertreterinnen oder Rechtsvertretern.*
+§ 11
+Bewilligungsvoraussetzungen
+Für folgende Tätigkeiten richten sich die Bewilligungsvoraussetzungen
+abschliessend nach dem Bundesrecht:
+a)
+Medizinalberufe gemäss MedBG2);
+1
+
+1)
+2)
+
+4
+
+SR 0.142.112.681.
+SR 811.11.
+
+811.11
+b)
+Psychologieberufe gemäss PsyG1);
+c)
+Gesundheitsberufe gemäss GesBG2).
+2
+Für die übrigen Tätigkeiten wird die Berufsausübungsbewilligung erteilt,
+wenn die gesuchstellende Person:
+a)
+die erforderlichen fachlichen Voraussetzungen erfüllt;
+b)
+vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine
+einwandfreie Berufsausübung bietet;
+c)
+die deutsche Sprache beherrscht.
+3
+Die Bewilligung kann mit Einschränkungen fachlicher, zeitlicher und
+räumlicher Art verknüpft sowie mit weiteren Auflagen und Bedingungen
+verbunden werden, soweit sich diese aus bundesrechtlichen, interkantonalen oder kantonalen Vorschriften ergeben oder dies für die Sicherstellung
+einer qualitativ hochstehenden und zuverlässigen medizinischen Versorgung erforderlich ist.
+4
+Inhaber und Inhaberinnen von Berufsausübungsbewilligungen haben
+dem Departement sämtliche, für ihre Bewilligung relevanten Tatsachen
+und Änderungen unverzüglich zu melden.
+5
+Die Inhaber und Inhaberinnen von Berufsausübungsbewilligungen haben
+die Bewilligungsvoraussetzungen während der gesamten Dauer ihrer Tätigkeit uneingeschränkt zu erfüllen. Sie legen diesbezüglich eine entsprechende Dokumentation an, die dem Departement auf Anfrage hin jederzeit zur Verfügung zu stellen ist.
+§ 12
+Entzug der Bewilligung
+Für folgende Tätigkeiten richten sich die Entzugsgründe abschliessend
+nach dem Bundesrecht:
+a)
+Medizinalberufe gemäss MedBG3);
+b)
+Psychologieberufe gemäss PsyG4);
+c)
+Gesundheitsberufe gemäss GesBG5).
+2
+Die Bewilligung wird bei den übrigen Tätigkeiten entzogen:
+a)
+wenn eine der Voraussetzungen für die Erteilung nicht mehr erfüllt
+ist;
+b)
+falls nachträglich Tatsachen bekannt werden, aufgrund derer die
+Bewilligung hätte verweigert werden müssen;
+c)
+bei schwerwiegender oder wiederholter Verletzung von Berufspflichten;
+d)
+bei schwerwiegender oder wiederholter finanzieller Übervorteilung
+von Patienten und Patientinnen oder deren Kostenträger oder Beihilfe hierzu;
+e)
+bei anderweitigen schwerwiegenden Widerhandlungen gegen dieses Gesetz sowie darauf abgestützte Verordnungen.
+3
+Der Entzug kann für die ganze oder einen Teil der Berufstätigkeit und
+auf bestimmte oder unbestimmte Zeit erfolgen.
 1
 
 1)
@@ -812,237 +284,578 @@ Verkehr mit Behörden und Rechtsvertreterinnen oder Rechtsvertretern.*
 4)
 5)
 
+SR 935.81.
+SR 811.21.
+SR 811.11.
+SR 935.81.
+SR 811.21.
+
+5
+
+811.11
+Besitzt die Person, der die Bewilligung entzogen wird, auch eine Bewilligung eines anderen Kantons, so informiert das Departement die Aufsichtsbehörde dieses Kantons.
+
+4
+
+§ 13
+Erlöschen der Bewilligung
+Die Bewilligung erlischt:
+a)
+mit dem Tod des Inhabers oder der Inhaberin der Berufsausübungsbewilligung;
+b)
+aufgrund der Nichtaufnahme der Berufstätigkeit innert zwölf Monaten seit der Bewilligungserteilung;
+c)
+mit dem schriftlich erklärten Verzicht auf die Berufsausübung;
+d)
+mit der definitiven Aufgabe der Berufsausübung im Kanton Solothurn;
+e)
+mit dem Ablauf einer Befristung;
+f)
+aufgrund eines in einem Strafverfahren rechtskräftig ausgesprochenen Berufsverbots;
+g)
+mit Vollendung des 75. Altersjahres, sofern nicht der ärztliche
+Nachweis für eine in physischer und psychischer Hinsicht einwandfreie Berufsausübung erbracht wird; der Nachweis ist alle zwei Jahre
+zu erbringen.
+2
+Sofern ein Inhaber oder eine Inhaberin einer Berufsausübungsbewilligung, dessen oder deren Stellvertretung sowie Mitarbeitende länger als
+drei Monate nicht erreicht werden können, wird dem Inhaber oder der
+Inhaberin der Berufsausübungsbewilligung vom Departement eine angemessene Frist gesetzt, sich bei diesem zu melden. Erfolgt dies nicht innert
+der bezeichneten Frist, so erlischt die Bewilligung.
+1
+
+3.2. Rechte und Pflichten bei der Berufsausübung
+§ 14
+Berufspflichten
+1
+Für folgende, in eigener fachlicher Verantwortung ausgeübte Tätigkeiten
+richten sich die Berufspflichten abschliessend nach dem Bundesrecht:
+a)
+Medizinalberufe gemäss MedBG1);
+b)
+Psychologieberufe gemäss PsyG2);
+c)
+Gesundheitsberufe gemäss GesBG3).
+2
+Für die übrigen Tätigkeiten sind die Berufspflichten, unter Vorbehalt des
+übergeordneten Rechts, die Folgenden:
+a)
+Die Tätigkeit ist sorgfältig und gewissenhaft auszuüben.
+b)
+Die vorhandenen Kompetenzen werden kontinuierlich durch lebenslanges Lernen vertieft und erweitert.
+c)
+Die Grenzen der im Rahmen der Ausbildung erworbenen und durch
+das lebenslange Lernen vertieften und erweiterten Kompetenzen
+werden eingehalten.
+d)
+Die Rechte der Patienten und Patientinnen werden gewahrt.
+1)
+2)
+3)
+
+6
+
+SR 811.11.
+SR 935.81.
+SR 811.21.
+
+811.11
+e)
+f)
+g)
+
+h)
+
+Es wird lediglich objektive, einem öffentlichen Bedürfnis entsprechende Werbung gemacht, die weder irreführend noch aufdringlich
+ist.
+Das Berufsgeheimnis wird nach Massgabe der einschlägigen Vorschriften gewahrt.
+Es ist eine Berufshaftpflichtversicherung nach Massgabe der Art und
+des Umfangs der Risiken, die mit der betreffenden Tätigkeit verbunden sind, abzuschliessen. Ausgenommen sind jene Tätigkeiten,
+welche dem Staatshaftungsrecht unterliegen.
+Bei der Zusammenarbeit mit Angehörigen anderer Gesundheitsberufe sind ausschliesslich die Interessen der Patienten und Patientinnen zu wahren.
+
+§ 15
+Berufsausübung
+Die betreffende Tätigkeit ist persönlich auszuüben.
+2
+Für die Vertretung eines Inhabers oder einer Inhaberin einer Berufsausübungsbewilligung aufgrund einer Verhinderung aus persönlichen Gründen, wie insbesondere Krankheit oder Ferienabwesenheit, kann einer Person, welche die Voraussetzungen für die Erteilung einer Berufsausübungsbewilligung erfüllt, eine befristete Bewilligung erteilt werden. Für regelmässige Vertretungen kann eine auf fünf Jahre befristete Bewilligung erteilt werden.
+3
+Die Anstellung von unter der fachlichen Verantwortung und direkten
+Aufsicht des Inhabers oder der Inhaberin der Berufsausübungsbewilligungen stehenden Mitarbeitenden der gleichen Berufsgattung, welche die
+fachlichen Voraussetzungen für die betreffende Tätigkeit erfüllen, ist für
+sämtliche Tätigkeiten ohne Bewilligung zulässig.
+4
+Der Regierungsrat regelt insbesondere die Einzelheiten der Tätigkeiten
+der Stellvertreter und Stellvertreterinnen, der Tätigkeiten der unter der
+fachlichen Verantwortung und direkten Aufsicht des Inhabers oder der
+Inhaberin der Berufsausübungsbewilligung stehenden Mitarbeitenden
+sowie Praktikanten und Praktikantinnen und die maximale Anzahl der
+zulässigen Anstellungen und Stellenprozente von Mitarbeitenden gemäss
+Absatz 3 in einer Verordnung.
+1
+
+§ 16
+Berufsgeheimnis
+1
+Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben,
+sowie ihre Hilfspersonen haben über Geheimnisse, die ihnen infolge ihrer
+Tätigkeit anvertraut worden sind, sowie über Wahrnehmungen, die sie in
+Ausübung ihrer Tätigkeit gemacht haben, zu schweigen.
+2
+Sie sind von Gesetzes wegen vom Berufsgeheimnis befreit:
+a)
+bei Einwilligung des Patienten oder der Patientin;
+b)
+bei schriftlicher Entbindung vom Berufsgeheimnis durch das Departement;
+c)
+sofern eine gesetzliche Meldepflicht oder ein gesetzliches Melderecht gemäss § 17 besteht;
+d)
+zur Durchsetzung von Honorarforderungen in Betreibungs- und
+Gerichtsverfahren gegenüber dem Patienten oder der Patientin;
+e)
+zur Verteidigung in zivil- und strafrechtlichen Verfahren;
+f)
+in Verfahren medizinischer Staatshaftung;
+
+7
+
+811.11
+g)
+
+im Rahmen von Bewilligungsentzugs- und Disziplinarverfahren gemäss diesem Gesetz;
+h)
+im Zusammenhang mit der Unterstützung der Strafverfolgungsbehörden bei der Leichenidentifikation.
+3
+Die Befreiung vom Berufsgeheimnis bezieht sich nur auf diejenigen Daten, die im jeweiligen Einzelfall von Bedeutung sind.
+4
+Vorbehalten bleiben die Aussageverweigerungsrechte gemäss Bundesrecht.
+§ 17
+Meldepflichten und -rechte
+Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben,
+haben aussergewöhnliche Todesfälle unverzüglich den Strafverfolgungsbehörden sowie Wahrnehmungen, die auf eine erhebliche Gefährdung der
+Bevölkerung
+schliessen
+lassen, sofort
+den
+für ärztliche oder pharmazeutische
+Belange
+zuständigen
+Stellen
+des Departements zu melden. Sie sind ermächtigt, die Kindes- und Erwachsenenschutzbehörden zu benachrichtigen, wenn eine Person hilfsbedürftig
+erscheint.
+2
+Sie sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den Strafverfolgungsbehörden Wahrnehmungen zu melden, die auf
+ein Verbrechen oder Vergehen, namentlich gegen Leib und Leben, die
+sexuelle Integrität oder die öffentliche Gesundheit, schliessen lassen.
+3
+Sie sind zu Meldungen für wissenschaftliche Untersuchungen gemäss § 45
+verpflichtet, sofern die betroffene Person in die Weitergabe der Daten eingewilligt hat.
+4
+Vorbehalten bleiben die spezialgesetzlichen Meldepflichten und -rechte.
+1
+
+§ 18
+Dokumentations- und Aufbewahrungspflicht
+1
+Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben,
+legen über jeden Patienten und jede Patientin in schriftlicher oder elektronischer Form eine Patientendokumentation an, die laufend nachzuführen ist. Die Urheberschaft und der Zeitpunkt der einzelnen Eintragungen
+muss stets klar ersichtlich sein.
+2
+Die Patientendokumentation gibt insbesondere Auskunft über die Aufklärung, die Untersuchung, die Diagnose, die Behandlung, die Pflege und
+allfällige Zwangsmassnahmen.
+3
+Die Patientendokumentation ist während mindestens 10 Jahren nach
+Abschluss der letzten Behandlung aufzubewahren, sofern gemäss Bundesrecht keine längeren Aufbewahrungsfristen gelten. Der Regierungsrat
+kann in begründeten Fällen in einer Verordnung längere Aufbewahrungsfristen vorsehen, wobei er den Interessen der Patienten und Patientinnen
+angemessen Rechnung trägt.
+4
+Bei einer vorübergehenden oder endgültigen Berufsaufgabe und nach
+dem Tod der behandelnden oder pflegenden Person ist zu gewährleisten,
+dass die Patientendokumentation dem Patienten oder der Patientin, unter
+Wahrung des Berufsgeheimnisses, zugänglich bleibt.
+5
+Es sind die erforderlichen organisatorischen und sicherheitstechnischen
+Massnahmen zu treffen, damit nur berechtigte Personen Zugang zur Patientendokumentation haben.
+
+8
+
+811.11
+§ 19
+Elektronisches Patientendossier
+1
+Der Regierungsrat kann hinsichtlich der Einführung des elektronischen
+Patientendossiers die erforderlichen Massnahmen zur Steuerung, Koordination und Förderung der Zusammenarbeit sowie zur Vernetzung von
+Gemeinschaften treffen, sofern diese Aufgaben von den zuständigen Leistungserbringern nicht oder nicht ordnungsgemäss erfüllt werden.
+2
+Der Kanton kann Beiträge für die Einführung des elektronischen Patientendossiers gewähren.
+§ 20
+Notfalldienst
+Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und
+Tierärztinnen sind verpflichtet, sich persönlich an einem regionalen Notfalldienst zu beteiligen und diesen einwandfrei zu gewährleisten.
+2
+Die kantonalen Berufsorganisationen der Ärzte und Ärztinnen sowie der
+Zahnärzte und Zahnärztinnen sorgen mittels entsprechender Reglemente,
+die vom Regierungsrat in einer Verordnung als verbindlich erklärt werden, für eine zweckmässige Organisation des Notfalldienstes und können
+die hierfür notwendigen Personendaten erheben. Sie sind insbesondere
+zuständig für:
+a)
+die Bestimmung der Art, des Umfangs sowie des Orts der Einsätze
+der notfalldienstpflichtigen Personen, wobei diese Aufgabe an regionale Notfalldienstorganisationen delegiert werden kann;
+b)
+die Heranziehung von weiteren Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, sofern ein ausgewiesener Bedarf hierfür besteht;
+c)
+die Befreiung notfalldienstpflichtiger Personen vom Notfalldienst,
+sofern wichtige Gründe vorliegen;
+d)
+die Beauftragung einer medizinischen Gutachterstelle, welche bei
+Unstimmigkeiten hinsichtlich der von einer notfalldienstpflichtigen
+Person geltend gemachten gesundheitlichen Gründen auf Kosten
+der betreffenden Person ein medizinisches Gutachten erstellt;
+e)
+die Erhebung einer Ersatzabgabe von den von der Notfalldienstpflicht befreiten Personen; diese beträgt 300 Franken bis 1'000 Franken pro Notfalldienst und maximal 15'000 Franken pro Jahr. Die Höhe richtet sich nach dem Umfang der von den Angehörigen der Berufsgruppe jährlich zu leistenden Notfalldienste.
+3
+Tierärzte und Tierärztinnen sorgen im gegenseitigen Einvernehmen für
+eine zweckmässige Organisation des Notfalldienstes. Das Departement ist
+entsprechend zu informieren.
+4
+Verfügungen der kantonalen Berufsorganisationen über die Befreiung
+oder den Ausschluss von der Notfalldienstpflicht sowie über die Leistung
+von Ersatzabgaben können innert 10 Tagen mit Beschwerde beim Departement angefochten werden.
+1
+
+4. Einrichtungen des Gesundheitswesens
+§ 21
+Bewilligungspflicht
+Einer Betriebsbewilligung bedürfen insbesondere folgende Einrichtungen des Gesundheitswesens:
+a)
+Spitäler;
+
+1
+
+9
+
+811.11
+b)
+c)
+
+Tages- und Nachtkliniken;
+Einrichtungen, die gemäss der Krankenversicherungsgesetzgebung,
+dem Bundesgesetz über die medizinisch unterstützte Fortpflanzung
+(Fortpflanzungsmedizingesetz, FMedG) vom 18. Dezember 19981)
+oder gemäss anderen bundesrechtlichen Vorschriften zur Gruppe
+der Leistungserbringer zählen oder eine kantonale Zulassung benötigen; vorbehalten bleibt Absatz 2;
+d)
+Einrichtungen, die nach dem Bundesgesetz über Arzneimittel und
+Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 20002)
+eine kantonale Bewilligung benötigen; für ärztliche, zahnärztliche
+und tierärztliche Privatapotheken sowie für Spital- und Heimapotheken gelten die §§ 54 ff.
+2
+Die Erteilung von Betriebsbewilligungen für Einrichtungen, die soziale
+Aufgaben erbringen und soziale Institutionen betreiben, richtet sich nach
+dem Sozialgesetz (SG) vom 31. Januar 20073).
+3
+Der Regierungsrat kann in einer Verordnung weitere Einrichtungen der
+Bewilligungspflicht unterstellen und die damit zusammenhängenden Einzelheiten regeln, sofern dies erforderlich und zweckmässig erscheint und
+mit dem übergeordneten Recht vereinbar ist.
+§ 22
+Bewilligungsvoraussetzungen
+1
+Die Betriebsbewilligung wird erteilt, wenn eine Einrichtung:
+a)
+für ihr Leistungsangebot eine ausreichende medizinische Betreuung
+gewährleistet und über das hierfür erforderliche Fachpersonal mit
+den nötigen fachlichen und persönlichen Qualifikationen sowie in
+einer der Art und Grösse der betreffenden Einrichtung entsprechenden Anzahl verfügt;
+b)
+über eine zweckentsprechende medizinische und betriebliche Infrastruktur, erforderlichenfalls eine zweckentsprechende pharmazeutische Versorgung sowie über ein geeignetes Qualitätssicherungssystem verfügt;
+c)
+eine gesamtverantwortliche Leitungsperson oder, sofern notwendig,
+mehrere gesamtverantwortliche Leitungspersonen sowie deren
+Stellvertretung bezeichnet, die im betreffenden Fachgebiet über eine Berufsausübungsbewilligung verfügen;
+d)
+auf den Zeitpunkt der Betriebsaufnahme eine Betriebshaftpflichtversicherung entsprechend der Art und des Umfangs der Risiken abgeschlossen oder andere, gleichwertige Sicherheiten erbracht hat;
+e)
+die allenfalls zusätzlichen Voraussetzungen des übergeordneten
+Rechts erfüllt.
+§ 23
+Erlöschen der Bewilligung
+1
+Die Bewilligung erlischt:
+a)
+aufgrund der Nichtaufnahme des Betriebs innert 12 Monaten;
+b)
+mit dem schriftlich erklärten Verzicht auf das Betreiben der Einrichtung;
+c)
+mit der Aufgabe des Betriebs;
+1)
+2)
+3)
+
+10
+
+SR 810.11.
+SR 812.21.
+BGS 831.1.
+
+811.11
+d)
+im Zeitpunkt des Untergangs der juristischen Person;
+e)
+mit der Konkurseröffnung;
+f)
+mit dem Ablauf einer Befristung.
+2
+Eine Einrichtung ist gemäss § 25 Buchstabe a verpflichtet, dem Departement den Wechsel oder den Tod der gesamtverantwortlichen Person unverzüglich zu melden. Anschliessend wird der betreffenden Einrichtung
+vom Departement eine angemessene Frist zur Bezeichnung einer neuen
+gesamtverantwortlichen Person gesetzt. Erfolgt dies nicht innert der bezeichneten Frist, so erlischt die Bewilligung.
+3
+Sofern eine Einrichtung länger als drei Monate nicht erreicht werden
+kann, wird der betreffenden Einrichtung vom Departement eine angemessene Frist gesetzt, sich bei diesem zu melden. Erfolgt dies nicht innert der
+bezeichneten Frist, so erlischt die Bewilligung.
+§ 24
+Visuelle Überwachung
+Zur Sicherheit der Patienten und Patientinnen können Spitäler gemäss
+§ 21 Absatz 1 Buchstabe a folgende Überwachungen durchführen:
+a)
+auf den Intensivpflegestationen und in Notfallbehandlungsräumen
+mit Echtzeitübertragungen ohne Speicherung;
+b)
+bei den Notfallzutritten mit Aufzeichnung und Speicherung bis zu
+96 Stunden.
+1
+
+§ 25
+Ergänzende Vorschriften
+1
+Für folgende Regelungsbereiche gelangen für die Einrichtungen des Gesundheitswesens sinngemäss zur Anwendung:
+a)
+Bewilligungseinschränkungen, -auflagen und -bedingungen, Dokumentation sowie Informationspflicht: § 11 Absätze 3-5;
+b)
+Entzug der Bewilligung: § 12;
+c)
+Berufspflichten: § 14;
+d)
+Berufsausübung: § 15 Absätze 3 und 4;
+e)
+Berufsgeheimnis sowie Meldepflichten und -rechte: §§ 16 f.;
+f)
+Dokumentations- und Aufbewahrungspflicht sowie elektronisches
+Patientendossier: §§ 18 f.
+2
+Einrichtungen des Gesundheitswesens mit öffentlichen Aufgaben bieten
+Patientendokumentationen nach Ablauf der Aufbewahrungsfrist
+dem zuständigen Archiv zur Übernahme an und sind diesbezüglich vom
+Berufsgeheimnis entbunden.
+
+11
+
+811.11
+5. Rechte und Pflichten der Patienten und
+Patientinnen
+5.1. Allgemeine Bestimmungen
+§ 26
+Geltungsbereich
+Die in diesem Abschnitt vorgesehenen Rechte und Pflichten der Patienten
+und Patientinnen gelten gegenüber sämtlichen Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, und gegenüber sämtlichen bewilligungspflichtigen Einrichtungen des Gesundheitswesens.
+1
+
+§ 27
+Allgemeine Grundsätze
+1
+Untersuchung, Behandlung und Pflege von Patienten und Patientinnen
+haben sich nach den anerkannten Berufsgrundsätzen, der Verhältnismässigkeit und der Wirtschaftlichkeit zu richten.
+2
+Die Patienten und Patientinnen haben Anspruch auf Achtung und Wahrung ihrer persönlichen Freiheit, ihrer Privatsphäre und ihrer Persönlichkeitsrechte. Sie verfügen über ein Recht auf Information und Selbstbestimmung. Vorbehalten bleiben die Zwangsmassnahmen, welche dieses
+Gesetz oder andere Erlasse ausdrücklich vorsehen.
+3
+Unheilbar kranke und sterbende Menschen haben ein Anrecht auf eine
+angepasste, ganzheitliche Betreuung sowie auf eine grösstmögliche Linderung ihrer Leiden und Schmerzen gemäss den Grundsätzen der palliativen
+Medizin, Pflege, Begleitung und Seelsorge.
+§ 28
+Aufklärung
+Die Patienten und Patientinnen sind unaufgefordert, im gebotenen Umfang sowie in verständlicher und geeigneter Form aufzuklären über:
+a)
+die diagnostischen Untersuchungen und die Diagnosen;
+b)
+die vorgeschlagene Behandlung, Behandlungsalternativen sowie
+deren Zweck und Modalitäten;
+c)
+die Risiken und die Nebenwirkungen;
+d)
+die voraussichtliche Entwicklung des Gesundheitszustands mit oder
+ohne vorgeschlagene Behandlung;
+e)
+die Kostenfolgen.
+2
+Der Umfang der Aufklärung richtet sich nach dem Willen der aufzuklärenden Person und nach den Umständen des Einzelfalls. Von einer eingehenden Aufklärung kann in Ausnahmefällen abgesehen werden,
+wenn Grund zur Annahme besteht, dass eine solche dem Patienten oder
+der Patientin zum Nachteil gereichen würde.
+3
+Sofern eine Aufklärung in Notfallsituationen nicht mehr möglich ist, hat
+sie nachträglich zu erfolgen.
+1
+
+§ 29
+Mitwirkungspflichten
+Die Patienten und Patientinnen haben im Rahmen der erforderlichen
+Untersuchungen und Behandlungen in zumutbarer Weise mitzuwirken.
+1
+
+12
+
+811.11
+Sie sind verpflichtet, die für eine sachgemässe Untersuchung, Behandlung
+und Administration notwendigen Auskünfte über ihre Gesundheit
+und ihre Person zu erteilen.
+3
+Sie nehmen auf andere Patienten und Patientinnen sowie auf Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, Rücksicht und respektieren die Hausordnung der betreffenden Betriebe
+und Einrichtungen.
+2
+
+§ 30
+Einsicht und Herausgabe
+1
+Die Patienten und Patientinnen oder ihre gesetzlichen und vertraglichen
+Vertreter und Vertreterinnen können die betreffende Patientendokumentation einsehen, Kopien davon verlangen oder diese im Original gegen
+eine schriftliche Verzichtserklärung hinsichtlich der Aufbewahrungspflicht gemäss § 18 Absatz 3 ausgehändigt erhalten. Für persönliche Notizen der behandelnden und pflegenden Fachpersonen besteht hingegen kein Einsichtsrecht.
+2
+Das Einsichts- und Herausgaberecht kann aus überwiegenden schützenswerten Interessen Dritter eingeschränkt werden.
+3
+Ausnahmsweise können für die Ausfertigung von Kopien Kosten in Rechnung gestellt werden, wobei die Kostenbeteiligung maximal 300 Franken
+beträgt. Die Bundesgesetzgebung über den Datenschutz ist sinngemäss
+anwendbar.
+§ 31
+Auskunft an Dritte
+1
+Dritten darf Auskunft über die Patienten und Patientinnen nur mit deren
+vorgängigem Einverständnis erteilt werden.
+2
+Sofern aus den Umständen nicht auf einen Geheimhaltungswillen des
+Patienten oder der Patientin geschlossen werden muss, wird die Zustimmung vermutet für:
+a)
+Auskünfte an die nächsten Angehörigen und an den Lebenspartner
+oder die Lebenspartnerin;
+b)
+medizinisch notwendige Auskünfte an Personen, die eine Tätigkeit
+im Bereich des Gesundheitswesens ausüben, und an Einrichtungen
+des Gesundheitswesens, die zuweisen, mitbehandeln, nachbehandeln oder an der Behandlung beteiligt sind.
+3
+Vorbehalten bleiben die Meldepflichten und -rechte gemäss § 17.
+
+5.2. Zustimmung des Patienten oder der Patientin
+§ 32
+Behandlungsverhältnis
+Das Behandlungsverhältnis beinhaltet sämtliche Massnahmen, welche
+gemäss den Erkenntnissen der Fachkunde zur Besserung des Gesundheitszustands notwendig sind.
+2
+Die Vornahme einzelner medizinischer Eingriffe sowie die Medikamenteneinnahme können jederzeit vom Patienten oder der Patientin abgelehnt werden. Ferner ist die Auflösung des Behandlungsverhältnisses jederzeit möglich.
+1
+
+13
+
+811.11
+Lehnen der Patient oder die Patientin oder die gesetzliche Vertretung eine medizinische Massnahme ab, ist dies auf Verlangen hin unterschriftlich, zusammen mit einer entsprechenden Haftungsentbindung, zu
+bestätigen. Für die Patientenverfügung gelten die Bestimmungen des
+Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 19071).
+4
+Die behandelnden Personen können in begründeten Fällen, insbesondere
+aus medizinischen, pflegerischen oder ethischen Gründen, diagnostische,
+therapeutische oder prophylaktische Massnahmen ablehnen.
+
+3
+
+§ 33
+Urteilsfähige Patienten und Patientinnen
+Sämtliche medizinischen und pflegerischen Massnahmen, insbesondere
+körperliche Eingriffe, Untersuchungen und Behandlungen, bedürfen der
+Zustimmung der aufgeklärten und hinsichtlich des betreffenden Entscheids urteilsfähigen Patienten und Patientinnen.
+2
+Für Massnahmen ohne Eingriffscharakter ist eine stillschweigende Zustimmung des Patienten oder der Patientin ausreichend.
+
+1
+
+§ 34
+Urteilsfähige Patienten und Patientinnen unter Beistandschaft
+Bei Personen unter umfassender Beistandschaft ist der Beistand oder die
+Beiständin in jedem Fall über grössere oder mit erheblichem Risiko verbundene medizinische Eingriffe zu informieren.
+2
+Bei Personen, die nicht unter umfassender Beistandschaft stehen, dürfen
+Informationen an den Beistand oder die Beiständin nur dann unterbleiben,
+soweit diese für die Mandatsführung nicht zwingend notwendig sind. Der
+Patient oder die Patientin ist diesbezüglich vorgängig anzuhören. Der Arzt
+oder die Ärztin hält in der Patientendokumentation fest, aus welchen
+Gründen eine Information unterblieben ist.
+
+1
+
+§ 35
+Urteilsfähige, minderjährige Patienten und Patientinnen
+Sind urteilsfähige Patienten und Patientinnen minderjährig, ist bei grösseren oder mit erheblichem Risiko verbundenen medizinischen Eingriffen
+die gesetzliche Vertretung zu informieren.
+2
+Sofern es der Patient oder die Patientin aus zureichenden Gründen verlangt, haben Informationen an die gesetzliche Vertretung zu unterbleiben.
+Der Arzt oder die Ärztin hält in der Patientendokumentation fest, aus welchen Gründen eine Information unterblieben ist.
+1
+
+§ 36
+Lehre und Forschung
+Patienten und Patientinnen dürfen nur mit ihrer Zustimmung
+in Lehrveranstaltungen einbezogen werden, wobei deren Persönlichkeit
+und Intimsphäre zu wahren sind. Die Zustimmung kann jederzeit widerrufen werden.
+2
+Die Zustimmung zum ordentlichen klinischen Unterricht am Krankenbett
+wird vermutet.
+3
+Für Forschungsvorhaben an lebenden und verstorbenen Personen ist die
+Zustimmung der Ethikkommission erforderlich.
+1
+
+1)
+
 14
 
 SR 210.
-SR 210.
-SR 210.
-SR 210.
-SR 210.
 
 811.11
+§ 37
+Obduktion
+1
+Ohne klare Willensäusserung der verstorbenen Person bedarf eine Obduktion der Zustimmung der gemäss ZGB1) vertretungsberechtigten Person.
 2
+Vorbehalten bleibt die Anordnung einer Obduktion bei Verdacht auf
+eine übertragbare Krankheit des Menschen durch das Departement sowie
+die Anordnung einer Obduktion gemäss der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 20072) und ihrer Nebenerlasse durch die Strafverfolgungsbehörden.
+§ 38
 
-Die betroffene Person oder eine ihr nahestehende Person kann gegen
-eine solche Massnahme jederzeit die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen.*
+Entnahme von Organen, Gewebe oder Zellen bei urteilsunfähigen
+oder minderjährigen Personen
+1
+Urteilsunfähigen oder minderjährigen Personen dürfen keine Organe,
+Gewebe oder Zellen entnommen werden.
+2
+Für Ausnahmen von Absatz 1 ist die Zustimmung der Ethikkommission gemäss Artikel 13 Absatz 2 Buchstabe i des Bundesgesetzes über die
+Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 20043) erforderlich.
+
+5.3. Zwangsmassnahmen und weitere Einschränkungen
+der Rechte der Patienten und Patientinnen
+§ 39
+Einschränkung der Bewegungsfreiheit
+Für Einschränkungen der Bewegungsfreiheit von urteilsunfähigen Patienten und Patientinnen gelten sinngemäss die Bestimmungen des ZGB4) über
+Wohn- und Pflegeeinrichtungen.
+2
+Zuständig für die Anordnung von bewegungseinschränkenden Massnahmen gemäss Artikel 438 ZGB5) sind in Einrichtungen mit ärztlicher Leitung
+die diensthabenden Kaderärzte und Kaderärztinnen sowie die Ärzte und
+Ärztinnen der Wohn- und Pflegeeinrichtungen.
 3
-Erachtet die Kindes- und Erwachsenenschutzbehörde die Massnahme als
-unangemessen, so hebt sie diese unverzüglich auf oder passt sie an.*
-
-6.2. Ausbildungsstätten für Gesundheitsberufe,
-Laboratorien und andere Einrichtungen der
-Gesundheitspflege
-§ 56
-
-1. Kantonale Einrichtungen und Beteiligung des Kantons an Einrichtungen anderer Träger
-1
-Der Kanton kann Ausbildungsstätten für Gesundheitsberufe und Laboratorien errichten und betreiben.
-2
-Er kann sich an solchen Einrichtungen anderer öffentlicher oder privater
-Träger beteiligen oder Errichtung und Betrieb durch Beiträge unterstützen.
-§ 57
-2. Bewilligungspflicht privater Einrichtungen
-Der Betrieb privater Laboratorien, medizinischer Institute, privater Ausbildungsstätten für Gesundheitsberufe und anderer Einrichtungen der
-Gesundheitspflege bedarf einer Bewilligung des Departementes.
-2
-Die Bewilligung wird erteilt, wenn sich Leitung und Personal über die
-notwendigen fachlichen Fähigkeiten ausweisen, die erforderlichen Ausrüstungen vorhanden sind und eine gute Betriebsführung gewährleistet ist.
-Sind Teile dieser Voraussetzungen nicht mehr gegeben, so wird die Bewilligung nach erfolgloser Verwarnung entzogen.
+In Einrichtungen ohne ärztliche Leitung sind Massnahmen zur Einschränkung der Bewegungsfreiheit von Kaderpersonen aus dem pflegerischen
+Bereich anzuordnen. Die Einrichtungen bezeichnen die dafür zuständigen
+Funktionen und melden dies den zuständigen Stellen, namentlich der Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung. Der behandelnde Arzt oder die behandelnde Ärztin ist vor der Anordnung der Massnahme zwingend miteinzubeziehen.
 1
 
-7. Massnahmen gegen übertragbare
-Krankheiten
-§ 58
+§ 40
+Behandlung ohne Zustimmung
+Für Behandlungen von Patienten und Patientinnen ohne deren Zustimmung gelten die Bestimmungen des ZGB6) über die fürsorgerische Unterbringung.
 
-1. Zuständigkeit
-a) Staatliche Organe
 1
-Der Regierungsrat erlässt Vorschriften zur Verhütung und Bekämpfung
-übertragbarer Krankheiten, soweit dies nicht durch Bundesrecht geregelt
-ist.
-2
-Mit dem Vollzug der Massnahmen gegen übertragbare Krankheiten wird
-das Departement beauftragt.
-§ 59
-b) Übertragung staatlicher Aufgaben
-1
-Der Kanton kann die Durchführung von Massnahmen zur Verhütung und
-Bekämpfung übertragbarer Krankheiten den Gesundheitsbehörden der
-Gemeinden, den Ärzten und Ärztinnen sowie Apothekern und Apothekerinnen übertragen sowie andere Organisationen damit beauftragen.
-2
-Der Kanton kann Beiträge an die Kosten leisten, die den Gemeinden oder
-den beauftragten Organisationen dadurch entstehen.
-
-15
-
-811.11
-§ 60
-2. Zwangsmassnahmen
-Das Departement verfügt die notwendigen Massnahmen gegenüber der
-Allgemeinheit sowie gegenüber Personen, die sich nicht an die Anordnungen des Arztes, der Ärztin oder der Beratungs- und Fürsorgestelle halten.
-2
-Diese Massnahmen sind insbesondere:
-a)
-die ärztliche Überwachung;
-b)
-die ärztliche Untersuchung;
-c)
-die Absonderung und Einweisung in eine geeignete Anstalt;
-d)
-das Verbot, bestimmte Tätigkeiten oder Berufe auszuüben;
-e)
-das Verbot oder die Einschränkung von Veranstaltungen;
-f)
-die Schliessung von Schulen, anderen öffentlichen Anstalten und
-privaten Unternehmungen;
-g)
-das Verbot des Betretens und Verlassens bestimmter Gebäude sowie
-des Badens an bestimmten Orten;
-h)
-die Desinfektion von Räumen, Wohnungen und Gebäuden.
-3
-Diese Zwangsmassnahmen dürfen nur angeordnet werden, wenn sich die
-Ausbreitung einer übertragbaren Krankheit auf andere Weise nicht wirksam bekämpfen lässt.
-1
-
-§ 61
-3. Übernahme der Kosten
-Erweist sich der Befund bei einer Kontaktperson sowie bei einer auf Kontakt oder Ausscheidung verdächtigen Person als negativ, übernimmt der
-Kanton ganz oder teilweise die Kosten einer gemäss § 60 Absatz 2 literae
-a-c verfügten Massnahme, soweit nicht Versicherungen leistungspflichtig
-sind.
-2
-Gesunden Personen, die durch Massnahmen gemäss § 60 Absatz 2 literae a-d einen Erwerbsausfall erleiden, entschädigt der Kanton diesen, soweit
-er nicht anderweitig gedeckt ist. Personen, die sich nicht an die Anordnungen der zuständigen Organe halten, ist die Entschädigung zu kürzen.
-3
-Untersuchungen, die vom Departement angeordnet, von den anerkannten Laboratorien durchgeführt werden und der Abklärung von übertragbaren Krankheiten dienen, bezahlt der Kanton, soweit die Kosten nicht
-anderweitig gedeckt sind.
-1
-
-§ 62
-4. Impfungen
-Der Regierungsrat kann öffentliche Impfungen durchführen lassen.
-2
-Sofern die Situation dies erfordert, kann er Impfungen für obligatorisch
-erklären.
-1
-
-8. Straf- und Schlussbestimmungen
-§ 63
-1. Strafbestimmungen
-Soweit nicht besondere Strafbestimmungen anwendbar sind, wird mit
-Busse bestraft, wer vorsätzlich oder fahrlässig:*
-a)*
-ohne behördliche Bewilligung einen medizinischen Beruf oder einen
-anderen Beruf der Gesundheitspflege ausübt oder sich dafür empfiehlt;
-1
-
-16
-
-811.11
-b)*
-
-als Inhaber oder Inhaberin einer nach diesem Gesetz ausgestellten
-Bewilligung seine oder ihre Befugnisse überschreitet;
-c)*
-als Inhaber oder Inhaberin einer nach diesem Gesetz ausgestellten
-Bewilligung gegen die Berufspflichten oder die Patientenrechte
-verstösst;
-d)*
-ohne behördliche Bewilligung einen nach diesem Gesetz bewilligungspflichtigen Betrieb betreibt oder sich dafür empfiehlt;
-e)*
-die Verkaufs-, Werbe- oder Sponsoringverbote für Tabakwaren gemäss § 6bis missachtet;
-f)*
-als Betreiber oder Betreiberin einer dem Rauchverbot unterliegenden Stätte oder als deren Besucher oder Besucherin gegen die Bestimmungen zum Schutz vor Passivrauchen verstösst;
-g)*
-die Zwangsmassnahmen gemäss § 60 missachtet.
-2
-Strafuntersuchungsbehörden und Gerichte haben die Strafentscheide
-gegen Bewilligungsinhaber und Bewilligungsinhaberinnen, welche die
-Berufsausübung bzw. die Voraussetzungen der Berufsausübung betreffen,
-dem für das Gesundheitswesen zuständigen Departement mitzuteilen.*
-§ 64
-2. Beschlagnahme
-1
-Wenn für die öffentliche Gesundheit Gefahr besteht, kann das zuständige Departement die Beschlagnahme verfügen von:
-a)
-Einrichtungen, Drucksachen und Geräten, die einer verbotenen Tätigkeit dienen oder gedient haben;
-b)
-Stoffen und Geräten, die unrechtmässig abgegeben worden oder
-zur unrechtmässigen Abgabe bestimmt sind.
-2
-Das Departement verfügt die Rückgabe der beschlagnahmten Gegenstände, sobald keine Gefahr mehr besteht. Ist mit einer dauernden Gefahr
-zu rechnen, so verfügt es die Verwertung oder die Vernichtung. Der Eigentümer oder die Eigentümerin erhält einen allfälligen Verwertungserlös
-nach Abzug der Kosten.
-3
-Vorbehalten bleiben die Vorschriften der Schweizerischen Strafprozessordnung.*
-§ 65
-3. Übergangsbestimmungen
-1
-Die vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen bleiben gültig. Ihr Inhalt richtet sich nach neuem Recht.
-2
-Wer neu der Bewilligungspflicht für die selbständige Ausübung eines
-Heilberufes, für den Betrieb eines privaten Spitals nach § 48, einer medizinischen Einrichtung oder Ausbildungsstätte für Berufe der Gesundheitspflege nach § 57 unterliegt, hat innert 3 Monaten nach Inkrafttreten der
-betreffenden Bestimmungen um die Bewilligung nachzusuchen.
-3
-Für die Umsetzung des Verbots des Verkaufs über Automaten gemäss
-§ 6bis Absatz 2 und für die Umsetzung des Rauchverbots in geschlossenen
-Räumen, die der Öffentlichkeit zugänglich sind, gemäss § 6bis Absatz 4 gilt
-eine Übergangsfrist von zwei Jahren nach Inkrafttreten der Gesetzesänderung.*
-§ 66
-4. Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieses Gesetzes treten alle damit im Widerspruch
-stehenden früheren Erlasse ausser Kraft.
-
-17
-
-811.11
-2
-
-Insbesondere werden aufgehoben:
-a)
-das Gesetz über die Organisation des Sanitätswesens vom 30. Mai
-1857;1)
-b)
-das Gesetz über die öffentliche Gesundheitspflege und Lebensmittelpolizei vom 30. April 1882;2)
-c)
-das Gesetz über die Tuberkulosebekämpfung vom 8. Juli 1951;3)
-d)
-das Gesetz über das Hebammenwesen vom 13. Juni 1976;4)
-e)
-der Volksbeschluss über die Gründung des Kantonsspitals Olten vom
-16. Juni 1878 mit den seitherigen Änderungen;5)
-f)
-der Kantonsratsbeschluss über die Festsetzung der Anzahl Direktionsmitglieder des Kantonsspitals Olten vom 11. September 1956;6)
-g)
-der Kantonsratsbeschluss über die Vertretung der Frau in den Aufsichtskommissionen der kantonalen Anstalten vom 29. November
-1949;7)
-h)
-der Volksbeschluss über die Durchführung des klinischen Unterrichts
-an den Spitälern Olten und Solothurn vom 4. März 1973;8)
-i)
-das Gesetz über die Errichtung einer kantonalen psychiatrischen
-Klinik vom 17. Juni 1855;9)
-j)
-das Reglement über die Aufsichtskommission der Kantonalen Psychiatrischen Klinik, Kantonsratsbeschluss vom 30. Mai 1876 mit den
-seitherigen Änderungen;10)
-k)
-der Kantonsratsbeschluss über die Organisation, Landwirtschaft,
-finanzielle Verhältnisse usw. der Heil- und Pflegeanstalt Rosegg vom
-4. Dezember 1875;11)
-l)
-der Kantonsratsbeschluss über die Beteiligung des Kantons an der
-Stiftung Solothurnische Heilstätte Allerheiligenberg vom 3. Dezember 1908;12)
-m)
-der Kantonsratsbeschluss über die Errichtung eines kantonalen Pflegeheims im ehemaligen Kurhaus Fridau bei Egerkingen vom 29.
-März 1921;13)
-n)
-der Volksbeschluss über Staatsbeiträge an den Betrieb von Schulen
-für Krankenpflege vom 7. Dezember 1969;14)
-o)
-der Volksbeschluss über den Neubau einer Pflegerinnenschule mit
-Pflegestation in Olten vom 7. Juni 1970;15)
 
 1)
 2)
@@ -1050,866 +863,674 @@ Pflegestation in Olten vom 7. Juni 1970;15)
 4)
 5)
 6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-15)
+
+SR 210.
+SR 312.0.
+SR 810.21.
+SR 210.
+SR 210.
+SR 210.
+
+15
+
+811.11
+2
+In Einrichtungen mit ärztlicher Leitung gelten als Chefärzte und Chefärztinnen der Abteilung gemäss Artikel 434 ZGB1) die diensthabenden Kaderärzte und Kaderärztinnen sowie die Ärzte und Ärztinnen der Wohn- und
+Pflegeeinrichtungen.
+3
+In Einrichtungen ohne ärztliche Leitung sind Behandlungen ohne Zustimmung der Patienten und Patientinnen ausgeschlossen.
+
+§ 41
+Beschränkung der Kontakte
+Der mündliche oder schriftliche Verkehr der Patienten und Patientinnen
+mit ihren Angehörigen und mit Dritten kann einer ärztlichen Kontrolle
+unterstellt und eingeschränkt werden, sofern dies zum Schutz der Patienten und Patientinnen sowie Drittpersonen notwendig ist. Davon ausgenommen ist der Verkehr mit Behörden sowie Rechtsvertretern und Rechtsvertreterinnen.
+2
+Die betroffene Person oder eine ihr nahestehende Person kann gegen
+eine solche Massnahme jederzeit die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen.
+3
+Erachtet die Kindes- und Erwachsenenschutzbehörde die Massnahme als
+unangemessen, so hebt sie diese unverzüglich auf oder passt sie an.
+1
+
+6. Versorgungssicherheit
+§ 42
+Versorgungssicherheit
+Die Spitalversorgung, die stationäre Betreuung in Wohn- und Pflegeeinrichtungen und die ambulante, pflegerische Betreuung zu Hause erfolgen
+nach den Bestimmungen des Spitalgesetzes (SpiG) vom 12. Mai 20042) und
+des SG3).
+2
+Die ambulante Gesundheitsversorgung der Bevölkerung wird prioritär
+durch private Leistungserbringer sichergestellt. Öffentliche Leistungsanbieter nehmen im Rahmen von Leistungsaufträgen und gesetzlichen Rahmenvorgaben ergänzende Funktionen wahr.
+3
+In Bereichen, in denen eine bedarfsgerechte Versorgung der Bevölkerung
+anderweitig nicht gewährleistet ist, kann der Kanton den Aufbau und Betrieb ambulanter Einrichtungen mit finanziellen Beiträgen und anderen
+geeigneten Massnahmen unterstützen.
+1
+
+7. Gesundheitsförderung und Prävention
+§ 43
+Grundsatz
+1
+Der Kanton und die Gemeinden fördern:
+a)
+gesundheitsfördernde Lebensbedingungen;
+b)
+die Kompetenzen der Bevölkerung im Bereich der Gesundheit;
+
+1)
+2)
+3)
+
+16
+
+SR 210.
+BGS 817.11.
+BGS 831.1.
+
+811.11
+c)
+
+eine angemessene Prävention zwecks Verhütung von Krankheiten
+und Unfällen sowie die Früherkennung von Krankheiten, Suchterkrankungen und weiteren Gesundheitsgefährdungen.
+2
+Das Departement kann selbstständig oder in Zusammenarbeit mit anderen öffentlich-rechtlichen Körperschaften, öffentlichen oder privaten Institutionen, Organisationen und Einrichtungen sowie mit weiteren Personen
+Massnahmen zur Gesundheitsförderung und Prävention anregen, koordinieren, umsetzen und evaluieren. Die nationalen Ziele des Bundes sind
+angemessen zu berücksichtigen.
+3
+Der Kanton kann Einrichtungen, Massnahmen und Projekte anderer öffentlich-rechtlicher Körperschaften, öffentlich-rechtlicher und privater Institutionen, Organisationen oder Einrichtungen sowie weiterer Personen
+durch Beiträge unterstützen.
+§ 44
+Tabakprävention
+1
+Der Verkauf von Tabakwaren an Kinder und Jugendliche unter 18 Jahren
+ist verboten. Das Verkaufspersonal kann in Zweifelsfällen einen Ausweis
+verlangen, um das Alter des Kunden oder der Kundin zu überprüfen.
+2
+Der Verkauf von Tabakwaren mittels Automaten ist verboten. Vom Verbot ausgenommen sind Automaten, bei denen der Verkauf an Kinder und
+Jugendliche unter 18 Jahren durch geeignete Massnahmen verunmöglicht
+wird.
+3
+Werbung und Sponsoring für Tabakwaren sind verboten:
+a)
+auf öffentlichem Grund;
+b)
+auf privatem Grund, der vom öffentlichen Grund eingesehen werden kann;
+c)
+in Kinovorführungen;
+d)
+an Kultur- und Sportveranstaltungen.
+4
+In geschlossenen Räumen, die der Öffentlichkeit zugänglich sind, wie
+insbesondere in Gebäuden der öffentlichen Verwaltung, in Spitälern, Kliniken sowie in Alters- und Pflegeeinrichtungen, in Kultur- und Sportstätten, Schulen, Kindergärten und anderen Bildungsstätten sowie in allen
+Bereichen der Gastronomie, ist das Rauchen verboten. Getrennte und entsprechend gekennzeichnete Räume mit ausreichender Belüftung können
+für rauchende Personen vorgesehen werden.
+§ 45
+Forschung
+1
+Der Kanton kann in Zusammenarbeit mit anderen öffentlich-rechtlichen
+Körperschaften, mit öffentlichen oder privaten Institutionen, Organisationen und Einrichtungen sowie mit weiteren Personen im Dienste der Gesundheit wissenschaftliche Untersuchungen betreiben.
+§ 46
+Krebsregister
+1
+Zur Vertiefung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton ein Krebsregister.
+2
+Der Regierungsrat bezeichnet den Betreiber oder die Betreiberin des
+Krebsregisters. Er kann die Registerführung einer im Kanton Solothurn
+tätigen öffentlich-rechtlichen oder privaten Institution, Organisation oder
+Einrichtung oder einer anderen Person übertragen oder den Anschluss an
+ein ausserkantonales Krebsregister beschliessen.
+
+17
+
+811.11
+Führung, Finanzierung und Kontrolle des Krebsregisters werden in einer
+Vereinbarung zwischen dem Departement und dem Betreiber oder der
+Betreiberin des Krebsregisters geregelt.
+4
+Der Betreiber oder die Betreiberin des Krebsregisters kann die Daten des
+Krebsregisters mit jenen der Einwohnerregisterplattform, einschliesslich
+besonders schützenswerter Personendaten, im Rahmen eines Abrufverfahrens abgleichen, sofern dies zur Erfüllung seiner oder ihrer Aufgaben erforderlich ist.
+5
+Der Betreiber oder die Betreiberin des Krebsregisters gibt den Früherkennungsprogrammen die für die Qualitätssicherung erforderlichen Daten
+zusammen mit der Versicherungsnummer gemäss Artikel 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom
+20. Dezember 19461) bekannt, sofern der Patient oder die Patientin am
+Früherkennungsprogramm teilgenommen hat.
+3
+
+§ 47
+Schulärztlicher Dienst
+Der schulärztliche Dienst unterstützt die Gesundheitsversorgung der Kinder und Jugendlichen während der obligatorischen Schulzeit und ist in
+besonderen Situationen Ansprechpartner für medizinische Belange.
+2
+Die Gemeinden stellen den schulärztlichen Dienst in der Regelschule sicher, indem sie:
+a)
+Schulärzte und Schulärztinnen, die über eine Berufsausübungsbewilligung verfügen, bezeichnen und mit diesen entsprechende Vereinbarungen abschliessen;
+b)
+die Kosten der freiwilligen Vorsorgeuntersuchungen tragen;
+c)
+die Einzelheiten, insbesondere die Aufgaben des schulärztlichen
+Dienstes, die Vorsorgeuntersuchungen, die Kosten und den Miteinbezug der Privatschulen, in einem Reglement regeln.
+3
+Der Kanton stellt den schulärztlichen Dienst in den Heilpädagogischen
+Sonderschulen und den kantonalen Spezialangeboten sicher, indem er:
+a)
+Schulärzte und Schulärztinnen, die über eine Berufsausübungsbewilligung verfügen, bezeichnet und mit diesen entsprechende Vereinbarungen abschliesst;
+b)
+die Kosten der freiwilligen Vorsorgeuntersuchungen trägt.
+1
+
+§ 48
+Schulzahnpflege
+Die Schulzahnpflege bezweckt, Zahnschäden und ihre Folgen durch vorbeugende Massnahmen und Behandlungen zu verhindern.
+2
+Die Gemeinden sorgen für die regelmässige Schulzahnpflege während
+der obligatorischen Schulzeit, indem sie:
+a)
+Schulzahnärzte und Schulzahnärztinnen, die über eine Berufsausübungsbewilligung verfügen, bezeichnen und mit diesen entsprechende Vereinbarungen abschliessen;
+b)
+die Kosten der vorbeugenden Zahnpflege und der alljährlichen, obligatorischen Reihenuntersuchungen tragen;
+c)
+die Einzelheiten, insbesondere die Aufgaben der Schulzahnärzte
+und Schulzahnärztinnen, die Reihenuntersuchungen, die Kosten und
+den Miteinbezug der Privatschulen, in einem Reglement regeln.
+
+1
+
+1)
 
 18
 
-BGS 811.11.
-BGS 815.111.
-BGS 816.121.
-BGS 811.31.
-BGS 817.311.
-GS 80, 115.
-GS 78, 60.
-BGS 811.212.
-BGS 817.321.
-GS 58, 36.
-GS 57, 406.
-GS 64, 379.
-BGS 817.331.
-BGS 811.412.
-GS 85, 153.
+SR 831.10.
 
 811.11
-p)
-q)
-r)
+Die Erziehungsberechtigten können Reihenuntersuchungen und Behandlungen durch den Schulzahnarzt oder die Schulzahnärztin oder auf eigene
+Kosten durch einen anderen Zahnarzt oder eine andere Zahnärztin durchführen lassen. Die Erziehungsberechtigten legen den Gemeinden Rechenschaft über den erfolgten Reihenuntersuch ab.
+4
+Die Kosten der durch den Schulzahnarzt oder die Schulzahnärztin durchgeführten Behandlungen sind von den Erziehungsberechtigten entsprechend ihrer finanziellen Leistungsfähigkeit und der Anzahl ihrer Kinder
+teilweise oder ganz zu übernehmen. Die Gemeinden legen die Modalitäten und die Höhe der Beiträge der Erziehungsberechtigten in ihren Reglementen fest.
+3
 
-der Volksbeschluss über die Beteiligung des Kantons an der Errichtung einer Schwesternschule an der Kinderklinik des Kantonsspitals
-Luzern vom 7. Juni 1970;1)
-der Volksbeschluss über den Beitrag an die Stiftung Schwesternschule Sarnen vom 6. Juni 1971;2)
-der Volksbeschluss über den Beitrag an die Mehrkosten des Ausbaus
-der neuen Schwesternschule in Wilen/Sarnen vom 7. Dezember
-1975.3)
-
-§ 67
-5. Änderung bisherigen Rechts
-Die Änderung wurde im entsprechenden Erlass nachgeführt.
-
-1
-
-§ 68
-6. Vorschriften des Regierungsrates
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Verordnungen.
+8. Bekämpfung übertragbarer Krankheiten des
+Menschen
+§ 49
+Zuständigkeiten
+Das Departement ist für den Vollzug der Massnahmen zur Bekämpfung
+übertragbarer Krankheiten des Menschen zuständig, sofern diese Aufgaben nicht ausdrücklich anderen Behörden oder Organen übertragen sind.
 2
-Im Rahmen dieser Befugnisse kann er mit anderen Kantonen sowie mit
-privaten Organisationen Vereinbarungen abschliessen.
+Der Kanton kann die Durchführung von bestimmten Massnahmen zur
+Bekämpfung übertragbarer Krankheiten des Menschen an die Gemeinden,
+an Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, bewilligungspflichtige Einrichtungen des Gesundheitswesens, öffentlich-rechtliche oder private Institutionen, Organisationen und Einrichtungen sowie an weitere Personen übertragen.
+3
+Der Kanton kann an die Kosten, welche gemäss Absatz 2 entstehen, Beiträge leisten.
 1
 
-§ 69
-7. Inkrafttreten
+§ 50
+Impfungen
 1
-Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.4)
-Die Referendumsfrist ist am 14. Mai 1999 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 2. Juli 1999.
-Inkrafttreten am 1. Januar 2000.
+Der Regierungsrat kann öffentliche Impfungen durchführen lassen.
+2
+Er kann Impfungen gemäss Artikel 22 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz,
+EpG) vom 28. September 20121) für obligatorisch erklären.
+§ 51
+Datenbearbeitung und -bekanntgabe
+Die Bearbeitung und der gegenseitige Austausch der zur Bekämpfung
+übertragbarer Krankheiten notwendigen Personen- und Gesundheitsdaten
+durch die für den Vollzug zuständigen Stellen gemäss § 49 richten sich
+nach den Artikeln 58 und 59 Absätze 1 und 2 EpG2).
+2
+Die für den Vollzug zuständigen Stellen gemäss § 49 können Einrichtungen mit einem erhöhten Expositions- und Übertragungsrisiko, wie namentlich Schulen und Kindertagesstätten, die zur Verhinderung der Weiterverbreitung übertragbarer Krankheiten notwendigen Personen- und Gesundheitsdaten übermitteln.
+1
+
+1)
+2)
+
+SR 818.101.
+SR 818.101.
+
+19
+
+811.11
+Das Departement kann, sofern eine Person die ihr gegenüber angeordneten Einschränkungen einer bestimmten Tätigkeit oder der Berufsausübung
+gemäss Artikel 38 EpG1) missachtet, deren Arbeitgeber oder Arbeitgeberin
+sowie Personen, die für deren Tätigkeit verantwortlich sind, über diese
+Einschränkungen informieren.
+4
+Einrichtungen mit einem erhöhten Expositions- oder Übertragungsrisiko
+sind berechtigt, den für den Vollzug zuständigen Stellen gemäss § 49 auf
+Anfrage hin die zur Bekämpfung von übertragbaren Krankheiten gemäss
+Artikel 12 Absatz 6 EpG2) notwendigen Personen- und Gesundheitsdaten
+gemäss Artikel 59 Absatz 2 EpG3) mitzuteilen.
+
+3
+
+§ 52
+Ergänzende Vorschriften
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Er kann
+insbesondere Vorschriften erlassen betreffend:
+a)
+die nähere Festlegung der Zuständigkeiten gemäss § 49;
+b)
+die Massnahmen gegen übertragbare Krankheiten, namentlich die
+Verpflichtung von an Tuberkulose erkrankten Personen zur kontrollierten Einnahme von entsprechenden Arzneimitteln sowie die Androhung und Anordnung von Sanktionen im Falle einer Weigerung;
+c)
+die Massnahmen gegen antibiotikaresistente Keime;
+d)
+die Datenbearbeitung und -bekanntgabe.
+
+1
+
+9. Heil- und Betäubungsmittel
+§ 53
+Zuständigkeiten
+Das Departement ist für den Vollzug des HMG4) zuständig, sofern diese
+Aufgaben nicht ausdrücklich anderen Behörden oder Organen übertragen
+sind.
+2
+Es ist zudem für den Vollzug des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) vom
+3. Oktober 19515) in insbesondere den folgenden Bereichen zuständig:
+a)
+die Erteilung von Bewilligungen für:
+1.
+die Verschreibung, die Abgabe und die Verabreichung von
+Betäubungsmitteln zur Behandlung von betäubungsmittelabhängigen Personen;
+2.
+den Bezug, die Lagerung und die Verwendung von Betäubungsmitteln durch Spitäler und Institute, die der wissenschaftlichen Forschung dienen;
+3.
+den Bezug, die Aufbewahrung, die Verwendung, die Verordnung oder die Abgabe von Betäubungsmitteln, insbesondere
+im Rahmen der Tätigkeit von kantonalen und kommunalen
+Behörden;
+1
 
 1)
 2)
 3)
 4)
-
-GS 85, 154.
-GS 85, 571.
-GS 86, 736.
-Aufgrund der geänderten Bestimmungen über das obligatorische Gesetzesrefendum (Art. 35 und 36 der Kantonsverfassung in der Fassung vom 29. November
-1998) unterliegt das Gesetz lediglich dem fakultativen Referendum.
-
-19
-
-811.11
-* Änderungstabelle - Nach Beschluss
-Beschluss
-12.05.2004
-12.05.2004
-12.05.2004
-12.05.2004
-23.08.2005
-23.08.2005
-23.08.2005
-
-Inkrafttreten
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.04.2006
-01.04.2006
-01.01.2006
-
-Element
-§ 44
-§ 45
-§ 46
-§ 47
-§ 15
-§ 16
-§ 18
-
-23.08.2005
-23.08.2005
-26.11.2006
-26.11.2006
-26.11.2006
-26.11.2006
-26.11.2006
-10.03.2010
-10.03.2010
-10.03.2010
-10.03.2010
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-25.01.2012
-25.01.2012
-
-01.01.2006
-01.01.2006
-01.07.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.01.2013
-01.01.2013
-
-§ 18 Abs. 2
-§ 23 Abs. 1
-§ 6bis
-§ 36bis
-§ 42 Abs. 1, b)
-§ 51bis
-§ 65 Abs. 3
-§ 18 Abs. 3
-§ 41 Abs. 2
-§ 63 Abs. 1
-§ 64 Abs. 3
-§ 7 Abs. 2
-§ 7 Abs. 3
-§ 7 Abs. 4
-§ 7 Abs. 5
-Titel 3bis
-§ 9bis
-§ 13 Abs. 1, b)
-§ 14bis
-§ 19 Abs. 2bis
-§ 26 Abs. 3
-§ 51ter
-§ 63 Abs. 1, a)
-§ 63 Abs. 1, b)
-§ 63 Abs. 1, c)
-§ 63 Abs. 1, d)
-§ 63 Abs. 1, e)
-§ 63 Abs. 1, f)
-§ 63 Abs. 1, g)
-§ 63 Abs. 2
-§ 19 Abs. 1
-§ 35
-
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-§ 35 Abs. 1
-§ 35 Abs. 2
-§ 35 Abs. 3
-§ 35 Abs. 4
-§ 36
-
-25.01.2012
-25.01.2012
-
-01.01.2013
-01.01.2013
-
-§ 36 Abs. 1
-§ 36 Abs. 2
+5)
 
 20
 
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
+SR 818.101.
+SR 818.101.
+SR 818.101.
+SR 812.21.
+SR 812.121.
 
 811.11
-Beschluss
-25.01.2012
+b)
 
-Inkrafttreten
-01.01.2013
+die Entgegennahme von Meldungen über Abgaben und Verordnungen von Betäubungsmitteln zu anderen als den zugelassenen
+Indikatoren;
+c)
+den Entzug der Befugnis zum Bezug, zur Lagerung, zur Verwendung
+und zur Abgabe von Betäubungsmitteln;
+d)
+die Kontrolle der dem BetmG1) unterstehenden Personen, Firmen
+und Einrichtungen.
+3
+Das Departement kann einzelne Kontrolltätigkeiten besonderen Fachstellen übertragen oder Fachstellen beiziehen.
 
-Element
-§ 36bis
-
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-§ 36bis Abs. 1
-§ 37 Abs. 2
-§ 37 Abs. 3
-§ 53 Abs. 1
 § 54
+Privatapotheken
+Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und
+Tierärztinnen verfügen über das Recht zur Selbstdispensation und dürfen
+eine Privatapotheke führen. Die Führung einer Privatapotheke bedarf einer Bewilligung des Departements.
+2
+Ebenso können Spitäler und Heime eine Privatapotheke führen, sofern
+hierfür eine Bewilligung des Departements eingeholt wird.
+1
 
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-§ 54 Abs. 1
-§ 54 Abs. 2
-§ 54 Abs. 3
-§ 54 Abs. 4
-§ 54bis
 § 55
+Ärztliche, zahnärztliche und tierärztliche Privatapotheken
+1
+Die Bewilligung wird erteilt, wenn:
+a)
+die betreffende Person über eine Berufsausübungsbewilligung verfügt;
+b)
+die fachgerechte Lagerung, Überwachung und Abgabe der Arzneimittel gewährleistet sind.
+2
+Für die unmittelbare Anwendung von Arzneimitteln an Patienten und
+Patientinnen sowie für die Abgabe in Notfällen und bei Hausbesuchen ist
+keine Bewilligung erforderlich.
+3
+Die direkte Abgabe von Arzneimitteln ist lediglich für den eigenen Praxisbedarf gestattet und hat durch den Bewilligungsinhaber oder die Bewilligungsinhaberin selber oder unter dessen oder deren unmittelbaren Aufsicht und Verantwortung zu erfolgen. Der Handverkauf an Dritte und die
+Belieferung von Wiederverkäufern und Wiederverkäuferinnen ist verboten.
+4
+Selbstdispensierende Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen
+sowie Tierärzte und Tierärztinnen sind verpflichtet, die Patienten und Patientinnen sowie die Tierhalter und Tierhalterinnen darauf hinzuweisen,
+dass die Arzneimittel von ihrer Privatapotheke, von einer öffentlichen
+Apotheke freier Wahl oder von einer Versandapotheke bezogen werden
+können.
+§ 56
+Spital- und Heimapotheken
+Die Bewilligung wird erteilt, wenn:
+a)
+als gesamtverantwortliche Leitungsperson ein Apotheker oder eine
+Apothekerin mit einer Berufsausübungsbewilligung bezeichnet
+worden ist;
+b)
+die fachgerechte Lagerung, Überwachung und Abgabe der Arzneimittel gewährleistet sind.
 
-25.01.2012
-25.01.2012
-25.01.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-27.08.2013
-10.12.2013
-10.12.2013
-10.12.2013
-10.12.2013
+1
 
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+1)
 
-§ 55 Abs. 1
-§ 55 Abs. 2
-§ 55 Abs. 3
-§ 18 Abs. 2, d)
-§ 24 Abs. 2
-§ 24 Abs. 3
-§ 24 Abs. 4
-§ 24 Abs. 5
-§ 24 Abs. 6
-§ 19 Abs. 2
-§ 51bis Abs. 1
-§ 51bis Abs. 2
-§ 51bis Abs. 3
-§ 51bis Abs. 4
-
-Änderung
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 52
-GS 2012, 56
-GS 2012, 56
-GS 2012, 56
-GS 2012, 56
-GS 2012, 56
-GS 2013, 36
-GS 2013, 59
-GS 2013, 59
-GS 2013, 59
-GS 2013, 59
+SR 812.121.
 
 21
 
 811.11
-* Änderungstabelle - Nach Artikel
-Element
-§ 6bis
-§ 7 Abs. 2
-§ 7 Abs. 3
-§ 7 Abs. 4
-§ 7 Abs. 5
-Titel 3bis
-§ 9bis
-§ 13 Abs. 1, b)
-§ 14bis
-§ 15
-§ 16
-§ 18
+2
+Spitäler und Heime, die ausschliesslich für bestimmte Patienten und Patientinnen oder Heimbewohner und Heimbewohnerinnen Arzneimittel aus
+einer Privatapotheke oder auf ärztliches Rezept hin in einer öffentlichen
+Apotheke beschaffen, verwalten oder durch eine Pflegefachperson ausschliesslich der Bestimmungsperson abgeben, benötigen keine Bewilligung.
+3
+Die direkte Abgabe von Arzneimitteln ist, mit Ausnahme von Notfällen, lediglich für spital- und heimeigene Patienten und Patientinnen gestattet.
 
-Beschluss
-26.11.2006
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-23.08.2005
-23.08.2005
-23.08.2005
+§ 57
+Datenbearbeitung und -bekanntgabe
+Zwecks Bekämpfung des Missbrauchs mit gefälschten oder mehrfach beschafften Rezepten für Arzneimittel sowie des Missbrauchs von Betäubungsmitteln und psychotropen Stoffen können die für ärztliche und
+pharmazeutische Belange zuständigen Stellen des Departements mit
+den Apothekern und Apothekerinnen sowie den Ärzten und Ärztinnen
+folgende Personen- und Gesundheitsdaten über die missbräuchlich handelnden sowie die behandelnden Personen austauschen:
+a)
+Name und Vorname sowie Geburtsdatum und Geschlecht;
+b)
+Adresse, Wohnort und Wohnkanton;
+c)
+laufende oder abgeschlossene betäubungsmittelgestützte Behandlung;
+d)
+Kopie des gefälschten oder mehrfach beschafften Rezepts.
+2
+Der Datenaustausch kann im Rahmen eines Abrufverfahrens erfolgen.
+3
+Das Departement erlässt die erforderlichen Richtlinien betreffend:
+a)
+die Bezeichnung der zugriffsberechtigten Personen sowie deren
+Sorgfaltspflichten;
+b)
+die Zuständigkeiten für die Erteilung, die Aktualisierung und den
+Entzug der Zugriffsberechtigungen;
+c)
+die technischen Massnahmen zum Schutz vor unbefugtem Zugriff;
+d)
+die Verantwortung für den technischen Betrieb der Datenplattform.
+1
 
-Inkrafttreten
-01.07.2007
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2006
-01.04.2006
-01.01.2006
+§ 58
+Ergänzende Vorschriften
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Er kann
+insbesondere Vorschriften erlassen über:
+a)
+die Herstellung, die Verschreibung, die Anwendung und die Abgabe
+von Arzneimitteln;
+b)
+die bewilligungspflichtigen Einrichtungen im Heilmittelbereich;
+c)
+die Bewilligungen und Massnahmen im Betäubungsmittelbereich,
+die Behandlung mit Betäubungsmitteln und die damit zusammenhängenden Bestandeskontrollen;
+d)
+die Sperrung des Bezugs von Betäubungsmitteln und psychotropen
+Stoffen.
+2
+Er kann mit anderen öffentlich-rechtlichen Körperschaften, öffentlichrechtlichen oder privaten Institutionen, Organisationen und Einrichtungen
+sowie weiteren Personen zusammenarbeiten und entsprechende Vereinbarungen abschliessen.
 
-§ 18 Abs. 2
-§ 18 Abs. 2, d)
-§ 18 Abs. 3
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 2bis
-§ 23 Abs. 1
-§ 24 Abs. 2
-§ 24 Abs. 3
-§ 24 Abs. 4
-§ 24 Abs. 5
-§ 24 Abs. 6
-§ 26 Abs. 3
-§ 35
-
-23.08.2005
-29.08.2012
-10.03.2010
-25.01.2012
-27.08.2013
-09.11.2011
-23.08.2005
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-29.08.2012
-09.11.2011
-25.01.2012
-
-01.01.2006
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2014
-01.04.2012
-01.01.2006
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.04.2012
-01.01.2013
-
-§ 35 Abs. 1
-§ 35 Abs. 2
-§ 35 Abs. 3
-§ 35 Abs. 4
-§ 36
-
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-§ 36 Abs. 1
-§ 36 Abs. 2
-§ 36bis
-§ 36bis
-
-25.01.2012
-25.01.2012
-26.11.2006
-25.01.2012
-
-01.01.2013
-01.01.2013
-01.01.2007
-01.01.2013
-
-§ 36bis Abs. 1
-§ 37 Abs. 2
-§ 37 Abs. 3
-§ 41 Abs. 2
-§ 42 Abs. 1, b)
-§ 44
-§ 45
-§ 46
-§ 47
-§ 51bis
-
-25.01.2012
-25.01.2012
-25.01.2012
-10.03.2010
-26.11.2006
-12.05.2004
-12.05.2004
-12.05.2004
-12.05.2004
-26.11.2006
-
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2007
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2007
+1
 
 22
 
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-
-GS Fundstelle
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2012, 52
-GS 2012, 8
-GS 2013, 36
-GS 2011, 31
-GS 2012, 56
-GS 2012, 56
-GS 2012, 56
-GS 2012, 56
-GS 2012, 56
-GS 2011, 31
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
--
-
 811.11
-Element
-§ 51bis Abs. 1
-§ 51bis Abs. 2
-§ 51bis Abs. 3
-§ 51bis Abs. 4
-§ 51ter
-§ 53 Abs. 1
-§ 54
+10. Aufsicht und Verwaltungs- sowie
+Disziplinarmassnahmen
+§ 59
+Aufsichtsbefugnisse
+1
+Das Departement sorgt für eine zweckmässige Aufsicht über alle Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, und über die bewilligungspflichtigen Einrichtungen des Gesundheitswesens. Es kann hierfür namentlich Betriebskontrollen durchführen.
+2
+Das Departement ist insbesondere berechtigt:
+a)
+Auskünfte einzuholen und die Herausgabe von Unterlagen zu verlangen, wobei nicht anonymisierte Patientendokumentationen nur
+einverlangt werden dürfen, sofern eine Befreiung vom Berufsgeheimnis gemäss § 16 Absatz 2 vorliegt;
+b)
+Räumlichkeiten von Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, und von bewilligungspflichtigen Einrichtungen des Gesundheitswesens zu betreten;
+c)
+Proben zu erheben und Gegenstände für die nähere Untersuchung
+und Abklärung zu beschlagnahmen.
+§ 60
+Verwaltungsmassnahmen
+1
+Das Departement trifft die zur sachgerechten Wahrnehmung seiner Aufsichtspflicht notwendigen Massnahmen.
+2
+Das Departement kann insbesondere:
+a)
+Gegenstände, die einer verbotenen Tätigkeit dienen oder gedient
+haben, sowie Gegenstände, welche die Gesundheit gefährden, beschlagnahmen, amtlich verwahren oder vernichten;
+b)
+die Benützung von Räumlichkeiten und Einrichtungen untersagen
+sowie Betriebe schliessen;
+c)
+unzulässige Bekanntmachungen verbieten und beseitigen sowie
+hierzu verwendete Mittel beschlagnahmen.
+§ 61
+Disziplinarmassnahmen
+Für folgende, in eigener fachlicher Verantwortung ausgeübte Tätigkeiten
+richten sich die Disziplinarmassnahmen abschliessend nach dem Bundesrecht:
+a)
+Medizinalberufe gemäss dem MedBG1);
+b)
+Psychologieberufe gemäss dem PsyG2);
+c)
+Gesundheitsberufe gemäss dem GesBG3).
+2
+Verletzen die übrigen Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, oder bewilligungspflichtige Einrichtungen des
+Gesundheitswesens die Berufspflichten, weitere im Zusammenhang mit der
+Berufsausübung stehende bundesrechtliche oder interkantonale Vorschriften oder die Bestimmungen dieses Gesetzes sowie darauf abgestützter
+Verordnungen, kann das Departement von Amtes wegen oder auf Antrag
+Dritter folgende Disziplinarmassnahmen anordnen:
+a)
+eine Verwarnung;
+1
 
-Beschluss
-10.12.2013
-10.12.2013
-10.12.2013
-10.12.2013
-09.11.2011
-25.01.2012
-25.01.2012
+1)
+2)
+3)
 
-Inkrafttreten
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.04.2012
-01.01.2013
-01.01.2013
-
-§ 54 Abs. 1
-§ 54 Abs. 2
-§ 54 Abs. 3
-§ 54 Abs. 4
-§ 54bis
-§ 55
-
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-§ 55 Abs. 1
-§ 55 Abs. 2
-§ 55 Abs. 3
-§ 63 Abs. 1
-§ 63 Abs. 1, a)
-§ 63 Abs. 1, b)
-§ 63 Abs. 1, c)
-§ 63 Abs. 1, d)
-§ 63 Abs. 1, e)
-§ 63 Abs. 1, f)
-§ 63 Abs. 1, g)
-§ 63 Abs. 2
-§ 64 Abs. 3
-§ 65 Abs. 3
-
-25.01.2012
-25.01.2012
-25.01.2012
-10.03.2010
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-10.03.2010
-26.11.2006
-
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.01.2011
-01.01.2007
-
-Änderung
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-
-GS Fundstelle
-GS 2013, 59
-GS 2013, 59
-GS 2013, 59
-GS 2013, 59
-GS 2011, 31
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
--
+SR 811.11.
+SR 935.81.
+SR 811.21.
 
 23
+
+811.11
+b)
+c)
+d)
+
+einen Verweis;
+eine Busse bis zu 20'000 Franken;
+ein Verbot der Berufsausübung für längstens sechs Jahre (befristetes
+Verbot);
+e)
+ein definitives Verbot der Berufsausübung für das ganze oder einen
+Teil des Tätigkeitsspektrums.
+3
+Eine Busse kann zusätzlich zu einem Verbot der Berufsausübung angeordnet werden.
+4
+Während des Disziplinarverfahrens kann:
+a)
+die Bewilligung zur Ausübung einer Tätigkeit im Bereich des Gesundheitswesens oder zum Betreiben einer Einrichtung des Gesundheitswesens eingeschränkt, mit Auflagen versehen oder entzogen
+werden;
+b)
+ein Verbot zur Ausübung von Tätigkeiten im Bereich des Gesundheitswesens oder zum Betrieb einer Einrichtung des Gesundheitswesens ausgesprochen werden.
+§ 62
+Verjährung
+Die disziplinarische Verfolgung verjährt zwei Jahre nachdem das Departement vom beanstandeten Vorfall Kenntnis erhalten hat.
+2
+Die Frist wird durch jede Untersuchungs- oder Prozesshandlung über den
+beanstandeten Vorfall unterbrochen.
+3
+Die disziplinarische Verfolgung verjährt in jedem Fall 10 Jahre nach dem
+zu beanstandenden Vorfall.
+4
+Stellt die Verletzung der Berufspflichten eine strafbare Handlung dar, so
+gilt die vom Strafrecht vorgesehene längere Verjährungsfrist.
+5
+Wird gegen eine Person ein Disziplinarverfahren durchgeführt, so kann
+das Departement zur Beurteilung der von dieser Person ausgehenden Gefährdung der öffentlichen Gesundheit auch Sachverhalte berücksichtigen,
+die verjährt sind.
+1
+
+§ 63
+Meldung und Veröffentlichung
+Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte melden dem Departement sämtliche disziplinarrechtlich relevanten Vorfälle
+und Wahrnehmungen.
+2
+Eröffnet das Departement ein Disziplinarverfahren gegen eine Person
+oder eine Einrichtung, welche eine Bewilligung eines anderen Kantons
+besitzt, so informiert es die Aufsichtsbehörde dieses Kantons.
+3
+Zum Schutz der Bevölkerung vor Gesundheitsgefährdungen kann das
+Departement, nachdem die betreffenden Entscheide in Rechtskraft erwachsen sind, die Erteilung, die Einschränkung, den Entzug und das Erlöschen einer Bewilligung, die Schliessung von Praxen und Einrichtungen,
+Berufsausübungsverbote sowie Verbote zur Ausübung jeglicher Tätigkeit
+im Bereich des Gesundheitswesens veröffentlichen.
+1
+
+24
+
+811.11
+11. Strafbestimmungen
+§ 64
+Strafbestimmungen
+1
+Soweit nicht besondere Strafbestimmungen anwendbar sind, wird mit
+Busse bis 100'000 Franken bestraft, wer vorsätzlich oder fahrlässig:
+a)
+eine bewilligungspflichtige Tätigkeit ohne Bewilligung ausübt oder
+eine bewilligungspflichtige Einrichtung ohne Bewilligung betreibt
+oder hierfür Werbung macht;
+b)
+als Inhaber oder Inhaberin einer Bewilligung seine oder ihre Befugnisse erheblich oder wiederholt überschreitet;
+c)
+als Inhaber oder Inhaberin einer Bewilligung schwerwiegend oder
+wiederholt gegen die Berufspflichten oder Patientenrechte
+verstösst;
+d)
+die Verkaufs-, Werbe- oder Sponsoringverbote für Tabakwaren gemäss § 44 missachtet;
+e)
+als Betreiber oder Betreiberin einer dem Rauchverbot unterliegenden Stätte oder als deren Besucher oder Besucherin gegen die Bestimmungen zum Schutz vor Passivrauchen verstösst.
+2
+Sofern gewerbsmässig oder aus Gewinnsucht gehandelt wurde, beträgt
+die Busse bis 500'000 Franken.
+3
+Versuch und Gehilfenschaft sind strafbar.
+4
+Anstelle einer juristischen Person sind jene natürlichen Personen strafbar,
+die für diese gehandelt haben oder hätten handeln sollen. Können die
+betreffenden natürlichen Personen nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
+5
+Die Strafverfolgungsbehörden und die Gerichte haben die Strafentscheide, die in Anwendung der eidgenössischen und kantonalen Gesundheitsgesetzgebung ergehen, dem Departement zuzustellen.
+
+12. Übergangs- und Schlussbestimmungen
+§ 65
+Übergangsbestimmungen
+1
+Sofern eine Tätigkeit im Bereich des Gesundheitswesens oder eine Einrichtung des Gesundheitswesens gemäss diesem Gesetz nicht mehr bewilligungspflichtig ist, erlischt die betreffende Bewilligung mit dem Inkrafttreten dieses Gesetzes. Vorbehalten bleiben die Vorschriften des übergeordneten Rechts.
+2
+Bereits erteilte Berufsausübungsbewilligungen für Naturheilpraktiker und
+Naturheilpraktikerinnen in den Bereichen Homöopathie, Traditionelle Chinesische Medizin und Akupunktur bleiben gültig.
+3
+Die übrigen, vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen
+bleiben ebenfalls gültig. Ihr Inhalt richtet sich nach dem neuen Recht. Fallen die Bewilligungsvoraussetzungen im Vergleich zum alten Recht strenger aus, so müssen diese nach Ablauf einer Frist von zwei Jahren seit dem
+Inkrafttreten dieses Gesetzes erfüllt werden, ansonsten erlöschen die betreffenden Bewilligungen.
+
+25
+
+811.11
+Für neu der Bewilligungspflicht unterstellte Tätigkeiten und Einrichtungen ist innert sechs Monaten seit dem Inkrafttreten dieses Gesetzes ein
+Bewilligungsgesuch einzureichen. Anderenfalls ist die weitere Ausübung
+der betreffenden Tätigkeit oder der Betrieb der betreffenden Einrichtung
+untersagt. Vorbehalten bleiben die Vorschriften des übergeordneten
+Rechts.
+5
+Personen, die beim Inkrafttreten dieses Gesetzes eine bewilligungspflichtige Tätigkeit im Bereich des Gesundheitswesens ausüben und über 75
+Jahre alt sind, müssen innert sechs Monaten seit dem Inkrafttreten dieses
+Gesetzes ein Gesuch um Verlängerung der Bewilligung stellen.
+6
+Bis zum Inkrafttreten des GesBG1):
+a)
+richten sich die Bewilligungspflicht, die Bewilligungsvoraussetzungen, die Entzugsgründe, die Berufspflichten und die Disziplinarmassnahmen für die Bereiche Pflege, Hebammenwesen, Physiotherapie,
+Ergotherapie, Ernährungsberatung, Optometrie und Osteopathie
+nach § 8 Absatz 1 Buchstabe e, § 11 Absatz 2, § 12 Absätze 2 und 3,
+§ 14 Absatz 2, § 61 Absätze 2-4 und § 62;
+b)
+benötigen Personen mit universitären Medizinalberufen und Psychologieberufen für die privatwirtschaftliche Ausübung ihrer Tätigkeit
+in eigener fachlicher Verantwortung eine Berufsausübungsbewilligung;
+c)
+bedürfen in öffentlich-rechtlichen Einrichtungen lediglich die gesamtverantwortlichen Leitungspersonen sowie deren Stellvertreter
+und Stellvertreterinnen eine Berufsausübungsbewilligung.
+7
+Die Berufsorganisationen reichen dem Departement ihre Notfalldienstreglemente zwecks Prüfung und Vorbereitung von deren Verbindlichkeitserklärung durch den Regierungsrat innert sechs Monaten seit dem Inkrafttreten dieses Gesetzes ein.
+8
+Bis zum Inkrafttreten der Krebsregistrierungsgesetzgebung des Bundes
+können Ärzte und Ärztinnen, Spitäler und andere private oder öffentlichrechtliche Einrichtungen des Gesundheitswesens, die eine Krebserkrankung diagnostizieren oder behandeln, folgende Personen- und Gesundheitsdaten erheben und diese, zusammen mit den zu ihrer Identifikation
+erforderlichen Daten, dem Betreiber oder der Betreiberin des Krebsregisters melden:
+a)
+Name und Vorname;
+b)
+Versichertennummer gemäss Artikel 50c AHVG2);
+c)
+Wohnadresse;
+d)
+Geburtsdatum;
+e)
+Geschlecht;
+f)
+diagnostische Daten zur Krebserkrankung und Daten zur Erstbehandlung;
+g)
+ergänzende Daten zum Krankheitsverlauf und zur Behandlung sowie Daten zu Früherkennungsmassnahmen.
+9
+Die Gemeinden reichen dem Departement ihre Reglemente über den
+schulärztlichen Dienst und über die Schulzahnpflege innert einem Jahr seit
+dem Inkrafttreten dieses Gesetzes zur Genehmigung ein.
+4
+
+1)
+2)
+
+26
+
+SR 811.21.
+SR 831.10.
+
+811.11
+§ 66
+Ausführungsbestimmungen
+1
+Der Regierungsrat erlässt zum Vollzug dieses Gesetzes die notwendigen
+Ausführungsbestimmungen in einer Verordnung. Er kann insbesondere
+folgende Bereiche näher regeln:
+a)
+Bewilligungspflicht für in eigener fachlicher Verantwortung tätige
+Personen, Ausnahmen von der Bewilligungspflicht sowie Bewilligungsvoraussetzungen;
+b)
+Auskunfts- und Meldepflicht bei bewilligungsfreien Tätigkeiten;
+c)
+Berufspflichten, namentlich Dokumentations- und Aufbewahrungspflicht;
+d)
+Notfalldienst, namentlich Bemessung und Verwendung der Ersatzabgabe sowie Erhebung von Personendaten;
+e)
+Bewilligungsvoraussetzungen für Einrichtungen des Gesundheitswesens, namentlich besondere Bewilligungsvoraussetzungen für bestimmte Einrichtungen;
+f)
+besondere Patientenrechte und -pflichten für stationäre und teilstationäre Einrichtungen;
+g)
+Entnahme von Organen, Gewebe oder Zellen bei urteilsunfähigen
+oder minderjährigen Personen.
+
+KRB Nr. RG 0066a/2018 vom 19. Dezember 2018.
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+Die Referendumsfrist ist am 23. April 2019 unbenutzt abgelaufen.
+Inkrafttreten am 1. September 2019.
+Publiziert im Amtsblatt vom 5. Juli 2019.
+
+27
