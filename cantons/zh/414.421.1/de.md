@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.421.1"
 title: "Diplomreglement zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsmanagement sowie zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/132138/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/132141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23533"
 format: "pdf"
 ---
@@ -20,30 +20,26 @@ zum Master of Advanced Studies Pädagogische
 Hochschule Zürich in Bildungsinnovation
 (vom 19. Dezember 2012)1
 Die Hochschulleitung,
-gestützt auf die Richtlinien für Weiterbildungsmaster (MAS) in der
-Lehrerinnen- und Lehrerbildung der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren vom 15. Dezember 2005 und die
-Rahmenstudienordnung für Nachdiplomstudien der Zürcher Fachhochschule vom 22. November 2005,
+gestützt auf die Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 15. Dezember 2005 und die Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge der Zürcher
+Fachhochschule vom 19. April 20163,8
 beschliesst:
 
 A. Allgemeine Bestimmungen
-§ 1. Dieses Diplomreglement regelt die Studiengänge «Master of Zweck
+§ 1.8 Dieses Diplomreglement regelt die Studiengänge «Master of Zweck
 Advanced Studies Pädagogische Hochschule Zürich in Bildungsmanagement» sowie «Master of Advanced Studies Pädagogische Hochschule
-Zürich in Bildungsinnovation» (MAS-Studiengänge) und bildet den
-Anhang zur Rahmenstudienordnung für Nachdiplomstudien der Zürcher Fachhochschule vom 22. November 2005.
-§ 2. 1 Das Prorektorat Weiterbildung und Forschung erlässt für Anwendbares
+Zürich in Bildungsinnovation» (MAS-Studiengänge).
+§ 2.8 1 Das Prorektorat Weiterbildung und Dienstleistungen erlässt Anwendbares
 Recht
-die MAS-Studiengänge einen Studienplan.6
-2 Wo dieses Reglement sowie der Studienplan keine besonderen
-Regelungen treffen, kommen die Vorschriften zu den Zertifikatslehrgängen / Certificate of Advanced Studies (ZLG/CAS) der Weisung zu
-Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich
-in ihrer jeweils geltenden Fassung zur Anwendung.
+für die MAS-Studiengänge einen Studienplan.
+2 Wo dieses Reglement sowie der Studienplan keine besonderen Regelungen treffen, kommen die Vorschriften zu den Diplomlehrgängen /
+Diploma of Advanced Studies (DAS) und Zertifikatslehrgängen / Certificate of Advanced Studies (CAS) der Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich6 in ihrer jeweils
+geltenden Fassung zur Anwendung.
 § 3. Die Teilnehmenden der MAS-Studiengänge werden für das Rechtsstellung
 Diplomstudium immatrikuliert und gelten als Studierende in der Wei- der
 Studierenden
 terbildung gemäss der Verordnung zum Fachhochschulgesetz2.
 
-1. 10. 15 - 90
+1. 10. 19 - 106
 
 1
 
@@ -55,20 +51,22 @@ MAS PHZH in Bildungsmanagement und in Bildungsinnovation
 § 4. 1 Für sämtliche Werke geistigen Eigentums (urheberrechtlich
 geschützte Werke einschliesslich Computerprogramme, Erfindungen,
 Designs), die von Studierenden im Rahmen des Diplomstudiums geschaffen werden, liegen die Verwendungsbefugnisse bzw. das Eigentum bei der Pädagogischen Hochschule Zürich (PHZH). In besonderen Fällen sind abweichende Vereinbarungen möglich.
-2 Die Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich3 gilt analog.
+2 Die Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich4 gilt analog.
 
 B. Studiengang
 Umfang und
 Struktur
 
-§ 5. 1 Jeder MAS-Studiengang umfasst mindestens 60 Kreditpunkte nach dem European Credit Transfer and Accumulation System
+§ 5.8 1 Jeder MAS-Studiengang umfasst mindestens 60 Kreditpunkte nach dem European Credit Transfer and Accumulation System
 (ECTS-Punkte).
-2 Er setzt sich aus mindestens drei abgeschlossenen ZLG/CAS und
-dem erfolgreich absolvierten Diplomstudium zusammen. Die zuständige Abteilungs- oder Zentrumsleitung legt einen ZLG/CAS als Pflichtlehrgang des jeweiligen Studienganges fest.
-3 Wer mit den ZLG/CAS weniger als 42 ECTS-Punkte erwirbt,
-besucht zusätzliche Weiterbildungsmodule, um die fehlende Anzahl
-Punkte zu erreichen.
-4 Das Diplomstudium umfasst zwei Diplommodule, die Masterarbeit sowie das Prüfungskolloquium und ist mit 18 ECTS-Punkten
+2 Er setzt sich aus dem Pflichtlehrgang und verschiedenen Modulen
+und/oder CAS- und/oder DAS-Lehrgängen und dem erfolgreich absolvierten MAS-Diplomstudium zusammen. Die Abteilungsleitung legt
+in Rücksprache mit der Prorektoratsleitung einen CAS oder DAS als
+Pflichtlehrgang des jeweiligen Studiengangs fest.
+3 Das MAS-Diplomstudium kann begonnen werden, wenn der
+Pflichtlehrgang erfolgreich abgeschlossen und insgesamt mindestens
+42 ECTS-Punkte erreicht wurden.
+4 Das MAS-Diplomstudium umfasst zwei Diplommodule, die Masterarbeit sowie das Prüfungskolloquium und ist mit 18 ECTS-Punkten
 dotiert.
 
 An der PHZH
@@ -76,18 +74,19 @@ zu erbringende
 Leistungen
 
 § 6. Für den Abschluss des MAS-Studiengangs müssen die Studierenden an der PHZH mindestens
-a. einen ZLG/CAS und das Diplomstudium absolvieren
+a.8 einen CAS oder DAS und das MAS-Diplomstudium absolvieren
 b. sowie insgesamt 30 ECTS-Punkte erwerben.
 
 Maximale
 Studiendauer
 
-§ 7. 1 Die Dauer des MAS-Studiengangs ist auf maximal sieben
-Jahre beschränkt. Die Abteilungs- und Zentrumsleitung kann auf Gesuch hin eine Verlängerung aus triftigen und belegten Gründen zulassen. Sie kann den Entscheid delegieren.6
+§ 7.8 1 Die Dauer des MAS-Studiengangs ist auf maximal zehn
+Jahre beschränkt. Die MAS-Studiengangsleitung kann auf Gesuch der
+oder des Studierenden hin eine Verlängerung aus triftigen und belegten Gründen zulassen. Sie kann den Entscheid delegieren.
 2 Für die Berechnung der maximalen Studiendauer gemäss Abs. 1
-fällt der Beginn des MAS-Studiengangs auf das Datum des Zertifikats,
-das als Abschluss des ersten anrechenbaren ZLG/CAS erworben
-wurde.
+fällt der Beginn des MAS-Studiengangs auf das Datum des Diploms oder
+Zertifikats, das als Abschluss des ersten anrechenbaren CAS oder DAS
+erworben wurde.
 
 2
 
@@ -95,35 +94,35 @@ MAS PHZH in Bildungsmanagement und in Bildungsinnovation
 
 414.421.1
 
-§ 8.7 1 Für jeden ZLG/CAS wird eine Gebühr erhoben. Daneben Gebühren
-entrichten die Studierenden eine Diplomstudiengebühr. Die Gebühren richten sich nach der Weisung zu den Gebühren der Pädagogischen
-Hochschule Zürich4 in ihrer jeweils geltenden Fassung; die Gebühr für
-das Diplomstudium wird bei der Immatrikulation in Rechnung gestellt.
-2 Die Nichtbezahlung der Gebühr hat den Ausschluss aus dem
-Diplomstudium zur Folge.
+§ 8.8 1 Für jeden CAS und DAS wird eine Lehrgangsgebühr erho- Gebühren
+ben. Daneben entrichten die Studierenden eine Diplomstudiengebühr.
+Die Gebühren richten sich nach der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich5 in ihrer jeweils geltenden Fassung; die
+Gebühr für das MAS-Diplomstudium wird bei der Immatrikulation in
+Rechnung gestellt.
+2 Die Berechnung der Gebühr für einen DAS entspricht jener für
+einen CAS.
+3 Die Nichtzahlung der Gebühr hat den Ausschluss aus dem MASDiplomstudium zur Folge.
 
-C. Immatrikulation zum Diplomstudium
-§ 9. Die Anmeldung zum Diplomstudium erfolgt jeweils im Anmeldung
-Herbstsemester während oder nach Abschluss des dritten ZLG/CAS.
-Sie bedeutet gleichzeitig die Anmeldung zum MAS-Studiengang.
-§ 10. 1 Für die Immatrikulation zum Diplomstudium müssen die Immatrikulation
-Zertifikate aus zwei ZLG/CAS vorliegen.
-2 Ein Zertifikat, das an einer anderen Institution als der PHZH
-erworben wurde, muss von der Studiengangsleitung als gleichwertig zu
-einem ZLG/CAS der PHZH anerkannt werden.
+C. Immatrikulation zum MAS-Diplomstudium8
+§ 9.8 Die Anmeldung zum MAS-Diplomstudium erfolgt jeweils Anmeldung
+im Herbstsemester während oder nach Abschluss des letzten besuchten
+CAS oder DAS. Sie bedeutet gleichzeitig die Anmeldung zum MASStudiengang.
+§ 10.8 1 Für die Immatrikulation zum MAS-Diplomstudium müs- Immatrikulation
+sen die Abschlüsse aus mindestens zwei CAS oder einem DAS vorliegen.
+2 Ein Abschluss, der an einer anderen Institution als der PHZH erworben wurde, muss von der MAS-Studiengangsleitung als gleichwertig zu einem DAS oder CAS der PHZH anerkannt werden.
 3 Die Immatrikulation erfolgt mit der schriftlichen Bestätigung der
 Anmeldung durch die PHZH.
-§ 11. Der Bezug von Leistungen der PHZH in Zusammenhang Bezug von
+§ 11.8 Der Bezug von Leistungen der PHZH in Zusammenhang Bezug von
 Leistungen
-mit dem Diplomstudium setzt die Immatrikulation voraus.
-§ 11 a.5 1 Studierenden, die aus wichtigen Gründen wie unvorher- Studiensehbare Belastung aus gesundheitlichen Gründen oder aufgrund beruf- unterbruch
-licher oder familiärer Veränderungen das Diplomstudium unterbrechen
-müssen, kann im Rahmen der maximalen Studiendauer während längstens zwei Semestern Urlaub gewährt werden.
-2 Das Gesuch ist schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen. Die Abteilungs- oder Zentrumsleitung entscheidet über Urlaubsgesuche. Sie kann den Entscheid delegieren.
-3 Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert. Leistungen der PHZH in Zusammenhang
-mit dem Diplomstudium dürfen nicht bezogen werden.
+mit dem MAS-Diplomstudium setzt die Immatrikulation voraus.
+§ 11 a.8 1 Studierenden, die aus wichtigen Gründen wie unvorher- Studiensehbare Belastung aus gesundheitlichen Gründen oder aufgrund be- unterbruch
+ruflicher oder familiärer Veränderungen das MAS-Diplomstudium unterbrechen müssen, kann im Rahmen der maximalen Studiendauer
+während längstens zwei Semestern Urlaub gewährt werden.
+2 Das Gesuch ist schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen. Die MAS-Studiengangsleitung entscheidet über Urlaubsgesuche. Sie kann den Entscheid delegieren.
+3 Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert. Leistungen der PHZH in Zusammenhang mit
+dem MAS-Diplomstudium dürfen nicht bezogen werden.
 
-1. 10. 15 - 90
+1. 10. 19 - 106
 
 3
 
@@ -139,12 +138,13 @@ dem Prüfungskolloquium.
 
 Masterarbeit
 
-§ 13. 1 Der Beginn der Masterarbeit setzt die Immatrikulation
-voraus und hat im Rahmen des ersten Diplommoduls zu erfolgen. Die
-Masterarbeit muss innerhalb von zwölf Monaten nach der Auftragserteilung eingereicht werden, vorbehältlich eines Studienunterbruchs.
-Die Studiengangsleitung legt den Abgabetermin fest.6
-2 Die Studiengangsleitung beauftragt eine Gutachterin oder einen
-Gutachter aus dem Kreis der Dozierenden und wissenschaftlichen
+§ 13.8 1 Der Beginn der Masterarbeit setzt die Immatrikulation
+voraus und hat im Rahmen des ersten MAS-Diplommoduls zu erfolgen.
+Die Masterarbeit muss innerhalb von zwölf Monaten nach der Auftragserteilung eingereicht werden, vorbehältlich eines Studienunterbruchs.
+Die Studiengangsleitung legt den Abgabetermin fest. Die Arbeit ist in
+physischer und identischer elektronischer Fassung einzureichen.
+2 Die MAS-Studiengangsleitung beauftragt eine Gutachterin oder
+einen Gutachter aus dem Kreis der Dozierenden und wissenschaftlichen
 Mitarbeitenden oder eine externe Fachperson mit der Betreuung und
 Beurteilung der Masterarbeit. Sie kann auch selbst die Gutachtertätigkeit übernehmen. Die Gutachterin oder der Gutachter muss über vertiefte Fachkenntnisse im entsprechenden Themenbereich verfügen.
 
@@ -183,7 +183,7 @@ Stichentscheid. Ansonsten kommen die gleichen Bedingungen für die
 Organisation und Durchführung wie beim ersten Versuch zur Anwendung.
 3 Bei Missachtung der Fristen oder wiederholt ungenügender Leistung in beiden oder einem der beiden Teile der Diplomprüfung erfolgt
 der Ausschluss vom Studiengang.
-4 Die Wiederholung der Masterarbeit oder des Kolloquiums ist kostenpflichtig. Die Gebühr richtet sich nach der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich4 in ihrer jeweils geltenden
+4 Die Wiederholung der Masterarbeit oder des Kolloquiums ist kostenpflichtig. Die Gebühr richtet sich nach der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich5 in ihrer jeweils geltenden
 Fassung und wird bei der Anmeldung zur Wiederholung in Rechnung
 gestellt.7
 
@@ -201,17 +201,19 @@ d.
 
 e.
 
-§ 18. Die Diplomurkunde enthält die folgenden Angaben:
+§ 18. Die Diplomurkunde enthält die folgenden Angaben:8
 Diplomurkunde
-die Bezeichnung «Pädagogische Hochschule Zürich» und «Abteilung Weiterbildung und Nachdiplomstudien»,
+die Bezeichnung «Pädagogische Hochschule Zürich» und «Abteilung
+Weiterbildung und Beratung»,
 die Personalien der oder des Diplomierten,
 den Titel «Master of Advanced Studies Pädagogische Hochschule
 Zürich in Bildungsmanagement» oder «Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation»,
-die ZLG/CAS und Diplommodule, für die sie ausgestellt ist, den
+die CAS und DAS und Diplommodule, für die sie ausgestellt ist, den
 Titel der Masterarbeit sowie die mit der Masterarbeit und im Prüfungskolloquium erzielten Noten,
-die Unterschrift der Rektorin oder des Rektors sowie der Prorektorin oder des Prorektors Weiterbildung und Forschung der Pädagogischen Hochschule Zürich,
+die Unterschrift der Rektorin oder des Rektors sowie der Prorektorin oder des Prorektors Weiterbildung und Dienstleistungen der
+Pädagogischen Hochschule Zürich,
 
-1. 10. 15 - 90
+1. 10. 19 - 106
 
 5
 
@@ -225,13 +227,15 @@ der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 17. Juni 2
 Diploma
 Supplement
 
-§ 19. Im Diploma Supplement wird Status und Funktion der Abteilung Weiterbildung und Nachdiplomstudien der PHZH mit folgendem
-Text erklärt: «Die Abteilung Weiterbildung und Nachdiplomstudien
-gehört zum Prorektorat Weiterbildung und Forschung der Pädagogischen Hochschule Zürich (Zürcher Fachhochschule). Sie ist verantwortlich für die Konzeption und Durchführung von Weiterbildungsstudiengängen und -kursen. Diese richten sich an Lehrpersonen,
-Behörden und andere Personen, die beruflich mit der Gestaltung von
-Lehren und Lernen, Bildung sowie der Führung und Gestaltung von
-Bildungsinstitutionen befasst sind. Der Rektor oder die Rektorin der
-Pädagogischen Hochschule Zürich ist die oberste Leitung der Abteilung Weiterbildung und Nachdiplomstudien.»
+§ 19.8 Im Diploma Supplement wird Status und Funktion der Abteilung Weiterbildung und Beratung der PHZH mit folgendem Text
+erklärt: «Die Abteilung Weiterbildung und Beratung gehört zum Prorektorat Weiterbildung und Dienstleistungen der Pädagogischen Hochschule Zürich (Zürcher Fachhochschule). Sie ist verantwortlich für die
+Konzeption und Durchführung von Weiterbildungsstudiengängen und
+-kursen. Diese richten sich an Lehrpersonen, Führungspersonen von
+Bildungsorganisationen, Behördenmitglieder und andere Personen, die
+beruflich mit der Gestaltung von Lehren und Lernen, Bildung sowie der
+Führung und Gestaltung von Bildungsinstitutionen befasst sind. Der
+Rektor oder die Rektorin der Pädagogischen Hochschule Zürich ist die
+oberste Leitung der Abteilung Weiterbildung und Beratung.»
 
 F. Schlussbestimmung
 Inkrafttreten
@@ -252,8 +256,9 @@ Diplomreglements zum Master of Advanced Studies (MAS) Pädagogische Hochschule Z
 
 OS 68, 117; Begründung siehe ABl 2013-01-18.
 LS 414.101.
-3 LS 414.410.2.
-4 LS 414.410.5.
+3 LS 414.221.
+4 LS 414.410.2.
+5 LS 414.410.5.
 2
 
 6
@@ -262,14 +267,15 @@ MAS PHZH in Bildungsmanagement und in Bildungsinnovation
 
 414.421.1
 
-5
+6
 
-Eingefügt durch B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
-Kraft seit 1. Januar 2015.
-6 Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
-Kraft seit 1. Januar 2015.
-7 Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
+LS 414.419.
+Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
 Kraft seit 1. Oktober 2015 (OS 70, 273).
-1. 10. 15 - 90
+8 Fassung gemäss B vom 29. Mai 2019 (OS 74, 474; ABl 2019-06-14). In Kraft seit
+1. September 2019.
+7
+
+1. 10. 19 - 106
 
 7
