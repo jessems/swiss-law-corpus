@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.456.1"
 title: "Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2016-08-01"
-source: "https://zh.odat.ch/cc/415.456.1-095.html"
+version: "2019-09-01"
+source: "https://zh.odat.ch/cc/415.456.1-106.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23733"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -128,7 +128,7 @@ Der Studiengang vermittelt eine pädagogisch-didaktische Ausbildung für eine Le
 
 <sup>3</sup> Studierende, die an ihrer Heimuniversität nicht nach dem Bachelor-Master-Modell studiert und dort noch keinen akademischen Abschluss erworben haben, können mangels Bachelorabschluss nicht zum Studiengang zugelassen werden.
 
-<sup>4</sup> Die Zulassung zu einem zusätzlichen Unterrichtsfach setzt grundsätzlich ein Lehrdiplom für Maturitätsschulen oder einen dem Lehrdiplom für Maturitätsschulen äquivalenten Abschluss voraus. Auf begründetes Gesuch hin kann die Zulassung für das zusätzliche Unterrichtsfach bereits vor dem Abschluss des Lehrdiplom-Studiengangs an der UZH erteilt werden. Dies entspricht einem Mehrfachstudium gemäss § 30 der Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 18. April 2011[^7].
+<sup>4</sup> Die Zulassung zu einem zusätzlichen Unterrichtsfach setzt ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen voraus. Auf Antrag kann die Zulassung für das zusätzliche Unterrichtsfach bereits vor dem Abschluss des Lehrdiplom-Studiengangs an der UZH erteilt werden. Dies entspricht einer Immatrikulation in mehreren Studiengängen an der UZH gemäss § 43 der Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 27. August 2018[^7].[^8]
 
 <sup>5</sup> Zusätzlich müssen die fachwissenschaftlichen Voraussetzungen gemäss § 19 erfüllt sein.
 
@@ -402,7 +402,7 @@ Bei Betrugshandlungen oder Unredlichkeiten im Zusammenhang mit der Zulassung zur
 
 - 1. die Unterrichtsfächer, für die es ausgestellt ist,
 - 2. die Unterschriften der Rektorin oder des Rektors und der Dekanin oder des Dekans der Philosophischen Fakultät und
-- 3. den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 11. April 2011[^8])».
+- 3. den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 11. April 2011[^9])».
 
 <sup>3</sup> Die Diplomurkunde wird in deutscher Sprache ausgefertigt. Mit der Urkunde wird eine englische Übersetzung ausgehändigt.
 
@@ -538,4 +538,5 @@ Unterrichtsfächer der Mathematisch-naturwissenschaftlichen Fakultät
 [^5]: Aufgehoben durch URB vom 4. Juli 2016 (OS 71, 418; ABl 2016-07-22). In Kraft seit 1. August 2016.
 [^6]: LS 410.5.
 [^7]: LS 415.31.
-[^8]: LS 410.411.
+[^8]: Fassung gemäss URB vom 1. Juli 2019 (OS 74, 499; ABl 2019-07-12). In Kraft seit 1. September 2019.
+[^9]: LS 410.411.
