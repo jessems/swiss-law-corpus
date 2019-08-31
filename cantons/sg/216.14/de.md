@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/2157/show_as_json"
+version: "2019-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/2796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung der Pädagogischen Hochschule St.Gallen\*
 
-vom 11.04.2008 (Stand 01.08.2016)
+vom 11.04.2008 (Stand 01.09.2019)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -233,28 +233,28 @@ als Studienordnung:[^2]
 
 # (4.) IV. Akademische Titel\*
 
-###### Art. 21\* Lehrperson der Volksschule a) Bachelorabschluss Studiengänge Kindergarten und Primarschule
+###### Art. 21\* Lehrperson der Volksschule a) Bachelorabschluss Studiengänge Kindergarten- und Primarstufe\*
 
-<sup>1</sup> Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. a und b dieses Erlasses werden folgende akademische Titel verliehen[^6]:
+<sup>1</sup> Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. a und b dieses Erlasses werden folgende akademische Titel[^6] und Diplomtitel[^7] verliehen:\*
 
-- a) Lehrperson für Kindergarten und Primarschule Unterstufe (Diplomtyp A): «Bachelor of Arts PHSG in Pre-Primary and Primary Education»;
-- b) Lehrperson für Primarschule Unter- und Mittelstufe (Diplomtyp B): «Bachelor of Arts PHSG in Primary Education».
+- a)\* Lehrperson für Kindergarten und Primarschule Unterstufe (Diplomtyp A): «Bachelor of Arts PHSG in Pre-Primary and Primary Education» und Lehrdiplom für die Vorschulstufe und die Primarstufe;
+- b)\* Lehrperson für Primarschule Unter- und Mittelstufe (Diplomtyp B): «Bachelor of Arts PHSG in Primary Education» und Lehrdiplom für die Primarstufe.
 
 ###### Art. 22 b) Bachelorabschluss Studiengänge Sekundarstufe I
 
-<sup>1</sup> Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses werden auf Bachelorstufe folgende akademische Titel verliehen:[^7]
+<sup>1</sup> Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses werden auf Bachelorstufe folgende akademische Titel verliehen:[^8]
 
 - a) Lehrperson für die Sekundarstufe I, phil. I: «Bachelor of Arts PHSG in Secondary Education»;
 - b) Lehrperson für die Sekundarstufe I, phil. II: «Bachelor of Science PHSG in Secondary Education».
 
-<sup>2</sup> Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende akademische Titel beinhaltet keine Lehrbefähigung.»[^8]
+<sup>2</sup> Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende akademische Titel beinhaltet keine Lehrbefähigung.»[^9]
 
 ###### Art. 23 c) Masterabschluss Studiengänge Sekundarstufe I
 
-<sup>1</sup> Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses werden auf Masterstufe folgende akademische Titel verliehen:[^9]
+<sup>1</sup> Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses werden auf Masterstufe folgende akademische Titel[^10] und Diplomtitel[^11] verliehen:\*
 
-- a) Lehrperson für die Sekundarstufe I, phil. I: «Master of Arts PHSG in Secondary Education»;
-- b) Lehrperson für die Sekundarstufe I, phil. II: «Master of Science PHSG in Secondary Education».
+- a)\* Lehrperson für die Sekundarstufe I, phil. I: «Master of Arts PHSG in Secondary Education» und Lehrdiplom für die Sekundarstufe I;
+- b)\* Lehrperson für die Sekundarstufe I, phil. II: «Master of Science PHSG in Secondary Education» und Lehrdiplom für die Sekundarstufe I.
 
 ###### Art. 23<sup>bis</sup>\* d) Masterabschluss konsekutive und nicht konsekutive Masterstudiengänge
 
@@ -264,7 +264,7 @@ als Studienordnung:[^2]
 
 ###### Art. 24\* Rechtspflege
 
-<sup>1</sup> Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^10]
+<sup>1</sup> Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^12]
 
 ###### Art. 25 Vollzug
 
@@ -306,6 +306,13 @@ nGS 43–113
 | Art. 20<sup>ter</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 4. | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 21 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
+| Art. 21 | Artikeltitel geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
+| Art. 21, Abs. 1 | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
+| Art. 21, Abs. 1, a) | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
+| Art. 21, Abs. 1, b) | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
+| Art. 23, Abs. 1 | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
+| Art. 23, Abs. 1, a) | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
+| Art. 23, Abs. 1, b) | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
 | Art. 23<sup>bis</sup> | eingefügt | 45–87 | 29.04.2010 | *keine Angabe* |
 | Art. 23<sup>bis</sup> | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 5. | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
@@ -349,6 +356,13 @@ nGS 43–113
 | 01.07.2016 | 01.08.2016 | Art. 7, Abs. 1 | geändert | 2016-087 |
 | 01.07.2016 | 01.08.2016 | Art. 7, Abs. 2 | geändert | 2016-087 |
 | 01.07.2016 | 01.08.2016 | Art. 7, Abs. 3 | geändert | 2016-087 |
+| 13.09.2019 | 01.09.2019 | Art. 21 | Artikeltitel geändert | 2019-066 |
+| 13.09.2019 | 01.09.2019 | Art. 21, Abs. 1 | geändert | 2019-066 |
+| 13.09.2019 | 01.09.2019 | Art. 21, Abs. 1, a) | geändert | 2019-066 |
+| 13.09.2019 | 01.09.2019 | Art. 21, Abs. 1, b) | geändert | 2019-066 |
+| 13.09.2019 | 01.09.2019 | Art. 23, Abs. 1 | geändert | 2019-066 |
+| 13.09.2019 | 01.09.2019 | Art. 23, Abs. 1, a) | geändert | 2019-066 |
+| 13.09.2019 | 01.09.2019 | Art. 23, Abs. 1, b) | geändert | 2019-066 |
 
 [^1]: sGS 216.0.
 [^2]: nGS 43–113. Von der Regierung genehmigt am 14. Mai 2008, im Amtsblatt veröffentlicht am 26. Mai 2008, ABl 2008, 2019 ff.; in Vollzug ab 1. September 2007.
@@ -356,7 +370,9 @@ nGS 43–113
 [^4]: Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale Maturität zum Studiengang Kindergarten- und Primarstufe der Pädagogischen Hochschule des Kantons St.Gallen vom 23. Oktober 2007, sGS 216.12.
 [^5]: Art. 46 des Bundesgesetzes über die Berufsbildung (SR 410.10; abgekürzt BBG) bzw. Art. 40 bis 49 der eidg V über die Berufsbildung (SR 412.101; abgekürzt BBV).
 [^6]: Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.326.
-[^7]: Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.326.
-[^8]: Art. 3 Abs. des 3 Reglements über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDK-Erlasssammlung Nr. 4.3.2.6).
-[^9]: Art. 3 Abs. 3 Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDK-Erlasssammlung Nr. 4.3.2.6).
-[^10]: sGS 216.0.
+[^7]: Art. 10 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.323.
+[^8]: Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.326.
+[^9]: Art. 3 Abs. des 3 Reglements über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDK-Erlasssammlung Nr. 4.3.2.6).
+[^10]: Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.326.
+[^11]: Art. 11 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.324.
+[^12]: sGS 216.0.
