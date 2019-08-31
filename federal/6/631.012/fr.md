@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190801-fr-pdf-a.pdf"
+version: "2019-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er août 2019)
+du 4 avril 2007 (Etat le 1er septembre 2019)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -802,9 +802,8 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093).
 Mise à jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016
 (RO 2016 4031) et du 28 oct. 2016 (RO 2016 4033), de l’O de la DGD du 11 nov. 2016
 (RO 2016 4035), des O du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
-(RO 2017 6665), du 25 oct. 2018 (RO 2018 4043), des O de la DGD du 4 déc. 2018
-(RO 2018 4947), du 22 mai 2019 (RO 2019 1609), du 20 juin 2019 (RO 2019 2065) et du
-23 juil. 2019, en vigueur depuis le 1er août 2019 (RO 2019 2339).
+(RO 2017 6665), le ch. I des O de la DGD du 4 déc. 2018 (RO 2018 4947), du
+22 mai 2019 (RO 2019 1609), du 20 juin 2019 (RO 2019 2065) et du 20 août 2019, en vigueur depuis le 1er sept. 2019 (RO 2019 2643).
 
 11
 
@@ -1216,20 +1215,20 @@ denrées alimentaires avec
 résidus pour
 l’affouragement
 pour la fabrication de
-denrées alimentaires
-avec résidus pour
-l’affouragement
-pour la fabrication de
-denrées alimentaires
-avec résidus pour
+denrées alimentaires avec
+résidus pour
 l’affouragement
 pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
 pour la fabrication de
-denrées alimentaires
-avec résidus pour
+denrées alimentaires avec
+résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires avec
+résidus pour
 l’affouragement
 pour l’alimentation
 humaine sans résidus pour
@@ -1328,13 +1327,13 @@ exempt
 
 1.50
 
-6.—
+6.50
 
-6.—
+6.50
 
 7.––
 
-6.—
+6.50
 
 20.—
 20.—
@@ -1526,8 +1525,8 @@ pour l’alimentation
 humaine sans résidus pour
 l’affouragement
 pour la fabrication de
-denrées alimentaires
-avec résidus pour
+denrées alimentaires avec
+résidus pour
 l’affouragement
 pour l’alimentation
 humaine sans résidus pour
@@ -1626,7 +1625,7 @@ brut
 1.—
 
 10.—
-11.40
+12.––
 
 10.—
 10.—
