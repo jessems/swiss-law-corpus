@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "856.211"
 title: "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/64939/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/64940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12554"
 format: "pdf"
 ---
@@ -13,13 +13,12 @@ format: "pdf"
 Ausführungsbestimmungen
 der Zentralschweizer BVG- und Stiftungsaufsicht
 (ZBSA) über die berufliche Vorsorge
-vom 16. September 2005 (Stand 1. Juli 2013)
+vom 16. September 2005 (Stand 1. September 2019)
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht
 (ZBSA),
 gestützt auf Artikel 61 Absatz 1 in Verbindung mit Artikel 97 Absatz 2 des
-Bundesgesetzes über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG) vom 25. Juni 1982 1) sowie Artikel 6 Buchstabe k des
-Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom
-19. April 20042),
+Bundesgesetzes über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG) vom 25. Juni 1982 1) sowie Artikel 6 Buchstabe k des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom 19.
+April 20042),
 beschliesst:
 1. Geltungsbereich, Aufsichtsbehörde
 § 1
@@ -34,7 +33,7 @@ der beruflichen Vorsorge dienen, mit Sitz in einem der Konkordatskantone: *
 a. * Vorsorgeeinrichtungen des privaten und des öffentlichen Rechts, die
 an der Durchführung der obligatorischen Versicherung gemäss dem
 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)3) teilnehmen (Art. 48 ff. BVG),
-b. * Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89a Abs. 6
+b. * Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89a Abs. 6 und 7
 ZGB4));
 c. * Freizügigkeitsstiftungen (Art. 10 Abs. 3 FZV 5));
 1)
@@ -52,7 +51,7 @@ SR 831.425
 OGS 2005, 73
 
 856.211
-d. * Säule-3a-Stiftungen (Art. 1 Abs. 1 lit. b und Abs. 3 BVV 3 6)).
+d. * Säule-3a-Stiftungen (Art. 1 Abs. 1 lit. b und Abs. 3 BVV 36)).
 2
 
 Die Ausführungsbestimmungen sind nicht anwendbar auf Stiftungen, die
@@ -75,7 +74,7 @@ Aufgaben im Allgemeinen
 
 Der Aufsichtsbehörde obliegen die ihr durch Bundesrecht übertragenen
 Aufgaben. Sie führt für die Konkordatskantone die kantonalen Register für
-berufliche Vorsorge.
+die berufliche Vorsorge. *
 2
 
 Beim Vollzug der Gesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge ist sie für alle Massnahmen und Entscheide
@@ -147,17 +146,19 @@ Reglementsprüfung
 
 1
 
-Gestützt auf Art. 62 Abs. 1 lit. a BVG und Art. 89a Abs. 6 Ziff. 12 ZGB
-prüft die Aufsichtsbehörde im Sinne einer generell-abstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen
-und nimmt davon Kenntnis. Sie kann die Korrektur oder Aufhebung von
-gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen. *
-2
+Gestützt auf Art. 62 Abs. 1 lit. a BVG und Art. 89a Abs. 6 Ziff. 12 und
+Abs. 7 Ziff. 7 ZGB prüft die Aufsichtsbehörde im Sinne einer generellabstrakten Normenkontrolle die reglementarischen Bestimmungen und
+deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur
+oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen. *
 
-Gemäss Art. 53b Abs. 2 BVG prüft die Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur
-Teilliquidation einer Vorsorgeeinrichtung und genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung.
 3
 
 856.211
+2
+
+Gemäss Art. 53b Abs. 2 BVG und Art. 89a Abs. 6 Ziff. 9 ZGB prüft die
+Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung
+und genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung. *
 § 8
 
 Aufhebung der Vorsorgeeinrichtung und der Einrichtung, die
@@ -165,7 +166,8 @@ nach ihrem Zweck der beruflichen Vorsorge dient; Vermögensübertragung und Liqu
 
 1
 
-Beschlüsse betreffend die globale Vermögensübertragung auf einen anderen Rechtsträger oder betreffend die Vermögensaufteilung sowie Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen
+Beschlüsse betreffend die globale Vermögensübertragung auf einen
+anderen Rechtsträger oder betreffend die Vermögensaufteilung sowie Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen
 und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, bedürfen vor ihrem Vollzug der Genehmigung der Aufsichtsbehörde
 und soweit erforderlich der Eintragung des Übertragungsvertrages im
 Handelsregister. *
@@ -190,25 +192,24 @@ Entscheide der Aufsichtsbehörde
 
 Die Aufsichtsbehörde verfügt von Gesetzes wegen insbesondere:
 a. * die Aufsichtsübernahme und die Entlassung von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, aus der Aufsicht;
-b.
-die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für berufliche Vorsorge;
-c. * die Änderung im und Streichung aus dem jeweiligen kantonalen Register für berufliche Vorsorge;
+b. * die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für die berufliche Vorsorge;
+c. * die Änderung im und Streichung aus dem jeweiligen kantonalen Register für die berufliche Vorsorge;
 d. * die Genehmigung des Schlussberichtes von im jeweiligen kantonalen Register zu streichenden Vorsorgeeinrichtungen;
 e.
 die Änderung von Stiftungsurkunden;
-f. * den Zusammenschluss und die Aufhebung mit und ohne Liquidation
-von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem
-Zweck der beruflichen Vorsorge dienen;
-g.
-die Genehmigung des Verteilungsplans bei der Gesamtliquidation
-einer Vorsorgeeinrichtung (Art. 53c BVG);
-
 4
 
 856.211
+f. *
+
+g.
 h.
 i.
 
+den Zusammenschluss und die Aufhebung mit und ohne Liquidation
+von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem
+Zweck der beruflichen Vorsorge dienen;
+die Genehmigung des Verteilungsplans bei der Gesamtliquidation einer Vorsorgeeinrichtung (Art. 53c BVG);
 die Genehmigung der reglementarischen Bestimmungen über die
 Teilliquidation (Art. 53b Abs. 2 BVG);
 behördliche Massnahmen zur Behebung von Mängeln.
@@ -218,8 +219,9 @@ behördliche Massnahmen zur Behebung von Mängeln.
 Die Aufsichtsbehörde beurteilt ausserdem als Beschwerdeinstanz:
 a.
 Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen (Normenkontrolle);
-b.
-Streitigkeiten betreffend das Recht der versicherten Person auf Informationen.
+b. * Streitigkeiten betreffend das Recht der versicherten Person auf Informationen;
+c. * die Voraussetzungen, das Verfahren und den Verteilungsplan bei
+Teil- und Gesamtliquidationen.
 3. Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen, die
 nach ihrem Zweck der beruflichen Vorsorge dienen *
 § 11
@@ -242,8 +244,11 @@ der beruflichen Vorsorge dienen, haben der Aufsichtsbehörde alljährlich
 ohne Verzug, jedoch spätestens sechs Monate nach Abschluss des Geschäftsjahres, die vollständigen Berichterstattungsunterlagen einzureichen. *
 2
 
-Die Aufsichtsbehörde legt die Anforderungen an die Berichterstattung in
-Richtlinien fest.
+…*
+
+5
+
+856.211
 § 13
 
 Reglemente
@@ -252,16 +257,13 @@ Reglemente
 
 Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck
 der beruflichen Vorsorge dienen, reichen der Aufsichtsbehörde ihre reglementarischen Bestimmungen und deren Änderungen unmittelbar nach
-dem Erlass durch das Organ unaufgefordert und in doppelter Ausfertigung inklusive Beschlussprotokoll zur Prüfung und Kenntnisnahme ein. *
+dem Erlass durch das Organ unaufgefordert und in doppelter Ausfertigung
+inklusive Beschlussprotokoll zur Prüfung und Kenntnisnahme ein. *
 2
 
 Bei der Aufhebung von Reglementen oder einzelnen Bestimmungen ist
 der Aufsichtsbehörde das entsprechende Beschlussprotokoll des Organs
 zuzustellen.
-
-5
-
-856.211
 4. Rechtspflege
 § 14
 
@@ -271,7 +273,7 @@ Entscheide der Aufsichtsbehörde
 
 Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim
 Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG und
-Art. 89a Abs. 6 Ziff. 19 ZGB). *
+Art. 89a Abs. 6 Ziff. 19 und Abs. 7 Ziff. 8 ZGB). *
 § 15
 
 Streitigkeiten und Verantwortlichkeitsansprüche
@@ -298,7 +300,12 @@ Gebühren für Verfügungen und Dienstleistungen.
 3
 
 Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und
-die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, in Rechnung gestellt. *
+die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, oder den
+Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. *
+
+6
+
+856.211
 § 17
 
 Jährliche Aufsichtsgebühr
@@ -311,22 +318,18 @@ Franken erhoben.
 
 Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die
 Gebühr auf maximal den doppelten Betrag erhöht werden.
-
-6
-
-856.211
 § 17a *
 
 Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
 
 1
 
-Die Aufsichtsbehörde belastet die Kosten, die ihr nach den bundesrechtlichen Bestimmungen über die Oberaufsicht als jährliche Aufsichtsabgabe
-in Rechnung getellt werden (Art. 64c BVG), den Vorsorgeeinrichtungen
-weiter.
+Die Aufsichtsbehörde überwälzt die nach Art. 64c Abs. 2 lit. a BVG der
+Oberaufsicht geschuldete Abgabe auf die von ihr beaufsichtigten Vorsorgeeinrichtungen. *
 2
 
-Für die Weiterbelastung sind die für die Bemessung der jährlichen Aufsichtsabgabe massgebenden bundesrechtlichen Bestimmungen sinngemäss anwendbar.
+…*
+
 6. Schlussbestimmungen
 § 18
 
@@ -345,6 +348,8 @@ geändert durch:
 2011, 77),
 - Nachtrag vom 17. Mai 2013, in Kraft rückwirkend seit 1. Juli 2013 (OGS
 2013, 47)
+- Nachtrag vom 19. Juni 2019, in Kraft seit 1. September 2019 (OGS
+2019, 38)
 
 7
 
@@ -390,6 +395,15 @@ Fundstelle
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
 
 01.01.2006
 01.01.2012
@@ -420,6 +434,15 @@ Fundstelle
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
 
 Erlass
 § 17a
@@ -450,6 +473,15 @@ Titel 3.
 § 13 Abs. 1
 § 14 Abs. 1
 § 16 Abs. 3
+§ 1 Abs. 1, b.
+§ 3 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 10 Abs. 1, b.
+§ 10 Abs. 1, c.
+§ 10 Abs. 2, b.
+§ 10 Abs. 2, c.
+§ 12 Abs. 2
 
 Erstfassung
 eingefügt
@@ -480,6 +512,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 OGS 2005, 73
 OGS 2011, 77
@@ -510,8 +551,56 @@ OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
 
 8
+
+856.211
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+§ 14 Abs. 1
+§ 16 Abs. 3
+§ 17a Abs. 1
+§ 17a Abs. 2
+
+geändert
+geändert
+geändert
+aufgehoben
+
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
+OGS 2019, 38
+
+9
 
 856.211
 
@@ -530,10 +619,12 @@ Erlass
 § 1 Abs. 1
 § 1 Abs. 1, a.
 § 1 Abs. 1, b.
+§ 1 Abs. 1, b.
 § 1 Abs. 1, c.
 § 1 Abs. 1, d.
 § 1 Abs. 2
 § 2 Abs. 1
+§ 3 Abs. 1
 § 4 Abs. 1
 § 5 Abs. 1, a.
 § 5 Abs. 1, c.
@@ -541,25 +632,38 @@ Erlass
 § 5 Abs. 1, i.
 § 6 Abs. 1
 § 7 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
 §8
 § 8 Abs. 1
 § 9 Abs. 1
 § 10 Abs. 1, a.
+§ 10 Abs. 1, b.
+§ 10 Abs. 1, c.
 § 10 Abs. 1, c.
 § 10 Abs. 1, d.
 § 10 Abs. 1, f.
+§ 10 Abs. 2, b.
+§ 10 Abs. 2, c.
 Titel 3.
 § 11 Abs. 1
 § 12 Abs. 1
+§ 12 Abs. 2
 § 13 Abs. 1
 § 14 Abs. 1
+§ 14 Abs. 1
 § 16 Abs. 3
-§ 17a
 
 16.09.2005
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
+17.05.2013
+17.05.2013
+17.05.2013
+17.05.2013
+03.06.2019
 17.05.2013
 17.05.2013
 17.05.2013
@@ -567,29 +671,38 @@ Titel 3.
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
+03.06.2019
 17.05.2013
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
+17.05.2013
+03.06.2019
+17.05.2013
+17.05.2013
+03.06.2019
+03.06.2019
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
 17.05.2013
 17.05.2013
+03.06.2019
 17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-28.11.2011
 
 01.01.2006
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.09.2019
 01.07.2013
 01.07.2013
 01.07.2013
@@ -597,31 +710,38 @@ Titel 3.
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
+01.09.2019
 01.07.2013
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
+01.07.2013
+01.09.2019
+01.07.2013
+01.07.2013
+01.09.2019
+01.09.2019
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
 01.07.2013
 01.07.2013
+01.09.2019
 01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.01.2012
 
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -641,15 +761,26 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 OGS 2005, 73
 OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
+OGS 2019, 38
+OGS 2013, 47
+OGS 2013, 47
+OGS 2013, 47
+OGS 2013, 47
+OGS 2019, 38
 OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
@@ -657,23 +788,65 @@ OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
+OGS 2019, 38
+OGS 2019, 38
 OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
+OGS 2019, 38
+OGS 2013, 47
+OGS 2019, 38
+OGS 2013, 47
+OGS 2013, 47
+OGS 2019, 38
+OGS 2019, 38
 OGS 2013, 47
 OGS 2013, 47
 OGS 2013, 47
+OGS 2019, 38
 OGS 2013, 47
 OGS 2013, 47
+OGS 2019, 38
 OGS 2013, 47
-OGS 2013, 47
-OGS 2013, 47
-OGS 2013, 47
-OGS 2013, 47
-OGS 2013, 47
-OGS 2013, 47
-OGS 2013, 47
-OGS 2011, 77
 
-9
+10
+
+856.211
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 16 Abs. 3
+§ 17a
+§ 17a Abs. 1
+§ 17a Abs. 2
+
+03.06.2019
+28.11.2011
+03.06.2019
+03.06.2019
+
+01.09.2019
+01.01.2012
+01.09.2019
+01.09.2019
+
+geändert
+eingefügt
+geändert
+aufgehoben
+
+OGS 2019, 38
+OGS 2011, 77
+OGS 2019, 38
+OGS 2019, 38
+
+11
