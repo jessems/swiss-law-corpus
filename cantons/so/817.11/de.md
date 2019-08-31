@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/77124/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/77125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
 format: "pdf"
 ---
 
 817.11
 Spitalgesetz (SpiG)
-Vom 12. Mai 2004 (Stand 1. Januar 2018)
+Vom 12. Mai 2004 (Stand 1. September 2019)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 40 Absatz 2, 76 Absatz 2, 100 und 101 der Kantonsverfassung vom 8. Juni 19861)
@@ -22,12 +22,11 @@ beschliesst:
 1. Allgemeines
 § 1
 Zweck
-Dieses Gesetz regelt die qualitativ gute, bedarfsgerechte und wirtschaftlich tragbare medizinische Versorgung der Kantonseinwohner und einwohnerinnen in den Spitälern innerhalb und ausserhalb des Kantons.
+Dieses Gesetz regelt die qualitativ gute, bedarfsgerechte und wirtschaftlich tragbare medizinische Versorgung der Kantonseinwohner und einwohnerinnen in Spitälern und Geburtshäusern innerhalb und ausserhalb des Kantons.*
 2
 Der Kanton verfolgt diesen Zweck, indem er*
 a)*
-gestützt auf die Spitalplanung Spitälern innerhalb und ausserhalb
-des Kantons Leistungsaufträge erteilt;
+gestützt auf die Spitalplanung Spitälern und Geburtshäusern innerhalb und ausserhalb des Kantons Leistungsaufträge erteilt;
 b)*
 allein oder mit anderen Trägern ein kantonales Spital mit mehreren
 Standorten führt.
@@ -36,21 +35,12 @@ Standorten führt.
 
 § 2
 Geltungsbereich und Begriffe
-Dieses Gesetz bezieht sich auf alle Spitäler, die auf der Spitalliste des Kantons Solothurn (Spitalliste) aufgeführt sind.*
-
-1
-
-2. Grundsätze der Spitalversorgung
-2.1. Sicherstellung der Spitalversorgung
-§ 3
-Spitalplanung
-Der Regierungsrat erstellt als Grundlage für die Spitalversorgung nach
-den Grundsätzen von § 1 eine Spitalplanung. Er berücksichtigt dabei auch
-die Leistungsangebote in anderen Kantonen.
+Dieses Gesetz bezieht sich auf alle Spitäler und Geburtshäuser, die auf der
+Spitalliste des Kantons Solothurn (Spitalliste) aufgeführt sind.*
 2
-Der Regierungsrat erlässt gestützt auf die Spitalplanung die Spitalliste der
-im Sinne des Bundesgesetzes über die Krankenversicherung zugelassenen
-inner- und ausserkantonalen Spitäler. Private Trägerschaften sind angemessen in die Planung einzubeziehen.
+Vorbehalten bleiben rechtskräftige Entscheide gestützt auf die Interkantonale Vereinbarung über die hochspezialisierte Medizin (IVHSM) vom
+14. März 2008.*
+
 1
 
 1)
@@ -62,16 +52,41 @@ GS 99, 127
 1
 
 817.11
-§ 3bis* Aufnahme von Spitälern auf die Spitalliste
-Grundlage für die Aufnahme von Spitälern auf die Spitalliste ist der
-quantitative Bedarf gemäss Versorgungsplanung.
+2. Grundsätze der Spitalversorgung
+2.1. Sicherstellung der Spitalversorgung
+§ 3
+Spitalplanung
+Das Departement erstellt als Grundlage für die Spitalversorgung nach den
+Grundsätzen von § 1 eine Spitalplanung, welche in einem entsprechenden
+Bericht dokumentiert wird. Es berücksichtigt dabei auch die Leistungsangebote in anderen Kantonen.*
+1bis
+Der Regierungsrat genehmigt den Spitalplanungsbericht.*
 2
-Der Regierungsrat legt die qualitativen Voraussetzungen für die Aufnahme eines Spitals auf die Spitalliste fest. Dabei berücksichtigt er insbesondere:
-a)
-die Wirtschaftlichkeit und Qualität der Leistungserbringung, wobei
-unter anderem die Effizienz der Leistungserbringung, der Nachweis
-der notwendigen Qualität, Mindestfallzahlen sowie die Nutzung
-von Synergien zu beachten sind;
+Er erlässt gestützt auf die Spitalplanung für die Bereiche Akutsomatik,
+Psychiatrie und Rehabilitation die nach Leistungsgruppen gegliederte Spitalliste der im Sinne des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 19941) zugelassenen inner- und ausserkantonalen
+Spitäler.*
+3
+Die Spitalliste wird veröffentlicht.*
+4
+Der Regierungsrat überprüft die Spitalplanung und die Spitalliste periodisch und nimmt bei Bedarf sowie nach erfolgter Anhörung der Betroffenen die erforderlichen Anpassungen vor.*
+1
+
+§ 3bis* Aufnahme von Spitälern und Geburtshäusern auf die Spitalliste*
+Grundlage für die Aufnahme von Spitälern und Geburtshäusern auf die
+Spitalliste ist der quantitative Bedarf gemäss Versorgungsplanung.*
+1bis
+Die Aufnahme eines Spitals oder eines Geburtshauses setzt die Erfüllung der Kriterien gemäss Artikel 39 Absatz 2ter KVG2), namentlich betreffend Qualität und Wirtschaftlichkeit, voraus.*
+2
+Der Regierungsrat regelt die Voraussetzungen für die Aufnahme eines
+Spitals oder eines Geburtshauses auf die Spitalliste sowie die weiteren Einzelheiten der Spitalplanung in einer Verordnung. Dabei berücksichtigt er
+insbesondere:*
+a)*
+die Wirtschaftlichkeit der Leistungserbringung, wobei unter anderem die Effizienz der Leistungserbringung, die Nutzung von Synergien, die Förderung der ambulanten Versorgung und die Konzentration von Leistungen zu beachten sind;
+abis)* die Qualität der Leistungserbringung, wobei unter anderem der
+Nachweis der notwendigen Qualität, Mindestfallzahlen und geringe
+Fallzahlen zu beachten sind;
+ater)* eine ausreichende Abdeckung der medizinischen Versorgung und
+die Versorgungsrelevanz der Spitäler und Geburtshäuser;
 b)
 den Zugang der Patienten und Patientinnen zur Behandlung innert
 nützlicher Frist;
@@ -81,55 +96,62 @@ d)
 eine angemessene Beteiligung am Notfalldienst;
 e)
 die Bereitschaft zur Aufnahme von Patienten und Patientinnen gemäss § 5;
+1
+
+1)
+2)
+
+2
+
+SR 832.10.
+SR 832.10.
+
+817.11
 f)*
-…
 g)
+
+…
 die Einhaltung bestimmter Vorgaben zur Rechnungslegung und
 Rechnungskontrolle;
 h)
 die Bereitschaft von Spitälern, in denen keine verbindlichen Gesamtarbeitsverträge bestehen, sich in Bezug auf die Arbeitsbedingungen mindestens nach den Vorgaben des kantonalen Gesamtarbeitsvertrages (GAV) vom 25. Oktober 2004 zu richten.
 3
 Der Regierungsrat erteilt jeder auf der Spitalliste aufgeführten Einrichtung einen Leistungsauftrag. Der Leistungsauftrag kann befristet und mit
-Auflagen verbunden werden, insbesondere bezüglich Verwendung des
-Investitionsanteils.
+Auflagen verbunden werden.*
+3bis
+Eine auf der Spitalliste aufgeführte Einrichtung hat das Departement
+unverzüglich über sämtliche Änderungen der massgebenden Verhältnisse
+zu informieren.*
 4
-Der Leistungsauftrag kann ganz oder teilweise entzogen werden,
+Der Leistungsauftrag kann befristet, nicht mehr verlängert sowie teilweise oder ganz entzogen werden,*
 a)
 wenn die Leistungen nicht gemäss Leistungsauftrag erbracht werden;
-b)
+b)*
 wenn die Voraussetzungen für die Aufnahme auf die Spitalliste
-nicht mehr erfüllt sind;
+nicht mehr oder nur teilweise erfüllt sind;
 c)
 wenn Auflagen des Leistungsauftrags nicht eingehalten werden.
-1
-
 § 3ter* Leistungsvereinbarungen
 1
 Das Departement kann mit den auf der Spitalliste aufgeführten Spitälern
-Leistungsvereinbarungen abschliessen.
+und Geburtshäusern Leistungsvereinbarungen abschliessen.*
 2
 In den Leistungsvereinbarungen werden die Bedingungen und Auflagen
 des Leistungsauftrags gemäss § 3bis Absatz 2 und 3 konkretisiert.
 3
-Die Spitäler sind verpflichtet, dem Departement die für den Abschluss
-und die Überprüfung der Leistungsvereinbarungen nötigen Daten zu
-übermitteln und Auskünfte zu erteilen.
+…*
 § 3quater* Rettungsdienste und Alarmzentrale
 Der Kanton stellt die sanitätsdienstliche Rettung sicher.
 2
 Der Regierungsrat oder das von ihm beauftragte kantonale Spital können
 mit Rettungsorganisationen Leistungsvereinbarungen abschliessen. § 3ter ist
 sinngemäss anwendbar.
-1
-
-2
-
-817.11
+3
 Der Kanton führt eine Alarmzentrale. Der Regierungsrat kann einen Dritten mit der Führung der Alarmzentrale beauftragen.
 4
 Die Koordination des Rettungsdienstes erfolgt über die Einsatzleitstelle
 der Alarmzentrale.
-3
+1
 
 § 3quinquies* Aus- und Weiterbildung
 Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem Standort sind verpflichtet, sich angemessen an der Aus- und Weiterbildung der
@@ -141,11 +163,15 @@ Aus- und Weiterbildungen sowie im Verhältnis zum Bedarf festgelegt.
 Gesundheitlich beeinträchtigten Personen sind bei Möglichkeit zweckmässige Aus- und Weiterbildungsplätze anzubieten. Die Spitäler streben
 diesbezüglich eine enge Zusammenarbeit mit den zuständigen IV-Stellen
 an.
+1
+
+3
+
+817.11
 4
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung und kann
 in dieser Richtlinien von Fachorganisationen oder Branchenverbänden für
 verbindlich erklären.
-1
 
 § 3sexies* Vollzug und Vollstreckung der Aus- und Weiterbildung
 1
@@ -163,17 +189,14 @@ Departement die Ersatzvornahme an. Es kauft die entsprechenden Leistungen ein. D
 
 § 5
 Aufnahmepflicht
-Im Rahmen ihrer Leistungsaufträge und ihrer Kapazitäten sind die Spitäler verpflichtet, für alle versicherten Personen mit Wohnsitz im Kanton
-Solothurn eine Aufnahmebereitschaft zu gewährleisten (Aufnahmepflicht). *
+Im Rahmen ihrer Leistungsaufträge und ihrer Kapazitäten sind die Spitäler und Geburtshäuser verpflichtet, für alle versicherten Personen mit
+Wohnsitz im Kanton Solothurn eine Aufnahmebereitschaft zu gewährleisten (Aufnahmepflicht). *
 2
 …*
 3
 Als Notfall muss jede Person aufgenommen werden.
 1
 
-3
-
-817.11
 § 5bis*
 
 Beiträge an Hospitalisationen in einem nicht auf der Spitalliste
@@ -181,7 +204,7 @@ aufgeführten Spital*
 1
 Das Departement entscheidet über Gutsprache- und Beitragsgesuche gemäss Artikel 41 Absatz 3 KVG1) zugunsten versicherter Personen, die aus
 medizinischen Gründen in einem nicht auf der Spitalliste aufgeführten
-Spital hospitalisiert werden müssen.*
+Spital oder Geburtshaus hospitalisiert werden müssen.*
 2
 …*
 § 5ter* Finanzierung aus allgemeinen Steuermitteln
@@ -191,9 +214,91 @@ notwendigen Mittel aus allgemeinen Steuermitteln, inbesondere aus den
 Erträgen der Staatssteuer.
 § 5quater* Kantonsanteil und Referenztarife
 Der Regierungsrat setzt den für alle Kantonseinwohner und Kantonseinwohnerinnen geltenden Kantonsanteil gemäss Artikel 49a KVG2) fest.
-2
-Der Regierungsrat bestimmt die Listenspitäler, deren Tarife für die anteilsmässige Abgeltung durch den Kanton massgebend sind, wenn versicherte Personen nicht aus medizinischen Gründen in einem auf der Spitalliste des Standortkantons aufgeführten Spital hospitalisiert werden (Referenztarife).
+
 1
+
+1)
+2)
+
+4
+
+SR 832.10.
+SR 832.10.
+
+817.11
+Der Regierungsrat bestimmt die Listenspitäler, deren Tarife für die anteilsmässige Abgeltung durch den Kanton massgebend sind, wenn versicherte Personen nicht aus medizinischen Gründen in einem auf der Spitalliste des Standortkantons aufgeführten Spital hospitalisiert werden (Referenztarife).
+2
+
+§ 5quinquies* Förderung ambulanter Behandlungen
+1
+Das Departement kann einen Katalog jener Untersuchungen und Behandlungen festlegen, bei welchen die ambulante Durchführung in aller
+Regel wirksamer, zweckmässiger oder wirtschaftlicher ist als die stationäre.
+2
+Es leistet, sofern ein Katalog gemäss Absatz 1 festgelegt worden ist, den
+Kantonsanteil gemäss § 5quater Absatz 1 lediglich dann, wenn eine stationäre Durchführung aus besonderen Gründen notwendig ist. Als
+besondere Gründe gelten insbesondere:
+a)
+Vorliegen einer besonders schweren Erkrankung oder einer schweren Begleiterkrankung;
+b)
+ausgewiesener Bedarf nach einer besonderen Behandlung oder Betreuung;
+c)
+Vorliegen von besonderen sozialen Umständen.
+3
+Das Spital dokumentiert die besonderen Gründe und stellt dem Departement die Dokumentationen zur Verfügung. Das Departement kann die
+Spitäler für bestimmte Untersuchungen und Behandlungen von der Dokumentationspflicht befreien oder diese einschränken.
+4
+Das Departement kann jederzeit umfassend Einsicht in die Patientendokumentationen nehmen.
+§ 5sexies* Datenbearbeitung und -veröffentlichung
+Das
+Departement kann sämtliche
+patientenbezogenen
+und betriebsbezogenen Daten bearbeiten, die notwendig sind für:
+a)
+die Spitalplanung mitsamt Erstellung der Spitalliste, Vergabe der
+Leistungsaufträge und Abschluss der Leistungsvereinbarungen;
+b)
+die Überprüfung der Einhaltung der gesetzlichen Voraussetzungen
+für die Erteilung des Leistungsauftrags sowie der mit der Leistungsvereinbarung verbundenen Auflagen und Bedingungen;
+c)
+die Überprüfung der Qualität und der Leistungskosten im Rahmen
+von Vergleichen;
+d)
+die Rechnungskontrolle im Zusammenhang mit Referenz- und
+Standorttarifen;
+e)
+die Prüfung des Kantonsanteils gemäss Art. 49a Absatz 1 KVG1);
+f)
+die Ausübung des Rückgriffsrechts des Kantons gemäss Artikel 79a
+KVG2).
+2
+Patientenbezogene Daten, wie insbesondere Name, Alter, Geschlecht,
+Wohnort, AHV-Nummer sowie Art und Umfang der bezogenen medizinischen Leistung, sind von den Spitälern vorgängig zu anonymisieren, sofern
+sie vom Departement nicht für die Rechnungskontrolle, die Prüfung des
+Kantonsanteils oder die Kodierrevision verwendet werden.
+
+1
+
+1)
+2)
+
+SR 832.10.
+SR 832.10.
+
+5
+
+817.11
+Betriebsbezogene Daten, wie insbesondere Angaben über Zusatzhonorare, Personalbestand und die fallbezogene Kostenträgerrechnung, dürfen
+ohne Anonymisierung bearbeitet werden.
+4
+Spitäler und Geburtshäuser sind verpflichtet, dem Departement die betreffenden Daten
+innert
+der
+angesetzten,
+angemessenen Frist unentgeltlich zu liefern.
+5
+Das Departement kann, unter Wahrung der Geschäftsgeheimnisse, betriebsbezogene Daten der Spitäler und Geburtshäuser in nicht anonymisierter Form veröffentlichen, sofern diese von öffentlichem Interesse sind.
+Patientenbezogene Daten dürfen nur in anonymisierter Form veröffentlicht werden. Es dürfen keine Rückschlüsse auf natürliche Personen möglich sein.
+3
 
 2.2. Besondere Bestimmungen für das kantonale Spital*
 § 6
@@ -223,21 +328,15 @@ Der Regierungsrat regelt die Entschädigung der Mitglieder des Verwaltungsrates.
 
 …
 
-1)
-2)
-
-4
-
-SR 832.10.
-SR 832.10.
-
-817.11
 3. …*
 3.1. …*
 § 8*
 
+6
+
 …
 
+817.11
 3.2. …*
 § 9*
 
@@ -284,13 +383,9 @@ die psychiatrischen Dienste des Kantons Solothurn werden unter der Firma
 2bis
 Der Kantonsrat entscheidet abschliessend über die Übertragung des
 Eigentums an den Immobilien an die Aktiengesellschaft.*
-
-1
-
-5
-
-817.11
+2ter
 …*
+3
 Der Kanton ist bei der Gründung der Aktiengesellschaft alleiniger Aktionär.
 4
 Die Durchführung der Umwandlung obliegt dem Regierungsrat. Er beschliesst die Gründungsstatuten der Aktiengesellschaft. Diese müssen vor
@@ -299,10 +394,11 @@ Errichtung der Gesellschaft vom Kantonsrat genehmigt werden.
 Der Regierungsrat wählt die Mitglieder und den Präsidenten oder die
 Präsidentin des ersten Verwaltungsrates sowie die erste aktienrechtliche
 Revisionsstelle nach der Gründung.
-2ter
+1
 
-3
+7
 
+817.11
 § 17
 Aktien des Kantons
 Der Kanton muss mindestens 67 Prozent des Aktienkapitals und der Aktienstimmen der Aktiengesellschaft halten.
@@ -339,21 +435,20 @@ Behörden, Beamten und öffentlichen Angestellten und Arbeiter (Verantwortlichke
 Das Schadenersatzbegehren aus medizinischer Staatshaftung ist bei der
 Aktiengesellschaft schriftlich und begründet einzureichen. Diese kann Vergleichsverhandlungen führen. Kommt innert 3 Monaten seit Einreichung
 des Schadenersatzbegehrens keine Einigung zustande, so kann das Schadenersatzbegehren schriftlich und begründet bei der Staatskanzlei eingereicht werden.
-
-1)
-
-6
-
-BGS 124.21.
-
-817.11
+2
 Die Staatskanzlei erlässt über das Schadenersatzbegehren eine Verfügung. Gegen diese Verfügung kann innert 10 Tagen Beschwerde beim
 Verwaltungsgericht geführt werden.
 3
 Bei der Behandlung des Schadenersatzbegehrens ist die Staatskanzlei
 unabhängig und allein dem Recht verpflichtet.
-2
 
+1)
+
+8
+
+BGS 124.21.
+
+817.11
 § 19quater* Weitere Verfahrensbestimmungen
 1
 Im Verfahren vor der Staatskanzlei und dem Verwaltungsgericht können
@@ -393,7 +488,10 @@ Können bestehende öffentliche Spitäler definitiv nicht in die Aktiengesellsch
 abgelehnt haben oder weil ein Beschluss zur Überführung von den zuständigen Behörden oder Gerichten aufgehoben worden ist, entfällt mit dem
 Eintritt der Rechtskraft eines entsprechenden Entscheides der Anspruch auf
 die Beiträge nach § 21.
-
+2
+Fallen die Immobilien öffentlicher Spitäler, welche nicht in die Aktiengesellschaft überführt werden können, nicht in das Eigentum des Kantons,
+schulden die Eigentümer dem Kanton den Restwert der vom Kanton finanzierten Investitionen im Zeitpunkt des Wegfalles des Anspruchs auf Beiträge nach diesem Gesetz. In der Höhe dieser Schuld besteht ein gesetzliches
+Grundpfandrecht nach Artikel 836 des Zivilgesetzbuches. Der Regierungsrat legt die Einzelheiten der Bewertung fest.
 1)
 2)
 3)
@@ -402,14 +500,9 @@ BGS 124.11.
 BGS 615.11.
 BGS 124.11.
 
-7
+9
 
 817.11
-2
-Fallen die Immobilien öffentlicher Spitäler, welche nicht in die Aktiengesellschaft überführt werden können, nicht in das Eigentum des Kantons,
-schulden die Eigentümer dem Kanton den Restwert der vom Kanton finanzierten Investitionen im Zeitpunkt des Wegfalles des Anspruchs auf Beiträge nach diesem Gesetz. In der Höhe dieser Schuld besteht ein gesetzliches
-Grundpfandrecht nach Artikel 836 des Zivilgesetzbuches. Der Regierungsrat legt die Einzelheiten der Bewertung fest.
-
 § 22bis* Übergangsbestimmung zur Gesetzesänderung vom 29. August
 2012
 1
@@ -454,7 +547,7 @@ Publiziert im Amtsblatt vom 3. September 2004.
 1)
 2)
 
-8
+10
 
 GS 82, 406 (BGS 817.12).
 GS 86, 398 (BGS 817.11).
@@ -711,7 +804,7 @@ GS 2012, 52
 GS 2012, 52
 GS 2016, 41
 
-9
+11
 
 817.11
 Beschluss
@@ -725,8 +818,16 @@ Beschluss
 05.07.2017
 05.07.2017
 05.07.2017
-
-10
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 
 Inkrafttreten
 01.01.2017
@@ -739,6 +840,16 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
 
 Element
 § 7ter
@@ -751,6 +862,75 @@ Element
 § 3sexies
 § 19quater Abs. 1
 § 19quater Abs. 2
+§ 1 Abs. 1
+§ 1 Abs. 2, a)
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 1
+§ 3 Abs. 1bis
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3bis
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+19.12.2018
+
+01.09.2019
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+§ 3bis Abs. 1
+§ 3bis Abs. 1bis
+§ 3bis Abs. 2
+§ 3bis Abs. 2, a)
+§ 3bis Abs. 2,
+abis)
+§ 3bis Abs. 2,
+ater)
+§ 3bis Abs. 3
+§ 3bis Abs. 3bis
+§ 3bis Abs. 4
+§ 3bis Abs. 4, b)
+§ 3ter Abs. 1
+§ 3ter Abs. 3
+§ 5 Abs. 1
+§ 5bis Abs. 1
+§ 5quinquies
+§ 5sexies
+
+12
 
 Änderung
 aufgehoben
@@ -763,6 +943,22 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2016, 41
@@ -775,64 +971,308 @@ GS 2017, 35
 GS 2017, 35
 GS 2017, 36
 GS 2017, 36
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+
+eingefügt
+
+GS 2018, 34
+
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
 
 817.11
 * Änderungstabelle - Nach Artikel
 Element
+§ 1 Abs. 1
 § 1 Abs. 2
+§ 1 Abs. 2, a)
 § 1 Abs. 2, a)
 § 1 Abs. 2, b)
 § 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 1
+§ 3 Abs. 1bis
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
 § 3bis
+§ 3bis
+
+Beschluss
+19.12.2018
+24.08.2011
+24.08.2011
+19.12.2018
+24.08.2011
+24.08.2011
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+24.08.2011
+19.12.2018
+
+Inkrafttreten
+01.09.2019
+01.01.2012
+01.01.2012
+01.09.2019
+01.01.2012
+01.01.2012
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.01.2012
+01.09.2019
+
+GS Fundstelle
+GS 2018, 34
+GS 2011, 21
+GS 2011, 21
+GS 2018, 34
+GS 2011, 21
+GS 2011, 21
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2011, 21
+GS 2018, 34
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+
+§ 3bis Abs. 1
+§ 3bis Abs. 1bis
+§ 3bis Abs. 2
+§ 3bis Abs. 2, a)
+§ 3bis Abs. 2,
+abis)
+§ 3bis Abs. 2,
+ater)
 § 3bis Abs. 2, f)
+§ 3bis Abs. 3
+§ 3bis Abs. 3bis
+§ 3bis Abs. 4
+§ 3bis Abs. 4, b)
 § 3ter
+§ 3ter Abs. 1
+§ 3ter Abs. 3
 § 3quater
 § 3quinquies
 § 3sexies
 §4
 § 5 Abs. 1
+§ 5 Abs. 1
 § 5 Abs. 2
 § 5bis
 § 5bis
 
-Beschluss
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+
+eingefügt
+
+GS 2018, 34
+
+05.07.2017
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 24.08.2011
+19.12.2018
+19.12.2018
 24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
+05.07.2017
 05.07.2017
 24.08.2011
 24.08.2011
-05.07.2017
-05.07.2017
-24.08.2011
-24.08.2011
+19.12.2018
 24.08.2011
 31.01.2007
 24.08.2011
 
-Inkrafttreten
+01.01.2018
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
 01.01.2012
+01.09.2019
+01.09.2019
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.01.2018
 01.01.2018
 01.01.2012
 01.01.2012
-01.01.2018
-01.01.2018
-01.01.2012
-01.01.2012
+01.09.2019
 01.01.2012
 01.01.2008
 01.01.2012
 
+GS 2017, 35
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2011, 21
+GS 2018, 34
+GS 2018, 34
+GS 2011, 21
+GS 2017, 35
+GS 2017, 35
+GS 2011, 21
+GS 2011, 21
+GS 2018, 34
+GS 2011, 21
+GS 2011, 21
+
+24.08.2011
+19.12.2018
+24.08.2011
+24.08.2011
+24.08.2011
+19.12.2018
+19.12.2018
+
+01.01.2012
+01.09.2019
+01.01.2012
+01.01.2012
+01.01.2012
+01.09.2019
+01.09.2019
+
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+§ 5bis Abs. 1
 § 5bis Abs. 1
 § 5bis Abs. 2
 § 5ter
 § 5quater
+§ 5quinquies
+§ 5sexies
+
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+GS 2018, 34
+
+GS 2011, 21
+GS 2018, 34
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2018, 34
+GS 2018, 34
+
+13
+
+817.11
+Element
 Titel 2.2.
 § 6 Abs. 1
 § 6 Abs. 3
@@ -862,177 +1302,6 @@ Titel 3.4.
 § 16 Abs. 2bis
 § 16 Abs. 2bis
 § 16 Abs. 2ter
-
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-16.11.2016
-24.08.2011
-16.11.2016
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-24.08.2011
-28.10.2008
-24.08.2011
-28.10.2008
-24.08.2011
-24.08.2011
-24.08.2011
-16.11.2016
-24.08.2011
-16.11.2016
-24.08.2011
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2017
-01.01.2012
-01.01.2017
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.03.2009
-01.01.2012
-01.03.2009
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2017
-01.01.2012
-01.01.2017
-01.01.2012
-
-Änderung
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-
-GS Fundstelle
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2017, 35
-GS 2011, 21
-GS 2011, 21
-GS 2017, 35
-GS 2017, 35
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2016, 41
-GS 2011, 21
-GS 2016, 41
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2011, 21
-GS 2016, 41
-GS 2011, 43
-GS 2016, 41
-GS 2011, 43
-
-11
-
-817.11
-Element
 § 16 Abs. 2ter
 § 18
 § 19
@@ -1044,9 +1313,38 @@ Element
 § 19quater Abs. 2
 § 22bis
 
-12
+14
 
 Beschluss
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+16.11.2016
+24.08.2011
+16.11.2016
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+28.10.2008
+24.08.2011
+28.10.2008
+24.08.2011
+24.08.2011
+24.08.2011
+16.11.2016
+24.08.2011
+16.11.2016
+24.08.2011
 16.11.2016
 16.11.2016
 28.10.2008
@@ -1059,6 +1357,35 @@ Beschluss
 29.08.2012
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2017
+01.01.2012
+01.01.2017
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.03.2009
+01.01.2012
+01.03.2009
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2017
+01.01.2012
+01.01.2017
+01.01.2012
 01.01.2017
 01.01.2017
 01.03.2009
@@ -1071,6 +1398,35 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -1083,6 +1439,33 @@ geändert
 eingefügt
 
 GS Fundstelle
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2016, 41
+GS 2011, 21
+GS 2016, 41
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2011, 21
+GS 2016, 41
+GS 2011, 43
+GS 2016, 41
+GS 2011, 43
 GS 2016, 41
 GS 2016, 41
 GS 2012, 52
