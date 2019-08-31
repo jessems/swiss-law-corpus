@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190401-it-pdf-a.pdf"
+version: "2019-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016 (Stato 1° aprile 2019)
+del 26 maggio 2016 (Stato 1° settembre 2019)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
@@ -437,9 +437,9 @@ Edizione
 3
 2
 13
-19
+20
 9
-23
+24
 16
 8
 10
@@ -452,18 +452,18 @@ Edizione
 6
 7
 5
-12
-14
+13
+15
 3
 11
 10
-14
-14
+15
+15
 12
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 3 lug. 2018 (RU 2018 2685).
-Aggiornato dal n. I cpv. 1 dell’O dell’UFCOM del 12 mar. 2019, in vigore dal
-1° apr. 2019 (RU 2019 985).
+Aggiornato dal n. I cpv. 1 dell’O dell’UFCOM del 12 mar. 2019 (RU 2019 985) e dal n. I
+dell’O dell’UFCOM del 6 ago. 2019, in vigore dal 1° set. 2019 (RU 2019 2575).
 Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
 in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
@@ -515,7 +515,7 @@ Edizione
 8
 17
 23
-14
+15
 10
 12
 15

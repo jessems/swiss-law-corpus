@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190401-fr-pdf-a.pdf"
+version: "2019-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 1er avril 2019)
+du 26 mai 2016 (Etat le 1er septembre 2019)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -250,8 +250,7 @@ applicable(s)
 Installations de radiocommunication soumises à
 l’arrangement régional relatif
 au service radiotéléphonique
-sur les voies de navigation
-intérieure
+sur les voies de navigation intérieure
 
 art. 7, al. 3, let. g,
 OIT
@@ -266,18 +265,16 @@ intérieure
 Version du JO L 269 du 21.10.2000,
 p. 50
 
-Installations de radiocomart. 7, al. 3, let. g,
+art. 7, al. 3, let. g,
+Installations de radiocomOIT
 munications marines destinées
-OIT
-à être utilisées à bord des
-navires non soumis à la
-Convention internationale du
-1er novembre 1974 pour la
-sauvegarde de la vie humaine en
-mer (convention SOLAS)10, en
-vue de participer au système
-mondial de détresse et de
-sécurité en mer (SMDSM)
+à être utilisées à bord des navires non soumis à la Convention
+internationale du 1er novembre
+1974 pour la sauvegarde de la vie
+humaine en mer (convention
+SOLAS)10, en vue de participer
+au système mondial de détresse et
+de sécurité en mer (SMDSM)
 
 Décision 2013/638/UE de la Commission du 12 août 2013 concernant les
 exigences essentielles relatives aux
@@ -302,7 +299,7 @@ de la directive 1999/5/CE sur les
 balises d’avalanche
 Version du JO L 55 du 24.2.2001, p. 65
 
-Equipements hertziens destinés
+Équipements hertziens destinés
 à équiper des navires nonSOLAS et à participer
 au système d’identification
 automatique (AIS)
@@ -382,14 +379,14 @@ Navigation aéronautique
 Surveillance aéronautique
 Systèmes de détresse aéronautique
 Télémétrie/télécommandes aéronautiques
-Emetteurs de radiodiffusion terrestre
+Émetteurs de radiodiffusion terrestre
 Services pour réalisation de programmes et d’événements spéciaux
 (PMSE)
 Faisceaux hertziens point à multipoint
 Faisceaux hertziens point à point
 Téléphonie digitale cellulaire
 Téléphones sans fil
-Equipements radio pour services d’urgence
+Équipements radio pour services d’urgence
 Installations de recherche de personnes (pager)
 Installations de radiocommunication PMR/PAMR
 Systèmes intelligents de transport (ITS)
@@ -426,12 +423,11 @@ RIR0809
 RIR1001
 RIR1002
 RIR1003
-
 11
 
 12
 
-Edition
+Édition
 
 9
 8
@@ -440,9 +436,9 @@ Edition
 3
 2
 13
-19
+20
 9
-23
+24
 16
 8
 10
@@ -455,21 +451,21 @@ Edition
 6
 7
 5
-12
-14
+13
+15
 3
 11
 10
-14
+15
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 3 juil. 2018 (RO 2018 2685).
-Mise à jour selon le ch. I al. 1 de l’O de l’OFCOM du 12 mars 2019, en vigueur depuis le
-1er avr. 2019 (RO 2019 985).
+Mise à jour selon le ch. I al. 1 de l’O de l’OFCOM du 12 mars 2019 (RO 2019 985) et le
+ch. I de l’O de l’OFCOM du 6 août 2019, en vigueur depuis le 1er sept. 2019
+(RO 2019 2571).
 Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de
 l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou
 consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM >
-Bases légales > Pratique en matière d’exécution > Appareils et installations >
-Prescriptions techniques d’interface (RIR).
+Bases légales > Pratique en matière d’exécution > Appareils et installations > Prescriptions techniques d’interface (RIR).
 
 7
 
@@ -509,21 +505,21 @@ Télématique des transports et du trafic (TTT)
 Applications audio sans fil
 Télécommande, transmission de données et télémétrie à puissance élevée
 Applications à bande ultra large (UWB)
-Equipements radioamateurs
-Equipements radio CB
+Équipements radioamateurs
+Équipements radio CB
 Radiolocalisation (civil)
 
 8
 
-Edition
+Édition
 
-14
+15
 12
 16
 8
 17
 23
-14
+15
 10
 12
 15
@@ -588,8 +584,7 @@ laboratoire d’essai reconnu conformément à l’art. 17 OIT.
 
 1.3
 
-Si le requérant se fonde sur un rapport d’essai ou un certificat d’homologation établi pour un tiers, il doit fournir la preuve que son installation de
-radiocommunication est en tous points identique à celle qui a été essayée ou
+Si le requérant se fonde sur un rapport d’essai ou un certificat d’homologation établi pour un tiers, il doit fournir la preuve que son installation de radiocommunication est en tous points identique à celle qui a été essayée ou
 homologuée initialement.
 
 2
@@ -614,8 +609,7 @@ Obligation d’aviser
 
 Le titulaire du certificat d’homologation est tenu d’aviser préalablement
 l’OFCOM lorsqu’il veut modifier la caractérisation (art. 18, al. 4, OIT) ou
-changer de raison sociale ou d’adresse, ou, dans le cas d’une personne
-morale, lorsqu’elle va être dissoute.
+changer de raison sociale ou d’adresse, ou, dans le cas d’une personne morale, lorsqu’elle va être dissoute.
 
 3.2
 
@@ -714,7 +708,7 @@ PTA 5.4
 
 12
 
-Edition
+Édition
 
 4
 2

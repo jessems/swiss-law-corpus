@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190401-de-pdf-a.pdf"
+version: "2019-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM
 784.101.21
 
 (VFAV)
-vom 26. Mai 2016 (Stand am 1. April 2019)
+vom 26. Mai 2016 (Stand am 1. September 2019)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absatz 5 des Fernmeldegesetzes vom 30. April 19971 (FMG)
@@ -395,7 +395,6 @@ Satellitennavigationssysteme (RNSS)
 Alarmanlagen
 Eisenbahnanwendungen
 Suchen, Verfolgen und Erfassen von Daten
-Funkortung
 
 RIR0301
 RIR0302
@@ -417,7 +416,7 @@ RIR0809
 RIR1001
 RIR1002
 RIR1003
-RIR1004
+
 11
 
 12
@@ -431,9 +430,9 @@ Ausgabe
 3
 2
 13
-19
+20
 9
-23
+24
 16
 8
 10
@@ -446,17 +445,17 @@ Ausgabe
 6
 7
 5
-12
-14
+13
+15
 3
 11
 10
-14
-14
+15
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 3. Juli 2018 (AS 2018 2685).
-Bereinigt gemäss Ziff. I Abs. 1 der V des BAKOM vom 12. März 2019, in Kraft seit
-1. April 2019 (AS 2019 985).
+Bereinigt gemäss Ziff. I Abs. 1 der V des BAKOM vom 12. März 2019 (AS 2019 985)
+und Ziff. I der V des BAKOM vom 6. Aug. 2019, in Kraft seit 1. Sept. 2019
+(AS 2019 2571).
 Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter
 folgender Andresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
 Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
@@ -471,6 +470,7 @@ Nr.
 
 Titel der technischen Anforderung
 
+RIR1004
 RIR1005
 RIR1006
 RIR1007
@@ -486,6 +486,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Funkortung
 Induktive Anwendungen
 Drahtlose Anwendungen im Gesundheitswesen
 Modell-Fernsteuerungen
@@ -505,12 +506,13 @@ Funkortung (zivil)
 
 Ausgabe
 
+15
 12
 16
 8
 17
 23
-14
+15
 10
 12
 15
