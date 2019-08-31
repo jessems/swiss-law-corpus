@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/182.41-103.html"
+version: "2019-09-01"
+source: "https://zh.odat.ch/cc/182.41-106.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,7 +34,7 @@ Die Römisch-katholische Körperschaft des Kantons Zürich, ihre Institutionen, 
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Die Anstellungsordnung regelt verbindlich das Arbeitsverhältnis der voll- und teilzeitlichen Angestellten, die befristet oder unbefristet im Dienste der Körperschaft, einer Kirchgemeinde oder eines Zweckverbandes stehen, eingeschlossen die gemäss der Verordnung über die Pfarrwahl von der Kirchgemeinde gewählten Pfarrer, Diakone mit Gemeindeleitungsfunktion und Pastoralassistentinnen und Pastoralassistenten mit Gemeindeleitungsfunktion.
+<sup>1</sup> Die Anstellungsordnung regelt verbindlich das Arbeitsverhältnis der voll- und teilzeitlichen Angestellten, (…) eingeschlossen die gemäss dem Reglement über die Neuwahl von Pfarrern[^2] von der Kirchgemeinde gewählten Pfarrer, Diakone mit Gemeindeleitungsfunktion und Pfarreibeauftragten.[^3]
 
 <sup>2</sup> Weitere kirchliche Institutionen können mit Zustimmung des Synodalrates diese Anstellungsordnung für ihre Angestellten als verbindlich erklären.
 
@@ -42,7 +42,7 @@ Die Römisch-katholische Körperschaft des Kantons Zürich, ihre Institutionen, 
 
 ###### § 2 Ergänzendes Recht
 
-Enthalten diese Verordnung und die zugehörigen Vollzugsverordnungen keine auf den Einzelfall anwendbare Regelung, gelten sinngemäss die Bestimmungen des Obligationenrechts[^2].
+Enthalten diese Verordnung und die zugehörigen Vollzugsverordnungen keine auf den Einzelfall anwendbare Regelung, gelten sinngemäss die Bestimmungen des Obligationenrechts[^4].
 
 ###### § 3 Berufsbezogene Bestimmungen
 
@@ -74,7 +74,7 @@ Offene Stellen sind in der Regel öffentlich auszuschreiben.
 
 ###### § 8 Entstehung des Arbeitsverhältnisses
 
-<sup>1</sup> Öffentlich-rechtliche Arbeitsverhältnisse werden durch zustimmungsbedürftige Verfügung begründet.
+<sup>1</sup> Die Arbeitsverhältnisse werden durch Verfügung begründet.[^3]
 
 <sup>2</sup> Sie können in begründeten Fällen mit öffentlich-rechtlichem Vertrag begründet werden. Dieser kann insbesondere hinsichtlich des Lohnes, der Arbeitszeit, der Ferien sowie der Beendigung des Arbeitsverhältnisses von dieser Anstellungsordnung abweichen.
 
@@ -146,15 +146,15 @@ Angestellte können unter Wahrung einer angemessenen Frist an einen anderen Arbe
 
 <sup>2</sup> Bei der Kündigung von Mitarbeitenden im Verkündigungsdienst ist die schriftliche Stellungnahme der kirchlichen Instanzen einzuholen.
 
-<sup>3</sup> Die Kündigung durch die Anstellungsinstanz darf nicht missbräuchlich sein und setzt einen sachlich zureichenden Grund voraus. Der Tatbestand der missbräuchlichen Kündigung richtet sich nach den Bestimmungen des Obligationenrechts[^2].
+<sup>3</sup> Die Kündigung durch die Anstellungsinstanz darf nicht missbräuchlich sein und setzt einen sachlich zureichenden Grund voraus. Der Tatbestand der missbräuchlichen Kündigung richtet sich nach den Bestimmungen des Obligationenrechts[^4].
 
-<sup>4</sup> Erweist sich die Kündigung als missbräuchlich oder sachlich nicht gerechtfertigt und wird der oder die Angestellte nicht wieder eingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des Obligationenrechts[^2] über die missbräuchliche Kündigung.
+<sup>4</sup> Erweist sich die Kündigung als missbräuchlich oder sachlich nicht gerechtfertigt und wird der oder die Angestellte nicht wieder eingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des Obligationenrechts[^4] über die missbräuchliche Kündigung.
 
 <sup>5</sup> Vor dem Erlass einer Kündigung ist der oder die Betroffene anzuhören.
 
 ###### § 17 Kündigung zur Unzeit
 
-<sup>1</sup> Tatbestand und Rechtsfolgen der Kündigung zur Unzeit richten sich nach den Bestimmungen des Obligationenrechts[^2].
+<sup>1</sup> Tatbestand und Rechtsfolgen der Kündigung zur Unzeit richten sich nach den Bestimmungen des Obligationenrechts[^4].
 
 <sup>2</sup> Eine fortgesetzte Kündigungsfrist verlängert sich bis zum nächstfolgenden Monatsende.
 
@@ -164,7 +164,7 @@ Angestellte können unter Wahrung einer angemessenen Frist an einen anderen Arbe
 
 <sup>2</sup> Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
 
-<sup>3</sup> Tatbestand und Rechtsfolgen der fristlosen Auflösung richten sich nach den Bestimmungen des Obligationenrechts[^2].
+<sup>3</sup> Tatbestand und Rechtsfolgen der fristlosen Auflösung richten sich nach den Bestimmungen des Obligationenrechts[^4].
 
 <sup>4</sup> Bei den Pfarrern ist der Synodalrat für die Auflösung aus wichtigen Gründen zuständig. Er nimmt dabei Rücksprache mit dem Generalvikar.
 
@@ -302,6 +302,14 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Anliegen der Menschen
 
 <sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
+###### § 40a[^5] Geschenkannahmeverbot
+
+<sup>1</sup> Angestellte dürfen keine Geschenke oder andere Vergünstigungen, die im Zusammenhang mit ihrer dienstlichen Stellung stehen oder stehen könnten, für sich oder andere annehmen oder sich versprechen lassen.
+
+<sup>2</sup> Ausgenommen sind Spenden zugunsten von kirchlichen Institutionen im In- und Ausland sowie Höflichkeitsgeschenke von geringem Wert.
+
+<sup>3</sup> Besteht Zweifel, ob eine Spende zugunsten von kirchlichen Institutionen oder ein geringfügiges Höflichkeitsgeschenk die Unabhängigkeit von Angestellten beeinträchtigen könnte, entscheidet die personalverantwortliche Stelle der Anstellungsbehörde über die Zulässigkeit der Annahme.
+
 ###### § 41 Arbeitszeit
 
 <sup>1</sup> Der Synodalrat regelt die Arbeitszeit und deren grundsätzliche Ausgestaltung.
@@ -344,7 +352,7 @@ Der Synodalrat regelt die Modalitäten der vorgeschriebenen, erwünschten und fr
 
 ###### § 47 Ferien
 
-<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^3] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
+<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^6] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
 
 <sup>2</sup> Der Synodalrat regelt den Vollzug.
 
@@ -386,7 +394,7 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 ###### § 53 Lohnfortzahlung bei Krankheit und Unfall
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^4] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^7] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Den Angestellten wird im ersten und zweiten Dienstjahr der Lohn unabhängig des Grades der Arbeitsverhinderung wie folgt ausgerichtet:
 
@@ -399,15 +407,19 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 <sup>4</sup> Der Lohn kann gekürzt werden, wenn der Unfall oder die Krankheit, welche die Arbeitsunfähigkeit verursachten, von der betroffenen Person absichtlich oder grobfahrlässig herbeigeführt worden oder die Folge einer ausserberuflich bewusst eingegangenen, besonderen Gefährdung ist.
 
+###### § 53a[^5] Verhältnis Lohnfortzahlung und Taggeld
+
+Übersteigt das ausbezahlte Taggeld den Betrag der Lohnfortzahlung gemäss § 53, so ist der oder dem Angestellten mindestens das volle Taggeld auszurichten.
+
 ###### § 54 Weiterführung der Lohnfortzahlung
 
 <sup>1</sup> Besteht nach Ablauf der Lohnfortzahlung gemäss § 53 begründete Aussicht, dass die oder der Angestellte in absehbarer Zeit wieder arbeitsfähig wird, oder ist die Wiederaufnahme der Arbeit oder die Auflösung des Arbeitsverhältnisses wegen Invalidität noch ungewiss, kann die Anstellungsinstanz die Weiterausrichtung von höchstens 75% des Lohnes bis zu einer gesamten Lohnfortzahlungsdauer von längstens zwei Jahren bewilligen.
 
 <sup>2</sup> Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
 
-###### § 55 Krankentaggeldversicherung
+###### § 55[^3] Krankentaggeldversicherung
 
-Anstelle der Lohnfortzahlung nach § 53 und § 54 kann die Arbeitgeberin eine für alle Angestellten obligatorische Taggeldversicherung abschliessen; diese löst die Lohnfortzahlung der Arbeitgeberin ab. Der Anspruch auf Versicherungsleistungen richtet sich nach den jeweils anwendbaren Versicherungsbedingungen. Die Prämien werden von der Arbeitgeberin und von den Angestellten zu gleichen Teilen getragen.
+Die Arbeitgeberin oder der Arbeitgeber kann eine für alle Angestellten obligatorische Taggeldversicherung abschliessen. Diese löst nach Ablauf der im Versicherungsvertrag vereinbarten Karenzfrist die Lohnfortzahlung nach §§ 53 und 54 ab. Der Anspruch auf Versicherungsleistungen richtet sich nach den jeweils anwendbaren Versicherungsbedingungen. Die Prämien werden von der Arbeitgeberin oder dem Arbeitgeber und von den Angestellten zu gleichen Teilen getragen.
 
 ###### § 56 Einschränkung der Lohnfortzahlung
 
@@ -461,9 +473,9 @@ Personalrechtliche Verfügungen sind mit einer Rechtsmittelbelehrung zu versehen
 
 Streitigkeiten aus privatrechtlichen Arbeitsverhältnissen entscheidet das Zivilgericht.
 
-###### § 65 Rechtsmittel
+###### § 65[^3] Rechtsmittel
 
-Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich der Weiterzug von personalrechtlichen Entscheidungen durch das Personal nach dem Verwaltungsrechtspflegegesetz[^5].
+Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz[^8].
 
 # 8. Übergangs- und Schlussbestimmungen
 
@@ -524,7 +536,10 @@ Diese Anstellungsordnung ersetzt jene vom 23. Mai 1996. Sie tritt am 1. Januar 2
 | 25 | 141 363 | 187 509 | 213 877 |
 
 [^1]: OS 69, 76.
-[^2]: SR 220.
-[^3]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
-[^4]: SR 832.20.
-[^5]: LS 175.2.
+[^2]: LS 182.22.
+[^3]: Fassung gemäss B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
+[^4]: SR 220.
+[^5]: Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
+[^6]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
+[^7]: SR 832.20.
+[^8]: LS 175.2.
