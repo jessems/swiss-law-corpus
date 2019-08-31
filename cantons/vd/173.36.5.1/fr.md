@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.36.5.1"
 title: "TARIF des frais judiciaires et des dépens en matière administrative"
 lang: "fr"
-version: "2019-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e6883413-438d-4921-a0dd-269fede12f82/html"
+version: "2019-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.36.5.1?id=392652c1-e3c1-4014-a5cf-ed249b64bf28"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24197"
 format: "portal-html"
 ---
@@ -89,7 +89,7 @@ arrête
 
 ###### Art. 8 Emoluments de chancellerie[^5]
 
-<sup>1</sup> Demeure réservée la perception d'émoluments de chancellerie, notamment pour la remise de copies ou d'attestations, la consultation de dossiers relatifs à une cause liquidée, la communication d'arrêts ou de renseignements, et les recherches dans les archives.
+<sup>1</sup> Les dispositions relatives aux émoluments de chancellerie perçus en matière civile (art. 93ss TFJC) sont applicables par analogie, notamment pour la remise de copies ou d'attestations, la consultation de dossiers relatifs à une cause liquidée, la communication d'arrêts ou de renseignements et les recherches dans les archives.
 
 ###### Art. 9 Cour constitutionnelle
 
