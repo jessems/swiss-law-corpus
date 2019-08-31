@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
 short: "OOGC"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20190401-it-pdf-a.pdf"
+version: "2019-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20190901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20190901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFCOM
 sulla gestione delle frequenze e sulle concessioni di
 radiocommunicazione
 (OOGC)1
-del 9 marzo 2007 (Stato 1° aprile 2019)
+del 9 marzo 2007 (Stato 1° settembre 2019)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
@@ -667,7 +667,8 @@ Nuovo testo giusta il n. I dell’O dell’UFCOM dell’11 ago. 2015 (RU 2015 27
 Aggiornato dal n. I delle O dell’UFCOM del 23 nov. 2015 (RU 2015 4979), dai n. II delle
 O dell’UFCOM del 26 mag. 2016 (RU 2016 1685), del 15 mag. 2017 (RU 2017 3203),
 dai n. I delle O dell’UFCOM del 21 nov. 2017 (RU 2017 7145), del 3 lug. 2018 (RU 2018
-2689) e del 12 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 989).
+2689), del 12 mar. 2019 (RU 2019 989) e del 6 ago. 2019, in vigore dal 1° set. 2019 (RU
+2019 2573).
 
 784.102.11
 
@@ -3038,24 +3039,80 @@ Applicazioni BMA per mezzo di UWB con LBT
 
 1023-05
 
-3100,000 – 3800,000
+3100,000 – 4800,000
 
 MHz
 
-–41,3
+–41,3 dBm/MHz average EIRP
+0
+dBm/50 MHz peak EIRP
 
-dBm/MHz average EIRP
-
-Applicazioni UWB con DAA
+Applicazioni UWB per utilizzo all’interno
+degli edifici con LDC
 
 1023-01
 
-3400,000 – 3800,000
+3100,000 – 4800,000
 
 MHz
 
+–41,3 dBm/MHz average EIRP
+0
+dBm/50 MHz peak EIRP
+
+Applicazioni UWB per utilizzo all’interno
+dei veicoli stradali e per ferrovia con LDC
+
+1023-01
+
+3100,000 – 4800,000
+
+MHz
+
+–41,3 dBm/MHz average EIRP
+0
+dBm/50 MHz peak EIRP
+
+Applicazioni UWB per utilizzo all’interno
+degli edifici con DAA
+
+1023-01
+
+3100,000 – 4800,000
+
+MHz
+
+–41,3 dBm/MHz average EIRP
+0
+dBm/50 MHz peak EIRP
+
+Applicazioni UWB per utilizzo all’interno dei
+veicoli stradali e per ferrovia con DAA e TPC
+
+1023-01
+
+20
+
+1,9
+
+Utilizzo
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze (frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
+3400,000 – 3800,000
+
 –80
-–40
 
 dBm/MHz average EIRP
 dBm/50 MHz peak EIRP
@@ -3065,11 +3122,6 @@ degli edifici
 
 1023-02
 
-3400,000 – 3800,000
-
-MHz
-
-–80
 –40
 
 dBm/MHz average EIRP
@@ -3079,6 +3131,15 @@ Applicazioni UWB per utilizzo all’interno
 dei veicoli stradali e per ferrovia
 
 1023-03
+
+MHz
+
+3400,000 – 3800,000
+
+MHz
+
+–80
+–40
 
 3400,000 – 4800,000
 
@@ -3099,31 +3160,12 @@ MHz
 –50
 –10
 
-Applicazioni BMA per mezzo di UWB
-
-1023-05
-
-20
-
-1,9
-
-Utilizzo
-
 dBm/MHz average EIRP
 dBm/50 MHz peak EIRP
 
-784.102.11
+Applicazioni BMA per mezzo di UWB
 
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze (frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
+1023-05
 
 3800,000 – 4200,000
 
@@ -3224,6 +3266,21 @@ Applicazioni BMA per mezzo di UWB
 
 1023-05
 
+21
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze (frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
 4800,000 – 6000,000
 
 MHz
@@ -3283,20 +3340,18 @@ all’interno degli edifici
 
 1010-05
 
-21
+5150,000 – 5250,000
 
-784.102.11
+MHz
 
-Telecomunicazioni
+25
 
-Gamma di frequenze (frequenze collettive)
+mW EIRP
 
-Potenza massima o densità massima
-o valore di campo massimo
+Sistemi di trasmissione dati a banda larga
+all’interno dei veicoli stradali e per ferrovia
 
-Utilizzo
-
-RIR
+1010-05
 
 5470,000 – 5725,000
 
@@ -3388,6 +3443,21 @@ Sistemi di trasporto intelligenti con LBT e TPC
 
 0510-02
 
+22
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze (frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
 5875,000 – 5905,000
 
 MHz
@@ -3453,21 +3523,6 @@ dei veicoli stradali e per ferrovia
 
 1023-03
 
-22
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze (frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 6000,000 – 8500,000
 
 MHz
@@ -3480,6 +3535,19 @@ Applicazioni UWB per utilizzo all’interno
 dei veicoli stradali e per ferrovia con TPC
 
 1023-03
+
+6000,000 – 8500,000
+
+MHz
+
+–41,3 dBm/MHz average EIRP
+0
+dBm/50 MHz peak EIRP
+
+Applicazioni UWB per utilizzo all’interno
+dei veicoli stradali e per ferrovia con LDC
+
+1023-01
 
 6000,000 – 6650,000
 
@@ -3517,15 +3585,53 @@ Applicazioni UWB a bordo di aeri
 
 1023-06
 
+8500,000 – 9000,000
+
+MHz
+
+–41,3 dBm/MHz average EIRP
+0
+dBm/50 MHz peak EIRP
+
+Applicazioni UWB per utilizzo all’interno
+degli edifici con DAA
+
+1023-01
+
+8500,000 – 9000,000
+
+MHz
+
+–41,3 dBm/MHz average EIRP
+0
+dBm/50 MHz peak EIRP
+
+Applicazioni UWB per utilizzo all’interno dei
+veicoli stradali e per ferrovia con DAA e TPC
+
+1023-01
+
+23
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze (frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
 8500,000 – 10600,000
 
 MHz
 
 –65
 –25
-
-dBm/MHz average EIRP
-dBm/50 MHz peak EIRP
 
 Applicazioni UWB per utilizzo all’interno
 degli edifici
@@ -3571,6 +3677,9 @@ Rilevamento di movimento
 
 1004-02
 
+dBm/MHz average EIRP
+dBm/50 MHz peak EIRP
+
 9300,000 – 9500,000
 
 MHz
@@ -3599,8 +3708,6 @@ Radar per la navigazione fluviale interna
 
 9500,000 – 9975,000
 
-23
-
 MHz
 
 25
@@ -3610,6 +3717,8 @@ mW EIRP
 Rilevamento di movimento
 
 1004-03
+
+24
 
 10,000 –
 
@@ -3646,21 +3755,6 @@ MRR per il rilevamento di frane e valanghe
 determinate condizioni)
 
 1108-06
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze (frequenze collettive)
-
-24
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 10,000 –
 
@@ -3721,6 +3815,21 @@ mW EIRP
 Rilevamento di movimento
 
 1004-06
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze (frequenze collettive)
+
+25
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 14,000 –
 
@@ -3889,21 +3998,6 @@ Radar per veicoli stradali (sicurezza stradale)
 
 1012-08
 
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze (frequenze collettive)
-
-25
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 34,200 –
 
 34,500
@@ -3964,11 +4058,18 @@ Applicazioni non specifiche a corta portata
 
 1008-31
 
-57,000 –
+784.102.11
 
-66,000
+Telecomunicazioni
 
-GHz
+Gamma di frequenze (frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 40
 13
@@ -3980,6 +4081,12 @@ Sistemi di trasmissione dati a banda larga
 (esclusi gli impianti fissi all’esterno degli edifici)
 
 1010-07
+
+57,000 –
+
+66,000
+
+GHz
 
 58,000 –
 
@@ -4124,19 +4231,6 @@ dBm/250 MHz
 Applicazioni non specifiche a corta portata
 
 1008-36
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze (frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
 
 122,250 –
 
