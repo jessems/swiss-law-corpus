@@ -4,585 +4,288 @@ sr: "414.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/300"
 title: "Ordinanza del 26 gennaio 1998 sul dottorato conferito dal Politecnico federale di Losanna (Ordinanza sul dottorato del PFL)"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/300/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-300-20080901-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/300/20190901/it/xml/fedlex-data-admin-ch-eli-cc-1999-300-20190901-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-sul dottorato conferito
-dal Politecnico federale di Losanna
-
 414.133.2
 
-(Ordinanza sul dottorato del PFL)1
-del 26 gennaio 1998 (Stato 1° settembre 2008)
+Ordinanza<br>sul dottorato conferito <br>dal Politecnico federale di Losanna
+
+(Ordinanza sul dottorato del PFL)[^1]
+
+del 26 gennaio 1998 (Stato 1° settembre 2019)
 
 La Direzione del Politecnico federale di Losanna,
-visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del Consiglio dei PF del
-13 novembre 20032 sui Politecnici federali di Zurigo e Losanna,3
+
+visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del Consiglio dei PF del <br>13 novembre 2003[^2] sui Politecnici federali di Zurigo e Losanna,[^3]
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Campo d’applicazione
+###### Art. 1 Campo d’applicazione
 
-1 La presente ordinanza determina le condizioni, la procedura e le autorità competenti
+<sup>1</sup> La presente ordinanza determina le condizioni, la procedura e le autorità competenti per il conferimento del dottorato da parte del Politecnico federale di Losanna (PFL).
 
-per il conferimento del dottorato da parte del Politecnico federale di Losanna (PFL).
-2 I compiti del vicepresidente degli affari accademici possono essere delegati al
+<sup>2</sup> I compiti del vicepresidente per l’educazione[^4] possono essere delegati al decano responsabile della formazione dottorale, ad eccezione di quelli di cui agli articoli 15 capoverso 4, 16 capoverso 1 e 18 capoverso 3.[^5]
 
-decano responsabile della formazione dottorale, ad eccezione di quelli di cui agli
-articoli 15 capoverso 4, 16 capoverso 1 e 18 capoverso 3.4
-3 Le modalità sono disciplinate in direttive della direzione del PFL. Il vicepresidente
+<sup>3</sup> Le modalità sono disciplinate in direttive della direzione del PFL. Il vicepresidente per l’educazione emana un regolamento per i programmi di studi dottorali.[^6]
 
-degli affari accademici emana un regolamento per i programmi di studi dottorali.5
-Art. 26
+###### Art. 2[^7] Titolo di dottore
 
-Titolo di dottore
+<sup>1</sup> Il PFL conferisce il titolo di dottore in scienze (dr. sc. o PhD) attestante che il titolare ha fornito un lavoro personale e originale, che ha portato a termine con successo un piano di studi dottorali (art. 3 cpv. 3) e che pertanto è idoneo a dedicarsi a lavori di ricerca scientifica di alto livello.
 
-1 Il PFL conferisce il titolo di dottore in scienze (dr. sc. o PhD) attestante che il titolare
+<sup>2</sup> Il PFL pubblica i nomi delle persone a cui conferisce il titolo di dottore.
 
-ha fornito un lavoro personale e originale, che ha portato a termine con successo un
-piano di studi dottorali (art. 3 cpv. 3) e che pertanto è idoneo a dedicarsi a lavori di
-ricerca scientifica di alto livello.
-2 Il PFL pubblica i nomi delle persone a cui conferisce il titolo di dottore.
-3 I titoli di dottore conferiti dal PFL in cotutela di tesi con altre istituzioni sono retti da
+<sup>3</sup> I titoli di dottore conferiti dal PFL in cotutela di tesi con altre istituzioni sono retti da accordi specifici.
 
-accordi specifici.
+<sup>4</sup> I dottori onorari ricevono il titolo di dottore, al quale è aggiunta la menzione «*honoris causa*» (h.c.) (art. 23).
 
-RU 1999 1837
-1
-Introdotto dal n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3733).
-2
-RS 414.110.37
-3
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-4
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-5
-Introdotto dal n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-6
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
+###### Art. 3[^8] Programma dottorale e piano di studi dottorali
 
-1
+<sup>1</sup> La formazione dottorale avviene nel quadro di un programma dottorale.
 
-414.133.2
+<sup>2</sup> Ogni programma è diretto da una commissione. Ne fanno parte il direttore del programma, che la presiede, e almeno altri due professori del PFL, nonché una rappresentanza dei dottorandi. I membri sono designati dal vicepresidente per l’educazione.
 
-Scuola universitaria
+<sup>3</sup> Le commissioni dei programmi definiscono, nei loro regolamenti di studio, i piani di studi e i crediti ECTS (European Credit Transfer and Accumulation System) attribuiti a chi fornisce le prestazioni di studio richieste.
 
-4 I dottori onorari ricevono il titolo di dottore, al quale è aggiunta la menzione
+###### Art. 3a[^9]
 
-«honoris causa» (h.c.) (art. 23).
-Art. 37
+# Sezione 2: Ammissione al dottorato e alla preparazione della tesi[^10]
 
-Programma dottorale e piano di studi dottorali
-
-1 La formazione dottorale avviene nel quadro di un programma dottorale.
-2 Ogni programma è diretto da una commissione. Ne fanno parte il direttore del
-
-programma, che la presiede, e almeno altri due professori del PFL, nonché una
-rappresentanza dei dottorandi. I membri sono designati dal vicepresidente degli affari
-accademici.
-3 Le commissioni dei programmi definiscono, nei loro regolamenti di studio, i piani di
-
-studi e i crediti ECTS (European Credit Transfer and Accumulation System) attribuiti
-a chi fornisce le prestazioni di studio richieste.
-Art. 3a8
-
-Sezione 2:
-Ammissione al dottorato e alla preparazione della tesi9
-Art. 410
-
-Richiedenti
+###### Art. 4[^11] Richiedenti
 
 Possono chiedere di essere ammessi al dottorato:
 
-7
-8
+- a. i titolari di un diploma o master conferito da un PF;
+- b. i titolari di un diploma di fine studi in scienze fisiche o naturali conferito da una scuola universitaria svizzera che permetta di effettuare una tesi di dottorato al proprio interno senza previo esame;
+- c. i titolari di un diploma universitario di livello corrispondente a un master PF;
+- d. i titolari di un altro diploma universitario riconosciuto dal PFL.
 
-9
-10
+###### Art. 5[^12] Ammissione agli studi dottorali
 
-2
+<sup>1</sup> Il richiedente presenta per scritto una domanda d’ammissione al direttore del relativo programma dottorale del PFL. Alla domanda devono essere allegati i documenti richiesti per il dossier di candidatura.[^13]
 
-a.
+<sup>2</sup> Su preavviso della commissione, il direttore del programma decide se ammettere il richiedente con o senza condizioni (cpv. 5).[^14]
 
-i titolari di un diploma o master conferito da un PF;
+<sup>3</sup> Il direttore del programma tiene conto del livello di eccellenza del richiedente e della disponibilità, presso il PFL, di risorse per l’inquadramento e dei mezzi logistici necessari alla realizzazione della tesi.
 
-b.
+<sup>4</sup> I richiedenti che hanno effettuato una tesi in una disciplina simile o imparentata a quella prevista non sono ammessi come candidati al dottorato al PFL. I richiedenti che non hanno concluso o che hanno abbandonato la realizzazione della tesi in una disciplina simile o imparentata a quella prevista sono ammessi come candidati al dottorato del PFL unicamente previa autorizzazione eccezionale del vicepresidente per l’educazione. È fatto salvo l’articolo 17.
 
-i titolari di un diploma di fine studi in scienze fisiche o naturali conferito da
-una scuola universitaria svizzera che permetta di effettuare una tesi di dottorato al proprio interno senza previo esame;
+<sup>5</sup> I richiedenti di cui all’articolo 4 lettera d devono dimostrare che le loro conoscenze corrispondono a quelle richieste per un master PF. A tal fine il direttore del programma fissa, caso per caso, le condizioni che devono essere soddisfatte prima dell’esame di candidatura. I richiedenti che non soddisfano le condizioni entro il termine indicato sono definitivamente esclusi dalla formazione dottorale.[^15]
 
-c.
+<sup>6</sup> Se la loro domanda d’ammissione è stata accettata, i richiedenti possono immatricolarsi al primo anno degli studi dottorali.[^16]
 
-i titolari di un diploma universitario di livello corrispondente a un master PF;
+###### Art. 6[^17] Esame di candidatura
 
-d.
+<sup>1</sup> Tutti i candidati al dottorato devono sostenere un esame di candidatura che si svolge alla fine del primo anno degli studi dottorali.
 
-i titolari di un altro diploma universitario riconosciuto dal PFL.
+<sup>2</sup> L’esame ha per obiettivo quello di verificare l’attitudine dei candidati a svolgere un lavoro di ricerca indipendente e a scrivere una tesi. Le modalità dell’esame sono definite nei regolamenti di studio dei programmi.
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Introdotto dal n. I dell’O della Direzione del PFL del 26 set. 2005 (RU 2005 4907).
-Abrogato dal n. I dell’O della Direzione del PFL del 2 giu. 2008, con effetto dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
+<sup>3</sup> Se non superato, l’esame può essere ripetuto una volta.
 
-Dottorato conferito dal PFL
+###### Art. 7[^18] Piano di ricerca
 
-Art. 511
+<sup>1</sup> Il candidato elabora un piano di ricerca che precisa il tema della tesi, il metodo di ricerca e il calendario dei lavori che si propone di effettuare.[^19]
 
-414.133.2
+<sup>2</sup> Il piano di ricerca deve essere elaborato entro dodici mesi dall’immatricolazione.[^20]
 
-Ammissione agli studi dottorali
+<sup>3</sup> D’intesa con il futuro direttore di tesi, il candidato redige il piano di ricerca in una delle lingue ufficiali svizzere o in inglese.
 
-1 Il
+<sup>4</sup> …[^21]
 
-richiedente presenta per scritto una domanda d’ammissione al direttore del
-relativo programma dottorale del PFL. Alla domanda devono essere allegati i documenti richiesti per il dossier di candidatura.12
+###### Art. 8[^22] Ammissione alla preparazione della tesi
 
-2 Su preavviso della commissione, il direttore del programma decide se ammettere il
+<sup>1</sup>
 
-richiedente con o senza condizioni (cpv. 5).13
-3 Il direttore del programma tiene conto del livello di eccellenza del richiedente e della
+È ammesso alla preparazione di una tesi il candidato che:
 
-disponibilità, presso il PFL, di risorse per l’inquadramento e dei mezzi logistici
-necessari alla realizzazione della tesi.
-4 I richiedenti che hanno effettuato una tesi in una disciplina simile o imparentata a
+- a.[^23] ha superato l’esame di candidatura;
+- a<sup>bis</sup>.[^24] ha ottenuto da un direttore di tesi l’accordo di seguire il suo dottorato;
+- b. ha elaborato un piano di ricerca approvato dal direttore di tesi e avallato dal direttore del programma;
+- c.[^25] ha acquisito i crediti richiesti dal piano di studi dottorali per il primo anno di studi dottorali.
 
-quella prevista non sono ammessi come candidati al dottorato al PFL. I richiedenti che
-non hanno concluso o che hanno abbandonato la realizzazione della tesi in una
-disciplina simile o imparentata a quella prevista sono ammessi come candidati al
-dottorato del PFL unicamente previa autorizzazione eccezionale del vicepresidente
-degli affari accademici. È fatto salvo l’articolo 17.
-5 I richiedenti di cui all’articolo 4 lettera d devono dimostrare che le loro conoscenze
+<sup>2</sup> Su proposta del direttore del programma, il vicepresidente per l’educazione decide e comunica al candidato se è ammesso alla preparazione della tesi.
 
-corrispondono a quelle richieste per un master PF. A tal fine il direttore del programma fissa, caso per caso, le condizioni che devono essere soddisfatte prima
-dell’esame di candidatura. I richiedenti che non soddisfano le condizioni entro il
-termine indicato sono definitivamente esclusi dalla formazione dottorale.14
-6 Se la loro domanda d’ammissione è stata accettata, i richiedenti possono immatri-
+# Sezione 3: Tesi di dottorato
 
-colarsi al primo anno degli studi dottorali.15
-Art. 616
+###### Art. 9 Soggetto della tesi
 
-Esame di candidatura
+<sup>1</sup> Il soggetto della tesi è tratto da una disciplina scientifica oggetto d’insegnamento o di ricerca nel PFL.
 
-1 Tutti i candidati al dottorato devono sostenere un esame di candidatura che si svolge
+<sup>2</sup> Di norma deve permettere la realizzazione della tesi entro un termine di quattro anni a contare dalla data d’immatricolazione del candidato. La durata minima richiesta fino all’esame orale (art. 15) è di due anni.[^26]
 
-alla fine del primo anno degli studi dottorali.
-2 L’esame ha per obiettivo quello di verificare l’attitudine dei candidati a svolgere un
+###### Art. 10[^27] Direzione della tesi
 
-lavoro di ricerca indipendente e a scrivere una tesi. Le modalità dell’esame sono
-definite nei regolamenti di studio dei programmi.
-3 Se non superato, l’esame può essere ripetuto una volta.
+<sup>1</sup> I lavori sono seguiti e diretti da un direttore di tesi. Di norma questi è un professore o un *maître d’enseignement et de recherche* (MER) del PFL. Il vicepresidente per l’educazione può autorizzare deroghe.
 
-11
-12
-13
-14
-15
-16
+<sup>2</sup> Il vicepresidente per l’educazione può autorizzare che un lavoro di tesi sia seguito da due direttori di tesi, di cui uno solo, facente parte del PFL, risponde nei confronti del candidato e della scuola delle decisioni concernenti lo svolgimento della tesi.
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733). Vedi anche le disp. transitorie di detta mod. alla fine del
-presente testo.
+<sup>3</sup> Il candidato presenta ogni anno un rapporto sullo stato d’avanzamento dei lavori al direttore di tesi. Quest’ultimo gli esprime il proprio parere per scritto e fa rapporto al direttore del programma entro il termine di un mese.
 
-3
+<sup>4</sup>
 
-414.133.2
-Art. 717
+Se lo stato d’avanzamento dei lavori o le conoscenze del candidato sono ritenute insufficienti, il vicepresidente per l’educazione:
 
-Scuola universitaria
+- a. comunica al candidato le condizioni da adempiere e fissa un termine;
+- b. lo esclude dagli studi dottorali.
 
-Piano di ricerca
+<sup>5</sup> Il direttore di tesi può chiedere al candidato di seguire determinati corsi appropriati.
 
-1 Il candidato elabora un piano di ricerca che precisa il tema della tesi, il metodo di
+###### Art. 11 Realizzazione della tesi
 
-ricerca e il calendario dei lavori che si propone di effettuare.18
-2 Il piano di ricerca deve essere elaborato entro dodici mesi dall’immatricolazione.19
-3 D’intesa con il futuro direttore di tesi, il candidato redige il piano di ricerca in una
+<sup>1</sup> La tesi deve essere realizzata al PFL o in un istituto di ricerca nel settore dei PF.
 
-delle lingue ufficiali svizzere o in inglese.
-4 …20
+<sup>2</sup> Il direttore del programma può autorizzare la realizzazione del lavoro al di fuori del settore dei PF, a condizione che il direttore di tesi dia il proprio consenso e che il candidato abbia libero accesso alle installazioni necessarie.[^28]
 
-Art. 821
+###### Art. 12[^29] Divergenze e supplenza durante la realizzazione della tesi
 
-Ammissione alla preparazione della tesi
+<sup>1</sup> Il direttore del programma si adopera per appianare le divergenze d’opinione gravi che potrebbero opporre il candidato al direttore di tesi. Il vicepresidente per l’educazione decide nel caso in cui non possa essere raggiunto un accordo.
 
-1 È ammesso alla preparazione di una tesi il candidato che:
+<sup>2</sup> Il direttore del programma provvede per quanto possibile a che il candidato possa continuare la tesi nel caso in cui il direttore di tesi si trovi nell’incapacità di adempiere la propria funzione.
 
-a.22 ha superato l’esame di candidatura;
-abis.23 ha ottenuto da un direttore di tesi l’accordo di seguire il suo dottorato;
-b.
+###### Art. 13[^30] Lingua della tesi
 
-ha elaborato un piano di ricerca approvato dal direttore di tesi e avallato dal
-direttore del programma;
+<sup>1</sup> Il candidato redige la tesi in una delle lingue ufficiali svizzere o in inglese, d’intesa con il direttore di tesi.
 
-c.24 ha acquisito i crediti richiesti dal piano di studi dottorali per il primo anno di
-studi dottorali.
-2 Su proposta del direttore del programma, il vicepresidente degli affari accademici
+<sup>2</sup> Su domanda scritta del candidato, sostenuta dal direttore di tesi, il vicepresidente per l’educazione può autorizzare la stesura della tesi in un’altra lingua.
 
-decide e comunica al candidato se è ammesso alla preparazione della tesi.
+<sup>3</sup> Il candidato redige una sintesi della tesi in una delle lingue ufficiali svizzere e in inglese.
 
-Sezione 3: Tesi di dottorato
-Art. 9
+# Sezione 4: Conferimento del dottorato
 
-Soggetto della tesi
+###### Art. 14[^31] Commissione esaminatrice
 
-1 Il soggetto della tesi è tratto da una disciplina scientifica oggetto d’insegnamento o
+Fanno parte della Commissione esaminatrice designata dal vicepresidente per l’educazione:
 
-di ricerca nel PFL.
+- a. il direttore del programma o il suo supplente che la presiedono;
+- b. il direttore di tesi;
+- c. un relatore interno e due relatori esterni al PFL; il vicepresidente per l’educazione può autorizzare una deroga se la tesi verte su più di due discipline.
 
-17
-18
-19
-20
-21
-22
-23
-24
+###### Art. 15 Valutazione della tesi ed esame orale
 
-4
+<sup>1</sup> Il direttore di tesi e i relatori redigono ciascuno un rapporto in cui esprimono il proprio parere sulla tesi.
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Abrogato dal n. I dell’O della Direzione del PFL del 2 giu. 2008, con effetto dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Introdotta dal n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
+<sup>2</sup> La Commissione esaminatrice sottopone il candidato a un esame orale vertente sulla tesi e sul relativo contesto scientifico.[^32]
 
-Dottorato conferito dal PFL
+<sup>3</sup> La Commissione esaminatrice valuta la tesi di dottorato e l’esame orale con la menzione «superato» o «superato con riserva» o «non superato».
 
-414.133.2
+<sup>4</sup> La menzione «superato con riserva» significa che sono necessari importanti lavori complementari che possono riguardare tanto il contenuto quanto la forma e la cui durata non deve superare i sei mesi. Il vicepresidente per l’educazione decide se accettare le condizioni fissate dalla Commissione esaminatrice.[^33]
 
-2 Di norma deve permettere la realizzazione della tesi entro un termine di quattro anni
+###### Art. 16 Conseguimento del titolo di dottore
 
-a contare dalla data d’immatricolazione del candidato. La durata minima richiesta fino
-all’esame orale (art. 15) è di due anni.25
-Art. 1026
+<sup>1</sup> Sulla base della proposta della Commissione esaminatrice, il vicepresidente per l’educazione decide di rilasciare o di non rilasciare il diploma di dottore.[^34]
 
-Direzione della tesi
+<sup>2</sup> Il candidato che ha superato l’esame orale e la cui tesi è stata approvata è chiamato a presentare la tesi in una pubblica discussione.[^35]
 
-1 I lavori sono seguiti e diretti da un direttore di tesi. Di norma questi è un professore o
+<sup>3</sup> La pubblica discussione deve aver luogo al più tardi sei mesi dopo l’esame orale.
 
-un maître d’enseignement et de recherche (MER) del PFL. Il vicepresidente degli
-affari accademici può autorizzare deroghe.
-2 Il vicepresidente degli affari accademici può autorizzare che un lavoro di tesi sia
+<sup>4</sup> Il candidato ottiene il titolo di dottore soltanto dopo che sia stata presa la decisione di conferirgli il diploma, abbia consegnato al PFL la copia originale della tesi, nella forma richiesta e contenente le eventuali proposte della Commissione esaminatrice, e abbia avuto luogo la pubblica discussione.[^36]
 
-seguito da due direttori di tesi, di cui uno solo, facente parte del PFL, risponde nei
-confronti del candidato e della scuola delle decisioni concernenti lo svolgimento della
-tesi.
-3 Il candidato presenta ogni anno un rapporto sullo stato d’avanzamento dei lavori al
+###### Art. 17[^37] Ripetizione
 
-direttore di tesi. Quest’ultimo gli esprime il proprio parere per scritto e fa rapporto al
-direttore del programma entro il termine di un mese.
-4 Se lo stato d’avanzamento dei lavori o le conoscenze del candidato sono ritenute
+Se l’esame orale ha avuto esito negativo, il candidato può ripetere l’esame orale, rimaneggiare la tesi o presentarne una nuova entro il termine fissato dal vicepresidente per l’educazione su proposta della Commissione esaminatrice.
 
-insufficienti, il vicepresidente degli affari accademici:
-a.
+###### Art. 18[^38] Diploma
 
-comunica al candidato le condizioni da adempiere e fissa un termine;
+<sup>1</sup> Il diploma di dottore menziona il nome, la data e il luogo di nascita del diplomato, il titolo accademico conferito, il titolo della tesi e la data della pubblica discussione.[^39]
 
-b.
+<sup>2</sup> Il diploma menziona inoltre il programma dottorale del PFL seguito e superato.[^40]
 
-lo esclude dagli studi dottorali.
+<sup>3</sup> Il diploma è conferito a nome del PFL e riporta le firme del presidente, del vicepresidente per l’educazione e del direttore di tesi come pure il sigillo del PFL.
 
-5 Il direttore di tesi può chiedere al candidato di seguire determinati corsi appropriati.
+###### Art. 19[^41] Pubblicazione
 
-Art. 11
+La tesi approvata dalla Commissione esaminatrice è pubblicata integralmente. Le modalità sono disciplinate nelle direttive.
 
-Realizzazione della tesi
+###### Art. 20[^42] Tassa
 
-1 La tesi deve essere realizzata al PFL o in un istituto di ricerca nel settore dei PF.
-2 Il direttore del programma può autorizzare la realizzazione del lavoro al di fuori del
+Il candidato al dottorato ordinario è tenuto a pagare la tassa prevista nell’ordinanza del 31 maggio 1995[^43] sulle tasse nel settore dei PF.
 
-settore dei PF, a condizione che il direttore di tesi dia il proprio consenso e che il
-candidato abbia libero accesso alle installazioni necessarie.27
-Art. 1228
+# Sezione 5: Diritti di autore[^44]
 
-Divergenze e supplenza durante la realizzazione della tesi
+###### Art. 21 Diritti d’autore connessi alla tesi
 
-1 Il direttore del programma si adopera per appianare le divergenze d’opinione gravi
+<sup>1</sup> Il redattore della tesi è considerato autore ai sensi della legislazione sul diritto di autore. Fatto salvo il capoverso 2, è titolare di tutti i diritti derivanti dal diritto di autore.
 
-che potrebbero opporre il candidato al direttore di tesi. Il vicepresidente degli affari
-accademici decide nel caso in cui non possa essere raggiunto un accordo.
-2 Il direttore del programma provvede per quanto possibile a che il candidato possa
+<sup>2</sup> Per divulgare a fini non lucrativi il contenuto della tesi, il PFL ha il diritto non esclusivo di pubblicare e utilizzare interamente o parzialmente la tesi se ha sostenuto l’autore finanziando i lavori o mettendo a disposizione mezzi logistici.[^45]
 
-continuare la tesi nel caso in cui il direttore di tesi si trovi nell’incapacità di adempiere
-la propria funzione.
-25
-26
-27
-28
+###### Art. 22[^46] Altri beni immateriali
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
+Ai beni immateriali prodotti nell’ambito della tesi che non rientrano nell’articolo 21 si applicano le disposizioni dell’ordinanza del Consiglio dei PF del 9 luglio 2014[^47] concernente i beni immateriali nel settore dei PF.
 
-5
+# Sezione 6: Dottorato onorario
 
-414.133.2
-Art. 1329
+###### Art. 23[^48]
 
-Scuola universitaria
+Il titolo di dottore *«honoris causa»* è conferito conformemente all’articolo 20 capoverso 2 della legge del 4 ottobre 1991[^49] sui PF, su proposta del Collegio dei decani.
 
-Lingua della tesi
+# Sezione 7: Entrata in vigore
 
-1 Il candidato redige la tesi in una delle lingue ufficiali svizzere o in inglese, d’intesa
+###### Art. 24
 
-con il direttore di tesi.
-2 Su domanda scritta del candidato, sostenuta dal direttore di tesi, il vicepresidente
-
-degli affari accademici può autorizzare la stesura della tesi in un’altra lingua.
-3 Il candidato redige una sintesi della tesi in una delle lingue ufficiali svizzere e in
-
-inglese.
-
-Sezione 4: Conferimento del dottorato
-Art. 1430
-
-Commissione esaminatrice
-
-Fanno parte della Commissione esaminatrice designata dal vicepresidente degli affari
-accademici:
-a.
-
-il direttore del programma o il suo supplente che la presiedono;
-
-b.
-
-il direttore di tesi;
-
-c.
-
-un relatore interno e due relatori esterni al PFL; il vicepresidente degli affari
-accademici può autorizzare una deroga se la tesi verte su più di due discipline.
-
-Art. 15
-
-Valutazione della tesi ed esame orale
-
-1 Il direttore di tesi e i relatori redigono ciascuno un rapporto in cui esprimono il
-
-proprio parere sulla tesi.
-2 La Commissione esaminatrice sottopone il candidato a un esame orale vertente sulla
-
-tesi e sul relativo contesto scientifico.31
-3 La Commissione esaminatrice valuta la tesi di dottorato e l’esame orale con la
-
-menzione «superato» o «superato con riserva» o «non superato».
-4 La menzione «superato con riserva» significa che sono necessari importanti lavori
-
-complementari che possono riguardare tanto il contenuto quanto la forma e la cui
-durata non deve superare i sei mesi. Il vicepresidente degli affari accademici decide se
-accettare le condizioni fissate dalla Commissione esaminatrice.32
-
-29
-30
-31
-32
-
-6
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-
-Dottorato conferito dal PFL
-
-Art. 16
-
-414.133.2
-
-Conseguimento del titolo di dottore
-
-1 Sulla base della proposta della Commissione esaminatrice, il vicepresidente degli
-
-affari accademici decide di rilasciare o di non rilasciare il diploma di dottore.33
-2 Il candidato che ha superato l’esame orale e la cui tesi è stata approvata è chiamato a
-presentare la tesi in una pubblica discussione.34
-3 La pubblica discussione deve aver luogo al più tardi sei mesi dopo l’esame orale.
-4 Il candidato ottiene il titolo di dottore soltanto dopo che sia stata presa la decisione di
-
-conferirgli il diploma, abbia consegnato al PFL la copia originale della tesi, nella
-forma richiesta e contenente le eventuali proposte della Commissione esaminatrice, e
-abbia avuto luogo la pubblica discussione.35
-Art. 1736
-
-Ripetizione
-
-Se l’esame orale ha avuto esito negativo, il candidato può ripetere l’esame orale,
-rimaneggiare la tesi o presentarne una nuova entro il termine fissato dal vicepresidente degli affari accademici su proposta della Commissione esaminatrice.
-Art. 1837
-
-Diploma
-
-1 Il diploma di dottore menziona il nome, la data e il luogo di nascita del diplomato, il
-
-titolo accademico conferito, il titolo della tesi e la data della pubblica discussione.38
-2 Il diploma menziona inoltre il programma dottorale del PFL seguito e superato.39
-3 Il diploma è conferito a nome del PFL e riporta le firme del presidente, del vice-
-
-presidente degli affari accademici e del direttore di tesi come pure il sigillo del PFL.
-Art. 1940
-
-Pubblicazione
-
-La tesi approvata dalla Commissione esaminatrice è pubblicata integralmente. Le
-modalità sono disciplinate nelle direttive.
-
-33
-34
-35
-36
-37
-38
-39
-40
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° apr. 2002 (RU 2002 2541).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° apr. 2002 (RU 2002 2541).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° apr. 2002 (RU 2002 2541).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-
-7
-
-414.133.2
-Art. 20
-
-Scuola universitaria
-
-Tassa
-
-Il candidato al dottorato ordinario è tenuto a pagare la tassa prevista nell’ordinanza del
-31 maggio 1995 41 sulle tasse nel settore dei PF. La tassa della procedura d’ammissione è inclusa in tale ammontare.
-
-Sezione 5: Diritti di autore42
-Art. 21
-
-Diritti d’autore connessi alla tesi
-
-1 Il redattore della tesi è considerato autore ai sensi della legislazione sul diritto di
-
-autore. Fatto salvo il capoverso 2, è titolare di tutti i diritti derivanti dal diritto di
-autore.
-2 Per divulgare a fini non lucrativi il contenuto della tesi, il PFL ha il diritto non
-
-esclusivo di pubblicare e utilizzare interamente o parzialmente la tesi se ha sostenuto
-l’autore finanziando i lavori o mettendo a disposizione mezzi logistici.43
-Art. 2244
-
-Altri beni immateriali
-
-Ai beni immateriali prodotti nell’ambito della tesi che non rientrano nell’articolo 21 si
-applicano le disposizioni dell’ordinanza del 24 marzo 200445 sui beni immateriali e le
-partecipazioni nel settore dei PF.
-
-Sezione 6: Dottorato onorario
-Art. 2346
-Il titolo di dottore «honoris causa» è conferito conformemente all’articolo 20 capoverso 2 della legge del 4 ottobre 199147 sui PF, su proposta del Collegio dei decani.
-
-Sezione 7: Entrata in vigore
-Art. 24
 La presente ordinanza entra in vigore il 1° febbraio 1998.
-41
-42
-43
-44
-45
-46
-47
 
-8
+# Disposizioni transitorie della modifica del 26 settembre 2005[^50]
 
-RS 414.131.7
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal
-1° nov. 2005 (RU 2005 4907). Vedi anche le disp. trans. alla fine della presente O.
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-RS 414.172
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3733).
-RS 414.110
+<sup>1</sup> Le scadenze fissate nel diritto previgente sono applicabili ai candidati immatricolati prima del 1° novembre 2005 nella misura in cui sono loro favorevoli.
 
-Dottorato conferito dal PFL
+<sup>2</sup> L’articolo 21 capoverso 2 è applicabile ai candidati ammessi al dottorato dopo il 1° novembre 2005.
 
-414.133.2
+# Disposizioni transitorie della modifica del 2 giugno 2008[^51]
 
-Disposizioni transitorie della modifica del 26 settembre 200548
-1 Le scadenze fissate nel diritto previgente sono applicabili ai candidati immatricolati
+L’articolo 6 non si applica ai candidati al dottorato immatricolati prima dell’entrata in vigore della modifica del 2 giugno 2008.
 
-prima del 1° novembre 2005 nella misura in cui sono loro favorevoli.
-2 L’articolo 21 capoverso 2 è applicabile ai candidati ammessi al dottorato dopo il
-
-1° novembre 2005.
-
-Disposizioni transitorie della modifica del 2 giugno 200849
-L’articolo 6 non si applica ai candidati al dottorato immatricolati prima dell’entrata in
-vigore della modifica del 2 giugno 2008.
-
-48
-49
-
-RU 2005 4907
-RU 2008 3733
-
-9
-
-414.133.2
-
-10
-
-Scuola universitaria
+[^1]: Introdotto dal n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^2]: RS 414.110.37
+[^3]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^4]: Nuova espr. giusta il n. I dell’O della Direzione del PFL del 31 lug. 2019, in vigore dal 1° set. 2019 (RU 2019 2485). Di detta mod. é tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^6]: Introdotto dal n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^7]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^8]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^9]: Introdotto dal n. I dell’O della Direzione del PFL del 26 set. 2005 (RU 2005 4907). Abrogato dal n. I dell’O della Direzione del PFL del 2 giu. 2008, con effetto dal 1° set. 2008 (RU 2008 3733).
+[^10]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^11]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^12]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^13]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^14]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^15]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^16]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^17]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733). Vedi anche le disp. transitorie di detta mod. alla fine del presente testo.
+[^18]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^19]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^20]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^21]: Abrogato dal n. I dell’O della Direzione del PFL del 2 giu. 2008, con effetto dal 1° set. 2008 (RU 2008 3733).
+[^22]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^23]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^24]: Introdotta dal n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^25]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^26]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^27]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^28]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^29]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^30]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^31]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^32]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^33]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^34]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° apr. 2002 (RU 2002 2541).
+[^35]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^36]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^37]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° apr. 2002 (RU 2002 2541).
+[^38]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° apr. 2002 (RU 2002 2541).
+[^39]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^40]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^41]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^42]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 31 lug. 2019, in vigore dal 1° set. 2019 (RU 2019 2485).
+[^43]: RS 414.131.7
+[^44]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907).
+[^45]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 26 set. 2005, in vigore dal 1° nov. 2005 (RU 2005 4907). Vedi anche le disp. trans. alla fine della presente O.
+[^46]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 31 lug. 2019, in vigore dal 1° set. 2019 (RU 2019 2485).
+[^47]: RS 414.172
+[^48]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3733).
+[^49]: RS 414.110
+[^50]: RU 2005 4907
+[^51]: RU 2008 3733
