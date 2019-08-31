@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.030"
 title: "Verordnung über weiter gehende Tagesstrukturen"
 lang: "rm"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/52564/rm"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/52566/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9880"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart ulteriuras structuras dal di (ordinaziun
 davart structuras dal di)
-dals 19-03-2013 (versiun dals 01-08-2013)
+dals 19-03-2013 (versiun dals 01-09-2019)
 
 sa basond sin l'art. 97 da la lescha davart las scolas popularas dal chantun Grischun
 (lescha da scola)1) e sin l'art. 10 da la lescha davart la promoziun da la tgira d'uffants
@@ -121,15 +121,41 @@ Art. 7
 L'obligaziun da purschida en cas da basegn vala:
 a)
 durant las emnas da scola;
-b)
-da glindesdi fin venderdi cun excepziun dals firads;
+
 2
 
 421.030
+b)
 c)
 
+da glindesdi fin venderdi cun excepziun dals firads;
 da las 07.30 fin a las 18.00.
 
+Art. 7a *
+3. purschida d'assistenza en blocs
+1
+Las instituziuns ch'èn responsablas per la scola pon concepir las purschidas
+d'assistenza er en furma da blocs. Per quai ston dentant esser ademplidas las
+suandantas premissas:
+a)
+las instituziuns ch'èn responsablas per la scola han almain 500 scolaras e
+scolars u almain 12 000 unitads d'assistenza per onn da scola; decisivas èn en
+quest connex mintgamai las cifras da l'onn precedent;
+b)
+in bloc dura a partir dal cumenzament u il pli tard a partir da la fin da la tgira
+da mezdi fin almain a las 17.00;
+c)
+durant il bloc exista in basegn nuninterrut areguard il temp dad 8 scolaras e
+scolars per unitad d'assistenza;
+d)
+unitads d'assistenza che na vegnan betg duvradas vegnan bunifitgadas a las
+persunas responsablas per l'educaziun ed al chantun; la bunificaziun po er
+vegnir fatga en moda pauschala;
+e)
+en cas d'ina bunificaziun pauschala vegn la procentuala eruida periodicamain
+durant almain in'emna da scola.
+2
+Davart excepziuns da l'alinea 1 litera a decida l'uffizi.
 Art. 8
 Cumpetenza da las instituziuns ch'èn responsablas per la scola
 1
@@ -146,8 +172,8 @@ L'uffizi exequescha questa ordinaziun.
 2
 En il rom da la surveglianza controllescha el periodicamain en spezial, sche:
 a)
-las premissas da la renconuschientscha per las purschidas d'assistenza èn
-avant maun;
+las premissas da la renconuschientscha per las purschidas d'assistenza èn avant
+maun;
 b)
 il basegn è vegnì eruì correctamain;
 c)
@@ -159,7 +185,12 @@ Renconuschientscha da las purschidas d'assistenza
 1. cumpetenza, premissas e durada
 1
 L'uffizi decida davart la renconuschientscha.
+
+3
+
+421.030
 2
+
 La renconuschientscha da las purschidas d'assistenza vegn concedida, sche las
 premissas tenor l'artitgel 9 alinea 1 literas a, d ed f da la lescha davart la promoziun
 da la tgira d'uffants cumplementara a la famiglia en il chantun Grischun dals 18 da
@@ -188,16 +219,11 @@ concept da tgira e da gestiun;
 d)
 plan da plazzas e qualificaziun da las collavuraturas e dals collavuraturs
 resguardond las prescripziuns dal dretg davart la protecziun da datas;
-3
-
-421.030
 e)
-f)
-
 indicaziuns davart il dumber, davart la grondezza e davart l'equipament da las
 localitads;
+f)
 reglament da tariffas.
-
 Art. 12
 Approvaziun da las tariffas
 1
@@ -213,8 +239,8 @@ b)
 las purschidas d'assistenza respectivas ed ils temps d'assistenza respectivs èn
 vegnids publitgads uffizialmain il pli tard 2 mais avant il cumenzament da
 l'onn da scola; e
-c)
-ellas èn effectivamain vegnidas duvradas.
+c) * ellas èn effectivamain vegnidas duvradas respectivamain èn vegnidas fixadas
+ordavant en moda pauschala da l'instituziun responsabla per la scola.
 2
 Per mintga unitad d'assistenza cumenzada paja il chantun las suandantas
 pauschalas a las instituziuns ch'èn responsablas per la scola:
@@ -223,7 +249,12 @@ a)
 suentermezdi;
 b)
 3 francs per la tgira da mezdi.
+
+4
+
+421.030
 3
+
 Las instituziuns ch'èn responsablas per la scola ston far – tenor las prescripziuns
 dal departament – fin il pli tard ils 31 da fanadur in rendaquint per onn da scola, che
 cuntegna la cumprova almain dal dumber d'unitads d'assistenza per purschida
@@ -250,44 +281,63 @@ Art. 15
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. d'avust 2013.
-4
+
+5
 
 421.030
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 19-03-2013
+20-08-2019
+20-08-2019
+
+6
 
 Entrada en vigur
 01-08-2013
+01-09-2019
+01-09-2019
 
 Element
 relasch
+Art. 7a
+Art. 13 al. 1, c)
 
 Modificaziun
 emprima versiun
+integraziun
+midada
 
 Publicaziun en la CUL
--
-
-5
+2019-017
+2019-017
 
 421.030
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-
-6
+Art. 7a
+Art. 13 al. 1, c)
 
 Conclus
 19-03-2013
+20-08-2019
+20-08-2019
 
 Entrada en vigur
 01-08-2013
+01-09-2019
+01-09-2019
 
 Modificaziun
 emprima versiun
+integraziun
+midada
 
 Publicaziun en la CUL
--
+2019-017
+2019-017
+
+7

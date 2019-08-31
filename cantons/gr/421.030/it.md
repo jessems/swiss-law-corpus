@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.030"
 title: "Verordnung über weiter gehende Tagesstrukturen"
 lang: "it"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/52564/it"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/52566/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9880"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinanza sulle ulteriori strutture diurne (Ordinanza sulle
 strutture diurne)
-del 19 marzo 2013 (stato 1 agosto 2013)
+del 19 marzo 2013 (stato 1 settembre 2019)
 
 emanata dal Governo il 19 marzo 2013
-visto l'art. 97 della legge per le scuole popolari del Cantone dei Grigioni (legge scolastica)1) e l'art. 10 della legge sulla promozione dell'assistenza ai bambini complementare alla famiglia nel Cantone dei Grigioni (legge sull'assistenza ai bambini) 2)
+visto l'art. 97 della legge per le scuole popolari del Cantone dei Grigioni (legge sco lastica)1) e l'art. 10 della legge sulla promozione dell'assistenza ai bambini complementare alla famiglia nel Cantone dei Grigioni (legge sull'assistenza ai bambini) 2)
 Art. 1
 Campo d'applicazione
 1
@@ -115,6 +115,23 @@ dalle ore 07.30 alle ore 18.00.
 2
 
 421.030
+Art. 7a *
+3. Offerte di assistenza in blocchi
+1
+Gli enti scolastici hanno anche la possibilità di proporre le offerte di assistenza in
+blocchi. A tale scopo devono essere soddisfatti i seguenti requisiti:
+a)
+gli enti scolastici contano almeno 500 allievi o almeno 12 000 unità di assistenza per anno scolastico; sono determinanti le cifre dell'anno precedente;
+b)
+un blocco dura dall'inizio o al più tardi dalla fine dell'assistenza sul mezzogiorno fino ad almeno alle ore 17.00;
+c)
+durante il blocco e per tutta la sua durata è dato un bisogno da parte di otto allievi per unità di assistenza;
+d)
+unità di assistenza non sfruttate vengono accreditate ai titolari dell'autorità parentale e al Cantone; l'accredito può anche avvenire sotto forma di forfetaria;
+e)
+in caso di accredito sotto forma di forfetaria si procede a un rilevamento periodico della percentuale sull'arco di almeno una settimana di scuola.
+2
+L'Ufficio decide in merito a deroghe al capoverso 1 lettera a.
 Art. 8
 Competenza degli enti scolastici
 1
@@ -145,6 +162,10 @@ Il riconoscimento di offerte di assistenza viene concesso se sono soddisfatte le
 3
 Il riconoscimento viene rilasciato ogni volta per la durata di al massimo quattro
 anni.
+
+3
+
+421.030
 Art. 11
 2. Procedura
 1
@@ -168,10 +189,6 @@ e)
 indicazioni relative al numero, alla grandezza e alla dotazione dei locali;
 f)
 regolamento tariffario.
-
-3
-
-421.030
 Art. 12
 Approvazione delle tariffe
 1
@@ -185,8 +202,8 @@ a)
 le offerte di assistenza in questione sono state previamente riconosciute;
 b)
 le offerte di assistenza in questione e i corrispondenti orari sono stati pubblicati ufficialmente almeno due mesi prima dell'inizio dell'anno scolastico e
-c)
-vengono effettivamente utilizzate.
+c) * sono state effettivamente utilizzate o previamente stabilite in modo forfetario
+dall'ente scolastico.
 2
 Il Cantone versa agli enti scolastici le seguenti forfetarie per unità di assistenza iniziata:
 a)
@@ -205,53 +222,75 @@ Contributi dei titolari dell'autorità parentale
 1
 Gli enti scolastici sono autorizzati a riscuotere contribuiti dai titolari dell'autorità
 parentale per finanziare le ulteriori strutture diurne.
+4
+
+421.030
 2
+
 I contributi vanno proporzionalmente ridotti se i contributi cantonali superano i costi residui a carico degli enti scolastici.
 3
-Gli enti scolastici possono fissare le tariffe secondo la capacità economica dei tito lari dell'autorità parentale.
+Gli enti scolastici possono fissare le tariffe secondo la capacità economica dei titolari dell'autorità parentale.
 Art. 15
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° agosto 2013.
 
-4
+5
 
 421.030
 
 Tabella modifiche - Secondo decisione
 Decisione
 19.03.2013
+20.08.2019
+20.08.2019
+
+6
 
 Entrata in vigore
 01.08.2013
+01.09.2019
+01.09.2019
 
 Elemento
 atto normativo
+Art. 7a
+Art. 13 cpv. 1, c)
 
 Cambiamento
 prima versione
+introduzione
+modifica
 
 Rimando AGS
--
-
-5
+2019-017
+2019-017
 
 421.030
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-
-6
+Art. 7a
+Art. 13 cpv. 1, c)
 
 Decisione
 19.03.2013
+20.08.2019
+20.08.2019
 
 Entrata in vigore
 01.08.2013
+01.09.2019
+01.09.2019
 
 Cambiamento
 prima versione
+introduzione
+modifica
 
 Rimando AGS
--
+2019-017
+2019-017
+
+7
