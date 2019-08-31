@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.313"
 title: "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/103227/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/103228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19925"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen der Zentralschweizer BVGund Stiftungsaufsicht (ZBSA) betreffend die Aufsicht über
 die Stiftungen
-Vom 16. September 2005 (Stand 1. Januar 2006)
+Vom 16. September 2005 (Stand 1. September 2019)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht
 (ZBSA),
@@ -32,24 +32,28 @@ privaten Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), d
 oder Zug angehören.
 2
 Sie sind nicht anwendbar auf Familienstiftungen und kirchliche Stiftungen
-(Art. 87 ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gelten die Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge vom 16. September 2005.
-§ 2
-Aufsichtsbehörde
-1
-Die Aufsicht über die Stiftungen im Sinne von Art. 84 Abs. 1 ZGB wird
-von der Geschäftsstelle des Konkordats über die Zentralschweizer BVGund Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet)
-ausgeübt.
+(Art. 87 ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, und für Einrichtungen, die nach
+ihrem Zweck der beruflichen Vorsorge dienen, gelten die Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge vom 16. September 20053). *
+
 1)
 2)
+3)
 
 SR 210
 BGS 212.31
+BGS 212.315
 
 GS 28, 505
 
 1
 
 212.313
+§ 2
+Aufsichtsbehörde
+1
+Die Aufsicht über die Stiftungen im Sinne von Art. 84 Abs. 1 ZGB wird
+von der Geschäftsstelle des Konkordats über die Zentralschweizer BVGund Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet)
+ausgeübt.
 § 3
 Aufsichtsübernahme
 1
@@ -60,8 +64,8 @@ Das Handelsregisteramt macht der von ihm als zuständig erachteten Aufsichtsbeh�
 der Stiftungsurkunde und allfälliger Reglemente Mitteilung. Nach Vorliegen
 der Verfügung der Aufsichtsbehörde betreffend die Übernahme der Stiftungsaufsicht wird die Aufsichtsbehörde im Handelsregister eingetragen.
 3
-Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt das Handelsregisteramt Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die
-Aufsichtsübernahme ab, unterbreitet das Handelsregisteramt die Angelegenheit der zuständigen kantonalen Instanz zum Entscheid.
+Erachtet sich die ZBSA für unzuständig, überweist sie die Unterlagen an
+die ihrer Ansicht nach zuständige Aufsichtsbehörde. *
 
 2. Aufgaben der Aufsichtsbehörde
 § 4
@@ -74,14 +78,13 @@ Beim Vollzug der Gesetzgebung ist sie für alle Massnahmen und Entscheide
 zuständig, die nicht ausdrücklich einer anderen Instanz vorbehalten werden.
 2
 Gemäss Art. 2 Abs. 3 des Konkordats nimmt die ZBSA für die Konkordatskantone, die ihr die Aufsicht über die Stiftungen übertragen haben, bezüglich der kantonalen und kommunalen Stiftungen auch die Aufgaben der
-Änderungsbehörde im Sinne von Art. 85 und 86 ZGB wahr.
+Änderungsbehörde im Sinne von Art. 85, 86 und 86a ZGB wahr. *
 3
 Bei der Ausübung der Aufsicht respektiert die Aufsichtsbehörde die
 Selbstständigkeit der Stiftungen und die Eigenverantwortung deren Organe.
 Sie trifft die erforderlichen Anordnungen, wenn die Organe nicht im Rahmen pflichtgemässen Ermessens handeln.
 4
 Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungen und Richtlinien erlassen.
-
 2
 
 212.313
@@ -96,7 +99,7 @@ c) die Anlage des Stiftungsvermögens nach den Grundsätzen einer soliden Kapita
 Rendite, des Risikoausgleichs und der Liquidität;
 d) die Übereinstimmung der vom Stiftungsrat erlassenen Reglemente mit
 der Stiftungsurkunde;
-e) die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu bezeichnen (Art. 83a Abs. 4 ZGB).
+e) * die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu bezeichnen (Art. 83b Abs. 2 ZGB).
 § 6
 Aufsichtsmittel
 1
@@ -104,16 +107,16 @@ Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderl
 Aufsichtsmittel zur Verfügung:
 a) Die Erteilung von verbindlichen Weisungen an die Stiftungsorgane;
 b) die Ermahnung, die Verwarnung und die Abberufung von Organen;
-c) die Einsetzung einer kommissarischen Verwaltung;
+c) * die Einsetzung eines Sachwalters oder einer Sachwalterin;
 d) die Einsetzung einer ausserordentlichen Revisionsstelle;
 e) die Aufhebung und Änderung von Entscheiden der Organe;
 f)
 die Anordnung von Expertisen;
 g) die Ersatzvornahme;
 h) die Strafandrohung wegen Ungehorsams gemäss Art. 292 StGB;
-i)
-die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz
-der Stiftung.
+i) * die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz
+der Stiftung;
+k) * die Ernennung des fehlenden Organs.
 2
 Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit
 vom Stiftungsrat Auskunft und die Herausgabe sachdienlicher Unterlagen
@@ -127,7 +130,7 @@ verlangen.
 Berichterstattung und Rechnungsablage
 1
 Jede Stiftung hat der Aufsichtsbehörde unaufgefordert alljährlich spätestens sechs Monate nach Abschluss des Rechnungsjahres folgende rechtskonform und original unterzeichnete Dokumente zur Prüfung und Kenntnisnahme einzureichen:
-a) Die Jahresrechnung (Bilanz und Betriebsrechnung);
+a) * Die Jahresrechnung (Bilanz, Betriebsrechnung und Anhang);
 b) den Bericht der Revisionsstelle;
 c) den Bericht über die Tätigkeit der Stiftung;
 d) das Genehmigungsprotokoll des Stiftungsrates.
@@ -141,7 +144,7 @@ Mitteilungspflicht
 Über neu erlassene oder geänderte Statuten und Reglemente sowie die
 Wahl von Mitgliedern der Organe ist die Aufsichtsbehörde sofort zu informieren.
 
-4. Änderung und Umwandlung der Stiftung
+4. Änderung, Umwandlung und Aufhebung der Stiftung *
 § 9
 Zuständige Behörde
 1
@@ -161,8 +164,7 @@ anderen Änderungen verfügen die kommunalen Aufsichtsbehörden.
 § 10
 Entscheide
 1
-Gesuche betreffend die Änderung oder die Umwandlung einer Stiftung
-sind der ZBSA zum Entscheid zu unterbreiten. Ihre Verfügung hat konstitutive Wirkung.
+Gesuche betreffend die Änderung, die Umwandlung oder die Aufhebung einer Stiftung sind der ZBSA zum Entscheid zu unterbreiten. Ihre Verfügung hat konstitutive Wirkung. *
 2
 Handelt es sich um eine Stiftung unter kommunaler Aufsicht mit Sitz in einem Konkordatskanton, welcher der ZBSA die Aufsicht über die kantonalen
 Stiftungen übertragen hat, nimmt die zuständige kommunale Behörde als
@@ -175,9 +177,9 @@ Entscheide der Aufsichtsbehörde
 1
 Das Verfahren für den Erlass, die Abänderung oder die Aufhebung von
 Verfügungen und Entscheiden der ZBSA sowie das Rechtsmittelverfahren
-richten sich nach den Vorschriften des Standortkantons.
+richten sich nach den Vorschriften des Standortkantons Luzern. *
 2
-Rechtsmittelinstanz ist das Obergericht des Kantons Luzern.
+Rechtsmittelinstanz ist das Kantonsgericht des Kantons Luzern. *
 
 6. Gebühren
 § 12
@@ -191,7 +193,7 @@ b) Gebühren für Verfügungen und Dienstleistungen.
 3
 Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens der
 Stiftung und die Gebühren für Verfügungen und Dienstleistungen werden
-nach effektivem Aufwand bemessen und den Stiftungen in Rechnung gestellt.
+nach effektivem Aufwand bemessen und den Stiftungen oder den Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. *
 § 13
 Jährliche Aufsichtsgebühr
 1
@@ -220,18 +222,103 @@ Diese Ausführungsbestimmungen über die Stiftungsaufsicht treten am
 Änderungstabelle - Nach Beschluss
 Beschluss
 16.09.2005
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
 
 Inkrafttreten
 01.01.2006
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+03.06.2019
+
+01.09.2019
+
+03.06.2019
+03.06.2019
+
+01.09.2019
+01.09.2019
+
+03.06.2019
+
+01.09.2019
+
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
 
 Element
 Erlass
+§ 1 Abs. 2
+§ 3 Abs. 3
+§ 4 Abs. 2
+§ 5 Abs. 1,
+e)
+§ 6 Abs. 1,
+c)
+§ 6 Abs. 1, i)
+§ 6 Abs. 1,
+k)
+§ 7 Abs. 1,
+a)
+Titel 4.
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 28, 505
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+
+geändert
+
+GS 2019/049
+
+geändert
+eingefügt
+
+GS 2019/049
+GS 2019/049
+
+geändert
+
+GS 2019/049
+
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
 
 7
 
@@ -240,17 +327,82 @@ GS 28, 505
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 2
+§ 3 Abs. 3
+§ 4 Abs. 2
+§ 5 Abs. 1, e)
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, i)
+§ 6 Abs. 1, k)
+§ 7 Abs. 1, a)
+Titel 4.
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 3
 
 8
 
 Beschluss
 16.09.2005
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
 
 Inkrafttreten
 01.01.2006
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 28, 505
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
+GS 2019/049
