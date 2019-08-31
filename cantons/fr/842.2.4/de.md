@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.2.4"
 title: "Gesetz zur Aufhebung des Gesetzes betreffend Errichtung einer Schülerunfallversicherung"
 lang: "de"
-version: "2006-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.2.4/versions/5605/show_as_json"
+version: "2019-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.2.4/versions/6090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4896"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz zur Aufhebung des Gesetzes betreffend Errichtung einer Schülerunfallversicherung
 
-vom 12.05.2006 (Fassung in Kraft getreten am 01.09.2006)
+vom 12.05.2006 (Fassung in Kraft getreten am 01.09.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -33,7 +33,9 @@ beschliesst:
 
 ###### Art. 3 Übergangsrecht – Übertragung und Verwendung des Vermögens
 
-<sup>1</sup> Das Vermögen der Schülerunfallversicherung wird in einen Fonds übertragen, der von der für die Finanzen zuständigen Direktion[^1] verwaltet und für die Deckung der garantierten zukünftigen Leistungen und der Verwaltungskosten verwendet wird. Der Staatsrat kann jedoch in den Grenzen der verfügbaren Mittel des Fonds nach Aufhebung der Schülerunfallversicherung Familien von verunfallten Kindern Beiträge auszahlen, wenn eine solche Hilfe nach den Umständen gerechtfertigt ist, insbesondere in Härtefällen. Der Staatsrat erlässt ein Ausführungsreglement.
+<sup>1</sup> Das Vermögen der Schülerunfallversicherung wird in einen Fonds übertragen, der von der für die Finanzen zuständigen Direktion[^1] verwaltet und für die Deckung der garantierten zukünftigen Leistungen und der Verwaltungskosten verwendet wird.
+
+<sup>1a</sup> Subsidiär und im Rahmen der verfügbaren Mittel kann der Fonds dazu verwendet werden, in Härtefällen Familien von Kindern, die verunfallen oder ein anderes, schwerwiegendes gesundheitliches Problem haben, Beiträge zu gewähren. Der Staatsrat legt die Voraussetzungen und das Verfahren für die Gewährung der Beiträge fest.
 
 <sup>2</sup> Der Fonds wird grundsätzlich aufgelöst, wenn alle Schadenfälle erledigt sind und keine flüssigen Mittel mehr vorhanden sind.
 
@@ -48,11 +50,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.05.2006 | Erlass | Grunderlass | 01.09.2006 | 2006_040 |
+| 06.02.2019 | Art. 3 Abs. 1 | geändert | 01.09.2019 | 2019_009 |
+| 06.02.2019 | Art. 3 Abs. 1a | eingefügt | 01.09.2019 | 2019_009 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.05.2006 | 01.09.2006 | 2006_040 |
+| Art. 3 Abs. 1 | geändert | 06.02.2019 | 01.09.2019 | 2019_009 |
+| Art. 3 Abs. 1a | eingefügt | 06.02.2019 | 01.09.2019 | 2019_009 |
 
 [^1]: Heute: Finanzdirektion.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.2.4"
 title: "Gesetz zur Aufhebung des Gesetzes betreffend Errichtung einer Schülerunfallversicherung"
 lang: "fr"
-version: "2006-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.2.4/versions/5605/show_as_json"
+version: "2019-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.2.4/versions/6090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4896"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi abrogeant la loi créant une assurance scolaire contre les accidents
 
-du 12.05.2006 (version entrée en vigueur le 01.09.2006)
+du 12.05.2006 (version entrée en vigueur le 01.09.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -33,7 +33,9 @@ Décrète:
 
 ###### Art. 3 Droit transitoire – Transfert et affectation de la fortune
 
-<sup>1</sup> La fortune de l'assurance scolaire contre les accidents est transférée dans un fonds géré par la Direction chargée des finances[^1] et affecté à la couverture des prestations futures garanties et des frais administratifs. Toutefois, le Conseil d'Etat peut, dans les limites des disponibilités du fonds, verser des participations aux familles d'enfants accidentés, après l'abrogation de l'assurance scolaire contre les accidents, si les conditions le justifient, notamment pour les cas de rigueur. Le Conseil d'Etat édicte un règlement d'exécution.
+<sup>1</sup> La fortune de l'assurance scolaire contre les accidents est transférée dans un fonds géré par la Direction chargée des finances[^1] et affecté à la couverture des prestations futures garanties et des frais administratifs.
+
+<sup>1a</sup> Le fonds peut, à titre subsidiaire et dans les limites de ses disponibilités, être utilisé pour l'octroi de contributions aux familles d'enfants victimes d'un accident ou d'un autre problème de santé grave, et qui sont placées de ce fait dans une situation de rigueur. Le Conseil d'Etat précise les conditions d'octroi et règle la procédure.
 
 <sup>2</sup> Le fonds sera en principe dissous lorsque tous les sinistres auront été liquidés et s'il n'y a plus de liquidités.
 
@@ -48,11 +50,15 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.05.2006 | Acte | acte de base | 01.09.2006 | 2006_040 |
+| 06.02.2019 | Art. 3 al. 1 | modifié | 01.09.2019 | 2019_009 |
+| 06.02.2019 | Art. 3 al. 1a | introduit | 01.09.2019 | 2019_009 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.05.2006 | 01.09.2006 | 2006_040 |
+| Art. 3 al. 1 | modifié | 06.02.2019 | 01.09.2019 | 2019_009 |
+| Art. 3 al. 1a | introduit | 06.02.2019 | 01.09.2019 | 2019_009 |
 
 [^1]: Actuellement: Direction des finances.
