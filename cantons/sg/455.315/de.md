@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "455.315"
 title: "Verordnung über den Sport-Toto-Fonds"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/2512/show_as_json"
+version: "2019-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/2788/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16836"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sport-Toto-Fonds
 
-vom 08.04.2008 (Stand 01.01.2019)
+vom 08.04.2008 (Stand 01.09.2019)
 
 Die Regierung des Kantons St.Gallen
 
@@ -65,7 +65,7 @@ als Verordnung:[^2]
 - a) hoch riskante Sportarten;
 - b) Anlagen, die auf eine vorwiegend kommerzielle Nutzung ausgerichtet sind;
 - c) die Ausrüstung für den Sportunterricht an Schulen;
-- d)\* Veranstaltungen, die Jugend+Sport unterstützt. Vorbehalten sind kantonale Kurse;
+- d)\* Veranstaltungen, die Jugend+Sport unterstützt. Vorbehalten sind kantonale Kurse sowie von der Sport-Toto-Kommission bewilligte Projekte und Programme;
 - d<sup>bis</sup>)\* Geldleistungen und Löhne;
 - e) vorwiegend gesellschaftliche Anlässe;
 - f) Investitionen und Auslagen zur Erfüllung öffentlicher Aufgaben.
@@ -153,6 +153,7 @@ nGS 43–152
 | Art. 3, Abs. 2, c<sup>bis</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 3, Abs. 2, c<sup>ter</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 4, Abs. 1, d) | geändert | 2014-018 | 05.11.2013 | 01.01.2014 |
+| Art. 4, Abs. 1, d) | geändert | 2019-059 | 03.09.2019 | 01.09.2019 |
 | Art. 4, Abs. 1, d<sup>bis</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -165,6 +166,7 @@ nGS 43–152
 | 05.11.2013 | 01.01.2014 | Art. 4, Abs. 1, d) | geändert | 2014-018 |
 | 05.11.2013 | 01.01.2014 | Art. 4, Abs. 1, d<sup>bis</sup>) | eingefügt | 2014-018 |
 | 16.10.2018 | 01.01.2019 | Art. 1, Abs. 1, b) | geändert | 2019-012 |
+| 03.09.2019 | 01.09.2019 | Art. 4, Abs. 1, d) | geändert | 2019-059 |
 
 [^1]: sGS 455.31.
 [^2]: In Vollzug ab 1. Januar 2009.
