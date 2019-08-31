@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "270.11.5"
 title: "TARIF des frais judiciaires civils"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/105532/fr"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/215453/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2015 jusqu'au 31.08.2019 (Actuelle)
-Document généré le : 19.07.2019
+Entrée en vigueur dès le 01.09.2019 jusqu'au 30.04.2022 (Actuelle)
+Document généré le : 29.04.2022
 
 TARIF
 des frais judiciaires civils
@@ -20,21 +20,19 @@ des frais judiciaires civils
 
 du 28 septembre 2010
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
-vu l'article 96 du Code de procédure civile suisse[A]
-vu l'article 37 alinéa 1 du code de droit privé judiciaire vaudois[B]
-vu l'article 12 de la loi sur la juridiction en matière de bail[C]
-
+vu l'article 96 du Code de procédure civile suisse [A]
+vu l'article 37 alinéa 1 du code de droit privé judiciaire vaudois [B]
+vu l'article 12 de la loi sur la juridiction en matière de bail [C]
 arrête
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[B] Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
-
-[C] Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
+[B] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[C] Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
 
 Partie I
 Art. 1
 
 Dispositions générales
-Objet
+Objet 5
 
 1 Le présent tarif fixe les frais judiciaires dus pour l'administration de la justice civile et les émoluments
 
@@ -42,7 +40,7 @@ de chancellerie.
 
 2 Sont réservées les dispositions de droit fédéral et cantonal en matière de poursuite pour dettes et
 
-faillite et de registre du commerce.
+faillite, de registre du commerce et de registre foncier.
 
 Art. 2
 
@@ -58,15 +56,19 @@ d'administration des preuves, les frais de traduction et les frais de représent
 non comprises dans les frais judiciaires, qui sont requises à l'occasion ou en dehors d'une procédure.
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
+5
+
+Modifié par le règlement du 25.06.2019 entré en vigueur le 01.09.2019
+
+1
+
 Art. 3
 
 Perception
 
 1 Les autorités judiciaires prélèvent des frais judiciaires dans toutes les procédures dont la gratuité
 
-n'est pas prévue par la loi (art. 113, 114 et 119 al. 6 CPC[A] ; art. 37 al. 3 CDPJ [B] ; art. 12 LJB [C] ).
-
-1
+n'est pas prévue par la loi (art. 113, 114 et 119 al. 6 CPC[A] ; art. 37 al. 3 CDPJ[B] ; art. 12 LJB [C] ).
 
 2 La justice de paix est dispensée du paiement des frais judiciaires, de même que l'administration
 
@@ -78,9 +80,8 @@ lorsqu'elle intervient dans les cas prévus à l'article 17 alinéa 1 CDPJ.
 procédures gratuites.
 
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[B] Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
-
-[C] Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
+[B] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[C] Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
 
 Art. 4
 
@@ -96,7 +97,7 @@ nature, de l'ampleur et de la difficulté de la cause. Il est arrondi au franc i
 
 décision de suppression de celle-ci.
 
-5 Lorque plusieurs causes de réduction de l'émolument peuvent être appliquées, elles sont prises en
+5 Lorsque plusieurs causes de réduction de l'émolument peuvent être appliquées, elles sont prises en
 
 compte selon l'ordre dans lequel elles interviennent au procès.
 
@@ -126,14 +127,14 @@ son domicile ou son siège en Suisse ni n'est un citoyen suisse domicilié à l'
 forfaitaires de conciliation et de décision sont doublés.
 3 L'émolument peut être réduit si des motifs d'équité l'exigent.
 
+2
+
 Art. 7
 
 Règle générale supplétive
 
 1 Pour les causes ou opérations non prévues par le présent tarif, le juge applique celui-ci par analogie.
 2 Il motive brièvement sa décision.
-
-2
 
 Art. 8
 
@@ -196,6 +197,8 @@ Décision sur les frais
 
 (art. 104 à 112).
 
+3
+
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Art. 13
@@ -206,8 +209,6 @@ Liste de frais
 
 avances, des émoluments et des frais, avec référence aux dispositions du présent tarif, ainsi que le
 solde dû par l'office ou la partie.
-3
-
 2 Un exemplaire de la liste est joint au jugement ou à la décision.
 
 Art. 14
@@ -219,7 +220,7 @@ Recouvrement des frais
 
 l'Etat.
 
-[D] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[D] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Partie II
 
@@ -265,16 +266,13 @@ Litiges non patrimoniaux
 
 1 Dans les litiges non patrimoniaux, l'émolument de conciliation est fixé entre 150 et 5'000 francs.
 
+4
+
 Art. 17
 
 Réduction de l'émolument 1
 
 1 Si la procédure prend fin avant l'audience de conciliation, l'émolument forfaitaire est réduit d'un tiers.
-
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
-
-4
-
 2 Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service
 
 de l'emploi et la location de services [E] lorsque la valeur litigieuse se situe
@@ -308,6 +306,12 @@ Emolument
 litigieuse dépassant 500'000 francs,
 mais au maximum 300'000 francs.
 
+1
+
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+
+5
+
 Art. 19
 
 Litiges patrimoniaux à plus de deux parties
@@ -332,8 +336,6 @@ Emolument
 litigieuse dépassant 500'000 francs,
 mais au maximum 150'000 francs.
 
-5
-
 Art. 20
 
 Tribunal des baux
@@ -353,6 +355,8 @@ Emolument
 8'000 francs, plus 1,5% de la valeur
 litigieuse dépassant 500'000 francs,
 mais au maximum 150'000 francs.
+
+6
 
 2 Lorsque le procès met en cause plus de deux parties, l'émolument forfaitaire de décision est majoré,
 
@@ -374,7 +378,7 @@ mais au maximum 75'000 francs.
 
 application de l'article 6 alinéa 3 LJB [C] , l'émolument est réduit d'un tiers.
 
-[C] Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
+[C] Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
 
 Art. 21
 
@@ -395,8 +399,6 @@ première audience, l'émolument de décision est réduit des trois quarts.
 2 Si le procès prend fin pour une de ces causes après la première audience et au plus tard à l'audience
 
 des plaidoiries finales, l'émolument de décision est réduit d'un tiers.
-
-6
 
 3 Si le procès prend fin par une décision au sens des articles 59 et 61 CPC, l'émolument de décision est
 
@@ -419,9 +421,11 @@ moitié.
 
 en tenant compte de la complexité de l'affaire et des travaux accomplis par la cour et le greffe.
 
+7
+
 9 Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service
 
-de l'emploi et la location de services lorsque la valeur litigieuse n'excède pas 100'000 francs,
+de l'emploi et la location de services[E] lorsque la valeur litigieuse n'excède pas 100'000 francs,
 l'émolument est réduit de moitié.
 
 10 Sous réserve de réglementation contraire, cette disposition s'applique aux procédures des titres V et
@@ -429,6 +433,7 @@ l'émolument est réduit de moitié.
 VII régies par la procédure ordinaire.
 
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[E] Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
 
 Titre III
 Art. 23
@@ -465,11 +470,10 @@ Emolument
 - 500'001 francs et plus :
 
 11'500 francs, plus 1,5% de la valeur
-
-7
-
 litigieuse dépassant 500'000 francs,
 mais au maximum 200'000 francs.
+
+8
 
 Art. 24
 
@@ -537,13 +541,12 @@ Emolument
 - de 30'001 à 100'000 francs : 3'000 francs
 - de 100'001 à 250'000 francs : 5'000 francs
 - de 250'001 à 500'000 francs : 6'000 francs
-8
-
 - 500'001 francs et plus :
 
 6'000 francs, plus 1,5% de la valeur
 litigieuse dépassant 500'000 francs,
 mais au maximum 150'000 francs.
+9
 
 2 Lorsque le procès met en cause plus de deux parties, l'émolument forfaitaire de décision est majoré,
 
@@ -585,9 +588,8 @@ l'émolument est réduit d'un cinquième, sauf à l'égard de la partie téméra
 
 application de l'article 6 alinéa 3 LJB [C] , l'émolument est réduit d'un tiers.
 
-[C] Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
-
-[F] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[C] Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
+[F] Code des obligations du 30 mars 1911, RS 220
 
 Art. 26
 
@@ -609,15 +611,15 @@ audience ait été tenue, l'émolument de décision est réduit des trois quarts
 
 l'émolument de décision est réduit d'un tiers.
 
-9
-
 3 Si le procès prend fin par une décision au sens des articles 59 et 61 CPC, l'émolument de décision est
 
 réduit des deux tiers si la décision intervient avant l'audience de débats, d'un tiers ensuite.
 
-4 Si le procès prend fin par une décision au sens de l'articles 223 alinéa 2 CPC, l'émolument de décision
+4 Si le procès prend fin par une décision au sens de l'article 223 alinéa 2 CPC, l'émolument de décision
 
 est réduit des deux tiers.
+
+10
 
 5 Si le procès prend fin par une décision sur une question préjudicielle (art.125 let. a CPC), l'émolument
 
@@ -678,9 +680,9 @@ réduit des deux tiers si la décision intervient avant l'audience, d'un tiers e
 
 VII régies par la procédure sommaire.
 
-10
-
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+
+11
 
 Art. 30
 
@@ -752,7 +754,7 @@ value.
 3 Le même émolument est dû lorsque le président statue seul.
 4 Les rétributions versées aux assesseurs et au secrétaire s'ajoutent à l'émolument.
 
-11
+12
 
 5 Le juge arrête ces rétributions selon le tarif applicable aux juges suppléants du Tribunal cantonal. Les
 
@@ -820,12 +822,13 @@ Mise à ban, objets trouvés, testament oral
 1 Le requérant paie :
 
 a.
+3
 
 pour un prononcé de mise à ban, un émolument de 100 à 300 francs ;
 
-3 Modifié par le Règlement du 09.12.2014 entré en vigueur le 01.01.2015
+Modifié par le règlement du 09.12.2014 entré en vigueur le 01.01.2015
 
-12
+13
 
 b.
 
@@ -839,7 +842,8 @@ de 300 à 1'000 francs ;
 
 d.
 
-pour recevoir le dépôt de l'écrit constatant la teneur d'un testament oral ou dresser procèsverbal de la déclaration des témoins, un émolument de 100 francs.
+pour recevoir le dépôt de l'écrit constatant la teneur d'un testament oral ou dresser procès-verbal de
+la déclaration des témoins, un émolument de 100 francs.
 
 Art. 40
 
@@ -852,15 +856,14 @@ base de 200 francs augmenté de 1 o/oo de l'actif net inventorié de la successi
 droit d'habitation, mais 1'000 francs au maximum.
 2 Cette disposition n'est applicable que dans les cas où l'inventaire civil peut être facturé
 
-(art. 117 al. 3 CDPJ [B] ).
+(art. 117 al. 3 CDPJ[B] ).
 
 3 Pour la désignation et la mise en œuvre d'un expert chargé de l'estimation des biens successoraux, la
 
 partie requérante paie un émolument de 200 francs.
 
-[B] Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
-
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[B] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 41
 
@@ -899,7 +902,7 @@ ordonnée d'office, un émolument de 250 francs.
 
 est ordonnée d'office, un émolument de 200 francs par opération.
 
-13
+14
 
 4 Pour un prononcé sur la fourniture de sûretés (art. 546, 585 et 594 al. 2 CC [G] ), la partie requérante
 
@@ -921,7 +924,7 @@ l'établissement du passif en cas de pacte successoral, il est dû un émolument
 
 droits, il est dû un émolument de 100 francs.
 
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 44
 
@@ -969,7 +972,7 @@ Acceptation et répudiation
 
 succession, il est dû un émolument de 60 francs.
 
-14
+15
 
 2 Pour un prononcé sur une demande de restitution du délai pour accepter ou répudier une succession,
 
@@ -1001,12 +1004,12 @@ Liquidation officielle
 
 de 180 à 700 francs, qui est réduit à 100 francs si la liquidation officielle a lieu après bénéfice
 d'inventaire ou si le président du tribunal d'arrondissement ordonne la liquidation par l'office des
-faillites selon l'article 158 CDPJ [B] .
+faillites selon l'article 158 CDPJ[B] .
 2 Le juge de paix dont dépend le liquidateur officiel fixe le montant des honoraires et des frais de celui-
 
 ci.
 
-[B] Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
+[B] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Chapitre IV
 Art. 50a
@@ -1018,11 +1021,12 @@ Adoption 1
 1 Pour l'enregistrement d'un consentement à l'adoption ou pour une décision faisant abstraction de ce
 
 consentement (art. 265a, 265c et 265d CC [G] ) : 50 francs.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 50b
 
 Protection des mineurs et autorité parentale 1, 2, 3
+
 a) Décisions
 
 1 Pour les mesures provisionnelles (art. 445 al. 1 CC [G]
@@ -1036,17 +1040,21 @@ mesures d'urgence (art. 445 al. 2 CC ; art. 33 al. 1 LVPAE) : 100 à 500 francs.
 
 compris l'enquête : 200 à 1'000 francs.
 
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
-2 Modifié par le Règlement du 01.07.2014 entré en vigueur le 01.07.2014
-3 Modifié par le Règlement du 09.12.2014 entré en vigueur le 01.01.2015
+1
+2
+3
 
-15
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 01.07.2014 entré en vigueur le 01.07.2014
+Modifié par le règlement du 09.12.2014 entré en vigueur le 01.01.2015
+
+16
 
 4 Pour la fixation, la modification ou la suppression d'un droit aux relations personnelles, d'un droit à
 
 l'information et aux renseignements, de la prise en charge de l'enfant, de sa garde (art. 134 al. 4,
 179 al. 1, 274, 274a, 275a et 298d al. 2 CC), ainsi que pour l'attribution des bonifications pour tâches
-éducatives (art. 52f bis RAVS), y compris l'enquête : 200 à 1'000 francs.
+éducatives (art. 52f bis RAVS[I]), y compris l'enquête : 200 à 1'000 francs.
 4bis Pour la réception d'une déclaration sur l'autorité parentale conjointe (art. 298a al. 4 CC) ou d'une
 
 convention d'attribution des bonifications pour tâches éducatives (art. 52f bis al. 3 RAVS) : 50 francs.
@@ -1058,8 +1066,7 @@ compris le cas échéant la fixation de la contribution d'entretien envers un en
 al. 4 CC), y compris l'enquête : 200 à 1000 francs.
 6 Pour la désignation d'un représentant de l'enfant (art. 314a bis CC) ou d'un curateur
 
-(art. 306 al. 2 et 544 al. 1bis CC ; art. 17 LF-CLaH[I] ), y compris l'enquête : 300 francs.
-
+(art. 306 al. 2 et 544 al. 1bis CC ; art. 17 LF-CLaH[J] ), y compris l'enquête : 300 francs.
 7 Pour un prononcé nommant un tuteur lorsque l'enfant n'est pas soumis à l'autorité parentale
 
 (art. 298 al. 3 et 327a CC ; art. 18 LF-CLaH), y compris l'enquête : 300 francs.
@@ -1069,13 +1076,12 @@ al. 4 CC), y compris l'enquête : 200 à 1000 francs.
 
 l'enfant (art. 301a al. 2 CC) et des modalités régissant sa prise en charge et les relations personnelles
 (art. 301a al. 5 CC), y compris l'enquête : 200 à 1000 francs.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
+[H] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
 
-[H] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant
-
-(BLV 211.251)
-
-[I] Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures de
+211.255)
+[I] Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
+[J] Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures de
 
 protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
 
@@ -1087,7 +1093,7 @@ b) Conventions relatives aux contributions d'entretien 1
 
 (art. 287 et 288 al. 2 ch. 1 CC [G] ) : 150 francs.
 
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 50d
 
@@ -1097,11 +1103,13 @@ c) Biens des mineurs 1
 
 (art. 318 al. 2 et 3 CC [G] ) ou pour l'examen des comptes et rapports fournis en application de
 l'article 325 CC : 50 francs.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
+1
 
-16
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+
+17
 
 Art. 50e
 
@@ -1113,13 +1121,14 @@ protection de l'enfant.
 
 2 Les articles 19 et 38 LVPAE [H] règlent la répartition des frais.
 
-[H] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant
+[H] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
 
-(BLV 211.251)
+211.255)
 
 Art. 50f
 
 Protection de l'adulte 1
+
 a) Mesures provisionnelles
 
 1 Pour les mesures provisionnelles au sens de l'article 445, alinéa 1 CC [G] , y compris les mesures
@@ -1130,11 +1139,10 @@ d'urgences selon l'article 445, alinéa 2 CC : 100 à 500 francs.
 
 à des fins d'assistance ou de protection, de traitement sans consentement ou de mesures limitant la
 liberté de mouvement (art. 426 à 439 CC ; art. 22 LVPAE) [H] : 150 francs.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
+[H] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
 
-[H] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant
-
-(BLV 211.251)
+211.255)
 
 Art. 50g
 
@@ -1143,7 +1151,7 @@ b) Mesures personnelles anticipées 1
 1 Pour tout prononcé en matière de mesures personnelles anticipées, y compris l'enquête
 
 (363 al. 2 et 3, 364, 365 al. 2, 366, 368 al. 1 et 2 et 373 CC [G] ) : 100 à 1'000 francs.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 50h
 
@@ -1152,11 +1160,12 @@ c) Mesures appliquées de plein droit 1
 1 Pour tout prononcé en matière de mesures appliquées de plein droit, y compris l'enquête (374 al. 3,
 
 376 al. 1 et 2, 381 al. 2 et 385 CC [G] ) : 100 à 1'000 francs.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 50i
 
 d) Curatelle 1
+
 1) Décisions
 
 1 Pour tout prononcé en matière de curatelle, y compris l'enquête et la renonciation à instituer une
@@ -1170,12 +1179,13 @@ correspondance et de pénétrer dans le logement (art. 391 CC).
 3 Pour la désignation d'un curateur de représentation dans la procédure, y compris l'enquête (art. 449a
 
 CC) : 300 francs.
+1
 
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
 
-17
+18
 
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 50j
 
@@ -1183,7 +1193,7 @@ Art. 50j
 
 1 Pour une décision ordonnant un inventaire public (art. 405 al. 3 CC [G] ) : 300 francs.
 
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 50k
 
@@ -1225,7 +1235,7 @@ dans le cadre de la prévoyance professionnelle liée à un contrat de travail
 
 l'entrée dans une société engageant une responsabilité personnelle ou un capital important
 (art. 416 al. 1 ch. 8 CC) : 1,5 ‰ du capital intéressé mais 25 francs au moins et 1'000 francs au plus.
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 50m
 
@@ -1235,20 +1245,23 @@ Art. 50m
 
 comptes de la curatelle (art. 415 al. 1 et 2 CC [G] ) : 1 franc par tranche ou fraction de 1'000 francs,
 mais 100 francs au moins et 1'500 francs au plus.
+
+1
+
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+
+19
+
 2 Pour une mesure de sauvegarde (art. 415 al. 3 CC) : 100 à 300 francs.
 
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
-
-18
-
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 50n
 
 1
 
-e) Placement à des fins d'assistance ou de protection ; traitement sans
-consentement ; mesures limitant la liberté de mouvement
+e) Placement à des fins d'assistance ou de protection ; traitement sans consentement ;
+mesures limitant la liberté de mouvement
 
 1 Pour une décision de l'autorité de protection en matière de placement à des fins d'assistance ou de
 
@@ -1257,11 +1270,10 @@ protection, y compris l'enquête (art. 426, 427 al. 2 et 429 al. 2 CC [G] ; art.
 2 Pour l'examen périodique de la mesure (art. 431 CC) : 100 à 500 francs.
 3 Pour une décision en cas d'appel au juge (art. 439 CC ; art. 10 LVPAE) : 150 à 300 francs.
 
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
+[H] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
 
-[H] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant
-
-(BLV 211.251)
+211.255)
 
 Art. 50o
 
@@ -1281,10 +1293,11 @@ Décisions incidentes sur la recevabilité ou la compétence
 ; décisions sur incident
 Fixation de l'émolument
 
-1 L'émolument forfaitaire pour une décision incidente sur la recevabilité (art. 59 CPC) ou la compétence
+1 L'émolument forfaitaire pour une décision incidente sur la recevabilité (art. 59 CPC[A]) ou la
 
-(art. 61 CPC) ou pour une décision sur incident (art. 50, 75 al. 2, 82 al. 4, 103, 125, 126 al. 2,
+compétence (art. 61 CPC) ou pour une décision sur incident (art. 50, 75 al. 2, 82 al. 4, 103, 125, 126 al. 2,
 127 al. 2 et 148 CPC) est fixé conformément aux articles 28 et 29 du tarif.
+[A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Art. 52
 
@@ -1297,9 +1310,11 @@ l'article 61 CPC.
 
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
+1
 
-19
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+
+20
 
 Titre VII
 
@@ -1331,29 +1346,29 @@ l'émolument forfaitaire de décision est fixé à 3'000 francs.
 
 a.
 
-jusqu'à 1'500 francs si le jugement peut être rendu à l'issue de la première audience ou si la
-cause est rayée du rôle en application de l'article 291 alinéa 3 CPC ;
+jusqu'à 1'500 francs si le jugement peut être rendu à l'issue de la première audience ou si la cause
+est rayée du rôle en application de l'article 291 alinéa 3 CPC ;
 
 b.
 
-jusqu'à 2'500 francs en cas de transaction, d'acquiesement ou de désistement d'action antérieur
-à l'audience à laquelle est rendue la décision finale.
+jusqu'à 2'500 francs en cas de transaction, d'acquiescement ou de désistement d'action antérieur à
+l'audience à laquelle est rendue la décision finale.
 
 3 Il peut être augmenté:
 
 a.
 
 jusqu'à 6'000 francs si l'un au moins des montants figurant dans les conclusions ou fixé par
-convention ou alloué par jugement dépasse 1'200 francs par mois pour les contributions
-d'entretien en faveur d'une partie ou d'un enfant ou 120'000 francs pour une prétention en
-capital, y compris lorsqu'elle concerne le bénéfice de l'union conjugale ;
+convention ou alloué par jugement dépasse 1'200 francs par mois pour les contributions d'entretien
+en faveur d'une partie ou d'un enfant ou 120'000 francs pour une prétention en capital, y compris
+lorsqu'elle concerne le bénéfice de l'union conjugale ;
 
 b.
 
 jusqu'à 35'000 francs si l'un au moins des montants figurant dans les conclusions ou fixé par
-convention ou alloué par jugement dépasse 2'400 francs par mois pour les contributions
-d'entretien en faveur d'une partie ou d'un enfant ou 240'000 francs pour une prétention en
-capital, y compris lorsqu'elle concerne le bénéfice de l'union conjugale.
+convention ou alloué par jugement dépasse 2'400 francs par mois pour les contributions d'entretien
+en faveur d'une partie ou d'un enfant ou 240'000 francs pour une prétention en capital, y compris
+lorsqu'elle concerne le bénéfice de l'union conjugale.
 
 Chapitre II
 Art. 55
@@ -1369,7 +1384,7 @@ Procédures indépendantes
 
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
-20
+21
 
 Art. 56
 
@@ -1433,7 +1448,7 @@ augmenter l'émolument jusqu'à concurrence de 3'000 francs.
 3 En cas de retrait de la requête ou de transaction avant l'audience, l'émolument est réduit de moitié.
 4 Pour une décision incidente ou sur incident, l'émolument est de 400 francs.
 
-21
+22
 
 Titre VIII
 
@@ -1495,7 +1510,7 @@ patrimoniales est fixé en principe entre 800 et 6'000 francs.
 l'opération autorisée ou empêchée par la décision attaquée a une valeur économique importante,
 l'émolument peut être augmenté jusqu'à concurrence de 30'000 francs au maximum.
 
-22
+23
 
 Art. 65
 
@@ -1558,10 +1573,13 @@ de la décision prise sur l'appel principal.
 droit matrimonial, concernant les enfants ou en matière de partenariat enregistré, par suite du décès
 d'une partie ou d'un enfant.
 
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
-3 Modifié par le Règlement du 09.12.2014 entré en vigueur le 01.01.2015
+1
+3
 
-23
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 09.12.2014 entré en vigueur le 01.01.2015
+
+24
 
 Chapitre II
 Art. 69
@@ -1624,9 +1642,11 @@ l'arriéré réclamé.
 
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
+1
 
-24
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+
+25
 
 Art. 71
 
@@ -1677,13 +1697,13 @@ Affaires gracieuses de droit fédéral (art. 111 à 165 CDPJ)
 
 1 L'émolument forfaitaire de décision pour un recours ou un recours joint dans les matières régies par
 
-les articles 111 à 165 CDPJ [B] est fixé entre 100 et 2'400 francs.
+les articles 111 à 165 CDPJ[B] est fixé entre 100 et 2'400 francs.
 
 2 Lorsque l'opération autorisée ou empêchée par la décision attaquée a une valeur économique
 
 importante, l'émolument peut être porté à 20'000 francs au maximum.
 
-[B] Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
+[B] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Art. 74a
 
@@ -1693,19 +1713,21 @@ Protection de l'adulte et de l'enfant 1
 
 par l'autorité de protection de l'adulte et de l'enfant est fixé entre 100 et 2'400 francs.
 
+1
+
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+
+26
+
 2 Lorsque le curateur recourt contre sa nomination, l'émolument ne peut dépasser 300 francs.
-
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
-
-25
-
 3 Pour la désignation d'un curateur de représentation durant la procédure (art. 450e
 
-al. 4 CC) : 300 francs.
+al. 4 CC[G]) : 300 francs.
 
 4 Pour des motifs d'équité ou en cas de circonstances particulières, notamment le manque de
 
 ressources de la partie touchée par la mesure, il peut être renoncé à l'émolument.
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 75
 
@@ -1738,7 +1760,6 @@ de l'emploi et la location de services [E] lorsque la valeur litigieuse n'excèd
 l'émolument est réduit de moitié.
 
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
 [E] Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
 
 Art. 77
@@ -1762,15 +1783,16 @@ Fixation de l'émolument 1
 
 d'appel ou de recours, y compris les mesures préprovisionnelles, est fixé en principe à 750 francs. La
 majoration de l'article 31 du tarif est applicable.
+1
+
+Modifié par le règlement du 11.09.2012 entré en vigueur le 01.01.2013
+
+27
+
 2 Dans les procédures en droit matrimonial, les procédures indépendantes concernant les enfants et en
 
 matière de partenariat enregistré, l'émolument est fixé en principe à 600 francs. La majoration de
 l'article 61 alinéa 2 du tarif est applicable.
-
-1 Modifié par le Règlement du 11.09.2012 entré en vigueur le 01.01.2013
-
-26
-
 3 Dans les procédures en protection de l'adulte ou de l'enfant, l'émolument est fixé en principe
 
 à 600 francs. La majoration de l'article 61, alinéa 2 du tarif est applicable. Il peut être renoncé à
@@ -1832,7 +1854,7 @@ procédures gratuites.
 
 [A] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
-27
+28
 
 Partie III
 Art. 83
@@ -1900,7 +1922,7 @@ Témoins
 
 l'audition du témoin a lieu à une audience d'instruction.
 
-28
+29
 
 2 Les frais d'indemnisation du témoin s'ajoutent à ces montants.
 3 L'émolument peut être augmenté jusqu'à concurrence du triple du montant fixé si l'audition du témoin
@@ -1911,6 +1933,14 @@ nécessite un temps considérable.
 
 commission rogatoire.
 
+Art. 87a
+
+Interrogatoire ou déposition d'une partie 5
+
+1 L'émolument pour l'interrogatoire ou la déposition d'une partie ayant lieu à une audience d'instruction
+
+est fixé à 150 francs.
+
 Art. 88
 
 Indemnisation des témoins
@@ -1918,8 +1948,8 @@ Indemnisation des témoins
 1 Le témoin assigné reçoit une indemnité de 50 à 100 francs.
 2 Pour son déplacement en dehors de la localité de son domicile, il reçoit une indemnité de transport
 
-correpondant au coût du déplacement par les moyens de transport publics au tarif le plus bas et, s'il n'y
-a pas de transports publics, au tarif de 60 centimes par kilomètre.
+correspondant au coût du déplacement par les moyens de transport publics au tarif le plus bas et, s'il
+n'y a pas de transports publics, au tarif de 60 centimes par kilomètre.
 3 Le témoin amené par une partie n'est pas indemnisé.
 
 Art. 89
@@ -1959,14 +1989,18 @@ autre personne dont il requiert le concours, en appliquant, le cas échéant, le
 
 débours.
 
+5
+
+Modifié par le règlement du 25.06.2019 entré en vigueur le 01.09.2019
+
+30
+
 3 Les experts mis en oeuvre en qualité d'experts rattachés au Tribunal des baux (art. 6 al. 4 LJB [C] ) sont
 
 indemnisés selon le tarif applicable aux juges suppléants du Tribunal cantonal, les frais de transport
 s'ajoutant à cette indemnité, ainsi que, le cas échéant, une rétribution supplémentaire pour l'étude de la
 procédure ou des travaux spéciaux.
-[C] Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
-
-29
+[C] Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
 
 Art. 92
 
@@ -1994,19 +2028,16 @@ de 1 o/oo de la valeur de l'objet déposé au moment où le dépôt est opéré.
 
 Art. 94
 
-Attestations, copies certifiées conformes
+Attestations, copies certifiées conformes 4
 
 1 Pour toutes les opérations relatives à une déclaration d'exécuter ou à la rédaction d'une attestation ou
 
-déclaration qui n'est pas remise d'office, un émolument de 20 à 300 francs peut être perçu.
+déclaration qui n'est pas remise d'office, un émolument forfaitaire de 30 francs est perçu.
 
-2 Pour les copies, photocopies, ou extraits d'actes, certifiés conformes, qui ne sont pas délivrés d'office,
+2 Pour les copies ou extraits d'actes, certifiés conformes, qui ne sont pas délivrés d'office, il est dû un
 
-il est dû un émolument de 4 francs par page ou fraction de page, mais 20 francs au moins.
-
-3 S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne
-
-sont comptées que 2 francs.
+émolument forfaitaire de 30 francs.
+3 ...
 
 Art. 95
 
@@ -2017,6 +2048,12 @@ Photocopies
 est dû 2 francs par page. S'il est demandé simultanément plus de cinquante photocopies, celles qui
 dépassent ce nombre ne sont comptées qu'un franc. Les photocopies effectuées par une partie, son
 conseil ou un tiers sur un appareil à la disposition du public sont comptées 30 centimes.
+
+4
+
+Modifié par le règlement du 19.03.2019 entré en vigueur le 01.09.2019
+
+31
 
 Art. 96
 
@@ -2030,15 +2067,18 @@ Art. 97
 
 Huissier
 
-1 Pour toute mission spéciale d'un huisser notamment dans le cadre de l'administration des preuves, il
+1 Pour toute mission spéciale d'un huissier notamment dans le cadre de l'administration des preuves, il
 
 est perçu un émolument de 100 francs par heure. Cet émolument est majoré de 50 francs par heure si
 l'opération comporte des risques ou des difficultés particulières. Si l'opération se déroule
 entre 20 heures et 6 heures, un samedi, un dimanche, ou un jour férié, l'émolument est doublé.
-
-30
-
 2 Les frais de déplacement et les autres débours de l'huissier s'ajoutent à l'émolument.
+
+Art. 97a
+
+Avance de frais 5
+
+1 Une avance de frais peut être demandée pour les émoluments de chancellerie.
 
 Partie VI
 Art. 98
@@ -2069,4 +2109,8 @@ Maintien transitoire
 
 les procédures visées à l'article 174 du code de droit privé judiciaire vaudois du 12 janvier 2010.
 
-31
+5
+
+Modifié par le règlement du 25.06.2019 entré en vigueur le 01.09.2019
+
+32
