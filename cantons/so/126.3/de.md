@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/78052/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/78053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2019)
+vom 25. Oktober 2004 (Stand 1. September 2019)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -1573,22 +1573,19 @@ Die Ferien sind in grösseren zusammenhängenden Teilen zu beziehen. Mit
 Zustimmung des Amtschefs oder der Amtschefin darf eine Woche tageoder halbtageweise bezogen werden.
 § 105. Übertragung der Ferien
 Die Ferien sind grundsätzlich im Kalenderjahr zu beziehen. Sie dürfen
-ausnahmsweise auf das folgende Kalenderjahr übertragen werden, wenn
-zwingende betriebliche Gründe, Krankheit oder Unfall den ordentlichen
-Ferienbezug nicht zulassen. Übertragene Ferien sind spätestens bis am
-30. April des folgenden Kalenderjahres zu beziehen.
+ausnahmsweise mit Zustimmung des oder der Vorgesetzten auf das folgende Kalenderjahr übertragen werden, wenn zwingende betriebliche
+Gründe, Krankheit oder Unfall den ordentlichen Ferienbezug nicht zulassen. Übertragene Ferien sind spätestens bis am 30. April des folgenden
+Kalenderjahres zu beziehen.1)
 2
-Der Amtschef oder die Amtschefin erteilt die Bewilligung zur Ferienübertragung.
+…2)
 3
-Der Ferienanspruch verfällt,
-a) am Ende des Kalenderjahres, wenn keine Bewilligung nach Absatz 2 vorliegt;
-b) am 30. April des folgenden Kalenderjahres, wenn die übertragenen Ferien bis zu diesem Zeitpunkt nicht bezogen sind, es sei denn, zwingende
-betriebliche Gründe oder Krankheit oder Unfall hätten den Bezug verhindert.
+…3)
 1
 
 § 106. Arbeitsfreie Tage
 Arbeitsfreie Tage, welche in die Ferien fallen, dürfen nachbezogen werden, wenn sie nicht auf einen Samstag oder Sonntag fallen.
 § 107. Kürzung des Ferienanspruchs
+1
 Der Ferienanspruch wird verhältnismässig gekürzt, wenn die Arbeit wegen Militär-, Zivil- oder Zivilschutzdienst oder wegen Krankheit oder Unfall länger als drei Monate versäumt wird. Der minimale Ferienanspruch
 beträgt drei Wochen. Vorbehalten bleiben die Absätze 2 bis 4.
 2
@@ -1604,29 +1601,35 @@ das Dienstverhältnis aus diesen Gründen aufgelöst werden muss.
 Bei vorläufiger Amtseinstellung mit Gehaltsentzug (§ 25 Abs. 5 des Verantwortlichkeitsgesetzes vom 26. Juni 1966; BGS 124.21), bei vorübergehender Einstellung im Amt mit Entzug der Besoldung (§ 25 Abs. 1 Ziff. 3
 Verantwortlichkeitsgesetz) oder bei Freistellung mit Kürzung oder Entzug
 der Besoldung (§ 51 GAV) wird der Ferienanspruch verhältnismässig gekürzt.
-1
-
 § 108. Krankheit oder Unfall während der Ferien
 Arbeitnehmende, welche vor oder während der Ferien wegen Krankheit
 oder Unfall arbeitsunfähig werden, müssen die Ferien nicht antreten oder
 dürfen sie vorzeitig abbrechen und nachbeziehen.
+2
+Der Anstellungsbehörde ist unverzüglich ein Arztzeugnis über die Arbeitsunfähigkeit zuzustellen.
 1
+
+)
+)
+3
+)
+1
+2
+
+§ 105 Absatz 1 Fassung vom 13. August 2019.
+§ 105 Absatz 2 aufgehoben am 13. August 2019.
+§ 105 Absatz 3 aufgehoben am 13. August 2019.
 
 33
 
 126.3
-Der Anstellungsbehörde ist unverzüglich ein Arztzeugnis über die Arbeitsunfähigkeit zuzustellen.
-
-2
-
 § 109. Verspätete Arbeitsaufnahme nach den Ferien
+1
 Kann die Arbeit nach den Ferien nicht rechtzeitig aufgenommen werden,
 gilt die ausgefallene Arbeitszeit unabhängig vom Verhinderungsgrund als
 Ferien oder ist nachzuholen.
 2
 Kann die Arbeit aufgrund höherer Gewalt nicht rechtzeitig aufgenommen werden, gilt die ausgefallene Arbeitszeit nicht als Ferien.
-1
-
 § 110. Kontrolle
 Über die bezogenen Ferien führt der Amtschef oder die Amtschefin eine
 Kontrolle. Diese ist dem Personalamt auf Verlangen vorzuweisen.
@@ -8171,6 +8174,7 @@ Bst. d);
 - 4. Dezember 2018 am 1. Januar 2019;
 - 30. April 2019 am 1. Mai 2019;
 - 21. Mai 2019 am 1. Juni 2019;
-- 18. Juni 2019 am 1. August 2019.
+- 18. Juni 2019 am 1. August 2019;
+- 13. August 2019 am 1. September 2019.
 
 155
