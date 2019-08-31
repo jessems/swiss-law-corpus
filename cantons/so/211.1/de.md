@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/78163/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/78166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 211.1
 Gesetz über die Einführung des
 Schweizerischen Zivilgesetzbuches
-Vom 4. April 1954 (Stand 1. Januar 2018)
+Vom 4. April 1954 (Stand 1. September 2019)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071), auf das Bundesgesetz vom 30. März 19112)
@@ -1692,9 +1692,7 @@ Art. 443 ZGB*
 1
 Wer eine öffentliche Aufgabe wahrnimmt und im Zusammenhang mit
 dieser Tätigkeit von einer hilfsbedürftigen Person erfährt, ist verpflichtet,
-der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten.*
-2
-…*
+der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten, sofern das übergeordnete Recht keine abweichenden Vorschriften vorsieht.*
 1)
 2)
 3)
@@ -1718,6 +1716,10 @@ SR 211.111.1.
 29
 
 211.1
+2
+
+…*
+
 § 143* B. Abklärungen durch den Sozialdienst einer Sozialregion
 Art. 392, 446 und 448 ZGB*
 1
@@ -1755,7 +1757,17 @@ b)
 wenn sich eine Vorführung als notwendig erweist;
 c)
 wenn beim Vollzug einer Massnahme des Kindes- und Erwachsenenschutzes Widerstand zu erwarten ist.
+
+1)
+
+30
+
+SR 210.
+
 3.3.2.2. …*
+
+211.1
+
 § 145
 
 D. Verfahrensregeln
@@ -1763,32 +1775,16 @@ Art. 450f und 450g ZGB
 I. Grundsatz*
 1
 Im Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor
-der gerichtlichen Instanz sind die Bestimmungen des Schweizerischen Zivilgesetzbuches2) zum Kindes- und Erwachsenenschutz und ergänzend diejenigen des Gesetzes über den Rechtsschutz in Verwaltungssachen3) unter
-Berücksichtigung der abweichenden Bestimmungen von § 146 anzuwenden. Enthalten diese keine Vorschrift, so ist die Schweizerische Zivilprozessordnung4) sinngemäss anzuwenden.*
-1)
-2)
-3)
-4)
-
-30
-
-SR 210.
-SR 210.
-BGS 124.11.
-SR 272.
-
-211.1
-
+der gerichtlichen Instanz sind die Bestimmungen des Schweizerischen Zivilgesetzbuches1) zum Kindes- und Erwachsenenschutz und ergänzend diejenigen des Gesetzes über den Rechtsschutz in Verwaltungssachen2) unter
+Berücksichtigung der abweichenden Bestimmungen von § 146 anzuwenden. Enthalten diese keine Vorschrift, so ist die Schweizerische Zivilprozessordnung3) sinngemäss anzuwenden.*
+2
 Mit Ausnahme der besonderen Bestimmungen über die fürsorgerische
 Unterbringung gelten diese Verfahrensregeln auch in Angelegenheiten, in
 denen die Kindes- und Erwachsenenschutzbehörde eine Kompetenz kraft
 kantonalen Rechts ausübt.*
-
-2
-
 3.3.2.3. …*
 § 146 II. Besondere Bestimmungen*
-Abweichend vom Gesetz über den Rechtsschutz in Verwaltungssachen1)
+Abweichend vom Gesetz über den Rechtsschutz in Verwaltungssachen4)
 gelten folgende besondere Bestimmungen:*
 a)*
 Dem Präsidium der Kindes- und Erwachsenenschutzbehörde ist es
@@ -1804,7 +1800,7 @@ Im Beschwerdeverfahren kann der angefochtene Entscheid auch
 zum Nachteil der beschwerdeführenden Partei jederzeit geändert
 werden.
 e)*
-Im Vollstreckungsverfahren ist Artikel 343 der Schweizerischen Zivilprozessordnung2) ergänzend anwendbar.
+Im Vollstreckungsverfahren ist Artikel 343 der Schweizerischen Zivilprozessordnung5) ergänzend anwendbar.
 2
 …*
 3
@@ -1819,11 +1815,27 @@ Im Vollstreckungsverfahren ist Artikel 343 der Schweizerischen Zivilprozessordnu
 Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde wird hängig*
 a)*
 mit Einreichung eines Gesuchs;
+1)
+2)
+3)
+4)
+5)
+
+SR 210.
+BGS 124.11.
+SR 272.
+BGS 124.11.
+SR 272.
+
+31
+
+211.1
 b)*
-mit Eingang einer Meldung, die nicht offensichtlich unbegründet ist;
 c)*
+
+mit Eingang einer Meldung, die nicht offensichtlich unbegründet ist;
 durch Anrufung der Kindes- und Erwachsenenschutzbehörde in den
-vom schweizerischen Zivilgesetzbuch3) bestimmten Fällen;
+vom schweizerischen Zivilgesetzbuch1) bestimmten Fällen;
 d)*
 durch Eröffnung von Amtes wegen nach entsprechender Mitteilung
 an die betroffenen Personen oder durch das Treffen von Vorkehrungen, die Aussenwirkung haben.
@@ -1831,25 +1843,13 @@ an die betroffenen Personen oder durch das Treffen von Vorkehrungen, die Aussenw
 Die Rechtshängigkeit des Verfahrens ist den betroffenen Personen schriftlich mitzuteilen.*
 3
 Mit Eintritt der Rechtshängigkeit bleibt die Zuständigkeit bis zum Abschluss des Verfahrens erhalten.*
-
-1)
-2)
-3)
-
-BGS 124.11.
-SR 272.
-SR 210.
-
-31
-
-211.1
 § 148
 
 IV. Anhörung
 Art. 447 ZGB*
 1
 Die persönliche Anhörung der betroffenen Person gemäss Artikel 447
-Absatz 1 ZGB1) erfolgt grundsätzlich durch das fallführende Mitglied der
+Absatz 1 ZGB2) erfolgt grundsätzlich durch das fallführende Mitglied der
 Kindes- und Erwachsenenschutzbehörde. Wo besondere Verhältnisse es
 rechtfertigen, kann die Anhörung an eine andere geeignete Person übertragen werden.*
 2
@@ -1866,28 +1866,16 @@ Gebührenpflichtig sind die durch eine Verfügung betroffenen Personen;
 in Kinderbelangen gelten in der Regel die Eltern als betroffene Personen.*
 4
 Die Art der Geschäfte sowie die Höhe der Gebühr bestimmt sich nach
-dem kantonalen Gebührentarif2). Auslagen sind zusätzlich zu ersetzen.*
+dem kantonalen Gebührentarif3). Auslagen sind zusätzlich zu ersetzen.*
 3.3.3.3. Dritter Abschnitt: Verantwortlichkeit*
 § 150
 
 A. Haftung
 Art. 454 ZGB*
 1
-Der Kanton haftet gemäss Artikel 454 ZGB3) für den Schaden, der einer
+Der Kanton haftet gemäss Artikel 454 ZGB4) für den Schaden, der einer
 Person im Rahmen der behördlichen Massnahmen des Kindes- und Erwachsenenschutzes durch widerrechtliches Handeln oder Unterlassen entstanden ist.*
-2
-Haftet der Kanton für eine Schadensverursachung durch Angestellte eines anderen Gemeinwesens, ersetzt ihm dieses die geleisteten Schadenersatz- und Genugtuungszahlungen sowie die ihm auferlegten Gerichtskosten und Parteientschädigungen.*
-§ 151
 
-B. Rückgriffsrecht
-Art. 454 ZGB*
-1
-Der Rückgriff des Gemeinwesens auf die Person, die den Schaden verursacht hat, richtet sich nach den Bestimmungen des Verantwortlichkeitsgesetzes4). Dieses gilt sinngemäss auch für Personen, die sonst nicht in seinen
-Geltungsbereich fallen.*
-2
-Gegenüber privaten Mandatsträgern, welche die Führung von Mandaten
-des Kindes- und Erwachsenenschutzrechts als professionelle sowie entgeltliche Dienstleistung anbieten, steht dem Kanton der Rückgriff zu, wenn sie
-den Schaden vorsätzlich oder fahrlässig verursacht haben.*
 1)
 2)
 3)
@@ -1896,16 +1884,29 @@ den Schaden vorsätzlich oder fahrlässig verursacht haben.*
 32
 
 SR 210.
+SR 210.
 BGS 211.1.
 SR 210.
-BGS 124.21.
-
-3
-
-Für die Verjährung gelten die Fristen gemäss Artikel 455 ZGB1).*
 
 211.1
 
+Haftet der Kanton für eine Schadensverursachung durch Angestellte eines anderen Gemeinwesens, ersetzt ihm dieses die geleisteten Schadenersatz- und Genugtuungszahlungen sowie die ihm auferlegten Gerichtskosten und Parteientschädigungen.*
+
+2
+
+§ 151
+
+B. Rückgriffsrecht
+Art. 454 ZGB*
+1
+Der Rückgriff des Gemeinwesens auf die Person, die den Schaden verursacht hat, richtet sich nach den Bestimmungen des Verantwortlichkeitsgesetzes1). Dieses gilt sinngemäss auch für Personen, die sonst nicht in seinen
+Geltungsbereich fallen.*
+2
+Gegenüber privaten Mandatsträgern, welche die Führung von Mandaten
+des Kindes- und Erwachsenenschutzrechts als professionelle sowie entgeltliche Dienstleistung anbieten, steht dem Kanton der Rückgriff zu, wenn sie
+den Schaden vorsätzlich oder fahrlässig verursacht haben.*
+3
+Für die Verjährung gelten die Fristen gemäss Artikel 455 ZGB2).*
 § 152* …
 § 153* …
 § 154* …
@@ -1918,6 +1919,15 @@ Für die Verjährung gelten die Fristen gemäss Artikel 455 ZGB1).*
 3.3.3. …*
 § 160* …
 
+1)
+2)
+
+BGS 124.21.
+SR 210.
+
+33
+
+211.1
 4. Dritter Teil: Das Erbrecht
 4.1. Erste Abteilung: Die Erben
 4.1.1. Dreizehnter Titel: Die gesetzlichen Erben
@@ -1934,20 +1944,11 @@ Das Ergebnis der Liquidation solcher Erbschaften fliesst je zur Hälfte an
 den Kanton und an die letzte Wohnsitzgemeinde des Erblassers. Die Teilung zwischen Kanton und Gemeinden erfolgt nach Abzug aller Kosten für
 die Liquidation des Nachlasses und für die Durchführung eines allfälligen
 Verschollenheitsverfahrens.*
-
-1)
-
-SR 210.
-
-33
-
-211.1
+3
 Der kantonale Anteil an solchen Erbschaften wird zur Finanzierung der
 sozialen Integration und Prävention verwendet.*
 4
 …*
-3
-
 4.1.2. Vierzehnter Titel: Die Verfügungen von Todes wegen
 4.1.2.1. Erster und zweiter Abschnitt: Die Verfügungsfähigkeit, die
 Verfügungsfreiheit
@@ -1963,7 +1964,17 @@ Sicherheit entscheidet der Amtsgerichtspräsident, über die Anordnung
 einer Erbschaftsverwaltung die Kindes- und Erwachsenenschutzbehörde.*
 2
 Für die örtliche Zuständigkeit massgebend ist Artikel 28 der Schweizerischen Zivilprozessordnung1) betreffend den Gerichtsstand im Erbrecht.*
+
+1)
+
+34
+
+SR 272.
+
 4.1.2.3. Vierter Abschnitt: Die Verfügungsformen
+
+211.1
+
 § 165
 
 A. Öffentliche letztwillige Verfügung
@@ -1980,16 +1991,7 @@ Eigenhändige letztwillige Verfügungen sowie Abschriften öffentlicher
 letztwilliger Verfügungen können offen oder verschlossen dem Amtschreiber des jeweiligen Wohnsitzes des Erblassers zur Aufbewahrung übergeben werden.
 2
 Der Amtschreiber führt ein Verzeichnis der ihm übergebenen letztwilligen Verfügungen.
-
-1)
-
-34
-
-SR 272.
-
 § 167
-
-211.1
 
 C. Hinterlegung der mündlichen Verfügungen
 Art. 506-508 ZGB
@@ -2020,6 +2022,13 @@ des Verschollenen.*
 Die Kindes- und Erwachsenenschutzbehörde hat die Interessen des Verschollenen sowie allfällig besser Berechtigter während der Zeit der Sicherheitsleistung zu wahren.*
 3
 Für die örtliche Zuständigkeit massgebend ist Artikel 21 der Schweizerischen Zivilprozessordnung1) betreffend den Gerichtsstand für die Todesund Verschollenerklärung.*
+1)
+
+SR 272.
+
+35
+
+211.1
 § 170
 
 B. Erbanfall an Verschwundene
@@ -2031,14 +2040,6 @@ ist.*
 2
 Sobald die gesetzlichen Voraussetzungen vorliegen, hat die Kindes- und
 Erwachsenenschutzbehörde die Verschollenerklärung zu verlangen.*
-
-1)
-
-SR 272.
-
-35
-
-211.1
 4.2.2. Sechzehnter Titel: Die Wirkungen des Erbganges
 4.2.2.1. Erster Abschnitt: Die Sicherungsmassregeln
 § 171
@@ -2084,17 +2085,16 @@ werden;
 e)
 wenn es von einem der Erben verlangt wird.
 
-§ 174 b) Von der Siegelung ausgenommene Gegenstände
-Gegenstände, die nicht versiegelt oder eingeschlossen werden können,
-sind vom Gemeindepräsidenten zu verzeichnen.
-2
-Gegenstände, welche die Personen, mit denen der Verstorbene Haushaltung geführt hat, zum Gebrauche notwendig haben, sind ihnen zu überlassen, jedoch vom Gemeindepräsidenten zu verzeichnen.
-1
-
 36
 
 211.1
 
+§ 174 b) Von der Siegelung ausgenommene Gegenstände
+1
+Gegenstände, die nicht versiegelt oder eingeschlossen werden können,
+sind vom Gemeindepräsidenten zu verzeichnen.
+2
+Gegenstände, welche die Personen, mit denen der Verstorbene Haushaltung geführt hat, zum Gebrauche notwendig haben, sind ihnen zu überlassen, jedoch vom Gemeindepräsidenten zu verzeichnen.
 § 175 3. Verfügungen von Todes wegen
 1
 Verfügungen von Todes wegen, die sich im Nachlass des Erblassers vorfinden, hat der Gemeindepräsident unverzüglich in Verwahrung zu nehmen und der Amtschreiberei abzuliefern.
@@ -3851,8 +3851,8 @@ Auflage geschieht durch den Amtsgerichtspräsidenten.
 
 68
 
-Bezeichnung nach dem G über die Arbeitsgerichte vom 20. Mai 1973
-(BGS 125.711).
+Bezeichnung nach dem G über die Arbeitsgerichte vom 20. Mai 1973 (BGS
+125.711).
 
 211.1
 6.2.6bis. Sechster Abschnittbis: Der Auftrag (Dreizehnter Titel des
@@ -4347,8 +4347,8 @@ in Widerspruch stehenden Erlasse aufgehoben.
 
 78
 
-Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom
-11. März 1948 (SR 742.40).
+Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11.
+März 1948 (SR 742.40).
 
 211.1
 
@@ -4384,6 +4384,7 @@ Dieses Gesetz tritt nach Annahme durch das Volk, nach der Publikation
 des Abstimmungsergebnisses im Amtsblatt und nach Genehmigung durch
 den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
 in Kraft.
+
 Vom Schweizerischen Bundesrat am 19. Juli 1954 genehmigt.
 Inkrafttreten am 1. Januar 1955.
 
@@ -7420,6 +7421,7 @@ Element
 20.12.2017
 20.12.2017
 20.12.2017
+19.12.2018
 
 01.01.2016
 01.10.2017
@@ -7433,6 +7435,7 @@ Element
 01.01.2018
 01.01.2018
 01.01.2018
+01.09.2019
 
 § 300 Abs. 2
 § 224 Abs. 2
@@ -7446,6 +7449,7 @@ Titel 2.2.3
 § 53bis
 Titel 7.1.8
 § 368decies
+§ 142 Abs. 1
 
 92
 
@@ -7469,6 +7473,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2015, 19
@@ -7489,6 +7494,7 @@ GS 2017, 62
 GS 2017, 62
 GS 2017, 62
 GS 2017, 62
+GS 2018, 34
 
 211.1
 * Änderungstabelle - Nach Artikel
@@ -9302,18 +9308,21 @@ Titel 3.3.3.2.
 
 § 142 Abs. 1
 § 142 Abs. 1
+§ 142 Abs. 1
 § 142 Abs. 2
 § 143
 § 143
 
 16.03.2004
 25.01.2012
+19.12.2018
 25.01.2012
 16.03.2004
 25.01.2012
 
 01.01.2005
 01.01.2013
+01.09.2019
 01.01.2013
 01.01.2005
 01.01.2013
@@ -9406,15 +9415,12 @@ Titel 3.3.2.3.
 § 147 Abs. 1, a)
 § 147 Abs. 1, b)
 § 147 Abs. 1, c)
-§ 147 Abs. 1, d)
 
 25.01.2012
 25.01.2012
 25.01.2012
 25.01.2012
-25.01.2012
 
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -9439,6 +9445,7 @@ Sachüberschrift
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 totalrevidiert
 Sachüberschrift
@@ -9475,7 +9482,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 GS Fundstelle
 GS 2012, 8
@@ -9489,7 +9495,7 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
-GS 2012, 8
+GS 2018, 34
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
@@ -9523,6 +9529,7 @@ GS 2012, 8
 
 211.1
 Element
+§ 147 Abs. 1, d)
 § 147 Abs. 2
 § 147 Abs. 3
 § 148
@@ -9531,8 +9538,10 @@ Beschluss
 25.01.2012
 25.01.2012
 25.01.2012
+25.01.2012
 
 Inkrafttreten
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -9616,7 +9625,6 @@ Titel 3.3.3.
 § 176 Abs. 1
 § 178 Abs. 2
 § 180bis
-§ 183 Abs. 1
 
 25.01.2012
 25.01.2012
@@ -9652,7 +9660,6 @@ Titel 3.3.3.
 25.01.2012
 01.12.1985
 20.05.1979
-25.01.2012
 
 01.01.2013
 01.01.2013
@@ -9688,11 +9695,11 @@ Titel 3.3.3.
 01.01.2013
 01.01.1986
 01.01.1980
-01.01.2013
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
 Sachüberschrift
 geändert
 geändert
@@ -9744,7 +9751,6 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
-geändert
 
 GS Fundstelle
 GS 2012, 8
@@ -9782,11 +9788,13 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
+-
 
 101
 
 211.1
 Element
+§ 183 Abs. 1
 § 183 Abs. 2
 § 183 Abs. 3
 § 184 Abs. 1
@@ -9819,6 +9827,7 @@ Element
 Beschluss
 25.01.2012
 25.01.2012
+25.01.2012
 26.06.1966
 20.05.1979
 20.05.1979
@@ -9847,6 +9856,7 @@ Beschluss
 24.08.2011
 
 Inkrafttreten
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.1967
@@ -9939,22 +9949,20 @@ Inkrafttreten
 § 250 Abs. 2
 § 250 Abs. 2bis
 § 250 Abs. 3
-§ 250 Abs. 3
 
 10.12.2008
 10.12.2008
 10.12.2008
-03.07.2013
 
 01.07.2009
 01.07.2009
 01.07.2009
-01.04.2014
 
 102
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -10005,10 +10013,10 @@ Sachüberschrift
 geändert
 geändert
 eingefügt
-geändert
 geändert
 
 GS Fundstelle
+GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
@@ -10021,10 +10029,11 @@ GS 2017, 25
 GS 2017, 25
 GS 2017, 25
 GS 2011, 19
-GS 2013, 28
+-
 
 211.1
 Element
+§ 250 Abs. 3
 § 250 Abs. 4
 § 250 Abs. 5
 § 250 Abs. 6
@@ -10045,6 +10054,7 @@ Element
 § 269
 
 Beschluss
+03.07.2013
 10.12.2008
 04.05.1997
 10.12.2008
@@ -10065,6 +10075,7 @@ Beschluss
 11.05.2004
 
 Inkrafttreten
+01.04.2014
 01.07.2009
 01.07.1997
 01.07.2009
@@ -10182,18 +10193,16 @@ Titel 5.2.2.4.
 
 § 296 Abs. 2
 § 297 Abs. 3
-§ 297 Abs. 4
 
 24.08.2011
-20.05.1979
 20.05.1979
 
 01.01.2012
 01.01.1980
-01.01.1980
 
 Änderung
 geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -10245,10 +10254,10 @@ eingefügt
 Sachüberschrift
 geändert
 eingefügt
-geändert
 geändert
 
 GS Fundstelle
+GS 2013, 28
 GS 2013, 28
 GS 2013, 28
 GS 2011, 19
@@ -10279,11 +10288,13 @@ GS 2011, 19
 Element
 § 297 Abs. 4
 § 297 Abs. 4
+§ 297 Abs. 4
 § 297 Abs. 5
 § 298
 § 298
 
 Beschluss
+20.05.1979
 20.05.1979
 01.12.1985
 01.12.1985
@@ -10291,6 +10302,7 @@ Beschluss
 24.08.2011
 
 Inkrafttreten
+01.01.1980
 01.01.1980
 01.01.1986
 01.01.1986
@@ -10351,7 +10363,6 @@ m)
 § 365 Abs. 5
 § 365 Abs. 6
 § 365 Abs. 7
-§ 367
 
 24.08.2011
 13.05.2015
@@ -10397,6 +10408,7 @@ GS 2011, 19
 01.01.2011
 
 Änderung
+geändert
 geändert
 geändert
 aufgehoben
@@ -10471,7 +10483,6 @@ eingefügt
 20.05.1979
 20.05.1979
 20.05.1979
-20.05.1979
 
 01.01.2011
 01.01.2011
@@ -10486,7 +10497,6 @@ eingefügt
 01.01.1980
 01.01.1980
 01.01.1980
-01.01.1980
 
 aufgehoben
 geändert
@@ -10494,7 +10504,6 @@ aufgehoben
 totalrevidiert
 geändert
 eingefügt
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -10516,6 +10525,7 @@ GS 2011, 19
 
 211.1
 Element
+§ 367
 § 368
 Titel 7.1.3.
 § 368bis
@@ -10537,6 +10547,7 @@ Titel 7.1.8
 § 372
 
 Beschluss
+20.05.1979
 06.12.1987
 04.12.1977
 04.12.1977
@@ -10558,6 +10569,7 @@ Beschluss
 10.05.2000
 
 Inkrafttreten
+01.01.1980
 01.01.1988
 01.01.1978
 01.01.1978
@@ -10579,6 +10591,7 @@ Inkrafttreten
 01.01.2001
 
 Änderung
+aufgehoben
 totalrevidiert
 eingefügt
 eingefügt
