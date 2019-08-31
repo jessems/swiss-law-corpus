@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.13"
 title: "Verordnung über die Amteiärzte und Amteiärztinnen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.13/versions/4049/show_as_json"
+version: "2019-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.13/versions/4840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15526"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung über die Amteiärzte und Amteiärztinnen
 
-Vom 21.06.2004 (Stand 01.01.2013)
+Vom 21.06.2004 (Stand 01.09.2019)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf §§ 2 und 68 des Gesundheitsgesetzes vom 27. Januar 1999[^1] sowie §§ 60 und 61 der Strafprozessordnung vom 7. Juni 1970
+gestützt auf §§ 4 und 66 des Gesundheitsgesetzes vom 19. Dezember 2018[^1] sowie Artikel 253 Absatz 4 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^2]\*
 
 beschliesst:
 
@@ -64,12 +64,15 @@ GS 099, 169
 |---|---|---|---|---|
 | 21.06.2004 | 01.10.2004 | Erlass | Erstfassung | GS 099, 169 |
 | 03.09.2012 | 01.01.2013 | § 2 Abs. 1, b) | geändert | GS 2012, 55 |
+| 30.04.2019 | 01.09.2019 | Ingress | geändert | GS 2019, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.06.2004 | 01.10.2004 | Erstfassung | GS 099, 169 |
+| Ingress | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 2 Abs. 1, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 
 [^1]: BGS 811.11.
+[^2]: SR 312.0.
