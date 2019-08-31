@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/51224/fr"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/51226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -207,15 +207,21 @@ Collaborateur-trice scientifique IIIa8)
 
 19
 
-1.03.04
+1.03.1313)
 
-Collaborateur-trice scientifique IV
+Collaborateur-trice scientifique IIIb8)
 
 20
 
-1.03.05
+1.03.2312)
 
-Collaborateur-trice scientifique IIIb8)
+Collaborateur-trice scientifique IIIc
+
+22
+
+1.03.04
+
+Collaborateur-trice scientifique IV
 
 20
 
@@ -296,15 +302,14 @@ Collaborateur-trice administratif-ve IIc
 
 8
 
+4
+
+173.411.21
 2.01.05
 
 Collaborateur-trice administratif-ve IIIa
 
 9
-
-4
-
-173.411.21
 
 2.01.55
 
@@ -415,24 +420,24 @@ Contrôleur-se officiel-le II
 15
 
 3.
-
-INFORMATIQUE, TECHNIQUE, ENVIRONNEMENT
-
 3.01.01
 
+INFORMATIQUE,
+ENVIRONNEMENT
 …11)
 
 3.01.02
 
 …11)
 
-3.02.01
-
-…11)
+TECHNIQUE,
 
 5
 
 173.411.21
+3.02.01
+
+…11)
 
 3.03.01
 
@@ -556,15 +561,15 @@ Dessinateur-trice II
 
 9
 
+6
+
+173.411.21
 3.13.01
 
 Surveillant-e de chantiers
 
 14
 
-6
-
-173.411.21
 3.14.01
 
 Jardinier-ère I
@@ -689,15 +694,15 @@ Assistant-e social-e
 
 14
 
+7
+
+173.411.21
 4.02.01
 
 Conseiller-ère en personnel
 
 14
 
-7
-
-173.411.21
 4.03.01
 
 Infirmier-ère scolaire I
@@ -953,15 +958,21 @@ Sous-officier-ère PJ II
 
 15
 
-5.11.01
+5.10.0312)
 
-Sous-officier-ère supérieur-e PJ
+Inspecteur-trice en cybercriminalité
 
 17
 
 9
 
 173.411.21
+5.11.01
+
+Sous-officier-ère supérieur-e PJ
+
+17
+
 6.
 
 ENSEIGNEMENT, FORMATION, ORIENTATION
@@ -1049,6 +1060,12 @@ Vice-directeur-trice d'école
 Formateur-trice
 
 12
+
+6.06.0212)
+
+Encadrant-e
+
+9
 
 6.07.01
 
@@ -1166,6 +1183,9 @@ ressources humaines à l'adresse suivante : www.jura.ch/srh.
 9) Introduit par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
 10) Introduit par le ch. I de l'arrêté du 5 février 2019, en vigueur depuis le 1 er avril 2019
 11) Abrogé par le ch. I de l'arrêté du 21 mai 2019, en vigueur depuis le 1er juillet 2019
+12) Introduit par le ch. I de l'arrêté du 2 juillet 2019, en vigueur depuis le 1er septembre 2019
+13) Nouvelle numérotation (anciennement 1.03.05) selon le ch. I de l'arrêté du 2 juillet 2019, en
+vigueur depuis le 1er septembre 2019
 2)
 
 12
