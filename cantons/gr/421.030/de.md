@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.030"
 title: "Verordnung über weiter gehende Tagesstrukturen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/52564/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/52566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9880"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über weiter gehende Tagesstrukturen
 (Tagesstrukturverordnung)
-Vom 19. März 2013 (Stand 1. August 2013)
+Vom 19. März 2013 (Stand 1. September 2019)
 
 Gestützt auf Art. 97 des Gesetzes für die Volksschulen des Kantons Graubünden
 (Schulgesetz)1) und Art. 10 des Gesetzes über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden (Kinderbetreuungsgesetz) 2)
@@ -22,7 +22,7 @@ Art. 1
 Geltungsbereich
 1
 Diese Verordnung findet Anwendung auf die Voraussetzungen, die Anerkennung,
-die Planung, die Durchführung und die Finanzierung der weiter gehenden Tages strukturen.
+die Planung, die Durchführung und die Finanzierung der weiter gehenden Tagesstrukturen.
 2
 Vom Geltungsbereich dieser Verordnung sind ausgeschlossen:
 a)
@@ -110,15 +110,36 @@ Art. 7
 Die Angebotspflicht bei Bedarf gilt:
 a)
 während der Schulwochen;
-b)
-von Montag bis Freitag mit Ausnahme der Feiertage;
+
 2
 
 421.030
+b)
 c)
 
+von Montag bis Freitag mit Ausnahme der Feiertage;
 von 07.30 Uhr bis 18.00 Uhr.
 
+Art. 7a *
+3. Blockweises Betreuungsangebot
+1
+Die Schulträgerschaften können die Betreuungsangebote auch blockweise gestalten. Dafür müssen folgende Voraussetzungen erfüllt sein:
+a)
+die Schulträgerschaften haben mindestens 500 Schülerinnen und Schüler oder
+mindestens 12 000 Betreuungseinheiten pro Schuljahr; massgebend sind dabei
+jeweils die Vorjahreszahlen;
+b)
+ein Block dauert ab Beginn oder spätestens ab Ende der Mittagsbetreuung bis
+mindestens 17.00 Uhr;
+c)
+während des Blocks besteht ein zeitlich durchgehender Bedarf von acht Schülerinnen und Schülern pro Betreuungseinheit;
+d)
+nicht beanspruchte Betreuungseinheiten werden den Erziehungsberechtigten
+und dem Kanton gutgeschrieben; die Gutschrift kann auch pauschal erfolgen;
+e)
+bei einer pauschalen Gutschrift findet eine periodische Erhebung des Prozentsatzes während mindestens einer Schulwoche statt.
+2
+Über Ausnahmen von Absatz 1 Litera a entscheidet das Amt.
 Art. 8
 Zuständigkeit der Schulträgerschaften
 1
@@ -150,6 +171,10 @@ Die Anerkennung von Betreuungsangeboten wird gewährt, wenn die Voraussetzungen 
 familienergänzenden Kinderbetreuung im Kanton Graubünden vom 18. Mai 2003
 erfüllt sind.
 3
+
+421.030
+3
+
 Die Anerkennung wird jeweils maximal für die Dauer von vier Jahren ausgespro chen.
 Art. 11
 2. Verfahren
@@ -171,13 +196,8 @@ d)
 Stellenplan und Qualifikation der Mitarbeitenden unter Beachtung der datenschutzrechtlichen Vorgaben;
 e)
 Angaben über Anzahl, Grösse und Ausstattung der Räumlichkeiten;
-3
-
-421.030
 f)
-
 Tarifordnung.
-
 Art. 12
 Genehmigung der Tarife
 1
@@ -191,8 +211,7 @@ die betreffenden Betreuungsangebote vorgängig anerkannt wurden;
 b)
 die betreffenden Betreuungsangebote und -zeiten spätestens zwei Monate vor
 Beginn des Schuljahres offiziell publiziert wurden und
-c)
-sie tatsächlich in Anspruch genommen wurden.
+c) * sie tatsächlich in Anspruch genommen beziehungsweise von der Schulträgerschaft vorgängig pauschal festgelegt wurden.
 2
 Der Kanton richtet den Schulträgerschaften folgende Pauschalen pro angebrochene
 Betreuungseinheit aus:
@@ -209,6 +228,9 @@ Die Pauschalen entsprechen dem Stand des Landesindexes der Konsumentenpreise
 von 103,2 Punkten (Basisindex Dezember 2005). Sie können durch das Departement
 der Teuerung angepasst werden, wenn sich der Landesindex der Konsumentenpreise
 um mindestens zehn Prozent verändert.
+4
+
+421.030
 Art. 14
 Beiträge der Erziehungsberechtigten
 1
@@ -224,44 +246,62 @@ Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. August 2013 in Kraft.
 
-4
+5
 
 421.030
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.03.2013
+20.08.2019
+20.08.2019
+
+6
 
 Inkrafttreten
 01.08.2013
+01.09.2019
+01.09.2019
 
 Element
 Erlass
+Art. 7a
+Art. 13 Abs. 1, c)
 
 Änderung
 Erstfassung
+eingefügt
+geändert
 
 AGS Fundstelle
--
-
-5
+2019-017
+2019-017
 
 421.030
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-6
+Art. 7a
+Art. 13 Abs. 1, c)
 
 Beschluss
 19.03.2013
+20.08.2019
+20.08.2019
 
 Inkrafttreten
 01.08.2013
+01.09.2019
+01.09.2019
 
 Änderung
 Erstfassung
+eingefügt
+geändert
 
 AGS Fundstelle
--
+2019-017
+2019-017
+
+7
