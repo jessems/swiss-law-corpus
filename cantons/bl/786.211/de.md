@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "786.211"
 title: "Verordnung über die Öl- und Gasfeuerungskontrolle der Gemeinden"
 lang: "de"
-version: "2011-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/786.211/versions/3479/show_as_json"
+version: "2019-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/786.211/versions/3480/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3552"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Öl- und Gasfeuerungskontrolle der Gemeinden
 
-Vom 08.09.1992 (Stand 01.09.2011)
+Vom 08.09.1992 (Stand 01.09.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 2 \* Durchführung der Kontrollen
 
-<sup>1</sup> Die Gemeinden sorgen dafür, dass die Feuerungsanlagen alle 2 Jahre nach der Luftreinhalte-Verordnung kontrolliert werden. Die Kontrollmessungen können durch Beauftragte der Gemeinde oder im Rahmen von Servicearbeiten durchgeführt werden.
+<sup>1</sup> Die Gemeinden sorgen dafür, dass die Öl- und Gasfeuerungsanlagen periodisch nach den Vorgaben der Luftreinhalte-Verordnung kontrolliert werden. Die Kontrollmessungen können durch Beauftragte der Gemeinde oder im Rahmen von Servicearbeiten durchgeführt werden. \*
 
 <sup>2</sup> Die Messungen müssen nach den Empfehlungen des BAFU und allfälligen ergänzenden Weisungen des Lufthygieneamtes beider Basel durchgeführt werden.
 
@@ -123,6 +123,7 @@ GS 31.118
 | 21.06.2011 | 01.09.2011 | § 8 | totalrevidiert | GS 37.576 |
 | 21.06.2011 | 01.09.2011 | § 9 | totalrevidiert | GS 37.576 |
 | 21.06.2011 | 01.09.2011 | § 10 | totalrevidiert | GS 37.576 |
+| 28.05.2019 | 01.09.2019 | § 2 Abs. 1 | geändert | GS 2019.024 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -130,6 +131,7 @@ GS 31.118
 |---|---|---|---|---|
 | Erlass | 08.09.1992 | 01.10.1992 | Erstfassung | GS 31.118 |
 | § 2 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
+| § 2 Abs. 1 | 28.05.2019 | 01.09.2019 | geändert | GS 2019.024 |
 | § 3 Abs. 2 | 21.06.2011 | 01.09.2011 | aufgehoben | GS 37.576 |
 | § 3 Abs. 3 | 21.06.2011 | 01.09.2011 | geändert | GS 37.576 |
 | § 4 | 18.05.1999 | 01.06.1999 | totalrevidiert | GS 33.666 |
