@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.315"
 title: "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge"
 lang: "de"
-version: "2013-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/212.315/versions/1271/show_as_json"
+version: "2019-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/212.315/versions/2004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19880"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge
 
-Vom 16. September 2005 (Stand 1. Juli 2013)
+Vom 16. September 2005 (Stand 1. September 2019)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 
@@ -28,7 +28,7 @@ beschliesst:
 <sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über folgende Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, mit Sitz in einem der Konkordatskantone: \*
 
 - a) Vorsorgeeinrichtungen des privaten und des öffentlichen Rechts, die an der Durchführung der obligatorischen Versicherung gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG; SR 831.40[^3]) teilnehmen (Art. 48 ff. BVG);
-- b) \* Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89a Abs. 6 ZGB);
+- b) \* Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89a Abs. 6 und 7 ZGB);
 - c) \* Freizügigkeitsstiftungen (Art. 10 Abs. 3 FZV; SR 831.425[^4]);
 - d) \* Säule-3a-Stiftungen (Art. 1 Abs. 1 lit. b und Abs. 3 BVV 3; SR 831.461.3[^5]).
 
@@ -42,7 +42,7 @@ beschliesst:
 
 ###### § 3 Aufgaben im Allgemeinen
 
-<sup>1</sup> Der Aufsichtsbehörde obliegen die ihr durch Bundesrecht übertragenen Aufgaben. Sie führt für die Konkordatskantone die kantonalen Register für berufliche Vorsorge.
+<sup>1</sup> Der Aufsichtsbehörde obliegen die ihr durch Bundesrecht übertragenen Aufgaben. Sie führt für die Konkordatskantone die kantonalen Register für die berufliche Vorsorge. \*
 
 <sup>2</sup> Beim Vollzug der Gesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge ist sie für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz zugewiesen werden.
 
@@ -74,9 +74,9 @@ beschliesst:
 
 ###### § 7 Reglementsprüfung
 
-<sup>1</sup> Gestützt auf Art. 62 Abs. 1 Bst. a BVG und Art. 89a Abs. 6 Ziff. 12 ZGB prüft die Aufsichtsbehörde im Sinne einer generell-abstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen. \*
+<sup>1</sup> Gestützt auf Art. 62 Abs. 1 lit. a BVG und Art. 89a Abs. 6 Ziff. 12 und Abs. 7 Ziff. 7 ZGB prüft die Aufsichtsbehörde im Sinne einer generell-abstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen. \*
 
-<sup>2</sup> Gemäss Art. 53b Abs. 2 BVG prüft die Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung und genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung.
+<sup>2</sup> Gemäss Art. 53b Abs. 2 BVG und Art. 89a Abs. 6 Ziff. 9 ZGB prüft die Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung und genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung. \*
 
 ###### § 8 Aufhebung der Vorsorgeeinrichtung und der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient; Vermögensübertragung und Liquidation \*
 
@@ -93,8 +93,8 @@ beschliesst:
 <sup>1</sup> Die Aufsichtsbehörde verfügt von Gesetzes wegen insbesondere:
 
 - a) \* die Aufsichtsübernahme und die Entlassung von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, aus der Aufsicht;
-- b) die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für berufliche Vorsorge;
-- c) \* die Änderung im und Streichung aus dem jeweiligen kantonalen Register für berufliche Vorsorge;
+- b) \* die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für die berufliche Vorsorge;
+- c) \* die Änderung im und Streichung aus dem jeweiligen kantonalen Register für die berufliche Vorsorge;
 - d) \* die Genehmigung des Schlussberichtes von im jeweiligen kantonalen Register zu streichenden Vorsorgeeinrichtungen;
 - e) die Änderung von Stiftungsurkunden;
 - f) \* den Zusammenschluss und die Aufhebung mit und ohne Liquidation von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen;
@@ -105,7 +105,8 @@ beschliesst:
 <sup>2</sup> Die Aufsichtsbehörde beurteilt ausserdem als Beschwerdeinstanz:
 
 - a) Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen (Normenkontrolle);
-- b) Streitigkeiten betreffend das Recht der versicherten Person auf Informationen.
+- b) \* Streitigkeiten betreffend das Recht der versicherten Person auf Informationen;
+- c) \* die Voraussetzungen, das Verfahren und den Verteilungsplan bei Teil- und Gesamtliquidationen.
 
 # 3. Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen \*
 
@@ -117,7 +118,7 @@ beschliesst:
 
 <sup>1</sup> Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, haben der Aufsichtsbehörde alljährlich ohne Verzug, jedoch spätestens sechs Monate nach Abschluss des Geschäftsjahres, die vollständigen Berichterstattungsunterlagen einzureichen. \*
 
-<sup>2</sup> Die Aufsichtsbehörde legt die Anforderungen an die Berichterstattung in Richtlinien fest.
+<sup>2</sup> … \*
 
 ###### § 13 Reglemente
 
@@ -129,7 +130,7 @@ beschliesst:
 
 ###### § 14 Entscheide der Aufsichtsbehörde
 
-<sup>1</sup> Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG und Art. 89a Abs. 6 Ziff. 19 ZGB). \*
+<sup>1</sup> Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG und Art. 89a Abs. 6 Ziff. 19 und Abs. 7 Ziff. 8 ZGB). \*
 
 ###### § 15 Streitigkeiten und Verantwortlichkeitsansprüche
 
@@ -146,13 +147,17 @@ beschliesst:
 - a) einer jährlichen Aufsichtsgebühr,
 - b) Gebühren für Verfügungen und Dienstleistungen.
 
-<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, in Rechnung gestellt. \*
+<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, oder den Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. \*
 
 ###### § 17 Jährliche Aufsichtsgebühr
 
 <sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 6300 Franken erhoben.
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
+
+###### § 17a \* Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
+
+<sup>1</sup> Die Aufsichtsbehörde belastet die Kosten, die ihr nach den bundesrechtlichen Bestimmungen über die Oberaufsicht als jährliche Aufsichtsabgabe in Rechnung gestellt werden (Art. 64c BVG), den Vorsorgeeinrichtungen weiter.
 
 # 6. Schlussbestimmungen
 
@@ -193,6 +198,18 @@ GS 28, 511
 | 17.05.2013 | 01.07.2013 | § 13 Abs. 1 | geändert | GS 2013/072 |
 | 17.05.2013 | 01.07.2013 | § 14 Abs. 1 | geändert | GS 2013/072 |
 | 17.05.2013 | 01.07.2013 | § 16 Abs. 3 | geändert | GS 2013/072 |
+| 03.06.2019 | 01.09.2019 | § 1 Abs. 1, b) | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 3 Abs. 1 | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 7 Abs. 1 | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 7 Abs. 2 | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 1, b) | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 1, c) | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 2, b) | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 2, c) | eingefügt | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 12 Abs. 2 | aufgehoben | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 14 Abs. 1 | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 16 Abs. 3 | geändert | GS 2019/050 |
+| 03.06.2019 | 01.09.2019 | § 17a | eingefügt | GS 2019/050 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -201,10 +218,12 @@ GS 28, 511
 | Erlass | 16.09.2005 | 01.01.2006 | Erstfassung | GS 28, 511 |
 | § 1 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 1 Abs. 1, b) | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 1 Abs. 1, b) | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
 | § 1 Abs. 1, c) | 17.05.2013 | 01.07.2013 | eingefügt | GS 2013/072 |
 | § 1 Abs. 1, d) | 17.05.2013 | 01.07.2013 | eingefügt | GS 2013/072 |
 | § 1 Abs. 2 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 2 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 3 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
 | § 4 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 5 Abs. 1, a) | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 5 Abs. 1, c) | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
@@ -212,19 +231,29 @@ GS 28, 511
 | § 5 Abs. 1, i) | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 6 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 7 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 7 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
+| § 7 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
 | § 8 | 17.05.2013 | 01.07.2013 | Titel geändert | GS 2013/072 |
 | § 8 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 9 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 10 Abs. 1, a) | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 10 Abs. 1, b) | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
 | § 10 Abs. 1, c) | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 10 Abs. 1, c) | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
 | § 10 Abs. 1, d) | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 10 Abs. 1, f) | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 10 Abs. 2, b) | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
+| § 10 Abs. 2, c) | 03.06.2019 | 01.09.2019 | eingefügt | GS 2019/050 |
 | Titel 3. | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 11 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 12 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 12 Abs. 2 | 03.06.2019 | 01.09.2019 | aufgehoben | GS 2019/050 |
 | § 13 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 14 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 14 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
 | § 16 Abs. 3 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
+| § 16 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
+| § 17a | 03.06.2019 | 01.09.2019 | eingefügt | GS 2019/050 |
 
 [^1]: SR 831.40
 [^2]: BGS 212.31
