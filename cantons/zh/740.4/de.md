@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.4"
 title: "Geschäftsreglement des Verkehrsverbundes des Kantons Zürich"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/740.4-069.html"
+version: "2019-09-01"
+source: "https://zh.odat.ch/cc/740.4-106.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22389"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -68,7 +68,7 @@ Der Verkehrsrat entscheidet über:
 - b. die Festsetzung der Kostenanteile der Gemeinden,
 - c. die Bildung der Verkehrskonferenzen,
 - d. den Abschluss von Verträgen über die Anrechnung von Einnahmenanteilen,
-- e. [^1] den Abschluss von Zusammenarbeits- und Transportverträgen mit den Transportunternehmungen, einschliesslich der Dachorganisation gemäss § 13a Abs. 5 der Angebotsverordnung vom 14. Dezember 1988[^4],
+- e. [^1] den Abschluss von Zusammenarbeits- und Transportverträgen mit den Transportunternehmungen, einschliesslich der Dachorganisation gemäss § 13 a Abs. 5 der Angebotsverordnung vom 14. Dezember 1988[^4],
 - f. die Einleitung von Submissionsverfahren für die Vergabe geeigneter Transportleistungen an private Transportunternehmungen,
 - g. [^1] die Genehmigung des jährlichen Voranschlags und der Jahresrechnung der Transportunternehmungen sowie der Abgeltungen gemäss § 9 des Gesetzes über den öffentlichen Personenverkehr vom 6. März 1988[^3],
 - h. den Erlass von Richtlinien und Weisungen zur internen Organisation des Verkehrsverbundes,
@@ -77,8 +77,8 @@ Der Verkehrsrat entscheidet über:
 - l. einen eigenständigen jährlichen Geschäftsbericht,
 - m. [^5] die Bewilligung von Ausgaben, die Übernahme von Verpflichtungen, die Vergabe von Arbeiten und Aufträgen, sofern im Einzelfall der Betrag von Fr. 1 000 000 für einmalige und von Fr. 200 000 für jährlich wiederkehrende Ausgaben nicht überschritten wird,
 - n. die Bestimmung der Anweisungsberechtigten und des Rechnungsführers sowie deren Stellvertreter,
-- o. [^5] die Anhebung und vergleichsweise Erledigung von Prozessen mit einem Fr. 400 000 nicht übersteigenden Streitwert,
-- p. [^6] Rekurse gegen Anordnungen von Verkehrsunternehmen, die sich auf Bestimmungen der Verordnung über die Videoüberwachung im öffentlichen Verkehr vom 1. November 2006[^7] stützen und gegen die kein anderes Rechtsmittel gegeben ist.
+- o. [^5] die Anhebung und vergleichsweise Erledigung von Prozessen mit einem Fr. 400 000 nicht übersteigenden Streitwert.
+- p. . . .[^6]
 
 ###### § 8 c. Geschäfte mit Genehmigungsvorbehalt
 
@@ -86,7 +86,7 @@ Das im Kompetenzbereich des Verkehrsrates erlassene Geschäftsreglement sowie de
 
 ###### § 9 d. Geschäfte zuhanden des Regierungsrates
 
-Der Verkehrsrat und die Direktion der Volkswirtschaft erstatten dem Regierungsrat Bericht und stellen ihm Antrag gemäss § 28 Absatz 2 des Gesetzes betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899[^8].
+Der Verkehrsrat und die Direktion der Volkswirtschaft erstatten dem Regierungsrat Bericht und stellen ihm Antrag gemäss § 28 Absatz 2 des Gesetzes betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899[^7].
 
 # II. Direktion des Verkehrsverbundes
 
@@ -124,14 +124,15 @@ Der Direktor setzt für genau umschriebene Aufgaben Fachkommissionen ein, die si
 
 ###### § 16 Inkrafttreten
 
-Dieses Geschäftsreglement tritt nach der Genehmigung durch den Regierungsrat in Kraft[^9].
+Dieses Geschäftsreglement tritt nach der Genehmigung durch den Regierungsrat in Kraft[^8].
 
 [^1]: Fassung gemäss RRB vom 19. Mai 2010 (OS 65, 296; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
 [^2]: OS 51, 241.
 [^3]: LS 740.1.
 [^4]: LS 740.3.
 [^5]: Fassung gemäss B vom 14. November 1996 (OS 55, 445). In Kraft seit 27. November 1996.
-[^6]: Eingefügt durch RRB vom 19. Mai 2010 (OS 65, 296; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
-[^7]: LS 740.12.
-[^8]: LS 172.1.
-[^9]: Vom Regierungsrat genehmigt am 17. Oktober 1990 (OS 51, 244).
+[^6]: Aufgehoben durch B vom 29. April 2019 (OS 74, 479; ABl 2019-07-19). In Kraft seit 1. September 2019.
+[^7]: LS 172.1. Heute: Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR).
+[^8]: Vom Regierungsrat genehmigt am 17. Oktober 1990 (OS 51, 244).
+[^9]: LS 740.12.
+[^10]: Eingefügt durch RRB vom 19. Mai 2010 (OS 65, 296; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
