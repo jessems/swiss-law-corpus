@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "150.110"
-title: "Regolamento di applicazione della legge sull’esercizio dei diritti politici"
+title: "Regolamento sull’esercizio dei diritti politici"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/101119/it"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/101124/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19714"
 format: "pdf"
 ---
@@ -12,746 +12,380 @@ format: "pdf"
 150.110
 
 Regolamento
-di applicazione della legge sull’esercizio dei diritti politici
-(RALEDP)1
-(del 18 novembre 1998)
+sull’esercizio dei diritti politici
+(REDP)
+(del 5 giugno 2019)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la Legge sull’esercizio dei diritti politici del 7 ottobre 1998,
-su proposta del Dipartimento delle istituzioni,
+vista la legge sull’esercizio dei diritti politici del 19 novembre 2018 (LEDP),
 decreta:
-A. Disposizioni generali
-Autorità competente2
-1Per l’applicazione della legge sull’esercizio dei diritti politici il Consiglio di Stato si
-Art. 13
-avvale della Cancelleria dello Stato.
-2…
-3La Cancelleria dello Stato coordina l’organizzazione delle elezioni politiche cantonali e comunali e
-ne cura la pubblicazione dei risultati in internet.4
-B. Catalogo elettorale
-Forma e contenuto
-1I Comuni allestiscono un unico catalogo elettorale federale, cantonale e comunale.
+Autorità competente
+Art. 1
+Per l’applicazione della legge sull’esercizio dei diritti politici del 19 novembre 2018 e per
+l’organizzazione delle votazioni e delle elezioni il Consiglio di Stato si avvale della Cancelleria dello
+Stato.
+Catalogo elettorale
+a) contenuto
+1Le iscrizioni nel catalogo elettorale comprendono il nome e il cognome e la data di
 Art. 2
-2Le iscrizioni degli aventi diritto di voto nel catalogo elettorale avvengono con cognome, nome,
-data completa di nascita, paternità, Comune/i di attinenza, per ordine alfabetico e con numero
-progressivo, con la menzione dei termini di decorrenza o di cessazione del diritto di voto. Per le
-aventi diritto coniugate o vedove, il nome del coniuge sostituisce la paternità.
-3La legge federale sui diritti politici degli Svizzeri all’estero e la relativa ordinanza regolano la
-procedura di iscrizione dei cittadini all’estero; per ogni iscrizione è fatta una menzione nel
-catalogo.
-4Una menzione viene pure fatta per il diritto di voto in materia cantonale e comunale del cittadino
-interdetto per il quale è stata riconosciuta la capacità di discernimento ai sensi dell’art. 12 della
-legge.
-Notifica
-1Il Municipio che procede all’iscrizione nel catalogo elettorale di un cittadino per la sua
+nascita; il catalogo elettorale indica se l’avente diritto di voto è iscritto quale cittadino all’estero.
+2Nei Comuni divisi in più comprensori di elezione e in quelli nei quali le candidature possono essere
+suddivise in circondari elettorali, il catalogo elettorale comprende l’indicazione del circolo o della
+frazione (quartiere) di domicilio; il catalogo elettorale deve poter essere diviso in tali comprensori.
+3Nel catalogo elettorale sono iscritti gli aventi diritto di voto e i cittadini che acquisiscono tale diritto
+nel corso dell’anno.
+4Il catalogo elettorale deve poter essere estratto in ordine alfabetico.
+5Nel catalogo elettorale sono iscritte le date di decorrenza e di cessazione dei diritti politici.
+6Le iscrizioni e le radiazioni non hanno effetto retroattivo.
+7I Comuni si coordinano nelle iscrizioni e nelle radiazioni; il Comune che iscrive una persona nel
+catalogo elettorale ne dà immediata notifica al Comune del domicilio precedente.
+b) consultazione
+1Ogni avente diritto di voto del Comune può consultare il catalogo elettorale negli orari
 Art. 3
-condizione di domiciliato, deve notificare al Municipio del precedente domicilio l’avvenuta
-iscrizione.
-2 …5
-Consultazione
-1Il catalogo elettorale può essere consultato da ogni avente diritto di voto del Comune
-Art. 46
-durante gli orari di apertura della Cancelleria comunale.
-2Ogni cittadino attivo del Comune può ottenere a sue spese una copia del catalogo elettorale.
-Attestazione di capacità elettorale
+di apertura della Cancelleria comunale ma non ne può ottenere copia o estratti; è riservata la
+legislazione federale.
+2L’avente diritto di voto del Comune che agisce per un partito politico o un comitato costituitosi per
+una votazione popolare può ricevere una copia del catalogo elettorale per l’uso nell’ambito
+dell’esercizio dei diritti politici, nel rispetto dei principi della protezione dei dati personali; il Comune
+può percepire un emolumento.
+c) conservazione
+Art. 4
+I dati del catalogo elettorale devono essere conservati per almeno dieci anni.
+Convocazione delle assemblee
 Art. 5
-L’attestazione di capacità elettorale è un estratto del catalogo elettorale con la quale si
-certifica il diritto di voto dell’elettore che chiede di votare nel Comune di residenza.
-Titolo modificato dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503.
-Nota marginale modificata dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-3 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588; precedente modifica: BU
-2012, 356.
-4 Cpv. modificato dal R 11.7.2012; in vigore dal 13.7.2012 - BU 2012, 356.
-5 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-6 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-1
-2
-
-1
-
-150.110
-
-Capacità di discernimento
-1Accertata la capacità di discernimento di un interdetto, la stessa è presunta essere
-Art. 6
-data anche per successive elezioni o votazioni cantonali o comunali, salvo decisione contraria
-dell’Autorità competente.
-2Il diritto di voto è ammesso in presenza di una decisione in tal senso cresciuta in giudicato e
-notificata al Comune di domicilio dalla Commissione giuridica prevista dalla LASP. In base a
-questa decisione il Comune procederà ad aggiornare il catalogo elettorale ai sensi e nei termini
-dell’art. 8 LEDP.7
-C. Convocazione delle Assemblee
-Per le elezioni comunali
-Art. 7
-La risoluzione municipale relativa alla convocazione dell’Assemblea deve contenere,
-oltre a quanto previsto dalla legge, l’indicazione di tutti i termini determinanti per le singole
-operazioni preparatorie dell’elezione; in particolare:
-a) il termine per il ritiro di proposte e candidati al fine di permettere l’elezione tacita;
-b) il termine per la rinuncia alla candidatura;
-c) …;8
-d) i termini e le modalità per l’esercizio del diritto di voto agevolato;
-e) l’indicazione degli orari di apertura della cancelleria per il deposito degli atti concernenti
-l’elezione.
-Elezione dei giudici di pace
-Art. 7a9 La Cancelleria dello Stato è competente per fissare la data e per convocare le
-assemblee per le elezioni dei giudici di pace e dei giudici di pace supplenti.
+La convocazione indica il termine per il ritiro delle proposte di lista e di candidatura e i
+termini per l’esercizio del diritto di voto.
 Revoca della convocazione
-Art. 8
-L’Autorità competente per la convocazione delle Assemblee procede alla revoca
-quando, per cause materiali o giuridiche, non si facesse luogo alla votazione o all’elezione.
-D. Uffici elettorali
-Determinazione
-1Riservato quanto previsto dall’art. 22 cpv. 2 della legge, la determinazione del numero
-Art. 9
-degli Uffici elettorali deve essere effettuata al più tardi entro 15 giorni dall’elezione o dalla
-votazione.
-2Nelle elezioni con spoglio cantonale la Cancelleria dello Stato fissa il numero degli uffici
-elettorali.10
-Composizione e comunicazioni
-Art. 10
-Il Municipio, prima dell’apertura delle operazioni di voto, informa tutti gli interessati sulla
-composizione degli Uffici elettorali compresa l’indicazione dei supplenti; analoga comunicazione
-va fatta al rappresentante di ogni lista.
-Chiamata dei supplenti
-Art. 11
-L’intervento dei supplenti è disciplinato dall’Ufficio elettorale, ritenuto che non può
-essere ammessa la presenza contemporanea di membro e di supplente.
-Segretario
-Art. 12
-Il Municipio mette a disposizione di ogni Ufficio elettorale il personale necessario per la
-tenuta del verbale, la registrazione dei votanti e le operazioni di spoglio.
-Uffici incompleti
-Art. 13
-Il Presidente ha la facoltà di assumere altri cittadini nel caso in cui l’Ufficio elettorale
-risultasse incompleto all’apertura delle operazioni di voto.
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-Lett. abrogata dal R 23.12.2003; in vigore dal 1.1.2004 - BU 2003, 512.
-9 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-10 Cpv. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-7
-8
+1La revoca della convocazione delle assemblee è pronunciata dall’autorità che ha deciso
+Art. 6
+la convocazione ed è pubblicata nel Foglio ufficiale o, nelle votazioni e elezioni comunali, all’albo
+comunale.
+2Nel caso di elezione comunale con il sistema proporzionale, il Municipio comunica immediatamente
+alla Cancelleria dello Stato i casi in cui la convocazione dell’assemblea deve essere revocata.
+Elezione dei giudici di pace
+Art. 7
+La Cancelleria dello Stato fissa la data e convoca le assemblee per l’elezione dei giudici
+di pace e dei loro supplenti.
 
+1
+
+150.110
+Materiale di voto
+a) scheda ufficiale
+1Nelle votazioni, sulla scheda ufficiale figurano la data della votazione e il quesito con lo
+Art. 8
+spazio per l’espressione del voto; se l’avente diritto di voto deve scegliere tra il testo dell’iniziativa
+popolare e quello di un controprogetto, oppure tra due varianti, il voto si esprime mediante
+l’apposizione di una croce nella casella che affianca il testo scelto.
+2Nelle elezioni con il sistema proporzionale, sulla scheda ufficiale figurano la data dell’elezione,
+l’autorità o la carica da eleggere, il numero e la denominazione delle liste e il numero, il cognome e
+il nome dei candidati; qualora non sia possibile riportare tutte le liste sul recto della scheda, il numero
+di liste sulle due facce della scheda deve essere equilibrato. Nel caso di elezione comunale con
+spoglio cantonale, il Municipio confeziona la scheda attenendosi alle indicazioni della Cancelleria
+dello Stato.
+3Nelle elezioni con il sistema maggioritario, sulla scheda ufficiale figura la data dell’elezione,
+l’autorità o la carica da eleggere, il cognome, il nome, l’anno di nascita, il Comune di domicilio dei
+candidati e l’eventuale denominazione in forma abbreviata del gruppo politico; in presenza di un
+numero elevato di candidati, può essere assegnato loro un numero progressivo.
+4Nell’elezione del Consiglio nazionale, sulle schede ufficiali figurano la data dell’elezione e l’autorità
+da eleggere; le schede prestampate indicano inoltre il numero e la denominazione della lista e le
+eventuali congiunzioni e sotto-congiunzioni, il nome, l’anno di nascita, la professione e il Comune di
+domicilio del candidato.
+5Nel caso di candidatura di uno Svizzero all’estero, figura anche l’indicazione del Comune del
+domicilio politico.
+6Non è ammesso l’uso di altre schede.
+b) nelle elezioni
+1Nelle elezioni l’autorità può allestire delle schede facsimile, le quali devono essere
+Art. 9
+confezionate in modo da distinguerle dalle schede ufficiali.
+2Il materiale di voto delle elezioni cantonali e comunali con il sistema proporzionale include l’elenco
+delle liste e dei candidati. I candidati possono essere designati anche con il cognome e il nome con
+i quali la persona è politicamente o comunemente conosciuta, l’indicazione del gruppo politico di
+appartenenza o la qualifica di indipendente qualora nella denominazione della lista appaiano tali
+definizioni, la professione e la località di domicilio (ex Comune).
+3Nelle elezioni per il rinnovo integrale degli organi legislativi e esecutivi cantonali e comunali, alle
+istruzioni di voto sono annesse brevi informazioni sul sistema istituzionale e sulla rappresentanza
+negli organi legislativi e esecutivi.
+c) nelle votazioni
+1Il Consiglio di Stato o, nelle votazioni comunali, il Municipio redige un documento di
+Art. 10
+presentazione degli oggetti posti in votazione con le spiegazioni.
+2L’informazione deve essere succinta, oggettiva, accurata, attrattiva, comprensibile e, per quanto
+possibile, tenere conto delle diverse opinioni.
+3L’opuscolo informativo contiene:
+a) una breve presentazione dell’oggetto con il testo sottoposto al voto e la domanda che figura
+sulla scheda;
+b) un testo con le argomentazioni a favore dell’oggetto;
+c) un testo con le argomentazioni contrarie all’oggetto;
+d) le eventuali raccomandazioni di voto del Gran Consiglio e del Consiglio di Stato o, nelle
+votazioni comunali, del Consiglio comunale e del Municipio.
+4Nel caso in cui il testo sottoposto al voto non possa, per lunghezza o per altri motivi, essere
+riprodotto nell’opuscolo informativo, questo può limitarsi a riassumere il contenuto delle parti
+essenziali del testo sottoposto al voto; in tale caso la documentazione completa deve essere
+consultabile nella Cancelleria dello Stato o nella cancelleria comunale, indicandolo nell’opuscolo
+informativo.
+5Il Consiglio di Stato o, nelle votazioni comunali, il Municipio, di regola coinvolge nella redazione del
+testo a sostegno della domanda di iniziativa o di referendum il comitato promotore della domanda;
+in tale caso, la Cancelleria dello Stato o il Municipio fissa un termine di almeno dieci giorni per la
+consegna della proposta di testo; il Consiglio di Stato può rifiutare o modificare testi o espressioni
+lesive dell’onore, manifestamente contrarie alla verità oppure troppo lunghe.
+6Nelle votazioni cantonali, la presentazione dell’oggetto e il testo a sostegno della posizione delle
+autorità è redatto dal dipartimento competente per materia entro il termine, di regola di almeno dieci
+giorni, fissato dalla Cancelleria dello Stato.
 2
 
 150.110
 
-Contenuto del verbale e
-dell’elenco dei votanti
-1Il verbale deve contenere:
+d) in generale
+1La Cancelleria dello Stato emana le direttive sul materiale di voto.
+Art. 11
+2Il Cantone mette a disposizione dei Comuni le buste di voto e le buste di trasmissione.
+Voto accompagnato
+Art. 12
+Il certificato medico è un criterio da considerare per la decisione di ammissione al voto
+accompagnato.
+Uffici elettorali
+a) numero
+Art. 13
+Il numero degli uffici elettorali nelle elezioni con spoglio cantonale è stabilito dalla
+Cancelleria dello Stato.
+b) composizione
+1I candidati non possono far parte degli uffici elettorali.
 Art. 14
-a) la composizione dell’Ufficio elettorale, incluso il segretario;
-b) il cognome e il nome dei delegati dei gruppi;
-c) il numero degli iscritti in catalogo e quello dei votanti;
-d) lo svolgimento cronologico delle operazioni di voto e di spoglio;
-e) le osservazioni e le contestazioni dei membri dell’Ufficio elettorale e dei delegati dei gruppi;
-f) le decisioni dell’Ufficio elettorale succintamente motivate;
-g) i risultati della votazione o dell’elezione;
-h) la proclamazione dei risultati.
-2Il verbale, con i relativi annessi, è firmato dai membri dell’Ufficio elettorale, dal segretario e dai
-delegati.
-3I cittadini che partecipano all’elezione o alla votazione sono iscritti con una numerazione
-progressiva nell’elenco dei votanti con cognome, nome, paternità e, se necessario, data completa
-di nascita. Per le aventi diritto coniugate o vedove, il nome del coniuge sostituisce la paternità.
-Vengono menzionati il voto per corrispondenza e il voto accompagnato, quest’ultimo con
-l’indicazione del cognome e nome della persona che ha accompagnato.11
-E. Delegati, locali di voto e urne
-Delegati
-1Ogni gruppo ha diritto a un delegato e a un supplente per ogni Ufficio elettorale.
+2Gli uffici elettorali del voto per corrispondenza possono essere composti dalle medesime persone.
+c) ufficio elettorale incompleto
+1In caso di necessità di completare l’ufficio elettorale, il presidente convoca i membri
 Art. 15
-2Il delegato ha diritto di assistere a tutte le operazioni di voto e di spoglio; ha diritto di firmare il
-verbale, ma non ha diritto di voto in seno all’Ufficio elettorale.
-3I gruppi comunicano al Municipio, di regola almeno 3 giorni prima dell’inizio delle operazioni di
-voto, i nomi dei delegati, dei loro supplenti, gli orari di presenza e l’Ufficio elettorale per il quale
-sono stati designati. Il Municipio trasmette queste informazioni agli Uffici elettorali interessati.
-4Per l’elezione del Consiglio nazionale, nel caso di spoglio in forma raggruppata per più Comuni, il
-rappresentante dei proponenti comunica alla Cancelleria dello Stato entro il penultimo lunedì
-precedente la data delle elezioni i nomi dei delegati e dei loro supplenti e il gruppo di Comuni per il
-quale sono stati designati. La Cancelleria dello Stato trasmette queste informazioni agli Uffici
-elettorali interessati per il tramite dei Municipi. Questi delegati sostituiscono quelli designati a
-livello comunale secondo il capoverso 3 dal momento dell’arrivo del materiale dell’elezione nei
-locali designati per lo spoglio in forma raggruppata.12
-Locali di voto e cabine
+supplenti; in caso di impossibilità di convocare i membri supplenti, il presidente completa l’ufficio
+elettorale con altri cittadini aventi diritto di voto nel Comune o con funzionari del Comune.
+2Non è ammessa la presenza contemporanea di un membro e del suo supplente.
+d) supplenza del presidente
 Art. 16
-I locali di voto e le cabine devono garantire la segretezza del voto.
-Urne
+In assenza del presidente, l’ufficio elettorale è presieduto dal membro più anziano per
+età o, in sua sostituzione, dal membro supplente più anziano per età.
+e) segretario e personale amministrativo
 Art. 17
-Ogni Ufficio elettorale dev’essere dotato di urne separate, portanti in modo visibile
-l’indicazione della singola votazione o elezione.
-F. Materiale di voto
-Schede
-a) per le votazioni in generale
-1La scheda ufficiale per le votazioni contiene, oltre alla data della votazione, il quesito o
+Per le operazioni elettorali e di spoglio, il Municipio mette a disposizione degli uffici
+elettorali secondo necessità un segretario e il personale amministrativo.
+f) convocazione
 Art. 18
-i quesiti sottoposti alla decisione popolare con l’adeguato spazio per l’espressione del voto.
-2Non è ammessa l’utilizzazione di schede con l’indicazione dell’espressione del voto prestampata.
-b) per le votazioni con domanda
-eventuale o varianti
-1Nelle votazioni con domanda eventuale o con varianti gli elettori devono poter
+L’ufficio elettorale, eventualmente per il tramite del presidente, del segretario o della
+cancelleria comunale, comunica tempestivamente ai membri e agli eventuali delegati il giorno e l’ora
+dello svolgimento delle operazioni elettorali.
+Delegati
+1Il membro di un ufficio elettorale non può essere designato quale delegato del
 Art. 19
-rispondere sì o no ad entrambe le domande principali.
-Cpv. modificato dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503.
-Cpv. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588; precedente modifica: BU
-2003, 229.
-11
-12
-
+medesimo o di un altro ufficio elettorale.
+2Il medesimo delegato può essere designato per un solo ufficio elettorale ad eccezione degli uffici
+elettorali del voto per corrispondenza, per i quali la medesima persona può essere designata quale
+delegato di più uffici elettorali.
+3Il medesimo supplente può essere designato per più uffici elettorali, ritenuto che se interviene in
+un ufficio elettorale perde il ruolo di supplente negli altri uffici elettorali.
+4Non è ammessa la presenza contemporanea del delegato e del suo supplente.
+5I candidati possono essere designati quali delegati.
+6Il delegato non ha diritto di voto nell’ufficio elettorale.
+Verbale
+a) contenuto
+1Nel verbale dell’ufficio elettorale figurano:
+Art. 20
+a) la composizione dell’ufficio elettorale, incluso il nome dell’eventuale segretario;
+b) il nome dei delegati;
+c) lo svolgimento cronologico delle operazioni di voto e di spoglio;
+d) i risultati indicati nell’articolo 42 capoverso 1 lettere a-b LEDP e, nelle elezioni con il sistema
+maggioritario, il numero dei voti ottenuti da ciascun candidato;
+e) le osservazioni e le contestazioni dei membri dell’ufficio elettorale e dei delegati;
+f) le decisioni dell’ufficio elettorale succintamente motivate.
+2Nel verbale dell’ufficio elettorale principale figurano:
+a) le informazioni indicate nel capoverso 1 lettere a-c ed e-f;
 3
 
 150.110
-2Alla
-
-domanda eventuale si deve rispondere soltanto con una crocetta; in caso contrario si
-considera che l’elettore non ha risposto a questa domanda.
-3Non è ammessa l’utilizzazione di schede con l’indicazione dell’espressione del voto prestampata.
-c) per le elezioni
-Art. 2013 1La scheda ufficiale per le elezioni a sistema maggioritario contiene: la data
-dell’elezione, la designazione del potere da eleggere, il cognome, il nome, la data di nascita ed il
-domicilio dei candidati.
-2La scheda ufficiale per le elezioni a sistema proporzionale contiene: la data dell’elezione, la
-designazione del potere da eleggere, il cognome, il nome ed il numero del candidato, la
-denominazione e il numero dei gruppi.
-2bisQualora il numero di liste non consenta di riportarle tutte sul recto della scheda, il numero di
-liste stampate sulle due facce della scheda deve essere equilibrato.14
-3Il facsimile della scheda dev’essere confezionato in bianco e nero e in modo da non originare
-possibili confusioni.
-Custodia del materiale di voto
-1Ad ogni sospensione delle operazioni di voto, le urne vengono aperte: le schede
+b) i risultati indicati nell’articolo 42 capoverso 1 lettere a-c LEDP per l’intero Comune.
+3La Cancelleria dello Stato può chiedere che nel verbale figurino ulteriori dati (art. 42 cpv. 3 LEDP).
+b) elenco dei votanti
+1Al verbale dell’ufficio elettorale è allegato l’elenco dei votanti.
 Art. 21
-vengono conteggiate per verificarne la corrispondenza con il numero dei votanti e, con gli elenchi
-dei votanti, rinchiuse in un plico sigillato, firmato dai membri dell’Ufficio elettorale e dai delegati dei
-gruppi. Il materiale di voto viene depositato in luogo sicuro fino al termine delle operazioni di voto.
-2Di tale formalità viene fatta menzione a verbale.
-3…15
-Stampa
-Art. 2216 Nelle elezioni e nelle votazioni comunali il Municipio provvede alla stampa delle schede
-e del materiale di voto secondo le direttive emanate dalla Cancelleria dello Stato.
-G. Presentazione delle candidature
-Termini e luogo
-Art. 2317 1Nelle elezioni federali, cantonali e comunali le proposte di candidati devono essere
-presentate entro le ore 18.00 del decimo lunedì precedente il giorno dell’elezione.
-2Tale termine non vale per:
-a) l’elezione dei Giudici di pace e dei loro supplenti;
-b) l’elezione del Sindaco;
-c) le elezioni complementari comunali con il sistema della maggioranza assoluta.
-3Le proposte di candidati sono presentate in originale:
-a) alla Cancelleria dello Stato per le elezioni federali e cantonali e per i Giudici di pace e i loro
-supplenti;
-b) alla Cancelleria comunale per ogni elezione comunale.
-Estratti del casellario giudiziale18
-Art. 2419 1È valido ai fini della presentazione della candidatura l’estratto del casellario giudiziale
-rilasciato nei sei mesi precedenti la data dell’elezione; esso deve essere presentato in originale
-alla Cancelleria dello Stato.
-2La Cancelleria dello Stato pubblica nel Foglio ufficiale, al più tardi quattro settimane prima la data
-dell’elezione, l’elenco dei candidati riportando ciò che risulta nell’estratto del casellario giudiziale.
-3Per l’elezione del Municipio, la pubblicazione delle liste all’albo comprende le iscrizioni figuranti
-nell’estratto del casellario giudiziale.20
-
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-Cpv. introdotto dal R 6.12.2011; in vigore dal 1.1.2012 - BU 2011, 577.
-15 Cpv. abrogato dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503.
-16 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-17 Art. modificato dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503.
-18 Nota marginale modificata dal R 27.11.2007; in vigore dal 1.1.2008 - BU 2007, 757.
-19 Art. reintrodotto dal R 5.12.2006; in vigore dal 1.1.2007 - BU 2006, 502; precedenti modifiche: BU
-2003, 363; BU 2003, 512.
-20 Cpv. introdotto dal R 27.11.2007; in vigore dal 1.1.2008 - BU 2007, 757.
-13
-14
+2I votanti sono elencati con una numerazione progressiva riportando i dati figuranti nel catalogo
+elettorale.
+3L’elenco dei votanti indica il modo di esercizio del voto; nel caso di voto accompagnato occorre
+indicare il cognome e il nome della persona accompagnante.
+4L’elenco dei votanti non può essere consultato.
+c) altre disposizioni
+1Il verbale e gli allegati sono firmati dai membri dell’ufficio elettorale, dal segretario e dai
+Art. 22
+delegati.
+2Il verbale originale è conservato dal Municipio; l’elenco dei votanti è distrutto dopo la crescita in
+giudicato dei risultati.
+3Nelle votazioni e elezioni cantonali, nell’elezione del Consiglio nazionale e nelle elezioni comunali
+con il sistema proporzionale è redatto anche un esemplare originale da trasmettere alla Cancelleria
+dello Stato.
+Spoglio nell’elezione del Consiglio nazionale
+Art. 23
+Lo spoglio nell’elezione del Consiglio nazionale è effettuato nei Comuni mediante gli
+strumenti informatici messi a disposizione dal Cantone; la Cancelleria dello Stato emana le direttive.
+Uffici cantonali di spoglio
+1All’ufficio cantonale di spoglio possono essere affiancati dei supplenti.
+Art. 24
+2I membri e i supplenti degli uffici cantonali di spoglio sono designati tra gli assessori-giurati.
+Ufficio cantonale di accertamento: delegati
+Art. 25
+Nel caso di elezione comunale con il sistema proporzionale, il rappresentante di ciascuna
+lista presente nel Gran Consiglio ha il diritto di notificare il nome del delegato che assiste alle attività
+dell’Ufficio cantonale di accertamento e del supplente.
+Pubblicazioni in forma elettronica
+1La Cancelleria dello Stato pubblica anche in forma elettronica i dati pubblicati nel Foglio
+Art. 26
+ufficiale concernenti le liste e i candidati, i proponenti e i risultati (art. 42 e 52 LEDP).
+2I dati che figurano nell’articolo 42 capoversi 2 e 3 della legge sono pubblicati in forma elettronica.
+3I dati sui proponenti sono cancellati dalla pubblicazione elettronica dopo la crescita in giudicato dei
+risultati del periodo di elezione successivo; le informazioni sulle iscrizioni figuranti nell’estratto del
+casellario giudiziale sono cancellate dopo l’elezione cui si riferiscono.
+4Il Municipio può pubblicare anche in forma elettronica i dati pubblicati all’albo comunale concernenti
+le liste e i candidati, i proponenti e i risultati, compresi i dati che figurano nell’articolo 42 capoverso
+3 della legge; i dati sono cancellati entro i termini indicati nel capoverso 3.
+Materiale di voto
+a) conservazione
+1Il Municipio è responsabile della custodia del materiale di voto e del materiale votato e
+Art. 27
+provvede affinché sia conservato in modo sicuro; l’ufficio elettorale si accerta della conservazione
+sicura del materiale di voto.
+2L’accesso al materiale di voto e votato deve essere limitato alle persone che si occupano delle
+operazioni elettorali.
+3I verbali degli uffici elettorali sono conservati anche dopo la crescita in giudicato dei risultati.
+b) distruzione
+1Dopo la crescita in giudicato dei risultati, il Consiglio di Stato o il Municipio provvede alla
+Art. 28
+distruzione:
+a) delle schede;
+b) dell’elenco dei votanti allegato al verbale;
+c) delle carte di legittimazione.
 
 4
 
 150.110
+2La distruzione del materiale votato è ordinata dalla Cancelleria dello Stato dopo la crescita in
+giudicato dei risultati e dopo l’eventuale autorizzazione della Confederazione; nel caso di votazioni
+o elezioni comunali con il sistema maggioritario la distruzione è ordinata dal Municipio.
+3La Cancelleria dello Stato, la cancelleria comunale o il servizio comunale competente redige il
+verbale della distruzione del materiale.
 
-Cauzione
-Art. 25
-All’atto della presentazione delle candidature la dichiarazione della Cancelleria di cui
-all’art. 61 cpv. 2 della legge viene completata con la ricevuta della cauzione.
-Rinuncia alla candidatura
-Art. 26
-La rinuncia alla candidatura di cui all’art. 64 della legge non dà diritto alla sostituzione
-da parte dei proponenti.
-Art. 27
-
-…21
-H. Esercizio del diritto di voto e agevolazioni
-
-Esercizio del diritto di voto: legittimazione
-Art. 2822 L’elettore, se necessario, deve documentare la propria identità all’Ufficio elettorale
-presentando il passaporto, la carta d’identità o altro documento che consenta la sua
-identificazione; nel caso di votazioni consegna inoltre la carta di legittimazione di voto.
-Voto accompagnato
+Luogo e termine di deposito delle proposte
+1Le proposte di lista e di candidatura devono essere depositate alla Cancelleria dello
 Art. 29
-L’accertamento dell’incapacità fisica avviene ad opera dell’Ufficio elettorale di caso in
-caso, anche in presenza di un’attestazione medica.
-Art. 30-31 …23
+Stato o, nel caso di elezione comunale, alla cancelleria comunale entro le ore 18.00 del lunedì
+stabilito dal Consiglio di Stato o, nelle elezioni comunali con il sistema maggioritario, dal Municipio;
+è riservato l’articolo 83 capoverso 2 della legge.
+2Il termine di presentazione deve cadere in un lunedì tra l’ottavo e il dodicesimo lunedì precedente
+il giorno dell’elezione.
+Ricevuta
+Art. 30
+La dichiarazione attestante il deposito della proposta di lista o di candidatura riporta la
+documentazione mancante.
+Obblighi del rappresentante
+Art. 31
+All’atto di deposito della proposta di lista o di candidatura il rappresentante notifica
+l’indirizzo postale al quale devono essere intimate le decisioni e l’eventuale indirizzo di posta
+elettronica per la comunicazione secondo l’articolo 49 capoverso 3 della legge.
+Proponenti
 Art. 32
-…24
-Voto per corrispondenza25
-Art. 3326 1…
-2Il modulo della busta di trasmissione è stabilito dalla Cancelleria dello Stato.27
-3…
-4…
-5…
-6Il Sindaco deve conservare le buste di trasmissione chiuse e sotto custodia e le consegna
-all’Ufficio elettorale che procede alle attività di sua competenza.
-7La Cancelleria dello Stato può emanare prescrizioni sulle modalità di custodia del materiale di
-voto e sulla registrazione nell’elenco dei votanti.28
-Voto per corrispondenza nelle elezioni federali
-e cantonali: cittadini all’estero29
-1Per poter votare per corrispondenza nelle elezioni federali e cantonali i cittadini
+Nelle elezioni cantonali e comunali il numero massimo di proponenti determinante ai fini
+del diritto elettorale e della pubblicazione è quello indicato nell’articolo 45 capoverso 1 della legge
+aumentato di dieci; questa disposizione si applica anche per la proposta di revoca (art. 120 cpv. 1
+e 2 LEDP).
+Dichiarazione di accettazione
+Art. 33
+La dichiarazione di accettazione della candidatura può essere rilasciata con scritto
+separato o mediante l’apposizione della firma sulla proposta di lista o di candidatura.
+Estratto del casellario giudiziale
+1L’estratto del casellario giudiziale deve essere stato rilasciato nei due mesi precedenti
 Art. 34
-all’estero devono ossequiare la procedura di annuncio e di iscrizione nel catalogo elettorale
-prescritte dal diritto federale.30
-2L’annuncio dev’essere rinnovato prima della scadenza di un termine di quattro anni dall’ultima
-notifica, nelle forme stabilite dal diritto federale.
-3Le Cancellerie dei Comuni nel cui catalogo elettorale i cittadini all’estero sono stati iscritti
-secondo la procedura di cui ai capoversi precedenti trasmettono senza indugio a questi ultimi il
-materiale di voto.
-
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-Art. modificato dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-23 Art. abrogati dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503.
-24 Art. abrogato dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503; precedenti modifiche: BU
-2004, 463; BU 2005, 139.
-25 Nota marginale modificata dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503.
-26 Art. modificato dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503.
-27 Cpv. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-28 Cpv. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-29 Nota marginale modificata dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-30 Cpv. modificato dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-21
-22
-
+il termine di deposito delle proposte di lista o di candidatura.
+2Nel caso di elezione prorogata il candidato che aveva già depositato la candidatura per l’elezione
+entro il primo termine può depositare il medesimo estratto del casellario giudiziale purché l’estratto
+sia stato rilasciato al più presto sei mesi prima del nuovo termine di deposito delle proposte.
+3Il Consiglio di Stato o, nelle elezioni comunali, il Sindaco, chiede un estratto del casellario giudiziale
+più recente qualora vi siano elementi che permettano di supporre che il documento depositato non
+sia aggiornato e vi sia il tempo sufficiente per produrre il nuovo documento entro il termine in cui le
+proposte diventano definitive, ritenuto che in caso di mancato deposito si applica l’articolo 49
+capoverso 2 della legge.
+4L’estratto del casellario giudiziale può essere trasmesso in forma elettronica purché consenta
+all’autorità di verificarne l’autenticità.
+Deposito delle decisioni sull’esame delle liste
+1Le decisioni adottate dal Consiglio di Stato o, nelle elezioni comunali, dal Sindaco o dal
+Art. 35
+Municipio sono depositate nella Cancelleria dello Stato o nella cancelleria comunale.
+2Ogni proponente può consultare o ottenere copia delle decisioni che riguardano la proposta da lui
+sottoscritta.
+3Il candidato può consultare o ottenere copia delle decisioni che riguardano la sua candidatura.
+Ordine di successione delle liste e delle candidature
+1Nelle elezioni cantonali e comunali l’ordine di successione delle liste è stabilito
+Art. 36
+estraendo dapprima le liste che partecipano sia all’elezione dell’autorità esecutiva sia a quella
+dell’autorità legislativa, poi quelle che partecipano solo all’elezione dell’autorità esecutiva e infine
+quelle che partecipano solo all’elezione dell’autorità legislativa.
+2Nell’elezione dei giudici di pace e dei giudici di pace supplenti l’ordine di successione dei candidati
+è determinato dall’ordine di deposito delle proposte di candidatura.
 5
 
 150.110
-4Per il resto applicano le disposizioni dell’art. 33 nella misura in cui non siano in contrasto con la
 
-legislazione federale.31
-I. Spoglio comunale
-Conteggio, trasmissione dei risultati
-e del materiale
-1Prima di procedere allo spoglio tutte le schede votate nei giorni in cui hanno avuto
-Art. 35
-luogo le operazioni di voto, e custodite ai sensi dell’art. 21 del presente regolamento, devono
-essere riunite.
-2La Cancelleria dello Stato stabilisce le modalità per la trasmissione dei risultati e l’invio del
-materiale delle votazioni o elezioni cantonali o federali.
-Spoglio informatizzato del Consiglio nazionale
-1Per lo spoglio con programma informatico autorizzato dal Cantone fanno stato le
-Art. 36
-direttive della Cancelleria dello Stato.32
-2L’organizzazione dello spoglio a livello locale rientra nelle responsabilità del Municipio, il quale
-può delegare tale compito al segretario comunale o ad un altro funzionario.
-3I risultati dello spoglio sono pubblicati suddivisi per Ufficio elettorale e con il risultato complessivo
-del Comune; analogamente si procede quando lo spoglio avviene in modo centralizzato per più
-Comuni.
-4Il Municipio, o i Municipi interessati, mettono a disposizione il personale necessario per la ripresa
-dei dati.
-L. Elezioni prorogate
-Procedura33
-1Se nei termini stabiliti per le elezioni generali non viene depositata alcuna proposta di
+Pubblicazione delle liste
+1Le liste e le candidature definitive, con le eventuali iscrizioni figuranti nell’estratto del
 Art. 37
-candidati oppure sono depositate proposte con un numero di candidati inferiore agli eleggendi, il
-Municipio ne fa immediata notifica alla Cancelleria dello Stato, che fissa la nuova data
-dell’elezione e il termine di presentazione delle nuove candidature.34
-2Per l’elezione prorogata, la presentazione delle candidature avviene secondo le norme generali
-con le variazioni che seguono:
-a) all’atto del deposito delle candidature, non si esige la dichiarazione scritta di accettazione da
-parte dei candidati;
-b) il Sindaco avverte immediatamente i candidati della loro candidatura;
-c) ogni candidato può dichiarare al Sindaco entro due giorni dalla ricevuta di tale notifica di
-rifiutare la candidatura; in tal caso il gruppo che lo propone può sostituirlo entro tre giorni dalla
-notifica.
-3…35
-M. Finanziamento dei gruppi politici, delle campagne elettorali cantonali
-e dei candidati
-Comunicazione, termini e pubblicazione
-1La comunicazione di cui all’art. 114 della Legge deve aver luogo annualmente entro il
+casellario giudiziale, sono pubblicate nel Foglio ufficiale o, nel caso di elezione comunale, all’albo
+comunale senza indugio ma al più tardi cinque settimane prima della data dell’elezione.
+2All’albo comunale esse sono pubblicate per un periodo di almeno quindici giorni.
+Rilascio della dichiarazione di fedeltà davanti al giudice di pace
+1Il giudice di pace redige il verbale del rilascio della dichiarazione di fedeltà in due
 Art. 38
-31 gennaio.
-2I finanziamenti che intervengono dopo il termine di cui all’art. 115 devono essere ugualmente
-comunicati alla Cancelleria dello Stato unitamente all’identità dei donatori; la Cancelleria provvede
-alla pubblicazione nel Foglio ufficiale. Analogamente si procede nel caso di cui all’art. 115 cpv. 5.
-N. Iniziative popolari e referendum
-Contenuto e modelli
-1Per la raccolta delle firme possono essere utilizzati i modelli allegati al presente
+esemplari; un esemplare è conservato dal giudice di pace e un esemplare è trasmesso al Municipio.
+2Per il rilascio della dichiarazione di fedeltà il giudice di pace percepisce una tassa di 100 franchi;
+se il rilascio della dichiarazione di fedeltà riguarda il Sindaco o un solo membro del Municipio, la
+tassa ammonta 50 franchi.
+3I capoversi precedenti si applicano per analogia anche al rilascio della dichiarazione di fedeltà dei
+membri e dei supplenti degli uffici patriziali e delle delegazioni consortili.
+Iniziative popolari, referendum e revoca
+a) attestazione del diritto di voto
+1Il funzionario del Comune attesta sulla lista il numero di firme valide e appone la sua
 Art. 39
-regolamento.
-Cpv. modificato dal R 26.11.2013; in vigore dal 1.1.2015 - BU 2013, 503.
-Cpv. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-33 Nota marginale modificata dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-34 Cpv. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588.
-35 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-31
-32
-
-6
-
-150.110
-2In materia di iniziativa la clausola di ritiro incondizionato è del seguente tenore:
-
-“I seguenti promotori sono autorizzati a ritirare incondizionatamente la presente iniziativa ai sensi
-dell’art. 118 della Legge sull’esercizio dei diritti politici del 7 ottobre 1998”.
-Firma
-1L’avente diritto di voto deve scrivere a mano e in modo leggibile il proprio cognome,
+firma e il bollo del Comune.
+2Egli stralcia le firme nulle, indicandone il motivo.
+b) divieto di consultazione
+1Le liste con le firme non possono essere consultate.
 Art. 40
-nome e data di nascita sulla lista e inoltre apporvi la firma.
-2L’avente diritto di voto incapace di scrivere può fare iscrivere il proprio nome e cognome da una
-persona di sua scelta. Questi firma in nome dell’incapace e mantiene il silenzio sul contenuto delle
-istruzioni ricevute; in questo caso nella colonna “firma autografa”, iscrive in stampatello il proprio
-nome con l’indicazione “per ordine” e appone la propria firma.
-Attestazione di validità delle firme
-1Nell’ambito dell’attestazione di validità delle firme il funzionario comunale evidenzia la
+2I promotori della domanda di referendum, iniziativa o revoca possono consultare le firme stralciate
+con i motivi dello stralcio; le altre firme sono rese invisibili.
+c) domande di revoca
 Art. 41
-ragione dello stralcio di una firma con menzione, a lato della stessa, di uno dei seguenti motivi:
-a) ripetuta;
-b) non identificabile o illeggibile;
-c) di stessa mano;
-d) non manoscritta;
-e) non figura nel catalogo;
-f) cittadino straniero;
-g) manca la firma autografa;
-h) tardiva;
-i)
-radiata da privati.
-2Il funzionario comunale indica su ogni lista il numero delle firme valide.
-Segretezza e divieto di consultare le liste
-1Il funzionario comunale addetto all’attestazione delle firme deve assicurare il principio
+L’Ufficio presidenziale del Gran Consiglio o, nel caso di domanda di revoca del Municipio,
+la Cancelleria dello Stato può avvalersi della collaborazione delle cancellerie comunali per
+l’attestazione delle firme.
+Iniziativa legislativa e referendum dei Comuni
+1Le adesioni dei Comuni devono essere depositate alla Cancelleria dello Stato entro il
 Art. 42
-della segretezza.
-2Le liste depositate in Municipio non possono essere consultate.
-3Per la messa a disposizione per visione delle liste con le firme stralciate (art. 125 cpv. 2 della
-legge) si devono rendere invisibili le firme valide.
-O. Informazione ai cittadini in occasione delle votazioni
-e delle elezioni popolari cantonali e comunali36
-Opuscolo informativo
-Art. 42a37 In occasione delle votazioni popolari cantonali e comunali, ai cittadini è inviato un
-opuscolo informativo, che viene distribuito con il materiale di voto.
-Principi generali
-Art. 42b38 1L’informazione deve essere succinta, accurata, attraente e comprensibile.
-2Nel limite del possibile bisognerà tener conto delle diverse opinioni.
-Contenuti
-Art. 42c39 1Per le votazioni cantonali, l’opuscolo informativo contiene:
-a) una breve presentazione dell’oggetto sottoposto a votazione;
-b) le argomentazioni alla base della revisione costituzionale, della legge, del decreto legislativo o
-del controprogetto usciti dalle deliberazioni del Gran Consiglio;
-c) le raccomandazioni di voto del Gran Consiglio, con le relative argomentazioni, nel caso di
-iniziativa popolare o di controprogetto;
-d) le argomentazioni del comitato che sostiene l’iniziativa popolare costituzionale o legislativa o il
-referendum;
-
-Titolo modificato dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedente modifica: BU
-1999, 351.
-37 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-38 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-39 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-36
-
-7
-
-150.110
-e)
-
-nel caso di revisione costituzionale che non è stata proposta da un’iniziativa popolare, le
-argomentazioni contrarie espresse durante il dibattito parlamentare o da comitati di cittadini.
-2Se un controprogetto è opposto a un’iniziativa popolare, l’opuscolo informativo riflette l’opinione di
-ambedue i temi del Gran Consiglio e del comitato che ha promosso l’iniziativa, come pure, se del
-caso, l’opinione del comitato che avversa entrambi gli oggetti.
-Competenze e termini
-Art. 42d40 1Entro cinque giorni dalla conclusione delle deliberazioni del Gran Consiglio o dalla
-pubblicazione nel Foglio ufficiale del risultato della domanda di referendum, il Dipartimento
-competente per materia prepara una documentazione e un testo di base all’attenzione della
-Cancelleria dello Stato.
-2La Cancelleria dello Stato assegna agli oppositori o ai comitati che hanno promosso l’iniziativa
-popolare o il referendum un termine di tre giorni per presentare i loro argomenti nella forma e nelle
-dimensioni precisate; essa può rifiutare o modificare dichiarazioni lesive dell’onore,
-manifestamente contrarie alla verità oppure troppe lunghe.
-3La Cancelleria dello Stato può ricorrere ai consigli di un redattore, di un grafico o di un’agenzia di
-comunicazione esterni all’Amministrazione.
-4Il Consiglio di Stato approva sollecitamente il testo definitivo dell’opuscolo informatico da inviare
-ai cittadini.
-Votazioni comunali
-Art. 42e41 1Gli art. da 42b a 42d si applicano per analogia alle votazioni comunali derivanti da
-referendum o da iniziative popolari; l’opuscolo informativo da inviare ai cittadini riflette sia
-l’opinione del Consiglio comunale, sia quella del comitato che ha promosso il referendum o
-l’iniziativa popolare.
-2Il Municipio dirige la procedura preparatoria, interpella i comitati che hanno promosso il
-referendum o l’iniziativa popolare e adotta il testo definitivo dell’opuscolo informativo da inviare ai
-cittadini.
-3Per l’allestimento dell’opuscolo informativo, i termini previsti dall’art. 42d sono raddoppiati, e
-decorrono, nel caso di referendum, dalla pubblicazione all’albo della decisione con la quale il
-Municipio ha riconosciuto la regolarità e la ricevibilità della domanda; nel caso di iniziativa
-popolare, i termini decorrono dalla pubblicazione all’albo della risoluzione del Consiglio comunale.
-4Le disposizioni precedenti si applicano per analogia alle votazioni consultive.42
-Elezioni cantonali e comunali43
-Art. 42f44 Per le elezioni cantonali e comunali l’opuscolo informativo contiene, oltre alle istruzioni
-di voto, informazioni sul sistema istituzionale e sul tema della rappresentanza negli organi
-legislativi ed esecutivi.
-P. Dichiarazione di fedeltà alla Costituzione ed alle leggi45
-Formula per la dichiarazione di fedeltà46
-Art. 42g47 1L’Autorità designata per il rilascio della dichiarazione chiede all’eletto di esprimere la
-propria fedeltà ponendogli la seguente domanda:
-«Dichiara di essere fedele alla Costituzione e alle leggi e di adempiere coscienziosamente tutti i
-doveri del suo ufficio?».
-Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 588; precedente modifica: BU
-1999, 351.
-41 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-42 Cpv. introdotto dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-43
-Nota marginale modificata dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedenti
-modifiche: BU 2000, 359; BU 2003, 363.
-44 Art. modificato dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedente modifica: BU
-2000, 359.
-45 Titolo introdotto dal R 21.3.2000; in vigore dal 24.3.2000 - BU 2000, 95.
-46 Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363; precedente
-modifica: BU 2000, 359.
-47 Art. modificato dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedente modifica: BU
-2000, 359.
-40
-
-8
-
-150.110
-L’eletto risponde: «Lo dichiaro».
-2L’Autorità consegna l’attestato per la firma.
-Gran Consiglio e Consiglio Comunale48
-Art. 42h49 1I deputati al Gran Consiglio, nonché i membri del Consiglio comunale, nella seduta
-costitutiva, rilasciano la dichiarazione di fedeltà alla Costituzione ed alle leggi, firmando il relativo
-attestato che viene loro consegnato.
-2I deputati e i consiglieri comunali che subentrano nel corso della legislatura fanno altrettanto
-all’inizio della prima seduta cui partecipano.
-Subingresso alla carica di municipale50
-Art. 42i51 In caso di subingresso nella carica di municipale o di supplente, il Municipio comunica
-immediatamente il nome del subentrante al Giudice di pace, che convoca tempestivamente
-l’interessato e procede alla proclamazione come nel caso dell’elezione normale, entro il sabato
-successivo alla data del subingresso o della designazione per difetto di subentrante.
-Verbale di proclamazione dei Municipi
-Art. 42l52 Il Giudice di pace tiene un verbale delle operazioni di proclamazione.
-Una copia del verbale viene conservata presso l’archivio della Giudicatura di pace unitamente al
-verbale di proclamazione o alle liste in caso di nomina tacita; la seconda copia viene trasmessa
-dal Giudice al Municipio interessato.
-Tasse
-Art. 42m53 Il Giudice di pace percepisce, a carico del Comune interessato, le seguenti tasse di
-cancelleria:
-a) per la proclamazione o la dichiarazione di fedeltà alla Costituzione ed alle leggi da parte
-dell’intero corpo municipale, fr. 100.–;
-b) per la proclamazione o la dichiarazione di fedeltà alla Costituzione ed alle leggi da parte del
-Sindaco, fr. 50.–;
-c) per la proclamazione o la dichiarazione di fedeltà alla Costituzione ed alle leggi in caso di
-subingresso di municipale o di supplente, secondo il numero dei proclamati, da fr. 20.– a fr.
-100.–.
-Applicazione per analogia
-Art. 42n54 Le disposizioni precedenti si applicano per analogia al rilascio, davanti ai Giudici di
-pace, della dichiarazione di fedeltà alla Costituzione ed alle leggi da parte del Presidente, dei
-membri e dei supplenti degli Uffici patriziali e delle Delegazioni consortili.
+termine di scadenza per la raccolta delle adesioni.
+2Nel caso di competenza del Consiglio comunale, l’adesione deve essere sottoscritta in originale
+dal presidente del Consiglio comunale oppure trasmessa dalla cancelleria comunale, con un estratto
+firmato in originale dal presidente del Consiglio comunale.
+3Nel caso di competenza delegata al Municipio, oltre all’adesione in originale firmata dal Municipio
+stesso, deve essere allegato un estratto delle disposizioni del regolamento comunale che
+conferiscono la delega al Municipio.
+4La pubblicazione dell’accertamento del risultato della domanda include il nome dei Comuni che
+hanno sottoscritto validamente l’iniziativa o il referendum.
+Abrogazione
 Art. 43
-
-...55
-
+Il regolamento di applicazione della legge sull’esercizio dei diritti politici del 18 novembre
+1998 è abrogato.
 Entrata in vigore
 Art. 44
-Ottenuta l’approvazione56 del Consiglio federale, il presente regolamento, unitamente ai
-suoi allegati:
-a) modello di iniziativa popolare cantonale,
-b) modello di domanda di referendum,
+Ricevuta l’approvazione della Confederazione1 in conformità all’articolo 91 capoverso 2
+della legge federale sui diritti politici del 17 dicembre 1976, il regolamento è pubblicato nel Bollettino
+ufficiale delle leggi e entra in vigore il 1° settembre 2019.
 
-Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-Art. modificato dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedenti modifiche: BU
-2000, 95; BU 2000, 359; BU 2003, 363.
-50 Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-51 Art. modificato dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedenti modifiche: BU
-2000, 95; BU 2000, 359; BU 2003, 363.
-52 Art. modificato dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedente modifica: BU
-2003, 363.
-53 Art. modificato dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedente modifica: BU
-2003, 363.
-54 Art. modificato dal R 3.12.2014; in vigore dal 5.12.2014 - BU 2014, 504; precedente modifica: BU
-2003, 363.
-55 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-56 Approvazione federale: 18 novembre 1998 - BU 1998, 401.
-48
-49
-
-9
-
-150.110
-è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
-immediatamente in vigore.57
-Pubblicato nel BU 1998, 394.
-
-A
-Modello/Testo tipo di una lista delle firme per la presentazione
-di una iniziativa popolare a livello cantonale
-PROMOTORI
-
-INIZIATIVA POPOLARE CANTONALE
-[ev. breve introduzione, appello, motivazione dell’iniziativa (facoltativo)]
-Pubblicata sul Foglio Ufficiale n. …. del …………
-I sottoscritti cittadini aventi diritto di voto in materia cantonale, richiamati gli art. 37 della
-Costituzione cantonale e 116 e segg. della Legge sull’esercizio dei diritti politici (LEDP), con la
-presente iniziativa chiedono che:
-… testo…
-
-I seguenti promotori:
-……………. …………….
-……………. …………….
-
-…………….
-…………….
-
-…………….
-…………….
-
-sono autorizzati a ritirare incondizionatamente la presente iniziativa ai sensi dell’art. 118 della
-Legge sull’esercizio dei diritti politici 7 ottobre 1998.
-Rappresentante autorizzato a ricevere le comunicazioni ai sensi dell’art. 116 cpv. 2 della LEDP è
-designato il signor………….
-
-Firme raccolte nel Comune di:
-…………………………………………………
-
-Entrata in vigore: 1° dicembre 1998 - BU 1998, 394.
-Sospensione del Regolamento:
-Cfr. L sull’esercizio dei diritti politici, sospesa dal Tribunale federale dal 4.2.1999 al 1.6.1999 - FU 1999,
-5138.
-57
-
-10
-
-150.110
-N.
-
-Cognome
-
-Nome
-
-Data di nascita
-
-Firma
-autografa
-
-Controllo
-(lasciare in bianco)
+Pubblicato nel BU 2019, 294.
 
 1
-2
-3
-4
-5
+
 6
-7
-8
-9
-10
 
-Termine per la raccolta delle firme: ……………………………..
-Attestazione
-Si attesta che le ………………. firme apposte su questa lista sono tutte di cittadini aventi diritto di
-voto in materia cantonale ed iscritti nel catalogo elettorale del Comune.
-Luogo e data:………………..
-
-Bollo
-ufficiale
-
-Il Funzionario incaricato:
-(firma e funzione)
-
-AVVERTENZA (art. 120 LEDP)
-1.
-
-2.
-3.
-
-L’avente diritto di voto appone la propria firma autografa accanto alle sue generalità, le quali
-devono figurare scritte a mano e leggibili su una lista intestata al proprio Comune di domicilio.
-L’avente diritto di voto incapace di scrivere può fare iscrivere il proprio nome e cognome da
-una persona di sua scelta. Questi firma in nome dell’incapace e mantiene il silenzio sul
-contenuto delle istruzioni ricevute; in questo caso nella colonna «firma autografa», iscrive in
-stampatello il proprio nome con l’indicazione «per ordine» e appone la propria firma.
-Egli può firmare una sola volta la stessa domanda.
-Chiunque contravviene a quanto prescritto dal cpv. 2 è punito dalla Cancelleria dello Stato
-con una multa fino ad un massimo di fr. 1000.--, riservate le penalità previste dal Codice
-penale.
-
-B
-Modello/Testo tipo di una lista delle firme per la presentazione
-di un referendum a livello cantonale
-PROMOTORI
-
-DOMANDA DI REFERENDUM
-[ev. breve introduzione, appello, motivazione del referendum (facoltativo)]
-
-11
-
-150.110
-I sottoscritti cittadini aventi diritto di voto in materia cantonale, richiamati gli art. 42 della
-Costituzione cantonale e 141 e segg. della Legge sull’esercizio dei diritti politici (LEDP), con il
-presente referendum chiedono che:
-… testo…
-NB: il testo deve contenere unicamente:
-– il titolo dell’atto contro il quale è proposto il referendum;
-– l’indicazione, con data e numero del Foglio ufficiale, nel quale il testo è stato pubblicato
-Ev. indicazione supplementare sull’invio delle liste.
-Es.:
-Le liste, anche se incomplete, sono da ritornare in busta chiusa a
-
-entro il ……………………..
-Firme raccolte nel Comune di: …………………………………………………
-N.
-
-Cognome
-
-Nome
-
-Data di nascita
-
-Firma
-autografa
-
-Controllo
-(lasciare in bianco)
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-
-Termine per la raccolta delle firme: ……………………………..
-Attestazione
-Si attesta che le ………………. firme apposte su questa lista sono tutte di cittadini aventi diritto di
-voto in materia cantonale ed iscritti nel catalogo elettorale del Comune.
-Luogo e data: ………………………… Bollo
-ufficiale (firma e funzione)
-
-Il Funzionario incaricato:
-
-AVVERTENZA (art. 143 lett. d / art. 120 LEDP)
-1.
-
-12
-
-L’avente diritto di voto appone la propria firma autografa accanto alle sue generalità, le quali
-devono figurare scritte a mano e leggibili su una lista intestata al proprio Comune di domicilio.
-
-150.110
-
-2.
-3.
-
-L’avente diritto di voto incapace di scrivere può fare iscrivere il proprio nome e cognome da
-una persona di sua scelta. Questi firma in nome dell’incapace e mantiene il silenzio sul
-contenuto delle istruzioni ricevute; in questo caso nella colonna «firma autografa», iscrive in
-stampatello il proprio nome con l’indicazione «per ordine» e appone la propria firma.
-Egli può firmare una sola volta la stessa domanda.
-Chiunque contravviene a quanto prescritto dal cpv. 2 è punito dalla Cancelleria dello Stato
-con una multa fino ad un massimo di fr. 1000.--, riservate le penalità previste dal Codice
-penale.
-
-13
+Approvato dalla Cancelleria federale: 5 agosto 2019 - BU 2019, 294.
