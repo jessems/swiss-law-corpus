@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190801-fr-pdf-a.pdf"
+version: "2019-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er août 2019)
+du 26 octobre 2011 (Etat le 1er septembre 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -97,20 +97,20 @@ Art. 45
 Droits de douane
 
 Les droits de douane qui dérogent au tarif général des douanes selon l’art. 1, al. 1, de
-la loi du 9 octobre 1986 sur le tarif des douanes6 sont fixés dans les annexes 1 et 2.
+la loi du 9 octobre 1986 sur le tarif des douanes sont fixés dans les annexes 1 et 2.
 Art. 5
 
 Droits de douane applicables au sucre
 
 1 Les droits de douane applicables aux numéros tarifaires 1701 et 1702 (annexe 1,
 
-ch. 18) sont fixés par l’OFAG.7
+ch. 18) sont fixés par l’OFAG.6
 2 L’OFAG examine les droits de douane tous les mois et les fixe, en veillant à ce que
 
 les prix du sucre importé, majorés des droits de douane et de la contribution au fonds
 de garantie (art. 16 de la loi du 17 juin 2016 sur l’approvisionnement du pays,
-LAP8), correspondent aux prix du marché dans l’Union européenne, mais au moins à
-7 francs par 100 kilogrammes.9
+LAP7), correspondent aux prix du marché dans l’Union européenne, mais au moins à
+7 francs par 100 kilogrammes.8
 3 Si les prix, majorés des droits de douane et de la contribution au fonds de garantie,
 
 fluctuent dans une certaine fourchette, il n’est pas nécessaire d’adapter les droits de
@@ -124,13 +124,11 @@ fonde notamment sur les informations boursières, sur les prix franco frontière
 6
 7
 8
-9
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3931).
-RS 632.10
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3931).
 RS 531
@@ -147,11 +145,11 @@ Droits de douane applicables aux céréales pour l’alimentation
 humaine
 
 1 Le droit de douane applicable aux céréales du contingent tarifaire no 27, des numéros tarifaires 1001.9921, 1002.9021, 1007.9021, 1008.1021, 1008.2921, 1008.4021,
-1008.5021, 1008.6031 et 1008.9023, est fixé par l’OFAG.10
+1008.5021, 1008.6031 et 1008.9023, est fixé par l’OFAG.9
 2 L’OFAG fixe le droit de douane aux 1er janvier, 1er avril, 1er juillet et 1er octobre,
 
 en veillant à ce que le prix des céréales importées destinées à l’alimentation humaine, majoré du droit de douane et de la contribution au fonds de garantie (art. 10
-LAP11), corresponde au prix de référence de 53 francs par 100 kilogrammes.12
+LAP10), corresponde au prix de référence de 53 francs par 100 kilogrammes.11
 3 Le droit de douane n’est adapté que si les prix du blé importé, majorés du droit de
 
 douane et de la contribution au fonds de garantie dépassent une certaine fourchette.
@@ -169,19 +167,19 @@ tation humaine du contingent tarifaire no 28, des numéros tarifaire 1003.9041,
 1004.9021 et 1005.9021, sont fixés par l’OFAG. L’OFAG examine tous les mois les
 droits de douane et les adapte sur la base de la formule de l’art. 28, al. 1, let. b, dès
 que les droits de douane des aliments pour animaux avec prix-seuils concernés ont
-été adaptés.13
+été adaptés.12
 6 Les droits de douane applicables aux céréales transformées destinées à l’alimen-
 
 tation humaine des numéros tarifaires 1101, 1102, 1103, 1104 et 1107 sont fixés par
 l’OFAG. Ils sont calculés au moyen des valeurs de rendement, sur la base des prélèvements à la frontière appliqués aux matières premières correspondantes des contingents tarifaires no 27 et 28, et majorés d’un supplément d’un montant maximum de
 20 francs par 100 kilogrammes. Les droits de douane des matières premières et ceux
-des produits transformés sont adaptés en même temps.14
+des produits transformés sont adaptés en même temps.13
 
+9
 10
 11
 12
 13
-14
 
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3931).
@@ -199,7 +197,7 @@ Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 
 
 Production agricole
 
-Art. 715
+Art. 714
 
 Système des prix-seuils
 
@@ -224,7 +222,7 @@ douanière.
 2 L’OFAG détermine les prix des produits agricoles franco frontière douanière non
 
 taxés. Il se fonde notamment à cet effet sur les informations boursières et des informations représentatives concernant les prix des différents partenaires commerciaux.
-Art. 916
+Art. 915
 
 Adaptation des droits de douane
 
@@ -255,10 +253,10 @@ Période contingentaire et utilisation de parts d’un contingent tarifaire
 taire ou de la période de l’année durant laquelle l’importation de parts d’un contingent est autorisée.
 3 Les dérogations à l’al. 2 sont réglées à l’art. 16a de l’ordonnance du 26 novembre
 
-2003 sur le bétail de boucherie17.
+2003 sur le bétail de boucherie16.
+14
 15
 16
-17
 
 4
 
@@ -427,7 +425,7 @@ Prix de l’adjudication et délai de paiement
 2 Le délai de paiement est de 90 jours à compter de la date à laquelle la décision est
 
 rendue.
-3 et 4 …18
+3 et 4 …17
 5 Les dérogations sont réglées dans les ordonnances spécifiques par produit relatives
 
 à l’organisation du marché.
@@ -463,7 +461,7 @@ Section 4
 
 Attribution dans l’ordre d’arrivée des demandes
 
-Art. 2219
+Art. 2218
 
 Dépôt des demandes
 
@@ -472,8 +470,8 @@ Dépôt des demandes
 demandes auprès de l’OFAG, les demandes peuvent être déposées comme suit:
 a.
 
+17
 18
-19
 
 à partir du premier jour ouvrable du mois d’octobre précédant le début de la
 période contingentaire;
@@ -499,7 +497,7 @@ début de la libération.
 spécifiques par produit relatives à l’organisation du marché.
 3 Les demandes reçues le même jour sont réputées arrivées en même temps.
 
-Art. 22a20
+Art. 22a19
 
 Exigences relatives au demandeur et à la demande
 
@@ -510,7 +508,7 @@ Art. 23
 Attribution le jour de l’épuisement du contingent tarifaire
 
 Le jour où le contingent tarifaire arrive à épuisement, le solde est réparti proportionnellement entre les demandes du jour.
-Art. 2421
+Art. 2420
 
 Section 5
 Attribution dans l’ordre de réception des déclarations en douane
@@ -521,13 +519,13 @@ déclarations en douane, la déclaration en douane est considérée comme une de
 Section 6
 Absence de réglementation pour l’attribution d’un contingent tarifaire
 ou d’un contingent tarifaire partiel
-Art. 2622
+Art. 2621
 Lorsque l’autorité compétente décide de ne pas réglementer l’attribution d’un contingent tarifaire ou d’un contingent tarifaire partiel déterminé, les ayants droit à des
 parts de ce contingent peuvent effectuer les importations au taux du contingent (TC).
 
+19
 20
 21
-22
 
 8
 
@@ -557,11 +555,11 @@ réception des déclarations en douane.
 2bis Le contingent tarifaire n° 01 (équidés) est libéré en deux tranches échelonnées et
 limitées dans le temps. Les tranches sont libérées comme suit:
 
-a.23 1er janvier au 31 décembre (1re tranche): 3000 animaux auxquels s’ajoute, le
+a.22 1er janvier au 31 décembre (1re tranche): 3000 animaux auxquels s’ajoute, le
 cas échéant, le nombre d’animaux fixé en vertu d’une augmentation du contingent douanier conformément à l’annexe 3, ch. 1;
 b.
 
-1er octobre au 31 décembre (2e tranche): 822 animaux.24
+1er octobre au 31 décembre (2e tranche): 822 animaux.23
 
 3 Les poulains sous la mère (âgés de six mois au plus) peuvent être importés au TC
 
@@ -574,7 +572,7 @@ l’admission temporaire;
 b.
 
 le passeport équin au sens de l’art. 15c de l’ordonnance du 27 juin 1995 sur
-les épizooties25 qui est présenté atteste que le poulain accompagne sa mère.
+les épizooties24 qui est présenté atteste que le poulain accompagne sa mère.
 
 Section 2
 Importation de céréales, de matières fourragères, de paille et de
@@ -589,14 +587,14 @@ Détermination des droits de douane
 dans l’annexe 2:
 a.
 
+22
 23
 24
 25
-26
 
 pour les marchandises avec prix-seuils, il se fonde sur la différence entre le
 prix-seuil ou la valeur indicative d’importation, d’une part, et la somme des
-prix des marchandises non taxés franco frontière douanière et de la contribution au fonds de garantie (art. 10 de la loi du 8 oct. 1982 sur l’approvisionnement du pays, LAP26), d’autre part;
+prix des marchandises non taxés franco frontière douanière et de la contribution au fonds de garantie (art. 10 de la loi du 8 oct. 1982 sur l’approvisionnement du pays, LAP25), d’autre part;
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4191).
 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
@@ -617,12 +615,12 @@ par le pourcentage de sous-produits que la transformation générera.
 
 2 La Direction générale des douanes adapte les droits de douane visés à l’art. 14,
 
-al. 3, de la loi du 18 mars 2005 sur les douanes27 en même temps que l’OFAG
+al. 3, de la loi du 18 mars 2005 sur les douanes26 en même temps que l’OFAG
 détermine ceux visés à l’al. 1.
 3 Le
 
 Département fédéral de l’économie, de la formation et de la recherche
-(DEFR)28 peut fixer des valeurs de rendement pour les produits agricoles et les
+(DEFR)27 peut fixer des valeurs de rendement pour les produits agricoles et les
 produits transformés qui en sont issus en fonction de leur composition.
 
 4 Il peut prévoir que les droits de douane perçus sur les aliments composés pour
@@ -642,11 +640,11 @@ humaine) n’est pas réglementée.
 2 En ce qui concerne les céréales secondaires importées au TC, au moins 15 % de
 
 l’avoine et de l’orge comestibles et au moins 45 % du maïs comestible doivent être
-utilisés pour l'alimentation humaine, en moyenne d’une année civile.29
+utilisés pour l'alimentation humaine, en moyenne d’une année civile.28
 3 Quiconque importe des céréales secondaires selon l’al. 2 est soumis
 
 au respect de
-l’engagement d’emploi conformément aux art. 51 à 54 de l’ordonnance du 1er novembre 2006 sur les douanes30.31
+l’engagement d’emploi conformément aux art. 51 à 54 de l’ordonnance du 1er novembre 2006 sur les douanes29.30
 Art. 30
 
 Contingent tarifaire de blé dur
@@ -660,12 +658,12 @@ la fabrication de pâtes alimentaires; en moyenne, au moins 96 % des fins finots
 fabriqués sur un trimestre civil doivent être utilisés pour la confection de pâtes
 alimentaires.
 
+26
 27
-28
 
+28
 29
 30
-31
 
 10
 
@@ -686,7 +684,7 @@ O sur les importations agricoles
 3 Quiconque importe du blé dur selon l’al. 2 est soumis au respect de l’engagement
 
 d’emploi conformément aux art. 51 à 54 de l’ordonnance du 1er novembre 2006 sur
-les douanes32.33
+les douanes31.32
 Art. 31
 
 Contingent tarifaire de blé panifiable
@@ -714,7 +712,7 @@ prévus aux art. 29, al. 2 et 30, al. 2, ou si elle n’utilise pas les produits
 conformément à l’art. 30, al. 2, le droit de douane hors contingent (THC) applicable
 à la naissance de la créance douanière est perçu sur la différence entre le rendement
 minimal et le rendement effectué. Si ce moment ne peut être déterminé, le droit de
-douane le plus élevé appliqué au cours du trimestre civil concerné est perçu.34
+douane le plus élevé appliqué au cours du trimestre civil concerné est perçu.33
 3 Si une entreprise de transformation ne respecte pas, pour des raisons de qualité, les
 
 rendements minimaux prévus à l’art. 30, al. 2, le droit de douane du numéro tarifaire
@@ -725,9 +723,9 @@ douane le plus élevé appliqué au cours du trimestre civil concerné.
 
 transformation ou des contrôles qu’elle y a effectués.
 
+31
 32
 33
-34
 
 RS 631.01
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
@@ -771,13 +769,13 @@ Attribution des parts de contingents tarifaires partiels
 1 Les parts du contingent tarifaire partiel no 07.1 sont attribuées aux ayants droit
 
 selon le règlement du 22 décembre 1933 concernant les importations en Suisse des
-produits des zones franches35.
+produits des zones franches34.
 2 Le contingent tarifaire partiel no 07.2 est mis aux enchères en deux tranches, la
 
 première permettant d’importer 100 tonnes pendant l’intégralité de la période contingentaire, la deuxième 200 tonnes pendant le second semestre de la période contingentaire uniquement.
 3 Les parts du contingent tarifaire partiel no 07.3 sont attribuées dans l’ordre d’arri-
 
-vée des demandes.36
+vée des demandes.35
 4 Le contingent tarifaire partiel no 07.4 de 100 tonnes est mis aux enchères.
 L’importation de beurre sous ce contingent n’est autorisée que dans des emballages
 de 25 kg au moins.
@@ -786,8 +784,8 @@ réception des déclarations en douane.
 6 L’attribution du contingent tarifaire partiel no 07.6 n’est pas réglementée.
 7 L’attribution du contingent tarifaire no 08 n’est pas réglementée.
 
+34
 35
-36
 
 12
 
@@ -797,7 +795,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1e
 
 O sur les importations agricoles
 
-Art. 35a37
+Art. 35a36
 
 916.01
 
@@ -824,9 +822,9 @@ le cadre d’ententes sur l’utilisation de parts de contingent visées à l’
 4 Les produits importés sous le contingent tarifaire partiel no 07.3 ne doivent être
 utilisés que pour l’alimentation humaine.
 
-Art. 3638
+Art. 3637
 
-Section 439
+Section 438
 Importation de pommes de terre et produits à base de pommes de terre
 Art. 37
 
@@ -855,9 +853,9 @@ produits finis.
 3 La répartition des numéros tarifaires entre les différentes catégories de marchan-
 
 dises du contingent tarifaire partiel no 14.4 est réglée dans l’annexe 1, ch. 9.
+36
 37
 38
-39
 
 Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6107).
@@ -973,22 +971,22 @@ Chapitre 5
 Dérogations au régime du permis d’importation, importations tolérées
 Section 1
 Produits agricoles sans contingent tarifaire
-Art. 4440
+Art. 4439
 
 Dérogations pour les échanges commerciaux
 
 Les produits agricoles qui ne font pas l’objet d’un contingent tarifaire visé à
 l’annexe 3 peuvent être importés sans PGI à raison de 20 kg brut au plus.
-Art. 4541
+Art. 4540
 
 Dérogations concernant le trafic touristique
 
 Les marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars
-2005 sur les douanes42 peuvent être importées sans PGI.
+2005 sur les douanes41 peuvent être importées sans PGI.
 
+39
 40
 41
-42
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6107).
@@ -1032,7 +1030,7 @@ attribuer.
 4 En accord avec l’AFD, l’OFAG peut déléguer entièrement ou partiellement aux
 
 bureaux de douane la compétence de délivrer les autorisations visées à l’al. 2.
-Art. 4743
+Art. 4742
 
 Dérogations concernant le trafic touristique
 
@@ -1040,11 +1038,11 @@ Dérogations concernant le trafic touristique
 
 peuvent être importés sans PGI s’ils répondent à la définition des marchandises du
 trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars 2005 sur les
-douanes44.
+douanes43.
 2 Les importations visées à l’al. 1 ne sont pas imputées au contingent tarifaire à
 
 attribuer.
-Art. 4845
+Art. 4844
 
 Chapitre 6
 
@@ -1060,9 +1058,9 @@ produits agricoles ou l’application d’accords internationaux l’exige, les 
 les chargeurs, les entrepositaires, les transformateurs, les commerçants, les grossistes, les détaillants, les importateurs, les expéditeurs, leurs organisations respectives et leurs services centraux, notamment, peuvent être appelés à collecter et à
 communiquer des données concernant la situation du marché.
 
+42
 43
 44
-45
 
 16
 
@@ -1078,7 +1076,7 @@ O sur les importations agricoles
 2 Les données doivent correspondre à la situation au moment où elles ont été rele-
 
 vées et être vérifiables par les services chargés de l’exécution des mesures.
-Art. 5046
+Art. 5045
 
 Régime et tarif des émoluments
 
@@ -1125,11 +1123,11 @@ Art. 53
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 7 décembre 1998 sur les importations agricoles47 est abrogée.
+1 L’ordonnance du 7 décembre 1998 sur les importations agricoles46 est abrogée.
 2 La modification du droit en vigueur est réglée dans l’annexe 7.
 
+45
 46
-47
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4693).
@@ -1150,7 +1148,7 @@ Disposition transitoire
 
 L’attribution des parts des contingents pour l’année 2012 en vertu de l’art. 24 est
 régie par l’ancien droit.
-Art. 54a48
+Art. 54a47
 
 Disposition transitoire relative à la modification du 26 octobre 2016
 
@@ -1162,7 +1160,7 @@ l’ancien droit pour la période contingentaire 2017.
 table) visées à l’art. 40, al. 3, let. b, et 4, de la période contingentaire 2018, seules les
 importations réalisées durant la période du 1er janvier au 30 juin 2017 sont prises en
 compte.
-Art. 54b49
+Art. 54b48
 
 Disposition transitoire relative à la modification du 18 octobre 2017
 
@@ -1175,11 +1173,11 @@ Art. 55
 Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2012.
-2 L’art. 36 a effet jusqu’au 31 décembre 2018.50
+2 L’art. 36 a effet jusqu’au 31 décembre 2018.49
 
+47
 48
 49
-50
 
 18
 
@@ -1194,7 +1192,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1e
 
 O sur les importations agricoles
 
-Annexe 151
+Annexe 150
 (art. 1, al. 1, 4, 5, al. 1, 7, 10, 13, al. 2, 27, al. 1, 32, al. 1, 34 et 37, al. 3)
 
 Liste des droits de douane applicables lors de l’importation des
@@ -1247,7 +1245,7 @@ semences de bovins
 L’importation des animaux mentionnés ci-après et de sperme de taureau requiert un
 PGI. Les dérogations sont réglées à l’art. 31 de l’ordonnance du 31 octobre 2012 sur
 l’élevage (OE; RS 916.310).
-51
+50
 
 Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), l’annexe de l’O
 du 2 avr. 2014 (RO 2014 979 1201), le ch. II de l’O du 29 oct. 2014 (RO 2014 4001),
@@ -7876,7 +7874,7 @@ pas soumises au régime du PGI
 
 Production agricole
 
-Annexe 252
+Annexe 251
 (art. 4 et 28)
 
 Droits de douane applicables aux marchés des semences
@@ -7925,7 +7923,7 @@ tarifaire
 1103.1912
 1103.1993
 1104.1220
-52
+51
 
 60
 
@@ -7952,26 +7950,26 @@ douane par tarifaire
 0.70
 3.70
 0.00
-1.20 *
-1.20 *
+1.30 *
+1.30 *
 1.00
-2.55 *
+2.75 *
 42.00
 0.00
-10.00 *
+11.00 *
 14.00
 14.00
 0.20
 14.00
 3.00
-0.35
+0.40 *
 57.00
 14.00
-23.00 *
+24.00 *
 16.00
-22.00 *
+23.00 *
 19.00
-20.00 *
+21.00 *
 15.00
 
 0508.0091
@@ -8042,7 +8040,7 @@ douane par tarifaire
 14.00
 0.00
 43.00
-1.00 *
+1.10 *
 0.00
 0.00
 14.00
@@ -8050,12 +8048,12 @@ douane par tarifaire
 0.10
 14.00
 14.00
-12.00 *
-23.55 *
+13.00 *
+23.95 *
+14.00
+21.00 *
 14.00
 20.00 *
-14.00
-19.00 *
 20.00
 
 0511.9110
@@ -8104,43 +8102,43 @@ douane par tarifaire
 [1]
 
 0.00
-10.00 *
-9.00
-10.00
-1.00
-10.00
-10.00
-1.00
-10.00
-9.00
-1.00
-0.00
-0.00
-0.00
-0.00
-0.00
-14.00
-14.00
-14.00
-5.50 *
 11.00 *
+9.00
+10.00
+1.00
+10.00
+10.00
+1.00
+10.00
+9.00
+1.00
+0.00
+0.00
+0.00
+0.00
+0.00
 14.00
-2.50 *
+14.00
+14.00
+6.00 *
+12.00 *
+14.00
+2.75 *
 14.00
 14.00
 14.00
 3.00
 0.00
 14.00
-12.00 *
+13.00 *
 14.00
-0.35
-16.00 *
-1.70
+0.40 *
 17.00 *
+1.70
+18.00 *
 20.00
 16.00
-20.00 *
+21.00 *
 
 0511.9911
 0712.9070
@@ -8188,7 +8186,7 @@ douane par
 [1]
 
 3.70
-10.00 *
+11.00 *
 9.00
 1.00
 10.00
@@ -8203,11 +8201,11 @@ douane par
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
+13.00 *
+13.00 *
 10.00
-0.35 *
-1.65 *
+0.35
+1.80 *
 0.00
 14.00
 0.00
@@ -8215,19 +8213,19 @@ douane par
 7.00
 0.10
 14.00
-12.00 *
-0.35
+13.00 *
+0.40 *
 1.40
-19.00 *
-25.00
-23.00 *
-25.00 *
-0.00
-19.00 *
 20.00 *
+25.00
+24.00 *
+25.50 *
+0.00
+20.00 *
+21.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 juil. 2019, en vigueur depuis le
-1er août 2019 (RO 2019 2343).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 août 2019, en vigueur depuis le
+1er sept. 2019 (RO 2019 2645).
 
 916.01
 
@@ -8297,9 +8295,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-23.65 *
+23.95 *
 0.00
-23.65 *
+23.95 *
 2.70
 12.00
 1.70
@@ -8413,9 +8411,9 @@ douane par tarifaire
 (CHF)
 [1]
 
+21.00 *
+27.65 *
 20.00 *
-26.95 *
-19.00 *
 0.00
 0.00
 1.70
@@ -8428,10 +8426,10 @@ douane par tarifaire
 6.70
 0.10
 50.05
-6.00 *
+6.00
 0.10
 60.00
-6.00 *
+6.00
 0.10
 60.00
 0.00
@@ -8530,8 +8528,8 @@ douane par tarifaire
 [1]
 
 20.00
-20.00 *
-18.00 *
+21.00 *
+19.00 *
 8.70
 19.70
 1.70
@@ -8661,10 +8659,10 @@ douane par
 0.00
 0.10
 52.90
-6.00 *
+6.00
 0.10
 52.90
-6.00 *
+6.00
 0.10
 58.30
 1.70
@@ -8750,7 +8748,7 @@ douane par tarifaire
 11.00
 0.00
 0.00
-2.00 *
+2.00
 11.70
 8.70
 0.00
@@ -8798,10 +8796,10 @@ douane par tarifaire
 0.00
 0.00
 0.00
-2.00 *
+2.00
 0.00
-0.00
-161.40 *
+3.00 *
+161.45 *
 11.70
 0.00
 
@@ -8843,12 +8841,12 @@ douane par tarifaire
 0.00
 10.00
 0.00
-3.00 *
+3.00
 0.00
 0.00
 2.70
 0.00
-7.35 *
+8.05 *
 17.70
 
 1513.2991
@@ -8893,8 +8891,8 @@ douane par
 0.00
 0.00
 0.00
-7.35 *
-7.35 *
+8.05 *
+8.05 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -8906,7 +8904,7 @@ sont signalés par un astérisque («*»).
 
 O sur les importations agricoles
 
-Annexe 353
+Annexe 352
 (art. 10 et 27, al. 2bis, let. a)
 
 Contingents tarifaires et contingents tarifaires partiels
@@ -8987,7 +8985,7 @@ contingent tarifaire
 
 05
 05.1
-53
+52
 
 Animaux de boucherie, viande des espèces bovine, chevaline,
 ovine et caprine, nourris principalement à base de fourrages
@@ -9529,7 +9527,7 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 
 O sur les importations agricoles
 
-Annexe 454
+Annexe 453
 (art. 31, al. 2)
 
 Libération du contingent tarifaire de céréales panifiables
@@ -9551,7 +9549,7 @@ Périodes réservées à l’importation au taux du contingent
 4 septembre – 31 décembre
 6 novembre – 31 décembre
 
-54
+53
 
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 6 nov. 2017, en vigueur depuis le
 1er janv. 2018 (RO 2017 6417).
@@ -9562,9 +9560,9 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 6 nov. 2017, en vigueur d
 
 Production agricole
 
-Annexe 555
+Annexe 554
 
-55
+54
 
 70
 
@@ -9619,9 +9617,9 @@ Annexe 7
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…56
+…55
 
-56
+55
 
 72
 
