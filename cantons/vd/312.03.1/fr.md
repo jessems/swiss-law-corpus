@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.03.1"
 title: "TARIF des frais de procédure et indemnités en matière pénale"
 lang: "fr"
-version: "2019-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/922ec1b5-036f-487e-a434-5cfafe30066a/html"
+version: "2019-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/312.03.1?id=7c2d2d66-269c-4024-ace9-c35381c9c875"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18631"
 format: "portal-html"
 ---
@@ -36,7 +36,7 @@ arrête
 <sup>2</sup> Sont notamment des débours:
 
 - 1. les frais imputables à la défense d'office et à l'assistance gratuite ;
-- 2. les frais d'interprète ou de traducteur, l'article 426 alinéa 3 lettre b CPP étant réservé ;
+- 2. les frais d'interprète ou de traducteur, l'article 426 alinéa 3 lettre b CPP[^3] étant réservé ;
 - 3. les frais d'expertise ;
 - 4. les sommes que l'office paie à des tiers mis en œuvre par lui : médecin, entreprise spécialisée, etc. ;
 - 5. les notes établies par les services spécialisés de la police ;
@@ -51,7 +51,7 @@ arrête
 
 ###### Art. 3 Liste de frais et note de frais
 
-<sup>1</sup> Pour chaque affaire, l'office concerné établit une liste de frais indiquant ses émoluments et ses débours. La fourniture de sûretés (art. 125 CPP et 238 CPP) fait l'objet d'un décompte spécial.
+<sup>1</sup> Pour chaque affaire, l'office concerné établit une liste de frais indiquant ses émoluments et ses débours. La fourniture de sûretés (art. 125 CPP[^3] et 238 CPP) fait l'objet d'un décompte spécial.
 
 <sup>2</sup> Pour chaque partie condamnée aux frais, il est établit une note de frais indiquant la somme qu'elle devra payer à l'Etat ; les articles 135 alinéa 4 et 426 alinéa 4 CPP sont réservés.
 
@@ -73,14 +73,14 @@ arrête
 
 <sup>1</sup> Au moment où elle rend sa décision sur le fond, l'autorité pénale porte sur la note de frais la somme résultant de l'addition des frais et des débours de la liste des frais, sous les réserves suivantes:
 
-- 1. lorsqu'il y a plusieurs prévenus, chaque prévenu supporte une part des frais communs et les frais qui lui sont propres. Les frais communs sont répartis proportionnellement entre les prévenus. L'article 418 alinéa 2 CPP est réservé ;
+- 1. lorsqu'il y a plusieurs prévenus, chaque prévenu supporte une part des frais communs et les frais qui lui sont propres. Les frais communs sont répartis proportionnellement entre les prévenus. L'article 418 alinéa 2 CPP[^3] est réservé ;
 - 2. le prévenu ne supporte pas les frais relatifs aux infractions à raison desquelles il est libéré. Les articles 419 et 426 alinéa 2 CPP sont réservés.
 
 <sup>2</sup> L'article 425 CPP est réservé.
 
 ###### Art. 7 Sûretés et avance de frais
 
-<sup>1</sup> L'autorité pénale compétente ordonne la restitution immédiate au prévenu des sûretés libérées. L'article 239 alinéa 2 CPP est réservé. Si la partie a été astreinte à une avance de frais, le solde disponible lui est restitué ou, en cas de condamnation à des frais, est porté en déduction du montant de la note.
+<sup>1</sup> L'autorité pénale compétente ordonne la restitution immédiate au prévenu des sûretés libérées. L'article 239 alinéa 2 CPP[^3] est réservé. Si la partie a été astreinte à une avance de frais, le solde disponible lui est restitué ou, en cas de condamnation à des frais, est porté en déduction du montant de la note.
 
 ###### Art. 8 Communication des frais
 
@@ -96,21 +96,21 @@ arrête
 
 <sup>1</sup> La partie condamnée aux frais et le Ministère public peuvent recourir pour fausse application du tarif.
 
-<sup>2</sup> Le recours s'exerce conformément aux dispositions du titre 9 du Code de procédure pénale suisse.
+<sup>2</sup> Le recours s'exerce conformément aux dispositions du titre 9 du Code de procédure pénale suisse[^3].
 
 ###### Art. 11 Titre à la mainlevée
 
-<sup>1</sup> Les notes de frais et les coupons sont assimilés à une décision judiciaire au sens de l'article 80 LP[^3] .
+<sup>1</sup> Les notes de frais et les coupons sont assimilés à une décision judiciaire au sens de l'article 80 LP[^4] .
 
 # Chapitre II Les émoluments
 
-###### Art. 12 Attestations, copies, photocopies[^4]
+###### Art. 12 Attestations, copies, photocopies[^5]
 
-<sup>1</sup> Pour toutes les opérations relatives à la rédaction d'une attestation ou déclaration qui n'est pas remise d'office, il est perçu un émolument de 50 à 300 francs.
+<sup>1</sup> Pour toutes les opérations relatives à la rédaction d'une attestation ou déclaration qui n'est pas remise d'office, il est perçu un émolument forfaitaire de 30 francs.
 
-<sup>2</sup> Pour les copies, photocopies ou extraits d'actes, certifiés conformes, qui ne sont pas délivrés d'office, il est dû un émolument de 2 francs par page ou fraction de page, mais 20 francs au moins. S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées qu'un franc.
+<sup>2</sup> Pour les copies ou extraits d'actes, certifiés conformes, qui ne sont pas délivrés d'office, il est du un émolument forfaitaire de 30 francs.
 
-<sup>3</sup> Pour les photocopies non certifiées conformes effectuées à la demande d'une partie ou d'un tiers, il est dû 2 francs par page. S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées qu'un franc. Les photocopies effectuées par une partie, son conseil ou un tiers sur un appareil à la disposition du public sont comptées 30 centimes.
+<sup>3</sup> Pour les copies non certifiées conformes effectuées à la demande d'une partie ou d'un tiers, il est dû 2 francs par page. S'il est demandé simultanément plus de cinquante copies, celles qui dépassent ce nombre ne sont comptées qu'un franc. Les copies effectuées par une partie, son conseil ou un tiers sur un appareil à la disposition du public sont comptées 30 centimes.
 
 <sup>4</sup> Pour des recherches dans les archives nécessitant plus d'une demi-heure, il est perçu un émolument de 80 francs pour l'heure initiale ou fraction de celle-ci supérieure à une demi-heure, puis de 30 francs par demi-heure ou fraction de demi-heure ultérieure.
 
@@ -169,7 +169,7 @@ arrête
 <sup>1</sup> L'émolument est établi sur la base du nombre de pages. Par page ou par fraction de page, il est de:
 
 - 110 francs lorsque la Chambre des recours pénale statue en collège
-- 90 francs lorsque l'arrêt est rendu par un juge unique (art. 395 CPP).
+- 90 francs lorsque l'arrêt est rendu par un juge unique (art. 395 CPP[^3]).
 
 <sup>2</sup> L'émolument est réduit de moitié en cas de procédure pénale applicable aux mineurs.
 
@@ -180,7 +180,7 @@ arrête
 - 110 francs lorsque le jugement est rendu par la juridiction d'appel ;
 - 90 francs lorsque le jugement est rendu par un juge unique.
 
-<sup>2</sup> Lorsque la Cour d'appel pénale statue en procédure orale (art. 405 CPP ), il est en outre compté 700 francs par demi-journée d'audience. Si l'audience a duré moins d'une heure, l'émolument est de 400 francs.
+<sup>2</sup> Lorsque la Cour d'appel pénale statue en procédure orale (art. 405 CPP[^3] ), il est en outre compté 700 francs par demi-journée d'audience. Si l'audience a duré moins d'une heure, l'émolument est de 400 francs.
 
 <sup>3</sup> L'émolument est réduit de moitié en cas de procédure pénale applicable aux mineurs.
 
@@ -188,7 +188,7 @@ arrête
 
 <sup>1</sup> Les articles 20 et 21 s'appliquent par analogie aux demandes de révision et de récusation.
 
-# Chapitre III Les débours et indemnités[^5]
+# Chapitre III Les débours et indemnités[^6]
 
 ###### Art. 23 Experts, interprètes, traducteurs, professions médicales et paramédicales
 
@@ -216,9 +216,9 @@ arrête
 
 <sup>2</sup> Le règlement des notes des services de l'Etat fait l'objet d'instructions spéciales. Les notes des polices municipales pour les rapports scientifiques ou techniques sont payées par l'office concerné à la réception du rapport.
 
-###### Art. 26a Indemnités pour les dépenses occasionnées par la défense pénale[^6]
+###### Art. 26a Indemnités pour les dépenses occasionnées par la défense pénale[^7]
 
-<sup>1</sup> Les indemnités allouées selon les articles 429 et suivants CPP à raison de l'assistance d'un avocat comprennent une indemnité pour l'activité de l'avocat ainsi que le remboursement des débours de celui-ci.
+<sup>1</sup> Les indemnités allouées selon les articles 429 et suivants CPP[^3] à raison de l'assistance d'un avocat comprennent une indemnité pour l'activité de l'avocat ainsi que le remboursement des débours de celui-ci.
 
 <sup>2</sup> L'indemnité pour l'activité de l'avocat est fixée en fonction du temps nécessaire à l'exercice raisonnable des droits de procédure, de la nature des opérations effectuées, des difficultés de la cause, des intérêts en cause et de l'expérience de l'avocat.
 
@@ -230,7 +230,7 @@ arrête
 
 <sup>6</sup> Les débours sont fixés selon les dispositions régissant les dépens en matière civile, applicables par analogie.
 
-###### Art. 26b Indemnités du défenseur d'office et du conseil juridique gratuit[^7]
+###### Art. 26b Indemnités du défenseur d'office et du conseil juridique gratuit[^8]
 
 <sup>1</sup> Les indemnités du défenseur d'office et du conseil juridique gratuit sont fixées selon les dispositions régissant l'assistance judiciaire en matière civile, applicables par analogie.
 
@@ -242,11 +242,11 @@ arrête
 
 [^1]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
 [^2]: Historique: Modif. 1 du 18.02.2014 (Modification Al. 1; entrée en vigueur au 01.04.2014)
-[^3]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^4]: Historique: Modif. 3 du 19.03.2019 (Modification Al. 1-3; entrée en vigueur au 01.09.2019)
-[^5]: Historique: Modif. 1 du 18.02.2014 (Modification ; entrée en vigueur au 01.04.2014)
-[^6]: Historique: Modif. 1 du 18.02.2014 (Introduction Art. 26a; entrée en vigueur au 01.04.2014) / Modif. 2 du 19.03.2019 (Modification Al. 1; entrée en vigueur au 01.05.2019; Introduction Al. 6; entrée en vigueur au 01.05.2019)
-[^7]: Historique: Modif. 2 du 19.03.2019 (Introduction tArt; entrée en vigueur au 01.05.2019; Introduction Al. 1; entrée en vigueur au 01.05.2019; Introduction Art. 26b; entrée en vigueur au 01.05.2019)
-[^8]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^9]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^3]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^4]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^5]: Historique: Modif. 3 du 19.03.2019 (Modification Al. 1-3; entrée en vigueur au 01.09.2019)
+[^6]: Historique: Modif. 1 du 18.02.2014 (Modification ; entrée en vigueur au 01.04.2014)
+[^7]: Historique: Modif. 1 du 18.02.2014 (Introduction Art. 26a; entrée en vigueur au 01.04.2014) / Modif. 2 du 19.03.2019 (Modification Al. 1; entrée en vigueur au 01.05.2019; Introduction Al. 6; entrée en vigueur au 01.05.2019)
+[^8]: Historique: Modif. 2 du 19.03.2019 (Introduction tArt; entrée en vigueur au 01.05.2019; Introduction Al. 1; entrée en vigueur au 01.05.2019; Introduction Art. 26b; entrée en vigueur au 01.05.2019)
+[^9]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 [^10]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
