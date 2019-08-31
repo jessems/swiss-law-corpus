@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/15461/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/184066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz
-Vom 9. Februar 1999 (Stand 1. April 2018)
+Vom 9. Februar 1999 (Stand 1. September 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Abs. 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft, *
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841), *
 beschliesst:
 
 1 Organisation der Polizei Basel-Landschaft
@@ -52,7 +53,7 @@ g. * Adjutant,
 h. * Feldweibel mit besonderen Aufgaben,
 i. * Feldweibel,
 j. * Wachtmeister mit besonderen Aufgaben,
-1) GS 29.276, SGS 100
+1) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -128,14 +129,8 @@ Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet die Koordinier
 § 6a *
 Kompetenzübertragungen und Ausbildungsnachweise
 1
-Gesuche
-um
-Übertragung
-des
-Ordnungsbussenwesens
-(§§ 7 ff.
-Polizeigesetz3)) oder zur Führung einer Gemeindepolizei (§§ 7f ff.
-Polizeigesetz4)) sind bei der Sicherheitsdirektion einzureichen.
+Gesuche um Übertragung des Ordnungsbussenwesens (§§ 7 ff. Polizeigesetz3)) oder zur Führung einer Gemeindepolizei (§§ 7f ff. Polizeigesetz4)) sind
+bei der Sicherheitsdirektion einzureichen.
 2
 Die Verantwortung für das Vorhandensein der gesetzlich geforderten Ausbildungen liegt bei der Gemeinde.
 3
@@ -164,10 +159,10 @@ Die Polizei Basel-Landschaft bietet für Private und Gemeindeangestellte Ordnung
 3)
 4)
 
-GS 32.778, SGS 700
-GS 37.0521, SGS 700.14
-GS 32.778, SGS 700
-GS 32.778, SGS 700
+SGS 700
+SGS 700.14
+SGS 700
+SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -178,13 +173,8 @@ GS 33.0605
 4
 3
 
-Die Gebühr für die Ordnungsbussenkurse richtet sich
-Verordnung über die Gebühren der Polizei Basel-Landschaft1).
-
-nach
-
-der
-
+Die Gebühr für die Ordnungsbussenkurse richtet sich nach der Verordnung
+über die Gebühren der Polizei Basel-Landschaft 1).
 § 6c *
 Gemeinden mit übertragener Kompetenz
 1
@@ -281,7 +271,7 @@ NEIN
 Lampenberg
 NEIN
 Langenbruck
-NEIN
+JA *
 Läufelfingen
 NEIN
 Laufen
@@ -298,13 +288,11 @@ NEIN
 Kontrolle des fahrenden Ver- Führung einer Gemeindepokehrs mit technischen Gerä- lizei inklusive Kontrolle des
 ten ohne Anhaltung der
 ruhenden und fahrenden
-Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Bst. b
-en können Fahrzeuge auch
+Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Bst. b Poli- en können Fahrzeuge auch
 3)
-Polizeigesetz )
-anhalten, §§ 7f ff.
-4)
-Polizeigesetz )
+zeigesetz )
+anhalten, §§ 7f ff. Polizeige4)
+setz )
 JA
 JA
 JA
@@ -394,10 +382,10 @@ NEIN
 NEIN
 NEIN
 
-GS 34.0137, SGS 145.35
-GS 32.778, SGS 700
-GS 32.778, SGS 700
-GS 32.778, SGS 700
+SGS 145.35
+SGS 700
+SGS 700
+SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -502,13 +490,11 @@ JA
 Kontrolle des fahrenden Ver- Führung einer Gemeindepokehrs mit technischen Gerä- lizei inklusive Kontrolle des
 ten ohne Anhaltung der
 ruhenden und fahrenden
-Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Bst. b
-en können Fahrzeuge auch
+Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Bst. b Poli- en können Fahrzeuge auch
 )
-Polizeigesetz )
-anhalten, §§ 7f ff.
-)
-Polizeigesetz )
+zeigesetz )
+anhalten, §§ 7f ff. Polizeige)
+setz )
 NEIN
 NEIN
 NEIN
@@ -651,7 +637,7 @@ Dienstpflicht
 1
 Die über polizeiliche Befugnisse verfügenden Mitarbeiter und Mitarbeiterinnen
 der Polizei Basel-Landschaft erfüllen ihren Dienst nach bestem Wissen und
-Gewissen. Sie prüfen jeweils, ob sie verpflichtet sind, tätig zu werden oder ob
+Gewissen. Sie prüfen jeweils, ob sie verpflichtet sind, tätig zu werden, oder ob
 es in ihrem pflichtgemässen Ermessen liegt, einzuschreiten und welche Massnahmen zu ergreifen sind.
 2
 Sie haben aus eigenem Entschluss oder auf Anordnung auch dann tätig zu
@@ -713,7 +699,7 @@ Die Mitarbeiter und Mitarbeiterinnen der Polizei Basel-Landschaft sind verantwor
 § 17
 Grad-/Namensschild
 1
-Die uniformierten Mitarbeiter und Mitarbeiterinnen tragen bei Amtshandlungen einGrad-/Namensschild, ausgenommen bei Sondereinsätzen und in heiklen Situationen.
+Die uniformierten Mitarbeiter und Mitarbeiterinnen tragen bei Amtshandlungen ein Grad-/Namensschild, ausgenommen bei Sondereinsätzen und in heiklen Situationen.
 2
 …*
 § 17a * Uniformierung bei der Bussenerhebung auf der Strasse
@@ -799,10 +785,10 @@ Die Entschädigung an Diensthundeführer und Diensthundeführerinnen der
 Polizei Basel-Landschaft beträgt inkl. Teuerungszulage pro Hund und Monat:
 a.
 für Schutz- und Drogenspürhunde sowie Hunde für Spezialaufgaben
-CHF 300;
+CHF 300.–;
 b.
 für Junghunde
-CHF 200.
+CHF 200.–.
 2
 Die Entschädigung wird nur vollumfänglich ausgerichtet, wenn die Diensthundeführer und Diensthundeführerinnen regelmässig die Diensthundetrainings
 besuchen und die Hunde, ausgenommen Junghunde im 1. Lebensjahr, die
@@ -812,7 +798,8 @@ und einsatzfähig sind.
 …*
 4
 Das Pensionsgeld für Diensthunde, die alters-, unfall- oder krankheitsbedingt
-nicht mehr eingesetzt werden können, beträgt pro Hund und Monat CHF 150. *
+nicht mehr eingesetzt werden können, beträgt pro Hund und Monat
+CHF 150.–. *
 § 25
 Übernahme von Tierarzt- und Versicherungskosten
 1
@@ -821,7 +808,7 @@ Unfall- und Krankheitskosten sowie die vorgeschriebenen Impfungen der
 Diensthunde.
 2
 Für Diensthunde, die alters-, unfall- oder krankheitsbedingt nicht mehr eingesetzt werden können, übernimmt der Kanton die tierärztlichen Kosten zu 50 %,
-maximal jedoch CHF 500 pro Jahr.
+maximal jedoch CHF 500.– pro Jahr.
 3
 Der Kanton übernimmt die Prämien der Haftpflichtversicherung für die Diensthunde, mit Ausnahme für solche, die alters-, unfall- oder krankheitsbedingt
 nicht mehr eingesetzt werden können.
@@ -864,7 +851,7 @@ Aufbewahrungsdauer von Personendaten in elektronischen Datenbearbeitungssystemen
 1
 Unabhängig von der Form des Datenträgers bleiben Personendaten, die mit
 einem Delikt in Beziehung stehen, bis zum Ablauf der Verfolgungsverjährung
-gemäss Art. 97 und 109 des Schweizerischen Strafgesetzbuchs1) in den elektronischen Datenbearbeitungssystemen gespeichert. *
+gemäss Art. 97 und 109 des Schweizerischen Strafgesetzbuchs 1) in den elektronischen Datenbearbeitungssystemen gespeichert. *
 2
 Ist eine Person mit mehreren Delikten erfasst, bleiben die Einträge zu allen
 Delikten so lange in den elektronischen Datenbearbeitungssystemen gespeichert, bis die Laufzeiten für alle Einträge, gerechnet ab dem jeweiligen Begehungsdatum, abgelaufen sind. *
@@ -941,7 +928,7 @@ Internes Sicherheitspersonal *
 1
 Das interne Sicherheitspersonal (§ 51b Abs. 3 Polizeigesetz1)) ist von der Bewilligungspflicht ausgenommen. *
 
-1) GS 32.778, SGS 700
+1) SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -966,8 +953,8 @@ Veranstaltungen und anderen Betrieben und Anlässen mit grösserem Publikumsverk
 Bewilligung für Diensthundeeinsatz *
 1
 Die Polizei Basel-Landschaft erteilt eine Bewilligung für den Einsatz von
-Diensthunden bei der Ausübung von Sicherheitsdienstleistungen (§ 51e
-Polizeigesetz1)), wenn die erfolgreiche Absolvierung einer anerkannten Ausbildung nachgewiesen wird. *
+Diensthunden bei der Ausübung von Sicherheitsdienstleistungen (§ 51e Polizeigesetz1)), wenn die erfolgreiche Absolvierung einer anerkannten Ausbildung
+nachgewiesen wird. *
 2
 …*
 
@@ -998,7 +985,7 @@ Regierungsratsverordnung über die Entschädigung der Polizeihundeführer vom 20
 5)
 6)
 
-GS 32.778, SGS 700
+SGS 700
 GS 31.556, SGS 145.31
 GS 31.779, SGS 145.32
 GS 26.848, SGS 711.1
@@ -1015,7 +1002,7 @@ GS 33.0605
 
 f.
 
-§ 7 Absatz 2 der Verordnung zum Bundesgesetz über den Strassenverkehr vom 4. April 19687).
+§ 7 Absatz 2 der Verordnung zum Bundesgesetz über den Strassenverkehr vom 4. April 19684).
 
 § 40
 Inkrafttreten
@@ -1023,7 +1010,7 @@ Inkrafttreten
 Diese Verordnung tritt am 1. März 1999 in Kraft.
 10 Anhänge I und II *
 
-7) GS 23.665, SGS 481.1
+4) GS 23.665, SGS 481.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2429,6 +2416,10 @@ geändert
 
 GS 2018.011
 
+geändert
+
+GS 2019.043
+
 kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 13.03.2018
 
@@ -2436,6 +2427,12 @@ kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
 § 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
 Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+
+13.08.2019
+
+01.09.2019
+
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3103,6 +3100,14 @@ geändert
 
 GS 2016.056
 
+13.08.2019
+
+01.09.2019
+
+geändert
+
+GS 2019.043
+
 13.03.2018
 
 01.04.2018
@@ -3201,6 +3206,28 @@ aufgehoben
 
 GS 2014.107
 
+kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
+Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 §9
 
 28.10.2014
@@ -3230,27 +3257,6 @@ Titel 3
 aufgehoben
 
 GS 2014.107
-
-kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 11
 
@@ -3632,6 +3638,23 @@ geändert
 
 GS 2014.107
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+21
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32 Abs. 2
 
 28.10.2014
@@ -3661,23 +3684,6 @@ GS 2014.107
 aufgehoben
 
 GS 2014.107
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 34 Abs. 1, lit. b.
 
