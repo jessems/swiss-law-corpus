@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2019-03-29"
-source: "https://www.lexfind.ch/tolv/107031/it"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/107039/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ delle norme.
 3In caso di mancato rispetto delle norme del diritto del personale da parte dei funzionari dirigenti, ai
 servizi centrali è data la competenza di effettuare una segnalazione al rispettivo funzionario dirigente
 superiore.
-4L’Ufficio delle scuole comunali del Dipartimento dell’educazione, della cultura e dello sport,
+4La sezione delle scuole comunali3 del Dipartimento dell’educazione, della cultura e dello sport,
 nell’ambito della gestione del personale docente comunale, svolge un ruolo di coordinamento e di
 consulenza secondo le leggi specifiche.
 Funzionario dirigente
@@ -61,22 +61,23 @@ classificazioni dei dipendenti dello Stato.
 2Ogni dipendente ha un proprio funzionario dirigente. Il Consigliere di Stato esercita direttamente
 tale funzione nei confronti dei Direttori di divisione, dei Segretari generali e degli altri dipendenti a
 lui direttamente subordinati, con facoltà di delega.
-3In mancanza di un supplente predesignato, spetta al funzionario dirigente superiore assicurare
-senza interruzione l’esercizio della funzione dirigente presso ciascuna unità.
+Titolo modificato dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
+Ingresso modificato dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
+3 Denominazione dell’unità amministrativa adattata d’ufficio il 21.12.2019; in vigore dal 1.1.2018 - BU
+2017, 462.
 1
 2
 
-Titolo modificato dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
-Ingresso modificato dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
 1
 
 173.110
+3In mancanza di un supplente predesignato, spetta al funzionario dirigente superiore assicurare
+senza interruzione l’esercizio della funzione dirigente presso ciascuna unità.
 4Al funzionario dirigente compete la gestione del personale attribuito. I servizi centrali intervengono
-
 sussidiariamente.
 5Al funzionario dirigente è data la competenza di richiamare verbalmente o per iscritto i propri
-
 collaboratori in caso di inadempienze di poco conto.
+
 Capitolo terzo
 Concorsi
 Procedura di concorso
@@ -95,7 +96,7 @@ b) i trasferimenti interni a pari funzione;
 c) i casi specifici dove l’autorità di nomina decide di rinunciare al pubblico concorso;
 d) una quota di almeno 1/6 dei posti di apprendistato, dedicati a giovani con problemi di
 formazione, da individuare da parte dei servizi centrali in collaborazione con la Divisione della
-formazione professionale o la Divisione della scuola.3
+formazione professionale o la Divisione della scuola.4
 Docenti
 1La graduatoria per il passaggio dall’incarico alla nomina dei docenti cantonali è allestita
 Art. 5
@@ -127,10 +128,9 @@ universitaria, laurea, master universitario consecutivo oppure scuola universita
 (Bachelor + Master 270/300 crediti ECTS).
 2La funzione di collaboratore tecnico, collaboratore scientifico di II, economista di II, psicologo di II
 e perito organizzatore di II può essere attribuita unicamente a candidati in possesso di almeno un
-bachelor oppure di una laurea breve.4
-
-3
+bachelor oppure di una laurea breve.5
 4
+5
 
 2
 
@@ -138,6 +138,7 @@ Lett. modificata dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 
 173.110
+
 Preavviso medico
 Art. 8
 In caso di elementi sullo stato di salute dei candidati che possono comportare delle
@@ -197,16 +198,15 @@ problemi sociali devono essere mantenuti nella medesima funzione o reintegrati i
 per quanto ciò sia ragionevolmente esigibile, grazie anche alle misure di cui all’art. 5a LORD; se
 non rispondono o non rispondono appieno ai requisiti della funzione il loro rapporto d’impiego è
 mutato in contratto ausiliario come da cpv. 1.
-3La quota delle persone di cui ai cpv. 1 e 2 deve tendere al 3% del totale del personale.
-
 3
 
 173.110
+3La quota delle persone di cui ai cpv. 1 e 2 deve tendere al 3% del totale del personale.
 4Le spese salariali per questa categoria di dipendenti sono gestite separatamente in base a una
+
 pianificazione pluriennale volta a raggiungere l’obiettivo di cui al cpv. 3. I salari sono definiti tenendo
 in considerazione le ordinarie scale salariali, l’effettiva produttività della persona disabile o con
 problemi sociali, nonché le singole situazioni inerenti ai redditi percepiti dalle assicurazioni sociali.
-
 Mobilità interna
 1Per mobilità interna s’intende il trasferimento a un’altra unità amministrativa o autorità
 Art. 14
@@ -261,12 +261,13 @@ competenza del Direttore di divisione o del Segretario generale in caso di subor
 delle Sezioni al Direttore del dipartimento, sentito il rispettivo funzionario dirigente, oppure, in
 mancanza di essi, dell’autorità di nomina.
 4L’autorizzazione deve essere trasmessa ai servizi centrali.
-5Per i docenti comunali l’autorizzazione è di competenza dell’autorità di nomina, sentiti i Direttori
-scolastici o gli ispettorati scolastici.
+
 4
 
 173.110
+5Per i docenti comunali l’autorizzazione è di competenza dell’autorità di nomina, sentiti i Direttori
 
+scolastici o gli ispettorati scolastici.
 Servizio militare, servizio di protezione civile,
 servizio sostitutivo e G+S;
 indennità perdita di guadagno (IPG)
@@ -325,18 +326,18 @@ In generale
 1I funzionari dirigenti sono responsabili del controllo delle presenze/assenze dei loro
 Art. 23
 collaboratori.
-2Il dipendente deve chiedere l’autorizzazione al suo funzionario dirigente per tutte le assenze
-programmabili, quali congedi, scali ore, affari personali e per ragioni di servizio (missioni).
 5
 
 173.110
+2Il dipendente deve chiedere l’autorizzazione al suo funzionario dirigente per tutte le assenze
+programmabili, quali congedi, scali ore, affari personali e per ragioni di servizio (missioni).
 3Ai docenti delle scuole cantonali, in caso di assenza per affari personali autorizzata dal rispettivo
-
 funzionario dirigente, non viene effettuata alcuna riduzione sullo stipendio per le assenze fino a un
 massimo di tre giorni, se nel corso dell’anno scolastico le ore perse d’insegnamento vengono
 recuperate.
 4Per i docenti cantonali la direzione di istituto comunica alla Sezione amministrativa quando e come
 sono state recuperate le ore perse.
+
 Medico del personale
 1Il Medico del personale, come pure il servizio corrispettivo dello IAS per la propria unità
 Art. 24
@@ -393,6 +394,7 @@ procedere a controlli diretti delle assenze.
 6
 
 173.110
+
 Assenze arbitrarie
 1Le assenze effettuate senza autorizzazione o giustificazione sono considerate
 Art. 27
@@ -451,12 +453,14 @@ Art. 31
 inizia l’evento.
 2La richiesta dei congedi di cui all’art. 46 cpv. 1 lett. a), b), c), d) LORD deve essere sottoposta con
 ragionevole anticipo al proprio funzionario dirigente, accompagnata dalla relativa attestazione.
-3Per gli impiegati i congedi pagati vengono decisi dal servizio centrale su preavviso dei funzionari
-dirigenti, rispettivamente, per le Magistrature permanenti, dalla Commissione amministrativa per il
-Tribunale d’appello, dal Procuratore generale, dal presidente del Tribunale cantonale di
+
 7
 
 173.110
+3Per gli impiegati i congedi pagati vengono decisi dal servizio centrale su preavviso dei funzionari
+
+dirigenti, rispettivamente, per le Magistrature permanenti, dalla Commissione amministrativa per il
+Tribunale d’appello, dal Procuratore generale, dal presidente del Tribunale cantonale di
 espropriazione, dal presidente della Pretura penale, dal presidente dei Giudici dei provvedimenti
 coercitivi, dai Pretori ad eccezione della Pretura di Lugano, dal presidente della Pretura di Lugano,
 dal Magistrato dei minorenni.
@@ -515,10 +519,10 @@ rimanenti prolungano le vacanze scolastiche.
 Congedi diversi
 Art. 36
 I congedi pagati di cui agli art. 46 cpv. 1 lett. m) e n) LORD non sono differibili.
-
 8
 
 173.110
+
 Congedo per dipendenti occupati a turni
 1I dipendenti occupati a turni hanno diritto almeno a 102 giorni di congedo all’anno
 Art. 37
@@ -575,14 +579,15 @@ inchiesta a suo carico.
 sanzioni delegate all’art. 42 del presente regolamento, il funzionario dirigente, rispettivamente il
 Direttore divisione o il Segretario generale, è tenuto a coinvolgere il servizio centrale interessato,
 che richiede all’Autorità di nomina la formale apertura d’inchiesta.
-5La formale apertura d’inchiesta compete al Consiglio di Stato, che designa chi la conduce. La
-delega a specialisti esterni rimane eccezionale e dev’essere giustificata da interessi preminenti
-dell’Amministrazione.
-6Copia delle decisioni disciplinari va trasmessa al servizio centrale e al dipartimento interessato.
 
 9
 
 173.110
+5La formale apertura d’inchiesta compete al Consiglio di Stato, che designa chi la conduce. La
+
+delega a specialisti esterni rimane eccezionale e dev’essere giustificata da interessi preminenti
+dell’Amministrazione.
+6Copia delle decisioni disciplinari va trasmessa al servizio centrale e al dipartimento interessato.
 Autorità competenti
 1Nei casi in cui l’inchiesta non è aperta dall’Autorità di nomina il funzionario dirigente ha
 Art. 42
@@ -631,30 +636,33 @@ specificità delle attività e le condizioni di esercizio della funzione.
 2Per i docenti cantonali la classe di stipendio è proposta al Consiglio di Stato dalla Sezione
 amministrativa del DECS tenuto conto della formazione e dell’esperienza nell’ambito formativo e/o
 professionale.
-3Per i docenti delle scuole comunali la classe di stipendio è stabilita dall’Ufficio delle scuole
-comunali.
+3Per i docenti delle scuole comunali la classe di stipendio è stabilita dalla Sezione delle scuole
+comunali.6
 Modalità di pagamento dello stipendio
+Denominazione dell’unità amministrativa adattata d’ufficio il 21.12.2019; in vigore dal 1.1.2018 - BU
+2017, 462.
+
+6
+
+10
+
+173.110
 Art. 46
 Lo stipendio viene accreditato su di un conto corrente personale postale o bancario in
 Svizzera. L’Ufficio degli stipendi e delle assicurazioni, rispettivamente la Direzione IAS per la propria
 unità amministrativa, possono accordare eccezioni.
-Trattenute sullo stipendio
 Art. 47
-Sullo stipendio annuo riconosciuto ai docenti di scuola dell’infanzia con refezione è
-applicata una trattenuta di 1440 franchi per il pranzo, a esclusione dei docenti per i quali si applica
-l’art. 10 della LStip.
-10
 
-173.110
+...7
 
 Indennità di refezione per docenti
 1Ai docenti di scuola elementare e media per l’assistenza alla refezione degli allievi è
 Art. 48
-riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di 16 franchi all’ora.5
+riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di 16 franchi all’ora.8
 2Ai docenti di scuola speciale per l’assistenza alla refezione degli allievi è riconosciuto, oltre al pasto
 gratuito, un supplemento di stipendio di 16 franchi all’ora se gli allievi godono di sufficiente
 autonomia e di 45 franchi all’ora nel caso opposto. La definizione del grado di autonomia è affidata
-al servizio competente.6
+al servizio competente.9
 Supplementi di stipendio
 1I supplementi di stipendio, proposti dal funzionario dirigente, sono valutati e preavvisati
 Art. 49
@@ -689,35 +697,35 @@ Stipendio iniziale
 Art. 51
 8 e 9 oppure le circostanze speciali nel quadro dell’art. 9 cpv. 4 LStip, sono inseriti nella classe di
 riferimento con zero aumenti; fanno eccezione gli impiegati attribuiti alla classe 1, che sono inseriti
-al secondo aumento.7
+al secondo aumento.10
 2L’autorità di nomina può riconoscere, ai candidati con esperienza professionale, degli aumenti
 annuali calcolati secondo i criteri indicati nei cpv. seguenti, riservate le circostanze speciali secondo
-l’art. 9 cpv. 4 LStip.8
+l’art. 9 cpv. 4 LStip.11
 3Gli anni interi di esperienza utile alla funzione determinano il numero degli aumenti a partire dal
 minimo salariale previsto per la classe di riferimento.
 4Per gli impiegati gli anni di esperienza utile sono conteggiati nel seguente modo:
-–
-esperienza analoga alla funzione: coefficiente 1;
-–
-esperienza parzialmente analoga alla funzione: coefficiente 0,4 - 0,6 in base alla valutazione del
-servizio centrale; riservate specifiche disposizioni del Consiglio di Stato, gli anni di esperienza senza
-relazione alla funzione sono ponderati con un coefficiente 0.9
-5Gli anni di esperienza pregressa riconosciuti danno diritto ad un numero corrispondente di aumenti
-rispetto allo stipendio iniziale valido di cui al cpv. 8.
+Art. abrogato dal R 28.5.2019; in vigore dal 1.9.2019 - BU 2019, 193.
 Cpv. modificato dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
-Cpv. introdotto dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
-7 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-8 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-9 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-5
-6
+9 Cpv. introdotto dal R 22.8.2018; in vigore dal 1.9.2018 - BU 2018, 330.
+10 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+11 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+7
+
+8
 
 11
 
 173.110
-6La
+–
+–
 
-Sezione delle risorse umane, rispettivamente la Direzione IAS per la propria unità
+esperienza analoga alla funzione: coefficiente 1;
+esperienza parzialmente analoga alla funzione: coefficiente 0,4 - 0,6 in base alla valutazione del
+servizio centrale; riservate specifiche disposizioni del Consiglio di Stato, gli anni di esperienza senza
+relazione alla funzione sono ponderati con un coefficiente 0.12
+5Gli anni di esperienza pregressa riconosciuti danno diritto ad un numero corrispondente di aumenti
+rispetto allo stipendio iniziale valido di cui al cpv. 8.
+6La Sezione delle risorse umane, rispettivamente la Direzione IAS per la propria unità
 amministrativa, in base a quanto prospettato dal funzionario dirigente, determinano la proposta di
 stipendio iniziale degli impiegati all’indirizzo dell’Autorità di nomina.
 7Il Consiglio di Stato considera i minimi salariali di una categoria professionale se essi corrispondono
@@ -763,7 +771,7 @@ Tecnico (a) in analisi biomediche
 Operatore sociale I
 6
 5
-9Il salario iniziale dei docenti senza esperienza è definito secondo la tabella sottostante:10
+9Il salario iniziale dei docenti senza esperienza è definito secondo la tabella sottostante:13
 Funzione
 Classe
 Aumenti
@@ -877,6 +885,18 @@ Vicedirettore(trice) di centro professionale
 Capo laboratorio SAM
 10
 2
+12
+13
+
+12
+
+Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+Cpv. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 483.
+
+173.110
+Funzione
+Classe
+Aumenti
 Consulente didattico/a
 10
 3
@@ -904,16 +924,6 @@ Vicedirettore(trice) di centro professionale con SSS
 Direttore(trice) di centro professionale (FD)
 11
 3
-10
-
-12
-
-Cpv. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 483.
-
-173.110
-Funzione
-Classe
-Aumenti
 Vicedirettore/trice) SMS
 11
 3
@@ -943,7 +953,7 @@ settori ove quest’ultimo è requisito di assunzione, e più in generale nel ca
 dell’art. 12 cpv. 4 LORD. Gli anni di esperienza pregressa riconosciuti danno diritto ad un numero
 corrispondente di aumenti rispetto allo stipendio iniziale valido per i docenti senza esperienza di cui
 al cpv. 9. Il Consiglio di Stato fissa tramite risoluzione governativa i dettagli di applicazione della
-norma.11
+norma.14
 Riduzione stipendio iniziale dei docenti
 1Per i docenti l’assenza di un titolo di studio pedagogico così come definito dalla
 Art. 52
@@ -970,8 +980,17 @@ concessione dell’aumento annuo all’impiegato e alle promozioni di cui all’
 valutazioni; il rapporto di valutazione è elemento determinante per la decisione in merito alla
 mancata concessione dell’aumento annuo al docente e alle promozioni di cui all’art. 54.
 Promozioni
-Art. 5412 1Il passaggio a una funzione superiore può avvenire tramite concorso, rivalutazione
+Art. 5415 1Il passaggio a una funzione superiore può avvenire tramite concorso, rivalutazione
 individuale della posizione oppure promozione di carriera ai sensi dell’art. 15 cpv. 2 LStip.
+
+14
+15
+
+Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 401.
+13
+
+173.110
 2Le rivalutazioni individuali della posizione sono proposte dal funzionario dirigente; le promozioni di
 carriera possono avvenire:
 –
@@ -984,14 +1003,6 @@ dirigente;
 –
 per le Magistrature permanenti, su proposta della Commissione amministrativa per il Tribunale
 d’appello, del Procuratore generale, del presidente del Tribunale cantonale di espropriazione,
-11
-12
-
-Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 401.
-13
-
-173.110
 del presidente della Pretura penale, del presidente dei Giudici dei provvedimenti coercitivi, dei
 Pretori ad eccezione della Pretura di Lugano, del presidente della Pretura di Lugano, del
 Magistrato dei minorenni.
@@ -999,15 +1010,15 @@ Magistrato dei minorenni.
 partecipare unicamente se sono soddisfatti i requisiti del presente articolo.
 4In caso di promozione, riservate specifiche disposizioni del Consiglio di Stato, il nuovo stipendio è
 calcolato in base all’importo dell’ultimo stipendio annuale maggiorato di un aumento, poi arrotondato
-all’aumento superiore previsto dalla nuova classe.13
+all’aumento superiore previsto dalla nuova classe.16
 5La Sezione delle risorse umane per gli impiegati, della Sezione amministrativa per i docenti,
 rispettivamente della Direzione IAS per la propria unità amministrativa, in base alla proposta del
 funzionario dirigente, determinano nei casi di promozione lo stipendio all’indirizzo dell’autorità di
-nomina competente.14
+nomina competente.17
 6Le rivalutazioni individuali, salvo quelle correlate a una riorganizzazione generale del servizio, e
-promozioni di carriera ai sensi dell’art. 15 cpv. 2 lett. b LStip hanno luogo unicamente al 1° gennaio.15
+promozioni di carriera ai sensi dell’art. 15 cpv. 2 lett. b LStip hanno luogo unicamente al 1° gennaio.18
 6bisPer le promozioni di carriera relative agli agenti di polizia è considerata la data di nomina al
-termine della Scuola di polizia.16
+termine della Scuola di polizia.19
 7Le condizioni di promozione della Divisione delle contribuzioni, della Polizia cantonale, delle
 Strutture carcerarie cantonali e dell’Istituto delle assicurazioni sociali sono fissate in base a specifica
 regolamentazione del Consiglio di Stato.
@@ -1020,7 +1031,7 @@ il collaboratore soddisfa i requisiti dell’art. 7 del presente regolamento,
 il collaboratore ha raggiunto almeno 15 aumenti,
 –
 il collaboratore ha raggiunto in modo particolarmente soddisfacente i risultati attesi dalla
-funzione e ha assunto un comportamento corretto.17
+funzione e ha assunto un comportamento corretto.20
 Funzione
 Classe
 Ispettore/trice giurista II
@@ -1031,6 +1042,7 @@ Segretario(a) giudiziario(a) II
 10
 Vice cancelliere(a) II
 10
+
 Capo équipe II
 Capo progetto II
 Capo settore II
@@ -1046,19 +1058,7 @@ Ispettore(trice) enti locali II
 Perito(a) organizzatore(trice) II
 Pianificatore(trice) di architetture II
 Pianificatore(trice) in logistica II
-Progettista II
-Psicologo(a) II
-Relationship manager II
-Revisore II
-Sistemista II
-Specialista scienze forensi II
 
-9
-9
-9
-9
-9
-9
 9
 9
 9
@@ -1076,15 +1076,27 @@ Specialista scienze forensi II
 
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-15 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-16 Cpv. introdotto dal R 27.3.2019; in vigore dal 1.1.2018 - BU 2019, 108.
-17 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-13
-14
+18 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+19 Cpv. introdotto dal R 27.3.2019; in vigore dal 1.1.2018 - BU 2019, 108.
+20 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+16
+17
 
 14
 
 173.110
+Progettista II
+9
+Psicologo(a) II
+9
+Relationship manager II
+9
+Revisore II
+9
+Sistemista II
+9
+Specialista scienze forensi II
+9
 9Le promozioni tramite concorso oppure rivalutazione individuale, per il passaggio alla funzione
 superiore, possono avvenire se cumulativamente sono soddisfatti, per le funzioni sottoelencate, i
 seguenti principi:
@@ -1098,7 +1110,7 @@ il collaboratore assume il ruolo previsto dalla funzione superiore in base alla 
 che indica le responsabilità accresciute aggiunte,
 –
 per il passaggio alla funzione di Ufficiale dello Stato civile I, se il collaboratore ha ottenuto
-l’attestato federale di Ufficiale dello Stato civile.18
+l’attestato federale di Ufficiale dello Stato civile.21
 Funzione
 Classe
 Consulente informatico III
@@ -1141,16 +1153,15 @@ Collaboratore(trice) amministrativo(a)
 2
 Operaio(a)
 2
-
 Trasferimento a funzione inferiore
 1In caso di soppressione di posto, derivante dall’abbandono del compito, da
 Art. 55
 riorganizzazione interna, da inabilità lavorativa o da un trasferimento del compito all’esterno
 dell’Amministrazione cantonale, oppure in caso di situazioni conflittuali, il titolare che viene trasferito
-a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni.19
-2…20
+a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni.22
+2…23
 Premio per prestazioni eccezionali
-1…21
+1…24
 Art. 56
 2Il Consiglio di Stato può stabilire annualmente l’importo complessivo disponibile a scopo di premio
 per prestazioni eccezionali.
@@ -1160,26 +1171,27 @@ prodotta la prestazione eccezionale, rispettivamente 10 giorni di congedo pagato
 Conversione tredicesima in giorni di congedo
 1Il congedo totale corrisponde a 22 giorni lavorativi rapportati al grado d’occupazione.
 Art. 57
+Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+23 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+24 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+21
+22
+
+15
+
+173.110
 2La concessione è subordinata al preavviso favorevole del funzionario dirigente, che ne verifica la
 compatibilità con le esigenze di servizio e con il consumo di altri diritti del dipendente.
 3La decisione su preavviso del funzionario dirigente è di competenza dei servizi centrali; per le
 Magistrature permanenti la competenza è della Commissione amministrativa per il Tribunale
 d’appello, del Procuratore generale, del presidente del Tribunale cantonale di espropriazione, del
 presidente della Pretura penale, del presidente dei Giudici dei provvedimenti coercitivi, dei Pretori
-Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-20 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-21 Cpv. abrogato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-18
-19
-
-15
-
-173.110
 ad eccezione della Pretura di Lugano, del presidente della Pretura di Lugano, del Magistrato dei
 minorenni.
 4I diritti concessi, ma non consumati, vengono computati sul salario del mese di gennaio dell’anno
 seguente.
+
 Gratifica per anzianità di servizio
 1Il diritto alla gratifica è proporzionale al grado d’occupazione del giorno in cui matura il
 Art. 58
@@ -1191,7 +1203,7 @@ settimana ed è da consumare entro i 5 anni successivi.
 dalla nascita del diritto, se intendono beneficiare del compenso in denaro totale o parziale.
 5La gratifica per anzianità di servizio può essere compensata in denaro nei casi di cessazione del
 rapporto d’impiego ove, per esigenze di servizio e senza colpa del dipendente, il diritto maturato e
-non ancora estinto non ha potuto essere goduto.22
+non ancora estinto non ha potuto essere goduto.25
 Lavoro straordinario
 1Il diritto al ricupero del lavoro straordinario per gli impiegati è riconosciuto dal funzionario
 Art. 59
@@ -1232,6 +1244,14 @@ Art. 61
 congedi non pagati non vengono computati.
 2Nei casi di grado d’occupazione parziale durante gli anni di servizio prestati, per il calcolo
 dell’indennità di uscita giusta l’art. 27 LStip, viene computato il grado di occupazione medio.
+
+25
+
+16
+
+Cpv. introdotto dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
+
+173.110
 Rifiuto indennità di uscita
 1Le prestazioni di cui all’art. 27 LStip sono rifiutate nei casi in cui al dipendente venga
 Art. 62
@@ -1239,13 +1259,6 @@ offerto un posto di lavoro adeguato nel settore pubblico o privato.
 2Per posto di lavoro adeguato si intende quello conforme alle capacità, e/o qualifiche professionali
 del dipendente.
 3Le prestazioni di cui all’art. 27 LStip sono ridotte quando alternativamente o cumulativamente:
-22
-
-16
-
-Cpv. introdotto dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
-
-173.110
 a) al dipendente viene offerto un posto parzialmente adeguato;
 b) quando il posto di lavoro adeguato o parzialmente adeguato è a tempo parziale;
 c) quando il dipendente intraprende un’attività indipendente.
@@ -1256,10 +1269,10 @@ Diritto allo stipendio in caso di assenza per malattia
 o infortunio non professionale
 1Il computo dei giorni di assenza inizia a partire dal primo giorno di inabilità lavorativa
 Art. 63
-totale o parziale, causata da malattia, infortunio non professionale o cura medica autorizzata.23
+totale o parziale, causata da malattia, infortunio non professionale o cura medica autorizzata.26
 2Durante il periodo di osservazione sono computate tutte le inabilità lavorative, anche parziali, degli
 ultimi 900 giorni; ogni evento di malattia, infortunio non professionale come pure ogni cura medica
-autorizzata dal Servizio medico del personale corrispondono a un giorno di assenza.24
+autorizzata dal Servizio medico del personale corrispondono a un giorno di assenza.27
 3Il diritto allo stipendio viene determinato in base alla differenza tra il massimo dei giorni di
 pagamento previsti dalla legge e i giorni calcolati in base al cpv. 1. La decisione di riduzione del
 diritto allo stipendio secondo l’art. 34 LStip spetta ai servizi centrali; la stessa è applicata alla parte
@@ -1298,20 +1311,20 @@ dello stipendio ricevuto.
 di risarcimento nei confronti dello Stato.
 3La surrogazione è limitata alle prestazioni e pretese connesse all’incapacità lavorativa o di
 guadagno nella funzione o in una funzione sostitutiva del dipendente.
-Protezione giuridica
-1Nell’ambito di un procedimento penale aperto contro dipendenti dello Stato a seguito di
-Art. 68
-atti o omissioni legati allo svolgimento delle proprie funzioni, lo Stato può assumere, fino a
-concorrenza massima di 30'000.-- franchi per singolo caso, la copertura delle spese necessarie per
-
-23
-24
+26
+27
 
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 17
 
 173.110
+
+Protezione giuridica
+1Nell’ambito di un procedimento penale aperto contro dipendenti dello Stato a seguito di
+Art. 68
+atti o omissioni legati allo svolgimento delle proprie funzioni, lo Stato può assumere, fino a
+concorrenza massima di 30'000.-- franchi per singolo caso, la copertura delle spese necessarie per
 la difesa del dipendente. Questa disposizione si applica anche in caso di querela o denuncia penale
 sporta da un pubblico dipendente per danni subiti nell’esercizio della sua funzione.
 2La prestazione di cui al cpv. 1 è sempre subordinata all’assenza di possibilità di copertura di tali
@@ -1337,7 +1350,7 @@ Art. 69
 Il periodo di osservazione inizia con il primo evento di malattia, dalla data di entrata in
 vigore della LStip.
 Promozioni in nuova funzione
-Art. 7025 In caso di promozione del dipendente con cambio di funzione, su concorso, in seguito
+Art. 7028 In caso di promozione del dipendente con cambio di funzione, su concorso, in seguito
 alla rivalutazione della funzione e secondo regolamenti specifici della Polizia cantonale, della
 Divisione delle contribuzioni, delle Strutture carcerarie cantonali e dell’Istituto delle assicurazioni
 sociali, il dipendente è agganciato alla nuova funzione e classe corrispondente.
@@ -1361,7 +1374,7 @@ il 1° gennaio 2018.
 
 Pubblicato nel BU 2017, 233.
 
-25
+28
 
 18
 
