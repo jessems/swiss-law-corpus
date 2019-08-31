@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/109613/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/109617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "pdf"
 ---
@@ -13,17 +13,16 @@ Kanton Zug
 
 641.1
 
-Kantonsratsbeschluss über die Gebühren in Verwaltungs­
-und Zivilsachen
+Kantonsratsbeschluss über die Gebühren in Verwaltungsund Zivilsachen
 (Verwaltungsgebührentarif)
-Vom 11. März 1974 (Stand 1. Januar 2019)
+Vom 11. März 1974 (Stand 1. September 2019)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Abs. 1 Bst. e der Kantonsverfassung1) und in Ausfüh­
-rung von § 79 Abs. 1 des Einführungsgesetzes zum ZGB vom 17. August
+gestützt auf § 41 Abs. 1 Bst. e der Kantonsverfassung1) und in Ausführung
+von § 19 und § 79 des Einführungsgesetzes zum ZGB vom 17. August
 19112), *
 beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in
-Verwaltungs­ und Zivilsachen:3)
+Verwaltungs- und Zivilsachen:3)
 § 1
 
 A. Entscheide des Regierungsrates
@@ -40,8 +39,7 @@ Entscheide in Beschwerdesachen: 55 bis 4 500
 …
 Namensänderung (Art. 30 ZGB): 110 bis 450
 …
-Ermächtigung von Geldinstituten und Genossenschaften zur Viehver­
-schreibung (Art. 885 ZGB): 190
+Ermächtigung von Geldinstituten und Genossenschaften zur Viehverschreibung (Art. 885 ZGB): 190
 6. * …
 7. * Andere Bewilligungen und Genehmigungen aller Art: 55 bis 4 500
 § 2
@@ -58,9 +56,8 @@ und Schüler privater Schulen: 65
 3)
 
 BGS 111.1
-BGS 211.1
-Teuerungsbedingte Anpassung vom 1. Dezember 2015 (GS 2015/060); in Kraft am 1. Janu­
-ar 2016.
+BGS 211.1; § 19 EG ZGB ist heute aufgehoben.
+Teuerungsbedingte Anpassung vom 1. Dezember 2015 (GS 2015/060); in Kraft am 1. Januar 2016.
 
 GS 20, 403
 
@@ -74,8 +71,7 @@ C. Amtshandlungen im Gesundheitswesen
 
 1
 
-11. * Bewilligung zur Ausübung des Arzt­, Zahnarzt­, Tierarzt­, Apotheker­
-oder Chiropraktikerberufes: 130 bis 240
+11. * Bewilligung zur Ausübung des Arzt-, Zahnarzt-, Tierarzt-, Apothekeroder Chiropraktikerberufes: 130 bis 240
 12. * Bewilligung zur Ausübung des freien Hebammenberufes: 55 bis 100
 13. * Bewilligung zur Ausübung medizinischer Hilfsberufe: 55 bis 100
 14. * Assistentenbewilligung: 55 bis 100
@@ -84,8 +80,7 @@ oder Chiropraktikerberufes: 130 bis 240
 16. * Bewilligung zur Eröffnung oder Verlegung einer Apotheke oder einer
 Drogerie: 450 bis 700
 17. * Periodische Inspektion von Apotheken oder Drogerien: 75 bis 140
-18. * Bewilligung zur Herstellung, zum Handel und zur Abgabe von Heil­
-mitteln: 65 bis 340 (Verlängerung solcher Bewilligungen: die Hälfte)
+18. * Bewilligung zur Herstellung, zum Handel und zur Abgabe von Heilmitteln: 65 bis 340 (Verlängerung solcher Bewilligungen: die Hälfte)
 19. * Ausserordentliche Inspektion durch Kantonschemiker, pro Inspektor
 und Halbtag: 280 bis 390
 20. * Andere Bewilligungen aller Art: 55 bis 1200
@@ -109,21 +104,17 @@ der Sperrfrist: 110 bis 1200
 sowie Urkundspersonen: 20
 28.bis *
 Apostille: 30
-29. * Erstellung von Protokollauszügen und Abschriften einschliesslich Be­
-glaubigung: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
+29. * Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 
 2
 
 641.1
-30. * Erstellung von Fotokopien und Computerausdrucken, davon ausge­
-nommen sind Ausdrucke wie Rechnungen, Bewilligungen usw., die
+30. * Erstellung von Fotokopien und Computerausdrucken, davon ausgenommen sind Ausdrucke wie Rechnungen, Bewilligungen usw., die
 ohnehin anfallen:
-a) * A4­Seite s/w: 20 Rappen (einseitig) bzw. 30 Rappen (doppelsei­
-tig)
-b) * A3­Seite s/w: 50 Rappen (einseitig) bzw. 80 Rappen (doppelsei­
-tig)
-c) * A4­Seite in Farbe: 1 (einseitig) bzw. 1.50 (doppelseitig)
-d) * A3­Seite in Farbe: 2 (einseitig) bzw. 3 (doppelseitig)
+a) * A4-Seite s/w: 20 Rappen (einseitig) bzw. 30 Rappen (doppelseitig)
+b) * A3-Seite s/w: 50 Rappen (einseitig) bzw. 80 Rappen (doppelseitig)
+c) * A4-Seite in Farbe: 1 (einseitig) bzw. 1.50 (doppelseitig)
+d) * A3-Seite in Farbe: 2 (einseitig) bzw. 3 (doppelseitig)
 31. * Beglaubigung von vorgelegten Protokollauszügen, Abschriften und
 Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 32. * Zeugnisse und Bescheinigungen aller Art: 25 bis 50
@@ -134,10 +125,8 @@ Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 37. * Prüfung der Jahresrechnung von Stiftungen pro Jahr: 55 bis 450
 38. * Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen,
 Kontrollen und Dienstleistungen aller Art: 55 bis 2500
-38.bis *Aufschaltung einer privaten Sicherheitseinrichtung zur direkten Alar­
-mierung der Polizei: 2 100 bis 10 200
-38.ter * Jährliche Abonnementsgebühren für eine private Sicherheitseinrich­
-tung mit direkter Alarmierung der Polizei: 550 bis 5 100
+38.bis * Aufschaltung einer privaten Sicherheitseinrichtung zur direkten Alarmierung der Polizei: 2 100 bis 10 200
+38.ter * Jährliche Abonnementsgebühren für eine private Sicherheitseinrichtung mit direkter Alarmierung der Polizei: 550 bis 5 100
 38.quater *
 …
 38.quinquies *
@@ -154,21 +143,17 @@ D.1. Amtshandlungen im Bereich des kantonalen Archivwesens
 Stück/Tag, für jede Kopie A4 und A3: 1
 38.3. Fotokopien durch Kundendienst bis A3 s/w: 2
 38.4. Fotokopien durch Kundendienst bis A3 farbig: 4
-38.5. Digitalisierungsarbeiten, Führungen, Transkriptionen, erstreckte Öff­
-nungszeiten für Einzelbenutzer/innen (soweit Kapazitäten vorhanden
+38.5. Digitalisierungsarbeiten, Führungen, Transkriptionen, erstreckte Öffnungszeiten für Einzelbenutzer/innen (soweit Kapazitäten vorhanden
 sind) pro Stunde und beteiligte/n Archivmitarbeitende/n: 80
-38.6. Historische und archivische Fachauskünfte, die mit Recherchen ver­
-bunden sind mit Aufwand über 1/2 Stunde, pro Stunde: 80
+38.6. Historische und archivische Fachauskünfte, die mit Recherchen verbunden sind mit Aufwand über 1/2 Stunde, pro Stunde: 80
 
 3
 
 641.1
-38.7. Bestätigungen (Zeugnisse, Schulnachweise) pro bestätigtes Doku­
-ment: 20
+38.7. Bestätigungen (Zeugnisse, Schulnachweise) pro bestätigtes Dokument: 20
 38.8. Herstellung von Mikrofilmkopien und Reproduktionen bei externen
 Anbietern, Preis vom Anbieter zuzüglich Bearbeitungspauschale: 100
-38.9. Elektronische Übermittlung von gescannten Archivunterlagen in Stan­
-dardqualität bis 20 Seiten pauschal: 20
+38.9. Elektronische Übermittlung von gescannten Archivunterlagen in Standardqualität bis 20 Seiten pauschal: 20
 38.10.
 Für jede weitere gescannte und übermittelte Seite: 2
 38.11.
@@ -176,41 +161,38 @@ Versand Briefpost Inland pauschal pro Auftrag: 5
 38.12.
 Versand Briefpost Ausland pauschal pro Auftrag: 10
 38.13.
-Versand Pakete gemäss geltenden Postgebühren zuzüglich Verpa­
-ckung: 10
-38.14. Verwendung von Reproduktionen für Publikationen, bei einer Aufla­
-ge bis 5000 Exemplaren und pro Bild: 50
+Versand Pakete gemäss geltenden Postgebühren zuzüglich Verpackung: 10
+38.14.Verwendung von Reproduktionen für Publikationen, bei einer Auflage
+bis 5000 Exemplaren und pro Bild: 50
 38.15.
 Bei einer Auflage von über 5000 Exemplaren: 150
-38.16.
-Verwendung von Reproduktionen für Webseitenpräsentation pro
-Bild: 100
-38.17. Vorübergehende Unterbringung von Drittarchiven (ausserhalb von
+38.16. Verwendung von Reproduktionen für Webseitenpräsentation pro Bild:
+100
+38.17.
+Vorübergehende Unterbringung von Drittarchiven (ausserhalb von
 Nothilfe und Erschliessungsprojekten) pro Laufmeter Unterlagen pro
 Jahr: 65
 38.18.
 Pro Planschrankschublade pro Jahr: 50
-38.19. Verkauf von Archivmaterial für Archive im Kanton zum Einkaufs­
-preis des Staatsarchivs zuzüglich 1 Prozent des Verkaufspreises pro
+38.19.
+Verkauf von Archivmaterial für Archive im Kanton zum Einkaufspreis des Staatsarchivs zuzüglich 1 Prozent des Verkaufspreises pro
 Kaufvorgang als Bearbeitungspauschale, jedoch mindestens: 30
 38.20. Leistungen innerhalb der kantonalen Verwaltung des Kantons Zug:
 kostenlos.
-38.21. Externe Nutzer/innen von Bildungs­ und Forschungsinstitutionen so­
-wie Partnerorganisationen) und in weiteren begründeten Fällen: Ge­
-bührenreduktion oder ­verzicht möglich.
+38.21. Externe Nutzer/innen von Bildungs- und Forschungsinstitutionen sowie Partnerorganisationen) und in weiteren begründeten Fällen: Gebührenreduktion oder -verzicht möglich.
 § 5
 
-E. Amtshandlungen der Gemeinde­ und Bürgerräte
+E. Amtshandlungen der Gemeinde-, Bürger- und
+Korporationsräte *
 
 1
 
 39. * …
 40. * Aufsicht über Fideikommisse und Stiftungen sowie die Prüfung der
 Stiftungsrechnungen, soweit die Stiftungen nicht Bestandteil des
-Gemeindevermögens sind (Art. 84 ZGB und §§ 8 und 12 EG ZGB),
-pro Jahr: 55 bis 450
+Gemeindevermögens sind (Art. 84 ZGB), pro Jahr: 55 bis 450
 41. * …
-42. * Niederlassungs­ oder Aufenthaltsbewilligung: 30
+42. * Niederlassungs- oder Aufenthaltsbewilligung: 30
 43. * …
 44. * …
 4
@@ -218,15 +200,14 @@ pro Jahr: 55 bis 450
 641.1
 45. * …
 46. * Verschiebung der Öffnungszeiten: 55 bis 110
-47. * Ausservormundschaftliche Aufbewahrung und Verwaltung von Wert­
-schriften: jährlich 1 Promille des Betrages, mindestens: 30
+47. * Ausservormundschaftliche Aufbewahrung und Verwaltung von Wertschriften: jährlich 1 Promille des Betrages, mindestens: 30
 48. * Bauanzeigen und Zustellung von Einsprachen: 20 bis 55
 49. * Bewilligung kleinerer Umbauten: 55 bis 240
 50. * Bewilligung grösserer Umbauten: 110 bis 1 200
 51. * Bewilligung von Nebengebäuden: 50 bis 700
-52. * Bewilligung von Einfamilien­ und Reihenhäusern pro Haus: 110 bis
+52. * Bewilligung von Einfamilien- und Reihenhäusern pro Haus: 110 bis
 700
-53. * Bewilligung von Wohn­ und Geschäftshäusern 240 bis 2 300
+53. * Bewilligung von Wohn- und Geschäftshäusern 240 bis 2 300
 54. * Bewilligung grösserer Geschäftshäuser und Fabrikbauten 450 bis
 4 500
 55. * Bewilligung von Einfriedungen und Stützmauern sowie des Einlegens
@@ -256,10 +237,10 @@ G. Amtshandlungen der Gemeindeweibel
 64. * Zustellung einer Kündigung: 20 bis 30
 65. * Zustellung eines Gerichtsbefehls: 20 bis 30
 66. * Aufnahme von Tatbeständen: 55 bis 240
-67. * Zuschlag für den Zeitaufwand über 1∕2 Stunde, pro 1∕2 Stunde: 30
+67. * Zuschlag für den Zeitaufwand über 1⁄2 Stunde, pro 1⁄2 Stunde: 30
 § 8
 
-H. Amtshandlungen der Gemeinde­ und Bürgerkanzleien
+H. Amtshandlungen der Gemeinde- und Bürgerkanzleien
 
 1
 
@@ -270,20 +251,16 @@ H. Amtshandlungen der Gemeinde­ und Bürgerkanzleien
 68.bis *
 Beglaubigung einer Firma bei Einzelunterschrift: 25 bis 50, bei
 Kollektivunterschrift: 30 bis 50
-69. * Beglaubigung eines Protokollauszuges, einer Abschrift oder von Ko­
-pien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
-70. * Erstellung von Fotokopien und Computerausdrucken, davon ausge­
-nommen sind Ausdrucke wie Rechnungen, Bewilligungen usw., die
+69. * Beglaubigung eines Protokollauszuges, einer Abschrift oder von Kopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
+70. * Erstellung von Fotokopien und Computerausdrucken, davon ausgenommen sind Ausdrucke wie Rechnungen, Bewilligungen usw., die
 ohnehin anfallen:
-a) * A4­Seite s/w: 20 Rappen (einseitig) bzw. 30 Rappen (doppelsei­
-tig)
-b) * A3­Seite s/w: 50 Rappen (einseitig) bzw. 80 Rappen (doppelsei­
-tig)
-c) * A4­Seite in Farbe: 1 (einseitig) bzw. 1.50 (doppelseitig)
-d) * A3­Seite in Farbe: 2 (einseitig) bzw. 3 (doppelseitig)
+a) * A4-Seite s/w: 20 Rappen (einseitig) bzw. 30 Rappen (doppelseitig)
+b) * A3-Seite s/w: 50 Rappen (einseitig) bzw. 80 Rappen (doppelseitig)
+c) * A4-Seite in Farbe: 1 (einseitig) bzw. 1.50 (doppelseitig)
+d) * A3-Seite in Farbe: 2 (einseitig) bzw. 3 (doppelseitig)
 71. * …
 72. * Lebensschein: 10
-73. * Niederlassungs­, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis:
+73. * Niederlassungs-, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis:
 20
 74. * Zeugnisse und Bescheinigungen aller Art: 30 bis 240
 75. * Amtliche Bekanntmachungen: 20 bis 55
@@ -321,36 +298,28 @@ Aufgehoben durch Bundesrecht zu den Ausweisschriften.
 Ehegatten / eingetragenen Partnerin und Partner 300 bis 1000
 86.quater * Errichtung und Änderung eines Vorsorgeauftrages: 200 bis 2000
 87. * Begründung der Gemeinderschaft: 300 bis 4000
-88. * Öffentliche letztwillige Verfügung, Erb­ und Verpfründungsvertrag:
+88. * Öffentliche letztwillige Verfügung, Erb- und Verpfründungsvertrag:
 300 bis 4000
 89. * Vertrag auf Eigentumsübertragung, Vorvertrag, Begründung und
-Übertragung eines Kaufs­, Rückkaufs­ und Vorkaufsrechts, Vermö­
-gensübertragung nach Fusionsgesetz: 300 bis 4000
+Übertragung eines Kaufs-, Rückkaufs- und Vorkaufsrechts, Vermögensübertragung nach Fusionsgesetz: 300 bis 4000
 89.bis *
 Errichtung und Änderung eines Grundpfandrechts: 210 bis 850
 89.ter * Vertrag auf Errichtung von Dienstbarkeiten und Grundlasten: 300 bis
 4000
 89.quater *
 Begründung von Stockwerkeigentum: 800 bis 10'000
-89. quinquies * Ausschluss des Aufhebungsanspruchs bei Miteigentum, Aufhe­
-bung und Abänderung des gesetzlichen Vorkaufsrechts: 300 bis 800
-90. * Gründungen, Beschlüsse und Feststellungen im Gesellschaftsrecht so­
-wie nach Fusionsgesetz: 400 bis 15000
-91. * Bürgschaftserklärung oder Vollmacht zur Abgabe einer Bürgschafts­
-erklärung: 100 bis 500
+89. quinquies * Ausschluss des Aufhebungsanspruchs bei Miteigentum, Aufhebung und Abänderung des gesetzlichen Vorkaufsrechts: 300 bis 800
+90. * Gründungen, Beschlüsse und Feststellungen im Gesellschaftsrecht sowie nach Fusionsgesetz: 400 bis 15000
+91. * Bürgschaftserklärung oder Vollmacht zur Abgabe einer Bürgschaftserklärung: 100 bis 500
 92. Wenn die Verhandlungen, Rechtsberatungen und die Ausfertigung der
 Urkunde mehr als eine Stunde beanspruchen, so kann ein Zuschlag
 von 10 bis 50 Prozent erhoben werden.
 93. * Feststellungsurkunden betreffend Trust: 300 bis 4000
-94. * Beurkundung auf Grund einer vertraglichen Abmachung: 300 bis
-4000
+94. * Beurkundung auf Grund einer vertraglichen Abmachung: 300 bis 4000
 95. * Ersatz der Unterschrift: 100 bis 300
-96. * Übrige Urkunden über Tatbestände und ­hergänge sowie rechtliche
-Verhältnisse (z.B. Entkräftung Schuldschein, Verlosung, Aktenver­
-nichtung): 100 bis 4000
-97. * Ausarbeitung eines nicht beurkundungsbedürftigen Rechtsgrundaus­
-weises (z.B. Erbteilung, Entwurf für eigenhändige letztwillige Verfü­
-gung), inkl. Beratung: 200 bis 2000
+96. * Übrige Urkunden über Tatbestände und -hergänge sowie rechtliche
+Verhältnisse (z.B. Entkräftung Schuldschein, Verlosung, Aktenvernichtung): 100 bis 4000
+97. * Ausarbeitung eines nicht beurkundungsbedürftigen Rechtsgrundausweises (z.B. Erbteilung, Entwurf für eigenhändige letztwillige Verfügung), inkl. Beratung: 200 bis 2000
 98. * Bei Nichtzustandekommen eines Rechtsgeschäfts: die Hälfte der im
 Falle des Zustandekommens geschuldeten Gebühr.
 99. * Alle übrigen Beurkundungen werden nach Aufwand verrechnet.
@@ -358,9 +327,6 @@ Falle des Zustandekommens geschuldeten Gebühr.
 
 …
 
-7
-
-641.1
 § 11
 
 L. Erbschaftssachen
@@ -368,10 +334,12 @@ L. Erbschaftssachen
 1
 
 99. * …
+7
+
+641.1
 99bis. * Aufbewahrung letztwilliger Verfügungen und Registereintrag (§ 68
 EG ZGB): 30
-100. * Siegelung der Verlassenschaft (§ 71 EG ZGB): 55 bis 240 (Ausser­
-dem für jede mitwirkende Person eine Entschädigung pro 1∕2 Stunde
+100. * Siegelung der Verlassenschaft (§ 71 EG ZGB): 55 bis 240 (Ausserdem für jede mitwirkende Person eine Entschädigung pro 1⁄2 Stunde
 Zeitaufwand von: 30)
 101. * Aufnahme eines Inventars (§ 72 EG ZGB): 55 bis 450 (Ausserdem
 für jede mitwirkende Amtsperson pro Stunde: 50)
@@ -381,23 +349,14 @@ Anordnung und Aufhebung der Erbschaftsverwaltung (Art. 554
 ZGB): 20 bis 550
 101.quater * Anordnung weiterer Sicherungsmassregeln (Art. 551 ZGB): 20
 bis 550
-102. *
-Eröffnung letztwilliger Verfügungen durch die Erbschaftsbehörde
-einschliesslich Protokollierung: 55 bis 450 (ausserdem für jede Eröff­
-nungsverfügung: 20)
-103. *Erbbescheinigung (Art. 559 ZGB), Mitteilung an den Testamentsvoll­
-strecker (Art. 517 ZGB) und bezügliche Bescheinigung, je: 20 bis 55
-104. * Aufnahme des Verzeichnisses über den Bestand des Vermögens, be­
-zügliche Mitteilungen und Rechnungsruf (§ 75 f. EG ZGB) 55 bis 550
+102. *Eröffnung letztwilliger Verfügungen durch die Erbschaftsbehörde einschliesslich Protokollierung: 55 bis 450 (ausserdem für jede Eröffnungsverfügung: 20)
+103. * Erbbescheinigung (Art. 559 ZGB), Mitteilung an den Testamentsvollstrecker (Art. 517 ZGB) und bezügliche Bescheinigung, je: 20 bis 55
+104. * Aufnahme des Verzeichnisses über den Bestand des Vermögens, bezügliche Mitteilungen und Rechnungsruf (§ 75 f. EG ZGB) 55 bis 550
 104.bis *
 Durchführung der amtlichen Liquidation (Art. 595 ZGB): 20 bis
 550
-104.ter *
-Mitwirkung der Behörde bei der Teilung (Art. 609 ZGB): 20 bis
-550
-105. Teilung des Nachlasses, Bildung von Losen und Anordnung der Ver­
-steigerung des reinen Nachlasses: 2 % des reinen Nachlasses, mindes­
-tens der Betrag zur Deckung der ausgewiesenen Aufwendungen
+104.ter *Mitwirkung der Behörde bei der Teilung (Art. 609 ZGB): 20 bis 550
+105. Teilung des Nachlasses, Bildung von Losen und Anordnung der Versteigerung des reinen Nachlasses: 2 % des reinen Nachlasses, mindestens der Betrag zur Deckung der ausgewiesenen Aufwendungen
 105.bis *
 Begehren auf Verschollenerklärung: 50 bis 240
 § 12
@@ -412,13 +371,13 @@ Gebühr von 2 Promille des Zuschlagspreises, mindestens aber Fr.
 Gantbeamtung:
 a) * Behördemitglieder sowie gemeindliche Angestellte pro Std.: 130
 b) * Hilfsperson pro Stunde: 75
+
 8
 
 641.1
 107. *
 Bei Versteigerungen unter Leitung und Verantwortung einer vom
-Gemeinderat bestimmten Gantbeamtung: Wird der Auftrag zur Durch­
-führung der Versteigerung vor deren Durchführung zurückgezogen, ist
+Gemeinderat bestimmten Gantbeamtung: Wird der Auftrag zur Durchführung der Versteigerung vor deren Durchführung zurückgezogen, ist
 eine Gebühr für die Entgegennahme des Auftrags einschliesslich der
 Erstellung der Steigerungsbedingungen zu entrichten:
 a) * Für Fahrnis und lebende Inventur: 130 bis 250
@@ -432,33 +391,20 @@ N. Allgemeine Bestimmungen
 107bis *
 Alle Gebühren sind, soweit nicht anders erwähnt, Beträge in
 Schweizer Franken und bemessen sich nach den Grundsätzen der
-Rechtsgleichheit, Kostendeckung und Äquivalenz. Für deren Festle­
-gung innerhalb eines Gebührenrahmens sind der tatsächliche Auf­
-wand, das wirtschaftliche Interesse sowie die Bedeutung des Ge­
-schäfts für die gebührenpflichtige Person massgebend.
+Rechtsgleichheit, Kostendeckung und Äquivalenz. Für deren Festlegung innerhalb eines Gebührenrahmens sind der tatsächliche Aufwand, das wirtschaftliche Interesse sowie die Bedeutung des Geschäfts für die gebührenpflichtige Person massgebend.
 107ter * Zur Zahlung der Gebühren ist verpflichtet, wer eine Amtshandlung
-veranlasst hat. Sind mehrere Personen zahlungspflichtig, haften sie so­
-lidarisch für die Gesamtsumme, soweit keine andere Regelung be­
-steht.
+veranlasst hat. Sind mehrere Personen zahlungspflichtig, haften sie solidarisch für die Gesamtsumme, soweit keine andere Regelung besteht.
 108. *Die zuständige Behörde setzt gleichzeitig mit der gebührenpflichtigen
-Verfügung den Betrag fest oder lässt ihn unter besonderer Rechnungs­
-stellung mitteilen. Der Einzug obliegt der Kanzlei oder der Rech­
-nungsführerin bzw. dem Rechnungsführer der Behörde. Auf Verlan­
-gen ist eine Empfangsbescheinigung auszustellen.
-109. * In den Ansätzen dieses Tarifs sind nicht inbegriffen: alle Barausla­
-gen, insbesondere für Bekanntmachungen, Prüfungen, Expertisen,
-Übersetzungen, Gutachten aller Art sowie Reisespesen und derglei­
-chen, deren Ersatz in jedem Falle nebst den Gebühren verlangt werden
-kann. Für Amtshandlungen, welche geläufige fremdsprachige Ausfer­
-tigungen betreffen, kann ein Zuschlag bis zu 100 % der Gebühr erho­
-ben werden. Dieser Zuschlag kann in aussergewöhnlich zeitaufwendi­
-gen Fällen, bei Dringlichkeit sowie bei mutwilligem oder trölerischem
-Verhalten ebenfalls festgesetzt werden. Bei ausserordentlich geringem
+Verfügung den Betrag fest oder lässt ihn unter besonderer Rechnungsstellung mitteilen. Der Einzug obliegt der Kanzlei oder der Rechnungsführerin bzw. dem Rechnungsführer der Behörde. Auf Verlangen
+ist eine Empfangsbescheinigung auszustellen.
+109. * In den Ansätzen dieses Tarifs sind nicht inbegriffen: alle Barauslagen,
+insbesondere für Bekanntmachungen, Prüfungen, Expertisen, Übersetzungen, Gutachten aller Art sowie Reisespesen und dergleichen, deren
+Ersatz in jedem Falle nebst den Gebühren verlangt werden kann. Für
+Amtshandlungen, welche geläufige fremdsprachige Ausfertigungen
+betreffen, kann ein Zuschlag bis zu 100 % der Gebühr erhoben werden. Dieser Zuschlag kann in aussergewöhnlich zeitaufwendigen Fällen, bei Dringlichkeit sowie bei mutwilligem oder trölerischem Verhalten ebenfalls festgesetzt werden. Bei ausserordentlich geringem
 Aufwand kann die Gebühr auch unterhalb des Rahmens angesetzt
 oder erlassen werden.
-109bis *
-In den Ansätzen dieses Tarifs ist die Mehrwertsteuer, sofern ge­
-schuldet, inbegriffen.
+109bis * In den Ansätzen dieses Tarifs ist die Mehrwertsteuer, sofern geschuldet, inbegriffen.
 110. * Alle Behörden haben über die bezogenen Gebühren eine Kontrolle zu
 führen.
 9
@@ -470,9 +416,7 @@ Staatskasse.
 Gemeindekasse; durch Gemeindebeschluss können jedoch bestimmte
 Gebühren den Behördemitgliedern als sogenannte Sporteln überlassen
 werden.
-113. * In Fällen nachgewiesener Bedürftigkeit können die festgesetzten Ge­
-bühren von der Behörde, welche sie zu beziehen hat, von Amtes we­
-gen oder auf Gesuch hin herabgesetzt oder ganz erlassen werden, was
+113. * In Fällen nachgewiesener Bedürftigkeit können die festgesetzten Gebühren von der Behörde, welche sie zu beziehen hat, von Amtes wegen oder auf Gesuch hin herabgesetzt oder ganz erlassen werden, was
 in der Kontrolle vorzumerken ist.
 114. *
 In Unterstützungssachen dürfen keine Gebühren bezogen werden.
@@ -482,26 +426,21 @@ die Gebührenfestsetzung der kantonalen Behörden beim Regierungsrat
 binnen 20 Tagen nach der Mitteilung Beschwerde geführt werden.
 115bis * Das Recht, Gebühren und Auslagen zu erheben bzw. rechtskräftig
 festgesetzte Gebühren und Auslagen einzufordern, verjährt fünf Jahre
-nach Eintritt der Fälligkeit bzw. Rechtskraft, bei Stillstand oder Unter­
-brechung der Verjährung spätestens nach zehn Jahren.
+nach Eintritt der Fälligkeit bzw. Rechtskraft, bei Stillstand oder Unterbrechung der Verjährung spätestens nach zehn Jahren.
 115ter *
 Die Verjährung beginnt nicht oder steht still
 a) wenn ein beschwerdefähiger Entscheid verlangt wird;
-b) während eines Einsprache­ oder Beschwerdeverfahrens;
+b) während eines Einsprache- oder Beschwerdeverfahrens;
 c) solange eine Gebührenforderung gestundet ist.
 115quater *
 Die Verjährung wird unterbrochen und beginnt neu mit
-a) der Einleitung einer Betreibung und jeder anderen auf Feststel­
-lung der Gebührenforderung gerichteten Handlung der Verwal­
-tung, die der gebührenpflichtigen Person zur Kenntnis gebracht
+a) der Einleitung einer Betreibung und jeder anderen auf Feststellung der Gebührenforderung gerichteten Handlung der Verwaltung, die der gebührenpflichtigen Person zur Kenntnis gebracht
 wird;
-b) jeder Anerkennung der Gebührenforderung durch die gebühren­
-pflichtige Person;
+b) jeder Anerkennung der Gebührenforderung durch die gebührenpflichtige Person;
 c) der Einreichung eines Erlassgesuchs;
 d) der Einleitung eines Verfahrens wegen Gebührenhinterziehung.
 116. * Die besonderen, vom Kantonsrat oder vom Regierungsrat erlassenen
-Vorschriften über folgende Gebühren werden vorbehalten (der Regie­
-rungsrat ist befugt, in einzelnen Fällen weitere besondere Gebühren
+Vorschriften über folgende Gebühren werden vorbehalten (der Regierungsrat ist befugt, in einzelnen Fällen weitere besondere Gebühren
 festzusetzen):
 a) * …
 b) Ausstellung von Pässen;
@@ -520,18 +459,14 @@ Wassernutzung;
 k) * Marktwesen;
 l) * Rettungsdienst des Kantons Zug (RDZ).
 117. Die Einwohnergemeinden können in ihren Bauordnungen von den in
-Ziff. 48–60 enthaltenen Ansätzen abweichen. Desgleichen sind sie er­
-mächtigt, für die in dieser Verordnung vorgesehenen Stunden­ und
-Taggeldentschädigungen in ihren gemeindlichen Besoldungsregle­
-menten abweichende Ansätze vorzusehen.
+Ziff. 48–60 enthaltenen Ansätzen abweichen. Desgleichen sind sie ermächtigt, für die in dieser Verordnung vorgesehenen Stunden- und
+Taggeldentschädigungen in ihren gemeindlichen Besoldungsreglementen abweichende Ansätze vorzusehen.
 118. Der Regierungsrat ist befugt, die vorstehenden Gebühren periodisch
 der ausgewiesenen Teuerung anzupassen.
 119. Dieser Tarif tritt auf den 1. April 1974 in Kraft.
 2
-Der Kantonsratsbeschluss über die Gebühren in Verwaltungs­ und Zivilsa­
-chen (Verwaltungsgebührentarif) vom 28. Dezember 19591) und alle wei­
-tern damit im Widerspruch stehenden Vorschriften werden damit aufgeho­
-ben.
+Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 28. Dezember 19591) und alle weitern
+damit im Widerspruch stehenden Vorschriften werden damit aufgehoben.
 
 1)
 
@@ -541,7 +476,7 @@ GS 17, 581
 
 641.1
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
 11.03.1974
 25.01.1996
@@ -1572,23 +1507,35 @@ Beschluss
 30.08.2018
 30.08.2018
 30.08.2018
+11.04.2019
+11.04.2019
+11.04.2019
 
 Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.09.2019
+01.09.2019
+01.09.2019
 
 Element
 § 13 Abs. 1, 115quater
 § 13 Abs. 1, 116.
 § 13 Abs. 1, 116., a)
 § 13 Abs. 1, 116., k)
+Ingress
+§5
+§ 5 Abs. 1, 40.
 
 Änderung
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
+Titel geändert
 geändert
 
 GS Fundstelle
@@ -1596,14 +1543,18 @@ GS 2018/051
 GS 2018/051
 GS 2018/051
 GS 2018/051
+GS 2019/046
+GS 2019/046
+GS 2019/046
 
 17
 
 641.1
 
-Änderungstabelle ­ Nach Artikel
+Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 Ingress
 § 1 Abs. 1, 1.
@@ -1638,7 +1589,6 @@ Ingress
 § 4 Abs. 1, 24.
 § 4 Abs. 1, 25.
 § 4 Abs. 1, 26.
-§ 4 Abs. 1, 27.
 
 18
 
@@ -1646,6 +1596,7 @@ Beschluss
 11.03.1974
 31.08.2017
 30.08.2018
+11.04.2019
 01.12.2015
 30.08.2001
 01.12.2015
@@ -1678,12 +1629,12 @@ Beschluss
 01.12.2015
 29.06.2000
 29.06.2000
-11.12.2014
 
 Inkrafttreten
 01.04.1974
 01.01.2018
 01.01.2019
+01.09.2019
 01.01.2016
 17.11.2001
 01.01.2016
@@ -1716,10 +1667,10 @@ Inkrafttreten
 01.01.2016
 01.01.2001
 01.01.2001
-01.04.2015
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1754,12 +1705,12 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-geändert
 
 GS Fundstelle
 GS 20, 403
 GS 2017/058
 GS 2018/051
+GS 2019/046
 GS 2015/060
 GS 27, 203
 GS 2015/060
@@ -1792,10 +1743,10 @@ GS 26, 709
 GS 2015/060
 GS 26, 709
 GS 26, 709
-GS 2015/006
 
 641.1
 Element
+§ 4 Abs. 1, 27.
 § 4 Abs. 1, 27.
 § 4 Abs. 1, 28.
 § 4 Abs. 1, 28.
@@ -1826,17 +1777,17 @@ Element
 § 4 Abs. 1, 38.quater
 § 4 Abs. 1, 38.quinquies
 § 4a
+§5
 § 5 Abs. 1, 39.
+§ 5 Abs. 1, 40.
 § 5 Abs. 1, 40.
 § 5 Abs. 1, 40.
 § 5 Abs. 1, 41.
 § 5 Abs. 1, 42.
 § 5 Abs. 1, 43.
-§ 5 Abs. 1, 43.
-§ 5 Abs. 1, 44.
-§ 5 Abs. 1, 45.
 
 Beschluss
+11.12.2014
 30.08.2018
 11.12.2014
 30.08.2018
@@ -1867,17 +1818,17 @@ Beschluss
 30.08.2018
 30.09.2010
 31.08.2017
+11.04.2019
 30.08.2001
 30.08.2001
 01.12.2015
+11.04.2019
 30.08.2001
 01.12.2015
 01.12.2015
-30.08.2018
-25.01.1996
-25.01.1996
 
 Inkrafttreten
+01.04.2015
 01.01.2019
 01.04.2015
 01.01.2019
@@ -1908,15 +1859,14 @@ Inkrafttreten
 01.01.2019
 01.01.2011
 01.01.2018
+01.09.2019
 17.11.2001
 17.11.2001
 01.01.2016
+01.09.2019
 17.11.2001
 01.01.2016
 01.01.2016
-01.01.2019
-01.07.1996
-01.07.1996
 
 Änderung
 geändert
@@ -1925,6 +1875,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1949,17 +1900,17 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+Titel geändert
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 GS Fundstelle
+GS 2015/006
 GS 2018/051
 GS 2015/006
 GS 2018/051
@@ -1990,20 +1941,22 @@ GS 29, 22
 GS 2018/051
 GS 30, 755
 GS 2017/058
+GS 2019/046
 GS 27, 203
 GS 27, 203
 GS 2015/060
+GS 2019/046
 GS 27, 203
 GS 2015/060
 GS 2015/060
-GS 2018/051
-GS 25, 229
-GS 25, 229
 
 19
 
 641.1
 Element
+§ 5 Abs. 1, 43.
+§ 5 Abs. 1, 44.
+§ 5 Abs. 1, 45.
 § 5 Abs. 1, 46.
 § 5 Abs. 1, 46.
 § 5 Abs. 1, 47.
@@ -2040,13 +1993,13 @@ Element
 § 8 Abs. 1, 70., d)
 § 8 Abs. 1, 71.
 § 8 Abs. 1, 71.
-§ 8 Abs. 1, 72.
-§ 8 Abs. 1, 73.
-§ 8 Abs. 1, 73.
 
 20
 
 Beschluss
+30.08.2018
+25.01.1996
+25.01.1996
 01.12.2015
 30.08.2018
 01.12.2015
@@ -2083,11 +2036,11 @@ Beschluss
 30.08.2018
 11.12.2014
 30.08.2018
-01.12.2015
-30.08.2001
-01.12.2015
 
 Inkrafttreten
+01.01.2019
+01.07.1996
+01.07.1996
 01.01.2016
 01.01.2019
 01.01.2016
@@ -2124,11 +2077,11 @@ Inkrafttreten
 01.01.2019
 01.04.2015
 01.01.2019
-01.01.2016
-17.11.2001
-01.01.2016
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -2165,11 +2118,11 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 
 GS Fundstelle
+GS 2018/051
+GS 25, 229
+GS 25, 229
 GS 2015/060
 GS 2018/051
 GS 2015/060
@@ -2206,12 +2159,12 @@ GS 2018/051
 GS 2018/051
 GS 2015/006
 GS 2018/051
-GS 2015/060
-GS 27, 203
-GS 2015/060
 
 641.1
 Element
+§ 8 Abs. 1, 72.
+§ 8 Abs. 1, 73.
+§ 8 Abs. 1, 73.
 § 8 Abs. 1, 74.
 § 8 Abs. 1, 75.
 § 8 Abs. 1, 76.
@@ -2248,11 +2201,11 @@ Element
 § 9 Abs. 1, 98.
 § 9 Abs. 1, 99.
 § 10
-§ 11 Abs. 1, 99.
-§ 11 Abs. 1, 99.
-§ 11 Abs. 1, 99bis.
 
 Beschluss
+01.12.2015
+30.08.2001
+01.12.2015
 01.12.2015
 01.12.2015
 11.12.2014
@@ -2289,11 +2242,11 @@ Beschluss
 11.12.2014
 11.12.2014
 26.01.2012
-01.12.2015
-30.08.2018
-30.08.2018
 
 Inkrafttreten
+01.01.2016
+17.11.2001
+01.01.2016
 01.01.2016
 01.01.2016
 01.04.2015
@@ -2330,14 +2283,14 @@ Inkrafttreten
 01.04.2015
 01.04.2015
 01.01.2013
-01.01.2016
-01.01.2019
-01.01.2019
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2371,11 +2324,11 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-geändert
-aufgehoben
-eingefügt
 
 GS Fundstelle
+GS 2015/060
+GS 27, 203
+GS 2015/060
 GS 2015/060
 GS 2015/060
 GS 2015/006
@@ -2412,14 +2365,14 @@ GS 2015/006
 GS 2015/006
 GS 2015/006
 GS 31, 441
-GS 2015/060
-GS 2018/051
-GS 2018/051
 
 21
 
 641.1
 Element
+§ 11 Abs. 1, 99.
+§ 11 Abs. 1, 99.
+§ 11 Abs. 1, 99bis.
 § 11 Abs. 1, 100.
 § 11 Abs. 1, 101.
 § 11 Abs. 1, 101.bis
@@ -2456,13 +2409,13 @@ Element
 § 13 Abs. 1, 115bis
 § 13 Abs. 1, 115ter
 § 13 Abs. 1, 115quater
-§ 13 Abs. 1, 116.
-§ 13 Abs. 1, 116., a)
-§ 13 Abs. 1, 116., c)
 
 22
 
 Beschluss
+01.12.2015
+30.08.2018
+30.08.2018
 01.12.2015
 01.12.2015
 30.08.2001
@@ -2499,11 +2452,11 @@ Beschluss
 30.08.2018
 30.08.2018
 30.08.2018
-30.08.2018
-30.08.2018
-26.11.2006
 
 Inkrafttreten
+01.01.2016
+01.01.2019
+01.01.2019
 01.01.2016
 01.01.2016
 17.11.2001
@@ -2540,52 +2493,52 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
-01.01.2008
 
 Änderung
 geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 aufgehoben
+eingefügt
 geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2015/060
+GS 2018/051
+GS 2018/051
 GS 2015/060
 GS 2015/060
 GS 27, 203
@@ -2622,24 +2575,30 @@ GS 2018/051
 GS 2018/051
 GS 2018/051
 GS 2018/051
-GS 2018/051
-GS 2018/051
-GS 29, 33
 
 641.1
 Element
+§ 13 Abs. 1, 116.
+§ 13 Abs. 1, 116., a)
+§ 13 Abs. 1, 116., c)
 § 13 Abs. 1, 116., h)
 § 13 Abs. 1, 116., k)
 § 13 Abs. 1, 116., k)
 § 13 Abs. 1, 116., l)
 
 Beschluss
+30.08.2018
+30.08.2018
+26.11.2006
 25.08.2016
 25.08.2016
 30.08.2018
 25.08.2016
 
 Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2008
 01.01.2017
 01.01.2017
 01.01.2019
@@ -2647,11 +2606,17 @@ Inkrafttreten
 
 Änderung
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 eingefügt
 
 GS Fundstelle
+GS 2018/051
+GS 2018/051
+GS 29, 33
 GS 2016/045
 GS 2016/045
 GS 2018/051
