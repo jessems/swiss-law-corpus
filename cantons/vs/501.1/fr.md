@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.1"
 title: "Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/501.1/versions/1875/show_as_json"
+version: "2019-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/501.1/versions/2549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18656"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la protection de la population et la gestion des situations particuli
 
 (LPPEx)
 
-du 15.02.2013 (état 01.01.2014)
+du 15.02.2013 (état 01.09.2019)
 
 Le Grand Conseil du canton du Valais
 
@@ -188,7 +188,10 @@ ordonne:[^1]
 
 <sup>2</sup> Dans l'exécution de ses tâches de coordination, le département dispose d'un organe administratif permanent, intégré à l'OCC et chargé de coordonner, d'analyser, d'élaborer et de mettre à jour les procédures visant à la maîtrise des situations particulières et extraordinaires définies dans la présente loi.
 
-<sup>3</sup> Le Conseil d'Etat veille à ce que les organes de conduite et les forces d'intervention soient dotés d'un réseau de communication compatible entre les différents partenaires du canton et de la Confédération.
+<sup>3</sup> Le Conseil d'Etat: \*
+
+- a) \* veille à ce que les organes de conduite et les forces d'intervention soient dotés d'un réseau de communication compatible entre les différents partenaires du canton et de la Confédération;
+- b) \* arrête par voie d’ordonnance la répartition des frais d'exploitation de ce réseau entre les partenaires cantonaux et les communes.
 
 ## 2.3 Alerte et alarme à la population
 
@@ -521,6 +524,12 @@ ordonne:[^1]
 
 <sup>2</sup> Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
+# T1 Disposition transitoire de la modification du 15.03.2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> La première facturation des coûts d’exploitation aux communes interviendra dès la mise en vigueur de la modification légale, sur la base des frais d'exploitation de l'année précédente.
+
 RCV BO/Abl. 9/2013, 52/2013
 
 # Tableau des modifications par date de décision
@@ -528,11 +537,21 @@ RCV BO/Abl. 9/2013, 52/2013
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 15.02.2013 | 01.01.2014 | Acte législatif | première version | BO/Abl. 9/2013, 52/2013 |
+| 15.03.2019 | 01.09.2019 | Art. 13 al. 3 | modifié | RO/AGS 2019-067, 2019-068 |
+| 15.03.2019 | 01.09.2019 | Art. 13 al. 3, a) | introduit | RO/AGS 2019-067, 2019-068 |
+| 15.03.2019 | 01.09.2019 | Art. 13 al. 3, b) | introduit | RO/AGS 2019-067, 2019-068 |
+| 15.03.2019 | 01.09.2019 | Titre T1 | introduit | RO/AGS 2019-067, 2019-068 |
+| 15.03.2019 | 01.09.2019 | Art. T1-1 | introduit | RO/AGS 2019-067, 2019-068 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 15.02.2013 | 01.01.2014 | première version | BO/Abl. 9/2013, 52/2013 |
+| Art. 13 al. 3 | 15.03.2019 | 01.09.2019 | modifié | RO/AGS 2019-067, 2019-068 |
+| Art. 13 al. 3, a) | 15.03.2019 | 01.09.2019 | introduit | RO/AGS 2019-067, 2019-068 |
+| Art. 13 al. 3, b) | 15.03.2019 | 01.09.2019 | introduit | RO/AGS 2019-067, 2019-068 |
+| Titre T1 | 15.03.2019 | 01.09.2019 | introduit | RO/AGS 2019-067, 2019-068 |
+| Art. T1-1 | 15.03.2019 | 01.09.2019 | introduit | RO/AGS 2019-067, 2019-068 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
