@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "836.011"
 title: "Standeskommissionsbeschluss über die Beiträge an die Aufwendungen für die Ausrichtung der Familienzulagen"
 lang: "de"
-version: "2014-09-16"
-source: "https://www.lexfind.ch/tolv/2694/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/2696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/875"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Beiträge an die Aufwendungen für die
 Ausrichtung der Familienzulagen
-vom 24. August 2010 (Stand 16. September 2014)
+vom 24. August 2010 (Stand 1. September 2019)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 7 Abs. 1 des Gesetzes über die Familienzulagen (FZG) vom
 27. April 2008, *
@@ -26,6 +26,10 @@ Der Beitragssatz der Arbeitgebenden zur Deckung der Aufwendungen für
 die Ausrichtung der Familienzulagen an die Arbeitnehmenden wird mit 1.7%
 der AHV-pflichtigen Lohnsumme festgelegt.
 1
+
+Der Beitragssatz der Selbständigerwerbenden zur Deckung der Aufwendungen für die Ausrichtung der Familienzulagen wird mit 1.0% des gemäss
+Gesetz über die Familienzulagen massgeblichen Einkommens festgelegt. *
+2
 
 Art. 2
 1
@@ -70,6 +74,16 @@ geändert
 
 -
 
+12.08.2019
+
+01.09.2019
+
+Art. 1 Abs. 2
+
+eingefügt
+
+2019-14
+
 2
 
 836.011
@@ -106,5 +120,15 @@ Ingress
 geändert
 
 -
+
+Art. 1 Abs. 2
+
+12.08.2019
+
+01.09.2019
+
+eingefügt
+
+2019-14
 
 3
