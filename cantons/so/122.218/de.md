@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2019-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4827/show_as_json"
+version: "2019-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.07.2019)
+Vom 25.05.2004 (Stand 01.09.2019)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -84,7 +84,7 @@ beschliesst:
 <sup>1</sup> Namens des Departementes werden unterzeichnet:
 
 - a) vom Chef oder von der Chefin des Gesundheitsamtes:
-  -  Betriebs- und Berufsausübungsbewilligungen;
+  -  Betriebs- und Berufsausübungsbewilligungen sowie Bewilligungen von Zweigpraxen;
   -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
   -  Verfügungen über die Zulassung bzw. Nicht-Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung;
   -  …
@@ -95,11 +95,16 @@ beschliesst:
   -  Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
 - c) vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher Dienst:
   -  Verfügungen im Bereich der Spitalaufenthalte nach der Gesetzgebung über die Krankenversicherung;
+  -  Verfügungen betreffend den ärztlichen Nachweis für eine einwandfreie Berufsausübung von Gesundheitsfachpersonen mit vollendetem 75. Altersjahr;
+  -  Verfügungen im Zusammenhang mit dem Umgang mit Patientendokumentationen bei Berufsaufgabe und im Todesfall;
   -  Verfügungen nach der Epidemiengesetzgebung; Leichenpässe werden aufgrund des Sterbeortes vom Vorsteher oder der Vorsteherin des Oberamtes oder deren bezeichneter Stellvertretung ausgestellt;
   -  Bewilligungen von Methadonprogrammen;
   -  Bewilligungen für ärztliche Verschreibung von Heroin;
   -  …
   -  Bewilligungen zur Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln.
+- c<sup>bis</sup>)\* vom für das Bewilligungswesen zuständigen Sachbearbeiter oder von der für das Bewilligungswesen zuständigen Sachbearbeiterin:
+  -  Mitteilungen betreffend die Tätigkeitsaufnahme von 90-Tage-Dienstleistenden;
+  -  Mitteilungen betreffend die Tätigkeitsaufnahme von auskunfts- und meldepflichtigen Personen;
 - d) vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen Sekretär oder von der juristischen Sekretärin:
   -  Entbindungen von der ärztlichen Schweigepflicht;
   -  …
@@ -110,6 +115,7 @@ beschliesst:
   -  Verfügungen und Anordnungen nach den Reglementen des Schläflifonds, des Winkelriedfonds, des Max-Müller-Fonds und des Olga-Ziegler-Fonds.
 - d<sup>ter</sup>)\* vom Departementssekretär oder von der Departementssekretärin oder vom Leiter oder von der Leiterin Rechtsdienst
   -  …
+  -  Genehmigungsentscheide betreffend kommunale Reglemente in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
   -  …
   -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
   -  Beschwerdeentscheide im Bereich des Notfalldienstes;
@@ -540,6 +546,11 @@ GS 99, 156
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f) | geändert | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f), 1. | geändert | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f), 2. | aufgehoben | GS 2017, 59 |
+| 30.04.2019 | 01.09.2019 | § 4 Abs. 1, a), 1. | geändert | GS 2019, 8 |
+| 30.04.2019 | 01.09.2019 | § 4 Abs. 1, c), 1<sup>bis</sup>. | eingefügt | GS 2019, 8 |
+| 30.04.2019 | 01.09.2019 | § 4 Abs. 1, c), 1<sup>ter</sup>. | eingefügt | GS 2019, 8 |
+| 30.04.2019 | 01.09.2019 | § 4 Abs. 1, c<sup>bis</sup>) | eingefügt | GS 2019, 8 |
+| 30.04.2019 | 01.09.2019 | § 4 Abs. 1, d<sup>ter</sup>), 1<sup>bis</sup>. | eingefügt | GS 2019, 8 |
 | 30.04.2019 | 01.07.2019 | § 6 Abs. 1, g) | eingefügt | GS 2019, 13 |
 
 # \* Änderungstabelle - Nach Artikel
@@ -560,14 +571,18 @@ GS 99, 156
 | § 3 Abs. 1, e), 2. | 07.06.2011 | 01.08.2011 | eingefügt | GS 2011, 25 |
 | § 3 Abs. 1, f) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 4 Abs. 1, a), 1. | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 4 Abs. 1, a), 1. | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
 | § 4 Abs. 1, a), 3. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, c), 1. | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
+| § 4 Abs. 1, c), 1<sup>bis</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
+| § 4 Abs. 1, c), 1<sup>ter</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c), 2. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
 | § 4 Abs. 1, c), 5. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, c<sup>bis</sup>) | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, d), 2. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, d), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, d), 3. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
@@ -577,6 +592,7 @@ GS 99, 156
 | § 4 Abs. 1, d<sup>bis</sup>) | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | § 4 Abs. 1, d<sup>ter</sup>) | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | § 4 Abs. 1, d<sup>ter</sup>), 1. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
+| § 4 Abs. 1, d<sup>ter</sup>), 1<sup>bis</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, d<sup>ter</sup>), 2. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, d<sup>ter</sup>), 2<sup>bis</sup>. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
 | § 4 Abs. 1, d<sup>ter</sup>), 2<sup>ter</sup>. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
