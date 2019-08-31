@@ -3,237 +3,133 @@ jurisdiction: "VD"
 number: "173.36.5.1"
 title: "TARIF des frais judiciaires et des dépens en matière administrative"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/135300/fr"
+version: "2019-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.36.5.1?id=392652c1-e3c1-4014-a5cf-ed249b64bf28"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24197"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.05.2019 jusqu'au 31.08.2019 (Actuelle)
-Document généré le : 19.07.2019
-
 TARIF
-173.36.5.1
+
 des frais judiciaires et des dépens en matière administrative
+
 (TFJDA)
+
 du 28 avril 2015
+
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
-vu l'article 8, alinéa 4 de la loi du 12 décembre 1979 d'organisation judiciaire[A]
-vu l'article 46, alinéa 3 de la loi du 28 octobre 2008 sur la procédure administrative[B]
+
+vu l'article 8, alinéa 4 de la loi du 12 décembre 1979 d'organisation judiciaire[^1]
+
+vu l'article 46, alinéa 3 de la loi du 28 octobre 2008 sur la procédure administrative[^2]
 
 arrête
-[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
-[B] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+# Chapitre I Frais judiciaires
 
-Chapitre I
-Art. 1
+###### Art. 1 Principes
 
-Frais judiciaires
-Principes
+<sup>1</sup> L'instruction et le jugement des causes en matière administrative (art. 92 ss, 106 ss, 110 ss et 113 ss LPA-VD[^2] ) donnent lieu à la perception d'un émolument et au recouvrement des frais qu'ils ont occasionnés, sous réserve des cas où le droit fédéral ou le droit cantonal prévoient la gratuité de la procédure.
 
-1 L'instruction et le jugement des causes en matière administrative (art. 92 ss, 106 ss, 110 ss et 113 ss
+<sup>2</sup> L'émolument couvre les opérations accomplies par le tribunal.
 
-LPA-VD[B] ) donnent lieu à la perception d'un émolument et au recouvrement des frais qu'ils ont
-occasionnés, sous réserve des cas où le droit fédéral ou le droit cantonal prévoient la gratuité de la
-procédure.
-2 L'émolument couvre les opérations accomplies par le tribunal.
+<sup>3</sup> Les frais consistent dans les montants versés par le tribunal à des tiers pour l'accomplissement de certaines opérations.
 
-3 Les frais consistent dans les montants versés par le tribunal à des tiers pour l'accomplissement de
+<sup>4</sup> Le montant de l'émolument et des frais est fixé par l'arrêt, par le jugement ou par la décision du juge instructeur mettant fin à la procédure.
 
-certaines opérations.
+###### Art. 2 Emolument – a) Affaires fiscales
 
-4 Le montant de l'émolument et des frais est fixé par l'arrêt, par le jugement ou par la décision du juge
+<sup>1</sup> L'émolument pour les affaires fiscales (FI) est fixé en fonction de la valeur litigieuse, selon le barème suivant :
 
-instructeur mettant fin à la procédure.
+| jusqu'à 10'000 francs | de 200 à 1'000 francs |
+|---|---|
+| de 10'001 à 100'000 francs | de 1'000 à 5'000 francs |
+| de 100'001 à 500'000 francs | de 5'000 à 10'000 francs |
+| au-dessus de 500'000 francs | de 10'000 à 20'000 francs |
 
-[B] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+###### Art. 3 b) Marchés publics
 
-Art. 2
+<sup>1</sup> L'émolument pour les affaires de marchés publics (MPU) est fixé en fonction de la valeur du marché, selon le barème suivant :
 
-Emolument
-a) Affaires fiscales
+| jusqu'à 250'000 francs | de 1'500 à 2'500 francs |
+|---|---|
+| de 250'001 à 500'000 francs | de 2'500 à 5'000 francs |
+| de 500'001 à 1'000'000 francs | de 5'000 à 10'000 francs |
+| de 1'000'001 à 10'000'000 francs | de 10'000 à 15'000 francs |
+| de 10'000'001 à 30'000'000 francs | de 15'000 à 20'000 francs |
+| au-dessus de 30'000'000 francs | de 20'000 à 30'000 francs |
 
-1 L'émolument pour les affaires fiscales (FI) est fixé en fonction de la valeur litigieuse, selon le
+<sup>2</sup> Lorsque la valeur du marché n'est pas déterminante, l'émolument est compris entre 1'500 et 15'000 francs.
 
-barème suivant :
+###### Art. 4 c) Autres affaires
 
-jusqu'à 10'000 francs
+<sup>1</sup> Dans les autres affaires, l'émolument est fixé en fonction de l'importance et de la difficulté de la cause. Il est compris entre 100 et 10'000 francs.
 
-de 200 à 1'000 francs
+<sup>2</sup> Pour les affaires en matière d'assurance-invalidité, l'émolument est compris entre 200 et 1'000 francs (art. 69, al. 1bis LAI[^3] ).
 
-de 10'001 à 100'000 francs de 1'000 à 5'000 francs
+<sup>3</sup> La procédure dans les affaires de prestations sociales (PS) et de subsides pour le paiement des primes d'assurance-maladie obligatoire est gratuite, sous réserve des recours téméraires.
 
-1
+<sup>4</sup> La procédure en matière de contentieux communal de la fonction publique est gratuite, lorsque la valeur litigieuse ne dépasse pas 30'000 francs. Au-delà de cette limite, un émolument est fixé conformément à l'alinéa 1 de cette disposition.
 
-de 100'001 à 500'000 francs de 5'000 à 10'000 francs
-au-dessus de 500'000 francs de 10'000 à 20'000 francs
+<sup>5</sup> Dans les procédures de modération d'honoraires, l'émolument est régi par le tarif des frais judiciaires en matière civile[^4] .
 
-Art. 3
+###### Art. 5 Majoration de l'émolument
 
-b) Marchés publics
+<sup>1</sup> L'émolument peut dépasser les montants maximaux visés aux articles 2 à 4, si des motifs particuliers le justifient, notamment une procédure d'une ampleur ou d'une complexité spéciales.
 
-1 L'émolument pour les affaires de marchés publics (MPU) est fixé en fonction de la valeur du marché,
+###### Art. 6 Réduction de l'émolument
 
-selon le barème suivant :
-jusqu'à 250'000 francs
+<sup>1</sup> L'émolument peut être réduit dans les causes liquidées avant jugement, ainsi que dans les affaires particulièrement simples ou encore si l'équité l'exige.
 
-de 1'500 à 2'500 francs
+###### Art. 7 Frais
 
-de 250'001 à 500'000 francs
+<sup>1</sup> Les frais s'ajoutent à l'émolument.
 
-de 2'500 à 5'000 francs
+<sup>2</sup> Ils comprennent notamment les honoraires d'expert, les indemnités de témoin et autres dépenses causées par l'administration des preuves. Ils comprennent également, dans les litiges soumis au Tribunal arbitral des assurances, les honoraires d'arbitre.
 
-de 500'001 à 1'000'000 francs
+###### Art. 8 Emoluments de chancellerie[^5]
 
-de 5'000 à 10'000 francs
+<sup>1</sup> Les dispositions relatives aux émoluments de chancellerie perçus en matière civile (art. 93ss TFJC) sont applicables par analogie, notamment pour la remise de copies ou d'attestations, la consultation de dossiers relatifs à une cause liquidée, la communication d'arrêts ou de renseignements et les recherches dans les archives.
 
-de 1'000'001 à 10'000'000 francs de 10'000 à 15'000 francs
-de 10'000'001 à 30'000'000 francs de 15'000 à 20'000 francs
-au-dessus de 30'000'000 francs
+###### Art. 9 Cour constitutionnelle
 
-de 20'000 à 30'000 francs
+<sup>1</sup> Les émoluments perçus par la Cour constitutionnelle font l'objet d'un règlement particulier[^6] .
 
-2 Lorsque la valeur du marché n'est pas déterminante, l'émolument est compris
+# Chapitre II Dépens
 
-entre 1'500 et 15'000 francs.
+###### Art. 10 Principe et définition
 
-Art. 4
+<sup>1</sup> Les dépens alloués à la partie qui obtient gain de cause comprennent les frais d'avocat ou d'autres représentants professionnels et les autres frais indispensables occasionnés par le litige.
 
-c) Autres affaires
+###### Art. 11 Frais d'avocat ou d'autres représentants professionnels[^7]
 
-1 Dans les autres affaires, l'émolument est fixé en fonction de l'importance et de la difficulté de la
+<sup>1</sup> Les frais d'avocat ou d'autres représentants professionnels comprennent une participation aux honoraires et les débours indispensables.
 
-cause. Il est compris entre 100 et 10'000 francs.
+<sup>2</sup> Les honoraires sont fixés d'après l'importance de la cause, ses difficultés et l'ampleur du travail effectué. Ils sont compris entre 500 et 10'000 francs. Ils peuvent dépasser ce montant maximal, si des motifs particuliers le justifient, notamment une procédure d'une ampleur ou d'une complexité spéciales.
 
-2 Pour les affaires en matière d'assurance-invalidité, l'émolument est compris entre 200 et 1'000 francs
+<sup>3</sup> Les débours sont fixés forfaitairement, sauf circonstances exceptionnelles, à 5% de la participation aux honoraires (hors taxe).
 
-(art. 69, al. 1bis LAI[C] ).
+# Chapitre III Dispositions finales
 
-3 La procédure dans les affaires de prestations sociales (PS) et de subsides pour le paiement des
+###### Art. 12 Abrogation du droit en vigueur
 
-primes d'assurance-maladie obligatoire est gratuite, sous réserve des recours téméraires.
+<sup>1</sup> Les tarifs suivants sont abrogés :
 
-4 La procédure en matière de contentieux communal de la fonction publique est gratuite, lorsque la
+- 1. tarif du 11 décembre 2007 des frais judiciaires en matière de droit administratif et public ;
+- 2. tarif du 2 décembre 2008 des frais judiciaires et des dépens en matière de droit des assurances sociales.
 
-valeur litigieuse ne dépasse pas 30'000 francs. Au-delà de cette limite, un émolument est fixé
-conformément à l'alinéa 1 de cette disposition.
+###### Art. 13 Disposition transitoire
 
-5 Dans les procédures de modération d'honoraires, l'émolument est régi par le tarif des frais judiciaires
+<sup>1</sup> Le présent tarif s'applique à toutes les décisions en matière de frais et dépens rendues après son entrée en vigueur.
 
-en matière civile[D] .
+###### Art. 14 Entrée en vigueur
 
-[C] Loi fédérale du 19.06.1959 sur l'assurance-invalidité (RS 831.20)
-
-[D] Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
-
-Art. 5
-
-Majoration de l'émolument
-
-1 L'émolument peut dépasser les montants maximaux visés aux articles 2 à 4, si des motifs particuliers
-
-le justifient, notamment une procédure d'une ampleur ou d'une complexité spéciales.
-
-2
-
-Art. 6
-
-Réduction de l'émolument
-
-1 L'émolument peut être réduit dans les causes liquidées avant jugement, ainsi que dans les affaires
-
-particulièrement simples ou encore si l'équité l'exige.
-
-Art. 7
-
-Frais
-
-1 Les frais s'ajoutent à l'émolument.
-2 Ils comprennent notamment les honoraires d'expert, les indemnités de témoin et autres dépenses
-
-causées par l'administration des preuves. Ils comprennent également, dans les litiges soumis au
-Tribunal arbitral des assurances, les honoraires d'arbitre.
-
-Art. 8
-
-Emoluments de chancellerie
-
-1 Demeure réservée la perception d'émoluments de chancellerie, notamment pour la remise de copies
-
-ou d'attestations, la consultation de dossiers relatifs à une cause liquidée, la communication d'arrêts
-ou de renseignements, et les recherches dans les archives.
-
-Art. 9
-
-Cour constitutionnelle
-
-1 Les émoluments perçus par la Cour constitutionnelle font l'objet d'un règlement particulier[E] .
-
-[E] Tarif du 11.12.2007 des frais judiciaires perçus par la Cour constitutionnelle ( BLV 173.32.5)
-
-Chapitre II
-Art. 10
-
-Dépens
-
-Principe et définition
-
-1 Les dépens alloués à la partie qui obtient gain de cause comprennent les frais d'avocat ou d'autres
-
-représentants professionnels et les autres frais indispensables occasionnés par le litige.
-
-Art. 11
-
-Frais d'avocat ou d'autres représentants professionnels 1
-
-1 Les frais d'avocat ou d'autres représentants professionnels comprennent une participation aux
-
-honoraires et les débours indispensables.
-
-2 Les honoraires sont fixés d'après l'importance de la cause, ses difficultés et l'ampleur du travail
-
-effectué. Ils sont compris entre 500 et 10'000 francs. Ils peuvent dépasser ce montant maximal, si des
-motifs particuliers le justifient, notamment une procédure d'une ampleur ou d'une complexité
-spéciales.
-3 Les débours sont fixés forfaitairement, sauf circonstances exceptionnelles, à 5% de la participation
-
-aux honoraires (hors taxe).
-
-1 Modifié par le Règlement du 19.03.2019 entré en vigueur le 01.05.2019
-
-3
-
-Chapitre III
-Art. 12
-
-Dispositions finales
-
-Abrogation du droit en vigueur
-
-1 Les tarifs suivants sont abrogés :
-
-1.
-
-tarif du 11 décembre 2007 des frais judiciaires en matière de droit administratif et public ;
-
-2.
-
-tarif du 2 décembre 2008 des frais judiciaires et des dépens en matière de droit des assurances
-sociales.
-
-Art. 13
-
-Disposition transitoire
-
-1 Le présent tarif s'applique à toutes les décisions en matière de frais et dépens rendues après son
-
-entrée en vigueur.
-
-Art. 14
-
-Entrée en vigueur
-
-1 Le présent tarif entre en vigueur le 1er juillet 2015.
-
-4
+<sup>1</sup> Le présent tarif entre en vigueur le 1er juillet 2015.
+
+[^1]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^2]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^3]: Loi fédérale du 19.06.1959 sur l'assurance-invalidité (RS 831.20)
+[^4]: Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
+[^5]: Historique: Modif. 2 du 19.03.2019 (Modification Al. 1; entrée en vigueur au 01.09.2019)
+[^6]: Tarif du 11.12.2007 des frais judiciaires perçus par la Cour constitutionnelle ( BLV 173.32.5)
+[^7]: Historique: Modif. 1 du 19.03.2019 (Modification Al. 3; entrée en vigueur au 01.05.2019)
