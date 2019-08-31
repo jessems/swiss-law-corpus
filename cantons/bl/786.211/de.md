@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "786.211"
 title: "Verordnung über die Öl- und Gasfeuerungskontrolle der Gemeinden"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/14982/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/223563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3552"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Öl- und Gasfeuerungskontrolle der Gemeinden
-Vom 8. September 1992 (Stand 1. September 2011)
-
+Vom 8. September 1992 (Stand 1. September 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -29,9 +28,8 @@ nach Anhang 3 der Luftreinhalte-Verordnung vom 16. Dezember 19852) mit einer Feu
 § 2*
 Durchführung der Kontrollen
 1
-Die Gemeinden sorgen dafür, dass die Feuerungsanlagen alle 2 Jahre nach
-der Luftreinhalte-Verordnung kontrolliert werden. Die Kontrollmessungen können durch Beauftragte der Gemeinde oder im Rahmen von Servicearbeiten
-durchgeführt werden.
+Die Gemeinden sorgen dafür, dass die Öl- und Gasfeuerungsanlagen periodisch nach den Vorgaben der Luftreinhalte-Verordnung kontrolliert werden.
+Die Kontrollmessungen können durch Beauftragte der Gemeinde oder im Rahmen von Servicearbeiten durchgeführt werden. *
 2
 Die Messungen müssen nach den Empfehlungen des BAFU und allfälligen
 ergänzenden Weisungen des Lufthygieneamtes beider Basel durchgeführt
@@ -60,7 +58,6 @@ GS 31.118
 786.211
 
 2
-2
 
 ... *
 Bei Heizkesseln mit einer Absicherungstemperatur wärmeträgerseitig von
@@ -68,6 +65,7 @@ Bei Heizkesseln mit einer Absicherungstemperatur wärmeträgerseitig von
 3 Ziffern 414 Abs. 1 oder 63 Abs. 1 der Luftreinhalte-Verordnung technisch
 oder betrieblich nicht möglich oder wirtschaftlich nicht tragbar sind, kann die
 Bau- und Umweltschutzdirektion mildere Grenzwerte festlegen. *
+2
 3
 
 § 4*
@@ -152,13 +150,13 @@ zwecks Erleichterung der Kontaktaufnahme.
 § 11
 Aufhebung bisherigen Rechts
 1
-Das Reglement vom 7. Mai 19861) der Volkswirtschafts- und Sanitätsdirektion
+Das Reglement vom 7. Mai 19863) der Volkswirtschafts- und Sanitätsdirektion
 und der Bau- und Landwirtschaftsdirektion über die Kontrolle der Öl- und Gasfeuerungen in den Gemeinden wird aufgehoben.
 § 12
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Oktober 1992 in Kraft.
-1) GS 29.244, SGS 786.211
+3) GS 29.244, SGS 786.211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -168,8 +166,8 @@ GS 31.118
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -203,6 +201,46 @@ GS 33.666
 
 01.06.1999
 
+§4
+
+totalrevidiert
+
+GS 33.666
+
+18.05.1999
+
+01.06.1999
+
+§4
+
+totalrevidiert
+
+GS 33.666
+
+18.05.1999
+
+01.06.1999
+
+§5
+
+aufgehoben
+
+GS 33.666
+
+18.05.1999
+
+01.06.1999
+
+§5
+
+aufgehoben
+
+GS 33.666
+
+18.05.1999
+
+01.06.1999
+
 §5
 
 aufgehoben
@@ -216,6 +254,46 @@ GS 33.666
 §6
 
 totalrevidiert
+
+GS 33.666
+
+18.05.1999
+
+01.06.1999
+
+§6
+
+totalrevidiert
+
+GS 33.666
+
+18.05.1999
+
+01.06.1999
+
+§6
+
+totalrevidiert
+
+GS 33.666
+
+18.05.1999
+
+01.06.1999
+
+§7
+
+aufgehoben
+
+GS 33.666
+
+18.05.1999
+
+01.06.1999
+
+§7
+
+aufgehoben
 
 GS 33.666
 
@@ -243,6 +321,46 @@ GS 37.576
 
 01.09.2011
 
+§2
+
+totalrevidiert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§2
+
+totalrevidiert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 3 Abs. 2
+
+aufgehoben
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 3 Abs. 2
+
+aufgehoben
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
 § 3 Abs. 2
 
 aufgehoben
@@ -254,6 +372,46 @@ GS 37.576
 01.09.2011
 
 § 3 Abs. 3
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 3 Abs. 3
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 3 Abs. 3
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 4 Abs. 2
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 4 Abs. 2
 
 geändert
 
@@ -283,7 +441,67 @@ GS 37.576
 
 01.09.2011
 
+§ 4 Abs. 3
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 4 Abs. 3
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
 § 4 Abs. 4
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 4 Abs. 4
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 4 Abs. 4
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 4 Abs. 6
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 4 Abs. 6
 
 geändert
 
@@ -313,7 +531,84 @@ GS 37.576
 
 01.09.2011
 
+§ 4 Abs. 7
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 4 Abs. 7
+
+geändert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
 §8
+
+totalrevidiert
+
+GS 37.576
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.118
+
+786.211
+
+5
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+21.06.2011
+
+01.09.2011
+
+§8
+
+totalrevidiert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§8
+
+totalrevidiert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§9
+
+totalrevidiert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§9
 
 totalrevidiert
 
@@ -339,18 +634,48 @@ totalrevidiert
 
 GS 37.576
 
+21.06.2011
+
+01.09.2011
+
+§ 10
+
+totalrevidiert
+
+GS 37.576
+
+21.06.2011
+
+01.09.2011
+
+§ 10
+
+totalrevidiert
+
+GS 37.576
+
+28.05.2019
+
+01.09.2019
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2019.024
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.118
 
 786.211
 
-5
+6
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -378,6 +703,36 @@ totalrevidiert
 
 GS 37.576
 
+§2
+
+21.06.2011
+
+01.09.2011
+
+totalrevidiert
+
+GS 37.576
+
+§2
+
+21.06.2011
+
+01.09.2011
+
+totalrevidiert
+
+GS 37.576
+
+§ 2 Abs. 1
+
+28.05.2019
+
+01.09.2019
+
+geändert
+
+GS 2019.024
+
 § 3 Abs. 2
 
 21.06.2011
@@ -385,6 +740,46 @@ GS 37.576
 01.09.2011
 
 aufgehoben
+
+GS 37.576
+
+§ 3 Abs. 2
+
+21.06.2011
+
+01.09.2011
+
+aufgehoben
+
+GS 37.576
+
+§ 3 Abs. 2
+
+21.06.2011
+
+01.09.2011
+
+aufgehoben
+
+GS 37.576
+
+§ 3 Abs. 3
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 3 Abs. 3
+
+21.06.2011
+
+01.09.2011
+
+geändert
 
 GS 37.576
 
@@ -408,7 +803,67 @@ totalrevidiert
 
 GS 33.666
 
+§4
+
+18.05.1999
+
+01.06.1999
+
+totalrevidiert
+
+GS 33.666
+
+§4
+
+18.05.1999
+
+01.06.1999
+
+totalrevidiert
+
+GS 33.666
+
 § 4 Abs. 2
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 2
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 2
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 3
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 3
 
 21.06.2011
 
@@ -438,7 +893,67 @@ geändert
 
 GS 37.576
 
+§ 4 Abs. 4
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 4
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
 § 4 Abs. 6
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 6
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 6
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 7
+
+21.06.2011
+
+01.09.2011
+
+geändert
+
+GS 37.576
+
+§ 4 Abs. 7
 
 21.06.2011
 
@@ -468,6 +983,46 @@ aufgehoben
 
 GS 33.666
 
+§5
+
+18.05.1999
+
+01.06.1999
+
+aufgehoben
+
+GS 33.666
+
+§5
+
+18.05.1999
+
+01.06.1999
+
+aufgehoben
+
+GS 33.666
+
+§6
+
+18.05.1999
+
+01.06.1999
+
+totalrevidiert
+
+GS 33.666
+
+§6
+
+18.05.1999
+
+01.06.1999
+
+totalrevidiert
+
+GS 33.666
+
 §6
 
 18.05.1999
@@ -488,6 +1043,63 @@ aufgehoben
 
 GS 33.666
 
+§7
+
+18.05.1999
+
+01.06.1999
+
+aufgehoben
+
+GS 33.666
+
+§7
+
+18.05.1999
+
+01.06.1999
+
+aufgehoben
+
+GS 33.666
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.118
+
+786.211
+
+7
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§8
+
+21.06.2011
+
+01.09.2011
+
+totalrevidiert
+
+GS 37.576
+
+§8
+
+21.06.2011
+
+01.09.2011
+
+totalrevidiert
+
+GS 37.576
+
 §8
 
 21.06.2011
@@ -499,6 +1111,46 @@ totalrevidiert
 GS 37.576
 
 §9
+
+21.06.2011
+
+01.09.2011
+
+totalrevidiert
+
+GS 37.576
+
+§9
+
+21.06.2011
+
+01.09.2011
+
+totalrevidiert
+
+GS 37.576
+
+§9
+
+21.06.2011
+
+01.09.2011
+
+totalrevidiert
+
+GS 37.576
+
+§ 10
+
+21.06.2011
+
+01.09.2011
+
+totalrevidiert
+
+GS 37.576
+
+§ 10
 
 21.06.2011
 
