@@ -1,34 +1,38 @@
 ---
 jurisdiction: "ZH"
 number: "414.410.3"
-title: "Weisung zur Benutzung der Bibliothek der Pädagogischen Hochschule Zürich"
+title: "Weisung zur Benutzung der Bibliotheken der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/414.410.3-079.html"
+version: "2019-09-01"
+source: "https://zh.odat.ch/cc/414.410.3-106.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23926"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Weisung zur Benutzung der Bibliothek der Pädagogischen Hochschule Zürich
+Weisung zur Benutzung der Bibliotheken der Pädagogischen Hochschule Zürich[^1]
 
-(vom 24. Oktober 2012)[^1]
+(vom 24. Oktober 2012)[^2]
 
 Die Hochschulleitung,
 
-gestützt auf § 24 Abs. 2 und § 32 Abs. 1 des Fachhochschulgesetzes vom 2. April 2007[^2] sowie § 29 Abs. 1 der Hochschulordnung der Pädagogischen Hochschule Zürich vom 7. April 2008[^3],
+gestützt auf § 24 Abs. 2 und § 32 Abs. 1 des Fachhochschulgesetzes vom 2. April 2007[^3] sowie § 29 Abs. 1 der Hochschulordnung der Pädagogischen Hochschule Zürich vom 7. April 2008[^4],
 
 beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1 Benutzungsberechtigung
+###### § 1[^1] Benutzungsberechtigung
 
-<sup>1</sup> Die Bestände der Bibliothek der Pädagogischen Hochschule Zürich (PHZH) stehen allen an Bildungsfragen interessierten Personen unentgeltlich zur Ausleihe zur Verfügung.
+<sup>1</sup> Die Bestände der Bibliothek der Pädagogischen Hochschule Zürich (PHZH) sowie der Forschungsbibliothek Pestalozzianum stehen allen an Bildungsfragen interessierten Personen unentgeltlich zur Ausleihe zur Verfügung. Ausgenommen sind besonders bezeichnete Mediengruppen, die nur für Angehörige der PHZH ausleihbar sind.
 
-<sup>2</sup> Ausgenommen sind besonders bezeichnete Mediengruppen, die nur für Angehörige der PHZH ausleihbar sind.
+<sup>2</sup> Dokumente, die älter als 100 Jahre sind, und weitere, besonders gekennzeichnete Bestände können nur vor Ort eingesehen werden.
 
-<sup>3</sup> Die Benutzung der in die Bibliothek integrierten Einzelarbeitsräume ist Angehörigen der PHZH vorbehalten. Eine Richtlinie regelt die Einzelheiten.
+<sup>3</sup> Die Nutzung von Archivalien und Sammlungsgütern der Forschungsbibliothek Pestalozzianum bildet Gegenstand von Benutzungsbestimmungen der Prorektorin oder des Prorektors Forschung und Entwicklung. Diese können eine Ablieferungspflicht für Arbeiten vorsehen, die unter Benutzung von Unterlagen aus der Forschungsbibliothek Pestalozzianum entstanden sind.
+
+<sup>4</sup> Elektronische Bestände, zu denen die Bibliotheken den Zugang bereitstellen, dürfen nur in der von den Bibliotheken bekannt gegebenen Weise genutzt werden. Der Benutzerkreis kann eingeschränkt werden.
+
+<sup>5</sup> Die Benutzung der in die Bibliothek integrierten Einzelarbeitsräume ist Angehörigen der PHZH vorbehalten. Eine Richtlinie regelt die Einzelheiten.
 
 ###### § 2 Öffnungszeiten
 
@@ -40,9 +44,11 @@ Die Öffnungszeiten werden von der Hochschulleitung festgelegt und öffentlich b
 
 <sup>2</sup> Im Übrigen gelten die Weisungen zur Allgemeinen Hausordnung und zur Nutzung von IT-Mitteln der PHZH.
 
-###### § 4 Sicherung der Medien
+###### § 4[^1] Sicherung der Medien
 
-Sämtliche Medien sind elektronisch gesichert. Nicht vorschriftsgemässe Ausleihen lösen beim Verlassen der Bibliothek Alarm aus.
+<sup>1</sup> Sämtliche Medien vorbehältlich Abs. 2 sind elektronisch gesichert. Nicht vorschriftsgemässe Ausleihen lösen beim Verlassen der Bibliothek Alarm aus.
+
+<sup>2</sup> Die Bestände der Forschungsbibliothek sind magaziniert. Sie werden bestellt und persönlich übergeben.
 
 # B. Benutzung und Ausleihe
 
@@ -50,7 +56,7 @@ Sämtliche Medien sind elektronisch gesichert. Nicht vorschriftsgemässe Ausleih
 
 <sup>1</sup> Die Einschreibung erfolgt bei der ersten Ausleihe gegen Vorweisung eines amtlichen Ausweises oder des Studierenden- und Personalausweises (CampusCard) der PHZH.
 
-<sup>2</sup> Mit der Einschreibung wird ein persönliches Benutzungskonto eingerichtet (https://biblio.uzh.ch)\*.
+<sup>2</sup> Mit der Einschreibung wird ein persönliches Benutzungskonto eingerichtet ( www.nebis.ch ).[^1]
 
 ###### § 6 Benutzungsausweis
 
@@ -62,7 +68,7 @@ Sämtliche Medien sind elektronisch gesichert. Nicht vorschriftsgemässe Ausleih
 
 <sup>2</sup> Der Benutzungsausweis ist nicht übertragbar und verliert nach fünf Jahren ohne Ausleihe seine Gültigkeit.
 
-<sup>3</sup> Änderungen der Postanschrift oder der E-Mail-Adresse müssen im Benutzungskonto selbst vorgenommen oder der Bibliothek mitgeteilt werden.
+<sup>3</sup> Änderungen der Personalien, Postanschrift oder der E-Mail-Adresse müssen im Benutzungskonto selbst vorgenommen werden.[^1]
 
 <sup>4</sup> Der Verlust eines Benutzungsausweises ist umgehend zu melden.
 
@@ -72,49 +78,51 @@ Sämtliche Medien sind elektronisch gesichert. Nicht vorschriftsgemässe Ausleih
 
 Angehörige der PHZH können bis zu 50 Medien ausleihen. Für andere Benutzende ist die Anzahl auf 30 Medien beschränkt.
 
-###### § 8 Ausleihe und Rückgabe
+###### § 8[^1] Ausleihe und Rückgabe
 
 <sup>1</sup> Die Ausleihe von Medien erfordert einen gültigen Benutzungsausweis.
 
 <sup>2</sup> Die Benutzung von Medien in den Einzelarbeitsräumen setzt eine Ausleihe voraus.
 
-<sup>3</sup> Medien können per Post versandt werden. Lieferungen ins Ausland erfolgen nur an Bibliotheken.
+<sup>3</sup> Medien können kostenpflichtig per Post versandt werden. Lieferungen ins Ausland erfolgen nur an Bibliotheken.
 
-<sup>4</sup> Benutzende können die Leihfristen der ausgeliehenen Medien auf dem Benutzungskonto einsehen und sind für die fristgerechte Rückgabe verantwortlich.
+<sup>4</sup> Benutzende entnehmen die Leihfristen der ausgeliehenen Medien ihrem Benutzungskonto und sind für die fristgerechte Rückgabe verantwortlich.
 
 ###### § 9 Ausleihfristen
 
-<sup>1</sup> Die erste feste Ausleihfrist beträgt 28 Tage, für Mitarbeitende der PHZH 56 Tage. Ein Rückruf aufgrund einer Reservation ist jeweils nach Ablauf der Frist möglich. \* Ab dem 1. April 2013: www.nebis.ch
+<sup>1</sup> Die erste feste Ausleihfrist beträgt 28 Tage, für Mitarbeitende der PHZH 56 Tage. Ein Rückruf aufgrund einer Reservation ist jeweils nach Ablauf der Frist möglich.
 
-<sup>2</sup> Die Ausleihfrist wird, sofern keine Reservation vorliegt, zweimal um jeweils 28 Tage, für Mitarbeitende der PHZH einmal um 56 Tage automatisch verlängert. Danach kann sie, sofern weiterhin keine Reservation vorliegt, auf dem Benutzungskonto dreimal um 28 Tage, von Mitarbeitenden der PHZH einmal um 56 Tage verlängert werden.
+<sup>2</sup> Die Ausleihfrist wird, sofern keine Reservation vorliegt und es sich nicht um Zeitschriften der Forschungsbibliothek Pestalozzianum handelt, zweimal um jeweils 28 Tage, für Mitarbeitende der PHZH einmal um 56 Tage automatisch verlängert. Danach kann sie, sofern weiterhin keine Reservation vorliegt, auf dem Benutzungskonto dreimal um 28 Tage, von Mitarbeitenden der PHZH einmal um 56 Tage verlängert werden.[^1]
 
-###### § 10 Mahnungen und Ersatzbeschaffung
+###### § 10[^1] Mahnung und Ersatzbeschaffung
 
-Bei Ausbleiben der fristgerechten Rückgabe ergehen im Abstand von jeweils 14 Tagen drei Mahnungen. Anschliessend erfolgt eine Ersatzbeschaffung der ausstehenden Medien.
+Bei Ausbleiben der fristgerechten Rückgabe ergehen im Abstand von jeweils 14 Tagen drei Mahnungen. Anschliessend erfolgt eine Ersatzbeschaffung der ausstehenden Medien auf Kosten der säumigen Benutzerin oder des säumigen Benutzers.
 
-###### § 11 Haftung
+###### § 11[^1] Haftung
 
-<sup>1</sup> Bei der Ausleihe sind die Medien auf ihre Vollständigkeit zu prüfen.
+<sup>1</sup> Bei der Ausleihe sind die Medien auf ihre Vollständigkeit und ihren Zustand zu prüfen. Missstände sind den Bibliotheksmitarbeitenden umgehend zu melden.
 
 <sup>2</sup> Die Benutzenden sind für eine sorgfältige, sachgemässe Benutzung und Aufbewahrung sowie eine vollständige Rückgabe der Medien verantwortlich. Sie haften für sämtliche Schäden, die nicht auf eine gewöhnliche Abnutzung zurückzuführen oder durch die Post zu verantworten sind. Transportschäden sind der Post umgehend zu melden.
 
-<sup>3</sup> Verlorene oder beschädigte Medien werden ersetzt. In Absprache mit den Bibliotheksmitarbeitenden kann durch die Benutzenden direkt Ersatz geleistet werden.
+<sup>3</sup> Verlorene oder beschädigte Medien werden auf Kosten der Benutzerin oder des Benutzers ersetzt. In Absprache mit den Bibliotheksmitarbeitenden kann durch die Benutzenden direkt Ersatz geleistet werden.
 
 <sup>4</sup> Die Bibliothek übernimmt keine Haftung, weder für den Inhalt angebotener Medien noch für Schäden an Abspielgeräten, die durch ausgeliehene Medien entstanden sind, oder für die Beschädigung oder den Verlust von persönlichen Gegenständen, die in der Bibliothek, insbesondere in den Einzelarbeitsräumen aufbewahrt werden.
 
+<sup>5</sup> Benutzende sind selbst für die Einhaltung der urheberrechtlichen Bestimmungen verantwortlich. Im Falle etwaiger Urheberrechtsverletzungen lehnt die PHZH jegliche Haftung ab.
+
 # C. Sanktionen
 
-###### § 12 Sperrung des Benutzungskontos
+###### § 12[^1] Sperrung des Benutzungskontos
 
-Bei ausstehenden Gebühren und zur Rückgabe fälligen Medien oder anderen Verstössen gegen die Benutzungsordnung kann die Bibliotheksleitung das Benutzungskonto vorübergehend sperren.
+Bei Verstössen gegen die Benutzungsordnung, namentlich ausstehenden Gebühren und zur Rückgabe fälligen Medien, oder Missachtung von Anweisungen der Bibliotheksmitarbeitenden kann die Bibliotheksleitung das Benutzungskonto vorübergehend sperren.
 
 ###### § 13 Räumung von Einzelarbeitsräumen
 
 Verstösse gegen die Vorgaben zur Benutzung der Einzelarbeitsräume können die Räumung zur Folge haben.
 
-###### § 14 Ausschluss
+###### § 14[^1] Ausschluss
 
-Wer wiederholt gegen die Benutzungsordnung verstösst, kann durch die Verwaltungsdirektion von der Benutzung der Bibliothek und der Einzelarbeitsräume ausgeschlossen werden.
+Wer wiederholt gegen die Benutzungsordnung verstösst, kann durch die Verwaltungsdirektorin oder den Verwaltungsdirektor von der Benutzung der Bibliotheken und der Einzelarbeitsräume ausgeschlossen werden.
 
 # D. Kosten und Gebühren
 
@@ -128,8 +136,8 @@ Für verlorene oder beschädigte Medien oder andere Materialien sind der PHZH di
 
 - a. Ersatzbeschaffung von Medien,
 - b. Bestellung im Interbibliothekarischen Leihverkehr,
-- c. Rechnungsstellung bei nicht bar bezahlten Gebühren und Kosten,
-- d. Postversand,
+- c. [^1] Rechnungstellung bei nicht bar oder vorgängig per Überweisung bezahlten Gebühren und Kosten,
+- d. [^1] Postversand sowie Rücksendungskosten aufgrund falscher oder unvollständiger Adressangabe,
 - e. Mahnung.
 
 <sup>2</sup> Die Bearbeitungsgebühren für Ersatzanschaffungen werden gesenkt, wenn die Benutzenden selber Ersatz für beschädigte oder verlorene Medien leisten.
@@ -142,11 +150,11 @@ Für verlorene oder beschädigte Medien oder andere Materialien sind der PHZH di
 
 Der Anhang regelt die Höhe der Kosten und Gebühren.
 
-###### § 18 Zahlung
+###### § 18[^1] Zahlung
 
-<sup>1</sup> Kosten und Gebühren sind in der Regel bar zu bezahlen. Der Postversand von Medien erfolgt gegen Rechnung.
+<sup>1</sup> Kosten und Gebühren sind in der Regel bar oder als Vorauskasse mittels Banküberweisung zu bezahlen. Der Postversand von Medien erfolgt gegen Rechnung.
 
-<sup>2</sup> Als Barzahlungsmittel akzeptiert sind die CampusCard und Debitkarten.
+<sup>2</sup> Als Barzahlungsmittel akzeptiert sind von der Bibliothek der PHZH die CampusCard und Debitkarten. In der Forschungsbibliothek Pestalozzianum ist nur die Barzahlung möglich.
 
 # E. Schlussbestimmung
 
@@ -156,54 +164,57 @@ Der Anhang regelt die Höhe der Kosten und Gebühren.
 
 <sup>2</sup> Sie tritt auf den 1. Januar 2013 in Kraft und wird in der kantonalen Gesetzessammlung und im Intranet publiziert.
 
-# Anhang: Kosten und Gebühren
+# Anhang: Kosten und Gebühren[^1]
 
 Fr.
 
 # A. Kosten bei fehlender Wiederbeschaffungsmöglichkeit (pro Medium)
 
-Buch 20
+Buch oder Kosten für Fotokopien und Binden von einem 35 Exemplar einer anderen Bibliothek
 
-CD/DVD 30
+CD/DVD/CD-ROM 25
 
-CD-ROM 35
+Spiele/Materialpakete 50
 
-Zeitschrift 10
+Zeitschrift 15
 
 # B. Bearbeitungsgebühren
 
-## 1. Ersatzbeschaffung (pro Medium)
+# 1. Ersatzbeschaffung (pro Medium)
 
 - a) bei Wiederbeschaffung durch die Bibliothek 50
-- b) bei Wiederbeschaffung durch die Benutzende oder den Benutzenden 20
+- b) bei Wiederbeschaffung durch die Benutzerin oder den Benutzer 20
 
-## 2. Bestellung im Interbibliothekarischen Leihverkehr
+# 2. Bestellung im Interbibliothekarischen Leihverkehr
 
   - 2.1 Bestellung von Büchern und Zeitschriften (pro Medium)
 - a) Schweiz 10
 - b) Zusatzgebühr bei Bestellungen von Medien, die im Informationsverbund Deutschschweiz durch Benutzende selber online bestellt werden können 5
 - c) Europa 20
-- d) Spezialbestellungen: British Library 40 Interkontinental (Mindestpreis) 40
-- 2.2 Bestellung von Artikeln aus Zeitschriften
-  - a) Schweiz: pro 20 abgebildete Seiten 8
-  - b) Europa: bis 20 abgebildete Seiten 20 pro weitere 10 Seiten 10
-  - c) Spezialbestellungen: British Library 25 Interkontinental (Mindestpreis) 25
+- d) Spezialbestellungen: Interkontinental (Mindestpreis) 40
+  - 2.2 Bestellung von Artikeln aus Zeitschriften
+- a) Schweiz: pro 20 abgebildete Seiten 5
+- b) Europa: bis 20 abgebildete Seiten 20 pro weitere 10 Seiten 10
+- c) Spezialbestellungen: Interkontinental (Mindestpreis) 25
 
-## 3. Rechnungsstellung bei nicht bar bezahlten Gebühren und Kosten
+# 3.
 
-<sup>20</sup>
+Rechnungstellung bei nicht bar oder als Vorauskasse mittels Banküberweisung bezahlten Gebühren und Kosten 20
 
-## 4. Postversand (pro Medium)
+Fr.
+
+# 4. Postversand (pro Medium)
 
 - a) Inland 10
-- b) Ausland <sup>1</sup> IFLA Voucher oder 20 Beim Postversand von Medienpaketen mit einem Gewicht von mehr als 5 Kilogramm entspricht die Bearbeitungsgebühr der Posttaxe.
+- b) Ausland <sup>1</sup> IFLA Voucher oder 20 Beim Postversand von Medienpaketen mit einem Gewicht von mehr als 2 Kilogramm entspricht die Bearbeitungsgebühr der Posttaxe.
 
-## 5. Mahnung (pro Medium) bei Ausbleiben der fristgerechten Rückgabe
+# 5. Mahnung (pro Medium) bei Ausbleiben der fristgerechten Rückgabe
 
-- a) erste Mahnung (14 Tage nach Ablauf der Rückgabe-frist) 10
-- b) zweite Mahnung (14 Tage nach der ersten Mahnung) 20
-- c) dritte Mahnung (14 Tage nach der zweiten Mahnung) 35
+- a) erste Mahnung (am 14. Tag nach Ablauf der Rückgabe-frist) 10
+- b) zweite Mahnung (am 14. Tag nach der ersten Mahnung) 20
+- c) dritte Mahnung (am 14. Tag nach der zweiten Mahnung) 35
 
-[^1]: OS 68, 1. Begründung siehe ABl 2012-11-09.
-[^2]: LS 414.10.
-[^3]: LS 414.410.
+[^1]: Fassung gemäss B vom 29. Mai 2019 (OS 74, 461; ABl 2019-06-14). In Kraft seit 1. September 2019.
+[^2]: OS 68, 1. Begründung siehe ABl 2012-11-09.
+[^3]: LS 414.10.
+[^4]: LS 414.410.
