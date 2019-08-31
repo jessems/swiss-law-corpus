@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.100"
 title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/501.100/versions/2392/show_as_json"
+version: "2019-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/501.100/versions/2548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la protection de la population et la gestion des situations pa
 
 (OPPEx)
 
-du 18.12.2013 (état 01.01.2018)
+du 18.12.2013 (état 01.09.2019)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -240,7 +240,11 @@ ordonne:
 
 <sup>1</sup> La police cantonale est chargée de l'exploitation, de la surveillance et de la maintenance du réseau de communication hertzien Polycom.
 
-<sup>2</sup> Moyennant les modalités fixées conventionnellement par le Conseil d'Etat et les parties intéressées, l'Etat met à la disposition des organes de conduite et d'alarme ainsi que des organisations partenaires, son système de télécommunication disponible.
+<sup>2</sup> Moyennant les modalités fixées conventionnellement par le Conseil d'Etat et les parties intéressées, l'Etat met le réseau Polycom à la disposition des organes de conduite et d'alarme ainsi que des organisations partenaires. \*
+
+<sup>3</sup> Les coûts d'exploitation du réseau Polycom sont pris en charge à 70 pour cent par les partenaires cantonaux et à 30 pour cent par les communes. \*
+
+<sup>4</sup> Ils sont répartis entre les communes au prorata de la population résidante et facturés sur la base du compte d'exploitation de l'année précédente. \*
 
 ###### Art. 24 Installations de conduite
 
@@ -517,6 +521,9 @@ RCV BO/Abl. 52/2013
 | 18.12.2013 | 01.01.2014 | Acte législatif | première version | BO/Abl. 52/2013 |
 | 13.05.2015 | 22.05.2015 | Art. 45 | révisé totalement | BO/Abl. 21/2015 |
 | 20.12.2017 | 01.01.2018 | Art. 9 al. 3 | modifié | BO/Abl. 52/2017 |
+| 14.08.2019 | 01.09.2019 | Art. 23 al. 2 | modifié | RO/AGS 2019-069 |
+| 14.08.2019 | 01.09.2019 | Art. 23 al. 3 | introduit | RO/AGS 2019-069 |
+| 14.08.2019 | 01.09.2019 | Art. 23 al. 4 | introduit | RO/AGS 2019-069 |
 
 # Tableau des modifications par disposition
 
@@ -524,4 +531,7 @@ RCV BO/Abl. 52/2013
 |---|---|---|---|---|
 | Acte législatif | 18.12.2013 | 01.01.2014 | première version | BO/Abl. 52/2013 |
 | Art. 9 al. 3 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. 23 al. 2 | 14.08.2019 | 01.09.2019 | modifié | RO/AGS 2019-069 |
+| Art. 23 al. 3 | 14.08.2019 | 01.09.2019 | introduit | RO/AGS 2019-069 |
+| Art. 23 al. 4 | 14.08.2019 | 01.09.2019 | introduit | RO/AGS 2019-069 |
 | Art. 45 | 13.05.2015 | 22.05.2015 | révisé totalement | BO/Abl. 21/2015 |

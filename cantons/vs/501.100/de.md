@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.100"
 title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/501.100/versions/2392/show_as_json"
+version: "2019-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/501.100/versions/2548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Bevölkerungsschutz und die Bewältigung von besonderen 
 
 (VBBAL)
 
-vom 18.12.2013 (Stand 01.01.2018)
+vom 18.12.2013 (Stand 01.09.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -240,7 +240,11 @@ verordnet:
 
 <sup>1</sup> Die Kantonspolizei wird mit dem Betrieb, der Überwachung und dem Unterhalt der Funkkommunikationsnetze (Polycom) beauftragt.
 
-<sup>2</sup> Gemäss den Modalitäten, die vom Staatsrat und den interessierten Parteien vertraglich vereinbart wurden, stellt der Staat den Führungs- und Alarmorganen sowie den Partnerorganisationen sein Telekommunikationssystem zur Verfügung.
+<sup>2</sup> Gemäss den Modalitäten, die vom Staatsrat und den interessierten Parteien vertraglich vereinbart wurden, stellt der Staat den Führungs- und Alarmorganen sowie den Partnerorganisationen sein Polycom-Netz zur Verfügung. \*
+
+<sup>3</sup> Die Betriebskosten des Polycom-Netzes werden zu 70 Prozent von den kantonalen Partnern und zu 30 Prozent von den Gemeinden getragen. \*
+
+<sup>4</sup> Sie werden im Verhältnis zur Wohnbevölkerung auf die Gemeinden verteilt und auf Basis der Betriebsrechnung des Vorjahres in Rechnung gestellt. \*
 
 ###### Art. 24 Führungseinrichtungen
 
@@ -517,6 +521,9 @@ CSW BO/Abl. 52/2013
 | 18.12.2013 | 01.01.2014 | Erlass | Erstfassung | BO/Abl. 52/2013 |
 | 13.05.2015 | 22.05.2015 | Art. 45 | totalrevidiert | BO/Abl. 21/2015 |
 | 20.12.2017 | 01.01.2018 | Art. 9 Abs. 3 | geändert | BO/Abl. 52/2017 |
+| 14.08.2019 | 01.09.2019 | Art. 23 Abs. 2 | geändert | RO/AGS 2019-069 |
+| 14.08.2019 | 01.09.2019 | Art. 23 Abs. 3 | eingefügt | RO/AGS 2019-069 |
+| 14.08.2019 | 01.09.2019 | Art. 23 Abs. 4 | eingefügt | RO/AGS 2019-069 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -524,4 +531,7 @@ CSW BO/Abl. 52/2013
 |---|---|---|---|---|
 | Erlass | 18.12.2013 | 01.01.2014 | Erstfassung | BO/Abl. 52/2013 |
 | Art. 9 Abs. 3 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. 23 Abs. 2 | 14.08.2019 | 01.09.2019 | geändert | RO/AGS 2019-069 |
+| Art. 23 Abs. 3 | 14.08.2019 | 01.09.2019 | eingefügt | RO/AGS 2019-069 |
+| Art. 23 Abs. 4 | 14.08.2019 | 01.09.2019 | eingefügt | RO/AGS 2019-069 |
 | Art. 45 | 13.05.2015 | 22.05.2015 | totalrevidiert | BO/Abl. 21/2015 |
