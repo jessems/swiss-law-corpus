@@ -1,85 +1,154 @@
 ---
 jurisdiction: "BS"
 number: "154.300"
-title: "Verordnung betreffend die Entschädigung für Richterinnen und Richter"
+title: "Entschädigungsreglement der Gerichte Basel-Stadt"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.300/versions/2607/show_as_json"
+version: "2019-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.300/versions/4702/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3467"
 format: "lexwork"
 ---
 
 154.300
 
-Verordnung betreffend die Entschädigung für Richterinnen und Richter \*
+Entschädigungsreglement der Gerichte Basel-Stadt
 
-Vom 6. Februar 1973 (Stand 1. Juli 2013)
+Vom 24. Juni 2019 (Stand 1. September 2019)
 
-Der Regierungsrat des Kantons Basel-Stadt,
+Der Gerichtsrat des Kantons Basel-Stadt,
 
-gestützt auf § 82 Abs. 2 des Gesetzes betreffend Wahl und Organisation der Gerichte und der richterlichen Beamtungen vom 27. Juni 1895[^1], in der Fassung vom 14. Dezember 1972, erlässt im Einvernehmen mit dem Appellationsgericht folgende Verordnung betreffend die Richterentschädigungen:
+gestützt auf § 9 Abs. 2 Ziff. 3 und 5 und § 61 Abs. 3 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015[^1],
 
-###### § 1
+beschliesst:
 
-<sup>1</sup> Die Besoldungen für Richterinnen und Richter werden einheitlich für ordentliche Richterinnen und Richter sowie für Ersatzrichterinnen und Ersatzrichter wie folgt festgesetzt: \*
+# 1. Entschädigung der Richterinnen und Richter
+
+###### § 1 Entschädigungsansätze
+
+<sup>1</sup> Die Richterinnen und Richter haben Anspruch auf folgende Entschädigungen:
 
 |  | unselbständig erwerbend | selbständig erwerbend |
 |---|---|---|
 | 1. Appellationsgericht: |  |  |
-| 1.1. Sitzungsgeld pro halbtägige Sitzung | CHF 330 | CHF 420 |
-| 1.2. Vergütung für Aktenstudium pro halbtägige Sitzung | CHF 330 | CHF 420 |
-| 2. Zivilgericht: |  |  |
-| 2.1. Sitzungsgeld pro halbtägige Sitzung | CHF 210 | CHF 260 |
-| 2.2. Vergütung für Aktenstudium pro halbtägige Sitzung | CHF 210 | CHF 260 |
-| Strafgericht: |  |  |
-| 3.1. Sitzungsgeld pro halbtägige Sitzung | CHF 210 | CHF 260 |
-| 3.2. Vergütung für halbtägiges Aktenstudium | CHF 210 | CHF 260 |
-| 4. Arbeitsgericht: |  |  |
-| 4.1. Sitzungsgeld pro halbtägige Sitzung | CHF 210 | CHF 260 |
-| 4.2. Vergütung für halbtägiges Aktenstudium | CHF 210 | CHF 260 |
-| 5. Sozialversicherungsgericht: |  |  |
-| 5.1. Sitzungsgeld pro halbtägige Sitzung | CHF 210 | CHF 260 |
-| 5.2. Vergütung für Aktenstudium pro halbtägige Sitzung | CHF 210 | CHF 260 |
-| 6. Jugendgericht: |  |  |
-| 6.1. Sitzungsgeld für haltägige Sitzungen | CHF 210 | CHF 260 |
-| 6.2 Vergütung für Aktenstudium pro halbtägige Sitzung | CHF 210 | CHF 260 |
+| 1.1 Sitzungsgeld pro halbtägige Sitzung | Fr. 330 | Fr. 420 |
+| 1.2 Vergütung für Aktenstudium pro halbtägige Sitzung | Fr. 330 | Fr. 420 |
+| 2. Sozialversicherungsgericht: |  |  |
+| 2.1 Sitzungsgeld pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 2.2 Vergütung für Aktenstudium pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 3. Gericht für fürsorgerische Unterbringungen: |  |  |
+| 3.1 Sitzungsgeld pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 3.2 Vergütung für Aktenstudium pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 4. Zivilgericht: |  |  |
+| 4.1 Sitzungsgeld pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 4.2 Vergütung für Aktenstudium pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 5. Arbeitsgericht: |  |  |
+| 5.1 Sitzungsgeld pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 5.2 Vergütung für Aktenstudium pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 6. Strafgericht: |  |  |
+| 6.1 Sitzungsgeld pro halbtägige Sitzung | Fr. 210 | Fr. 260 |
+| 6.3 Vergütung pro halbtägige Sitzung bei Statthalterfunktion | Fr. 310 | Fr. 390 |
+| 6.4 Vergütung für halbtägiges Aktenstudium bei Statthalterfunktion | Fr. 310 | Fr. 390 |
+| Jugendgericht: |  |  |
+| 7.1 Sitzungsgeld für halbtägige Sitzungen | Fr. 210 | Fr. 260 |
+| 7.2 Vergütung für halbtägiges Aktenstudium | Fr. 210 | Fr. 260 |
 
-<sup>2</sup> Beim Strafgericht sowie beim Arbeitsgericht bestimmt die Verfahrensleitung, welcher Zeitaufwand für das Aktenstudium einer Sitzung jeweils erforderlich war. Der für das Aktenstudium zu entschädigende Zeitaufwand soll in der Regel die Verhandlungsdauer nicht übersteigen. \*
+<sup>2</sup> Wird eine Sitzung definitiv abgeboten, so wird das Aktenstudium entschädigt.
 
-###### § 2 \*
+<sup>3</sup> Beim Strafgericht sowie beim Jugendgericht bestimmt die Verfahrensleitung, welcher Zeitaufwand für das Aktenstudium einer Sitzung jeweils erforderlich war. Der für das Aktenstudium zu entschädigende Zeitaufwand soll in der Regel die Verhandlungsdauer nicht übersteigen.
 
-<sup>1</sup> Für die Mitwirkung an Zirkulationsentscheiden des Appellationsgerichts werden pro Fall Entschädigungen von CHF 220 für unselbständig erwerbende Richterinnern und Richter sowie von CHF 280 für selbständig erwerbende Richterinnen und Richter ausbezahlt.
+<sup>4</sup> Als selbständig erwerbend im Sinne dieses Reglements gilt unabhängig von der steuer- und sozialversicherungsrechtlichen Qualifikation der richterlichen Erwerbstätigkeit,
 
-###### § 3 \*
+- a) wer bei der Ausgleichskasse als selbständig erwerbend angemeldet ist und über eine eigene betriebliche Infrastruktur verfügt sowie
+- b) den überwiegenden Teil seines steuerbaren Einkommens aus selbständiger Erwerbstätigkeit erzielt.
 
-<sup>1</sup> Für ausserordentlich umfangreiche oder komplexe Vorbereitungen kann die vorsitzende Präsidentin bzw. der vorsitzende Präsident des jeweiligen Gerichts ausnahmsweise eine zusätzliche einmalige Entschädigung festsetzen. Für die Bemessung ist der Aufwand massgebend.
+###### § 2 Zirkulationsverfahren
 
-<sup>2</sup> Für ausserordentlich geringe oder unkomplizierte Vorbereitungen setzt die vorsitzende Präsidentin bzw. der vorsitzende Präsident des jeweiligen Gerichts die Entschädigung für die Vorbereitung fest.
+<sup>1</sup> Die Entschädigung für die Mitwirkung an Zirkulationsentscheiden beträgt zwei Drittel der Entschädigung für das Aktenstudium einer halbtägigen Sitzung.
 
-Diese Verordnung ist zu publizieren; sie tritt sofort in Kraft und Wirksamkeit.
+###### § 3 Ausserordentlicher Aufwand
 
-KB 14.02.1973
+<sup>1</sup> Für ausserordentlich umfangreiche oder komplexe Vorbereitungen kann das vorsitzende Präsidiumsmitglied des jeweiligen Spruchkörpers eine zusätzliche Entschädigung festsetzen. Für die Bemessung ist der Aufwand massgebend, welcher in Relation zu den ordentlichen Entschädigungsansätzen zu vergüten ist.
+
+###### § 4 Entschädigung für ausserordentliche Präsidien und Referierende
+
+<sup>1</sup> Übernehmen Richterinnen und Richter gemäss § 39 GOG in einem Verfahren die Funktion der Präsidentin oder des Präsidenten so haben sie unabhängig von ihrem sonstigen Status als selbständig- oder unselbständig erwerbend Anspruch auf Entschädigung von Fr. 150 pro Stunde des angemessenen Aufwands.
+
+<sup>2</sup> Übernimmt eine Stellvertreterin oder ein Stellvertreter der Präsidentin oder des Präsidenten des Gerichts für fürsorgerische Unterbringungen (§ 84 Abs. 3 GOG) oder des Jugendgerichts (§ 76 Abs. 3 GOG) präsidiale Funktionen in einem Verfahren, so beträgt die Entschädigung des angemessenen Aufwands pro Stunde:
+
+- a) bei unselbständig Erwerbstätigen Fr. 150
+- b) bei selbständig Erwerbstätigen Fr. 180
+
+<sup>3</sup> Der angemessene Aufwand wird auf der Grundlage der Abrechnung der Richterin oder des Richters unter Berücksichtigung des Umfangs und der Schwierigkeit der Sache von der vorsitzenden Präsidentin bzw. dem vorsitzenden Präsidenten des jeweiligen Gerichts festgesetzt.
+
+<sup>4</sup> Übernehmen Richterinnen und Richter über ihre ordentliche Aufgabe hinaus Referatstätigkeiten, so werden sie hierfür nach den gleichen Ansätzen entschädigt, wobei der Anspruch auf Vergütung des Aktenstudiums nach § 1 dieses Reglements entfällt.
+
+###### § 5 Entschädigung für die Einzelrichterinnen und Einzelrichter für Zwangsmassnahmen im Ausländerrecht
+
+<sup>1</sup> Die vom Appellationsgericht gewählten Einzelrichterinnen und Einzelrichter für Zwangsmassnahmen im Ausländerrecht beziehen im Umfang des von der Präsidienkonferenz des Appellationsgerichts festzulegenden Pensums ihrer richterlichen Aufgabe bei Beginn ihrer Tätigkeit einen Lohn im Betrag der Stufe 12 der Lohnklasse 25.
+
+<sup>2</sup> Üben sie ihre richterliche Tätigkeit im Rahmen ihres Pensums als Gerichtschreiberin oder als Gerichtsschreiber aus, so erhalten sie zusätzlich zu ihrem Lohn auf der Basis der Funktion Gerichtsschreiberin oder Gerichtsschreiber für die Erfüllung dieser präsidialen Aufgabe eine pauschale monatliche Entschädigung. Die Höhe dieser Entschädigung wird nach Massgabe der jeweiligen Belastung mit der einzelrichterlichen Tätigkeit vom Appellationsgericht festgesetzt. Die Vergütung für die richterliche Tätigkeit soll insgesamt einer Entschädigung der entsprechenden Tätigkeit in Lohnklasse 25 entsprechen.
+
+<sup>3</sup> Üben sie ihre Tätigkeit als Einzelrichterin oder Einzelrichter für Zwangsmassnahmen im Ausländerrecht im Rahmen ihres Pensums als Gerichtspräsidentin oder Gerichtspräsident aus, wird keine zusätzliche Entschädigung ausgerichtet.
+
+###### § 6 Entschädigung für die Schiedsrichterinnen und Schiedsrichter des Schiedsgerichts in Sozialversicherungssachen
+
+<sup>1</sup> Die Schiedsrichterinnen und Schiedsrichter haben Anspruch auf folgende Entschädigungen:
+
+|  | unselbständig erwerbend | selbständig erwerbend |
+|---|---|---|
+| 1. Sitzungsgeld pro halbtägige Sitzung | Fr. 420 | Fr. 520 |
+| 2. Vergütung für Aktenstudium pro halbtägige Sitzung | Fr. 420 | Fr. 520 |
+
+# 2. Weitere Entschädigungen
+
+###### § 7 Entschädigungen für Zeuginnen und Zeugen sowie Auskunftspersonen
+
+<sup>1</sup> Zeuginnen und Zeugen sowie Auskunftspersonen werden die notwendigen Auslagen für den Gang an das Gericht vergütet.
+
+<sup>2</sup> Die Reisekosten werden grundsätzlich nach Massgabe der Kosten einer Anreise mit den öffentlichen Verkehrsmitteln (2. Klasse) pauschaliert.
+
+<sup>3</sup> Ein allfälliger Erwerbsausfall wird aufgrund der glaubhaften Angaben der Zeugin oder des Zeugen über dessen Höhe festgesetzt.
+
+<sup>4</sup> Wird kein Erwerbsausfall vergütet, so kann Zeuginnen und Zeugen eine Gangentschädigung von Fr. 30 ausgerichtet werden.
+
+###### § 8 Entschädigung für Expertinnen und Experten resp. Sachverständige
+
+<sup>1</sup> Von einem Gericht beauftragte Sachverständige werden nach dem notwendigen Zeitaufwand entschädigt.
+
+<sup>2</sup> Der Ansatz der Entschädigung richtet sich nach den erforderlichen Fachkenntnissen und der Schwierigkeit der Leistung, bei freiberuflich tätigen Sachverständigen in der Regel nach den branchenüblichen Ansätzen oder nach Vereinbarung.
+
+<sup>3</sup> Die Entschädigung wird in der Regel aufgrund der von der sachverständigen Person eingereichten Honorarnote festgesetzt.
+
+###### § 9 Entschädigung für die fachärztlichen Gutachten in den Verfahren des FU-Gerichts
+
+<sup>1</sup> Die Entschädigung der fachärztlichen Gutachten in den Verfahren des FU-Gerichts beträgt pauschal Fr. 800.
+
+<sup>2</sup> Bei ausserordentlich umfangreichen oder komplexen Begutachtungen kann die Präsidentin bzw. der Präsident des FU-Gerichts im Einzelfall die Entschädigung angemessen erhöhen.
+
+###### § 10 Entschädigung der Dolmetscherinnen und Dolmetscher
+
+<sup>1</sup> Die Entschädigung der Dolmetscherinnen und Dolmetscher richtet sich nach dem Reglement über das Dolmetscherwesen an den Gerichten vom 1. November 2016.
+
+###### § 11 Entschädigung für Weiterbildung
+
+<sup>1</sup> Die Präsidienkonferenzen der einzelnen Gerichte können in begründeten Fällen Beiträge an die Weiterbildung der Richterinnen und Richter bewilligen.
+
+###### § 12 Übergangsbestimmung
+
+<sup>1</sup> Richterinnen und Richter, welche im Zeitpunkt des Inkrafttretens des Reglements im Amt sind und nach der bisher praktizierten Regelung als selbständig erwerbend gelten, werden bis zum Ende der laufenden Amtsdauer (31. Dezember 2021) nach den Ansätzen für Selbständigewerbende entschädigt, auch wenn sie gemäss § 1 Abs. 4 des Reglements als unselbständig erwerbend gelten.
+
+KB 27.07.2019
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 06.02.1973 | 06.02.1973 | Erlass | Erstfassung | KB 14.02.1973 |
-| 21.12.2010 | 01.01.2011 | § 1 Abs. 2 | geändert | - |
-| 21.12.2010 | 01.01.2011 | § 2 | totalrevidiert | - |
-| 21.12.2010 | 01.01.2011 | § 3 | eingefügt | - |
-| 11.06.2013 | 01.07.2013 | Erlasstitel | geändert | - |
-| 11.06.2013 | 01.07.2013 | § 1 Abs. 1 | geändert | - |
+| 24.06.2019 | 01.09.2019 | Erlass | Erstfassung | KB 27.07.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 06.02.1973 | 06.02.1973 | Erstfassung | KB 14.02.1973 |
-| Erlasstitel | 11.06.2013 | 01.07.2013 | geändert | - |
-| § 1 Abs. 1 | 11.06.2013 | 01.07.2013 | geändert | - |
-| § 1 Abs. 2 | 21.12.2010 | 01.01.2011 | geändert | - |
-| § 2 | 21.12.2010 | 01.01.2011 | totalrevidiert | - |
-| § 3 | 21.12.2010 | 01.01.2011 | eingefügt | - |
+| Erlass | 24.06.2019 | 01.09.2019 | Erstfassung | KB 27.07.2019 |
 
 [^1]: SG 154.100.
