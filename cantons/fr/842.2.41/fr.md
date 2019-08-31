@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.2.41"
 title: "Reglement über die Verwendung des Fonds aus der Auflösung der Schülerunfallversicherung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.2.41/versions/5606/show_as_json"
+version: "2019-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.2.41/versions/6321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5373"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement sur l'utilisation du fonds résultant de la dissolution de l'assurance scolaire contre les accidents
 
-du 09.01.2007 (version entrée en vigueur le 01.01.2013)
+du 09.01.2007 (version entrée en vigueur le 01.09.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -30,7 +30,7 @@ Arrête:
 <sup>1</sup> Le présent règlement fixe en particulier:
 
 - a) le droit applicable aux prestations dues en raison d'accidents survenus avant la date de dissolution de l'assurance scolaire contre les accidents, à savoir le 1<sup>er</sup> septembre 2006;
-- b) les conditions et la procédure d'octroi de contributions financières en faveur des familles d'enfants victimes d'un accident après le 1<sup>er</sup> septembre 2006, prélevées sur le fonds résultant de la dissolution de l'assurance scolaire contre les accidents (ci-après: le fonds).
+- b) les conditions et la procédure d'octroi de contributions financières en faveur des familles d'enfants victimes d'un accident après le 1<sup>er</sup> septembre 2006 ou atteints d'un autre problème de santé grave, prélevées sur le fonds résultant de la dissolution de l'assurance scolaire contre les accidents (ci-après: le fonds).
 
 ###### Art. 2 Définitions
 
@@ -46,11 +46,11 @@ Arrête:
 
 <sup>1</sup> La couverture de ces prestations par le fonds est prioritaire par rapport aux contributions financières versées aux familles d'enfants accidentés après le 1<sup>er</sup> septembre 2006.
 
-# 3 Accidents postérieurs au 1<sup>er</sup> septembre 2006
+# 3 Accidents postérieurs au 1<sup>er</sup> septembre 2006 ou autres problèmes de santé graves
 
 ###### Art. 5 Principe
 
-<sup>1</sup> Une contribution financière prélevée sur le fonds peut être versée aux familles qui sont placées dans une situation de rigueur à la suite de l'accident d'un enfant survenu après le 1<sup>er</sup> septembre 2006.
+<sup>1</sup> Une contribution financière prélevée sur le fonds peut être versée aux familles qui sont placées dans une situation de rigueur à la suite de l'accident d'un enfant survenu après le 1<sup>er</sup> septembre 2006 ou à la suite d'un autre problème de santé grave d'un enfant.
 
 <sup>2</sup> Le présent règlement ne confère pas de droit à l'obtention d'une contribution.
 
@@ -58,13 +58,13 @@ Arrête:
 
 <sup>1</sup> La contribution financière ne dépasse pas 25'000 francs par cas.
 
-<sup>2</sup> Elle est destinée à améliorer les conditions de vie de l'enfant accidenté et à favoriser son indépendance et la poursuite de sa formation. Elle peut en particulier servir à couvrir des frais liés à la réalisation d'aménagements architecturaux ou à l'acquisition de moyens auxiliaires.
+<sup>2</sup> Elle est destinée à améliorer les conditions de vie de l'enfant accidenté ou atteint d'un autre problème de santé grave et à favoriser son indépendance et la poursuite de sa formation. Elle peut en particulier servir à couvrir des frais liés à la réalisation d'aménagements architecturaux ou à l'acquisition de moyens auxiliaires.
 
 ###### Art. 7 Conditions
 
-<sup>1</sup> L'octroi d'une contribution financière est justifié dans les cas d'accidents provoquant une invalidité ou une impotence durable pour l'enfant et entraînant des dépenses supplémentaires importantes non couvertes par d'autres instances et auxquelles les familles ne sont pas en mesure de faire face.
+<sup>1</sup> L'octroi d'une contribution financière est justifié dans les cas d'accidents ou d'autres problèmes de santé graves provoquant une invalidité ou une impotence durable pour l'enfant et entraînant des dépenses supplémentaires importantes non couvertes par d'autres instances et auxquelles les familles ne sont pas en mesure de faire face.
 
-<sup>2</sup> Peuvent bénéficier de ces contributions les enfants et adolescents qui, au moment de la survenance de l'accident, sont domiciliés dans le canton de Fribourg et sont en âge de scolarité obligatoire ou fréquentent l'école enfantine ou une école supérieure et à la condition qu'ils soient âgés de moins de 20 ans.
+<sup>2</sup> Peuvent bénéficier de ces contributions les enfants concernés jusqu'à la fin de leur formation, mais au plus tard jusqu'à la fin du mois au cours duquel ils ont atteint l'âge de 25 ans révolus, à la condition qu'ils habitent avec leurs parents.
 
 <sup>3</sup> Les contributions ne peuvent être accordées que subsidiairement aux prestations qui doivent être allouées par le tiers responsable et les assurances sociales ou en vertu d'une autre loi fédérale ou cantonale, à l'exception de la législation sur l'aide sociale.
 
@@ -140,7 +140,7 @@ Arrête:
 
 ###### Art. 19 Evaluation
 
-<sup>1</sup> Une évaluation de l'utilisation du fonds et des conditions d'octroi des contributions pour les enfants accidentés après le 1<sup>er</sup> septembre 2006 est réalisée périodiquement par le Service, avec le concours de l'Administration des finances, mais au moins tous les cinq ans.
+<sup>1</sup> Une évaluation de l'utilisation du fonds et des conditions d'octroi des contributions pour les enfants accidentés après le 1<sup>er</sup> septembre 2006 ou atteints d'un problème de santé grave est réalisée périodiquement par le Service, avec le concours de l'Administration des finances, mais au moins tous les cinq ans.
 
 <sup>2</sup> La première évaluation porte sur la période du 1<sup>er</sup> janvier 2007 au 31 décembre 2009.
 
@@ -159,13 +159,27 @@ Arrête:
 | 09.01.2007 | Acte | acte de base | 01.09.2006 | 2007_021 |
 | 18.12.2012 | Art. 8 | modifié | 01.01.2013 | 2012_129 |
 | 18.12.2012 | Art. 9 | modifié | 01.01.2013 | 2012_129 |
-| 18.12.2012 | Art. 12 | modifié | 01.01.2013 | 2012_129 (d) |
+| 18.12.2012 | Art. 12 | modifié | 01.01.2013 | 2012_129 |
+| 27.08.2019 | Art. 1 al. 1, b) | modifié | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Section 3 | modifié | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 5 al. 1 | modifié | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 6 al. 2 | modifié | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 7 al. 1 | modifié | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 7 al. 2 | modifié | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 19 al. 1 | modifié | 01.09.2019 | 2019_068 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.01.2007 | 01.09.2006 | 2007_021 |
+| Art. 1 al. 1, b) | modifié | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Section 3 | modifié | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Art. 5 al. 1 | modifié | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Art. 6 al. 2 | modifié | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Art. 7 al. 1 | modifié | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Art. 7 al. 2 | modifié | 27.08.2019 | 01.09.2019 | 2019_068 |
 | Art. 8 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 9 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
-| Art. 12 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 (d) |
+| Art. 12 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
+| Art. 19 al. 1 | modifié | 27.08.2019 | 01.09.2019 | 2019_068 |
