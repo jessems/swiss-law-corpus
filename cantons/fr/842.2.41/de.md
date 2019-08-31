@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.2.41"
 title: "Reglement über die Verwendung des Fonds aus der Auflösung der Schülerunfallversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.2.41/versions/5606/show_as_json"
+version: "2019-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.2.41/versions/6321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5373"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Verwendung des Fonds aus der Auflösung der Schülerunfallversicherung
 
-vom 09.01.2007 (Fassung in Kraft getreten am 01.01.2013)
+vom 09.01.2007 (Fassung in Kraft getreten am 01.09.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -30,7 +30,7 @@ beschliesst:
 <sup>1</sup> Dieses Reglement bestimmt insbesondere:
 
 - a) das anwendbare Recht für die Leistungen, die wegen Unfällen, die vor Auflösung der Schülerunfallversicherung, somit vor dem 1. September 2006 aufgetreten sind, geschuldet werden;
-- b) die Voraussetzungen und das Verfahren für die Gewährung finanzieller Beiträge, die dem Fonds aus der Auflösung der Schülerunfallversicherung (der Fonds) zugunsten von Familien nach dem 1. September 2006 verunfallter Kinder entnommen werden.
+- b) die Voraussetzungen und das Verfahren für die Gewährung finanzieller Beiträge, die dem Fonds aus der Auflösung der Schülerunfallversicherung (der Fonds) zugunsten von Familien, deren Kinder nach dem 1. September 2006 verunfallt oder von einem schweren gesundheitlichen Problem betroffen sind, entnommen werden.
 
 ###### Art. 2 Begriffsbestimmungen
 
@@ -46,11 +46,11 @@ beschliesst:
 
 <sup>1</sup> Die Deckung dieser Leistungen durch den Fonds hat Vorrang vor den finanziellen Beiträgen an Familien von Kindern, die nach dem 1. September 2006 verunfallt sind.
 
-# 3 Unfälle nach dem 1. September 2006
+# 3 Unfälle nach dem 1. September 2006 oder andere schwere gesundheitliche Probleme
 
 ###### Art. 5 Grundsatz
 
-<sup>1</sup> Ein finanzieller Beitrag aus dem Fonds kann Familien ausgerichtet werden, die infolge eines Unfalls eines Kindes, der sich nach dem 1. September 2006 ereignete, schwer belastet sind.
+<sup>1</sup> Ein finanzieller Beitrag aus dem Fonds kann Familien ausgerichtet werden, die infolge eines Unfalls eines Kindes, der sich nach dem 1. September 2006 ereignete, oder infolge eines anderen schweren gesundheitlichen Problems eines Kindes schwer belastet sind.
 
 <sup>2</sup> Dieses Reglement erteilt keinen Rechtsanspruch auf einen Beitrag.
 
@@ -58,13 +58,13 @@ beschliesst:
 
 <sup>1</sup> Der finanzielle Beitrag beträgt höchstens 25'000 Franken je Fall.
 
-<sup>2</sup> Er ist dazu bestimmt, die Lebensbedingungen des verunfallten Kindes zu verbessern, seine Selbstständigkeit und die Fortsetzung seiner Ausbildung zu begünstigen. Er kann insbesondere dazu dienen, die Kosten in Verbindung mit baulichen Veränderungen oder der Anschaffung von Hilfsmitteln zu decken.
+<sup>2</sup> Er ist dazu bestimmt, die Lebensbedingungen des verunfallten oder an einem schweren gesundheitlichen Problem leidenden Kindes zu verbessern, seine Selbstständigkeit und die Fortsetzung seiner Ausbildung zu begünstigen. Er kann insbesondere dazu dienen, die Kosten in Verbindung mit baulichen Veränderungen oder der Anschaffung von Hilfsmitteln zu decken.
 
 ###### Art. 7 Voraussetzungen für die Erteilung
 
-<sup>1</sup> Die Zusprache eines finanziellen Beitrags rechtfertigt sich bei Unfällen, die eine Invalidität oder dauerhafte Hilflosigkeit des Kindes verursachen und für die Familien zu erheblichen Mehrausgaben führen, denen die Familien nicht gewachsen sind und die nicht durch andere Stellen gedeckt werden.
+<sup>1</sup> Die Zusprache eines finanziellen Beitrags rechtfertigt sich bei Unfällen oder anderen schweren gesundheitlichen Problemen, die eine Invalidität oder dauerhafte Hilflosigkeit des Kindes verursachen und für die Familien zu erheblichen Mehrausgaben führen, denen die Familien nicht gewachsen sind und die nicht durch andere Stellen gedeckt werden.
 
-<sup>2</sup> Die Beiträge können für Kinder und Jugendliche gesprochen werden, die zum Zeitpunkt des Unfalls im Kanton Freiburg wohnen und im schulpflichtigen Alter sind oder den Kindergarten oder eine höhere Schule besuchen; sie dürfen nicht älter als 20 Jahre sein.
+<sup>2</sup> Diese Beiträge können betroffenen Kindern bis zum Abschluss der Ausbildung, längstens bis zum Ende des Monats, in dem sie das 25. Altersjahr zurückgelegt haben, und unter der Voraussetzung, dass sie bei ihren Eltern leben, ausgerichtet werden.
 
 <sup>3</sup> Die Beiträge können nur subsidiär zu den Leistungen gewährt werden, die von der haftenden Drittperson und den Sozialversicherungen oder aufgrund eines anderen eidgenössischen oder kantonalen Gesetzes erteilt werden müssen; ausgenommen ist die Gesetzgebung über die Sozialhilfe.
 
@@ -140,7 +140,7 @@ beschliesst:
 
 ###### Art. 19 Evaluation
 
-<sup>1</sup> Die Verwendung des Fonds und die Voraussetzungen für die Erteilung der Beiträge für die nach dem 1. September 2006 verunfallten Kinder werden vom Amt unter Mitwirkung der Finanzverwaltung in regelmässigen Abständen, mindestens aber alle 5 Jahre, evaluiert.
+<sup>1</sup> Die Verwendung des Fonds und die Voraussetzungen für die Erteilung der Beiträge für die nach dem 1. September 2006 verunfallten oder an einem schweren gesundheitlichen Problem leidenden Kinder werden vom Amt unter Mitwirkung der Finanzverwaltung in regelmässigen Abständen, mindestens aber alle 5 Jahre, evaluiert.
 
 <sup>2</sup> Die erste Evaluation erstreckt sich über die Zeitspanne vom 1. Januar 2007 bis 31. Dezember 2009.
 
@@ -159,13 +159,27 @@ beschliesst:
 | 09.01.2007 | Erlass | Grunderlass | 01.09.2006 | 2007_021 |
 | 18.12.2012 | Art. 8 | geändert | 01.01.2013 | 2012_129 |
 | 18.12.2012 | Art. 9 | geändert | 01.01.2013 | 2012_129 |
-| 18.12.2012 | Art. 12 | geändert | 01.01.2013 | 2012_129 (d) |
+| 18.12.2012 | Art. 12 | geändert | 01.01.2013 | 2012_129 |
+| 27.08.2019 | Art. 1 Abs. 1, b) | geändert | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Abschnitt 3 | geändert | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 5 Abs. 1 | geändert | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 6 Abs. 2 | geändert | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 7 Abs. 1 | geändert | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 7 Abs. 2 | geändert | 01.09.2019 | 2019_068 |
+| 27.08.2019 | Art. 19 Abs. 1 | geändert | 01.09.2019 | 2019_068 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.01.2007 | 01.09.2006 | 2007_021 |
+| Art. 1 Abs. 1, b) | geändert | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Abschnitt 3 | geändert | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Art. 5 Abs. 1 | geändert | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Art. 6 Abs. 2 | geändert | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Art. 7 Abs. 1 | geändert | 27.08.2019 | 01.09.2019 | 2019_068 |
+| Art. 7 Abs. 2 | geändert | 27.08.2019 | 01.09.2019 | 2019_068 |
 | Art. 8 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 9 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
-| Art. 12 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 (d) |
+| Art. 12 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
+| Art. 19 Abs. 1 | geändert | 27.08.2019 | 01.09.2019 | 2019_068 |
