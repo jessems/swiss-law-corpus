@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/82870/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/82871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ Gesetzessammlung des Kantons St.Gallen
 216.14
 
 Studienordnung der Pädagogischen Hochschule St.Gallen*
-vom 11. April 2008 (Stand 1. August 2016)
+vom 11. April 2008 (Stand 1. September 2019)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
 gestützt auf Art. 14 Abs. 2 Bst. a des Gesetzes über die Pädagogische Hochschule
 des Kantons St.Gallen vom 1. April 20061
-als Studienordnung: 2
+als Studienordnung:2
 
 I. Allgemeine Bestimmungen
 Art. 1*
@@ -53,7 +53,8 @@ Sie bietet den Studiengang zur Lehrperson der Sekundarstufe I integriert oder
 konsekutiv an.
 2
 
-Die PHSG kann zur Erweiterung der Unterrichtsberechtigung oder zur Nachqualifikation amtierender Lehrpersonen Teilstudien für die Zielstufen nach Abs. 1 dieser Bestimmung anbieten.
+Die PHSG kann zur Erweiterung der Unterrichtsberechtigung oder zur Nachqualifikation amtierender Lehrpersonen Teilstudien für die Zielstufen nach Abs. 1
+dieser Bestimmung anbieten.
 3
 
 1
@@ -100,12 +101,12 @@ Art. 3*
 
 Allgemeines
 
-Die Zulassung zu den Studiengängen zur Lehrperson der Volksschule ist im Gesetz über die PHSG (abgekürzt GPHSG) 3 und der dazugehörigen Verordnung4 der
+Die Zulassung zu den Studiengängen zur Lehrperson der Volksschule ist im Gesetz über die PHSG (abgekürzt GPHSG) 3 und der dazugehörigen Verordnung 4 der
 Regierung geregelt.
 1
 
-Die Zulassung zum Master-Studiengang setzt einen Bachelorabschluss oder einen
-gleichwertigen Hochschulabschluss voraus.
+Die Zulassung zum Master-Studiengang setzt einen Bachelorabschluss oder
+einen gleichwertigen Hochschulabschluss voraus.
 2
 
 Art. 4
@@ -164,7 +165,8 @@ Ein Studienjahr umfasst Herbstsemester und Frühjahrssemester. Das Herbstsemeste
 Herbstsemester und Frühjahrssemester werden durch Blockwochen unterbrochen.*
 2
 
-In der vorlesungsfreien Zeit können Blockwochen, berufspraktische Studien, Prüfungen und weitere Lehrveranstaltungen stattfinden.*
+In der vorlesungsfreien Zeit können Blockwochen, berufspraktische Studien,
+Prüfungen und weitere Lehrveranstaltungen stattfinden.*
 3
 
 Art. 8
@@ -240,7 +242,8 @@ Art. 13
 
 Prüfungsreglemente
 
-Der Rat der Hochschule regelt die Erbringung von Leistungsnachweisen und Prüfungen durch Reglement.*
+Der Rat der Hochschule regelt die Erbringung von Leistungsnachweisen und
+Prüfungen durch Reglement.*
 1
 
 Das Reglement regelt insbesondere:
@@ -260,8 +263,10 @@ Art. 14*
 
 Anrechnung bereits erbrachter Studienleis-tungen
 
-Studienleistungen, die an vom Bund oder von der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren anerkannten schweizerischen Hochschulen erbracht wurden, werden angerechnet, wenn sie bezüglich ihrer Inhalte und Zielsetzungen mit den im Studiengang geforderten Studienleistungen als gleichwertig erachtet werden.
+Studienleistungen, die an vom Bund oder von der Schweizerischen Konferenz
+der kantonalen Erziehungsdirektoren anerkannten schweizerischen Hochschulen
+erbracht wurden, werden angerechnet, wenn sie bezüglich ihrer Inhalte und Zielsetzungen mit den im Studiengang geforderten Studienleistungen als gleichwertig
+erachtet werden.
 1
 
 Studienleistungen von Inhaberinnen oder Inhabern eines Lehrdiploms, die im
@@ -387,13 +392,13 @@ Art. 21*
 (4.)
 
 Lehrperson der Volksschule
-a) Bachelorabschluss Studiengänge Kindergarten und Primarschule
+a) Bachelorabschluss Studiengänge Kindergarten- und Primarstufe*
 
 Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. a und b dieses Erlasses
-werden folgende akademische Titel verliehen 6:
-a) Lehrperson für Kindergarten und Primarschule Unterstufe (Diplomtyp A):
-«Bachelor of Arts PHSG in Pre-Primary and Primary Education»;
-b) Lehrperson für Primarschule Unter- und Mittelstufe (Diplomtyp B): «Bachelor of Arts PHSG in Primary Education».
+werden folgende akademische Titel6 und Diplomtitel7 verliehen:*
+a)* Lehrperson für Kindergarten und Primarschule Unterstufe (Diplomtyp A):
+«Bachelor of Arts PHSG in Pre-Primary and Primary Education» und Lehrdiplom für die Vorschulstufe und die Primarstufe;
+b)* Lehrperson für Primarschule Unter- und Mittelstufe (Diplomtyp B): «Bachelor of Arts PHSG in Primary Education» und Lehrdiplom für die Primarstufe.
 1
 
 Art. 22
@@ -401,42 +406,42 @@ Art. 22
 b) Bachelorabschluss Studiengänge Sekundarstufe I
 
 Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses
-werden auf Bachelorstufe folgende akademische Titel verliehen: 7
-a) Lehrperson für die Sekundarstufe I, phil. I: «Bachelor of Arts PHSG in Secon dary Education»;
+werden auf Bachelorstufe folgende akademische Titel verliehen: 8
+a) Lehrperson für die Sekundarstufe I, phil. I: «Bachelor of Arts PHSG in Secondary Education»;
 b) Lehrperson für die Sekundarstufe I, phil. II: «Bachelor of Science PHSG in Secondary Education».
 1
 
-Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende akademische Titel beinhaltet keine Lehrbefähigung.» 8
+Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende akademische Titel beinhaltet keine Lehrbefähigung.» 9
 2
-
-Art. 23
-
-c) Masterabschluss Studiengänge Sekundarstufe I
-
-Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses
-werden auf Masterstufe folgende akademische Titel verliehen:9
-a) Lehrperson für die Sekundarstufe I, phil. I: «Master of Arts PHSG in Secondary Education»;
-1
 
 6
 
 7
 8
-
 9
 
 Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS
 230.326.
+Art. 10 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für
+Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 der Schweizerischen
+Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.323.
 Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.326.
 Art. 3 Abs. des 3 Reglements über die Benennung der Diplome und Weiterbildungsmaster
-im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelre glement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDKErlasssammlung Nr. 4.3.2.6).
-Art. 3 Abs. 3 Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement)
-der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDK-Erlasssammlung Nr. 4.3.2.6).
+im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDKErlasssammlung Nr. 4.3.2.6).
 
 7
 
 216.14
-b) Lehrperson für die Sekundarstufe I, phil. II: «Master of Science PHSG in Secondary Education».
+Art. 23
+
+c) Masterabschluss Studiengänge Sekundarstufe I
+
+Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses
+werden auf Masterstufe folgende akademische Titel 10 und Diplomtitel11 verliehen:*
+a)* Lehrperson für die Sekundarstufe I, phil. I: «Master of Arts PHSG in Secondary Education» und Lehrdiplom für die Sekundarstufe I;
+b)* Lehrperson für die Sekundarstufe I, phil. II: «Master of Science PHSG in Secondary Education» und Lehrdiplom für die Sekundarstufe I.
+1
+
 Art. 23bis*
 
 d) Masterabschluss konsekutive und nicht konsekutive Masterstudiengänge
@@ -451,7 +456,7 @@ Art. 24*
 
 Rechtspflege
 
-Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 200610
+Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 200612
 1
 
 Art. 25
@@ -461,10 +466,18 @@ Dieser Erlass wird ab 1. September 2007 angewendet.
 
 10
 
+11
+12
+
 8
 
 Vollzug
 
+Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS
+230.326.
+Art. 11 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für
+Lehrkräfte der Sekundarstufe I vom 26. August 1999 der Schweizerischen Konferenz der
+kantonalen Erziehungsdirektoren EDK, sGS 230.324.
 sGS 216.0.
 
 216.14
@@ -501,10 +514,15 @@ Art. 20bis
 Art. 20ter
 Gliederungstitel 4.
 Art. 21
+Art. 21
+Art. 21, Abs. 1
+Art. 21, Abs. 1, a)
+Art. 21, Abs. 1, b)
+Art. 23, Abs. 1
+Art. 23, Abs. 1, a)
+Art. 23, Abs. 1, b)
 Art. 23bis
 Art. 23bis
-Gliederungstitel 5.
-Art. 24
 
 Änderungstyp
 Grunderlass
@@ -537,9 +555,14 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
@@ -573,10 +596,7 @@ nGS-Fundstelle
 47–120
 47–120
 47–120
-45–87
-47–120
-47–120
-47–120
+2019-066
 
 Erlassdatum
 11.04.2008
@@ -609,10 +629,7 @@ Erlassdatum
 14.06.2012
 14.06.2012
 14.06.2012
-29.04.2010
-14.06.2012
-14.06.2012
-14.06.2012
+13.09.2019
 
 Vollzugsbeginn
 01.09.2007
@@ -645,14 +662,56 @@ keine Angabe
 01.09.2012
 01.09.2012
 01.09.2012
+01.09.2019
+
+2019-066
+2019-066
+2019-066
+2019-066
+2019-066
+2019-066
+45–87
+47–120
+
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+29.04.2010
+14.06.2012
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
 keine Angabe
-01.09.2012
-01.09.2012
 01.09.2012
 
 9
 
 216.14
+Bestimmung
+Gliederungstitel 5.
+Art. 24
+
+Änderungstyp
+geändert
+geändert
+
+nGS-Fundstelle
+47–120
+47–120
+
+Erlassdatum Vollzugsbeginn
+14.06.2012
+01.09.2012
+14.06.2012
+01.09.2012
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 11.04.2008
@@ -689,8 +748,7 @@ Erlassdatum
 01.07.2016
 01.07.2016
 01.07.2016
-
-10
+13.09.2019
 
 Vollzugsbeginn
 01.09.2007
@@ -727,6 +785,7 @@ keine Angabe
 01.08.2016
 01.08.2016
 01.08.2016
+01.09.2019
 
 Bestimmung
 Erlass
@@ -763,6 +822,15 @@ Art. 18, Abs. 1, c)
 Art. 7, Abs. 1
 Art. 7, Abs. 2
 Art. 7, Abs. 3
+Art. 21
+
+13.09.2019
+
+01.09.2019
+
+Art. 21, Abs. 1
+
+10
 
 Änderungstyp
 Grunderlass
@@ -798,6 +866,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+Artikeltitel geändert
 geändert
 
 nGS-Fundstelle
@@ -835,3 +905,43 @@ nGS-Fundstelle
 2016-087
 2016-087
 2016-087
+2019-066
+2019-066
+
+216.14
+Erlassdatum
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+
+Vollzugsbeginn
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+Bestimmung
+Art. 21, Abs. 1, a)
+Art. 21, Abs. 1, b)
+Art. 23, Abs. 1
+Art. 23, Abs. 1, a)
+Art. 23, Abs. 1, b)
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2019-066
+2019-066
+2019-066
+2019-066
+2019-066
+
+11
