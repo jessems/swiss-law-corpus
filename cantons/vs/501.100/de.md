@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.100"
 title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/95174/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/95177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 Bewältigung von besonderen und
 ausserordentlichen Lagen
 (VBBAL)
-vom 18.12.2013 (Stand 01.01.2018)
+vom 18.12.2013 (Stand 01.09.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 der Kantonsverfassung;
@@ -486,8 +486,16 @@ Kommunikationsmittel
 Die Kantonspolizei wird mit dem Betrieb, der Überwachung und dem Unterhalt der Funkkommunikationsnetze (Polycom) beauftragt.
 1
 
-Gemäss den Modalitäten, die vom Staatsrat und den interessierten Parteien vertraglich vereinbart wurden, stellt der Staat den Führungs- und Alarmorganen sowie den Partnerorganisationen sein Telekommunikationssystem zur Verfügung.
+Gemäss den Modalitäten, die vom Staatsrat und den interessierten Parteien vertraglich vereinbart wurden, stellt der Staat den Führungs- und Alarmorganen sowie den Partnerorganisationen sein Polycom-Netz zur Verfügung. *
 2
+
+Die Betriebskosten des Polycom-Netzes werden zu 70 Prozent von den
+kantonalen Partnern und zu 30 Prozent von den Gemeinden getragen. *
+3
+
+Sie werden im Verhältnis zur Wohnbevölkerung auf die Gemeinden verteilt
+und auf Basis der Betriebsrechnung des Vorjahres in Rechnung gestellt. *
+4
 
 Art. 24
 
@@ -509,12 +517,12 @@ Diese müssen Sicherheits- und Dauerbetriebskriterien entsprechen, bei
 denen die anerkannten Gefahren im Kanton berücksichtigt werden.
 4
 
-Die Zivilschutzbauten werden den GFS und den RFS zur Verfügung gestellt, Bundesrecht bleibt vorbehalten.
-5
-
 9
 
 501.100
+Die Zivilschutzbauten werden den GFS und den RFS zur Verfügung gestellt, Bundesrecht bleibt vorbehalten.
+5
+
 7 Warnungs- und Alarmorgan
 Art. 25
 
@@ -558,7 +566,6 @@ b)
 c)
 d)
 e)
-f)
 
 10
 
@@ -572,13 +579,15 @@ Sie löst die Alarmeinrichtungen aus;
 Sie stellt die Übertragung der Verhaltensanweisungen über das
 ICARO-System sicher;
 Sie stellt die Kontrolle der Warnungen und Alarme, die von den Führungsorganen angeordnet wurden, sicher;
-Sie gewährleistet, dass bei besonderen und aussergewöhnlichen Lagen die Informationen an das KFO übertragen werden, und stellt die
-Kontrolle sicher;
 
 501.100
+f)
+
 g)
 h)
 
+Sie gewährleistet, dass bei besonderen und aussergewöhnlichen Lagen die Informationen an das KFO übertragen werden, und stellt die
+Kontrolle sicher;
 Sie überwacht das Strassennetz mit angemessenen technischen Mitteln;
 Sie übermittelt den Führungsorganen des Kantons die Warnungen
 und Alarme, die von der nationalen Alarmzentrale (nachstehend: NAZ)
@@ -621,6 +630,9 @@ die Ausarbeitung und die Vorbereitung von Verhaltensanweisungen.
 Das KABS legt in einer Richtlinie die Grundsätze fest, die die Ausarbeitung der Verhaltensanweisungen regeln.
 2
 
+11
+
+501.100
 Art. 30
 
 Wasseralarmdispositiv
@@ -628,9 +640,6 @@ Wasseralarmdispositiv
 Bei einem Ereignis, das im Abflussgebiet einer Stauanlage eine Überschwemmung auslösen könnte, ist der Betreiber der Anlage für die Warnung oder die Alarmierung zuständig.
 1
 
-11
-
-501.100
 Dieser übermittelt die Ankündigung der Warnung oder des Alarms unmittelbar der:
 2
 
@@ -683,6 +692,9 @@ Die Kader des KFO machen von Zeit zu Zeit eine Ausbildung.
 Das KABS organisiert die nötigen kantonalen Kurse für die Grundausbildung und die technische Ausbildung der Mitglieder des KFO.
 2
 
+12
+
+501.100
 Der Chef des KFO kann das ganze Führungsorgan oder einen Teil davon
 zu Ausbildungskursen, Übungen und Rapporten einberufen.
 3
@@ -690,9 +702,6 @@ zu Ausbildungskursen, Übungen und Rapporten einberufen.
 Die Dienststellen des Staates müssen die Mitglieder des KFO dafür freistellen.
 4
 
-12
-
-501.100
 Art. 34
 
 Ausbildung der GFS und der RFS
@@ -741,6 +750,9 @@ Das Requisitionsorgan wird beauftragt, die von den zuständigen Behörden
 angeordneten Requisitionen auszuführen.
 1
 
+13
+
+501.100
 2
 
 Requisitionsorgan ist:
@@ -751,9 +763,6 @@ b)
 der Vorsteher des KFO bei einer Verfügung des Staatsrates;
 der Vorsteher des GFS oder des RFS bei einer Verfügung des Präsidenten der betreffenden Gemeinde.
 
-13
-
-501.100
 Art. 37
 
 Verfahren
@@ -802,13 +811,13 @@ Tag, einschliesslich des Abgabe- und des Rückgabetags; eine Ausnahme
 bilden Grundstücke, bei denen nur Anspruch auf Entschädigung des Minderwerts und des Ersatzwerts besteht.
 1
 
+14
+
+501.100
 Die Schäden, die während der Requisition aufgetreten sind, oder der Totalverlust des Gegenstands (Verbrauch) geben Anrecht auf eine Entschädigung des Minderwerts oder auf den Ersatzwert. Die Entschädigung wird in
 Anbetracht der requirierten Güter oder, wenn das nicht möglich ist, aufgrund des Gutscheins, der vom Anspruchsberechtigten erstellt wurde, fest gelegt.
 2
 
-14
-
-501.100
 Die oben erwähnten Entschädigungen werden gemäss den Empfehlungen
 der Spezialkommission, die im Gesetz geschaffen wird, berechnet.
 3
@@ -849,6 +858,9 @@ Frist nicht erkennen konnte. Die absolute Verjährung tritt zwei Jahre nach
 der Rückgabe ein.
 2
 
+15
+
+501.100
 Art. 43
 
 Zahlung der Entschädigungen
@@ -860,9 +872,6 @@ Entschädigungen für Minderwert oder Ersatzwert werden innert 30 Tagen
 nach Inkrafttreten des Schätzungsentscheids bezahlt.
 2
 
-15
-
-501.100
 Ab der Rückgabe oder des Verlusts des requirierten Guts wird ein Verzugszins auf der Entschädigung für Minderwert oder Ersatzwert geschuldet. Der Zinssatz wird im Obligationenrecht festgelegt.
 3
 
@@ -896,6 +905,7 @@ f)
 g)
 h)
 i)
+16
 
 der Generalsekretär des für die Sicherheit zuständigen Departements, der den Vorsitz hat;
 ein Vertreter der Direktion der Dienststelle für Strassen, Verkehr und
@@ -910,6 +920,7 @@ Angelegenheiten;
 ein Vertreter der Direktion der kantonalen Finanzverwaltung;
 der Verantwortliche der Zelle Finanzen des KFO.
 
+501.100
 Die administrative Unterstützung der Kommission übernimmt das für die
 Sicherheit zuständige Departement.
 3
@@ -917,13 +928,10 @@ Sicherheit zuständige Departement.
 Art. 46
 1
 
-16
-
 Funktionsweise und Aufgaben
 
 Die Kommission organisiert sich selbst.
 
-501.100
 Sie legt die Voraussetzung für die Hilfe, die Bestimmung der berücksichtigten Kosten und ihre Aufteilung auf mehrere Gemeinden und den Kanton
 fest.
 2
@@ -956,6 +964,9 @@ Zivilschutzangehörige, die dem KFO zur Verfügung gestellt werden, werden gemä
 entschädigt.
 2
 
+17
+
+501.100
 Art. 49
 
 Erwerbsersatz
@@ -970,9 +981,6 @@ In gewissen ausserordentlichen gut begründeten Ausnahmefällen kann
 der Staatsrat einen höheren Betrag gewähren.
 2
 
-17
-
-501.100
 Art. 50
 
 Entschädigungen bei einem Einsatz
@@ -1009,6 +1017,9 @@ die sie bei ihrer eigentlichen Funktion nicht kompensieren können, zu einem Sat
 die Überstunden gelten nicht.
 3
 
+18
+
+501.100
 12.2 Entschädigung der Führungsorgane der Gemeinden
 Art. 52
 
@@ -1023,9 +1034,6 @@ werden, erhalten Sold, Essen und Unterkunft gemäss den einschlägigen
 Vorschriften des Bundes und des Kantons.
 2
 
-18
-
-501.100
 13 Schlussbestimmungen
 Art. 53
 
@@ -1060,6 +1068,9 @@ Beschluss
 18.12.2013
 13.05.2015
 20.12.2017
+14.08.2019
+14.08.2019
+14.08.2019
 
 20
 
@@ -1067,21 +1078,33 @@ Inkrafttreten
 01.01.2014
 22.05.2015
 01.01.2018
+01.09.2019
+01.09.2019
+01.09.2019
 
 Element
 Erlass
 Art. 45
 Art. 9 Abs. 3
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
 
 Änderung
 Erstfassung
 totalrevidiert
 geändert
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2013
 BO/Abl. 21/2015
 BO/Abl. 52/2017
+RO/AGS 2019-069
+RO/AGS 2019-069
+RO/AGS 2019-069
 
 501.100
 
@@ -1089,26 +1112,41 @@ BO/Abl. 52/2017
 Element
 Erlass
 Art. 9 Abs. 3
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
 Art. 45
 
 Beschluss
 18.12.2013
 20.12.2017
+14.08.2019
+14.08.2019
+14.08.2019
 13.05.2015
 
 Inkrafttreten
 01.01.2014
 01.01.2018
+01.09.2019
+01.09.2019
+01.09.2019
 22.05.2015
 
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
+eingefügt
 totalrevidiert
 
 Quelle Publikation
 BO/Abl. 52/2013
 BO/Abl. 52/2017
+RO/AGS 2019-069
+RO/AGS 2019-069
+RO/AGS 2019-069
 BO/Abl. 21/2015
 
 21

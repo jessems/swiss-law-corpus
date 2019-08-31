@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.100"
 title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/95174/fr"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/95177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordonnance
 sur la protection de la population et la gestion
 des situations particulières et extraordinaires
 (OPPEx)
-du 18.12.2013 (état 01.01.2018)
+du 18.12.2013 (état 01.09.2019)
 
 Le Conseil d'Etat du Canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -480,10 +480,17 @@ la maintenance du réseau de communication hertzien Polycom.
 1
 
 Moyennant les modalités fixées conventionnellement par le Conseil d'Etat
-et les parties intéressées, l'Etat met à la disposition des organes de
-conduite et d'alarme ainsi que des organisations partenaires, son système
-de télécommunication disponible.
+et les parties intéressées, l'Etat met le réseau Polycom à la disposition des
+organes de conduite et d'alarme ainsi que des organisations partenaires. *
 2
+
+Les coûts d'exploitation du réseau Polycom sont pris en charge à 70 pour
+cent par les partenaires cantonaux et à 30 pour cent par les communes. *
+3
+
+Ils sont répartis entre les communes au prorata de la population résidante
+et facturés sur la base du compte d'exploitation de l'année précédente. *
+4
 
 Art. 24
 
@@ -1080,21 +1087,36 @@ BO/Abl. 52/2013
 Art. 45
 
 20.12.2017
+14.08.2019
+14.08.2019
+14.08.2019
 
 01.01.2018
+01.09.2019
+01.09.2019
+01.09.2019
 
 Art. 9 al. 3
+Art. 23 al. 2
+Art. 23 al. 3
+Art. 23 al. 4
 
 première
 version
 révisé
 totalement
 modifié
+modifié
+introduit
+introduit
 
 20
 
 BO/Abl. 21/2015
 BO/Abl. 52/2017
+RO/AGS 2019-069
+RO/AGS 2019-069
+RO/AGS 2019-069
 
 501.100
 
@@ -1112,12 +1134,21 @@ vigueur
 01.01.2014
 
 Art. 9 al. 3
+Art. 23 al. 2
+Art. 23 al. 3
+Art. 23 al. 4
 Art. 45
 
 20.12.2017
+14.08.2019
+14.08.2019
+14.08.2019
 13.05.2015
 
 01.01.2018
+01.09.2019
+01.09.2019
+01.09.2019
 22.05.2015
 
 Modification
@@ -1127,11 +1158,17 @@ Source publication
 première
 version
 modifié
+modifié
+introduit
+introduit
 révisé
 totalement
 
 BO/Abl. 52/2013
 BO/Abl. 52/2017
+RO/AGS 2019-069
+RO/AGS 2019-069
+RO/AGS 2019-069
 BO/Abl. 21/2015
 
 21
