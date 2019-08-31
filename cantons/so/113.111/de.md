@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.111"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2017-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/4606/show_as_json"
+version: "2019-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/4859/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15334"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die politischen Rechte
 
 (GpR)
 
-Vom 22.09.1996 (Stand 01.08.2017)
+Vom 22.09.1996 (Stand 01.09.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -390,15 +390,25 @@ beschliesst:
 
 <sup>3</sup> Sind besondere Wählbarkeitsvoraussetzungen nicht erforderlich, ist die Stelle oder das Amt auszuschreiben. Die §§ 41-44 sind anwendbar.
 
-###### § 46\* 3. Zweiter Wahlgang
+###### § 45<sup>bis</sup>\* 3. Zweiter Wahlgang a) Kommunale Wahlen
+
+<sup>1</sup> Am zweiten Wahlgang nehmen die nicht gewählten Kandidaten und Kandidatinnen des ersten Wahlgangs teil. Vorbehalten bleibt Absatz 2.
+
+<sup>2</sup> Ein Rückzug der Kandidatur ist der Eingabestelle spätestens bis am Dienstag nach dem Wahltag, 17.00 Uhr, schriftlich mitzuteilen.
+
+<sup>3</sup> Unabhängig von einem Rückzug können sich neue Kandidaten und Kandidatinnen zur Wahl anmelden. Die Anmeldung erfolgt nach § 43 und ist bis zum übernächsten Montag nach dem Wahltag, 17.00 Uhr, bei der Eingabestelle einzureichen.
+
+<sup>4</sup> Steht keine Person mehr zur Wahl, ist § 46 Absatz 4 anwendbar.
+
+###### § 46\* b) Regionale und kantonale Wahlen\*
 
 <sup>1</sup> Am zweiten Wahlgang nehmen die nicht gewählten Kandidaten und Kandidatinnen des ersten Wahlganges teil, deren Stimmenzahl mehr als 10% der gültigen Wahlzettel beträgt. Vorbehalten bleiben Absätze 2, 3 und 3<sup>bis</sup>.\*
 
 <sup>2</sup> Ein Rückzug der Kandidatur ist der Eingabestelle spätestens bis am Dienstag nach dem Wahltag, 17.00 Uhr, bei kantonalen Wahlen 21.00 Uhr, schriftlich mitzuteilen. Vorbehalten bleiben Absätze 3 und 3<sup>bis</sup>.\*
 
-<sup>3</sup> Bei einem Rückzug der Kandidatur kann die Partei oder Gruppierung, zu welcher sich die verzichtende Person bekannt hat, einen Ersatz vorschlagen. Der Wahlvorschlag ist bei der Eingabestelle einzureichen bis spätestens am Dienstag nach dem Wahltag\*
+<sup>3</sup> Bei einem Rückzug der Kandidatur kann die Partei oder Gruppierung, zu welcher sich die verzichtende Person bekannt hat, einen Ersatz vorschlagen. Der Wahlvorschlag ist bei der Eingabestelle einzureichen bis spätestens am Dienstag nach dem Wahltag.\*
 
-- a)\* bei kommunalen und regionalen Wahlen:
+- a)\* bei regionalen Wahlen:
 - b)\* bei kantonalen Wahlen:
 
 <sup>3<sup>bis</sup></sup> Bei einem Rückzug und Ersatzkandidatur gemäss Absatz 3 ist das Wahlvorschlagsformular "Rückzug/Anmeldung 2. Wahlgang" der Staatskanzlei zu verwenden. Das Formular enthält:\*
@@ -1023,7 +1033,9 @@ beschliesst:
 
 <sup>3</sup> Sind in einer Kirchgemeinde, welche die Konfessionsangehörigen aus mehreren Einwohnergemeinden umfasst, die Gemeinderatssitze auf die einzelnen Einwohnergemeinden aufgeteilt, so rückt bei einem frei werdenden Sitz das Ersatzmitglied aus der betreffenden Einwohnergemeinde nach. Diese Regelung gilt analog für regionale Wahlen.
 
-###### § 127 II. Ersatzwahlen
+<sup>4</sup> Ein kommunales Ersatzmitglied, welches amtet, wenn die ordentlichen Mitglieder verhindert sind oder Ausstandsgründe vorliegen, kann im jeweiligen Anwendungsfall auf das Nachrücken verzichten, ohne seine Funktion als Ersatzmitglied zu verlieren.\*
+
+###### § 127 II. Nachnomination und Ersatzwahlen\*
 
 <sup>1</sup> Kann ein Sitz nicht durch Nachrücken besetzt werden, hat die Eingabestelle die Listenvertretung aufzufordern, innert einer angemessenen Frist einen Wahlvorschlag einzureichen.
 
@@ -1036,6 +1048,10 @@ beschliesst:
 <sup>4<sup>bis</sup></sup> Die für eine Ersatzwahl Vorgeschlagenen gelten als in stiller Wahl gewählt, wenn nicht mehr Kandidaten oder Kandidatinnen zur Wahl vorgeschlagen werden als Stellen zu besetzen sind.\*
 
 <sup>5</sup> Die Namen der Gewählten sind von der Eingabestelle zu publizieren.
+
+###### § 127<sup>bis</sup>\* III. Nachrücken und Nachnomination von kommunalen Ersatzmitgliedern
+
+<sup>1</sup> Wird während der Amtsperiode ein nach dem Proporzwahlverfahren bestellter Sitz eines Ersatzmitgliedes frei, welches amtet, wenn die ordentlichen Mitglieder verhindert sind oder Ausstandsgründe vorliegen, werden auf Antrag der betreffenden Liste oder der Gemeinde § 126 Absätze 1 und 3 und § 127 Absätze 1-3 und 5 sinngemäss angewendet.
 
 # 13. Volksinitiative, Volksauftrag und fakultatives Referendum
 
@@ -1559,6 +1575,13 @@ GS 93, 1060
 | 24.01.2017 | 01.08.2017 | § 46 Abs. 3, a) | eingefügt | GS 2017, 1 |
 | 24.01.2017 | 01.08.2017 | § 46 Abs. 3, b) | eingefügt | GS 2017, 1 |
 | 24.01.2017 | 01.08.2017 | § 46 Abs. 3<sup>bis</sup> | eingefügt | GS 2017, 1 |
+| 08.05.2019 | 01.09.2019 | § 45<sup>bis</sup> | eingefügt | GS 2019, 18 |
+| 08.05.2019 | 01.09.2019 | § 46 | Sachüberschrift geändert | GS 2019, 18 |
+| 08.05.2019 | 01.09.2019 | § 46 Abs. 3 | geändert | GS 2019, 18 |
+| 08.05.2019 | 01.09.2019 | § 46 Abs. 3, a) | geändert | GS 2019, 18 |
+| 08.05.2019 | 01.09.2019 | § 126 Abs. 4 | eingefügt | GS 2019, 18 |
+| 08.05.2019 | 01.09.2019 | § 127 | Sachüberschrift geändert | GS 2019, 18 |
+| 08.05.2019 | 01.09.2019 | § 127<sup>bis</sup> | eingefügt | GS 2019, 18 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1589,14 +1612,18 @@ GS 93, 1060
 | § 40 Abs. 2 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 43 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 43 Abs. 4 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
+| § 45<sup>bis</sup> | 08.05.2019 | 01.09.2019 | eingefügt | GS 2019, 18 |
 | § 46 | 28.01.2004 | 01.08.2004 | totalrevidiert | - |
+| § 46 | 08.05.2019 | 01.09.2019 | Sachüberschrift geändert | GS 2019, 18 |
 | § 46 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
 | § 46 Abs. 1 | 24.01.2017 | 01.08.2017 | geändert | GS 2017, 1 |
 | § 46 Abs. 2 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
 | § 46 Abs. 2 | 24.01.2017 | 01.08.2017 | geändert | GS 2017, 1 |
 | § 46 Abs. 3 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
 | § 46 Abs. 3 | 24.01.2017 | 01.08.2017 | geändert | GS 2017, 1 |
+| § 46 Abs. 3 | 08.05.2019 | 01.09.2019 | geändert | GS 2019, 18 |
 | § 46 Abs. 3, a) | 24.01.2017 | 01.08.2017 | eingefügt | GS 2017, 1 |
+| § 46 Abs. 3, a) | 08.05.2019 | 01.09.2019 | geändert | GS 2019, 18 |
 | § 46 Abs. 3, b) | 24.01.2017 | 01.08.2017 | eingefügt | GS 2017, 1 |
 | § 46 Abs. 3<sup>bis</sup> | 24.01.2017 | 01.08.2017 | eingefügt | GS 2017, 1 |
 | § 53 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
@@ -1641,8 +1668,11 @@ GS 93, 1060
 | § 103 Abs. 2 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 113 Abs. 2 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
 | § 121 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 126 Abs. 4 | 08.05.2019 | 01.09.2019 | eingefügt | GS 2019, 18 |
+| § 127 | 08.05.2019 | 01.09.2019 | Sachüberschrift geändert | GS 2019, 18 |
 | § 127 Abs. 2 | 06.12.2006 | 01.05.2007 | eingefügt | - |
 | § 127 Abs. 4<sup>bis</sup> | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
+| § 127<sup>bis</sup> | 08.05.2019 | 01.09.2019 | eingefügt | GS 2019, 18 |
 | § 132 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
 | § 137 Abs. 3 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 137 Abs. 4 | 28.01.2004 | 01.08.2004 | geändert | - |
