@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/134058/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/134062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Handicap wahr,
 – schaffen die notwendigen Instrumente zur Verwirklichung der Personalpolitik.
 Die staatskirchenrechtlichen und innerkirchlichen Organe entscheiden und handeln einvernehmlich.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 1
 
@@ -50,11 +50,9 @@ Anstellungsordnung der Römisch-katholischen Körperschaft
 1. Allgemeine Bestimmungen
 Geltungsbereich
 
-§ 1. 1 Die Anstellungsordnung regelt verbindlich das Arbeitsverhältnis der voll- und teilzeitlichen Angestellten, die befristet oder
-unbefristet im Dienste der Körperschaft, einer Kirchgemeinde oder
-eines Zweckverbandes stehen, eingeschlossen die gemäss der Verordnung über die Pfarrwahl von der Kirchgemeinde gewählten Pfarrer,
-Diakone mit Gemeindeleitungsfunktion und Pastoralassistentinnen
-und Pastoralassistenten mit Gemeindeleitungsfunktion.
+§ 1. 1 Die Anstellungsordnung regelt verbindlich das Arbeitsverhältnis der voll- und teilzeitlichen Angestellten, (…) eingeschlossen die
+gemäss dem Reglement über die Neuwahl von Pfarrern3 von der Kirchgemeinde gewählten Pfarrer, Diakone mit Gemeindeleitungsfunktion
+und Pfarreibeauftragten.8
 2 Weitere kirchliche Institutionen können mit Zustimmung des
 Synodalrates diese Anstellungsordnung für ihre Angestellten als verbindlich erklären.
 3 Die Mitglieder von Behörden und Personen, die Freiwilligenarbeit leisten, sind der Anstellungsordnung nicht unterstellt.
@@ -63,7 +61,7 @@ Ergänzendes
 Recht
 
 § 2. Enthalten diese Verordnung und die zugehörigen Vollzugsverordnungen keine auf den Einzelfall anwendbare Regelung, gelten
-sinngemäss die Bestimmungen des Obligationenrechts3.
+sinngemäss die Bestimmungen des Obligationenrechts4.
 
 Berufsbezogene
 Bestimmungen
@@ -101,10 +99,8 @@ ist öffentlich-rechtlich. Bei privatrechtlichen kirchlichen Organisationen ist 
 
 Stellenausschreibung
 
-§ 8. 1 Öffentlich-rechtliche Arbeitsverhältnisse werden durch zu- Entstehung des
-Arbeitsstimmungsbedürftige Verfügung begründet.
-verhältnisses
-2 Sie können in begründeten Fällen mit öffentlich-rechtlichem
+§ 8. 1 Die Arbeitsverhältnisse werden durch Verfügung begründet.8 Entstehung
+2 Sie können in begründeten Fällen mit öffentlich-rechtlichem des Arbeitsverhältnisses
 Vertrag begründet werden. Dieser kann insbesondere hinsichtlich des
 Lohnes, der Arbeitszeit, der Ferien sowie der Beendigung des Arbeitsverhältnisses von dieser Anstellungsordnung abweichen.
 3 Arbeitsverhältnisse von privatrechtlichen Arbeitgebern werden
@@ -124,7 +120,7 @@ der Regel als Probezeit.
 Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen
 Pflicht wird die Probezeit entsprechend verlängert.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 3
 
@@ -189,14 +185,14 @@ lich und begründet mitgeteilt.
 ist die schriftliche Stellungnahme der kirchlichen Instanzen einzuholen.
 3 Die Kündigung durch die Anstellungsinstanz darf nicht missbräuchlich sein und setzt einen sachlich zureichenden Grund voraus.
 Der Tatbestand der missbräuchlichen Kündigung richtet sich nach den
-Bestimmungen des Obligationenrechts3.
+Bestimmungen des Obligationenrechts4.
 4 Erweist sich die Kündigung als missbräuchlich oder sachlich nicht
 gerechtfertigt und wird der oder die Angestellte nicht wieder eingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des
-Obligationenrechts3 über die missbräuchliche Kündigung.
+Obligationenrechts4 über die missbräuchliche Kündigung.
 5 Vor dem Erlass einer Kündigung ist der oder die Betroffene anzuhören.
 § 17. 1 Tatbestand und Rechtsfolgen der Kündigung zur Unzeit Kündigung
 zur Unzeit
-richten sich nach den Bestimmungen des Obligationenrechts3.
+richten sich nach den Bestimmungen des Obligationenrechts4.
 2 Eine fortgesetzte Kündigungsfrist verlängert sich bis zum nächstfolgenden Monatsende.
 § 18. 1 Das Arbeitsverhältnis kann aus wichtigen Gründen beid- Fristlose
 seitig ohne Einhaltung von Fristen jederzeit aufgelöst werden. Die Auflösung
@@ -206,7 +202,7 @@ Gründen
 2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses
 nicht zumutbar ist.
 3 Tatbestand und Rechtsfolgen der fristlosen Auflösung richten
-sich nach den Bestimmungen des Obligationenrechts3.
+sich nach den Bestimmungen des Obligationenrechts4.
 4 Bei den Pfarrern ist der Synodalrat für die Auflösung aus wichtigen Gründen zuständig. Er nimmt dabei Rücksprache mit dem Generalvikar.
 § 19. Das Arbeitsverhältnis kann mit schriftlicher Vereinbarung Beendigung im
 im gegenseitigen Einvernehmen abweichend von den Bestimmungen gegenseitigen
@@ -221,7 +217,7 @@ beschäftigt, müssen eine neue Verfügung und ein neues Pflichtenheft
 erstellt werden.
 2 Der Synodalrat regelt das Verfahren bei Auflösung des Arbeitsverhältnisses wegen Invalidität.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 5
 
@@ -319,7 +315,7 @@ Bezug von Kinderzulagen bei der Arbeitgeberin berechtigt sind.
 Fr. 150 pro Kind. Bei Teilzeitangestellten reduziert sich die Höhe der
 Familienzulage anteilmässig.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 7
 
@@ -387,6 +383,12 @@ Anstellungsordnung der Römisch-katholischen Körperschaft
 Dienst sie stehen, die gebotene Verschwiegenheit zu beachten. Die im
 Interesse der Zusammenarbeit notwendigen gegenseitigen Informationen sind innerhalb des Arbeitsteams und allenfalls gegenüber Vorgesetzten und umgekehrt gestattet.
 2 Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
+§ 40 a.7 1 Angestellte dürfen keine Geschenke oder andere Ver- Geschenkgünstigungen, die im Zusammenhang mit ihrer dienstlichen Stellung ste- annahmeverbot
+hen oder stehen könnten, für sich oder andere annehmen oder sich versprechen lassen.
+2 Ausgenommen sind Spenden zugunsten von kirchlichen Institutionen im In- und Ausland sowie Höflichkeitsgeschenke von geringem
+Wert.
+3 Besteht Zweifel, ob eine Spende zugunsten von kirchlichen Institutionen oder ein geringfügiges Höflichkeitsgeschenk die Unabhängigkeit von Angestellten beeinträchtigen könnte, entscheidet die personalverantwortliche Stelle der Anstellungsbehörde über die Zulässigkeit der
+Annahme.
 § 41. 1 Der Synodalrat regelt die Arbeitszeit und deren grundsätz- Arbeitszeit
 liche Ausgestaltung.
 2 Die Angestellten können auch ausserhalb der ordentlichen Dienstzeit und über die vereinbarte Arbeitszeit hinaus in Anspruch genommen werden, wenn es der Dienst erfordert und soweit es zumutbar ist.
@@ -405,23 +407,28 @@ von Nebeneinnahmen verbunden werden.
 len, melden dies der vorgesetzten Stelle. Eine Bewilligung der Anstel- Ämter
 lungsinstanz ist erforderlich, sofern vereinbarte Arbeitszeit beansprucht
 wird. Vorbehalten bleiben Ämter mit Amtszwang.
-2 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinnahmen verbunden werden.
-3 Der Synodalrat erlässt Vollzugsbestimmungen.
-§ 44. Die Angestellten können in begründeten Fällen verpflichtet Vertrauenswerden, sich einer vertrauensärztlichen Untersuchung zu unterziehen. ärztliche
 
-Untersuchung
-
-§ 45. Der Synodalrat regelt die Modalitäten der vorgeschriebe- Fort- und
-Weiterbildung
-nen, erwünschten und freiwilligen Fort- und Weiterbildung.
-
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 9
 
 182.41
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
+
+2 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinnahmen verbunden werden.
+3 Der Synodalrat erlässt Vollzugsbestimmungen.
+
+Vertrauensärztliche
+Untersuchung
+
+§ 44. Die Angestellten können in begründeten Fällen verpflichtet
+werden, sich einer vertrauensärztlichen Untersuchung zu unterziehen.
+
+Fort- und
+Weiterbildung
+
+§ 45. Der Synodalrat regelt die Modalitäten der vorgeschriebenen, erwünschten und freiwilligen Fort- und Weiterbildung.
 
 4. Ferien, Urlaub, Militärdienst
 Ruhetage
@@ -434,7 +441,7 @@ die Arbeitgeberin den Arbeitsschluss fest.
 Ferien
 
 § 47. 1 Den voll- und teilzeitbeschäftigten Angestellten steht im
-Kalenderjahr folgender Ferienanspruch zu:5
+Kalenderjahr folgender Ferienanspruch zu:6
 bis und mit dem Kalenderjahr, in dem sie
 das 59. Altersjahr vollenden:
 5 Wochen
@@ -456,17 +463,6 @@ Mutterschaftsurlaub
 § 49. 1 Die Angestellte hat Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Wochen, der frühestens zwei Wochen
 vor dem ärztlich bestimmten Niederkunftstermin beginnt. Muss die
 Angestellte ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden früher niederlegen, werden die letzten zwei Wochen der Abwesenheit vor der Niederkunft an den Mutterschaftsurlaub angerechnet.
-2 Im Übrigen gelten die Anspruchsvoraussetzungen der eidgenössischen Mutterschaftsentschädigung. Soweit die Arbeitgeberin Lohnzahlungen während des Mutterschaftsurlaubs erbringt, fallen ihr die
-Leistungen der staatlichen Mutterschaftsentschädigung zu.
-
-Vaterschaftsurlaub
-
-§ 50. 1 Der Vater hat im 1. Lebensjahr des Kindes Anspruch auf
-vier Wochen bezahlten Urlaub. Beim Festlegen des Zeitpunkts und der
-Aufteilung des bezahlten Urlaubs ist auf die betrieblichen Bedürfnisse
-Rücksicht zu nehmen.
-2 Der bezahlte Urlaub bei der Geburt eines eigenen Kindes wird
-der Dauer des Vaterschaftsurlaubs angerechnet.
 
 10
 
@@ -474,6 +470,14 @@ Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
 
+2 Im Übrigen gelten die Anspruchsvoraussetzungen der eidgenössischen Mutterschaftsentschädigung. Soweit die Arbeitgeberin Lohnzahlungen während des Mutterschaftsurlaubs erbringt, fallen ihr die
+Leistungen der staatlichen Mutterschaftsentschädigung zu.
+
+§ 50. 1 Der Vater hat im 1. Lebensjahr des Kindes Anspruch auf Vaterschaftsvier Wochen bezahlten Urlaub. Beim Festlegen des Zeitpunkts und der urlaub
+Aufteilung des bezahlten Urlaubs ist auf die betrieblichen Bedürfnisse
+Rücksicht zu nehmen.
+2 Der bezahlte Urlaub bei der Geburt eines eigenen Kindes wird
+der Dauer des Vaterschaftsurlaubs angerechnet.
 § 51. 1 Für die Besoldung der Angestellten, die Militär-, Schutz- Abwesenheit
 oder Zivildienst leisten, gilt während ihrer Dienstzeit folgende Rege- wegen Militär-,
 Schutz- und
@@ -495,10 +499,19 @@ der bzw. die Angestellte für diese Zeit besoldet wird.
 § 52. Die Angestellten werden im Rahmen der gesetzlichen Be- Unfall
 stimmungen auf Kosten der Arbeitgeberin gegen Berufs- und Nichtberufsunfälle versichert. Die Arbeitgeberin übernimmt die Hälfte der
 Prämien für die Nichtberufsunfallversicherung.
-§ 53. 1 Dienstaussetzungen wegen Krankheit und Unfall im Sinne Lohndes Bundesgesetzes über die Unfallversicherung4 werden hinsichtlich fortzahlung bei
+§ 53. 1 Dienstaussetzungen wegen Krankheit und Unfall im Sinne Lohndes Bundesgesetzes über die Unfallversicherung5 werden hinsichtlich fortzahlung bei
 Krankheit und
 der Lohnzahlung gleich behandelt.
 Unfall
+
+1. 10. 19 - 106
+
+11
+
+182.41
+
+Anstellungsordnung der Römisch-katholischen Körperschaft
+
 2 Den Angestellten wird im ersten und zweiten Dienstjahr der
 Lohn unabhängig des Grades der Arbeitsverhinderung wie folgt ausgerichtet:
 100%
@@ -511,18 +524,16 @@ ab dem zweiten Dienstjahr 6 Monate
 3 Die ununterbrochene Tätigkeit im Dienste von Körperschaft,
 Kirchgemeinden oder kirchlichen Institutionen im Kanton Zürich
 wird bei den Dienstjahren angerechnet.
-
-1. 1. 19 - 103
-
-11
-
-182.41
-
-Anstellungsordnung der Römisch-katholischen Körperschaft
-
 4 Der Lohn kann gekürzt werden, wenn der Unfall oder die Krankheit, welche die Arbeitsunfähigkeit verursachten, von der betroffenen
 Person absichtlich oder grobfahrlässig herbeigeführt worden oder die
 Folge einer ausserberuflich bewusst eingegangenen, besonderen Gefährdung ist.
+
+Verhältnis
+Lohnfortzahlung und
+Taggeld
+
+§ 53 a.7 Übersteigt das ausbezahlte Taggeld den Betrag der Lohnfortzahlung gemäss § 53, so ist der oder dem Angestellten mindestens
+das volle Taggeld auszurichten.
 
 Weiterführung
 der Lohnfortzahlung
@@ -537,30 +548,17 @@ längstens zwei Jahren bewilligen.
 
 Krankentaggeldversicherung
 
-§ 55. Anstelle der Lohnfortzahlung nach § 53 und § 54 kann die
-Arbeitgeberin eine für alle Angestellten obligatorische Taggeldversicherung abschliessen; diese löst die Lohnfortzahlung der Arbeitgeberin
-ab. Der Anspruch auf Versicherungsleistungen richtet sich nach den
-jeweils anwendbaren Versicherungsbedingungen. Die Prämien werden von der Arbeitgeberin und von den Angestellten zu gleichen Teilen getragen.
+§ 55.8 Die Arbeitgeberin oder der Arbeitgeber kann eine für alle
+Angestellten obligatorische Taggeldversicherung abschliessen. Diese löst
+nach Ablauf der im Versicherungsvertrag vereinbarten Karenzfrist die
+Lohnfortzahlung nach §§ 53 und 54 ab. Der Anspruch auf Versicherungsleistungen richtet sich nach den jeweils anwendbaren Versicherungsbedingungen. Die Prämien werden von der Arbeitgeberin oder dem
+Arbeitgeber und von den Angestellten zu gleichen Teilen getragen.
 
 Einschränkung
 der Lohnfortzahlung
 
 § 56. 1 Tritt die Krankheit oder der Unfall während der Kündigungsfrist ein, endet die Lohnfortzahlungspflicht gleichzeitig mit dem
 Ende des Arbeitsverhältnisses.
-2 Bei befristeten Anstellungsverhältnissen endet die Dauer der
-Lohnfortzahlung bei Arbeitsunfähigkeit infolge Krankheit oder Unfall mit dem Ende des Arbeitsverhältnisses.
-
-Abwesenheit
-wegen Krankheit und Unfall
-
-§ 57. Wer aus gesundheitlichen Gründen an der Arbeit verhindert ist, hat dies der vorgesetzten Stelle unverzüglich zu melden. Die
-Arbeitgeberin kann die Einreichung eines ärztlichen Zeugnisses verlangen. Spätestens nach drei Arbeitstagen Absenz ist ein ärztliches
-Zeugnis beizubringen.
-
-Pensionskasse
-
-§ 58. Die Mitarbeiterinnen und Mitarbeiter werden nach Massgabe der entsprechenden Reglemente in die Pensionskasse für Angestellte der römisch-katholischen Kirchgemeinden des Kantons Zürich
-aufgenommen.
 
 12
 
@@ -568,6 +566,16 @@ Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
 
+2 Bei befristeten Anstellungsverhältnissen endet die Dauer der
+Lohnfortzahlung bei Arbeitsunfähigkeit infolge Krankheit oder Unfall mit dem Ende des Arbeitsverhältnisses.
+
+§ 57. Wer aus gesundheitlichen Gründen an der Arbeit verhin- Abwesenheit
+dert ist, hat dies der vorgesetzten Stelle unverzüglich zu melden. Die wegen KrankArbeitgeberin kann die Einreichung eines ärztlichen Zeugnisses ver- heit und Unfall
+langen. Spätestens nach drei Arbeitstagen Absenz ist ein ärztliches
+Zeugnis beizubringen.
+§ 58. Die Mitarbeiterinnen und Mitarbeiter werden nach Mass- Pensionskasse
+gabe der entsprechenden Reglemente in die Pensionskasse für Angestellte der römisch-katholischen Kirchgemeinden des Kantons Zürich
+aufgenommen.
 § 59. Im Todesfall wird die volle Besoldung für den laufenden Besoldungsund die zwei folgenden Monate ab dem Todestag an die Hinterlasse- zahlung
 im Todesfall
 nen ausgerichtet. Als Hinterlassene gelten
@@ -588,27 +596,35 @@ Beschwerden
 2 Beschwerden sind bei der bzw. beim nächsthöheren Vorgesetzten
 oder beim zuständigen Behördenmitglied anzubringen.
 3 Zur Schlichtung steht die Personalombudsstelle zur Verfügung.
-§ 62. 1 Die Angestellten sind vor Erlass einer sie belastenden Ver- Anhörungsrecht
-fügung anzuhören.
-2 Von der vorgängigen Anhörung kann abgesehen werden, wenn
-ein sofortiger Entscheid im öffentlichen Interesse notwendig ist. Die
-Anhörung ist so bald wie möglich nachzuholen.
-§ 63. Personalrechtliche Verfügungen sind mit einer Rechtsmittel- Rechtsmittelbelehrung
-belehrung zu versehen.
-§ 64. Streitigkeiten aus privatrechtlichen Arbeitsverhältnissen ent- Privatrechtliche
-Arbeitsscheidet das Zivilgericht.
-verhältnisse
 
-§ 65. Soweit diese Anstellungsordnung nichts Abweichendes Rechtsmittel
-regelt, richtet sich der Weiterzug von personalrechtlichen Entscheidungen durch das Personal nach dem Verwaltungsrechtspflegegesetz2.
-
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 13
 
 182.41
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
+
+Anhörungsrecht
+
+§ 62. 1 Die Angestellten sind vor Erlass einer sie belastenden Verfügung anzuhören.
+2 Von der vorgängigen Anhörung kann abgesehen werden, wenn
+ein sofortiger Entscheid im öffentlichen Interesse notwendig ist. Die
+Anhörung ist so bald wie möglich nachzuholen.
+
+Rechtsmittelbelehrung
+
+§ 63. Personalrechtliche Verfügungen sind mit einer Rechtsmittelbelehrung zu versehen.
+
+Privatrechtliche
+Arbeitsverhältnisse
+
+§ 64. Streitigkeiten aus privatrechtlichen Arbeitsverhältnissen entscheidet das Zivilgericht.
+
+Rechtsmittel
+
+§ 65.8 Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen
+Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz2.
 
 8. Übergangs- und Schlussbestimmungen
 Bei bestehenden Arbeitsverhältnissen
@@ -635,31 +651,43 @@ Neueinreihung von bestimmten Funktionen führen. Die erstmalige
 Überführung dieser Funktionen in die neuen Lohnklassen erfolgt mit
 dem Inkrafttreten des Einreihungsplanes. Die jeweiligen Erfahrungsoder Leistungsstufen werden unter Vorbehalt von Abs. 2 unverändert
 übernommen.
-2 Angestellte, die aufgrund der Lage auf dem Arbeitsmarkt bei der
-Anstellung in die nach den nun aufgehobenen Bestimmungen richtige
-Lohnklasse, nicht aber in die gemäss den Einreihungsrichtlinien empfohlene Lohnstufe eingereiht wurden, können bei unveränderter Lohnhöhe zurückgestuft werden.
-3 Im Jahr der Überführung in die neue Lohnklasse wird kein Stufenanstieg gewährt.
-
-Inkrafttreten
-
-§ 69. Diese Anstellungsordnung ersetzt jene vom 23. Mai 1996.
-Sie tritt am 1. Januar 2008 in Kraft.
-
-1
-
-OS 69, 76.
-LS 175.2.
-3 SR 220.
-4 SR 832.20.
-5 Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft
-seit 1. Januar 2019.
-2
 
 14
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
+
+2 Angestellte, die aufgrund der Lage auf dem Arbeitsmarkt bei der
+Anstellung in die nach den nun aufgehobenen Bestimmungen richtige
+Lohnklasse, nicht aber in die gemäss den Einreihungsrichtlinien empfohlene Lohnstufe eingereiht wurden, können bei unveränderter Lohnhöhe zurückgestuft werden.
+3 Im Jahr der Überführung in die neue Lohnklasse wird kein Stufenanstieg gewährt.
+
+§ 69. Diese Anstellungsordnung ersetzt jene vom 23. Mai 1996. Inkrafttreten
+Sie tritt am 1. Januar 2008 in Kraft.
+
+1
+
+OS 69, 76.
+LS 175.2.
+3 LS 182.22.
+4 SR 220.
+5 SR 832.20.
+6 Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft
+seit 1. Januar 2019.
+7 Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft
+seit 1. September 2019.
+8 Fassung gemäss B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit
+1. September 2019.
+2
+
+1. 10. 19 - 106
+
+15
+
+182.41
+
+Anstellungsordnung der Römisch-katholischen Körperschaft
 
 Anhang
 Beträge des Minimums sowie des 1. und 2. Maximums
@@ -873,6 +901,4 @@ Minimum (AS 1)
 
 213 877
 
-1. 1. 19 - 103
-
-15
+16
