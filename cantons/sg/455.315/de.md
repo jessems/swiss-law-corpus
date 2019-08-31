@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "455.315"
 title: "Verordnung über den Sport-Toto-Fonds"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/83169/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/83171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16836"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Sport-Toto-Fonds
-vom 8. April 2008 (Stand 1. Januar 2019)
+vom 8. April 2008 (Stand 1. September 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -108,7 +108,7 @@ a) hoch riskante Sportarten;
 b) Anlagen, die auf eine vorwiegend kommerzielle Nutzung ausgerichtet sind;
 c) die Ausrüstung für den Sportunterricht an Schulen;
 d)* Veranstaltungen, die Jugend+Sport unterstützt. Vorbehalten sind kantonale
-Kurse;
+Kurse sowie von der Sport-Toto-Kommission bewilligte Projekte und Programme;
 dbis)* Geldleistungen und Löhne;
 e) vorwiegend gesellschaftliche Anlässe;
 f) Investitionen und Auslagen zur Erfüllung öffentlicher Aufgaben.
@@ -264,6 +264,7 @@ Art. 1, Abs. 1, b)
 Art. 3, Abs. 2, cbis)
 Art. 3, Abs. 2, cter)
 Art. 4, Abs. 1, d)
+Art. 4, Abs. 1, d)
 Art. 4, Abs. 1, dbis)
 
 Änderungstyp
@@ -272,6 +273,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -280,6 +282,7 @@ nGS-Fundstelle
 2014-018
 2014-018
 2014-018
+2019-059
 2014-018
 
 Erlassdatum
@@ -288,6 +291,7 @@ Erlassdatum
 05.11.2013
 05.11.2013
 05.11.2013
+03.09.2019
 05.11.2013
 
 Vollzugsbeginn
@@ -296,6 +300,7 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.09.2019
 01.01.2014
 
 Änderungstyp
@@ -305,6 +310,7 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
 
 nGS-Fundstelle
 43–152
@@ -313,6 +319,7 @@ nGS-Fundstelle
 2014-018
 2014-018
 2019-012
+2019-059
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -322,6 +329,7 @@ Erlassdatum
 05.11.2013
 05.11.2013
 16.10.2018
+03.09.2019
 
 6
 
@@ -332,6 +340,7 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2019
+01.09.2019
 
 Bestimmung
 Erlass
@@ -340,3 +349,4 @@ Art. 3, Abs. 2, cter)
 Art. 4, Abs. 1, d)
 Art. 4, Abs. 1, dbis)
 Art. 1, Abs. 1, b)
+Art. 4, Abs. 1, d)
