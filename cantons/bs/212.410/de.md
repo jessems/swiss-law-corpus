@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.410"
 title: "Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.410/versions/3860/show_as_json"
+version: "2019-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.410/versions/4703/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz
 
 (VoKESG)
 
-Vom 16. April 2013 (Stand 1. Juli 2016)
+Vom 16. April 2013 (Stand 1. September 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -71,9 +71,13 @@ beschliesst:
 
 <sup>2</sup> Der Wahlvorschlag wird vom zuständigen Departement vorgelegt
 
-###### § 7 \* Entschädigung der externen Mitglieder der Spruchkammern
+###### § 7 Entschädigung der externen Mitglieder der Spruchkammern
 
-<sup>1</sup> Die Entschädigung der externen Spruchkammermitglieder entspricht der Entschädigung für ordentliche Richterinnen und Richter des Zivilgerichts gemäss Verordnung betreffend Richterentschädigungen vom 6. Februar 1973.
+<sup>1</sup> Die Entschädigung der externen Spruchkammermitglieder entspricht für unselbstständig Erwerbende CHF 210 und für selbstständig Erwerbende CHF 260 pro halbtätige Sitzung. Für das Aktenstudium pro halbtägige Sitzung werden zusätzlich CHF 210 bzw. CHF 260 vergütet. \*
+
+<sup>2</sup> Für ausserordentlich umfangreiche oder komplexe Vorbereitungen kann die Vorsitzende bzw. der Vorsitzende der jeweiligen Spruchkammer ausnahmsweise eine zusätzliche einmalige Entschädigung festsetzen. Für die Bemessung ist der Aufwand massgebend. \*
+
+<sup>3</sup> Für ausserordentlich geringe oder unkomplizierte Vorbereitungen setzt die Vorsitzende bzw. der Vorsitzende der jeweiligen Spruchkammer die Entschädigung für die Vorbereitung fest. \*
 
 ###### § 8 Beauftragte Fachstellen und Subsidiarität
 
@@ -143,9 +147,9 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Entschädigung der Mitglieder der FU-Rekurskommission entspricht der Entschädigung für ordentliche Richterinnen und Richter erstinstanzlicher Gerichte gemäss Verordnung betreffend Richterentschädigungen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die gemäss Art. 450e Abs. 3 ZGB einzuholenden fachärztlichen Gutachten durch ein ärztliches Mitglied der FU-Rekurskommission werden pauschal mit CHF 600 pro Fall entschädigt. Bei ausserordentlich umfangreichen und komplexen Begutachtungen kann die bzw. der Vorsitzende ausnahmsweise eine einmalige Entschädigung festsetzen. Für die Bemessung ist der Aufwand massgebend.
+<sup>3</sup> … \*
 
 # V. Gebühren und Entschädigung
 
@@ -356,7 +360,6 @@ KB 20.04.2013
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.04.2013 | 01.01.2013 | Erlass | Erstfassung | KB 20.04.2013 |
-| 16.09.2014 | 01.01.2014 | § 7 | totalrevidiert | - |
 | 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 1.j., 1.ja. | geändert | - |
 | 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 1.j., 1.jb. | geändert | - |
 | 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 2.i. | geändert | - |
@@ -386,6 +389,11 @@ KB 20.04.2013
 | 28.06.2016 | 01.07.2016 | § 20 | aufgehoben | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 21 | aufgehoben | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 22 Abs. 1 | aufgehoben | KB 02.07.2016 |
+| 27.08.2019 | 01.09.2019 | § 7 Abs. 1 | geändert | KB 31.08.2019 |
+| 27.08.2019 | 01.09.2019 | § 7 Abs. 2 | eingefügt | KB 31.08.2019 |
+| 27.08.2019 | 01.09.2019 | § 7 Abs. 3 | eingefügt | KB 31.08.2019 |
+| 27.08.2019 | 01.09.2019 | § 22 Abs. 2 | aufgehoben | KB 31.08.2019 |
+| 27.08.2019 | 01.09.2019 | § 22 Abs. 3 | aufgehoben | KB 31.08.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -394,7 +402,9 @@ KB 20.04.2013
 | Erlass | 16.04.2013 | 01.01.2013 | Erstfassung | KB 20.04.2013 |
 | § 2 Abs. 1 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
 | § 4 Abs. 3 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
-| § 7 | 16.09.2014 | 01.01.2014 | totalrevidiert | - |
+| § 7 Abs. 1 | 27.08.2019 | 01.09.2019 | geändert | KB 31.08.2019 |
+| § 7 Abs. 2 | 27.08.2019 | 01.09.2019 | eingefügt | KB 31.08.2019 |
+| § 7 Abs. 3 | 27.08.2019 | 01.09.2019 | eingefügt | KB 31.08.2019 |
 | § 9 Abs. 1 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
 | § 17 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
 | § 18 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
@@ -402,6 +412,8 @@ KB 20.04.2013
 | § 20 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
 | § 21 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
 | § 22 Abs. 1 | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
+| § 22 Abs. 2 | 27.08.2019 | 01.09.2019 | aufgehoben | KB 31.08.2019 |
+| § 22 Abs. 3 | 27.08.2019 | 01.09.2019 | aufgehoben | KB 31.08.2019 |
 | § 23 Abs. 1, lit. 1.j., 1.ja. | 16.09.2014 | 01.07.2014 | geändert | - |
 | § 23 Abs. 1, lit. 1.j., 1.jb. | 16.09.2014 | 01.07.2014 | geändert | - |
 | § 23 Abs. 1, lit. 2.a. | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
