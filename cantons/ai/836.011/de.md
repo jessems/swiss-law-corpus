@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "836.011"
 title: "Standeskommissionsbeschluss über die Beiträge an die Aufwendungen für die Ausrichtung der Familienzulagen"
 lang: "de"
-version: "2014-09-16"
-source: "https://ai.clex.ch/api/de/texts_of_law/836.011/versions/1383/show_as_json"
+version: "2019-09-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/836.011/versions/1704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/875"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Beiträge an die Aufwendungen für die Ausrichtung der Familienzulagen
 
-vom 24.08.2010 (Stand 16.09.2014)
+vom 24.08.2010 (Stand 01.09.2019)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -24,6 +24,8 @@ beschliesst:
 ###### Art. 1
 
 <sup>1</sup> Der Beitragssatz der Arbeitgebenden zur Deckung der Aufwendungen für die Ausrichtung der Familienzulagen an die Arbeitnehmenden wird mit 1.7% der AHV-pflichtigen Lohnsumme festgelegt.
+
+<sup>2</sup> Der Beitragssatz der Selbständigerwerbenden zur Deckung der Aufwendungen für die Ausrichtung der Familienzulagen wird mit 1.0% des gemäss Gesetz über die Familienzulagen massgeblichen Einkommens festgelegt. \*
 
 ###### Art. 2
 
@@ -37,6 +39,7 @@ cGS -
 |---|---|---|---|---|
 | 24.08.2010 | 01.01.2011 | Erlass | Erstfassung | - |
 | 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
+| 12.08.2019 | 01.09.2019 | Art. 1 Abs. 2 | eingefügt | 2019-14 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -44,3 +47,4 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 24.08.2010 | 01.01.2011 | Erstfassung | - |
 | Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 1 Abs. 2 | 12.08.2019 | 01.09.2019 | eingefügt | 2019-14 |
