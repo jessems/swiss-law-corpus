@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/52906/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/52908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Studienordnung
 für die Ausbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 13. Juni 2014* (Stand 1. September 2018)
+vom 13. Juni 2014* (Stand 1. September 2019)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011 1,
@@ -348,10 +348,7 @@ c. Diplomzusatz.
 dium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern mitunterzeichnet. Der mit
 der Diplomurkunde verliehene Titel richtet sich nach den Vorschriften des Bundes. Vorbehalten bleibt Artikel 29.
 
-3 Bei Kooperations-Master-Studiengängen werden gemeinsame Diplomurkunden ausge-
-
-stellt.
-
+3 Bei Kooperations-Master-Studiengängen werden gemeinsame Diplomurkunden ausgestellt.
 4 Das Diplomzeugnis enthält die Ergebnisse sämtlicher für das Bachelor- oder das Master-Diplom anrechenbarer Module. Ferner werden mit entsprechender Kennzeichnung
 alle an der Hochschule Luzern bestandenen, aber nicht für das Bachelor- oder MasterDiplom angerechneten Module ausgewiesen.
 5 Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über
@@ -413,8 +410,10 @@ Umfang
 fang von mindestens 90 und maximal 120 Credits.
 
 2 Die Struktur der Studiengänge, die konkret erforderliche Anzahl Credits wie auch die
+
 Möglichkeiten des teilzeitlichen Studiums und Details zur operativen Umsetzung der
 Ausbildung regeln die Departemente in ihren Studienreglementen.
+
 3 Master-Studiengänge, die in Zusammenarbeit mit einer oder mehreren anderen Hochschulen durchgeführt werden (Kooperations-Master-Studiengänge) oder Joint/DualDegree-Programme, werden in separaten Studienreglementen geregelt.
 
 Art. 22
@@ -638,6 +637,7 @@ Unredlichkeiten
 Hilfsmittel werden im Voraus bekannt gegeben.
 
 2 Werden im Rahmen des Zulassungsverfahrens oder anlässlich der Erbringung eines
+
 Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden
 sonstige Unredlichkeiten begangen, wie namentlich unerlaubte Kommunikation mit
 Dritten während eines Leistungsnachweises, nicht selbständige Erarbeitung des Portfolios, der Bachelor-Arbeit oder der Master-Thesis, Plagiarismus oder Erschleichung der
@@ -896,46 +896,55 @@ Anhang 2a 24
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Informatik
-I. Bachelor Informatik
+I. Bachelor Informatik 25
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
-a. eine abgeschlossene einschlägige Berufslehre mit anerkannter Berufsmaturität,
-b. eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität
-und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
-c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
-d. der Abschluss einer Technikerschule im entsprechenden Fachgebiet oder
-e. eine andere gleichwertige, das heisst mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung
-und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern –
-Technik und Architektur
+a. eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter Berufsmaturität,
+b. eine abgeschlossene Berufsausbildung (EFZ) mit anerkannter Berufsmaturität und
+bei nichteinschlägiger Berufslehre eine mindestens einjährige Arbeitswelterfahrung
+im Informatikbereich,
+c. eine gymnasiale Matura und ein einjähriges einschlägiges Praktikum,
+d. eine abgeschlossene Berufsausbildung (EFZ) und ein einschlägiger HF-Diplomabschluss,
+e. eine abgeschlossene Berufsausbildung (EFZ), mehrjährige einschlägige Berufspraxis und erfolgreicher Abschluss des Zulassungsstudiums an der Hochschule Luzern
+– Technik und Architektur
 sowie
-g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+f.
+
+dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+
 Dem Zulassungsstudium gemäss Unterabsatz e ist eine bestandene Aufnahmeprüfung
 für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
-
-II. Bachelor Wirtschaftsinformatik
-Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung
-gelten:
-a. eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer abgeschlossenen kaufmännischen oder technischen Grundausbildung,
+In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung
+gemäss den Unterabsätzen a–e abgesehen und eine Zulassung «sur dossier» erteilt werden.
 
 Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
+Fassung gemäss Änderung vom 30. August 2019, in Kraft seit dem 1. September 2019
+(G 2019-037).
 
 24
+
+25
 
 22
 
 Nr. 521
 
-b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische oder technische Grundausbildung und mindestens ein Jahr Arbeitserfahrung in
-einem der Studienrichtung verwandten Beruf,
-c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in
-einem der Studienrichtung verwandten Beruf,
-d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
+II. Bachelor Wirtschaftsinformatik 26
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
+a. eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter Berufsmaturität,
+b. eine abgeschlossene Berufsausbildung (EFZ) mit anerkannter Berufsmaturität und
+mindestens ein Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
+c. eine gymnasiale Matura und ein einjähriges einschlägiges Praktikum,
+d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
 e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule oder einer
-anerkannten höheren Fachprüfung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf oder
-f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein
-Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf
+anerkannten höheren Fachprüfung; die Hochschule Luzern – Informatik klärt im
+Einzelfall ab, ob zusätzliche Kompetenzen vorgängig noch erworben werden müssen; bei nicht einschlägiger Berufslehre eine mindestens einjährige Arbeitswelterfahrung in einem dem Studiengang verwandten Beruf,
+f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr
+Arbeitserfahrung in einem dem Studiengang verwandten Beruf
 sowie
 g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung
+gemäss den Unterabsätzen a–f abgesehen und eine Zulassung «sur dossier» erteilt werden.
 
 III. Bachelor Digital Ideation
 1 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung
@@ -949,20 +958,79 @@ Digital Ideation, Schwerpunkt Informatik, gelten die Voraussetzungen für die Zu
 3 Ergänzend zu den Voraussetzungen gemäss den Absätzen 1 bzw. 2 wird in jedem Fall
 
 das Bestehen einer gestalterischen Eignungsabklärung an der Hochschule Luzern – Informatik vorausgesetzt.
+
+Fassung gemäss Änderung vom 30. August 2019, in Kraft seit dem 1. September 2019
+(G 2019-037).
+
+26
+
+Nr. 521
+
+23
+
 4 Die Aufnahme in die Bachelor-Ausbildung Digital Ideation wird bei Erfüllung der
 
 formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden
 Studienplätze beschränkt.
 
+IV. Bachelor Information and Cyber Security 27
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
+a. eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter Berufsmaturität,
+b. eine abgeschlossene Berufsausbildung (EFZ) mit anerkannter Berufsmaturität und
+bei nichteinschlägiger Berufslehre eine mindestens einjährige Arbeitswelterfahrung
+in einem dem Studiengang verwandten Beruf,
+c. eine gymnasiale Matura und ein einjähriges einschlägiges Praktikum,
+d. eine abgeschlossene Berufsausbildung (EFZ) und ein einschlägiger HF-Diplomabschluss,
+e. eine abgeschlossene Berufsausbildung (EFZ), mehrjährige einschlägige Berufspraxis und ein erfolgreicher Abschluss des Zulassungsstudiums an der Hochschule Luzern – Technik und Architektur,
+f. eine gymnasiale Matura oder eine nicht einschlägige Berufsmaturität und die Cyber
+Ausbildung der Schweizer Armee
+sowie
+g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+Dem Zulassungsstudium gemäss Unterabsatz e ist eine bestandene Aufnahmeprüfung
+für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
+In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung
+gemäss den Unterabsätzen a–f abgesehen und eine Zulassung «sur dossier» erteilt werden.
+
+27
+
+Eingefügt durch Änderung vom 30. August 2019, in Kraft seit dem 1. September 2019 (G 2019-037).
+
+24
+
 Nr. 521
 
-23
+V. Bachelor International IT Management 28
+Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
+a. eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter Berufsmaturität,
+b. eine abgeschlossene Berufsausbildung (EFZ) mit anerkannter Berufsmaturität und
+mindestens ein Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
+c. eine gymnasiale Matura und ein einjähriges einschlägiges Praktikum,
+d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
+e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule,
+f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr
+Arbeitserfahrung in einem dem Studiengang verwandten Beruf,
+g. ein anerkannter, den Unterabsätzen a–f entsprechender ausländischer Studienberechtigungsausweis und mindestens ein Jahr Arbeitserfahrung in einem dem Studiengang verwandten Beruf
+sowie
+h. ein international anerkanntes Sprachdiplom in englischer Sprache auf mindestens
+Niveau B2 gemäss dem «Common European Framework of Reference for
+Languages» (CEFR).
+Bei ausländischen Studierenden kann zusätzlich ein persönliches Interview zur Eignungsabklärung durchgeführt werden.
+In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung
+gemäss den Unterabsätzen a–g abgesehen und eine Zulassung «sur dossier» erteilt werden.
+
+28
+
+Eingefügt durch Änderung vom 30. August 2019, in Kraft seit dem 1. September 2019 (G 2019-037).
+
+Nr. 521
+
+25
 Anhang 3
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Soziale Arbeit
-I. Zulassungsvoraussetzungen 25
+I. Zulassungsvoraussetzungen 29
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a. eine anerkannte Berufsmaturität,
 b. eine anerkannte gymnasiale Maturität,
@@ -984,11 +1052,11 @@ II. Arbeitspraxis
 Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld soziale Arbeit oder Diplom einer höheren Fachschule im Bereich soziale Arbeit) muss in jedem Fall der Nachweis einer
 mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden.
 
-25
+29
 
 Fassung gemäss Änderung vom 31. August 2017, in Kraft seit dem 1. Oktober 2017 (G 2017 353).
 
-24
+26
 
 Nr. 521
 
@@ -997,15 +1065,15 @@ Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gr
 
 Nr. 521
 
-25
+27
 Anhang 4
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Design und Kunst
-I. Bachelor Bildende Kunst, Bachelor Film 26
+I. Bachelor Bildende Kunst, Bachelor Film 30
 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Bildende
-Kunst sowie den Studiengang Film gelten: 27
+Kunst sowie den Studiengang Film gelten: 31
 a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
 b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit
 Berufsmaturität,
@@ -1014,7 +1082,7 @@ d. der Nachweis einer anderen anerkannten gleichwertigen allgemeinbildenden Ausb
 sowie in jedem Fall
 e. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-Ia. Bachelor Vermittlung von Kunst und Design 28
+Ia. Bachelor Vermittlung von Kunst und Design 32
 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Vermittlung von Kunst und Design gelten:
 a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
 b. ein Primarlehrdiplom oder
@@ -1026,14 +1094,14 @@ Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 
 (G 2016 239).
 Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
-28
+32
 Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
-26
+30
 
-27
+31
 
-26
+28
 
 Nr. 521
 
@@ -1076,19 +1144,19 @@ Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Ve
 
 Nr. 521
 
-27
+29
 
 V. Bachelor «sur dossier»
 Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine
 ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber
-oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat. 29
+oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat. 33
 
 Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
 
-29
+33
 
-28
+30
 
 Nr. 521
 Anhang 5
