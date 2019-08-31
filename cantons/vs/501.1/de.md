@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "501.1"
 title: "Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/501.1/versions/1875/show_as_json"
+version: "2019-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/501.1/versions/2549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18656"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Bevölkerungsschutz und die Bewältigung von besonderen und 
 
 (GBBAL)
 
-vom 15.02.2013 (Stand 01.01.2014)
+vom 15.02.2013 (Stand 01.09.2019)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -188,7 +188,10 @@ verordnet:[^1]
 
 <sup>2</sup> In der Ausführung seiner Koordinationsaufgaben verfügt das Departement über ein permanentes Verwaltungsorgan, das im KFO integriert ist und den Auftrag hat zu koordinieren, zu analysieren sowie die Verfahren zur Bewältigung von besonderen und ausserordentlichen Lagen, wie sie im vorliegenden Gesetz definiert sind, auszuarbeiten und zu aktualisieren.
 
-<sup>3</sup> Der Staatsrat sorgt dafür, dass die Führungsorgane und die Einsatzkräfte über ein Kommunikationsnetz verfügen, das mit jenen der verschiedenen Partner des Kantons und des Bundes kompatibel ist.
+<sup>3</sup> Der Staatsrat: \*
+
+- a) \* sorgt dafür, dass die Führungsorgane und die Einsatzkräfte über ein Kommunikationsnetz verfügen, das mit jenen der verschiedenen Partner des Kantons und des Bundes kompatibel ist;
+- b) \* legt die Aufteilung der Betriebskosten dieses Kommunikationsnetzes zwischen den kantonalen und kommunalen Partnern in einer Verordnung fest.
 
 ## 2.3 Warnung und Alarmierung der Bevölkerung
 
@@ -521,6 +524,12 @@ verordnet:[^1]
 
 <sup>2</sup> Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
 
+# T1 Übergangsbestimmung der Änderung vom 15.03.2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Den Gemeinden werden die Betriebskosten erstmals nach Inkrafttreten dieser Gesetzesänderung in Rechnung gestellt, basierend auf den Betriebskosten des Vorjahres.
+
 CSW BO/Abl. 9/2013, 52/2013
 
 # Änderungstabelle - Nach Beschluss
@@ -528,11 +537,21 @@ CSW BO/Abl. 9/2013, 52/2013
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 15.02.2013 | 01.01.2014 | Erlass | Erstfassung | BO/Abl. 9/2013, 52/2013 |
+| 15.03.2019 | 01.09.2019 | Art. 13 Abs. 3 | geändert | RO/AGS 2019-067, 2019-068 |
+| 15.03.2019 | 01.09.2019 | Art. 13 Abs. 3, a) | eingefügt | RO/AGS 2019-067, 2019-068 |
+| 15.03.2019 | 01.09.2019 | Art. 13 Abs. 3, b) | eingefügt | RO/AGS 2019-067, 2019-068 |
+| 15.03.2019 | 01.09.2019 | Titel T1 | eingefügt | RO/AGS 2019-067, 2019-068 |
+| 15.03.2019 | 01.09.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-067, 2019-068 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.02.2013 | 01.01.2014 | Erstfassung | BO/Abl. 9/2013, 52/2013 |
+| Art. 13 Abs. 3 | 15.03.2019 | 01.09.2019 | geändert | RO/AGS 2019-067, 2019-068 |
+| Art. 13 Abs. 3, a) | 15.03.2019 | 01.09.2019 | eingefügt | RO/AGS 2019-067, 2019-068 |
+| Art. 13 Abs. 3, b) | 15.03.2019 | 01.09.2019 | eingefügt | RO/AGS 2019-067, 2019-068 |
+| Titel T1 | 15.03.2019 | 01.09.2019 | eingefügt | RO/AGS 2019-067, 2019-068 |
+| Art. T1-1 | 15.03.2019 | 01.09.2019 | eingefügt | RO/AGS 2019-067, 2019-068 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
