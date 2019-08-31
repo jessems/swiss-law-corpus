@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.315"
 title: "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/102800/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/102803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19880"
 format: "pdf"
 ---
@@ -14,11 +14,12 @@ Kanton Zug
 212.315
 
 Ausführungsbestimmungen der Zentralschweizer BVGund Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge
-Vom 16. September 2005 (Stand 1. Juli 2013)
+Vom 16. September 2005 (Stand 1. September 2019)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht
 (ZBSA),
-gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge1) (BVG) sowie Art. 6 Bst. k des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom 19. April 20042),
+gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge1) (BVG) sowie Art. 6 Bst. k des Konkordats über die
+Zentralschweizer BVG- und Stiftungsaufsicht vom 19. April 20042),
 beschliesst:
 
 1. Geltungsbereich, Aufsichtsbehörde
@@ -30,29 +31,28 @@ beruflichen Vorsorge dienen, mit Sitz in einem der Konkordatskantone: *
 a) Vorsorgeeinrichtungen des privaten und des öffentlichen Rechts, die
 an der Durchführung der obligatorischen Versicherung gemäss dem
 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG; SR 831.403)) teilnehmen (Art. 48 ff. BVG);
-b) * Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89a Abs. 6 ZGB);
+b) * Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89a Abs. 6 und 7
+ZGB);
 c) * Freizügigkeitsstiftungen (Art. 10 Abs. 3 FZV; SR 831.4254));
-d) * Säule-3a-Stiftungen (Art. 1 Abs. 1 lit. b und Abs. 3 BVV 3; SR
-831.461.35)).
+
 1)
 2)
 3)
 4)
-5)
 
 SR 831.40
 BGS 212.31
 SR 831.40
 SR 831.425
-SR 831.461.3
 
 GS 28, 511
 
 1
 
 212.315
+d) * Säule-3a-Stiftungen (Art. 1 Abs. 1 lit. b und Abs. 3 BVV 3; SR
+831.461.35)).
 2
-
 Die Ausführungsbestimmungen sind nicht anwendbar auf Stiftungen, die
 unter Aufsicht des Bundes stehen (Art. 64a Abs. 2 BVG). *
 § 2
@@ -68,7 +68,7 @@ Aufgaben im Allgemeinen
 1
 Der Aufsichtsbehörde obliegen die ihr durch Bundesrecht übertragenen
 Aufgaben. Sie führt für die Konkordatskantone die kantonalen Register für
-berufliche Vorsorge.
+die berufliche Vorsorge. *
 2
 Beim Vollzug der Gesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge ist sie für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz zugewiesen werden.
 3
@@ -82,7 +82,11 @@ der beruflichen Vorsorge dienen, und nimmt davon mittels Verfügung
 Kenntnis. Im Rahmen ihrer Kontrolle und der gesetzlichen Arbeitsteilung
 nimmt sie auch Einsicht in die Berichte der Revisionsstellen und der Experten für berufliche Vorsorge sowie in die Protokolle der Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen. Sie ist befugt, weitere sachdienliche Unterlagen einzuverlangen. *
 
+5)
+
 2
+
+SR 831.461.3
 
 212.315
 § 5
@@ -90,7 +94,8 @@ Aufsichtsmittel
 1
 Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderlichen Massnahmen. Zu diesem Zweck stehen ihr insbesondere folgende
 Aufsichtsmittel zur Verfügung:
-a) * Die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen sowie an die Revisionsstellen und die Experten für berufliche Vorsorge;
+a) * Die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der
+beruflichen Vorsorge dienen sowie an die Revisionsstellen und die Experten für berufliche Vorsorge;
 b) die Ermahnung, die Verwarnung und die Abberufung von Organen;
 c) * die Einsetzung einer amtlichen Verwaltung;
 d) * die Einsetzung einer ausserordentlichen Revisionsstelle;
@@ -112,12 +117,13 @@ Die Änderungen werden auf Veranlassung der Aufsichtsbehörde im Handelsregister
 § 7
 Reglementsprüfung
 1
-Gestützt auf Art. 62 Abs. 1 Bst. a BVG und Art. 89a Abs. 6 Ziff. 12 ZGB
-prüft die Aufsichtsbehörde im Sinne einer generell-abstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen und
-nimmt davon Kenntnis. Sie kann die Korrektur oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen. *
+Gestützt auf Art. 62 Abs. 1 lit. a BVG und Art. 89a Abs. 6 Ziff. 12 und
+Abs. 7 Ziff. 7 ZGB prüft die Aufsichtsbehörde im Sinne einer generellabstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur oder
+Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen. *
 2
-Gemäss Art. 53b Abs. 2 BVG prüft die Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung und genehmigt diese durch Verfügung.
-Ihr Entscheid hat konstitutive Wirkung.
+Gemäss Art. 53b Abs. 2 BVG und Art. 89a Abs. 6 Ziff. 9 ZGB prüft die
+Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung und
+genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung. *
 
 3
 
@@ -146,9 +152,9 @@ Entscheide der Aufsichtsbehörde
 1
 Die Aufsichtsbehörde verfügt von Gesetzes wegen insbesondere:
 a) * die Aufsichtsübernahme und die Entlassung von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, aus der Aufsicht;
-b) die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen
-Register für berufliche Vorsorge;
-c) * die Änderung im und Streichung aus dem jeweiligen kantonalen Register für berufliche Vorsorge;
+b) * die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen
+Register für die berufliche Vorsorge;
+c) * die Änderung im und Streichung aus dem jeweiligen kantonalen Register für die berufliche Vorsorge;
 d) * die Genehmigung des Schlussberichtes von im jeweiligen kantonalen
 Register zu streichenden Vorsorgeeinrichtungen;
 e) die Änderung von Stiftungsurkunden;
@@ -165,7 +171,8 @@ behördliche Massnahmen zur Behebung von Mängeln.
 2
 Die Aufsichtsbehörde beurteilt ausserdem als Beschwerdeinstanz:
 a) Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen (Normenkontrolle);
-b) Streitigkeiten betreffend das Recht der versicherten Person auf Informationen.
+b) * Streitigkeiten betreffend das Recht der versicherten Person auf Informationen;
+c) * die Voraussetzungen, das Verfahren und den Verteilungsplan bei Teilund Gesamtliquidationen.
 
 3. Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen,
 die nach ihrem Zweck der beruflichen Vorsorge dienen *
@@ -180,8 +187,7 @@ Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck
 der beruflichen Vorsorge dienen, haben der Aufsichtsbehörde alljährlich
 ohne Verzug, jedoch spätestens sechs Monate nach Abschluss des Geschäftsjahres, die vollständigen Berichterstattungsunterlagen einzureichen. *
 2
-Die Aufsichtsbehörde legt die Anforderungen an die Berichterstattung in
-Richtlinien fest.
+…*
 § 13
 Reglemente
 1
@@ -201,7 +207,7 @@ Entscheide der Aufsichtsbehörde
 1
 Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim
 Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG und
-Art. 89a Abs. 6 Ziff. 19 ZGB). *
+Art. 89a Abs. 6 Ziff. 19 und Abs. 7 Ziff. 8 ZGB). *
 § 15
 Streitigkeiten und Verantwortlichkeitsansprüche
 1
@@ -220,7 +226,7 @@ b) Gebühren für Verfügungen und Dienstleistungen.
 Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die
 Gebühren für Verfügungen und Dienstleistungen werden nach effektivem
 Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen,
-die nach ihrem Zweck der beruflichen Vorsorge dienen, in Rechnung gestellt. *
+die nach ihrem Zweck der beruflichen Vorsorge dienen, oder den Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. *
 § 17
 Jährliche Aufsichtsgebühr
 1
@@ -232,6 +238,14 @@ Gebühr auf maximal den doppelten Betrag erhöht werden.
 6
 
 212.315
+§ 17a *
+
+Weiterbelastung der von der Oberaufsicht erhobenen
+Aufsichtsabgabe
+1
+Die Aufsichtsbehörde belastet die Kosten, die ihr nach den bundesrechtlichen Bestimmungen über die Oberaufsicht als jährliche Aufsichtsabgabe in
+Rechnung gestellt werden (Art. 64c BVG), den Vorsorgeeinrichtungen weiter.
+
 6. Schlussbestimmungen
 § 18
 Inkrafttreten
@@ -272,6 +286,15 @@ Beschluss
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
+03.06.2019
 
 8
 
@@ -303,6 +326,15 @@ Inkrafttreten
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
 
 Element
 Erlass
@@ -332,6 +364,15 @@ Titel 3.
 § 13 Abs. 1
 § 14 Abs. 1
 § 16 Abs. 3
+§ 1 Abs. 1, b)
+§ 3 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 10 Abs. 2, b)
+§ 10 Abs. 2, c)
+§ 12 Abs. 2
 
 Änderung
 Erstfassung
@@ -361,6 +402,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 28, 511
@@ -390,6 +440,43 @@ GS 2013/072
 GS 2013/072
 GS 2013/072
 GS 2013/072
+GS 2019/050
+GS 2019/050
+GS 2019/050
+GS 2019/050
+GS 2019/050
+GS 2019/050
+GS 2019/050
+GS 2019/050
+GS 2019/050
+
+212.315
+Beschluss
+03.06.2019
+03.06.2019
+03.06.2019
+
+Inkrafttreten
+01.09.2019
+01.09.2019
+01.09.2019
+
+Element
+§ 14 Abs. 1
+§ 16 Abs. 3
+§ 17a
+
+Änderung
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2019/050
+GS 2019/050
+GS 2019/050
+
+9
 
 212.315
 
@@ -398,10 +485,12 @@ Element
 Erlass
 § 1 Abs. 1
 § 1 Abs. 1, b)
+§ 1 Abs. 1, b)
 § 1 Abs. 1, c)
 § 1 Abs. 1, d)
 § 1 Abs. 2
 § 2 Abs. 1
+§ 3 Abs. 1
 § 4 Abs. 1
 § 5 Abs. 1, a)
 § 5 Abs. 1, c)
@@ -409,24 +498,39 @@ Erlass
 § 5 Abs. 1, i)
 § 6 Abs. 1
 § 7 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
 §8
 § 8 Abs. 1
 § 9 Abs. 1
 § 10 Abs. 1, a)
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
 § 10 Abs. 1, c)
 § 10 Abs. 1, d)
 § 10 Abs. 1, f)
+§ 10 Abs. 2, b)
+§ 10 Abs. 2, c)
 Titel 3.
 § 11 Abs. 1
 § 12 Abs. 1
+§ 12 Abs. 2
 § 13 Abs. 1
 § 14 Abs. 1
-§ 16 Abs. 3
+§ 14 Abs. 1
+
+10
 
 Beschluss
 16.09.2005
 17.05.2013
 17.05.2013
+03.06.2019
+17.05.2013
+17.05.2013
+17.05.2013
+17.05.2013
+03.06.2019
 17.05.2013
 17.05.2013
 17.05.2013
@@ -434,28 +538,37 @@ Beschluss
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
+03.06.2019
 17.05.2013
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
+17.05.2013
+03.06.2019
+17.05.2013
+17.05.2013
+03.06.2019
+03.06.2019
 17.05.2013
 17.05.2013
 17.05.2013
+03.06.2019
 17.05.2013
 17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
-17.05.2013
+03.06.2019
 
 Inkrafttreten
 01.01.2006
 01.07.2013
 01.07.2013
+01.09.2019
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.09.2019
 01.07.2013
 01.07.2013
 01.07.2013
@@ -463,30 +576,37 @@ Inkrafttreten
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
+01.09.2019
 01.07.2013
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
+01.07.2013
+01.09.2019
+01.07.2013
+01.07.2013
+01.09.2019
+01.09.2019
 01.07.2013
 01.07.2013
 01.07.2013
+01.09.2019
 01.07.2013
 01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
+01.09.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -506,6 +626,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -514,6 +639,12 @@ GS Fundstelle
 GS 28, 511
 GS 2013/072
 GS 2013/072
+GS 2019/050
+GS 2013/072
+GS 2013/072
+GS 2013/072
+GS 2013/072
+GS 2019/050
 GS 2013/072
 GS 2013/072
 GS 2013/072
@@ -521,22 +652,51 @@ GS 2013/072
 GS 2013/072
 GS 2013/072
 GS 2013/072
+GS 2019/050
+GS 2019/050
 GS 2013/072
 GS 2013/072
 GS 2013/072
 GS 2013/072
+GS 2019/050
+GS 2013/072
+GS 2019/050
+GS 2013/072
+GS 2013/072
+GS 2019/050
+GS 2019/050
 GS 2013/072
 GS 2013/072
 GS 2013/072
+GS 2019/050
 GS 2013/072
 GS 2013/072
-GS 2013/072
-GS 2013/072
-GS 2013/072
-GS 2013/072
-GS 2013/072
-GS 2013/072
-GS 2013/072
-GS 2013/072
+GS 2019/050
 
-9
+212.315
+Element
+§ 16 Abs. 3
+§ 16 Abs. 3
+§ 17a
+
+Beschluss
+17.05.2013
+03.06.2019
+03.06.2019
+
+Inkrafttreten
+01.07.2013
+01.09.2019
+01.09.2019
+
+Änderung
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2013/072
+GS 2019/050
+GS 2019/050
+
+11
