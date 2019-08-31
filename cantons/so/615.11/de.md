@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/77071/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/77072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif (GT)
-Vom 8. März 2016 (Stand 1. Januar 2018)
+Vom 8. März 2016 (Stand 1. September 2019)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons
@@ -720,116 +720,102 @@ Entzug der Selbstverwaltung
 …
 
 § 40
-Bewilligung zur Berufsausübung
-Die Gebühren für die Erteilung, die Verweigerung oder den Entzug der
-Bewilligung zur Berufsausübung betragen für
-500
-a)
-Medizinalpersonen (§ 22 GHG1))
-b)
-Psychotherapeuten und Psychotherapeutinnen,
-Heilpraktiker und Heilpraktikerinnen (§§ 26 und
-27 GHG2))
-500
-c)
-Andere Berufe der Gesundheitspflege (§ 28
-GHG3), §§ 27-66 VVGHG4))
-300
-d)
-Assistenten und Assistentinnen, Stellvertreter
-200
-und Stellvertreterinnen (§ 16 GHG5))
 
+Berufsausübungsbewilligungen und weitere Bewilligungen im
+Zusammenhang mit der Berufsausübung*
 1
-
+Die
+Gebühren
+für
+die
+Erteilung
+oder die
+Verweigerung
+der Berufsausübungsbewilligung sowie weiterer Bewilligungen im Zusammenhang mit der Berufsausübung betragen für*
+a)*
+in eigener fachlicher Verantwortung ausgeübte
+Tätigkeiten
+300-500
+b)*
+…
+c)*
+…
+d)*
+Stellvertreter und Stellvertreterinnen
+100-200
+2
+Die Gebühren für die Prüfung und die Bescheinigung, dass ein Inhaber
+oder eine Inhaberin einer Berufsausübungsbewilligung nach Vollendung
+des 75. Altersjahres in physischer und psychischer Hinsicht eine einwandfreie
+Berufsausübung
+zu
+gewährleisten
+vermag, betragen
+50200 Franken. *
 § 41
-Betriebsbewilligungen und andere Bewilligungen
+
+Betriebsbewilligungen, andere Bewilligungen sowie weitere
+Dienstleistungen*
 1
-Die Gebühren für die Erteilung, die Verweigerung oder den Entzug der
-Betriebsbewilligungen betragen für
-a)
-Öffentliche Apotheken und Drogerien [§§ 16
-und 23 des Gesetzes über die Einführung des
-Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 10. September
+Die Gebühren für die Erteilung oder die Verweigerung der Betriebsbewilligungen betragen für*
+a)*
+öffentliche Apotheken und Drogerien
 100-1'000
-20036)]
-b)
-Private Apotheken (§ 19 des Heilmittelgesetzes7))
+b)*
+ärztliche, zahnärztliche und tierärztliche Privatapotheken
 1.
 neue Bewilligungen
 100-500
 2.
 bisherige Bewilligungsinhaber und Bewilligungsinhaberinnen
 50
-c)
-Spitalapotheken (§ 22 des Heilmittelgesetzes8))
+c)*
+Spital- und Heimapotheken
 100-2'000
-d)
-Versandhandel (§ 24 des Heilmittelgesetzes9))
-100-2'000
-e)
-Übrige Abgabestellen (§§ 13 und 15 des Heilmittelgesetzes10))
+cbis)* andere Detailhandelsgeschäfte und Abgabestellen
 100-500
-f)
-Lagerung von Blut und Blutprodukten (§ 26 des
-Heilmittelgesetzes11))
+d)*
+den Versandhandel
+100-2'000
+e)*
+…
+f)*
+die Lagerung von Blut und Blutprodukten
 100-1'000
-g)
-Private Spitäler (§ 48 GHG12))
+g)*
+Spitäler
 2'000-10'000
-h)
-Private Laboratorien, medizinische Institute und
-Ausbildungsstätten für Gesundheitsberufe (§ 57
-GHG13))
+h)*
+…
+i)*
+alle übrigen Einrichtungen des Gesundheitswesens
 500-5'000
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-
-SR 811.1.
-SR 811.1.
-SR 811.1.
-BGS 811.12.
-SR 811.1.
-BGS 813.111.
-BGS 813.111.
-BGS 813.111.
-BGS 813.111.
-BGS 813.111.
-BGS 813.111.
-BGS 811.11.
-BGS 811.11.
+2
+Die Gebühren für die Erteilung oder die Verweigerung anderer Bewilligungen betragen für*
+a)*
+die Herstellung von Arzneimitteln
+400-2'000
+abis)* die Abgabe von Arzneimitteln an Messen und
+Ausstellungen
+50-200
+ater)* den Bezug, die Lagerung und die Verwendung
+von Betäubungsmitteln durch Spitäler und Institute, welche der wissenschaftlichen Forschung
+dienen
+100-300
 
 11
 
 615.11
-i)
-
-Andere Einrichtungen der Gesundheitspflege
-(Geburtshäuser, Krankentransportdienste, Ergotherapie-Institutionen etc.; § 57 GHG1))
-500-5'000
-2
-Die Gebühren für die Erteilung beziehungsweise die Verweigerung oder
-den Entzug anderer Bewilligungen betragen für
-a)
-die Herstellung von Arzneimitteln (§ 25 EGHMG2))
-400-2'000
 b)
+
 die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenversicherung
 100-1'000
 c)
 das Betreiben eines Fumoirs
 50-250
+3
+Die Gebühren für Vorkehrungen im Zusammenhang mit dem Umgang
+mit Patientendokumentationen bei Berufsaufgabe oder im Todesfall betragen 50-500 Franken.*
 § 42*
 
 …
@@ -841,20 +827,17 @@ Die Gebühren betragen für Kontrollen in Praxen und Betrieben (mit Berichtersta
 1
 
 § 44
-Disziplinarmassnahmen
-Die Gebühren für Disziplinarmassnahmen gegen Inhaber und Inhaberinnen nach § 14bis des Gesundheitsgesetzes vom 27. Januar 19993) und Artikel
-43 des Medizinalberufegesetzes vom 23. Juni 2006 4) betragen 200-5'000
-Franken.
+Disziplinarmassnahmen und Entzug von Bewilligungen*
+Die Gebühren für Disziplinarmassnahmen und für den Entzug von Berufsausübungs- und Betriebsbewilligungen sowie von anderen Bewilligungen betragen 200-5'000 Franken.*
 
 1
 
 2.2.9. Hochbau
 § 45
 Subventionierter Wohnungsbau
+1
 Die Gebühren für die Genehmigung oder Änderung von Mietzinsen im
 subventionierten Wohnungsbau betragen 15 Franken.
-1
-
 2.2.10. Landwirtschaft
 § 46
 Boden- und Pachtrecht
@@ -871,39 +854,30 @@ die Bewilligung einer kürzeren Pachtdauer für
 landwirtschaftliche Liegenschaften
 b)
 die Bewilligung der Fortsetzung der Pacht
-
-1)
-2)
-3)
-4)
-
-12
-
-BGS 811.11.
-BGS 813.111.
-BGS 811.11.
-SR 811.11.
-
-50-300
-50-300
-
-615.11
 c)
-
 die Bewilligung der parzellenweisen Verpachtung
+d)
 die Genehmigung des Pachtzinses für ein landwirtschaftliches Gewerbe
+e)
 einen Einspracheentscheid nach Artikel 43 und
 44 des Bundesgesetzes über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 19851)
 
-d)
-e)
+1)
 
+12
+
+SR 221.213.2.
+
+50-300
+50-300
 50-300
 50-600
 100-2'000
 
+615.11
 § 48
 Bewilligung der Zerstückelung von Grundstücken
+1
 Die Gebühren für die Bewilligung der Zerstückelung von Grundstücken
 betragen
 a)
@@ -912,9 +886,6 @@ ohne Subventionsrückerstattung
 b)
 mit Subventionsrückerstattung
 150-400
-
-1
-
 § 49
 Produktionslenkung und Einkommenssicherung
 1
@@ -926,7 +897,7 @@ Bewilligung zur Löschung von Anmerkungen
 Die Gebühren für die Bewilligung zur Löschung von Anmerkungen nach
 den §§ 19 bis 21 der Verordnung über die Bodenverbesserungen in der
 Landwirtschaft (Bodenverbesserungsverordnung, BoVO) vom 24. August
-20042) betragen 100-250 Franken.
+20041) betragen 100-250 Franken.
 § 51
 Gebühren der Gemeinden für Viehmärkte (Höchstansätze)
 1
@@ -971,22 +942,19 @@ Adressauskunft
 g)
 Vermittlung von Dolmetschern
 50
-
-1)
-2)
-
-SR 221.213.2.
-BGS 923.12.
-
-13
-
-615.11
 2
 Für Verrichtungen in dringenden Fällen oder ausserhalb der Büroöffnungszeiten wird ein Zuschlag von 50 Prozent zur ordentlichen Gebühr
 erhoben.
 3
 Für Annullationen und Ersatzgesuche für Tänzer, Künstler sowie für Musiker wird ein Zuschlag von 50 Franken erhoben.
 
+1)
+
+BGS 923.12.
+
+13
+
+615.11
 2.2.12. Öffentliche Sicherheit
 § 53
 Motorsportliche Veranstaltungen
@@ -1046,6 +1014,18 @@ a)
 eine einmalige Bearbeitungs- und Aufschaltgebühr (eingeschlossen ist die Ausarbeitung eines
 Alarmdispositivs)
 500-1'000
+b)
+Nutzungsgebühr, pro Jahr
+300
+c)
+Änderung des Alarmdispositivs wegen Umzug
+oder Umbau
+300-1'000
+2
+Für das Ausrücken bei Fehlalarm (auch bei Anlagen, die nicht bei der Polizei aufgeschaltet sind) betragen die Gebühren
+a)
+für 2. und 3. Fehlalarm pro Kalenderjahr
+150
 
 1
 
@@ -1058,19 +1038,6 @@ BGS 512.251.
 BGS 511.11.
 
 615.11
-b)
-c)
-
-Nutzungsgebühr, pro Jahr
-300
-Änderung des Alarmdispositivs wegen Umzug
-oder Umbau
-300-1'000
-2
-Für das Ausrücken bei Fehlalarm (auch bei Anlagen, die nicht bei der Polizei aufgeschaltet sind) betragen die Gebühren
-a)
-für 2. und 3. Fehlalarm pro Kalenderjahr
-150
 b)
 ab 4. Fehlalarm pro Kalenderjahr
 250
@@ -1145,15 +1112,15 @@ Verfügungen
 1
 Die Gebühren für die Zustellung von Verwaltungsverfügungen betragen
 100 Franken.
-15
-
-615.11
 § 65
 Motorfahrrad
 Die Gebühren für die technische Kontrolle eines Motorfahrrades betragen 120 Franken.
 
 1
 
+15
+
+615.11
 § 66
 Einsatz staatlicher Motorfahrzeuge
 Die Gebühren für die Verwendung von staatlichen StrassenMotorfahrzeugen betragen je nach eingesetztem Fahrzeug pro Einsatz 20150 Franken.
@@ -1322,6 +1289,10 @@ Beglaubigungen
 Die Gebühren für die Beglaubigung oder das Einholen einer auswärtigen
 Beglaubigung betragen 50 Franken.
 1
+
+§ 86bis* Leichenpässe
+1
+Die Gebühr für die Ausstellung eines Leichenpasses beträgt 30 Franken.
 
 1)
 2)
@@ -3190,7 +3161,6 @@ welcher für eine sorgfältige und pflichtgemässe Vertretung erforderlich ist.
 Er gibt den Parteien vor dem Entscheid Gelegenheit zur Einreichung einer
 Honorarnote. Wird keine detaillierte Honorarnote eingereicht, schätzt er
 den Aufwand nach pflichtgemässem Ermessen.
-
 1
 
 1)
@@ -3226,6 +3196,7 @@ Konkurs
 1
 Die Spruchgebühr bei böswilliger oder mutwilliger Beschwerdeführung
 beträgt 100–3'000 Franken.
+
 KRB Nr. RG 0025b/2016 vom 8. März 2016.
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 8. Juli 2016 unbenutzt abgelaufen.
@@ -3292,6 +3263,7 @@ Inkrafttreten
 20.12.2017
 20.12.2017
 20.12.2017
+19.12.2018
 
 01.01.2018
 01.01.2018
@@ -3312,6 +3284,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.09.2019
 
 Element
 § 123 Abs. 1
@@ -3351,6 +3324,40 @@ Titel 3.4.
 Titel 2.2.16.bis
 § 99bis
 § 99ter
+§ 40
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+§ 40 Abs. 1
+§ 40 Abs. 1, a)
+§ 40 Abs. 1, b)
+§ 40 Abs. 1, c)
+§ 40 Abs. 1, d)
+§ 40 Abs. 2
+§ 41
+
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+
+§ 41 Abs. 1
+§ 41 Abs. 1, a)
 
 Änderung
 geändert
@@ -3409,6 +3416,18 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
 
 GS 2016, 39
 GS 2016, 39
@@ -3429,8 +3448,135 @@ GS 2017, 37
 GS 2017, 63
 GS 2017, 63
 GS 2017, 63
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
 
 43
+
+615.11
+Beschluss
+19.12.2018
+19.12.2018
+19.12.2018
+
+Inkrafttreten
+01.09.2019
+01.09.2019
+01.09.2019
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+19.12.2018
+
+01.09.2019
+
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+
+Element
+§ 41 Abs. 1, b)
+§ 41 Abs. 1, c)
+§ 41 Abs. 1,
+cbis)
+§ 41 Abs. 1, d)
+§ 41 Abs. 1, e)
+§ 41 Abs. 1, f)
+§ 41 Abs. 1, g)
+§ 41 Abs. 1, h)
+§ 41 Abs. 1, i)
+§ 41 Abs. 2
+§ 41 Abs. 2, a)
+§ 41 Abs. 2,
+abis)
+§ 41 Abs. 2,
+ater)
+§ 41 Abs. 3
+§ 44
+
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+
+§ 44 Abs. 1
+§ 86bis
+
+44
+
+Änderung
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+
+eingefügt
+
+GS 2018, 35
+
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
 
 615.11
 * Änderungstabelle - Nach Artikel
@@ -3438,7 +3584,74 @@ Element
 § 37 Abs. 1, c)
 § 37 Abs. 1, d)
 § 39
+§ 40
+
+Beschluss
+10.05.2017
+10.05.2017
+17.05.2017
+19.12.2018
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.10.2017
+01.09.2019
+
+§ 40 Abs. 1
+§ 40 Abs. 1, a)
+§ 40 Abs. 1, b)
+§ 40 Abs. 1, c)
+§ 40 Abs. 1, d)
+§ 40 Abs. 2
+§ 41
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+§ 41 Abs. 1
+§ 41 Abs. 1, a)
+§ 41 Abs. 1, b)
+§ 41 Abs. 1, c)
+§ 41 Abs. 1,
+cbis)
+§ 41 Abs. 1, d)
+§ 41 Abs. 1, e)
+§ 41 Abs. 1, f)
+§ 41 Abs. 1, g)
+§ 41 Abs. 1, h)
+§ 41 Abs. 1, i)
+§ 41 Abs. 2
+§ 41 Abs. 2, a)
+§ 41 Abs. 2,
+abis)
+§ 41 Abs. 2,
+ater)
+§ 41 Abs. 3
 § 42
+§ 44
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+§ 44 Abs. 1
+§ 86bis
 Titel 2.2.16.bis
 § 99bis
 § 99ter
@@ -3450,6 +3663,172 @@ Titel 2.2.16.bis
 § 123 Abs. 1, d)
 § 123 Abs. 1,
 d), 1.
+
+GS Fundstelle
+GS 2017, 23
+GS 2017, 23
+GS 2017, 27
+GS 2018, 35
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+
+19.12.2018
+
+01.09.2019
+
+eingefügt
+
+GS 2018, 35
+
+19.12.2018
+17.05.2017
+19.12.2018
+
+01.09.2019
+01.10.2017
+01.09.2019
+
+GS 2018, 35
+GS 2017, 27
+GS 2018, 35
+
+19.12.2018
+19.12.2018
+20.12.2017
+20.12.2017
+20.12.2017
+17.05.2017
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+
+01.09.2019
+01.09.2019
+01.01.2018
+01.01.2018
+01.01.2018
+01.10.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+
+GS 2018, 35
+GS 2018, 35
+GS 2017, 63
+GS 2017, 63
+GS 2017, 63
+GS 2017, 27
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+
+45
+
+615.11
+Element
 § 123 Abs. 1,
 d), 2.
 § 123 Abs. 1,
@@ -3473,78 +3852,18 @@ Titel 3.1bis.
 Titel 3.4.
 § 159 Abs. 1
 
-44
+46
 
 Beschluss
-10.05.2017
-10.05.2017
-17.05.2017
-17.05.2017
-20.12.2017
-20.12.2017
-20.12.2017
-17.05.2017
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
 09.11.2016
 
 Inkrafttreten
 01.01.2018
-01.01.2018
-01.10.2017
-01.10.2017
-01.01.2018
-01.01.2018
-01.01.2018
-01.10.2017
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
 
 Änderung
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 GS Fundstelle
-GS 2017, 23
-GS 2017, 23
-GS 2017, 27
-GS 2017, 27
-GS 2017, 63
-GS 2017, 63
-GS 2017, 63
-GS 2017, 27
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-
-09.11.2016
-
-01.01.2018
-
-aufgehoben
-
 GS 2016, 39
 
 09.11.2016
