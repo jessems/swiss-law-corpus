@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.313"
 title: "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/212.313/versions/412/show_as_json"
+version: "2019-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/212.313/versions/2006/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19925"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) betreffend die Aufsicht über die Stiftungen
 
-Vom 16. September 2005 (Stand 1. Januar 2006)
+Vom 16. September 2005 (Stand 1. September 2019)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über die privaten Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), die nach ihrer Bestimmung den Kantonen Luzern, Schwyz, Nidwalden oder Zug angehören.
 
-<sup>2</sup> Sie sind nicht anwendbar auf Familienstiftungen und kirchliche Stiftungen (Art. 87 ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gelten die Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge vom 16. September 2005.
+<sup>2</sup> Sie sind nicht anwendbar auf Familienstiftungen und kirchliche Stiftungen (Art. 87 ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, und für Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, gelten die Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge vom 16. September 2005[^3]. \*
 
 ###### § 2 Aufsichtsbehörde
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>2</sup> Das Handelsregisteramt macht der von ihm als zuständig erachteten Aufsichtsbehörde von der Errichtung der Stiftung unter Zustellung eines Handelsregisterauszuges sowie eines Doppels oder einer beglaubigten Abschrift der Stiftungsurkunde und allfälliger Reglemente Mitteilung. Nach Vorliegen der Verfügung der Aufsichtsbehörde betreffend die Übernahme der Stiftungsaufsicht wird die Aufsichtsbehörde im Handelsregister eingetragen.
 
-<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt das Handelsregisteramt Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet das Handelsregisteramt die Angelegenheit der zuständigen kantonalen Instanz zum Entscheid.
+<sup>3</sup> Erachtet sich die ZBSA für unzuständig, überweist sie die Unterlagen an die ihrer Ansicht nach zuständige Aufsichtsbehörde. \*
 
 # 2. Aufgaben der Aufsichtsbehörde
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>1</sup> Der Aufsichtsbehörde obliegen alle Aufgaben, die ihr durch Bundesrecht und die einschlägigen Bestimmungen der Konkordatskantone zugewiesen werden, soweit diese der ZBSA die Stiftungsaufsicht übertragen haben. Beim Vollzug der Gesetzgebung ist sie für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz vorbehalten werden.
 
-<sup>2</sup> Gemäss Art. 2 Abs. 3 des Konkordats nimmt die ZBSA für die Konkordatskantone, die ihr die Aufsicht über die Stiftungen übertragen haben, bezüglich der kantonalen und kommunalen Stiftungen auch die Aufgaben der Änderungsbehörde im Sinne von Art. 85 und 86 ZGB wahr.
+<sup>2</sup> Gemäss Art. 2 Abs. 3 des Konkordats nimmt die ZBSA für die Konkordatskantone, die ihr die Aufsicht über die Stiftungen übertragen haben, bezüglich der kantonalen und kommunalen Stiftungen auch die Aufgaben der Änderungsbehörde im Sinne von Art. 85, 86 und 86a ZGB wahr. \*
 
 <sup>3</sup> Bei der Ausübung der Aufsicht respektiert die Aufsichtsbehörde die Selbstständigkeit der Stiftungen und die Eigenverantwortung deren Organe. Sie trifft die erforderlichen Anordnungen, wenn die Organe nicht im Rahmen pflichtgemässen Ermessens handeln.
 
@@ -61,7 +61,7 @@ beschliesst:
 - b) die Verwendung des Stiftungsvermögens (Art. 84 Abs. 2 und 84a ZGB);
 - c) die Anlage des Stiftungsvermögens nach den Grundsätzen einer soliden Kapitalanlage, insbesondere der Sicherheit, der angemessenen Rendite, des Risikoausgleichs und der Liquidität;
 - d) die Übereinstimmung der vom Stiftungsrat erlassenen Reglemente mit der Stiftungsurkunde;
-- e) die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu bezeichnen (Art. 83a Abs. 4 ZGB).
+- e) \* die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu bezeichnen (Art. 83b Abs. 2 ZGB).
 
 ###### § 6 Aufsichtsmittel
 
@@ -69,13 +69,14 @@ beschliesst:
 
 - a) Die Erteilung von verbindlichen Weisungen an die Stiftungsorgane;
 - b) die Ermahnung, die Verwarnung und die Abberufung von Organen;
-- c) die Einsetzung einer kommissarischen Verwaltung;
+- c) \* die Einsetzung eines Sachwalters oder einer Sachwalterin;
 - d) die Einsetzung einer ausserordentlichen Revisionsstelle;
 - e) die Aufhebung und Änderung von Entscheiden der Organe;
 - f) die Anordnung von Expertisen;
 - g) die Ersatzvornahme;
 - h) die Strafandrohung wegen Ungehorsams gemäss Art. 292 StGB;
-- i) die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Stiftung.
+- i) \* die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Stiftung;
+- k) \* die Ernennung des fehlenden Organs.
 
 <sup>2</sup> Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom Stiftungsrat Auskunft und die Herausgabe sachdienlicher Unterlagen verlangen.
 
@@ -85,7 +86,7 @@ beschliesst:
 
 <sup>1</sup> Jede Stiftung hat der Aufsichtsbehörde unaufgefordert alljährlich spätestens sechs Monate nach Abschluss des Rechnungsjahres folgende rechtskonform und original unterzeichnete Dokumente zur Prüfung und Kenntnisnahme einzureichen:
 
-- a) Die Jahresrechnung (Bilanz und Betriebsrechnung);
+- a) \* Die Jahresrechnung (Bilanz, Betriebsrechnung und Anhang);
 - b) den Bericht der Revisionsstelle;
 - c) den Bericht über die Tätigkeit der Stiftung;
 - d) das Genehmigungsprotokoll des Stiftungsrates.
@@ -96,7 +97,7 @@ beschliesst:
 
 <sup>1</sup> Über neu erlassene oder geänderte Statuten und Reglemente sowie die Wahl von Mitgliedern der Organe ist die Aufsichtsbehörde sofort zu informieren.
 
-# 4. Änderung und Umwandlung der Stiftung
+# 4. Änderung, Umwandlung und Aufhebung der Stiftung \*
 
 ###### § 9 Zuständige Behörde
 
@@ -106,7 +107,7 @@ beschliesst:
 
 ###### § 10 Entscheide
 
-<sup>1</sup> Gesuche betreffend die Änderung oder die Umwandlung einer Stiftung sind der ZBSA zum Entscheid zu unterbreiten. Ihre Verfügung hat konstitutive Wirkung.
+<sup>1</sup> Gesuche betreffend die Änderung, die Umwandlung oder die Aufhebung einer Stiftung sind der ZBSA zum Entscheid zu unterbreiten. Ihre Verfügung hat konstitutive Wirkung. \*
 
 <sup>2</sup> Handelt es sich um eine Stiftung unter kommunaler Aufsicht mit Sitz in einem Konkordatskanton, welcher der ZBSA die Aufsicht über die kantonalen Stiftungen übertragen hat, nimmt die zuständige kommunale Behörde als Aufsichtsbehörde das Gesuch der Stiftung entgegen und unterbreitet es mit einem entsprechenden Antrag der ZBSA zum Entscheid.
 
@@ -114,9 +115,9 @@ beschliesst:
 
 ###### § 11 Entscheide der Aufsichtsbehörde
 
-<sup>1</sup> Das Verfahren für den Erlass, die Abänderung oder die Aufhebung von Verfügungen und Entscheiden der ZBSA sowie das Rechtsmittelverfahren richten sich nach den Vorschriften des Standortkantons.
+<sup>1</sup> Das Verfahren für den Erlass, die Abänderung oder die Aufhebung von Verfügungen und Entscheiden der ZBSA sowie das Rechtsmittelverfahren richten sich nach den Vorschriften des Standortkantons Luzern. \*
 
-<sup>2</sup> Rechtsmittelinstanz ist das Obergericht des Kantons Luzern.
+<sup>2</sup> Rechtsmittelinstanz ist das Kantonsgericht des Kantons Luzern. \*
 
 # 6. Gebühren
 
@@ -129,7 +130,7 @@ beschliesst:
 - a) einer jährlichen Aufsichtsgebühr,
 - b) Gebühren für Verfügungen und Dienstleistungen.
 
-<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens der Stiftung und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Stiftungen in Rechnung gestellt.
+<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens der Stiftung und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Stiftungen oder den Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. \*
 
 ###### § 13 Jährliche Aufsichtsgebühr
 
@@ -152,12 +153,39 @@ GS 28, 505
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 16.09.2005 | 01.01.2006 | Erlass | Erstfassung | GS 28, 505 |
+| 03.06.2019 | 01.09.2019 | § 1 Abs. 2 | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 3 Abs. 3 | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 4 Abs. 2 | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 5 Abs. 1, e) | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 6 Abs. 1, c) | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 6 Abs. 1, i) | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 6 Abs. 1, k) | eingefügt | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 7 Abs. 1, a) | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | Titel 4. | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 1 | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 11 Abs. 1 | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 11 Abs. 2 | geändert | GS 2019/049 |
+| 03.06.2019 | 01.09.2019 | § 12 Abs. 3 | geändert | GS 2019/049 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.09.2005 | 01.01.2006 | Erstfassung | GS 28, 505 |
+| § 1 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 3 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 4 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 5 Abs. 1, e) | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 6 Abs. 1, c) | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 6 Abs. 1, i) | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 6 Abs. 1, k) | 03.06.2019 | 01.09.2019 | eingefügt | GS 2019/049 |
+| § 7 Abs. 1, a) | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| Titel 4. | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 10 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 11 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 11 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 12 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
 
 [^1]: SR 210
 [^2]: BGS 212.31
+[^3]: BGS 212.315
