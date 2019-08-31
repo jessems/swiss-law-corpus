@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/4240/show_as_json"
+version: "2019-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/4835/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Kantonspolizei
 
-Vom 23.09.1990 (Stand 01.01.2014)
+Vom 23.09.1990 (Stand 01.09.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -451,9 +451,9 @@ beschliesst:
 
 <sup>7</sup> Die Artikel 141, 150 f. und 287-297 StPO[^22] gelten sinngemäss.
 
-###### § 36<sup>sexies</sup>\* Alkohol-Testkäufe
+###### § 36<sup>sexies</sup>\* Alkohol- und Tabak-Testkäufe\*
 
-<sup>1</sup> Die Kantonspolizei kann zur Überprüfung der Einhaltung der altersabhängigen Abgabebeschränkungen Testkäufe anordnen oder durchführen.
+<sup>1</sup> Das Departement des Innern kann zur Überprüfung der Einhaltung der altersabhängigen Abgabebeschränkungen Testkäufe anordnen oder durchführen.\*
 
 <sup>2</sup> Die Ergebnisse von Testkäufen können in Straf- und Verwaltungsverfahren verwendet werden, wenn die folgenden Voraussetzungen erfüllt sind:
 
@@ -754,6 +754,8 @@ GS 91, 746
 | 27.08.2013 | 01.01.2014 | § 43 | Sachüberschrift geändert | GS 2013, 36 |
 | 27.08.2013 | 01.01.2014 | § 43 Abs. 1 | geändert | GS 2013, 36 |
 | 27.08.2013 | 01.01.2014 | § 44 | aufgehoben | GS 2013, 36 |
+| 19.12.2018 | 01.09.2019 | § 36<sup>sexies</sup> | Sachüberschrift geändert | GS 2018, 34 |
+| 19.12.2018 | 01.09.2019 | § 36<sup>sexies</sup> Abs. 1 | geändert | GS 2018, 34 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -824,6 +826,8 @@ GS 91, 746
 | § 36<sup>quater</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 36<sup>quinquies</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 36<sup>sexies</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 36<sup>sexies</sup> | 19.12.2018 | 01.09.2019 | Sachüberschrift geändert | GS 2018, 34 |
+| § 36<sup>sexies</sup> Abs. 1 | 19.12.2018 | 01.09.2019 | geändert | GS 2018, 34 |
 | § 37 Abs. 1 | 15.05.2007 | 01.10.2007 | geändert | - |
 | § 37 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 37 Abs. 3 | 15.05.2007 | 01.10.2007 | eingefügt | - |
