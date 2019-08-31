@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.456.1"
 title: "Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/133229/de"
+version: "2019-09-01"
+source: "https://www.lexfind.ch/tolv/133231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23733"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Berufsfachschulen im Kanton Zürich (KRB) zusammen. Die Zusammenarbeit wird in j
 § 6.7 Der Universitätsrat regelt die Organisation der Zusammen- Organisationsarbeit in der Lehrerinnen- und Lehrerbildung von Lehrpersonen für verordnung
 Maturitätsschulen in einer separaten Organisationsverordnung6.
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 1
 
@@ -124,7 +124,7 @@ a. ein Unterrichtsfach,
 b. zwei Unterrichtsfächer (erstes und zweites Unterrichtsfach) oder
 c. ein zusätzliches Unterrichtsfach.
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 Zulassung
 
@@ -149,11 +149,10 @@ nicht abgeschlossen ist, setzt die Zulassung zum Studiengang eine gleichzeitige 
 der ETH Zürich voraus.
 3 Studierende, die an ihrer Heimuniversität nicht nach dem BachelorMaster-Modell studiert und dort noch keinen akademischen Abschluss
 erworben haben, können mangels Bachelorabschluss nicht zum Studiengang zugelassen werden.
-4 Die Zulassung zu einem zusätzlichen Unterrichtsfach setzt grundsätzlich ein Lehrdiplom für Maturitätsschulen oder einen dem Lehrdiplom für Maturitätsschulen äquivalenten Abschluss voraus. Auf
-begründetes Gesuch hin kann die Zulassung für das zusätzliche Unterrichtsfach bereits vor dem Abschluss des Lehrdiplom-Studiengangs an
-der UZH erteilt werden. Dies entspricht einem Mehrfachstudium
-gemäss § 30 der Verordnung über die Zulassung zum Studium an der
-Universität Zürich (VZS) vom 18. April 20115.
+4 Die Zulassung zu einem zusätzlichen Unterrichtsfach setzt ein
+EDK-anerkanntes Lehrdiplom für Maturitätsschulen voraus. Auf Antrag kann die Zulassung für das zusätzliche Unterrichtsfach bereits vor
+dem Abschluss des Lehrdiplom-Studiengangs an der UZH erteilt werden. Dies entspricht einer Immatrikulation in mehreren Studiengängen
+an der UZH gemäss § 43 der Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 27. August 20185.9
 5 Zusätzlich müssen die fachwissenschaftlichen Voraussetzungen
 gemäss § 19 erfüllt sein.
 
@@ -212,7 +211,7 @@ ritätsschulen für ein Unterrichtsfach oder zwei Unterrichtsfächer um- Struktu
 fasst 60 ECTS Credits. Davon sind vier ECTS Credits im Rahmen
 einer Diplomprüfung am Ende des Studiengangs zu erbringen.
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 5
 
@@ -293,7 +292,7 @@ schliesst auch die Anmeldung für den Leistungsnachweis ein.
 § 32. 1 Nicht bestandene Module können einmal wiederholt wer- Wiederholung
 den. Ist ein Wahlpflichtmodul nach der Wiederholung nicht bestanden, von Modulen
 kann es einmal durch ein anderes Modul substituiert werden.
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 7
 
@@ -378,7 +377,7 @@ als nicht bestanden.
 sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
 6 Bleibt eine Kandidatin oder ein Kandidat einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 9
 
@@ -466,7 +465,7 @@ Abweisung vom Studiengang.
 richtsfächer ist erfolgreich abgeschlossen, wenn 60 ECTS Credits einschliesslich der Diplomprüfung erlangt worden sind.
 2 Für das Lehrdiplom müssen mindestens 40 ECTS Credits einschliesslich der gesamten Diplomprüfung an der UZH erworben worden sein.
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 11
 
@@ -550,7 +549,7 @@ Einspracheentscheid unterliegt dem Rekurs.
 3 Für den Rekurs zuständig ist die Rekurskommission der Zürcher
 Hochschulen.
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 13
 
@@ -615,9 +614,11 @@ Inkrafttreten: 1. Februar 2016.
 seit 1. August 2016.
 8 Aufgehoben durch URB vom 4. Juli 2016 (OS 71, 418; ABl 2016-07-22). In
 Kraft seit 1. August 2016.
+9 Fassung gemäss URB vom 1. Juli 2019 (OS 74, 499; ABl 2019-07-12). In Kraft
+seit 1. September 2019.
 2
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 15
 
@@ -680,7 +681,7 @@ A. Erstes Unterrichtsfach
 A.1 Grundsatz
 6. 1 Die fachwissenschaftlichen Voraussetzungen für die Zulassung zum Studiengang in zwei Unterrichtsfächern richten sich bezüglich des ersten Unterrichtsfachs nach Ziff. 2 ff. dieses Anhangs.
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 17
 
@@ -736,6 +737,6 @@ Studiengang bezüglich des zweiten Unterrichtsfachs gemäss Ziff. 8 ff.
 zusätzliches Unterrichtsfach gelten die fachwissenschaftlichen Voraussetzungen für die Zulassung zum Studiengang bezüglich «Wirtschaft
 und Recht» gemäss Ziff. 3.
 
-1. 1. 17 - 95
+1. 10. 19 - 106
 
 19
