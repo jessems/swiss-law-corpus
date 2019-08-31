@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4812/show_as_json"
+version: "2019-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4833/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.01.2018)
+Vom 04.04.1954 (Stand 01.09.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -1033,7 +1033,7 @@ beschliesst:
 
 ###### § 142 A. Meldepflichten Art. 443 ZGB\*
 
-<sup>1</sup> Wer eine öffentliche Aufgabe wahrnimmt und im Zusammenhang mit dieser Tätigkeit von einer hilfsbedürftigen Person erfährt, ist verpflichtet, der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten.\*
+<sup>1</sup> Wer eine öffentliche Aufgabe wahrnimmt und im Zusammenhang mit dieser Tätigkeit von einer hilfsbedürftigen Person erfährt, ist verpflichtet, der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten, sofern das übergeordnete Recht keine abweichenden Vorschriften vorsieht.\*
 
 <sup>2</sup> …\*
 
@@ -3234,6 +3234,7 @@ GS 79, 186
 | 20.12.2017 | 01.01.2018 | § 53<sup>bis</sup> | eingefügt | GS 2017, 62 |
 | 20.12.2017 | 01.01.2018 | Titel 7.1.8 | eingefügt | GS 2017, 62 |
 | 20.12.2017 | 01.01.2018 | § 368<sup>decies</sup> | eingefügt | GS 2017, 62 |
+| 19.12.2018 | 01.09.2019 | § 142 Abs. 1 | geändert | GS 2018, 34 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3590,6 +3591,7 @@ GS 79, 186
 | § 142 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
 | § 142 Abs. 1 | 16.03.2004 | 01.01.2005 | geändert | - |
 | § 142 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 142 Abs. 1 | 19.12.2018 | 01.09.2019 | geändert | GS 2018, 34 |
 | § 142 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 143 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
 | § 143 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
