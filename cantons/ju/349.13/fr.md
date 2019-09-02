@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.13"
 title: "Arrêté approuvant le règlement du 30 mars 2017 sur l’exécution des peines privatives de liberté sous surveillance électronique"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/51271/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/51273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9724"
 format: "pdf"
 ---
@@ -41,6 +41,43 @@ La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
 
 1
+
+349.13
+
+Arrêté
+approuvant la modification du règlement du 30 mars 2017
+sur l’exécution des peines privatives de liberté sous
+surveillance électronique
+du 3 septembre 2019
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat du 10 avril 2006 sur l’exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins,
+vu l'article 45 de la loi du 2 octobre 2013 sur l’exécution des peines et
+mesures2),
+
+Article premier 1 La modification du 4 avril 2019 du règlement du 30 mars
+2017 sur l’exécution des peines privatives de liberté sous surveillance
+électronique, adoptée par la Conférence latine des autorités cantonales
+compétentes en matière d’exécution des peines et des mesures, est
+approuvée.
+2 L'article 4 du règlement est modifié comme il suit :
+
+…8)
+Art. 2 Le présent arrêté entre en vigueur immédiatement.
+Delémont, le 3 septembre 2019
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Jacques Gerber
+La chancelière : Gladys Winkler Docourt
+
+2
 
 349.13
 
@@ -83,7 +120,7 @@ Art. 2 1 La surveillance électronique est admissible à condition que la peine
 prononcée ou la durée totale des peines exécutables simultanément soit
 comprise entre 20 jours au minimum et 12 mois au maximum.
 
-2
+3
 
 349.13
 
@@ -114,9 +151,8 @@ surveillance électronique :
 a) une demande de la personne condamnée;
 b) pas de crainte qu’elle ne s’enfuie;
 c) pas de crainte qu’elle ne commette d’autres infractions;
-d) une autorisation de séjour en Suisse et le droit de travailler, de suivre
-une formation ou d’exercer une activité au sens de la lettre f, deuxième
-phrase, ci-dessous;
+d) être admis à travailler, à suivre une formation ou à exercer une activité
+au sens de la lettre f, deuxième phrase, ci-dessous;9)
 e) pas d’expulsion en vertu des articles 66a et 66abis CP3);
 f) la poursuite de l’activité professionnelle ou d’une formation reconnue
 avec un taux d’occupation d’au moins 20 heures par semaine. Le travail
@@ -136,7 +172,7 @@ préalable, pendant la durée de la surveillance électronique;
 i) le logement fixe est équipé d’un réseau de téléphonie fixe ou mobile pour
 la transmission électronique des données;
 
-3
+4
 
 349.13
 j) le consentement des personnes adultes vivant sous le même toit et leur
@@ -186,7 +222,7 @@ Personne en formation :
 une attestation de formation avec indication du lieu de formation et des
 heures de cours;
 
-4
+5
 
 349.13
 Personne de nationalité étrangère :
@@ -233,7 +269,7 @@ autres);
 b) achats, visites médicales, démarches administratives;
 c) participation à des thérapies individuelles ou de groupe.
 
-5
+6
 
 349.13
 
@@ -296,7 +332,7 @@ dès le 7e mois
 
 sur décision de l'autorité, jusqu'à un maximum de 24 heures entre les 3 e et
 6e mois, et de 36 heures, dès le 7e mois. Le solde d'heures reste acquis.
-6
+7
 
 349.13
 
@@ -357,7 +393,7 @@ en régime ordinaire ou, s’il en remplit les conditions, en semi-détention.
 
 préalable.
 
-7
+8
 
 349.13
 
@@ -405,7 +441,7 @@ sa situation difficile, notamment si l’obligation de participer aux frais
 l’empêche d’honorer ses devoirs d’entretien et de soutien.
 5
 
-8
+9
 
 349.13
 
@@ -462,7 +498,7 @@ régime de la surveillance électronique lorsqu’elle a donné satisfaction
 pendant au moins 6 mois en régime ouvert et si elle a réussi plusieurs
 congés.
 
-9
+10
 
 349.13
 2
@@ -513,7 +549,7 @@ Renvoi
 Art. 29 Pour le surplus, la protection des données est réglée par le droit
 cantonal.
 
-10
+11
 
 349.13
 
@@ -542,6 +578,9 @@ Suivent les signatures
 6)
 7)
 
+8)
+9)
+
 RSJU 349.1
 RSJU 341.1
 RS 311.0
@@ -553,9 +592,7 @@ prononcée, avec imputation de la détention déjà effectuée.
 La notion de travail est définie à l’article 4, lettre f, du présent règlement.
 Par temps libre au sens de l’article 79b, alinéa 3, CP, on entend le temps dont la
 personne condamnée peut disposer librement hors du logement.
-
-11
-
-349.13
+Texte inséré dans le règlement en annexe
+Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 3 septembre 2019
 
 12
