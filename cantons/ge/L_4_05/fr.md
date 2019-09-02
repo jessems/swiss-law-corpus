@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2019-03-09"
-source: "https://www.lexfind.ch/tolv/170607/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/170608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -173,17 +173,17 @@ entend les aliéner à titre onéreux. Mention de ce droit est faite au registre
 Procédure – Avis
 
 2 Le propriétaire qui aliène à titre onéreux ou promet d’aliéner avec octroi d’un droit d’emption un immeuble classé ou un bien incaméré doit en aviser immédiatement la commune du
-lieu de situation et le Conseil d’Etat, au plus tard dès le dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte. (42)
+lieu de situation et le Conseil d’Etat, au plus tard dès le dépôt de l’acte à l'office du registre foncier (43). Il leur communique simultanément une copie certifiée conforme de cet acte. (42)
 Droit d’être entendu
 
 3 Lorsque la commune ou le Conseil d’Etat envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant
 part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens.
 Décision
 
-4 Dans le délai de 60 jours à compter de la date du dépôt de l’acte au registre foncier, la commune notifie, de manière séparée, aux parties liées par l’acte, sa décision soit de renoncer
-à l’exercice du droit de préemption, soit d’acquérir aux prix et conditions fixés dans l’acte. Elle avise simultanément le Conseil d’Etat de sa détermination.
-5 Si l’avis et la copie de l’acte visés à l’alinéa 2 parviennent à la commune et au Conseil d’Etat postérieurement à la date du dépôt de l’acte au registre foncier, le délai de 60 jours ne
-commence à courir qu’après réception de cet avis et de la copie de l’acte.
+4 Dans le délai de 60 jours à compter de la date du dépôt de l’acte à l'office du registre foncier (43), la commune notifie, de manière séparée, aux parties liées par l’acte, sa décision soit
+de renoncer à l’exercice du droit de préemption, soit d’acquérir aux prix et conditions fixés dans l’acte. Elle avise simultanément le Conseil d’Etat de sa détermination.
+5 Si l’avis et la copie de l’acte visés à l’alinéa 2 parviennent à la commune et au Conseil d’Etat postérieurement à la date du dépôt de l’acte à l'office du registre foncier (43), le délai de
+60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.
 6 Dans l’hypothèse où la commune renonce à exercer son droit de préemption, le Conseil d’Etat, dans le délai de 30 jours, notifie à son tour, de manière séparée, aux parties liées par
 l’acte, sa décision, soit de renoncer à l’exercice du droit de préemption, soit d’acquérir aux prix et conditions fixés dans l’acte.
 Art. 25 Expropriation
@@ -656,8 +656,10 @@ Entrée en vigueur
 18.11.2017
 
 26.04.2018
+03.09.2019
 
 09.03.2019
+03.09.2019
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -716,3 +718,4 @@ a. : 39A
 41. n.t. : 9/1, 38/3, 42H, 47/1, 47/3, 49;
 a. : 42E, 47/4
 42. n.t. : 24/1, 24/2
+43. n.t. : rectification selon 7C/1, B 2 05 (24/2, 24/4, 24/5)
