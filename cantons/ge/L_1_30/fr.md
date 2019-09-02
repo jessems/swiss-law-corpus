@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/172447/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/172448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -579,7 +579,8 @@ Art. 30B(11) Procédure
 Avis
 
 1 Le propriétaire qui aliène ou promet d’aliéner avec octroi d’un droit d’emption un bien-fonds soumis au droit de préemption en vertu de l’article 30A est tenu d’en aviser immédiatement
-le Conseil d’Etat et la commune du lieu de situation au plus tard dès le dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée conforme à cet acte.
+le Conseil d’Etat et la commune du lieu de situation au plus tard dès le dépôt de l’acte à l'office du registre foncier(75). Il leur communique simultanément une copie certifiée conforme à
+cet acte.
 Dépôt
 
 2 L’avis institué en vertu de l’alinéa 1 ouvre le droit de préemption qui doit être exercé par son bénéficiaire selon les règles prévues aux alinéas 3 à 5.
@@ -589,14 +590,14 @@ Droit d’être entendu
 part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens.
 Délai
 
-4 Dans un délai de 60 jours à compter de la date de dépôt de l’acte au registre foncier, le préempteur notifie, de manière séparée, aux parties liées par l’acte :
+4 Dans un délai de 60 jours à compter de la date de dépôt de l’acte à l'office du registre foncier (75), le préempteur notifie, de manière séparée, aux parties liées par l’acte :
 a) soit la décision de renoncer à l’exercice du droit de préemption, celui de la collectivité publique qui en bénéficie à titre subsidiaire étant réservé;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par lui, ou à défaut d’acceptation de cette offre;
 d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
 1933.
-Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte au registre foncier, le délai
-de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.
+Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte à l'office du registre
+foncier(75), le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.
 5 Dans le cas prévu à l’alinéa 4, lettre a, le préempteur avise la collectivité publique intéressée à titre subsidiaire en même temps que les intéressés. Celle-ci, dans un délai de 30 jours
 suivant cette notification, notifie à son tour aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
@@ -606,8 +607,9 @@ d) sa décision de recourir, si les conditions légales sont réunies, à la pro
 1933.
 Remboursement des frais
 
-6 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par
-suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige.
+6 Les droits d’enregistrement de l’acte, les émoluments de l'office du registre foncier (75), les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur
+évincé, par suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si
+l’équité l’exige.
 Intérêts courus
 
 7 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux
@@ -663,9 +665,9 @@ Au cas où, postérieurement à la taxation au sens de l'article 30J et jusqu'à
 une modification de nature à influencer sensiblement les possibilités de mise en valeur du terrain et pour autant que celui-ci n'ait pas changé de propriétaire, le département peut,
 d’office ou à la demande de ce propriétaire, jusqu'à la perception de la créance au plus tard, procéder à une reconsidération de la taxation.
 Art. 30M(51) Hypothèque légale
+
 1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle
 garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
-
 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62), accompagnée du bordereau de taxation.
 3 L'hypothèque est radiée, sur réquisition prise sans tarder du département, au paiement complet de la taxe. (64)
 Art. 30N(51) Recouvrement
@@ -1000,9 +1002,12 @@ Modifications et commentaire :
 
 73. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 74. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/5)
+75. n.t. : rectification selon 7C/1, B 2 05 (30B/1, 30B/4 phr. 1, 30B/4d, 30B/6)
 
 04.09.2018
 18.02.2019
+03.09.2019
 
 04.09.2018
 18.02.2019
+03.09.2019
