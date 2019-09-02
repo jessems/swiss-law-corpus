@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 05.12"
 title: "Règlement sur les produits thérapeutiques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178687/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/190725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31730"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ K 4 05.12
 
 Tableau historique
 du 22 août 2006
-(Entrée en vigueur : 1 er septembre 2006)
+(Entrée en vigueur : 1er septembre 2006)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les médicaments et les dispositifs médicaux, du 15 décembre 2000 (ci-après : la loi fédérale); (1)
@@ -29,9 +29,9 @@ arrête :
 
 Chapitre I(1) Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l'emploi et de la santé (5) (ci-après : département), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'application de la législation fédérale et
-cantonale en matière de produits thérapeutiques.(3) Les compétences du vétérinaire cantonal relatives à l'ordonnance fédérale sur les médicaments vétérinaires, du 18 août 2004,
-hormis dans les commerces de détail dont l'assortiment médicamenteux n'est pas majoritairement constitué de médicaments vétérinaires, sont réservées.(1)
+1 Le département de la sécurité, de l'emploi et de la santé (6) (ci-après : département), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'application de la législation
+fédérale et cantonale en matière de produits thérapeutiques.(3) Les compétences du vétérinaire cantonal relatives à l'ordonnance fédérale sur les médicaments vétérinaires, du 18 août
+2004, hormis dans les commerces de détail dont l'assortiment médicamenteux n'est pas majoritairement constitué de médicaments vétérinaires, sont réservées.(1)
 2 Sur délégation du pharmacien cantonal, le médecin cantonal contrôle les dispositifs médicaux auprès des professionnels de la santé et dans les institutions de santé placés sous sa
 surveillance et le vétérinaire cantonal les contrôle dans les cabinets vétérinaires.(3)
 Art. 1A (1) Assurance de qualité
@@ -84,6 +84,7 @@ Toute officine publique désirant vendre des médicaments par correspondance, te
 Art. 8 Conditions d'octroi de l'autorisation
 1 La demande, co-signée par le titulaire de l'autorisation d'exploitation et le pharmacien responsable de l'officine, doit être adressée au pharmacien cantonal.
 2 Le pharmacien cantonal peut, par ailleurs, édicter des directives en la matière.
+
 Art. 9 Délivrance de l'autorisation
 1 L'autorisation est délivrée, contre émolument, par le département, dès que le pharmacien cantonal a vérifié, par une inspection notamment, que les conditions d'octroi mentionnées
 dans la loi fédérale sont remplies.
@@ -160,6 +161,7 @@ Art. 16 « Pilule du lendemain »
 familiale. Sa validité est de 5 ans.
 2 La requête doit citer le nom de la personne exerçant la surveillance de cette remise et être accompagnée de la procédure de remise.
 3 Aucun émolument n'est perçu pour cette délivrance.
+
 Art. 17 Surveillance du marché et inspections
 1 Le pharmacien cantonal procède à la surveillance du marché et aux inspections prévues aux articles 58 et suivants de la loi fédérale.
 2 En matière de médicaments vétérinaires, il est également compétent pour effectuer des contrôles et des inspections dans les commerces de détail dont l'assortiment médicamenteux
@@ -167,7 +169,6 @@ n'est pas majoritairement constitué de médicaments vétérinaires.
 3 Conformément à l'article 60, alinéa 5, de la loi fédérale, il peut charger l'Inspectorat de Suisse occidentale des produits thérapeutiques de ces inspections.
 4 Dans le cadre des contrôles qu'il effectue, le pharmacien cantonal peut saisir ou ordonner l'élimination des produits thérapeutiques périmés, altérés ou non autorisés. Le vétérinaire
 cantonal bénéficie des mêmes prérogatives concernant les médicaments vétérinaires.(3)
-
 Art. 18 Elimination de produits thérapeutiques
 Tout produit thérapeutique périmé doit être éliminé par son propriétaire en respect des dispositions légales relatives à la protection de l'environnement, exception faite des stupéfiants
 qui sont remis au pharmacien cantonal.
@@ -209,9 +210,11 @@ Entrée en vigueur
 
 15.05.2014
 04.09.2018
+03.09.2019
 
 15.05.2014
 04.09.2018
+03.09.2019
 
 Modifications :
 1. n. : 1A, 1B, 1C, chap. VA, 12A, 12B, 12C, 12D, 12E, 12F, 15A, 18A, 20/2;
@@ -221,3 +224,4 @@ n.t. : cons., chap. I, 1 phr. 2, 17/4
 n.t. : 1/1 phr. 1, 2, chap. III, 5, 6, 17/4
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
