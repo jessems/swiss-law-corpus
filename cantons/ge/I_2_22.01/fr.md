@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2019-07-03"
-source: "https://www.lexfind.ch/tolv/180369/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/190557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ I 2 22.01
 
 Tableau historique
 du 28 octobre 2015
-(Entrée en vigueur : 1 er janvier 2016)
+(Entrée en vigueur : 1er janvier 2016)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015,
@@ -97,13 +97,13 @@ Accès au dossier
 échangée avec l’entreprise concernée, ainsi que d’éventuels rapports d'infractions, de décisions et de documents liés à des procédures judiciaires.
 2 Le dossier et les pièces sont réputés connus du propriétaire et de l'exploitant au sens de la loi et des articles 39, alinéas 1 et 2, et 40, alinéas 1 et 2, du présent règlement; l'accès au
 dossier leur est garanti dans les limites prévues aux articles 44 et 45 de la loi sur la procédure administrative, du 12 septembre 1985.
+
 Renseignements délivrés aux tiers
 
 3 Le service est autorisé, sur requête et contre paiement de l’émolument forfaitaire visé à l’article 58, alinéa 3, du présent règlement, à donner au public les informations suivantes :
 a) existence d’une autorisation en cours de validité;
 b) nom du propriétaire et de l'exploitant titulaire de l'autorisation;
 c) catégorie attribuée à l’établissement;
-
 d) nom de l'entreprise et de l'enseigne.
 4 Les renseignements délivrés aux tiers sont soumis aux dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5
 octobre 2001, relatives aux informations.
@@ -177,6 +177,7 @@ Art. 17 Autres établissements voués à l’hébergement
 camping, pour une durée limitée.
 2 L'hébergement peut avoir lieu soit dans un établissement à vocation publique (auberge de jeunesse, résidence, foyer, camping, etc.), soit dans un établissement à vocation privée
 (pension de famille, chambre d’hôte, logement privé, etc.).
+
 3 Pour le surplus, cette catégorie a les caractéristiques des établissements visés à l’article 16.
 
 Chapitre II Autorisation d'exploiter une entreprise vouée à la restauration, au débit de boissons et à
@@ -184,7 +185,6 @@ l'hébergement
 Section 1 Requêtes en autorisation
 Art. 18 Types de requêtes
 1 Doivent faire l’objet d’une requête en autorisation :
-
 Autorisation principale (art. 8 de la loi)
 
 a) l’exploitation de toute entreprise visée à l’article 5 de la loi. L’autorisation d’exploiter doit être requise lors de chaque création, changement de catégorie ou de lieu,
@@ -274,6 +274,7 @@ l’entreprise entre dans la catégorie des hôtels et autres établissements vo
 Section 2 Diplôme
 Art. 21 Commission d’examens
 1 Le Conseil d’Etat nomme, sur proposition du département, une commission d’examens aux fins de vérifier que les candidats à l’exploitation d’entreprises vouées à la restauration, au
+
 débit de boissons et à l’hébergement possèdent les connaissances nécessaires au regard des buts poursuivis par la loi. La commission d’examens a notamment les missions
 suivantes :
 a) élaborer le plan d'étude pour les examens de diplôme et de diplôme partiel;
@@ -289,7 +290,6 @@ présent règlement et d’experts permanents.
 4 Le régime de la commission d'examens est fixé par la loi sur les commissions officielles, du 18 septembre 2009, et son règlement d'application, du 10 mars 2010. Pour le surplus, la
 commission d'examens s'organise librement; les membres sont rémunérés.(1)
 Art. 22 Plan d’étude et cours
-
 1 Le plan d'étude élaboré par la commission d’examens renseigne le candidat quant aux connaissances exigées pour l’obtention du diplôme, respectivement du diplôme partiel. Il est
 publié sur le site Internet du service.
 2 Le site Internet du service renseigne également le candidat sur les groupements professionnels et entités auxquels le service a confié l’organisation des cours permettant d’atteindre
@@ -363,6 +363,7 @@ Art. 26 Conditions de réussite, décisions de la commission d’examens et dél
 a) obtenir pour chacun des 4 thèmes d'épreuves au minimum la moyenne arithmétique de 4;
 b) ne pas obtenir, dans plus d’une épreuve, une note équivalente ou inférieure à 2,5.
 3 Les membres de la commission d'examens corrigent et évaluent les épreuves correspondant à leur domaine d'expertise. La commission d’examens se réunit ensuite en séance
+
 plénière, à huis clos, pour statuer sur le résultat d’ensemble du candidat.
 4 Un procès-verbal est dressé pour chaque candidat inscrit à la session, mentionnant les notes obtenues à chaque épreuve ou les conséquences du défaut ou désistement au sens de
 l’article 27, alinéa 3. Lorsque le candidat échoue lors de la 3e tentative, le procès-verbal précise que le candidat est en échec définitif au sens de l’article 27, alinéa 4.
@@ -382,7 +383,6 @@ Toute fraude ou tentative de fraude entraîne, pour le candidat, l’une des san
 a) diminution de la note de l’épreuve, respectivement des épreuves concernées;
 b) attribution de la note zéro à l’épreuve, respectivement aux épreuves concernées;
 c) échec à la session d’examens.
-
 Art. 29 Contestation des décisions relatives aux examens
 1 Les décisions du service fondées sur les articles 23, alinéa 6 (dépassement du délai cadre), et 25, alinéa 13 (dispense d’examens), ainsi que les décisions de la commission
 d’examens visées à l’article 26, alinéa 4 (procès-verbaux relatifs aux notes, sanctions pour fraude ou absence du candidat), peuvent être contestées.
@@ -451,6 +451,7 @@ Conditions générales d'octroi et durée maximale de l'autorisation
 
 3 Le service tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête. La dérogation pour laquelle l’autorisation est sollicitée doit en outre être compatible
 avec les intérêts publics poursuivis par la loi.
+
 4 Le service se réfère notamment à une cartographie établissant une échelle des risques de troubles à la tranquillité publique en regard de l'implantation géographique de
 l'établissement considéré.
 5 Selon le degré de risque établi, le service peut exiger du requérant qu'il :
@@ -479,7 +480,6 @@ Dérogation ponctuelle (art. 7, al. 3, de la loi)
 annuelle.
 16 Le service peut refuser d'accorder une dérogation aux établissements ne respectant pas les prescriptions visées aux articles 24 et 25 de la loi. (1)
 17 Pour le surplus, le service suit la procédure ordinaire visée à l'article 31 du présent règlement.
-
 Art. 34 Autorisation accessoire d'exploiter à titre précaire (art. 12 de la loi)
 Forme de la requête et règles générales
 
@@ -549,6 +549,7 @@ changement de catégorie. Cette condition est notamment réalisée lorsque la su
 au calcul de la taxe annuelle. En principe, les installations ne peuvent donc pas être permanentes.
 9 Le service tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête. L’animation pour laquelle l’autorisation est sollicitée doit en outre être compatible
 avec les intérêts publics poursuivis par la loi.
+
 10 Le service peut en outre requérir le préavis du service de l'air, du bruit et des rayonnements non ionisants, de l’office de l’enfance et de la jeunesse et des autorités de police. Il peut
 également consulter la commune du lieu de situation de l'établissement concerné.
 11 Les autorités et, le cas échéant, la commune consultées doivent formuler leur préavis dans un délai de 15 jours. Passé ce délai, le service peut statuer, considérant que le défaut de
@@ -583,7 +584,6 @@ notamment :
 a) imposer l'installation d'un fumoir, en cas de troubles à la tranquillité publique causés par les clients fumeurs de l'établissement ou en cas de non-respect des législations
 fédérales et cantonales en matière d'interdiction de fumer (art. 11, lettre c, de la loi);
 b) exiger la mise en place d’un service d’ordre adéquat, en cas de troubles à l’ordre public ou de nuisances réitérés (art. 24, al. 4, de la loi) ou de non-respect des restrictions
-
 d’accès fondées sur l’âge (art. 26 de la loi);
 c) imposer des limitations quant aux horaires d’exploitation de l’établissement en concertation avec le service de l'air, du bruit et des rayonnements non ionisants, en cas de nonrespect des normes de protection de l’environnement (art. 63, al. 2, lettre b, de la loi).
 Art. 37 Caducité de l’autorisation d’exploiter (art. 13 de la loi)
@@ -647,6 +647,7 @@ Art. 40 Obligations de l’exploitant
 Définition de l’exploitant (art. 3, lettre n, de la loi)
 
 1 L’exploitant d'une entreprise vouée à la restauration, au débit de boissons ou à l’hébergement est la personne physique responsable de l’entreprise qui exerce effectivement et à titre
+
 personnel toutes les tâches relevant de la gestion de celle-ci au sens de l’alinéa 3 du présent article.
 2 Pour la catégorie des buvettes associatives, l’exploitant au sens de la loi peut être une ou plusieurs personnes. C’est le cas, lorsque plusieurs membres de l’entité visée à l’article 15,
 alinéa 1, du présent règlement sont responsables de l’entreprise et exercent effectivement et à titre collectif toutes les tâches relevant de la gestion de l’établissement.
@@ -690,7 +691,6 @@ boisson alcoolique la moins chère et attirer l’attention du consommateur sur 
 Boissons alcooliques (art. 31 de la loi)
 
 3 Il est interdit de servir de l’alcool à des personnes en état d’ébriété et de procéder aux offres visées à l’article 31, alinéa 5, de la loi.
-
 4 La consommation de boissons alcooliques peut uniquement avoir lieu dans les locaux de l’établissement ou, le cas échéant, à l’intérieur du périmètre de la terrasse.
 Accès de l’établissement aux personnes avec handicap (art. 35, lettre d, de la loi)
 
@@ -788,7 +788,6 @@ Définition
 
 1 Sont notamment considérés comme établissements de divertissement public soumis à la loi :
 a) les salons de jeux, tels que casinos, salons de billards, cybercafés, bowlings, laser-game;
-
 b) les lieux de récréation pour familles en espace clos, tels que salles de jeux pour petits, mini-kartings, aqua-parcs. (1)
 2 Sont également assimilés à des établissements de divertissement public, les fêtes foraines (art. 3, lettre c, de la loi) et autres lieux de récréation en plein air qui font l’objet d’une
 installation fixe et permanente dans un espace dédié, tels que les parcs d’événements ou d’attraction. L’installation peut prévoir de grandes et de petites attractions, des manèges, des
@@ -839,6 +838,7 @@ Restriction d’âge (art. 45 de la loi)
 atteinte à leur développement physique ou psychique.
 Art. 53 Autorisation d’exploiter
 1 Tout événement de divertissement public d’importance cantonale quel que soit son genre doit au préalable avoir fait l’objet d’une autorisation d’exploiter délivrée par le service.
+
 2 La requête en autorisation d’exploiter assortie des pièces requises, comportant notamment la liste visée à l’article 54, alinéa 3, de la loi, doit être déposée au service 30 jours au
 moins avant la date prévue de l’événement.(8)
 3 L’autorisation d’exploiter est délivrée à l’organisateur. Elle couvre l’événement de divertissement public d’importance cantonale ainsi que les buvettes d’événements qui sont
@@ -873,19 +873,18 @@ prévention, préalablement validé par le service du médecin cantonal. Le conc
 4 Pour établir son concept de prévention, l’organisateur peut se baser sur la documentation mise à sa disposition par le service du médecin cantonal. Il peut également s’adresser au
 service du médecin cantonal pour bénéficier d’une assistance. Celle-ci est en principe gratuite lorsqu’elle peut être déléguée aux organismes subventionnés œuvrant dans ce domaine.
 5 Les prestations du service du médecin cantonal peuvent, le cas échéant, faire l’objet d’un émolument calculé en fonction du temps consacré conformément au tarif horaire figurant à
-l’article 1, lettre n, chiffre 1, du règlement fixant les émoluments perçus par le département de la sécurité, de l’emploi et de la santé (7) et ses services, du 22 août 2006.
+l’article 1, lettre n, chiffre 1, du règlement fixant les émoluments perçus par le département chargé de la santé (9), du 22 août 2006.
 6 Lorsque le concept de prévention doit prévoir la mise en place de mesures spéciales, au vu de l’importance des risques préalablement identifiés, celles-ci peuvent être mises à la
 charge de l’organisateur.
 7 Le concept de prévention, tel que validé par le service du médecin cantonal, doit être déployé lors de l’événement sous peine de sanctions fondées sur la loi.
 8 Le contrôle du déploiement prévu est délégué au service du médecin cantonal. Celui-ci peut requérir la collaboration des autres autorités. Lorsque le service du médecin cantonal doit
 suppléer aux défaillances de l’organisateur, il lui facture son intervention conformément au tarif horaire figurant à l’article 1, lettre n, chiffre 2, du règlement fixant les émoluments perçus
-par le département de la sécurité, de l’emploi et de la santé (7) et ses services, du 22 août 2006. Les frais résultant de l’exécution forcée ou du recours à des tiers sont réservés.
+par le département chargé de la santé (9), du 22 août 2006. Les frais résultant de l’exécution forcée ou du recours à des tiers sont réservés.
 Mesures contre le bruit (art. 1, al. 4, de la loi)
 
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes environnementales est exigé lorsque les conditions alternatives
 suivantes sont réalisées :
 a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’horaire de clôture de l’événement est fixé au-delà de 24 h 00;
-
 b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus de 2 jours.
 10 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai prévu à l’article 53, alinéa 2, du présent règlement un concept de
 prévention, préalablement validé par le service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
@@ -1094,6 +1093,7 @@ administrative, du 12 septembre 1985.
 Décisions sur réclamation du président de la commission d’examens
 
 9 Les décisions sur réclamation rendues par le président de la commission d’examens peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans les 30
+
 jours à compter de leur notification. L’alinéa 3 du présent article s’applique.
 
 Titre VII Dispositions finales et transitoires
@@ -1144,6 +1144,7 @@ Entrée en vigueur
 15.11.2018
 14.05.2019
 26.06.2019
+03.09.2019
 
 01.01.2017
 22.04.2017
@@ -1152,6 +1153,7 @@ Entrée en vigueur
 15.11.2018
 14.05.2019
 03.07.2019
+03.09.2019
 
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
@@ -1164,3 +1166,4 @@ a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3
 6. n.t. : rectification selon 7C/1, B 2 05 (49/5)
 7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 56/5, 56/8)
 8. n.t. : 53/2
+9. n.t. : rectification selon 7C/1, B 2 05 (56/5, 56/8)
