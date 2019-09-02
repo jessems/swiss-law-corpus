@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2018-05-19"
-source: "https://www.lexfind.ch/tolv/180376/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/180377/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ e) les établissements pour personnes handicapées soumis à la loi sur l’int�
 f) les établissements médico-sociaux soumis à la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, ainsi que les immeubles avec encadrement
 médico-social destinés aux personnes âgées.
 2 Les producteurs du canton qui vendent exclusivement les boissons fermentées ou non alcooliques issues de leur propre récolte ne sont pas soumis à la présente loi.
-3 Les entreprises visées par le présent article doivent obtenir du département chargé de l’application de la présente loi (ci-après : département) la constatation selon laquelle elles ne
+3 Les entreprises visées par le présent article doivent obtenir du département chargé de la régulation du commerce (3) (ci-après : département) la constatation selon laquelle elles ne
 sont pas soumises à son application.
 Art. 3 Définitions
 Au sens de la présente loi, on entend par :
@@ -490,7 +490,7 @@ l'hébergement et au divertissement public
 Art. 59A(1) But et champ d'application
 Le présent titre a pour but de régler le principe et le montant de la taxe annuelle d'exploitation des entreprises au sens de la présente loi.
 Art. 59B(1) Débiteurs de la taxe
-1 L'exploitant propriétaire d'une entreprise figurant dans la liste contenue à l'article 5 est tenu de payer une taxe annuelle au département chargé de l’application de la présente loi (ciaprès : département).
+1 L'exploitant propriétaire d'une entreprise figurant dans la liste contenue à l'article 5 est tenu de payer une taxe annuelle au département (3).
 2 Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent solidairement du paiement de la taxe.
 Art. 59C(1) Exigibilité et calcul de la taxe
 1 La taxe est exigible dès le 1 er janvier pour l'année civile en cours. Le bordereau de taxation vaut titre de main levée définitive au sens de l’article 80, alinéa 2, chiffre 2, de la loi
@@ -544,8 +544,8 @@ Art. 63 Restriction, suspension, modification et retrait de l'autorisation d'exp
 ou de sa réitération, les mesures suivantes à l’encontre de l’exploitant :
 a) l'obligation de suivre une formation complémentaire, définie par le règlement d'exécution, en lien avec le domaine dans lequel l'infraction a été commise;
 b) la suspension de l’autorisation d’exploiter, pour une durée maximum de 6 mois;
-
 c) le retrait de l’autorisation d’exploiter.
+
 2 Si l’infraction relève des règles en matière de protection de l'environnement, le département peut prononcer, en concertation avec l'autorité compétente en la matière :
 a) des restrictions, pour une durée de 10 jours à 6 mois, à l’horaire d’exploitation des cafés-restaurants et bars, des dancings et cabarets‑dancings, et des buvettes ou buvettes de
 service restreint;
@@ -648,10 +648,13 @@ Entrée en vigueur
 01.01.2016
 
 01.03.2018
+03.09.2019
 
 19.05.2018
+03.09.2019
 
 Modifications :
 1. n. : titre IVA, 59A, 59B, 59C, 59D;
 n.t. : 14
 2. n.t. : 2/1b
+3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1)
