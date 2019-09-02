@@ -1,18 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "K 1 03.04"
-title: "Règlement fixant les émoluments perçus par le département de la sécurité, de l’emploi et de la santé et ses services"
+title: "Règlement fixant les émoluments perçus par le département chargé de la santé"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/178796/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/178797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
 
 Règlement fixant les émoluments perçus par le
-département de la sécurité, de l’emploi et de la
-santé(20) et ses services
-(REmDSES)
+département chargé de la santé(21)
+(REmSanté)
 
 K 1 03.04
 
@@ -26,7 +25,7 @@ arrête :
 
 Chapitre I Autorités compétentes et montants des émoluments
 Art. 1 Direction générale de la santé
-Le département de la sécurité, de l’emploi et de la santé (20), soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
+Le département chargé de la santé (21), soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
 1° profession médicale, à l'exception des pharmaciens
 
@@ -167,7 +166,7 @@ n) événements de divertissement de grande affluence :
 150 fr.(14)
 
 Art. 2 Service du pharmacien cantonal
-1 Le département de la sécurité, de l’emploi et de la santé (20), soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
+1 Le département chargé de la santé (21), soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
 1° pharmacien
 
@@ -259,14 +258,16 @@ i) spécialités de comptoir :
 150 fr.
 
 3° pour le renouvellement ou la modification des autorisations précitées
-j) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 
 75 fr.(17)
 
+j) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 1° par heure d'inspection et par inspecteur
-2° par heure de préparation et de rédaction du rapport
 
 250 fr.
+
+2° par heure de préparation et de rédaction du rapport
+
 250 fr.(17)
 
 k) inspections diverses :
@@ -311,8 +312,7 @@ n) émoluments divers :
 2 Lors d'une délégation d'inspection selon l'article 17 du règlement sur les produits thérapeutiques, du 22 août 2006, l'inspecteur délégué facture directement ses prestations à
 l'entreprise concernée en appliquant par analogie les tarifs prévus à l'alinéa 1, lettre g.
 Art. 3 (3) Service de la consommation et des affaires vétérinaires
-1 Le département de la sécurité, de l’emploi et de la santé (20), soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments
-suivants :
+1 Le département chargé de la santé (21), soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments suivants :
 a) contrôle officiel des denrées alimentaires et des objets usuels :
 1° les analyses qui ont donné lieu à contestation sont facturées selon le tarif pour le contrôle officiel des denrées alimentaires établi par l'Association des chimistes
 cantonaux de Suisse (10)
@@ -506,8 +506,8 @@ barème horaire (lettre g)
 du personnel de l'administration cantonale, du 21 février 2007 (10)
 2 La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers. (10)
 Art. 3A (11) Commission cantonale d'éthique de la recherche
-1 Le département de la sécurité, de l'emploi et de la santé (20), soit pour lui la commission cantonale d'éthique de la recherche, est autorisé à percevoir les émoluments suivants pour
-les protocoles qu'elle examine :
+1 Le département chargé de la santé (21), soit pour lui la commission cantonale d'éthique de la recherche, est autorisé à percevoir les émoluments suivants pour les protocoles qu'elle
+examine :
 Protocoles sans financement externe
 
 a) procédures ordinaires
@@ -574,7 +574,7 @@ p) travaux spéciaux
 
 2 La commission cantonale d'éthique de la recherche peut renoncer à percevoir des émoluments pour des protocoles qui ne disposent d'aucun financement.
 Art. 4 Autres émoluments
-Sont réservés les émoluments que le département de la sécurité, de l’emploi et de la santé (20) peut percevoir en exécution d'autres législations cantonales.
+Sont réservés les émoluments que le département chargé de la santé (21) peut percevoir en exécution d'autres législations cantonales.
 
 Chapitre II Dispositions finales et transitoires
 Art. 5 (3) Clause abrogatoire
@@ -589,18 +589,49 @@ RSG
 
 Intitulé
 
-Date d'adoption
-
 K 1 03.04
 
-R fixant les émoluments perçus par le département de la sécurité, de l’emploi et de la santé et ses
-services
+R fixant les émoluments perçus par le département chargé de la santé
 
 22.08.2006
+
+Date d'adoption
 
 01.09.2006
 
 Entrée en vigueur
+
+1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
+2. n. : (d. : 2/1c-k >> 2/1e-m) 2/1c, 2/1d;
+n.t. : 1/k
+3. n. : 1/n; n.t. : 3, 5
+4. n. : 1/a 4°, 1/a 5°, 2/1a 4°, 2/1a 5°;
+n.t. : 1/a 3°, 2/1a 3°, 2/1i 2°;
+a. : 1/j ( d. : 1/k-n >> 1/j-m)
+5. n.t. : 1/k
+6. n.t. : 3/1f, 3/1g 1°
+7. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 4)
+8. n.t. : 3/1f 2°
+9. n.t. : 1/a 2°, 1/b 1°, 2/1a 2°, 2/1b 1°
+10. n. : 3/1a 2°, 3/1a 3°, 3/1g 8°;
+n.t. : 3/1a 1°, 3/1c, 3/1d, 3/1f 12°, 3/1g phr. 1, 3/1g 4°, 3/2;
+a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
+11. n. : 3A
+12. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
+13. n.t. : 3A/1
+14. n. : 1/n
+15. n.t. : 1/a 2°, 2/1a 2°
+16. n. : cons., 3/1g 9°; n.t. : 3/1f, 3/1g 1°
+17. n. : (d. : 2/1h-m >> 2/1i-n) 2/1h
+18. n.t. : 3/1f 15°
+19. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
+20. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
+21. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
 
 13.12.2006
 27.06.2007
@@ -656,33 +687,8 @@ Entrée en vigueur
 
 14.05.2019
 
+03.09.2019
+
+03.09.2019
+
 Modifications :
-1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
-2. n. : (d. : 2/1c-k >> 2/1e-m) 2/1c, 2/1d;
-n.t. : 1/k
-3. n. : 1/n; n.t. : 3, 5
-4. n. : 1/a 4°, 1/a 5°, 2/1a 4°, 2/1a 5°;
-n.t. : 1/a 3°, 2/1a 3°, 2/1i 2°;
-a. : 1/j ( d. : 1/k-n >> 1/j-m)
-5. n.t. : 1/k
-6. n.t. : 3/1f, 3/1g 1°
-7. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 4)
-8. n.t. : 3/1f 2°
-9. n.t. : 1/a 2°, 1/b 1°, 2/1a 2°, 2/1b 1°
-10. n. : 3/1a 2°, 3/1a 3°, 3/1g 8°;
-n.t. : 3/1a 1°, 3/1c, 3/1d, 3/1f 12°, 3/1g phr. 1, 3/1g 4°, 3/2;
-a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
-11. n. : 3A
-12. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
-13. n.t. : 3A/1
-14. n. : 1/n
-15. n.t. : 1/a 2°, 2/1a 2°
-16. n. : cons., 3/1g 9°; n.t. : 3/1f, 3/1g 1°
-17. n. : (d. : 2/1h-m >> 2/1i-n) 2/1h
-18. n.t. : 3/1f 15°
-19. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
-20. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
