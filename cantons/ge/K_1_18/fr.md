@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179506/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/179507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31826"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ b) les cellules de détention et d'internement;
 c) les chambres d'hôtels et d’autres lieux d'hébergement;
 d) les chambres d'hôpitaux, de cliniques et d’autres lieux de soins, dans lesquels les patients séjournent de manière prolongée et dont ils ne peuvent aisément sortir compte tenu
 de leur état de santé.
-2 L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de l’économie (1) (ci-après : département) les modalités d'application des exceptions qu'il
-entend prévoir.
+2 L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de la régulation du commerce (6) (ci-après : département) les modalités d'application des
+exceptions qu'il entend prévoir.
 Cercles
 
 3 Les cercles ne sont pas soumis à l'interdiction de fumer, pour autant qu'ils remplissent les conditions du droit fédéral.
@@ -129,12 +129,14 @@ Entrée en vigueur
 29.11.2013
 23.01.2015
 19.03.2015
+03.09.2019
 
 01.05.2012
 16.11.2013
 01.02.2014
 21.03.2015
 01.01.2016
+03.09.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/2)
@@ -142,3 +144,4 @@ Modifications :
 3. n. : 8A
 4. n.t. : cons., 1/1
 5. n.t. : 3/i, 7/2, 8A
+6. n.t. : rectification selon 7C/1, B 2 05 (4/2)
