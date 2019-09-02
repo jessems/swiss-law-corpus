@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/173213/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/190576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ I 4 05
 
 Tableau historique
 du 4 décembre 1977
-(Entrée en vigueur : 1 er janvier 1978)
+(Entrée en vigueur : 1er janvier 1978)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -75,35 +75,36 @@ loi.(20)
 4 Le droit de préemption en faveur de l’Etat et des communes est subsidiaire au droit de préemption légal de l’article 682 du code civil.
 Art. 4 Avis
 1 Le propriétaire qui aliène ou promet d’aliéner avec octroi d’un droit d’emption un bien-fonds soumis au droit de préemption en vertu de la présente loi est tenu d’en aviser
-immédiatement le Conseil d’Etat et la commune du lieu de situation, au plus tard lors du dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée
-conforme de cet acte.(20)
+immédiatement le Conseil d’Etat et la commune du lieu de situation, au plus tard lors du dépôt de l’acte à l'office du registre foncier(48). Il leur communique simultanément une copie
+certifiée conforme de cet acte. (20)
 Droit d’être entendu
 
 2 Lorsque le Conseil d’Etat ou la commune envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant
 part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens.(20)
 3 Tout contrevenant à la présente disposition est passible de l’amende. (32)
 Art. 5 (20) Option
-1 Dans un délai de 60 jours à compter de la date du dépôt de l’acte au registre foncier, le Conseil d’Etat notifie, de manière séparée, aux parties liées par l’acte :
+1 Dans un délai de 60 jours à compter de la date du dépôt de l’acte à l'office du registre foncier (48), le Conseil d’Etat notifie, de manière séparée, aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par lui; (25)
 d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, s’il maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la
 procédure d’expropriation conformément à l’article 6.
-Si l’avis et la copie de l’acte visés à l’article 4, alinéa 1, parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte au registre foncier,
-le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.(25)
+Si l’avis et la copie de l’acte visés à l’article 4, alinéa 1, parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte à l'office du
+registre foncier(48), le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte. (25)
+
 2 Dans le cas prévu à l’alinéa 1, lettre a, le Conseil d’Etat avise la commune en même temps que les intéressés. Celle-ci, dans le délai de 30 jours suivant cette notification, notifie à son
 tour, de manière séparée, aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle; (25)
-
 d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, si elle maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la
 procédure d’expropriation conformément à l’article 6.(25)
 3 Dans les communes de moins de 3 000 habitants, la procédure ci-dessus est suivie par l’autorité communale en vertu de l’article 3, alinéa 3.
 Remboursement des frais
 
-4 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par
-suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige.
+4 Les droits d’enregistrement de l’acte, les émoluments de l'office du registre foncier (48), les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur
+évincé, par suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si
+l’équité l’exige.
 Intérêts courus
 
 5 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux
@@ -173,6 +174,7 @@ Art. 13(26) Administration
 compétences dans le domaine d’activité de la fondation ainsi que trois membres représentant respectivement les Fondations immobilières de droit public (HBM), le Groupement des
 coopératives d’habitation genevoises et les milieux de la construction de logements estudiantins. (46)
 2 Le Conseil d’Etat peut désigner des représentants de services de l’Etat avec voix consultative pour siéger aux séances du conseil de fondation.
+
 3 En plus des attributions confiées par la loi sur l'organisation des institutions de droit public, du 22 septembre 2017, le conseil de fondation a les compétences suivantes :
 a) il établit le statut du personnel et fixe les traitements en respectant les limites correspondant au minimum de la classe inférieure et au maximum de la classe supérieure de
 l'échelle des traitements appliquée au personnel de l'Etat de Genève;
@@ -184,7 +186,6 @@ sera, à parts égales, aux fondations immobilières de droit public et aux coop
 a) le droit de superficie n’est cessible ou l’aliénation possible qu’en conformité avec l’article 10 de la loi et avec accord du Conseil d’Etat;
 b) la durée du droit de superficie est de 99 ans au plus;
 c) 5 ans avant l’échéance du droit, les parties doivent s’avertir de leurs intentions quant à son renouvellement éventuel. Si elles le désirent, les parties peuvent prolonger le droit
-
 de superficie pour une nouvelle période de trente ans au maximum. La même procédure et les mêmes délais s’appliquent en cas de renouvellements ultérieurs.
 Art. 13B(26) Coopératives bénéficiaires
 La Fondation ne peut conclure des contrats de droit de superficie, au sens des articles 779 et suivants du code civil, avec des coopératives d’habitation que si celles-ci répondent aux
@@ -255,6 +256,7 @@ a) le financement des projets, la gestion des crédits hypothécaires et les rel
 b) la définition du statut du personnel et la fixation des traitements en respectant les limites correspondant au minimum de la classe inférieure et au maximum de la classe
 supérieure de l'échelle des traitements appliquée au personnel de l'Etat de Genève;(46)
 c) la nomination et la révocation des membres du personnel; (46)
+
 d) l’analyse des projets d’acquisition d’immeubles ainsi que des projets de construction et de rénovation; (46)
 e) l’application de l’accord intercantonal sur les marchés publics et de toute règle fédérale ou internationale applicable; (46)
 f) les contrats d’assurance ainsi que tout contrat de mandat relatifs aux immeubles (notamment la conciergerie et l’entretien); (46)
@@ -271,7 +273,6 @@ définies entre elles.
 fondations immobilières.
 7 Les fondations doivent respecter les décisions de la commission administrative prises en vertu du présent article.
 8 La commission administrative présente un rapport annuel au Grand Conseil.
-
 Art. 14G(28) Dissolution de neuf fondations immobilières de droit public
 1 Les fondations immobilières de droit public suivantes sont dissoutes avec effet au 28 février 2002 :
 1. Fondation des Logements Economiques de Genève;
@@ -336,6 +337,7 @@ plans financiers agréés par le Conseil d’Etat.
 
 § 2 Prêts hypothécaires
 Art. 20(25)
+
 Art. 21(25) Prêts en 2 e et 3 e rangs
 1 Pour les immeubles des catégories 1, 2 et 4, le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, et après une analyse du risque et du refus des organismes
 prêteurs, accorder des prêts hypothécaires en 2e ou 3 e rang, avec ou sans intérêt, lorsque le propriétaire est :
@@ -355,7 +357,6 @@ Art. 23(14) Taux des subventions
 a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette
 annuité est ensuite réduite de 1 /9 tous les 2 ans, pour disparaître totalement dès la 21 e année; sur demande du propriétaire, l’annuité peut être réduite de 1 /11, tous les 2 ans,
 pour disparaître totalement dès la 25e année.
-
 Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité
 est ensuite réduite de 1 /14 tous les 2 ans pour disparaître totalement dès la 31 e année;
 b) dans les cas prévus à l’article 17, alinéa 3, le taux de la subvention peut être porté à 5,5% de 95% de la valeur de l’immeuble, à dire d’expert, pendant une première période de
@@ -382,7 +383,7 @@ maximum est ensuite réduit chaque année de 100 francs par pièce, de la 21e à
 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu.
 4 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
 
-§ 2 Régime fiscal (25)
+§ 2 Régime fiscal(25)
 Art. 24(25) Impôt immobilier complémentaire
 Le Conseil d’Etat peut exonérer les propriétaires d’immeubles construits au bénéfice de la loi de l’impôt immobilier complémentaire dans les limites suivantes :
 a) pour les immeubles des catégories 1 et 2, l’exonération n’excédera pas 20 ans;
@@ -417,6 +418,7 @@ Peuvent également être admis au bénéfice de la présente loi :
 a) des immeubles comprenant, en plus de logements d’utilité publique, des locaux commerciaux, dans la mesure où ils sont nécessaires à l’économie du projet et où leur surface
 n’excède pas le tiers de la surface locative totale;
 b) des immeubles transformés ou rénovés, lorsque la transformation ou rénovation a pour but d’augmenter les possibilités de logements, d’en améliorer les conditions ou
+
 lorsqu’elle se révèle économiquement plus favorable qu’une démolition et une reconstruction; des motifs d’ordre esthétique, historique ou d’autres motifs d’intérêt général peuvent
 être pris en considération dans l’appréciation des cas;
 c) des immeubles comprenant des chambres individuelles lorsqu’ils sont exploités par des institutions sans but lucratif, notamment par des foyers d’étudiants, de personnes
@@ -443,7 +445,6 @@ de bail, n’excède pas le barème de sortie. Dans les immeubles de catégorie 
 bénéficier d’une subvention personnalisée au sens de l’article 30A; en cas de relocation, la priorité doit être donnée à un locataire respectant les conditions fixées à l’article 30A, si les
 60% au moins des logements ne sont plus occupés par des locataires bénéficiant d’une subvention personnalisée.(25)
 2 Le barème d’entrée s’obtient en divisant le loyer effectif du logement (à l’exclusion des frais de chauffage et d’eau chaude et du loyer du garage) par le taux d’effort.
-
 Taux d’effort
 
 3 Les taux d’effort sont les suivants :
@@ -516,6 +517,7 @@ continues dans les cinq dernières années.(25)
 Art. 31C(6) Définitions
 1 Au sens de la présente loi, les termes ci-après ont la signification suivante :
 a) revenu : par revenu, il faut entendre le revenu déterminant résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, du titulaire
+
 du bail, additionné à celui des autres personnes occupant le logement, dont à déduire une somme de 10 000 francs pour la première personne, de 7 500 francs pour la deuxième
 personne et de 5 000 francs par personne dès la troisième personne occupant le logement;(33)
 b) loyer effectif : le loyer effectif du logement équivaut au loyer autorisé, au sens des articles 27 et 42, à l’exclusion des frais de chauffage et d’eau chaude et du loyer du garage.
@@ -547,7 +549,6 @@ accordés par l’Etat deviennent de plein droit échus et exigibles, les avanta
 doivent être immédiatement remboursées.(25)
 2 En outre, il est dû, par le propriétaire qui n’a pas observé ces conditions, une amende administrative dont le montant peut atteindre 20% du prix de revient total de l’immeuble.
 3 Les créances de l’Etat découlant de l’application du présent article portent intérêt dès la date de mise au bénéfice de la présente loi.
-
 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes
@@ -595,6 +596,7 @@ Art. 39A(18) Principe
 2 Le locataire d’un immeuble non soumis à la présente loi peut également être mis au bénéfice d’une allocation de logement dans les mêmes conditions, pour autant que le logement
 qu’il occupe réponde aux normes fixées à l’article 39B.
 3 Le Conseil d’Etat détermine les conditions auxquelles le locataire a droit à une allocation, ainsi que le calcul de celle-ci. (23)
+
 4 Le cumul entre l'allocation de logement et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
 
 Section 2(18) Conditions particulières dans les immeubles autres que les HBM, HLM et HCM
@@ -672,6 +674,7 @@ Art. 44(13) Réclamation du locataire
 1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42 et plus
 particulièrement contre les avis notifiés sur formule officielle par le propriétaire.(25)
 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes pièces justificatives. Le service compétent informe le propriétaire du dépôt de la réclamation et lui impartit un délai
+
 de 10 jours pour intervenir à la procédure et faire ses observations écrites sur la réclamation, s’il s’y croit fondé, en précisant que la décision sur réclamation lui est opposable, qu’il soit
 ou non intervenu.
 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7.
@@ -710,7 +713,6 @@ clauses et conditions fixées dans les arrêtés du Conseil d’Etat qui leur é
 immeubles.
 2 Les immeubles visés à l’alinéa 1 sont les suivants :
 a) immeubles soumis à la loi autorisant le Conseil d’Etat à accorder des prêts hypothécaires de l’Etat, à taux réduit, et des exemptions fiscales en vue de promouvoir la création
-
 de logements à loyers modérés, du 2 avril 1955;
 b) immeubles soumis à la loi autorisant le Conseil d’Etat à cautionner des prêts hypothécaires et accorder des subventions en vue d’encourager la création de logements à loyers
 modérés et à octroyer des exemptions fiscales, du 25 janvier 1957;
@@ -749,70 +751,89 @@ L générale sur le logement et la protection des locataires
 
 Modifications et commentaires:
 1. n.t. : 48
-19.05.1978 01.07.1978
 2. n.t. : 25-26
-18.01.1979 03.03.1979
 a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389)
-14.03.1980 14.03.1980
 3. n. : 41/2b 4°
-08.05.1980 28.06.1980
 4. n.t. : 51
-19.06.1980 01.09.1980
 5. n.t. : 35/2
+
+19.05.1978 01.07.1978
+18.01.1979 03.03.1979
+14.03.1980 14.03.1980
+08.05.1980 28.06.1980
+19.06.1980 01.09.1980
 07.05.1981 01.01.1982
+
 6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 42/2;
-25.06.1981 01.08.1981
 n.t. : 16/2, 30, 31
 7. n.t. : 37
-19.03.1982 15.05.1982
 8. n.t. : 29/1, 31/1, 39
-24.06.1982 01.01.1983
 9. n. : 42/1 phr. 2;
-24.03.1983 28.05.1983
 n.t. : 23/2, 24/1c, 24/2, 51/5b;
 a. : 24/3, 51/5c
 b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a)
-10.03.1985 30.03.1985
 10. n. : 26/d, 32A, 37A; n.t. : 27
-19.04.1985 01.06.1985
 11. n.t. : 23/1a
-20.03.1986 24.05.1986
 12. n. : 23A
-27.11.1986 24.01.1987
 c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le
 Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article
 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
+
+25.06.1981 01.08.1981
+
 13. n.t. : 42/3-7, 43-44
-05.06.1987 01.08.1987
 14. n.t. : 23
-23.02.1989 22.04.1989
 15. n.t. : 42/7
+
+05.06.1987 01.08.1987
+23.02.1989 22.04.1989
 17.01.1991 01.07.1991
+
 16. n.t. : 1/3
-21.06.1991 17.08.1991
 17. n.t. : 23A
+
+21.06.1991 17.08.1991
 13.09.1991 09.11.1991
+
 18. n. : 31C/1d-e, 39/3, chap. IIIA,
-18.06.1992 01.10.1992
 section 1 du chap. IIIA, 39A,
 section 2 du chap. IIIA, 39B-39C;
 n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4,
 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d,
 39/2, 45, 50;
 a. : 30/4, 31/5, 32
+
+18.06.1992 01.10.1992
+
 19. n.t. : 13
-15.10.1992 01.01.1994
 20. n.t. : 3/1-2, 4/1-2, 5
+
+15.10.1992 01.01.1994
 11.02.1993 17.04.1993
+
 21. n. : 23B, 24/1d, 30A;
-13.10.1995 09.12.1995
 n.t. : 16, 25/a, 26/d, 30/1, 31A
 22. n.t. : 13
-20.02.1998 25.04.1998
+
+13.10.1995 09.12.1995
+
 23. n. : 15/2, 39A/3;
-11.06.1999 01.01.2000
 n.t. : 5/1d phr. 1, 5/2d;
 a. : 5/6, 43/4, 44/5
+
+11.06.1999 01.01.2000
+
+19.03.1982 15.05.1982
+24.06.1982 01.01.1983
+24.03.1983 28.05.1983
+
+10.03.1985 30.03.1985
+19.04.1985 01.06.1985
+20.03.1986 24.05.1986
+27.11.1986 24.01.1987
+
+20.02.1998 25.04.1998
+
 24. n.t. : 31C/1a
 22.09.2000 01.01.2001
 25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3;
@@ -827,48 +848,62 @@ a. : section 5 du chap. II
 27. n. : chap. IIIB, 39D-39E; n.t. : 37/3
 28. n. : section 2 du chap. IIA, 14A-14G
 29. n. : 10/2h, 11/4; n.t. : 13/1
+
+30.08.2001 27.10.2001
+
 30. n. : 34/4
 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5;
 n.t. : 14F/1
+
+07.10.2005 10.12.2005
+17.02.2006 29.04.2006
+
 32. n.t. : 4/3
 33. n. : 23B/4, 39A/4;
 n.t. : 30/3, 31/4, 31B/2, 31C/1a
 34. n.t. : 15/2
+
+20.05.2007 19.06.2007
+20.05.2007 01.04.2013
+
 35. n.t. : 14B/1, 27
 36. n.t. : 36
 37. a. : 51/2h, 51/3
 38. n. : 2A; n.t. : chap. II, 2
+
+14.03.2008 13.01.2009
+26.06.2008 01.01.2009
+10.10.2008 13.12.2008
+14.05.2009 31.10.2009
+
 39. n.t. : 31C/1a
 40. n.t. : 35/2, 44/5, 46/1
 41. n.t. : 35/2
 42. n.t. : rectification selon 7C/1, B 2 05 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2)
 43. n.t. : 23B/2, 30/3
-44. n.t. : 14B/3
-45. n. : 17/3c; n.t. : 17/1, 17/3a
-46. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 14F/4b, 14F/4c;
-n.t. : 13/1, 14D/1 phr. 1
-47. n.t. : 19
 
-30.08.2001 27.10.2001
-
-30.08.2001 27.10.2001
-05.10.2001 01.12.2001
-23.01.2004 20.03.2004
-07.10.2005 10.12.2005
-17.02.2006 29.04.2006
-20.05.2007 19.06.2007
-20.05.2007 01.04.2013
-16.12.2007 29.01.2008
-14.03.2008 13.01.2009
-26.06.2008 01.01.2009
-10.10.2008 13.12.2008
-14.05.2009 31.10.2009
 27.09.2009 01.01.2010
 28.11.2010 01.01.2011
 11.10.2012 01.01.2013
 15.05.2014 15.05.2014
 05.12.2014 01.04.2015
+
+44. n.t. : 14B/3
+45. n. : 17/3c; n.t. : 17/1, 17/3a
+46. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 14F/4b, 14F/4c;
+n.t. : 13/1, 14D/1 phr. 1
+47. n.t. : 19
+48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 5/1 phr. 1, 5/1d, 5/4)
+
 23.01.2015 21.03.2015
 18.12.2015 05.03.2016
 22.09.2017 01.05.2018
+
+30.08.2001 27.10.2001
+05.10.2001 01.12.2001
+23.01.2004 20.03.2004
+
+16.12.2007 29.01.2008
+
 24.11.2017 27.01.2018
+03.09.2019 03.09.2019
