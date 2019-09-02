@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/178977/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/178978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -669,8 +669,9 @@ Art. 33(1) Aide au départ cantonale
 2 Il est accordé, à titre exceptionnel, une aide financière aux personnes précitées pour lesquelles le canton de Genève est responsable de l'exécution du renvoi lorsqu'elles collaborent
 activement à leur départ. Cette aide est versée au moment du départ effectif.
 Art. 34 Evaluation
-L'évaluation mise en place par l'Office fédéral des migrations (monitoring) est placée sous la responsabilité conjointe de l'Hospice général et de l'office cantonal de la population et des
-migrations(17). Elle porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants de la loi.
+L'évaluation mise en place par le Secrétariat d'Etat aux migrations (25) (monitoring) est placée sous la responsabilité conjointe de l'Hospice général et de l'office cantonal de la
+population et des migrations(17). Elle porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants
+de la loi.
 
 Chapitre VII(7) Réduction des prestations d’aide financière
 Art. 35 Taux de réduction applicables
@@ -739,7 +740,6 @@ c) enfin, les personnes bénéficiaires des prestations transitoires au sens de 
 Cumul de prestations
 
 3 En application de l'article 60, alinéa 7, de la loi et pendant les 36 mois suivant son entrée en vigueur, les personnes bénéficiaires des prestations transitoires au sens de l'article 60,
-
 alinéa 3 et suivants, ne peuvent se voir octroyer de suppléments d'intégration au sens de l'article 25, alinéa 1, lettre a, de la loi, ni de franchise sur le revenu au sens de l'article 22,
 alinéa 2, lettre f, de la loi.
 Loyers et charges – Modifications du 4 avril 2012
@@ -805,6 +805,7 @@ n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 22. n. : 43/5, 43/6, 43/7; n.t. : 4, 9/2, 9/3
 23. n.t. : rectification selon 7C/1, B 2 05 (13/5a, 23C/3)
 24. n.t. : rectification selon 7C/1, B 2 05 (23C/3)
+25. n.t. : rectification selon 7C/1, B 2 05 (34)
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -831,3 +832,4 @@ n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 02.11.2016 01.01.2017
 04.09.2018 04.09.2018
 14.05.2019 14.05.2019
+03.09.2019 03.09.2019
