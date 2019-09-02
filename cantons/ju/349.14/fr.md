@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.14"
 title: "Arrêté approuvant le règlement du 30 mars 2017 sur l’exécution des peines sous la forme de la semi-détention (Règlement sur la semi-détention)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/51266/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/51268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9723"
 format: "pdf"
 ---
@@ -45,6 +45,42 @@ La chancelière : Gladys Winkler Docourt
 
 349.14
 
+Arrêté
+approuvant la modification du règlement du 30 mars 2017
+sur l’exécution des peines sous la forme de la semidétention (Règlement sur la semi-détention)
+du 3 septembre 2019
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat du 10 avril 2006 sur l’exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins,
+vu l'article 45 de la loi du 2 octobre 2013 sur l’exécution des peines et
+mesures2),
+
+Article premier 1 La modification du 4 avril 2019 du règlement du 30 mars
+2017 sur l’exécution des peines sous la forme de la semi-détention
+(Règlement sur la semi-détention), adoptée par la Conférence latine des
+autorités cantonales compétentes en matière d’exécution des peines et des
+mesures, est approuvée.
+2 L'article 5 du règlement est modifié comme il suit :
+
+…7)
+Art. 2 Le présent arrêté entre en vigueur immédiatement.
+Delémont, le 3 septembre 2019
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Jacques Gerber
+La chancelière : Gladys Winkler Docourt
+
+2
+
+349.14
+
 Annexe
 Règlement sur l’exécution des peines sous la forme de la
 semi-détention (Règlement sur la semi-détention)
@@ -82,7 +118,7 @@ continue son activité ou son travail à l’extérieur de l’établissement au
 conditions fixées par l’établissement.
 2 Elle passe ses heures de loisirs et de repos dans l’établissement.
 
-2
+3
 
 349.14
 
@@ -117,9 +153,8 @@ semi-détention :
 a) une demande de la personne condamnée;
 b) pas de crainte qu’elle ne s’enfuie;
 c) pas de crainte qu’elle ne commette d’autres infractions;
-d) une autorisation de séjour en Suisse et le droit de travailler, de suivre une
-formation ou d’exercer une activité au sens de la lettre f, deuxième phrase,
-ci-dessous;
+d) être admis à travailler, à suivre une formation ou à exercer une activité au
+sens de la lettre f, deuxième phrase, ci-dessous;8)
 e) pas d’expulsion en vertu des articles 66a et 66abis CP3);
 f) la poursuite de l’activité professionnelle ou d’une formation reconnue avec
 un taux d’occupation d’au moins 20 heures par semaine. Le travail
@@ -129,7 +164,7 @@ d’occupation ou toute autre occupation structurée sont réputés
 g) des garanties quant au respect des conditions-cadre de la semi-détention
 et du règlement de l’établissement d’exécution.
 
-3
+4
 
 349.14
 
@@ -182,7 +217,7 @@ coopérer et de communiquer, de non-observation des délais, de remise de
 documents incomplets, ainsi qu’en présence de circonstances qui excluent
 d’emblée une forme d’exécution alternative.
 
-4
+5
 
 349.14
 
@@ -233,7 +268,7 @@ b) se rendre sur le lieu d'activité ou de formation du condamné.
 
 une autre autorité.
 
-5
+6
 
 349.14
 
@@ -296,7 +331,7 @@ son comportement, l'autorité dont il dépend peut révoquer le régime de la
 semi-détention et ordonner, avec effet immédiat, l'exécution du solde de peine
 en régime ordinaire.
 
-6
+7
 
 349.14
 2 Dans les cas graves, la révocation peut être ordonnée sans avertissement
@@ -347,7 +382,7 @@ Principe
 Art. 20 1 La personne qui bénéficie de ce régime doit payer une participation
 aux frais d'exécution de la peine.
 
-7
+8
 
 349.14
 2 Le montant de cette participation est fixé par la Conférence.
@@ -400,7 +435,7 @@ Art. 23 La personne détenue peut demander à renoncer à poursuivre le
 régime de la semi-détention. Dans ce cas, le solde de la peine est exécuté, en
 principe immédiatement, dans un établissement ouvert ou fermé.
 
-8
+9
 
 349.14
 
@@ -443,7 +478,7 @@ entrée en vigueur, mais dont l'exécution n'a pas encore débuté.
 la procédure qui lui est propre.
 Suivent les signatures
 
-9
+10
 
 349.14
 
@@ -455,6 +490,9 @@ Suivent les signatures
 
 6)
 
+7)
+8)
+
 RSJU 349.1
 RSJU 341.1
 RS 311.0
@@ -463,5 +501,11 @@ Le principe brut signifie que l’examen des conditions temporelles se fonde sur
 la peine prononcée, sans imputation de la détention déjà effectuée.
 Le principe net signifie que l’examen des conditions temporelles se fonde sur la durée de
 la peine prononcée, avec imputation de la détention déjà effectuée.
+Texte inséré dans le règlement en annexe
+Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 3 septembre 2019
 
-10
+11
+
+349.14
+
+12
