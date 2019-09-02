@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.15"
 title: "Arrêté approuvant le règlement du 30 mars 2017 sur l’exécution des peines sous la forme du travail d’intérêt général (Règlement sur le TIG)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/51260/fr"
+version: "2019-09-03"
+source: "https://www.lexfind.ch/tolv/51262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9722"
 format: "pdf"
 ---
@@ -41,6 +41,43 @@ La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
 
 1
+
+349.15
+
+Arrêté
+approuvant la modification du règlement du 30 mars 2017
+sur l’exécution des peines sous la forme du travail d'intérêt
+général (Règlement sur le TIG)
+du 3 septembre 2019
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat du 10 avril 2006 sur l’exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins,
+vu l'article 45 de la loi du 2 octobre 2013 sur l’exécution des peines et
+mesures2),
+arrête :
+
+Article premier 1 La modification du 4 avril 2019 du règlement du 30 mars
+2017 sur l’exécution des peines sous la forme du travail d'intérêt général
+(Règlement sur le TIG), adoptée par la Conférence latine des autorités
+cantonales compétentes en matière d’exécution des peines et des mesures,
+est approuvée.
+2 La lettre d de l'article 6 du règlement est abrogée.
+
+Art. 2 Le présent arrêté entre en vigueur immédiatement.
+Delémont, le 3 septembre 2019
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Jacques Gerber
+La chancelière : Gladys Winkler Docourt
+
+2
 
 349.15
 
@@ -83,7 +120,7 @@ Art. 2 1 Le TIG doit être accompli au profit d’institutions sociales, d’œu
 d’utilité publique ou de personnes dans le besoin.
 2 Le condamné exécute son TIG durant son temps libre.
 
-2
+3
 
 349.15
 3 Il n’est pas rémunéré.
@@ -130,14 +167,14 @@ Art. 6 Les conditions suivantes doivent être remplies pour bénéficier du TIG 
 a) une demande de la personne condamnée;
 b) pas de crainte qu’elle ne s’enfuie;
 c) pas de crainte qu’elle ne commette d’autres infractions;
-d) une autorisation de séjour en Suisse;
+d) …11);
 e) pas d’expulsion en vertu des articles 66a et 66abis CP3);
 f) l’autorisation de la personne condamnée de communiquer à l’employeur10)
 l’infraction qui a conduit à la sanction;
 g) des garanties quant au respect des conditions-cadre posées par l’autorité
 d’exécution et par l’entreprise d’engagement.
 
-3
+4
 
 349.15
 
@@ -195,7 +232,7 @@ travailler et l’annonce de la fin de l’engagement.
 
 semaine au minimum.
 
-4
+5
 
 349.15
 
@@ -258,7 +295,7 @@ a) n’effectue pas le travail dans les délais;
 b) possède ou consomme des produits stupéfiants;
 c) ne respecte pas une obligation qui lui a été faite.
 
-5
+6
 
 349.15
 
@@ -313,7 +350,7 @@ Art. 20 La personne condamnée assume elle-même les frais liés à
 l’accomplissement du TIG, notamment les frais de déplacement entre le
 domicile et le lieu de travail et les frais des repas.
 
-6
+7
 
 349.15
 
@@ -366,7 +403,7 @@ RSJU 341.1
 RS 311.0
 RS 311.01
 
-7
+8
 
 349.15
 
@@ -389,6 +426,11 @@ la peine prononcée, sans imputation de la détention déjà effectuée.
 la peine prononcée, avec imputation de la détention déjà effectuée.
 10) Est un employeur au sens du présent règlement toute institution ou personne auprès de
 laquelle une personne condamnée exécute un TIG.
+11) Abrogée par l'article premier, alinéa 2, de l'arrêté du 3 septembre 2019
 5)
 
-8
+9
+
+349.15
+
+10
