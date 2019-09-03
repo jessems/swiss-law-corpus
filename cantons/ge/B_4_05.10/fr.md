@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2019-08-28"
-source: "https://www.lexfind.ch/tolv/169823/fr"
+version: "2019-09-04"
+source: "https://www.lexfind.ch/tolv/169824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ c) la direction des affaires internationales, qui comprend :
 2 Les organismes suivants sont rattachés administrativement au département présidentiel :
 a) le groupe de confiance;
 b) le préposé cantonal à la protection des données et à la transparence;
-c) le gestionnaire risques Etat;
+c) le responsable de la gestion globale des risques de l'Etat; (10)
 d) le bureau de l’Amiable compositeur;
 e) l’instance cantonale de médiation.
 3 Les organismes suivants sont placés sous la surveillance du département présidentiel :
@@ -57,7 +57,7 @@ Art. 3 Finances et ressources humaines (DF)
 a) le secrétariat général, qui comprend :
 1° la direction financière,
 2° la direction des ressources humaines,
-3° la direction de l'organisation et de la sécurité de l'information, de la logistique et du contrôle interne;
+3° la direction de l'organisation et de la sécurité de l'information, de la logistique et de la gestion des risques et de la qualité; (10)
 b) la direction générale des finances de l’Etat, qui comprend :
 1° la direction finance et comptabilité de l’Etat de Genève,
 2° la direction de la trésorerie générale de l’Etat de Genève,
@@ -69,7 +69,7 @@ c) la direction générale de l’administration fiscale cantonale, qui comprend
 3° la direction de la perception,
 4° la direction du contrôle,
 5° la direction des affaires fiscales,
-6° la direction du contrôle interne et des services généraux,
+6° la direction des affaires financières et des activités de support, (10)
 7° la direction des affaires juridiques;
 d) la direction générale de l’office du personnel de l’Etat, qui comprend :
 1° la direction administration et finances,
@@ -80,7 +80,7 @@ g) l’office cantonal des poursuites, qui comprend :
 1° la direction de la préexécution,
 2° la direction des saisies et séquestres,
 3° la direction des caisses et services généraux,
-4° la direction financière et du contrôle interne,
+4° la direction financière et de la gestion des risques et de la qualité, (10)
 5° la direction juridique et de la formation; (5)
 h) l’office cantonal des faillites, qui comprend :
 1° la direction de l’exécution forcée I,
@@ -102,11 +102,11 @@ a) le secrétariat général, qui comprend :
 1° l'unité des Hautes écoles,
 2° la direction des finances,
 3° la direction des ressources humaines,
-4° la direction du contrôle interne et de la gestion des risques,
+4° la direction de la gestion des risques et de la qualité, (10)
 5° la direction de la logistique,
+
 6° la direction de l'organisation et de la sécurité de l'information,
 7° la direction des affaires juridiques;
-
 b) le service de médiation scolaire;
 c) le service de l’enseignement privé;
 d) le service de la recherche en éducation;
@@ -158,7 +158,7 @@ a) le secrétariat général, qui comprend :
 1° la direction des ressources humaines,
 2° la direction des finances,
 3° la direction de l'organisation, de la sécurité de l'information et de la logistique,
-4° la direction du contrôle interne,
+4° la direction de la gestion des risques et de la qualité, (10)
 5° la direction juridique,
 6° la direction administrative; (7)
 b) le corps de police, qui comprend :
@@ -210,10 +210,10 @@ g) l’office cantonal de l’inspection et des relations du travail, qui compre
 3° le service de police du commerce et de lutte contre le travail au noir,
 4° le registre du commerce;
 h) la direction générale de la santé, qui comprend :
+
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
 3° le service du médecin cantonal;
-
 4° le service du réseau de soins, (6)
 5° le service de la santé numérique, de l'économie de la santé et de la planification. (6)
 2 Les organismes suivants sont placés sous la surveillance du département :
@@ -228,7 +228,7 @@ Art. 6 Territoire (DT)
 a) le secrétariat général, qui comprend :
 1° les finances,
 2° les ressources humaines,
-3° le contrôle interne,
+3° la gestion des risques et de la qualité, (10)
 4° la logistique,
 5° l'organisation et la sécurité de l'information,
 6° la direction générale du projet Praille-Acacias-Vernets (PAV),
@@ -285,7 +285,7 @@ Art. 7 Infrastructures (DI)
 a) le secrétariat général, qui comprend :
 1° les finances,
 2° les ressources humaines, (3)
-3° le contrôle interne,
+3° la gestion des risques et de la qualité, (10)
 4° la logistique,
 5° l’organisation et la sécurité de l’information;
 b) l’office cantonal des transports, qui comprend :
@@ -309,11 +309,11 @@ e) l’office cantonal des bâtiments, qui comprend : (3)
 5° la direction pilotage et finance,
 6° la direction transversale et support;
 f) l’office cantonal des systèmes d’information et du numérique, qui comprend : (3)
+
 1° la direction des services aux clients,
 2° la direction des services d’infrastructure,
 3° la direction des services à l'utilisateur,
 4° la direction des services transversaux.
-
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Transports publics genevois (TPG);
 b) la Compagnie générale de navigation sur le Lac Léman (CGN);
@@ -324,7 +324,7 @@ Art. 8 (5) Développement économique (DDE)
 a) le secrétariat général, qui comprend :
 1° la direction des finances,
 2° la direction des ressources humaines,
-3° la direction du contrôle interne,
+3° la direction de la gestion des risques et de la qualité, (10)
 4° la direction de l’organisation, de la sécurité de l'information et de la logistique,
 5° la direction juridique,
 6° la direction administrative,
@@ -345,7 +345,7 @@ a) le secrétariat général, qui comprend :
 – les finances,
 – la logistique et les archives,
 – l’organisation et la sécurité de l'information,
-3° le contrôle interne;
+3° le service de la gestion des risques et de la qualité; (10)
 b) l'office de l'action, de l'insertion et de l'intégration sociales, qui comprend : (4)
 1° le service des prestations complémentaires,
 2° le service de l’assurance-maladie,
@@ -372,7 +372,7 @@ Art. 10 Chancellerie d’Etat (CHA)
 La chancellerie d’Etat comprend :
 a) le service des finances;
 b) le service administratif et ressources humaines;
-c) le contrôle interne;
+c) la gestion des risques et de la qualité; (10)
 d) le service de la logistique et archives;
 e) la direction du support et des opérations de vote, qui comprend :
 1° le service organisation et sécurité de l’information,
@@ -430,12 +430,14 @@ Entrée en vigueur
 12.06.2019
 17.07.2019
 21.08.2019
+28.08.2019
 
 01.02.2019
 06.03.2019
 19.06.2019
 24.07.2019
 28.08.2019
+04.09.2019
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
@@ -452,3 +454,4 @@ a. : 9/1d
 7. n.t. : 4/1g, 5/1a
 8. n.t. : 2/1
 9. n.t. : 3/1f
+10. n.t. : 2/2c, 3/1a 3°, 3/1c 6°, 3/1g 4°, 4/1a 4°, 5/1a 4°, 6/1a 3°, 7/1a 3°, 8/1a 3°, 9/1a 3°, 10/c
