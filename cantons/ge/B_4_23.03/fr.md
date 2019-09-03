@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 23.03"
 title: "Règlement sur l'organisation et la gouvernance des systèmes d'information et de communication"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/179944/fr"
+version: "2019-09-04"
+source: "https://www.lexfind.ch/tolv/190238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31883"
 format: "pdf"
 ---
@@ -96,13 +96,13 @@ a) de l’élaboration, puis de la concrétisation :
 1° de la stratégie des systèmes d’information et de communication de l’administration cantonale,
 2° de la politique de sécurité de l’information;
 b) du développement, de l’entretien, de l’exploitation et du retrait des systèmes d’information et de communication de l’administration cantonale;
+
 c) d’élaborer et de gérer les budgets de fonctionnement et les crédits d’investissement relatifs aux systèmes d’information et de communication;
 d) d’élaborer et de piloter le système de contrôle interne :
 1° des systèmes d’information et de communication de l’administration cantonale, et en particulier,
 2° de la sécurité de l’information, en identifiant et en évaluant les risques;
 e) d’élaborer les règlements et directives en matière de systèmes d’information et de communication, en particulier dans le domaine de la sécurité de l’information;
 f) de préaviser tout projet de loi ou de règlement ayant des conséquences sur les systèmes d’information et de communication;
-
 g) de conduire les projets relatifs aux systèmes d’information et de communication, et d’en gérer le portefeuille;
 h) de l’élaboration, puis du suivi des plans directeurs; (3)
 i) d’assurer le bon fonctionnement, le cycle de vie technique, la cohérence, l’efficience, la compatibilité et l’interopérabilité des systèmes d’information et de communication;
@@ -184,6 +184,7 @@ par le responsable LIPAD du département et l’office cantonal(5).
 Art. 11(3) Direction départementale chargée de l’organisation et de la sécurité de l’information
 1 Chaque département désigne une direction départementale chargée de l’organisation et de la sécurité de l’information (ci-après : la direction départementale).
 2 En matière de systèmes d’information et de communication, la direction départementale a pour missions :
+
 a) de prendre en compte les objectifs de politique publique sur l’organisation, la circulation et le traitement de l’information au sein du département;
 b) d’élaborer, puis de concrétiser des stratégies « métier » ou départementales :
 1° selon les règles et l’organisation de son département,
@@ -196,7 +197,6 @@ c) de coordonner et de promouvoir au sein du département :
 d) de tenir à jour ses plans directeurs, avec les différents offices de son département et l’office cantonal (5);
 e) de communiquer à l’office cantonal (5):
 1° de manière anticipée, l’évolution des besoins de son département et en particulier les modifications légales ainsi que les décisions des autorités politiques qui nécessiteront
-
 une intervention de l’office cantonal(5),
 2° les problèmes majeurs ou récurrents rencontrés par les différents offices de son département;
 f) de conseiller et d’aider les différents offices de son département dans les activités décrites à l’article 10, en particulier, pour l'expression des besoins et l'accompagnement aux
@@ -215,8 +215,8 @@ l’information ainsi que des directives y relatives, et après validation par l
 4° de contribuer avec l’office cantonal(5) à la sensibilisation du personnel à la sécurité de l’information et à la protection des données,
 5° d’aider les maîtres de fichiers dans la définition de leurs besoins en matière de sécurité de l’information et des autorisations d’accès aux données ainsi que dans
 l’application de la loi sur l’information,
-6° d’identifier les risques et contrôles relatifs aux systèmes d'information et de communication avec l'office ou la personne chargée du contrôle interne du département, en
-collaboration avec l’office cantonal(5);
+6° d’identifier les risques et contrôles relatifs aux systèmes d'information et de communication avec l'office ou la personne chargée de la gestion des risques et de la qualité
+du département, en collaboration avec l’office cantonal;(6)
 b) de communiquer à l’office cantonal (5) :
 1° la définition des besoins du département en matière de sécurité de l’information, sur la base d’une analyse des risques,
 2° les failles et faiblesses en matière de sécurité de l’information constatées dans son département, en particulier lors d'audits; (3)
@@ -270,6 +270,7 @@ c) du directeur général des systèmes d’information et du numérique (4).
 3 Les membres absents ne peuvent pas se faire remplacer.
 4 Le président du comité de sécurité de l’information (ci-après : comité) participe aux séances de la commission, à titre consultatif et pour assurer la circulation de l’information avec
 l’organe qu’il représente.
+
 Art. 17 Désignation des membres de la commission
 1 Les départements et la chancellerie d’Etat désignent leur représentant.
 2 Ils doivent être choisis par leur hiérarchie :
@@ -286,7 +287,6 @@ a) dans la mesure du possible, de manière consensuelle;
 b) dans tous les cas, en veillant à l’intérêt général de l’Etat avant celui particulier des départements et de l’office cantonal (5).
 2 Si nécessaire, un vote est organisé, à la majorité simple des membres présents.
 3 Les membres s’abstiennent de voter sur tout projet concernant leur département.
-
 4 Le président :
 a) s’abstient systématiquement lors des votes;
 b) dispose toutefois d’un droit de veto lorsqu’une décision :
@@ -352,6 +352,7 @@ b) d’un membre de chaque pouvoir qui dispose d’une convention spéciale, en 
 c) de 2 représentants de l’office cantonal (5), désignés par le directeur général des systèmes d’information et du numérique (4);
 d) du directeur chargé de la sécurité de l’information à l’office cantonal (5).
 2 Un membre absent peut se faire remplacer par un autre représentant de son organisation.
+
 3 Le comité est présidé par le directeur chargé de la sécurité de l’information à l’office cantonal (5).
 4 Sont systématiquement invités aux séances du comité, mais s’abstiennent lors des prises de décision :
 a) les responsables de la sécurité de l’information de la police et de l’informatique pédagogique;
@@ -372,7 +373,6 @@ Art. 28 Principes
 a) les objectifs de politiques publiques et les décisions du Conseil d’Etat;
 b) la stratégie des systèmes d’information et de communication de l’administration cantonale ainsi que la politique de sécurité de l’information, validées par le Conseil d’Etat;
 c) les dispositions légales et réglementaires,
-
 selon une méthode validée par le Conseil d’Etat, sur proposition du conseiller d’Etat chargé des systèmes d’information et de communication.
 2 Le processus de priorisation des besoins de l’administration cantonale en matière de systèmes d’information et de communication fait l’objet d’une directive validée par la commission.
 3 Sont prises en charge directement par l’office cantonal (5), selon son appréciation de l’opportunité et dans la limite des ressources humaines et financières à sa disposition :
@@ -434,6 +434,7 @@ a) la préservation :
 2° de la continuité des activités de l’administration cantonale qui dépendent des systèmes d'information et de communication,
 3° des ressources matérielles et immatérielles;
 b) la maîtrise des risques, conformément aux besoins de l’Etat;
+
 c) l’application et le contrôle des dispositions légales et réglementaires, notamment en matière de protection des données personnelles.
 Art. 35 Elaboration d’une politique de sécurité de l’information
 1 Les principes directeurs de la sécurité de l’information sont déclinés en objectifs et en mesures générales dans une « politique de sécurité de l’information ».
@@ -475,16 +476,21 @@ R sur l'organisation et la gouvernance des systèmes d'information et de communi
 
 Modifications :
 1. n.t. : 8/2, 12/2b 2°
-28.05.2014 01.06.2014
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-01.09.2014 01.09.2014
 3. n. : 3/4k, 10/3;
-16.05.2018 23.05.2018
 n.t. : 6/1h, 10/1e, 11, 12/1, 12/2 phr. 1, 12/2b 2°, 13/4j, 18/5, 20, 21/1a, 28/3b, 32/3b, 33/3;
 a. : 12/3, 12/4, 19, 23, 27, 38, 39
 4. n.t. : rectification selon 7C/1, B 2 05 (2/2 phr. 1, 2/3, section 2 du chap. II, 16/1c, 16/2, 17/4, 21/1c, 21/1e, 21/2, 25/1c, 25/4c, 28/3a 3°, 31 phr. 1, 32/2b)
+
+28.05.2014 01.06.2014
+01.09.2014 01.09.2014
+16.05.2018 23.05.2018
+
 04.09.2018 04.09.2018
+
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2 phr. 1, 2/3, 3/4b, 3/4f, section 2 du chap. II, 5, 6/1 phr. 1, 6/2, 7/1 phr. 1, 7/4, 7/5, 8/1 phr. 1, 8/2, 9/1, 9/2, 9/4, 10/1a, 10/1e,
 15.11.2018 15.11.2018
 10/1f 1°, 10/1g, 10/2d, 10/3, 11/2b 2°, 11/2c 2°, 11/2c 3°, 11/2d, 11/2e phr. 1, 11/2e 1°, 12/2a 2°, 12/2a 4°, 12/2a 6°, 12/2b phr. 1, 12/2c, 12/2d, 13/1, 13/4g, 13/4j, 15/a, 18/1b,
 18/5, 20/a phr. 1, 20/c phr. 1, 21/1c, 21/1d, 21/2, 22/2, 24/a phr. 1, 24/b phr. 1, 25/1c, 25/1d, 25/3, 26/2, 28/3 phr. 1, 28/4, 29/1 phr.1, 29/2, 30/2, 33/1)
+6. n.t. : 12/2a 6°
+28.08.2019 04.09.2019
