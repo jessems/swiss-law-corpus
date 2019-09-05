@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protocollo del 2014 dell' 11 giugno 2014 relativo alla Convenzione sul lavoro forzato del 1930"
 lang: "it"
-version: "2019-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20190415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-143-20190415-it-pdf-a.pdf"
+version: "2019-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20190906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-143-20190906-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 17 marzo 20171
 Strumento di ratifica svizzero depositato il 28 settembre 2017
 Entrato in vigore il 28 settembre 2018
 
-(Stato 15 aprile 2019)
+(Stato 6 settembre 2019)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro,
 convocata a Ginevra dal Consiglio di amministrazione dell’Ufficio Internazionale
@@ -285,25 +285,28 @@ RS 0.120
 
 Conv. sul lavoro forzato del 1930. Prot. del 2014
 
-Campo d’applicazione il 15 aprile 201923
+Campo d’applicazione il 6 settembre 201923
 Stati partecipanti
 
 Ratifica
 
 Argentina
 Bosnia ed Erzegovina
+Canada
 Ceca, Repubblica
 Cipro
 Danimarca
 Estonia
 Finlandia
 Francia
+Germania
 Giamaica
 Gibuti
 Irlanda
 Islanda
 Israele
 Lettonia
+Madagascar
 Mali
 Malta
 Mauritania
@@ -317,24 +320,30 @@ Polonia
 Regno Unito
 Russia
 Spagna
+Sri Lanka
+Suriname
 Svezia
 Svizzera
 Thailandia
+Zimbabwe
 
 9 novembre
 9 agosto
+17 giugno
 9 giugno
 1° febbraio
 14 giugno
 24 novembre
 27 gennaio
 7 giugno
+19 giugno
 13 giugno
 9 marzo
 4 febbraio
 14 giugno
 11 ottobre
 7 dicembre
+11 giugno
 12 aprile
 14 febbraio
 9 febbraio
@@ -348,9 +357,12 @@ Thailandia
 22 gennaio
 17 gennaio
 20 settembre
+10 aprile
+3 giugno
 14 giugno
 28 settembre
 4 giugno
+22 maggio
 
 23
 
@@ -358,18 +370,21 @@ Entrata in vigore
 
 2016
 2018
+2019
 2016
 2017
 2017
 2016
 2017
 2016
+2019
 2017
 2018
 2019
 2017
 2018
 2017
+2019
 2016
 2019
 2016
@@ -383,24 +398,30 @@ Entrata in vigore
 2016
 2019
 2017
+2019
+2019
 2017
 2017
 2018
+2019
 
 9 novembre
 9 agosto
+17 giugno
 9 giugno
 1° febbraio
 17 giugno
 24 novembre
 27 gennaio
 7 giugno
+19 giugno
 13 giugno
 9 marzo
 4 febbraio
 14 giugno
 11 ottobre
 7 dicembre
+11 giugno
 12 aprile
 14 febbraio
 9 febbraio
@@ -414,24 +435,30 @@ Entrata in vigore
 22 gennaio
 17 gennaio
 20 settembre
+10 aprile
+3 giugno
 14 giugno
 28 settembre
 4 giugno
+22 maggio
 
 2017
 2019
+2020
 2017
 2018
 2018
 2017
 2018
 2017
+2020
 2018
 2019
 2020
 2018
 2019
 2018
+2020
 2017
 2020
 2017
@@ -445,12 +472,15 @@ Entrata in vigore
 2017
 2020
 2018
+2020
+2020
 2018
 2018
 2019
+2020
 
-RU 2018 981 e 2019 1293
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+RU 2018 981, 2019 1293 e 2945.
+Una versione del campo di applicazione aggiornata è pubblicata sul Sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 7
