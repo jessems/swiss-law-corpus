@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protocole de 2014 du 11 juin 2014 relatif à la convention sur le travail forcé, 1930"
 lang: "fr"
-version: "2019-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20190415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-143-20190415-fr-pdf-a.pdf"
+version: "2019-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20190906/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-143-20190906-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,34 +20,34 @@ Approuvé par l’Assemblée fédérale le 17 mars 20171
 Instrument de ratification suisse déposé le 28 septembre 2017
 Entré en vigueur le 28 septembre 2018
 
-(Etat le 15 avril 2019)
+(Etat le 6 septembre 2019)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
-Travail, et s’y étant réunie le 28 mai 2014, en sa 103e session;
+Travail, et s’y étant réunie le 28 mai 2014, en sa 103e session,
 reconnaissant que l’interdiction du travail forcé ou obligatoire fait partie des droits
 fondamentaux, et que le travail forcé ou obligatoire constitue une violation des droits
 humains et une atteinte à la dignité de millions de femmes et d’hommes, de jeunes
 filles et de jeunes garçons, contribue à perpétuer la pauvreté et fait obstacle à la
-réalisation d’un travail décent pour tous;
+réalisation d’un travail décent pour tous,
 reconnaissant le rôle fondamental joué par la convention (no 29) sur le travail forcé,
 19302 – ci-après désignée la «convention» – et la convention (no 105) sur l’abolition
 du travail forcé, 19573, dans la lutte contre toutes les formes de travail forcé ou
 obligatoire, mais que des lacunes dans leur mise en œuvre demandent des mesures
-additionnelles;
+additionnelles,
 rappelant que la définition du travail forcé ou obligatoire à l’art. 2 de la convention
 couvre le travail forcé ou obligatoire sous toutes ses formes et manifestations et
-qu’elle s’applique à tous les êtres humains sans distinction;
+qu’elle s’applique à tous les êtres humains sans distinction,
 soulignant qu’il est urgent d’éliminer le travail forcé ou obligatoire sous toutes ses
-formes et manifestations;
+formes et manifestations,
 rappelant que les Membres ayant ratifié la convention ont l’obligation de rendre le
 travail forcé ou obligatoire passible de sanctions pénales et de s’assurer que les
-sanctions imposées par la loi sont réellement efficaces et strictement appliquées;
-notant que la période transitoire prévue dans la convention a expiré et que les dispositions de l’art. 1, par. 2 et 3, et des art. 3 à 24 ne sont plus applicables;
+sanctions imposées par la loi sont réellement efficaces et strictement appliquées,
+notant que la période transitoire prévue dans la convention a expiré et que les dispositions de l’art. 1, par. 2 et 3, et des art. 3 à 24 ne sont plus applicables,
 reconnaissant que le contexte et les formes du travail forcé ou obligatoire ont changé
 et que la traite des personnes à des fins de travail forcé ou obligatoire, qui peut
 impliquer l’exploitation sexuelle, fait l’objet d’une préoccupation internationale
-grandissante et requiert des mesures urgentes en vue de son élimination effective;
+grandissante et requiert des mesures urgentes en vue de son élimination effective,
 notant qu’un nombre accru de travailleurs sont astreints au travail forcé ou obligatoire dans l’économie privée, que certains secteurs de l’économie sont particulièreRO 2018 981; FF 2016 6793
 1
 RO 2018 979
@@ -63,9 +63,9 @@ RS 0.822.720.5
 Protection des travailleurs
 
 ment vulnérables et que certains groupes de travailleurs sont davantage exposés au
-risque de devenir victimes de travail forcé ou obligatoire, en particulier les migrants;
+risque de devenir victimes de travail forcé ou obligatoire, en particulier les migrants,
 notant que la suppression effective et durable du travail forcé ou obligatoire contribue à assurer une concurrence loyale entre les employeurs ainsi qu’une protection
-pour les travailleurs;
+pour les travailleurs,
 rappelant les normes internationales du travail pertinentes, en particulier la convention (no 87) sur la liberté syndicale et la protection du droit syndical, 19484, la convention (no 98) sur le droit d’organisation et de négociation collective, 19495, la
 convention (no 100) sur l’égalité de rémunération, 19516, la convention (no 111)
 concernant la discrimination (emploi et profession), 19587, la convention (no 138)
@@ -76,7 +76,7 @@ convention (no 143) sur les travailleurs migrants (dispositions complémentaires
 la convention (no 181) sur les agences d’emploi privées, 1997, la convention (no 81)
 sur l’inspection du travail, 194711, et la convention (no 129) sur l’inspection du
 travail (agriculture), 1969, ainsi que la Déclaration de l’OIT relative aux principes et
-droits fondamentaux au travail (1998) et la Déclaration de l’OIT sur la justice sociale pour une mondialisation équitable (2008);
+droits fondamentaux au travail (1998) et la Déclaration de l’OIT sur la justice sociale pour une mondialisation équitable (2008),
 notant d’autres instruments internationaux pertinents, en particulier la Déclaration
 universelle des droits de l’homme (1948), le Pacte international relatif aux droits
 civils et politiques (1966)12, le Pacte international relatif aux droits économiques,
@@ -129,13 +129,13 @@ Conv. sur le travail forcé, 1930. Prot. de 2014
 0.822.713.91
 
 mination à l’égard des femmes (1979)20 et la Convention relative aux droits des
-personnes handicapées (2006)21;
+personnes handicapées (2006)21,
 après avoir décidé d’adopter diverses propositions visant à combler les lacunes dans
 la mise en œuvre de la convention et réaffirmé que les mesures de prévention et de
 protection et les mécanismes de recours et de réparation, tels que l’indemnisation et
 la réadaptation, sont nécessaires pour parvenir à la suppression effective et durable
 du travail forcé ou obligatoire, au titre du quatrième point à l’ordre du jour de la
-session;
+session,
 après avoir décidé que ces propositions prendraient la forme d’un protocole relatif à
 la convention,
 adopte, ce onzième jour de juin deux mille quatorze, le protocole ci-après, qui sera
@@ -246,7 +246,7 @@ convention, ou à tout moment après la ratification de celle-ci, en communiquan
 ratification formelle au Directeur général du Bureau international du Travail aux fins
 d’enregistrement.
 2. Le protocole entre en vigueur douze mois après que les ratifications de deux
-Membres ont été enregistrées par le Directeur général. Par la suite, le présent Protocole entre en vigueur pour chaque Membre douze mois après la date de l’enregistrement de sa ratification. A compter de ce moment, le Membre intéressé est lié
+Membres ont été enregistrées par le Directeur général. Par la suite, le présent Protocole entre en vigueur pour chaque Membre douze mois après la date de l’enregistrement de sa ratification. À compter de ce moment, le Membre intéressé est lié
 par la convention telle que complétée par les art. 1 à 7 du présent Protocole.
 Art. 9
 1. Tout Membre ayant ratifié le présent Protocole peut le dénoncer à tout moment
@@ -291,13 +291,15 @@ RS 0.120
 
 Conv. sur le travail forcé, 1930. Prot. de 2014
 
-Champ d’application le 15 avril 201923
-Etats parties
+Champ d’application le 6 septembre 201923
+États parties
 
 Ratification
 
+Allemagne
 Argentine
 Bosnie et Herzégovine
+Canada
 Chypre
 Danemark
 Djibouti
@@ -310,6 +312,7 @@ Islande
 Israël
 Jamaïque
 Lettonie
+Madagascar
 Mali
 Malte
 Mauritanie
@@ -323,12 +326,17 @@ Pologne
 République tchèque
 Royaume-Uni
 Russie
-Suisse
+Sri Lanka
 Suède
+Suisse
+Suriname
 Thaïlande
+Zimbabwe
 
+19 juin
 9 novembre
 9 août
+17 juin
 1er février
 14 juin
 9 mars
@@ -341,6 +349,7 @@ Thaïlande
 11 octobre
 13 juin
 7 décembre
+11 juin
 12 avril
 14 février
 9 février
@@ -354,16 +363,21 @@ Thaïlande
 9 juin
 22 janvier
 17 janvier
-28 septembre
+10 avril
 14 juin
+28 septembre
+3 juin
 4 juin
+22 mai
 
 23
 
 Entrée en vigueur
 
+2019
 2016
 2018
+2019
 2017
 2017
 2018
@@ -376,6 +390,7 @@ Entrée en vigueur
 2018
 2017
 2017
+2019
 2016
 2019
 2016
@@ -389,12 +404,17 @@ Entrée en vigueur
 2016
 2016
 2019
+2019
 2017
 2017
+2019
 2018
+2019
 
+19 juin
 9 novembre
 9 août
+17 juin
 1er février
 17 juin
 9 mars
@@ -407,6 +427,7 @@ Entrée en vigueur
 11 octobre
 13 juin
 7 décembre
+11 juin
 12 avril
 14 février
 9 février
@@ -420,12 +441,17 @@ Entrée en vigueur
 9 juin
 22 janvier
 17 janvier
-28 septembre
+10 avril
 14 juin
+28 septembre
+3 juin
 4 juin
+22 mai
 
+2020
 2017
 2019
+2020
 2018
 2018
 2019
@@ -438,6 +464,7 @@ Entrée en vigueur
 2019
 2018
 2018
+2020
 2017
 2020
 2017
@@ -451,11 +478,14 @@ Entrée en vigueur
 2017
 2017
 2020
+2020
 2018
 2018
+2020
 2019
+2020
 
-RO 2018 981 et 2019 1293.
+RO 2018 981, 2019 1293 2945.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
