@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.227"
 title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/1475/show_as_json"
+version: "2019-09-07"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/1646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18558"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF
 
-vom 30.08.2010 (Stand 01.01.2018)
+vom 30.08.2010 (Stand 07.09.2019)
 
 # 1. Allgemeines
 
@@ -25,9 +25,9 @@ vom 30.08.2010 (Stand 01.01.2018)
 
 <sup>1</sup> Die Ausbildung umfasst 5 400 Lernstunden während sechs Semestern.
 
-<sup>2</sup> Für Personen, die über einen eidgenössischen Fähigkeitsausweis als Fachperson Gesundheit verfügen, kann sie auf vier Semester mit 3 600 Lernstunden verkürzt werden. \*
+<sup>2</sup> Für Personen, die über ein eidgenössisches Fähigkeitszeugnis als Fachfrau/Fachmann Gesundheit oder einen gleichwertigen Abschluss verfügen, kann sie auf vier Semester mit 3 600 Lernstunden verkürzt werden. \*
 
-<sup>3</sup> Vorleistungen können individuell angerechnet werden.
+<sup>3</sup> Andere Vorleistungen können individuell angerechnet werden. \*
 
 <sup>4</sup> Die Ausbildung kann in Teilzeit absolviert werden.
 
@@ -39,11 +39,9 @@ vom 30.08.2010 (Stand 01.01.2018)
 
 ###### § 4 \* Ausbildungsvereinbarung
 
-<sup>1</sup> Das Bildungszentrum für Gesundheit und Soziales schliesst mit den Praktikumsbetrieben eine Ausbildungsvereinbarung ab. Diese regelt die gegenseitigen Verpflichtungen.
+<sup>1</sup> Das BfGS schliesst mit den Praktikumsbetrieben eine Ausbildungsvereinbarung ab. Diese regelt die gegenseitigen Verpflichtungen. \*
 
-###### § 5 Ausbildungsplan
-
-<sup>1</sup> Die Ausbildung besteht aus theoretischem Unterricht und aus Praktika.
+###### § 5 \* …
 
 # 2. Zulassungsbedingungen
 
@@ -51,17 +49,17 @@ vom 30.08.2010 (Stand 01.01.2018)
 
 <sup>1</sup> Die Aufnahme wird von folgenden Voraussetzungen abhängig gemacht:
 
-- 1. erfolgreicher Abschluss einer Ausbildung auf Sekundarstufe II;
+- 1. \* erfolgreicher Abschluss einer Ausbildung auf Sekundarstufe II, mindestens auf Stufe Eidgenössisches Fähigkeitszeugnis;
 - 2. bestandene Eignungsabklärung;
-- 3. Vertrag mit einem vom Bildungszentrum für Gesundheit und Soziales (BfGS) anerkannten Praktikumsbetrieb;
+- 3. \* Vertrag mit einem vom BfGS anerkannten Praktikumsbetrieb;
 - 4. ausreichende physische und psychische Gesundheit.
 
 ###### § 7 Zulassung zur verkürzten Ausbildung
 
 <sup>1</sup> Die Aufnahme in den verkürzten Ausbildungsgang wird zusätzlich von folgenden Voraussetzungen abhängig gemacht:
 
-- 1. \* Besitz eines eidgenössischen Fähigkeitszeugnisses als Fachperson Gesundheit;
-- 2. Notendurchschnitt von mindestens 5.0 im Zeugnis des vierten Semesters der Lehre;
+- 1. \* Besitz eines eidgenössischen Fähigkeitszeugnisses als Fachfrau/Fachmann Gesundheit;
+- 2. \* Notendurchschnitt von mindestens 5.0 im Zeugnis des vierten Semesters der beruflichen Grundbildung;
 - 3. Empfehlung der Berufsfachschule und des Lehrbetriebes oder mindestens zweijährige Berufserfahrung.
 
 ###### § 8 Eignungsabklärung
@@ -74,15 +72,15 @@ vom 30.08.2010 (Stand 01.01.2018)
 
 <sup>2</sup> Zur Beurteilung können neben dem Bewerbungsdossier weitere Unterlagen und Referenzauskünfte beigezogen werden.
 
-###### § 9 Ergebnis der Eignungsabklärung
+<sup>3</sup> Ist das Resultat der Eignungsabklärung ungenügend, ist es auf Antrag mit den Kandidatinnen und Kandidaten zu besprechen. Das Gespräch ist zu protokollieren. \*
 
-<sup>1</sup> Ist das Resultat der Eignungsabklärung ungenügend, ist es mit den Kandidatinnen und Kandidaten zu besprechen. Das Gespräch ist zu protokollieren.
+###### § 9 \* …
 
 # 3. Kompetenznachweise (Promotion)
 
 ###### § 10 Zeitpunkt
 
-<sup>1</sup> Am Ende jedes Ausbildungsjahres wird festgestellt, ob jemand die erforderlichen Kompetenznachweise erbracht hat.
+<sup>1</sup> Am Ende jedes Ausbildungsjahres wird festgestellt, ob die erforderlichen Kompetenznachweise erbracht wurden. \*
 
 ###### § 11 Kompetenznachweise
 
@@ -104,7 +102,7 @@ vom 30.08.2010 (Stand 01.01.2018)
 
 ###### § 14 Leistungsprüfungen
 
-<sup>1</sup> Die Leistungsprüfungen erfolgen in Form von schriftlichen und mündlichen Prüfungen sowie als Fertigkeitsprüfungen.
+<sup>1</sup> Die Leistungsprüfungen erfolgen in Form von schriftlichen und mündlichen Prüfungen sowie von Fertigkeitsprüfungen. \*
 
 ###### § 15 Beurteilungsraster
 
@@ -127,6 +125,8 @@ vom 30.08.2010 (Stand 01.01.2018)
 
 <sup>2</sup> Mit Ausnahme des ersten Praktikums kann ein nicht bestandenes Praktikum einmal wiederholt werden.
 
+<sup>3</sup> Das erste Praktikum kann nicht wiederholt werden. \*
+
 ###### § 18 Ausschluss
 
 <sup>1</sup> Erbringt jemand auch nach der Wiederholung den geforderten Kompetenznachweis nicht, kann die Ausbildung nicht weitergeführt werden.
@@ -141,41 +141,29 @@ vom 30.08.2010 (Stand 01.01.2018)
 
 <sup>1</sup> Das Rektorat organisiert das Qualifikationsverfahren.
 
+<sup>2</sup> Das Qualifikationsverfahren richtet sich nach den Vorgaben des massgeblichen Rahmenlehrplans. \*
+
 ###### § 21 Zulassung
 
-<sup>1</sup> Zum Qualifikationsverfahren wird zugelassen, wer die erforderlichen Kompetenznachweise erbracht hat.
-
 ###### § 22 Umfang des Qualifikationsverfahrens
-
-<sup>1</sup> Das Qualifikationsverfahren umfasst folgende Prüfungsteile:
-
-- 1. Praxisorientierte Diplomarbeit;
-- 2. Prüfungsgespräch von mindestens 30 Minuten;
-- 3. Praktikumsqualifikation.
 
 ###### § 23 Beurteilung
 
 <sup>1</sup> Die Diplomarbeit wird von zwei Lehrpersonen beurteilt.
 
-<sup>2</sup> Das Praktikum wird vom Praktikumsbetrieb beurteilt.
+<sup>2–3</sup> … \*
 
-<sup>3</sup> Am Prüfungsgespräch und dessen Bewertung sind eine neutrale Expertin oder ein neutraler Experte der Praktikumsbetriebe beteiligt.
-
-###### § 24 Bestehen des Qualifikationsverfahrens
-
-<sup>1</sup> Das abschliessende Qualifikationsverfahren ist bestanden, wenn die drei Prüfungsteile gemäss § 22 mit mindestens einem E-Prädikat beurteilt wurden.
+###### § 24 \* …
 
 ###### § 25 Wiederholung
 
-<sup>1</sup> Die ungenügend beurteilte Diplomarbeit kann einmal nachgebessert werden.
+<sup>1</sup> Ist das abschliessende Qualifikationsverfahren definitiv nicht bestanden, kann das letzte Ausbildungsjahr einmal wiederholt werden. \*
 
-<sup>2</sup> Das nicht bestandene Prüfungsgespräch kann einmal wiederholt werden.
-
-<sup>3</sup> Das nicht bestandene Praktikum kann frühestens sechs Monate nach der ersten Durchführung wiederholt werden.
+<sup>2–3</sup> … \*
 
 ###### § 26 \* Diplom
 
-<sup>1</sup> Wer alle Prüfungsteile bestanden und nicht mehr als 10 % der Ausbildungszeit versäumt hat, erhält ein vom Amt für Berufsbildung und vom BfGS unterzeichnetes Diplom als „dipl. Pflegefachfrau/dipl. Pflegefachmann HF“.
+<sup>1</sup> Wer alle Prüfungsteile bestanden und nicht mehr als 10 % der Ausbildungszeit versäumt hat, erhält ein von der zuständigen Regierungsrätin oder dem zuständigen Regierungsrat und vom BfGS unterzeichnetes Diplom als „dipl. Pflegefachfrau/dipl. Pflegefachmann HF“. \*
 
 # 5. Schlussbestimmungen
 
@@ -183,9 +171,7 @@ vom 30.08.2010 (Stand 01.01.2018)
 
 ###### § 28 ...[^1]
 
-###### § 29 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt mit der Publikation im Amtsblatt in Kraft[^2].
+###### § 29 \* …
 
 ABl. 36/2010
 
@@ -196,15 +182,38 @@ ABl. 36/2010
 | Erlass | 30.08.2010 | 11.09.2011 | Erstfassung | ABl. 36/2010 |
 | § 1 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 2 Abs. 2 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
+| § 2 Abs. 2 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
+| § 2 Abs. 3 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
 | § 3 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 3 | 08.12.2017 | 01.01.2018 | Titel geändert | 50/2017 |
 | § 3 Abs. 1 | 08.12.2017 | 01.01.2018 | geändert | 50/2017 |
 | § 3 Abs. 2 | 08.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
 | § 4 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
+| § 4 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
+| § 5 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| § 6 Abs. 1, 1. | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
+| § 6 Abs. 1, 3. | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
 | § 7 Abs. 1, 1. | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
+| § 7 Abs. 1, 1. | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
+| § 7 Abs. 1, 2. | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
+| § 8 Abs. 3 | 28.08.2019 | 07.09.2019 | eingefügt | 36/2019 |
+| § 9 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| § 10 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
 | § 11 Abs. 2 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
+| § 14 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
+| § 17 Abs. 3 | 28.08.2019 | 07.09.2019 | eingefügt | 36/2019 |
+| § 20 Abs. 2 | 28.08.2019 | 07.09.2019 | eingefügt | 36/2019 |
+| § 21 Abs. 1 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| § 22 Abs. 1 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| § 23 Abs. 2 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| § 23 Abs. 3 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| § 24 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| § 25 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
+| § 25 Abs. 2 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| § 25 Abs. 3 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
 | § 26 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
+| § 26 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
 | § 27 | 04.07.2012 | 01.08.2012 | aufgehoben | 28/2012 |
+| § 29 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
 
 [^1]: Aufhebung bisherigen Rechtes, ABl. 2010, Seite 2147.
-[^2]: In Kraft getreten am 11. September 2010.
