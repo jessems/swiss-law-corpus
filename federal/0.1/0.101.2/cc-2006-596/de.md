@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte vom 4. November 1998"
 lang: "de"
-version: "2019-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20190603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20190603-de-pdf-a.pdf"
+version: "2019-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20190909/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20190909-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfahrensordnung
 des Europäischen Gerichtshofs für Menschenrechte1
-vom 4. November 1998 (Stand am 3. Juni 2019)
+vom 4. November 1998 (Stand am 9. September 2019)
 
 Der Europäische Gerichtshof für Menschenrechte,
 gestützt auf die Konvention vom 4. November 19502 zum Schutz der
@@ -64,7 +64,9 @@ der Konvention tagt;
 AS 2006 3961
 1
 Neue Fassung unter Berücksichtigung der in der Fussnote zu Art. 117 aufgeführten Änd.
-(AS 2019 35 2489). Die Anlagen werden in der AS nicht veröffentlicht. Ihre französischen Texte können auf der Internetseite des Gerichtshofs: www.echr.coe.int eingesehen.
+(AS 2019 35 2489 und 4281). Die Anlagen werden in der AS nicht veröffentlicht. Ihre
+französischen Texte können auf der Internetseite des Gerichtshofs: www.echr.coe.int
+eingesehen werden.
 2
 SR 0.101
 3
@@ -684,11 +686,9 @@ Art. 27a
 
 Einzelrichterbesetzung
 
-(1) Nach Artikel 27 Absatz 1 der Konvention wird eine Einzelrichterbesetzung
-eingeführt. Nach Anhörung des Präsidiums bestimmt der Präsident des Gerichtshofs
-die Zahl und die Amtszeit der zu benennenden Einzelrichter und nimmt die Benennungen vor. Der Präsident erstellt vorab ein Verzeichnis der Vertragsparteien, für
-die jeder Richter während seiner gesamten Amtszeit als Einzelrichter Beschwerden
-prüft.
+(1) Nach Artikel 26 Absatz 1 der Konvention wird eine Einzelrichterbesetzung eingeführt. Nach Anhörung des Präsidiums bestimmt der Präsident des Gerichtshofs die
+Zahl der zu benennenden Einzelrichter und nimmt die Benennungen für eine oder
+mehrere Vertragsparteien vor.
 (2) Als Einzelrichter tagen ebenfalls:
 a)
 
@@ -699,12 +699,14 @@ b)
 die Vizepräsidenten der Sektion, die für die Entscheidung über die Anträge
 auf vorläufige Massnahmen nach Artikel 39 Absatz 4 dieser Verfahrensordnung bestimmt werden.
 
-(3) Die Einzelrichter werden für eine Amtszeit von zwölf Monaten benannt. Sie
+(3) Nach Artikel 26 Absatz 3 der Konvention darf ein Richter nicht als Einzelrichter
+eine Beschwerde gegen die Vertragspartei, für die er gewählt worden ist, prüfen.
+Ferner darf ein Richter nicht als Einzelrichter eine Beschwerde gegen eine Vertragspartei, deren Staatsangehöriger er ist, prüfen.
+(4) Die Einzelrichter werden für eine Amtszeit von zwölf Monaten benannt. Sie
 nehmen weiterhin ihre anderen Aufgaben innerhalb der Sektionen wahr, denen sie
 nach Artikel 25 Absatz 2 angehören.
-(4) Nach Artikel 24 Absatz 2 der Konvention wird jeder Einzelrichter bei seinen
+(5) Nach Artikel 24 Absatz 2 der Konvention wird jeder Einzelrichter bei seinen
 Entscheidungen von einem nicht richterlichen Berichterstatter unterstützt.
-
 13
 
 0.101.2
@@ -1498,11 +1500,11 @@ Art. 52a
 
 Einzelrichterverfahren
 
-(1) Nach Artikel 27 der Konvention kann ein Einzelrichter eine nach Artikel 34
-erhobene Beschwerde für unzulässig erklären oder im Register streichen, wenn eine
-solche Entscheidung ohne weitere Prüfung getroffen werden kann. Die Entscheidung ist endgültig. Sie wird dem Beschwerdeführer brieflich zur Kenntnis gebracht.
-(2) Nach Artikel 26 Absatz 3 der Konvention darf ein Einzelrichter keine Beschwerde gegen die Vertragspartei, für die er gewählt worden ist, prüfen.
-(3) Trifft der Einzelrichter keine Entscheidung nach Absatz 1, so übermittelt er die
+(1) Nach Artikel 27 der Konvention kann ein Einzelrichter eine nach Artikel 34 der
+Konvention erhobene Beschwerde für unzulässig erklären oder im Register streichen, wenn eine solche Entscheidung ohne weitere Prüfung getroffen werden kann.
+Die Entscheidung ist endgültig. Sie wird dem Beschwerdeführer brieflich zur
+Kenntnis gebracht.
+(2) Trifft der Einzelrichter keine Entscheidung nach Absatz 1, so übermittelt er die
 Beschwerde zur weiteren Prüfung an ein Komitee oder eine Kammer.
 Art. 53
 
@@ -1531,6 +1533,12 @@ es die Beschwerde der Kammer, die nach Artikel 52 Absatz 2 zur Prüfung der
 Rechtssache gebildet wurde.
 (7) Die Artikel 42 Absatz 1 und 79–81 finden auf Verfahren vor einem Komitee
 entsprechend Anwendung.
+Art. 54
+
+Verfahren vor einer Kammer
+
+(1) Die Kammer kann die Beschwerde sofort für unzulässig erklären oder im Register streichen. Die Entscheidung der Kammer kann die Beschwerde insgesamt oder
+teilweise betreffen.
 
 29
 
@@ -1538,12 +1546,6 @@ entsprechend Anwendung.
 
 Menschenrechte und Grundfreiheiten
 
-Art. 54
-
-Verfahren vor einer Kammer
-
-(1) Die Kammer kann die Beschwerde sofort für unzulässig erklären oder im Register streichen. Die Entscheidung der Kammer kann die Beschwerde insgesamt oder
-teilweise betreffen.
 (2) Andernfalls kann die Kammer oder der Sektionspräsident:
 a)
 
@@ -1587,6 +1589,7 @@ umfasst.
 (3) Soweit die Kammer dies für angebracht hält, kann sie nach Unterrichtung der
 Parteien sofort ein Urteil fällen, das die Entscheidung über die Zulässigkeit umfasst,
 ohne zuvor das Verfahren nach Absatz 1 durchzuführen.
+
 30
 
 Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
@@ -2552,7 +2555,6 @@ Inkrafttreten der Verfahrensordnung
 (bisheriger Art. 1128)
 
 Diese Verfahrensordnung tritt am 1. November 1998 in Kraft.
-
 8
 
 50
@@ -2565,8 +2567,8 @@ Die am 4. Juli 2005 angenommenen Änd. sind am 3. Okt. 2005 in Kraft getreten.
 Die am 7. Nov. 2005 angenommenen Änd. sind am 1. Dez. 2005 in Kraft getreten.
 Die am 29. Mai 2006 angenommenen Änd. sind am 1. Juli 2006 in Kraft getreten.
 Die am 14. Mai 2007 angenommenen Änd. sind am 1. Juli 2007 in Kraft getreten.
-Die am 11. Dez. 2007, 22. Sept. und 1. Dez. 2008 angenommenen Änd. sind am
-1. Jan. 2009 in Kraft getreten.
+Die am 11. Dez. 2007, 22. Sept. und 1. Dez. 2008 angenommenen Änd. sind
+am 1. Jan. 2009 in Kraft getreten.
 Die am 29. Juni 2009 angenommenen Änd. sind am 1. Juli 2009 in Kraft getreten.
 Die am 16. Nov. 2009 angenommenen Änd. sind am 1. Dez. 2009 in Kraft getreten.
 Die am 13. Nov. 2006 und 14. Mai 2007 angenommenen Änd. betreffend das Protokoll
@@ -2575,18 +2577,22 @@ Die am 21. Feb. 2011 angenommenen Änd. sind am 1. April 2011 in Kraft getreten.
 Die am 16. Jan. 2012 angenommenen Änd. sind am 1. Feb. 2012 in Kraft getreten.
 Die am 20. Feb. 2012 angenommenen Änd. sind am 1. Mai 2012 in Kraft getreten.
 Die am 2. April 2012 angenommenen Änd. sind am 1. Sept. 2012 in Kraft getreten.
-Die am 14. Jan. und 6. Feb. 2013 angenommenen Änd. sind am 1. Mai 2013 in Kraft getreten.
+Die am 14. Jan. und 6. Feb. 2013 angenommenen Änd. sind am 1. Mai 2013 in Kraft
+getreten.
 Die am 6. Mai 2013 angenommenen Änd. sind am 1. Juli 2013 und 1. Jan. 2014 in Kraft
 getreten.
 Die am 14. April und 23. Juni 2014 angenommenen Änd. sind am 1. Juli 2014 in Kraft
 getreten.
 Einige der am 1. Juni 2015 angenommenen Änd. sind sofort in Kraft getreten.
-Die am 1. Juni und 5. Okt. 2015 angenommenen Änd. an Art. 47 sind am 1. Jan. 2016 in
-Kraft getreten.
-Die am 19. Sept. 2016 angenommenen Änd. an Art. 8 sind am selben Datum in Kraft getreten.
+Die am 1. Juni und 5. Okt. 2015 angenommenen Änd. an Art. 47 sind am 1. Jan. 2016
+in Kraft getreten.
+Die am 19. Sept. 2016 angenommenen Änd. an Art. 8 sind am selben Datum in Kraft
+getreten.
 Die am 14. Nov. 2016 angenommenen Änd. sind am selben Datum in Kraft getreten.
 Die am 16. April 2018 angenommenen Änd. an Art. 29 sind am selben Datum in Kraft
 getreten.
 Die am 19. Sept. 2016 angenommenen Änd. sind am 1. Aug. 2018 in Kraft getreten.
 Die am 3. Juni 2019 angenommene Änd. an Art. 29 Abs. 1 ist am selben Datum in Kraft
 getreten.
+Die am 9. Sept. 2019 angenommenen Änd. an Art. 27a und 52a sind am selben Datum
+in Kraft getreten.

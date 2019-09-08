@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Regolamento della Corte europea dei diritti dell'uomo del 4 novembre 1998"
 lang: "it"
-version: "2019-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20190603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20190603-it-pdf-a.pdf"
+version: "2019-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20190909/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20190909-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione
 
 Regolamento
 della Corte europea dei diritti dell’uomo1
-del 4 novembre 1998 (Stato 3 giugno 2019)
+del 4 novembre 1998 (Stato 9 settembre 2019)
 
 La Corte europea dei diritti dell’uomo,
 vista la Convenzione del 4 novembre 19502 per la salvaguardia dei diritti dell’uomo
@@ -71,8 +71,7 @@ Camera, una Sezione, una Camera, un Comitato, un giudice unico o il colle-
 RU 2006 3961
 1
 Questa nuova versione comprende gli emendamenti elencati nella nota all’art. 117
-(RU 2019 35 2489). Gli all. non sono pubblicati nella RU. I testi in francese possono
-essere consultati nel sito Internet della Corte: www.echr.coe.int.
+(RU 2019 35 2489 4281). Gli all. non sono pubblicati nella RU. I testi in francese possono essere consultati nel sito Internet della Corte: www.echr.coe.int.
 2
 RS 0.101
 3
@@ -690,15 +689,15 @@ Composizione di giudice unico
 
 1. I giudici unici sono istituiti in applicazione dell’articolo 26 paragrafo 1 della
 Convenzione. Dopo aver consultato l’ufficio, il presidente della Corte decide il
-numero di giudici unici da istituire e procede alle designazioni richieste. Fissa in
+
 12
 
 Corte europea dei diritti dell’uomo. R
 
 0.101.2
 
-anticipo l’elenco delle Parti contraenti per le quali ciascun giudice unico esercita le
-sue competenze per tutto il periodo in cui è designato in tale qualità.
+numero di giudici unici da istituire e procede alle designazioni richieste a titolo di
+una o più Parti contraenti.
 2. Partecipano anche in qualità di giudici unici:
 a)
 
@@ -710,9 +709,14 @@ b)
 i vicepresidenti di Sezione designati per decidere sulle richieste di misure
 provvisorie conformemente all’articolo 39 paragrafo 4 del presente regolamento.
 
-3. I giudici unici sono designati per un periodo di dodici mesi. Continuano ad
-assumere gli altri incarichi nelle Sezioni di cui fanno parte conformemente all’articolo 25 paragrafo 2 del presente regolamento.
-4. In applicazione dell’articolo 24 paragrafo 2 della Convenzione, ogni giudice
+3. Conformemente all’articolo 26 paragrafo 3 della Convenzione, un giudice non
+può decidere in qualità di giudice unico in merito a un ricorso presentato contro la
+Parte contraente a titolo della quale è stato eletto. Inoltre, un giudice non può decidere in qualità di giudice unico in merito a un ricorso presentato contro una Parte
+contraente di cui è cittadino.
+4. I giudici unici sono designati per un periodo di dodici mesi. Continuano ad
+assumere gli altri incarichi nelle Sezioni di cui fanno parte conformemente
+all’articolo 25 paragrafo 2 del presente regolamento.
+5. In applicazione dell’articolo 24 paragrafo 2 della Convenzione, ogni giudice
 unico delibera con l’assistenza di un relatore non giudiziario.
 Art. 28
 
@@ -748,16 +752,16 @@ e)
 se, per qualsiasi altra ragione, la sua indipendenza o la sua imparzialità possono legittimamente essere messe in dubbio.
 
 3. Qualora un giudice si astenga per una delle succitate ragioni, ne informa il presidente della Camera, il quale lo dispensa dal partecipare.
-4. Se il giudice interessato o il presidente della Camera hanno dubbi circa l’esistenza di una delle cause d’astensione enumerate nel paragrafo 2 del presente articolo,
-decide la Camera. Essa sente il giudice interessato, poi delibera e vota in assenza di
-quest’ultimo. Ai fini delle deliberazioni e del voto in questione, l’interessato è
-sostituito dal primo giudice supplente della Camera. Lo stesso avviene se il giudice
 13
 
 0.101.2
 
 Diritti dell’uomo e libertà fondamentali
 
+4. Se il giudice interessato o il presidente della Camera hanno dubbi circa l’esistenza di una delle cause d’astensione enumerate nel paragrafo 2 del presente articolo,
+decide la Camera. Essa sente il giudice interessato, poi delibera e vota in assenza di
+quest’ultimo. Ai fini delle deliberazioni e del voto in questione, l’interessato è
+sostituito dal primo giudice supplente della Camera. Lo stesso avviene se il giudice
 siede a titolo di una Parte contraente interessata conformemente agli articoli 29 e 30
 del presente regolamento.
 5. Le precedenti disposizioni si applicano parimenti ai giudici chiamati a sedere in
@@ -801,17 +805,16 @@ requisiti stabiliti dal paragrafo 1 lettera c del presente articolo.
 
 3. Il presidente della Camera può decidere di designare un giudice ad hoc conformemente al paragrafo 1 lettera a o 2 del presente articolo soltanto nel momento in
 cui il ricorso è portato a conoscenza della Parte contraente in virtù dell’articolo 54
-paragrafo 2 del presente regolamento. In attesa della decisione del presidente della
-Camera, partecipa il primo giudice supplente.
-4. In apertura della prima seduta consacrata all’esame del caso dopo la sua nomina,
-il giudice ad hoc presta il giuramento o rende la dichiarazione solenne prevista
-
 14
 
 Corte europea dei diritti dell’uomo. R
 
 0.101.2
 
+paragrafo 2 del presente regolamento. In attesa della decisione del presidente della
+Camera, partecipa il primo giudice supplente.
+4. In apertura della prima seduta consacrata all’esame del caso dopo la sua nomina,
+il giudice ad hoc presta il giuramento o rende la dichiarazione solenne prevista
 nell’articolo 3 del presente regolamento. Il giuramento o la dichiarazione solenne
 sono verbalizzati.
 5. I giudici ad hoc devono tenersi a disposizione della Corte e, con riserva dell’articolo 26 paragrafo 2 del presente regolamento, assistere alle riunioni della Camera.
@@ -847,20 +850,20 @@ Possibilità di particolari deroghe
 
 Le disposizioni del presente titolo non ostano a che la Corte possa derogarvi per
 l’esame di un caso particolare, se del caso previa consultazione delle parti.
+
+15
+
+0.101.2
 Art. 32
+
+Diritti dell’uomo e libertà fondamentali
 
 Istruzioni pratiche
 
 Il presidente della Corte può emanare istruzioni pratiche, segnatamente in ordine a
 questioni quali la comparizione alle udienze e il deposito di osservazioni per scritto
 o di altri documenti.
-
-15
-
-0.101.2
 Art. 33
-
-Diritti dell’uomo e libertà fondamentali
 
 Pubblicità dei documenti
 
@@ -897,23 +900,23 @@ conoscenza in virtù del presente regolamento, il ricorso e i suoi allegati devo
 esserle comunicati nella lingua in cui il ricorrente li ha depositati in cancelleria.
 3. a)
 
+16
+
 Tutte le comunicazioni al ricorrente o al suo rappresentante e tutte le osservazioni depositate dal ricorrente o dal suo rappresentante relative a
 un’udienza, o che intervengono dopo che il caso è stato portato a conoscenza
 di una Parte contraente, devono essere effettuate o redatte in una delle lingue
+
+Corte europea dei diritti dell’uomo. R
+
+0.101.2
+
 ufficiali della Corte, salvo se il presidente della Camera autorizza l’uso della
 lingua ufficiale di una Parte contraente.
-
 b)
 
 Qualora venga concessa tale autorizzazione, il cancelliere adotta le disposizioni necessarie per l’interpretazione o la traduzione, integrale o parziale, in
 francese o in inglese delle osservazioni orali o scritte del ricorrente quando il
 presidente della Camera ritiene tale misura nell’interesse della buona conduzione della procedura.
-
-16
-
-Corte europea dei diritti dell’uomo. R
-
-0.101.2
 
 c)
 
@@ -965,17 +968,16 @@ una traduzione delle sue osservazioni scritte nella sua lingua ufficiale o in un
 sue lingue ufficiali al fine di facilitarne la comprensione al ricorrente.
 6. Ogni teste, perito o altra persona che compare davanti alla Corte può utilizzare la
 propria lingua se non conosce sufficientemente nessuna delle due lingue ufficiali. In
-tal caso, il cancelliere adotta le disposizioni necessarie per l’interpretazione o la traduzione.
-7. La richiesta di parere consultivo sottoposta alla Corte da una giurisdizione in
-virtù dell’articolo 1 del Protocollo n. 16 alla Convenzione, e nel rispetto delle condizioni descritte all’articolo 92 del presente regolamento, può essere formulata nella
-lingua nazionale ufficiale impiegata nella procedura interna. Se la lingua in questione non è una lingua ufficiale della Corte, una traduzione in inglese o in francese
-
 17
 
 0.101.2
 
 Diritti dell’uomo e libertà fondamentali
 
+tal caso, il cancelliere adotta le disposizioni necessarie per l’interpretazione o la traduzione.
+7. La richiesta di parere consultivo sottoposta alla Corte da una giurisdizione in
+virtù dell’articolo 1 del Protocollo n. 16 alla Convenzione, e nel rispetto delle condizioni descritte all’articolo 92 del presente regolamento, può essere formulata nella
+lingua nazionale ufficiale impiegata nella procedura interna. Se la lingua in questione non è una lingua ufficiale della Corte, una traduzione in inglese o in francese
 della richiesta deve essere depositata entro un termine per la cui fissazione è competente il presidente della Corte.
 Art. 35
 
@@ -1020,14 +1022,6 @@ b)
 
 Se essi non hanno conoscenze sufficienti per esprimersi in una delle lingue
 ufficiali della Corte, il presidente della Camera può, ai sensi dell’articolo 34
-paragrafo 3 del presente regolamento, concedere loro l’autorizzazione a utilizzare una delle lingue ufficiali delle Parti contraenti.
-
-Art. 37
-
-Comunicazioni, notifiche e citazioni
-
-1. Le comunicazioni e le notifiche indirizzate agli agenti o agli avvocati delle parti
-si ritengono indirizzate alle parti.
 
 18
 
@@ -1035,6 +1029,13 @@ Corte europea dei diritti dell’uomo. R
 
 0.101.2
 
+paragrafo 3 del presente regolamento, concedere loro l’autorizzazione a utilizzare una delle lingue ufficiali delle Parti contraenti.
+Art. 37
+
+Comunicazioni, notifiche e citazioni
+
+1. Le comunicazioni e le notifiche indirizzate agli agenti o agli avvocati delle parti
+si ritengono indirizzate alle parti.
 2. Qualora, per una comunicazione, notifica o citazione destinata a persona diversa
 dagli agenti o dagli avvocati delle parti, la Corte ritenga necessario il concorso del
 Governo dello Stato sul cui territorio la comunicazione, la notifica o la citazione
@@ -1075,20 +1076,19 @@ informarla di ogni questione relativa all’attuazione delle misure cautelari da
 indicate.
 4. Il presidente della Corte può designare dei vicepresidenti di Sezione in qualità di
 giudici di turno per decidere sulle richieste di misure cautelari.
+19
+
+0.101.2
 Art. 40
+
+Diritti dell’uomo e libertà fondamentali
 
 Comunicazione urgente di un ricorso
 
 In caso d’urgenza, fatta salva ogni altra misura procedurale, il cancelliere può,
 previa autorizzazione del presidente della Camera e con ogni mezzo disponibile,
 informare la Parte contraente interessata dell’introduzione di un ricorso e sommariamente del suo oggetto.
-
-19
-
-0.101.2
 Art. 41
-
-Diritti dell’uomo e libertà fondamentali
 
 Ordine di trattazione dei ricorsi
 
@@ -1129,19 +1129,19 @@ Convenzione, l’esecuzione degli obblighi ai quali possono essere subordinate l
 desistenza, la composizione amichevole o la soluzione della controversia.
 4. Qualora un ricorso sia stato stralciato dal ruolo in virtù dell’articolo 37 della
 Convenzione, le spese sono lasciate alla valutazione della Corte. Se sono state
-assegnate con una decisione di stralcio dal ruolo di un ricorso dichiarato irricevibile,
-il presidente della Camera trasmette la decisione al Comitato dei Ministri.
-5. Qualora un ricorso sia stato stralciato dal ruolo in virtù dell’articolo 37 della
-Convenzione, la Corte può decidere di iscriverlo di nuovo al ruolo, se ritiene che
-circostanze eccezionali lo giustifichino.
 
 20
 
 Corte europea dei diritti dell’uomo. R
 
-Art. 44
-
 0.101.2
+
+assegnate con una decisione di stralcio dal ruolo di un ricorso dichiarato irricevibile,
+il presidente della Camera trasmette la decisione al Comitato dei Ministri.
+5. Qualora un ricorso sia stato stralciato dal ruolo in virtù dell’articolo 37 della
+Convenzione, la Corte può decidere di iscriverlo di nuovo al ruolo, se ritiene che
+circostanze eccezionali lo giustifichino.
+Art. 44
 
 Intervento di terzi
 
@@ -1182,15 +1182,6 @@ b)
 Le domande d’autorizzazione a tal fine devono essere debitamente motivate
 e presentate per scritto in una delle lingue ufficiali, come previsto nell’articolo 34 paragrafo 4 del presente regolamento, al più tardi dodici settimane
 dopo che il ricorso è stato portato alla conoscenza della Parte contraente
-convenuta. Il presidente della Camera può, in via eccezionale, fissare un
-ulteriore termine.
-
-4. a)
-
-Con riferimento ai casi che devono essere esaminati dalla Grande Camera, i
-termini fissati nei paragrafi precedenti decorrono a partire dalla notifica alle
-parti della decisione adottata dalla Camera in virtù dell’articolo 72 paragrafo 1 del presente regolamento per la rimessione in favore della Grande
-Camera, o dalla decisione adottata dal collegio della Grande Camera in virtù
 
 21
 
@@ -1198,8 +1189,17 @@ Camera, o dalla decisione adottata dal collegio della Grande Camera in virtù
 
 Diritti dell’uomo e libertà fondamentali
 
+convenuta. Il presidente della Camera può, in via eccezionale, fissare un
+ulteriore termine.
+4. a)
+
+Con riferimento ai casi che devono essere esaminati dalla Grande Camera, i
+termini fissati nei paragrafi precedenti decorrono a partire dalla notifica alle
+parti della decisione adottata dalla Camera in virtù dell’articolo 72 paragrafo 1 del presente regolamento per la rimessione in favore della Grande
+Camera, o dalla decisione adottata dal collegio della Grande Camera in virtù
 dell’articolo 73 paragrafo 2 del presente regolamento di accogliere la
 domanda di rinvio davanti alla Grande Camera presentata da una parte.
+
 b)
 
 I termini fissati nel presente articolo possono eccezionalmente essere prorogati dal presidente della Camera se sono prospettati argomenti sufficienti per
@@ -1238,17 +1238,16 @@ Mancanza di partecipazione effettiva
 Corte o di divulgare di sua propria volontà informazioni pertinenti, o quando essa
 dimostra una mancanza di partecipazione effettiva al procedimento, la Corte può
 trarre dal suo comportamento le conclusioni che ritiene appropriate.
-2. L’astensione o il rifiuto da parte di una Parte contraente convenuta di partecipare
-effettivamente alla procedura non costituisce di per sé per la Camera una ragione per
-interrompere l’esame del ricorso.
-
 22
 
 Corte europea dei diritti dell’uomo. R
 
-Art. 44d
-
 0.101.2
+
+2. L’astensione o il rifiuto da parte di una Parte contraente convenuta di partecipare
+effettivamente alla procedura non costituisce di per sé per la Camera una ragione per
+interrompere l’esame del ricorso.
+Art. 44d
 
 Osservazioni fuori luogo di una parte
 
@@ -1300,27 +1299,29 @@ d)
 una dichiarazione sull’osservanza dei criteri di ricevibilità (esaurimento dei
 ricorsi interni e rispetto del termine dei sei mesi) enunciati nell’articolo 35
 paragrafo 1 della Convenzione;
+23
+
+0.101.2
+
+Diritti dell’uomo e libertà fondamentali
 
 e)
 
 l’oggetto del ricorso e un’indicazione generale della o delle richieste di equa
 soddisfazione eventualmente formulate ai sensi dell’articolo 41 della Convenzione per conto della o delle parti presumibilmente lese;
 
-23
-
-0.101.2
 f)
 
-Diritti dell’uomo e libertà fondamentali
-
 il nome e l’indirizzo della o delle persone designate come agenti;
-e allegando
 
 g)
 
+le copie di tutti i documenti pertinenti e in particolare delle decisioni, giudiziarie e non, relative all’oggetto del ricorso.
+
+e allegando
+
 Art. 47
 
-le copie di tutti i documenti pertinenti e in particolare delle decisioni, giudiziarie e non, relative all’oggetto del ricorso.
 Contenuto di un ricorso individuale
 
 1. Ogni ricorso depositato ai sensi dell’articolo 34 della Convenzione è presentato
@@ -1369,21 +1370,20 @@ b)
 Il ricorrente può tuttavia completare queste informazioni allegando al formulario di ricorso un documento di non più di 20 pagine che esponga in dettaglio i fatti, le pretese violazioni della Convenzione e gli argomenti pertinenti.
 
 3.1. Il formulario di ricorso deve essere firmato dal ricorrente o dal suo rappresentante e corredato di:
+a)
 
 24
 
-a)
-
 copie dei documenti inerenti alle decisioni o alle misure contestate, giudiziarie o di altro tipo;
+
+Corte europea dei diritti dell’uomo. R
+
+0.101.2
 
 b)
 
 copie dei documenti e delle decisioni da cui si evinca che il ricorrente ha
 esaurito le vie di ricorso interne e rispettato il termine imposto dall’articolo 35 paragrafo 1 della Convenzione;
-
-Corte europea dei diritti dell’uomo. R
-
-0.101.2
 
 c)
 
@@ -1440,15 +1440,16 @@ Ricorsi statali
 
 1. Quando la Corte viene adita ai sensi dell’articolo 33 della Convenzione, la Camera costituita per l’esame del caso nomina giudice relatore uno o più dei suoi membri
 che incarica di predisporre un rapporto sulla ricevibilità, dopo aver ricevuto le osservazioni delle Parti contraenti interessate.
-2. I giudici relatori presentano alla Camera rapporti, bozze di testi e altri documenti
-che possono essere d’ausilio a essa e al suo presidente per l’assolvimento delle loro
-funzioni.
 25
 
 0.101.2
-Art. 49
 
 Diritti dell’uomo e libertà fondamentali
+
+2. I giudici relatori presentano alla Camera rapporti, bozze di testi e altri documenti
+che possono essere d’ausilio a essa e al suo presidente per l’assolvimento delle loro
+funzioni.
+Art. 49
 
 Ricorsi individuali
 
@@ -1494,10 +1495,6 @@ e lo assegna a una delle Sezioni.
 giudici eletti a titolo delle Parti contraenti ricorrenti e convenute fanno parte di
 diritto della Camera costituita per l’esame del caso. L’articolo 30 del presente regolamento si applica se il ricorso è stato introdotto da più Parti contraenti o se ricorsi
 con il medesimo oggetto e introdotti da più Parti contraenti sono esaminati congiuntamente in applicazione dell’articolo 42 del presente regolamento.
-3. Una volta assegnato il caso a una Sezione, il presidente di questa costituisce la
-Camera conformemente all’articolo 26 paragrafo 1 del presente regolamento e invita
-la Parte contraente convenuta a presentare per scritto le sue osservazioni sulla ricevibilità del ricorso. Il cancelliere comunica le osservazioni così ottenute alla Parte
-contraente ricorrente, che può replicare per scritto.
 
 26
 
@@ -1505,6 +1502,10 @@ Corte europea dei diritti dell’uomo. R
 
 0.101.2
 
+3. Una volta assegnato il caso a una Sezione, il presidente di questa costituisce la
+Camera conformemente all’articolo 26 paragrafo 1 del presente regolamento e invita
+la Parte contraente convenuta a presentare per scritto le sue osservazioni sulla ricevibilità del ricorso. Il cancelliere comunica le osservazioni così ottenute alla Parte
+contraente ricorrente, che può replicare per scritto.
 4. Prima che sia pronunciata la decisione sulla ricevibilità del ricorso, la Camera o il
 suo presidente può decidere di invitare le parti a presentare per scritto osservazioni
 complementari.
@@ -1527,11 +1528,8 @@ Procedimento davanti a un giudice unico
 
 1. Conformemente all’articolo 27 della Convenzione, un giudice unico può dichiarare irricevibile o stralciare dal ruolo un ricorso introdotto ai sensi dell’articolo 34
 della Convenzione, nei casi in cui tale decisione può essere presa senza ulteriore
-esame. La decisione è definitiva. Essa è notificata al ricorrente tramite lettera.
-2. Conformemente all’articolo 26 paragrafo 3 della Convenzione, un giudice unico
-non può decidere in merito a un ricorso diretto contro lo Stato a titolo del quale è
-stato eletto.
-3. Se non adotta alcuna decisione secondo il paragrafo 1 del presente articolo, il
+esame. La decisione è definitiva. Essa è notificata al ricorrente mediante lettera.
+2. Se non adotta alcuna decisione secondo il paragrafo 1 del presente articolo, il
 giudice unico trasmette il ricorso per esame a un Comitato o a una Camera.
 Art. 53
 
@@ -1540,14 +1538,13 @@ Procedimento davanti a un Comitato
 1. Conformemente all’articolo 28 paragrafo 1 lettera a della Convenzione, il Comitato può, all’unanimità e in ogni fase della procedura, dichiarare irricevibile un
 ricorso o stralciarlo dal ruolo della Corte, qualora tale decisione possa essere adottata senza ulteriore esame.
 2. Se alla luce delle osservazioni sottoposte dalle Parti secondo l’articolo 54 paragrafo 2 lettera b del presente regolamento il Comitato ritiene che la causa debba
-essere esaminata secondo la procedura prevista all’articolo 28 paragrafo 1 lettera b
-
 27
 
 0.101.2
 
 Diritti dell’uomo e libertà fondamentali
 
+essere esaminata secondo la procedura prevista all’articolo 28 paragrafo 1 lettera b
 della Convenzione, esso pronuncia all’unanimità una sentenza che comprende la sua
 decisione sulla ricevibilità e, se del caso, sulla questione dell’equa soddisfazione.
 3. Se il giudice eletto a titolo della Parte contraente interessata non è membro del
@@ -1596,15 +1593,16 @@ per decidere sulle richieste di misure cautelari.
 5. Prima di decidere sulla ricevibilità, la Camera può decidere, su istanza di parte o
 d’ufficio, di tenere un’udienza se lo reputa necessario per l’assolvimento delle sue
 funzioni secondo della Convenzione. In tal caso, le parti sono invitate a pronunciarsi
-anche sulle questioni di merito sollevate dal ricorso, a meno che in via eccezionale la
-Camera non decida diversamente.
+
 28
 
 Corte europea dei diritti dell’uomo. R
 
-Art. 54a
-
 0.101.2
+
+anche sulle questioni di merito sollevate dal ricorso, a meno che in via eccezionale la
+Camera non decida diversamente.
+Art. 54a
 
 Esame congiunto della ricevibilità e del merito
 
@@ -1639,7 +1637,13 @@ compreso il Commissario per i diritti dell’uomo del Consiglio d’Europa, sono
 in precedenza informati del ricorso in applicazione del presente regolamento, la
 decisione deve essere loro parimenti comunicata. In caso di composizione amichevole, la decisione di stralciare un ricorso dal ruolo è trasmessa al Comitato dei
 Ministri conformemente all’articolo 43 paragrafo 3 del presente regolamento.
+
+29
+
+0.101.2
 Art. 57
+
+Diritti dell’uomo e libertà fondamentali
 
 Lingua della decisione
 
@@ -1647,11 +1651,6 @@ Lingua della decisione
 che non decida di rendere una decisione in entrambe le lingue ufficiali.
 2. Le decisioni sono pubblicate nella raccolta ufficiale della Corte, come previsto
 nell’articolo 78 del presente regolamento, nelle due lingue ufficiali della Corte.
-29
-
-0.101.2
-
-Diritti dell’uomo e libertà fondamentali
 
 Capitolo V
 Del procedimento successivo alla decisione di ricevibilità
@@ -1690,6 +1689,12 @@ pertinenti, entro il termine impartitogli per la presentazione delle sue osserva
 sul merito.
 3. Se il ricorrente non rispetta le condizioni summenzionate, la Camera può rigettare
 in tutto o in parte le sue pretese.
+30
+
+Corte europea dei diritti dell’uomo. R
+
+0.101.2
+
 4. Le pretese del ricorrente sono trasmesse per osservazioni alla Parte contraente.
 Art. 61
 
@@ -1698,12 +1703,6 @@ Procedura della sentenza pilota
 1. La Corte può decidere di applicare la procedura della sentenza pilota e adottare
 una sentenza pilota quando i fatti all’origine di un ricorso presentato innanzi a essa
 rivelano l’esistenza, nella Parte contraente interessata, di un problema strutturale o
-30
-
-Corte europea dei diritti dell’uomo. R
-
-0.101.2
-
 sistemico o di un’altra disfunzione simile che ha dato luogo o potrebbe dare luogo
 alla presentazione di ricorsi analoghi.
 2. a)
@@ -1753,13 +1752,6 @@ necessario nell’interesse di una buona amministrazione della giustizia.
 quest’ultima deve contenere una dichiarazione della Parte contraente convenuta
 riguardante l’attuazione delle misure generali indicate nella sentenza e delle misure
 riparatorie in favore degli altri ricorrenti, dichiarati o potenziali.
-8. Se la Parte contraente interessata non si conforma al dispositivo della sentenza
-pilota, la Corte, salvo decisione contraria, riprende l’esame dei ricorsi che sono stati
-rinviati in applicazione del precedente paragrafo 6.
-9. Il Comitato dei Ministri, l’Assemblea parlamentare del Consiglio d’Europa, il
-Segretario generale del Consiglio d’Europa e il Commissario per i diritti dell’uomo
-del Consiglio d’Europa sono informati sistematicamente dell’adozione di una sentenza pilota o di qualsiasi altra sentenza in cui la Corte segnali l’esistenza di un
-problema strutturale o sistemico all’interno di una Parte contraente.
 
 31
 
@@ -1767,6 +1759,13 @@ problema strutturale o sistemico all’interno di una Parte contraente.
 
 Diritti dell’uomo e libertà fondamentali
 
+8. Se la Parte contraente interessata non si conforma al dispositivo della sentenza
+pilota, la Corte, salvo decisione contraria, riprende l’esame dei ricorsi che sono stati
+rinviati in applicazione del precedente paragrafo 6.
+9. Il Comitato dei Ministri, l’Assemblea parlamentare del Consiglio d’Europa, il
+Segretario generale del Consiglio d’Europa e il Commissario per i diritti dell’uomo
+del Consiglio d’Europa sono informati sistematicamente dell’adozione di una sentenza pilota o di qualsiasi altra sentenza in cui la Corte segnali l’esistenza di un
+problema strutturale o sistemico all’interno di una Parte contraente.
 10. Le informazioni riguardanti la decisione di trattare un ricorso seguendo la
 procedura della sentenza pilota, l’adozione di una sentenza pilota, la sua esecuzione
 e la chiusura della procedura sono pubblicate sul sito Internet della Corte.
@@ -1807,21 +1806,21 @@ c)
 
 Una dichiarazione ai sensi del paragrafo 1 lettera b del presente articolo deve
 essere fatta nell’ambito di una procedura pubblica e in contraddittorio, condotta separatamente dall’eventuale procedura di composizione amichevole
-prevista dall’articolo 39 paragrafo 2 della Convenzione e dall’articolo 62
-paragrafo 2 del presente regolamento e nel rispetto della riservatezza stessa.
 
-2. Se ciò è giustificato da circostanze eccezionali, la richiesta e la dichiarazione che
-la accompagna possono essere presentate alla Corte anche se non è stato messo in
-atto in via preliminare alcun tentativo di composizione amichevole.
-3. Se ritiene che la dichiarazione sia sufficiente per concludere che, per il rispetto
-dei diritti dell’uomo sanciti dalla Convenzione e dai suoi Protocolli, non è necessario
-che essa prosegua l’esame del ricorso, la Corte può stralciare il ricorso dal ruolo, in
 32
 
 Corte europea dei diritti dell’uomo. R
 
 0.101.2
 
+prevista dall’articolo 39 paragrafo 2 della Convenzione e dall’articolo 62
+paragrafo 2 del presente regolamento e nel rispetto della riservatezza stessa.
+2. Se ciò è giustificato da circostanze eccezionali, la richiesta e la dichiarazione che
+la accompagna possono essere presentate alla Corte anche se non è stato messo in
+atto in via preliminare alcun tentativo di composizione amichevole.
+3. Se ritiene che la dichiarazione sia sufficiente per concludere che, per il rispetto
+dei diritti dell’uomo sanciti dalla Convenzione e dai suoi Protocolli, non è necessario
+che essa prosegua l’esame del ricorso, la Corte può stralciare il ricorso dal ruolo, in
 tutto o in parte, anche qualora il ricorrente auspichi che essa prosegua l’esame del
 ricorso.
 4. Il presente articolo si applica, mutatis mutandis, alla procedura prevista dall’articolo 54a del presente regolamento.
@@ -1858,6 +1857,13 @@ Mancata comparizione
 Quando una parte od ogni altra persona che dovrebbe comparire non si presenta o si
 rifiuta, la Camera può nondimeno proseguire l’udienza se ciò le sembra compatibile
 con una buona amministrazione della giustizia.
+
+33
+
+0.101.2
+
+Diritti dell’uomo e libertà fondamentali
+
 Art. 66–69 (Abrogati)
 Art. 70
 
@@ -1872,11 +1878,6 @@ la composizione della Camera;
 b)
 
 l’elenco dei comparenti;
-33
-
-0.101.2
-
-Diritti dell’uomo e libertà fondamentali
 
 c)
 
@@ -1916,20 +1917,19 @@ non abbia pronunciato la sua sentenza, può rimettere il caso alla Grande Camera
 meno che una delle parti non vi si opponga conformemente al paragrafo 4 del presente articolo.
 2. Quando la soluzione di una questione sottoposta a una Camera può entrare in
 contraddizione con la giurisprudenza della Corte, la Camera deve rimettere il caso
+34
+
+Corte europea dei diritti dell’uomo. R
+
+0.101.2
+
 alla Grande Camera, a meno che una delle parti non si opponga conformemente al
 paragrafo 4 del presente articolo.
 3. La decisione di rimessione non necessita di motivazione.
 4. Il cancelliere comunica alle parti l’intenzione della Camera di declinare la sua
 competenza. Le parti dispongono di un mese di tempo dalla data di tale comunicazione per depositare per scritto in cancelleria un’obiezione debitamente motivata.
 Ogni obiezione che non soddisfa tali condizioni sarà ritenuta invalida dalla Camera.
-
-34
-
-Corte europea dei diritti dell’uomo. R
-
 Art. 73
-
-0.101.2
 
 Rinvio alla Grande Camera su istanza di parte
 
@@ -1994,7 +1994,12 @@ k)
 
 l’indicazione del numero dei giudici che hanno costituito la maggioranza;
 
+35
+
+0.101.2
 l)
+
+Diritti dell’uomo e libertà fondamentali
 
 se necessario, l’indicazione del testo che fa fede.
 
@@ -2005,13 +2010,7 @@ Art. 75
 Decisione sulla questione dell’equa soddisfazione
 
 1. Qualora la Camera constati una violazione della Convenzione, essa statuisce con
-la stessa sentenza sull’applicazione dell’articolo 41 della Convenzione se una do35
-
-0.101.2
-
-Diritti dell’uomo e libertà fondamentali
-
-manda specifica è stata sottoposta conformemente all’articolo 60 del presente regolamento e se la questione sia matura per la decisione; in caso contrario, la riserva,
+la stessa sentenza sull’applicazione dell’articolo 41 della Convenzione se una domanda specifica è stata sottoposta conformemente all’articolo 60 del presente regolamento e se la questione sia matura per la decisione; in caso contrario, la riserva,
 integralmente o parzialmente, e fissa il successivo procedimento.
 2. Per decidere sull’applicazione dell’articolo 41 della Convenzione, la Camera si
 riunisce, per quanto possibile, nella medesima composizione dell’esame di merito
@@ -2044,6 +2043,12 @@ pronuncia.
 3. La sentenza è trasmessa al Comitato dei Ministri. Il cancelliere ne comunica
 copia alle parti, al Segretario Generale del Consiglio d’Europa, ai terzi intervenienti,
 ivi compreso il Commissario per i diritti dell’uomo del Consiglio d’Europa, e a ogni
+36
+
+Corte europea dei diritti dell’uomo. R
+
+0.101.2
+
 altra persona direttamente interessata. L’originale, debitamente firmato, viene depositato negli archivi della Corte.
 Art. 78
 
@@ -2052,13 +2057,7 @@ Pubblicazione delle sentenze e di altri documenti
 Conformemente all’articolo 44 paragrafo 3 della Convenzione, le sentenze definitive
 della Corte sono pubblicate nella forma più opportuna, sotto l’autorità del cancelliere, il quale è inoltre responsabile della pubblicazione della raccolta ufficiale contenente una selezione di sentenze e di decisioni, nonché tutti i documenti che il
 presidente della Corte ritiene utile pubblicare.
-36
-
-Corte europea dei diritti dell’uomo. R
-
 Art. 79
-
-0.101.2
 
 Richiesta di interpretazione di una sentenza
 
@@ -2090,7 +2089,12 @@ Camera mediante sorteggio.
 interessate, invitandole a presentare le loro eventuali osservazioni per scritto nel
 termine fissato dal presidente della Camera. Quest’ultimo fissa anche la data di
 udienza qualora la Camera decida di tenerne una. La Camera decide con sentenza.
+37
+
+0.101.2
 Art. 81
+
+Diritti dell’uomo e libertà fondamentali
 
 Rettifica di errori nelle decisioni e nelle sentenze
 
@@ -2099,12 +2103,6 @@ nuova iscrizione al ruolo dei ricorsi, gli errori materiali o di calcolo e le in
 palesi possono essere rettificate dalla Corte sia d’ufficio sia su istanza di parte se tale
 istanza viene presentata entro un mese dalla data della pronuncia della decisione o
 della sentenza.
-
-37
-
-0.101.2
-
-Diritti dell’uomo e libertà fondamentali
 
 Capitolo IX
 Pareri consultivi ai sensi degli articoli 47, 48 e 49 della Convenzione
@@ -2138,11 +2136,6 @@ degli altri documenti.
 2. Le osservazioni scritte o gli altri documenti sono indirizzati al cancelliere. Il
 cancelliere li trasmette a tutti i membri della Corte, al Comitato dei Ministri e a
 ognuna delle Parti contraenti.
-Art. 86
-Concluso il procedimento scritto, il presidente della Corte decide sull’opportunità di
-consentire alle Parti contraenti che hanno presentato osservazioni per scritto di svilupparle oralmente nel corso di un’udienza fissata a tale scopo.
-Art. 87
-1. Una Grande Camera è costituita per esaminare la domanda di parere consultivo.
 
 38
 
@@ -2150,6 +2143,11 @@ Corte europea dei diritti dell’uomo. R
 
 0.101.2
 
+Art. 86
+Concluso il procedimento scritto, il presidente della Corte decide sull’opportunità di
+consentire alle Parti contraenti che hanno presentato osservazioni per scritto di svilupparle oralmente nel corso di un’udienza fissata a tale scopo.
+Art. 87
+1. Una Grande Camera è costituita per esaminare la domanda di parere consultivo.
 2. Se la Grande Camera reputa che la richiesta di parere esula dalla propria competenza consultiva, quale definita nell’articolo 47 della Convenzione, ne dà atto con
 decisione motivata.
 Art. 88
@@ -2179,7 +2177,13 @@ Nelle procedure relative alle richieste di pareri consultivi presentate dalle gi
 n. 16 della Convenzione, la Corte applica, oltre alle disposizioni di tale protocollo, le
 disposizioni seguenti. Nella misura che ritiene opportuna, applica anche le altre
 disposizioni del presente regolamento.
+
+39
+
+0.101.2
 Art. 92
+
+Diritti dell’uomo e libertà fondamentali
 
 Presentazione di una domanda di parere consultivo
 
@@ -2188,12 +2192,6 @@ delle Parti contraenti di tale protocollo possono rivolgere alla Corte richieste
 pareri consultivi su questioni di principio relative all’interpretazione o all’applicazione dei diritti e delle libertà definiti dalla Convenzione e dai suoi Protocolli. Ogni
 domanda di parere consultivo va inviata al cancelliere della Corte.
 2.1. La richiesta deve essere motivata ed esporre:
-39
-
-0.101.2
-
-Diritti dell’uomo e libertà fondamentali
-
 a)
 
 l’oggetto del caso interno nonché il contesto giuridico e di fatto pertinente;
@@ -2255,6 +2253,13 @@ seno alle Sezioni per sedere nel collegio per un periodo di sei mesi.
 1.2. Un giudice che siede nel collegio continua a sedervi se ha partecipato all’esame
 di una richiesta di parere consultivo e non è stata presa alcuna decisione definitiva
 all’espirazione del periodo per il quale è stato designato per sedere nel collegio.
+
+40
+
+Corte europea dei diritti dell’uomo. R
+
+0.101.2
+
 2. Le richieste di parere consultivo devono essere trattate in modo prioritario ai
 sensi dell’articolo 41 del presente regolamento.
 3. Il Collegio della Grande Camera accetta la richiesta se ritiene che soddisfa i
@@ -2263,13 +2268,7 @@ requisiti dell’articolo 1 del Protocollo n. 16 alla Convenzione.
 5. Il rifiuto o l’accettazione della richiesta da parte del Collegio è notificato alla
 giurisdizione che l’ha presentata e alla Parte contraente dalla quale tale giurisdizione
 dipende.
-40
-
-Corte europea dei diritti dell’uomo. R
-
 Art. 94
-
-0.101.2
 
 Procedura successiva all’accettazione di una richiesta di parere
 consultivo da parte del Collegio
@@ -2298,7 +2297,13 @@ che ha presentato la richiesta e alla Parte contraente da cui quest’ultima dip
 10. Una copia del parere consultivo è pure comunicata ai terzi intervenienti che
 hanno partecipato alla procedura in virtù dell’articolo 3 del Protocollo n. 16 alla
 Convenzione e dell’articolo 44 del presente regolamento.
+
+41
+
+0.101.2
 Art. 95
+
+Diritti dell’uomo e libertà fondamentali
 
 Spese processuali relative alla procedura di parere consultivo e
 assistenza giudiziaria
@@ -2310,12 +2315,6 @@ rimborso delle spese processuali fatte valere da tale parte non è decisa dalla 
 ma è regolata conformemente al diritto e alla prassi dell’Alta parte contraente da cui
 dipende la giurisdizione che ha presentato la richiesta.
 2. Le disposizioni del capitolo XII si applicano mutatis mutandis quando il presidente della Grande Camera ha invitato, in virtù dell’articolo 44 paragrafo 7 e
-41
-
-0.101.2
-
-Diritti dell’uomo e libertà fondamentali
-
 dell’articolo 94 paragrafo 3 del presente regolamento una parte alla procedura interna a intervenire nella procedura di parere consultivo e che questa parte non ha mezzi
 sufficienti per sostenere, in tutto o in parte, le spese insorte.
 
@@ -2349,7 +2348,13 @@ sorte.
 Art. 98 (ex art. 93)
 La decisione con cui la Corte si pronuncia sulla questione di interpretazione di cui è
 stata investita dal Comitato dei Ministri è definitiva. Non può costituire oggetto di
-alcuna opinione separata dei giudici. Una copia della decisione è trasmessa al Comitato dei Ministri e alle parti interessate nonché al terzo interveniente, compreso il
+alcuna opinione separata dei giudici. Una copia della decisione è trasmessa al Comi42
+
+Corte europea dei diritti dell’uomo. R
+
+0.101.2
+
+tato dei Ministri e alle parti interessate nonché al terzo interveniente, compreso il
 Commissario per i diritti dell’uomo del Consiglio d’Europa.
 
 Procedura ai sensi dell’articolo 46 paragrafi 4 e 5 della Convenzione
@@ -2357,12 +2362,6 @@ Art. 99 (ex art. 94)
 Quando è investita di una questione volta a stabilire se una Parte contraente abbia o
 meno violato l’obbligo derivante dall’articolo 46 paragrafo 1 della Convenzione, la
 Corte applica, oltre alle disposizioni dell’articolo 31 lettera b e dell’articolo 46
-42
-
-Corte europea dei diritti dell’uomo. R
-
-0.101.2
-
 paragrafi 4 e 5 della Convenzione, le disposizioni che seguono. Applica anche altre
 disposizioni del regolamento, nella misura in cui lo ritiene opportuno.
 Art. 100 (ex art. 95)
@@ -2400,16 +2399,17 @@ investita.
 Art. 103 (ex art. 98)
 1. Il presidente della Grande Camera fissa i termini per il deposito delle osservazioni scritte o degli altri documenti.
 2. La Grande Camera può decidere di tenere un’udienza.
-Art. 104 (ex art. 99)
-La Grande Camera delibera con sentenza. Copia della sentenza è comunicata al
-Comitato dei Ministri e alle parti interessate nonché ai terzi intervenienti, compreso
-il Commissario per i diritti dell’uomo del Consiglio d’Europa.
 
 43
 
 0.101.2
 
 Diritti dell’uomo e libertà fondamentali
+
+Art. 104 (ex art. 99)
+La Grande Camera delibera con sentenza. Copia della sentenza è comunicata al
+Comitato dei Ministri e alle parti interessate nonché ai terzi intervenienti, compreso
+il Commissario per i diritti dell’uomo del Consiglio d’Europa.
 
 Capitolo XII
 Gratuito patrocinio
@@ -2437,12 +2437,6 @@ impegni finanziari nei confronti delle persone a carico e ogni altro obbligo pec
 3. Dopo aver acquisito le informazioni di cui al paragrafo 1, il presidente della
 Camera decide per la concessione o il diniego del gratuito patrocinio. Il cancelliere
 ne informa le parti interessate.
-Art. 108 (ex art. 103)
-1. Gli onorari possono essere versati soltanto ad un avvocato o ad altra persona
-designata conformemente all’articolo 36 paragrafo 4 del presente regolamento.
-Possono, se del caso, coprire i servizi di più di un rappresentante così definito.
-2. Oltre agli onorari, il gratuito patrocinio può coprire le spese di viaggio e di soggiorno nonché altri esborsi necessari esposti dal ricorrente o dal suo rappresentante
-designato.
 
 44
 
@@ -2450,6 +2444,12 @@ Corte europea dei diritti dell’uomo. R
 
 0.101.2
 
+Art. 108 (ex art. 103)
+1. Gli onorari possono essere versati soltanto ad un avvocato o ad altra persona
+designata conformemente all’articolo 36 paragrafo 4 del presente regolamento.
+Possono, se del caso, coprire i servizi di più di un rappresentante così definito.
+2. Oltre agli onorari, il gratuito patrocinio può coprire le spese di viaggio e di soggiorno nonché altri esborsi necessari esposti dal ricorrente o dal suo rappresentante
+designato.
 Art. 109 (ex art. 104)
 Una volta accordato il gratuito patrocinio, il cancelliere stabilisce:
 a)
@@ -2486,6 +2486,13 @@ Camera non decida diversamente.
 5. Per i casi nei quali la Commissione ha acquisito testimonianze ma non è riuscita
 ad adottare un rapporto ai sensi del vecchio articolo 31 della Convenzione, la Corte
 prende in considerazione i rendiconti integrali, la documentazione e il parere adottato dalle delegazioni della Commissione a conclusione delle indagini.
+
+45
+
+0.101.2
+
+Diritti dell’uomo e libertà fondamentali
+
 Art. 112
 
 Procedimento davanti a una Camera e alla Grande Camera
@@ -2496,13 +2503,6 @@ Protocollo n. 11 alla Convenzione, un collegio di giudici della Grande Camera,
 costituito conformemente all’articolo 24 paragrafo 6 del presente regolamento,
 decide, sulla sola base del fascicolo, se debba essere deciso da una Camera o dalla
 Grande Camera.
-
-45
-
-0.101.2
-
-Diritti dell’uomo e libertà fondamentali
-
 2. Qualora il caso venga deciso da una Camera, la sentenza di quest’ultima è definitiva, conformemente all’articolo 5 paragrafo 4 del Protocollo n. 11, e l’articolo 73
 del presente regolamento non si applica.
 3. I casi trasmessi alla Corte ai sensi dell’articolo 5 paragrafo 5 del Protocollo n. 11
@@ -2551,16 +2551,16 @@ vecchia Corte che ha reso la sentenza.
 Il presidente di Sezione sorteggia gli altri membri della Camera fra i membri
 della Sezione interessata.
 
-b)
-
-I membri della Sezione non designati in tal modo partecipano come giudici
-supplenti.
-
 46
 
 Corte europea dei diritti dell’uomo. R
 
+b)
+
 0.101.2
+
+I membri della Sezione non designati in tal modo partecipano come giudici
+supplenti.
 
 Titolo IV
 Norme finali
@@ -2616,8 +2616,8 @@ Gli emendamenti adottati l’11 dic. 2007, il 22 set. e il 1° dic. 2008 sono en
 1° gen. 2009.
 Gli emendamenti adottati il 29 giu. 2009 sono entrati in vigore il 1° lug. 2009.
 Gli emendamenti adottati il 16 nov. 2009 sono entrati in vigore il 1° dic. 2009.
-Gli emendamenti relativi al Prot. n. 14 della Conv. , adottati il 13 nov. 2006 e il 14 mag.
-2007, sono entrati in vigore il 1° giu. 2010.
+Gli emendamenti relativi al Prot. n. 14 della Conv., adottati il 13 nov. 2006 e
+il 14 mag. 2007, sono entrati in vigore il 1° giu. 2010.
 Gli emendamenti adottati il 21 feb. 2011 sono entrati in vigore il 1° apr. 2011.
 Gli emendamenti adottati il 16 gen. 2012 sono entrati in vigore il 1° feb. 2012.
 Gli emendamenti adottati il 20 feb. 2012 sono entrati in vigore il 1° mag. 2012.
@@ -2634,4 +2634,6 @@ Gli emendamenti adottati il 14 nov. 2016 sono entrati in vigore alla stessa data
 Gli emendamenti all’art. 29 adottati il 16 apr. 2018 sono entrati in vigore alla stessa data.
 Gli emendamenti adottati il 19 set. 2016 sono entrati in vigore il 1° ago. 2018.
 L’emendamento all’art. 29 par. 1 adottato il 3 giu. 2019 è entrato in vigore alla stessa
+data.
+Gli emendamenti agli art. 27a e 52a adottati il 9 set. 2019 sono entrati in vigore alla stessa
 data.
