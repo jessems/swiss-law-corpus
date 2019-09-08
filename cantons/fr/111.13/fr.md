@@ -1,476 +1,785 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2017"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2018"
 lang: "fr"
-version: "2018-08-28"
-source: "https://www.lexfind.ch/tolv/21536/fr"
+version: "2019-09-09"
+source: "https://www.lexfind.ch/tolv/21538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
 
 111.13
-Ordonnance
-du 28 août 2018
+Ordonnance indiquant les effectifs au 31 décembre 2018
+de la population dite légale des communes du canton
+de Fribourg
+du 09.09.2019 (version entrée en vigueur le 09.09.2019)
 
-indiquant les effectifs au 31 décembre 2017 de la population
-dite légale des communes du canton de Fribourg
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 6 al. 1 de la loi du 7 février 2006 sur la statistique cantonale ;
-Vu l’ordonnance du 16 août 2011 relative à la population dite légale ;
-Sur la proposition de la Direction de l’économie et de l’emploi,
+Le Conseil d'Etat du canton de Fribourg
+Vu l'article 6 al. 1 de la loi du 7 février 2006 sur la statistique cantonale
+(LStat);
+Vu l'ordonnance du 16 août 2011 relative à la population dite légale;
+Sur la proposition de la Direction de l'économie et de l'emploi,
 
-Arrête :
+Arrête:
 Art. 1
-Les effectifs au 31 décembre 2017 de la population dite légale des
-communes du canton de Fribourg sont publiés en annexe à la présente
-ordonnance.
-Art. 2
-Cette ordonnance entre en vigueur immédiatement.
+1
+Les effectifs au 31 décembre 2018 de la population dite légale des communes du canton de Fribourg sont publiés dans l'Annexe 1.
+A1
+
+ANNEXE 1 – Population dite légale au 31 décembre 2018 (art. 1)
+
+Art. A1-1 DISTRICT DE LA SARINE – 30 communes
+1
+La population dite légale des communes du district de la Sarine est la suivante:
+Communes
+
+Population dite légale
+
+Arconciel
+
+949
+
+Autigny
+
+796
+
+Avry
+
+1'921
+
+Belfaux
+
+3'283
+
+La Brillaz
+
+2'046
+
+Chénens
+
+856
+
+Corminbœuf
+
+2'696
+
+Corserey
+
+419
+
+Cottens
+
+1'509
 
 1
 
-Effectifs de la population au 31 décembre 2017 – O
-
-111.13
-
-Population dite légale au 31 décembre 2017
+Effectifs de la population au 31 décembre 2018 – O
 Communes
 
 Population dite légale
 
-DISTRICT DE LA SARINE – 30 communes
-Arconciel
-Autigny
-Avry
-Belfaux
-La Brillaz
-
-916
-793
-1 880
-3 338
-2 028
-
-Chénens
-Corminbœuf
-Corserey
-Cottens
 Ependes
 
-858
-2 563
-422
-1 497
-1 111
+1'089
 
 Ferpicloz
+
+273
+
 Fribourg/Freiburg
+
+38'263
+
 Gibloux
+
+7'448
+
 Givisiez
+
+3'166
+
 Granges-Paccot
 
-283
-38 422
-7 306
-3 199
-3 686
+3'750
 
 Grolley
+
+1'892
+
 Hauterive
+
+2'498
+
 Marly
+
+8'193
+
 Matran
+
+1'506
+
 Le Mouret
 
-1 899
-2 496
-8 201
-1 523
-3 134
+3'154
 
 Neyruz
+
+2'567
+
 Noréaz
+
+717
+
 Pierrafortscha
+
+156
+
 Ponthaux
+
+745
+
 Prez-vers-Noréaz
 
-2 593
-695
-154
-727
-1 109
+1'100
+
+Senèdes
+
+160
+
+La Sonnaz
+
+1'190
+
+Treyvaux
+
+1'470
+
+Villars-sur-Glâne
+
+12'094
+
+Villarsel-sur-Marly
+
+84
+
+TOTAL
+
+105'990
+
+111.13
+
+Art. A1-2 DISTRICT DE LA SINGINE – 17 communes
+1
+La population dite légale des communes du district de la Singine est la suivante:
+Communes
+
+Population dite légale
+
+Alterswil
+
+2'028
+
+Bösingen
+
+3'408
+
+Brünisried
+
+645
+
+Düdingen
+
+7'964
+
+Giffers
+
+1'634
+
+Heitenried
+
+1'403
 
 2
 
-Effectifs de la population au 31 décembre 2017 – O
+111.13
 
+Effectifs de la population au 31 décembre 2018 – O
 Communes
 
-111.13
 Population dite légale
 
-Senèdes
-La Sonnaz
-Treyvaux
-Villars-sur-Glâne
-Villarsel-sur-Marly
-
-158
-1 129
-1 448
-12 114
-85
-
-TOTAL
-
-105 767
-
-DISTRICT DE LA SINGINE – 17 communes
-Alterswil
-Bösingen
-Brünisried
-Düdingen
-Giffers
-
-2 029
-3 414
-658
-7 823
-1 606
-
-Heitenried
 Plaffeien
+
+3'594
+
 Plasselb
+
+1'048
+
 Rechthalten
+
+1'103
+
 St. Antoni
 
-1 366
-3 601
-1 048
-1 083
-2 039
+2'076
 
 St. Silvester
+
+958
+
 St. Ursen
+
+1'345
+
 Schmitten
+
+4'035
+
 Tafers
+
+3'450
+
 Tentlingen
 
-973
-1 332
-4 078
-3 354
-1 342
+1'345
 
 Ueberstorf
+
+2'375
+
 Wünnewil-Flamatt
 
-2 371
-5 558
+5'579
 
 TOTAL
 
-43 675
+43'990
+
+Art. A1-3 DISTRICT DE LA GRUYÈRE – 25 communes
+1
+La population dite légale des communes du district de la Gruyère est la suivante:
+Communes
+
+Population dite légale
+
+Bas-Intyamon
+
+1'454
+
+Botterens
+
+577
+
+Broc
+
+2'643
+
+Bulle
+
+23'439
+
+Châtel-sur-Montsalvens
+
+286
+
+Corbières
+
+898
+
+Crésuz
+
+382
+
+Echarlens
+
+840
+
+Grandvillard
+
+844
+
+Gruyères
+
+2'200
+
+Hauteville
+
+672
+
+Haut-Intyamon
+
+1'542
+
+Jaun
+
+644
+
+Marsens
+
+1'909
+
+Morlon
+
+615
+
+Le Pâquier
+
+1'344
 
 3
 
-Effectifs de la population au 31 décembre 2017 – O
+111.13
 
+Effectifs de la population au 31 décembre 2018 – O
 Communes
 
-111.13
 Population dite légale
 
-DISTRICT DE LA GRUYÈRE – 25 communes
-Bas-Intyamon
-Botterens
-Broc
-Bulle
-Châtel-sur-Montsalvens
-
-1 387
-568
-2 641
-22 709
-285
-
-Corbières
-Crésuz
-Echarlens
-Grandvillard
-Gruyères
-
-877
-342
-804
-830
-2 203
-
-Hauteville
-Haut-Intyamon
-Jaun
-Marsens
-Morlon
-
-652
-1 542
-659
-1 913
-595
-
-Le Pâquier
 Pont-en-Ogoz
+
+1'824
+
 Pont-la-Ville
+
+601
+
 Riaz
+
+2'781
+
 La Roche
 
-1 309
-1 807
-599
-2 627
-1 707
+1'711
 
 Sâles
+
+1'463
+
 Sorens
+
+1'098
+
 Val-de-Charmey
+
+2'483
+
 Vaulruz
+
+1'063
+
 Vuadens
 
-1 423
-1 087
-2 477
-1 060
-2 317
+2'405
 
 TOTAL
 
-54 420
+55'718
+
+Art. A1-4 DISTRICT DU LAC – 17 communes
+1
+La population dite légale des communes du district du Lac est la suivante:
+Communes
+
+Population dite légale
+
+Courgevaux
+
+1'420
+
+Courtepin
+
+5'454
+
+Cressier
+
+1'002
+
+Fräschels
+
+464
+
+Galmiz
+
+679
+
+Gempenach
+
+289
+
+Greng
+
+174
+
+Gurmels
+
+4'352
+
+Kerzers
+
+4'970
+
+Kleinbösingen
+
+693
+
+Meyriez
+
+565
+
+Misery-Courtion
+
+2'044
+
+Mont-Vully
+
+3'819
+
+Muntelier
+
+972
+
+Murten/Morat
+
+8'279
+
+Ried bei Kerzers
+
+1'183
+
+Ulmiz
+
+441
+
+TOTAL
+
+36'800
 
 4
 
-Effectifs de la population au 31 décembre 2017 – O
+111.13
 
+Effectifs de la population au 31 décembre 2018 – O
+
+Art. A1-5 DISTRICT DE LA GLÂNE – 19 communes
+1
+La population dite légale des communes du district de la Glâne est la suivante:
 Communes
 
-111.13
 Population dite légale
 
-DISTRICT DU LAC – 17 communes
-Courgevaux
-Courtepin
-Cressier
-Fräschels
-Galmiz
+Auboranges
 
-1 424
-5 416
-957
-467
-672
+289
 
-Gempenach
-Greng
-Gurmels
-Kerzers
-Kleinbösingen
+Billens-Hennens
+
+772
+
+Chapelle
 
 291
-175
-4 287
-5 020
-654
 
-Meyriez
-Misery-Courtion
-Mont-Vully
-Muntelier
-Murten/Morat
+Le Châtelard
 
-575
-1 958
-3 601
-972
-8 222
+372
 
-Ried bei Kerzers
-Ulmiz
+Châtonnaye
 
-1 185
-438
+846
+
+Ecublens
+
+339
+
+La Folliaz
+
+982
+
+Grangettes
+
+212
+
+Massonnens
+
+527
+
+Mézières
+
+1'045
+
+Montet
+
+385
+
+Romont
+
+5'280
+
+Rue
+
+1'526
+
+Siviriez
+
+2'239
+
+Torny
+
+964
+
+Ursy
+
+3'198
+
+Villaz-Saint-Pierre
+
+1'305
+
+Villorsonnens
+
+1'441
+
+Vuisternens-devant-Romont
+
+2'324
 
 TOTAL
 
-36 314
+24'337
 
-DISTRICT DE LA GLÂNE – 19 communes
-Auboranges
-Billens-Hennens
-Chapelle
-Le Châtelard
-Châtonnaye
+Art. A1-6 DISTRICT DE LA BROYE – 19 communes
+1
+La population dite légale des communes du district de la Broye est la sui vante:
+Communes
 
-285
-757
-278
-378
-825
+Population dite légale
+
+Belmont-Broye
+
+5'521
+
+Châtillon
+
+466
+
+Cheiry
+
+416
+
+Cheyres-Châbles
+
+2'320
+
+Cugy
+
+1'752
 
 5
 
-Effectifs de la population au 31 décembre 2017 – O
-
-111.13
-
+Effectifs de la population au 31 décembre 2018 – O
 Communes
 
 Population dite légale
 
-Ecublens
-La Folliaz
-Grangettes
-Massonnens
-Mézières
+Delley-Portalban
 
-344
-982
-199
-527
-1 076
+1'148
 
-Montet
-Romont
-Rue
-Siviriez
-Torny
+Estavayer
 
-391
-5 304
-1 505
-2 199
-933
+9'670
 
-Ursy
-Villaz-Saint-Pierre
-Villorsonnens
-Vuisternens-devant-Romont
+Fétigny
 
-3 079
-1 330
-1 384
-2 287
+1'060
+
+Gletterens
+
+1'071
+
+Lully
+
+1'141
+
+Ménières
+
+439
+
+Montagny
+
+2'634
+
+Les Montets
+
+1'474
+
+Nuvilly
+
+426
+
+Prévondavaux
+
+65
+
+Saint-Aubin
+
+1'801
+
+Sévaz
+
+289
+
+Surpierre
+
+708
+
+Vallon
+
+447
 
 TOTAL
 
-24 063
+32'848
 
-DISTRICT DE LA BROYE – 19 communes
-Belmont-Broye
-Châtillon
-Cheiry
-Cheyres-Châbles
-Cugy
+111.13
 
-5 425
-462
-412
-2 278
-1 729
+Art. A1-7 DISTRICT DE LA VEVEYSE – 9 communes
+1
+La population dite légale des communes du district de la Veveyse est la suivante:
+Communes
 
-Delley-Portalban
-Estavayer
-Fétigny
-Gletterens
-Lully
+Population dite légale
 
-1 107
-9 457
-1 044
-1 051
-1 161
+Attalens
 
-Ménières
-Montagny
-Les Montets
-Nuvilly
-Prévondavaux
+3'521
 
-415
-2 536
-1 439
-424
-70
+Bossonnens
+
+1'505
+
+Châtel-Saint-Denis
+
+6'971
+
+Le Flon
+
+1'208
+
+Granges
+
+880
+
+Remaufens
+
+1'140
+
+Saint-Martin
+
+1'005
+
+Semsales
+
+1'413
+
+La Verrerie
+
+1'188
+
+TOTAL
+
+18'831
+
+Art. A1-8 RÉCAPITULATION GÉNÉRALE – 136 communes
+1
+La population dite légale du canton de Fribourg, par district, est la suivante:
 
 6
 
-Effectifs de la population au 31 décembre 2017 – O
-
 111.13
 
-Communes
+Effectifs de la population au 31 décembre 2018 – O
+Districts
 
 Population dite légale
 
-Saint-Aubin
-Sévaz
-Surpierre
-Vallon
-
-1 755
-293
-715
-436
-
-TOTAL
-
-32 209
-
-DISTRICT DE LA VEVEYSE – 9 communes
-Attalens
-Bossonnens
-Châtel-Saint-Denis
-Le Flon
-Granges
-
-3 427
-1 483
-6 723
-1 211
-867
-
-Remaufens
-Saint-Martin
-Semsales
-La Verrerie
-
-1 072
-1 007
-1 431
-1 177
-
-TOTAL
-
-18 398
-
-RÉCAPITULATION GÉNÉRALE
-DISTRICTS – 136 communes
 District de la Sarine
+
+105'990
+
 District de la Singine
+
+43'990
+
 District de la Gruyère
+
+55'718
+
 District du Lac
+
+36'800
+
 District de la Glâne
+
+24'337
+
 District de la Broye
+
+32'848
+
 District de la Veveyse
 
-105 767
-43 675
-54 420
-36 314
-24 063
-32 209
-18 398
+18'831
 
-Canton de Fribourg
+CANTON DE FRIBOURG
 
-314 846
+318'514
 
 7
+
+111.13
+
+Effectifs de la population au 31 décembre 2018 – O
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+09.09.2019
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+09.09.2019
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+09.09.2019
+
+Source (ROF depuis 2002)
+
+2019_071
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+09.09.2019
+
+8
+
+2019_071

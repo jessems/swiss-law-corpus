@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2017"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2018"
 lang: "de"
-version: "2018-08-28"
-source: "https://www.lexfind.ch/tolv/21536/de"
+version: "2019-09-09"
+source: "https://www.lexfind.ch/tolv/21538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
 
 111.13
-Verordnung
-vom 28. August 2018
+Verordnung über den Bestand der zivilrechtlichen
+Bevölkerung der Gemeinden im Kanton Freiburg
+am 31. Dezember 2018
+vom 09.09.2019 (Fassung in Kraft getreten am 09.09.2019)
 
-über den Bestand der zivilrechtlichen Bevölkerung der
-Gemeinden im Kanton Freiburg am 31. Dezember 2017
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 Abs. 1 des Gesetzes vom 7. Februar 2006 über die
 kantonale Statistik (StatG);
@@ -24,455 +24,754 @@ auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
 Art. 1
+1
 Der Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton
-Freiburg am 31. Dezember 2017 wird im Anhang zu dieser Verordnung
-veröffentlicht.
-Art. 2
-Diese Verordnung tritt sofort in Kraft.
+Freiburg am 31. Dezember 2018 wird im Anhang 1 veröffentlicht.
+A1
+
+ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2018
+(Art. 1)
+
+Art. A1-1 SAANEBEZIRK – 30 Gemeinden
+1
+Die zivilrechtliche Bevölkerung der Gemeinden des Saanebezirks beträgt:
+Gemeinden
+
+Zivilrechtliche Bevölkerung
+
+Arconciel
+
+949
+
+Autigny
+
+796
+
+Avry
+
+1'921
+
+Belfaux
+
+3'283
+
+La Brillaz
+
+2'046
+
+Chénens
+
+856
+
+Corminbœuf
+
+2'696
+
+Corserey
+
+419
 
 1
 
-111.13
-
-Bestand der Bevölkerung am 31. Dezember 2017 – V
-
-Zivilrechtliche Bevölkerung am 31. Dezember 2017
+Bestand der Bevölkerung am 31. Dezember 2018 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
-SAANEBEZIRK – 30 Gemeinden
-Arconciel
-Autigny
-Avry
-Belfaux
-La Brillaz
-
-916
-793
-1 880
-3 338
-2 028
-
-Chénens
-Corminbœuf
-Corserey
 Cottens
+
+1'509
+
 Ependes
 
-858
-2 563
-422
-1 497
-1 111
+1'089
 
 Ferpicloz
+
+273
+
 Fribourg/Freiburg
+
+38'263
+
 Gibloux
+
+7'448
+
 Givisiez
+
+3'166
+
 Granges-Paccot
 
-283
-38 422
-7 306
-3 199
-3 686
+3'750
 
 Grolley
+
+1'892
+
 Hauterive
+
+2'498
+
 Marly
+
+8'193
+
 Matran
+
+1'506
+
 Le Mouret
 
-1 899
-2 496
-8 201
-1 523
-3 134
+3'154
 
 Neyruz
+
+2'567
+
 Noréaz
+
+717
+
 Pierrafortscha
+
+156
+
 Ponthaux
+
+745
+
 Prez-vers-Noréaz
 
-2 593
-695
-154
-727
-1 109
-
-2
-
-Bestand der Bevölkerung am 31. Dezember 2017 – V
-
-Gemeinden
-
-111.13
-Zivilrechtliche Bevölkerung
+1'100
 
 Senèdes
+
+160
+
 La Sonnaz
+
+1'190
+
 Treyvaux
+
+1'470
+
 Villars-sur-Glâne
+
+12'094
+
 Villarsel-sur-Marly
 
-158
-1 129
-1 448
-12 114
-85
+84
 
 TOTAL
 
-105 767
-
-SENSEBEZIRK – 17 Gemeinden
-Alterswil
-Bösingen
-Brünisried
-Düdingen
-Giffers
-
-2 029
-3 414
-658
-7 823
-1 606
-
-Heitenried
-Plaffeien
-Plasselb
-Rechthalten
-St. Antoni
-
-1 366
-3 601
-1 048
-1 083
-2 039
-
-St. Silvester
-St. Ursen
-Schmitten
-Tafers
-Tentlingen
-
-973
-1 332
-4 078
-3 354
-1 342
-
-Ueberstorf
-Wünnewil-Flamatt
-
-2 371
-5 558
-
-TOTAL
-
-43 675
-
-3
-
-Bestand der Bevölkerung am 31. Dezember 2017 – V
-
-Gemeinden
+105'990
 
 111.13
+
+Art. A1-2 SENSEBEZIRK – 17 Gemeinden
+1
+Die zivilrechtliche Bevölkerung der Gemeinden des Sensebezirks beträgt:
+Gemeinden
+
 Zivilrechtliche Bevölkerung
 
-GREYERZBEZIRK – 25 Gemeinden
-Bas-Intyamon
-Botterens
-Broc
-Bulle
-Châtel-sur-Montsalvens
+Alterswil
 
-1 387
-568
-2 641
-22 709
-285
+2'028
 
-Corbières
-Crésuz
-Echarlens
-Grandvillard
-Gruyères
+Bösingen
 
-877
-342
-804
-830
-2 203
+3'408
 
-Hauteville
-Haut-Intyamon
-Jaun
-Marsens
-Morlon
+Brünisried
 
-652
-1 542
-659
-1 913
-595
+645
 
-Le Pâquier
-Pont-en-Ogoz
-Pont-la-Ville
-Riaz
-La Roche
+Düdingen
 
-1 309
-1 807
-599
-2 627
-1 707
+7'964
 
-Sâles
-Sorens
-Val-de-Charmey
-Vaulruz
-Vuadens
+Giffers
 
-1 423
-1 087
-2 477
-1 060
-2 317
+1'634
+
+Heitenried
+
+1'403
+2
+
+Bestand der Bevölkerung am 31. Dezember 2018 – V
+Gemeinden
+
+Zivilrechtliche Bevölkerung
+
+Plaffeien
+
+3'594
+
+Plasselb
+
+1'048
+
+Rechthalten
+
+1'103
+
+St. Antoni
+
+2'076
+
+St. Silvester
+
+958
+
+St. Ursen
+
+1'345
+
+Schmitten
+
+4'035
+
+Tafers
+
+3'450
+
+Tentlingen
+
+1'345
+
+Ueberstorf
+
+2'375
+
+Wünnewil-Flamatt
+
+5'579
 
 TOTAL
 
-54 420
+43'990
+
+111.13
+
+Art. A1-3 GREYERZBEZIRK – 25 Gemeinden
+1
+Die zivilrechtliche Bevölkerung der Gemeinden des Greyerzbezirks beträgt:
+Gemeinden
+
+Zivilrechtliche Bevölkerung
+
+Bas-Intyamon
+
+1'454
+
+Botterens
+
+577
+
+Broc
+
+2'643
+
+Bulle
+
+23'439
+
+Châtel-sur-Montsalvens
+
+286
+
+Corbières
+
+898
+
+Crésuz
+
+382
+
+Echarlens
+
+840
+
+Grandvillard
+
+844
+
+Gruyères
+
+2'200
+
+Hauteville
+
+672
+
+Haut-Intyamon
+
+1'542
+
+Jaun
+
+644
+
+Marsens
+
+1'909
+
+Morlon
+
+615
+
+Le Pâquier
+
+1'344
+
+Pont-en-Ogoz
+
+1'824
+3
+
+Bestand der Bevölkerung am 31. Dezember 2018 – V
+Gemeinden
+
+Zivilrechtliche Bevölkerung
+
+Pont-la-Ville
+
+601
+
+Riaz
+
+2'781
+
+La Roche
+
+1'711
+
+Sâles
+
+1'463
+
+Sorens
+
+1'098
+
+Val-de-Charmey
+
+2'483
+
+Vaulruz
+
+1'063
+
+Vuadens
+
+2'405
+
+TOTAL
+
+55'718
+
+111.13
+
+Art. A1-4 SEEBEZIRK – 17 Gemeinden
+1
+Die zivilrechtliche Bevölkerung der Gemeinden des Seebezirks beträgt:
+Gemeinden
+
+Zivilrechtliche Bevölkerung
+
+Courgevaux
+
+1'420
+
+Courtepin
+
+5'454
+
+Cressier
+
+1'002
+
+Fräschels
+
+464
+
+Galmiz
+
+679
+
+Gempenach
+
+289
+
+Greng
+
+174
+
+Gurmels
+
+4'352
+
+Kerzers
+
+4'970
+
+Kleinbösingen
+
+693
+
+Meyriez
+
+565
+
+Misery-Courtion
+
+2'044
+
+Mont-Vully
+
+3'819
+
+Muntelier
+
+972
+
+Murten/Morat
+
+8'279
+
+Ried bei Kerzers
+
+1'183
+
+Ulmiz
+
+441
+
+TOTAL
+
+36'800
 
 4
 
-Bestand der Bevölkerung am 31. Dezember 2017 – V
-
-Gemeinden
+Bestand der Bevölkerung am 31. Dezember 2018 – V
 
 111.13
+
+Art. A1-5 GLANEBEZIRK – 19 Gemeinden
+1
+Die zivilrechtliche Bevölkerung der Gemeinden des Glanebezirks beträgt:
+Gemeinden
+
 Zivilrechtliche Bevölkerung
 
-SEEBEZIRK – 17 Gemeinden
-Courgevaux
-Courtepin
-Cressier
-Fräschels
-Galmiz
+Auboranges
 
-1 424
-5 416
-957
-467
-672
+289
 
-Gempenach
-Greng
-Gurmels
-Kerzers
-Kleinbösingen
+Billens-Hennens
+
+772
+
+Chapelle
 
 291
-175
-4 287
-5 020
-654
 
-Meyriez
-Misery-Courtion
-Mont-Vully
-Muntelier
-Murten/Morat
+Le Châtelard
 
-575
-1 958
-3 601
-972
-8 222
+372
 
-Ried bei Kerzers
-Ulmiz
+Châtonnaye
 
-1 185
-438
+846
+
+Ecublens
+
+339
+
+La Folliaz
+
+982
+
+Grangettes
+
+212
+
+Massonnens
+
+527
+
+Mézières
+
+1'045
+
+Montet
+
+385
+
+Romont
+
+5'280
+
+Rue
+
+1'526
+
+Siviriez
+
+2'239
+
+Torny
+
+964
+
+Ursy
+
+3'198
+
+Villaz-Saint-Pierre
+
+1'305
+
+Villorsonnens
+
+1'441
+
+Vuisternens-devant-Romont
+
+2'324
 
 TOTAL
 
-36 314
+24'337
 
-GLANEBEZIRK – 19 Gemeinden
-Auboranges
-Billens-Hennens
-Chapelle
-Le Châtelard
-Châtonnaye
-
-285
-757
-278
-378
-825
-
-5
-
-Bestand der Bevölkerung am 31. Dezember 2017 – V
-
-111.13
-
+Art. A1-6 BROYEBEZIRK – 19 Gemeinden
+1
+Die zivilrechtliche Bevölkerung der Gemeinden des Broyebezirks beträgt:
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
-Ecublens
-La Folliaz
-Grangettes
-Massonnens
-Mézières
+Belmont-Broye
 
-344
-982
-199
-527
-1 076
+5'521
 
-Montet
-Romont
-Rue
-Siviriez
-Torny
+Châtillon
 
-391
-5 304
-1 505
-2 199
-933
+466
 
-Ursy
-Villaz-Saint-Pierre
-Villorsonnens
-Vuisternens-devant-Romont
+Cheiry
 
-3 079
-1 330
-1 384
-2 287
+416
+
+Cheyres-Châbles
+
+2'320
+
+Cugy
+
+1'752
+
+Delley-Portalban
+
+1'148
+
+Estavayer
+
+9'670
+5
+
+Bestand der Bevölkerung am 31. Dezember 2018 – V
+Gemeinden
+
+Zivilrechtliche Bevölkerung
+
+Fétigny
+
+1'060
+
+Gletterens
+
+1'071
+
+Lully
+
+1'141
+
+Ménières
+
+439
+
+Montagny
+
+2'634
+
+Les Montets
+
+1'474
+
+Nuvilly
+
+426
+
+Prévondavaux
+
+65
+
+Saint-Aubin
+
+1'801
+
+Sévaz
+
+289
+
+Surpierre
+
+708
+
+Vallon
+
+447
 
 TOTAL
 
-24 063
+32'848
 
-BROYEBEZIRK – 19 Gemeinden
-Belmont-Broye
-Châtillon
-Cheiry
-Cheyres-Châbles
-Cugy
+111.13
 
-5 425
-462
-412
-2 278
-1 729
+Art. A1-7 VIVISBACHBEZIRK – 9 Gemeinden
+1
+Die zivilrechtliche Bevölkerung der Gemeinden des Vivisbachbezirks beträgt:
+Gemeinden
 
-Delley-Portalban
-Estavayer
-Fétigny
-Gletterens
-Lully
+Zivilrechtliche Bevölkerung
 
-1 107
-9 457
-1 044
-1 051
-1 161
+Attalens
 
-Ménières
-Montagny
-Les Montets
-Nuvilly
-Prévondavaux
+3'521
 
-415
-2 536
-1 439
-424
-70
+Bossonnens
+
+1'505
+
+Châtel-Saint-Denis
+
+6'971
+
+Le Flon
+
+1'208
+
+Granges
+
+880
+
+Remaufens
+
+1'140
+
+Saint-Martin
+
+1'005
+
+Semsales
+
+1'413
+
+La Verrerie
+
+1'188
+
+TOTAL
+
+18'831
+
+Art. A1-8 ZUSAMMENSTELLUNG – 136 Gemeinden
+1
+Die zivilrechtliche Bevölkerung des Kantons Freiburg nach Bezirk beträgt:
+Bezirke
+
+Zivilrechtliche Bevölkerung
+
+Saanebezirk
+
+105'990
 
 6
 
-Bestand der Bevölkerung am 31. Dezember 2017 – V
-
-111.13
-
-Gemeinden
+Bestand der Bevölkerung am 31. Dezember 2018 – V
+Bezirke
 
 Zivilrechtliche Bevölkerung
 
-Saint-Aubin
-Sévaz
-Surpierre
-Vallon
-
-1 755
-293
-715
-436
-
-TOTAL
-
-32 209
-
-VIVISBACHBEZIRK – 9 Gemeinden
-Attalens
-Bossonnens
-Châtel-Saint-Denis
-Le Flon
-Granges
-
-3 427
-1 483
-6 723
-1 211
-867
-
-Remaufens
-Saint-Martin
-Semsales
-La Verrerie
-
-1 072
-1 007
-1 431
-1 177
-
-TOTAL
-
-18 398
-
-ZUSAMMENSTELLUNG
-BEZIRKE – 136 Gemeinden
-Saanebezirk
 Sensebezirk
+
+43'990
+
 Greyerzbezirk
+
+55'718
+
 Seebezirk
+
+36'800
+
 Glanebezirk
+
+24'337
+
 Broyebezirk
+
+32'848
+
 Vivisbachbezirk
 
-105 767
-43 675
-54 420
-36 314
-24 063
-32 209
-18 398
+18'831
 
-Kanton Freiburg
+KANTON DE FREIBURG
 
-314 846
+318'514
 
 7
+
+111.13
+
+Bestand der Bevölkerung am 31. Dezember 2018 – V
+
+111.13
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+09.09.2019
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+09.09.2019
+2019_071
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+09.09.2019
+
+8
+
+Inkrafttreten Quelle (ASF seit 2002)
+09.09.2019
+2019_071
