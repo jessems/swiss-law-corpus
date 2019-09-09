@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Vereinbarung vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung (mit Anlagen)"
 lang: "de"
-version: "2018-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20180213/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20180213-de-xml.xml"
+version: "2019-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20190910/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20190910-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vereinbarung <br>über die Errichtung des Internationalen Fonds <br>für landwir
 
 Abgeschlossen in Rom am 13. Juni 1976 <br>Von der Bundesversammlung genehmigt am 24. Juni 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 1977 <br>In Kraft getreten für die Schweiz am 30. November 1977
 
-(Stand am 13. Februar 2018)
+(Stand am 10. September 2019)
 
 *Präambel*
 
@@ -242,13 +242,13 @@ Der Fonds veröffentlicht einen Jahresbericht mit einer geprüften Geschäftsrec
 
 ## Abschnitt 2 – Finanzierungsmodalitäten und -bedingungen
 
-- a)[^16] Der Fonds stellt Finanzmittel in Form von Darlehen, Zuschüssen und einem Mechanismus zur Schuldennachhaltigkeit, zu Bedingungen bereit, die er unter Berücksichtigung der wirtschaftlichen Lage und Aussichten des Mitglieds sowie der Art und der Erfordernisse der geplanten Tätigkeit für angemessen erachtet. Der Fonds kann durch Beschluss des Verwaltungsrats auch zusätzliche Finanzmittel für die Planung und Durchführung von Projekten und Programmen bereitstellen, die aus seinen Darlehen, Zuschüssen und dem Mechanismus für die Schuldennachhaltigkeit finanziert werden.
+- a)[^16] Der Fonds kann Finanzmittel in Form von Darlehen, Zuschüssen und einem Mechanismus zur Gewährleistung der Schuldentragfähigkeit/Schuldennachhaltigkeit, Eigenkapitalbeiträge oder anderen Mitteln zu den Bedingungen bereitstellen, die er unter Berücksichtigung der wirtschaftlichen Lage und Aussichten des Mitglieds sowie der Art und der Erfordernisse der geplanten Tätigkeit für angemessen hält. Der Fonds kann durch Beschluss des Verwaltungsrats auch zusätzliche Finanzmittel für die Planung und Durchführung von Projekten und Programmen bereitstellen, die durch seine Darlehen, Zuschüsse und den Mechanismus zur Gewährleistung der Schuldentragfähigkeit, Eigenkapitalbeiträge oder anderen Mitteln finanziert werden.
 - b)[^17] Der Verwaltungsrat legt von Zeit zu Zeit den Anteil der Fondsmittel fest, der in jedem Haushaltsjahr zur Finanzierung von Operationen in einer der unter Buchstabe a genannten Formen gebunden werden soll, wobei er die langfristige Tragfähigkeit des Fonds und die Notwendigkeit, die Kontinuität seiner Operationen zu gewährleisten, gebührend berücksichtigt. Der Verwaltungsrat legt einen Mechanismus zur Gewährleistung der Schuldennachhaltigkeit sowie die entsprechenden Verfahren und Modalitäten fest, deren finanzielle Unterstützung nicht in der oben genannten Zuschussobergrenze enthalten ist.
 - c) Der Präsident legt dem Verwaltungsrat Projekte und Programme zur Prüfung und Genehmigung vor.
 - d) Der Verwaltungsrat trifft die Entscheide bezüglich Wahl und Genehmigung der Projekte und Programme. Diese Entscheide sollen gemäss den vom Gouverneursrat festgelegten grossen Richtlinien, Kriterien und Vorschriften getroffen werden.
 - e) Für die Beurteilung der Projekte und Programme, die ihm zur Finanzierung vorgelegt werden, nimmt der Fonds grundsätzlich die Dienste internationaler Institutionen in Anspruch und kann, wenn angezeigt, sich der Dienste anderer in diesem Bereich spezialisierter Organisationen bedienen. Solche Institutionen und Organisationen werden vom Verwaltungsrat nach Rücksprache mit dem betreffenden Empfänger ausgewählt und sind für die vorzunehmende Beurteilung unmittelbar dem Fonds gegenüber verantwortlich.
-- f) Der Darlehensvertrag wird in jedem Fall zwischen dem Fonds und dem Empfänger, welcher für die Ausführung des betreffenden Projektes oder Programmes verantwortlich ist, geschlossen.
-- g)[^18] Sofern der Verwaltungsrat nichts anderes beschliesst, überträgt der Fonds die Verwaltung der Darlehen an zuständige nationale, regionale, internationale oder andere Institutionen oder Einrichtungen, damit diese die Auszahlung der Mittel aus jedem Darlehen vornehmen und die Durchführung des vereinbarten Projekts oder Programms überwachen. Diese Institutionen oder Einrichtungen mit globalem, regionalem oder nationalem Charakter werden in jedem Fall mit Zustimmung des Empfängers ausgewählt. Bevor der Fonds ein Darlehen zur Genehmigung durch den Verwaltungsrat vorlegt, vergewissert er sich, dass die Institution oder Einrichtung, der diese Aufsicht übertragen wurde, die Ergebnisse der Prüfung des genannten Projekts oder Programms unterzeichnet. Die hierfür erforderlichen Vorkehrungen werden in einer Vereinbarung einerseits zwischen dem Fonds und der mit der Prüfung beauftragten Einrichtung oder Stelle und der Institution oder Einrichtung, die mit der Aufsicht betraut wird, andererseits getroffen.
+- f)[^18] Die Darlehensvereinbarung oder eine andere als angemessen erachtete Vereinbarung wird in jedem Fall zwischen dem Fonds und dem Empfänger geschlossen, wobei der Empfänger für die Durchführung des vereinbarten Projekts oder Programms verantwortlich ist.
+- g)[^19] Sofern der Verwaltungsrat nichts anderes beschliesst, überträgt der Fonds die Verwaltung der Darlehen an zuständige nationale, regionale, internationale oder andere Institutionen oder Einrichtungen, damit diese die Auszahlung der Mittel aus jedem Darlehen vornehmen und die Durchführung des vereinbarten Projekts oder Programms überwachen. Diese Institutionen oder Einrichtungen mit globalem, regionalem oder nationalem Charakter werden in jedem Fall mit Zustimmung des Empfängers ausgewählt. Bevor der Fonds ein Darlehen zur Genehmigung durch den Verwaltungsrat vorlegt, vergewissert er sich, dass die Institution oder Einrichtung, der diese Aufsicht übertragen wurde, die Ergebnisse der Prüfung des genannten Projekts oder Programms unterzeichnet. Die hierfür erforderlichen Vorkehrungen werden in einer Vereinbarung einerseits zwischen dem Fonds und der mit der Prüfung beauftragten Einrichtung oder Stelle und der Institution oder Einrichtung, die mit der Aufsicht betraut wird, andererseits getroffen.
 - h) Was in den Unterabschnitten f) und g) über Darlehen gesagt wurde, gilt auch für Geschenke.
 - i) Der Fonds kann einer nationalen Entwicklungsorganisation einen Kredit eröffnen, damit sie innerhalb der Bedingungen der Anleihensvereinbarung und in dem vom Fonds gutgeheissenen Rahmen Teildarlehen für die Finanzierung von Projekten und Programmen gewähre und verwalte. Bevor der Verwaltungsrat die Eröffnung eines solchen Kredites genehmigt, ist die betreffende nationale Entwicklungsorganisation und ihr Programm gemäss den Vorschriften unter Absatz e) zu beurteilen. Die Ausführung genannten Programmes untersteht der Oberaufsicht der gemäss den Vorschriften von Absatz g) bestimmten Institution.
 - j) Der Verwaltungsrat genehmigt geeignete Vorschriften für die Beschaffung von Gütern und Dienstleistungen, die vom Fonds finanziert werden sollen. Diese Vorschriften sollen grundsätzlich den Regeln internationaler wettbewerbliche Ausschreibungen entsprechen und in angemessener Weise Experten, Technikern und Lieferungen aus Entwicklungsländern den Vorzug geben.
@@ -261,7 +261,7 @@ Zusätzlich zu den in dieser Vereinbarung andernorts angeführten Geschäften ka
 
 ## Abschnitt 1 – Beziehungen zu den Vereinten Nationen
 
-Der Fonds nimmt mit den Vereinten Nationen Verhandlungen im Hinblick auf eine abzuschliessende Vereinbarung auf, wonach seine Beziehung zu den Vereinten Nationen diejenige einer Spezialorganisation gemäss Artikel 57 der Charta der Vereinten Nationen[^19] würde. Vereinbarungen, die aufgrund von Artikel 63 der Charta abgeschlossen werden, bedürfen nach Empfehlung des Verwaltungsrates der Genehmigung seitens des Gouverneursrates mit Zweidrittelsmehrheit der Gesamtstimmenzahl.
+Der Fonds nimmt mit den Vereinten Nationen Verhandlungen im Hinblick auf eine abzuschliessende Vereinbarung auf, wonach seine Beziehung zu den Vereinten Nationen diejenige einer Spezialorganisation gemäss Artikel 57 der Charta der Vereinten Nationen[^20] würde. Vereinbarungen, die aufgrund von Artikel 63 der Charta abgeschlossen werden, bedürfen nach Empfehlung des Verwaltungsrates der Genehmigung seitens des Gouverneursrates mit Zweidrittelsmehrheit der Gesamtstimmenzahl.
 
 ## Abschnitt 2 – Beziehungen zu anderen Organisationen, Institutionen und Organen
 
@@ -317,7 +317,7 @@ Eine Streitigkeit zwischen dem Fonds und einem Staate, dessen Mitgliedschaft erl
 
 ###### Art. 12 Änderungen der Vereinbarung
 
-- a)[^20]
+- a)[^21]
   Mit Ausnahme von Fragen, welche die Anlage II betreffen:
   - i) wird jeder von einem Mitglied oder vom Verwaltungsrat gemachte Vorschlag zur Änderung dieser Vereinbarung dem Präsidenten und von diesem allen Mitgliedern mitgeteilt. Der Präsident leitet die von einem Mitglied gemachten Vorschläge zur Änderung dieser Vereinbarung dem Verwaltungsrat zu, welcher seinerseits seine Vernehmlassung hierzu dem Gouverneursrat vorlegt;
   - ii) werden Änderungsvorschläge vom Gouverneursrat mit Vierfünftelsmehrheit der Gesamtstimmenzahl angenommen. Änderungen treten, wenn nicht anders vom Gouverneursrat bestimmt, drei Monate nach ihrer Annahme in Kraft, es sei denn, die Änderung betreffe
@@ -349,10 +349,10 @@ c) Der Präsident setzt alle Mitglieder und den Depositar über angenommene Ä
 
 ## Abschnitt 3 – Inkrafttreten
 
-- a)[^21] Diese Vereinbarung tritt in Kraft, sobald der Depositar die Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunden von wenigstens sechs Staaten der Kategorie I, sechs Staaten der Kategorie II und 24 Staaten der Kategorie III erhalten hat, vorausgesetzt, dass die Erstbeiträge gemäss den von den Staaten der Kategorien I und II hinterlegten Urkunden mindestens den Gegenwert von 750 Millionen US‑Dollar zum Kurs vom 10. Juni 1976 ergeben. Weiter ist vorausgesetzt, dass die vorgenannten Bedingungen innert 18 Monaten seit die vorliegende Vereinbarung zur Unterzeichnung aufliegt, erfüllt sind, oder an dem Datum, das die Staaten, welche diese Urkunden hinterlegt haben, mit Zweidrittelsmehrheit der Mitglieder jeder Kategorie bestimmen mögen, und sobald dem Depositar hiervon Mitteilung gemacht wurde.
+- a)[^22] Diese Vereinbarung tritt in Kraft, sobald der Depositar die Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunden von wenigstens sechs Staaten der Kategorie I, sechs Staaten der Kategorie II und 24 Staaten der Kategorie III erhalten hat, vorausgesetzt, dass die Erstbeiträge gemäss den von den Staaten der Kategorien I und II hinterlegten Urkunden mindestens den Gegenwert von 750 Millionen US‑Dollar zum Kurs vom 10. Juni 1976 ergeben. Weiter ist vorausgesetzt, dass die vorgenannten Bedingungen innert 18 Monaten seit die vorliegende Vereinbarung zur Unterzeichnung aufliegt, erfüllt sind, oder an dem Datum, das die Staaten, welche diese Urkunden hinterlegt haben, mit Zweidrittelsmehrheit der Mitglieder jeder Kategorie bestimmen mögen, und sobald dem Depositar hiervon Mitteilung gemacht wurde.
 - b) Für Staaten, welche eine Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde nach Inkrafttreten dieser Vereinbarung hinterlegen, tritt die Vereinbarung am Datum der Hinterlegung in Kraft.
-- c)[^22] Die durch die Gründungsmitglieder und die Nicht-Gründungsmitglieder im Rahmen dieser Vereinbarung vor dem 26. Januar 1995 eingegangenen Verpflichtungen bleiben unverändert in Kraft und sind für alle Mitglieder des Fonds bindend.
-- d)[^23] In allen Teilen dieser Vereinbarung, in denen Kategorien oder die Kategorien I, II oder III Erwähnung finden, sind die Mitgliederkategorien gemeint, die bis zum 26. Januar 1995 bestanden und in der Anlage III[^24] aufgeführt sind, welche Bestandteil dieser Vereinbarung ist.
+- c)[^23] Die durch die Gründungsmitglieder und die Nicht-Gründungsmitglieder im Rahmen dieser Vereinbarung vor dem 26. Januar 1995 eingegangenen Verpflichtungen bleiben unverändert in Kraft und sind für alle Mitglieder des Fonds bindend.
+- d)[^24] In allen Teilen dieser Vereinbarung, in denen Kategorien oder die Kategorien I, II oder III Erwähnung finden, sind die Mitgliederkategorien gemeint, die bis zum 26. Januar 1995 bestanden und in der Anlage III[^25] aufgeführt sind, welche Bestandteil dieser Vereinbarung ist.
 
 ## Abschnitt 4 – Vorbehalte
 
@@ -372,7 +372,7 @@ Anlage I
 
 | Kategorie I | Kategorie II | Kategorie III |
 |---|---|---|
-| Australien Belgien Dänemark Deutschland Finnland Frankreich Irland Italien Japan Kanada Luxemburg Neuseeland Niederlande Norwegen Österreich Schweden Schweiz Spanien Vereinigtes Königreich [tab]Grossbritannien [tab]und Nordirland Vereinigte Staaten [tab]von Amerika | Algerien Gabun Indonesien Irak Iran Katar Kuwait Libyen Nigeria Saudi-Arabien Venezuela Vereinigte Arabische [tab]Emirate | Ägypten Äthiopien Argentinien Bangladesch Bolivien Botswana Brasilien Chile Costa Rica Dominikanische Republik Ekuador El Salvador Ghana Griechenland Guatemala Guinea Haiti Honduras Indien Israel[^25] Jamaika Kamerun Kapverden Kenia Kolumbien Kongo (Brazzaville) Kongo (Kinshasa) Korea (Süd) Kuba Liberia Mali Malta Marokko Mexiko Nicaragua Pakistan |
+| Australien Belgien Dänemark Deutschland Finnland Frankreich Irland Italien Japan Kanada Luxemburg Neuseeland Niederlande Norwegen Österreich Schweden Schweiz Spanien Vereinigtes Königreich [tab]Grossbritannien [tab]und Nordirland Vereinigte Staaten [tab]von Amerika | Algerien Gabun Indonesien Irak Iran Katar Kuwait Libyen Nigeria Saudi-Arabien Venezuela Vereinigte Arabische [tab]Emirate | Ägypten Äthiopien Argentinien Bangladesch Bolivien Botswana Brasilien Chile Costa Rica Dominikanische Republik Ekuador El Salvador Ghana Griechenland Guatemala Guinea Haiti Honduras Indien Israel[^26] Jamaika Kamerun Kapverden Kenia Kolumbien Kongo (Brazzaville) Kongo (Kinshasa) Korea (Süd) Kuba Liberia Mali Malta Marokko Mexiko Nicaragua Pakistan |
 |  |  | Panama Papua-Neuguinea Peru Portugal Philippinen Rumänien Rwanda Sambia Senegal Serbien Sierra Leone Somalia Sri Lanka Sudan Swasiland Syrien Tansania Thailand Tschad Tunesien Türkei Uganda Uruguay |
 
 # Zweiter Teil – Zusagen von Erstbeiträgen<sup><sup>a</sup></sup>
@@ -753,13 +753,14 @@ Geltungsbereich am 25. Februar 2015
 [^13]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^14]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^15]: Fassung gemäss Beschluss vom 11. Dez. 1986, in Kraft seit 11. März 1987 (AS 1987 782).
-[^16]: Fassung gemäss Resolution 141/XXIX des Gouverneurrats vom 16. Febr. 2006, in Kraft seit 22. Dez. 2006 (AS 2025 65).
+[^16]: Fassung gemäss Resolution 208/XLII des Gouverneurrats vom 14. Febr. 2019, in Kraft seit 10. Sept. 2019 (AS 2025 67).
 [^17]: Fassung gemäss Resolution 141/XXIX des Gouverneurrats vom 16. Febr. 2006, in Kraft seit 22. Dez. 2006 (AS 2025 65).
-[^18]: Fassung gemäss Resolution 143/XXIX des Gouverneurrats vom 16. Febr. 2006, in Kraft seit 16. Febr. 2006 (AS 2025 64).
-[^19]: SR 0.120
-[^20]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^21]: Fassung gemäss Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^22]: Eingefügt durch Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^18]: Fassung gemäss Resolution 208/XLII des Gouverneurrats vom 14. Febr. 2019, in Kraft seit 10. Sept. 2019 (AS 2025 67).
+[^19]: Fassung gemäss Resolution 143/XXIX des Gouverneurrats vom 16. Febr. 2006, in Kraft seit 16. Febr. 2006 (AS 2025 64).
+[^20]: SR 0.120
+[^21]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^22]: Fassung gemäss Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^23]: Eingefügt durch Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^24]: Diese Anlage wird in der AS nicht veröffentlicht. Die französischen und englischen Texte können eingesehen werden auf der Internetseite der IFAD: http://www.ifad.org/pub/basic/index.htm
-[^25]: Was Art. 7, Abschn. 1b) über die Verwendung der Ressourcen des Fonds zugunsten der Entwicklungsländer anbelangt, so wird dieses Land von den Bestimmungen des Abschnitts nicht berührt. Auch wird dieses Land weder Mittel des Fonds beanspruchen noch erhalten.
+[^24]: Eingefügt durch Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^25]: Diese Anlage wird in der AS nicht veröffentlicht. Die französischen und englischen Texte können eingesehen werden auf der Internetseite der IFAD: http://www.ifad.org/pub/basic/index.htm
+[^26]: Was Art. 7, Abschn. 1b) über die Verwendung der Ressourcen des Fonds zugunsten der Entwicklungsländer anbelangt, so wird dieses Land von den Bestimmungen des Abschnitts nicht berührt. Auch wird dieses Land weder Mittel des Fonds beanspruchen noch erhalten.
