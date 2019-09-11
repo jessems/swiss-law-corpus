@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.150"
 title: "Reglement betreffend das Halten von Hunden"
 lang: "de"
-version: "2018-03-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/4402/show_as_json"
+version: "2019-09-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/4704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend das Halten von Hunden
 
-Vom 21. April 2011 (Stand 15. März 2018)
+Vom 21. April 2011 (Stand 12. September 2019)
 
 Das Veterinäramt Basel-Stadt,
 
@@ -109,7 +109,7 @@ beschliesst:
   -  Verkehrsgarten
   -  Voltamatte: Spielplatzbereich
   -  Wiese zwischen Schorenweg – Pumpwerk (Ausgenommen Fussweg)
-  -  Wilhelm Klein-Promenade: Fussweg zwischen Wilhelm Klein-Strasse und Flughafenstrasse
+  -  …
   -  Winkelriedplatz
 - b) Riehen
   -  Eisweiher
@@ -173,6 +173,7 @@ beschliesst:
   -  Tierpark Lange Erlen
   -  Unterer Rheinweg: Fussgängerpromenade
   -  Voltamatte: Bereich um Robispielplatz
+  -  Wilhelm Klein-Promenade: Fussweg zwischen Wilhelm Klein-Strasse und Flughafenstrasse
 - b) Riehen
   -  Amphibienweiher
   -  Brunnwegli
@@ -213,6 +214,8 @@ KB 30.04.2011
 | 06.03.2018 | 15.03.2018 | § 4 Abs. 1, lit. a), 24a. | eingefügt | KB 10.03.2018 |
 | 06.03.2018 | 15.03.2018 | § 5 Abs. 1, lit. a), 11. | geändert | KB 10.03.2018 |
 | 06.03.2018 | 15.03.2018 | § 5 Abs. 1, lit. a), 21.<sup>bis</sup> | eingefügt | KB 10.03.2018 |
+| 15.07.2019 | 12.09.2019 | § 4 Abs. 1, lit. a), 54. | aufgehoben | KB 07.09.2019 |
+| 15.07.2019 | 12.09.2019 | § 5 Abs. 1, lit. a), 40. | eingefügt | KB 07.09.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -227,12 +230,14 @@ KB 30.04.2011
 | § 4 Abs. 1, lit. a), 35a. | 11.08.2015 | 16.08.2015 | eingefügt | KB 15.08.2015 |
 | § 4 Abs. 1, lit. a), 46. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 | § 4 Abs. 1, lit. a), 49. | 28.05.2013 | 01.06.2013 | geändert | - |
+| § 4 Abs. 1, lit. a), 54. | 15.07.2019 | 12.09.2019 | aufgehoben | KB 07.09.2019 |
 | § 5 Abs. 1, lit. a), 11. | 06.03.2018 | 15.03.2018 | geändert | KB 10.03.2018 |
 | § 5 Abs. 1, lit. a), 12a. | 08.05.2014 | 29.05.2014 | eingefügt | - |
 | § 5 Abs. 1, lit. a), 21.<sup>bis</sup> | 06.03.2018 | 15.03.2018 | eingefügt | KB 10.03.2018 |
 | § 5 Abs. 1, lit. a), 21a. | 11.08.2015 | 16.08.2015 | eingefügt | KB 15.08.2015 |
 | § 5 Abs. 1, lit. a), 27. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 | § 5 Abs. 1, lit. a), 36. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
+| § 5 Abs. 1, lit. a), 40. | 15.07.2019 | 12.09.2019 | eingefügt | KB 07.09.2019 |
 
 [^1]: SG 365.110.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
