@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2019-04-19"
-source: "https://www.lexfind.ch/tolv/115318/it"
+version: "2019-09-13"
+source: "https://www.lexfind.ch/tolv/115323/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -66,6 +66,7 @@ Bibliotecario/a I
 Capo servizio III
 Consulente informatico/a IV
 Operatore/trice di produzione
+Segretario/a I
 Segretario/a II
 Responsabile del servizio d’ordine
 Addetto/a al servizio di accoglienza
@@ -75,7 +76,6 @@ Gestore/trice dell’informazione e della documentazione
 SERVIZIO DELL’INFORMAZIONE E DELLA COMUNICAZIONE DEL
 CONSIGLIO DI STATO
 Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
 
 20
 10
@@ -113,6 +113,7 @@ FD
 6
 6
 5
+5
 4
 4
 3
@@ -121,7 +122,6 @@ FD
 2
 
 10
-9
 
 1 Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 402; precedente modifica: BU 2017,
 383.
@@ -130,6 +130,7 @@ FD
 
 173.310
 Dipartimenti / Funzioni
+Collaboratore/trice scientifico/a II
 SERVIZIO DEI RICORSI DEL CONSIGLIO DI STATO
 Direttore/trice Servizio dei ricorsi del Consiglio di Stato
 Vicedirettore/trice Servizio dei ricorsi del Consiglio di Stato
@@ -143,7 +144,7 @@ Giurista I
 Giurista II
 
 Classe
-
+9
 FD
 FD
 
@@ -218,7 +219,6 @@ Operaio/a specialista
 Consulente telefonico/a
 Operaio/a
 Sezione della popolazione
-Ufficio della migrazione
 
 2
 
@@ -287,6 +287,7 @@ FD
 
 173.310
 Dipartimenti / Funzioni
+Ufficio della migrazione
 Ufficio dello stato civile
 Capo sezione II
 Capo ufficio III
@@ -315,6 +316,10 @@ DIVISIONE DELLA GIUSTIZIA
 Direttore/trice Divisione della giustizia
 Aggiunto/a al/alla direttore/trice I
 Giurista I
+Collaboratore/trice scientifico/a I
+Relationship manager I
+Collaboratore/trice scientifico/a II
+Relationship manager II
 Giurista II
 Capo servizio I
 Segretario/a II
@@ -355,12 +360,9 @@ Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
 Gestore/trice fallimentare I
 Segretario/a II
-Gestore/trice fallimentare II
-Ufficio dell’incasso e delle pene alternative
-Capo ufficio V
-Esattore/trice I
 
 Classe
+
 FD
 FD
 FD
@@ -395,6 +397,10 @@ FD
 18
 13
 10
+10
+10
+9
+9
 9
 8
 4
@@ -442,17 +448,15 @@ FD
 7
 5
 4
-3
-
-FD
-
-10
-5
 
 3
 
 173.310
 Dipartimenti / Funzioni
+Gestore/trice fallimentare II
+Ufficio dell’incasso e delle pene alternative
+Capo ufficio V
+Esattore/trice I
 Segretario/a II
 Esattore/trice II
 Strutture carcerarie
@@ -516,23 +520,24 @@ Capo servizio I
 Sergente maggiore capo
 Ispettore/trice principale
 Ispettore/trice
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Sergente maggiore
 Sergente capo / Sergente con compiti speciali
 Capo servizio II
 Consulente informatico/a III
 Sergente
-Consulente informatico/a IV
-Capo gruppo agenti
-Ispettore/trice amministrativo/a
-Assistente ispettore/trice
-Capo materiale
 
 4
 
 Classe
+3
+FD
+
+10
+5
 4
 3
+
 FD
 FD
 
@@ -606,11 +611,6 @@ FD
 7
 7
 6
-6
-6
-5
-5
-5
 
 FD
 FD
@@ -618,6 +618,11 @@ FD
 
 173.310
 Dipartimenti / Funzioni
+Consulente informatico/a IV
+Capo gruppo agenti
+Ispettore/trice amministrativo/a
+Assistente ispettore/trice
+Capo materiale
 Agente di custodia armato/a
 Segretario/a I
 Tecnico/a delle telecomunicazioni
@@ -687,12 +692,13 @@ Consulente informatico/a III
 Consulente Istituto delle assicurazioni sociali
 Operatore/trice sociale I
 Capo gruppo Istituto delle assicurazioni sociali
-Consulente informatico/a IV
-Addetto/a agli assicurati o agli affiliati I
-Addetto/a agli assicurati o agli affiliati II
-Addetto/a agli assicurati o agli affiliati III
 
 Classe
+6
+6
+5
+5
+5
 5
 5
 5
@@ -765,10 +771,6 @@ FD
 7
 6
 6
-6
-5
-4
-2
 
 FD
 FD
@@ -781,6 +783,10 @@ FD
 
 173.310
 Dipartimenti / Funzioni
+Consulente informatico/a IV
+Addetto/a agli assicurati o agli affiliati I
+Addetto/a agli assicurati o agli affiliati II
+Addetto/a agli assicurati o agli affiliati III
 DIVISIONE DELLA SALUTE PUBBLICA
 Direttore/trice Divisione della salute pubblica
 Aggiunto/a al direttore/trice II
@@ -849,15 +855,15 @@ Docente di cultura III
 Infermiere/a insegnante assistente
 Capo servizio III
 Bibliotecario/a II
-Infermiere/a con specialità
-Operatore/trice sociale II
-Capo cuochi/e
-Segretario/a II
-Infermiere/a
 
 6
 
 Classe
+6
+5
+4
+2
+
 FD
 
 18
@@ -940,14 +946,14 @@ Contratto speciale
 6
 6
 5
-5
-5
-4
-4
-4
 
 173.310
 Dipartimenti / Funzioni
+Infermiere/a con specialità
+Operatore/trice sociale II
+Capo cuochi/e
+Segretario/a II
+Infermiere/a
 Cuoco/a responsabile
 Assistente geriatrico/a
 Operatore/trice socioassistenziale
@@ -1014,13 +1020,13 @@ Ufficio dell’aiuto e della protezione
 Capo ufficio III
 Medico
 Delegato/a per l’aiuto alle vittime di reati
-Capo équipe I
-Collaboratore/trice scientifico/a I
-Capo équipe II
-Collaboratore/trice scientifico/a II
-Capo servizio I
 
 Classe
+5
+5
+4
+4
+4
 3
 3
 3
@@ -1100,16 +1106,16 @@ FD
 12
 Contratto speciale
 11
-10
-10
-9
-9
-8
 
 7
 
 173.310
 Dipartimenti / Funzioni
+Capo équipe I
+Collaboratore/trice scientifico/a I
+Capo équipe II
+Collaboratore/trice scientifico/a II
+Capo servizio I
 Curatore/trice
 Operatore/trice sociale I
 Operatore/trice sociale II
@@ -1161,6 +1167,11 @@ Cuoco/a
 Personale ai servizi alberghieri
 
 Classe
+10
+10
+9
+9
+8
 7
 6
 5
@@ -1232,11 +1243,6 @@ FD
 14
 12
 9
-11
-10
-10
-9
-9
 
 DIPARTIMENTO DELL’EDUCAZIONE, DELLA CULTURA
 E DELLO SPORT
@@ -1257,16 +1263,16 @@ Parco botanico Isole di Brissago
 Capo sezione II
 Capo ufficio III
 Capo ufficio VI
-Coordinatore/trice educazione fisica scolastica
-Collaboratore/trice scientifico/a I
-Giurista I
-Collaboratore/trice scientifico/a II
-Giurista II
 
 8
 
 173.310
 Dipartimenti / Funzioni
+Coordinatore/trice educazione fisica scolastica
+Collaboratore/trice scientifico/a I
+Giurista I
+Collaboratore/trice scientifico/a II
+Giurista II
 Capo servizio II
 Consulente per l’alimentazione I
 Capo servizio III
@@ -1334,15 +1340,13 @@ Docente per unità scolastiche differenziate senza titolo accademico
 Capo servizio III
 Docente di scuola comunale senza refezione
 Segretario/a II
-Sezione dell’insegnamento medio
-Scuole medie
-Capo sezione II
-Direttore/trice SME
-Aggiunto/a al capo sezione II
-Capo gruppo sostegno pedagogico
-Esperto/a di scuola media
 
 Classe
+11
+10
+10
+9
+9
 7
 6
 6
@@ -1416,19 +1420,18 @@ FD
 5
 4
 
-FD
-FD
-
-14
-11
-11
-11
-10
+Sezione dell’insegnamento medio
+Scuole medie
 
 9
 
 173.310
 Dipartimenti / Funzioni
+Capo sezione II
+Direttore/trice SME
+Aggiunto/a al capo sezione II
+Capo gruppo sostegno pedagogico (FD)
+Esperto/a di scuola media
 Consulente didattico/a
 Vicedirettore/trice SME
 Docente SME
@@ -1449,9 +1452,9 @@ Docente di musica strumentale
 Bibliotecario/a del sistema
 Collaboratore/trice per il laboratorio informatico
 Bibliotecario/a I
+Capo servizio III
 Segretario/a I
 Bibliotecario/a II
-Collaboratore/trice per l’insegnamento delle parti pratiche integrate
 Segretario/a II
 Custode
 Sezione della pedagogia speciale
@@ -1498,14 +1501,18 @@ Docente SP con titolo terziario B
 Ispettore/trice di formazione con titolo terziario B
 Docente SSS senza titolo
 Docente SP senza titolo
-Ispettore/trice di formazione senza titolo
-Ispettore/trice del tirocinio (docente)
-Bibliotecario/a I
-Bibliotecario/a II
 
 10
 
+FD
+FD
+
 Classe
+14
+11
+11
+11
+10
 10
 9
 8
@@ -1527,9 +1534,9 @@ FD
 7
 7
 6
+6
 5
 5
-4
 4
 3
 
@@ -1578,16 +1585,25 @@ FD
 8
 8
 7
-7
-Secondo funzione di
-nomina
-6
-5
 
 FD
 
 173.310
 Dipartimenti / Funzioni
+Ispettore/trice di formazione senza titolo
+Ispettore/trice del tirocinio (docente)
+
+Classe
+7
+Secondo funzione di
+nomina
+6
+5
+4
+3
+
+Bibliotecario/a I
+Bibliotecario/a II
 Segretario/a II
 Custode
 Sezione della formazione industriale, agraria, artigianale e artistica
@@ -1658,15 +1674,6 @@ Docente SSS con titolo terziario B
 Docente SP con titolo accademico (BA o MA)
 Docente SP con titolo terziario B
 Docente SSS senza titolo
-Docente SP senza titolo
-Bibliotecario/a I
-Segretario/a II
-Custode
-Gestore/trice dell’informazione e della documentazione
-
-Classe
-4
-3
 
 FD
 FD
@@ -1727,19 +1734,16 @@ FD
 9
 8
 8
-7
-6
-4
-3
-2
 
 11
 
 173.310
 Dipartimenti / Funzioni
-
-Classe
-
+Docente SP senza titolo
+Bibliotecario/a I
+Segretario/a II
+Custode
+Gestore/trice dell’informazione e della documentazione
 DIVISIONE DELLA CULTURA E DEGLI STUDI UNIVERSITARI
 Direttore/trice Divisione della cultura e degli studi universitari
 Aggiunto/a al/alla direttore/trice II
@@ -1805,13 +1809,15 @@ Direttore/trice Servizi generali
 Aggiunto/a al/alla direttore/trice I
 Capo ufficio II
 Delegato/a cantonale per l’aviazione civile
-Capo ufficio III
-Capo ufficio IV
-Responsabile di settore
-Capo progetto I
-Collaboratore/trice scientifico/a I
 
 12
+
+Classe
+7
+6
+4
+3
+2
 
 FD
 
@@ -1881,21 +1887,19 @@ FD
 FD
 FD
 FD
-FD
-FD
 
 17
 13
 13
 12
-12
-11
-11
-10
-10
 
 173.310
 Dipartimenti / Funzioni
+Capo ufficio III
+Capo ufficio IV
+Responsabile di settore
+Capo progetto I
+Collaboratore/trice scientifico/a I
 Delegato/a cantonale per la protezione antincendio I
 Capo progetto II
 Collaboratore/trice scientifico/a II
@@ -1965,13 +1969,16 @@ Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Collaboratore/trice tecnico-amministrativo/a
-Ispettore/trice d’impianti
-Tecnico/a disegnatore/trice
-Tecnico/a assistente
-Collaudatore/trice d’impianti
-Capo laboratorista
+
+FD
+FD
 
 Classe
+12
+11
+11
+10
+10
 10
 9
 9
@@ -2048,25 +2055,25 @@ FD
 9
 9
 7
-6
-5
-5
-5
-5
 
 13
 
 173.310
 Dipartimenti / Funzioni
+Ispettore/trice d’impianti
+Tecnico/a disegnatore/trice
+Tecnico/a assistente
+Collaudatore/trice d’impianti
+Capo laboratorista
 Segretario/a II
 Laboratorista
 Operaio/a specialista
 Operaio/a
 Sezione forestale
 Ufficio dei pericoli naturali, degli incendi e dei progetti
-Ufficio delle misure promozionali e del vivaio
+Ufficio della tecnica forestale, del Vivaio e delle foreste demaniali
 Ufficio della pianificazione e della conservazione
-Ufficio della selvicoltura e del demanio
+Ufficio della selvicoltura e degli organismi pericolosi
 Ufficio di circondario forestale
 Capo sezione II
 Capo ufficio III
@@ -2125,91 +2132,88 @@ Segretario/a II
 DIVISIONE DELLE COSTRUZIONI
 Ufficio dei corsi d’acqua
 Ufficio degli automezzi e delle macchine dello Stato
+
+14
+
+Classe
+6
+5
+5
+5
+5
+4
+4
+3
+2
+
+FD
+FD
+
+14
+12
+11
+10
+9
+9
+7
+6
+4
+4
+2
+
+FD
+
+12
+10
+9
+9
+9
+6
+5
+
+FD
+
+18
+12
+4
+
+FD
+FD
+
+14
+12
+11
+10
+9
+9
+7
+5
+5
+4
+3
+
+FD
+FD
+
+14
+12
+11
+10
+10
+9
+9
+7
+5
+4
+4
+
+173.310
+Dipartimenti / Funzioni
 Piano dei trasporti del Luganese (PTL)
 Ufficio della direzione lavori del PTL
 Direttore/trice Divisione delle costruzioni
 Capo progetto Piano Trasporti Luganese
 Aggiunto/a al/alla direttore/trice II
-
-14
-
-Classe
-4
-4
-3
-2
-
-FD
-FD
-
-14
-12
-11
-10
-9
-9
-7
-6
-4
-4
-2
-
-FD
-
-12
-10
-9
-9
-9
-6
-5
-
-FD
-
-18
-12
-4
-
-FD
-FD
-
-14
-12
-11
-10
-9
-9
-7
-5
-5
-4
-3
-
-FD
-FD
-
-14
-12
-11
-10
-10
-9
-9
-7
-5
-4
-4
-
-FD
-FD
-FD
-
-18
-14
-12
-
-173.310
-Dipartimenti / Funzioni
 Capo ufficio III
 Capo ufficio V
 Aggiunto/a capo progetto Piano Trasporti Luganese
@@ -2281,14 +2285,18 @@ Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Tecnico/a assistente
 Tecnico/a disegnatore/trice
-Segretario/a II
-Assistente
-Disegnatore/trice
-
-FD
-FD
 
 Classe
+
+FD
+FD
+FD
+FD
+FD
+
+18
+14
+12
 12
 10
 11
@@ -2364,16 +2372,15 @@ FD
 6
 5
 5
-4
-4
-3
-
-Area dell’esercizio e della manutenzione
 
 15
 
 173.310
 Dipartimenti / Funzioni
+Segretario/a II
+Assistente
+Disegnatore/trice
+Area dell’esercizio e della manutenzione
 Ufficio della gestione tecnico-amministrativa
 Ufficio dei servizi elettromeccanici
 Ufficio dei servizi di manutenzione stradale
@@ -2441,14 +2448,13 @@ Consulente informatico/a II
 Economista II
 Contabile capo
 Consulente informatico/a III
-Ispettore/trice finanziario/a
-Segretario/a I
-Centro dei sistemi informativi CSI
-Area della gestione amministrativa
 
 16
 
 Classe
+4
+4
+3
 
 FD
 FD
@@ -2528,11 +2534,13 @@ FD
 9
 9
 7
-6
-5
 
 173.310
 Dipartimenti / Funzioni
+Ispettore/trice finanziario/a
+Segretario/a I
+Centro dei sistemi informativi CSI
+Area della gestione amministrativa
 Area IT Governance
 Area di sviluppo e dell’integrazione applicativa
 Area della produzione e dell’erogazione dei servizi centrali
@@ -2601,16 +2609,10 @@ Assistente del personale II
 Capo servizio III
 Segretario/a I
 Segretario/a II
-Sezione della logistica
-Area dei servizi di supporto
-Area di programmazione
-Area della realizzazione e dell’esercizio Sopraceneri
-Area della realizzazione e dell’esercizio Sottoceneri
-Capo sezione I
-Capo area III
-Capo progetto I
 
 Classe
+6
+5
 
 FD
 FD
@@ -2682,17 +2684,19 @@ FD
 FD
 FD
 
-FD
-FD
-
-15
-13
-10
+Sezione della logistica
+Area dei servizi di supporto
+Area di programmazione
 
 17
 
 173.310
 Dipartimenti / Funzioni
+Area della realizzazione e dell’esercizio Sopraceneri
+Area della realizzazione e dell’esercizio Sottoceneri
+Capo sezione I
+Capo area III
+Capo progetto I
 Collaboratore/trice scientifico/a I
 Pianificatore/trice in logistica I
 Capo progetto II
@@ -2701,9 +2705,11 @@ Pianificatore/trice in logistica II
 Direttore/trice dei lavori
 Specialista in sicurezza
 Collaboratore/trice tecnico/a
+Consulente informatico II
 Gestore/trice immobiliare
 Programmatore/trice in logistica
 Tecnico/a di manutenzione
+Caposervizio I
 Consulente informatico/a III
 Collaboratore/trice tecnico amministrativo/a
 Capo servizio II
@@ -2760,25 +2766,27 @@ Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Segretario/a I
 Segretario/a II
-Ufficio per lo sviluppo economico
-Capo ufficio I
-Responsabile di settore
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Collaboratore/trice tecnico-amministrativo/a
-Segretario/a I
 
 18
 
 Classe
+
+FD
+FD
+
+15
+13
 10
 10
+10
 9
 9
 9
 9
 9
 9
+9
+8
 8
 8
 8
@@ -2838,17 +2846,15 @@ FD
 5
 4
 
-FD
-
-14
-11
-10
-9
-7
-5
-
 173.310
 Dipartimenti / Funzioni
+Ufficio per lo sviluppo economico
+Capo ufficio I
+Responsabile di settore
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
+Collaboratore/trice tecnico-amministrativo/a
+Segretario/a I
 Segretario/a II
 Ufficio dell’amministrazione e del controlling
 Capo ufficio III
@@ -2911,19 +2917,18 @@ Collaboratore/trice tecnico/a
 Collaboratore/trice tecnico-amministrativo/a
 Estimatore/trice
 Segretario/a II
-Sezione del lavoro
-Uffici regionali di collocamento
-Ufficio giuridico
-Ufficio delle misure attive
-Capo sezione II
-Capo ufficio III
-Capo ufficio V
-Collaboratore/trice scientifico/a I
-Giurista I
-Collaboratore/trice scientifico/a II
 
 Classe
+FD
+
+14
+11
+10
+9
+7
+5
 4
+
 FD
 
 12
@@ -2994,21 +2999,21 @@ FD
 6
 4
 
-FD
-FD
-FD
-
-14
-12
-10
-10
-10
-9
+Sezione del lavoro
+Uffici regionali di collocamento
+Ufficio giuridico
 
 19
 
 173.310
 Dipartimenti / Funzioni
+Ufficio delle misure attive
+Capo sezione II
+Capo ufficio III
+Capo ufficio V
+Collaboratore/trice scientifico/a I
+Giurista I
+Collaboratore/trice scientifico/a II
 Giurista II
 Aggiunto/a al capo ufficio III
 Collaboratore/trice tecnico-amministrativo/a
@@ -3039,6 +3044,16 @@ Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
 Classe
+FD
+FD
+FD
+
+14
+12
+10
+10
+10
+9
 9
 8
 7
@@ -3088,11 +3103,6 @@ Bibliotecario/a I
 Segretario/a delle camere
 Capo servizio III
 Segretario/a II
-
-20
-
-3
-2
 
 FD
 
@@ -3145,6 +3155,13 @@ Segretario/a II
 4
 
 MAGISTRATURA DEI MINORENNI
+
+20
+
+3
+2
+
+173.310
 Segretario/a giudiziario/a I
 Segretario/a giudiziario/a II
 Segretario/a giudiziario/a III
@@ -3159,7 +3176,6 @@ Segretario/a II
 5
 4
 
-173.310
 PRETURE
 Mendrisio-Nord
 Mendrisio-Sud
@@ -3178,6 +3194,15 @@ Giurista II
 Segretario/a assessore III
 Capo servizio III
 Segretario/a II
+
+11
+10
+10
+9
+7
+6
+4
+
 PRETURA PENALE
 Cancelliere/a Pretura penale
 Vice-cancelliere/a I
@@ -3187,14 +3212,6 @@ TRIBUNALE DI ESPROPRIAZIONE
 Giurista I
 Giurista II
 Segretario/a giudiziario/a III
-
-11
-10
-10
-9
-7
-6
-4
 
 FD
 
@@ -3224,6 +3241,6 @@ il 1° gennaio 2018.
 
 Pubblicato nel BU 2017, 253.
 Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019,
-66 e 142.
+66, 142 e 317.
 
 21
