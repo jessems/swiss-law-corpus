@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "841.11"
 title: "Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "1993-07-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/841.11/versions/830/show_as_json"
+version: "2019-09-14"
+source: "https://bgs.zg.ch/api/de/texts_of_law/841.11/versions/2011/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19981"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung
 
-Vom 6. Juli 1993 (Stand 6. Juli 1993)
+Vom 6. Juli 1993 (Stand 14. September 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -41,13 +41,13 @@ beschliesst:
 - m) Führung der individuellen Beitragskonten der Versicherten;
 - n) Verkehr mit dem Bundesamt für Sozialversicherung, der zentralen Ausgleichsstelle und den Gemeinden;
 - o) Erstattung von Strafanzeigen;
-- p) Berichterstattung über jedes Geschäftsjahr an das Bundesamt für Sozialversicherung mit Kopie an die Volkswirtschaftsdirektion;
-- q) Revision der Zweigstellen mindestens alle 3 Jahre, wobei die Revisionsberichte dem Gemeinderat, der Zweigstellenleitung und der Volkswirtschaftsdirektion zuzustellen sind;
+- p) \* Berichterstattung über jedes Geschäftsjahr an das Bundesamt für Sozialversicherung mit Kopie an die zuständige Direktion[^2];
+- q) \* Revision der Zweigstellen mindestens alle 3 Jahre, wobei die Revisionsberichte dem Gemeinderat, der Zweigstellenleitung und der zuständigen Direktion[^3] zuzustellen sind;
 - r) Bezeichnung der Arbeitgeberkontrollstellen unter Beachtung der Zulassungsbedingungen gemäss Art. 165 AHVV.
 
-###### § 2 Volkswirtschaftsdirektion
+###### § 2 Zuständige Direktion \*
 
-<sup>1</sup> Der Volkswirtschaftsdirektion stehen im Rahmen ihrer aufsichtsrechtlichen Befugnisse insbesondere folgende Kompetenzen zu:
+<sup>1</sup> Der zuständigen Direktion[^4] stehen im Rahmen ihrer aufsichtsrechtlichen Befugnisse insbesondere folgende Kompetenzen zu: \*
 
 - a) Übertragung zusätzlicher Aufgaben auf dem Gebiet der Sozialversicherung und des Familienschutzes (§ 5 Abs. 3 EG);
 - b) Aufsicht der Zweigstellen über den Leiter;
@@ -71,9 +71,9 @@ beschliesst:
 
 # 2. Invalidenversicherungsstelle
 
-###### § 5 Volkswirtschaftsdirektion
+###### § 5 Zuständige Direktion \*
 
-<sup>1</sup> Der Volkswirtschaftsdirektion stehen im Rahmen ihrer aufsichtsrechtlichen Befugnisse insbesondere folgende Kompetenzen zu:
+<sup>1</sup> Der zuständigen Direktion[^5] stehen im Rahmen ihrer aufsichtsrechtlichen Befugnisse insbesondere folgende Kompetenzen zu: \*
 
 - a) Übertragung zusätzlicher Aufgaben auf dem Gebiet der Sozialversicherung (§ 5 Abs. 3 EG);
 - b) Genehmigung des Organigramms und der Funktionsbeschriebe.
@@ -88,9 +88,9 @@ beschliesst:
 
 <sup>2</sup> Gleichzeitig werden folgende Erlasse aufgehoben:
 
-- a) Kantonale Vollziehungsverordnung über die Alters- und Hinterlassenenversicherung vom 2. März 1948[^2];
-- b) Verordnung über die kantonale Invalidenversicherungs-Kommission vom 11. Dezember 1959[^3];
-- c) Regierungsratsbeschluss über die Errichtung und den Betrieb der Regionalstelle Zug für die Eingliederung Behinderter in das Erwerbsleben vom 2. März 1987[^4].
+- a) Kantonale Vollziehungsverordnung über die Alters- und Hinterlassenenversicherung vom 2. März 1948[^6];
+- b) Verordnung über die kantonale Invalidenversicherungs-Kommission vom 11. Dezember 1959[^7];
+- c) Regierungsratsbeschluss über die Errichtung und den Betrieb der Regionalstelle Zug für die Eingliederung Behinderter in das Erwerbsleben vom 2. März 1987[^8].
 
 GS 24, 257
 
@@ -99,14 +99,30 @@ GS 24, 257
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 06.07.1993 | 06.07.1993 | Erlass | Erstfassung | GS 24, 257 |
+| 10.09.2019 | 14.09.2019 | § 1 Abs. 1, p) | geändert | GS 2019/053 |
+| 10.09.2019 | 14.09.2019 | § 1 Abs. 1, q) | geändert | GS 2019/053 |
+| 10.09.2019 | 14.09.2019 | § 2 | Titel geändert | GS 2019/053 |
+| 10.09.2019 | 14.09.2019 | § 2 Abs. 1 | geändert | GS 2019/053 |
+| 10.09.2019 | 14.09.2019 | § 5 | Titel geändert | GS 2019/053 |
+| 10.09.2019 | 14.09.2019 | § 5 Abs. 1 | geändert | GS 2019/053 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.07.1993 | 06.07.1993 | Erstfassung | GS 24, 257 |
+| § 1 Abs. 1, p) | 10.09.2019 | 14.09.2019 | geändert | GS 2019/053 |
+| § 1 Abs. 1, q) | 10.09.2019 | 14.09.2019 | geändert | GS 2019/053 |
+| § 2 | 10.09.2019 | 14.09.2019 | Titel geändert | GS 2019/053 |
+| § 2 Abs. 1 | 10.09.2019 | 14.09.2019 | geändert | GS 2019/053 |
+| § 5 | 10.09.2019 | 14.09.2019 | Titel geändert | GS 2019/053 |
+| § 5 Abs. 1 | 10.09.2019 | 14.09.2019 | geändert | GS 2019/053 |
 
 [^1]: BGS 841.1
-[^2]: GS 16, 13
-[^3]: GS 17, 575
-[^4]: GS 23, 83
+[^2]: Zuständig ist die Gesundheitsdirektion.
+[^3]: Zuständig ist die Gesundheitsdirektion.
+[^4]: Zuständig ist die Gesundheitsdirektion.
+[^5]: Zuständig ist die Gesundheitsdirektion.
+[^6]: GS 16, 13
+[^7]: GS 17, 575
+[^8]: GS 23, 83
