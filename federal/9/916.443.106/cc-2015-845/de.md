@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190824/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190824-de-pdf-a.pdf"
+version: "2019-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190914/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190914-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 24. August 2019)
+vom 18. November 2015 (Stand am 14. September 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -248,8 +248,9 @@ vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom
 vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom
 20. März 2019 (AS 2019 973), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
 (AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017),
-vom 25. Juli 2019 (AS 2019 2271), vom 29. Juli 2019 (AS 2019 2375) und vom
-22. Aug. 2019, in Kraft seit 24. Aug. 2019 (AS 2019 2631).
+vom 25. Juli 2019 (AS 2019 2271), vom 29. Juli 2019 (AS 2019 2375), vom
+22. Aug. 2019 (AS 2019 2631) und vom 12. Sept. 2019, in Kraft seit 14. Sept. 2019
+(AS 2019 2893).
 
 4
 
@@ -648,8 +649,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Durchführungsverordnung (EU) 2019/298, ABl. L 50
-vom 21.2.2019, S. 20.
+geändert durch Durchführungsverordnung (EU) 2019/1395,
+ABl. L 234 vom 11.9.2019, S. 14.
 
 50. Entscheidung
 2008/866/EG
