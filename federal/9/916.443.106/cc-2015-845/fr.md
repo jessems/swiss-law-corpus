@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190824/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190824-fr-pdf-a.pdf"
+version: "2019-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190914-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 24 août 2019)
+du 18 novembre 2015 (Etat le 14 septembre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -256,8 +256,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 20 mars 2019 (RO 2019 973),
 du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
 (RO 2019 1955), du 1er juil. 2019 (RO 2019 2017), du 25 juil. 2019 (RO 2019 2271), du
-29 juil. 2019 (RO 2019 2375) et du 22 août 2019, en vigueur depuis le 24 août 2019
-(RO 2019 2631).
+29 juil. 2019 (RO 2019 2375), du 22 août 2019 (RO 2019 2631) et du 12 sept. 2019, en
+vigueur depuis le 14 sept. 2019 (RO 2019 2893).
 
 4
 
@@ -650,7 +650,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2019/298, JO L 50 du 21.2.2019, p. 20.
+(UE) 2019/1395, JO L 234 du 11.9.2019, p. 14.
 
 50. Décision
 2008/866/CE
