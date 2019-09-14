@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordinanza del 21 settembre 2018 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20190101-it-pdf-a.pdf"
+version: "2019-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20190915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20190915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti
 812.212.21
 
 (OM)
-del 21 settembre 2018 (Stato 1° gennaio 2019)
+del 21 settembre 2018 (Stato 15 settembre 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
@@ -2295,8 +2295,9 @@ lettera a31
 
 31
 
-Il testo non pubblicato né nella RU né nella RS (art. 5 LPubl; RS 170.512). Può essere
-consultato sul sito dell’UFSP all’indirizzo: www.bag.admin.ch.
+Il testo non è pubblicato né nella RU né nella RS (art. 5 LPubl; RS 170.512). Può essere
+consultato sul sito dell’UFSP all’indirizzo: www.bag.admin.ch. È applicabile nel suo
+tenore del 15 sett. 2019 (RU 2019 2683).
 
 35
 
