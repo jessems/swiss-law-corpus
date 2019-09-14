@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "817.402"
 title: "Kantonale Weinverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/70956/de"
+version: "2019-09-15"
+source: "https://www.lexfind.ch/tolv/70958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14051"
 format: "pdf"
 ---
@@ -216,9 +216,15 @@ lich der jährlich von der kantonalen Rebbaukommission festgelegte Flächeneinhe
 zulässige Höchstertrag. Dieser darf die vom Bundesrat festgelegten
 Limiten nicht überschreiten.
 § 16 6)
+1
 Zur Bereitung von Weinen mit kontrollierter Ursprungsbezeichnung Methoden der
 erlaubt sind die im Anhang 9 der Verordnung des EDI über Getränke Weinbereitung
 aufgelisteten önologischen Verfahren und Behandlungen.
+2
+Die Süssung von Weinen mit kontrollierter Ursprungsbezeichnung
+ist zugelassen, wenn die Bedingungen nach Anlage 11 zu Anhang 9
+der Verordnung des EDI über Getränke erfüllt sind. 8)
+
 § 16a 4)
 1 Der Gehalt an flüchtiger Säure darf bei Weinen mit kontrollierter Grenzwerte
 flüchtiger Säure
@@ -227,18 +233,21 @@ a) 18 Milliäquivalent pro Liter bei teilweise vergorenem Traubenmost,
 b) 18 Milliäquivalent pro Liter bei Weisswein und Roséwein,
 c) 20 Milliäquivalent pro Liter bei Rotwein,
 d) 30 Milliäquivalent pro Liter bei Süsswein,
-e) 35 Milliäquivalent pro Liter bei Eiswein.
-2 1 Milliäquivalent entspricht 0.06 g/l flüchtiger Säure.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 5
 
 817.402
 
 Kantonale Weinverordnung
+
+e) 35 Milliäquivalent pro Liter bei Eiswein.
+1 Milliäquivalent entspricht 0.06 g/l flüchtiger Säure.
+
+2
 
 § 16b 4)
 Anreicherungsgrenze
@@ -251,7 +260,7 @@ Analyse und
 sensorische
 Prüfung
 
-1 Die Winzerinnen und Winzer sind verpflichtet, ihre verkaufsfertigen
+Die Winzerinnen und Winzer sind verpflichtet, ihre verkaufsfertigen
 Weine mit kontrollierter Ursprungsbezeichnung 3) für eine Analyse
 und sensorische Prüfung zur Verfügung zu stellen. Diese werden
 stichprobenweise vorgenommen. Sie können auch auf ausdrückliches Verlangen der Winzerinnen und Winzer durchgeführt werden.
@@ -263,9 +272,9 @@ c) freie schweflige Säure.
 Geruch, Geschmack und Gesamteindruck. Sie wird im Detail im
 Reglement der AOC Kommission 3) umschrieben. Ungenügend eingestufte Weine dürfen die kontrollierte Ursprungsbezeichnung 3)
 nicht verwenden und werden deklassiert.
-4
-Bei Weinen, die im Rahmen eines anerkannten Labels einem mindestens gleichwertigen Prüfverfahren unterzogen werden, kann von
+4 Bei Weinen, die im Rahmen eines anerkannten Labels einem mindestens gleichwertigen Prüfverfahren unterzogen werden, kann von
 der Analyse und der sensorischen Prüfung abgesehen werden. 3)
+1
 
 IV.
 
@@ -281,11 +290,6 @@ Umfang
 sowie die Grundlagen für die Weinerntedeklaration verfügbar zu machen.
 2
 Die Weinlesekontrolle wird nach den Vorgaben der Weinverordnung des Bundesrates beim abgelieferten Traubengut für AOCWeine, Landweine und Tafelweine durchgeführt.
-3
-Der Einkellerer erfasst die einzelnen Traubenposten gemäss den
-Vorgaben von Art. 29 der Weinverordnung und übermittelt diese wöchentlich dem Landwirtschaftsamt. 7)
-4 Die Prozesse der Weinlesekontrolle erfolgen elektronisch. Das
-Landwirtschaftsamt kann Ausnahmen bewilligen. 7)
 
 Schaffhauser Rechtsbuch 1997
 
@@ -293,8 +297,12 @@ Kantonale Weinverordnung
 
 817.402
 
+3 Der Einkellerer erfasst die einzelnen Traubenposten gemäss den
+Vorgaben von Art. 29 der Weinverordnung und übermittelt diese wöchentlich dem Landwirtschaftsamt. 7)
+4 Die Prozesse der Weinlesekontrolle erfolgen elektronisch. Das
+Landwirtschaftsamt kann Ausnahmen bewilligen. 7)
+
 § 19
-1
 Die mit der Weinlesekontrolle betrauten Personen werden durch Personal,
 Aufgaben und
 das Landwirtschaftsamt ernannt.
@@ -306,6 +314,7 @@ Landwirtschaftsamtes festgehalten.
 4 Die Weinlesekontrolle wird von Bund und Kanton finanziert.
 5 Das Landwirtschaftsamt bietet den Einkellerern Aus- und Weiterbildungen im Zusammenhang mit der Weinlesekontrolle an. Diese
 sind gebührenfrei. 7)
+1
 
 § 20
 1 Das Landwirtschaftsamt erstellt jährlich bis Anfang September für
@@ -313,7 +322,8 @@ Traubenpass
 die Bewirtschafterinnen oder die Bewirtschafter aufgrund der Flächenbestätigung je einen Traubenpass pro Sorte, Gemeinde und
 Weinbezeichnung (Lagebezeichnung) für die Weine mit kontrollierter Ursprungsbezeichnung, die Landweine und die Tafelweine (Traubenkontingent). Traubensaft, Sauser nach Massgabe von Art. 81 der
 Verordnung des EDI über Getränke, Wein zum Eigenbedarf und allfällige andere Weinbauprodukte sind im Kontingent enthalten. 6)
-2 Junganlagen im ersten Standjahr werden im Traubenpass nicht berücksichtigt.
+2
+Junganlagen im ersten Standjahr werden im Traubenpass nicht berücksichtigt.
 
 V.
 
@@ -323,21 +333,14 @@ Vollzug
 Wird der natürliche Mindestzuckergehalt nicht erreicht oder der Deklassierung
 höchstzulässige Ertrag überschritten, verfügt das Landwirtschaftsamt die Einteilung in eine tiefere Weinklasse.
 § 22
-1 Wird der natürliche Mindestzuckergehalt nicht erreicht, so wird der
-Umfang der
+Wird der natürliche Mindestzuckergehalt nicht erreicht, so wird der Umfang der
 Deklassierung
 betreffende Traubenposten deklassiert.
-2
-Wird der kantonal festgelegte höchstzulässige Ertrag um nicht
-mehr als 5 % (Toleranzmenge) überschritten, so wird der über dem
-höchstzulässigen Ertrag liegende Teil deklassiert. Vorausgesetzt
-bleibt die Einhaltung der Bundeslimiten. 6)
-3 Wird der höchstzulässige Ertrag um mehr als 5 % überschritten, so
-wird das gesamte Kontingent für diese Sorte und Gemeinde deklassiert.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 7
 
@@ -345,11 +348,20 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Weinverordnung
 
+2 Wird der kantonal festgelegte höchstzulässige Ertrag um nicht
+mehr als 5 % (Toleranzmenge) überschritten, so wird der über dem
+höchstzulässigen Ertrag liegende Teil deklassiert. Vorausgesetzt
+bleibt die Einhaltung der Bundeslimiten. 6)
+3
+Wird der höchstzulässige Ertrag um mehr als 5 % überschritten, so
+wird das gesamte Kontingent für diese Sorte und Gemeinde deklassiert.
+
+§ 23
 Kennzeichnungen,
 Reblagen und
 Rebsortenverzeichnis
 
-Die kantonale Rebbaukommission beantragt beim Volkswirtschaftsdepartement die Genehmigung: 2)
+1 Die kantonale Rebbaukommission beantragt beim Volkswirtschaftsdepartement die Genehmigung: 2)
 a) des Reblagenverzeichnisses;
 b) des Rebsortenverzeichnisses;
 c) des Verzeichnisses der für die Produktion von Weine mit kontrollierter Ursprungsbezeichnung 3) zulässigen Anbaumethoden;
@@ -360,15 +372,13 @@ Weinverordnung definierten weinspezifischen Begriffe zuhanden
 des Regierungsrates.
 2 Das Landwirtschaftsamt führt die von der kantonalen Rebbaukommission erarbeiteten und vom Volkswirtschaftsdepartement genehmigten Verzeichnisse.
 
-§ 23
-1
-
 § 24
 Weinspezifische
 Begriffe
 
-1 Zur Bezeichnung der Weine dürfen unter Einhaltung der bundesrechtlichen Vorgaben namentlich die im Anhang aufgelisteten Begriffe verwendet werden.
+Zur Bezeichnung der Weine dürfen unter Einhaltung der bundesrechtlichen Vorgaben namentlich die im Anhang aufgelisteten Begriffe verwendet werden.
 2 Die kantonale Rebbaukommission kann dem Regierungsrat weitere Definitionen beantragen.
+1
 
 § 25
 AOCKommission,
@@ -376,16 +386,11 @@ Aufgaben
 
 8
 
-Das Volkswirtschaftsdepartement ernennt auf Vorschlag der kantonalen Branchenorganisation eine Kommission (AOC-Kommission)
+1 Das Volkswirtschaftsdepartement ernennt auf Vorschlag der kantonalen Branchenorganisation eine Kommission (AOC-Kommission)
 von fünf Mitgliedern, in der Produzentinnen bzw. Produzenten,
 Weinkellereien und Konsumentinnen bzw. Konsumenten vertreten
 sind. Sie kann je nach Bedarf vorübergehend für spezielle Abklärungen oder Überprüfungen weitere Experten zuziehen. In einem speziellen Reglement (Reglement der AOC Kommission 3)) werden die
 Einzelheiten über die Organisation, die Aufgaben und die Finanzierung geregelt. 2)
-2 Die AOC-Kommission:
-a) führt die Analysen gemäss § 17 durch und überprüft soweit möglich die Einhaltung der Bestimmungen in Abschnitt 3 dieser Verordnung; 2)
-b) teilt den Erzeugerinnen und Erzeugern die Resultate der Analyse
-oder der sensorischen Prüfung schriftlich mit;
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -393,18 +398,25 @@ Kantonale Weinverordnung
 
 817.402
 
+2
+Die AOC-Kommission:
+a) führt die Analysen gemäss § 17 durch und überprüft soweit möglich die Einhaltung der Bestimmungen in Abschnitt 3 dieser Verordnung; 2)
+b) teilt den Erzeugerinnen und Erzeugern die Resultate der Analyse
+oder der sensorischen Prüfung schriftlich mit;
 c) entzieht offensichtlich fehlerhaften Weinen die kontrollierte Ursprungsbezeichnung;
 d) legt die Höhe der Beiträge für die Kontrollen fest;
 e) legt den Stichprobenanteil der Weine für die Kontrollen gemäss
 § 18 fest;
 f) meldet Unregelmässigkeiten den zuständigen Stellen.
+
 § 26
 1 Entzieht die AOC-Kommission Weinen die kontrollierte UrsprungsEinsprache
 bezeichnung, so können die Erzeugerinnen und Erzeuger innerhalb gegen Entzug
 von 10 Tagen nach Erhalt der Mitteilung schriftlich und begründet kontrollierte
 Ursprungsbei der AOC-Kommission Einsprache gegen diesen Entscheid erhe- bezeichnung 3)
 ben.
-2 Sie können zudem mitteilen, ob der Kantonschemiker oder eine
+2
+Sie können zudem mitteilen, ob der Kantonschemiker oder eine
 akkreditierte Drittstelle mit der Überprüfung beauftragt werden soll. 2)
 3 Die AOC-Kommission leitet den beanstandeten Wein der bezeichneten oder, falls kein Antrag vorliegt, der von ihr zu bestimmenden
 Stelle weiter.
@@ -421,35 +433,31 @@ von Weinen
 Widerhandlungen werden nach Massgabe von Art. 63 ff. des Le- Widerhandbensmittelgesetzes sowie nach Massgabe von Art. 172 ff. des Land- lungen
 wirtschaftsgesetzes geahndet.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2020
+
+9
+
+817.402
+
+Kantonale Weinverordnung
+
 VI.
+Aufhebung
+bisherigen
+Rechts
+
+Inkrafttreten
 
 Übergangs- und Schlussbestimmungen
 
 § 29
 Der nachstehende Erlass wird aufgehoben:
 - Kantonale Weinverordnung vom 23. Dezember 2003
-
-Aufhebung
-bisherigen
-Rechts
-
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-9
-
-817.402
-
-Inkrafttreten
-
-Kantonale Weinverordnung
-
 § 30
-Diese Verordnung tritt am 1. Dezember 2009 in Kraft.
+1 Diese Verordnung tritt am 1. Dezember 2009 in Kraft.
 2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-
 § 31 5)
 
 Fussnoten:
@@ -466,6 +474,8 @@ Recht erzeugt und abgegeben werden.
 1. September 2014 (Amtsblatt 2014, S. 1255).
 6) Fassung gemäss RRB vom 11. Juli 2017, in Kraft getreten am 1. August 2017 (Amtsblatt 2017, S. 1139).
 7) Eingefügt durch RRB vom 11. Juli 2017, in Kraft getreten am 1. August 2017 (Amtsblatt 2017, S. 1139).
+8) Eingefügt durch RRB vom 10. September 2019, in Kraft getreten am
+15. September 2019 (Amtsblatt 2018, S. 1531).
 
 10
 
