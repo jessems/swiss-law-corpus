@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordonnance du 21 septembre 2018 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20190101-fr-pdf-a.pdf"
+version: "2019-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20190915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20190915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments
 812.212.21
 
 (OMéd)
-du 21 septembre 2018 (Etat le 1er janvier 2019)
+du 21 septembre 2018 (Etat le 15 septembre 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
@@ -496,11 +496,11 @@ requérant confirme l’exactitude de la traduction.
 ments étrangers, pour autant que ces modifications soient dûment motivées. Une
 autre dénomination du médicament, un emballage de taille différente ou un autre
 emballage secondaire sont notamment considérés comme des différences mineures.
-3 Si une autorisation de mise sur le marché a été délivrée dans un Etat membre de
+3 Si une autorisation de mise sur le marché a été délivrée dans un État membre de
 
 l’UE ou de l’AELE, Swissmedic peut approuver, pour la mise sur le marché du
 médicament en Suisse, la forme de l’information sur le médicament valide dans
-l’Etat membre; les art. 26 à 29 sont réservés.
+l’État membre; les art. 26 à 29 sont réservés.
 4 Swissmedic publie une liste des pays ayant institué un contrôle des médicaments
 équivalent.
 
@@ -536,7 +536,7 @@ Administration).
 a.
 
 lorsque le procédé ou le médicament a fait l’objet d’une procédure d’autorisation dans deux pays ou plus ayant institué un contrôle des médicaments
-équivalent et que les décisions des autorités de ces Etats se contredisent;
+équivalent et que les décisions des autorités de ces États se contredisent;
 
 b.
 
@@ -1276,22 +1276,25 @@ soient au bénéfice d’une formation ad hoc reconnue par le canton. Celui-ci v
 ce que la procédure de remise soit fiable et uniforme et qu’elle soit placée sous la
 surveillance directe d’une personne exerçant une profession médicale.
 
+Chapitre 4
+
+…
+
+Art. 5119
+
 17
 18
+19
 
 18
 
 RS 816.1
 RS 816.11
+Entre en vigueur le 1er janv. 2020.
 
 812.212.21
 
 Médicaments. O
-
-Chapitre 4
-Exigences minimales applicables à la prescription d’un médicament
-à usage humain
-Art. 5119
 
 Chapitre 5
 
@@ -1349,10 +1352,9 @@ Art. 5420
 Le titulaire de l’autorisation ne peut distribuer les médicaments immunologiques à
 usage vétérinaire, à l’exception des allergènes, qu’aux vétérinaires ou aux autorités
 compétentes.
-19
+
 20
 
-Entre en vigueur le 1er janv. 2020.
 Nouvelle teneur selon le ch. II 3 de l’annexe 8 à l’O du 14 nov. 2018 sur les autorisations
 dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
 
@@ -2359,8 +2361,8 @@ Indications et médicaments visés à l’art. 45, al. 1, let. a31
 
 31
 
-Ce texte n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). ll peut être consulté
-sur le site Internet de l’OFSP sous: www.bag.admin.ch
+Ce texte n’est pas publié au RO (art. 5 LPubl; RS 170.512). ll peut être consulté sur le site
+Internet de l’OFSP sous: www.bag.admin.ch. La version du 15 septembre 2019 est applicable (RO 2019 2683).
 
 35
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM)"
 short: "VAM"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20190101-de-pdf-a.pdf"
+version: "2019-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20190915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-588-20190915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.21
 
 (Arzneimittelverordnung, VAM)
-vom 21. September 2018 (Stand am 1. Januar 2019)
+vom 21. September 2018 (Stand am 15. September 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Heilmittelgesetz vom 15. Dezember 20001 (HMG),
@@ -2267,7 +2267,8 @@ Buchstabe a31
 31
 
 Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512).
-Er kann beim BAG abgerufen werden: www.bag.admin.ch.
+Er kann beim BAG abgerufen werden: www.bag.admin.ch. Er gilt in der Fassung
+vom 15. Sept. 2019 (AS 2019 2683).
 
 35
 
