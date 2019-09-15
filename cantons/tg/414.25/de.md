@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.25"
 title: "Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/181225/de"
+version: "2019-09-16"
+source: "https://www.lexfind.ch/tolv/214594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32130"
 format: "pdf"
 ---
@@ -13,7 +13,10 @@ format: "pdf"
 
 Reglement über den Studiengang Sekundarstufe II der
 Pädagogischen Hochschule Thurgau
-vom 27. Februar 2009 (Stand 1. Januar 2016)
+vom 27. Februar 2009 (Stand 16. September 2019)
+
+Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf
+§ 13 Abs. 1 Ziff. 4 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)1).
 
 1. Allgemeine Bestimmungen
 § 1
@@ -33,12 +36,14 @@ Zwischenabschluss einer Fachhochschule erforderlich.
 Studienleistungen, sind in entsprechenden Richtlinien der Hochschulleitung zu regeln. *
 § 3
 Fachwissenschaftlicher Abschluss
-1 Vor der Diplomierung muss das Fachstudium auf Masterstufe abgeschlossen sein. *
+1 Vor der Diplomierung muss das Fachstudium auf Masterstufe abgeschlossen
+sein. *
 2 Der Erwerb des Lehrdiploms in genau einem Fach setzt eine fachwissenschaftliche
 Ausbildung im betreffenden Fach im Umfang von mindestens 120 ECTS-Credits
 voraus. *
-3 Der Erwerb des Lehrdiploms in zwei oder mehr Fächern setzt eine fachwissen schaftliche Ausbildung im Erstfach im Umfang von mindestens 120 ECTS-Credits
-voraus, in den weiteren Fächern im Umfang von mindestens je 90 ECTS-Credits. *
+1)
+
+RB 414.2
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -48,21 +53,21 @@ voraus, in den weiteren Fächern im Umfang von mindestens je 90 ECTS-Credits. *
 
 Reglement Studiengang Sekundarstufe ll
 
-Für das Lehrdiplom in Wirtschaft und Recht müssen die drei Bereiche Volkswirt schaftslehre, Betriebswirtschaftslehre und Recht studiert worden sein: einer dieser
-Studienbereiche im Umfang von mindestens 120 ECTS-Credits, einer im Umfang
-von mindestens 60 ECTS-Credits und einer im Umfang von mindestens 30 ECTSCredits. *
-4
+Der Erwerb des Lehrdiploms in zwei Fächern setzt eine fachwissenschaftliche Ausbildung voraus im Umfang von mindestens 120 ECTS-Credits im Erstfach und 90
+ECTS-Credits im Zweitfach. *
+4 Die Hochschulleitung regelt die fächerspezifischen Anforderungen an den fachwissenschaftlichen Abschluss durch Richtlinie. Sie richtet sich dabei nach den entsprechenden Vorgaben der EDK. *
+3
 
 § 4
 Fachkenntnisse
 1 Es ist zu belegen, dass das fachliche Wissen in der für den Unterricht an einer Maturitätsschule erforderlichen Tiefe und Breite vorhanden ist, insbesondere dann,
 wenn seit Abschluss des Fachstudiums lange Zeit verstrichen ist.
-2 Bei Lücken kann der Prorektor oder die Prorektorin Lehre ergänzende fachwissenschaftliche Studien oder Sprachaufenthalte zur Auflage machen. Die Erfüllung dieser Auflagen ist Voraussetzung für die Verleihung eines Lehrdiploms im betroffenen
-Fach.
+2 Bei Lücken kann der Prorektor oder die Prorektorin Lehre ergänzende fachwissenschaftliche Studien oder Sprachaufenthalte zur Auflage machen. Die Erfüllung dieser Auflagen ist Voraussetzung für den Erwerb eines Lehrdiploms im betreffenden
+Fach. *
 § 5
 Lehrdiplomfächer
-1 Die Hochschulleitung legt das Fächerangebot fest, in welchem ein Lehrdiplom erlangt werden kann. *
-2 In der Regel wird ein Lehrdiplom für ein oder zwei Fächer erworben, in Ausnahmefällen für weitere Fächer.
+1 Die Hochschulleitung legt das Fächerangebot fest, in dem ein Lehrdiplom erworben werden kann. *
+2 Es kann ein Lehrdiplom für ein oder zwei Fächer erworben werden. *
 § 6
 Anmeldung
 1 Der Prorektor oder die Prorektorin Lehre legt die Anmeldetermine fest und publiziert sie.
@@ -76,20 +81,26 @@ Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Hochschulrat festgel
 
 Reglement Studiengang Sekundarstufe ll
 
+§ 8
+
 414.25
 
-§ 8
 Wartefrist
-1 Wer an einer anderen Pädagogischen Hochschule oder anerkannten Lehrerbildungsinstitution infolge Nichteignung zum Beruf, einer strafrechtlichen Verurteilung, eines disziplinarrechtlichen Vergehens oder Nichtbestehens von Prüfungen
+
+Wer an einer anderen Pädagogischen Hochschule oder anerkannten Lehrerbildungsinstitution infolge Nichteignung zum Beruf, einer strafrechtlichen Verurteilung, eines disziplinarrechtlichen Vergehens oder Nichtbestehens von Prüfungen
 oder Praktika endgültig vom Weiterstudium ausgeschlossen wurde, kann frühestens
 nach einer zweijährigen Wartefrist zum Studium an der Pädagogischen Hochschule
 Thurgau zugelassen werden.
 2 Erfolgte ein Ausschluss aufgrund des Nichtbestehens von Prüfungen oder Praktika,
-so ist eine Zulassung zum Studium vor Ablauf der Wartefrist möglich, wenn der Student oder die Studentin nachweist, dass die Anforderungen, die zum Nichtbestehen
-geführt haben, nicht Bestandteil des Studiengangs sind, für den die Zulassung beantragt wird.
-§ 9
-Abweichungen
-1 Die Hochschulleitung kann aus wichtigen Gründen ausnahmsweise zugunsten eines Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen abweichen. *
+so ist eine Zulassung zum Studium vor Ablauf der Wartefrist möglich, wenn der
+Student oder die Studentin nachweist, dass die Anforderungen, die zum Nichtbestehen geführt haben, nicht Bestandteil des Studiengangs sind, für den die Zulassung
+beantragt wird.
+1
+
+§ 9*
+
+…
+
 § 10
 Gaststudierende, Hörerinnen und Hörer
 1 Als Gaststudierende können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden.
@@ -100,6 +111,7 @@ von Qualifikationen oder Abschlüssen.
 § 11
 Facherweiterung
 1 Inhaberinnen und Inhaber eines schweizerisch anerkannten Lehrdiploms für Maturitätsschulen können dieses um ein zusätzliches Fach erweitern, indem sie die ent sprechenden Studienleistungen gemäss Studienplan des Studiengangs Sekundarstufe II absolvieren.
+2 Der Erwerb eines Lehrdiploms in einem zusätzlichen Fach setzt zudem eine fachwissenschaftliche Ausbildung im Umfang von mindestens 90 ECTS-Credits voraus. *
 § 12
 Anrechnung bestehender Lehrdiplome
 1 Inhaberinnen und Inhaber eines schweizerisch anerkannten Lehrdiploms, die die
@@ -161,11 +173,14 @@ oder der Studentin.
 
 Reglement Studiengang Sekundarstufe ll
 
+§ 15
+
 414.25
 
-§ 15
 Ausschluss
-1 Besteht keine Aussicht auf genügende Entwicklung in den betreffenden Teilbereichen oder hat trotz angeordneter Auflagen keine genügende Entwicklung stattgefun den, ordnet die Hochschulleitung den Ausschluss vom Studiengang an. *
+
+Besteht keine Aussicht auf genügende Entwicklung in den betreffenden Teilbereichen oder hat trotz angeordneter Auflagen keine genügende Entwicklung stattgefunden, ordnet die Hochschulleitung den Ausschluss vom Studiengang an. *
+1
 
 3. Leistungsnachweis
 § 16
@@ -199,7 +214,7 @@ praktische Arbeit;
 § 18
 Leistungsbeurteilung
 1 Der zuständige Dozent oder die zuständige Dozentin beurteilt die Leistung entweder anhand der Bewertungsskala des Europäischen Systems zur Anrechnung von
-Studienleistungen (ECTS) oder mit den Prädikaten „erfüllt“ und „nicht erfüllt“.
+Studienleistungen (ECTS) oder mit den Prädikaten «erfüllt» und «nicht erfüllt».
 
 5
 
@@ -259,28 +274,20 @@ Bestehen
 1 Der Studiengang ist bestanden, wenn die Leistungsnachweise sämtlicher vorgeschriebener Module und Praktika bestanden sind.
 § 24
 Diplom
-1 Das Lehrdiplom enthält die Daten gemäss Artikel 12 des Reglementes über die Anerkennung der Lehrdiplome für Maturitätsschulen der EDK sowie:
-1. * die Bezeichnung „Pädagogische Hochschule Thurgau in Zusammenarbeit mit
-der Universität Konstanz“;
-2.
-bei Absolvieren des entsprechenden Moduls den Vermerk „Zusatzqualifikation in Berufspädagogik“;
-3.
-einen Vermerk über die schweizerische Anerkennung;
-4.
-die Unterschrift der Rektorin oder des Rektors der Universität Konstanz, wenn
-Studienteile an der Universität Konstanz absolviert wurden.
+1 Das Lehrdiplom enthält: *
+1. * die Bezeichnung «Pädagogische Hochschule Thurgau»;
+2. * Angaben zur Person der oder des Diplomierten;
+3. * den Vermerk «Lehrdiplom für Maturitätsschulen»;
+4. * die Fächer, für welche die Befähigung gilt;
+5. * einen Vermerk über die schweizerische Anerkennung;
+6. * die Unterschrift der zuständigen Stellen sowie
+7. * den Ort und das Datum.
+2 Lehrbefähigungen für zusätzliche Fächer werden mit einem Erweiterungsdiplom
+bescheinigt. Auf dem Erweiterungsdiplom wird vermerkt: «Dieses Diplom ergänzt
+das von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannte Lehrdiplom für Maturitätsschulen vom (Datum des Lehrdiploms)». *
 
-5. Schlussbestimmungen
-§ 25
-Änderung bisherigen Rechtes
-1 Das Reglement ersetzt das Reglement über den Studiengang Lehrdiplom Sekundarstufe II der Pädagogischen Hochschule Thurgau vom 10. September 2007.
-§ 26
-Inkrafttreten
-1 Das Reglement tritt nach der Genehmigung durch den Regierungsrat mit der Publikation im Amtsblatt in Kraft1).
-
-1)
-
-Vom Regierungsrat genehmigt am 2. Juni 2009.
+5. … *
+§ 25–26 * …
 
 7
 
@@ -295,16 +302,35 @@ Erlass
 § 3 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 3
+§ 3 Abs. 3
 § 3 Abs. 4
+§ 3 Abs. 4
+§ 4 Abs. 2
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
 § 7 Abs. 1
+§9
 § 9 Abs. 1
+§ 11 Abs. 2
 § 12 Abs. 4
 § 15 Abs. 1
 § 16 Abs. 3
 § 17 Abs. 1, 7.
 § 20 Abs. 1
+§ 24 Abs. 1
 § 24 Abs. 1, 1.
+§ 24 Abs. 1, 1.
+§ 24 Abs. 1, 2.
+§ 24 Abs. 1, 3.
+§ 24 Abs. 1, 4.
+§ 24 Abs. 1, 5.
+§ 24 Abs. 1, 6.
+§ 24 Abs. 1, 7.
+§ 24 Abs. 2
+Titel 5.
+§ 25
+§ 26
 
 8
 
@@ -314,16 +340,35 @@ Beschluss
 07.09.2015
 07.09.2015
 07.09.2015
+03.09.2018
 07.09.2015
+03.09.2018
+03.09.2018
 07.09.2015
+03.09.2018
+03.09.2018
 07.09.2015
+03.09.2018
 07.09.2015
+03.09.2018
 07.09.2015
 07.09.2015
 07.09.2015
 22.10.2010
 07.09.2015
+03.09.2018
 07.09.2015
+03.09.2018
+03.09.2018
+03.09.2018
+03.09.2018
+03.09.2018
+03.09.2018
+03.09.2018
+03.09.2018
+03.09.2018
+03.09.2018
+03.09.2018
 
 Inkrafttreten
 06.06.2009
@@ -331,16 +376,35 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+16.09.2019
 01.01.2016
+16.09.2019
+16.09.2019
 01.01.2016
+16.09.2019
+16.09.2019
 01.01.2016
+16.09.2019
 01.01.2016
+16.09.2019
 01.01.2016
 01.01.2016
 01.01.2016
 13.11.2010
 01.01.2016
+16.09.2019
 01.01.2016
+16.09.2019
+16.09.2019
+16.09.2019
+16.09.2019
+16.09.2019
+16.09.2019
+16.09.2019
+16.09.2019
+16.09.2019
+16.09.2019
+16.09.2019
 
 Änderung
 Erstfassung
@@ -355,9 +419,28 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 
 Amtsblatt
 ABl. 23/2009
@@ -365,13 +448,32 @@ ABl. 23/2009
 40/2015
 40/2015
 40/2015
+43/2018
 40/2015
+43/2018
+43/2018
 40/2015
+43/2018
+43/2018
 40/2015
+43/2018
 40/2015
+43/2018
 40/2015
 40/2015
 40/2015
 45/2010
 40/2015
+43/2018
 40/2015
+43/2018
+43/2018
+43/2018
+43/2018
+43/2018
+43/2018
+43/2018
+43/2018
+43/2018
+43/2018
+43/2018
