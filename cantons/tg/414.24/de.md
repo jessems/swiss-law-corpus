@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.24"
 title: "Gebührenreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2012-10-06"
-source: "https://www.lexfind.ch/tolv/181137/de"
+version: "2019-09-16"
+source: "https://www.lexfind.ch/tolv/181138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gebührenreglement der Pädagogischen Hochschule
 Thurgau
-vom 18. August 2003 (Stand 6. Oktober 2012)
+vom 18. August 2003 (Stand 16. September 2019)
 
 § 1
 Grundsatz
@@ -23,8 +23,7 @@ vor.
 § 2
 Erlass
 1 Die Schulleitung kann die Gebühren in Sonderfällen ganz oder teilweise erlassen.
-2 Die Gebühr kann insbesondere erlassen werden, wenn der Wohnsitzstaat oder
--kanton Gegenrecht hält.
+2 Die Gebühr kann insbesondere erlassen werden, wenn der Wohnsitzstaat oder kanton Gegenrecht hält.
 3 Der Schulrat kann für den Erlass Richtlinien vorsehen.
 § 3
 Bemessung der Gebühren
@@ -48,21 +47,24 @@ Hörer oder Hörerin respektive Gaststudent oder Gaststudentin hat.
 1
 
 414.24
+§ 5
 
 Pädagogische Hochschule - Gebührenreglement
 
-§ 5
 Semestergebühr
-1 Die Semestergebühr beinhaltet namentlich die Abgabe einer Legitimationskarte,
+
+Die Semestergebühr beinhaltet namentlich die Abgabe einer Legitimationskarte,
 die Überlassung eines E-mail-accounts und die Benutzung der Infrastruktur zu Studienzwecken.
+1
+
 § 6
 Schulgeld Ausbildungsgänge Vorschul- und Primarstufe
-1 Die Höhe richtet sich nach den Ansätzen der Interkantonalen Fachhochschulverein barung1).
+1 Die Höhe richtet sich nach den Ansätzen der Interkantonalen Fachhochschulvereinbarung1).
 2 Personen mit stipendienrechtlichem Wohnsitz im Kanton Thurgau zahlen kein
 Schulgeld für die Ausbildungsgänge zur Lehrkraft für die Vorschul- und Primarstufe.
 § 7
 Schulgeld Zusatzausbildungen
-1 Für Vollzeitausbildungen richtet sich der Ansatz nach den Kosten für die Diplom studiengänge gemäss Interkantonaler Fachhochschulvereinbarung, für berufsbegleitende Ausbildungsgänge nach dem Anhang.
+1 Für Vollzeitausbildungen richtet sich der Ansatz nach den Kosten für die Diplomstudiengänge gemäss Interkantonaler Fachhochschulvereinbarung, für berufsbegleitende Ausbildungsgänge nach dem Anhang.
 2 Personen mit stipendienrechtlichem Wohnsitz im Kanton Thurgau zahlen für Zusatzausbildungen kein Schulgeld.
 § 8
 Schulgeld Allgemeinbildendes Studienjahr
@@ -81,7 +83,6 @@ die Bedürfnisse der Hochschule dies verlangen;
 der Markt dies erfordert.
 2 Lehrkräften im thurgauischen Schuldienst können die Gebühren reduziert oder erlassen werden. Spezialbestimmungen des Regierungsrates zur Regelung der Kostenfrage in der Weiterbildung für Lehrkräfte bleiben vorbehalten.
 3 Der Schulrat kann Richtlinien erlassen.
-
 1)
 
 2
@@ -90,19 +91,22 @@ der Markt dies erfordert.
 
 Pädagogische Hochschule - Gebührenreglement
 
+§ 10
+
 414.24
 
-§ 10
 Benutzung
-1 Für die ausserordentliche Benutzung der Infrastruktur ist eine Bewilligung der
+
+Für die ausserordentliche Benutzung der Infrastruktur ist eine Bewilligung der
 Schulleitung einzuholen. Die Schulleitung setzt die Gebühr fest.
 2 Die Gebührenhöhe kann nach dem Benutzungszweck abgestuft werden. Für wissenschaftliche, kulturelle und ähnliche Veranstaltungen ist sie zu reduzieren oder zu
 erlassen.
+1
+
 § 11
 Kanzleigebühren, Barauslagen und Leistungen für Dritte
-1 Für Kanzleigebühren, Barauslagen und Leistungen für Dritte gelten die Verordnung
-des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden 1) und die
-zugehörige Verordnung des Regierungsrates2) sinngemäss.
+1 Für Kanzleigebühren, Barauslagen und Leistungen für Dritte gelten die Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden 1)
+und die zugehörige Verordnung des Regierungsrates2) sinngemäss.
 § 12
 Zahlungsfristen
 1 Anmelde- und Prüfungsgebühren sind mit der Anmeldung zu zahlen. Ohne Zahlung ist die Anmeldung wirkungslos.
@@ -136,14 +140,16 @@ Anpassung
 3
 
 414.24
+§ 15
 
 Pädagogische Hochschule - Gebührenreglement
 
-§ 15
 Inkrafttreten
-1 Das Gebührenreglement tritt nach Genehmigung des Regierungsrates mit der Veröffentlichung im Amtsblatt in Kraft 1).
 
-1)
+Das Gebührenreglement tritt nach Genehmigung des Regierungsrates mit der Veröffentlichung im Amtsblatt in Kraft3).
+1
+
+3)
 
 4
 
@@ -158,59 +164,64 @@ Pädagogische Hochschule - Gebührenreglement
 Element
 Erlass
 Anhang 1
+Anhang 1
 
 Beschluss
 18.08.2003
 03.09.2012
+03.09.2018
 
 Inkrafttreten
 13.09.2003
 06.10.2012
+16.09.2019
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
 ABl. 36/2003
 ABl. 40/2012
+ABl. 43/2018
 
 5
 
 414.24
 
 Anhang:
-(Fassung vom 3. September 2012, vom Regierungsrat genehmigt am 2. Oktober
-2012, in Kraft getreten am 6. Oktober 2012.)
+
+(Fassung vom 3. September 2018, vom Regierungsrat genehmigt am 23. Oktober
+2018, in Kraft getreten am 16. September 2019.)
 
 Höhe der Gebühren
 Gegenstand
-Betrag in Fr.1
 Standortbestimmung im Aufnahmeverfahren
-100.–
 Anmeldegebühr Studiengänge
-200.–
 Semestergebühr für Studiengänge Vorschul- und
 Primarstufe, Sekundarstufe I, Sekundarstufe II
-700.–
 Semestergebühr Masterstudiengang Frühe Kindheit
-900.–
-Gebühr Facherweiterungen Primarstufe
-150.– bis 450.– pro ECTS-Punkt
-Semestergebühr Facherweiterungen
+Semestergebühr Facherweiterungen Primarstufe,
 Sekundarstufe I und Sekundarstufe II
-700.–
 Semestergebühr Hörer oder Hörerin
-50.– bis 350.–
 Semestergebühr Allgemeinbildendes Studienjahr
 ab Studienjahr 2013/2014
-700.–
 Schulgeld Allgemeinbildendes Studienjahr
 ab Studienjahr 2012/2013
-17 000.– bis 24 000.–
 Fakultativer Instrumentalunterricht pro Lektion
-30.– bis 100.–
 Gebühr Aufnahme- oder Diplomprüfung
+
+Betrag in Fr. 1
+100.–
+200.–
+700.–
+900.–
+700.–
+50.– bis 350.–
+700.–
+17 000.– bis 24 000.–
+30.– bis 100.–
 100.– bis 300.–
 
 1 Diese Beträge basieren auf dem Indexstand von 102,8 (Basis Mai 2000).
