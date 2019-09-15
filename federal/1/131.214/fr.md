@@ -4,8 +4,8 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Constitution du canton d'Uri, du 28 octobre 1984"
 lang: "fr"
-version: "2018-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20180606/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20180606-fr-pdf-a.pdf"
+version: "2019-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20190916/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20190916-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Traduction1
 
 Constitution
 du canton d’Uri
-du 28 octobre 1984 (Etat le 6 juin 2018)2
+du 28 octobre 1984 (Etat le 16 septembre 2019)2
 
 Au nom de Dieu tout-puissant!
 Le peuple d’Uri,
 qui, dans sa grande majorité, fait profession de la foi chrétienne,
-désirant protéger la liberté et le droit conformément aux principes d’un Etat
+désirant protéger la liberté et le droit conformément aux principes d’un État
 démocratique, accroître le bien-être de tous et renforcer l’indépendance d’Uri en tant
-qu’Etat de la Confédération suisse,
+qu’État de la Confédération suisse,
 se donne la constitution suivante:
 
 Chapitre 1
@@ -33,13 +33,13 @@ Art. 1
 
 Souveraineté
 
-1 Le canton d’Uri est un Etat souverain de la Confédération suisse.
-2 Comme élément de l’Etat fédératif, il collabore avec la Confédération et les can-
+1 Le canton d’Uri est un État souverain de la Confédération suisse.
+2 Comme élément de l’État fédératif, il collabore avec la Confédération et les can-
 
 tons tout en défendant ses intérêts particuliers.
 Art. 2
 
-Objectifs de l’Etat
+Objectifs de l’État
 
 Le canton et les communes visent notamment à:
 a.
@@ -80,7 +80,7 @@ Art. 4
 
 Garantie et publication des constitutions cantonales
 
-Responsabilité de l’Etat
+Responsabilité de l’État
 
 1 Le canton, les communes et les autres corporations et établissements de droit
 
@@ -89,7 +89,7 @@ illicite, dans l’exercice de leurs fonctions.
 2 Celui qui subit, de manière illicite, une atteinte grave à sa liberté personnelle ou
 
 qui est arrêté alors qu’il n’a commis aucune faute peut réclamer des dommagesintérêts et une indemnité pour tort moral.
-3 La législation peut étendre la responsabilité de l’Etat à d’autres cas.
+3 La législation peut étendre la responsabilité de l’État à d’autres cas.
 
 Art. 5
 
@@ -107,16 +107,16 @@ donnent droit à une indemnité pleine et entière.
 
 Chapitre 2
 
-L’Etat et l’Eglise
+L’État et l’Église
 
 Art. 7
 
-Eglises nationales
+Églises nationales
 
-1 L’Eglise
+1 L’Église
 
-catholique romaine et l’Eglise évangélique réformée sont reconnues
-comme Eglises nationales.
+catholique romaine et l’Église évangélique réformée sont reconnues
+comme Églises nationales.
 
 2 Elles sont des corporations autonomes de droit public.
 
@@ -124,18 +124,18 @@ Art. 8
 
 Autonomie
 
-1 Les Eglises nationales règlent leurs affaires de manière autonome, dans les limites
+1 Les Églises nationales règlent leurs affaires de manière autonome, dans les limites
 
 fixées par la constitution et par les lois. Elles s’organisent selon des principes démocratiques.
 2 Elles peuvent se constituer en paroisses.
-3 Chacune des Eglises nationales édicte sa propre constitution ecclésiastique, qui
+3 Chacune des Églises nationales édicte sa propre constitution ecclésiastique, qui
 
-doit être approuvée par le Conseil d’Etat.
-4 Le canton exerce un contrôle juridique de l’activité des Eglises nationales.
+doit être approuvée par le Conseil d’État.
+4 Le canton exerce un contrôle juridique de l’activité des Églises nationales.
 
 Disposition transitoire
-Chacune des Eglises nationales doit transmettre sa constitution ecclésiastique au
-Conseil d’Etat, pour approbation, dans un délai de cinq ans. Jusque-là, les décrets de
+Chacune des Églises nationales doit transmettre sa constitution ecclésiastique au
+Conseil d’État, pour approbation, dans un délai de cinq ans. Jusque-là, les décrets de
 classification approuvés à ce jour et l’arrêté du Grand Conseil du 28 décembre 1916
 sur la reconnaissance de la paroisse protestante sont reconnus en tant que constitu-
 
@@ -145,13 +145,13 @@ Canton d’Uri. Constitution
 
 131.214
 
-tions ecclésiastiques. Passé ce délai, le Conseil d’Etat peut édicter lui-même ces
-constitutions, en lieu et place des Eglises.
+tions ecclésiastiques. Passé ce délai, le Conseil d’État peut édicter lui-même ces
+constitutions, en lieu et place des Églises.
 Art. 9
 
 Droits d’imposition
 
-Les Eglises nationales ou leurs paroisses sont habilitées à percevoir des impôts dans
+Les Églises nationales ou leurs paroisses sont habilitées à percevoir des impôts dans
 les limites de la législation cantonale.
 
 Chapitre 3
@@ -165,7 +165,7 @@ Dignité humaine
 La dignité humaine est inviolable.
 Art. 11
 
-Egalité
+Égalité
 
 1 Les hommes et les femmes sont tous égaux devant la loi.
 2 Nul ne peut être avantagé ou défavorisé du fait de son origine, de son sexe, de sa
@@ -245,7 +245,7 @@ cas de danger sérieux, imminent et manifeste.
 2 Les droits fondamentaux ne peuvent être limités que lorsqu’un intérêt public pré-
 
 pondérant le justifie.
-3 Les droits fondamentaux des personnes qui sont liées à l’Etat par un rapport spécial
+3 Les droits fondamentaux des personnes qui sont liées à l’État par un rapport spécial
 
 de dépendance ne peuvent être limités, de surcroît, que dans la mesure où l’exige
 l’intérêt public particulier.
@@ -261,7 +261,7 @@ Art. 16
 
 Obligations
 
-Chacun doit assumer ses obligations légales à l’égard de l’Etat et de la collectivité.
+Chacun doit assumer ses obligations légales à l’égard de l’État et de la collectivité.
 
 Chapitre 4
 Section 1
@@ -278,7 +278,7 @@ a. En général
 
 et domiciliés dans le canton d’Uri, s’ils ne sont pas interdits pour cause de maladie
 mentale ou de faiblesse d’esprit.3
-2 Seuls les membres des Eglises ont le droit de vote dans les affaires ecclésiastiques
+2 Seuls les membres des Églises ont le droit de vote dans les affaires ecclésiastiques
 
 et les bourgeois dans celles qui concernent la commune bourgeoise.
 3 Le droit de vote permet de participer aux élections et référendums ainsi que de
@@ -300,12 +300,12 @@ Art. 18
 131.214
 
 Droit de vote et éligibilité
-b. Elargissement
+b. Élargissement
 
-1 Les Eglises nationales peuvent, dans leur constitution ecclésiastique, élargir le
+1 Les Églises nationales peuvent, dans leur constitution ecclésiastique, élargir le
 
 cercle des votants pour les affaires ecclésiastiques.
-2 Les Eglises nationales ont la faculté de déléguer cette prérogative aux paroisses.
+2 Les Églises nationales ont la faculté de déléguer cette prérogative aux paroisses.
 
 Art. 19
 
@@ -323,56 +323,57 @@ devoir civique.
 
 Section 2
 
-Elections populaires
+Élections populaires
 
 Art. 21
 
-Elections obligatoires
+Élections obligatoires
 a. Sur le plan cantonal
 
 Les citoyens actifs élisent:
 a.
 
-les conseillers aux Etats;
+les conseillers aux États;
 
 b.
 
-les membres du Conseil d’Etat;
+les membres du Conseil d’État;
 
 c.
 
 le landaman et le landesstatthalter;
 
-d.
-
-les juges du Tribunal supérieur.
-
-Art. 22
-
-Elections obligatoires
-b. Sur le plan des arrondissements judiciaires
-
-Les citoyens actifs de l’arrondissement judiciaire d’Uri élisent les juges du Tribunal
-d’Uri, ceux de l’arrondissement judiciaire d’Ursern, les juges du Tribunal d’Ursern.
-Art. 234
-
-Elections obligatoires
-c. Sur le plan communal
-
-Les citoyens actifs de la commune élisent les membres du Grand Conseil, leurs
-organes prévus dans la constitution de même que les autorités et les employés prévus
-dans le règlement communal.
+d.4 les juges du Tribunal de première instance;
+e.5 les juges du Tribunal supérieur.
 
 4
 
-Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+5
+
+Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
+Jusqu’au 31.05.2023: « d. les juges du Tribunal supérieur. »
+Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
 
 5
 
 131.214
 
 Garantie et publication des constitutions cantonales
+
+Art. 226
+
+b. …
+
+Art. 237
+
+Élections obligatoires
+c. Sur le plan communal
+
+Les citoyens actifs de la commune élisent les membres du Grand Conseil, leurs
+organes prévus dans la constitution de même que les autorités et les employés prévus
+dans le règlement communal.
 
 Section 3
 
@@ -391,8 +392,8 @@ b.
 
 les lois cantonales;
 
-c.5 les dépenses nouvelles du canton de plus de un million de francs;
-d.6 les dépenses nouvelles du canton de plus de cent mille francs qui sont renouvelables pendant dix ans au moins;
+c.8 les dépenses nouvelles du canton de plus de un million de francs;
+d.9 les dépenses nouvelles du canton de plus de cent mille francs qui sont renouvelables pendant dix ans au moins;
 e.
 
 les initiatives populaires cantonales conçues sous forme d’un projet rédigé
@@ -414,7 +415,35 @@ Votations facultatives sur le plan cantonal
 
 1 Quatre cent cinquante citoyens actifs, dont la qualité d’électeur a été dûment attes-
 
-tée, peuvent demander le référendum.7
+tée, peuvent demander le référendum.10
+6
+
+7
+8
+9
+10
+
+6
+
+Abrogé en votation populaire du 25 novembre 2018, avec effet au 1er juin 2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
+Jusqu’au 31.05.2023: « Élections obligatoires
+b. Sur le plan des arrondissements judiciaires
+Les citoyens actifs de l’arrondissement judiciaire d’Uri élisent les juges du Tribunal
+d’Uri, ceux de l’arrondissement judiciaire d’Ursern, les juges du Tribunal d’Ursern. »
+Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+Acceptée en votation populaire du 28 nov. 1993, en vigueur depuis le 1er janv. 1994.
+Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
+Acceptée en votation populaire du 28 nov. 1993. Garantie de l’Ass. féd. du 14 déc. 1994
+(FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
+Accepté en votation populaire du 8 juin 1997, en vigueur depuis le 1er oct. 1997.
+Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
+
+Canton d’Uri. Constitution
+
+131.214
+
 2 Sont sujets au référendum facultatif:
 
 a.
@@ -425,8 +454,8 @@ b.
 
 les concordats du Grand Conseil;
 
-c.8 les dépenses nouvelles du canton de plus de cinq cent mille francs;
-d.9 les dépenses nouvelles du canton de plus de cinquante mille francs qui sont
+c.11 les dépenses nouvelles du canton de plus de cinq cent mille francs;
+d.12 les dépenses nouvelles du canton de plus de cinquante mille francs qui sont
 renouvelables pendant dix ans au moins;
 e.
 
@@ -438,30 +467,7 @@ suivent la publication du projet.
 4 Le Grand Conseil peut soumettre au vote du peuple toute autre décision qu’il juge
 
 bon.
-5
-6
-7
-8
-9
-
-6
-
-Acceptée en votation populaire du 28 nov. 1993, en vigueur depuis le 1er janv. 1994.
-Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
-Acceptée en votation populaire du 28 nov. 1993. Garantie de l’Ass. féd. du 14 déc. 1994
-(FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
-Accepté en votation populaire du 8 juin 1997, en vigueur depuis le 1er oct. 1997.
-Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
-Acceptée en votation populaire du 28 nov. 1993, en vigueur depuis le 1er janv. 1994.
-Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
-Acceptée en votation populaire du 28 nov. 1993, en vigueur depuis le 1er janv. 1994.
-Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
-
-Canton d’Uri. Constitution
-
-131.214
-
-Art. 2610
+Art. 2613
 Art. 27
 
 Initiative populaire cantonale
@@ -486,7 +492,28 @@ généraux.
 2 Les initiatives populaires cantonales doivent porter sur un domaine présentant une
 
 unité et ne peuvent être contraires à des règles juridiques de degré supérieur; elles ne
-peuvent en outre avoir pour objet une chose impossible ni avoir un contenu indéterminé. Elles doivent être signées par six cents citoyens actifs au moins, dont la qualité d’électeur a été dûment attestée.11
+peuvent en outre avoir pour objet une chose impossible ni avoir un contenu indéterminé. Elles doivent être signées par six cents citoyens actifs au moins, dont la qualité d’électeur a été dûment attestée.14
+
+11
+12
+13
+14
+
+Acceptée en votation populaire du 28 nov. 1993, en vigueur depuis le 1er janv. 1994.
+Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
+Acceptée en votation populaire du 28 nov. 1993, en vigueur depuis le 1er janv. 1994.
+Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
+Abrogé en votation populaire du 21 mai 2017, avec effet au 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 8 juin 1997, en vigueur depuis le 1er oct. 1997.
+Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
+
+7
+
+131.214
+
+Garantie et publication des constitutions cantonales
+
 3 Les initiatives populaires cantonales doivent être soumises au vote du peuple au
 moins dix-huit mois après leur dépôt. Le Grand Conseil peut opposer un contreprojet à toute initiative.
 
@@ -509,35 +536,18 @@ avoir été déposées.
 
 applicables.
 
-10
-11
-
-Abrogé en votation populaire du 21 mai 2017, avec effet au 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 8 juin 1997, en vigueur depuis le 1er oct. 1997.
-Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
-
-7
-
-131.214
-
-Garantie et publication des constitutions cantonales
-
 Section 4
 
 Règles de vote
 
 Art. 30
 
-Elections et votations
+Élections et votations
 
-1 Les élections et les votations dans le canton et les arrondissements judiciaires ont
-
-lieu aux urnes.
-2 …12 Les élections au Grand Conseil selon le système proportionnel ont lieu par la
-
-voie des urnes.13
-3 La loi sur les communes règle les votations et élections communales.14
+1 Les élections et les votations dans le canton ont lieu aux urnes.15
+2 …16 Les élections au Grand Conseil selon le système proportionnel ont lieu par la
+voie des urnes.17
+3 La loi sur les communes règle les votations et élections communales.18
 
 Chapitre 5
 Section 1
@@ -551,7 +561,31 @@ Collaboration
 
 Le canton, les communes et les autres corporations et établissements de droit public
 collaborent à l’accomplissement des tâches publiques.
+
+15
+
+16
+17
+18
+
+8
+
+Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
+Jusqu’au 31.05.2023: « Les élections et les votations dans le canton et les arrondissements
+judiciaires ont lieu aux urnes. »
+Abrogée en votation populaire du 21 mai 2017, avec effet au 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 24 sept. 1989, en vigueur depuis le 24 sept. 1989.
+Garantie de l’Ass. féd. du 14 déc. 1990 (FF 1990 III 1723 art. 1 ch. 2, II 437).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+
+Canton d’Uri. Constitution
+
 Art. 32
+
+131.214
 
 Expropriation
 
@@ -564,43 +598,25 @@ munes et aux corporations.
 
 Section 2
 
-Education et culture
+Éducation et culture
 
 Art. 33
 
-Ecoles publiques
+Écoles publiques
 
 Le canton et les communes créent les conditions adéquates afin que tous les enfants
 et adolescents puissent suivre, selon leurs aptitudes, les cours des écoles primaires,
 secondaires et professionnelles publiques.
+Art. 3419
 
-12
-13
-14
-
-8
-
-Abrogée en votation populaire du 21 mai 2017, avec effet au 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 24 sept. 1989, en vigueur depuis le 24 sept. 1989.
-Garantie de l’Ass. féd. du 14 déc. 1990 (FF 1990 III 1723 art. 1 ch. 2, II 437).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-
-Canton d’Uri. Constitution
-
-Art. 3415
-
-131.214
-
-Ecoles primaires
+Écoles primaires
 a. Fréquentation
 
 L’instruction primaire est gratuite et, dans la mesure où la législation n’en dispose
 pas autrement, obligatoire.
 Art. 35
 
-Ecoles primaires
+Écoles primaires
 b. Responsabilités et surveillance
 
 1 Les écoles primaires sont placées sous la responsabilité des communes ou des
@@ -610,45 +626,26 @@ syndicats de communes.
 
 Art. 36
 
-Ecoles primaires
-e. Ecoles spéciales
+Écoles primaires
+e. Écoles spéciales
 
 Le canton entretient ou soutient des écoles spéciales ou des foyers. Il peut réclamer
 aux communes des prestations équitables.
-Art. 3716
+Art. 3720
 
 Jardins d’enfants
 
 Les communes créent des jardins d’enfants.
 Art. 38
 
-Ecole professionnelle et écoles supérieures
+École professionnelle et écoles supérieures
 
 1 Le canton encourage la formation professionnelle et spécialisée et l’instruction
 
 supérieure.
-2 II peut exploiter lui-même les établissements concernés ou participer à ces der-
 
-niers.
-Art. 39
-
-Ecoles privées
-
-Le droit à l’enseignement privé est garanti. Les écoles privées sont sujettes à autorisation et sont placées sous la surveillance du canton.
-Art. 40
-
-Subsides de formation
-
-Le canton accorde des subsides de formation sous forme de bourses ou de prêts.
-Art. 41
-
-Education des adultes et loisirs
-
-Le canton et les communes peuvent apporter leur appui à l’éducation des adultes et
-aux efforts en vue d’aménager de façon judicieuse les loisirs.
-
-15
-16
+19
+20
 
 Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er août 2016.
 Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 1 3447).
@@ -658,9 +655,29 @@ Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441)
 9
 
 131.214
-Art. 42
 
 Garantie et publication des constitutions cantonales
+
+2 II peut exploiter lui-même les établissements concernés ou participer à ces der-
+
+niers.
+Art. 39
+
+Écoles privées
+
+Le droit à l’enseignement privé est garanti. Les écoles privées sont sujettes à autorisation et sont placées sous la surveillance du canton.
+Art. 40
+
+Subsides de formation
+
+Le canton accorde des subsides de formation sous forme de bourses ou de prêts.
+Art. 41
+
+Éducation des adultes et loisirs
+
+Le canton et les communes peuvent apporter leur appui à l’éducation des adultes et
+aux efforts en vue d’aménager de façon judicieuse les loisirs.
+Art. 42
 
 Culture
 
@@ -702,7 +719,13 @@ Principe
 et les soins hospitaliers. Ils créent les conditions propres à assurer des soins médicaux suffisants à la population.
 2 Le canton et les communes favorisent la lutte contre les dangers de la toxicomanie.
 
+10
+
+Canton d’Uri. Constitution
+
 Art. 46
+
+131.214
 
 Tâches particulières du canton
 
@@ -725,13 +748,6 @@ Aménagement du territoire
 
 utilisation judicieuse du sol. Ils tiennent compte dans leurs activités des buts et des
 exigences de l’aménagement du territoire.
-
-10
-
-Canton d’Uri. Constitution
-
-131.214
-
 2 Le canton a la responsabilité des plans directeurs. Les communes sont compé-
 
 tentes, dans les limites de la législation, pour l’établissement des plans
@@ -765,7 +781,7 @@ concessionnaire.
 
 Section 6
 
-Economie
+Économie
 
 Art. 51
 
@@ -774,6 +790,12 @@ Politique économique
 1 Le canton et les communes favorisent un développement équilibré de l’économie
 
 uranaise.
+11
+
+131.214
+
+Garantie et publication des constitutions cantonales
+
 2 Le canton veille à ce que ce développement touche de manière équitable toutes les
 
 parties du territoire.
@@ -788,13 +810,7 @@ Art. 53
 Législation
 
 Le canton légifère pour assurer le bon exercice des activités économiques.
-
-11
-
-131.214
-Art. 5417
-
-Garantie et publication des constitutions cantonales
+Art. 5421
 
 Banque cantonale
 
@@ -827,6 +843,15 @@ concessions sur leur territoire pour l’exploitation des gisements de minerais 
 carrières est réservé.
 3 Le canton conserve la compétence de légiférer sur la régale des mines.
 
+21
+
+12
+
+Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 1er sept. 2003.
+Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 2, 2002 6213).
+
+Canton d’Uri. Constitution
+
 Section 7
 
 Finances publiques
@@ -835,9 +860,11 @@ Art. 58
 
 Finances
 
+131.214
+
 1 Les finances du canton et des communes doivent être gérées selon les principes de
 
-la légalité, de l’économie et de la rentabilité. A long terme, elles doivent être équilibrées.
+la légalité, de l’économie et de la rentabilité. À long terme, elles doivent être équilibrées.
 2 Le canton et les communes établissent des plans financiers et garantissent le con-
 
 trôle financier.
@@ -851,17 +878,8 @@ Ressources financières
 1 Le canton et les communes se procurent les ressources nécessaires par:
 
 a.
-17
-
-12
 
 la perception des impôts, taxes et contributions;
-Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 1er sept. 2003.
-Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 2, 2002 6213).
-
-Canton d’Uri. Constitution
-
-131.214
 
 b.
 
@@ -905,10 +923,16 @@ Péréquation financière
 
 Le canton assure la péréquation financière entre les communes municipales. Cellesci peuvent être tenues de verser des contributions.
 
+13
+
+131.214
+
+Garantie et publication des constitutions cantonales
+
 Chapitre 6
 Section 1
 
-Structure de l’Etat
+Structure de l’État
 Le canton
 
 Art. 62
@@ -925,15 +949,9 @@ Art. 63
 Chef-lieu
 
 1 Le chef-lieu du canton d’Uri est Altdorf.
-2 Le Grand Conseil, le Conseil d’Etat et les tribunaux cantonaux supérieurs y ont
+2 Le Grand Conseil, le Conseil d’État et les tribunaux cantonaux supérieurs y ont
 
 leur siège.
-
-13
-
-131.214
-
-Garantie et publication des constitutions cantonales
 
 Section 2
 
@@ -952,7 +970,7 @@ une commune;
 
 b.
 
-la paroisse, qui comprend tous les membres d’une Eglise nationale résidant
+la paroisse, qui comprend tous les membres d’une Église nationale résidant
 dans une commune;
 
 c.
@@ -964,7 +982,7 @@ d.
 
 la commune corporative, qui comprend les membres d’une corporation résidant dans une commune.
 
-2 Les Eglises nationales et les corporations peuvent délimiter le territoire de leurs
+2 Les Églises nationales et les corporations peuvent délimiter le territoire de leurs
 
 paroisses ou communes en s’écartant des limites du territoire des communes municipales.
 Art. 65
@@ -974,15 +992,29 @@ Nature juridique
 Les communes sont des corporations autonomes de droit public.
 Art. 66
 
-Modifications territoriales et rectifications de frontières18
+Modifications territoriales et rectifications de frontières22
 
 1 Les modifications territoriales et les rectifications de frontières sont régies par la
 
-loi sur les communes.19
-2 Cette matière est réglée, pour les paroisses, par les constitutions des Eglises natio-
+loi sur les communes.23
+22
+23
+
+14
+
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+
+Canton d’Uri. Constitution
+
+131.214
+
+2 Cette matière est réglée, pour les paroisses, par les constitutions des Églises natio-
 
 nales, pour les communes corporatives, par le droit des corporations.
-Art. 6720
+Art. 6724
 
 Communes municipales
 
@@ -995,55 +1027,54 @@ Art. 68
 
 Paroisses
 
-Les paroisses sont créées et s’organisent conformément à la constitution ecclésiastique de l’Eglise nationale concernée, dans les limites de la constitution cantonale.
-
-18
-19
-20
-
-14
-
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 23 sept. 2013.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 2, 2014 8899).
-
-Canton d’Uri. Constitution
-
+Les paroisses sont créées et s’organisent conformément à la constitution ecclésiastique de l’Église nationale concernée, dans les limites de la constitution cantonale.
 Art. 69
-
-131.214
 
 Communes bourgeoises
 
 1 Les communes municipales peuvent se scinder pour former des communes bour-
 
 geoises.
-2 Les décrets de classification, qui sont soumis à l’approbation du Conseil d’Etat,
+2 Les décrets de classification, qui sont soumis à l’approbation du Conseil d’État,
 
 doivent indiquer les grandes lignes de l’organisation et les tâches des communes
 bourgeoises.
-3 Si une commune municipale est supprimée ou fusionne avec une autre, la commune bourgeoise est aussi supprimée ou fusionnée.21
+3 Si une commune municipale est supprimée ou fusionne avec une autre, la commune bourgeoise est aussi supprimée ou fusionnée.25
 
 Disposition transitoire
 Les décrets de classification existants sont reconnus comme tels conformément à
 l’al. 2. Ils doivent être adaptés aux conditions nouvelles dans un délai de cinq ans à
-compter de l’entrée en vigueur de la constitution cantonale. A l’échéance de ce délai,
-le Conseil d’Etat peut lui-même procéder à l’adaptation.
+compter de l’entrée en vigueur de la constitution cantonale. À l’échéance de ce délai,
+le Conseil d’État peut lui-même procéder à l’adaptation.
 Art. 70
 
 Communes corporatives
 
 Les communes corporatives sont créées et s’organisent conformément au droit des
 corporations.
-Art. 7122
+Art. 7126
 
 Associations à but déterminé
 
 Les associations à but déterminé sont régies par la loi sur les communes et la législation spéciale.
 Disposition transitoire
+24
+25
+26
+
+Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 23 sept. 2013.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 2, 2014 8899).
+Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 23 sept. 2013.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 2, 2014 8899).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+
+15
+
+131.214
+
+Garantie et publication des constitutions cantonales
+
 Les associations à but déterminé existantes sont considérées comme approuvées et
 reconnues.
 
@@ -1060,22 +1091,7 @@ Nature juridique
 blic.
 2 Les corporations peuvent décider de créer des communes corporatives. De telles
 
-décisions doivent être communiquées au Conseil d’Etat.
-
-21
-22
-
-Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 23 sept. 2013.
-Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 2, 2014 8899).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-
-15
-
-131.214
-
-Garantie et publication des constitutions cantonales
-
+décisions doivent être communiquées au Conseil d’État
 Disposition transitoire
 Les communes corporatives existantes sont reconnues. Les décrets de classification
 correspondants doivent être adaptés aux conditions nouvelles dans un délai de cinq
@@ -1090,12 +1106,12 @@ Art. 74
 Collaboration
 
 Les corporations soutiennent le canton et les communes dans l’accomplissement de
-leurs tâches et apportent leur aide à la réalisation des objectifs de l’Etat.
+leurs tâches et apportent leur aide à la réalisation des objectifs de l’État.
 
 Chapitre 7
 Section 1
 
-Organisation et compétences de l’Etat
+Organisation et compétences de l’État
 Principes
 
 Art. 75
@@ -1107,11 +1123,13 @@ Art. 76
 
 Incompatibilités
 
-1 Nul ne peut être simultanément membre du Grand Conseil et du Conseil d’Etat.
+1 Nul ne peut être simultanément membre du Grand Conseil et du Conseil d’État.
 
-Les membres du Grand Conseil et du Conseil d’Etat ne peuvent appartenir à un
+Les membres du Grand Conseil et du Conseil d’État ne peuvent appartenir à un
 tribunal. Aucun juge ne peut à la fois être membre de deux tribunaux ordinaires.
-2 Un conseiller d’Etat ne peut:
+2 Un conseiller d’État ne peut:
+
+16
 
 a.
 
@@ -1121,14 +1139,18 @@ b.
 
 appartenir au conseil restreint d’une corporation;
 
-c.23 être employé à plein temps du canton ou d’une commune;
+Canton d’Uri. Constitution
+
+131.214
+
+c.27 être employé à plein temps du canton ou d’une commune;
 d.
 
 plaider en qualité d’avocat devant un tribunal uranais.
 
 3 Les employés à plein temps du canton ne peuvent être membres du Grand Con-
 
-seil.24
+seil.28
 Art. 77
 
 Incompatibilité entre parents
@@ -1137,21 +1159,8 @@ Incompatibilité entre parents
 
 a.
 
-23
-24
-
-16
-
 les conjoints, les partenaires enregistrés et les personnes qui forment une
 communauté de vie durable;
-Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-
-Canton d’Uri. Constitution
-
-131.214
 
 b.
 
@@ -1160,11 +1169,11 @@ les parents au premier et au deuxième degré;
 c.
 
 les époux ou les partenaires enregistrés de parents au premier et au deuxième
-degré de même que les personnes qui forment une communauté de vie durable avec des parents au premier ou au second degré.25
+degré de même que les personnes qui forment une communauté de vie durable avec des parents au premier ou au second degré.29
 
 2 Cette disposition ne s’applique pas au Grand Conseil.
 
-Art. 7826
+Art. 7830
 
 Récusation
 
@@ -1188,8 +1197,31 @@ Quorum
 mais au minimum trois, sont présents.
 2 Les cas de récusation prévus par la loi, de même que les dispositions de la loi sur
 
-l’organisation judiciaire, sont réservés.27
+l’organisation judiciaire, sont réservés.31
+
+27
+28
+29
+30
+31
+
+Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007.
+Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 1, 2007 7197).
+Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
+Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
+
+17
+
+131.214
 Art. 81
+
+Garantie et publication des constitutions cantonales
 
 Prise de décision
 
@@ -1200,32 +1232,12 @@ que si elle a été acceptée par la majorité absolue des votants.
 
 présidents ne votent pas, hormis lors d’élections. Ils départagent en cas
 d’égalité des voix. En matière d’élections, le sort décide.
-Art. 8228
+Art. 8232
 
 Assermentation
 
 En règle générale, les autorités et les employés du canton sont assermentés.
-
-25
-26
-27
-28
-
-Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007.
-Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 1, 2007 7197).
-Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
-Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
-Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-
-17
-
-131.214
 Art. 83
-
-Garantie et publication des constitutions cantonales
 
 Durée des fonctions
 
@@ -1233,20 +1245,20 @@ Durée des fonctions
 
 dammann et du landesstatthalter de deux ans; la durée des fonctions des employés
 cantonaux élus par le peuple de quatre ans également, à moins que le Grand Conseil
-n’ait adopté des dispositions contraires.29
+n’ait adopté des dispositions contraires.33
 2 Les autorités et les employés communaux sont en fonction pour deux ans, à moins
 
 que le règlement communal n’en dispose autrement. Ce dernier peut renoncer à la
-réélection périodique de certaines catégories d’employés.30
+réélection périodique de certaines catégories d’employés.34
 3 Les mesures disciplinaires sont réservées.
 
 Art. 84
 
 Entrée en fonction
 
-1 Les membres du Grand Conseil, du Conseil d’Etat et des tribunaux entrent en
+1 Les membres du Grand Conseil, du Conseil d’État et des tribunaux entrent en
 
-fonction le 1er juin, les conseillers aux Etats au début de la session des Chambres
+fonction le 1er juin, les conseillers aux États au début de la session des Chambres
 fédérales qui suit l’élection.
 2 Les membres des autorités communales entrent en fonction le 1er janvier, à moins
 que le règlement communal n’en dispose autrement
@@ -1264,6 +1276,22 @@ Art. 86
 Information du public
 
 Les autorités informent le public sur les problèmes, les projets et les décisions importants dans la mesure où des intérêts prépondérants ne s’y opposent pas.
+32
+33
+34
+
+18
+
+Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, II 181).
+Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+
+Canton d’Uri. Constitution
+
+131.214
 
 Section 2
 Le canton
@@ -1277,28 +1305,14 @@ Rôle et composition
 haute surveillance sur toutes les autorités qui assument des tâches cantonales.
 2 Le Grand Conseil se compose de 64 députés.
 
-29
-30
-
-18
-
-Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, II 181).
-Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-
-Canton d’Uri. Constitution
-
 Art. 88
 
-131.214
-
-Election
+Élection
 
 1 Chaque commune élit autant de députés qu’il lui revient. Dans les communes
 
 auxquelles il revient trois députés ou plus, le système de la représentation proportionnelle est applicable, dans les autres, le système majoritaire. La loi règle les
-détails.31 32
+détails.35 36
 Disposition transitoire
 La loi doit être soumise au vote du peuple dans les deux ans qui suivent
 l’acceptation de la présente modification constitutionnelle. Jusqu’à l’entrée en
@@ -1330,7 +1344,21 @@ Procédure
 
 vice-président.
 2 II édicte un règlement interne qui n’est pas sujet au référendum.
-3 Les membres du Conseil d’Etat participent aux séances du Grand Conseil avec
+
+35
+36
+
+Accepté en votation populaire du 24 sept. 1989, en vigueur depuis le 24 sept. 1989.
+Garantie de l’Ass. féd. du 14 déc. 1990 (FF 1990 III 1723 art. 1 ch. 2, II 437).
+Voir disp. trans. de cet al. à la fin du texte.
+
+19
+
+131.214
+
+Garantie et publication des constitutions cantonales
+
+3 Les membres du Conseil d’État participent aux séances du Grand Conseil avec
 
 voix consultative.
 Art. 90
@@ -1344,19 +1372,7 @@ importantes, en particulier celles qui fixent les droits et les devoirs de tous 
 
 nances, sauf si la compétence de légiférer sur la matière en question appartient à une
 autre autorité.
-31
-32
-
-Accepté en votation populaire du 24 sept. 1989, en vigueur depuis le 24 sept. 1989.
-Garantie de l’Ass. féd. du 14 déc. 1990 (FF 1990 III 1723 art. 1 ch. 2, II 437).
-Voir disp. trans. de cet al. à la fin du texte.
-
-19
-
-131.214
 Art. 91
-
-Garantie et publication des constitutions cantonales
 
 Compétences
 b. Décisions en matière financière
@@ -1372,32 +1388,50 @@ arrête le budget annuel;
 
 c.
 
-approuve les comptes de l’Etat, ceux de la Banque cantonale d’Uri et ceux
+approuve les comptes de l’État, ceux de la Banque cantonale d’Uri et ceux
 de l’hôpital cantonal.
 
 Art. 92
 
 Compétences
-c. Elections
+c. Élections
 
 Le Grand Conseil désigne:
 a.
 
-les chefs des directions du Conseil d’Etat et leurs Suppléants, sur proposition
+les chefs des directions du Conseil d’État et leurs Suppléants, sur proposition
 de ce dernier;
 
 b.
 
 le Conseil de l’éducation, à l’exception du président;
 
-c.33 …
+c.37 …
 d.
 
 le commandant du bataillon d’Uri, conformément aux prescriptions fédérales;
 
-e.34 les employés du canton, dans la mesure où leur nomination n’est pas du ressort du Conseil d’Etat;
-f.35 le conseil de banque.
+e.38 les employés du canton, dans la mesure où leur nomination n’est pas du ressort du Conseil d’État;
+f.39 le conseil de banque.
+
+37
+38
+39
+
+20
+
+Abrogée en votation populaire du 21 mai 2000, avec effet au 1er juin 2000.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+Acceptée en votation populaire du 2 déc. 2001, en vigueur depuis le 1er sept. 2003.
+Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 2, 2002 6213).
+
+Canton d’Uri. Constitution
+
 Art. 93
+
+131.214
 
 Compétences
 d. Autres compétences
@@ -1409,36 +1443,14 @@ approuve les concordats normatifs;
 
 b.
 
-approuve les rapports de gestion du Conseil d’Etat et du Tribunal supérieur;
+approuve les rapports de gestion du Conseil d’État et du Tribunal supérieur;
 
 c.
 
 exerce les droits de participation, sur le plan fédéral, accordés aux cantons
-par la constitution fédérale (art. 86, 89, 89bis et 93 de la constitution fédérale36);
+par la constitution fédérale (art. 86, 89, 89bis et 93 de la constitution fédérale40);
 
-d.37 ...
-33
-34
-35
-36
-37
-
-20
-
-Abrogée en votation populaire du 21 mai 2000, avec effet au 1er juin 2000.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-Acceptée en votation populaire du 2 déc. 2001, en vigueur depuis le 1er sept. 2003.
-Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 2, 2002 6213).
-[RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avril 1999 (RS 101).
-Abrogée en votation fédérale du 28 nov. 2010, avec effet au 1er janv. 2011.
-Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
-
-Canton d’Uri. Constitution
-
-131.214
-
+d.41 ...
 e.
 
 exerce le droit de grâce;
@@ -1449,7 +1461,7 @@ statue sur les conflits de compétences, dans la mesure où ce n’est pas du re
 
 g.
 
-prend connaissance des plans établis par le Conseil d’Etat;
+prend connaissance des plans établis par le Conseil d’État;
 
 h.
 
@@ -1459,32 +1471,46 @@ i.
 
 exerce toute autre compétence qui lui est attribuée par la législation.
 
-Sous-section 2 Le Conseil d’Etat et l’administration
+Sous-section 2 Le Conseil d’État et l’administration
 Art. 94
 
-Conseil d’Etat
+Conseil d’État
 a. Rôle et composition
 
-1 Le Conseil d’Etat est l’autorité directoriale et l’autorité exécutive supérieure du
+1 Le Conseil d’État est l’autorité directoriale et l’autorité exécutive supérieure du
 
 canton.
 2 II se compose du landammann, du landesstatthalter et de cinq autres membres.
 
 Art. 95
 
-Conseil d’Etat
-b. Election
+Conseil d’État
+b. Élection
 
-1 Le Conseil d’Etat est élu par le peuple, selon le système majoritaire.
+1 Le Conseil d’État est élu par le peuple, selon le système majoritaire.
 2 Lors de l’élection, il faut tenir équitablement compte des différentes régions du
 
 canton. Ne peuvent être élus que trois membres au plus venant de la même commune.
 Art. 96
 
-Conseil d’Etat
+Conseil d’État
 c. Organisation
 
-1 Le Conseil d’Etat accomplit ses tâches en collège.
+1 Le Conseil d’État accomplit ses tâches en collège.
+
+40
+41
+
+[RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avril 1999 (RS 101).
+Abrogée en votation fédérale du 28 nov. 2010, avec effet au 1er janv. 2011.
+Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
+
+21
+
+131.214
+
+Garantie et publication des constitutions cantonales
+
 2 Des directions sont créées pour préparer les tâches du gouvernement et pour veiller
 
 à l’exécution de la législation de la Confédération et du canton; elles ont, dans les
@@ -1493,11 +1519,11 @@ Art. 97
 
 Activités gouvernementale
 
-1 Le Conseil d’Etat détermine les objectifs importants de la politique du canton et
+1 Le Conseil d’État détermine les objectifs importants de la politique du canton et
 
 définit les moyens aptes à les atteindre. Il planifie et coordonne les activités de
-l’Etat.
-2 En outre, le Conseil d’Etat:
+l’État.
+2 En outre, le Conseil d’État:
 
 a.
 
@@ -1511,12 +1537,6 @@ c.
 
 entretient les relations avec les autorités fédérales et celles d’autres cantons;
 
-21
-
-131.214
-
-Garantie et publication des constitutions cantonales
-
 d.
 
 conclut, dans les limites de sa compétence, des concordats normatifs et des
@@ -1527,15 +1547,15 @@ e.
 prend les décisions, dans la mesure où cette prérogative n’a pas été déléguée
 à d’autres organes;
 
-f.38 accorde, dans les limites de la législation, le droit de cité cantonal;
+f.42 accorde, dans les limites de la législation, le droit de cité cantonal;
 g.
 
-soumet régulièrement au Grand Conseil le budget, les comptes de l’Etat et le
+soumet régulièrement au Grand Conseil le budget, les comptes de l’État et le
 rapport de gestion sur les activités du gouvernement et de l’administration;
 
 h.
 
-règle toutes les affaires de l’Etat et rend toutes les décisions qui font partie
+règle toutes les affaires de l’État et rend toutes les décisions qui font partie
 des tâches d’un gouvernement et qui ne sont pas expressément attribuées à
 une autre autorité.
 
@@ -1543,15 +1563,15 @@ Art. 98
 
 Préparation de la législation
 
-Le Conseil d’Etat soumet au Grand Conseil des projets de modifications de la constitution, des projets de lois et des projets d’ordonnances.
+Le Conseil d’État soumet au Grand Conseil des projets de modifications de la constitution, des projets de lois et des projets d’ordonnances.
 Art. 99
 
 Direction de l’administration
 
-1 Le Conseil d’Etat est la plus haute autorité administrative; il dirige l’administration
+1 Le Conseil d’État est la plus haute autorité administrative; il dirige l’administration
 
 cantonale et surveille les autres organes assumant des tâches publiques.
-2 Le Conseil d’Etat veille à ce que l’activité administrative soit conforme au droit et
+2 Le Conseil d’État veille à ce que l’activité administrative soit conforme au droit et
 
 efficace.
 3 II statue, dans la mesure prévue par la loi, sur les recours administratifs.
@@ -1563,26 +1583,7 @@ Conseil de l’éducation
 1 Le Conseil de l’éducation exerce, dans les limites de la législation, la surveillance
 
 directe sur l’ensemble du système scolaire et éducatif.
-2 II se compose du président, du vice-président et de cinq à sept autres membres. Le
-
-directeur de l’instruction publique assume la présidence.
-Art. 101
-
-Administration cantonale
-
-1 L’administration cantonale est divisée en directions. Ces dernières sont sous la
-
-responsabilité des membres du Conseil d’Etat.
-2 Certaines tâches administratives du canton peuvent être déléguées à des établisse-
-
-ments autonomes, des communes, des syndicats de communes, des organisations
-intercantonales ou à des entreprises d’économie mixte.
-3 A titre exceptionnel, l’accomplissement de tâches publiques peut être confié à des
-
-institutions de droit privé, à condition que soient garantis les droits de participation
-et la protection juridique des citoyens ainsi que la surveillance par le Conseil d’Etat.
-
-38
+42
 
 22
 
@@ -1593,8 +1594,27 @@ Canton d’Uri. Constitution
 
 131.214
 
+2 II se compose du président, du vice-président et de cinq à sept autres membres. Le
+
+directeur de l’instruction publique assume la présidence.
+Art. 101
+
+Administration cantonale
+
+1 L’administration cantonale est divisée en directions. Ces dernières sont sous la
+
+responsabilité des membres du Conseil d’État.
+2 Certaines tâches administratives du canton peuvent être déléguées à des établisse-
+
+ments autonomes, des communes, des syndicats de communes, des organisations
+intercantonales ou à des entreprises d’économie mixte.
+3 À titre exceptionnel, l’accomplissement de tâches publiques peut être confié à des
+
+institutions de droit privé, à condition que soient garantis les droits de participation
+et la protection juridique des citoyens ainsi que la surveillance par le Conseil d’État.
+
 Sous-section 3 Les autorités judiciaires
-Art. 10239
+Art. 10243
 
 Principe
 
@@ -1606,7 +1626,7 @@ dans le canton d’Uri.
 3 Les autorités administratives remplissent les tâches judiciaires qui leur sont délé-
 
 guées par la loi.
-Art. 10340
+Art. 10344
 
 Organisation, tâches et procédure
 
@@ -1615,8 +1635,8 @@ Organisation, tâches et procédure
 créer, pour des tribunaux déterminés, des sections et des commissions.
 2 Pour autant que la loi n’en dispose pas autrement, les compétences et les procé-
 
-dures sont réglées par voie d’ordonnance.41
-Art. 10442
+dures sont réglées par voie d’ordonnance.45
+Art. 10446
 
 Juridiction civile
 
@@ -1624,48 +1644,18 @@ Juridiction civile
 
 a.
 
-l’autorité de conciliation;
-
-b.
-
-les présidents des tribunaux de première instance d’Uri et d’Ursern;
-
-c.
-
-les Tribunaux de première instance d’Uri et d’Ursern;
-
-d.
-
-le Tribunal supérieur.43
-
-2 La loi peut attribuer des affaires civiles déterminées à des organes particuliers.
-3 ...44
-
-Art. 10545
-
-Juridiction pénale
-
-1 La justice pénale est rendue par:
-
-39
-40
-41
-42
 43
 44
 45
+46
+
+l’autorité de conciliation;
 
 Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
 Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
 Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
 Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
 Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011.
-Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
-Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
-Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
-Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011.
-Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
-Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011.
 Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
 Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
 Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
@@ -1676,25 +1666,31 @@ Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4
 
 Garantie et publication des constitutions cantonales
 
+b.47 les présidents du Tribunal de première instance;
+c.48 le Tribunal de première instance;
+d.
+
+le Tribunal supérieur.49
+
+2 La loi peut attribuer des affaires civiles déterminées à des organes particuliers.
+3 ...50
+
+Art. 10551
+
+Juridiction pénale
+
+1 La justice pénale est rendue par:
+
 a.
 
 le procureur dans la procédure du mandat de répression;
 
-b.
-
-le vice-président du tribunal de première instance d’Uri;
-
-c.
-
-le président du tribunal de première instance d’Ursern;
-
-d.
-
-les Tribunaux de première instance d’Uri et d’Ursern;
-
+b.52 le président du Tribunal de première instance;
+c.53 …
+d.54 le Tribunal de première instance;
 e.
 
-le Tribunal supérieur.46
+le Tribunal supérieur.55
 
 2 Les organes chargés de la justice pénale des mineurs sont:
 
@@ -1714,7 +1710,53 @@ la Commission du Tribunal des mineurs du Tribunal supérieur.
 
 munaux à prononcer des amendes de peu d’importance. Est réservé le droit de les
 déférer à un tribunal.
-Art. 105a47
+47
+
+48
+
+49
+50
+51
+52
+
+53
+
+54
+
+55
+
+24
+
+Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
+Jusqu’au 31.05.2023: « b. les présidents des tribunaux de première instance d’Uri et
+d’Ursern; »
+Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
+Jusqu’au 31.05.2023: « c. les Tribunaux de première instance d’Uri et d’Ursern; »
+Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
+Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
+Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
+Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
+Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
+Jusqu’au 31.05.2023: « b. le vice-président du tribunal de première instance d’Uri; »
+Abrogé en votation populaire du 25 novembre 2018, avec effet au 31.05.2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
+Jusqu’au 31.05.2023: « c. le président du tribunal de première instance d’Ursern; »
+Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023.
+Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
+Jusqu’au 31.05.2023: « d. les Tribunaux de première instance d’Uri et d’Ursern; »
+Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011.
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
+
+Canton d’Uri. Constitution
+
+Art. 105a56
+
+131.214
 
 Juridiction administrative
 
@@ -1738,34 +1780,14 @@ Autonomie
 
 à s’organiser elles-mêmes, à choisir leurs autorités et leurs employés, à remplir
 librement leurs tâches et à administrer de manière autonome les choses publiques
-communales.48
-2 Les communes sont placées sous la surveillance du Conseil d’Etat.
+communales.57
+2 Les communes sont placées sous la surveillance du Conseil d’État.
 
 Art. 107
 
 Tâches
 
-1 Les tâches des communes municipales sont régies par la loi sur les communes.49
-46
-47
-48
-49
-
-24
-
-Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011.
-Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
-Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
-Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
-Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-
-Canton d’Uri. Constitution
-
-131.214
-
+1 Les tâches des communes municipales sont régies par la loi sur les communes.58
 2 Les
 
 paroisses accomplissent les tâches ecclésiastiques d’une commune telles
@@ -1781,12 +1803,32 @@ tions.
 
 conclure des conventions relatives à la répartition des tâches. Ces conventions
 requièrent l’approbation du Conseil d’État si elles sont conclues entre des communes
-de différents types.50
+de différents types.59
 Disposition transitoire à l'art. 107
 1 Tout patrimoine à affectation spéciale doit être transféré à la commune qui, à
 
 l’avenir, accomplira les tâches correspondantes. Les conventions en la matière
-doivent être conclues au plus tard cinq années après l’entrée en vigueur de la constitution. Après l’écoulement de ce délai, le Conseil d’Etat peut lui-même prendre les
+doivent être conclues au plus tard cinq années après l’entrée en vigueur de la consti56
+57
+58
+59
+
+Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995.
+Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
+Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Phrase acceptée en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+
+25
+
+131.214
+
+Garantie et publication des constitutions cantonales
+
+tution. Après l’écoulement de ce délai, le Conseil d’État peut lui-même prendre les
 mesures de substitution appropriées.
 2 Les décrets de classification existants valent comme conventions au sens de l’art.
 
@@ -1795,10 +1837,10 @@ Art. 108
 
 Organisation
 
-1 Le corps électoral est l’organe communal suprême.51
+1 Le corps électoral est l’organe communal suprême.60
 2 Toute commune municipale doit élire un conseil municipal, toute paroisse un
 conseil paroissial et toute commune bourgeoise un conseil bourgeoisial. D’autres
-autorités peuvent être élues pour accomplir des tâches particulières, telles une commission d’école ou une commission des affaires sociales.52
+autorités peuvent être élues pour accomplir des tâches particulières, telles une commission d’école ou une commission des affaires sociales.61
 3 L’organisation des communes corporatives est déterminée par le droit des corpora-
 
 tions.
@@ -1809,24 +1851,7 @@ Compétence
 Dans la mesure où la constitution ou la loi n’en disposent autrement, le conseil
 municipal, le conseil paroissial et le conseil bourgeoisial sont habilités à agir, dans
 leurs domaines respectifs, au nom de la commune.
-
-50
-51
-52
-
-Phrase acceptée en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 1er janv. 1998.
-Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
-
-25
-
-131.214
-Art. 109a53
-
-Garantie et publication des constitutions cantonales
+Art. 109a62
 
 Dispositions d’exécution
 
@@ -1835,9 +1860,17 @@ La loi sur les communes fixe les modalités d’exécution.
 Sous-section 2 La commune municipale
 Art. 110
 
-Compétences du corps électoral54
+Compétences du corps électoral63
 
-1 Le corps électoral est compétent pour:55
+1 Le corps électoral est compétent pour:64
+
+60
+61
+62
+63
+64
+
+26
 
 a.
 
@@ -1851,11 +1884,23 @@ c.
 
 arrêter les impôts communaux;
 
-d.56
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 1er janv. 1998.
+Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 
-...
+Canton d’Uri. Constitution
 
-e.57 élire les membres du Grand Conseil, le Conseil municipal, la commission
+131.214
+
+d.65 ...
+e.66 élire les membres du Grand Conseil, le Conseil municipal, la commission
 d’école et la commission des affaires sociales ainsi que, s’il n’existe pas de
 paroisse, le curé ou le pasteur du lieu;
 f.
@@ -1869,10 +1914,10 @@ des biens selon l’art. 107.
 
 2 Les compétences énumérées à l’al. 1 ne peuvent être déléguées, sauf disposition
 
-contraire de la législation spéciale.58
-3 …59
+contraire de la législation spéciale.67
+3 …68
 
-Art. 11160
+Art. 11169
 
 Le conseil municipal
 
@@ -1881,23 +1926,34 @@ Le conseil municipal
 Le règlement communal fixe le nombre de membres.
 2 La loi sur les communes et la législation spéciale fixent les modalités d’exécution.
 
-53
-54
-55
-56
-57
-58
-59
-60
+Art. 11270
 
-26
+La commission d’école
 
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+1 Si la commune institue une commission d’école, celle-ci comprend le président et
+
+au moins quatre autres membres. Le règlement communal fixe le nombre de
+membres.
+2 La loi sur les communes et la législation spéciale fixent les modalités d’exécution
+
+Art. 11371
+
+La commission des affaires sociales
+
+1 Si la commune institue une commission des affaires sociales, celle-ci comprend le
+
+président et au moins quatre autres membres. Le règlement communal fixe le
+nombre de membres.
+2 La loi sur les communes et la législation spéciale fixent les modalités d’exécution.
+
+65
+66
+67
+68
+69
+70
+71
+
 Abrogée en votation fédérale du 28 nov. 2010, avec effet au 1er janv. 2011.
 Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
 Acceptée en votation populaire du 28 sept. 1997, en vigueur depuis le 1er janv. 1998.
@@ -1908,33 +1964,19 @@ Abrogé en votation populaire du 21 mai 2017, avec effet au 1er juin 2017.
 Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
 Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 
-Canton d’Uri. Constitution
-
-Art. 11261
+27
 
 131.214
 
-La commission d’école
-
-1 Si la commune institue une commission d’école, celle-ci comprend le président et
-
-au moins quatre autres membres. Le règlement communal fixe le nombre de
-membres.
-2 La loi sur les communes et la législation spéciale fixent les modalités d’exécution
-
-Art. 11362
-
-La commission des affaires sociales
-
-1 Si la commune institue une commission des affaires sociales, celle-ci comprend le
-
-président et au moins quatre autres membres. Le règlement communal fixe le
-nombre de membres.
-2 La loi sur les communes et la législation spéciale fixent les modalités d’exécution.
+Garantie et publication des constitutions cantonales
 
 Sous-section 3 La paroisse
-Art. 11463
+Art. 11472
 
 Compétences du corps électoral
 
@@ -1953,7 +1995,7 @@ deux autres membres au moins.
 2 II accomplit les tâches que lui attribue la constitution ecclésiastique.
 
 Sous-section 4 La commune bourgeoise
-Art. 11664
+Art. 11673
 
 Compétences du corps électoral
 
@@ -1962,26 +2004,7 @@ Compétences du corps électoral
 mais limitées aux seules affaires de la commune bourgeoise.
 2 Il élit le conseil bourgeoisial.
 
-61
-62
-63
-64
-
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
-Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-
-27
-
-131.214
 Art. 117
-
-Garantie et publication des constitutions cantonales
 
 Le conseil bourgeoisial
 
@@ -2003,6 +2026,18 @@ Autonomie
 démocratiques.
 2 L’activité des corporations est soumise au contrôle juridique du canton.
 
+72
+73
+
+28
+
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+
+Canton d’Uri. Constitution
+
 Chapitre 8
 
 Révision de la constitution
@@ -2010,6 +2045,8 @@ Révision de la constitution
 Art. 119
 
 Principe
+
+131.214
 
 La constitution peut être révisée en tout temps totalement ou partiellement.
 Art. 120
@@ -2019,7 +2056,7 @@ Révision partielle
 Les projets de révision partielle de la constitution cantonale sont obligatoirement
 soumis au vote du peuple, par le Grand Conseil ou par voie d’initiative populaire.
 Disposition transitoire
-Le Conseil d’Etat peut adapter le texte des initiatives populaires qui sont pendantes
+Le Conseil d’État peut adapter le texte des initiatives populaires qui sont pendantes
 au moment de l’entrée en vigueur de la présente constitution à cette dernière.
 Art. 121
 
@@ -2031,14 +2068,10 @@ totale de la constitution cantonale.
 2 La révision totale est préparée par une Assemblée constituante élue par le peuple
 
 selon les modalités prévues pour l’élection du Grand Conseil. Les membres du
-Grand Conseil et du Conseil d’Etat sont éligibles.
+Grand Conseil et du Conseil d’État sont éligibles.
 3 Les dispositions relatives aux incompatibilités et à la durée des fonctions ne sont
 
 pas applicables.
-
-28
-
-Canton d’Uri. Constitution
 
 Chapitre 9
 
@@ -2048,9 +2081,7 @@ Art. 122
 
 Abrogation de la constitution antérieure
 
-131.214
-
-La constitution du canton d’Uri du 6 mai 188865 est abrogée.
+La constitution du canton d’Uri du 6 mai 188874 est abrogée.
 Art. 123
 
 Entrée en vigueur
@@ -2068,9 +2099,19 @@ sont abrogées.
 
 aux termes de la présente constitution restent en vigueur. Leur modification suit les
 règles prévues par cette dernière.
+
+74
+
+[Feuille officielle du canton d’Uri, AB 1888 108]
+
+29
+
+131.214
 Art. 125
 
-Elections
+Garantie et publication des constitutions cantonales
+
+Élections
 
 1 Les membres des autorités et les fonctionnaires restent en fonction jusqu’à la fin de
 
@@ -2079,15 +2120,11 @@ la période administrative en cours, au plus tard jusqu’au 31 décembre 1988.
 
 la fin de la période de fonctions.
 
-65
-
-[Feuille officielle du canton d’Uri, AB 1888 108]
-
-29
+30
 
 131.214
 
-Garantie et publication des constitutions cantonales
+Canton d’Uri. Constitution
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
@@ -2122,7 +2159,7 @@ Banque cantonale 54
 – conseil de banque. élection 92f
 Budget
 – décision par le Grand Conseil 91b
-– projet et rapport par le Conseil d’Etat
+– projet et rapport par le Conseil d’État
 972g
 Cadre de vie 47–50
 Canton
@@ -2134,10 +2171,8 @@ Choses publiques 50
 Collaboration à l’accomplissement des
 tâches publiques 31
 Conciliation 1041
-
-30
-
 Commission d’école 112
+
 Commission des affaires sociales
 – composition 1131
 – élection 1082, 1101e
@@ -2181,23 +2216,24 @@ Communes municipales
 – organisation 1082
 – tâches 1071
 v. aussi Communes
-Comptes de l’Etat
+Comptes de l’État
 – approbation par le Grand Conseil 91c
-
-Canton d’Uri. Constitution
-
-– projet et rapport par le Conseil d’Etat
+– projet et rapport par le Conseil d’État
 972g
 Concordats
 – approbation par le Grand Conseil 93a
-– conclusion par le Conseil d’Etat 972d
+
+31
+
+131.214
+– conclusion par le Conseil d’État 972d
 Confédération, participation exercice des
 droits par le Grand Conseil 93c
 Conseil de l’éducation
 – composition 1002
 – élection par le Grand Conseil 92b
 – tâche 1001
-Conseil d’Etat
+Conseil d’État
 – activités gouvernementale 97
 – direction de l’administration 99
 – élection 21, 95
@@ -2211,7 +2247,7 @@ Conseil d’Etat
 et à l’extérieur 972a
 – rôle et composition 94
 – siège 632
-Conseillers aux Etats
+Conseillers aux États
 – élections populaires 21
 – entrée en fonction 841
 Constitution
@@ -2234,58 +2270,58 @@ Droit de cité 3, 972f
 Droit de vote
 – en général 17
 – corporations 19
-– Eglises nationales 18
+– Églises nationales 18
 – exercice du droit
 – devoir civique 20
 – sur le plan cantonal 301
 – sur le plan communal 302
 Droit en vigueur maintien 124
-
-131.214
-
 Droits et devoirs politiques 17–30
 Droits fondamentaux 10–16
 – réalisation des droits 15
+
+32
+
+Garantie et publication des constitutions cantonales
+
 – restrictions aux droits 14
 Durée des fonctions 83
 Eaux, lacs et les rivières 501, v. aussi
 Eaux souterraines, Forces hydrauliques
 Eaux souterraines exploitation 503
-Ecoles 33–39, 112
-Ecoles privées 39
-Ecoles professionnelles et écoles supérieures 38
-Ecoles publiques
+Écoles 33–39, 112
+Écoles privées 39
+Écoles professionnelles et écoles supérieures 38
+Écoles publiques
 – écoles spéciales 36
 – fréquentation 34
 – écoles primaires
 – gratuité et obligatoire 34
 – législation 43
 – responsabilités et surveillance 35
-Economie
+Économie
 – conditions générales n 52
 – législation 53
 – politique économique 51
 v. aussi Banque cantonale, Régales
-Education des adultes 41
-Education et formation 33–41, v. aussi
+Éducation des adultes 41
+Éducation et formation 33–41, v. aussi
 Conseil de l’éducation
-Egalité 11
-Eglise
+Égalité 11
+Église
 – autonomie 8
 – constitution ecclésiastique 83
 – droits d’imposition 9
 – droit de vote et éligibilité 18
-– Eglises nationales 7
+– Églises nationales 7
 – paroisses v. Paroisses
-Elections
+Élections
 – disposition transitoire 125
 – règles de vote 30
-– sur le plan des arrondissements
-judiciaires 22
 – sur le plan communal 23
 – sur le plan cantonal 21
-Elections aux urnes 301
-Eligibilité 17–19
+Élections aux urnes 301
+Éligibilité 17–19
 Employés
 – assermentation 82
 – durée des fonctions 831, 2
@@ -2293,17 +2329,15 @@ Employés
 – élection par le Grand Conseil 92e
 – incompatibilités 76, 77
 – récusation 78
-
-31
-
-131.214
-
 Emprunts publics compétences du
 Grand Conseil 93b
 Entrée en fonction 84
-Etat, objectifs 2
+État, objectifs 2
 Expropriation
 – droit 32
+
+Canton d’Uri. Constitution
+
 – indemnité 6
 Finances
 – en général 58
@@ -2313,7 +2347,7 @@ v. aussi Impôts
 Forces hydrauliques exploitation 504
 Forces naturelles installations destinées
 à la protection 482
-Formation v. Education
+Formation v. Éducation
 Fusion v. communes
 Grâce compétences du Grand Conseil 93e
 Grand Conseil
@@ -2351,22 +2385,20 @@ Justice pénale des mineurs
 1052
 – procureur des mineurs 1052
 – Tribunal des mineurs 1052
-
-32
-
-Garantie et publication des constitutions cantonales
-
 Landammann
 – durée des fonctions 831
 – élections populaires 21
 Landesstatthalter
 – durée des fonctions 831
 – élections populaires 21
+
+131.214
+
 Législation 90
 Libertés 12
 v. aussi Droits fondamentaux
 Liberté personnelle protection 42
-Objectifs de l’Etat 2
+Objectifs de l’État 2
 Obligation d’exercer certaines fonctions 85
 Obligations légales 16
 Paroisses
@@ -2389,10 +2421,10 @@ Régales
 – régale des mines 57
 – régale des sels, de la chasse et de la
 pêche 56
-Religion v. Eglise
-Responsabilité de l’Etat 4
+Religion v. Église
+Responsabilité de l’État 4
 Responsabilité des organes 5
-v. aussi Responsabilité de l’Etat
+v. aussi Responsabilité de l’État
 Révision de la constitution v. Constitution
 Santé publique
 – principe 45
@@ -2403,9 +2435,6 @@ Tâches publiques 31–61
 Toxicomanie lutte contre la 452
 Tribunal supérieur
 – élection populaires 21
-
-Canton d’Uri. Constitution
-
 – juridiction administrative 105a
 – juridiction civile 104
 – juridiction pénale 105
@@ -2413,26 +2442,43 @@ Canton d’Uri. Constitution
 Tribunaux
 – principe 102
 – entrée en fonction 841
-– incompatibilités 761
-– juridiction administrative 105a
-– juridiction civile 104
-– juridiction pénale 105
-– mineurs v. Justice pénale des mineurs
-– organisation 103
-– présidents de première instance 1041,
-1051
-– procédure 103
-– publicité des débats 79
-– quorum pour prendre une décision 80,
-81
-– sièges 632
-– tâches 103
-– tribunaux de première instance 22,
-104
-– vice-président de première instance
-1051
+
+33
 
 131.214
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+34
+
+incompatibilités 761
+juridiction administrative 105a
+juridiction civile 104
+juridiction pénale 105
+mineurs v. Justice pénale des mineurs
+organisation 103
+président(s) de première instance
+1041, 1051
+procédure 103
+publicité des débats 79
+quorum pour prendre une décision 80,
+81
+sièges 632
+tâches 103
+tribunal de première instance 104
+
+Garantie et publication des constitutions cantonales
 
 Tutelles v. Aide sociale
 Voies de communication construction,
@@ -2441,11 +2487,3 @@ Votations, Votes
 – règles de vote 30
 – facultatives 25
 – obligatoires 24
-
-33
-
-131.214
-
-34
-
-Garantie et publication des constitutions cantonales
