@@ -4,8 +4,8 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Verfassung des Kantons Uri, vom 28. Oktober 1984"
 lang: "de"
-version: "2018-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20180606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20180606-de-pdf-a.pdf"
+version: "2019-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20190916/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20190916-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Uri
 
 131.214
 
-vom 28. Oktober 1984 (Stand am 6. Juni 2018)1
+vom 28. Oktober 1984 (Stand am 16. September 2019)1
 
 Im Namen Gottes!
 Das Volk von Uri,
@@ -312,37 +312,40 @@ c.
 
 den Landammann und den Landesstatthalter;
 
-d.
+d.3 das Landgericht;
+e.4 das Obergericht.
+Art. 225
 
-das Obergericht.
+b. …
 
-Art. 22
-
-Obligatorische Volkswahl.
-b. bezirksweise
-
-Die Stimmberechtigten des Gerichtsbezirks Uri wählen das Landgericht Uri, jene
-des Gerichtsbezirks Ursern das Landgericht Ursern.
-Art. 233
+Art. 236
 
 Obligatorische Volkswahl.
 c. in der Gemeinde
 
-Die Stimmberechtigten der Gemeinde wählen die Landräte, ihre verfassungsmässigen Organe sowie die in der Gemeindeordnung4 vorgesehenen Behörden und Angestellten.
+Die Stimmberechtigten der Gemeinde wählen die Landräte, ihre verfassungsmässigen Organe sowie die in der Gemeindeordnung7 vorgesehenen Behörden und Angestellten.
 
-3. Abschnitt: Volksabstimmungen
-Art. 24
-
-Obligatorische Volksabstimmung des Kantons
-
-Der kantonalen Volksabstimmung unterliegen:
 3
-4
 
+4
+5
+
+6
+7
+
+Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum
+31.05.2023: «d. das Obergericht.»
+Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929).
+Aufgehoben in der Volksabstimmung vom 25. Nov. 2018, mit Wirkung seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum
+31.05.2023: «Obligatorische Volkswahl. b. bezirksweise. Die Stimmberechtigten des Gerichtsbezirks Uri wählen das Landgericht Uri, jene des Gerichtsbezirks Ursern das Landgericht Ursern.»
 Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
 Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Ausdruck angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni
-2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207). Die Anpassung wurde im ganzen Text berücksichtigt.
+Ausdruck angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit
+1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+Die Anpassung wurde im ganzen Text berücksichtigt.
 
 5
 
@@ -350,6 +353,12 @@ Ausdruck angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Ju
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
+3. Abschnitt: Volksabstimmungen
+Art. 24
+
+Obligatorische Volksabstimmung des Kantons
+
+Der kantonalen Volksabstimmung unterliegen:
 a.
 
 die Verfassungsänderungen;
@@ -358,8 +367,8 @@ b.
 
 die kantonalen Gesetze;
 
-c.5 neue Ausgaben des Kantons von mehr als einer Million Franken;
-d.6 neue Ausgaben des Kantons von mehr als hunderttausend Franken, wenn sie
+c.8 neue Ausgaben des Kantons von mehr als einer Million Franken;
+d.9 neue Ausgaben des Kantons von mehr als hunderttausend Franken, wenn sie
 während mindestens zehn Jahren wiederkehrend sind;
 e.
 
@@ -381,7 +390,7 @@ Fakultative Volksabstimmung des Kantons
 
 1 Volksreferenden unterliegen der kantonalen Volksabstimmung, wenn sie von min-
 
-destens vierhundertfünfzig Stimmberechtigten unterzeichnet sind, deren Stimmberechtigung amtlich beglaubigt ist.7
+destens vierhundertfünfzig Stimmberechtigten unterzeichnet sind, deren Stimmberechtigung amtlich beglaubigt ist.10
 2 Volksreferenden sind zulässig gegen:
 
 a.
@@ -392,30 +401,23 @@ b.
 
 Konkordate des Landrates;
 
-c.8 neue Ausgaben des Kantons von mehr als fünfhunderttausend Franken;
-d.9 neue Ausgaben des Kantons von mehr als fünfzigtausend Franken, wenn sie
+c.11 neue Ausgaben des Kantons von mehr als fünfhunderttausend Franken;
+d.12 neue Ausgaben des Kantons von mehr als fünfzigtausend Franken, wenn sie
 während mindestens zehn Jahren wiederkehrend sind;
 e.
 
-grössere Wasserrechtsverleihungen des Kantons.
-
-3 Volksreferenden sind innert neunzig Tagen seit der Bekanntmachung der Referen-
-
-dumsvorlage einzureichen.
-4 Der Landrat kann von sich aus weitere Beschlüsse der Volksabstimmung unterstel-
-
-len.
-
-5
-
-6
-
-7
 8
 
 9
 
+10
+11
+
+12
+
 6
+
+grössere Wasserrechtsverleihungen des Kantons.
 
 Angenommen in der Volksabstimmung vom 28. Nov. 1993, in Kraft seit 1. Jan. 1994.
 Gewährleistungsbeschluss vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II
@@ -436,7 +438,13 @@ Kanton Uri. Verfassung
 
 131.214
 
-Art. 2610
+3 Volksreferenden sind innert neunzig Tagen seit der Bekanntmachung der Referen-
+
+dumsvorlage einzureichen.
+4 Der Landrat kann von sich aus weitere Beschlüsse der Volksabstimmung unterstel-
+
+len.
+Art. 2613
 Art. 27
 
 Kantonale Volksinitiative.
@@ -458,7 +466,7 @@ in der Form der allgemeinen Anregung zulässig.
 2 Kantonale Volksinitiativen müssen sich auf einen einheitlichen Regelungsbereich
 
 beschränken und dürfen weder übergeordnetem Recht widersprechen noch aus tatsächlichen Gründen unmöglich oder inhaltlich unbestimmt sein. Sie müssen von
-mindestens sechshundert Stimmberechtigten unterzeichnet sein, deren Stimmberechtigung amtlich beglaubigt ist.11
+mindestens sechshundert Stimmberechtigten unterzeichnet sein, deren Stimmberechtigung amtlich beglaubigt ist.14
 3 Kantonale Volksinitiativen sind spätestens anderthalb Jahre nach ihrer Einreichung
 
 dem Volk zur Abstimmung vorzulegen. Der Landrat kann der Volksinitiative einen
@@ -480,8 +488,8 @@ Abstimmung vorzulegen.
 
 3 Im Übrigen gelten die Bestimmungen für kantonale Volksinitiativen.
 
-10
-11
+13
+14
 
 Aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Juni 2017.
 Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
@@ -499,11 +507,9 @@ Art. 30
 
 Wahlen und Abstimmungen
 
-1 Wahlen und Abstimmungen des Kantons und der Gerichtsbezirke werden an der
-
-Urne getroffen.
-2 …12 Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne.13
-3 Das Gemeindegesetz regelt die Abstimmungen und Wahlen der Gemeinden.14
+1 Wahlen und Abstimmungen des Kantons werden an der Urne getroffen.15
+2 …16 Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne.17
+3 Das Gemeindegesetz regelt die Abstimmungen und Wahlen der Gemeinden.18
 
 5. Kapitel: Öffentliche Aufgaben
 1. Abschnitt: Grundsätze
@@ -531,34 +537,38 @@ Art. 33
 
 Der Kanton und die Gemeinden schaffen geeignete Voraussetzungen, damit alle
 Kinder und Jugendlichen ihren Anlagen entsprechend an öffentlichen Volks-, Mittel- und Berufsschulen unterrichtet werden können.
-Art. 3415
 
-Volksschulen.
-a. Schulbesuch
-
-Der Besuch der Volkschule ist unentgeltlich und, soweit die Gesetzgebung nichts
-anderes bestimmt, obligatorisch.
-12
-13
-14
 15
+
+16
+17
+18
 
 8
 
+Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum
+31.05.2023: «Wahlen und Abstimmungen des Kantons und der Gerichtsbezirke werden
+an der Urne getroffen.»
 Erster Satz aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit
 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 Angenommen in der Volksabstimmung vom 24. Sept. 1989, in Kraft seit 24. Sept. 1989.
 Gewährleistungsbeschluss vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
 Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
 Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Aug. 2016.
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 1 3931).
 
 Kanton Uri. Verfassung
 
-Art. 35
+Art. 3419
 
 131.214
+
+Volksschulen.
+a. Schulbesuch
+
+Der Besuch der Volkschule ist unentgeltlich und, soweit die Gesetzgebung nichts
+anderes bestimmt, obligatorisch.
+Art. 35
 
 Volksschulen.
 b. Trägerschaft und Aufsicht
@@ -573,7 +583,7 @@ Volksschulen.
 c. Sonderschulen
 
 Der Kanton führt oder unterstützt Sonderschulen und Heime. Er kann die Gemeinden zu angemessenen Leistungen beiziehen.
-Art. 3716
+Art. 3720
 
 Kindergärten
 
@@ -602,24 +612,27 @@ Erwachsenenbildung und Freizeitbeschäftigung
 
 Der Kanton und die Gemeinden können die Erwachsenenbildung und Bestrebungen
 für eine sinnvolle Freizeitgestaltung unterstützen.
-Art. 42
 
-Kulturpflege
+19
+20
 
-Der Kanton und die Gemeinden pflegen das heimatliche Kulturgut und fördern
-künstlerische und kulturelle Bestrebungen und Tätigkeiten.
-
-16
-
+Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Aug. 2016.
+Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 1 3931).
 Angenommen in der Volksabstimmung vom 2. März 1997, in Kraft seit 1. Aug. 1998.
 Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 
 9
 
 131.214
-Art. 43
+Art. 42
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+Kulturpflege
+
+Der Kanton und die Gemeinden pflegen das heimatliche Kulturgut und fördern
+künstlerische und kulturelle Bestrebungen und Tätigkeiten.
+Art. 43
 
 Gesetzgebung
 
@@ -670,17 +683,16 @@ Raumplanung
 1 Der Kanton und die Gemeinden stellen die geordnete Besiedlung des Landes und
 
 die zweckmässige Nutzung des Bodens sicher. Sie berücksichtigen bei ihren Tätigkeiten die Ziele und Erfordernisse der Raumplanung.
-2 Der Kanton ist für die Richtplanung verantwortlich. Die Gemeinden sind im Rah-
-
-men der Gesetzgebung für die Nutzungsplanung zuständig.
-
 10
 
 Kanton Uri. Verfassung
 
-Art. 48
-
 131.214
+
+2 Der Kanton ist für die Richtplanung verantwortlich. Die Gemeinden sind im Rah-
+
+men der Gesetzgebung für die Nutzungsplanung zuständig.
+Art. 48
 
 Bauwesen
 
@@ -728,24 +740,19 @@ Gesetzgebung
 
 Der Kanton erlässt Vorschriften für eine geordnete Ausübung der wirtschaftlichen
 Tätigkeiten.
-Art. 5417
+
+11
+
+131.214
+Art. 5421
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Kantonalbank
 
 1 Der Kanton kann eine Kantonalbank betreiben. Er garantiert deren Verbindlichkei-
 
 ten.
-17
-
-Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Sept. 2003.
-Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
-
-11
-
-131.214
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 2 Die
 
 Kantonalbank hat einen angemessenen Ertrag zu erwirtschaften. Sie dient
@@ -794,11 +801,19 @@ Mittelbeschaffung
 
 1 Der Kanton und die Gemeinden beschaffen sich die notwendigen Mittel durch
 
+a.
+21
+
 12
 
-a.
-
 die Erhebung von Steuern, Gebühren und Beiträgen;
+
+Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Sept. 2003.
+Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
+
+Kanton Uri. Verfassung
+
+131.214
 
 b.
 
@@ -815,10 +830,6 @@ allfällige weitere Erträgnisse;
 e.
 
 Aufnahme von Anleihen und Darlehen.
-
-Kanton Uri. Verfassung
-
-131.214
 
 2 Gemeindeverbände erheben keine Steuern.
 3 Das kantonale Recht bestimmt den Gegenstand der Steuer, den Kreis der Steuer-
@@ -865,6 +876,12 @@ Hauptort
 
 Sitz in Altdorf.
 
+13
+
+131.214
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2. Abschnitt: Gemeinden
 Art. 64
 
@@ -876,11 +893,6 @@ a.
 
 die Einwohnergemeinde, die alle in einer Gemeinde ansässigen Personen
 umfasst;
-13
-
-131.214
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 b.
 
@@ -906,16 +918,16 @@ Rechtsnatur
 Die Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
 Art. 66
 
-Gebietsveränderungen und Grenzbereinigungen18
+Gebietsveränderungen und Grenzbereinigungen22
 
 1 Gebietsveränderungen und Grenzbereinigungen richten sich nach dem Gemeinde-
 
-gesetz.19
+gesetz.23
 2 Für
 
 die Kirchgemeinden gilt das Organisationsstatut der Landeskirche, für die
 Korporationsbürgergemeinden das Recht der Korporationen.
-Art. 6720
+Art. 6724
 
 Einwohnergemeinden
 
@@ -931,19 +943,10 @@ Kirchgemeinde
 
 Im Rahmen der Verfassung begründen und organisieren sich die Kirchgemeinden
 nach dem Organisationsstatut der betreffenden Landeskirche.
-Art. 69
 
-Ortsbürgergemeinde
-
-1 Die Einwohnergemeinden können Ortsbürgergemeinden ausscheiden.
-2 Die Ausscheidungsdekrete, die vom Regierungsrat zu genehmigen sind, müssen
-
-die Grundzüge der Organisation und die Aufgaben der Ortsbürgergemeinde umschreiben.
-3 Wird eine Einwohnergemeinde aufgehoben oder schliesst sie sich mit einer andern
-zusammen, gilt das auch für die Ortsbürgergemeinde.21
-18
-19
-20
+22
+23
+24
 
 14
 
@@ -956,7 +959,18 @@ Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 2, 2014
 
 Kanton Uri. Verfassung
 
+Art. 69
+
 131.214
+
+Ortsbürgergemeinde
+
+1 Die Einwohnergemeinden können Ortsbürgergemeinden ausscheiden.
+2 Die Ausscheidungsdekrete, die vom Regierungsrat zu genehmigen sind, müssen
+
+die Grundzüge der Organisation und die Aufgaben der Ortsbürgergemeinde umschreiben.
+3 Wird eine Einwohnergemeinde aufgehoben oder schliesst sie sich mit einer andern
+zusammen, gilt das auch für die Ortsbürgergemeinde.25
 
 Übergangsbestimmung
 Die bisherigen Ausscheidungsdekrete werden als solche nach Absatz 2 anerkannt.
@@ -968,7 +982,7 @@ Korporationsbürgergemeinde
 
 Die Korporationsbürgergemeinden begründen und organisieren sich nach dem Recht
 der Korporationen.
-Art. 7122
+Art. 7126
 
 Zweckverbände
 
@@ -990,19 +1004,9 @@ Korporationen können Korporationsbürgergemeinden schaffen. Solche Beschlüsse 
 Übergangsbestimmung
 Die bestehenden Korporationsbürgergemeinden werden anerkannt. Die entsprechenden Ausscheidungsdekrete sind innert fünf Jahren seit dem Inkrafttreten der
 Verfassung anzupassen.
-Art. 73
 
-Korporationsvermögen
-
-Das Korporationsvermögen bleibt gewährleistet.
-Art. 74
-
-Zusammenarbeit
-
-Die Korporationen unterstützen den Kanton und die Gemeinden in deren Aufgabenerfüllung und helfen mit, die Staatsziele zu erreichen.
-
-21
-22
+25
+26
 
 Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 23. Sept. 2013.
 Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 2, 2014 9091).
@@ -1012,8 +1016,18 @@ Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 15
 
 131.214
+Art. 73
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+Korporationsvermögen
+
+Das Korporationsvermögen bleibt gewährleistet.
+Art. 74
+
+Zusammenarbeit
+
+Die Korporationen unterstützen den Kanton und die Gemeinden in deren Aufgabenerfüllung und helfen mit, die Staatsziele zu erreichen.
 
 7. Kapitel: Organisation und Zuständigkeiten des Staates
 1. Abschnitt: Grundsätze
@@ -1040,19 +1054,24 @@ b.
 
 dem Engeren Rat einer Korporation anzugehören;
 
-c.23 vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein;
+c.27 vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein;
 d.
 
 als Rechtsanwalt vor einem urnerischen Gericht aufzutreten.
 
 3 Vollamtlichen Angestellten des Kantons ist es untersagt, dem Landrat als Mitglied
 
-anzugehören.24
+anzugehören.28
 Art. 77
 
 Verwandtenausschluss
 
 1 Es dürfen nicht der gleichen Kantons- oder Gemeindebehörde angehören:
+
+27
+28
+
+16
 
 a.
 
@@ -1062,39 +1081,28 @@ b.
 
 Verwandte im ersten und zweiten Grad;
 
-c.
-
-Ehegatten von Verwandten im ersten und zweiten Grad, eingetragene Partnerinnen oder Partner von Verwandten im ersten und zweiten Grad sowie
-Personen, die mit Verwandten im ersten und zweiten Grad in dauernder Lebensgemeinschaft leben.25
-
-2 Diese Bestimmung gilt nicht für den Landrat.
-
-Art. 7826
-
-Ausstand
-
-Mitglieder von Behörden und Angestellte haben sich bei Geschäften, die sie unmittelbar betreffen, in den Ausstand zu begeben.
-23
-24
-25
-26
-
-16
-
 Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
 Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 1, 2007 7663).
 Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
 Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 
 Kanton Uri. Verfassung
 
-Art. 79
+c.
 
 131.214
+
+Ehegatten von Verwandten im ersten und zweiten Grad, eingetragene Partnerinnen oder Partner von Verwandten im ersten und zweiten Grad sowie
+Personen, die mit Verwandten im ersten und zweiten Grad in dauernder Lebensgemeinschaft leben.29
+
+2 Diese Bestimmung gilt nicht für den Landrat.
+
+Art. 7830
+
+Ausstand
+
+Mitglieder von Behörden und Angestellte haben sich bei Geschäften, die sie unmittelbar betreffen, in den Ausstand zu begeben.
+Art. 79
 
 Öffentlichkeit
 
@@ -1112,7 +1120,7 @@ Beschlussfähigkeit
 Mitglieder anwesend sind.
 2 Vorbehalten bleiben die Bestimmungen des Gerichtsorganisationsgesetzes und die
 
-Fälle des gesetzlichen Ausstandes.27
+Fälle des gesetzlichen Ausstandes.31
 Art. 81
 
 Beschlussfassung
@@ -1123,7 +1131,7 @@ Gültigkeit der absoluten Mehrheit der Stimmenden.
 2 Die Präsidenten stimmen nicht, ausser bei Wahlen. Sie geben den Stichentscheid.
 
 Bei Wahlen entscheidet das Los.
-Art. 8228
+Art. 8232
 
 Vereidigung
 
@@ -1135,36 +1143,37 @@ Amtsdauer
 1 Die Amtsdauer für kantonale Behörden beträgt vier Jahre, jene für den Landam-
 
 mann und den Landesstatthalter zwei Jahre. Für Angestellte des Kantons, die vom
-Volk gewählt werden, gilt ebenfalls die vierjährige Amtsdauer, soweit der Landrat
-nicht abweichende Bestimmungen dazu erlässt.29
-2 Für
-
-Behörden und Angestellte der Gemeinden gilt die zweijährige Amtsdauer,
-wenn die Gemeindeordnung nichts anderes bestimmt. Diese kann für bestimmte
-Angestelltengruppen insbesondere auf die periodische Wiederwahl verzichten.30
-
-3 Disziplinarmassnahmen bleiben vorbehalten.
-
-27
-28
 29
 30
+31
+32
 
+Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007.
+Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 1, 2007 7663).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
 Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
 Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 
 17
 
 131.214
-Art. 84
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+Volk gewählt werden, gilt ebenfalls die vierjährige Amtsdauer, soweit der Landrat
+nicht abweichende Bestimmungen dazu erlässt.33
+2 Für
+
+Behörden und Angestellte der Gemeinden gilt die zweijährige Amtsdauer,
+wenn die Gemeindeordnung nichts anderes bestimmt. Diese kann für bestimmte
+Angestelltengruppen insbesondere auf die periodische Wiederwahl verzichten.34
+
+3 Disziplinarmassnahmen bleiben vorbehalten.
+
+Art. 84
 
 Amtsantritt
 
@@ -1201,14 +1210,28 @@ Stellung und Zusammensetzung
 Oberaufsicht über alle Behörden aus, die kantonale Aufgaben wahrnehmen.
 2 Der Landrat besteht aus 64 Mitgliedern.
 
+33
+34
+
+18
+
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+
+Kanton Uri. Verfassung
+
 Art. 88
+
+131.214
 
 Wahl
 
 1 Jede Einwohnergemeinde wählt so viele Landräte, als ihr zustehen. für Gemeinden,
 
 denen drei oder mehr Landräte zustehen, gilt das System der Verhältniswahl, für die
-übrigen das System der Mehrheitswahl. Das Nähere regelt das Gesetz.31
+übrigen das System der Mehrheitswahl. Das Nähere regelt das Gesetz.35
 Übergangsbestimmung
 Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der
 Landrat nach dem System der Mehrheitswahl gewählt.
@@ -1216,17 +1239,6 @@ Landrat nach dem System der Mehrheitswahl gewählt.
 
 schen Wohnbevölkerung gemäss jeweils neuester eidgenössischer Volkszählung. Es
 gelten folgende Regeln:
-31
-
-18
-
-Angenommen in der Volksabstimmung vom 24. Sept. 1989, in Kraft seit 24. Sept. 1989.
-Gewährleistungsbeschluss vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
-
-Kanton Uri. Verfassung
-
-131.214
-
 a.
 
 Die schweizerische Bevölkerungszahl des Kantons wird durch 64 geteilt.
@@ -1266,7 +1278,18 @@ meisten Bürger festlegen.
 2 Für andere Vorschriften erlässt der Landrat Verordnungen, soweit die Gesetzge-
 
 bung in der Sache nicht einer anderen Behörde zusteht.
+
+35
+
+Angenommen in der Volksabstimmung vom 24. Sept. 1989, in Kraft seit 24. Sept. 1989.
+Gewährleistungsbeschluss vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
+
+19
+
+131.214
 Art. 91
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Zuständigkeiten.
 b. Finanzbeschlüsse
@@ -1295,23 +1318,19 @@ a.
 
 die Vorsteher und Stellvertreter der regierungsrätlichen Direktionen, auf
 Vorschlag des Regierungsrates;
-19
 
-131.214
 b.
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 den Erziehungsrat, ausser dem Präsidenten;
 
-c.32 …
+c.36 …
 d.
 
 den Kommandanten des Urner Bataillons nach den Bundesvorschriften;
 
-e.33 die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat
+e.37 die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat
 vorbehalten ist;
-f.34 den Bankrat.
+f.38 den Bankrat.
 Art. 93
 
 Zuständigkeiten.
@@ -1328,9 +1347,34 @@ genehmigt die Rechenschaftsberichte des Regierungsrates und des Obergerichtes;
 
 c.
 
-übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung35);
+übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung39);
 
-d.36 …
+d.40 …
+36
+37
+38
+39
+
+40
+
+20
+
+Aufgehoben in der Volksabstimmung vom 21. Mai 2000, mit Wirkung seit 1. Juni 2000.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Sept. 2003.
+Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
+[BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
+heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
+(SR 101).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
+
+Kanton Uri. Verfassung
+
+131.214
+
 e.
 
 übt das Begnadigungsrecht aus;
@@ -1360,31 +1404,6 @@ a. Stellung und Zusammensetzung
 1 Der Regierungsrat ist die leitende und die oberste vollziehende Behörde des Kan-
 
 tons.
-32
-33
-34
-35
-
-36
-
-20
-
-Aufgehoben in der Volksabstimmung vom 21. Mai 2000, mit Wirkung seit 1. Juni 2000.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Sept. 2003.
-Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
-[BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
-heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
-(SR 101).
-Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
-
-Kanton Uri. Verfassung
-
-131.214
-
 2 Er besteht aus dem Landammann, dem Landesstatthalter und fünf Mitgliedern.
 
 Art. 95
@@ -1431,16 +1450,17 @@ pflegen;
 d.
 
 im Rahmen seiner Zuständigkeit rechtsgeschäftliche und vollziehende Konkordate abzuschliessen;
+21
 
+131.214
 e.
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Wahlen zu treffen, soweit diese Befugnisse nicht andern Organen übertragen
 sind;
 
-f.37 im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen;
-
-37
-
+f.41 im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen;
 g.
 
 dem Landrat regelmässig den Voranschlag, die Staatsrechnung und den Rechenschaftsbericht über die Regierungs- und Verwaltungstätigkeit vorzulegen;
@@ -1451,15 +1471,7 @@ alle Staatsgeschäfte zu erledigen und alle Verfügungen zu treffen, die zu den
 Aufgaben einer Regierung gehören und nicht ausdrücklich einer anderen
 Behörde zugewiesen sind.
 
-Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
-
-21
-
-131.214
 Art. 98
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Vorbereitung der Rechtsetzung
 
@@ -1504,8 +1516,19 @@ Unternehmungen übertragen werden.
 cher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der Rechtsschutz
 der Bürger sowie die Aufsicht durch den Regierungsrat sichergestellt sind.
 
+41
+
+22
+
+Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
+
+Kanton Uri. Verfassung
+
+131.214
+
 3. Unterabschnitt: Die richterlichen Behörden
-Art. 10238
+Art. 10242
 
 Grundsatz
 
@@ -1521,18 +1544,7 @@ Uri.
 3 Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung soweit die Ge-
 
 setzgebung ihnen solche überträgt.
-38
-
-22
-
-Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-
-Kanton Uri. Verfassung
-
-Art. 10339
-
-131.214
+Art. 10343
 
 Organisation, Aufgaben und Verfahren
 
@@ -1541,8 +1553,8 @@ Organisation, Aufgaben und Verfahren
 Behörden. Es kann für einzelne Gerichte Abteilungen und Kommissionen vorsehen.
 2 Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständigkeiten und
 
-Verfahren in einer Verordnung zu regeln.40
-Art. 10441
+Verfahren in einer Verordnung zu regeln.44
+Art. 10445
 
 Zivilgerichtsbarkeit
 
@@ -1552,24 +1564,56 @@ a.
 
 die Schlichtungsbehörde;
 
-b.
+b.46
 
-die Landgerichtspräsidien Uri und Ursern;
+die Landgerichtspräsidien;
 
-c.
-
-die Landgerichte Uri und Ursern;
-
+c.47 das Landgericht;
 d.
 
-das Obergericht.42
+das Obergericht.48
 
 2 Die Gesetzgebung kann bestimmte Zivilstreitigkeiten besonderen Organen zuwei-
 
 sen.
-3 …43
+3 …49
 
-Art. 10544
+42
+43
+44
+45
+46
+
+47
+
+48
+49
+
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum
+31.05.2023: «b. die Landgerichtspräsidien Uri und Ursern;»
+Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum
+31.05.2023: «c. die Landgerichte Uri und Ursern;»
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+
+23
+
+131.214
+Art. 10550
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Strafgerichtsbarkeit
 
@@ -1579,31 +1623,14 @@ a.
 
 die Staatsanwaltschaft im Strafbefehlsverfahren;
 
-b.
-
-das Landgerichtsvizepräsidium Uri;
-
-c.
-
-das Landgerichtspräsidium Ursern;
-
-d.
-
-die Landgerichte Uri und Ursern;
-
+b.51 Landgerichtspräsidium;
+c.52 …
+d.53 das Landgericht;
 e.
 
-das Obergericht.45
+das Obergericht.54
 
 2 Organe der Jugendstrafrechtspflege sind:
-
-39
-40
-41
-42
-43
-44
-45
 
 a.
 
@@ -1616,36 +1643,29 @@ das Jugendgericht;
 c.
 
 die Jugendgerichtskommission des Obergerichts.
-Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-
-23
-
-131.214
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 3 Die Gesetzgebung kann kantonale oder gemeindliche Behörden und Verwaltungs-
 
 stellen ermächtigen, geringfügige Bussen auszufällen. Der Weiterzug an ein Gericht
 bleibt gewährleistet.
-Art. 105a46
+Art. 105a55
 
 Verwaltungsgerichtsbarkeit
 
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
+
+50
+51
+
+52
+
+53
+
+54
+55
+
+24
+
 a.
 
 das Obergericht;
@@ -1653,6 +1673,26 @@ das Obergericht;
 b.
 
 weitere Behörden und Organe, denen die Gesetzgebung Aufgaben der Verwaltungsrechtsprechung überträgt.
+
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum
+31.05.2023: «b. das Landgerichtsvizepräsidium Uri;»
+Aufgehoben in der Volksabstimmung vom 25. Nov. 2018, mit Wirkung seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum
+31.05.2023: «c. das Landgerichtspräsidium Ursern;»
+Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023.
+Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum
+31.05.2023: «d. die Landgerichte Uri und Ursern;»
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+
+Kanton Uri. Verfassung
+
+131.214
 
 3. Abschnitt: Die Gemeinden
 1. Unterabschnitt: Allgemeine Bestimmungen
@@ -1664,14 +1704,14 @@ Selbständigkeit
 
 selber zu organisieren, ihre Behörden und Angestellten zu wählen, ihre Aufgaben
 nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu
-verwalten.47
+verwalten.56
 2 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
 Art. 107
 
 Aufgaben
 
-1 Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeindegesetz.48
+1 Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeindegesetz.57
 2 Die Kirchgemeinden erfüllen die kirchlichen Aufgaben einer Gemeinde, wie sie
 sich aus der Verfassung und dem Organisationsstatut ergeben.
 3 Die
@@ -1686,27 +1726,7 @@ Korporationen.
 Rahmen der Verfassung können die verschiedenen Gemeinden vertragliche
 Vereinbarungen über die Aufgabenteilung treffen. Solche Verträge bedürfen der
 Genehmigung des Regierungsrats, sofern es sich nicht um gleichartige Gemeinden
-handelt.49
-
-46
-47
-48
-49
-
-24
-
-Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
-Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-Zweiter Satz angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit
-1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-
-Kanton Uri. Verfassung
-
-131.214
+handelt.58
 
 Übergangsbestimmung
 1 Zweckgebundenes Vermögen ist jener Gemeinde zu übertragen, die die entspre-
@@ -1721,12 +1741,33 @@ Art. 108
 
 Organisation
 
-1 Oberstes Organ der Gemeinde sind die Stimmberechtigen.50
+1 Oberstes Organ der Gemeinde sind die Stimmberechtigen.59
+
+56
+57
+58
+59
+
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+Zweiter Satz angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit
+1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+
+25
+
+131.214
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Jede Einwohnergemeinde hat einen Gemeinderat, jede Kirchgemeinde einen Kir-
 
 chenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu wählen. Für besondere
 Aufgaben können weitere Behörden, insbesondere ein Schulrat und ein Sozialrat,
-gewählt werden.51
+gewählt werden.60
 3 Die Organisation der Korporationsbürgergemeinden richtet sich nach dem Recht
 
 der Korporationen.
@@ -1737,7 +1778,7 @@ Zuständigkeit
 Soweit weder die Verfassung noch die Gesetzgebung etwas anderes bestimmt, ist
 der Gemeinderat beziehungsweise der Kirchenrat oder der Ortsbürgerrat zuständig,
 für die Gemeinde zu handeln.
-Art. 109a52
+Art. 109a61
 
 Ausführungsrecht
 
@@ -1746,15 +1787,9 @@ Das Nähere bestimmt das Gemeindegesetz
 2. Unterabschnitt: Die Einwohnergemeinde
 Art. 110
 
-Zuständigkeit der Stimmberechtigten53
+Zuständigkeit der Stimmberechtigten62
 
-1 Die Stimmberechtigten sind zuständig:54
-
-50
-51
-52
-53
-54
+1 Die Stimmberechtigten sind zuständig:63
 
 a.
 
@@ -1764,29 +1799,26 @@ b.
 
 den Voranschlag und die Rechnung der Gemeinde zu verabschieden;
 
-Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
-Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998.
-Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-Eingefügt durch die Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
-Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
-Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
-Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-
-25
-
-131.214
 c.
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 die Abgaben der Gemeinde festzulegen;
 
-d.55 …
-e.56 die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern
+d.64
+
+…
+
+e.65 die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern
 keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
+
+60
+61
+62
+63
+64
+65
+
+26
+
 f.
 
 Ausscheidungsdekrete zu beschliessen;
@@ -1796,12 +1828,29 @@ g.
 Verträge über die Aufgabenteilung und die Vermögensausscheidung nach
 Artikel 107 zu beschliessen.
 
+Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Eingefügt durch die Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
+Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+
+Kanton Uri. Verfassung
+
+131.214
+
 2 Die Befugnisse nach Absatz 1 sind nicht übertragbar, soweit die besondere Gesetz-
 
-gebung nichts anderes bestimmt.57
-3 …58
+gebung nichts anderes bestimmt.66
+3 …67
 
-Art. 11159
+Art. 11168
 
 Gemeinderat
 
@@ -1810,7 +1859,7 @@ Gemeinderat
 gliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
 2 Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-Art. 11260
+Art. 11269
 
 Schulrat
 
@@ -1820,7 +1869,7 @@ mindestens vier weiteren Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der
 Mitglieder.
 2 Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-Art. 11361
+Art. 11370
 
 Sozialrat
 
@@ -1830,20 +1879,23 @@ mindestens vier weiteren Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der
 Mitglieder.
 2 Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-55
-56
-57
-58
-59
-60
-61
+3. Unterabschnitt: Die Kirchgemeinde
+Art. 11471
 
-26
+Zuständigkeit der Stimmberechtigten
 
-Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
-Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998.
-Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+1 Die Stimmberechtigten haben die gleichen Befugnisse wie jene der Einwohnerge-
+
+meinde, jedoch beschränkt auf kirchliche Angelegenheiten.
+2 Sie wählen den Kirchenrat und den Ortspfarrer.
+
+66
+67
+68
+69
+70
+71
+
 Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
 Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 Aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Juni 2017.
@@ -1854,22 +1906,15 @@ Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
 Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
 Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 
-Kanton Uri. Verfassung
+27
 
 131.214
-
-3. Unterabschnitt: Die Kirchgemeinde
-Art. 11462
-
-Zuständigkeit der Stimmberechtigten
-
-1 Die Stimmberechtigten haben die gleichen Befugnisse wie jene der Einwohnerge-
-
-meinde, jedoch beschränkt auf kirchliche Angelegenheiten.
-2 Sie wählen den Kirchenrat und den Ortspfarrer.
-
 Art. 115
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Kirchenrat
 
@@ -1879,7 +1924,7 @@ und mindestens zwei Mitgliedern.
 2 Er erfüllt die ihm durch das Organisationsstatut zugewiesenen Aufgaben.
 
 4. Unterabschnitt: Die Ortsbürgergemeinde
-Art. 11663
+Art. 11672
 
 Zuständigkeit der Stimmberechtigten
 
@@ -1907,27 +1952,25 @@ Selbständigkeit
 sätzen selbst.
 2 Das Handeln der Korporationen untersteht der Rechtskontrolle des Kantons.
 
-62
-63
-
-Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
-Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
-Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-
-27
-
-131.214
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 8. Kapitel: Verfassungsrevision
 Art. 119
 
 Grundsatz
 
 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
+
+72
+
+28
+
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+
+Kanton Uri. Verfassung
+
 Art. 120
+
+131.214
 
 Teilrevision
 
@@ -1955,7 +1998,7 @@ Art. 122
 
 Aufhebung bisherigen Rechts
 
-Die Verfassung des Kantons Uri vom 6. Mai 188864 wird aufgehoben.
+Die Verfassung des Kantons Uri vom 6. Mai 188873 wird aufgehoben.
 Art. 123
 
 Inkrafttreten
@@ -1973,18 +2016,7 @@ aufgehoben.
 
 schaffen worden sind, bleiben weiterhin in Kraft. Die Änderung solcher Erlasse
 richtet sich nach dieser Verfassung.
-
-64
-
-28
-
-[AB 1888 nach 108]
-
-Kanton Uri. Verfassung
-
 Art. 125
-
-131.214
 
 Wahlen
 
@@ -1994,6 +2026,9 @@ Amtsdauer, längstens bis zum 31. Dezember 1988, im Amt.
 2 Bestehende Behörden, die sich nicht mehr auf eine Verfassungsgrundlage stützen
 
 können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
+73
+
+[AB 1888 nach 108]
 
 29
 
@@ -2047,10 +2082,10 @@ Bürgerrecht
 972f
 Einwohnergemeinde
 – Aufgaben 1071
-– Begriff 641a
 
 30
 
+– Begriff 641a
 – Gemeinderat 1082, 109, 111
 – Gliederung 67
 – Zusammenschluss 672
@@ -2099,12 +2134,12 @@ Gerichte
 – Amtsantritt der Mitglieder 841
 – Aufgaben 103
 – Beschlussfähigkeit 80, 81
-– Grundsatz 102
 
 Kanton Uri. Verfassung
 
+– Grundsatz 102
 – Landgerichte / Gerichte erster Instanz
-22, 104
+21, 104
 – Obergericht s. Obergericht
 – Öffentlichkeit der Verhandlungen 79
 – Organisation 103
@@ -2113,6 +2148,7 @@ Kanton Uri. Verfassung
 – Unvereinbarkeit 761
 – Verfahren 103
 – Verwaltungsgerichtsbarkeit 105a
+– Volkswahl 21
 – Zivilgerichtsbarkeit 104
 Gesetzgebung 90
 Gesundheitswesen
@@ -2154,10 +2190,11 @@ Konkordate
 – Abschluss durch den Regierungsrat
 972d
 – Genehmigung durch den Landrat 93a
-Korporationen 118
-– Stimm- und Wahlrecht der 19
 
 131.214
+
+Korporationen 118
+– Stimm- und Wahlrecht der 19
 – Enteignungsrecht 8
 – Strahlerrechte 572
 – Rechtsnatur 64, 66, 72-74, 76
@@ -2207,9 +2244,6 @@ Ortsbürgergemeinde
 – Ausscheidung 69
 – Begriff 641c
 – Gemeindeversammlung 116
-– Organisation 1082
-– Ortsbürgerrat 117
-– Zusammenschluss 693
 
 31
 
@@ -2217,6 +2251,9 @@ Ortsbürgergemeinde
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
+– Organisation 1082
+– Ortsbürgerrat 117
+– Zusammenschluss 693
 – Zuständigkeit 109
 Partner, eingetragene 771
 Persönliche Freiheit Schutz 42
@@ -2263,12 +2300,12 @@ Staatsrechnung
 – Abnahme durch den Landrat 91c
 – Vorlage durch den Regierungsrat 972g
 Staatsziele 2
-Ständerat
-– Amtsantritt 841
-– Volkswahl 21
 
 32
 
+Ständerat
+– Amtsantritt 841
+– Volkswahl 21
 Steuererhebung
 – Gesetzgebung als Grundlage 593
 – Grundsätze 60
@@ -2278,15 +2315,14 @@ Stimmberechtigte
 Stimm- und Wahlrecht
 – Allgemeines 17
 – als Bürgerpflicht 20
-– der Gerichtsbezirke 301
-– des Kantons 301
+– des Kantons 301,2
 – Korporationen 19
 – Landeskirchen 18
 Stipendien und Darlehen 40
 Suchtgefahren Bekämpfung 452
 Umweltschutz 49
 Unvereinbarkeiten 76–78
-Urnenwahlen 301
+Urnenwahlen 301,2
 Verantwortlichkeit der Organe 5
 s. auch Staatshaftung
 Vereidigung 82
@@ -2318,11 +2354,11 @@ Volksinitiative (Volksbegehren)
 – in der Gemeinde 29
 Volksschulen
 – Grundsätze in Gesetzen 43
-– obligatorischer Schulbesuch 34
-– Sonderschulen 36
 
 Kanton Uri. Verfassung
 
+– obligatorischer Schulbesuch 34
+– Sonderschulen 36
 – Trägerschaft, Aufsicht 35
 Volkswahlen s. Wahlen
 Voranschlag (Budget)
@@ -2334,15 +2370,14 @@ Wahlen 21-23, 30
 – Bürgerpflicht 20
 – Regelung durch das Gemeindegesetz
 30
-– im Bezirk 22
 – in der Gemeinde 23
 – im Kanton 21
 – Stimmrecht 173
 – Übergangsbestimmung 125
-Wasserkräfte Nutzung 504
 
 131.214
 
+Wasserkräfte Nutzung 504
 Wirtschaft
 – Ausübung 53
 – Rahmenbedingungen 52
