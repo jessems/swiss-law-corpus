@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.25"
 title: "Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.25/versions/1195/show_as_json"
+version: "2019-09-16"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.25/versions/2381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32130"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau
 
-vom 27.02.2009 (Stand 01.01.2016)
+vom 27.02.2009 (Stand 16.09.2019)
+
+Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf § 13 Abs. 1 Ziff. 4 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)[^1].
 
 # 1. Allgemeine Bestimmungen
 
@@ -39,21 +41,21 @@ vom 27.02.2009 (Stand 01.01.2016)
 
 <sup>2</sup> Der Erwerb des Lehrdiploms in genau einem Fach setzt eine fachwissenschaftliche Ausbildung im betreffenden Fach im Umfang von mindestens 120 ECTS-Credits voraus. \*
 
-<sup>3</sup> Der Erwerb des Lehrdiploms in zwei oder mehr Fächern setzt eine fachwissenschaftliche Ausbildung im Erstfach im Umfang von mindestens 120 ECTS-Credits voraus, in den weiteren Fächern im Umfang von mindestens je 90 ECTS-Credits. \*
+<sup>3</sup> Der Erwerb des Lehrdiploms in zwei Fächern setzt eine fachwissenschaftliche Ausbildung voraus im Umfang von mindestens 120 ECTS-Credits im Erstfach und 90 ECTS-Credits im Zweitfach. \*
 
-<sup>4</sup> Für das Lehrdiplom in Wirtschaft und Recht müssen die drei Bereiche Volkswirtschaftslehre, Betriebswirtschaftslehre und Recht studiert worden sein: einer dieser Studienbereiche im Umfang von mindestens 120 ECTS-Credits, einer im Umfang von mindestens 60 ECTS-Credits und einer im Umfang von mindestens 30 ECTS-Credits. \*
+<sup>4</sup> Die Hochschulleitung regelt die fächerspezifischen Anforderungen an den fachwissenschaftlichen Abschluss durch Richtlinie. Sie richtet sich dabei nach den entsprechenden Vorgaben der EDK. \*
 
 ###### § 4 Fachkenntnisse
 
 <sup>1</sup> Es ist zu belegen, dass das fachliche Wissen in der für den Unterricht an einer Maturitätsschule erforderlichen Tiefe und Breite vorhanden ist, insbesondere dann, wenn seit Abschluss des Fachstudiums lange Zeit verstrichen ist.
 
-<sup>2</sup> Bei Lücken kann der Prorektor oder die Prorektorin Lehre ergänzende fachwissenschaftliche Studien oder Sprachaufenthalte zur Auflage machen. Die Erfüllung dieser Auflagen ist Voraussetzung für die Verleihung eines Lehrdiploms im betroffenen Fach.
+<sup>2</sup> Bei Lücken kann der Prorektor oder die Prorektorin Lehre ergänzende fachwissenschaftliche Studien oder Sprachaufenthalte zur Auflage machen. Die Erfüllung dieser Auflagen ist Voraussetzung für den Erwerb eines Lehrdiploms im betreffenden Fach. \*
 
 ###### § 5 Lehrdiplomfächer
 
-<sup>1</sup> Die Hochschulleitung legt das Fächerangebot fest, in welchem ein Lehrdiplom erlangt werden kann. \*
+<sup>1</sup> Die Hochschulleitung legt das Fächerangebot fest, in dem ein Lehrdiplom erworben werden kann. \*
 
-<sup>2</sup> In der Regel wird ein Lehrdiplom für ein oder zwei Fächer erworben, in Ausnahmefällen für weitere Fächer.
+<sup>2</sup> Es kann ein Lehrdiplom für ein oder zwei Fächer erworben werden. \*
 
 ###### § 6 Anmeldung
 
@@ -71,9 +73,7 @@ vom 27.02.2009 (Stand 01.01.2016)
 
 <sup>2</sup> Erfolgte ein Ausschluss aufgrund des Nichtbestehens von Prüfungen oder Praktika, so ist eine Zulassung zum Studium vor Ablauf der Wartefrist möglich, wenn der Student oder die Studentin nachweist, dass die Anforderungen, die zum Nichtbestehen geführt haben, nicht Bestandteil des Studiengangs sind, für den die Zulassung beantragt wird.
 
-###### § 9 Abweichungen
-
-<sup>1</sup> Die Hochschulleitung kann aus wichtigen Gründen ausnahmsweise zugunsten eines Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen abweichen. \*
+###### § 9 \* …
 
 ###### § 10 Gaststudierende, Hörerinnen und Hörer
 
@@ -86,6 +86,8 @@ vom 27.02.2009 (Stand 01.01.2016)
 ###### § 11 Facherweiterung
 
 <sup>1</sup> Inhaberinnen und Inhaber eines schweizerisch anerkannten Lehrdiploms für Maturitätsschulen können dieses um ein zusätzliches Fach erweitern, indem sie die entsprechenden Studienleistungen gemäss Studienplan des Studiengangs Sekundarstufe II absolvieren.
+
+<sup>2</sup> Der Erwerb eines Lehrdiploms in einem zusätzlichen Fach setzt zudem eine fachwissenschaftliche Ausbildung im Umfang von mindestens 90 ECTS-Credits voraus. \*
 
 ###### § 12 Anrechnung bestehender Lehrdiplome
 
@@ -160,7 +162,7 @@ vom 27.02.2009 (Stand 01.01.2016)
 
 ###### § 18 Leistungsbeurteilung
 
-<sup>1</sup> Der zuständige Dozent oder die zuständige Dozentin beurteilt die Leistung entweder anhand der Bewertungsskala des Europäischen Systems zur Anrechnung von Studienleistungen (ECTS) oder mit den Prädikaten „erfüllt“ und „nicht erfüllt“.
+<sup>1</sup> Der zuständige Dozent oder die zuständige Dozentin beurteilt die Leistung entweder anhand der Bewertungsskala des Europäischen Systems zur Anrechnung von Studienleistungen (ECTS) oder mit den Prädikaten «erfüllt» und «nicht erfüllt».
 
 <sup>2</sup> Der Prorektor oder die Prorektorin Lehre bestimmt, wann die Skala und wann die Beurteilung durch Prädikate zur Anwendung gelangt.
 
@@ -206,22 +208,21 @@ vom 27.02.2009 (Stand 01.01.2016)
 
 ###### § 24 Diplom
 
-<sup>1</sup> Das Lehrdiplom enthält die Daten gemäss Artikel 12 des Reglementes über die Anerkennung der Lehrdiplome für Maturitätsschulen der EDK sowie:
+<sup>1</sup> Das Lehrdiplom enthält: \*
 
-- 1. \* die Bezeichnung „Pädagogische Hochschule Thurgau in Zusammenarbeit mit der Universität Konstanz“;
-- 2. bei Absolvieren des entsprechenden Moduls den Vermerk „Zusatzqualifikation in Berufspädagogik“;
-- 3. einen Vermerk über die schweizerische Anerkennung;
-- 4. die Unterschrift der Rektorin oder des Rektors der Universität Konstanz, wenn Studienteile an der Universität Konstanz absolviert wurden.
+- 1. \* die Bezeichnung «Pädagogische Hochschule Thurgau»;
+- 2. \* Angaben zur Person der oder des Diplomierten;
+- 3. \* den Vermerk «Lehrdiplom für Maturitätsschulen»;
+- 4. \* die Fächer, für welche die Befähigung gilt;
+- 5. \* einen Vermerk über die schweizerische Anerkennung;
+- 6. \* die Unterschrift der zuständigen Stellen sowie
+- 7. \* den Ort und das Datum.
 
-# 5. Schlussbestimmungen
+<sup>2</sup> Lehrbefähigungen für zusätzliche Fächer werden mit einem Erweiterungsdiplom bescheinigt. Auf dem Erweiterungsdiplom wird vermerkt: «Dieses Diplom ergänzt das von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannte Lehrdiplom für Maturitätsschulen vom (Datum des Lehrdiploms)». \*
 
-###### § 25 Änderung bisherigen Rechtes
+# 5. … \*
 
-<sup>1</sup> Das Reglement ersetzt das Reglement über den Studiengang Lehrdiplom Sekundarstufe II der Pädagogischen Hochschule Thurgau vom 10. September 2007.
-
-###### § 26 Inkrafttreten
-
-<sup>1</sup> Das Reglement tritt nach der Genehmigung durch den Regierungsrat mit der Publikation im Amtsblatt in Kraft[^1].
+###### § 25–26 \* …
 
 ABl. 23/2009
 
@@ -234,15 +235,34 @@ ABl. 23/2009
 | § 3 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
 | § 3 Abs. 2 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
 | § 3 Abs. 3 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 3 Abs. 3 | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
 | § 3 Abs. 4 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 3 Abs. 4 | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
+| § 4 Abs. 2 | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
 | § 5 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 5 Abs. 1 | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
+| § 5 Abs. 2 | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
 | § 7 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 9 | 03.09.2018 | 16.09.2019 | aufgehoben | 43/2018 |
 | § 9 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 11 Abs. 2 | 03.09.2018 | 16.09.2019 | eingefügt | 43/2018 |
 | § 12 Abs. 4 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
 | § 15 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
 | § 16 Abs. 3 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
 | § 17 Abs. 1, 7. | 22.10.2010 | 13.11.2010 | eingefügt | 45/2010 |
 | § 20 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 24 Abs. 1 | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
 | § 24 Abs. 1, 1. | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 24 Abs. 1, 1. | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
+| § 24 Abs. 1, 2. | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
+| § 24 Abs. 1, 3. | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
+| § 24 Abs. 1, 4. | 03.09.2018 | 16.09.2019 | geändert | 43/2018 |
+| § 24 Abs. 1, 5. | 03.09.2018 | 16.09.2019 | eingefügt | 43/2018 |
+| § 24 Abs. 1, 6. | 03.09.2018 | 16.09.2019 | eingefügt | 43/2018 |
+| § 24 Abs. 1, 7. | 03.09.2018 | 16.09.2019 | eingefügt | 43/2018 |
+| § 24 Abs. 2 | 03.09.2018 | 16.09.2019 | eingefügt | 43/2018 |
+| Titel 5. | 03.09.2018 | 16.09.2019 | aufgehoben | 43/2018 |
+| § 25 | 03.09.2018 | 16.09.2019 | aufgehoben | 43/2018 |
+| § 26 | 03.09.2018 | 16.09.2019 | aufgehoben | 43/2018 |
 
-[^1]: Vom Regierungsrat genehmigt am 2. Juni 2009.
+[^1]: RB 414.2
