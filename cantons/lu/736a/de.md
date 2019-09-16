@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2019-07-02"
-source: "https://www.lexfind.ch/tolv/62785/de"
+version: "2019-09-17"
+source: "https://www.lexfind.ch/tolv/62787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 2. Juli 2019)
+vom 4. Juli 2017 (Stand 17. September 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -82,14 +82,17 @@ Inkrafttreten
 Schüpfheim *
 Alberswil *
 Wolhusen *
+Willisau *
 
 4. März 2018
 9. März 2018
 10. Februar 2019
+11. März 2019
 
 3. Juli 2018
 19. März 2019
 2. Juli 2019
+17. September 2019
 
 Nr. 736a
 
@@ -116,6 +119,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Alberswil"
 Ziff. 1 Abs. 1, Tabelle,
 "Wolhusen"
+Ziff. 1 Abs. 1, Tabelle,
+"Willisau"
 
 21.11.2017
 
@@ -150,6 +155,14 @@ G 2019-010
 eingefügt
 
 G 2019-028
+
+17.09.2019
+
+17.09.2019
+
+eingefügt
+
+G 2019-040
 
 4
 
@@ -194,6 +207,14 @@ G 2019-010
 
 02.07.2019
 
+eingefügt
+
+G 2019-028
+
+17.09.2019
+
+17.09.2019
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -202,6 +223,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Alberswil"
 Ziff. 1 Abs. 1, Tabelle,
 "Wolhusen"
+Ziff. 1 Abs. 1, Tabelle,
+"Willisau"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -209,4 +232,4 @@ G 2017-103
 
 eingefügt
 
-G 2019-028
+G 2019-040
