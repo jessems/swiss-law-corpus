@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/2100/show_as_json"
+version: "2019-09-18"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/2795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 01.06.2016)
+vom 24.10.1979 (Stand 18.09.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -41,7 +41,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Der Kantonsrat übt seine Befugnisse aus durch:
 
-- a) Wahlen;
+- a)\* Wahlen und Genehmigungen von Wahlen;
 - b) Verfassungsrevisionen;
 - c) Gesetze;
 - d) …
@@ -91,6 +91,7 @@ als Reglement:[^7]
 - c<sup>bis</sup>)\* wählt auf Antrag des Staatssekretärs die Leiterin oder den Leiter der Parlamentsdienste und legt vorgängig das entsprechende Wahlverfahren fest;
 - c<sup>ter</sup>) bezeichnet bei vom Kantonsrat eingereichten Standesinitiativen die Vertretung für die Anhörung durch die zuständige Kommission der eidgenössischen Räte;[^8]
 - c<sup>quater</sup>\* genehmigt die Wahl der Leiterin oder des Leiters der kantonalen Fachstelle für Datenschutz bzw. die Auflösung des Dienstverhältnisses;
+- c<sup>quinquies</sup>)\* genehmigt die Wahl der Leiterin oder des Leiters der Finanzkontrolle bzw. die Auflösung des Dienstverhältnisses;
 - d) legt das Reglement aus und überwacht dessen Anwendung;
 - e) unterbreitet dem Kantonsrat auf Mitte der vierjährigen Amtsdauer einen Bericht über die Tätigkeit des Parlamentes und schlägt gegebenenfalls Verbesserungen von Organisation und Verfahren vor;
 - f) bereitet Reglementsänderungen und Beschlüsse vor, welche die Geschäftsordnung des Kantonsrates betreffen;
@@ -102,6 +103,8 @@ als Reglement:[^7]
 <sup>3</sup> Das Präsidium erlässt unter Zuzug des Präsidenten der vorberatenden Kommission die erläuternden Berichte für Volksabstimmungen, soweit der Kantonsrat im Einzelfall nichts anderes beschliesst.
 
 <sup>4</sup> Das Präsidium beantragt dem Kantonsrat Grösse und Zusammensetzung der Vertretungen in interkantonalen und internationalen parlamentarischen Gremien.\*
+
+<sup>5</sup> Das Präsidium pflegt den Austausch mit dem Jugendparlament. Es behandelt dessen Forderungen, soweit sie sich an den Kantonsrat richten.\*
 
 ###### Art. 8\* Präsident
 
@@ -151,59 +154,77 @@ als Reglement:[^7]
 
 ###### Art. 14\* Rechtspflegekommission a) allgemein
 
-<sup>1</sup> Die Rechtspflegekommission berät folgende Angelegenheiten vor:
+<sup>1</sup> Die Rechtspflegekommission prüft aufgrund von Berichten und durch eigene Kontrollen die Amtsführung der Strafuntersuchungs- und Vollzugsbehörden, des Konkursamtes sowie der Gerichte und der ihnen nachgeordneten Behörden.\*
 
 - a) …
-- a<sup>bis</sup>) Gültigkeit der Wahl des Kantonsrates und allfällige Kassationsbeschwerden;
-- a<sup>ter</sup>) Vorschläge der Fraktionen für die Wahl der Richter;
-- b) Petitionen;
+- a<sup>bis</sup>)\* …
+- a<sup>ter</sup>)\* …
+- b)\* …
 - b<sup>bis</sup>) …
-- c) Begnadigungsgesuche;
-- d)\* Administrativuntersuchungen, Disziplinarfälle sowie Straf- und Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
-- e) Aufsicht über die Strafuntersuchungs- und Vollzugsbehörden und das Konkursamt sowie über die Gerichte und die ihnen unterstellten Behörden, Beamten und Angestellten.
+- c)\* …
+- d)\* …
+- e)\* …
 
-<sup>2</sup> Der Kantonsrat kann ausnahmsweise eine besondere Kommission bestellen.
+<sup>1<sup>bis</sup></sup> Sie berät insbesondere vor:\*
+
+- a) die Gültigkeit der Wahl der Mitglieder des Kantonsrates;
+- b) die Geschäftsberichte der kantonalen Gerichte;
+- c) die Wahlvorschläge der Fraktionen für die kantonalen Gerichte;
+- d) Berichte und Anträge aus Administrativuntersuchungen, Disziplinarfällen sowie Straf- und Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
+- e) an den Kantonsrat gerichtete Petitionen.
+
+<sup>1<sup>ter</sup></sup> Sie behandelt an den Kantonsrat gerichtete Eingaben, soweit sie diese nicht einer anderen ständigen Kommission überweist.\*
+
+<sup>2</sup> …\*
 
 ###### Art. 14<sup>bis</sup>\* b) Prüfung von Wahlen
 
-<sup>1</sup> Sind schwierige oder umfangreiche Abklärungen über die Gültigkeit der Wahl des Kantonsrates und allfällige Kassationsbeschwerden zu treffen, tritt die Rechtspflegekommission auf Einladung des Präsidiums vor ihrer Wahl aufgrund der Fraktionsvorschläge zur provisorischen Behandlung zusammen.
+<sup>1</sup> Sind schwierige oder umfangreiche Abklärungen über die Gültigkeit der Wahl des Kantonsrates zu treffen, tritt die Rechtspflegekommission auf Einladung des Präsidiums vor ihrer Wahl aufgrund der Fraktionsvorschläge zur provisorischen Behandlung zusammen.\*
 
-<sup>2</sup> Bei Ersatzwahlen während der Amtsdauer tritt sie nur zusammen, wenn ihr Präsident es anordnet oder wenn es vom Präsidium oder aus der Mitte des Rates verlangt wird. Im Übrigen prüft der Kommissionspräsident, ob die Ersatzwahl rechtmässig ist.
+<sup>2</sup> Bei Ersatzwahlen während der Amtsdauer tritt sie nur zusammen, wenn ihr Präsident es anordnet oder wenn es vom Präsidium oder aus der Mitte des Rates verlangt wird. Im Übrigen prüft der Kommissionspräsident, ob die Wahl gültig ist.\*
 
 ###### Art. 14<sup>ter</sup>\* …
 
 ###### Art. 15\* Staatswirtschaftliche Kommission
 
-<sup>1</sup> Die Staatswirtschaftliche Kommission prüft aufgrund der Berichte und durch eigene Kontrollen:
+<sup>1</sup> Die Staatswirtschaftliche Kommission prüft aufgrund von Berichten und durch eigene Kontrollen:\*
 
-- a) die Amtsführung der Regierung, der ihr unterstellten Verwaltung und der selbständigen öffentlich-rechtlichen Anstalten;
-- a<sup>bis</sup>)\* die Umsetzung von zwischenstaatlichen Vereinbarungen;
-- b) die Planung der Staatstätigkeit;
-- b<sup>bis</sup>) das Ergebnis des Regierungscontrollings;
-- c) die Erfüllung der vom Kantonsrat der Regierung erteilten Aufträge.
+- a)\* die Amtsführung der Regierung, der ihr nachgeordneten Behörden und Dienststellen, der kantonalen Fachstelle für Datenschutz sowie der selbständigen öffentlich-rechtlichen Anstalten;
+- a<sup>bis</sup>)\* die Umsetzung der Strategie der Aussenbeziehungen und der zwischenstaatlichen Vereinbarungen;
+- b)\* die Planung und Steuerung der Staatstätigkeit und das Ergebnis des Regierungscontrollings;
+- b<sup>bis</sup>)\* …
+- c)\* die Bearbeitung der gutgeheissenen parlamentarischen Vorstösse und die Erfüllung der vom Kantonsrat der Regierung erteilten Aufträge.
 
-<sup>2</sup> Sie kann dem Kantonsrat beantragen, erteilte Aufträge als vordringlich zu erklären und für ihre Erledigung eine Frist anzusetzen.
+<sup>2</sup> …\*
 
-<sup>3</sup> Sie berät Berichte und Anträge der Regierung über Fristverlängerungen zur Behandlung von Initiativbegehren vor.
+<sup>3</sup> Sie berät insbesondere vor:\*
 
-<sup>4</sup> Vorbehalten bleiben die Befugnisse:
+- a)\* den Geschäftsbericht der Regierung;
+- b)\* die Jahres- und Geschäftsberichte der selbständigen öffentlich-rechtlichen Anstalten;
+- c)\* den Tätigkeitsbericht der kantonalen Fachstelle für Datenschutz;
+- d)\* die Strategie der Aussenbeziehungen;
+- e)\* Berichte und Anträge der Regierung über Fristverlängerungen zur Behandlung von Initiativbegehren.
 
-- 1.\* der Rechtspflege- und der Finanzkommission;
-- 2. einer ausnahmsweise bestellten besonderen Kommission.
+<sup>4</sup> …\*
 
 ###### Art. 16\* Finanzkommission
 
-<sup>1</sup> Die Finanzkommission berät vor:
+<sup>1</sup> Die Finanzkommission prüft aufgrund von Berichten und durch eigene Kontrollen den Finanzhaushalt. Sie kann zum Umgang mit den Finanzen der selbständigen öffentlich-rechtlichen Anstalten Stellung nehmen.\*
 
-- a) Aufgaben- und Finanzplan;
-- b)\* Budget;
-- c) Staatsrechnung.
+- a)\* …
+- b)\* …
+- c)\* …
 
-<sup>2</sup> Sie prüft durch eigene Kontrollen den gesamten Finanzhaushalt des Staates. Sie kann auch zum Finanzgebaren der selbständigen öffentlich-rechtlichen Anstalten Stellung nehmen.
+<sup>2</sup> …\*
 
-<sup>3</sup> Sie berät andere Finanzgeschäfte vor, soweit nicht der Kantonsrat eine besondere Kommission einsetzt.\*
+<sup>3</sup> Sie berät insbesondere vor:\*
 
-<sup>4</sup> Besoldungsvorlagen werden in der Regel der Finanzkommission zugewiesen. Sie kann hierfür erweitert werden.
+- a)\* den Aufgaben- und Finanzplan;
+- b)\* das Budget;
+- c)\* die Rechnung;
+- d)\* Besoldungsvorlagen.
+
+<sup>4</sup> …\*
 
 ###### Art. 16<sup>bis</sup>\* …
 
@@ -255,11 +276,15 @@ als Reglement:[^7]
 
 ### (1.3.2.) b) nichtständige Kommissionen
 
-###### Art. 21\* Bestellung
+###### Art. 21\* Vorberatende Kommissionen\*
 
-<sup>1</sup> Der Kantonsrat bestellt besondere Kommissionen für Vorlagen, die nicht durch Reglement oder Beschluss einer ständigen Kommission zugewiesen werden. Er bestimmt die Mitgliederzahl und die Fraktion, die den Präsidenten stellt. Ausnahmsweise wählt er die Mitglieder und den Präsidenten.
+<sup>1</sup> Der Kantonsrat bestellt vorberatende Kommissionen für Vorlagen, die nicht durch Reglement oder Beschluss einer ständigen Kommission zugewiesen werden. Er bestimmt die Mitgliederzahl und die Fraktion, die den Präsidenten stellt. Ausnahmsweise wählt er die Mitglieder und den Präsidenten.\*
 
-<sup>2</sup> Ist die Behandlung einer Vorlage dringlich, so beschliesst das Präsidium über die Kommissionsbestellung.
+<sup>2</sup> Ist die Behandlung einer Vorlage dringlich, beschliesst das Präsidium über die Kommissionsbestellung.\*
+
+###### Art. 21<sup>bis</sup>\* Besondere Kommissionen
+
+<sup>1</sup> Der Kantonsrat kann ausnahmsweise besondere Kommissionen für Vorlagen und Angelegenheiten bestellen, die durch Reglement einer ständigen Kommission zugewiesen werden. Er bestimmt die Mitgliederzahl und die Fraktion, die den Präsidenten stellt. Ausnahmsweise wählt er die Mitglieder und den Präsidenten.
 
 ### (1.3.3.) c) gemeinsame Bestimmungen
 
@@ -277,9 +302,9 @@ als Reglement:[^7]
 - d) sachverständige Dritte befragen und Gutachten einholen;
 - e) Interessenvertreter anhören.
 
-<sup>2</sup> Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,[^10] so kann die Kommission Auskunftspersonen einvernehmen.
+<sup>2</sup> Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,[^10] kann die Kommission Auskunftspersonen einvernehmen.\*
 
-<sup>3</sup> Ergeben sich aus Vorladungen und Gutachten erhebliche Kosten, so ist die Zustimmung des Präsidiums einzuholen.
+<sup>3</sup> Ergeben sich in derselben Sache aus Vorladungen Kosten von mehr als Fr. 3000.– und aus Gutachten Kosten von mehr als Fr. 4500.–, ist die Zustimmung des Präsidiums einzuholen.\*
 
 <sup>4</sup> Die Kommission ist an die Grundsätze der Gewaltentrennung gebunden.
 
@@ -405,9 +430,9 @@ als Reglement:[^7]
 
 ###### Art. 36\* Verantwortlichkeit
 
-<sup>1</sup> Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich.[^11]
+<sup>1</sup> Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich. Die Immunität der Mitglieder richtet sich nach der Kantonsverfassung.[^11]\*
 
-<sup>2</sup> Der Präsident des Kantonsrates mahnt mündlich oder schriftlich Mitglieder zur Ordnung, die:
+<sup>2</sup> Der Präsident mahnt mündlich oder schriftlich Mitglieder zur Ordnung, die:\*
 
 - a) Vorschriften des Reglementes missachten;
 - b) durch ihre Äusserungen oder ihr Verhalten die Würde des Rates, einzelner Mitglieder, anderer Behörden oder von Mitbürgern verletzen;
@@ -443,11 +468,11 @@ als Reglement:[^7]
 
 ###### Art. 41\* …
 
-###### Art. 42\* Beamte und Angestellte
+###### Art. 42\* Mitarbeitende der Staatsverwaltung\*
 
-<sup>1</sup> Der Kantonsrat fordert die notwendigen Dienste und Auskünfte von Beamten und Angestellten durch Vermittlung des zuständigen Departementes an.
+<sup>1</sup> Der Kantonsrat fordert die notwendigen Dienste und Auskünfte von Mitarbeitenden der Staatsverwaltung durch Vermittlung des zuständigen Departementes an.\*
 
-<sup>2</sup> Die ständigen Kommissionen können sich bei ihrer Kontrolltätigkeit unmittelbar an Beamte und Angestellte wenden, teilen es aber dem zuständigen Departement mit.
+<sup>2</sup> Die ständigen Kommissionen können sich bei ihrer Kontrolltätigkeit unmittelbar an Mitarbeitende der Staatsverwaltung wenden, teilen es aber dem zuständigen Departement mit.\*
 
 ## (1.7.) 7. Parlamentsdienste
 
@@ -534,32 +559,32 @@ als Reglement:[^7]
 
 ###### Art. 50 Ansetzung
 
-<sup>1</sup> Der Kommissionspräsident setzt nach Anhören des zuständigen Departementes Ort und Zeit der Kommissionssitzung fest.
+<sup>1</sup> Der Kommissionspräsident setzt nach Anhören des zuständigen Departementes Ort und Zeit der Kommissionssitzung fest. Bei der Festsetzung des Orts ist darauf zu achten, dass für die Raummiete und -nutzung in der Regel keine Kosten entstehen.\*
 
 <sup>2</sup> Über weitere Kommissionssitzungen entscheidet die Kommission.\*
 
-###### Art. 51\* Sekretär
+###### Art. 51\* Geschäftsführerin oder Geschäftsführer\*
 
-<sup>1</sup> Ein Mitarbeiter des parlamentarischen Kommissionsdienstes ist Sekretär der ständigen Kommission, ausgenommen die Finanzkommission.\*
+<sup>1</sup> Eine Mitarbeiterin oder ein Mitarbeiter des parlamentarischen Kommissionsdienstes ist Geschäftsführerin oder Geschäftsführer der ständigen Kommission, ausgenommen die Finanzkommission.\*
 
-<sup>2</sup> Der Kommissionspräsident bezeichnet als Sekretär einer nichtständigen Kommission:\*
+<sup>2</sup> Der Kommissionspräsident bezeichnet als Geschäftsführerin oder Geschäftsführer einer nichtständigen Kommission:\*
 
-- a)\* im Einvernehmen mit der Leiterin oder dem Leiter der Parlamentsdienste einen Mitarbeiter des parlamentarischen Kommissionsdienstes oder
-- b)\* im Einvernehmen mit der Vorsteherin oder dem Vorsteher einen Mitarbeiter des zuständigen Departementes.
+- a)\* im Einvernehmen mit der Leiterin oder dem Leiter der Parlamentsdienste eine Mitarbeiterin oder einen Mitarbeiter des parlamentarischen Kommissionsdienstes oder
+- b)\* im Einvernehmen mit der Vorsteherin oder dem Vorsteher eine Mitarbeiterin oder einen Mitarbeiter des zuständigen Departementes.
 
-<sup>3</sup> Der Sekretär führt unter Aufsicht des Kommissionspräsidenten das Protokoll, steht ihm für weitere Dienstleistungen zur Verfügung und übermittelt den Parlamentsdiensten die erforderlichen Angaben und Mitteilungen.\*
+<sup>3</sup> Die Geschäftsführerin oder der Geschäftsführer führt unter Aufsicht des Kommissionspräsidenten das Protokoll, steht ihm für weitere Dienstleistungen zur Verfügung und übermittelt den Parlamentsdiensten die erforderlichen Angaben und Mitteilungen.\*
 
 ###### Art. 52 Weitere Teilnehmer a) Beizug
 
 <sup>1</sup> Der Kommissionspräsident bezeichnet nach Anhören des zuständigen Departementes die Mitarbeiter der Staatsverwaltung, die zur Kommissionssitzung beigezogen werden.\*
 
-<sup>2</sup> Die Kommission beschliesst über die Einladung von Sachverständigen und Interessenvertretern. Entstehen erhebliche Kosten, so holt der Kommissionspräsident über die Leiterin oder den Leiter der Parlamentsdienste die Zustimmung des Präsidiums ein.\*
+<sup>2</sup> Die Kommission beschliesst über die Einladung von Sachverständigen und Interessenvertretern.\*
 
 ###### Art. 53 b) Mitwirkung
 
 <sup>1</sup> Sachbearbeiter haben beratende Stimme. Sie können den Kommissionsberatungen folgen, soweit sie die Vorlage bearbeitet haben.
 
-<sup>2</sup> Im Übrigen beschränkt sich der Beizug von Mitarbeitern der Staatsverwaltung, von Sachverständigen und von Interessenvertretern auf die Befragung.\*
+<sup>2</sup> Im Übrigen beschränkt sich der Beizug von Mitarbeitern der Staatsverwaltung, von Sachverständigen und von Interessenvertretern auf die Befragung. In der Regel verlassen sie die Kommissionssitzung nach der Befragung.\*
 
 ###### Art. 54\* …
 
@@ -567,15 +592,15 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Kommissionsmitglieder nehmen an den Kommissionssitzungen teil.\*
 
-<sup>2</sup> Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, so entschuldigt es sich rechtzeitig beim Präsidenten.\*
+<sup>2</sup> Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, entschuldigt es sich rechtzeitig beim Kommissionspräsidenten.\*
 
-<sup>3</sup> Kann ein Kommissionsmitglied im Wesentlichen nicht an den Verhandlungen teilnehmen, so reicht es dem Fraktionspräsidenten seinen Rücktritt ein. Dieser macht dem Präsidenten einen Vorschlag für die Ersatzwahl.\*
+<sup>3</sup> Kann ein Kommissionsmitglied im Wesentlichen nicht an den Verhandlungen teilnehmen, reicht es dem Fraktionspräsidenten seinen Rücktritt ein. Dieser macht dem Präsidenten einen Vorschlag für die Ersatzwahl.\*
 
 <sup>4</sup> Das Präsidium kann in besonderen Fällen die Stellvertretung oder den zeitlich begrenzten Ersatz von Mitgliedern nicht ständiger Kommissionen vorsehen.\*
 
 ###### Art. 55<sup>bis</sup>\* Anwesenheit
 
-<sup>1</sup> Der Sekretär führt die Anwesenheitskontrolle der vorberatenden Kommission.
+<sup>1</sup> Die Geschäftsführerin oder der Geschäftsführer führt die Anwesenheitskontrolle der vorberatenden Kommission.\*
 
 <sup>2</sup> Zu Beginn jeder Sitzung haben sich die Mitglieder in eine Liste einzutragen. Der Kommissionspräsident kann bei längeren Sitzungen die Anwesenheit der Mitglieder ein zweites Mal feststellen lassen.
 
@@ -587,7 +612,7 @@ als Reglement:[^7]
 
 ###### Art. 57 Zirkulationsbeschluss
 
-<sup>1</sup> Die Kommission kann auf Antrag des Präsidenten einen Zirkulationsbeschluss fassen, wenn:
+<sup>1</sup> Die Kommission kann auf Antrag des Kommissionspräsidenten einen Zirkulationsbeschluss fassen, wenn:\*
 
 - a) eine Sitzung nicht mehr rechtzeitig durchgeführt werden kann;
 - b) nebensächliche Punkte zu bereinigen sind.
@@ -623,7 +648,7 @@ als Reglement:[^7]
 
 ###### Art. 61\* Anträge
 
-<sup>1</sup> Der Sekretär übermittelt die Kommissionsanträge unmittelbar nach Abschluss der Beratungen der Leiterin oder dem Leiter der Parlamentsdienste zur Weiterleitung an den Kantonsrat und dem Staatssekretär zur Weiterleitung an die Regierung.\*
+<sup>1</sup> Die Geschäftsführerin oder der Geschäftsführer übermittelt die Kommissionsanträge unmittelbar nach Abschluss der Beratungen der Leiterin oder dem Leiter der Parlamentsdienste zur Weiterleitung an den Kantonsrat und dem Staatssekretär zur Weiterleitung an die Regierung.\*
 
 <sup>2</sup> Wesentlichen Anträgen lässt die Kommission eine kurze Erläuterung und Begründung zuhanden des Kantonsrates und der Medien beigeben.
 
@@ -673,23 +698,23 @@ als Reglement:[^7]
 
 ###### Art. 66<sup>bis</sup>\* Ausfertigung
 
-<sup>1</sup> Der Sekretär legt den Protokollentwurf dem Kommissionspräsidenten innert Wochenfrist zur Genehmigung und Unterzeichnung vor.
+<sup>1</sup> Die Geschäftsführerin oder der Geschäftsführer legt den Protokollentwurf dem Kommissionspräsidenten innert Wochenfrist zur Genehmigung vor.\*
 
-<sup>2</sup> Er lässt das genehmigte und unterzeichnete Protokoll verzugslos zustellen.
+<sup>2</sup> Die Geschäftsführerin oder der Geschäftsführer lässt das genehmigte Protokoll verzugslos zustellen.\*
 
-###### Art. 67\* Einsichtgabe
+###### Art. 67\* Zustellung und Einsichtnahme\*
 
 <sup>1</sup> Die Kommissionsprotokolle sind unter Vorbehalt von Abs. 3 und 4 vertraulich. Sie werden zugestellt:
 
-- a) den Mitgliedern der vorberatenden Kommission;
-- b) dem zuständigen Departement;
-- c) den Fraktionspräsidenten;
+- a)\* den Mitgliedern der Kommission;
+- b)\* dem für die Vorlage zuständigen Departement;
+- c)\* den Fraktionspräsidentinnen und Fraktionspräsidenten;
 - d) der Staatskanzlei zuhanden der Gesetzesmaterialien und der Kantonsratsakten.
 
-<sup>2</sup> Die Protokolle der ständigen Kommissionen werden zugestellt:\*
+<sup>2</sup> Die Protokolle der ständigen Kommissionen werden ausserdem den Präsidentinnen und Präsidenten sowie den Geschäftsführerinnen und Geschäftsführern der anderen ständigen Kommissionen zugestellt.\*
 
-- a)\* den Präsidenten der anderen ständigen Kommissionen;
-- b)\* den Fraktionspräsidenten.
+- a)\* …
+- b)\* …
 
 <sup>3</sup> Die Leiterin oder der Leiter der Parlamentsdienste kann nach Abschluss der Beratungen des Kantonsrates Dritten Einsicht in Kommissionsprotokolle gewähren, soweit ein Interesse im Rahmen der parlamentarischen Arbeit, der Rechtsanwendung oder der Wissenschaft glaubhaft gemacht wird. Bei Anständen entscheidet das Präsidium.\*
 
@@ -757,7 +782,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Zu Beginn jeder Sitzung haben sich die Mitglieder in eine Liste einzutragen. Die Stimmenzähler können bei längeren Sitzungen die Anwesenheit der Mitglieder ein zweites Mal feststellen.
 
-<sup>2</sup> Wer sich innert einer Stunde nicht einträgt, gilt als abwesend.
+<sup>2</sup> Wer sich innert zwei Stunden nicht einträgt, gilt als abwesend.\*
 
 <sup>3</sup> Die Abwesenden werden im Protokoll als entschuldigt oder unentschuldigt aufgeführt.
 
@@ -824,13 +849,13 @@ als Reglement:[^7]
 <sup>2</sup> Sie müssen spätestens:
 
 - a) 14 Tage vor Sessionsbeginn in elektronischer Form zur Verfügung stehen;
-- b) 11 Tage vor Sessionsbeginn in gedruckter Form im Besitz der Ratsmitglieder sein.
+- b)\* 11 Tage vor Sessionsbeginn in gedruckter Form im Besitz der Ratsmitglieder sein, soweit sie nicht auf die Zustellung in gedruckter Form verzichten.
 
 ###### Art. 84\* Anträge a) Anträge in der Sache\*
 
 <sup>1</sup> Anträge vorberatender Kommissionen und der Regierung, die nicht mit den Beratungsunterlagen zur Verfügung gestellt oder zugestellt werden können, werden so rasch als möglich in elektronischer Form zur Verfügung gestellt und in gedruckter Form vor Sessionsbeginn zugestellt oder verteilt.\*
 
-<sup>2</sup> Anträge von Ratsmitgliedern werden während der Session ausgeteilt, wenn sie rechtzeitig den Parlamentsdiensten übermittelt werden. Andernfalls sind sie dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Den Parlamentsdiensten und dem Ratspräsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung des Antragstellers bei der Beratung.\*
+<sup>2</sup> Anträge von Ratsmitgliedern werden während der Session ausgeteilt, wenn sie rechtzeitig den Parlamentsdiensten übermittelt werden. Andernfalls sind sie dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Den Parlamentsdiensten oder dem Präsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung des Antragstellers bei der Beratung.\*
 
 ###### Art. 85 b) Ordnungsanträge\*
 
@@ -884,9 +909,9 @@ als Reglement:[^7]
 
 ###### Art. 91\* Einbringen
 
-<sup>1</sup> Vorlagen werden aufgrund von Verfassungs- und Gesetzesvorschriften, in Erfüllung besonderer Aufträge des Kantonsrates oder aus eigenem Antrieb von der Regierung eingebracht.[^14]
+<sup>1</sup> Vorlagen werden aufgrund von Verfassungs- und Gesetzesvorschriften, in Erfüllung besonderer Aufträge des Kantonsrates oder aus eigenem Entschluss von der Regierung eingebracht.\*
 
-<sup>2</sup> Das Präsidium und die ständigen Kommissionen können selbständig Vorlagen einbringen. Der Regierung bleibt das Recht gewahrt, dazu in einem Bericht Stellung zu nehmen.
+<sup>2</sup> Das Präsidium und die ständigen Kommissionen können im Rahmen ihres Auftrags selbständig Vorlagen einbringen. Der Regierung bleibt das Recht gewahrt, dazu in einem Bericht Stellung zu nehmen.\*
 
 ###### Art. 92 Vorberatende Kommission
 
@@ -912,7 +937,7 @@ als Reglement:[^7]
 
 ###### Art. 95 Aufträge
 
-<sup>1</sup> Bei der Beratung einer Vorlage können der vorberatenden Kommission, der Regierung oder dem Präsidium Aufträge erteilt werden.\*
+<sup>1</sup> Bei der Beratung einer Vorlage können der vorberatenden Kommission, der Regierung oder dem Präsidium Aufträge erteilt werden. Die Aufträge des Kantonsrates sind innerhalb von drei Jahren zu erfüllen. Die Regierung erstattet dem Kantonsrat jährlich Bericht über den Stand der Erfüllung der ihr erteilten Aufträge. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist für die Bearbeitung stellen.\*
 
 ###### Art. 96 Rückkommensanträge
 
@@ -922,7 +947,7 @@ als Reglement:[^7]
 
 ###### Art. 97 Erledigung
 
-<sup>1</sup> Eine Vorlage kann nur durch Beratung und Verabschiedung, durch Nichteintreten oder durch Ablehnung vom Geschäftsverzeichnis abgesetzt werden.
+<sup>1</sup> Der Kantonsrat kann eine Vorlage nur durch Beratung und Verabschiedung, durch Nichteintreten oder durch Ablehnung erledigen. Das Präsidium kann eine Vorlage aus dem Geschäftsverzeichnis entfernen, wenn sie gegenstandslos geworden ist.\*
 
 ###### Art. 98\* Zweimalige Beratung a) Voraussetzungen
 
@@ -958,7 +983,7 @@ als Reglement:[^7]
 
 ###### Art. 102 e) Schlussabstimmung
 
-<sup>1</sup> Die Schlussabstimmung findet in der Regel am letzten Sessionstag statt.
+<sup>1</sup> Die Schlussabstimmung findet in der Regel am Schluss des letzten Sessionstags statt.\*
 
 <sup>2</sup> Vor der Schlussabstimmung eröffnet der Präsident die Diskussion über die Anträge der Redaktionskommission sowie die allgemeine Diskussion, in welcher das Beratungsergebnis gewürdigt und zur Schlussabstimmung Stellung genommen werden kann.
 
@@ -995,6 +1020,8 @@ als Reglement:[^7]
 <sup>1</sup> Mitglieder und Fraktionen können Motionen, Postulate, Interpellationen und Einfache Anfragen einreichen. Kommissionen können Motionen und Postulate einreichen.
 
 <sup>2</sup> Motionen, Postulate und Interpellationen können während, Einfache Anfragen auch ausserhalb der Session eingereicht werden. Motionen und Postulate einer Kommission können mit den Anträgen zu einer Vorlage auch ausserhalb der Session eingereicht werden.
+
+<sup>2<sup>bis</sup></sup> Mehr als drei Erstunterzeichner von Motionen, Postulaten, Interpellationen und Einfachen Anfragen sind lediglich in jenen Fällen zulässig, in denen alle Erstunterzeichner einer anderen Fraktion angehören.\*
 
 <sup>3</sup> Der Wortlaut samt Liste der Unterzeichner wird spätestens am Ende der Session zur Verfügung gestellt.
 
@@ -1047,11 +1074,11 @@ als Reglement:[^7]
 
 ###### Art. 115\* e) Eintreten
 
-<sup>1</sup> Der Präsident stellt fest, ob Eintreten auf die Motion oder das Postulat bekämpft wird.
+<sup>1</sup> Der Präsident stellt fest, ob Eintreten auf die Motion oder das Postulat bestritten wird.\*
 
-<sup>2</sup> Wird Eintreten nicht bekämpft, stellt der Präsident Eintreten des Rates auf die Motion oder das Postulat fest.
+<sup>2</sup> Wird Eintreten nicht bestritten, stellt der Präsident Eintreten des Rates auf die Motion oder das Postulat fest.\*
 
-<sup>3</sup> Wird Eintreten bekämpft, wird eine Eintretensdiskussion geführt. Der Erstunterzeichner erhält für höchstens 15 Minuten das Wort zur Begründung, anschliessend, wer sich an der Diskussion beteiligen will. Will die Regierung die Motion oder das Postulat bekämpfen oder eine besondere Erklärung abgeben, erhält ihr Vertreter für höchstens 15 Minuten das Wort.
+<sup>3</sup> Wird Eintreten bestritten, wird eine Eintretensdiskussion geführt. Der Erstunterzeichner erhält für höchstens 15 Minuten das Wort zur Begründung, anschliessend, wer sich an der Diskussion beteiligen will. Will die Regierung die Motion oder das Postulat bestreiten oder eine besondere Erklärung abgeben, erhält ihr Vertreter für höchstens 15 Minuten das Wort.\*
 
 <sup>4</sup> Der Kantonsrat kann eine Motion unter Anpassung des Wortlauts in ein Postulat umwandeln. Zuerst wird über Umwandlung, dann über Eintreten abgestimmt.
 
@@ -1184,7 +1211,7 @@ als Reglement:[^7]
 
 ###### Art. 132\* Erforderliche Mehrheit
 
-<sup>1</sup> In der Abstimmung entscheidet die Mehrheit der stimmenden Mitglieder.
+<sup>1</sup> In der Abstimmung entscheidet die einfache Mehrheit der stimmenden Mitglieder.\*
 
 <sup>2</sup> Es sind jedoch erforderlich:
 
@@ -1212,7 +1239,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Das Präsidium kann Richtlinien erlassen.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.[^15]
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.[^14]
 
 ###### Art. 133<sup>ter</sup>\* Bekanntgabe des Ergebnisses a) Anzeige
 
@@ -1272,7 +1299,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Gewählt ist, wer die absolute Mehrheit der gültigen Stimmen auf sich vereinigt.
 
-<sup>2</sup> Vom dritten Wahlgang an kann für den Kandidaten, der im vorhergehenden Wahlgang die geringste Stimmenzahl erhalten hat, sowie für einen neuen Kandidaten keine gültige Stimme mehr abgegeben werden.
+<sup>2</sup> Im ersten und zweiten Wahlgang können alle wählbaren Personen gewählt werden. Vom dritten Wahlgang an kann für einen neuen Kandidaten keine gültige Stimme mehr abgegeben werden. Vom vierten Wahlgang an kann für den Kandidaten, der im vorhergehenden Wahlgang die geringste Stimmenzahl erhalten hat, keine gültige Stimme mehr abgegeben werden. Bei Stimmengleichheit zieht der Präsident das Los.\*
 
 ###### Art. 140\* Offene Wahl
 
@@ -1282,11 +1309,11 @@ als Reglement:[^7]
 
 ###### Art. 141 Geheime Wahl a) im allgemeinen
 
-<sup>1</sup> Wahlen sind geheim, soweit dieses Reglement nicht offene Stimmabgabe vorschreibt. Der Präsident stimmt mit.\*
+<sup>1</sup> Wahlen und Genehmigungen von Wahlen sind geheim, soweit dieses Reglement nicht offene Stimmabgabe vorschreibt. Der Präsident stimmt mit.\*
 
 <sup>2</sup> Die Stimmenzähler übergeben den an ihrem Platz anwesenden Mitgliedern den Stimmzettel. Der Präsident gibt die Zahl der ausgeteilten Stimmzettel unverzüglich bekannt.
 
-<sup>3</sup> Die Weibel sammeln die Stimmzettel ein und übergeben sie den Stimmenzählern. Wurden mehr Stimmzettel eingesammelt als ausgeteilt, so ist der Wahlgang nichtig.
+<sup>3</sup> Die Weibel sammeln die Stimmzettel ein und übergeben sie den Stimmenzählern. Wurden mehr Stimmzettel eingesammelt als ausgeteilt, ist der Wahlgang nichtig.\*
 
 ###### Art. 142 b) Bekanntgabe des Ergebnisses
 
@@ -1319,7 +1346,7 @@ als Reglement:[^7]
 
 ###### Art. 144\* Kurzprotokoll
 
-<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^16] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
+<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^15] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
 
 <sup>2</sup> Für Beschlüsse, die nicht in der Gesetzessammlung veröffentlicht werden, ist das Kurzprotokoll massgebend.
 
@@ -1395,7 +1422,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Entschädigungen für Sitzungen des Kantonsrates werden aufgrund der Anwesenheitskontrolle ausgerichtet.
 
-<sup>2</sup> Die Entschädigungen für Kommissionssitzungen und für besondere Aufträge werden aufgrund der vom Kommissionspräsidenten, vom Sekretär oder von den Parlamentsdiensten geprüften Listen ausgerichtet.\*
+<sup>2</sup> Die Entschädigungen für Kommissionssitzungen und für besondere Aufträge werden aufgrund der vom Kommissionspräsidenten, von der Geschäftsführerin oder vom Geschäftsführer oder von den Parlamentsdiensten geprüften Listen ausgerichtet.\*
 
 ###### Art. 153 Verpflegung und Unterkunft
 
@@ -1466,7 +1493,7 @@ als Reglement:[^7]
 
 ### (4.3.2.) b) übrige Fraktionstätigkeit
 
-###### Art. 159 Fraktionsvergütung[^17]
+###### Art. 159 Fraktionsvergütung[^16]
 
 <sup>1</sup> Die Fraktion erhält vom Staat eine jährliche Vergütung für die Vorbereitung der Ratsgeschäfte.
 
@@ -1484,7 +1511,7 @@ als Reglement:[^7]
 
 ###### Art. 162 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement des Grossen Rates vom 5. Mai 1953[^18] wird aufgehoben.
+<sup>1</sup> Das Reglement des Grossen Rates vom 5. Mai 1953[^17] wird aufgehoben.
 
 ###### Art. 163 Vollzugsbeginn
 
@@ -1505,6 +1532,7 @@ nGS 14–85
 | Gliederungstitel 1.1. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 1 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 2 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 2, Abs. 1, a) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 2, Abs. 1, f) | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 2, Abs. 1, g) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 3 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1513,10 +1541,12 @@ nGS 14–85
 | Art. 7 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 7, Abs. 1, c<sup>bis</sup>) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 7, Abs. 1, c<sup>quater</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 7, Abs. 1, c<sup>quinquies</sup>) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 7, Abs. 1, g) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 7, Abs. 1, g) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 7, Abs. 1, h) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 7, Abs. 4 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 7, Abs. 5 | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 8 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 10 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 11 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1524,15 +1554,52 @@ nGS 14–85
 | Art. 12, Abs. 1, d<sup>bis</sup>) | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 13 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 14 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 14, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1, a<sup>bis</sup>) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1, a<sup>ter</sup>) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1, b) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1, c) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 14, Abs. 1, d) | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 14, Abs. 1, d) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1, e) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1<sup>bis</sup> | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 1<sup>ter</sup> | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14, Abs. 2 | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 14<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 14<sup>bis</sup>, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14<sup>bis</sup>, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 14<sup>ter</sup> | aufgehoben | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 15 | geändert | 46–50 | 14.02.2011 | *keine Angabe* |
+| Art. 15, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 1, a) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 15, Abs. 1, a<sup>bis</sup>) | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 15, Abs. 1, a<sup>bis</sup>) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 1, b) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 1, b<sup>bis</sup>) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 1, c) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 2 | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 3, a) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 3, b) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 3, c) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 3, d) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 3, e) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 15, Abs. 4 | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 15, Abs. 4, 1. | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 16 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 16, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 16, Abs. 1, a) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 16, Abs. 1, b) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 16, Abs. 1, b) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 16, Abs. 1, c) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 16, Abs. 2 | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 16, Abs. 3 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 16, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 16, Abs. 3, a) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 16, Abs. 3, b) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 16, Abs. 3, c) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 16, Abs. 3, d) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 16, Abs. 4 | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 16<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 16<sup>bis</sup> | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 16<sup>ter</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
@@ -1548,8 +1615,14 @@ nGS 14–85
 | Art. 19<sup>ter</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 20, Abs. 4 | aufgehoben | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 21 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 21 | Artikeltitel geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 21, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 21, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 21<sup>bis</sup> | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 22 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 23, Abs. 1, b) | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 23, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 23, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 23<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Gliederungstitel 1.3<sup>bis</sup>. | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 23<sup>ter</sup> | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
@@ -1566,6 +1639,8 @@ nGS 14–85
 | Art. 35 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 35 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 36 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 36, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 36, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Gliederungstitel 1.6. | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 37 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 38 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1574,6 +1649,9 @@ nGS 14–85
 | Art. 41 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 41 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 42 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 42 | Artikeltitel geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 42, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 42, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 43 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 43, Abs. 1 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 43, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
@@ -1591,26 +1669,39 @@ nGS 14–85
 | Art. 46<sup>bis</sup>, Abs. 1, e<sup>bis</sup>) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 48 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 49 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 50, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 50, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 51 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 51 | Artikeltitel geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 51, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 51, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 51, Abs. 2, a) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 2, a) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 51, Abs. 2, b) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 2, b) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 51, Abs. 3 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 52, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 52, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 52, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 52, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 53, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 53, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 54 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 54 | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 55 | Artikeltitel geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 55 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55, Abs. 2 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 55, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 55, Abs. 3 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 55, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 55, Abs. 4 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55<sup>bis</sup> | eingefügt | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 55<sup>bis</sup>, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 57, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 58 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 59, Abs. 2 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 59, Abs. 2 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
@@ -1618,6 +1709,7 @@ nGS 14–85
 | Art. 60 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 61 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 61, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 61, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 62 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 62, Abs. 3 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 63 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
@@ -1639,10 +1731,19 @@ nGS 14–85
 | Art. 66 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 66, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 66<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 66<sup>bis</sup>, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 67 | Artikeltitel geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 67, Abs. 1, a) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 67, Abs. 1, b) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 67, Abs. 1, c) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 67, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67, Abs. 2, a) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 67, Abs. 2, a) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67, Abs. 2, b) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 67, Abs. 2, b) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67, Abs. 3 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Gliederungstitel 3. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 68 | geändert | 46–99 | 28.09.2011 | 01.06.2012 |
@@ -1653,6 +1754,7 @@ nGS 14–85
 | Art. 72 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 73 | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 75 | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
+| Art. 75, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 76 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 77 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 78, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
@@ -1663,10 +1765,12 @@ nGS 14–85
 | Art. 82, Abs. 3 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 83 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 83 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 83, Abs. 2, b) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 84 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 84 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 84, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 84, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 84, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 85 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 85, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 85, Abs. 1<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
@@ -1675,20 +1779,26 @@ nGS 14–85
 | Art. 88, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 89 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 91 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 91, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 91, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 93 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 93, Abs. 2 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 94 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 95, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 95, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 97, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 98 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 99, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 100, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 101 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 102, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 104 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 104 | Artikeltitel geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 104, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 105 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 106 | geändert | 46–50 | 14.02.2011 | *keine Angabe* |
 | Art. 107 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
+| Art. 107, Abs. 2<sup>bis</sup> | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 108 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 109, Abs. 1, a) | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 109, Abs. 1, b) | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
@@ -1702,6 +1812,9 @@ nGS 14–85
 | Art. 114 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 114, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 115 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 115, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 115, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 115, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 117 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 118 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 118, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
@@ -1729,6 +1842,7 @@ nGS 14–85
 | Gliederungstitel 3.3.1. | eingefügt | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 130, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 132 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 132, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Gliederungstitel 3.3.2. | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 133<sup>bis</sup> | eingefügt | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 133<sup>ter</sup> | eingefügt | 37–1 | 29.11.2001 | *keine Angabe* |
@@ -1743,8 +1857,11 @@ nGS 14–85
 | Art. 137 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 137, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 138 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 139, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 140 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 141, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 141, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 141, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 143<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Gliederungstitel 3.5. | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 144 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1768,6 +1885,7 @@ nGS 14–85
 | Art. 151 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 152 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 152, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 152, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 154 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 154<sup>bis</sup> | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 155 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -2061,6 +2179,97 @@ nGS 14–85
 | 26.04.2016 | 01.06.2016 | Art. 118, Abs. 1 | geändert | 2016-054 |
 | 26.04.2016 | 01.06.2016 | Art. 137, Abs. 1 | geändert | 2016-054 |
 | 26.04.2016 | 01.06.2016 | Art. 164 | eingefügt | 2016-054 |
+| 18.09.2019 | 18.09.2019 | Art. 2, Abs. 1, a) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 7, Abs. 1, c<sup>quinquies</sup>) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 7, Abs. 5 | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1, a<sup>bis</sup>) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1, a<sup>ter</sup>) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1, b) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1, c) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1, d) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1, e) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1<sup>bis</sup> | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 1<sup>ter</sup> | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14, Abs. 2 | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14<sup>bis</sup>, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 14<sup>bis</sup>, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 1, a) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 1, a<sup>bis</sup>) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 1, b) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 1, b<sup>bis</sup>) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 1, c) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 2 | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 3 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 3, a) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 3, b) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 3, c) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 3, d) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 3, e) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 15, Abs. 4 | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 1, a) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 1, b) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 1, c) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 2 | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 3 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 3, a) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 3, b) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 3, c) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 3, d) | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 16, Abs. 4 | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 21 | Artikeltitel geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 21, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 21, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 21<sup>bis</sup> | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 23, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 23, Abs. 3 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 36, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 36, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 42 | Artikeltitel geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 42, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 42, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 50, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 51 | Artikeltitel geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 51, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 51, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 51, Abs. 2, a) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 51, Abs. 2, b) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 51, Abs. 3 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 52, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 53, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 55, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 55, Abs. 3 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 55<sup>bis</sup>, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 57, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 61, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 66<sup>bis</sup>, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 67 | Artikeltitel geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 67, Abs. 1, a) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 67, Abs. 1, b) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 67, Abs. 1, c) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 67, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 67, Abs. 2, a) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 67, Abs. 2, b) | aufgehoben | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 75, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 83, Abs. 2, b) | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 84, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 91, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 91, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 95, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 97, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 102, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 107, Abs. 2<sup>bis</sup> | eingefügt | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 115, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 115, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 115, Abs. 3 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 132, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 139, Abs. 2 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 141, Abs. 1 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 141, Abs. 3 | geändert | 2019-064 |
+| 18.09.2019 | 18.09.2019 | Art. 152, Abs. 2 | geändert | 2019-064 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
@@ -2071,12 +2280,11 @@ nGS 14–85
 [^7]: Abgekürzt GeschKR. nGS 14–85; nGS 22–2; nGS 26–31; nGS 31–28; nGS 34–2; nGS 38–1; nGS 41–36; nGS 41–66; nGS 42–37; nGS 43–83; nGS 45–84; nGS 46–51. In Vollzug ab 1. Mai 1980.
 [^8]: Art. 116 Abs. 4 des BG über die Bundesversammlung vom 13. Dezember 2002, SR 171.10.
 [^9]: Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^10]: Siehe auch Art. 12 Abs. 3 DG, sGS 161.3; Art. 19 Abs. 2 und 3 StP, sGS 962.1; Art. 10 Abs. 2 VG, sGS 161.1.
-[^11]: Art. 366 Abs. 2 lit. a des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^10]: Siehe auch Art. 12 Abs. 2 Bst. a DG, sGS 161.3; Art. 23 Abs. 2 EG-StPO; Art. 10 Abs. 2 VG, sGS 161.1.
+[^11]: Art. 61 KV.
 [^12]: Art. 8 Abs. 3 dieses Erlasses.
-[^13]: Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^14]: Art. 41 RIG, sGS 125.1.
-[^15]: Siehe Art. 133<sup>quinquies</sup> ff. dieses Erlasses.
-[^16]: Art. 7 GGA, sGS 0.1.
-[^17]: Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates, sGS 131.12.
-[^18]: nGS 11–11 (sGS 131.11).
+[^13]: Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^14]: Siehe Art. 133<sup>quinquies</sup> ff. dieses Erlasses.
+[^15]: Art. 7 GGA, sGS 0.1.
+[^16]: Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates, sGS 131.12.
+[^17]: nGS 11–11 (sGS 131.11).
