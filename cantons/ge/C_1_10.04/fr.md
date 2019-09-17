@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.04"
 title: "Règlement d’application de l’article 106 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/174378/fr"
+version: "2019-09-18"
+source: "https://www.lexfind.ch/tolv/174380/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
@@ -120,8 +120,8 @@ aménagées.
 2 Il charge les organismes accrédités et la confédération de gérer la formation intensive et préprofessionnelle dans les domaines concernés.
 
 Chapitre VI Surveillance
-Art. 14(7) Secrétariat général du département
-Le secrétariat général du département, soit pour lui le service de la culture, veille à l’application du présent règlement.
+Art. 14(8) Secrétariat général du département
+Le secrétariat général du département veille à l’application du présent règlement.
 
 Chapitre VII Dispositions finales et transitoires
 Art. 15(5) Clause abrogatoire
@@ -155,6 +155,7 @@ Entrée en vigueur
 16.12.2015
 20.01.2016
 16.11.2016
+11.09.2019
 
 23.09.2010
 01.01.2011
@@ -163,6 +164,7 @@ Entrée en vigueur
 19.12.2015
 27.01.2016
 01.01.2017
+18.09.2019
 
 Modifications :
 1. n.t. : 11/2, 11/3d
@@ -172,3 +174,4 @@ Modifications :
 5. a. : 11, 12 (d. : 13-19 >> 11-17)
 6. n.t. : intitulé du règlement
 7. n.t. : 14
+8. n.t. : 14
