@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.751"
 title: "Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an die Zuger Polizei"
 lang: "de"
-version: "2011-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.751/versions/380/show_as_json"
+version: "2019-09-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.751/versions/2014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21080"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an die Zuger Polizei
 
-Vom 15. April 2011 (Stand 1. Mai 2011)
+Vom 15. April 2011 (Stand 21. September 2019)
 
 Die Sicherheitsdirektion des Kantons Zug,
 
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 1998[^1], § 115 Abs. 4 Bst. g des Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz, GOG) vom 26. August 2010[^2] in Verbindung mit § 2 Abs. 1 der Verordnung über den strafrechtlichen Justizvollzug gegenüber Erwachsenen vom 7. Dezember 2010[^3],
+gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 1998[^1], § 115 Abs. 4 Bst. g des Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz, GOG) vom 26. August 2010[^2] in Verbindung mit § 1 Abs. 5 Justizvollzugsverordnung (JVV) vom 20. März 2018[^3], \*
 
 verfügt:
 
@@ -48,14 +48,16 @@ GS 31, 107
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 15.04.2011 | 01.05.2011 | Erlass | Erstfassung | GS 31, 107 |
+| 16.09.2019 | 21.09.2019 | Ingress | geändert | GS 2019/055 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.04.2011 | 01.05.2011 | Erstfassung | GS 31, 107 |
+| Ingress | 16.09.2019 | 21.09.2019 | geändert | GS 2019/055 |
 
 [^1]: BGS 153.1
 [^2]: BGS 161.1
-[^3]: BGS 331.2
+[^3]: BGS 331.11
 [^4]: GS 28, 953
