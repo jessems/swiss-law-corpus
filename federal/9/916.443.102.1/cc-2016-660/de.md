@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2019-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190419/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190419-de-pdf-a.pdf"
+version: "2019-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190921/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190921-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 19. April 2019)
+vom 21. November 2016 (Stand am 21. September 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -220,7 +220,7 @@ Eingefügt durch Ziff. I der V des BLV vom 17. Okt. 2017, in Kraft seit 19. Okt.
 Siehe Fussnote zu Art. 2a Bst. a.
 Eingefügt durch Ziff. I der V des BLV vom 17. Okt. 2017, in Kraft seit 19. Okt. 2017
 (AS 2017 5243).
-Siehe Fussnote zu Art. 2a Bst. a.
+Siehe Fussnote zu Artikel 2a Buchstabe a.
 
 3
 
@@ -228,13 +228,13 @@ Siehe Fussnote zu Art. 2a Bst. a.
 
 Landwirtschaftliche Produktion
 
-«Diese Sendung erfüllt die Tiergesundheitsbedingungen des Durchführungsbeschlusses (EU) 2017/24714 der Kommission.»
+«Diese Sendung erfüllt die Tiergesundheitsbedingungen des Durchführungsbeschlusses (EU) 2017/24714 der Kommission.»15
 Art. 3
 
 Einfuhr von Geflügelfleisch
 
 Die Einfuhr von Geflügelfleisch aus den im Anhang aufgeführten Schutzzonen ist
-verboten, ausser wenn es nach der Richtlinie 2002/99/EG15 hitzebehandelt ist.
+verboten, ausser wenn es nach der Richtlinie 2002/99/EG16 hitzebehandelt ist.17
 Art. 4
 
 Einfuhr von Konsumeiern
@@ -244,23 +244,19 @@ Einfuhr von Konsumeiern
 Überwachungszonen ist verboten.
 2 Erlaubt ist die Einfuhr von Konsumeiern:
 
-a.
-
-aus den Schutzzonen, wenn die Importeurin oder der Importeur nachweisen
+a.18 aus den Schutzzonen, wenn die Importeurin oder der Importeur nachweisen
 kann, dass die Voraussetzungen nach Artikel 26 Absatz 2 der Richtlinie
-2005/94/EG16 erfüllt sind;
-
+2005/94/EG19 erfüllt sind;
 b.
+
+Art. 5
 
 aus den Überwachungszonen, wenn die Importeurin oder der Importeur
 nachweisen kann, dass die Voraussetzungen nach Artikel 30 Buchstabe c
 Ziffern v und vi der Richtlinie 2005/94/EG erfüllt sind.
-
-Art. 5
-
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BLV vom 14. November 201617 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Ungarn wird aufgehoben.
+Die Verordnung des BLV vom 14. November 201620 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Ungarn wird aufgehoben.
 Art. 6
 
 Inkrafttreten
@@ -270,21 +266,29 @@ Diese Verordnung tritt am 22. November 2016 in Kraft.
 14
 
 15
-
 16
 
 17
+18
+19
+
+20
 
 4
 
 Durchführungsbeschluss (EU) 2017/247 der Kommission vom 9. Februar 2017 betreffend
-Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/1845, ABl. L 262 vom 12.10.2017, S.7.
+Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/616, ABl. L 105 vom 16.4.2019, S. 31.
+Fassung gemäss Ziff. I der V des BLV vom 19. Sept. 2019, in Kraft seit 21. Sept. 2019
+(AS 2019 2951).
 Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die
 Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt
-geändert durch Verordnung (EU) 2016/429, ABl. L 84 vom 31.3.2016, S. 1.
+geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom 10.6.2013, S. 234.
+Fassung gemäss Ziff. I der V des BLV vom 19. Sept. 2019, in Kraft seit 21. Sept. 2019
+(AS 2019 2951).
+Fassung gemäss Ziff. I der V des BLV vom 19. Sept. 2019, in Kraft seit 21. Sept. 2019
+(AS 2019 2951).
 Richtlinie 2005/94/EG des Rates vom 20. Dezember 2005 mit Gemeinschaftsmassnahmen zur Bekämpfung der Aviären Influenza und zur Aufhebung der Richtlinie
-92/40/EWG, ABl. L 10 vom 14.1.2006, S. 16; zuletzt geändert durch Verordnung (EU)
-2016/429, ABl. L 84 vom 31.3.2016, S. 1.
+92/40/EWG, ABl. L 10 vom 14.1.2006, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/662, ABl. L 110 vom 30.4.2018, S. 134.
 [AS 2016 3877]
 
 Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza
@@ -292,23 +296,17 @@ aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 916.443.102.1
 
-Anhang18
+Anhang21
 (Art. 2–4)
 
 Betroffene Mitgliedstaaten und Gebiete
 1
 
-Betroffene Mitgliedstaaten der EU
-
-Bulgarien
-
-2
-
 Schutzzonen, Überwachungszonen und weitere
 Restriktionsgebiete in den betroffenen Mitgliedstaaten der EU
 
 Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen,
-Überwachungszonen und weiteren Restriktionsgebiete sind im folgenden Durchführungsbeschluss festgelegt:
+Überwachungszonen und weiteren Restriktionsgebiete werden im folgenden Durchführungsbeschluss festgelegt:
 EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
@@ -335,12 +333,17 @@ Teil C
 
 Weitere Restriktionsgebiete
 
-Zurzeit gibt es keine Mitgliedstaaten mit weiteren Restriktionsgebieten.
+2
 
-18
+Betroffene Mitgliedstaaten der EU
 
-Fassung gemäss Ziff. I der V des BLV vom 17. April 2019, in Kraft seit 19. April 2019
-(AS 2019 1227).
+Zurzeit sind in keinem Mitgliedstaat der EU Schutzzonen, Überwachungszonen oder
+weitere Restriktionsgebiete nach dem Durchführungsbeschluss (EU) 2017/247 festgelegt.
+
+21
+
+Fassung gemäss Ziff. II der V des BLV vom 19. Sept. 2019, in Kraft seit 21. Sept. 2019
+(AS 2019 2951).
 
 5
 

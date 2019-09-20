@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2019-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190419/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190419-it-pdf-a.pdf"
+version: "2019-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190921/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190921-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 19 aprile 2019)
+del 21 novembre 2016 (Stato 21 settembre 2019)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -207,9 +207,9 @@ Art. 2e12
 
 Certificato sanitario
 
-Le partite di pulcini di un giorno e di uova da cova importate secondo gli articoli 2–
-2d devono riportare nel certificato sanitario di cui all’articolo 20 e all’allegato IV
-della direttiva 2009/158/CE13 la seguente indicazione:
+Le partite di pulcini di un giorno e di uova da cova importate secondo gli arti
+coli 2–2d devono riportare nel certificato sanitario di cui all’articolo 20 e all’allegato
+IV della direttiva 2009/158/CE13 la seguente indicazione:
 
 9
 
@@ -226,7 +226,7 @@ Introdotto dal n. I dell’O dell’USAV del 17 ott. 2017, in vigore dal 19 ott.
 Cfr. nota a piè di pagina relativa all’art. 2a lett. a.
 Introdotto dal n. I dell’O dell’USAV del 17 ott. 2017, in vigore dal 19 ott. 2017
 (RU 2017 5243).
-Cfr. nota a piè di pagina relativa all’art. 2a lett. a.
+Cfr. nota a piè di pagina relativa all’articolo 2a lettre a.
 
 3
 
@@ -235,14 +235,14 @@ Cfr. nota a piè di pagina relativa all’art. 2a lett. a.
 Produzione agricola
 
 «La partita è conforme alle condizioni di polizia sanitaria specificate nella decisione
-di esecuzione (UE) 2017/24714 della Commissione».
+di esecuzione (UE) 2017/24714 della Commissione».15
 Art. 3
 
 Importazione di carni di pollame
 
-L’importazione di carni di pollame dalle zone di protezione elencate nell’allegato è
-vietata a meno che non siano trattate termicamente ai sensi della direttiva
-2002/99/CE15.
+L’importazione di carni di pollame dalle zone di protezione elencate nell’allegato
+è vietata a meno che non siano trattate termicamente ai sensi della direttiva
+2002/99/CE16.17
 Art. 4
 
 Importazione di uova da consumo
@@ -252,21 +252,17 @@ Importazione di uova da consumo
 glianza elencate nell’allegato è vietata.
 2 È autorizzata l’importazione di uova da consumo:
 
-a.
-
-provenienti dalle zone di protezione, se l’importatore è in grado di dimostrare che sono soddisfatte le condizioni di cui all’articolo 26 paragrafo 2 della
-direttiva 2005/94/CE16;
-
+a.18 provenienti dalle zone di protezione, se l’importatore è in grado di dimostrare che sono soddisfatte le condizioni di cui all’articolo 26 paragrafo 2 della
+direttiva 2005/94/CE19;
 b.
-
-provenienti dalle zone di sorveglianza, se l’importatore è in grado di dimostrare che sono soddisfatte le condizioni di cui all’articolo 30 lettera c punti
-v e vi della direttiva 2005/94/CE.
 
 Art. 5
 
+provenienti dalle zone di sorveglianza, se l’importatore è in grado di dimostrare che sono soddisfatte le condizioni di cui all’articolo 30 lettera c punti
+v e vi della direttiva 2005/94/CE.
 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’USAV del 14 novembre 201617 che istituisce provvedimenti per
+L’ordinanza dell’USAV del 14 novembre 201620 che istituisce provvedimenti per
 evitare l’introduzione della peste aviaria dall’Ungheria è abrogata.
 Art. 6
 
@@ -277,23 +273,32 @@ La presente ordinanza entra in vigore il 22 novembre 2016.
 14
 
 15
-
 16
 
 17
+18
+19
+
+20
 
 4
 
 Decisione di esecuzione (UE) 2017/247 della Commissione, del 9 febbraio 2017, relativa
 a misure di protezione contro i focolai di influenza aviaria ad alta patogenicità in alcuni
-Stati membri, GU L 36 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/1845, GU L 262 del 12.10.2017, pag. 7.
+Stati membri, GU L 36 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione
+di esecuzione (UE) 2019/616, GU L 105 del 16.4.2019, pag. 31.
+Nuovo testo giusta il n. I dell’O dell’USAV del 19 set. 2019, in vigore dal 21 set. 2019
+(RU 2019 2951).
 Direttiva 2002/99/CE del Consiglio, del 16 dicembre 2002, che stabilisce norme di polizia
 sanitaria per la produzione, la trasformazione, la distribuzione e l’introduzione di prodotti
-di origine animale destinati al consumo umano, GU L 18 del 23.1.2003, pag. 11; modificata da ultimo dal regolamento (UE) 2016/429, GU L 84 del 31.3.2016, pag. 1.
-Direttiva 2005/94/CE del Consiglio, del 20 dicembre 2005, riguardante misure comunitarie di lotta contro l’influenza aviaria e che abroga la direttiva 92/40/CEE; GU L 10 del
-14.1.2006, pag. 16; modificata da ultmo dal regolamento (UE) 2016/429, GU L 84 del
-31.3.2016, pag. 1.
+di origine animale destinati al consumo umano, GU L 18 del 23.1.2003, pag. 11; modificata da ultimo dalla direttiva 2013/20/UE, GU L 158 del 10.6.2013, pag. 234.
+Nuovo testo giusta il n. I dell’O dell’USAV del 19 set. 2019, in vigore dal 21 set. 2019
+(RU 2019 2951).
+Nuovo testo giusta il n. I dell’O dell’USAV del 19 set. 2019, in vigore dal 21 set. 2019
+(RU 2019 2951).
+Direttiva 2005/94/CE del Consiglio, del 20 dicembre 2005, riguardante misure comunitarie di lotta contro l’influenza aviaria e che abroga la direttiva 92/40/CEE, GU L 10 del
+14.1.2006, pag. 16; modificata da ultimo dalla decisione di esecuzione (UE) 2018/662,
+GU L 110 del 30.4.2018, pag. 134.
 [RU 2016 3877]
 
 Istituzione di provvedimenti per evitare l’introduzione dell’influenza
@@ -301,17 +306,11 @@ aviaria da taluni Stati membri dell’UE. O dell’USAV
 
 916.443.102.1
 
-Allegato18
+Allegato21
 (art. 2–4)
 
 Stati membri colpiti
 1
-
-Stati membri colpiti
-
-Bulgaria
-
-2
 
 Zone di protezione, zone di sorveglianza e ulteriori zone
 di restrizione negli Stati membri dell’UE colpiti
@@ -345,12 +344,18 @@ Parte C
 
 ulteriori zone di restrizione
 
-Al momento non vi sono Stati membri con ulteriori zone di restrizione.
+2
 
-18
+Stati membri dell’UE colpiti
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 17 apr. 2019, in vigore dal 19 apr. 2019
-(RU 2019 1227).
+Al momento non vi sono Stati membri dell’UE con zone di protezione, zone di
+sorveglianza o con ulteriori zone di restrizione secondo la decisione di esecuzione
+(UE) 2017/247.
+
+21
+
+Nuovo testo giusta il n. II dell’O dell’USAV del 19 set. 2019, in vigore dal 21 set. 2019
+(RU 2019 2951).
 
 5
 

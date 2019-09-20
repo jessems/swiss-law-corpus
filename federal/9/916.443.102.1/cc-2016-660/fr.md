@@ -4,23 +4,23 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2019-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190419-fr-pdf-a.pdf"
+version: "2019-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190921/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190921-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.443.102.1
 Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
-en Suisse de l’influenza aviaire présente dans certains Etats
+en Suisse de l’influenza aviaire présente dans certains États
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 19 avril 2019)
+du 21 novembre 2016 (Etat le 21 septembre 2019)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
 vu l’art. 5, al. 4, de l’ordonnance du 18 novembre 2015 réglant les échanges
 d’importation, de transit et d’exportation d’animaux et de produits animaux avec les
-Etats membres de l’UE, l’Islande et la Norvège2,
+États membres de l’UE, l’Islande et la Norvège2,
 arrête:
 
 Art. 1
@@ -148,7 +148,7 @@ Introduit par le ch. I de l’O de l’OSAV du 20 avr. 2017, en vigueur depuis l
 Cf. note de bas de page relative à l’art. 2a, let. a.
 
 Mesures destinées à prévenir l’introduction en Suisse de l’influenza aviaire
-présente dans certains Etats membres de l’UE. O de l’OSAV
+présente dans certains États membres de l’UE. O de l’OSAV
 
 Art. 2c9
 
@@ -236,14 +236,14 @@ Cf. note de bas de page relative à l’art. 2a, let. a.
 
 Production agricole
 
-«L’envoi satisfait aux conditions de police sanitaire fixées par la décision d’exécution (UE) 2017/247 de la Commission14».
+«L’envoi satisfait aux conditions de police sanitaire fixées par la décision d’exécution (UE) 2017/24714 de la Commission».15
 Art. 3
 
 Importation de viande de volaille
 
 L’importation de viande de volaille en provenance des zones de protection figurant
 en annexe est interdite, sauf si la viande a été soumise au traitement thermique prévu
-dans la directive 2002/99/CE15.
+dans la directive 2002/99/CE16.17
 Art. 4
 
 Importation d’œufs de table
@@ -253,68 +253,66 @@ Importation d’œufs de table
 lance figurant en annexe est interdite.
 2 Sont admises les importations d’œufs de table qui:
 
-a.
-
-proviennent des zones de protection, si l’importateur peut établir que les
-conditions posées à l’art. 26, par. 2, de la directive 2005/94/CE16 sont remplies;
-
+a.18 proviennent des zones de protection, si l’importateur peut établir que les
+conditions posées à l’art. 26, par. 2, de la directive 2005/94/CE19 sont remplies;
 b.
+
+Art. 5
 
 proviennent des zones de surveillance, si l’importateur peut établir que les
 conditions posées à l’art. 30, let. c, ch. v et vi, de la directive 2005/94/CE
 sont remplies.
-
-Art. 5
-
 Abrogation d’un autre acte
 
 L’ordonnance de l’OSAV du 14 novembre 2016 instituant des mesures destinées à
 prévenir l’introduction en Suisse de la peste aviaire en provenance de Hongrie est
-abrogée17.
+abrogée20.
 Art. 6
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 22 novembre 2016.
-
 14
 
 15
-
 16
 
 17
+18
+19
+
+20
 
 4
 
 Décision d’exécution (UE) 2017/247 de la Commission du 9 février 2017 concernant des
 mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement
 pathogène dans certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en dernier
-lieu par la décision d’exécution (UE) 2017/1845, JO L 262 du 12.10.2017, p. 7.
+lieu par la décision d’exécution (UE) 2019/616, JO L 105 du 16.4.2019, p. 31.
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 19 sept. 2019, en vigueur depuis le
+21 sept. 2019 (RO 2019 2951).
 Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003,
-p. 11; modifiée en dernier lieu par le règlement (UE) 2016/429, JO L 84 du 31.3.2016,
-p. 1.
+p. 11; modifiée en dernier lieu par la directive 2013/20/UE, JO L 158 du 10.6.2013,
+p. 234.
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 19 sept. 2019, en vigueur depuis le
+21 sept. 2019 (RO 2019 2951).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 19 sept. 2019, en vigueur depuis le
+21 sept. 2019 (RO 2019 2951).
 Directive 2005/94/CE du Conseil du 20 décembre 2005 concernant des mesures communautaires de lutte contre l’influenza aviaire et abrogeant la directive 92/40/CEE, JO L 10
-du 14.1.2006, p. 16; modifiée en dernier lieu par le règlement (UE) 2016/429, JO L 84 du
-31.3.2016, p. 1.
+du 14 janvier 2006, p. 16; modifiée en dernier lieu par la décision d’exécution (UE)
+2018/662, JO L 110, p. 134.
 [RO 2016 3877]
 
 Mesures destinées à prévenir l’introduction en Suisse de l’influenza aviaire
-présente dans certains Etats membres de l’UE. O de l’OSAV
+présente dans certains États membres de l’UE. O de l’OSAV
 
 916.443.102.1
 
-Annexe18
+Annexe21
 (art. 2 à 4)
 
 États membres et zones concernés
 1
-
-États membres de l’UE concernés
-
-Bulgarie
-
-2
 
 Zones de protection, zones de surveillance et autres zones
 réglementées dans les États membres concernés
@@ -348,12 +346,18 @@ Partie C
 
 Autres zones réglementées
 
-Pour le moment, aucun des États membres n’a d’autres zones réglementées.
+2
 
-18
+États membres de l’UE concernés
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 avril 2019, en vigueur depuis le
-19 avril 2019 (RO 2019 1227).
+Pour le moment aucun État membre de l’UE n’a des zones de protection, des zones
+de surveillance ou bien d’autres zones réglementées inscrits dans la décision
+d’exécution (UE) 2017/247.
+
+21
+
+Nouvelle teneur selon le ch. II de l’O de l’OSAV du 19 sept. 2019, en vigueur depuis le
+21 sept. 2019 (RO 2019 2951).
 
 5
 
