@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina)"
 lang: "it"
-version: "2019-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190228-it-pdf-a.pdf"
+version: "2019-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto dell’Ucraina
 (O-Ucraina)
-del 25 maggio 2016 (Stato 28 febbraio 2019)
+del 25 maggio 2016 (Stato 25 settembre 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -51,10 +51,6 @@ un procedimento e di una promozione dell’accusa in relazione a inchieste penal
 sulle persone politicamente esposte all’estero o sulle persone a loro vicine citate
 nell’allegato.
 
-3 Il Dipartimento federale delle finanze informa spontaneamente il DFAE dell’aper-
-
-tura di un procedimento, del suo abbandono, dell’ordine di sanzioni e della trasmissione degli atti secondo gli articoli 25–29 LVP.
-
 RU 2016 1827
 1
 RS 196.1
@@ -62,9 +58,13 @@ RS 196.1
 1
 
 196.127.67
-Art. 4
 
 Averi di provenienza illecita
+
+3 Il Dipartimento federale delle finanze informa spontaneamente il DFAE dell’aper-
+
+tura di un procedimento, del suo abbandono, dell’ordine di sanzioni e della trasmissione degli atti secondo gli articoli 25–29 LVP.
+Art. 4
 
 Entrata in vigore e validità
 
@@ -99,9 +99,6 @@ Yuriy IVANYUSHCHENKO, nato il 21 febbraio 1959, parlamentare, persona vicina a
 Viktor Yanukovych
 Oleksander Viktorovych KLYMENKO, nato il 16 novembre 1980, ex ministro delle
 entrate e delle imposte
-Andriy (Andrey) Petrovych KLYUYEV (KLUEV/KLYUEV), nato il 12 agosto 1964,
-ex capo dell’amministrazione presidenziale
-Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), nato il 19 agosto 1969, imprenditore, fratello di Andriy Klyuyev
 Olena Leonidivna LUKASH, nata il 12 novembre 1976, ex ministra della giustizia
 Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex procuratore generale
 Eduard Anatoliyovych STAVYTSKY, nato il 4 ottobre 1972, ex ministro dell’energia
@@ -121,12 +118,12 @@ Viktor Ivanovych RATUSHNIAK, nato il 16 ottobre 1959, ex vice ministro
 dell’interno
 Dmytro Volodymyrovych TABACHNYK, nato il 28 novembre 1963, ex ministro
 dell’istruzione e della scienza
+
 5
 
-Aggiornato dai n. I delle O del DFAE del 27 lug. 2016 (RU 2016 2929), la correzione del
-22 nov. 2016 concerne soltanto il testo francese e tedesco (RU 2016 4141) e dai n. I delle
-O del DFAE del 21 dic. 2016 (RU 2017 603),e del 16 gen. 2018 (RU 2018 565) e del 12
-feb. 2019, in vigore dal 28 feb. 2019 (RU 2019 623).
+Aggiornato dai n. I delle O del DFAE del 27 lug. 2016 (RU 2016 2929), del 21 dic. 2016
+(RU 2017 603), del 16 gen. 2018 (RU 2018 565), del 12 feb. 2019 (RU 2019 623) e del
+20 set. 2019, in vigore dal 25 set. 2019 (RU 2019 2955).
 
 3
 
