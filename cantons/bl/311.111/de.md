@@ -1,164 +1,100 @@
 ---
 jurisdiction: "BL"
 number: "311.111"
-title: "Pflichtenheft für den Begleitausschuss Finanzkontrolle"
+title: "Pflichtenheft des Begleitausschusses Finanzkontrolle"
 lang: "de"
-version: "2009-08-19"
-source: "https://www.lexfind.ch/tolv/180674/de"
+version: "2019-09-25"
+source: "https://bl.clex.ch/api/de/texts_of_law/311.111/versions/2530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32084"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 311.111
 
-Pflichtenheft für den Begleitausschuss Finanzkontrolle
-Vom 19. August 2009 (Stand 19. August 2009)
+Pflichtenheft des Begleitausschusses Finanzkontrolle
 
-Die Finanzkommission,
-gestützt auf § 3 Abs. 4 des Finanzkontrollgesetzes Basel-Landschaft vom
-10. Dezember 20081),
-beschliesst das Pflichtenheft für den Begleitausschuss Finanzkontrolle (nachfolgend «Ausschuss»):
-§ 1
-Organisation
-1
-Die Finanzkommission wählt ihre Ausschussmitglieder für eine ganze Amts periode.
-2
-Der Ausschuss trifft sich in der Regel zu 2 ordentlichen Sitzungen pro Jahr
-sowie nach Bedarf.
-3
-Die Leitung der Finanzkontrolle nimmt in der Regel an den Sitzungen teil.
-4
-Die Sekretärin bzw. der Sekretär der Finanzkommission führt das Sekretariat
-des Ausschusses.
-5
-Das Protokoll wird den Mitgliedern der Finanzkommission zugestellt. Der
-Ausschuss kann das Protokoll ganz oder teilweise als vertraulich erklären.
-6
-Der Ausschuss kann Fortbildungen im Audit- und Governance-Bereich für
-seine Mitglieder organisieren.
-7
-Ansonsten konstituiert sich der Ausschuss selbst (§ 3 Abs. 5 Finanzkontrollgesetz Basel-Landschaft (FKG)).
-§ 2
-Wahrung der Unabhängigkeit der Finanzkontrolle
-1
-Der Ausschuss hat die Aufgabe, die Unabhängigkeit der Finanzkontrolle zu
-wahren.
-§ 3
+Vom 25.09.2019 (Stand 25.09.2019)
 
-Externe Revision, Prüfprogramm, Geschäftsbericht und Leistungsaufträge
-1
-Der Ausschuss bereitet die Beauftragung der externen Revisionsstelle und
-des externen Peer Reviewers für die Finanzkommission vor und sorgt für eine
-angemessene Rotation (§ 10 FKG).
-2
-Der Ausschuss nimmt die jährlichen Berichte der Revisionsstelle und die periodisch erstellten Berichte des Peer Reviewers zur Kenntnis.
-1) GS 36.1117, SGS 311
+Die Finanzkommission des Landrats des Kantons Basel-Landschaft,
 
-* Änderungstabellen am Schluss des Erlasses
+gestützt auf § 3 Abs. 4 des Finanzkontrollgesetzes Basel-Landschaft vom 10. Dezember 2008[^1],
 
-GS 2018.060
+beschliesst:
 
-311.111
+# 1 Allgemeine Bestimmungen
 
-2
-3
+###### § 1 Konstituierung
 
-Der Ausschuss nimmt das Prüfprogramm und den Geschäftsbericht der Finanzkontrolle zur Kenntnis und kann der Finanzkontrolle besondere Prüfungsaufträge erteilen.
-4
-Der Ausschuss nimmt die ausgewerteten Leistungsaufträge der Finanzkontrolle zur Kenntnis.
-§ 4
-Informationsaustausch
-1
-Der Ausschuss pflegt einen Informationsaustausch mit der Finanzkontrolle
-über die bestehenden Rahmenbedingungen und über aktuelle Entwicklungen
-der Revisionstätigkeit und der Finanzaufsicht.
-§ 5
-Anträge an die Finanzkommission
-1
-Der Ausschuss kann der Finanzkommission Anträge unterbreiten.
-§ 6
-Informations- und Einsichtsrechte
-1
-Soweit keine Datenschutz- und Amtsgeheimnisregeln verletzt werden, verfügt
-der Ausschuss über diejenigen Informations- und Einsichtsrechte, die er für die
-Ausübung seiner Aufgaben benötigt.
-§ 7
-Personelles
-1
-Der Ausschuss bereitet den Wahlvorschlag der Vorsteherin bzw. des Vorste hers der Finanzkontrolle für die Finanzkommission vor und stellt bei der Erst wahl Antrag für deren bzw. dessen Entlöhnung (§ 4 Abs. 2 FKG). Der Präsident des Ausschusses führt einmal jährlich ein Mitarbeitergespräch mit der
-Vorsteherin bzw. dem Vorsteher der Finanzkontrolle.
-2
-Der Ausschuss genehmigt die Personalgeschäfte, welche den stellvertretenden Vorsteher oder die stellvertretende Vorsteherin der Finanzkontrolle betreffen (§ 5 Abs. 3 FKG).
-3
-Der Ausschuss einigt sich mit der Vorsteherin bzw. dem Vorsteher der Finanzkontrolle über die Stellenbeschreibungen der Leitung der Finanzkontrolle.
-4
-Der Ausschuss behandelt Geschäfte, für die gemäss Personalgesetz, Personaldekret und Personalverordnung die vorgesetzte Stelle der Anstellungsbehörde zuständig ist.
-§ 8
-Finanzielles
-1
-Der Ausschuss kann den Voranschlag und Nachtragskreditbegehren der Finanzkontrolle zuhanden des Landrates kommentieren und Anträge stellen
-(§ 8 Abs. 2 FKG).
+<sup>1</sup> Der Begleitausschuss wählt an seiner 1. Sitzung der Legislaturperiode für deren Dauer eine Präsidentin oder einen Präsidenten sowie eine Vizepräsidentin oder einen Vizepräsidenten.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Präsidentin oder der Präsident leitet die Sitzungen und vertritt den Begleitausschuss, insbesondere gegenüber der Finanzkommission.
 
-GS 2018.060
+<sup>3</sup> Die Vizepräsidentin oder der Vizepräsident vertritt die Präsidentin oder den Präsidenten bei Abwesenheit.
 
-311.111
+<sup>4</sup> Ansonsten organisiert sich der Begleitausschuss selbständig.
 
-3
+###### § 2 Sitzungen
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>1</sup> Der Begleitausschuss trifft sich in der Regel zu 3 Sitzungen pro Jahr sowie nach Bedarf.
 
-Inkraft seit
+<sup>2</sup> Zu den Sitzungen werden in der Regel die Vorsteherin oder der Vorsteher sowie die stellvertretende Vorsteherin oder der stellvertretende Vorsteher der Finanzkontrolle eingeladen.
 
-Element
+<sup>3</sup> Der Begleitausschuss genehmigt das Protokoll. Er ist befugt, es ganz oder teilweise vertraulich zu erklären.
 
-Wirkung
+###### § 3 Bereitstellung von Informationen und Unterlagen durch die Finanzkontrolle
 
-Publiziert mit
+<sup>1</sup> Die Finanzkontrolle stellt dem Begleitausschuss diejenigen Informationen und Unterlagen zur Verfügung, die für die Wahrnehmung seiner Aufgaben notwendig sind.
 
-19.08.2009
+###### § 4 Fortbildung
 
-19.08.2009
+<sup>1</sup> Der Begleitausschuss pflegt mit der Finanzkontrolle einen Informationsaustausch über die bestehenden Rahmenbedingungen sowie über die aktuellen Entwicklungen der Revisionstätigkeit und der Finanzaufsicht.
 
-Erlass
+<sup>2</sup> Der Ausschuss kann für seine Mitglieder Fortbildungen im Audit- und Governance-Bereich organisieren.
 
-Erstfassung
+###### § 5 Sekretariat
 
-GS 2018.060
+<sup>1</sup> Das Sekretariat der Finanzkommission führt das Sekretariat des Begleitausschusses.
 
-* Änderungstabellen am Schluss des Erlasses
+# 2 Aufgaben
 
-GS 2018.060
+###### § 6 Ansprechpartner der Finanzkontrolle
 
-311.111
+<sup>1</sup> Der Begleitausschuss steht der Finanzkontrolle als Ansprechpartner zur Verfügung.
 
-4
+<sup>2</sup> Der Begleitausschuss hat die Aufgabe, die Unabhängigkeit der Finanzkontrolle zu wahren, und schlägt die entsprechenden organisatorischen Massnahmen vor.
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>3</sup> Der Begleitausschuss beschäftigt sich insbesondere mit organisatorischen Fragen rund um die Finanzkontrolle. Dabei befasst er sich auch mit der Ressourcensituation der Finanzkontrolle und dem Anteil, den besondere Prüfungsaufträge ausserhalb des Prüfungsprogramms einnehmen. Weiter nimmt er Kenntnis von den Berichten der Peer Reviewers.
 
-Beschluss
+<sup>4</sup> Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident des Begleitausschusses führen mit der Vorsteherin oder dem Vorsteher der Finanzkontrolle jährlich ein Führungsgespräch. Sie informieren den Begleitausschuss über die Ergebnisse des Gesprächs. Das Gespräch wird schriftlich dokumentiert, und die entsprechenden Unterlagen werden im Sekretariat des Begleitausschusses abgelegt.
 
-Inkraft seit
+###### § 7 Zusammenarbeit mit der Finanzkommission
 
-Wirkung
+<sup>1</sup> Der Begleitausschuss informiert die Finanzkommission über wichtige Erkenntnisse aus seiner Arbeit und stellt ihr das Protokoll seiner Sitzungen zu, soweit er es nicht vertraulich erklärt hat.
 
-Publiziert mit
+<sup>2</sup> Der Begleitausschuss kann der Finanzkommission Anträge unterbreiten.
 
-Erlass
+<sup>3</sup> Die Finanzkommission kann den Begleitausschuss mit besonderen Prüfungen im Zusammenhang mit der Finanzkontrolle beauftragen.
 
-19.08.2009
+<sup>4</sup> Der Begleitausschuss bereitet zuhanden der Finanzkommission in der Regel insbesondere die folgenden Geschäfte vor:
 
-19.08.2009
+- a. das Prüfungsprogramm der Finanzkontrolle;
+- b. den Geschäftsbericht der Finanzkontrolle;
+- c. die Beauftragung der externen Revisionsstelle der Finanzkontrolle;
+- d. den Wahlvorschlag der Vorsteherin oder des Vorstehers der Finanzkontrolle;
+- e. die erstmalige Lohnfestsetzung für die Vorsteherin oder den Vorsteher der Finanzkontrolle.
 
-Erstfassung
+GS 2019.083
 
-GS 2018.060
+# Änderungstabelle - Nach Beschlussdatum
 
-* Änderungstabellen am Schluss des Erlasses
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 25.09.2019 | 25.09.2019 | Erlass | Erstfassung | GS 2019.083 |
 
-GS 2018.060
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 25.09.2019 | 25.09.2019 | Erstfassung | GS 2019.083 |
+
+[^1]: GS 36.1117, SGS 311
