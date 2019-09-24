@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2019-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190228-fr-pdf-a.pdf"
+version: "2019-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de l’Ukraine
 (O-Ukraine)
-du 25 mai 2016 (Etat le 28 février 2019)
+du 25 mai 2016 (Etat le 25 septembre 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 3, et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -107,10 +107,6 @@ Yuriy IVANYUSHCHENKO, né le 21 février 1959, parlementaire, proche de Viktor
 Yanukovych
 Oleksander Viktorovych KLYMENKO, né le 16 novembre 1980, ancien Ministre des
 recettes et des impôts
-Andriy (Andrey) Petrovych KLYUYEV (KLUEV/KLYUEV), né le 12 août 1964,
-ancien Chef de l’Administration présidentielle
-Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), né le 19 août 1969, homme
-d’affaires, frère d’Andriy Klyuyev
 Olena Leonidivna LUKASH, née le 12 novembre 1976, ancienne Ministre de la
 justice
 Viktor Pavlovych PSHONKA, né le 6 février 1954, ancien Procureur général
@@ -128,20 +124,20 @@ Serhiy Vitaliyovych KURCHENKO, né le 21 septembre 1985, homme d’affaires
 Artem Viktorovych PSHONKA, né le 19 mars 1976, fils de l’ancien procureur général, chef adjoint du groupe du Parti des régions à la Verkhovna Rada (Conseil suprême)
 Viktor Ivanovych RATUSHINIAK, né le 16 octobre 1959, ancien vice-ministre de
 l’intérieur
+Dmytro Volodymyrovych TABACHNYK, né le 28 novembre 1963, ancien ministre de
+l’éducation et des sciences
+
 5
 
 Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016 (RO 2016 2929), l’erratum du
 22 nov. 2016 (RO 2016 4141), le ch. I des O du DFAE du 21 déc. 2017 (RO 2017 603),
-du 16 janv. 2018 (RO 2018 565) et du 12 fév. 2019, en vigueur depuis le 28 fév. 2019
-(RO 2019 623)
+du 16 janv. 2018 (RO 2018 565), du 12 fév. 2019 (RO 2019 623) et du 20 sept. 2019, en
+vigueur depuis le 25 sept. 2019 (RO 2019 2955).
 
 3
 
 196.127.67
 
-Valeurs patrimoniales d’origine illicite
-
-Dmytro Volodymyrovych TABACHNYK, né le 28 novembre 1963, ancien ministre de
-l’éducation et des sciences
-
 4
+
+Valeurs patrimoniales d’origine illicite
