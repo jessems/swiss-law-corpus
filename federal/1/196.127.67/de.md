@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2019-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190228-de-pdf-a.pdf"
+version: "2019-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit der Ukraine
 196.127.67
 
 (Ukraine-Verordnung)
-vom 25. Mai 2016 (Stand am 28. Februar 2019)
+vom 25. Mai 2016 (Stand am 25. September 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151 über
@@ -101,10 +101,6 @@ Yuriy IVANYUSHCHENKO, geboren am 21. Februar 1959, Mitglied des Parlaments,
 enger Vertrauter von Viktor Yanukovych
 Oleksander Viktorovych KLYMENKO, geboren am 16. November 1980, ehemaliger
 Minister für Einnahmen und Steuern
-Andriy (Andrey) Petrovych KLYUYEV (KLUEV/KLYUEV), geboren am 12. August
-1964, ehemaliger Chef der Präsidialabteilung
-Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), geboren am 19. August 1969,
-Geschäftsmann, Bruder von Andriy Klyuyev
 Olena Leonidivna LUKASH, geboren am 12. November 1976, ehemalige Justizministerin
 Viktor Pavlovych PSHONKA, geboren am 6. Februar 1954, ehemaliger Generalstaatsanwalt
 Eduard Anatoliyovych STAVYTSKY, geboren am 4. Oktober 1972, ehemaliger
@@ -121,20 +117,19 @@ Serhiy Vitaliyovych KURCHENKO, geboren am 21. September 1985, Geschäftsmann
 Artem Viktorovych PSHONKA, geboren am 19. März 1976, Sohn des ehemaligen
 Generalstaatsanwalts, stellvertretender Fraktionschef der Partei der Regionen im
 Werchowna Rada (ukrainisches Parlament)
+Viktor Ivanovych RATUSHNIAK, geboren am 16. Oktober 1959, ehemaliger stellvertretender Innenminister
+Dmytro Volodymyrovych TABACHNYK, geboren am 28. November 1963, ehemaliger Minister für Bildung und Wissenschaft
 
 5
 
 Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016 (AS 2016 2929), der Berichtigung vom 22. Nov. 2016 (AS 2016 4141), Ziff. I der V des EDA vom 21. Dez. 2016
-(AS 2017 603), vom 16. Jan. 2018 (AS 2018 565) und vom 12. Febr. 2019, in Kraft seit
-28. Febr. 2019 (AS 2019 623).
+(AS 2017 603), vom 16. Jan. 2018 (AS 2018 565), vom 12. Febr. 2019 (AS 2019 623)
+und vom 20. Sept. 2019, in Kraft seit 25. Sept. 2019 (AS 2019 2955).
 
 3
 
 196.127.67
 
-Unrechtmässig erworbene Vermögenswerte
-
-Viktor Ivanovych RATUSHNIAK, geboren am 16. Oktober 1959, ehemaliger stellvertretender Innenminister
-Dmytro Volodymyrovych TABACHNYK, geboren am 28. November 1963, ehemaliger Minister für Bildung und Wissenschaft
-
 4
+
+Unrechtmässig erworbene Vermögenswerte
