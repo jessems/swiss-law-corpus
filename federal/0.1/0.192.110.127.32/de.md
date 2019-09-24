@@ -4,26 +4,26 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur"
 lang: "de"
-version: "2016-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20160125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20160125-de-pdf-a.pdf"
+version: "2019-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20190925/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20190925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.192.110.127.32
+
+Übersetzung
 
 Vereinbarung
 über die Privilegien und Immunitäten der Internationalen
 Atomenergie-Agentur
 Vom Direktionskomitee genehmigt am 1. Juli 1959
-Von der Bundesversammlung genehmigt am 18. Juni 19692
+Von der Bundesversammlung genehmigt am 18. Juni 19691
 Schweizerische Annahmeurkunde hinterlegt am 16. September 1969
 In Kraft getreten für die Schweiz am 16. September 1969
 
-(Stand am 25. Januar 2016)
+(Stand am 25. September 2019)
 
-In der Erwägung, dass Artikel XV.C. des Statuts der Internationalen Atomenergie-Agentur3 bestimmt, dass die Rechtsfähigkeit und die Privilegien und Immunitäten, die in dem genannten Artikel erwähnt sind, gesondert in einer oder mehreren
+In der Erwägung, dass Artikel XV.C. des Statuts der Internationalen Atomenergie-Agentur2 bestimmt, dass die Rechtsfähigkeit und die Privilegien und Immunitäten, die in dem genannten Artikel erwähnt sind, gesondert in einer oder mehreren
 Vereinbarungen zwischen der Agentur, die zu diesem Zwecke von dem nach den
 Weisungen des Direktionskomitees handelnden Generaldirektor vertreten wird, und
 den Mitgliedern festgelegt werden;
@@ -38,22 +38,7 @@ das Direktionskomitee
 Text genehmigt, der im allgemeinen die Bestimmungen des Abkommens über die
 Privilegien und Immunitäten der Spezialorganisationen übernimmt; und
 2. lädt es die Mitglieder der Agentur ein, diese Vereinbarung zu prüfen und gegebenenfalls anzunehmen.
-
-AS 1970 116; BBl 1969 I 217
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-AS 1970 114
-3
-SR 0.732.011
-
-1
-
-0.192.110.127.32
 Art. I
-
-Internationale Organisationen
 
 Definitionen
 
@@ -63,7 +48,18 @@ i)
 
 bezeichnet der Ausdruck «Agentur» die Internationale AtomenergieAgentur;
 
+AS 1970 116; BBl 1969 I 217
+1
+AS 1970 114
+2
+SR 0.732.011
+
+1
+
+0.192.110.127.32
 ii)
+
+Internationale Organisationen
 
 schliessen die Worte «Vermögenswerte und Guthaben » im Sinne des Artikels III auch Vermögenswerte und Fonds ein, welche die Agentur in Erfüllung ihrer statutarischen Aufgaben verwahrt oder verwaltet;
 
@@ -111,8 +107,11 @@ sie nicht in einem Einzelfall darauf ausdrücklich verzichtet. Der Verzicht kann
 jedoch nicht auf Vollstreckungsmassnahrnen erstrecken.
 Abschnitt 4
 Die Räumlichkeiten der Agentur sind unverletzbar. Ihre Vermögenswerte und Guthaben sind ohne Rücksicht darauf, wo und in wessen Verwahrung sie sich befinden,
-von jeder Untersuchungs-, Requisitions-, Beschlagnahme-, Enteignungs- oder ir-
-
+von jeder Untersuchungs-, Requisitions-, Beschlagnahme-, Enteignungs- oder irgendeiner Zwangsmassnahme vollziehenden, administrativen, gerichtlichen oder
+gesetzgeberischen Charakters befreit.
+Abschnitt 5
+Die Archive der Agentur und ganz allgemein sämtliche ihr gehörenden oder von ihr
+verwahrten Schriftstücke sind ohne Rücksicht darauf, wo sie sich befinden, unverletzbar.
 2
 
 Privilegien und Immunitäten
@@ -120,11 +119,6 @@ der Internationalen Atomenergie-Agentur. Vereinb.
 
 0.192.110.127.32
 
-gendeiner Zwangsmassnahme vollziehenden, administrativen, gerichtlichen oder
-gesetzgeberischen Charakters befreit.
-Abschnitt 5
-Die Archive der Agentur und ganz allgemein sämtliche ihr gehörenden oder von ihr
-verwahrten Schriftstücke sind ohne Rücksicht darauf, wo sie sich befinden, unverletzbar.
 Abschnitt 6
 Ohne einer Kontrolle, Reglementierung oder einem Moratorium zu unterliegen,
 a)
@@ -168,13 +162,7 @@ nicht beansprucht, werden doch die Vertragstaaten dieser Vereinbarung in jedem
 Fall, in dem dies möglich ist, die bezüglich Wegfall oder Rückerstattung des Steueroder Abgabebetrages erforderlichen administrativen Vorkehren treffen, wenn die
 Agentur für den dienstlichen Gebrauch grössere Einkäufe tätigt, bei denen Steuern
 und Abgaben dieser Art im Preis inbegriffen sind.
-
-3
-
-0.192.110.127.32
 Art. IV
-
-Internationale Organisationen
 
 Verkehrserleichterungen
 
@@ -184,6 +172,12 @@ mit den diesen Staat bindenden internationalen Übereinkommen, Regelungen und
 Abmachungen vereinbar ist, mit Bezug auf ihren offiziellen Verkehr eine nicht
 weniger günstige Behandlung, als sie die Regierung dieses Staates jeder anderen
 Regierung einschliesslich deren diplomatischen Vertretung zuerkennt, und zwar
+3
+
+0.192.110.127.32
+
+Internationale Organisationen
+
 hinsichtlich Prioritäten, Tarifen und Taxen für die Post- und Fernmeldedienste sowie
 Pressetarifen für Informationen an die Presse und das Radio.
 Abschnitt 11
@@ -204,9 +198,6 @@ Abschnitt 12
 Den Vertretern der Mitglieder an den von der Agentur einberufenen Tagungen
 werden während der Ausübung ihrer Tätigkeit und auf ihren Reisen nach und vom
 Bestimmungsort der Tagungen die folgenden Privilegien und Immunitäten eingeräumt:
-
-4
-
 a)
 
 Befreiung von Verhaftung oder Zurückhaltung und Beschlagnahme ihres
@@ -233,12 +224,7 @@ e)
 gleiche Erleichterungen mit Bezug auf monetäre Einschränkungen und den
 Geldwechsel, wie sie den Vertretern ausländischer Regierungen in vorübergehender offizieller Mission zustehen;
 
-Privilegien und Immunitäten
-der Internationalen Atomenergie-Agentur. Vereinb.
-
 f)
-
-0.192.110.127.32
 
 gleiche Immunitäten und Erleichterungen mit Bezug auf ihr persönliches
 Gepäck, wie sie den in vergleichbarem Rang stehenden Mitgliedern diplomatischer Vertretungen zustehen.
@@ -246,6 +232,13 @@ Gepäck, wie sie den in vergleichbarem Rang stehenden Mitgliedern diplomatischer
 Abschnitt 13
 Zur Gewährleistung der völligen Redefreiheit und einer völlig unabhängigen Ausübung ihrer Tätigkeit wird die Befreiung von der Gerichtsbarkeit der Vertreter der
 Mitglieder der Agentur an den von dieser einberufenen Tagungen, soweit sie sich
+4
+
+Privilegien und Immunitäten
+der Internationalen Atomenergie-Agentur. Vereinb.
+
+0.192.110.127.32
+
 auf ihre mündlichen und schriftlichen Äusserungen oder Handlungen in Zusammenhang mit der Ausübung ihrer Tätigkeit bezieht, auch dann zuerkannt, wenn der
 Auftrag der betreffenden Personen beendet ist.
 Abschnitt 14
@@ -278,12 +271,8 @@ i)
 
 sind in bezug auf Handlungen in dienstlicher Eigenschaft (einschliesslich
 ihrer mündlichen und schriftlichen Äusserungen) von der Gerichtsbarkeit befreit;
-5
 
-0.192.110.127.32
 ii)
-
-Internationale Organisationen
 
 geniessen in bezug auf die ihnen von der Agentur bezahlten Gehälter und
 Vergütungen dieselben Steuerbefreiungen wie die Beamten der Organisation
@@ -291,6 +280,13 @@ der Vereinten Nationen, und zwar unter denselben Voraussetzungen;
 
 iii) unterliegen, wie auch ihre Ehegatten und die auf ihre Kosten lebenden Familienangehörigen, nicht den die Einwanderung beschränkenden Massnahmen
 und den Meldevorschriften für Ausländer;
+
+5
+
+0.192.110.127.32
+
+Internationale Organisationen
+
 iv) geniessen mit Bezug auf die Erleichterungen des Geldwechsels die gleichen
 Vorrechte, wie sie den in vergleichbarem Rang stehenden Mitgliedern diplomatischer Vertretungen zustehen;
 v)
@@ -321,6 +317,12 @@ in seinem Namen handelnde Beamte und ihre Ehegatten und minderjährigen Kinder
 die Privilegien, Immunitäten, Befreiungen und Erleichterungen, die gemäss internationalem Recht den diplomatischen Vertretern, ihren Ehegatten und minderjährigen Kindern zuteil werden. Dieselben Privilegien, Immunitäten und Erleichterungen
 werden auch den stellvertretenden Generaldirektoren und den in gleichwertigem
 Rang stehenden Beamten der Agentur zuteil.
+Abschnitt 21
+Die Privilegien und Immunitäten werden den Beamten ausschliesslich im Interesse
+der Agentur und nicht zu ihrem persönlichen Vorteil eingeräumt. Die Agentur kann
+und soll die einem Beamten gewährte Immunität immer dann aufheben, wenn durch
+sie nach ihrer Meinung verhindert würde, dass der Gerechtigkeit Genüge geschieht,
+und die Aufhebung ohne Nachteil für die Interessen der Agentur erfolgen kann.
 
 6
 
@@ -329,12 +331,6 @@ der Internationalen Atomenergie-Agentur. Vereinb.
 
 0.192.110.127.32
 
-Abschnitt 21
-Die Privilegien und Immunitäten werden den Beamten ausschliesslich im Interesse
-der Agentur und nicht zu ihrem persönlichen Vorteil eingeräumt. Die Agentur kann
-und soll die einem Beamten gewährte Immunität immer dann aufheben, wenn durch
-sie nach ihrer Meinung verhindert würde, dass der Gerechtigkeit Genüge geschieht,
-und die Aufhebung ohne Nachteil für die Interessen der Agentur erfolgen kann.
 Abschnitt 22
 Um den reibungslosen Verlauf der Arbeit der Justizbehörden zu erleichtern, wird die
 Agentur mit den zuständigen Behörden der Mitglieder zwecks Einhaltung der Polizeivorschriften und zur Vermeidung jeden Missbrauchs, zu dem die im vorliegenden
@@ -379,12 +375,6 @@ f)
 gleiche Befreiungen und Erleichterungen mit Bezug auf ihr persönliches
 Gepäck, wie sie den in vergleichbarem Rang stehenden Mitgliedern diplomatischer Vertretungen zustehen.
 
-7
-
-0.192.110.127.32
-
-Internationale Organisationen
-
 Abschnitt 24
 Das in Abschnitt 23 Buchstaben c und d Stehende darf nicht so ausgelegt werden,
 als schliesse es angemessene Sicherheitsmassnahmen aus, die zwischen einem
@@ -393,6 +383,12 @@ festzulegen sind.
 Abschnitt 25
 Die Vorrechte und Befreiungen werden den Experten im Interesse der Agentur und
 nicht zu ihrem persönlichen Vorteil eingeräumt. Die Agentur kann und soll die
+7
+
+0.192.110.127.32
+
+Internationale Organisationen
+
 einem Experten gewährte Immunität immer dann aufheben, wenn nach ihrer Ansicht
 durch sie verhindert würde, dass der Gerechtigkeit Genüge geschieht, und die Aufhebung ohne Nachteile für die Interessen der Agentur erfolgen kann.
 Art. VIII
@@ -416,18 +412,14 @@ werden, in dem sie ihre Tätigkeit ausüben. Missbraucht eine solche Person das
 Privileg des Aufenthalts dadurch, dass sie in diesem Land Tätigkeiten ausübt, die
 mit ihren dienstlichen Aufgaben in keinem Zusammenhang stehen, so kann sie durch
 dessen Regierung zum Verlassen des Landes gezwungen werden, wobei die folgenden Bestimmungen vorbehalten bleiben:
-a)
 
 8
 
+a)
+
 Vertreter von Mitgliedern, welche die in Abschnitt 20 vorgesehenen Immunitäten geniessen, dürfen zum Verlassen des Landes nur in Übereinstimmung mit dem auf die in diesem Land akkreditierten Diplomaten anwendbaren diplomatischen Verfahren gezwungen werden.
 
-Privilegien und Immunitäten
-der Internationalen Atomenergie-Agentur. Vereinb.
-
 b)
-
-0.192.110.127.32
 
 im Falle eines Beamten, auf den Abschnitt 20 nicht anwendbar ist, darf eine
 Ausweisungsverfügung durch die Landesbehörden nicht ohne Genehmigung
@@ -435,7 +427,12 @@ des Aussenministers des betreffenden Landes getroffen werden; diese Genehmigung 
 Agentur erteilt werden; wird gegen einen Beamten ein Ausweisungsverfahren eingeleitet, so hat der Generaldirektor der Agentur das Recht, die davon
 betroffene Person in diesem Verfahren zu vertreten.
 
+Privilegien und Immunitäten
+der Internationalen Atomenergie-Agentur. Vereinb.
+
 Art. IX
+
+0.192.110.127.32
 
 Laissez-passer
 
@@ -459,13 +456,7 @@ Der Generaldirektor, die stellvertretenden Generaldirektoren und die andern Beam
 Auftrage der Agentur mit Laissez-passer der Vereinten Nationen reisen, stehen im
 Genuss der gleichen Reiseerleichterungen, wie sie den in vergleichbarem Rang
 stehenden Mitgliedern diplomatischer Vertretungen zustehen.
-
-9
-
-0.192.110.127.32
 Art. X
-
-Internationale Organisationen
 
 Beilegung von Streitigkeiten
 
@@ -482,12 +473,18 @@ Streitigkeiten, in die ein Beamter oder ein Experte der Agentur verwickelt
 sein könnte, der zufolge seiner offiziellen Stellung -im Genuss der Immunität steht, vorausgesetzt, dass die Immunität nicht gemäss den Abschnitten 21
 und 25 aufgehoben worden ist.
 
+9
+
+0.192.110.127.32
+
+Internationale Organisationen
+
 Abschnitt 34
 Sofern nicht die Parteien in einem bestimmten Fall übereinkommen, ein anderes
 Verfahren anzuwenden, wird jede Streitfrage, die sich auf die Auslegung oder die
 Anwendung dieser Vereinbarung bezieht, beim Internationalen Gerichtshof in Übereinstimmung mit dessen Statut anhängig gemacht. Entsteht zwischen der Agentur
 und einem Mitglied eine Streitigkeit, für welche die Parteien keine andere Art der
-Beilegung vereinbaren, so ist gemäss Artikel 96 der Satzung der Vereinten Nationen4 und Artikel 65 des Statuts des Gerichtshofes5 sowie gemäss den einschlägigen
+Beilegung vereinbaren, so ist gemäss Artikel 96 der Satzung der Vereinten Nationen3 und Artikel 65 des Statuts des Gerichtshofes4 sowie gemäss den einschlägigen
 Bestimmungen der zwischen der Organisation der Vereinten Nationen und der
 Agentur abgeschlossenen Vereinbarung ein Gutachten über jede aufgeworfene
 Rechtsfrage einzuholen. Das Gutachten wird von den Parteien als bindend anerkannt.
@@ -507,9 +504,17 @@ Ausrüstungen oder Einrichtungen in Verbindung mit den Projekten oder der Tätig
 Sicherheitsmassregeln auf Agenturprojekte oder andere Vorkehrungen. Diese Vereinbarung darf nicht so ausgelegt werden, als stehe sie dem Abschluss von Zusatzvereinbarungen zwischen einem Vertragsstaat und der Agentur zur Anpassung von
 Bestimmungen dieser Vereinbarung oder zur Erweiterung oder Einschränkung der
 darin gewährten Privilegien und Immunitäten entgegen.
+Abschnitt 37
+Weder eine Bestimmung des Statuts der Agentur noch sonstige Rechte und Pflichten, welche die Agentur hat, können durch diese Vereinbarung aufgehoben oder
+eingeschränkt werden.
+Art. XII
 
+Schlussbestimmungen
+
+Abschnitt 38
+Diese Vereinbarung wird allen Mitgliedern der Agentur zur Annahme übermittelt.
+Die Annahme erfolgt durch Hinterlegung einer Annahmeurkunde beim Generaldirektor; die Vereinbarung tritt für jedes Mitglied mit der Hinterlegung seiner An3
 4
-5
 
 10
 
@@ -521,16 +526,7 @@ der Internationalen Atomenergie-Agentur. Vereinb.
 
 0.192.110.127.32
 
-Abschnitt 37
-Weder eine Bestimmung des Statuts der Agentur noch sonstige Rechte und Pflichten, welche die Agentur hat, können durch diese Vereinbarung aufgehoben oder
-eingeschränkt werden.
-Art. XII
-
-Schlussbestimmungen
-
-Abschnitt 38
-Diese Vereinbarung wird allen Mitgliedern der Agentur zur Annahme übermittelt.
-Die Annahme erfolgt durch Hinterlegung einer Annahmeurkunde beim Generaldirektor; die Vereinbarung tritt für jedes Mitglied mit der Hinterlegung seiner Annahmeurkunde in Kraft. Es wird unterstellt, dass ein Staat, in dessen Namen eine
+nahmeurkunde in Kraft. Es wird unterstellt, dass ein Staat, in dessen Namen eine
 Annahmeurkunde hinterlegt wird, in der Lage sein muss, die Bestimmungen dieser
 Vereinbarung auf Grund seiner Gesetzgebung anzuwenden. Der Generaldirektor
 übermittelt der Regierung jedes Staates, der Mitglied der Agentur ist oder wird, eine
@@ -559,7 +555,7 @@ Abschnitt 38 vorgesehenen Verfahren angenommen worden sind.
 
 Internationale Organisationen
 
-Geltungsbereich am 25. Januar 20166
+Geltungsbereich am 25. September 20195
 Vertragsstaaten
 
 Ratifikation
@@ -579,6 +575,7 @@ Bolivien
 Bosnien und Herzegowina*
 Brasilien
 Bulgarien
+Brunei*
 Chile*
 China*
 Dänemark*
@@ -603,9 +600,8 @@ Kamerun
 Kanada*
 Kasachstan
 Kolumbien
+Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Süd-)*
-Kroatien
 
 12. Februar
 1963
@@ -628,6 +624,8 @@ Kroatien
 1966
 17. Juni
 1968
+19. März
+2018
 8. Dezember 1987
 16. Juli
 1984
@@ -670,12 +668,9 @@ Kroatien
 1998
 1. Juli
 1983
+18. September 2018
 9. April
 2003
-17. Januar
-1962
-12. Februar
-1993
 
 12. Februar
 1963
@@ -698,6 +693,8 @@ Kroatien
 1966
 17. Juni
 1968
+19. März
+2018
 8. Dezember 1987
 16. Juli
 1984
@@ -740,19 +737,16 @@ Kroatien
 1998
 1. Juli
 1983
+18. September 2018
 9. April
 2003
-17. Januar
-1962
-12. Februar
-1993
 
-6
+5
 
 12
 
 AS 1970 116, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469,
-1988 1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883 und 2016 495.
+1988 1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883, 2016 495, 2019 3111.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -769,8 +763,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Süd-)*
+Kroatien
 Kuba*
 Kuwait
+Lesotho
 Lettland
 Litauen
 Luxemburg*
@@ -795,6 +792,7 @@ Norwegen
 Oman*
 Pakistan*
 Palau
+Paraguay
 Philippinen
 Polen
 Portugal*
@@ -808,14 +806,15 @@ Singapur*
 Slowakei
 Slowenien
 Spanien
-Südafrika*
-Syrien
-Tadschikistan
-Thailand*
 
+17. Januar
+1962
+12. Februar
+1993
 24. August
 1982
 15. September 1998
+16. September 2019
 5. Januar
 2000
 28. Februar
@@ -846,9 +845,14 @@ Thailand*
 29. August
 1963
 
+17. Januar
+1962
+12. Februar
+1993
 24. August
 1982
 15. September 1998
+16. September 2019
 5. Januar
 2000
 28. Februar
@@ -894,6 +898,8 @@ Thailand*
 16. April
 1963
 5. September 2013
+15. Februar
+2019
 17. Dezember 1962
 24. Juli
 1970
@@ -915,12 +921,6 @@ Thailand*
 1992 N
 21. Mai
 1984
-13. September 2002
-18. Dezember 1989
-11. Mai
-2009
-15. Mai
-1962
 
 29. August
 1963
@@ -937,6 +937,8 @@ Thailand*
 16. April
 1963
 5. September 2013
+15. Februar
+2019
 17. Dezember 1962
 24. Juli
 1970
@@ -956,12 +958,6 @@ Thailand*
 21. September 1992
 21. Mai
 1984
-13. September 2002
-18. Dezember 1989
-11. Mai
-2009
-15. Mai
-1962
 13
 
 0.192.110.127.32
@@ -976,6 +972,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Südafrika*
+Syrien
+Tadschikistan
+Thailand*
 Tschechische Republik
 Tunesien
 Türkei*
@@ -985,6 +985,12 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+13. September 2002
+18. Dezember 1989
+11. Mai
+2009
+15. Mai
+1962
 24. März
 1994 N
 28. Dezember 1967
@@ -1000,6 +1006,12 @@ Zypern
 27. Juli
 1983
 
+13. September 2002
+18. Dezember 1989
+11. Mai
+2009
+15. Mai
+1962
 27. September 1993
 28. Dezember 1967
 26. Juni
@@ -1017,16 +1029,15 @@ Zypern
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
-Atomenergie-Organisation (IAEA) unter
-www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Vorbehalte und Erklärungen
-Schweiz7
+Schweiz6
 Artikel VI Abschnitt 19 Absatz 2
 Die Schweiz behält sich die Möglichkeit vor, Gesuchen der Agentur um Aufschiebung der Aufbietung nicht stattzugeben, wobei es die Meinung hat, dass die zuständigen Bundesbehörden diese Gesuche mit Wohlwollen prüfen werden.
 
-7
+6
 
 14
 

@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accord du 1<sup>er</sup> juillet 1959 sur les privilèges et immunités de l'Agence internationale de l'énergie atomique"
 lang: "fr"
-version: "2016-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20160125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20160125-fr-pdf-a.pdf"
+version: "2019-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20190925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20190925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Entré en vigueur pour la Suisse le 16 septembre 1969
 
 (Etat le 25
 
-janvier 2016)
+septembre 2019)
 
 Attendu que le par. C de l’Art. XV du Statut de l’Agence internationale de l’énergie
 atomique2 dispose que la capacité juridique et les privilèges et immunités mentionnés dans ledit Article doivent être définis dans un accord ou des accords distincts qui
@@ -34,12 +34,12 @@ attendu que l’Assemblée générale de l’Organisation des Nations Unies, sou
 l’unification, dans la mesure du possible, des privilèges et immunités dont jouissent
 l’Organisation des Nations Unies et les diverses institutions ayant conclu un accord
 avec ladite Organisation, a adopté la Convention sur les privilèges et immunités des
-institutions spécialisées et que plusieurs Etats Membres de l’Organisation des
+institutions spécialisées et que plusieurs États Membres de l’Organisation des
 Nations Unies ont adhéré à ladite Convention;
 Le Conseil des gouverneurs
 1. A approuvé, sans engager les gouvernements représentés au Conseil, le texte ciaprès qui, d’une manière générale, reprend les dispositions de la Convention sur les
 privilèges et immunités des institutions spécialisées;
-2. Invite les Etats Membres de l’Agence à examiner cet accord et, s’ils le jugent à
+2. Invite les États Membres de l’Agence à examiner cet accord et, s’ils le jugent à
 propos, à l’accepter.
 
 RO 1970 118; FF 1969 I 217
@@ -128,7 +128,7 @@ devises détenues par elle en toute autre monnaie.
 Section 7
 Dans l’exercice des droits qui lui sont accordés en vertu de la section 6, l’Agence
 tiendra compte de toutes représentations qui lui seraient faites par le gouvernement
-de tout Etat partie au présent Accord, dans la mesure où elle estimera pouvoir y donner suite sans porter préjudice à ses propres intérêts.
+de tout État partie au présent Accord, dans la mesure où elle estimera pouvoir y donner suite sans porter préjudice à ses propres intérêts.
 Section 8
 L’Agence, ses avoirs, revenus et autres biens sont:
 a)
@@ -154,7 +154,7 @@ d’importation ou d’exportation à l’égard de ses publications.
 Section 9
 Bien que l’Agence ne revendique pas, en règle générale, l’exonération des droits
 d’accise et des taxes à la vente entrant dans le prix des biens mobiliers ou immobiliers, cependant, quand elle effectue pour son usage officiel des achats importants
-dont le prix comprend des droits et taxes de cette nature, les Etats parties au présent
+dont le prix comprend des droits et taxes de cette nature, les États parties au présent
 Accord prendront, chaque fois qu’il leur sera possible, les arrangements administratifs appropriés en vue de la remise ou du remboursement du montant de ces droits et
 taxes.
 
@@ -168,9 +168,9 @@ Organisations internationales
 Facilités de communication
 
 Section 10
-L’Agence jouit, pour ses communications officielles, sur le territoire de tout Etat
-partie au présent Accord et dans la mesure compatible avec les conventions, règlements et accords internationaux auxquels cet Etat est partie, d’un traitement non
-moins favorable que le traitement accordé par le gouvernement de cet Etat à tout
+L’Agence jouit, pour ses communications officielles, sur le territoire de tout État
+partie au présent Accord et dans la mesure compatible avec les conventions, règlements et accords internationaux auxquels cet État est partie, d’un traitement non
+moins favorable que le traitement accordé par le gouvernement de cet État à tout
 autre gouvernement, y compris à sa mission diplomatique, en matière de priorités,
 tarifs et taxes pour les postes et télécommunications, ainsi qu’en matière de tarifs de
 presse pour les informations à la presse et à la radio.
@@ -182,7 +182,7 @@ scellées qui jouiront des mêmes privilèges et immunités que les courriers et
 diplomatiques.
 La présente section ne pourra en aucune manière être interprétée comme interdisant
 l’adoption de mesures de sécurité appropriées, à déterminer par voie d’accord entre
-l’Etat partie au présent Accord et l’Agence.
+l’État partie au présent Accord et l’Agence.
 Art. V
 
 Représentants des membres
@@ -250,13 +250,13 @@ les cas où, à son avis, l’immunité empêcherait que justice soit faite et o
 peut être levée sans nuire au but pour lequel elle est accordée.
 Section 16
 Les dispositions des sections 12, 13 et 14 ne sont pas opposables aux autorités de
-l’Etat dont la personne est ressortissante ou dont elle est ou a été le représentant.
+l’État dont la personne est ressortissante ou dont elle est ou a été le représentant.
 Art. VI
 
 Fonctionnaires
 
 Section 17
-L’Agence communiquera périodiquement aux gouvernements de tous les Etats parties au présent Accord les noms des fonctionnaires auxquels s’appliquent les dispositions du présent article ainsi que celles de l’art. IX.
+L’Agence communiquera périodiquement aux gouvernements de tous les États parties au présent Accord les noms des fonctionnaires auxquels s’appliquent les dispositions du présent article ainsi que celles de l’art. IX.
 Section 18
 a) Les fonctionnaires de l’Agence:
 i)
@@ -291,10 +291,10 @@ l’art. VII du présent Accord, dans la mesure où ils leur seront nécessaires
 l’exercice effectif desdites fonctions.
 Section 19
 Les fonctionnaires de l’Agence sont exempts de toute obligation relative au service
-national. Toutefois, cette exemption sera, par rapport aux Etats dont ils sont les ressortissants, limitée à ceux des fonctionnaires de l’Agence qui, en raison de leurs
+national. Toutefois, cette exemption sera, par rapport aux États dont ils sont les ressortissants, limitée à ceux des fonctionnaires de l’Agence qui, en raison de leurs
 fonctions, auront été nommément désignés sur une liste établie par le Directeur
-général de l’Agence et approuvée par l’Etat dont ils sont les ressortissants.
-En cas d’appel au service national d’autres fonctionnaires de l’Agence, l’Etat intéressé accordera, à la demande de l’Agence, les sursis d’appel qui pourraient être
+général de l’Agence et approuvée par l’État dont ils sont les ressortissants.
+En cas d’appel au service national d’autres fonctionnaires de l’Agence, l’État intéressé accordera, à la demande de l’Agence, les sursis d’appel qui pourraient être
 nécessaires en vue d’éviter l’interruption d’un service essentiel.
 Section 20
 Outre les privilèges et immunité prévus aux sections 18 et 19, le Directeur général
@@ -319,7 +319,7 @@ de l’énergie atomique. Ac.
 immunité empêcherait que justice ne soit faite et où l’immunité peut être levée sans
 porter préjudice aux intérêts de l’Agence.
 Section 22
-L’Agence collaborera en tout temps avec les autorités compétentes des Etats Membres en vue de faciliter la bonne administration de la justice, d’assurer l’observation
+L’Agence collaborera en tout temps avec les autorités compétentes des États Membres en vue de faciliter la bonne administration de la justice, d’assurer l’observation
 des règlements de police et d’éviter tout abus auquel pourraient donner lieu les privilèges, immunités et facilités énumérés au présent article.
 Art. VII
 
@@ -370,7 +370,7 @@ rang comparable.
 Section 24
 Rien dans les al. c) et d) de la section 23 ne peut être interprété comme interdisant
 l’adoption de mesures de sécurité appropriées, à déterminer par voie d’accord entre
-tout Etat partie au présent Accord et l’Agence.
+tout État partie au présent Accord et l’Agence.
 
 7
 
@@ -387,13 +387,13 @@ Art. VIII
 Abus des privilèges
 
 Section 26
-Si un Etat partie au présent Accord estime qu’il y a eu abus d’un privilège ou d’une
-immunité accordés par le présent Accord, des consultations auront lieu entre cet Etat
+Si un État partie au présent Accord estime qu’il y a eu abus d’un privilège ou d’une
+immunité accordés par le présent Accord, des consultations auront lieu entre cet État
 et l’Agence en vue de déterminer si un tel abus s’est produit et, dans l’affirmative,
 d’essayer d’en prévenir la répétition. Si de telles consultations n’aboutissent pas à un
-résultat satisfaisant pour l’Etat et l’Agence, la question de savoir s’il y a eu abus
+résultat satisfaisant pour l’État et l’Agence, la question de savoir s’il y a eu abus
 d’un privilège ou d’une immunité sera réglée dans les conditions prévues à la section
-34. S’il est constaté qu’un tel abus s’est produit, l’Etat partie au présent Accord et
+34. S’il est constaté qu’un tel abus s’est produit, l’État partie au présent Accord et
 affecté par ledit abus aura le droit, après notification à l’Agence, de cesser
 d’accorder, dans ses rapports avec l’Agence, le bénéfice du privilège ou de l’immunité dont il aurait été fait abus. Toutefois, la suppression des privilèges et immunités
 ne doit pas gêner l’Agence dans l’exercice de ses activités principales ni l’empêcher
@@ -434,11 +434,11 @@ Section 28
 Les fonctionnaires de l’Agence ont le droit d’utiliser les laissez-passer des Nations
 Unies, conformément aux arrangements administratifs conclus entre le Directeur
 général de l’Agence et le Secrétaire général de l’Organisation des Nations Unies. Le
-Directeur général de l’Agence notifiera à chacun des Etats parties au présent Accord
+Directeur général de l’Agence notifiera à chacun des États parties au présent Accord
 les arrangements administratifs ainsi conclus.
 Section 29
 Les laissez-passer des Nations Unies délivrés aux fonctionnaires de l’Agence sont
-reconnus et acceptés comme titres valables de voyage par les Etats parties au présent
+reconnus et acceptés comme titres valables de voyage par les États parties au présent
 Accord.
 Section 30
 Les demandes de visas (lorsque des visas sont nécessaires) émanant des fonctionnaires de l’Agence titulaires de laissez-passer des Nations Unies et accompagnées d’un
@@ -484,7 +484,7 @@ A moins que, dans un cas donné, les parties ne conviennent d’avoir recours à
 autre mode de règlement, toute contestation portant sur l’interprétation ou
 l’application du présent Accord sera portée devant la Cour internationale de Justice,
 conformément au Statut de la Cour3. Si un différend s’élève entre l’Agence et un
-Etat Membre, et que les parties ne conviennent d’aucun autre mode de règlement, un
+État Membre, et que les parties ne conviennent d’aucun autre mode de règlement, un
 avis consultatif sur tout point de droit soulevé sera demandé en conformité de
 l’Art. 96 de la Charte des Nations Unies4 et de l’Art. 65 du Statut de la Cour, ainsi
 que des dispositions correspondantes de l’Accord conclu entre l’Organisation des
@@ -499,12 +499,12 @@ Les dispositions du présent Accord doivent être interprétées compte tenu des
 Section 36
 Les dispositions du présent Accord ne comportent aucune limitation et ne portent en
 rien préjudice aux privilèges et immunités qui ont été déjà ou qui pourraient être
-accordés à l’Agence par un Etat, en raison du fait que le Siège ou les bureaux régionaux de l’Agence sont situés sur le territoire de cet Etat, ou que des fonctionnaires,
+accordés à l’Agence par un État, en raison du fait que le Siège ou les bureaux régionaux de l’Agence sont situés sur le territoire de cet État, ou que des fonctionnaires,
 des experts, des produits, du matériel ou des installations appartenant à l’Agence se
 trouvent sur ledit territoire pour l’exécution de projets ou d’activités de l’Agence, y
 compris l’application de garanties à un projet de l’Agence ou autre arrangement. Le
 présent Accord ne saurait être interprété comme interdisant la conclusion entre un
-Etat partie et l’Agence d’accords additionnels tendant à l’aménagement des dispositions du présent Accord, à l’extension ou à la limitation des privilèges et immunités
+État partie et l’Agence d’accords additionnels tendant à l’aménagement des dispositions du présent Accord, à l’extension ou à la limitation des privilèges et immunités
 qu’il accorde.
 Section 37
 Aucune disposition du Statut de l’Agence ni aucun droit ou obligation que l’Agence
@@ -531,10 +531,10 @@ de l’énergie atomique. Ac.
 
 0.192.110.127.32
 
-d’acceptation est déposé au nom d’un Etat, celui-ci doit être en mesure d’appliquer,
+d’acceptation est déposé au nom d’un État, celui-ci doit être en mesure d’appliquer,
 en vertu de sa législation, les dispositions du présent Accord. Le Directeur général
 adressera une copie certifiée conforme du présent Accord au gouvernement de tout
-Etat qui est ou deviendra Membre de l’Agence, et informera tous les Membres du
+État qui est ou deviendra Membre de l’Agence, et informera tous les Membres du
 dépôt de chaque instrument d’acceptation et de la remise de tout avis de dénonciation prévu à la section 39. Tout Membre de l’Agence pourra formuler des réserves
 au présent Accord. Il ne pourra le faire que lorsqu’il déposera son instrument
 d’acceptation; le Directeur général communiquera immédiatement le texte des réserves à tous les Membres de l’Agence.
@@ -546,7 +546,7 @@ Membre y soit devenu partie, étant entendu toutefois qui si un Membre remet au
 Directeur général un avis de dénonciation, le présent Accord cesse d’être en vigueur
 à l’égard dudit Membre un an après réception de cet avis par le Directeur général.
 Section 40
-A la demande d’un tiers des Etats parties au présent Accord, le Conseil des gouverneurs de l’Agence examine s’il y a lieu d’approuver des amendements audit Accord.
+A la demande d’un tiers des États parties au présent Accord, le Conseil des gouverneurs de l’Agence examine s’il y a lieu d’approuver des amendements audit Accord.
 Les amendements approuvés par le Conseil entrent en vigueur après leur acceptation
 conformément à la procédure prévue à la section 38.
 
@@ -556,8 +556,8 @@ conformément à la procédure prévue à la section 38.
 
 Organisations internationales
 
-Champ d’application le 25 janvier 20165
-Etats parties
+Champ d’application le 25 septembre 20195
+États parties
 
 Ratification
 Adhésion (A)
@@ -575,6 +575,7 @@ Bénin
 Bolivie
 Bosnie et Herzégovine*
 Brésil
+Brunéi*
 Bulgarie
 Cameroun
 Canada*
@@ -582,13 +583,14 @@ Chili*
 Chine*
 Chypre
 Colombie
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)*
 Croatie
 Cuba*
 Danemark*
-Egypte
-Equateur
+Égypte
+Équateur
 Espagne
 Estonie
 Finlande
@@ -599,8 +601,6 @@ Inde
 Indonésie*
 Iran
 Iraq
-Irlande
-Islande
 
 13 septembre
 10 avril
@@ -613,6 +613,7 @@ Islande
 10 avril
 11 juin
 13 juin
+19 mars
 17 juin
 22 septembre
 15 juin
@@ -620,6 +621,7 @@ Islande
 16 juillet
 27 juillet
 1er juillet
+18 septembre
 9 avril
 17 janvier
 12 février
@@ -637,8 +639,6 @@ Islande
 4 juin
 21 mai
 23 novembre
-29 février
-19 mars
 
 5
 
@@ -657,6 +657,7 @@ Entrée en vigueur
 1968
 2009
 1966
+2018
 1968
 1988
 1966
@@ -664,6 +665,7 @@ Entrée en vigueur
 1984
 1983
 1983
+2018
 2003
 1962
 1993
@@ -681,8 +683,6 @@ Entrée en vigueur
 1971
 1974
 1960
-1972
-2007
 
 13 septembre
 10 avril
@@ -695,6 +695,7 @@ Entrée en vigueur
 10 avril
 11 juin
 13 juin
+19 mars
 17 juin
 22 septembre
 15 juin
@@ -702,6 +703,7 @@ Entrée en vigueur
 16 juillet
 27 juillet
 1er juillet
+18 septembre
 9 avril
 17 janvier
 12 février
@@ -719,8 +721,6 @@ Entrée en vigueur
 4 juin
 21 mai
 23 novembre
-29 février
-19 mars
 
 2002
 2003
@@ -733,6 +733,7 @@ Entrée en vigueur
 1968
 2009
 1966
+2018
 1968
 1988
 1966
@@ -740,6 +741,7 @@ Entrée en vigueur
 1984
 1983
 1983
+2018
 2003
 1962
 1993
@@ -757,11 +759,9 @@ Entrée en vigueur
 1971
 1974
 1960
-1972
-2007
 
 RO 1970 118, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469,
-1988 1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883, 2016 495.
+1988 1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883, 2016 495, 2019 3111.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -770,21 +770,24 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 Privilèges et immunités de l’Agence internationale
 de l’énergie atomique. Ac.
 
-Etats parties
+Entrée en vigueur
+
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration
 de succession (S)
 
-Entrée en vigueur
-
+Irlande
+Islande
 Italie*
 Jamaïque
 Japon
 Jordanie*
 Kazakhstan
 Koweït
+Lesotho
 Lettonie
 Lituanie
 Luxembourg*
@@ -803,6 +806,7 @@ Nouvelle-Zélande
 Oman*
 Pakistan*
 Palaos
+Paraguay
 Pays-Bas*
 Aruba
 Curaçao
@@ -818,17 +822,16 @@ Royaume-Uni
 Russie*
 Saint-Siège
 Sénégal
-Serbie
-Singapour*
-Slovaquie
-Slovénie
 
+29 février
+19 mars
 20 juin
 5 septembre
 18 avril
 27 octobre
 9 avril
 15 septembre
+16 septembre
 5 janvier
 28 février
 24 mars
@@ -847,16 +850,20 @@ Slovénie
 3 août
 16 avril
 5 septembre
+15 février
 29 août
 29 août
 29 août
 
+1972
+2007
 1985
 1967
 1963
 1982
 1998
 1998
+2019
 2000
 2001
 1972
@@ -875,16 +882,20 @@ Slovénie
 2010 A
 1963
 2013
+2019
 1963
 1963
 1963
 
+29 février
+19 mars
 20 juin
 5 septembre
 18 avril
 27 octobre
 9 avril
 15 septembre
+16 septembre
 5 janvier
 28 février
 24 mars
@@ -903,16 +914,20 @@ Slovénie
 3 août
 16 avril
 5 septembre
+15 février
 29 août
 29 août
 29 août
 
+1972
+2007
 1985
 1967
 1963
 1982
 1998
 1998
+2019
 2000
 2001
 1972
@@ -931,6 +946,7 @@ Slovénie
 2010
 1963
 2013
+2019
 1963
 1963
 1963
@@ -946,10 +962,6 @@ Slovénie
 1er juillet
 21 janvier
 15 décembre
-28 avril
-19 juillet
-10 février
-7 juillet
 
 1963
 1963
@@ -962,10 +974,6 @@ Slovénie
 1966
 1986
 2006
-1992
-1973
-1993 S
-1992 S
 
 29 août
 29 août
@@ -978,10 +986,6 @@ Slovénie
 1er juillet
 21 janvier
 15 décembre
-27 avril
-19 juillet
-27 septembre
-21 septembre
 
 1963
 1963
@@ -994,23 +998,23 @@ Slovénie
 1966
 1986
 2006
-1992
-1973
-1993
-1992
 13
 
 0.192.110.127.32
 
 Organisations internationales
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration
 de succession (S)
 
+Serbie
+Singapour*
+Slovaquie
+Slovénie
 Suède
 Suisse*
 Syrie
@@ -1021,6 +1025,10 @@ Turquie*
 Ukraine*
 Vietnam
 
+28 avril
+19 juillet
+10 février
+7 juillet
 8 septembre
 16 septembre
 18 décembre
@@ -1033,6 +1041,10 @@ Vietnam
 
 Entrée en vigueur
 
+1992
+1973
+1993 S
+1992 S
 1961
 1969
 1989
@@ -1043,6 +1055,10 @@ Entrée en vigueur
 1966
 1969
 
+27 avril
+19 juillet
+27 septembre
+21 septembre
 8 septembre
 16 septembre
 18 décembre
@@ -1053,6 +1069,10 @@ Entrée en vigueur
 5 octobre
 31 juillet
 
+1992
+1973
+1993
+1992
 1961
 1969
 1989
@@ -1065,12 +1085,12 @@ Entrée en vigueur
 
 * Réserves et déclarations;
 Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
-Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA) www.iaea.org/Publications/Documents/Conventions
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne..
+Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus
+auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
 Suisse6
-Art. VI, section 12, al. 2
+Art. VI, section 19, al. 2
 La Suisse se réserve la faculté de ne pas accorder les sursis d’appel demandés par
 l’Agence, étant entendu que ces demandes feront l’objet d’un examen bienveillant
 de la part des autorités fédérales compétentes.
