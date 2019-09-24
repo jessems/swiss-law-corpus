@@ -4,26 +4,26 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accordo del 1<sup>o</sup> luglio 1959 su i privilegi e le immunità dell'Agenzia internazionale dell'energia nucleare"
 lang: "it"
-version: "2016-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20160125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20160125-it-pdf-a.pdf"
+version: "2019-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20190925/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20190925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.192.110.127.32
 
-Traduzione1
+Traduzione
 
 Accordo
 sui privilegi e le immunità dell’Agenzia
 internazionale dell’energia nucleare
 Approvato dal Consiglio direttivo il 1° luglio 1959
-Approvato dall’Assemblea federale il 18 giugno 19692
+Approvato dall’Assemblea federale il 18 giugno 19691
 Accettato dalla Svizzera con strumento depositato il 16 settembre 1969
 Entrato in vigore per la Svizzera il 16 settembre 1969
 
-(Stato 25 gennaio 2016)
+(Stato 25 settembre 2019)
 
-Considerato che il paragrafo C dell’Articolo XV dello Statuto dell’Agenzia internazionale dell’energia nucleare3 (dappresso «Agenzia») dispone che la capacità
+Considerato che il paragrafo C dell’Articolo XV dello Statuto dell’Agenzia internazionale dell’energia nucleare2 (dappresso «Agenzia») dispone che la capacità
 giuridica, i privilegi e le immunità ivi menzionati vanno definiti in uno o più accordi
 da stipularsi tra l’Agenzia (all’uopo rappresentata dal Direttore generale su istruzioni
 del Consiglio direttivo) ed i suoi Membri;
@@ -56,10 +56,8 @@ custoditi o amministrati dall’Agenzia nel quadro delle sue mansioni statutarie
 
 RU 1970 118; FF 1969 I 121
 1
-Dal testo originale francese.
-2
 RU 1970 117
-3
+2
 RS 0.732.011
 
 1
@@ -122,8 +120,8 @@ l’Agenzia può liberamente trasferire i suoi fondi, il suo oro e le sue divise
 un paese in altro, o entro il territorio di qualsiasi paese, nonché convertire in
 qualsiasi altra moneta ogni divisa in suo possesso.
 
-Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare. Acc.
+Privilegi e immunità dell’Agenzia internazionale dell’energia nucleare.
+Acc.
 
 0.192.110.127.32
 
@@ -226,8 +224,8 @@ delle loro funzioni nell’Agenzia. Conseguentemente, un Membro ha il diritto, a
 dovere, di levare l’immunità al suo rappresentante, nei casi in cui ritenga che questa
 4
 
-Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare. Acc.
+Privilegi e immunità dell’Agenzia internazionale dell’energia nucleare.
+Acc.
 
 0.192.110.127.32
 
@@ -336,8 +334,8 @@ d)
 diritto di usare codici e di ricevere documenti o corrispondenza per corriere
 o valigie sigillate, nelle loro comunicazioni con l’Agenzia;
 
-Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare. Acc.
+Privilegi e immunità dell’Agenzia internazionale dell’energia nucleare.
+Acc.
 
 0.192.110.127.32
 
@@ -445,8 +443,8 @@ le contestazioni implicanti un funzionario o un perito dell’Agenzia, il quale,
 per la sua situazione ufficiale, gode dell’immunità, qualora quest’ultima non
 sia stata levata giusta i disposti delle sezioni 21 e 25.
 
-Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare. Acc.
+Privilegi e immunità dell’Agenzia internazionale dell’energia nucleare.
+Acc.
 
 0.192.110.127.32
 
@@ -455,7 +453,7 @@ Tranne ove le parti abbiano stabilito, per un singolo caso, di ricorrere a un al
 modo di composizione, ogni divergenza sull’interpretazione o l’applicazione del
 presente Accordo va proposta alla Corte internazionale di Giustizia, conformemente
 allo Statuto della medesima. Se una controversia insorge tra l’Agenzia e uno Stato
-Membro, e non sia prevista alcun’altra procedura, va chiesto alla Corte, in conformità dell’Art. 65 del suo Statuto4, dell’Art. 96 della Carta delle Nazioni Unite5 e delle
+Membro, e non sia prevista alcun’altra procedura, va chiesto alla Corte, in conformità dell’Art. 65 del suo Statuto3, dell’Art. 96 della Carta delle Nazioni Unite4 e delle
 relative disposizioni dell’Accordo tra l’ONU e l’Agenzia, un parere consultivo su
 tutti i punti giuridici controversi. Il parere dev’essere accettato dalle parti come
 definitivo.
@@ -487,8 +485,8 @@ L’accettazione è fatta mediante deposito, presso il Direttore generale,
 del relativo strumento; l’Accordo, rispetto a ciascun Membro, entra in vigore il
 giorno del deposito del suo strumento d’accettazione. Resta inteso che allorché un
 tale strumento è depositato a nome d’uno Stato, quest’ultimo dev’essere in grado, in
+3
 4
-5
 
 RS 0.193.501
 RS 0.120
@@ -522,12 +520,12 @@ nella sezione 38.
 
 10
 
+Privilegi e immunità dell’Agenzia internazionale dell’energia nucleare.
+Acc.
+
 0.192.110.127.32
 
-Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare. Acc.
-
-Campo d’applicazione il 25 gennaio 20166
+Campo d’applicazione il 25 settembre 20195
 Stati partecipanti
 
 Ratifica
@@ -544,6 +542,7 @@ Benin
 Bolivia
 Bosnia ed Erzegovina*
 Brasile
+Brunei*
 Bulgaria
 Camerun
 Canada*
@@ -552,6 +551,7 @@ Cile*
 Cina*
 Cipro
 Colombia
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)*
 Croazia
@@ -570,8 +570,6 @@ Giordania*
 Grecia
 India
 Indonesia*
-Iran
-Iraq
 
 10 aprile
 15 ottobre
@@ -582,6 +580,7 @@ Iraq
 10 aprile
 11 giugno
 13 giugno
+19 marzo
 17 giugno
 22 settembre
 15 giugno
@@ -590,6 +589,7 @@ Iraq
 16 luglio
 27 luglio
 1° luglio
+18 settembre
 9 aprile
 17 gennaio
 12 febbraio
@@ -608,10 +608,8 @@ Iraq
 2 novembre
 10 marzo
 4 giugno
-21 maggio
-23 novembre
 
-6
+5
 
 Entrata in vigore
 
@@ -624,6 +622,7 @@ Entrata in vigore
 1968
 2009
 1966
+2018
 1968
 1988
 1966
@@ -632,6 +631,7 @@ Entrata in vigore
 1984
 1983
 1983
+2018
 2003
 1962
 1993
@@ -650,8 +650,6 @@ Entrata in vigore
 1970
 1961
 1971
-1974
-1960
 
 10 aprile
 15 ottobre
@@ -662,6 +660,7 @@ Entrata in vigore
 10 aprile
 11 giugno
 13 giugno
+19 marzo
 17 giugno
 22 settembre
 15 giugno
@@ -670,6 +669,7 @@ Entrata in vigore
 16 luglio
 27 luglio
 1° luglio
+18 settembre
 9 aprile
 17 gennaio
 12 febbraio
@@ -688,8 +688,6 @@ Entrata in vigore
 2 novembre
 10 marzo
 4 giugno
-21 maggio
-23 novembre
 
 2003
 1963
@@ -700,6 +698,7 @@ Entrata in vigore
 1968
 2009
 1966
+2018
 1968
 1988
 1966
@@ -708,6 +707,7 @@ Entrata in vigore
 1984
 1983
 1983
+2018
 2003
 1962
 1993
@@ -726,11 +726,9 @@ Entrata in vigore
 1970
 1961
 1971
-1974
-1960
 
-RU 1970 118, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469, 1988
-1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883 e 2016 495.
+1970 118, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469, 1988
+1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883, 2016 495 e 2019 3111.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -740,6 +738,8 @@ DFAE (www.dfae.admin.ch/trattati).
 
 Organizzazioni internazionali
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -747,11 +747,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iran
+Iraq
 Irlanda
 Islanda
 Italia*
 Kazakistan
 Kuwait
+Lesotho
 Lettonia
 Lituania
 Lussemburgo*
@@ -776,6 +779,7 @@ Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan*
 Palau
+Paraguay
 Polonia
 Portogallo*
 Regno Unito
@@ -787,16 +791,15 @@ Serbia
 Singapore*
 Siria
 Slovacchia
-Slovenia
-Spagna
-Sudafrica*
-Svezia
 
+21 maggio
+23 novembre
 29 febbraio
 19 marzo
 20 giugno
 9 aprile
 15 settembre
+16 settembre
 5 gennaio
 28 febbraio
 24 marzo
@@ -817,11 +820,14 @@ Svezia
 29 agosto
 29 agosto
 
+1974
+1960
 1972
 2007
 1985
 1998
 1998
+2019
 2000
 2001
 1972
@@ -842,11 +848,14 @@ Svezia
 1963
 1963
 
+21 maggio
+23 novembre
 29 febbraio
 19 marzo
 20 giugno
 9 aprile
 15 settembre
+16 settembre
 5 gennaio
 28 febbraio
 24 marzo
@@ -867,11 +876,14 @@ Svezia
 29 agosto
 29 agosto
 
+1974
+1960
 1972
 2007
 1985
 1998
 1998
+2019
 2000
 2001
 1972
@@ -896,6 +908,7 @@ Svezia
 29 agosto
 16 aprile
 5 settembre
+15 febbraio
 24 luglio
 27 novembre
 19 settembre
@@ -907,15 +920,12 @@ Svezia
 19 luglio
 18 dicembre
 10 febbraio
-7 luglio
-21 maggio
-13 settembre
-8 settembre
 
 1963
 1963
 1963
 2013
+2019
 1970
 2006
 1961
@@ -927,15 +937,12 @@ Svezia
 1973
 1989
 1993 S
-1992 S
-1984
-2009
-1961
 
 29 agosto
 29 agosto
 16 aprile
 5 settembre
+15 febbraio
 24 luglio
 27 novembre
 19 settembre
@@ -947,15 +954,12 @@ Svezia
 19 luglio
 18 dicembre
 27 settembre
-21 settembre
-21 maggio
-13 settembre
-8 settembre
 
 1963
 1963
 1963
 2013
+2019
 1970
 2006
 1961
@@ -967,19 +971,11 @@ Svezia
 1973
 1989
 1993
-1992
-1984
-2002
-1961
 
 12
 
-Entrata in vigore
-
-0.192.110.127.32
-
-Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare. Acc.
+Privilegi e immunità dell’Agenzia internazionale dell’energia nucleare.
+Acc.
 
 Stati partecipanti
 
@@ -988,6 +984,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Slovenia
+Spagna
+Sudafrica*
+Svezia
 Svizzera*
 Tagikistan
 Thailandia*
@@ -997,6 +997,10 @@ Ucraina*
 Ungheria*
 Vietnam
 
+7 luglio
+21 maggio
+13 settembre
+8 settembre
 16 settembre
 11 maggio
 15 maggio
@@ -1006,8 +1010,14 @@ Vietnam
 14 luglio
 31 luglio
 
+0.192.110.127.32
+
 Entrata in vigore
 
+1992 S
+1984
+2009
+1961
 1969
 2009
 1962
@@ -1017,6 +1027,10 @@ Entrata in vigore
 1967
 1969
 
+21 settembre
+21 maggio
+13 settembre
+8 settembre
 16 settembre
 11 maggio
 15 maggio
@@ -1026,6 +1040,10 @@ Entrata in vigore
 14 luglio
 31 luglio
 
+1992
+1984
+2002
+1961
 1969
 2009
 1962
@@ -1037,19 +1055,19 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in inglese, può essere consultato sul sito Internet dell’Agence internationale de
-l’énergie atomique (AIEA) www.iaea.org/Publications/Documents/Conventions/ oppure
-ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+I testi in inglese possono essere consultati sul sito Internet dell'Agenzia internazionale per
+l'energia atomica (AIEA): www.iaea.org/ > Resources > Treaties, oppure ottenuti presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna
 
 Riserve e dichiarazioni
-Svizzera7
+Svizzera6
 Articolo VI sezione 19 capoverso 2
 La Svizzera si riserva la facoltà di non accordare le dispense chieste dall’Agenzia,
 rimanendo nondimeno inteso che tali domande saranno oggetto di benevolo esame
 da parte delle autorità federali competenti.
 
-7
+6
 
 Art. 2 del DF del 18 giu. 1969 (RU 1970 117).
 
