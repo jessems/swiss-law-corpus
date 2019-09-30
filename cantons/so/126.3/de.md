@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/78053/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/78059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. September 2019)
+vom 25. Oktober 2004 (Stand 1. Oktober 2019)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -3532,17 +3532,16 @@ Fr.
 LK 31
 
 LK 30
-LK
-291)
+LK 29
 
 LK
 282)
 
 LK
-275)
+274)
 
 LK
-267)
+266)
 
 )
 )
@@ -3556,8 +3555,6 @@ LK
 )
 7
 )
-8
-)
 1
 2
 
@@ -3569,9 +3566,9 @@ LK
 - Hauptabteilungsleiter/in
 - Amtsgerichtspräsident/in
 - Chef/in Amt für Finanzen
+- Chef/in Kantonale Finanzkontrolle1)
 - Hauptabteilungsleiter/in
 - Oberstaatsanwalt/anwältin
-- Chef/in Finanzkontrolle3)
 - Departementssekretär/in I
 - Hauptabteilungsleiter/in
 - OberstaatsanwaltStellvertreter/in
@@ -3594,37 +3591,38 @@ LK
 117'589
 
 - Chefarzt/ärztin
+
+112'384
+
 - Leitender/e Arzt/Ärztin
 - Chefarzt/ärztin
 - Leitender/e Arzt/Ärztin
 - Oberarzt/ärztin
 
-112'384
 107'359
 
 - Leitender/e Arzt/Ärztin
 - Oberarzt/ärztin
 
 - Schulleiter/in
-Mittel- und Berufsschule4)
+Mittel- und Berufsschule3
 
 102'509
 
 - Oberarzt/ärztin
 
 - Schulleiter/in
-Mittel- und Berufsschule6)
+Mittel- und Berufsschule5)
 
 97'834
 
 - Schulleiter/in
-Mittel- und Berufsschule8)
+Mittel- und Berufsschule7)
 
 93'330
 
-LK 29 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
-LK 28 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
-Eingefügt am 26. September 2006.
+Eingefügt in LK 29 am 24. September 2019.
+LK 28 Spalte 1 (Personal der Verwaltung) Fassung vom 24. September 2019.
 Fassung vom 20. Juni 2011.
 LK 27 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 Fassung vom 20. Juni 2011.
@@ -8175,6 +8173,7 @@ Bst. d);
 - 30. April 2019 am 1. Mai 2019;
 - 21. Mai 2019 am 1. Juni 2019;
 - 18. Juni 2019 am 1. August 2019;
-- 13. August 2019 am 1. September 2019.
+- 13. August 2019 am 1. September 2019;
+- 24. September 2019 am 1. Oktober 2019.
 
 155
