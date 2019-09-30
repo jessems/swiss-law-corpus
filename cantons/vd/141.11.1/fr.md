@@ -1,943 +1,409 @@
 ---
 jurisdiction: "VD"
 number: "141.11.1"
-title: "RÈGLEMENT d'application de la nouvelle loi sur le droit de cité vaudois"
+title: "RÈGLEMENT d'application de la loi du 19 décembre 2017 sur le droit de cité vaudois"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/136444/fr"
+version: "2019-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/141.11.1?id=67bea363-8e2c-448e-8705-5a295b29de9d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24368"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2018 (Actuelle)
-
 RÈGLEMENT
-141.11.1
-d'application de la loi du 19 décembre 2017 sur le
-droit de cité vaudois
+
+d'application de la loi du 19 décembre 2017 sur le droit de cité vaudois
+
 (RLDCV)
+
 du 21 mars 2018
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale sur la nationalité suisse du 20 juin 2014[A] et son ordonnance
-du 17 juin 2016[B]
-vu la loi du 19 décembre 2017 sur le droit de cité vaudois[C]
+
+vu la loi fédérale sur la nationalité suisse du 20 juin 2014[^1] et son ordonnance du 17 juin 2016[^2]
+
+vu la loi du 19 décembre 2017 sur le droit de cité vaudois[^3]
+
 vu le préavis du Département de l'économie, de l'innovation et du sport
 
 arrête
-[A] Loi fédérale du 20.06.2014 sur la nationalité suisse (RS 141.0)
 
-[B] Ordonnance du 17.06.2016 sur la nationalité suisse (RS 141.01)
+# Titre I DISPOSITIONS GENERALES
 
-[C] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+###### Art. 1 Objet
 
-Titre I
-Art. 1
+<sup>1</sup> Le présent règlement a pour objet de préciser les dispositions prévues par la loi du 19 décembre 2017 sur le droit de cité vaudois[^3] (désignée dans le présent règlement par " LDCV ") et de fixer les modalités de sa mise en œuvre.
 
-DISPOSITIONS GENERALES
-Objet
+###### Art. 2 Autorités compétentes
 
-1 Le présent règlement a pour objet de préciser les dispositions prévues par la loi
+<sup>1</sup> Le secteur des naturalisations du service cantonal[^4] dont relève le droit de cité (désignés respectivement dans le présent règlement par " le Secteur " et " le Service ") est l'autorité cantonale compétente pour instruire les procédures découlant de la LDCV[^3] .
 
-du 19 décembre 2017 sur le droit de cité vaudois[C] (désignée dans le présent règlement
-par " LDCV ") et de fixer les modalités de sa mise en œuvre.
-[C] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+<sup>2</sup> Le département dont relève le droit de cité (désigné dans le présent règlement par " le Département ")[^5] délègue au Service, respectivement au responsable du Secteur, ses compétences découlant de la LDCV.
 
-Art. 2
+<sup>3</sup> Le Service peut édicter des directives pour appliquer ou préciser le présent règlement.
 
-Autorités compétentes
+###### Art. 3 Communication de la décision
 
-1 Le secteur des naturalisations du service cantonal[D] dont relève le droit de cité
+<sup>1</sup> Le Service[^4] communique pour le Conseil d'Etat, dans le cadre de la naturalisation ordinaire, la décision d'octroi du droit de cité à l'autorité fédérale en vue de l'obtention de l'autorisation fédérale.
 
-(désignés respectivement dans le présent règlement par " le Secteur " et " le Service ")
-est l'autorité cantonale compétente pour instruire les procédures découlant de la
-LDCV[C] .
+<sup>2</sup> Il communique la décision d'octroi du droit de cité et de la bourgeoisie à un Confédéré à l'état civil vaudois.
 
-1
+<sup>3</sup> Il communique la décision de naturalisation à l'état civil vaudois, au Service de la sécurité civile et militaire du Canton de Vaud, au Service des statistiques fédérales ainsi qu'à la municipalité concernée.
 
-2 Le département dont relève le droit de cité (désigné dans le présent règlement par " le
+<sup>4</sup> Ces communications peuvent se faire par courrier postal ou par voie électronique.
 
-Département ")[E] délègue au Service, respectivement au responsable du Secteur, ses
-compétences découlant de la LDCV.
+###### Art. 4 Protection des données personnelles et assistance administrative
 
-3 Le Service peut édicter des directives pour appliquer ou préciser le présent règlement.
+<sup>1</sup> Le Service[^4] et les autorités communales compétentes pour collecter et traiter les données sensibles et les profils de personnalité, y compris la biographie, s'assurent de l'utilité de la démarche dans le cadre de l'accomplissement de leurs tâches.
 
-[C] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
-[D] Le Secteur naturalisation du Service de la population
+<sup>2</sup> Les catégories de données personnelles non sensibles traitées sont :
 
-[E] Actuellement Département de l'économie, de l'innovation et du sport
+- a. les noms, prénoms, date de naissance, lieu de naissance, état civil, nationalités ;
+- b. les filiations ascendante et descendante ;
+- c. l'historique des domiciles des dix dernières années et ceux durant toute la procédure de naturalisation ;
+- d. les adresses postales et coordonnées de contact (courriel, téléphone) ;
+- e. la date d'arrivée dans le canton de Vaud ;
+- f. le type d'autorisation relevant du droit des étrangers, le numéro Symic et le parcours migratoire ;
+- g. la durée du séjour en Suisse ;
+- h. le respect des valeurs de la Constitution ;
+- i. les compétences linguistiques ;
+- j. la participation à la vie économique ou l'acquisition d'une formation ;
+- k. les profession, employeur, formations acquises ou en cours ;
+- l. l'encouragement et le soutien de l'intégration des membres de la famille ;
+- m. les activités sociales et culturelles ;
+- n. les relations sociales ;
+- o. la biographie.
 
-Art. 3
+<sup>3</sup> Les droits d'accès sont réservés aux autorités et personnes compétentes en vertu de la LDCV[^3] .
 
-Communication de la décision
+<sup>4</sup> Les données sont traitées via un système d'information du Service. Seules les personnes autorisées du Service y ont accès.
 
-1 Le Service[D] communique pour le Conseil d'Etat, dans le cadre de la naturalisation
+<sup>5</sup> La consultation d'informations relatives aux données portant sur la situation pénale et d'assistance sociale du requérant doit être portée à la connaissance de ce dernier par l'autorité consultante.
 
-ordinaire, la décision d'octroi du droit de cité à l'autorité fédérale en vue de l'obtention de
-l'autorisation fédérale.
-2 Il communique la décision d'octroi du droit de cité et de la bourgeoisie à un Confédéré
+<sup>6</sup> Aucune copie du rapport d'enquête ne peut être conservée par la municipalité lorsqu'elle le restitue au Service.
 
-à l'état civil vaudois.
+# Titre II NATURALISATION ORDINAIRE
 
-3 Il communique la décision de naturalisation à l'état civil vaudois, au Service de la
+## Chapitre I Conditions matérielles
 
-sécurité civile et militaire du Canton de Vaud, au Service des statistiques fédérales ainsi
-qu'à la municipalité concernée.
-4 Ces communications peuvent se faire par courrier postal ou par voie électronique.
+###### Art. 5 Cadre linguistique
 
-[D] Le Secteur naturalisation du Service de la population
+<sup>1</sup> Le Service[^4] établit les formules officielles, notamment la demande de naturalisation, le rapport d'enquête, le préavis municipal et l'avis de clôture en français.
 
-Art. 4
+<sup>2</sup> Le requérant produit, sur requête du Secteur, les pièces ou éléments justificatifs de ses compétences en français.
 
-Protection des données personnelles et assistance administrative
+<sup>3</sup> L'autorité de surveillance veille à ce que le niveau de français pratiqué par les autorités communales dans la procédure, notamment lors des tests, des évaluations, des auditions et l'établissement de documents administratifs, ne soit pas plus élevé que les exigences linguistiques légales.
 
-1 Le Service[D] et les autorités communales compétentes pour collecter et traiter les
+###### Art. 6 Test de connaissances élémentaires
 
-données sensibles et les profils de personnalité, y compris la biographie, s'assurent de
-l'utilité de la démarche dans le cadre de l'accomplissement de leurs tâches.
-2 Les catégories de données personnelles non sensibles traitées sont :
+<sup>1</sup> En principe, le test de connaissances élémentaires se fait sous la forme écrite.
 
-a.
+<sup>2</sup> Le Service[^4] peut, dans le cadre de l'application de l'article 29 alinéa 3 LDCV[^3] , imposer la forme orale. La forme orale est notamment requise lorsque le requérant a la capacité de passer un test mais que la forme écrite serait inadaptée, ou lorsqu'il a passé trois fois le test écrit sans atteindre le pourcentage de réponses correctes visé à l'article 8 du présent règlement.
 
-les noms, prénoms, date de naissance, lieu de naissance, état civil, nationalités ;
+<sup>3</sup> Lorsque le test oral est requis, la municipalité ou l'autorité déléguée telle que définie à l'article 19 alinéa 1 évalue les connaissances élémentaires du requérant lors de l'audition. Cette évaluation prend la forme d'un entretien respectant les modalités de l'article 7 du présent règlement.
 
-b.
+<sup>4</sup> Les requérants ayant suivi leur scolarité obligatoire en Suisse sont dispensés du test de connaissances élémentaires, sous réserve de l'article 20 alinéa 2 LDCV.
 
-les filiations ascendante et descendante ;
+<sup>5</sup> Si en cours de procédure il apparaît que le requérant présente l'un des cas de dérogations de l'article 9 OLN[^2] de nature à l'empêcher de se soumettre au test de connaissances élémentaires, la municipalité l'en dispense avec l'accord préalable du Service.
 
-c.
+###### Art. 7 Modalités du test
 
-l'historique des domiciles des dix dernières années et ceux durant toute la
-procédure de naturalisation ;
+<sup>1</sup> L'autorité de surveillance fournit aux communes la liste officielle des questions du test de connaissances élémentaires pour les échelons Suisse et cantonal.
 
-d.
+<sup>2</sup> Chaque commune vaudoise élabore sa liste officielle de questions/réponses relatives à l'échelon local, en veillant au respect du niveau de langue requis par l'article 17 LDCV[^3] . L'autorité communale soumet à l'autorité de surveillance, pour validation, cette liste officielle de questions.
 
-les adresses postales et coordonnées de contact (courriel, téléphone) ;
+<sup>3</sup> L'autorité de surveillance s'assure que le principe d'égalité de traitement soit respecté entre les communes vaudoises au moment du choix des questions du test de connaissances parmi celles des listes officielles cantonale et communales.
 
-e.
+<sup>4</sup> Le test de connaissances élémentaires se fait sous la forme d'un questionnaire à choix multiples.
 
-la date d'arrivée dans le canton de Vaud ;
+<sup>5</sup> Le test oral consiste en la retransmission orale du test écrit au requérant, dont les réponses seront immédiatement reportées dans un procès-verbal, qui sera signé tant par le requérant que par l'autorité communale quel que soit le résultat du test.
 
-f.
+<sup>6</sup> Les questions du test de connaissances élémentaires sont réparties, dans chaque échelon, à parts égales en quatre catégories, à savoir les particularités géographiques, historiques, politiques et sociales.
 
-le type d'autorisation relevant du droit des étrangers, le numéro Symic et le
-parcours migratoire ;
+<sup>7</sup> Les modalités du déroulement du test de connaissances élémentaires sont réglées par l'autorité de surveillance par voie de directives.
 
-g.
+###### Art. 8 Evaluation du test
 
-la durée du séjour en Suisse ;
+<sup>1</sup> A partir de 70% de réponses correctes au test de connaissances élémentaires, la commune consigne le résultat obtenu dans le rapport d'enquête. Si le résultat est inférieur à 70%, la commune invite le requérant à repasser le test de connaissances élémentaires.
 
-2
+<sup>2</sup> Le requérant a la possibilité de se présenter plusieurs fois au test de connaissances élémentaires afin de tenter d'améliorer son résultat, mais au maximum trois fois. Le meilleur des résultats est consigné dans le rapport d'enquête.
 
-h.
+<sup>3</sup> En cas de dispense du test de connaissances élémentaires, l'autorité cantonale ou la municipalité consigne cette dispense et ses motifs dans le rapport d'enquête.
 
-le respect des valeurs de la Constitution ;
+<sup>4</sup> Le test écrit ou le procès-verbal du test oral comprenant les questions/réponses posées ainsi que les réponses du requérant doit figurer en pièce annexe au rapport d'enquête.
 
-i.
+<sup>5</sup> Si malgré trois convocations, le requérant ne s'est toujours pas présenté au test, la commune constate et consigne dans le rapport d'enquête que la condition portant sur les connaissances élémentaires n'est pas remplie et poursuit l'instruction conformément à l'article 31 alinéa 2 LDCV[^3] .
 
-les compétences linguistiques ;
+###### Art. 9 Préparation au test
 
-j.
+<sup>1</sup> Les autorités communales et cantonale veillent à ce que le requérant ait connaissance des moyens de préparation mis à sa disposition pour le test de connaissances élémentaires.
 
-la participation à la vie économique ou l'acquisition d'une formation ;
+<sup>2</sup> Le Service[^4] , respectivement les communes, garantissent la mise à disposition d'instruments adéquats à l'acquisition des connaissances élémentaires aux échelons suisse, cantonal et respectivement local, en mettant gratuitement à disposition du requérant une information accessible au moins au format papier.
 
-k.
+<sup>3</sup> Cette information reprend la liste officielle cantonale, respectivement la liste officielle communale, d'où seront tirées les questions du test de connaissances élémentaires. Elle permet au requérant qui utilise ces outils d'acquérir les connaissances nécessaires pour se préparer au test de connaissances élémentaires.
 
-les profession, employeur, formations acquises ou en cours ;
+<sup>4</sup> Le Service peut en outre mandater certaines associations pour dispenser des cours en lien avec la préparation au test de connaissances élémentaires.
 
-l.
+## Chapitre II Procédure
 
-l'encouragement et le soutien de l'intégration des membres de la famille ;
+### Section I En général
 
-m.
+###### Art. 10 Ouverture de la procédure
 
-les activités sociales et culturelles ;
+<sup>1</sup> Dans les dix jours de sa saisine, la municipalité informe le requérant de l'ouverture de la procédure au niveau communal et l'informe des instruments de formation mis à sa disposition par le canton et la commune.
 
-n.
+<sup>2</sup> Dans les six mois à compter de sa saisine, la municipalité doit faire passer le test de connaissances élémentaires au requérant, lequel doit être convoqué au minimum trois mois à l'avance pour la première fois.
 
-les relations sociales ;
+###### Art. 11 Modalités du rapport d'enquête
 
-o.
+<sup>1</sup> Le modèle du rapport d'enquête est identique pour toutes les communes. Il est transmis, suivi et géré directement par le Service[^4] .
 
-la biographie.
+<sup>2</sup> Le rapport d'enquête ne comporte pas d'autres données sur l'identité du requérant que les nom, prénom, date de naissance, état civil et nationalité. (art. 17 OLN[^2] )
 
-3 Les droits d'accès sont réservés aux autorités et personnes compétentes en vertu de
+<sup>3</sup> Il ne comporte que des informations jugées utiles à l'analyse du respect des conditions de naturalisation, conformément au respect de la protection des données.
 
-la LDCV[C] .
+<sup>4</sup> Il est complété au fur et à mesure de l'avancement du dossier par les diverses autorités compétentes.
 
-4 Les données sont traitées via un système d'information du Service. Seules les
+<sup>5</sup> Si la demande de naturalisation comprend plusieurs membres de la même famille, le rapport renseigne sur chacun des requérants.
 
-personnes autorisées du Service y ont accès.
+<sup>6</sup> Le rapport d'enquête est lié à la procédure qu'il accompagne. En cas de nouvelle demande, un nouveau rapport d'enquête doit être établi.
 
-5 La consultation d'informations relatives aux données portant sur la situation pénale et
+###### Art. 12 Autorités compétentes dans le cadre de l'établissement du rapport d'enquête
 
-d'assistance sociale du requérant doit être portée à la connaissance de ce dernier par
-l'autorité consultante.
-6 Aucune copie du rapport d'enquête ne peut être conservée par la municipalité
+<sup>1</sup> Le rapport d'enquête est rempli par le Service[^4] , la municipalité et le Secrétariat d'Etat aux migrations.
 
-lorsqu'elle le restitue au Service.
+###### Art. 13 Contenu du rapport d'enquête
 
-[C] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+<sup>1</sup> Le rapport d'enquête doit être établi dans tous les cas et tous ses champs doivent être complétés.
 
-[D] Le Secteur naturalisation du Service de la population
+<sup>2</sup> Le contenu du rapport d'enquête est précisé par le Service[^4] au moyen de directives.
 
-Titre II
+### Section II Phase cantonale
 
-NATURALISATION ORDINAIRE
+###### Art. 14 Dépôt
 
-Chapitre I
+<sup>1</sup> La formule officielle servant au dépôt de la demande de naturalisation est établie par le Service[^4] qui la met gratuitement à disposition des communes.
 
-Conditions matérielles
+<sup>2</sup> Elle est mise à disposition du requérant par la commune au format papier ou par le Service au format électronique. La commune est l'autorité compétente pour fournir les informations nécessaires à la naturalisation et orienter le requérant.
 
-Art. 5
+###### Art. 15 Contenu de la formule officielle de demande de naturalisation
 
-Cadre linguistique
+<sup>1</sup> La formule officielle comporte les rubriques suivantes :
 
-1 Le Service[D] établit les formules officielles, notamment la demande de naturalisation,
+- a. informations sur l'identité civile du requérant, soit nom, prénom, date de naissance, état civil et nationalité, ainsi que sur l'identité de son conjoint et de ses enfants, cas échéant ;
+- b. informations sur le lieu de résidence et la situation (socio-professionnelle) du conjoint et des enfants, cas échéant ;
+- c. curriculum vitae du requérant : lieux de résidence, parcours scolaire, formation et profession ;
+- d. avis relatif à la consultation et à l'utilisation par l'autorité cantonale compétente des informations du casier judiciaire informatique Vostra et juridiction pénale des mineurs ;
+- e. avis relatif à la consultation et à l'utilisation par l'autorité cantonale compétente des informations liées à l'assistance sociale ;
+- f. avis relatif à aux obligations découlant du devoir de collaboration et aux conséquences en cas de non-respect.
 
-le rapport d'enquête, le préavis municipal et l'avis de clôture en français.
+<sup>2</sup> La formule contient également, en pièces jointes, les justificatifs demandés au requérant.
 
-2 Le requérant produit, sur requête du Secteur, les pièces ou éléments justificatifs de ses
+###### Art. 16 Consultation et utilisation du casier judiciaire informatique VOSTRA, de la juridiction pénale et des données relevant des interventions policières
 
-compétences en français.
+<sup>1</sup> Le Secteur consulte le casier judiciaire informatique VOSTRA pour valider ou invalider dans le rapport d'enquête la réalisation du critère de respect de la sécurité et de l'ordre public. Il consulte également ce casier à réception de l'autorisation fédérale et, en cas de besoin, à n'importe quel moment au cours de la procédure.
 
-3 L'autorité de surveillance veille à ce que le niveau de français pratiqué par les autorités
+<sup>2</sup> De même, il est l'autorité compétente pour consulter la juridiction pénale des mineurs du canton et, en cas de nécessité, celle d'autres cantons, ainsi que pour compléter le rapport de la même façon que pour les personnes majeures.
 
-communales dans la procédure, notamment lors des tests, des évaluations, des
-auditions et l'établissement de documents administratifs, ne soit pas plus élevé que les
-exigences linguistiques légales.
+<sup>3</sup> Pour les mineurs, une attestation de la juridiction pénale des mineurs est systématiquement demandée afin de recueillir les informations couvrant la période allant de 12 à 17 ans.
 
-3
+<sup>4</sup> Le Secteur est également l'autorité compétente pour obtenir auprès de la Police cantonale des informations sur d'éventuelles interventions policières.
 
-[D] Le Secteur naturalisation du Service de la population
+<sup>5</sup> Si le requérant refuse d'autoriser le Secteur à consulter le casier judiciaire informatisé Vostra ou des juridictions pénales des mineurs compétentes, il ne sera pas entré en matière sur la demande de naturalisation.
 
-Art. 6
+<sup>6</sup> En cas de procédure pénale en cours à l'encontre du requérant, le Secteur suspend la procédure de naturalisation jusqu'à la clôture définitive de la procédure par la justice pénale.
 
-Test de connaissances élémentaires
+<sup>7</sup> Les données ainsi recueillies sont réservées à un usage interne au Service.
 
-1 En principe, le test de connaissances élémentaires se fait sous la forme écrite.
-2 Le Service[D] peut, dans le cadre de l'application de l'article 29 alinéa 3 LDCV[C] , imposer
+###### Art. 17 Participation à la vie économique et acquisition d'une formation
 
-la forme orale. La forme orale est notamment requise lorsque le requérant a la capacité
-de passer un test mais que la forme écrite serait inadaptée, ou lorsqu'il a passé trois
-fois le test écrit sans atteindre le pourcentage de réponses correctes visé à l'article 8 du
-présent règlement.
-3 Lorsque le test oral est requis, la municipalité ou l'autorité déléguée telle que définie à
+<sup>1</sup> Le Secteur consulte la base de données de l'autorité compétente pour l'attribution de l'aide sociale afin de vérifier que le requérant n'ait pas reçu d'aide sociale dans les trois années précédant le dépôt de la demande et durant tout le temps de la procédure.
 
-l'article 19 alinéa 1 évalue les connaissances élémentaires du requérant lors de
-l'audition. Cette évaluation prend la forme d'un entretien respectant les modalités de
-l'article 7 du présent règlement.
+<sup>2</sup> En cas de résidence dans un autre canton dans les trois années précédant le dépôt de la demande, le Secteur consulte directement les services sociaux du ou des canton(s) concerné(s).
 
-4 Les requérants ayant suivi leur scolarité obligatoire en Suisse sont dispensés du test
+<sup>3</sup> Si le requérant refuse d'autoriser le Secteur à consulter la base des données ou l'autorité concernées, il est tenu de fournir lui-même les attestations des services sociaux compétents pour les trois années précédent le dépôt de sa demande et à tout moment de sa procédure.
 
-de connaissances élémentaires, sous réserve de l'article 20 alinéa 2 LDCV.
+<sup>4</sup> Le requérant collabore à l'application d'office de l'article 12 alinéa 2 LN[^1] par le Secteur en lui fournissant tous les documents nécessaires à l'analyse de ses circonstances personnelles.
 
-5 Si en cours de procédure il apparaît que le requérant présente l'un des cas de
+<sup>5</sup> Le Secteur se réserve le droit de requérir lui-même ces informations, procéder à des vérifications ou demander des renseignements complémentaires auprès des administrations concernées, que ce soit au sein du canton ou auprès d'autres cantons.
 
-dérogations de l'article 9 OLN[B] de nature à l'empêcher de se soumettre au test de
-connaissances élémentaires, la municipalité l'en dispense avec l'accord préalable du
-Service.
-[B] Ordonnance du 17.06.2016 sur la nationalité suisse (RS 141.01)
-[C] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+<sup>6</sup> Les données recueillies dans le cadre de l'application du présent article sont conservées à l'usage interne du Service. Seule l'information relative à la réalisation de la condition de participation à la vie économique est retranscrite dans le rapport d'enquête.
 
-[D] Le Secteur naturalisation du Service de la population
+<sup>7</sup> Le requérant en cours d'acquisition d'une formation fournit au Secteur, spontanément ou sur requête, les documents attestant de cet état de fait. Seule l'information relative à la réalisation de la condition d'acquisition d'une formation est retranscrite dans le rapport d'enquête.
 
-Art. 7
+###### Art. 18 Attestation de compétences linguistiques
 
-Modalités du test
+<sup>1</sup> Le requérant doit présenter une attestation relative à ses compétences linguistiques en français conformes aux exigences fixées par le droit fédéral, excepté dans les cas prévus aux articles 6 et 9 OLN[^2] .
 
-1 L'autorité de surveillance fournit aux communes la liste officielle des questions du test
+<sup>2</sup> La forme et la durée de validité des attestations sont réglées par le droit fédéral.
 
-de connaissances élémentaires pour les échelons Suisse et cantonal.
+<sup>3</sup> Le Service requiert les documents justifiant de l'application des articles 6 et 9 OLN.
 
-2 Chaque commune vaudoise élabore sa liste officielle de questions/réponses relatives
+### Section III Phase communale : rapport d'enquête et test des connaissances élémentaires
 
-à l'échelon local, en veillant au respect du niveau de langue requis par l'article 17 LDCV[C]
-. L'autorité communale soumet à l'autorité de surveillance, pour validation, cette liste
-officielle de questions.
-3 L'autorité de surveillance s'assure que le principe d'égalité de traitement soit respecté
+###### Art. 19 Délégation des compétences de la municipalité
 
-entre les communes vaudoises au moment du choix des questions du test de
-connaissances parmi celles des listes officielles cantonale et communales.
+<sup>1</sup> Lorsque la municipalité choisit de déléguer certaines tâches à l'une des entités désignées à l'article 30 alinéa 2 LDCV[^3] (désignée dans le présent règlement par " autorité déléguée "), elle doit le faire par décision municipale valable pour la législature ou jusqu'à nouvelle décision municipale.
 
-4 Le test de connaissances élémentaires se fait sous la forme d'un questionnaire à choix
+<sup>2</sup> Cette délégation porte sur l'instruction de tout ou partie des conditions matérielles énumérées par l'article 31 alinéa 1 LDCV.
 
-multiples.
+<sup>3</sup> En cas de délégation à un de ses membres, la municipalité décide des compétences de ce dernier et du cadre de l'instruction.
 
-4
+<sup>4</sup> En cas de délégation à une commission issue du conseil communal ou général, la municipalité nomme la commission, décide des compétences et du mode de fonctionnement de celle-ci.
 
-5 Le test oral consiste en la retransmission orale du test écrit au requérant, dont les
+<sup>5</sup> La délégation à un corps de police intercommunal ne peut porter que sur la rédaction du rapport d'enquête.
 
-réponses seront immédiatement reportées dans un procès-verbal, qui sera signé tant
-par le requérant que par l'autorité communale quel que soit le résultat du test.
-6 Les questions du test de connaissances élémentaires sont réparties, dans chaque
+###### Art. 20 Collecte des informations
 
-échelon, à parts égales en quatre catégories, à savoir les particularités géographiques,
-historiques, politiques et sociales.
-7 Les modalités du déroulement du test de connaissances élémentaires sont réglées par
+<sup>1</sup> La municipalité peut déléguer tout ou partie de la collecte des informations et de la rédaction du rapport d'enquête. Cette délégation peut se faire exclusivement à l'une ou plusieurs des entités suivantes (désignées dans le présent règlement par " autorités d'enquête "):
 
-l'autorité de surveillance par voie de directives.
+- a. police municipale ;
+- b. assistants de sécurité publique assermentés (ASP) ;
+- c. employés communaux assermentés ou administration communale ;
+- d. corps de police intercommunal.
 
-[C] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+<sup>2</sup> Les délégations visées à l'alinéa 1 du présent article sont décidées en début de législature et ne sont, en principe, pas modifiables avant la prochaine législature.
 
-Art. 8
+<sup>3</sup> La municipalité ou l'autorité d'enquête convoque chaque requérant pour un entretien visant à collecter les informations utiles au rapport d'enquête. Les mineurs sont accompagnés d'un représentant légal.
 
-Evaluation du test
+<sup>4</sup> Au plus tard au moment de la convocation, le requérant est informé sur le but et le déroulement de l'entretien, ainsi que sur les pièces justificatives qu'il doit produire préalablement.
 
-1 A partir de 70% de réponses correctes au test de connaissances élémentaires, la
+<sup>5</sup> Une fois sa collecte d'informations terminée, la municipalité ou l'autorité d'enquête reporte les informations dans le rapport d'enquête, joint les pièces justificatives en annexe, signe et date le document, puis le transmet à fins d'examen selon l'article 21 du présent règlement.
 
-commune consigne le résultat obtenu dans le rapport d'enquête. Si le résultat est
-inférieur à 70%, la commune invite le requérant à repasser le test de connaissances
-élémentaires.
-2 Le requérant a la possibilité de se présenter plusieurs fois au test de connaissances
+###### Art. 21 Examen de la demande
 
-élémentaires afin de tenter d'améliorer son résultat, mais au maximum trois fois. Le
-meilleur des résultats est consigné dans le rapport d'enquête.
+<sup>1</sup> Dans le mois suivant la réception du rapport d'enquête, la municipalité ou l'autorité déléguée procède à l'examen des conditions de l'article 31 LDCV en optant pour l'une des options suivantes :
 
-3 En cas de dispense du test de connaissances élémentaires, l'autorité cantonale ou la
+- a. en se basant uniquement sur le rapport d'enquête intégralement établi par l'autorité d'enquête selon l'article 20, qu'elle peut toutefois compléter en cas de doute par le biais d'une audition facultative, ou
+- b. en se basant sur le rapport d'enquête partiellement établi par l'autorité d'enquête selon l'article 20, qu'elle doit alors compléter par le biais d'une audition obligatoire.
 
-municipalité consigne cette dispense et ses motifs dans le rapport d'enquête.
+<sup>2</sup> En cas d'audition, un procès-verbal doit obligatoirement être dressé et joint au rapport d'enquête.
 
-4 Le test écrit ou le procès-verbal du test oral comprenant les questions/réponses
+<sup>3</sup> La municipalité ou l'autorité déléguée délivre l'avis de clôture juste après l'audition ou, dans le cas de l'alinéa 1 lettre a du présent article, juste après sa décision de renoncer à l'audition.
 
-posées ainsi que les réponses du requérant doit figurer en pièce annexe au rapport
-d'enquête.
-5 Si malgré trois convocations, le requérant ne s'est toujours pas présenté au test, la
+###### Art. 22 Avis de clôture
 
-commune constate et consigne dans le rapport d'enquête que la condition portant sur
-les connaissances élémentaires n'est pas remplie et poursuit l'instruction
-conformément à l'article 31 alinéa 2 LDCV[C] .
-[C] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+<sup>1</sup> Le Service[^4] établit et fournit à la municipalité la formule de l'avis de clôture.
 
-Art. 9
+<sup>2</sup> L'avis de clôture ne contient aucune information quant au contenu de la future décision municipale.
 
-Préparation au test
+###### Art. 23 Préavis de l'autorité déléguée
 
-1 Les autorités communales et cantonale veillent à ce que le requérant ait connaissance
+<sup>1</sup> Si une autorité a été déléguée, elle rend son préavis à la municipalité dans un délai d'un mois dès l'avis de clôture.
 
-des moyens de préparation mis à sa disposition pour le test de connaissances
-élémentaires.
+<sup>2</sup> La municipalité n'est pas tenue par le préavis de l'autorité déléguée.
 
-2 Le Service[D] , respectivement les communes, garantissent la mise à disposition
+###### Art. 24 Préavis de décision municipale
 
-d'instruments adéquats à l'acquisition des connaissances élémentaires aux échelons
-suisse, cantonal et respectivement local, en mettant gratuitement à disposition du
-requérant une information accessible au moins au format papier.
+<sup>1</sup> La municipalité doit soumettre le rapport d'enquête complet et actuel et son préavis motivé au Service[^4] .
 
-5
+<sup>2</sup> Sans nouvelles du Service dans un délai de trente jours, la municipalité part du principe que sa proposition de décision est validée et que le rapport d'enquête est complet.
 
-3 Cette information reprend la liste officielle cantonale, respectivement la liste officielle
+<sup>3</sup> S'il constate des lacunes dans le rapport d'enquête, le Service le retourne à la municipalité avec instruction de le compléter.
 
-communale, d'où seront tirées les questions du test de connaissances élémentaires.
-Elle permet au requérant qui utilise ces outils d'acquérir les connaissances nécessaires
-pour se préparer au test de connaissances élémentaires.
-4 Le Service peut en outre mandater certaines associations pour dispenser des cours en
+###### Art. 25 Décision municipale
 
-lien avec la préparation au test de connaissances élémentaires.
-[D] Le Secteur naturalisation du Service de la population
+<sup>1</sup> Après réception de la prise de position du Service[^4] prévue à l'article 24, la municipalité rend une décision motivée de refus de la bourgeoisie ou un préavis positif d'octroi qu'elle joint au rapport d'enquête avant d'être transmis au Service.
 
-Chapitre II
+<sup>2</sup> En cas de décision de refus, la municipalité attend l'entrée en force de sa décision pour restituer le rapport d'enquête au Service.
 
-Procédure
+### Section IV Reprise de la phase cantonale
 
-Section I
+###### Art. 26 Avis au requérant
 
-En général
+<sup>1</sup> Le Service[^4] avise le requérant du préavis positif du Conseil d'Etat et l'informe des étapes à venir.
 
-Art. 10
+<sup>2</sup> Le Service rappelle au requérant qu'il lui appartient de communiquer tout changement dans sa situation jusqu'à sa prestation de serment.
 
-Ouverture de la procédure
+<sup>3</sup> Le Service rappelle au requérant que les conditions de naturalisation doivent être respectées jusqu'à l'entrée en force de la décision cantonale de naturalisation et qu'il se réserve le droit de procéder à d'éventuels contrôles en lien avec la demande de naturalisation.
 
-1 Dans les dix jours de sa saisine, la municipalité informe le requérant de l'ouverture de
+### Section V Phase finale
 
-la procédure au niveau communal et l'informe des instruments de formation mis à sa
-disposition par le canton et la commune.
+###### Art. 27 Prestation de serment
 
-2 Dans les six mois à compter de sa saisine, la municipalité doit faire passer le test de
+<sup>1</sup> Le Service[^4] se réserve le droit de contrôler la réalisation des autres conditions formelles et matérielles de naturalisation avant de convoquer le requérant à la prestation de serment.
 
-connaissances élémentaires au requérant, lequel doit être convoqué au minimum trois
-mois à l'avance pour la première fois.
+<sup>2</sup> Le Service rappelle au requérant que la convocation à la prestation de serment fait courir un délai péremptoire pour la prestation de serment.
 
-Art. 11
+<sup>3</sup> Pour pouvoir être dispensé, le requérant doit présenter une requête motivée au Service. Si le requérant est mineur, cette requête doit également être validée par le représentant légal.
 
-Modalités du rapport d'enquête
+# Titre III ACQUISITION ET PERTE DU DROIT DE CITÉ DES CONFÉDÉRÉS
 
-1 Le modèle du rapport d'enquête est identique pour toutes les communes. Il est
+###### Art. 28 Sécurité publique
 
-transmis, suivi et géré directement par le Service[D] .
+<sup>1</sup> Le requérant produit un extrait de son casier judiciaire public afin d'attester qu'il n'a pas subi de condamnation pour délit grave et intentionnel.
 
-2 Le rapport d'enquête ne comporte pas d'autres données sur l'identité du requérant que
+###### Art. 29 Formule officielle
 
-les nom, prénom, date de naissance, état civil et nationalité. (art. 17 OLN[B] )
+<sup>1</sup> Le Service[^4] met à disposition de la municipalité la formule officielle de demande d'acquisition du droit de cité, qui est constituée des rubriques suivantes :
 
-3 Il ne comporte que des informations jugées utiles à l'analyse du respect des conditions
+- a. informations sur l'identité civile du requérant, soit nom, prénom, date de naissance, état civil et lieu d'origine, ainsi que sur l'identité de ses enfants ;
+- b. informations sur la profession et l'employeur ;
+- c. informations sur les éventuels poursuites et actes de défaut de biens ;
+- d. informations sur la situation fiscale ;
+- e. motivation à acquérir le droit de cité ;
+- f. personnes de référence ;
+- g. déclaration concernant les procédures pénales en suspens ;
+- h. déclaration concernant l'obligation de dire la vérité à signer.
 
-de naturalisation, conformément au respect de la protection des données.
+<sup>2</sup> La formule officielle contient également, en pièces annexes, les justificatifs demandés au requérant.
 
-4 Il est complété au fur et à mesure de l'avancement du dossier par les diverses
+# Titre IV AUTRE PROCÉDURES DÉCOULANT DU DROIT FÉDÉRAL
 
-autorités compétentes.
+###### Art. 30 Mesures d'instruction
 
-5 Si la demande de naturalisation comprend plusieurs membres de la même famille, le
+<sup>1</sup> Afin de permettre des vérifications de proximité, le Service[^4] peut déléguer des mesures d'instruction à la police municipale, aux assistants de sécurité publique assermentés (ASP), aux corps de police intercommunale ou à un membre assermenté de la commune.
 
-rapport renseigne sur chacun des requérants.
+###### Art. 31 Nationalité suisse admise par erreur
 
-6 Le rapport d'enquête est lié à la procédure qu'il accompagne. En cas de nouvelle
+<sup>1</sup> Le Service[^4] accorde, au choix de l'intéressé, soit la bourgeoisie de la commune qu'il avait précédemment acquise par erreur, soit la bourgeoisie de sa commune de résidence actuelle. En l'absence de choix de l'intéressé, la bourgeoisie accordée sera celle qu'il avait précédemment acquise par erreur.
 
-demande, un nouveau rapport d'enquête doit être établi.
+# Titre V ÉMOLUMENTS
 
-[B] Ordonnance du 17.06.2016 sur la nationalité suisse (RS 141.01)
+###### Art. 32 Émoluments
 
-[D] Le Secteur naturalisation du Service de la population
+<sup>1</sup> Le Service[^4] perçoit les émoluments suivants :
 
-6
+- a. pour une demande de naturalisation individuelle Fr. 450.-
+- b. pour une demande de naturalisation familiale Fr. 550.-
+- c. pour une demande de Confédéré individuelle Fr. 200.- à 400.-
+- d. pour une demande de Confédéré familiale Fr. 300.- à 500.-
+- e. pour une décision de non entrée en matière nouveau Fr. 200.-
+- f. attestation Fr. 25.- à 50.-
+- g. pour une constatation de droit Fr. 105.- à 635.-
 
-Art. 12
+<sup>2</sup> Le Service perçoit également les émoluments découlant de la législation fédérale.
 
-Autorités compétentes dans le cadre de l'établissement du rapport
-d'enquête
+<sup>3</sup> La commune perçoit les émoluments suivants :
 
-1 Le rapport d'enquête est rempli par le Service[D] , la municipalité et le Secrétariat d'Etat
+pour une demande de naturalisation individuelle Fr. 100.- à 400.-
 
-aux migrations.
+pour une demande de naturalisation familiale Fr. 200.- à 500.-
 
-[D] Le Secteur naturalisation du Service de la population
+pour une demande de Confédéré Fr. 100.- à 200.-
 
-Art. 13
+# Titre VI DISPOSITIONS FINALES ET TRANSITOIRES
 
-Contenu du rapport d'enquête
+###### Art. 33 Droit transitoire[^6]
 
-1 Le rapport d'enquête doit être établi dans tous les cas et tous ses champs doivent être
+<sup>1</sup> La municipalité peut décider de déléguer à une commission ad hoc issue du conseil communal ou général de procéder à l'audition des requérants ayant déposé une demande avant le 1<sup>er</sup>janvier 2018. La municipalité en informe le Service[^4] .
 
-complétés.
+<sup>2</sup> Cette commission sera dissoute à l'échéance du traitement des demandes déposées avant le 1er janvier 2018, mais au plus tard au 31 décembre 2020 .
 
-2 Le contenu du rapport d'enquête est précisé par le Service[D] au moyen de directives.
+<sup>3</sup> Cette commission remet un préavis écrit et motivé à la municipalité.
 
-[D] Le Secteur naturalisation du Service de la population
+###### Art. 34 Clause abrogatoire
 
-Section II
-Art. 14
+<sup>1</sup> L'article 3 lettre B chiffres 25 à 33 du règlement du 8 janvier 2001 fixant les émoluments en matière administrative (RE-Adm) est abrogé.
 
-Phase cantonale
-Dépôt
+<sup>2</sup> L'article premier alinéa 1 chiffre II de l'arrêté du 12 mars 1993 fixant les émoluments administratifs des communes (AE-AC) est abrogé.
 
-1 La formule officielle servant au dépôt de la demande de naturalisation est établie par
+###### Art. 35 Entrée en vigueur
 
-le Service[D] qui la met gratuitement à disposition des communes.
+<sup>1</sup> Le Département de l'économie de l'innovation et du sport est chargé de l'exécution du présent règlement, qui entre en vigueur le 1<sup>er</sup>janvier 2018.
 
-2 Elle est mise à disposition du requérant par la commune au format papier ou par le
-
-Service au format électronique. La commune est l'autorité compétente pour fournir les
-informations nécessaires à la naturalisation et orienter le requérant.
-[D] Le Secteur naturalisation du Service de la population
-
-Art. 15
-
-Contenu de la formule officielle de demande de naturalisation
-
-1 La formule officielle comporte les rubriques suivantes :
-
-a.
-
-informations sur l'identité civile du requérant, soit nom, prénom, date de
-naissance, état civil et nationalité, ainsi que sur l'identité de son conjoint et de
-ses enfants, cas échéant ;
-
-b.
-
-informations sur le lieu de résidence et la situation (socio-professionnelle) du
-conjoint et des enfants, cas échéant ;
-
-c.
-
-curriculum vitae du requérant : lieux de résidence, parcours scolaire, formation et
-profession ;
-
-d.
-
-avis relatif à la consultation et à l'utilisation par l'autorité cantonale compétente
-des informations du casier judiciaire informatique Vostra et juridiction pénale
-des mineurs ;
-
-7
-
-e.
-
-avis relatif à la consultation et à l'utilisation par l'autorité cantonale compétente
-des informations liées à l'assistance sociale ;
-
-f.
-
-avis relatif à aux obligations découlant du devoir de collaboration et aux
-conséquences en cas de non-respect.
-
-2 La formule contient également, en pièces jointes, les justificatifs demandés au
-
-requérant.
-
-Art. 16
-
-Consultation et utilisation du casier judiciaire informatique VOSTRA,
-de la juridiction pénale et des données relevant des interventions
-policières
-
-1 Le Secteur consulte le casier judiciaire informatique VOSTRA pour valider ou invalider
-
-dans le rapport d'enquête la réalisation du critère de respect de la sécurité et de l'ordre
-public. Il consulte également ce casier à réception de l'autorisation fédérale et, en cas
-de besoin, à n'importe quel moment au cours de la procédure.
-
-2 De même, il est l'autorité compétente pour consulter la juridiction pénale des mineurs
-
-du canton et, en cas de nécessité, celle d'autres cantons, ainsi que pour compléter le
-rapport de la même façon que pour les personnes majeures.
-3 Pour les mineurs, une attestation de la juridiction pénale des mineurs est
-
-systématiquement demandée afin de recueillir les informations couvrant la période
-allant de 12 à 17 ans.
-4 Le Secteur est également l'autorité compétente pour obtenir auprès de la Police
-
-cantonale des informations sur d'éventuelles interventions policières.
-
-5 Si le requérant refuse d'autoriser le Secteur à consulter le casier judiciaire informatisé
-
-Vostra ou des juridictions pénales des mineurs compétentes, il ne sera pas entré en
-matière sur la demande de naturalisation.
-
-6 En cas de procédure pénale en cours à l'encontre du requérant, le Secteur suspend la
-
-procédure de naturalisation jusqu'à la clôture définitive de la procédure par la justice
-pénale.
-7 Les données ainsi recueillies sont réservées à un usage interne au Service.
-
-Art. 17
-
-Participation à la vie économique et acquisition d'une formation
-
-1 Le Secteur consulte la base de données de l'autorité compétente pour l'attribution de
-
-l'aide sociale afin de vérifier que le requérant n'ait pas reçu d'aide sociale dans les trois
-années précédant le dépôt de la demande et durant tout le temps de la procédure.
-2 En cas de résidence dans un autre canton dans les trois années précédant le dépôt de
-
-la demande, le Secteur consulte directement les services sociaux du ou des canton(s)
-concerné(s).
-
-8
-
-3 Si le requérant refuse d'autoriser le Secteur à consulter la base des données ou
-
-l'autorité concernées, il est tenu de fournir lui-même les attestations des services
-sociaux compétents pour les trois années précédent le dépôt de sa demande et à tout
-moment de sa procédure.
-4 Le requérant collabore à l'application d'office de l'article 12 alinéa 2 LN[A] par le Secteur
-
-en lui fournissant tous les documents nécessaires à l'analyse de ses circonstances
-personnelles.
-
-5 Le Secteur se réserve le droit de requérir lui-même ces informations, procéder à des
-
-vérifications ou demander des renseignements complémentaires auprès des
-administrations concernées, que ce soit au sein du canton ou auprès d'autres cantons.
-6 Les données recueillies dans le cadre de l'application du présent article sont
-
-conservées à l'usage interne du Service. Seule l'information relative à la réalisation de la
-condition de participation à la vie économique est retranscrite dans le rapport
-d'enquête.
-7 Le requérant en cours d'acquisition d'une formation fournit au Secteur, spontanément
-
-ou sur requête, les documents attestant de cet état de fait. Seule l'information relative à
-la réalisation de la condition d'acquisition d'une formation est retranscrite dans le
-rapport d'enquête.
-[A] Loi fédérale du 20.06.2014 sur la nationalité suisse (RS 141.0)
-
-Art. 18
-
-Attestation de compétences linguistiques
-
-1 Le requérant doit présenter une attestation relative à ses compétences linguistiques
-
-en français conformes aux exigences fixées par le droit fédéral, excepté dans les cas
-prévus aux articles 6 et 9 OLN[B] .
-2 La forme et la durée de validité des attestations sont réglées par le droit fédéral.
-3 Le Service requiert les documents justifiant de l'application des articles 6 et 9 OLN.
-
-[B] Ordonnance du 17.06.2016 sur la nationalité suisse (RS 141.01)
-
-Section III
-Art. 19
-
-Phase communale : rapport d'enquête et test des
-connaissances élémentaires
-Délégation des compétences de la municipalité
-
-1 Lorsque la municipalité choisit de déléguer certaines tâches à l'une des entités
-
-désignées à l'article 30 alinéa 2 LDCV[C] (désignée dans le présent règlement par "
-autorité déléguée "), elle doit le faire par décision municipale valable pour la législature
-ou jusqu'à nouvelle décision municipale.
-
-9
-
-2 Cette délégation porte sur l'instruction de tout ou partie des conditions matérielles
-
-énumérées par l'article 31 alinéa 1 LDCV.
-
-3 En cas de délégation à un de ses membres, la municipalité décide des compétences de
-
-ce dernier et du cadre de l'instruction.
-
-4 En cas de délégation à une commission issue du conseil communal ou général, la
-
-municipalité nomme la commission, décide des compétences et du mode de
-fonctionnement de celle-ci.
-
-5 La délégation à un corps de police intercommunal ne peut porter que sur la rédaction
-
-du rapport d'enquête.
-
-[C] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
-
-Art. 20
-
-Collecte des informations
-
-1 La municipalité peut déléguer tout ou partie de la collecte des informations et de la
-
-rédaction du rapport d'enquête. Cette délégation peut se faire exclusivement à l'une ou
-plusieurs des entités suivantes (désignées dans le présent règlement par " autorités
-d'enquête "):
-a.
-
-police municipale ;
-
-b.
-
-assistants de sécurité publique assermentés (ASP) ;
-
-c.
-
-employés communaux assermentés ou administration communale ;
-
-d.
-
-corps de police intercommunal.
-
-2 Les délégations visées à l'alinéa 1 du présent article sont décidées en début de
-
-législature et ne sont, en principe, pas modifiables avant la prochaine législature.
-3 La municipalité ou l'autorité d'enquête convoque chaque requérant pour un entretien
-
-visant à collecter les informations utiles au rapport d'enquête. Les mineurs sont
-accompagnés d'un représentant légal.
-
-4 Au plus tard au moment de la convocation, le requérant est informé sur le but et le
-
-déroulement de l'entretien, ainsi que sur les pièces justificatives qu'il doit produire
-préalablement.
-
-5 Une fois sa collecte d'informations terminée, la municipalité ou l'autorité d'enquête
-
-reporte les informations dans le rapport d'enquête, joint les pièces justificatives en
-annexe, signe et date le document, puis le transmet à fins d'examen selon l'article 21 du
-présent règlement.
-
-10
-
-Art. 21
-
-Examen de la demande
-
-1 Dans le mois suivant la réception du rapport d'enquête, la municipalité ou l'autorité
-
-déléguée procède à l'examen des conditions de l'article 31 LDCV en optant pour l'une
-des options suivantes :
-a.
-
-en se basant uniquement sur le rapport d'enquête intégralement établi par
-l'autorité d'enquête selon l'article 20, qu'elle peut toutefois compléter en cas de
-doute par le biais d'une audition facultative, ou
-
-b.
-
-en se basant sur le rapport d'enquête partiellement établi par l'autorité d'enquête
-selon l'article 20, qu'elle doit alors compléter par le biais d'une audition
-obligatoire.
-
-2 En cas d'audition, un procès-verbal doit obligatoirement être dressé et joint au rapport
-
-d'enquête.
-
-3 La municipalité ou l'autorité déléguée délivre l'avis de clôture juste après l'audition ou,
-
-dans le cas de l'alinéa 1 lettre a du présent article, juste après sa décision de renoncer à
-l'audition.
-
-Art. 22
-
-Avis de clôture
-
-1 Le Service[D] établit et fournit à la municipalité la formule de l'avis de clôture.
-2 L'avis de clôture ne contient aucune information quant au contenu de la future
-
-décision municipale.
-
-[D] Le Secteur naturalisation du Service de la population
-
-Art. 23
-
-Préavis de l'autorité déléguée
-
-1 Si une autorité a été déléguée, elle rend son préavis à la municipalité dans un délai d'un
-
-mois dès l'avis de clôture.
-
-2 La municipalité n'est pas tenue par le préavis de l'autorité déléguée.
-
-Art. 24
-
-Préavis de décision municipale
-
-1 La municipalité doit soumettre le rapport d'enquête complet et actuel et son préavis
-
-motivé au Service[D] .
-
-2 Sans nouvelles du Service dans un délai de trente jours, la municipalité part du
-
-principe que sa proposition de décision est validée et que le rapport d'enquête est
-complet.
-3 S'il constate des lacunes dans le rapport d'enquête, le Service le retourne à la
-
-municipalité avec instruction de le compléter.
-
-11
-
-[D] Le Secteur naturalisation du Service de la population
-
-Art. 25
-
-Décision municipale
-
-1 Après réception de la prise de position du Service[D] prévue à l'article 24, la municipalité
-
-rend une décision motivée de refus de la bourgeoisie ou un préavis positif d'octroi
-qu'elle joint au rapport d'enquête avant d'être transmis au Service.
-
-2 En cas de décision de refus, la municipalité attend l'entrée en force de sa décision pour
-
-restituer le rapport d'enquête au Service.
-
-[D] Le Secteur naturalisation du Service de la population
-
-Section IV
-Art. 26
-
-Reprise de la phase cantonale
-Avis au requérant
-
-1 Le Service[D] avise le requérant du préavis positif du Conseil d'Etat et l'informe des
-
-étapes à venir.
-
-2 Le Service rappelle au requérant qu'il lui appartient de communiquer tout changement
-
-dans sa situation jusqu'à sa prestation de serment.
-
-3 Le Service rappelle au requérant que les conditions de naturalisation doivent être
-
-respectées jusqu'à l'entrée en force de la décision cantonale de naturalisation et qu'il se
-réserve le droit de procéder à d'éventuels contrôles en lien avec la demande de
-naturalisation.
-[D] Le Secteur naturalisation du Service de la population
-
-Section V
-Art. 27
-
-Phase finale
-Prestation de serment
-
-1 Le Service[D] se réserve le droit de contrôler la réalisation des autres conditions
-
-formelles et matérielles de naturalisation avant de convoquer le requérant à la
-prestation de serment.
-
-2 Le Service rappelle au requérant que la convocation à la prestation de serment fait
-
-courir un délai péremptoire pour la prestation de serment.
-
-3 Pour pouvoir être dispensé, le requérant doit présenter une requête motivée au Service.
-
-Si le requérant est mineur, cette requête doit également être validée par le représentant
-légal.
-[D] Le Secteur naturalisation du Service de la population
-
-12
-
-Titre III
-
-Art. 28
-
-ACQUISITION ET PERTE DU DROIT DE CITÉ
-DES CONFÉDÉRÉS
-Sécurité publique
-
-1 Le requérant produit un extrait de son casier judiciaire public afin d'attester qu'il n'a
-
-pas subi de condamnation pour délit grave et intentionnel.
-
-Art. 29
-
-Formule officielle
-
-1 Le Service[D] met à disposition de la municipalité la formule officielle de demande
-
-d'acquisition du droit de cité, qui est constituée des rubriques suivantes :
-a.
-
-informations sur l'identité civile du requérant, soit nom, prénom, date de
-naissance, état civil et lieu d'origine, ainsi que sur l'identité de ses enfants ;
-
-b.
-
-informations sur la profession et l'employeur ;
-
-c.
-
-informations sur les éventuels poursuites et actes de défaut de biens ;
-
-d.
-
-informations sur la situation fiscale ;
-
-e.
-
-motivation à acquérir le droit de cité ;
-
-f.
-
-personnes de référence ;
-
-g.
-
-déclaration concernant les procédures pénales en suspens ;
-
-h.
-
-déclaration concernant l'obligation de dire la vérité à signer.
-
-2 La formule officielle contient également, en pièces annexes, les justificatifs demandés
-
-au requérant.
-
-[D] Le Secteur naturalisation du Service de la population
-
-Titre IV
-
-Art. 30
-
-AUTRE PROCÉDURES DÉCOULANT DU DROIT
-FÉDÉRAL
-Mesures d'instruction
-
-1 Afin de permettre des vérifications de proximité, le Service[D] peut déléguer des
-
-mesures d'instruction à la police municipale, aux assistants de sécurité publique
-assermentés (ASP), aux corps de police intercommunale ou à un membre assermenté
-de la commune.
-[D] Le Secteur naturalisation du Service de la population
-
-13
-
-Art. 31
-
-Nationalité suisse admise par erreur
-
-1 Le Service[D] accorde, au choix de l'intéressé, soit la bourgeoisie de la commune qu'il
-
-avait précédemment acquise par erreur, soit la bourgeoisie de sa commune de
-résidence actuelle. En l'absence de choix de l'intéressé, la bourgeoisie accordée sera
-celle qu'il avait précédemment acquise par erreur.
-[D] Le Secteur naturalisation du Service de la population
-
-Titre V
-Art. 32
-
-ÉMOLUMENTS
-Émoluments
-
-1 Le Service[D] perçoit les émoluments suivants :
-
-a.
-
-pour une demande de naturalisation individuelle Fr. 450.-
-
-b.
-
-pour une demande de naturalisation familiale Fr. 550.-
-
-c.
-
-pour une demande de Confédéré individuelle Fr. 200.- à 400.-
-
-d.
-
-pour une demande de Confédéré familiale Fr. 300.- à 500.-
-
-e.
-
-pour une décision de non entrée en matière nouveau Fr. 200.-
-
-f.
-
-attestation Fr. 25.- à 50.-
-
-g.
-
-pour une constatation de droit Fr. 105.- à 635.-
-
-2 Le Service perçoit également les émoluments découlant de la législation fédérale.
-3 La commune perçoit les émoluments suivants :
-
-a. pour une demande de naturalisation individuelle Fr. 100.- à 400.b. pour une demande de naturalisation familiale Fr. 200.- à 500.c. pour une demande de Confédéré Fr. 100.- à 200.[D] Le Secteur naturalisation du Service de la population
-
-Titre VI
-Art. 33
-
-DISPOSITIONS FINALES ET TRANSITOIRES
-Droit transitoire
-
-1 La municipalité peut décider de déléguer à une commission ad hoc issue du conseil
-
-communal ou général de procéder à l'audition des requérants ayant déposé une
-demande avant le 1erjanvier 2018. La municipalité en informe le Service[D] .
-
-14
-
-2 Cette commission sera dissoute à l'échéance du traitement des demandes déposées
-
-avant le 1erjanvier 2018, mais au plus tard au 31 décembre 2019 .
-
-3 Cette commission remet un préavis écrit et motivé à la municipalité.
-
-[D] Le Secteur naturalisation du Service de la population
-
-Art. 34
-
-Clause abrogatoire
-
-1 L'article 3 lettre B chiffres 25 à 33 du règlement du 8 janvier 2001 fixant les
-
-émoluments en matière administrative (RE-Adm) est abrogé.
-
-2 L'article premier alinéa 1 chiffre II de l'arrêté du 12 mars 1993 fixant les émoluments
-
-administratifs des communes (AE-AC) est abrogé.
-
-Art. 35
-
-Entrée en vigueur
-
-1 Le Département de l'économie de l'innovation et du sport est chargé de l'exécution du
-
-présent règlement, qui entre en vigueur le 1erjanvier 2018.
-
-15
+[^1]: Loi fédérale du 20.06.2014 sur la nationalité suisse (RS 141.0)
+[^2]: Ordonnance du 17.06.2016 sur la nationalité suisse (RS 141.01)
+[^3]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+[^4]: Le Secteur naturalisation du Service de la population
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Historique: Modif. 1 du 25.09.2019 (Modification Al. 2; entrée en vigueur au 01.10.2019)
