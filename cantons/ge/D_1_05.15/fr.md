@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2019-06-19"
-source: "https://www.lexfind.ch/tolv/179897/fr"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/179900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -83,30 +83,28 @@ Section 1 Normes IPSAS et dérogations
 Art. 6 Normes IPSAS
 Normes applicables
 
-1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2018, à savoir les normes IPSAS 1 à 5, 9 à 14, 16 à 24 et 26 à 39. (8)
+1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2019, à savoir les normes IPSAS 1 à 5, 9 à 14, 16 à 24 et 26 à 40. (12)
 Normes non applicables par anticipation
 
-2 Les normes IPSAS 40 et 41 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par anticipation. (8)
+2 Les normes IPSAS 41 et 42 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par anticipation. (12)
 Liste
 
 3 L'annexe II, qui fait partie intégrante du présent règlement, établit la liste des normes IPSAS ainsi que le régime qui leur est applicable.
 Art. 7 Dérogations aux normes IPSAS
 Les dérogations aux normes IPSAS pour l'établissement des états financiers sont les suivantes :
 a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi ne sont pas comptabilisés selon la norme IPSAS 39; (8)
-b) une provision est comptabilisée dans la mesure de la capacité financière de l'Etat afin de couvrir le risque que les taux prévus par la lettre c, alinéa 2, des dispositions
-transitoires de la modification du 17 décembre 2010 (Financement des institutions de prévoyance de corporations de droit public) de la loi fédérale sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, du 25 juin 1982, ne soient pas atteints (IPSAS 19); (1)
-c) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20); (1)
-d) les mises à disposition de moyens à titre gratuit ou à des conditions préférentielles ne sont pas comptabilisées dans les états financiers (IPSAS 23 et 29); (6)
-e) les moins-values réalisées lors d'aliénations d'immeubles au titre d'apports en nature effectués par l'Etat dans le cadre de projets d'investissement d'utilité publique régis par
-une loi sont amorties sur la durée appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17).(6)
+b) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants n’est pas publié dans les états financiers (IPSAS
+20);(12)
+c) les mises à disposition de moyens à titre gratuit ou à des conditions préférentielles ne sont pas comptabilisées dans les états financiers (IPSAS 23 et 29); (12)
+d) les moins-values réalisées lors d'aliénations d'immeubles au titre d'apports en nature effectués par l'Etat dans le cadre de projets d'investissement d'utilité publique régis par
+une loi sont amorties sur la durée appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17).(12)
 Art. 7A (2) Information financière liée aux dérogations
 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
 a) l'incidence de la dérogation à la norme IPSAS 39 se basant sur les données produites par les caisses de pension (taux de couverture, capitaux de prévoyance, découvert). (8)
 Les autres entités ne sont pas tenues de mentionner l'incidence de cette dérogation dans leurs états financiers. Elles peuvent néanmoins en faire mention, pour autant qu'elles se
-
 fondent sur des données produites par les caisses de pension et que l'information fournie n'induise pas en erreur l'utilisateur des états financiers;
 b) l'incidence de la dérogation aux normes IPSAS 23 et 29, évaluée selon les modalités définies à l'article 8, alinéa 2. Les autres entités sont également tenues de mentionner
+
 l'incidence de cette dérogation dans leurs états financiers;(6)
 c) l'incidence de la dérogation à la norme IPSAS 17, selon les moins‑values non comptabilisées l'année en cours. (6)
 
@@ -185,6 +183,7 @@ minimum une fois par année, leur plan financier à moyen terme, approuvé par l
 4 Il revient au département chargé de la surveillance de l'entité concernée de s'assurer de cette cohérence.
 
 Chapitre V(3) Organisation et compétences
+
 Art. 18 Bouclement des comptes
 1 L'Etat et les entités du périmètre de consolidation effectuent le bouclement annuel de leurs comptes au 31 décembre.
 2 Le département des finances et des ressources humaines (7) édicte chaque année un calendrier de bouclement se déroulant sur plusieurs mois et visant à renforcer la fiabilité des
@@ -213,7 +212,7 @@ Le règlement sur l’établissement des états financiers, du 6 novembre 2013, 
 Art. 23 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Annexe I Périmètre de consolidation
-Tableau des entités consolidées
+A. Tableau des entités consolidées
 N°
 
 Entités consolidées
@@ -236,32 +235,52 @@ Intégration globale
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
 Intégration globale
 Fondations de droit public
-8 Fondation des parkings (FdP)
-Intégration globale
-9 Fondation pour les terrains industriels de Genève (FTI)
-Intégration globale
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
-Intégration globale
-Fondations immobilières de droit public
-11 Fondation HBM Camille Martin
-Intégration globale
-12 Fondation HBM Emma Kammacher
-Intégration globale
-13 Fondation HBM Jean Dutoit
-Intégration globale
-14 Fondation HBM Emile Dupont
-Intégration globale
-15 Fondation René et Kate Block
-Intégration globale
-Fondation de droit privé
-16 Fondation des immeubles pour les organisations internationales (FIPOI)
-Mise en équivalence
-Sociétés anonymes(3)
-17 Palexpo SA
-Intégration globale
-18 Ports Francs et Entrepôts de Genève SA
+8 Etablissements publics pour l’intégration (EPI)
+9 Fondation des parkings (FdP)
 
-Intégration globale(3)
+Intégration globale(12)
+Intégration globale(12)
+
+10 Fondation pour les terrains industriels de Genève (FTI)
+11 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+
+Intégration globale(12)
+Intégration globale(12)
+
+Fondations immobilières de droit public
+12 Fondation HBM Camille Martin
+
+Intégration globale(12)
+
+13 Fondation HBM Emma Kammacher
+
+Intégration globale(12)
+
+14 Fondation HBM Jean Dutoit
+
+Intégration globale(12)
+
+15 Fondation HBM Emile Dupont
+
+Intégration globale(12)
+
+16 Fondation René et Kate Block
+
+Intégration globale(12)
+
+Fondation de droit privé
+17 Fondation des immeubles pour les organisations internationales (FIPOI)
+
+Mise en équivalence(12)
+
+Sociétés anonymes(3)
+18 Palexpo SA
+
+Intégration globale(12)
+
+19 Ports Francs et Entrepôts de Genève SA
+
+Intégration globale(12)
 
 B. Cas particulier : motif d'exclusion de la Banque cantonale de Genève (BCGe)
 La Banque cantonale de Genève est exclue du périmètre de consolidation du fait que ses prestations ne font pas partie de l'une des politiques publiques publiées au budget (art. 14, al.
@@ -271,7 +290,7 @@ N°
 
 Libellé
 
-Statut au 01.01.2018 (8)
+Statut au 01.01.2019 (12)
 
 1 Présentation des états financiers
 Publiée, en vigueur
@@ -358,20 +377,23 @@ Publiée, en vigueur (8)
 40 Regroupements d'entreprises dans le secteur public
 41 Instruments financiers
 
-Publiée, non en vigueur (non applicable par anticipation) (6)
+Publiée, en vigueur (12)
 Publiée, non en vigueur (non applicable par anticipation) (8)
+
+42 Avantages sociaux
+
+Publiée, non en vigueur (non applicable par anticipation) (12)
 
 Annexe III Référentiels comptables applicables aux entités
 N°
 
 Entités
+Etablissements de droit public
 
 Référentiel comptable
 
-Etablissements de droit public
 1 Services industriels de Genève (SIG)
 IFRS
-
 2 Hôpitaux universitaires de Genève (HUG)
 IPSAS*
 3 Aéroport international de Genève (AIG)
@@ -385,34 +407,54 @@ IPSAS*
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
 IPSAS*
 Fondations de droit public
-8 Fondation des parkings (FdP)
-IPSAS*
-9 Fondation pour les terrains industriels de Genève (FTI)
-IFRS
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
-IPSAS*
-Fondations immobilières de droit public
-11 Fondation HBM Camille Martin
-IPSAS*
-12 Fondation HBM Emma Kammacher
-IPSAS*
-13 Fondation HBM Jean Dutoit
-IPSAS*
-14 Fondation HBM Emile Dupont
-IPSAS*
-15 Fondation René et Kate Block
-IPSAS*
-Fondations de droit privé
-16 Fondation des immeubles pour les organisations internationales (FIPOI)
+8 Etablissements publics pour l'intégration (EPI)
 
-IPSAS*(6)
+IPSAS*(12)
+
+9 Fondation des parkings (FdP)
+
+IPSAS*(12)
+
+10 Fondation pour les terrains industriels de Genève (FTI)
+
+IFRS(12)
+
+11 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+
+IPSAS*(12)
+
+Fondations immobilières de droit public
+12 Fondation HBM Camille Martin
+
+IPSAS*(12)
+
+13 Fondation HBM Emma Kammacher
+14 Fondation HBM Jean Dutoit
+
+IPSAS*(12)
+IPSAS*(12)
+
+15 Fondation HBM Emile Dupont
+
+IPSAS*(12)
+
+16 Fondation René et Kate Block
+
+IPSAS*(12)
+
+Fondations de droit privé
+17 Fondation des immeubles pour les organisations internationales (FIPOI)
+
+IPSAS*(12)
 
 Sociétés anonymes(2)
-17 Palexpo SA
-IPSAS*
-18 Ports Francs et Entrepôts de Genève SA
+18 Palexpo SA
 
-IFRS pour les PME (2)
+IPSAS*(12)
+
+19 Ports Francs et Entrepôts de Genève SA
+
+IFRS pour les PME (12)
 
 IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement (6)
 Annexe IV(3) Fonds affectés et financements spéciaux gérés au bilan dans une comptabilité distincte
@@ -481,6 +523,11 @@ H 1 31
 Loi en matière de chômage (LMC), du 11 novembre 1983 (4)
 Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC), du 13 octobre 2016 (5)
 
+11 Fonds forestier cantonal
+
+M 5 10
+Loi sur les forêts (LForêts), du 20 mai 1999 (11)
+
 RSG
 
 Intitulé
@@ -530,9 +577,11 @@ n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
 
 03.04.2019
 19.06.2019
+18.09.2019
 
 10.04.2019
 19.06.2019
+01.10.2019
 
 Modifications :
 
@@ -551,3 +600,4 @@ n.t. : 6/1, 6/2, 7/a, 7A/a phr. 1, annexe II (barre de titre, ch. 39);
 a. : annexe II (ch. 25)
 9. n.t. : 17
 10. n.t. : rectification selon 7C/1, B 2 05 (21/2b)
+11. n. : annexe IV (ch. 11)
