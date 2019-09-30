@@ -4,263 +4,134 @@ sr: "741.817"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/709"
 title: "Regolamento del 9 giugno 2004 concernente l'organizzazione del Fondo di sicurezza stradale"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/709/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-709-20060101-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/709/20191001/it/xml/fedlex-data-admin-ch-eli-cc-2004-709-20191001-it-xml-8.xml"
+format: "akn"
 ---
-
-Regolamento
-concernente l’organizzazione del Fondo
-di sicurezza stradale
 
 741.817
 
-del 9 giugno 2004 (Stato 1° gennaio 2006)
+Regolamento<br>concernente l’organizzazione del Fondo di sicurezza stradale
+
+del 9 giugno 2004 (Stato 1° ottobre 2019)
+
 Approvato dal Consiglio federale il 1° ottobre 2004
 
 La Commissione amministrativa del Fondo di sicurezza stradale,
-visto l’articolo 6 capoverso 2 della legge del 25 giugno 19761 sul contributo alla
-prevenzione degli infortuni,
+
+visto l’articolo 6 capoverso 2 della legge del 25 giugno 1976[^1] sul contributo alla prevenzione degli infortuni,
+
 ordina:
 
-Art. 1
+###### Art. 1[^2] Organi
 
-Organi
+Gli organi del Fondo sono la Commissione amministrativa e il Segretariato.
 
-Gli organi del Fondo di sicurezza stradale (Fondo) sono la Commissione amministrativa, il Comitato e il Segretariato.
-Art. 2
+###### Art. 2 Commissione amministrativa
 
-Commissione amministrativa
+<sup>1</sup>
 
-1 La Commissione amministrativa propone al Consiglio federale fino a 12 candi-
+La Commissione amministrativa è composta da almeno:
 
-dature secondo le seguenti modalità:
-a.
+- a. due rappresentanti dell’Amministrazione federale;
+- b. due rappresentanti dei Cantoni;
+- c. un rappresentante del settore assicurativo;
+- d. tre rappresentanti di diversi settori specialistici della circolazione stradale;
+- e. quattro rappresentanti di associazioni e organizzazioni del settore della circolazione stradale, di cui almeno un rappresentante del traffico non motorizzato.[^3]
 
-due rappresentanti dell’Amministrazione federale;
+<sup>2</sup>
 
-b.
+La Commissione amministrativa forma un comitato d’esperti ed è autorizzata a:
 
-due rappresentanti dei Cantoni;
+- a. creare gruppi di lavoro o conferire mandati a terzi per espletare determinati compiti;
+- b. nominare un relatore tra i membri della Commissione oppure consultare specialisti esterni per esaminare singole domande.
 
-c.
+###### Art. 3 Compiti della Commissione amministrativa
 
-un rappresentante del settore assicurativo;
+<sup>1</sup> Le competenze e gli obblighi della Commissione amministrativa si evincono dall’articolo 6 della legge del 25 giugno 1976 sul contributo alla prevenzione degli infortuni e dall’articolo 5 dell’ordinanza del 13 dicembre 1976[^4] sul contributo alla prevenzione degli infortuni nella circolazione stradale.
 
-d.
+<sup>2</sup>
 
-tre rappresentanti dei seguenti settori specialistici: comunicazione, medicina
-legale, analisi o ricerca in materia d’infortunistica stradale, ingegneria o
-psicologia del traffico;
+La Commissione amministrativa svolge in particolare i seguenti compiti:
 
-e.
+- a. fissa il preventivo e i temi prioritari;
+- b.[^5] prende le decisioni sulle pratiche che non ha delegato al Segretariato.
 
-quattro rappresentanti degli utenti della strada, di cui almeno un rappresentante del traffico non motorizzato.
+###### Art. 4 Sedute e procedura scritta
 
-2 La Commissione amministrativa forma un comitato d’esperti ed è autorizzata a:
+<sup>1</sup> La Commissione amministrativa si riunisce almeno due volte l’anno in seduta ordinaria.
 
-a.
+<sup>2</sup> La Commissione può deliberare validamente se è presente la maggioranza assoluta dei suoi membri.
 
-creare gruppi di lavoro o conferire mandati a terzi per espletare determinati
-compiti;
+<sup>3</sup> Le decisioni sono prese a maggioranza semplice, il Presidente vota come gli altri membri e, in caso di parità di voti, decide.
 
-b.
+<sup>4</sup> In casi urgenti, la decisione può essere presa per scritto. La domanda è accolta se è approvata da due terzi dei membri.
 
-nominare un relatore tra i membri della Commissione oppure consultare
-specialisti esterni per esaminare singole domande.
+###### Art. 5 Obbligo del segreto
 
-RU 2004 4629
-1
-RS 741.81
+I membri della Commissione amministrativa sottostanno all’obbligo del segreto nei confronti di terzi. Tale obbligo persiste anche dopo la cessazione dell’attività in seno alla Commissione.
 
-1
+###### Art. 6 Obbligo di ricusazione
 
-741.817
-Art. 3
+<sup>1</sup>
 
-Circolazione stradale
+I membri della Commissione amministrativa si ricusano se:
 
-Compiti della Commissione amministrativa
+- a. hanno un interesse personale all’affare trattato;
+- b. sono vincolati ad una delle parti interessate da un rapporto di lavoro o di mandato oppure hanno svolto attività in favore di una parte nell’affare in questione;
+- c. potrebbero essere prevenuti nell’affare per altri motivi.
 
-1 Le
+<sup>2</sup> Se la ricusazione è contestata, decide la Commissione amministrativa ad esclusione del membro in questione.
 
-competenze e gli obblighi della Commissione amministrativa si evincono
-dall’articolo 6 della legge del 25 giugno 1976 sul contributo alla prevenzione degli
-infortuni e dall’articolo 5 dell’ordinanza del 13 dicembre 19762 sul contributo alla
-prevenzione degli infortuni nella circolazione stradale.
-2 La Commissione amministrativa svolge in particolare i seguenti compiti:
+###### Art. 7 Compiti del Presidente
 
-a.
+<sup>1</sup> Il Presidente dirige le sedute della Commissione e controlla i lavori del Segretariato.
 
-fissa il preventivo e i temi prioritari;
+<sup>2</sup> Il Presidente è il diretto superiore del Segretario.
 
-b.
+<sup>3</sup> Il Presidente è autorizzato a conferire mandati fino ad un ammontare di 30 000 franchi e ad approvare domande di aiuto finanziario.
 
-prende le decisioni sulle pratiche che non ha delegato al Comitato o al
-Segretariato.
+<sup>4</sup> Il Presidente è responsabile degli investimenti finanziari effettuati a breve e a medio termine, possibilmente senza rischi, con i contributi accumulati e non ancora versati. Esso informa regolarmente la Commissione amministrativa sulla situazione attuale.
 
-Art. 4
+<sup>5</sup> Il Presidente può ordinare una verifica dei conti relativi alle domande accolte presso una società fiduciaria.
 
-Sedute e procedura scritta
+###### Art. 8[^6]
 
-1 La Commissione amministrativa si riunisce almeno due volte l’anno in seduta
+###### Art. 9 Segretariato
 
-ordinaria.
-2 La Commissione può deliberare validamente se è presente la maggioranza assoluta
+<sup>1</sup>
 
-dei suoi membri.
-3 Le decisioni sono prese a maggioranza semplice, il Presidente vota come gli altri
+Il Segretariato opera secondo le direttive del manuale sull’organizzazione e ha i compiti e le competenze seguenti:
 
-membri e, in caso di parità di voti, decide.
-4 In casi urgenti, la decisione può essere presa per scritto. La domanda è accolta se è
+- a. rappresentanza del Fondo verso l’esterno in occasione di manifestazioni pubbliche e nei confronti di organizzazioni;
+- b. direzione dei progetti decisi dalla Commissione amministrativa, ad esempio dei programmi prioritari;
+- c. controllo e sorveglianza dei progetti in corso;
+- d. istruzione delle domande di aiuto finanziario prima che siano sottoposte alla Commissione amministrativa;
+- e. organizzazione delle sedute e trasmissione della relativa documentazione ai membri della Commissione amministrativa, di regola due settimane prima della seduta;
+- f. esecuzione delle decisioni della Commissione amministrativa.
 
-approvata da due terzi dei membri.
-Art. 5
+<sup>2</sup> Il Segretariato opera in modo autonomo nel quadro del bilancio previsto per i costi amministrativi.
 
-Obbligo del segreto
+###### Art. 10 Conto annuale/Rapporto annuale
 
-I membri della Commissione amministrativa sottostanno all’obbligo del segreto nei
-confronti di terzi. Tale obbligo persiste anche dopo la cessazione dell’attività in seno
-alla Commissione.
-Art. 6
+<sup>1</sup> Il conto annuale del Fondo è esaminato da una società fiduciaria riconosciuta. Essa è nominata per la durata di una legislatura.
 
-Obbligo di ricusazione
+<sup>2</sup> Dopo la revisione dei conti, il conto annuale e il rapporto annuale sono sottoposti alla Commissione amministrativa e, in seguito, al Consiglio federale per approvazione.
 
-1 I membri della Commissione amministrativa si ricusano se:
-
-a.
-
-hanno un interesse personale all’affare trattato;
-
-b.
-
-sono vincolati ad una delle parti interessate da un rapporto di lavoro o di
-mandato oppure hanno svolto attività in favore di una parte nell’affare in
-questione;
-
-c.
-
-potrebbero essere prevenuti nell’affare per altri motivi.
-
-2 Se la ricusazione è contestata, decide la Commissione amministrativa ad esclusione
-
-del membro in questione.
-Art. 7
-
-Compiti del Presidente
-
-1 Il Presidente dirige le sedute della Commissione e controlla i lavori del Segreta-
-
-riato.
-2
-
-2
-
-RS 741.811
-
-Organizzazione del Fondo di sicurezza stradale. Regolamento
-
-741.817
-
-2 Il Presidente è il diretto superiore del Segretario.
-3 Il Presidente è autorizzato a conferire mandati fino ad un ammontare di 30 000
-
-franchi e ad approvare domande di aiuto finanziario.
-4 Il Presidente è responsabile degli investimenti finanziari effettuati a breve e a
-
-medio termine, possibilmente senza rischi, con i contributi accumulati e non ancora
-versati. Esso informa regolarmente la Commissione amministrativa sulla situazione
-attuale.
-5 Il Presidente può ordinare una verifica dei conti relativi alle domande accolte
-
-presso una società fiduciaria.
-Art. 8
-
-Comitato
-
-1 Il Comitato è composto di quattro membri eletti dalla Commissione amministrativa
-
-per un quadriennio. Il mandato può essere riconfermato.
-2 Il Comitato si occupa degli affari che non richiedono l’intervento della Commis-
-
-sione amministrativa.
-3 Il Presidente del Fondo di sicurezza stradale convoca e dirige il Comitato in fun-
-
-zione delle esigenze.
-4 Il Comitato è autorizzato a conferire mandati fino ad un ammontare di 100 000
-
-franchi e ad approvare domande di aiuto finanziario.
-Art. 9
-
-Segretariato
-
-1 Il Segretariato opera secondo le direttive del manuale sull’organizzazione e ha i
-
-compiti e le competenze seguenti:
-a.
-
-rappresentanza del Fondo verso l’esterno in occasione di manifestazioni
-pubbliche e nei confronti di organizzazioni;
-
-b.
-
-direzione dei progetti decisi dalla Commissione amministrativa, ad esempio
-dei programmi prioritari;
-
-c.
-
-controllo e sorveglianza dei progetti in corso;
-
-d.
-
-istruzione delle domande di aiuto finanziario prima che siano sottoposte alla
-Commissione amministrativa;
-
-e.
-
-organizzazione delle sedute e trasmissione della relativa documentazione ai
-membri della Commissione amministrativa, di regola due settimane prima
-della seduta;
-
-f.
-
-esecuzione delle decisioni della Commissione amministrativa.
-
-2 Il Segretariato opera in modo autonomo nel quadro del bilancio previsto per i costi
-
-amministrativi.
-
-3
-
-741.817
-Art. 10
-
-Circolazione stradale
-
-Conto annuale/Rapporto annuale
-
-1 Il conto annuale del Fondo è esaminato da una società fiduciaria riconosciuta. Essa
-
-è nominata per la durata di una legislatura.
-2 Dopo la revisione dei conti, il conto annuale e il rapporto annuale sono sottoposti
-
-alla Commissione amministrativa e, in seguito, al Consiglio federale per approvazione.
-Art. 11
-
-Modifiche del presente regolamento
+###### Art. 11 Modifiche del presente regolamento
 
 Qualsiasi modifica del presente regolamento deve essere approvata dalla maggioranza dei membri della Commissione amministrativa e dal Consiglio federale.
-Art. 12
 
-Entrata in vigore
+###### Art. 12 Entrata in vigore
 
-1 Fatto salvo il capoverso 2, il presente regolamento entra in vigore il 1° dicembre
+<sup>1</sup> Fatto salvo il capoverso 2, il presente regolamento entra in vigore il 1° dicembre 2004 e sostituisce il regolamento dell’8 settembre 1997[^7].
 
-2004 e sostituisce il regolamento dell’8 settembre 19973.
-2 L’articolo 2 capoverso 1 entra in vigore il 1° gennaio 2006.
+<sup>2</sup> L’articolo 2 capoverso 1 entra in vigore il 1° gennaio 2006.
 
-3
-
-4
-
-Non pubblicato nella RU.
+[^1]: RS 741.81
+[^2]: Nuovo testo giusta il n. I della Commissione amministrativa del 31 gen. 2019, approvata dal CF il 21 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2671).
+[^3]: Nuovo testo giusta il n. I della Commissione amministrativa del 31 gen. 2019, approvata dal CF il 21 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2671).
+[^4]: RS 741.811
+[^5]: Nuovo testo giusta il n. I della Commissione amministrativa del 31 gen. 2019, approvata dal CF il 21 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2671).
+[^6]: Abrogato dal n. I della Commissione amministrativa del 31 gen. 2019, approvata dal CF il 21 ago. 2019, con effetto dal 1° ott. 2019 (RU 2019 2671).
+[^7]: Non pubblicato nella RU.
