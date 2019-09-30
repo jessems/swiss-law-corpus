@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/90960/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/90962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung (RRV BesVO)
-vom 21. September 1999 (Stand 1. Januar 2019)
+vom 21. September 1999 (Stand 1. Oktober 2019)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -41,14 +41,18 @@ Höherzuordnung einer Stelle ab Lohnklasse 22. *
 1
 
 177.223
+§ 2*
 
 RRV BesVO
 
-§ 2*
 Zuständigkeit, Definitionen
-1 Die Zuständigkeit im Besoldungsbereich richtet sich nach den Bestimmungen der
-Verordnung über die Rechtsstellung des Staatspersonals1), soweit die Besoldungsverordnung2) keine besonderen Regelungen enthält. *
-2 Als Verwaltungseinheiten gelten Departemente, Staatskanzlei, Ämter, Anstalten sowie Gerichte. *
+
+Die Zuständigkeit im Besoldungsbereich richtet sich nach den Bestimmungen der
+Verordnung über die Rechtsstellung des Staatspersonals 1), soweit die Besoldungsverordnung2) keine besonderen Regelungen enthält. *
+2 Als Verwaltungseinheiten gelten Departemente, Staatskanzlei, Ämter, Anstalten
+sowie Gerichte. *
+1
+
 § 3*
 Personalamt
 1 Das Personalamt berät und erlässt Weisungen zum Vollzug.
@@ -57,7 +61,7 @@ und der Rekurskommissionen vorgängig Stellung.
 3 Treffen Ämter, Anstalten oder ein Bezirksgericht dienstrechtliche Entscheide oder
 Vereinbarungen, ist vorgängig das Einverständnis des Personalamtes notwendig; generelle Absprachen sind möglich.
 4 Weitere Befugnisse ergeben sich aus der vorliegenden Verordnung und aus dem
-Reglement des Regierungsrates für das Personalamt 3).
+Reglement des Regierungsrates für das Personalamt3).
 
 1.2. Besoldung allgemein
 1.2.1. Besoldungssystem
@@ -92,12 +96,14 @@ Zuordnung der Stellen.
 
 RRV BesVO
 
+§ 5
+
 177.223
 
-§ 5
 Anfangsbesoldung, Leistungszonen
-1 Die Anfangsbesoldung richtet sich nach den Richtlinien des Personalamtes.
-2 Jede Besoldungsklasse umfasst neben dem Funktionsanteil vier Leistungszonen:
+
+Die Anfangsbesoldung richtet sich nach den Richtlinien des Personalamtes.
+Jede Besoldungsklasse umfasst neben dem Funktionsanteil vier Leistungszonen:
 1.
 Leistungszone I: Einstiegszone, 100 % bis 120 %;
 2.
@@ -107,6 +113,8 @@ Leistungszone III: Aufstiegszone, über 130 % bis 140 %;
 4.
 Leistungszone IV: Sonderzone, über 140 % bis 148 %.
 3 Bei Erreichen des Maximums der Leistungszone II findet eine besondere Standortbestimmung statt.
+1
+2
 
 1.2.2. Besoldungsanpassung
 § 6
@@ -177,7 +185,7 @@ RRV BesVO
 177.223
 
 Der Vorsitz, welcher gleichmässig zwischen Kantons- und Personalvertretung
-wechselt, wird vom Regierungsrat für jeweils zwei Jahre bestimmt; im übrigen kon stituiert die Kommission sich selbst.
+wechselt, wird vom Regierungsrat für jeweils zwei Jahre bestimmt; im übrigen konstituiert die Kommission sich selbst.
 4 Die Kommission fasst ihre Beschlüsse mit einfachem Mehr; bei Stimmengleichheit
 ist eine zweite Sitzung durchzuführen. Dabei zählt die Stimme der vorsitzenden Person doppelt.
 5 Das Personalamt führt das Aktuariat, bereitet die Geschäfte vor und wirkt beratend
@@ -203,19 +211,20 @@ der für die Besoldungsanpassung zuständigen Stelle gesprochen.
 Berechnung des Dienstalters, Anspruch
 1 Für die Berechnung des Dienstalters werden die ununterbrochen im Dienste des
 Kantons tätigen Jahre bis zum vollendeten 65. Altersjahr, einschliesslich einer allfälligen Berufslehre, berücksichtigt.
-2 Als theoretischer Eintritt gilt der Tag des Eintrittes in den Dienst des Kantons, un ter Berücksichtigung allfälliger Unterbrüche.
+2 Als theoretischer Eintritt gilt der Tag des Eintrittes in den Dienst des Kantons, unter Berücksichtigung allfälliger Unterbrüche.
 3 Bei einem Austritt nach dem vollendeten 60. Altersjahr besteht ein anteilsmässiger
 Anspruch für die seit dem letzten Dienstjubiläum geleisteten Dienstjahre. *
 
 5
 
 177.223
+§ 15
 
 RRV BesVO
 
-§ 15
 Dienstunterbrüche
-1 Fällt die Dienstleistung während des Dienstverhältnisses wegen Krankheit, Unfall,
+
+Fällt die Dienstleistung während des Dienstverhältnisses wegen Krankheit, Unfall,
 Schwangerschaft oder Niederkunft, Militärdienst oder bezahltem Urlaub aus, wird
 die Zeit des Unterbruches für die Berechnung der Dienstjahre mitgezählt.
 2 Die Unterbruchszeit wird ebenfalls angerechnet bei unbezahltem Urlaub von weniger als sechs Monaten oder bei Auflösung des Dienstverhältnisses für weniger als
@@ -227,6 +236,8 @@ Dienstjahre mitgezählt.
 4 In besonderen Fällen kann die Wahl- oder Anstellungsinstanz im Einvernehmen
 mit dem Personalamt die Zeit vor dem Unterbruch ganz oder teilweise anrechnen,
 wenn das Dienstverhältnis aus anderen als familiären Gründen aufgelöst wird.
+1
+
 § 16
 Dienstaltersurlaub
 1 Der nicht obligatorisch in Urlaub umgewandelte Teil des Dienstaltersgeschenkes
@@ -330,8 +341,7 @@ für Präsenzdienst (Bereitschaftsdienst in unmittelbarer Nähe des Arbeitsplatz
 für Pikettdienst (Bereitschaftsdienst in der eigenen Wohnung): Fr. 2.40 pro
 Stunde3).
 2 Zusätzlich zu den Ansätzen gemäss Absatz 1 wird für Bereitschaftsdienst an
-arbeitsfreien Tagen eine Grundpauschale von Fr. 33.95 pro Halbtag beziehungsweise
-Fr. 67.85 pro Tag4) ausgerichtet.
+arbeitsfreien Tagen eine Grundpauschale von Fr. 33.95 pro Halbtag beziehungsweise Fr. 67.85 pro Tag4) ausgerichtet.
 1)
 2)
 3)
@@ -358,8 +368,9 @@ gemäss § 24 ausbezahlt. Die geleistete Arbeitszeit kann kompensiert werden.
 Inkonvenienzzulagen Polizei
 1 Für die Abgeltung von Erreichbarkeit, Verfügbarkeit und Dienstleistungen ausserhalb der ordentlichen Arbeitszeiten, für Überzeitdienstleistungen, für Dienstleistungen, die mit besonderen Gefährdungen oder anderen Unannehmlichkeiten verbunden
 sind, erhalten Polizeibeamtinnen und Polizeibeamte eine Entschädigung.
-2 Die Inkonvenienzentschädigung beträgt jährlich höchstens Fr. 8 000.–1) für im Aussendienst und Fr. 7 500.–2) für im Fachdienst tätige Personen.
-3 Das Departement für Justiz und Sicherheit legt die anteilsmässige Zusammenset zung dieser Entschädigung fest.
+2 Die Inkonvenienzentschädigung beträgt jährlich höchstens Fr. 8 000.–1) für im
+Aussendienst und Fr. 7 500.–2) für im Fachdienst tätige Personen.
+3 Das Departement für Justiz und Sicherheit legt die anteilsmässige Zusammensetzung dieser Entschädigung fest.
 4 Das Polizeikommando ordnet die Anteile den Stellen und Personen zu und überprüft diese Anordnung jährlich.
 
 1.2.7. Überstunden
@@ -390,7 +401,7 @@ RRV BesVO
 Anspruchsberechnung
 1 Die Besoldung bei Krankheit, Unfall, Schwangerschaft, Niederkunft oder Militärdienst wird bei unregelmässiger Beschäftigung in der Regel nach dem vorgesehenen
 Beschäftigungsgrad berechnet.
-2 Lässt sich die massgebliche Besoldung nicht nach dem vorgesehenen Beschäfti gungsgrad ermitteln, ist sie nach dem durchschnittlichen oder dem Beschäftigungsgrad in der gleichen Beschäftigungsperiode des Vorjahres zu berechnen.
+2 Lässt sich die massgebliche Besoldung nicht nach dem vorgesehenen Beschäftigungsgrad ermitteln, ist sie nach dem durchschnittlichen oder dem Beschäftigungsgrad in der gleichen Beschäftigungsperiode des Vorjahres zu berechnen.
 3 Bei sozialen Härtefällen im Sinne von § 16 der Besoldungsverordnung des Grossen
 Rates1) kann die Wahl- oder Anstellungsinstanz die Besoldung, welche im Zusammenhang mit der verminderten Leistungsfähigkeit zugesprochen wurde, weiter ausrichten oder angemessen kürzen.
 
@@ -417,21 +428,26 @@ der bisherigen Besoldung.
 
 RRV BesVO
 
+§ 33
+
 177.223
 
-§ 33
 Arztzeugnis, Vertrauensarzt
-1 Bei einer Abwesenheit infolge von Krankheit oder Unfall, welche fünf Tage übersteigt, ist in der Regel ein Arztzeugnis vorzulegen. Die Leitung der Verwaltungsein heit kann auch bei kürzeren Abwesenheiten ein Arztzeugnis verlangen.
+
+Bei einer Abwesenheit infolge von Krankheit oder Unfall, welche fünf Tage übersteigt, ist in der Regel ein Arztzeugnis vorzulegen. Die Leitung der Verwaltungseinheit kann auch bei kürzeren Abwesenheiten ein Arztzeugnis verlangen.
 2 Die Leitung der Verwaltungseinheit kann vertrauensärztliche Untersuchungen anordnen; eine Verweigerung führt zu Kürzung oder Sistierung der Leistungen des
 Kantons.
 3 Dauert eine Abwesenheit wegen Krankheit oder Unfall länger als drei Monate und
 ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist ein ärztlicher Bericht über die
 künftige Arbeitsfähigkeit einzuholen.
+1
+
 § 34
 Meldepflichten bei Krankheit oder Unfall
 1 Die vorgesetzte Stelle meldet Beginn und Ende jeder länger als einen Monat dauernden Abwesenheit infolge von Krankheit oder Unfall dem zuständigen Lohnbüro.
 2 Dauert eine Arbeitsunfähigkeit wegen Krankheit oder Unfall länger als sechs Monate und ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist die Mitarbeiterin oder
-der Mitarbeiter durch die Leitung der Verwaltungseinheit auf die IV-Anmeldung aufmerksam zu machen und der Pensionskasse Meldung zu erstatten.
+der Mitarbeiter durch die Leitung der Verwaltungseinheit auf die IV-Anmeldung
+aufmerksam zu machen und der Pensionskasse Meldung zu erstatten.
 § 35 *
 Auskunftspflicht bei Subrogation durch den Kanton
 1 Tritt der Kanton gemäss § 21 der Besoldungsverordnung des Grossen Rates in die
@@ -680,16 +696,22 @@ Berufserfahrung festgelegt. *
 17
 
 177.223
+§ 56
+1
 
 RRV BesVO
 
-§ 56
 Besoldungsrahmen *
-1 Das Departement für Finanzen und Soziales legt den Besoldungsrahmen fest. *
+
+Das Departement für Finanzen und Soziales legt den Besoldungsrahmen fest. *
+
 § 57
-Polizeiaspirantinnen und -aspiranten
-1 Die Besoldung der Polizeiaspirantinnen und -aspiranten wird vom Departement für
-Justiz und Sicherheit im Rahmen der Besoldungsklasse 12 festgelegt.
+
+Polizeiaspirantinnen und -aspiranten und Polizistinnen und Polizisten in
+Ausbildung *
+1 Die Besoldung der Polizeiaspirantinnen und -aspiranten sowie der Polizistinnen
+und Polizisten in Ausbildung wird vom Departement für Justiz und Sicherheit im
+Rahmen der Besoldungsklasse 12 festgelegt. *
 § 58 *
 Auszubildende
 1 Die Besoldungen der Auszubildenden orientieren sich an den Ansätzen oder Empfehlungen der massgebenden Berufsverbände oder entsprechenden Vereinbarungen.
@@ -707,7 +729,7 @@ nachstehenden Bestimmungen abweichende Entschädigungsansätze oder pauschale
 Spesenentschädigungen vorsehen.
 § 59a * Berufsauslagen
 1 Der Regierungsrat kann Entschädigungsregelungen vorsehen, gemäss welchen
-Auslagen, die vor oder nach der eigentlichen Arbeitstätigkeit anfallen, ersetzt wer den.
+Auslagen, die vor oder nach der eigentlichen Arbeitstätigkeit anfallen, ersetzt werden.
 § 60
 Verpflegung
 1 Für eine Hauptmahlzeit werden Fr. 20.– vergütet, wenn wegen einer dienstlichen
@@ -717,15 +739,20 @@ Abwesenheit die auswärtige Einnahme dieser Mahlzeit notwendig ist; höhere Ausl
 
 RRV BesVO
 
+§ 61
+
 177.223
 
-§ 61
 Fahrtkosten
-1 Die Vergütung der Fahrtkosten wird grundsätzlich vom Dienstort aus berechnet.
+
+Die Vergütung der Fahrtkosten wird grundsätzlich vom Dienstort aus berechnet.
 Dienstfahrten am Dienstort geben ebenfalls Anspruch auf Entschädigung.
 2 Mitarbeiterinnen und Mitarbeiter können an Tagen, an welchen sie ausserhalb des
 gewöhnlichen Dienstortes tätig sind, grundsätzlich die Fahrtkosten für die effektive
-Distanz vom Wohnort bis zum Einsatzort, jedoch maximal die Distanz vom gewöhnlichen Dienstort bis zum Einsatzort beanspruchen. *
+Distanz vom Wohnort bis zum Einsatzort, jedoch maximal die Distanz vom
+gewöhnlichen Dienstort bis zum Einsatzort beanspruchen. *
+1
+
 § 62
 Öffentliche Verkehrsmittel
 1 Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten
@@ -737,8 +764,7 @@ wird ihr auch bei kurzen Reisedistanzen der Fahrpreis 1. Klasse vergütet.
 3 Von den Vergünstigungsangeboten der öffentlichen Verkehrsbetriebe ist in sinnvoller Weise Gebrauch zu machen.
 § 63
 Fahrzeuge
-1 Für Dienstfahrten, die ohne erhebliche Beeinträchtigung der Arbeit und ohne wesentlichen Zeitverlust mit öffentlichen Verkehrsmitteln zurückgelegt werden können,
-werden nur die Fahrpreise des öffentlichen Verkehrsmittels entschädigt.
+1 Für Dienstfahrten, die ohne erhebliche Beeinträchtigung der Arbeit und ohne wesentlichen Zeitverlust mit öffentlichen Verkehrsmitteln zurückgelegt werden können, werden nur die Fahrpreise des öffentlichen Verkehrsmittels entschädigt.
 2 Die Vergütung der Fahrtkosten bei Benützung privater Motorfahrzeuge für Dienstfahrten setzt eine Bewilligung der Leitung der Verwaltungseinheit voraus.
 3 Wenn ausnahmsweise auf Ersuchen der Verwaltungseinheit das private Fahrzeug
 für eine dienstliche Fahrt zur Verfügung gestellt wird, besteht auch Anspruch auf
@@ -756,18 +782,21 @@ Kleinmotorrad: 30 Rp./km.
 19
 
 177.223
+§ 65 *
 
 RRV BesVO
 
-§ 65 *
 Schäden an Privatfahrzeugen bei Dienstfahrten
-1 Schäden an eigenen Fahrzeugen der Mitarbeiterinnen und Mitarbeiter sind im Rahmen der vom Kanton abgeschlossenen Motorfahrzeug-Kaskoversicherung gedeckt,
+
+Schäden an eigenen Fahrzeugen der Mitarbeiterinnen und Mitarbeiter sind im Rahmen der vom Kanton abgeschlossenen Motorfahrzeug-Kaskoversicherung gedeckt,
 sofern die Fahrten mit dem Privatfahrzeug im Auftrag und Interesse des Kantons erfolgt sind und sofern dafür eine Kilometerentschädigung ausgerichtet wird.
 2 Der im Rahmen der Motorfahrzeug-Kaskoversicherung zu leistende Selbstbehalt
 bei Unfallschäden wird vom Kanton übernommen.
 3 Nach Eintritt eines Schadenfalles, für welchen Leistungen beansprucht werden, ist
-unverzüglich Meldung zu erstatten; bei Unfallereignissen ist der Unfallrapport einzureichen.
+unverzüglich Meldung zu erstatten; bei Unfallereignissen ist der Unfallrapport ein zureichen.
 4 Bei grobfahrlässigem Selbstverschulden oder bei Vorsatz entsteht kein Entschädigungsanspruch.
+1
+
 § 66
 Arbeitskleider und Spezialausrüstungen
 1 Wird eine Arbeitskleidung vorgeschrieben, wird diese vom Kanton unentgeltlich
@@ -807,7 +836,7 @@ wie auch die Besoldung der stellvertretenden Personen, nach dem Stundenaufwand
 gemäss dem altersabhängigen Stundenteiler festgelegt. *
 § 71
 Weiteres Personal
-1 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens unter Berücksichtigung der Geschäftslast beziehungsweise der betrieblichen Situation zugesprochen.
+1 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens unter Be rücksichtigung der Geschäftslast beziehungsweise der betrieblichen Situation zugesprochen.
 2 Die entsprechenden Stellen werden in den Stellenplan aufgenommen und zugeordnet.
 § 72 *
 
@@ -887,16 +916,19 @@ letzten Legislaturperiode neu festgelegt. *
 
 RRV BesVO
 
+§ 86
+
 177.223
 
-§ 86
 Personal
-1 Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Konkursamt
+
+Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Konkursamt
 und Betreibungsinspektorat zugeteilt und nach den gleichen Grundsätzen wie das
 Personal der Zentralverwaltung zugeordnet. *
 2 Die Besoldungsanpassungen gemäss § 12 der Besoldungsverordnung des Grossen
 Rates1) werden auf Vorschlag der leitenden Amtspersonen der Betreibungsämter
 vom Inspektorat vorgenommen. *
+1
 
 3. Übergangs- und Schlussbestimmungen
 § 87
@@ -947,8 +979,7 @@ Funktion und der allgemein gültigen Regelung.
 
 § 90c *
 Übergangsrecht Friedensrichter- und Betreibungsämter
-1 Für die Betreibungsbeamtinnen und -beamten sowie die Friedensrichterinnen und
--richter, die vor dem 1. Juni 2016 ein Betreibungsamt oder ein Friedensrichter- und
+1 Für die Betreibungsbeamtinnen und -beamten sowie die Friedensrichterinnen und richter, die vor dem 1. Juni 2016 ein Betreibungsamt oder ein Friedensrichter- und
 Betreibungsamt geleitet haben, wird die bisherige Besoldung bis zum 31. Dezember 2021 als Besitzstand per 1. Januar 2016 gewährleistet, sofern sie ab dem
 1. Juni 2016 keine Leitung eines Betreibungsamtes oder die Funktion als Friedensrichterin oder -richter übernehmen.
 2 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
@@ -1010,6 +1041,7 @@ Titel 1.2.4.
 § 38 Abs. 1bis
 § 39
 § 39a
+§ 39a Abs. 3
 
 Beschluss
 21.09.1999
@@ -1055,6 +1087,7 @@ Beschluss
 18.11.2014
 28.06.2005
 28.06.2005
+10.01.2017
 
 Inkrafttreten
 01.01.2000
@@ -1100,6 +1133,7 @@ Inkrafttreten
 01.01.2015
 01.07.2005
 01.07.2005
+01.02.2017
 
 Änderung
 Erstfassung
@@ -1144,6 +1178,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+aufgehoben
 
 Amtsblatt
 ABl. 39/1999
@@ -1189,12 +1224,12 @@ ABl. 39/1999
 47/2014
 26/2005
 26/2005
+2/2017
 
 25
 
 177.223
 Element
-§ 39a Abs. 3
 § 40
 § 41 Abs. 2
 § 43 Abs. 2
@@ -1218,6 +1253,8 @@ Titel 1.5.3.
 § 55 Abs. 4
 § 56
 § 56 Abs. 1
+§ 57
+§ 57 Abs. 1
 § 58
 § 59 Abs. 1
 § 59a
@@ -1245,7 +1282,6 @@ Titel 2.
 RRV BesVO
 
 Beschluss
-10.01.2017
 28.06.2005
 18.11.2008
 25.05.2004
@@ -1269,6 +1305,8 @@ Beschluss
 17.04.2012
 17.04.2012
 17.04.2012
+24.09.2019
+24.09.2019
 25.05.2004
 28.11.2006
 28.11.2006
@@ -1292,7 +1330,6 @@ Beschluss
 12.01.2016
 
 Inkrafttreten
-01.02.2017
 01.07.2005
 01.01.2009
 01.06.2004
@@ -1316,6 +1353,8 @@ Inkrafttreten
 01.05.2012
 01.05.2012
 01.05.2012
+01.10.2019
+01.10.2019
 01.06.2004
 01.12.2006
 01.12.2006
@@ -1339,7 +1378,6 @@ Inkrafttreten
 01.06.2016
 
 Änderung
-aufgehoben
 geändert
 geändert
 geändert
@@ -1361,6 +1399,8 @@ geändert
 geändert
 geändert
 aufgehoben
+Titel geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1385,7 +1425,6 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
-2/2017
 26/2005
 47/2008
 21/2004
@@ -1409,6 +1448,8 @@ Amtsblatt
 16/2012
 16/2012
 16/2012
+39/2019
+39/2019
 21/2004
 48/2006
 48/2006
