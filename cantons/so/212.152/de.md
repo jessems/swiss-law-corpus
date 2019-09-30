@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.152"
 title: "Verordnung über die Aufsicht über Stiftungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.152/versions/4706/show_as_json"
+version: "2019-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.152/versions/4857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16211"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Aufsicht über Stiftungen\*
 
 (VAS)
 
-Vom 19.10.1998 (Stand 01.01.2018)
+Vom 19.10.1998 (Stand 01.10.2019)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>2</sup> …\*
 
-<sup>3</sup> Das Verzeichnis nach Absatz 1 ist öffentlich und wird im Internet publiziert. Eine Stiftung kann schriftlich beantragen, dass die im Verzeichnis nach Absatz 1 erfassten Daten der betreffenden Stiftung nicht an Dritte bekannt gegeben werden.\*
+<sup>3</sup> Das Verzeichnis nach Absatz 1 ist öffentlich und wird im Internet publiziert.\*
 
 <sup>4</sup> …\*
 
@@ -258,6 +258,7 @@ GS 94, 589
 | 19.12.2017 | 01.01.2018 | § 11 Abs. 2 | aufgehoben | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | Titel 6. | geändert | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | § 12 Abs. 3 | eingefügt | GS 2017, 59 |
+| 11.06.2019 | 01.10.2019 | § 5<sup>bis</sup> Abs. 3 | geändert | GS 2019, 20 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -302,6 +303,7 @@ GS 94, 589
 | § 5<sup>bis</sup> Abs. 2 | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017, 59 |
 | § 5<sup>bis</sup> Abs. 3 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 5<sup>bis</sup> Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | GS 2017, 59 |
+| § 5<sup>bis</sup> Abs. 3 | 11.06.2019 | 01.10.2019 | geändert | GS 2019, 20 |
 | § 5<sup>bis</sup> Abs. 4 | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017, 59 |
 | § 6 | 16.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 6 Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
