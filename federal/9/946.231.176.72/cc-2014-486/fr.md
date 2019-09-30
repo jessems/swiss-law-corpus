@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190701-fr-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20191001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le
 contournement de sanctions internationales en lien
 avec la situation en Ukraine
-du 27 août 2014 (Etat le 1er juillet 2019)
+du 27 août 2014 (Etat le 1er octobre 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -30,7 +30,7 @@ Art. 14
 Charges portant sur les biens à double usage et les biens militaires
 spécifiques
 
-1 En lien avec la situation en Ukraine, le Secrétariat d’Etat à l’économie (SECO)
+1 En lien avec la situation en Ukraine, le Secrétariat d’État à l’économie (SECO)
 
 peut refuser d’octroyer un permis pour l’exportation de biens visés à l’annexe 2,
 partie 2, ou à l’annexe 35 de l’ordonnance du 3 juin 20166 sur le contrôle des biens
@@ -66,10 +66,8 @@ Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
 (RO 2014 4059).
 5
-Les annexes 2 et 3 OCB ne sont pas publiées au RO. Elles peuvent être consultées sur le
-site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique >
-Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques
-> Bases légales et listes des biens.
+Les annexes 2 et 3 OCB ne sont publiées ni au RO, ni au RS. Elles peuvent être consultées sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires
+spécifiques > Bases légales et listes des biens.
 6
 Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
 18 juin 2004 sur les publications officielles (RS 170.512).
@@ -253,14 +251,14 @@ lorsque le bénéficiaire est visé à l’art. 5, al. 1, let. a à c; fait exce
 prêts servant:
 a.
 
-à financer le commerce entre la Suisse ou l’Union européenne et des Etats
+à financer le commerce entre la Suisse ou l’Union européenne et des États
 tiers auquel l’ordonnance ne s’applique pas;
 
 b.
 
 à financer les livraisons de biens et les services nécessaires à l’exécution
 d’un contrat commercial dans le cadre évoqué à la let. a en provenance
-d’Etats membres de l’Union européenne ou d’autres Etats tiers;
+d’États membres de l’Union européenne ou d’autres États tiers;
 
 c.
 
@@ -632,7 +630,7 @@ Zinc et ouvrages en zinc
 
 80
 
-Etain et ouvrages en étain
+Étain et ouvrages en étain
 
 81
 
@@ -1366,7 +1364,7 @@ conducteurs électriques ou munis de pièces de connexion
 
 8545
 
-Electrodes en charbon, balais en charbon, charbons pour lampes ou
+Électrodes en charbon, balais en charbon, charbons pour lampes ou
 pour piles et autres articles en graphite ou en autre carbone, avec ou
 sans métal, pour usages électriques
 
@@ -1565,20 +1563,20 @@ biens à double usage et les biens militaires spécifiques
 
 33
 
-Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
-secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
-Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
-> Sanctions / Embargos.
-Non publiée au RO (2014 4059 4701, 2015 809 1015 3821, 2016 995 3435 3881,
-2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259 5341, 2019 613 1085). Le
-texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
-économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
+Cette annexe n’est publiée ni au RO, ni au RS (RO 2014 4059). Le texte de l’annexe peut
+être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Sanctions / Embargos.
+Cette annexe n’est publiée ni au RO, ni au RS (2014 4059 4701, 2015 809 1015 3821,
+2016 995 3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259 5341,
+2019 613 1085 3089). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie
+extérieure et Coopération économique > Relations économiques > Contrôles à
+l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
 Introduite par le ch. II al. 3 de l’O du 12 nov. 2014, en vigueur depuis le 1er nov. 2014.
-Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
-secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
-Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
-> Sanctions / Embargos.
+Cette annexe n’est publiée ni au RO, ni au RS (RO 2014 4059). Le texte de l’annexe peut
+être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Sanctions / Embargos.
 
 21
 
