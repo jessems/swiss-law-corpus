@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/67100/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/67102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 (Gerichtsgesetz, GerG)
 vom 09. Juni 20101
 
-Der L a n dra t v o n Ni d w a ld e n,
+Der L a n dr a t v o n Ni d w a ld e n,
 gestützt auf Art. 41 Abs. 5, Art. 44 Abs. 2, Art. 60 und Art. 66–69a der
 Kantonsverfassung,
 bes c h l ies s t:
@@ -29,10 +29,10 @@ Gegenstand
 
 Dieses Gesetz:
 regelt die Organisation sowie unter Vorbehalt anderer gesetzlicher
-Bestimmungen die Zuständigkeiten und das Verfahren der Gerichte, der Schlichtungsbehörde und der Staatsanwaltschaft;
+Bestimmungen die Zuständigkeiten und das Verfahren der Gerichte,
+der Schlichtungsbehörde und der Staatsanwaltschaft;
 2. enthält die zur Ausführung der Schweizerischen Zivilprozessordnung (ZPO)2, der Schweizerischen Strafprozessordnung (StPO)3
-und der Schweizerischen Jugendstrafprozessordnung (JStPO) 4
-notwendigen Verfahrensvorschriften.
+und der Schweizerischen Jugendstrafprozessordnung (JStPO)4 notwendigen Verfahrensvorschriften.
 1
 
 1.
@@ -51,10 +51,9 @@ Art. 2
 Kantonales Zivil- und Strafrecht
 2
 
-Die ZPO , die StPO3, die JStPO4 und dieses Gesetz finden unter Vorbehalt besonderer Bestimmungen auch auf das Zivil- beziehungsweise
-das Strafrecht des Kantons sowie auf das Übertretungsstrafrecht der
-Gemeinden Anwendung.
-Stand: 1. August 2017
+Die ZPO , die StPO3, die JStPO4 und dieses Gesetz finden unter Vorbehalt besonderer Bestimmungen auch auf das Zivil- beziehungsweise das
+Strafrecht des Kantons sowie auf das Übertretungsstrafrecht der Gemeinden Anwendung.
+Stand: 1. Oktober 2019
 
 1
 
@@ -84,30 +83,29 @@ das Kantonsgericht;
 das Obergericht;
 das Verwaltungsgericht.
 
-2 Die Gerichte bestehen aus mehreren Abteilungen und können als
-Kollegial- und Einzelgericht tätig sein.
+2 Die Gerichte bestehen aus mehreren Abteilungen und können als Kollegial- und Einzelgericht tätig sein.
 
 Art. 4
 
 Abteilungen
 
-1 Das Gesamtgericht legt die Abteilungen fest und bezeichnet deren
-Mitglieder. Dabei sind die fachlichen Kenntnisse der Richterinnen und
-Richter angemessen zu berücksichtigen.
+1 Das Gesamtgericht legt die Abteilungen fest und bezeichnet deren Mitglieder. Dabei sind die fachlichen Kenntnisse der Richterinnen und Richter angemessen zu berücksichtigen.
 2 Die Zusammensetzung der Abteilungen ist öffentlich bekannt zu machen.
-3 Die Richterinnen und Richter sind Ersatzrichterinnen und Ersatzrichter in den anderen Abteilungen des gleichen Gerichts.
+3 Die Richterinnen und Richter sind Ersatzrichterinnen und Ersatzrichter
+in den anderen Abteilungen des gleichen Gerichts.
 
 Art. 5
 
 Gerichtsschreiberinnen und Gerichtsschreiber
 
-1 Die Gerichtsschreiberinnen und Gerichtsschreiber wirken bei der Instruktion der Fälle und bei der Entscheidfindung mit. Sie haben beratende Stimme.
+1 Die Gerichtsschreiberinnen und Gerichtsschreiber wirken bei der Instruktion der Fälle und bei der Entscheidfindung mit. Sie haben beratende
+Stimme.
 2 Sie erarbeiten unter der Verantwortung einer Richterin oder eines
 Richters Referate und redigieren die Entscheide der Gerichte.
 3 Sie können mit der Erledigung von Rechtshilfeersuchen sowie der
-Durchführung von Anhörungen, Einvernahmen und Vergleichsverhandlungen beauftragt werden, soweit die Gesetzgebung hierfür nicht das
-Gericht oder ein Gerichtsmitglied vorsieht.
-4 Sie erfüllen weitere Aufgaben, die ihnen durch die Gesetzgebung oder ein Reglement übertragen werden.
+Durchführung von Anhörungen, Einvernahmen und Vergleichsverhandlungen beauftragt werden, soweit die Gesetzgebung hierfür nicht das Gericht oder ein Gerichtsmitglied vorsieht.
+4 Sie erfüllen weitere Aufgaben, die ihnen durch die Gesetzgebung oder
+ein Reglement übertragen werden.
 
 2
 
@@ -132,8 +130,7 @@ Art. 7
 
 Zusammensetzung
 
-1 Das Kantonsgericht besteht aus drei bis fünf Präsidentinnen oder
-Präsidenten (Präsidien) und sechs weiteren Mitgliedern.60
+1 Das Kantonsgericht besteht aus drei bis fünf Präsidentinnen oder Präsidenten (Präsidien) und sechs weiteren Mitgliedern.60
 2 Der Landrat legt den Gesamtbeschäftigungsgrad der Präsidien in einem Beschluss fest.
 
 Art. 8
@@ -146,17 +143,20 @@ Art. 9
 
 Geschäftsleitendes Präsidium
 
-1 Der Landrat bezeichnet für die jeweilige Amtsdauer aus den Präsidien das geschäftsleitende Präsidium und dessen Stellvertretung.
-
-Das geschäftsleitende Präsidium:
-besorgt die allgemeine Geschäftsleitung;
-führt den Vorsitz im Gesamtgericht und in der Präsidentenkonferenz;
-3. vertritt das Kantonsgericht nach aussen;
-4. …61
+1 Der Landrat bezeichnet für die jeweilige Amtsdauer aus den Präsidien
+das geschäftsleitende Präsidium und dessen Stellvertretung.
 2
 
 1.
 2.
+3.
+4.
+
+Das geschäftsleitende Präsidium:
+besorgt die allgemeine Geschäftsleitung;
+führt den Vorsitz im Gesamtgericht und in der Präsidentenkonferenz;
+vertritt das Kantonsgericht nach aussen;
+…61
 
 Art. 10
 
@@ -164,12 +164,11 @@ Präsidentenkonferenz
 
 Die Präsidentenkonferenz ist zuständig für:
 1. die Verabschiedung des Budgets und der Rechnung an das Obergericht zuhanden des Landrates;
-2. die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber
-sowie des weiteren juristischen und administrativen Personals;
+2. die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber sowie des weiteren juristischen und administrativen Personals;
 3. den Erlass von Weisungen sowie von einheitlichen Regeln für die
 Gestaltung der Verfahren und Urteile.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 3
 
@@ -182,8 +181,8 @@ Gesamtgericht
 
 Das Gesamtgericht besteht aus den ordentlichen Mitgliedern des Kantonsgerichts. Es ist insbesondere zuständig für:
 1. die Bestellung der Abteilungen;
-2. den Erlass von Reglementen über Organisation und Verwaltung
-des Kantonsgerichts, die Geschäftsverteilung und die Information;
+2. den Erlass von Reglementen über Organisation und Verwaltung des
+Kantonsgerichts, die Geschäftsverteilung und die Information;
 3. die Koordination der Rechtsprechung zwischen den Abteilungen;
 4. die Verabschiedung des Geschäftsberichts.
 2.
@@ -196,7 +195,7 @@ Einzelgericht
 
 Das Kantonsgericht entscheidet als Einzelgericht erstinstanzlich über:
 1.61 Streitigkeiten des vereinfachten Verfahrens, die nicht einer anderen
-Instanz zugewiesen sind (insbesondere Art. 243 und 295 ZPO 2);
+Instanz zugewiesen sind (insbesondere Art. 243 und 295 ZPO2);
 2. Angelegenheiten und Streitigkeiten des summarischen Verfahrens,
 die nicht einer anderen Instanz zugewiesen sind (insbesondere Art.
 248-269, 271, 302 und 305 ZPO);
@@ -213,8 +212,8 @@ Kollegialgericht
 anderes Gericht zuständig ist.
 
 Es entscheidet erstinstanzlich insbesondere auch über:
-Klagen von Organisationen gemäss Art. 7 des Bundesgesetzes
-über die Gleichstellung von Mann und Frau (Gleichstellungsgesetz,
+Klagen von Organisationen gemäss Art. 7 des Bundesgesetzes über
+die Gleichstellung von Mann und Frau (Gleichstellungsgesetz,
 GlG)8;
 2. Streitigkeiten nach dem Mitwirkungsgesetz9.
 2
@@ -237,8 +236,8 @@ Einzelgericht
 1. Zwangsmassnahmengericht
 
 Das Kantonsgericht als Einzelgericht entscheidet als Zwangsmassnahmengericht über die in der Straf- und Jugendstrafprozessordnung vorgesehenen Zwangsmassnahmen, insbesondere:
-1. die Anordnung der Untersuchungs- und der Sicherheitshaft und,
-soweit in der StPO3 vorgesehen, für die Anordnung oder Genehmigung weiterer Zwangsmassnahmen;
+1. die Anordnung der Untersuchungs- und der Sicherheitshaft und, soweit in der StPO3 vorgesehen, für die Anordnung oder Genehmigung
+weiterer Zwangsmassnahmen;
 2. die Anordnung oder Genehmigung der übrigen Zwangsmassnahmen gemäss Art. 26 Abs. 2 JStPO4;
 3. die Aussonderung von Informationen, die aus der geheimen Überwachung von Personen stammen, die einem Berufsgeheimnis unterstehen (Art. 271 StPO).
 Art. 15
@@ -260,8 +259,8 @@ Freiheitsentzug von mehr als einem Jahr;
 1.
 2.
 
-2 Vorbehalten bleibt Art. 17 Abs. 2 bei strafbaren Handlungen gegen
-die sexuelle Integrität.
+2 Vorbehalten bleibt Art. 17 Abs. 2 bei strafbaren Handlungen gegen die
+sexuelle Integrität.
 
 Art. 16
 
@@ -271,7 +270,7 @@ Die oder der Vorsitzende des Jugendgerichts beurteilt als Einzelgericht
 Einsprachen gegen Strafbefehle, die Übertretungen von Jugendlichen
 zum Gegenstand haben.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 5
 
@@ -290,8 +289,7 @@ beurteilt erstinstanzlich alle Strafsachen, die nicht in die Zuständigkeit eine
 1.
 
 2 Erfolgt die Beurteilung von strafbaren Handlungen gegen die sexuelle
-Integrität durch das Kollegialgericht, ist dieses mit Mitgliedern beider
-Geschlechter zu besetzen.61
+Integrität durch das Kollegialgericht, ist dieses mit Mitgliedern beider Geschlechter zu besetzen.61
 
 4.
 
@@ -337,8 +335,7 @@ Art. 21
 Zusammensetzung66
 
 Das Obergericht besteht aus einer Präsidentin oder einem Präsidenten,
-einer Vizepräsidentin oder einem Vizepräsidenten und acht weiteren
-Mitgliedern.
+einer Vizepräsidentin oder einem Vizepräsidenten und acht weiteren Mitgliedern.
 
 6
 
@@ -368,21 +365,21 @@ Art. 24
 
 Verwaltungskommission
 
-1 Die Verwaltungskommission setzt sich zusammen aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten und einem weiteren Mitglied des Obergerichts.66
+1 Die Verwaltungskommission setzt sich zusammen aus der Präsidentin
+oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten
+und einem weiteren Mitglied des Obergerichts.66
 2 Sie ist zuständig für:
 1.61 die Verabschiedung des Budgets und der Rechnung aller Gerichte,
 der Staatsanwaltschaft und der Schlichtungsbehörde an den Regierungsrat zuhanden des Landrates;
-2. die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber
-sowie des weiteren juristischen und administrativen Personals;
+2. die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber sowie des weiteren juristischen und administrativen Personals;
 3. die Wahl ausserordentlicher Staatsanwältinnen oder Staatsanwälte
 sowie ausserordentlicher Jugendanwältinnen oder Jugendanwälte
 gemäss Art. 45 Abs. 2 und Art. 66 Abs. 1;
 4. den Erlass von Weisungen sowie von einheitlichen Regeln für die
 Gestaltung der Verfahren und Urteile;
-5.61 die Wahrnehmung der Aufsicht über das Kantonsgericht, die
-Staatsanwaltschaft, die Schlichtungsbehörde und die Gerichtskasse.
+5.61 die Wahrnehmung der Aufsicht über das Kantonsgericht, die Staatsanwaltschaft, die Schlichtungsbehörde und die Gerichtskasse.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 7
 
@@ -411,8 +408,7 @@ Zivilsachen
 
 Das Obergericht entscheidet in Zivilsachen als einzige Instanz:
 1. Streitigkeiten gemäss Art. 5 und 8 ZPO2;
-2. Streitigkeiten, in denen ein Bundesgesetz eine einzige kantonale
-Instanz vorschreibt und das kantonale Recht keine andere Zuständigkeit bestimmt.
+2. Streitigkeiten, in denen ein Bundesgesetz eine einzige kantonale Instanz vorschreibt und das kantonale Recht keine andere Zuständigkeit bestimmt.
 Art. 27
 
 2. Rechtsmittelinstanz
@@ -458,14 +454,10 @@ Art. 32
 
 Zusammensetzung66
 
-1 Das Verwaltungsgericht besteht aus einer Präsidentin oder einem
-Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten und
-acht weiteren Mitgliedern.
-2 Die Präsidentin oder der Präsident des Obergerichts ist von Amtes
-wegen Präsidentin oder Präsident des Verwaltungsgerichts; die Vizepräsidentin oder der Vizepräsident des Obergerichts ist von Amtes wegen Vizepräsidentin oder Vizepräsident des Verwaltungsgerichts.
-3 Der Landrat legt den Gesamtbeschäftigungsgrad der Präsidien und
-Vizepräsidien des Ober- und Verwaltungsgerichts in einem Beschluss
-fest.
+1 Das Verwaltungsgericht besteht aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten und acht
+weiteren Mitgliedern.
+2 Die Präsidentin oder der Präsident des Obergerichts ist von Amtes wegen Präsidentin oder Präsident des Verwaltungsgerichts; die Vizepräsidentin oder der Vizepräsident des Obergerichts ist von Amtes wegen Vizepräsidentin oder Vizepräsident des Verwaltungsgerichts.
+3 Der Landrat legt den Gesamtbeschäftigungsgrad der Präsidien und Vizepräsidien des Ober- und Verwaltungsgerichts in einem Beschluss fest.
 
 Art. 33
 
@@ -484,7 +476,7 @@ Die Präsidentin oder der Präsident:
 2. führt den Vorsitz im Gesamtgericht und in der Verwaltungskommission;
 3. vertritt das Verwaltungsgericht nach aussen.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 9
 
@@ -495,12 +487,12 @@ Gerichtsgesetz, GerG
 
 Verwaltungskommission
 
-1 Die Verwaltungskommission setzt sich zusammen aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie einem weiteren Mitglied des Verwaltungsgerichts.66
+1 Die Verwaltungskommission setzt sich zusammen aus der Präsidentin
+oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie einem weiteren Mitglied des Verwaltungsgerichts.66
 
 Sie ist zuständig für:
 die Verabschiedung des Budgets und der Rechnung des Verwaltungsgerichts an das Obergericht zuhanden des Landrates;
-2. die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber
-sowie des weiteren juristischen und administrativen Personals;
+2. die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber sowie des weiteren juristischen und administrativen Personals;
 3. den Erlass von Weisungen sowie von einheitlichen Regeln für die
 Gestaltung der Verfahren und Urteile.
 2
@@ -514,8 +506,8 @@ Gesamtgericht
 Das Gesamtgericht besteht aus allen ordentlichen Mitgliedern des Verwaltungsgerichts. Es ist insbesondere zuständig für:
 1.66 …
 2. die Bestellung der Abteilungen sowie der Verwaltungskommission;
-3. den Erlass von Reglementen über Organisation und Verwaltung
-des Verwaltungsgerichts, die Geschäftsverteilung und die Information;
+3. den Erlass von Reglementen über Organisation und Verwaltung des
+Verwaltungsgerichts, die Geschäftsverteilung und die Information;
 4. die Koordination der Rechtsprechung zwischen den Abteilungen;
 5. die Verabschiedung des Geschäftsberichts.
 2.
@@ -531,11 +523,10 @@ Art. 38
 
 Kollegialgericht
 
-1 Das Verwaltungsgericht entscheidet als Kollegialgericht erstinstanzlich oder als obere Instanz über verwaltungsrechtliche Streitigkeiten,
-sofern nicht ein anderes Gericht zuständig ist.
-2 Es entscheidet über die vermögensrechtlichen Streitigkeiten öffentlich-rechtlicher Natur zwischen Kanton, Gemeinden, Korporationen und
-übrigen juristischen Personen des kantonalen öffentlichen Rechts sowie
-zwischen diesen Gemeinwesen einerseits und ihren Funktionären andererseits.
+Das Verwaltungsgericht entscheidet als Kollegialgericht erstinstanzlich oder als obere Instanz über verwaltungsrechtliche Streitigkeiten, sofern nicht ein anderes Gericht zuständig ist.
+1
+
+2 Es entscheidet über die vermögensrechtlichen Streitigkeiten öffentlichrechtlicher Natur zwischen Kanton, Gemeinden, Korporationen und übrigen juristischen Personen des kantonalen öffentlichen Rechts sowie zwischen diesen Gemeinwesen einerseits und ihren Funktionären andererseits.
 
 10
 
@@ -547,7 +538,7 @@ Art. 39
 
 Versicherungsgericht
 
-1 Die Abteilung für Sozialversicherungsstreitigkeiten des Verwaltungsgerichts ist das Versicherungsgericht gemäss Art. 57 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) 12.
+1 Die Abteilung für Sozialversicherungsstreitigkeiten des Verwaltungsgerichts ist das Versicherungsgericht gemäss Art. 57 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)12.
 
 Sie entscheidet im Weiteren über:
 Streitigkeiten in sozialversicherungsrechtlichen Angelegenheiten
@@ -573,7 +564,8 @@ Für den Kanton besteht eine Schlichtungsbehörde.
 Der Regierungsrat wählt die Schlichtungsbehörde, welche sich zusammensetzt aus:
 1. einer Präsidentin oder einem Präsidenten und zwei Vizepräsidentinnen oder Vizepräsidenten;
 2. je zwei Vertreterinnen oder Vertretern der Vermieter- und Mieterseite;
-3. je einer Vertreterin und einem Vertreter der Arbeitgeber- und Arbeitnehmerseite. Davon müssen gleich viele Mitglieder dem privaten und öffentlichen Bereich angehören.
+3. je einer Vertreterin und einem Vertreter der Arbeitgeber- und Arbeitnehmerseite. Davon müssen gleich viele Mitglieder dem privaten
+und öffentlichen Bereich angehören.
 2
 
 Art. 41
@@ -582,12 +574,8 @@ Zuständigkeit
 
 1 Die Schlichtungsbehörde führt die Schlichtungsversuche gemäss
 Art. 197 ff. ZPO2 durch.
-
-Sie ist Rechtsberatungsstelle gemäss Art. 201 Abs. 2 ZPO 2. Die Beratung ist unentgeltlich.
-2
-
-3 Sie erfüllt die weiteren ihr durch die Gesetzgebung zugewiesenen
-Aufgaben.
+2 Sie ist Rechtsberatungsstelle gemäss Art. 201 Abs. 2 ZPO. Die Beratung ist unentgeltlich.
+3 Sie erfüllt die weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
 Art. 42
 1
@@ -596,7 +584,7 @@ Besetzung
 
 Die Schlichtungsbehörde tagt in Einerbesetzung.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 11
 
@@ -606,10 +594,10 @@ Gerichtsgesetz, GerG
 
 2 Bei Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen wird sie ergänzt mit je einer Vertreterin oder einem Vertreter der
 Vermieter- und Mieterseite.
-3 Bei Streitigkeiten nach dem Bundesgesetz über die Gleichstellung
-von Frau und Mann (Gleichstellungsgesetz, GlG) 8 wird sie ergänzt mit je
-einer Vertreterin oder einem Vertreter der Arbeitgeber- und der Arbeitnehmerseite. Beide Geschlechter müssen vertreten sein. Bei der Besetzung ist der rechtlichen Natur des Arbeitsverhältnisses Rechnung zu
-tragen.
+3 Bei Streitigkeiten nach dem Bundesgesetz über die Gleichstellung von
+Frau und Mann (Gleichstellungsgesetz, GlG)8 wird sie ergänzt mit je einer
+Vertreterin oder einem Vertreter der Arbeitgeber- und der Arbeitnehmerseite. Beide Geschlechter müssen vertreten sein. Bei der Besetzung ist
+der rechtlichen Natur des Arbeitsverhältnisses Rechnung zu tragen.
 
 IV.
 
@@ -635,9 +623,9 @@ Art. 44
 
 Bestand
 
-1 Für das ganze Kantonsgebiet besteht eine Staatsanwaltschaft, der
-die Jugendanwaltschaft eingegliedert ist. Die Staatsanwaltschaft kann
-sich in Abteilungen gliedern.
+1 Für das ganze Kantonsgebiet besteht eine Staatsanwaltschaft, der die
+Jugendanwaltschaft eingegliedert ist. Die Staatsanwaltschaft kann sich in
+Abteilungen gliedern.
 2
 
 1.
@@ -651,8 +639,8 @@ den Staatsanwältinnen und Staatsanwälten;
 den Jugendanwältinnen und Jugendanwälten;
 den Assistentinnen und Assistenten der Staatsanwaltschaft.
 
-3 Die Oberstaatsanwältin oder der Oberstaatsanwalt bezeichnet für
-sich eine Stellvertretung.61
+3 Die Oberstaatsanwältin oder der Oberstaatsanwalt bezeichnet für sich
+eine Stellvertretung.61
 4 Die Staatsanwältinnen, Staatsanwälte, Jugendanwältinnen sowie Jugendanwälte vertreten sich gegenseitig.61
 
 12
@@ -677,15 +665,13 @@ Art. 46
 
 Leitung der Staatsanwaltschaft
 
-1 Die Oberstaatsanwältin oder der Oberstaatsanwalt leitet die Staatsanwaltschaft und ist Oberjugendanwältin oder Oberjugendanwalt im
-Sinne von Art. 22 JStPO4.
+1 Die Oberstaatsanwältin oder der Oberstaatsanwalt leitet die Staatsanwaltschaft und ist Oberjugendanwältin oder Oberjugendanwalt im Sinne
+von Art. 22 JStPO4.
 
 Sie oder er ist insbesondere verantwortlich für:
-die fachgerechte und wirksame Durchsetzung des staatlichen
-Strafanspruches im Kanton;
+die fachgerechte und wirksame Durchsetzung des staatlichen Strafanspruches im Kanton;
 2. den Aufbau und Betrieb einer zweckmässigen Organisation;
-3. den wirksamen Einsatz von Personal sowie von Finanz- und
-Sachmitteln;
+3. den wirksamen Einsatz von Personal sowie von Finanz- und Sachmitteln;
 4. die Vertretung der Staatsanwaltschaft nach aussen;
 5. die Berichterstattung an die Aufsichtsbehörde.
 2
@@ -702,10 +688,9 @@ Art. 47
 
 Anstellung
 
-1 Die Mitglieder der Staatsanwaltschaft unterstehen der kantonalen
-Personalgesetzgebung16.
+1 Die Mitglieder der Staatsanwaltschaft unterstehen der kantonalen Personalgesetzgebung16.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 13
 
@@ -714,7 +699,8 @@ Stand: 1. August 2017
 Gerichtsgesetz, GerG
 
 2 Den ordentlichen Mitgliedern der Staatsanwaltschaft gemäss Art. 44
-Abs. 2 ist die berufsmässige Vertretung von Parteien vor den kantonalen Strafverfolgungsbehörden und Gerichten für Strafsachen untersagt.
+Abs. 2 ist die berufsmässige Vertretung von Parteien vor den kantonalen
+Strafverfolgungsbehörden und Gerichten für Strafsachen untersagt.
 
 C.
 
@@ -732,8 +718,7 @@ Art. 49
 
 Verfahren gegen Jugendliche
 
-1 Die Jugendanwältinnen und Jugendanwälte sind die Untersuchungsbehörde gemäss der JStPO4 und führen in allen Strafsachen von Jugendlichen die Untersuchung, erheben Anklage und vertreten diese vor
-Gericht.
+1 Die Jugendanwältinnen und Jugendanwälte sind die Untersuchungsbehörde gemäss der JStPO4 und führen in allen Strafsachen von Jugendlichen die Untersuchung, erheben Anklage und vertreten diese vor Gericht.
 2 Sie sind berechtigt, Urteile und Entscheide an das Obergericht weiterzuziehen.
 3 Sie sind für den Vollzug von Strafen und Massnahmen bei Jugendlichen zuständig.
 
@@ -742,9 +727,9 @@ Art. 50
 Assistentinnen und Assistenten der
 Staatsanwaltschaft
 
-Assistentinnen und Assistenten der Staatsanwaltschaft sind befugt,
-unter der Leitung oder im Auftrag der Staatsanwältinnen und Staatsanwälte beziehungsweise der Jugendanwältinnen und Jugendanwälte
-gemäss den Bestimmungen dieses Gesetzes Untersuchungshandlungen, insbesondere Einvernahmen durchzuführen.
+Assistentinnen und Assistenten der Staatsanwaltschaft sind befugt, unter
+der Leitung oder im Auftrag der Staatsanwältinnen und Staatsanwälte beziehungsweise der Jugendanwältinnen und Jugendanwälte gemäss den
+Bestimmungen dieses Gesetzes Untersuchungshandlungen, insbesondere Einvernahmen durchzuführen.
 Art. 51
 
 Aufsicht über die Strafuntersuchungen
@@ -764,8 +749,10 @@ Gerichtsgesetz, GerG
 261.1
 
 kann Berichte über den Stand der Untersuchungen verlangen;
-ist gegenüber den Mitgliedern der Staatsanwaltschaft in der Führung der einzelnen Strafuntersuchung sowie allgemein weisungsberechtigt;
-kann jederzeit Verfahren an sich ziehen oder einem anderen Mitglied der Staatsanwaltschaft zuteilen.
+ist gegenüber den Mitgliedern der Staatsanwaltschaft in der Führung
+der einzelnen Strafuntersuchung sowie allgemein weisungsberechtigt;
+kann jederzeit Verfahren an sich ziehen oder einem anderen Mitglied
+der Staatsanwaltschaft zuteilen.
 
 Art. 52
 
@@ -786,10 +773,10 @@ Vertretung des Kantons
 
 Die Oberstaatsanwältin oder der Oberstaatsanwalt vertritt den Kanton:
 im Rechtsmittelverfahren vor Bundesbehörden;
-gegenüber den Bundesbehörden bei der Festlegung der sachlichen Zuständigkeit sowie in Gerichtsstandkonflikten vor dem Bundesstrafgericht.
+gegenüber den Bundesbehörden bei der Festlegung der sachlichen
+Zuständigkeit sowie in Gerichtsstandkonflikten vor dem Bundesstrafgericht.
 
-2 Die Aufgaben gemäss Abs. 1 Ziff. 2 können im Einzelfall einer
-Staatsanwältin oder einem Staatsanwalt beziehungsweise einer Jugendanwältin oder einem Jugendanwalt übertragen werden.
+2 Die Aufgaben gemäss Abs. 1 Ziff. 2 können im Einzelfall einer Staatsanwältin oder einem Staatsanwalt beziehungsweise einer Jugendanwältin oder einem Jugendanwalt übertragen werden.
 
 Art. 54
 
@@ -802,9 +789,10 @@ Kommando;
 zuständig sind: an deren vorgesetzte Stelle;
 3. bei Beschwerden gegen Mitglieder der Staatsanwaltschaft: an die
 Oberstaatsanwältin oder den Oberstaatsanwalt;
-4. bei Beschwerden gegen Zwangsmassnahmen- und erstinstanzliche Gerichte: an deren Verfahrensleitung.
+4. bei Beschwerden gegen Zwangsmassnahmen- und erstinstanzliche
+Gerichte: an deren Verfahrensleitung.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 15
 
@@ -828,32 +816,33 @@ Art. 55
 
 Organisation und Geschäftsführung der Gerichte
 
-Das Obergericht, das Kantonsgericht und das Verwaltungsgericht sind
-je als Gesamtgericht für alle Fragen der Organisation und der Geschäftsführung im Rahmen der Gesetzgebung selbständig.
+Das Obergericht, das Kantonsgericht und das Verwaltungsgericht sind je
+als Gesamtgericht für alle Fragen der Organisation und der Geschäftsführung im Rahmen der Gesetzgebung selbständig.
 Art. 56
 
 Gerichtskasse
 
-1 Die Gerichtskasse besorgt das Rechnungswesen für die Gerichte,
-die Schlichtungsbehörde und die Staatsanwaltschaft.
+1 Die Gerichtskasse besorgt das Rechnungswesen für die Gerichte, die
+Schlichtungsbehörde und die Staatsanwaltschaft.
 
 Sie ist insbesondere zuständig für:
 das Inkasso der amtlichen Kosten und der Kostenvorschüsse;
 das Inkasso der Verfahrenskosten, Geldstrafen, Bussen und weiteren im Zusammenhang mit einem Strafverfahren stehenden finanziellen Leistungen gemäss Art. 442 StPO3;
-3. die Auszahlung und das Inkasso der Leistungen im Rahmen der
-unentgeltlichen Rechtspflege sowie die Einforderung der Nachzahlungen;
+3. die Auszahlung und das Inkasso der Leistungen im Rahmen der unentgeltlichen Rechtspflege sowie die Einforderung der Nachzahlungen;
 4. die Aufbewahrung von Sicherheitsleistungen und Hinterlegungen.
 2
 
 1.
 2.
 
-3 Sie kann amtliche Kosten auf Gesuch hin im Einzelfall stunden,
-wenn:
-1. die kostenpflichtige Person sich in einer Notlage befindet oder die
+Sie kann amtliche Kosten auf Gesuch hin im Einzelfall stunden, wenn:
+die kostenpflichtige Person sich in einer Notlage befindet oder die
 termingerechte Zahlung für sie eine besondere Härte bedeuten
 würde;
 2. andere wichtige Gründe vorliegen.
+3
+
+1.
 
 B.
 
@@ -883,8 +872,8 @@ Art. 58
 Rechenschaftsberichte
 
 1 Sämtliche Gerichte und die Schlichtungsbehörde haben über ihre Tätigkeit dem Obergericht jährlich bis zum 1. März Bericht zu erstatten.
-2 Das Obergericht als Gesamtgericht reicht dem Landrat jährlich bis
-zum 15. April die Rechenschaftsberichte ein.
+2 Das Obergericht als Gesamtgericht reicht dem Landrat jährlich bis zum
+15. April die Rechenschaftsberichte ein.
 
 Art. 59
 
@@ -897,9 +886,9 @@ Gerichtskasse Amtspflichten, kann bei der Aufsichtsbehörde Aufsichtsbeschwerde 
 
 Die Aufsichtsbehörde verfügt die notwendigen Massnahmen.
 
-Die Aufsichtsbeschwerde ist unzulässig, wenn nach eidgenössischem oder kantonalem Recht ein Rechtsmittel oder ein anderer
-Rechtsbehelf ergriffen werden kann.
-3
+3 Die Aufsichtsbeschwerde ist unzulässig, wenn nach eidgenössischem
+oder kantonalem Recht ein Rechtsmittel oder ein anderer Rechtsbehelf
+ergriffen werden kann.
 
 Art. 60
 
@@ -915,7 +904,7 @@ Art. 61
 
 ...61
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 17
 
@@ -933,15 +922,15 @@ Zuständigkeit
 
 Die Staatsanwaltschaft steht unter der Aufsicht des Obergerichts.
 
-2 Sie unterliegt in ihren Entscheidungen im Einzelfall keinen Anordnungen oder Weisungen betreffend Einleitung, Durchführung und Abschluss von Strafverfahren, Vertretung der Anklage vor Gericht sowie
-Ergreifung und Rückzug von Rechtsmitteln.
+2 Sie unterliegt in ihren Entscheidungen im Einzelfall keinen Anordnungen oder Weisungen betreffend Einleitung, Durchführung und Abschluss
+von Strafverfahren, Vertretung der Anklage vor Gericht sowie Ergreifung
+und Rückzug von Rechtsmitteln.
 
 Art. 63
 
 Rechenschaftsbericht
 
-1 Die Oberstaatsanwältin oder der Oberstaatsanwalt hat über die Tätigkeit der Staatsanwaltschaft dem Obergericht jährlich bis zum 1. März
-Bericht zu erstatten.
+1 Die Oberstaatsanwältin oder der Oberstaatsanwalt hat über die Tätigkeit der Staatsanwaltschaft dem Obergericht jährlich bis zum 1. März Bericht zu erstatten.
 2 Das Obergericht reicht diesen Bericht zusammen mit den Rechenschaftsberichten der Gerichte dem Landrat ein.
 
 Art. 64
@@ -950,12 +939,9 @@ Auskünfte, Inspektionen
 
 1 Das Obergericht kann bei der Staatsanwaltschaft Auskünfte und zusätzliche Berichte über ihre Tätigkeit und den Geschäftsgang verlangen
 sowie Inspektionen durchführen.
-2 Personen, die vom Obergericht mit der Einholung von Auskünften
-oder mit einer Inspektion betraut werden, haben Einsicht in die Verfahrensakten, soweit dies für ihren Auftrag nötig ist. Sie dürfen die dabei
-erlangten Kenntnisse anderen Personen, namentlich auch innerhalb des
-Obergerichts, nicht bekannt geben; sie dürfen sie nur in allgemeiner und
-anonymisierter Form als Grundlage für ihre Berichterstattung und ihre
-Empfehlungen verwenden.
+2 Personen, die vom Obergericht mit der Einholung von Auskünften oder
+mit einer Inspektion betraut werden, haben Einsicht in die Verfahrensakten, soweit dies für ihren Auftrag nötig ist. Sie dürfen die dabei erlangten
+Kenntnisse anderen Personen, namentlich auch innerhalb des Obergerichts, nicht bekannt geben; sie dürfen sie nur in allgemeiner und anonymisierter Form als Grundlage für ihre Berichterstattung und ihre Empfehlungen verwenden.
 
 Art. 65
 
@@ -967,27 +953,19 @@ Art. 66
 Strafverfolgung gegen Mitglieder der
 Staatsanwaltschaft
 
-1 Für die Strafverfolgung von Mitgliedern der Staatsanwaltschaft wegen Straftaten im Zusammenhang mit ihrer amtlichen Tätigkeit ernennt
-die Verwaltungskommission des Obergerichts für die Untersuchung eine
+1 Für die Strafverfolgung von Mitgliedern der Staatsanwaltschaft wegen
+Straftaten im Zusammenhang mit ihrer amtlichen Tätigkeit ernennt die
+Verwaltungskommission des Obergerichts für die Untersuchung eine
 
 18
 
-261.1
-
 Gerichtsgesetz, GerG
 
-ausserordentliche
-Staatsanwalt.
+261.1
 
-Staatsanwältin
-
-oder
-
-einen
-
-ausserordentlichen
-
-2 Bis zur Ernennung kann die Staatsanwaltschaft die nötigen sichernden Massnahmen treffen.
+ausserordentliche Staatsanwältin oder einen ausserordentlichen Staatsanwalt.
+2 Bis zur Ernennung kann die Staatsanwaltschaft die nötigen sichernden
+Massnahmen treffen.
 
 VI.
 
@@ -1006,17 +984,14 @@ Art. 68
 
 Elektronische Übermittlung
 
-Der Regierungsrat kann Bestimmungen über die elektronische Form
-von Eingaben und Zustellungen erlassen.
+Der Regierungsrat kann Bestimmungen über die elektronische Form von
+Eingaben und Zustellungen erlassen.
 Art. 69
 
 Kantonale Feiertage
 
-Kantonale Feiertage im Sinne von Art. 142 ZPO2 und Art. 90 StPO3
-sind: Neujahr (1. Januar), Berchtoldstag (2. Januar), Josefstag (19.
-März), Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam,
-Bundesfeiertag (1. August), Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember), Weihnachtstag
-(25. Dezember) und Stefanstag (26. Dezember).
+Kantonale Feiertage im Sinne von Art. 142 ZPO2 und Art. 90 StPO3 sind:
+Neujahr (1. Januar), Berchtoldstag (2. Januar), Josefstag (19. März), Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, Bundesfeiertag (1. August), Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember), Weihnachtstag (25. Dezember) und Stefanstag (26. Dezember).
 Art. 70
 
 Parteivertretung
@@ -1024,9 +999,8 @@ Parteivertretung
 1 Die vertragliche Vertretung von Parteien vor den Gerichten und den
 Strafuntersuchungsbehörden richtet sich nach den Bestimmungen des
 kantonalen Anwaltsgesetzes17.
-2 Die im kantonalen Anwaltsregister eingetragenen Anwältinnen und
-Anwälte sind verpflichtet, amtlich verfügte Vertretungen sowie die Vertretung von Parteien, denen die unentgeltliche Rechtspflege gewährt
-wurde, zu übernehmen.
+2 Die im kantonalen Anwaltsregister eingetragenen Anwältinnen und Anwälte sind verpflichtet, amtlich verfügte Vertretungen sowie die Vertretung von Parteien, denen die unentgeltliche Rechtspflege gewährt wurde,
+zu übernehmen.
 
 Art. 71
 
@@ -1035,7 +1009,7 @@ Präsidialbefugnisse
 1 Die Präsidentin oder der Präsident des Gerichts ist zuständig für die
 Prozessleitung.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 19
 
@@ -1046,7 +1020,8 @@ Gerichtsgesetz, GerG
 2 Über die unentgeltliche Rechtspflege, die Verfahrensabschreibung,
 Beweisabnahmen, Sicherheitsleistungen, genehmigungsbedürftige Vereinbarungen und die Erstattung von Vernehmlassungen kann präsidial
 entschieden werden.61
-3 Die Vorsitzenden der Abteilungen üben im Rahmen ihrer Zuständigkeit die Befugnisse der Präsidentin oder des Präsidenten aus.
+3 Die Vorsitzenden der Abteilungen üben im Rahmen ihrer Zuständigkeit
+die Befugnisse der Präsidentin oder des Präsidenten aus.
 
 Art. 72
 
@@ -1059,14 +1034,13 @@ Ausserordentliche Stellvertretung
 1 Kann zufolge Ausstand oder Verhinderung ein Gericht oder die
 Schlichtungsbehörde im Einzelfall nicht ordentlich besetzt werden, ernennt das Obergerichtspräsidium eine ausserordentliche Stellvertretung.
 2 Ist das Obergerichtspräsidium selber auch im Ausstand oder verhindert, ernennt das geschäftsleitende Kantonsgerichtspräsidium die ausserordentliche Stellvertretung.
-3 Die ausserordentliche Stellvertretung bei der Staatsanwaltschaft richtet sich nach Art. 444 und Art. 66.
+3 Die ausserordentliche Stellvertretung bei der Staatsanwaltschaft richtet sich nach Art. 45 und Art. 66.
 
 Art. 74
 
 Beratung
 
-1 Jedes Mitglied des Gerichts muss bei der Beratung seine Meinung
-bekanntgeben und kann Anträge stellen.
+1 Jedes Mitglied des Gerichts muss bei der Beratung seine Meinung bekanntgeben und kann Anträge stellen.
 2 Bei allen Gerichten hat die Gerichtsschreiberin oder der Gerichtsschreiber beratende Stimme.
 
 Art. 75
@@ -1074,17 +1048,18 @@ Art. 75
 Beschlussfassung
 
 1 Jedes Mitglied des Gerichts ist verpflichtet, sein Stimmrecht auszuüben.
-2 Die Mehrheit der Stimmen entscheidet. Besteht Stimmengleichheit,
-gilt die Meinung der oder des Vorsitzenden.
+2 Die Mehrheit der Stimmen entscheidet. Besteht Stimmengleichheit, gilt
+die Meinung der oder des Vorsitzenden.
 
 Art. 76
 
 Öffentlichkeit des Verfahrens
 
 Die Öffentlichkeit des Verfahrens richtet sich:
-im Zivilverfahren nach Art. 54 ZPO2, wobei die Urteilsberatung
-nicht öffentlich ist;
+im Zivilverfahren nach Art. 54 ZPO2, wobei die Urteilsberatung nicht
+öffentlich ist;
 2. im Strafverfahren nach Art. 69-72 StPO3;
+3. im Jugendstrafverfahren nach Art. 14 JStPO4.
 1
 
 1.
@@ -1093,17 +1068,13 @@ nicht öffentlich ist;
 
 Gerichtsgesetz, GerG
 
-3.
-
 261.1
 
-im Jugendstrafverfahren nach Art. 14 JStPO4.
-
 2 In den weiteren Verfahren sind die Verhandlungen vor den Gerichtsbehörden und eine allfällige mündliche Eröffnung des Urteils mit Ausnahme der Urteilsberatung öffentlich. Die Öffentlichkeit kann ganz oder
-teilweise ausgeschlossen werden, wenn es das öffentliche Interesse
-oder das schutzwürdige Interesse einer beteiligten Person erfordert.
-3 Bild- und Tonaufnahmen innerhalb von Gerichtsgebäuden sowie
-Aufnahmen von Verfahrenshandlungen ausserhalb von Gerichtsgebäuden sind nicht gestattet.
+teilweise ausgeschlossen werden, wenn es das öffentliche Interesse oder
+das schutzwürdige Interesse einer beteiligten Person erfordert.
+3 Bild- und Tonaufnahmen innerhalb von Gerichtsgebäuden sowie Aufnahmen von Verfahrenshandlungen ausserhalb von Gerichtsgebäuden
+sind nicht gestattet.
 
 Art. 77
 
@@ -1134,30 +1105,26 @@ oder der betroffene Gerichtsschreiber angehört;
 2. das Kantonsgericht als Einzelgericht, wenn Mitglieder der Schlichtungsbehörde betroffen sind;
 3. das Obergericht in Dreierbesetzung, wenn Mitglieder des Kantonsgerichts oder des Obergerichts betroffen sind;
 4. das Verwaltungsgericht in Dreierbesetzung, wenn das Obergericht
-für den Entscheid gemäss Ziffer 3 nicht mehr ordentlich besetzt
-werden kann.
+für den Entscheid gemäss Ziffer 3 nicht mehr ordentlich besetzt werden kann.
 1
 
+Über Beschwerden entscheidet:
+das Verwaltungsgericht in Dreierbesetzung bei Entscheiden gemäss
+Abs. 1 Ziffer 1-3;
+2. das Kantonsgericht in Dreierbesetzung bei Entscheiden gemäss
+Abs. 1 Ziffer 4.
 2
 
 1.
 
-Über Beschwerden entscheidet:
-das Verwaltungsgericht in Dreierbesetzung bei Entscheiden gemäss Abs. 1 Ziffer 1-3;
-
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 21
 
 261.1
-2.
+Art. 80
 
 Gerichtsgesetz, GerG
-
-das Kantonsgericht in Dreierbesetzung bei Entscheiden gemäss
-Abs. 1 Ziffer 4.
-
-Art. 80
 
 Protokollführung
 
@@ -1169,11 +1136,10 @@ Art. 81
 Amtlicher Befund
 
 1 Die Gemeindeweibelin oder der Gemeindeweibel am Ort der gelegenen Sache nimmt auf Verlangen der berechtigten Partei einen Befund
-über den tatsächlichen Zustand auf, soweit dieser ohne besondere
-Fachkenntnisse festgestellt werden kann.
-2 Die an der Sache Beteiligten werden wenn möglich zur Aufnahme
-des Befundes beigezogen und deren rechtliches Gehör gemäss Art. 53
-ZPO2 gewahrt.
+über den tatsächlichen Zustand auf, soweit dieser ohne besondere Fachkenntnisse festgestellt werden kann.
+2 Die an der Sache Beteiligten werden wenn möglich zur Aufnahme des
+Befundes beigezogen und deren rechtliches Gehör gemäss Art. 53 ZPO2
+gewahrt.
 3
 
 Es ist ein Protokoll gemäss Art. 182 ZPO zu erstellen.
@@ -1200,20 +1166,23 @@ Art. 83
 
 Rechtshilfe
 
-1 Die Strafbehörden können anderen Kantonen in Strafsachen des
-kantonalen Rechts Rechtshilfe gewähren.
+1 Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts Rechtshilfe gewähren.
+2 Die nationale Rechtshilfe wird von der am Ort der vorzunehmenden
+Verfahrenshandlung zuständigen Strafbehörde geleistet:
 
 22
 
 Gerichtsgesetz, GerG
 
+1.
+2.
+3.
+
 261.1
 
-2 Die nationale Rechtshilfe wird von der am Ort der vorzunehmenden
-Verfahrenshandlung zuständigen Strafbehörde geleistet:
-1. im Vorverfahren gegen Erwachsene von der Staatsanwaltschaft;
-2. in der Untersuchung gegen beschuldigte Jugendliche von der Jugendanwaltschaft;
-3. im Gerichtsverfahren vom Kantonsgericht als Einzelgericht.
+im Vorverfahren gegen Erwachsene von der Staatsanwaltschaft;
+in der Untersuchung gegen beschuldigte Jugendliche von der Jugendanwaltschaft;
+im Gerichtsverfahren vom Kantonsgericht als Einzelgericht.
 
 Benachrichtigungen gemäss Art. 52 Abs. 2 StPO3 und Gesuche gemäss Art. 53 StPO erfolgen an die Staatsanwaltschaft.
 3
@@ -1252,8 +1221,11 @@ Amtes wegen zu verfolgendes Verbrechen bekannt werden; bei Vergehen und Übertre
 sind:
 1. Personen, die ein Zeugnisverweigerungsrecht auf Grund persönlicher Beziehungen (Art. 168 StPO), zum eigenen Schutz oder zum
 Schutz nahestehender Personen (Art. 169 StPO) haben;
+2. Personen, die bei der Beratung von Opfern oder Behandlung von
+deren Gesuchen um Entschädigung und Genugtuung Kenntnis von
+den Verdachtsgründen erhalten;
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 23
 
@@ -1261,15 +1233,11 @@ Stand: 1. August 2017
 
 Gerichtsgesetz, GerG
 
-2.
-
-Personen, die bei der Beratung von Opfern oder Behandlung von
-deren Gesuchen um Entschädigung und Genugtuung Kenntnis von
-den Verdachtsgründen erhalten;
-3.57 Inhaberinnen und Inhaber von Kindes- und Erwachsenenschutzmandaten für die angeschuldigte Person, Mitglieder der Kindesund Erwachsenenschutzbehörde und Mitarbeitende der Sozialdienste, mit Ausnahme bei klarem Verdacht auf kinderschutzrelevante Straftaten.
+3.57 Inhaberinnen und Inhaber von Kindes- und Erwachsenenschutzmandaten für die angeschuldigte Person, Mitglieder der Kindes- und
+Erwachsenenschutzbehörde und Mitarbeitende der Sozialdienste,
+mit Ausnahme bei klarem Verdacht auf kinderschutzrelevante Straftaten.
 4 Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen
-von der Anzeigepflicht für Behörden, Angestellte und Private gemäss
-anderen Erlassen des Bundes und des Kantons19.
+von der Anzeigepflicht für Behörden, Angestellte und Private gemäss anderen Erlassen des Bundes und des Kantons19.
 
 Art. 86
 
@@ -1277,7 +1245,8 @@ Mitteilungsrechte und –pflichten
 
 1 Die Strafbehörden dürfen andere Behörden über hängige oder abgeschlossene Strafverfahren informieren, soweit diese zur Erfüllung einer
 gesetzlichen Aufgabe auf die Information angewiesen sind, das öffentliche Interesse an der Information gegenüber den Persönlichkeitsrechten
-der Parteien überwiegt und dieser Mitteilung kein überwiegendes privates Interesse entgegensteht.
+der Parteien überwiegt und dieser Mitteilung kein überwiegendes privates
+Interesse entgegensteht.
 2 Die Strafbehörden haben verfahrenserledigende Entscheide den gemäss Art. 88 Abs. 1 beschwerdeberechtigten Behörden und Amtsstellen
 zu eröffnen.
 3 Vorbehalten bleiben weitere Mitteilungsrechte und –pflichten gemäss
@@ -1300,6 +1269,8 @@ Art. 88
 Parteirechte anderer Behörden
 
 1 Behörden und Amtsstellen, die in Wahrung der ihrem Schutz anvertrauten Interessen Strafanzeige erstattet haben, können gegen Nichtanhandnahme- und Einstellungsverfügungen Beschwerde erheben.
+2 Mit den gleichen Rechten wie die Privatklägerschaft können sich am
+Verfahren beteiligen:
 
 24
 
@@ -1307,24 +1278,22 @@ Gerichtsgesetz, GerG
 
 261.1
 
-2 Mit den gleichen Rechten wie die Privatklägerschaft können sich am
-Verfahren beteiligen:
-1. die gemäss Sozialhilfegesetz zum Strafantrag wegen Vernachlässigung der Unterhaltspflichten im Sinne von Art. 217 StGB 10 berechtigten Behörden;
+1.
+
+die gemäss Sozialhilfegesetz zum Strafantrag wegen Vernachlässigung der Unterhaltspflichten im Sinne von Art. 217 StGB10 berechtigten Behörden;
 2. der Kanton, soweit er einen Anspruch geltend macht, welcher gemäss Opferhilfegesetz20 auf ihn übergegangen ist;
-63
-3. die zur Anzeige verpflichtete Ausgleichskasse und IV-Stelle
-Nidwalden wegen Verletzung von Strafbestimmungen im Sinne des
-Bundesgesetzes über die Alters- und Hinterlassenenversicherung
+3.63 die zur Anzeige verpflichtete Ausgleichskasse und IV-Stelle Nidwalden wegen Verletzung von Strafbestimmungen im Sinne des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
 (AHVG)64 und des Bundesgesetzes über die Invalidenversicherung
 (IVG)65.
-3 Parteirechte weiterer Behörden aufgrund anderer Erlasse bleiben
-vorbehalten.
+3 Parteirechte weiterer Behörden aufgrund anderer Erlasse bleiben vorbehalten.
 
 Art. 89
 
 Mithilfe der Öffentlichkeit
 
-1 Die Verfahrensleitung kann für Angaben, die zur Ermittlung oder Festnahme der Täterin oder des Täters führen, eine Belohnung aussetzen.
+Die Verfahrensleitung kann für Angaben, die zur Ermittlung oder Festnahme der Täterin oder des Täters führen, eine Belohnung aussetzen.
+1
+
 2 Soll die Belohnung höher als Fr. 10‘000.- ausfallen, bedarf ihre Aussetzung der Genehmigung des Präsidiums des Obergerichts.
 3 Gegen den Entscheid, der Helferin oder dem Helfer eine Belohnung
 zu gewähren, kann nicht Beschwerde geführt werden.
@@ -1337,8 +1306,8 @@ Art. 90
 
 Einvernahmen
 
-1 Einvernahmen der Gerichte erfolgen durch die Verfahrensleitung oder werden durch diese der Gerichtsschreiberin beziehungsweise dem
-Gerichtsschreiber übertragen.
+1 Einvernahmen der Gerichte erfolgen durch die Verfahrensleitung oder
+werden durch diese der Gerichtsschreiberin beziehungsweise dem Gerichtsschreiber übertragen.
 2 Die Person, welche die Untersuchung führt, kann den Assistentinnen
 und Assistenten der Staatsanwaltschaft die Einvernahme der beschuldigten Person, der Zeugin oder des Zeugen sowie der Auskunftsperson
 übertragen.
@@ -1348,24 +1317,26 @@ Art. 91
 Beweiserhebung
 
 1 Die Staatsanwältinnen und Staatsanwälte sowie die Jugendanwältin
-oder der Jugendanwalt können nachfolgende Untersuchungshandlun-
+oder der Jugendanwalt können nachfolgende Untersuchungshandlungen
+einer Assistentin oder einem Assistenten der Staatsanwaltschaft übertragen:
+1. die Anforderung von Akten, Berichten und Auskünften;
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 25
 
 261.1
+2.
+3.
+4.
 
 Gerichtsgesetz, GerG
 
-gen einer Assistentin oder einem Assistenten der Staatsanwaltschaft
-übertragen:
-1. die Anforderung von Akten, Berichten und Auskünften;
-2. die erkennungsdienstliche Erfassung;
-3. die Anordnung einer Schrift- und Sprachprobe;
-4. die Ausfertigung der Vorladung.
-2 Übertragene Untersuchungshandlungen haben sich auf die das Verfahren ausgelöste Straftat zu beschränken; die Assistentin oder der
-Assistent informiert die beauftragende Stelle laufend über den Stand der
+die erkennungsdienstliche Erfassung;
+die Anordnung einer Schrift- und Sprachprobe;
+die Ausfertigung der Vorladung.
+
+2 Übertragene Untersuchungshandlungen haben sich auf die das Verfahren ausgelöste Straftat zu beschränken; die Assistentin oder der Assistent informiert die beauftragende Stelle laufend über den Stand der
 Erhebungen.
 
 Art. 92
@@ -1374,16 +1345,16 @@ Ausserprozessualer Schutz von Personen
 
 Unter dem Vorbehalt anderslautender bundesrechtlicher Bestimmungen
 kann:
-1. die Kantonspolizei geeignete Schutzmassnahmen für Personen
-treffen, die ausserhalb eines Verfahrens gefährdet sind;
-2. die Justiz- und Sicherheitsdirektion gefährdete Personen insbesondere mit einer Legende im Sinne von Art. 288 Abs. 1 StPO 3 und
-den dafür notwendigen Urkunden ausstatten.
+1. die Kantonspolizei geeignete Schutzmassnahmen für Personen treffen, die ausserhalb eines Verfahrens gefährdet sind;
+2. die Justiz- und Sicherheitsdirektion gefährdete Personen insbesondere mit einer Legende im Sinne von Art. 288 Abs. 1 StPO3 und den
+dafür notwendigen Urkunden ausstatten.
 Art. 93
 
 Amtliche Sachverständige
 
 Für die Durchführung von Legalinspektionen gemäss Art. 253 StPO3 bei
-aussergewöhnlichen Todesfällen ist die Kantonsärztin oder der Kantonsarzt oder ausnahmsweise eine im Kanton zur Ausübung des Arztberufes berechtigte Person beizuziehen.
+aussergewöhnlichen Todesfällen ist die Kantonsärztin oder der Kantonsarzt oder ausnahmsweise eine im Kanton zur Ausübung des Arztberufes
+berechtigte Person beizuziehen.
 4.
 
 Zwangsmassnahmen
@@ -1392,27 +1363,23 @@ Art. 94
 
 Zwangsmassnahmen der Polizei
 
-1 Die Befugnis der Polizei, Zwangsmassnahmen anzuordnen und
-durchzuführen, steht allen Mitgliedern der Kantonspolizei zu.
-2 Die Befugnis ist in folgenden Punkten den Polizeioffizierinnen und
-Polizeioffizieren vorbehalten:
+1 Die Befugnis der Polizei, Zwangsmassnahmen anzuordnen und durchzuführen, steht allen Mitgliedern der Kantonspolizei zu.
+2 Die Befugnis ist in folgenden Punkten den Polizeioffizierinnen und Polizeioffizieren vorbehalten:
 1. die Anordnung einer vorläufigen Festnahme von Personen für mehr
 als drei Stunden bei der Begehung einer Übertretung (Art. 219 Abs.
 5 StPO3);
 2. die Anordnung der Observation im Ermittlungsverfahren an öffentlichen Orten (Art. 282 f. StPO);
+3. der Erlass von Vorführ- und Festnahmebefehlen;
+4. die Führung einer verdeckt ermittelnden Person (Art. 291 StPO).
 
 26
 
 Gerichtsgesetz, GerG
 
-3.
-4.
 5.
 
 261.1
 
-der Erlass von Vorführ- und Festnahmebefehlen;
-die Führung einer verdeckt ermittelnden Person (Art. 291 StPO).
 Besonderes Verfahren bei Jugendlichen
 
 Art. 95
@@ -1424,10 +1391,10 @@ Vorverfahren bei Übertretungen im Strassenverkehr
 Jugendliche oder den Jugendlichen auf die Verkehrsübertretung
 aufmerksam machen; oder
 2. von der Verzeigung bei der Jugendanwaltschaft absehen unter der
-Voraussetzung, dass die oder der Jugendliche an einem bestimmten Tag freiwillig den Verkehrsunterricht besucht.
+Voraussetzung, dass die oder der Jugendliche an einem bestimmten
+Tag freiwillig den Verkehrsunterricht besucht.
 2 Folgt die oder der Jugendliche der Einladung zum Verkehrsunterricht
-nicht, gibt die Polizei der Jugendanwaltschaft von der Übertretung
-Kenntnis.
+nicht, gibt die Polizei der Jugendanwaltschaft von der Übertretung Kenntnis.
 
 6.
 
@@ -1447,14 +1414,13 @@ Kantonalrechtliche Ordnungsbussen
 
 1 Übertretungen des kantonalen Rechts können in einem vereinfachten
 Verfahren mit Ordnungsbussen bis zu Fr. 500.- geahndet werden.
-2 Der Regierungsrat bezeichnet die Übertretungen, bei denen das
-Ordnungsbussenverfahren angewendet wird, und bestimmt den Bussenbetrag.
+2 Der Regierungsrat bezeichnet die Übertretungen, bei denen das Ordnungsbussenverfahren angewendet wird, und bestimmt den Bussenbetrag.
 3 Das Verfahren ist ausgeschlossen bei Übertretungen durch Jugendliche, die das 15. Altersjahr noch nicht vollendet haben.
 4
 
 Vorbehalten bleiben die Bestimmungen der Jagdgesetzgebung23.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 27
 
@@ -1499,9 +1465,9 @@ Art. 100a
 
 5. Sicherstellung und Beschlagnahme63
 
-1 Mit der Erhebung der Ordnungsbusse kann die Polizei zu Beweiszwecken, zur Sicherstellung der Busse, zur Rückgabe an den Geschädigten oder zur Einziehung:
-1. Gegenstände sicherstellen, die zur Begehung der Übertretung
-gedient haben oder bestimmt waren oder die durch die Übertretung
+1 Mit der Erhebung der Ordnungsbusse kann die Polizei zu Beweiszwecken, zur Sicherstellung der Busse, zur Rückgabe an den Geschädigten
+oder zur Einziehung:
+1. Gegenstände sicherstellen, die zur Begehung der Übertretung gedient haben oder bestimmt waren oder die durch die Übertretung
 hervorgebracht worden sind;
 2. Vermögenswerte sicherstellen, die durch die Übertretung erlangt
 worden sind oder dazu bestimmt waren, die Übertretung zu veranlassen oder zu belohnen.
@@ -1515,12 +1481,10 @@ Gerichtsgesetz, GerG
 
 261.1
 
-3 Sichergestellte Gegenstände und Vermögenswerte gelten mit der
-Bezahlung der Busse als beschlagnahmt, sofern der Grund für die Sicherstellung nicht weggefallen ist.
-4 Ist der Grund für die Sicherstellung weggefallen, händigt die Polizei
-die Gegenstände oder Vermögenswerte der berechtigten Person aus.
-5 Wird aufgrund der Nichtbezahlung der Busse das ordentliche Verfahren eröffnet, hat die Staatsanwaltschaft über die Beschlagnahme zu
-befinden.
+3 Sichergestellte Gegenstände und Vermögenswerte gelten mit der Bezahlung der Busse als beschlagnahmt, sofern der Grund für die Sicherstellung nicht weggefallen ist.
+4 Ist der Grund für die Sicherstellung weggefallen, händigt die Polizei die
+Gegenstände oder Vermögenswerte der berechtigten Person aus.
+5 Wird aufgrund der Nichtbezahlung der Busse das ordentliche Verfahren eröffnet, hat die Staatsanwaltschaft über die Beschlagnahme zu befinden.
 
 Art. 100b
 
@@ -1529,8 +1493,8 @@ Art. 100b
 1 Bei Gegenständen oder Vermögenswerten die gestützt auf Art. 100a
 Abs. 3 als beschlagnahmt gelten, erlässt die Staatsanwaltschaft einen
 selbständigen Einziehungsbefehl oder verfügt die Einstellung des Verfahrens.
-2 Der Einziehungsbefehl ist den unmittelbar Betroffenen zu eröffnen;
-sie brauchen nicht vorgängig angehört zu werden.
+2 Der Einziehungsbefehl ist den unmittelbar Betroffenen zu eröffnen; sie
+brauchen nicht vorgängig angehört zu werden.
 3
 
 Im Übrigen gelten Art. 376 ff. StPO3 sinngemäss.
@@ -1539,7 +1503,8 @@ Art. 101
 
 Gemeinderechtliche Ordnungsbussen
 
-1 Die Art. 97 ff. gelten sinngemäss für gemeinderechtliche Übertretungen. An die Stelle des Regierungsrates tritt der Gemeinderat. Die Bussen fallen den Gemeinden zu.
+1 Die Art. 97 ff. gelten sinngemäss für gemeinderechtliche Übertretungen. An die Stelle des Regierungsrates tritt der Gemeinderat. Die Bussen
+fallen den Gemeinden zu.
 2 Von den Gemeinderäten aufgestellte Bussenlisten werden durch den
 Regierungsrat auf ihre Recht- und Zweckmässigkeit überprüft und genehmigt.
 
@@ -1553,21 +1518,21 @@ Strafvollzug
 
 Der Vollzug von Strafen und Massnahmen richtet sich unter Vorbehalt
 abweichender Bestimmungen in diesem Gesetz nach dem Gesetz über
-den Straf- und Massnahmenvollzug (Strafvollzugsgesetz, StVG) 24.
-Art. 103
-Meldung der Entscheide
-1 Rechtskräftige Strafbefehle und Strafurteile sind unter Vorbehalt der
-eidgenössischen Verordnung über die Mitteilung kantonaler Strafent-
+den Straf- und Massnahmenvollzug (Strafvollzugsgesetz, StVG)24.
 
-Stand: 1. August 2017
+Stand: 1. Oktober 2019
 
 29
 
 261.1
+Art. 103
 
 Gerichtsgesetz, GerG
 
-scheide (Mitteilungsverordnung)25 binnen 10 Tagen nach Eintritt der
+Meldung der Entscheide
+
+1 Rechtskräftige Strafbefehle und Strafurteile sind unter Vorbehalt der
+eidgenössischen Verordnung über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung)25 binnen 10 Tagen nach Eintritt der
 Rechtskraft zu melden:
 1. der Gerichtskasse, wenn sie:
 a) auf eine unbedingte oder teilbedingte Geldstrafe oder auf eine
@@ -1592,54 +1557,94 @@ Nachträgliche Entscheide
 
 1 Das Gericht, welches das erstinstanzliche Urteil gefällt hat, trifft auch
 die einer gerichtlichen Behörde übertragenen selbständigen nachträglichen Entscheide, vorbehalten bleiben die folgenden Entscheide, für die
-gestützt auf Art. 363 Abs. 1 StPO3 die Präsidentin oder der Präsident
-zuständig ist:
-1. die Verlängerung der Zahlungsfrist, die Herabsetzung des Tagessatzes oder der Busse oder die Anordnung von gemeinnütziger Arbeit (Art. 36 Abs. 3 und Art 106 Abs. 5 StGB10);
-2. die Umwandlung der gemeinnützigen Arbeit in eine Geld- oder
-Freiheitsstrafe (Art. 39 StGB);
+gestützt auf Art. 363 Abs. 1 StPO3 die Präsidentin oder der Präsident zuständig ist:
+1. die Verlängerung der Zahlungsfrist, die Herabsetzung des Tagessatzes oder der Busse oder die Anordnung von gemeinnütziger Arbeit
+(Art. 36 Abs. 3 und Art 106 Abs. 5 StGB10);
+2. die Umwandlung der gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe (Art. 39 StGB);
 3. die Verlängerung der Probezeit bei bedingter Entlassung (Art. 62
 Abs. 4 StGB);
 4. die Verlängerung der ambulanten Massnahmen (Art. 63 Abs. 4 StGB);
 5. die Anrechnung eines allfälligen mit der ambulanten Behandlung
 verbundenen Freiheitsentzuges auf den Vollzug der Freiheitsstrafe
 (Art. 63b Abs. 4 StGB);
-6. die Verlängerung der Probezeit, die Aufhebung oder Anordnung
-der Bewährungshilfe oder die Änderung, Aufhebung oder Erteilung
 
 30
 
 Gerichtsgesetz, GerG
 
+6.
+
 7.
 
 261.1
 
-von Weisungen bei bedingt aufgeschobenen Strafen (Art. 95 Abs. 4
+die Verlängerung der Probezeit, die Aufhebung oder Anordnung der
+Bewährungshilfe oder die Änderung, Aufhebung oder Erteilung von
+Weisungen bei bedingt aufgeschobenen Strafen (Art. 95 Abs. 4
 StGB);
 die Anordnung der Bussenvollstreckung (Art. 107 StGB).
 
 2 Das Kantonsgericht entscheidet als Einzelgericht über Anträge von
-Verwaltungsbehörden auf Anordnung von Ersatzfreiheitsstrafen für
-Bussen und Geldstrafen (Art. 36 Abs. 2 und Art. 106 Abs. 5 StGB).
-3 Hat die Staatsanwaltschaft im Strafbefehlsverfahren entschieden,
-trifft sie auch die nachträglichen Entscheide.
+Verwaltungsbehörden auf Anordnung von Ersatzfreiheitsstrafen für Bussen und Geldstrafen (Art. 36 Abs. 2 und Art. 106 Abs. 5 StGB).
+3 Hat die Staatsanwaltschaft im Strafbefehlsverfahren entschieden, trifft
+sie auch die nachträglichen Entscheide.
 4 Die Strafvollzugsbehörde ist zuständig für selbständige nachträgliche
 Entscheide, die im Strafgesetzbuch vorgesehen und nicht dem Gericht
 vorbehalten sind; ihre Verfügungen können von der Staatsanwaltschaft
 mittels Beschwerde angefochten werden, wenn sie Vollzugsöffnungen
 gemäss Art. 75a Abs. 2 StGB10 gegenüber verwahrten, stationär therapeutisch behandelten oder zu lebenslänglicher Freiheitsstrafe verurteilten Personen betreffen.61
-5 Die Jugendanwaltschaft ist zuständig für die nachträglichen Entscheide betreffend den Vollzug von Strafen und Massnahmen gegen
-Jugendliche, welche in der Bundesgesetzgebung vorgesehen und nicht
+5 Die Jugendanwaltschaft ist zuständig für die nachträglichen Entscheide betreffend den Vollzug von Strafen und Massnahmen gegen Jugendliche, welche in der Bundesgesetzgebung vorgesehen und nicht
 dem Gericht vorbehalten sind.
-6 Ist ein Gericht zuständig für einen selbständigen nachträglichen Entscheid, hat die Staatsanwaltschaft die Stellung einer Partei. 61
+6 Ist ein Gericht zuständig für einen selbständigen nachträglichen Entscheid, hat die Staatsanwaltschaft die Stellung einer Partei.61
+
+Art. 104a
+
+Sicherheitshaft im Hinblick auf einen selbstständigen,
+nachträglichen Entscheid des Gerichts67
+
+1 Die Instanz, die für die Einleitung des Verfahrens auf Erlass eines
+selbstständigen nachträglichen Entscheids des Gerichts zuständig ist,
+kann die verurteilte Person in dringenden Fällen festnehmen lassen,
+wenn ernsthaft zu erwarten ist, dass gegen sie der Vollzug einer freiheitsentziehenden Sanktion angeordnet wird und sie:
+1. sich dem Vollzug entziehen könnte; oder
+2. erneut eine schwere Straftat begehen könnte.
+
+Sie führt in sinngemässer Anwendung von Art. 224 StPO3 ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Das Verfahren richtet sich sinngemäss nach
+den Art. 225 und 226 StPO.
+2
+
+Stand: 1. Oktober 2019
+
+31
+
+261.1
+Art. 104b
+
+Gerichtsgesetz, GerG
+
+Sicherheitshaft während des Gerichtsverfahrens67
+
+1 Die Verfahrensleitung des für den nachträglichen Entscheid zuständigen Gerichts kann die verurteilte Person unter den Voraussetzungen von
+Art. 104a Abs. 1 festnehmen lassen.
+
+Sie führt in sinngemässer Anwendung von Art. 224 StPO3 ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Das Verfahren richtet sich sinngemäss nach
+den Art. 225 und 226 StPO.
+2
+
+3 Bei vorbestehender Sicherheitshaft richtet sich das Verfahren sinngemäss nach Art. 227 StPO.
+4 Im Übrigen gelten die Bestimmungen von Art. 230 - 233 StPO sinngemäss.
 
 Art. 105
 
 Teilung eingezogener Vermögenswerte
 
-1 Die Oberstaatsanwältin oder der Oberstaatsanwalt ist die zuständige
+Die Oberstaatsanwältin oder der Oberstaatsanwalt ist die zuständige
 Behörde für die Stellungnahmen und weiteren Informationen zuhanden
-der Bundesbehörden, die Geltendmachung von Rückerstattungsansprüchen und das Ergreifen von Rechtsmitteln gemäss den Bestimmungen des Bundesgesetzes über die Teilung eingezogener Vermögenswerte (TEVG)28.
+der Bundesbehörden, die Geltendmachung von Rückerstattungsansprüchen und das Ergreifen von Rechtsmitteln gemäss den Bestimmungen
+des Bundesgesetzes über die Teilung eingezogener Vermögenswerte
+(TEVG)28.
+1
+
 2 Rechtskräftige Einziehungsentscheide gemäss Art. 6 Abs. 1 TEVG
 sind von der verfügenden Behörde direkt an die zuständigen Bundesbehörden zu melden und der Oberstaatsanwältin oder dem Oberstaatsanwalt zur Kenntnisnahme zuzustellen.
 
@@ -1648,15 +1653,7 @@ Art. 106
 Amtliche Bekanntmachungen
 
 Amtliche Bekanntmachungen von Verfügungen und Entscheiden obliegen der Strafbehörde, die sie angeordnet hat.
-
-Stand: 1. August 2017
-
-31
-
-261.1
 8.
-
-Gerichtsgesetz, GerG
 
 Begnadigung
 
@@ -1666,9 +1663,16 @@ Zuständigkeit, Verfahren
 
 1 Zuständigkeit und Verfahren für Begnadigungsgesuche richten sich
 nach der Landratsgesetzgebung29.
-2 Begnadigungsgesuche hemmen den Vollzug des rechtskräftigen Urteils nicht. Die Vollzugsbehörde kann aus wichtigen Gründen den Vollzug aufschieben.
+2 Begnadigungsgesuche hemmen den Vollzug des rechtskräftigen Urteils nicht. Die Vollzugsbehörde kann aus wichtigen Gründen den Vollzug
+aufschieben.
+
+32
+
+Gerichtsgesetz, GerG
 
 VII.
+
+261.1
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 
@@ -1688,8 +1692,8 @@ Art. 110
 
 2. Haftungsgesetz
 
-Das Gesetz vom 25. April 1971 über die Haftung des Gemeinwesens
-und seiner Funktionäre (Haftungsgesetz)30 wird wie folgt geändert: …
+Das Gesetz vom 25. April 1971 über die Haftung des Gemeinwesens und
+seiner Funktionäre (Haftungsgesetz)30 wird wie folgt geändert: …
 Art. 111
 
 3. Entschädigungsgesetz
@@ -1705,16 +1709,10 @@ Art. 113
 
 5. Einführungsgesetz zum Zivilgesetzbuch
 
-Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch) 32
-wird wie folgt geändert: …
-
-32
-
-Gerichtsgesetz, GerG
-
+Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen
+Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)32 wird wie
+folgt geändert: …
 Art. 114
-
-261.1
 
 6. Persönlichkeitsschutzgesetz
 
@@ -1724,18 +1722,27 @@ Art. 115
 7. Verwaltungsrechtspflegeverordnung
 
 Die Verordnung vom 8. Februar 1985 über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)34 wird wie folgt geändert: …
+und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)34
+wird wie folgt geändert: …
+
+Stand: 1. Oktober 2019
+
+33
+
+261.1
 Art. 116
+
+Gerichtsgesetz, GerG
 
 8. Kantonales Anwaltsgesetz
 
-Das Gesetz vom 4. Februar 2004 über die Ausübung des Anwaltsberufes (Kantonales Anwaltsgesetz)17 wird wie folgt geändert: …
+Das Gesetz vom 4. Februar 2004 über die Ausübung des Anwaltsberufes
+(Kantonales Anwaltsgesetz)17 wird wie folgt geändert: …
 Art. 117
 
 9. Beurkundungsgesetz
 
-Das Gesetz vom 27. April 1969 über die öffentlichen Beurkundungen
-(Beurkundungsgesetz)35 wird wie folgt geändert: …
+Das Gesetz vom 27. April 1969 über die öffentlichen Beurkundungen (Beurkundungsgesetz)35 wird wie folgt geändert: …
 Art. 118
 
 10. Strafvollzugsgesetz
@@ -1750,7 +1757,8 @@ Art. 120
 
 12. Naturschutzgesetz
 
-Das Gesetz vom 4. Februar 2004 über den Natur- und Landschaftsschutz (Naturschutzgesetz) 37 wird wie folgt geändert: …
+Das Gesetz vom 4. Februar 2004 über den Natur- und Landschaftsschutz
+(Naturschutzgesetz)37 wird wie folgt geändert: …
 Art. 121
 
 13. Steuergesetz
@@ -1763,21 +1771,19 @@ Art. 122
 über die Luftfahrt
 
 Die Einführungsverordnung vom 24. September 1997 zur Bundesgesetzgebung über die Luftfahrt39 wird wie folgt geändert: …
-
-Stand: 1. August 2017
-
-33
-
-261.1
 Art. 123
-
-Gerichtsgesetz, GerG
 
 15. Kantonale Lebensmittelverordnung
 
-Die Einführungsverordnung vom 18. Dezember 1996 zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Kantonale
-Lebensmittelverordnung)40 wird wie folgt geändert: …
+Die Einführungsverordnung vom 18. Dezember 1996 zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverordnung)40 wird wie folgt geändert: …
+
+34
+
+Gerichtsgesetz, GerG
+
 Art. 124
+
+261.1
 
 16. Einführungsgesetz zum Bundesgesetz über das
 bäuerliche Bodenrecht
@@ -1789,66 +1795,66 @@ Art. 125
 17. Pachtverordnung
 
 Die Einführungsverordnung vom 24. Juni 1987 zum Bundesgesetz über
-die landwirtschaftliche Pacht (Pachtverordnung)42 wird wie folgt geändert: …
+die landwirtschaftliche Pacht (Pachtverordnung)42 wird wie folgt geändert:
+…
 Art. 126
 
 18. Polizeigesetz
 
-Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz) 43
+Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)43
 wird wie folgt geändert: …
 Art. 127
 
 19. Polizeiverordnung
 
-Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über
-das Polizeiwesen (Polizeiverordnung)44 wird wie folgt geändert: …
+Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das
+Polizeiwesen (Polizeiverordnung)44 wird wie folgt geändert: …
 Art. 128
 
 Anpassung von Verweisen
 
-1 In folgenden Bestimmungen wird neu auf die Schweizerische Zivilprozessordnung (ZPO)2 verwiesen: Art. 34 Abs. 5 Enteignungsgesetz
-und § 8 Abs. 1 Enteignungsverordnung.
-2 In folgenden Bestimmungen wird neu auf die Schweizerische Strafprozessordnung (StPO)3 verwiesen: § 38 Abs. 2 Vermessungsverordnung, Art. 82 Abs. 2 Volksschulgesetz, Art. 38 Abs. 2 Kantonales Berufsbildungsgesetz, Art. 29 Abs. 2 Mittelschulgesetz, Art. 258 Abs. 1 und
+1 In folgenden Bestimmungen wird neu auf die Schweizerische Zivilprozessordnung (ZPO)2 verwiesen: Art. 34 Abs. 5 Enteignungsgesetz und
+§ 8 Abs. 1 Enteignungsverordnung.
+2 In folgenden Bestimmungen wird neu auf die Schweizerische Strafprozessordnung (StPO)3 verwiesen: § 38 Abs. 2 Vermessungsverordnung,
+Art. 82 Abs. 2 Volksschulgesetz, Art. 38 Abs. 2 Kantonales Berufsbildungsgesetz, Art. 29 Abs. 2 Mittelschulgesetz, Art. 258 Abs. 1 und
 Art. 272 Abs. 2 Steuergesetz, Art. 38 Abs. 4 Kantonales Jagdgesetz und
 § 60 Abs. 2 Fischereiverordnung.
 
 Art. 129
-1
-
-1.
-
-34
 
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
-Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)45;
+Gesetz vom 28. April 1968 über die Organisation und das Verfahren
+der Gerichte (Gerichtsgesetz)45;
+2. Gesetz vom 20. Oktober 1999 über den Zivilprozess (Zivilprozessordnung)46;
+3. Verordnung vom 11. Januar 1989 über den Strafprozess (Strafprozessordnung)47;
+1
 
-Gerichtsgesetz, GerG
+1.
 
-2.
-3.
+Stand: 1. Oktober 2019
+
+35
+
+261.1
 4.
 5.
 6.
 
-261.1
+Gerichtsgesetz, GerG
 
-Gesetz vom 20. Oktober 1999 über den Zivilprozess (Zivilprozessordnung)46;
-Verordnung vom 11. Januar 1989 über den Strafprozess (Strafprozessordnung)47;
-Vollziehungsverordnung vom 10. April 1926 zum Bundesgesetz
-betreffend das Urheberrecht an Werken der Literatur und Kunst48;
-Einführungsverordnung vom 17. April 1990 zum Bundesgesetz
-gegen den unlauteren Wettbewerb49;
+Vollziehungsverordnung vom 10. April 1926 zum Bundesgesetz betreffend das Urheberrecht an Werken der Literatur und Kunst48;
+Einführungsverordnung vom 17. April 1990 zum Bundesgesetz gegen den unlauteren Wettbewerb49;
 Einführungsverordnung vom 12. Juli 1937 zum Bundesgesetz über
 die Banken und Sparkassen50.
 
 Der Kanton Nidwalden tritt von folgenden Konkordaten zurück:
 Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit51;
 Konkordat vom 26. April 1974, 8./9. November 1974 über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen52;
-3. Konkordat vom 5. November 1992 über die Rechtshilfe und die
-interkantonale Zusammenarbeit in Strafsachen53;
-4. Konkordat vom 28. Oktober 1971 über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche54;
+3. Konkordat vom 5. November 1992 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen53;
+4. Konkordat vom 28. Oktober 1971 über die Gewährung gegenseitiger
+Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche54;
 5. Konkordat vom 10. März 1977 über die Vollstreckung von Zivilurteilen55.
 2
 
@@ -1859,8 +1865,7 @@ Art. 130
 
 Übergangsbestimmungen
 
-1 Der Landrat wählt im Jahr 2010 gestützt auf Art. 7 die Kantonsgerichtspräsidentinnen oder Kantonsgerichtspräsidenten für den Rest der
-Amtsdauer bis 2012, soweit diese nicht bereits gewählt sind.
+1 Der Landrat wählt im Jahr 2010 gestützt auf Art. 7 die Kantonsgerichtspräsidentinnen oder Kantonsgerichtspräsidenten für den Rest der Amtsdauer bis 2012, soweit diese nicht bereits gewählt sind.
 2 Die Gerichte konstituieren sich gemäss Art. 4 auf den Zeitpunkt des
 Inkrafttretens dieses Gesetzes.
 3 Für die erstmalige Wahl der Schlichtungsbehörde gemäss Art. 40 findet im Jahr 2010 eine Wahl für den Rest der Amtsdauer bis 2014 statt.
@@ -1876,22 +1881,22 @@ Kantonsgerichts gemäss Art. 7 Abs. 1 bleiben bis zum Ende der Amtsdauer im Amt.
 dem Kantonsgericht aus, ist eine Ersatzwahl erst durchzuführen, wenn
 die Anzahl der verbleibenden weiteren Mitglieder unter sechs fällt.
 
-Stand: 1. August 2017
-
-35
-
-261.1
-Art. 130b
+36
 
 Gerichtsgesetz, GerG
 
-Übergangsbestimmung zur Änderung vom
-23. November 201666
+Art. 130b
+
+261.1
+
+Übergangsbestimmung zur Änderung vom 23. November 201666
 
 1 Der Landrat wählt im Frühjahr 2017 auf den Zeitpunkt des Inkrafttretens der Änderung des Gerichtsgesetzes vom 23. November 2016 die
-Vizepräsidentin oder den Vizepräsidenten des Obergerichts für den
-Rest der Amtsdauer 2016-2020.
-2 Die für die Amtsdauer 2016-2020 gewählten Mitglieder des Oberund Verwaltungsgerichts verbleiben ungeachtet der Wahl des Vizepräsidiums Mitglied des Gerichts.
+Vizepräsidentin oder den Vizepräsidenten des Obergerichts für den Rest
+der Amtsdauer 2016-2020.
+2 Die für die Amtsdauer 2016-2020 gewählten Mitglieder des Ober- und
+Verwaltungsgerichts verbleiben ungeachtet der Wahl des Vizepräsidiums
+Mitglied des Gerichts.
 
 Art. 131
 
@@ -1905,8 +1910,8 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 Es tritt am 1. Januar 2011 in Kraft.
 
-Art. 130 tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes56
-in Kraft.
+Art. 130 tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes56 in
+Kraft.
 3
 
 ___________________
@@ -1937,8 +1942,8 @@ SR 830.1
 13
 NG 742.1, Art. 30 Krankenversicherungsgesetz; NG 762.1, Art. 5 kFamZG
 14
-SR 831.40, Art. 73 BVG; SR 210, Art. 89bis Abs. 4 und 5, Art. 142 ZGB; SR 831.42, Art.
-25 und 25a FZG; NG 741.42, § 4 Berufliche Vorsorgeverordnung
+SR 831.40, Art. 73 BVG; SR 210, Art. 89bis Abs. 4 und 5, Art. 142 ZGB; SR 831.42,
+Art. 25 und 25a FZG; NG 741.42, § 4 Berufliche Vorsorgeverordnung
 15
 SR 832.10
 16
@@ -1963,13 +1968,14 @@ NG 273.3
 SR 312.3
 2
 
-36
+Stand: 1. Oktober 2019
 
-Gerichtsgesetz, GerG
+37
 
 261.1
-
 26
+
+Gerichtsgesetz, GerG
 
 SR 311.0; SR 331; NG 263.11
 SR 311.1
@@ -2017,7 +2023,7 @@ A 1926, 177
 49
 A 1990, 655
 50
-RRB vom 12. Juli 1937 Nr. 1248
+RRB Nr. 1248 vom 12. Juli 1937
 51
 A 1970, 579
 52
@@ -2031,7 +2037,7 @@ A 1992 1584
 56
 NG 132.2
 57
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012,
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743, A 2012,
 558; in Kraft seit 1. Januar 2013
 58
 Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft
@@ -2042,12 +2048,12 @@ SR 780.1
 Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1851, A 2015, 52;
 in Kraft seit 30. Dezember 2014
 61
-Fassung gemäss Landratsbeschluss vom 29. Juni 2016, A 2016, 1180; 1604; in Kraft
+Fassung gemäss Landratsbeschluss vom 29. Juni 2016, A 2016, 1180, 1604; in Kraft
 seit 1. Januar 2017
 62
 SR 210
 63
-Fassung gemäss Landratsbeschluss vom 29. Juni 2016, A 2016, 1193; 1604; in Kraft
+Fassung gemäss Landratsbeschluss vom 29. Juni 2016, A 2016, 1193, 1604; in Kraft
 seit 1. Januar 2017
 64
 SR 831.10
@@ -2056,9 +2062,10 @@ SR 831.20
 66
 Fassung gemäss Landratsbeschluss vom 23. November 2016, A 2016, 1986; A 2017,
 1000; in Kraft seit 1. August 2017
+67
+Fassung gemäss Landratsbeschluss vom 26. Juni 2019, A 2019, 1108, 1579; in Kraft
+seit 1. Oktober 2019
 27
 28
 
-Stand: 1. August 2017
-
-37
+38
