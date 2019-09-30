@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190901-it-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20191001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° settembre 2019)
+del 26 ottobre 2011 (Stato 1° ottobre 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -997,7 +997,7 @@ nale da ripartire.
 
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6107).
-Nuovo testo giusta l’all. all’O del 2 apr. 2014, in vigore dal 1° lug. 2014
+Nuovo testo giusta l’all. dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014
 (RU 2014 979).
 RS 631.0
 
@@ -1063,10 +1063,10 @@ federale, il DEFR decide dell’applicazione.
 
 16
 
-Nuovo testo giusta l’all. all’O del 2 apr. 2014, in vigore dal 1° lug. 2014
+Nuovo testo giusta l’all. dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014
 (RU 2014 979).
 RS 631.0
-Abrogato dall’all. all’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
+Abrogato dall’all. dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 4693).
 
@@ -1212,9 +1212,9 @@ Contingente doganale (n.)
 01
 01
 
-Aggiornato dal n. II cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3931), dall’all. all’O del 2
-apr. 2014 (RU 2014 979 1201), dal n. II dell’O del 29 ott. 2014 (RU 2014 4001), dal n. 11
-dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale (RU 2016
+Aggiornato dal n. II cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3931), dall’all. dell’O del 2
+apr. 2014 (RU 2014 979 1201), dal n. II dell’O del 29 ott. 2014 (RU 2014 4001), dall’all.
+3 n. 11 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale (RU 2016
 2445), dal n. I dell’O del DEFR del 16 set. 2016 (RU 2016 3319), dal n. II dell’O del 26
 ott. 2016 (RU 2016 4083), dal n. I dell’O dell’UFAG del 19 mag. 2017 (RU 2017 3235),
 dal n. I dell’O del DEFR del 9 giu. 2017 (RU 2017 3499), dai n. II delle O del 18 ott.
@@ -8207,28 +8207,28 @@ lordi
 0.70
 3.70
 0.00
-1.30 *
-1.30 *
+1.40 *
+1.40 *
 1.00
-2.75 *
+2.75
 42.00
 0.00
-11.00 *
+13.00 *
 14.00
 14.00
 0.20
 14.00
 3.00
-0.40 *
+0.40
 57.00
 14.00
-24.00 *
+25.00 *
 16.00
-23.00 *
+24.00 *
 19.00
-21.00 *
-15.00
-23.95 *
+22.00 *
+16.00 *
+23.95
 
 4.70
 10.00
@@ -8253,7 +8253,7 @@ lordi
 14.00
 0.00
 43.00
-1.10 *
+1.30 *
 0.00
 0.00
 14.00
@@ -8261,17 +8261,17 @@ lordi
 0.10
 14.00
 14.00
-13.00 *
-23.95 *
+14.00 *
+24.65 *
 14.00
+22.00 *
+15.00 *
 21.00 *
-14.00
-20.00 *
 20.00
-21.00 *
+22.00 *
 
 0.00
-11.00 *
+13.00 *
 9.00
 10.00
 1.00
@@ -8289,25 +8289,25 @@ lordi
 14.00
 14.00
 14.00
-6.00 *
-12.00 *
+6.00
+12.00
 14.00
-2.75 *
+3.25 *
 14.00
 14.00
 14.00
 3.00
 0.00
 14.00
-13.00 *
+14.00 *
 14.00
-0.40 *
-17.00 *
+0.40
+19.00 *
 1.70
-18.00 *
+20.00 *
 20.00
 16.00
-21.00 *
+22.00 *
 20.00
 
 0508.0091
@@ -8438,7 +8438,7 @@ lordi
 [1]
 
 3.70
-11.00 *
+13.00 *
 9.00
 1.00
 10.00
@@ -8453,11 +8453,11 @@ lordi
 0.00
 0.00
 3.70
-13.00 *
-13.00 *
+14.00 *
+14.00 *
 10.00
 0.35
-1.80 *
+1.80
 0.00
 14.00
 0.00
@@ -8465,25 +8465,24 @@ lordi
 7.00
 0.10
 14.00
-13.00 *
-0.40 *
+14.00 *
+0.40
 1.40
-20.00 *
-25.00
-24.00 *
-25.50 *
-0.00
-20.00 *
 21.00 *
-14.00
+25.00
+25.00 *
+26.50 *
+0.00
+21.00 *
+21.00
+15.00 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 16 ago. 2019, in vigore dal 1° set. 2019
-(RU 2019 2645).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 16 set. 2019, in vigore dal 1° ott. 2019
+(RU 2019 2967).
 
 61
 
 916.01
-
 Voce di
 tariffa
 
@@ -8566,8 +8565,8 @@ lordi
 (CHF)
 [1]
 
-0.00
-23.95 *
+5.00 *
+23.95
 2.70
 12.00
 1.70
@@ -8620,8 +8619,8 @@ lordi
 0.00
 0.00
 
-27.65 *
-20.00 *
+29.05 *
+20.00
 0.00
 0.00
 1.70
@@ -8674,8 +8673,8 @@ lordi
 0.00
 0.00
 
-21.00 *
-19.00 *
+22.00 *
+20.00 *
 8.70
 19.70
 1.70
@@ -8997,10 +8996,10 @@ lordi
 0.00
 0.00
 0.00
-11.00
+14.00 *
 0.00
 0.00
-2.00
+4.00 *
 11.70
 8.70
 0.00
@@ -9047,12 +9046,12 @@ lordi
 8.70
 15.00
 0.00
-0.00
-0.00
-2.00
-0.00
 3.00 *
-161.45 *
+0.00
+4.00 *
+0.00
+5.00 *
+161.50 *
 11.70
 0.00
 
@@ -9093,14 +9092,14 @@ lordi
 0.00
 0.00
 0.00
-10.00
+13.00 *
 0.00
 3.00
 0.00
 0.00
 2.70
 0.00
-8.05 *
+8.85 *
 17.70
 
 1513.2991
@@ -9140,14 +9139,14 @@ lordi
 9.00
 0.00
 0.00
-11.00
+14.00 *
 1.00
 0.00
 0.00
 0.00
 0.00
-8.05 *
-8.05 *
+8.85 *
+8.85 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9829,7 +9828,7 @@ Allegato 556
 
 72
 
-Abrogato dall’all. all’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
+Abrogato dall’all. dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
 
 916.01
 
