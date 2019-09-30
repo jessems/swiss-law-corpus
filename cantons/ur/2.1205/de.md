@@ -1,496 +1,329 @@
 ---
 jurisdiction: "UR"
 number: "2.1205"
-title: "GESETZ über die Verhältniswahl des Landrates"
+title: "Gesetz über die Verhältniswahl des Landrates"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/89468/de"
+version: "2019-10-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.1205/versions/636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18064"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.1205
-GESETZ
-über die Verhältniswahl des Landrates
+
+Gesetz<br>über die Verhältniswahl des Landrates
+
 (Proporzgesetz)
-(vom 3. März 19911; Stand am 1. Januar 1992)
+
+Vom 03.03.1991 (Stand 01.10.2019)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 88 Absatz 1 der Kantonsverfassung2,
+
+gestützt auf Artikel 88 Absatz 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Zweck, Geltungsbereich
+# 1 Zweck, Geltungsbereich
 
-Artikel 1
-1 Dieses Gesetz regelt die Wahl des Landrates nach dem System der
+###### Artikel 1
 
-Verhältniswahl.
+<sup>1</sup> Dieses Gesetz regelt die Wahl des Landrates nach dem System der Verhältniswahl.
 
-2 Es gilt für die Einwohnergemeinden, denen nach Artikel 88 der Kantons-
+<sup>2</sup> Es gilt für die Einwohnergemeinden, denen nach Artikel 88 Absatz 1 der Kantonsverfassung die entsprechende Anzahl Landräte zustehen. \*
 
-verfassung drei oder mehr Landräte zustehen.
+<sup>3</sup> Jede Einwohnergemeinde bildet einen Wahlkreis.
 
-3 Jede Einwohnergemeinde bildet einen Wahlkreis.
-4 Soweit dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, ist das
+<sup>4</sup> Soweit dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, ist das Gesetz über die geheimen Wahlen, Abstimmungen und die Volksrechte (RB 2.1201) anwendbar.
 
-Gesetz über die geheimen Wahlen, Abstimmungen und die Volksrechte 3
-anwendbar.
-2. Abschnitt:
+# 2 Vorbereitung der Wahlen
 
-Vorbereitung der Wahlen
+## 2.1 Wahlvorschlag
 
-1. Unterabschnitt:
-Artikel 2
+###### Artikel 2 Vorschlagsrecht
 
-Wahlvorschlag
+<sup>1</sup> Wenigstens 15 in der Gemeinde wohnhafte stimmberechtigte Personen können beim Gemeinderat einen Wahlvorschlag einreichen.
 
-Vorschlagsrecht
+###### Artikel 3 Wahltermin, Einreichefrist
 
-Wenigstens 15 in der Gemeinde wohnhafte stimmberechtigte Personen
-können beim Gemeinderat einen Wahlvorschlag einreichen.
+<sup>1</sup> Wenigstens drei Monate vor dem Wahlsonntag legt der Regierungsrat den Wahltermin fest und fordert im Amtsblatt zur Einreichung der Wahlvorschläge auf.
 
-1
-2
-3
+<sup>2</sup> Die Wahlvorschläge sind spätestens bis zum zehntletzten Montag vor dem Wahlsonntag beim Gemeinderat einzureichen. \*
 
-RB 1.1101
-RB 2.1201
+###### Artikel 4 Anzahl und Bezeichnung der Vorgeschlagenen
 
-1
+<sup>1</sup> Ein Wahlvorschlag darf höchstens soviele Namen wählbarer Personen enthalten als in der Gemeinde Landräte zu wählen sind, und keinen Namen mehr als zweimal. Enthält ein Wahlvorschlag mehr Namen, werden die letzten gestrichen.
 
-2.1205
-Artikel 3
+<sup>2</sup> Die Wahlvorschläge müssen für jede vorgeschlagene Person angeben: \*
 
-Wahltermin, Einreichefrist
+- a) amtlicher Name und Vorname
+- b) Name, unter dem die Person politisch oder im Alltag bekannt ist
+- c) Geburtsdatum
+- d) Wohnadresse
 
-1 Wenigstens drei Monate vor dem Wahlsonntag legt der Regierungsrat den
+###### Artikel 5 Bezeichnung des Wahlvorschlages
 
-Wahltermin fest und fordert im Amtsblatt zur Einreichung der Wahlvorschläge auf.
+<sup>1</sup> Jeder Wahlvorschlag muss eine geeignete Bezeichnung (Partei- oder Wählergruppenbezeichnung) tragen, die ihn von anderen Wahlvorschlägen unterscheidet.
 
-2 Die Wahlvorschläge sind spätestens bis zum siebtletzten Montag vor dem
+###### Artikel 6 Unterzeichnung und Rückzug des Wahlvorschlages
 
-Wahlsonntag beim Gemeinderat einzureichen.
-Artikel 4
+<sup>1</sup> Der Wahlvorschlag ist von den einreichenden Personen handschriftlich zu unterzeichnen.
 
-Anzahl und Bezeichnung der Vorgeschlagenen
+<sup>2</sup> Eine stimmberechtigte Person darf nicht mehr als einen Wahlvorschlag unterzeichnen. Sie kann ihre Unterschrift nicht zurückziehen, wenn der Wahlvorschlag bereits eingereicht ist.
 
-1 Ein Wahlvorschlag darf höchstens soviele Namen wählbarer Personen
+###### Artikel 7 Vertreter des Wahlvorschlages
 
-enthalten als in der Gemeinde Landräte zu wählen sind, und keinen Namen
-mehr als zweimal. Enthält ein Wahlvorschlag mehr Namen, werden die
-letzten gestrichen.
-2 Die Wahlvorschläge müssen den Familien- und Vornamen, das Geburts-
+<sup>1</sup> Die unterzeichnenden Personen haben einen Vertreter des Wahlvorschlages und dessen Stellvertreter zu bezeichnen. Verzichten sie darauf, so gelten diejenigen als Vertreter und Stellvertreter, deren Namen in der Reihenfolge der unterzeichnenden Personen an erster und zweiter Stelle stehen.
 
-jahr und die Wohnadresse der vorgeschlagenen Person angeben.
-Artikel 5
+<sup>2</sup> Der Vertreter und, wenn er verhindert ist, sein Stellvertreter, sind berechtigt und verpflichtet, im Namen der unterzeichnenden Personen die zur Beseitigung von Anständen erforderlichen Erklärungen rechtsverbindlich abzugeben.
 
-Bezeichnung des Wahlvorschlages
+###### Artikel 8 \*
 
-Jeder Wahlvorschlag muss eine geeignete Bezeichnung (Partei- oder
-Wählergruppenbezeichnung) tragen, die ihn von anderen Wahlvorschlägen
-unterscheidet.
-Artikel 6
+<sup>1</sup> Die Wahlvorschläge liegen auf der Gemeindekanzlei bis zum zehntletzten Mittwoch vor dem Wahlsonntag zur Einsicht auf. Bis zu diesem Zeitpunkt können Mängel der Wahlvorschläge geltend gemacht werden.
 
-Unterzeichnung und Rückzug des Wahlvorschlages
+###### Artikel 9 Mitteilung des Wahlvorschlags, Pflicht zur Übernahme eines Amts \*
 
-1 Der Wahlvorschlag ist von den einreichenden Personen handschriftlich zu
+<sup>1</sup> Der Gemeinderat orientiert die vorgeschlagenen Personen unverzüglich schriftlich über ihre Nomination.
 
-unterzeichnen.
+<sup>2</sup> Untersteht eine vorgeschlagene Person nicht der Pflicht zur Übernahme eines Amts (RB 2.2221), kann sie vom Gemeinderat bis zum neuntletzten Montag vor dem Wahlsonntag schriftlich die Streichung ihres Namens aus dem Wahlvorschlag verlangen. \*
 
-2 Eine stimmberechtigte Person darf nicht mehr als einen Wahlvorschlag
+###### Artikel 10 Mehrfach Vorgeschlagene
 
-unterzeichnen. Sie kann ihre Unterschrift nicht zurückziehen, wenn der
-Wahlvorschlag bereits eingereicht ist.
-Artikel 7
+<sup>1</sup> Steht der Name der vorgeschlagenen Person auf mehr als einem Wahlvorschlag, so fordert der Gemeinderat diese unverzüglich auf, bis zum zehntletzten Freitag vor dem Wahlsonntag zu erklären, auf welchen dieser Vorschläge ihr Name stehen soll. Erfolgt keine Erklärung, entscheidet der Gemeinderat dies mit dem Los. Auf den anderen Wahlvorschlägen ist dieser Name zu streichen. \*
 
-Vertreter des Wahlvorschlages
+###### Artikel 11 Prüfung der Wahlvorschläge
 
-1 Die unterzeichnenden Personen haben einen Vertreter des Wahlvor-
+<sup>1</sup> Der Gemeinderat prüft, ob die Wahlvorschläge den gesetzlichen Anforderungen entsprechen und ob die Unterschriften gültig sind.
 
-schlages und dessen Stellvertreter zu bezeichnen. Verzichten sie darauf, so
-gelten diejenigen als Vertreter und Stellvertreter, deren Namen in der
-Reihenfolge der unterzeichnenden Personen an erster und zweiter Stelle
-stehen.
-2 Der Vertreter und, wenn er verhindert ist, sein Stellvertreter, sind berech-
+<sup>2</sup> Er streicht die Namen nicht wählbarer Kandidaten und setzt dem Vertreter der unterzeichnenden Personen eine Frist bis zum neuntletzten Montag vor dem Wahlsonntag an, innert der er Ersatzvorschläge für amtlich gestrichene vorgeschlagene Personen einreichen, die Bezeichnung von vorgeschlagenen Personen verbessern oder die Bezeichnung des Wahlvorschlags zum Zweck einer deutlichen Unterscheidung von anderen Vorschlägen ändern kann. \*
 
-tigt und verpflichtet, im Namen der unterzeichnenden Personen die zur
-Beseitigung von Anständen erforderlichen Erklärungen rechtsverbindlich
-abzugeben.
-2
+<sup>3</sup> Wird ein Mangel nicht fristgemäss behoben, ist der Wahlvorschlag ungültig. Trifft der Mangel nur eine vorgeschlagene Person, so wird lediglich deren Name gestrichen.
 
-2.1205
-Artikel 8
+## 2.2 Listen
 
-Einsichtnahme in die Wahlvorschläge
+###### Artikel 12 \* Listen
 
-Die Stimmberechtigten der Einwohnergemeinde können die Wahlvorschläge
-und die Namen der unterzeichnenden Personen nach Ablauf der Einreichefrist bei der Gemeindekanzlei einsehen.
-Artikel 9
+<sup>1</sup> Die bereinigten Wahlvorschläge heissen Listen. Listenverbindungen sind ausgeschlossen.
 
-Mitteilung des Wahlvorschlages, Amtszwang
+<sup>2</sup> Der Gemeinderat stellt die Listen mit der von den Eingebern gewählten Bezeichnung bis spätestens zum neuntletzten Mittwoch vor dem Wahlsonntag der Standeskanzlei zwecks Veröffentlichung im Amtsblatt zu.
 
-1 Der Gemeinderat orientiert die vorgeschlagenen Personen unverzüglich
+###### Artikel 13 \* Listengruppen
 
-schriftlich über ihre Nomination.
+<sup>1</sup> Mehrere Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
 
-2 Untersteht eine vorgeschlagene Person nicht dem Amtszwang 4, kann sie
+<sup>2</sup> Wird eine Liste nur in einer Gemeinde eingereicht, gilt diese Liste ebenfalls als Listengruppe.
 
-vom Gemeinderat innerhalb von fünf Tagen seit der Zustellung der Mitteilung schriftlich die Streichung ihres Namens aus dem Wahlvorschlag
-verlangen.
-Artikel 10
+<sup>3</sup> Die Standeskanzlei bereinigt in Zusammenarbeit mit den Vertretern der Liste Differenzen in den Listenbezeichnungen und bei der Bildung der Listengruppen. Kommt keine Einigung zustande, entscheidet die Standeskanzlei.
 
-Mehrfach Vorgeschlagene
+<sup>4</sup> Listen derselben Listengruppe werden mit der gleichen Listennummer versehen. Die Listennummer wird von der Standeskanzlei zugelost. Die Losziehung ist öffentlich.
 
-Steht der Name der vorgeschlagenen Person auf mehr als einem Wahlvorschlag, so fordert der Gemeinderat diese unverzüglich auf, bis zum siebtletzten Freitag vor dem Wahlsonntag zu erklären, auf welchem dieser
-Vorschläge ihr Name stehen soll. Erfolgt keine Erklärung, entscheidet der
-Gemeinderat dies mit dem Los. Auf den anderen Wahlvorschlägen ist dieser
-Name zu streichen.
-Artikel 11
+<sup>5</sup> Die Standeskanzlei veröffentlicht die Listen im Amtsblatt.
 
-Prüfung der Wahlvorschläge
+###### Artikel 14 \* …
 
-1 Der Gemeinderat prüft, ob die Wahlvorschläge den gesetzlichen Anforde-
+###### Artikel 15 Erstellung und Zustellung der Wahlzettel
 
-rungen entsprechen und ob die Unterschriften gültig sind.
+<sup>1</sup> Die Einwohnergemeinden erstellen für sämtliche Listen amtliche Wahlzettel, auf denen Listenbezeichnung, Ordnungsnummer und Kandidatenangaben (mindestens Familien- und Vornamen, Geburtsjahr sowie Wohnadresse) vorgedruckt sind sowie amtliche Wahlzettel ohne Vordruck. Sie führen die Kandidaten in der gleichen Reihenfolge auf, in der sie auf den bereinigten Wahlvorschlägen enthalten sind. \*
 
-2 Er streicht die Namen nicht wählbarer Kandidaten und setzt dem Vertreter
+<sup>2</sup> Die Einwohnergemeinden stellen den Stimmberechtigten einen vollständigen Satz der Wahlzettel nach den Bestimmungen des Gesetzes über die geheimen Wahlen, Abstimmungen und die Volksrechte (RB 2.1201) zu.
 
-der unterzeichnenden Personen eine Frist bis zum fünftletzten Dienstag vor
-dem Wahlsonntag an, innert der er Ersatzvorschläge für amtlich gestrichene
-vorgeschlagene Personen einreichen, die Bezeichnung von vorgeschlagenen Personen verbessern oder die Bezeichnung des Wahlvorschlages zum Zweck einer deutlichen Unterscheidung von anderen
-Vorschlägen ändern kann.
-3 Wird ein Mangel nicht fristgemäss behoben, ist der Wahlvorschlag
+<sup>3</sup> Die unterzeichnenden Personen können bei der Gemeindekanzlei zusätzliche Wahlzettel mit Vordruck zum Selbstkostenpreis beziehen.
 
-ungültig. Trifft der Mangel nur eine vorgeschlagene Person, so wird lediglich
-deren Name gestrichen.
+# 3 Wahlakt
 
-4
+###### Artikel 16 Verbot nichtamtlicher Wahlzettel
 
-RB 2.2221
+<sup>1</sup> Für die Stimmabgabe müssen die amtlichen Wahlzettel benützt werden.
 
-3
+###### Artikel 17 Ausfüllen des Wahlzettels
 
-2.1205
-2. Unterabschnitt:
-Artikel 12
+<sup>1</sup> Wer den Wahlzettel ohne Vordruck benutzt, kann Namen von Kandidaten eintragen, die auf einer von der Standeskanzlei veröffentlichten Liste stehen und die Listenbezeichnung oder Ordnungsnummer einer Liste anbringen. \*
 
-Listen
+<sup>2</sup> Wer einen Wahlzettel mit Vordruck benutzt, kann vorgedruckte Kandidatennamen streichen; er kann Kandidatennamen aus anderen Listen eintragen (panaschieren). Ferner kann er die vorgedruckte Ordnungsnummer und Listenbezeichnung streichen oder durch eine andere ersetzen.
 
-Listen
+<sup>3</sup> Er kann den Namen des gleichen Kandidaten auf dem Wahlzettel zweimal aufführen (kumulieren).
 
-1 Die bereinigten Wahlvorschläge heissen Listen.
-2 Die Listen werden vom Gemeinderat durch Losziehung mit Ordnungsnum-
+<sup>4</sup> Wahlzettel ohne Vordruck sind handschriftlich auszufüllen. Wahlzettel mit Vordruck dürfen nur handschriftlich geändert werden.
 
-mern versehen. Im übrigen müssen diese in Farbe, Format und Aufmachung übereinstimmen.
-Artikel 13
+###### Artikel 18 Stimmen für Verstorbene
 
-Verbundene Listen
+<sup>1</sup> Stimmen für Kandidaten, welche seit der Bereinigung der Listen verstorben sind, werden als Kandidatenstimmen gezählt.
 
-1 Zwei oder mehr Listen können bis zum sechstletzten Montag vor dem
+###### Artikel 19 Zusatzstimmen
 
-Wahlsonntag durch übereinstimmende Erklärungen ihrer Vertreter miteinander verbunden werden.
-2 Listenverbindungen sind auf den Listen zu vermerken.
+<sup>1</sup> Enthält ein Wahlzettel weniger gültige Kandidatenstimmen als in der Einwohnergemeinde Mitglieder des Landrates zu wählen sind, so gelten die leeren Linien als Zusatzstimmen für die Liste, deren Bezeichnung oder Ordnungsnummer auf dem Wahlzettel angegeben ist. Fehlen Bezeichnung und Ordnungsnummer oder enthält der Wahlzettel mehr als eine Listenbezeichnung oder Ordnungsnummer, so zählen die leeren Linien nicht.
 
-Artikel 14
+<sup>2</sup> Namen, die auf keiner Liste des betreffenden Wahlkreises stehen, werden gestrichen. Die auf sie entfallenden Stimmen werden jedoch als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbezeichnung oder Ordnungsnummer trägt. Fehlt eine solche, so zählen diese Stimmen nicht.
 
-Bekanntmachung der Listen
+<sup>3</sup> Bei einem Widerspruch zwischen Listenbezeichnung und Ordnungsnummer gilt die Listenbezeichnung.
 
-Der Gemeinderat legt die Listen mit ihren Bezeichnungen und Ordnungsnummern sowie mit dem Hinweis auf Listenverbindungen spätestens vierzehn Tage vor dem Wahlsonntag bei der Gemeindekanzlei auf.
-Artikel 15
+###### Artikel 20 Ungültige Wahlzettel und Kandidatenstimmen
 
-Erstellung und Zustellung der Wahlzettel
+<sup>1</sup> Wahlzettel sind ungültig, wenn sie:
 
-1 Die Einwohnergemeinden erstellen für sämtliche Listen amtliche Wahl-
+- a) nicht mindestens einen Namen eines auf einer Liste aufgeführten Kandidaten enthalten
+- b) nicht amtlich sind
+- c) anders als handschriftlich ausgefüllt oder geändert sind
+- d) ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten
+- e) falls brieflich gestimmt wird, bei einer ausländischen Poststelle aufgegeben wurden
 
-zettel, auf denen Listenbezeichnung, allenfalls Listenverbindung, Ordnungsnummer und Kandidatenangaben (mindestens Familien- und Vornamen,
-Geburtsjahr sowie Wohnadresse) vorgedruckt sind, sowie amtliche Wahlzettel ohne Vordruck. Sie führen die Kandidaten in der gleichen Reihenfolge
-auf, in der sie auf den bereinigten Wahlvorschlägen enthalten sind.
-2 Die Einwohnergemeinden stellen den Stimmberechtigten bis spätestens
+<sup>2</sup> Steht der Name eines Kandidaten mehr als zweimal auf einem Wahlzettel, so werden die überzähligen Wiederholungen gestrichen. Die frei werdenden Linien gelten als Zusatzstimmen.
 
-zehn Tage vor dem Wahlsonntag einen vollständigen Satz aller Wahlzettel
-zu.
-3 Die unterzeichnenden Personen können bei der Gemeindekanzlei zusätz-
+<sup>3</sup> Enthält ein Wahlzettel mehr Namen als Sitze zu vergeben sind, so werden die letzten Namen gestrichen.
 
-liche Wahlzettel mit Vordruck zum Selbstkostenpreis beziehen.
-3. Abschnitt:
+# 4 Ermittlung des Ergebnisses
 
-Wahlakt
+###### Artikel 21 Zusammenstellung der Ergebnisse
 
-Artikel 16
+<sup>1</sup> Nach Schluss der Wahl stellt das Urnenbüro in einem Protokoll fest:
 
-Verbot nichtamtlicher Wahlzettel
+- a) die Zahl der Stimmberechtigten und der Stimmenden
+- b) die Zahl der gültigen, ungültigen und leeren Wahlzettel
+- c) die Zahl der Stimmen, welche die einzelnen Kandidaten jeder Liste erhalten (Kandidatenstimmen)
+- d) die Zahl der Zusatzstimmen jeder Liste
+- e) die Summe der Kandidaten- und Zusatzstimmen der einzelnen Listen (Parteistimmen)
+- f) \* …
+- g) die Zahl der leeren Stimmen
 
-Für die Stimmabgabe müssen die amtlichen Wahlzettel benützt werden.
+###### Artikel 22 \* Mandatsverteilung
 
-4
+<sup>1</sup> Die Mandatsverteilung erfolgt durch die Standeskanzlei.
 
-2.1205
-Artikel 17
+<sup>2</sup> Ergeben sich bei der Ober- oder Unterzuteilung mehrere Lösungen, welche die in Artikel 23 und 24 genannten Bedingungen gleichermassen erfüllen, entscheidet die Standeskanzlei durch Los.
 
-Ausfüllen des Wahlzettels
+###### Artikel 23 \* Oberzuteilung
 
-1 Wer den Wahlzettel ohne Vordruck benutzt, kann Namen von Kandidaten
+<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt. Dies ergibt die Wählerzahl der Liste.
 
-eintragen, die auf einer vom Gemeinderat veröffentlichten Liste stehen, und
-die Listenbezeichnung oder Ordnungsnummer einer Liste anbringen.
-2 Wer einen Wahlzettel mit Vordruck benutzt, kann vorgedruckte Kandi-
+<sup>2</sup> In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Landratswahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das ergibt die Zahl der Mandate der betreffenden Listengruppe.
 
-datennamen streichen; er kann Kandidatennamen aus anderen Listen
-eintragen (panaschieren). Ferner kann er die vorgedruckte Ordnungsnummer und Listenbezeichnung streichen oder durch eine andere ersetzen.
-3 Er kann den Namen des gleichen Kandidaten auf dem Wahlzettel zweimal
+###### Artikel 24 \* Unterzuteilung
 
-aufführen (kumulieren).
+<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch den Wahlkreisdivisor und den Listengruppendivisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das ergibt die Zahl der Mandate dieser Liste.
 
-4 Wahlzettel ohne Vordruck sind handschriftlich auszufüllen. Wahlzettel mit
+<sup>2</sup> Die Standeskanzlei legt für jeden Wahlkreis einen Wahlkreisdivisor und für jede Listengruppe einen Listengruppendivisor so fest, dass beim Vorgehen gemäss Absatz 1:
 
-Vordruck dürfen nur handschriftlich geändert werden.
-Artikel 18
+- a) jeder Wahlkreis die ihm vom Regierungsrat zugewiesenen Sitze erhält und
+- b) jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Mandaten erhält
 
-Stimmen für Verstorbene
+###### Artikel 25 \* Ermittlung der Gewählten und der Ersatzleute
 
-Stimmen für Kandidaten, welche seit der Bereinigung der Listen verstorben
-sind, werden als Kandidatenstimmen gezählt.
-Artikel 19
+<sup>1</sup> Die einer Liste zugewiesenen Mandate werden nach Massgabe der erreichten Kandidatenstimmen auf die Kandidaten verteilt. Bei gleicher Stimmenzahl erhält der auf der Liste zuerst genannte Kandidat das Mandat.
 
-Zusatzstimmen
+<sup>2</sup> Die nicht gewählten Kandidaten sind Ersatzleute in der Reihenfolge der erzielten Kandidatenstimmen.
 
-1 Enthält ein Wahlzettel weniger gültige Kandidatenstimmen als in der
+###### Artikel 26 Überzählige Sitze
 
-Einwohnergemeinde Mitglieder des Landrates zu wählen sind, so gelten die
-leeren Linien als Zusatzstimmen für die Liste, deren Bezeichnung oder
-Ordnungsnummer auf dem Wahlzettel angegeben ist. Fehlen Bezeichnung
-und Ordnungsnummer oder enthält der Wahlzettel mehr als eine Listenbezeichnung oder Ordnungsnummer, so zählen die leeren Linien nicht.
-2 Namen, die auf keiner Liste des betreffenden Wahlkreises stehen, werden
+<sup>1</sup> Werden einer Liste mehr Sitze zugeteilt als sie Kandidaten aufführt, so findet für die überzähligen Sitze eine Ersatzwahl nach Artikel 30 statt.
 
-gestrichen. Die auf sie entfallenden Stimmen werden jedoch als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbezeichnung oder
-Ordnungsnummer trägt. Fehlt eine solche, so zählen diese Stimmen nicht.
-3 Bei einem Widerspruch zwischen Listenbezeichnung und Ordnungs-
+# 5 Besondere Fälle \*
 
-nummer gilt die Listenbezeichnung.
-Artikel 20
+###### Artikel 27 \*
 
-Ungültige Wahlzettel und Kandidatenstimmen
+<sup>1</sup> In Gemeinden, in denen kein Wahlvorschlag eingereicht worden ist, findet am Wahltag eine Wahl nach Absatz 3 statt. So besetzte Sitze werden von der Mandatszuteilung gemäss Artikel 22 ff. ausgenommen.
 
-1 Wahlzettel sind ungültig, wenn sie:
+<sup>2</sup> Können bei der Mandatszuteilung in einer Gemeinde Sitze nicht besetzt werden, findet eine Nachwahl nach Absatz 3 statt.
 
-a) nicht mindestens einen Namen eines auf einer Liste aufgeführten Kandidaten enthalten;
-b) nicht amtlich sind;
-c) anders als handschriftlich ausgefüllt oder geändert sind;
-5
+<sup>3</sup> Bei diesen Wahlen kann für jede wählbare Person gestimmt werden. Gewählt ist, wer am meisten Stimmen erhält.
 
-2.1205
-d) ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen
-enthalten;
-e) falls brieflich gestimmt wird, bei einer ausländischen Poststelle aufgegeben wurden.
-2 Steht der Name eines Kandidaten mehr als zweimal auf einem Wahlzettel,
+###### Artikel 28 \* …
 
-so werden die überzähligen Wiederholungen gestrichen. Die frei werdenden
-Linien gelten als Zusatzstimmen.
-3 Enthält ein Wahlzettel mehr Namen als Sitze zu vergeben sind, so werden
+# 6 Änderungen während der Amtsdauer
 
-die letzten Namen gestrichen.
-4. Abschnitt:
+###### Artikel 29 Nachrücken
 
-Ermittlung des Ergebnisses
+<sup>1</sup> Scheidet ein Mitglied des Landrates vor Ablauf der Amtsdauer aus, so erklärt der Gemeinderat die erste Ersatzperson von der gleichen Liste als gewählt.
 
-Artikel 21
+<sup>2</sup> Bei Tod oder Wahlunfähigkeit einer Ersatzperson rückt die nachfolgende Person an deren Stelle.
 
-Zusammenstellung der Ergebnisse
+<sup>3</sup> Die Bestimmungen des Gesetzes zur Besetzung von Behörden (RB 2.2221) sind zu beachten. \*
 
-Nach Schluss der Wahl stellt das Urnenbüro in einem Protokoll fest:
-a) die Zahl der Stimmberechtigten und der Stimmenden;
-b) die Zahl der gültigen, ungültigen und leeren Wahlzettel;
-c) die Zahl der Stimmen, welche die einzelnen Kandidaten jeder Liste
-erhalten (Kandidatenstimmen);
-d) die Zahl der Zusatzstimmen jeder Liste;
-e) die Summe der Kandidaten- und Zusatzstimmen der einzelnen Listen
-(Parteistimmen);
-f) für die verbundenen Listen die Gesamtzahl der auf die Listengruppe
-entfallenden Stimmen;
-g) die Zahl der leeren Stimmen.
-Artikel 22
+###### Artikel 30 Ersatzwahl
 
-Verteilung der Sitze auf die Listen
+<sup>1</sup> Kann ein Sitz nicht durch Nachrücken besetzt werden, hat der Gemeinderat für das ausgeschiedene Mitglied eine Ersatzwahl anzuordnen.
 
-1 Die Zahl der gültigen Stimmen (Parteistimmen) aller Listen wird durch die
+<sup>2</sup> Sind mehrere Sitze gleichzeitig zu besetzen, erfolgt die Ersatzwahl nach dem Verhältnisverfahren gemäss den Bestimmungen dieses Gesetzes. Ist nur ein Sitz zu besetzen, erfolgt die Ersatzwahl analog dem Mehrheitswahlverfahren gemäss den Bestimmungen des Gesetzes über die geheimen Wahlen, Abstimmungen und die Volksrechte (RB 2.1201). \*
 
-um eins vermehrte Zahl der zu vergebenden Sitze geteilt. Das Ergebnis, auf
-die nächste ganze Zahl aufgerundet, bildet die massgebende Verteilungszahl.
-2 Jeder Liste werden soviele Sitze zugeteilt als die Verteilungszahl in ihrer
+# 7 Schlussbestimmungen
 
-Stimmenzahl enthalten ist.
+###### Artikel 31 Änderung bisherigen Rechts[^1]
 
-3 Die verbleibenden Sitze werden wie folgt verteilt: Die Stimmenzahl jeder
+###### Artikel 32 Weisungen, Formulare
 
-Liste wird durch die um eins vermehrte Zahl der ihr schon zugewiesenen
-Sitze geteilt. Der Liste, die dabei die grösste Zahl erreicht, wird ein weiterer
-Sitz zugeteilt. Dieses Verfahren wird wiederholt, bis alle Sitze verteilt sind.
+<sup>1</sup> Der Regierungsrat erlässt vor jeder Gesamterneuerungswahl des Landrates Weisungen an die Gemeinden insbesondere über das Gestalten, Sortieren und Bereinigen der Wahlzettel, das Ausfüllen der Formulare und das Ermitteln der Ergebnisse.
 
-6
+<sup>1a</sup> Der Regierungsrat kann aus wichtigen Gründen beim Wahlaufruf in den Weisungen über die Gesamterneuerungswahl des Landrats die in diesem Gesetz festgehaltenen Termine ändern. \*
 
-2.1205
-Artikel 23
+<sup>2</sup> Überdies stellt er den Urnenbüros die erforderlichen Auszählformulare zu.
 
-Besondere Fälle
+###### Artikel 33 Inkrafttreten
 
-1 Ergibt die Teilung nach Artikel 22 Absatz 3 zwei oder mehrere gleiche
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung.
 
-Zahlen, so hat die Liste den Vorrang, die bei der Teilung nach Artikel 22
-Absatz 2 den grössten Rest aufwies.
-2 Sind auch die Parteistimmenzahlen dieser Listen gleich, so hat die Liste
+<sup>2</sup> Es tritt am 1. Januar 1992 in Kraft[^2].
 
-den Vorrang, auf welcher der für die Wahl in Betracht kommende Kandidat
-am meisten Stimmen erreicht.
-3 Sind auch die Stimmenzahlen der Kandidaten gleich, so entscheidet das
+AB 11.01.1991
 
-Los.
+# Änderungstabelle - Nach Beschluss
 
-Artikel 24
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 03.03.1991 | 01.01.1992 | Erlass | Erstfassung | AB 11.01.1991 |
+| 19.05.2019 | 01.10.2019 | Artikel 1 Abs. 2 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 3 Abs. 2 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 4 Abs. 2 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 8 | totalrevidiert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 9 | Titel geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 9 Abs. 2 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 10 Abs. 1 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 11 Abs. 2 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 12 | totalrevidiert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 13 | totalrevidiert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 14 | aufgehoben | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 15 Abs. 1 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 15 Abs. 1 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 17 Abs. 1 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 21 Abs. 1, f) | aufgehoben | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 22 | totalrevidiert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 23 | totalrevidiert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 24 | totalrevidiert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 25 | totalrevidiert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Titel 5 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 27 | totalrevidiert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 28 | aufgehoben | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 29 Abs. 3 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 30 Abs. 2 | geändert | AB 22.02.2019 |
+| 19.05.2019 | 01.10.2019 | Artikel 32 Abs. 1a | eingefügt | AB 22.02.2019 |
 
-Verteilung der Sitze an verbundene Listen
+# Änderungstabelle - Nach Artikel
 
-1 Jede Gruppe miteinander verbundener Listen wird bei der Verteilung der
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.03.1991 | 01.01.1992 | Erstfassung | AB 11.01.1991 |
+| Artikel 1 Abs. 2 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 3 Abs. 2 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 4 Abs. 2 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 8 | 19.05.2019 | 01.10.2019 | totalrevidiert | AB 22.02.2019 |
+| Artikel 9 | 19.05.2019 | 01.10.2019 | Titel geändert | AB 22.02.2019 |
+| Artikel 9 Abs. 2 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 10 Abs. 1 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 11 Abs. 2 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 12 | 19.05.2019 | 01.10.2019 | totalrevidiert | AB 22.02.2019 |
+| Artikel 13 | 19.05.2019 | 01.10.2019 | totalrevidiert | AB 22.02.2019 |
+| Artikel 14 | 19.05.2019 | 01.10.2019 | aufgehoben | AB 22.02.2019 |
+| Artikel 15 Abs. 1 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 15 Abs. 1 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 17 Abs. 1 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 21 Abs. 1, f) | 19.05.2019 | 01.10.2019 | aufgehoben | AB 22.02.2019 |
+| Artikel 22 | 19.05.2019 | 01.10.2019 | totalrevidiert | AB 22.02.2019 |
+| Artikel 23 | 19.05.2019 | 01.10.2019 | totalrevidiert | AB 22.02.2019 |
+| Artikel 24 | 19.05.2019 | 01.10.2019 | totalrevidiert | AB 22.02.2019 |
+| Artikel 25 | 19.05.2019 | 01.10.2019 | totalrevidiert | AB 22.02.2019 |
+| Titel 5 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 27 | 19.05.2019 | 01.10.2019 | totalrevidiert | AB 22.02.2019 |
+| Artikel 28 | 19.05.2019 | 01.10.2019 | aufgehoben | AB 22.02.2019 |
+| Artikel 29 Abs. 3 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 30 Abs. 2 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 32 Abs. 1a | 19.05.2019 | 01.10.2019 | eingefügt | AB 22.02.2019 |
 
-Sitze zunächst wie eine einzige Liste behandelt.
-
-2 Auf die einzelnen Listen der Gruppe werden die Sitze nach den Artikeln 22
-
-und 23 verteilt.
-Artikel 25
-
-Ermittlung der Gewählten und der Ersatzleute
-
-1 Von jeder Liste sind nach Massgabe der erreichten Sitze die Kandidaten
-
-gewählt, die am meisten Stimmen erhalten haben.
-
-2 Die nicht gewählten Kandidaten sind Ersatzleute in der Reihenfolge der
-
-erzielten Stimmen.
-
-3 Bei Stimmengleichheit bestimmt das Los die Reihenfolge.
-
-Artikel 26
-
-Überzählige Sitze
-
-Werden einer Liste mehr Sitze zugeteilt als sie Kandidaten aufführt, so
-findet für die überzähligen Sitze eine Ersatzwahl nach Artikel 30 statt.
-5. Abschnitt:
-
-Stille Wahl und Wahl ohne Listen
-
-Artikel 27
-
-Stille Wahl
-
-1 Führen alle Listen zusammen nicht mehr Kandidaten auf als Sitze zu
-
-vergeben sind, so werden alle Kandidaten vom Gemeinderat als gewählt
-erklärt.
-2 Führen alle Listen zusammen weniger Kandidaten auf als Sitze zu
-
-vergeben sind, so finden für die restlichen Sitze Ersatzwahlen nach
-Artikel 30 statt.
-
-7
-
-2.1205
-Artikel 28
-
-Wahl ohne Listen
-
-1 Sind keine Listen vorhanden, so kann jeder wählbaren Person gestimmt
-
-werden. Gewählt sind die Personen mit den höchsten Stimmenzahlen.
-
-2 Enthält ein Wahlzettel mehr Namen als Sitze zu vergeben sind, so werden
-
-die letzten Namen gestrichen.
-
-3 Im übrigen gelten die für die Majorzwahlen geltenden Bestimmungen sinn-
-
-gemäss.
-
-6. Abschnitt:
-
-Änderungen während der Amtsdauer
-
-Artikel 29
-
-Nachrücken
-
-1 Scheidet ein Mitglied des Landrates vor Ablauf der Amtsdauer aus, so
-
-erklärt der Gemeinderat die erste Ersatzperson von der gleichen Liste als
-gewählt.
-2 Bei Tod oder Wahlunfähigkeit einer Ersatzperson rückt die nachfolgende
-
-Person an deren Stelle.
-
-3 Die Bestimmungen des Gesetzes über den Amtszwang 5 sind zu beachten.
-
-Artikel 30
-
-Ersatzwahl
-
-1 Kann ein Sitz nicht durch Nachrücken besetzt werden, hat der Gemein-
-
-derat für das ausgeschiedene Mitglied eine Ersatzwahl anzuordnen.
-
-2 Sind mehrere Sitze gleichzeitig zu besetzen, erfolgt die Ersatzwahl nach
-
-dem Verhältnisverfahren gemäss den Bestimmungen dieses Gesetzes. Ist
-nur ein Sitz zu besetzen, erfolgt die Ersatzwahl nach dem Mehrheitswahlverfahren gemäss den Bestimmungen des Gesetzes über die geheimen
-Wahlen, Abstimmungen und die Volksrechte6.
-7. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 31
-
-Änderung bisherigen Rechts
-
-Das Gesetz vom 21. Oktober 1979 über die geheimen Wahlen,
-Abstimmungen und die Volksrechte7 wird wie folgt geändert:8
-
-RB 2.2221
-RB 2.1201
-RB 2.1201
-8
-Die Änderungen wurden in den Erlass eingefügt.
-5
-6
-7
-
-8
-
-2.1205
-Artikel 32
-
-Weisungen, Formulare
-
-1 Der Regierungsrat erlässt vor jeder Gesamterneuerungswahl des Land-
-
-rates Weisungen an die Gemeinden insbesondere über das Gestalten,
-Sortieren und Bereinigen der Wahlzettel, das Ausfüllen der Formulare und
-das Ermitteln der Ergebnisse.
-2 Überdies stellt er den Urnenbüros die erforderlichen Auszählformulare zu.
-
-Artikel 33
-
-Inkrafttreten
-
-1 Dieses Gesetz unterliegt der Volksabstimmung.
-2 Es tritt am 1. Januar 1992 in Kraft.9
-
-Im Namen des Volkes
-Der Landammann: Ambros Gisler
-Der Kanzleidirektor: Dr. Peter Huber
-
-9
-
-Vom Bund genehmigt am 18. Dezember 1996.
-
-9
+[^1]: Die Änderungen wurden in den Erlass eingefügt.
+[^2]: Vom Bund genehmigt am 18. Dezember 1996.
