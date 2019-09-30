@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "133.11.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1975 sur la police cantonale"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/96135/fr"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/209140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18970"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2016 jusqu'au 30.09.2019 (Actuelle)
-Document généré le : 26.09.2019
+Entrée en vigueur dès le 01.10.2019 (Actuelle)
+Document généré le : 05.10.2021
 
 RÈGLEMENT
 133.11.1
@@ -21,11 +21,11 @@ du 30 juin 1976
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 43 de la loi du 17 novembre 1975 sur la police cantonale [A]
 vu le préavis du Département de la justice, de la police et des affaires militaires [B]
-
 arrête
 [A] Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
+[B]
 
-[B] Actuellement Département du territoire et de l’environnement
+Voir l'organigramme de l'Etat de Vaud
 
 Titre I
 Art. 1
@@ -54,17 +54,16 @@ Officiers de police 1, 16
 a.
 
 Commandement de la police cantonale et Services généraux :
--
 
-le commandant de la police cantonale, son remplaçant, ses adjoints de commandement et
-les policiers détachés dans les services généraux qui ont grade d'officier de gendarmerie
-ou de police de sûreté ;
-
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-1 Modifié par le Règlement du 01.02.1978 entré en vigueur le 01.02.1978
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+Modifié par le règlement du 01.02.1978 entré en vigueur le 01.02.1978
+16 Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+11
+1
 
 1
+
+-
 
 b.
 
@@ -73,15 +72,20 @@ Gendarmerie :
 
 c.
 
-le commandant, son remplaçant et les policiers avec grade de capitaine, premierlieutenant et lieutenant ;
+le commandant de la police cantonale, son remplaçant, ses adjoints de commandement et les
+policiers détachés dans les services généraux qui ont grade d'officier de gendarmerie ou de
+police de sûreté ;
+
+le commandant, son remplaçant et les policiers avec grade de capitaine, premier-lieutenant et
+lieutenant ;
 
 Police de sûreté :
 -
 
 Art. 3
 
-le chef, le remplaçant du chef, le chef de l'identité judiciaire et des laboratoires et les
-policiers avec grade de commissaire principal, commissaire et commissaire adjoint.
+le chef, le remplaçant du chef, le chef de l'identité judiciaire et des laboratoires et les policiers
+avec grade de commissaire principal, commissaire et commissaire adjoint.
 
 Compétences spéciales de police judiciaire (art. 7a LPJu) 8, 13, 16
 
@@ -107,8 +111,8 @@ le chef de la police de sûreté et son remplaçant ;
 
 4.
 
-le commandant de la police municipale de Lausanne, son remplaçant et le chef de
-subdivision de police judiciaire municipale ;
+le commandant de la police municipale de Lausanne, son remplaçant et le chef de subdivision
+de police judiciaire municipale ;
 
 5.
 
@@ -124,46 +128,47 @@ c.
 
 lorsqu'il y a péril en la demeure, ordonner l'examen des orifices et des cavités du corps qu'il est
 impossible d'examiner sans l'aide d'un instrument et effectuer des perquisitions sans mandat
-(perquisitions, fouilles et examens, art. 241, al. 3 CPP) : tout agent ou officier de police
-judiciaire ;
+(perquisitions, fouilles et examens, art. 241, al. 3 CPP) : tout agent ou officier de police judiciaire ;
 
 d.
 
-ordonner le prélèvement non invasif d'échantillons ou l'établissement d'un profil d'ADN à partir
-de matériel biologique ayant un rapport avec l'infraction (analyse de l'ADN, art. 255, al. 2 CPP) :
-les collaborateurs spécialement formés désignés par le commandant de la police cantonale ;
+ordonner le prélèvement non invasif d'échantillons ou l'établissement d'un profil d'ADN à partir de
+matériel biologique ayant un rapport avec l'infraction (analyse de l'ADN, art. 255, al. 2 CPP) : les
+collaborateurs spécialement formés désignés par le commandant de la police cantonale ;
 
 e.
 
 ordonner la saisie des données signalétiques d'une personne (saisie de données signalétiques,
-art. 260, al. 2 et 3 CPP) : les collaborateurs spécialement formés désignés par le commandant
-de la police cantonale ;
+art. 260, al. 2 et 3 CPP) : les collaborateurs spécialement formés désignés par le commandant de la
+police cantonale ;
 
-8 Modifié par le Règlement du 23.10.1991 entré en vigueur le 23.10.1991
-13 Modifié par le Règlement du 09.03.2011 entré en vigueur le 01.01.2011
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
+Modifié par le règlement du 23.10.1991 entré en vigueur le 23.10.1991
+Modifié par le règlement du 09.03.2011 entré en vigueur le 01.01.2011
+16 Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+8
+
+13
 
 2
 
 f.
 
 lorsqu'il y a péril en la demeure, provisoirement mettre en sûreté des objets et des valeurs
-patrimoniales à l'intention du ministère public ou du tribunal (séquestre, art. 263, al. 3 CPP) :
-tout agent ou officier de police judiciaire ;
+patrimoniales à l'intention du ministère public ou du tribunal (séquestre, art. 263, al. 3 CPP) : tout
+agent ou officier de police judiciaire ;
 
 g.
 
-observer secrètement des personnes et des choses dans des lieux librement accessibles et
-effectuer des enregistrements audio et vidéo (observation, art. 282 CPP) : tout agent ou officier
-de police judiciaire.
+observer secrètement des personnes et des choses dans des lieux librement accessibles et effectuer
+des enregistrements audio et vidéo (observation, art. 282 CPP) : tout agent ou officier de police
+judiciaire.
 
 2 L'arrestation provisoire d'une personne prise en flagrant délit de contravention ou interceptée
 
 immédiatement après un tel acte est approuvée, si elle excède trois heures, par un officier de la police
 cantonale ou d'une police municipale (art. 7a, al. 2 LPJu).
 [C] Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
-
-[D] Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[D] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 
 Titre II
 
@@ -172,6 +177,7 @@ Art. 4
 Commandant de la police cantonale, état-major, services
 généraux et chefs de corps
 Commandant de la police cantonale:
+
 a) subordonnés directs; services généraux
 
 1 Le commandant de la police cantonale a sous ses ordres directs l'état-major de la police cantonale, le
@@ -263,27 +269,32 @@ Organisation des écoles d'aspirants
 
 Art. 12
 
-Conditions d'admission 9, 14, 16
+Conditions d'admission 9, 14, 16, 18
 
 1 Pour être admis à l'école d'aspirants, il faut remplir les conditions suivantes :
 
 a.
 
 Gendarmerie
-1.
 
-avoir l'exercice des droits civils ;
-
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
-9 Modifié par le Règlement du 19.03.1997 entré en vigueur le 19.03.1997
-14 Modifié par le Règlement du 19.12.2011 entré en vigueur le 01.01.2012
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+9
+Modifié par le règlement du 19.03.1997 entré en vigueur le 19.03.1997
+14 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+18 Modifié par le règlement du 11.09.2019 entré en vigueur le 01.10.2019
+11
+16
 
 4
 
 b.
 
 c.
+
+1.
+
+avoir l'exercice des droits civils ;
 
 2.
 
@@ -296,18 +307,16 @@ contraires à la probité ou à l'honneur ;
 
 4.
 
-être au bénéfice d'une bonne instruction et, si possible, d'un certificat de capacité ou d'une
-formation équivalente ;
+être au bénéfice d'une bonne instruction et d'un certificat de capacité ou d'une formation
+équivalente.
 
 5.
 
-posséder les qualités de caractère et les aptitudes intellectuelles et physiques
-nécessaires ;
+posséder les qualités de caractère et les aptitudes intellectuelles et physiques nécessaires ;
 
 6.
 
-avoir en principe une taille d'au moins 172 cm pour les hommes et 160 cm pour les
-femmes.
+avoir en principe une taille d'au moins 160 cm.
 
 Police de sûreté
 1.
@@ -326,18 +335,16 @@ contraires à la probité ou à l'honneur ;
 4.
 
 être au bénéfice d'une bonne instruction ainsi que d'un certificat de capacité ou d'une
-formation équivalente et avoir des connaissances suffisantes d'une deuxième langue
-officielle ou d'une langue étrangère utile à l'exercice de la fonction ;
+formation équivalente et avoir des connaissances suffisantes d'une deuxième langue officielle
+ou d'une langue étrangère utile à l'exercice de la fonction ;
 
 5.
 
-posséder les qualités de caractère et les aptitudes intellectuelles et physiques
-nécessaires ;
+posséder les qualités de caractère et les aptitudes intellectuelles et physiques nécessaires ;
 
 6.
 
-avoir en principe une taille d'au moins 172 cm pour les hommes et 160 cm pour les
-femmes.
+avoir en principe une taille d'au moins 160 cm.
 
 ...
 
@@ -362,8 +369,6 @@ Admission
 examens prévus à l'article 13 sont admis comme aspirants par décision du chef du département, sur
 proposition du chef de corps et préavis du commandant de la police cantonale.
 
-5
-
 Art. 15
 
 Ecole de police 16
@@ -371,6 +376,11 @@ Ecole de police 16
 1 La formation des aspirants est confiée à une Académie de police reconnue par l'Office fédéral de la
 
 formation professionnelle.
+16
+
+Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+
+5
 
 2 Les programmes de formation doivent répondre au minimum aux exigences du brevet fédéral de
 
@@ -394,11 +404,11 @@ Rémunération des aspirants 16
 
 Art. 18
 
-Accidents et maladies 4
+Accidents et maladies 4, 18
 
-1 En cas d'accident professionnel ou de maladie, les aspirants sont soignés aux frais de l'Etat dans les
+1 En cas d'accident professionnel, les aspirants sont soignés aux frais de l'Etat dans les mêmes limites
 
-mêmes limites que les fonctionnaires de police.
+que les fonctionnaires de police.
 2…
 
 Art. 19
@@ -427,18 +437,22 @@ dès le 3e mois, un mois à l'avance pour la fin du mois suivant.
 2 Ces délais peuvent être abrégés d'un commun accord.
 3 Demeure réservée la dénonciation avec effet immédiat pour justes motifs.
 
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-4 Modifié par le Règlement du 07.11.1984 entré en vigueur le 01.01.1985
-17 Modifié par le Règlement du 02.12.2015 entré en vigueur le 01.09.2016
-
-6
-
 Art. 21
 
 Autres devoirs et droits
 
 1 Les autres devoirs et droits des aspirants sont fixés par des ordres de service.
+
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+4
+Modifié par le règlement du 07.11.1984 entré en vigueur le 01.01.1985
+18 Modifié par le règlement du 11.09.2019 entré en vigueur le 01.10.2019
+17 Modifié par le règlement du 02.12.2015 entré en vigueur le 01.09.2016
+11
+16
+
+6
 
 Art. 22
 
@@ -467,15 +481,15 @@ pour permettre à la police de s'acquitter de sa mission, notamment :
 a.
 
 lorsqu'une personne, ayant commis ou étant fortement soupçonnée d'avoir commis une
-infraction grave ou ayant agi en étant armée, tente de se soustraire par la fuite à
-l'arrestation ou à une détention en cours d'exécution ;
+infraction grave ou ayant agi en étant armée, tente de se soustraire par la fuite à l'arrestation
+ou à une détention en cours d'exécution ;
 
 b.
 
 lorsque la police peut ou doit déduire de renseignements communiqués, ou de ses propres
 constatations, qu'une personne, faisant courir un danger grave et imminent pour la vie,
-l'intégrité corporelle ou la santé d'autrui, tente de se soustraire par la fuite à une
-arrestation ou à une détention en cours d'exécution ;
+l'intégrité corporelle ou la santé d'autrui, tente de se soustraire par la fuite à une arrestation ou
+à une détention en cours d'exécution ;
 
 c.
 
@@ -483,8 +497,8 @@ pour libérer un otage ;
 
 d.
 
-pour empêcher une atteinte grave et imminente à des installations servant à la collectivité
-et dont la destruction lui causerait un important préjudice.
+pour empêcher une atteinte grave et imminente à des installations servant à la collectivité et
+dont la destruction lui causerait un important préjudice.
 
 2 Les aspirants de police ayant satisfait à l'instruction et aux examens de contrôle peuvent, durant leurs
 
@@ -508,8 +522,11 @@ permettent.
 
 être perçue.
 
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-15 Modifié par le Règlement du 04.06.2014 entré en vigueur le 01.07.2014
+11
+15
+
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+Modifié par le règlement du 04.06.2014 entré en vigueur le 01.07.2014
 
 7
 
@@ -647,9 +664,13 @@ Evaluations 11
 2 La procédure de l'entretien d'appréciation est réglée par l'article 36 de la loi sur le personnel de l'Etat
 
 de Vaud [E] ainsi que par les dispositions réglementaires prévues.
-6 Modifié par le Règlement du 16.06.1989 entré en vigueur le 01.06.1989
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
+
+Modifié par le règlement du 16.06.1989 entré en vigueur le 01.06.1989
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+16 Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+6
+
+11
 
 9
 
@@ -701,9 +722,11 @@ Téléphone 5, 10
 1 Les fonctionnaires de police sont tenus d'être abonnés au téléphone.
 2…
 
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-5 Modifié par le Règlement du 28.10.1987 entré en vigueur le 01.01.1988
-10 Modifié par le Règlement du 04.02.1998 entré en vigueur le 01.01.1998
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+Modifié par le règlement du 28.10.1987 entré en vigueur le 01.01.1988
+10 Modifié par le règlement du 04.02.1998 entré en vigueur le 01.01.1998
+11
+5
 
 10
 
@@ -714,15 +737,15 @@ Art. 40
 Indemnité globale pour inconvénients de service,
 promotions, heures supplémentaires, assurances, décès,
 retraite
-Indemnité globale pour inconvénients de service 10, 11, 16
+Indemnité globale pour inconvénients de service 10, 11, 16, 18
 
-1 Une indemnité globale pour inconvénients de service est versée, mensuellement et treize fois l'an, au
+1 Une indemnité globale pour inconvénients de service est versée mensuellement au fonctionnaire de
 
-fonctionnaire de police.
+police.
 
-1bis La treizième indemnité est versée prorata temporis, en décembre ou à la fin des rapports de service
+1bis L'indemnité versée mensuellement douze fois l'an comprend une amélioration analogue à une
 
-si ceux-ci interviennent en cours d'année.
+treizième indemnité.
 
 2 Le Conseil d'Etat fixe le montant initial des indemnités qui sont indexées conformément à l'article 25
 
@@ -740,8 +763,16 @@ fonctionnaire de police prévue à l'article 17 de la loi [A] .
 7…
 
 [A] Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
-
 [E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+
+Modifié par le règlement du 04.02.1998 entré en vigueur le 01.01.1998
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+16 Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+18 Modifié par le règlement du 11.09.2019 entré en vigueur le 01.10.2019
+10
+11
+
+11
 
 Art. 40a
 
@@ -752,6 +783,9 @@ Fixation de l'échelon d'entrée dans la fonction 16
 d'entrée dans la fonction, selon le barème suivant :
 
 Age de sortie de l'école de police Echelon à l'engagement dans la fonction 10207 ou 10308
+
+Art. 41
+
 Jusqu'à 22 ans
 
 0
@@ -771,14 +805,6 @@ Jusqu'à 22 ans
 29-30 ans
 
 4
-
-10 Modifié par le Règlement du 04.02.1998 entré en vigueur le 01.01.1998
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
-
-11
-
-Art. 41
 
 Promotions 3, 11
 
@@ -822,13 +848,21 @@ b.
 sur la durée résultant du calcul opéré selon la lettre a, les coefficients suivants sont appliqués :
 -
 
-o,66 sur la période comprise entre l'âge de 21,5 ans et la fin de la formation dite "cursus
-des cadres" ;
+o,66 sur la période comprise entre l'âge de 21,5 ans et la fin de la formation dite "cursus des
+cadres" ;
+
+Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+Modifié par le règlement du 02.12.1983 entré en vigueur le 01.01.1984
+11 Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+16
+3
+
+12
 
 -
 
-1,00 sur la période comprise entre la date de la fin de la formation dite "cursus des cadres"
-et la date de la promotion.
+1,00 sur la période comprise entre la date de la fin de la formation dite "cursus des cadres" et la
+date de la promotion.
 
 2 Est considérée comme fin de la formation, le terme de la formation théorique et pratique commune
 
@@ -843,12 +877,6 @@ Promotion de la catégorie 2 à la catégorie 3 16
 a. l'expérience exploitable est déterminée par la différence entre l'âge du collaborateur
 et 21,5 ans ;
 b. sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 0,66 est appliqué.
-
-3 Modifié par le Règlement du 02.12.1983 entré en vigueur le 01.01.1984
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
-
-12
 
 Art. 42
 
@@ -868,6 +896,17 @@ Obligation de s'assurer 5, 10, 11
 fonctionnaires de la police cantonale et mettre les primes à leur charge.
 
 [F] Voir loi fédérale du 20.03.1981 sur l'assurance-accident (RS 832.20)
+
+Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+Modifié par le règlement du 02.12.1983 entré en vigueur le 01.01.1984
+11 Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+5
+Modifié par le règlement du 28.10.1987 entré en vigueur le 01.01.1988
+10 Modifié par le règlement du 04.02.1998 entré en vigueur le 01.01.1998
+16
+3
+
+13
 
 Art. 44
 
@@ -917,13 +956,6 @@ Consultation des associations du personnel
 
 personnel sont consultées si les primes sont supportées en tout ou en partie par les assurés.
 
-3 Modifié par le Règlement du 02.12.1983 entré en vigueur le 01.01.1984
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-5 Modifié par le Règlement du 28.10.1987 entré en vigueur le 01.01.1988
-10 Modifié par le Règlement du 04.02.1998 entré en vigueur le 01.01.1998
-
-13
-
 Art. 52a
 
 … 4, 12
@@ -944,14 +976,26 @@ Hiérarchie 1, 11, 16
 
 a.
 
-b.
-
-c.
-
 officiers :
 1.
 
 commandant du corps
+
+Modifié par le règlement du 28.10.1987 entré en vigueur le 01.01.1988
+Modifié par le règlement du 07.11.1984 entré en vigueur le 01.01.1985
+12 Modifié par le règlement du 13.12.2006 entré en vigueur le 01.01.2007
+11 Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+1
+Modifié par le règlement du 01.02.1978 entré en vigueur le 01.02.1978
+16 Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+5
+4
+
+14
+
+b.
+
+c.
 
 2.
 
@@ -999,23 +1043,10 @@ gendarme
 
 Art. 63
 
-Officiers pris hors du corps 11
+... 11, 18
 
-1 Le commandant de la gendarmerie et un autre officier au plus peuvent être choisis en dehors du
-
-corps. Ils doivent être officiers dans l'armée.
-
-4 Modifié par le Règlement du 07.11.1984 entré en vigueur le 01.01.1985
-12 Modifié par le Règlement du 13.12.2006 entré en vigueur le 01.01.2007
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-1 Modifié par le Règlement du 01.02.1978 entré en vigueur le 01.02.1978
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
-
-14
-
-2 En cas de nécessité, le chef du département peut décider d'engager un deuxième officier choisi en
-
-dehors du corps.
+1 ...
+2 ...
 
 Art. 64
 
@@ -1040,6 +1071,15 @@ Mutation consécutive à une faute 11
 
 peuvent être laissés à sa charge en tout ou en partie. Il peut de même être privé de tout ou partie de
 l'indemnité de déménagement.
+
+11
+18
+
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+Modifié par le règlement du 11.09.2019 entré en vigueur le 01.10.2019
+
+15
+
 2 La décision est prise par le commandant de la gendarmerie. Le collaborateur peut déposer une
 
 demande de réexamen suite à cette décision écrite et motivée auprès de l'autorité qui a pris la décision,
@@ -1049,6 +1089,7 @@ est susceptible d'une contestation auprès du Tribunal de prud'hommes de l'admin
 Art. 66
 
 Postes
+
 a) création et suppression
 
 1 La création et la suppression des postes sont décidées par le chef du département sur proposition du
@@ -1070,11 +1111,6 @@ Habillement et équipement 7, 11
 1…
 2 Le chef du département fixe, dans un ordre de service, le détail des tenues de la gendarmerie.
 3 Il est compétent pour procéder aux adjudications nécessaires à l'acquisition de ces équipements.
-
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-7 Modifié par le Règlement du 22.06.1990 entré en vigueur le 22.06.1990
-
-15
 
 Art. 69
 
@@ -1104,6 +1140,14 @@ cantonale et les chefs de corps.
 
 moins et seulement lorsqu'il remplit les conditions d'admission à la police de sûreté.
 
+7
+11
+
+Modifié par le règlement du 22.06.1990 entré en vigueur le 22.06.1990
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+
+16
+
 Art. 72
 
 Congé absolu 11
@@ -1126,6 +1170,10 @@ Hiérarchie 1, 2, 11, 16
 
 a.
 
+b.
+
+c.
+
 officiers :
 1.
 
@@ -1142,18 +1190,6 @@ chef de l'identité judiciaire et des laboratoires avec le grade de commissaire 
 4.
 
 commissaire principal
-
-7 Modifié par le Règlement du 22.06.1990 entré en vigueur le 22.06.1990
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-1 Modifié par le Règlement du 01.02.1978 entré en vigueur le 01.02.1978
-2 Modifié par le Règlement du 17.06.1983 entré en vigueur le 17.06.1983
-16 Modifié par le Règlement du 21.01.2015 entré en vigueur le 01.01.2015
-
-16
-
-b.
-
-c.
 
 5.
 
@@ -1187,12 +1223,22 @@ inspecteur C
 
 Art. 74
 
-Officiers et inspecteurs du corps 11
+... 11, 18
 
-1 Le chef de la police de sûreté et un autre officier au plus peuvent être choisis en dehors du corps.
-2 En cas de nécessité, le chef du département peut décider d'engager et de désigner un deuxième
+1 ...
 
-officier choisi hors du corps.
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
+Modifié par le règlement du 01.02.1978 entré en vigueur le 01.02.1978
+2
+Modifié par le règlement du 17.06.1983 entré en vigueur le 17.06.1983
+16 Modifié par le règlement du 21.01.2015 entré en vigueur le 01.01.2015
+18 Modifié par le règlement du 11.09.2019 entré en vigueur le 01.10.2019
+11
+1
+
+17
+
+2 ...
 3…
 
 Art. 75
@@ -1228,10 +1274,6 @@ Identité judiciaire et laboratoires
 
 territoire cantonal pour toutes les infractions, sauf les accidents de circulation.
 
-11 Modifié par le Règlement du 16.12.2002 entré en vigueur le 01.01.2003
-
-17
-
 Titre X
 Art. 79
 
@@ -1242,8 +1284,8 @@ Clause abrogatoire
 
 1.
 
-le règlement d'application de la loi du 26 mai 1943 sur l'organisation de la police cantonale, du
-13 décembre 1943, modifié le 27 août 1968;
+le règlement d'application de la loi du 26 mai 1943 sur l'organisation de la police cantonale, du 13
+décembre 1943, modifié le 27 août 1968;
 
 2.
 
@@ -1261,5 +1303,9 @@ présent règlement, qui entrera en vigueur le 1er juillet 1976.
 2 A la même date que le présent règlement entrera en vigueur la loi du 17 novembre 1975 sur la police
 
 cantonale.
+
+11
+
+Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
 
 18
