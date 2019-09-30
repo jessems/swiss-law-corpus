@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "1.1101"
 title: "VERFASSUNG des Kantons Uri"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/88538/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/193482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17919"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 1.1101
 VERFASSUNG
 des Kantons Uri
-(vom 28. Oktober 19841; Stand am 1. Juni 2017)
+(vom 28. Oktober 19841; Stand am 1. Oktober 2019)
 
 Im Namen Gottes!
 Das Volk von Uri, das sich in seiner grossen Mehrheit zum christlichen
@@ -1157,11 +1157,11 @@ Artikel 88
 
 Wahl
 
-1 Jede Einwohnergemeinde wählt soviele Landräte, als ihr zustehen. Für
+1 Jede Einwohnergemeinde wählt so viele Landräte, als ihr zustehen. Für
 
-Gemeinden, denen drei oder mehr Landräte zustehen, gilt das System der
+Gemeinden, denen fünf oder mehr Landräte zustehen, gilt das System der
 Verhältniswahl, für die übrigen das System der Mehrheitswahl. Das Nähere
-regelt das Gesetz.32
+regelt das Gesetz32
 2 Die 64 Sitze verteilen sich auf die Einwohnergemeinden nach ihrer
 
 schweizerischen Wohnbevölkerung gemäss jeweils neuester eidgenössischer Volkszählung. Es gelten folgende Regeln:
@@ -1181,8 +1181,8 @@ Landrat nach dem System der Mehrheitswahl gewählt.
 c) Die übrigbleibenden Sitze fallen der Reihe nach an die Gemeinden mit
 den grössten Restzahlen.
 
-Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den 24. September
-1989 (AB vom 21. April 1989).
+Fassung gemäss VA vom 19. Mai 2019, in Kraft gesetzt auf den 1. Oktober 2019 (AB
+vom 22. Februar 2019); von der Bundesversammlung gewährleistet am 13. Mai 2020.
 33
 Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den 24. September
 1989 (AB vom 21. April 1989).
