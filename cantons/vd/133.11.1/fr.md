@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.11.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1975 sur la police cantonale"
 lang: "fr"
-version: "2016-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a19659fb-1195-4f62-9f91-4ff45af570b6/html"
+version: "2019-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/650cc7d1-996c-4c08-baa2-c04c08250f93/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18970"
 format: "portal-html"
 ---
@@ -21,20 +21,20 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu l'article 43 de la loi du 17 novembre 1975 sur la police cantonale[^1]
 
-vu le préavis du Département de la justice, de la police et des affaires militaires
+vu le préavis du Département de la justice, de la police et des affaires militaires[^2]
 
 arrête
 
 # Titre I Définitions
 
-###### Art. 1 Fonctionnaires de police assermentés[^2]
+###### Art. 1 Fonctionnaires de police assermentés[^3]
 
 <sup>1</sup> Ont la qualité de fonctionnaire de police assermenté au sens de la loi du 17 novembre 1975 sur la police cantonale (ci-après la loi)[^1] :
 
 - 1. les officiers de police ;
 - 2. les fonctionnaires qui ont été engagés et désignés en qualité de fonctionnaire de police.
 
-###### Art. 2 Officiers de police[^3]
+###### Art. 2 Officiers de police[^4]
 
 <sup>1</sup> Sont officiers de police :
 
@@ -45,11 +45,11 @@ arrête
 - c. Police de sûreté :
   - le chef, le remplaçant du chef, le chef de l'identité judiciaire et des laboratoires et les policiers avec grade de commissaire principal, commissaire et commissaire adjoint.
 
-###### Art. 3 Compétences spéciales de police judiciaire (art. 7a LPJu)[^4]
+###### Art. 3 Compétences spéciales de police judiciaire (art. 7a LPJu)[^5]
 
-<sup>1</sup> Les agents ou officiers de police énumérés ci-dessous peuvent ordonner les mesures de contrainte suivantes (art. 7a, al. 1 LPJu[^5] ) :
+<sup>1</sup> Les agents ou officiers de police énumérés ci-dessous peuvent ordonner les mesures de contrainte suivantes (art. 7a, al. 1 LPJu[^6] ) :
 
-- a. en cas d'urgence, ordonner des recherches à l'encontre de personnes dont le lieu de séjour est inconnu et dont la présence est nécessaire au déroulement de la procédure (avis de recherche, art. 210, al. 1 CPP ) :
+- a. en cas d'urgence, ordonner des recherches à l'encontre de personnes dont le lieu de séjour est inconnu et dont la présence est nécessaire au déroulement de la procédure (avis de recherche, art. 210, al. 1 CPP[^7] ) :
   - 1. le commandant de la police cantonale et son remplaçant ;
   - 2. le commandant de la gendarmerie et son remplaçant ;
   - 3. le chef de la police de sûreté et son remplaçant ;
@@ -88,9 +88,9 @@ arrête
 
 <sup>1</sup> Les réquisitions en provenance des autorités judiciaires et administratives qui paraissent sortir du cadre des devoirs ou des activités usuelles de la police sont soumises au commandant de la police cantonale, qui décide de la suite à leur donner.
 
-###### Art. 8 …[^6]
+###### Art. 8 …[^8]
 
-###### Art. 9 Fonctionnaires détachés dans les services généraux[^7]
+###### Art. 9 Fonctionnaires détachés dans les services généraux[^9]
 
 <sup>1</sup> Les fonctionnaires de police de la gendarmerie et de la police de sûreté détachés dans les services généraux sont désignés par le commandant de la police cantonale, après consultation de leur chef de corps.
 
@@ -120,7 +120,7 @@ arrête
 
 <sup>2</sup> Les crédits nécessaires sont inscrits au budget, où ils font l'objet d'un chapitre distinct.
 
-###### Art. 12 Conditions d'admission[^8]
+###### Art. 12 Conditions d'admission[^10]
 
 <sup>1</sup> Pour être admis à l'école d'aspirants, il faut remplir les conditions suivantes :
 
@@ -128,16 +128,16 @@ arrête
   - 1. avoir l'exercice des droits civils ;
   - 2. jouir d'une bonne réputation et ne pas avoir encouru de condamnation pour des actes contraires à la probité ou à l'honneur ;
   - 3. être âgé en principe de 20 ans au moins et de 32 ans au plus ;
-  - 4. être au bénéfice d'une bonne instruction et, si possible, d'un certificat de capacité ou d'une formation équivalente ;
+  - 4. être au bénéfice d'une bonne instruction et d'un certificat de capacité ou d'une formation équivalente.
   - 5. posséder les qualités de caractère et les aptitudes intellectuelles et physiques nécessaires ;
-  - 6. avoir en principe une taille d'au moins 172 cm pour les hommes et 160 cm pour les femmes.
+  - 6. avoir en principe une taille d'au moins 160 cm.
 - b. Police de sûreté
   - 1. avoir l'exercice des droits civils ;
   - 2. jouir d'une bonne réputation et ne pas avoir encouru de condamnation pour des actes contraires à la probité ou à l'honneur ;
   - 3. être âgé en principe de 20 ans au moins et de 32 ans au plus ;
   - 4. être au bénéfice d'une bonne instruction ainsi que d'un certificat de capacité ou d'une formation équivalente et avoir des connaissances suffisantes d'une deuxième langue officielle ou d'une langue étrangère utile à l'exercice de la fonction ;
   - 5. posséder les qualités de caractère et les aptitudes intellectuelles et physiques nécessaires ;
-  - 6. avoir en principe une taille d'au moins 172 cm pour les hommes et 160 cm pour les femmes.
+  - 6. avoir en principe une taille d'au moins 160 cm.
 - c. ...
 
 ###### Art. 13 Examens
@@ -150,13 +150,13 @@ arrête
 
 <sup>1</sup> Les candidats qui remplissent les conditions fixées à l'article 12 et qui ont subi avec succès les examens prévus à l'article 13 sont admis comme aspirants par décision du chef du département, sur proposition du chef de corps et préavis du commandant de la police cantonale.
 
-###### Art. 15 Ecole de police[^9]
+###### Art. 15 Ecole de police[^11]
 
 <sup>1</sup> La formation des aspirants est confiée à une Académie de police reconnue par l'Office fédéral de la formation professionnelle.
 
 <sup>2</sup> Les programmes de formation doivent répondre au minimum aux exigences du brevet fédéral de policier.
 
-###### Art. 16 Durée[^10]
+###### Art. 16 Durée[^12]
 
 <sup>1</sup> La durée de l'école, comprenant une formation théorique et pratique, est d'un an au moins.
 
@@ -164,17 +164,17 @@ arrête
 
 <sup>3</sup> …
 
-###### Art. 17 Rémunération des aspirants[^11]
+###### Art. 17 Rémunération des aspirants[^13]
 
 <sup>1</sup> La rémunération des aspirants est arrêtée par le Service du personnel de l'Etat de Vaud.
 
-###### Art. 18 Accidents et maladies[^12]
+###### Art. 18 Accidents et maladies[^14]
 
-<sup>1</sup> En cas d'accident professionnel ou de maladie, les aspirants sont soignés aux frais de l'Etat dans les mêmes limites que les fonctionnaires de police.
+<sup>1</sup> En cas d'accident professionnel, les aspirants sont soignés aux frais de l'Etat dans les mêmes limites que les fonctionnaires de police.
 
 <sup>2</sup> …
 
-###### Art. 19 Affiliation à la Caisse de pensions[^13]
+###### Art. 19 Affiliation à la Caisse de pensions[^15]
 
 <sup>1</sup> Les aspirants sont assurés auprès de la Caisse de pensions de l'Etat de Vaud dès qu'ils en remplissent les conditions d'affiliation.
 
@@ -195,11 +195,11 @@ arrête
 
 <sup>1</sup> Les autres devoirs et droits des aspirants sont fixés par des ordres de service.
 
-###### Art. 22 …[^14]
+###### Art. 22 …[^16]
 
 # Titre IV Usage des armes
 
-###### Art. 23 Cas de recours aux armes[^15]
+###### Art. 23 Cas de recours aux armes[^17]
 
 <sup>1</sup> Un recours aux armes proportionné aux circonstances est autorisé comme ultime moyen de contrainte :
 
@@ -213,7 +213,7 @@ arrête
 
 <sup>2</sup> Les aspirants de police ayant satisfait à l'instruction et aux examens de contrôle peuvent, durant leurs stages, faire usage de l'arme dans les conditions mentionnées aux chiffres 1 et 2 ci-dessus.
 
-###### Art. 23a Arme personnelle ou collective[^16]
+###### Art. 23a Arme personnelle ou collective[^18]
 
 <sup>1</sup> L'arme est personnelle ou collective.
 
@@ -261,11 +261,11 @@ arrête
 
 <sup>1</sup> Tout gradé est tenu de signaler à son supérieur, dès qu'il en a connaissance, les fautes de discipline et les violations des devoirs de service commises par ses subordonnés.
 
-###### Art. 32 Domicile[^17]
+###### Art. 32 Domicile[^19]
 
 <sup>1</sup> Les fonctionnaires de police doivent être domiciliés dans un périmètre compatible avec l'accomplissement de leurs tâches. Ce rayon d'habitation est fixé d'entente entre le commandant de la police cantonale et les associations du personnel.
 
-###### Art. 33 Habillement, équipement et armement individuels[^18]
+###### Art. 33 Habillement, équipement et armement individuels[^20]
 
 <sup>1</sup> L'habillement, l'équipement et l'armement individuels sont fournis par l'Etat et remis à titre de prêt.
 
@@ -293,15 +293,15 @@ arrête
 
 <sup>3</sup> L'article 34 alinéas 4 et 5 est applicable.
 
-###### Art. 36 Evaluations[^19]
+###### Art. 36 Evaluations[^21]
 
 <sup>1</sup> Les fonctionnaires de police sont soumis à des évaluations personnelles périodiques.
 
-<sup>2</sup> La procédure de l'entretien d'appréciation est réglée par l'article 36 de la loi sur le personnel de l'Etat de Vaud[^20] ainsi que par les dispositions réglementaires prévues.
+<sup>2</sup> La procédure de l'entretien d'appréciation est réglée par l'article 36 de la loi sur le personnel de l'Etat de Vaud[^22] ainsi que par les dispositions réglementaires prévues.
 
 <sup>3</sup> …
 
-###### Art. 37 Dons et autres contributions[^21]
+###### Art. 37 Dons et autres contributions[^23]
 
 <sup>1</sup> L'état-major de la police cantonale, la gendarmerie et la police de sûreté disposent chacun d'une caisse dans laquelle sont versés les dons et autres contributions destinés à la police cantonale ou à l'un des corps.
 
@@ -315,11 +315,11 @@ arrête
 
 <sup>2</sup> Cette disposition n'est pas applicable lorsque le fonctionnaire a causé le dommage intentionnellement ou par une faute grave.
 
-###### Art. 39 Suspension des vacances et congés[^22]
+###### Art. 39 Suspension des vacances et congés[^24]
 
 <sup>1</sup> En cas de nécessité, le commandant de la police cantonale peut suspendre momentanément les vacances et les congés.
 
-###### Art. 39a Téléphone[^23]
+###### Art. 39a Téléphone[^25]
 
 <sup>1</sup> Les fonctionnaires de police sont tenus d'être abonnés au téléphone.
 
@@ -327,13 +327,13 @@ arrête
 
 # Titre VI Indemnité globale pour inconvénients de service, promotions, heures supplémentaires, assurances, décès, retraite
 
-###### Art. 40 Indemnité globale pour inconvénients de service[^24]
+###### Art. 40 Indemnité globale pour inconvénients de service[^26]
 
-<sup>1</sup> Une indemnité globale pour inconvénients de service est versée, mensuellement et treize fois l'an, au fonctionnaire de police.
+<sup>1</sup> Une indemnité globale pour inconvénients de service est versée mensuellement au fonctionnaire de police.
 
-<sup>1bis</sup> La treizième indemnité est versée prorata temporis, en décembre ou à la fin des rapports de service si ceux-ci interviennent en cours d'année.
+<sup>1bis</sup> L'indemnité versée mensuellement douze fois l'an comprend une amélioration analogue à une treizième indemnité.
 
-<sup>2</sup> Le Conseil d'Etat fixe le montant initial des indemnités qui sont indexées conformément à l'article 25 de la loi sur le personnel de l'Etat de Vaud[^20] .
+<sup>2</sup> Le Conseil d'Etat fixe le montant initial des indemnités qui sont indexées conformément à l'article 25 de la loi sur le personnel de l'Etat de Vaud[^22] .
 
 <sup>3</sup> Cette indemnité annule et remplace celles précédemment versées au titre d'indemnités pour inconvénients de service, de stationnement, d'habillement et de téléphone.
 
@@ -345,7 +345,7 @@ arrête
 
 <sup>7</sup> …
 
-###### Art. 40a Fixation de l'échelon d'entrée dans la fonction[^25]
+###### Art. 40a Fixation de l'échelon d'entrée dans la fonction[^27]
 
 <sup>1</sup> L'âge révolu du policier à sa sortie de l'école de police est déterminant pour la fixation de l'échelon d'entrée dans la fonction, selon le barème suivant :
 
@@ -357,7 +357,7 @@ arrête
 | 27-28 ans | 3 |
 | 29-30 ans | 4 |
 
-###### Art. 41 Promotions[^26]
+###### Art. 41 Promotions[^28]
 
 <sup>1</sup> Le nombre des titulaires de chaque grade est déterminé par les besoins de l'organisation. Les conditions d'accès aux promotions sont définies dans le système ad hoc.
 
@@ -369,11 +369,11 @@ arrête
 | Inspecteur A | Caporal | 10 ans de service |
 |  | Sergent | 15 ans de service |
 
-###### Art. 41a Promotion au sein de la catégorie 1[^27]
+###### Art. 41a Promotion au sein de la catégorie 1[^29]
 
 <sup>1</sup> Lors de promotion au sein de la catégorie 1, l'échelon acquis dans l'ancien niveau de fonction est applicable au nouveau niveau de fonction.
 
-###### Art. 41b Promotion de la catégorie 1 à la catégorie 2[^28]
+###### Art. 41b Promotion de la catégorie 1 à la catégorie 2[^30]
 
 <sup>1</sup> Lors de promotion de la catégorie 1 à la catégorie 2, l'échelon est fixé comme suit :
 
@@ -384,7 +384,7 @@ arrête
 
 <sup>2</sup> Est considérée comme fin de la formation, le terme de la formation théorique et pratique commune passée avec succès.
 
-###### Art. 41c Promotion de la catégorie 2 à la catégorie 3[^29]
+###### Art. 41c Promotion de la catégorie 2 à la catégorie 3[^31]
 
 <sup>1</sup> Lors de promotion de la catégorie 2 à la catégorie 3, l'échelon est fixé comme suit :
 
@@ -392,27 +392,27 @@ l'expérience exploitable est déterminée par la différence entre l'âge du co
 
 sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 0,66 est appliqué.
 
-###### Art. 42 Heures supplémentaires[^30]
+###### Art. 42 Heures supplémentaires[^32]
 
 <sup>1</sup> Les heures supplémentaires sont limitées. En cas de dépassements chroniques, des engagements sont effectués, notamment si une diminution des heures supplémentaires ne peut intervenir dans le délai d'une année.
 
-###### Art. 43 Obligation de s'assurer[^31]
+###### Art. 43 Obligation de s'assurer[^33]
 
-<sup>1</sup> L'Etat peut conclure des compléments à l'assurance-accidents fédérale[^32] obligatoire pour les fonctionnaires de la police cantonale et mettre les primes à leur charge.
+<sup>1</sup> L'Etat peut conclure des compléments à l'assurance-accidents fédérale[^34] obligatoire pour les fonctionnaires de la police cantonale et mettre les primes à leur charge.
 
-###### Art. 44 …[^33]
+###### Art. 44 …[^35]
 
-###### Art. 45 …[^34]
+###### Art. 45 …[^36]
 
-###### Art. 46 …[^35]
+###### Art. 46 …[^37]
 
-###### Art. 47 …[^36]
+###### Art. 47 …[^38]
 
-###### Art. 48 …[^37]
+###### Art. 48 …[^39]
 
-###### Art. 49 …[^38]
+###### Art. 49 …[^40]
 
-###### Art. 50 …[^39]
+###### Art. 50 …[^41]
 
 ###### Art. 51 Frais funéraires
 
@@ -424,13 +424,13 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 <sup>1</sup> Pour la conclusion d'assurances collectives contre les accidents ou la maladie, les associations du personnel sont consultées si les primes sont supportées en tout ou en partie par les assurés.
 
-###### Art. 52a …[^40]
+###### Art. 52a …[^42]
 
-# Titre VII …[^41]
+# Titre VII …[^43]
 
 # Titre VIII Gendarmerie
 
-###### Art. 62 Hiérarchie[^42]
+###### Art. 62 Hiérarchie[^44]
 
 <sup>1</sup> Dans la gendarmerie, les grades sont les suivants :
 
@@ -451,11 +451,11 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 <sup>2</sup> Le grade du commandant est fixé par le Conseil d'Etat.
 
-###### Art. 63 Officiers pris hors du corps[^43]
+###### Art. 63 ...[^45]
 
-<sup>1</sup> Le commandant de la gendarmerie et un autre officier au plus peuvent être choisis en dehors du corps. Ils doivent être officiers dans l'armée.
+<sup>1</sup> ...
 
-<sup>2</sup> En cas de nécessité, le chef du département peut décider d'engager un deuxième officier choisi en dehors du corps.
+<sup>2</sup> ...
 
 ###### Art. 64 Affectation et mutations
 
@@ -467,7 +467,7 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 <sup>4</sup> Sur leur demande, le commandant de la gendarmerie entend préalablement les intéressés.
 
-###### Art. 65 Mutation consécutive à une faute[^44]
+###### Art. 65 Mutation consécutive à une faute[^46]
 
 <sup>1</sup> Lorsqu'un gendarme doit être muté en raison d'une faute de sa part, les frais de déménagement peuvent être laissés à sa charge en tout ou en partie. Il peut de même être privé de tout ou partie de l'indemnité de déménagement.
 
@@ -481,7 +481,7 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 <sup>1</sup> Le commandant de la gendarmerie et les officiers procèdent à des visites et inspections des postes. Les rapports d'inspection sont communiqués au commandant de la police cantonale.
 
-###### Art. 68 Habillement et équipement[^45]
+###### Art. 68 Habillement et équipement[^47]
 
 <sup>1</sup> …
 
@@ -489,9 +489,9 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 <sup>3</sup> Il est compétent pour procéder aux adjudications nécessaires à l'acquisition de ces équipements.
 
-###### Art. 69 …[^46]
+###### Art. 69 …[^48]
 
-###### Art. 70 Gendarmes affectés à des tâches spéciales[^47]
+###### Art. 70 Gendarmes affectés à des tâches spéciales[^49]
 
 <sup>1</sup> …
 
@@ -507,15 +507,15 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 <sup>4</sup> Un gendarme ne peut être transféré définitivement à la police de sûreté qu'après un stage d'un an au moins et seulement lorsqu'il remplit les conditions d'admission à la police de sûreté.
 
-###### Art. 72 Congé absolu[^48]
+###### Art. 72 Congé absolu[^50]
 
 <sup>1</sup> Le chef du département délivre un certificat de congé absolu au gendarme qui quitte le corps en ayant droit à une pension de retraite ou d'invalidité.
 
-<sup>2</sup> L'article 47 de la loi sur le personnel de l'Etat de Vaud[^20] est applicable dans les autres cas.
+<sup>2</sup> L'article 47 de la loi sur le personnel de l'Etat de Vaud[^22] est applicable dans les autres cas.
 
 # Titre IX Police de sûreté
 
-###### Art. 73 Hiérarchie[^49]
+###### Art. 73 Hiérarchie[^51]
 
 <sup>1</sup> Dans la police de sûreté, les grades sont les suivants :
 
@@ -534,11 +534,11 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
   - 2. inspecteur B
   - 3. inspecteur C
 
-###### Art. 74 Officiers et inspecteurs du corps[^50]
+###### Art. 74 ...[^52]
 
-<sup>1</sup> Le chef de la police de sûreté et un autre officier au plus peuvent être choisis en dehors du corps.
+<sup>1</sup> ...
 
-<sup>2</sup> En cas de nécessité, le chef du département peut décider d'engager et de désigner un deuxième officier choisi hors du corps.
+<sup>2</sup> ...
 
 <sup>3</sup> …
 
@@ -550,13 +550,13 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 <sup>3</sup> Sur leur demande, il entend préalablement les intéressés.
 
-###### Art. 76 …[^51]
+###### Art. 76 …[^53]
 
 ###### Art. 77 Tenue
 
 <sup>1</sup> Le personnel de la police de sûreté doit prendre son service en tenue correcte. Un ordre de service soumis à l'approbation du chef du département fixe les détails de cette tenue et précise si et dans quelles circonstances une autre tenue adaptée aux exigences du service doit être portée.
 
-###### Art. 78 Identité judiciaire et laboratoires[^52]
+###### Art. 78 Identité judiciaire et laboratoires[^54]
 
 <sup>1</sup> L'identité judiciaire et les laboratoires sont rattachés à la police de sûreté.
 
@@ -573,61 +573,61 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 ###### Art. 80 Exécution et mise en vigueur
 
-<sup>1</sup> Le Département de la justice, de la police et des affaires militaires est chargé de l'exécution du présent règlement, qui entrera en vigueur le 1er juillet 1976.
+<sup>1</sup> Le Département de la justice, de la police et des affaires militaires[^2] est chargé de l'exécution du présent règlement, qui entrera en vigueur le 1er juillet 1976.
 
 <sup>2</sup> A la même date que le présent règlement entrera en vigueur la loi du 17 novembre 1975 sur la police cantonale.
 
 [^1]: Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
-[^2]: Historique: Modif. 11 du 16.12.2002 (Modification Art. 1; entrée en vigueur au 01.01.2003)
-[^3]: Historique: Modif. 1 du 01.02.1978 (Modification Al. 1 c; entrée en vigueur au 01.02.1978) / Modif. 16 du 21.01.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015)
-[^4]: Historique: Modif. 8 du 23.10.1991 (Modification Art. 3; entrée en vigueur au 23.10.1991) / Modif. 13 du 09.03.2011 (Modification Art. 3; entrée en vigueur au 01.01.2011) / Modif. 16 du 21.01.2015 (Modification Al. 1 a ch.1, ch.3; entrée en vigueur au 01.01.2015)
-[^5]: Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
-[^6]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 8; entrée en vigueur au 01.01.2003)
-[^7]: Historique: Modif. 16 du 21.01.2015 (Abrogation Al. 4; entrée en vigueur au 01.01.2015)
-[^8]: Historique: Modif. 9 du 19.03.1997 (Modification Al. 1 a ch.7; entrée en vigueur au 19.03.1997; Abrogation Al. 1 a ch.4, b ch.4; entrée en vigueur au 19.03.1997) / Modif. 14 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 16 du 21.01.2015 (Modification Al. 1 a ch.3, 1 b ch.3; entrée en vigueur au 01.01.2015; Abrogation Al. 1 c; entrée en vigueur au 01.01.2015) / Modif. 18 du 11.09.2019 (Modification Al. 1, a, 4,6; entrée en vigueur au 01.10.2019; Modification Al. 1, b, 6; entrée en vigueur au 01.10.2019) / Modif. 19 du 06.05.2026 (Abrogation Al. 1, a, 3,6; entrée en vigueur au 01.06.2026; Abrogation Al. 1, b, 3,6; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
-[^9]: Historique: Modif. 16 du 21.01.2015 (Modification Art. 15; entrée en vigueur au 01.01.2015)
-[^10]: Historique: Modif. 11 du 16.12.2002 (Abrogation Al. 3; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
-[^11]: Historique: Modif. 16 du 21.01.2015 (Modification Art. 17; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 1; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
-[^12]: Historique: Modif. 4 du 07.11.1984 (Abrogation Al. 2; entrée en vigueur au 01.01.1985) / Modif. 18 du 11.09.2019 (Modification Al. 1; entrée en vigueur au 01.10.2019)
-[^13]: Historique: Modif. 4 du 07.11.1984 (Introduction Al. 2; entrée en vigueur au 01.01.1985) / Modif. 11 du 16.12.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003; Abrogation Al. 2; entrée en vigueur au 01.01.2003) / Modif. 17 du 02.12.2015 (Modification Al. 1; entrée en vigueur au 01.09.2016)
-[^14]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 22; entrée en vigueur au 01.01.2003)
-[^15]: Historique: Modif. 15 du 04.06.2014 (Introduction Al. 1 ch.3, 2; entrée en vigueur au 01.07.2014)
-[^16]: Historique: Modif. 15 du 04.06.2014 (Introduction Art. 23a; entrée en vigueur au 01.07.2014)
-[^17]: Historique: Modif. 6 du 16.06.1989 (Modification Art. 32; entrée en vigueur au 01.06.1989) / Modif. 11 du 16.12.2002 (Modification Art. 32; entrée en vigueur au 01.01.2003)
-[^18]: Historique: Modif. 16 du 21.01.2015 (Modification Al. 2; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 1-2; entrée en vigueur au 01.06.2026; Abrogation Al. 3; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
-[^19]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 1,2; entrée en vigueur au 01.01.2003; Abrogation Al. 3; entrée en vigueur au 01.01.2003)
-[^20]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^21]: Historique: Modif. 11 du 16.12.2002 (Modification Art. 37; entrée en vigueur au 01.01.2003)
-[^22]: Historique: Modif. 11 du 16.12.2002 (Modification Art. 39; entrée en vigueur au 01.01.2003)
-[^23]: Historique: Modif. 5 du 28.10.1987 (Introduction Art. 39a; entrée en vigueur au 01.01.1988) / Modif. 10 du 04.02.1998 (Abrogation Al. 2; entrée en vigueur au 01.01.1998) / Modif. 19 du 06.05.2026 (Abrogation Al. 1; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
-[^24]: Historique: Modif. 10 du 04.02.1998 (Modification Al. 1-4; entrée en vigueur au 01.01.1998; Abrogation Al. 5-7; entrée en vigueur au 01.01.1998) / Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015; Introduction Al. 1bis; entrée en vigueur au 01.01.2015) / Modif. 18 du 11.09.2019 (Modification Al. 1,1bis; entrée en vigueur au 01.10.2019)
-[^25]: Historique: Modif. 16 du 21.01.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015)
-[^26]: Historique: Modif. 3 du 02.12.1983 (Abrogation Art. 41; entrée en vigueur au 01.01.1984) / Modif. 11 du 16.12.2002 (Modification Art. 41; entrée en vigueur au 01.01.2003) / Modif. 19 du 06.05.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
-[^27]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41a; entrée en vigueur au 01.01.2015)
-[^28]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41b; entrée en vigueur au 01.01.2015)
-[^29]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41c; entrée en vigueur au 01.01.2015)
-[^30]: Historique: Modif. 3 du 02.12.1983 (Modification Art. 42; entrée en vigueur au 01.01.1984) / Modif. 11 du 16.12.2002 (Modification Art. 42; entrée en vigueur au 01.01.2003)
-[^31]: Historique: Modif. 5 du 28.10.1987 (Modification Art. 43; entrée en vigueur au 01.01.1988) / Modif. 10 du 04.02.1998 (Abrogation Art. 43; entrée en vigueur au 01.01.1998) / Modif. 11 du 16.12.2002 (Modification Art. 43; entrée en vigueur au 01.01.2003)
-[^32]: Voir loi fédérale du 20.03.1981 sur l'assurance-accident (RS 832.20)
-[^33]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 44; entrée en vigueur au 01.01.1988)
-[^34]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 45; entrée en vigueur au 01.01.1988)
-[^35]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 46; entrée en vigueur au 01.01.1988)
-[^36]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 47; entrée en vigueur au 01.01.1988)
-[^37]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 48; entrée en vigueur au 01.01.1988)
-[^38]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 49; entrée en vigueur au 01.01.1988)
-[^39]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 50; entrée en vigueur au 01.01.1988)
-[^40]: Historique: Modif. 4 du 07.11.1984 (Introduction Art. 52a; entrée en vigueur au 01.01.1985) / Modif. 12 du 13.12.2006 (Abrogation Art. 52a; entrée en vigueur au 01.01.2007)
-[^41]: Historique: Modif. 11 du 16.12.2002 (Abrogation ; entrée en vigueur au 01.01.2003)
-[^42]: Historique: Modif. 1 du 01.02.1978 (Modification Art. 62; entrée en vigueur au 01.02.1978) / Modif. 11 du 16.12.2002 (Modification Art. 62; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Art. 62; entrée en vigueur au 01.01.2015)
-[^43]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 18 du 11.09.2019 (Abrogation tArt; entrée en vigueur au 01.10.2019; Abrogation Al. 1-2; entrée en vigueur au 01.10.2019)
-[^44]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003)
-[^45]: Historique: Modif. 7 du 22.06.1990 (Modification Art. 68; entrée en vigueur au 22.06.1990) / Modif. 11 du 16.12.2002 (Abrogation Al. 1; entrée en vigueur au 01.01.2003; Modification Al. 2; entrée en vigueur au 01.01.2003)
-[^46]: Historique: Modif. 7 du 22.06.1990 (Abrogation Art. 69; entrée en vigueur au 22.06.1990)
-[^47]: Historique: Modif. 11 du 16.12.2002 (Abrogation Al. 1; entrée en vigueur au 01.01.2003)
-[^48]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003)
-[^49]: Historique: Modif. 1 du 01.02.1978 (Modification Art. 73; entrée en vigueur au 01.02.1978) / Modif. 2 du 17.06.1983 (Modification Al. 1 b-d; entrée en vigueur au 17.06.1983) / Modif. 11 du 16.12.2002 (Modification Art. 73; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Art. 73; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Abrogation Al. 1, a, 3; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
-[^50]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003; Abrogation Al. 3; entrée en vigueur au 01.01.2003) / Modif. 18 du 11.09.2019 (Abrogation tArt; entrée en vigueur au 01.10.2019; Abrogation Al. 1-2; entrée en vigueur au 01.10.2019)
-[^51]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 76; entrée en vigueur au 01.01.2003) / Modif. 19 du 06.05.2026 (Modification tArt; entrée en vigueur au 01.06.2026; Introduction Al. 1-2; entrée en vigueur au 01.06.2026)
-[^52]: Historique: Modif. 19 du 06.05.2026 (Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026; Abrogation tArt; entrée en vigueur au 01.06.2026; Abrogation Al. 1-2; entrée en vigueur au 01.06.2026)
-[^53]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^54]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 11 du 16.12.2002 (Modification Art. 1; entrée en vigueur au 01.01.2003)
+[^4]: Historique: Modif. 1 du 01.02.1978 (Modification Al. 1 c; entrée en vigueur au 01.02.1978) / Modif. 16 du 21.01.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015)
+[^5]: Historique: Modif. 8 du 23.10.1991 (Modification Art. 3; entrée en vigueur au 23.10.1991) / Modif. 13 du 09.03.2011 (Modification Art. 3; entrée en vigueur au 01.01.2011) / Modif. 16 du 21.01.2015 (Modification Al. 1 a ch.1, ch.3; entrée en vigueur au 01.01.2015)
+[^6]: Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
+[^7]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^8]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 8; entrée en vigueur au 01.01.2003)
+[^9]: Historique: Modif. 16 du 21.01.2015 (Abrogation Al. 4; entrée en vigueur au 01.01.2015)
+[^10]: Historique: Modif. 9 du 19.03.1997 (Modification Al. 1 a ch.7; entrée en vigueur au 19.03.1997; Abrogation Al. 1 a ch.4, b ch.4; entrée en vigueur au 19.03.1997) / Modif. 14 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 16 du 21.01.2015 (Modification Al. 1 a ch.3, 1 b ch.3; entrée en vigueur au 01.01.2015; Abrogation Al. 1 c; entrée en vigueur au 01.01.2015) / Modif. 18 du 11.09.2019 (Modification Al. 1, a, 4,6; entrée en vigueur au 01.10.2019; Modification Al. 1, b, 6; entrée en vigueur au 01.10.2019) / Modif. 19 du 06.05.2026 (Abrogation Al. 1, a, 3,6; entrée en vigueur au 01.06.2026; Abrogation Al. 1, b, 3,6; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^11]: Historique: Modif. 16 du 21.01.2015 (Modification Art. 15; entrée en vigueur au 01.01.2015)
+[^12]: Historique: Modif. 11 du 16.12.2002 (Abrogation Al. 3; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^13]: Historique: Modif. 16 du 21.01.2015 (Modification Art. 17; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 1; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^14]: Historique: Modif. 4 du 07.11.1984 (Abrogation Al. 2; entrée en vigueur au 01.01.1985) / Modif. 18 du 11.09.2019 (Modification Al. 1; entrée en vigueur au 01.10.2019)
+[^15]: Historique: Modif. 4 du 07.11.1984 (Introduction Al. 2; entrée en vigueur au 01.01.1985) / Modif. 11 du 16.12.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003; Abrogation Al. 2; entrée en vigueur au 01.01.2003) / Modif. 17 du 02.12.2015 (Modification Al. 1; entrée en vigueur au 01.09.2016)
+[^16]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 22; entrée en vigueur au 01.01.2003)
+[^17]: Historique: Modif. 15 du 04.06.2014 (Introduction Al. 1 ch.3, 2; entrée en vigueur au 01.07.2014)
+[^18]: Historique: Modif. 15 du 04.06.2014 (Introduction Art. 23a; entrée en vigueur au 01.07.2014)
+[^19]: Historique: Modif. 6 du 16.06.1989 (Modification Art. 32; entrée en vigueur au 01.06.1989) / Modif. 11 du 16.12.2002 (Modification Art. 32; entrée en vigueur au 01.01.2003)
+[^20]: Historique: Modif. 16 du 21.01.2015 (Modification Al. 2; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 1-2; entrée en vigueur au 01.06.2026; Abrogation Al. 3; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^21]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 1,2; entrée en vigueur au 01.01.2003; Abrogation Al. 3; entrée en vigueur au 01.01.2003)
+[^22]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^23]: Historique: Modif. 11 du 16.12.2002 (Modification Art. 37; entrée en vigueur au 01.01.2003)
+[^24]: Historique: Modif. 11 du 16.12.2002 (Modification Art. 39; entrée en vigueur au 01.01.2003)
+[^25]: Historique: Modif. 5 du 28.10.1987 (Introduction Art. 39a; entrée en vigueur au 01.01.1988) / Modif. 10 du 04.02.1998 (Abrogation Al. 2; entrée en vigueur au 01.01.1998) / Modif. 19 du 06.05.2026 (Abrogation Al. 1; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^26]: Historique: Modif. 10 du 04.02.1998 (Modification Al. 1-4; entrée en vigueur au 01.01.1998; Abrogation Al. 5-7; entrée en vigueur au 01.01.1998) / Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015; Introduction Al. 1bis; entrée en vigueur au 01.01.2015) / Modif. 18 du 11.09.2019 (Modification Al. 1,1bis; entrée en vigueur au 01.10.2019)
+[^27]: Historique: Modif. 16 du 21.01.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015)
+[^28]: Historique: Modif. 3 du 02.12.1983 (Abrogation Art. 41; entrée en vigueur au 01.01.1984) / Modif. 11 du 16.12.2002 (Modification Art. 41; entrée en vigueur au 01.01.2003) / Modif. 19 du 06.05.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^29]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41a; entrée en vigueur au 01.01.2015)
+[^30]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41b; entrée en vigueur au 01.01.2015)
+[^31]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41c; entrée en vigueur au 01.01.2015)
+[^32]: Historique: Modif. 3 du 02.12.1983 (Modification Art. 42; entrée en vigueur au 01.01.1984) / Modif. 11 du 16.12.2002 (Modification Art. 42; entrée en vigueur au 01.01.2003)
+[^33]: Historique: Modif. 5 du 28.10.1987 (Modification Art. 43; entrée en vigueur au 01.01.1988) / Modif. 10 du 04.02.1998 (Abrogation Art. 43; entrée en vigueur au 01.01.1998) / Modif. 11 du 16.12.2002 (Modification Art. 43; entrée en vigueur au 01.01.2003)
+[^34]: Voir loi fédérale du 20.03.1981 sur l'assurance-accident (RS 832.20)
+[^35]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 44; entrée en vigueur au 01.01.1988)
+[^36]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 45; entrée en vigueur au 01.01.1988)
+[^37]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 46; entrée en vigueur au 01.01.1988)
+[^38]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 47; entrée en vigueur au 01.01.1988)
+[^39]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 48; entrée en vigueur au 01.01.1988)
+[^40]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 49; entrée en vigueur au 01.01.1988)
+[^41]: Historique: Modif. 5 du 28.10.1987 (Abrogation Art. 50; entrée en vigueur au 01.01.1988)
+[^42]: Historique: Modif. 4 du 07.11.1984 (Introduction Art. 52a; entrée en vigueur au 01.01.1985) / Modif. 12 du 13.12.2006 (Abrogation Art. 52a; entrée en vigueur au 01.01.2007)
+[^43]: Historique: Modif. 11 du 16.12.2002 (Abrogation ; entrée en vigueur au 01.01.2003)
+[^44]: Historique: Modif. 1 du 01.02.1978 (Modification Art. 62; entrée en vigueur au 01.02.1978) / Modif. 11 du 16.12.2002 (Modification Art. 62; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Art. 62; entrée en vigueur au 01.01.2015)
+[^45]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 18 du 11.09.2019 (Abrogation tArt; entrée en vigueur au 01.10.2019; Abrogation Al. 1-2; entrée en vigueur au 01.10.2019)
+[^46]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003)
+[^47]: Historique: Modif. 7 du 22.06.1990 (Modification Art. 68; entrée en vigueur au 22.06.1990) / Modif. 11 du 16.12.2002 (Abrogation Al. 1; entrée en vigueur au 01.01.2003; Modification Al. 2; entrée en vigueur au 01.01.2003)
+[^48]: Historique: Modif. 7 du 22.06.1990 (Abrogation Art. 69; entrée en vigueur au 22.06.1990)
+[^49]: Historique: Modif. 11 du 16.12.2002 (Abrogation Al. 1; entrée en vigueur au 01.01.2003)
+[^50]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003)
+[^51]: Historique: Modif. 1 du 01.02.1978 (Modification Art. 73; entrée en vigueur au 01.02.1978) / Modif. 2 du 17.06.1983 (Modification Al. 1 b-d; entrée en vigueur au 17.06.1983) / Modif. 11 du 16.12.2002 (Modification Art. 73; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Art. 73; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Abrogation Al. 1, a, 3; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^52]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003; Abrogation Al. 3; entrée en vigueur au 01.01.2003) / Modif. 18 du 11.09.2019 (Abrogation tArt; entrée en vigueur au 01.10.2019; Abrogation Al. 1-2; entrée en vigueur au 01.10.2019)
+[^53]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 76; entrée en vigueur au 01.01.2003) / Modif. 19 du 06.05.2026 (Modification tArt; entrée en vigueur au 01.06.2026; Introduction Al. 1-2; entrée en vigueur au 01.06.2026)
+[^54]: Historique: Modif. 19 du 06.05.2026 (Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026; Abrogation tArt; entrée en vigueur au 01.06.2026; Abrogation Al. 1-2; entrée en vigueur au 01.06.2026)
