@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/98267/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/190860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über Besoldung, Auslagen und Spesen der
 Mitglieder des Korps der Kantonspolizei
 (BesPolV)
-vom 20.12.2017 (Stand 01.01.2018)
+vom 20.12.2017 (Stand 01.10.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung (KV);
@@ -293,6 +293,12 @@ Polizisten, deren Wohnort vorgegeben wird, können eine jährliche Mietzulage be
 In jedem Fall ist ausschliesslich der Kommandant für die Gewährung dieser Zulage zuständig.
 2
 
+Art. 14a * Entschädigung für Polizeihunde
+Der Staat entschädigt den Polizeihundeführer, vom Zeitpunkt des Erwerbs
+des Tieres bis zu dessen Pensionierung, mit einer vierteljährlichen
+Pauschale von 700 Franken für das Hundefutter.
+1
+
 Art. 15
 
 Abrechnung und Kontrollen
@@ -330,18 +336,23 @@ Staatsrat eingereicht werden.
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.12.2017
+02.09.2020
 
 Inkrafttreten
 01.01.2018
+01.10.2019
 
 Element
 Erlass
+Art. 14a
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2017
+RO/AGS 2020-063
 
 7
 
@@ -350,17 +361,22 @@ BO/Abl. 52/2017
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 14a
 
 8
 
 Beschluss
 20.12.2017
+02.09.2020
 
 Inkrafttreten
 01.01.2018
+01.10.2019
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2017
+RO/AGS 2020-063

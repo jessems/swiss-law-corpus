@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/98267/fr"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/190860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ concernant le traitement, les frais et
 indemnités des membres du corps de la
 police cantonale
 (OTraPol)
-du 20.12.2017 (état 01.01.2018)
+du 20.12.2017 (état 01.10.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 2 de la Constitution cantonale (Cst. cant.);
@@ -297,6 +297,12 @@ Dans tous les cas, seul le commandant est compétent pour l'octroi de
 cette indemnité.
 2
 
+Art. 14a * Indemnité pour les chiens de police
+L'Etat verse au conducteur de chien de police, dès l'acquisition de son
+animal et jusqu'à la retraite de ce dernier, un montant trimestriel forfaitaire
+de 700 francs pour l'alimentation de son animal.
+1
+
 Art. 15
 
 Décomptes et contrôles
@@ -333,11 +339,6 @@ d'Etat.
 
 Tableau des modifications par date de décision
 Décision
-20.12.2017
-
-Entrée en
-vigueur
-01.01.2018
 
 Elément
 
@@ -345,12 +346,27 @@ Modification
 
 Source publication
 
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
 Acte législatif
+
+BO/Abl. 52/2017
+
+02.09.2020
+
+01.10.2019
+
+Art. 14a
 
 première
 version
+introduit
 
-BO/Abl. 52/2017
+RO/AGS 2020-063
 
 7
 
@@ -365,11 +381,17 @@ Acte législatif
 
 20.12.2017
 
-8
-
 Entrée en
 vigueur
 01.01.2018
+
+Art. 14a
+
+02.09.2020
+
+01.10.2019
+
+8
 
 Modification
 
@@ -377,5 +399,7 @@ Source publication
 
 première
 version
+introduit
 
 BO/Abl. 52/2017
+RO/AGS 2020-063
