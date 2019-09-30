@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190709/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190709-fr-xml-1.xml"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20191001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20191001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)**[^1]**
 
-du 29 septembre 1995 (Etat le 9 juillet 2019)
+du 29 septembre 1995 (Etat le 1<sup>er</sup> octobre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -199,7 +199,7 @@ Les prestations suivantes des physiothérapeutes, au sens des art. 46 et 47 OAMa
 
 Les prestations fournies, sur prescription médicale, par les ergothérapeutes et les organisations d’ergothérapie, au sens des art. 46, 48 et 52 OAMal, sont prises en charge dans la mesure où:
 
-- a. elles procurent à l’assuré, en cas d’affections somatiques, grâce à une amélioration des fonctions corporelles, l’autonomie dans l’accomplissement des actes ordinaires de la vie; ou
+- a. elles procurent à l’assuré, en cas d’affections somatiques, grâce à une amélioration des fonctions corporelles, l’autonomie dans l’accomplissement des actes ordinaires de la vie, ou
 - b.[^39] elles sont effectuées dans le cadre d’un traitement psychiatrique.
 
 <sup>2</sup> L’assurance prend en charge, par prescription médicale, au plus les coûts de neuf séances, le premier traitement devant intervenir dans les huit semaines qui suivent la prescription médicale.[^40]
@@ -330,7 +330,7 @@ La durée de la prescription ou du mandat médical ne peut dépasser:
 
 <sup>1</sup> Les fournisseurs de prestations au sens de l’art. 7, al. 1, let. a et b, et les assureurs conviennent d’une procédure de contrôle et de conciliation commune pour les soins ambulatoires prodigués.
 
-<sup>2</sup> A défaut de convention, le gouvernement cantonal fixe, après avoir entendu les parties, la procédure de contrôle et de conciliation prévue à l’al. 1.
+<sup>2</sup> À défaut de convention, le gouvernement cantonal fixe, après avoir entendu les parties, la procédure de contrôle et de conciliation prévue à l’al. 1.
 
 <sup>3</sup> La procédure sert à vérifier le bien-fondé de l’évaluation des soins requis et à contrôler l’adéquation et le caractère économique des prestations. Les prescriptions ou les mandats médicaux peuvent être examinés par le médecin-conseil (art. 57 LAMal[^68]) lorsqu’ils prévoient plus de 60 heures de soins par trimestre. Lorsqu’ils prévoient moins de 60 heures de soins par trimestre, ils sont examinés par sondages.
 
@@ -551,7 +551,7 @@ Les sages-femmes et les organisations de sages-femmes peuvent effectuer à la ch
 
 ###### Art. 17 Maladies du système de la mastication
 
-A condition que l’affection puisse être qualifiée de maladie et le traitement n’étant pris en charge par l’assurance que dans la mesure où le traitement de l’affection l’exige, l’assurance prend en charge les soins dentaires occasionnés par les maladies graves et non évitables suivantes du système de la mastication (art. 31, al. 1, let. a, LAMal[^144]):
+À condition que l’affection puisse être qualifiée de maladie et le traitement n’étant pris en charge par l’assurance que dans la mesure où le traitement de l’affection l’exige, l’assurance prend en charge les soins dentaires occasionnés par les maladies graves et non évitables suivantes du système de la mastication (art. 31, al. 1, let. a, LAMal[^144]):
 
 - a.
   maladies dentaires:
@@ -987,7 +987,7 @@ Toute augmentation de prix fondée sur l’art. 67, al. 2, OAMal est exclue. L�
 
 ###### Art. 35c[^220]
 
-###### Art. 36 Evaluation du caractère économique au cours des 15 premières années[^221]
+###### Art. 36 Évaluation du caractère économique au cours des 15 premières années[^221]
 
 <sup>1</sup> Les médicaments qui font l’objet d’une demande d’augmentation de prix sont soumis à un réexamen de l’OFSP destiné à vérifier que les conditions d’admission fixées à l’art. 67, al. 2, OAMal sont toujours remplies.[^222]
 
@@ -1018,7 +1018,7 @@ Pour le réexamen d’une préparation originale en raison d’une restriction d
 
 ###### Art. 37c[^228]
 
-###### Art. 37d[^229] Etendue et moment des réexamens
+###### Art. 37d[^229] Étendue et moment des réexamens
 
 <sup>1</sup> Les réexamens visés aux art. 37 à 37*c* concernent l’ensemble des tailles d’emballage, des dosages et des formes galéniques de la préparation originale.
 
@@ -1106,7 +1106,7 @@ La prime par emballage pour les médicaments qui ne sont remis que sur prescript
 
 ###### Art. 39[^236]
 
-## Chapitre 2 Ecoles de chiropratique
+## Chapitre 2 Écoles de chiropratique
 
 ###### Art. 40[^237]
 
@@ -1227,7 +1227,7 @@ Les assureurs appliquent la réglementation prévue à l’art. 38*a*d’ici au 
 
 <sup>1</sup> En dérogation à l’art. 38*a*, al. 3, la détermination de la moyenne du tiers le plus avantageux a lieu le 1<sup>er</sup> juillet en 2011 et le 1<sup>er</sup> janvier et le 1<sup>er</sup> novembre en 2012.
 
-<sup>2</sup> A partir du 1<sup>er</sup> juillet 2011, la quote-part prévue à l’art. 38*a*, al. 1, s’applique aux préparations originales et aux médicaments en co-marketing, dont le prix de fabrique, après l’échéance du brevet, a été abaissé en une fois avant le 1<sup>er</sup> juillet 2009, au niveau du prix des génériques au moment de l’expiration du brevet.
+<sup>2</sup> À partir du 1<sup>er</sup> juillet 2011, la quote-part prévue à l’art. 38*a*, al. 1, s’applique aux préparations originales et aux médicaments en co-marketing, dont le prix de fabrique, après l’échéance du brevet, a été abaissé en une fois avant le 1<sup>er</sup> juillet 2009, au niveau du prix des génériques au moment de l’expiration du brevet.
 
 # Dispositions transitoires de la modification du 21 mars 2012[^272]
 
@@ -1295,7 +1295,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 - 10. Médecine complémentaire
 - 11. Réadaptation
 
-| <br>Mesure | Obligatoirement à la charge de l’assurance | Conditions | Décision valable à partir du |
+| Mesure | Obligatoirement à la charge de l’assurance | Conditions | Décision valable à partir du |
 |---|---|---|---|
 | 1 Chirurgie |  |  |  |
 | 1.1 Chirurgie générale |  |  |  |
@@ -1440,13 +1440,13 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | 2.3 Neurologie, y compris la thérapie des douleurs et l’anesthésie |  |  |  |
 | Massages en cas de paralysie consécutive à des affections du système nerveux central | Oui |  | 23.3.1972 |
 | Potentiels évoqués visuels dans le cadre d’examens neurologiques spéciaux | Oui |  | 15.11.1979 |
-| Electrostimulation de la moelle épinière par implantation d’un système de neuro‑stimulation | Oui | Traitement des douleurs chroniques graves, avant tout des douleurs du type de désafférentation (douleurs fantômes), douleurs par adhérence des racines après hernie discale et perte de sensibilité dans les dermatomes correspondants, causalgies et notamment des douleurs provoquées par fibrose du plexus après irradiation (cancer du sein), lorsqu’il existe une indication stricte et qu’un test a été effectué au moyen d’une électrode percutanée. Le remplacement du générateur d’impulsions est une prestation obligatoire. | 21.4.1983/ 1.3.1995 |
-| Electrostimulation des structures cérébrales profondes par implantation d’un système de neurostimulation | Oui | Traitement des douleurs chroniques graves: douleurs de désafférentation d’origine centrale (par ex. lésion cérébrale ou intrarachidienne, lacération intradurale du nerf), lorsqu’il existe une indication stricte et qu’un test a été effectué au moyen d’une électrode percutanée. Le remplacement du générateur d’impulsions est une prestation obligatoire. Sévères dystonies et contrôle insuffisant des symptômes par le traitement médicamenteux. Examens et opérations dans des centres spécialisés qui disposent des infrastructures nécessaires (neurochirurgie stéréotaxique, neurologie spécialisée dans les troubles moteurs, neuroradiologie). | 1.3.1995/ 1.7.2011 |
-| Electroneuro-modulation des nerfs pelviens à l’aide d’un système implanté par laparoscopie (procédure LION: *Laparoscopic Implantation of Neuroprothesis*) | Non |  | 1.7.2013/ 1.7.2014 |
+| Électrostimulation de la moelle épinière par implantation d’un système de neuro‑stimulation | Oui | Traitement des douleurs chroniques graves, avant tout des douleurs du type de désafférentation (douleurs fantômes), douleurs par adhérence des racines après hernie discale et perte de sensibilité dans les dermatomes correspondants, causalgies et notamment des douleurs provoquées par fibrose du plexus après irradiation (cancer du sein), lorsqu’il existe une indication stricte et qu’un test a été effectué au moyen d’une électrode percutanée. Le remplacement du générateur d’impulsions est une prestation obligatoire. | 21.4.1983/ 1.3.1995 |
+| Électrostimulation des structures cérébrales profondes par implantation d’un système de neurostimulation | Oui | Traitement des douleurs chroniques graves: douleurs de désafférentation d’origine centrale (par ex. lésion cérébrale ou intrarachidienne, lacération intradurale du nerf), lorsqu’il existe une indication stricte et qu’un test a été effectué au moyen d’une électrode percutanée. Le remplacement du générateur d’impulsions est une prestation obligatoire. Sévères dystonies et contrôle insuffisant des symptômes par le traitement médicamenteux. Examens et opérations dans des centres spécialisés qui disposent des infrastructures nécessaires (neurochirurgie stéréotaxique, neurologie spécialisée dans les troubles moteurs, neuroradiologie). | 1.3.1995/ 1.7.2011 |
+| Électroneuro-modulation des nerfs pelviens à l’aide d’un système implanté par laparoscopie (procédure LION: *Laparoscopic Implantation of Neuroprothesis*) | Non |  | 1.7.2013/ 1.7.2014 |
 | Opération stéréotactique en vue de traiter la maladie de Parkinson chronique et réfractaire aux traitements non chirurgicaux (ablation par radiofréquence et stimulations chroniques du pallidum, du thalamus et du noyau subthalamique) | Oui | Diagnostic établi d’une maladie de Parkinson idiopathique. Progression des symptômes sur un minimum de deux ans. Contrôle insuffisant des symptômes par le traitement dopaminergique (phénomène off, fluctuations on/off, dyskinésies on). Examens et opérations dans des centres spécialisés qui disposent des infrastructures nécessaires (neurochirurgie fonctionnelle, neurologie, neuroradiologie). | 1.7.2000 |
 | Opération stéréotactique (ablation par radiofréquence et stimulation chronique du thalamus) en vue de traiter le tremblement non parkinsonien, chronique et réfractaire aux traitements non chirurgicaux | Oui | Diagnostic établi d’un tremblement non parkinsonien, progression des symptômes sur un minimum de deux ans, contrôle insuffisant des symptômes par le traitement médicamenteux. Examens et opérations dans des centres spécialisés qui disposent des infrastructures nécessaires (neurochirurgie fonctionnelle, neurologie, électrophysiologie neurologique, neuroradiologie). | 1.7.2002 |
 | Traitement par ultrasons focalisés du pallidum, du thalamus et du noyau subthalamique | Oui | En cours d’évaluation. Pour le traitement: – en cas de diagnostic établi d’une maladie de Parkinson idiopathique, progression des symptômes sur un minimum de deux ans, contrôle insuffisant des symptômes par le traitement dopaminergique (phénomène off, fluctuations on/off, dyskinésies on); – d’un tremblement non parkinsonien (diagnostic établi), progression des symptômes sur un minimum de deux ans, contrôle insuffisant des symptômes par le traitement médicamenteux; – des douleurs neuropathiques graves chroniques, réfractaires au traitement. Gestion d’un registre d’évaluation | 15.7.2015 jusqu’au 30.6.2020 |
-| Electro-neurostimulation transcutanée (TENS) | Oui | Si le patient utilise lui-même le stimulateur TENS, l’assureur lui rembourse les frais de location de l’appareil lorsque les conditions suivantes sont remplies:– le médecin ou, sur ordre de celui-ci, le physiothérapeute doit avoir testé l’efficacité du TENS sur le patient et avoir initié ce dernier à l’utilisation du stimulateur;– le médecin-conseil doit avoir confirmé que le traitement par le patient lui-même est indiqué;– indication notamment dans les cas suivants:– douleurs dues à un névrome; par ex. douleurs localisées pouvant être déclenchées par pression dans des membres amputés (moignons);– douleurs pouvant être déclenchées ou renforcées par la stimulation (pression, extension ou stimulation électrique) d’un point névralgique; par ex. douleurs de type sciatique ou syndromes de l’épaule et du bras;– douleurs provoquées par la compression des nerfs; par ex. douleurs irradiantes persistantes après opération d’une hernie discale ou du canal carpien. | 23.8.1984 |
+| Électro-neurostimulation transcutanée (TENS) | Oui | Si le patient utilise lui-même le stimulateur TENS, l’assureur lui rembourse les frais de location de l’appareil lorsque les conditions suivantes sont remplies:– le médecin ou, sur ordre de celui-ci, le physiothérapeute doit avoir testé l’efficacité du TENS sur le patient et avoir initié ce dernier à l’utilisation du stimulateur;– le médecin-conseil doit avoir confirmé que le traitement par le patient lui-même est indiqué;– indication notamment dans les cas suivants:– douleurs dues à un névrome; par ex. douleurs localisées pouvant être déclenchées par pression dans des membres amputés (moignons);– douleurs pouvant être déclenchées ou renforcées par la stimulation (pression, extension ou stimulation électrique) d’un point névralgique; par ex. douleurs de type sciatique ou syndromes de l’épaule et du bras;– douleurs provoquées par la compression des nerfs; par ex. douleurs irradiantes persistantes après opération d’une hernie discale ou du canal carpien. | 23.8.1984 |
 | Stimulation nerveuse périphérique du nerf occipital | Oui | En cas de migraine chronique réfractaire à la thérapie au sens des critères diagnostiques de l’International Headache Society (International classification of headache disorders, 2nd edition, Cephalalgia 2004 (suppl 1) IHS ICHD-II code 1.5.1[^296]). | 1.7.2014 |
 | Traitement par Baclofen à l’aide d’un doseur implantable de médicament | Oui | En cas de spasticité résistant à la thérapie. | 1.1.1996 |
 | Traitement intrathécal d’une douleur chronique somatique à l’aide d’un doseur implantable de médicament | Oui |  | 1.1.1991 |
@@ -1480,7 +1480,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Test d’expression multigénique en cas de cancer du sein | Oui | En cours d’évaluation Indication: Examen du tissu tumoral d’un cancer du sein, primaire, invasif avec les caractéristiques suivantes:– état positif au récepteur d’œstrogènes;– état négatif au récepteur 2 du facteur de croissance épidermique humain (HER2-);– jusqu’à trois ganglions lymphatiques loco-régionaux sont atteints;– les résultats conventionnels seuls ne permettent pas de décider clairement d’une chimiothérapie adjuvante. Exigences concernant le test: Le test doit être effectué par un médecin spécialisé en pathologie avec comme sous-spécialité la pathologie moléculaire. S’il a lieu dans un laboratoire étranger, celui-ci doit satisfaire à la directive IVDD 98/79/CE[^297] ou à la norme ISO 15189 /17025[^298]. | 1.1.2011/ 1.1.2015/ 1.1.2019 jusqu’au 31.12.2023 |
 | Mesures visant à préserver la fertilité chez les adolescents et les adultes atteints d’un cancer | Oui | Pour les adolescents post-pubères et les adultes jusqu’à l’âge de 40 ans, présentant un risque moyen ou élevé (> 20%) d’aménorrhée permanente (femmes) ou d’azoospermie (hommes) par suite d’un traitement. Mesures chez la femme:– prélèvement d’ovules après stimulation ovarienne, cryoconservation d’ovules fécondés ou non fécondés; une éventuelle fécondation avant une cryoconservation n’est pas à la charge de l’assurance; [tab]ou– résection, cryoconservation et réimplantation de tissus ovariens; Mesures chez l’homme:– cryoconservation de spermatozoïdes ;– si nécessaire: biopsie testiculaire (extraction de spermatozoïdes testiculaires). Cryoconservation pour 5 ans au plus; prolongation de 5 ans supplémentaires uniquement en cas d’insuffisance ovarienne persistante ou d’azoospermie. Prise en charge d’une cryoconservation de spermes et d’ovules non fécondés en cas d’insuffisance ovarienne persistante ou d’azoospermie allant au-delà. uniquement si l’assureur a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. Pose de l’indication et exécution par des centres multidisciplinaires qui participent à un programme multicentrique de garantie de la qualité avec gestion d’un registre des mesures visant à conserver la fertilité chez les hommes et les femmes en âge de procréer et souffrant d’un cancer ou qui sont associés à un tel centre. | 1.7.2019 |
 | 3 Gynécologie, obstétrique |  |  |  |
-| Echographie | Oui | L’art. 13, let. b, OPAS est réservé pour les contrôles par échographie durant la grossesse. | 23.3.1972/ 1.1.1997 |
+| Échographie | Oui | L’art. 13, let. b, OPAS est réservé pour les contrôles par échographie durant la grossesse. | 23.3.1972/ 1.1.1997 |
 | Insémination artificielle | Oui | Insémination intra-utérine. Au maximum trois cycles de traitement par grossesse. | 1.1.2001 |
 | Fécondation in vitro en vue de déterminer une éventuelle stérilité | Non |  | 1.4.1994 |
 | Fécondation in vitro et transfert d’embryon (FIVETE) | Non |  | 28.8.1986/1.4.1994 |
@@ -1499,10 +1499,10 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Thérapie individuelle multiprofessionnelle structurée ambulatoire pour les enfants et adolescents en surpoids ou atteints d’obésité, en 4 étapes | Oui | 1. Indication:a. en cas d’obésité(IMC > 97<sup>e</sup> centile);b. en cas de surpoids(IMC entre le 90<sup>e</sup> et le 97<sup>e</sup> centile) et présence d’au moins une des maladies ci-après si le surpoids en aggrave le pronostic ou si elles sont dues à la surcharge pondérale: hypertension, diabète sucré de type 2, troubles de la tolérance glucidique, troubles endocriniens, syndrome des ovaires polykystiques, maladies orthopédiques, stéatohépatite non alcoolique, maladies respiratoires, glomérulopathie troubles alimentaires faisant l’objet d’un traitement psychiatrique.Définition de l’obésité, du surpoids et des maladies selon les recommandations de la Société suisse de pédiatrie (SSP) publiées dans la revue Pediatrica n<sup>o</sup> 6/2006[^304] du 19 décembre 2006 et n<sup>o</sup> 1/2011[^305] du 4 mars 2011.2. Thérapie:a. étape 1: suivi multidisciplinaire par un médecin pendant 6 mois avec au maximum 6 séances de consultation diététique et 2 séances de physiothérapie diagnostique,b. étapes 2 et 3: programmes multidisciplinaires dirigés par un médecin si l’étape 1 dure plus de 6 mois ou en présence d’une comorbidité importante,c. étape 4: suivi thérapeutique par un médecin.3. Programmes pour les étapes 2 et 3:programmes en groupes dirigés par un médecin avec approche thérapeutique pluridisciplinaire selon les exigences de l’association suisse Obésité de l’enfant et de l’adolescent publiées dans la revue «Pediatrica» n<sup>o</sup> 2/2007 du 13 avril 2007[^306]. Les programmes en groupes dirigés par un médecin qui sont reconnus par la commission formée de représentants de la SSP et de l’association suisse Obésité de l’enfant et de l’adolescent sont réputés satisfaire à ces conditions.Si la thérapie s’inscrit dans un programme qui n’est pas reconnu par cette commission, il est nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend en compte de la recommandation du médecin-conseil. | 1.1.2014 |
 | Thérapie par le jeu et la peinture chez l’enfant | Oui | Pratiquée par le médecin ou sous sa surveillance directe. | 7.3.1974 |
 | Traitement de l’énurésie par appareil avertisseur | Oui | Dès l’âge de 5 ans | 1.1.1993 |
-| Electrostimulation de la vessie | Oui | En cas de problèmes organiques de la miction. | 16.2.1978 |
+| Électrostimulation de la vessie | Oui | En cas de problèmes organiques de la miction. | 16.2.1978 |
 | Gymnastique de groupe pour enfants obèses | Non |  | 18.1.1979 |
 | Monitoring de la respiration; monitoring de la respiration et de la fréquence cardiaque | Oui | Chez les nourrissons à risque, sur prescription d’un médecin pratiquant dans un centre régional de diagnostic de la mort subite du nourrisson (SIDS). | 25.8.1988/ 1.1.1996 |
-| Echographie selon la méthode de Graf de la hanche des nouveaux-nés et des nourrissons | Oui | Examen effectué par un médecin spécialement formé à cette méthode. | 1.7.2004/ 1.8.2008 |
+| Échographie selon la méthode de Graf de la hanche des nouveaux-nés et des nourrissons | Oui | Examen effectué par un médecin spécialement formé à cette méthode. | 1.7.2004/ 1.8.2008 |
 | Thérapie stationnaire loin du domicile lors d’adiposité sévère | Non |  | 1.1.2005 |
 | Traitement des troubles du spectre autistique à l’aide de la méthode du *packing* | Non |  | 1.7.2019 |
 | 5 Dermatologie |  |  |  |
@@ -1579,7 +1579,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 |  |  | Des examens ultérieurs par la DEXA sont uniquement pris en charge en cas de traitement médicamenteux de l’ostéoporose et au maximum tous les deux ans. |  |
 | – par scanner total du corps | Non |  | 1.3.1995 |
 | Ostéodensitométrie par CT périphérique quantitative (pQCT) | Non |  | 1.1.2003/ 1.1.2006 |
-| Echographie osseuse | Non |  | 1.1.2003 |
+| Échographie osseuse | Non |  | 1.1.2003 |
 | Méthodes analytiques applicables au tissu osseux: |  |  |  |
 | – marqueurs de la résorption osseuse | Non | Pour la détection précoce du risque de fractures liés à l’ostéoporose | 1.1.2003/ 1.8.2006 |
 | – marqueurs de la formation osseuse | Non | Pour la détection précoce du risque de fractures liés à l’ostéoporose | 1.1.2003/ 1.8.2006 |
@@ -1592,13 +1592,13 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 |  |  | c) Au moyen de rubidium 82, seulement pour l’indication suivante:pour examiner la perfusion du myocarde (au repos et à l’effort) en vue d’évaluer l’ischémie du myocarde. | 1.7.2013 |
 |  |  | d) Au moyen de 18F-Fluorocholine, seulement pour les indications suivantes:pour examiner une récidive biochimique démontrée (élévation du PSA) d’un carcinome prostatique | 1.7.2014/ 1.1.2018/ 1.1.2019 |
 |  |  | En cours d’évaluation:pour la localisation préopératoire d’un adénome parathyroïdien en cas d’hyperparathyroïdie primaire, si l’imagerie médicale conventionnelle est négative ou non conclusive (scintigraphie au sestamibi ou ‑TEMP/TC). | 1.7.2018 jusqu’au 30.6.2020 |
-|  |  | e) Au moyen de 18F Ethyl-Thyrosine (FET), seulement pour l’indication suivante:à des fins d’évaluation dans le cas des tumeurs cérébrales et de réévaluation dans le cas des tumeurs cérébrales malignes. | 1.1.2016 |
+|  |  | e) Au moyen de 18F Éthyl-Thyrosine (FET), seulement pour l’indication suivante:à des fins d’évaluation dans le cas des tumeurs cérébrales et de réévaluation dans le cas des tumeurs cérébrales malignes. | 1.1.2016 |
 |  |  | f) Au moyen du traceur PSMA, seulement pour l’indication suivante:pour examiner une récidive biochimique démontrée (élévation du PSA) d’un carcinome prostatique. | 1.1.2017/ 1.1.2019 |
 |  |  | g) Au moyen de peptides DOTA, seulement pour l’indication suivante:tumeurs neuroendocrines différenciées: évaluation (*staging*) et réévaluation (*restaging*) du stade d’évolution de la maladie. | 1.7.2017 |
 |  |  | h) Au moyen de H<sub>2</sub><sup>15</sup>O, seulement pour l’indication suivante:pour mesurer la perfusion avant et après une intervention de revascularisation cérébrale en cas de maladie de Moyamoya. | 1.7.2018 |
-|  | Non | a) Au moyen de 18F-Fluorideb) Au moyen de 18F-Florbetapirc) Avec d’autres isotopes que 18F-Fluoro-Deoxy-Glucose (FDG), 18F-Fluorocholine, N-13 Ammoniaque, rubidium 82 ou 18F-Ethyl-Thyrosine (FET), PSMA, péptides DOTA ou H<sub>2</sub><sup>15</sup>O | 1.1.2013/ 1.7.2014/ 1.1.2015/ 1.1.2011/ 1.1.2016/ 1.7.2017/ 1.7.2018/ 1.1.2019 |
+|  | Non | a) Au moyen de 18F-Fluorideb) Au moyen de 18F-Florbetapirc) Avec d’autres isotopes que 18F-Fluoro-Deoxy-Glucose (FDG), 18F-Fluorocholine, N-13 Ammoniaque, rubidium 82 ou 18F-Éthyl-Thyrosine (FET), PSMA, péptides DOTA ou H<sub>2</sub><sup>15</sup>O | 1.1.2013/ 1.7.2014/ 1.1.2015/ 1.1.2011/ 1.1.2016/ 1.7.2017/ 1.7.2018/ 1.1.2019 |
 | Magnétoencéphalographie | Non |  | 1.7.2002 |
-| Elastographie impulsionnelle du foie | Oui | Pour le diagnostic et le suivi en cas de fibrose ou de cirrhose hépatique (par ex. par hépatite virale, prise régulière de toxines hépatiques). | 1.1.2012 |
+| Élastographie impulsionnelle du foie | Oui | Pour le diagnostic et le suivi en cas de fibrose ou de cirrhose hépatique (par ex. par hépatite virale, prise régulière de toxines hépatiques). | 1.1.2012 |
 | 9.3 Radiologie interventionnelle et radiothérapie |  |  |  |
 | Irradiation thérapeutique par faisceau de pions | Non |  | 1.1.1993 |
 | Radiothérapie stéréotaxique ambulatoire (photons) de la forme exsudative de la dégénérescence maculaire liée à l’âge | Oui | [tab]En cours d’évaluation[tab]Si toutes les conditions ci-après sont remplies:– néovascularisation choroïdienne (NVC) avec signes d’activité tels que liquide ou saignement dans l’espace sous-rétinien– traitement en cours par anti-VEGF sur une période d’au moins six mois, excluant ainsi l’hypothèse d’un traitement insuffisant– aucun changement d’activité au niveau de la NVC malgré un traitement intensif par injection et aucune baisse à prévoir de la fréquence, élevée et indispensable, des injections– diamètre de la NVC n’excédant pas 4 mm (centre localisé à 3 mm au maximum de la fovéa) | 1.1.2018 jusqu’au 30.6.2020 |
