@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4838/show_as_json"
+version: "2019-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.09.2019)
+Vom 08.03.2016 (Stand 01.10.2019)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons Solothurn (KV)[^1], § 371 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954 (EG ZGB)[^2]
+gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1] und § 371 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 1954[^2]
 
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 2. Februar 2016 (RRB Nr. 2016/167)
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 2. Februar 2016 (RRB Nr. 2016/167)\*
 
 beschliesst:
 
@@ -83,6 +83,8 @@ beschliesst:
 ###### § 9 Verzugszins
 
 <sup>1</sup> In Rechnung gestellte, nicht bezahlte Beträge werden zum Verzugszinssatz für kantonale Steuern verzinst, auch wenn die Rechnung angefochten ist.
+
+<sup>1<sup>bis</sup></sup> Von Einwohner-, Bürger- und Kirchgemeinden wird kein Verzugszins erhoben.\*
 
 <sup>2</sup> Vorbehalten bleiben die Vorschriften der Schweizerischen Straf-[^6] und Zivilprozessordnung[^7]. Über die Anwendung des bundesrechtlichen Verzugszinssatzes entscheidet die Gerichtsverwaltungskommission. Sie kann diesen für alle Gebühren- und Auslagenforderungen der Gerichte und der Strafverfolgungsbehörden als anwendbar erklären.
 
@@ -271,13 +273,13 @@ beschliesst:
 
 <sup>3</sup> Die Entschädigung für die Ausstellung einer Vermögenslosigkeitsbescheinigung trägt der Staat.
 
-###### § 29 Entschädigung der Erbschaftsverwalter
+###### § 29 Entschädigung des Erbschaftsverwalters\*
 
-<sup>1</sup> Die Entschädigungen der Erbschaftsverwalter werden auf Antrag des zuständigen Amtschreibers vom Regierungsrat festgesetzt.
+<sup>1</sup> Die Entschädigung des Erbschaftsverwalters wird vom zuständigen Amtschreiber festgesetzt.\*
 
-###### § 30 Gebühren für Erbenvertreter
+###### § 30 Entschädigung des Erbenvertreters\*
 
-<sup>1</sup> Die Gebühren für den Vertreter der Erbengemeinschaft bestimmt nach dessen Anhören der zuständige Amtschreiber.
+<sup>1</sup> Die Entschädigung des Vertreters der Erbengemeinschaft bestimmt nach dessen Anhören der zuständige Amtschreiber.\*
 
 ### 2.2.2. Anwaltskammer
 
@@ -297,6 +299,15 @@ beschliesst:
 - a) Genehmigung von Vereinbarungen nach dem Volksschulgesetz vom 14. September 1969[^13]
 - b) Genehmigung des Organisationsstatus von Zweckverbänden nach dem Volksschulgesetz vom 14. September 1969[^14]
 - c) Wiedererteilung der Unterrichtsberechtigung
+
+###### § 32<sup>bis</sup>\* Mittelschulen
+
+<sup>1</sup> Folgende Gebühren sind für die Teilnahme an Kursen, welche auf die Erfüllung der Zulassungsvoraussetzungen für Studiengänge an Hochschulen vorbereiten, geschuldet:
+
+- a) Anmeldegebühr Vorkurs Pädagogik oder Vorbereitungskurs Passerelle Berufsmaturität oder Fachmaturität - universitäre Hochschulen
+- b) Kursgeld Vorkurs Pädagogik
+- c) Kursgeld Vorbereitungskurs Passerelle Berufsmaturität oder Fachmaturität - universitäre Hochschulen pro Semester
+- d) Prüfungsgebühr Vorkurs Pädagogik
 
 ###### § 33 Berufsbildung
 
@@ -460,13 +471,13 @@ beschliesst:
 
 <sup>1</sup> In den Bereichen Migration, ausländische Arbeitskräfte und Dienstleistungserbringende betragen die Gebühren für
 
-- a) Verfügungen
+- a)\* Verfügungen
 - b) Stellungnahme zu Visumsantrag
-- c) Kontrolle einer Garantieerklärung
-- d) Bearbeitung von Anträgen für Reisedokumente
+- c)\* Kontrolle einer Verpflichtungserklärung
+- d)\* …
 - e) Ausstellung einer Bestätigung
-- f) Adressauskunft
-- g) Vermittlung von Dolmetschern
+- f)\* …
+- g)\* …
 
 <sup>2</sup> Für Verrichtungen in dringenden Fällen oder ausserhalb der Büroöffnungszeiten wird ein Zuschlag von 50 Prozent zur ordentlichen Gebühr erhoben.
 
@@ -537,7 +548,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren betragen für das
 
-- a) Lagern/Einstellen aufgefundener oder sichergestellter Strassenfahrzeuge
+- a)\* Lagern/Einstellen aufgefundener oder sichergestellter Strassenfahrzeuge
 - b) Lagern/Einstellen aufgefundener oder sichergestellter Wasserfahrzeuge
 - c) Lagern/Einstellen aufgefundener oder sichergestellter Gegenstände
 
@@ -600,7 +611,7 @@ beschliesst:
 
 ###### § 72 Rayonverbot, Meldeauflagen und Polizeigewahrsam
 
-<sup>1</sup> Die Gebühren für Verfügungen über Rayonverbote, Meldeauflagen und Polizeigewahrsam (Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^22]) betragen 10-500 Franken.
+<sup>1</sup> Die Gebühren für Verfügungen über Rayonverbote, Meldeauflagen und Polizeigewahrsam (Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^22]) betragen 100-500 Franken.\*
 
 ###### § 73 Zu viel bezahlte Ordnungsbussen
 
@@ -1617,12 +1628,33 @@ GS 2016, 8
 | 19.12.2018 | 01.09.2019 | § 44 | Sachüberschrift geändert | GS 2018, 35 |
 | 19.12.2018 | 01.09.2019 | § 44 Abs. 1 | geändert | GS 2018, 35 |
 | 19.12.2018 | 01.09.2019 | § 86<sup>bis</sup> | eingefügt | GS 2018, 35 |
+| 07.05.2019 | 01.10.2019 | Ingress | geändert | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 9 Abs. 1<sup>bis</sup> | eingefügt | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 29 | Sachüberschrift geändert | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 29 Abs. 1 | geändert | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 30 | Sachüberschrift geändert | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 30 Abs. 1 | geändert | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 32<sup>bis</sup> | eingefügt | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 52 Abs. 1, a) | geändert | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 52 Abs. 1, c) | geändert | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 52 Abs. 1, d) | aufgehoben | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 52 Abs. 1, f) | aufgehoben | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 52 Abs. 1, g) | aufgehoben | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 62 Abs. 1, a) | geändert | GS 2019, 15 |
+| 07.05.2019 | 01.10.2019 | § 72 Abs. 1 | geändert | GS 2019, 15 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.03.2016 | 15.07.2016 | Erstfassung | GS 2016, 8 |
+| Ingress | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 9 Abs. 1<sup>bis</sup> | 07.05.2019 | 01.10.2019 | eingefügt | GS 2019, 15 |
+| § 29 | 07.05.2019 | 01.10.2019 | Sachüberschrift geändert | GS 2019, 15 |
+| § 29 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 30 | 07.05.2019 | 01.10.2019 | Sachüberschrift geändert | GS 2019, 15 |
+| § 30 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 32<sup>bis</sup> | 07.05.2019 | 01.10.2019 | eingefügt | GS 2019, 15 |
 | § 37 Abs. 1, c) | 10.05.2017 | 01.01.2018 | aufgehoben | GS 2017, 23 |
 | § 37 Abs. 1, d) | 10.05.2017 | 01.01.2018 | aufgehoben | GS 2017, 23 |
 | § 39 | 17.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 27 |
@@ -1653,6 +1685,13 @@ GS 2016, 8
 | § 42 | 17.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 27 |
 | § 44 | 19.12.2018 | 01.09.2019 | Sachüberschrift geändert | GS 2018, 35 |
 | § 44 Abs. 1 | 19.12.2018 | 01.09.2019 | geändert | GS 2018, 35 |
+| § 52 Abs. 1, a) | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 52 Abs. 1, c) | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 52 Abs. 1, d) | 07.05.2019 | 01.10.2019 | aufgehoben | GS 2019, 15 |
+| § 52 Abs. 1, f) | 07.05.2019 | 01.10.2019 | aufgehoben | GS 2019, 15 |
+| § 52 Abs. 1, g) | 07.05.2019 | 01.10.2019 | aufgehoben | GS 2019, 15 |
+| § 62 Abs. 1, a) | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 72 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
 | § 86<sup>bis</sup> | 19.12.2018 | 01.09.2019 | eingefügt | GS 2018, 35 |
 | Titel 2.2.16.<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
 | § 99<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
