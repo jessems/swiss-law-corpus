@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/17956/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/192082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4188"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ format: "pdf"
 
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Sicherheitsdirektion
-Vom 8. Februar 2018 (Stand 1. Januar 2019)
+Vom 8. Februar 2018 (Stand 1. Oktober 2019)
 
 Der Vorsteher der Sicherheitsdirektion des Kantons Basel-Landschaft,
-gestützt auf § 48 Absatz 1 der Finanzhaushaltsverordnung vom 14. November
-20171) (Vo FHG),
+gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung vom 14. November 20171) (Vo FHG), *
 beschliesst:
 § 1
-Allgemeine Zuständigkeiten (§ 38 Abs. 1 Vo FHG)
+Allgemeine Zuständigkeiten (§ 38 Abs. 1 Vo FHG) *
 1
 Die Dienststellenleiter und Dienststellenleiterinnen der Sicherheitsdirektion
 sind zuständig für die Bewilligung:
@@ -36,10 +35,8 @@ Zuständigkeit innerhalb des Generalsekretariats
 1
 Die Abteilungsleiter und Abteilungsleiterinnen des Generalsekretariats sind
 zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 § 3
 
@@ -48,13 +45,11 @@ und Landrat
 1
 Der Dienststellenleiter oder die Dienststellenleiterin des Rechtsdienstes von
 Regierungsrat und Landrat ist zusätzlich zu § 1 zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 
-1) GS 2017.064, SGS 310.11
+1) SGS 310.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -69,10 +64,8 @@ Zuständigkeit innerhalb der Zivilrechtsverwaltung
 1
 Der Dienststellenleiter oder die Dienststellenleiterin der Zivilrechtsverwaltung
 ist zusätzlich zu § 1 zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75'000.
 § 5
 Zuständigkeit innerhalb der Polizei Basel-Landschaft
@@ -80,10 +73,8 @@ Zuständigkeit innerhalb der Polizei Basel-Landschaft
 Der Leiter oder die Leiterin Vizekommando und die Hauptabteilungsleiter und
 Hauptabteilungsleiterinnen der Polizei Basel-Landschaft sind je zuständig für
 die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 § 6
 Zuständigkeit innerhalb des Amts für Migration
@@ -92,10 +83,8 @@ Der stellvertretende Amtschef oder die stellvertretende Amtschefin, der Leiter
 oder die Leiterin der Abteilung Geschäftsführung und Ressourcen sowie der
 Leiter oder die Leiterin und dessen bzw. deren stellvertretende Person der Abteilung Asyl und Rückkehrberatung des Amts für Migration sind je zuständig für
 die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 § 7
 
@@ -103,19 +92,15 @@ Zuständigkeit innerhalb des Amts für Militär und Bevölkerungsschutz
 1
 Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen des Amts für Militär
 und Bevölkerungsschutz sind zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 § 8
 Zuständigkeit innerhalb der Motorfahrzeugkontrolle
 1
 Der Dienststellenleiter oder die Dienststellenleiterin der Motorfahrzeugkontrolle ist zusätzlich zu § 1 zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -131,20 +116,16 @@ Zuständigkeit innerhalb des Amts für Justizvollzug
 1
 Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen sowie zusätzlich zu
 § 1 der Dienststellenleiter oder die Dienststellenleiterin des Amts für Justizvollzug sind zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000;
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000;
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 § 9
 Zuständigkeit innerhalb der Jugendanwaltschaft
 1
 Der Dienststellenleiter oder die Dienststellenleiterin der Jugendanwaltschaft
 ist zusätzlich zu § 1 zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 § 10
 
@@ -153,26 +134,22 @@ Erwachsene Arxhof
 1
 Der Leiter oder die Leiterin des psychologisch-forensischen Dienstes des
 Massnahmenzentrums für junge Erwachsene Arxhof ist zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 § 11
 Zuständigkeit innerhalb der Staatsanwaltschaft
 1
 Der Dienststellenleiter oder die Dienststellenleiterin der Staatsanwaltschaft ist
 zusätzlich zu § 1 zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
+b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
 § 12
-Zahlungsanweisungen (§ 41 Vo FHG)
+Zahlungsanweisungen (§ 41 Vo FHG) *
 1
 Die Ausgabenbewilligung erfolgt innerhalb der besonderen Zuständigkeit der
-Direktion gemäss § 39 Absatz 4 Vo FHG als Zahlungsanweisung für:
+Direktion gemäss § 39 Abs. 4 Vo FHG als Zahlungsanweisung für: *
 a.
 Ausgaben für den straf- und jugendstrafrechtlichen Massnahmenvollzug,
 b. * Ausgaben für die Strafverfolgung (z.B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u.a.),
@@ -188,8 +165,7 @@ GS 2018.017
 
 2
 
-Als Rechtsentscheide gemäss § 41 Absatz 1 Buchstabe c Vo FHG gelten für
-den Bereich der Staatsanwaltschaft insbesondere:
+Als Rechtsentscheide gemäss § 41 Abs. 1 Bst. c Vo FHG gelten für den Bereich der Staatsanwaltschaft insbesondere: *
 a.
 Einstellungsverfügungen;
 b.
@@ -204,21 +180,21 @@ Verfügungen betreffend Parteientschädigungen, Genugtuung und Entschädigungsan
 § 13
 Stellvertretung
 1
-Bei Abwesenheit der in den §§ 1-11 aufgeführten Personen sind die Stellvertretungen für die entsprechenden Ausgabenbewilligungen zuständig.
+Bei Abwesenheit der in den §§ 1–11 aufgeführten Personen sind die Stellvertretungen für die entsprechenden Ausgabenbewilligungen zuständig. *
 § 14
 Unzulässige Weiterdelegation
 1
-Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1-11 ist unzulässig.
+Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1–11 ist unzulässig. *
 § 15
-Aufbewahrung und Nachweisbarkeit (§ 41 Vo FHG)
+Aufbewahrung und Nachweisbarkeit (§ 41 Vo FHG) *
 1
 Die Dienststellen sorgen für die dezentrale Aufbewahrung der Ausgabenbewilligungen in ihrem Bereich.
 § 16
-Abrechnung (§ 48 Abs. 1 Bst. b Vo FHG)
+Abrechnung (§ 48 Abs. 1 Bst. b Vo FHG) *
 1
 Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
 § 17
-Publikation (§ 48 Abs. 3 Vo FHG)
+Publikation (§ 48 Abs. 3 Vo FHG) *
 1
 Dieses Reglement sowie dessen Änderungen sind in den Gesetzessammlungen zu publizieren.
 
@@ -281,6 +257,326 @@ eingefügt
 
 GS 2018.088
 
+08.08.2019
+
+01.10.2019
+
+Ingress
+
+geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§1
+
+Titel geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 12
+
+Titel geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 12 Abs. 1
+
+geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 12 Abs. 2
+
+geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 13 Abs. 1
+
+geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 14 Abs. 1
+
+geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 15
+
+Titel geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 16
+
+Titel geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 17
+
+Titel geändert
+
+2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 2 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 2 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 3 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 3 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 4 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 4 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 5 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 5 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 6 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 6 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 7 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 7 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 8 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 8 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 8a Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 8a Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 9 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 9 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 10 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 10 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 11 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.042
+
+08.08.2019
+
+01.10.2019
+
+§ 11 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.042
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.017
@@ -310,6 +606,166 @@ Erstfassung
 
 GS 2018.017
 
+Ingress
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+2019.042
+
+§1
+
+08.08.2019
+
+01.10.2019
+
+Titel geändert
+
+2019.042
+
+§ 2 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 2 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 3 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 3 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 4 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 4 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 5 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 5 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 6 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 6 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 7 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 7 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 8 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 8 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
 § 8a
 
 13.09.2018
@@ -319,6 +775,106 @@ GS 2018.017
 eingefügt
 
 GS 2018.062
+
+§ 8a Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 8a Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 9 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 9 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 10 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 10 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 11 Abs. 1, lit. a.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 11 Abs. 1, lit. b.
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+GS 2019.042
+
+§ 12
+
+08.08.2019
+
+01.10.2019
+
+Titel geändert
+
+2019.042
+
+§ 12 Abs. 1
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+2019.042
 
 § 12 Abs. 1, lit. b.
 
@@ -339,6 +895,66 @@ GS 2018.088
 eingefügt
 
 GS 2018.088
+
+§ 12 Abs. 2
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+2019.042
+
+§ 13 Abs. 1
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+2019.042
+
+§ 14 Abs. 1
+
+08.08.2019
+
+01.10.2019
+
+geändert
+
+2019.042
+
+§ 15
+
+08.08.2019
+
+01.10.2019
+
+Titel geändert
+
+2019.042
+
+§ 16
+
+08.08.2019
+
+01.10.2019
+
+Titel geändert
+
+2019.042
+
+§ 17
+
+08.08.2019
+
+01.10.2019
+
+Titel geändert
+
+2019.042
 
 * Änderungstabellen am Schluss des Erlasses
 
