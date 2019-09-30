@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2019-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190813-it-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20191001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 13 agosto 2019)
+dell’8 giugno 2012 (Stato 1° ottobre 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -1949,10 +1949,13 @@ interessate dalle sanzioni finanziarie
 
 36
 
-L’all. non é pubblicato nella RU (RU 2013 255 583 1369 3675, 2014 1891 2477 2941
-4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493, 2017 2169
-3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201 2561). È possibile ordinare
-il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+L’all. non è pubblicato né nella RU, né nella RS (RU 2013 255 583 1369 3675,
+2014 1891 2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811
+4147 4493, 2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201 2561
+e 3087). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+Svizzera.
 
 Provvedimenti nei confronti della Siria. O
 
