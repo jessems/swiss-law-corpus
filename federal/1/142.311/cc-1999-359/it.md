@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20190301-it-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20191001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’asilo relativa a questioni procedurali
 142.311
 
 (Ordinanza 1 sull’asilo, OAsi 1)
-dell’11 agosto 1999 (Stato 1° marzo 2019)
+dell’11 agosto 1999 (Stato 1° ottobre 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi2),
@@ -1909,6 +1909,7 @@ Danimarca
 Estonia
 Finlandia
 Francia
+Georgia
 Germania
 Ghana
 Grecia
@@ -1921,13 +1922,13 @@ Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
-Macedonia
-Malta
+Macedonia del Nord
 
 142
 
 30
 
+Malta
 Moldova (Transnistria esclusa)
 Mongolia
 Montenegro
@@ -1946,7 +1947,8 @@ Spagna
 Svezia
 Ungheria
 
-Introdotto dal n. II dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
+Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1873). Nuovo testo giusta il n. I
+dell’O del 28 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2813).
 
 142.311
 
