@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/2475/show_as_json"
+version: "2019-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/2991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeiverordnung
 
 (PV)
 
-vom 02.12.1980 (Stand 01.01.2019)
+vom 02.12.1980 (Stand 01.10.2019)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -109,25 +109,31 @@ als Verordnung:[^2]
 
 ###### Art. 11\* b) Dauer und Ausbildungsprogramm
 
-<sup>1</sup> Die Polizeischule dauert ein Jahr.
+<sup>1</sup> Die Polizeischule dauert ein Jahr.\*
 
-<sup>2</sup> Im Anschluss an die Polizeischule ist die eidgenössische Berufsprüfung Polizist/Polizistin zu absolvieren.
+<sup>2</sup> Im Anschluss an die Polizeischule ist die eidgenössische Berufsprüfung Polizist/Polizistin zu absolvieren.\*
 
-<sup>3</sup> Das Ausbildungsprogramm berücksichtigt die Vorgaben der eidgenössischen Berufsprüfung.
+<sup>3</sup> Das Ausbildungsprogramm berücksichtigt die Vorgaben der eidgenössischen Berufsprüfung.\*
 
-###### Art. 12 c) Auflösung des Dienstverhältnisses
+<sup>4</sup> …\*
 
-<sup>1</sup> Das Dienstverhältnis kann gegenseitig unter Einhaltung einer einmonatigen Frist auf Ende eines Monats gekündigt werden.
+###### Art. 12 c) Auflösung des Dienstverhältnisses\*
 
-<sup>2</sup> Die sofortige Auflösung des Dienstverhältnisses aus wichtigen Gründen und abweichende Vereinbarungen über die Kündigungsfrist bleiben vorbehalten.
+<sup>1</sup> Das Dienstverhältnis kann gegenseitig unter Einhaltung einer einmonatigen Frist auf Ende eines Monats gekündigt werden.\*
+
+<sup>2</sup> …\*
+
+<sup>2<sup>bis</sup></sup> Die sofortige Auflösung des Dienstverhältnisses aus wichtigen Gründen und abweichende Vereinbarungen über die Kündigungsfrist bleiben vorbehalten.\*
 
 ###### Art. 13\* d) Eintritt in das Polizeikorps
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement beschliesst auf Antrag des Polizeikommandos über den Eintritt des Aspiranten in das Polizeikorps. Voraussetzung ist das Bestehen der eidgenössischen Berufsprüfung sowie die charakterliche und die praktische Eignung für den Polizeiberuf. Diese wird durch die Ausbildungsverantwortlichen der Kantonspolizei in Zusammenarbeit mit der Polizeischule beurteilt.
+<sup>1</sup> Das Sicherheits- und Justizdepartement beschliesst auf Antrag des Polizeikommandos über den Eintritt des Aspiranten in das Polizeikorps. Voraussetzung ist das Bestehen der eidgenössischen Berufsprüfung sowie die charakterliche und die praktische Eignung für den Polizeiberuf. Diese wird durch die Ausbildungsverantwortlichen der Kantonspolizei in Zusammenarbeit mit der Polizeischule beurteilt.\*
 
-<sup>2</sup> Bei Nichtbestehen der eidgenössischen Berufsprüfung kann das Sicherheits- und Justizdepartement den Aspiranten in einem provisorischen Arbeitsverhältnis während längstens zwei Jahren weiterbeschäftigen. Besteht er in dieser Zeit die eidgenössische Berufsprüfung, so kann er auf Antrag des Polizeikommandos und Beschluss des Sicherheits- und Justizdepartementes in das Polizeikorps eintreten.
+<sup>2</sup> Bei Nichtbestehen der eidgenössischen Berufsprüfung kann das Sicherheits- und Justizdepartement den Aspiranten in einem provisorischen Arbeitsverhältnis während längstens zwei Jahren weiterbeschäftigen. Besteht er in dieser Zeit die eidgenössische Berufsprüfung, so kann er auf Antrag des Polizeikommandos und Beschluss des Sicherheits- und Justizdepartementes in das Polizeikorps eintreten.\*
 
-<sup>3</sup> Der Polizeibeamte wird in der Regel im Anschluss an die Polizeischule während mehreren Jahren bei der Regionalpolizei eingesetzt.
+<sup>3</sup> …\*
+
+<sup>3<sup>bis</sup></sup> Der Polizeibeamte wird in der Regel im Anschluss an die Polizeischule während mehreren Jahren bei der Regionalpolizei eingesetzt.\*
 
 ###### Art. 14\* …
 
@@ -431,7 +437,27 @@ nGS 15-70
 | Art. 10, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 10, Abs. 3 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 11 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 11, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 11, Abs. 1 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 11, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 11, Abs. 2 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 11, Abs. 3 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 11, Abs. 3 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 11, Abs. 4 | eingefügt | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 11, Abs. 4 | aufgehoben | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 12 | Artikeltitel geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 12 | Artikeltitel geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 12, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 12, Abs. 1 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 12, Abs. 2 | aufgehoben | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 12, Abs. 2<sup>bis</sup> | eingefügt | 2020-060 | 30.06.2020 | 01.10.2019 |
 | Art. 13 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
+| Art. 13, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 13, Abs. 1 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 13, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 13, Abs. 2 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 13, Abs. 3 | aufgehoben | 2018-068 | 09.10.2018 | 01.10.2019 |
+| Art. 13, Abs. 3<sup>bis</sup> | eingefügt | 2020-060 | 30.06.2020 | 01.10.2019 |
 | Art. 14 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 14 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 14, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
@@ -620,6 +646,16 @@ nGS 15-70
 | 09.10.2018 | 01.01.2019 | Art. 10, Abs. 1 | geändert | 2018-068 |
 | 09.10.2018 | 01.01.2019 | Art. 10, Abs. 2 | geändert | 2018-068 |
 | 09.10.2018 | 01.01.2019 | Art. 10, Abs. 3 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 11, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 11, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 11, Abs. 3 | geändert | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 11, Abs. 4 | eingefügt | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 12 | Artikeltitel geändert | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 12, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 12, Abs. 2 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 13, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 13, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.10.2019 | Art. 13, Abs. 3 | aufgehoben | 2018-068 |
 | 09.10.2018 | 01.01.2019 | Art. 14 | aufgehoben | 2018-068 |
 | 09.10.2018 | 01.01.2019 | Art. 16, Abs. 1 | geändert | 2018-068 |
 | 09.10.2018 | 01.01.2019 | Art. 19, Abs. 1 | geändert | 2018-068 |
@@ -639,6 +675,16 @@ nGS 15-70
 | 09.10.2018 | 01.01.2019 | Art. 45 | aufgehoben | 2018-068 |
 | 09.10.2018 | 01.01.2019 | Art. 60, Abs. 1 | geändert | 2018-068 |
 | 09.10.2018 | 01.01.2019 | Art. 65 | aufgehoben | 2018-068 |
+| 30.06.2020 | 01.10.2019 | Art. 11, Abs. 1 | geändert | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 11, Abs. 2 | geändert | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 11, Abs. 3 | geändert | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 11, Abs. 4 | aufgehoben | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 12 | Artikeltitel geändert | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 12, Abs. 1 | geändert | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 12, Abs. 2<sup>bis</sup> | eingefügt | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 13, Abs. 1 | geändert | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 13, Abs. 2 | geändert | 2020-060 |
+| 30.06.2020 | 01.10.2019 | Art. 13, Abs. 3<sup>bis</sup> | eingefügt | 2020-060 |
 
 [^1]: sGS 451.1.
 [^2]: Abgekürzt PV. nGS 15–70; nGS 24–12; nGS 29–23; nGS 34–33; nGS 40–45. In Vollzug ab 1. Januar 1981.
