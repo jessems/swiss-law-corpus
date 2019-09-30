@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.110"
 title: "Beschluss über die Befugnisse von Bezirksärztinnen und Bezirksärzten"
 lang: "de"
-version: "2014-09-05"
-source: "https://www.lexfind.ch/tolv/100446/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/244143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19599"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 811.110
 
 Beschluss
-über die Befugnisse von Bezirksärztinnen und
-Bezirksärzten
-vom 27.08.2014 (Stand 05.09.2014)
+über die Befugnisse von Bezirksärztinnen
+und Bezirksärzten
+vom 27.08.2014 (Stand 01.10.2019)
 
 Der Staatsrat des Kantons Wallis
 ingesehen Artikel 57 Absatz 3 der Verfassung des Kantons Wallis;
@@ -22,8 +22,7 @@ eingesehen das Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des
 eingesehen Artikel 8 Absatz 2 des Gesundheitsgesetzes vom 14. Februar
 2008
 eingesehen Artikel 4 der Verordnung über die Bekämpfung von übertragbaren Krankheiten vom 4. März 2009;
-eingesehen Artikel 4, 5, 7, 8, 9 und 10 Absatz 5 der Verordnung über die
-Todesfeststellung und die Eingriffe an Leichen vom 17. März 1999;
+eingesehen Artikel 4, 5, 7, 8, 9 und 10 Absatz 5 der Verordnung über die To desfeststellung und die Eingriffe an Leichen vom 17. März 1999;
 eingesehen Artikel 253 der Schweizerischen Strafprozessordnung vom 5.
 Oktober 2007;
 auf Antrag des Departements für Gesundheit, Soziales und Kultur,
@@ -33,15 +32,17 @@ Die Bezirksärztinnen und Bezirksärzte unterstehen dem Kantonsarzt bzw.
 der Kantonsärztin.
 1
 
-Ein Bezirksarzt oder eine Bezirksärztin kann für mehrere Bezirke zuständig sein.
+Ein Bezirksarzt oder eine Bezirksärztin kann für mehrere Bezirke zuständig
+sein.
 2
 
-Er oder sie muss gemäss Bundesgesetzgebung und den Vorgaben des
-rechtsmedizinischen Dienstes der Walliser Staatsanwaltschaft eine Weiterbildung in Rechtsmedizin absolvieren.
 3
 
-Der Staat haftet subsidiär für seine beziehungsweise ihre Amtshandlungen.
+…*
+
 4
+
+Der Staat haftet subsidiär für seine beziehungsweise ihre Amtshandlungen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -54,20 +55,20 @@ des Gesetzes über das Personal des Staates Wallis vom 19. November
 2010.
 1
 
-Sie werden vom Staatsrat für die Dauer einer Verwaltungsperiode ernannt.
 2
 
-Jeder Rücktritt während der Amtszeit muss dem Staatsrat unterbreitet
-werden.
+Sie werden vom Staatsrat für die Dauer einer Verwaltungsperiode ernannt.
+
+Jeder Rücktritt während der Amtszeit muss dem Staatsrat unterbreitet werden.
 3
 
 Art. 3
-Die Bezirksärztinnen und Bezirksärzte arbeiten mit der Dienststelle für
-Gesundheitswesen zusammen.
+Die Bezirksärztinnen und Bezirksärzte arbeiten mit der Dienststelle für Gesundheitswesen zusammen.
 1
 
-Im Rahmen der bezirksärztlichen Tätigkeiten ist er oder sie an die von der
-Walliser Staatsanwaltschaft und dem rechtsmedizinischen Dienst vorgeschriebenen Richtlinien gebunden.
+Bei der Erfüllung rechtsmedizinischer Aufgaben, kann der Kantonsarzt der
+rechtsmedizinischen Abteilung des Zentralinstituts der Walliser Spitäler
+(ZIWS), Bezirksärzte zur Verfügung stellen. *
 2
 
 Art. 4
@@ -78,28 +79,28 @@ Schutz der öffentlichen Gesundheit insbesondere bei Katastrophen, übertragbare
 Art. 5
 Die Bezirksärztinnen und Bezirksärzte arbeiten im Bereich der Meldung
 und Bekämpfung von übertragbaren Krankheiten mit dem Kantonsarzt oder
-der Kantonsärztin und der Abteilung für Infektionskrankheiten des Zentralinstituts der Walliser Spitäler (ZIWS) zusammen.
+der Kantonsärztin und der kantonalen Abteilung für Infektionskrankheiten
+des Zentralinstituts der Walliser Spitäler (ZIWS) zusammen. *
 1
 
 Art. 6
 Die Bezirksärztinnen und Bezirksärzte arbeiten bei Todesfeststellungen
-und Autopsien mit dem Kantonsarzt oder der Kantonsärztin und dem
-rechtsmedizinischen Dienst des Zentralinstituts der Walliser Spitäler (ZIWS)
-zusammen.
+und Autopsien mit dem Kantonsarzt oder der Kantonsärztin, und mit dessen
+Zustimmung mit der rechtsmedizinischen Abteilung des Zentralinstituts der
+Walliser Spitäler (ZIWS). *
 1
 
 2
 
 811.110
 Art. 7
-Die Dienststelle für Gesundheitswesen kann den Bezirksärztinnen und
-Bezirksärzten weitere Aufgaben wie Untersuchungen, Kontrollen und/oder
-Gutachten übertragen.
+Die Dienststelle für Gesundheitswesen kann den Bezirksärztinnen und Bezirksärzten weitere Aufgaben wie Untersuchungen, Kontrollen und/oder Gutachten übertragen.
 1
 
 Art. 8
-Der Bezirksarzt bzw. die Bezirksärztin unterstützt den Kantonsarzt oder
-die Kantonsärztin bei bewilligten Exhumierungen und achtet auf die Anwendung der Gesundheitsmassnahmen in solchen Fällen.
+Der Bezirksarzt bzw. die Bezirksärztin unterstützt den Kantonsarzt oder die
+Kantonsärztin bei bewilligten Exhumierungen und achtet auf die Anwendung
+der Gesundheitsmassnahmen in solchen Fällen.
 1
 
 Er oder sie kann sich ausnahmsweise von einem Arztkollegen oder einer
@@ -111,9 +112,10 @@ Arztkollegin vertreten lassen.
 Die Kosten gehen zu Lasten des Gesuchstellers bzw. der Gesuchstellerin.
 
 Art. 9
-Der Kantonsarzt oder die Kantonsärztin kann den Bezirksärztinnen und
-Bezirksärzten namentlich bei der Bekämpfung von übertragbaren Krankheiten in Anwendung der Bestimmungen des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September
-2012 (Epidemiengesetz, EpG) besondere Kompetenzen übertragen.
+Der Kantonsarzt oder die Kantonsärztin kann den Bezirksärztinnen und Bezirksärzten namentlich bei der Bekämpfung von übertragbaren Krankheiten
+in Anwendung der Bestimmungen des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September 2012
+(Epidemiengesetz, EpG) sowie für einige Aufgaben bei rechtsmedizinischen
+Angelegenheiten, besondere Kompetenzen übertragen. *
 1
 
 Art. 10
@@ -123,7 +125,8 @@ Kantonsgebiet tätig ist.
 1
 
 Art. 11
-Der Kantonsarzt beziehungsweise die Kantonsärztin kann die Bezirksärzte und Bezirksärztinnen in besonderen Lagen einberufen.
+Der Kantonsarzt beziehungsweise die Kantonsärztin kann die Bezirksärzte
+und Bezirksärztinnen in besonderen Lagen einberufen.
 1
 
 Art. 12
@@ -137,7 +140,8 @@ Art. 13
 
 Aufhebungsbestimmungen und Inkrafttreten
 
-Alle diesem Beschluss widersprechenden Bestimmungen werden aufgehoben, namentlich der Beschluss betreffend die Befugnisse der Bezirksärzte vom 9. Januar 1968.
+Alle diesem Beschluss widersprechenden Bestimmungen werden aufgehoben, namentlich der Beschluss betreffend die Befugnisse der Bezirksärzte
+vom 9. Januar 1968.
 1
 
 Das Departement wird mit dem Vollzug des vorliegenden Beschlusses beauftragt und tritt mit der Veröffentlichung im Amtsblatt in Kraft.
@@ -150,18 +154,43 @@ Das Departement wird mit dem Vollzug des vorliegenden Beschlusses beauftragt und
 Änderungstabelle - Nach Beschluss
 Beschluss
 27.08.2014
+28.08.2019
+28.08.2019
+28.08.2019
+28.08.2019
+28.08.2019
 
 Inkrafttreten
 05.09.2014
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 
 Element
 Erlass
+Art. 1 Abs. 3
+Art. 3 Abs. 2
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 9 Abs. 1
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 36/2014
+RO/AGS 2019-075
+RO/AGS 2019-075
+RO/AGS 2019-075
+RO/AGS 2019-075
+RO/AGS 2019-075
 
 5
 
@@ -170,17 +199,42 @@ BO/Abl. 36/2014
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 3
+Art. 3 Abs. 2
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 9 Abs. 1
 
 6
 
 Beschluss
 27.08.2014
+28.08.2019
+28.08.2019
+28.08.2019
+28.08.2019
+28.08.2019
 
 Inkrafttreten
 05.09.2014
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 36/2014
+RO/AGS 2019-075
+RO/AGS 2019-075
+RO/AGS 2019-075
+RO/AGS 2019-075
+RO/AGS 2019-075
