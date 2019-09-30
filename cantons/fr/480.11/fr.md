@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2019-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/6051/show_as_json"
+version: "2019-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/6106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les affaires culturelles
 
 (RAC)
 
-du 10.12.2007 (version entrée en vigueur le 01.06.2019)
+du 10.12.2007 (version entrée en vigueur le 01.10.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -182,7 +182,8 @@ Arrête:
 - c) de contribuer au financement de manifestations culturelles qui revêtent un caractère extraordinaire ou qui sont organisées par l'Etat;
 - d) de contribuer en particulier aux programmes culturels ainsi qu'à l'acquisition, à la rénovation ou au remplacement d'installations de salles de spectacles d'importance régionale sises à l'extérieur des communes de l'association Coriolis Infrastructures, dans les limites des contributions allouées par les maisons de jeu;
 - e) de subventionner des investissements d'institutions culturelles d'importance cantonale créées sur l'initiative de l'Etat, lesquelles répondent à la mission et aux priorités de soutien à la création artistique de l'Etat, à la sauvegarde du patrimoine artistique cantonal ou à la stratégie culturelle du Conseil d'Etat;
-- f) de contribuer à des projets ciblés et temporaires d'importance cantonale visant à développer en particulier les liens entre la culture et les domaines de l'économie, de la science et de l'innovation, de la société et du tourisme, lesquels répondent à la stratégie culturelle du Conseil d'Etat.
+- f) de contribuer à des projets ciblés et temporaires d'importance cantonale visant à développer en particulier les liens entre la culture et les domaines de l'économie, de la science et de l'innovation, de la société et du tourisme, lesquels répondent à la stratégie culturelle du Conseil d'Etat;
+- g) de promouvoir la relève d'artistes de talent (art. 34a ss).
 
 ###### Art. 16 Ressources
 
@@ -333,6 +334,73 @@ Arrête:
 
 <sup>2</sup> L'article 31 est applicable par analogie.
 
+## 2.9 Programme «sports-arts-formation»
+
+###### Art. 34a But et organisation
+
+<sup>1</sup> L'Etat met en œuvre un programme «sports-arts-formation», piloté par le Service du sport, permettant aux jeunes artistes de talent de concilier leur formation scolaire et la pratique d'un art de haut niveau.
+
+<sup>2</sup> La Direction détermine la procédure d'admission, les mesures ainsi que l'organisation du programme.
+
+<sup>3</sup> Les mesures scolaires du programme ressortissent à la législation scolaire.
+
+###### Art. 34b Conditions d'admission
+
+<sup>1</sup> Le programme est, en principe, réservé aux élèves du degré secondaire, pratiquant un art reconnu par la Direction.
+
+<sup>2</sup> Peuvent être admis au programme les jeunes artistes de talent qui remplissent en outre les conditions suivantes:
+
+- a) être affiliés à une formation préprofessionnelle reconnue par la Direction;
+- b) avoir atteint un haut niveau artistique selon les critères fixés par le Service de la culture;
+- c) exercer leur art à concurrence de dix heures de pratique hebdomadaires au minimum;
+- d) présenter des résultats scolaires suffisants;
+- e) attester un suivi médical.
+
+###### Art. 34c Demande
+
+<sup>1</sup> La demande doit être adressée au Service du sport jusqu'au 15 février précédant l'année scolaire suivante.
+
+<sup>2</sup> Après avoir consulté le Service de la culture, le Service du sport examine si toutes les conditions de l'article 34b sont remplies et transmet son préavis à la direction d'école compétente.
+
+###### Art. 34d Décision
+
+<sup>1</sup> La direction de l'école décide de l'admission d'un ou d'une élève au programme, en tenant compte du préavis du Service du sport.
+
+<sup>2</sup> Elle est habilitée à conclure une convention avec la personne admise, fixant les mesures convenues, les devoirs spécifiques relatifs au suivi scolaire et à la pratique de l'art ainsi que les conséquences possibles de leur inobservation.
+
+<sup>3</sup> La décision d'admission au programme n'est valable que pour la durée d'une année scolaire et peut être renouvelée, le cas échéant, si les conditions fixées par l'article 34b sont remplies et si les engagements de la convention ont été pleinement respectés.
+
+###### Art. 34e Prise en charge de frais d'écolage dans un autre canton – Conditions
+
+<sup>1</sup> Lorsque, à défaut de structures de formation artistique cantonales reconnues par la Direction, le lieu de formation, à haut niveau, à un art se situe dans un autre canton, l'Etat peut contribuer aux frais d'école de jeunes artistes de talent.
+
+<sup>2</sup> Peuvent bénéficier d'une aide selon l'alinéa 1 les jeunes artistes de talent qui remplissent en outre les conditions suivantes:
+
+- a) être affiliés à une formation préprofessionnelle reconnue par la Direction;
+- b) avoir atteint un haut niveau artistique selon les critères fixés par le Service de la culture;
+- c) exercer leur art à concurrence de dix heures de pratique hebdomadaires au minimum;
+- d) présenter des résultats scolaires suffisants;
+- e) remplir les conditions d'admission du canton de domicile et du canton d'accueil pour le degré scolaire correspondant;
+- f) être domiciliés légalement dans le canton de Fribourg depuis deux ans;
+- g) attester un suivi médical;
+- h) démontrer que leurs possibilités financières ou celles de leurs parents, de leur conjoint ou conjointe ou de leur partenaire enregistré‑e et d'autres personnes légalement tenues à leur entretien ne suffisent pas à couvrir les frais d'écolage dans un autre canton.
+
+<sup>3</sup> Sont réservées les conditions particulières des conventions scolaires régionales et intercantonales en matière de fréquentation d'une école dans un canton autre que celui de domicile.
+
+###### Art. 34f Prise en charge de frais d'écolage dans un autre canton – Demande
+
+<sup>1</sup> La demande doit être adressée au Service du sport, jusqu'au 15 février précédant l'année scolaire suivante.
+
+<sup>2</sup> Après avoir consulté le Service de la culture, le Service du sport examine si toutes les conditions de l'article 34e sont remplies et transmet son préavis à la Direction.
+
+###### Art. 34g Prise en charge de frais d'écolage dans un autre canton – Décision
+
+<sup>1</sup> La Direction décide du principe et du montant de la prise en charge des frais d'écolage dans un autre canton.
+
+<sup>2</sup> Le montant de l'aide ne peut pas dépasser les contributions cantonales fixées par les conventions scolaires régionales et intercantonales en matière de fréquentation d'une école dans un canton autre que celui de domicile pour le degré scolaire et la filière de formation correspondants.
+
+<sup>3</sup> La décision de participation aux frais d'écolage n'est valable que pour la durée d'une année solaire et peut être renouvelée, le cas échéant, si toutes les conditions de l'article 34e sont remplies.
+
 # 3 Dispositions finales
 
 ###### Art. 35 Abrogation
@@ -361,6 +429,15 @@ Arrête:
 | 27.06.2017 | Art. 4a | introduit | 01.07.2017 | 2017_058 |
 | 28.05.2019 | Art. 15 al. 1, e) | introduit | 01.06.2019 | 2019_037 |
 | 28.05.2019 | Art. 15 al. 1, f) | introduit | 01.06.2019 | 2019_037 |
+| 24.09.2019 | Art. 15 al. 1, g) | introduit | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Section 2.9 | introduit | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34a | introduit | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34b | introduit | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34c | introduit | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34d | introduit | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34e | introduit | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34f | introduit | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34g | introduit | 01.10.2019 | 2019_077 |
 
 # Tableau des modifications – Par article
 
@@ -376,5 +453,14 @@ Arrête:
 | Art. 15 | modifié | 13.09.2011 | 01.10.2011 | 2011_073 |
 | Art. 15 al. 1, e) | introduit | 28.05.2019 | 01.06.2019 | 2019_037 |
 | Art. 15 al. 1, f) | introduit | 28.05.2019 | 01.06.2019 | 2019_037 |
+| Art. 15 al. 1, g) | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |
 | Art. 18 | modifié | 21.09.2010 | 01.07.2010 | 2010_097 |
 | Art. 25 | modifié | 22.02.2011 | 01.01.2011 | 2011_016 |
+| Section 2.9 | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34a | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34b | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34c | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34d | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34e | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34f | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34g | introduit | 24.09.2019 | 01.10.2019 | 2019_077 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2019-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/6051/show_as_json"
+version: "2019-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/6106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die kulturellen Angelegenheiten
 
 (KAR)
 
-vom 10.12.2007 (Fassung in Kraft getreten am 01.06.2019)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.10.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -182,7 +182,8 @@ beschliesst:
 - c) kulturelle Veranstaltungen, die einen ausserordentlichen Charakter haben oder vom Staat organisiert werden, finanziell zu unterstützen;
 - d) namentlich die Kulturprogramme sowie den Erwerb, die Erneuerung oder Ersetzung von Einrichtungen in Gastspielhäusern von regionaler Bedeutung ausserhalb der Gemeinden des Vereins Coriolis Infrastructures finanziell zu unterstützen, sofern diese Unterstützung durch die Beiträge der Spielbanken gedeckt ist;
 - e) Investitionen kultureller Institutionen von kantonaler Bedeutung, die auf Initiative des Staates geschaffen wurden und die mit den Aufgaben und Prioritäten der Unterstützung des künstlerischen Schaffens durch den Staat, dem Schutz des kantonalen Kunsterbes oder der Kulturstrategie des Staatsrats in Einklang stehen, zu fördern;
-- f) sich an bestimmten, befristeten Projekten von kantonaler Bedeutung zu beteiligen, die vor allem darauf abzielen, die Beziehungen zwischen Kultur und den Bereichen Wirtschaft, Wissenschaft und Innovation, Gesellschaft und Tourismus zu vertiefen, und die im Einklang mit der Kulturstrategie des Staatsrats stehen.
+- f) sich an bestimmten, befristeten Projekten von kantonaler Bedeutung zu beteiligen, die vor allem darauf abzielen, die Beziehungen zwischen Kultur und den Bereichen Wirtschaft, Wissenschaft und Innovation, Gesellschaft und Tourismus zu vertiefen, und die im Einklang mit der Kulturstrategie des Staatsrats stehen;
+- g) Nachwuchskünstlerinnen und Nachwuchskünstler zu fördern (Art. 34a ff.).
 
 ###### Art. 16 Finanzierungsmittel
 
@@ -333,6 +334,73 @@ beschliesst:
 
 <sup>2</sup> Der Artikel 31 ist sinngemäss anwendbar.
 
+## 2.9 Förderprogramm «Sport-Kunst-Ausbildung»
+
+###### Art. 34a Zweck und Organisation
+
+<sup>1</sup> Der Staat schafft ein Förderprogramm «Sport-Kunst-Ausbildung» unter der Leitung des Amts für Sport, das jungen Kunsttalenten erlauben soll, ihre schulische Ausbildung mit der Ausübung einer Kunst auf hohem Niveau zu verbinden.
+
+<sup>2</sup> Die Direktion legt das Zulassungsverfahren, die Massnahmen und die Organisation des Förderprogramms fest.
+
+<sup>3</sup> Die schulischen Massnahmen des Förderprogramms werden in der Schulgesetzgebung geregelt.
+
+###### Art. 34b Zulassungsbedingungen
+
+<sup>1</sup> Grundsätzlich ist das Förderprogramm den Schülerinnen und Schülern der Sekundarstufe vorbehalten, die eine von der Direktion anerkannte Kunst ausüben.
+
+<sup>2</sup> Zum Förderprogramm zugelassen werden können junge Kunsttalente, sofern sie ausserdem folgende Voraussetzungen erfüllen:
+
+- a) Sie absolvieren einen von der Direktion anerkannten berufsvorbereitenden Bildungsgang.
+- b) Sie erreichen das erforderliche künstlerische Leistungsniveau nach den vom Amt für Kultur festgelegten Kriterien.
+- c) Sie üben ihre Kunst während mindestens zehn Stunden pro Woche aus.
+- d) Sie erzielen genügende Schulresultate.
+- e) Sie werden nachweislich medizinisch betreut.
+
+###### Art. 34c Gesuch
+
+<sup>1</sup> Das Gesuch muss jeweils bis zum 15. Februar vor Beginn des folgenden Schuljahres an das Amt für Sport gerichtet werden.
+
+<sup>2</sup> Nach Rücksprache mit dem Amt für Kultur prüft das Amt für Sport, ob alle Voraussetzungen gemäss Artikel 34b erfüllt sind, und teilt seine Stellungnahme der zuständigen Schuldirektion mit.
+
+###### Art. 34d Entscheid
+
+<sup>1</sup> Die Schuldirektion entscheidet unter Berücksichtigung der Stellungnahme des Amtes für Sport über die Zulassung einer Schülerin oder eines Schülers zum Förderprogramm.
+
+<sup>2</sup> Sie kann mit der zugelassenen Person eine Vereinbarung abschliessen, in der die vorgesehenen Massnahmen, die besonderen Pflichten beim Schulbesuch und bei der Ausübung der Kunst sowie die möglichen Folgen einer Missachtung dieser Pflichten festgelegt werden.
+
+<sup>3</sup> Der Entscheid über die Zulassung zum Programm ist nur für ein Schuljahr gültig und kann gegebenenfalls verlängert werden, wenn alle Voraussetzungen gemäss Artikel 34b erfüllt sind und die Verpflichtungen der Vereinbarung vollumfänglich eingehalten wurden.
+
+###### Art. 34e Übernahme von Schulkosten in einem anderen Kanton – Voraussetzungen
+
+<sup>1</sup> Befindet sich der Ausübungsort einer Kunst auf hohem Niveau in einem anderen Kanton, da im Kanton Freiburg keine von der Direktion anerkannten künstlerischen Ausbildungsstrukturen vorhanden sind, so kann der Staat Beiträge an die Schulkosten von jungen Kunsttalenten leisten.
+
+<sup>2</sup> Einen Beitrag gemäss Absatz 1 können junge Kunsttalente erhalten, die ausserdem folgende Voraussetzungen erfüllen:
+
+- a) Sie absolvieren einen von der Direktion anerkannten berufsvorbereitenden Bildungsgang.
+- b) Sie erreichen das erforderliche künstlerische Leistungsniveau nach den vom Amt für Kultur festgelegten Kriterien.
+- c) Sie üben ihre Kunst während mindestens zehn Stunden pro Woche aus.
+- d) Sie erzielen genügende Schulresultate.
+- e) Sie erfüllen die Zulassungsvoraussetzungen des Wohnsitzkantons und des Aufnahmekantons für die entsprechende Schulstufe.
+- f) Sie haben ihren gesetzlichen Wohnsitz seit zwei Jahren im Kanton Freiburg.
+- g) Sie werden nachweislich medizinisch betreut.
+- h) Die finanziellen Möglichkeiten der gesuchstellenden Person, ihrer Eltern, ihres Ehegatten oder ihrer Ehegattin, ihres eingetragenen Partners oder ihrer eingetragenen Partnerin oder anderer gesetzlich zu ihrem Unterhalt verpflichteter Personen reichen nachweislich nicht aus, um die Schulkosten in einem anderen Kanton zu decken.
+
+<sup>3</sup> Vorbehalten sind die besonderen Bestimmungen der regionalen und interkantonalen Schulvereinbarungen über den Schulbesuch ausserhalb des Wohnsitzkantons.
+
+###### Art. 34f Übernahme von Schulkosten in einem anderen Kanton – Gesuch
+
+<sup>1</sup> Das Gesuch muss jeweils bis zum 15. Februar vor Beginn des folgenden Schuljahres an das Amt für Sport gerichtet werden.
+
+<sup>2</sup> Nach Rücksprache mit dem Amt für Kultur prüft das Amt für Sport, ob alle Voraussetzungen gemäss Artikel 34e erfüllt sind, und teilt seine Stellungnahme der Direktion mit.
+
+###### Art. 34g Übernahme von Schulkosten in einem anderen Kanton – Entscheid
+
+<sup>1</sup> Die Direktion entscheidet über den Grundsatz der Beitragsleistung und die Höhe des Beitrags an die Schulkosten in einem anderen Kanton.
+
+<sup>2</sup> Der Beitrag darf die Kantonsbeiträge für die entsprechende Schulstufe oder den entsprechenden Ausbildungsgang, die in den regionalen und interkantonalen Schulvereinbarungen für den Schulbesuch ausserhalb des Wohnkantons festgelegt werden, nicht überschreiten.
+
+<sup>3</sup> Der Entscheid über die Beitragsleistung an die Schulkosten ist nur für ein Schuljahr gültig und kann gegebenenfalls verlängert werden, wenn alle Voraussetzungen gemäss Artikel 34e erfüllt sind.
+
 # 3 Schlussbestimmungen
 
 ###### Art. 35 Aufhebung bisherigen Rechts
@@ -361,6 +429,15 @@ beschliesst:
 | 27.06.2017 | Art. 4a | eingefügt | 01.07.2017 | 2017_058 |
 | 28.05.2019 | Art. 15 Abs. 1, e) | eingefügt | 01.06.2019 | 2019_037 |
 | 28.05.2019 | Art. 15 Abs. 1, f) | eingefügt | 01.06.2019 | 2019_037 |
+| 24.09.2019 | Art. 15 Abs. 1, g) | eingefügt | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Abschnitt 2.9 | eingefügt | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34a | eingefügt | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34b | eingefügt | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34c | eingefügt | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34d | eingefügt | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34e | eingefügt | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34f | eingefügt | 01.10.2019 | 2019_077 |
+| 24.09.2019 | Art. 34g | eingefügt | 01.10.2019 | 2019_077 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -376,5 +453,14 @@ beschliesst:
 | Art. 15 | geändert | 13.09.2011 | 01.10.2011 | 2011_073 |
 | Art. 15 Abs. 1, e) | eingefügt | 28.05.2019 | 01.06.2019 | 2019_037 |
 | Art. 15 Abs. 1, f) | eingefügt | 28.05.2019 | 01.06.2019 | 2019_037 |
+| Art. 15 Abs. 1, g) | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
 | Art. 18 | geändert | 21.09.2010 | 01.07.2010 | 2010_097 |
 | Art. 25 | geändert | 22.02.2011 | 01.01.2011 | 2011_016 |
+| Abschnitt 2.9 | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34a | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34b | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34c | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34d | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34e | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34f | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
+| Art. 34g | eingefügt | 24.09.2019 | 01.10.2019 | 2019_077 |
