@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/129322/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/129324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ tion der Hilfeempfänger in die Gesellschaft dienen.
 Sozialhilfeleistungen in besonderen Vereinbarungen fest.
 3 Bei der Bemessung und Ausgestaltung der Sozialhilfe berücksichtigen sie die Arbeits- und weiteren Gegenleistungen angemessen.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 1
 
@@ -141,7 +141,7 @@ a. Gewährleistung der persönlichen Hilfe,
 b. Durchführung der wirtschaftlichen Hilfe,
 c. Berichterstattung an die Oberbehörden,
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 b. Aufgaben
 
@@ -227,21 +227,23 @@ Hause sicherzustellen.
 3 Kindern und Jugendlichen ist eine ihren Bedürfnissen angepasste
 Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende
 persönliche Förderung und Ausbildung zu ermöglichen.
+4 Während einer Ausbildung auf Tertiärstufe werden nur in Ausnahmefällen wirtschaftliche Hilfe gewährt und ausbildungsbedingte Kosten übernommen.32
 § 16.25 1 Die wirtschaftliche Hilfe wird in Bargeld, in Form eines Formen
 Checks oder durch Überweisung auf ein Post- oder Bankkonto des
 Hilfesuchenden ausgerichtet.
 2 Sie kann auf andere Weise erbracht werden, wenn es die Umstände
 rechtfertigen.
-3 Die bei der Bemessung der wirtschaftlichen Hilfe berücksichtigte
-Miete mit Nebenkosten kann der Gläubigerin oder dem Gläubiger in
-jedem Fall direkt überwiesen werden.31
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 5
 
 851.1
 
 Sozialhilfegesetz (SHG)
+
+3 Die bei der Bemessung der wirtschaftlichen Hilfe berücksichtigte
+Miete mit Nebenkosten kann der Gläubigerin oder dem Gläubiger in
+jedem Fall direkt überwiesen werden.31
 
 Gesuche
 um Kostengutsprache
@@ -279,16 +281,15 @@ auch über Ansprüche gegenüber Dritten,
 b. die finanziellen Verhältnisse von Angehörigen, die mit ihm zusammenleben oder ihm gegenüber unterhalts- oder unterstützungspflichtig sind,
 c. die finanziellen Verhältnisse von anderen Personen, die mit ihm
 zusammenleben, soweit die Auskunft für die Erfüllung der gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist,
-d. seine persönlichen Verhältnisse und diejenigen der in lit. b und c
-genannten Personen, soweit die Auskunft für die Erfüllung der
-gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist.
-
 6
 
 Sozialhilfegesetz (SHG)
 
 851.1
 
+d. seine persönlichen Verhältnisse und diejenigen der in lit. b und c
+genannten Personen, soweit die Auskunft für die Erfüllung der
+gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist.
 2 Der Hilfesuchende gewährt Einsicht in seine Unterlagen, soweit
 dies für die Erfüllung der gesetzlichen Aufgaben der Sozialhilfe geeignet und erforderlich ist.
 3 Der Hilfesuchende meldet unaufgefordert Veränderungen der
@@ -299,7 +300,6 @@ benötigt, wenn Zweifel an der Richtigkeit oder Vollständigkeit der
 Angaben oder Unterlagen bestehen.
 5 Die Fürsorgebehörde informiert den Hilfesuchenden und die weiteren in Abs. 1 genannten Personen in der Regel vorgängig über Auskünfte, die über sie eingeholt werden. In Fällen von Abs. 4 kann die
 Information auch nachträglich erfolgen.
-
 § 19.16 1 Die Leistung wirtschaftlicher Hilfe kann davon abhängig Übergang von
 gemacht werden, dass der Hilfesuchende bestehende oder künftige Ansprüchen
 vermögensrechtliche Ansprüche gegenüber Dritten bis zur Höhe der
@@ -317,17 +317,21 @@ wenn diese Vermögenswerte realisierbar werden.
 verbunden werden, die sich auf die richtige Verwendung der Beiträge Weisungen
 beziehen oder geeignet sind, die Lage des Hilfeempfängers und seiner
 Angehörigen zu verbessern.
-§ 22.27 Die Fürsorgebehörde benachrichtigt die Kindes- und Weitere
-Erwachsenenschutzbehörde (KESB), wenn aus gesundheitlichen oder Massnahmen
-andern im Interesse des Hilfeempfängers oder seiner Angehörigen liegenden Gründen weitere Massnahmen notwendig werden.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 7
 
 851.1
 
 Sozialhilfegesetz (SHG)
+
+Weitere
+Massnahmen
+
+§ 22.27 Die Fürsorgebehörde benachrichtigt die Kindes- und
+Erwachsenenschutzbehörde (KESB), wenn aus gesundheitlichen oder
+andern im Interesse des Hilfeempfängers oder seiner Angehörigen liegenden Gründen weitere Massnahmen notwendig werden.
 
 Widerstand
 des Unterhaltspflichtigen
@@ -366,22 +370,17 @@ zweite Frist zur Annahme der Arbeit beziehungsweise zur Geltendmachung des Ersat
 2 Die berechtigten Interessen von Minderjährigen sind angemessen
 zu berücksichtigen.
 
-III. Verwandtenunterstützung und Rückerstattung
-Verwandtenunterstützung
-
-§ 25. 1 Die Fürsorgebehörde prüft, ob gemäss Art. 328 und 329
-ZGB5 Verwandte zur Unterstützung des Hilfeempfängers verpflichtet
-sind.
-
 8
 
 Sozialhilfegesetz (SHG)
 
 851.1
 
+III. Verwandtenunterstützung und Rückerstattung
+§ 25. 1 Die Fürsorgebehörde prüft, ob gemäss Art. 328 und 329 VerwandtenZGB5 Verwandte zur Unterstützung des Hilfeempfängers verpflichtet unterstützung
+sind.
 2 Wenn es die Verhältnisse rechtfertigen, kann sie die Pflichtigen
 zur Hilfe auffordern und zwischen ihnen und dem Hilfeempfänger vermitteln.
-
 § 26.20 Zur Rückerstattung von wirtschaftlicher Hilfe ist verpflich- Rückerstattung
 tet, wer
 a. Bei unrechta. diese unter unwahren oder unvollständigen Angaben erwirkt hat oder mässigem
@@ -409,16 +408,17 @@ Nachlass
 erstattung der wirtschaftlichen Hilfe gegenüber seinem Nachlass.
 2 Bei der Geltendmachung des Rückerstattungsanspruchs sind die
 Verhältnisse der Erben angemessen zu berücksichtigen.
-§ 29. Rückerstattungsforderungen sind unverzinslich, ausgenom- d. Unverzinslichkeit
-men bei unrechtmässigem Bezug.
-
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 9
 
 851.1
 
 Sozialhilfegesetz (SHG)
+
+d. Unverzinslichkeit
+
+§ 29. Rückerstattungsforderungen sind unverzinslich, ausgenommen bei unrechtmässigem Bezug.
 
 e. Verjährung
 
@@ -473,17 +473,18 @@ und Partner26
 
 § 36.21 1 Jeder Ehegatte, jede eingetragene Partnerin und jeder
 eingetragene Partner hat einen eigenen Wohnsitz.
-2 Für die Regelung der Kostenersatzpflicht des Staates ist bei
-gemeinsamem Wohnsitz der Ehegatten oder der Partnerinnen oder
-Partner mit unterschiedlicher Wohnsitzdauer die längere massgebend.
-Lösen sie den gemeinsamen Wohnsitz auf, so wird ihnen die bisherige
-Wohnsitzdauer angerechnet.
 
 10
 
 Sozialhilfegesetz (SHG)
 
 851.1
+
+2 Für die Regelung der Kostenersatzpflicht des Staates ist bei
+gemeinsamem Wohnsitz der Ehegatten oder der Partnerinnen oder
+Partner mit unterschiedlicher Wohnsitzdauer die längere massgebend.
+Lösen sie den gemeinsamen Wohnsitz auf, so wird ihnen die bisherige
+Wohnsitzdauer angerechnet.
 
 § 37.27 1 Das minderjährige Kind teilt, unabhängig von seinem d. MinderAufenthaltsort, den Wohnsitz der Eltern oder jenes Elternteils, unter jährige Kinder
 dessen elterlicher Sorge es steht.
@@ -515,7 +516,7 @@ lassen, aus der Gemeinde wegzuziehen.
 Anwesenheitsbewilligungen sowie über die Aus- oder Wegweisung
 und die Heimschaffung vorbehalten.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 11
 
@@ -610,7 +611,7 @@ gewährter wirtschaftlicher Hilfe, über Abtretungen und Auszahlungen Sozialhilf
 gemäss § 19 sowie über die Realisierung von Vermögenswerten gemäss
 § 20.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 13
 
@@ -701,7 +702,7 @@ sind, sowie für ungedeckte Betriebskosten aus Rechnungsjahren, die
 vor diesem Zeitpunkt begonnen haben, werden keine Staatsbeiträge
 geleistet.
 
-1. 1. 19 - 103
+1. 10. 19 - 106
 
 15
 
@@ -784,6 +785,8 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 seit 1. März 2018.
 31 Eingefügt durch G vom 23. April 2018 (OS 73, 597; ABl 2017-05-12). In Kraft
 seit 1. Januar 2019.
-1. 1. 19 - 103
+32 Eingefügt durch G vom 21. Januar 2019 (OS 74, 506; ABl 2018-10-05). In Kraft
+seit 1. Oktober 2019.
+1. 10. 19 - 106
 
 17
