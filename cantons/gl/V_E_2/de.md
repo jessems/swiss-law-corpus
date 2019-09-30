@@ -1,167 +1,160 @@
 ---
 jurisdiction: "GL"
 number: "V E/2"
-title: "Verordnung über das Militärwesen und die weiteren Aufgaben der Landesverteidigung"
+title: "Verordnung über das Militärwesen"
 lang: "de"
-version: "1988-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20E/2/versions/1146/show_as_json"
+version: "2019-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20E/2/versions/2122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7308"
 format: "lexwork"
 ---
 
 V E/2
 
-Verordnung über das Militärwesen und die weiteren Aufgaben der Landesverteidigung[^1]
+Verordnung über das Militärwesen
 
-Vom 11.01.1961 (Stand 01.01.1988)
+(Militärverordnung, MV)
 
-Der Landrat des Kantons Glarus erlässt
+Vom 28.08.2019 (Stand 01.10.2019)
 
-gestützt auf die Artikel 18–21 der Bundesverfassung sowie Artikel 44 Ziffer 2 der Kantonsverfassung[^2] und in Befolgung der einschlägigen Vorschriften des Bundes, namentlich der Militärorganisation der Schweizerischen Eidgenossenschaft vom 12. April 1907 folgende Verordnung:
+Der Landrat,
 
-###### Art. 1
+gestützt auf Artikel 89 Absatz 1 Buchstabe d der Kantonsverfassung[^1], Artikel 121, 122 und 125 Absatz 1 und 2 des Militärgesetzes[^2], Artikel 189 Absatz 2, Artikel 191 Absatz 5 und Artikel 195 Absatz 4 des Militärstrafgesetzes[^3], die Verordnung über die Militärdienstpflicht[^4], die Schiessverordnung[^5] und Artikel 22 des Bundesgesetzes über die Wehrpflichtersatzabgabe[^6],
 
-<sup>1</sup> Der Regierungsrat übt die Aufsicht über das Militärwesen, die Militärverwaltung und die weiteren Belange der Landesverteidigung aus, soweit dies Sache des Kantons ist. Die Leitung dieser Aufgaben ist der Militärdirektion übertragen. Sie hat darüber zu wachen, dass die Vorschriften des Bundes und die Weisungen der Bundesbehörden vollzogen werden. Sie stellt dem Regierungsrat die erforderlichen Anträge.
+erlässt:
 
-###### Art. 2
+# 1. Allgemeines
 
-<sup>1</sup> Der Kanton Glarus bildet einen Rekrutierungs- und einen Zeughauskreis. Jede Wahlgemeinde bildet einen Sektionskreis.
+###### Art. 1 Gegenstand
 
-###### Art. 3
+<sup>1</sup> Diese Verordnung regelt das kantonale Militärwesen, insbesondere den Vollzug der bundesrechtlichen Vorschriften über die militärische Verteidigung.
 
-<sup>1</sup> Zur Hilfe in Notfällen und zur Aufrechterhaltung der inneren Ordnung verfügt der Landrat über die Wehrkraft des Kantons. In dringenden Fällen steht diese Befugnis dem Regierungsrat zu, bis der Landrat hievon Gebrauch machen kann. Im Übrigen erfolgt die Verfügung über die Wehrkraft des Kantons Glarus gemäss Artikel 44 Ziffer 15 der Kantonsverfassung.
+# 2. Organisation und Zuständigkeiten
 
-<sup>2</sup> Der Regierungsrat bezeichnet den Kommandanten eines kantonalen Truppenaufgebotes und erteilt jenem die Instruktionen; soweit ein Aufgebot vom Landrat ergeht, sind für die Instruktion dessen allfällige Weisungen zu beachten.
+###### Art. 2 Militärkreis
 
-###### Art. 4
+<sup>1</sup> Der Kanton Glarus bildet einen Militärkreis. Dieser ist in drei Sektionen aufgeteilt.
 
-<sup>1</sup> Die dem Kanton übertragene Ernennung von Offizieren und Funktionären sowie die Kommandoübertragungen trifft der Regierungsrat, soweit nicht nach Kantonsverfassung der Landrat zuständig ist.
+<sup>2</sup> Jede Gemeinde bildet eine Sektion.
 
-<sup>2</sup> Der Regierungsrat wählt eine Schiesskommission und eine Zivilschutzkommission. Diese Kommissionen unterstützen den Regierungsrat und die Militärdirektion auf den betreffenden Gebieten gemäss den Vorschriften des Bundes und des Kantons und im übrigen gemäss den Weisungen des Regierungsrates.
+###### Art. 3 Regierungsrat
 
-###### Art. 5
+<sup>1</sup> Der Regierungsrat ist zuständig für:
 
-<sup>1</sup> Dem Inhaber der Militärdirektion sind unmittelbar unterstellt der Kreiskommandant und der Zeughausverwalter, wobei letzterer in fachtechnischer Beziehung der eidgenössischen Kriegsmaterialverwaltung untersteht.
+- a. die Antragstellung zum Truppenaufgebot zur Abwehr schwerwiegender Bedrohungen der inneren Sicherheit an den Bund;
+- b. die Einverständniserklärung zur Ernennung des eidgenössischen Schiessoffiziers gegenüber dem Bund;
+- c. die Ernennung und Abberufung des Präsidiums sowie der Mitglieder der kantonalen Schiesskommission;
+- d. die Anordnung nach Artikel 29 der Schiessverordnung betreffend Schiessanlagen.
 
-<sup>2</sup> Der Kreiskommandant ist gleichzeitig Sekretär der Militärdirektion.
+<sup>2</sup> Stimmt der Bund dem Truppenaufgebot nach Absatz 1 Buchstabe a zu, informiert der Regierungsrat den Landrat so schnell als möglich über den Auftrag für den Einsatz bzw. die vorgesehenen Massnahmen.
 
-###### Art. 6
+###### Art. 4 Departement
 
-<sup>1</sup> Allgemeine Obliegenheiten der Militärdirektion sind insbesondere:
+<sup>1</sup> Das zuständige Departement übt die Aufsicht des Kantons über das kantonale Militärwesen aus.
 
-- a. die Vorbereitung der Kriegsmobilmachung im Kanton und die Überprüfung der entsprechenden Vorbereitungen in den Gemeinden;
-- b. die Durchführung angeordneter Pikettstellung, Teilkriegsmobilmachung oder allgemeiner Kriegsmobilmachung;
-- c. die Soldatenfürsorge;
-- d. die Erteilung von Bewilligungen zum Tragen der Uniform und zum Bezug von Billetten zu halber Taxe für ausserdienstliche Veranstaltungen;
-- e. der Vollzug militärischer Disziplinarstrafen sowie der Einzug von Militärgerichtskosten und Bussen;
-- f. die Einberufung kantonaler Truppen zu kantonalen Diensten gemäss den Beschlüssen des Regierungsrates;
-- g. die Angelegenheiten des Schiesswesens ausser Dienst sowie des Zivilschutzes unter Mitwirkung der betreffenden Kommissionen;
-- h. \* …
+<sup>2</sup> Es ist zuständig für:
 
-###### Art. 7
+- a. die Ernennung und die Abberufung des Kreiskommandanten oder der Kreiskommandantin;
+- b. die Anerkennung der Schiessvereine;
+- c. die Erteilung und den Widerruf der Betriebsbewilligung von Schiessanlagen für das Schiesswesen ausser Dienst.
 
-<sup>1</sup> Dem Kreiskommando obliegen:
+###### Art. 5 Kreiskommando
 
-- a. das Kontrollwesen und die Erstattung der vorgeschriebenen Meldungen und Berichte;
-- b. die Vorbereitung und Durchführung der Rekrutenaushebung;
-- c. die Vorbereitung und Durchführung der gemeindeweisen Waffen-, Bekleidungs- und Ausrüstungsinspektion, der Nachinspektion und der Entlassungsinspektion;
-- d. die Vorbereitung und Durchführung der Schiesskurse für Verbliebene;
-- e. der Erlass der Aufgebote für Schulen und Kurse;
-- f. die Auskunftserteilung an Wehrmänner in militärischen Angelegenheiten;
-- g. die unmittelbare Kontrolle der Tätigkeit der Sektionschefs;
-- h. die Erledigung der Dispensations-, Dienstverschiebungs- und Auslandsurlaubsgesuche;
-- i. die Verfügung von Disziplinarstrafen und Bussen.
+<sup>1</sup> Das Kreiskommando ist die kantonale Militärbehörde und die kantonale Behörde für die Wehrpflichtersatzabgabe gemäss den bundesrechtlichen Vorschriften über die militärische Verteidigung, soweit keine andere Stelle für diese Aufgaben als zuständig bezeichnet wird.
 
-<sup>2</sup> … \*
+<sup>2</sup> Für die Bevölkerung bzw. die Wehrpflichtigen bildet das Kreiskommando die erste Anlaufstelle in militärischen Angelegenheiten.
 
-###### Art. 8
+<sup>3</sup> Es ist insbesondere verantwortlich für:
 
-<sup>1</sup> Der Zeughausverwaltung obliegen:
+- a. die militärische Kontrollführung;
+- b. die Rekrutierung;
+- c. die ausserdienstliche Schiesspflicht;
+- d. die Wehrpflichtersatzabgabe.
 
-- a. Verwaltung und Leitung der kantonalen und eidgenössischen Zeughäuser, Militärdepots und Militärwerkstätten;
-- b. Beschaffung der kantonalen Mannschaftsausrüstung;
-- c. Magazinierung, Unterhalt und Instandhaltung der Mannschaftsausrüstung und der dazugehörenden Bewaffnung;
-- d. Magazinierung, Unterhalt und Instandhaltung des Korpsmateriales kantonaler, ausserkantonaler und eidgenössischer Stäbe und Einheiten, die im Zeughaus Glarus mobilisieren;
-- e. Magazinierung und Wartung der Reserven an Kriegsmaterial und Munition;
-- f. Verwaltung und Wartung der Tankanlagen, Oel- und Fettlager und Fouragedepots des Oberkriegskommissariates;
-- g. Verwaltung alles weiteren die Landesverteidigung betreffenden Materiales und aller Vorräte gemäss den Weisungen des Regierungsrates und der eidgenössischen Kriegsmaterialverwaltung;
-- h. Leitung der Retablierung der persönlichen Ausrüstung anlässlich der Demobilmachung von Truppen und der gemeindeweisen Inspektion sowie der Nach- und Entlassungsinspektion;
-- i. Leitung der Fassung und Rückgabe des Korpsmaterials bei Schulen und Kursen;
-- k. Vorbereitung der Kriegsmobilmachung bezüglich der Materialfassungen;
-- l. das gesamte mit den vorgehenden Obliegenheiten verbundene Rechnungswesen.
+<sup>4</sup> Das Kreiskommando ist die kantonale Behörde gemäss Militärstrafgesetz, der die Disziplinargewalt zusteht. Es ist für den Vollzug von Disziplinarstrafen zuständig.
 
-<sup>2</sup> Soweit Material und Vorräte nicht von Stellen des Bundes übernommen werden, erfolgt deren Anschaffung gemäss den Weisungen des Direktionsinhabers.
+###### Art. 6 Sektionschefs
 
-###### Art. 9
+<sup>1</sup> Die Leiter der Einwohnerkontrolle der Gemeinden stehen zugleich den Sektionen des Militärkreises als Sektionschefs vor. Für diese Aufgabe werden sie von den Gemeinden entschädigt.
 
-<sup>1</sup> Jedem Sektionskreis steht ein Sektionschef vor, der vom Regierungsrat jeweilen auf vier Jahre[^3] gewählt wird. Die Sektionschefs unterstehen unmittelbar dem Kreiskommando. Ihre Entschädigung regelt der Regierungsrat auf dem Verordnungswege. Die Artikel 24, 27, 28, 31–36 des Gesetzes über die Behörden und Beamten[^4] finden auch auf die Sektionschefs Anwendung.
+<sup>2</sup> Die Sektionschefs melden dem Kreiskommando die Daten der Stellungspflichtigen und die Mutationsdaten der Wehrpflichtigen gemäss den bundesrechtlichen Vorgaben.
 
-<sup>2</sup> Dem Sektionschef obliegen für seinen Sektionskreis:
+<sup>3</sup> Sie unterstützen das Kreiskommando bei der Erhebung der Wehrpflichtersatzabgabe und bei einer Mobilmachung.
 
-- a. die Führung der Register der Stellungspflichtigen;
-- b. die Führung der Stammkontrollen;
-- c. die Durchführung der Entscheide und Weisungen der Militärdirektion, des Kreiskommandos und der Zeughausverwaltung in allen das Militärwesen, die Militärverwaltung und die weiteren Belange der Landesverteidigung betreffenden Angelegenheiten;
-- d. die Mithilfe bei den gemeindeweisen Inspektionen;
-- e. die Vermittlung des Verkehrs zwischen den Militärbehörden und den Wehrpflichtigen;
-- f. die Auskunftserteilung an die Wehr- und Kontrollpflichtigen.
+###### Art. 7 Kantonale Schiesskommission
 
-<sup>3</sup> Die Sektionschefs haben für ihre Stellvertretung selber besorgt zu sein.
+<sup>1</sup> Die kantonale Schiesskommission unterstützt neben dem Vollzug der ihr gemäss Bundesrecht übertragenen Aufgaben das Kreiskommando bei der Erfüllung der Aufgaben im ausserdienstlichen Schiesswesen.
 
-###### Art. 10
+# 3. Zeughaus
 
-<sup>1</sup> Soweit nicht bloss persönliche Aufgebote zu erlassen sind, erfolgen die Aufgebote zu allen Diensterfüllungen durch Aufgebotsplakate und durch Publikation im kantonalen Amtsblatt.
+###### Art. 8 Leistungsvereinbarung
 
-###### Art. 11
+<sup>1</sup> Das zuständige Departement kann gegen Entgelt Leistungsvereinbarungen, insbesondere über die Bewirtschaftung und den Unterhalt von Armeematerial abschliessen.
 
-<sup>1</sup> Der Kanton gewährt Beiträge an Vereine und Organisationen, deren Zwecke der Landesverteidigung dienen und sofern es die Tätigkeit dieser Vereine und Organisationen rechtfertigt. Solche Beiträge werden von Fall zu Fall durch Beschluss des Regierungsrates festgesetzt.
+<sup>2</sup> Die Vereinbarungen unterliegen der Genehmigung durch den Regierungsrat.
 
-<sup>2</sup> Insbesondere unterstützt der Kanton das Schiesswesen ausser Dienst durch jährliche Beiträge. Zum Bezug dieser Beiträge sind die gemäss den eidgenössischen Vorschriften für das Schiesswesen ausser Dienst anerkannten Schiessvereine für diejenigen Mitglieder berechtigt, welche die obligatorischen Übungen des eidgenössischen Programmes durchgeschossen und sich am Feldsektionswettschiessen beteiligt haben. Der Beitrag für einen Schützen kann im Jahr nur einmal bezogen werden. Zu den vorgesehenen Übungen dürfen nur Ordonnanzwaffen verwendet werden. Ebenso werden Beiträge für die Jungschützen entrichtet, sofern diese die vom Bunde vorgeschriebenen Leistungen erfüllen. Der Regierungsrat kann weitere Voraussetzungen für die Beitragsleistung aufstellen.
+###### Art. 9 Zurverfügungstellung von Infrastrukturen
 
-###### Art. 12
+<sup>1</sup> Das zuständige Departement kann gegen Entgelt Vereinbarungen über die Zurverfügungstellung von militärischen Infrastrukturen abschliessen.
 
-<sup>1</sup> Das Militärpflichtersatzwesen regelt sich nach den betreffenden eidgenössischen und kantonalen Vorschriften.
+###### Art. 10 Kostendeckung
 
-###### Art. 12a \*
+<sup>1</sup> Die gemäss Artikel 8 und 9 geschlossenen Vereinbarungen haben grundsätzlich kostendeckend zu sein.
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach den einschlägigen Bestimmungen des Bundesrechts.
+# 4. Militärunterstützungsfonds
 
-<sup>2</sup> Die Militärdirektion ist Beschwerdeinstanz gegen Verfügungen des Kreiskommandos, soweit im Bundesrecht die Beschwerde an eine kantonale Instanz vorgesehen ist.
+###### Art. 11 Zweck
 
-###### Art. 12b \*
+<sup>1</sup> Unter der Bezeichnung «Militärunterstützungsfonds» besteht ein Fonds, der auf eine Liebesgaben-Sammlung für die im Neuenburger-Handel 1856/57 einberufenen Truppen und verschiedene weitere Vergabungen zurückgeht.
 
-<sup>1</sup> Soweit der Rechtsschutz nicht durch das Bundesrecht geregelt ist, gilt unter Vorbehalt von Absatz 2 das Verwaltungsrechtspflegegesetz[^5].
+<sup>2</sup> Aus diesem werden Beiträge an Personen, Organisationen oder an Projekte gewährt, die eine wesentliche Verbindung zum Militär haben, insbesondere das Schiesswesen ausser Dienst wird durch jährliche Beiträge unterstützt.
 
-<sup>2</sup> Die Militärdirektion ist erste Beschwerdeinstanz gegenüber Verfügungen des Kreiskommandos.
+###### Art. 12 Äufnung
 
-###### Art. 13
+<sup>1</sup> Die Erträge aus Bussen, die im Zusammenhang mit dem Vollzug der bundesrechtlichen Vorschriften über die militärische Verteidigung ergehen, werden dem Militärunterstützungsfonds gutgeschrieben.
 
-<sup>1</sup> Diese Verordnung tritt mit ihrem Erlass in Kraft und ersetzt diejenige vom 13. Februar 1923[^6] mit seitherigen Aenderungen.
+###### Art. 13 Gewährung der Beiträge
 
-N 25 1546
+<sup>1</sup> Der Regierungsrat regelt die weiteren Einzelheiten, insbesondere die Zuständigkeiten und Voraussetzungen für die Gewährung der Beiträge aus dem Militärunterstützungsfonds.
+
+# 5. Rechtsschutz
+
+###### Art. 14 Disziplinarwesen
+
+<sup>1</sup> Disziplinarentscheide des Kreiskommandos gemäss Militärstrafgesetz können mit Disziplinarbeschwerde beim zuständigen Departement angefochten werden. Rechtsmittel und Verfahren richten sich nach Militärstrafgesetz.
+
+###### Art. 15 Wehrpflichtersatzabgabe
+
+<sup>1</sup> Das Verwaltungsgericht ist die kantonale Rekurskommission gemäss Bundesgesetz über die Wehrpflichtersatzabgabe.
+
+<sup>2</sup> Einsprache- und Erlassentscheide des Kreiskommandos im Zusammenhang mit der Veranlagung der Wehrpflichtersatzabgabe können bei dieser mit Verwaltungsgerichtsbeschwerde angefochten werden.
+
+<sup>3</sup> Das Verfahren richtet sich vorbehältlich der bundesrechtlichen Bestimmungen nach dem Verwaltungsrechtspflegegesetz[^7].
+
+###### Art. 16 Rechtsschutz in anderen Angelegenheiten
+
+<sup>1</sup> Der Rechtsschutz richtet sich im Übrigen nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
+
+<sup>2</sup> Bei Dienstbeschwerden in nicht vermögensrechtlichen Angelegenheiten des Militärdienstes gemäss Militärgesetz sind die Entscheide des Departements direkt beim Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport anzufechten.
+
+SBE 2019 28
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 11.01.1961 | 11.01.1961 | Erlass | Erstfassung | N 25 1546 |
-| 02.12.1987 | 01.01.1988 | Art. 6 Abs. 1, h. | aufgehoben | SBE III/4 327 |
-| 02.12.1987 | 01.01.1988 | Art. 7 Abs. 2 | aufgehoben | SBE III/4 327 |
-| 02.12.1987 | 01.01.1988 | Art. 12a | eingefügt | SBE III/4 327 |
-| 02.12.1987 | 01.01.1988 | Art. 12b | eingefügt | SBE III/4 327 |
+| 28.08.2019 | 01.10.2019 | Erlass | Erstfassung | SBE 2019 28 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 11.01.1961 | 11.01.1961 | Erstfassung | N 25 1546 |
-| Art. 6 Abs. 1, h. | 02.12.1987 | 01.01.1988 | aufgehoben | SBE III/4 327 |
-| Art. 7 Abs. 2 | 02.12.1987 | 01.01.1988 | aufgehoben | SBE III/4 327 |
-| Art. 12a | 02.12.1987 | 01.01.1988 | eingefügt | SBE III/4 327 |
-| Art. 12b | 02.12.1987 | 01.01.1988 | eingefügt | SBE III/4 327 |
+| Erlass | 28.08.2019 | 01.10.2019 | Erstfassung | SBE 2019 28 |
 
-[^1]: Bei Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche zum Bundesrecht bestehen. Zudem ist die Verordnung derart revisionsbedürftig, dass sie im Einzelnen nicht an das Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2) angepasst wurde.
-[^2]: Die Hinweise beziehen sich auf die alte Kantonsverfassung.
-[^3]: Von der 1974 beginnenden Amtsperiode an beträgt die Amtsdauer vier Jahre gemäss Art. 25 KV und Übergangsbestimmung dazu. Heute Art. 78 KV 1988.
-[^4]: GS II A/1/2; Gesetz aufgehoben durch RVOG (per 2. Mai 2004)
-[^5]: GS III G/1
-[^6]: LB 2 1
+[^1]: GS I A/1/1
+[^2]: SR 510.10
+[^3]: SR 321.0
+[^4]: SR 512.21
+[^5]: SR 512.31
+[^6]: SR 661
+[^7]: GS III G/1
