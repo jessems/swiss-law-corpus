@@ -1,19 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "551.11"
-title: "Verordnung des Regierungsrates zum Polizeigesetz"
+title: "Polizeiverordnung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/551.11/versions/955/show_as_json"
+version: "2019-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/551.11/versions/1652/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18545"
 format: "lexwork"
 ---
 
 551.11
 
-Verordnung des Regierungsrates zum Polizeigesetz
+Polizeiverordnung \*
 
-vom 19.06.2012 (Stand 01.07.2012)
+(PolV)
+
+vom 19.06.2012 (Stand 01.10.2019)
 
 # 1. Allgemeine Bestimmungen
 
@@ -160,9 +162,9 @@ vom 19.06.2012 (Stand 01.07.2012)
 
 «Ich verspreche, die Verfassung und die Gesetze zu achten, der Regierung des Kantons und den Vorgesetzten Gehorsam zu leisten, meine Pflichten ohne Ansehen der Person, unbestechlich, nach bestem Wissen und Gewissen zu erfüllen, mich streng an die Wahrheit zu halten, die Rechte der Bürgerinnen und Bürger zu achten und zu schützen, über dienstliche Verrichtungen und Wahrnehmungen verschwiegen zu sein und meine ganze Kraft zur Erledigung meiner Aufgaben einzusetzen.»
 
-###### § 21 Zivilangestellte mit polizeilichen Aufgaben
+###### § 21 Zivilangestellte mit polizeilichen Aufgaben und Polizistinnen und Polizisten in Ausbildung \*
 
-<sup>1</sup> Zivilangestellte mit polizeilichen Aufgaben werden von der Polizeikommandantin oder vom Polizeikommandanten in Pflicht genommen.
+<sup>1</sup> Zivilangestellte mit polizeilichen Aufgaben und Polizistinnen und Polizisten in Ausbildung werden von der Polizeikommandantin oder vom Polizeikommandanten in Pflicht genommen. \*
 
 ###### § 22 Altersbedingte Beendigung des Dienstverhältnisses
 
@@ -263,9 +265,13 @@ vom 19.06.2012 (Stand 01.07.2012)
 
 ###### § 34 Anstellung
 
-<sup>1</sup> Aspirantinnen und Aspiranten werden für die Dauer der Ausbildung an der Polizeischule befristet angestellt.
+<sup>1</sup> Die polizeiliche Grundausbildung dauert in der Regel zwei Jahre. \*
 
-<sup>2</sup> Die Anstellung erfolgt durch das Polizeikommando.
+<sup>2</sup> Das erste Ausbildungsjahr wird an der Polizeischule Ostschweiz absolviert und wird mit der Einsatzfähigkeitsprüfung abgeschlossen. Aspirantinnen und Aspiranten werden vom Polizeikommando für die Dauer des ersten Ausbildungsjahres befristet angestellt. \*
+
+<sup>3</sup> Das zweite Ausbildungsjahr ist ein Praxisjahr im Polizeikorps und wird mit der eidgenössischen Berufsprüfung abgeschlossen. Die Polizistinnen und Polizisten in Ausbildung werden vom Polizeikommando für die Dauer des zweiten Ausbildungsjahres befristet angestellt. \*
+
+<sup>4</sup> Das Polizeikommando regelt die Einzelheiten, insbesondere betreffend eine allfällige Verlängerung des jeweiligen Ausbildungsjahres bei Nichtbestehen der Einsatzfähigkeitsprüfung oder der eidgenössischen Berufsprüfung. \*
 
 ###### § 35 Rückzahlung der Ausbildungskosten
 
@@ -273,15 +279,15 @@ vom 19.06.2012 (Stand 01.07.2012)
 
 <sup>2</sup> Polizistinnen und Polizisten, die nach erfolgreicher Ausbildung aus eigenem Antrieb nicht in den Dienst der Kantonspolizei treten, haben die ganzen Ausbildungskosten zurückzuerstatten.
 
-<sup>3</sup> Polizistinnen und Polizisten, die während der Polizeischule bei der Kantonspolizei angestellt waren und innerhalb von drei Jahren nach der Anstellung die Kantonspolizei verlassen oder deren Anstellungsverhältnis in dieser Zeit aufgelöst wird, haben die Ausbildungskosten wie folgt teilweise zurückzuerstatten:
+<sup>3</sup> Polizistinnen und Polizisten, die während der polizeilichen Grundausbildung bei der Kantonspolizei angestellt waren und innerhalb von drei Jahren nach Abschluss der Polizeischule die Kantonspolizei verlassen oder deren Anstellungsverhältnis in dieser Zeit aufgelöst wird, haben die Ausbildungskosten wie folgt teilweise zurückzuerstatten: \*
 
-- 1. im ersten Jahr Fr. 50 000.–;
-- 2. im zweiten Jahr Fr. 33 500.–;
-- 3. im dritten Jahr Fr. 17 000.–.
+- 1. \* im ersten Jahr nach Abschluss der Polizeischule:
+- 2. \* im zweiten Jahr nach Abschluss der Polizeischule:
+- 3. \* im dritten Jahr nach Abschluss der Polizeischule:
 
 <sup>4</sup> Bei einer Reduktion des Beschäftigungsgrades verlängert sich die Dauer der Rückzahlungspflicht anteilsmässig bis maximal vier Jahre.
 
-<sup>5</sup> Die Rückzahlungspflicht entfällt, wenn die Beendigung des Anstellungsverhältnisses oder die Reduktion des Beschäftigungsgrades wegen Schwangerschaft, Krankheit oder Unfall erfolgt.
+<sup>5</sup> Die Rückzahlungspflicht entfällt, wenn die Beendigung des Anstellungsverhältnisses oder die Reduktion des Beschäftigungsgrades wegen Schwangerschaft, Krankheit oder Unfall erfolgt. Das Departement kann aus anderen wichtigen Gründen von einer Kostenrückerstattung ganz absehen oder den zurückzuzahlenden Betrag reduzieren. \*
 
 # 6. Kostenersatz
 
@@ -379,13 +385,7 @@ vom 19.06.2012 (Stand 01.07.2012)
 
 <sup>1</sup> Die Gemeinden passen die Vereinbarungen mit ihren Sicherheitsorganen innert zwei Jahren seit Inkrafttreten dieser Verordnung an die Bestimmungen des Polizeigesetzes[^15] und dieser Verordnung an.
 
-###### § 47 ...[^16]
-
-###### § 48 ...[^17]
-
-###### § 49 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung und das Polizeigesetz vom 9. November 2011 treten auf den 1. Juli 2012 in Kraft.
+###### § 47–49 \* …
 
 ABl. 25/2012
 
@@ -394,21 +394,35 @@ ABl. 25/2012
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 19.06.2012 | 01.07.2012 | Erstfassung | ABl. 25/2012 |
+| Erlasstitel | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 21 | 24.09.2019 | 01.10.2019 | Titel geändert | 39/2019 |
+| § 21 Abs. 1 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 34 Abs. 1 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 34 Abs. 2 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 34 Abs. 3 | 24.09.2019 | 01.10.2019 | eingefügt | 39/2019 |
+| § 34 Abs. 4 | 24.09.2019 | 01.10.2019 | eingefügt | 39/2019 |
+| § 35 Abs. 3 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 35 Abs. 3, 1. | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 35 Abs. 3, 2. | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 35 Abs. 3, 3. | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 35 Abs. 5 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 35 Abs. 5 | 24.09.2019 | 01.10.2019 | geändert | 40/2019 |
+| § 47 | 24.09.2019 | 01.10.2019 | aufgehoben | 39/2019 |
+| § 48 | 24.09.2019 | 01.10.2019 | aufgehoben | 39/2019 |
+| § 49 | 24.09.2019 | 01.10.2019 | aufgehoben | 39/2019 |
 
 [^1]: SR 520.1
-[^2]: 177.112
-[^3]: 551.1
+[^2]: RB 177.112
+[^3]: RB 551.1
 [^4]: SR 741.03
 [^5]: SR 741.031
-[^6]: 641.2
-[^7]: 814.04
+[^6]: RB 641.2
+[^7]: RB 814.04
 [^8]: SR 812.121
 [^9]: SR 741.03
 [^10]: SR 741.031
 [^11]: SR 741.21
-[^12]: 641.2
-[^13]: 814.04
+[^12]: RB 641.2
+[^13]: RB 814.04
 [^14]: SR 514.54
-[^15]: 551.1
-[^16]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2012, Seiten 1592.
-[^17]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2012, Seiten 1592.
+[^15]: RB 551.1
