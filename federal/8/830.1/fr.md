@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)"
 short: "LPGA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20120101-fr-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20191001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur la partie générale du droit des assurances sociales
 830.1
 
 (LPGA)
-du 6 octobre 2000 (Etat le 1er janvier 2012)
+du 6 octobre 2000 (Etat le 1er octobre 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112, al. 1, 114, al. 1, et 117, al. 1, de la Constitution1,
-vu le rapport d’une commission du Conseil des Etats du 27 septembre 19902,
+vu le rapport d’une commission du Conseil des États du 27 septembre 19902,
 vu les avis du Conseil fédéral des 17 avril 19913, 17 août 19944 et 26 mai 19995,
 vu le rapport de la Commission de la sécurité sociale et de la santé publique
 du Conseil national du 26 mars 19996,
@@ -79,7 +79,7 @@ FF 1999 4168
 
 830.1
 
-Assurance sociale
+Partie générale du droit des assurances sociales
 
 Chapitre 2
 
@@ -99,7 +99,7 @@ Art. 48
 
 Accident
 
-Est réputé accident toute atteinte dommageable, soudaine et involontaire, portée au
+Est réputée accident toute atteinte dommageable, soudaine et involontaire, portée au
 corps humain par une cause extérieure extraordinaire qui compromet la santé physique, mentale ou psychique ou qui entraîne la mort.
 Art. 5
 
@@ -135,13 +135,13 @@ exigibles.
 
 2
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 
 Partie générale du droit des assurances sociales. LF
@@ -199,13 +199,13 @@ avoir la qualité de salarié si elle reçoit un salaire correspondant.
 13
 14
 
-Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
+Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
-Phrase introduite par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
+Phrase introduite par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 
 3
@@ -213,7 +213,7 @@ en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 830.1
 Art. 13
 
-Assurance sociale
+Partie générale du droit des assurances sociales
 
 Domicile et résidence habituelle
 
@@ -259,8 +259,7 @@ Taux d’invalidité
 
 Pour évaluer le taux d’invalidité, le revenu que l’assuré aurait pu obtenir s’il n’était
 pas invalide est comparé avec celui qu’il pourrait obtenir en exerçant l’activité qui
-peut raisonnablement être exigée de lui après les traitements et les mesures de
-réadaptation, sur un marché du travail équilibré.
+peut raisonnablement être exigée de lui après les traitements et les mesures de réadaptation, sur un marché du travail équilibré.
 
 15
 16
@@ -270,8 +269,8 @@ réadaptation, sur un marché du travail équilibré.
 
 RS 210
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-Introduit par le ch. 28 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Introduit par l’annexe ch. 28 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis
+le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 Partie générale du droit des assurances sociales. LF
 
@@ -338,7 +337,7 @@ compensation en cas de versement rétroactif de prestations au sens de l’art. 
 
 830.1
 
-Assurance sociale
+Partie générale du droit des assurances sociales
 
 Section 3
 
@@ -471,7 +470,7 @@ qu’il se soit entièrement conformé à l’obligation de collaborer qui lui i
 
 830.1
 
-Assurance sociale
+Partie générale du droit des assurances sociales
 
 3 Aucun intérêt moratoire n’est dû lorsque des assureurs étrangers sont à l’origine
 
@@ -485,8 +484,7 @@ la personne ayant droit aux prestations ou ses héritiers, lorsque les prestatio
 b.
 
 les tiers qui ont consenti des avances ou provisoirement pris en charge des
-prestations au sens de l’art. 22, al. 2, et auxquels les prestations accordées
-rétroactivement ont été cédées;
+prestations au sens de l’art. 22, al. 2, et auxquels les prestations accordées rétroactivement ont été cédées;
 
 c.
 
@@ -533,10 +531,10 @@ donner les renseignements requis.
 
 8
 
-Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
 Partie générale du droit des assurances sociales. LF
 
@@ -608,7 +606,7 @@ conditions.
 830.1
 Art. 33
 
-Assurance sociale
+Partie générale du droit des assurances sociales
 
 Obligation de garder le secret
 
@@ -730,19 +728,20 @@ en fait la demande avant son expiration.
 23
 24
 
-Introduit par le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis
-le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Introduit par l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 11
 
 830.1
-Art. 4125
 
-Assurance sociale
+Partie générale du droit des assurances sociales
+
+Art. 4125
 
 Restitution du délai
 
@@ -773,6 +772,172 @@ nécessaires à l’appréciation du cas et qu’ils peuvent être raisonnableme
 prononcer en l’état du dossier ou clore l’instruction et26 décider de ne pas entrer en
 matière. Il doit leur avoir adressé une mise en demeure écrite les avertissant des
 conséquences juridiques et leur impartissant un délai de réflexion convenable.
+Art. 43a27
+
+Observation
+
+1 L’assureur peut observer secrètement un assuré et, à cette fin, effectuer des enre-
+
+gistrements visuels et sonores ou utiliser des instruments techniques visant à le
+localiser aux conditions suivantes:
+a.
+
+il dispose d’indices concrets laissant présumer qu’un assuré perçoit ou tente
+de percevoir indûment des prestations;
+
+b.
+
+sans mesure d’observation, les mesures d’instruction n’auraient aucune
+chance d’aboutir ou seraient excessivement difficiles.
+
+2 Une personne assumant une fonction de direction, dans le domaine dont relève le
+
+cas à traiter ou dans le domaine des prestations de l’assureur, a la compétence
+d’ordonner l’observation.
+3 Le recours à des instruments techniques visant à localiser un assuré est soumis à
+
+autorisation.
+
+25
+26
+27
+
+12
+
+Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des
+assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
+
+Partie générale du droit des assurances sociales. LF
+
+830.1
+
+4 L’assuré ne peut être observé que dans les cas suivants:
+
+a.
+
+il se trouve dans un lieu accessible au public, ou
+
+b.
+
+il se trouve dans un lieu qui est librement visible depuis un lieu accessible au
+public.
+
+5 Une observation peut avoir lieu sur 30 jours au maximum au cours d’une période
+
+de six mois à compter du premier jour d’observation. Cette période peut être prolongée de six mois au maximum si des motifs suffisants le justifient.
+6 L’assureur peut confier l’observation à des spécialistes externes. Ces derniers sont
+
+soumis au devoir de garder le secret conformément à l’art. 33 et ont l’interdiction
+d’utiliser à d’autres fins les informations recueillies dans le cadre de leur mandat.
+L’assureur peut exploiter le matériel recueilli lors d’une observation réalisée par
+un autre assureur au sens de la présente loi ou d’un assureur au sens de la loi du
+17 décembre 2004 sur la surveillance des assurances28 ou réalisée sur mandat de
+ceux-ci, pour autant que cette observation ait respecté les conditions prévues aux
+al. 1 à 5.
+7 L’assureur informe la personne concernée du motif, de la nature et de la durée de
+
+l’observation, au plus tard avant de rendre la décision qui porte sur la prestation.
+8 Si l’observation n’a pas permis de confirmer les indices visés à l’al. 1, let. a,
+
+l’assureur:
+a.
+
+rend une décision concernant le motif, la nature et la durée de l’observation
+effectuée;
+
+b.
+
+détruit le matériel recueilli lors de l’observation après l’entrée en force de la
+décision si l’assuré n’a pas expressément demandé que celui-ci soit conservé
+dans le dossier.
+
+9 Le Conseil fédéral règle:
+
+a.
+
+la procédure selon laquelle l’assuré peut consulter le matériel complet recueilli lors de l’observation;
+
+b.
+
+la conservation et la destruction du matériel recueilli;
+
+c.
+
+les exigences à l’endroit des spécialistes chargés de l’observation.
+
+Art. 43b29
+
+Observation: Autorisation du recours à des instruments techniques
+de localisation
+
+1 Lorsque l’assureur envisage d’ordonner une mesure d’observation avec des ins-
+
+truments techniques visant à localiser l’assuré, il adresse au tribunal compétent une
+demande contenant les éléments suivants:
+
+28
+29
+
+a.
+
+l’indication du but spécifique de la mesure d’observation;
+
+b.
+
+les données relatives aux personnes concernées par la mesure d’observation;
+
+RS 961.01
+Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des
+assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
+
+13
+
+830.1
+
+Partie générale du droit des assurances sociales
+
+c.
+
+les modalités prévues de la mesure d’observation;
+
+d.
+
+la justification de la nécessité du recours aux instruments techniques visant à
+localiser l’assuré ainsi que les raisons pour lesquelles, sans le recours à ces
+instruments, les mesures d’instruction sont restées vaines, n’auraient aucune
+chance d’aboutir ou seraient excessivement difficiles;
+
+e.
+
+l’indication du début et de la fin de la mesure d’observation et le délai dans
+lequel elle doit être mise en œuvre;
+
+f.
+
+les pièces essentielles au traitement de la demande.
+
+2 Le président de la cour compétente du tribunal compétent statue en tant que juge
+
+unique dans les cinq jours ouvrables à compter de la réception de la demande de
+l’assureur en indiquant brièvement les motifs; il peut confier cette tâche à un autre
+juge.
+3 Il peut autoriser l’observation à titre provisoire, assortir l’autorisation de conditions
+
+ou encore demander que le dossier soit complété ou que d’autres éclaircissements
+soient apportés.
+4 Le tribunal compétent est:
+
+a.
+
+le tribunal cantonal des assurances du canton de domicile de l’assuré;
+
+b.
+
+le Tribunal administratif fédéral pour les assurés domiciliés à l’étranger.
+
 Art. 44
 
 Expertise
@@ -786,7 +951,7 @@ Frais de l’instruction
 
 1 Les frais de l’instruction sont pris en charge par l’assureur qui a ordonné les mesu-
 
-res. A défaut, l’assureur rembourse les frais occasionnés par les mesures indispensables à l’appréciation du cas ou comprises dans les prestations accordées ultérieurement.
+res. À défaut, l’assureur rembourse les frais occasionnés par les mesures indispensables à l’appréciation du cas ou comprises dans les prestations accordées ultérieurement.
 2 L’assureur indemnise les parties ainsi que les personnes tenues de fournir des ren-
 
 seignements si elles subissent une perte de gain ou encourent des frais.
@@ -794,27 +959,20 @@ seignements si elles subissent une perte de gain ou encourent des frais.
 
 frais peuvent être mis à la charge de la partie qui empêche ou entrave
 l’instruction de manière inexcusable après sommation et indication des conséquences.
-
-25
-26
-
-12
-
-Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-
-Partie générale du droit des assurances sociales. LF
-
 Art. 46
-
-830.1
 
 Gestion des documents
 
 Lors de chaque procédure relevant des assurances sociales, l’assureur enregistre de
 manière systématique tous les documents qui peuvent être déterminants.
+
+14
+
+Partie générale du droit des assurances sociales. LF
+
 Art. 47
+
+830.1
 
 Consultation du dossier
 
@@ -828,9 +986,8 @@ l’assuré, pour les données qui le concernent;
 b.
 
 les parties, s’agissant des données qui leur sont nécessaires pour exercer un
-droit ou remplir une obligation qui découle d’une loi sur les assurances
-sociales ou pour faire valoir un moyen de droit contre une décision fondée
-sur cette même loi;
+droit ou remplir une obligation qui découle d’une loi sur les assurances sociales ou pour faire valoir un moyen de droit contre une décision fondée sur
+cette même loi;
 
 c.
 
@@ -873,13 +1030,6 @@ d’une décision ne doit entraîner aucun préjudice pour l’intéressé.
 qui rend une décision touchant l’obligation d’un autre assureur
 d’allouer des prestations est tenu de lui en communiquer un exemplaire. Cet autre
 assureur dispose des mêmes voies de droit que l’assuré.
-
-13
-
-830.1
-
-Assurance sociale
-
 Art. 50
 
 Transaction
@@ -890,6 +1040,12 @@ par transaction.
 2 L’assureur est tenu de notifier la transaction sous la forme d’une décision sujette à
 
 recours.
+15
+
+830.1
+
+Partie générale du droit des assurances sociales
+
 3 Les al. 1 et 2 s’appliquent par analogie à la procédure d’opposition ainsi qu’à la
 
 procédure de recours.
@@ -936,8 +1092,6 @@ Exécution
 
 1 Les décisions et les décisions sur opposition sont exécutoires lorsque:
 
-14
-
 a.
 
 elles ne peuvent plus être attaquées par une opposition ou un recours;
@@ -950,24 +1104,32 @@ c.
 
 l’effet suspensif attribué à une opposition ou à un recours a été retiré.
 
-Partie générale du droit des assurances sociales. LF
-
-830.1
-
 2 Les décisions et les décisions sur opposition exécutoires qui portent condamnation
 
 à payer une somme d’argent ou à fournir des sûretés sont assimilées aux jugements
 exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite
-pour dettes et la faillite27.
+pour dettes et la faillite30.
+
+30
+
+16
+
+RS 281.1
+
+Partie générale du droit des assurances sociales. LF
+
 Art. 55
+
+830.1
 
 Règles particulières de procédure
 
 1 Les points de procédure qui ne sont pas réglés de manière exhaustive aux art. 27 à
 
 54 de la présente loi ou par les dispositions des lois spéciales sont régis par la loi
-fédérale du 20 décembre 1968 sur la procédure administrative28.
-1bis Le Conseil fédéral peut déclarer applicables aux procédures régies par la présente loi les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative relatives à la communication électronique avec les autorités.29
+fédérale du 20 décembre 1968 sur la procédure administrative31.
+1bis Le Conseil fédéral peut déclarer applicables aux procédures régies par la présente loi les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure
+administrative relatives à la communication électronique avec les autorités.32
 2 La procédure devant une autorité fédérale est régie par la loi fédérale du 20 dé-
 
 cembre 1968 sur la procédure administrative, sauf lorsqu’il s’agit de prestations,
@@ -1007,22 +1169,6 @@ ces compétent est celui du canton de leur dernier domicile en Suisse ou celui d
 canton de domicile de leur dernier employeur suisse; si aucun de ces domiciles ne
 peut être déterminé, le tribunal des assurances compétent est celui du canton où
 l’organe d’exécution a son siège.
-
-27
-28
-29
-
-RS 281.1
-RS 172.021
-Introduit par le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis
-le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-
-15
-
-830.1
-
-Assurance sociale
-
 3 Le tribunal qui décline sa compétence transmet sans délai le recours au tribunal
 
 compétent.
@@ -1032,6 +1178,19 @@ Qualité pour recourir
 
 Quiconque est touché par la décision ou la décision sur opposition et a un intérêt
 digne d’être protégé à ce qu’elle soit annulée ou modifiée a qualité pour recourir.
+31
+32
+
+RS 172.021
+Introduit par l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+
+17
+
+830.1
+
+Partie générale du droit des assurances sociales
+
 Art. 60
 
 Délai de recours
@@ -1045,12 +1204,12 @@ Art. 61
 
 Procédure
 
-Sous réserve de l’art. 1, al. 3, de la loi fédérale du 20 décembre 1968 sur la procédure administrative30, la procédure devant le tribunal cantonal des assurances est
+Sous réserve de l’art. 1, al. 3, de la loi fédérale du 20 décembre 1968 sur la procédure administrative33, la procédure devant le tribunal cantonal des assurances est
 réglée par le droit cantonal. Elle doit satisfaire aux exigences suivantes:
 
-30
+33
 
-16
+18
 
 a.
 
@@ -1061,15 +1220,14 @@ témoigne de légèreté;
 
 b.
 
-l’acte de recours doit contenir un exposé succinct des faits et des motifs
-invoqués, ainsi que les conclusions; si l’acte n’est pas conforme à ces règles,
-le tribunal impartit un délai convenable au recourant pour combler les lacunes, en l’avertissant qu’en cas d’inobservation le recours sera écarté;
+l’acte de recours doit contenir un exposé succinct des faits et des motifs invoqués, ainsi que les conclusions; si l’acte n’est pas conforme à ces règles, le
+tribunal impartit un délai convenable au recourant pour combler les lacunes,
+en l’avertissant qu’en cas d’inobservation le recours sera écarté;
 
 c.
 
 le tribunal établit avec la collaboration des parties les faits déterminants pour
-la solution du litige; il administre les preuves nécessaires et les apprécie
-librement;
+la solution du litige; il administre les preuves nécessaires et les apprécie librement;
 
 d.
 
@@ -1079,8 +1237,7 @@ prononcer ou de retirer le recours;
 
 e.
 
-si les circonstances le justifient, les parties peuvent être convoquées aux
-débats;
+si les circonstances le justifient, les parties peuvent être convoquées aux débats;
 
 f.
 
@@ -1090,33 +1247,31 @@ g.
 
 le recourant qui obtient gain de cause a droit au remboursement de ses frais
 et dépens dans la mesure fixée par le tribunal; leur montant est déterminé
-sans égard à la valeur litigieuse d’après l’importance et la complexité du
-litige;
-
-RS 172.021
-
-Partie générale du droit des assurances sociales. LF
-
-830.1
+sans égard à la valeur litigieuse d’après l’importance et la complexité du litige;
 
 h.
 
-les jugements contiennent les motifs retenus, l’indication des voies de
-recours ainsi que les noms des membres du tribunal et sont notifiés par écrit;
+les jugements contiennent les motifs retenus, l’indication des voies de recours ainsi que les noms des membres du tribunal et sont notifiés par écrit;
 
 i.
 
 les jugements sont soumis à révision si des faits ou des moyens de preuve
 nouveaux sont découverts ou si un crime ou un délit a influencé le jugement.
 
-Art. 6231
+RS 172.021
+
+Partie générale du droit des assurances sociales. LF
+
+Art. 6234
+
+830.1
 
 Tribunal fédéral
 
 1 Les jugements rendus par les tribunaux cantonaux des assurances peuvent faire
 
 l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin
-2005 sur le Tribunal fédéral32.
+2005 sur le Tribunal fédéral35.
 1bis Le Conseil fédéral règle la qualité pour recourir devant le Tribunal fédéral des
 organes d’exécution des assurances sociales.
 2 L’art. 54 s’applique par analogie à l’exécution des jugements rendus par les autori-
@@ -1144,16 +1299,13 @@ Art. 64
 
 Traitement
 
-1 Le traitement est à la charge exclusive d’une seule assurance sociale dans la
+1 Le traitement est à la charge exclusive d’une seule assurance sociale dans la me-
 
-mesure où il s’agit de prestations prescrites par la loi.
+sure où il s’agit de prestations prescrites par la loi.
 2 Si les conditions de la loi spéciale concernée sont remplies, le traitement, dans les
 
 limites légales, est dans l’ordre suivant à la charge de:
 a.
-
-31
-32
 
 l’assurance militaire;
 
@@ -1169,16 +1321,6 @@ d.
 
 l’assurance-maladie.
 
-Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-RS 173.110
-
-17
-
-830.1
-
-Assurance sociale
-
 3 L’assureur social tenu de verser des prestations prend en charge seul et de manière
 
 illimitée les frais du traitement hospitalier, même si l’atteinte à la santé n’est pas
@@ -1186,7 +1328,20 @@ entièrement due à l’événement qu’il est tenu de couvrir.
 4 Par ailleurs, l’assureur social tenu de verser des prestations prend en charge le
 
 traitement des atteintes à la santé dont il n’a pas à répondre lorsque ces atteintes surviennent au cours d’un traitement hospitalier et ne peuvent être traitées séparément.
+
+34
+35
+
+Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+RS 173.110
+
+19
+
+830.1
 Art. 65
+
+Partie générale du droit des assurances sociales
 
 Autres prestations en nature
 
@@ -1226,12 +1381,11 @@ c.
 
 la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la
 loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse,
-survivants et invalidité (LPP)33.
+survivants et invalidité (LPP)36.
 
-3 Les
+3 Les allocations pour impotents sont, selon les dispositions de la loi spéciale con-
 
-allocations pour impotents sont, selon les dispositions de la loi spéciale
-concernée et dans l’ordre suivant, versées exclusivement par:
+cernée et dans l’ordre suivant, versées exclusivement par:
 a.
 
 l’assurance militaire ou l’assurance-accidents;
@@ -1250,35 +1404,36 @@ de l’assurance sociale dans un établissement hospitalier, l’assureur social
 prendre en charge le traitement peut, compte tenu des charges familiales de l’assuré,
 déduire un montant fixe pour les frais de pension dans l’établissement hospitalier.
 Cette déduction peut être opérée sur l’indemnité journalière ou sur la rente.
-
-33
-
-18
-
-RS 831.40
-
-Partie générale du droit des assurances sociales. LF
-
-830.1
-
 2 Si le bénéficiaire d’une allocation pour impotent séjourne dans un établissement
 
 hospitalier aux frais de l’assurance sociale, le droit à l’allocation est supprimé pour
-chaque mois civil entier passé dans l’établissement.34
+chaque mois civil entier passé dans l’établissement.37
 Art. 68
 
 Indemnités journalières et rentes
 
 Sous réserve de surindemnisation, les indemnités journalières et les rentes de différentes assurances sociales sont cumulées.
+36
+37
+
+20
+
+RS 831.40
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+
+Partie générale du droit des assurances sociales. LF
+
 Art. 69
+
+830.1
 
 Surindemnisation
 
 1 Le concours de prestations des différentes assurances sociales ne doit pas conduire
 
 à une surindemnisation de l’ayant droit. Ne sont prises en compte dans le calcul de
-la surindemnisation que des prestations de nature et de but identiques qui sont
-accordées à l’assuré en raison de l’événement dommageable.
+la surindemnisation que des prestations de nature et de but identiques qui sont accordées à l’assuré en raison de l’événement dommageable.
 2 Il y a surindemnisation dans la mesure où les prestations sociales légalement dues
 
 dépassent, du fait de la réalisation du risque, à la fois le gain dont l’assuré est présumé avoir été privé, les frais supplémentaires et les éventuelles diminutions de
@@ -1296,9 +1451,6 @@ Prise en charge provisoire des prestations
 événement assuré lui donne droit à des prestations d’une assurance sociale mais
 qu’il y a doute sur le débiteur de ces prestations.
 2 Sont tenues de prendre provisoirement le cas à leur charge:
-
-34
-35
 
 a.
 
@@ -1319,18 +1471,8 @@ l’assurance-accidents ou l’assurance militaire est contestée;
 d.
 
 la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la
-LPP35, pour les rentes dont la prise en charge par l’assurance-accidents ou
+LPP38, pour les rentes dont la prise en charge par l’assurance-accidents ou
 l’assurance militaire ou par la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la LPP est contestée.
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-RS 831.40
-
-19
-
-830.1
-
-Assurance sociale
 
 3 L’ayant droit adresse sa demande aux institutions d’assurances sociales entrant en
 
@@ -1342,6 +1484,16 @@ Remboursement
 L’assureur tenu de prendre provisoirement le cas à sa charge alloue les prestations
 selon les dispositions régissant son activité. Lorsque le cas est pris en charge par un
 autre assureur, celui-ci lui rembourse ses avances dans la mesure où elles correspondent aux prestations qu’il aurait dû lui-même allouer.
+
+38
+
+RS 831.40
+
+21
+
+830.1
+
+Partie générale du droit des assurances sociales
 
 Section 2
 
@@ -1376,7 +1528,7 @@ règle la représentation à l’égard des tiers si les assureurs intéressés 
 pas à s’entendre.
 Art. 73
 
-Etendue de la subrogation
+Étendue de la subrogation
 
 1 L’assureur n’est subrogé aux droits de l’assuré et de ses survivants que dans la
 
@@ -1387,13 +1539,6 @@ période par le tiers responsable, excèdent le dommage causé par celui-ci.
 droits de l’assuré ou de ses survivants passent à l’assureur dans la mesure où les
 prestations non réduites, jointes à la réparation due pour la même période par le
 tiers, excèdent le montant du dommage.
-
-20
-
-Partie générale du droit des assurances sociales. LF
-
-830.1
-
 3 Les droits qui ne passent pas à l’assureur restent acquis à l’assuré ou à ses sur-
 
 vivants. Si seule une partie de l’indemnité due par le tiers responsable peut être récupérée, l’assuré ou ses survivants ont un droit préférentiel sur cette partie.
@@ -1404,6 +1549,8 @@ Classification des droits
 1 Les droits passent à l’assureur pour les prestations de même nature.
 2 Sont notamment des prestations de même nature:
 
+22
+
 a.
 
 le remboursement des frais de traitement et de réadaptation par l’assureur et
@@ -1413,16 +1560,19 @@ b.
 
 l’indemnité journalière et l’indemnisation pour l’incapacité de travail;
 
+Partie générale du droit des assurances sociales. LF
+
 c.
+
+830.1
 
 les rentes d’invalidité ou les rentes de vieillesse allouées à leur place et
 l’indemnisation pour l’incapacité de gain;
 
-d.36 les prestations pour impotence, la contribution d’assistance et le remboursement des frais liés aux soins et des autres frais dus à l’impotence;
+d.39 les prestations pour impotence, la contribution d’assistance et le remboursement des frais liés aux soins et des autres frais dus à l’impotence;
 e.
 
-l’indemnité pour atteinte à l’intégrité et l’indemnité à titre de réparation
-morale;
+l’indemnité pour atteinte à l’intégrité et l’indemnité à titre de réparation morale;
 
 f.
 
@@ -1449,21 +1599,7 @@ travailleurs de son entreprise.
 
 3 Il n’y a pas de limitation du droit de recours de l’assureur dans la mesure où la
 
-personne contre laquelle le recours est formé est couverte par une assurance responsabilité civile obligatoire.37
-
-36
-37
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 18 mars 2011 (6e révision AI,
-premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-
-21
-
-830.1
-
-Assurance sociale
+personne contre laquelle le recours est formé est couverte par une assurance responsabilité civile obligatoire.40
 
 Chapitre 6
 
@@ -1488,7 +1624,21 @@ Les assureurs sociaux sont tenus de fournir aux autorités de surveillance tous 
 renseignements dont celles-ci ont besoin pour contrôler leur activité et pour établir
 des statistiques significatives. Ils ont l’obligation de leur remettre un rapport et des
 comptes annuels.
+
+39
+40
+
+Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2011 (6e révision AI, premier
+volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+
+23
+
+830.1
 Art. 78
+
+Partie générale du droit des assurances sociales
 
 Responsabilité
 
@@ -1501,7 +1651,7 @@ leurs organes d’exécution ou par leur personnel.
 3 La responsabilité subsidiaire de la Confédération pour les institutions indépendan-
 
 tes de l’administration ordinaire de la Confédération est régie par l’art. 19 de la loi
-du 14 mars 1958 sur la responsabilité38.
+du 14 mars 1958 sur la responsabilité41.
 4 Les dispositions de la présente loi s’appliquent à la procédure prévue aux al. 1 et 3.
 
 Il n’y a pas de procédure d’opposition. Les art. 3 à 9, 11, 12, 20, al. 1, 21 et 23 de la
@@ -1509,35 +1659,20 @@ loi du 14 mars 1958 sur la responsabilité sont applicables par analogie.
 5 Les personnes agissant en tant qu’organes ou agents d’un assureur, d’un organe de
 
 révision ou de contrôle ou auxquelles sont confiées des tâches dans le cadre des lois
-spéciales, sont soumises à la même responsabilité pénale que les membres des autorités et les fonctionnaires, selon les dispositions du code pénal39.
+spéciales, sont soumises à la même responsabilité pénale que les membres des autorités et les fonctionnaires, selon les dispositions du code pénal42.
 Art. 79
 
 Dispositions pénales
 
-1 La partie générale du CP40 ainsi que l’art. 6 de la loi fédérale du 22 mars 1974 sur
+1 La partie générale du CP43 ainsi que l’art. 6 de la loi fédérale du 22 mars 1974 sur
 
-le droit pénal administratif41 sont applicables.42
+le droit pénal administratif44 sont applicables.45
 2 La poursuite pénale incombe aux cantons.
-38
-39
-40
-41
-42
-
-22
-
-RS 170.32
-RS 311.0
-RS 311.0
-RS 313.0
-Nouvelle teneur selon le ch. II 28 de l'annexe 1 au code de procédure pénale
-du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-
-Partie générale du droit des assurances sociales. LF
+3 En cas de procédure pénale pour violation de l’art. 148a CP ou de l’art. 87 de la loi
+fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants46, l’assureur
+peut exercer les droits d’une partie plaignante.47
 
 Art. 80
-
-830.1
 
 Exonération fiscale des assureurs
 
@@ -1547,6 +1682,31 @@ cantonaux et communaux ainsi que des impôts cantonaux et communaux sur les
 successions et donations dans la mesure où leur revenu et leur fortune servent exclusivement à mettre en œuvre les assurances sociales, ou à allouer ou à garantir des
 prestations d’assurances sociales.
 2 Les documents employés dans la mise en œuvre des assurances sociales pour correspondre avec les assurés ou des tiers et d’autres organisations sont exempts de
+
+41
+42
+43
+44
+45
+46
+47
+
+24
+
+RS 170.32
+RS 311.0
+RS 311.0
+RS 313.0
+Nouvelle teneur selon le ch. II 28 de l'annexe 1 au code de procédure pénale
+du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+RS 831.10
+Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des
+assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
+
+Partie générale du droit des assurances sociales. LF
+
+830.1
+
 taxes et d’émoluments publics. La perception des cotisations légalement dues n’est
 pas soumise au droit fédéral de timbre sur les quittances de primes.
 
@@ -1569,7 +1729,7 @@ tions en cours et aux créances fixées avant son entrée en vigueur. Sur demand
 rentes d’invalidité ou de survivants réduites ou refusées en raison d’une faute de
 l’assuré seront cependant réexaminées et, si nécessaire, fixées à nouveau conformément à l’art. 21, al. 1 et 2, au plus tôt à compter de l’entrée en vigueur de la présente
 loi.
-2 ...43
+2 …48
 
 Art. 83
 
@@ -1587,47 +1747,33 @@ Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-43
-
-Abrogé par le ch. II 38 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-
-23
-
-830.1
-
-Assurance sociale
-
 3 L’art. 83, al. 2, entre en vigueur, en l’absence de référendum, le premier jour du
 
 deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
 jour de l’acceptation de la présente loi par le peuple.
-Date de l’entrée en vigueur:44 1er janvier 2003
+Date de l’entrée en vigueur:49 1er janvier 2003
 Art. 83, al. 2: 1er mars 2001
 
-44
+48
+49
 
-24
-
+Abrogé par le ch. II 38 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 ACF du 11 sept. 2002
-
-Partie générale du droit des assurances sociales. LF
-
-830.1
-Annexe
-
-Modification du droit en vigueur
-...45
-
-45
-
-Les mod. peuvent être consultées au RO 2002 3371 3453 3472 3475.
 
 25
 
 830.1
 
+Partie générale du droit des assurances sociales
+
+Annexe
+
+Modification du droit en vigueur
+…50
+
+50
+
 26
 
-Assurance sociale
+Les mod. peuvent être consultées au RO 2002 3371 3453 3472 3475.
