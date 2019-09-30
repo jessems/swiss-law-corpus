@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.110"
 title: "Beschluss über die Befugnisse von Bezirksärztinnen und Bezirksärzten"
 lang: "de"
-version: "2014-09-05"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.110/versions/2075/show_as_json"
+version: "2019-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.110/versions/2560/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19599"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die Befugnisse von Bezirksärztinnen und Bezirksärzten
 
-vom 27.08.2014 (Stand 05.09.2014)
+vom 27.08.2014 (Stand 01.10.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>2</sup> Ein Bezirksarzt oder eine Bezirksärztin kann für mehrere Bezirke zuständig sein.
 
-<sup>3</sup> Er oder sie muss gemäss Bundesgesetzgebung und den Vorgaben des rechtsmedizinischen Dienstes der Walliser Staatsanwaltschaft eine Weiterbildung in Rechtsmedizin absolvieren.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Staat haftet subsidiär für seine beziehungsweise ihre Amtshandlungen.
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1</sup> Die Bezirksärztinnen und Bezirksärzte arbeiten mit der Dienststelle für Gesundheitswesen zusammen.
 
-<sup>2</sup> Im Rahmen der bezirksärztlichen Tätigkeiten ist er oder sie an die von der Walliser Staatsanwaltschaft und dem rechtsmedizinischen Dienst vorgeschriebenen Richtlinien gebunden.
+<sup>2</sup> Bei der Erfüllung rechtsmedizinischer Aufgaben, kann der Kantonsarzt der rechtsmedizinischen Abteilung des Zentralinstituts der Walliser Spitäler (ZIWS), Bezirksärzte zur Verfügung stellen. \*
 
 ###### Art. 4
 
@@ -63,11 +63,11 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Die Bezirksärztinnen und Bezirksärzte arbeiten im Bereich der Meldung und Bekämpfung von übertragbaren Krankheiten mit dem Kantonsarzt oder der Kantonsärztin und der Abteilung für Infektionskrankheiten des Zentralinstituts der Walliser Spitäler (ZIWS) zusammen.
+<sup>1</sup> Die Bezirksärztinnen und Bezirksärzte arbeiten im Bereich der Meldung und Bekämpfung von übertragbaren Krankheiten mit dem Kantonsarzt oder der Kantonsärztin und der kantonalen Abteilung für Infektionskrankheiten des Zentralinstituts der Walliser Spitäler (ZIWS) zusammen. \*
 
 ###### Art. 6
 
-<sup>1</sup> Die Bezirksärztinnen und Bezirksärzte arbeiten bei Todesfeststellungen und Autopsien mit dem Kantonsarzt oder der Kantonsärztin und dem rechtsmedizinischen Dienst des Zentralinstituts der Walliser Spitäler (ZIWS) zusammen.
+<sup>1</sup> Die Bezirksärztinnen und Bezirksärzte arbeiten bei Todesfeststellungen und Autopsien mit dem Kantonsarzt oder der Kantonsärztin, und mit dessen Zustimmung mit der rechtsmedizinischen Abteilung des Zentralinstituts der Walliser Spitäler (ZIWS). \*
 
 ###### Art. 7
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### Art. 9
 
-<sup>1</sup> Der Kantonsarzt oder die Kantonsärztin kann den Bezirksärztinnen und Bezirksärzten namentlich bei der Bekämpfung von übertragbaren Krankheiten in Anwendung der Bestimmungen des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG) besondere Kompetenzen übertragen.
+<sup>1</sup> Der Kantonsarzt oder die Kantonsärztin kann den Bezirksärztinnen und Bezirksärzten namentlich bei der Bekämpfung von übertragbaren Krankheiten in Anwendung der Bestimmungen des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG) sowie für einige Aufgaben bei rechtsmedizinischen Angelegenheiten, besondere Kompetenzen übertragen. \*
 
 ###### Art. 10
 
@@ -110,9 +110,19 @@ CSW BO/Abl. 36/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 27.08.2014 | 05.09.2014 | Erlass | Erstfassung | BO/Abl. 36/2014 |
+| 28.08.2019 | 01.10.2019 | Art. 1 Abs. 3 | aufgehoben | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 3 Abs. 2 | geändert | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 5 Abs. 1 | geändert | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 6 Abs. 1 | geändert | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 9 Abs. 1 | geändert | RO/AGS 2019-075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 27.08.2014 | 05.09.2014 | Erstfassung | BO/Abl. 36/2014 |
+| Art. 1 Abs. 3 | 28.08.2019 | 01.10.2019 | aufgehoben | RO/AGS 2019-075 |
+| Art. 3 Abs. 2 | 28.08.2019 | 01.10.2019 | geändert | RO/AGS 2019-075 |
+| Art. 5 Abs. 1 | 28.08.2019 | 01.10.2019 | geändert | RO/AGS 2019-075 |
+| Art. 6 Abs. 1 | 28.08.2019 | 01.10.2019 | geändert | RO/AGS 2019-075 |
+| Art. 9 Abs. 1 | 28.08.2019 | 01.10.2019 | geändert | RO/AGS 2019-075 |
