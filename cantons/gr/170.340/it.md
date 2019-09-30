@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen"
 lang: "it"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/50092/it"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/242121/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -13,260 +13,167 @@ format: "pdf"
 
 Ordinanza sulla delega di competenze del Governo ai
 dipartimenti e ai servizi
-del 28 ottobre 2008 (stato 1 luglio 2018)
+del 17 settembre 2019 (stato 1 ottobre 2019)
 
-emanata dal Governo il 28 ottobre 2008
+emanata dal Governo il 17 settembre 2019
 visto l'art. 22 della legge sull'organizzazione del Governo e dell'Amministrazione
 (LCOGA)1)
 Art. 1
-
-Atti normativi da adeguare2)
-
-Art. 2 *
-
-…
-
-Art. 3
-
-2. Competenze secondo l'art. 15 della legge d'introduzione al Codice
-civile svizzero (CSC 210.100)
+Competenze secondo la LICC
 1
-Le seguenti competenze secondo l'articolo 15 della legge d'introduzione al Codice
-civile svizzero vengono delegate all'Ufficio della migrazione e del diritto civile: *
+Le seguenti competenze conformemente all'articolo 15 della legge d'introduzione
+al Codice civile svizzero2) vengono delegate all'Ufficio della migrazione e del diritto
+civile:
 a)
-concessione del cambiamento del nome (art. 30 cpv. 1 CC);
+autorizzazione del cambiamento del nome (art. 30 cpv. 1 CC);
 b)
 azione di nullità del matrimonio (art. 106 cpv. 1 CC);
 c)
 azione di annullamento dell'unione domestica registrata (art. 9 cpv. 2 LUD);
 d)
-autorizzazione per stranieri a contrarre matrimonio (art. 43 cpv. 2 e 3 LDIP).
-Art. 4
-
-3. Disposizione della procedura d'introduzione
-(art. 5 OCRF; CSC 217.100)
+autorizzazione a contrarre matrimonio per cittadini stranieri (art. 43 cpv. 2 e 3
+LDIP).
+Art. 2
+Nomina dell'ispettore delle carni
 1
-La competenza per stabilire l'inizio e il comprensorio della procedura
-d'introduzione secondo l'articolo 5 dell'ordinanza concernente il registro fondiario
-nel Cantone dei Grigioni viene delegata al Dipartimento.
+La competenza per la nomina dell'ispettore delle carni conformemente all'articolo 5 capoverso 1 dell'ordinanza cantonale sull'igiene delle carni 3) viene delegata al
+Dipartimento.
+Art. 3
+Aiuto in casi speciali
+1
+La competenza per l'approvazione di contributi fino a 50 000 franchi per singolo
+caso di prestazioni assistenziali straordinarie conformemente all'articolo 3 dell'ordinanza d'esecuzione della legge cantonale sull'assistenza alle persone nel bisogno 4)
+viene delegata al Dipartimento.
 
 1)
 2)
+3)
+4)
 
 CSC 170.300
-Le modifiche del diritto previgente non vengono indicate.
+CSC 210.100
+CSC 507.400
+CSC 546.260
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 170.340
-Art. 5
-
-4. Messa in vigore del registro fondiario federale (art. 20 cpv. 2
-OCRF; CSC 217.100)
+Art. 4
+Consultori di gravidanza privati
 1
-La competenza per dichiarare in vigore il registro fondiario federale su proposta
-dell'autorità di vigilanza secondo l'articolo 20 capoverso 2 dell'ordinanza
-concernente il registro fondiario nel Cantone dei Grigioni viene delegata al
-Dipartimento.
-Art. 6
-
-5. Nomina dell'ufficiale del registro di commercio e del suo sostituto
-(art. 2 dell'ordinanza d'esecuzione concernente il registro di
-commercio
-(CSC 219.600)
-1
-La competenza per la nomina dell'ufficiale del registro di commercio e del suo
-sostituto secondo l'articolo 2 dell'ordinanza d'esecuzione concernente il registro di
-commercio viene delegata al Dipartimento, purché la legislazione sul personale non
-dichiari competente il Governo.
-Art. 7
-
-6. Designazione dei testi didattici obbligatori e ammessi (art. 22
-della legge scolastica; CSC 421.000)
-1
-La competenza per la designazione dei testi didattici secondo l'articolo 22 della
-legge per le scuole popolari del Cantone dei Grigioni viene delegata al Dipartimento.
-Art. 8
-
-7. Autorizzazione d'eccezione relativa al numero massimo e minimo
-nelle scuole elementari (art. 29 della legge scolastica; CSC 421.000)
-1
-La competenza per il rilascio di un'autorizzazione d'eccezione limitata nel tempo
-secondo l'articolo 29 della legge per le scuole popolari del Cantone dei Grigioni
-viene delegata all'Ufficio.
-Art. 9
-
-8. Commissione di consulenza (art. 47 della legge scolastica;
-CSC 421.000)
-1
-La competenza per l'istituzione di commissioni di consulenza secondo l'articolo 47
-della legge per le scuole popolari del Cantone dei Grigioni viene delegata al
-Dipartimento.
-Art. 10
-
-9. Autorizzazione d'eccezione relativa alle materie d'opzione
-(art. 15bis dell'ordinanza d'esecuzione della legge scolastica;
-CSC 421.010)
-1
-La competenza per il rilascio di un'autorizzazione d'eccezione secondo
-l'articolo 15bis capoverso 3 dell'ordinanza d'esecuzione della legge scolastica viene
-delegata al Dipartimento.
-
-2
-
-170.340
-Art. 11
-
-10. Nomina dell'ispettore delle carni (art. 5 cpv. 1 dell'ordinanza
-cantonale sull'igiene delle carni; CSC 507.400)
-1
-La competenza per la nomina dell'ispettore delle carni secondo
-l'articolo 5 capoverso 1 dell'ordinanza cantonale sull'ispezione delle carni 1) viene
-delegata al Dipartimento.
-Art. 12
-
-11. Uffici regionali di collocamento (art. 3 cpv. 4 dell'ordinanza
-d'esecuzione della legge federale sul collocamento e il personale a
-prestito; CSC 545.100)
-1
-La competenza per autorizzare i comuni o le corporazioni di comuni ad allestire
-uffici regionali di collocamento secondo l'articolo 3 capoverso 4 dell'ordinanza
-d'esecuzione della legge federale sul collocamento e il personale a prestito viene
-delegata al Dipartimento.
-Art. 13
-
-12. Aiuto in casi speciali (art. 3 dell'ordinanza d'esecuzione della
-legge cantonale sull'assistenza alle persone nel bisogno
-(CSC 546.260)
-1
-La competenza per l'approvazione di contributi fino a 50 000 franchi per un solo
-caso di prestazioni straordinarie secondo l'articolo 3 dell'ordinanza d'esecuzione
-della legge cantonale sull'assistenza alle persone nel bisogno viene delegata al
-Dipartimento.
-Art. 14
-
-13. Consultori di gravidanza privati (art. 2 cpv. 1 e 4 dell'ordinanza
-d'esecuzione della legge federale sui consultori di gravidanza;
-CSC 546.500)
-1
-La competenza per il riconoscimento di consultori di gravidanza privati e per la
-stipulazione di relative convenzioni secondo l'articolo 2 capoverso 1 dell'ordinanza
-d'esecuzione della legge federale sui consultori di gravidanza viene delegata al
-Dipartimento.
+La competenza per il riconoscimento di consultori di gravidanza privati e per la stipulazione di relative convenzioni conformemente all'articolo 2 capoverso 1 dell'ordinanza d'esecuzione della legge federale sui consultori di gravidanza 5) viene delegata
+al Dipartimento.
 2
 La competenza per ritirare il riconoscimento, concedendo un termine adeguato, ove
-i presupposti di riconoscimento non siano più dati secondo l'articolo 2 capoverso 4
-dell'ordinanza d'esecuzione della legge federale sui consultori di gravidanza viene
-delegata al Dipartimento.
-Art. 14a *
-
-13a. Promozione di aggregazioni di comuni (art. 14 cpv. 2 legge
-sulla perequazione finanziaria; CSC 730.200)
+i presupposti di riconoscimento non siano più dati conformemente all'articolo 2 capoverso 4 dell'ordinanza d'esecuzione della legge federale sui consultori di gravidanza6) viene delegata al Dipartimento.
+Art. 5
+Promozione di aggregazioni di comuni
 1
-La competenza per il versamento di contributi a progetti e studi secondo
-l'articolo 14 capoversi 2 e 3 della legge sulla perequazione finanziaria nel Cantone
-dei Grigioni viene delegata al Dipartimento.
+La competenza per il versamento di contributi a progetti e studi conformemente
+all'articolo 14 capoversi 2 e 3 della legge sulla perequazione finanziaria nel Cantone
+dei Grigioni7) viene delegata al Dipartimento.
+Art. 6
 
-1)
-
-Corretto: ordinanza sull'igiene delle carni
-
-3
-
-170.340
-Art. 15
-
-14. Competenza per il rilascio di autorizzazioni in materia di diritto
-sulla protezione delle acque (art. 5 lett. b OCPAc, CSC 815.200)
+Competenza per il rilascio di autorizzazioni in materia di diritto sulla
+protezione delle acque
 1
+La competenza per l'autorizzazione di prelievi d'acqua conformemente all'articolo 5 capoverso 1 lettera a dell'ordinanza cantonale sulla protezione delle acque8) e
+all'articolo 113 della legge d'introduzione al Codice civile svizzero 9) viene delegata
+all'Ufficio per la natura e l'ambiente.
+2
 La competenza per l'autorizzazione di deroghe al principio secondo cui nelle zone
 edificate le arginature e correzioni dei corsi d'acqua vanno strutturate rispettando il
-tracciato naturale del corso d'acqua secondo l'articolo 5 lettera b dell'ordinanza
-cantonale sulla protezione delle acque viene delegata al Dipartimento.
-Art. 16
-15. Aiuto umanitario
+tracciato naturale del corso d'acqua conformemente all'articolo 5 capoverso 1 lettera b dell'ordinanza cantonale sulla protezione delle acque viene delegata all'Ufficio
+per la natura e l'ambiente.
+Art. 7
+
+Settore veterinario
+1. Centri regionali di raccolta
 1
-La Cancelleria dello Stato decide sulla concessione dell'aiuto umanitario fino a un
+La competenza per determinare le ubicazioni dei centri regionali di raccolta, delle
+regioni di raccolta e dell'appartenenza dei comuni alle regioni conformemente
+all'articolo 26 capoverso 1 della legge cantonale sulla veterinaria 10) viene delegata al
+Dipartimento.
+
+5)
+
+CSC 546.500
+CSC 546.500
+7)
+CSC 730.200
+8)
+CSC 815.200
+9)
+CSC 210.100
+10)
+CSC 914.000
+6)
+
+2
+
+170.340
+Art. 8
+2. Nomina dei veterinari ufficiali
+1
+La competenza per la nomina dei veterinari ufficiali conformemente all'articolo 3 capoverso 2 lettera b della legge cantonale sulla veterinaria11) viene delegata al
+Dipartimento.
+Art. 9
+3. Nomina del veterinario cantonale supplente
+1
+La competenza per la nomina del veterinario cantonale supplente conformente
+all'articolo 3 capoverso 2 lettera a della legge cantonale sulla veterinaria12) viene delegata al Dipartimento.
+Art. 10
+Aiuto umanitario
+1
+La Cancelleria dello Stato decide sulla concessione di aiuto umanitario fino a un
 importo di 50 000 franchi.
-Art. 17
-Abrogazione del diritto previgente
-1
-L'ordinanza sulla delega di competenze del Governo ai Dipartimenti e agli uffici
-del 22 dicembre 19691) è abrogata.
-Art. 18
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-1)
+11)
+12)
 
-4
+CSC 914.000
+CSC 914.000
 
-AGS 1969, 542 e modifiche secondo indice della Collezione ufficiale delle leggi cantonali
+3
 
 170.340
 
 Tabella modifiche - Secondo decisione
 Decisione
-28.10.2008
-21.08.2012
-25.09.2012
-20.02.2018
+17.09.2019
+
+4
 
 Entrata in vigore
-01.01.2009
-01.10.2012
-01.11.2012
-01.07.2018
+01.10.2019
 
 Elemento
 atto normativo
-Art. 14a
-Art. 3 cpv. 1
-Art. 2
 
 Cambiamento
 prima versione
-introduzione
-modifica
-abrogazione
 
 Rimando AGS
-2018-003
-
-5
+2019-021
 
 170.340
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-Art. 2
-Art. 3 cpv. 1
-Art. 14a
-
-6
 
 Decisione
-28.10.2008
-20.02.2018
-25.09.2012
-21.08.2012
+17.09.2019
 
 Entrata in vigore
-01.01.2009
-01.07.2018
-01.11.2012
-01.10.2012
+01.10.2019
 
 Cambiamento
 prima versione
-abrogazione
-modifica
-introduzione
 
 Rimando AGS
-2018-003
--
+2019-021
+
+5
