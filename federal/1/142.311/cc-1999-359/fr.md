@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20190301-fr-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20191001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’asile relative à la procédure
 142.311
 
 (Ordonnance 1 sur l’asile, OA 1)
-du 11 août 1999 (Etat le 1er mars 2019)
+du 11 août 1999 (Etat le 1er octobre 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi2),
@@ -43,8 +43,8 @@ identité: les noms, prénoms et nationalités, l’ethnie, la date et le lieu d
 
 b.
 
-document de voyage: tout document officiel autorisant l’entrée dans l’Etat
-d’origine ou dans d’autres Etats, tel qu’un passeport ou un document de
+document de voyage: tout document officiel autorisant l’entrée dans l’État
+d’origine ou dans d’autres États, tel qu’un passeport ou un document de
 voyage de remplacement;
 
 c.
@@ -157,10 +157,10 @@ Dispositions générales
 
 Art. 211
 
-Etat d’origine ou de provenance exempt de persécutions
+État d’origine ou de provenance exempt de persécutions
 (art. 6a, al. 2, let. a, et 3, LAsi)
 
-1 Sont considérés pour déterminer si l’Etat d’origine ou de provenance est exempt de
+1 Sont considérés pour déterminer si l’État d’origine ou de provenance est exempt de
 
 persécutions:
 a.
@@ -179,7 +179,7 @@ d.
 
 d’autres caractéristiques spécifiques du pays.
 
-2 Les Etats mentionnés dans l’annexe 2 sont considérés comme exempts de persécu-
+2 Les États mentionnés dans l’annexe 2 sont considérés comme exempts de persécu-
 
 tion.
 Art. 2a12
@@ -312,7 +312,7 @@ Procédure en cas de persécution liée au genre
 (art. 17, al. 2, LAsi)
 
 S’il existe des indices concrets de persécution liée au genre ou si la situation dans
-l’Etat de provenance permet de déduire qu’il existe de telles persécutions, la personne requérant l’asile est entendue par une personne du même sexe.
+l’État de provenance permet de déduire qu’il existe de telles persécutions, la personne requérant l’asile est entendue par une personne du même sexe.
 Art. 719
 
 Situation particulière des mineurs dans la procédure d’asile
@@ -401,7 +401,7 @@ c.
 assistance notamment dans la communication avec les autorités et avec les
 établissements de santé.28
 
-4 L’autorité cantonale communique sans tarder au Secrétariat d’Etat aux migrations
+4 L’autorité cantonale communique sans tarder au Secrétariat d’État aux migrations
 
 (SEM)29 ou au Tribunal administratif fédéral, ainsi qu’aux mineurs le nom de la
 personne de confiance désignée et toutes les mesures tutélaires prises.30
@@ -445,7 +445,7 @@ O 1 sur l’asile
 Art. 7a31
 Art. 7b32
 
-Emoluments pour prestations
+Émoluments pour prestations
 (art. 17a LAsi)
 
 Le SEM ne perçoit aucun émolument pour les prestations qu’il fournit à d’autres
@@ -454,7 +454,7 @@ facture aucun frais, dans la mesure où ces autorités font elles-mêmes usage d
 prestations.
 Art. 7c33
 
-Emoluments pour demandes de réexamen et demandes multiples
+Émoluments pour demandes de réexamen et demandes multiples
 (art. 111d, al. 4, LAsi)34
 
 1 L’émolument occasionné par la procédure au sens des art. 111b et 111c LAsi
@@ -549,8 +549,8 @@ lorsque le requérant d’asile a des liens étroits avec des personnes vivant e
 Suisse, ou
 
 b.42 lorsque la Suisse est compétente pour mener la procédure d’asile en application du règlement (UE) n° 604/201343 et que le requérant d’asile ne s’est pas
-rendu directement de son Etat d’origine ou de provenance à la frontière
-suisse, mais rend vraisemblable qu’il a quitté cet Etat pour l’un des motifs
+rendu directement de son État d’origine ou de provenance à la frontière
+suisse, mais rend vraisemblable qu’il a quitté cet État pour l’un des motifs
 énoncés à l’art. 3, al. 1, LAsi et qu’il a cherché à atteindre la frontière suisse
 sans tarder.44
 37
@@ -1040,13 +1040,13 @@ Examen de la compétence selon Dublin
 1 Le SEM examine la compétence relative au traitement d’une demande d’asile selon
 
 les critères fixés dans le règlement (UE) n°604/201381.82
-2 S’il ressort de cet examen qu’un autre Etat est responsable du traitement de la
+2 S’il ressort de cet examen qu’un autre État est responsable du traitement de la
 
-demande d’asile, le SEM rend une décision de non-entrée en matière après que l’Etat
+demande d’asile, le SEM rend une décision de non-entrée en matière après que l’État
 requis a accepté la prise ou la reprise en charge du requérant d’asile.
 3 Le SEM peut, pour des raisons humanitaires, également traiter la demande lors-
 
-qu’il ressort de l’examen qu’un autre Etat est compétent.
+qu’il ressort de l’examen qu’un autre État est compétent.
 
 74
 75
@@ -1082,7 +1082,7 @@ raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depu
 
 Migration
 
-4 La procédure de prise ou de reprise en charge du requérant d’asile par l’Etat com-
+4 La procédure de prise ou de reprise en charge du requérant d’asile par l’État com-
 
 pétent se déroule selon le règlement (CE) n° 1560/200383.84
 Art. 29b85
@@ -1105,7 +1105,7 @@ Reconnaissance des décisions en matière d’asile et de renvoi
 
 SEM peut prononcer une décision de non-entrée en matière en vertu de
 l’art. 31a, al. 1, let. f, LAsi en se fondant sur une décision en matière d’asile et de
-renvoi prononcée par l’Etat Dublin compétent:
+renvoi prononcée par l’État Dublin compétent:
 a.
 
 si la décision en matière d’asile et de renvoi établit que les conditions
@@ -1514,7 +1514,7 @@ La teneur de la décision de renvoi doit être conforme à l’art. 45 de la loi
 fixe notamment le délai de départ.
 Art. 51
 
-Séjour dans l’Etat d’origine ou de provenance
+Séjour dans l’État d’origine ou de provenance
 (art. 78, al. 1, let. c, LAsi)
 
 Le terme «longtemps» signifie, en règle générale, quinze jours.
@@ -1940,29 +1940,29 @@ a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
-l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)132;
+l’État responsable de l’examen d’une demande d’asile introduite dans un
+État membre ou en Suisse (AAD)132;
 
 b.
 
 Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
-permettant de déterminer l’Etat responsable de l’examen d’une demande
+permettant de déterminer l’État responsable de l’examen d’une demande
 d’asile introduite en Suisse, en Islande ou en Norvège133;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
-de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse134;
+de détermination de l’État responsable de l’examen d’une demande d’asile
+présentée dans un État membre ou en Suisse134;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
-européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
-responsable de l’examen d’une demande d’asile présentées dans un Etat
+européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État
+responsable de l’examen d’une demande d’asile présentées dans un État
 Membre ou en Suisse135.
 
 Anciennement annexe. Introduite par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et
@@ -1981,7 +1981,7 @@ Migration
 Annexe 2136
 (art. 2)
 
-Etats d’origine ou de provenance exempts de persécutions
+États d’origine ou de provenance exempts de persécutions
 Albanie
 Allemagne
 Autriche
@@ -1997,6 +1997,7 @@ Espagne
 Estonie
 Finlande
 France
+Géorgie
 Ghana
 Grèce
 Hongrie
@@ -2014,7 +2015,7 @@ Luxembourg
 
 30
 
-Macédoine
+Macédoine du Nord
 Malte
 Moldova (sans Transnistrie)
 Mongolie
@@ -2030,10 +2031,10 @@ Serbie
 Slovaquie
 Slovénie
 Suède
-République tchèque
+Tchéquie
 
-Introduite par le ch. II de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1873).
+Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1873). Nouvelle teneur selon le
+ch. I de l’O du 28 août 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2813).
 
 142.311
 

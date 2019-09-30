@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20190301-de-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20191001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20191001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1
 142.311
 
 (Asylverordnung 1, AsylV 1)
-vom 11. August 1999 (Stand am 1. März 2019)
+vom 11. August 1999 (Stand am 1. Oktober 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG2),
@@ -1949,6 +1949,7 @@ Deutschland
 Estland
 Finnland
 Frankreich
+Georgien
 Ghana
 Griechenland
 Indien
@@ -1962,32 +1963,32 @@ Liechtenstein
 Litauen
 Luxemburg
 Malta
-Mazedonien
-Moldoau
+Moldau (ohne Transnistrien)
 Mongolei
+Montenegro
 
 139
 
-Montenegro
 Niederlande
+Nordmazedonien
 Norwegen
 Österreich
 Polen
 Portugal
 Rumänien
+Schweden
 Senegal
 Serbien
-Schweden
 Slowakei
 Slowenien
 Spanien
-Tschechische Republik
+Tschechien
 Ungarn
 Vereinigtes Königreich
 Zypern
 
-Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1873).
+Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1873). Fassung gemäss Ziff. I
+der V vom 28. Aug. 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2813).
 
 31
 
