@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.152"
 title: "Verordnung über die Aufsicht über Stiftungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/80217/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/237821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16211"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 212.152
 Verordnung über die Aufsicht über
 Stiftungen* (VAS)
-Vom 19. Oktober 1998 (Stand 1. Januar 2018)
+Vom 19. Oktober 1998 (Stand 1. Oktober 2019)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 84 des Schweizerischen Zivilgesetzbuches (ZGB) vom
 10. Dezember 19071) und § 49bis Absatz 2 des Gesetzes über die Einführung
-des schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 1954 2)*
+des schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 19542)*
 beschliesst:
 
 1. Geltungsbereich
@@ -56,13 +56,13 @@ GS 94, 589
 1
 
 212.152
-2
-
 Die Stiftung reicht den Antrag zu Änderungen der Stiftungsurkunde oder
 der Statuten der Aufsichtsbehörde ein.
 3
 Bei einer Sitzverlegung aus einem andern Kanton wird die Aufsicht übernommen, sobald die Verfügung über die Genehmigung der Sitzverlegung
 rechtskräftig geworden ist.*
+2
+
 § 4
 Ausführungsbestimmungen
 1
@@ -107,10 +107,8 @@ e)
 Entscheide der Organe aufheben,
 f)*
 eine kommissarische Verwaltung einsetzen,
-g)*
-eine Revisionsstelle ernennen,
-h)*
-eine ordentliche Revision verlangen (Artikel 83b Absatz 4 ZGB),
+g)* eine Revisionsstelle ernennen,
+h)* eine ordentliche Revision verlangen (Artikel 83b Absatz 4 ZGB),
 i)*
 in den gesetzlich vorgesehenen Fällen Bussen aussprechen,
 j)*
@@ -130,9 +128,7 @@ a und abis. Das Verzeichnis enthält Name, Sitz und Zweck der Stiftungen sowie d
 2
 …*
 3
-Das Verzeichnis nach Absatz 1 ist öffentlich und wird im Internet publiziert. Eine Stiftung kann schriftlich beantragen, dass die im Verzeichnis
-nach Absatz 1 erfassten Daten der betreffenden Stiftung nicht an Dritte
-bekannt gegeben werden.*
+Das Verzeichnis nach Absatz 1 ist öffentlich und wird im Internet publiziert.*
 4
 …*
 § 6*
@@ -168,15 +164,17 @@ Für die Buchführung gilt Artikel 83a ZGB.
 Die Aufsichtsbehörde kann eine Stiftung von der Pflicht befreien, eine
 Revisionsstelle zu bezeichnen, wenn die Voraussetzungen nach Artikel 83b
 Absatz 2 ZGB erfüllt sind und einfache finanzielle Verhältnisse vorliegen.
-Die Verfügung ist dem Handelsregisteramt mitzuteilen. Die Befreiung kann
-jederzeit widerrufen werden.
+Die Verfügung ist dem Handelsregisteramt mitzuteilen. Die Befreiung
+kann jederzeit widerrufen werden.
 2
 Ist die Stiftung von der Pflicht, eine Revisionsstelle zu bezeichnen, befreit,
-so muss sie jährlich die nach § 7 Absatz 1 verlangten Unterlagen einrei chen. Ausserdem muss sie bestätigen:
+so muss sie jährlich die nach § 7 Absatz 1 verlangten Unterlagen einreichen. Ausserdem muss sie bestätigen:
 a)*
 dass die Jahresrechnung vollständig ist und alle relevanten Geschäftsfälle und Sachverhalte gesetzeskonform abgebildet sind (Vollständigkeitserklärung),
 b)
 die Bilanz zu Verkehrswerten erstellt ist,
+c)
+das Vermögen dem Zweck entsprechend verwendet worden ist und
 1)
 
 SR 220.
@@ -184,8 +182,6 @@ SR 220.
 3
 
 212.152
-c)
-das Vermögen dem Zweck entsprechend verwendet worden ist und
 d)
 die Voraussetzungen für die Befreiung weiterhin gegeben sind.
 3
@@ -237,15 +233,14 @@ Gegen Verfügungen der Aufsichtsbehörde kann beim Verwaltungsgericht
 Beschwerde geführt werden.*
 2
 …*
+
 4
 
 212.152
-
 6. Schluss- und Übergangsbestimmungen*
-
 § 12
 1
-Die Verordnung über die Stiftungsaufsicht vom 2. Dezember 1980 1) mit
+Die Verordnung über die Stiftungsaufsicht vom 2. Dezember 19801) mit
 Anhang ist aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 1999 in Kraft. Vorbehalten ist das
@@ -532,6 +527,7 @@ Beschluss
 19.12.2017
 19.12.2017
 19.12.2017
+11.06.2019
 
 Inkrafttreten
 01.01.2012
@@ -558,6 +554,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.10.2019
 
 Element
 § 11 Abs. 2
@@ -584,6 +581,7 @@ Titel 4.
 § 11 Abs. 2
 Titel 6.
 § 12 Abs. 3
+§ 5bis Abs. 3
 
 Änderung
 geändert
@@ -610,6 +608,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2012, 14
@@ -636,6 +635,7 @@ GS 2017, 59
 GS 2017, 59
 GS 2017, 59
 GS 2017, 59
+GS 2019, 20
 
 7
 
@@ -716,6 +716,7 @@ Titel 2.
 § 5bis Abs. 2
 § 5bis Abs. 3
 § 5bis Abs. 3
+§ 5bis Abs. 3
 § 5bis Abs. 4
 §6
 § 6 Abs. 1
@@ -724,7 +725,6 @@ Titel 2.
 § 7 Abs. 1, d)
 § 7 Abs. 1, e)
 § 7 Abs. 1, f)
-§ 7 Abs. 1, g)
 
 19.12.2017
 06.03.2012
@@ -750,12 +750,12 @@ Titel 2.
 19.12.2017
 06.03.2012
 19.12.2017
+11.06.2019
 19.12.2017
 16.12.2008
 06.03.2012
 19.12.2017
 16.12.2008
-06.03.2012
 06.03.2012
 06.03.2012
 06.03.2012
@@ -784,12 +784,12 @@ Titel 2.
 01.01.2018
 01.01.2012
 01.01.2018
+01.10.2019
 01.01.2018
 01.01.2009
 01.01.2012
 01.01.2018
 01.01.2009
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -837,6 +837,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
 totalrevidiert
 geändert
@@ -844,7 +845,6 @@ geändert
 totalrevidiert
 geändert
 geändert
-eingefügt
 eingefügt
 
 GS Fundstelle
@@ -879,16 +879,17 @@ GS 2012, 14
 GS 2017, 59
 GS 2012, 14
 GS 2017, 59
+GS 2019, 20
 GS 2017, 59
 GS 2012, 14
 GS 2017, 59
-GS 2012, 14
 GS 2012, 14
 GS 2012, 14
 GS 2012, 14
 
 212.152
 Element
+§ 7 Abs. 1, g)
 § 7bis
 § 7bis Abs. 2, a)
 § 7ter
@@ -915,6 +916,7 @@ Titel 6.
 § 12 Abs. 3
 
 Beschluss
+06.03.2012
 16.12.2008
 06.03.2012
 16.12.2008
@@ -941,6 +943,7 @@ Beschluss
 19.12.2017
 
 Inkrafttreten
+01.01.2012
 01.01.2009
 01.01.2012
 01.01.2009
@@ -968,6 +971,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -993,6 +997,7 @@ geändert
 eingefügt
 
 GS Fundstelle
+GS 2012, 14
 GS 2012, 14
 GS 2012, 14
 GS 2017, 59
