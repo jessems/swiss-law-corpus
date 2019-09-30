@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190701-it-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20191001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 1° luglio 2019)
+del 27 agosto 2014 (Stato 1° ottobre 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -64,10 +64,8 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 20
 Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059).
 5
-Il contenuto degli all. 2 e 3 OBDI non è pubblicato nella. Può essere consultato sul sito:
-www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli
-all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi
-dei beni.
+Il contenuto degli all. 2 e 3 OBDI non è pubblicato né nella RU, né nella RS. Può essere
+consultato sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 6
 RS 946.202.1
 7
@@ -1547,23 +1545,21 @@ duplice impiego e a beni militari speciali
 
 33
 
-L’all. non é pubblicato nella RU (RU 2014 4059). È possibile ordinare il contenuto
-dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
-consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica economica
-esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni /
-Embarghi.
-L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259 5341, 2019 613
-e 1085).
-È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg
-36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
-Politica esterna e cooperazione economica > Relazioni economiche > Controlli
-all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+L’all. non è pubblicato né nella RU, né nella RS (RU 2014 4059). È possibile ordinare il
+contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni
+/ Embarghi.
+L’all. non è pubblicato né nella RU, né nella RS (RU 2014 4059 4701, 2015 809 1015
+3821, 2016 995 3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259
+5341, 2019 613 1085 e 3089). È possibile ordinarne il contenuto presso il settore Sanzioni
+della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+Svizzera.
 Introdotto dal n. II cpv. 3 dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
-(RU 2014 4059). L’all. non è pubblicato nella RU. È possibile ordinarne il contenuto
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
-sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica >
-Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
+(RU 2014 4059). L’all. non è pubblicato né nella RU, né nella RS. È possibile ordinarne il
+contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione
+economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
 
 21
 
