@@ -5,23 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales (OPGA)"
 short: "OPGA"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20150101-fr-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20191001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur la partie générale du droit
-des assurances sociales
-
 830.11
-
+Ordonnance
+sur la partie générale du droit des assurances sociales
 (OPGA)
-du 11 septembre 2002 (Etat le 1er janvier 2015)
+du 11 septembre 2002 (Etat le 1er octobre 2019)
 
 Le Conseil fédéral suisse,
-vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
-des assurances sociales (LPGA)1,
+vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
+assurances sociales (LPGA)1,
 arrête:
 
 Chapitre 1
@@ -66,6 +63,12 @@ a.
 
 le bénéficiaire des prestations allouées indûment ou ses héritiers;
 
+b.
+
+les tiers ou les autorités à qui ont été versées des prestations en espèces pour
+qu’elles soient utilisées conformément à leur but, au sens de l’art. 20 LPGA
+ou des dispositions des lois spéciales, à l’exception du tuteur;
+
 RO 2002 3703
 1
 RS 830.1
@@ -73,19 +76,11 @@ RS 830.1
 1
 
 830.11
-
-Assurance sociale
-
-b.
-
-les tiers ou les autorités à qui ont été versées des prestations en espèces pour
-qu’elles soient utilisées conformément à leur but, au sens de l’art. 20 LPGA
-ou des dispositions des lois spéciales, à l’exception du tuteur;
-
 c.
 
-les tiers ou les autorités à qui ont été versées après coup des prestations
-indues, à l’exception du tuteur.
+Partie générale du droit des assurances sociales
+
+les tiers ou les autorités à qui ont été versées après coup des prestations indues, à l’exception du tuteur.
 
 2 Les prestations allouées indûment pour un enfant mineur qui n’ont pas été versées
 
@@ -133,6 +128,7 @@ Situation difficile
 1 Il y a situation difficile, au sens de l’art. 25, al. 1, LPGA, lorsque les dépenses
 
 reconnues par la loi du 6 octobre 2006 sur les prestations complémentaires (LPC)3 et
+les dépenses supplémentaires au sens de l’al. 4 sont supérieures aux revenus déterminants selon la LPC.
 
 2
 
@@ -149,7 +145,6 @@ Partie générale du droit des assurances sociales. O
 
 830.11
 
-les dépenses supplémentaires au sens de l’al. 4 sont supérieures aux revenus déterminants selon la LPC.
 2 Sont pris en considération pour effectuer le calcul des dépenses reconnues prescrit
 
 à l’al. 1:
@@ -204,7 +199,11 @@ Taux de l’intérêt et calcul
 jusqu’à la fin du mois précédent. Il est dû dès le premier jour du mois durant lequel
 le droit à l’intérêt moratoire a pris naissance et jusqu’à la fin du mois durant lequel
 l’ordre de paiement est donné.
+3 Si un intérêt moratoire n’est dû, au sens de l’art. 6, que sur une partie de la presta-
 
+tion, il sera calculé au moment du paiement sur la prestation entière et sera versé en
+proportion de la part de prestation sur laquelle les intérêts sont dus par rapport à
+l’intégralité de la prestation.
 4
 5
 
@@ -216,29 +215,263 @@ Abrogé par le ch. II 1 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008
 
 830.11
 
-Assurance sociale
-
-3 Si un intérêt moratoire n’est dû, au sens de l’art. 6, que sur une partie de la presta-
-
-tion, il sera calculé au moment du paiement sur la prestation entière et sera versé en
-proportion de la part de prestation sur laquelle les intérêts sont dus par rapport à
-l’intégralité de la prestation.
+Partie générale du droit des assurances sociales
 
 Chapitre 2 Dispositions générales de la procédure
-Section 1
-Consultation du dossier et notification des jugements et arrêts6
-(art. 47 LPGA)
+Section 16
+Exigences à l’endroit des spécialistes qui réalisent une observation
+(art. 43a, al. 9, let. c, LPGA)
 
-Art. 8
+Art. 7a
 
-Forme de la consultation du dossier7
+Autorisation obligatoire
+
+Quiconque souhaite effectuer des observations pour un assureur doit en avoir
+l’autorisation de l’Office fédéral des assurances sociales (OFAS).
+Art. 7b
+
+Conditions d’octroi de l’autorisation
+
+1 L’autorisation est accordée si:
+
+a.
+
+l’extrait du casier judiciaire destiné à des particuliers au sens de l’art. 371 du
+code pénal7 du requérant est exempt de toute infraction faisant apparaître un
+lien avec l’activité soumise à autorisation;
+
+b.
+
+le requérant déclare qu’il n’existe contre lui aucune procédure pénale pendante ni aucune procédure civile pendante ou close au cours des dix dernières années pour atteinte à la personnalité au sens des art. 28 à 28b du code
+civil (CC)8 faisant apparaître un lien avec l’activité soumise à autorisation et
+susceptible de porter atteinte à la garantie du bon déroulement de cette activité et à sa bonne réputation;
+
+c.
+
+il n’existe pas d’actes de défaut de bien contre le requérant;
+
+d.
+
+le requérant a acquis les connaissances juridiques indispensables à l’exécution d’une observation conforme au droit dans le cadre d’une formation initiale ou continue appropriée;
+
+e.
+
+le requérant a accompli avec succès une formation policière initiale ou continue en surveillance ou une formation initiale ou continue équivalente en
+surveillance au cours des dix dernières années, et que
+
+f.
+
+le requérant a effectué au moins douze surveillances de personnes au cours
+des cinq dernières années.
+
+2 Elle n’est accordée qu’à des personnes physiques.
+
+Art. 7c
+
+Demande
+
+L’autorisation doit être demandée par écrit à l’OFAS. La demande est accompagnée:
+
+6
+7
+8
+
+4
+
+a.
+
+d’un curriculum vitæ portant sur l’activité professionnelle du requérant;
+
+b.
+
+de la déclaration visée à l’art. 7b, al. 1, let. b, et des pièces attestant le respect des autres conditions visées à l’art. 7b.
+
+Introduite par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+RS 311.0
+RS 210
+
+Partie générale du droit des assurances sociales. O
+
+Art. 7d
+
+830.11
+
+Durée de validité et effet de l’autorisation
+
+1 L’autorisation est valable cinq ans.
+2 Elle ne doit pas être mentionnée dans l’appellation professionnelle et ne confère
+
+pas un titre professionnel protégé. Elle ne doit pas être utilisée à des fins publicitaires.
+Art. 7e
+
+Communication de modifications importantes et retrait
+de l’autorisation
+
+1 Le titulaire d’une autorisation est tenu d’informer sans délai l’OFAS:
+
+a.
+
+de toute modification importante relative aux faits déterminants pour l’octroi
+de l’autorisation;
+
+b.
+
+qu’il fait l’objet d’une procédure pénale ou d’une procédure civile pour atteinte à la personnalité au sens des art. 28 à 28b CC9 faisant apparaître un
+lien avec l’activité soumise à autorisation et susceptible de porter atteinte à
+la garantie du bon déroulement de cette activité et à sa bonne réputation.
+
+2 L’autorisation est retirée si:
+
+a.
+
+une des conditions visées à l’art. 7b n’est plus remplie;
+
+b.
+
+l’obligation d’informer visée à l’al. 1 est enfreinte, ou que
+
+c.
+
+des faits sont ensuite établis sur la base desquels elle aurait dû être refusée,
+notamment du fait que la déclaration visée à l’art. 7b, al. 1, let. b, était mensongère.
+
+3 Elle peut être retirée si le titulaire:
+
+a.
+
+enfreint l’interdiction de publicité visée à l’art. 7d, al. 2, ou qu’il
+
+b.
+
+effectue une observation non conforme au droit.
+
+Art. 7f
+
+Émoluments pour l’examen d’une demande d’autorisation
+
+1 L’OFAS
+
+perçoit un émolument de 700 francs pour l’examen d’une demande
+d’autorisation.
+
+2 Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur
+
+les émoluments10 sont applicables.
+Art. 7g
+
+Répertoire des titulaires d’une autorisation
+
+L’OFAS tient une liste des titulaires d’une autorisation.
+
+9
+10
+
+RS 210
+RS 172.041.1
+
+5
+
+830.11
+
+Partie générale du droit des assurances sociales
+
+Section 211
+
+Exécution de l’observation
+(art. 43a et 43b LPGA)
+
+Art. 7h
+
+Lieu de l’observation
+
+1 Est considéré comme un lieu accessible au public tout espace public ou privé dont
+
+il est généralement toléré que la collectivité y ait accès.
+2 N’est pas considéré comme librement visible depuis un lieu accessible au public
+
+tout lieu relevant de la sphère privée de la personne à observer, en particulier:
+a.
+
+l’intérieur d’un logement, y compris les pièces visibles de l’extérieur par une
+fenêtre;
+
+b.
+
+les places, cours et jardins clos appartenant directement à une maison, qui ne
+sont ordinairement pas visibles de l’extérieur.
+
+Art. 7i
+
+Moyens de l’observation
+
+1 L’utilisation d’instruments permettant des enregistrements visuels qui améliorent
+
+considérablement les capacités de perception humaine, tels que des lunettes de
+vision nocturne, est interdite.
+2 L’utilisation d’instruments permettant des enregistrements sonores qui améliorent
+
+les capacités de perception humaine, tels que micros directionnels, puces ou amplificateurs de son, est interdite. Il est interdit d’exploiter l’enregistrement de propos non
+publics; si ces enregistrements sont contenus dans des enregistrements vidéo, ils sont
+néanmoins exploitables sans les enregistrements sonores.
+3 Pour
+
+déterminer la localisation, seuls peuvent être utilisés les instruments qui
+servent à cette fin conformément à leur usage, comme les appareils de localisation
+par satellite. L’utilisation d’aéronefs est interdite.
+
+Section 3
+Gestion, conservation, consultation et destruction des dossiers;
+notification des jugements et arrêts
+(art. 43a, al. 9, let. a, 46 et 47 LPGA)12
+
+Art. 813
+
+Gestion des documents
+
+1 Les dossiers sont gérés systématiquement et dans l’ordre chronologique.
+2 Un bordereau complet fournissant des informations claires et sans équivoque sur le
+
+contenu des différents documents est tenu pour chaque dossier.
+
+11
+12
+13
+
+6
+
+Introduite par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+
+Partie générale du droit des assurances sociales. O
+
+Art. 8a14
+
+830.11
+
+Conservation des dossiers
+
+1 Les dossiers sont conservés de manière sûre et appropriée, et de sorte qu’ils ne
+
+puissent subir aucun dommage.
+2 Ils sont protégés par des mesures architecturales, techniques et organisationnelles
+
+appropriées contre les accès non autorisés, les modifications non enregistrées et le
+risque de perte.
+Art. 8b15
+
+Forme de la consultation du dossier16
 
 1 L’assureur peut subordonner la consultation du dossier à une demande écrite.
 2 La consultation du dossier a lieu en principe au siège de l’assureur ou de ses orga-
 
 nes d’exécution. Sur demande du requérant, l’assureur peut lui fournir les copies des
 pièces du dossier. Sont réservés les art. 47, al. 2, LPGA et 8, al. 5, de la loi fédérale
-du 19 juin 1992 sur la protection des données8.
+du 19 juin 1992 sur la protection des données17.
 3 L’assureur doit remettre pour consultation les pièces du dossier ou des copies de
 
 celles-ci:
@@ -249,43 +482,72 @@ aux autorités;
 b.
 
 aux autres assureurs, ainsi qu’aux personnes habilitées à représenter les parties devant les tribunaux au sens de l’art. 2 de la loi du 23 juin 2000 sur la
-libre circulation des avocats9.
+libre circulation des avocats18.
 
+Art. 8c19
+
+Consultation du matériel recueilli lors d’une observation
+
+1 Si l’assureur informe l’assuré de vive voix dans ses locaux de l’observation qui a
+
+été réalisée, il présente à celui-ci l’intégralité du matériel recueilli et lui indique qu’il
+peut en demander la copie.
+2 Si l’assureur informe l’assuré de l’observation par écrit, il lui offre la possibilité de
+
+consulter l’intégralité du matériel recueilli dans ses locaux. Il lui indique qu’il peut
+en demander la copie.
 Art. 9
 
-Coûts
+Frais de consultation du dossier20
 
 1 La consultation du dossier est en principe gratuite.
-2 Un émolument calculé conformément à l’ordonnance du 10 septembre 1969 sur les
 
-frais et indemnités en procédure administrative10 peut être perçu si la consultation du
-dossier occasionne un volume de travail particulièrement important. Est réservé
-l’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données11.
+14
+15
+16
+17
+18
+19
+20
 
-6
-7
-8
-9
-10
-11
-
-4
-
-Nouvelle teneur selon le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en
-vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-Nouvelle teneur selon le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en
-vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+Anciennement art. 8.
+Nouvelle teneur selon le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
 RS 235.1
 RS 935.61
-RS 172.041.0
-RS 235.11
+Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
 
-Partie générale du droit des assurances sociales. O
-
-Art. 9a12
+7
 
 830.11
+
+Partie générale du droit des assurances sociales
+
+2 Un émolument calculé conformément à l’ordonnance du 10 septembre 1969 sur les
+
+frais et indemnités en procédure administrative21 peut être perçu si la consultation du
+dossier occasionne un volume de travail particulièrement important. Est réservé
+l’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
+données22.
+Art. 9a23
+
+Destruction des dossiers
+
+1 Les dossiers sans intérêt archivistique sont détruits passé le délai de conservation, à
+
+moins que la loi n’en dispose autrement.
+2 La destruction des dossiers est effectuée de manière contrôlée et dans le respect de
+
+la confidentialité de toutes les informations qu’ils contiennent.
+3 Le processus de destruction fait l’objet d’un procès-verbal.
+4 Les dossiers qui, immédiatement après l’observation, n’ont pas pu servir de preuve
+
+justifiant une modification des prestations sont détruits dans les trois mois qui suivent l’entrée en force de la décision (art. 43a, al. 8, LPGA). La destruction est confirmée par écrit à la personne ayant fait l’objet de l’observation.
+Art. 9b24
 
 Notification des jugements et arrêts
 
@@ -294,10 +556,10 @@ une expertise médicale une copie des jugements et arrêts des tribunaux cantona
 des assurances, du Tribunal administratif fédéral et du Tribunal fédéral pour lesquels
 son expertise a servi de moyen de preuve.
 
-Section 2
+Section 4
 
 Procédure d’opposition
-(art. 52 LPGA)
+(art. 52 LPGA)25
 
 Art. 10
 
@@ -308,15 +570,36 @@ Principe
 
 a.
 
+21
+22
+23
+24
+25
+26
+
+8
+
 sujette à opposition, conformément à l’art. 52 LPGA, et qui a pour objet une
 prestation ou la restitution d’une prestation fondées sur la loi fédérale du
-25 juin 1982 sur l’assurance-chômage13;
+25 juin 1982 sur l’assurance-chômage26;
+
+RS 172.041.0
+RS 235.11
+Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+Anciennement art. 9a. Introduit par le ch. II du R du 19 sept. 2014 sur l’assuranceinvalidité, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+RS 837.0
+
+Partie générale du droit des assurances sociales. O
 
 b.
 
+830.11
+
 prise par un organe d’exécution en matière de sécurité au travail au sens des
-art. 47 à 51 de l’ordonnance du 19 décembre 1983 sur la prévention des
-accidents14.
+art. 47 à 51 de l’ordonnance du 19 décembre 1983 sur la prévention des accidents27.
 
 3 Dans les autres cas, l’opposition peut être formée au choix par écrit ou par oral,
 
@@ -351,22 +634,7 @@ si la décision a une conséquence juridique qui n’est pas sujette à suspensi
 2 L’assureur peut, sur requête ou d’office, retirer l’effet suspensif ou rétablir l’effet
 
 suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
-
-12
-13
-14
-
-Introduit par le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en vigueur depuis
-le 1er janv. 2015 (RO 2014 3177).
-RS 837.0
-RS 832.30
-
-5
-
-830.11
 Art. 12
-
-Assurance sociale
 
 Décision sur opposition
 
@@ -377,13 +645,34 @@ sion à l’avantage ou au détriment de l’opposant.
 
 à ce dernier l’occasion de retirer son opposition.
 
-Section 315
+Section 528
 
 Frais d’assistance gratuite d’un conseil juridique
+(art. 37, al. 4, LPGA)29
 
 Art. 12a
 Les art. 8 à 13 du règlement du 11 décembre 2006 concernant les frais, dépens et
-indemnités fixés par le Tribunal administratif fédéral16 sont applicables par analogie
+indemnités fixés par le Tribunal administratif fédéral30 sont applicables par analogie
+
+27
+28
+29
+30
+
+RS 832.30
+Introduite par le ch. II de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007 (RO
+2007 1075).
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
+[RO 2006 5305. RO 2008 2209 art. 22]. Voir actuellement le R du 21 fév. 2008
+(RS 173.320.2).
+
+9
+
+830.11
+
+Partie générale du droit des assurances sociales
+
 aux frais d’avocat d’une partie au bénéfice de l’assistance gratuite d’un conseil
 juridique.
 
@@ -401,38 +690,23 @@ Art. 14
 
 Exercice du recours de l’AVS/AI
 
-1 L’Office fédéral des assurances sociales (office fédéral) fait valoir les droits de
+1 L’OFAS31 fait valoir les droits de recours de l’assurance-vieillesse et survivants et
 
-recours de l’assurance-vieillesse et survivants et de l’assurance-invalidité, en collaboration avec les caisses de compensation et les offices AI. L’office fédéral peut
-confier cette tâche aux caisses de compensation cantonales, à la Caisse suisse de
-compensation ou aux offices AI.
+de l’assurance-invalidité, en collaboration avec les caisses de compensation et les
+offices AI. L’OFAS peut confier cette tâche aux caisses de compensation cantonales,
+à la Caisse suisse de compensation ou aux offices AI.
 2 Lorsqu’elles exercent leur propre droit de recours, la Caisse nationale suisse d’as-
 
 surance en cas d’accidents ou l’assurance militaire font également valoir le recours
-de l’assurance-vieillesse et survivants et celui de l’assurance-invalidité. L’office
-fédéral passe à cet effet des conventions avec elles.
-
-15
-16
-
-6
-
-Introduite par le ch. II de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
-(RO 2007 1075).
-[RO 2006 5305. RO 2008 2209 art. 22]. Voir actuellement le R du 21 fév. 2008
-(RS 173.320.2).
-
-Partie générale du droit des assurances sociales. O
-
+de l’assurance-vieillesse et survivants et celui de l’assurance-invalidité. L’OFAS
+passe à cet effet des conventions avec elles.
 Art. 15
-
-830.11
 
 Exercice du recours de l’assurance-chômage
 
-Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage17 exercent les prétentions récursoires
+Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage32 exercent les prétentions récursoires
 de l’assurance-chômage. Celles-ci peuvent également être exercées par le Secrétariat
-d’Etat à l’économie.
+d’État à l’économie.
 Art. 16
 
 Rapports entre plusieurs assureurs sociaux
@@ -448,6 +722,17 @@ en responsabilité civile
 Les assureurs participant au recours désignent parmi eux celui qui les représentera
 pour traiter avec le responsable. S’ils ne parviennent pas à se mettre d’accord, la
 représentation sera exercée dans l’ordre suivant:
+31
+32
+
+10
+
+Nouvelle expression selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le
+1er oct. 2019 (RO 2019 2833). Il a été tenu compte de cette mod. dans tout l’article.
+RS 837.0
+
+Partie générale du droit des assurances sociales. O
+
 a.
 
 par l’assurance-accidents;
@@ -470,8 +755,11 @@ Autres dispositions
 
 Art. 18
 
-Volume de travail particulier requis dans le cadre
-de l’assistance administrative
+Volume de travail particulier requis dans le cadre de
+l’assistance administrative
+
+830.11
+
 (art. 32 LPGA)
 
 L’assistance administrative peut faire l’objet d’une indemnisation:
@@ -484,20 +772,36 @@ b.
 
 lorsque la législation sur une branche d’assurance sociale le prévoit expressément.
 
+Art. 18a33
+
+Dispositions transitoires relatives à la modification du 7 juin 2019
+
+1 Lorsque
+
+les conditions en matière de formation initiale ou continue visées à
+l’art. 7b, al. 1, let. e, ne sont pas remplies, une autorisation peut être accordée pendant les six mois qui suivent l’entrée en vigueur de la modification du 7 juin 2019
+pour une période de deux ans, à condition que le requérant remplisse toutes les
+autres conditions d’autorisation et qu’il ait effectué au moins 20 surveillances pour
+des assureurs sociaux pendant les sept ans précédant l’entrée en vigueur de la modification du 7 juin 2019.
+
+2 Les assureurs gèrent les dossiers conformément à l’art. 8, al. 2, au plus tard trois
+
+ans après l’entrée en vigueur de la modification du 7 juin 2019.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-17
+33
 
-RS 837.0
+Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019
+(RO 2019 2833).
 
-7
+11
 
 830.11
 
-8
+12
 
-Assurance sociale
+Partie générale du droit des assurances sociales
