@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "it"
-version: "2019-05-15"
-source: "https://www.lexfind.ch/tolv/44087/it"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/245020/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinanza sulla polizia (OPol)
-del 21 giugno 2005 (stato 15 maggio 2019)
+del 21 giugno 2005 (stato 1 ottobre 2019)
 
 emanata dal Governo il 21 giugno 2005
 visto l'art. 39 della legge sulla polizia1) del Cantone dei Grigioni del 20 ottobre 2004
@@ -75,7 +75,7 @@ Art. 6
 Effettivo
 1
 Il Governo stabilisce il numero degli impieghi autorizzati della Polizia cantonale.
-Nel fare questo tiene conto delle esigenze e dei compiti, nonché della loro importan za. *
+Nel fare questo tiene conto delle esigenze e dei compiti, nonché della loro importanza. *
 2
 …*
 Art. 7 *
@@ -103,7 +103,7 @@ speciali (sgt cms)
 b)
 Gradi di truppa sergente (sgt), caporale (cpl), appuntato (app), agente (ag)
 2
-I gradi di quadro sono vincolati a una definizione del posto quale quadro. La defi nizione del posto quale quadro e il relativo grado vengono stabiliti dal Dipartimento.
+I gradi di quadro sono vincolati a una definizione del posto quale quadro. La definizione del posto quale quadro e il relativo grado vengono stabiliti dal Dipartimento.
 
 2
 
@@ -114,8 +114,7 @@ Art. 8
 …*
 2
 Per l'ottenimento dei gradi di truppa valgono i presupposti seguenti: *
-a)
-Agente Scuola di polizia conclusa con successo con attestato professionale federale
+a) * Agente Formazione di polizia conclusa con successo con attestato professionale federale
 b) * Appuntato 3 anni di servizio, nonché superamento dell'esame del livello di
 consolidamento
 c)
@@ -128,7 +127,8 @@ anche venire riconosciuto un esame professionale.
 3
 …*
 4
-L’anno di scuola di polizia non vale quale anno di servizio ai sensi delle prescrizioni sulle promozioni.
+Il primo anno di formazione di polizia non vale quale anno di servizio ai sensi delle
+prescrizioni sulle promozioni. *
 Art. 8a *
 4. Quadri
 1
@@ -137,7 +137,8 @@ di funzione si conforma alla legislazione sul personale.
 2
 I gradi di quadro non sono legati ad anni di servizio o a gradi di truppa conformemente all'articolo 8, fatto salvo un esame di specialista.
 3
-L'abbandono di una funzione di quadro implica la perdita dei diritti legati al corrispondente grado e alla corrispondente classe di funzione.
+L'abbandono di una funzione di quadro implica la perdita dei diritti legati al corrispondente grado e alla corrispondente classe di funzione. Rimangono determinanti
+unicamente gli anni di servizio. *
 Art. 9 *
 Procedura di promozione
 1
@@ -146,7 +147,7 @@ Art. 10 *
 Inquirente
 1
 Possono essere nominati inquirenti membri del corpo a partire dal grado di caporale che si contraddistinguono per capacità professionali ed esperienza in criminologia,
-caratteristiche che li abilitano a sbrigare autonomamente incarichi di polizia giudi ziaria, e che hanno superato un esame per inquirenti.
+caratteristiche che li abilitano a sbrigare autonomamente incarichi di polizia giudiziaria, e che hanno superato un esame per inquirenti.
 2
 A membri del corpo nominati inquirenti dal comandante di polizia, che vengono
 impiegati in questa funzione, viene versata l'indennità forfettaria prevista a questo
@@ -197,9 +198,8 @@ Vestiario ed equipaggiamento
 1
 I membri del corpo ricevono armi, equipaggiamento nuovo e di sostituzione adeguati.
 2
-Chi dispone in numero sufficiente di uniformi personali attuali riceve, in luogo dei
-capi di uniforme ai quali avrebbe diritto, una indennità per il vestiario pari a circa il
-30 percento dei costi di acquisto. *
+Chi dispone in numero sufficiente di uniformi personali attuali può ricevere, in luogo dei capi di uniforme ai quali avrebbe diritto, una indennità per il vestiario pari a
+circa il 30 per cento dei costi di acquisto. *
 3
 I capi di uniforme e l'arma di servizio possono essere ceduti ai collaboratori che lasciano il corpo di polizia.
 4
@@ -233,6 +233,32 @@ Art. 20
 Presupposti
 1
 I presupposti per l'ammissione quale aspirante in una scuola di polizia e la procedura di reclutamento vengono stabiliti dal Governo.
+Art. 20a *
+Formazione di polizia
+1
+La formazione di agente di polizia dura due anni.
+Art. 20b *
+Primo anno di formazione di polizia
+1
+Il primo anno di formazione di polizia viene svolto presso una scuola conformemente all'articolo 19, integrato da uno stage introduttivo e concluso con l'esame della prontezza d'intervento (EPI).
+2
+Nel corso dello stage introduttivo non è data la facoltà di porre in essere autonomamente atti di polizia. È fatto salvo l'uso di armi da fuoco in caso di legittima difesa e
+di aiuto alla legittima difesa. L'aspirante deve essere accompagnato in qualsiasi momento da un agente di polizia formato.
+3
+Per il primo anno di formazione di polizia viene stipulato un contratto di formazione a tempo determinato della durata di un anno.
+Art. 20c *
+Secondo anno di formazione di polizia
+1
+Il secondo anno di formazione di polizia comprende uno stage nel corpo di polizia.
+Esso si conclude con l'esame federale di professione.
+2
+Durante lo stage un agente di polizia ha la facoltà di porre in essere autonomamente atti di polizia.
+5
+
+613.100
+3
+
+Con l'agente di polizia in stage viene stipulato un contratto di lavoro a tempo indeterminato.
 Art. 21
 Rimborso dei costi di formazione *
 1
@@ -240,13 +266,11 @@ Al momento dell'entrata nella scuola di polizia, gli aspiranti devono impegnarsi
 iscritto a rimborsare una parte dei costi di formazione.
 2
 Il rimborso ammonta in caso di partenza: *
-a)
-durante la scuola di polizia fino alla conclusione del servizio pratico a
-fr. 5000.–
-b)
-successivamente fino alla conclusione della scuola di polizia a fr. 25 000.–
-c)
-nel 1° anno di servizio a fr. 35 000.–
+a) * durante il primo anno di formazione di polizia fino allo stage introduttivo a
+fr. 8000.–
+b) * successivamente fino all'esame della prontezza d'intervento (EPI) a
+fr. 25 000.–
+c) * nel 1° anno di servizio quale agente di polizia in stage a fr. 35 000.–
 d)
 nel 2° anno di servizio a fr. 27 500.–
 e)
@@ -262,14 +286,12 @@ Art. 22 *
 
 …
 
-5
-
-613.100
 Art. 23 *
 Entrata nel corpo
 1
-Candidati non incorporati possono essere ammessi nel corpo, se dispongono di una
-formazione comparabile con una scuola di polizia e dell'attestato professionale federale di agente di polizia o se dispongono di conoscenze speciali in un settore specifico.
+Candidati non incorporati possono essere ammessi nel corpo dopo aver superato
+l'assessment con successo, se dispongono dell'attestato professionale federale di
+agente di polizia o se dispongono di conoscenze speciali in un settore specifico. *
 Art. 24
 Assunzione del grado
 1
@@ -282,13 +304,17 @@ fini della promozione. Un tale computo va fissato nel contratto di lavoro.
 Art. 25
 Promessa solenne
 1
-Prima di essere ammessi al servizio pratico durante la formazione, gli aspiranti
-vengono esortati dal comandante di polizia all'adempimento coscienzioso dei loro
-doveri d'ufficio, all'assoluta veridicità in tutte le indicazioni di servizio e alla segre tezza negli affari di servizio.
+Prima di essere ammessi allo stage introduttivo durante il primo anno di formazione di polizia gli aspiranti vengono esortati dal comandante di polizia all'adempimento coscienzioso dei loro doveri d'ufficio, all'assoluta veridicità in tutte le indicazioni
+di servizio e alla segretezza negli affari di servizio. *
+
+6
+
+613.100
 2
+
 I nuovi collaboratori ammessi nel corpo devono prestare la seguente promessa solenne al comandante di polizia: «Io prometto rispetto della Costituzione e delle leggi, ubbidienza al Governo del Cantone e ai miei superiori, adempimento incorruttibile, secondo scienza e coscienza, di tutti i miei doveri di servizio indipendentemente
-da chi siano gli interessati, assoluta veridicità nelle mie indicazioni, rispetto e salvaguardia dei diritti del cittadino, segretezza negli affari di servizio e su quanto appre so durante il servizio, nonché l'impiego di tutte le mie forze nello svolgimento dei
-miei compiti.»
+da chi siano gli interessati, assoluta veridicità nelle mie indicazioni, rispetto e salvaguardia dei diritti del cittadino, segretezza negli affari di servizio e su quanto appreso durante il servizio, nonché l'impiego di tutte le mie forze nello svolgimento dei
+miei compiti.» *
 Art. 26
 Comunicazione
 1
@@ -304,31 +330,40 @@ Il Dipartimento fissa il concetto direttivo della Polizia cantonale.
 Il comandante di polizia impartisce le necessarie istruzioni di servizio, segnatamente in merito alla direzione, all'organizzazione, al reclutamento, alla formazione e al
 perfezionamento, alla comunicazione, al comando durante gli interventi, nonché al
 vestiario e all'equipaggiamento.
-
-6
-
-613.100
 Art. 28
 Assistenti alla sicurezza
 1
 Il comandante di polizia impartisce le necessarie istruzioni di servizio sul reclutamento, la formazione e l'assunzione degli assistenti alla sicurezza.
 Art. 29
-Sanzioni e competenza
+Provvedimenti disciplinari *
 1
-Dopo aver chiarito i fatti e udito l'interessato, il comandante di polizia può infliggere sanzioni disciplinari in forma di biasimo orale o scritto, oppure disporre un trasfe rimento per punizione.
+Dopo aver chiarito i fatti e aver sentito l'interessato, il comandante di polizia può
+infliggere sanzioni disciplinari in forma di biasimo orale o scritto, oppure disporre
+un trasferimento disciplinare. *
+2
+In caso di trasferimento disciplinare non sussiste alcun diritto al rimborso delle
+spese. *
 Art. 30
 Sostegno di polizia
 1
-Il comandante di polizia decide sul sostegno di polizia di al massimo 250 giorniuomo ai sensi dell'articolo 4 capoversi 2 e 3 della legge sulla polizia1).
+Il comandante di polizia decide sul sostegno di polizia di al massimo 250 giorniuomo ai sensi dell'articolo 4 capoversi 2 e 3 della legge sulla polizia2).
+
+2)
+
+CSC 613.000
+
+7
+
+613.100
 Art. 31
 Sostegno da parte di forze di polizia esterne
 1
-Se agenti di polizia prestano sostegno conformemente all'articolo 4 della legge sulla polizia2), devono sottostare al comando di polizia solo nell'ambito di questo sostegno sul territorio cantonale. In questo caso dispongono delle stesse competenze e degli stessi doveri dei collaboratori della Polizia cantonale. Dal profilo del diritto del
+Se agenti di polizia prestano sostegno conformemente all'articolo 4 della legge sulla polizia3), devono sottostare al comando di polizia solo nell'ambito di questo sostegno sul territorio cantonale. In questo caso dispongono delle stesse competenze e degli stessi doveri dei collaboratori della Polizia cantonale. Dal profilo del diritto del
 personale e da quello assicurativo rimangono sottoposti al loro corpo originario.
 Art. 32
 Collaborazione di polizia con i comuni
 1
-Il comandante di polizia decide sul sostegno reciproco ai sensi dell'articolo 5 capoversi 1 e 2 della legge sulla polizia3).
+Il comandante di polizia decide sul sostegno reciproco ai sensi dell'articolo 5 capoversi 1 e 2 della legge sulla polizia4).
 2
 Un rimborso delle spese secondo l'articolo 5 capoverso 1 della legge sulla polizia è
 escluso se esiste un trasferimento permanente di compiti di polizia convenuto contrattualmente.
@@ -336,27 +371,14 @@ Art. 32a *
 Servizio delle attività informative
 1
 Al comandante di polizia compete la funzione di autorità di vigilanza ai sensi
-dell'articolo 82 della legge federale sulle attività informative 4).
+dell'articolo 82 della legge federale sulle attività informative5).
 
-1)
-2)
-3)
-4)
-
-CSC 613.000
-CSC 613.000
-CSC 613.000
-RS 121
-
-7
-
-613.100
 5a. Misure *
 Art. 33
 Misure di polizia *
 1
 Un ufficiale di polizia decide in merito alle seguenti misure previste dalla legge
-sulla polizia2): *
+sulla polizia6): *
 a) * fermo conformemente all'articolo 9 capoverso 4;
 b) * custodia di polizia conformemente all'articolo 15;
 c) * intervento in caso di violenza domestica conformemente all'articolo 16;
@@ -368,13 +390,27 @@ g) * …
 …*
 3
 …*
+
+3)
+4)
+5)
+6)
+
+8
+
+CSC 613.000
+CSC 613.000
+RS 121
+CSC 613.000
+
+613.100
 Art. 33a *
 
 Misure del Concordato sulle misure contro la violenza in occasione
 di manifestazioni sportive *
 1
 Il comandante di polizia è l'autorità competente conformemente all'articolo 3a e all'articolo 3b capoverso 2 del Concordato sulle misure contro la violenza in
-occasione di manifestazioni sportive 3). *
+occasione di manifestazioni sportive7). *
 a) * …
 b) * …
 c) * …
@@ -397,20 +433,9 @@ Art. 33b *
 Provvedimenti previsti dal Codice di procedura penale *
 1
 La Polizia cantonale stabilisce quali agenti di polizia possono interrogare dei testimoni su incarico della Procura pubblica.
-
-2)
-3)
-
-8
-
-CSC 613.000
-CSC 613.180
-
-613.100
 2
-
 Un ufficiale di polizia decide in merito ai seguenti provvedimenti coercitivi previsti
-dal Codice di procedura penale1): *
+dal Codice di procedura penale8): *
 a)
 proroga dell'arresto provvisorio in caso di contravvenzioni conformemente
 all'articolo 219 capoverso 5;
@@ -426,46 +451,44 @@ Art. 34a *
 
 Sorveglianza con acquisizione di immagini e audio senza identificazione di persone
 1
-La Polizia cantonale può sorvegliare luoghi accessibili al pubblico con l'acquisizio ne di immagini e audio, se ciò non comporta il rilevamento di dati personali.
+La Polizia cantonale può sorvegliare luoghi accessibili al pubblico con l'acquisizione di immagini e audio, se ciò non comporta il rilevamento di dati personali.
+
+7)
+8)
+
+CSC 613.180
+RS 312.0
+
+9
+
+613.100
 Art. 34b *
 Sorveglianza nascosta di luoghi accessibili al pubblico
 1
-Misure ai sensi dell'articolo 22a della legge sulla polizia2) vengono disposte al fine
+Misure ai sensi dell'articolo 22a della legge sulla polizia9) vengono disposte al fine
 di identificare reati o gli autori di reati.
 Art. 34c *
 Acquisizione di informazioni e sorveglianza riferite a un intervento
 1
-Misure ai sensi dell'articolo 22c della legge sulla polizia 3) vengono disposte dal
-capo intervento.
+Misure ai sensi dell'articolo 22c della legge sulla polizia10) vengono disposte dal capo intervento.
 Art. 34d *
 
 Apparecchi di registrazione portati sul corpo (bodycam)
 1. Impiego
 1
 Bodycam possono essere impiegate in luoghi accessibili al pubblico se è probabile
-l'uso di coercizione di polizia perché sono già stati commessi reati o è lecito atten dersi che vengano commessi.
+l'uso di coercizione di polizia perché sono già stati commessi reati o è lecito attendersi che vengano commessi.
 2
-L'inizio e la fine della registrazione rilevano il primo contatto con la persona inte ressata nonché le misure a cui è stata sottoposta.
+L'inizio e la fine della registrazione rilevano il primo contatto con la persona interessata nonché le misure a cui è stata sottoposta.
 3
 Se le circostanze lo permettono, la registrazione deve essere annunciata alla persona interessata. La registrazione può essere richiesta anche dalla persona interessata.
 Art. 34e *
 2. Segnalazione e cancellazione
 1
-Gli agenti di polizia dotati di bodycam nonché le registrazioni in corso devono es sere riconoscibili per le persone interessate.
+Gli agenti di polizia dotati di bodycam nonché le registrazioni in corso devono essere riconoscibili per le persone interessate.
 2
 La cancellazione della registrazione avviene automaticamente dopo 30 giorni.
 
-1)
-2)
-3)
-
-RS 312.0
-CSC 613.000
-CSC 613.000
-
-9
-
-613.100
 6. Compiti dei comuni
 Art. 35
 Formazione adeguata
@@ -475,10 +498,24 @@ seguire un corso sulle multe disciplinari presso la Polizia cantonale, nonché u
 sulla segnalazione manuale del traffico presso un corpo di polizia comunale più
 grande.
 2
-Se il servizio si svolge armato o al fine di attuare una misura secondo l'articolo 3 capoverso 1ter della legge sulla polizia1), ciò richiede la formazione di agente di
+Se il servizio si svolge armato o al fine di attuare una misura secondo l'articolo 3 capoverso 1ter della legge sulla polizia11), ciò richiede la formazione di agente di
 polizia con attestato professionale federale. *
 3
-Fanno stato le stesse disposizioni transitorie valide per l'introduzione dell'esame federale di professione.2)
+Fanno stato le stesse disposizioni transitorie valide per l'introduzione dell'esame federale di professione.12)
+9)
+
+CSC 613.000
+CSC 613.000
+11)
+CSC 613.000
+12)
+Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato
+dal DFE
+10)
+
+10
+
+613.100
 Art. 36
 Definizione della polizia comunale
 1
@@ -488,7 +525,7 @@ veicoli e l'uniforme. Il comandante di polizia decide in merito ad eccezioni.
 Art. 36a *
 Procedura della multa disciplinare
 1
-Le multe disciplinari conformemente all'articolo 36k della legge sulla polizia3) ammontano:
+Le multe disciplinari conformemente all'articolo 36k della legge sulla polizia13) ammontano:
 a)
 per esposizione a pericolo con fuochi d'artificio (art. 36c LPol): a fr. 150.–
 b)
@@ -498,7 +535,7 @@ per insudiciamento di proprietà altrui (art. 36h cpv. 1 LPol): a fr. 100.–
 d)
 per accattonaggio (art. 36j LPol): a fr. 50.–
 2
-I comuni si assumono le spese per lo svolgimento di queste procedure di multa disciplinare.
+I comuni si assumono le spese per lo svolgimento di queste procedure di multa di sciplinare.
 3
 Le multe incassate sono destinate alla cassa comunale.
 
@@ -509,23 +546,8 @@ Campo d'applicazione
 Le disposizioni di questa sezione valgono per l'elaborazione da parte della Polizia
 cantonale di dati personali, riferiti a un caso o a un tema, nel caso in cui essa non sia
 attiva in veste di polizia giudiziaria.
-
-1)
-2)
-
-3)
-
-10
-
-CSC 613.000
-Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato
-dal DFE
-CSC 613.000
-
-613.100
 2
-
-L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla giustizia penale1). Ciò riguarda tutti i dati che vengono rilevati per chiarire un reato.
+L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla giustizia penale14). Ciò riguarda tutti i dati che vengono rilevati per chiarire un reato.
 3
 Per i dati che vengono elaborati in sistemi della Confederazione, fanno stato le disposizioni del diritto federale.
 Art. 38 *
@@ -536,11 +558,23 @@ Art. 39
 Dati riguardo a persone pronte all’uso della violenza
 1
 I dati riguardo a persone pronte all'uso della violenza secondo l'articolo 28 della
-legge sulla polizia2) vengono elaborati se vi sono indizi riguardo alla commissione,
+legge sulla polizia15) vengono elaborati se vi sono indizi riguardo alla commissione,
 alla minaccia o alla ripetizione di un reato indirizzato in particolare contro l'integrità
 fisica, la vita e la libertà. *
 2
 …*
+
+13)
+
+CSC 613.000
+CSC 350.000
+15)
+CSC 613.000
+14)
+
+11
+
+613.100
 Art. 40
 Accesso ai dati
 1
@@ -557,7 +591,7 @@ Diritto di presa in visione
 1
 Chiunque può prendere visione presso la Polizia cantonale dei dati che concernono
 la propria persona. Le restrizioni si conformano alla legge cantonale sulla protezione
-dei dati3).
+dei dati16).
 2
 Se sono salvati dati errati, la persona interessata può esigerne la correzione.
 3
@@ -565,26 +599,13 @@ La persona interessata può chiedere la cancellazione dei dati che la riguardano
 può fornire i motivi per i quali la cancellazione debba avvenire prima della scadenza
 del termine di conservazione ordinario.
 4
-Alla persona interessata può venire negata la presa in visione dei dati che la riguar dano, se al diritto di presa in visione si oppongono interessi pubblici, segnatamente
+Alla persona interessata può venire negata la presa in visione dei dati che la riguardano, se al diritto di presa in visione si oppongono interessi pubblici, segnatamente
 di sicurezza, o interessi di terzi. Per gli stessi motivi può anche venire negata la cancellazione anticipata dei dati.
 Art. 43
 Organizzazione e vigilanza
 1
 Per la sicurezza dei dati valgono le prescrizioni dell'Ufficio d'informatica.
-
-1)
-2)
-3)
-
-CSC 350.000
-CSC 613.000
-CSC 171.100
-
-11
-
-613.100
 2
-
 La Polizia cantonale è responsabile per la conservazione e la cura dei dati. Essa
 adotta le misure necessarie per proteggere i dati dall'accesso non autorizzato e dalla
 perdita.
@@ -595,15 +616,17 @@ La Polizia cantonale designa un incaricato della protezione dei dati.
 Art. 44
 Entrata in vigore, abrogazione del diritto previgente
 1
-La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono abrogati il regolamento di servizio e d'organizzazione della Polizia cantonale del 24 agosto 19871) e il regolamento sul reclutamento e sulle promozioni della Polizia cantonale dei Grigioni del 27 ottobre 19982).
+La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono abrogati il regolamento di servizio e d'organizzazione della Polizia cantonale del 24 agosto 198717) e il regolamento sul reclutamento e sulle promozioni della Polizia cantonale dei Grigioni del 27 ottobre 199818).
 
-1)
-2)
+16)
+
+CSC 171.100
+AGS 1987, 1827 e modifiche secondo indice AGS
+18)
+AGS 1998, 4270 e AGS 2000, 4582
+17)
 
 12
-
-AGS 1987, 1827 e modifiche secondo indice AGS
-AGS 1998, 4270 e AGS 2000, 4582
 
 613.100
 
@@ -911,6 +934,22 @@ Decisione
 18.12.2018
 18.12.2018
 12.03.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 
 14
 
@@ -927,6 +966,22 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 15.05.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 
 Elemento
 Art. 34b
@@ -941,6 +996,22 @@ Art. 39 cpv. 2
 Art. 40 cpv. 2
 Art. 41
 Art. 3 cpv. 2
+Art. 8 cpv. 2, a)
+Art. 8 cpv. 4
+Art. 8a cpv. 3
+Art. 17 cpv. 2
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 21 cpv. 2, a)
+Art. 21 cpv. 2, b)
+Art. 21 cpv. 2, c)
+Art. 23 cpv. 1
+Art. 25 cpv. 1
+Art. 25 cpv. 2
+Art. 29
+Art. 29 cpv. 1
+Art. 29 cpv. 2
 
 Cambiamento
 introduzione
@@ -955,6 +1026,22 @@ abrogazione
 introduzione
 abrogazione
 abrogazione
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
 
 Rimando AGS
 2018-024
@@ -969,6 +1056,22 @@ Rimando AGS
 2018-024
 2018-024
 2019-003
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
 
 613.100
 
@@ -988,19 +1091,35 @@ Art. 7a
 Art. 8
 Art. 8 cpv. 1
 Art. 8 cpv. 2
+Art. 8 cpv. 2, a)
 Art. 8 cpv. 2, b)
 Art. 8 cpv. 2, d)
 Art. 8 cpv. 3
+Art. 8 cpv. 4
 Art. 8a
+Art. 8a cpv. 3
 Art. 9
 Art. 10
 Art. 17 cpv. 2
+Art. 17 cpv. 2
+Art. 20a
+Art. 20b
+Art. 20c
 Art. 21
 Art. 21 cpv. 2
+Art. 21 cpv. 2, a)
+Art. 21 cpv. 2, b)
+Art. 21 cpv. 2, c)
 Art. 21 cpv. 4
 Art. 22
 Art. 23
+Art. 23 cpv. 1
 Art. 24 cpv. 1
+Art. 25 cpv. 1
+Art. 25 cpv. 2
+Art. 29
+Art. 29 cpv. 1
+Art. 29 cpv. 2
 Art. 32a
 Titolo 5a.
 Art. 33
@@ -1019,22 +1138,6 @@ Art. 33 cpv. 1, g)
 Art. 33 cpv. 1, g)
 Art. 33 cpv. 2
 Art. 33 cpv. 2
-Art. 33 cpv. 3
-Art. 33 cpv. 3
-Art. 33a
-Art. 33a
-Art. 33a cpv. 1
-Art. 33a cpv. 1
-Art. 33a cpv. 1, a)
-Art. 33a cpv. 1, b)
-Art. 33a cpv. 1, c)
-Art. 33a cpv. 2
-Art. 33a cpv. 3
-Art. 33a cpv. 4
-Art. 33b
-Art. 33b
-Art. 33b cpv. 2
-Art. 34
 
 Decisione
 21.06.2005
@@ -1051,19 +1154,35 @@ Decisione
 05.07.2011
 05.07.2011
 05.07.2011
+24.09.2019
 14.01.2014
 05.07.2011
 05.07.2011
+24.09.2019
+05.07.2011
+24.09.2019
 05.07.2011
 05.07.2011
 05.07.2011
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+05.07.2011
+05.07.2011
+24.09.2019
+24.09.2019
+24.09.2019
 05.07.2011
 05.07.2011
 05.07.2011
+24.09.2019
 05.07.2011
-05.07.2011
-05.07.2011
-05.07.2011
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 18.12.2018
 18.12.2018
 19.06.2007
@@ -1081,22 +1200,6 @@ Decisione
 21.12.2010
 18.12.2018
 26.05.2015
-18.12.2018
-26.05.2015
-18.12.2018
-19.06.2007
-18.12.2018
-21.12.2010
-26.05.2015
-26.05.2015
-26.05.2015
-26.05.2015
-26.05.2015
-26.05.2015
-18.12.2018
-21.12.2010
-18.12.2018
-18.12.2018
 18.12.2018
 
 Entrata in vigore
@@ -1114,19 +1217,35 @@ Entrata in vigore
 01.07.2011
 01.07.2011
 01.07.2011
+01.10.2019
 01.01.2014
 01.07.2011
 01.07.2011
+01.10.2019
+01.07.2011
+01.10.2019
 01.07.2011
 01.07.2011
 01.07.2011
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.07.2011
+01.07.2011
+01.10.2019
+01.10.2019
+01.10.2019
 01.07.2011
 01.07.2011
 01.07.2011
+01.10.2019
 01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 01.01.2019
 01.01.2019
 01.07.2007
@@ -1144,22 +1263,6 @@ Entrata in vigore
 01.01.2011
 01.01.2019
 21.05.2015
-01.01.2019
-21.05.2015
-01.01.2019
-01.07.2007
-01.01.2019
-01.01.2011
-21.05.2015
-21.05.2015
-21.05.2015
-21.05.2015
-21.05.2015
-21.05.2015
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2019
 01.01.2019
 
 Cambiamento
@@ -1178,18 +1281,34 @@ modifica titolo
 abrogazione
 modifica
 modifica
+modifica
 abrogazione
 abrogazione
+modifica
 introduzione
+modifica
 revisione totale
 revisione totale
 modifica
+modifica
+introduzione
+introduzione
+introduzione
 modifica titolo
+modifica
+modifica
+modifica
 modifica
 modifica
 abrogazione
 revisione totale
 modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
 introduzione
 introduzione
 modifica titolo
@@ -1206,22 +1325,6 @@ modifica
 modifica
 introduzione
 abrogazione
-introduzione
-abrogazione
-introduzione
-abrogazione
-introduzione
-modifica titolo
-modifica
-modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-introduzione
-introduzione
-modifica titolo
 introduzione
 abrogazione
 
@@ -1229,6 +1332,22 @@ Rimando AGS
 2006, 4299
 2019-003
 2018-024
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
 2018-024
 2018-024
 2018-024
@@ -1243,27 +1362,28 @@ Rimando AGS
 2010, 4815
 2018-024
 2015-018
-2018-024
-2015-018
-2018-024
-2018-024
-2010, 4815
-2015-018
-2015-018
-2015-018
-2015-018
-2015-018
-2015-018
-2018-024
-2010, 4815
-2018-024
-2018-024
 2018-024
 
 15
 
 613.100
 Elemento
+Art. 33 cpv. 3
+Art. 33 cpv. 3
+Art. 33a
+Art. 33a
+Art. 33a cpv. 1
+Art. 33a cpv. 1
+Art. 33a cpv. 1, a)
+Art. 33a cpv. 1, b)
+Art. 33a cpv. 1, c)
+Art. 33a cpv. 2
+Art. 33a cpv. 3
+Art. 33a cpv. 4
+Art. 33b
+Art. 33b
+Art. 33b cpv. 2
+Art. 34
 Art. 34a
 Art. 34b
 Art. 34c
@@ -1280,6 +1400,22 @@ Art. 41
 16
 
 Decisione
+26.05.2015
+18.12.2018
+19.06.2007
+18.12.2018
+21.12.2010
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+18.12.2018
+21.12.2010
+18.12.2018
+18.12.2018
+18.12.2018
 18.12.2018
 18.12.2018
 18.12.2018
@@ -1294,6 +1430,22 @@ Decisione
 18.12.2018
 
 Entrata in vigore
+21.05.2015
+01.01.2019
+01.07.2007
+01.01.2019
+01.01.2011
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1309,6 +1461,22 @@ Entrata in vigore
 
 Cambiamento
 introduzione
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+introduzione
+introduzione
+modifica titolo
+introduzione
+abrogazione
+introduzione
 introduzione
 introduzione
 introduzione
@@ -1322,6 +1490,21 @@ introduzione
 abrogazione
 
 Rimando AGS
+2015-018
+2018-024
+2018-024
+2010, 4815
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2018-024
+2010, 4815
+2018-024
+2018-024
+2018-024
 2018-024
 2018-024
 2018-024
