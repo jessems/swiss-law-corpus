@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2019-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190901-fr-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20191001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er septembre 2019)
+du 26 octobre 2011 (Etat le 1er octobre 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -4860,6 +4860,21 @@ brut, conformément aux dispositions de la LAP (RS 531)
 Fourchette
 Les prix-seuils et les valeurs indicatives d’importation fixés dans la présente annexe
 peuvent fluctuer de plus ou moins 3 francs par 100 kg.
+Numéro tarifaire
+
+Prix-seuil
+
+Valeur indicative d’importation
+
+Informations complémentaires
+
+0505.9011
+
+Groupe 9
+
+67.00
+
+[14-6]
 
 42
 
@@ -4875,7 +4890,6 @@ Valeur indicative d’importation
 
 Informations complémentaires
 
-0505.9011
 0508.0091
 0511.9110
 0511.9911
@@ -4932,8 +4946,8 @@ Informations complémentaires
 0802.3110
 0802.3120
 0802.3210
+0802.3220
 
-Groupe 9
 Groupe 9
 Groupe 9
 Groupe 9
@@ -4990,8 +5004,8 @@ Groupe 1
 Groupe 1
 Groupe 1
 Groupe 1
+Groupe 1
 
-67.00
 47.00
 58.00
 68.00
@@ -5001,7 +5015,6 @@ Groupe 1
 37.00
 39.00
 
-[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -5044,6 +5057,7 @@ non soumis au régime du PGI
 [14-6]
 [14-6]
 non soumis au régime du PGI
+[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -5103,7 +5117,10 @@ Numéro tarifaire
 
 Prix-seuil
 
-0802.3220
+Valeur indicative d’importation
+
+Informations complémentaires
+
 0813.4081
 0813.4092
 0813.5012
@@ -5160,8 +5177,8 @@ Prix-seuil
 1008.4031
 1008.4039
 1008.4040
+1008.5031
 
-Groupe 1
 Groupe 1
 Groupe 1
 Groupe 1
@@ -5218,10 +5235,7 @@ Groupe 3
 Groupe 3
 Groupe 3
 Groupe 3
-
-44
-
-Valeur indicative d’importation
+Groupe 3
 
 35.00
 35.00
@@ -5231,31 +5245,7 @@ Valeur indicative d’importation
 35.00
 7.00
 91.00
-38.00
-91.00
-38.00
-184.00
-37.00
-78.00
 
-36.00
-86.00
-32.00
-712.00
-37.00
-38.00
-38.00
-38.00
-38.00
-36.00
-38.00
-34.00
-34.00
-38.00
-
-Informations complémentaires
-
-[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -5312,6 +5302,31 @@ non soumis au régime du PGI
 [14-5] [14-6]
 [14-6]
 non soumis au régime du PGI
+[14-5] [14-6]
+
+44
+
+38.00
+91.00
+38.00
+184.00
+37.00
+78.00
+
+36.00
+86.00
+32.00
+712.00
+37.00
+38.00
+38.00
+38.00
+38.00
+36.00
+38.00
+34.00
+34.00
+38.00
 
 916.01
 
@@ -5321,7 +5336,10 @@ Numéro tarifaire
 
 Prix-seuil
 
-1008.5031
+Valeur indicative d’importation
+
+Informations complémentaires
+
 1008.5039
 1008.5040
 1008.6010
@@ -5378,8 +5396,8 @@ Prix-seuil
 1108.1912
 1108.1992
 1108.2020
+1201.9010
 
-Groupe 3
 Groupe 3
 Groupe 3
 Groupe 2
@@ -5436,64 +5454,10 @@ Groupe 11
 Groupe 11
 Groupe 11
 Groupe 11
-
-Valeur indicative d’importation
+50.00
 
 38.00
-82.00
-36.00
-38.00
-45.00
-49.00
-43.00
-49.00
-43.00
-41.00
-48.00
-49.00
-48.00
-46.00
-44.00
-46.00
-50.00
-44.00
-46.00
-45.00
-43.00
-45.00
-51.00
-46.00
-45.00
-46.00
-50.00
-43.00
-46.00
-39.00
-44.00
-44.00
-48.00
-62.00
-48.00
-40.00
-42.00
-42.00
-35.00
-51.00
-44.00
-44.00
-44.00
-44.00
-41.00
-40.00
-36.00
-41.00
-41.00
-41.00
-36.00
 
-Informations complémentaires
-
-[14-5] [14-6]
 [14-6]
 non soumis au régime du PGI
 [14-3]
@@ -5550,6 +5514,59 @@ non soumis au régime du PGI
 [14-6]
 [14-6]
 [14-6]
+[14-1.4] [14-6]
+
+82.00
+36.00
+38.00
+45.00
+49.00
+43.00
+49.00
+43.00
+41.00
+48.00
+49.00
+48.00
+46.00
+44.00
+46.00
+50.00
+44.00
+46.00
+45.00
+43.00
+45.00
+51.00
+46.00
+45.00
+46.00
+50.00
+43.00
+46.00
+39.00
+44.00
+44.00
+48.00
+62.00
+48.00
+40.00
+42.00
+42.00
+35.00
+51.00
+44.00
+44.00
+44.00
+44.00
+41.00
+40.00
+36.00
+41.00
+41.00
+41.00
+36.00
+50.00
 
 45
 
@@ -5561,11 +5578,6 @@ Numéro tarifaire
 
 Prix-seuil
 
-Valeur indicative d’importation
-
-Informations complémentaires
-
-1201.9010
 1201.9021
 1201.9023
 1201.9024
@@ -5622,68 +5634,90 @@ Informations complémentaires
 1205.9057
 1206.0010
 1206.0021
+1206.0023
+
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+Groupe 4
+
+46
+
+Valeur indicative d’importation
 
 50.00
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
-Groupe 4
 
-50.00
+51.00
 
-[14-1.4] [14-6]
+48.00
+
+49.00
+
+56.00
+
+56.00
+
+56.00
+
+56.00
+
+41.00
+
+Informations complémentaires
+
 [14-6]
 [14-6]
 [14-6]
@@ -5740,26 +5774,7 @@ non soumis au régime du PGI
 [14-6]
 [14-6]
 [14-6]
-
-46
-
-50.00
-
-51.00
-
-48.00
-
-49.00
-
-56.00
-
-56.00
-
-56.00
-
-56.00
-
-41.00
+[14-6]
 
 916.01
 
@@ -5769,7 +5784,6 @@ Numéro tarifaire
 
 Prix-seuil
 
-1206.0023
 1206.0024
 1206.0026
 1206.0027
@@ -5826,6 +5840,7 @@ Prix-seuil
 1207.9114
 1207.9115
 1207.9116
+1207.9117
 
 Groupe 4
 Groupe 4
@@ -5975,7 +5990,10 @@ Numéro tarifaire
 
 Prix-seuil
 
-1207.9117
+Valeur indicative d’importation
+
+Informations complémentaires
+
 1207.9921
 1207.9922
 1207.9923
@@ -6032,8 +6050,8 @@ Prix-seuil
 1507.9011
 1507.9091
 1508.1010
+1508.9011
 
-Groupe 4
 Groupe 4
 Groupe 4
 Groupe 4
@@ -6090,61 +6108,10 @@ Groupe 6
 Groupe 6
 Groupe 6
 Groupe 6
-
-48
-
-Valeur indicative d’importation
+Groupe 6
 
 46.00
 
-51.00
-
-50.00
-50.00
-26.00
-62.00
-45.00
-46.00
-24.00
-35.00
-26.00
-40.00
-34.00
-40.00
-10.00
-14.00
-32.00
-25.00
-33.00
-35.00
-60.00
-60.00
-60.00
-60.00
-60.00
-60.00
-57.00
-57.00
-57.00
-57.00
-57.00
-60.00
-63.00
-63.00
-63.00
-57.00
-57.00
-57.00
-57.00
-57.00
-62.00
-59.00
-59.00
-62.00
-
-Informations complémentaires
-
-[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -6201,6 +6168,55 @@ non soumis au régime du PGI
 [14-6]
 [14-6]
 [14-6]
+[14-6]
+
+48
+
+51.00
+
+50.00
+50.00
+26.00
+62.00
+45.00
+46.00
+24.00
+35.00
+26.00
+40.00
+34.00
+40.00
+10.00
+14.00
+32.00
+25.00
+33.00
+35.00
+60.00
+60.00
+60.00
+60.00
+60.00
+60.00
+57.00
+57.00
+57.00
+57.00
+57.00
+60.00
+63.00
+63.00
+63.00
+57.00
+57.00
+57.00
+57.00
+57.00
+62.00
+59.00
+59.00
+62.00
+59.00
 
 916.01
 
@@ -6214,7 +6230,6 @@ Valeur indicative d’importation
 
 Informations complémentaires
 
-1508.9011
 1508.9091
 1509.1010
 1509.9010
@@ -6271,8 +6286,8 @@ Informations complémentaires
 2301.1019
 2301.2010
 2302.1010
+2302.3020
 
-Groupe 6
 Groupe 6
 Groupe 6
 Groupe 6
@@ -6329,8 +6344,8 @@ Groupe 9
 Groupe 9
 Groupe 9
 Groupe 11
+Groupe 11
 
-59.00
 59.00
 62.00
 62.00
@@ -6387,8 +6402,8 @@ Groupe 11
 48.00
 61.00
 45.00
+34.00
 
-[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -6445,6 +6460,7 @@ Groupe 11
 [14-6]
 [14-6]
 [14-6]
+[14-6]
 
 49
 
@@ -6460,7 +6476,6 @@ Valeur indicative d’importation
 
 Informations complémentaires
 
-2302.3020
 2302.4030
 2302.4091
 2302.5010
@@ -6500,7 +6515,6 @@ Informations complémentaires
 Groupe 11
 Groupe 11
 Groupe 11
-Groupe 11
 59.00
 Groupe 9
 Groupe 9
@@ -6534,7 +6548,6 @@ Groupe 6
 Groupe 6
 Groupe 6
 
-34.00
 35.00
 35.00
 30.00
@@ -6560,7 +6573,6 @@ Groupe 6
 33.00
 28.00
 
-[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -6622,6 +6634,7 @@ Numéro tarifaire
 0713.2013
 0713.2092
 0713.3113
+0713.3192
 
 50
 
@@ -6633,6 +6646,7 @@ Droit de douane par 100 kg brut
 0.35
 4.85
 0.35
+4.85
 
 916.01
 
@@ -6640,7 +6654,6 @@ O sur les importations agricoles
 
 Numéro tarifaire
 
-0713.3192
 0713.3213
 0713.3292
 0713.3313
@@ -6696,11 +6709,11 @@ Numéro tarifaire
 1107.1091
 1107.2011
 1107.2091
+1108.1110
 
 Droit de douane par 100 kg brut
 [1] (CHF)
 
-4.85
 1.25
 4.85
 1.25
@@ -6756,6 +6769,7 @@ Droit de douane par 100 kg brut
 0.00
 0.00
 0.00
+10.35
 
 51
 
@@ -6768,7 +6782,6 @@ Numéro tarifaire
 Droit de douane par 100 kg brut
 [1] (CHF)
 
-1108.1110
 1108.1210
 1108.1310
 1108.1410
@@ -6776,7 +6789,6 @@ Droit de douane par 100 kg brut
 1108.1991
 1108.2010
 
-10.35
 10.35
 6.35
 10.35
@@ -6820,6 +6832,7 @@ Numéro tarifaire
 1004.9029
 1005.9021
 1005.9029
+1007.9021
 
 52
 
@@ -6840,6 +6853,7 @@ Annexe 2
 20.00
 Annexe 2
 20.00
+18.00
 
 Nombre de kg brut non soumis au régime No du
 du PGI
@@ -6858,6 +6872,7 @@ non soumis au régime du PGI
 non soumis au régime du PGI
 0
 non soumis au régime du PGI
+[15-2]
 
 Informations
 complémentaires
@@ -6883,6 +6898,10 @@ complémentaires
 
 [15-1]
 
+27
+
+[15-1]
+
 916.01
 
 O sur les importations agricoles
@@ -6902,7 +6921,6 @@ tarifaire
 Informations
 complémentaires
 
-1007.9021
 1008.1021
 1008.2921
 1008.4021
@@ -6957,8 +6975,8 @@ complémentaires
 1205.1031
 1205.1039
 1205.1061
+1205.1069
 
-18.00
 18.00
 18.00
 18.00
@@ -7013,8 +7031,8 @@ Annexe 2
 0.10
 0.10
 0.10
+0.10
 
-[15-2]
 [15-2]
 [15-2]
 [15-2]
@@ -7069,15 +7087,14 @@ non soumis au régime du PGI
 non soumis au régime du PGI
 20
 non soumis au régime du PGI
+20
 
 27
 27
 27
 27
 27
-27
 
-[15-1]
 [15-1]
 [15-1]
 [15-1]
@@ -7127,6 +7144,7 @@ non soumis au régime du PGI
 [15-1]
 
 [15-3]
+[15-3]
 
 53
 
@@ -7136,7 +7154,6 @@ Production agricole
 
 Numéro tarifaire
 
-1205.1069
 1205.9031
 1205.9039
 1205.9061
@@ -7199,47 +7216,44 @@ douane par
 0.10
 0.10
 0.10
-0.10
 
 Nombre de kg brut non soumis au régime No du
 du PGI
 contingent
 tarifaire
 
+non soumis au régime du PGI
+20
+non soumis au régime du PGI
+20
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+
 Informations
 complémentaires
 
-20
-non soumis au régime du PGI
-20
-non soumis au régime du PGI
-20
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-
-[15-3]
 [15-3]
 [15-3]
 
@@ -7263,6 +7277,7 @@ Numéro tarifaire
 1501.2091
 1501.2099
 1501.9091
+1501.9099
 
 54
 
@@ -7278,6 +7293,7 @@ Droit de douane par 100 kg brut
 138.25
 149.10
 138.25
+149.10
 
 Informations complémentaires
 
@@ -7287,7 +7303,6 @@ O sur les importations agricoles
 
 Numéro tarifaire
 
-1501.9099
 1502.1091
 1502.1099
 1502.9091
@@ -7343,13 +7358,13 @@ Numéro tarifaire
 1513.2999
 1514.1190
 1514.1991
+1514.1999
 
 Droit de douane par 100 kg brut
 [1] (CHF)
 
 Informations complémentaires
 
-149.10
 138.25
 149.10
 138.25
@@ -7405,6 +7420,7 @@ Informations complémentaires
 156.10
 127.20
 138.25
+149.10
 
 55
 
@@ -7417,7 +7433,6 @@ Production agricole
 Droit de douane par 100 kg brut
 [1] (CHF)
 
-1514.1999
 1514.9190
 1514.9991
 1514.9999
@@ -7465,7 +7480,6 @@ Droit de douane par 100 kg brut
 1517.9091
 1517.9099
 
-149.10
 127.20
 138.25
 149.10
@@ -7523,15 +7537,14 @@ non soumis au régime du PGI
 17. Marché des semences
 L’importation des produits mentionnés ci-après requiert un PGI. Les dérogations
 sont signalées dans la colonne 3.
-
+Les dispositions spécifiques au marché sont réglées dans l’ordonnance du
+7 décembre 1998 sur le matériel de multiplication (RS 916.151).
 56
 
 916.01
 
 O sur les importations agricoles
 
-Les dispositions spécifiques au marché sont réglées dans l’ordonnance du
-7 décembre 1998 sur le matériel de multiplication (RS 916.151).
 [1]
 
 Seuls les droits de douanes qui dérogent au tarif général sont indiqués.
@@ -7624,6 +7637,10 @@ Numéro tarifaire
 1702.6028
 1702.9019
 1702.9022
+1702.9023
+1702.9024
+1702.9028
+1702.9032
 
 Droit de douane par 100 kg brut
 [1] (CHF)
@@ -7642,6 +7659,10 @@ Droit de douane par 100 kg brut
 0.00
 0.00
 0.00
+2.10
+18.70
+18.70
+0.00
 
 Informations complémentaires
 
@@ -7658,6 +7679,10 @@ non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
 [18-1]
+[18-1]
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
 [18-1]
 
 57
@@ -7671,28 +7696,16 @@ Numéro tarifaire
 Droit de douane par 100 kg brut
 [1] (CHF)
 
-1702.9023
-1702.9024
-1702.9028
-1702.9032
 1702.9033
 1702.9034
 1702.9038
 
-2.10
-18.70
-18.70
-0.00
 0.00
 10.00
 10.00
 
 Informations complémentaires
 
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-[18-1]
 [18-1]
 non soumis au régime du PGI
 non soumis au régime du PGI
@@ -7736,6 +7749,10 @@ Numéro tarifaire
 2204.2221
 2204.2222
 2204.2229
+2204.2231
+2204.2232
+2204.2239
+2204.2241
 
 58
 
@@ -7744,6 +7761,8 @@ par 100 litres
 [1] (CHF)
 
 300.00
+
+108.00
 
 Nombre de kg brut
 non soumis au régime du PGI
@@ -7776,6 +7795,10 @@ complémentaires
 0
 0
 20
+0
+0
+20
+20
 
 22
 22
@@ -7784,6 +7807,8 @@ complémentaires
 
 22
 22
+23-25
+23-25
 23-25
 23-25
 23-25
@@ -7796,10 +7821,6 @@ O sur les importations agricoles
 
 Numéro tarifaire
 
-2204.2231
-2204.2232
-2204.2239
-2204.2241
 2204.2242
 2204.2923
 2204.2924
@@ -7816,8 +7837,6 @@ par 100 litres
 [1] (CHF)
 
 108.00
-
-108.00
 34.00
 
 Nombre de kg brut
@@ -7827,12 +7846,6 @@ No du contingent Informations
 tarifaire
 complémentaires
 
-0
-23-25
-0
-23-25
-20
-20
 20
 0
 23-25
@@ -7950,27 +7963,27 @@ douane par tarifaire
 0.70
 3.70
 0.00
-1.30 *
-1.30 *
+1.40 *
+1.40 *
 1.00
-2.75 *
+2.75
 42.00
 0.00
-11.00 *
+13.00 *
 14.00
 14.00
 0.20
 14.00
 3.00
-0.40 *
+0.40
 57.00
 14.00
-24.00 *
+25.00 *
 16.00
-23.00 *
+24.00 *
 19.00
-21.00 *
-15.00
+22.00 *
+16.00 *
 
 0508.0091
 0708.9010
@@ -8040,7 +8053,7 @@ douane par tarifaire
 14.00
 0.00
 43.00
-1.10 *
+1.30 *
 0.00
 0.00
 14.00
@@ -8048,12 +8061,12 @@ douane par tarifaire
 0.10
 14.00
 14.00
-13.00 *
-23.95 *
+14.00 *
+24.65 *
 14.00
+22.00 *
+15.00 *
 21.00 *
-14.00
-20.00 *
 20.00
 
 0511.9110
@@ -8102,7 +8115,7 @@ douane par tarifaire
 [1]
 
 0.00
-11.00 *
+13.00 *
 9.00
 10.00
 1.00
@@ -8120,25 +8133,25 @@ douane par tarifaire
 14.00
 14.00
 14.00
-6.00 *
-12.00 *
+6.00
+12.00
 14.00
-2.75 *
+3.25 *
 14.00
 14.00
 14.00
 3.00
 0.00
 14.00
-13.00 *
+14.00 *
 14.00
-0.40 *
-17.00 *
+0.40
+19.00 *
 1.70
-18.00 *
+20.00 *
 20.00
 16.00
-21.00 *
+22.00 *
 
 0511.9911
 0712.9070
@@ -8186,7 +8199,7 @@ douane par
 [1]
 
 3.70
-11.00 *
+13.00 *
 9.00
 1.00
 10.00
@@ -8201,11 +8214,11 @@ douane par
 0.00
 0.00
 3.70
-13.00 *
-13.00 *
+14.00 *
+14.00 *
 10.00
 0.35
-1.80 *
+1.80
 0.00
 14.00
 0.00
@@ -8213,19 +8226,19 @@ douane par
 7.00
 0.10
 14.00
-13.00 *
-0.40 *
+14.00 *
+0.40
 1.40
-20.00 *
-25.00
-24.00 *
-25.50 *
-0.00
-20.00 *
 21.00 *
+25.00
+25.00 *
+26.50 *
+0.00
+21.00 *
+21.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 août 2019, en vigueur depuis le
-1er sept. 2019 (RO 2019 2645).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 sept. 2019, en vigueur depuis le
+1er oct. 2019 (RO 2019 2967).
 
 916.01
 
@@ -8295,9 +8308,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-23.95 *
-0.00
-23.95 *
+23.95
+5.00 *
+23.95
 2.70
 12.00
 1.70
@@ -8411,9 +8424,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-21.00 *
-27.65 *
-20.00 *
+22.00 *
+29.05 *
+20.00
 0.00
 0.00
 1.70
@@ -8528,8 +8541,8 @@ douane par tarifaire
 [1]
 
 20.00
-21.00 *
-19.00 *
+22.00 *
+20.00 *
 8.70
 19.70
 1.70
@@ -8643,7 +8656,7 @@ douane par
 (CHF)
 [1]
 
-14.00
+15.00 *
 0.70
 2.70
 10.70
@@ -8745,10 +8758,10 @@ douane par tarifaire
 0.00
 0.00
 0.00
-11.00
+14.00 *
 0.00
 0.00
-2.00
+4.00 *
 11.70
 8.70
 0.00
@@ -8794,12 +8807,12 @@ douane par tarifaire
 8.70
 15.00
 0.00
-0.00
-0.00
-2.00
-0.00
 3.00 *
-161.45 *
+0.00
+4.00 *
+0.00
+5.00 *
+161.50 *
 11.70
 0.00
 
@@ -8839,14 +8852,14 @@ douane par tarifaire
 0.00
 0.00
 0.00
-10.00
+13.00 *
 0.00
 3.00
 0.00
 0.00
 2.70
 0.00
-8.05 *
+8.85 *
 17.70
 
 1513.2991
@@ -8885,14 +8898,14 @@ douane par
 9.00
 0.00
 0.00
-11.00
+14.00 *
 1.00
 0.00
 0.00
 0.00
 0.00
-8.05 *
-8.05 *
+8.85 *
+8.85 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
