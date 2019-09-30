@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.110"
 title: "Beschluss über die Befugnisse von Bezirksärztinnen und Bezirksärzten"
 lang: "fr"
-version: "2014-09-05"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.110/versions/2075/show_as_json"
+version: "2019-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.110/versions/2560/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19599"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>concernant les attributions des médecins de district
 
-du 27.08.2014 (état 05.09.2014)
+du 27.08.2014 (état 01.10.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -39,7 +39,7 @@ arrête:
 
 <sup>2</sup> Un médecin de district peut avoir à sa charge le territoire de plusieurs districts.
 
-<sup>3</sup> Il a l’obligation de suivre une formation continue en matière de médecine légale, conformément à la législation fédérale, telle que prescrite par le ministère public valaisan et son unité de médecine légale.
+<sup>3</sup> … \*
 
 <sup>4</sup> Ses actes sont couverts par la responsabilité subsidiaire de l'Etat.
 
@@ -55,7 +55,7 @@ arrête:
 
 <sup>1</sup> Les médecins de district collaborent avec le Service de la santé publique.
 
-<sup>2</sup> Dans le cadre de leurs activités en tant que médecins de district, ils se conforment aux directives prescrites par le ministère public valaisan et son unité de médecine légale.
+<sup>2</sup> Dans l'exercice des tâches médico-légales, le médecin cantonal peut mettre les médecins de district à disposition du service de médecine légale de l'Institut central des hôpitaux valaisans (ICH). \*
 
 ###### Art. 4
 
@@ -63,11 +63,11 @@ arrête:
 
 ###### Art. 5
 
-<sup>1</sup> Les médecins de districts collaborent avec le médecin cantonal et l’unité des maladies transmissibles de l’Institut central des hôpitaux valaisans (ICHV) en matière de déclarations et de lutte contre les maladies transmissibles.
+<sup>1</sup> Les médecins de districts collaborent avec le médecin cantonal et l’unité cantonale des maladies transmissibles de l’Institut central des hôpitaux valaisans (ICHV) en matière de déclarations et de lutte contre les maladies transmissibles. \*
 
 ###### Art. 6
 
-<sup>1</sup> Les médecins de districts collaborent avec le médecin cantonal et le service de médecine légale de l’Institut central des hôpitaux valaisans (ICHV) en matière de constatations de décès et d’interventions sur les cadavres humains.
+<sup>1</sup> Les médecins de districts collaborent avec le médecin cantonal et, avec l'accord de ce dernier, avec le service de médecine légale de l’Institut central des hôpitaux valaisans (ICH) en matière de constatations de décès et d’interventions sur les cadavres humains. \*
 
 ###### Art. 7
 
@@ -83,7 +83,7 @@ arrête:
 
 ###### Art. 9
 
-<sup>1</sup> Le médecin cantonal peut déléguer aux médecins de district des compétences particulières, notamment en matière de lutte contre les maladies transmissibles en vertu des dispositions de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme du 28 septembre 2012 (Loi sur les épidémies, LEp).
+<sup>1</sup> Le médecin cantonal peut déléguer aux médecins de district des compétences particulières, notamment en matière de lutte contre les maladies transmissibles en vertu des dispositions de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme du 28 septembre 2012 (Loi sur les épidémies, LEp) et en matière médico-légale pour effectuer certaines tâches. \*
 
 ###### Art. 10
 
@@ -110,9 +110,19 @@ RCV BO/Abl. 36/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 27.08.2014 | 05.09.2014 | Acte législatif | première version | BO/Abl. 36/2014 |
+| 28.08.2019 | 01.10.2019 | Art. 1 al. 3 | abrogé | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 3 al. 2 | modifié | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 5 al. 1 | modifié | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 6 al. 1 | modifié | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 9 al. 1 | modifié | RO/AGS 2019-075 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 27.08.2014 | 05.09.2014 | première version | BO/Abl. 36/2014 |
+| Art. 1 al. 3 | 28.08.2019 | 01.10.2019 | abrogé | RO/AGS 2019-075 |
+| Art. 3 al. 2 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 5 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 6 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 9 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
