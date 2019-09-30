@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordonnance du DFI du 23 novembre 2005 réglant l'hygiène dans la production laitière (OHyPL)"
 short: "OHyPL"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20170601-fr-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20191001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant l’hygiène dans la production laitière
 916.351.021.1
 
 (OHyPL)
-du 23 novembre 2005 (Etat le 1er juin 2017)
+du 23 novembre 2005 (Etat le 1er octobre 2019)
 
 Le Département fédéral de l’intérieur (DFI)1,
 vu l’art. 2 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait2,
@@ -92,9 +92,7 @@ transmissible à l’homme doivent être isolés de manière efficace;
 
 c.
 
-il est interdit de détenir des animaux de rente autres que les animaux des
-espèces bovine, équine, ovine et caprine dans les étables et dans les aires
-extérieures où se trouve du bétail laitier.
+il est interdit de détenir des animaux de rente autres que les animaux des espèces bovine, équine, ovine et caprine dans les étables et dans les aires extérieures où se trouve du bétail laitier.
 
 Art. 4
 
@@ -364,11 +362,13 @@ Traite
 
 installations qui sont en contact avec le lait soient propres et dépourvus de toute eau
 résiduelle.
-
 14
+
 15
 
-RS 817.022.108
+[RO 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969.
+RO 2017 973 art. 105. Voir actuellement l’O du DFI du 16 décembre 2016
+(RS 817.022.108).
 Introduit par le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er mars 2008
 (RO 2008 567).
 
@@ -744,11 +744,7 @@ Déchets de légumes à l’exception des légumes visés au ch. 2
 
 –
 
-Poireaux
-
-–
-
-Oignons
+Poireaux, oignon, ail et autres Allioideae
 
 –
 
@@ -760,16 +756,21 @@ sur le Livre des aliments pour animaux21
 Fourrages composés qui ne sont pas destinés aux animaux laitiers.
 
 2. Fourrages à usage quantitativement limité
-–
 
 20
 21
 
+–
+
 Chou-rave, rave blanche, racines d’endives: max. 10 kg de matière fraîche
 par animal et par jour
 
+–
+
+Feuilles de chou, feuilles de chou-rave, chou moellier, colza, navette, spergule, mélanges fourragers à base de vesces: au total max. 1/3 de la ration totale (matière sèche)
+
 Mise à jour selon le ch. I de l’O du DFI du 30 oct. 2015, en vigueur depuis le
-1er déc. 2015 (RO 2015 4253).
+1er déc. 2015 (RO 2015 4253). Erratum du 1er oct. 2019 (RO 2019 3085).
 [RO 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217, 2007 4477 ch.
 V 21, 2008 3663, 2009 2853, 2010 381 2511. RO 2011 5699 art. 22]. Voir actuellement
 l’O du DEFR du 26 oct. 2011 (RS 916.307.1).
@@ -777,14 +778,9 @@ l’O du DEFR du 26 oct. 2011 (RS 916.307.1).
 11
 
 916.351.021.1
+–
 
 Production agricole
-
-–
-
-Feuilles de chou, feuilles de chou-rave, chou moellier, colza, navette, spergule, mélanges fourragers à base de vesces: au total max. 1/3 de la ration totale (matière sèche)
-
-–
 
 Huile de foie de morue et produits à base de cette même huile: max. 50 g par
 animal et par jour
@@ -819,8 +815,7 @@ chrome-nickel ou en matière plastique.
 
 –
 
-Avant l’affouragement, le petit-lait et les autres sous-produits laitiers
-liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31a, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux22.
+Avant l’affouragement, le petit-lait et les autres sous-produits laitiers liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31a, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux22.
 
 –
 
@@ -846,24 +841,17 @@ l’eau et désinfectés au moins une fois par semaine.
 
 L’endroit où sont affouragés le petit-lait ou d’autres sous-produits laitiers liquides doit rester propre.
 
-RS 916.441.22
-
-Hygiène dans la production laitière. O du DFI
-
 –
-
-916.351.021.1
 
 Le petit-lait non conservé et les autres sous-produits laitiers liquides non
 conservés repris la veille au soir ou le matin doivent être affouragés à midi
 au plus tard (dans les exploitations d’estivage le même jour).
 
-13
+RS 916.441.22
+
+Hygiène dans la production laitière. O du DFI
 
 916.351.021.1
-
-Production agricole
-
 Annexe 2
 (art. 5)
 
@@ -907,9 +895,6 @@ Les fourrages ci-dessous sont interdits ou leur utilisation doit être restreint
 la durée de la production fromagère et durant les quatre semaines qui la précèdent:
 
 2.1 Fourrages interdits
-
-14
-
 –
 
 Fourrages secs humidifiés
@@ -930,11 +915,12 @@ Levures fraîches
 
 Ensilage séché ultérieurement
 
-Hygiène dans la production laitière. O du DFI
-
-–
+13
 
 916.351.021.1
+–
+
+Production agricole
 
 Tous types de sucre et eau sucrée comme fourrage simple
 
@@ -997,15 +983,14 @@ pas dans l’étable du bétail laitier.
 3.4 Exigences en matières d’organisation
 –
 
+14
+
 L’aire extérieure réservée aux animaux laitiers est suffisamment éloignée
 des animaux qui reçoivent de l’ensilage.
-15
+
+Hygiène dans la production laitière. O du DFI
 
 916.351.021.1
-
-16
-
-Production agricole
 
 –
 
@@ -1025,3 +1010,11 @@ jours au moins après avoir reçu leur dernière ration d’ensilage.
 
 Les pâturages des animaux laitiers et les voies d’accès aux pâturages ne doivent pas être utilisés ou empruntées durant la même période par les animaux
 qui reçoivent de l’ensilage.
+
+15
+
+916.351.021.1
+
+16
+
+Production agricole

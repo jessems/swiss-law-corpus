@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella produzione lattiera (OIgPL)"
 short: "OIgPL"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20170601-it-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20191001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’igiene nella produzione lattiera
 916.351.021.1
 
 (OIgPL)
-del 23 novembre 2005 (Stato 1° giugno 2017)
+del 23 novembre 2005 (Stato 1° ottobre 2019)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visto l’articolo 2 dell’ordinanza del 20 ottobre 20102 sul controllo del latte;
@@ -724,11 +724,7 @@ cascami di ortaggi ad eccezione degli ortaggi di cui al numero 2,
 
 –
 
-porri,
-
-–
-
-cipolle,
+porro, cipolla, aglio e altre allioideae,
 
 –
 
@@ -753,8 +749,12 @@ cavoli rapa, cavoli bianchi, radici di cicoria: al massimo 10 kg di materia fres
 foglie di cavolo e di cavolo rapa, cavoli da foraggio, colza, ravizzone, spergola, miscele di veccia: al massimo 1/3 della razione complessiva (materia
 secca),
 
-Aggiornato dal n. I dell’O del DFI del 30 ott. 2015, in vigore dal 1° dic. 2015
-(RU 2015 4253).
+–
+
+olio di fegato di merluzzo e suoi derivati: al massimo 50 g per animale al
+giorno.
+Aggiornato dal n. I dell’O del DFI del 30 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015
+4253) e dalla correzione del 1° ott. 2019 (RU 2019 3085).
 [RU 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 n. II 5217 all. n. 7,
 2007 4477 V n. 21, 2008 3663 n. II III, 2009 2853 n. II, 2010 381 2511. RU 2011 5699
 art. 22]. Vedi ora: l’O del DEFR del 26 ott. 2011, in vigore dal 1° gen. 2012 (RS
@@ -763,12 +763,8 @@ art. 22]. Vedi ora: l’O del DEFR del 26 ott. 2011, in vigore dal 1° gen. 2012
 11
 
 916.351.021.1
-–
 
 Produzione agricola
-
-olio di fegato di merluzzo e suoi derivati: al massimo 50 g per animale al
-giorno.
 
 3 Alimenti per animali ammessi per un periodo limitato
 –
