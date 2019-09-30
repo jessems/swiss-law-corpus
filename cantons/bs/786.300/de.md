@@ -1,264 +1,171 @@
 ---
 jurisdiction: "BS"
 number: "786.300"
-title: "Grossratsbeschluss betreffend Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Abfallbewirtschaftung"
+title: "Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Annahme von Abfällen in der Kehrichtverwertungsanlage Basel und der Deponie Elbisgraben"
 lang: "de"
-version: "1998-04-26"
-source: "https://www.lexfind.ch/tolv/11203/de"
+version: "2019-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.300/versions/4824/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2940"
-format: "pdf"
+format: "lexwork"
 ---
 
-Abfallbewirtschaftung: Vereinbarung mit BL
-
 786.300
 
-Grossratsbeschluss betreffend Vereinbarung zwischen
-dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft
-über die Abfallbewirtschaftung
-Vom 11. März 1998
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst:
-Die Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Abfallbewirtschaftung wird genehmigt.
-Der Regierungsrat wird ermächtigt, die Vereinbarung zwischen dem
-Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Abfallbewirtschaftung zu unterzeichnen. Zur Erfüllung der Verpflichtungen, welche sich aus dem Vertrag ergeben könnten, wird eine Garantiesumme von maximal 1,5 Mio. Franken (Kostenbasis Mai 1997) bewilligt.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.1)
+Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Annahme von Abfällen in der Kehrichtverwertungsanlage Basel und der Deponie Elbisgraben
 
-1)
+(Abfallvereinbarung BS - BL)
 
-Wirksam seit 26. 4. 1998.
+Vom 5. Februar 2019 (Stand 1. Oktober 2019)
 
-1
-1. 1. 1999
+Um die Entsorgung der Siedlungsabfälle aus Haushalten sowie von Abfällen vergleichbarer Zusammensetzung aus Industrie und Gewerbe koordiniert, effizient und umweltgerecht sicherzustellen, schliessen die Kantone Basel-Stadt und Basel-Landschaft die folgende Vereinbarung ab:
 
-51
+# 1. Grundsatz
 
-786.300
+###### Ziffer 1.1
 
-Abfallbeseitigung
+<sup>1</sup> Die Kantone arbeiten in allen Belangen der Abfallbewirtschaftung zusammen und stimmen insbesondere Planung, Bau und Betrieb der erforderlichen Anlagen eng aufeinander ab. Den Kantonen steht das Recht zu, die Kehrichtverwertungsanlage Basel (KVA) und die Deponie Elbisgraben gemäss den jeweiligen Zulassungsbestimmungen zu benutzen.
 
-Vereinbarung zwischen dem Kanton Basel-Stadt und
-dem Kanton Basel-Landschaft über die Abfallbewirtschaftung
-Vom 13./19. Mai 1998
-Um ihre Aufgaben im Bereich der Abfallbewirtschaftung unter Berücksichtigung der unterschiedlichen Randbedingungen koordiniert,
-effizient und umweltgerecht zu lösen, schliessen die Kantone BaselStadt und Basel-Landschaft die folgende Vereinbarung:
+###### Ziffer 1.2
 
-1.
-0.0.0 abfallwirtschaftliche grundsatzvereinbarungen
-1.1
+<sup>1</sup> Die Kantone legen in einem Umsetzungsvertrag die Lieferbedingungen, Liefermengen, Heizwert, Tarifgestaltung und Garantieleistungen gemeinsam fest.
 
-1.2
+###### Ziffer 1.3
 
-1.3
+<sup>1</sup> Die Kantone sorgen dafür, dass die wesentlichen Belange der beiden Abfallanlagen transparent dargestellt werden. Sie hören sich gegenseitig dazu an.
 
-Die Kantone arbeiten in allen Belangen der Abfallwirtschaft
-(Vermeidung, Verwertung und Behandlung) zusammen und
-stimmen insbesondere Planung und Bau der erforderlichen Anlagen eng aufeinander ab. Bezüglich Bau- und Betrieb von Abfallanlagen prüfen sie auch die Bildung gemeinsamer Trägerschaften und gemischtwirtschaftliche Lösungen.
-Die Kantone vermeiden jegliche Konkurrenzierung bei der Abfallentsorgung und wirken innerhalb der ganzen Region darauf
-hin, dass die anstehenden Aufgaben koordiniert und unter bestmöglicher Schonung der Umwelt gelöst werden.
-Die Kantone stimmen ihre Abfallplanung aufeinander ab und
-sind bemüht, bei Kontakten mit Nachbarregionen oder Bundesbehörden eine gemeinsame Haltung zu vertreten.
+###### Ziffer 1.4
 
-2.
+<sup>1</sup> Die Anlieferungen der Abfälle und der Verbrennungsrückstände aus den Kantonen sollen soweit ökologisch sinnvoll, technisch machbar und wirtschaftlich tragbar per Bahn erfolgen.
 
-abfallbehandlung in der kehrichtverbrennungsanlage
-basel
+###### Ziffer 1.5
 
-2.1
+<sup>1</sup> Die Kantone vermeiden jegliche Konkurrenzierung bei der Abfallentsorgung und wirken innerhalb der ganzen Region darauf hin, dass die anstehenden Aufgaben koordiniert, wirtschaftlich und unter bestmöglicher Schonung der Umwelt gelöst werden.
 
-Bau und Betrieb
+###### Ziffer 1.6
 
-2.1.1 Der Kanton Basel-Stadt sorgt für den Bau und Betrieb einer
-Kehrichtverbrennungsanlage (KVA) mit gut ausgebauter
-Wärmenutzung und allen erforderlichen Anlagen zur Emissionsminderung. Er stellt sicher, dass die Anlage innert der gebotenen
-Fristen an gesetzliche Vorgaben oder an den Stand der Technik
-angepasst wird.
-2.1.2 Der Kanton Basel-Landschaft beteiligt sich im Umfang des von
-ihm angemeldeten Abfallkontingentes an der Finanzierung der
-KVA und erwirbt sich damit ein Mitspracherecht in allen Belangen, welche den Bau- und Betrieb der KVA betreffen. Die Aktienmehrheit und die Mehrheit im Verwaltungsrat bleibt beim
-Kanton Basel-Stadt.
-2.1.3 Der Kanton Basel-Stadt sorgt in Absprache mit den beteiligten
-Partnern dafür, dass die Bedingungen für die Annahme und Behandlung der Abfälle festgelegt werden.
+<sup>1</sup> Die Kantone stimmen ihre Abfallplanung aufeinander ab und sind bemüht, gegenüber Dritten eine gemeinsame Haltung zu vertreten.
 
-2
+# 2. Kehrichtverwertungsanlage Basel
 
-Abfallbewirtschaftung: Vereinbarung mit BL
+###### Ziffer 2.1 Betrieb
 
-786.300
+<sup>1</sup> Der Kanton Basel-Stadt sorgt für den Bau und Betrieb der KVA. Er kann die Aufgabe an Dritte übertragen.
 
-2.1.4 Die Anlieferung der Abfälle aus dem Kanton Basel-Landschaft
-soll soweit ökologisch sinnvoll und wirtschaftlich vertretbar per
-Bahn erfolgen. Bei Anlieferungen auf der Strasse sind Massnahmen zur Verminderung des Verkehrsaufkommens und der Emissionen zu treffen.
-2.2
+###### Ziffer 2.2 Annahme- und Lieferbedingungen
 
-Annahme- und Lieferverpflichtung
+###### Ziffer 2.2.1
 
-2.2.1 Der Kanton Basel-Stadt verpflichtet sich, ab Betriebsaufnahme
-der erneuerten KVA brennbare Abfälle aus dem Kanton BaselLandschaft zur Verbrennung anzunehmen.
-2.2.2 Der Kanton Basel-Landschaft verpflichtet sich, brennbare Abfälle an die KVA Basel zu liefern. Für Abfälle aus dem Bezirk
-Laufen wird ein spezieller Vertrag zwischen der KVA und der
-KELSAG AG abgeschlossen.
-2.2.3 Für die ersten 10 Jahre erstreckt sich diese Verpflichtung auf jährlich 80 000 Tonnen Abfälle. In dieser Menge eingeschlossen sind
-jährlich maximal 3500 Tonnen Trockensubstanz Klärschlamm
-aus der kommunalen Abwasserreinigung. Die vereinbarte
-Menge von 80 000 Tonnen bezieht sich auf einen mittleren Heizwert Hu von 14 MJ/Mg, wobei für das Produkt von Abfallmenge
-und Heizwert eine Toleranz von ± 10% gilt.
-2.2.4 Jeweils nach Ablauf von 10 Jahren können die beiden Partner in
-gegenseitigem Einvernehmen eine Änderung der in Ziffer 2.2.3
-festgelegten Abfallmengen beschliessen.
-2.2.5 Weicht der mittlere Heizwert der angelieferten Abfälle um mehr
-als 10% vom Referenz-Heizwert ab, so verändert sich die vereinbarte Menge umgekehrt proportional zur Heizwertveränderung.
-2.2.6 Kann die Kapazität der KVA, z.B. wegen betrieblichen Problemen, nicht voll genutzt werden, so werden die vertraglich festgelegten Abfallmengen aller Parteien, mit Ausnahme des Kantons
-Basel-Stadt (Standort der KVA), anteilmässig gekürzt. Die Partner sprechen sich dabei rechtzeitig über andere Entsorgungsmöglichkeiten ab.
-2.2.7 Sind in der KVA freie Kapazitäten verfügbar und fallen im Kanton Basel-Landschaft über die vereinbarte Menge hinaus geeignete Abfälle an, so kann der Kanton Basel-Landschaft diese Kapazitäten nutzen, bevor die KVA zusätzliche Lieferverträge mit
-den übrigen Partnern oder Dritten abschliesst.
-2.2.8 Unterschreiten die jährlichen Abfallieferungen aus Basel-Landschaft die vereinbarte Menge sowie die Toleranz nach Ziffer 2.2.3
-und können die fehlenden Mengen durch Lieferungen der übrigen Partner oder Dritter nicht kompensiert werden, so leistet der
-Kanton Basel-Landschaft für die fehlenden Mengen eine Entschädigung entsprechend der ausgewiesenen Fixkosten. Können
-die fehlenden Mengen nur durch Lieferungen kompensiert werden, für die ein nicht kostendeckender Preis erzielt wird, so leistet
-der Kanton Basel-Landschaft als Entschädigung die Differenz
-zwischen dem effektiv erzielten Preis und den Fixkosten.
+<sup>1</sup> Der Kanton Basel-Stadt verpflichtet sich, brennbare Siedlungsabfälle aus Haushaltungen sowie Abfälle vergleichbarer Zusammensetzung aus Industrie und Gewerbe aus dem Kanton Basel-Landschaft zur Verwertung anzunehmen.
 
-3
-1. 1. 1999
+###### Ziffer 2.2.2
 
-51
+<sup>1</sup> Der Kanton Basel-Landschaft verpflichtet sich, die im Umsetzungsvertrag festgelegten Liefermengen von brennbaren Siedlungsabfällen aus Haushaltungen sowie von Abfällen vergleichbarer Zusammensetzung aus Industrie und Gewerbe an die KVA zu liefern.
 
-786.300
+# 3. Deponie Elbisgraben
 
-Abfallbeseitigung
+###### Ziffer 3.1 Betrieb
 
-2.2.9 Die beiden Kantone verpflichten sich, im Rahmen ihrer Möglichkeiten zur sinnvollen Nutzung freier Kapazitäten beizutragen
-und Garantieleistungen eines Partners zu vermeiden. Können
-mehrere Partner die vereinbarte Menge nicht liefern und können
-die fehlenden Mengen durch Lieferungen anderer Partner oder
-Dritter nur teilweise kompensiert werden, so werden diese Drittlieferungen anteilmässig auf die betroffenen Partner verteilt.
+<sup>1</sup> Der Kanton Basel-Landschaft sorgt für den Bau und Betrieb der Deponie Elbisgraben. Er kann die Aufgabe an Dritte übertragen.
 
-3.
+###### Ziffer 3.2 Annahme- und Lieferbedingungen
 
-abfallbehandlung in der deponie elbisgraben
+###### Ziffer 3.2.1
 
-3.1
+<sup>1</sup> Der Kanton Basel-Landschaft verpflichtet sich, die im Umsetzungsvertrag festgelegten Mengen an Verbrennungsrückständen aus der KVA sowie weitere, gesetzlich zulässige Abfälle aus dem Kanton Basel-Stadt auf der Deponie Elbisgraben abzulagern.
 
-Bau und Betrieb
+###### Ziffer 3.2.2
 
-3.1.1 Der Kanton Basel-Landschaft sorgt für den Bau und Betrieb der
-Deponie Elbisgraben oder einer geeigneten Nachfolgedeponie.
-Er stellt sicher, dass die Anlage innert der gebotenen Fristen an
-gesetzliche Vorgaben oder an den Stand der Technik angepasst
-wird.
-3.1.2 Der Kanton Basel-Landschaft erlässt in Absprache mit dem Kanton Basel-Stadt eine Betriebsordnung für die Deponie, in der die
-Bedingungen für die Annahme und Deponierung der Abfälle
-festgelegt werden.
-3.1.3 Die Anlieferung der Abfälle aus dem Kanton Basel-Stadt soll soweit ökologisch sinnvoll und wirtschaftlich vertretbar per Bahn
-erfolgen. Bei Anlieferungen auf der Strasse sind Massnahmen
-zur Verminderung des Verkehrsaufkommens und der Emissionen zu treffen.
-3.2
+<sup>1</sup> Der Kanton Basel-Stadt verpflichtet sich, die im Umsetzungsvertrag festgelegten Mengen an Verbrennungsrückständen aus der KVA in die Deponie Elbisgraben zu liefern.
 
-Annahme- und Lieferverpflichtung
+# 4. Finanzen
 
-3.2.1 Der Kanton Basel-Landschaft verpflichtet sich, Rückstände aus
-baselstädtischen Abfallbehandlungsanlagen sowie weitere im
-Rahmen der Betriebsordnung zulässige Abfälle aus dem Kanton
-Basel-Stadt auf der Deponie Elbisgraben (bzw. einer Nachfolgedeponie) abzulagern.
-3.2.2 Bei kurzfristigen Betriebsstörungen in der KVA kann BaselStadt die Deponie für die Zwischenlagerung von unbehandelten
-Abfällen beanspruchen. Bei längeren Betriebsunterbrüchen
-oder Kapazitätseinschränkungen nutzt die KVA Basel soweit
-möglich in Absprache mit den Partnern Verbrennungskapazitäten in Anlagen ausserhalb der Region.
-3.2.3 Der Kanton Basel-Stadt verpflichtet sich, die nichtverwertbaren
-Rückstände aus der KVA, welche aus der Verbrennung von Abfällen aus den Kantonen Basel-Stadt und Basel-Landschaft stammen, auf der Deponie Elbisgraben abzulagern. Art und Menge
-der abzulagernden Rückstände werden jeweils für einen Zeitraum von 10 Jahren zwischen den Betreibern der beiden Anlagen
-vereinbart. Die Lieferungen dürfen die vereinbarte Menge um
-bis zu 10 Prozent über- oder unterschreiten.
+###### Ziffer 4.1
 
-4
+<sup>1</sup> Die Betriebsrechnungen der KVA und des Schlackenkompartiments der Deponie Elbisgraben erfolgen nach der Methodik zur Ermittlung von Deckungsdifferenzen.[^1]
 
-Abfallbewirtschaftung: Vereinbarung mit BL
+###### Ziffer 4.2
 
-786.300
+<sup>1</sup> Die Berechnung der Tarife erfolgt nach dem Prinzip der Deckungsdifferenz und einem kalkulatorischen Zins. Der Zinssatz wird im Umsetzungsvertrag festgelegt.
 
-3.2.4 Kann die Deponie Elbisgraben (oder eine Nachfolgedeponie),
-z.B. wegen betrieblichen Problemen, nicht voll genutzt werden,
-so werden die vertraglich festgelegten Abfallmengen aller Partner anteilmässig gekürzt. Die Partner sprechen sich dabei rechtzeitig über andere Deponierungsmöglichkeiten ab.
-3.2.5 Unterschreiten die jährlichen Rückstandslieferungen aus BaselStadt die jeweils vereinbarten Jahresmengen sowie die Toleranz
-und können die fehlenden Mengen durch Lieferungen der übrigen Partner oder Dritter nicht kompensiert werden, so leistet der
-Kanton Basel-Stadt für die fehlenden Mengen eine Entschädigung entsprechend der ausgewiesenen Fixkosten. Können die
-fehlenden Mengen nur durch Lieferungen kompensiert werden,
-für die ein nicht kostendeckender Preis erzielt wird, so leistet der
-Kanton Basel-Stadt als Entschädigung die Differenz zwischen
-dem effektiv erzielten Preis und den Fixkosten.
-3.2.6 Die beiden Kantone verpflichten sich, im Rahmen ihrer Möglichkeiten zur sinnvollen Nutzung freier Kapazitäten beizutragen
-und Garantieleistungen eines Partners zu vermeiden. Können
-mehrere Partner die vereinbarte Menge nicht liefern und können
-die fehlenden Mengen durch Lieferungen anderer Partner oder
-Dritter nur teilweise kompensiert werden, so werden diese Drittlieferungen anteilmässig auf die betroffenen Partner verteilt.
-3.2.7 Dem Kanton Basel-Stadt steht das Recht zu, auch die im Kanton
-Basel-Landschaft bestehenden Inertstoffdeponien gemäss den
-jeweiligen Zulassungsbestimmungen zu benutzen.
+###### Ziffer 4.3
 
-4.
+<sup>1</sup> Die Tarife für die Annahme von brennbaren Abfällen in der KVA werden vom Verwaltungsrat der Industriellen Werke Basel (IWB) festgesetzt und vom Regierungsrat Basel-Stadt genehmigt[^2]. Die Tarife für die Annahme der Verbrennungsrückstände und weiterer, gesetzlich zulässiger Abfälle in der Deponie Elbisgraben werden vom Regierungsrat Basel-Landschaft festgelegt[^3].
 
-kosten
+###### Ziffer 4.4
 
-4.1
+<sup>1</sup> Die Betriebsrechnungen der KVA und der Deponie Elbisgraben werden von unabhängigen Revisionsstellen geprüft.
 
-Das Baudepartement Basel-Stadt und die Bau- und Umweltschutzdirektion Basel-Landschaft legen den Berechnungsschlüssel für die Fixkosten und die variablen Kosten der KVA sowie der
-Deponie Elbisgraben (bzw. einer Nachfolgedeponie) in einem separaten Vertrag fest.
-Der Berechnungsschlüssel wird zusammen mit den Vertragsmengen überprüft und wenn nötig angepasst.
+# 5. Vollzug
 
-4.2
+###### Ziffer 5.1
 
-5.
+<sup>1</sup> Die zuständigen Departemente der Kantone Basel-Stadt und Basel-Landschaft vollziehen diese Vereinbarung.
 
-vollzug
+###### Ziffer 5.2
 
-5.1
+<sup>1</sup> Der Umsetzungsvertrag bedarf der Genehmigung durch die Regierungen der Kantone Basel-Stadt und Basel-Landschaft.
 
-Das Baudepartement Basel-Stadt und die Bau- und Umweltschutzdirektion Basel-Landschaft vollziehen diese Vereinbarung.
-Sie informieren sich gegenseitig über alle Tatsachen und Vorgänge, welche die Erfüllung dieser Vereinbarung beeinflussen
-können, insbesondere über die geplanten Verbrennungs- und
-Deponierungskosten.
-Überträgt einer der beiden Kantone die Abfallentsorgung (KVA
-oder Deponie) an eine andere Trägerschaft, so sorgt er dafür, dass
-diese die vorliegende Vereinbarung ebenfalls einhält.
+###### Ziffer 5.3
 
-5.2
+<sup>1</sup> Die beiden Kantone Basel-Stadt und Basel-Landschaft schaffen eine Plattform mit den Betreibern der KVA und der Deponie Elbisgraben. Weitere öffentlich-rechtliche Abfalllieferanten können sich der Plattform anschliessen.
 
-5.3
+###### Ziffer 5.4
 
-5
-1. 1. 1999
+<sup>1</sup> Die Mitglieder der Plattform treffen sich regelmässig und informieren sich gegenseitig über alle Tatsachen und Vorgänge, welche die Erfüllung dieser Vereinbarung beeinflussen können.
 
-51
+###### Ziffer 5.5
 
-786.300
+<sup>1</sup> Der jeweilige Kanton sorgt dafür, dass Dritte, soweit ihnen Bau und Betrieb der KVA oder der Deponie Elbisgraben übertragen wurde, diese Vereinbarung und den Umsetzungsvertrag ebenfalls einhalten.
 
-Abfallbeseitigung
+# 6. Schlussbestimmungen
 
-6.
+###### Ziffer 6.1
 
-schlussbestimmungen
+<sup>1</sup> Diese Vereinbarung wird auf die Dauer von 15 Jahren ab Inkrafttreten abgeschlossen. Ohne Kündigung gilt die Vereinbarung als stillschweigend auf unbestimmte Zeit verlängert. Sie kann nach Ablauf von zwölf Jahren jeweils mit einer Kündigungsfrist von drei Jahren auf ein Jahresende gekündigt werden.
 
-6.1
+###### Ziffer 6.2
 
-Diese Vereinbarung wird auf die Dauer von 30 Jahren geschlossen. Ohne Kündigung gilt die Vereinbarung als stillschweigend
-um ein weiteres Jahr verlängert. Sie kann nach Ablauf von 20 Jahren jeweils mit einer Kündigungsfrist von 10 Jahren auf ein Jahresende gekündigt werden.
-Der Vertrag vom 11. Februar / 4. März 1969 über die Verwertung
-und Vernichtung von Abfallstoffen wird aufgehoben.
+<sup>1</sup> Die Vereinbarung ist zu publizieren.
 
-6.2
+###### Ziffer 6.3
 
-Basel, den 13. Mai 1998
+<sup>1</sup> Nach der Genehmigung dieser Vereinbarung durch die Parlamente der Kantone [^4] und nach Annahme in allfälligen Volksabstimmungen bestimmen die Regierungen der Kantone im gegenseitigen Einvernehmen den Zeitpunkt des Inkrafttretens.
 
-Im Namen des Regierungsrates
-des Kantons Basel-Stadt
-Die Präsidentin: Veronica Schaller
-Der Staatsschreiber: Dr. Robert Heuss
+###### Ziffer 6.4
 
-Liestal, den 19. Mai 1998
+<sup>1</sup> Die Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Abfallbewirtschaftung vom 13./19. Mai 1998 wird auf den Zeitpunkt des Inkrafttretens aufgehoben.
 
-Im Namen des Regierungsrates
-des Kantons Basel-Landschaft
-Der Präsident: Peter Schmid
-Der Landschreiber: Walter Mundschin
+Basel, den 24. September 2019
 
-6
+Im Namen des Regierungsrates des Kantons Basel-Stadt
+
+Die Präsidentin: Elisabeth Ackermann
+
+Die Staatsschreiberin: Barbara Schüpbach-Guggenbühl
+
+Liestal, den 24. September 2019
+
+Im Namen des Regierungsrates des Kantons Basel-Landschaft
+
+Der Präsident: Isaac Reber
+
+Die Landschreiberin: Elisabeth Heer Dietrich
+
+KB 28.09.2019
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.02.2019 | 01.10.2019 | Erlass | Erstfassung | KB 28.09.2019 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.02.2019 | 01.10.2019 | Erstfassung | KB 28.09.2019 |
+
+[^1]: In der Kostenbeitragsrechnung werden die variablen Kosten ausgewiesen. Die Differenz zwischen den Kosten und dem Erlös entspricht dem Deckungsbeitrag, welcher zur Deckung der fixen Kosten (Betriebskosten, Abschreibung) und zur Erzielung eines kalkulatorischen Zinses (Gewinn) dient.
+[^2]: § 10 Gesetz über die Industriellen Werke Basel vom 11. Februar 2009 (IWB-Gesetz, SG 772.300)
+[^3]: Verordnung über Preise für die Entsorgung von Abfällen und speziellen Abwässern vom 6. März 2007 (SGS 784.22)
+[^4]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 8. Mai 2019, Geschäfts-Nr. 19.0089.01; vom Landrat des Kantons Basel-Landschaft genehmigt am 9. Mai 2019, Lauf-Nr. 2019/124
