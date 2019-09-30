@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP)"
 short: "VHyMP"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20170601-de-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20191001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20191001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 916.351.021.1
 
 (VHyMP)
-vom 23. November 2005 (Stand am 1. Juni 2017)
+vom 23. November 2005 (Stand am 1. Oktober 2019)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf Artikel 2 der Milchprüfungsverordnung vom 20. Oktober 20102
@@ -317,13 +317,12 @@ Milchgeräte sauber und von allfälligem Restwasser befreit sein.
 2 Die Zitzen, das Euter und die angrenzenden Körperteile müssen vor Melkbeginn
 
 sauber sein.
-3 Die Milch jedes Tieres muss im Vorgemelk auf organoleptische sowie abnorme
 
-physikalisch-chemische Merkmale hin kontrolliert werden. Milch mit abweichender
 14
 15
 
-SR 817.022.108
+AS 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969.
+AS 2017 973 Art. 105. Siehe heute: V des EDI vom 16. Dez. 2016 (SR 817.022.108).
 Eingefügt durch Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 567).
 
@@ -333,6 +332,9 @@ Eingefügt durch Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. Mär
 
 Landwirtschaftliche Produktion
 
+3 Die Milch jedes Tieres muss im Vorgemelk auf organoleptische sowie abnorme
+
+physikalisch-chemische Merkmale hin kontrolliert werden. Milch mit abweichender
 Organoleptik und abnormen physikalisch-chemischen Merkmalen darf nicht als
 Lebensmittel verwendet werden.
 4 Zitzenbäder und -sprays dürfen verwendet werden, wenn sie nach der Heilmittel-
@@ -378,24 +380,21 @@ mässig zu überprüfen. Während der Kühlung und Lagerung darf keine qualität
 
 abweichende Kühltemperaturen festlegen. Die Lagertemperatur darf jedoch maximal
 18 °C betragen. Sofern die Lagertemperatur über 8 °C liegt, muss die Verarbeitung
-spätestens 24 Stunden nach der Gewinnung des ältesten Gemelkes erfolgen. Die
-Lebensmittelsicherheit ist jederzeit zu gewährleisten.17
 
 16
-17
 
 6
 
 Fassung gemäss Ziff. I der V des EDI vom 12. Mai 2017, in Kraft seit 1. Juni 2017
 (AS 2017 3213).
-Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
-(AS 2008 567).
 
 Hygiene bei der Milchproduktion. V des EDI
 
-Art. 15
-
 916.351.021.1
+
+spätestens 24 Stunden nach der Gewinnung des ältesten Gemelkes erfolgen. Die
+Lebensmittelsicherheit ist jederzeit zu gewährleisten.17
+Art. 15
 
 Milchtransport
 
@@ -446,6 +445,9 @@ Reinigungsräume
 
 Räume, in denen Behälter, Melkanlagen und Milchgeräte gereinigt werden, müssen
 verfügen über:
+
+17
+
 a.
 
 abwaschbare, säurefeste Wände und Böden;
@@ -462,7 +464,15 @@ d.
 
 eine gute Beleuchtung und Belüftung.
 
+Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+(AS 2008 567).
+
+7
+
+916.351.021.1
 Art. 18
+
+Landwirtschaftliche Produktion
 
 Reinigungs- und Desinfektionsmittel
 
@@ -470,13 +480,6 @@ Reinigungs- und Desinfektionsmittel
 
 Behältnissen, die nach der Chemikaliengesetzgebung ausgestattet und gekennzeichnet sind, gut verschlossen und von Lebens- und Futtermitteln genügend getrennt
 aufbewahrt werden.
-
-7
-
-916.351.021.1
-
-Landwirtschaftliche Produktion
-
 2 Anstelle von Desinfektionsmitteln kann nach gründlicher Reinigung auch Heiss-
 
 wasser von mindestens 85 °C verwendet werden.
@@ -523,14 +526,6 @@ Räume, Behälter und Milchgeräte
 1 Räume, in denen Milch gelagert, behandelt und gekühlt wird, müssen so gelegen
 
 und beschaffen sein, dass eine Kontamination der Milch möglichst vermieden wird.
-2 Behälter und Milchgeräte müssen ebenfalls so beschaffen sein, dass eine Konta-
-
-mination der Milch möglichst vermieden wird.
-3 Behälter
-
-und Milchgeräte dürfen nur zum Melken, für die Milchbehandlung, -kühlung, -lagerung und den Milchtransport sowie zur Rücknahme, jedoch nicht
-zur Lagerung von Schotte und Magermilch verwendet werden.
-
 18
 
 8
@@ -540,9 +535,16 @@ Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März
 
 Hygiene bei der Milchproduktion. V des EDI
 
-Art. 24
-
 916.351.021.1
+
+2 Behälter und Milchgeräte müssen ebenfalls so beschaffen sein, dass eine Konta-
+
+mination der Milch möglichst vermieden wird.
+3 Behälter
+
+und Milchgeräte dürfen nur zum Melken, für die Milchbehandlung, -kühlung, -lagerung und den Milchtransport sowie zur Rücknahme, jedoch nicht
+zur Lagerung von Schotte und Magermilch verwendet werden.
+Art. 24
 
 Milchlagerräume
 
@@ -599,6 +601,12 @@ Wird die Milch in einem geschlossenen Lagertank gelagert, so muss dieser an eine
 sauberen und vor Witterungseinflüssen, geruchlicher Beeinträchtigung und Verunreinigung geschützten Standort mit einem befestigten, glatten Boden und mit genügend Gefälle für eine gute Entwässerung aufgestellt werden. Sämtliche Öffnungen
 des Tanks müssen abschliessbar sein.
 
+9
+
+916.351.021.1
+
+Landwirtschaftliche Produktion
+
 9. Abschnitt: Schlussbestimmungen
 Art. 26
 
@@ -606,23 +614,17 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung des EVD vom 13. April 199919 über die Qualitätssicherung bei der
 Milchproduktion wird aufgehoben.
-
-19
-
-[AS 1999 1930, 2000 2707, 2003 343, 2004 4093]
-
-9
-
-916.351.021.1
 Art. 27
-
-Landwirtschaftliche Produktion
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
+19
+
 10
+
+[AS 1999 1930, 2000 2707, 2003 343, 2004 4093]
 
 Hygiene bei der Milchproduktion. V des EDI
 
@@ -679,11 +681,7 @@ Gemüseabfälle mit Ausnahme der Gemüse nach Ziffer 2
 
 –
 
-Lauchgewächse
-
-–
-
-Zwiebelgewächse
+Lauch- und Zwiebelgewächse (Allioideae)
 
 –
 
@@ -714,7 +712,7 @@ Wickgemenge: insgesamt max. 1/3 der gesamten Ration (Trockensubstanz)
 Lebertran und Lebertranprodukte: max. 50 g pro Tier und Tag
 
 Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 2015, in Kraft seit 1. Dez. 2015
-(AS 2015 4253).
+(AS 2015 4253) und der Berichtigung vom 1. Okt. 2019 (AS 2019 3085).
 [AS 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217, 2007 4477 Ziff. V
 21, 2008 3663, 2009 2853, 2010 381 2511. AS 2011 5699 Art. 22]. Siehe heute: die V des
 WBF vom 26. Okt. 2011 (SR 916.307.1).
