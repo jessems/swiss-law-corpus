@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/48782/fr"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/48783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -603,7 +603,7 @@ Art. 45 La Section de l'aménagement du territoire a les attributions
 suivantes :
 a) responsabilité et coordination de l'aménagement cantonal;
 b) examen et décisions en matière d'aménagement régional et local;
-c) examen des projets situés hors de la zone à bâtir;
+c) …12)
 d) toute autre attribution conférée par la législation.
 
 Section des
@@ -1611,7 +1611,7 @@ RSJU 611
 
 RS 220
 RSJU 921.11
-6) Toutes les dispositions sauf l'article 75, lettre j : 1 er août 2016
+6) Toutes les dispositions sauf l'article 75, lettre j : 1er août 2016
 Article 75, lettre j : 1er janvier 2017
 7) RS 210
 8) Nouvelle teneur selon le ch. I du décret du 23 novembre 2016, en vigueur depuis le
@@ -1620,6 +1620,7 @@ Article 75, lettre j : 1er janvier 2017
 10) Nouvelle teneur selon le ch. I du décret du 17 avril 2019, en vigueur depuis le 1 er août
 2019
 11) Introduit par le ch. I du décret du 17 avril 2019, en vigueur depuis le 1 er août 2019
+12) Abrogée par le ch. I du décret du 26 juin 2019, en vigueur depuis le 1er octobre 2019
 5)
 
 31
