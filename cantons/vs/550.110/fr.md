@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/2395/show_as_json"
+version: "2019-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/2696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant le traitement, les frais et indemnités des membres du 
 
 (OTraPol)
 
-du 20.12.2017 (état 01.01.2018)
+du 20.12.2017 (état 01.10.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -156,6 +156,10 @@ ordonne:[^1]
 
 <sup>2</sup> Dans tous les cas, seul le commandant est compétent pour l'octroi de cette indemnité.
 
+###### Art. 14a \* Indemnité pour les chiens de police
+
+<sup>1</sup> L'Etat verse au conducteur de chien de police, dès l'acquisition de son animal et jusqu'à la retraite de ce dernier, un montant trimestriel forfaitaire de 700 francs pour l'alimentation de son animal.
+
 ###### Art. 15 Décomptes et contrôles
 
 <sup>1</sup> Le bien-fondé des frais et indemnités prévus dans la présente ordonnance est examiné par les supérieurs hiérarchiques et les pièces justificatives contrôlées et archivées. Les listes de frais et récapitulatifs sont transmises mensuellement à la section administration générale.
@@ -177,11 +181,13 @@ RCV BO/Abl. 52/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 20.12.2017 | 01.01.2018 | Acte législatif | première version | BO/Abl. 52/2017 |
+| 02.09.2020 | 01.10.2019 | Art. 14a | introduit | RO/AGS 2020-063 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.12.2017 | 01.01.2018 | première version | BO/Abl. 52/2017 |
+| Art. 14a | 02.09.2020 | 01.10.2019 | introduit | RO/AGS 2020-063 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

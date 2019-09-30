@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/2395/show_as_json"
+version: "2019-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/2696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Besoldung, Auslagen und Spesen der Mitglieder des Korps der 
 
 (BesPolV)
 
-vom 20.12.2017 (Stand 01.01.2018)
+vom 20.12.2017 (Stand 01.10.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -156,6 +156,10 @@ verordnet:[^1]
 
 <sup>2</sup> In jedem Fall ist ausschliesslich der Kommandant für die Gewährung dieser Zulage zuständig.
 
+###### Art. 14a \* Entschädigung für Polizeihunde
+
+<sup>1</sup> Der Staat entschädigt den Polizeihundeführer, vom Zeitpunkt des Erwerbs des Tieres bis zu dessen Pensionierung, mit einer vierteljährlichen Pauschale von 700 Franken für das Hundefutter.
+
 ###### Art. 15 Abrechnung und Kontrollen
 
 <sup>1</sup> Die Berechtigung zu den in der vorliegenden Verordnung vorgesehenen Auslagen und Spesen wird von den Dienstvorgesetzten geprüft und durch kontrollierte und archivierte Nachweise belegt. Die Spesenlisten und Abrechnungen werden monatlich der Einheit Verwaltung und Rechtsangelegenheiten übermittelt.
@@ -177,11 +181,13 @@ CSW BO/Abl. 52/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 20.12.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 52/2017 |
+| 02.09.2020 | 01.10.2019 | Art. 14a | eingefügt | RO/AGS 2020-063 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.12.2017 | 01.01.2018 | Erstfassung | BO/Abl. 52/2017 |
+| Art. 14a | 02.09.2020 | 01.10.2019 | eingefügt | RO/AGS 2020-063 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
