@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen"
 lang: "rm"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/50092/rm"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/242121/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -13,26 +13,16 @@ format: "pdf"
 
 Ordinaziun davart la delegaziun da cumpetenzas da la
 regenza als departaments ed als posts da servetsch
-dals 28-10-2008 (versiun dals 01-07-2018)
+dals 17-09-2019 (versiun dals 01-10-2019)
 
-sa basond sin l'art. 22 da la lescha davart l'organisaziun da la regenza e da
+Sa basond sin l'art. 22 da la lescha davart l'organisaziun da la regenza e da
 l'administraziun (LORA)1)
-relaschada da la regenza ils 28 d'october 2008
+relaschada da la regenza ils 17 da settember 2019
 Art. 1
-
-Relaschs che ston vegnir adattads2)
-
-Art. 2 *
-
-…
-
-Art. 3
-
-2. cumpetenzas tenor l'artitgel 15 da la lescha introductiva tar il
-cudesch civil svizzer (DG 210.200)
+Cumpetenzas tenor la lescha introductiva tar il cudesch civil svizzer
 1
 Las suandantas cumpetenzas tenor l'artitgel 15 da la lescha introductiva tar il
-cudesch civil svizzer vegnan delegadas a l'uffizi da migraziun e da dretg civil: *
+cudesch civil svizzer2) vegnan delegadas a l'uffizi da migraziun e da dretg civil:
 a)
 permissiun da midadas da num (art. 30 al. 1 CCS);
 b)
@@ -40,224 +30,155 @@ plant sin nunvalaivladad da la lètg (art. 106 al. 1 CCS);
 c)
 plant sin nunvalaivladad dal partenadi registrà (art. 9 al. 2 LPart);
 d)
-permissiun da maridar per persunas estras (art. 43 al. 2 e 3 LDIP).
-Art. 4
-
-3. ordinaziun da la procedura d'introducziun (art. 5 OCRF;
-DG 217.100)
+permissiun da maridar per persunas estras (art. 43 al. 2 ed al. 3 LDIP).
+Art. 2
+Elecziun da l'inspectura u da l'inspectur da charn
 1
-La cumpetenza da fixar il cumenzament ed il territori cumpiglià da la procedura
-d'introducziun tenor l'artitgel 5 da l'ordinaziun davart il register funsil en il chantun
-Grischun vegn delegada al departament.
+La cumpetenza d'eleger l'inspectura u l'inspectur da charn tenor l'artitgel 5 alinea 1
+da l'ordinaziun chantunala davart l'igiena da charn3) vegn delegada al departament.
+Art. 3
+Agid en cas spezials
+1
+La cumpetenza da permetter – en cas singuls – contribuziuns fin 50 000 francs per
+agids en cas spezials tenor l'artitgel 3 da l'ordinaziun executiva tar la lescha
+chantunala da sustegn4) vegn delegada al departament.
 
 1)
 2)
+3)
+4)
 
 DG 170.300
-Las midadas dal dretg vertent na vegnan betg inditgadas.
+DG 210.100
+DG 507.400
+DG 546.260
 
 * tabellas da las modificaziuns a la fin dal relasch
 
 1
 
 170.340
-Art. 5
-
-4. metter en vigur il register funsil federal (art. 20 OCRF;
-DG 217.100)
+Art. 4
+Posts privats da cussegliaziun per dumondas da gravidanza
 1
-La cumpetenza tenor l'artitgel 20 alinea 2 da l'ordinaziun davart il register funsil en
-il chantun Grischun, numnadamain da metter en vigur il register funsil federal sin
-dumonda da l'autoritad da surveglianza, vegn delegada al departament.
+La cumpetenza da renconuscher posts privats da cussegliaziun per dumondas da
+gravidanza e da concluder cunvegnas correspundentas tenor l'artitgel 2 alinea 1 da
+l'ordinaziun executiva tar la lescha federala davart ils posts da consultaziun per
+dumondas da gravidanza5) vegn delegada al departament.
+2
+La cumpetenza da retrair la renconuschientscha suenter avair fixà in termin
+adequat, sche las premissas da renconuschientscha n'èn betg pli ademplidas, tenor
+l'artitgel 2 alinea 4 da l'ordinaziun executiva tar la lescha federala davart ils posts da
+consultaziun per dumondas da gravidanza vegn delegada al departament.
+Art. 5
+Promoziun da fusiuns da vischnancas
+1
+La cumpetenza da pajar contribuziuns per projects e per studis tenor
+l'artitgel 14 alinea 2 ed alinea 3 da la lescha davart la gulivaziun da finanzas en il
+chantun Grischun6) vegn delegada al departament.
 Art. 6
 
-5. elecziun da l'administratura u da l'administratur dal register da
-commerzi e da sia substituziun (art. 2 da l'ordinaziun executiva
-davart il register da commerzi; DG 219.600)
+Cumpetenza per permissiuns tenor la legislaziun davart la protecziun
+da las auas
 1
-La cumpetenza d'eleger l'administratura u l'administratur dal register da commerzi
-sco er sia substituta u ses substitut tenor l'artitgel 2 da l'ordinaziun executiva davart
-il register da commerzi vegn delegada al departament, nun che la lescha dal persunal
-surdettia la cumpetenza a la regenza.
+La cumpetenza da permetter retratgas d'aua tenor l'artitgel 5 alinea 1 litera a da
+l'ordinaziun chantunala davart la protecziun da las auas 7) e tenor l'artitgel 113 da la
+lescha introductiva tar il cudesch civil svizzer 8) vegn delegada a l'uffizi per la natira
+e l'ambient.
+2
+La cumpetenza da permetter excepziuns dal princip da construir en zonas
+surbajegiadas dustanzas e correcziuns d'auas currentas en moda natirala tenor
+l'artitgel 5 alinea 1 litera b da l'ordinaziun chantunala davart la protecziun da las auas
+vegn delegada a l'uffizi per la natira e l'ambient.
 Art. 7
 
-6. designaziun dals meds d'instrucziun obligatorics e permess
-(art. 22 da la lescha da scola; DG 421.000)
+Fatgs veterinars
+1. centers regiunals da rimnada
 1
-La cumpetenza da designar ils meds d'instrucziun tenor l'artitgel 22 da la lescha
-davart las scolas popularas dal chantun Grischun vegn delegada al departament.
-Art. 8
+La cumpetenza da determinar ils lieus dals centers regiunals da rimnada, las
+regiuns da rimnada e l'appartegnientscha da las vischnancas a las regiuns tenor
+l'artitgel 26 alinea 1 da la lescha chantunala davart ils fatgs veterinars 9) vegn
+delegada al departament.
 
-7. permissiun excepziunala per ils dumbers maximals e minimals en
-scolas primaras (art. 29 da la lescha da scola; DG 421.000)
+5)
+6)
+7)
+8)
+9)
+
+2
+
+DG 546.500
+DG 730.200
+DG 815.200
+DG 210.100
+DG 914.000
+
+170.340
+Art. 8
+2. elecziun da las veterinarias uffizialas e dals veterinaris uffizials
 1
-La cumpetenza da conceder ina permissiun excepziunala limitada tenor l'artitgel 29
-da la lescha davart las scolas popularas dal chantun Grischun vegn delegada a
-l'uffizi.
+La cumpetenza d'eleger las veterinarias uffizialas ed ils veterinaris uffizials tenor
+l'artitgel 3 alinea 2 litera b da la lescha chantunala davart ils fatgs veterinars 10) vegn
+delegada al departament.
 Art. 9
 
-8. cumissiun da cussegliaziun (art. 47 da la lescha da scola;
-DG 421.000)
+3. elecziun da la substituta u dal substitut da la veterinaria
+chantunala u dal veterinari chantunal
 1
-La cumpetenza da numnar cumissiuns da cussegliaziun tenor l'artitgel 47 da la
-lescha davart las scolas popularas dal chantun Grischun vegn delegada al
-departament.
+La cumpetenza d'eleger la substituta u il substitut da la veterinaria chantunala u dal
+veterinari chantunal tenor l'artitgel 3 alinea 2 litera a da la lescha chantunala davart
+ils fatgs veterinars11) vegn delegada al departament.
 Art. 10
-
-9. permissiun excepziunala per ils roms d'elecziun obligatorics
-(art. 15bis da l'ordinaziun executiva tar la lescha da scola;
-DG 421.010)
+Agid umanitar
 1
-La cumpetenza da conceder ina permissiun excepziunala tenor
-l'artitgel 15bis alinea 3 da l'ordinaziun executiva tar la lescha da scola vegn delegada
-al departament.
+La chanzlia chantunala decida davart la concessiun d'agid umanitar fin ad in import
+da 50 000 francs.
 
-2
+10)
+11)
 
-170.340
-Art. 11
-
-10. elecziun da l'inspectur da charn (art. 5 al. 1 da l'ordinaziun
-chantunala davart l'igiena da charn; DG 507.400)
-1
-La cumpetenza d'eleger l'inspectur da charn tenor l'artitgel 5 alinea 1 da
-l'ordinaziun davart l'igiena da charn vegn delegada al departament.
-Art. 12
-
-11. posts regiunals per intermediaziun da lavur (art. 3 al. 4 da
-l'ordinaziun executiva tar la lescha federala davart l'intermediaziun
-da lavur e l'emprest da persunal; DG 545.100)
-1
-La cumpetenza d'approvar posts regiunals per intermediaziun da lavur che vegnan
-endrizzads da vischnancas u da corporaziuns da vischnancas tenor
-l'artitgel 3 alinea 4 da l'ordinaziun executiva tar la lescha federala davart
-l'intermediaziun da lavur e l'emprest da persunal, vegn delegada al departament.
-Art. 13
-
-12. agid en cas spezials (art. 3 da l'ordinaziun executiva tar la lescha
-chantunala da sustegn; DG 546.260)
-1
-La cumpetenza da permetter – en cas singuls – contribuziuns fin 50 000 francs per
-agids en cas spezials tenor l'artitgel 3 da l'ordinaziun executiva tar la lescha
-chantunala da sustegn vegn delegada al departament.
-Art. 14
-
-13. posts privats da cussegliaziun per dumondas da gravidanza
-(art. 2 al. 1 e 4 da l'ordinaziun executiva tar la lescha federala davart
-ils posts da consultaziun per dumondas da gravidanza; DG 545.500)
-1
-La cumpetenza da renconuscher ils posts privats da cussegliaziun per dumondas da
-gravidanza e da concluder las cunvegnas correspundentas tenor l'artitgel 2 alinea 1
-da l'ordinaziun executiva tar la lescha federala davart ils posts da consultaziun per
-dumondas da gravidanza vegn delegada al departament.
-2
-La cumpetenza tenor l'artitgel 2 alinea 4 da l'ordinaziun executiva tar la lescha
-federala davart ils posts da consultaziun per dumondas da gravidanza, numnadamain
-da retrair la renconuschientscha, sche las premissas da renconuschientscha n'èn betg
-pli dadas, e quai fixond in termin adequat, vegn delegada al departament.
-Art. 14a *
-
-13a. promoziun da fusiuns da vischnancas (art. 14 al. 2 da la lescha
-davart la gulivaziun da finanzas; DG 730.200)
-1
-La cumpetenza da pajar contribuziuns da promoziun per projects e per studis tenor
-l'artitgel 14 alineas 2 e 3 da la lescha davart la gulivaziun da finanzas en il chantun
-Grischun vegn delegada al departament.
+DG 914.000
+DG 914.000
 
 3
-
-170.340
-Art. 15
-
-14. cumpetenza da dar permissiuns dal dretg da la protecziun da las
-auas (art. 5 lit. b OCPA; DG 815.200)
-1
-La cumpetenza da permetter excepziuns dal princip tenor l'artitgel 5 litera b da
-l'ordinaziun chantunala davart la protecziun da las auas, numnadamain da construir
-en zonas surbajegiadas dustanzas e correcziuns d'auas currentas en moda natirala,
-vegn delegada al departament.
-Art. 16
-15. agid umanitar
-1
-La chanzlia chantunala decida davart la concessiun d'agid umanitar fin ad ina
-summa da 50 000 francs.
-Art. 17
-Aboliziun dal dretg vertent
-1
-L'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments
-ed als uffizis dals 22 da december 19691) vegn abolida.
-Art. 18
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da schaner 2009.
-
-1)
-
-4
-
-CUL 1969, 542 e midadas tenor il register da la CUL
 
 170.340
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
-28-10-2008
-21-08-2012
-25-09-2012
-20-02-2018
+17-09-2019
+
+4
 
 Entrada en vigur
-01-01-2009
-01-10-2012
-01-11-2012
-01-07-2018
+01-10-2019
 
 Element
 relasch
-Art. 14a
-Art. 3 al. 1
-Art. 2
 
 Modificaziun
 emprima versiun
-integraziun
-midada
-aboliziun
 
 Publicaziun en la CUL
-2018-003
-
-5
+2019-021
 
 170.340
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-Art. 2
-Art. 3 al. 1
-Art. 14a
-
-6
 
 Conclus
-28-10-2008
-20-02-2018
-25-09-2012
-21-08-2012
+17-09-2019
 
 Entrada en vigur
-01-01-2009
-01-07-2018
-01-11-2012
-01-10-2012
+01-10-2019
 
 Modificaziun
 emprima versiun
-aboliziun
-midada
-integraziun
 
 Publicaziun en la CUL
-2018-003
--
+2019-021
+
+5
