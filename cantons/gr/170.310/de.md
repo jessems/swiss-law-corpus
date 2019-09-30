@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/50870/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/50872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. März 2018)
+Vom 24. Oktober 2006 (Stand 1. Oktober 2019)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -206,15 +206,18 @@ Beschluss
 30.06.2015
 26.09.2017
 27.02.2018
+17.09.2019
 
 Inkrafttreten
 01.01.2007
 01.01.2016
 01.01.2018
 01.03.2018
+01.10.2019
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -224,11 +227,13 @@ Erstfassung
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2015-021
 2017-035
 2018-004
+2019-021
 
 5
 
@@ -240,6 +245,7 @@ Erlass
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 6
 
@@ -248,15 +254,18 @@ Beschluss
 30.06.2015
 26.09.2017
 27.02.2018
+17.09.2019
 
 Inkrafttreten
 01.01.2007
 01.01.2016
 01.01.2018
 01.03.2018
+01.10.2019
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -265,12 +274,13 @@ AGS Fundstelle
 2015-021
 2017-035
 2018-004
+2019-021
 
 170.310-A1
 
 Anhang 1: Aufgabenbereiche und Gliederung der
 Departemente (Art. 10 und 11)
-(Stand 1. März 2018)
+(Stand 1. Oktober 2019)
 
 1. Aufgabenbereiche der Departemente und der Standeskanzlei
 
@@ -280,41 +290,45 @@ DEPARTEMENT FÜR VOLKSWIRTSCHAFT UND
 SOZIALES
 
 1.1.1. Volkswirtschaft
-a) Handelsregister und Grundbuch
-b) Landwirtschaft
-– Betriebsberatung
-– Strukturverbesserungen und Vermessungen
+a) Grundbuch
+– Grundbuchaufsicht
+– bäuerliches Bodenrecht
+– Grundstückserwerb durch Personen im Ausland
+b) Handelsregister
+c) Landwirtschaft
+– Agrarmassnahmen
+– Kantonale Fördermassnahmen
+– Strukturverbesserungen und ländliche Entwicklung
 – Lebensmittelsicherheit und Tiergesundheit
-– Plantahof
-c) Industrie, Gewerbe und Arbeit
-– Aufsicht über die Industrie, Gewerbe und Arbeit
+– Landwirtschaftliche Bildung und Beratung (Plantahof)
+d) Geoinformation und amtliche Vermessung
+e) Industrie, Gewerbe und Arbeit
+– Arbeitsbedingungen
+– Arbeitslosenversicherung und Arbeitsvermittlung
+– Arbeitsinspektorat (Gesundheitsschutz, Arbeitssicherheit)
 – Wirtschaftliche Landesversorgung
-– Arbeitsbeschaffung
-– Arbeitslosenversicherung
-– Preiskontrolle und Konsumentenschutz
-d) Tourismus
+– Preisbekanntgabe und Konsumkredit
+f) Tourismus
 – Fördermassnahmen
-– Gastwirtschaftsgewerbe
 – Schneesport- und Bergführerwesen
-– Luftseilbahnen und Skilifte
-e) Wirtschaftsförderung
+g) Wirtschaft
 – Fördermassnahmen
-– Entwicklungskonzepte
-– Standortmarketing
-f) Regionalpolitik
-– Fördermassnahmen
-– Statistik
-g) Raumentwicklung
+– Standortentwicklung
+– Regionalentwicklung
 1
 
 170.310-A1
+– Bestandespflege und Ansiedlungen
+h) Statistik und Register
+i) Raumentwicklung
 – Kantonale Raumordnungspolitik
 – Richt- und Nutzungsplanungen
 – Aufsicht kommunales Bau- und Planungswesen
 – Bauen ausserhalb der Bauzonen
-h) Wohnungsbau und Mietwesen
-i) Europafragen
-j) Welthandel
+j) Wohnungsbau und Mietwesen
+k) Seilbahnwesen
+l) Europafragen
+m) Welthandel
 
 1.1.2. Soziales
 a) Sozialhilfe
@@ -326,6 +340,7 @@ a) Sozialhilfe
 – Familienfragen
 – Opferhilfe/Kindesschutz
 – Suchthilfe
+– Koordination gegen häusliche Gewalt
 b) Sozialversicherungen
 – AHV-Ausgleichskasse
 – IV-Stelle
@@ -348,13 +363,13 @@ c) Bürger- und Zivilrecht
 – Einbürgerungen
 – Zivilstandswesen
 – Namensänderungen
+2
+
+170.310-A1
 – Adoptionen
 – Kindes- und Erwachsenenschutzrecht
 d) Anwalts- und Notariatswesen
 
-2
-
-170.310-A1
 1.2.2. Sicherheit
 a) Kantonspolizei
 – Allgemeine Polizeiaufgaben
@@ -366,13 +381,13 @@ b) Ausländerrecht
 – Integration
 – Asylwesen
 c) Pass- und Patentwesen
-d) Spielpolizei und Lotteriewesen
+d) Polizeiliche Aufsicht über die Kleinspiele
 e) Eich- und Messwesen
 f) Strassenverkehr
-– Fahrzeugsteuern
-– Führerprüfungen und Fahrzeugabnahmen
+– Verkehrssteuern
+– Führer- und Fahrzeugprüfungen
 – Sonderbewilligungen
-– Strafen und Massnahmen
+– Administrativmassnahmen
 g) Schifffahrt
 h) Gebäudeversicherung
 – Gebäudeversicherung
@@ -382,11 +397,12 @@ i) Feuerpolizei
 – Feuerbekämpfung
 j) Militär
 – Kreiskommando
-k) Zivilschutz
+k) Bevölkerungsschutz
+l) Zivilschutz
 – Bauten
 – Ausbildung
-l) Kantonale Sicherheitskooperation
-– Kantonale Leitungsorganisation für den Katastrophenfall
+m) Datenschutz
+n) Kantonale Sicherheitskooperation
 – Kantonaler Führungsstab
 – Gemeindeführungsstäbe
 
@@ -394,14 +410,20 @@ l) Kantonale Sicherheitskooperation
 a) Alters- und Pflegeheime
 – Beiträge
 – Planung
-b) Bestattungswesen
-c) Betäubungsmittel
-d) Gesundheitsförderung und Prävention
-e) Gesundheitspolizei
-– Aufsicht
+
 3
 
 170.310-A1
+b)
+c)
+d)
+e)
+
+Bestattungswesen
+Betäubungsmittel
+Gesundheitsförderung und Prävention
+Gesundheitspolizei
+– Aufsicht
 – Bewilligungen
 f) Gesundheitsschutz
 g) Heilmittel
@@ -433,7 +455,7 @@ b)
 c)
 d)
 
-Volksschule, Kindergarten und Sonderschulung
+Volksschule und Sonderschulung
 Mittelschulen und Tertiärbildung
 Berufsbildung und Berufsberatung
 Sport und Sportförderung
@@ -444,26 +466,27 @@ b)
 c)
 d)
 
+4
+
 Kultur und Sprachförderung
 Archäologie und Denkmalpflege
 Staatsarchiv und Kantonsbibliothek
 Kantonale Museen
 
+170.310-A1
 1.3.3. Umweltschutz
 a)
 b)
 c)
 d)
 e)
-4
 
 Natur und Landschaft
-Ökologie
 Wasser und Abwasser
-Abfall und Kies
-Luft, Lärm, Strahlen
+Abfall, Materialausbeutung und Boden
+Luft, Lärm, Strahlen und Klima
+Störfallvorsorge und Schadendienst
 
-170.310-A1
 1.4.
 
 DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
@@ -475,6 +498,9 @@ c) Finanzverwaltung
 – Finanz- und Rechnungswesen
 – Tresorerie
 – Stiftungsaufsicht
+– Versicherungswesen
+– Fachstelle IKS
+– Public Corporate Governance
 d) Personal
 e) Pensionskasse
 f) Steuern
@@ -484,12 +510,16 @@ f) Steuern
 – Gemeindesteuern
 – Unentgeltliche Rechtspflege (Stellungnahme vor Erteilung sowie Verpflichtung zur Rückforderung in verwaltungs-, zivil- und strafrechtlichen Verfahren)
 g) Informatik
-h) Bewertungen
+h) Immobilienbewertungen
 
 1.4.2. Gemeinden
 a) Gemeindeaufsicht
-b) Finanzausgleich für Gemeinden
+b) Gemeindereform
+c) Finanzausgleich für Gemeinden
 
+5
+
+170.310-A1
 1.5.
 
 BAU-, VERKEHRS- UND FORSTDEPARTEMENT
@@ -500,16 +530,13 @@ a) Strassenbau und -unterhalt
 – Strassenerhaltung
 – Oberbauleitung
 – Landerwerb und Administration
-b) Fluss- und Wildbachverbauung
+b) Wasserbau (Hochwasserschutz)
 c) Hochbau
 – Bauvorhaben
 – Bewirtschaftung für Immobilien
 
 1.5.2. Wasser und Energie
 a) Wasserkraftnutzung
-5
-
-170.310-A1
 b) Energienutzung und -beratung 1)
 c) Energieversorgung
 
@@ -521,34 +548,38 @@ b) Öffentlicher Verkehr
 c) Langsamverkehr
 d) Luftverkehr
 
-1.5.4. Wald
-a)
-b)
-c)
-d)
+1.5.4. Wald und Naturgefahren
+a) Multifunktionale Waldbewirtschaftung
+– Schutzwald
+– Lebensraum
+– Holznutzung
+– Planung und Erschliessung
+b) Umgang mit Naturgefahren
+c) Walderhaltung
+d) Forstorganisation und Schulung
 
-Waldbewirtschaftung
-Holzkette
-Walderhaltung
-Schutz vor Naturgefahren
+1.5.5. Jagd, Fischerei, Lebensraum- und Artenschutz
+a) Jagdaufsicht
+b) Jagdplanung
+c) Wildhege
+1)
 
-1.5.5. Jagd und Fischerei
-a)
-b)
-c)
+6
+
+Neue Bezeichnung „Energieeffizienz“, vgl. RB-Nr. 630 vom 22. Mai 2007
+
+170.310-A1
 d)
 e)
+f)
+g)
 
-Jagdaufsicht
-Jagdplanung
-Wildhege
 Fischereiaufsicht
 Fischereibewirtschaftung
+Fischereibetrieb
+Lebensraum- und Artenschutz
 
 1.6.
-
-STANDESKANZLEI
-
 a)
 b)
 c)
@@ -561,6 +592,8 @@ i)
 j)
 k)
 
+STANDESKANZLEI
+
 Allgemeine Stabsdienste für die Regierung
 Führungsunterstützung für die Regierung
 Informationsdienst für die Regierung
@@ -569,17 +602,10 @@ Koordination Electronic Government
 Politische Rechte
 Übersetzungsdienst für Regierung und kantonale Verwaltung
 Formelle Gesetzgebung
-Datenschutz
+Datenschutz (Aufsichtsstelle)
 Zentrale Dienste (Postdienst, Drucksachen und Materialdienst, Legalisationen)
 Protokolldienst für Anlässe der Regierung
 
-1)
-
-Neue Bezeichnung „Energieeffizienz“, vgl. RB-Nr. 630 vom 22. Mai 2007
-
-6
-
-170.310-A1
 2.
 
 Gliederung der Departemente und der Standeskanzlei
@@ -602,6 +628,9 @@ i) Sozialamt
 Dem Departement für Volkswirtschaft und Soziales ist zugewiesen:
 – Sozialversicherungsanstalt
 
+7
+
+170.310-A1
 2.2.
 
 DEPARTEMENT FÜR JUSTIZ, SICHERHEIT UND
@@ -619,9 +648,6 @@ h) Staatsanwaltschaft
 i) Kindes- und Erwachsenenschutzbehörden
 Dem Departement für Justiz, Sicherheit und Gesundheit sind zugewiesen:
 a) Psychiatrische Dienste Graubünden
-7
-
-170.310-A1
 b) Gebäudeversicherungsanstalt
 
 2.3.
@@ -641,32 +667,26 @@ a) Bildungszentrum Gesundheit und Soziales
 b) Pädagogische Hochschule
 c) Fachhochschule Graubünden
 
+8
+
+170.310-A1
 2.4.
 
 DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
 
 Das Departement für Finanzen und Gemeinden gliedert sich wie folgt:
 a) Departementssekretariat
-b) Amt für Immobilienbewertungen
+b) Amt für Immobilienbewertung
 c) Finanzverwaltung
 d) Personalamt
 e) Steuerverwaltung
 f) Amt für Informatik
 g) Amt für Gemeinden
-h) Finanzkontrolle
+h) Finanzkontrolle (administrativ zugeordnet)
 Dem Departement für Finanzen und Gemeinden sind zugewiesen:
 a) Pensionskasse Graubünden1
 b) Graubündner Kantonalbank2
 
-1
-2
-
-Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
-Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
-
-8
-
-170.310-A1
 2.5.
 
 BAU-, VERKEHRS- UND FORSTDEPARTEMENT
@@ -679,7 +699,7 @@ d) Tiefbauamt
 e) Amt für Wald und Naturgefahren
 f) Amt für Jagd und Fischerei
 Dem Bau-, Verkehrs- und Forstdepartement ist zugewiesen:
-– Bildungszentrum für Wald Maienfeld
+– Bildungszentrum Wald Maienfeld
 
 2.6.
 
@@ -688,9 +708,18 @@ STANDESKANZLEI
 Die Standeskanzlei gliedert sich wie folgt:
 a) Führungsunterstützung
 b) Allgemeine Dienste
+1
+2
+
+Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
+Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
+
+9
+
+170.310-A1
 c) Sekretariat Kanzleidirektion
 d) Ratssekretariat
 Der Standeskanzlei ist zugewiesen:
 – Datenschutzaufsichtsstelle
 
-9
+10

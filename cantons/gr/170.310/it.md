@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/50870/it"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/50872/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 marzo 2018)
+del 24 ottobre 2006 (stato 1 ottobre 2019)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -216,15 +216,18 @@ Decisione
 30.06.2015
 26.09.2017
 27.02.2018
+17.09.2019
 
 Entrata in vigore
 01.01.2007
 01.01.2016
 01.01.2018
 01.03.2018
+01.10.2019
 
 Elemento
 atto normativo
+Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
@@ -234,11 +237,13 @@ prima versione
 contenuto modificato
 contenuto modificato
 contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2015-021
 2017-035
 2018-004
+2019-021
 
 5
 
@@ -250,6 +255,7 @@ atto normativo
 Allegato 1
 Allegato 1
 Allegato 1
+Allegato 1
 
 6
 
@@ -258,15 +264,18 @@ Decisione
 30.06.2015
 26.09.2017
 27.02.2018
+17.09.2019
 
 Entrata in vigore
 01.01.2007
 01.01.2016
 01.01.2018
 01.03.2018
+01.10.2019
 
 Cambiamento
 prima versione
+contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
@@ -275,57 +284,61 @@ Rimando AGS
 2015-021
 2017-035
 2018-004
+2019-021
 
 170.310-A1
 
-Appendice 1: Settori di competenza e articolazione dei
+Allegato 1: Settori di competenza e articolazione dei
 Dipartimenti (art. 10 e 11)
-(Stato 1° marzo 2018)
+(Stato 1° ottobre 2019)
 
 1. Settori di competenza dei Dipartimenti e della Cancelleria
 dello Stato
-
 1.1.
 
 DIPARTIMENTO DELL'ECONOMIA PUBBLICA E
 SOCIALITÀ
 
 1.1.1. Economia pubblica
-a) Registro di commercio e registro fondiario
-b) Agricoltura
-– consulenza aziendale
-– miglioramento delle strutture e misurazioni
+a) Registro fondiario
+– vigilanza del registro fondiario
+– diritto fondiario rurale
+– acquisto di fondi da parte di persone all'estero
+b) Registro di commercio
+c) Agricoltura
+– misure agricole
+– misure di promozione cantonali
+– miglioramento delle strutture e sviluppo delle aree rurali
 – sicurezza delle derrate alimentari e salute degli animali
-– Plantahof
-c) Industria, arti e mestieri e lavoro
-– vigilanza sull'industria, le arti e mestieri e il lavoro
+– formazione e consulenza agraria (Plantahof)
+d) Geoinformazione e misurazione ufficiale
+e) Industria, arti e mestieri e lavoro
+– condizioni di lavoro
+– assicurazione contro la disoccupazione e servizio di collocamento
+– ispettorato del lavoro (protezione della salute, sicurezza sul lavoro)
 – approvvigionamento economico del Paese
-– occupazione
-– assicurazione contro la disoccupazione
-– controllo dei prezzi e protezione dei consumatori
-d) Turismo
+– indicazione dei prezzi e credito al consumo
+f) Turismo
 – misure di promozione
-– esercizi pubblici e alberghi
 – sport sulla neve e guide di montagna
-– funivie e scilift
-e) Incremento economico
+g) Economia
 – misure di promozione
-– concetti di sviluppo
-– marketing regionale
-f) Politica regionale
-– misure di promozione
-– statistica
+– sviluppo della piazza economica
+– sviluppo regionale
+– mantenimento imprese attive e nuovi insediamenti
+h) Statistica e registri
 1
 
 170.310-A1
-g) Sviluppo del territorio
+i) Sviluppo del territorio
 – politica cantonale d'assetto del territorio
 – pianificazioni direttrici e delle utilizzazioni
 – vigilanza sulla costruzione e pianificazione comunali
 – costruire fuori dalle zone edificabili
-h) Costruzione di abitazioni e locazione
-i) Questioni europee
-j) Commercio mondiale
+j) Costruzione di abitazioni e locazione
+k) Impianti a fune
+l) Questioni europee
+m) Commercio mondiale
 
 1.1.2. Socialità
 a) Assistenza sociale
@@ -337,6 +350,7 @@ a) Assistenza sociale
 – questioni familiari
 – aiuto alle vittime/protezione dell'infanzia
 – aiuto ai tossicodipendenti
+– coordinamento contro la violenza domestica
 b) Assicurazioni sociali
 – Cassa di compensazione AVS
 – Ufficio AI
@@ -376,27 +390,28 @@ b) Diritto degli stranieri
 – integrazione
 – asilo
 c) Passaporti e patenti
-d) Polizia dei giochi e lotterie
+d) Sorveglianza di polizia sui giochi di piccola estensione
 e) Verificazioni e misurazioni
 f) Circolazione stradale
 – imposte di circolazione
-– esami di guida e collaudo veicoli
-– autorizzazioni d'eccezione
-– pene e misure
+– esami di guida e collaudo di veicoli
+– permessi speciali
+– misure amministrative
 g) Navigazione
 h) Assicurazione fabbricati
-– assicurazione fabbricati
+– Assicurazione fabbricati
 – danni della natura
 i) Polizia del fuoco
 – prevenzione incendi
 – lotta antincendio
 j) Militare
 – Comando di circondario
-k) Protezione civile
+k) Protezione della popolazione
+l) Protezione civile
 – costruzioni
 – formazione
-l) Cooperazione cantonale per la sicurezza
-– organizzazione direttiva cantonale per i casi di catastrofe
+m) Protezione dei dati
+n) Cooperazione cantonale per la sicurezza
 – Stato maggiore cantonale di direzione
 – Stati maggiori comunali di direzione
 
@@ -408,10 +423,10 @@ b) Sepolture
 c) Stupefacenti
 d) Promozione della salute e prevenzione
 e) Polizia sanitaria
-– vigilanza
 3
 
 170.310-A1
+– vigilanza
 – autorizzazioni
 f) Tutela della salute
 g) Medicamenti
@@ -444,7 +459,7 @@ b)
 c)
 d)
 
-Scuola popolare, scuola dell'infanzia e scolarizzazione speciale
+Scuola popolare e istruzione scolastica speciale
 Scuole medie e formazione terziaria
 Formazione professionale e orientamento professionale
 Sport e promozione dello sport
@@ -469,10 +484,10 @@ e)
 4
 
 Natura e paesaggio
-Ecologia
 Acque e acque di scarico
-Rifiuti e ghiaia
-Aria, rumore, radiazioni
+Rifiuti, estrazione di inerti e suolo
+Aria, rumore, radiazioni e clima
+Prevenzione degli incidenti rilevanti e servizio avarie
 
 170.310-A1
 1.4.
@@ -486,6 +501,9 @@ c) Amministrazione delle finanze
 – finanze e contabilità
 – tesoreria
 – vigilanza sulle fondazioni
+– assicurazioni
+– servizio specializzato UICM
+– public corporate governance
 d) Personale
 e) Cassa pensioni
 f) Imposte
@@ -495,11 +513,12 @@ f) Imposte
 – imposte comunali
 – gratuito patrocinio (presa di posizione prima della concessione, nonché obbligo di rimborso in procedure amministrative, civili e penali)
 g) Informatica
-h) Valutazioni
+h) Valutazioni immobiliari
 
 1.4.2. Comuni
-a) vigilanza sui comuni
-b) perequazione finanziaria per i comuni
+a) Vigilanza sui comuni
+b) Riforma dei comuni
+c) Perequazione finanziaria per i comuni
 
 1.5.
 
@@ -512,17 +531,16 @@ a) Costruzione e manutenzione strade
 – manutenzione delle strade
 – direzione generale dei lavori
 – acquisto terreni e amministrazione
-b) Arginature fiumi e torrenti
+b) Opere idrauliche (protezione contro le piene)
 c) Edilizia
 – progetti di costruzione
 – gestione di immobili
-
-1.5.2. Acqua ed energia
-a) Sfruttamento della forza idrica
 5
 
 170.310-A1
-b) Sfruttamento dell'energia e consulenza energetica 1)
+1.5.2. Acqua ed energia
+a) Sfruttamento della forza idrica
+b) Sfruttamento dell'energia e consulenza energetica 1))
 c) Approvvigionamento energetico
 
 1.5.3. Trasporti
@@ -533,29 +551,32 @@ b) Trasporti pubblici
 c) Traffico non motorizzato
 d) Traffico aereo
 
-1.5.4. Bosco
-a)
-b)
-c)
-d)
+1.5.4. Foreste e pericoli naturali
+a) Gestione forestale multifunzionale
+– bosco di protezione
+– spazio vitale
+– sfruttamento del legno
+– pianificazione e allacciamenti
+b) Gestione dei pericoli naturali
+c) Conservazione del bosco
+d) Organizzazione forestale e istruzione
 
-Gestione forestale
-Catena del legno
-Conservazione del bosco
-Protezione dai pericoli naturali
-
-1.5.5. Caccia e pesca
+1.5.5. Caccia, pesca, protezione degli spazi vitali e delle specie
 a)
 b)
 c)
 d)
 e)
+f)
+g)
 
 Vigilanza sulla caccia
 Pianificazione della caccia
 Cura della selvaggina
 Vigilanza sulla pesca
 Gestione della pesca
+Attività di pesca
+Protezione degli spazi vitali e delle specie
 
 1.6.
 
@@ -568,10 +589,6 @@ d)
 e)
 f)
 g)
-h)
-i)
-j)
-k)
 
 Servizi generali di stato maggiore per il Governo
 Sostegno al Governo nella direzione
@@ -580,10 +597,6 @@ Coordinamento delle relazioni esterne
 Coordinamento electronic government
 Diritti politici
 Servizio traduzioni per il Governo e l'Amministrazione cantonale
-Legislazione formale
-Protezione dei dati
-Servizi centrali (servizio postale, servizio stampati e materiale, legalizzazioni)
-Servizio protocollare per incontri del Governo
 
 1)
 
@@ -592,6 +605,16 @@ Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 maggio 2007
 6
 
 170.310-A1
+h)
+i)
+j)
+k)
+
+Legislazione formale
+Protezione dei dati (organo di sorveglianza)
+Servizi centrali (servizio postale, servizio stampati e materiale, legalizzazioni)
+Servizio protocollare per incontri del Governo
+
 2.
 
 Articolazione dei Dipartimenti e della Cancelleria dello
@@ -628,7 +651,7 @@ e) Ufficio della circolazione
 f) Ufficio del militare e della protezione civile
 g) Ufficio dell'igiene pubblica
 h) Procura pubblica
-i) autorità di protezione dei minori e degli adulti
+i) Autorità di protezione dei minori e degli adulti
 
 7
 
@@ -661,21 +684,24 @@ DIPARTIMENTO DELLE FINANZE E DEI COMUNI
 
 Il Dipartimento delle finanze e dei comuni si articola come segue:
 a) Segretariato del Dipartimento
-b) Ufficio per le valutazioni ufficiali
+b) Ufficio per le valutazioni immobiliari
 c) Amministrazione delle finanze
 d) Ufficio del personale
 e) Amministrazione delle imposte
 f) Ufficio d'informatica
 g) Ufficio per i comuni
-h) Controllo delle finanze
+h) Controllo delle finanze (attribuito dal punto di vista amministrativo)
+Al Dipartimento delle finanze e dei comuni sono attribuiti:
+a) Cassa pensioni dei Grigioni1
+b) Banca Cantonale Grigione1
+1
 
 8
 
-170.310-A1
-Al Dipartimento delle finanze e dei comuni sono attribuiti:
-a) Cassa Pensioni dei Grigioni1
-b) Banca Cantonale Grigione2
+Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali
+(CSC 180.100)
 
+170.310-A1
 2.5.
 
 DIPARTIMENTO COSTRUZIONI, TRASPORTI E
@@ -705,10 +731,7 @@ Alla Cancelleria dello Stato è attribuito:
 
 1
 
-Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali (CSC
-180.100)
-2
-Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali (CSC
-180.100)
+Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali
+(CSC 180.100)
 
 9
