@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/129061/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/129064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ h. Werk- und Lagerplätze in Industriezonen, soweit sie nicht mehr
 als 1/5 der vermarkten Grundstücksfläche belegen,
 42
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 1
 
@@ -139,7 +139,7 @@ Höhenkoten, wobei eingetragen sein müssen:
 – die Dachaufbauten und Dacheinschnitte,
 – die Treppen- und Gangbreiten,
 – die Boden- und Fensterflächen sowie die lichten Höhen,
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 3
 
@@ -230,7 +230,7 @@ formelle und materielle Koordination der Beurteilungen, für widerspruchsfreie E
 nicht erheblich sind. Solche Nebenbewilligungen können ergänzenden
 Verfahren vorbehalten werden.19
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 5
 
@@ -317,7 +317,7 @@ und Quartiererhaltungszonen,
 e. unwesentliche Verkleinerungen des Gebäudegrundrisses und des
 Baukubus,
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 7
 
@@ -406,7 +406,7 @@ die Behandlungsfrist endet.
 3 Bei Vorhaben, die einen besonderen Untersuchungsaufwand erfordern, kann die zum Entscheid zuständige Stelle innert der Behandlungsfrist von 30 Tagen anordnen, dass die kantonale Beurteilung
 innert der Fristen für das ordentliche Verfahren erfolgt. Die beantragende Stelle orientiert die kantonale Leitstelle und die örtliche Baubehörde bzw., falls diese nicht am Verfahren beteiligt ist, die Gesuchstellenden darüber.
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 9
 
@@ -500,7 +500,7 @@ LS 700.1.
 25 Fassung gemäss RRB vom 14. Juni 2005 (OS 60, 232). In Kraft seit 1. Juli 2005.
 2
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 11
 
@@ -549,6 +549,8 @@ seit 1. März 2017.
 seit 1. Juni 2018.
 45 Fassung gemäss RRB vom 14. März 2018 (OS 73, 183; ABl 2018-03-23). In Kraft
 seit 1. Juli 2018.
+46 Fassung gemäss RRB vom 10. Juli 2019 (OS 74, 504; ABl 2019-07-19). In Kraft
+seit 1. Oktober 2019.
 
 12
 
@@ -590,7 +592,7 @@ Spalte 5:
 30 Tagen gemäss § 19 BVV gilt, soweit nicht die Behandlung innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen aufgrund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 13
 
@@ -696,7 +698,7 @@ einer überkommunalen Schutzanordnung
 
 1.431
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 Zum Entscheid
 zuständige Stelle
@@ -901,7 +903,7 @@ Bodenauftrag, Bodenabtrag oder Bodenverbrauch
 1.8.1 auf mehr als 500 m2 Fläche
 1.8.2
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 2
 
@@ -1137,7 +1139,7 @@ x
 Bauten und Anlagen mit besonderen Problemen hinsichtlich Luftreinhaltung
 und Energie25
 
-4.131 Stationäre Anlagen gemäss Art. 2 Abs. 1 LRV14 der
+4.146 Stationäre Anlagen gemäss Art. 2 Abs. 1 LRV14 der
 Industrie, des Gewerbes und der Landwirtschaft
 (ausserhalb der Städte Zürich und Winterthur)
 mit erheblichen Auswirkungen bezüglich ihrer
@@ -1149,6 +1151,9 @@ Luftreinhaltung, wie Anlagen folgender Bereiche:
 – Entsorgung und Recycling
 – Lebensmittelverarbeitung
 – Steine und Erden
+Darunter fallen nicht Gaststätten, Betriebe der
+Holzbearbeitung, farbanwendende Betriebe
+und Druckereien.
 4.233 Grossfeuerungsanlagen (über 1000 kW
 Feuerungswärmeleistung), stationäre Verbrennungsmotoren, Feststofffeuerungen
 mit einer Feuerungswärmeleistung über 70 kW
@@ -1159,7 +1164,7 @@ bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung
 4.331 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 §
 19
@@ -1364,7 +1369,7 @@ AFV (Stab)
 AFV/
 (BAZL)
 
-1. 7. 18 - 101
+1. 10. 19 - 106
 
 21
 
