@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/27758/fr"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/27760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
 
 480.11
 Règlement sur les affaires culturelles (RAC)
-du 10.12.2007 (version entrée en vigueur le 01.06.2019)
+du 10.12.2007 (version entrée en vigueur le 01.10.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 24 mai 1991 sur les affaires culturelles (LAC);
@@ -282,7 +282,8 @@ f)
 de contribuer à des projets ciblés et temporaires d'importance cantonale
 visant à développer en particulier les liens entre la culture et les domaines de l'économie, de la science et de l'innovation, de la société et
 du tourisme, lesquels répondent à la stratégie culturelle du Conseil
-d'Etat.
+d'Etat;
+g) de promouvoir la relève d'artistes de talent (art. 34a ss).
 
 6
 
@@ -513,6 +514,115 @@ La demande doit être adressée à la Direction, accompagnée d'un projet et
 d'un devis.
 2
 L'article 31 est applicable par analogie.
+2.9
+
+Programme «sports-arts-formation»
+
+Art. 34a But et organisation
+1
+L'Etat met en œuvre un programme «sports-arts-formation», piloté par le
+Service du sport, permettant aux jeunes artistes de talent de concilier leur formation scolaire et la pratique d'un art de haut niveau.
+2
+La Direction détermine la procédure d'admission, les mesures ainsi que l'organisation du programme.
+3
+Les mesures scolaires du programme ressortissent à la législation scolaire.
+Art. 34b Conditions d'admission
+1
+Le programme est, en principe, réservé aux élèves du degré secondaire, pratiquant un art reconnu par la Direction.
+2
+Peuvent être admis au programme les jeunes artistes de talent qui remplissent en outre les conditions suivantes:
+a) être affiliés à une formation préprofessionnelle reconnue par la Direction;
+b) avoir atteint un haut niveau artistique selon les critères fixés par le Service de la culture;
+c) exercer leur art à concurrence de dix heures de pratique hebdomadaires
+au minimum;
+11
+
+480.11
+
+Affaires culturelles – R
+
+d)
+e)
+
+présenter des résultats scolaires suffisants;
+attester un suivi médical.
+
+Art. 34c Demande
+1
+La demande doit être adressée au Service du sport jusqu'au 15 février précédant l'année scolaire suivante.
+2
+Après avoir consulté le Service de la culture, le Service du sport examine si
+toutes les conditions de l'article 34b sont remplies et transmet son préavis à la
+direction d'école compétente.
+Art. 34d Décision
+1
+La direction de l'école décide de l'admission d'un ou d'une élève au programme, en tenant compte du préavis du Service du sport.
+2
+Elle est habilitée à conclure une convention avec la personne admise, fixant
+les mesures convenues, les devoirs spécifiques relatifs au suivi scolaire et à la
+pratique de l'art ainsi que les conséquences possibles de leur inobservation.
+3
+La décision d'admission au programme n'est valable que pour la durée d'une
+année scolaire et peut être renouvelée, le cas échéant, si les conditions fixées
+par l'article 34b sont remplies et si les engagements de la convention ont été
+pleinement respectés.
+Art. 34e
+
+Prise en charge de frais d'écolage dans un autre canton – Conditions
+1
+Lorsque, à défaut de structures de formation artistique cantonales reconnues
+par la Direction, le lieu de formation, à haut niveau, à un art se situe dans un
+autre canton, l'Etat peut contribuer aux frais d'école de jeunes artistes de talent.
+2
+Peuvent bénéficier d'une aide selon l'alinéa 1 les jeunes artistes de talent qui
+remplissent en outre les conditions suivantes:
+a) être affiliés à une formation préprofessionnelle reconnue par la Direction;
+b) avoir atteint un haut niveau artistique selon les critères fixés par le Service de la culture;
+c) exercer leur art à concurrence de dix heures de pratique hebdomadaires
+au minimum;
+d) présenter des résultats scolaires suffisants;
+e) remplir les conditions d'admission du canton de domicile et du canton
+d'accueil pour le degré scolaire correspondant;
+
+12
+
+480.11
+
+Affaires culturelles – R
+
+f)
+g)
+h)
+
+être domiciliés légalement dans le canton de Fribourg depuis deux ans;
+attester un suivi médical;
+démontrer que leurs possibilités financières ou celles de leurs parents,
+de leur conjoint ou conjointe ou de leur partenaire enregistré-e et
+d'autres personnes légalement tenues à leur entretien ne suffisent pas à
+couvrir les frais d'écolage dans un autre canton.
+3
+Sont réservées les conditions particulières des conventions scolaires régionales et intercantonales en matière de fréquentation d'une école dans un canton autre que celui de domicile.
+Art. 34f
+
+Prise en charge de frais d'écolage dans un autre canton – Demande
+1
+La demande doit être adressée au Service du sport, jusqu'au 15 février précédant l'année scolaire suivante.
+2
+Après avoir consulté le Service de la culture, le Service du sport examine si
+toutes les conditions de l'article 34e sont remplies et transmet son préavis à la
+Direction.
+Art. 34g
+
+Prise en charge de frais d'écolage dans un autre canton – Décision
+1
+La Direction décide du principe et du montant de la prise en charge des frais
+d'écolage dans un autre canton.
+2
+Le montant de l'aide ne peut pas dépasser les contributions cantonales fixées
+par les conventions scolaires régionales et intercantonales en matière de fréquentation d'une école dans un canton autre que celui de domicile pour le degré scolaire et la filière de formation correspondants.
+3
+La décision de participation aux frais d'écolage n'est valable que pour la durée d'une année solaire et peut être renouvelée, le cas échéant, si toutes les
+conditions de l'article 34e sont remplies.
 3
 
 Dispositions finales
@@ -526,7 +636,7 @@ Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1er janvier 2008.
 
-11
+13
 
 480.11
 
@@ -548,6 +658,15 @@ Elément touché
 27.06.2017
 28.05.2019
 28.05.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 
 Acte
 Art. 15
@@ -561,6 +680,15 @@ Art. 12
 Art. 4a
 Art. 15 al. 1, e)
 Art. 15 al. 1, f)
+Art. 15 al. 1, g)
+Section 2.9
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 34f
+Art. 34g
 
 Type de
 modification
@@ -576,6 +704,15 @@ modifié
 introduit
 introduit
 introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -591,6 +728,15 @@ vigueur
 01.07.2017
 01.06.2019
 01.06.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 
 Source (ROF depuis 2002)
 
@@ -606,8 +752,16 @@ vigueur
 01.10.2011
 01.06.2019
 01.06.2019
+01.10.2019
 01.07.2010
 01.01.2011
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 
 Source (ROF depuis 2002)
 
@@ -623,6 +777,15 @@ Source (ROF depuis 2002)
 2017_058
 2019_037
 2019_037
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
 
 Tableau des modifications – Par article
 Elément touché
@@ -636,8 +799,16 @@ Art. 15
 Art. 15
 Art. 15 al. 1, e)
 Art. 15 al. 1, f)
+Art. 15 al. 1, g)
 Art. 18
 Art. 25
+Section 2.9
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 34f
 
 Type de
 modification
@@ -651,8 +822,16 @@ modifié
 modifié
 introduit
 introduit
+introduit
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Adoption
 10.12.2007
@@ -665,10 +844,18 @@ Adoption
 13.09.2011
 28.05.2019
 28.05.2019
+24.09.2019
 21.09.2010
 22.02.2011
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 
-12
+14
 
 2007_119
 2017_058
@@ -680,5 +867,35 @@ Adoption
 2011_073
 2019_037
 2019_037
+2019_077
 2010_097
 2011_016
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+
+480.11
+
+Affaires culturelles – R
+Elément touché
+Art. 34g
+
+Type de
+modification
+introduit
+
+Adoption
+24.09.2019
+
+15
+
+Entrée en
+vigueur
+01.10.2019
+
+Source (ROF depuis 2002)
+2019_077

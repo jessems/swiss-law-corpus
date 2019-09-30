@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/27758/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/27760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
 
 480.11
 Reglement über die kulturellen Angelegenheiten (KAR)
-vom 10.12.2007 (Fassung in Kraft getreten am 01.06.2019)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.10.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 24. Mai 1991 über die kulturellen Angelegenheiten (KAG);
@@ -265,29 +265,30 @@ sich an bestimmten, befristeten Projekten von kantonaler Bedeutung zu
 beteiligen, die vor allem darauf abzielen, die Beziehungen zwischen
 Kultur und den Bereichen Wirtschaft, Wissenschaft und Innovation,
 Gesellschaft und Tourismus zu vertiefen, und die im Einklang mit der
-Kulturstrategie des Staatsrats stehen.
+Kulturstrategie des Staatsrats stehen;
+g) Nachwuchskünstlerinnen und Nachwuchskünstler zu fördern (Art. 34a
+ff.).
 Art. 16
 Finanzierungsmittel
 1
 Der Fonds wird gespeist durch:
-a) freiwillige Leistungen nach Artikel 34a des Gesetzes vom 6. Juni 2000
-über die direkten Kantonssteuern;
-b)
-c)
+a)
 
-den Ertrag seines Vermögens;
-alle weiteren Mittel, die ihm zugewiesen werden können.
+freiwillige Leistungen nach Artikel 34a des Gesetzes vom 6. Juni 2000
+über die direkten Kantonssteuern;
+
 6
 
 480.11
 
 Kulturelle Angelegenheiten – R
 
+b) den Ertrag seines Vermögens;
+c) alle weiteren Mittel, die ihm zugewiesen werden können.
+2
 In den Fonds können Zuwendungen fliessen, deren Verwendung von den
 Schenkenden vorgeschlagen wird. Hierfür ist die Zustimmung der Direktion
 erforderlich. Sie holt vorgängig die Stellungnahme der Kommission für kulturelle Angelegenheiten ein.
-2
-
 Art. 17
 Verfahren
 1
@@ -327,8 +328,6 @@ Die Verhandlungen werden in einem Protokoll festgehalten.
 4
 Sie entscheidet mit der Mehrheit der anwesenden Mitglieder. Die Präsidentin oder der Präsident stimmt mit; bei Stimmengleichheit hat sie oder er den
 Stichentscheid. Ein Mitglied kann eine geheime Abstimmung verlangen.
-5
-Die Kommission entscheidet aufgrund des eingereichten Dossiers. Ausnahmsweise kann sie die Gesuchstellerinnen oder -steller anhören.
 
 7
 
@@ -336,9 +335,11 @@ Die Kommission entscheidet aufgrund des eingereichten Dossiers. Ausnahmsweise ka
 
 Kulturelle Angelegenheiten – R
 
+Die Kommission entscheidet aufgrund des eingereichten Dossiers. Ausnahmsweise kann sie die Gesuchstellerinnen oder -steller anhören.
+6
 Sie kann mit der Zustimmung der Direktion eine oder mehrere Fachpersonen beiziehen. Die Direktion entscheidet über eine allfällige Entschädigung
 der Fachpersonen.
-6
+5
 
 2.6 Stipendium zur Förderung literarischen Schaffens
 Art. 21
@@ -500,6 +501,112 @@ Das Gesuch muss zusammen mit den Plänen und einem Kostenvoranschlag
 bei der Direktion eingereicht werden.
 2
 Der Artikel 31 ist sinngemäss anwendbar.
+2.9
+
+Förderprogramm «Sport-Kunst-Ausbildung»
+
+Art. 34a Zweck und Organisation
+1
+Der Staat schafft ein Förderprogramm «Sport-Kunst-Ausbildung» unter der
+Leitung des Amts für Sport, das jungen Kunsttalenten erlauben soll, ihre
+schulische Ausbildung mit der Ausübung einer Kunst auf hohem Niveau zu
+verbinden.
+2
+Die Direktion legt das Zulassungsverfahren, die Massnahmen und die Organisation des Förderprogramms fest.
+3
+Die schulischen Massnahmen des Förderprogramms werden in der Schulgesetzgebung geregelt.
+Art. 34b Zulassungsbedingungen
+1
+Grundsätzlich ist das Förderprogramm den Schülerinnen und Schülern der
+Sekundarstufe vorbehalten, die eine von der Direktion anerkannte Kunst ausüben.
+2
+Zum Förderprogramm zugelassen werden können junge Kunsttalente, sofern sie ausserdem folgende Voraussetzungen erfüllen:
+a) Sie absolvieren einen von der Direktion anerkannten berufsvorbereitenden Bildungsgang.
+b) Sie erreichen das erforderliche künstlerische Leistungsniveau nach den
+vom Amt für Kultur festgelegten Kriterien.
+c) Sie üben ihre Kunst während mindestens zehn Stunden pro Woche aus.
+11
+
+480.11
+
+Kulturelle Angelegenheiten – R
+
+d)
+e)
+
+Sie erzielen genügende Schulresultate.
+Sie werden nachweislich medizinisch betreut.
+
+Art. 34c Gesuch
+1
+Das Gesuch muss jeweils bis zum 15. Februar vor Beginn des folgenden
+Schuljahres an das Amt für Sport gerichtet werden.
+2
+Nach Rücksprache mit dem Amt für Kultur prüft das Amt für Sport, ob alle
+Voraussetzungen gemäss Artikel 34b erfüllt sind, und teilt seine Stellungnahme der zuständigen Schuldirektion mit.
+Art. 34d Entscheid
+1
+Die Schuldirektion entscheidet unter Berücksichtigung der Stellungnahme
+des Amtes für Sport über die Zulassung einer Schülerin oder eines Schülers
+zum Förderprogramm.
+2
+Sie kann mit der zugelassenen Person eine Vereinbarung abschliessen, in
+der die vorgesehenen Massnahmen, die besonderen Pflichten beim Schulbesuch und bei der Ausübung der Kunst sowie die möglichen Folgen einer
+Missachtung dieser Pflichten festgelegt werden.
+3
+Der Entscheid über die Zulassung zum Programm ist nur für ein Schuljahr
+gültig und kann gegebenenfalls verlängert werden, wenn alle Voraussetzungen gemäss Artikel 34b erfüllt sind und die Verpflichtungen der Vereinbarung vollumfänglich eingehalten wurden.
+Art. 34e
+
+Übernahme von Schulkosten in einem anderen Kanton – Voraussetzungen
+1
+Befindet sich der Ausübungsort einer Kunst auf hohem Niveau in einem
+anderen Kanton, da im Kanton Freiburg keine von der Direktion anerkannten
+künstlerischen Ausbildungsstrukturen vorhanden sind, so kann der Staat Beiträge an die Schulkosten von jungen Kunsttalenten leisten.
+2
+Einen Beitrag gemäss Absatz 1 können junge Kunsttalente erhalten, die ausserdem folgende Voraussetzungen erfüllen:
+a) Sie absolvieren einen von der Direktion anerkannten berufsvorbereitenden Bildungsgang.
+b) Sie erreichen das erforderliche künstlerische Leistungsniveau nach den
+vom Amt für Kultur festgelegten Kriterien.
+c) Sie üben ihre Kunst während mindestens zehn Stunden pro Woche aus.
+d) Sie erzielen genügende Schulresultate.
+e) Sie erfüllen die Zulassungsvoraussetzungen des Wohnsitzkantons und
+des Aufnahmekantons für die entsprechende Schulstufe.
+12
+
+480.11
+
+Kulturelle Angelegenheiten – R
+
+f)
+
+Sie haben ihren gesetzlichen Wohnsitz seit zwei Jahren im Kanton Freiburg.
+g) Sie werden nachweislich medizinisch betreut.
+h) Die finanziellen Möglichkeiten der gesuchstellenden Person, ihrer Eltern, ihres Ehegatten oder ihrer Ehegattin, ihres eingetragenen Partners
+oder ihrer eingetragenen Partnerin oder anderer gesetzlich zu ihrem Unterhalt verpflichteter Personen reichen nachweislich nicht aus, um die
+Schulkosten in einem anderen Kanton zu decken.
+3
+Vorbehalten sind die besonderen Bestimmungen der regionalen und interkantonalen Schulvereinbarungen über den Schulbesuch ausserhalb des
+Wohnsitzkantons.
+Art. 34f Übernahme von Schulkosten in einem anderen Kanton – Gesuch
+1
+Das Gesuch muss jeweils bis zum 15. Februar vor Beginn des folgenden
+Schuljahres an das Amt für Sport gerichtet werden.
+2
+Nach Rücksprache mit dem Amt für Kultur prüft das Amt für Sport, ob alle
+Voraussetzungen gemäss Artikel 34e erfüllt sind, und teilt seine Stellungnahme der Direktion mit.
+Art. 34g
+
+Übernahme von Schulkosten in einem anderen Kanton – Entscheid
+1
+Die Direktion entscheidet über den Grundsatz der Beitragsleistung und die
+Höhe des Beitrags an die Schulkosten in einem anderen Kanton.
+2
+Der Beitrag darf die Kantonsbeiträge für die entsprechende Schulstufe oder
+den entsprechenden Ausbildungsgang, die in den regionalen und interkantonalen Schulvereinbarungen für den Schulbesuch ausserhalb des Wohnkantons festgelegt werden, nicht überschreiten.
+3
+Der Entscheid über die Beitragsleistung an die Schulkosten ist nur für ein
+Schuljahr gültig und kann gegebenenfalls verlängert werden, wenn alle Voraussetzungen gemäss Artikel 34e erfüllt sind.
 3 Schlussbestimmungen
 Art. 35
 Aufhebung bisherigen Rechts
@@ -509,8 +616,7 @@ Art. 36
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2008 in Kraft.
-
-11
+13
 
 480.11
 
@@ -529,6 +635,15 @@ Beschluss
 27.06.2017
 28.05.2019
 28.05.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 
 Berührtes Element
 Erlass
@@ -543,6 +658,15 @@ Art. 12
 Art. 4a
 Art. 15 Abs. 1, e)
 Art. 15 Abs. 1, f)
+Art. 15 Abs. 1, g)
+Abschnitt 2.9
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 34f
+Art. 34g
 
 Änderungstyp
 Grunderlass
@@ -557,6 +681,15 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2008
@@ -571,6 +704,15 @@ Inkrafttreten
 01.07.2017
 01.06.2019
 01.06.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 
 Quelle (ASF seit 2002)
 2007_119
@@ -585,6 +727,15 @@ Quelle (ASF seit 2002)
 2017_058
 2019_037
 2019_037
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
 
 Inkrafttreten
 01.01.2008
@@ -597,8 +748,17 @@ Inkrafttreten
 01.10.2011
 01.06.2019
 01.06.2019
+01.10.2019
 01.07.2010
 01.01.2011
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 
 Quelle (ASF seit 2002)
 2007_119
@@ -611,8 +771,17 @@ Quelle (ASF seit 2002)
 2011_073
 2019_037
 2019_037
+2019_077
 2010_097
 2011_016
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
+2019_077
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -626,8 +795,17 @@ Art. 15
 Art. 15
 Art. 15 Abs. 1, e)
 Art. 15 Abs. 1, f)
+Art. 15 Abs. 1, g)
 Art. 18
 Art. 25
+Abschnitt 2.9
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 34f
+Art. 34g
 
 Änderungstyp
 Grunderlass
@@ -640,8 +818,17 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 10.12.2007
@@ -654,7 +841,22 @@ Beschluss
 13.09.2011
 28.05.2019
 28.05.2019
+24.09.2019
 21.09.2010
 22.02.2011
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 
-12
+14
+
+480.11
+
+Kulturelle Angelegenheiten – R
+
+15
