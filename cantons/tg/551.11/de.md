@@ -1,18 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "551.11"
-title: "Verordnung des Regierungsrates zum Polizeigesetz"
+title: "Polizeiverordnung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/93176/de"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/93178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18545"
 format: "pdf"
 ---
 
 551.11
 
-Verordnung des Regierungsrates zum Polizeigesetz
-vom 19. Juni 2012 (Stand 1. Juli 2012)
+Polizeiverordnung * (PolV)
+vom 19. Juni 2012 (Stand 1. Oktober 2019)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -53,14 +53,16 @@ ihrer Weisungen.
 1
 
 551.11
-
-RRV zum Polizeigesetz
-
 § 4
+
+PolV
+
 Vorrang der Hilfestellung
-1 Die Kantonspolizei gibt den Hilfestellungen und der Gefahrenabwehr grundsätzlich
+
+Die Kantonspolizei gibt den Hilfestellungen und der Gefahrenabwehr grundsätzlich
 Vorrang vor der Strafverfolgung, insbesondere wenn das Leben oder die Gesundheit
 von Menschen oder hochwertige Sachgüter bedroht sind.
+1
 
 2. Organisation
 § 5
@@ -90,7 +92,7 @@ Medien- und Öffentlichkeitsarbeit
 
 2
 
-RRV zum Polizeigesetz
+PolV
 
 551.11
 
@@ -118,7 +120,7 @@ Personen und Sachen auf und in den Gewässern zuständig.
 § 14
 Arbeitszeit
 1 Die Arbeitszeit der Mitarbeiterinnen und Mitarbeiter der Kantonspolizei berücksichtigt die besonderen Verhältnisse des polizeilichen Betriebes.
-2 Das Arbeitszeitmodell für die Polizistinnen und Polizisten sowie die Zivilangestell ten mit polizeilichen Aufgaben trägt den Besonderheiten des Polizeidienstes mit
+2 Das Arbeitszeitmodell für die Polizistinnen und Polizisten sowie die Zivilangestellten mit polizeilichen Aufgaben trägt den Besonderheiten des Polizeidienstes mit
 Nacht-, Wochenend- und Feiertagsdienst Rechnung.
 § 15
 Versetzung
@@ -131,13 +133,16 @@ SR 520.1
 3
 
 551.11
-
-RRV zum Polizeigesetz
-
 § 16
+
+PolV
+
 Nebenerwerb
-1 Die Ausübung eines Nebenerwerbes ist der vorgesetzten Stelle mitzuteilen und bedarf der schriftlichen Bewilligung der Polizeikommandantin oder des Polizeikommandanten.
+
+Die Ausübung eines Nebenerwerbes ist der vorgesetzten Stelle mitzuteilen und bedarf der schriftlichen Bewilligung der Polizeikommandantin oder des Polizeikommandanten.
 2 Die Bewilligung wird nicht erteilt, wenn der Nebenerwerb mit dem Anstellungsverhältnis bei der Kantonspolizei nicht vereinbar ist oder den Polizeidienst beeinträchtigt.
+1
+
 § 17
 Dienstweg
 1 Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei halten sich in dienstlichen
@@ -173,7 +178,7 @@ Chef des Departementes folgendes Versprechen ab:
 
 4
 
-RRV zum Polizeigesetz
+PolV
 
 551.11
 
@@ -184,14 +189,16 @@ streng an die Wahrheit zu halten, die Rechte der Bürgerinnen und Bürger zu ach
 und zu schützen, über dienstliche Verrichtungen und Wahrnehmungen verschwiegen
 zu sein und meine ganze Kraft zur Erledigung meiner Aufgaben einzusetzen.»
 § 21
-Zivilangestellte mit polizeilichen Aufgaben
-1 Zivilangestellte mit polizeilichen Aufgaben werden von der Polizeikommandantin
-oder vom Polizeikommandanten in Pflicht genommen.
+
+Zivilangestellte mit polizeilichen Aufgaben und Polizistinnen und Polizisten in Ausbildung *
+1 Zivilangestellte mit polizeilichen Aufgaben und Polizistinnen und Polizisten in
+Ausbildung werden von der Polizeikommandantin oder vom Polizeikommandanten
+in Pflicht genommen. *
 § 22
 Altersbedingte Beendigung des Dienstverhältnisses
 1 Das Dienstverhältnis von Polizistinnen und Polizisten endet grundsätzlich auf Ende
 des Monats, in welchem das 60. Altersjahr vollendet wird.
-2 Auf Wunsch der Polizistinnen oder Polizisten und im Einvernehmen mit dem Poli zeikommando endet das Dienstverhältnis spätestens am Ende des Monats, in welchem das 62. Altersjahr vollendet wird. Das Departement kann auf entsprechenden
+2 Auf Wunsch der Polizistinnen oder Polizisten und im Einvernehmen mit dem Polizeikommando endet das Dienstverhältnis spätestens am Ende des Monats, in welchem das 62. Altersjahr vollendet wird. Das Departement kann auf entsprechenden
 Antrag ausnahmsweise eine abweichende Regelung treffen.
 3 Der Zeitpunkt für die Beendigung des Dienstverhältnisses ist dem Polizeikommando mindestens drei Monate im Voraus schriftlich mitzuteilen.
 
@@ -208,16 +215,18 @@ Amtsgeheimnis und Ausstandspflicht
 RSV.
 2 Aussagen als Partei, Zeuge, Sachverständige oder Auskunftsperson sind nur mit
 Ermächtigung des Polizeikommandos erlaubt.
-3 Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei äussern sich nur mit ausdrücklicher Ermächtigung des Polizeikommandos zu dienstlichen Angelegenheiten.
 1)
 
-177.112
+RB 177.112
 
 5
 
 551.11
 
-RRV zum Polizeigesetz
+PolV
+
+Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei äussern sich nur mit ausdrücklicher Ermächtigung des Polizeikommandos zu dienstlichen Angelegenheiten.
+3
 
 § 25
 Ausserdienstliches Verhalten
@@ -247,23 +256,23 @@ dass sie den dienstlichen Aufgaben physisch und psychisch gewachsen sind.
 Pflichtverletzung
 1 Pflichtverletzungen werden mit personalrechtlichen Massnahmen geahndet.
 2 Das Polizeikommando klärt den Sachverhalt ab, gewährt den Betroffenen das
-rechtliche Gehör und stellt dem Departement Antrag, soweit es nicht selber zum Entscheid befugt ist.
+rechtliche Gehör und stellt dem Departement Antrag, soweit es nicht selber zum
+Entscheid befugt ist.
 3 Als personalrechtliche Massnahmen gelten:
 1.
 Verweis;
+
+6
+
+PolV
+
+551.11
+
 2.
 Versetzung;
 3.
 Entlassung.
-
-6
-
-RRV zum Polizeigesetz
-
-551.11
-
-Das Polizeikommando entscheidet über Verweise und Versetzungen, das Departement über Entlassungen.
-4
+4 Das Polizeikommando entscheidet über Verweise und Versetzungen, das Departement über Entlassungen.
 
 5.3. Rechte
 § 31
@@ -298,31 +307,49 @@ körperlich und geistig leistungsfähig und charakterlich geeignet sind,
 die Eintrittsprüfung bestanden haben.
 § 34
 Anstellung
-1 Aspirantinnen und Aspiranten werden für die Dauer der Ausbildung an der Polizeischule befristet angestellt.
-2 Die Anstellung erfolgt durch das Polizeikommando.
+1 Die polizeiliche Grundausbildung dauert in der Regel zwei Jahre. *
 
 7
 
 551.11
 
-RRV zum Polizeigesetz
+PolV
+
+Das erste Ausbildungsjahr wird an der Polizeischule Ostschweiz absolviert und
+wird mit der Einsatzfähigkeitsprüfung abgeschlossen. Aspirantinnen und Aspiranten
+werden vom Polizeikommando für die Dauer des ersten Ausbildungsjahres befristet
+angestellt. *
+3 Das zweite Ausbildungsjahr ist ein Praxisjahr im Polizeikorps und wird mit der
+eidgenössischen Berufsprüfung abgeschlossen. Die Polizistinnen und Polizisten in
+Ausbildung werden vom Polizeikommando für die Dauer des zweiten Ausbildungsjahres befristet angestellt. *
+4 Das Polizeikommando regelt die Einzelheiten, insbesondere betreffend eine allfällige Verlängerung des jeweiligen Ausbildungsjahres bei Nichtbestehen der Einsatzfähigkeitsprüfung oder der eidgenössischen Berufsprüfung. *
+2
 
 § 35
 Rückzahlung der Ausbildungskosten
-1 Aspirantinnen und Aspiranten, welche die Polizeischule nach Ablauf der ersten drei
-Monate verlassen, haben die bis zum Zeitpunkt des Austrittes entstandenen Ausbildungskosten zurückzuerstatten.
+1 Aspirantinnen und Aspiranten, welche die Polizeischule nach Ablauf der ersten
+drei Monate verlassen, haben die bis zum Zeitpunkt des Austrittes entstandenen
+Ausbildungskosten zurückzuerstatten.
 2 Polizistinnen und Polizisten, die nach erfolgreicher Ausbildung aus eigenem Antrieb nicht in den Dienst der Kantonspolizei treten, haben die ganzen Ausbildungskosten zurückzuerstatten.
-3 Polizistinnen und Polizisten, die während der Polizeischule bei der Kantonspolizei
-angestellt waren und innerhalb von drei Jahren nach der Anstellung die Kantonspolizei verlassen oder deren Anstellungsverhältnis in dieser Zeit aufgelöst wird, haben
-die Ausbildungskosten wie folgt teilweise zurückzuerstatten:
-1.
-im ersten Jahr Fr. 50 000.–;
-2.
-im zweiten Jahr Fr. 33 500.–;
-3.
-im dritten Jahr Fr. 17 000.–.
+3 Polizistinnen und Polizisten, die während der polizeilichen Grundausbildung bei
+der Kantonspolizei angestellt waren und innerhalb von drei Jahren nach Abschluss
+der Polizeischule die Kantonspolizei verlassen oder deren Anstellungsverhältnis in
+dieser Zeit aufgelöst wird, haben die Ausbildungskosten wie folgt teilweise zurückzuerstatten: *
+1. * im ersten Jahr nach Abschluss der Polizeischule:
+Fr. 50'000
+2. * im zweiten Jahr nach Abschluss der Polizeischule:
+Fr. 33'500
+3. * im dritten Jahr nach Abschluss der Polizeischule:
+Fr. 17'000
 4 Bei einer Reduktion des Beschäftigungsgrades verlängert sich die Dauer der Rückzahlungspflicht anteilsmässig bis maximal vier Jahre.
-5 Die Rückzahlungspflicht entfällt, wenn die Beendigung des Anstellungsverhältnisses oder die Reduktion des Beschäftigungsgrades wegen Schwangerschaft, Krankheit oder Unfall erfolgt.
+5 Die Rückzahlungspflicht entfällt, wenn die Beendigung des Anstellungsverhältnisses oder die Reduktion des Beschäftigungsgrades wegen Schwangerschaft, Krankheit oder Unfall erfolgt. Das Departement kann aus anderen wichtigen Gründen von
+einer Kostenrückerstattung ganz absehen oder den zurückzuzahlenden Betrag reduzieren. *
+
+8
+
+PolV
+
+551.11
 
 6. Kostenersatz
 § 36
@@ -348,15 +375,7 @@ polizeiliche Prüfungen und Bewilligungen;
 Leistungen der Seepolizei;
 4.
 Leistungen des kriminaltechnischen und forensischen Dienstes;
-
-8
-
-RRV zum Polizeigesetz
-
 5.
-
-551.11
-
 den Betrieb von privaten Alarmanlagen (gemäss § 65 des Gesetzes)1) sowie
 die Alarmübermittlung zur kantonalen Notrufzentrale.
 
@@ -376,49 +395,45 @@ Personenkontrollen und Kontrollen mitgeführter Sachen;
 3.
 Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im
 Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz 2) und der Ordnungsbussenverordnung3);
-4.
-Überwachung des fahrenden Verkehrs auf den Gemeindestrassen, -wegen und
--plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz und der Ordnungsbussenverordnung;
-5.
-Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden4);
-6.
-Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung5);
-7.
-Rapportierung und Verzeigung von geringfügigen Widerhandlungen gegen das
-Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe 6);
-8.
-Ausstellen von Hausverboten und Wegweisungen bei Widerhandlungen gegen
-die Benutzungsanordnungen im Auftrag der Berechtigten;
-9.
-Intervention bei Ruhestörungen;
-10. Durchführung von Polizeitransporten;
-11. Unterstützung der Kantonspolizei bei ausserordentlichen Lagen.
-§ 40
-Leistungsvereinbarung
-1 Die Gemeinden schliessen mit der Kantonspolizei Leistungsvereinbarungen ab.
+
 1)
 2)
 3)
-4)
-5)
-6)
 
-551.1
+RB 551.1
 SR 741.03
 SR 741.031
-641.2
-814.04
-SR 812.121
 
 9
 
 551.11
-2
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
 
-RRV zum Polizeigesetz
+PolV
 
-Das Departement regelt die Einzelheiten.
+Überwachung des fahrenden Verkehrs auf den Gemeindestrassen, -wegen und
+-plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz und der Ordnungsbussenverordnung;
+Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden1);
+Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung2);
+Rapportierung und Verzeigung von geringfügigen Widerhandlungen gegen
+das Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe 3);
+Ausstellen von Hausverboten und Wegweisungen bei Widerhandlungen gegen
+die Benutzungsanordnungen im Auftrag der Berechtigten;
+Intervention bei Ruhestörungen;
+Durchführung von Polizeitransporten;
+Unterstützung der Kantonspolizei bei ausserordentlichen Lagen.
 
+§ 40
+Leistungsvereinbarung
+1 Die Gemeinden schliessen mit der Kantonspolizei Leistungsvereinbarungen ab.
+2 Das Departement regelt die Einzelheiten.
 § 41
 Einsatz zugunsten und im Auftrag Dritter
 1 Der polizeiliche Assistenzdienst kann zugunsten und im Auftrag Dritter polizeiliche Aufgaben übernehmen, sofern hoheitliches Handeln gesetzlich vorgesehen ist.
@@ -432,24 +447,7 @@ Aufgaben und Kompetenzen
 1 Die Gemeinden erhalten auf Ersuchen folgende Aufgaben und Kompetenzen übertragen:
 1.
 Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im
-Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz 1) und der Ordnungsbussenverordnung2) (Ziffern 200 bis 259);
-2.
-Überwachung des fahrenden Verkehrs auf den definierten Gemeindestrassen,
--wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss der Ordnungsbussenverordnung (Ziffern 301, 304, 605, 611,
-612, 613, 620, 621, 902 und 906);
-3.
-Verkehrsdienst, sofern eine Bewilligung im Sinne von Artikel 67 Absatz 3 der
-Signalisationsverordnung3) vorliegt;
-4.
-Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden4);
-5.
-Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung5);
-6.
-Überwachung der öffentlichen Ordnung und Sicherheit auf durch die Gemeinde definierten Wegen und Plätzen;
-7.
-Wegweisung bei Missachtung von Benutzerordnungen.
-2 Die Aufgaben und Kompetenzen beschränken sich auf das jeweilige Gemeindege biet.
-
+Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz 4) und der Ordnungsbussenverordnung5) (Ziffern 200 bis 259);
 1)
 2)
 3)
@@ -458,16 +456,33 @@ Wegweisung bei Missachtung von Benutzerordnungen.
 
 10
 
+RB 641.2
+RB 814.04
+SR 812.121
 SR 741.03
 SR 741.031
-SR 741.21
-641.2
-814.04
 
-RRV zum Polizeigesetz
+PolV
 
 551.11
 
+2.
+
+Überwachung des fahrenden Verkehrs auf den definierten Gemeindestrassen,
+-wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss der Ordnungsbussenverordnung (Ziffern 301, 304, 605, 611,
+612, 613, 620, 621, 902 und 906);
+3.
+Verkehrsdienst, sofern eine Bewilligung im Sinne von Artikel 67 Absatz 3 der
+Signalisationsverordnung1) vorliegt;
+4.
+Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden2);
+5.
+Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung3);
+6.
+Überwachung der öffentlichen Ordnung und Sicherheit auf durch die Gemeinde definierten Wegen und Plätzen;
+7.
+Wegweisung bei Missachtung von Benutzerordnungen.
+2 Die Aufgaben und Kompetenzen beschränken sich auf das jeweilige Gemeindegebiet.
 § 43
 Sicherheitsorgane
 1 Die Gemeinden sorgen für eine angemessene Ausbildung ihrer Sicherheitsorgane.
@@ -477,60 +492,149 @@ Pflicht und regeln deren Tätigkeit schriftlich.
 Zwang und Bewaffnung
 1 Die Sicherheitsorgane der Gemeinden dürfen zur Erfüllung ihrer Aufgaben keinen
 Zwang anwenden.
-2 Ihnen ist es untersagt, Waffen im Sinne des Bundesgesetzes über Waffen, Waffen zubehör und Munition1) zu tragen und mit sich zu führen.
+2 Ihnen ist es untersagt, Waffen im Sinne des Bundesgesetzes über Waffen, Waffenzubehör und Munition4) zu tragen und mit sich zu führen.
 § 45
 Einsatz von Privaten
 1 Die Gemeinden sorgen für die notwendigen rechtlichen Grundlagen zur Delegation
 der übertragenen Aufgaben und Kompetenzen an Private.
-
-9. Übergangs- und Schlussbestimmungen
-§ 46
-Sicherheitsorgane der Gemeinden
-1 Die Gemeinden passen die Vereinbarungen mit ihren Sicherheitsorganen innert
-zwei Jahren seit Inkrafttreten dieser Verordnung an die Bestimmungen des Polizeigesetzes2) und dieser Verordnung an.
-§ 47
-
-...3)
-
-§ 48
-
-...4)
-
-§ 49
-Inkrafttreten
-1 Diese Verordnung und das Polizeigesetz vom 9. November 2011 treten auf den
-1. Juli 2012 in Kraft.
 
 1)
 2)
 3)
 4)
 
+SR 741.21
+RB 641.2
+RB 814.04
 SR 514.54
-551.1
-Änderung und Aufhebung bisherigen Rechtes, ABl. 2012, Seiten 1592.
-Änderung und Aufhebung bisherigen Rechtes, ABl. 2012, Seiten 1592.
 
 11
 
 551.11
 
-RRV zum Polizeigesetz
+PolV
+
+9. Übergangs- und Schlussbestimmungen
+§ 46
+Sicherheitsorgane der Gemeinden
+1 Die Gemeinden passen die Vereinbarungen mit ihren Sicherheitsorganen innert
+zwei Jahren seit Inkrafttreten dieser Verordnung an die Bestimmungen des Polizeigesetzes1) und dieser Verordnung an.
+§ 47 *
+
+…
+
+§ 48 *
+
+…
+
+§ 49 *
+
+…
+
+1)
+
+12
+
+RB 551.1
+
+551.11
+
+PolV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-
-12
+Erlasstitel
+§ 21
+§ 21 Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 3
+§ 34 Abs. 4
+§ 35 Abs. 3
+§ 35 Abs. 3, 1.
+§ 35 Abs. 3, 2.
+§ 35 Abs. 3, 3.
+§ 35 Abs. 5
+§ 35 Abs. 5
+§ 47
+§ 48
+§ 49
 
 Beschluss
 19.06.2012
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
+24.09.2019
 
 Inkrafttreten
 01.07.2012
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
+01.10.2019
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 Amtsblatt
 ABl. 25/2012
+39/2019
+39/2019
+39/2019
+39/2019
+39/2019
+39/2019
+39/2019
+39/2019
+39/2019
+39/2019
+39/2019
+39/2019
+40/2019
+39/2019
+39/2019
+39/2019
+
+13
