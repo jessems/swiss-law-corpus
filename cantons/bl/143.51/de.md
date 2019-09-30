@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.51"
 title: "Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/143.51/versions/2473/show_as_json"
+version: "2019-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/143.51/versions/2477/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3152"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich
 
-Vom 15.12.2015 (Stand 01.01.2018)
+Vom 15.12.2015 (Stand 01.10.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -54,6 +54,13 @@ beschliesst:
 ###### § 4a \* Pflegeheime und Pflegewohnungen
 
 <sup>1</sup> Die Gebühr für die Betriebsbewilligung für Pflegeheime und Pflegewohnungen beträgt:
+
+- a. für die Bewilligungserteilung
+- b. für die Erneuerung der Bewilligung nach Zeitablauf
+
+###### § 4b \* Spitäler
+
+<sup>1</sup> Die Gebühr für die Betriebsbewilligung für Spitäler beträgt:
 
 - a. für die Bewilligungserteilung
 - b. für die Erneuerung der Bewilligung nach Zeitablauf
@@ -109,6 +116,8 @@ GS 2015.088
 | 20.03.2018 | 01.01.2018 | Ingress | geändert | GS 2018.020 |
 | 20.03.2018 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2018.020 |
 | 20.03.2018 | 01.01.2018 | § 4a | eingefügt | GS 2018.020 |
+| 10.09.2019 | 01.10.2019 | Ingress | geändert | GS 2019.049 |
+| 10.09.2019 | 01.10.2019 | § 4b | eingefügt | GS 2019.049 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -116,8 +125,10 @@ GS 2015.088
 |---|---|---|---|---|
 | Erlass | 15.12.2015 | 01.01.2016 | Erstfassung | GS 2015.088 |
 | Ingress | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
+| Ingress | 10.09.2019 | 01.10.2019 | geändert | GS 2019.049 |
 | § 4 Abs. 1 | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
 | § 4a | 20.03.2018 | 01.01.2018 | eingefügt | GS 2018.020 |
+| § 4b | 10.09.2019 | 01.10.2019 | eingefügt | GS 2019.049 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 36.0808, SGS 901
