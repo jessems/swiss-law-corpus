@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE)"
 short: "OERE"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20190301-fr-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20191001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’exécution du renvoi et de l’expulsion d’étrangers
 (OERE)
-du 11 août 1999 (Etat le 1er mars 2019)
+du 11 août 1999 (Etat le 1er octobre 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 124 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration
@@ -77,8 +77,9 @@ Migration
 2 Dans la procédure accélérée au sens de l’art. 26c LAsi, il commence les démarches
 en vue d’obtenir des documents de voyage sans que l’autorité cantonale compétente
 en matière d’exécution du renvoi en fasse la demande.
-3 Dans la procédure étendue au sens de l’art. 26d LAsi, il peut commencer les
-démarches en vue d’obtenir des documents de voyage avant que l’autorité cantonale
+3 Dans la procédure étendue au sens de l’art. 26d LAsi, il peut commencer les dé-
+
+marches en vue d’obtenir des documents de voyage avant que l’autorité cantonale
 compétente en fasse la demande.
 4 Il informe l’autorité cantonale compétence du lancement des démarches en vue
 
@@ -165,12 +166,12 @@ prestations portant sur la réalisation des entretiens de conseil avec les perso
 relevant du domaine de l’asile qui sont en détention administrative.
 Art. 312
 
-Etablissement de l’identité et de la nationalité
+Établissement de l’identité et de la nationalité
 
 1 Dans le cadre de son intervention visant à obtenir des documents de voyage, le
 
 SEM vérifie l’identité et la nationalité des étrangers frappés d’une décision de renvoi, d’expulsion ou d’expulsion pénale.13
-2 A cet effet, il peut notamment mener des entretiens, présenter l’intéressé à la
+2 À cet effet, il peut notamment mener des entretiens, présenter l’intéressé à la
 
 représentation de son pays d’origine et effectuer des analyses linguistiques ou textuelles, de même qu’inviter en Suisse une délégation de l’État d’origine ou de provenance. Il communique le résultat de ses investigations au canton.14
 Art. 415
@@ -320,18 +321,12 @@ Lorsqu’il n’est pas possible d’obtenir des documents de voyage du pays d�
 d’un étranger en vue d’exécuter son renvoi, son expulsion ou son expulsion pénale,
 le SEM peut établir un document de voyage supplétif, pour autant que cette mesure
 permette d’organiser le rapatriement de l’intéressé dans l’État d’origine ou de provenance ou encore dans un État tiers.
-Art. 10
-
-Suspension de l’aide à l’exécution29
-
-1 Le SEM suspend l’aide à l’exécution aussi longtemps que:30
 
 24
 25
 26
 27
 28
-29
 
 Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
@@ -343,14 +338,17 @@ Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvr
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
-l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
 5
 
 142.281
+Art. 10
 
 Migration
+
+Suspension de l’aide à l’exécution29
+
+1 Le SEM suspend l’aide à l’exécution aussi longtemps que:30
 
 a.31 les renvois, les expulsions ou les expulsions pénales ne peuvent techniquement pas être exécutés;
 b.
@@ -372,6 +370,17 @@ Service aéroportuaire
 
 Le SEM gère un service aéroportuaire (swissREPAT). Celui-ci a notamment pour
 mission:
+
+29
+30
+31
+32
+33
+34
+35
+
+6
+
 a.
 
 de vérifier les conditions de voyage et de clarifier les risques;
@@ -405,24 +414,8 @@ g.
 de verser, à l’aéroport, les indemnités de départ et de voyage ainsi que les
 contributions fédérales et cantonales d’aide au retour.
 
-Art. 11a36
-
-Prestations dans les aéroports
-
-1 Le SEM peut conclure, avec les autorités compétentes des cantons sur le territoire
-
-desquels se trouve un aéroport international ou avec des tiers, des conventions sur
-
-30
-31
-32
-33
-34
-35
-36
-
-6
-
+Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
@@ -434,15 +427,19 @@ l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2849).
 RS 364.3
-Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
-(RO 2018 2849).
 
 Exécution du renvoi et de l’expulsion d’étrangers. O
 
+Art. 11a36
+
 142.281
 
-les prestations de service dans les aéroports. Ces conventions peuvent porter
-notamment sur:
+Prestations dans les aéroports
+
+1 Le SEM peut conclure, avec les autorités compétentes des cantons sur le territoire
+
+desquels se trouve un aéroport international ou avec des tiers, des conventions sur
+les prestations de service dans les aéroports. Ces conventions peuvent porter notamment sur:
 a.
 
 l’accueil de personnes à l’aéroport;
@@ -503,12 +500,24 @@ de l’expulsion38
 et des expulsions et d’établir des statistiques, le SEM exploite un système informatique (AURORA).
 2 Sont traitées à cette fin, les données relatives:
 
+a.
+36
 37
 38
 
-a.
-
 à l’identité de l’intéressé;
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2849).
+Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1748).
+Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+
+7
+
+142.281
+
+Migration
 
 b.
 
@@ -525,16 +534,6 @@ d.
 e.
 
 aux mesures visant à déterminer son identité et sa nationalité;
-Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1748).
-Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
-l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-
-7
-
-142.281
-
-Migration
 
 f.
 
@@ -597,12 +596,6 @@ canton concerné à partir d’une durée de rétention ou de détention de douz
 2 Pour les établissements de détention financés totalement ou partiellement par la
 
 Confédération, ce montant est réduit proportionnellement à la part d’amortissement.
-Le DFJP règle les modalités de la procédure en accord avec le Département fédéral
-des finances.
-3 Le SEM observe l’évolution des coûts d’exploitation au niveau suisse. A cette fin,
-
-les cantons lui transmettent les bases nécessaires concernant la composition des
-coûts d’exploitation.
 39
 40
 
@@ -617,6 +610,12 @@ Exécution du renvoi et de l’expulsion d’étrangers. O
 
 142.281
 
+Le DFJP règle les modalités de la procédure en accord avec le Département fédéral
+des finances.
+3 Le SEM observe l’évolution des coûts d’exploitation au niveau suisse. À cette fin,
+
+les cantons lui transmettent les bases nécessaires concernant la composition des
+coûts d’exploitation.
 4 ... 41
 
 Section 1a42
@@ -712,9 +711,8 @@ Suisse aux interventions internationales en matière de retour;
 
 b.
 
-il est chargé d’exécuter les décisions du conseil d’administration ou du
-directeur exécutif de l’Agence concernant les interventions internationales
-en matière de retour.
+il est chargé d’exécuter les décisions du conseil d’administration ou du directeur exécutif de l’Agence concernant les interventions internationales en
+matière de retour.
 
 2 Aux fins visées à l’al. 1, let. b, le SEM peut conclure avec l’Agence des conven-
 
@@ -731,8 +729,7 @@ des retours forcés, que les personnes nécessaires aux différents réserves so
 disposition.
 2 Si l’Agence dépose une demande de détachement de spécialistes des questions de
 
-retour du SEM, d’agents d’escorte policière des cantons ou de contrôleurs des
-retours forcés à l’étranger, conformément aux art. 29, par. 3, 30, par. 3, et 31, par. 3,
+retour du SEM, d’agents d’escorte policière des cantons ou de contrôleurs des retours forcés à l’étranger, conformément aux art. 29, par. 3, 30, par. 3, et 31, par. 3,
 du règlement (UE) 2016/162452, le SEM peut rejeter cette demande en présence
 d’une situation exceptionnelle en Suisse.
 
@@ -821,7 +818,7 @@ l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3119).
 11
 
 142.281
-Art. 15ebis57
+Art. 15ebis 57
 
 Migration
 
@@ -835,7 +832,7 @@ tionales en matière de retour. À ce titre, il informe l’AFD du personnel mis
 tière de retour conformément à l’art. 3c, al. 3, de l’ordonnance du 26 août 2009 sur
 la coopération opérationnelle avec les autres États Schengen en vue de la protection
 des frontières extérieures de l’espace Schengen58.
-Art. 15eter59
+Art. 15eter 59
 
 Modalités d’intervention de personnel étranger en Suisse
 
@@ -856,7 +853,7 @@ ci ne peut exercer des activités relevant de la puissance publique que sous la 
 6 La Confédération répond des dommages causés en Suisse par le personnel étranger
 
 conformément à la loi du 14 mars 1958 sur la responsabilité60.
-Art. 15equater61 Responsabilité concernant le personnel suisse à l’étranger
+Art. 15equater 61 Responsabilité concernant le personnel suisse à l’étranger
 1 La responsabilité des dommages causés par le personnel suisse à l’étranger est
 
 assumée par l’État hôte. Si les dommages ont été causés par une négligence grave ou
@@ -895,7 +892,7 @@ Exécution du renvoi et de l’expulsion d’étrangers. O
 Section 1b64 Contrôle du renvoi ou de l’expulsion par voie aérienne
 Art. 15f
 
-Etendue des contrôles
+Étendue des contrôles
 (art. 71abis, al. 1, LEI)65
 
 1 Le contrôle du renvoi, de l’expulsion ou de l’expulsion pénale par voie aérienne
@@ -932,13 +929,6 @@ du droit des étrangers ou de l’asile ou dans l’exécution du renvoi, de l�
 de l’expulsion pénale.69
 2 Le SEM conclut des conventions avec les tiers mandatés.70
 
-Art. 15h
-
-Tâches des tiers mandatés
-(art. 71abis, al. 2, LEI)71
-
-1 Les tiers mandatés:
-
 64
 65
 66
@@ -946,7 +936,6 @@ Tâches des tiers mandatés
 68
 69
 70
-71
 
 Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5769).
@@ -962,14 +951,18 @@ Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvr
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis 1er mars 2019
 (RO 2018 2849).
-Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
-(RO 2018 3119).
 
 13
 
 142.281
+Art. 15h
 
 Migration
+
+Tâches des tiers mandatés
+(art. 71abis, al. 2, LEI)71
+
+1 Les tiers mandatés:
 
 a.72 surveillent certaines ou l’ensemble des phases du renvoi, de l’expulsion ou
 de l’expulsion pénale par voie aérienne;
@@ -1005,22 +998,21 @@ l’agrandissement, la transformation et l’aménagement d’établissements de
 cantonaux lorsque les conditions suivantes sont remplies:
 a.
 
-l’établissement de détention est exclusivement destiné à l’exécution de la
-détention en phase préparatoire, de la détention en vue du renvoi ou de
-l’expulsion, de la détention pour insoumission et de la rétention;
-
-b.77 l’établissement est mis à la disposition de plusieurs cantons et de la Confédération en vue de garantir l’exécution du renvoi, de l’expulsion ou de
-l’expulsion pénale; cette condition peut notamment être abandonnée lorsque
-la situation géographique de l’établissement en rend l’accès plus difficile;
+71
 72
 73
 74
 75
 76
-77
 
 14
 
+l’établissement de détention est exclusivement destiné à l’exécution de la
+détention en phase préparatoire, de la détention en vue du renvoi ou de
+l’expulsion, de la détention pour insoumission et de la rétention;
+
+Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
+(RO 2018 3119).
 Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
@@ -1031,23 +1023,21 @@ Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvr
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Introduite par le ch. I de l’O du 26 mars 2014, en vigueur depuis le 1er fév. 2014
 (RO 2014 865).
-Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
-l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
 Exécution du renvoi et de l’expulsion d’étrangers. O
 
 142.281
 
+b.77 l’établissement est mis à la disposition de plusieurs cantons et de la Confédération en vue de garantir l’exécution du renvoi, de l’expulsion ou de
+l’expulsion pénale; cette condition peut notamment être abandonnée lorsque
+la situation géographique de l’établissement en rend l’accès plus difficile;
 c.
 
-l’établissement de détention dispose de suffisamment de locaux pour permettre des activités de loisirs, offrir des possibilités de travail, assurer un
-encadrement médical et favoriser les contacts sociaux;
+l’établissement de détention dispose de suffisamment de locaux pour permettre des activités de loisirs, offrir des possibilités de travail, assurer un encadrement médical et favoriser les contacts sociaux;
 
 d.
 
-les personnes particulièrement vulnérables, notamment les mineurs non
-accompagnés et les familles avec enfants, sont hébergés dans des locaux
-séparés de ceux des autres détenus;
+les personnes particulièrement vulnérables, notamment les mineurs non accompagnés et les familles avec enfants, sont hébergés dans des locaux séparés de ceux des autres détenus;
 
 e.78 les détenus disposent de suffisamment de possibilités de se mouvoir à
 l’intérieur de l’établissement de détention, sans que l’exécution du renvoi, de
@@ -1085,19 +1075,14 @@ Méthode de calcul
 
 d’agrandissement ou de transformation selon la méthode du forfait par place (art. 4,
 al. 2, LPPM81).
-2 Le DFJP fixe les bases de calcul et un forfait par place de détention administrative.
-
-Art. 15m
-
-Subventions de construction
-
-S’appliquent par analogie aux subventions de construction les art. 12, al. 2 (Méthode
-de calcul), 13 (Frais de construction reconnus), 15 (Fixation des forfaits et des
+77
 78
 79
 80
 81
 
+Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 RS 341
@@ -1111,6 +1096,14 @@ RS 341
 
 Migration
 
+2 Le DFJP fixe les bases de calcul et un forfait par place de détention administrative.
+
+Art. 15m
+
+Subventions de construction
+
+S’appliquent par analogie aux subventions de construction les art. 12, al. 2 (Méthode
+de calcul), 13 (Frais de construction reconnus), 15 (Fixation des forfaits et des
 suppléments; adaptation à l’évolution des prix et au renchérissement), 19, al. 2 à 4,
 (Forfait par place), 20 (Suppléments pour la sécurité) et 20b (Suppléments pour les
 aménagements extérieurs et l’équipement mobile en cas de nouvelles constructions
@@ -1147,6 +1140,20 @@ les besoins de nouvelles places de détention et sur l’emplacement de la const
 prévue.
 2 Au surplus, la procédure est régie, par analogie, par les art. 25 à 33 OPPM84.
 
+82
+83
+84
+
+16
+
+RS 341.1
+RS 341
+RS 341.1
+
+Exécution du renvoi et de l’expulsion d’étrangers. O
+
+142.281
+
 Section 1d85
 Conservation et effacement des données médicales servant à évaluer
 l’aptitude au transport
@@ -1160,21 +1167,6 @@ l’étranger concerné.
 
 quitté la Suisse ou le constat de son passage à la clandestinité.
 
-82
-83
-84
-85
-
-16
-
-RS 341.1
-RS 341
-RS 341.1
-Introduite par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6167).
-
-Exécution du renvoi et de l’expulsion d’étrangers. O
-
 Section 2
 
 Admission provisoire
@@ -1182,8 +1174,6 @@ Admission provisoire
 Art. 1686
 
 Compétence
-
-142.281
 
 Le SEM décide de l’admission provisoire; il exécute lui-même sa décision, pour
 autant que la LEI n’en attribue pas la compétence aux cantons.
@@ -1201,12 +1191,18 @@ toutes les démarches nécessaires à l’exécution du renvoi. Si, par son comp
 l’intéressé entrave cette exécution, il n’est pas admis à titre provisoire.
 Art. 1888
 
-Désignation des Etats dans lesquels le renvoi est en principe exigible
+Désignation des États dans lesquels le renvoi est en principe exigible
 (art. 83, al. 5, LEI)
 
 1 Sont pris en considération pour déterminer si le retour dans un État d’origine ou de
 
 provenance, ou dans une région de cet État, est raisonnablement exigible:
+
+85
+86
+87
+88
+
 a.
 
 la stabilité politique, en particulier l’absence de guerre, de guerre civile ou
@@ -1219,6 +1215,20 @@ la présence de soins médicaux de base;
 c.
 
 d’autres caractéristiques spécifiques au pays.
+Introduite par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6167).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6167).
+
+17
+
+142.281
+
+Migration
 
 2 Les États d’origine ou de provenance ou régions de ces États, dans lesquels un
 
@@ -1232,29 +1242,6 @@ Pièces d’identité
 
 documents de voyage auprès du SEM, de même que les pièces d’identité étrangères
 qu’ils possèdent éventuellement.
-
-86
-87
-88
-89
-90
-
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6167).
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-
-17
-
-142.281
-
-Migration
-
 1bis Si une personne admise à titre provisoire ne dépose pas ses documents de
 voyage, le SEM peut les confisquer. Les documents de voyage qui n’ont pas été
 déposés sont considérés comme étant perdus et inscrits au RIPOL.91
@@ -1285,6 +1272,27 @@ Sont applicables, pour la répartition entre les cantons des personnes admises �
 provisoire et pour les changements de canton de cette catégorie de personnes, les
 dispositions prévues aux art. 21 et 22 de l’ordonnance 1 du 11 août 1999 sur
 l’asile92.
+
+89
+90
+91
+
+92
+
+18
+
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+Nouvelle teneur selon le ch. I 4 de l’O du 15 oct. 2008 sur les adaptations découlant de la
+LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
+5 déc. 2008 (RO 2008 4943).
+RS 142.311
+
+Exécution du renvoi et de l’expulsion d’étrangers. O
+
+142.281
+
 Art. 22 et 2393
 Art. 2494
 
@@ -1293,29 +1301,6 @@ Regroupement familial
 
 La procédure à suivre pour regrouper les membres d’une famille de personnes admises à titre provisoire en Suisse est régie par l’art. 74 de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative
 (OASA)95.
-
-91
-
-92
-93
-94
-95
-
-18
-
-Nouvelle teneur selon le ch. I 4 de l’O du 15 oct. 2008 sur les adaptations découlant de la
-LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
-5 déc. 2008 (RO 2008 4943).
-RS 142.311
-Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-RS 142.201
-
-Exécution du renvoi et de l’expulsion d’étrangers. O
-
-142.281
-
 Art. 2596
 Art. 2697
 
@@ -1347,6 +1332,37 @@ b.
 voit son séjour réglé dans un autre État;
 
 c.101 …
+
+93
+94
+
+Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+95
+RS 142.201
+96
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+97
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+98
+Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5567). Nouvelle teneur selon
+l’annexe 4 ch. 2 de l’O du 14 nov. 2012 sur l’établissement de documents de voyage pour
+étrangers, en vigueur depuis le 1er déc. 2012 (RO 2012 6049).
+99
+Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+100 Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+101 Abrogée par le ch. I de l’O du 26 mars 2014, avec effet au 1er fév. 2014 (RO 2014 865).
+
+19
+
+142.281
+
+Migration
+
 d.102 est retournée dans son État d’origine ou de provenance sans visa de retour au
 sens de l’art. 7 de l’ordonnance du 14 novembre 2012 sur l’établissement de
 documents de voyage pour étrangers (ODV)103 ni passeport pour étrangers
@@ -1356,41 +1372,7 @@ de l’art. 7 ODV ou de son passeport pour étrangers au sens de l’art. 4, al.
 let. b, ODV;
 f.
 
-96
-97
-98
-
-99
-100
-101
-102
-103
-104
-
 s’est annoncée auprès des autorités et a quitté la Suisse.
-
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5567). Nouvelle teneur selon le
-ch. 2 de l’annexe 4 à l’O du 14 nov. 2012 sur l’établissement de documents de voyage
-pour étrangers, en vigueur depuis le 1er déc. 2012 (RO 2012 6049).
-Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
-l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de
-l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-Abrogée par le ch. I de l’O du 26 mars 2014, avec effet au 1er fév. 2014 (RO 2014 865).
-Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
-(RO 2018 3119).
-RS 143.5
-Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
-(RO 2018 3119).
-
-19
-
-142.281
-
-Migration
 
 Section 2a105 Décision de renvoi
 Art. 26b
@@ -1432,7 +1414,24 @@ Formulaire type
 (art. 64b LEI)
 
 Le SEM met les formulaires types nécessaires à la disposition des services compétents.
+
+102
+
+Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
+(RO 2018 3119).
+103 RS 143.5
+104 Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
+(RO 2018 3119).
+105 Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5769).
+
+20
+
+Exécution du renvoi et de l’expulsion d’étrangers. O
+
 Art. 26e
+
+142.281
 
 Feuille d’information
 (art. 64f, al. 2, LEI)
@@ -1446,17 +1445,6 @@ au moins dans les cinq langues les plus fréquemment utilisées ou comprises par
 sion, sur la possibilité de déposer un recours et les conséquences du non-respect du
 délai de départ.
 3 Le SEM met les feuilles d’information à la disposition des autorités compétentes.
-
-105
-
-20
-
-Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5769).
-
-Exécution du renvoi et de l’expulsion d’étrangers. O
-
-142.281
 
 Section 2b106 Exécution échelonnée d’un renvoi ou d’une expulsion
 Art. 26f
@@ -1489,7 +1477,20 @@ exécuter une expulsion pénale encore en cours de validité examine les motifs 
 personne sous l’effet d’une expulsion pénale et d’une interdiction
 d’entrée relevant du droit des étrangers selon l’art. 67, al. 1 et 2, LEI revient en
 Suisse, l’expulsion pénale est exécutée.
+
+106
+
+Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2849).
+107 Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2849).
+
+21
+
+142.281
 Art. 26h
+
+Migration
 
 Frais de départ
 (art. 87, al. 2, LEI; art. 92, al. 2, LAsi)
@@ -1504,19 +1505,6 @@ habilitée à demander ce remboursement. Les art. 55 à 61 de l’ordonnance 2 d
 
 sonne concernée a été classée sans décision formelle après son retour en Suisse en
 application de l’art. 111c, al. 2, LAsi.
-106
-
-Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
-(RO 2018 2849).
-107 Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
-(RO 2018 2849).
-108 RS 142.312
-
-21
-
-142.281
-
-Migration
 
 Section 3
 
@@ -1551,6 +1539,23 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
+108
+109
+110
+
+22
+
+RS 142.312
+[RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur
+partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et
+de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le 1er janv. 2007
+(RO 2006 4739).
+
+Exécution du renvoi et de l’expulsion d’étrangers. O
+
+142.281
+
 Dispositions finales de la modification du 24 mars 2004111
 1 L’indemnité au titre de l’aide d’urgence (art. 15b) et l’indemnité au titre de l’exé-
 
@@ -1562,25 +1567,7 @@ verse aux cantons l’indemnité forfaitaire visée à l’art. 15c de la prése
 Celle-ci n’est allouée que si le renvoi a été exécuté dans les neuf mois suivant
 l’entrée en vigueur de la présente ordonnance. Aucune indemnité n’est versée pour
 l’exécution du renvoi de personnes pour lesquelles la Confédération s’est engagée,
-dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédé-
-
-109
-110
-
-[RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur
-partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et
-de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le 1er janv. 2007
-(RO 2006 4739).
-111 RO 2004 1649
-
-22
-
-Exécution du renvoi et de l’expulsion d’étrangers. O
-
-142.281
-
-rale du 26 mars 1931 sur le séjour et l’établissement des étrangers112, à rembourser
+dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers112, à rembourser
 aux cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a, LAsi.
 
 Dispositions finales de la modification du 1er mars 2006113
@@ -1594,15 +1581,17 @@ au cours du 2e trimestre 2006.
 
 renchérissement pour la première fois en 2007.
 
+111
 112
 
+RO 2004 1649
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
-ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers et l’intégration (
-RS 142.20).
+ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers et l’intégration
+(RS 142.20).
 113 RO 2006 927
 114 RO 2004 1649
 
@@ -1643,8 +1632,7 @@ assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs
 c.
 
 Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
-la Confédération suisse sur la participation de ces États aux travaux des
-comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
+la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
 développement de l’acquis de Schengen118;
 
 d.
@@ -1657,9 +1645,8 @@ d’asile introduite en Suisse, en Islande ou en Norvège119;
 
 e.
 
-Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
-Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne120;
+Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne120;
 
 f.
 
@@ -1683,7 +1670,7 @@ Exécution du renvoi et de l’expulsion d’étrangers. O
 Annexe 2122
 (art. 18)
 
-Etats d’origine ou de provenance, ou régions de ces Etats,
+États d’origine ou de provenance, ou régions de ces États,
 dans lesquels un retour est en principe exigible
 Albanie
 Allemagne
@@ -1698,6 +1685,7 @@ Espagne
 Estonie
 Finlande
 France
+Géorgie
 Grèce
 Hongrie
 Irlande
@@ -1711,23 +1699,23 @@ Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Malte
 Monténégro
 Norvège
 Pays-Bas
 Pologne
 Portugal
-République tchèque
 Roumanie
 Royaume-Uni
 Serbie
 Slovaquie
 Slovénie
 Suède
+Tchéquie
 
-Introduite par le ch. II de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6167).
+Introduite par le ch. II de l’O du 25 oct. 2017 (RO 2017 6167). Nouvelle teneur selon le
+ch. I de l’O du 28 août 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2811).
 
 25
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20190301-de-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20191001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20191001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Landesverweisung von ausländischen Personen1
 142.281
 
 (VVWAL)2
-vom 11. August 1999 (Stand am 1. März 2019)
+vom 11. August 1999 (Stand am 1. Oktober 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 124 des Ausländer- und Integrationsgesetzes
@@ -1654,6 +1654,7 @@ Deutschland
 Estland
 Finnland
 Frankreich
+Georgien
 Griechenland
 Irland
 Island
@@ -1668,9 +1669,9 @@ Luxemburg
 117
 
 Malta
-Mazedonien
 Montenegro
 Niederlande
+Nordmazedonien
 Norwegen
 Österreich
 Polen
@@ -1681,13 +1682,13 @@ Serbien
 Slowakei
 Slowenien
 Spanien
-Tschechische Republik
+Tschechien
 Ungarn
 Vereinigtes Königreich
 Zypern
 
-Eingefügt durch Ziff. II der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6167).
+Eingefügt durch Ziff. II der V vom 25. Okt. 2017 (AS 2017 6167). Fassung gemäss Ziff. I
+der V vom 28. Aug. 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2811).
 
 25
 

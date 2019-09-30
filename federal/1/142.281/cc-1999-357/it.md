@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20190301-it-pdf-a.pdf"
+version: "2019-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20191001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’espulsione di stranieri
 142.281
 
 (OEAE)
-dell’11 agosto 1999 (Stato 1° marzo 2019)
+dell’11 agosto 1999 (Stato 1° ottobre 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 124 della legge federale del 16 dicembre 20051 sugli stranieri e la
@@ -154,11 +154,9 @@ Colloquio di consulenza nel quadro della carcerazione
 amministrativa
 
 1 L’autorità competente può svolgere un colloquio di consulenza con le persone
-
 incarcerate in virtù degli articoli 75–78 LStrI. Esso serve a indurre la persona interessata a collaborare all’ottenimento dei documenti e all’organizzazione della partenza, nonché a informarla in merito alle possibilità di ritorno e alla possibilità di
 beneficiare di un sostegno finanziario.
 2 Il sostegno finanziario concesso alle persone rientranti nel settore dell’asilo è retto
-
 dagli articoli 59a capoverso 2bis OAsi 2 (spese di viaggio) e 59abis OAsi 2 (spese di
 partenza). Per le persone rientranti nel settore degli stranieri è determinante il diritto
 cantonale.
@@ -303,11 +301,10 @@ Documentazione d’esecuzione e perfezionamento professionale
 1 La SEM allestisce e gestisce su supporto EED una documentazione relativa ai più
 
 importanti Paesi di origine o di provenienza, contenente tutte le informazioni rilevanti per l’esecuzione dell’allontanamento, dell’espulsione e dell’espulsione giudiziaria, in particolare sull’ottenimento di documenti di viaggio, le possibilità di viaggio e gli aspetti legati alla sicurezza.
-2 Intrattiene con le competenti autorità cantonali uno scambio permanente di infor-
-
-mazioni sulle questioni relative all’esecuzione dell’allontanamento, dell’espulsione e
+2 Intrattiene con le competenti autorità cantonali uno scambio permanente di informazioni sulle questioni relative all’esecuzione dell’allontanamento, dell’espulsione e
 dell’espulsione giudiziaria e organizza segnatamente corsi di perfezionamento
 professionale e incontri informativi.
+
 Art. 827
 
 Assistenza amministrativa cantonale
@@ -479,6 +476,7 @@ Trattamento di dati relativi all’esecuzione dell’allontanamento e
 dell’espulsione36
 
 1 La SEM tiene un sistema d’informazione (AURORA) per il disbrigo e il controllo
+
 delle pratiche nell’ambito dell’esecuzione dell’allontanamento e dell’espulsione,
 nonché per l’allestimento di statistiche.
 2 A tale scopo sono trattati i dati relativi a:
@@ -545,8 +543,8 @@ Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell�
 Migrazione
 
 3 Hanno accesso ai dati i collaboratori della SEM che si occupano dell’esecuzione
-
 dell’allontanamento e dell’espulsione.
+
 Art. 1337
 
 Rimborso delle spese da parte dei Cantoni
@@ -575,11 +573,10 @@ Partecipazione alle spese d’esercizio
 gli articoli 75–78 LStrI, a partire da una durata del fermo o della carcerazione di
 dodici ore è versato al Cantone interessato un importo forfettario di 200 franchi per
 giorno.
-2 Per gli stabilimenti carcerari che la Confederazione ha integralmente o parzial-
-
-mente finanziato, l’importo forfettario è ridotto in ragione della pertinente quota
+2 Per gli stabilimenti carcerari che la Confederazione ha integralmente o parzialmente finanziato, l’importo forfettario è ridotto in ragione della pertinente quota
 parte di ammortamento. Il DFGP disciplina la procedura d’intesa con il Dipartimento federale delle finanze.
 3 La SEM segue l’evoluzione dei costi d’esercizio a livello svizzero. A tal fine, i
+
 Cantoni forniscono alla SEM gli elementi necessari inerenti al dettaglio delle spese
 d’esercizio.
 4 ...39
@@ -700,11 +697,10 @@ Impieghi all’estero
 
 Cantoni e con le organizzazioni che mettono a disposizione gli osservatori del rimpatrio forzato, garantisce che sia disponibile il personale necessario per i diversi
 pool.
-2 Se in virtù degli articoli 29 paragrafo 3, 30 paragrafo 3 e 31 paragrafo 3 del rego-
-
-lamento (UE) 2016/162449 l’Agenzia chiede il distaccamento all’estero di specialisti
+2 Se in virtù degli articoli 29 paragrafo 3, 30 paragrafo 3 e 31 paragrafo 3 del regolamento (UE) 2016/162449 l’Agenzia chiede il distaccamento all’estero di specialisti
 in materia di rimpatrio della SEM, agenti di scorta di polizia dei Cantoni od osservatori del rimpatrio forzato, in presenza di una situazione eccezionale in Svizzera la
 SEM può di rigettare la richiesta.
+
 Art. 15c50
 
 Specialisti in materia di rimpatrio della SEM
@@ -713,9 +709,8 @@ Specialisti in materia di rimpatrio della SEM
 
 rimpatrio formati e perfezionati ad hoc per partecipare agli interventi internazionali
 di rimpatrio in virtù del regolamento (UE) 2016/162451.
-2 Le modalità del distaccamento degli specialisti in materia di rimpatrio sono stabili-
+2 Le modalità del distaccamento degli specialisti in materia di rimpatrio sono stabilite nel quadro di accordi individuali tra gli specialisti e la SEM.
 
-te nel quadro di accordi individuali tra gli specialisti e la SEM.
 Art. 15d52
 
 Agenti di scorta di polizia dei Cantoni
@@ -754,9 +749,7 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
 142.281
 
-3 Per ogni agente di scorta di polizia messo a disposizione dai Cantoni la Confedera-
-
-zione versa un’indennità forfettaria giornaliera di 300 franchi.
+3 Per ogni agente di scorta di polizia messo a disposizione dai Cantoni la Confederazione versa un’indennità forfettaria giornaliera di 300 franchi.
 4 Per i capisquadra versa un’indennità forfettaria giornaliera di 400 franchi.
 
 Art. 15e53
@@ -798,7 +791,6 @@ del piano operativo.
 è autorizzato a esercitare attività sovrane soltanto sotto la direzione di personale
 svizzero.
 3 La SEM concorda i mezzi e le modalità d’intervento di personale estero con
-
 l’Agenzia e con gli altri Stati Schengen.
 4 Le competenze del personale estero possono essere revocate in casi motivati.
 
@@ -823,7 +815,6 @@ Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 20
 Migrazione
 
 5 Per quanto attiene al rapporto di lavoro e alle norme disciplinari, il personale estero
-
 soggiace alle disposizioni dello Stato d’origine.
 6 La Confederazione risponde per i danni causati dal personale estero in Svizzera,
 
@@ -837,7 +828,6 @@ applica la legge del 14 marzo 195859 sulla responsabilità, qualora lo Stato osp
 esiga dalla Svizzera il risarcimento degli importi versati.
 
 2 Il personale svizzero che commette un reato in occasione di un intervento all’estero
-
 sottostà al diritto dello Stato ospitante. Se tale Stato rinuncia al perseguimento
 penale, si applica il Codice penale60.
 
@@ -848,9 +838,9 @@ Estensione del monitoraggio
 (art. 71abis cpv. 1 LStrI)62
 
 1 Il monitoraggio del rinvio coatto per via aerea degli stranieri contro i quali è stata
-
 pronunciata una decisione di allontanamento, espulsione o espulsione giudiziaria
 comprende le seguenti fasi:63
+
 a.
 
 l’accompagnamento delle persone interessate all’aeroporto;
@@ -866,9 +856,7 @@ il volo;
 d.64 l’arrivo all’aeroporto di destinazione e la consegna delle persone interessate
 alle autorità dello Stato di destinazione nel rispetto delle prerogative sovrane
 delle autorità di tale Stato.
-2 Se le persone interessate non possono essere consegnate nello Stato di destina-
-
-zione, il monitoraggio comprende anche il volo di ritorno in Svizzera, la presa in
+2 Se le persone interessate non possono essere consegnate nello Stato di destinazione, il monitoraggio comprende anche il volo di ritorno in Svizzera, la presa in
 consegna all’aeroporto e la consegna alle competenti autorità cantonali.
 
 57
@@ -903,7 +891,6 @@ Conferimento di compiti a terzi
 (art. 71abis cpv. 2 LStrI)65
 
 1 La SEM incarica terzi di compiti in materia di monitoraggio dei rinvii coatti per via
-
 aerea. I terzi incaricati devono essere indipendenti da tutti i servizi coinvolti in
 procedure del diritto degli stranieri o del diritto d’asilo o nell’esecuzione di allontanamenti, espulsioni o espulsioni giudiziarie.66
 2 La SEM può concludere convenzioni con i terzi incaricati.67
@@ -941,6 +928,7 @@ comunicare al capogruppo competente, durante il rinvio coatto, i loro reclami o 
 Art. 15i
 
 Rimborso dei costi
+
 (art. 71abis LStrI)69
 
 1 La SEM indennizza i terzi incaricati per i loro compiti inerenti al monitoraggio dei
@@ -1039,11 +1027,11 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 costruzione ed equipaggiamento riconosciuti, se lo stabilimento carcerario costruito,
 ampliato o trasformato offre almeno 50 posti di carcerazione.
 3 La Confederazione si assume fino al 100 per cento dei costi di costruzione ed
-
 equipaggiamento riconosciuti, se lo stabilimento carcerario costruito, ampliato o
 trasformato offre almeno 50 posti di carcerazione ed è prioritariamente destinato a
 garantire l’esecuzione degli allontanamenti nel settore dell’asilo direttamente dai
 centri della Confederazione.74
+
 Art. 15l
 
 Metodo di calcolo
@@ -1198,11 +1186,8 @@ Documenti di legittimazione
 
 presso la SEM i documenti di viaggio, come pure eventuali documenti di legittimazione stranieri in loro possesso.
 1bis Se le persone ammesse provvisoriamente non li depositano, la SEM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).85
-2 Conformemente
-
-alla decisione della SEM, le autorità cantonali rilasciano allo
+2 Conformemente alla decisione della SEM, le autorità cantonali rilasciano allo
 straniero una carta di soggiorno F, di validità limitata al massimo a un anno e prorogabile. La carta di soggiorno F vale nei confronti di tutte le autorità federali e cantonali come documento d’identità. Attesta unicamente lo statuto giuridico e non autorizza a varcare la frontiera.
-
 3 Il luogo di soggiorno e, se del caso, il permesso per l’esercizio di un’attività lucra-
 
 tiva sono iscritti nella carta di soggiorno F. Eventuali modifiche a tali iscrizioni sono
@@ -1235,8 +1220,8 @@ sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 di
 Migrazione
 
 5 La carta di soggiorno F è ritirata se lo straniero deve lasciare o lascia la Svizzera
-
 oppure se le condizioni di residenza sono disciplinate dalla polizia degli stranieri.
+
 Art. 21
 
 Ripartizione sui Cantoni
@@ -1504,9 +1489,7 @@ Disposizioni finali della modifica del 24 marzo 2004105
 per l’aiuto immediato (art. 15b) e l’indennità per l’esecuzione
 dell’allontanamento (art. 15c) saranno adeguate la prima volta per il 2005.
 
-2 La Confederazione versa ai Cantoni un’indennità per l’esecuzione dell’allontana-
-
-mento secondo l’articolo 15c della presente ordinanza per persone oggetto di una
+2 La Confederazione versa ai Cantoni un’indennità per l’esecuzione dell’allontanamento secondo l’articolo 15c della presente ordinanza per persone oggetto di una
 decisione di non entrata nel merito giusta gli articoli 32–34 e di una decisione di
 allontanamento ai sensi dell’articolo 44 della legge sull’asilo del 26 giugno 1998
 passate in giudicato prima dell’entrata in vigore della presente ordinanza. L’indennità forfetaria è versata soltanto se l’allontanamento è avvenuto entro nove mesi
@@ -1539,7 +1522,7 @@ per la prima volta al rincaro per il 2007.
 Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
 contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
 della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
-RU 2004 1549
+RU 2004 1649
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
@@ -1631,7 +1614,7 @@ il ritorno è di norma ragionevolmente esigibile
 Albania
 Austria
 Belgio
-Bosnia e Erzegovina
+Bosnia ed Erzegovina
 Bulgaria
 Cipro
 Croazia
@@ -1639,6 +1622,7 @@ Danimarca
 Estonia
 Finlandia
 Francia
+Georgia
 Germania
 Grecia
 Irlanda
@@ -1654,7 +1638,7 @@ Liechtenstein
 
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Malta
 Montenegro
 Norvegia
@@ -1662,7 +1646,7 @@ Paesi Bassi
 Polonia
 Portogallo
 Regno Unito
-Repubblica ceca
+Repubblica Ceca
 Romania
 Serbia
 Slovacchia
@@ -1671,4 +1655,5 @@ Spagna
 Svezia
 Ungheria
 
-Introdotto dal n. II dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
+Introdotto dal n. II dell’O del 25 ott. 2017 (RU 2017 6167). Nuovo testo giusta il n. I
+dell’O del 28 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2811).
