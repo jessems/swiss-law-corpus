@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VD"
 number: "141.11.1"
-title: "RÈGLEMENT d'application de la nouvelle loi sur le droit de cité vaudois"
+title: "RÈGLEMENT d'application de la loi du 19 décembre 2017 sur le droit de cité vaudois"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/43162eff-e874-4b3f-b097-2ed12164a63a/html"
+version: "2019-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/141.11.1?id=67bea363-8e2c-448e-8705-5a295b29de9d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24368"
 format: "portal-html"
 ---
@@ -37,7 +37,7 @@ arrête
 
 <sup>1</sup> Le secteur des naturalisations du service cantonal[^4] dont relève le droit de cité (désignés respectivement dans le présent règlement par " le Secteur " et " le Service ") est l'autorité cantonale compétente pour instruire les procédures découlant de la LDCV[^3] .
 
-<sup>2</sup> Le département dont relève le droit de cité (désigné dans le présent règlement par " le Département ") délègue au Service, respectivement au responsable du Secteur, ses compétences découlant de la LDCV.
+<sup>2</sup> Le département dont relève le droit de cité (désigné dans le présent règlement par " le Département ")[^5] délègue au Service, respectivement au responsable du Secteur, ses compétences découlant de la LDCV.
 
 <sup>3</sup> Le Service peut édicter des directives pour appliquer ou préciser le présent règlement.
 
@@ -383,11 +383,11 @@ pour une demande de Confédéré Fr. 100.- à 200.-
 
 # Titre VI DISPOSITIONS FINALES ET TRANSITOIRES
 
-###### Art. 33 Droit transitoire[^5]
+###### Art. 33 Droit transitoire[^6]
 
 <sup>1</sup> La municipalité peut décider de déléguer à une commission ad hoc issue du conseil communal ou général de procéder à l'audition des requérants ayant déposé une demande avant le 1<sup>er</sup>janvier 2018. La municipalité en informe le Service[^4] .
 
-<sup>2</sup> Cette commission sera dissoute à l'échéance du traitement des demandes déposées avant le 1<sup>er</sup>janvier 2018, mais au plus tard au 31 décembre 2019 .
+<sup>2</sup> Cette commission sera dissoute à l'échéance du traitement des demandes déposées avant le 1er janvier 2018, mais au plus tard au 31 décembre 2020 .
 
 <sup>3</sup> Cette commission remet un préavis écrit et motivé à la municipalité.
 
@@ -405,5 +405,5 @@ pour une demande de Confédéré Fr. 100.- à 200.-
 [^2]: Ordonnance du 17.06.2016 sur la nationalité suisse (RS 141.01)
 [^3]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
 [^4]: Le Secteur naturalisation du Service de la population
-[^5]: Historique: Modif. 1 du 25.09.2019 (Modification Al. 2; entrée en vigueur au 01.10.2019)
-[^6]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Historique: Modif. 1 du 25.09.2019 (Modification Al. 2; entrée en vigueur au 01.10.2019)
