@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "rm"
-version: "2019-05-15"
-source: "https://www.lexfind.ch/tolv/44087/rm"
+version: "2019-10-01"
+source: "https://www.lexfind.ch/tolv/245020/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinaziun da polizia (OPol)
-dals 21-06-2005 (versiun dals 15-05-2019)
+dals 21-06-2005 (versiun dals 01-10-2019)
 
 sa basond sin l'art. 39 da la lescha da polizia dal chantun Grischun dals 20 d'october
 20041)
@@ -122,8 +122,8 @@ Art. 8
 …*
 2
 Per survegnir ils grads da la truppa valan las suandantas premissas: *
-a)
-polizista u polizist scola da polizia reussida cun certificat professiunal federal
+a) * polizista u polizist instrucziun da polizia reussida cun certificat professiunal
+federal
 b) * appuntà 3 onns da servetsch sco er examen dal stgalim da consolidaziun reussì
 c)
 corporal 6 onns da servetsch
@@ -135,8 +135,8 @@ per spezialists po vegnir renconuschì er in examen professiunal.
 3
 …*
 4
-L'onn da la scola da polizia na vala betg sco onn da servetsch en il senn da las
-prescripziuns da promoziun.
+L'emprim onn da l'instrucziun da polizia na vala betg sco onn da servetsch en il
+senn da las prescripziuns da promoziun. *
 Art. 8a *
 4. cader
 1
@@ -148,7 +148,8 @@ Ils grads da cader èn – cun resalva d'in examen da spezialista e da spezialis
 liads ad onns da servetsch u a grads da la truppa tenor l'artitgel 8.
 3
 Cun bandunar ina funcziun da cader crodan davent ils dretgs da purtar il grad
-correspundent e la classa da funcziun correspundenta.
+correspundent e la classa da funcziun correspundenta. Decisivs èn sulettamain ils
+onns da servetsch. *
 Art. 9 *
 Procedura da promoziun
 1
@@ -217,8 +218,8 @@ Vestgadira ed equipament
 Commembras e commembers dal corp vegnan armads, equipads e reequipads en
 moda cunvegnenta.
 2
-Tgi che dispona d'unifurmas persunalas suffizientas e confurmas al temp, survegn
-– empè da las parts da l'unifurma ch'ella u el fiss autorisà da retrair – ina
+Tgi che dispona d'unifurmas persunalas suffizientas e confurmas al temp, po
+survegnir – empè da las parts da l'unifurma ch'ella u el fiss autorisà da retrair – ina
 indemnisaziun per la vestgadira da circa 30 pertschient dals custs d'acquisiziun. *
 3
 Parts da l'unifurma e l'arma da servetsch pon vegnir surlaschadas a las
@@ -257,6 +258,39 @@ Premissas
 1
 Las premissas per vegnir admess sco aspiranta u sco aspirant en ina scola da
 polizia sco er la procedura da recrutaziun vegnan fixadas da la regenza.
+Art. 20a *
+Instrucziun da polizia
+1
+L'instrucziun da polizista u polizist dura 2 onns.
+Art. 20b *
+Emprim onn da l'instrucziun da polizia
+1
+L'emprim onn da l'instrucziun da polizia vegn absolvì en ina scola tenor
+l'artitgel 19, cumplettà cun in praticum d'introducziun e terminà cun l'examen davart
+la capacitad d'intervenziun (ECI).
+2
+Durant il praticum d'introducziun n'è l'aspiranta u l'aspirant betg autorisà d'agir
+independentamain sco polizista u polizist. Resalvà resta il diever d'armas da fieu en
+cas da defensiun legitima u d'agid a la defensiun legitima. L'aspiranta u l'aspirant sto
+da tut temp vegnir accumpagnà d'ina polizista scolada u d'in polizist scolà.
+3
+Per l'emprim onn da l'instrucziun da polizia vegn fatg in contract d'instrucziun ch'è
+limità ad 1 onn.
+
+5
+
+613.100
+Art. 20c *
+Segund onn da l'instrucziun da polizia
+1
+Il segund onn da l'instrucziun da polizia cumpiglia in praticum en il corp da polizia.
+Quel vegn terminà cun l'examen professiunal federal.
+2
+Durant il praticum è la polizista u il polizist autorisà d'agir independentamain sco
+polizista u polizist.
+3
+Cun la polizista u il polizist che absolva il praticum vegn fatg in contract da lavur
+illimità.
 Art. 21
 Restituziun dals custs da scolaziun *
 1
@@ -264,12 +298,10 @@ Entrond en la scola da polizia ston las aspirantas ed ils aspirants s'obligar en
 da restituir ina part dals custs da scolaziun.
 2
 La restituziun importa tar l'extrada: *
-a)
-durant la scola da polizia fin a la terminaziun dal servetsch pratic 5000 francs
-b)
-alura fin a la terminaziun da la scola da polizia 25 000 francs
-c)
-entaifer il 1. onn da servetsch 35 000 francs
+a) * durant l'emprim onn da l'instrucziun da polizia fin al praticum d'introducziun
+8000 francs
+b) * alura fin a l'examen davart la capacitad d'intervenziun (ECI) 25 000 francs
+c) * l'emprim onn da servetsch sco polizista u polizist en il praticum 35 000 francs
 d)
 entaifer il 2. onn da servetsch 27 500 francs
 e)
@@ -284,16 +316,14 @@ l'obligaziun da restituziun. *
 Art. 22 *
 
 …
-5
 
-613.100
 Art. 23 *
 Entrada en il corp
 1
-Candidatas e candidats betg incorporads pon vegnir recepids en il corp da polizia,
-sch'ellas ed els han fatg ina scolaziun ch'è cumparegliabla cun la scola da polizia e
-disponan dal certificat professiunal federal sco polizista u sco polizist u sch'ellas ed
-els han enconuschientschas spezialas en in champ specific.
+Candidatas e candidats betg incorporads pon vegnir recepids en il corp da polizia
+suenter avair absolvì cun success l'assessment, sch'ellas ed els disponan dal certificat
+professiunal federal sco polizista u polizist u sch'ellas ed els han enconuschientschas
+spezialas en in champ specific. *
 Art. 24
 Surpigliada dal grad
 1
@@ -304,13 +334,18 @@ ademplidas. *
 Ils onns da servetsch prestads en in auter corp da polizia pon vegnir mess a quint
 per la promoziun. Sche onns da servetsch vegnan mess a quint uschia, sto quai
 vegnir menziunà en il contract da lavur.
+
+6
+
+613.100
 Art. 25
 Empermischun
 1
-Avant che cumenzar cun il servetsch pratic durant la scolaziun survegnan las
-aspirantas ed ils aspirants l'ordinaziun da la cumandanta u dal cumandant da polizia
-d'ademplir conscienziusamain las obligaziuns da servetsch, da star tar la vardad en
-tut las indicaziuns da servetsch e da restar discrets en chaussas da servetsch.
+Avant che cumenzar cun il praticum d'introducziun durant l'emprim onn da
+l'instrucziun da polizia survegnan las aspirantas ed ils aspirants l'ordinaziun da la
+cumandanta u dal cumandant da polizia d'ademplir conscienziusamain las
+obligaziuns da servetsch, da star tar la vardad en tut las indicaziuns da servetsch e da
+restar discrets en chaussas da servetsch. *
 2
 Las collavuraturas ed ils collavuraturs che vegnan admess da nov en il corp ston far
 la suandanta empermischun davant la cumandanta u davant il cumandant da polizia:
@@ -320,7 +355,7 @@ obligaziuns senza resguard da la persuna, senza ma laschar corrumper e tenor
 meglier savair e pudair, da ma tegnair strictamain a la vardad, da resguardar e da
 proteger ils dretgs da las burgaisas e dals burgais, da restar discreta / discret davart
 funcziuns e davart percepziuns da servetsch e d'impunder tut mia forza per liquidar
-mias incumbensas.»
+mias incumbensas.» *
 Art. 26
 Communicaziun
 1
@@ -332,12 +367,7 @@ Art. 27
 Cumpetenzas da relaschar directivas
 1
 Il departament fixescha il model directiv da la polizia chantunala.
-
-6
-
-613.100
 2
-
 La cumandanta u il cumandant da polizia relascha las instrucziuns da servetsch
 necessarias, spezialmain davart la direcziun, davart l'organisaziun, davart la
 recrutaziun, davart la scolaziun e davart la furmaziun supplementara, davart la
@@ -350,22 +380,28 @@ La cumandanta u il cumandant da polizia relascha las instrucziuns da servetsch
 necessarias davart la recrutaziun, davart la scolaziun e davart l'engaschament da las
 assistentas e dals assistents da segirezza.
 Art. 29
-Chastis e cumpetenza penala
+Mesiras disciplinaras *
 1
-Suenter avair sclerì ils fatgs e tadlà la persuna pertutgada, po la cumandanta u il
-cumandant da polizia pronunziar reprimandas a bucca ed en scrit sco chasti
-disciplinar u disponer ina translocaziun disciplinara.
+Suenter avair sclerì ils fatgs e suenter avair tadlà la persuna pertutgada, po la
+cumandanta u il cumandant da polizia pronunziar reprimandas a bucca ed en scrit
+sco chasti disciplinar u disponer ina translocaziun disciplinara. *
+2
+En cas d'ina translocaziun disciplinara n'exista nagin dretg sin indemnisaziun da las
+expensas. *
+7
+
+613.100
 Art. 30
 Sustegn da polizia
 1
 Davart il sustegn da polizia da maximalmain 250 dis da lavur d'ina persuna en il
-senn da l'artitgel 4 alineas 2 e 3 da la lescha da polizia 1) decida la cumandanta u il
+senn da l'artitgel 4 alineas 2 e 3 da la lescha da polizia 2) decida la cumandanta u il
 cumandant da polizia.
 Art. 31
 Sustegn tras forzas polizialas d'ordaifer
 1
 Sche polizistas e sche polizists prestan agid tenor l'artitgel 4 da la lescha da
-polizia2), èn ellas ed els suttamess al commando da polizia mo en il rom da quest
+polizia3), èn ellas ed els suttamess al commando da polizia mo en il rom da quest
 agid sin il territori chantunal. En quest cas han ellas ed els las medemas cumpetenzas
 ed obligaziuns sco las collavuraturas ed ils collavuraturs da la polizia chantunala.
 Areguard il dretg da persunal ed areguard il dretg d'assicuranzas restan ellas ed els
@@ -374,34 +410,22 @@ Art. 32
 Collavuraziun da la polizia cun las vischnancas
 1
 Davart il sustegn vicendaivel en il senn da l'artitgel 5 alineas 1 e 2 da la lescha da
-polizia3) decida la cumandanta u il cumandant da polizia.
+polizia4) decida la cumandanta u il cumandant da polizia.
 2
 Ina indemnisaziun dals custs tenor l'artitgel 5 alinea 1 da la lescha da polizia è
 exclusa, uschenavant ch'igl exista ina delegaziun permanenta d'incumbensas da
 polizia ch'è reglada contractualmain.
-
-1)
-2)
-3)
-
-DG 613.000
-DG 613.000
-DG 613.000
-
-7
-
-613.100
 Art. 32a *
 Servetsch d'infurmaziun
 1
 La cumandanta u il cumandant da polizia exequescha la surveglianza ierarchica en
-il senn da l'artitgel 82 da la lescha federala davart il servetsch d'infurmaziun 2).
+il senn da l'artitgel 82 da la lescha federala davart il servetsch d'infurmaziun5).
 
 5a. Mesiras *
 Art. 33
 Mesiras polizialas *
 1
-Davart las suandantas mesiras da la lescha da polizia 3) decida in'uffiziera u in
+Davart las suandantas mesiras da la lescha da polizia6) decida in'uffiziera u in
 uffizier da polizia: *
 a) * fermar tenor l'artitgel 9 alinea 4;
 b) * fermanza da polizia tenor l'artitgel 15;
@@ -410,6 +434,21 @@ d) * perquirir localitads betg publicas tenor l'artitgel 20;
 e) * …
 f) * survegliar la correspundenza per posta ed il traffic da telecommunicaziun
 ordaifer proceduras penalas tenor l'artitgel 22d.
+2)
+3)
+4)
+5)
+6)
+
+8
+
+DG 613.000
+DG 613.000
+DG 613.000
+CS 121
+DG 613.000
+
+613.100
 g) * …
 2
 …*
@@ -422,7 +461,7 @@ chaschun d'occurrenzas da sport *
 1
 La cumandanta u il cumandant da polizia è l'autoritad cumpetenta tenor ils artitgels
 3a e 3b alinea 2 dal concordat davart las mesiras cunter la violenza a chaschun
-d'occurrenzas da sport4). *
+d'occurrenzas da sport7). *
 a) * …
 b) * …
 c) * …
@@ -441,24 +480,13 @@ obligaziun da sa preschentar a la polizia tenor l'artitgel 6 e l'artitgel 7 dal
 concordat;
 c)
 fermanza da polizia tenor l'artitgel 8 e l'artitgel 9 dal concordat.
-2)
-3)
-4)
-
-8
-
-CS 121
-DG 613.000
-DG 613.180
-
-613.100
 Art. 33b *
 Mesiras dal cudesch da procedura penala *
 1
 La polizia chantunala fixescha, tge polizistas e tge polizists che dastgan interrogar
 perditgas per incumbensa da la procura publica.
 2
-Davart las suandantas mesiras repressivas dal cudesch da procedura penala 1) decida
+Davart las suandantas mesiras repressivas dal cudesch da procedura penala 8) decida
 in'uffiziera u in uffizier da polizia: *
 a)
 prolungaziun da l'arrestaziun provisorica en cas da surpassaments tenor
@@ -476,15 +504,25 @@ Surveglianza visuala e sonora senza l'identificaziun da persunas
 1
 La polizia chantunala po survegliar lieus generalmain accessibels en moda visuala
 e sonora, sch'i na vegnan betg registradas uschia datas da persunas.
+
+7)
+8)
+
+DG 613.180
+CS 312.0
+
+9
+
+613.100
 Art. 34b *
 Surveglianza secreta da lieus generalmain accessibels
 1
-Mesiras en il senn da l'artitgel 22a da la lescha da polizia2) vegnan ordinadas per
+Mesiras en il senn da l'artitgel 22a da la lescha da polizia9) vegnan ordinadas per
 identifitgar malfatgs u delinquentas e delinquents.
 Art. 34c *
 Procuraziun d'infurmaziuns e surveglianza relativas a l'acziun
 1
-Mesiras en il senn da l'artitgel 22c da la lescha da polizia3) vegnan ordinadas da la
+Mesiras en il senn da l'artitgel 22c da la lescha da polizia 10) vegnan ordinadas da la
 manadra u dal manader da l'acziun.
 Art. 34d *
 
@@ -506,17 +544,7 @@ Per las persunas pertutgadas ston las cameras che las polizistas ed ils polizist
 portan sco er las registraziuns che vegnan fatgas esser percorschiblas.
 2
 Suenter 30 dis vegn la registraziun stizzada automaticamain.
-1)
-2)
-3)
 
-CS 312.0
-DG 613.000
-DG 613.000
-
-9
-
-613.100
 6. Incumbensas da las vischnancas
 Art. 35
 Scolaziun adequata
@@ -527,11 +555,26 @@ er ina scolaziun davart la signalisaziun manuala dal traffic tar in corp communa
 polizia pli grond.
 2
 Per in servetsch armà u per prender mesiras tenor l'artitgel 3 alinea 1ter da la lescha
-da polizia1) dovri la scolaziun da polizista u da polizist cun certificat professiunal
+da polizia11) dovri la scolaziun da polizista u da polizist cun certificat professiunal
 federal. *
 3
 I valan las medemas disposiziuns transitoricas sco tar l'introducziun da l'examen
-professiunal federal2).
+professiunal federal12).
+
+9)
+
+DG 613.000
+DG 613.000
+11)
+DG 613.000
+12)
+art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per il polizist,
+approvà dal DFE
+10)
+
+10
+
+613.100
 Art. 36
 Designaziun da la polizia communala
 1
@@ -542,7 +585,7 @@ polizia.
 Art. 36a *
 Procedura da multas disciplinaras
 1
-Las multas disciplinaras tenor l'artitgel 36k da la lescha da polizia3) importan per:
+Las multas disciplinaras tenor l'artitgel 36k da la lescha da polizia13) importan per:
 a)
 la periclitaziun tras fieus artifizials (art. 36c LPol): 150.– francs;
 b)
@@ -565,22 +608,8 @@ Champ d'applicaziun
 Las disposiziuns da questa part valan per datas che vegnan elavuradas da la polizia
 chantunala e che sa refereschan a persunas, a cas ed a fatgs, uschenavant che la
 polizia chantunala n'è betg activa sco polizia giudiziala.
-1)
-2)
-
-3)
-
-10
-
-DG 613.000
-art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per il polizist,
-approvà dal DFE
-DG 613.000
-
-613.100
 2
-
-L'elavuraziun da datas da la polizia giudiziala è suttamessa a la procedura penala 1).
+L'elavuraziun da datas da la polizia giudiziala è suttamessa a la procedura penala 14).
 Quai pertutga tut las datas che vegnan retschertgadas per sclerir in act chastiabel.
 3
 Per datas che vegnan elavuradas en sistems da la confederaziun valan las
@@ -593,11 +622,23 @@ Art. 39
 Datas davart persunas ch'èn prontas d'utilisar violenza
 1
 Datas davart persunas ch'èn prontas d'utilisar violenza tenor l'artitgel 28 da la
-lescha da polizia2) vegnan elavuradas, sch'i dat indizis ch'i vegn commess,
+lescha da polizia15) vegnan elavuradas, sch'i dat indizis ch'i vegn commess,
 smanatschà u repetì in act chastiabel en spezial cunter il corp, cunter la vita e cunter
 la libertad. *
 2
 …*
+
+13)
+
+DG 613.000
+DG 350.000
+15)
+DG 613.000
+14)
+
+11
+
+613.100
 Art. 40
 Access a las datas
 1
@@ -615,7 +656,7 @@ Dretg da prender invista
 1
 Tar la polizia chantunala ha mintga persuna il dretg da prender invista da las datas
 che concernan sasezza. Las restricziuns sa drizzan tenor la lescha chantunala davart
-la protecziun da datas3).
+la protecziun da datas16).
 2
 La persuna pertutgada po pretender che las datas vegnian rectifitgadas, sch'igl èn
 arcunadas datas faussas.
@@ -628,18 +669,6 @@ A la persuna pertutgada po vegnir refusà da dar invista da sias datas, sche int
 publics, spezialmain la segirezza, u sche terzs interess s'opponan al dretg da prender
 invista. Per ils medems motivs po er vegnir refusà d'extinguer anticipadamain las
 datas.
-
-1)
-2)
-3)
-
-DG 350.000
-DG 613.000
-DG 171.100
-
-11
-
-613.100
 Art. 43
 Organisaziun e surveglianza
 1
@@ -658,16 +687,17 @@ Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur il 1. da fanadur 2005. A medem temp vegnan
 abolids il reglament da servetsch e d'organisaziun da la polizia chantunala dals
-24 d'avust 19872) ed il reglament da recrutaziun e da promoziun da la polizia
-chantunala dal Grischun dals 27 d'october 19983).
+24 d'avust 198717) ed il reglament da recrutaziun e da promoziun da la polizia
+chantunala dal Grischun dals 27 d'october 199818).
+16)
 
-2)
-3)
+DG 171.100
+CUL 1987, 1827 e midadas tenor il register da la CUL
+18)
+CUL 1998, 4270 e CUL 2000, 4582
+17)
 
 12
-
-CUL 1987, 1827 e midadas tenor il register da la CUL
-CUL 1998, 4270 e CUL 2000, 4582
 
 613.100
 
@@ -975,6 +1005,22 @@ Conclus
 18-12-2018
 18-12-2018
 12-03-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
 
 14
 
@@ -991,6 +1037,22 @@ Entrada en vigur
 01-01-2019
 01-01-2019
 15-05-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
 
 Element
 Art. 34b
@@ -1005,6 +1067,22 @@ Art. 39 al. 2
 Art. 40 al. 2
 Art. 41
 Art. 3 al. 2
+Art. 8 al. 2, a)
+Art. 8 al. 4
+Art. 8a al. 3
+Art. 17 al. 2
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 21 al. 2, a)
+Art. 21 al. 2, b)
+Art. 21 al. 2, c)
+Art. 23 al. 1
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
 
 Modificaziun
 integraziun
@@ -1019,6 +1097,22 @@ aboliziun
 integraziun
 aboliziun
 aboliziun
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
 
 Publicaziun en la CUL
 2018-024
@@ -1033,6 +1127,22 @@ Publicaziun en la CUL
 2018-024
 2018-024
 2019-003
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
 
 613.100
 
@@ -1052,19 +1162,35 @@ Art. 7a
 Art. 8
 Art. 8 al. 1
 Art. 8 al. 2
+Art. 8 al. 2, a)
 Art. 8 al. 2, b)
 Art. 8 al. 2, d)
 Art. 8 al. 3
+Art. 8 al. 4
 Art. 8a
+Art. 8a al. 3
 Art. 9
 Art. 10
 Art. 17 al. 2
+Art. 17 al. 2
+Art. 20a
+Art. 20b
+Art. 20c
 Art. 21
 Art. 21 al. 2
+Art. 21 al. 2, a)
+Art. 21 al. 2, b)
+Art. 21 al. 2, c)
 Art. 21 al. 4
 Art. 22
 Art. 23
+Art. 23 al. 1
 Art. 24 al. 1
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
 Art. 32a
 Titel 5a.
 Art. 33
@@ -1083,22 +1209,6 @@ Art. 33 al. 1, g)
 Art. 33 al. 1, g)
 Art. 33 al. 2
 Art. 33 al. 2
-Art. 33 al. 3
-Art. 33 al. 3
-Art. 33a
-Art. 33a
-Art. 33a al. 1
-Art. 33a al. 1
-Art. 33a al. 1, a)
-Art. 33a al. 1, b)
-Art. 33a al. 1, c)
-Art. 33a al. 2
-Art. 33a al. 3
-Art. 33a al. 4
-Art. 33b
-Art. 33b
-Art. 33b al. 2
-Art. 34
 
 Conclus
 21-06-2005
@@ -1115,19 +1225,35 @@ Conclus
 05-07-2011
 05-07-2011
 05-07-2011
+24-09-2019
 14-01-2014
 05-07-2011
 05-07-2011
+24-09-2019
+05-07-2011
+24-09-2019
 05-07-2011
 05-07-2011
 05-07-2011
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+05-07-2011
+05-07-2011
+24-09-2019
+24-09-2019
+24-09-2019
 05-07-2011
 05-07-2011
 05-07-2011
+24-09-2019
 05-07-2011
-05-07-2011
-05-07-2011
-05-07-2011
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
+24-09-2019
 18-12-2018
 18-12-2018
 19-06-2007
@@ -1145,22 +1271,6 @@ Conclus
 21-12-2010
 18-12-2018
 26-05-2015
-18-12-2018
-26-05-2015
-18-12-2018
-19-06-2007
-18-12-2018
-21-12-2010
-26-05-2015
-26-05-2015
-26-05-2015
-26-05-2015
-26-05-2015
-26-05-2015
-18-12-2018
-21-12-2010
-18-12-2018
-18-12-2018
 18-12-2018
 
 Entrada en vigur
@@ -1178,19 +1288,35 @@ Entrada en vigur
 01-07-2011
 01-07-2011
 01-07-2011
+01-10-2019
 01-01-2014
 01-07-2011
 01-07-2011
+01-10-2019
+01-07-2011
+01-10-2019
 01-07-2011
 01-07-2011
 01-07-2011
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-07-2011
+01-07-2011
+01-10-2019
+01-10-2019
+01-10-2019
 01-07-2011
 01-07-2011
 01-07-2011
+01-10-2019
 01-07-2011
-01-07-2011
-01-07-2011
-01-07-2011
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
+01-10-2019
 01-01-2019
 01-01-2019
 01-07-2007
@@ -1208,22 +1334,6 @@ Entrada en vigur
 01-01-2011
 01-01-2019
 21-05-2015
-01-01-2019
-21-05-2015
-01-01-2019
-01-07-2007
-01-01-2019
-01-01-2011
-21-05-2015
-21-05-2015
-21-05-2015
-21-05-2015
-21-05-2015
-21-05-2015
-01-01-2019
-01-01-2011
-01-01-2019
-01-01-2019
 01-01-2019
 
 Modificaziun
@@ -1242,18 +1352,34 @@ midada dal titel
 aboliziun
 midada
 midada
+midada
 aboliziun
 aboliziun
+midada
 integraziun
+midada
 revisiun totala
 revisiun totala
 midada
+midada
+integraziun
+integraziun
+integraziun
 midada dal titel
+midada
+midada
+midada
 midada
 midada
 aboliziun
 revisiun totala
 midada
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
 integraziun
 integraziun
 midada dal titel
@@ -1270,22 +1396,6 @@ midada
 midada
 integraziun
 aboliziun
-integraziun
-aboliziun
-integraziun
-aboliziun
-integraziun
-midada dal titel
-midada
-midada
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-integraziun
-integraziun
-midada dal titel
 integraziun
 aboliziun
 
@@ -1293,6 +1403,22 @@ Publicaziun en la CUL
 2006, 4299
 2019-003
 2018-024
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
+2019-022
 2018-024
 2018-024
 2018-024
@@ -1307,27 +1433,28 @@ Publicaziun en la CUL
 2010, 4815
 2018-024
 2015-018
-2018-024
-2015-018
-2018-024
-2018-024
-2010, 4815
-2015-018
-2015-018
-2015-018
-2015-018
-2015-018
-2015-018
-2018-024
-2010, 4815
-2018-024
-2018-024
 2018-024
 
 15
 
 613.100
 Element
+Art. 33 al. 3
+Art. 33 al. 3
+Art. 33a
+Art. 33a
+Art. 33a al. 1
+Art. 33a al. 1
+Art. 33a al. 1, a)
+Art. 33a al. 1, b)
+Art. 33a al. 1, c)
+Art. 33a al. 2
+Art. 33a al. 3
+Art. 33a al. 4
+Art. 33b
+Art. 33b
+Art. 33b al. 2
+Art. 34
 Art. 34a
 Art. 34b
 Art. 34c
@@ -1344,6 +1471,22 @@ Art. 41
 16
 
 Conclus
+26-05-2015
+18-12-2018
+19-06-2007
+18-12-2018
+21-12-2010
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+18-12-2018
+21-12-2010
+18-12-2018
+18-12-2018
+18-12-2018
 18-12-2018
 18-12-2018
 18-12-2018
@@ -1358,6 +1501,22 @@ Conclus
 18-12-2018
 
 Entrada en vigur
+21-05-2015
+01-01-2019
+01-07-2007
+01-01-2019
+01-01-2011
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+01-01-2019
+01-01-2011
+01-01-2019
+01-01-2019
+01-01-2019
 01-01-2019
 01-01-2019
 01-01-2019
@@ -1373,6 +1532,22 @@ Entrada en vigur
 
 Modificaziun
 integraziun
+aboliziun
+integraziun
+midada dal titel
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+integraziun
+integraziun
+midada dal titel
+integraziun
+aboliziun
+integraziun
 integraziun
 integraziun
 integraziun
@@ -1386,6 +1561,21 @@ integraziun
 aboliziun
 
 Publicaziun en la CUL
+2015-018
+2018-024
+2018-024
+2010, 4815
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2018-024
+2010, 4815
+2018-024
+2018-024
+2018-024
 2018-024
 2018-024
 2018-024
