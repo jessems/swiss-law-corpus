@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2019-05-08"
-source: "https://www.lexfind.ch/tolv/123451/it"
+version: "2019-10-02"
+source: "https://www.lexfind.ch/tolv/123461/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ richiamati la legge sulla gestione finanziaria dello Stato del 20 gennaio 1986 e
 decreta:
 Delega di competenza
 1L’allegato al presente regolamento specifica le decisioni che sono delegate alle istanze subordinate.
-Art. 12
+Art. 1
 2Le decisioni circa l’esecuzione di spese, l’assunzione di impegni e la delibera di lavori e forniture e gli incassi sono delegate alle unità amministrative
-responsabili del Centro costo.
+responsabili del Centro costo.2
 3Restano riservate le limitazioni e le competenze di delega definite dall’allegato al regolamento.
 Responsabilità e controllo
 1Per l’applicazione e l’esecuzione delle deleghe valgono le disposizioni sui doveri di servizio previste dalla legge sull’ordinamento degli
@@ -38,11 +38,12 @@ a) con firma collettiva a due del funzionario che ha istruito la pratica o del s
 la competenza di decisione o del suo sostituto;
 b) con firma individuale del funzionario dirigente responsabile dell'unità cui è attribuita la competenza di decisione, o del suo sostituto se lo stesso
 funzionario ha istruito la pratica o in altri casi stabiliti dal Dipartimento per giustificati motivi;
-c) senza firma per le decisioni individuali emanate in grande numero tramite procedure automatizzate (notifica di tassazione, imposta di circolazione,
-ecc.).
-Rimedi:
+
 Adesso R sulla gestione finanziaria dello Stato del 21 dicembre 2004 - BU 2005, 1.
-Validità sospesa per mandati esterni superiori a 5'000 franchi, risoluzione governativa del 28 aprile 2004 - BU 2004, 218.
+Per il periodo 2020-2023 è sospesa ogni delega relativa all’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel
+regolamento delle deleghe di competenze decisionali del 24 agosto 1994 e nel relativo allegato, così come nelle specifiche leggi settoriali. Sono considerati
+mandati esterni di gestione corrente gli incarichi attribuiti per prestazioni di lavoro e professionali riferiti a studi, ricerche, calcoli, perizie, progettazioni, pareri e
+consulenze - BU 2019, 394; precedenti modifiche: BU 2004, 218; BU 2016, 510.
 3 Cpv. modificato dal R 21.12.2004; in vigore dal 4.1.2005 - BU 2005, 8; precedente modifica: BU 2004, 254.
 4 Art. modificato dal R 5.7.1995; in vigore dal 18.7.1995 - BU 1995, 361.
 1
@@ -51,6 +52,12 @@ Validità sospesa per mandati esterni superiori a 5'000 franchi, risoluzione gov
 1
 
 172.220
+c)
+
+senza firma per le decisioni individuali emanate in grande numero tramite procedure automatizzate (notifica di tassazione, imposta di circolazione,
+ecc.).
+
+Rimedi:
 Diritto di reclamo
 1Le decisioni dei Dipartimenti, della Cancelleria e delle istanze subordinate sono suscettibili di reclamo nei casi stabiliti dal Consiglio di Stato
 Art. 4
@@ -83,7 +90,6 @@ Art. 9
 subordinate dell'8 maggio 1979.
 2Esso è pubblicato con il relativo allegato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 1995.
 Pubblicato nel BU 1994, 481 e BU 1995, 1.
-
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 7 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
@@ -94,11 +100,10 @@ Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 
 172.220
 Revoca delega
-La Cancelleria dello Stato comunica che con risoluzione n. 5394 del 7 dicembre 2016 il Consiglio di Stato ha sospeso ogni delega ai Dipartimenti e alle
-unità amministrative subordinate relativa al conferimento di mandati di gestione corrente superiori a 5’000: franchi fino al 31 dicembre 2019.
-Sono considerati mandati esterni di gestione corrente gli incarichi a persone per prestazioni di lavoro e professionali riferite a studi, ricerche, calcoli,
-perizie, progettazioni, pareri e consulenze. Sono invece escluse le commesse (acquisti e forniture).
-BU 2016, 510.
+Per il periodo 2020-2023 è sospesa ogni delega relativa all’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel
+regolamento delle deleghe di competenze decisionali del 24 agosto 1994 e nel relativo allegato, così come nelle specifiche leggi settoriali. Sono
+considerati mandati esterni di gestione corrente gli incarichi attribuiti per prestazioni di lavoro e professionali riferiti a studi, ricerche, calcoli, perizie,
+progettazioni, pareri e consulenze - BU 2019, 394; precedenti modifiche: BU 2004, 218; BU 2016, 510.
 
 3
 
@@ -314,7 +319,7 @@ spese di rappresentanza (voci 317.20)
 172.220
 acquisto materiale e attrezzature tecniche e di
 laboratorio e stipulazione dei relativi contratti di
-manutenzione dell?organizzazione sociopsichiatrica
+manutenzione dell’organizzazione sociopsichiatrica
 cantonale, del Centro professionale e sociale, del
 Laboratorio cantonale, dell’Istituto cantonale di
 microbiologia e dell’Istituto cantonale di patologia
@@ -373,22 +378,6 @@ CdS
 opera
 - DC fino a fr. 100'000: per singola
 opera
-Divisioni / Segreteria generale /
-Cancelleria
-
-no
-
-- fino a fr. 5'000: servizi
-- fino a fr. 10'000: divisione
-- fino a fr. 50'000: dipartimento
-
-no
-
-Delega a
-
-Reclamo
-
-Segreteria CdS
 
 no
 
@@ -401,6 +390,11 @@ L
 decisione sull’autorizzazione a rappresentare lo Stato in CdS
 procedimenti amministrativi
 
+Divisioni / Segreteria generale /
+Cancelleria
+
+no
+
 L
 
 172.100
@@ -410,9 +404,31 @@ L
 Spese o contributi per conferenze intercantonali o enti
 analoghi e loro finanziamento
 
-CdS
+- fino a fr. 5'000: servizi
+- fino a fr. 10'000: divisione
+- fino a fr. 50'000: dipartimento
 
 no
+
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
+Segreteria CdS
+
+no
+
+CdS
+
+Segreteria CdS
+
+no
+
+CdS
 
 CANCELLERIA DELLO STATO
 Atto
@@ -423,28 +439,14 @@ Art.
 
 Oggetto
 opposizione a precetti esecutivi
-
-6
-
-Competenza
-originaria
-CdS
-
-172.220
 modifiche nella sottoscrizione di abbonamenti a giornali
 per uffici e scuole
 
-CdS
+6
 
-Segreteria CdS
-
-no
-
+172.220
 istanze di proroga di termini nelle procedure di
 consultazione
-ordine di pubblicazione sul Bollettino ufficiale di leggi e
-DL scaduto infruttuoso il termine di referendum, con
-data di entrata in vigore già stabilita dalla L o dal DL
 
 CdS
 
@@ -452,11 +454,39 @@ Cancelleria
 
 no
 
+L
+
+171.100
+
+82
+
+ordine di pubblicazione sul Bollettino ufficiale di leggi e
+DL scaduto infruttuoso il termine di referendum, con
+data di entrata in vigore già stabilita dalla L o dal DL
+
 CdS
 
 Segreteria GC
 
 no
+
+L
+
+171.100
+
+82
+
+CdS
+
+Segreteria GC
+
+no
+
+L
+
+165.100
+
+12
 
 ordine di pubblicazione sul Foglio ufficiale di leggi e
 decreti legislativi
@@ -465,33 +495,9 @@ requisiti di legge
 
 CdS
 
-Segreteria GC
-
-no
-
-CdS
-
 Servizio dei ricorsi del CdS
 
 no
-
-L
-
-171.100
-
-82
-
-L
-
-171.100
-
-82
-
-L
-
-165.100
-
-12
 
 L
 
@@ -588,39 +594,10 @@ acquisto abbigliamento ed equipaggiamento personale; CdS
 acquisto, manutenzione e sostituzione di attrezzature e
 acquisto di materiale di consumo specifico delle
 Strutture carcerarie cantonali
-
-R
-
-143.250
-
-2
-
-R
-
-173.110
-
-47 cpv. 2
-
-L
-
-178.200
-
-27a
-
-L
-
-181.100
-
-L
-
 acquisto abbigliamento ed equipaggiamento personale; CdS
 manutenzione e sostituzione di attrezzature e acquisto
 di materiale di consumo specifico; spese di ritiro e
 smaltimento rifiuri delle Strutture carcerarie cantonali
-concessione di sussidi a favore di progetti di
-CdS
-integrazione, di prevenzione della discriminazione e di
-lotta al razzismo
 
 - fino a fr. 10’000: Strutture
 carcerarie
@@ -633,21 +610,45 @@ giustizia
 
 no
 
+no
+
+R
+
+143.250
+
+2
+
+concessione di sussidi a favore di progetti di
+integrazione, di prevenzione della discriminazione e di
+lotta al razzismo
+
+CdS
+
 fino a fr. 30’000: Dipartimento
 
 no
 
-no
+R
 
-no
+173.110
 
-Autorità competente per infliggere multe ai dipendenti
-delle Strutture carcerarie (SCC)
-dilazione, sospensione e condono di tasse e spese
+47 cpv. 2
 
 CdS
 
 fino a fr. 300: Direttore SCC
+
+no
+
+L
+
+178.200
+
+27a
+
+Autorità competente per infliggere multe ai dipendenti
+delle Strutture carcerarie (SCC)
+dilazione, sospensione e condono di tasse e spese
 
 CdS
 
@@ -659,6 +660,10 @@ condono
 - fino a fr. 30’000: Divisione della
 giustizia per il condono
 
+L
+
+181.100
+
 17 cpv. 1
 
 rinvio sedute ordinarie Assemblea comunale e
@@ -669,6 +674,8 @@ CdS
 Sezione degli enti locali
 
 no
+
+L
 
 181.100
 
@@ -731,6 +738,9 @@ Sezione degli enti locali
 
 no
 
+8
+
+172.220
 L
 
 181.100
@@ -745,9 +755,6 @@ DI
 
 no
 
-8
-
-172.220
 L
 
 181.100
@@ -928,6 +935,9 @@ Sezione degli enti locali
 
 no
 
+9
+
+172.220
 R
 
 183.110
@@ -943,9 +953,6 @@ Sezione degli enti locali
 
 no
 
-9
-
-172.220
 R
 
 183.110
@@ -1122,6 +1129,9 @@ Sezione della popolazione
 
 no
 
+10
+
+172.220
 L
 
 216.100
@@ -1131,15 +1141,12 @@ L
 determinazione dell’ordine di introduzione dei registri
 fondiari definitivi
 
+CdS
+
 Divisione della giustizia
 
 no
 
-10
-
-CdS
-
-172.220
 L
 
 216.100
@@ -1343,7 +1350,9 @@ DI
 SMPP
 
 no
+11
 
+172.220
 L
 
 520.100
@@ -1358,9 +1367,6 @@ SMPP
 
 sì
 
-11
-
-172.220
 L
 
 520.100
@@ -1589,6 +1595,9 @@ SMPP
 
 sì
 
+12
+
+172.220
 R
 
 520.110
@@ -1603,9 +1612,6 @@ SMPP
 
 no
 
-12
-
-172.220
 R
 
 520.110
@@ -1798,6 +1804,9 @@ SMPP
 
 no
 
+13
+
+172.220
 R
 
 520.110
@@ -1826,9 +1835,6 @@ SMPP
 
 no
 
-13
-
-172.220
 R
 
 520.110
@@ -1963,8 +1969,6 @@ R
 
 561.360
 
-2
-
 acquisto e manutenzione apparecchi tecnici
 
 CdS
@@ -1973,32 +1977,34 @@ CdS
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
-L
+14
+
+2
+
+172.220
 L
 
 710.100
-723.100
 
 3 cpv. 1
-25
 
 conferimento del diritto di espropriazione
-approvazione del regolamento organico speciale per i
-consorzi di sistemazione delle acque ecc.
 
-CdS
 CdS
 
 Divisione della giustizia
+
+no
+
+L
+
+723.100
+
+25
+
 Sezione degli enti locali
 
-14
-
 no
-no
-
-172.220
-DL
 
 DL
 
@@ -2027,6 +2033,9 @@ del
 BU 2006,
 564)
 
+approvazione del regolamento organico speciale per i
+CdS
+consorzi di sistemazione delle acque ecc.
 autorità di ricorso contro decisioni su reclamo dell’Ufficio DI
 dei registri
 
@@ -2039,6 +2048,8 @@ autorità che infligge la multa
 Divisione della giustizia
 
 no
+
+DL
 
 DI
 
@@ -3710,9 +3721,6 @@ Sezione istituti e aiuto domiciliare
 
 sì
 
-27
-
-172.220
 DIPARTIMENTO DELL’EDUCAZIONE, DELLA CULTURA E DELLO SPORT (DECS)
 Atto
 
@@ -3724,12 +3732,14 @@ Oggetto
 
 Competenza
 originaria
-CdS
 
 Delega a
 
 Reclamo
 
+27
+
+172.220
 L
 
 173.100
@@ -3739,6 +3749,8 @@ L
 pubblicazione concorsi per la nomina o l’incarico di
 docenti sul FU, annullamento, sospensione della
 procedura assunzione
+
+CdS
 
 DECS
 
@@ -3827,15 +3839,6 @@ manutenzione
 
 no
 
-Ufficio della geomatica
-
-no
-
-- fino a fr. 30’000: SST
-- fino a fr. 100’000: DSTM
-
-no
-
 DIPARTIMENTO DEL TERRITORIO (DT)
 Atto
 
@@ -3860,6 +3863,10 @@ L
 
 18a
 
+Ufficio della geomatica
+
+no
+
 L
 
 445.100
@@ -3874,13 +3881,11 @@ CdS
 monumenti appartenenti ad enti di diritto pubblico o
 privato
 
-28
+- fino a fr. 30’000: SST
+- fino a fr. 100’000: DSTM
 
-Competenza
-originaria
-CdS
+no
 
-172.220
 L
 
 445.100
@@ -3912,11 +3917,22 @@ Ufficio dei beni culturali
 
 no
 
+28
+
+Competenza
+originaria
+CdS
+
+172.220
 L
 
 445.100
 
 49
+
+multe in materia di monumenti storici ed artistici sino a
+30'000 franchi
+perseguimento delle contravvenzioni
 
 DT
 
@@ -3929,10 +3945,6 @@ L
 480.100
 
 41 cpv. 2
-
-multe in materia di monumenti storici ed artistici sino a
-30'000 franchi
-perseguimento delle contravvenzioni
 
 DT
 
@@ -4063,9 +4075,6 @@ Ufficio domande di costruzione
 
 no
 
-29
-
-172.220
 L
 
 705.100
@@ -4097,6 +4106,9 @@ Servizi generali
 
 no
 
+29
+
+172.220
 L
 
 705.100
@@ -4268,9 +4280,6 @@ DA
 
 no
 
-30
-
-172.220
 L
 
 722.300
@@ -4314,6 +4323,9 @@ DC
 
 no
 
+30
+
+172.220
 L
 
 723.100
@@ -4325,8 +4337,6 @@ autorizzazioni ai Consorzi per il prelievo di contributi
 DT
 
 DSTM/DA/DC
-
-no
 
 L
 
@@ -4450,9 +4460,6 @@ manutenzione
 
 no
 
-31
-
-172.220
 L
 
 725.100
@@ -4462,6 +4469,12 @@ L
 chiusura strade per altri motivi:
 
 CdS
+
+L
+
+725.100
+
+49
 
 no
 
@@ -4473,21 +4486,20 @@ nel contesto di manifestazioni ricreative
 
 Polizia
 
-L
-
-725.100
-
-49
-
 autorizzazione per scavi e costruzioni
 
 DT
+
+no
 
 Area dell’esercizio e della
 manutenzione
 
 no
 
+31
+
+172.220
 L
 
 726.100
@@ -4632,15 +4644,12 @@ L
 ratifica delle delibere per opere sussidiate in materia di
 arginatura
 
+DT
+
 Ufficio dei corsi d’acqua
 
 no
 
-32
-
-DT
-
-172.220
 L
 
 730.110
@@ -4687,12 +4696,21 @@ Sezione della mobilità
 
 no
 
+32
+
+172.220
 L
 
 752.100
 
 16 e
 17 cpv. 4
+
+L
+
+770.100
+
+L
 
 autorizzazione a stipulare mandati di prestazione e
 contratti per Comunità tariffali, secondo modalità e
@@ -4705,10 +4723,6 @@ Sezione della mobilità
 
 no
 
-L
-
-770.100
-
 2, 3, 5, 6, 7, dichiarazione utilità pubblica e concessione
 CdS
 9 e 13
@@ -4718,8 +4732,6 @@ delle opposizioni
 Uffici forestali di circondario
 
 no
-
-L
 
 770.100
 
@@ -4797,6 +4809,8 @@ L
 
 44 e segg.
 
+DT
+
 L
 
 833.100
@@ -4808,22 +4822,6 @@ fognatura
 ordini di allacciamento alla rete delle canalizzazioni o
 per sistemi speciali di evacuazione e depurazione
 
-DT
-Dipartimento
-
-no
-
-Sezione della protezione dell’aria
-no
-dell’acqua e del suolo
-Ufficio competente della Sezione
-no
-della protezione dell’aria dell’acqua
-e del suolo
-
-33
-
-172.220
 L
 
 833.100
@@ -4834,18 +4832,6 @@ approvazione impianti comunali o consortili per
 l’evacuazione o depurazione delle acque
 
 DA
-
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per progetti
-generali consortili equiparabili ad un
-Piano generale di smaltimento
 
 L
 
@@ -4858,10 +4844,35 @@ deposito ed eliminazione rifiuti speciali)
 
 DT
 
+Dipartimento
+
+no
+
+Sezione della protezione dell’aria
+no
+dell’acqua e del suolo
+Ufficio competente della Sezione
+no
+della protezione dell’aria dell’acqua
+e del suolo
+a) Ufficio della protezione delle
+no
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per progetti
+generali consortili equiparabili ad un
+Piano generale di smaltimento
 DA
 
 sì
 
+33
+
+172.220
 L
 
 833.100
@@ -4997,13 +5008,6 @@ Ufficio della protezione delle acque
 e dell’approvigionamento idrico
 fino a fr. 100’000: DA
 
-34
-
-no
-
-no
-
-172.220
 L
 
 833.100
@@ -5054,6 +5058,13 @@ protezione aria acqua e suolo
 
 no
 
+34
+
+no
+
+no
+
+172.220
 L
 DL
 
@@ -5071,17 +5082,19 @@ sì
 della protezione dell’aria dell’acqua
 e del suolo
 
-R
+L
 
-833.150
+833.200
 
-11
+2, 3, 6, 10
 
-addebitamento in caso di incidente chimico
+Tariffario tasse e spese
 
-CdS/DT
+CdS
 
-sì
+DA
+
+no
 
 L
 
@@ -5093,9 +5106,9 @@ anticipo per spese di progettazione
 
 CdS
 
-Sezione della protezione dell’aria
-dell’acqua e del suolo
 fino a fr. 50’000: DA / DC
+
+no
 
 L
 
@@ -5212,11 +5225,6 @@ Ufficio della caccia e della pesca
 
 no
 
-no
-
-35
-
-172.220
 L
 
 922.100
@@ -5277,6 +5285,9 @@ DA
 
 no
 
+35
+
+172.220
 L
 
 922.100
@@ -5406,9 +5417,6 @@ CdS
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
-36
-
-172.220
 L
 
 173.100
@@ -5469,6 +5477,9 @@ SRU e Direzione IAS
 
 sì
 
+36
+
+172.220
 L
 
 173.100
@@ -5481,11 +5492,11 @@ CdS
 
 SRU e Direzione IAS
 
-sì
-
 L
 
 173.100
+
+L
 
 60a cpv. 1
 
@@ -5495,8 +5506,6 @@ CdS
 
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
-
-L
 
 173.100
 
@@ -5580,16 +5589,13 @@ L
 
 concessioni di anticipo sullo stipendio mensile
 
+CdS
+
 SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
 
-CdS
-
-37
-
-172.220
 L
 
 173.300
@@ -5624,27 +5630,22 @@ L
 
 173.300
 
-L
-
-173.600
-
-L
-
-174.100
-
-L
-
-600.100
-
-L
-
 decisione di restituzione delle trattenute salariali (3%) e CdS
 rideterminazione della carriera; correzione della
 retribuzione a seguito di sentenze o errori amministrativi
 
 SRU
 
+sì
+
 no
+
+37
+
+172.220
+L
+
+173.600
 
 2
 
@@ -5653,12 +5654,22 @@ definizione delle condizioni d’uso e per la
 determinazione delle tasse di posteggio in seno
 all’amministrazione cantonale
 
+L
+
+174.100
+
+17
+
+L
+
+600.100
+
+L
+
 Sezione della logistica
 Area di gestione
 
 no
-
-17
 
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità ai pensionati
@@ -5729,11 +5740,6 @@ eredi
 
 sì
 
-38
-
-DFE
-
-172.220
 L
 
 600.100
@@ -5766,6 +5772,11 @@ CSI
 
 no
 
+38
+
+DFE
+
+172.220
 L
 
 600.100
@@ -5830,6 +5841,8 @@ L
 aggiudicazione di lavori e forniture nell’ambito della
 costruzione
 
+CdS
+
 - fino a fr. 5000: SL / Direttori di
 cantiere
 - fino a fr. 10'000: SL / Area di
@@ -5837,13 +5850,8 @@ costruzione / capi progetto
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
 
-CdS
-
 no
 
-39
-
-172.220
 L
 
 600.100
@@ -5877,6 +5885,9 @@ programmazione / capi progetto
 
 no
 
+39
+
+172.220
 L
 
 600.100
@@ -6024,9 +6035,6 @@ Ufficio dell’energia
 
 no
 
-40
-
-172.220
 L
 
 721.100
@@ -6081,8 +6089,14 @@ istruzione delle domande
 
 CdS
 
+Ufficio per la sorveglianza del
+mercato del lavoro
+
 no
 
+40
+
+172.220
 L
 
 842.100
@@ -6098,8 +6112,8 @@ CdS
 
 Ufficio per la sorveglianza del
 mercato del lavoro
-Ufficio per la sorveglianza del
-mercato del lavoro
+
+no
 
 L
 
@@ -6195,11 +6209,6 @@ controlling
 
 no
 
-no
-
-41
-
-172.220
 L
 
 L
@@ -6224,6 +6233,10 @@ Pubblicato nel BU 2000, 167.
 Precedenti modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997,
 164; BU 1997, 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU
 1999, 65; BU 1999, 151; BU 1999, 271; BU 2000:, 5; BU 2000:, 9; BU 2000:, 29; BU 2000:, 67; BU 2000:, 96.
+
+41
+
+172.220
 Successive modifiche: BU 2000:, 209; BU 2000:, 219; BU 2000:, 352; BU 2000:, 360; BU 2001, 103; BU 2001, 208; BU 2001, 209; BU 2001, 215; BU
 2001, 319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003,
 112; BU 2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005,
@@ -6235,6 +6248,7 @@ BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 10
 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301; BU 2014, 366; BU
 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016,
 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017,
-337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148.
+337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 433 BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019,
+453.
 
 42
