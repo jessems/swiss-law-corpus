@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2019-09-04"
-source: "https://www.lexfind.ch/tolv/169824/fr"
+version: "2019-10-02"
+source: "https://www.lexfind.ch/tolv/169827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -202,8 +202,8 @@ e) l'office cantonal de la protection de la population et des affaires militaire
 f) l’office cantonal de l’emploi, qui comprend :
 1° le service de l’office régional de placement,
 2° le service des mesures pour l’emploi,
-3° le service des employeurs,
-4° le service des emplois de solidarité;
+3° le service employeurs, (11)
+4° le service d'aide au retour à l'emploi; (11)
 g) l’office cantonal de l’inspection et des relations du travail, qui comprend :
 1° le service de la main-d’œuvre étrangère,
 2° le service de l’inspection du travail,
@@ -213,7 +213,7 @@ h) la direction générale de la santé, qui comprend :
 
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
-3° le service du médecin cantonal;
+3° le service du médecin cantonal,
 4° le service du réseau de soins, (6)
 5° le service de la santé numérique, de l'économie de la santé et de la planification. (6)
 2 Les organismes suivants sont placés sous la surveillance du département :
@@ -431,6 +431,7 @@ Entrée en vigueur
 17.07.2019
 21.08.2019
 28.08.2019
+25.09.2019
 
 01.02.2019
 06.03.2019
@@ -438,6 +439,7 @@ Entrée en vigueur
 24.07.2019
 28.08.2019
 04.09.2019
+02.10.2019
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
@@ -455,3 +457,4 @@ a. : 9/1d
 8. n.t. : 2/1
 9. n.t. : 3/1f
 10. n.t. : 2/2c, 3/1a 3°, 3/1c 6°, 3/1g 4°, 4/1a 4°, 5/1a 4°, 6/1a 3°, 7/1a 3°, 8/1a 3°, 9/1a 3°, 10/c
+11. n.t. : 5/1f 3°, 5/1f 4°
