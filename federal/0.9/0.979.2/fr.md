@@ -4,2305 +4,764 @@ sr: "0.979.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646"
 title: "Statuts de la Banque internationale pour la Reconstruction et le Développement, du 22 juillet 1944 (avec annexes)"
 lang: "fr"
-version: "2014-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20140620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20140620-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2646_2646_2646/20191009/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2646_2646_2646-20191009-fr-xml-2.xml"
+format: "akn"
 ---
 
 0.979.2
 
-Traduction1
+RO **1992** 2646; FF **1991** II 1121
 
-Statuts
-de la Banque internationale pour la Reconstruction
-et le Développement
+Traduction
+
+Statuts<br>de la Banque internationale pour la Reconstruction et le Développement
+
 Adoptés à Bretton Woods le 22 juillet 1944
+
 Modifiés avec effet les 17 décembre 1965 et 16 février 1989
-Approuvés par l’Assemblée fédérale le 4 octobre 19912
+
+Approuvés par l’Assemblée fédérale le 4 octobre 1991[^1]
+
 Signés et acceptés par la Suisse le 29 mai 1992
+
 Entrés en vigueur pour la Suisse le 29 mai 1992
 
-(Etat le 20
+(Etat le 9 octobre 2019)
 
-juin 2014)
+Les Gouvernements aux noms desquels est signé le présent Accord
 
-Les Gouvernements aux noms desquels est signé le présent Accord conviennent de
-ce qui suit:
-Article introductif
-La Banque Internationale pour la Reconstruction et le Développement est instituée et
-fonctionnera conformément aux dispositions suivantes:
-Art. I
+conviennent de ce qui suit:
 
-Objectifs
+# Article introductif
+
+La Banque Internationale pour la Reconstruction et le Développement est instituée et fonctionnera conformément aux dispositions suivantes:
+
+###### Art. I Objectifs
 
 La Banque a pour objectifs:
-(i)
-
-D’aider à la reconstruction et au développement des territoires des Etatsmembres, en facilitant l’investissement de capitaux consacrés à des fins productives, – y compris la restauration des économies détruites ou disloquées
-par la guerre, la réadaptation des moyens de production aux besoins du
-temps de paix et l’encouragement au développement des ressources et
-moyens de production des pays les moins avancés.
-
-(ii) De promouvoir les investissements privés à l’étranger au moyen de garanties
-ou de participations aux prêts et autres investissements effectués par les
-fournisseurs privés de capitaux; et, à défaut de capitaux privés disponibles à
-des conditions raisonnables, de compléter l’investissement privé sous des
-modalités appropriées et en fournissant à des fins productives des moyens
-financiers tirés de son propre capital, des fonds qu’elle s’est procurés et de
-ses autres ressources.
-(iii) De promouvoir l’harmonieuse expansion, sur une longue période, des échanges internationaux et l’équilibre des balances des payements, en encourageant les investissements internationaux consacrés au développement des
-ressources productives des Etats-membres, contribuant par là à relever, sur
-leurs territoires, la productivité, le niveau d’existence et la situation des travailleurs.
-RO 1992 2646; FF 1991 II 1121
-1
-Traduction du texte original anglais.
-2
-RO 1992 2570
-
-1
-
-0.979.2
-
-Institutions de Bretton Woods
-
-(iv) De combiner les prêts accordés ou garantis par elle avec les prêts internationaux d’autre provenance, en donnant la priorité aux projets les plus utiles et
-les plus urgents, quelle qu’en soit l’envergure.
-(v) De conduire ses opérations en tenant dûment compte des répercussions économiques des investissements internationaux dans les territoires des Etatsmembres et de faciliter, pendant les premières années de l’après-guerre, une
-transition sans heurts de l’économie de guerre à l’économie de paix.
-Dans toutes ses décisions, la Banque s’inspirera des objectifs énoncés ci-dessus.
-Art. II
-
-Affiliation à la Banque et capital de la Banque
-
-Section 1: Affiliation
-(a) Les membres originaires de la Banque seront les membres du Fonds Monétaire International qui accepteront de s’affilier à la Banque avant la date spécifiée à l’art. XI, section 2 (e).
-(b) L’accès à la Banque sera ouvert aux autres membres du Fonds aux moments
-et aux conditions prescrits par la Banque.
-Section 2: Capital autorisé
-(a) Le capital social autorisé de la Banque s’élèvera à 10 milliards de dollars des
-Etats-Unis, du poids et du titre en vigueur le 1er juillet 1944. Le capital social
-sera divisé en 100 000 parts3 d’un pair de 100 000 dollars, qui ne pourront
-être souscrites que par les Etats-membres.
-(b) Le capital social peut être augmenté, quand la Banque le juge opportun, à la
-majorité des trois-quarts des voix attribuées.
-Section 3: Souscription des parts
-(a) Chaque Etat-membre souscrira des parts de capital de la Banque. L’annexe
-A indique le nombre minimum des parts à souscrire par chacun des Etatsmembres originaires. Le nombre minimum de parts à souscrire par chacun
-des autres Etats-membres sera fixé par la Banque qui réservera, en prévision
-des souscriptions de ces derniers, une fraction suffisante de son capital
-social.
-(b) La Banque édictera des règles déterminant les conditions dans lesquelles les
-Etats-membres pourront, en sus de leurs souscriptions minima, souscrire
-d’autres parts du capital autorisé de la Banque.
-(c) En cas d’augmentation du capital autorisé, chaque Etat-membre se verra
-offrir des possibilités raisonnables de souscrire, aux conditions fixées par la
-Banque, une fraction de l’augmentation de capital proportionnelle à la part
-de ses souscriptions antérieures dans le capital social total de la Banque;
-toutefois, aucun Etat-membre ne sera tenu de souscrire une fraction
-quelconque d’une augmentation de capital.
-3
-
-2
-
-Au 27 avril 1988, le capital autorisé de la Banque avait été porté à 1 420 500 parts.
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-0.979.2
-
-Section 4: Prix d’émission des parts
-Les parts comprises dans les souscriptions minima des Etats-membres originaires
-seront émises au pair. Les autres parts seront émises au pair, à moins que, dans des
-circonstances spéciales, la Banque ne décide, à la majorité du nombre total des voix
-attribuées, de les émettre à d’autres conditions.
-Section 5: Division du capital souscrit et appels de ce capital
-La souscription de chaque Etat-membre sera divisée en deux fractions, comme suit:
-(i)
-
-20 % seront versés ou pourront être appelés, dans la mesure où la Banque
-aura besoin de ces fonds pour ses opérations, conformément à la section 7 (i)
-du présent article;
-
-(ii) les 80 % restants ne pourront être appelés par la Banque, que lorsqu’elle en
-aura besoin pour faire face à des obligations encourues au titre de l’art. IV,
-sections 1 (a) (ii) et (iii).
-Les appels sur les souscriptions non libérées porteront uniformément sur toutes les
-parts.
-Section 6: Limitation de responsabilité
-La responsabilité encourue au titre des parts sera limitée à la fraction impayée du
-prix d’émission des parts.
-Section 7: Modalités de payement des parts souscrites
-Le payement des parts souscrites sera effectué en or ou en dollars des Etats-Unis et
-en monnaies des Etats-membres, suivant les modalités ci-après:
-(i)
-
-au titre de la section 5(i) du présent article, 2 % du prix de chaque part seront
-payables en or ou en dollars des Etats-Unis et, en cas d’appels, les 18 % restants seront versés dans la monnaie de l’Etat-membre;
-
-(ii) dans le cas d’appel au titre de la section 5 (ii) du présent article, le payement
-pourra être effectué, au choix de l’Etat-membre, en or, en dollars des EtatsUnis ou dans la monnaie nécessaire pour honorer les engagements de la
-Banque ayant donné lieu à l’appel;
-(iii) lorsqu’un Etat-membre effectuera des versements dans une monnaie quelconque, conformément aux al. (i) et (ii) ci-dessus, ces versements devront
-égaler la valeur de ses obligations résultant de l’appel. Ces obligations seront
-proportionnelles à sa souscription dans le capital social de la Banque, autorisé et défini à la section 2 du présent article.
-Section 8: Délais de libération des souscriptions
-(a) Les 2 % payables sur chaque part, en or ou en dollars des Etats-Unis, au titre
-de la section 7 (i) du présent article, seront versés dans les soixante jours de
-la date à laquelle la Banque commencera ses opérations, sous réserve que:
-
-3
-
-0.979.2
-
-Institutions de Bretton Woods
-
-(i)
-
-tout Etat-membre originaire dont le territoire métropolitain aura été
-éprouvé pendant la présente guerre par les hostilités ou par l’occupation
-ennemie se verra accorder le droit de surseoir au payement de ½ %
-pendant cinq ans, à partir de cette date;
-(ii) tout membre originaire qui ne peut effectuer un tel payement faute
-d’avoir repris possession de ses réserves d’or encore saisies ou immobilisées du fait de la guerre, pourra surseoir à tout payement jusqu’à une
-date que fixera la Banque.
-(b) Le reste du prix de chaque part, payable au titre de la section 7 (i) du présent
-article, sera versé dans la forme et à la date fixées par la Banque, sous réserve que:
-(i) La Banque, dans l’année qui suivra le commencement de ses opérations, appellera, au minimum, 8 % du prix de la part, en sus du versement de 2 % visé ci-dessus en (a);
-(ii) il ne sera jamais appelé, par période de trois mois, plus de 5 % du prix
-de la part.
-Section 9: Maintien de la valeur de certains avoirs de la Banque en monnaies
-(a) Si (i) le pair de la monnaie d’un Etat-membre est abaissé ou si (ii) le taux de
-change de la monnaie d’un Etat-membre s’est, de l’avis de la Banque, déprécié dans une mesure importante à l’intérieur des territoires de cet Etatmembre, celui-ci versera à la Banque, dans un délai raisonnable, une somme
-supplémentaire de sa propre monnaie suffisante pour maintenir, à la même
-valeur qu’à l’époque de la souscription initiale, les avoirs de la Banque dans
-la monnaie dudit Etat-membre provenant de versements faits par lui à la
-Banque à l’origine au titre de l’art. II, section 7 (i), de versements au titre de
-l’art. IV, section 2 (b), ou de tout versement supplémentaire de monnaies effectué conformément aux dispositions au présent paragraphe, dans la mesure
-où ces monnaies n’ont pas été rachetées par l’Etat-membre au moyen d’or ou
-de monnaies d’un autre Etat-membre agréées par la Banque.
-(b) En cas d’élévation du pair de la monnaie d’un Etat-membre, la Banque restituera à celui-ci, dans un délai raisonnable, une somme en sa monnaie égale à
-l’accroissement de valeur des avoirs définis ci-dessus en (a).
-(c) La Banque peut déroger aux dispositions des paragraphes précédents quand
-le Fonds Monétaire International procède à une modification uniformément
-proportionnelle du pair des monnaies de tous ses membres.
-Section 10: Restrictions au droit, de disposer des parts
-Les parts ne seront pas mises en gage ni grevées de charges quelconques et elles ne
-pourront être cédées qu’à la Banque.
-
-4
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-Art. III
-
-0.979.2
-
-Dispositions générales relatives aux prêts et garanties
-
-Section 1: Emploi des ressources
-(a) Les ressources et les services de la Banque seront utilisés au bénéfice exclusif des Etats-membres, en prenant équitablement en considération tant les
-projets de mise en valeur que les projets de reconstruction.
-(b) En vue de faciliter la restauration et la reconstruction des économies nationales des Etats-membres dont les territoires métropolitains ont subi de grandes
-dévastations du fait de l’occupation ennemie ou des hostilités, la Banque,
-dans la détermination des conditions et clauses des prêts consentis à ces
-Etats-membres, se préoccupera particulièrement d’alléger la charge financière et d’accélérer l’achèvement de cette œuvre de restauration et de reconstruction.
-Section 2: Opérations des Etats-membres avec la Banque
-Tout Etat-membre traitera avec la Banque exclusivement par l’intermédiaire de sa
-Trésorerie, de sa Banque centrale, de son Fonds de stabilisation ou de tous autres
-organismes financiers analogues, et la Banque traitera avec les Etats-membres
-exclusivement par l’intermédiaire de ces mêmes organismes.
-Section 3: Limites des garanties et prêts de la Banque
-L’encours total des garanties, participations à des prêts et prêts directs accordés par
-la Banque ne pourra être augmenté si l’accroissement doit le porter au-delà de 100 %
-du capital souscrit diminué des pertes et augmenté des réserves générales et spéciales de la Banque.
-Section 4: Conditions auxquelles la Banque peut garantir ou accorder des prêts
-La Banque peut garantir ou accorder des prêts ou participer à des prêts en faveur de
-tout Etat-membre ou de toute subdivision politique d’un Etat-membre et de toute
-entreprise commerciale, industrielle ou agricole établie sur les territoires d’un Etatmembre, sous réserve des conditions suivantes:
-(i)
-
-Lorsque l’Etat-membre sur les territoires duquel le projet doit être réalisé
-n’est pas lui-même l’emprunteur, l’Etat-membre ou la Banque centrale ou
-quelque organisme analogue de cet Etat-membre, agréé par la Banque, doit
-garantir intégralement le remboursement du principal et le service des intérêts et autres charges afférentes au prêt.
-
-(ii) La Banque doit acquérir la conviction que, eu égard à la situation du marché,
-l’emprunteur ne pourrait autrement obtenir le prêt à des conditions qui, de
-l’avis de la Banque, seraient raisonnables pour l’emprunteur.
-(iii) Un comité compétent du type prévu à l’art. V, section 7, a présenté un rapport écrit en recommandant le projet, après examen approfondi de la demande.
-(iv) La Banque tient le taux d’intérêt et les autres charges financières pour raisonnables et estime que ce taux, ces charges, ainsi que le tableau d’amortissement du principal, sont bien adaptés à la nature du projet.
-
-5
-
-0.979.2
-
-Institutions de Bretton Woods
-
-(v) En accordant ou en garantissant un prêt, la Banque examinera avec soin la
-probabilité que l’emprunteur et, dans le cas où l’emprunteur n’est pas un
-Etat-membre, que le garant soit en mesure de faire face aux obligations afférentes à ce prêt; de plus, la Banque doit agir avec prudence, dans l’intérêt
-tant de l’Etat-membre particulier sur les territoires duquel le projet doit être
-réalisé que de la collectivité des Etats-membres.
-(vi) Lorsqu’elle garantit un prêt accordé par d’autres fournisseurs de capitaux, la
-Banque doit recevoir une compensation appropriée pour le risque encouru.
-(vii) Les prêts accordés ou garantis par la Banque doivent, sauf dans des circonstances spéciales, servir à réaliser des projets individualisés de reconstruction
-ou de mise en valeur.
-Section 5: Emploi des prêts garantis ou accordés par la Banque
-ou auxquels elle participe
-(a) La Banque n’imposera pas de conditions tendant à ce que le produit d’un
-prêt soit dépensé sur les territoires d’un Etat-membre particulier ou de certains Etats-membres.
-(b) La Banque prendra des dispositions en vue d’obtenir que le produit d’un prêt
-soit consacré exclusivement aux objets pour lesquels il a été accordé, compte
-dûment tenu des considérations d’économie et de rendement et sans laisser
-intervenir des influences ou considérations politiques ou extra-économiques.
-(c) Dans le cas des prêts accordés par la Banque, celle-ci ouvrira un compte au
-nom de l’emprunteur et le montant de l’emprunt sera crédité à ce compte,
-dans la monnaie ou dans les monnaies du contrat d’emprunt. L’emprunteur
-ne sera autorisé par la Banque à tirer sur ce compte que pour faire face aux
-dépenses liées au projet, au fur et à mesure qu’elles seront réellement effectuées.
-Section 6: Prêts à la Société Financière Internationale 4
-(a) La Banque peut consentir, participer à ou garantir des prêts à la Société Financière Internationale, institution affiliée à la Banque, aux fins de ses opérations de prêt. Le montant total non remboursé desdits prêts, participations
-et garanties ne sera pas augmenté si, au moment ou par suite de tels prêts,
-participations ou garanties, le montant total et non encore remboursé des engagements contractés par la Société, directement ou par voie de garantie et
-quelle qu’en soit la source, excède un montant égal à quatre fois le montant
-intact du capital souscrit et des réserves.
-(b) Les dispositions des Sections 4 et 5 (c) de l’art. III et de la Section 3 de
-l’art. IV ne s’appliquent pas aux prêts, participations et garanties autorisés en
-vertu de la présente Section.
-
-4
-
-6
-
-Section ajoutée par voie d’amendement entré en vigueur le 17 déc. 1965.
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-Art. IV
-
-0.979.2
-
-Opérations
-
-Section 1: Modalités d’octroi des prêts ou de concours aux prêts
-(a) La Banque peut accorder ou faciliter des prêts répondant aux conditions générales de l’art. III en appliquant l’une des méthodes suivantes:
-(i) En accordant des prêts directs, ou en y participant sur ses fonds propres
-provenant de son capital versé diminué des pertes, augmenté de la réserve générale et, sauf application de la section 6 du présent article, de
-ses réserves spéciales.
-(ii) En accordant des prêts directs ou en y participant au moyen de fonds
-obtenus sur le marché d’un Etat-membre ou par tout autre mode d’emprunt.
-(iii) En garantissant, en totalité ou en partie, des prêts consentis par des
-fournisseurs privés de capitaux suivant les voies usuelles de l’investissement.
-(b) La Banque ne peut emprunter des fonds au titre de l’al. (a) (ii) ci-dessus, ou
-garantir des prêts au titre de l’al. (a) (iii) ci-dessus, qu’avec la double approbation de l’Etat-membre sur les marchés duquel les fonds sont obtenus et de
-celui dans la monnaie duquel l’emprunt est libellé, et seulement si lesdits
-Etats-membres admettent que le produit dudit emprunt puisse être échangé
-sans restriction contre la monnaie de tout autre Etat-membre.
-Section 2: Liberté de disposition et de transfert des monnaies
-(a) Les monnaies versées à la Banque au titre de l’art. II, section 7 (i), ne seront
-prêtées qu’avec l’approbation, dans chaque cas, de l’Etat-membre dont la
-monnaie est en jeu; toutefois, en cas de nécessité et après appel intégral du
-capital souscrit de la Banque, lesdites monnaies seront, sans restriction de la
-part des Etats-membres dont les monnaies seront ainsi offertes, utilisées ou
-échangées contre les monnaies requises pour faire face aux payements
-contractuels d’intérêts, autres charges et amortissements sur les emprunts
-propres de la Banque ou pour faire face aux engagements de la Banque relatifs à ces mêmes payements contractuels sur les prêts garantis par elle.
-(b) Les monnaies remises en payement à la Banque par des emprunteurs ou des
-garants au compte du principal des prêts directs effectués à l’aide des monnaies visées ci-dessus au par. (a), ne pourront être échangées contre les
-monnaies d’autres Etats-membres ou reprêtées qu’avec l’approbation, dans
-chaque cas, des Etats-membres dont les monnaies sont en jeu; toutefois, en
-cas de nécessité et après appel intégral du capital souscrit de la Banque,
-lesdites monnaies pourront, sans restriction de la part des Etats-membres
-dont les monnaies seront ainsi offertes, être utilisées ou échangées contre les
-monnaies requises pour faire face aux payements contractuels d’intérêts,
-autres charges ou amortissements sur les emprunts propres de la Banque ou
-pour faire face aux engagements de la Banque relatifs à ces mêmes
-payements contractuels sur les prêts garantis par elle.
-
-7
-
-0.979.2
-
-Institutions de Bretton Woods
-
-(c) Les monnaies remises en payement à la Banque par des emprunteurs ou des
-garants au compte du principal des prêts directs accordés par la Banque au titre de la section 1 (a) (ii) du présent article, seront conservées et utilisées
-sans restriction de la part des Etats-membres, soit pour effectuer des amortissements, soit pour rembourser par anticipation ou racheter tout ou partie des
-obligations propres de la Banque.
-(d) Toutes les autres monnaies à la disposition de la Banque, y compris celles
-qui sont obtenues sur le marché ou par tout autre mode d’emprunt au titre de
-la section 1 (a) (ii), du présent article, celles qui proviennent de la vente d’or,
-celles qui sont reçues en payement d’intérêts et autres charges relatifs à des
-prêts directs effectués au titre des sections 1 (a) (i) et (ii) et celles qui sont
-reçues en payement de commissions et d’autres charges au titre de la section
-1 (a) (iii) seront utilisées ou échangées contre les autres monnaies ou l’or nécessaires aux opérations de la Banque, sans restriction de la part des
-Etats-membres dont les monnaies seront ainsi offertes.
-(e) Les monnaies obtenues sur les marchés des Etats-membres par des emprunteurs dont les emprunts auront été garantis par la Banque au titre de la section 1 (a) (iii) du présent article seront également utilisées ou échangées
-contre d’autres monnaies sans restriction de la part desdits Etats-membres.
-Section 3: Fourniture de monnaie pour des prêts directs
-Les dispositions suivantes s’appliqueront aux prêts directs effectués conformément
-aux sections 1 (a) (i) et (ii) du présent article:
-(a) La Banque fournira à l’emprunteur les monnaies des Etats-membres autres
-que l’Etat-membre sur les territoires duquel le projet doit être réalisé, dont
-cet emprunteur aura besoin pour faire face aux dépenses à effectuer sur les
-territoires de ces autres Etats-membres pour atteindre les objectifs du prêt.
-(b) La Banque pourra, dans les circonstances exceptionnelles où la monnaie locale requise par l’objet du prêt ne pourra être obtenue par l’emprunteur à des
-conditions raisonnables, fournir à celui-ci, à titre de fraction du prêt, une
-quantité appropriée de cette monnaie.
-(c) Si le projet accroît indirectement les besoins de devises étrangères de
-l’Etat-membre sur les territoires duquel le projet doit être réalisé, la Banque
-pourra, dans des circonstances exceptionnelles, procurer à l’emprunteur, au
-titre de fraction du prêt, une quantité appropriée d’or ou de devises étrangères qui ne devra pas excéder le montant des dépenses locales effectuées
-par l’emprunteur en liaison avec les objectifs du prêt.
-(d) La Banque pourra, dans des circonstances exceptionnelles, à la demande
-d’un Etat-membre sur les territoires duquel sera dépensée une fraction du
-prêt, racheter en or ou en devises étrangères une partie de la monnaie de
-l’Etat-membre ainsi dépensée; toutefois la partie ainsi rachetée n’excédera,
-en aucun cas, le montant correspondant à l’accroissement des besoins de
-change résultant de l’emploi du prêt à des dépenses sur ces territoires.
-
-8
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-0.979.2
-
-Section 4: Clauses de payement relatives aux prêts directs
-Les contrats de prêt conclus au titre de la section 1 (a) (i) ou (ii) du présent article
-seront établis en conformité des clauses de payement suivantes:
-(a) Les conditions et modalités applicables aux payements d’intérêts et
-d’amortissement, les échéances et dates de remboursement de chaque prêt
-seront fixées par la Banque. Celle-ci fixera également le taux et les autres
-conditions et modalités applicables aux commissions à prélever à l’occasion
-dudit prêt. Dans le cas de prêts effectués au titre de la section 1 (a) (ii) du
-présent article, durant les dix premières années du fonctionnement de la
-Banque, le taux de cette commission ne sera pas inférieur à 1% l’an ni supérieur à 1½% l’an et sera calculé sur la fraction non amortie de chaque prêt. A
-l’expiration de cette période de dix ans, le taux de commission pourra être
-réduit par la Banque, en ce qui concerne tant les tranches restant à amortir
-des prêts déjà accordés que les prêts futurs, si les réserves accumulées par la
-Banque, au titre de la section 6 du présent article, et par prélèvement sur
-d’autres recettes sont, à son avis, suffisantes pour justifier une réduction.
-Dans le cas des prêts futurs, la Banque aura également la faculté d’élever le
-taux de la commission au-delà de la limite indiquée ci-dessus, si l’expérience
-enseigne qu’un tel relèvement est opportun.
-(b) Tous les contrats de prêt spécifieront la monnaie (ou les monnaies) dans laquelle (ou lesquelles) seront effectués à la Banque les payements correspondants. Cependant, des payements pourront, au choix de l’emprunteur, être effectués en or, sous réserve de l’assentiment de la Banque, dans la monnaie
-d’un Etat-membre autre que celle qui est stipulée dans le contrat:
-(i) Dans le cas des prêts effectués au titre de la section 1 (a) (i) du présent
-article, les contrats de prêt prévoiront que les payements à la Banque à
-titre d’intérêts, autres charges et amortissements seront effectués dans la
-monnaie prêtée, à moins que l’Etat-membre dont la monnaie est prêtée
-n’accepte que ces payements soient effectués dans une ou plusieurs
-autres monnaies nommément désignées. Sous réserve des dispositions
-de l’art. II, section 9 (c), ces payements, exprimés dans une monnaie
-désignée à cet effet par la Banque à la majorité des trois quarts des voix,
-seront équivalents à la valeur desdits payements contractuels à la date
-où les prêts ont été faits.
-(ii) Dans le cas des prêts effectués au titre de la section 1 (a) (ii) du présent
-article, le montant total non amorti et remboursable à la Banque en une
-monnaie donnée ne dépassera, à aucun moment, le montant total des
-emprunts non amortis contractés par la Banque au titre de la section 1
-(a) (ii) et remboursable dans la même monnaie.
-(c) Si, par suite de pénurie extrême de devises étrangères, un Etat-membre ne
-peut assurer, selon les modalités stipulées, le service de tout emprunt
-contracté ou garanti par lui ou par un de ses organismes, il pourra demander
-à la Banque un assouplissement des conditions de payement. Si la Banque
-reconnaît qu’un certain assouplissement est favorable aux intérêts de l’Etatmembre en question, des opérations de la Banque, ainsi que de l’ensemble
-
-9
-
-0.979.2
-
-Institutions de Bretton Woods
-
-des Etats-membres, elle pourra mettre en œuvre l’un des deux ou les deux
-paragraphes suivants, en ce qui concerne tout ou partie du service annuel de
-l’emprunt:
-(i) La Banque pourra, à sa convenance, s’entendre avec l’Etat-membre en
-cause, en vue d’accepter que le service de l’emprunt soit effectué dans
-la monnaie de l’Etat-membre pendant des périodes n’excédant pas trois
-ans, l’emploi de cette monnaie et le maintien de sa valeur au change
-ainsi que son rachat faisant l’objet de dispositions appropriées.
-(ii) La Banque pourra modifier les conditions d’amortissement ou prolonger la période d’amortissement ou combiner ces deux mesures.
-Section 5: Garanties
-(a) Lorsqu’elle garantit un emprunt contracté par les voies ordinaires de l’investissement, la Banque imposera une commission de garantie payable périodiquement sur le montant non amorti du prêt au taux fixé par elle. Durant
-les dix premières années du fonctionnement de la Banque, ce taux ne sera
-pas inférieur à 1% l’an, ni supérieur à 11/2% l’an. A l’expiration de cette période de dix ans, le taux de commission pourra être réduit par la Banque, en
-ce qui concerne tant les tranches restant encore à amortir des prêts déjà garantis que les prêts futurs, si les réserves accumulées par la Banque au titre
-de la section 6 du présent article et par prélèvement sur ses autres recettes
-sont, à son avis, suffisantes pour justifier une réduction. En ce qui concerne
-les prêts futurs, la Banque aura également la faculté d’élever le taux de la
-commission au-delà de la limite indiquée ci-dessus, si l’expérience enseigne
-qu’un tel relèvement est opportun.
-(b) Les commissions de garantie seront versées directement à la Banque par
-l’emprunteur.
-(c) Les garanties de la Banque comporteront la clause que la Banque pourra
-mettre fin à sa responsabilité en ce qui concerne le service des intérêts si, en
-cas de défaut de l’emprunteur et, éventuellement, du garant, elle offre
-d’acheter au pair, augmenté des intérêts échus à la date précisée dans l’offre,
-les obligations ou autres titres garantis.
-(d) La Banque aura la faculté de fixer toutes autres conditions et modalités de la
-garantie.
-Section 6: Réserve spéciale
-Le montant des commissions perçues par la Banque au titre des sections 4 et 5 du
-présent article sera mis de côté pour constituer une réserve spéciale, qui sera conservée pour faire face aux obligations de la Banque, conformément à la section 7 du
-présent article. Cette réserve spéciale sera conservée sous telle forme liquide autorisée par le présent Accord, que prescriront les Administrateurs.
-
-10
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-0.979.2
-
-Section 7: Modalités d’exécution des engagements de la Banque
-en cas de défaillance
-En cas de défaut de payement affectant des prêts effectués par la Banque, auxquels
-elle a participé ou qu’elle a garantis:
-(a) La Banque conclura tous accords praticables pour ajuster les obligations résultant des prêts, y compris tous arrangements prévus par la section 4 (c) du
-présent article ou arrangements similaires.
-(b) Les payements effectués par la Banque pour honorer ses obligations résultant d’emprunts ou de garanties, au titre des sections 1 (a) (ii) et (iii) du présent article seront imputés:
-(i) premièrement, à la réserve spéciale prévue à la section 6 du présent article;
-(ii) puis, dans la mesure nécessaire et à la discrétion de la Banque, aux
-autres réserves, à la réserve générale et au capital dont la Banque
-dispose.
-(c) Pour faire face aux payements contractuels d’intérêts, autres charges et
-amortissements afférents aux emprunts propres de la Banque ou pour faire
-face aux obligations de celle-ci relatives à des payements analogues sur des
-prêts qu’elle garantit, la Banque, en cas de nécessité, pourra appeler une
-fraction appropriée des souscriptions non libérées des Etats-membres, en
-conformité de l’art. II, sections 5 et 7. En outre, si la Banque estime qu’un
-défaut de payement peut se prolonger, elle pourra appeler une fraction supplémentaire de ces souscriptions non libérées, n’excédant pas au cours d’une
-année 1% des souscriptions totales des Etats-membres, destinée:
-(i) à racheter avant la date de l’échéance tout ou partie du principal non
-amorti d’un prêt garanti par elle dont le débiteur se trouve en défaut de
-payement, ou à acquitter autrement ses obligations à cet égard;
-(ii) à racheter tout ou partie de ses propres emprunts non amortis, ou à acquitter autrement ses obligations à cet égard.
-Section 8: Opérations diverses
-Outre les opérations spécifiées ailleurs dans le présent Accord, la Banque aura la
-faculté:
-(i)
-
-D’acheter et de vendre les titres émis par elle ainsi que les titres garantis par
-elle ou ceux dans lesquels elle a investi des fonds, pourvu qu’elle obtienne
-l’approbation de l’Etat-membre sur les territoires duquel ces titres doivent
-être achetés ou vendus.
-
-(ii) De garantir, en vue d’en faciliter la vente, les titres dans lesquels elle a investi des fonds.
-(iii) D’emprunter la monnaie d’un Etat-membre quelconque avec l’approbation
-de cet Etat-membre.
-
-11
-
-0.979.2
-
-Institutions de Bretton Woods
-
-(iv) D’acheter et de vendre les autres titres que les Administrateurs, à la majorité
-des trois quarts des voix attribuées, pourront estimer propres au placement
-de tout ou partie de la réserve spéciale visée à la section 6 du présent article.
-Lorsqu’elle exercera les pouvoirs conférés par la présente section, la Banque pourra
-traiter avec toute personne, société de personnes, association, société de capitaux ou
-autre entité juridique établie sur les territoires de tout Etat-membre.
-Section 9: Avertissement à inscrire sur les titres
+
+- (i) D’aider à la reconstruction et au développement des territoires des États‑ membres, en facilitant l’investissement de capitaux consacrés à des fins productives, – y compris la restauration des économies détruites ou disloquées par la guerre, la réadaptation des moyens de production aux besoins du temps de paix et l’encouragement au développement des ressources et moyens de production des pays les moins avancés.
+- (ii) De promouvoir les investissements privés à l’étranger au moyen de garanties ou de participations aux prêts et autres investissements effectués par les fournisseurs privés de capitaux; et, à défaut de capitaux privés disponibles à des conditions raisonnables, de compléter l’investissement privé sous des modalités appropriées et en fournissant à des fins productives des moyens financiers tirés de son propre capital, des fonds qu’elle s’est procurés et de ses autres ressources.
+- (iii) De promouvoir l’harmonieuse expansion, sur une longue période, des échanges internationaux et l’équilibre des balances des payements, en encourageant les investissements internationaux consacrés au développement des ressources productives des États‑membres, contribuant par là à relever, sur leurs territoires, la productivité, le niveau d’existence et la situation des travailleurs.
+- (iv) De combiner les prêts accordés ou garantis par elle avec les prêts internationaux d’autre provenance, en donnant la priorité aux projets les plus utiles et les plus urgents, quelle qu’en soit l’envergure.
+- (v) De conduire ses opérations en tenant dûment compte des répercussions économiques des investissements internationaux dans les territoires des Étatsmembres et de faciliter, pendant les premières années de l’après-guerre, une transition sans heurts de l’économie de guerre à l’économie de paix.
+
+Dans toutes ses décisions, la Banque s’inspirera des objectifs énoncés ci‑dessus.
+
+###### Art. II Affiliation à la Banque et capital de la Banque
+
+## Section 1: Affiliation
+
+- (a) Les membres originaires de la Banque seront les membres du Fonds Monétaire International qui accepteront de s’affilier à la Banque avant la date spécifiée à l’art. XI, section 2 (e).
+- (b) L’accès à la Banque sera ouvert aux autres membres du Fonds aux moments et aux conditions prescrits par la Banque.
+
+## Section 2: Capital autorisé
+
+- (a) Le capital social autorisé de la Banque s’élèvera à 10 milliards de dollars des États‑Unis, du poids et du titre en vigueur le 1<sup>er</sup> juillet 1944. Le capital social sera divisé en 100 000 parts[^2] d’un pair de 100 000 dollars, qui ne pourront être souscrites que par les États‑membres.
+- (b) Le capital social peut être augmenté, quand la Banque le juge opportun, à la majorité des trois‑quarts des voix attribuées.
+
+## Section 3: Souscription des parts
+
+- (a) Chaque État‑membre souscrira des parts de capital de la Banque. L’annexe A indique le nombre minimum des parts à souscrire par chacun des Étatsmembres originaires. Le nombre minimum de parts à souscrire par chacun des autres États‑membres sera fixé par la Banque qui réservera, en prévision des souscriptions de ces derniers, une fraction suffisante de son capital social.
+- (b) La Banque édictera des règles déterminant les conditions dans lesquelles les États‑membres pourront, en sus de leurs souscriptions minima, souscrire d’autres parts du capital autorisé de la Banque.
+- (c) En cas d’augmentation du capital autorisé, chaque État‑membre se verra offrir des possibilités raisonnables de souscrire, aux conditions fixées par la Banque, une fraction de l’augmentation de capital proportionnelle à la part de ses souscriptions antérieures dans le capital social total de la Banque; toutefois, aucun État‑membre ne sera tenu de souscrire une fraction quelconque d’une augmentation de capital.
+
+## Section 4: Prix d’émission des parts
+
+Les parts comprises dans les souscriptions minima des États‑membres originaires seront émises au pair. Les autres parts seront émises au pair, à moins que, dans des circonstances spéciales, la Banque ne décide, à la majorité du nombre total des voix attribuées, de les émettre à d’autres conditions.
+
+## Section 5: Division du capital souscrit et appels de ce capital
+
+La souscription de chaque État‑membre sera divisée en deux fractions, comme suit:
+
+- (i) 20 % seront versés ou pourront être appelés, dans la mesure où la Banque aura besoin de ces fonds pour ses opérations, conformément à la section 7 (i) du présent article;
+- (ii) les 80 % restants ne pourront être appelés par la Banque, que lorsqu’elle en aura besoin pour faire face à des obligations encourues au titre de l’art. IV, sections 1 (a) (ii) et (iii).
+
+Les appels sur les souscriptions non libérées porteront uniformément sur toutes les parts.
+
+## Section 6: Limitation de responsabilité
+
+La responsabilité encourue au titre des parts sera limitée à la fraction impayée du prix d’émission des parts.
+
+## Section 7: Modalités de payement des parts souscrites
+
+Le payement des parts souscrites sera effectué en or ou en dollars des États‑Unis et en monnaies des États‑membres, suivant les modalités ci‑après:
+
+- (i) au titre de la section 5(i) du présent article, 2 % du prix de chaque part seront payables en or ou en dollars des États‑Unis et, en cas d’appels, les 18 % restants seront versés dans la monnaie de l’État‑membre;
+- (ii) dans le cas d’appel au titre de la section 5 (ii) du présent article, le payement pourra être effectué, au choix de l’État‑membre, en or, en dollars des ÉtatsUnis ou dans la monnaie nécessaire pour honorer les engagements de la Banque ayant donné lieu à l’appel;
+- (iii) lorsqu’un État‑membre effectuera des versements dans une monnaie quelconque, conformément aux al. (i) et (ii) ci‑dessus, ces versements devront égaler la valeur de ses obligations résultant de l’appel. Ces obligations seront proportionnelles à sa souscription dans le capital social de la Banque, autorisé et défini à la section 2 du présent article.
+
+## Section 8: Délais de libération des souscriptions
+
+- (a)
+  Les 2 % payables sur chaque part, en or ou en dollars des États‑Unis, au titre de la section 7 (i) du présent article, seront versés dans les soixante jours de la date à laquelle la Banque commencera ses opérations, sous réserve que:
+  - (i) tout État‑membre originaire dont le territoire métropolitain aura été éprouvé pendant la présente guerre par les hostilités ou par l’occupation ennemie se verra accorder le droit de surseoir au payement de ½ % pendant cinq ans, à partir de cette date;
+  - (ii) tout membre originaire qui ne peut effectuer un tel payement faute d’avoir repris possession de ses réserves d’or encore saisies ou immobilisées du fait de la guerre, pourra surseoir à tout payement jusqu’à une date que fixera la Banque.
+- (b)
+  Le reste du prix de chaque part, payable au titre de la section 7 (i) du présent article, sera versé dans la forme et à la date fixées par la Banque, sous réserve que:
+  - (i) La Banque, dans l’année qui suivra le commencement de ses opérations, appellera, au minimum, 8 % du prix de la part, en sus du versement de 2 % visé ci‑dessus en (a);
+  - (ii) il ne sera jamais appelé, par période de trois mois, plus de 5 % du prix de la part.
+
+## Section 9: Maintien de la valeur de certains avoirs de la Banque en monnaies
+
+- (a) Si (i) le pair de la monnaie d’un État‑membre est abaissé ou si (ii) le taux de change de la monnaie d’un État‑membre s’est, de l’avis de la Banque, déprécié dans une mesure importante à l’intérieur des territoires de cet État-membre, celui‑ci versera à la Banque, dans un délai raisonnable, une somme supplémentaire de sa propre monnaie suffisante pour maintenir, à la même valeur qu’à l’époque de la souscription initiale, les avoirs de la Banque dans la monnaie dudit État‑membre provenant de versements faits par lui à la Banque à l’origine au titre de l’art. II, section 7 (i), de versements au titre de l’art. IV, section 2 (b), ou de tout versement supplémentaire de monnaies effectué conformément aux dispositions au présent paragraphe, dans la mesure où ces monnaies n’ont pas été rachetées par l’État‑membre au moyen d’or ou de monnaies d’un autre État‑membre agréées par la Banque.
+- (b) En cas d’élévation du pair de la monnaie d’un État‑membre, la Banque restituera à celui‑ci, dans un délai raisonnable, une somme en sa monnaie égale à l’accroissement de valeur des avoirs définis ci‑dessus en (a).
+- (c) La Banque peut déroger aux dispositions des paragraphes précédents quand le Fonds Monétaire International procède à une modification uniformément proportionnelle du pair des monnaies de tous ses membres.
+
+## Section 10: Restrictions au droit, de disposer des parts
+
+Les parts ne seront pas mises en gage ni grevées de charges quelconques et elles ne pourront être cédées qu’à la Banque.
+
+###### Art. III Dispositions générales relatives aux prêts et garanties
+
+## Section 1: Emploi des ressources
+
+- (a) Les ressources et les services de la Banque seront utilisés au bénéfice exclusif des États‑membres, en prenant équitablement en considération tant les projets de mise en valeur que les projets de reconstruction.
+- (b) En vue de faciliter la restauration et la reconstruction des économies nationales des États‑membres dont les territoires métropolitains ont subi de grandes dévastations du fait de l’occupation ennemie ou des hostilités, la Banque, dans la détermination des conditions et clauses des prêts consentis à ces États‑membres, se préoccupera particulièrement d’alléger la charge financière et d’accélérer l’achèvement de cette œuvre de restauration et de reconstruction.
+
+## Section 2: Opérations des États‑membres avec la Banque
+
+Tout État‑membre traitera avec la Banque exclusivement par l’intermédiaire de sa Trésorerie, de sa Banque centrale, de son Fonds de stabilisation ou de tous autres organismes financiers analogues, et la Banque traitera avec les États‑membres exclusivement par l’intermédiaire de ces mêmes organismes.
+
+## Section 3: Limites des garanties et prêts de la Banque
+
+L’encours total des garanties, participations à des prêts et prêts directs accordés par la Banque ne pourra être augmenté si l’accroissement doit le porter au‑delà de 100 % du capital souscrit diminué des pertes et augmenté des réserves générales et spéciales de la Banque.
+
+## Section 4: Conditions auxquelles la Banque peut garantir ou accorder des prêts
+
+La Banque peut garantir ou accorder des prêts ou participer à des prêts en faveur de tout État‑membre ou de toute subdivision politique d’un État‑membre et de toute entreprise commerciale, industrielle ou agricole établie sur les territoires d’un Étatmembre, sous réserve des conditions suivantes:
+
+- (i) Lorsque l’État‑membre sur les territoires duquel le projet doit être réalisé n’est pas lui‑même l’emprunteur, l’État‑membre ou la Banque centrale ou quelque organisme analogue de cet État‑membre, agréé par la Banque, doit garantir intégralement le remboursement du principal et le service des intérêts et autres charges afférentes au prêt.
+- (ii) La Banque doit acquérir la conviction que, eu égard à la situation du marché, l’emprunteur ne pourrait autrement obtenir le prêt à des conditions qui, de l’avis de la Banque, seraient raisonnables pour l’emprunteur.
+- (iii) Un comité compétent du type prévu à l’art. V, section 7, a présenté un rapport écrit en recommandant le projet, après examen approfondi de la demande.
+- (iv) La Banque tient le taux d’intérêt et les autres charges financières pour raisonnables et estime que ce taux, ces charges, ainsi que le tableau d’amortissement du principal, sont bien adaptés à la nature du projet.
+- (v) En accordant ou en garantissant un prêt, la Banque examinera avec soin la probabilité que l’emprunteur et, dans le cas où l’emprunteur n’est pas un État‑membre, que le garant soit en mesure de faire face aux obligations afférentes à ce prêt; de plus, la Banque doit agir avec prudence, dans l’intérêt tant de l’État‑membre particulier sur les territoires duquel le projet doit être réalisé que de la collectivité des États‑membres.
+- (vi) Lorsqu’elle garantit un prêt accordé par d’autres fournisseurs de capitaux, la Banque doit recevoir une compensation appropriée pour le risque encouru.
+- [tab] (vii) Les prêts accordés ou garantis par la Banque doivent, sauf dans des circonstances spéciales, servir à réaliser des projets individualisés de reconstruction ou de mise en valeur.
+
+## Section 5: Emploi des prêts garantis ou accordés par la Banque ou auxquels elle participe
+
+- (a) La Banque n’imposera pas de conditions tendant à ce que le produit d’un prêt soit dépensé sur les territoires d’un État‑membre particulier ou de certains États‑membres.
+- (b) La Banque prendra des dispositions en vue d’obtenir que le produit d’un prêt soit consacré exclusivement aux objets pour lesquels il a été accordé, compte dûment tenu des considérations d’économie et de rendement et sans laisser intervenir des influences ou considérations politiques ou extra-économiques.
+- (c) Dans le cas des prêts accordés par la Banque, celle‑ci ouvrira un compte au nom de l’emprunteur et le montant de l’emprunt sera crédité à ce compte, dans la monnaie ou dans les monnaies du contrat d’emprunt. L’emprunteur ne sera autorisé par la Banque à tirer sur ce compte que pour faire face aux dépenses liées au projet, au fur et à mesure qu’elles seront réellement effectuées.
+
+## Section 6: Prêts à la Société Financière Internationale[^3]
+
+- (a) La Banque peut consentir, participer à ou garantir des prêts à la Société Financière Internationale, institution affiliée à la Banque, aux fins de ses opérations de prêt. Le montant total non remboursé desdits prêts, participations et garanties ne sera pas augmenté si, au moment ou par suite de tels prêts, participations ou garanties, le montant total et non encore remboursé des engagements contractés par la Société, directement ou par voie de garantie et quelle qu’en soit la source, excède un montant égal à quatre fois le montant intact du capital souscrit et des réserves.
+- (b) Les dispositions des Sections 4 et 5 (c) de l’art. III et de la Section 3 de l’art. IV ne s’appliquent pas aux prêts, participations et garanties autorisés en vertu de la présente Section.
+
+###### Art. IV Opérations
+
+## Section 1: Modalités d’octroi des prêts ou de concours aux prêts
+
+- (a)
+  La Banque peut accorder ou faciliter des prêts répondant aux conditions générales de l’art. III en appliquant l’une des méthodes suivantes:
+  - (i) En accordant des prêts directs, ou en y participant sur ses fonds propres provenant de son capital versé diminué des pertes, augmenté de la réserve générale et, sauf application de la section 6 du présent article, de ses réserves spéciales.
+  - (ii) En accordant des prêts directs ou en y participant au moyen de fonds obtenus sur le marché d’un État‑membre ou par tout autre mode d’emprunt.
+  - (iii) En garantissant, en totalité ou en partie, des prêts consentis par des fournisseurs privés de capitaux suivant les voies usuelles de l’investissement.
+- (b) La Banque ne peut emprunter des fonds au titre de l’al. (a) (ii) ci‑dessus, ou garantir des prêts au titre de l’al. (a) (iii) ci‑dessus, qu’avec la double approbation de l’État‑membre sur les marchés duquel les fonds sont obtenus et de celui dans la monnaie duquel l’emprunt est libellé, et seulement si lesdits États‑membres admettent que le produit dudit emprunt puisse être échangé sans restriction contre la monnaie de tout autre État‑membre.
+
+## Section 2: Liberté de disposition et de transfert des monnaies
+
+- (a) Les monnaies versées à la Banque au titre de l’art. II, section 7 (i), ne seront prêtées qu’avec l’approbation, dans chaque cas, de l’État‑membre dont la monnaie est en jeu; toutefois, en cas de nécessité et après appel intégral du capital souscrit de la Banque, lesdites monnaies seront, sans restriction de la part des États‑membres dont les monnaies seront ainsi offertes, utilisées ou échangées contre les monnaies requises pour faire face aux payements contractuels d’intérêts, autres charges et amortissements sur les emprunts propres de la Banque ou pour faire face aux engagements de la Banque relatifs à ces mêmes payements contractuels sur les prêts garantis par elle.
+- (b) Les monnaies remises en payement à la Banque par des emprunteurs ou des garants au compte du principal des prêts directs effectués à l’aide des monnaies visées ci‑dessus au par. (a), ne pourront être échangées contre les monnaies d’autres États‑membres ou reprêtées qu’avec l’approbation, dans chaque cas, des États‑membres dont les monnaies sont en jeu; toutefois, en cas de nécessité et après appel intégral du capital souscrit de la Banque, lesdites monnaies pourront, sans restriction de la part des États-membres dont les monnaies seront ainsi offertes, être utilisées ou échangées contre les monnaies requises pour faire face aux payements contractuels d’intérêts, autres charges ou amortissements sur les emprunts propres de la Banque ou pour faire face aux engagements de la Banque relatifs à ces mêmes payements contractuels sur les prêts garantis par elle.
+- (c) Les monnaies remises en payement à la Banque par des emprunteurs ou des garants au compte du principal des prêts directs accordés par la Banque au titre de la section 1 (a) (ii) du présent article, seront conservées et utilisées sans restriction de la part des États‑membres, soit pour effectuer des amortissements, soit pour rembourser par anticipation ou racheter tout ou partie des obligations propres de la Banque.
+- (d) Toutes les autres monnaies à la disposition de la Banque, y compris celles qui sont obtenues sur le marché ou par tout autre mode d’emprunt au titre de la section 1 (a) (ii), du présent article, celles qui proviennent de la vente d’or, celles qui sont reçues en payement d’intérêts et autres charges relatifs à des prêts directs effectués au titre des sections 1 (a) (i) et (ii) et celles qui sont reçues en payement de commissions et d’autres charges au titre de la section 1 (a) (iii) seront utilisées ou échangées contre les autres monnaies ou l’or nécessaires aux opérations de la Banque, sans restriction de la part des États‑membres dont les monnaies seront ainsi offertes.
+- (e) Les monnaies obtenues sur les marchés des États‑membres par des emprunteurs dont les emprunts auront été garantis par la Banque au titre de la section 1 (a) (iii) du présent article seront également utilisées ou échangées contre d’autres monnaies sans restriction de la part desdits États‑membres.
+
+## Section 3: Fourniture de monnaie pour des prêts directs
+
+Les dispositions suivantes s’appliqueront aux prêts directs effectués conformément aux sections 1 (a) (i) et (ii) du présent article:
+
+- (a) La Banque fournira à l’emprunteur les monnaies des États‑membres autres que l’État‑membre sur les territoires duquel le projet doit être réalisé, dont cet emprunteur aura besoin pour faire face aux dépenses à effectuer sur les territoires de ces autres États‑membres pour atteindre les objectifs du prêt.
+- (b) La Banque pourra, dans les circonstances exceptionnelles où la monnaie locale requise par l’objet du prêt ne pourra être obtenue par l’emprunteur à des conditions raisonnables, fournir à celui‑ci, à titre de fraction du prêt, une quantité appropriée de cette monnaie.
+- (c) Si le projet accroît indirectement les besoins de devises étrangères de l’État‑membre sur les territoires duquel le projet doit être réalisé, la Banque pourra, dans des circonstances exceptionnelles, procurer à l’emprunteur, au titre de fraction du prêt, une quantité appropriée d’or ou de devises étrangères qui ne devra pas excéder le montant des dépenses locales effectuées par l’emprunteur en liaison avec les objectifs du prêt.
+- (d) La Banque pourra, dans des circonstances exceptionnelles, à la demande d’un État‑membre sur les territoires duquel sera dépensée une fraction du prêt, racheter en or ou en devises étrangères une partie de la monnaie de l’État‑membre ainsi dépensée; toutefois la partie ainsi rachetée n’excédera, en aucun cas, le montant correspondant à l’accroissement des besoins de change résultant de l’emploi du prêt à des dépenses sur ces territoires.
+
+## Section 4: Clauses de payement relatives aux prêts directs
+
+Les contrats de prêt conclus au titre de la section 1 (a) (i) ou (ii) du présent article seront établis en conformité des clauses de payement suivantes:
+
+- (a) Les conditions et modalités applicables aux payements d’intérêts et d’amortissement, les échéances et dates de remboursement de chaque prêt seront fixées par la Banque. Celle‑ci fixera également le taux et les autres conditions et modalités applicables aux commissions à prélever à l’occasion dudit prêt. Dans le cas de prêts effectués au titre de la section 1 (a) (ii) du présent article, durant les dix premières années du fonctionnement de la Banque, le taux de cette commission ne sera pas inférieur à 1% l’an ni supérieur à 1½% l’an et sera calculé sur la fraction non amortie de chaque prêt. À l’expiration de cette période de dix ans, le taux de commission pourra être réduit par la Banque, en ce qui concerne tant les tranches restant à amortir des prêts déjà accordés que les prêts futurs, si les réserves accumulées par la Banque, au titre de la section 6 du présent article, et par prélèvement sur d’autres recettes sont, à son avis, suffisantes pour justifier une réduction. Dans le cas des prêts futurs, la Banque aura également la faculté d’élever le taux de la commission au‑delà de la limite indiquée ci‑dessus, si l’expérience enseigne qu’un tel relèvement est opportun.
+- (b)
+  Tous les contrats de prêt spécifieront la monnaie (ou les monnaies) dans laquelle (ou lesquelles) seront effectués à la Banque les payements correspondants. Cependant, des payements pourront, au choix de l’emprunteur, être effectués en or, sous réserve de l’assentiment de la Banque, dans la monnaie d’un État‑membre autre que celle qui est stipulée dans le contrat:
+  - (i) Dans le cas des prêts effectués au titre de la section 1 (a) (i) du présent article, les contrats de prêt prévoiront que les payements à la Banque à titre d’intérêts, autres charges et amortissements seront effectués dans la monnaie prêtée, à moins que l’État‑membre dont la monnaie est prêtée n’accepte que ces payements soient effectués dans une ou plusieurs autres monnaies nommément désignées. Sous réserve des dispositions de l’art. II, section 9 (c), ces payements, exprimés dans une monnaie désignée à cet effet par la Banque à la majorité des trois quarts des voix, seront équivalents à la valeur desdits payements contractuels à la date où les prêts ont été faits.
+  - (ii) Dans le cas des prêts effectués au titre de la section 1 (a) (ii) du présent article, le montant total non amorti et remboursable à la Banque en une monnaie donnée ne dépassera, à aucun moment, le montant total des emprunts non amortis contractés par la Banque au titre de la section 1 (a) (ii) et remboursable dans la même monnaie.
+- (c)
+  Si, par suite de pénurie extrême de devises étrangères, un État‑membre ne peut assurer, selon les modalités stipulées, le service de tout emprunt contracté ou garanti par lui ou par un de ses organismes, il pourra demander à la Banque un assouplissement des conditions de payement. Si la Banque reconnaît qu’un certain assouplissement est favorable aux intérêts de l’Étatmembre en question, des opérations de la Banque, ainsi que de l’ensemble des États‑membres, elle pourra mettre en œuvre l’un des deux ou les deux paragraphes suivants, en ce qui concerne tout ou partie du service annuel de l’emprunt:
+  - (i) La Banque pourra, à sa convenance, s’entendre avec l’État‑membre en cause, en vue d’accepter que le service de l’emprunt soit effectué dans la monnaie de l’État‑membre pendant des périodes n’excédant pas trois ans, l’emploi de cette monnaie et le maintien de sa valeur au change ainsi que son rachat faisant l’objet de dispositions appropriées.
+  - (ii) La Banque pourra modifier les conditions d’amortissement ou prolonger la période d’amortissement ou combiner ces deux mesures.
+
+## Section 5: Garanties
+
+- (a) Lorsqu’elle garantit un emprunt contracté par les voies ordinaires de l’investissement, la Banque imposera une commission de garantie payable périodiquement sur le montant non amorti du prêt au taux fixé par elle. Durant les dix premières années du fonctionnement de la Banque, ce taux ne sera pas inférieur à 1% l’an, ni supérieur à 1<sup>1</sup>/2% l’an. À l’expiration de cette période de dix ans, le taux de commission pourra être réduit par la Banque, en ce qui concerne tant les tranches restant encore à amortir des prêts déjà garantis que les prêts futurs, si les réserves accumulées par la Banque au titre de la section 6 du présent article et par prélèvement sur ses autres recettes sont, à son avis, suffisantes pour justifier une réduction. En ce qui concerne les prêts futurs, la Banque aura également la faculté d’élever le taux de la commission au‑delà de la limite indiquée ci‑dessus, si l’expérience enseigne qu’un tel relèvement est opportun.
+- (b) Les commissions de garantie seront versées directement à la Banque par l’emprunteur.
+- (c) Les garanties de la Banque comporteront la clause que la Banque pourra mettre fin à sa responsabilité en ce qui concerne le service des intérêts si, en cas de défaut de l’emprunteur et, éventuellement, du garant, elle offre d’acheter au pair, augmenté des intérêts échus à la date précisée dans l’offre, les obligations ou autres titres garantis.
+- (d) La Banque aura la faculté de fixer toutes autres conditions et modalités de la garantie.
+
+## Section 6: Réserve spéciale
+
+Le montant des commissions perçues par la Banque au titre des sections 4 et 5 du présent article sera mis de côté pour constituer une réserve spéciale, qui sera conservée pour faire face aux obligations de la Banque, conformément à la section 7 du présent article. Cette réserve spéciale sera conservée sous telle forme liquide autorisée par le présent Accord, que prescriront les Administrateurs.
+
+## Section 7: Modalités d’exécution des engagements de la Banque en cas de défaillance
+
+En cas de défaut de payement affectant des prêts effectués par la Banque, auxquels elle a participé ou qu’elle a garantis:
+
+- (a) La Banque conclura tous accords praticables pour ajuster les obligations résultant des prêts, y compris tous arrangements prévus par la section 4 (c) du présent article ou arrangements similaires.
+- (b)
+  Les payements effectués par la Banque pour honorer ses obligations résultant d’emprunts ou de garanties, au titre des sections 1 (a) (ii) et (iii) du présent article seront imputés:
+  - (i) premièrement, à la réserve spéciale prévue à la section 6 du présent article;
+  - (ii) puis, dans la mesure nécessaire et à la discrétion de la Banque, aux autres réserves, à la réserve générale et au capital dont la Banque dispose.
+- (c)
+  Pour faire face aux payements contractuels d’intérêts, autres charges et amortissements afférents aux emprunts propres de la Banque ou pour faire face aux obligations de celle‑ci relatives à des payements analogues sur des prêts qu’elle garantit, la Banque, en cas de nécessité, pourra appeler une fraction appropriée des souscriptions non libérées des États‑membres, en conformité de l’art. II, sections 5 et 7. En outre, si la Banque estime qu’un défaut de payement peut se prolonger, elle pourra appeler une fraction supplémentaire de ces souscriptions non libérées, n’excédant pas au cours d’une année 1% des souscriptions totales des États‑membres, destinée:
+  - (i) à racheter avant la date de l’échéance tout ou partie du principal non amorti d’un prêt garanti par elle dont le débiteur se trouve en défaut de payement, ou à acquitter autrement ses obligations à cet égard;
+  - (ii) à racheter tout ou partie de ses propres emprunts non amortis, ou à acquitter autrement ses obligations à cet égard.
+
+## Section 8: Opérations diverses
+
+Outre les opérations spécifiées ailleurs dans le présent Accord, la Banque aura la faculté:
+
+- (i) D’acheter et de vendre les titres émis par elle ainsi que les titres garantis par elle ou ceux dans lesquels elle a investi des fonds, pourvu qu’elle obtienne l’approbation de l’État‑membre sur les territoires duquel ces titres doivent être achetés ou vendus.
+- (ii) De garantir, en vue d’en faciliter la vente, les titres dans lesquels elle a investi des fonds.
+- (iii) D’emprunter la monnaie d’un État‑membre quelconque avec l’approbation de cet État‑membre.
+- (iv) D’acheter et de vendre les autres titres que les Administrateurs, à la majorité des trois quarts des voix attribuées, pourront estimer propres au placement de tout ou partie de la réserve spéciale visée à la section 6 du présent article.
+
+Lorsqu’elle exercera les pouvoirs conférés par la présente section, la Banque pourra traiter avec toute personne, société de personnes, association, société de capitaux ou autre entité juridique établie sur les territoires de tout État‑membre.
+
+## Section 9: Avertissement à inscrire sur les titres
+
 Tout titre garanti, ou émis par la Banque, portera bien en vue, au recto, une déclaration aux termes de laquelle ledit titre ne constitue un engagement d’aucun Gouvernement, sauf mention expresse inscrite sur le titre.
-Section 10: Interdiction de toute activité politique
-La Banque et ses dirigeants n’interviendront pas dans les affaires politiques d’un
-Etat-membre quelconque, ni ne se laisseront influencer dans leurs décisions par
-l’orientation politique de l’Etat-membre (ou les Etats-membres) en cause. Leurs
-décisions seront fondées exclusivement sur des considérations économiques, et ces
-considérations seront impartialement pesées afin d’atteindre les objectifs énoncés à
-l’art. I.
-Art. V
 
-Organisation et administration
+## Section 10: Interdiction de toute activité politique
 
-Section 1: Structure de la Banque
-La Banque comprendra le Conseil des Gouverneurs, les Administrateurs, le Président (Président) ainsi que les agents supérieurs et les autres agents qualifiés pour
-exécuter les tâches qu’elle fixera.
-Section 2: Conseil des Gouverneurs
-(a) Tous les pouvoirs de la Banque seront dévolus au Conseil des Gouverneurs,
-composé à raison d’un Gouverneur et d’un suppléant nommés par chaque
-Etat-membre selon les modalités qu’il déterminera. Les Gouverneurs et les
-suppléants resteront en fonctions pendant cinq ans, sauf décision de l’Etatmembre les ayant désignés; leur mandat est renouvelable. Aucun suppléant
-n’est admis à voter, sinon en l’absence du titulaire. Le Conseil choisira son
-président (Chairman) parmi les Gouverneurs.
-(b) Le Conseil des Gouverneurs peut déléguer aux Administrateurs l’exercice de
-tous les pouvoirs du Conseil, à l’exception des suivants:
-(i) Admettre de nouveaux Etats-membres et fixer les conditions de leur
-admission;
-(ii) Augmenter ou réduire le capital social;
-(iii) Suspendre un Etat-membre;
-(iv) Statuer sur les recours exercés contre les interprétations du présent Accord données par les Administrateurs;
+La Banque et ses dirigeants n’interviendront pas dans les affaires politiques d’un État‑membre quelconque, ni ne se laisseront influencer dans leurs décisions par l’orientation politique de l’État‑membre (ou les États‑membres) en cause. Leurs décisions seront fondées exclusivement sur des considérations économiques, et ces considérations seront impartialement pesées afin d’atteindre les objectifs énoncés à l’art. I.
 
-12
+###### Art. V Organisation et administration
 
-Banque internationale pour la Reconstruction et le Développement. Statuts
+## Section 1: Structure de la Banque
 
-0.979.2
+La Banque comprendra le Conseil des Gouverneurs, les Administrateurs, le Président (Président) ainsi que les agents supérieurs et les autres agents qualifiés pour exécuter les tâches qu’elle fixera.
 
-(v) Conclure des accords en vue de coopérer avec d’autres organismes internationaux (sauf s’il s’agit d’accords officieux à caractère administratif et temporaire);
-(vi) Décider de suspendre de façon permanente les opérations de la Banque
-et de répartir ses actifs;
-(vii) Fixer la répartition du revenu net de la Banque.
-(c) Le Conseil des Gouverneurs tiendra une réunion annuelle ainsi que toutes
-autres réunions prévues par le Conseil ou convoquées par les Administrateurs. Des réunions du Conseil seront convoquées par les Administrateurs
-sur demande de cinq Etats-membres ou d’Etats-membres réunissant un quart
-des voix attribuées.
-(d) Le quorum pour toute réunion du Conseil des Gouverneurs sera une majorité
-des Gouverneurs disposant des deux tiers au moins des voix attribuées.
-(e) Le Conseil des Gouverneurs pourra, par règlement, instituer une procédure
-permettant aux Administrateurs, quand ils le jugent conforme aux intérêts de
-la Banque, d’obtenir, sur une question déterminée, un vote des Gouverneurs
-sans réunir le Conseil.
-(f) Le Conseil des Gouverneurs, ainsi que, dans la mesure où ils y sont habilités,
-les Administrateurs peuvent adopter les règles et règlements nécessaires ou
-appropriés à la conduite des opérations de la Banque.
-(g) Dans l’exercice de leurs fonctions, les Gouverneurs et leurs suppléants ne
-seront pas rémunérés par la Banque; cependant, celle-ci leur remboursera les
-frais raisonnables qui leur incomberont du fait de leur assistance aux réunions de la Banque.
-(h) Le Conseil des Gouverneurs fixera la rémunération à allouer aux Administrateurs ainsi que le traitement et les conditions du contrat du Président.
-Section 3: Vote
-(a)5 Le pouvoir de vote de chaque membre se compose de la somme de ses voix
-de base et de ses voix proportionnelles.
-(i) Les voix de base de chaque membre se composent du nombre de voix
-résultant de la répartition égale entre tous les membres de 5,55 % du
-pouvoir de vote total de tous les membres, étant entendu qu’il n’y a pas
-de voix de base fractionnelle.
-(ii) Le nombre de voix proportionnelles de chaque membre est égal au
-nombre de parts détenues par ce membre.
-(b) Sauf dans les cas spécialement prévus, toutes les questions soumises à la
-Banque seront décidées à la majorité des voix exprimées.
+## Section 2: Conseil des Gouverneurs
 
-5
+- (a) Tous les pouvoirs de la Banque seront dévolus au Conseil des Gouverneurs, composé à raison d’un Gouverneur et d’un suppléant nommés par chaque État‑membre selon les modalités qu’il déterminera. Les Gouverneurs et les suppléants resteront en fonctions pendant cinq ans, sauf décision de l’État- membre les ayant désignés; leur mandat est renouvelable. Aucun suppléant n’est admis à voter, sinon en l’absence du titulaire. Le Conseil choisira son président (Chairman) parmi les Gouverneurs.
+- (b)
+  Le Conseil des Gouverneurs peut déléguer aux Administrateurs l’exercice de tous les pouvoirs du Conseil, à l’exception des suivants:
+  - (i) Admettre de nouveaux États‑membres et fixer les conditions de leur admission;
+  - (ii) Augmenter ou réduire le capital social;
+  - (iii) Suspendre un État‑membre;
+  - (iv) Statuer sur les recours exercés contre les interprétations du présent Accord données par les Administrateurs;
+  - (v) Conclure des accords en vue de coopérer avec d’autres organismes internationaux (sauf s’il s’agit d’accords officieux à caractère administratif et temporaire);
+  - (vi) Décider de suspendre de façon permanente les opérations de la Banque et de répartir ses actifs;
+  - [tab] (vii) Fixer la répartition du revenu net de la Banque.
+- (c) Le Conseil des Gouverneurs tiendra une réunion annuelle ainsi que toutes autres réunions prévues par le Conseil ou convoquées par les Administrateurs. Des réunions du Conseil seront convoquées par les Administrateurs sur demande de cinq États‑membres ou d’États‑membres réunissant un quart des voix attribuées.
+- (d) Le quorum pour toute réunion du Conseil des Gouverneurs sera une majorité des Gouverneurs disposant des deux tiers au moins des voix attribuées.
+- (e) Le Conseil des Gouverneurs pourra, par règlement, instituer une procédure permettant aux Administrateurs, quand ils le jugent conforme aux intérêts de la Banque, d’obtenir, sur une question déterminée, un vote des Gouverneurs sans réunir le Conseil.
+- (f) Le Conseil des Gouverneurs, ainsi que, dans la mesure où ils y sont habilités, les Administrateurs peuvent adopter les règles et règlements nécessaires ou appropriés à la conduite des opérations de la Banque.
+- (g) Dans l’exercice de leurs fonctions, les Gouverneurs et leurs suppléants ne seront pas rémunérés par la Banque; cependant, celle‑ci leur remboursera les frais raisonnables qui leur incomberont du fait de leur assistance aux réunions de la Banque.
+- (h) Le Conseil des Gouverneurs fixera la rémunération à allouer aux Administrateurs ainsi que le traitement et les conditions du contrat du Président.
 
-Nouvelle teneur selon la D du Conseil des gouverneurs du 30 janv. 2009, en vigueur
-depuis le 27 juin 2012 (RO 2012 3545).
+## Section 3: Vote
 
-13
+- (a)[^4] Le pouvoir de vote de chaque membre se compose de la somme de ses voix de base et de ses voix proportionnelles.
+  - (i) Les voix de base de chaque membre se composent du nombre de voix résultant de la répartition égale entre tous les membres de 5,55 % du pouvoir de vote total de tous les membres, étant entendu qu’il n’y a pas de voix de base fractionnelle.
+  - (ii) Le nombre de voix proportionnelles de chaque membre est égal au nombre de parts détenues par ce membre.
+- (b) Sauf dans les cas spécialement prévus, toutes les questions soumises à la Banque seront décidées à la majorité des voix exprimées.
 
-0.979.2
+## Section 4: Administrateurs
 
-Institutions de Bretton Woods
+- (a) Les Administrateurs seront chargés de la conduite des opérations générales de la Banque et, à cet effet, exerceront tous les pouvoirs à eux délégués par le Conseil des Gouverneurs.
+- (b)
+  Les Administrateurs qui ne seront pas obligatoirement des Gouverneurs, seront au nombre de douze, dont:
+  - (i) Cinq seront nommés, à raison d’une nomination par chacun des cinq États‑membres qui possèdent le plus grand nombre de parts;
+  - (ii) Sept seront élus, conformément à l’annexe B, par tous les Gouverneurs autres que ceux nommés par les cinq États‑membres visés ci‑dessus sous (i).
+- Pour l’application du présent paragraphe, on entendra par «États‑membres» les États énumérés à l’annexe A, qu’il s’agisse d’États originaires ou qui sont devenus membres en application de l’art. II, section 1 (b). Quand d’autres États deviendront membres, le Conseil des Gouverneurs pourra, à la majorité des quatre cinquièmes des voix attribuées, accroître le nombre total des Administrateurs, en augmentant le nombre des Administrateurs à élire. Les Administrateurs seront nommés ou élus tous les deux ans.
+- (c) Chaque Administrateur désignera un suppléant ayant pleins pouvoirs en son absence pour agir en ses lieu et place. Quand les Administrateurs ayant nommé les suppléants sont présents, ces derniers peuvent assister aux réunions, mais sans droit de vote.
+- (d) Les Administrateurs resteront en fonctions tant que leurs successeurs ne seront pas nommés ou élus. Si le poste d’un Administrateur élu devient vacant plus de quatre‑vingt‑dix jours avant l’expiration de son mandat, un autre Administrateur sera élu pour la durée du mandat restant à courir par les Gouverneurs ayant élu l’Administrateur précédent. L’élection sera faite à la majorité des voix exprimées. Tant que le poste restera vacant, le suppléant de l’Administrateur précédent exercera ses pouvoirs sauf celui de désigner un suppléant.
+- (e) Les Administrateurs seront en fonctions en permanence au siège central de la Banque et se réuniront aussi fréquemment que l’exigera la conduite des affaires de la Banque.
+- (f) Le quorum pour toute réunion des Administrateurs sera une majorité des Administrateurs disposant de la moitié au moins des voix attribuées.
+- (g) Chaque Administrateur nommé disposera du nombre de voix attribuées, aux termes de la section 3 du présent article, à l’État‑membre l’ayant nommé. Chaque Administrateur élu disposera du nombre de voix ayant compté pour son élection. Tout Administrateur usera en bloc des voix dont il disposera.
+- (h) Le Conseil des Gouverneurs adoptera des règles aux termes desquelles un État‑membre non habilité à nommer un Administrateur dans les conditions prévues ci‑dessus sous (b) pourra désigner un représentant pour assister à toute réunion des Administrateurs où sera prise en considération une requête présentée par cet État‑membre ou une question l’affectant particulièrement.
+- (i) Les Administrateurs peuvent nommer tels comités qu’ils jugent opportuns. La participation à ces comités n’est pas réservée aux Gouverneurs, aux Administrateurs ou à leurs suppléants.
 
-Section 4: Administrateurs
-(a) Les Administrateurs seront chargés de la conduite des opérations générales
-de la Banque et, à cet effet, exerceront tous les pouvoirs à eux délégués par
-le Conseil des Gouverneurs.
-(b) Les Administrateurs qui ne seront pas obligatoirement des Gouverneurs, seront au nombre de douze, dont:
-(i) Cinq seront nommés, à raison d’une nomination par chacun des cinq
-Etats-membres qui possèdent le plus grand nombre de parts;
-(ii) Sept seront élus, conformément à l’annexe B, par tous les Gouverneurs
-autres que ceux nommés par les cinq Etats-membres visés ci-dessus
-sous (i).
-Pour l’application du présent paragraphe, on entendra par «Etats-membres»
-les Etats énumérés à l’annexe A, qu’il s’agisse d’Etats originaires ou qui
-sont devenus membres en application de l’art. II, section 1 (b). Quand
-d’autres Etats deviendront membres, le Conseil des Gouverneurs pourra, à la
-majorité des quatre cinquièmes des voix attribuées, accroître le nombre total
-des Administrateurs, en augmentant le nombre des Administrateurs à élire.
-Les Administrateurs seront nommés ou élus tous les deux ans.
-(c) Chaque Administrateur désignera un suppléant ayant pleins pouvoirs en son
-absence pour agir en ses lieu et place. Quand les Administrateurs ayant
-nommé les suppléants sont présents, ces derniers peuvent assister aux
-réunions, mais sans droit de vote.
-(d) Les Administrateurs resteront en fonctions tant que leurs successeurs ne seront pas nommés ou élus. Si le poste d’un Administrateur élu devient vacant
-plus de quatre-vingt-dix jours avant l’expiration de son mandat, un autre
-Administrateur sera élu pour la durée du mandat restant à courir par les
-Gouverneurs ayant élu l’Administrateur précédent. L’élection sera faite à la
-majorité des voix exprimées. Tant que le poste restera vacant, le suppléant
-de l’Administrateur précédent exercera ses pouvoirs sauf celui de désigner
-un suppléant.
-(e) Les Administrateurs seront en fonctions en permanence au siège central de la
-Banque et se réuniront aussi fréquemment que l’exigera la conduite des affaires de la Banque.
-(f) Le quorum pour toute réunion des Administrateurs sera une majorité des
-Administrateurs disposant de la moitié au moins des voix attribuées.
-(g) Chaque Administrateur nommé disposera du nombre de voix attribuées, aux
-termes de la section 3 du présent article, à l’Etat-membre l’ayant nommé.
-Chaque Administrateur élu disposera du nombre de voix ayant compté pour
-son élection. Tout Administrateur usera en bloc des voix dont il disposera.
-(h) Le Conseil des Gouverneurs adoptera des règles aux termes desquelles un
-Etat-membre non habilité à nommer un Administrateur dans les conditions
-prévues ci-dessus sous (b) pourra désigner un représentant pour assister à
+## Section 5: Président et personnel
 
-14
+- (a) Les Administrateurs choisiront un Président (Président) pris en dehors des Gouverneurs, des Administrateurs ou des suppléants. Le Président présidera les réunions des Administrateurs mais sans prendre part au vote, sauf en cas de partage égal des voix, auquel cas sa voix sera prépondérante. Il pourra prendre part, sans droit de vote, aux réunions du Conseil des Gouverneurs. Le Président cessera ses fonctions sur décision des Administrateurs.
+- (b) Le Président sera le chef des services de la Banque et gérera les affaires courantes suivant les instructions des Administrateurs. Sous le contrôle général des Administrateurs, il organisera tous les services, nommera et révoquera les agents supérieurs et subalternes.
+- (c) Dans l’exercice de leurs fonctions, le Président, les agents supérieurs et les agents subalternes de la Banque seront entièrement au service de la Banque, à l’exclusion de toute autre autorité. Chaque État‑membre de la Banque respectera le caractère international de leur mission et s’abstiendra de toute tentative d’influence sur un agent quelconque de la Banque dans l’exercice de ses fonctions.
+- (d) Dans le recrutement des agents supérieurs et subalternes de la Banque, le Président, sans négliger l’intérêt capital qui s’attache aux concours les plus actifs et les plus compétents, tiendra compte de l’importance d’un recrutement effectué sur une base géographique aussi large que possible.
 
-Banque internationale pour la Reconstruction et le Développement. Statuts
+## Section 6: Commission consultative
 
-0.979.2
+- (a) Il sera créé une Commission consultative d’au moins sept personnes choisies par le Conseil des Gouverneurs et qui comprendra des représentants des banques, du commerce, de l’industrie, du travail, de l’agriculture et aussi représentative que possible des différentes nations. Dans les secteurs où existent des organisations internationales spécialisées, les membres représentant ces secteurs à la Commission seront choisis en accord avec lesdites organisations. La Commission conseillera la Banque sur sa politique d’ensemble. Elle se réunira annuellement et dans tous les autres cas où la Banque le demandera.
+- (b) Le mandat des Conseillers est fixé à deux ans et renouvelable. Ils seront remboursés des frais raisonnables qui leur incomberont du fait de la Banque.
 
-toute réunion des Administrateurs où sera prise en considération une requête
-présentée par cet Etat-membre ou une question l’affectant particulièrement.
-(i)
+## Section 7: Comités des prêts
 
-Les Administrateurs peuvent nommer tels comités qu’ils jugent opportuns.
-La participation à ces comités n’est pas réservée aux Gouverneurs, aux Administrateurs ou à leurs suppléants.
+Les Comités chargés des rapports sur les prêts, au titre de l’art. III, section 4, seront nommés par la Banque. Chacun de ces Comités comprendra un expert choisi par le Gouverneur représentant l’État‑membre sur les territoires duquel le projet devra être réalisé ainsi qu’un ou plusieurs techniciens de la Banque.
 
-Section 5: Président et personnel
-(a) Les Administrateurs choisiront un Président (Président) pris en dehors des
-Gouverneurs, des Administrateurs ou des suppléants. Le Président présidera
-les réunions des Administrateurs mais sans prendre part au vote, sauf en cas
-de partage égal des voix, auquel cas sa voix sera prépondérante. Il pourra
-prendre part, sans droit de vote, aux réunions du Conseil des Gouverneurs.
-Le Président cessera ses fonctions sur décision des Administrateurs.
-(b) Le Président sera le chef des services de la Banque et gérera les affaires courantes suivant les instructions des Administrateurs. Sous le contrôle général
-des Administrateurs, il organisera tous les services, nommera et révoquera
-les agents supérieurs et subalternes.
-(c) Dans l’exercice de leurs fonctions, le Président, les agents supérieurs et les
-agents subalternes de la Banque seront entièrement au service de la Banque,
-à l’exclusion de toute autre autorité. Chaque Etat-membre de la Banque respectera le caractère international de leur mission et s’abstiendra de toute tentative d’influence sur un agent quelconque de la Banque dans l’exercice de
-ses fonctions.
-(d) Dans le recrutement des agents supérieurs et subalternes de la Banque, le
-Président, sans négliger l’intérêt capital qui s’attache aux concours les plus
-actifs et les plus compétents, tiendra compte de l’importance d’un recrutement effectué sur une base géographique aussi large que possible.
-Section 6: Commission consultative
-(a) Il sera créé une Commission consultative d’au moins sept personnes choisies
-par le Conseil des Gouverneurs et qui comprendra des représentants des
-banques, du commerce, de l’industrie, du travail, de l’agriculture et aussi représentative que possible des différentes nations. Dans les secteurs où existent des organisations internationales spécialisées, les membres représentant
-ces secteurs à la Commission seront choisis en accord avec lesdites organisations. La Commission conseillera la Banque sur sa politique d’ensemble. Elle se réunira annuellement et dans tous les autres cas où la Banque le demandera.
-(b) Le mandat des Conseillers est fixé à deux ans et renouvelable. Ils seront
-remboursés des frais raisonnables qui leur incomberont du fait de la Banque.
-Section 7: Comités des prêts
-Les Comités chargés des rapports sur les prêts, au titre de l’art. III, section 4, seront
-nommés par la Banque. Chacun de ces Comités comprendra un expert choisi par le
+## Section 8: Relations avec d’autres organismes internationaux
 
-15
+- (a) Dans le cadre du présent Accord, la Banque coopérera avec toute organisation internationale générale ainsi qu’avec les organisations publiques internationales ayant des fonctions spécialisées dans des domaines connexes. Tous arrangements en vue d’une telle coopération ne pourront, s’ils impliquent une modification d’une clause quelconque du présent Accord, être réalisés qu’à la suite d’un amendement audit Accord, conformément à l’art. VIII.
+- (b) Lorsqu’elle statuera sur des demandes de prêts ou de garanties relatives à des questions qui ressortissent à la compétence d’un organisme international appartenant à l’une des catégories spécifiées au paragraphe précédent et où la participation des membres de la Banque est prépondérante, celle‑ci prendra en considération les vues et recommandations dudit organisme.
 
-0.979.2
+## Section 9: Emplacement des bureaux
 
-Institutions de Bretton Woods
+- (a) Le siège central de la Banque sera installé sur le territoire de l’État‑membre détenant le plus grand nombre de parts.
+- (b) La Banque pourra ouvrir des agences ou des succursales sur les territoires d’un État‑membre quelconque de la Banque.
 
-Gouverneur représentant l’Etat-membre sur les territoires duquel le projet devra être
-réalisé ainsi qu’un ou plusieurs techniciens de la Banque.
-Section 8: Relations avec d’autres organismes internationaux
-(a) Dans le cadre du présent Accord, la Banque coopérera avec toute organisation internationale générale ainsi qu’avec les organisations publiques internationales ayant des fonctions spécialisées dans des domaines connexes.
-Tous arrangements en vue d’une telle coopération ne pourront, s’ils impliquent une modification d’une clause quelconque du présent Accord, être réalisés qu’à la suite d’un amendement audit Accord, conformément à
-l’art. VIII.
-(b) Lorsqu’elle statuera sur des demandes de prêts ou de garanties relatives à des
-questions qui ressortissent à la compétence d’un organisme international appartenant à l’une des catégories spécifiées au paragraphe précédent et où la
-participation des membres de la Banque est prépondérante, celle-ci prendra
-en considération les vues et recommandations dudit organisme.
-Section 9: Emplacement des bureaux
-(a) Le siège central de la Banque sera installé sur le territoire de l’Etat-membre
-détenant le plus grand nombre de parts.
-(b) La Banque pourra ouvrir des agences ou des succursales sur les territoires
-d’un Etat-membre quelconque de la Banque.
-Section 10: Bureaux et conseils régionaux
-(a) La Banque pourra créer des bureaux régionaux et fixer l’emplacement et la
-zone de compétence de chaque bureau régional.
-(b) Chaque bureau régional recevra les avis d’un Conseil régional, représentant
-la zone toute entière et choisi selon les modalités déterminées par la Banque.
-Section 11: Dépositaires
-(a) Tout Etat-membre désignera comme dépositaire de tous les avoirs de la
-Banque en sa monnaie, sa Banque centrale, ou, à défaut de Banque centrale,
-telle autre institution susceptible d’être agréée par la Banque.
-(b) La Banque pourra conserver ses autres avoirs, y compris l’or, chez les dépositaires désignés par les cinq Etats-membres possédant le plus grand nombre
-de parts et chez tels autres dépositaires désignés que la Banque pourra choisir. A l’origine, la moitié au moins des avoirs-or de la Banque sera confiée
-au dépositaire désigné par l’Etat-membre sur le territoire duquel la Banque a
-son siège central et quarante pour cent au moins seront confiés aux dépositaires désignés par les quatre autres Etats-membres visés ci-dessus, chacun
-de ces dépositaires devant détenir, à l’origine, une quantité d’or au moins
-égale à celle qui aura été versée en règlement du prix des parts par l’Etatmembre qui a désigné ledit dépositaire. Toutefois, tous les transferts d’or
-auxquels procédera la Banque seront effectués compte tenu des frais de
-transport et des besoins probables de la Banque. Dans les circonstances gra-
+## Section 10: Bureaux et conseils régionaux
 
-16
+- (a) La Banque pourra créer des bureaux régionaux et fixer l’emplacement et la zone de compétence de chaque bureau régional.
+- (b) Chaque bureau régional recevra les avis d’un Conseil régional, représentant la zone toute entière et choisi selon les modalités déterminées par la Banque.
 
-Banque internationale pour la Reconstruction et le Développement. Statuts
+## Section 11: Dépositaires
 
-0.979.2
+- (a) Tout État‑membre désignera comme dépositaire de tous les avoirs de la Banque en sa monnaie, sa Banque centrale, ou, à défaut de Banque centrale, telle autre institution susceptible d’être agréée par la Banque.
+- (b) La Banque pourra conserver ses autres avoirs, y compris l’or, chez les dépositaires désignés par les cinq États‑membres possédant le plus grand nombre de parts et chez tels autres dépositaires désignés que la Banque pourra choisir. À l’origine, la moitié au moins des avoirs‑or de la Banque sera confiée au dépositaire désigné par l’État‑membre sur le territoire duquel la Banque a son siège central et quarante pour cent au moins seront confiés aux dépositaires désignés par les quatre autres États‑membres visés ci‑dessus, chacun de ces dépositaires devant détenir, à l’origine, une quantité d’or au moins égale à celle qui aura été versée en règlement du prix des parts par l’Étatmembre qui a désigné ledit dépositaire. Toutefois, tous les transferts d’or auxquels procédera la Banque seront effectués compte tenu des frais de transport et des besoins probables de la Banque. Dans les circonstances graves, les Administrateurs pourront transférer tout ou partie des avoirs‑or de la Banque en tout lieu offrant une protection convenable.
 
-ves, les Administrateurs pourront transférer tout ou partie des avoirs-or de la
-Banque en tout lieu offrant une protection convenable.
-Section 12: Substitution d’effets à la monnaie
-En remplacement de toute partie de la monnaie d’un Etat-membre à verser à la
-Banque, conformément à l’art. II, section 7 (i) ou destinée à amortir un prêt contracté dans cette monnaie, et dont la Banque n’a pas besoin pour ses opérations, celle-ci
-acceptera des bons ou engagements similaires émis par le Gouvernement de
-l’Etat-membre ou par le dépositaire désigné par lui; ces effets seront incessibles,
-sans intérêts et payables à vue pour leur valeur nominale par inscription au crédit du
-compte ouvert à la Banque auprès du dépositaire désigné.
-Section 13: Publication de rapports et communication d’informations
-(a) La Banque publiera un rapport annuel contenant une situation expertisée de
-ses comptes et fera parvenir, à intervalles maxima de trois mois, un relevé
-sommaire de sa situation financière et un compte de profits et pertes faisant
-ressortir les résultats de ses opérations.
-(b) La Banque pourra publier tels autres rapports qu’elle jugera souhaitables
-pour l’accomplissement de sa mission.
-(c) Des copies de tous les rapports, relevés et publications effectués au titre de la
-présente section seront adressées aux Etats-membres.
-Section 14: Répartition de revenu net
-(a) Le Conseil des Gouverneurs déterminera chaque année la partie du revenu
-net qui, après constitution de réserves spéciales, sera virée à la réserve générale, et la partie qui, éventuellement, sera distribuée.
-(b) En cas de distribution, chaque Etat-membre recevra un versement non cumulatif de 2% au maximum, par priorité sur toute répartition d’un exercice, calculé sur l’encours moyen dans l’année des prêts effectués au titre de
-l’art. IV, section 1 (a) (i), avec la monnaie correspondant à sa souscription.
-Quand ce versement prioritaire atteindra 2%, tout solde restant à répartir sera
-attribué à tous les Etats-membres au prorata de leurs parts. Les payements
-dus à chaque Etat-membre seront effectués dans sa propre monnaie, ou, si
-cette monnaie n’est pas disponible, dans une autre monnaie agréée par lui. Si
-ces payements sont effectués en des monnaies autres que la propre monnaie
-de l’Etat-membre, le transfert de ces devises et leur emploi après payement,
-par l’Etat-membre bénéficiaire, ne subiront aucune restriction de la part des
-autres Etats-membres.
-Art. VI
+## Section 12: Substitution d’effets à la monnaie
 
-Démission et suspension d’un Etat-membre;
-suspension des opérations
+En remplacement de toute partie de la monnaie d’un État‑membre à verser à la Banque, conformément à l’art. II, section 7 (i) ou destinée à amortir un prêt contracté dans cette monnaie, et dont la Banque n’a pas besoin pour ses opérations, celle‑ci acceptera des bons ou engagements similaires émis par le Gouvernement de l’État‑membre ou par le dépositaire désigné par lui; ces effets seront incessibles, sans intérêts et payables à vue pour leur valeur nominale par inscription au crédit du compte ouvert à la Banque auprès du dépositaire désigné.
 
-Section 1: Droit dévolu aux Etats-membres de se retirer de la Banque
-Tout Etat-membre pourra se retirer à tout moment de la Banque, en lui notifiant par
-écrit sa décision à son siège central. Le retrait prendra effet à la date de réception de
-la notification.
-17
+## Section 13: Publication de rapports et communication d’informations
 
-0.979.2
+- (a) La Banque publiera un rapport annuel contenant une situation expertisée de ses comptes et fera parvenir, à intervalles maxima de trois mois, un relevé sommaire de sa situation financière et un compte de profits et pertes faisant ressortir les résultats de ses opérations.
+- (b) La Banque pourra publier tels autres rapports qu’elle jugera souhaitables pour l’accomplissement de sa mission.
+- (c) Des copies de tous les rapports, relevés et publications effectués au titre de la présente section seront adressées aux États‑membres.
 
-Institutions de Bretton Woods
+## Section 14: Répartition de revenu net
 
-Section 2: Suspension d’un Etat-membre
-Si un Etat-membre manque à l’une de ses obligations envers la Banque, celle-ci
-pourra le suspendre à la suite d’une décision d’une majorité des Gouverneurs exerçant la majorité du nombre des voix. L’Etat-membre ainsi suspendu perdra automatiquement sa qualité d’Etat-membre un an après la date de sa suspension, à moins
-que ne soit prise, à la même majorité, une décision tendant à le réhabiliter.
-Pendant cette suspension, aucun Etat-membre ne sera habilité à exercer un droit
-quelconque au titre du présent Accord, à l’exception de celui de démissionner, mais
-il restera astreint à toutes les obligations des Etats-membres.
-Section 3: Cessation de l’affiliation au Fonds Monétaire International
-Tout Etat-membre cessant d’être affilié au Fonds Monétaire International cessera
-automatiquement, trois mois après, d’être membre de la Banque, à moins que celle-ci n’ait consenti, à une majorité des trois quarts de l’ensemble des voix attribuées,
-à l’autoriser à rester membre.
-Section 4: Apurement des comptes avec les gouvernements
-qui cessent d’être membres
-(a) Quand un Gouvernement cessera d’être membre de la Banque, il restera tenu
-par ses obligations propres ainsi que par ses engagements éventuels envers la
-Banque tant que demeurera en cours une partie des prêts ou garanties
-contractés avant qu’il ait cessé d’être membre; cependant, ce Gouvernement
-cessera, dès ce moment, d’encourir des responsabilités à raison des prêts et
-garanties consentis ultérieurement par la Banque, ainsi que de participer, soit
-aux revenus, soit aux dépenses de la Banque.
-(b) Lorsqu’un Gouvernement cessera d’être membre, la Banque prendra toutes
-dispositions pour le rachat de ses parts, à titre de règlement partiel des comptes avec ce Gouvernement, conformément aux dispositions des par. (c) et (d)
-ci-dessous. A cet effet, le prix de rachat des parts sera la valeur ressortant de
-la situation comptable de la Banque le jour où le Gouvernement cessera
-d’être membre.
-(c) Le rachat des parts par la Banque, au titre de la présente section, sera soumis
-aux conditions suivantes:
-(i) Toute somme due au Gouvernement en échange de ses parts sera retenue par la Banque aussi longtemps que ce Gouvernement, sa Banque
-centrale ou l’un de ses organismes restera engagé comme emprunteur
-ou garant envers la Banque, et cette somme pourra, au gré de la Banque, être affectée à l’un quelconque de ces engagements, lors de sa venue à échéance. Aucune somme ne sera retenue à raison des engagements du Gouvernement résultant de sa souscription aux parts de la
-Banque, au titre de l’art. II, section 5 (ii). En aucun cas, une somme due
-à un Etat-membre en échange de ses parts ne lui sera versée moins de
-six mois après la date à laquelle il cessera d’être membre.
-(ii) Il pourra être effectué, de temps en temps, des versements sur le prix
-des parts, après remise de celles-ci par le Gouvernement, dans la
+- (a) Le Conseil des Gouverneurs déterminera chaque année la partie du revenu net qui, après constitution de réserves spéciales, sera virée à la réserve générale, et la partie qui, éventuellement, sera distribuée.
+- (b) En cas de distribution, chaque État‑membre recevra un versement non cumulatif de 2% au maximum, par priorité sur toute répartition d’un exercice, calculé sur l’encours moyen dans l’année des prêts effectués au titre de l’art. IV, section 1 (a) (i), avec la monnaie correspondant à sa souscription. Quand ce versement prioritaire atteindra 2%, tout solde restant à répartir sera attribué à tous les États‑membres au prorata de leurs parts. Les payements dus à chaque État‑membre seront effectués dans sa propre monnaie, ou, si cette monnaie n’est pas disponible, dans une autre monnaie agréée par lui. Si ces payements sont effectués en des monnaies autres que la propre monnaie de l’État‑membre, le transfert de ces devises et leur emploi après payement, par l’État‑membre bénéficiaire, ne subiront aucune restriction de la part des autres États‑membres.
 
-18
+###### Art. VI Démission et suspension d’un État‑membre; suspension des opérations
 
-Banque internationale pour la Reconstruction et le Développement. Statuts
+## Section 1: Droit dévolu aux États‑membres de se retirer de la Banque
 
-0.979.2
+Tout État‑membre pourra se retirer à tout moment de la Banque, en lui notifiant par écrit sa décision à son siège central. Le retrait prendra effet à la date de réception de la notification.
 
-mesure où le montant dû au titre du prix de rachat défini ci-dessus sous
-(b) dépassera le total des engagements résultant de prêts et de garanties
-indiqués ci-dessus sous (c) (i), jusqu’au moment où l’ex-Etat-membre
-aura encaissé le prix intégral de rachat.
-(iii) Les payements seront effectués dans la monnaie du pays bénéficiaire
-ou, au choix de la Banque, en or.
-(iv) Si des pertes sont éprouvées par la Banque à raison de garanties, de participations à des prêts, ou de prêts qui étaient en cours à la date à laquelle le Gouvernement a cessé d’être membre, et si le montant de ces pertes excède, à cette date, le montant de la réserve constituée pour y faire
-face, ledit Gouvernement sera tenu de rembourser sur demande le montant à concurrence duquel le prix de rachat de ses parts aurait été réduit,
-s’il avait été tenu compte de ces pertes au moment de la fixation du prix
-de rachat. En outre, l’ex-Etat-membre restera soumis à tout appel de
-souscriptions non libérées, au titre de l’art. II, section 5 (ii), dans la mesure où il y aurait été tenu si la perte de capital était survenue et si
-l’appel avait été fait au jour de fixation du prix de rachat.
-(d) Si la Banque suspend ses opérations d’une manière permanente, conformément à la section 5 (b) du présent article, dans les six mois suivant la date à
-laquelle un Gouvernement cesse d’être membre, tous les droits dudit Gouvernement seront déterminés par les dispositions de la section 5 du présent
-article.
-Section 5: Suspension des opérations et apurement des engagements
-de la Banque
-(a) Dans des circonstances exceptionnelles, les Administrateurs pourront suspendre temporairement toute nouvelle opération de prêt et garantie en attendant que le Conseil des Gouverneurs puisse en délibérer et en décider.
-(b) La Banque peut suspendre, d’une façon permanente, toute nouvelle opération de prêt et garantie, par un vote de la majorité des Gouverneurs exerçant
-la majorité des voix attribuées. Après une telle suspension des opérations, la
-Banque cessera immédiatement toutes activités, à l’exception de celles qui se
-rapportent à la réalisation méthodique, à la conservation et à la sauvegarde
-de ses actifs, ainsi qu’au règlement de ses obligations.
-(c) La responsabilité de tous les Etats-membres au titre des souscriptions non
-libérées du capital social de la Banque et celle qui résulte de la dépréciation
-de leurs propres monnaies ne prendra fin que lorsque les créanciers auront
-été désintéressés de toutes leurs créances, y compris leurs créances éventuelles.
-(d) Tous les créanciers titulaires de créances directes seront réglés sur les actifs
-de la Banque, puis, sur les versements effectués à la Banque à la suite
-d’appels sur les souscriptions non libérées. Avant d’effectuer aucun payement à des créanciers titulaires de créances directes, les Administrateurs devront avoir pris toutes dispositions, à leur avis nécessaires, pour assurer aux
+## Section 2: Suspension d’un État‑membre
 
-19
+Si un État‑membre manque à l’une de ses obligations envers la Banque, celle‑ci pourra le suspendre à la suite d’une décision d’une majorité des Gouverneurs exerçant la majorité du nombre des voix. L’État‑membre ainsi suspendu perdra automatiquement sa qualité d’État‑membre un an après la date de sa suspension, à moins que ne soit prise, à la même majorité, une décision tendant à le réhabiliter.
 
-0.979.2
+Pendant cette suspension, aucun État‑membre ne sera habilité à exercer un droit quelconque au titre du présent Accord, à l’exception de celui de démissionner, mais il restera astreint à toutes les obligations des États‑membres.
 
-Institutions de Bretton Woods
+## Section 3: Cessation de l’affiliation au Fonds Monétaire International
 
-titulaires de créances éventuelles une répartition sur les mêmes bases qu’aux
-créanciers titulaires de créances directes.
-(e) Aucune répartition ne sera faite aux Etats-membres au titre de leurs souscriptions au capital de la Banque avant que:
-(i) toutes les obligations envers les créanciers aient été réglées ou aient fait
-l’objet de provisions; et
-(ii) la majorité des Gouverneurs exerçant la majorité des voix attribuées ait
-décidé de procéder à une répartition.
-(f) Lorsqu’une décision d’effectuer une répartition aura été prise comme il est
-dit ci-dessus sous (e), les Administrateurs pourront, à la majorité des deux
-tiers, procéder à des répartitions successives des actifs de la Banque entre les
-Etats-membres, jusqu’à ce que tous les actifs aient été distribués. Cette répartition ne pourra intervenir qu’après règlement de toutes les créances en
-cours de la Banque sur chaque Etat-membre.
-(g) Avant toute répartition des actifs, les Administrateurs fixeront le lot à échoir
-à chaque Etat-membre, proportionnellement au rapport entre les parts détenues par lui et le total des parts en circulation de la Banque.
-(h) Les Administrateurs évalueront les actifs à partager à la date de la répartition, puis procéderont à celle-ci selon les modalités suivantes:
-(i) Chaque Etat-membre sera crédité sous forme de remise de ses propres
-engagements ou de ceux de ses organismes officiels ou des personnes
-morales sises sur ses territoires, pour autant qu’aucune affectation ne les
-soustraie à la répartition, d’une somme proportionnelle à sa part dans le
-montant total à répartir.
-(ii) Une fois effectué le payement visé ci-dessus sous (i), tout solde restant
-dû à un Etat-membre lui sera versé dans sa propre monnaie, dans la mesure où la Banque la détient, à concurrence d’un montant équivalent à
-ce solde.
-(iii) Tout solde restant dû à un Etat-membre à la suite des payements visés
-ci-dessus sous (i) et (ii), lui sera versé en or ou en monnaie qu’il agréera, dans la mesure où la Banque détient de tels moyens de payement, à
-concurrence d’un montant équivalent à ce solde.
-(iv) Tous les actifs restant encore détenus par la Banque à la suite des
-payements visés ci-dessus sous (i), (ii) et (iii) aux Etats-membres seront
-répartis au prorata entre ceux-ci.
-(i)
+Tout État‑membre cessant d’être affilié au Fonds Monétaire International cessera automatiquement, trois mois après, d’être membre de la Banque, à moins que celle‑ci n’ait consenti, à une majorité des trois quarts de l’ensemble des voix attribuées, à l’autoriser à rester membre.
 
-20
+## Section 4: Apurement des comptes avec les gouvernements qui cessent d’être membres
 
-Tout Etat-membre recevant des actifs répartis par la Banque, en application
-du par. (h) ci-dessus, sera subrogé dans tous les droits dévolus à la Banque
-sur ces actifs avant leur répartition.
+- (a) Quand un Gouvernement cessera d’être membre de la Banque, il restera tenu par ses obligations propres ainsi que par ses engagements éventuels envers la Banque tant que demeurera en cours une partie des prêts ou garanties contractés avant qu’il ait cessé d’être membre; cependant, ce Gouvernement cessera, dès ce moment, d’encourir des responsabilités à raison des prêts et garanties consentis ultérieurement par la Banque, ainsi que de participer, soit aux revenus, soit aux dépenses de la Banque.
+- (b) Lorsqu’un Gouvernement cessera d’être membre, la Banque prendra toutes dispositions pour le rachat de ses parts, à titre de règlement partiel des comptes avec ce Gouvernement, conformément aux dispositions des par. (c) et (d) ci‑dessous. À cet effet, le prix de rachat des parts sera la valeur ressortant de la situation comptable de la Banque le jour où le Gouvernement cessera d’être membre.
+- (c)
+  Le rachat des parts par la Banque, au titre de la présente section, sera soumis aux conditions suivantes:
+  - (i) Toute somme due au Gouvernement en échange de ses parts sera retenue par la Banque aussi longtemps que ce Gouvernement, sa Banque centrale ou l’un de ses organismes restera engagé comme emprunteur ou garant envers la Banque, et cette somme pourra, au gré de la Banque, être affectée à l’un quelconque de ces engagements, lors de sa venue à échéance. Aucune somme ne sera retenue à raison des engagements du Gouvernement résultant de sa souscription aux parts de la Banque, au titre de l’art. II, section 5 (ii). En aucun cas, une somme due à un État‑membre en échange de ses parts ne lui sera versée moins de six mois après la date à laquelle il cessera d’être membre.
+  - (ii) Il pourra être effectué, de temps en temps, des versements sur le prix des parts, après remise de celles‑ci par le Gouvernement, dans la mesure où le montant dû au titre du prix de rachat défini ci‑dessus sous (b) dépassera le total des engagements résultant de prêts et de garanties indiqués ci‑dessus sous (c) (i), jusqu’au moment où l’ex‑État‑membre aura encaissé le prix intégral de rachat.
+  - (iii) Les payements seront effectués dans la monnaie du pays bénéficiaire ou, au choix de la Banque, en or.
+  - (iv) Si des pertes sont éprouvées par la Banque à raison de garanties, de participations à des prêts, ou de prêts qui étaient en cours à la date à laquelle le Gouvernement a cessé d’être membre, et si le montant de ces pertes excède, à cette date, le montant de la réserve constituée pour y faire face, ledit Gouvernement sera tenu de rembourser sur demande le montant à concurrence duquel le prix de rachat de ses parts aurait été réduit, s’il avait été tenu compte de ces pertes au moment de la fixation du prix de rachat. En outre, l’ex‑État‑membre restera soumis à tout appel de souscriptions non libérées, au titre de l’art. II, section 5 (ii), dans la mesure où il y aurait été tenu si la perte de capital était survenue et si l’appel avait été fait au jour de fixation du prix de rachat.
+- (d) Si la Banque suspend ses opérations d’une manière permanente, conformément à la section 5 (b) du présent article, dans les six mois suivant la date à laquelle un Gouvernement cesse d’être membre, tous les droits dudit Gouvernement seront déterminés par les dispositions de la section 5 du présent article.
 
-Banque internationale pour la Reconstruction et le Développement. Statuts
+## Section 5: Suspension des opérations et apurement des engagements de la Banque
 
-Art. VII
+- (a) Dans des circonstances exceptionnelles, les Administrateurs pourront suspendre temporairement toute nouvelle opération de prêt et garantie en attendant que le Conseil des Gouverneurs puisse en délibérer et en décider.
+- (b) La Banque peut suspendre, d’une façon permanente, toute nouvelle opération de prêt et garantie, par un vote de la majorité des Gouverneurs exerçant la majorité des voix attribuées. Après une telle suspension des opérations, la Banque cessera immédiatement toutes activités, à l’exception de celles qui se rapportent à la réalisation méthodique, à la conservation et à la sauvegarde de ses actifs, ainsi qu’au règlement de ses obligations.
+- (c) La responsabilité de tous les États‑membres au titre des souscriptions non libérées du capital social de la Banque et celle qui résulte de la dépréciation de leurs propres monnaies ne prendra fin que lorsque les créanciers auront été désintéressés de toutes leurs créances, y compris leurs créances éventuelles.
+- (d) Tous les créanciers titulaires de créances directes seront réglés sur les actifs de la Banque, puis, sur les versements effectués à la Banque à la suite d’appels sur les souscriptions non libérées. Avant d’effectuer aucun payement à des créanciers titulaires de créances directes, les Administrateurs devront avoir pris toutes dispositions, à leur avis nécessaires, pour assurer aux titulaires de créances éventuelles une répartition sur les mêmes bases qu’aux créanciers titulaires de créances directes.
+- (e)
+  Aucune répartition ne sera faite aux États‑membres au titre de leurs souscriptions au capital de la Banque avant que:
+  - (i) toutes les obligations envers les créanciers aient été réglées ou aient fait l’objet de provisions, et
+  - (ii) la majorité des Gouverneurs exerçant la majorité des voix attribuées ait décidé de procéder à une répartition.
+- (f) Lorsqu’une décision d’effectuer une répartition aura été prise comme il est dit ci‑dessus sous (e), les Administrateurs pourront, à la majorité des deux tiers, procéder à des répartitions successives des actifs de la Banque entre les États‑membres, jusqu’à ce que tous les actifs aient été distribués. Cette répartition ne pourra intervenir qu’après règlement de toutes les créances en cours de la Banque sur chaque État‑membre.
+- (g) Avant toute répartition des actifs, les Administrateurs fixeront le lot à échoir à chaque État‑membre, proportionnellement au rapport entre les parts détenues par lui et le total des parts en circulation de la Banque.
+- (h)
+  Les Administrateurs évalueront les actifs à partager à la date de la répartition, puis procéderont à celle‑ci selon les modalités suivantes:
+  - (i) Chaque État‑membre sera crédité sous forme de remise de ses propres engagements ou de ceux de ses organismes officiels ou des personnes morales sises sur ses territoires, pour autant qu’aucune affectation ne les soustraie à la répartition, d’une somme proportionnelle à sa part dans le montant total à répartir.
+  - (ii) Une fois effectué le payement visé ci‑dessus sous (i), tout solde restant dû à un État‑membre lui sera versé dans sa propre monnaie, dans la mesure où la Banque la détient, à concurrence d’un montant équivalent à ce solde.
+  - (iii) Tout solde restant dû à un État‑membre à la suite des payements visés ci‑dessus sous (i) et (ii), lui sera versé en or ou en monnaie qu’il agréera, dans la mesure où la Banque détient de tels moyens de payement, à concurrence d’un montant équivalent à ce solde.
+  - (iv) Tous les actifs restant encore détenus par la Banque à la suite des payements visés ci‑dessus sous (i), (ii) et (iii) aux États‑membres seront répartis au prorata entre ceux‑ci.
+- (i) Tout État‑membre recevant des actifs répartis par la Banque, en application du par. (h) ci‑dessus, sera subrogé dans tous les droits dévolus à la Banque sur ces actifs avant leur répartition.
 
-0.979.2
+###### Art. VII Statuts, immunités et privilèges
 
-Statuts, immunités et privilèges
+## Section 1: Objet du présent article
 
-Section 1: Objet du présent article
-En vue de mettre la Banque en mesure de remplir les fonctions qui lui sont confiées,
-le statut juridique, les immunités et privilèges définis dans le présent article seront
-accordés à la Banque sur les territoires de chaque Etat-membre.
-Section 2: Statut juridique de la Banque
+En vue de mettre la Banque en mesure de remplir les fonctions qui lui sont confiées, le statut juridique, les immunités et privilèges définis dans le présent article seront accordés à la Banque sur les territoires de chaque État‑membre.
+
+## Section 2: Statut juridique de la Banque
+
 La Banque aura une personnalité juridique complète, en particulier, la capacité:
-(i)
 
-de contracter;
+- (i) de contracter;
+- (ii) d’acquérir et aliéner des biens meubles et immeubles;
+- (iii) d’ester en justice.
 
-(ii) d’acquérir et aliéner des biens meubles et immeubles;
-(iii) d’ester en justice.
-Section 3: Situation de la Banque au point de vue des poursuites judiciaires
-La Banque ne peut être poursuivie que devant un tribunal ayant juridiction sur les
-territoires d’un Etat-membre où elle possède un bureau, a désigné un agent chargé de
-recevoir les significations ou notifications de sommations ou a émis ou garanti des
-titres. Aucune action judiciaire ne pourra cependant être intentée par des
-Etats-membres ou par des personnes agissant pour le compte desdits Etats, ou faisant
-valoir des droits cédés par ceux-ci. Les biens et avoirs de la Banque où qu’ils soient
-situés et quel qu’en soit le détenteur, seront à l’abri de toute forme de saisie,
-d’opposition ou d’exécution tant qu’un jugement définitif n’aura pas été prononcé
-contre la Banque.
-Section 4: Insaisissabilité des avoirs
-Les biens et avoirs de la Banque, où qu’ils soient situés et quel qu’en soit le détenteur, seront à l’abri des perquisitions, réquisitions, confiscations, expropriations ou
-toute autre forme de saisie de la part du pouvoir exécutif ou législatif.
-Section 5: Inviolabilité des archives
+## Section 3: Situation de la Banque au point de vue des poursuites judiciaires
+
+La Banque ne peut être poursuivie que devant un tribunal ayant juridiction sur les territoires d’un État‑membre où elle possède un bureau, a désigné un agent chargé de recevoir les significations ou notifications de sommations ou a émis ou garanti des titres. Aucune action judiciaire ne pourra cependant être intentée par des États‑membres ou par des personnes agissant pour le compte desdits États, ou faisant valoir des droits cédés par ceux‑ci. Les biens et avoirs de la Banque où qu’ils soient situés et quel qu’en soit le détenteur, seront à l’abri de toute forme de saisie, d’opposition ou d’exécution tant qu’un jugement définitif n’aura pas été prononcé contre la Banque.
+
+## Section 4: Insaisissabilité des avoirs
+
+Les biens et avoirs de la Banque, où qu’ils soient situés et quel qu’en soit le détenteur, seront à l’abri des perquisitions, réquisitions, confiscations, expropriations ou toute autre forme de saisie de la part du pouvoir exécutif ou législatif.
+
+## Section 5: Inviolabilité des archives
+
 Les archives de la Banque seront inviolables.
-Section 6: Exemption au profit des avoirs de la Banque
-Dans la mesure nécessaire à l’accomplissement des opérations prévues dans le
-présent Accord et sous réserve des dispositions de celui-ci, tous les biens et avoirs de
-la Banque seront exempts des restrictions, réglementations, contrôles et moratoires
-de toute nature.
-Section 7: Privilège en matière de communications
-Les Etats-membres appliqueront aux communications officielles de la Banque le
-même traitement qu’aux communications officielles des autres Etats-membres.
 
-21
+## Section 6: Exemption au profit des avoirs de la Banque
 
-0.979.2
+Dans la mesure nécessaire à l’accomplissement des opérations prévues dans le présent Accord et sous réserve des dispositions de celui‑ci, tous les biens et avoirs de la Banque seront exempts des restrictions, réglementations, contrôles et moratoires de toute nature.
 
-Institutions de Bretton Woods
+## Section 7: Privilège en matière de communications
 
-Section 8: Immunités et privilèges des dirigeants et du personnel
-Tous les Gouverneurs, Administrateurs, suppléants, dirigeants et tout le personnel de
-la Banque:
-(i)
+Les États‑membres appliqueront aux communications officielles de la Banque le même traitement qu’aux communications officielles des autres États‑membres.
 
-ne pourront faire l’objet de poursuites à raison des actes accomplis par eux
-dans l’exercice officiel de leurs fonctions, sauf lorsque la Banque aura levé
-cette immunité;
+## Section 8: Immunités et privilèges des dirigeants et du personnel
 
-(ii) quand ils ne sont pas des ressortissants de l’Etat où ils exercent leurs fonctions, ils bénéficieront, en matière de restrictions à l’immigration, de formalités d’enregistrement des étrangers, d’obligations militaires, en matière de
-restrictions de change, des mêmes immunités et des mêmes facilités que celles qui sont accordées par les Etats-membres aux représentants, fonctionnaires et employés de rang analogue des autres Etats-membres;
-(iii) bénéficieront, en matière de facilités de voyage, du même traitement que celui qui est accordé par les Etats-membres aux représentants, fonctionnaires et
-employés de rang analogue des autres Etats-membres.
-Section 9: Immunités fiscales
-(a) La Banque, ses avoirs, biens, revenus, ainsi que ses opérations et transactions autorisées par le présent Accord seront exonérés de tous impôts et de
-tous droits de douane. La Banque sera également exemptée de toute obligation relative au recouvrement ou au payement d’un impôt ou droit
-quelconque.
-(b) Aucun impôt ne sera perçu sur les traitements et émoluments payés par la
-Banque à ses Administrateurs, suppléants, dirigeants ou employés, s’ils ne
-sont pas des citoyens, des sujets, ou des ressortissants du pays où ils exercent
-leurs fonctions.
-(c) Aucun impôt d’une nature quelconque ne sera perçu sur les obligations ou
-valeurs émises par la Banque ni sur les dividendes et intérêts correspondants,
-quel que soit le détenteur de ces titres:
-(i) si cet impôt constitue une mesure de discrimination contre une telle action ou obligation du seul fait qu’elle est émise par la Banque;
-(ii) ou si un tel impôt a pour seule base juridique le lieu ou la monnaie
-d’émission, le lieu ou la monnaie de règlement prévu ou effectif ou
-l’emplacement d’un bureau ou autre centre d’opérations de la Banque.
-(d) Aucun impôt ne sera perçu sur une obligation ou valeur garantie par la Banque, ni sur les dividendes et intérêts correspondants, quel que soit le détenteur de ces titres:
-(i) si cet impôt constitue une mesure de discrimination contre une telle action ou obligation du seul fait qu’elle est garantie par la Banque;
-(ii) ou si un tel impôt a pour seule base juridique l’emplacement d’un bureau ou centre d’opérations de la Banque.
+Tous les Gouverneurs, Administrateurs, suppléants, dirigeants et tout le personnel de la Banque:
 
-22
+- (i) ne pourront faire l’objet de poursuites à raison des actes accomplis par eux dans l’exercice officiel de leurs fonctions, sauf lorsque la Banque aura levé cette immunité;
+- (ii) quand ils ne sont pas des ressortissants de l’État où ils exercent leurs fonctions, ils bénéficieront, en matière de restrictions à l’immigration, de formalités d’enregistrement des étrangers, d’obligations militaires, en matière de restrictions de change, des mêmes immunités et des mêmes facilités que celles qui sont accordées par les États‑membres aux représentants, fonctionnaires et employés de rang analogue des autres États‑membres;
+- [tab] (iii) bénéficieront, en matière de facilités de voyage, du même traitement que celui qui est accordé par les États‑membres aux représentants, fonctionnaires et employés de rang analogue des autres États‑membres.
 
-Banque internationale pour la Reconstruction et le Développement. Statuts
+## Section 9: Immunités fiscales
 
-0.979.2
+- (a) La Banque, ses avoirs, biens, revenus, ainsi que ses opérations et transactions autorisées par le présent Accord seront exonérés de tous impôts et de tous droits de douane. La Banque sera également exemptée de toute obligation relative au recouvrement ou au payement d’un impôt ou droit quelconque.
+- (b) Aucun impôt ne sera perçu sur les traitements et émoluments payés par la Banque à ses Administrateurs, suppléants, dirigeants ou employés, s’ils ne sont pas des citoyens, des sujets, ou des ressortissants du pays où ils exercent leurs fonctions.
+- (c)
+  Aucun impôt d’une nature quelconque ne sera perçu sur les obligations ou valeurs émises par la Banque ni sur les dividendes et intérêts correspondants, quel que soit le détenteur de ces titres:
+  - (i) si cet impôt constitue une mesure de discrimination contre une telle action ou obligation du seul fait qu’elle est émise par la Banque;
+  - (ii) ou si un tel impôt a pour seule base juridique le lieu ou la monnaie d’émission, le lieu ou la monnaie de règlement prévu ou effectif ou l’emplacement d’un bureau ou autre centre d’opérations de la Banque.
+- (d)
+  Aucun impôt ne sera perçu sur une obligation ou valeur garantie par la Banque, ni sur les dividendes et intérêts correspondants, quel que soit le détenteur de ces titres:
+  - (i) si cet impôt constitue une mesure de discrimination contre une telle action ou obligation du seul fait qu’elle est garantie par la Banque;
+  - (ii) ou si un tel impôt a pour seule base juridique l’emplacement d’un bureau ou centre d’opérations de la Banque.
 
-Section 10: Application du présent article
-Tout Etat-membre prendra sur ses propres territoires, toutes les mesures nécessaires
-en vue d’appliquer, dans sa propre législation, les principes exposés dans le présent
-article et il informera la Banque des mesures détaillées qu’il aura prises à cet effet.
-Art. VIII
+## Section 10: Application du présent article
 
-Amendements
+Tout État‑membre prendra sur ses propres territoires, toutes les mesures nécessaires en vue d’appliquer, dans sa propre législation, les principes exposés dans le présent article et il informera la Banque des mesures détaillées qu’il aura prises à cet effet.
 
-(a) Toute proposition tendant à apporter des modifications au présent Accord,
-qu’elle émane d’un Etat-membre, d’un Gouverneur ou des Administrateurs,
-sera communiquée au Président du Conseil des Gouverneurs qui la soumettra audit Conseil. Si l’amendement proposé est approuvé par le Conseil, la
-Banque demandera, par lettre ou télégramme circulaire, à tous les Etatsmembres, s’ils acceptent ce projet d’amendement. Quand les trois cinquièmes des Etats-membres, disposant des 85 pour cent des voix6 attribuées
-auront accepté l’amendement proposé, la Banque en donnera acte par une
-communication officielle à tous les Etats-membres.
-(b) Nonobstant l’al. (a) ci-dessus, l’acceptation par tous les Etats-membres est
-requise dans le cas de tout amendement modifiant:
-(i) le droit de se retirer de la Banque, prévu par l’art. VI, section 1;
-(ii) le droit garanti par l’art. II, section 3 (c);
-(iii) la limitation de responsabilité prévue par l’art. II, section 6.
-(c) Les amendements entreront en vigueur, pour tous les Etats-membres, trois
-mois après la date de la communication officielle, à moins qu’un délai plus
-court ne soit spécifié dans la lettre ou le télégramme circulaires.
-Art. IX
+###### Art. VIII Amendements
 
-Interprétation
+- (a) Toute proposition tendant à apporter des modifications au présent Accord, qu’elle émane d’un État‑membre, d’un Gouverneur ou des Administrateurs, sera communiquée au Président du Conseil des Gouverneurs qui la soumettra audit Conseil. Si l’amendement proposé est approuvé par le Conseil, la Banque demandera, par lettre ou télégramme circulaire, à tous les États-membres, s’ils acceptent ce projet d’amendement. Quand les trois cinquièmes des États‑membres, disposant des 85 pour cent des voix[^5] attribuées auront accepté l’amendement proposé, la Banque en donnera acte par une communication officielle à tous les États‑membres.
+- (b)
+  Nonobstant l’al. (a) ci‑dessus, l’acceptation par tous les États‑membres est requise dans le cas de tout amendement modifiant:
+  - (i) le droit de se retirer de la Banque, prévu par l’art. VI, section 1;
+  - (ii) le droit garanti par l’art. II, section 3 (c);
+  - (iii) la limitation de responsabilité prévue par l’art. II, section 6.
+- (c) Les amendements entreront en vigueur, pour tous les États‑membres, trois mois après la date de la communication officielle, à moins qu’un délai plus court ne soit spécifié dans la lettre ou le télégramme circulaires.
 
-(a) Toute question d’interprétation des dispositions du présent Accord opposant
-un Etat-membre à la Banque ou des Etats-membres entre eux sera soumise à
-la décision des Administrateurs. Si la question affecte particulièrement un
-Etat-membre non habilité à nommer un Administrateur, cet Etat-membre
-aura la faculté de se faire représenter, conformément à l’art. V, section 4 (h).
-(b) Dans toute affaire où les Administrateurs ont rendu une décision aux termes
-de l’al. (a) ci-dessus, tout Etat-membre peut demander que la question soit
-portée devant le Conseil des Gouverneurs dont la décision sera sans appel.
-En attendant que le Conseil ait statué, la Banque peut, dans la mesure où elle
-l’estime nécessaire, agir sur la base de la décision des Administrateurs.
-(c) Toutes les fois qu’un désaccord surviendra entre la Banque et un ex-Etat
-membre, ou entre la Banque et un Etat-membre durant la suspension permanente des opérations de la Banque, ce désaccord sera soumis à l’arbitrage
-d’un tribunal de trois arbitres, comprenant un arbitre nommé par la Banque,
-un arbitre désigné par l’Etat-membre et un sur-arbitre qui, à moins que les
-6
+###### Art. IX Interprétation
 
-Les mots «quatre cinquièmes» ont été remplacés par les mots «85 pour cent» en vertu
-d’un amendement entré en vigueur le 16 fév. 1989.
+- (a) Toute question d’interprétation des dispositions du présent Accord opposant un État‑membre à la Banque ou des États‑membres entre eux sera soumise à la décision des Administrateurs. Si la question affecte particulièrement un État-membre non habilité à nommer un Administrateur, cet État‑membre aura la faculté de se faire représenter, conformément à l’art. V, section 4 (h).
+- (b) Dans toute affaire où les Administrateurs ont rendu une décision aux termes de l’al. (a) ci‑dessus, tout État‑membre peut demander que la question soit portée devant le Conseil des Gouverneurs dont la décision sera sans appel. En attendant que le Conseil ait statué, la Banque peut, dans la mesure où elle l’estime nécessaire, agir sur la base de la décision des Administrateurs.
+- (c) Toutes les fois qu’un désaccord surviendra entre la Banque et un ex‑État membre, ou entre la Banque et un État‑membre durant la suspension permanente des opérations de la Banque, ce désaccord sera soumis à l’arbitrage d’un tribunal de trois arbitres, comprenant un arbitre nommé par la Banque, un arbitre désigné par l’État‑membre et un sur‑arbitre qui, à moins que les parties n’en conviennent autrement, sera nommé par le Président de la Cour Permanente de Justice Internationale ou par telle autre autorité désignée par le règlement adopté par la Banque. Le sur‑arbitre aura pleins pouvoirs pour régler toutes les questions de procédure sur lesquelles les parties seraient en désaccord.
 
-23
+###### Art. X Approbation tacite
 
-0.979.2
+Toutes les fois que l’approbation d’un État‑membre sera nécessaire pour que la Banque puisse agir, cette approbation sera, sauf dans le cas visé à l’art. VIII, considérée comme donnée, à moins que cet État‑membre ne présente des objections dans un délai raisonnable que la Banque aura la faculté de fixer en notifiant la mesure envisagée.
 
-Institutions de Bretton Woods
+###### Art. XI Dispositions finales
 
-parties n’en conviennent autrement, sera nommé par le Président de la Cour
-Permanente de Justice Internationale ou par telle autre autorité désignée par
-le règlement adopté par la Banque. Le sur-arbitre aura pleins pouvoirs pour
-régler toutes les questions de procédure sur lesquelles les parties seraient en
-désaccord.
-Art. X
+## Section 1: Entrée en vigueur
 
-Approbation tacite
+Le présent Accord entrera en vigueur dès qu’il aura été signé au nom de Gouvernements dont les souscriptions minima représentent au moins 65% du total des souscriptions énumérées à l’annexe A et que les documents visés à la section 2 (a), du présent article auront été déposés en leur nom, mais en aucun cas le présent Accord n’entrera en vigueur avant le 1<sup>er</sup> mai 1945.
 
-Toutes les fois que l’approbation d’un Etat-membre sera nécessaire pour que la
-Banque puisse agir, cette approbation sera, sauf dans le cas visé à l’art. VIII, considérée comme donnée, à moins que cet Etat-membre ne présente des objections dans
-un délai raisonnable que la Banque aura la faculté de fixer en notifiant la mesure
-envisagée.
-Art. XI
+## Section 2: Signature
 
-Dispositions finales
+- (a) Chaque Gouvernement au nom duquel le présent Accord sera signé déposera, auprès du Gouvernement des États‑Unis, un instrument établissant qu’il a accepté le présent Accord en conformité de ses lois et a pris toutes les mesures nécessaires pour se mettre en état d’exécuter toutes ses obligations découlant du présent Accord.
+- (b) Chaque Gouvernement deviendra membre de la Banque à la date du dépôt en son nom de l’instrument visé ci‑dessus sous (a), sous réserve qu’aucun Gouvernement ne deviendra membre de la Banque avant que le présent Accord ne soit entré en vigueur aux termes de la section 1 du présent article.
+- (c) Le Gouvernement des États‑Unis d’Amérique informera les Gouvernements de tous les États dont les noms sont mentionnés à l’Annexe A et tous les Gouvernements dont l’affiliation sera agréée en conformité de l’art. II, section 1 (b) de toutes les signatures recueillies par le présent Accord et du dépôt de tous les instruments visés ci‑dessus sous (a).
+- (d) Au moment où le présent Accord sera signé en son nom, chaque Gouvernement fera parvenir au Gouvernement des États‑Unis d’Amérique un centième de 1% du prix de chaque part, en or ou en dollars des États‑Unis, en vue de couvrir les dépenses d’administration de la Banque. Ce versement constituera un acompte au titre du payement à effectuer conformément à l’art. II, section 8 (a). Le Gouvernement des États‑Unis d’Amérique versera lesdits fonds à un compte spécial de dépôt et les transférera au Conseil des Gouverneurs de la Banque, lorsque la réunion initiale prévue à la section 3 du présent article aura été convoquée. Si le présent Accord n’est pas entré en vigueur le 31 décembre 1945, le Gouvernement des États‑Unis fera retour desdits fonds aux Gouvernements qui les auront fait parvenir.
+- (e) Le présent Accord demeurera, jusqu’au 31 décembre 1945, ouvert à la signature, à Washington, des représentants des Gouvernements des États à l’annexe A.
+- (f) Après le 31 décembre 1945, le présent Accord sera ouvert à la signature des représentants des Gouvernements de tous les États dont l’affiliation aura été agréée en conformité de l’art. II, section 1 (b).
+- (g) En apposant leur signature au présent Accord, tous les Gouvernements l’acceptent, tant en leur nom propre qu’au regard de toutes les colonies, possessions extérieures, territoires sous leur protection, souveraineté ou autorité et de tous les territoires sur lesquels ils exercent un mandat.
+- (h) Dans le cas des Gouvernements dont les territoires métropolitains ont subi l’occupation ennemie, le dépôt de l’instrument visé ci‑dessus sous (a) peut être différé jusqu’au cent quatre‑vingtième jour suivant la date à laquelle ces territoires ont été libérés. Si, toutefois, l’un de ces Gouvernements n’effectue pas de dépôt avant l’expiration de ladite période, la signature apposée au nom dudit Gouvernement sera considérée comme annulée et la fraction de sa souscription versée comme il est dit ci‑dessus sous (d) lui sera restituée.
+- (i) Les par. (d) et (h) entreront en vigueur à l’égard de chaque Gouvernement signataire, à compter de la date de sa signature.
 
-Section 1: Entrée en vigueur
-Le présent Accord entrera en vigueur dès qu’il aura été signé au nom de Gouvernements dont les souscriptions minima représentent au moins 65% du total des souscriptions énumérées à l’annexe A et que les documents visés à la section 2 (a), du
-présent article auront été déposés en leur nom, mais en aucun cas le présent Accord
-n’entrera en vigueur avant le 1er mai 1945.
-Section 2: Signature
-(a) Chaque Gouvernement au nom duquel le présent Accord sera signé déposera, auprès du Gouvernement des Etats-Unis, un instrument établissant qu’il
-a accepté le présent Accord en conformité de ses lois et a pris toutes les mesures nécessaires pour se mettre en état d’exécuter toutes ses obligations découlant du présent Accord.
-(b) Chaque Gouvernement deviendra membre de la Banque à la date du dépôt
-en son nom de l’instrument visé ci-dessus sous (a), sous réserve qu’aucun
-Gouvernement ne deviendra membre de la Banque avant que le présent Accord ne soit entré en vigueur aux termes de la section 1 du présent article.
-(c) Le Gouvernement des Etats-Unis d’Amérique informera les Gouvernements
-de tous les Etats dont les noms sont mentionnés à l’Annexe A et tous les
-Gouvernements dont l’affiliation sera agréée en conformité de l’art. II, section 1 (b) de toutes les signatures recueillies par le présent Accord et du dépôt de tous les instruments visés ci-dessus sous (a).
-(d) Au moment où le présent Accord sera signé en son nom, chaque Gouvernement fera parvenir au Gouvernement des Etats-Unis d’Amérique un centième de 1% du prix de chaque part, en or ou en dollars des Etats-Unis, en vue
-de couvrir les dépenses d’administration de la Banque. Ce versement constituera un acompte au titre du payement à effectuer conformément à l’art. II,
-section 8 (a). Le Gouvernement des Etats-Unis d’Amérique versera lesdits
-fonds à un compte spécial de dépôt et les transférera au Conseil des Gouverneurs de la Banque, lorsque la réunion initiale prévue à la section 3 du pré24
+## Section 3: Inauguration de la Banque
 
-Banque internationale pour la Reconstruction et le Développement. Statuts
+- (a) Dès que le présent Accord entrera en vigueur, conformément à la section 1 du présent article, chaque État‑membre nommera un Gouverneur et l’État-membre auquel le plus grand nombre de parts aura été alloué dans l’Annexe A convoquera la première réunion du Conseil des Gouverneurs.
+- (b) À la première réunion du Conseil des Gouverneurs, des dispositions seront prises pour la désignation d’Administrateurs à titre provisoire. Les Gouvernements des cinq États auxquels le plus grand nombre de parts sont respectivement attribuées dans l’Annexe A nommeront des Administrateurs à titre provisoire. Si un ou plusieurs de ces Gouvernements ne sont pas devenus membres, les postes auxquels ils auront le droit de nommer des Administrateurs demeureront vacants jusqu’à ce qu’ils deviennent membres ou, au plus tard, jusqu’au 1<sup>er</sup> janvier 1946. Sept Administrateurs provisoires seront élus en conformité des dispositions de l’Annexe B et resteront en fonctions jusqu’à la date de la première élection régulière des Administrateurs, laquelle aura lieu aussitôt que possible après le 1<sup>er</sup> janvier 1946.
+- (c) Le Conseil des Gouverneurs peut déléguer aux Administrateurs à titre provisoire tous les pouvoirs, à l’exception de ceux qui ne peuvent être délégués aux Administrateurs.
+- (d) La Banque notifiera aux États‑membres la date à laquelle elle sera prête à commencer ses opérations.
 
-0.979.2
-
-sent article aura été convoquée. Si le présent Accord n’est pas entré en vigueur le 31 décembre 1945, le Gouvernement des Etats-Unis fera retour desdits fonds aux Gouvernements qui les auront fait parvenir.
-(e) Le présent Accord demeurera, jusqu’au 31 décembre 1945, ouvert à la signature, à Washington, des représentants des Gouvernements des Etats à
-l’annexe A.
-(f) Après le 31 décembre 1945, le présent Accord sera ouvert à la signature des
-représentants des Gouvernements de tous les Etats dont l’affiliation aura été
-agréée en conformité de l’art. II, section 1 (b).
-(g) En apposant leur signature au présent Accord, tous les Gouvernements
-l’acceptent, tant en leur nom propre qu’au regard de toutes les colonies, possessions extérieures, territoires sous leur protection, souveraineté ou autorité
-et de tous les territoires sur lesquels ils exercent un mandat.
-(h) Dans le cas des Gouvernements dont les territoires métropolitains ont subi
-l’occupation ennemie, le dépôt de l’instrument visé ci-dessus sous (a) peut
-être différé jusqu’au cent quatre-vingtième jour suivant la date à laquelle ces
-territoires ont été libérés. Si, toutefois, l’un de ces Gouvernements n’effectue
-pas de dépôt avant l’expiration de ladite période, la signature apposée au
-nom dudit Gouvernement sera considérée comme annulée et la fraction de sa
-souscription versée comme il est dit ci-dessus sous (d) lui sera restituée.
-(i)
-
-Les par. (d) et (h) entreront en vigueur à l’égard de chaque Gouvernement
-signataire, à compter de la date de sa signature.
-
-Section 3: Inauguration de la Banque
-(a) Dès que le présent Accord entrera en vigueur, conformément à la section 1
-du présent article, chaque Etat-membre nommera un Gouverneur et l’Etatmembre auquel le plus grand nombre de parts aura été alloué dans l’Annexe
-A convoquera la première réunion du Conseil des Gouverneurs.
-(b) A la première réunion du Conseil des Gouverneurs, des dispositions seront
-prises pour la désignation d’Administrateurs à titre provisoire. Les Gouvernements des cinq Etats auxquels le plus grand nombre de parts sont respectivement attribuées dans l’Annexe A nommeront des Administrateurs à titre
-provisoire. Si un ou plusieurs de ces Gouvernements ne sont pas devenus
-membres, les postes auxquels ils auront le droit de nommer des Administrateurs demeureront vacants jusqu’à ce qu’ils deviennent membres ou, au plus
-tard, jusqu’au 1er janvier 1946. Sept Administrateurs provisoires seront élus
-en conformité des dispositions de l’Annexe B et resteront en fonctions jusqu’à la date de la première élection régulière des Administrateurs, laquelle
-aura lieu aussitôt que possible après le 1er janvier 1946.
-(c) Le Conseil des Gouverneurs peut déléguer aux Administrateurs à titre provisoire tous les pouvoirs, à l’exception de ceux qui ne peuvent être délégués
-aux Administrateurs.
-(d) La Banque notifiera aux Etats-membres la date à laquelle elle sera prête à
-commencer ses opérations.
-25
-
-0.979.2
-
-Institutions de Bretton Woods
-
-Fait à Washington, en un exemplaire unique qui demeurera déposé aux archives du
-Gouvernement des Etats-Unis d’Amérique; ledit Gouvernement en transmettra des
-copies certifiées à tous les Gouvernements dont l’affiliation sera agréée en conformité de l’art. II, section 1(b).
+Fait à Washington, en un exemplaire unique qui demeurera déposé aux archives du Gouvernement des États‑Unis d’Amérique; ledit Gouvernement en transmettra des copies certifiées à tous les Gouvernements dont l’affiliation sera agréée en conformité de l’art. II, section 1(b).
 
 (Suivent les signatures)
 
-26
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-0.979.2
 Annexe A
 
-Souscriptions
+# Souscriptions
+
 (en millions de dollars)
-Australie
-Belgique
-Bolivie
-Brésil
-Canada
-Chili
-Chine
-Colombie
-Costa Rica
-Cuba
-Danemark*
-République dominicaine
-Equateur
-Egypte
-Etats-Unis
-Ethiopie
-France
-Grande-Bretagne
-Grèce
-Guatémala
-Haïti
-Honduras
-Inde
-*
 
-200,0
-225,0
-7,0
-105,0
-325,0
-35,0
-600,0
-35,0
-2,0
-35,0
-35,0
-2,0
-3,2
-40,0
-3175,0
-3,0
-450,0
-1300,0
-25,0
-2,0
-2,0
-1,0
-400,0
-
-Irak
-Iran
-Islande
-Libéria
-Luxembourg
-Mexique
-Nicaragua
-Nouvelle-Zélande
-Norvège
-Panama
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Salvador
-Tchécoslovaquie
-Union d’Afrique du Sud
-U.R.S.S.
-Uruguay
-Venezuela
-Yougoslavie
-Total
-
-6,0
-24,0
-1,0
-0,5
-10,0
-65,0
-0,8
-50,0
-50,0
-0,2
-0,8
-275,0
-17,5
-15,0
-125,0
-1,0
-125,0
-100,0
-1200,0
-10,5
-10,5
-40,0
-9100,0
-
-La quote-part du Danemark sera fixée par la Banque après que le Danemark aura accepté
-de s’affilier, conformément aux articles du présent Accord. N.d.t.: La quote-part du
-Danemark a été fixée en mars 1946 par le Conseil des Gouverneurs à 68 millions
-de dollars.
-
-27
-
-0.979.2
-
-Institutions de Bretton Woods
+| Australie | 200,0 |
+|---|---|
+| Belgique | 225,0 |
+| Bolivie | 7,0 |
+| Brésil | 105,0 |
+| Canada | 325,0 |
+| Chili | 35,0 |
+| Chine | 600,0 |
+| Colombie | 35,0 |
+| Costa Rica | 2,0 |
+| Cuba | 35,0 |
+| Danemark* | 35,0 |
+| République dominicaine | 2,0 |
+| Équateur | 3,2 |
+| Égypte | 40,0 |
+| États-Unis | 3175,0 |
+| Éthiopie | 3,0 |
+| France | 450,0 |
+| Grande-Bretagne | 1300,0 |
+| Grèce | 25,0 |
+| Guatémala | 2,0 |
+| Haïti | 2,0 |
+| Honduras | 1,0 |
+| Inde | 400,0 |
+| Irak | 6,0 |
+| Iran | 24,0 |
+| Islande | 1,0 |
+| Libéria | 0,5 |
+| Luxembourg | 10,0 |
+| Mexique | 65,0 |
+| Nicaragua | 0,8 |
+| Nouvelle-Zélande | 50,0 |
+| Norvège | 50,0 |
+| Panama | 0,2 |
+| Paraguay | 0,8 |
+| Pays-Bas | 275,0 |
+| Pérou | 17,5 |
+| Philippines | 15,0 |
+| Pologne | 125,0 |
+| Salvador | 1,0 |
+| Tchécoslovaquie | 125,0 |
+| Union d’Afrique du Sud | 100,0 |
+| U.R.S.S. | 1200,0 |
+| Uruguay | 10,5 |
+| Venezuela | 10,5 |
+| Yougoslavie | 40,0 |
+| Total | 9100,0 |
+| * La quote-part du Danemark sera fixée par la Banque après que le Danemark aura accepté de s’affilier, conformément aux articles du présent Accord. N.d.t.: La quote-part du Danemark a été fixée en mars 1946 par le Conseil des Gouverneurs à 68 millions de dollars. |  |
 
 Annexe B
 
-Election des administrateurs
-1. L’élection des Administrateurs électifs sera opérée par un vote des Gouverneurs
-qui seront électeurs aux termes de l’art. V, section 4 (b).
-2. En votant pour les Administrateurs électifs, chacun des Gouverneurs électeurs
-donnera à une seule personne toutes les voix attribuées, au titre de l’art. V, section 3,
-à l’Etat-membre qui l’aura nommé. Les sept personnes recueillant le plus grand
-nombre de voix seront proclamées Administrateurs, sous la réserve que nul ne sera
-réputé élu s’il a obtenu moins de 14% des voix susceptibles d’être exprimées (voix
-inscrites).
-3. S’il n’y a pas sept élus au premier tour de scrutin, il sera procédé à un second
-tour, la personne qui aura obtenu le plus petit nombre de voix sera inéligible et seuls
-voteront: a) les Gouverneurs qui ont voté au premier tour pour une personne non
-élue et b) les Gouverneurs dont les voix données à une personne élue sont réputées,
-aux termes du par. 4 ci-dessus, avoir porté le nombre des voix recueillies par cette
-personne au-dessus de 15 % du nombre des voix inscrites.
-4. Pour déterminer si les voix données par un Gouverneur doivent être réputées
-avoir porté le total obtenu par une personne donnée à plus de 15 % des voix inscrites, les 15% seront réputés comprendre, premièrement, les voix du Gouverneur qui a
-apporté le plus grand nombre de voix à ladite personne, ensuite les voix du Gouverneur qui en a apporté le nombre immédiatement inférieur, et ainsi de suite jusqu’à ce
-que les 15% aient été atteints.
-5. Tout Gouverneur dont les voix doivent être partiellement complétées pour porter
-le total obtenu par une personne à plus de 14 % sera réputé donner toutes ses voix à
-ladite personne, même si le total des voix obtenues par elle se trouve par là dépasser
-15%.
-6. Si, après le second tour, il n’y a pas encore sept élus, il sera procédé, suivant les
-mêmes principes, a des scrutins supplémentaires jusqu’à ce qu’il y ait sept élus, sous
-réserve qu’après l’élection de six personnes, la septième pourra être élue à la majorité simple des voix restantes et sera réputée élue par la totalité desdites voix.
-
-28
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-0.979.2
-
-Champ d’application le 20 juin 20147
-Etats parties
-
-Acceptation8
-Déclaration de
-succession (S)
-
-Afghanistan
-Afrique du Sud
-Albanie
-Algérie
-Allemagne
-Angola
-Antigua-et-Barbuda
-Arabie Saoudite
-Argentine
-Arménie
-Australie
-Autriche
-Azerbaïdjan
-Bahamas
-Bahreïn
-Bangladesh
-Barbade
-Bélarus
-Belgique
-Belize
-Bénin
-Bhoutan
-Bolivie
-Bosnie et Herzégovine
-Botswana
-Brésil
-Brunéi
-Bulgarie
-Burkina Faso
-Burundi
-Cambodge
-Cameroun
-Canada
-Cap-Vert
-Chili
-Chinea
-Hong Kong
-Chypre
-
-14 juillet
-26 décembre
-15 octobre
-26 septembre
-14 août
-19 septembre
-22 septembre
-26 août
-20 septembre
-16 septembre
-5 août
-27 août
-18 septembre
-21 août
-15 septembre
-17 août
-12 septembre
-10 juillet
-27 décembre
-19 mars
-10 juillet
-28 septembre
-27 décembre
-25 février
-24 juillet
-14 janvier
-10 octobre
-25 septembre
-2 mai
-28 septembre
-22 juillet
-10 juillet
-27 décembre
-20 novembre
-31 décembre
-15 mai
-18 juin
-21 décembre
-
-7
-
-8
-
-Entrée en vigueur
-
-1955
-1945
-1991
-1963
-1952
-1989
-1983
-1957
-1956
-1992
-1947
-1948
-1992
-1973
-1972
-1972
-1974
-1992
-1945
-1982
-1963
-1981
-1945
-1993 S
-1968
-1946
-1995
-1990
-1963
-1963
-1970
-1963
-1945
-1978
-1945
-1980
-1997
-1961
-
-14 juillet
-27 décembre
-15 octobre
-26 septembre
-14 août
-19 septembre
-22 septembre
-26 août
-20 septembre
-16 septembre
-5 août
-27 août
-18 septembre
-21 août
-15 septembre
-17 août
-12 septembre
-10 juillet
-27 décembre
-19 mars
-10 juillet
-28 septembre
-27 décembre
-25 février
-24 juillet
-14 janvier
-10 octobre
-25 septembre
-2 mai
-28 septembre
-22 juillet
-10 juillet
-27 décembre
-20 novembre
-31 décembre
-15 mai
-1er juillet
-21 décembre
-
-1955
-1945
-1991
-1963
-1952
-1989
-1983
-1957
-1956
-1992
-1947
-1948
-1992
-1973
-1972
-1972
-1974
-1992
-1945
-1982
-1963
-1981
-1945
-1993
-1968
-1946
-1995
-1990
-1963
-1963
-1970
-1963
-1945
-1978
-1945
-1980
-1997
-1961
-
-RO 1992 2646, 2005 2111, 2011 2237, 2014 2391.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-La date de l’acceptation est aussi la date de la signature.
-
-29
-
-0.979.2
-
-Institutions de Bretton Woods
-
-Etats parties
-
-Acceptation8
-Déclaration de
-succession (S)
-
-Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
-Côte d'Ivoire
-Croatie
-Danemark
-Djibouti
-Dominique
-Egypte
-El Salvador
-Emirats arabes unis
-Equateur
-Erythrée
-Espagne
-Estonie
-Etats-Unis
-Ethiopie
-Fidji
-Finlande
-France
-Gabon
-Gambie
-Géorgie
-Ghana
-Grèce
-Grenade
-Guatemala
-Guinée
-Guinée équatoriale
-Guinée-Bissau
-Guyana
-Haïti
-Honduras
-Hongrie
-Iles Marshall
-Inde
-Indonésie**
-Iran
-Iraq
-Irlande
-Islande
-
-24 décembre
-28 octobre
-10 juillet
-28 septembre
-26 août
-8 janvier
-11 mars
-25 février
-30 mars
-1er octobre
-29 septembre
-26 décembre
-14 mars
-22 septembre
-28 décembre
-6 juillet
-15 septembre
-23 juin
-20 décembre
-12 décembre
-28 mai
-14 janvier
-27 décembre
-10 septembre
-18 octobre
-7 août
-20 septembre
-26 décembre
-27 août
-28 décembre
-28 septembre
-1er juillet
-24 mars
-26 septembre
-8 septembre
-26 décembre
-7 juillet
-21 mai
-27 décembre
-13 avril
-29 décembre
-26 décembre
-8 août
-27 décembre
-
-30
-
-Entrée en vigueur
-
-1946
-1976
-1963
-1963
-1955
-1946
-1963
-1993 S
-1946
-1980
-1980
-1945
-1946
-1972
-1945
-1994
-1958
-1992
-1945
-1945
-1971
-1948
-1945
-1963
-1967
-1992
-1957
-1945
-1975
-1945
-1963
-1970
-1977
-1966
-1953
-1945
-1982
-1992
-1945
-1967
-1945
-1945
-1957
-1945
-
-24 décembre
-28 octobre
-10 juillet
-28 septembre
-26 août
-8 janvier
-11 mars
-25 février
-30 mars
-1er octobre
-29 septembre
-27 décembre
-14 mars
-22 septembre
-28 décembre
-6 juillet
-15 septembre
-23 juin
-27 décembre
-27 décembre
-28 mai
-14 janvier
-27 décembre
-10 septembre
-18 octobre
-7 août
-20 septembre
-27 décembre
-27 août
-28 décembre
-28 septembre
-1er juillet
-24 mars
-26 septembre
-8 septembre
-27 décembre
-7 juillet
-21 mai
-27 décembre
-13 avril
-29 décembre
-27 décembre
-8 août
-27 décembre
-
-1946
-1976
-1963
-1963
-1955
-1946
-1963
-1993
-1946
-1980
-1980
-1945
-1946
-1972
-1945
-1994
-1958
-1992
-1945
-1945
-1971
-1948
-1945
-1963
-1967
-1992
-1957
-1945
-1975
-1945
-1963
-1970
-1977
-1966
-1953
-1945
-1982
-1992
-1945
-1967
-1945
-1945
-1957
-1945
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-Etats parties
-
-Acceptation8
-Déclaration de
-succession (S)
-
-Israël
-Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
-Kenya
-Kirghizistan
-Kiribati
-Kosovo
-Koweït
-Laos
-Lesotho
-Lettonie
-Liban
-Libéria
-Libye
-Lituanie
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Malawi
-Maldives
-Mali
-Malte
-Maroc
-Maurice
-Mauritanie
-Mexique
-Micronésie
-Moldova
-Mongolie
-Monténégro
-Mozambique
-Myanmar
-Namibie
-Népal
-Nicaragua
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande
-Oman
-
-12 juillet
-27 mars
-21 février
-13 août
-29 août
-23 juillet
-3 février
-18 septembre
-29 septembre
-22 juin
-13 septembre
-5 juillet
-25 juillet
-11 août
-11 avril
-28 mars
-17 septembre
-6 juillet
-26 décembre
-25 février
-25 septembre
-7 mars
-19 juillet
-13 janvier
-27 septembre
-26 septembre
-25 avril
-23 septembre
-10 septembre
-31 décembre
-24 juin
-12 août
-14 février
-18 janvier
-24 septembre
-3 janvier
-25 septembre
-6 septembre
-14 mars
-24 avril
-30 mars
-27 décembre
-31 août
-23 décembre
-
-0.979.2
-
-Entrée en vigueur
-
-1954
-1947
-1963
-1952
-1952
-1992
-1964
-1992
-1986
-2009
-1962
-1961
-1968
-1992
-1947
-1962
-1958
-1992
-1945
-1993 S
-1963
-1958
-1965
-1978
-1963
-1983
-1958
-1968
-1963
-1945
-1993
-1992
-1991
-2007
-1984
-1952
-1990
-1961
-1946
-1963
-1961
-1945
-1961
-1971
-
-12 juillet
-27 mars
-21 février
-13 août
-29 août
-23 juillet
-3 février
-18 septembre
-29 septembre
-22 juin
-13 septembre
-5 juillet
-25 juillet
-11 août
-14 avril
-28 mars
-17 septembre
-6 juillet
-27 décembre
-25 février
-25 septembre
-7 mars
-19 juillet
-13 janvier
-27 septembre
-26 septembre
-25 avril
-23 septembre
-10 septembre
-31 décembre
-24 juin
-12 août
-14 février
-18 janvier
-24 septembre
-3 janvier
-25 septembre
-6 septembre
-14 mars
-24 avril
-30 mars
-27 décembre
-31 août
-23 décembre
-
-1954
-1947
-1963
-1952
-1952
-1992
-1964
-1992
-1986
-2009
-1962
-1961
-1968
-1992
-1947
-1962
-1958
-1992
-1945
-1993
-1963
-1958
-1965
-1978
-1963
-1983
-1958
-1968
-1963
-1945
-1993
-1992
-1991
-2007
-1984
-1952
-1990
-1961
-1946
-1963
-1961
-1945
-1961
-1971
-31
-
-0.979.2
-
-Institutions de Bretton Woods
-
-Etats parties
-
-Acceptation8
-Déclaration de
-succession (S)
-
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaineb
-République tchèque
-Roumanie
-Royaume-Uni
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Soudan du Sud
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie
-Tadjikistan
-
-27 septembre
-21 septembre
-11 juillet
-16 décembre
-14 mars
-9 octobre
-28 décembre
-26 décembre
-31 décembre
-21 décembre
-27 juin
-29 mars
-25 septembre
-10 juillet
-18 septembre
-1er janvier
-15 décembre
-27 décembre
-16 juin
-30 septembre
-27 juin
-15 août
-21 septembre
-31 août
-22 septembre
-28 juin
-30 septembre
-31 août
-25 février
-29 septembre
-10 septembre
-3 août
-1er janvier
-25 février
-31 août
-5 septembre
-18 avril
-29 août
-31 août
-29 mai
-27 juin
-22 septembre
-10 avril
-4 juin
-
-32
-
-Entrée en vigueur
-
-1963
-1992
-1950
-1997
-1946
-1975
-1945
-1945
-1945
-1945
-1986
-1961
-1972
-1963
-1961
-1993 S
-1972
-1945
-1992
-1963
-1980
-1984
-2000
-1982
-1978
-1974
-1977
-1962
-1993
-1980
-1962
-1966
-1993 S
-1993 S
-1962
-1957
-2012
-1950
-1951
-1992
-1978
-1969
-1947
-1993
-
-27 septembre
-21 septembre
-11 juillet
-16 décembre
-14 mars
-9 octobre
-28 décembre
-27 décembre
-31 décembre
-27 décembre
-27 juin
-29 mars
-25 septembre
-10 juillet
-18 septembre
-1er janvier
-15 décembre
-27 décembre
-16 juin
-30 septembre
-27 juin
-15 août
-21 septembre
-31 août
-22 septembre
-28 juin
-30 septembre
-31 août
-25 février
-29 septembre
-10 septembre
-3 août
-1er janvier
-25 février
-31 août
-5 septembre
-18 avril
-29 août
-31 août
-29 mai
-27 juin
-22 septembre
-10 avril
-4 juin
-
-1963
-1992
-1950
-1997
-1946
-1975
-1945
-1945
-1945
-1945
-1986
-1961
-1972
-1963
-1961
-1993
-1972
-1945
-1992
-1963
-1980
-1984
-2000
-1982
-1978
-1974
-1977
-1962
-1993
-1980
-1962
-1966
-1993
-1993
-1962
-1957
-2012
-1950
-1951
-1992
-1978
-1969
-1947
-1993
-
-Banque internationale pour la Reconstruction et le Développement. Statuts
-
-Etats parties
-
-Acceptation8
-Déclaration de
-succession (S)
-
-Tanzanie
-Tchad
-Thaïlande
-Timor-Leste
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-
-10 septembre
-10 juillet
-3 mai
-23 juillet
-1er août
-13 septembre
-16 septembre
-14 avril
-22 septembre
-11 mars
-24 juin
-3 septembre
-11 mars
-28 septembre
-30 décembre
-2 juillet
-3 octobre
-23 septembre
-29 septembre
-
-Tuvalu
-
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
-a
-b
-
-0.979.2
-
-Entrée en vigueur
-
-1962
-1963
-1949
-2002
-1962
-1985
-1963
-1958
-1992
-1947
-2010
-1992
-1946
-1981
-1946
-1976
-1969
-1965
-1980
-
-10 septembre
-10 juillet
-3 mai
-23 juillet
-1er août
-13 septembre
-16 septembre
-14 avril
-22 septembre
-11 mars
-24 juin
-3 septembre
-11 mars
-28 septembre
-30 décembre
-2 juillet
-3 octobre
-23 septembre
-29 septembre
-
-1962
-1963
-1949
-2002
-1962
-1985
-1963
-1958
-1992
-1947
-2010
-1992
-1946
-1981
-1946
-1976
-1969
-1965
-1980
-
-Date de la décision du Conseil des administrateurs de la BIRD.
-Réadmission
-
-33
-
-0.979.2
-
-34
-
-Institutions de Bretton Woods
+# Élection des administrateurs
+
+1. L’élection des Administrateurs électifs sera opérée par un vote des Gouverneurs qui seront électeurs aux termes de l’art. V, section 4 (b).
+
+2. En votant pour les Administrateurs électifs, chacun des Gouverneurs électeurs donnera à une seule personne toutes les voix attribuées, au titre de l’art. V, section 3, à l’État‑membre qui l’aura nommé. Les sept personnes recueillant le plus grand nombre de voix seront proclamées Administrateurs, sous la réserve que nul ne sera réputé élu s’il a obtenu moins de 14% des voix susceptibles d’être exprimées (voix inscrites).
+
+3. S’il n’y a pas sept élus au premier tour de scrutin, il sera procédé à un second tour, la personne qui aura obtenu le plus petit nombre de voix sera inéligible et seuls voteront: a) les Gouverneurs qui ont voté au premier tour pour une personne non élue et b) les Gouverneurs dont les voix données à une personne élue sont réputées, aux termes du par. 4 ci‑dessus, avoir porté le nombre des voix recueillies par cette personne au‑dessus de 15 % du nombre des voix inscrites.
+
+4. Pour déterminer si les voix données par un Gouverneur doivent être réputées avoir porté le total obtenu par une personne donnée à plus de 15 % des voix inscrites, les 15% seront réputés comprendre, premièrement, les voix du Gouverneur qui a apporté le plus grand nombre de voix à ladite personne, ensuite les voix du Gouverneur qui en a apporté le nombre immédiatement inférieur, et ainsi de suite jusqu’à ce que les 15% aient été atteints.
+
+5. Tout Gouverneur dont les voix doivent être partiellement complétées pour porter le total obtenu par une personne à plus de 14 % sera réputé donner toutes ses voix à ladite personne, même si le total des voix obtenues par elle se trouve par là dépasser 15%.
+
+6. Si, après le second tour, il n’y a pas encore sept élus, il sera procédé, suivant les mêmes principes, a des scrutins supplémentaires jusqu’à ce qu’il y ait sept élus, sous réserve qu’après l’élection de six personnes, la septième pourra être élue à la majorité simple des voix restantes et sera réputée élue par la totalité desdites voix.
+
+Champ d’application le 9 octobre 2019
+
+| États parties | Acceptation<sup>[^6]</sup> Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Afghanistan | 14 juillet | 1955 | 14 juillet | 1955 |
+| Afrique du Sud | 26 décembre | 1945 | 27 décembre | 1945 |
+| Albanie | 15 octobre | 1991 | 15 octobre | 1991 |
+| Algérie | 26 septembre | 1963 | 26 septembre | 1963 |
+| Allemagne | 14 août | 1952 | 14 août | 1952 |
+| Angola | 19 septembre | 1989 | 19 septembre | 1989 |
+| Antigua-et-Barbuda | 22 septembre | 1983 | 22 septembre | 1983 |
+| Arabie Saoudite | 26 août | 1957 | 26 août | 1957 |
+| Argentine | 20 septembre | 1956 | 20 septembre | 1956 |
+| Arménie | 16 septembre | 1992 | 16 septembre | 1992 |
+| Australie | 5 août | 1947 | 5 août | 1947 |
+| Autriche | 27 août | 1948 | 27 août | 1948 |
+| Azerbaïdjan | 18 septembre | 1992 | 18 septembre | 1992 |
+| Bahamas | 21 août | 1973 | 21 août | 1973 |
+| Bahreïn | 15 septembre | 1972 | 15 septembre | 1972 |
+| Bangladesh | 17 août | 1972 | 17 août | 1972 |
+| Barbade | 12 septembre | 1974 | 12 septembre | 1974 |
+| Bélarus | 10 juillet | 1992 | 10 juillet | 1992 |
+| Belgique | 27 décembre | 1945 | 27 décembre | 1945 |
+| Belize | 19 mars | 1982 | 19 mars | 1982 |
+| Bénin | 10 juillet | 1963 | 10 juillet | 1963 |
+| Bhoutan | 28 septembre | 1981 | 28 septembre | 1981 |
+| Bolivie | 27 décembre | 1945 | 27 décembre | 1945 |
+| Bosnie et Herzégovine | 25 février | 1993 S | 25 février | 1993 |
+| Botswana | 24 juillet | 1968 | 24 juillet | 1968 |
+| Brésil | 14 janvier | 1946 | 14 janvier | 1946 |
+| Brunéi | 10 octobre | 1995 | 10 octobre | 1995 |
+| Bulgarie | 25 septembre | 1990 | 25 septembre | 1990 |
+| Burkina Faso | 2 mai | 1963 | 2 mai | 1963 |
+| Burundi | 28 septembre | 1963 | 28 septembre | 1963 |
+| Cambodge | 22 juillet | 1970 | 22 juillet | 1970 |
+| Cameroun | 10 juillet | 1963 | 10 juillet | 1963 |
+| Canada | 27 décembre | 1945 | 27 décembre | 1945 |
+| Cap-Vert | 20 novembre | 1978 | 20 novembre | 1978 |
+| Chili | 31 décembre | 1945 | 31 décembre | 1945 |
+| Chine <sup>a</sup> | 15 mai | 1980 | 15 mai | 1980 |
+| [tab]Hong Kong | 18 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Chypre | 21 décembre | 1961 | 21 décembre | 1961 |
+| Colombie | 24 décembre | 1946 | 24 décembre | 1946 |
+| Comores | 28 octobre | 1976 | 28 octobre | 1976 |
+| Congo (Brazzaville) | 10 juillet | 1963 | 10 juillet | 1963 |
+| Congo (Kinshasa) | 28 septembre | 1963 | 28 septembre | 1963 |
+| Corée (Sud) | 26 août | 1955 | 26 août | 1955 |
+| Costa Rica | 8 janvier | 1946 | 8 janvier | 1946 |
+| Côte d'Ivoire | 11 mars | 1963 | 11 mars | 1963 |
+| Croatie | 25 février | 1993 S | 25 février | 1993 |
+| Danemark | 30 mars | 1946 | 30 mars | 1946 |
+| Djibouti | 1<sup>er</sup> octobre | 1980 | 1<sup>er</sup> octobre | 1980 |
+| Dominique | 29 septembre | 1980 | 29 septembre | 1980 |
+| Égypte | 26 décembre | 1945 | 27 décembre | 1945 |
+| El Salvador | 14 mars | 1946 | 14 mars | 1946 |
+| Émirats arabes unis | 22 septembre | 1972 | 22 septembre | 1972 |
+| Équateur | 28 décembre | 1945 | 28 décembre | 1945 |
+| Érythrée | 6 juillet | 1994 | 6 juillet | 1994 |
+| Espagne | 15 septembre | 1958 | 15 septembre | 1958 |
+| Estonie | 23 juin | 1992 | 23 juin | 1992 |
+| Eswatini | 22 septembre | 1969 | 22 septembre | 1969 |
+| États-Unis | 20 décembre | 1945 | 27 décembre | 1945 |
+| Éthiopie | 12 décembre | 1945 | 27 décembre | 1945 |
+| Fidji | 28 mai | 1971 | 28 mai | 1971 |
+| Finlande | 14 janvier | 1948 | 14 janvier | 1948 |
+| France | 27 décembre | 1945 | 27 décembre | 1945 |
+| Gabon | 10 septembre | 1963 | 10 septembre | 1963 |
+| Gambie | 18 octobre | 1967 | 18 octobre | 1967 |
+| Géorgie | 7 août | 1992 | 7 août | 1992 |
+| Ghana | 20 septembre | 1957 | 20 septembre | 1957 |
+| Grèce | 26 décembre | 1945 | 27 décembre | 1945 |
+| Grenade | 27 août | 1975 | 27 août | 1975 |
+| Guatemala | 28 décembre | 1945 | 28 décembre | 1945 |
+| Guinée | 28 septembre | 1963 | 28 septembre | 1963 |
+| Guinée équatoriale | 1<sup>er</sup> juillet | 1970 | 1<sup>er</sup> juillet | 1970 |
+| Guinée-Bissau | 24 mars | 1977 | 24 mars | 1977 |
+| Guyana | 26 septembre | 1966 | 26 septembre | 1966 |
+| Haïti | 8 septembre | 1953 | 8 septembre | 1953 |
+| Honduras | 26 décembre | 1945 | 27 décembre | 1945 |
+| Hongrie | 7 juillet | 1982 | 7 juillet | 1982 |
+| Îles Marshall | 21 mai | 1992 | 21 mai | 1992 |
+| Inde | 27 décembre | 1945 | 27 décembre | 1945 |
+| Indonésie<sup>b</sup> | 13 avril | 1967 | 13 avril | 1967 |
+| Iran | 29 décembre | 1945 | 29 décembre | 1945 |
+| Iraq | 26 décembre | 1945 | 27 décembre | 1945 |
+| Irlande | 8 août | 1957 | 8 août | 1957 |
+| Islande | 27 décembre | 1945 | 27 décembre | 1945 |
+| Israël | 12 juillet | 1954 | 12 juillet | 1954 |
+| Italie | 27 mars | 1947 | 27 mars | 1947 |
+| Jamaïque | 21 février | 1963 | 21 février | 1963 |
+| Japon | 13 août | 1952 | 13 août | 1952 |
+| Jordanie | 29 août | 1952 | 29 août | 1952 |
+| Kazakhstan | 23 juillet | 1992 | 23 juillet | 1992 |
+| Kenya | 3 février | 1964 | 3 février | 1964 |
+| Kirghizistan | 18 septembre | 1992 | 18 septembre | 1992 |
+| Kiribati | 29 septembre | 1986 | 29 septembre | 1986 |
+| Kosovo | 22 juin | 2009 | 22 juin | 2009 |
+| Koweït | 13 septembre | 1962 | 13 septembre | 1962 |
+| Laos | 5 juillet | 1961 | 5 juillet | 1961 |
+| Lesotho | 25 juillet | 1968 | 25 juillet | 1968 |
+| Lettonie | 11 août | 1992 | 11 août | 1992 |
+| Liban | 11 avril | 1947 | 14 avril | 1947 |
+| Libéria | 28 mars | 1962 | 28 mars | 1962 |
+| Libye | 17 septembre | 1958 | 17 septembre | 1958 |
+| Lituanie | 6 juillet | 1992 | 6 juillet | 1992 |
+| Luxembourg | 26 décembre | 1945 | 27 décembre | 1945 |
+| Macédoine du Nord | 25 février | 1993 S | 25 février | 1993 |
+| Madagascar | 25 septembre | 1963 | 25 septembre | 1963 |
+| Malaisie | 7 mars | 1958 | 7 mars | 1958 |
+| Malawi | 19 juillet | 1965 | 19 juillet | 1965 |
+| Maldives | 13 janvier | 1978 | 13 janvier | 1978 |
+| Mali | 27 septembre | 1963 | 27 septembre | 1963 |
+| Malte | 26 septembre | 1983 | 26 septembre | 1983 |
+| Maroc | 25 avril | 1958 | 25 avril | 1958 |
+| Maurice | 23 septembre | 1968 | 23 septembre | 1968 |
+| Mauritanie | 10 septembre | 1963 | 10 septembre | 1963 |
+| Mexique | 31 décembre | 1945 | 31 décembre | 1945 |
+| Micronésie | 24 juin | 1993 | 24 juin | 1993 |
+| Moldova | 12 août | 1992 | 12 août | 1992 |
+| Mongolie | 14 février | 1991 | 14 février | 1991 |
+| Monténégro | 18 janvier | 2007 | 18 janvier | 2007 |
+| Mozambique | 24 septembre | 1984 | 24 septembre | 1984 |
+| Myanmar | 3 janvier | 1952 | 3 janvier | 1952 |
+| Namibie | 25 septembre | 1990 | 25 septembre | 1990 |
+| Nauru | 12 avril | 2016 A | 12 avril | 2016 |
+| Népal | 6 septembre | 1961 | 6 septembre | 1961 |
+| Nicaragua | 14 mars | 1946 | 14 mars | 1946 |
+| Niger | 24 avril | 1963 | 24 avril | 1963 |
+| Nigéria | 30 mars | 1961 | 30 mars | 1961 |
+| Norvège | 27 décembre | 1945 | 27 décembre | 1945 |
+| Nouvelle-Zélande | 31 août | 1961 | 31 août | 1961 |
+| Oman | 23 décembre | 1971 | 23 décembre | 1971 |
+| Ouganda | 27 septembre | 1963 | 27 septembre | 1963 |
+| Ouzbékistan | 21 septembre | 1992 | 21 septembre | 1992 |
+| Pakistan | 11 juillet | 1950 | 11 juillet | 1950 |
+| Palaos | 16 décembre | 1997 | 16 décembre | 1997 |
+| Panama | 14 mars | 1946 | 14 mars | 1946 |
+| Papouasie-Nouvelle-Guinée | 9 octobre | 1975 | 9 octobre | 1975 |
+| Paraguay | 28 décembre | 1945 | 28 décembre | 1945 |
+| Pays-Bas | 26 décembre | 1945 | 27 décembre | 1945 |
+| Pérou | 31 décembre | 1945 | 31 décembre | 1945 |
+| Philippines | 21 décembre | 1945 | 27 décembre | 1945 |
+| Pologne | 27 juin | 1986 | 27 juin | 1986 |
+| Portugal | 29 mars | 1961 | 29 mars | 1961 |
+| Qatar | 25 septembre | 1972 | 25 septembre | 1972 |
+| République centrafricaine | 10 juillet | 1963 | 10 juillet | 1963 |
+| République dominicaine <sup>b</sup> | 18 septembre | 1961 | 18 septembre | 1961 |
+| République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Roumanie | 15 décembre | 1972 | 15 décembre | 1972 |
+| Royaume-Uni | 27 décembre | 1945 | 27 décembre | 1945 |
+| Russie | 16 juin | 1992 | 16 juin | 1992 |
+| Rwanda | 30 septembre | 1963 | 30 septembre | 1963 |
+| Sainte-Lucie | 27 juin | 1980 | 27 juin | 1980 |
+| Saint-Kitts-et-Nevis | 15 août | 1984 | 15 août | 1984 |
+| Saint-Marin | 21 septembre | 2000 | 21 septembre | 2000 |
+| Saint-Vincent-et-les Grenadines | 31 août | 1982 | 31 août | 1982 |
+| Salomon, Îles | 22 septembre | 1978 | 22 septembre | 1978 |
+| Samoa | 28 juin | 1974 | 28 juin | 1974 |
+| Sao Tomé-et-Principe | 30 septembre | 1977 | 30 septembre | 1977 |
+| Sénégal | 31 août | 1962 | 31 août | 1962 |
+| Serbie | 25 février | 1993 | 25 février | 1993 |
+| Seychelles | 29 septembre | 1980 | 29 septembre | 1980 |
+| Sierra Leone | 10 septembre | 1962 | 10 septembre | 1962 |
+| Singapour | 3 août | 1966 | 3 août | 1966 |
+| Slovaquie | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Slovénie | 25 février | 1993 S | 25 février | 1993 |
+| Somalie | 31 août | 1962 | 31 août | 1962 |
+| Soudan | 5 septembre | 1957 | 5 septembre | 1957 |
+| Soudan du Sud | 18 avril | 2012 | 18 avril | 2012 |
+| Sri Lanka | 29 août | 1950 | 29 août | 1950 |
+| Suède | 31 août | 1951 | 31 août | 1951 |
+| Suisse | 29 mai | 1992 | 29 mai | 1992 |
+| Suriname | 27 juin | 1978 | 27 juin | 1978 |
+| Syrie | 10 avril | 1947 | 10 avril | 1947 |
+| Tadjikistan | 4 juin | 1993 | 4 juin | 1993 |
+| Tanzanie | 10 septembre | 1962 | 10 septembre | 1962 |
+| Tchad | 10 juillet | 1963 | 10 juillet | 1963 |
+| Thaïlande | 3 mai | 1949 | 3 mai | 1949 |
+| Timor-Leste | 23 juillet | 2002 | 23 juillet | 2002 |
+| Togo | 1<sup>er</sup> août | 1962 | 1<sup>er</sup> août | 1962 |
+| Tonga | 13 septembre | 1985 | 13 septembre | 1985 |
+| Trinité-et-Tobago | 16 septembre | 1963 | 16 septembre | 1963 |
+| Tunisie | 14 avril | 1958 | 14 avril | 1958 |
+| Turkménistan | 22 septembre | 1992 | 22 septembre | 1992 |
+| Turquie | 11 mars | 1947 | 11 mars | 1947 |
+| Tuvalu | 24 juin | 2010 | 24 juin | 2010 |
+| Ukraine | 3 septembre | 1992 | 3 septembre | 1992 |
+| Uruguay | 11 mars | 1946 | 11 mars | 1946 |
+| Vanuatu | 28 septembre | 1981 | 28 septembre | 1981 |
+| Venezuela | 30 décembre | 1946 | 30 décembre | 1946 |
+| Vietnam | 2 juillet | 1976 | 2 juillet | 1976 |
+| Yémen | 3 octobre | 1969 | 3 octobre | 1969 |
+| Zambie | 23 septembre | 1965 | 23 septembre | 1965 |
+| Zimbabwe | 29 septembre | 1980 | 29 septembre | 1980 |
+| <sup>a</sup> Date de la décision du Conseil des administrateurs de la BIRD.<sup>b</sup> Réadmission |  |  |  |  |
+
+[^1]: RO 1992 2570
+[^2]: Au 27 avril 1988, le capital autorisé de la Banque avait été porté à 1420500 parts.
+[^3]: Section ajoutée par voie d’amendement entré en vigueur le 17 déc. 1965.
+[^4]: Nouvelle teneur selon la D du Conseil des gouverneurs du 30 janv. 2009, en vigueur depuis le 27 juin 2012 (RO 2012 3545).
+[^5]: Les mots «quatre cinquièmes» ont été remplacés par les mots «85 pour cent» en vertu d’un amendement entré en vigueur le 16 fév. 1989.
+[^6]: La date de l’acceptation est aussi la date de la signature.
