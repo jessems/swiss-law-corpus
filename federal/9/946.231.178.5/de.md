@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Verordnung vom 28. März 2018 über Massnahmen gegenüber Venezuela"
 lang: "de"
-version: "2019-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20190807/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20190807-de-pdf-a.pdf"
+version: "2019-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20191011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20191011-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.178.5
 
-vom 28. März 2018 (Stand am 7. August 2019)
+vom 28. März 2018 (Stand am 11. Oktober 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -325,9 +325,11 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 
 6
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2018 2571 4005, 2019 2473). Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2018 2571 4005, 2019 2473 und
+3117). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
+3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft &
+Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und
+Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 Massnahmen gegenüber Venezuela. V
 
