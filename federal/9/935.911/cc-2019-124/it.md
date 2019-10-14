@@ -4,8 +4,8 @@ sr: "935.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/124"
 title: "Ordinanza del 30 gennaio 2019 concernente l'attività di guida alpina e l'offerta di altre attività a rischio (Ordinanza sulle attività a rischio)"
 lang: "it"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/124/20190501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-124-20190501-it-pdf-a.pdf"
+version: "2019-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/124/20191015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-124-20191015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ l’offerta di altre attività a rischio
 935.911
 
 (Ordinanza sulle attività a rischio)
-del 30 gennaio 2019 (Stato 1° maggio 2019)
+del 30 gennaio 2019 (Stato 15 ottobre 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 4 capoverso 2, 5 capoverso 2, 6 capoverso 2, 7
@@ -173,15 +173,12 @@ b.
 i certificati di capacità esteri riconosciuti come equivalenti dalla Segreteria
 di Stato per la formazione, la ricerca e l’innovazione (SEFRI);
 
-c.
-
-il diploma di guida alpina dell’Unione internazionale delle associazioni di
-guida alpina (UIAGM).
-
+c.4 un diploma di guida alpina riconosciuto dall’Unione internazionale delle
+associazioni di guida alpina (UIAGM).
 3 L’autorizzazione per le guide alpine abilita a svolgere il canyoning, sempre che la
 
-guida disponga di una formazione complementare dell’Associazione svizzera delle
-guide di montagna (ASGM) o dell’UIAGM.
+guida disponga di una formazione complementare riconosciuta dall’Associazione
+svizzera delle guide di montagna (ASGM) o dall’UIAGM.5
 Art. 5
 
 Aspiranti guide alpine
@@ -206,9 +203,23 @@ ordinanza.
 
 3 L’autorizzazione per gli aspiranti guida alpina abilita al canyoning, sempre che
 
-l’aspirante guida alpina disponga di una formazione complementare in questo ambito dell’ASGM o dell’UIAGM e l’attività si svolga sotto la sorveglianza diretta o
-indiretta e con la corresponsabilità di una guida alpina titolare di un’autorizzazione
-ai sensi dell’articolo 4 capoverso 3.
+l’aspirante guida alpina disponga di una formazione complementare in questo ambito riconosciuta dall’ASGM o dall’UIAGM e l’attività si svolga sotto la sorveglianza diretta o indiretta e con la corresponsabilità di una guida alpina titolare di
+un’autorizzazione ai sensi dell’articolo 4 capoverso 3.6
+
+4
+5
+6
+
+Correzione del 15 ott. 2019 (RU 2019 3159).
+Correzione del 15 ott. 2019 (RU 2019 3159).
+Correzione del 15 ott. 2019 (RU 2019 3159).
+
+3
+
+935.911
+
+Servizi
+
 Art. 6
 
 Maestro d’arrampicata
@@ -217,13 +228,6 @@ Maestro d’arrampicata
 
 quadro di attività ai sensi dell’articolo 3 capoverso 1 lettera h, sempre che l’ascesa o
 la discesa effettuata in sicurezza:
-
-3
-
-935.911
-
-Servizi
-
 a.
 
 non richieda una progressione con corda corta;
@@ -241,7 +245,7 @@ non richieda l’uso di materiale tecnico ausiliario come piccozze o ramponi.
 a.
 
 è «maestro di arrampicata con attestato professionale federale» a norma
-dell’articolo 43 della legge del 13 dicembre 20024 sulla formazione professionale (LFPr) o ha conseguito un certificato di capacità estero riconosciuto
+dell’articolo 43 della legge del 13 dicembre 20027 sulla formazione professionale (LFPr) o ha conseguito un certificato di capacità estero riconosciuto
 come equivalente dalla SEFRI;
 
 b.
@@ -272,7 +276,7 @@ Maestri di sport sulla neve
 nel quadro di attività ai sensi dell’articolo 3 capoverso 1, lettere c–e, a condizione
 che:
 
-4
+7
 
 4
 
@@ -288,17 +292,17 @@ b.
 
 non vengano attraversati ghiacciai;
 
-c.
-
-eccettuati attrezzi per gli sport della neve, pelli di foca, coltelli da ghiaccio
-e racchette da neve, non sia necessario per garantire la sicurezza dei clienti
-l’uso di altro materiale tecnico ausiliario come piccozze, ramponi o corde.
-
 RS 412.10
 
 O sulle attività a rischio
 
+c.
+
 935.911
+
+eccettuati attrezzi per gli sport della neve, pelli di foca, coltelli da ghiaccio
+e racchette da neve, non sia necessario per garantire la sicurezza dei clienti
+l’uso di altro materiale tecnico ausiliario come piccozze, ramponi o corde.
 
 2 Sono equiparati al titolo di «maestro di sport della neve con attestato professionale
 
@@ -349,7 +353,7 @@ e corde.
 a.
 
 è «accompagnatore di escursionismo con attestato professionale federale» a
-norma dell’articolo 43 della LFPr5;
+norma dell’articolo 43 della LFPr8;
 
 b.
 
@@ -371,11 +375,7 @@ dall’unione internazionale delle associazioni degli accompagnatori di escursio
 
 pagnare i clienti nel quadro di attività ai sensi dell’articolo 3 capoverso 1, lettera b, a
 condizione che:
-a.
-
-5
-
-l’escursione presenti al massimo un grado di difficoltà T4 secondo l’allegato 2 numero 1;
+8
 
 RS 412.10
 
@@ -384,6 +384,10 @@ RS 412.10
 935.911
 
 Servizi
+
+a.
+
+l’escursione presenti al massimo un grado di difficoltà T4 secondo l’allegato 2 numero 1;
 
 b.
 
@@ -410,7 +414,7 @@ i clienti in attività ai sensi dell’articolo 3 capoverso 1, lettera k.
 a.
 
 è «maestro di canoismo con attestato professionale federale» a norma
-dell’articolo 43 LFPr6 o ha conseguito un certificato di capacità straniero
+dell’articolo 43 LFPr9 o ha conseguito un certificato di capacità straniero
 riconosciuto come equivalente dalla SEFRI;
 
 b.
@@ -438,7 +442,7 @@ La certificazione di ditte che offrono attività ai sensi dell’articolo 3 capo
 essere fatta da un organo di certificazione riconosciuto dal Dipartimento federale
 della difesa, della protezione della popolazione e dello sport (DDPS).
 
-6
+9
 
 6
 
@@ -456,12 +460,12 @@ Riconoscimento degli organi di certificazione da parte del DDPS
 
 a.
 
-certifichino ai sensi della norma EN ISO/IEC 17021-1:20157;
+certifichino ai sensi della norma EN ISO/IEC 17021-1:201510;
 
 b.
 
 utilizzino come sistema di gestione della sicurezza le norme ISO
-21101:2014 «Adventure tourism – Safety management systems – Requirements»8 e ISO 21103:2014 «Adventure tourism – Information for partecipants»9 come pure il relativo resoconto tecnico ISO/TR 21102:2013 «Adventure tourism – Leaders – Personnel competence»10;
+21101:2014 «Adventure tourism – Safety management systems – Requirements»11 e ISO 21103:2014 «Adventure tourism – Information for partecipants»12 come pure il relativo resoconto tecnico ISO/TR 21102:2013 «Adventure tourism – Leaders – Personnel competence»13;
 
 c.
 
@@ -494,10 +498,13 @@ Requisiti per la certificazione
 
 della legge sono soddisfatti se:
 
-7
-8
-9
 10
+
+11
+
+12
+
+13
 
 a.
 
@@ -509,20 +516,28 @@ b.
 sulla base dell’analisi di un campione di rischi secondo l’allegato 5
 un’impresa prende le misure necessarie a raggiungere l’obiettivo di sicurezza di cui al capoverso 2;
 
-c.
-
-per lo svolgimento di attività ai sensi dell’articolo 3 capoverso 1 si impiegano solo persone che dispongono di un certificato di capacità riconosciuto ai
-sensi dell’articolo 15.
-La norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29,8400 Winterthur; www.snv.ch.
-La norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29,8400 Winterthur; www.snv.ch.
-La norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29,8400 Winterthur; www.snv.ch.
-Il rapporto può essere consultato gratuitamente e ottenuto a pagamento presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29,8400 Winterthur; www.snv.ch.
+La norma può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+La norma può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+La norma può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+Il rapporto può essere consultato gratuitamente od ottenuto a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 
 7
 
 935.911
+c.
 
 Servizi
+
+per lo svolgimento di attività ai sensi dell’articolo 3 capoverso 1 si impiegano solo persone che dispongono di un certificato di capacità riconosciuto ai
+sensi dell’articolo 15.
 
 2 L’obiettivo concernente la sicurezza nell’esercizio delle attività di cui all’articolo 3
 
@@ -587,20 +602,20 @@ all’articolo 16 capoverso 1.
 quando non siano più soddisfatti i requisiti per il riconoscimento stesso. Nei casi di
 lieve entità l’UFSPO può fissare oneri o condizioni complementari fino a quando
 vengono colmate le lacune.
+
+8
+
+O sulle attività a rischio
+
 Art. 16
+
+935.911
 
 Concetti di sicurezza e verifiche della sicurezza
 
 1 L’UFSPO determina un’istituzione adatta, che elabora e sviluppa concetti di sicu-
 
 rezza e verifiche della sicurezza, in particolare nell’analisi del rischio basata su
-
-8
-
-O sulle attività a rischio
-
-935.911
-
 campioni, nella valutazione dei titoli di formazione, nell’esame delle certificazioni
 estere come pure nella predisposizione di mezzi ausiliari per la certificazione.
 2 L’ufficio può stipulare con l’istituzione un contratto di prestazione che stabilisce
@@ -641,14 +656,15 @@ data in cui è disponibile la domanda completa in ogni sua parte.
 6 L’articolo 8 capoverso 2 e l’articolo 9 capoverso 1 della legge si applicano per
 
 analogia agli aspiranti guida alpina, agli istruttori di arrampicata, agli accompagnatori di escursionismo e agli istruttori di discese in acque vive.
-7 Per il resto, alla procedura si applica il diritto procedurale cantonale.
-
 9
 
 935.911
-Art. 19
 
 Servizi
+
+7 Per il resto, alla procedura si applica il diritto procedurale cantonale.
+
+Art. 19
 
 Rinnovo dell’autorizzazione
 
@@ -673,7 +689,7 @@ colo 6 della legge devono:
 a.
 
 dimostrare una certificazione valida; se l’autorizzazione ai sensi della norma
-EN ISO/IEC 17021-1:201511 scade durante il ciclo di certificazione triennale, essa viene prolungata gratuitamente fino alla fine del ciclo di certificazione, a condizione che si dimostri di aver superato un audit di controllo;
+EN ISO/IEC 17021-1:201514 scade durante il ciclo di certificazione triennale, essa viene prolungata gratuitamente fino alla fine del ciclo di certificazione, a condizione che si dimostri di aver superato un audit di controllo;
 
 b.
 
@@ -710,7 +726,7 @@ Registro delle autorizzazioni
 4–10.
 2 Il registro contiene i seguenti dati:
 
-11
+14
 
 10
 
@@ -722,6 +738,14 @@ b.
 
 recapito postale;
 
+La norma può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+
+O sulle attività a rischio
+
+935.911
+
 c.
 
 tipo di autorizzazione;
@@ -730,13 +754,7 @@ d.
 
 data di scadenza dell’autorizzazione;
 
-La norma può essere consultata gratuitamente e ottenuta a pagamento presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29,8400 Winterthur; www.snv.ch.
-
-O sulle attività a rischio
-
 e.
-
-935.911
 
 sito Internet del titolare dell’autorizzazione, sempre che il titolare lo abbia
 comunicato volontariamente.
@@ -799,19 +817,16 @@ dispendio di tempo straordinario, si applica una tariffa di 100 franchi l’ora 
 
 per il riconoscimento di diplomi e certificati esteri sono calcolati separatamente e
 fatturati in aggiunta all’ammontare degli emolumenti.
-4 Per il resto si applicano le disposizioni dell’ordinanza generale sugli emolumenti
-
-dell’8 settembre 200412.
-
-12
-
-RS 172.041.1
 
 11
 
 935.911
 
 Servizi
+
+4 Per il resto si applicano le disposizioni dell’ordinanza generale sugli emolumenti
+
+dell’8 settembre 200415.
 
 Capitolo 3: Obbligo di assicurazione e di informazione
 Art. 24
@@ -866,23 +881,27 @@ I Cantoni possono allestire un inventario delle escursioni e delle discese fuori
 sul proprio territorio indicando per ciascuna di esse la formazione necessaria per
 offrirla.
 
-Capitolo 5: Applicabilità delle disposizioni penali della legge
-Art. 27
-L’articolo 15 della legge si applica per analogia agli aspiranti guida alpina, ai maestri di arrampicata, agli accompagnatori di escursionismo e agli istruttori di discese
-in acque vive.
+15
 
 12
+
+RS 172.041.1
 
 O sulle attività a rischio
 
 935.911
+
+Capitolo 5: Applicabilità delle disposizioni penali della legge
+Art. 27
+L’articolo 15 della legge si applica per analogia agli aspiranti guida alpina, ai maestri di arrampicata, agli accompagnatori di escursionismo e agli istruttori di discese
+in acque vive.
 
 Capitolo 6: Disposizioni finali
 Art. 28
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza sulle attività a rischio del 30 novembre 201213 è abrogata.
+L’ordinanza sulle attività a rischio del 30 novembre 201216 è abrogata.
 Art. 29
 
 Disposizioni transitorie
@@ -895,7 +914,7 @@ loro scadenza.
 vigore dell’ordinanza possono chiedere un’autorizzazione secondo il diritto attuale
 entro la fine del ciclo di certificazione.
 3 I certificati di capacità iscritti dalla Fondazione «Safety in Adventures» nella lista
-delle formazioni del 30 novembre 201814 nel quadro della certificazione secondo il
+delle formazioni del 30 novembre 201817 nel quadro della certificazione secondo il
 diritto anteriore soddisfano i requisiti ai sensi dell’articolo 13 capoverso 1 lettera c.
 
 Art. 30
@@ -904,8 +923,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2019.
 
-13
-14
+16
+17
 
 [RU 2013 447, 2014 2767, 2015 1691]
 La lista può essere consultata gratuitamente all’indirizzo: www.baspo.admin.ch > Attualità > Temi (dossier) > La legge sulle attività a rischio > Promemoria e collegamenti in rete.
@@ -1037,9 +1056,9 @@ Allegato 2
 
 Gradi di difficoltà per gite escursionistiche, escursioni sugli sci e
 le racchette da neve, discese fuori pista e vie ferrate
-Ai fini della presente ordinanza valgono le seguenti scale dei gradi di difficoltà15:
+Ai fini della presente ordinanza valgono le seguenti scale dei gradi di difficoltà18:
 
-15
+18
 
 16
 
@@ -1201,7 +1220,7 @@ Allegato 5
 Analisi dei campioni di rischio
 1 Si devono considerare le seguenti analisi dei campioni di rischio elaborate dalla
 
-istituzione ai sensi dell’articolo 1616:
+istituzione ai sensi dell’articolo 1619:
 a.
 
 sport di montagna del 31 agosto 2018;
@@ -1226,7 +1245,7 @@ bungee jumping del 31 agosto 2018.
 
 zione che sia soddisfatto uno standard di sicurezza equivalente.
 
-16
+19
 
 20
 

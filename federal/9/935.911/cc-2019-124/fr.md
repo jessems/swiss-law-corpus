@@ -4,8 +4,8 @@ sr: "935.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/124"
 title: "Ordonnance du 30 janvier 2019 sur les guides de montagne et les organisateurs d'autres activités à risque (Ordonnance sur les activités à risque)"
 lang: "fr"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/124/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-124-20190501-fr-pdf-a.pdf"
+version: "2019-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/124/20191015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-124-20191015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’autres activités à risque
 935.911
 
 (Ordonnance sur les activités à risque)
-du 30 janvier 2019 (Etat le 1er mai 2019)
+du 30 janvier 2019 (Etat le 15 octobre 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 4, al. 2, 5, al. 2, 6, al. 2, 7, al. 4, 11, al. 2, 13, al. 2, 18, al. 2 et 19,
@@ -181,14 +181,13 @@ b.
 
 les certificats de capacité étrangers reconnus comme équivalents par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI);
 
-c.
+c.4 un diplôme de guide de montagne reconnu par l’Union internationale des
+associations de guides de montagne (UIAGM).
+3 L’autorisation pour les guides de montagne les habilite à exercer des activités de
 
-le diplôme de guide de montagne délivré par l’Union internationale des associations de guides de montagne (UIAGM).
-
-3 L’autorisation délivrée aux guides de montagne les habilite à exercer des activités
-
-de canyoning pour autant qu’ils soient titulaires d’une formation complémentaire de
-l’Association suisse des guides de montagne (ASGM) ou de l’UIAGM.
+canyoning pour autant qu’ils soient titulaires d’une formation complémentaire
+reconnue par l’Association suisse des guides de montagne (ASGM) ou par
+l’UIAGM.5
 Art. 5
 
 Aspirants guides de montagne
@@ -209,12 +208,19 @@ b.
 
 offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
 
-3 L’autorisation délivrée aux aspirants guides les habilite à exercer des activités de
+3 L’autorisation pour les aspirants guides les habilite à exercer des activités de
 
-canyoning pour autant qu’ils soient titulaires d’une formation complémentaire de
-l’ASGM ou de l’UIAGM et que l’activité ait lieu sous la surveillance directe ou
-indirecte et la coresponsabilité d’un guide de montagne titulaire d’une autorisation
-au sens de l’art. 4, al. 3.
+canyoning pour autant qu’ils soient titulaires d’une formation complémentaire
+reconnue par l’ASGM ou par l’UIAGM et que l’activité ait lieu sous la surveillance
+directe ou indirecte et la coresponsabilité d’un guide de montagne titulaire d’une
+autorisation au sens de l’art. 4, al. 3.6
+4
+5
+6
+
+Erratum du 15 oct. 2019 (RO 2019 3159).
+Erratum du 15 oct. 2019 (RO 2019 3159).
+Erratum du 15 oct. 2019 (RO 2019 3159).
 
 3
 
@@ -236,7 +242,7 @@ ne requière aucune progression à la corde courte;
 
 b.
 
-ne requière aucune traversée de glacier; et
+ne requière aucune traversée de glacier, et
 
 c.
 
@@ -248,7 +254,7 @@ crampons.
 a.
 
 justifie d’un titre de «professeur d’escalade avec brevet fédéral» au sens de
-l’art. 43 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)4 ou d’un certificat de capacité étranger reconnu comme équivalent par le SEFRI;
+l’art. 43 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)7 ou d’un certificat de capacité étranger reconnu comme équivalent par le SEFRI;
 
 b.
 
@@ -278,7 +284,7 @@ Professeurs de sport de neige
 des clients dans le cadre des activités visées à l’art. 3, al. 1, let. c à e, pour autant que
 les conditions suivantes soient remplies:
 
-4
+7
 
 4
 
@@ -352,7 +358,7 @@ en dehors des raquettes, il n’est pas nécessaire d’utiliser des moyens tech
 a.
 
 justifie d’un titre d’«accompagnateur en montagne avec brevet fédéral» au
-sens de l’art. 43 LFPr5;
+sens de l’art. 43 LFPr8;
 
 b.
 
@@ -362,7 +368,7 @@ offre toute garantie de remplir les obligations imposées par la loi et la prés
 
 brevet fédéral» au sens de l’art. 43 LFPr:
 
-5
+8
 
 a.
 
@@ -417,7 +423,7 @@ clients dans le cadre des activités visées à l’art. 3, al. 1, let. k.
 a.
 
 justifie d’un titre de «professeur de canoë-kayak avec brevet fédéral» au sens
-de l’art. 43 LFPr6 ou un certificat de capacité étranger reconnu comme équivalent par le SEFRI;
+de l’art. 43 LFPr9 ou un certificat de capacité étranger reconnu comme équivalent par le SEFRI;
 
 b.
 
@@ -435,7 +441,7 @@ L’autorisation délivrée aux prestataires au sens de l’art. 6 de la loi les
 emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, pour lesquelles
 ils sont certifiés.
 
-6
+9
 
 6
 
@@ -466,13 +472,14 @@ suivantes soient remplies:
 a.
 
 ils procèdent aux certifications conformément à la norme EN ISO/IEC
-17021-1:20157;
+17021-1:201510;
 
 b.
 
 ils utilisent comme système de gestion de la sécurité les normes ISO
 21101:2014 «Tourisme d’aventure – Systèmes de management de la sécurité
-– Exigences»8 et 21103:2014 «Tourisme d’aventure – Information aux participants»9 ainsi que le rapport technique afférent ISO/TR 21102:2013 «Tourisme d’aventure – Leaders – Compétence du personnel»10;
+– Exigences»11 et 21103:2014 «Tourisme d’aventure – Information aux participants»12 ainsi que le rapport technique afférent ISO/TR 21102:2013
+«Tourisme d’aventure – Leaders – Compétence du personnel»13;
 
 c.
 
@@ -496,26 +503,26 @@ conditions nécessaires à sa reconnaissance, le DDPS fait les vérifications n�
 
 conditions de cette reconnaissance ne sont plus remplies. Dans les cas de peu de
 gravité, le DDPS peut soumettre la reconnaissance à des obligations ou à des conditions jusqu’à ce qu’il ait été remédié aux manquements.
-7
-
-8
-
-9
-
 10
 
-Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour;
-www.snv.ch/fr.
-Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour;
-www.snv.ch/fr.
-Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour;
-www.snv.ch/fr.
-Ce rapport technique peut être consultée gratuitement ou obtenue contre paiement auprès
-de l’Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour;
-www.snv.ch/fr.
+11
+
+12
+
+13
+
+La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
+La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
+La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
+Le rapport technique peut être consulté gratuitement ou obtenu contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
 
 7
 
@@ -703,7 +710,7 @@ a.
 
 attester qu’ils disposent d’une certification valable; si l’autorisation arrive à
 échéance pendant le cycle de certification de trois ans selon la norme EN
-ISO/IEC 17021-1:201511, elle est prolongée gratuitement jusqu’à la fin de
+ISO/IEC 17021-1:201514, elle est prolongée gratuitement jusqu’à la fin de
 cette période pour autant qu’un audit de surveillance ait été mené avec succès;
 
 b.
@@ -720,7 +727,7 @@ Avis de changement
 Tout détenteur d’une autorisation est tenu de communiquer dans les 30 jours à
 l’autorité cantonale compétente les changements suivants:
 
-11
+14
 
 10
 
@@ -733,8 +740,8 @@ b.
 non-prolongation de la certification;
 
 La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour;
-www.snv.ch/fr.
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
 
 O sur les activités à risque
 
@@ -836,7 +843,7 @@ reconnaissance des diplômes et certificats étrangers sont facturés à part, e
 montant des émoluments.
 4 Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les
 
-émoluments12 sont applicables.
+émoluments15 sont applicables.
 
 Chapitre 3
 
@@ -876,7 +883,7 @@ Obligation d’informer
 Quiconque est titulaire d’une autorisation en vertu de la loi est tenu d’informer ses
 clients de sa couverture d’assurance ou des sûretés qui lui sont assimilées:
 
-12
+15
 
 12
 
@@ -923,7 +930,7 @@ Art. 28
 
 Abrogation d’un autre acte
 
-L’ordonnance du 30 novembre 2012 sur les activités à risque13 est abrogée.
+L’ordonnance du 30 novembre 2012 sur les activités à risque16 est abrogée.
 Art. 29
 
 Dispositions transitoires
@@ -938,7 +945,7 @@ autorisation selon l’ancien droit jusqu’au terme du cycle de certification.
 3 Les
 
 certificats de capacité qui ont été inscrits sur la liste des formations du
-30 novembre 201814 par la fondation «Safety in adventures» dans le cadre de la
+30 novembre 201817 par la fondation «Safety in adventures» dans le cadre de la
 certification selon l’ancien droit répondent aux exigences de l’art. 13, al. 1, let. c.
 Art. 30
 
@@ -946,8 +953,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2019.
 
-13
-14
+16
+17
 
 [RO 2013 447, 2014 2767, 2015 1691]
 La liste des formations peut être consultée gratuitement sur le site: www.ofspo.admin.ch >
@@ -959,7 +966,7 @@ Actualités > Thèmes (dossiers) > Loi fédérale sur les activités à risque >
 
 Services
 
-Annexe 115
+Annexe 118
 (art. 18, al. 2, et 20, let. a)
 
 Données et documents nécessaires à la procédure d’autorisation
@@ -984,7 +991,7 @@ adresse du domicile et adresse pour la notification.
 
 2 Les documents suivants doivent être joints à la demande:
 
-15
+18
 
 14
 
@@ -1081,10 +1088,10 @@ Annexe 2
 
 Degrés de difficulté pour les randonnées à skis et à raquettes,
 les descentes hors-piste ainsi que les randonnées alpines
-Les degrés de difficulté définis dans les échelles suivantes16 sont applicables à la
+Les degrés de difficulté définis dans les échelles suivantes19 sont applicables à la
 présente ordonnance:
 
-16
+19
 
 16
 
@@ -1243,7 +1250,7 @@ Annexe 5
 (art. 13, al. 1, let. b)
 
 Analyses-types des risques
-1. Les certifications se fondent sur lesanalyses-types des risques suivantes, effectuées par l’institution visée à l’art. 1617:
+1. Les certifications se fondent sur lesanalyses-types des risques suivantes, effectuées par l’institution visée à l’art. 1620:
 a.
 
 Sports de montagne: analyse-type du 31 août 2018;
@@ -1267,7 +1274,7 @@ Saut à l’élastique: analyse-type du 31 août 2018.
 2. La certification peut être effectuée sur la base d’une autre analyse-type des
 risques, pour autant qu’un niveau de sécurité équivalent soit garanti.
 
-17
+20
 
 20
 
