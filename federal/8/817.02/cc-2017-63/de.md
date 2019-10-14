@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2019-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20190716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20190716-de-pdf-a.pdf"
+version: "2019-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20191015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20191015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Gebrauchsgegenständeverordnung
 817.02
 
 (LGV)
-vom 16. Dezember 2016 (Stand am 16. Juli 2019)
+vom 16. Dezember 2016 (Stand am 15. Oktober 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 20. Juni 20141 (LMG),
@@ -413,10 +413,10 @@ Personen, denen eine Bewilligung erteilt wird
 
 1 Eine Bewilligung wird an Personen mit Wohnsitz oder Geschäftsniederlassung in
 
-der Schweiz erteilt.
+der Schweiz erteilt.20
 2 Ausländische Gesuchstellende müssen in der Schweiz eine Vertretung bestellen;
-
 diese hat um die Bewilligung nachzusuchen und die Verantwortung für die Einhaltung der Vorschriften zu übernehmen.
+
 Art. 5
 
 Befristung, Erneuerung, Erlöschen und Widerruf
@@ -450,6 +450,9 @@ Gesuchstellenden auf ihre Kosten ein Gutachten vorlegen, das dem aktuellen Stand
 der Wissenschaft entspricht und den Nachweis erbringt, dass die Sicherheit des
 Lebensmittels oder des Gebrauchsgegenstands gewährleistet ist oder das Lebensmittel oder der Gebrauchsgegenstand die angegebenen Eigenschaften aufweist. Das
 Gutachten ist in einer Amtssprache des Bundes oder in englischer Sprache abzufassen.
+20
+
+Die Berichtigung vom 15. Okt. 2019 betrifft nur den französischen Text (AS 2019 3157).
 
 7
 
@@ -552,7 +555,7 @@ zu deren Ermittlung;
 e.
 
 die Höchstwerte für Rückstände und Kontaminanten in Lebensmitteln; es
-berücksichtigt dabei Begehren nach Artikel 11a Absatz 1 der Biozidprodukteverordnung vom 18. Mai 200520 (VBP).
+berücksichtigt dabei Begehren nach Artikel 11a Absatz 1 der Biozidprodukteverordnung vom 18. Mai 200521 (VBP).
 
 5 Es kann spezielle Bestimmungen erlassen für die Herstellung von Lebensmitteln:
 
@@ -583,7 +586,7 @@ Herkunft, Herstellung, Produktionsart, Zusammensetzung, Inhalt und Haltbarkeit d
 betreffenden Lebensmittel Anlass geben.
 2 Verboten sind insbesondere:
 
-20
+21
 
 a.
 
@@ -629,7 +632,7 @@ f.
 
 Angaben oder Aufmachungen irgendwelcher Art, die zu Verwechslungen
 mit Bezeichnungen führen können, die nach der GUB/GGA-Verordnung
-vom 28. Mai 199721, der GUB/GGA-Verordnung vom 2. September 201522
+vom 28. Mai 199722, der GUB/GGA-Verordnung vom 2. September 201523
 für nicht landwirtschaftliche Erzeugnisse, nach einer analogen kantonalen
 Gesetzgebung oder nach einem die Schweiz bindenden völkerrechtlichen
 Vertrag geschützt sind;
@@ -637,7 +640,7 @@ Vertrag geschützt sind;
 g.
 
 Hinweise, die geeignet sind, bei den Konsumentinnen und Konsumenten falsche Vorstellungen über die Herkunft eines Lebensmittels im Sinne des
-Markenschutzgesetzes vom 28. August 199223 zu wecken;
+Markenschutzgesetzes vom 28. August 199224 zu wecken;
 
 h.
 
@@ -663,9 +666,9 @@ die zulässigen nährwert- und gesundheitsbezogenen Angaben.
 
 packung festlegen.
 
-21
 22
 23
+24
 
 10
 
@@ -1055,16 +1058,16 @@ nicht dazu führt, dass die mittlere total absorbierte Dosis 10 kGy überschreit
 
 c.
 
-nach den Vorgaben des «Codex General Standard for Irradiated Foods»24
-und des «Recommended International Code of Practice for Radiation Processing of Food»25 des Codex Alimentarius durchgeführt wird.
+nach den Vorgaben des «Codex General Standard for Irradiated Foods»25
+und des «Recommended International Code of Practice for Radiation Processing of Food»26 des Codex Alimentarius durchgeführt wird.
 
 4 Die Behandlung mit ionisierenden Strahlen wird nur bewilligt, wenn damit die
 Gewährleistung der Lebensmittelsicherheit bezweckt wird.
 5 Das EDI regelt die Anforderungen an die Bestrahlung von Lebensmitteln.
 
-24
-
 25
+
+26
 
 16
 
@@ -1118,11 +1121,11 @@ Bewilligungspflicht
 daraus gewonnen wurden (GVO-Erzeugnisse) und die zur Abgabe an Konsumentinnen und Konsumenten bestimmt sind, bedarf der Bewilligung durch das BLV.
 2 Die Bewilligung wird erteilt, wenn die Erzeugnisse nach Absatz 1:
 
-26
 27
-
 28
+
 29
+30
 
 a.
 
@@ -1131,12 +1134,12 @@ nach dem Stand der Wissenschaft sicher sind;
 b.
 
 die Bestimmungen und Voraussetzungen nach den folgenden Gesetzen erfüllen:
-1. Tierschutzgesetz vom 16. Dezember 200526,
+1. Tierschutzgesetz vom 16. Dezember 200527,
 2. USG,
 3. GTG,
-4. Epidemiengesetz vom 18. Dezember 197027,
-5. Landwirtschaftsgesetz vom 29. April 199828,
-6. Tierseuchengesetz vom 1. Juli 196629;
+4. Epidemiengesetz vom 18. Dezember 197028,
+5. Landwirtschaftsgesetz vom 29. April 199829,
+6. Tierseuchengesetz vom 1. Juli 196630;
 
 SR 455
 [AS 1974 1071, 1985 1992 Ziff. I 2, 1991 362 Ziff. II 405, 1997 1155 Anhang Ziff. 5,
@@ -1155,7 +1158,7 @@ c.
 Lebensmittel und Gebrauchsgegenstände
 
 zusätzlich die für sie relevanten umweltrechtlichen Anforderungen nach der
-Freisetzungsverordnung vom 10. September 200830 erfüllen; ausgenommen
+Freisetzungsverordnung vom 10. September 200831 erfüllen; ausgenommen
 sind Erzeugnisse, die aus GVO gewonnen wurden.
 
 3 Handelt es sich um Lebensmittel, die GVO sind oder solche enthalten, so leitet das
@@ -1223,7 +1226,7 @@ das Vorhandensein solchen Materials in der Zutat zu vermeiden.
 technologischen Zwecken eingesetzt werden.
 4 Das EDI regelt den Inhalt der Dokumentation und die Aufbewahrungsfrist.
 
-30
+31
 
 18
 
@@ -1431,7 +1434,7 @@ bei der Herstellung (Art. 36 Abs. 1 Bst. h);
 c.
 
 die Angaben nach der Landwirtschaftlichen Deklarationsverordnung vom
-26. November 200331.
+26. November 200332.
 
 3 Das EDI regelt:
 
@@ -1461,7 +1464,7 @@ tionen und in solchen, die der Säuglingspflege gewidmet sind, erscheinen.
 Information darf nicht implizieren oder suggerieren, dass Flaschennahrung der
 Muttermilch gleichwertig oder überlegen ist.
 
-31
+32
 
 SR 916.51
 
@@ -1578,10 +1581,10 @@ Biozidprodukte in und an Gebrauchsgegenständen
 
 1 Gebrauchsgegenstände dürfen nur mit solchen Biozidprodukten behandelt und es
 
-dürfen ihnen nur solche Biozidprodukte absichtlich zugesetzt werden, deren Wirkstoffe in der Liste nach Anhang 1 oder 2 VBP32 für den entsprechenden Verwendungszweck aufgeführt sind.
+dürfen ihnen nur solche Biozidprodukte absichtlich zugesetzt werden, deren Wirkstoffe in der Liste nach Anhang 1 oder 2 VBP33 für den entsprechenden Verwendungszweck aufgeführt sind.
 2 Für Gebrauchsgegenstände, die Biozidprodukte enthalten oder mit solchen behan-
 
-delt sind, gelten die Artikel 31–31b und 62c VBP sinngemäss.33
+delt sind, gelten die Artikel 31–31b und 62c VBP sinngemäss.34
 3 Für die Verwendung von Biozidprodukten bei kosmetischen Mitteln und Spielzeug
 
 legt das EDI strengere Beschränkungen fest.
@@ -1592,8 +1595,8 @@ Kennzeichnung, Werbung und Verpackung
 1 Zur Abgabe an Konsumentinnen und Konsumenten bestimmte Gebrauchsgegen-
 
 stände müssen einschlägige Informationen aufweisen über die Gefahren, die von
-32
 33
+34
 
 SR 813.12
 Berichtigung vom 16. Juli 2019 (AS 2019 2193).
@@ -1807,9 +1810,9 @@ Anforderungen an Stoffe
 
 1 In kosmetischen Mitteln ist die Verwendung von Stoffen, die in Anhang II in
 
-Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/200934
+Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/200935
 aufgeführt sind, verboten.
-34
+35
 
 26
 
@@ -2166,7 +2169,7 @@ Verantwortliche Person
 1 Für jeden Lebensmittel- und jeden Gebrauchsgegenständebetrieb ist eine verant-
 
 wortliche Person mit Geschäftsadresse in der Schweiz zu bezeichnen (Art. 2 Abs. 1
-Ziff. 7).35
+Ziff. 7).36
 2 Ist keine solche bestimmt, so ist für die Produktesicherheit im Betrieb die Betriebsoder Unternehmensleitung verantwortlich.
 
 Art. 74
@@ -2201,7 +2204,7 @@ Inhalt der Pflicht
 
 Die Pflicht zur Selbstkontrolle beinhaltet insbesondere:
 
-35
+36
 
 32
 
@@ -2257,10 +2260,10 @@ Gute Hygienepraxis
 1 Die gute Hygienepraxis bei Lebensmitteln umfasst alle Massnahmen, die eine
 
 Beeinträchtigung von Rohstoffen, Zwischenprodukten und Halbfabrikaten sowie
-Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius36.
+Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius37.
 2 Zur Sicherstellung der guten Hygienepraxis gehören insbesondere:
 
-36
+37
 
 a.
 
@@ -2417,7 +2420,7 @@ erreicht werden können.
 
 a.
 
-die einschlägigen Verfahrenskodizes des Codex Alimentarius37 berücksichtigen;
+die einschlägigen Verfahrenskodizes des Codex Alimentarius38 berücksichtigen;
 
 b.
 
@@ -2427,7 +2430,7 @@ die korrekte Umsetzung der Verfahren nach Artikel 78 Absatz 1 sicherstellen.
 
 festlegen.
 
-37
+38
 
 www.codexalimentarius.org; Recommended international Code of Practice, General
 Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
@@ -2458,7 +2461,7 @@ Eigene Zoonoseuntersuchungen
 
 Lebensmittelbetriebe, die selber Untersuchungen auf Zoonoseerreger durchführen,
 die auch Gegenstand eines Überwachungsprogramms im Sinne von Artikel 11
-Absatz 2 der Verordnung vom 16. Dezember 201638 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
+Absatz 2 der Verordnung vom 16. Dezember 201639 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
 a.
 
 Ergebnisse und isolierte Stämme während mindestens dreier Jahre aufzubewahren;
@@ -2501,7 +2504,7 @@ Spielzeug.
 
 zugsbehörde Auskunft geben können darüber:
 
-38
+39
 
 36
 
@@ -2720,7 +2723,7 @@ Einfuhrmodalitäten
 1 Wer
 
 Lebensmittel einführt, die nach Anhang 1 oder 3 der Verordnung vom
-16. Dezember 201639 über den Vollzug der Lebensmittelgesetzgebung (LMVV)
+16. Dezember 201640 über den Vollzug der Lebensmittelgesetzgebung (LMVV)
 verstärkt kontrolliert werden, muss der für die amtliche Kontrolle zuständigen Behörde elektronisch melden:
 a.
 
@@ -2733,11 +2736,11 @@ die Art der Sendung.
 2 Einfuhren nach Absatz 1 haben über die Flughäfen Zürich oder Genf zu erfolgen.
 3 Für die Meldung ist Teil I des Formulars von Anhang II der Verordnung (EU)
 
-Nr. 669/200940 (gemeinsames Dokument; GDE) auszufüllen und der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung zu
+Nr. 669/200941 (gemeinsames Dokument; GDE) auszufüllen und der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung zu
 übermitteln.
 4 Die anmeldepflichtige Person darf Lebensmittel nach Absatz 1 erst nach der Frei-
 
-gabe durch das BLV zur Zollveranlagung nach Artikel 25 ZG41 anmelden.
+gabe durch das BLV zur Zollveranlagung nach Artikel 25 ZG42 anmelden.
 5 Sie muss in der Zollanmeldung die Nummer des GDE und die vom BLV anlässlich
 
 der Kontrolle festgesetzten Gebühren angeben.
@@ -2763,13 +2766,13 @@ Erforderliche Dokumente
 1 Verstärkt zu kontrollierende Lebensmittel nach Artikel 90 Absatz 1 dürfen nur
 
 dann in die Schweiz eingeführt werden, wenn das von der zuständigen Behörde in
-Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/200942 ergänzte
+Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/200943 ergänzte
 Dokument vorliegt.
-39
 40
-
 41
+
 42
+43
 
 40
 
@@ -2787,11 +2790,11 @@ Lebensmittel- und Gebrauchsgegenständeverordnung
 2 Die Probenahme und die Analyse gemäss Teil II des Formulars von Anhang II der
 
 Verordnung (EU) Nr. 669/2009 müssen nach den Bestimmungen der Verordnung
-(EG) Nr. 401/200643 oder nach gleichwertigen Verfahren vorgenommen worden
+(EG) Nr. 401/200644 oder nach gleichwertigen Verfahren vorgenommen worden
 sein.
 3 Für Lebensmittel, die wegen des Risikos einer erhöhten Aflatoxin-Kontamination
 
-verstärkt zu kontrollieren sind, muss nebst dem GDE eine Genusstauglichkeitsbescheinigung mit den Analyseergebnissen nach Anhang II der Durchführungsverordnung (EU) Nr. 884/201444 vorliegen. Die Genusstauglichkeitsbescheinigung muss
+verstärkt zu kontrollieren sind, muss nebst dem GDE eine Genusstauglichkeitsbescheinigung mit den Analyseergebnissen nach Anhang II der Durchführungsverordnung (EU) Nr. 884/201445 vorliegen. Die Genusstauglichkeitsbescheinigung muss
 von einer bevollmächtigten Person einer in Artikel 5 Absatz 2 der genannten Durchführungsverordnung aufgeführten Stelle ausgefüllt, unterzeichnet und beglaubigt
 worden sein.
 4 Die
@@ -2824,9 +2827,9 @@ eröffnet es diesen die vorgesehene Änderung. Jedes Departement kann innerhalb
 von 30 Tagen den Bundesrat zum Entscheid anrufen. Dieser entscheidet über die
 Änderung und beauftragt das EDI, die Verordnung entsprechend zu ändern.
 
-43
-
 44
+
+45
 
 Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung
 der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmittel, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch
@@ -2850,7 +2853,7 @@ Aufhebung und Änderung anderer Erlasse
 1 Die
 
 Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November
-200545 wird aufgehoben.
+200546 wird aufgehoben.
 
 2 Die Änderung anderer Erlasse ist im Anhang geregelt.
 
@@ -2881,10 +2884,10 @@ das Bezeichnen einer verantwortlichen Person mit Geschäftsadresse in der
 Schweiz, wenn die verantwortliche Person bisher eine Geschäftsadresse oder
 Wohnsitz im Ausland hatte (Art. 73 Absatz 1);
 
-e.46 …
+e.47 …
 1bis Eine Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung gilt für
 die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel
-(Art. 90 und 91).47
+(Art. 90 und 91).48
 2 Eine Übergangsfrist von vier Jahren ab Inkrafttreten dieser Verordnung gilt für die
 
 Zusammensetzung, Kennzeichnung und Werbung von Lebensmitteln und Gebrauchsgegenständen, soweit nicht die Übergangsfrist nach Absatz 1 Buchstabe a
@@ -2893,10 +2896,10 @@ oder Gebrauchsgegenstände dürfen nach Ablauf der Übergangsfrist noch bis zur
 Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 3 Das EDI kann für einzelne Bereiche abweichende Übergangsfristen vorsehen:
 
-45
-
 46
+
 47
+48
 
 42
 
@@ -2944,9 +2947,9 @@ Anhang
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…48
+…49
 
-48
+49
 
 44
 

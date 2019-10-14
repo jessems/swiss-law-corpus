@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2019-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20190716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20190716-fr-pdf-a.pdf"
+version: "2019-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20191015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20191015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.02
 
 (ODAlOUs)
-du 16 décembre 2016 (Etat le 16 juillet 2019)
+du 16 décembre 2016 (Etat le 15 octobre 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires (LDAl)1,
@@ -422,9 +422,9 @@ Art. 4
 
 Bénéficiaires de l’autorisation
 
-1 L’autorisation est délivrée à des personnes qui ont leur domicile ou une autorisa-
+1 L’autorisation est délivrée à des personnes qui ont leur domicile ou leur siège
 
-tion de séjour en Suisse.
+social en Suisse.20
 2 Les requérants établis à l’étranger doivent se faire représenter en Suisse; le repré-
 
 sentant dépose la demande d’autorisation et s’engage à respecter les prescriptions.
@@ -463,11 +463,10 @@ Confédération ou en anglais.
 
 des experts externes et exiger d’autres éléments d’appréciation, notamment un
 rapport d’analyses.
-Art. 7
 
-Information
+20
 
-1 L’OSAV informe les autorités cantonales d’exécution des autorisations délivrées.
+Erratum du 15 oct. 2019 (RO 2019 3157).
 
 7
 
@@ -475,6 +474,11 @@ Information
 
 Denrées alimentaires et objets usuels
 
+Art. 7
+
+Information
+
+1 L’OSAV informe les autorités cantonales d’exécution des autorisations délivrées.
 2 Il tient sur Internet la liste des autorisations actuelles.
 
 Chapitre 2
@@ -534,18 +538,19 @@ dangers d’atteinte à la santé humaine.
 pients, appareils, instruments, emballages, moyens de transport, ainsi que les locaux
 destinés à la fabrication, à l’entreposage et à la vente de denrées alimentaires doivent
 être propres et en bon état.
-4 Le DFI fixe:
-
-a.
 
 8
-
-les exigences auxquelles doivent satisfaire les denrées alimentaires et leur
-fabrication sur le plan de l’hygiène;
 
 Denrées alimentaires et objets usuels. O
 
 817.02
+
+4 Le DFI fixe:
+
+a.
+
+les exigences auxquelles doivent satisfaire les denrées alimentaires et leur
+fabrication sur le plan de l’hygiène;
 
 b.
 
@@ -565,7 +570,7 @@ les valeurs maximales des micro-organismes présents dans les denrées alimentai
 e.
 
 les valeurs maximales des résidus et des contaminants admis dans les denrées alimentaires; il tient compte des demandes au sens de l’art. 11a, al. 1, de
-l’ordonnance du 18 mai 2005 sur les produits biocides (OPBio)20.
+l’ordonnance du 18 mai 2005 sur les produits biocides (OPBio)21.
 
 5 Il peut édicter des dispositions spéciales pour la fabrication des denrées alimen-
 
@@ -598,7 +603,7 @@ et à la durée de conservation de la denrée alimentaire concernée.
 
 2 Sont notamment interdites:
 
-20
+21
 
 a.
 
@@ -612,9 +617,6 @@ particulières, alors que toutes les denrées alimentaires similaires possèdent
 ces mêmes caractéristiques; sont toutefois admises:
 1. la mention des prescriptions s’appliquant à une catégorie de denrées
 alimentaires, notamment en ce qui concerne la production respectueuse
-de l’environnement, la conformité de la détention animale aux besoins
-de l’espèce ou la sécurité des denrées alimentaires,
-2. la mention des propriétés caractérisant les produits d’une certaine catégorie de denrées alimentaires;
 
 RS 813.12
 
@@ -623,6 +625,12 @@ RS 813.12
 817.02
 
 Denrées alimentaires et objets usuels
+
+2.
+
+de l’environnement, la conformité de la détention animale aux besoins
+de l’espèce ou la sécurité des denrées alimentaires,
+la mention des propriétés caractérisant les produits d’une certaine catégorie de denrées alimentaires;
 
 c.
 
@@ -646,15 +654,15 @@ alimentaire possède une valeur qui dépasse sa vraie nature;
 f.
 
 les indications ou les présentations de toute nature pouvant prêter à confusion avec des désignations protégées par l’ordonnance du 28 mai 1997 sur
-les AOP et les IGP21, par l’ordonnance du 2 septembre 2015 sur les AOP et
-les IGP non agricoles22, par une législation cantonale analogue ou par un
+les AOP et les IGP22, par l’ordonnance du 2 septembre 2015 sur les AOP et
+les IGP non agricoles23, par une législation cantonale analogue ou par un
 traité international liant la Suisse;
 
 g.
 
 les références propres à susciter chez le consommateur de fausses idées sur
 la provenance au sens de la loi du 28 août 1992 sur la protection des
-marques23;
+marques24;
 
 h.
 
@@ -683,12 +691,10 @@ maximales
 
 En cas de non-respect des valeurs maximales, les denrées alimentaires ne peuvent
 faire l’objet d’une transformation ultérieure ou être mélangées pour remédier au
-dépassement des valeurs maximales que si les bonnes pratiques sont respectées ou si
-cela est prévu par la législation alimentaire.
 
-21
 22
 23
+24
 
 10
 
@@ -698,9 +704,11 @@ RS 232.11
 
 Denrées alimentaires et objets usuels. O
 
-Art. 14
-
 817.02
+
+dépassement des valeurs maximales que si les bonnes pratiques sont respectées ou si
+cela est prévu par la législation alimentaire.
+Art. 14
 
 Denrées alimentaires spécifiées
 
@@ -753,19 +761,20 @@ de modifications significatives de la composition ou de la structure de
 la denrée alimentaire affectant sa valeur nutritionnelle, son métabolisme
 ou sa teneur en substances indésirables;
 
-e.
-
-les denrées alimentaires qui se composent d’animaux ou de leurs parties, ou
-qui sont isolées ou fabriquées à partir d’animaux ou de leurs parties; sont exceptées les denrées alimentaires issues d’animaux élevés par des pratiques
-de reproduction traditionnelles avant le 15 mai 1997, pour autant que ces
 11
 
 817.02
 
 Denrées alimentaires et objets usuels
 
+e.
+
+les denrées alimentaires qui se composent d’animaux ou de leurs parties, ou
+qui sont isolées ou fabriquées à partir d’animaux ou de leurs parties; sont exceptées les denrées alimentaires issues d’animaux élevés par des pratiques
+de reproduction traditionnelles avant le 15 mai 1997, pour autant que ces
 denrées alimentaires aient un historique d’utilisation sûre en tant que denrées
 alimentaires en Suisse;
+
 f.
 
 les denrées alimentaires qui se composent de cultures cellulaires ou tissulaires dérivées d’animaux, de végétaux, de micro-organismes, de champignons ou d’algues, ou qui sont isolées ou fabriquées à partir de ceux-ci;
@@ -814,14 +823,14 @@ en application de l’art. 27, al. 4, let. b, concernant les procédés et auxil
 2. additifs conformément aux dispositions émises par le DFI en application de l’art. 23, concernant les additifs dans ou sur les denrées alimentaires,
 3. arômes alimentaires conformément aux dispositions émises par le DFI
 en application de l’art. 23 concernant les arômes,
-4. solvants d’extraction destinés à être utilisés pour la production de denrées alimentaires ou d’ingrédients alimentaires conformément aux dispositions émises par le DFI en application de l’art. 27, al. 4, let. b, concernant les procédés et auxiliaires technologiques utilisés pour le
-traitement des denrées alimentaires.
+4. solvants d’extraction destinés à être utilisés pour la production de denrées alimentaires ou d’ingrédients alimentaires conformément aux dispositions émises par le DFI en application de l’art. 27, al. 4, let. b, con-
 
 Denrées alimentaires et objets usuels. O
 
-Art. 16
-
 817.02
+
+cernant les procédés et auxiliaires technologiques utilisés pour le traitement des denrées alimentaires.
+Art. 16
 
 Mise sur le marché
 
@@ -876,6 +885,12 @@ en vertu de l’art. 16 peuvent être ajoutées comme ingrédient à une denrée
 2 Les obligations liées à la nouvelle sorte de denrée alimentaire s’appliquent par
 analogie à la denrée alimentaire composée.
 
+13
+
+817.02
+
+Denrées alimentaires et objets usuels
+
 Art. 19
 
 Nouvelles connaissances sur la sécurité des nouvelles sortes
@@ -884,12 +899,6 @@ de denrées alimentaires
 Toute personne qui fabrique, transforme, importe ou met sur le marché une nouvelle
 sorte de denrée alimentaire doit communiquer sans délai et spontanément à l’OSAV
 les nouvelles connaissances sur la sécurité de la denrée alimentaire.
-
-13
-
-817.02
-
-Denrées alimentaires et objets usuels
 
 Section 3
 
@@ -953,17 +962,18 @@ d’une activité marginale, localisée et restreinte;
 g.
 
 les établissements dont les activités se limitent à la fabrication, à la transformation, au traitement, à l’entreposage ou à la remise de denrées alimentaires qui contiennent à la fois des produits d’origine végétale et des produits
-à base de viande, de la gélatine, du collagène, des estomacs traités, des vessies traitées, des boyaux traités, des cretons, des graisses animales fondues,
-des produits de la pêche transformés, des produits laitiers ou des ovoproduits;
-
-h.
-
-les établissements dont les activités se limitent à la fabrication, à la transformation, au traitement, à l’entreposage ou à la remise de produits de
-l’apiculture.
+à base de viande, de la gélatine, du collagène, des estomacs traités, des ves-
 
 Denrées alimentaires et objets usuels. O
 
 817.02
+
+sies traitées, des boyaux traités, des cretons, des graisses animales fondues,
+des produits de la pêche transformés, des produits laitiers ou des ovoproduits;
+h.
+
+les établissements dont les activités se limitent à la fabrication, à la transformation, au traitement, à l’entreposage ou à la remise de produits de
+l’apiculture.
 
 3 L’autorisation est délivrée si, pour l’activité concernée, les conditions détermi-
 
@@ -1015,7 +1025,6 @@ jonction est nécessaire à leur fabrication ou souhaitable à l’obtention d�
 3 Le DFI peut fixer des exigences supplémentaires auxquelles doivent satisfaire les
 
 micro-organismes.
-
 15
 
 817.02
@@ -1098,7 +1107,7 @@ Denrées alimentaires et objets usuels. O
 817.02
 
 c. il est effectué selon les données de la Norme générale du Codex pour les
-denrées alimentaires irradiées24 et du Code d’usages international recommandé pour le traitement des aliments par irradiation25 du Codex Alimentarius.
+denrées alimentaires irradiées25 et du Code d’usages international recommandé pour le traitement des aliments par irradiation26 du Codex Alimentarius.
 4 Le traitement par des rayonnements ionisants est autorisé uniquement s’il vise à
 
 garantir la sécurité des denrées alimentaires.
@@ -1150,9 +1159,9 @@ remises au consommateur est soumise à l’autorisation de l’OSAV.
 
 suivantes:
 a.
-24
-
 25
+
+26
 
 ils sont sûrs en l’état des connaissances scientifiques;
 
@@ -1171,16 +1180,16 @@ Denrées alimentaires et objets usuels
 b.
 
 ils sont conformes aux dispositions et aux exigences des lois suivantes:
-1. loi fédérale du 16 décembre 2005 sur la protection des animaux26,
+1. loi fédérale du 16 décembre 2005 sur la protection des animaux27,
 2. LPE,
 3. LGG,
-4. loi du 18 décembre 1970 sur les épidémies27,
-5. loi du 29 avril 1998 sur l’agriculture28,
-6. loi du 1er juillet 1966 sur les épizooties29;
+4. loi du 18 décembre 1970 sur les épidémies28,
+5. loi du 29 avril 1998 sur l’agriculture29,
+6. loi du 1er juillet 1966 sur les épizooties30;
 
 c.
 
-ils satisfont en sus aux exigences relatives au droit de l’environnement applicables à ces produits selon l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement30; font exception les produits qui sont issus
+ils satisfont en sus aux exigences relatives au droit de l’environnement applicables à ces produits selon l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement31; font exception les produits qui sont issus
 d’OGM.
 
 3 S’agissant des denrées alimentaires qui sont des OGM ou qui en contiennent,
@@ -1217,12 +1226,12 @@ s’avère que toute violation des principes énoncés aux art. 6 à 9 LGG peut
 
 remplit les exigences visées à l’al. 1, let. c.
 
-26
 27
-
 28
+
 29
 30
+31
 
 18
 
@@ -1470,7 +1479,7 @@ peut se passer d’une déclaration écrite si l’information du consommateur e
 d’une autre manière.
 2 Dans chaque cas, il faut cependant indiquer par écrit:
 
-31
+32
 
 a.
 
@@ -1485,7 +1494,7 @@ durant la fabrication (art. 36, al. 1, let. h);
 
 c.
 
-les informations prévues dans l’ordonnance du 26 novembre 2003 sur la déclaration31.
+les informations prévues dans l’ordonnance du 26 novembre 2003 sur la déclaration32.
 
 RS 916.51
 
@@ -1642,11 +1651,11 @@ Produits biocides dans et sur les objets usuels
 1 Les objets usuels ne peuvent être traités avec des produits biocides et des produits
 
 biocides ne peuvent leur être délibérément incorporés que si les substances actives
-de ces produits figurent sur les listes de l’annexe 1 ou 2 OPBio32 pour le domaine
+de ces produits figurent sur les listes de l’annexe 1 ou 2 OPBio33 pour le domaine
 d’utilisation correspondant.
 2 Les objets usuels qui contiennent des produits biocides ou qui sont traités avec de
 
-tels produits sont soumis par analogie aux art. 31 à 31b et 62c OPBio.33
+tels produits sont soumis par analogie aux art. 31 à 31b et 62c OPBio.34
 3 Le DFI soumet à des restrictions plus strictes l’utilisation de produits biocides pour
 
 les produits cosmétiques et les jouets.
@@ -1682,8 +1691,8 @@ et ne peut être induit en erreur.
 lénitives ou préventives (par ex. des propriétés médicinales ou thérapeutiques, des
 effets désinfectants ou anti-inflammatoires).
 
-32
 33
+34
 
 24
 
@@ -1876,7 +1885,7 @@ Exigences auxquelles doivent satisfaire les substances
 
 1 Il est interdit d’utiliser dans des produits cosmétiques les substances figurant à
 
-l’annexe II en lien avec les autres annexes du règlement (CE) no 1223/200934.
+l’annexe II en lien avec les autres annexes du règlement (CE) no 1223/200935.
 2 L’utilisation des substances mentionnées à l’annexe III en relation avec les autres
 
 annexes du règlement (CE) no 1223/2009 n’est admise qu’avec les restrictions
@@ -1897,7 +1906,7 @@ d’utilisation fixées dans ce règlement.
 6 Les préambules des annexes II à VI du règlement (CE) no 1223/2009 sont appli-
 
 cables.
-34
+35
 
 Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre
 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59, dans la version en
@@ -2241,7 +2250,7 @@ Personne responsable
 
 1 Il y a lieu de désigner, pour chaque établissement du secteur alimentaire et du
 
-secteur des objets usuels, une personne responsable ayant une adresse professionnelle en Suisse (art. 2, al. 1, ch. 7).35
+secteur des objets usuels, une personne responsable ayant une adresse professionnelle en Suisse (art. 2, al. 1, ch. 7).36
 2 A défaut, la sécurité des produits dans l’établissement relève de la responsabilité de
 
 la direction de l’établissement ou de l’entreprise.
@@ -2263,7 +2272,7 @@ aux prescriptions de la législation alimentaire soient mis sur le marché.
 
 de la production.
 
-35
+36
 
 32
 
@@ -2332,7 +2341,7 @@ les mesures qui permettent d’exclure les effets préjudiciables sur les matiè
 
 Denrées alimentaires et objets usuels
 
-sont régies par le Code d’usages international recommandé du Codex Alimentarius36.
+sont régies par le Code d’usages international recommandé du Codex Alimentarius37.
 2 La garantie des bonnes pratiques d’hygiène comprend notamment:
 
 a.
@@ -2401,7 +2410,7 @@ volume de production.
 3 Aucun procédé selon l’al. 1 n’est requis:
 
 a.
-36
+37
 
 34
 
@@ -2493,7 +2502,7 @@ Denrées alimentaires et objets usuels
 
 a.
 
-tenir compte des codes des usages pertinents du Codex Alimentarius37;
+tenir compte des codes des usages pertinents du Codex Alimentarius38;
 
 b.
 
@@ -2525,7 +2534,7 @@ Analyses visant à détecter les agents zoonotiques
 
 Les établissements du secteur alimentaire qui procèdent eux-mêmes à des analyses
 visant à détecter des agents zoonotiques et qui font parallèlement l’objet d’un programme de surveillance au sens de l’art. 11, al. 2, de l’ordonnance du 16 décembre
-2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels38
+2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels39
 sont tenus:
 a.
 
@@ -2545,8 +2554,8 @@ Art. 83
 
 de la distribution:
 
-37
 38
+39
 
 36
 
@@ -2803,7 +2812,7 @@ Modalités d’importation
 1 Toute personne qui importe des denrées alimentaires soumises à des contrôles
 
 renforcés en vertu de l’annexe 1 ou 3 de l’ordonnance du 16 décembre 2016 sur
-l’exécution de la législation sur les denrées alimentaires (OELDAl)39 doit notifier
+l’exécution de la législation sur les denrées alimentaires (OELDAl)40 doit notifier
 par voie électronique à l’autorité compétente pour les contrôles officiels:
 a.
 
@@ -2819,13 +2828,13 @@ la nature du lot.
 Genève.
 3 Pour la notification, il y a lieu de compléter la partie I du formulaire figurant à
 
-l’annexe II du règlement (UE) no 669/200940 (document commun d’entrée; DCE) et
+l’annexe II du règlement (UE) no 669/200941 (document commun d’entrée; DCE) et
 de transmettre celui-ci à l’autorité d’exécution compétente du point d’entrée désigné,
 au moins un jour ouvrable avant l’arrivée du lot.
 4 La personne assujettie à l’obligation de déclarer ne doit déclarer les denrées ali-
 
 mentaires visées à l’al. 1 qu’après leur libération par l’OSAV en vue de la taxation
-au sens de l’art. 25 LD41.
+au sens de l’art. 25 LD42.
 5 Dans la déclaration en douane, elle doit indiquer le numéro du DCE et le montant
 
 des émoluments fixé par l’OSAV lors du contrôle.
@@ -2834,10 +2843,10 @@ des émoluments fixé par l’OSAV lors du contrôle.
 officiels:
 a.
 
-39
 40
-
 41
+
+42
 
 40
 
@@ -2874,16 +2883,16 @@ Documents requis
 1 Les denrées alimentaires soumises à des contrôles renforcés en vertu de l’art. 90,
 
 al. 1, ne peuvent être importées en Suisse que sur présentation du document correspondant à la partie II du formulaire figurant à l’annexe II du règlement (UE)
-no 669/200942, complété par l’autorité compétente.
+no 669/200943, complété par l’autorité compétente.
 2 Les échantillonnages et analyses visés dans la partie II du formulaire de l’annexe II
 
 du règlement (UE) no 669/2009 doivent être effectués conformément au règlement
-(CE) no 401/200643 ou selon des procédés équivalents.
+(CE) no 401/200644 ou selon des procédés équivalents.
 3 Les denrées alimentaires soumises à des contrôles renforcés en raison du risque
 
 élevé de contamination par les aflatoxines doivent être accompagnées non seulement
 du DCE mais aussi du certificat sanitaire et des résultats d’analyses visés à l’annexe
-II du règlement (UE) no 884/201444. Le certificat sanitaire doit être rempli, signé et
+II du règlement (UE) no 884/201445. Le certificat sanitaire doit être rempli, signé et
 vérifié par un représentant habilité de l’une des autorités compétentes visées à
 l’art. 5, par. 2, du règlement d’exécution mentionné.
 4 Le certificat d’exportation doit être rédigé dans l’une des langues officielles de la
@@ -2899,10 +2908,10 @@ Délégation de la compétence législative
 Le DFI détermine celles de ses dispositions administratives ou techniques que
 l’OSAV peut adapter régulièrement en fonction de l’évolution des connaissances
 scientifiques et techniques, et en fonction des législations adoptées par les principaux partenaires commerciaux de la Suisse.
-42
 43
-
 44
+
+45
 
 Voir note de bas de page relative à l’art. 90, al. 3.
 Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des
@@ -2943,7 +2952,7 @@ Abrogation et modification d’autres actes
 
 1 L’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets
 
-usuels45 est abrogée.
+usuels46 est abrogée.
 2 La modification d’autres actes est réglée en annexe.
 
 Art. 95
@@ -2973,14 +2982,14 @@ d.
 
 à la désignation d’une personne responsable ayant une adresse professionnelle en Suisse si la personne responsable avait auparavant une adresse professionnelle ou son domicile à l’étranger (art. 73, al. 1);
 
-e.46 …
+e.47 …
 1bis Un délai transitoire de trois ans à compter de l’entrée en vigueur de la présente
-ordonnance s’applique aux dispositions relatives à l’importation de denrées alimentaires soumises à des contrôles renforcés (art. 90 et 91).47
-
-45
+ordonnance s’applique aux dispositions relatives à l’importation de denrées alimentaires soumises à des contrôles renforcés (art. 90 et 91).48
 
 46
+
 47
+48
 
 42
 
@@ -3037,9 +3046,9 @@ Annexe
 
 Modification d’autres actes
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…48
+…49
 
-48
+49
 
 44
 
