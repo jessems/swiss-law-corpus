@@ -4,8 +4,8 @@ sr: "935.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/124"
 title: "Verordnung vom 30. Januar 2019 über das Bergführerwesen und das Anbieten weiterer Risikoaktivitäten (Risikoaktivitätenverordnung)"
 lang: "de"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/124/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-124-20190501-de-pdf-a.pdf"
+version: "2019-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/124/20191015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-124-20191015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ weiterer Risikoaktivitäten
 935.911
 
 (Risikoaktivitätenverordnung)
-vom 30. Januar 2019 (Stand am 1. Mai 2019)
+vom 30. Januar 2019 (Stand am 15. Oktober 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 4 Absatz 2, 5 Absatz 2, 6 Absatz 2, 7 Absatz 4,
@@ -166,13 +166,11 @@ b.
 
 ausländische Fähigkeitsausweise, die vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) als gleichwertig anerkannt sind;
 
-c.
-
-das Diplom für Bergführerinnen und Bergführer der Internationalen Vereinigung für Bergführerverbände (IVBV).
-
+c.4 ein von der Internationalen Vereinigung für Bergführerverbände (IVBV) anerkanntes Diplom als Bergführerin oder Bergführer.
 3 Die Bewilligung für Bergführerinnen und Bergführer berechtigt zum Durchführen
 
-von Canyoning, sofern die Bergführerin oder der Bergführer über eine Zusatzausbildung des Schweizer Bergführerverbands (SBV) oder der IVBV verfügt.
+von Canyoning, sofern die Bergführerin oder der Bergführer über eine Zusatzausbildung des Schweizer Bergführerverbands (SBV) oder über ein durch die IVBV
+anerkanntes Diplom verfügt.5
 Art. 5
 
 Bergführer-Aspirantinnen und -Aspiranten
@@ -196,9 +194,9 @@ Verordnung.
 
 3 Die Bewilligung für Bergführer-Aspirantinnen und -Aspiranten berechtigt zum
 
-Durchführen von Canyoning, sofern die Bergführer-Aspirantin oder der BergführerAspirant über eine Zusatzausbildung des SBV oder der IVBV verfügt und die Aktivität unter der direkten oder indirekten Aufsicht und der Mitverantwortung einer
-Bergführerin oder eines Bergführers mit einer Bewilligung nach Artikel 4 Absatz 3
-durchgeführt wird.
+Durchführen von Canyoning, sofern die Bergführer-Aspirantin oder der BergführerAspirant über eine Zusatzausbildung des SBV oder über ein durch die IVBV anerkanntes Diplom verfügt und die Aktivität unter der direkten oder indirekten Aufsicht
+und der Mitverantwortung einer Bergführerin oder eines Bergführers mit einer
+Bewilligung nach Artikel 4 Absatz 3 durchgeführt wird.6
 Art. 6
 
 Kletterlehrerinnen und Kletterlehrer
@@ -207,6 +205,11 @@ Kletterlehrerinnen und Kletterlehrer
 
 von Kundinnen und Kunden im Rahmen von Aktivitäten nach Artikel 3 Absatz 1
 Buchstabe h, sofern der sichere Zu- oder Abstieg:
+
+4
+5
+6
+
 a.
 
 kein Gehen am kurzen Seil erfordert;
@@ -215,24 +218,27 @@ b.
 
 keine Überquerung von Gletschern erfordert; und
 
+Berichtigung vom 15. Okt. 2019 (AS 2019 3159).
+Berichtigung vom 15. Okt. 2019 (AS 2019 3159).
+Berichtigung vom 15. Okt. 2019 (AS 2019 3159).
+
+3
+
+935.911
 c.
+
+Dienstleistungsgewerbe
 
 keine Verwendung von technischen Hilfsmitteln wie Pickel oder Steigeisen
 erfordert.
 
 2 Die Bewilligung wird erteilt, sofern die Kletterlehrerin oder der Kletterlehrer:
 
-3
-
-935.911
-
-Dienstleistungsgewerbe
-
 a.
 
 «Kletterlehrerin mit eidgenössischem Fachausweis» oder «Kletterlehrer mit
 eidgenössischem Fachausweis» nach Artikel 43 des Berufsbildungsgesetzes
-vom 13. Dezember 20024 (BBG) ist oder einen vom SBFI als gleichwertig
+vom 13. Dezember 20027 (BBG) ist oder einen vom SBFI als gleichwertig
 anerkannten ausländischen Fähigkeitsausweis erworben hat;
 
 b.
@@ -260,6 +266,11 @@ Schneesportlehrerinnen und Schneesportlehrer
 
 Begleiten von Kundinnen und Kunden im Rahmen von Aktivitäten nach Artikel 3
 Absatz 1 Buchstaben c–e, sofern:
+
+7
+
+4
+
 a.
 
 die Tour höchstens den folgenden Schwierigkeitsgraden entspricht:
@@ -278,22 +289,19 @@ keine weiteren technischen Hilfsmittel wie Pickel, Steigeisen oder Seile
 verwendet werden müssen, um die Sicherheit der Kundinnen und Kunden zu
 gewährleisten.
 
-2 Dem Abschluss als «Schneesportlehrerin mit eidgenössischem Fachausweis» oder
-
-«Schneesportlehrer mit eidgenössischem Fachausweis» gleichgestellt sind:
-a.
-
-4
-
-4
-
-altrechtliche Patente nach Anhang 4 Ziffer 3, sofern die Inhaberin oder der
-Inhaber die Aktivität regelmässig ausgeübt hat und eine ausreichende Weiterbildung nachweist;
 SR 412.10
 
 Risikoaktivitätenverordnung
 
 935.911
+
+2 Dem Abschluss als «Schneesportlehrerin mit eidgenössischem Fachausweis» oder
+
+«Schneesportlehrer mit eidgenössischem Fachausweis» gleichgestellt sind:
+a.
+
+altrechtliche Patente nach Anhang 4 Ziffer 3, sofern die Inhaberin oder der
+Inhaber die Aktivität regelmässig ausgeübt hat und eine ausreichende Weiterbildung nachweist;
 
 b.
 
@@ -337,7 +345,7 @@ Steigeisen oder Seile verwendet werden müssen, um die Sicherheit der Kundinnen 
 a.
 
 «Wanderleiterin mit eidgenössischem Fachausweis» oder «Wanderleiter mit
-eidgenössischem Fachausweis» nach Artikel 43 BBG5 ist;
+eidgenössischem Fachausweis» nach Artikel 43 BBG8 ist;
 
 b.
 
@@ -347,6 +355,9 @@ Gewähr für die Einhaltung der Pflichten nach dem Gesetz und dieser Verordnung 
 
 Abschluss als «Wanderleiterin mit eidgenössischem Fachausweis» oder
 «Wanderleiter mit eidgenössischem Fachausweis» nach Artikel 43 BBG gleichgestellt sind:
+
+8
+
 a.
 
 ausländische Fähigkeitsausweise, die vom SBFI als gleichwertig anerkannt
@@ -357,23 +368,6 @@ b.
 ein von der «Union of International Mountain Leader Associations»
 (UIMLA) anerkanntes Diplom als «International Mountain Leader» (IML).
 
-4 Die
-
-Bewilligung für Wanderleiterinnen und Wanderleiter berechtigt zusätzlich
-zum Begleiten von Kundinnen und Kunden im Rahmen von Aktivitäten nach Artikel 3 Absatz 1 Buchstabe b, sofern:
-
-5
-
-a.
-
-die Alpinwanderung höchstens dem Schwierigkeitsgrad T4 nach Anhang 2
-Ziffer 1 entspricht;
-
-b.
-
-die Wanderleiterin oder der Wanderleiter über eine vom Berufsverband
-Schweizer Wanderleiter oder dem SBV angebotene oder anerkannte Zusatz-
-
 SR 412.10
 
 5
@@ -382,8 +376,21 @@ SR 412.10
 
 Dienstleistungsgewerbe
 
-ausbildung verfügt, die den Bereich Sicherheit und Risikomanagement beim
+4 Die
+
+Bewilligung für Wanderleiterinnen und Wanderleiter berechtigt zusätzlich
+zum Begleiten von Kundinnen und Kunden im Rahmen von Aktivitäten nach Artikel 3 Absatz 1 Buchstabe b, sofern:
+a.
+
+die Alpinwanderung höchstens dem Schwierigkeitsgrad T4 nach Anhang 2
+Ziffer 1 entspricht;
+
+b.
+
+die Wanderleiterin oder der Wanderleiter über eine vom Berufsverband
+Schweizer Wanderleiter oder dem SBV angebotene oder anerkannte Zusatzausbildung verfügt, die den Bereich Sicherheit und Risikomanagement beim
 Alpinwandern bis T4 abdeckt;
+
 c.
 
 die Voraussetzungen von Absatz 1 Buchstaben b und c eingehalten werden.
@@ -408,7 +415,7 @@ ten:
 a.
 
 «Kanulehrerin mit eidgenössischem Fachausweis» oder «Kanulehrer mit
-eidgenössischem Fachausweis» nach Artikel 43 BBG6 ist oder einen vom
+eidgenössischem Fachausweis» nach Artikel 43 BBG9 ist oder einen vom
 SBFI als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat;
 
 b.
@@ -429,15 +436,7 @@ Die Bewilligung für Anbieter nach Artikel 6 des Gesetzes berechtigt zum Begleit
 von Kundinnen und Kunden im Rahmen von Aktivitäten nach Artikel 3 Absatz 1,
 für welche die Anbieter zertifiziert sind.
 
-3. Abschnitt: Zertifizierung
-Art. 11
-
-Zertifizierungsstelle
-
-Die Zertifizierung von Betrieben, die Aktivitäten nach Artikel 3 Absatz 1 anbieten,
-muss durch eine vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) anerkannte Zertifizierungsstelle vorgenommen werden.
-
-6
+9
 
 6
 
@@ -445,9 +444,16 @@ SR 412.10
 
 Risikoaktivitätenverordnung
 
-Art. 12
-
 935.911
+
+3. Abschnitt: Zertifizierung
+Art. 11
+
+Zertifizierungsstelle
+
+Die Zertifizierung von Betrieben, die Aktivitäten nach Artikel 3 Absatz 1 anbieten,
+muss durch eine vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) anerkannte Zertifizierungsstelle vorgenommen werden.
+Art. 12
 
 Anerkennung von Zertifizierungsstellen durch das VBS
 
@@ -455,13 +461,13 @@ Anerkennung von Zertifizierungsstellen durch das VBS
 
 a.
 
-nach der Norm EN ISO/IEC 17021-1:20157 zertifizieren;
+nach der Norm EN ISO/IEC 17021-1:201510 zertifizieren;
 
 b.
 
 als Sicherheitsmanagementsystem die ISO-Normen 21101:2014 «Adventure
-tourism – Safety management systems – Requirements»8 und 21103:2014
-«Adventure tourism – Information for participants»9 sowie den dazu gehörenden technischen Bericht ISO/TR 21102:2013 «Adventure tourism – Leaders – Personnel competence»10 verwenden;
+tourism – Safety management systems – Requirements»11 und 21103:2014
+«Adventure tourism – Information for participants»12 sowie den dazu gehörenden technischen Bericht ISO/TR 21102:2013 «Adventure tourism – Leaders – Personnel competence»13 verwenden;
 
 c.
 
@@ -487,19 +493,39 @@ nungsvoraussetzungen nicht mehr erfüllt, so nimmt das VBS die nötigen Abkläru
 hen, wenn die Anerkennungsvoraussetzungen nicht mehr erfüllt sind. In leichten
 Fällen kann das VBS bis zur Behebung der Mängel die Anerkennung mit Auflagen
 versehen oder an Bedingungen knüpfen.
+10
+
+11
+
+12
+
+13
+
+Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+Die Normen kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+Der technische Bericht kann kostenlos eingesehen und gegen Bezahlung bezogen werden
+bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+
+7
+
+935.911
 Art. 13
+
+Dienstleistungsgewerbe
 
 Anforderungen an die Zertifizierung
 
 1 Die Mindestanforderungen an eine Zertifizierung nach Artikel 6 Absatz 1 Buch-
 
 stabe a des Gesetzes sind erfüllt, wenn:
-
-7
-8
-9
-10
-
 a.
 
 das Sicherheitsmanagementsystem des Betriebs auf den Normen nach Artikel 12 Absatz 1 Buchstabe b beruht;
@@ -508,22 +534,7 @@ b.
 
 der Betrieb gestützt auf die Musterrisikoanalysen nach Anhang 5 die notwendigen Massnahmen ergreift, um das Schutzziel nach Absatz 2 zu erreichen;
 
-Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
-Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-Die Normen kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
-Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
-Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-Der technische Bericht kann kostenlos eingesehen oder gegen Bezahlung bezogen werden
-bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur;
-www.snv.ch.
-
-7
-
-935.911
 c.
-
-Dienstleistungsgewerbe
 
 für die Durchführung von Aktivitäten nach Artikel 3 Absatz 1 nur Leitungsund Hilfspersonen eingesetzt werden, die über einen anerkannten Fähigkeitsausweis nach Artikel 15 verfügen.
 
@@ -556,14 +567,16 @@ Hilfspersonen
 1 Das BASPO anerkennt in- und ausländische Fähigkeitsausweise für Leitungs- und
 
 Hilfspersonen (Art. 13 Abs. 1 Bst. c), sofern die Fähigkeitsausweise unter Beachtung der folgenden Anforderungen ausgestellt wurden:
+
+8
+
 a.
 
 Die Person hat eine Prüfung absolviert und vor Beginn der Prüfung eine ausreichende Praxiserfahrung nachgewiesen.
 
 b.
 
-Die Prüfung fand in Theorie und Praxis statt und umfasste die Kontrolle
-sicherheitsrelevanter Kenntnisse und Fähigkeiten.
+Die Prüfung fand in Theorie und Praxis statt und umfasste die Kontrolle sicherheitsrelevanter Kenntnisse und Fähigkeiten.
 
 c.
 
@@ -575,7 +588,11 @@ Die Prüfung wurde von zwei Fachpersonen abgenommen, wobei mindestens
 eine Fachperson weder Arbeitgeber war noch die Ausbildung durchgeführt
 hatte.
 
+Risikoaktivitätenverordnung
+
 e.
+
+935.911
 
 Die Abschlüsse entsprechen den Anforderungen eines repräsentativen, gesamtschweizerisch tätigen Branchenverbands oder einer staatlichen Organisation.
 
@@ -587,13 +604,7 @@ Die Abschlüsse entsprechen den Anforderungen eines repräsentativen, gesamtschw
 
 entziehen, wenn die Anerkennungsvoraussetzungen nicht mehr erfüllt sind. In leichten Fällen kann das BASPO bis zur Behebung der Mängel die Anerkennung mit
 Auflagen versehen oder an Bedingungen knüpfen.
-8
-
-Risikoaktivitätenverordnung
-
 Art. 16
-
-935.911
 
 Sicherheitskonzepte und Sicherheitsüberprüfungen
 
@@ -622,6 +633,12 @@ Erteilung der Bewilligung
 
 kantonalen Behörde am Wohnsitz oder Sitz einreichen. Hat die Person ihren Wohnsitz oder Sitz im Ausland, so hat sie das Gesuch bei der kantonalen Behörde am Ort
 ihrer hauptsächlichen Tätigkeit einzureichen.
+9
+
+935.911
+
+Dienstleistungsgewerbe
+
 2 Das Gesuch muss die Angaben und Unterlagen nach Anhang 1 enthalten.
 3 Die Kantone können verlangen, dass ein von ihnen erstelltes Gesuchsformular
 
@@ -637,12 +654,6 @@ punkt, in dem das Gesuch vollständig vorliegt.
 6 Artikel 8 Absatz 2 und Artikel 9 Absatz 1 des Gesetzes gelten sinngemäss für
 
 Bergführer-Aspirantinnen und -Aspiranten, für Kletterlehrerinnen und Kletterlehrer,
-9
-
-935.911
-
-Dienstleistungsgewerbe
-
 für Wanderleiterinnen und Wanderleiter sowie für Leiterinnen und Leiter für Wildwasserfahrten.
 7 Im Übrigen richtet sich das Verfahren nach dem kantonalen Verfahrensrecht.
 
@@ -670,7 +681,7 @@ die Erfüllung der Versicherungspflicht nach Artikel 13 des Gesetzes bestätigen
 a.
 
 eine geltende Zertifizierung nachweisen; läuft die Bewilligung während dem
-dreijährigen Zertifizierungszyklus gemäss der Norm EN ISO/IEC 170211:201511 ab, so wird die Bewilligung bis zum Ende des Zertifizierungszyklus kostenlos verlängert, wenn ein bestandenes Überwachungsaudit vorgelegt wird;
+dreijährigen Zertifizierungszyklus gemäss der Norm EN ISO/IEC 170211:201514 ab, so wird die Bewilligung bis zum Ende des Zertifizierungszyklus kostenlos verlängert, wenn ein bestandenes Überwachungsaudit vorgelegt wird;
 
 b.
 
@@ -678,7 +689,19 @@ die Erfüllung der Versicherungspflicht nach Artikel 13 des Gesetzes bestätigen
 
 3 Im Übrigen findet Artikel 18 auf das Verfahren Anwendung.
 
+14
+
+10
+
+Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+
+Risikoaktivitätenverordnung
+
 Art. 20
+
+935.911
 
 Meldung von Änderungen
 
@@ -705,17 +728,6 @@ Verzeichnis der Bewilligungen
 
 Artikeln 4–10.
 2 Das Verzeichnis enthält folgende Daten:
-
-11
-
-10
-
-Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
-Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-
-Risikoaktivitätenverordnung
-
-935.911
 
 a.
 
@@ -773,6 +785,13 @@ die Informationspflicht verletzt wird.
 2 Besteht Aussicht auf Behebung des Mangels, so setzt die Behörde eine angemes-
 
 sene Frist zu dessen Behebung an. Diese kann in begründeten Fällen erstreckt werden.
+
+11
+
+935.911
+
+Dienstleistungsgewerbe
+
 3 Besteht keine Aussicht auf Behebung des Mangels, sodass eine Fortsetzung der
 
 Aktivität nicht zu verantworten ist, untersagt die Behörde das Anbieten der Aktivität
@@ -796,12 +815,6 @@ b.
 
 für den Entzug einer Bewilligung: höchstens 200 Franken.
 
-11
-
-935.911
-
-Dienstleistungsgewerbe
-
 2 Ist die Prüfung von Dokumenten oder der Entzug einer Bewilligung mit ausserge-
 
 wöhnlichem Aufwand verbunden, so wird eine Gebühr von höchstens 100 Franken
@@ -812,7 +825,7 @@ die Anerkennung von ausländischen Diplomen und Ausweisen werden gesondert
 berechnet und zusätzlich zu den Gebührenansätzen in Rechnung gestellt.
 4 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200412.
+8. September 200415.
 
 3. Kapitel: Versicherungs- und Informationspflicht
 Art. 24
@@ -833,16 +846,25 @@ b.
 
 ein Sperrkonto bei einer Bank in der Höhe von 5 Millionen Franken.
 
-3 Das
+3 Das Versicherungsunternehmen oder die Bank muss über die Zulassung der zu-
 
-Versicherungsunternehmen oder die Bank muss über die Zulassung der
-zuständigen Aufsichtsbehörde verfügen.
-
+ständigen Aufsichtsbehörde verfügen.
 4 Artikel 13 des Gesetzes ist auch auf Bergführer-Aspirantinnen und -Aspiranten,
 
 Kletterlehrerinnen und Kletterlehrer, Wanderleiterinnen und Wanderleiter sowie auf
 Leiterinnen und Leiter für Wildwasserfahrten anwendbar.
+
+15
+
+12
+
+SR 172.041.1
+
+Risikoaktivitätenverordnung
+
 Art. 25
+
+935.911
 
 Informationspflicht
 
@@ -864,15 +886,6 @@ im Internetauftritt.
 Art. 26
 Die Kantone können auf ihrem Gebiet Touren und Abfahrten in einem Inventar
 zusammenfassen, das die für das Anbieten der jeweiligen Tour oder Abfahrt notwendige Ausbildung bezeichnet.
-12
-
-12
-
-SR 172.041.1
-
-Risikoaktivitätenverordnung
-
-935.911
 
 5. Kapitel: Anwendbarkeit der Strafbestimmungen des Gesetzes
 Art. 27
@@ -885,7 +898,7 @@ Art. 28
 
 Aufhebung eines anderen Erlasses
 
-Die Risikoaktivitätenverordnung vom 30. November 201213 wird aufgehoben.
+Die Risikoaktivitätenverordnung vom 30. November 201216 wird aufgehoben.
 Art. 29
 
 Übergangsbestimmungen
@@ -896,29 +909,38 @@ Geltungsdauer gültig.
 2 Die im Zeitpunkt des Inkrafttretens der Verordnung zertifizierten Anbieter nach
 
 Artikel 6 des Gesetzes können bis zum Ende des Zertifizierungszyklus eine Bewilligung nach bisherigem Recht beantragen.
-3 Fähigkeitsausweise, die im Rahmen der Zertifizierung nach bisherigem Recht von
 
-der Stiftung «Safety in adventures» auf der Ausbildungsliste vom 30. November
-201814 aufgeführt sind, genügen den Anforderungen von Artikel 13 Absatz 1 Buchstabe c.
-Art. 30
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Mai 2019 in Kraft.
-
-13
-14
+16
 
 [AS 2013 447, 2014 2767]
-Die Ausbildungsliste ist kostenlos einsehbar unter:
-www.baspo.admin.ch > Aktuell > Themen (Dossiers) > Gesetz über Risikoaktivitäten >
-Merkblätter und Links.
 
 13
 
 935.911
 
 Dienstleistungsgewerbe
+
+3 Fähigkeitsausweise, die im Rahmen der Zertifizierung nach bisherigem Recht von
+
+der Stiftung «Safety in adventures» auf der Ausbildungsliste vom 30. November
+201817 aufgeführt sind, genügen den Anforderungen von Artikel 13 Absatz 1 Buchstabe c.
+Art. 30
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Mai 2019 in Kraft.
+
+17
+
+14
+
+Die Ausbildungsliste ist kostenlos einsehbar unter:
+www.baspo.admin.ch > Aktuell > Themen (Dossiers) > Gesetz über Risikoaktivitäten >
+Merkblätter und Links.
+
+935.911
+
+Risikoaktivitätenverordnung
 
 Anhang 1
 (Art. 18 Abs. 2 und 20 Bst. a)
@@ -945,12 +967,9 @@ Wohn- und Zustelladresse;
 
 2 Dem Gesuch müssen folgende Unterlagen beigelegt werden:
 
-14
-
 a.
 
-Kopie des Niederlassungsausweises, einer Aufenthaltsbewilligung oder
-eines aktuellen Reisedokumentes, gegebenenfalls mit Visum;
+Kopie des Niederlassungsausweises, einer Aufenthaltsbewilligung oder eines aktuellen Reisedokumentes, gegebenenfalls mit Visum;
 
 b.
 
@@ -961,9 +980,7 @@ c.
 
 für Bergführerinnen und Bergführer, Kletterlehrerinnen und Kletterlehrer,
 Schneesportlehrerinnen und Schneesportlehrer, Wanderleiterinnen und
-Wanderleiter sowie für Leiterinnen und Leiter Wildwasserfahrten: eine
-Kopie des Fachausweises oder eines Ausweises über eine als gleichwertig
-anerkannte Ausbildung;
+Wanderleiter sowie für Leiterinnen und Leiter Wildwasserfahrten: eine Kopie des Fachausweises oder eines Ausweises über eine als gleichwertig anerkannte Ausbildung;
 
 d.
 
@@ -975,8 +992,7 @@ e.
 
 für Bergführerinnen und Bergführer und Bergführer-Aspirantinnen und
 -Aspiranten, die eine Bewilligung für Canyoning nach Artikel 4 Absatz 3
-und Artikel 5 Absatz 3 beantragen: eine Kopie des Ausweises über eine
-anerkannte Zusatzausbildung des SBV oder der IVBV;
+und Artikel 5 Absatz 3 beantragen: eine Kopie des Ausweises über eine anerkannte Zusatzausbildung des SBV oder der IVBV;
 
 f.
 
@@ -989,9 +1005,11 @@ g.
 für Wanderleiterinnen und Wanderleiter, die eine Bewilligung für Alpinwanderungen nach Artikel 8 Absatz 4 beantragen: eine Kopie des Ausweises
 über eine vom Berufsverband Schweizer Wanderleiter anerkannte Zusatzausbildung.
 
-Risikoaktivitätenverordnung
+15
 
 935.911
+
+Dienstleistungsgewerbe
 
 2. Angaben und Unterlagen für juristische Personen und Einzelfirmen
 1 Das Gesuch muss folgende Angaben enthalten:
@@ -1014,6 +1032,8 @@ verantwortliche Person.
 
 2 Dem Gesuch sind folgende Unterlagen beizulegen:
 
+16
+
 a.
 
 bei juristischen Personen mit Sitz in der Schweiz: ein Handelsregisterauszug, der nicht älter als zwei Monate ist;
@@ -1026,22 +1046,18 @@ c.
 
 eine gültige Zertifizierung nach Artikel 13.
 
-15
+Risikoaktivitätenverordnung
 
 935.911
-
-Dienstleistungsgewerbe
 
 Anhang 2
 (Art. 3 Abs. 1 Bst. b–e, 7 Abs. 1 Bst. a, 8 Abs. 1 Bst. a und 4 Bst. a)
 
 Schwierigkeitsgrade für Ski- und Schneeschuhtouren,
 Variantenabfahrten sowie Alpinwanderungen
-Für diese Verordnung gelten die in folgenden Skalen15 festgelegten Schwierigkeitsgrade:
+Für diese Verordnung gelten die in folgenden Skalen18 festgelegten Schwierigkeitsgrade:
 
-15
-
-16
+18
 
 1.
 
@@ -1059,9 +1075,11 @@ Die Skalen sind kostenlos einsehbar unter:
 www.baspo.admin.ch > Aktuell > Themen (Dossiers) > Gesetz über Risikoaktivitäten >
 Merkblätter und Links.
 
+17
+
 935.911
 
-Risikoaktivitätenverordnung
+Dienstleistungsgewerbe
 
 Anhang 3
 (Art. 3 Abs. 1 Bst. j und k)
@@ -1137,11 +1155,11 @@ Ausfahrten
 
 Wildwasser VI: Grenze der Befahrbarkeit
 Im Allgemeinen nicht befahrbar, bei bestimmten Wasserständen eventuell befahrbar
-17
+18
 
 935.911
 
-Dienstleistungsgewerbe
+Risikoaktivitätenverordnung
 
 Anhang 4
 (Art. 4 Abs. 2 Bst. a, 6 Abs. 3 und 7 Abs. 2 Bst. a)
@@ -1150,8 +1168,7 @@ Altrechtliche Patente
 1. Bergführerinnen und Bergführer
 1.
 
-Bündner Bergführerpatent, das vor dem 26. November 2000 erworben
-wurde;
+Bündner Bergführerpatent, das vor dem 26. November 2000 erworben wurde;
 
 2.
 
@@ -1166,9 +1183,6 @@ Abschluss als «SBV Kletterlehrerin» oder «SBV Kletterlehrer», der vor dem
 31. Dezember 2011 erworben wurde.
 
 3. Schneesportlehrerinnen und Schneesportlehrer
-
-18
-
 1.
 
 Bündner Skilehrerpatent, das vor dem 26. November 2000 erworben wurde;
@@ -1196,15 +1210,18 @@ Walliser Skilehrer-Diplom, das vor dem 31. Dezember 2003 erworben wurde;
 Waadtländer Skilehrerpatent, das vor dem 25. September 1996 erworben
 wurde.
 
-Risikoaktivitätenverordnung
+19
 
 935.911
+
+Dienstleistungsgewerbe
+
 Anhang 5
 (Art. 13 Abs. 1 Bst. b)
 
 Musterrisikoanalysen
 1. Für Zertifizierungen sind die folgenden Musterrisikoanalysen der Institution nach
-Artikel 1616 beizuziehen:
+Artikel 1619 beizuziehen:
 a.
 
 Bergsport vom 31. August 2018;
@@ -1228,15 +1245,9 @@ Bungee-Jumping vom 31. August 2018.
 2. Die Zertifizierung kann gestützt auf eine andere Risikoanalyse vorgenommen
 werden, sofern ein gleichwertiger Sicherheitsstandard garantiert ist.
 
-16
-
-Die Musterrisikoanalysen sind kostenlos einsehbar unter: www.baspo.admin.ch > Aktuell
-> Themen (Dossiers) > Gesetz über Risikoaktivitäten > Merkblätter und Links.
-
 19
-
-935.911
 
 20
 
-Dienstleistungsgewerbe
+Die Musterrisikoanalysen sind kostenlos einsehbar unter: www.baspo.admin.ch > Aktuell
+> Themen (Dossiers) > Gesetz über Risikoaktivitäten > Merkblätter und Links.
