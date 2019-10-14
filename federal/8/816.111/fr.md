@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordonnance du DFI du 22 mars 2017 sur le dossier électronique du patient (ODEP-DFI)"
 short: "ODEP-DFI"
 lang: "fr"
-version: "2019-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20190715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20190715-fr-pdf-a.pdf"
+version: "2019-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20191015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20191015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le dossier électronique du patient
 816.111
 
 (ODEP-DFI)
-du 22 mars 2017 (Etat le 15 juillet 2019)
+du 22 mars 2017 (Etat le 15 octobre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2, 10, al. 3 à 5, 11, 12, al. 4, 18, 19, 22, al. 2, 28, al. 5, 30, al. 2 et 3,
@@ -629,7 +629,8 @@ ATNA
 IHE IT Infrastructure
 Technical Framework,
 Volume 2a (ITI TF-2a),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 Authenticate Node
 [ITI-19]
@@ -637,7 +638,7 @@ Authenticate Node
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
 Record Audit Event
 [ITI-20]
@@ -648,7 +649,8 @@ Maintain Time [ITI-1]
 IHE IT Infrastructure
 Technical Framework,
 Volume 2a (ITI TF-2a),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 HPD
 
@@ -662,6 +664,7 @@ July 24, 2018
 PDQv3
 
 15
+
 16
 
 17
@@ -676,7 +679,7 @@ Non
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
 Provider Information
 Delta Download
@@ -686,15 +689,17 @@ Patient Demographics
 IHE IT Infrastructure
 Technical Framework, Query HL7 V3 [ITI-47]
 Volume 2b (ITI TF-2b),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019, en vigueur depuis le
-15 juil. 2019 (RO 2019 2075).
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019 (RO 2019 2075). Mise
+à jour par le ch. I de l’O de l’OFSP du 24 sept. 2019, en vigueur depuis le 15 oct. 2019
+(RO 2019 3075).
 Les profils d’intégration mentionnés peuvent être consultés gratuitement auprès de
 l’OFSP, Schwarzenburgstrasse 157, 3003 Berne, www.ehealth.admin.ch ou auprès d’IHE
 Suisse, Oberstrasse 222, 9014 Saint-Gall, www.ihe-suisse.ch. Les adaptations nationales
@@ -723,7 +728,8 @@ PIXv3
 IHE IT Infrastructure
 Technical Framework,
 Volume 2b (ITI TF-2b),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 Patient Identity Feed
 HL7 V3 [ITI-44]
@@ -731,7 +737,7 @@ HL7 V3 [ITI-44]
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
 PIXV3 Query [ITI-45]
 PIXV3 Update Notification [ITI-46]
@@ -744,7 +750,7 @@ Technical Framework, ment Set [ITI-92]
 à l’annexe 5
 Supplement Restricted
 de l’ODEP-DFI,
-Metadata Update, Reviversion 2
+Metadata Update, Reviédition 2
 sion 1.0, May 23, 2018
 
 SVS
@@ -753,14 +759,16 @@ IHE IT Infrastructure
 Retrieve Value Set
 Technical Framework, [ITI-48]
 Volume 2b (ITI TF-2b),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 XCA
 
 IHE IT Infrastructure
 Technical Framework,
 Volume 2b (ITI TF-2b),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 XCA-I
 
@@ -775,12 +783,13 @@ Cross Gateway Patient
 IHE IT Infrastructure
 Technical Framework, Discovery [ITI-55]
 Volume 2b (ITI TF-2b),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
 XDM
 
@@ -788,7 +797,8 @@ Distribute Document
 IHE IT Infrastructure
 Technical Framework, Set on Media [ITI-32]
 Volume 2b (ITI TF-2b),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 Non
 
@@ -798,12 +808,13 @@ Registry Stored Query
 IHE IT Infrastructure
 Technical Framework, [ITI-18]
 Volume 2a (ITI TF-2a),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
 10
 
@@ -815,7 +826,7 @@ Cross Gateway Query
 Complément 1
 à l’annexe 5
 Cross Gateway Retrieve de l’ODEP-DFI,
-version 2
+édition 2
 [ITI-39]
 
 816.111
@@ -831,7 +842,8 @@ Transactions
 IHE IT Infrastructure
 Technical Framework,
 Volume 2b (ITI TF-2b),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 Provide and Register
 Document Set-b [ITI-41]
@@ -856,7 +868,7 @@ cal Framework, Volume Imaging Document
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
 Retrieve Imaging Document Set [RAD-69]
 XDS Metadata IHE IT Infrastructure
@@ -869,21 +881,22 @@ Supplement XDS Metadata Update, Revision
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
 XUA
 
 Complément 1
 à l’annexe 5
 de l’ODEP-DFI,
-version 2
+édition 2
 
 2
 
 IHE IT Infrastructure
 Technical Framework,
 Volume 2b (ITI TF-2b),
-Revision 15.0, July 24, 2018
+Revision 15.0,
+July 24, 2018
 
 Authenticate User
 Get X-User Assertion
@@ -900,14 +913,14 @@ CH:ADR
 Complément 2.1 à l’annexe 5 de Authorization Decision Request
 l’ODEP-DFI, profil d’intégration (CH:ADR)
 de l’Authorization Decision
-Request (CH:ADR), version 2
+Request (CH:ADR), édition 2
 
 CH:ATC
 
 Complément 2.2 à l’annexe 5 de Retrieve ATNA Audit Event
 l’ODEP-DFI, profil d’intégration [ITI-81]
 de l’Audit Trail Consumption
-(CH:ATC), version 2
+(CH:ATC), édition 2
 IHE IT Infrastructure Technical
 Framework, Supplement Internet User Authorization (IUA),
 August 31, 2015
@@ -933,7 +946,7 @@ Complément 2.3 à l’annexe 5 de Community Information Query
 l’ODEP-DFI, profil d’intégration (CH:CIQ)
 du Community Portal Index
 Community Information Delta
-(CH:CPI), version 2
+(CH:CPI), édition 3
 Download (CH:CIDD)
 
 CH:PPQ
@@ -942,7 +955,7 @@ Complément 2.1 à l’annexe 5 de Privacy Policy Feed (CH:PPQ-1)
 l’ODEP-DFI, profil d’intégration Privacy Policy Retrieve
 du Privacy Policy Query
 (CH:PPQ-2)
-(CH:PPQ), version 2
+(CH:PPQ), édition 2
 
 12
 
