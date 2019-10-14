@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordinanza del 16 dicembre 2016 sulle derrate alimentari e gli oggetti d'uso"
 short: "ODerr"
 lang: "it"
-version: "2019-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20190716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20190716-it-pdf-a.pdf"
+version: "2019-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20191015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20191015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari e gli oggetti d’uso
 817.02
 
 (ODerr)
-del 16 dicembre 2016 (Stato 16 luglio 2019)
+del 16 dicembre 2016 (Stato 15 ottobre 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 20141 sulle derrate alimentari (LDerr);
@@ -399,7 +399,7 @@ Persone a cui si rilascia un’autorizzazione
 
 1 Le autorizzazioni sono rilasciate a persone con domicilio o sede sociale in Sviz-
 
-zera.
+zera.20
 2 I richiedenti stranieri devono designare una rappresentanza in Svizzera che richie-
 
 da l’autorizzazione e si assuma la responsabilità per il rispetto delle norme.
@@ -436,6 +436,10 @@ ufficiali della Confederazione o in inglese.
 
 periti esterni ed esigere ulteriori elementi di valutazione, in particolare un rapporto
 di analisi.
+
+20
+
+La correzione del 15 ott. 2019 concerne soltanto il testo francese (RU 2019 3157).
 
 7
 
@@ -529,7 +533,7 @@ e.
 
 i valori massimi per i residui e i contaminanti nelle derrate alimentari; a tal
 fine tiene conto delle richieste di cui all’articolo 11a capoverso 1
-dell’ordinanza del 18 maggio 200520 sui biocidi (OBioc).
+dell’ordinanza del 18 maggio 200521 sui biocidi (OBioc).
 
 5 Può emanare disposizioni speciali per la fabbricazione di derrate alimentari:
 
@@ -561,7 +565,7 @@ fabbricazione, modo di produzione, composizione, contenuto e conservazione della
 corrispondente derrata alimentare.
 2 In particolare sono vietati:
 
-20
+21
 
 a.
 
@@ -606,14 +610,14 @@ f.
 
 le indicazioni o le presentazioni di qualsiasi genere che possono dare origine
 a confusione con denominazioni protette secondo l’ordinanza del 28 maggio
-199721 DOP/IGP, l’ordinanza del 2 settembre 201522 DOP/IGP per prodotti
+199722 DOP/IGP, l’ordinanza del 2 settembre 201523 DOP/IGP per prodotti
 non agricoli, una legislazione cantonale analoga oppure un trattato internazionale vincolante per la Svizzera;
 
 g.
 
 i riferimenti che possono suscitare percezioni sbagliate nei consumatori per
 quanto concerne la provenienza di una derrata alimentare ai sensi della legge
-del 28 agosto 199223 sulla protezione dei marchi;
+del 28 agosto 199224 sulla protezione dei marchi;
 
 h.
 
@@ -646,9 +650,9 @@ ulteriormente oppure mescolate per correggere il superamento dei valori massimi
 soltanto se tale procedura corrisponde alla buona prassi procedurale oppure se la
 legislazione sulle derrate alimentari lo prevede.
 
-21
 22
 23
+24
 
 10
 
@@ -1047,7 +1051,7 @@ non provoca il superamento della dose media totale assorbita di 10 kGy; e
 
 c.
 
-è eseguito secondo le prescrizioni del «Codex General Standard for Irradiated Foods»24 e del «Recommended International Code of Practice for Radiation Processing of Food»25 del Codex Alimentarius.
+è eseguito secondo le prescrizioni del «Codex General Standard for Irradiated Foods»25 e del «Recommended International Code of Practice for Radiation Processing of Food»26 del Codex Alimentarius.
 
 4 Il trattamento con radiazioni ionizzanti è autorizzato soltanto se ha lo scopo di
 garantire la sicurezza alimentare.
@@ -1064,9 +1068,9 @@ alimentari di origine animale ammessi e fissa i requisiti per questi procediment
 
 Rilascia l’autorizzazione se:
 
-24
-
 25
+
+26
 
 16
 
@@ -1114,17 +1118,17 @@ sono sicuri in base allo stato attuale della scienza;
 b.
 
 soddisfano le disposizioni e i requisiti secondo le seguenti leggi:
-1. legge federale del 16 dicembre 200526 sulla protezione degli animali,
+1. legge federale del 16 dicembre 200527 sulla protezione degli animali,
 2. LPAmb,
 3. LIG,
-4. legge del 18 dicembre 197027 sulle epidemie,
-5. legge del 29 aprile 199828 sull’agricoltura,
-6. legge del 1° luglio 196629 sulle epizoozie;
+4. legge del 18 dicembre 197028 sulle epidemie,
+5. legge del 29 aprile 199829 sull’agricoltura,
+6. legge del 1° luglio 196630 sulle epizoozie;
 
 c.
 
 soddisfano anche i requisiti relativi alla legislazione in ambito ambientale
-previsti per tali prodotti dall’ordinanza del 10 settembre 200830
+previsti per tali prodotti dall’ordinanza del 10 settembre 200831
 sull’emissione deliberata nell’ambiente; sono esclusi i prodotti ricavati da
 OGM.
 
@@ -1133,12 +1137,12 @@ OGM.
 procedura di autorizzazione. Rilascia un’autorizzazione solo se l’Ufficio federale
 dell’ambiente e l’Ufficio federale dell’agricoltura acconsentono all’immissione sul
 mercato.
-26
 27
-
 28
+
 29
 30
+31
 
 RS 455
 [RU 1974 1071, 1985 1992, 1991 362 n. II 405, 1997 1155 all. n. 5, 2000 1891 n. III 2,
@@ -1418,7 +1422,7 @@ l’applicazione di tecniche di modificazione genetica o di procedimenti tecnolo
 
 c.
 
-le indicazioni secondo l’ordinanza del 26 novembre 200331 sulle dichiarazioni agricole.
+le indicazioni secondo l’ordinanza del 26 novembre 200332 sulle dichiarazioni agricole.
 
 3 Il DFI disciplina:
 
@@ -1457,7 +1461,7 @@ ai prodotti. Questo divieto si applica per analogia anche alla comunicazione a d
 
 tarie o consultori, prodotti gratuiti o a prezzo ridotto, campioni o altri omaggi promozionali alla popolazione, in particolare alle donne in gravidanza, alle madri e ai
 membri delle loro famiglie.
-31
+32
 
 RS 916.51
 
@@ -1554,10 +1558,10 @@ Biocidi negli e sugli oggetti d’uso
 1 Gli oggetti d’uso possono essere trattati unicamente con biocidi e a essi possono
 
 essere aggiunti intenzionalmente solo biocidi i cui principi attivi sono elencati negli
-allegati 1 o 2 OBioc32 per l’uso corrispondente.
+allegati 1 o 2 OBioc33 per l’uso corrispondente.
 2 Agli oggetti d’uso che contengono biocidi o sono trattati con questi ultimi si appli-
 
-cano per analogia gli articoli 31–31b e 62c OBioc.33
+cano per analogia gli articoli 31–31b e 62c OBioc.34
 3 Per l’utilizzo di biocidi nei cosmetici e nei giocattoli il DFI stabilisce limitazioni
 
 più severe.
@@ -1593,8 +1597,8 @@ terapeutiche, azione disinfettante o antinfiammatoria).
 
 relative alle proprietà anticarie e ad altre proprietà preventive di medicina dentaria
 solo se possono essere scientificamente dimostrate.
-32
 33
+34
 
 RS 813.12
 Correzione del 16 lug. 2019 (RU 2019 2193).
@@ -1662,8 +1666,6 @@ fabbricazione.
 3 Il DFI disciplina i dettagli dei requisiti.
 4 Esso può disciplinare:
 
-24
-
 a.
 
 la buona prassi di fabbricazione per i materiali e gli oggetti;
@@ -1677,17 +1679,20 @@ c.
 
 che a determinati materiali e oggetti non si applica il capoverso 1 lettera c.
 
-Derrate alimentari e oggetti d’uso. O
-
 Art. 50
-
-817.02
 
 Processo di riciclo della plastica: obbligo di autorizzazione
 
 1 I processi di riciclo della plastica per la fabbricazione di materiali e oggetti necessi-
 
 tano di un’autorizzazione da parte dell’USAV.
+
+24
+
+Derrate alimentari e oggetti d’uso. O
+
+817.02
+
 2 Non occorre un’autorizzazione per i processi di riciclo secondo la buona prassi di
 
 fabbricazione in cui i materiali e gli oggetti sono stati fabbricati con materiale sintetico riciclato, purché siano soddisfatte le seguenti condizioni:
@@ -1747,12 +1752,6 @@ Processo di riciclo della plastica: procedura di autorizzazione
 1 Gli articoli 3 e 5 capoversi 1 e 2 non sono applicabili alla procedura di autorizza-
 
 zione.
-25
-
-817.02
-
-Derrate alimentari e oggetti d’uso
-
 2 Il DFI definisce:
 
 a.
@@ -1762,6 +1761,11 @@ quali documenti devono essere allegati alle domande di autorizzazione;
 b.
 
 il contenuto di un’autorizzazione.
+25
+
+817.02
+
+Derrate alimentari e oggetti d’uso
 
 Sezione 3: Cosmetici
 Art. 53
@@ -1784,7 +1788,7 @@ Requisiti per le sostanze
 
 1 Nei cosmetici è vietato l’utilizzo delle sostanze elencate nell’allegato II in combi-
 
-nato disposto con gli altri allegati del regolamento (CE) n. 1223/200934.
+nato disposto con gli altri allegati del regolamento (CE) n. 1223/200935.
 2 L’utilizzo delle sostanze elencate nell’allegato III in combinato disposto con gli
 
 altri allegati del regolamento (CE) n. 1223/2009 è consentito soltanto nel rispetto
@@ -1811,7 +1815,8 @@ Buona prassi di fabbricazione
 
 1 Nella fabbricazione di cosmetici occorre rispettare la buona prassi di fabbricazione.
 2 Il DFI può emanare disposizioni sulla buona prassi di fabbricazione.
-34
+
+35
 
 26
 
@@ -2122,7 +2127,7 @@ Persona responsabile
 1 Per ogni azienda alimentare e ogni azienda di oggetti d’uso deve essere designata
 
 una persona responsabile con indirizzo professionale in Svizzera (art. 2 cpv. 1
-n. 7).35
+n. 7).36
 2 Se
 
 non è designata una persona responsabile, la direzione dell’azienda o
@@ -2151,7 +2156,7 @@ Contenuto dell’obbligo
 
 L’obbligo del controllo autonomo comprende in particolare:
 
-35
+36
 
 a.
 
@@ -2205,7 +2210,7 @@ Buona prassi igienica
 1 La buona prassi igienica per le derrate alimentari comprende tutte le misure volte a
 
 evitare la compromissione di materie prime, prodotti intermedi e semilavorati e
-prodotti finali. Essa si basa sugli standard di validità internazionale del Codex Alimentarius36.
+prodotti finali. Essa si basa sugli standard di validità internazionale del Codex Alimentarius37.
 2 La garanzia della buona prassi igienica concerne in particolare:
 
 a.
@@ -2244,7 +2249,7 @@ Buona prassi di fabbricazione
 
 1 La buona prassi di fabbricazione comprende:
 
-36
+37
 
 32
 
@@ -2361,7 +2366,7 @@ essere raggiunti gli stessi obiettivi.
 
 a.
 
-tener conto del pertinente codice procedurale del Codex Alimentarius37;
+tener conto del pertinente codice procedurale del Codex Alimentarius38;
 
 b.
 
@@ -2384,7 +2389,7 @@ namento delle misure di controllo autonomo tramite campionatura e analisi.
 rischio per la sicurezza e al volume della produzione.
 3 Il DFI può dichiarare vincolanti determinate procedure di analisi.
 
-37
+38
 
 34
 
@@ -2400,7 +2405,7 @@ Art. 82
 Analisi autonome delle zoonosi
 
 Le aziende alimentari che svolgono autonomamente analisi relative agli agenti
-zoonotici sottoposti a un programma di sorveglianza ai sensi dell’articolo 11 capoverso 2 dell’ordinanza del 16 dicembre 201638 sul piano di controllo nazionale della
+zoonotici sottoposti a un programma di sorveglianza ai sensi dell’articolo 11 capoverso 2 dell’ordinanza del 16 dicembre 201639 sul piano di controllo nazionale della
 catena alimentare e degli oggetti dʼuso sono tenute:
 a.
 
@@ -2457,7 +2462,7 @@ la produzione di germogli deve inoltre garantire che siano messe a disposizione
 dell’azienda alimentare a cui sono forniti i prodotti e, su richiesta, dell’autorità di
 esecuzione competente le seguenti informazioni:
 
-38
+39
 
 a.
 
@@ -2644,14 +2649,14 @@ zione svizzera devono soddisfare le prescrizioni svizzere che stabiliscono i req
 per l’utilizzazione delle denominazioni geografiche.
 
 Sezione 2:
-Derrate alimentari soggette a controlli approfonditi all’importazione39
+Derrate alimentari soggette a controlli approfonditi all’importazione40
 Art. 90
 
 Modalità di importazione
 
 1 Chiunque importa derrate alimentari che secondo gli allegati 1 o 3 dell’ordinanza
 
-del 16 dicembre 201640 sull’esecuzione della legislazione sulle derrate alimentari
+del 16 dicembre 201641 sull’esecuzione della legislazione sulle derrate alimentari
 (OELDerr) sono sottoposte a controlli approfonditi deve notificare elettronicamente
 all’autorità competente del controllo ufficiale:
 a.
@@ -2668,13 +2673,13 @@ il tipo di spedizione.
 porti di Zurigo o di Ginevra.
 3 Per la notifica occorre compilare la parte I del modulo riportato nell’allegato II del
 
-regolamento (UE) n. 669/200941 (documento comune di entrata; DCE) e trasmetterla
+regolamento (UE) n. 669/200942 (documento comune di entrata; DCE) e trasmetterla
 all’autorità di esecuzione del punto di entrata almeno un giorno lavorativo prima
 dell’arrivo della spedizione.
 
-39
 40
 41
+42
 
 38
 
@@ -2691,7 +2696,7 @@ Derrate alimentari e oggetti d’uso. O
 817.02
 
 4 La persona soggetta all’obbligo di dichiarazione può notificare le derrate alimentari conformemente al capoverso 1 soltanto dopo che l’USAV le ha liberate ai fini
-dell’imposizione doganale secondo l’articolo 25 LD42.
+dell’imposizione doganale secondo l’articolo 25 LD43.
 5 Nella dichiarazione doganale deve indicare il numero del DCE e gli emolumenti
 
 fissati dall’USAV al momento del controllo.
@@ -2717,27 +2722,27 @@ Documenti richiesti
 1 Le derrate alimentari da sottoporre a controlli approfonditi secondo l’articolo 90
 
 capoverso 1 possono essere importate in Svizzera soltanto su presentazione del
-documento corrispondente alla parte II del modulo riportato all’allegato II del regolamento (UE) n. 669/200943 debitamente compilato dall’autorità competente.
+documento corrispondente alla parte II del modulo riportato all’allegato II del regolamento (UE) n. 669/200944 debitamente compilato dall’autorità competente.
 2 La campionatura e l’analisi secondo la parte II del modulo riportato all’allegato II
 
 del regolamento (UE) n. 669/2009 devono essere eseguiti secondo le disposizioni
-del regolamento (CE) n. 401/200644 oppure secondo una procedura equivalente.
+del regolamento (CE) n. 401/200645 oppure secondo una procedura equivalente.
 3 Per le derrate alimentari che a causa di un rischio elevato di contaminazione da
 
 aflatossine sono da sottoporre a controlli approfonditi, oltre al DCE deve essere
 disponibile un certificato di idoneità al consumo con i risultati delle analisi secondo
-l’allegato II del regolamento di esecuzione (UE) n. 884/201445. Il certificato di
+l’allegato II del regolamento di esecuzione (UE) n. 884/201446. Il certificato di
 idoneità al consumo deve essere compilato, firmato e autenticato da un rappresentante autorizzato di una delle autorità competenti elencate all’articolo 5 paragrafo 2
 del regolamento di esecuzione menzionato.
 4 Il certificato di idoneità al consumo deve essere rilasciato in una lingua ufficiale
 
 della Confederazione o in inglese.
 5 Esso è valido per quattro mesi dal rilascio.
-42
 43
 44
-
 45
+
+46
 
 RS 631.0
 Cfr. nota a piè di pagina relativa all’art. 90 cpv. 3.
@@ -2783,7 +2788,7 @@ Art. 94
 
 Abrogazione e modifica di altri atti normativi
 
-1 L’ordinanza del 23 novembre 200546 sulle derrate alimentari e gli oggetti d’uso è
+1 L’ordinanza del 23 novembre 200547 sulle derrate alimentari e gli oggetti d’uso è
 
 abrogata.
 2 La modifica di altri atti legislativi è disciplinata nell’allegato.
@@ -2796,7 +2801,7 @@ Disposizioni transitorie
 
 presente ordinanza per:
 
-46
+47
 
 40
 
@@ -2831,16 +2836,16 @@ Derrate alimentari e oggetti d’uso. O
 
 817.02
 
-e.47 ...
+e.48 ...
 1bis È previsto un periodo transitorio di tre anni a partire dall’entrata in vigore della
 presente ordinanza per le disposizioni relative alle derrate alimentari assoggettate a
-controlli approfonditi all’importazione (art. 90 e 91).48
+controlli approfonditi all’importazione (art. 90 e 91).49
 2 È previsto un periodo transitorio di quattro anni a partire dall’entrata in vigore
 
 della presente ordinanza per la composizione, la caratterizzazione e la pubblicità
 delle derrate alimentari e degli oggetti d’uso, sempreché non sia applicabile il periodo transitorio di cui al capoverso 1 lettera a. Alla scadenza del periodo transitorio, le
 derrate alimentari o gli oggetti d’uso caratterizzati e composti secondo il diritto
-anteriore possono essere consegnati ai consumatori fino a esaurimento delle scorte.49
+anteriore possono essere consegnati ai consumatori fino a esaurimento delle scorte.50
 3 Per singoli settori, il DFI può prevedere periodi transitori divergenti:
 
 a.
@@ -2864,9 +2869,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-47
 48
 49
+50
 
 Abrogata dal n. I dell’O del 28 mar. 2018, con effetto dal 1° mag. 2018
 (RU 2018 1243).
@@ -2885,9 +2890,9 @@ Allegato
 
 Modifica di altri atti normativi
 Le ordinanze qui appresso sono modificate come segue:
-...50
+...51
 
-50
+51
 
 42
 
