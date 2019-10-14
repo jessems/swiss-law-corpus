@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2019-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20190715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20190715-it-pdf-a.pdf"
+version: "2019-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20191015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20191015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cartella informatizzata del paziente
 816.111
 
 (OCIP-DFI)
-del 22 marzo 2017 (Stato 15 luglio 2019)
+del 22 marzo 2017 (Stato 15 ottobre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoverso 2, 10 capoversi 3–5, 11, 12 capoverso 4, 18, 19,
@@ -581,7 +581,7 @@ Metadati per lo scambio di dati medici12
 11
 12
 
-Nuovo testo giusta il n. II cpv. 2 dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 24 giu. 2019, in vigore dal
 15 lug. 2019 (RU 2019 2075).
 Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
 è tradotto nelle lingue ufficiali.
@@ -658,6 +658,14 @@ Provider Directory
 (HPD), Revision 1.7,
 July 24, 2018
 
+PDQv3
+
+14
+
+15
+
+16
+
 Provider Information
 Query [ITI-58]
 Provider Information
@@ -674,8 +682,6 @@ Provider Information
 Delta Download
 (CH:PIDD)
 
-PDQv3
-
 Patient Demographics
 IHE IT Infrastructure
 Technical Framework, Query HL7 V3 [ITI-47]
@@ -688,31 +694,9 @@ complemento 1
 OCIP-DFI,
 versione 2
 
-PIXv3
-
-IHE IT Infrastructure
-Technical Framework,
-Volume 2b (ITI TF-2b),
-Revision 15.0,
-July 24, 2018
-
-Allegato 5
-complemento 1
-OCIP-DFI,
-versione 2
-
-14
-15
-
-16
-
-Patient Identity Feed
-HL7 V3 [ITI-44]
-PIXV3 Query [ITI-45]
-PIXV3 Update Notification [ITI-46]
-
-Nuovo testo giusta il n. II cpv. 2 dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal
-15 lug. 2019 (RU 2019 2075).
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 24 giu. 2019 15 lug. 2019
+(RU 2019 2075). Aggiornato dal n. I dell’O dell’UFSP del 24 set. 2019, in vigore dal
+15 ott. 2019 (RU 2019 3075).
 I profili d’integrazione menzionati possono essere consultati gratuitamente presso
 l’UFSP, Schwarzenburgstrasse 157, 3003 Berna, www.ehealth.admin.ch o l’IHE Suisse,
 Oberstrasse 222, 9014 San Gallo, www.ihe-suisse.ch. Il testo degli adeguamenti nazionali
@@ -733,21 +717,40 @@ Transazioni
 
 Adeguamenti nazionali
 
+PIXv3
+
+Patient Identity Feed
+HL7 V3 [ITI-44]
+
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
+
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+PIXV3 Query [ITI-45]
+PIXV3 Update Notification [ITI-46]
+
 RMU
 
-Restricted Update Docu- Allegato 5
 IHE IT Infrastructure
-complemento 1
+Restricted Update Docu- Allegato 5
 Technical Framework, ment Set [ITI-92]
-OCIP-DFI,
+complemento 1
 Supplement Restricted
-versione 2
-Metadata Update, Revision 1.0, May 23, 2018
+OCIP-DFI,
+Metadata Update, Reviversione 2
+sion 1.0, May 23, 2018
 
 SVS
 
-Retrieve Value Set
 IHE IT Infrastructure
+Retrieve Value Set
 Technical Framework, [ITI-48]
 Volume 2b (ITI TF-2b),
 Revision 15.0,
@@ -763,8 +766,8 @@ July 24, 2018
 
 XCA-I
 
-Cross Gateway Retrieve No
 IHE Radiology
+Cross Gateway Retrieve No
 Technical Framework, Image Document Set
 Volume 3 (RAD-TF-3), [RAD-75]
 Revision 17.0,
@@ -772,8 +775,8 @@ July 27, 2018
 
 XCPD
 
-Cross Gateway Patient
 IHE IT Infrastructure
+Cross Gateway Patient
 Technical Framework, Discovery [ITI-55]
 Volume 2b (ITI TF-2b),
 Revision 15.0,
@@ -786,8 +789,8 @@ versione 2
 
 XDM
 
-Distribute Document
 IHE IT Infrastructure
+Distribute Document
 Technical Framework, Set on Media [ITI-32]
 Volume 2b (ITI TF-2b),
 Revision 15.0,
@@ -797,8 +800,8 @@ No
 
 XDS
 
-Registry Stored Query
 IHE IT Infrastructure
+Registry Stored Query
 Technical Framework, [ITI-18]
 Volume 2a (ITI TF-2a),
 Revision 15.0,
@@ -813,13 +816,14 @@ versione 2
 
 No
 
+Cross Gateway Query
+[ITI-38]
+
 Allegato 5
 complemento 1
 Cross Gateway Retrieve OCIP-DFI,
 versione 2
 [ITI-39]
-Cross Gateway Query
-[ITI-38]
 
 816.111
 
@@ -950,7 +954,7 @@ Incorporate Authorization Token
 
 Allegato 5 complemento 2.3
 OCIP-DFI, profilo d’integrazione Community Portal Index
-(CH:CPI), versione 2
+(CH:CPI), edizione 3
 
 Community Information Query
 (CH:CIQ)
@@ -966,9 +970,10 @@ Download (CH:CIDD)
 Privacy Policy Retrieve
 (CH:PPQ-2)
 
+816.111
+
 Cartella informatizzata del paziente. O del DFI
 
-816.111
 Allegato 617
 (art. 6)
 
@@ -1026,7 +1031,7 @@ c. ruolo dell’autore.
 
 17
 
-Nuovo testo giusta il n. II cpv. 2 dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 24 giu. 2019, in vigore dal
 15 lug. 2019 (RU 2019 2075).
 
 13
@@ -1204,7 +1209,7 @@ strumenti d'identificazione24
 23
 24
 
-Nuovo testo giusta il n. II cpv. 2 dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 24 giu. 2019, in vigore dal
 15 lug. 2019 (RU 2019 2075).
 Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
 è tradotto nelle lingue ufficiali.
