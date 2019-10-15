@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2019-06-12"
-source: "https://www.lexfind.ch/tolv/178042/fr"
+version: "2019-10-16"
+source: "https://www.lexfind.ch/tolv/178043/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -915,12 +915,16 @@ Notification d'une décision d'exécution
 
 100 fr.(30)
 
-Art. 30(29) Disposition transitoire
+Art. 30(29) Dispositions transitoires(33)
 Modifications du 22 juillet 2015
 
-Les nouvelles conditions prévues à l'article 12O, alinéas 3, 9, lettre b, et 15, s'appliquent également aux grands consommateurs qui ont déjà conclu une convention d'objectifs sous
+1 Les nouvelles conditions prévues à l'article 12O, alinéas 3, 9, lettre b, et 15, s'appliquent également aux grands consommateurs qui ont déjà conclu une convention d'objectifs sous
 l'égide de la Confédération qui a été validée par le département, à ceux qui participent au système d'échange de quotas d'émission et à ceux qui s'engagent envers la Confédération à
 limiter leurs émissions de gaz à effet de serre au sens de la loi fédérale sur la réduction des émissions de CO2, du 23 décembre 2011, et qui en ont apporté la preuve au département.
+Modifications du 9 octobre 2019
+
+2 Les articles 12B, 12C et 12P dans leur teneur au 12 juin 2019 s'appliquent aux demandes d'autorisation de construire déposées à partir du 1 er janvier 2020.(33)
+3 L'alinéa 2 a un effet rétroactif au 12 juin 2019. (33)
 
 ANNEXE(19)
 I. Isolation
@@ -969,6 +973,7 @@ Epaisseur d'isolation en mm pour λ tel que
 Les épaisseurs minimales de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire, au sens de l'article 12E, alinéa 4, sont les suivantes :
 Diamètre
 nominal [DN]
+10 - 15
 
 Pouces
 
@@ -977,9 +982,6 @@ si
 si
 
 0,03W/mK< λ ≤ 0,05 W/mK λ ≤ 0,03 W/mK
-
-10 - 15
-
 3/8" - 1/2" 40 mm
 
 30 mm
@@ -1161,6 +1163,7 @@ n.t. : 13D, 29A/1, 29A/2;
 a. : 29A/3 (d. : 29A/4-5 >> 29A/3-4)
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1, 13L/2, 13L/4, 19/2)
 32. n.t. : 12B, 12C, 12P
+33. n. : 30/2, 30/3; n.t. : 30 (note)
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1197,3 +1200,4 @@ a. : 29A/3 (d. : 29A/4-5 >> 29A/3-4)
 
 04.09.2018 04.09.2018
 05.06.2019 12.06.2019
+09.10.2019 16.10.2019
