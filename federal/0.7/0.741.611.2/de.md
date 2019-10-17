@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Zusatzprotokoll vom 20. Februar 2008 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) betreffend den elektronischen Frachtbrief"
 lang: "de"
-version: "2018-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20180329/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20180329-de-pdf-a.pdf"
+version: "2019-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20191018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20191018-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Genf am 20. Februar 2008
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 2009
 In Kraft getreten für die Schweiz am 5. Juni 2011
 
-(Stand am 29. März 2018)
+(Stand am 18. Oktober 2019)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 19. Mai 19561 in Genf beschlossenen Übereinkommens
@@ -345,7 +345,7 @@ dieses Protokoll unterschrieben.
 
 Strassenverkehr
 
-Geltungsbereich am 29. März 20182
+Geltungsbereich am 18. Oktober 20192
 Vertragsstaaten
 
 Ratifikation
@@ -353,9 +353,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Belarus
 Bulgarien
 Dänemark a
 Estland
+Finnland
 Frankreich
 Iran*
 Lettland
@@ -363,18 +365,25 @@ Litauen
 Luxemburg
 Moldau
 Niederlande b
+Portugal
+Rumänien
 Russland
 Schweiz
 Slowakei
 Slowenien
 Spanien
+Tadschikistan
 Tschechische Republik
 Türkei*
 
+7. Februar
+2019 B
 15. September 2010 B
 28. Juni
 2013 B
 2. November 2016 B
+11. Januar
+2019
 5. Oktober
 2016 B
 8. November 2017 B
@@ -387,6 +396,9 @@ Türkei*
 2018 B
 7. Januar
 2009
+26. September 2019 B
+14. März
+2019 B
 6. März
 2018 B
 26. Januar
@@ -397,16 +409,22 @@ Türkei*
 2017 B
 11. Mai
 2011 B
+9. Juli
+2019 B
 14. April
 2011 B
 31. Januar
 2018 B
 
+8. Mai
+2019
 5. Juni
 2011
 26. September 2013
 31. Januar
 2017
+11. April
+2019
 3. Januar
 2017
 6. Februar
@@ -421,6 +439,9 @@ Türkei*
 2018
 5. Juni
 2011
+25. Dezember 2019
+12. Juni
+2019
 4. Juni
 2018
 5. Juni
@@ -430,15 +451,17 @@ Türkei*
 13. November 2017
 9. August
 2011
+7. Oktober
+2019
 13. Juli
 2011
 1. Mai
 2018
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des
+Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
 a Das Protokoll gilt nicht für die Färöer und Grönland.
 b Für das Königreich in Europa.
 
@@ -446,6 +469,6 @@ b Für das Königreich in Europa.
 
 8
 
-AS 2011 1925, 2014 3285, 2016 3863 und 2018 1259.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+AS 2011 1925, 2014 3285, 2016 3863, 2018 1259, 2019 3299.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
