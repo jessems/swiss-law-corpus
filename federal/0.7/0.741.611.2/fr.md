@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocole additionnel du 20 février 2008 à la Convention relative au contrat de transport international de marchandises par route (CMR) concernant la lettre de voiture électronique"
 lang: "fr"
-version: "2018-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20180329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20180329-fr-pdf-a.pdf"
+version: "2019-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20191018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20191018-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Genève le 20 février 2008
 Instrument d’adhésion déposé par la Suisse le 26 janvier 2009
 Entré en vigueur pour la Suisse le 5 juin 2011
 
-(Etat le 29 mars 2018)
+(Etat le 18 octobre 2019)
 
 Les Parties au présent Protocole,
 étant parties à la Convention relative au contrat de transport international de marchandises par route (CMR), faite à Genève, en date du 19 mai 19561,
@@ -173,7 +173,7 @@ Art. 7
 
 Signature, ratification, adhésion
 
-1. Le présent Protocole sera ouvert à la signature des Etats qui sont signataires de la
+1. Le présent Protocole sera ouvert à la signature des États qui sont signataires de la
 Convention ou y sont Parties et qui sont soit membres de la Commission économique pour l’Europe, soit admis à cette Commission à titre consultatif conformément au par. 8 du mandat de cette Commission.
 2. Le présent Protocole sera ouvert à la signature à Genève du 27 au 30 mai 2008
 inclus et, après cette date, au siège des Nations Unies à New York jusqu’au 30 juin
@@ -185,10 +185,10 @@ inclus et, après cette date, au siège des Nations Unies à New York jusqu’au
 
 Circulation routière
 
-3. Le présent Protocole sera sujet à ratification par les Etats signataires et ouvert à
-l’adhésion des Etats non signataires, visés au par. 1 du présent article, qui sont
+3. Le présent Protocole sera sujet à ratification par les États signataires et ouvert à
+l’adhésion des États non signataires, visés au par. 1 du présent article, qui sont
 Parties à la Convention.
-4. Les Etats susceptibles de participer à certains travaux de la Commission économique pour l’Europe en application du par. 11 du mandat de cette Commission et
+4. Les États susceptibles de participer à certains travaux de la Commission économique pour l’Europe en application du par. 11 du mandat de cette Commission et
 qui ont adhéré à la Convention peuvent devenir Parties au présent Protocole en y
 adhérant après son entrée en vigueur.
 5. La ratification ou l’adhésion sera effectuée par le dépôt d’un instrument auprès
@@ -201,12 +201,12 @@ Art. 8
 Entrée en vigueur
 
 1. Le présent Protocole entrera en vigueur le quatre-vingt-dixième jour après que
-cinq des Etats mentionnés au par. 3 de l’art. 7 du présent Protocole auront déposé
+cinq des États mentionnés au par. 3 de l’art. 7 du présent Protocole auront déposé
 leur instrument de ratification ou d’adhésion.
-2. Pour chaque Etat qui le ratifiera ou y adhérera après que cinq Etats auront déposé
+2. Pour chaque État qui le ratifiera ou y adhérera après que cinq États auront déposé
 leur instrument de ratification ou d’adhésion, le présent Protocole entrera en vigueur
 le quatre-vingt-dixième jour qui suivra le dépôt de l’instrument de ratification ou
-d’adhésion dudit Etat.
+d’adhésion dudit État.
 Art. 9
 
 Dénonciation
@@ -214,7 +214,7 @@ Dénonciation
 1. Toute Partie pourra dénoncer le présent Protocole par notification adressée au
 Secrétaire général de l’Organisation des Nations Unies.
 2. La dénonciation prendra effet 12 mois après la date à laquelle le Secrétaire général en aura reçu notification.
-3. Tout Etat qui cessera d’être Partie à la Convention cessera à la même date d’être
+3. Tout État qui cessera d’être Partie à la Convention cessera à la même date d’être
 Partie au présent Protocole.
 Art. 10
 
@@ -241,7 +241,7 @@ Art. 12
 
 Réserves
 
-1. Tout Etat pourra, au moment où il signera ou ratifiera le présent Protocole ou y
+1. Tout État pourra, au moment où il signera ou ratifiera le présent Protocole ou y
 adhérera, déclarer, par une notification adressée au Secrétaire général de l’Organisation des Nations Unies, qu’il ne se considère pas lié par l’art. 11 du présent Protocole. Les autres Parties ne seront pas liées par l’art. 11 du présent Protocole envers
 toute Partie qui aura formulé une telle réserve.
 2. La déclaration visée au par. 1 du présent article pourra être retirée à tout moment
@@ -262,25 +262,23 @@ un consensus. Si, malgré ces efforts, aucun consensus n’est obtenu sur l’am
 majorité des deux tiers des Parties, présentes et votantes. La proposition d’amendement adoptée soit par consensus soit par la majorité des deux tiers des Parties sera
 soumise par le secrétariat de la Commission économique pour l’Europe des Nations
 Unies au Secrétaire général qui la communiquera pour acceptation à toutes les
-Parties au présent Protocole, ainsi qu’aux Etats signataires.
+Parties au présent Protocole, ainsi qu’aux États signataires.
 4. Dans un délai de neuf mois à compter de la date de la communication par le
 Secrétaire général de la proposition d’amendement, toute Partie pourra faire connaître au Secrétaire général qu’elle a une objection à l’amendement proposé.
 5. L’amendement proposé sera réputé accepté si, à l’expiration du délai de neuf
 mois prévu au paragraphe précédent, aucune objection n’a été notifiée par une Partie
 à ce Protocole. Si une objection est formulée, l’amendement proposé restera sans
 effet.
-
+6. Au cas où un pays serait devenu Partie contractante à ce Protocole entre le moment de la notification d’une proposition d’amendement et l’expiration du délai de
+neuf mois visé au par. 4 du présent article, le secrétariat du Groupe de travail des
 5
 
 0.741.611.2
 
 Circulation routière
 
-6. Au cas où un pays serait devenu Partie contractante à ce Protocole entre le
-moment de la notification d’une proposition d’amendement et l’expiration du délai
-de neuf mois visé au par. 4 du présent article, le secrétariat du Groupe de travail des
 transports routiers de la Commission économique pour l’Europe notifiera le plus tôt
-possible l’amendement proposé au nouvel Etat Partie. Ce dernier pourra, avant
+possible l’amendement proposé au nouvel État Partie. Ce dernier pourra, avant
 l’expiration de ce délai de neuf mois, faire connaître au Secrétaire général qu’il a
 une objection à l’amendement proposé.
 7. Le Secrétaire général notifiera le plus tôt possible, à toutes les Parties au présent
@@ -306,13 +304,13 @@ Conférence. Le Secrétaire général communiquera à toutes les Parties l’ord
 provisoire de la Conférence, ainsi que le texte de ces propositions, trois mois au
 moins avant la date d’ouverture de la Conférence.
 3. Le Secrétaire général invitera à toute conférence convoquée conformément au
-présent article tous les Etats visés aux par. 1, 3 et 4 de l’art. 7 du présent Protocole.
+présent article tous les États visés aux par. 1, 3 et 4 de l’art. 7 du présent Protocole.
 Art. 15
 
-Notifications aux Etats
+Notifications aux États
 
-Outre les notifications prévues aux art. 13 et 14, le Secrétaire général de l’Organisation des Nations Unies notifiera aux Etats visés au par. 1 de l’art. 7 ci-dessus, ainsi
-qu’aux Etats devenus Parties au présent Protocole en application des par. 3 et 4 de
+Outre les notifications prévues aux art. 13 et 14, le Secrétaire général de l’Organisation des Nations Unies notifiera aux États visés au par. 1 de l’art. 7 ci-dessus, ainsi
+qu’aux États devenus Parties au présent Protocole en application des par. 3 et 4 de
 l’art. 7:
 
 6
@@ -349,7 +347,7 @@ Dépositaire
 
 L’original du présent Protocole sera déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes
-à tous les Etats visés aux par. 1, 3 et 4 de l’art. 7 du présent Protocole.
+à tous les États visés aux par. 1, 3 et 4 de l’art. 7 du présent Protocole.
 Fait à Genève, le vingt février deux mille huit, en un seul exemplaire, en langues
 anglaise et française, les deux textes faisant également foi.
 En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Protocole:
@@ -361,16 +359,18 @@ En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Prot
 
 Circulation routière
 
-Champ d’application le 29 mars 20182
-Etats parties
+Champ d’application le 18 octobre 20192
+États parties
 
 Ratification
 Adhésion (A)
 
+Bélarus
 Bulgarie
 Danemark a
 Espagne
 Estonie
+Finlande
 France
 Iran*
 Lettonie
@@ -378,17 +378,22 @@ Lituanie
 Luxembourg
 Moldova
 Pays-Bas b
+Portugal
 République tchèque
+Roumanie
 Russie
 Slovaquie
 Slovénie
 Suisse
+Tadjikistan
 Turquie*
 
+7 février
 15 septembre
 28 juin
 11 mai
 2 novembre
+11 janvier
 5 octobre
 8 novembre
 3 février
@@ -396,19 +401,24 @@ Turquie*
 26 décembre
 14 mars
 7 janvier
+26 septembre
 14 avril
+14 mars
 6 mars
 21 février
 15 août
 26 janvier
+9 juillet
 31 janvier
 
 Entrée en vigueur
 
+2019 A
 2010 A
 2013 A
 2011 A
 2016 A
+2019
 2016 A
 2017 A
 2010
@@ -416,17 +426,22 @@ Entrée en vigueur
 2017 A
 2018 A
 2009
+2019 A
 2011 A
+2019 A
 2018 A
 2014 A
 2017 A
 2009
+2019 A
 2018 A
 
+8 mai
 5 juin
 26 septembre
 9 août
 31 janvier
+11 avril
 3 janvier
 6 février
 5 juin
@@ -434,17 +449,22 @@ Entrée en vigueur
 26 mars
 12 juin
 5 juin
+25 décembre
 13 juillet
+12 juin
 4 juin
 22 mai
 13 novembre
 5 juin
+7 octobre
 1er mai
 
+2019
 2011
 2013
 2011
 2017
+2019
 2017
 2018
 2011
@@ -452,17 +472,22 @@ Entrée en vigueur
 2018
 2018
 2011
+2019
 2011
+2019
 2018
 2014
 2017
 2011
+2019
 2018
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 a Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
 b Pour le Royaume en Europe.
 
@@ -470,6 +495,6 @@ b Pour le Royaume en Europe.
 
 8
 
-RO 2011 1925, 2014 3285, 2016 3863 et 2018 1259.
+RO 2011 1925, 2014 3285, 2016 3863, 2018 1259, 2019 3299.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
