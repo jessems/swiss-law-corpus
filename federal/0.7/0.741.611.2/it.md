@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocollo addizionale del 20 febbraio 2008 della Convenzione concernente il contratto di trasporto internazionale di merci su strada (CMR), relativo alla lettera di vettura elettronica"
 lang: "it"
-version: "2018-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20180329/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20180329-it-pdf-a.pdf"
+version: "2019-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20191018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20191018-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Ginevra il 20 febbraio 2008
 Strumento di adesione depositato dalla Svizzera il 26 gennaio 2009
 Entrato in vigore per la Svizzera il 5 giugno 2011
 
-(Stato 29 marzo 2018)
+(Stato 18 ottobre 2019)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione concernente il contratto di trasporto internazionale
@@ -349,16 +349,18 @@ In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presen
 
 Circolazione stradale
 
-Campo d’applicazione il 29 marzo 20182
+Campo d’applicazione il 18 ottobre 20192
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Belarus
 Bulgaria
 Ceca, Repubblica
 Danimarca a
 Estonia
+Finlandia
 Francia
 Iran*
 Lettonia
@@ -366,17 +368,22 @@ Lituania
 Lussemburgo
 Moldova
 Paesi Bassi b
+Portogallo
+Romania
 Russia
 Slovacchia
 Slovenia
 Spagna
 Svizzera
+Tagikistan
 Turchia*
 
+7 febbraio
 15 settembre
 14 aprile
 28 giugno
 2 novembre
+11 gennaio
 5 ottobre
 8 novembre
 3 febbraio
@@ -384,19 +391,24 @@ Turchia*
 26 dicembre
 14 marzo
 7 gennaio
+26 settembre
+14 marzo
 6 marzo
 21 febbraio
 15 agosto
 11 maggio
 26 gennaio
+9 luglio
 31 gennaio
 
 Entrata in vigore
 
+2019 A
 2010 A
 2011 A
 2013 A
 2016 A
+2019
 2016 A
 2017 A
 2010
@@ -404,17 +416,22 @@ Entrata in vigore
 2017 A
 2018 A
 2009
+2019 A
+2019 A
 2018 A
 2014 A
 2017 A
 2011 A
 2009
+2019 A
 2018 A
 
+8 maggio
 5 giugno
 13 luglio
 26 settembre
 31 gennaio
+11 aprile
 3 gennaio
 6 febbraio
 5 giugno
@@ -422,17 +439,22 @@ Entrata in vigore
 26 marzo
 12 giugno
 5 giugno
+25 dicembre
+12 giugno
 4 giugno
 22 maggio
 13 novembre
 9 agosto
 5 giugno
+7 ottobre
 1° maggio
 
+2019
 2011
 2011
 2013
 2017
+2019
 2017
 2018
 2011
@@ -440,18 +462,21 @@ Entrata in vigore
 2018
 2018
 2011
+2019
+2019
 2018
 2014
 2017
 2011
 2011
+2019
 2018
 
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 b Per il Regno in Europa.
 
@@ -459,6 +484,6 @@ b Per il Regno in Europa.
 
 8
 
-RU 2011 1925, 2014 3285, 2016 3863 e 2018 1259.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 2011 1925, 2014 3285, 2016 3863, 2018 1259 e 2019 3229.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
