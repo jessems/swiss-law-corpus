@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2019-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20190924/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20190924-it-pdf-a.pdf"
+version: "2019-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20191022/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20191022-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’utilizzazione di biocidi
 813.12
 
 (Ordinanza sui biocidi, OBioc)
-del 18 maggio 2005 (Stato 24 settembre 2019)
+del 18 maggio 2005 (Stato 22 ottobre 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -2235,6 +2235,7 @@ fino alla decisione definitiva circa la proroga.
 115
 116
 117
+
 118
 
 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
@@ -2243,7 +2244,8 @@ Abrogato dal n. I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2
 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1985).
+(RU 2015 1985). La correzione del 22 ott. 2019 concerne soltanto il testo francese
+(RU 2019 3221).
 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
 31
