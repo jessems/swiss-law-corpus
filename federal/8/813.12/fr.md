@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2019-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20190924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20190924-fr-pdf-a.pdf"
+version: "2019-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20191022/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20191022-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits biocides
 813.12
 
 (Ordonnance sur les produits biocides, OPBio)
-du 18 mai 2005 (Etat le 24 septembre 2019)
+du 18 mai 2005 (Etat le 22 octobre 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -2288,7 +2288,7 @@ b.
 
 2 mois avant l’échéance de l’autorisation simplifiée;
 
-c.122 550 jours avant l’échéance de l’autorisation simplifiée;
+c.122 550 jours avant l’échéance de la reconnaissance;
 d.
 
 1 mois avant l’échéance de l’autorisation pour situations exceptionnelles.
@@ -2336,7 +2336,7 @@ du retard.124
 Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1985).
 122 Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1985).
+(RO 2015 1985). Erratum du 22 oct. 2019 (RO 2019 3221).
 123 Cf. note de bas de page relative à l’art. 1b, al. 3.
 124 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 817).
@@ -2350,8 +2350,8 @@ Produits chimiques
 9 Les autorisations AnL accordées sur la base d’une évaluation et d’une recommandation émanant d’un État membre de l’UE ou de l’AELE ne peuvent pas être prolongées.
 10 En accord avec le DETEC et le DEFR, le DFI peut régler la procédure de renouvellement des autorisations des produits biocides soumises à la reconnaissance
 mutuelle; ce faisant, il tient compte de l’acte d’exécution édicté, le cas échéant, par
-la Commission européenne sur la base de l’art. 40 du règlement (UE) no
-528/2012.125
+la Commission européenne sur la base de l’art. 40 du règlement (UE)
+no 528/2012.125
 
 Section 4a126
 Délais de vente en cas de modification ou de révocation de
