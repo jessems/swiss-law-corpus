@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.3"
 title: "Arrêté d'exécution du décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/64732/fr"
+version: "2019-10-23"
+source: "https://www.lexfind.ch/tolv/64734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12460"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ nouvelles filières de formation professionnelle duale dans
 les domaines techniques
 
 État au
-er
-1 janvier 2016
+23 octobre 2019
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -52,34 +51,33 @@ Filières techniques Art. 2
 Le Fonds, par sa direction, établit une liste des professions dans les
 domaines techniques. La liste est approuvée par le Conseil d'État.
 
-Création de places Art. 3 1Les aides peuvent être octroyées en lien avec la création de nouvelles
+Création de places Art. 35) 1Les aides peuvent être
 d'apprentissage
-places d'apprentissage.
+nouvelles places d'apprentissage.
+
+octroyées en lien avec la création de
+
 2
 
 La création de nouvelles places est en principe prise en considération au sein
-d'associations ou groupements d'entreprises représentatifs, de réseau,
-éventuellement d'une unique entreprise.
+d'associations ou groupements d'entreprises représentatifs, de réseau, d'une
+unique entreprise, ou d’entités publiques ou parapubliques.
+
+FO 2016 No 15
+1) RS 412.10
+2) RSN 414.10
+3) RSN 414.111
+4) RSN 414.111.2
+5) Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
+
+1
+
+414.111.3
 3
 
 Elle prend en compte l'effort fourni par les requérants, la réalité économique,
 en particulier des relations existantes entre les requérants ou avec des tiers, le
 nombre de places créées et celles offertes.
-o
-
-FO 2016 N 15
-1)
-RS 412.10
-2)
-RSN 414.10
-3)
-RSN 414.111
-4)
-RSN 414.111.2
-
-1
-
-414.111.3
 4
 
 L'octroi des aides est en outre conditionné au maintien des places créées
@@ -145,12 +143,11 @@ spécifiquement affectés à la formation.
 
 Les aides peuvent éventuellement aussi être octroyées à des conventions par
 lesquelles le bénéficiaire s'assure, d'une autre manière que par l'acquisition
-directe de la propriété, de disposer à long terme des immeubles ou meubles
-nécessaires aux actions de formation.
-
 2
 
 414.111.3
+directe de la propriété, de disposer à long terme des immeubles ou meubles
+nécessaires aux actions de formation.
 Forme
 
 Art. 8 1Les aides aux investissements sont en principe versées sur la base
@@ -165,6 +162,17 @@ Le Fonds, par sa direction, décide annuellement des divers taux de
 participation qui peuvent être appliqués aux investissements, selon leur nature,
 vu les priorités établies par la loi et le règlement, l'intérêt des projets et les
 garanties octroyées.
+
+Section 3 : participation aux frais d'engagement de personnel ou de
+mandataires
+Frais
+d’engagement de
+personnel ou de
+mandataires
+
+Art. 8a6) Le Fonds, par sa direction, décide annuellement de l’opportunité de
+participer aux frais d’engagement de personnel ou de mandataires, prévus à
+l’article 2, alinéa 2, du décret.
 
 CHAPITRE 3
 Procédure d'octroi, contrôle et restitution
@@ -212,6 +220,13 @@ Art. 12 1Le Fonds conditionne l'octroi de toute aide d'importance à l'obligatio
 du tiers de l'informer ou de collaborer à la remise d'informations sur tout
 élément intéressant les actions aidées, l'utilisation des aides et le respect des
 charges.
+6)
+
+Introduit par A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
+
+3
+
+414.111.3
 2
 
 Des informations, accompagnées de justificatifs, sont en principe exigées
@@ -229,10 +244,6 @@ renseignements ou de collaborer à leur remise, ainsi qu'à défaut de respect
 des charges ou conditions, le Fonds peut, moyennant en principe sommation
 et fixation d'un délai convenable, révoquer la décision ou se départir de la
 convention. Il réclame alors la restitution des aides octroyées.
-
-3
-
-414.111.3
 Information au
 service
 
@@ -254,8 +265,9 @@ les
 
 établissements
 
-Art. 14 1Les établissements publics d'enseignement collaborent à la création
-de nouvelles places d'apprentissage avec les bénéficiaires potentiels d'aides.
+Art. 147 1Les établissements publics d'enseignement collaborent à la création
+de nouvelles places d'apprentissage en mode dual avec les bénéficiaires
+potentiels d'aides.
 2
 
 Ils peuvent convenir avec les bénéficiaires potentiels d'aides, sous réserve de
@@ -296,6 +308,14 @@ durant le premier semestre de l'année civile concernée, cela dès 2016.
 Le Fonds communique la première fois avec son rapport annuel, puis durant
 les trois derniers mois de l'année civile, et dans les limites du décret, une
 prévision des aides dont il prévoit qu'elles devraient être versées.
+
+7)
+
+4
+
+Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
+
+414.111.3
 Comptabilisation
 
 Art. 17 Le Fonds gère et comptabilise les sommes reçues et versées en
@@ -309,7 +329,7 @@ décret.
 
 Remboursement
 
-Art. 19 1Au 31 décembre 2021, le Fonds restitue à l'État les montants qui lui
+Art. 198) 1Au 31 décembre 2026, le Fonds restitue à l'État les montants qui lui
 ont été versés en application du décret, et qui n'ont pas été utilisés ou promis à
 titre d'aide.
 2
@@ -319,14 +339,11 @@ titre d'aide.
 - les montants déjà versés ;
 - ceux, maximaux, dont le versement a été promis, avec leur échéance
 probable ;
-4
-
-414.111.3
 - les montants résultant d'aides dont la restitution doit être obtenue.
 3
 
 Le récapitulatif est mis à jour et transmis chaque semestre suivant le 31
-décembre 2021 et le Fonds convient d'entente, avec le service, des montants
+décembre 2026 et le Fonds convient d'entente, avec le service, des montants
 à restituer.
 4
 
@@ -358,7 +375,7 @@ Le département est, pour le surplus, chargé de son exécution.
 
 Entrée en vigueur
 
-Art. 225)
+Art. 229)
 2016.
 
 1
@@ -370,8 +387,10 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+8)
+9)
 
+Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
 Teneur selon rectificatif publié dans la FO N° 16, du 22 avril 2016
 
 5
