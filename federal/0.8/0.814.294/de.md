@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Internationales Übereinkommen von 2001 vom 23. März 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden (mit Anhang)"
 lang: "de"
-version: "2018-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20180531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20180531-de-pdf-a.pdf"
+version: "2019-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20191024/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20191024-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. März 20131
 Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 Für die Schweiz in Kraft getreten am 24. Dezember 2013
 
-(Stand am 31. Mai 2018)
+(Stand am 24. Oktober 2019)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Hinblick auf Artikel 194 des Seerechtsübereinkommens der Vereinten Nationen
@@ -463,19 +463,18 @@ Anerkennung und Vollstreckung von Urteilen
 1 Ein von einem nach Artikel 9 zuständigen Gericht erlassenes Urteil, das in dem
 
 Ursprungsstaat vollstreckbar ist, in dem es nicht mehr mit ordentlichen Rechtsmitteln angefochten werden kann, wird in jedem Vertragsstaat anerkannt, es sei denn:
+a)
 
 8
+
+dass das Urteil durch betrügerische Machenschaften erwirkt worden ist; oder
 
 Zivilrechtliche Haftung für Bunkerölverschmutzungsschäden.
 Internationales Übereink. von 2001
 
-0.814.294
-
-a)
-
-dass das Urteil durch betrügerische Machenschaften erwirkt worden ist; oder
-
 b)
+
+0.814.294
 
 dass der Beklagte nicht binnen angemessener Frist unterrichtet und dass ihm
 keine angemessene Gelegenheit zur Vertretung seiner Sache vor Gericht gegeben worden ist.
@@ -533,14 +532,13 @@ Staaten mit mehr als einer Rechtsordnung
 
 Übereinkommen geregelten Angelegenheiten unterschiedliche Rechtsordnungen
 angewendet werden, so kann er bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass dieses Übereinkommen
-
+sich auf alle seine Gebietseinheiten oder nur auf eine oder mehrere derselben erstreckt; er kann seine Erklärung jederzeit durch eine neue Erklärung ersetzen.
 9
 
 0.814.294
 
 Schutz des ökologischen Gleichgewichts
 
-sich auf alle seine Gebietseinheiten oder nur auf eine oder mehrere derselben erstreckt; er kann seine Erklärung jederzeit durch eine neue Erklärung ersetzen.
 2 Die
 
 Erklärungen werden dem Verwahrer notifiziert und müssen ausdrücklich
@@ -591,21 +589,21 @@ nachdem es für den betreffenden Staat in Kraft getreten ist.
 3 Eine Kündigung wird nach Ablaufeines Jahres oder eines längeren in der Kündi-
 
 gungsurkunde genannten Zeitabschnitts nach Hinterlegung der Urkunde beim Generalsekretär wirksam.
-
-10
-
-Zivilrechtliche Haftung für Bunkerölverschmutzungsschäden.
-Internationales Übereink. von 2001
-
 Art. 16
-
-0.814.294
 
 Revision oder Änderung
 
 1 Die Organisation kann eine Konferenz zur Revision oder Änderung dieses Über-
 
 einkommens einberufen.
+
+10
+
+Zivilrechtliche Haftung für Bunkerölverschmutzungsschäden.
+Internationales Übereink. von 2001
+
+0.814.294
+
 2 Die Organisation hat eine Konferenz der Vertragsstaaten zur Revision oder Ände-
 
 rung des Übereinkommens einzuberufen, wenn mindestens ein Drittel der Vertragsstaaten dies verlangt.
@@ -646,6 +644,7 @@ gleichermassen verbindlich ist.
 Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu London am 23. März 2001.
 (Es folgen die Unterschriften)
+
 8
 
 SR 0.120
@@ -729,7 +728,7 @@ sonstige Sicherheit abgeschlossen wurde.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 31. Mai 20189
+Geltungsbereich am 24. Oktober 20199
 Vertragsstaaten
 
 Ratifikation
@@ -745,6 +744,7 @@ Aserbaidschan
 Australien
 Bahamas*
 Barbados
+Belarus
 Belgien*
 Belize
 Bulgarien*
@@ -755,12 +755,17 @@ Cook-Inseln
 Côte d’Ivoire
 Deutschland
 Dänemark
+Färöer
 Dschibuti
 Estland*
 Fidschi
 Finnland
 Frankreich
+Gabun
+Georgien
+Grenada
 Griechenland
+Guyana
 Indonesien
 Iran
 Irland*
@@ -770,13 +775,6 @@ Jordanien
 Kanada
 Kenia
 Kiribati
-Komoren
-Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Lettland
-Libanon
 
 15. Februar
 2010 B
@@ -793,6 +791,7 @@ Libanon
 2008 B
 15. Oktober
 2009 B
+5. September 2019 B
 11. September 2009 B
 22. August
 2011 B
@@ -811,6 +810,8 @@ Libanon
 2007
 23. Juli
 2008
+9. Januar
+2019
 12. Oktober
 2015 B
 5. Oktober
@@ -820,7 +821,14 @@ Libanon
 18. November 2008
 19. Oktober
 2010 B
+17. April
+2019 B
+13. September 2018 B
+26. Juli
+2018
 22. Dezember 2005 B
+20. Februar
+2019 B
 11. September 2014 B
 21. November 2011 B
 23. Dezember 2008 B
@@ -835,19 +843,6 @@ Libanon
 2015 B
 29. Juli
 2009 B
-1. Februar
-2018 B
-19. Mai
-2014 B
-17. Juli
-2009 B
-28. August
-2009 B
-15. Dezember 2006 B
-19. April
-2005 B
-5. April
-2017 B
 
 15. Mai
 2010
@@ -863,6 +858,7 @@ Libanon
 21. November 2008
 15. Januar
 2010
+5. September 2019
 11. November 2009
 22. November 2011
 21. November 2008
@@ -877,6 +873,8 @@ Libanon
 2013
 21. November 2008
 21. November 2008
+9. Januar
+2019
 12. Januar
 2016
 21. November 2008
@@ -886,7 +884,14 @@ Libanon
 2009
 19. Januar
 2011
+17. Juli
+2019
+13. Dezember 2018
+26. Oktober
+2018
 21. November 2008
+20. Mai
+2019
 11. Dezember 2014
 21. Februar
 2012
@@ -903,23 +908,14 @@ Libanon
 2015
 29. Oktober
 2009
-1. Mai
-2018
-19. August
-2014
-17. Oktober
-2009
-28. November 2009
-21. November 2008
-21. November 2008
-5. Juli
-2017
 
 9
 
 14
 
-AS 2013 5527, 2016 2387 und 2018 2415. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2013 5527, 2016 2387, 2018 2415 und 2019 3519.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.814.294
 
@@ -933,6 +929,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Komoren
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Lettland
+Libanon
 Liberia
 Litauen
 Luxemburg*
@@ -959,25 +962,31 @@ Portugal
 Rumänien*
 Russland
 Samoa
+Saudi-Arabien
 Schweden*
 Schweiz
 Serbien
+Seychellen
 Sierra Leone
 Singapur*
 Slowakei
 Slowenien
 Spanien*
 St. Lucia
-St. Kitts und Nevis
-St. Vincent und die Grenadinen
-Syrien*
-Togo
-Tonga
-Tschechische Republik
-Tunesien*
-Tuvalu
-Türkei
 
+1. Februar
+2018 B
+19. Mai
+2014 B
+17. Juli
+2009 B
+28. August
+2009 B
+15. Dezember 2006 B
+19. April
+2005 B
+5. April
+2017 B
 21. August
 2008 B
 14. September 2007 B
@@ -1021,11 +1030,15 @@ Türkei
 2009 B
 18. Mai
 2004 B
+29. Oktober
+2018 B
 3. Juni
 2013
 24. September 2013 B
 8. Juli
 2010 B
+23. August
+2019 B
 21. November 2007 B
 31. März
 2006 B
@@ -1036,20 +1049,18 @@ Türkei
 10. Dezember 2003
 26. Mai
 2016 B
-21. Oktober
-2009 B
-26. November 2008 B
-24. April
-2009 B
-23. April
-2012 B
-18. September 2003 B
-20. Dezember 2012 B
-5. September 2011 B
-12. Januar
-2009 B
-12. September 2013 B
 
+1. Mai
+2018
+19. August
+2014
+17. Oktober
+2009
+28. November 2009
+21. November 2008
+21. November 2008
+5. Juli
+2017
 21. November 2008
 21. November 2008
 21. November 2008
@@ -1092,10 +1103,13 @@ Türkei
 24. Mai
 2009
 21. November 2008
+29. Januar
+2019
 3. September 2013
 24. Dezember 2013
 8. Oktober
 2010
+23. November 2019
 21. November 2008
 21. November 2008
 1. August
@@ -1104,21 +1118,6 @@ Türkei
 21. November 2008
 26. August
 2016
-21. Januar
-2010
-26. Februar
-2009
-24. Juli
-2009
-23. Juli
-2012
-21. November 2008
-20. März
-2013
-5. Dezember 2011
-12. April
-2009
-12. Dezember 2013
 15
 
 0.814.294
@@ -1132,6 +1131,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+St. Kitts und Nevis
+St. Vincent und die Grenadinen
+Syrien*
+Togo
+Tonga
+Tschechische Republik
+Tunesien*
+Tuvalu
+Türkei
 Ungarn
 Vanuatu
 Vereinigtes Königreich*
@@ -1143,6 +1151,19 @@ Kaimaninseln
 Vietnam
 Zypern
 
+21. Oktober
+2009 B
+26. November 2008 B
+24. April
+2009 B
+23. April
+2012 B
+18. September 2003 B
+20. Dezember 2012 B
+5. September 2011 B
+12. Januar
+2009 B
+12. September 2013 B
 30. Januar
 2008 B
 20. August
@@ -1161,6 +1182,21 @@ Zypern
 10. Januar
 2005
 
+21. Januar
+2010
+26. Februar
+2009
+24. Juli
+2009
+23. Juli
+2012
+21. November 2008
+20. März
+2013
+5. Dezember 2011
+12. April
+2009
+12. Dezember 2013
 21. November 2008
 21. November 2008
 21. November 2008
@@ -1177,8 +1213,8 @@ Zypern
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
-www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern bezogen werden.
+www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Das Übereinkommen gilt nicht für Tokelau.
 
 16
