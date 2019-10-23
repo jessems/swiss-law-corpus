@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convenzione internazionale del 2001 del 23 marzo 2001 sulla responsabilità civile per i danni derivanti dall'inquinamento determinato dal carburante delle navi (con all.)"
 lang: "it"
-version: "2018-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20180531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20180531-it-pdf-a.pdf"
+version: "2019-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20191024/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20191024-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 marzo 20131
 Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-(Stato 31 maggio 2018)
+(Stato 24 ottobre 2019)
 
 Gli Stati contraenti della presente Convenzione,
 rammentando l’articolo 194 della Convenzione delle Nazioni Unite del 19822 sul
@@ -734,7 +734,7 @@ luogo della sede presso cui l’assicurazione o la garanzia sono state sottoscri
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 31 maggio 20189
+Campo d’applicazione il 24 ottobre 20199
 Stati partecipanti
 
 Ratifica
@@ -742,11 +742,13 @@ Adesione (A)
 
 Albania
 Antigua e Barbuda
+Arabia Saudita
 Australia
 Austria
 Azerbaigian
 Bahama*
 Barbados
+Belarus
 Belgio*
 Belize
 Bulgaria*
@@ -764,29 +766,29 @@ Corea del Sud
 Costa d’Avorio
 Croazia
 Danimarca
+Isole Faeröer
 Egitto*
 Estonia*
 Etiopia
 Figi
 Finlandia
 Francia
+Gabon
+Georgia
 Germania
 Giamaica
 Gibuti
 Giordania
-Grecia
-Indonesia
-Iran
-Irlanda*
-Italia
 
 30 aprile
 19 dicembre
+29 ottobre
 16 marzo
 30 gennaio
 22 giugno
 30 gennaio
 15 ottobre
+5 settembre
 11 settembre
 22 agosto
 6 luglio
@@ -804,21 +806,19 @@ Italia
 8 luglio
 15 dicembre
 23 luglio
+9 gennaio
 15 febbraio
 5 ottobre
 17 febbraio
 8 marzo
 18 novembre
 19 ottobre
+17 aprile
+13 settembre
 24 aprile
 2 maggio
 12 ottobre
 24 marzo
-22 dicembre
-11 settembre
-21 novembre
-23 dicembre
-18 novembre
 
 9
 
@@ -828,11 +828,13 @@ Entrata in vigore
 
 2010 A
 2008 A
+2018 A
 2009
 2013 A
 2010 A
 2008 A
 2009 A
+2019 A
 2009 A
 2011 A
 2007 A
@@ -850,29 +852,29 @@ Entrata in vigore
 2013 A
 2006 A
 2008
+2019
 2010 A
 2006 A
 2009 A
 2016 A
 2008
 2010 A
+2019 A
+2018 A
 2007
 2003 A
 2015 A
 2010 A
-2005 A
-2014 A
-2011 A
-2008 A
-2010
 
 30 luglio
 19 marzo
+29 gennaio
 16 giugno
 30 aprile
 22 settembre
 21 novembre
 15 gennaio
+5 settembre
 11 novembre
 22 novembre
 21 novembre
@@ -890,33 +892,33 @@ Entrata in vigore
 8 ottobre
 21 novembre
 21 novembre
+9 gennaio
 15 maggio
 21 novembre
 17 maggio
 8 giugno
 18 febbraio
 19 gennaio
+17 luglio
+13 dicembre
 21 novembre
 21 novembre
 12 gennaio
 24 giugno
-21 novembre
-11 dicembre
-21 febbraio
-23 marzo
-18 febbraio
 
-RU 2013 5527, 2016 2387 e 2018 2415.
+RU 2013 5527, 2016 2387, 2018 2415 e 2019 3519.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2010
 2010
+2019
 2009
 2013
 2010
 2008
 2010
+2019
 2009
 2011
 2008
@@ -934,21 +936,19 @@ DFAE (www.dfae.admin.ch/trattati).
 2013
 2008
 2008
+2019
 2010
 2008
 2009
 2016
 2009
 2011
+2019
+2018
 2008
 2008
 2016
 2010
-2008
-2014
-2012
-2009
-2011
 
 Responsabilità civile per i danni derivanti dall’inquinamento
 determinato dal carburante delle navi. Conv. internazionale del 2001
@@ -958,6 +958,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Grecia
+Grenada
+Guyana
+Indonesia
+Iran
+Irlanda*
+Italia
 Kenya
 Kiribati
 Lettonia
@@ -995,14 +1002,14 @@ Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
-Santa Lucia
-Serbia
-Sierra Leone
-Singapore*
-Siria*
-Slovacchia
-Slovenia
 
+22 dicembre
+26 luglio
+20 febbraio
+11 settembre
+21 novembre
+23 dicembre
+18 novembre
 7 luglio
 29 luglio
 19 aprile
@@ -1040,18 +1047,18 @@ Slovenia
 21 ottobre
 26 novembre
 18 maggio
-26 maggio
-8 luglio
-21 novembre
-31 marzo
-24 aprile
-1° maggio
-20 maggio
 
 0.814.294
 
 Entrata in vigore
 
+2005 A
+2018
+2019 A
+2014 A
+2011 A
+2008 A
+2010
 2015 A
 2009 A
 2005 A
@@ -1089,14 +1096,14 @@ Entrata in vigore
 2009 A
 2008 A
 2004 A
-2016 A
-2010 A
-2007 A
-2006 A
-2009 A
-2013 A
-2004 A
 
+21 novembre
+26 ottobre
+20 maggio
+11 dicembre
+21 febbraio
+23 marzo
+18 febbraio
 7 ottobre
 29 ottobre
 21 novembre
@@ -1134,14 +1141,14 @@ Entrata in vigore
 21 gennaio
 26 febbraio
 21 novembre
-26 agosto
-8 ottobre
-21 novembre
-21 novembre
-24 luglio
-1° agosto
-21 novembre
 
+2008
+2018
+2019
+2014
+2012
+2009
+2011
 2015
 2009
 2008
@@ -1179,13 +1186,6 @@ Entrata in vigore
 2010
 2009
 2008
-2016
-2010
-2008
-2008
-2009
-2013
-2008
 15
 
 0.814.294
@@ -1197,6 +1197,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Santa Lucia
+Seicelle
+Serbia
+Sierra Leone
+Singapore*
+Siria*
+Slovacchia
+Slovenia
 Spagna*
 Svezia*
 Svizzera
@@ -1209,6 +1217,14 @@ Ungheria
 Vanuatu
 Vietnam
 
+26 maggio
+23 agosto
+8 luglio
+21 novembre
+31 marzo
+24 aprile
+1° maggio
+20 maggio
 10 dicembre
 3 giugno
 24 settembre
@@ -1223,6 +1239,14 @@ Vietnam
 
 Entrata in vigore
 
+2016 A
+2019 A
+2010 A
+2007 A
+2006 A
+2009 A
+2013 A
+2004 A
 2003
 2013
 2013 A
@@ -1235,6 +1259,14 @@ Entrata in vigore
 2008 A
 2010 A
 
+26 agosto
+23 novembre
+8 ottobre
+21 novembre
+21 novembre
+24 luglio
+1° agosto
+21 novembre
 21 novembre
 3 settembre
 24 dicembre
@@ -1247,6 +1279,14 @@ Entrata in vigore
 21 novembre
 18 settembre
 
+2016
+2019
+2010
+2008
+2008
+2009
+2013
+2008
 2008
 2013
 2013
@@ -1260,10 +1300,9 @@ Entrata in vigore
 2010
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. I testi inglesi si possono
-consultare sul sito Internet dell’Organizzazione internazionale per la navigazione marittima
-(IMO): www.imo.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna
+Le riserve e dichiarazione non sono pubblicate nella RU. I testi in inglese possono essere
+ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO):www.imo.org
+> Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non si applica a Tokelau.
 
 16
