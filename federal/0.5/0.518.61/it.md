@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2019-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20190110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20190110-it-pdf-a.pdf"
+version: "2019-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20191025/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20191025-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire 
 30 gennaio 2015
 Entrato in vigore per la Svizzera il 30 aprile 2015
 
-(Stato 10 gennaio 2019)
+(Stato 25 ottobre 2019)
 
 Preambolo
 Gli Stati Parte al presente Trattato,
@@ -723,7 +723,7 @@ Fatto a New York, il 2 aprile 2013.
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 10 gennaio 20196
+Campo d’applicazione il 25 ottobre 20196
 Stati partecipanti
 
 Ratifica
@@ -740,10 +740,12 @@ Belgio*
 Belize
 Benin
 Bosnia ed Erzegovina
+Botswana
 Brasile
 Bulgaria
 Burkina Faso
 Camerun
+Canada
 Capo Verde
 Ceca, Repubblica
 Centrafricana, Repubblica
@@ -766,8 +768,6 @@ Germania
 Ghana
 Giamaica
 Giappone
-Grecia
-Grenada
 
 19 marzo
 12 agosto
@@ -780,10 +780,12 @@ Grenada
 19 marzo
 7 novembre
 25 settembre
+7 giugno
 14 agosto
 2 aprile
 3 giugno
 18 giugno
+19 giugno
 23 settembre
 25 settembre
 7 ottobre
@@ -806,8 +808,6 @@ Grenada
 22 dicembre
 3 giugno
 9 maggio
-29 febbraio
-21 ottobre
 
 6
 
@@ -826,10 +826,12 @@ Entrata in vigore
 2015
 2016
 2014
+2019 A
 2018
 2014
 2014
 2018
+2019 A
 2016
 2014
 2015 A
@@ -852,8 +854,6 @@ Entrata in vigore
 2015
 2014
 2014
-2016
-2013
 
 24 dicembre
 24 dicembre
@@ -866,10 +866,12 @@ Entrata in vigore
 17 giugno
 5 febbraio
 24 dicembre
+5 settembre
 12 novembre
 24 dicembre
 24 dicembre
 16 settembre
+17 settembre
 22 dicembre
 24 dicembre
 5 gennaio
@@ -892,12 +894,10 @@ Entrata in vigore
 21 marzo
 24 dicembre
 24 dicembre
-29 maggio
-24 dicembre
 
-RU 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549 e 2019 373.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549, 2019 373 e 3431.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2014
 2014
@@ -910,10 +910,12 @@ del DFAE (www.dfae.admin.ch/trattati).
 2015
 2017
 2014
+2019
 2018
 2014
 2014
 2018
+2019
 2016
 2014
 2016
@@ -935,8 +937,6 @@ del DFAE (www.dfae.admin.ch/trattati).
 2014
 2016
 2014
-2014
-2016
 2014
 
 0.518.61
@@ -950,6 +950,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Grecia
+Grenada
 Guatemala
 Guinea
 Guinea-Bissau
@@ -961,12 +963,14 @@ Italia
 Kazakistan*
 Lesotho
 Lettonia
+Libano
 Liberia
 Liechtenstein*
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Madagascar
+Maldive
 Mali
 Malta
 Mauritania
@@ -975,14 +979,15 @@ Messico
 Moldova
 Monaco
 Montenegro
+Mozambico
 Niger
 Nigeria
 Norvegia
 Nuova Zelanda* b
-Mozambico
 Paesi Bassi
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
+Palau
 Palestina
 Panama
 Paraguay
@@ -990,12 +995,9 @@ Perù
 Polonia
 Portogallo
 Regno Unito
-Romania
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
 
+29 febbraio
+21 ottobre
 12 luglio
 21 ottobre
 22 ottobre
@@ -1007,12 +1009,14 @@ Samoa
 8 dicembre
 25 gennaio
 2 aprile
+9 maggio
 21 aprile
 16 dicembre
 18 dicembre
 3 giugno
 6 marzo
 22 settembre
+27 settembre
 3 dicembre
 2 aprile
 23 settembre
@@ -1021,13 +1025,15 @@ Samoa
 28 settembre
 30 giugno
 18 agosto
+14 dicembre
 24 luglio
 12 agosto
 12 febbraio
 2 settembre
-14 dicembre
 18 dicembre
 
+2016
+2013
 2016
 2014
 2018
@@ -1039,12 +1045,14 @@ Samoa
 2017 A
 2016
 2014
+2019
 2015
 2014
 2014
 2014
 2014
 2016
+2019 A
 2013
 2014
 2015
@@ -1053,13 +1061,15 @@ Samoa
 2015
 2016 A
 2014
+2018
 2015
 2013
 2014
 2014
-2018
 2014
 
+29 maggio
+24 dicembre
 10 ottobre
 24 dicembre
 20 gennaio
@@ -1071,12 +1081,14 @@ Samoa
 8 marzo
 24 aprile
 24 dicembre
+7 agosto
 20 luglio
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
 21 dicembre
+26 dicembre
 24 dicembre
 24 dicembre
 22 dicembre
@@ -1085,13 +1097,15 @@ Samoa
 27 dicembre
 28 settembre
 24 dicembre
+14 marzo
 22 ottobre
 24 dicembre
 24 dicembre
 24 dicembre
-14 marzo
 14 dicembre
 
+2016
+2014
 2016
 2014
 2019
@@ -1103,12 +1117,14 @@ Samoa
 2018
 2016
 2014
+2019
 2015
 2014
 2014
 2014
 2014
 2016
+2019
 2014
 2014
 2015
@@ -1116,15 +1132,16 @@ Samoa
 2014
 2015
 2016
-2014
-2015
-2014
-2014
 2014
 2019
+2015
+2014
+2014
+2014
 2014
 
 18 dicembre
+8 aprile
 29 dicembre
 11 febbraio
 9 aprile
@@ -1132,13 +1149,9 @@ Samoa
 17 dicembre
 25 settembre
 2 aprile
-2 aprile
-15 dicembre
-25 settembre
-3 giugno
-3 giugno
 
 2014
+2019
 2017 A
 2014
 2015
@@ -1146,13 +1159,9 @@ Samoa
 2014
 2014
 2014
-2014
-2014
-2014
-2014
-2014
 
 24 dicembre
+7 luglio
 29 marzo
 24 dicembre
 8 luglio
@@ -1160,22 +1169,13 @@ Samoa
 24 dicembre
 24 dicembre
 24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
 
 2014
+2019
 2018
 2014
 2015
 2016
-2014
-2014
-2014
-2014
-2014
 2014
 2014
 2014
@@ -1190,6 +1190,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Romania
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
 San Marino
 Seicelle
 Senegal
@@ -1209,6 +1214,11 @@ Ungheria
 Uruguay
 Zambia
 
+2 aprile
+15 dicembre
+25 settembre
+3 giugno
+3 giugno
 29 luglio
 2 novembre
 25 settembre
@@ -1235,6 +1245,11 @@ b
 
 Entrata in vigore
 
+2014
+2014
+2014
+2014
+2014
 2015
 2015
 2014
@@ -1254,6 +1269,11 @@ Entrata in vigore
 2014
 2016
 
+24 dicembre
+24 dicembre
+24 dicembre
+24 dicembre
+24 dicembre
 27 ottobre
 31 gennaio
 24 dicembre
@@ -1273,6 +1293,11 @@ Entrata in vigore
 24 dicembre
 18 agosto
 
+2014
+2014
+2014
+2014
+2014
 2015
 2016
 2014
@@ -1308,17 +1333,16 @@ Secondo l’articolo 23, la Svizzera dichiara che applicherà provvisoriamente g
 articoli 6 e 7 fino all’entrata in vigore del Trattato sul commercio delle armi.
 Dichiarazione ad art. 2 par. 2
 La Svizzera ritiene che i termini «esportazione», «importazione», «transito», «trasbordo» e «intermediazione» dell’articolo 2 paragrafo 2 – tenuto conto dell’oggetto
-e dell’obiettivo del presente Trattato e secondo il significato comunemente attribuito
-a tali termini – implicano transazioni monetarie o non monetarie, come donazioni,
-prestiti e locazioni. Alle attività indicate da queste transizioni, si applicano quindi le
-disposizioni del Trattato.
-
 16
 
 Commercio delle armi. Tratt.
 
 0.518.61
 
+e dell’obiettivo del presente Trattato e secondo il significato comunemente attribuito
+a tali termini – implicano transazioni monetarie o non monetarie, come donazioni,
+prestiti e locazioni. Alle attività indicate da queste transizioni, si applicano quindi le
+disposizioni del Trattato.
 Dichiarazione ad art. 6 par. 3
 La Svizzera ritiene che la frase «gravi violazioni delle Convenzioni di Ginevra del
 1949, attacchi diretti a obiettivi o soggetti civili protetti in quanto tali o altri crimini
@@ -1346,23 +1370,25 @@ La Svizzera ritiene che l’articolo 26 paragrafo 2 ha lo scopo di assicurare ch
 controversia di diritto privato, il presente Trattato non venga invocato come motivo
 per dichiarare nulli accordi internazionali di cooperazione esistenti o futuri in materia di difesa tra gli Stati Parte. Di conseguenza, il presente Trattato rimane valido per
 ogni Stato Parte indipendentemente dagli obblighi derivanti da un eventuale accordo
-di cooperazione in materia di difesa, conformemente alla Convenzione di Vienna del
-196910 sul diritto dei trattati.
-
 7
 8
 9
-10
 
 RS 0.515.112
 RS 0.518.521; 0.518.522; 0.518.523
 RS 0.312.1
-RS 0.111
 
 17
 
 0.518.61
 
+Protezione delle vittime della guerra
+
+di cooperazione in materia di difesa, conformemente alla Convenzione di Vienna del
+196910 sul diritto dei trattati.
+
+10
+
 18
 
-Protezione delle vittime della guerra
+RS 0.111
