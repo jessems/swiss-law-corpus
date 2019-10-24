@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2019-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20190110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20190110-de-pdf-a.pdf"
+version: "2019-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20191025/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20191025-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015
 Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015
 In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 10. Januar 2019)
+(Stand am 25. Oktober 2019)
 
 Präambel
 Die Vertragsstaaten dieses Vertrags,
@@ -765,7 +765,7 @@ Geschehen zu New York am 2. April 2013.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 10. Januar 201914
+Geltungsbereich am 25. Oktober 201914
 Vertragsstaaten
 
 Ratifikation
@@ -783,6 +783,7 @@ Belgien*
 Belize
 Benin
 Bosnien und Herzegowina
+Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
@@ -811,7 +812,6 @@ Island
 Italien
 Jamaika
 Japan
-Kamerun
 
 19. März
 2014
@@ -829,6 +829,8 @@ Kamerun
 2015
 7. November 2016
 25. September 2014
+7. Juni
+2019 B
 14. August
 2018
 2. April
@@ -883,8 +885,6 @@ Kamerun
 2014
 9. Mai
 2014
-18. Juni
-2018
 
 24. Dezember 2014
 24. Dezember 2014
@@ -899,6 +899,7 @@ Kamerun
 5. Februar
 2017
 24. Dezember 2014
+5. September 2019
 12. November 2018
 24. Dezember 2014
 24. Dezember 2014
@@ -937,13 +938,12 @@ Kamerun
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
-16. September 2018
 
 14
 
 16
 
-AS 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549, 2019 373.
+AS 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549, 2019 373 3431.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -958,22 +958,25 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kamerun
+Kanada
 Kap Verde
 Kasachstan*
 Korea (Süd-)
 Kroatien
 Lesotho
 Lettland
+Libanon
 Liberia
 Liechtenstein*
 Litauen
 Luxemburg
 Madagaskar
+Malediven
 Mali
 Malta
 Mauretanien
 Mauritius
-Mazedonien
 Mexiko
 Moldau
 Monaco
@@ -985,9 +988,11 @@ Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Niger
 Nigeria
+Nordmazedonien
 Norwegen
 Österreich
 Palästina
+Palau
 Panama
 Paraguay
 Peru
@@ -997,12 +1002,11 @@ Rumänien
 Sambia
 Samoa
 San Marino
-Schweden
-Schweiz*
-Senegal
-Serbien
-Seychellen
 
+18. Juni
+2018
+19. Juni
+2019 B
 23. September 2016
 8. Dezember 2017 B
 28. November 2016
@@ -1012,6 +1016,8 @@ Seychellen
 2016
 2. April
 2014
+9. Mai
+2019
 21. April
 2015
 16. Dezember 2014
@@ -1019,14 +1025,13 @@ Seychellen
 3. Juni
 2014
 22. September 2016
+27. September 2019 B
 3. Dezember 2013
 2. April
 2014
 23. September 2015
 23. Juli
 2015 B
-6. März
-2014
 25. September 2013
 28. September 2015
 30. Juni
@@ -1037,6 +1042,8 @@ Seychellen
 2. September 2014
 18. Dezember 2014
 
+16. September 2018
+17. September 2019
 22. Dezember 2016
 8. März
 2018
@@ -1046,18 +1053,20 @@ Seychellen
 24. April
 2016
 24. Dezember 2014
+7. August
+2019
 20. Juli
 2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 21. Dezember 2016
+26. Dezember 2019
 24. Dezember 2014
 24. Dezember 2014
 22. Dezember 2015
 21. Oktober
 2015
-24. Dezember 2014
 24. Dezember 2014
 27. Dezember 2015
 28. September 2016
@@ -1072,11 +1081,15 @@ Seychellen
 2015
 12. August
 2013
+6. März
+2014
 12. Februar
 2014
 3. Juni
 2014
 29. Dezember 2017 B
+8. April
+2019
 11. Februar
 2014
 9. April
@@ -1093,13 +1106,6 @@ Seychellen
 2014
 29. Juli
 2015
-16. Juni
-2014
-30. Januar
-2015
-25. September 2014
-5. Dezember 2014
-2. November 2015
 
 24. Dezember 2014
 22. Oktober
@@ -1107,8 +1113,11 @@ Seychellen
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+24. Dezember 2014
 29. März
 2018
+7. Juli
+2019
 24. Dezember 2014
 8. Juli
 2015
@@ -1122,13 +1131,6 @@ Seychellen
 24. Dezember 2014
 27. Oktober
 2015
-24. Dezember 2014
-30. April
-2015
-24. Dezember 2014
-24. Dezember 2014
-31. Januar
-2016
 17
 
 0.518.61
@@ -1142,6 +1144,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Schweden
+Schweiz*
+Senegal
+Serbien
+Seychellen
 Sierra Leone
 Slowakei
 Slowenien
@@ -1162,6 +1169,13 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+16. Juni
+2014
+30. Januar
+2015
+25. September 2014
+5. Dezember 2014
+2. November 2015
 12. August
 2014
 2. April
@@ -1195,6 +1209,13 @@ Zypern
 2016
 
 24. Dezember 2014
+30. April
+2015
+24. Dezember 2014
+24. Dezember 2014
+31. Januar
+2016
+24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -1221,7 +1242,9 @@ Zypern
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des
+Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 a Der Vertrag gilt nicht für die Färöer und Grönland.
 b Der Vertrag gilt nicht für Tokelau.
 
@@ -1232,11 +1255,6 @@ Erklärung zu Art. 23
 Die Schweiz erklärt, dass sie gemäss Artikel 23 die Bestimmungen in Artikel 6 und
 7 ab dem 30. Januar 2015 vorläufig, bis zum Inkrafttreten des Vertrags über den
 Waffenhandel, anwenden wird.
-Erklärung zu Art. 2 Abs. 2
-Gemäss der Auslegung der Schweiz umfassen die Begriffe «Ausfuhr», «Einfuhr»,
-«Durchfuhr», «Umladung» und «Vermittlungstätigkeit» in Artikel 2 Absatz 2 im
-Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der ihnen
-gewöhnlich zukommenden Bedeutung, entgeltliche oder unentgeltliche Transaktionen, wie Schenkung, Leihe oder Miete, weshalb diese Tätigkeiten in den Geltungsbereich des Vertrags fallen.
 
 18
 
@@ -1244,6 +1262,11 @@ Waffenhandel. Vertrag
 
 0.518.61
 
+Erklärung zu Art. 2 Abs. 2
+Gemäss der Auslegung der Schweiz umfassen die Begriffe «Ausfuhr», «Einfuhr»,
+«Durchfuhr», «Umladung» und «Vermittlungstätigkeit» in Artikel 2 Absatz 2 im
+Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der ihnen
+gewöhnlich zukommenden Bedeutung, entgeltliche oder unentgeltliche Transaktionen, wie Schenkung, Leihe oder Miete, weshalb diese Tätigkeiten in den Geltungsbereich des Vertrags fallen.
 Erklärung zu Art. 6 Abs. 3
 Gemäss der Auslegung der Schweiz schliesst die Formulierung «von schweren
 Verletzungen der Genfer Abkommen von 1949, Angriffen auf zivile Objekte oder
@@ -1269,24 +1292,26 @@ erwarteten Auswirkungen grösser ist als die Wahrscheinlichkeit ihres Nichteintr
 Erklärung zu Art. 26 Abs. 2
 Gemäss der Auslegung der Schweiz soll Artikel 26 Absatz 2 gewährleisten, dass
 dieser Vertrag im Rahmen einer privatrechtlichen Streitigkeit nicht als Begründung
-herangezogen werden kann, um bestehende oder zukünftige Übereinkünfte über
-Verteidigungszusammenarbeit zwischen Vertragsstaaten für ungültig zu erklären.
-Folglich bleibt dieser Vertrag ungeachtet der Verpflichtungen aus einer Übereinkunft über Verteidigungszusammenarbeit im Einklang mit dem Wiener Übereinkommen von 196918 über das Recht der Verträge für alle Vertragsstaaten anwendbar.
-
 15
 16
 17
-18
 
 SR 0.515.112
 SR 0.518.521; 0.518.522; 0.518.523
 SR 0.312.1
-SR 0.111
 
 19
 
 0.518.61
 
+Schutz der Kriegsopfer
+
+herangezogen werden kann, um bestehende oder zukünftige Übereinkünfte über
+Verteidigungszusammenarbeit zwischen Vertragsstaaten für ungültig zu erklären.
+Folglich bleibt dieser Vertrag ungeachtet der Verpflichtungen aus einer Übereinkunft über Verteidigungszusammenarbeit im Einklang mit dem Wiener Übereinkommen von 196918 über das Recht der Verträge für alle Vertragsstaaten anwendbar.
+
+18
+
 20
 
-Schutz der Kriegsopfer
+SR 0.111
