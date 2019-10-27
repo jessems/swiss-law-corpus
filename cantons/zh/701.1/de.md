@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.1"
 title: "Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans"
 lang: "de"
-version: "2017-07-07"
-source: "https://www.lexfind.ch/tolv/129524/de"
+version: "2019-10-28"
+source: "https://www.lexfind.ch/tolv/187411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23051"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Beschluss des Kantonsrates über die Teilrevision
 des kantonalen Richtplans (Kapitel 4, Verkehr,
 Depot Limmattalbahn) vom 27. März 2017
 
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 OS 72, 181
 
@@ -73,9 +73,24 @@ Beschluss des Kantonsrates über die Teilrevision
 des kantonalen Richtplans (Kapitel 4, Verkehr,
 Zentrumserschliessung Neuhegi-Grüze)
 vom 7. Juli 2017
+Beschluss des Kantonsrates über die Teilrevision 2015
+des kantonalen Richtplans vom 22. Oktober 2018
+Beschluss des Kantonsrates über die Teilrevision 2016
+des kantonalen Richtplans, Kapitel 2 «Siedlung»,
+Kapitel 3 «Landschaft» und Kapitel 6 «Öffentliche
+Bauten und Anlagen» vom 28. Oktober 2019
+Beschluss des Kantonsrates über die Teilrevision 2016
+des kantonalen Richtplans, Kapitel 4 «Verkehr»
+und Kapitel 5 «Versorgung, Entsorgung»
+vom 28. Oktober 2019
 
 2
 
 OS 74, 166
 
 OS 74, 167
+OS 75, 244
+
+OS 75, 245
+
+OS 75, 246
