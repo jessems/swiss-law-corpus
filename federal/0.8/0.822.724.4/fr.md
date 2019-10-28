@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail"
 lang: "fr"
-version: "2018-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20180808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20180808-fr-pdf-a.pdf"
+version: "2019-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20191029/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20191029-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,13 +22,11 @@ Approuvée par l’Assemblée fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 28 juin 2000
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 8
-
-août 2018)
+(Etat le 29 octobre 2019)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
-Travail, et s’y étant réunie le 2 juin 1976, en sa soixante et unième session;
+Travail, et s’y étant réunie le 2 juin 1976, en sa soixante et unième session,
 rappelant les termes des conventions et recommandations internationales du travail
 existantes – en particulier la convention sur la liberté syndicale et la protection du
 droit syndical2, 1948, la convention sur le droit d’organisation et de négociation
@@ -37,16 +35,15 @@ national, 1960 – qui affirment le droit des employeurs et des travailleurs d�
 des organisations libres et indépendantes et demandent que des mesures soient
 prises pour promouvoir des consultations efficaces au niveau national entre les autorités publiques et les organisations d’employeurs et de travailleurs, ainsi que les dispositions de nombreuses conventions et recommandations internationales du travail
 qui prévoient la consultation des organisations d’employeurs et de travailleurs sur
-les mesures à prendre pour leur donner effet;
+les mesures à prendre pour leur donner effet,
 après avoir examiné la quatrième question à l’ordre du jour de la session, qui est
 intitulée: «Création de mécanismes tripartites chargés de promouvoir la mise en œuvre des normes internationales du travail», et après avoir décidé d’adopter certaines
 propositions concernant les consultations tripartites destinées à promouvoir la mise
-en œuvre des normes internationales du travail;
+en œuvre des normes internationales du travail,
 après avoir décidé que ces propositions prendraient la forme d’une convention
 internationale,
-adopte, ce vingt et unième jour de juin mil neuf cent soixante-seize, la convention
-ci-après, qui sera dénommée Convention sur les consultations tripartites relatives
-aux normes internationales du travail, 1976.
+adopte, ce vingt et unième jour de juin mil neuf cent soixante-seize, la convention ciaprès, qui sera dénommée Convention sur les consultations tripartites relatives aux
+normes internationales du travail, 1976.
 
 RO 2003 1620; FF 2000 292
 1
@@ -97,8 +94,8 @@ b)
 
 les propositions à présenter à l’autorité ou aux autorités compétentes en relation avec la soumission qui doit leur être faite des conventions et recom-
 
-Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail. Conv. no 144
+Consultations tripartites destinées à promouvoir
+la mise en oeuvre des normes internationales du travail. Conv. no 144
 
 0.822.724.4
 
@@ -190,8 +187,8 @@ Membres.
 
 RS 0.120
 
-Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail. Conv. no 144
+Consultations tripartites destinées à promouvoir
+la mise en oeuvre des normes internationales du travail. Conv. no 144
 
 0.822.724.4
 
@@ -208,8 +205,8 @@ foi.
 
 Protection des travailleurs
 
-Champ d’application le 8 août 20186
-Etats parties
+Champ d’application le 29 octobre 20196
+États parties
 
 Ratification
 Déclaration de
@@ -244,7 +241,7 @@ Canada
 Chili
 Chine
 Hong Kong* a
-Macaob
+Macao b
 Chypre
 Colombie
 Comores
@@ -252,7 +249,6 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
 
 7 avril
 18 février
@@ -291,7 +287,6 @@ Côte d’Ivoire
 20 juin
 15 novembre
 29 juillet
-5 juin
 
 6
 
@@ -336,7 +331,6 @@ Entrée en vigueur
 2001
 1999
 1981
-1987
 
 7 avril
 18 février
@@ -375,7 +369,6 @@ Entrée en vigueur
 20 juin
 15 novembre
 29 juillet
-5 juin
 
 2011
 2004
@@ -414,53 +407,54 @@ Entrée en vigueur
 2002
 2000
 1982
-1988
 
-RO 2003 1625, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735, 2018 3039.
+RO 2003 1625, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735, 2018 3039,
+2019 3521.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail. Conv. no 144
-
 0.822.724.4
+
+Consultations tripartites destinées à promouvoir
+la mise en oeuvre des normes internationales du travail. Conv. no 144
 
 Entrée en vigueur
 
-Etats parties
+États parties
 
 Ratification
 Déclaration de
 succession (S)
 
+Côte d’Ivoire
 Danemark*
 Djibouti
 Dominique
-Egypte
+Égypte
 El Salvador
-Equateur
+Équateur
 Espagne
 Estonie
-Etats-Unis
-Commonwealth des Iles
-Mariannes du Nordb
-Guamb
-Iles Vierges américainesb
-Porto Ricob
-Samoa américainesb
-Territoires sous tutelle des Iles
-du Pacifiqueb
-Ethiopie
+Eswatini
+États-Unis
+Commonwealth des Îles Mariannes du Nord b
+Guam b
+Îles Vierges américaines b
+Porto Rico b
+Samoa américaines b
+Territoires sous tutelle des Îles
+du Pacifique b
+Éthiopie
 Fidji
 Finlande
 France
-Guadeloupeb
-Guyana (française)b
-Martiniqueb
-Nouvelle-Calédonieb
-Polynésie françaiseb
-Réunionb
-Saint-Pierre-et-Miquelonb
+Guadeloupe b
+Guyana (française) b
+Martinique b
+Nouvelle-Calédonie b
+Polynésie française b
+Réunion b
+Saint-Pierre-et-Miquelon b
 Gabon
 Géorgie
 Ghana
@@ -471,12 +465,10 @@ Guinée
 Guyana
 Honduras
 Hongrie
+Îles Cook
 Inde
-Indonésie
-Iraq
-Irlande
-Islande
 
+5 juin
 6 juin
 28 février
 29 avril
@@ -485,8 +477,10 @@ Islande
 23 novembre
 13 février
 22 mars
+5 juin
 15 juin
 
+1987
 1978
 2005
 2002
@@ -495,8 +489,10 @@ Islande
 1979
 1984
 1994
+1981
 1988
 
+5 juin
 6 juin
 28 février
 29 avril
@@ -505,8 +501,10 @@ Islande
 23 novembre
 13 février
 22 mars
+5 juin
 15 juin
 
+1988
 1979
 2006
 2003
@@ -515,6 +513,7 @@ Islande
 1980
 1985
 1995
+1982
 1989
 
 28 février
@@ -563,11 +562,8 @@ Islande
 10 janvier
 12 juin
 4 janvier
+15 août
 27 février
-17 octobre
-11 septembre
-22 juin
-30 juin
 
 1989
 2011
@@ -591,11 +587,8 @@ Islande
 1983 S
 2012
 1994
+2018
 1978
-1990
-1978
-1979
-1981
 
 15 juin
 6 juin
@@ -619,11 +612,8 @@ Islande
 10 janvier
 12 juin
 4 janvier
+15 août
 27 février
-17 octobre
-11 septembre
-22 juin
-30 juin
 
 1989
 2012
@@ -647,23 +637,25 @@ Islande
 1983
 2013
 1995
+2019
 1979
-1991
-1979
-1980
-1982
+
 7
 
 0.822.724.4
 
 Protection des travailleurs
 
-Etats parties
+États parties
 
 Ratification
 Déclaration de
 succession (S)
 
+Indonésie
+Iraq
+Irlande
+Islande
 Israël
 Italie
 Jamaïque
@@ -678,13 +670,15 @@ Lesotho
 Lettonie
 Libéria
 Lituanie
-Macédoine
+Macédoine du Nord
 Madagascar
 Malaisie
 Malawi
 Mali
+Malte
 Maroc
 Maurice
+Mauritanie
 Mexique
 Moldova
 Mongolie
@@ -698,17 +692,14 @@ Nigéria
 Norvège
 Nouvelle-Zélande*
 Ouganda
+Ouzbékistan
 Pakistan
 Panama
-Pays-Bas
-Aruba
-Pérou
-Philippines
-Pologne
-Portugal
-République centrafricaine
-République dominicaine
 
+17 octobre
+11 septembre
+22 juin
+30 juin
 21 janvier
 18 octobre
 23 octobre
@@ -728,8 +719,10 @@ République dominicaine
 14 juin
 1er octobre
 23 janvier
+14 février
 16 mai
 14 juin
+23 septembre
 28 juin
 12 août
 10 août
@@ -743,21 +736,18 @@ République dominicaine
 9 août
 5 juin
 13 janvier
+13 août
 25 octobre
 11 juin
-27 juillet
-6 août
-8 novembre
-10 juin
-15 mars
-9 janvier
-5 juin
-15 juin
 
 8
 
 Entrée en vigueur
 
+1990
+1978
+1979
+1981
 2010
 1979
 1996
@@ -777,8 +767,10 @@ Entrée en vigueur
 2002
 1986
 2008
+2019
 2013
 1994
+2019
 1978
 1996
 1998
@@ -792,17 +784,14 @@ Entrée en vigueur
 1977
 1987
 1994
+2019
 1994
 2015
-1978
-1986
-2004
-1991
-1993
-1981
-2006
-1999
 
+17 octobre
+11 septembre
+22 juin
+30 juin
 21 janvier
 18 octobre
 23 octobre
@@ -822,8 +811,10 @@ Entrée en vigueur
 14 juin
 1er octobre
 23 janvier
+14 février
 16 mai
 14 juin
+23 septembre
 28 juin
 12 août
 10 août
@@ -837,17 +828,14 @@ Entrée en vigueur
 9 août
 5 juin
 13 janvier
+13 août
 25 octobre
 11 juin
-27 juillet
-6 août
-8 novembre
-10 juin
-15 mars
-9 janvier
-5 juin
-15 juin
 
+1991
+1979
+1980
+1982
 2011
 1980
 1997
@@ -867,8 +855,10 @@ Entrée en vigueur
 2003
 1987
 2009
+2020
 2014
 1995
+2020
 1979
 1997
 1999
@@ -882,26 +872,27 @@ Entrée en vigueur
 1978
 1988
 1995
+2020
 1995
 2016
-1979
-1986
-2005
-1992
-1994
-1982
-2007
-2000
 
-Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail. Conv. no 144
+Consultations tripartites destinées à promouvoir
+la mise en oeuvre des normes internationales du travail. Conv. no 144
 
-Etats parties
+États parties
 
 Ratification
 Déclaration de
 succession (S)
 
+Pays-Bas
+Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+République centrafricaine
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -910,6 +901,7 @@ Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les-Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -922,22 +914,28 @@ Sri Lanka
 Suède
 Suisse
 Suriname
-Swaziland
 Syrie
 Tadjikistan
 Tanzanie
 Tchad
 Togo
 Trinité-et-Tobago
+Turkménistan
 Turquie
 Ukraine
 Uruguay
 Venezuela
 Vietnam
 Yémen
-Zambie
-Zimbabwe
 
+27 juillet
+6 août
+8 novembre
+10 juin
+15 mars
+9 janvier
+5 juin
+15 juin
 9 octobre
 9 décembre
 15 février
@@ -946,6 +944,7 @@ Zimbabwe
 12 octobre
 23 mai
 9 novembre
+5 décembre
 17 juin
 19 novembre
 13 mai
@@ -958,31 +957,32 @@ Zimbabwe
 16 mai
 28 juin
 16 novembre
-5 juin
 28 mai
 23 janvier
 30 mai
 7 janvier
 8 novembre
 7 juin
+9 septembre
 12 juillet
 16 mai
 22 mai
 17 juin
 9 juin
 15 juin
-4 décembre
-14 décembre
-
-*
-
-a
-b
 
 0.822.724.4
 
 Entrée en vigueur
 
+1978
+1986
+2004
+1991
+1993
+1981
+2006
+1999
 2000
 1992
 1977
@@ -991,6 +991,7 @@ Entrée en vigueur
 2000
 1985
 2010
+2018
 1992
 2004
 2005
@@ -1003,22 +1004,28 @@ Entrée en vigueur
 1977
 2000
 1979
-1981
 1985
 2014
 1983
 1998
 1983
 1995
+2019
 1993
 1994
 1987
 1983
 2008
 2000
-1978
-1989
 
+27 juillet
+6 août
+8 novembre
+10 juin
+15 mars
+9 janvier
+5 juin
+15 juin
 9 octobre
 9 décembre
 16 mai
@@ -1027,6 +1034,7 @@ Entrée en vigueur
 12 octobre
 23 mai
 9 novembre
+5 décembre
 17 juin
 19 novembre
 13 mai
@@ -1039,22 +1047,28 @@ Entrée en vigueur
 16 mai
 28 juin
 16 novembre
-5 juin
 28 mai
 23 janvier
 30 mai
 7 janvier
 8 novembre
 7 juin
+9 septembre
 12 juillet
 16 mai
 22 mai
 17 juin
 9 juin
 15 juin
-4 décembre
-14 décembre
 
+1979
+1986
+2005
+1992
+1994
+1982
+2007
+2000
 2001
 1993
 1978
@@ -1063,6 +1077,7 @@ Entrée en vigueur
 2001
 1986
 2011
+2019
 1993
 2005
 2006
@@ -1075,34 +1090,59 @@ Entrée en vigueur
 1978
 2001
 1980
-1982
 1986
 2015
 1984
 1999
 1984
 1996
+2020
 1994
 1995
 1988
 1984
 2009
 2001
-1979
-1990
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site internet de l’Organisation internationale du
-travail: www.ilo.org/dyn/normlex/en/f?p=1000:12001:0::NO ou obtenus à la Direction du
-droit international public, Section des traités internationaux, 3003 Berne.
-Applicable avec modifications.
-Applicable sans modification.
 
 9
 
 0.822.724.4
 
+Protection des travailleurs
+
+États parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Zambie
+Zimbabwe
+
+4 décembre
+14 décembre
+
+*
+
+a
+b
+
 10
 
-Protection des travailleurs
+Entrée en vigueur
+
+1978
+1989
+
+4 décembre
+14 décembre
+
+1979
+1990
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+Applicable avec modifications.
+Applicable sans modification.

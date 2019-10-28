@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
 lang: "it"
-version: "2018-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20180808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20180808-it-pdf-a.pdf"
+version: "2019-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20191029/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20191029-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 20001
 Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 8 agosto 2018)
+(Stato 29 ottobre 2019)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -213,7 +213,7 @@ I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione l’8 agosto 20186
+Campo d’applicazione il 29 ottobre 20196
 Stati partecipanti
 
 Ratifica
@@ -255,10 +255,7 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Côte d’Ivoire
-Danimarca*
+Cook, Isole
 
 7 aprile
 30 giugno
@@ -295,10 +292,7 @@ Danimarca*
 6 giugno
 26 novembre
 20 giugno
-15 novembre
-29 luglio
-5 giugno
-6 giugno
+15 agosto
 
 6
 
@@ -341,10 +335,7 @@ Entrata in vigore
 2014
 1999
 2001
-1999
-1981
-1987
-1978
+2018
 
 7 aprile
 30 giugno
@@ -381,10 +372,7 @@ Entrata in vigore
 6 giugno
 26 novembre
 20 giugno
-15 novembre
-29 luglio
-5 giugno
-6 giugno
+15 agosto
 
 2011
 2000
@@ -421,12 +409,10 @@ Entrata in vigore
 2015
 2000
 2002
-2000
-1982
-1988
-1979
+2019
 
-RU 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735 e 2018 3039.
+RU 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735, 2018 3039, 2019
+3521.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -439,12 +425,17 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Danimarca*
 Dominica
 Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
 Estonia
+Eswatini
 Etiopia
 Figi
 Filippine
@@ -475,20 +466,18 @@ India
 Indonesia
 Iraq
 Irlanda
-Islanda
-Israele
-Italia
-Kazakstan
-Kenya
-Kirghizistan
-Kuwait
 
+15 novembre
+29 luglio
+5 giugno
+6 giugno
 29 aprile
 15 giugno
 23 novembre
 25 marzo
 15 giugno
 22 marzo
+5 giugno
 6 giugno
 18 maggio
 10 giugno
@@ -519,24 +508,22 @@ Kuwait
 17 ottobre
 11 settembre
 22 giugno
-30 giugno
-21 gennaio
-18 ottobre
-13 dicembre
-6 giugno
-12 gennaio
-15 agosto
 
 0.822.724.4
 
 Entrata in vigore
 
+1999
+1981
+1987
+1978
 2002
 1999
 1979
 1982
 1995
 1994
+1981
 2011
 1998
 1991
@@ -567,20 +554,18 @@ Entrata in vigore
 1990
 1978
 1979
-1981
-2010
-1979
-2000
-1990
-2007
-2000
 
+15 novembre
+29 luglio
+5 giugno
+6 giugno
 29 aprile
 15 giugno
 23 novembre
 25 marzo
 15 giugno
 22 marzo
+5 giugno
 6 giugno
 18 maggio
 10 giugno
@@ -611,20 +596,18 @@ Entrata in vigore
 17 ottobre
 11 settembre
 22 giugno
-30 giugno
-21 gennaio
-18 ottobre
-13 dicembre
-6 giugno
-12 gennaio
-15 agosto
 
+2000
+1982
+1988
+1979
 2003
 2000
 1980
 1983
 1996
 1995
+1982
 2012
 1999
 1992
@@ -655,13 +638,7 @@ Entrata in vigore
 1991
 1979
 1980
-1982
-2011
-1980
-2001
-1991
-2008
-2001
+
 7
 
 0.822.724.4
@@ -674,17 +651,26 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Islanda
+Israele
+Italia
+Kazakstan
+Kenya
+Kirghizistan
+Kuwait
 Laos
 Lesotho
 Lettonia
 Liberia
 Lituania
-Macedonia
+Macedonia del Nord
 Madagascar
 Malawi
 Malaysia
 Mali
+Malta
 Marocco
+Mauritania
 Maurizio
 Messico
 Moldova
@@ -707,18 +693,14 @@ Polonia
 Portogallo
 Regno Unito
 Rep. Centrafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Vincent e Grenadine
-San Marino
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
 
+30 giugno
+21 gennaio
+18 ottobre
+13 dicembre
+6 giugno
+12 gennaio
+15 agosto
 29 ottobre
 27 gennaio
 25 luglio
@@ -729,7 +711,9 @@ Sierra Leone
 1° ottobre
 14 giugno
 23 gennaio
+14 febbraio
 16 maggio
+23 settembre
 14 giugno
 28 giugno
 12 agosto
@@ -752,22 +736,18 @@ Sierra Leone
 9 gennaio
 15 febbraio
 5 giugno
-9 dicembre
-29 giugno
-18 dicembre
-12 ottobre
-9 novembre
-23 maggio
-17 giugno
-28 ottobre
-19 novembre
-13 maggio
-21 gennaio
 
 8
 
 Entrata in vigore
 
+1981
+2010
+1979
+2000
+1990
+2007
+2000
 2010
 1998
 1994
@@ -778,7 +758,9 @@ Entrata in vigore
 1986
 2002
 2008
+2019
 2013
+2019
 1994
 1978
 1996
@@ -801,18 +783,14 @@ Entrata in vigore
 1981
 1977
 2006
-1992
-2018
-2014
-2000
-2010
-1985
-1992
-2005
-2004
-2005
-1985
 
+30 giugno
+21 gennaio
+18 ottobre
+13 dicembre
+6 giugno
+12 gennaio
+15 agosto
 29 ottobre
 27 gennaio
 25 luglio
@@ -823,7 +801,9 @@ Entrata in vigore
 1° ottobre
 14 giugno
 23 gennaio
+14 febbraio
 16 maggio
+23 settembre
 14 giugno
 28 giugno
 12 agosto
@@ -846,18 +826,14 @@ Entrata in vigore
 9 gennaio
 16 maggio
 5 giugno
-9 dicembre
-29 giugno
-18 dicembre
-12 ottobre
-9 novembre
-23 maggio
-17 giugno
-28 ottobre
-19 novembre
-13 maggio
-21 gennaio
 
+1982
+2011
+1980
+2001
+1991
+2008
+2001
 2011
 1999
 1995
@@ -868,7 +844,9 @@ Entrata in vigore
 1987
 2003
 2009
+2020
 2014
+2020
 1995
 1979
 1997
@@ -891,17 +869,6 @@ Entrata in vigore
 1982
 1978
 2007
-1993
-2019
-2015
-2001
-2011
-1986
-1993
-2006
-2005
-2006
-1986
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
 internazionali del lavoro. Conv. n. 144
@@ -916,6 +883,18 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Samoa
+San Marino
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
 Singapore
 Siria
 Slovacchia
@@ -935,22 +914,29 @@ Sudafrica
 Suriname
 Svezia
 Svizzera
-Swaziland
 Tagikistan
 Tanzania
 Togo
 Trinidad e Tobago
 Turchia
+Turkmenistan
 Ucraina
 Uganda
 Ungheria
 Uruguay
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+9 dicembre
+29 giugno
+18 dicembre
+12 ottobre
+9 novembre
+5 dicembre
+23 maggio
+17 giugno
+28 ottobre
+19 novembre
+13 maggio
+21 gennaio
 4 ottobre
 28 maggio
 10 febbraio
@@ -959,6 +945,18 @@ Zimbabwe
 17 marzo
 15 giugno
 
+1992
+2018
+2014
+2000
+2010
+2018
+1985
+1992
+2005
+2004
+2005
+1985
 2010
 1985
 1997
@@ -967,6 +965,18 @@ Zimbabwe
 1994
 1988
 
+9 dicembre
+29 giugno
+18 dicembre
+12 ottobre
+9 novembre
+5 dicembre
+23 maggio
+17 giugno
+28 ottobre
+19 novembre
+13 maggio
+21 gennaio
 4 ottobre
 28 maggio
 10 febbraio
@@ -975,6 +985,18 @@ Zimbabwe
 17 marzo
 15 giugno
 
+1993
+2019
+2015
+2001
+2011
+2019
+1986
+1993
+2006
+2005
+2006
+1986
 2011
 1986
 1998
@@ -1012,102 +1034,124 @@ Zimbabwe
 16 novembre
 16 maggio
 28 giugno
-5 giugno
 23 gennaio
 30 maggio
 8 novembre
 7 giugno
 12 luglio
+9 settembre
 16 maggio
 13 gennaio
 4 gennaio
 22 maggio
-17 giugno
-9 giugno
-15 giugno
-4 dicembre
-14 dicembre
 
 1989
 2003
 1979
 1977
 2000
-1981
 2014
 1983
 1983
 1995
 1993
+2019
 1994
 1994
 1994
 1987
-1983
-2008
-2000
-1978
-1989
 
 15 giugno
 18 febbraio
 16 novembre
 16 maggio
 28 giugno
-5 giugno
 23 gennaio
 30 maggio
 8 novembre
 7 giugno
 12 luglio
+9 settembre
 16 maggio
 13 gennaio
 4 gennaio
 22 maggio
-17 giugno
-9 giugno
-15 giugno
-4 dicembre
-14 dicembre
 
 1989
 2004
 1980
 1978
 2001
-1982
 2015
 1984
 1984
 1996
 1994
+2020
 1995
 1995
 1995
 1988
-1984
-2009
-2001
-1979
-1990
+
+9
+
+0.822.724.4
+
+Tutela dei lavoratori
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Uzbekistan
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+13 agosto
+17 giugno
+9 giugno
+15 giugno
+4 dicembre
+14 dicembre
 
 *
 
 a
 b
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono
-essere consultati all’indirizzo Internet dell’Organizzazione Internazionale del Lavoro:
-www.ilo.org/dyn/normlex/en/f?p=1000:12001:0::NO o ottenuti presso la Direzione del
-diritto internazionale pubblico, Sezione trattati internazionali, 3003 Berna.
-Applicabile con mod.
-Applicabile senza mod.
-
-9
-
-0.822.724.4
-
 10
 
-Tutela dei lavoratori
+Entrata in vigore
+
+2019
+1983
+2008
+2000
+1978
+1989
+
+13 agosto
+17 giugno
+9 giugno
+15 giugno
+4 dicembre
+14 dicembre
+
+2020
+1984
+2009
+2001
+1979
+1990
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell' Organizzazione Internazionale del Lavoro:
+www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et
+recommandations à jour, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Applicabile con mod.
+Applicabile senza mod.
