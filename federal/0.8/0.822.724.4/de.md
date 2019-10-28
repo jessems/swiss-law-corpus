@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2018-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20180808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20180808-de-pdf-a.pdf"
+version: "2019-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20191029/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20191029-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20001
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 8. August 2018)
+(Stand am 29. Oktober 2019)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 Die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -37,8 +37,9 @@ Hat den vierten Gegenstand ihrer Tagesordnung unter dem Titel «Schaffung dreigl
 betreffend dreigliedrige Beratungen zur Förderung der Durchführung internationaler
 Arbeitsnormen, und
 Dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkommens erhalten sollen.
-Die Konferenz nimmt heute, am 21. Juni 1976, das folgende Übereinkommen an,
-das als Übereinkommen über dreigliedrige Beratungen (internationale Arbeitsnormen), 1976, bezeichnet wird.
+Die Konferenz nimmt heute, am 21. Juni 1976, das folgende Übereinkommen an, das
+als Übereinkommen über dreigliedrige Beratungen (internationale Arbeitsnormen),
+1976, bezeichnet wird.
 
 AS 2003 1620; BBl 2000 330
 1
@@ -202,7 +203,7 @@ gleicher Weise massgebend.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 8. August 20186
+Geltungsbereich am 29. Oktober 20196
 Vertragsstaaten
 
 Ratifikation
@@ -236,7 +237,8 @@ Burundi
 Chile
 China
 Hongkong* a
-Macau a
+Macau b
+Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark*
@@ -247,8 +249,7 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Fidschi
-Finnland
+Eswatini
 
 7. April
 2010
@@ -299,6 +300,8 @@ Finnland
 6. Juni
 1997
 20. Dezember 1999
+15. August
+2018
 29. Juli
 1981
 5. Juni
@@ -318,10 +321,8 @@ Finnland
 1995
 22. März
 1994
-18. Mai
-1998
-2. Oktober
-1978
+5. Juni
+1981
 
 7. April
 2011
@@ -372,6 +373,8 @@ Finnland
 1. Juli
 1997
 20. Dezember 1999
+15. August
+2019
 29. Juli
 1982
 5. Juni
@@ -391,18 +394,15 @@ Finnland
 1996
 22. März
 1995
-18. Mai
-1999
-2. Oktober
-1979
+5. Juni
+1982
 
 6
 
 6
 
-AS 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735, 2018 3039.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735, 2018 3039 und
+2019 3521. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.822.724.4
 
@@ -416,6 +416,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Fidschi
+Finnland
 Frankreich
 Französisch Guyana b
 Französisch Polynesien b
@@ -457,9 +459,11 @@ Korea (Süd-)
 Kuwait
 Laos
 Lesotho
-Lettland
-Liberia
 
+18. Mai
+1998
+2. Oktober
+1978
 8. Juni
 1982
 8. Juni
@@ -536,11 +540,11 @@ Liberia
 2010
 27. Januar
 1998
-25. Juli
-1994
-25. März
-2003
 
+18. Mai
+1999
+2. Oktober
+1979
 8. Juni
 1983
 8. Juni
@@ -617,10 +621,6 @@ Liberia
 2011
 27. Januar
 1999
-25. Juli
-1995
-25. März
-2004
 7
 
 0.822.724.4
@@ -634,14 +634,17 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Lettland
+Liberia
 Litauen
 Madagaskar
 Malawi
 Malaysia
 Mali
+Malta
 Marokko
+Mauretanien
 Mauritius
-Mazedonien
 Mexiko
 Moldau
 Mongolei
@@ -655,6 +658,7 @@ Niederlande
 Aruba
 Niger
 Nigeria
+Nordmazedonien
 Norwegen
 Österreich
 Pakistan
@@ -667,18 +671,18 @@ Ruanda
 Rumänien
 Russland
 Sambia
+Samoa
 San Marino
 São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
 Serbien
-Seychellen
-Sierra Leone
-Simbabwe
-Singapur
-Slowakei
 
+25. Juli
+1994
+25. März
+2003
 26. September 1994
 22. April
 1997
@@ -688,11 +692,13 @@ Slowakei
 2002
 23. Januar
 2008
+14. Februar
+2019
 16. Mai
 2013
+23. September 2019
 14. Juni
 1994
-8. Dezember 2005
 28. Juni
 1978
 12. August
@@ -718,6 +724,7 @@ Slowakei
 2018
 3. Mai
 1994
+8. Dezember 2005
 9. August
 1977
 2. März
@@ -738,6 +745,7 @@ Slowakei
 9. Dezember 1992
 18. Dezember 2014
 4. Dezember 1978
+5. Dezember 2018
 23. Mai
 1985
 17. Juni
@@ -749,16 +757,11 @@ Slowakei
 19. November 2004
 13. Mai
 2005
-28. Oktober
-2005
-21. Januar
-1985
-14. Dezember 1989
-4. Oktober
-2010
-10. Februar
-1997
 
+25. Juli
+1995
+25. März
+2004
 26. September 1995
 22. April
 1998
@@ -768,11 +771,13 @@ Slowakei
 2003
 23. Januar
 2009
+14. Februar
+2020
 16. Mai
 2014
+23. September 2020
 14. Juni
 1995
-8. Dezember 2006
 28. Juni
 1979
 12. August
@@ -798,6 +803,7 @@ Slowakei
 2019
 3. Mai
 1995
+8. Dezember 2006
 9. August
 1978
 2. März
@@ -818,6 +824,7 @@ Slowakei
 9. Dezember 1993
 18. Dezember 2015
 4. Dezember 1979
+5. Dezember 2019
 23. Mai
 1986
 17. Juni
@@ -829,15 +836,6 @@ Slowakei
 19. November 2005
 13. Mai
 2006
-28. Oktober
-2006
-21. Januar
-1986
-14. Dezember 1990
-4. Oktober
-2011
-10. Februar
-1998
 
 8
 
@@ -853,6 +851,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
@@ -860,7 +863,6 @@ St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika
 Suriname
-Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -869,10 +871,12 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik
 Türkei
+Turkmenistan
 Uganda
 Ukraine
 Ungarn
 Uruguay
+Usbekistan
 Venezuela
 Vereinigte Staaten
 Amerikanische Jungferninseln b
@@ -884,9 +888,16 @@ Pazifik-Inseln unter amerikanischer Verwaltung b
 Puerto Rico b
 Vereinigtes Königreich
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+28. Oktober
+2005
+21. Januar
+1985
+14. Dezember 1989
+4. Oktober
+2010
+10. Februar
+1997
 29. Juni
 2011
 13. Februar
@@ -899,8 +910,6 @@ Zypern
 18. Februar
 2003
 16. November 1979
-5. Juni
-1981
 28. Mai
 1985
 23. Januar
@@ -916,6 +925,7 @@ Zypern
 2000
 12. Juli
 1993
+9. September 2019
 13. Januar
 1994
 16. Mai
@@ -924,6 +934,8 @@ Zypern
 1994
 22. Mai
 1987
+13. August
+2019
 17. Juni
 1983
 15. Juni
@@ -933,6 +945,15 @@ Zypern
 28. Februar
 1989
 
+28. Oktober
+2006
+21. Januar
+1986
+14. Dezember 1990
+4. Oktober
+2011
+10. Februar
+1998
 29. Juni
 2012
 13. Februar
@@ -945,8 +966,6 @@ Zypern
 18. Februar
 2004
 16. November 1980
-5. Juni
-1982
 28. Mai
 1986
 23. Januar
@@ -962,6 +981,7 @@ Zypern
 2001
 12. Juli
 1994
+9. September 2020
 13. Januar
 1995
 16. Mai
@@ -970,6 +990,8 @@ Zypern
 1995
 22. Mai
 1988
+13. August
+2020
 17. Juni
 1984
 15. Juni
@@ -995,42 +1017,56 @@ Zypern
 28. Februar
 15. Februar
 9. Juni
-5. Juni
-28. Juni
 
 1989
 1989
 1977
 2008
-2006
-1977
 
 15. Juni
 15. Juni
 16. Mai
 9. Juni
-5. Juni
-28. Juni
 
 1989
 1989
 1978
 2009
-2007
-1978
-
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation:
-www.ilo.org/dyn/normlex/en/f?p=1000:12001:0::NO eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-a Anwendung mit Änderungen.
-b Anwendung ohne Änderungen.
 
 9
 
 0.822.724.4
 
-10
-
 Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
+5. Juni
+28. Juni
+
+Inkrafttreten
+
+2006
+1977
+
+5. Juni
+28. Juni
+
+2007
+1978
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Internationale Arbeitsorganisation:
+www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et
+recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Anwendung mit Änderungen.
+b Anwendung ohne Änderungen.
+
+10
