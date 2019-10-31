@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "en"
-version: "2019-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20190219/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20190219-en-pdf-a.pdf"
+version: "2019-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20191101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20191101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on the Reduction of CO2 Emissions
 (CO2 Ordinance)
-of 30 November 2012 (Status as of 19 February 2019)
+of 30 November 2012 (Status as of 1 November 2019)
 
 The Swiss Federal Council,
 on the basis of the CO2 Act of 23 December 20111 (CO2 Act),
@@ -30,8 +30,8 @@ Greenhouse Gases
 
 Art. 1
 1 This Ordinance regulates the reduction in the emission of the following greenhouse
-
 gases:
+
 a.
 
 carbon dioxide (CO2);
@@ -316,9 +316,10 @@ implementation has not yet begun.
 
 the conditions of paragraph 1 and had already been demonstrably registered in the
 programme before the inclusion.
-3 Programmes that only comprise one planned component activity on expiry of the
 
+3 Programmes that only comprise one planned component activity on expiry of the
 first crediting period shall be continued as projects under Article 5.16
+
 Art. 6
 
 Validation of projects and programmes
@@ -392,6 +393,7 @@ activity per specified technology.
 requested in paragraph 2 letters d, e and i shall meet the requirements of Annexes 3a
 or 3b.18
 3 For the validation the validator examines the information specified in paragraph 2
+
 and whether the project meets the requirements of Article 5 or the programme meets
 the requirements of Articles 5 and 5a respectively.
 4 It summarizes the results of the examination in a validation report.
@@ -481,6 +483,7 @@ may limit the verification to a single representative planned component activity
 ted to the FOEN at least every three years following the start of implementation
 under Article 5 paragraph 2. The emission reductions must be disclosed per calendar
 year.20
+
 6 The FOEN shall specify the form of the monitoring report.21
 
 Art. 10
@@ -491,7 +494,9 @@ Issuance of attestations
 
 report. Where required in order to issue attestations, the FOEN shall conduct further
 enquiries relating to the applicant.22
-1bis It shall decide whether to issue attestations on the basis of the information mentioned in paragraph 1.23
+1bis It shall decide whether to issue attestations on the basis of the information men-
+
+tioned in paragraph 1.23
 2 Attestations for projects are issued for the extent to which emission reductions
 
 have demonstrably been achieved up to the end of the crediting period.
@@ -501,6 +506,7 @@ have demonstrably been achieved for no longer than ten years after the end of th
 programme’s crediting period, if the relevant planned component activity has been
 started during the crediting period.
 4 Emission reductions that are attributable to non-refundable payments from the
+
 Confederation, cantons or communes for promoting renewable energies, energy
 efficiency or climate protection are only attested to the applicant if it proves that the
 responsible public bodies have not otherwise claimed the emission reductions.
@@ -551,9 +557,10 @@ project or programme description by more than 20 per cent.
 
 substantial modification are only attested in accordance with a new decision on
 qualification in accordance with Article 8.
-4 After revalidation, from the time the substantial modification is made the crediting
 
+4 After revalidation, from the time the substantial modification is made the crediting
 period lasts for:25
+
 a.
 
 seven years if the crediting period has not yet been extended;
@@ -621,11 +628,11 @@ Attestations for companies with a target agreement regarding the
 progression of energy consumption
 
 1 Companies that have agreed with the Confederation on targets for the progression
-
 of energy consumption and also have commitments to reduce CO2 emissions (target
 agreement with an emissions target), without being exempt from the CO2 levy for
 this purpose, are issued attestations for domestic emission reductions on application
 if:
+
 a.
 
 the target agreement with an emissions target meets the requirements of Article 67 Paragraphs 1–3, is validated at the company’s own expense by a
@@ -691,6 +698,7 @@ Administration of attestations and data
 
 the same time provide the FOEN the operator or personal account to which the
 attestations should be issued. Attestations are issued and administered in the Emissions Trading Registry in accordance with Articles 57–65.
+
 2 The following data and documents are managed in a FOEN-administered database:
 
 a.
@@ -754,7 +762,6 @@ d.
 verification reports in accordance with Article 9 paragraph 4.
 
 2 Before publication, the FOEN shall provide the applicant with the documentation
-
 specified in paragraph 1. It shall require the applicant to indicate the information that
 in the applicant’s opinion is subject to manufacturing and trade secrecy.38
 
@@ -764,7 +771,6 @@ Coordination of Adaptation Measures
 
 Art. 15
 1 The FOEN coordinates the measures specified in Article 8 paragraph 1 of the
-
 CO2 Act.
 2 It thereby takes account of the cantons’ measures.
 3 The cantons regularly inform the FOEN about their measures.
@@ -775,6 +781,7 @@ Art. 16
 1 The cantons regularly report to the FOEN on technical measures for reducing
 
 CO2 emissions from buildings.
+
 2 The report must contain information regarding:
 
 a.
@@ -796,7 +803,6 @@ Section 1
 General Provisions
 Art. 17
 1 The provisions of this Chapter apply to any person who imports into Switzerland
-
 or manufactures in Switzerland a passenger car, van or light articulated vehicle
 
 38
@@ -814,6 +820,7 @@ Taxation
 which is then registered for the first time. The condition of the vehicle when first
 registered is decisive.
 2 Vehicles registered for the first time in Switzerland are deemed registered for the
+
 first time; excluded are vehicles that have been registered abroad for more than six
 months before a customs declaration in Switzerland.
 3 Registration in a customs enclave in accordance with Article 3 paragraph 3 of the
@@ -822,11 +829,11 @@ Customs Act of 18 March 200540 (CustA) and in Liechtenstein is deemed registrati
 paragraph 2 CustA, with the exception of Liechtenstein, is deemed registration
 abroad.
 4 If the deadline specified in paragraph 1 leads to the significant unequal treatment
-
 of importers of vehicles that have already been registered abroad before a customs
 declaration in Switzerland and importers of vehicles that have not been registered
 abroad before a customs declaration in Switzerland, or should misuses occur, then
 DETEC may:
+
 a.
 
 shorten or extend the deadline by no more than one year;
@@ -852,10 +859,10 @@ Major importer
 ence year in relation to its fleets of new vehicles if at least 50 passenger cars from
 these fleets were registered for the first time in the year before the reference year.
 2 An importer is deemed to be a large-scale importer of vans or light articulated
-
 vehicles in the reference year in relation to its fleets of new vehicles if at least six
 such vehicles from these fleets were registered for the first time in the year before
 the reference year.
+
 Art. 19
 
 Provisional treatment as a large-scale importer
@@ -867,8 +874,9 @@ of new vehicles if no more than 49 passenger cars or, where applicable, no more
 than five vans or light articulated vehicles were registered for the first time from
 these fleets in the year before the reference year.
 2 Passenger cars or, where applicable, vans or light articulated vehicles that are
+registered for the first time in the reference year after the date on which the applica-
 
-registered for the first time in the reference year after the date on which the applica40
+40
 
 12
 
@@ -925,9 +933,9 @@ al Roads Office (FEDRO) has, by submission of a type approval, been notified of
 the data required for calculating any sanction and for the allocation of the vehicle to
 a fleet of new vehicles.
 2 In the case of vehicles without type approval, the large-scale importer must submit
-
 the following documentation to FEDRO before the vehicle is registered for the first
 time:
+
 a.
 
 41
@@ -984,6 +992,7 @@ unless the importer submits the data in accordance with paragraphs 3 or 4 to FED
 before the deadline.
 
 2 If details of the unladen weight are not included in the type approval of vans and
+
 light articulated vehicles, the unladen weight recorded at the vehicle inspection in
 the inspection report in accordance with Article 6 paragraph 3 RVTAO is decisive.
 3 The importer may submit the following data based on the certificate of conformity
@@ -1019,8 +1028,8 @@ for vans and light articulated vehicles with multi-stage type approval in accord
 
 vehicle is registered for the first time, the evidence in accordance with Article 25
 paragraph 1 letters b–d must be submitted to FEDRO within the deadline in accordance with paragraph 5.
-5 The data and evidence in accordance with paragraphs 3 and 4 must be submitted
 
+5 The data and evidence in accordance with paragraphs 3 and 4 must be submitted
 by the 31 January following the reference year or, in the case of a small-scale importers, before the vehicle is registered for the first time.
 6 In order to verify the data in accordance with paragraphs 3 and 4, FEDRO and the
 
@@ -1055,8 +1064,8 @@ the inspection report from an inspection centre that is competent in accordance 
 FEDRO in accordance with Article 17 paragraph 2 RVTAO.
 
 2 If the vehicle is a van or a light articulated vehicle with a multi-stage type approval
-in accordance with Article 3 point 7 of Directive 2007/46/EC46, in determining the
 
+in accordance with Article 3 point 7 of Directive 2007/46/EC46, in determining the
 43
 
 44
@@ -1084,7 +1093,9 @@ not available, the CO2 emissions are calculated in accordance with Annex 4. The
 unladen weight in kg in accordance with Article 7 RVTRO is decisive. The importer
 must provide proof of this unladen weight value in the form of a certificate of
 weight.
-4 If the CO2 emissions of a vehicle cannot be calculated in accordance with paragraph 3, passenger cars shall be assumed to produce emissions of 300 g CO2/km and
+4 If the CO2 emissions of a vehicle cannot be calculated in accordance with para-
+
+graph 3, passenger cars shall be assumed to produce emissions of 300 g CO2/km and
 vans and light articulated vehicles 400 g CO2/km.
 
 Art. 26
@@ -1234,8 +1245,8 @@ ance with Article 13 paragraph 1 of the CO2 Act and Annex 5 and draws up the fin
 invoice, taking into account any advance payments in accordance with Article 31
 paragraph 2.
 4 If the final invoice results in a surplus in favour of the large-scale importer, the
-
 SFOE refunds the surplus.
+
 Art. 31
 
 Quarterly advance payments
@@ -1267,9 +1278,9 @@ the average CO2 emissions of a fleet of new vehicles exceed the individual
 target in the reference year by more than 5g CO2 / km.
 
 3 The SFOE shall calculate the amount of the advance payments on the basis of the
-
 data in paragraph 1. Advance payments already made are taken into account in
 preparing the invoice.
+
 Art. 32
 
 Payment deadline and interest
@@ -1307,7 +1318,6 @@ Security
 may order it to be treated as a small-scale importer until the amount owed has been
 paid in full.
 2 If the SFOE considers the payment of the penalty or interest on arrears to be at
-
 risk, it may order that it be secured in the form of a cash deposit or a bank guarantee.
 
 Section 5
@@ -1350,8 +1360,8 @@ SR 642.124
 Taxation
 
 3 The SFOE shall inform the public in some suitable form about the targets reached
-
 and publish the following information in particular:
+
 a.
 
 the total sanctions levied and the administrative expense;
@@ -1394,9 +1404,10 @@ Companies obliged to participate
 1 A company is obliged to participate in the ETS if it is engaged in an activity listed
 
 in Annex 6.55
-2 A company that newly engages in an activity listed in Annex 6 notifies the FOEN
 
+2 A company that newly engages in an activity listed in Annex 6 notifies the FOEN
 no later than three months after starting the activity.
+
 Art. 41
 
 Exemption from the obligation to participate
@@ -1417,7 +1428,9 @@ Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 329
 
 CO2 Ordinance
 
-2 The company must continue to submit a monitoring plan (Art. 51) and a monitoring report (Art. 52) unless it has made a commitment to reduce greenhouse gas
+2 The company must continue to submit a monitoring plan (Art. 51) and a monitor-
+
+ing report (Art. 52) unless it has made a commitment to reduce greenhouse gas
 emissions in accordance with Article 31 paragraph 156 of the CO2 Act.
 3 If the company’s greenhouse gas emissions increase to more than 25 000 tonnes
 
@@ -1496,8 +1509,8 @@ Taxation
 
 b.60 installations used primarily for the disposal of hazardous waste in accordance with Article 3 letter c of the Waste Management Ordinance of 4 December 201561 (WastMA).
 3 For thermal fuels used in fixed installations that are not taken into account, the
-
 CO2 levy is not refunded.
+
 Art. 43a62
 
 Withdrawal
@@ -1536,6 +1549,7 @@ Emission allowances to be allocated free of charge
 charge annually to ETS companies, based on the benchmarks and adaptation factors
 described in Annex 9 and taking account of European Union regulations.
 2 If the total quantity of emission allowances to be allocated free of charge exceeds
+
 the maximum quantity available minus the reserve in accordance with Article 45
 paragraph 2, then the FOEN reduces the emission allowances allocated to individual
 ETS companies pro rata.
@@ -1561,7 +1575,6 @@ Allocating emission allowances free of charge to new ETS
 participants
 
 1 A company that participates for the first time in the ETS after 1 January 2013
-
 receives an allocation of emission allowances free of charge from the reserve in
 accordance with Article 45 paragraph 2 from the start of its participation in the ETS.
 2 Emission allowances are allocated free of charge in accordance with Article 46.
@@ -1614,7 +1627,6 @@ Increase in the emission allowances to be allocated free of charge
 
 ETS company is increased if a physical change in a fixed installation or the expansion of a new fixed installation leads to an increase of at least 10 per cent in a subinstallation’s installed capacity.
 2 The additional emission allowances are allocated from the date on which the
-
 additional capacity has been used for 90 days at an average of at least 40 per cent
 (normal operation).
 3 If a new sub-installation is created by a physical change in a fixed installation or by
@@ -1711,8 +1723,8 @@ for the remaining fixed installations and greenhouse gas emissions: 4.5 per
 cent of the greenhouse gas emissions of the years 2013–2020.
 
 2 For fixed installations that in the years 2013–2020 have only been intermittently
-
 taken into account in the ETS, the maximum quantity of emission-reduction certificates is reduced according to the applicable duration.69
+
 Art. 4970
 
 Recalculation of the quantity of emission-reduction certificates
@@ -1763,6 +1775,7 @@ Monitoring plan
 
 FOEN for approval no later than three months after the deadline for notification of
 new activities specified in Article 40 paragraph 2.
+
 2 A company that is participating in the ETS by application submits a monitoring
 
 plan to the FOEN for approval no later than three months after the deadline for the
@@ -1885,8 +1898,8 @@ Obligation
 permitted, emission reduction certificates. Decisive are the relevant greenhouse gas
 emissions of the fixed installations that have been taken into account.
 2 An ETS company meets these obligations each year by 30 April for the greenhouse
-gas emissions of the previous year.
 
+gas emissions of the previous year.
 Art. 55a74
 
 Case of hardship
@@ -1926,7 +1939,6 @@ annually.
 
 must be transferred annually to an account of the Swiss Confederation in the European Union Emissions Trading System.
 5 The FOEN transfers back the European emission allowances transferred by an ETS
-
 company in accordance with paragraph 4 to the company if no convention regarding
 
 74
@@ -1954,7 +1966,6 @@ Non-compliance with obligations
 or emission reduction certificates by the deadline, then the FOEN rules on a penalty
 in accordance with Article 21 of the CO2 Act.
 2 The payment deadline is 30 days from the issue of the ruling. If a payment is late,
-
 default interest at the rate of 5 per cent per year is charged.
 3 If an ETS company does not surrender emission allowances or emission reduction
 
@@ -2006,6 +2017,7 @@ Opening an account
 1 Companies and persons under Article 57 paragraphs 1–3 must apply to the FOEN
 
 to open an account.
+
 2 The application must include:
 
 a.
@@ -2039,7 +2051,6 @@ a declaration that the applicant accepts the General Terms and Conditions of
 the Emissions Trading Registry.
 
 3 Companies registered in a State in which no commercial register is maintained
-
 confirm by another form of supporting document their existence and the authorisation to sign of the person entitled to represent the company.
 4 The FOEN may require the information in accordance with paragraphs 2 and 3 to
 be authenticated.
@@ -2104,6 +2115,7 @@ infrastructures.
 
 company or a person mentioned in paragraph 1 letter b due to one of the criminal
 offences described in paragraph 1 letter b.
+
 3 If the FOEN rejects the account opening of a company that is obliged to participate
 
 in the ETS, then the FOEN opens a frozen account to which the emission allowances
@@ -2116,8 +2128,8 @@ Entry in the Emissions Trading Registry
 1 All emission allowances, emission-reduction certificates, attestations and auction
 
 bids must be recorded in the Emissions Trading Registry.
-2 Changes in the holding of emission allowances, emission-reduction certificates and
 
+2 Changes in the holding of emission allowances, emission-reduction certificates and
 attestations are valid only if they are recorded in the Emissions Trading Registry.
 3 Emission-reduction certificates for the following emission reductions may not be
 
@@ -2190,7 +2202,6 @@ Registry management
 
 transactions and auction bids.
 2 It ensures that it is possible to reproduce all the data relevant to transactions and
-
 auction bids at any time.
 3 In addition to the information submitted when an account is opened, it may also
 
@@ -2220,9 +2231,7 @@ Account freezing and closure
 is pending due to an offence under Article 59a paragraph 1 letter b, then the FOEN
 freezes the user access or accounts concerned. The freeze lasts until such time as the
 regulations are adhered to or the investigation is concluded.
-2 The FOEN may close accounts that do not contain any emission allowances, emis-
-
-sion-reduction certificates or attestations and that have not been used for at least a
+2 The FOEN may close accounts that do not contain any emission allowances, emission-reduction certificates or attestations and that have not been used for at least a
 year.
 84
 85
@@ -2347,6 +2356,7 @@ together they have emitted a total of more than 100 tonnes CO2eq of greenhouse g
 4 The companies are deemed a single company. They must designate a representa-
 
 tive.
+
 Art. 67
 
 Emissions target
@@ -2354,6 +2364,7 @@ Emissions target
 1 The emissions target is the maximum total amount of greenhouse gases that a
 
 company may emit by the end of 2020.
+
 2 The FOEN calculates the emissions target on the basis of a linear reduction course.
 3 The linear reduction course is based on Article 31 paragraph 3 of the CO2 Act and:
 
@@ -2416,6 +2427,7 @@ request that the extent of its reduction be determined by means of a measures ta
 2 The measures target includes the total amount of greenhouse gas emissions that the
 
 company must reduce by the end of 2020 by means of measures.
+
 3 The measures target is determined based on Article 31 paragraph 3 of the CO2 Act
 
 and:
@@ -2472,7 +2484,6 @@ the emissions target or measures target that the company strives for.
 
 of the private organisations commissioned by the FOEN in accordance with Article 130 paragraph 6.91
 3 The FOEN may request additional information if required for the determination of
-
 reduction obligations, particularly about:
 
 90
@@ -2564,6 +2575,7 @@ target with a justification and planned corrective measures.
 3 The data must be contrasted in a summary table with comparative data from previ-
 
 ous years. The FOEN defines the form of the monitoring report in a directive.
+
 4 The FOEN may request additional information if required for monitoring.
 
 Art. 73
@@ -2596,7 +2608,6 @@ b.
 in one year by at least 30 per cent.
 
 2 It amends the emissions target retroactively from the beginning of the year in
-
 which the company’s greenhouse gas emissions first exceeded or fell short of the
 reduction course.
 3 It takes account of the criteria in Article 67 paragraph 3.
@@ -2624,7 +2635,6 @@ Adjustment of the reduction obligation of companies operating CHP
 plants
 
 1 On request, the FOEN shall adjust the reduction obligation of companies operating
-
 CHP plants and applying for a refund of the CO2 levy in accordance with Article 96a.
 2 Applications must be submitted to the FOEN by 31 May of the following year.
 3 Applications must contain information on:
@@ -2649,6 +2659,7 @@ Counting emission reduction certificates
 been issued attestations in accordance with Article 12 may have emission reduction
 certificates taken into account towards meeting its reduction obligations to the
 following extent:
+
 95
 96
 97
@@ -2699,7 +2710,6 @@ Failure to meet reduction obligations and the investment
 obligation100
 
 1 If a company fails to meet its reduction obligation, then the FOEN rules on a
-
 penalty in accordance with Article 32 of the CO2 Act.
 1bis If a company that operates CHP plants fails to meet the investment obligation in
 
@@ -2707,9 +2717,12 @@ accordance with Article 96a paragraph 2 or Article 98a paragraph 2, the FOEN sha
 order the repayment of 40 per cent of the refund paid for fuels used for electricity
 production in accordance with Article 32a of the CO2 Act.101
 2 The payment deadline is 30 days from the entry of the ruling. If a payment is late,
-default interest at the rate of 5 per cent per year is charged.
-3 The amounts repaid in accordance with paragraph 1bis shall be deemed to be revenue from the CO2 levy.102
 
+default interest at the rate of 5 per cent per year is charged.
+
+3 The amounts repaid in accordance with paragraph 1bis shall be deemed to be reve-
+
+nue from the CO2 levy.102
 Art. 77
 
 Security for the penalty
@@ -2796,8 +2809,8 @@ Overall efficiency
 
 1 A power plant must have an overall efficiency of at least 62 per cent.
 2 The overall efficiency of a power plant at a location at which a power plant was
-earlier operated must be at least 58.5 per cent.
 
+earlier operated must be at least 58.5 per cent.
 Art. 82
 
 Installations not deemed power plants
@@ -2958,9 +2971,9 @@ Exemptions from the compensation obligation for small quantities
 before three years, have released such small quantities of motor fuels for consumption that their use as energy has resulted in emissions of less than 1000 tonnes CO2
 per year.
 2 The exemption from the compensation obligation extends until the beginning of
-
 the year in which the CO2 emissions resulting from the use as energy of motor fuels
 for consumption exceed 1000 tonnes.
+
 Art. 88
 
 Compensation pools
@@ -3066,12 +3079,11 @@ Taxation
 requirements of Article 9. A monitoring report and accompanying verification report
 per project and programme are to be submitted to the FOEN.113
 4 To meet a compensation obligation, the company or person submits a detailed and
-
 transparent report on the costs of each tonne CO2 compensated. For selfimplemented projects and programmes, development costs and operational expenses
 are to be separately documented.114
 5 The following data and documents are managed in a FOEN-administered database
-
 per person with a compensation obligation:
+
 a.
 
 the extent of the compensation obligation;
@@ -3108,13 +3120,14 @@ Failure to meet a compensation obligation
 1 If a company or person obliged to compensate does not do so by the deadline, then
 
 the FOEN grants an appropriate grace period.
+
 2 If a company or person obliged to compensate does not do so within the grace
 
 period, then the FOEN rules on a penalty in accordance with Article 28 of the CO2
 Act.
 3 The payment deadline is 30 days from the issue of the ruling. If a payment is late,
-
 default interest at the rate of 5 per cent per year is charged.
+
 4 The lacking emission reduction certificates must be surrendered by 1 June of the
 
 following year.
@@ -3291,8 +3304,8 @@ accordance with letter a with reasons and details of the planned corrective
 measures.
 
 3 On application, the FOEN may extend the period referred to in paragraph 2 letter e
-
 by two years.
+
 Art. 97
 
 Application for refund by companies exempt from the CO2 levy
@@ -3300,6 +3313,7 @@ Application for refund by companies exempt from the CO2 levy
 1 An application for refund must be submitted to the Swiss Federal Customs Admin-
 
 istration (FCA) in the prescribed form.
+
 2 It must include:
 
 118
@@ -3332,9 +3346,9 @@ the applicable rate of the CO2 levy.
 
 3 The FCA may demand further evidence if required for determining the refund.
 
-Art. 98
-
 Periodicity of the refund for companies exempt from the CO2 levy
+
+Art. 98
 
 1 An application for refund may cover a period of 1–12 months.
 2 It must be submitted by 30 June for the CO2 levy paid for:
@@ -3355,6 +3369,7 @@ Refund for companies that operate CHP plants and are neither
 participating in the ETS nor subject to a reduction obligation
 
 1 On request, a company which is neither a participant in the ETS nor subject to a
+
 reduction obligation and which operates CHP plants in accordance with Article 32a
 paragraph 1 of the CO2 Act shall be refunded 60 per cent of the CO2 levy on the
 fuels used for electricity production for each CHP plant which has a rated thermal
@@ -3386,6 +3401,7 @@ it implements the measures within three subsequent years.
 3 The FOEN may, on request, extend the period referred to in paragraph 2 letter e by
 
 two years.
+
 Art. 98b121
 
 Application for a refund for companies operating CHP plants and
@@ -3670,7 +3686,6 @@ Reporting
 
 1 Reporting is based on Article 59 EnO129.
 2 The report must provide adequate information on the emission reductions expected
-
 and achieved with the funding programme, in addition to the information in accordance with Article 59 paragraph 3 EnO per project funded and broken down by the
 individual measures.
 3 The SFOE shall forward the report to the FOEN for information purposes.
@@ -3725,6 +3740,7 @@ has been secured.
 
 examine applications. In addition, the canton concerned may appoint a representative to the expert panel.
 4 The panel of experts evaluates the applications and makes a recommendation for
+
 the SFOE’s assessment of the project. The cantonal representative has no vote in the
 recommendation to the SFOE. The panel of experts may call in further experts to
 carry out its tasks.
@@ -3769,9 +3785,7 @@ Reclaiming financial assistance
 
 mutandis to reclaiming financial assistance. Financial assistance can also be reclaimed if the operations of the plant generate profits that subsequently make the
 financial assistance appear unnecessary.
-2 If the project is used for other purposes and a profit is made, the SFOE may de-
-
-mand a pro rata or full repayment of the financial assistance paid out.
+2 If the project is used for other purposes and a profit is made, the SFOE may demand a pro rata or full repayment of the financial assistance paid out.
 3 The SFOE must be informed of any other use or sale regarding:
 
 a.
@@ -3810,7 +3824,6 @@ the lender takes the guarantee into account in determining the interest on the
 loan.
 
 2 It only guarantees loans granted by a bank in accordance with the Federal Act of
-
 8 November 1934137 on Banks and Savings Banks or another appropriate lender.
 3 The guarantee may secure all or part of the loan but may not exceed three million
 
@@ -3858,6 +3871,7 @@ the requirements of Article 114.
 3 The FOEN may request additional information if it is required for assessing the
 
 application.
+
 4 It may require collateral to secure the guarantee in well-founded cases.138
 
 Art. 116
@@ -3899,6 +3913,7 @@ office. It determines the principles for awarding guarantees and for the organis
 3 The guarantees committee assesses the guarantee requests on behalf of the FOEN
 
 at the request of the administrative office.
+
 4 The administrative office manages the technology fund’s operations. It is responsi-
 
 ble in particular for the assessment of guarantee requests, administration of the
@@ -3952,9 +3967,10 @@ Portion of the revenue for the public
 year’s estimated annual revenue for the public and the difference from the amount
 estimated two years earlier and the public’s share of the funds not used two years
 earlier in accordance with Article 34 paragraph 4 of the CO2 Act.144
-2 The estimated annual revenue equals the anticipated receipts plus positive or minus
-negative interest as of 31 December.
 
+2 The estimated annual revenue equals the anticipated receipts plus positive or minus
+
+negative interest as of 31 December.
 Art. 120
 
 Distribution
@@ -4007,7 +4023,6 @@ SR 833.1
 Taxation
 
 4 Distributions to persons who are only intermittently insured by an insurer during
-
 the collection year are in proportion to the duration of their stay.
 5 The insurers settle the amounts by deducting the distributions from the premiums
 
@@ -4019,9 +4034,7 @@ Payouts to the insurers
 1 The portion of the revenue for the public is proportionately paid out to insurers by
 
 30 June of the collection year.
-2 Decisive for the calculation of the amount for each insurer is the number of per-
-
-sons it has insured who meet the requirements of Article 120 paragraph 3 as of
+2 Decisive for the calculation of the amount for each insurer is the number of persons it has insured who meet the requirements of Article 120 paragraph 3 as of
 1 January of the collection year.
 3 The difference between the amounts paid out and the sum of the actual distributed
 
@@ -4081,8 +4094,8 @@ Amended by No I of the O of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 675
 CO2 Ordinance
 
 2 The estimated annual revenue equals the anticipated receipts plus positive or minus
-negative interest as of 31 December.
 
+negative interest as of 31 December.
 Art. 125
 
 Distribution
@@ -4095,30 +4108,25 @@ and under the supervision of, the FOEN. The difference between estimated and
 actual annual revenues and the public’s share of the unused funds in accordance with
 Article 34 paragraph 4 of the CO2 Act are balanced in the distribution two years
 later.150
-2 The compensation offices shall distribute the portion of the revenue for the busi-
-
-ness community by 30 September of the collection year. If justified, these deadlines
+2 The compensation offices shall distribute the portion of the revenue for the business community by 30 September of the collection year. If justified, these deadlines
 may be appropriately extended by the FOEN on application.151
-3 They distribute the portion of the revenue for the business community in propor-
-
-tion to the employees’ qualifying salary for OASI two years before the collection
+3 They distribute the portion of the revenue for the business community in proportion to the employees’ qualifying salary for OASI two years before the collection
 year. Salaries subsequently corrected due to employer reviews will not be taken into
 account.
 4 The compensation offices distribute the portion of the revenue for the business
-
 community by offsetting them against employers’ contributions due in the collection
 year or by a pay-out to employers. Amounts of 50 francs or more that cannot be
 offset will be paid out. In the event of changes being made, amounts of 50 francs or
 more will be offset or paid out.152
+
 Art. 126
 
 Organisation
 
 1 The FOEN notifies the compensation offices annually of the distribution factor.
-2 The
-
-compensation offices inform claim-eligible employers annually about the
+2 The compensation offices inform claim-eligible employers annually about the
 distribution factor and the paid-out sums.
+
 Art. 127
 
 Remuneration of the compensation offices
@@ -4157,10 +4165,10 @@ persons engaged in activities related to the reduction of greenhouse gas emissio
 coping with the consequences of increased greenhouse gas concentrations in the
 atmosphere.
 2 Within the scope of authorised financial assistance, the FOEN shall provide grants
-
 to public and private organisations that offer basic and advanced training in the field
 of climate protection and coping with the consequences of increased greenhouse gas
 concentrations in the atmosphere.
+
 Art. 129
 
 Information
@@ -4191,9 +4199,7 @@ sions from passenger cars, vans and light articulated vehicles. It is supported 
 FEDRO.154
 
 3 The FCA shall implement the provisions relating to the CO2 levy.
-4 In consultation with the SFOE, the FOEN shall implement the provisions on attes-
-
-tations for domestic emission reductions and on the promotion of technologies for
+4 In consultation with the SFOE, the FOEN shall implement the provisions on attestations for domestic emission reductions and on the promotion of technologies for
 the reduction of greenhouse gas emissions.155
 4bis The SFOE shall implement the provisions on global financial assistance with the
 long-term reduction of CO2 emissions from buildings and on assistance with the
@@ -4228,8 +4234,8 @@ Greenhouse gas inventory
 
 1 The FOEN maintains the greenhouse gas inventory.
 2 Based on the greenhouse gas inventory, it calculates whether the reduction target
-
 under Article 3 of the CO2 Act has been met. To this end, CO2 emissions from fossilthermal power plants and emission reductions achieved within the scope of compensations agreements until 2020 will not be taken into account.
+
 Art. 132157
 
 Compensation for expenses
@@ -4297,8 +4303,8 @@ the FOEN transmits to the FCA the data required for the refund of the CO2
 levy.
 
 2 The FCA and the Swiss Organisation for Compulsory Stockpiling of Oil Products
-
 (Carbura) may exchange data in order to implement provisions relating to the compensation of CO2 emissions from motor fuels.162
+
 Art. 135
 
 Amendments to the Annexes
@@ -4419,7 +4425,6 @@ c.
 for remaining companies and persons: into attestations for domestic emission reductions.
 
 2 Companies with reduction obligations may apply at any time to have their credits
-
 converted into attestations in accordance with paragraph 1 letter b.
 
 169
@@ -4453,6 +4458,7 @@ may apply to the FOEN to carry-over a maximum of as many unused emissionreductio
 anticipated they will be permitted to surrender to meet their obligations under this
 Ordinance.176
 2 Only emission reduction certificates that comply with the requirements of Article 4
+
 may be carried over.
 3 The FOEN determines the total amount that may be carried over on the basis of
 
@@ -4503,6 +4509,7 @@ Participation in the ETS
 1 ETS companies that are engaged in the activities listed in Annex 6 when this
 
 Ordinance comes into force must register with the FOEN by 28 February 2013, and
+
 175
 176
 177
@@ -4530,6 +4537,7 @@ with Article 51 by 1 September 2013.
 
 ETS starting in 2013 must submit an application to do so by 1 June 2013.
 Art. 143179
+
 Art. 144
 
 Commitment to reduce greenhouse gas emissions
@@ -4540,10 +4548,11 @@ with Article 66 that would like to apply for a refund of the CO2 levy for 2013 m
 submit an application for a determination of its reduction obligation by 1 June 2013.
 In the application, they must provide information regarding their greenhouse gas
 emissions in 2010 and 2011.
-2 To assess whether the commitment has been met and to assess penalties for a
 
+2 To assess whether the commitment has been met and to assess penalties for a
 possible failure to meet the commitment in the 2008–2012 period, the previous
 legislation applies.
+
 Art. 145
 
 Legally authorised power plants
@@ -4560,9 +4569,9 @@ b.
 the CO2 levy will not be refunded.
 
 2 Paragraph 1 does not apply to power plants that fall within the scope of the Federal
-
 Decree of 23 March 2007180 on the Compensation of CO2 Emissions from Gas-fired
 Combined-cycle Power Plants.
+
 Art. 146
 
 Refund of the CO2 levy
@@ -4636,9 +4645,9 @@ CO2 Act that are entered into before the Amendment of 22 June 2016 comes into
 force, Article 104–110, 112 and 113 apply in their previous wording, together with
 Article 111a; Article 111 does not apply.
 2 Unused funds from programme agreements entered into before the Amendment of
-
 22 June 2016 comes into force shall be returned by the canton to the Confederation
 within three years at the latest of the expiry of the programme agreement.
+
 181
 182
 183
@@ -4778,7 +4787,7 @@ CH3CF2CH2CF3
 794
 
 CF4
-C2F6
+C2 F 6
 C3F8
 C4F10
 c-C4F8
@@ -5049,17 +5058,14 @@ REy
 
 are the reference scenario emissions in year y [tCO2eq].
 
-REnew,y
-
-are the reference scenario emissions from new consumers in year y
+REnew,y are the reference scenario emissions from new consumers in year y
 [tCO2eq], see equation (2)
-
 REexisting,y
+
+68
 
 are the reference scenario emissions from existing consumers in year y
 [tCO2eq] see equation (3)
-
-68
 
 641.711
 
@@ -5069,17 +5075,17 @@ FCRF
 
 is the allowance factor for the feed-in remuneration at cost (CRF); this
 parameter must be set at 1.
-If the heat source for the local heating network is used to produce
-electricity and if this is compensated for by feed-in remuneration at
-cost, the parameter to be used is determined as follows:
-1. for CRF projects before the 1 January 2018, Annex 1.5 of the
-Energy Ordinance of 7 December 1998192 (EnO) stipulates that the
-minimum requirement for heat utilisation must be set in relation to the
-total heat utilisation of the plant; or
-2. for CRF-projects from 1 January 2018, Annex 1.5 of the Ordinance
-of 1 November 2017193 on the Promotion of Electricity Production
-from Renewable Energies (EnPO) stipulates that the minimum requirement for heat utilisation must be set in relation to the total heat
-utilisation of the plant.
+If the heat source for the local heating network is used to produce electricity and if this is compensated for by feed-in remuneration at cost, the
+parameter to be used is determined as follows:
+1. for CRF projects before the 1 January 2018, Annex 1.5 of the Energy
+Ordinance of 7 December 1998192 (EnO) stipulates that the minimum
+requirement for heat utilisation must be set in relation to the total heat
+utilisation of the plant; or
+2. for CRF-projects from 1 January 2018, Annex 1.5 of the Ordinance of 1
+November 2017193 on the Promotion of Electricity Production from
+Renewable Energies (EnPO) stipulates that the minimum requirement
+for heat utilisation must be set in relation to the total heat utilisation of
+the plant.
 
 The individual terms are calculated as follows:
 REneu,y = ∑i Wneu,i,y * EFWV
@@ -5089,13 +5095,14 @@ REneu,y = ∑i Wneu,i,y * EFWV
 in which:
 Wneu,i,y
 
-is the expected heat supply to new consumers in the heating network
-in year y [MWh]; this parameter is replaced in the monitoring by the
+is the expected heat supply to new consumers in the heating network in
+year y [MWh]; this parameter is replaced in the monitoring by the
 value measured in accordance with number 4.2.
 
 i
 
-are all new consumers, with the exception of new buildings and companies exempted from the CO2 levy under Article 96 paragraph 2.
+are all new consumers, with the exception of new buildings and companies
+exempted from the CO2 levy under Article 96 paragraph 2.
 
 EFWV
 
@@ -5115,8 +5122,8 @@ accordance with number 4.2.
 
 k
 
-are all existing heat consumers, with the exception of companies
-exempted from the CO2 levy.
+are all existing heat consumers, with the exception of companies exempted
+from the CO2 levy.
 
 RFy
 
@@ -5126,9 +5133,10 @@ amounts to 70 %.
 
 WVN
 
-is the standard deduction for heat losses from the heating network of
-10 %.
+is the standard deduction for heat losses from the heating network of 10 %.
 
+EFexisting is the emission factor for the local heating network, depending on the type
+of central boiler to be replaced.
 192
 193
 
@@ -5141,20 +5149,14 @@ SR 730.03
 
 Taxation
 
-EFexisting
-
-is the emission factor for the local heating network, depending on the
-type of central boiler to be replaced.
-when replacing a gas-fired boiler, the emission factor for the local
-heating network amounts to EF1Gas / 90 %.
-when replacing a oil-fired boiler, the emission factor for the local
-heating network amounts to EF1heating oil / 85 %.
+when replacing a gas-fired boiler, the emission factor for the local heating
+network amounts to EF1Gas / 90 %.
+when replacing a oil-fired boiler, the emission factor for the local heating
+network amounts to EF1heating oil / 85 %.
+is the emission factor for natural gas in accordance with Annex 10 converted into tCO2eq/MWh. For converting the unit tCO2eq/TJ into
+tCO2eq/MWh the factor 0.0036 TJ/MWh must be used.
 
 EF1gas
-
-is the emission factor for natural gas in accordance with Annex 10
-converted into tCO2eq/MWh. For converting the unit tCO2eq/TJ into
-tCO2eq/MWh the factor 0.0036 TJ/MWh must be used.
 
 EF1heating oil is the emission factor for heating oil; this amounts to 0.265
 tCO2eq/MWh.
@@ -5175,7 +5177,8 @@ PEy = EF2heating oil * Mheating oil,y + EF2gas * Mgas,y + EFel * Mel,y
 in which
 PEy
 
-are the expected project emissions from the project or of the component of the programme in year y [tCO2eq]
+are the expected project emissions from the project or of the component of
+the programme in year y [tCO2eq]
 
 Mheating oil,y
 
@@ -5185,29 +5188,23 @@ the value measured in accordance with number 4.4.
 
 Mgas,y
 
-is the expected quantity of gas burned to operate the heating system in
-year y [Nm3]; this parameter is replaced in the monitoring by the value measured in accordance with number 4.5.
+is the expected quantity of gas burned to operate the heating system in year
+y [Nm3]; this parameter is replaced in the monitoring by the value
+measured in accordance with number 4.5.
 
 Mel,y
 
-is the expected quantity of electrical energy used to operate heat
-pumps in the heating system in year y [kWh]; this parameter is replaced in the monitoring by the value measured in accordance with
-number 4.6.
+is the expected quantity of electrical energy used to operate heat pumps in
+the heating system in year y [kWh]; this parameter is replaced in the
+monitoring by the value measured in accordance with number 4.6.
 
 EF2gas
 
-is the emission factor for natural gas in accordance with Annex 10
-converted into tCO2eq/Nm3 or into tCO2eq/MWh depending on which
+is the emission factor for natural gas in accordance with Annex 10 converted into tCO2eq/Nm3 or into tCO2eq/MWh depending on which
 unit is used for Mgas. The factor 0.0036 TJ/MWh must be used to convert the tCO2/TJ unit into the tCO2eq/MWh unit.
 
 EF2heating oil is the emission factor for heating oil; this amounts to 2.65
 tCO2eq/1000 l.
-
-70
-
-641.711
-
-CO2 Ordinance
 
 3.6
 
@@ -5215,6 +5212,12 @@ Calculation of emission reductions
 
 The annual emission reductions for projects or components of programmes are
 calculated as follows:
+70
+
+641.711
+
+CO2 Ordinance
+
 ERy = REy – PEy
 
 (5)
@@ -5230,8 +5233,7 @@ are the reference scenario emissions in year y [tCO2eq].
 
 PEy
 
-are the project emissions of the local heating network in year y
-[tCO2eq].
+are the project emissions of the local heating network in year y [tCO2eq].
 
 4
 
@@ -5265,14 +5267,16 @@ the reference scenario emissions in tCO2eq for each company must be indicated.
 REcompany,new,m,y = Wcompany,new,m,y * EFWV
 in which
 Wcompany,new,m,y
+EFWV
 
 is the heat supply from the new local heating network to the
 company exempted from the CO2 levy m in year y [MWh].
 
-EFWV
+is the standard emission factor for the local heating network = 0.22
+tCO2eq/MWh.
 
-is the standard emission factor for the local heating network
-= 0.22 tCO2eq/MWh.
+REcompany,existing,n,y = Wcompany,existing,n,y * EF * RFy*1/(1-WVN))
+in which
 
 71
 
@@ -5280,8 +5284,6 @@ is the standard emission factor for the local heating network
 
 Taxation
 
-REcompany,existing,n,y = Wcompany,existing,n,y * EF * RFy*1/(1-WVN))
-in which
 Wcompany,existing,n,y
 
 is the heat supply from the existing local heating network to
@@ -5290,28 +5292,26 @@ the company exempted from the CO2 levy n in year y
 
 RFy
 
-is the reference factor for year y; this amounts to 100 % if
-year y falls within 20 years of the installation of the old boiler, otherwise it amounts to 70 %.
+is the reference factor for year y; this amounts to 100 % if year y falls
+within 20 years of the installation of the old boiler, otherwise
+it amounts to 70 %.
 
 WVN
 
-is the standard deduction for heat losses from the heating
-network of 10 %..
+is the standard deduction for heat losses from the heating network of
+10 %..
 
-EFexisting
-
-is the emission factor for the local heating network, depending on the type of central boiler to be replaced.
-when replacing a gas-fired boiler, the emission factor for the
-local heating network amounts to EF1Gas / 90 %.
-when replacing a oil-fired boiler, the emission factor for the
-local heating network amounts to EF1heating oil / 85 %.
-
+EFexisting is the emission factor for the local heating network, depending on the type
+of central boiler to be replaced.
+when replacing a gas-fired boiler, the emission factor for the local heating
+network amounts to EF1Gas / 90 %.
+when replacing a oil-fired boiler, the emission factor for the local heating
+network amounts to EF1heating oil / 85 %.
 EF1gas
 
-is the emission factor for natural gas in accordance with
-Annex 10 converted into tCO2eq/MWh. For converting the
-unit tCO2eq/MJ into tCO2eq/MWh the factor 0.0036
-TJ/MWh must be used.
+is the emission factor for natural gas in accordance with Annex 10 converted into tCO2eq/MWh. For converting the unit
+tCO2eq/MJ into tCO2eq/MWh the factor 0.0036 TJ/MWh
+must be used.
 
 EF1heating oil
 
@@ -5358,6 +5358,7 @@ f.
 
 the point of transfer from the local heating network to the consumer must be
 used as the measuring point.
+
 SR 941.210
 
 CO2 Ordinance
@@ -5447,19 +5448,17 @@ c.
 the measurement must be recorded in kilowatt hours (kWh) or megawatt
 hours (MWh);
 
+d.
+
+the measurement must be made continuously;
 73
 
 641.711
+e.
 
 74
 
 Taxation
-
-d.
-
-the measurement must be made continuously;
-
-e.
 
 quality assurance must meet the requirements of the MIO and the related
 implementing provisions issued by the FDJP.
@@ -5623,11 +5622,8 @@ SE
 
 is the suction efficiency.
 
-FODCH4,y
-
-is the quantity of methane calculated using a “first order decay”
-formula that is produced by the landfill in year y (t CH4); see formula (2).
-
+FODCH4,yis the quantity of methane calculated using a “first order decay” formula
+that is produced by the landfill in year y (t CH4); see formula (2).
 PEy
 
 are the project emissions in year y
@@ -5644,8 +5640,8 @@ is the year for which the methane emissions are calculated.
 
 x
 
-is the year in which the landfill was filled with a specific quantity
-of waste Aj,x of category j, which falls between OY and y.
+is the year in which the landfill was filled with a specific quantity of waste
+Aj,x of category j, which falls between OY and y.
 
 16/12
 
@@ -5653,23 +5649,22 @@ is the molecular weight ratio of CH4 to C.
 
 F
 
-= 0.5; percentage of methane in the methane/carbon dioxide
-mixture in the landfill gas.
+= 0.5; percentage of methane in the methane/carbon dioxide mixture in the
+landfill gas.
 
 DOCf
 
-is the percentage of biodegradable carbon that is degraded under
-anaerobic conditions (% by mass).
+is the percentage of biodegradable carbon that is degraded under anaerobic
+conditions (% by mass).
 
 Aj,x
 
-is the quantity of waste in waste category j that was deposited in
-year x (t waste).
+is the quantity of waste in waste category j that was deposited in year x (t
+waste).
 
 OY
 
-is the year the landfill was opened, the first year in which waste
-was deposited.
+is the year the landfill was opened, the first year in which waste was deposited.
 
 j
 
@@ -5677,13 +5672,11 @@ is the waste category.
 
 DOCj
 
-is the percentage of degradable organic carbon in the relevant
-waste category (t C / t waste).
+is the percentage of degradable organic carbon in the relevant waste category (t C / t waste).
 
 kj
 
-is the degradation constant for the relevant waste category j
-(1/year).
+is the degradation constant for the relevant waste category j (1/year).
 
 77
 
@@ -5755,11 +5748,15 @@ PEy = EFGas * MGas,y
 in which
 EFGas
 
-is the emission factor for the gas used [tCO2eq/Nm3]; this parameter is replaced in the monitoring by the value measured in accordance with number 4.
+is the emission factor for the gas used [tCO2eq/Nm3]; this parameter is
+replaced in the monitoring by the value measured in accordance
+with number 4.
 
 MGas,y
 
-is the expected quantity of gas burned in year y [Nm3]; this parameter is replaced in the monitoring by the value measured in accordance with number 4.
+is the expected quantity of gas burned in year y [Nm3]; this parameter is
+replaced in the monitoring by the value measured in accordance
+with number 4.
 
 78
 
@@ -6006,25 +6003,21 @@ and manufacturers
 For small-scale importers, the individual CO2 emissions target is calculated
 individually for each vehicle using the following formula and rounded to
 three decimal places:
+Individual target for the vehicle: z + a ∙ (m – Mt-2) g CO2/km;
 
 1.2
 
 For large-scale importers, the individual target for the average CO2 emissions is calculated individually for each fleet of new vehicles using the following formula and rounded to three decimal places:
-
-Individual target for the vehicle: z + a · (m – Mt-2) g CO2/km;
-
-Individual target for the fleet of new vehicles: z + a · (Mi,t – Mt-2) g CO2/km;
-z:
-target value for CO2 emissions in accordance with Article 10 paras 1
-and 2 of the CO2 Act:
-for passenger cars: 130g CO2/km up to and including reference year
-2019, 95g CO2/km from reference year 2020
-for vans and light articulated vehicles: 147g CO2/km from reference
-year 2020
-a:
-slope of the target value line:
-for passenger cars: 0.0457 up to and including reference year 2019,
-0.0333 from reference year 2020
+Individual target for the fleet of new vehicles: z + a ∙ (Mi,t – Mt-2) g CO2/km;
+z: target value for CO2 emissions in accordance with Article 10 paras 1 and 2
+of the CO2 Act:
+for passenger cars: 130g CO2/km up to and including reference year 2019,
+95g CO2/km from reference year 2020
+for vans and light articulated vehicles: 147g CO2/km from reference year
+2020
+a: slope of the target value line:
+for passenger cars: 0.0457 up to and including reference year 2019, 0.0333
+from reference year 2020
 for vans and light articulated vehicles: 0.096 from reference year 2020
 m: unladen weight of passenger cars or, where applicable, of vans or of
 light articulated vehicles in kg (Art. 24 and 25)
@@ -6032,31 +6025,43 @@ Mi,t: average unladen weight of the importer’s passenger cars registered for
 the first time in the reference year or, where applicable, vans or light
 articulated vehicles of the large-scale importers in kg, rounded to three
 decimal places
-Mt-2: average unladen weight of the passenger cars registered for the first
+Mt-2:average unladen weight of the passenger cars registered for the first
 time in Switzerland in the penultimate calendar year before the reference year or, where applicable, vans or light articulated vehicles in kg
 
 197
 
 82
 
-Inserted by No II para. 3 of the O of 1 Nov. 2017 (AS 2017 6753). Revised by No I para.
-1 of the DETEC Ordinance of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3497).
+Inserted by No II para. 3 of the O of 1 Nov. 2017 (AS 2017 6753). Revised by No I of the
+DETEC Ordinance of 16 Sept. 2019, in force since 1 Nov. 2019 (AS 2019 2959).
 
 CO2 Ordinance
 
 2
+2.1
 
 641.711
 
 Average unladen weight
-The average unladen weight of passenger cars registered for the first time
-amounted in:
-2015
-1532 kg
-2016
-1563 kg
-2017
-1588 kg
+Passenger cars
+The average unladen weight of passenger cars registered for the first time in
+the following years amounted to:
+a. 2015:
+1532 kg;
+b. 2016:
+1563 kg;
+c. 2017:
+1588 kg;
+d. 2018:
+1601 kg.
+
+2.2
+
+Vans and light articulated vehicles
+The average unladen weight of vans and light articulated vehicles registered
+for the first time in the following years amounted to:
+a. 2018:
+2056 kg.
 
 83
 
@@ -6127,16 +6132,22 @@ Sanction amounts for the reference years 2019 and subsequent
 
 The sanction amounts to be paid if the individual target is exceeded amount for each
 gram of CO2/km (from 0.1 grams):
-a.
 
 198
 
 84
 
+a.
+
 for the reference year 2019: CHF 111.00.
 
-Amended by No I para. 2 of the DETEC Ordinance of 21 Sept. 2018, in force since
-1 Nov. 2018 (AS 2018 3497).
+b.
+
+for the reference year 2020: CHF 109.00.
+
+Amended by No I para. 2 of the DETEC Ordinance of 21 Sept. 2018 (AS 2018 3497).
+Revised by No I of the DETEC Ordinance of 16 Sept. 2019, in force since 1 Nov. 2019
+(AS 2019 2959).
 
 CO2 Ordinance
 
