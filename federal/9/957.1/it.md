@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Legge federale del 3 ottobre 2008 sui titoli contabili (Legge sui titoli contabili, LTCo)"
 short: "LTCo"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20160101-it-pdf-a.pdf"
+version: "2019-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20191101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20191101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui titoli contabili
 957.1
 
 (Legge sui titoli contabili, LTCo)
-del 3 ottobre 2008 (Stato 1° gennaio 2016)
+del 3 ottobre 2008 (Stato 1° novembre 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 98 capoverso 1 e 122 capoverso 1 della Costituzione federale1;
@@ -232,11 +232,12 @@ RS 220
 3
 
 957.1
-Art. 8
 
 Titoli contabili
 
-Fornitura ed estinzione
+Art. 8
+
+Fornitura ed estinzione in generale11
 
 1 I titolari dei conti possono esigere in qualsiasi momento che l’ente di custodia
 
@@ -258,6 +259,27 @@ del mercato sul quale tali titoli sono negoziati.
 
 corrispondente conto titoli è stato addebitato lo stesso numero di titoli contabili della
 stessa categoria.
+Art. 8a12
+
+Fornitura di azioni al portatore di società anonime senza titoli
+di partecipazione quotati in borsa
+
+Per le società anonime senza titoli di partecipazione quotati in borsa le cui azioni al
+portatore rivestono la forma di titoli contabili, l’ente di custodia designato dalla
+società secondo l’articolo 697j capoverso 5 del Codice delle obbligazioni13 assicura
+che i titoli di credito siano forniti solo:
+a.
+
+in caso di cessazione della funzione dell’ente di custodia, all’ente di custodia
+in Svizzera designato come sostituto dalla società;
+
+b.
+
+in caso di conversione delle azioni al portatore in azioni nominative, alla società;
+
+c.
+
+in caso di soppressione delle azioni al portatore, alla società.
 
 Capitolo 3: Subcustodia e disponibilità di titoli contabili
 Art. 9
@@ -268,6 +290,27 @@ Autorizzazione alla subcustodia
 
 da un ente di subcustodia in Svizzera o all’estero. Il consenso del titolare del conto
 non è necessario.
+
+11
+
+12
+
+13
+
+4
+
+Nuovo testo giusta il n. I 4 della LF del 21 giu. 2019 che attua le raccomandazioni del
+Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore
+dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+Introdotto dal n. 4 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum
+globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1°
+nov. 2019 (RU 2019 3161; FF 2019 275).
+RS 220
+
+L sui titoli contabili
+
+957.1
+
 2 La subcustodia all’estero necessita tuttavia del consenso esplicito del titolare del
 
 conto se l’ente di custodia estero non sottostà a una vigilanza adeguata alla sua
@@ -296,12 +339,6 @@ conti (averi in titoli).
 
 in titoli, l’ente di custodia acquista senza indugio titoli contabili in misura corrispondente alla sottodotazione.
 3 Sono considerati disponibili:
-
-4
-
-L sui titoli contabili
-
-957.1
 
 a.
 
@@ -342,6 +379,12 @@ terzi per i quali il titolare del conto non ha dato il consenso.
 dopo averli trasferiti, esercitando il suo diritto di godimento, sul proprio conto titoli.
 3 Le intese contrarie sono nulle.
 
+5
+
+957.1
+
+Titoli contabili
+
 Capitolo 4: Diritti derivanti dalla custodia di titoli contabili
 Sezione 1: Diritti generali dei titolari dei conti
 Art. 13
@@ -364,12 +407,6 @@ stro o un altro provvedimento cautelare avente per oggetto titoli contabili, tal
 il conto su cui i titoli contabili sono accreditati.
 2 Se sono eseguiti presso un ente di subcustodia, i pignoramenti, i sequestri e altri
 provvedimenti cautelari nei confronti di un titolare del conto sono nulli.
-
-5
-
-957.1
-
-Titoli contabili
 
 Art. 15
 
@@ -403,6 +440,12 @@ Separazione dalla massa
 1 Se nei confronti di un ente di custodia è avviata una procedura di liquidazione
 
 forzata finalizzata all’esecuzione generale, il liquidatore separa d’ufficio dalla massa, nella misura degli averi in titoli dei titolari dei conti dell’ente di custodia:
+6
+
+L sui titoli contabili
+
+957.1
+
 a.
 
 i titoli contabili accreditati su un conto titoli dell’ente di custodia presso un
@@ -430,8 +473,6 @@ l’ente di subcustodia che gli sono risultati dalla subcustodia di titoli conta
 prestazione anticipata dell’ente di subcustodia per l’acquisto di titoli contabili.
 4 I titoli contabili e le pretese della loro fornitura, separati dalla massa, sono:
 
-6
-
 a.
 
 trasferiti all’ente di custodia indicato dal titolare del conto; o
@@ -439,10 +480,6 @@ trasferiti all’ente di custodia indicato dal titolare del conto; o
 b.
 
 forniti al titolare del conto sotto forma di titoli di credito.
-
-L sui titoli contabili
-
-957.1
 
 5 Sono salve le pretese dell’ente di custodia secondo l’articolo 21.
 
@@ -475,6 +512,12 @@ Le istruzioni di un ente di custodia che partecipa a un sistema di conteggio e d
 gestione delle operazioni su titoli sono giuridicamente vincolanti e hanno effetto nei
 confronti di terzi anche nel caso di una procedura di esecuzione forzata nei confronti
 dello stesso ente di custodia, se sono state introdotte nel sistema:
+7
+
+957.1
+
+Titoli contabili
+
 a.
 
 prima dell’avvio della procedura; o
@@ -497,13 +540,6 @@ l’acquisto di titoli contabili.
 2 Il diritto di ritenzione e di realizzazione dell’ente di custodia si estingue non
 
 appena i titoli contabili sono accreditati sul conto titoli di un altro titolare.
-
-7
-
-957.1
-
-Titoli contabili
-
 Art. 22
 
 Diritto di godimento
@@ -528,11 +564,26 @@ garanzia originario.
 3 Se lo prevede il contratto di garanzia concluso con il titolare del conto, l’ente di
 
 custodia, anziché restituirli, può realizzare i titoli contabili conformemente all’articolo 31.
-Art. 23a11
+Art. 23a14
 
 Trasmissione di informazioni
 
-L’ente di custodia designato da una società anonima secondo l’articolo 697i capoverso 4 o l’articolo 697j capoverso 3 del Codice delle obbligazioni12 deve assicurare
+L’ente di custodia designato da una società anonima secondo l’articolo 697i capoverso 4 o l’articolo 697j capoverso 3 del Codice delle obbligazioni15 deve assicurare
+14
+
+15
+
+8
+
+Introdotto dal n. I 8 della LF del 12 dic. 2014 concernente l’attuazione delle
+Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
+1° lug. 2015 (RU 2015 1389; FF 2014 563).
+RS 220
+
+L sui titoli contabili
+
+957.1
+
 che gli enti di custodia che, a catena, lo seguono, trasmettano su richiesta le seguenti
 informazioni:
 a.
@@ -552,12 +603,6 @@ Accredito
 
 1 Dei titoli contabili si dispone mediante:
 
-11
-
-12
-
-8
-
 a.
 
 trasferimento, su istruzioni del titolare del conto all’ente di custodia; e
@@ -566,19 +611,10 @@ b.
 
 accredito sul conto titoli dell’acquirente.
 
-Introdotto dal n. I 8 della LF del 12 dic. 2014 concernente l’attuazione delle
-Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
-1° lug. 2015 (RU 2015 1389; FF 2014 563).
-RS 220
-
-L sui titoli contabili
-
-957.1
-
 2 L’ordine di disporre è considerato eseguito con la conclusione dell’accredito ne-
 
 cessario e ha effetto nei confronti di terzi. Se mediante l’ordine di disporre è conferito il diritto a pieno titolo, il titolare del conto disponente perde i suoi diritti sul titolo
-contabile.13
+contabile.16
 3 Sono salve le norme concernenti l’acquisto mediante successione a titolo univer-
 
 sale o esecuzione forzata.
@@ -586,7 +622,7 @@ sale o esecuzione forzata.
 
 limitazioni della trasferibilità non hanno alcun effetto nei confronti dell’acquirente o
 di terzi.
-Art. 2514
+Art. 2517
 
 Accordo di controllo
 
@@ -596,6 +632,9 @@ dendo un accordo irrevocabile tra il titolare del conto e l’ente di custodia, 
 cui quest’ultimo deve eseguire le istruzioni dell’acquirente senza ulteriore consenso
 o partecipazione del titolare del conto.
 2 L’ordine di disporre può riferirsi a:
+
+16
+17
 
 a.
 
@@ -610,7 +649,18 @@ c.
 una quota dei titoli contabili accreditati su un conto titoli, determinata in
 funzione del valore.
 
-Art. 2615
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+
+9
+
+957.1
+
+Titoli contabili
+
+Art. 2618
 
 Accordo con l’ente di custodia
 
@@ -626,10 +676,6 @@ Storno di un addebito
 
 1 L’addebito di titoli contabili su un conto titoli deve essere stornato se:
 
-13
-14
-15
-
 a.
 
 è avvenuto senza istruzioni;
@@ -638,31 +684,13 @@ b.
 
 è avvenuto sulla base di istruzioni:
 1. nulle,
-
-Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-
-9
-
-957.1
-
-Titoli contabili
-
-2.
-3.
-4.
+2. che non provengono dal titolare del conto o dal suo rappresentante,
+3. revocate tempestivamente dal titolare del conto, o
+4. contestate a causa di un errore nella dichiarazione o nella trasmissione,
+dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle
+obbligazioni19;
 
 c.
-
-che non provengono dal titolare del conto o dal suo rappresentante,
-revocate tempestivamente dal titolare del conto, o
-contestate a causa di un errore nella dichiarazione o nella trasmissione,
-dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle
-obbligazioni16;
 
 l’accredito sul conto titoli dell’acquirente non è conforme alle istruzioni o
 non è avvenuto entro il termine usuale per l’esecuzione.
@@ -689,10 +717,21 @@ Storno di un accredito
 1 L’ente di custodia può stornare l’accredito di titoli contabili su un conto titoli se:
 
 a.
+18
+19
+
+10
 
 l’addebito corrispondente è stato stornato; o
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+RS 220
+
+L sui titoli contabili
 
 b.
+
+957.1
 
 l’accredito non è conforme alle istruzioni.
 
@@ -708,16 +747,6 @@ del vizio, ma in ogni caso in cinque anni dopo il giorno dell’accredito.
 5 I titolari dei conti che hanno la qualità di investitori qualificati possono prendere
 
 accordi contrari con il proprio ente di custodia.
-
-16
-
-10
-
-RS 220
-
-L sui titoli contabili
-
-957.1
 
 Sezione 3: Effetti nei confronti di terzi
 Art. 29
@@ -736,8 +765,7 @@ b.
 l’accredito dei titoli contabili sul conto titoli dell’alienante è stato stornato.
 
 2 Se l’acquisto non è protetto, l’acquirente è tenuto, secondo le disposizioni del
-
-Codice delle obbligazioni17 concernenti l’indebito arricchimento, a restituire lo
+Codice delle obbligazioni20 concernenti l’indebito arricchimento, a restituire lo
 stesso numero di titoli contabili della stessa categoria. I diritti di terzi non ne sono
 pregiudicati. Restano salve altre pretese secondo le disposizioni del Codice delle
 obbligazioni.
@@ -763,31 +791,25 @@ Priorità
 
 contabili conformemente alle norme della presente legge, la disposizione anteriore è
 prioritaria rispetto a quella posteriore.
-2 Se
-
-l’ente di custodia conclude con il titolare del conto un accordo secondo
-l’articolo 25 capoverso 1 senza indicare espressamente all’acquirente i diritti anteriori che gli spettano, la garanzia a suo favore è considerata secondaria rispetto a
-quella dell’acquirente.18
-
-3 …19
-4 Le intese contrarie circa la priorità rimangono salve, ma hanno effetto soltanto tra
-le parti all’intesa.
-
-17
-18
-19
+20
 
 RS 220
-Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-Abrogato dal n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, con
-effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 
 11
 
 957.1
 
 Titoli contabili
+
+2 Se
+
+l’ente di custodia conclude con il titolare del conto un accordo secondo
+l’articolo 25 capoverso 1 senza indicare espressamente all’acquirente i diritti anteriori che gli spettano, la garanzia a suo favore è considerata secondaria rispetto a
+quella dell’acquirente.21
+
+3 …22
+4 Le intese contrarie circa la priorità rimangono salve, ma hanno effetto soltanto tra
+le parti all’intesa.
 
 Capitolo 6: Realizzazione di garanzie
 Art. 31
@@ -803,7 +825,7 @@ vendendo i titoli contabili e computandone il ricavo nel credito garantito; o
 
 b.
 
-appropriandosi dei titoli contabili il cui valore è oggettivamente determinabile e computandone il valore nel credito garantito.20
+appropriandosi dei titoli contabili il cui valore è oggettivamente determinabile e computandone il valore nel credito garantito.23
 
 2 Questa facoltà sussiste anche in una procedura di esecuzione forzata nei confronti
 
@@ -826,12 +848,29 @@ un investitore qualificato.
 
 garante l’eventuale eccedenza.
 
+21
+22
+23
+
+12
+
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+Abrogato dal n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, con
+effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+
+L sui titoli contabili
+
+957.1
+
 Capitolo 7: Disposizioni sulla responsabilità
 Art. 33
 1 Sempre che il presente articolo non disponga diversamente, l’ente di custodia
 
 risponde dei danni derivanti dalla custodia o dal trasferimento di titoli contabili nei
-confronti del titolare del conto secondo le norme del Codice delle obbligazioni21.
+confronti del titolare del conto secondo le norme del Codice delle obbligazioni24.
 2 L’ente di custodia che fa custodire lecitamente titoli contabili presso un ente di
 
 subcustodia risponde della debita diligenza nello scegliere e nell’istruire l’ente di
@@ -843,19 +882,6 @@ di subcustodia che l’ente di custodia non ha raccomandato a tale scopo.
 4 L’ente di custodia risponde della colpa dell’ente di subcustodia come della propria,
 
 se quest’ultimo:
-20
-21
-
-12
-
-Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
-in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-RS 220
-
-L sui titoli contabili
-
-957.1
-
 a.
 
 effettua per conto dell’ente di custodia, in modo autonomo e permanente,
@@ -889,36 +915,51 @@ merito a titoli di credito, certificati globali o diritti valori custoditi colle
 tali disposizioni non sono conformi alle norme della presente legge, il diritto acquisito in base a tali disposizioni è prioritario rispetto al diritto costituito dopo l’entrata
 in vigore della presente legge, a condizione che l’acquirente proceda o faccia procedere alle registrazioni necessarie secondo la presente legge entro 12 mesi dalla sua
 entrata in vigore.
+
+24
+
+RS 220
+
+13
+
+957.1
 Art. 36
+
+Titoli contabili
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:22 1° gennaio 2010
+Data dell’entrata in vigore:25 1° gennaio 2010
 Art. 470 cpv. 2bis del codice delle obbligazioni (n. 3 dell’all.): 1° ottobre 2009
 
-22
+25
 
-DCF del 6 mag. 2009
+14
 
-13
+DCF del 6 mag. 2009.
+
+L sui titoli contabili
 
 957.1
-
-Titoli contabili
-
 Allegato
 (art. 34)
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
 
-…23
+…26
 
-23
-
-14
+26
 
 Le mod. possono essere consultate alla RU 2009 3577.
+
+15
+
+957.1
+
+16
+
+Titoli contabili
