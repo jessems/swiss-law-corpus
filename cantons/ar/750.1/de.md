@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7198/de"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/191409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1992"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Energiegesetz
 (kEnG)
-vom 24. September 2001 (Stand 1. Januar 2016)
+vom 24. September 2001 (Stand 1. November 2019)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
-gestützt auf das eidgenössische Energiegesetz vom 26. Juni 19981) sowie
+gestützt auf das eidgenössische Energiegesetz vom 26. Juni 1998 1) sowie
 Art. 34 der Verfassung des Kantons Appenzell A.Rh.2) vom 30. April 1995,
 beschliesst:
 
@@ -187,7 +187,6 @@ g) *
 2
 
 Vollzug
-
 den Wärme- und Kälteschutz von Bauten;
 den Höchstanteil an nicht erneuerbaren Energien;
 die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung;
@@ -208,13 +207,11 @@ unterstützt die Gemeinden beim Vollzug;
 
 750.1
 c)
+Art. 6
 
 Ausserrhodische Gesetzessammlung
 
 ist Kontaktstelle zum zuständigen Bundesamt.
-
-Art. 6
-
 Übertragung und gemeinsame Erfüllung von Vollzugsaufgaben *
 
 1
@@ -253,22 +250,20 @@ spezifischeNachweise verlangt werden.
 
 Die Ausnahmebewilligung kann mit Bedingungen oder Auflagen verknüpft
 oder befristet werden.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
 Art. 8
-
-750.1
+1
 
 Nachweis
-
-1
 
 Ist nach diesem Gesetz oder den Ausführungsbestimmungen ein Nachweis
 erforderlich, so ist dieser vor Baubeginn einzureichen. Die zuständige Behörde kann weitere Unterlagen verlangen, soweit sie für die Beurteilung des
 Nachweises notwendig sind.
+4
+
+Ausserrhodische Gesetzessammlung
+
+750.1
+
 2
 
 Mit dem Nachweis ist zu belegen, dass die energierelevanten Vorschriften
@@ -279,6 +274,18 @@ zu unterzeichnen.
 Die zuständige Behörde überprüft den Nachweis. Mit den entsprechenden
 Arbeiten darf erst begonnen werden, wenn die zuständige Behörde den
 Nachweis genehmigt hat.
+Art. 8a *
+
+Systematische Verwendung des eidgenössischen Gebäudeidentifikators
+
+1
+
+Der Regierungsrat kann Stellen und Institutionen, die mit dem Vollzug von
+kantonalem Recht betraut sind, ermächtigen, den eidgenössischen Gebäudeidentifikator (EGID) zum Vollzug gesetzlicher Aufgaben systematisch zu
+verwenden.
+2
+
+Die systematische Verwendung ist an den Zweck der zu erfüllenden Aufgaben gebunden.
 
 II. Grundsatz *
 Art. 9
@@ -334,11 +341,14 @@ Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
 Mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs
 für Heizung und Warmwasser sind auszurüsten: *
-a) * neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung für
-fünf oder mehr Nutzeinheiten;
-b) * bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr
-Nutzeinheiten bei der Gesamterneuerung des Heizungs- und/oder
-Warmwassersystems.
+a) *
+b) *
+
+neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung
+für fünf oder mehr Nutzeinheiten;
+bestehende Bauten mit zentraler Wärmeversorgung für fünf oder
+mehr Nutzeinheiten bei der Gesamterneuerung des Heizungsund/oder Warmwassersystems.
+
 2
 
 Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit den
@@ -429,8 +439,7 @@ c)
 
 die Sicherheit von Personen und Sachen oder der Schutz von technischen Einrichtungen den Betrieb einer Heizung im Freien erfordert,
 bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind, und
-die Heizungen mit einer temperatur- und feuchteabhängigen Regelung
-ausgerüstet sind.
+die Heizungen mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet sind.
 
 Art. 12e * Beheizte Freiluftbäder
 1
@@ -494,24 +503,14 @@ Der Regierungsrat kann für den kantonalen Bereich Weisungen und für
 den kommunalen Bereich Empfehlungen erlassen.
 
 III. Energieversorgung
-Art. 15 *
+Art. 15–16 *
 
 …
-
-Art. 16 *
-
-…
-
-(3.)
-
-9
-
-750.1
-
-Ausserrhodische Gesetzessammlung
 
 IV. Förderung
 Art. 17
+
+(3.)
 
 (4.)
 
@@ -522,6 +521,13 @@ Information und Beratung
 Das Amt für Umwelt informiert und berät die Öffentlichkeit sowie die Behörden über die Sicherstellung einer wirtschaftlichen und umweltverträglichen
 Energieversorgung, die Möglichkeiten einer sparsamen und rationellen
 Energieverwendung sowie über die Nutzung erneuerbarer Energien.
+
+9
+
+750.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Es kann gemäss den Weisungen des Departements Bau und Volkswirtschaft private Fachleute oder Organisationen zur Mitarbeit beiziehen. *
@@ -536,13 +542,15 @@ a) *
 b) *
 c) *
 d) *
+e) *
 
 Massnahmen zur sparsamen und rationellen Energienutzung;
 Massnahmen zur Nutzung von erneuerbaren Energien;
 Massnahmen zur Abwärmenutzung;
 energiebezogene Aus- und Weiterbildung, Information, Beratung und
 Marketing;
-e) * Forschung, Entwicklung und Demonstration neuer Energietechnologien, insbesondere im Bereich der sparsamen und rationellen Energienutzung sowie der Nutzung erneuerbarer Energien.
+Forschung, Entwicklung und Demonstration neuer Energietechnologien, insbesondere im Bereich der sparsamen und rationellen Energienutzung sowie der Nutzung erneuerbarer Energien.
+
 Förderungsleistungen nach lit. a-c richten sich nach der eingesparten respektive nach der absetzbaren Energiemenge. Die Beitragshöhe kann zur
 Vereinfachung aufgrund von Flächen oder der installierten Leistung bestimmt werden.
 2
@@ -562,10 +570,6 @@ Art. 18 Abs. 1.
 
 Der Fonds wird im Rahmen der verfügbaren Mittel geäufnet bis zu einer
 maximalen Höhe von 4,5 Millionen Franken. *
-10
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Der Kantonsrat legt den Beitrag des Kantons im Voranschlag fest. *
@@ -574,11 +578,14 @@ Der Kantonsrat legt den Beitrag des Kantons im Voranschlag fest. *
 
 Der Fonds ist Bestandteil der Staatsrechnung.
 
+10
+
+Ausserrhodische Gesetzessammlung
+
 V. Schlussbestimmungen
 Art. 19
 
 750.1
-
 (5.)
 
 Auskunfts- und Informationspflicht
@@ -618,35 +625,35 @@ Kantonale Behörden erheben Gebühren nach dem Gesetz über die Gebühren in Ver
 Die Gemeinden erheben Gebühren nach dem Gesetz über die Gebühren
 der Gemeinden2).
 Art. 22
+1
 
 Übergangsbestimmung
 
-1
-
 Dieses Gesetz wird auf alle laufenden Verfahren angewendet.
 
-1)
-
-bGS 233.2
-bGS 153.2
-
-2)
-
-11
-
-750.1
 Art. 23
-
-Ausserrhodische Gesetzessammlung
 
 Aufhebung bisherigen Rechts
 
 1
 
-Die Verordnung über die vorläufige Einführung der Energiegesetzgebung 1)
+Die Verordnung über die vorläufige Einführung der Energiegesetzgebung3)
 wird aufgehoben. *
+1)
+2)
+3)
+
+bGS 233.2
+bGS 153.2
+bGS 750.1
+
+11
+
+750.1
 Art. 24
 1
+
+Ausserrhodische Gesetzessammlung
 
 Vollzugsvorschriften
 
@@ -676,16 +683,14 @@ Das Gesetz untersteht dem fakultativen Referendum3).
 
 Der Regierungsrat bestimmt das Inkrafttreten4).
 
-1)
+2)
 
-bGS 750.1
 Strafprozessordnung (StPO; SR 312.0)
-3)
 Die Referendumsfrist ist am 27. November 2001 unbenützt abgelaufen (vgl. RRB
 vom18. Dezember 2001)
 4)
 1. Januar 2002 (RRB vom 18. Dezember 2001)
-2)
+3)
 
 12
 
@@ -968,6 +973,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+29.10.2018
 
 14
 
@@ -989,6 +995,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2019
 
 Element
 Art. 18 Abs. 2
@@ -1006,6 +1013,7 @@ Art. 17 Abs. 2
 Art. 18 Abs. 2
 Art. 20 Abs. 1
 Art. 20 Abs. 2
+Art. 8a
 
 Änderung
 geändert
@@ -1023,6 +1031,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Lf. Nr. / Abl.
 1196 / 2011, S. 248
@@ -1040,6 +1049,7 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1369 / 2018, S. 1503
 
 Ausserrhodische Gesetzessammlung
 
@@ -1063,6 +1073,7 @@ Art. 5 Abs. 1, g)
 Art. 6
 Art. 6 Abs. 2
 Art. 6 Abs. 4
+Art. 8a
 Titel 2.
 Art. 9
 Art. 9 Abs. 2
@@ -1095,7 +1106,6 @@ Art. 12g
 Art. 13
 Art. 15
 Art. 16
-Art. 17 Abs. 2
 
 Beschluss
 21.02.2011
@@ -1114,6 +1124,7 @@ Beschluss
 26.06.2006
 11.05.2015
 26.06.2006
+29.10.2018
 21.02.2011
 21.02.2011
 21.02.2011
@@ -1146,7 +1157,6 @@ Beschluss
 21.02.2011
 21.02.2011
 21.02.2011
-11.05.2015
 
 Inkrafttreten
 01.01.2012
@@ -1165,6 +1175,7 @@ Inkrafttreten
 01.10.2006
 01.01.2016
 01.10.2006
+01.11.2019
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1197,7 +1208,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2016
 
 Änderung
 Titel geändert
@@ -1216,6 +1226,7 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -1248,7 +1259,6 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 
 Lf. Nr. / Abl.
 1196 / 2011, S. 248
@@ -1267,6 +1277,7 @@ Lf. Nr. / Abl.
 943 / 2006, S. 122
 1287 / 2015, S. 588
 943 / 2006, S. 122
+1369 / 2018, S. 1503
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
@@ -1299,12 +1310,12 @@ Lf. Nr. / Abl.
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
-1287 / 2015, S. 588
 
 15
 
 750.1
 Element
+Art. 17 Abs. 2
 Art. 18 Abs. 1
 Art. 18 Abs. 1, a)
 Art. 18 Abs. 1, b)
@@ -1326,6 +1337,7 @@ Art. 25 Abs. 2
 Ausserrhodische Gesetzessammlung
 
 Beschluss
+11.05.2015
 21.02.2011
 21.02.2011
 21.02.2011
@@ -1343,6 +1355,7 @@ Beschluss
 13.09.2010
 
 Inkrafttreten
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1364,6 +1377,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1377,6 +1391,7 @@ geändert
 geändert
 
 Lf. Nr. / Abl.
+1287 / 2015, S. 588
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
