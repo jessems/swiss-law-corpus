@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20191001-fr-pdf-a.pdf"
+version: "2019-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20191101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20191101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’asile relative à la procédure
 142.311
 
 (Ordonnance 1 sur l’asile, OA 1)
-du 11 août 1999 (Etat le 1er octobre 2019)
+du 11 août 1999 (Etat le 1er novembre 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi2),
@@ -1167,29 +1167,30 @@ Statut du requérant d’asile pendant la procédure
 
 (art. 42, al. 1, LAsi)
 
-Art. 30
-1 Lorsque, selon toute vraisemblance, le requérant d’asile peut séjourner en Suisse
+Art. 3089
+1 L’autorité cantonale délivre un titre N aux requérants d’asile qui ont été attribués à
 
-jusqu’à la fin de la procédure, l’autorité cantonale lui délivre un livret N, dont la
-validité, limitée à six mois au maximum, peut être prorogée. Ce document atteste
-exclusivement qu’il a déposé une demande d’asile et tient lieu de pièce de légitimation devant toutes les autorités fédérales et cantonales. Il ne l’autorise pas à franchir
-la frontière.
-2 Le livret N ne confère aucun droit de résidence, quelle que soit la durée de validité
+un canton; la validité de ce document, limitée à un an au maximum, peut être prorogée. Dans les autres cas, le requérant d’asile reçoit une attestation. Le titre N et
+l’attestation attestent exclusivement du dépôt d’une demande d’asile et tiennent lieu
+de pièce de légitimation devant toutes les autorités fédérales et cantonales. Ils
+n’autorisent pas le franchissement de la frontière.
+2 Le titre N ne confère aucun droit de résidence, quelle que soit la durée de validité
 
 de ce document.
-3 L’étranger se voit retirer son livret N lorsqu’il quitte la Suisse volontairement ou
+3 L’étranger se voit retirer son titre N lorsqu’il quitte la Suisse volontairement ou
 
-non ou lorsque ses conditions de résidence sont réglementées par la police des étrangers.
+non ou lorsque ses conditions de résidence sont réglementées par la police des
+étrangers.
 
 Section 5
 
 Renvoi
 
-Art. 3189
+Art. 3190
 Art. 32
 
 Empêchement au prononcé de la décision de renvoi
-(art. 44 LAsi)90
+(art. 44 LAsi)91
 
 1 Le renvoi de Suisse ne peut être prononcé lorsque le requérant d’asile
 
@@ -1201,12 +1202,11 @@ b.
 
 fait l’objet d’une décision d’extradition, ou
 
-c.91 fait l’objet d’une décision d’expulsion conformément à l’art. 121, al. 2, de la
-Constitution92 ou 68 LEI93, ou
-d.94 fait l’objet d’une décision exécutoire d’expulsion pénale au sens de l’art. 66a
-ou 66abis du code pénal95 ou 49a ou 49abis du code pénal militaire du 13 juin
-192796.
-
+c.92 fait l’objet d’une décision d’expulsion conformément à l’art. 121, al. 2, de la
+Constitution93 ou 68 LEI94, ou
+d.95 fait l’objet d’une décision exécutoire d’expulsion pénale au sens de l’art. 66a
+ou 66abis du code pénal96 ou 49a ou 49abis du code pénal militaire du 13 juin
+192797.
 89
 90
 91
@@ -1215,7 +1215,10 @@ ou 66abis du code pénal95 ou 49a ou 49abis du code pénal militaire du 13 juin
 94
 95
 96
+97
 
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le
+1er nov. 2019 (RO 2019 3041).
 Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
 Nouvelle teneur selon le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
@@ -1236,9 +1239,9 @@ Migration
 
 2 Pour les cas visés à l’al. 1, let. c et d, l’autorité cantonale peut demander l’avis du
 
-SEM sur les éventuels empêchements à l’exécution du renvoi.97
-Art. 3398
-Art. 3499
+SEM sur les éventuels empêchements à l’exécution du renvoi.98
+Art. 3399
+Art. 34100
 
 Désignation du canton chargé de l’exécution du renvoi
 (art. 45, al. 1, let. f, et 46, al. 1bis, LAsi)
@@ -1258,14 +1261,14 @@ de l’étendue et de la durée de sa compétence.
 4 La Confédération rembourse au canton désigné pour exécuter le renvoi à la place
 
 du canton abritant le centre les frais liés au départ en vertu des art. 54 à 61 de
-l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement (OA 2)100, le
+l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement (OA 2)101, le
 forfait d’aide d’urgence prévu à l’art. 28 OA 2 ainsi que le montant forfaitaire visé à
 l’art. 15 de l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion
-d’étrangers101.
+d’étrangers102.
 5 Les cantons ainsi désignés pour exécuter les renvois ont droit aux déductions
 
 visées à l’art. 21, al. 5.
-Art. 34a102
+Art. 34a103
 
 Soutien mutuel des cantons
 (art. 45, al. 1, let. f, et 46, al. 1bis, LAsi)
@@ -1278,28 +1281,31 @@ les déductions visées à l’art. 21, al. 5, doivent être cédées aux canton
 apporter leur soutien, les cantons de la région informent le plus tôt possible le SEM
 de l’étendue et de la durée de cette cession.
 
-97
+98
+99
+100
+101
+102
+103
+
+18
 
 Introduit par le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale,
 en vigueur depuis le 1er mars 2017 (RO 2017 563).
-98
 Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-99
 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
-100 RS 142.312
-101 RS 142.281
-102 Introduit par le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale
+RS 142.312
+RS 142.281
+Introduit par le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale
 (RO 2017 563). Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le
 1er mars 2019 (RO 2018 2857).
-
-18
 
 142.311
 
 O 1 sur l’asile
 
-Art. 34b103
+Art. 34b104
 
 Communication des autorités cantonales
 
@@ -1333,7 +1339,7 @@ dispositions applicables aux étrangers en général.
 années, le réfugié n’a pas vécu plus de six mois au total à l’étranger. En cas
 d’absence plus longue, le séjour n’est considéré comme ininterrompu que lorsqu’il
 s’explique par des raisons impérieuses.
-Art. 37104
+Art. 37105
 
 Extension de la qualité de réfugié
 (art. 17, al. 2 et art. 51, LAsi)
@@ -1342,11 +1348,11 @@ La qualité de réfugié n’est étendue au conjoint, au partenaire enregistré
 parent de son bénéficiaire conformément à l’art. 51, al. 1, de la loi, que s’il a été
 constaté, en vertu de l’art. 5, qu’ils ne remplissent pas personnellement les conditions visées à l’art. 3.
 
-103
+104
 
 Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
-104 Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
+105 Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
 migrations en relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007
 (RO 2006 4869).
 
@@ -1356,9 +1362,9 @@ migrations en relation avec la loi sur le partenariat, en vigueur depuis le 1er 
 
 Migration
 
-Art. 38105
-Art. 39106
-Art. 40107
+Art. 38106
+Art. 39107
+Art. 40108
 
 Section 2
 
@@ -1375,9 +1381,9 @@ réglementées par le canton auquel cette personne a, une fois entrée en Suisse
 attribuée en tant que requérant d’asile. Si, au cours de la procédure d’asile, ladite
 personne a, conformément à l’art. 22, al. 2, été attribuée par le SEM à un autre
 canton, la compétence en la matière revient à ce dernier.
-2 …108
+2 …109
 
-Art. 42109
+Art. 42110
 
 Section 3
 
@@ -1390,15 +1396,15 @@ Art. 43
 2 L’autorité cantonale peut, avant l’exécution de l’expulsion ou de l’expulsion pé-
 
 nale, demander au SEM si, à son avis, d’éventuels empêchements n’y feraient pas
-obstacle.110
+obstacle.111
 
-105
 106
-
 107
+
 108
 109
 110
+111
 
 20
 
@@ -1422,7 +1428,7 @@ Section 1
 Procédure
 (art. 72 LAsi)
 
-Art. 44111
+Art. 44112
 Les personnes nouvellement arrivées en Suisse qui ont obtenu la protection provisoire conformément à l’art. 68, al. 1, ou 69, al. 2, LAsi sont attribuées aux cantons
 conformément à l’art. 21, al. 2 à 6. La répartition de ces personnes et celle des requérants d’asile sont effectuées séparément. L’attribution ainsi que tout changement de
 canton sont régis par l’art. 22, applicable par analogie.
@@ -1431,22 +1437,23 @@ Section 2
 
 Statut
 
-Art. 45
+Art. 45113
 
 Pièce de légitimation
 (art. 74 LAsi)
 
 1 Durant les cinq premières années consécutives à l’octroi de la protection provi-
 
-soire, les personnes à protéger reçoivent un livret S, dont la validité, limitée à un an
+soire, les personnes à protéger reçoivent un titre S, dont la validité, limitée à un an
 au maximum, peut être prorogée. Ce document tient lieu de pièce de légitimation
 devant toutes les autorités fédérales et cantonales. Il ne les autorise toutefois pas à
 franchir la frontière.
-2 Le livret S ne confère aucun droit de résidence, quelle que soit la durée de validité
-de ce document.
-3 L’étranger se voit retirer son livret S lorsqu’il quitte la Suisse volontairement ou
+2 Le titre S ne confère aucun droit de résidence, quelle que soit la durée de validité
 
-non ou lorsque ses conditions de résidence sont réglementées par la police des étrangers.
+de ce document.
+3 L’étranger se voit retirer son titre S lorsqu’il quitte la Suisse volontairement ou non
+
+ou lorsque ses conditions de résidence sont réglementées par la police des étrangers.
 Art. 46
 
 Autorisation de séjour
@@ -1454,20 +1461,21 @@ Autorisation de séjour
 
 1 Les personnes à protéger titulaires d’une autorisation de séjour en vertu de l’art. 33
 
-LEI112 obtiennent un livret B, délivré pour une durée maximale d’un an. Sous réserve de l’al. 2, le canton de séjour prolonge la validité de ce document, en règle
-générale, pour une durée maximale d’un an à chaque fois.113
+LEI obtiennent un titre B, délivré pour une durée maximale d’un an. Sous réserve de
+l’al. 2, le canton de séjour prolonge la validité de ce document, en règle générale,
+pour une durée maximale d’un an à chaque fois.114
 2 L’autorisation de séjour n’est valable que pour la durée de l’admission provisoire.
 
 Elle prend fin à la date que fixe le Conseil fédéral dans sa décision de lever la protection provisoire.
 
-111
+112
 
 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
-112 RS 142.20
-113 Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
-raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
-1er juil. 2015 (RO 2015 1849).
+113 Nouvelle teneur selon l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le
+1er nov. 2019 (RO 2019 3041).
+114 Nouvelle teneur selon l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le
+1er nov. 2019 (RO 2019 3041).
 
 21
 
@@ -1494,7 +1502,7 @@ Art. 48
 
 Octroi du droit d’être entendu en cas de levée de la protection
 provisoire
-(art. 76, al. 2, LAsi)114
+(art. 76, al. 2, LAsi)115
 
 Le droit d’être entendu est exercé, en règle générale, par écrit.
 Art. 49
@@ -1526,13 +1534,13 @@ provisoire
 
 L’étranger qui, conformément à l’art. 29 LAsi, a déjà été entendu avant d’obtenir la
 protection provisoire ne fait pas l’objet d’une autre audition, mais a la possibilité
-d’exercer son droit d’être entendu. Ce droit est exercé, en règle générale, par écrit.115
+d’exercer son droit d’être entendu. Ce droit est exercé, en règle générale, par écrit.116
 
-114
+115
 
 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
-115 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+116 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
 
 22
@@ -1541,8 +1549,8 @@ Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er
 
 O 1 sur l’asile
 
-Chapitre 5 Voies de droit et procédure de recours116
-Section 1117 Principes des voies de droit
+Chapitre 5 Voies de droit et procédure de recours117
+Section 1118 Principes des voies de droit
 Art. 52a
 
 Accès et qualité
@@ -1561,7 +1569,7 @@ bien du conseil que de la représentation juridique.
 juridique ont été habilités, la qualité du conseil et de la représentation juridique doit
 être assurée moyennant notamment une coordination adéquate.
 
-Section 2118
+Section 2119
 Voies de droit à l’aéroport et dans les centres de la Confédération
 Art. 52b
 
@@ -1588,13 +1596,13 @@ communique au requérant qu’il n’est pas disposé à déposer un recours par
 celui-ci serait voué à l’échec. Cette communication doit avoir lieu aussi rapidement
 que possible après la notification de la décision d’asile négative.
 
-116
+117
 
 Anciennement avant l’art. 53. Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en
 vigueur depuis le 1er mars 2019 (RO 2018 2857).
-117 Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
-(RO 2018 2857).
 118 Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+119 Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
 
 23
@@ -1658,7 +1666,7 @@ l’échec, il informe le requérant d’asile des autres possibilités de conse
 
 O 1 sur l’asile
 
-Section 3119
+Section 3120
 Voies de droit dans la procédure étendue après l’attribution
 à un canton
 Art. 52f
@@ -1709,7 +1717,7 @@ port n’assume plus ladite compétence, il informe immédiatement, avec l’acc
 requérant d’asile, le bureau de conseil juridique compétent du canton d’attribution de
 l’état actuel de la procédure. Avec l’accord du requérant d’asile, le SEM communique au bureau de conseil juridique:
 
-119
+120
 
 Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
@@ -1807,9 +1815,9 @@ régulier, en vue notamment de coordonner les tâches et d’assurer la qualité
 
 Section 4
 
-Procédure de recours au niveau fédéral120
+Procédure de recours au niveau fédéral121
 
-Art. 53121
+Art. 53122
 
 Exigences relatives à l’assistance judiciaire d’office dans les
 procédures de recours
@@ -1851,14 +1859,14 @@ Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée122.
-120
+L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée123.
+121
 
 Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
-121 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+122 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
 (RO 2018 2857).
-122 [RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+123 [RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
 
 27
 
@@ -1870,33 +1878,38 @@ Migration
 Disposition transitoire
 
 Le droit actuel s’applique jusqu’à l’entrée en vigueur de l’art. 21.
-Art. 55bis 123
+Art. 55bis 124
 
 Disposition transitoire de la modification du 4 septembre 2013
 
 Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à
 l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du
-12 décembre 2008124.
+12 décembre 2008125.
+Art. 55ter 126
+
+Disposition transitoire pour la modification du 20 septembre 2019
+
+En dérogation à l’art. 30, al. 1, la validité des titres N établis avant le 1er juillet 2021
+est limitée à six mois au maximum.
 Art. 56
 
-Entrée en vigueur et durée de validité125
+Entrée en vigueur et durée de validité127
 
 1 La présente ordonnance, à l’exception de l’art. 21, entre en vigueur le 1er octobre
 1999.
 2 L’art. 21 entre en vigueur le 1er janvier 2000.
 3 La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre
 
-2015126, est prolongée jusqu’au 28 septembre 2019: art. 7a, al. 2 et 3, 12, al. 2, 16b,
-16c, 17, 18, 19, al. 1, 21, al. 3, 23 et 55bis.127
+2015128, est prolongée jusqu’au 28 septembre 2019: art. 7a, al. 2 et 3, 12, al. 2, 16b,
+16c, 17, 18, 19, al. 1, 21, al. 3, 23 et 55bis.129
 4 La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au
 
-28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.128
+28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.130
 
-Dispositions finales de la modification du 13 décembre 1999129
+Dispositions finales de la modification du 13 décembre 1999131
 En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud
-8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération130 ou dans les aéroports suisses.
+8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération132 ou dans les aéroports suisses.
 
-123
 124
 125
 126
@@ -1904,12 +1917,16 @@ En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Va
 128
 129
 130
+131
+132
 
 28
 
 Introduit par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065). Nouvelle teneur selon le
 ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 RO 2008 5421
+Introduit par l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019
+(RO 2019 3041).
 Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
 (RO 2015 2049).
 RO 2013 3065
@@ -1924,24 +1941,24 @@ Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er
 O 1 sur l’asile
 
 142.311
-Annexe 1131
+Annexe 1133
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-131
-132
 133
 134
 135
+136
+137
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’État responsable de l’examen d’une demande d’asile introduite dans un
-État membre ou en Suisse (AAD)132;
+État membre ou en Suisse (AAD)134;
 
 b.
 
@@ -1949,21 +1966,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège133;
+d’asile introduite en Suisse, en Islande ou en Norvège135;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’État responsable de l’examen d’une demande d’asile
-présentée dans un État membre ou en Suisse134;
+présentée dans un État membre ou en Suisse136;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État
 responsable de l’examen d’une demande d’asile présentées dans un État
-Membre ou en Suisse135.
+Membre ou en Suisse137.
 
 Anciennement annexe. Introduite par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et
 Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
@@ -1978,7 +1995,7 @@ RS 0.142.395.141
 
 Migration
 
-Annexe 2136
+Annexe 2138
 (art. 2)
 
 États d’origine ou de provenance exempts de persécutions
@@ -2011,7 +2028,7 @@ Liechtenstein
 Lituanie
 Luxembourg
 
-136
+138
 
 30
 
@@ -2040,7 +2057,7 @@ ch. I de l’O du 28 août 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 281
 
 O 1 sur l’asile
 
-Annexe 3137
+Annexe 3139
 (art. 21, al. 3)
 
 Clé d’attribution proportionnelle à la population
@@ -2060,7 +2077,7 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 
-137
+139
 
 17,7
 12,2
