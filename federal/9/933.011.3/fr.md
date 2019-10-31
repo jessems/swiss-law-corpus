@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordonnance de l'OFCL du 10 septembre 2014 sur la désignation d'actes d'exécution et d'actes délégués européens concernant les produits de construction"
 lang: "fr"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20180901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20180901-fr-pdf-a.pdf"
+version: "2019-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20191101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20191101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFCL
 sur la désignation d’actes d’exécution et d’actes délégués
 européens concernant les produits de construction
-du 10 septembre 2014 (Etat le 1er septembre 2018)
+du 10 septembre 2014 (Etat le 1er novembre 2019)
 
 L’Office fédéral des constructions et de la logistique (OFCL),
 après avoir consulté le Secrétariat d’État à l’économie et la Commission fédérale
@@ -97,6 +97,18 @@ les caractéristiques essentielles
 des produits de construction
 (art. 3, let. a, OPCo)
 
+Règlement délégué (UE) 2019/1188 de la Commission du
+14 mars 2019 complétant le règlement (UE) no 305/2011
+du Parlement européen et du Conseil en établissant des
+classes de performance relatives à la résistance à la charge
+du vent pour les stores et auvents extérieurs, JO L 187 du
+12.7.2019, p. 11.
+
+Classes de performance pour
+les caractéristiques essentielles
+des produits de construction
+(art. 3, let. a, OPCo)
+
 Règlement délégué (UE) 2017/1475 de la Commission du
 26 janvier 2017 relatif à la classification de la performance
 des tuiles en terre cuite relevant de la norme EN 1304 en
@@ -144,26 +156,11 @@ norme harmonisée EN 16351 et des produits en lamibois
 en ce qui concerne leur réaction au feu, JO L 329 du
 13.12. 2017, p. 1.
 
-Conditions dans lesquelles
-un produit de construction est
-présumé atteindre un certain
-niveau ou une certaine classe
-de performance sans essais
-(art. 3, let. b, OPCo)
-
-Règlement délégué (UE) 2017/1228 de la Commission du
-20 mars 2017 relatif aux conditions de classification, sans
-essais, des enduits extérieurs et intérieurs à base de liants
-organiques couverts par la norme harmonisée EN 15824 et
-des mortiers d’enduit couverts par la norme harmonisée
-EN 998-1 en ce qui concerne leur réaction au feu, JO L 177
-du 8.7.2017, p. 4.
-
 9
 10
 
-Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 17 juil. 2018,
-en vigueur depuis le 1er sept. 2018 (RO 2018 2991).
+Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 20 sept. 2019,
+en vigueur depuis le 1er nov. 2019 (RO 2019 3107).
 RS 933.0
 
 3
@@ -183,12 +180,28 @@ niveau ou une certaine classe
 de performance sans essais
 (art. 3, let. b, OPCo)
 
+Règlement délégué (UE) 2017/1228 de la Commission du
+20 mars 2017 relatif aux conditions de classification, sans
+essais, des enduits extérieurs et intérieurs à base de liants
+organiques couverts par la norme harmonisée EN 15824 et
+des mortiers d’enduit couverts par la norme harmonisée
+EN 998-1 en ce qui concerne leur réaction au feu, JO L 177
+du 8.7.2017, p. 4.
+
+Conditions dans lesquelles
+un produit de construction est
+présumé atteindre un certain
+niveau ou une certaine classe
+de performance sans essais
+(art. 3, let. b, OPCo)
+
 Règlement délégué (UE) 2017/1227 de la Commission du
 20 mars 2017 énonçant les conditions de classification, sans
 essais, des produits en bois lamellé-collé relevant de la
 norme harmonisée EN 14080 et des produits en bois massif
-de structure à entures multiples relevant de la norme harmonisée EN 15497 en ce qui concerne leur réaction au feu
-et modifiant la décision 2005/610/CE, JO L 177 du
+de structure à entures multiples relevant de la norme
+harmonisée EN 15497 en ce qui concerne leur réaction au
+feu et modifiant la décision 2005/610/CE, JO L 177 du
 8.7.2017, p. 1.
 
 Conditions dans lesquelles
@@ -241,8 +254,9 @@ Systèmes d’évaluation et de
 vérification de la constance des
 performances applicables à un
 produit de construction, à une
-famille de produits de construction ou à une caractéristique
-essentielle
+famille de produits de
+construction ou à une
+caractéristique essentielle
 (art. 4, al. 2, OPCo)
 
 Décision déléguée (UE) 2018/779 de la Commission du
@@ -251,22 +265,6 @@ l’évaluation et la vérification de la constance des performances des panneau
 destinés à un usage structurel en vertu du règlement (UE)
 no 305/2011 du Parlement européen et du Conseil,
 JO L 131 du 29.5.2018, p. 23.
-
-Systèmes d’évaluation et de
-vérification de la constance des
-performances applicables à un
-produit de construction, à une
-famille de produits de construction ou à une caractéristique
-essentielle
-(art. 4, al. 2, OPCo)
-
-Décision déléguée (UE) 2018/771 de la Commission du
-25 janvier 2018 relative au système applicable pour
-l’évaluation et la vérification de la constance des performances des dispositifs d’ancrage utilisés pour les ouvrages
-de construction et destinés à prévenir ou arrêter les chutes
-de hauteur de personnes, conformément au règlement (UE)
-no 305/2011 du Parlement européen et du Conseil,
-JO L 129 du 25.5.2018, p. 82.
 
 4
 
@@ -283,8 +281,26 @@ Systèmes d’évaluation et de
 vérification de la constance des
 performances applicables à un
 produit de construction, à une
-famille de produits de construction ou à une caractéristique
-essentielle
+famille de produits de
+construction ou à une
+caractéristique essentielle
+(art. 4, al. 2, OPCo)
+
+Décision déléguée (UE) 2018/771 de la Commission du
+25 janvier 2018 relative au système applicable pour
+l’évaluation et la vérification de la constance des performances des dispositifs d’ancrage utilisés pour les ouvrages
+de construction et destinés à prévenir ou arrêter les chutes
+de hauteur de personnes, conformément au règlement (UE)
+no 305/2011 du Parlement européen et du Conseil,
+JO L 129 du 25.5.2018, p. 82.
+
+Systèmes d’évaluation et de
+vérification de la constance des
+performances applicables à un
+produit de construction, à une
+famille de produits de
+construction ou à une
+caractéristique essentielle
 (art. 4, al. 2, OPCo)
 
 Décision déléguée (UE) 2015/1959 de la Commission du
@@ -296,14 +312,16 @@ Systèmes d’évaluation et
 de vérification de la constance
 des performances applicables
 à un produit de construction,
-à une famille de produits de
-construction ou à une caractéristique essentielle
+à une famille de produits
+de construction ou à une
+caractéristique essentielle
 (art. 4, al. 2, OPCo)
 
 Décision déléguée (UE) 2015/1958 de la Commission du
 1er juillet 2015 relative aux systèmes applicables pour
 l’évaluation et la vérification de la constance des performances des géosynthétiques et des produits connexes en
-vertu du règlement (UE) no 305/2011 du Parlement européen et du Conseil, JO L 284 du 30.10.2015, p. 181.
+vertu du règlement (UE) no 305/2011 du Parlement
+européen et du Conseil, JO L 284 du 30.10.2015, p. 181.
 
 Systèmes d’évaluation et
 de vérification de la constance
