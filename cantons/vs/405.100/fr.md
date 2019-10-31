@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.100"
 title: "Reglement über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen"
 lang: "fr"
-version: "2016-08-12"
-source: "https://lex.vs.ch/api/fr/texts_of_law/405.100/versions/1715/show_as_json"
+version: "2019-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/405.100/versions/2607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32195"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant la contribution des communes au traitement du personnel de la scolarité obligatoire et aux charges d'exploitation des institutions spécialisées
 
-du 20.06.2012 (état 12.08.2016)
+du 20.06.2012 (état 01.11.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -21,7 +21,7 @@ vu l'article 57 de la Constitution cantonale;
 
 vu la loi sur la contribution des communes au traitement du personnel de la scolarité obligatoire et aux charges d’exploitation des institutions spécialisées du 14 septembre 2011;
 
-sur proposition du Département de l’éducation, de la culture et du sport,
+sur la proposition du Département en charge de la formation, \*
 
 ordonne:
 
@@ -62,18 +62,18 @@ ordonne:
 
 <sup>1<sup>bis</sup></sup> Les centres pédagogiques spécialisés sont considérés comme des institutions d'enseignement spécialisés s'agissant de leurs charges d'exploitation (hors traitement du personnel enseignant de la scolarité obligatoire). \*
 
-<sup>2</sup> Les charges d’exploitation (hors traitement du personnel de la scolarité obligatoire) des institutions d’enseignement spécialisé mentionnées à l’alinéa 1 correspondent au montant reconnu au subventionnement par le Département en charge de l’éducation (ci-après: le Département).
+<sup>2</sup> Les charges d’exploitation (hors traitement du personnel de la scolarité obligatoire) des institutions d’enseignement spécialisé mentionnées à l’alinéa 1 correspondent au montant reconnu au subventionnement par le Département en charge de la formation (ci-après: le Département). \*
 
 ###### Art. 5 Charges d'exploitation des institutions d'éducation spécialisée
 
 <sup>1</sup> Les institutions d’éducation spécialisée sont:
 
-- a) Institut Anderledy à Brigue-Glis;
+- a) \* Kinder- und Jugendeinrichtung Mattini à Brigue-Glis;
 - b) Institut Saint-Raphaël à Grimisuat;
-- c) Institut Cité Printemps à Sion;
+- c) \* Institut Cité Printemps à Sion (y compris l'Arche de Noël à Champsec);
 - d) Institut La Fontanelle à Mex;
-- e) Institut La Chaloupe à Collombey;
-- f) Ilot d'accueil de Port-Valais.
+- e) \* Institut La Chaloupe à Collombey (y compris Les Piccolos).
+- f) \* …
 
 <sup>2</sup> Les charges d’exploitation (hors traitement du personnel de la scolarité obligatoire) des institutions d’éducation spécialisée mentionnées à l’alinéa 1 correspondent à la part des élèves de ces institutions suivant la scolarité obligatoire du montant reconnu au subventionnement par le Département.
 
@@ -187,15 +187,27 @@ RCV BO/Abl. 26/2012
 | 16.03.2016 | 01.08.2015 | Art. 8 al. 6 | modifié | BO/Abl. 13/2016, 8/2015 |
 | 16.03.2016 | 01.08.2015 | Art. 10 al. 1 | modifié | BO/Abl. 13/2016, 8/2015 |
 | 14.09.2016 | 12.08.2012 | Art. 2 al. 1, e) | introduit | BO/Abl. 39/2016 |
+| 18.12.2019 | 01.11.2019 | Préambule | modifié | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 4 al. 2 | modifié | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 5 al. 1, a) | modifié | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 5 al. 1, c) | modifié | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 5 al. 1, e) | modifié | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 5 al. 1, f) | abrogé | RO/AGS 2020-006 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.06.2012 | 01.01.2012 | première version | BO/Abl. 26/2012 |
+| Préambule | 18.12.2019 | 01.11.2019 | modifié | RO/AGS 2020-006 |
 | Art. 2 al. 1, a) | 16.03.2016 | 01.08.2015 | modifié | BO/Abl. 13/2016, 8/2015 |
 | Art. 2 al. 1, e) | 14.09.2016 | 12.08.2012 | introduit | BO/Abl. 39/2016 |
 | Art. 4 al. 1<sup>bis</sup> | 11.02.2015 | 01.01.2015 | introduit | BO/Abl. 8/2015 |
+| Art. 4 al. 2 | 18.12.2019 | 01.11.2019 | modifié | RO/AGS 2020-006 |
+| Art. 5 al. 1, a) | 18.12.2019 | 01.11.2019 | modifié | RO/AGS 2020-006 |
+| Art. 5 al. 1, c) | 18.12.2019 | 01.11.2019 | modifié | RO/AGS 2020-006 |
+| Art. 5 al. 1, e) | 18.12.2019 | 01.11.2019 | modifié | RO/AGS 2020-006 |
+| Art. 5 al. 1, f) | 18.12.2019 | 01.11.2019 | abrogé | RO/AGS 2020-006 |
 | Art. 5 al. 3 | 11.02.2015 | 01.01.2015 | introduit | BO/Abl. 8/2015 |
 | Art. 6 al. 1 | 11.02.2015 | 01.01.2015 | modifié | BO/Abl. 8/2015 |
 | Art. 6 al. 1 | 16.03.2016 | 01.08.2015 | modifié | BO/Abl. 13/2016, 8/2015 |

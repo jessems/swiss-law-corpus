@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.100"
 title: "Reglement über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen"
 lang: "de"
-version: "2016-08-12"
-source: "https://lex.vs.ch/api/fr/texts_of_law/405.100/versions/1715/show_as_json"
+version: "2019-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/405.100/versions/2607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32195"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Reglement<br>über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen
 
-vom 20.06.2012 (Stand 12.08.2016)
+vom 20.06.2012 (Stand 01.11.2019)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen Artikel 57 der Kantonsverfassung vom 8. März 1907;
+eingesehen Artikel 57 der Kantonsverfassung;
 
 eingesehen das Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen vom 14. September 2011;
 
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, \*
 
 verordnet:
 
@@ -62,18 +62,18 @@ verordnet:
 
 <sup>1<sup>bis</sup></sup> Sonderpädagogische Zentren werden, was die Betriebsausgaben angeht (ausgenommen Besoldung des Personals der obligatorischen Schulzeit), als heilpädagogische Institutionen eingestuft. \*
 
-<sup>2</sup> Die Betriebsausgaben (ohne die Besoldung des Personals der obligatorischen Schulzeit) der unter Absatz 1 erwähnten heilpädagogischen Einrichtungen entsprechen dem vom Departement für Erziehung (nachstehend: "das Departement") als subventionsberechtigt anerkannten Betrag.
+<sup>2</sup> Die Betriebsausgaben (ohne die Besoldung des Personals der obligatorischen Schulzeit) der unter Absatz 1 erwähnten heilpädagogischen Einrichtungen entsprechen dem Betrag, der das für die Bildung zuständige Departement (nachstehend: das Departement) als subventionsberechtigt anerkennt. \*
 
 ###### Art. 5 Betriebsausgaben der sozialpädagogischen Institutionen
 
 <sup>1</sup> Zu den sozialpädagogischen Institutionen zählen:
 
-- a) Institut Anderledy in Brig-Glis;
+- a) \* Kinder- und Jugendeinrichtung Mattini in Brig-Glis;
 - b) Institut St-Raphaël in Grimisuat;
-- c) Institut Cité Printemps in Sitten;
+- c) \* Institut Cité Printemps in Sitten (einschliesslich l'Arche de Noël in Champsec);
 - d) Institut La Fontanelle in Mex;
-- e) Institut La Chaloupe in Collombey;
-- f) Ilot d’Accueil in Port-Valais.
+- e) \* Institut La Chaloupe in Collombey (einschliesslich Les Piccolos).
+- f) \* …
 
 <sup>2</sup> Die Betriebsausgaben (ohne die Besoldung des Personals der obligatorischen Schulzeit) der unter Absatz 1 erwähnten sozialpädagogischen Einrichtungen entsprechen dem Betrag, der das Departement für die Schüler, die in diesen Einrichtungen die obligatorische Schulzeit absolvieren, als subventionsberechtigt anerkennt.
 
@@ -187,15 +187,27 @@ CSW BO/Abl. 26/2012
 | 16.03.2016 | 01.08.2015 | Art. 8 Abs. 6 | geändert | BO/Abl. 13/2016, 8/2015 |
 | 16.03.2016 | 01.08.2015 | Art. 10 Abs. 1 | geändert | BO/Abl. 13/2016, 8/2015 |
 | 14.09.2016 | 12.08.2012 | Art. 2 Abs. 1, e) | eingefügt | BO/Abl. 39/2016 |
+| 18.12.2019 | 01.11.2019 | Ingress | geändert | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 4 Abs. 2 | geändert | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 5 Abs. 1, c) | geändert | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 5 Abs. 1, e) | geändert | RO/AGS 2020-006 |
+| 18.12.2019 | 01.11.2019 | Art. 5 Abs. 1, f) | aufgehoben | RO/AGS 2020-006 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.06.2012 | 01.01.2012 | Erstfassung | BO/Abl. 26/2012 |
+| Ingress | 18.12.2019 | 01.11.2019 | geändert | RO/AGS 2020-006 |
 | Art. 2 Abs. 1, a) | 16.03.2016 | 01.08.2015 | geändert | BO/Abl. 13/2016, 8/2015 |
 | Art. 2 Abs. 1, e) | 14.09.2016 | 12.08.2012 | eingefügt | BO/Abl. 39/2016 |
 | Art. 4 Abs. 1<sup>bis</sup> | 11.02.2015 | 01.01.2015 | eingefügt | BO/Abl. 8/2015 |
+| Art. 4 Abs. 2 | 18.12.2019 | 01.11.2019 | geändert | RO/AGS 2020-006 |
+| Art. 5 Abs. 1, a) | 18.12.2019 | 01.11.2019 | geändert | RO/AGS 2020-006 |
+| Art. 5 Abs. 1, c) | 18.12.2019 | 01.11.2019 | geändert | RO/AGS 2020-006 |
+| Art. 5 Abs. 1, e) | 18.12.2019 | 01.11.2019 | geändert | RO/AGS 2020-006 |
+| Art. 5 Abs. 1, f) | 18.12.2019 | 01.11.2019 | aufgehoben | RO/AGS 2020-006 |
 | Art. 5 Abs. 3 | 11.02.2015 | 01.01.2015 | eingefügt | BO/Abl. 8/2015 |
 | Art. 6 Abs. 1 | 11.02.2015 | 01.01.2015 | geändert | BO/Abl. 8/2015 |
 | Art. 6 Abs. 1 | 16.03.2016 | 01.08.2015 | geändert | BO/Abl. 13/2016, 8/2015 |
