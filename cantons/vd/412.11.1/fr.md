@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "412.11.1"
 title: "RÈGLEMENT des gymnases"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/91971/fr"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/200484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18423"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2016 jusqu'au 31.10.2019 (Actuelle)
-Document généré le : 04.10.2019
+Entrée en vigueur dès le 01.11.2019 (Actuelle)
+Document généré le : 25.02.2021
 
 RÈGLEMENT
 des gymnases
@@ -27,13 +27,10 @@ vu le règlement sur la reconnaissance des certificats de maturité gymnasiale
 du 16 janvier 1995[D]
 vu le préavis du Département de la formation, de la jeunesse et de la culture (ci-après : le
 département)
-
 arrête
 [A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
 [B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
-
 [C] Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-
 [D] Règlement du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale (FAO
 
 1995, p.3829)
@@ -114,7 +111,6 @@ Département
 obligatoire[B] et le présent règlement.
 
 [A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-
 [B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 5
@@ -143,6 +139,7 @@ règlement.
 Art. 6
 
 Directeur
+
 a) Compétences générales
 
 1 Le directeur de l'établissement (ci-après : le directeur) exerce les compétences qui lui sont dévolues
@@ -176,7 +173,6 @@ la santé, la médiation et l'aumônerie. Il accorde une attention particulière
 travail convoqués par le département.
 
 [A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-
 [B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 7
@@ -187,14 +183,14 @@ b) Compétences spécifiques
 
 -
 
-de la surveillance de l'enseignement et du respect des plans d'études, notamment par des
-visites de leçons ;
+de la surveillance de l'enseignement et du respect des plans d'études, notamment par des visites de
+leçons ;
 
 -
 
-de la coordination pédagogique, en cherchant à donner l'unité désirable aux enseignements
-dans les classes de même niveau et aux méthodes pédagogiques, tout en laissant aux maîtres
-la latitude compatible avec l'efficacité d'un enseignement équilibré ;
+de la coordination pédagogique, en cherchant à donner l'unité désirable aux enseignements dans les
+classes de même niveau et aux méthodes pédagogiques, tout en laissant aux maîtres la latitude
+compatible avec l'efficacité d'un enseignement équilibré ;
 
 -
 
@@ -207,12 +203,13 @@ de la confection de l'horaire des maîtres et des élèves ;
 -
 
 de l'organisation et du déroulement des examens ;
+
 3
 
 -
 
-du respect de la discipline, ainsi que de l'observation des dispositions légales et réglementaires
-par les maîtres et les élèves ;
+du respect de la discipline, ainsi que de l'observation des dispositions légales et réglementaires par
+les maîtres et les élèves ;
 
 -
 
@@ -257,6 +254,7 @@ autre ordre d'enseignement.
 Art. 10
 
 Conférence des maîtres
+
 a) Composition¿
 
 1 La conférence des maîtres se compose du directeur et de tous les maîtres appelés à enseigner plus
@@ -287,7 +285,6 @@ culturelles, ainsi que les manifestations scolaires et parascolaires.
 4
 
 [A] Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-
 [B] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 12
@@ -596,7 +593,7 @@ conditionnelle pour le premier semestre.
 
 Art. 29
 
-Organisation et contenu
+Organisation et contenu 1
 
 1 La session d'examens d'admission a lieu une fois par année. Son organisation est attribuée par le
 
@@ -604,12 +601,11 @@ département à un ou plusieurs établissements.
 
 2 Les examens d'admission sont organisés pour l'entrée en 1re année de l'Ecole de maturité, de l'Ecole
 
-de culture générale et de l'Ecole de commerce, ou en 2e année de l'Ecole de maturité et de l'Ecole de
-culture générale.
+de culture générale et de l'Ecole de commerce.
 
-3 Ils sont composés d'épreuves écrites et d'épreuves orales déterminées par le département et portent
+3 Ils sont composés d'épreuves écrites déterminées par le département et portent sur le programme de
 
-sur le programme de l'année précédente.
+l'année précédente.
 
 4 Les modalités générales d'organisation sont fixées par le département, sur préavis de la conférence
 
@@ -619,23 +615,18 @@ des directeurs.
 
 Art. 30
 
-Conditions pour se présenter aux épreuves orales
+... 1
 
-1 Pour être admis à se présenter aux épreuves orales, le candidat doit avoir obtenu aux épreuves écrites
-
-autant de fois 3 points qu'il y a d'épreuves écrites. Dans le cas contraire, l'examen est réputé échoué.
-2 Lorsque le candidat a obtenu aux examens écrits un total de points supérieur ou égal à 4,5 fois le
-
-nombre de notes requises, il est dispensé de se présenter aux épreuves orales, l'examen d'admission
-étant réputé réussi.
+1 ...
+2 ...
 
 Art. 31
 
-Conditions de réussite
+Conditions de réussite 1
 
 1 L'examen d'admission est réussi si les conditions suivantes sont remplies :
 
-9
+1
 
 -
 
@@ -643,38 +634,33 @@ le total des notes d'examens est au moins égal à autant de fois 4 points qu'il
 
 -
 
-la somme des écarts à 4 des notes d'examens insuffisantes n'excède pas 3 points ;
+...
+Modifié par le règlement du 25.09.2019 entré en vigueur le 01.11.2019
+
+9
 
 -
 
-le nombre des notes d'examens insuffisantes n'est pas supérieur à 3 ;
+...
 
 -
 
 aucune note n'est égale à 1.
 
-2 La conférence des maîtres de l'établissement dans lequel le candidat a passé l'examen apprécie les
+2 Le Conseil de direction de l'établissement dans lequel le candidat a passé l'examen apprécie les
 
-cas limites et les circonstances particulières.
+circonstances particulières.
 
 Art. 32
 
-Admission dans un autre niveau que celui visé
+Admission dans un autre niveau que celui visé 1
 
 1 Le département détermine les conditions auxquelles le candidat qui a échoué à l'examen d'admission
 
 en 1re année de l'Ecole de maturité peut être admis en 1re année de l'Ecole de culture générale ou de
 l'Ecole de commerce.
-
-2 Il détermine de même les conditions auxquelles le candidat qui a échoué à l'examen en 2e année de
-
-l'Ecole de maturité peut être admis en 2e année de l'Ecole de culture générale ou en 1re année de
-l'Ecole de maturité.
-
-3 Il détermine également les conditions auxquelles le candidat qui a échoué l'examen en 2e année de
-
-l'Ecole de culture générale peut être admis en 1re année de l'Ecole de culture générale ou de l'Ecole de
-commerce.
+2 ...
+3 ...
 
 Section III
 Art. 33
@@ -710,8 +696,6 @@ circonstances particulières.
 pour artistes et sportifs d'élite et de l'Ecole de culture générale du soir ainsi que dans les formations qui
 conduisent à la maturité spécialisée, après consultation de la conférence des directeurs.
 
-10
-
 Art. 36
 
 Enveloppe pédagogique
@@ -719,6 +703,12 @@ Enveloppe pédagogique
 1 Les gymnases disposent d'une enveloppe pédagogique basée sur un taux de périodes par élève fixé
 
 par le département pour chaque année scolaire et pour chaque établissement.
+
+1
+
+Modifié par le règlement du 25.09.2019 entré en vigueur le 01.11.2019
+
+10
 
 Art. 37
 
@@ -785,9 +775,6 @@ Examens
 Candidats aux examens finals
 
 1 Seuls les élèves de 3e année sont admis aux examens finals.
-
-11
-
 2 Pour les formations relevant de la législation sur la formation professionnelle les dispositions de
 
 cette dernière s'appliquent.
@@ -797,6 +784,9 @@ Art. 44
 Date
 
 1 La session ordinaire des examens finals a lieu en juin-juillet.
+
+11
+
 2 La session de rattrapage et l'éventuelle session spéciale ont lieu avant la fin de la première semaine
 
 de cours.
@@ -860,8 +850,6 @@ Absence lors des examens
 de la session ordinaire ou les terminer, à les subir ou à les achever lors d'une session spéciale,
 organisée à son intention.
 
-12
-
 Art. 50
 
 Fraude
@@ -869,6 +857,8 @@ Fraude
 1 Le directeur peut, après avoir pris l'avis du conseil de direction, exclure de la session l'élève qui a eu
 
 recours à des moyens frauduleux. L'année est réputée échouée.
+
+12
 
 Section VI
 Art. 51
@@ -929,14 +919,14 @@ chaque leçon.
 
 aller jusqu'à l'exclusion définitive.
 
-13
-
 Art. 56
 
 Justification d'absence
 
 1 Toute absence doit être justifiée par écrit auprès du directeur, qui apprécie le motif invoqué.
 2 Il peut exiger un certificat médical en cas d'absences répétées ou de longue durée.
+
+13
 
 Art. 57
 
@@ -999,8 +989,6 @@ Relations avec les parents ou le représentant légal de l'élève mineur
 déroulement de la scolarité par le maître de classe, le doyen ou le directeur, sous la responsabilité de
 ce dernier.
 
-14
-
 Art. 62
 
 Départ en cours d'année
@@ -1008,6 +996,8 @@ Départ en cours d'année
 1 L'abandon, sans motif accepté par l'autorité compétente, au cours d'une année scolaire équivaut à
 
 l'échec de cette dernière.
+
+14
 
 Art. 63
 
@@ -1066,8 +1056,6 @@ Promotions et prix
 1 Les titres sont remis aux impétrants lors d'une cérémonie organisée par l'établissement.
 2 Des prix peuvent être décernés aux élèves méritants.
 
-15
-
 Chapitre IV
 Art. 69
 
@@ -1078,6 +1066,8 @@ Admission
 1 Pour être admis de droit à l'Ecole de maturité, l'élève doit être porteur d'un certificat de fin d'études de
 
 la voie prégymnasiale.
+
+15
 
 Art. 70
 
@@ -1148,16 +1138,17 @@ remplit les conditions suivantes :
 -
 
 avoir obtenu un bulletin annuel suffisant ;
-16
 
 -
 
-avoir obtenu un total de 15 points à la fin de l'année dans les branches de français,
-mathématiques et d'une des deux langues étrangères ;
+avoir obtenu un total de 15 points à la fin de l'année dans les branches de français, mathématiques
+et d'une des deux langues étrangères ;
 
 -
 
 avoir obtenu un résultat suffisant dans chacun des examens de français et de mathématiques.
+
+16
 
 Art. 72
 
@@ -1230,8 +1221,6 @@ déterminées par le département.
 
 2 Le département peut fixer des conditions pour le choix de certaines options.
 
-17
-
 Art. 75
 
 Ouverture de filières mention bilingue
@@ -1239,6 +1228,8 @@ Ouverture de filières mention bilingue
 1 Le département peut autoriser l'ouverture de filières préparant à une maturité gymnasiale avec
 
 mention bilingue et fixe les modalités de formation.
+
+17
 
 2 Pour être admissible dans une filière préparant à une maturité bilingue, le candidat doit satisfaire à
 
@@ -1311,13 +1302,12 @@ Art. 79
 Notes des domaines et options pluridisciplinaires
 
 1 Plusieurs disciplines peuvent être groupées en domaines ou en options pluridisciplinaires.
-
-18
-
 2 Les moyennes calculées pour les notes des bulletins intermédiaires et les notes annuelles tiennent
 
 compte du poids respectif dans la grille horaire des dotations des disciplines composant les domaines
 ou les options pluridisciplinaires.
+
+18
 
 Art. 80
 
@@ -1328,13 +1318,13 @@ Notes définitives
 la discipline a été enseignée selon les principes suivants :
 -
 
-pour les disciplines ou les domaines d'études qui ne font pas l'objet d'un examen, la note
-définitive est la note annuelle ;
+pour les disciplines ou les domaines d'études qui ne font pas l'objet d'un examen, la note définitive
+est la note annuelle ;
 
 -
 
-pour les disciplines ou les domaines d'études qui font l'objet d'un examen, la note annuelle et la
-note d'examen ont le même poids dans le calcul de la note définitive ;
+pour les disciplines ou les domaines d'études qui font l'objet d'un examen, la note annuelle et la note
+d'examen ont le même poids dans le calcul de la note définitive ;
 
 -
 
@@ -1353,8 +1343,8 @@ obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a d
 
 -
 
-obtenir au moins 16 points dans un groupe constitué du français, de la moyenne des moyennes
-des notes de la deuxième langue nationale et de la troisième langue, arrondie au demi-point, des
+obtenir au moins 16 points dans un groupe constitué du français, de la moyenne des moyennes des
+notes de la deuxième langue nationale et de la troisième langue, arrondie au demi-point, des
 mathématiques et de l'option spécifique ;
 
 -
@@ -1388,10 +1378,10 @@ calendrier fixé par le directeur et les modalités fixées par le département.
 externe, sur la base de la mise en oeuvre du projet, du document écrit déposé et de la présentation
 orale.
 3 Le travail de maturité donne lieu à une note annuelle en 3e année.
+4 Le titre du travail de maturité est mentionné sur le certificat de maturité gymnasiale.
 
 19
 
-4 Le titre du travail de maturité est mentionné sur le certificat de maturité gymnasiale.
 5 L'élève qui répète la 3e année choisit, pour le début de l'année scolaire, soit de conserver sa note, soit
 
 d'effectuer un nouveau travail de maturité. Dans ce dernier cas, la note attribuée au premier travail n'est
@@ -1409,8 +1399,8 @@ Obtention de la maturité gymnasiale
 
 -
 
-obtenir un total des notes définitives, diminué de la somme des écarts à 4 des notes
-insuffisantes, au moins égal à autant de fois 4 points qu'il y a de notes ;
+obtenir un total des notes définitives, diminué de la somme des écarts à 4 des notes insuffisantes,
+au moins égal à autant de fois 4 points qu'il y a de notes ;
 
 -
 
@@ -1453,8 +1443,6 @@ Evaluation
 
 générale.
 
-20
-
 Section II
 Art. 86
 
@@ -1466,6 +1454,8 @@ Admission
 d'études de la voie prégymnasiale ou d'un certificat de fin d'études de la voie générale s'il a obtenu les
 totaux suivants dans un groupe constitué du français, des mathématiques, de l'allemand et des
 sciences de la nature :
+20
+
 -
 
 au moins 18 points s'il a suivi, en niveau 2, les trois disciplines à niveaux ;
@@ -1495,9 +1485,9 @@ pendant les deux premières semaines de la 1re année, sans condition ;
 
 -
 
-à la fin du premier semestre de la 1re année, si l'élève obtient au moins 10,5 points dans un
-groupe constitué du français, des mathématiques et de la moyenne des moyennes des notes de
-la deuxième langue nationale et de la troisième langue, arrondie au demi-point ;
+à la fin du premier semestre de la 1re année, si l'élève obtient au moins 10,5 points dans un groupe
+constitué du français, des mathématiques et de la moyenne des moyennes des notes de la
+deuxième langue nationale et de la troisième langue, arrondie au demi-point ;
 
 -
 
@@ -1508,9 +1498,9 @@ redoublé cette année.
 
 -
 
-à la fin de la 1re année si l'élève obtient au moins 10,5 points dans un groupe constitué du
-français, des mathématiques et de la moyenne des moyennes des notes de la deuxième langue
-nationale et de la troisième langue, arrondie au demi-point ;
+à la fin de la 1re année si l'élève obtient au moins 10,5 points dans un groupe constitué du français,
+des mathématiques et de la moyenne des moyennes des notes de la deuxième langue nationale et
+de la troisième langue, arrondie au demi-point ;
 
 -
 
@@ -1521,15 +1511,13 @@ arrondie au demi-point ;
 
 -
 
-à la fin de la 2e année, si l'élève ne remplit pas les conditions de l'article 81 et s'il peut redoubler
-son année conformément à l'article 54.
+à la fin de la 2e année, si l'élève ne remplit pas les conditions de l'article 81 et s'il peut redoubler son
+année conformément à l'article 54.
 
 3 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
 4 En cas de passage à la fin du premier semestre, les notes annuelles sont établies sur la base des
 
 notes du deuxième semestre uniquement.
-
-21
 
 5 En règle générale, l'élève qui a changé d'école est responsable du rattrapage des disciplines
 
@@ -1548,8 +1536,8 @@ pendant les deux premières semaines de la 1re année, sans condition ;
 
 -
 
-à la fin de la 1re année si l'élève ne remplit pas les conditions de promotion des 1er et 2e
-semestres.
+à la fin de la 1re année si l'élève ne remplit pas les conditions de promotion des 1er et 2e semestres.
+21
 
 Art. 89
 
@@ -1595,8 +1583,6 @@ personnel.
 
 personnel en 3e année.
 
-22
-
 3 Le travail personnel permet à l'élève de démontrer ses capacités à résoudre et à présenter de façon
 
 autonome des tâches complexes dans les domaines d'études de l'option choisie.
@@ -1617,6 +1603,8 @@ information, le travail personnel donne lieu à une note annuelle.
 
 ci compte également dans le calcul de la note annuelle des branches concernées.
 
+22
+
 3 L'évaluation du travail personnel tient compte de la mise en forme du document.
 
 Art. 93
@@ -1632,8 +1620,7 @@ obtenir un total des notes égal à au moins autant de fois 4 points qu'il y a d
 
 -
 
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant
-pas 2 points ;
+avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas 2 points ;
 
 -
 
@@ -1667,9 +1654,6 @@ conditions définies par le département.
 l'article 93 doit avoir fait valider les stages prévus à la répartition horaire des disciplines de l'option. La
 non-validation des stages entraîne le doublement de l'année et un changement d'option, selon les
 modalités fixées par le département.
-
-23
-
 3 Les cours de connaissances professionnelles spécifiques à l'option donnent lieu à un bulletin
 
 professionnel annuel.
@@ -1693,6 +1677,8 @@ obtenir un total des notes définitives au moins égal à autant de fois 4 point
 
 ne pas avoir une somme des écarts à 4 des notes définitives insuffisantes (points négatifs)
 excédant 2 points ;
+
+23
 
 -
 
@@ -1741,8 +1727,6 @@ Domaines
 
 1 L'Ecole de culture générale prépare au certificat de maturité spécialisée dans les domaines :
 
-24
-
 -
 
 des arts visuels ;
@@ -1769,6 +1753,8 @@ du travail social.
 
 2 L'article 21, alinéa 1 du présent règlement est réservé.
 
+24
+
 Art. 99
 
 Titres pour l'admission
@@ -1794,8 +1780,8 @@ Contenu et durée de la formation
 
 -
 
-des prestations complémentaires, sous forme de cours ou stages, dans le domaine
-professionnel choisi ;
+des prestations complémentaires, sous forme de cours ou stages, dans le domaine professionnel
+choisi ;
 
 -
 
@@ -1804,8 +1790,8 @@ personnelle ;
 
 -
 
-le cas échéant, les compléments de formation exigés des porteurs d'un certificat de culture
-générale d'une option qui ne correspond pas au domaine visé.
+le cas échéant, les compléments de formation exigés des porteurs d'un certificat de culture générale
+d'une option qui ne correspond pas au domaine visé.
 
 2 Le département en fixe les modalités, conformément aux règlements et directives de la Conférence
 
@@ -1823,8 +1809,6 @@ des prestations complémentaires.
 3 Les objectifs de la formation sont fixés par la convention et sont contrôlés notamment sur la base
 
 des rapports fournis par l'institution et l'élève.
-
-25
 
 Art. 102
 
@@ -1848,6 +1832,8 @@ porteurs d'un certificat de culture générale d'une option qui ne correspond pa
 fixées par le département.
 
 2 La conférence des maîtres apprécie les cas limites et les circonstances particulières.
+
+25
 
 Section IV
 Art. 103
@@ -1901,10 +1887,8 @@ département ;
 
 -
 
-les objectifs et les modalités du stage sont fixés par convention et sont contrôlés notamment
-sur la base des rapports fournis par l'institution et l'élève.
-
-26
+les objectifs et les modalités du stage sont fixés par convention et sont contrôlés notamment sur la
+base des rapports fournis par l'institution et l'élève.
 
 Art. 106
 
@@ -1929,6 +1913,8 @@ Promotion semestrielle dès la 2e année
 1 Pour être promu dans la maturité professionnelle, l'élève doit obtenir un bulletin semestriel suffisant.
 2 Pour qu'un bulletin semestriel soit suffisant, l'élève doit remplir les conditions suivantes :
 
+26
+
 -
 
 obtenir une note globale au sens de l'Ordonnance du 24 juin 2009 sur la maturité professionnelle
@@ -1936,8 +1922,7 @@ fédérale au moins égale à 4 ;
 
 -
 
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant
-pas 2 points ;
+avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas 2 points ;
 
 -
 
@@ -1977,10 +1962,7 @@ formation professionnelle[E] .
 2 L'élève qui n'obtient pas la maturité professionnelle orientation santé et social mais satisfait aux
 
 exigences du CFC d'assistant socio-éducatif reçoit le certificat fédéral de capacité.
-
-[E] Actuellement ordonnance du 19.11.2003 sur la formation professionnelle (RS 412.101)
-
-27
+[E] Ordonnance du 19.11.2003 sur la formation professionnelle (RS 412.101)
 
 Art. 111
 
@@ -1995,8 +1977,7 @@ fédérale[F] au moins égale à 4 ;
 
 -
 
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant
-pas 2 points ;
+avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas 2 points ;
 
 -
 
@@ -2011,6 +1992,8 @@ validation des compétences acquises lors de la 1re année de formation.
 
 éducatif qui remplit de plus les conditions de l'alinéa 1 du présent article, reçoit le certificat de maturité
 professionnelle orientation santé et social.
+27
+
 5 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
 6 Le département fixe les modalités en cas d'échec.
 
@@ -2053,8 +2036,6 @@ au moins 18 points s'il a suivi, en niveau 2, les trois disciplines à niveaux ;
 
 au moins 19 points s'il a suivi deux disciplines en niveau 2 et une discipline en niveau 1.
 
-28
-
 2 Un élève ayant échoué en voie prégymnasiale mais au bénéfice d'un certificat de la voie générale est
 
 admissible en Ecole de culture générale à condition d'avoir obtenu une moyenne annuelle finale
@@ -2078,10 +2059,12 @@ pendant les deux premières semaines de la 1re année, sans condition ;
 
 -
 
-à la fin de la 1re année si l'élève ne remplit pas les conditions de l'article 81 ou de l'article 93 et
-s'il n'a pas déjà redoublé cette année.
+à la fin de la 1re année si l'élève ne remplit pas les conditions de l'article 81 ou de l'article 93 et s'il n'a
+pas déjà redoublé cette année.
 
 2 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
+
+28
 
 Art. 116
 
@@ -2126,8 +2109,6 @@ Semestres et bulletins
 
 l'obtention du titre visé.
 
-29
-
 2 Des bulletins intermédiaires sont établis, pour les élèves de 1re et 2e années, au milieu du premier
 
 semestre.
@@ -2152,6 +2133,8 @@ Nombre de notes
 
 être établie sur trois travaux notés au moins.
 
+29
+
 Art. 121
 
 Notes définitives
@@ -2166,9 +2149,8 @@ d'école) est la moyenne des notes semestrielles obtenues durant toute la format
 
 -
 
-pour les branches ou les domaines qui font l'objet d'un examen, la note d'école au sens de la
-lettre a) du présent alinéa et la note d'examen ont le même poids dans le calcul de la note
-définitive.
+pour les branches ou les domaines qui font l'objet d'un examen, la note d'école au sens de la lettre a)
+du présent alinéa et la note d'examen ont le même poids dans le calcul de la note définitive.
 
 2 La note d'école, la note d'examen et la note définitive sont exprimées au demi-point, à l'exception des
 
@@ -2204,8 +2186,6 @@ S'il ne les remplit pas une seconde fois, il redouble les deux derniers semestre
 
 [F] Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
 
-30
-
 Art. 123
 
 Bulletins CFC et MP partiels à l'issue de la 3e année
@@ -2228,6 +2208,8 @@ branches réussies restent acquis.
 
 maturité professionnelle une seule fois.
 3 L'article 95, alinéa 2 est applicable.
+
+30
 
 Art. 125
 
@@ -2275,8 +2257,6 @@ Conditions d'obtention du certificat fédéral de capacité d'employé de commer
 
 commerce[G] .
 
-31
-
 2 Le directeur, après avoir pris l'avis du conseil de direction, apprécie les cas limites ou les
 
 circonstances particulières.
@@ -2304,6 +2284,8 @@ fédérale (OMPr)[F] .
 
 de commerce reçoit le certificat fédéral de capacité.
 
+31
+
 3 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
 
 [F] Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
@@ -2323,8 +2305,7 @@ fédérale[F] au moins égale à 4 ;
 
 -
 
-avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant
-pas 2 points ;
+avoir une somme des écarts à 4 des notes insuffisantes (points négatifs) n'excédant pas 2 points ;
 
 -
 
@@ -2351,8 +2332,6 @@ Admission et titres
 
 complémentaire pour l'admission aux Hautes écoles universitaires, les porteurs d'un certificat de
 maturité professionnelle.
-
-32
 
 2 Le conseil de direction du gymnase en charge de la formation préparant à l'examen passerelle décide
 
@@ -2386,6 +2365,9 @@ sciences expérimentales ;
 -
 
 sciences humaines.
+
+32
+
 [H] Ordonnance du 19.12.2003 relative à la reconnaissance des certificats de maturité
 
 professionnelle pour l'admission aux hautes écoles universitaires (RS 413.14)
@@ -2428,8 +2410,6 @@ attestation.
 
 en matière de domicile et d'écolage.
 
-33
-
 Chapitre VIII
 Art. 135
 
@@ -2453,6 +2433,8 @@ Maîtres auxiliaires
 1 Le département fixe les conditions d'engagement, en tant que maîtres auxiliaires, de personnes non
 
 pourvues des titres requis.
+
+33
 
 Art. 137
 
@@ -2499,8 +2481,6 @@ règlement) et le délai de postulation.
 
 transmet au directeur.
 
-34
-
 5 Le directeur examine les candidatures et propose ou non au service l'engagement d'un candidat après
 
 consultation des doyens et du chef de file concerné.
@@ -2522,7 +2502,9 @@ du 12 novembre 2001 sur le personnel de l'Etat de Vaud (RLPers-VD)[I] .
 
 pas aux exigences de l'enseignement, l'engagement prend fin et le service ne peut pas reconduire un
 contrat de durée déterminée.
-[I] Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 173.31)
+34
+
+[I] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 141
 
@@ -2570,8 +2552,6 @@ Maître détaché
 1 En cas de détachement partiel, au sens de l'article 35a de la loi[A] , les directeurs concernés se
 
 concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
-35
-
 2 Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des
 
 indemnités prévues par le département pour les maîtres itinérants.
@@ -2591,6 +2571,8 @@ Absences
 l'autorisation du directeur.
 
 2 Le directeur tient un contrôle écrit des absences des maîtres.
+
+35
 
 Art. 147
 
@@ -2640,8 +2622,6 @@ statut est celui d'une assemblée des maîtres qui n'est alors pas présidée pa
 de la direction.
 3 Avec l'autorisation du directeur, elles peuvent avoir lieu dans les locaux scolaires.
 
-36
-
 Art. 151
 
 Dossier personnel
@@ -2666,6 +2646,8 @@ Formation continue personnelle
 
 continue obligatoire, telle que définie par le département. Le maître travaillant à temps partiel bénéficie
 pleinement de cette mesure, quel que soit son taux d'activité.
+36
+
 2 Pour faciliter l'organisation des remplacements, chaque maître est à disposition de l'établissement
 
 pour 5 ou 6 périodes, ou plus avec son accord. Ces périodes de remplacement sont rémunérées selon
@@ -2711,8 +2693,6 @@ Leçons particulières
 
 particulières à leurs propres élèves.
 
-37
-
 Art. 157
 
 Plaintes
@@ -2733,6 +2713,8 @@ Responsabilité des parents ou du représentant légal de l'élève mineur
 1 Les parents ou le représentant légal d'un élève mineur s'engagent à lui faire observer les règlements
 
 scolaires.
+
+37
 
 Art. 159
 
@@ -2784,8 +2766,6 @@ l'admission aux hautes écoles universitaires.
 
 base de ces derniers.
 
-38
-
 5 Le montant de l'écolage est réduit d'un tiers pour les élèves dont les parents ont deux ou trois enfants
 
 à charge. Il est réduit de moitié pour les élèves dont les parents ont plus de trois enfants à charge.
@@ -2805,6 +2785,8 @@ Elle s'élève au maximum à 100 francs.
 2 Cette taxe est utilisée conformément au règlement du 3 mars 2000 des fonds des gymnases[J] .
 
 [J] Règlement du 03.03.2000 des fonds des élèves des gymnases (BLV 412.11.3)
+
+38
 
 Art. 165
 
