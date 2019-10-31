@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/16635/de"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/16639/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3844"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EG StPO)
-Vom 12. März 2009 (Stand 1. März 2018)
+Vom 12. März 2009 (Stand 1. November 2019)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Allgemeine Bestimmungen
@@ -36,7 +36,7 @@ Vorbehalten bleiben besondere Verfahrensvorschriften.
 Unabhängigkeit
 1
 Die Staatsanwaltschaft ist in der Rechtsanwendung unabhängig und allein
-Recht und Gerechtigkeit verpflichtet (Art. 4 Absatz 1 StPO4)).
+Recht und Gerechtigkeit verpflichtet (Art. 4 Abs. 1 StPO4)).
 § 4
 Aufsicht
 1
@@ -120,7 +120,7 @@ Der Regierungsrat berichtet der Fachkommission und der Justiz- und Sicherheitsko
 Gebühren
 1
 Die Staatsanwaltschaft kann für ihre Verrichtungen Gebühren
-CHF 60'000, ausnahmsweise bis CHF 500'000 erheben.
+CHF 60'000.–, ausnahmsweise bis CHF 500'000.– erheben.
 2
 Die Höhe der Gebühren richtet sich nach dem Arbeitsaufwand.
 3
@@ -138,14 +138,13 @@ Die Erste Staatsanwältin oder der Erste Staatsanwalt hat insbesondere die
 folgenden Aufgaben:
 a.
 Sie oder er ist für die personelle, betriebliche und fachliche Führung der
-Staatsanwaltschaft und für eine koordinierte Weiterbildung der Mitarbeitenden verantwortlich;
+Staatsanwaltschaft und für eine koordinierte Weiterbildung der Mitarbeitenden verantwortlich.
 b.
-Sie oder er vertritt die Staatsanwaltschaft nach aussen;
+Sie oder er vertritt die Staatsanwaltschaft nach aussen.
 c.
-Sie oder er ist für die Qualitätssicherung verantwortlich;
+Sie oder er ist für die Qualitätssicherung verantwortlich.
 d.
-Sie oder er führt in ausgewählten Fällen die Strafuntersuchung und erhebt
-Anklage beim Gericht.
+Sie oder er führt in ausgewählten Fällen die Strafuntersuchung und erhebt Anklage beim Gericht.
 § 8
 Grundzüge der Organisation
 1
@@ -186,7 +185,7 @@ Leitenden Staatsanwältinnen und Staatsanwälte und der weiteren ordentlichen
 Staatsanwältinnen und Staatsanwälte.
 3
 Der Regierungsrat stellt die weiteren Staatsanwältinnen und Staatsanwälte
-an. Er kann für die Dauer der Behandlung einzelner Fälle eine ausserordentliche Staatsanwältin oder einen ausserordentlichen Staatsanwalt anstellen.
+an. Er kann für die Dauer der Behandlung einzelner Fälle eine ausserordentli che Staatsanwältin oder einen ausserordentlichen Staatsanwalt anstellen.
 4
 Die Staatsanwaltschaft stellt die weiteren Mitarbeitenden der Staatsanwaltschaft an.
 § 11
@@ -200,12 +199,11 @@ bei langjähriger Tätigkeit in der Strafverfolgung vom Erfordernis der abgeschl
 § 12
 Untersuchungsbeauftragte
 1
-Die Untersuchungsbeauftragten sind befugt, unter der Leitung oder im Auftrag
-der Staatsanwältinnen und Staatsanwälte Untersuchungshandlungen vorzunehmen.
+Die Untersuchungsbeauftragten sind befugt, unter der Leitung oder im Auftrag der Staatsanwältinnen und Staatsanwälte Untersuchungshandlungen vorzunehmen.
 2
 Untersuchungsbeauftragte haben im Pikettdienst ausserhalb der Bürozeiten
-(Arbeitstage 8-12 Uhr und 13.30-18 Uhr) die Kompetenz, Zwangsmassnahmen
-anzuordnen beziehungsweise dem Zwangsmassnahmengericht Haft zu beantragen und die Pikettfälle vor diesem zu vertreten. *
+(Arbeitstage 8–12 Uhr und 13.30–18 Uhr) die Kompetenz, Zwangsmassnahmen anzuordnen beziehungsweise dem Zwangsmassnahmengericht Haft zu
+beantragen und die Pikettfälle vor diesem zu vertreten. *
 § 12a * Strafbefehle durch Untersuchungsbeauftragte
 1
 Die Erste Staatsanwältin oder der Erste Staatsanwalt kann Untersuchungsbeauftragte, welche die Voraussetzungen von § 11 erfüllen, ermächtigen, Strafbefehle in Übertretungsstrafsachen zu erlassen.
@@ -229,43 +227,42 @@ Erstinstanzliches Gericht und Zwangsmassnahmengericht
 Als erstinstanzliches Gericht beurteilt:
 a.
 das Präsidium des Strafgerichts Straftaten, für welche die Staatsanwaltschaft:
-1.
-eine Geldstrafe bis höchstens 360 Tagessätze oder
-2.
-gemeinnützige Arbeit oder
+1. * eine Geldstrafe oder
+2. * …
 3.
 eine Freiheitsstrafe bis zu 1 Jahr oder
 4.
-eine Busse bis zu CHF 1'000'000 oder
-5.
-eine Massnahme, ausgenommen solche nach den Art. 64 und
-59 Absatz 3 des Schweizerischen Strafgesetzbuchs 1) (Art. 19
-StPO2)), oder
+eine Busse bis zu CHF 1'000'000.– oder
+5. * eine Massnahme, ausgenommen solche nach den Art. 59 und 64
+des Schweizerischen Strafgesetzbuchs1) (Art. 19 StPO2)), oder
 6.
 den Widerruf einer früheren bedingten Strafe oder die Rückversetzung in den Strafvollzug beantragt und die gesamte Strafdauer zusammen mit der neuen Strafe insgesamt höchstens 18 Monate Freiheitsstrafe oder 540 Tagessätze Geldstrafe beträgt oder
 7.
-die Rückversetzung in den Vollzug einer Massnahme gemäss Ziffer
-5 hiervor beantragt.
+die Rückversetzung in den Vollzug einer Massnahme gemäss Ziff. 5
+hiervor beantragt.
 b.
 die Dreierkammer des Strafgerichts Straftaten, für welche die Staatsanwaltschaft:
 1. * eine Freiheitsstrafe von mehr als 1 Jahr und bis zu 5 Jahren oder
 2.
-eine Busse von CHF 1'000'001 bis 2'500'000 oder
+eine Busse von CHF 1'000'001.– bis 2'500'000.– oder
 3.
 eine Massnahme, ausgenommen eine Verwahrung nach Art. 64 des
 Schweizerischen Strafgesetzbuchs3), oder
-4. * den Widerruf einer früheren bedingten Strafe oder die Rückversetzung in den Strafvollzug beantragt und die gesamte Strafdauer zusammen mit der neuen Strafe insgesamt höchstens 7 Jahre und 6
+*
+4.
+den Widerruf einer früheren bedingten Strafe oder die Rückversetzung in den Strafvollzug beantragt und die gesamte Strafdauer zusammen mit der neuen Strafe insgesamt höchstens 7 Jahre und 6
 Monate Freiheitsstrafe beträgt oder
 5.
-die Rückversetzung in den Vollzug einer Massnahme gemäss Ziffer 3 hiervor beantragt.
+die Rückversetzung in den Vollzug einer Massnahme gemäss Ziff. 3
+hiervor beantragt.
 c.
 die Fünferkammer des Strafgerichts alle übrigen Straftaten.
 2
 Geht das Strafgerichtspräsidium oder die Dreierkammer des Strafgerichts in
 einem ihm überwiesenen Fall davon aus, dass eine Strafe oder Massnahme
-ausgesprochen werden sollte, die über dem Antrag der Staatsanwaltschaft liegt
-und seine Zuständigkeit überschreitet, weist es den Fall an die Dreier- respektive an die Fünferkammer. Unterschreitet die Dreier- oder Fünferkammer seine
-Zuständigkeitslimiten, findet keine Überweisung an die Dreierkammer respektive das Präsidium statt.
+ausgesprochen werden sollte, die über dem Antrag der Staatsanwaltschaft
+liegt und seine Zuständigkeit überschreitet, weist es den Fall an die Dreier- respektive an die Fünferkammer. Unterschreitet die Dreier- oder Fünferkammer
+seine Zuständigkeitslimiten, findet keine Überweisung an die Dreierkammer respektive das Präsidium statt.
 1) SR 311.0
 2) SR 312.0
 3) SR 311.0
@@ -277,6 +274,7 @@ GS 37.0085
 250
 
 6
+3
 
 Verbindungsstrafen und zusätzliche Übertretungsstrafen verändern die Zuständigkeiten nicht.
 4
@@ -285,15 +283,13 @@ a.
 Aufgaben gemäss Art. 18 StPO1);
 b.
 weitere durch Gesetz übertragene Aufgaben.
-3
-
 § 15
 Berufungsgericht, Beschwerdeinstanz
 1
 Als Berufungsgericht beurteilt:
 a.
 die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, Übertretungen sowie Verbrechen und Vergehen, für welche eine Massnahme nach
-den Art. 59 bis 63 des Schweizerischen Strafgesetzbuchs (StGB) 2), eine
+den Art. 59–63 des Schweizerischen Strafgesetzbuchs (StGB) 2), eine
 Freiheitsstrafe von bis zu 3 Jahren, eine Geldstrafe, gemeinnützige
 Arbeit, eine Busse oder, bei gleichzeitig zu widerrufenden bedingten
 Sanktionen, ein Freiheitsentzug bis zu 3 Jahren, eine Geldstrafe, gemeinnützige Arbeit oder eine Busse beantragt wird;
@@ -329,9 +325,9 @@ GS 37.0085
 
 250
 
-Betrifft der ausländische Strafentscheid ein Kind oder eine jugendliche Person, richtet sich die Zuständigkeit für die Vollstreckbarerklärung nach den Bestimmungen der Jugendstrafrechtspflege.
 2
 
+Betrifft der ausländische Strafentscheid ein Kind oder eine jugendliche Person, richtet sich die Zuständigkeit für die Vollstreckbarerklärung nach den Bestimmungen der Jugendstrafrechtspflege.
 § 18
 Verfahren
 1
@@ -339,7 +335,7 @@ Das Verfahren auf Vollstreckbarerklärung wird in der Regel schriftlich durchgef
 § 19
 Rechtsmittel
 1
-Gegen den Entscheid über die Vollstreckbarerklärung ist die Berufung zuläs sig.
+Gegen den Entscheid über die Vollstreckbarerklärung ist die Berufung zulässig.
 2
 Für die sachliche Zuständigkeit gilt § 15.
 § 20
@@ -350,14 +346,15 @@ Zuständige Behörde für die Bewilligung der Benutzung einer vom Kanton Basel-L
 5 Besondere Bestimmungen
 § 20a *
 
-Rechtsbeistand im Übertretungsstrafverfahren (Art. 127 Absatz 5 StPO)
+Rechtsbeistand im Übertretungsstrafverfahren (Art. 127 Abs. 5
+StPO)
 1
 Die beschuldigte Person kann im Übertretungsstrafverfahren jede handlungsfähige, gut beleumundete und vertrauenswürdige Person als Rechtsbeistand
 bestellen.
 § 20b *
 
 Zeugeneinvernahmen durch die Polizei Basel-Landschaft
-(Art. 142 Absatz 2 StPO)
+(Art. 142 Abs. 2 StPO)
 1
 Die Staatsanwaltschaft beauftragt im Einzelfall namentlich bezeichnete Angehörige der Polizei Basel-Landschaft mit der Durchführung von Zeugeneinvernahmen.
 § 21
@@ -378,18 +375,17 @@ GS 37.0085
 250
 
 8
-
-Die zu schützenden Personen können insbesondere mit einer Legende im
-Sinne von Art. 288 Absatz 1 StPO3) und den dafür notwendigen Urkunden ausgestattet werden.
 2
 
+Die zu schützenden Personen können insbesondere mit einer Legende im
+Sinne von Art. 288 Abs. 1 StPO3) und den dafür notwendigen Urkunden ausgestattet werden.
 § 22
 Belohnungen für die Mithilfe der Öffentlichkeit (Art. 211 StPO4))
 1
 Die Verfahrensleitung oder die Polizei können Belohnungen für die Mithilfe
 der Öffentlichkeit bei der Fahndung aussetzen.
 2
-Belohnungen von mehr als CHF 10'000 müssen genehmigt werden:
+Belohnungen von mehr als CHF 10'000.– müssen genehmigt werden:
 a.
 bei Aussetzung durch die Polizei von der Sicherheitsdirektion;
 b.
@@ -398,20 +394,20 @@ c.
 bei Aussetzung durch ein Gericht vom Präsidium des Kantonsgerichts.
 § 22a *
 
-Vorgehen der Polizei Basel-Landschaft bei vorläufiger Festnahme (Art. 219 Absatz 5 StPO5))
+Vorgehen der Polizei Basel-Landschaft bei vorläufiger Festnahme (Art. 219 Abs. 5 StPO5))
 1
 Für die Anordnung einer länger als 3-stündigen Festhaltung aufgrund einer
 Übertretung ist jedes Kadermitglied der Polizei Basel-Landschaft zuständig.
 
 6 Vollzug von Untersuchungs- und Sicherheitshaft
 § 23
-Vollzug der Haft (Art. 235 Absatz 5 StPO6))
+Vollzug der Haft (Art. 235 Abs. 5 StPO6))
 1
 Untersuchungshaft wird in den kantonalen Gefängnissen vollzogen. Ausnahmsweise und für längstens 7 Tage können verhaftete Personen auf einem
 Polizeiposten untergebracht werden.
 2
 Wenn Gründe aus dem Strafverfahren (namentlich Kollusionsgefahr) oder
-dem Vollzug und der Betreuung (namentlich besondere Gefährlichkeit oder besondere Anforderungen an die Betreuung) dies erfordern, können sie in geeigneten Institutionen ausserhalb des Kantons platziert werden.
+dem Vollzug und der Betreuung (namentlich besondere Gefährlichkeit oder besondere Anforderungen an die Betreuung) dies erfordern, können sie in geeig neten Institutionen ausserhalb des Kantons platziert werden.
 3
 Auf Antrag der verhafteten Person und wenn nicht wichtige Gründe des Verfahrens entgegenstehen, kann die Verfahrensleitung verfügen, dass die Untersuchungs- und Sicherheitshaft in einer geeigneten Straf- oder Massnahmeanstalt vollzogen wird. Bei Verlegungen in Massnahmeanstalten holt die Staatsanwaltschaft vor ihrem Entscheid das Einverständnis des Präsidiums des in
 der Hauptsache zuständigen Gerichts ein.
@@ -436,10 +432,9 @@ GS 37.0085
 250
 
 9
-
-Der Regierungsrat erlässt Vorschriften über den Vollzug der Untersuchungsund Sicherheitshaft.
 5
 
+Der Regierungsrat erlässt Vorschriften über den Vollzug der Untersuchungsund Sicherheitshaft.
 § 24
 Gefangenenbetreuung
 1
@@ -449,25 +444,26 @@ durch geeignete Personen oder Behörden. Diese können im Rahmen ihrer Tätigkei
 Die Verfahrensleitung kann Einschränkungen in der Betreuung anordnen,
 wenn durch den Verkehr verhafteter Personen mit betreuenden Personen Kollusions-, Fluchthilfe- oder Fortsetzungsgefahr droht.
 § 25
-Medizinische Versorgung (Art. 234 Absatz 2 StPO1))
+Medizinische Versorgung (Art. 234 Abs. 2 StPO1))
 1
 Die Sicherheitsdirektion sorgt für die medizinische Versorgung der verhafteten Personen.
 2
 Reicht die im Bezirksgefängnis oder auf dem Polizeiposten mögliche Versorgung nicht aus, verlegt die Verfahrensleitung die verhaftete Person in Absprache mit der Sicherheitsdirektion in eine geeignete Einrichtung.
 3
-Kann die Hafterstehungsfähigkeit auch mit Massnahmen nach Absatz 1 und 2
+Kann die Hafterstehungsfähigkeit auch mit Massnahmen nach Abs. 1 und 2
 nicht gewährleistet werden, ordnet die Verfahrensleitung die Haftentlassung
 an.
 § 26
-Vorzeitiger Massnahmenvollzug (Art. 236 Absatz 3 StPO2))
+Vorzeitiger Massnahmenvollzug (Art. 236 Abs. 3 StPO2))
 1
-Der vorzeitige Massnahmenvollzug nach den Bestimmungen des Schweizerischen Strafgesetzbuchs3) sowie der Schweizerischen Strafprozessordnung 4) erfolgt in Absprache mit der Vollzugsbehörde. Die Verfahrensleitung übermittelt
+Der vorzeitige Massnahmenvollzug nach den Bestimmungen des Schweizerischen Strafgesetzbuchs3) sowie der Schweizerischen Strafprozessordnung 4)
+erfolgt in Absprache mit der Vollzugsbehörde. Die Verfahrensleitung übermittelt
 ihr bei Bedarf die erforderlichen Akten.
 
 7 Strafanzeige, Meldung von Strafurteilen, Schutz von
 Berufsgeheimnissen
 § 27
-Pflicht zur Anzeige (Art. 302 Absatz 2 StPO5))
+Pflicht zur Anzeige (Art. 302 Abs. 2 StPO5))
 1
 Die Mitglieder, Mitarbeiterinnen und Mitarbeiter der kantonalen und kommunalen Behörden sind in ihrem Zuständigkeitsbereich verpflichtet, konkrete Anzeichen, die auf eine strafbare Handlung oder deren Täterschaft hindeuten, der
 Staatsanwaltschaft mitzuteilen. Erfolgt die Mitteilung an ein Polizeiorgan, leitet
@@ -492,6 +488,8 @@ GS 37.0085
 
 250
 
+2
+
 Von der Anzeigepflicht sind ausgenommen:
 a.
 Personen,
@@ -511,13 +509,12 @@ im Rahmen von Mandaten gemäss Buchstabe c beigezogene Hilfspersonen.
 Bei Übertretungen können die Mitglieder, Mitarbeiterinnen und Mitarbeiter von
 Behörden von einer Anzeige absehen, wenn das Verschulden der Täterschaft
 besonders gering ist und die Folgen der Tat unbedeutend sind.
-2
-
 § 28
 Mitwirkung von Verwaltungsbehörden
 1
 Erstattet eine Verwaltungsbehörde Anzeige, so hat sie, soweit möglich zuvor,
-in ihrem Zuständigkeitsbereich alle Beweise zu erheben und zu sichern, bei denen Gefahr im Verzug ist.
+in ihrem Zuständigkeitsbereich alle Beweise zu erheben und zu sichern, bei
+denen Gefahr im Verzug ist.
 2
 Die Staatsanwaltschaft klärt den Sachverhalt in Zusammenarbeit mit der zuständigen Verwaltungsbehörde ab.
 3
@@ -542,41 +539,44 @@ GS 37.0085
 
 250
 
-Die verfahrenserledigende Strafbehörde stellt das Dispositiv des rechtskräftigen Urteils oder Entscheids der allfälligen Anstellungs-, Aufsichts- oder Bewilli gungsbehörde zu, wenn:
+2
+
+Die verfahrenserledigende Strafbehörde stellt das Dispositiv des rechtskräftigen Urteils oder Entscheids der allfälligen Anstellungs-, Aufsichts- oder Bewilligungsbehörde zu, wenn:
 a.
 es zum Schutz von Personen, die in einem Erziehungs-, Betreuungsoder Arbeitsverhältnis zu der verurteilten Person stehen oder auf andere
 Weise von dieser abhängig sind, erforderlich ist und eine strafbare Handlung gegen die körperliche oder sexuelle Integrität vorliegt;
 b.
-die verurteilte Person eine Unterrichts-, Erziehungs- oder Betreuungstätigkeit gegenüber Minderjährigen ausübt und eine strafbare Handlung gemäss Art. 197 Ziffer 1 StGB1) oder im Bereich Kinderpornografie gemäss
-Art. 197 Ziffer 3 und 3bis StGB verübt wurde, sofern ein schwerwiegender
+die verurteilte Person eine Unterrichts-, Erziehungs- oder Betreuungstätigkeit gegenüber Minderjährigen ausübt und eine strafbare Handlung gemäss Art. 197 Ziff. 1 StGB1) oder im Bereich Kinderpornografie gemäss
+Art. 197 Ziff. 3 und 3bis StGB verübt wurde, sofern ein schwerwiegender
 Fall vorliegt;
 c.
 bereits eine Meldung gemäss § 30 erfolgt ist.
 3
-Bei rechtskräftiger Verfahrenseinstellung oder einem rechtskräftigen Freispruch erfolgt eine Meldung nur, wenn
+Bei rechtskräftiger Verfahrenseinstellung oder einem rechtskräftigen Freispruch erfolgt eine Meldung nur, wenn:
 a.
-die Voraussetzungen gemäss Absatz 2 Buchstabe a erfüllt sind und das
-Schutzinteresse gemäss dieser Bestimmung die rechtlich geschützten Interessen der entlasteten Person überwiegt, oder
+die Voraussetzungen gemäss Abs. 2 Bst. a erfüllt sind und das Schutzinteresse gemäss dieser Bestimmung die rechtlich geschützten Interessen
+der entlasteten Person überwiegt, oder
 b.
-im Fall von Absatz 2 Buchstabe c.
+im Fall von Abs. 2 Bst. c.
 4
 Jedem Empfänger und jeder Empfängerin der Meldung ist es untersagt, diese
 Informationen an unberechtigte Dritte weiterzugeben.
 5
-Auf Ersuchen übermittelt das Gericht oder die Strafbehörde den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben. Soweit erforderlich kann Akteneinsicht gewährt werden.
+Auf Ersuchen übermittelt das Gericht oder die Strafbehörde den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben. Soweit
+erforderlich, kann Akteneinsicht gewährt werden.
 6
 Auf Ersuchen oder von sich aus informieren das Gericht oder die Strafbehörde die für das Bedrohungsmanagement zuständige Stelle über hängige oder
 abgeschlossene Strafverfahren. Sie übermitteln die notwendigen Angaben und
-gewähren Akteneinsicht, soweit die für das Bedrohungsmanagement zuständige Stelle dies zur Erfüllung ihrer gesetzlichen Aufgabe benötigt. Die Bestimmungen der Absätze 2 bis 5 sowie § 30 sind nicht anwendbar. *
-2
-
+gewähren Akteneinsicht, soweit die für das Bedrohungsmanagement zuständige Stelle dies zur Erfüllung ihrer gesetzlichen Aufgabe benötigt. Die Bestimmungen der Abs. 2–5 sowie § 30 sind nicht anwendbar. *
 § 30
 Meldung während des Strafverfahrens
 1
-Über ein hängiges Strafverfahren erfolgt eine Meldung gemäss § 29 Absätze 2-5, wenn dessen Voraussetzungen sinngemäss erfüllt sind und von einer
-unmittelbaren Gefährdung auszugehen ist.
+Über ein hängiges Strafverfahren erfolgt eine Meldung gemäss § 29 Abs. 2–
+5, wenn dessen Voraussetzungen sinngemäss erfüllt sind und von einer unmittelbaren Gefährdung auszugehen ist.
 2
-Über ein hängiges Strafverfahren kann eine Meldung gemäss § 29 Absatz 2 Buchstabe b erfolgen, wenn dessen Voraussetzungen sinngemäss erfüllt sind und das Strafverfahren Delikte nach Art. 197 Ziffer 1 StGB2) oder Kinderpornografie gemäss Art. 197 Ziffer 3 und 3bis StGB3) zum Gegenstand hat.
+Über ein hängiges Strafverfahren kann eine Meldung gemäss
+§ 29 Abs. 2 Bst. b erfolgen, wenn dessen Voraussetzungen sinngemäss erfüllt
+sind und das Strafverfahren Delikte nach Art. 197 Ziff. 1 StGB2) oder Kinderpornografie gemäss Art. 197 Ziff. 3 und 3bis StGB3) zum Gegenstand hat.
 1) SR 311.0
 2) SR 311.0
 3) SR 311.0
@@ -588,6 +588,7 @@ GS 37.0085
 250
 
 12
+3
 
 Die Staatsanwaltschaft reicht dem Präsidium des Strafgerichts einen Antrag
 samt den Akten und einer kurzen Begründung zur Genehmigung ein. Das Präsidium leitet der betroffenen Person den Antrag mit einer kurzen, nicht erstreckbaren Frist zur Stellungnahme weiter.
@@ -602,12 +603,10 @@ Jedem Empfänger und jeder Empfängerin der Meldung ist es untersagt, diese
 Informationen an unberechtigte Dritte weiterzugeben.
 8
 Auf Ersuchen übermittelt das Gericht oder die Staatsanwaltschaft den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben.
-3
-
 § 31
 Aufführen der Meldungen
 1
-Meldungen nach § 29 Absätze 2-5 und § 30 sind aufgeführt:
+Meldungen nach § 29 Abs. 2-5 und § 30 sind aufgeführt:
 a.
 in der Nichtanhandnahmeverfügung;
 b.
@@ -621,7 +620,7 @@ im Urteilsdispositiv.
 § 32
 Schutz von Berufsgeheimnissen (Art. 271 StPO1)) *
 1
-Bei einer Überwachung von Berufsgeheimnisträgerinnen oder Berufsgeheimnisträgern nach Art. 170 bis 173 StPO2) leitet das Präsidium des Zwangsmassnahmengerichts die Triage. *
+Bei einer Überwachung von Berufsgeheimnisträgerinnen oder Berufsgeheimnisträgern nach Art. 170–173 StPO2) leitet das Präsidium des Zwangsmassnahmengerichts die Triage. *
 
 8 Änderung und Aufhebung bisherigen Rechts
 § 33
@@ -654,10 +653,10 @@ GS 37.0085
 2.
 
 Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht:
-Das Kantonale Gesetz vom 20. Mai 1996 1) über die Zwangsmassnahmen
+Das Kantonale Gesetz vom 20. Mai 19961) über die Zwangsmassnahmen
 im Ausländerrecht wird wie folgt geändert: ... 2)
-Gesetz über die politischen Rechte: Das Gesetz vom 7. September 1981 3)
-über die politischen Rechte wird wie folgt geändert: ... 4)
+Gesetz über die politischen Rechte: Das Gesetz vom 7. September
+19813) über die politischen Rechte wird wie folgt geändert: ... 4)
 Landratsgesetz: Das Gesetz vom 21. November 1994 5) über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie
 folgt geändert: ...6)
 Geschäftsordnung des Landrats: Das Dekret vom 21. November 1994 7)
@@ -666,20 +665,24 @@ Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 9) über die
 Organisation des Regierungsrats und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 10)
 Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
 198311) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ... 12)
-Personalgesetz: Das Gesetz vom 25. September 1997 13) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ... 14)
+Personalgesetz: Das Gesetz vom 25. September 1997 13) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...14)
 Dekret zum Personalgesetz (Personaldekret): Das Dekret vom 8. Juni
 200015) zum Personalgesetz (Personaldekret) wird wie folgt geändert: ... 16)
 Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 17) über den
-Ombudsman wird wie folgt geändert: ... 18)
+Ombudsman wird wie folgt geändert: ...18)
 Gerichtsorganisationsgesetz: Das Gesetz vom 22. Februar 2001 19) über
 die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsgesetz, GOG) wird wie folgt geändert: ... 20)
 
 3.
 4.
+
 5.
+
 6.
+
 7.
 8.
+
 9.
 10.
 11.
@@ -715,10 +718,11 @@ GS 37.0085
 
 12.
 
-Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 1) zum Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsdekret, GOD) wird wie folgt geändert: ... 2)
-Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz BaselLandschaft (VwVG BL) vom 13. Juni 19883) wird wie folgt geändert: ... 4)
+Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 1) zum
+Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsdekret, GOD) wird wie folgt geändert: ... 2)
+Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz BaselLandschaft (VwVG BL) vom 13. Juni 19883) wird wie folgt geändert: ...4)
 Anwaltsgesetz: Das Anwaltsgesetz Basel-Landschaft vom 25. Oktober
-20015) wird wie folgt geändert: ... 6)
+20015) wird wie folgt geändert: ...6)
 Gemeindegesetz: Das Gesetz vom 28. Mai 1970 7) über die Organisation
 und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...8)
 Gesetz über die Einführung des Obligationenrechts: Das Gesetz vom 17.
@@ -742,13 +746,17 @@ Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ... 20)
 13.
 14.
 15.
+
 16.
+
 17.
 
 18.
 
 19.
+
 20.
+
 21.
 
 1) GS 34.216, SGS 170.1
@@ -783,18 +791,18 @@ GS 37.0085
 22.
 
 Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 1) über die
-Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz) wird wie folgt geändert: ... 2)
+Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz) wird wie folgt geändert: ...2)
 Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 3) über die
 Enteignung wird wie folgt geändert: ... 4)
 Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg.
 Luftfahrtsgesetz: Die Verordnung (des Landrates) vom 17. November
-19525) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ... 6)
-Gesetz über den Anbau und die Weitergabe von Hanf und Hanfprodukten: Das Gesetz vom 12. Mai 2005 7) über den Anbau und die Abgabe von
+19525) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ...6)
+Gesetz über den Anbau und die Weitergabe von Hanf und Hanfprodukten: Das Gesetz vom 12. Mai 20057) über den Anbau und die Abgabe von
 Hanf und Hanfprodukten wird wie folgt geändert: ... 8)
 Gastgewerbegesetz: Das Gastgewerbegesetz vom 5. Juni 2003 9) wird wie
 folgt geändert: ...10)
 Verordnung zum Bundesgesetz über das Messwesen: Die Verordnung
-(des Landrates) vom 21. März 1985 11) zum Bundesgesetz über das Messwesen wird wie folgt geändert: ... 12)
+(des Landrates) vom 21. März 1985 11) zum Bundesgesetz über das Messwesen wird wie folgt geändert: ...12)
 Polizeigesetz: Das Polizeigesetz vom 28. November 1996 (PolG) 13) wird
 wie folgt geändert: ...14)
 Gesetz über die Bekämpfung der Schwarzarbeit (GSA): Das Gesetz vom
@@ -802,18 +810,22 @@ Gesetz über die Bekämpfung der Schwarzarbeit (GSA): Das Gesetz vom
 wie folgt geändert: ...16)
 Verordnung zum Bundesgesetz über die Heimarbeit: Die Verordnung
 (des Landrates) vom 27. Oktober 1983 17) zum Bundesgesetz über die
-Heimarbeit wird wie folgt geändert: ... 18)
+Heimarbeit wird wie folgt geändert: ...18)
 Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 19) wird wie folgt geändert: ...20)
 
 23.
 24.
 
 25.
+
 26.
 27.
+
 28.
 29.
+
 30.
+
 31.
 
 1) GS 27.690, SGS 350
@@ -854,10 +866,10 @@ Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-Das Gesetz vom 3. Juni 1999 3) betreffend die Strafprozessordnung
+Das Gesetz vom 3. Juni 19993) betreffend die Strafprozessordnung
 (StPO).
 b.
-Das Dekret vom 29. März 1982 4) über internationale Rechtshilfe in
+Das Dekret vom 29. März 19824) über internationale Rechtshilfe in
 Strafsachen.
 
 9 Schlussbestimmung
@@ -1127,6 +1139,46 @@ Inhalt geändert
 
 GS 2018.006
 
+06.06.2019
+
+01.11.2019
+
+§ 14 Abs. 1, lit. a., 1.
+
+geändert
+
+GS 2019.055
+
+06.06.2019
+
+01.11.2019
+
+§ 14 Abs. 1, lit. a., 2.
+
+aufgehoben
+
+GS 2019.055
+
+06.06.2019
+
+01.11.2019
+
+§ 14 Abs. 1, lit. a., 5.
+
+geändert
+
+GS 2019.055
+
+06.06.2019
+
+01.11.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.055
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0085
@@ -1245,6 +1297,36 @@ GS 2014.045
 eingefügt
 
 GS 2018.006
+
+§ 14 Abs. 1, lit. a., 1.
+
+06.06.2019
+
+01.11.2019
+
+geändert
+
+GS 2019.055
+
+§ 14 Abs. 1, lit. a., 2.
+
+06.06.2019
+
+01.11.2019
+
+aufgehoben
+
+GS 2019.055
+
+§ 14 Abs. 1, lit. a., 5.
+
+06.06.2019
+
+01.11.2019
+
+geändert
+
+GS 2019.055
 
 § 14 Abs. 1, lit. b., 1.
 
@@ -1376,6 +1458,16 @@ Inhalt geändert
 
 GS 2018.006
 
+Anhang 1
+
+06.06.2019
+
+01.11.2019
+
+Inhalt geändert
+
+GS 2019.055
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0085
@@ -1401,8 +1493,9 @@ In Kraft seit
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 www.bl.ch
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
+Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung
+zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -1411,6 +1504,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+06.06.2019
+
+2019.055
+
+01.11.2019
+
+LRV 2019/89, Motion 2017-059
 
 02.11.2017
 
@@ -1478,7 +1579,7 @@ Erlassdatum 3. Juni 1999 (LRV 1998-143)
 Dauer
 
 In Kraft ab 1. Januar 2000
-aufgehoben mit W irkung ab 1. Januar 2011
+aufgehoben mit Wirkung ab 1. Januar 2011
 
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
