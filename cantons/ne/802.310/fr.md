@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.310"
 title: "Loi sur le Centre neuchâtelois de psychiatrie"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/54119/fr"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/54120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10174"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur le Centre neuchâtelois de psychiatrie (LCNP)
 
 Etat au
-er
-1 janvier 2012
+1er novembre 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre e, 13 et 34, alinéa 1, lettre d, de la Constitution
@@ -63,13 +62,9 @@ f) contribuer à la formation postgraduée des psychiatres-psychothérapeutes et
 des psychologues-psychothérapeutes;
 g) contribuer à la prévention des maladies psychiques.
 
-o
-
-FO 2008 N 11
-1)
-RSN 101
-2)
-RSN 800.1
+FO 2008 No 11
+1) RSN 101
+2) RSN 800.1
 
 1
 
@@ -106,11 +101,16 @@ membres du Conseil d’administration, est régie par la loi sur la responsabili
 des collectivités publiques et de leurs agents (loi sur la responsabilité), du 26
 juin 19893).
 
-Rapports de travail Art. 9
+Rapports de travail Art. 94)
 
-Les rapports de travail de tout le personnel du CNP sont régis par une
-convention collective de travail de droit public (CCT Santé 21), sous réserve
-des exceptions prévues par la convention collective de travail elle-même.
+1
+
+La convention collective de travail CCT Santé 21 régit les rapports de
+travail du personnel du CNP, sous réserve des exceptions prévues par la CCT
+Santé 21 elle-même.
+Si les partenaires sociaux ne sont pas parvenus à un accord, le Conseil d’Etat
+fixe les conditions de travail.
+2
 
 Formation du
 personnel
@@ -141,16 +141,18 @@ Le Grand Conseil:
 
 a) adopte le budget et les comptes du CNP par le budget et les comptes de
 l'Etat;
-b) approuve les options stratégiques s'inscrivant dans le cadre de la
-planification sanitaire prises par le CNP, notamment l'ouverture ou la
-fermeture d'un site;
 3)
+4)
 
 2
 
 RSN 150.10
+Teneur selon L du 19 février 2019 (FO 2019 N° 10) avec effet au 1er novembre 2019
 
 802.310
+b) approuve les options stratégiques s'inscrivant dans le cadre de la
+planification sanitaire prises par le CNP, notamment l'ouverture ou la
+fermeture d'un site;
 c) approuve les investissements exceptionnels du CNP, en particulier ceux
 nécessaires à la rénovation complète d'un bâtiment ou à la construction de
 nouveaux bâtiments.
@@ -166,9 +168,9 @@ Conseil d’Etat
 
 Art. 13
 
-1
-
 Le Conseil d’Etat:
+
+1
 
 a) exerce la haute surveillance sur le CNP;
 b) nomme les membres du Conseil d’administration du CNP;
@@ -179,10 +181,10 @@ e) fixe avec le CNP le mode de financement de ses prestations;
 f) fixe avec le CNP son budget annuel global et, dans ce cadre, la
 participation de l’Etat, sous forme d’indemnités;
 g) fixe la rémunération des membres du Conseil d’administration.
-2
-
 Il désigne le département compétent pour l’exécution de ces tâches, lequel
 dispose du service de la santé publique comme organe opérationnel.
+2
+
 3
 
 Il dispose du Conseil de santé, respectivement de la commission de
@@ -210,19 +212,16 @@ vice-président-e du Conseil d'administration.
 
 Le ou la président-e du Conseil d'administration assure le lien avec le Conseil
 d'Etat et le département compétent.
-Récusation
-
-Art. 16 Les membres du Conseil d’administration du CNP doivent se récuser
-d’office lors de discussion ou de vote dans les cas prévus à l’article 11 de la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794).
-
-4)
-
-RSN 152.130
 
 3
 
 802.310
+Récusation
+
+Art. 16 Les membres du Conseil d’administration du CNP doivent se récuser
+d’office lors de discussion ou de vote dans les cas prévus à l’article 11 de la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795).
+
 Durée
 
 Art. 17 1Les membres du Conseil d'administration du CNP sont nommés pour
@@ -291,18 +290,20 @@ b) définit la politique du personnel;
 c) détermine le mode de signature;
 d) établit le rapport de gestion annuel à l'attention du Conseil d'Etat;
 e) fixe les délégations de compétence entre les administrateurs;
-f) arrête la politique de formation du personnel.
+5)
 
+4
+
+RSN 152.130
+
+802.310
+f) arrête la politique de formation du personnel.
 5. Compétences
 Art. 23 Le Conseil d'administration nomme et révoque:
 de nomination
 et de révocation a) les membres de la direction générale;
 
 b) l'organe de révision.
-
-4
-
-802.310
 Séances
 
 Art. 24 Le Conseil d'administration se réunit aussi souvent que les affaires
@@ -367,15 +368,15 @@ Compétences
 Art. 32 La direction générale:
 a) exerce la direction opérationnelle du CNP;
 b) exécute les décisions du Conseil d'administration;
+
+5
+
+802.310
 c) instruit et préavise, à l'intention du Conseil d'administration, les dossiers qui
 sont de la compétence du Conseil d'administration;
 d) nomme et révoque les médecins-cadres, les infirmiers-chefs ou les
 infirmières-cheffes ainsi que les chefs d’unité de gestion;
 e) exerce la surveillance directe sur les activités du CNP;
-
-5
-
-802.310
 f) se charge de toutes les affaires qui lui sont confiées par le Conseil
 d'administration;
 g) intervient dans l'urgence.
@@ -434,15 +435,15 @@ et d'indépendance;
 e) établir à l'intention du Conseil d'administration un rapport dans lequel il
 commente l'exécution et le résultat de sa vérification.
 
+6
+
+802.310
 Missions
 complémentaires
-
-6
 
 Art. 38 Le Conseil d'Etat ou le Conseil d'administration peut charger l'organe
 de révision de vérifications complémentaires.
 
-802.310
 CHAPITRE 6
 Financement du CNP
 Principe
@@ -460,7 +461,7 @@ prestations psychiatriques hospitalières et ambulatoires sont versées au CNP.
 Etendue des
 subventions
 
-Art. 415) Le subventionnement global annuel du CNP comprend notamment:
+Art. 416) Le subventionnement global annuel du CNP comprend notamment:
 a) le coût de la part cantonale au financement des prestations hospitalières
 réalisées par le CNP, conformément à son mandat;
 b) le coût de la part cantonale au financement des prestations hospitalières
@@ -470,7 +471,7 @@ réalisées hors canton dans un hôpital répertorié, en application de l'artic
 c) le coût des prestations d'intérêt général au sens de l'article 49, alinéa 3
 LAMal, fournies par le CNP, conformément à son mandat;
 d) le coût qui résulte de la prise en charge des patient-e-s par ses partenaires.
-Art. 426)
+Art. 427)
 
 Paiement des
 indemnités
@@ -492,35 +493,28 @@ Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
 Cadre des
 négociations
 
-Art. 457) Les principes généraux suivants doivent prévaloir dans le cadre des
+Art. 458) Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par le CNP sur la base de la
 convention collective de travail CCT Santé 21 de droit public, l'article 44 de
-la loi sur le statut de la fonction publique (LSt), du 28 juin 19958), n'étant pas
-applicable à cette reprise;
-
-5)
 
 6)
 
 7)
+
 8)
 
-er
-
-Teneur selon L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
+Teneur selon L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 er janvier
 2012
-er
-Abrogé par L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
+Abrogé par L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 er janvier
 2012
-er
-er
-Teneur selon L du 1 octobre 2008 (FO 2008 N° 48) avec effet au 1 janvier 2009
-RSN 152.510
+Teneur selon L du 1er octobre 2008 (FO 2008 N° 48) avec effet au 1er janvier 2009
 
 7
 
 802.310
+la loi sur le statut de la fonction publique (LSt), du 28 juin 19959), n'étant pas
+applicable à cette reprise;
 b) le personnel des institutions repris doit être affilié à une Caisse de pensions
 publique; celle-ci est déterminée par le Conseil d'Etat qui définit et gère les
 modalités de transfert;
@@ -552,7 +546,8 @@ Les transferts immobiliers résultant de l'intégration des sites au CNP
 sont exonérés des lods et des émoluments du registre foncier.
 
 NonArt. 48 1Si les négociations n'aboutissent pas avec l'une ou l'autre des
-aboutissement des institutions, elles conservent leur statut et leur mode de financement actuels
+aboutissement des
+institutions, elles conservent leur statut et leur mode de financement actuels
 négociations
 
 jusqu'au 31 décembre 2008.
@@ -578,18 +573,18 @@ Section 3: Modification du droit antérieur
 Loi de santé
 
 Art. 50 La loi de santé (LS), du 6 février 1995, est modifiée comme suit:
-Art. 9, al. 2, let. g9)
-Art. 83, al. 4 (nouveau)10)
-Art. 97, al. 1, let. c
+Art. 9, al. 2, let. g10)
+Art. 83, al. 4 (nouveau)11)
 9)
 10)
 
 8
 
-Texte inséré dans ladite L
+RSN 152.510
 Texte inséré dans ladite L
 
 802.310
+Art. 97, al. 1, let. c
 Abrogée
 Art. 98, let. c
 Abrogée
@@ -600,7 +595,7 @@ Perreux sur
 Boudry
 
 Art. 51 La loi sur l’Hôpital psychiatrique cantonal de Perreux sur Boudry, du
-14 mars 197811), est abrogée.
+14 mars 197812), est abrogée.
 
 Référendum
 facultatif
@@ -626,7 +621,9 @@ Loi promulguée par le Conseil d'Etat le 5 mars 2008.
 L'entrée en vigueur est immédiate.
 
 11)
+12)
 
+Texte inséré dans ladite L
 RLN VI 893
 
 9
