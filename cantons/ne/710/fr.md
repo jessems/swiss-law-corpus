@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/54313/fr"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/54315/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10209"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l'expropriation pour cause d'utilité publique (LEXUP)
 
 Etat au
-1er mai 2019
+1er novembre 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 8 de la Constitution cantonale, du 21 novembre 18581);
@@ -231,7 +231,7 @@ un journal local ou régional.
 4)
 
 Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
-Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019
 
 3
 
@@ -303,7 +303,6 @@ l'exploitation de ceux-ci;
 c) l'étendue des droits à exproprier est modifiée par un changement apporté
 aux plans;
 d) des droits de durée limitée doivent être renouvelés.
-Dossier d'enquête
 
 5)
 6)
@@ -318,6 +317,8 @@ RSN 152.130
 Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
 
 710
+Dossier d'enquête
+
 Art. 21 1En plus du but et de l'objet de sa demande, l'expropriant doit indiquer
 son adresse, les immeubles et droits immobiliers de nature réelle ou
 personnelle atteints par l'expropriation, ainsi que les surfaces à exproprier.
@@ -723,7 +724,7 @@ indemnité.
 
 12)
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 
 9
 
@@ -1029,13 +1030,13 @@ Prescription
 Art. 85 L'action de l'exproprié lésé par la renonciation à l'expropriation se
 prescrit par un an dès qu'il en a reçu l'avis.
 
+13
+
+710
 Section 4
 Droit de rétrocession
 Conditions
 
-13
-
-710
 Art. 86 1Quel que soit le mode d'acquisition, l'exproprié ou ses héritiers
 peuvent demander la rétrocession des immeubles ou autres droits cédés
 contre remboursement de leur valeur si l'une des conditions suivantes est
@@ -1103,6 +1104,10 @@ a et b, se prescrit par un an dès l'expiration des délais qui y sont prévus.
 
 Le droit d'exiger la rétrocession aux conditions de l'article 86, lettre c, se
 prescrit par un an à compter du jour où l'ayant droit a été avisé.
+
+14
+
+710
 3
 
 Si ce droit ne peut plus être exercé parce que l'expropriant a omis fautivement
@@ -1110,12 +1115,9 @@ de donner l'avis prévu à l'article 86, alinéa 2, le dommage qui en est résul
 pour l'ayant droit doit être réparé.
 Contestations
 
-14
-
 Art. 93 Les contestations relatives au droit de rétrocession sont soumises à la
 commission d'estimation.
 
-710
 CHAPITRE 7
 Expropriation matérielle
 Disposition
@@ -1132,7 +1134,7 @@ commission.
 
 Prescription
 
-Art. 9615) Le droit de demander une indemnité se prescrit par 2 ans dès le
+Art. 9615) Le droit de demander une indemnité se prescrit par cinq ans dès le
 jour où la restriction est entrée en vigueur.
 
 Demande
@@ -1181,6 +1183,16 @@ conciliation
 
 Art. 100 1A défaut de conciliation ou d'entente directe, le président fixe à la
 collectivité publique un délai raisonnable pour déposer une réponse motivée.
+15)
+
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019 et
+L du 3 septembre 2019 (FO 2019 N° 38) avec effet au 1 er novembre 2019
+16) Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019
+17) Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+
+15
+
+710
 2
 
 En cas de besoin, il peut ordonner un échange ultérieur d'écritures.
@@ -1194,16 +1206,6 @@ faits, telle qu'une expertise ou l'audition de témoins.
 
 Il est suivi à la procédure nonobstant l'absence des parties.
 
-15)
-
-Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
-Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
-17) Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
-16)
-
-15
-
-710
 Contenu de la
 décision
 
@@ -1273,6 +1275,14 @@ restriction légale
 
 Art. 10818) 1Lorsque la restriction légale ayant donné lieu à une indemnité est
 supprimée ou atténuée dans les dix ans à compter de la date du versement de
+
+18)
+
+16
+
+Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013
+
+710
 cette dernière, la collectivité de droit public intéressée peut en demander le
 remboursement total ou partiel au titulaire du droit immobilier.
 2
@@ -1283,14 +1293,6 @@ réalisation des conditions prévues à l'alinéa 1.
 
 L'ayant droit au remboursement peut requérir en tout temps sur l'immeuble
 concerné l'inscription d'une hypothèque légale de rang privilégié au sens des
-
-18)
-
-16
-
-Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013
-
-710
 articles 836 du code civil suisse et 99 de la loi concernant l'introduction du
 code civil suisse (LI-CC), du 22 mars 191019).
 
@@ -1339,22 +1341,25 @@ Exécution
 Art. 117 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 1er avril 1987.
-L'entrée en vigueur est fixée avec effet au 1er avril 1987.
-
 19)
 
 RSN 211.1
-Teneur selon L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 er janvier 2011
 21) RSN 152.130
 22) Teneur selon L du 24 juin 1992 (RLN XVI 496) et L du 2 novembre 2010 (FO 2010 N° 45)
 avec effet au 1er janvier 2011
 23) Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 er janvier 2011
-24) Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 er janvier 2011
+24) Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011
 25) RLN I 307
 20)
 
 17
+
+710
+Loi promulguée par le Conseil d'Etat le 1er avril 1987.
+L'entrée en vigueur est fixée avec effet au 1er avril 1987.
+
+18
 
 710
 TABLE DES MATIERES
@@ -1376,6 +1381,7 @@ Estimation .....................................................................
 Expropriation temporaire ...................................................................
 Actes préparatoires ...........................................................................
 
+Article
 1
 2
 3
@@ -1451,9 +1457,7 @@ Estimation
 Section 1
 Commission cantonale d'estimation
 
-18
-
-Article
+19
 
 710
 Nomination ........................................................................................
@@ -1472,6 +1476,9 @@ Frais et dépens ...............................................................
 
 Section 2
 Procédure préliminaire
+
+20
+
 Principe .............................................................................................
 Offre d'indemnité ...............................................................................
 Entente .............................................................................................
@@ -1554,8 +1561,6 @@ Prestations non pécuniaires ...................................................
 70
 71
 72
-
-19
 
 710
 CHAPITRE 6
@@ -1654,7 +1659,7 @@ Suppression de la restriction légale ..........................................
 
 CHAPITRE 8
 
-20
+21
 
 710
 Dispositions finales
@@ -1668,6 +1673,8 @@ Règlements ....................................................................
 Référendum ......................................................................................
 Exécution ..........................................................................................
 
+22
+
 109
 110
 111
@@ -1677,5 +1684,3 @@ Exécution .....................................................................
 115
 116
 117
-
-21
