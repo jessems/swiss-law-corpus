@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/66118053-54dd-452d-80db-e9f101934564/html"
+version: "2019-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9d5ed454-f30b-493c-8b5a-3fb99b912042/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "portal-html"
 ---
@@ -272,7 +272,7 @@ arrête
 
 <sup>2</sup> La cour appelée à statuer est composée conformément à l'article 33.
 
-<sup>3</sup> La composition de la cour est communiquée aux parties avant l'audience ou à la clôture de l'instruction.
+<sup>3</sup> ...
 
 ###### Art. 33 Composition de la cour
 
@@ -348,7 +348,17 @@ arrête
 
 <sup>1</sup> Le greffe est au service des cours et sections du Tribunal cantonal.
 
-<sup>2</sup> Il procède à la répartition des affaires entre les juges.
+<sup>2</sup> Le greffe procède à la répartition des affaires entre les juges selon un tour de rôle qui tient compte du taux d'activité des juges de la cour.
+
+<sup>3</sup> Sur instructions du président de cour, il peut être dérogé à la répartition des affaires selon le tour de rôle pour de justes motifs, notamment en tenant compte des critères et circonstances suivants :
+
+- équilibre de la charge de travail des juges ;
+- absences telles que maladies, vacances, etc.;
+- distribution selon le genre (homme/femme) en fonction de la nature du litige.
+
+<sup>4</sup> Les cas connexes sont en principe traités par la même composition.
+
+<sup>5</sup> Si un membre d'une cour doit siéger dans une autre cour, le président de celle-ci le désigne après l'avoir consulté, cela en accord avec le président de la cour à laquelle il appartient.
 
 ###### Art. 43
 
@@ -582,7 +592,7 @@ arrête
 [^34]: Historique: Modif. 2 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
 [^35]: Historique: Modif. 9 du 13.06.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017) / Modif. 12 du 25.02.2020 (Introduction Al. 3; entrée en vigueur au 01.03.2020) / Modif. 14 du 20.09.2023 (Introduction Al. 1, Tiret 6; entrée en vigueur au 01.10.2023)
 [^36]: Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-[^37]: Historique: Modif. 11 du 24.09.2019 (Abrogation Al. 3; entrée en vigueur au 01.11.2019; Introduction Art. 42, Al. 3-5; entrée en vigueur au 01.11.2019)
+[^37]: Historique: Modif. 11 du 24.09.2019 (Abrogation Al. 3; entrée en vigueur au 01.11.2019)
 [^38]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 36; entrée en vigueur au 01.01.2009)
 [^39]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 37; entrée en vigueur au 01.01.2009)
 [^40]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 38; entrée en vigueur au 01.01.2009)
