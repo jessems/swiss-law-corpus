@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "232.3"
 title: "Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/232.3-099.html"
+version: "2019-11-01"
+source: "https://zh.odat.ch/cc/232.3-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -317,7 +317,7 @@ Die Ärztin oder der Arzt ist im Zusammenhang mit dem Forderungsübergang an die
 
 <sup>1</sup> Entschädigungspflichtig ist die KESB am zivilrechtlichen Wohnsitz der betroffenen Person.
 
-<sup>2</sup> Hat eine betroffene Person Wohnsitz ausserhalb des Kantons Zürich und ist kein ausserkantonales Gemeinwesen zahlungspflichtig, ist die KESB am Aufenthaltsort gemäss Art. 442 Abs. 2 ZGB[^5] entschädigungspflichtig.
+<sup>2</sup> Hat eine betroffene Person Wohnsitz ausserhalb des Kantons Zürich und ist kein ausserkantonales Gemeinwesen zahlungspflichtig, ist die KESB am Aufenthaltsort gemäss Art. 442 Abs. 2 ZGB entschädigungspflichtig.
 
 ###### § 35d[^12] d. Forderungsübergang
 
@@ -431,8 +431,8 @@ Das Verfahren ist nicht öffentlich.
 - t. Vollstreckung von Entscheiden (Art. 450 g Abs. 1 ZGB),
 - u. Auskunftserteilung über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB),
 - v. Antragstellung auf Anordnung eines Inventars (Art. 553 Abs. 1 Ziff. 3 ZGB),
-- w. Stellung eines Strafantrages (Art. 30 Abs. 2 StGB),
-- x. Entscheide in Vermögensangelegenheiten gemäss der Verordnung vom 4. Juli 2012 über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^18].
+- w. Stellung eines Strafantrages (Art. 30 Abs. 2 StGB[^18]),
+- x. Entscheide in Vermögensangelegenheiten gemäss der Verordnung vom 4. Juli 2012 über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^19].
 
 <sup>2</sup> Im Zusammenhang mit einem hängigen Verfahren kann das Kollegium aus zureichenden Gründen über Geschäfte gemäss Abs. 1 entscheiden.
 
@@ -458,11 +458,17 @@ Die Zuständigkeit der KESB gemäss Art. 442 Abs. 1 ZGB gilt auch für
 
 Ist das Kollegium für ein Geschäft zuständig, leitet die Präsidentin oder der Präsident der KESB das Verfahren. Sie oder er kann die Verfahrensleitung an ein anderes Mitglied delegieren.
 
-###### § 49 Abklärung der tatsächlichen Verhältnisse
+###### § 49[^20] Abklärung der tatsächlichen Verhältnisse
 
 <sup>1</sup> Die KESB klärt die tatsächlichen Verhältnisse selbst ab. Sie kann mit der Durchführung der Abklärungen ein Mitglied oder eine geeignete Person oder Stelle beauftragen (Art. 446 Abs. 2 ZGB). Vorbehalten bleiben §§ 51 Abs. 1, 53 und 54.
 
 <sup>2</sup> Die KESB holt von der Wohnsitzgemeinde einen Bericht zu den über die betroffene Person vorhandenen Informationen ein, die für das hängige Verfahren wesentlich sind.
+
+<sup>3</sup> Die KESB gibt der Wohnsitzgemeinde vorgängig Gelegenheit zur Stellungnahme, wenn diese durch eine geplante Massnahme in ihren Interessen, insbesondere finanzieller Art, wesentlich berührt werden könnte. Die Wohnsitzgemeinde wird dadurch nicht zur Verfahrenspartei.
+
+<sup>4</sup> Der Wohnsitzgemeinde wird Akteneinsicht gewährt, soweit dies zur Wahrnehmung ihres Anhörungsrechts notwendig ist. Die Personen, denen Akteneinsicht gewährt wird, unterstehen der Verschwiegenheitspflicht.
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 
 ###### § 50 Anhörung – a. Einladung
 
@@ -562,7 +568,7 @@ Für die Aufbewahrung von Akten abgeschlossener Verfahren gelten folgende Friste
 
 ###### § 62 Zuständigkeit in erster Instanz – a. Beschwerden betreffend fürsorgerische Unterbringung (Art. 426 ff. ZGB)
 
-<sup>1</sup> Beschwerden betreffend fürsorgerische Unterbringung (Art. 426 ff. ZGB) werden in erster Instanz vom Einzelgericht gemäss § 30 GOG beurteilt.
+<sup>1</sup> Beschwerden betreffend fürsorgerische Unterbringung (Art. 426 ff. ZGB) werden in erster Instanz vom Einzelgericht gemäss § 30 GOG[^14] beurteilt.
 
 <sup>2</sup> Für Beschwerden gegen Entscheide der KESB richtet sich die örtliche Zuständigkeit nach Art. 442 ZGB. Für Beschwerden gegen ärztlich angeordnete Unterbringungen und gegen Entscheide von Einrichtungen gemäss Art. 439 Abs. 1 ZGB ist das Einzelgericht am Ort der Einrichtung zuständig.
 
@@ -627,7 +633,7 @@ Auf das Beschwerdeverfahren sind § 44 Abs. 2 und § 60 Abs. 1 sinngemäss anwen
 
 <sup>2</sup> Der Regierungsrat regelt die Beschränkung der Zahl der Zugriffsberechtigten, den Schutz des Zugriffs und sorgt für dessen Protokollierung.
 
-###### § 74a[^19] Amtliche Meldepflichten
+###### § 74a[^21] Amtliche Meldepflichten
 
 Die Kindes- und Erwachsenenschutzbehörden melden Regelungen betreffend die elterliche Sorge über minderjährige Personen unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der sorgeberechtigten Personen.
 
@@ -665,9 +671,7 @@ Bei Personen, die im Zeitpunkt des Inkrafttreten dieses Gesetzes bevormundet sin
 
 ###### § 80 Aufbewahrungsfristen für Akten der Vormundschaftsbehörden
 
-Gemeinden und Bezirksräte bewahren die Akten vormundschaftlicher Verfahren, in denen keine Massnahmen angeordnet oder angeordnete Massnahmen abgeschlossen wurden, gemäss den Vorgaben von
-
-§ 61 auf.
+Gemeinden und Bezirksräte bewahren die Akten vormundschaftlicher Verfahren, in denen keine Massnahmen angeordnet oder angeordnete Massnahmen abgeschlossen wurden, gemäss den Vorgaben von § 61 auf.
 
 ###### § 81 Elektronische Übermittlung
 
@@ -679,22 +683,22 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 # Anhang[^2]
 
-- 1. Gemeindegesetz (GG) vom 6. Juni 1926 ( LS 131.1 ): . . .[^20]
-- 2. Gesetz über die politischen Rechte (GPR) vom 1. September 2003 ( LS 161 ): . . .[^20]
-- 3. Haftungsgesetz vom 14. September 1969 ( LS 170.1 ): . . .[^20]
-- 4. [^6] Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959 ( LS 175.2 ): . . .[^20]
-- 5. Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010 ( LS 211.1 ): . . .[^20]
-- 6. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911 ( LS 230 ): . . .[^20]
-- 7. Gewaltschutzgesetz (GSG) vom 19. Juni 2006 ( LS 351 ): . . .[^20]
-- 8. Polizeigesetz (PolG) vom 23. April 2007 ( LS 550.1 ): . . .[^20]
-- 9. Steuergesetz (StG) vom 8. Juni 1997 ( LS 631.1 ): . . .[^20]
-- 10. Patientinnen- und Patientengesetz vom 5. April 2004 ( LS 813.13 ): . . .[^20]
-- 11. Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (Zusatzleistungs-gesetz; ZLG) vom 7. Februar 1971 ( LS 831.3 ): . . .[^20]
-- 12. Sozialhilfegesetz (SHG) vom 14. Juni 1981 ( LS 851.1 ): . . .[^20]
-- 13. Kinder- und Jugendhilfegesetz (KJHG) vom 14. März 2011 ( LS 852.1 ): . . .[^20]
-- 14. Jugendhilfegesetz vom 14. Juni 1981: . . .[^20]
-- 15. Gesetz über Jagd und Vogelschutz vom 12. Mai 1929 ( LS 922.1 ): . . .[^20]
-- 16. Gesetz über die Fischerei vom 5. Dezember 1976 ( LS 923.1 ): . . .[^20]
+- 1. Gemeindegesetz (GG) vom 6. Juni 1926 ( LS 131.1 ): . . .[^22]
+- 2. Gesetz über die politischen Rechte (GPR) vom 1. September 2003 ( LS 161 ): . . .[^22]
+- 3. Haftungsgesetz vom 14. September 1969 ( LS 170.1 ): . . .[^22]
+- 4. [^6] Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959 ( LS 175.2 ): . . .[^22]
+- 5. Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010 ( LS 211.1 ): . . .[^22]
+- 6. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911 ( LS 230 ): . . .[^22]
+- 7. Gewaltschutzgesetz (GSG) vom 19. Juni 2006 ( LS 351 ): . . .[^22]
+- 8. Polizeigesetz (PolG) vom 23. April 2007 ( LS 550.1 ): . . .[^22]
+- 9. Steuergesetz (StG) vom 8. Juni 1997 ( LS 631.1 ): . . .[^22]
+- 10. Patientinnen- und Patientengesetz vom 5. April 2004 ( LS 813.13 ): . . .[^22]
+- 11. Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (Zusatzleistungs-gesetz; ZLG) vom 7. Februar 1971 ( LS 831.3 ): . . .[^22]
+- 12. Sozialhilfegesetz (SHG) vom 14. Juni 1981 ( LS 851.1 ): . . .[^22]
+- 13. Kinder- und Jugendhilfegesetz (KJHG) vom 14. März 2011 ( LS 852.1 ): . . .[^22]
+- 14. Jugendhilfegesetz vom 14. Juni 1981: . . .[^22]
+- 15. Gesetz über Jagd und Vogelschutz vom 12. Mai 1929 ( LS 922.1 ): . . .[^22]
+- 16. Gesetz über die Fischerei vom 5. Dezember 1976 ( LS 923.1 ): . . .[^22]
 
 [^1]: OS 67, 443.
 [^2]: Inkrafttreten: 1. Januar 2013.
@@ -713,6 +717,8 @@ Das bisherige Recht wird gemäss Anhang geändert.
 [^15]: SR 272.
 [^16]: Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft seit 1. März 2017.
 [^17]: SR 831.101.
-[^18]: SR 211.223.11.
-[^19]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. § 74 wird auf den 1. Januar 2021 aufgehoben.
-[^20]: Text siehe OS 67, 443.
+[^18]: SR 311.0.
+[^19]: SR 211.223.11.
+[^20]: Fassung gemäss G vom 26. Februar 2018 (OS 74, 513; ABl 2017-06-30). In Kraft seit 1. November 2019.
+[^21]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. § 74 wird auf den 1. Januar 2021 aufgehoben.
+[^22]: Text siehe OS 67, 443.
