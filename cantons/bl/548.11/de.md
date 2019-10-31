@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "548.11"
 title: "Verordnung zum Gesetz über die Erhebung einer Gasttaxe"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/548.11/versions/1430/show_as_json"
+version: "2019-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/548.11/versions/2500/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3895"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Erhebung einer Gasttaxe
 
 (Gasttaxenverordnung)
 
-Vom 17.12.2013 (Stand 01.01.2016)
+Vom 17.12.2013 (Stand 01.11.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -28,6 +28,12 @@ beschliesst:
 <sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion ist zuständig für den Vollzug der Verordnung (zuständige Direktion).
 
 <sup>2</sup> Der Regierungsrat beauftragt eine geeignete Organisation mit der administrativen Verwaltung der Gasttaxe (beauftragte Organisation).
+
+###### § 1a \* Leistungen im Interesse der Gäste
+
+<sup>1</sup> Die Abgabe der Gasttaxe berechtigt die Gäste für die Dauer ihres Aufenthaltes, das Angebot des öffentlichen Verkehrs im Einzugsgebiet des Tarifverbundes Nordwestschweiz (TNW) unentgeltlich zu nutzen sowie von allfälligen weiteren Angeboten und Vergünstigungen zu profitieren. Zu diesem Zweck können sie einen entsprechenden persönlichen Ausweis beantragen.
+
+<sup>2</sup> Wird ein Angebot gemäss Abs. 1 beansprucht, darf die für den Vollzug zuständige Stelle resp. die beauftragte Organisation die dazu erforderlichen Daten bearbeiten.
 
 ###### § 2 Indexierung
 
@@ -105,12 +111,14 @@ GS 38.0344
 |---|---|---|---|---|
 | 17.12.2013 | 01.01.2014 | Erlass | Erstfassung | GS 38.0344 |
 | 08.12.2015 | 01.01.2016 | § 5<sup>bis</sup> | eingefügt | GS 2015.085 |
+| 29.10.2019 | 01.11.2019 | § 1a | eingefügt | GS 2019.059 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.12.2013 | 01.01.2014 | Erstfassung | GS 38.0344 |
+| § 1a | 29.10.2019 | 01.11.2019 | eingefügt | GS 2019.059 |
 | § 5<sup>bis</sup> | 08.12.2015 | 01.01.2016 | eingefügt | GS 2015.085 |
 
 [^1]: SGS 100, GS 29.276
