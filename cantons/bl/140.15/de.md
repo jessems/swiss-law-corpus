@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.15"
 title: "Verordnung zum Projekt- und Projektportfolio-Management"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.15/versions/2497/show_as_json"
+version: "2019-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.15/versions/2498/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Projekt- und Projektportfolio-Management
 
 (VPPM)
 
-Vom 24.01.2017 (Stand 01.01.2018)
+Vom 24.01.2017 (Stand 01.11.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -42,9 +42,9 @@ beschliesst:
 | c. | «Projektportfolio»: | eine einheitliche, auswertbare und aktuelle Zusammenstellung der geplanten und laufenden Programme und Projekte in einem bestimmten Zuständigkeitsbereich; |
 | d. | «Projektportfolio-Management»: | umfasst alle Aufgaben und Prozesse, die für die übergeordnete Priorisierung, Koordination, Kontrolle und Unterstützung von geplanten und laufenden Projekten notwendig sind; |
 | e. | «Projekt-Assessment»: | eine punktuelle Prüfung eines Projektes durch Expertinnen und Experten, die vom Projekt unabhängig sind und die den Stand eines Projektes und dessen Einbettung in die Linienorganisation einschätzen, ein fundiertes Urteil über die Erfolgschancen erstellen und bei Bedarf korrigierende Massnahmen empfehlen; |
-| f. | «Gesamtausgaben»: | die Summe aller in Zusammenhang mit einem Projekt stehenden einmaligen Ausgaben über die ganze Projektdauer sowie die Folgeausgaben für die Nutzung der Projektergebnisse über deren voraussichtliche Nutzungsdauer. Ist diese nicht bekannt, so ist von einer 4-jährigen Nutzungsdauer auszugehen; |
+| f. | «Gesamtausgaben»: | die Summe aller in Zusammenhang mit einem Projekt stehenden einmaligen Ausgaben (Drittkosten) über die ganze Projektdauer sowie die Folgeausgaben zur Nutzung der Projektergebnisse über eine 4-jährige Nutzungsdauer; \* |
 | g. | «Informatikprojekt»: | ein Projekt, dessen Hauptziel darin besteht, Geschäftsprozesse zu digitalisieren, Datensammlungen aufzubauen oder zu nutzen, eine Fachanwendung einzuführen respektive anzupassen oder Informatikinfrastrukturen aufzubauen oder zu verbessern; |
-| h. | «Schlüsselprojekt»: | ein Projekt, das für den Kanton von strategischer Bedeutung und vom Regierungsrat als ein solches deklariert worden ist. |
+| h. | «Schlüsselprojekt»: | Projekte, die im Aufgaben- und Finanzplan und im Jahresbericht ausgewiesen werden. \* |
 
 ###### § 3 Projektkategorien
 
@@ -55,6 +55,11 @@ beschliesst:
 - c. Grossprojekt
 
 <sup>2</sup> Die Kategorisierung gemäss Abs. 1 und die nachfolgenden Regelungen für Projekte gelten auch für Programme.
+
+<sup>3</sup> Für Bau- und Planungsprojekte werden die folgenden Kategorien von Projekten unterschieden: \*
+
+- a. kleine sowie mittlere Projekte
+- b. Grossprojekte
 
 # 2 Steuerung und Führung von Projekten
 
@@ -68,7 +73,7 @@ beschliesst:
 
 <sup>4</sup> Kleinprojekte können ohne die Anwendung einer spezifischen Projektmanagement-Methode abgewickelt werden. Es sind jedoch die Grundsätze des allgemeinen Projektmanagements anzuwenden. Insbesondere ist:
 
-- a. die Rolle des Auftraggebers oder der Auftraggeberin und des Projektleiters oder der Projektleiterin nicht durch dieselbe Person zu besetzen;
+- a. \* die Rolle der Auftraggeberin oder des Auftraggebers und der Projektleiterin oder des Projektleiters nicht durch dieselbe Person zu besetzen;
 - b. ein schriftlicher Projektauftrag zu formulieren;
 - c. eine Projektplanung zu erarbeiten;
 - d. eine Rechtsgrundlagenanalyse durchzuführen,
@@ -79,17 +84,17 @@ beschliesst:
 
 ###### § 5 Projektverantwortung
 
-<sup>1</sup> Die Gesamtverantwortung für ein Projekt trägt das federführende Generalsekretariat, die federführende Dienststelle oder die Landeskanzlei. Sie setzen eine Person als Auftraggeber oder Auftraggeberin ein.
+<sup>1</sup> Die Gesamtverantwortung für ein Projekt trägt das federführende Generalsekretariat, die federführende Dienststelle oder die Landeskanzlei. Sie setzen eine Person als Auftraggeberin oder Auftraggeber ein. \*
 
-<sup>2</sup> Auftraggeber oder Auftraggeberin kann nur eine einzige, bei der für das Projekt zuständigen Direktion oder bei der Landeskanzlei angestellte Person oder ein Regierungsrat oder eine Regierungsrätin sein.
+<sup>2</sup> Auftraggeberin oder Auftraggeber kann nur eine einzige, bei der für das Projekt zuständigen Direktion oder bei der Landeskanzlei angestellte Person oder eine Regierungsrätin oder ein Regierungsrat sein. \*
 
-<sup>3</sup> Bei Grossprojekten muss der Auftraggeber oder die Auftraggeberin ein Mitglied der Geschäftsleitung beziehungsweise des oberen Führungskaders des federführenden Generalsekretariats, der federführenden Dienststelle oder der Landeskanzlei sein.
+<sup>3</sup> Bei Grossprojekten muss die Auftraggeberin oder der Auftraggeber ein Mitglied der Geschäftsleitung beziehungsweise des oberen Führungskaders des federführenden Generalsekretariats, der federführenden Dienststelle oder der Landeskanzlei sein. \*
 
 <sup>4</sup> Geht die Durchführung eines Projektes auf den Beschluss des Regierungsrats oder eines Gremiums (z.B. Generalsekretärenkonferenz) zurück, so wird jeweils bestimmt, welches Generalsekretariat oder welche Dienststelle die Federführung für das Projekt übernimmt. Diese kann auch von der Landeskanzlei wahrgenommen werden.
 
 ###### § 6 Projektleitung
 
-<sup>1</sup> Leiter und Leiterinnen von Nicht-Informatikprojekten müssen in Abhängigkeit der Projektkategorie die folgenden Anforderungen erfüllen:
+<sup>1</sup> Leiterinnen und Leiter von Nicht-Informatikprojekten müssen in Abhängigkeit der Projektkategorie die folgenden Anforderungen erfüllen: \*
 
 | Bst. | Projektkategorie | Anforderung |
 |---|---|---|
@@ -97,7 +102,7 @@ beschliesst:
 | b. | mittleres Projekt | Basisausbildung Projektmanagement, HERMES Foundation Zertifizierung; |
 | c. | Grossprojekt | Basisausbildung Projektmanagement, HERMES Foundation Zertifizierung, nachweisbare Erfahrung in der Führung von mittleren oder Grossprojekten. |
 
-<sup>2</sup> Leiter und Leiterinnen von Informatikprojekten müssen in Abhängigkeit der Projektkategorie die folgenden Anforderungen erfüllen:
+<sup>2</sup> Leiterinnen und Leiter von Informatikprojekten müssen in Abhängigkeit der Projektkategorie die folgenden Anforderungen erfüllen: \*
 
 | Bst. | Projektkategorie | Anforderung |
 |---|---|---|
@@ -107,15 +112,17 @@ beschliesst:
 
 ###### § 7 Qualitäts- und Risikomanagement
 
-<sup>1</sup> Der Auftraggeber oder die Auftraggeberin setzt bei Grossprojekten eine Person in der HERMES-Rolle des Qualitäts- und Risikomanagers ein. Diese darf nicht aus demselben Generalsekretariat oder derselben Dienststelle wie der Auftraggeber oder die Auftraggeberin stammen.
+<sup>1</sup> Die Auftraggeberin oder der Auftraggeber setzt bei Grossprojekten eine Person in der HERMES-Rolle des Qualitäts- und Risikomanagers ein. Diese darf nicht aus demselben Generalsekretariat oder derselben Dienststelle wie die Auftraggeberin oder der Auftraggeber stammen. \*
 
-<sup>2</sup> Der Qualitäts- und Risikomanager oder die Qualitäts- und Risikomanagerin von Grossprojekten muss über eine Zertifizierung der Stufe HERMES Foundation und über nachweisbare Erfahrungen bei der Abwicklung von Grossprojekten verfügen.
+<sup>2</sup> Die Qualitäts- und Risikomanagerin oder der Qualitäts- und Risikomanager von Grossprojekten muss über eine Zertifizierung der Stufe HERMES Foundation und über nachweisbare Erfahrungen bei der Abwicklung von Grossprojekten verfügen. \*
 
 # 3 Projektportfolio-Management
 
 ###### § 8 Projektportfolio
 
-<sup>1</sup> Jede Direktion und die Landeskanzlei führen ein Projektportfolio, das alle geplanten und laufenden mittleren und Grossprojekte in ihrem Zuständigkeitsbereich umfasst.
+<sup>1</sup> Jede Direktion und die Landeskanzlei führen ein Projektportfolio, das alle geplanten und laufenden mittleren, Gross- und Schlüsselprojekte in ihrem Zuständigkeitsbereich umfasst. \*
+
+<sup>1<sup>bis</sup></sup> Für Bau- und Planungsprojekte werden im Projektportfolio nur Grossprojekte und Schlüsselprojekte geführt. \*
 
 <sup>2</sup> Kleinprojekte können im Projektportfolio einzeln oder in Form eines Sammelprojektes mitgeführt werden.
 
@@ -125,19 +132,19 @@ beschliesst:
 
 ###### § 9 Projektcontrolling
 
-<sup>1</sup> Die Projektleiter und Projektleiterinnen melden dem Projektportfolio-Manager oder der Projektportfolio-Managerin ihrer Direktion respektive der Landeskanzlei quartalsweise den Stand der im Portfolio erfassten Projekte.
+<sup>1</sup> Die Projektleiterinnen und Projektleiter melden der Projektportfolio-Managerin oder dem Projektportfolio-Manager ihrer Direktion respektive der Landeskanzlei quartalsweise den Stand der im Portfolio erfassten Projekte. \*
 
-<sup>2</sup> Der Portfolio-Manager oder die Projektportfolio-Managerin wertet den Stand der Projekte aus und erstattet dem zuständigen Generalsekretariat respektive der Landeskanzlei jeweils Bericht.
+<sup>2</sup> Die Projektportfolio-Managerin oder der Projektportfolio-Manager wertet den Stand der Projekte aus und erstattet dem zuständigen Generalsekretariat respektive der Landeskanzlei jeweils Bericht. \*
 
 <sup>3</sup> Die Generalsekretariate respektive die Landeskanzlei ordnen bei Projekten aus ihrem Zuständigkeitsbereich notwendigenfalls Massnahmen wie z.B. Projekt-Assessments an.
 
 ###### § 10 Schlüsselprojekte
 
-<sup>1</sup> Die Finanzverwaltung führt eine Liste der Schlüsselprojekte und erstellt zuhanden des Regierungsrats halbjährlich einen Bericht zu deren Stand. Die für die Schlüsselprojekte zuständigen Direktionen erstatten dazu der Finanzverwaltung halbjährlich Bericht gemäss deren Vorgaben.
+<sup>1</sup> Die im Aufgaben- und Finanzplan und Jahresbericht ausgewiesenen Projekte gelten als Schlüsselprojekte. \*
 
-<sup>2</sup> Die Finanzverwaltung kann beim Regierungsrat Antrag auf die Aufnahme neuer Grossprojekte auf die Liste der Schlüsselprojekte stellen oder im Rahmen der periodischen Berichterstattung Massnahmen für einzelne Schüsselprojekte vorschlagen.
+<sup>2</sup> Die Klassifikation eines Projektes als Schlüsselprojekt liegt in der Verantwortung der zuständigen Direktion und der Landeskanzlei unter Berücksichtigung der Vorgaben zum Aufgaben- und Finanzplan und zum Jahresbericht. \*
 
-<sup>3</sup> Die Finanzverwaltung hört vor der Antragstellung für neue Schlüsselprojekte und vor der halbjährlichen Berichterstattung an den Regierungsrat den Planungs- und Strategieausschuss an.
+<sup>3</sup> … \*
 
 ###### § 11 Informatikprojekte
 
@@ -155,23 +162,23 @@ beschliesst:
 
 <sup>1</sup> Das Personalamt sorgt für ein Kursangebot im Bereich des Projektmanagements und der Projektmanagement-Methode HERMES. Dabei werden die kantonsspezifischen Gegebenheiten und die Bedürfnisse der Zielgruppen berücksichtigt.
 
-<sup>2</sup> Die Direktionen und die Landeskanzlei sorgen dafür, dass die in ihrem Zuständigkeitsbereich tätigen Auftraggeber und Auftraggeberinnen sowie Projektleiter und Projektleiterinnen über die notwendigen Ausbildungen und Kompetenzen im Bereich des Projektmanagements und der anwendbaren Projektmanagement-Methode verfügen.
+<sup>2</sup> Die Direktionen und die Landeskanzlei sorgen dafür, dass die in ihrem Zuständigkeitsbereich tätigen Auftraggeberinnen und Auftraggeber sowie Projektleiterinnen und Projektleiter über die notwendigen Ausbildungen und Kompetenzen im Bereich des Projektmanagements und der anwendbaren Projektmanagement-Methode verfügen. \*
 
 ###### § 13 Fachgruppe Projektmanagement
 
 <sup>1</sup> Die Fachgruppe Projektmanagement behandelt direktionsübergreifende und methodische Aspekte im Zusammenhang mit dem Projektmanagement. Sie:
 
-- a. sorgt für den Erfahrens- und Informationsaustausch unter den Projektleitern und Projektleiterinnen;
+- a. \* sorgt für den Erfahrens- und Informationsaustausch unter den Projektleiterinnen und Projektleitern;
 - b. behandelt methodische, ausbildungsbezogene und praktische Fragen bei der Anwendung von HERMES und macht diesbezügliche Empfehlungen;
 - c. tauscht sich mit anderen Anspruchsgruppen über Fragen im Zusammenhang mit der Projektabwicklung aus (z.B. Beschaffungsstelle, Aufsichtsstelle Datenschutz, Finanzkontrolle);
 - d. stellt Anleitungen, Vorlagen und Beispiele sowie kantonsspezifische Ergänzungen zur Verfügung;
-- e. organisiert ein Unterstützungsangebot für weniger erfahrene Projektleiter und Projektleiterinnen;
+- e. \* organisiert ein Unterstützungsangebot für weniger erfahrene Projektleiterinnen und Projektleiter;
 - f. pflegt ein Verzeichnis der in den Direktionen und bei der Landeskanzlei tätigen Projektleiterinnen und Projektleitern;
 - g. verfolgt die Entwicklung und Trends im Bereich Projektmanagement und HERMES.
 
 <sup>2</sup> Die Direktionen und die Landeskanzlei stellen jeweils mindestens 1 HERMES-zertifizierte Projektleiterin oder 1 HERMES-zertifizierten Projektleiter als Mitglied der Fachgruppe.
 
-<sup>3</sup> Die Generalsekretärenkonferenz erlässt eine Geschäftsordnung und ernennt den Leiter oder die Leiterin der Fachgruppe. Er oder sie erstattet zuhanden der Generalsekretärenkonferenz einmal jährlich Bericht zum Stand des Projektmanagements.
+<sup>3</sup> Die Generalsekretärenkonferenz erlässt eine Geschäftsordnung und ernennt die Leiterin oder den Leiter der Fachgruppe. Sie oder er erstattet zuhanden der Generalsekretärenkonferenz einmal jährlich Bericht zum Stand des Projektmanagements. \*
 
 GS 2017.010
 
@@ -181,6 +188,28 @@ GS 2017.010
 |---|---|---|---|---|
 | 24.01.2017 | 01.03.2017 | Erlass | Erstfassung | GS 2017.010 |
 | 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
+| 29.10.2019 | 01.11.2019 | § 2 Abs. 1, Tabelle, "f." / "Definition" | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 2 Abs. 1, Tabelle, "h." / "Definition" | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 3 Abs. 3 | eingefügt | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 4 Abs. 4, Bst. a. | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 5 Abs. 1 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 5 Abs. 2 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 5 Abs. 3 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 6 Abs. 1 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 6 Abs. 2 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 7 Abs. 1 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 7 Abs. 2 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 8 Abs. 1 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 8 Abs. 1<sup>bis</sup> | eingefügt | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 9 Abs. 1 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 9 Abs. 2 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 10 Abs. 1 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 10 Abs. 2 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 10 Abs. 3 | aufgehoben | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 12 Abs. 2 | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 13 Abs. 1, Bst. a. | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 13 Abs. 1, Bst. e. | geändert | GS 2019.057 |
+| 29.10.2019 | 01.11.2019 | § 13 Abs. 3 | geändert | GS 2019.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -188,5 +217,27 @@ GS 2017.010
 |---|---|---|---|---|
 | Erlass | 24.01.2017 | 01.03.2017 | Erstfassung | GS 2017.010 |
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 2 Abs. 1, Tabelle, "f." / "Definition" | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 2 Abs. 1, Tabelle, "h." / "Definition" | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 3 Abs. 3 | 29.10.2019 | 01.11.2019 | eingefügt | GS 2019.057 |
+| § 4 Abs. 4, Bst. a. | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 5 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 5 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 5 Abs. 3 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 6 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 6 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 7 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 7 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 8 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 8 Abs. 1<sup>bis</sup> | 29.10.2019 | 01.11.2019 | eingefügt | GS 2019.057 |
+| § 9 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 9 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 10 Abs. 1 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 10 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 10 Abs. 3 | 29.10.2019 | 01.11.2019 | aufgehoben | GS 2019.057 |
+| § 12 Abs. 2 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 13 Abs. 1, Bst. a. | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 13 Abs. 1, Bst. e. | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
+| § 13 Abs. 3 | 29.10.2019 | 01.11.2019 | geändert | GS 2019.057 |
 
 [^1]: GS 2017.083, SGS 140
