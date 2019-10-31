@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/55920/fr"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/55921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 de santé (LS)
 
 Etat au
-er
-1 mars 2017
+1er novembre 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -67,13 +66,9 @@ publics et privés, et de coordonner leur action de manière à les intégrer
 dans un système de santé cohérent;
 h) d'assurer l'équipement du canton en établissements et institutions
 adéquats, complémentaires et adaptés aux besoins de la population;
-o
-
-FO 1995 N 14
-1)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 mai 2012 (FO 2012 N° 23)
-er
-avec effet au 1 janvier 2013
+FO 1995 No 14
+1) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 mai 2012 (FO 2012 N° 23)
+avec effet au 1er janvier 2013
 
 1
 
@@ -145,12 +140,9 @@ d'exécution du département.
 
 2
 
-er
-
-Abrogé par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+Abrogé par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 Teneur selon L du 6 septembre 2006 (FO 2006 N° 69), L du 29 janvier 2008 (RSN 802.310;
-er
-FO 2008 N° 11) et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
+FO 2008 N° 11) et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
 
 800.1
 2
@@ -210,13 +202,9 @@ c) se prononcer sur les demandes de participation financière de l'Etat au coût
 des traitements hospitaliers médicalement justifiés fournis hors canton au
 4)
 
-er
-
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009, L du 27
-er
-septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012 et L du 29 septembre 2015
-er
-(FO 2015 N° 42) avec effet au 1 décembre 2015
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009, L du 27
+septembre 2011 (FO 2011 N° 41) avec effet au 1er janvier 2012 et L du 29 septembre 2015
+(FO 2015 N° 42) avec effet au 1er décembre 2015
 
 3
 
@@ -299,15 +287,11 @@ département.
 
 RS 832.10
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 4 novembre 2008 (FO 2008 N°
-er
-52) avec effet au 1 avril 2009
+52) avec effet au 1er avril 2009
 Abrogé par L du 24 février 2004 (FO 2004 N° 20)
-er
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-er
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005 et L du 29
-er
-septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005 et L du 29
+septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 
 800.1
 2
@@ -392,17 +376,11 @@ présente loi ou par d'autres lois.
 RSN 151.10
 Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 6
 septembre 2006 (FO 2006 N° 69) et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au
-er
-1 décembre 2015
-12)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 septembre 2015 (FO 2015 N°
-er
-42) avec effet au 1 décembre 2015
-13)
-RS 810.30
-14)
-er
-Abrogé par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+1er décembre 2015
+12) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 septembre 2015 (FO 2015 N°
+42) avec effet au 1er décembre 2015
+13) RS 810.30
+14) Abrogé par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 11)
 
 5
@@ -488,8 +466,7 @@ sur les conditions de son séjour.
 6
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 6 novembre 2012 (RSN 213.32;
-er
-FO 2012 N° 46) avec effet au 1 janvier 2013
+FO 2012 N° 46) avec effet au 1er janvier 2013
 
 800.1
 Consentement
@@ -578,15 +555,10 @@ préjudice pour la suite de sa prise en charge.
 16)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 6 novembre 2012 (RSN 213.32;
-er
-FO 2012 N° 46) avec effet au 1 janvier 2013
-17)
-Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 6 novembre 2012
-er
-(RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
-18)
-er
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+FO 2012 N° 46) avec effet au 1er janvier 2013
+17) Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 6 novembre 2012
+(RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013
+18) Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 
 7
 
@@ -673,25 +645,15 @@ Elle doit en outre être autorisée par le médecin cantonal.
 
 19)
 
-er
-
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009 et modifié
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié
 par L du 2 novembre 2010 (FO 2010 N° 45)
-21)
-RS 810.21
-22)
-RS 272
-23)
-er
-Teneur selon par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-24)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 2 novembre 2010 (FO 2010 N° 45)
-er
-avec effet au 1 janvier 2011 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec
-er
-effet au 1 janvier 2013
+21) RS 810.21
+22) RS 272
+23) Teneur selon par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+24) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 2 novembre 2010 (FO 2010 N° 45)
+avec effet au 1er janvier 2011 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec
+effet au 1er janvier 2013
 20)
 
 8
@@ -754,9 +716,9 @@ raisonnablement exigible.
 Les institutions non reconnues d'utilité publique doivent informer clairement
 les personnes patientes ou résidentes de leur politique interne en matière
 d'assistance au suicide.
-4
-
 Le Conseil d'Etat précise au besoin les modalités d’application de cet article.
+
+4
 
 b) saisie de
 l'autorité de
@@ -775,12 +737,8 @@ le prévoit et dans la mesure exigée par l'intérêt général.
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-27)
-er
-Introduit par L du 4 novembre 2004 (FO 2014 N° 47) avec effet au 1 janvier 2015
-28)
-er
-Introduit par L du 4 novembre 2004 (FO 2014 N° 47) avec effet au 1 janvier 2015
+27) Introduit par L du 4 novembre 2004 (FO 2014 N° 47) avec effet au 1er janvier 2015
+28) Introduit par L du 4 novembre 2004 (FO 2014 N° 47) avec effet au 1 er janvier 2015
 26)
 
 9
@@ -828,10 +786,10 @@ Définition
 Art. 40 1La promotion de la santé a pour but de favoriser les mesures propres
 à sauvegarder et, si possible, améliorer la santé des individus en particulier et
 de la population en général.
-2
-
 La prévention a pour but de mettre en œuvre l'ensemble des mesures propres
 à prévenir l'état de maladie.
+2
+
 Champ
 d'application
 
@@ -852,18 +810,12 @@ f) la lutte contre les maladies transmissibles;
 
 29)
 
-Abrogés par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1
+Abrogés par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier
 2013
-30)
-Introduit par L du 24 février 2004 (FO 2004 N° 20)
-31)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+30) Introduit par L du 24 février 2004 (FO 2004 N° 20)
+31) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 
 10
-
-er
-
-janvier
 
 800.1
 g) la lutte contre les maladies socialement coûteuses;
@@ -923,9 +875,9 @@ sécurité du travail
 Art. 47 1L'Etat encourage les mesures d'hygiène, de médecine et de sécurité
 du travail dans tous les secteurs d'activité professionnelle.
 
-2Le Conseil d'Etat définit l'organisation de
+2Le
 
-la santé scolaire qui comprend la
+Conseil d'Etat définit l'organisation de la santé scolaire qui comprend la
 surveillance médicale et dentaire, la prévention et la promotion de la santé
 dans les écoles enfantines, lors de la scolarité obligatoire et durant
 l'enseignement secondaire supérieur et la formation professionnelle.
@@ -958,11 +910,8 @@ la matière.
 32)
 33)
 
-er
-
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-er
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 
 11
 
@@ -1049,17 +998,11 @@ cantonale en la matière;
 
 34)
 
-er
-
-Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1er janvier 2013
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 18 février 2014 (RSN 941.01; FO
-er
-2014 N° 11) avec effet au 1 janvier 2015
-36)
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009 et modifié
-er
-par L du 18 février 2014 (RSN 933.10; FO 2014 N° 11) avec effet au 1 janvier 2015
+2014 N° 11) avec effet au 1er janvier 2015
+36) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009 et modifié
+par L du 18 février 2014 (RSN 933.10; FO 2014 N° 11) avec effet au 1 er janvier 2015
 35)
 
 12
@@ -1135,13 +1078,9 @@ personnes qui, à titre professionnel, fournissent des soins à des patients ou
 37)
 38)
 
-er
-
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-er
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005 et L du
-er
-4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1er juin 2005 et L du
+4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009
 
 13
 
@@ -1206,19 +1145,12 @@ dans les hôpitaux pour acquérir leur formation post-graduée.
 39)
 
 Teneur selon L du 6 septembre 2006 (FO 2006 N° 69) et L du 4 novembre 2008 (FO 2008
-er
-N° 52) avec effet au 1 avril 2009
-40)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
-er
-er
-avec effet au 1 juin 2005 et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril
+N° 52) avec effet au 1er avril 2009
+40) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
+avec effet au 1er juin 2005 et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril
 2009
-41)
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-42)
-RS 811.11
+41) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+42) RS 811.11
 
 14
 
@@ -1297,14 +1229,9 @@ médicaux fiables et de qualité.
 
 43)
 
-er
-
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-45)
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+45) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
 44)
 
 15
@@ -1382,24 +1309,14 @@ des articles 51 et 52 LPMéd.
 
 46)
 
-er
-
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-er
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005 et L du
-er
-4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-48)
-RS 811.112.0
-49)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
-er
-er
-avec effet au 1 juin 2005 et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005 et L du
+4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009
+48) RS 811.112.0
+49) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
+avec effet au 1er juin 2005 et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril
 2009
-50)
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
+50) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
 47)
 
 16
@@ -1477,29 +1394,16 @@ concernant l'obligation de renseigner une autorité ou de témoigner en justice.
 
 51)
 
-er
-
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-53)
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-54)
-er
-Abrogé par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-55)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 21 septembre 2005
-56)
-RS 311.0
-57)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-58)
-Introduit par L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005, modifié par L
-er
-du 20 février 2007 (RSN 561.1; FO 2007 N° 15) avec effet au 1 septembre 2007 et L du 2
-er
-novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+53) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+54) Abrogé par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009
+55) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 21 septembre 2005
+56) RS 311.0
+57) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+58) Introduit par L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005, modifié par L
+du 20 février 2007 (RSN 561.1; FO 2007 N° 15) avec effet au 1 er septembre 2007 et L du 2
+novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 52)
 
 17
@@ -1571,31 +1475,16 @@ Quiconque reprend son activité après une interruption de plus de 3 ans peut
 59)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 4 novembre 2008 (FO 2008
-er
-N°52) avec effet au 1 avril 2009
-60)
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
-61)
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
-62)
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
-63)
-er
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005 et L du 4
-er
-novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
-64)
-er
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005 et L du 4
-er
-novembre 2008 (FO 2008 N°52) avec effet au 1 avril 2009
-65)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 4 novembre 2008 (FO 2008
-er
-N°52) avec effet au 1 avril 2009
+N°52) avec effet au 1er avril 2009
+60) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+61) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+62) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+63) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005 et L du 4
+novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+64) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005 et L du 4
+novembre 2008 (FO 2008 N°52) avec effet au 1er avril 2009
+65) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 4 novembre 2008 (FO 2008
+N°52) avec effet au 1er avril 2009
 
 18
 
@@ -1674,17 +1563,10 @@ prestations en rapport avec les soins corporels, la condition physique ou la
 pratique du sport.
 66)
 
-er
-
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
-68)
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 avril 2009
-69)
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 avril 2009
+Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+68) Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
+69) Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
 67)
 
 19
@@ -1746,19 +1628,12 @@ l'hébergement.
 
 70)
 
-er
-
-Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
-er
-2011, modifié par A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 janvier
-er
-2011 et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-71)
-RS 832.102
-72)
-Teneur selon L du 19 juin 2002 (FO 2002 N° 47)
-73)
-Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
+Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+2011, modifié par A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 er janvier
+2011 et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+71) RS 832.102
+72) Teneur selon L du 19 juin 2002 (FO 2002 N° 47)
+73) Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
 
 20
 
@@ -1833,23 +1708,13 @@ Le retrait de l'autorisation est publié dans la Feuille officielle.
 
 74)
 
-er
-
-Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012, L du
-er
-29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013 et L du 29 septembre 2015 (FO
-er
-2015 N° 42) avec effet au 1 décembre 2015
-75)
-er
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-76)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 mai 2012 (FO 2012 N° 23)
-er
-avec effet au 1 janvier 2013
-77)
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 avril 2009
+Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1er janvier 2012, L du
+29 mai 2012 (FO 2012 N° 23) avec effet au 1er janvier 2013 et L du 29 septembre 2015 (FO
+2015 N° 42) avec effet au 1er décembre 2015
+75) Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+76) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 mai 2012 (FO 2012 N° 23)
+avec effet au 1er janvier 2013
+77) Teneur selon L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
 
 21
 
@@ -1927,25 +1792,14 @@ domaine hospitalier ou ambulatoire, public ou privé, est soumise à
 l'autorisation du Conseil d'Etat sur préavis du Conseil de santé.
 78)
 
-er
-
-Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012, L du
-er
-29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015 et L du 6 décembre
-er
-2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
-79)
-Introduit par L du 2 février 1998 (FO 1998 N° 12), modifié par L du 27 septembre 2011 (FO
-er
-er
-2011 N° 41) avec effet au 1 janvier 2012 et L du 1 septembre 2015 (FO 2015 N° 37) avec
-er
-effet au 1 janvier 2016
-80)
-er
-Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012 et
-er
-modifié par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1er janvier 2012, L du
+29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015 et L du 6 décembre
+2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+79) Introduit par L du 2 février 1998 (FO 1998 N° 12), modifié par L du 27 septembre 2011 (FO
+2011 N° 41) avec effet au 1er janvier 2012 et L du 1er septembre 2015 (FO 2015 N° 37) avec
+effet au 1er janvier 2016
+80) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012 et
+modifié par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 
 22
 
@@ -2023,14 +1877,10 @@ soutien financier des pouvoirs publics.
 
 81)
 
-er
-
-Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013
-er
-Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
+Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013
+Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
 2013
-83)
-RSN 832.30
+83) RSN 832.30
 82)
 
 23
@@ -2098,21 +1948,13 @@ d) EMS.
 
 Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
 Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
-86)
-Abrogé par L du 6 septembre 2006 (FO 2006 N° 69)
-87)
-Introduit par L du 6 septembre 2006 (FO 2006 N° 69)
-88)
-Introduit par L du 6 septembre 2006 (FO 2006 N° 69)
-89)
-RSN 800.101
-90)
-er
-Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
-er
-2013, L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013 et L du 29 septembre
-er
-2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+86) Abrogé par L du 6 septembre 2006 (FO 2006 N° 69)
+87) Introduit par L du 6 septembre 2006 (FO 2006 N° 69)
+88) Introduit par L du 6 septembre 2006 (FO 2006 N° 69)
+89) RSN 800.101
+90) Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+2013, L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013 et L du 29 septembre
+2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
 85)
 
 24
@@ -2129,12 +1971,12 @@ ou de nuit
 Art. 9292) Les foyers sont des établissements qui accueillent des personnes,
 temporairement ou régulièrement, de jour ou de nuit, pour leur procurer un
 encadrement, des soins ou une animation.
-2
-
 Le Conseil d’Etat est compétent pour régler le financement et l'accueil en
 foyers de jour ou de nuit, sous forme de contrat de prestations, en appliquant
 par analogie la loi sur le financement des établissements médico-sociaux
 (LFinEMS), du 28 septembre 2010.
+2
+
 b) pensions
 
 Art. 92a93) 1Les pensions sont des institutions qui hébergent des personnes
@@ -2151,12 +1993,12 @@ LAMal.
 Elles peuvent également accueillir des personnes plus jeunes dont l'état de
 santé, physique ou psychique, exige une prise en charge socio-hôtelière et/ou
 un encadrement psycho-éducatif.
-4
-
 Le Conseil d’Etat est compétent pour régler le financement et l’hébergement
 en pension, sous forme de contrat de prestations, en application analogique de
 la loi sur le financement des établissements médico-sociaux (LFinEMS), du 28
 septembre 201094).
+4
+
 c) appartements
 avec
 encadrement
@@ -2187,25 +2029,15 @@ avec
 
 RS 831.10
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 septembre 2015 (FO 2015 N°
-er
-42) avec effet au 1 décembre 2015
-93)
-Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 29 mai 2012 (FO 2012
-er
-N° 23) avec effet au 1 janvier 2013
-94)
-RSN 832.30
-95)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 29 mai 2012 (FO 2012 N° 23) avec
-er
-er
-effet au 1 janvier 2013 et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1
+42) avec effet au 1er décembre 2015
+93) Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 29 mai 2012 (FO 2012
+N° 23) avec effet au 1er janvier 2013
+94) RSN 832.30
+95) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 29 mai 2012 (FO 2012 N° 23) avec
+effet au 1er janvier 2013 et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er
 décembre 2015
-96)
-er
-Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013 et modifié par
-er
-L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+96) Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013 et modifié par
+L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 92)
 
 25
@@ -2277,26 +2109,15 @@ traitent des personnes dont l'état de santé physique, psychique ou mentale
 
 97)
 
-er
-
-Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013 et modifié par
-er
-L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-98)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 28 septembre 2010 (RSN 832.30;
-er
-FO 2010 N° 41) avec effet au 1 janvier 2013
-99)
-er
-Abrogé par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
+Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013 et modifié par
+L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+98) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 28 septembre 2010 (RSN 832.30;
+FO 2010 N° 41) avec effet au 1er janvier 2013
+99) Abrogé par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
 2013
-100)
-er
-Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013
-101)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-102)
-Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
+100) Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013
+101) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+102) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
 
 26
 
@@ -2358,29 +2179,19 @@ mission de prendre en charge des accouchements présumés sans
 complications sur un mode ambulatoire ou en permettant un hébergement post
 partum.
 
-103)
+103) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
 
-Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
 janvier 2008 (RSN 802.310; FO 2008 N° 11)
-104)
-Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
+104) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
+
 janvier 2008 (RSN 802.310; FO 2008 N° 11) et L du 27 septembre 2011 (FO 2011 N° 41)
-er
-avec effet au 1 janvier 2012
-105)
-Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
-106)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-107)
-Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
-108)
-Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
-109)
-er
-Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012
-110)
-er
-Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012
+avec effet au 1er janvier 2012
+105) Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
+106) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+107) Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
+108) Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
+109) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
+110) Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1er janvier 2012
 
 27
 
@@ -2409,7 +2220,7 @@ En général
 
 Art. 105112) 1Le financement des institutions de santé au sens des articles 77
 et suivants est réglé par la présente loi, sous réserve de:
-a) la loi sur l'Hôpital neuchâtelois (LHNE), du 1er novembre 2016;
+a) la loi sur le Réseau hospitalier neuchâtelois (LRHNe), du 19 février 2019;
 b) la loi portant constitution d’un établissement de droit public pour le maintien
 à domicile (NOMAD – Neuchâtel organise le maintien à domicile), du 6
 septembre 2006;
@@ -2440,31 +2251,17 @@ Art. 105b116) 1Dans des cas exceptionnels, les prestations fournies par
 l'entourage en vue de favoriser le maintien à domicile peuvent donner lieu au
 versement d'une aide financière.
 
-111)
+111) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+112) Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012, L du
 
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-er
-Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
-er
-er
-2013, L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012 et L du 1
-er
-novembre 2016 (RSN 802.4; FO 2016 N° 46) avec effet au 1 mars 2017
-113)
-RSN 802.310
-114)
-er
-Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
-er
-2011 et A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 janvier 2011
-115)
-RS 832.112.31
-116)
-er
-Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012 et L du
-er
-29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013
-112)
+1er novembre 2016 (RSN 802.4; FO 2016 N° 46) avec effet au 1 er mars 2017 et L du 19
+février 2019 (RSN 802.4; FO 2019 N° 10) avec effet au 1 er novembre 2019
+113) RSN 802.310
+114) Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+2011 et A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 er janvier 2011
+115) RS 832.112.31
+116) Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012 et L du
+29 mai 2012 (FO 2012 N° 23) avec effet au 1er janvier 2013
 
 28
 
@@ -2473,15 +2270,15 @@ er
 
 Le Conseil d'Etat définit ces prestations ainsi que les conditions et les
 modalités du versement de l'aide financière.
-3
-
 NOMAD statue sur les demandes d’aide financière.
 
-4
+3
 
 La décision peut faire l’objet d’un recours au département puis auprès du
 Tribunal administratif conformément à la loi sur la procédure et la juridiction
 administrative (LPJA), du 27 juin 1979117).
+4
+
 Prestations
 d'intérêt général
 
@@ -2539,18 +2336,10 @@ pour soutenir l'activité régulière.
 
 Il fixe les conditions d'octroi.
 
-117)
-
-RSN 152.130
-er
-Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012
-119)
-er
-Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-120)
-er
-Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-118)
+117) RSN 152.130
+118) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
+119) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+120) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
 
 29
 
@@ -2612,18 +2401,11 @@ avec des principes actifs connus par une pharmacie publique ou une
 pharmacie d'hôpital et qui sont destinés à une personne ou à un cercle de
 personnes déterminé;
 i) Pro-pharmacie: le transfert ou la mise à disposition par un-e médecin ou une médecin-dentiste, rémunéré-e ou non, d'un médicament prêt à l'emploi
-121)
+121) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+122) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+123) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 25 janvier 2005 (FO 2005 N° 10)
 
-er
-
-Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-er
-Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-123)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 25 janvier 2005 (FO 2005 N° 10)
-er
-avec effet au 1 juin 2005
-122)
+avec effet au 1er juin 2005
 
 30
 
@@ -2696,21 +2478,13 @@ a) le destinataire du médicament est bien le détenteur de l'ordonnance
 médicale;
 b) l'ordonnance médicale a été vérifiée afin de prévenir toute interaction
 indésirable avec d'autres médicaments remis au destinataire;
-124)
-
-Abrogé par L du 24 février 2004 (FO 2004 N° 20)
-Abrogé par L du 24 février 2004 (FO 2004 N° 20)
-126)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-127)
-RS 812.21
-128)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-129)
-Introduit par L du 24 février 2004 (FO 2004 N° 20)
-130)
-Introduit par L du 24 février 2004 (FO 2004 N° 20)
-125)
+124) Abrogé par L du 24 février 2004 (FO 2004 N° 20)
+125) Abrogé par L du 24 février 2004 (FO 2004 N° 20)
+126) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+127) RS 812.21
+128) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+129) Introduit par L du 24 février 2004 (FO 2004 N° 20)
+130) Introduit par L du 24 février 2004 (FO 2004 N° 20)
 
 31
 
@@ -2777,17 +2551,12 @@ droit de remise de la personne responsable de la fabrication (art. 25 LPTh) et
 qui sont destinés à être remis aux clients de l'établissement. Ces produits sont
 désignés sous le nom de spécialités de comptoir. Ils doivent être soumis à
 l'autorisation préalable du pharmacien cantonal avant leur mise sur le marché.
-131)
+131) Introduit par L du 4 novembre 2008 (FO 2008 N° 52)
+132) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
 
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
-er
-avec effet au 1 juin 2005 et L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec
-er
-effet au 1 janvier 2013
-133)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-132)
+avec effet au 1er juin 2005 et L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec
+effet au 1er janvier 2013
+133) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 
 32
 
@@ -2825,24 +2594,24 @@ cantonal.
 
 Les ordonnances falsifiées sont remises au pharmacien
 
-2
-
 Afin d’empêcher l'utilisation d'ordonnances falsifiées contenant la prescription
 d'un médicament soumis à la loi fédérale sur les stupéfiants et les substances
 psychotropes (LStup), du 3 octobre 1951137), le pharmacien cantonal peut,
 après vérification, communiquer aux pharmaciens et/ou aux médecins du
 canton l’identité, l’adresse et la date de naissance du patient figurant sur une
 ordonnance falsifiée, de même que les médicaments prescrits.
-3
+2
 
 Les destinataires de l’information ne peuvent utiliser les données à d’autres
 fins que celles d’empêcher l’utilisation d’ordonnances falsifiées contenant la
 prescription d'un médicament au sens de l'alinéa 2.
-4
+3
 
 Lorsqu’il existe de fortes suspicions que la personne utilise des ordonnances
 falsifiées en dehors du canton, le pharmacien cantonal peut transmettre ces
 informations aux autorités compétentes d’autres cantons.
+4
+
 5
 
 La Convention intercantonale relative à la protection des données et à la
@@ -2865,19 +2634,13 @@ l'intéressé aux médicaments psychotropes et stimulants.
 Si l'abus est dangereux pour autrui, le consentement du patient n'est pas
 nécessaire.
 
-134)
+134) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+135) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+136) Abrogé par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 30 novembre 2015 (FO
 
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-136)
-Abrogé par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 30 novembre 2015 (FO
-er
-2015 N° 42) avec effet au 1 décembre 2015
-137)
-RS 812.121
-138)
-RSN 150.30
-135)
+2015 N° 42) avec effet au 1er décembre 2015
+137) RS 812.121
+138) RSN 150.30
 
 33
 
@@ -2890,11 +2653,11 @@ Principe
 Art. 116a140) 1Le Conseil d'Etat exerce la haute surveillance sur l'organisation
 et la coordination de la prise en charge des soins préhospitaliers dans le
 canton.
-2
-
 Il informe le Grand Conseil sur l’organisation de la prise en charge des soins
 préhospitaliers une fois par législature, dans le cadre du rapport, au sens de
 l’article 83, alinéa 4.
+2
+
 Centrale
 d'alarme et
 d'engagement
@@ -2943,25 +2706,13 @@ et au service sanitaire coordonné:
 a) les institutions relevant de la présente loi, avec leur personnel et l'ensemble
 de leurs moyens;
 
-139)
+139) Teneur selon L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
+140) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014 et modifié par
 
-er
-
-Teneur selon L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
-er
-Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014 et modifié par
-er
-L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
-141)
-er
-Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
-142)
-er
-Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
-143)
-er
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-140)
+L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+141) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
+142) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
+143) Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 
 34
 
@@ -3033,24 +2784,14 @@ sont pas de la compétence d'une autre autorité.
 
 Les coûts de ces mesures sont à la charge des personnes responsables.
 
-144)
+144) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+145) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 4 novembre 2008 (FO 2008 N°
 
-er
-
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 4 novembre 2008 (FO 2008 N°
-er
-er
-52) avec effet au 1 avril 2009 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1
+52) avec effet au 1er avril 2009 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er
 janvier 2011
-146)
-RS 312.1
-147)
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009 et L du 2
-er
-novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-145)
+146) RS 312.1
+147) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 2
+novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 
 35
 
@@ -3129,16 +2870,10 @@ Lorsqu'une procédure disciplinaire est en cours, le département peut, à titre
 de mesure provisionnelle, limiter l'autorisation, l'assortir de charges ou la
 retirer.
 
-148)
-149)
+148) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+149) Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
 
 36
-
-er
-
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
 
 800.1
 4
@@ -3202,28 +2937,14 @@ Art. 125 Les personnes autorisées à exercer une profession ou à exploiter
 une institution soumise à la présente loi sont assujetties aux dispositions de
 celle-ci dès son entrée en vigueur.
 
-150)
+150) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+151) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+152) Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et modifié par
 
-er
-
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-152)
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009 et modifié par
-er
-L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-153)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-154)
-er
-Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
-155)
-er
-Introduit par L du 29 septembre 2015 (FO 2010 N° 42) avec effet au 1 janvier 2015
-151)
+L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+153) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+154) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+155) Introduit par L du 29 septembre 2015 (FO 2010 N° 42) avec effet au 1er janvier 2015
 
 37
 
@@ -3290,26 +3011,15 @@ Sont abrogés dès l'entrée en vigueur de la présente loi:
 
 a) l'article 31 du code pénal neuchâtelois, du 20 novembre 1940164);
 b) abrogée;
-156)
-
-RSN 832.30
-Texte inséré dans ladite loi
-158)
-Texte inséré dans ladite loi
-159)
-Texte inséré dans ladite loi
-160)
-Texte inséré dans ladite loi
-161)
-Texte inséré dans ladite loi
-162)
-Texte inséré dans ladite loi
-163)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-164)
-RSN 312.0
-157)
+156) RSN 832.30
+157) Texte inséré dans ladite loi
+158) Texte inséré dans ladite loi
+159) Texte inséré dans ladite loi
+160) Texte inséré dans ladite loi
+161) Texte inséré dans ladite loi
+162) Texte inséré dans ladite loi
+163) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+164) RSN 312.0
 
 38
 
@@ -3359,23 +3069,14 @@ Article premier En dérogation à l'alinéa 2 des dispositions finales de la
 modification du 10 avril 2013, le Conseil d'Etat rédigera, d'ici fin 2016, un
 rapport rendant compte notamment de la faisabilité et de l'opportunité de
 confier à un organisme du canton la gestion d'une centrale sanitaire d'alarme
-165)
-
-RLN II 812
-RLN II 379
-167)
-RLN III 24
-168)
-RLN I 663
-169)
-RLN II 386
-170)
-FO 2012 N° 23
-171)
-FO 2013 N° 18
-172)
-FO 2015 N° 42
-166)
+165) RLN II 812
+166) RLN II 379
+167) RLN III 24
+168) RLN I 663
+169) RLN II 386
+170) FO 2012 N° 23
+171) FO 2013 N° 18
+172) FO 2015 N° 42
 
 39
 
