@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.116"
 title: "Verordnung über die Mehrwertabgabe"
 lang: "de"
-version: "2018-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.116/versions/2640/show_as_json"
+version: "2019-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.116/versions/2765/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1789"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Mehrwertabgabe
 
 (Mehrwertabgabeverordnung, MWAV)
 
-Vom 15.03.2017 (Stand 01.09.2018)
+Vom 15.03.2017 (Stand 01.11.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,10 @@ beschliesst:
 
 ###### § 1 Bagatellfälle
 
-<sup>1</sup> Der Gemeinderat sieht von der Verfügung einer Mehrwertabgabe ab, wenn die neu zonierte Grundstücksfläche nicht grösser ist als 80 m² oder die Mehrwertabgabe weniger als Fr. 5'000.– beträgt. \*
+<sup>1</sup> Der Gemeinderat sieht von der Verfügung einer Mehrwertabgabe ab, wenn \*
+
+- a) \* die Mehrwertabgabe weniger als Fr. 5'000.– beträgt oder
+- b) \* die neu zonierte Grundstücksfläche nicht grösser ist als 80 m² und der Mehrwert unter Fr. 100'000.– liegt.
 
 <sup>2</sup> Erfolgen Aus- und Einzonungen auf demselben Grundstück und im Rahmen derselben Änderung der Nutzungsplanung, wird eine Mehrwertabgabe nur erhoben, soweit sich die der Bauzone zugewiesene Grundstücksfläche gesamthaft vergrössert hat. \*
 
@@ -134,6 +137,9 @@ Trivigno
 | 27.06.2018 | 01.09.2018 | § 1 Abs. 2 | eingefügt | 2018/5-04 |
 | 27.06.2018 | 01.09.2018 | § 4 Abs. 1 | geändert | 2018/5-04 |
 | 27.06.2018 | 01.09.2018 | § 11 | eingefügt | 2018/5-04 |
+| 11.09.2019 | 01.11.2019 | § 1 Abs. 1 | geändert | 2019/6-08 |
+| 11.09.2019 | 01.11.2019 | § 1 Abs. 1, lit. a) | eingefügt | 2019/6-08 |
+| 11.09.2019 | 01.11.2019 | § 1 Abs. 1, lit. b) | eingefügt | 2019/6-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -141,6 +147,9 @@ Trivigno
 |---|---|---|---|---|
 | Erlass | 15.03.2017 | 01.05.2017 | Erstfassung | 2017/4-09 |
 | § 1 Abs. 1 | 27.06.2018 | 01.09.2018 | geändert | 2018/5-04 |
+| § 1 Abs. 1 | 11.09.2019 | 01.11.2019 | geändert | 2019/6-08 |
+| § 1 Abs. 1, lit. a) | 11.09.2019 | 01.11.2019 | eingefügt | 2019/6-08 |
+| § 1 Abs. 1, lit. b) | 11.09.2019 | 01.11.2019 | eingefügt | 2019/6-08 |
 | § 1 Abs. 2 | 27.06.2018 | 01.09.2018 | eingefügt | 2018/5-04 |
 | § 4 Abs. 1 | 27.06.2018 | 01.09.2018 | geändert | 2018/5-04 |
 | § 11 | 27.06.2018 | 01.09.2018 | eingefügt | 2018/5-04 |
