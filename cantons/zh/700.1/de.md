@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/130515/de"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/130519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ kommunalen Erlasse.
 3 Als ausführende Verfügungen gelten alle andern Gesetzesanwendungen.
 4 . . .58
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 1
 
@@ -134,7 +134,7 @@ lagen und die Ziele der räumlichen Entwicklung ihres Gebietes und
 behandeln die Vorlagen zu den regionalen Richtplänen aufgrund von
 Initiativen, von Anträgen ihres Vorstandes oder von Aufträgen der
 zuständigen Direktion33.
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 3
 
@@ -221,7 +221,7 @@ b. Verkehrsplan,
 c. Versorgungsplan,
 d. Plan der öffentlichen Bauten und Anlagen.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 5
 
@@ -315,7 +315,7 @@ e. das Gesundheitswesen,
 f. die Erholung und den Sport.
 §§ 27−29.25
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 7
 
@@ -396,7 +396,7 @@ Staat heimzuschlagen.
 2 Beiden Parteien steht dabei das Ausdehnungsrecht nach dem
 Gesetz betreffend die Abtretung von Privatrechten8 zu.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 9
 
@@ -478,7 +478,7 @@ nicht von Waldareal erfasste Gemeindebann rechtsverbindlich in Bauzonen, Erholun
 3 Ferner können ergänzende Landwirtschaftszonen, namentlich im
 Siedlungsgebiet, festgesetzt werden.26
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 11
 
@@ -538,9 +538,10 @@ e. Anordnungen zur Erleichterung der Nutzung von Sonnenenergie,
 f. die offene und die geschlossene Bauweise mit der Gesamtlänge
 und der zustimmungsfreien Bautiefe beim Grenzbau.
 3 Für Kleinbauten oder Anbauten kann von den kantonalen Mindestabständen abgewichen und der Grenzbau erleichtert werden.
-§ 49 a.26, 59 1 Soweit der kantonale oder regionale Siedlungsplan 2. Besonderes
-keine Festlegungen bezüglich der baulichen Dichte enthält, sind in der
-Regel folgende minimale Ausnützungsziffern oder entsprechende andere Ausnützungsbestimmungen vorzusehen:
+§ 49 a.26, 59 1 Soweit der kantonale oder regionale Siedlungsplan 2. Ausnützung,
+keine Festlegungen bezüglich der baulichen Dichte enthält, sind in der Bau- und 61
+Regel folgende minimale Ausnützungsziffern oder entsprechende an- Nutzweise
+dere Ausnützungsbestimmungen vorzusehen:
 bei eingeschossigen Zonen
 20%
 bei zweigeschossigen Zonen
@@ -560,16 +561,16 @@ Geschosse die Nutzung zu Wohnzwecken oder gewerblichen Zwecken
 zugelassen, vorgeschrieben oder beschränkt werden und für gewerbliche Nutzungen sowie Familienwohnungen mit vier und mehr Zimmern eine erhöhte Nutzungsziffer festgesetzt werden. In Kern-, Quartiererhaltungs- und Zentrumszonen kann für geeignete Lagen überdies
 bestimmt werden, dass im Erdgeschoss nur Läden und Gaststätten
 zulässig sind.
-§ 50.59 1 Kernzonen umfassen schutzwürdige Ortsbilder, wie Stadt- III. Kernzonen
-und Dorfkerne oder einzelne Gebäudegruppen, die in ihrer Eigenart
-erhalten oder erweitert werden sollen.27
-2 Die Bau- und Zonenordnung kann das Bauen auf die Strassengrenze, die Verkehrsbaulinie oder bestehende Baufluchten und, unter
-Wahrung schutzwürdiger nachbarlicher Interessen, an die Grundstückgrenze vorschreiben, das Bauen bis auf die Strassengrenze gestatten
-sowie die Stellung und die Höhenlage der Bauten sonst näher ordnen.
-Nutzungsziffern sind nur zulässig, soweit sie dem Zonenzweck nicht
-zuwiderlaufen.27
+§ 49 b.60 1 Führen Zonenänderungen, Sonderbauvorschriften oder 3. Preisgünstiger
+Gestaltungspläne zu erhöhten Ausnützungsmöglichkeiten, kann für Wohnraum
+ganze Zonen, gebietsweise oder für einzelne Geschosse, die ganz oder
+teilweise für Wohnzwecke bestimmt sind, ein Mindestanteil an preisgünstigem Wohnraum festgelegt werden.
+2 Die höchstzulässigen Mietzinse für preisgünstigen Wohnraum
+orientieren sich an den Investitionskosten, den laufenden Kosten, den
+Rückstellungen für Erneuerung, den Abschreibungen und einer angemessenen Rendite. Die Mietzinse sind dauerhaft zu sichern. Der Regierungsrat regelt die Einzelheiten in der Verordnung.
+3 Die Gemeinden erlassen Bestimmungen zur angemessenen Belegung der Wohnräume.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 13
 
@@ -577,6 +578,15 @@ zuwiderlaufen.27
 
 Planungs- und Baugesetz (PBG)
 
+III. Kernzonen
+
+§ 50.59 1 Kernzonen umfassen schutzwürdige Ortsbilder, wie Stadtund Dorfkerne oder einzelne Gebäudegruppen, die in ihrer Eigenart
+erhalten oder erweitert werden sollen.27
+2 Die Bau- und Zonenordnung kann das Bauen auf die Strassengrenze, die Verkehrsbaulinie oder bestehende Baufluchten und, unter
+Wahrung schutzwürdiger nachbarlicher Interessen, an die Grundstückgrenze vorschreiben, das Bauen bis auf die Strassengrenze gestatten
+sowie die Stellung und die Höhenlage der Bauten sonst näher ordnen.
+Nutzungsziffern sind nur zulässig, soweit sie dem Zonenzweck nicht
+zuwiderlaufen.27
 3 Die Bau- und Zonenordnung kann besondere Vorschriften über
 die Masse und die Erscheinung der Bauten enthalten; dabei sind, soweit
 und sofern die Eigenart der bestehenden Überbauung es rechtfertigt
@@ -609,27 +619,21 @@ dieser Nutzweise zugerechnet werden auch Arbeitsräume, die mit
 einer Wohnung zusammenhängen und in einem angemessenen Verhältnis zur eigentlichen Wohnfläche stehen.23
 2 . . .25
 3 Mässig störende Betriebe sind gestattet, wo die Bau- und Zonenordnung sie zulässt; stark störende und solche, die unverhältnismässigen Verkehr auslösen, sind unzulässig.27
-§§ 53−55.25
-
-VI. Industrieund Gewerbezonen
-1. Nutzweise
-
-§ 56.27 1 Industrie- und Gewerbezonen sind in erster Linie für die
-Ansiedlung industrieller und gewerblicher Betriebe der Produktion,
-der Gütergrossverteilung, der Lagerhaltung und des Transports bestimmt.
-
 14
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
+§§ 53−55.25
+§ 56.27 1 Industrie- und Gewerbezonen sind in erster Linie für die VI. IndustrieAnsiedlung industrieller und gewerblicher Betriebe der Produktion, und Gewerbeder Gütergrossverteilung, der Lagerhaltung und des Transports be- zonen
+1. Nutzweise
+stimmt.
 2 Zulässig sind ferner betriebs- und unternehmenszugehörige Verwaltungs-, Forschungs- und technische Räume, Wohlfahrtseinrichtungen, in ausgedehnten oder abgelegenen Industriezonen auch kleinere
 Läden für den täglichen Bedarf und sonstige den Beschäftigten nützliche Dienstleistungsgewerbe.
 3 Die Bau- und Zonenordnung kann auch Handels- und Dienstleistungsgewerbe zulassen; aus planerischen oder infrastrukturellen Gründen kann sie bestimmte Betriebsarten ausschliessen.
 4 Wohnungen für standortgebundene Betriebsangehörige sind gestattet; für vorübergehend angestellte Personen kann die Bau- und
 Zonenordnung provisorische Gemeinschaftsunterkünfte zulassen.
-
 § 57.27 Die Bau- und Zonenordnung kann Industrie- und Gewerbe- 2. Schutz gegen
 zonen unterschiedlicher Einwirkungen ausscheiden. Dabei kann sie Einwirkungen
 Betriebe, die unverhältnismässigen Verkehr auslösen, stark störenden
@@ -651,30 +655,32 @@ auszuscheiden, die für die Erholung der Bevölkerung nötig sind.
 2 Der Freihaltezone können ferner Flächen zugewiesen werden,
 die ein Natur- und Heimatschutzobjekt bewahren oder der Trennung
 und Gliederung der Bauzonen dienen.
-§ 62.27 1 Für Bauten und Anlagen, für die Rechte der Grund- B. Rechtseigentümer, für den Rückgriff auf andere Gemeinden und für das Zug- wirkungen
-recht der Gemeinden gelten hinsichtlich Inhalt und Verfahren die I. Im
-Allgemeinen
-gleichen Bestimmungen wie bei übergeordneten Freihaltezonen.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 15
 
 700.1
+B. Rechtswirkungen
+I. Im
+Allgemeinen
 
 Planungs- und Baugesetz (PBG)
 
+§ 62.27 1 Für Bauten und Anlagen, für die Rechte der Grundeigentümer, für den Rückgriff auf andere Gemeinden und für das Zugrecht der Gemeinden gelten hinsichtlich Inhalt und Verfahren die
+gleichen Bestimmungen wie bei übergeordneten Freihaltezonen.
 2 In der Erholungszone sind nur die den Vorgaben der Richtplanung entsprechenden Bauten und Anlagen zulässig; die Gemeinden
 erlassen die nötigen Bauvorschriften.
-
 § 63.25
+
 II. Vorkaufsrecht
 
 § 64. 1 Unter Vorbehalt von Absatz 4 steht der Gemeinde oder
 dem Kanton an Grundstücken und Grundstückteilen in der Freihalteoder Erholungszone zu den Bedingungen des jeweiligen Käufers ein
 unbefristetes, in jedem Verkaufsfall gültiges gesetzliches Vorkaufsrecht zu, das vertraglichen Vorkaufsrechten vorgeht. Es ist im Grundbuch anzumerken.27
 2 Das Vorkaufsrecht kann nicht ausgeübt werden, wenn
-a.27 der Grundstückteil in der Freihalte- oder Erholungszone zum
+27
+a. der Grundstückteil in der Freihalte- oder Erholungszone zum
 Umschwung eines überbauten Grundstücks gehört und zusammen mit diesem erworben wird;
 b. der Erwerber das Grundstück selbst landwirtschaftlich bewirtschaften will. Der Gemeinde steht jedoch ein auf zehn Jahre seit
 Übertragung des Eigentums befristetes Kaufsrecht zu den Bedingungen des seinerzeitigen Kaufvertrags zu, das ausgeübt werden
@@ -693,8 +699,6 @@ Rechtswirkung
 § 65. 1 Die Reservezone umfasst Flächen, deren Nutzung noch
 nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später
 zugelassen werden soll.27
-2 Bauten und Anlagen sind nur nach Art. 24 RPG16 zulässig. Sie
-dürfen zudem der in den Richtplänen vorgesehenen Zweckbestimmung nicht zuwiderlaufen.27
 
 16
 
@@ -702,6 +706,8 @@ Planungs- und Baugesetz (PBG)
 
 700.1
 
+2 Bauten und Anlagen sind nur nach Art. 24 RPG16 zulässig. Sie
+dürfen zudem der in den Richtplänen vorgesehenen Zweckbestimmung nicht zuwiderlaufen.27
 3 Für Bauten und Anlagen besteht kein Erschliessungsanspruch
 gegenüber dem Gemeinwesen; vorbehalten bleiben besondere Bestimmungen. Gleiches gilt für die Inanspruchnahme öffentlicher Versorgungs- und Erschliessungsanlagen.
 4 Eigentümer von Grundstücken in Reservezonen haben einen Anspruch auf Überprüfung der Bauzonendimensionierung, der frühestens acht Jahre nach der Festsetzung oder Revision des Zonenplans
@@ -729,9 +735,8 @@ beachten:55
 a. Beziehung zum Ortsbild sowie zur baulichen und landschaftlichen
 Umgebung,
 b. kubische Gliederung und architektonischer Ausdruck der Gebäude,
-c. Lage, Zweckbestimmung, Umfang und Gestaltung der Umgebungsanlagen,
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 17
 
@@ -739,6 +744,7 @@ c. Lage, Zweckbestimmung, Umfang und Gestaltung der Umgebungsanlagen,
 
 Planungs- und Baugesetz (PBG)
 
+c. Lage, Zweckbestimmung, Umfang und Gestaltung der Umgebungsanlagen,
 d. Wohnlichkeit und Wohnhygiene,
 e. Versorgungs- und Entsorgungslösung,
 f. Art und Grad der Ausrüstung.
@@ -784,7 +790,6 @@ G. Terrassenund ähnliche
 
 § 77.27 Die Bau- und Zonenordnung kann für Terrassen- und ähnliche Überbauungen Bestimmungen aufstellen, die von den normalen
 Zonenvorschriften abweichen.
-
 18
 
 Planungs- und Baugesetz (PBG)
@@ -820,7 +825,7 @@ Grundlage nur erteilt werden, wenn die entsprechende Überbauung
 des ganzen Gebiets oder näher zu umschreibender Teilgebiete rechtlich gesichert ist.
 3 Wird auf die eingeräumte Überbauungsmöglichkeit verzichtet,
 finden die Vorschriften der allgemeinen Bau- und Zonenordnung Anwendung.
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 19
 
@@ -904,7 +909,7 @@ anderer Planungsträger voraus, sind diese rechtzeitig anzuhören.
 unter den gleichen Voraussetzungen kann er diese Pflicht räumlich
 oder sachlich beschränken.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 21
 
@@ -994,7 +999,7 @@ tungen und Industriegeleise beziehen sich auf die projizierte Fassadenlinie.
 2 Vorspringende Gebäudeteile müssen entschädigungslos beseitigt
 werden, sobald die Ausführung des Werks oder der Anlage, wofür die
 Baulinie festgesetzt worden ist, dies erfordert.
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 23
 
@@ -1083,7 +1088,7 @@ Ausbau nicht mehr vorsieht.
 E. Ski- und Schlittellinien
 § 111. 1 Die Ski- und Schlittellinien dienen der Sicherung von Ski- Zweck
 und Schlittelabfahrten.
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 25
 
@@ -1176,7 +1181,7 @@ Eintritt seiner Rechtskraft nicht der entsprechende Richtplan ergänzt
 und ein Werkplan festgesetzt oder das Enteignungsverfahren eingeleitet wird.
 2 . . .25
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 27
 
@@ -1266,7 +1271,7 @@ aufgestellt.
 2 Für die Durchführung der Quartierplanverfahren kann der Gemeindevorstand57 eine Quartierplankommission bestellen, der auch ausserhalb der Gemeinde wohnhafte Sachverständige angehören können.
 §§ 131−136.25
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 29
 
@@ -1354,7 +1359,7 @@ Gemeinwesen
 dem entsprechenden Werkträger zugeteilt.
 I. Verkehrsund Versorgungsflächen
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 31
 
@@ -1437,7 +1442,7 @@ gereicht werden.
 Vorprüfung
 3 Die Vorprüfung erfolgt innert zwei Monaten.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 33
 
@@ -1532,7 +1537,7 @@ Vorschriften und keine öffentlichen Interessen verletzt werden.
 für die Planausarbeitung gebunden. Der von ihnen aufgestellte Quartierplan bedarf der Zustimmung aller Grundeigentümer des Beizugsgebiets. Werden damit beschränkte dingliche Rechte Dritter geändert,
 ist auch deren Zustimmung nötig.
 4 Auf Begehren eines Beteiligten oder nach Ablauf einer angesetzten Frist führt der Gemeindevorstand57 das Verfahren unter Berücksichtigung der Vorarbeiten fort.
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 35
 
@@ -1625,7 +1630,7 @@ Baukosten von den Gesuchstellern vorgeschossen worden sind. Die
 Eigentümer überbauter Grundstücke sind für die entsprechende Fläche
 zur sofortigen Beteiligung an den Kosten verpflichtet.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 37
 
@@ -1713,7 +1718,7 @@ oder angemessene Abschlagszahlungen verlangen.
 3 Die Schlussabrechnung ist schriftlich mitzuteilen.
 4 Schuldner ist der jeweilige Eigentümer des Grundstücks.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 39
 
@@ -1804,7 +1809,7 @@ gelten die Bestimmungen über den Gestaltungsplan und über den amtlichen Quarti
 oder durch den Gemeindevorstand57 von Amtes wegen eingeleitet.
 § 191. 1 Die Gesamterneuerung bezweckt eine Neuüberbauung C. Gegenstand
 des erfassten Gebiets; sie kann nur angeordnet werden, wenn eine Teilerneuerung keine günstige Gesamtwirkung erwarten lässt.
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 41
 
@@ -1894,7 +1899,7 @@ werden, an der der Heimschlagende beteiligt ist.
 auf eine Auseinandersetzung über die Heimschlagsentschädigung in
 die Rechtsstellung des Heimschlagenden ein.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 43
 
@@ -1979,7 +1984,7 @@ wird.
 fahren und mit gleichen Rechtswirkungen auch ohne Inventarisierung Inventar
 angeordnet werden.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 45
 
@@ -2061,7 +2066,7 @@ Natur- und Heimatschutzes im Rahmen des Budgets.
 3 In besonderen Fällen kann der Regierungsrat Gemeinden zusätzlich Subventionen bis zu 30% der beitragsberechtigten Ausgaben
 gewähren.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 47
 
@@ -2151,7 +2156,7 @@ tungen und Betriebsflächen darf nicht in einer nach den Umständen
 übermässigen Weise auf die Umwelt eingewirkt werden.
 3 Schärfere oder mildere planungsrechtliche Vorschriften, insbesondere für industrielle und gewerbliche Betriebe, bleiben vorbehalten.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 49
 
@@ -2253,7 +2258,7 @@ liche Baureife nur noch geltend gemacht werden, soweit die rechtzeitig
 erlassene Festlegung wegen Rechtsmitteln noch nicht in Kraft gesetzt
 werden kann.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 51
 
@@ -2335,7 +2340,7 @@ Einheiten für Menschen mit Behinderungen zugänglich sein. Das Innere der einze
 Geschossfläche, die einer arbeitsplatzintensiven Nutzung dient, müssen für Menschen mit Behinderungen zugänglich und im Innern an
 deren Bedürfnisse anpassbar sein.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 53
 
@@ -2432,7 +2437,7 @@ in nützlicher Entfernung davon liegen.
 2 Sie müssen auch unter Berücksichtigung eines künftigen Strassenausbaus verkehrssicher angelegt sein; in Strassenabstandsbereichen dürfen Pflichtplätze nur liegen, wenn die spätere Verlegung auf Kosten
 des Pflichtigen möglich ist und rechtlich gesichert wird.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 55
 
@@ -2506,7 +2511,7 @@ aufstellen.26
 und Einkaufszentren, sind Sammeleinrichtungen zu erstellen und zu
 betreiben, die auch Kunden zur Verfügung stehen.26
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 57
 
@@ -2589,7 +2594,7 @@ durch Abschlüsse umgrenzt sind, werden nicht angerechnet.
 4 Wird die Konstruktionsstärke der Fassade und des Dachs aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem
 Mass zu berücksichtigen.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 59
 
@@ -2674,7 +2679,7 @@ keine Öffnungen gegen Nachbargrundstücke aufweisen, keinen Abstandsvorschrifte
 vorgeschrieben oder erlaubt ist, die im Abstand von 3,5 m parallel zur Gebäude
 Grenze verlaufende Linie nicht überschreiten.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 61
 
@@ -2762,7 +2767,7 @@ Berechnung
 behalt der Bestimmungen über die Hochhäuser 25 m.
 I. Grundsatz
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 63
 
@@ -2854,7 +2859,7 @@ fassaden27
 2 Der Nachbar kann mangels abweichender privatrechtlicher Regelung solche Öffnungen seinerseits verbauen, es sei denn, das bisherige
 Recht habe einen Anspruch auf deren Fortbestand gegeben.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 65
 
@@ -2935,7 +2940,7 @@ terungen, Feuchtigkeit, schädliche Temperatureinflüsse und Brand- und Ausrüst
 gefahr fachgerecht zu schützen.
 2 Die Räume und Raumgruppen müssen zweckentsprechend ausgerüstet sein, insbesondere auch mit sanitären Einrichtungen.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 67
 
@@ -3024,7 +3029,7 @@ baurechtliche Bedeutung zukommt,
 c.27 den Abbruch von Gebäuden in Kernzonen,
 d.27 Anlagen, Ausstattungen und Ausrüstungen,
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 69
 
@@ -3110,7 +3115,7 @@ weiteren Instanzen, die eine baurechtliche Bewilligung zu erteilen
 haben, von solchen Begehren samt den darin vorgebrachten Einwendungen Kenntnis.
 3 Ein Einspracheverfahren wird nicht durchgeführt.30
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 71
 
@@ -3204,7 +3209,7 @@ E. Vereinfachtes Verfahren
 die Änderung bereits bewilligter Projekte kann durch die Verordnung Delegation
 das Bewilligungsverfahren vereinfacht oder durch ein Anzeigeverfahren ersetzt werden, wenn nach den Umständen keine Interessen von
 Nachbarn oder des Natur- und Heimatschutzes berührt werden können.
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 73
 
@@ -3296,7 +3301,7 @@ a. über Rekurse, die offensichtlich unzulässig, zurückgezogen oder
 sonstwie gegenstandslos geworden sind,
 b. in Fällen, in denen der Streitwert Fr. 20 000 nicht übersteigt.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 75
 
@@ -3395,7 +3400,7 @@ entscheiden sie innert sieben Monaten.
 § 339 b.50 Schadenersatzansprüche wegen rechtsmissbräuchlicher F. Schadenersatz
 und treuwidriger Erhebung eines Rechtsmittels sind nach dem jeweiligen Verfahrensrecht geltend zu machen.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 77
 
@@ -3499,7 +3504,7 @@ B. Ausnahmen
 meinden bleiben längstens bis zum Ablauf der Frist für die Einführung Gemeinderecht
 des neuen Rechts in Kraft.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 79
 
@@ -3597,7 +3602,7 @@ b. vollständige Zweckänderungen bei als schützenswert anerkannten
 Bauten und Anlagen.
 
 4. Abschnitt: Vollziehungsbestimmungen
-§ 359.44 1 Der Regierungsrat erlässt die erforderlichen Verordnun- Verordnungen
+§ 359.61 1 Der Regierungsrat erlässt die erforderlichen Verordnun- Verordnungen
 gen, insbesondere über
 a. die einheitliche Darstellung der Richt- und Nutzungsplanungen,
 b. die Staatsbeiträge an nachgeordnete Planungen,
@@ -3607,7 +3612,7 @@ e. die Verschärfung oder Milderung der Bauvorschriften für besondere Bauten un
 f. die Ausführung von Bauarbeiten,
 g. die Inanspruchnahme öffentlichen staatlichen Grundes für private
 Zwecke,
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 81
 
@@ -3624,8 +3629,9 @@ k. den Abstand von Mauern, Einfriedigungen und Pflanzungen von
 Strassen,
 l. das baurechtliche Verfahren,
 m. die kommunalen Erholungsflächen,
-n. den Natur- und Heimatschutz.
-2 Die Bestimmungen über die in lit. d, e, k, m und n genannten
+n. den Natur- und Heimatschutz,
+o. den preisgünstigen Wohnraum.
+2 Die Bestimmungen über die in lit. d, e, k, m, n und o genannten
 Sachverhalte bedürfen der Genehmigung durch den Kantonsrat.
 Richtlinien und
 Normalien
@@ -3681,7 +3687,7 @@ kommissionen
 2 Der Lohn und die übrigen Anstellungsbedingungen richten sich
 nach bisherigem Recht.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 83
 
@@ -3768,7 +3774,7 @@ In Kraft seit 1. Januar 1998 (OS 54, 290).
 seit 1. März 2003 (OS 58, 13).
 11
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 85
 
@@ -3835,8 +3841,12 @@ In Kraft seit 1. März 2017.
 58 Aufgehoben durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 59 Übergangsbestimmungen zur Änderung vom 14. September 2015. In Kraft seit
 1. März 2017 (siehe Anhang).
+60 Eingefügt durch G vom 28. Oktober 2013 (OS 74, 547; ABl 2013-06-21). In
+Kraft seit 1. November 2019.
+61 Fassung gemäss G vom 28. Oktober 2013 (OS 74, 547; ABl 2013-06-21). In
+Kraft seit 1. November 2019.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 87
 
@@ -3927,7 +3937,7 @@ der Gebäude; Lage, Zweckbestimmung, Umfang und Gestaltung der
 Freiflächen; Wohnlichkeit und Wohnhygiene; Versorgungs- und Entsorgungslösung; Art und Grad der Ausrüstung.27
 3 Arealüberbauungen können auch bereits überbaute Grundstücke
 umfassen, wenn die Überbauung als ganzes den Anforderungen genügt.27
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 89
 
@@ -4021,7 +4031,7 @@ ziffer
 gleichmässiger Aufteilung der gesamten zulässigen Ausnützung auf die
 zulässige Vollgeschosszahl ergäbe.27
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 91
 
@@ -4111,7 +4121,7 @@ schen bestimmt sind und deren grösste Höhe 4 m, bei Schrägdächern I. Besonde
 5 m, nicht übersteigt, in einem Abstand von 3,5 m von andern Gebäu- Gebäude
 den errichtet werden.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 93
 
@@ -4202,7 +4212,7 @@ Ebenen durchstossen.
 § 304. 1 Die lichte Mindesthöhe von Räumen, ausser solchen in Raumhöhe
 Einfamilienhäusern und bei vergleichbaren Wohnungsarten, beträgt
 2,4 m; in Kernzonen genügen 2,3 m.27
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 95
 
