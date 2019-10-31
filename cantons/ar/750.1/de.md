@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/750.1/versions/1027/show_as_json"
+version: "2019-11-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/750.1/versions/1279/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (kEnG)
 
-vom 24.09.2001 (Stand 01.01.2016)
+vom 24.09.2001 (Stand 01.11.2019)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -130,6 +130,12 @@ beschliesst:
 <sup>2</sup> Mit dem Nachweis ist zu belegen, dass die energierelevanten Vorschriften von Bund und Kanton eingehalten sind. Der Nachweis ist von den Bauenden zu unterzeichnen.
 
 <sup>3</sup> Die zuständige Behörde überprüft den Nachweis. Mit den entsprechenden Arbeiten darf erst begonnen werden, wenn die zuständige Behörde den Nachweis genehmigt hat.
+
+###### Art. 8a \* Systematische Verwendung des eidgenössischen Gebäudeidentifikators
+
+<sup>1</sup> Der Regierungsrat kann Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut sind, ermächtigen, den eidgenössischen Gebäudeidentifikator (EGID) zum Vollzug gesetzlicher Aufgaben systematisch zu verwenden.
+
+<sup>2</sup> Die systematische Verwendung ist an den Zweck der zu erfüllenden Aufgaben gebunden.
 
 # (2.) II. Grundsatz \*
 
@@ -392,6 +398,7 @@ Lf. Nr. / Abl. 761
 | 11.05.2015 | 01.01.2016 | Art. 18 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 20 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 20 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 29.10.2018 | 01.11.2019 | Art. 8a | eingefügt | 1369 / 2018, S. 1503 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -414,6 +421,7 @@ Lf. Nr. / Abl. 761
 | Art. 6 | 26.06.2006 | 01.10.2006 | Titel geändert | 943 / 2006, S. 122 |
 | Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 6 Abs. 4 | 26.06.2006 | 01.10.2006 | eingefügt | 943 / 2006, S. 122 |
+| Art. 8a | 29.10.2018 | 01.11.2019 | eingefügt | 1369 / 2018, S. 1503 |
 | Titel 2. | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 9 | 21.02.2011 | 01.01.2012 | Titel geändert | 1196 / 2011, S. 248 |
 | Art. 9 Abs. 2 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
