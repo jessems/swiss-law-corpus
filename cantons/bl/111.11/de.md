@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/13410/de"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/13412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Anmeldungs- und Registerverordnung (ARV)
-Vom 13. Mai 2014 (Stand 1. Oktober 2019)
+Vom 13. Mai 2014 (Stand 1. November 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -1097,6 +1097,16 @@ Inhalt geändert
 
 GS 2019.051
 
+22.10.2019
+
+01.11.2019
+
+Anhang II
+
+Inhalt geändert
+
+GS 2019.056
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -1663,6 +1673,16 @@ Inhalt geändert
 
 GS 2019.051
 
+Anhang II
+
+22.10.2019
+
+01.11.2019
+
+Inhalt geändert
+
+GS 2019.056
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -1734,7 +1754,7 @@ u. Todesdatum.
 
 1
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 Anhang II: Abfragerechte 1
 A.
@@ -1792,7 +1812,7 @@ GS 2015.027, 28.04.2015.
 
 2
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 A.1.3.4
 
@@ -1856,7 +1876,7 @@ GS 2017.061, 07.11.2017.
 
 3
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 A.2
 A.2.1
@@ -1918,7 +1938,7 @@ GS 2016.081, 20.12.2016.
 
 4
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 A.2.3.6
 
@@ -1992,7 +2012,7 @@ GS 2015.062, 27.10.2015.
 A.4.3
 A.4.3.1
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 Bereich Sicherheit 1 1
 Amt für Militär und Bevölkerungsschutz
@@ -2048,7 +2068,7 @@ GS 2015.075, 01.12.2015.
 
 6
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 A.4.5
 
@@ -2113,7 +2133,7 @@ GS 2018.040, 05.06.2018.
 
 7
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 A.4.6.6
 
@@ -2174,7 +2194,7 @@ GS 2014.103, 21.10.2014.
 
 8
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 A.5.2
 A.5.2.1
@@ -2237,7 +2257,7 @@ GS 2015.058, 29.09.2015.
 
 9
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 B.
 B.1
@@ -2275,14 +2295,22 @@ Protokollierung: vollständig
 C.1.2
 
 D.
+D.1 2
 
 Kantonsspital Baselland
+Patientenadministration
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle und die vorangegangenen 5 Jahre
+Zugängliche Daten: Merkmale gemäss Art. 6 Bst. a, b, d (ohne Wohnungsidentifikator), e (nur Amtlicher Name und Lediger Name), f, g, h (ohne Geburtsort), i, j, k
+(ohne Trennung und Auflösungsgrund), m, o, p, q, r und u RHG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
 
 E.
 E.1
 
 Psychiatrie Baselland
-Patientenadministration/-aufnahme 2
+Patientenadministration/-aufnahme 3
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen 10 Jahre
 Zugängliche Daten: Merkmale gemäss Art. 6 Bst. a, b, d (ohne Wohnungsidentifikator), e (ohne Aliasname und Anderer Name), f, g, h, i, j, k (ohne Auflösungsgrund),
@@ -2294,15 +2322,16 @@ F.
 
 Universitätskinderspital beider Basel
 
+GS 2017.052, 17.10.2017.
+GS 2019.056, 22.10.2019.
+3
+GS 2018.082, 11.12.2018.
 1
 2
 
-GS 2017.052, 17.10.2017.
-GS 2018.082, 11.12.2018.
-
 10
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 G.
 
@@ -2365,7 +2394,7 @@ GS 2018.030, 24.04.2018.
 
 11
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 J. 1
 J.1
@@ -2442,7 +2471,7 @@ L.8
 
 1
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 Kindergarten und Primarschule1
 Kindergarten und Primarschule (Webeinzelabfrage)
@@ -2496,7 +2525,7 @@ GS 2019.050, 17.09.2019.
 
 13
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 L.9
 
@@ -2568,7 +2597,7 @@ GS 2018.004, 23.01.2018.
 
 14
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 M.3
 M.3.1
@@ -2594,7 +2623,7 @@ P.
 P.1
 P.1.1
 
-Verwaltungen der Kirchgemeinden der Landeskirchen2
+Verwaltungen der Kirchgemeinden der Landeskirchen 2
 Evangelisch-reformierte Kirche
 Eigene Mitglieder
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, Evangelisch-reformierte Religionsgemeinschaft, alle Gemeinden
@@ -2647,7 +2676,7 @@ P.4.1
 
 P.4.2
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 Personen in familienrechtlicher Beziehung zu eigenen Mitgliedern
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, diejenigen Einwohnergemeinden, über die sich die jeweilige Kirchgemeinde erstreckt
@@ -2697,7 +2726,7 @@ P.5.1
 
 P.5.2
 
-Anhang zu SGS 111.11, Stand 1. Oktober 2019
+Anhang zu SGS 111.11, Stand 1. November 2019
 
 Christkatholische Landeskirche
 Eigene Mitglieder
