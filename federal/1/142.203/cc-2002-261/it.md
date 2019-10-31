@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20190601-it-pdf-a.pdf"
+version: "2019-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20191101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20191101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ l’Unione europea1 e i suoi Stati membri nonché gli Stati
 membri dell’Associazione europea di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 1° giugno 2019)
+del 22 maggio 2002 (Stato 1° novembre 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20052 sugli stranieri e la loro integrazione
@@ -215,7 +215,7 @@ domicilio UE/AELS illimitato in virtù dell’articolo 34 LStrI e gli articoli 6
 della OASA29, nonché in conformità degli accordi di domicilio conclusi dalla Svizzera.
 Art. 630
 
-Carte di soggiorno31
+Carta di soggiorno31
 
 1 Ai cittadini dell’UE e dell’AELS e ai loro familiari, nonché ai prestatori di servizi
 
@@ -261,8 +261,8 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 RS 142.201
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5533).
-Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
-(RU 2014 1099).
+Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019
+(RU 2019 3041).
 RS 142.201
 Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
 (RU 2014 1099).
@@ -333,8 +333,8 @@ Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 200
 (RU 2009 1825).
 RS 823.20
 RS 823.201
-Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta il n. 1
-dell’all. all’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
+Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1
+dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
 Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
 
 5
@@ -348,19 +348,20 @@ Migrazione
 SIMIC del 12 aprile 200646.47
 3 I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità
 
-competente nel luogo di lavoro.
+competente nel luogo di lavoro. La notificazione dev’essere effettuata prima
+dell’assunzione d’impiego.48
 4 I frontalieri che durante la settimana dimorano in Svizzera sono tenuti a notificarsi
 
 presso l’autorità competente nel luogo di dimora. Il capoverso 1 si applica per analogia.
 
-Sezione 4: Dimora con attività lucrativa48
-Art. 1049
+Sezione 4: Dimora con attività lucrativa49
+Art. 1050
 
 Computo sui contingenti massimi
 (art. 10 dell’Acc. sulla libera circolazione delle persone)
 
 Il permesso non è computato sui contingenti stabiliti conformemente all’Accordo
-sulla libera circolazione delle persone se il cittadino della Croazia:50
+sulla libera circolazione delle persone se il cittadino della Croazia:51
 a.
 
 non è entrato in Svizzera e ha rinunciato al posto di lavoro; oppure
@@ -369,36 +370,28 @@ b.
 
 ha lasciato la Svizzera entro 90 giorni lavorativi dall’inizio dell’attività lucrativa.
 
-Art. 1151
+Art. 1152
 
 Contingenti massimi
 
 La Segreteria di Stato della migrazione (SEM) ripartisce i contingenti massimi stabiliti conformemente all’articolo 10 dell’Accordo sulla libera circolazione delle persone per i cittadini della Croazia.
-Art. 12
-
-Deroghe ai contingenti massimi
-(art. 10 par. 3c e 3d e art. 13 dell’Acc. sulla libera circolazione delle persone)52
-
-1 Le deroghe previste dalla LStrI e dall’OASA53 si applicano per analogia ai contin-
-
-genti massimi per i cittadini della Croazia.54
 
 46
 47
 48
-
 49
+
 50
 51
 52
-53
-54
 
 6
 
 RS 142.513
-Nuovo testo giusta il n. 2 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
+Nuovo testo giusta l’all. 3 n. 2 dell’O del 12 apr. 2006 concernente il sistema
 d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
+Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019
+(RU 2019 3041).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2013 (Mantenimento dei contingenti di
 permessi B nei confronti degli Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013
 1247).
@@ -408,54 +401,50 @@ Nuovo testo giusta il n. I dell’O del 15 mag. 2019 (Fine dei contingenti di pe
 i lavoratori dell’UE-2), in vigore dal dal 1° giu. 2019 (RU 2019 1575).
 Nuovo testo giusta il n. I dell’O del 15 mag. 2019 (Fine dei contingenti di permessi B per
 i lavoratori dell’UE-2), in vigore dal dal 1° giu. 2019 (RU 2019 1575).
-Nuovo testo giusta il n. I dell’O del 15 mag. 2019 (Fine dei contingenti di permessi B per
-i lavoratori dell’UE-2), in vigore dal dal 1° giu. 2019 (RU 2019 1575).
-RS 142.201
-Nuovo testo giusta il n. I dell’O del 15 mag. 2019 (Fine dei contingenti di permessi B per
-i lavoratori dell’UE-2), in vigore dal dal 1° giu. 2019 (RU 2019 1575).
 
 O sull’introduzione della libera circolazione delle persone
 
+Art. 12
+
 142.203
 
+Deroghe ai contingenti massimi
+(art. 10 par. 3c e 3d e art. 13 dell’Acc. sulla libera circolazione delle persone)53
+
+1 Le deroghe previste dalla LStrI e dall’OASA54 si applicano per analogia ai contin-
+
+genti massimi per i cittadini della Croazia.55
 2 I permessi di dimora UE/AELS rilasciati a cittadini della Croazia in virtù dell’arti-
 
 colo 27 paragrafo 3 lettera a dell’Allegato I dell’Accordo sulla libera circolazione
-delle persone sono eccettuati dai contingenti massimi.55
+delle persone sono eccettuati dai contingenti massimi.56
 3 I contingenti massimi non si applicano ai cittadini della Croazia che svolgono
 
 un’attività lucrativa in qualità di dottorandi o postdottorandi presso università,
 scuole universitarie o scuole universitarie professionali svizzere anche se cambiano
-posto o professione.56
-4 I contingenti massimi non si applicano ai cittadini del Liechtenstein.57
+posto o professione.57
+4 I contingenti massimi non si applicano ai cittadini del Liechtenstein.58
 5 Se adempiono le condizioni in materia di qualifiche di cui all’articolo 23 LStrI, i
 
 cittadini della Croazia possono essere ammessi per un periodo massimo di quattro
 mesi indipendentemente dai contingenti massimi per permessi di soggiorno di breve
 durata. Se non adempiono tali condizioni, possono essere ammessi nell’ambito dei
-contingenti massimi per i permessi di soggiorno di breve durata.58
+contingenti massimi per i permessi di soggiorno di breve durata.59
 
 Sezione 5: Prestazione transfrontaliera di servizi
-Art. 1359
+Art. 1360
 
 Prestazione di servizi nel contesto di un pertinente accordo
 (art. 5 dell’Acc. sulla libera circolazione delle persone e art. 5 all. K della Conv. AELS)
 
 Le persone che forniscono un servizio transfrontaliero nel contesto di un accordo di
-prestazione di servizi tra la Svizzera e l’UE60 o l’AELS non necessitano di un permesso di soggiorno di breve durata per i soggiorni fino a 90 giorni lavorativi per
+prestazione di servizi tra la Svizzera e l’UE61 o l’AELS non necessitano di un permesso di soggiorno di breve durata per i soggiorni fino a 90 giorni lavorativi per
 anno civile. Se il servizio supera i 90 giorni lavorativi, è rilasciato un permesso di
 soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS per la
 durata del servizio.
-Art. 1461
 
-Prestazioni di servizi fino a 90 giorni lavorativi
-
-1 In
-
-assenza di un accordo sulla prestazione di servizi, i cittadini dell’UE e
-dell’AELS e i prestatori di servizi giusta l’articolo 2 capoverso 3 non necessitano di
-un permesso di soggiorno di breve durata UE/AELS per la prestazione transfrontaliera di servizi fino a 90 giorni lavorativi per anno civile.
-
+53
+54
 55
 56
 57
@@ -464,6 +453,11 @@ un permesso di soggiorno di breve durata UE/AELS per la prestazione transfrontal
 60
 61
 
+Nuovo testo giusta il n. I dell’O del 15 mag. 2019 (Fine dei contingenti di permessi B per
+i lavoratori dell’UE-2), in vigore dal dal 1° giu. 2019 (RU 2019 1575).
+RS 142.201
+Nuovo testo giusta il n. I dell’O del 15 mag. 2019 (Fine dei contingenti di permessi B per
+i lavoratori dell’UE-2), in vigore dal dal 1° giu. 2019 (RU 2019 1575).
 Nuovo testo giusta il n. I dell’O del 15 mag. 2019 (Fine dei contingenti di permessi B per
 i lavoratori dell’UE-2), in vigore dal dal 1° giu. 2019 (RU 2019 1575).
 Nuovo testo giusta il n. I dell’O del 15 mag. 2019 (Fine dei contingenti di permessi B per
@@ -476,14 +470,21 @@ Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° giu. 200
 (RU 2004 1569).
 Stati membri al momento della firma dell’Acc. del 21 giu. 1999 sulla libera circolazione
 delle persone.
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
-(RU 2006 923).
 
 7
 
 142.203
+Art. 1462
 
 Migrazione
+
+Prestazioni di servizi fino a 90 giorni lavorativi
+
+1 In
+
+assenza di un accordo sulla prestazione di servizi, i cittadini dell’UE e
+dell’AELS e i prestatori di servizi giusta l’articolo 2 capoverso 3 non necessitano di
+un permesso di soggiorno di breve durata UE/AELS per la prestazione transfrontaliera di servizi fino a 90 giorni lavorativi per anno civile.
 
 2 I cittadini della Croazia nonché i lavoratori inviati in Svizzera per una prestazione
 
@@ -493,7 +494,7 @@ permesso di soggiorno di breve durata UE/AELS, se forniscono prestazioni
 nell’ambito dei servizi connessi all’orticultura, dell’edilizia incluse le attività collegate, delle attività di sicurezza o dei servizi di pulizia industriale. Il permesso è
 rilasciato se sono rispettati la priorità concessa ai lavoratori indigeni, i controlli delle
 condizioni salariali e lavorative nonché le condizioni in materia di qualifiche giusta
-l’articolo 23 LStrI.62
+l’articolo 23 LStrI.63
 Art. 15
 
 Prestazioni di servizi di oltre 90 giorni lavorativi
@@ -504,8 +505,8 @@ Conv. AELS)
 
 supera i 90 giorni lavorativi, ai cittadini dell’UE e dell’AELS e alle persone di cui
 all’articolo 2 capoverso 3 può essere rilasciato, per la durata del servizio, un permesso di soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS
-giusta l’articolo 4.63
-2 Per l’ammissione sono applicabili le disposizioni della LStrI e dell’OASA64.65
+giusta l’articolo 4.64
+2 Per l’ammissione sono applicabili le disposizioni della LStrI e dell’OASA65.66
 
 Sezione 6: Dimora senza attività lucrativa
 Art. 16
@@ -517,12 +518,7 @@ Mezzi finanziari
 
 familiari sono considerati sufficienti se superiori alle prestazioni d’assistenza concesse a un richiedente svizzero e se del caso ai suoi familiari, tenuto conto della loro
 situazione personale conformemente alle direttive CSIAS sull’impostazione e sul
-calcolo dell’aiuto sociale66.
-2 I mezzi finanziari a disposizione di un cittadino dell’UE o dell’AELS avente diritto
-
-a una rendita o dei suoi familiari sono considerati sufficienti se superano l’importo
-che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire
-le prestazioni complementari giusta la legge federale del 19 marzo 196567 sulle
+calcolo dell’aiuto sociale67.
 62
 63
 64
@@ -532,6 +528,8 @@ le prestazioni complementari giusta la legge federale del 19 marzo 196567 sulle
 
 8
 
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
+(RU 2006 923).
 Nuovo testo giusta il n. I dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017
 (RU 2016 5113).
 Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
@@ -541,15 +539,16 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5533).
 Queste direttive possono essere ordinate presso la Conferenza svizzera delle istituzioni
 dell’azione sociale (CSIAS), Mühlenplatz 3, 3000 Berna 13.
-[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
-1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837
-all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi ora la LF del
-6 ott. 2006 (RS 831.30).
 
 O sull’introduzione della libera circolazione delle persone
 
 142.203
 
+2 I mezzi finanziari a disposizione di un cittadino dell’UE o dell’AELS avente diritto
+
+a una rendita o dei suoi familiari sono considerati sufficienti se superano l’importo
+che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire
+le prestazioni complementari giusta la legge federale del 19 marzo 196568 sulle
 prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
 Art. 17
 
@@ -570,7 +569,7 @@ permesso se il soggiorno non supera tre mesi.
 2 Se il soggiorno per la ricerca di un impiego si protrae oltre i primi tre mesi è rila-
 
 sciato loro un permesso di soggiorno di breve durata UE/AELS della validità di tre
-mesi per anno civile, purché dispongano dei mezzi finanziari necessari al loro sostentamento.68
+mesi per anno civile, purché dispongano dei mezzi finanziari necessari al loro sostentamento.69
 3 Questo permesso può essere prorogato fino a un anno purché i cittadini dell’UE e
 
 dell’AELS dimostrino i loro sforzi di ricerca e sussista una prospettiva reale di
@@ -591,11 +590,16 @@ Art. 20
 Rilascio di un permesso per motivi gravi
 
 Se non sono adempite le condizioni per l’ammissione in vista di un soggiorno senza
-attività lucrativa giusta l’Accordo sulla libera circolazione delle persone o la Convenzione AELS, possono essere rilasciati permessi di dimora UE/AELS se motivi
-gravi lo giustificano.
+attività lucrativa giusta l’Accordo sulla libera circolazione delle persone o la Con-
 
 68
 
+69
+
+[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
+1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837
+all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi ora la LF del
+6 ott. 2006 (RS 831.30).
 Nuovo testo giusta il n. I dell’O del 13 mar. 2015, in vigore dal 1° apr. 2015
 (RU 2015 849).
 
@@ -605,7 +609,10 @@ Nuovo testo giusta il n. I dell’O del 13 mar. 2015, in vigore dal 1° apr. 201
 
 Migrazione
 
-Sezione 7:69 Assunzione di un’attività lucrativa da parte di familiari
+venzione AELS, possono essere rilasciati permessi di dimora UE/AELS se motivi
+gravi lo giustificano.
+
+Sezione 7:70 Assunzione di un’attività lucrativa da parte di familiari
 Art. 21
 In caso di assunzione di un’attività lucrativa, ai familiari dei cittadini della Croazia
 titolari del permesso di soggiorno di breve durata si applicano le disposizioni relative alle condizioni salariali e lavorative secondo l’articolo 10 paragrafi 2c e 3d
@@ -624,7 +631,7 @@ Art. 23
 
 Cessazione delle condizioni per il diritto di soggiorno
 (all. I art. 6 par. 6 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 6 par. 6
-della Conv. AELS)70
+della Conv. AELS)71
 
 1 I permessi di soggiorno di breve durata UE/AELS, i permessi di dimora UE/AELS
 
@@ -632,18 +639,8 @@ e i permessi per frontalieri UE/AELS possono essere revocati o non essere prorog
 se non sono più adempite le condizioni per il loro rilascio.
 2 Per quanto concerne il permesso di domicilio UE/AELS si applica l’articolo 63
 
-LStrI.71
-Art. 2472
+LStrI.72
 
-Misure di allontanamento o di respingimento
-(art. 5 all. I dell’Acc. sulla libera circolazione delle persone e art. 5 all. K appendice I della
-Conv. AELS)
-
-Le misure di allontanamento o di respingimento disposte dalle competenti autorità
-federali o cantonali secondo gli articoli 60–68 LStrI valgono per tutto il territorio
-della Svizzera.
-
-69
 70
 71
 72
@@ -656,14 +653,21 @@ Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 201
 (RU 2011 1371).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5533).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
 
 O sull’introduzione della libera circolazione delle persone
 
-Art. 25
+Art. 2473
 
 142.203
+
+Misure di allontanamento o di respingimento
+(art. 5 all. I dell’Acc. sulla libera circolazione delle persone e art. 5 all. K appendice I della
+Conv. AELS)
+
+Le misure di allontanamento o di respingimento disposte dalle competenti autorità
+federali o cantonali secondo gli articoli 60–68 LStrI valgono per tutto il territorio
+della Svizzera.
+Art. 25
 
 Competenza in caso di cambiamento di Cantone
 (art. 5 all. I dell’Acc. sulla libera circolazione delle persone e art. 5 all. K appendice 1 della
@@ -678,7 +682,7 @@ Art. 26
 Competenza
 
 I permessi giusta la presente ordinanza sono rilasciati dalle autorità cantonali competenti.
-Art. 2773
+Art. 2774
 
 Decisione preliminare relativa ai permessi
 
@@ -686,25 +690,42 @@ Prima che la competente autorità cantonale rilasci a un cittadino della Croazia
 permesso per l’esercizio di un’attività lucrativa dipendente, l’autorità cantonale
 preposta al mercato del lavoro stabilisce mediante decisione formale se sono adempiuti i presupposti per il rilascio del permesso sotto il profilo del mercato del lavoro.
 La procedura è retta dal diritto cantonale.
-Art. 2874
+Art. 2875
 
 Controllo dei permessi
 
 Il controllo dei permessi dei cittadini dell’UE e dell’AELS da parte della Segreteria
-di Stato della migrazione (SEM)75 è retto dall’articolo 99 LStrI e dagli articoli 83 e
-85 OASA76.
-Art. 29
-
-Competenza della SEM
-
-La SEM è competente per:
+di Stato della migrazione (SEM)76 è retto dall’articolo 99 LStrI e dagli articoli 83 e
+85 OASA77.
 
 73
 74
 75
-
 76
 
+77
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+Nuovo testo giusta il n. I dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 5113).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+RS 142.201
+
+11
+
+142.203
+Art. 29
+
+Migrazione
+
+Competenza della SEM
+
+La SEM è competente per:
 a.
 
 i casi giusta l’articolo 12 capoverso 1 non computati sui contingenti massimi;
@@ -718,48 +739,35 @@ c.
 
 il controllo dei permessi giusta l’articolo 28.
 
-Nuovo testo giusta il n. I dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 5113).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
-1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-RS 142.201
-
-11
-
-142.203
-
-Migrazione
-
-Art. 3077
+Art. 3078
 
 Sezione 11: …
-Art. 3178
+Art. 3179
 
-Sezione 12: Disposizioni penali e sanzioni amministrative79
-Art. 3280
+Sezione 12: Disposizioni penali e sanzioni amministrative80
+Art. 3281
+
+Sanzioni amministrative 82
+
 Le sanzioni amministrative sono rette dall’articolo 122 LStrI.
-Art. 32a81
-È punito con una multa fino a 5000 franchi chiunque, intenzionalmente o per negligenza, viola gli obblighi di notificazione previsti all’articolo 9 capoverso 1bis.
+Art. 32a83
 
-Sezione 13: Esecuzione
-Art. 33
-La SEM sorveglia l’esecuzione della presente ordinanza.
+Disposizioni penali
 
-Sezione 14: Abrogazione del diritto previgente
-Art. 34
-L’ordinanza del 23 maggio 200182 sull’introduzione della libera circolazione delle
-persone è abrogata.
+1 È punito con una multa fino a 5000 franchi chiunque, intenzionalmente o per
 
-77
+negligenza, viola l’obbligo di notificazione previsto all’articolo 9 capoverso 1bis.
+2 È punito con una multa fino a 1000 franchi chiunque, intenzionalmente o per
+
+negligenza, viola l’obbligo di notificazione previsto all’articolo 9 capoverso 3.
+
 78
-
 79
+
 80
 81
 82
+83
 
 12
 
@@ -770,17 +778,28 @@ Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 200
 (RU 2009 1825).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5533).
-Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-[RU 2002 1729]
+Introdotta dall’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019
+(RU 2019 3041).
+Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1
+dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
 
 O sull’introduzione della libera circolazione delle persone
 
 142.203
 
+Sezione 13: Esecuzione
+Art. 33
+La SEM sorveglia l’esecuzione della presente ordinanza.
+
+Sezione 14: Abrogazione del diritto previgente
+Art. 34
+L’ordinanza del 23 maggio 200184 sull’introduzione della libera circolazione delle
+persone è abrogata.
+
 Sezione 15: Modifica del diritto vigente
 Art. 35
 Le seguenti ordinanze sono modificate come segue:
-…83
+…85
 
 Sezione 16: Disposizioni transitorie
 Art. 36
@@ -800,56 +819,45 @@ Procedure
 
 Per le procedure pendenti al momento dell’entrata in vigore della presente ordinanza
 è applicabile il nuovo diritto.
+
+84
+85
+
+[RU 2002 1729]
+Le mod. possono essere consultate alla RU 2002 1741.
+
+13
+
+142.203
 Art. 38
+
+Migrazione
 
 Disciplinamento transitorio
 (art. 10 dell’Acc. sulla libera circolazione delle persone e art. 26–34 all. I Acc. sulla libera
-circolazione delle persone)84
+circolazione delle persone)86
 
 1 Le disposizioni transitorie relative alla priorità dei lavoratori indigeni, al controllo
 
 della qualifica e delle condizioni salariali e lavorative, ai contingenti progressivi, al
 rinnovo e alla trasformazione dei permessi, al diritto al ritorno, nonché alle zone
 frontaliere, previste per la Croazia dall’Accordo sulla libera circolazione delle persone, si applicano soltanto nei primi sette anni dopo l’entrata in vigore del Protocollo del 4 marzo 2016 relativo all’estensione dell’Accordo sulla libera circolazione
-delle persone alla Croazia.85
+delle persone alla Croazia.87
 2 Le disposizioni transitorie relative alle zone frontaliere previste dall’Accordo sulla
 
 libera circolazione delle persone per i cittadini croati che, in veste di frontalieri,
 esercitano un’attività indipendente sul territorio svizzero, si applicano soltanto nei
 primi sette anni dopo l’entrata in vigore del Protocollo del 4 marzo 2016 relativo
-all’estensione dell’Accordo sulla libera circolazione delle persone alla Croazia.86
+all’estensione dell’Accordo sulla libera circolazione delle persone alla Croazia.88
+3 …89
+3bis …90
+4 …91
+5 …92
+6 ...93
+7 ...94
+8 ...95
 
-83
-84
-85
 86
-
-Le mod. possono essere consultate alla RU 2002 1741.
-Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
-(RU 2007 2231).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4565).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4565).
-
-13
-
-142.203
-
-Migrazione
-
-3 …87
-3bis …88
-4 …89
-5 …90
-6 ...91
-7 ...92
-8 ...93
-
-Sezione 17: Entrata in vigore
-Art. 39
-La presente ordinanza entra in vigore il 1° giugno 2002.
-
 87
 88
 89
@@ -857,9 +865,17 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 91
 92
 93
+94
+95
 
 14
 
+Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
+(RU 2007 2231).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4565).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4565).
 Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2006 923). Abrogato dal n. I dell’O del
 30 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1371).
 Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231). Abrogato dal n. I dell’O del
@@ -875,3 +891,19 @@ Introdotto dal n. I dell’O del 22 mag. 2013 (RU 2013 1443). Abrogato dal n. I 
 Introdotto dal n. I dell’O del 10 mag. 2017 (RU 2017 3093). Abrogato dal n. I dell’O del
 15 mag. 2019 (Fine dei contingenti di permessi B per i lavoratori dell’UE-2), con effetto
 dal 1° giu. 2019 (RU 2019 1575).
+
+O sull’introduzione della libera circolazione delle persone
+
+142.203
+
+Sezione 17: Entrata in vigore
+Art. 39
+La presente ordinanza entra in vigore il 1° giugno 2002.
+
+15
+
+142.203
+
+16
+
+Migrazione
