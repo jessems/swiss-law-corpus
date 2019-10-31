@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/59069/de"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/59071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 805
 Verordnung
 über die universitären Medizinalberufe
-vom 28. April 2009 (Stand 1. Mai 2017)
+vom 28. April 2009 (Stand 1. November 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -406,13 +406,11 @@ b.
 
 vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine einwandfreie
 Berufsausübung bietet.
-Ärztinnen und Ärzte sowie Chiropraktorinnen und Chiropraktoren müssen sich zusätzlich in Weiterbildung zu einem eidgenössischen Weiterbildungstitel gemäss Medizinalberufegesetz befinden.
+Ärztinnen und Ärzte, Apothekerinnen und Apotheker sowie Chiropraktorinnen und Chiropraktoren müssen sich zusätzlich in Weiterbildung zu einem eidgenössischen Weiterbildungstitel gemäss Medizinalberufegesetz befinden.
 3
 
 Die Bewilligung ist befristet: *
-a.
-bei Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren längstens
-bis zum Erwerb des Weiterbildungstitels,
+a. * bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
 b.
 bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen
 Verordnung über die Krankenversicherung (KVV) vom 27. Juni 199513 erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die
@@ -570,7 +568,9 @@ Erlass
 § 17
 § 17 Abs. 1
 § 17 Abs. 2
+§ 17 Abs. 2
 § 17 Abs. 3
+§ 17 Abs. 3, a.
 § 17 Abs. 4
 § 17 Abs. 5
 § 17a
@@ -619,7 +619,9 @@ Beschlussdatum
 23.02.2016
 23.02.2016
 23.02.2016
+15.10.2019
 23.02.2016
+15.10.2019
 23.02.2016
 23.02.2016
 23.02.2016
@@ -668,7 +670,9 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.04.2016
+01.11.2019
 01.04.2016
+01.11.2019
 01.04.2016
 01.04.2016
 01.04.2016
@@ -717,7 +721,9 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -766,7 +772,9 @@ G 2016 12
 G 2016 12
 G 2016 12
 G 2016 12
+G 2019-047
 G 2016 12
+G 2019-047
 G 2016 12
 G 2016 12
 G 2016 12
@@ -833,6 +841,8 @@ Beschlussdatum
 11.04.2017
 11.04.2017
 11.04.2017
+15.10.2019
+15.10.2019
 
 Inkrafttreten
 01.06.2009
@@ -882,6 +892,8 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.11.2019
+01.11.2019
 
 Element
 Erlass
@@ -931,6 +943,8 @@ Erlass
 § 7a Abs. 1
 § 11 Abs. 2
 § 14 Abs. 1bis
+§ 17 Abs. 2
+§ 17 Abs. 3, a.
 
 Änderung
 Erstfassung
@@ -980,6 +994,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2009 89
@@ -1029,3 +1045,5 @@ G 2016 112
 G 2017-054
 G 2017-054
 G 2017-054
+G 2019-047
+G 2019-047
