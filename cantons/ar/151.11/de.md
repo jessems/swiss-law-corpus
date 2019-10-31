@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "151.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2018-03-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/151.11/versions/1220/show_as_json"
+version: "2019-11-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/151.11/versions/1278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gemeindegesetz
 
-vom 07.06.1998 (Stand 01.03.2018)
+vom 07.06.1998 (Stand 01.11.2019)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -318,17 +318,15 @@ beschliessen:
 
 <sup>1</sup> Die Gemeinden führen den Finanzhaushalt nach Massgabe der Bestimmungen des kantonalen Finanzhaushaltsgesetzes[^17].
 
-# (7.) VII. Niederlassung und Aufenthalt
+# (7.) … \*
 
-###### Art. 40 Niederlassung und Aufenthalt
-
-<sup>1</sup> Der Kantonsrat kann im Rahmen der eidgenössischen und kantonalen Gesetzgebung Bestimmungen über die Meldepflicht und die Hinterlegung von Schriften erlassen[^18].
+###### Art. 40 \* …
 
 # (8.) VIII. Staatsaufsicht
 
 ###### Art. 41 Aufsicht
 
-<sup>1</sup> Die Gemeinden, Zweckverbände, andere Körperschaften und kommunale Anstalten des öffentlichen Rechts unterstehen der Aufsicht des Regierungsrates[^19].
+<sup>1</sup> Die Gemeinden, Zweckverbände, andere Körperschaften und kommunale Anstalten des öffentlichen Rechts unterstehen der Aufsicht des Regierungsrates[^18].
 
 ###### Art. 42 Genehmigungspflicht
 
@@ -348,11 +346,11 @@ beschliessen:
 
 ###### Art. 45 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen von Behörden, die dem Gemeinderat untergeordnet sind, kann beim Gemeinderat Rekurs erhoben werden. Gegen Verfügungen des Gemeinderates oder des Gemeindeparlamentes sowie gegen letztinstanzliche Verfügungen der Organe von Zweckverbänden, anderen Körperschaften und kommunalen Anstalten des öffentlichen Rechts ist unter Vorbehalt abweichender gesetzlicher Regelungen[^20] der Rekurs an den Regierungsrat möglich.
+<sup>1</sup> Gegen Verfügungen von Behörden, die dem Gemeinderat untergeordnet sind, kann beim Gemeinderat Rekurs erhoben werden. Gegen Verfügungen des Gemeinderates oder des Gemeindeparlamentes sowie gegen letztinstanzliche Verfügungen der Organe von Zweckverbänden, anderen Körperschaften und kommunalen Anstalten des öffentlichen Rechts ist unter Vorbehalt abweichender gesetzlicher Regelungen[^19] der Rekurs an den Regierungsrat möglich.
 
-<sup>2</sup> Voraussetzungen und Verfahren richten sich nach den Bestimmungen des Gesetzes über das Verwaltungsverfahren[^21].
+<sup>2</sup> Voraussetzungen und Verfahren richten sich nach den Bestimmungen des Gesetzes über das Verwaltungsverfahren[^20].
 
-<sup>3</sup> Beschwerden wegen Verletzung des Stimmrechts sowie Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen richten sich nach den Bestimmungen des Gesetzes über die politischen Rechte[^22].
+<sup>3</sup> Beschwerden wegen Verletzung des Stimmrechts sowie Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen richten sich nach den Bestimmungen des Gesetzes über die politischen Rechte[^21].
 
 ###### Art. 46 Aufsichtsbeschwerde
 
@@ -366,7 +364,7 @@ beschliessen:
 
 ###### Art. 48 Bürgergemeinden
 
-<sup>1</sup> Werden bestehende Bürgergemeinden durch Beschluss ihrer Mitglieder in Körperschaften des öffentlichen Rechts umgewandelt[^23], so hat vorgängig eine Auseinandersetzung der Güter zwischen Einwohnergemeinde und Bürgergemeinde zu erfolgen.
+<sup>1</sup> Werden bestehende Bürgergemeinden durch Beschluss ihrer Mitglieder in Körperschaften des öffentlichen Rechts umgewandelt[^22], so hat vorgängig eine Auseinandersetzung der Güter zwischen Einwohnergemeinde und Bürgergemeinde zu erfolgen.
 
 ###### Art. 49 Zweckverbände
 
@@ -376,12 +374,12 @@ beschliessen:
 
 <sup>1</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- 1. Verordnung vom 31. Mai 1938 über die Gemeindekanzleien[^24]: Aufgehoben
-- 2. Gesetz vom 24. April 1988 über die politischen Rechte[^25]
+- 1. Verordnung vom 31. Mai 1938 über die Gemeindekanzleien[^23]: Aufgehoben
+- 2. Gesetz vom 24. April 1988 über die politischen Rechte[^24]
 
 ###### Art. 51 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Stimmberechtigten[^26] in Kraft.
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Stimmberechtigten[^25] in Kraft.
 
 Lf. Nr. / Abl. 669
 
@@ -399,6 +397,8 @@ Lf. Nr. / Abl. 669
 | 04.12.2017 | 01.03.2018 | Art. 15 Abs. 1, b) | geändert | 1348 / 2017, S. 1514 |
 | 04.12.2017 | 01.03.2018 | Art. 15 Abs. 1, d) | geändert | 1348 / 2017, S. 1514 |
 | 04.12.2017 | 01.03.2018 | Art. 16 Abs. 1, d), 3. | geändert | 1348 / 2017, S. 1514 |
+| 29.10.2018 | 01.11.2019 | Titel 7. | aufgehoben | 1369 / 2018, S. 1503 |
+| 29.10.2018 | 01.11.2019 | Art. 40 | aufgehoben | 1369 / 2018, S. 1503 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -414,6 +414,8 @@ Lf. Nr. / Abl. 669
 | Art. 15 Abs. 3, e) | 04.06.2012 | 01.01.2014 | geändert | 1224 / 2012, S. 704 |
 | Art. 16 Abs. 1, d), 3. | 04.12.2017 | 01.03.2018 | geändert | 1348 / 2017, S. 1514 |
 | Art. 16 Abs. 1, d), 4. | 13.09.2010 | 01.01.2011 | aufgehoben | 1173 / 2010, S. 1124 |
+| Titel 7. | 29.10.2018 | 01.11.2019 | aufgehoben | 1369 / 2018, S. 1503 |
+| Art. 40 | 29.10.2018 | 01.11.2019 | aufgehoben | 1369 / 2018, S. 1503 |
 
 [^1]: bGS 111.1
 [^2]: Art. 100 der Kantonsverfassung
@@ -432,12 +434,11 @@ Lf. Nr. / Abl. 669
 [^15]: Art.103 Abs. 2 der Kantonsverfassung; vgl. auch Art. 10 Abs. 2 und 3 des Gesetzes vom 24. April 1994 über die Einführung der Bundesgesetzeüber den Umweltschutz und über den Schutz der Gewässer (bGS 814.0)
 [^16]: Vgl. Art. 1 Abs. 2 des Finanzhaushaltsgesetzes vom 30. April 1995 (bGS 612.0)
 [^17]: Finanzhaushaltsgesetz vom 30. April 1995 (bGS 612.0)
-[^18]: Vgl. Verordnung vom 5. November 1979 über die Niederlassung und den Aufenthalt von Schweizern (bGS 122.12)
-[^19]: Vgl. Art. 82 Abs. 2 der Kantonsverfassung
-[^20]: Vgl. beispielsweise Art. 109 f. der Kantonsverfassung
-[^21]: Gesetz vom 28. April 1985 über das Verwaltungsverfahren (bGS 143.5)
-[^22]: Vgl. Art. 62 ff. des Gesetzes vom 24. April 1988 über die politischen Rechte (bGS 131.12)
-[^23]: Vgl. Art. 115 Abs. 1 der Kantonsverfassung
-[^24]: VbGS 153.1 (aGS I/9)
-[^25]: bGS 131.12; die Änderung wurde im betreffenden Erlass eingefügt.
-[^26]: 7. Juni 1998
+[^18]: Vgl. Art. 82 Abs. 2 der Kantonsverfassung
+[^19]: Vgl. beispielsweise Art. 109 f. der Kantonsverfassung
+[^20]: Gesetz vom 28. April 1985 über das Verwaltungsverfahren (bGS 143.5)
+[^21]: Vgl. Art. 62 ff. des Gesetzes vom 24. April 1988 über die politischen Rechte (bGS 131.12)
+[^22]: Vgl. Art. 115 Abs. 1 der Kantonsverfassung
+[^23]: VbGS 153.1 (aGS I/9)
+[^24]: bGS 131.12; die Änderung wurde im betreffenden Erlass eingefügt.
+[^25]: 7. Juni 1998
