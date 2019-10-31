@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "232.3"
 title: "Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133857/de"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/133861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23896"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ A. Kindes- und Erwachsenenschutzkreise
 das Gebiet einer oder mehrerer politischer Gemeinden, die in der
 Regel im gleichen Bezirk liegen.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 1
 
@@ -57,7 +57,7 @@ Zusammenarbeit unter den
 Gemeinden
 
 § 3.3 1 Schaffen mehrere Gemeinden mittels Anschlussvertrag eine
-gemeinsame KESB, ist für den Entscheid über diesen Vertrag der Gemeindevorstand20 zuständig. Bei anderen Formen der interkommunalen
+gemeinsame KESB, ist für den Entscheid über diesen Vertrag der Gemeindevorstand21 zuständig. Bei anderen Formen der interkommunalen
 Zusammenarbeit richtet sich die Zuständigkeit nach dem Gemeindegesetz6.
 2 Zu regeln sind insbesondere:
 a. Zweck der Zusammenarbeit,
@@ -107,8 +107,8 @@ unvereinbar.
 § 8.3 1 Folgende Organe ernennen die Präsidentin oder den Präsi- Ernennung
 denten sowie die übrigen Mitglieder und die Ersatzmitglieder der
 KESB
-a. der Gemeindevorstand20, wenn eine Gemeinde einen Kreis bildet,
-b. der Gemeindevorstand20 der Sitzgemeinde bei einem Anschlussvertrag,
+a. der Gemeindevorstand21, wenn eine Gemeinde einen Kreis bildet,
+b. der Gemeindevorstand21 der Sitzgemeinde bei einem Anschlussvertrag,
 c. das Exekutivorgan des Zweckverbandes oder der anderen interkommunalen Zusammenschlüsse.
 2 Sie regeln die Arbeitsverhältnisse der Mitglieder und Ersatzmitglieder.
 § 9. 1 Entscheidet die KESB als Kollegium, muss je ein Mitglied Besetzung
@@ -122,7 +122,7 @@ keine Weisungen gebunden.
 sich regelmässig weiter.
 2 Die Aufsichtsbehörde gemäss § 13 sorgt für Weiterbildungsangebote. Der Kanton trägt die Kosten.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 3
 
@@ -224,7 +224,7 @@ Wohnsitz hat.
 2 Kommt die betroffene Person nachträglich in günstige wirtschaftliche Verhältnisse, kann die Gemeinde sie zur Nachzahlung der Kosten
 verpflichten.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 5
 
@@ -316,7 +316,7 @@ der Zuständigkeit für die Entlassung aus der Einrichtung.
 3 Beruht die Unterbringung auf einem Entscheid der KESB, teilt
 ihr die ärztliche Leitung der Einrichtung die Verlegung mit.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 7
 
@@ -360,7 +360,7 @@ gemäss § 31 lit. b
 a. Im
 Allgemeinen
 
-§ 35 a.18 1 Die KESB trägt die Kosten der Fachärztin oder des
+§ 35 a.19 1 Die KESB trägt die Kosten der Fachärztin oder des
 Facharztes gemäss § 31 lit. b.
 2 Der Regierungsrat legt in einer Verordnung9 eine Stundenpauschale und Zuschläge für Nacht-, Wochenend- und Feiertagseinsätze
 fest. Wegkosten werden nach dem kantonalen Personalrecht entschädigt.
@@ -368,18 +368,18 @@ fest. Wegkosten werden nach dem kantonalen Personalrecht entschädigt.
 b. Entbindung
 vom Amtsund Berufsgeheimnis
 
-§ 35 b.18 Die Ärztin oder der Arzt ist im Zusammenhang mit dem
+§ 35 b.19 Die Ärztin oder der Arzt ist im Zusammenhang mit dem
 Forderungsübergang an die KESB vom Amts- und Berufsgeheimnis
 entbunden.
 
 c. Entschädigungspflichtige
 KESB
 
-§ 35 c.18 1 Entschädigungspflichtig ist die KESB am zivilrechtlichen
+§ 35 c.19 1 Entschädigungspflichtig ist die KESB am zivilrechtlichen
 Wohnsitz der betroffenen Person.
 2 Hat eine betroffene Person Wohnsitz ausserhalb des Kantons
 Zürich und ist kein ausserkantonales Gemeinwesen zahlungspflichtig,
-ist die KESB am Aufenthaltsort gemäss Art. 442 Abs. 2 ZGB12 entschädigungspflichtig.
+ist die KESB am Aufenthaltsort gemäss Art. 442 Abs. 2 ZGB entschädigungspflichtig.
 
 8
 
@@ -387,7 +387,7 @@ EG KESR
 
 232.3
 
-§ 35 d.18 1 Entschädigt die KESB Leistungen gestützt auf § 35 a, d. Forderungsübergang
+§ 35 d.19 1 Entschädigt die KESB Leistungen gestützt auf § 35 a, d. Forderungsübergang
 geht die Forderung der Ärztin oder des Arztes auf sie über.
 2 § 60 Abs. 5 Satz 2 EG KESR gilt sinngemäss.
 3 Die KESB kann Dritte mit dem Forderungsbezug beauftragen.
@@ -424,7 +424,7 @@ Massnahmen.
 2 Sie hebt diese auf, wenn
 a. ihr Zweck erreicht ist oder nicht erreicht werden kann,
 b. eine fürsorgerische Unterbringung notwendig ist.
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 9
 
@@ -484,7 +484,7 @@ EG KESR
 
 232.3
 
-§ 45.19 1 Ein Mitglied der KESB entscheidet über die
+§ 45.20 1 Ein Mitglied der KESB entscheidet über die
 b. Einzela. Gewährung der Vollstreckungshilfe, soweit das kantonale Recht zuständigkeit
 keine andere Behörde für zuständig erklärt (Art. 131 Abs. 1 und
 290 ZGB),
@@ -501,7 +501,7 @@ persönlichen Verkehrs und des Unterhaltes bei Einigkeit der Eltern
 (Art. 273 Abs. 3 und Art. 287 Abs. 1 ZGB),
 g. Regelung der Anrechnung der Erziehungsgutschriften bei gemeinsamer elterlicher Sorge geschiedener oder nicht miteinander verheirateter Eltern aufgrund einer Erklärung der Eltern an das Zivilstandsamt oder an die KESB, wenn die Eltern keine Vereinbarung
 einreichen (Art. 52 fbis Abs. 3 der Verordnung vom 31. Oktober 1947
-über die Alters- und Hinterlassenenversicherung15),
+über die Alters- und Hinterlassenenversicherung16),
 h. Aufforderung an die Eltern zu einer Mediation (Art. 314 Abs. 2
 ZGB),
 i. Erteilung der Bewilligung zur Aufnahme eines Pflegekindes und
@@ -517,7 +517,7 @@ l. Feststellung der Wirksamkeit, Auslegung und Ergänzung des Vorsorgeauftrags s
 beauftragten Person (Art. 363, 364 und 366 ZGB),
 m. Prüfung der Kündigung des Vorsorgeauftrags (Art. 367 ZGB),
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 11
 
@@ -542,7 +542,7 @@ u. Auskunftserteilung über das Vorliegen und die Wirkungen einer
 Massnahme des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB),
 v. Antragstellung auf Anordnung eines Inventars (Art. 553 Abs. 1
 Ziff. 3 ZGB),
-w. Stellung eines Strafantrages (Art. 30 Abs. 2 StGB),
+w. Stellung eines Strafantrages (Art. 30 Abs. 2 StGB15),
 x. Entscheide in Vermögensangelegenheiten gemäss der Verordnung
 vom 4. Juli 2012 über die Vermögensverwaltung im Rahmen einer
 Beistandschaft oder Vormundschaft13.
@@ -583,13 +583,21 @@ Kindes- und Erwachsenenschutzrechts.
 
 § 48. Ist das Kollegium für ein Geschäft zuständig, leitet die Prä- Verfahrenssidentin oder der Präsident der KESB das Verfahren. Sie oder er kann leitung
 die Verfahrensleitung an ein anderes Mitglied delegieren.
-§ 49. 1 Die KESB klärt die tatsächlichen Verhältnisse selbst ab. Abklärung der
-Sie kann mit der Durchführung der Abklärungen ein Mitglied oder tatsächlichen
-eine geeignete Person oder Stelle beauftragen (Art. 446 Abs. 2 ZGB). Verhältnisse
-Vorbehalten bleiben §§ 51 Abs. 1, 53 und 54.
+§ 49.22 1 Die KESB klärt die tatsächlichen Verhältnisse selbst ab. Abklärung der
+Sie kann mit der Durchführung der Abklärungen ein Mitglied oder eine tatsächlichen
+geeignete Person oder Stelle beauftragen (Art. 446 Abs. 2 ZGB). Vor- Verhältnisse
+behalten bleiben §§ 51 Abs. 1, 53 und 54.
 2 Die KESB holt von der Wohnsitzgemeinde einen Bericht zu den
 über die betroffene Person vorhandenen Informationen ein, die für
 das hängige Verfahren wesentlich sind.
+3 Die KESB gibt der Wohnsitzgemeinde vorgängig Gelegenheit zur
+Stellungnahme, wenn diese durch eine geplante Massnahme in ihren
+Interessen, insbesondere finanzieller Art, wesentlich berührt werden
+könnte. Die Wohnsitzgemeinde wird dadurch nicht zur Verfahrenspartei.
+4 Der Wohnsitzgemeinde wird Akteneinsicht gewährt, soweit dies
+zur Wahrnehmung ihres Anhörungsrechts notwendig ist. Die Personen,
+denen Akteneinsicht gewährt wird, unterstehen der Verschwiegenheitspflicht.
+5 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 § 50. Die Einladung zu einer Anhörung gemäss Art. 447 Abs. 1 Anhörung
 ZGB kann formlos und ohne Androhung von Säumnisfolgen erfolgen. a. Einladung
 § 51. 1 Die Anhörung der betroffenen Person erfolgt durch ein b. Durchführung
@@ -604,20 +612,27 @@ infrage stehenden Massnahme nicht einverstanden ist.
 Fachperson übertragen werden.
 4 Aus wichtigen Gründen kann die betroffene Person die Anhörung
 durch das Kollegium verlangen.
-§ 52. Der wesentliche Inhalt der Anhörung wird von der Person, c. Protowelche die Anhörung durchführt, oder einer Mitarbeiterin oder einem kollierung
-Mitarbeiter des Sekretariats schriftlich festgehalten.
-§ 53. Die KESB kann Zeuginnen und Zeugen befragen. Sie kann Einvernahme
-von Zeuginnen
-die Befragung an ein Mitglied delegieren.
-und Zeugen
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 13
 
 232.3
 
 EG KESR
+
+c. Protokollierung
+
+§ 52. Der wesentliche Inhalt der Anhörung wird von der Person,
+welche die Anhörung durchführt, oder einer Mitarbeiterin oder einem
+Mitarbeiter des Sekretariats schriftlich festgehalten.
+
+Einvernahme
+von Zeuginnen
+und Zeugen
+
+§ 53. Die KESB kann Zeuginnen und Zeugen befragen. Sie kann
+die Befragung an ein Mitglied delegieren.
 
 Gutachten
 
@@ -665,12 +680,6 @@ Entscheids
 den Entscheid mit schriftlicher Begründung zu. Sie kann auf eine
 schriftliche Begründung verzichten, wenn den Begehren der am Verfahren beteiligten Personen vollständig entsprochen wird. Art. 239
 Abs. 2 ZPO14 bleibt vorbehalten.
-2 Entscheide über Kinderbelange werden auch dem Kind, welches
-das 14. Altersjahr vollendet hat, zugestellt.
-3 In den Fällen gemäss Art. 141 Abs. 1 Bst. a–c ZPO14 kann anstelle
-der vollständigen öffentlichen Bekanntmachung nur bekannt gemacht
-werden, bei welcher Amtsstelle die Anordnung innert welcher Frist
-bezogen werden kann.
 
 14
 
@@ -678,6 +687,12 @@ EG KESR
 
 232.3
 
+2 Entscheide über Kinderbelange werden auch dem Kind, welches
+das 14. Altersjahr vollendet hat, zugestellt.
+3 In den Fällen gemäss Art. 141 Abs. 1 Bst. a–c ZPO14 kann anstelle
+der vollständigen öffentlichen Bekanntmachung nur bekannt gemacht
+werden, bei welcher Amtsstelle die Anordnung innert welcher Frist
+bezogen werden kann.
 4 Führt die KESB eine mündliche Verhandlung durch, kann sie den
 Entscheid zunächst mündlich eröffnen.
 5 Die Rechtsmittelfrist beginnt mit der Zustellung des schriftlich
@@ -702,7 +717,7 @@ C. Verfahren vor den gerichtlichen Beschwerdeinstanzen
 § 62. 1 Beschwerden betreffend fürsorgerische Unterbringung Zuständigkeit in
 (Art. 426 ff. ZGB) werden in erster Instanz vom Einzelgericht gemäss erster Instanz
 a. Beschwerden
-§ 30 GOG beurteilt.
+§ 30 GOG7 beurteilt.
 betreffend
 2 Für Beschwerden gegen Entscheide der KESB richtet sich die örtfürsorgerische
 liche Zuständigkeit nach Art. 442 ZGB. Für Beschwerden gegen ärzt- Unterbringung
@@ -710,14 +725,8 @@ lich angeordnete Unterbringungen und gegen Entscheide von Einrich- (Art. 426 ff.
 ZGB)
 tungen gemäss Art. 439 Abs. 1 ZGB ist das Einzelgericht am Ort der
 Einrichtung zuständig.
-§ 63. 1 Beschwerden gemäss Art. 450 Abs. 1 ZGB werden in ers- b. Beschwerden
-gemäss Art. 450
-ter Instanz vom Bezirksrat beurteilt. Zuständig ist
-Abs. 1 ZGB
-a. die Bezirksratspräsidentin oder der Bezirksratspräsident bei Entscheiden, die ein einzelnes Mitglied der KESB getroffen hat,
-b. der Bezirksrat in den übrigen Fällen; er entscheidet in Dreierbesetzung.
 
-1. 1. 18 - 99
+1. 1. 20 - 107
 
 15
 
@@ -725,6 +734,13 @@ b. der Bezirksrat in den übrigen Fällen; er entscheidet in Dreierbesetzung.
 
 EG KESR
 
+b. Beschwerden
+gemäss Art. 450
+Abs. 1 ZGB
+
+§ 63. 1 Beschwerden gemäss Art. 450 Abs. 1 ZGB werden in erster Instanz vom Bezirksrat beurteilt. Zuständig ist
+a. die Bezirksratspräsidentin oder der Bezirksratspräsident bei Entscheiden, die ein einzelnes Mitglied der KESB getroffen hat,
+b. der Bezirksrat in den übrigen Fällen; er entscheidet in Dreierbesetzung.
 2 Vorbehalten bleiben die vom Einzelgericht gemäss § 30 GOG7 zu
 beurteilenden Beschwerden betreffend fürsorgerische Unterbringung.
 
@@ -781,18 +797,15 @@ Mitteilung an
 die Aufsichtsbehörde
 
 § 72. Die Beschwerdeinstanzen teilen rechtskräftige Endentscheide in der Sache der Aufsichtsbehörde mit.
-
-Ergänzendes
-Recht
-
-§ 73. Auf das Beschwerdeverfahren sind § 44 Abs. 2 und § 60
-Abs. 1 sinngemäss anwendbar.
-
 16
 
 EG KESR
 
 232.3
+
+§ 73. Auf das Beschwerdeverfahren sind § 44 Abs. 2 und § 60 Ergänzendes
+Recht
+Abs. 1 sinngemäss anwendbar.
 
 7. Abschnitt: Weitere Bestimmungen
 § 74. 1 Die KESB kann in hängigen Verfahren durch direkten Zugriff auf
@@ -801,7 +814,7 @@ Einwohnerregistern erheben: Name, Vorname, Geburtsdatum, Heimat- Einwohnerkontro
 ort, Geschlecht, Zivilstand, Adresse, Beruf, Datum und Herkunftsort
 bei Zuzug sowie Datum und Zielort bei Wegzug.
 2 Der Regierungsrat regelt die Beschränkung der Zahl der Zugriffsberechtigten, den Schutz des Zugriffs und sorgt für dessen Protokollierung.
-§ 74 a.17 Die Kindes- und Erwachsenenschutzbehörden melden Amtliche
+§ 74 a.18 Die Kindes- und Erwachsenenschutzbehörden melden Amtliche
 Regelungen betreffend die elterliche Sorge über minderjährige Perso- Meldepflichten
 nen unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der
 sorgeberechtigten Personen.
@@ -815,26 +828,30 @@ darüber macht.
 2 Beiständinnen und Beistände sowie Vormundinnen und Vormunde, welche die Fristen gemäss §§ 17 Abs. 2 und 18 Abs. 1 ungenutzt verstreichen lassen, werden mit Busse bis Fr. 1000 bestraft.
 
 8. Abschnitt: Übergangsbestimmungen
-§ 77.3 Bis Ende 2012 ist der Gemeindevorstand20 zuständig für
+§ 77.3 Bis Ende 2012 ist der Gemeindevorstand21 zuständig für
 Zusammenunter
 a. die Vereinbarung der interkommunalen Zusammenarbeit gemäss arbeit
 Gemeinden
 § 3 Abs. 1 Satz 2,
 b. die Erweiterung bestehender Zweckverbandsstatuten um den
 Zweck der Schaffung einer gemeinsamen KESB.
-§ 78.3 1 Für längstens fünf Jahre ab Inkrafttreten dieses Gesetzes Voraussetzungen
-dürfen Personen ohne Ausbildungsabschluss gemäss § 6 Abs. 2 als Mit- für Mitglieder
-Ersatzglieder und Ersatzmitglieder der KESB ernannt werden. Die Personen und
-mitglieder
-müssen eine mindestens fünfjährige Tätigkeit im Bereich des Kindesund Erwachsenenschutzrechts nachweisen.
-2 § 9 Abs. 1 bleibt vorbehalten.
-1. 1. 18 - 99
+
+1. 1. 20 - 107
 
 17
 
 232.3
 
 EG KESR
+
+Voraussetzungen
+für Mitglieder
+und Ersatzmitglieder
+
+§ 78.3 1 Für längstens fünf Jahre ab Inkrafttreten dieses Gesetzes
+dürfen Personen ohne Ausbildungsabschluss gemäss § 6 Abs. 2 als Mitglieder und Ersatzmitglieder der KESB ernannt werden. Die Personen
+müssen eine mindestens fünfjährige Tätigkeit im Bereich des Kindesund Erwachsenenschutzrechts nachweisen.
+2 § 9 Abs. 1 bleibt vorbehalten.
 
 Sitz der KESB
 gemäss Art. 25
@@ -878,16 +895,9 @@ Inkrafttreten: 1. Januar 2013.
 12 SR 210.
 13 SR 211.223.11.
 14 SR 272.
-15 SR 831.101.
-16 Text siehe OS 67, 443.
-17 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
-11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
-§ 74 wird auf den 1. Januar 2021 aufgehoben.
-18 Eingefügt durch G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft
-seit 1. März 2017.
-19 Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft
-seit 1. März 2017.
-20 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+15 SR 311.0.
+16 SR 831.101.
+17 Text siehe OS 67, 443.
 2
 
 18
@@ -895,6 +905,26 @@ seit 1. März 2017.
 EG KESR
 
 232.3
+
+18
+
+Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
+11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+§ 74 wird auf den 1. Januar 2021 aufgehoben.
+19 Eingefügt durch G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft
+seit 1. März 2017.
+20 Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft
+seit 1. März 2017.
+21 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+22 Fassung gemäss G vom 26. Februar 2018 (OS 74, 513; ABl 2017-06-30). In Kraft
+seit 1. November 2019.
+1. 1. 20 - 107
+
+19
+
+232.3
+
+EG KESR
 
 Anhang2
 1.
@@ -915,30 +945,28 @@ Anhang2
 15.
 16.
 
-Gemeindegesetz (GG) vom 6. Juni 1926 (LS 131.1): . . .16
+20
+
+Gemeindegesetz (GG) vom 6. Juni 1926 (LS 131.1): . . .17
 Gesetz über die politischen Rechte (GPR) vom 1. September
-2003 (LS 161): . . .16
-Haftungsgesetz vom 14. September 1969 (LS 170.1): . . .16
+2003 (LS 161): . . .17
+Haftungsgesetz vom 14. September 1969 (LS 170.1): . . .17
 Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959
-(LS 175.2): . . .16
-Gesetz über die Gerichts- und Behördenorganisation im Zivilund Strafprozess (GOG) vom 10. Mai 2010 (LS 211.1): . . .16
+(LS 175.2): . . .17
+Gesetz über die Gerichts- und Behördenorganisation im Zivilund Strafprozess (GOG) vom 10. Mai 2010 (LS 211.1): . . .17
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG
-zum ZGB) vom 2. April 1911 (LS 230): . . .16
-Gewaltschutzgesetz (GSG) vom 19. Juni 2006 (LS 351): . . .16
-Polizeigesetz (PolG) vom 23. April 2007 (LS 550.1): . . .16
-Steuergesetz (StG) vom 8. Juni 1997 (LS 631.1): . . .16
+zum ZGB) vom 2. April 1911 (LS 230): . . .17
+Gewaltschutzgesetz (GSG) vom 19. Juni 2006 (LS 351): . . .17
+Polizeigesetz (PolG) vom 23. April 2007 (LS 550.1): . . .17
+Steuergesetz (StG) vom 8. Juni 1997 (LS 631.1): . . .17
 Patientinnen- und Patientengesetz vom 5. April 2004
-(LS 813.13): . . .16
+(LS 813.13): . . .17
 Gesetz über die Zusatzleistungen zur eidgenössischen Alters-,
-Hinterlassenen- und Invalidenversicherung (Zusatzleistungsgesetz; ZLG) vom 7. Februar 1971 (LS 831.3): . . .16
-Sozialhilfegesetz (SHG) vom 14. Juni 1981 (LS 851.1): . . .16
+Hinterlassenen- und Invalidenversicherung (Zusatzleistungsgesetz; ZLG) vom 7. Februar 1971 (LS 831.3): . . .17
+Sozialhilfegesetz (SHG) vom 14. Juni 1981 (LS 851.1): . . .17
 Kinder- und Jugendhilfegesetz (KJHG) vom 14. März 2011
-(LS 852.1): . . .16
-Jugendhilfegesetz vom 14. Juni 1981: . . .16
+(LS 852.1): . . .17
+Jugendhilfegesetz vom 14. Juni 1981: . . .17
 Gesetz über Jagd und Vogelschutz vom 12. Mai 1929
-(LS 922.1): . . .16
-Gesetz über die Fischerei vom 5. Dezember 1976 (LS 923.1): . . .16
-
-1. 1. 18 - 99
-
-19
+(LS 922.1): . . .17
+Gesetz über die Fischerei vom 5. Dezember 1976 (LS 923.1): . . .17
