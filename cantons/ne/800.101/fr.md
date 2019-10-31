@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.101"
 title: "Loi portant constitution d’un établissement de droit public pour le maintien à domicile (NOMAD – Neuchâtel organise le maintien à domicile)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/63033/fr"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/63034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11987"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ pour le maintien à domicile
 (NOMAD – Neuchâtel organise le maintien à domicile)
 
 Etat au
-er
-1 décembre 2018
+1er novembre 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
@@ -69,13 +68,9 @@ Garantie de l'Etat
 
 Art. 4 L'Etat peut garantir les engagements financiers de NOMAD.
 
-o
-
-FO 2006 N 69
-1)
-RSN 101
-2)
-RSN 800.1
+FO 2006 No 69
+1) RSN 101
+2) RSN 800.1
 
 1
 
@@ -106,11 +101,16 @@ membres du Conseil d'administration, est régie par la loi sur la responsabilit�
 des collectivités publiques et de leurs agents (loi sur la responsabilité), du 26
 juin 19893).
 
-Rapports de travail Art. 9
+Rapports de travail Art. 94)
 
-Les rapports de travail de tout le personnel de NOMAD sont régis par
-une convention collective de travail de droit public (CCT Santé 21), sous
-réserve des exceptions prévues par la convention collective de travail ellemême.
+1
+
+La convention collective de travail CCT Santé 21 régit les rapports de
+travail du personnel de NOMAD, sous réserve des exceptions prévues par la
+CCT Santé 21 elle-même.
+Si les partenaires sociaux ne sont pas parvenus à un accord, le Conseil d’Etat
+fixe les conditions de travail.
+2
 
 Formation du
 personnel
@@ -129,7 +129,7 @@ Art. 11 Les autorités supérieures de NOMAD sont:
 
 2. Grand Conseil
 
-Art. 124)
+Art. 125)
 
 a) le Grand Conseil;
 b) le Conseil d'Etat.
@@ -146,19 +146,21 @@ planification sanitaire prises par NOMAD.
 Il est informé de la réalisation des objectifs de NOMAD par un rapport
 quadriennal établi par le Conseil d'Etat, conformément à l'article 83, alinéa 3,
 LS.
-3
-
-Il garantit si nécessaire les engagements de NOMAD.
-
 3)
 4)
+5)
 
 2
 
 RSN 150.10
+Teneur selon L du 19 février 2019 (FO 2019 N° 10) avec effet au 1er novembre 2019
 Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
 
 800.101
+3
+
+Il garantit si nécessaire les engagements de NOMAD.
+
 3. Conseil d'Etat
 
 Art. 13
@@ -220,26 +222,22 @@ Ils sont immédiatement rééligibles au maximum trois fois.
 
 Limite d'âge
 
-Art. 175)
+Art. 176)
 ans.
+6)
 
 1
 
 L'âge limite des membres du Conseil d'administration est fixée à 70
 
-2
-
-Lorsque le membre atteint 70 ans en cours de législature, son mandat peut
-
-5)
-
-er
-
-Teneur selon L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1 décembre 2018
+Teneur selon L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1er décembre 2018
 
 3
 
 800.101
+2
+
+Lorsque le membre atteint 70 ans en cours de législature, son mandat peut
 être exceptionnellement prolongé jusqu’à la fin de celle-ci.
 Compétences
 1. Généralités
@@ -315,10 +313,11 @@ président-e ou du ou de la vice-président-e.
 2
 
 Il se réunit également sur demande écrite et motivée d'au moins
-deux membres du Conseil d'administration ou du directeur ou de la directrice
+
 4
 
 800.101
+deux membres du Conseil d'administration ou du directeur ou de la directrice
 général-e.
 Quorum
 
@@ -647,49 +646,37 @@ Loi portant constitution d'un établissement de droit public
 pour le maintien à domicile
 (NOMAD – Neuchâtel organise le maintien à domicile)
 Modification du droit en vigueur (art. 56)
-1. Loi de santé (LS), du 6 février 19956)
-Art. 9, al. 2, let. h (nouvelle)7)
-Art. 16, al. 38)
-Art. 53, al. 2, let. a9)
-Art. 7710)
-Art. 78, let. b11)
-Art. 83, al. 312)
-Titre précédant l'art. 8713)
-Art. 87, al. 2 et 314)
-Art. 8815)
-Titre précédant l'art. 90a16)
-Art. 90a17)
-2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199618)
-Article premier19)
+1. Loi de santé (LS), du 6 février 19957)
+Art. 9, al. 2, let. h (nouvelle)8)
+Art. 16, al. 39)
+Art. 53, al. 2, let. a10)
+Art. 7711)
+Art. 78, let. b12)
+Art. 83, al. 313)
+Titre précédant l'art. 8714)
+Art. 87, al. 2 et 315)
+Art. 8816)
+Titre précédant l'art. 90a17)
+Art. 90a18)
+2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199619)
+Article premier20)
 
-6)
+7)
 
 RSN 800.1
 Texte inséré dans ladite L
+9) Texte inséré dans ladite L
+10) Texte inséré dans ladite L
+11) Texte inséré dans ladite L
+12) Texte inséré dans ladite L
+13) Texte inséré dans ladite L
+14) Texte inséré dans ladite L
+15) Texte inséré dans ladite L
+16) Abrogé
+17) Texte inséré dans ladite L
+18) Texte inséré dans ladite L
+19) RSN 802.10
+20) Texte inséré dans ladite L
 8)
-Texte inséré dans ladite L
-9)
-Texte inséré dans ladite L
-10)
-Texte inséré dans ladite L
-11)
-Texte inséré dans ladite L
-12)
-Texte inséré dans ladite L
-13)
-Texte inséré dans ladite L
-14)
-Texte inséré dans ladite L
-15)
-Abrogé
-16)
-Texte inséré dans ladite L
-17)
-Texte inséré dans ladite L
-18)
-RSN 802.10
-19)
-Texte inséré dans ladite L
-7)
 
 10
