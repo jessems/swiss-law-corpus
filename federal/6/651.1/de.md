@@ -5,1144 +5,530 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Bundesgesetz vom 28. September 2012 über die internationale Amtshilfe in Steuersachen (Steueramtshilfegesetz, StAhiG)"
 short: "StAhiG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-31-20170101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20191101/de/xml/fedlex-data-admin-ch-eli-cc-2013-31-20191101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die internationale Amtshilfe in Steuersachen
-
 651.1
+
+Bundesgesetz*<br>*über die internationale Amtshilfe in Steuersachen
 
 (Steueramtshilfegesetz, StAhiG)
-vom 28. September 2012 (Stand am 1. Januar 2017)
+
+vom 28. September 2012 (Stand am 1. November 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 6. Juli 20112,
+
+gestützt auf Artikel 173 Absatz 2 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 6. Juli 2011[^2],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen3
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen[^3]
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Dieses Gesetz regelt den Vollzug der Amtshilfe beim Informationsaustausch auf
+<sup>1</sup>
 
-Ersuchen sowie beim spontanen Informationsaustausch:4
-a.
+Dieses Gesetz regelt den Vollzug der Amtshilfe beim Informationsaustausch auf Ersuchen sowie beim spontanen Informationsaustausch:[^4]
 
-nach den Abkommen zur Vermeidung der Doppelbesteuerung;
+- a. nach den Abkommen zur Vermeidung der Doppelbesteuerung;
+- b. nach anderen internationalen Abkommen, die einen auf Steuersachen bezogenen Informationsaustausch vorsehen.
 
-b.
+<sup>2</sup> Vorbehalten sind die abweichenden Bestimmungen des im Einzelfall anwendbaren Abkommens.
 
-nach anderen internationalen Abkommen, die einen auf Steuersachen bezogenen Informationsaustausch vorsehen.
+###### Art. 2[^5] Zuständigkeit
 
-2 Vorbehalten sind die abweichenden Bestimmungen des im Einzelfall anwendbaren
+<sup>1</sup> Die Eidgenössische Steuerverwaltung (ESTV) ist für den Vollzug der Amtshilfe zuständig.
 
-Abkommens.
-Art. 25
+<sup>2</sup> Schweizerische Gerichte und die nach kantonalem oder kommunalem Recht zuständigen Steuerbehörden können einer Person in einem ausländischen Staat Schriftstücke unmittelbar durch die Post zustellen, wenn das anwendbare Abkommen dies zulässt.[^6]
 
-Zuständigkeit
-
-Die Eidgenössische Steuerverwaltung (ESTV) ist für den Vollzug der Amtshilfe
-zuständig.
-
-AS 2013 231
-1
-SR 101
-2
-BBl 2011 6193
-3
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-4
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-5
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-
-1
-
-651.1
-Art. 3
-
-Doppelbesteuerung
-
-Begriffe
+###### Art. 3 Begriffe
 
 In diesem Gesetz gelten als:
-a.6 betroffene Person: Person, über die im Amtshilfeersuchen Informationen
-verlangt werden, oder Person, deren Steuersituation Gegenstand des spontanen Informationsaustauschs ist;
-b.
 
-Informationsinhaberin oder Informationsinhaber: Person, die in der Schweiz
-über die verlangten Informationen verfügt;
+- a.[^7] *betroffene Person:* Person, über die im Amtshilfeersuchen Informationen verlangt werden, oder Person, deren Steuersituation Gegenstand des spontanen Informationsaustauschs ist;
+- b. *Informationsinhaberin oder Informationsinhaber**:* Person, die in der Schweiz über die verlangten Informationen verfügt;
+- b<sup>bis</sup>.[^8] *Informationsaustausch auf Ersuchen:* Austausch von Informationen gestützt auf ein Amtshilfeersuchen;
+- c.[^9] *Gruppenersuchen:* Amtshilfeersuchen, mit welchen Informationen über mehrere Personen verlangt werden, die nach einem identischen Verhaltensmuster vorgegangen sind und anhand präziser Angaben identifizierbar sind;
+- d.[^10] *spontaner Informationsaustausch:*unaufgeforderter Austausch von bei der ESTV oder den kantonalen Steuerverwaltungen vorhandenen Informationen, die für die zuständige ausländische Behörde voraussichtlich von Interesse sind.
 
-bbis.7Informationsaustausch auf Ersuchen: Austausch von Informationen gestützt
-auf ein Amtshilfeersuchen;
-c.8 Gruppenersuchen: Amtshilfeersuchen, mit welchen Informationen über
-mehrere Personen verlangt werden, die nach einem identischen Verhaltensmuster vorgegangen sind und anhand präziser Angaben identifizierbar sind;
-d.9 spontaner Informationsaustausch: unaufgeforderter Austausch von bei der
-ESTV oder den kantonalen Steuerverwaltungen vorhandenen Informationen,
-die für die zuständige ausländische Behörde voraussichtlich von Interesse
-sind.
-Art. 4
+###### Art. 4 Grundsätze
 
-Grundsätze
+<sup>1</sup> …[^11]
 
-1 …10
-2 Das Amtshilfeverfahren wird zügig durchgeführt.
-3 Die Übermittlung von Informationen zu Personen, die nicht betroffene Personen
+<sup>2</sup> Das Amtshilfeverfahren wird zügig durchgeführt.
 
-sind, ist unzulässig, wenn diese Informationen für die Beurteilung der Steuersituation der betroffenen Person nicht voraussichtlich relevant sind oder wenn berechtigte
-Interessen von Personen, die nicht betroffene Personen sind, das Interesse der ersuchenden Seite an der Übermittlung der Informationen überwiegen.11
+<sup>3</sup> Die Übermittlung von Informationen zu Personen, die nicht betroffene Personen sind, ist unzulässig, wenn diese Informationen für die Beurteilung der Steuersituation der betroffenen Person nicht voraussichtlich relevant sind oder wenn berechtigte Interessen von Personen, die nicht betroffene Personen sind, das Interesse der ersuchenden Seite an der Übermittlung der Informationen überwiegen.[^12]
 
-6
+###### Art. 5 Anwendbares Verfahrensrecht
 
-7
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, ist das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^13] (VwVG) anwendbar.
 
-8
-9
+<sup>2</sup> Artikel 22*a* Absatz 1 VwVG über den Stillstand der Fristen ist nicht anwendbar.
 
-10
+###### Art. 5a[^14] Vereinbarungen über den Datenschutz
 
-11
+Sieht das anwendbare Abkommen vor, dass die informierende Behörde Datenschutzbestimmungen bezeichnen kann, die von der empfangenden Behörde einzuhalten sind, so kann der Bundesrat Vereinbarungen über den Datenschutz abschliessen. Die einzuhaltenden Datenschutzbestimmungen müssen mindestens dem Schutzniveau des Bundesgesetzes vom 19. Juni 1992[^15] über den Datenschutz entsprechen.
 
-2
+# 2. Kapitel: Informationsaustausch auf Ersuchen[^16]
 
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Eingefügt durch Ziff. I des BG vom 21. Màrz 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und
-die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059;
-BBl 2015 5585).
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+## 1. Abschnitt: Ausländische Amtshilfeersuchen[^17]
 
-Steueramtshilfegesetz
+###### Art. 6 Ersuchen
 
-Art. 5
+<sup>1</sup> Das Ersuchen eines ausländischen Staates muss schriftlich in einer schweizerischen Amtssprache oder in Englisch gestellt werden und die im anwendbaren Abkommen vorgesehenen Angaben enthalten.
 
-651.1
+<sup>2</sup>
 
-Anwendbares Verfahrensrecht
+Enthält das anwendbare Abkommen keine Bestimmungen über den Inhalt eines Ersuchens und lässt sich aus dem Abkommen nichts anderes ableiten, so muss das Ersuchen folgende Angaben enthalten:
 
-1 Soweit
+- a. die Identität der betroffenen Person, wobei diese Identifikation auch auf andere Weise als durch Angabe des Namens und der Adresse erfolgen kann;
+- b. eine Beschreibung der verlangten Informationen sowie Angaben zur Form, in der der ersuchende Staat diese Informationen zu erhalten wünscht;
+- c. den Steuerzweck, für den die Informationen verlangt werden;
+- d. die Gründe zur Annahme, dass die verlangten Informationen sich im ersuchten Staat oder im Besitz oder unter der Kontrolle einer Informationsinhaberin oder eines Informationsinhabers befinden, die oder der im ersuchten Staat ansässig ist;
+- e. den Namen und die Adresse der mutmasslichen Informationsinhaberin oder des mutmasslichen Informationsinhabers, soweit bekannt;
+- f. die Erklärung, dass das Ersuchen den gesetzlichen und reglementarischen Vorgaben sowie der Verwaltungspraxis des ersuchenden Staates entspricht, sodass die ersuchende Behörde diese Informationen, wenn sie sich in ihrer Zuständigkeit befinden würden, in Anwendung ihres Rechts oder im ordentlichen Rahmen ihrer Verwaltungspraxis erhalten könnte;
+- g. die Erklärung, welche präzisiert, dass der ersuchende Staat die nach seinem innerstaatlichen Steuerverfahren üblichen Auskunftsquellen ausgeschöpft hat.
 
-dieses Gesetz nichts anderes bestimmt, ist das Verwaltungsverfahrensgesetz vom 20. Dezember 196812 (VwVG) anwendbar.
+<sup>2bis</sup> Der Bundesrat bestimmt den erforderlichen Inhalt eines Gruppenersuchens.[^18]
 
-2 Artikel 22a Absatz 1 VwVG über den Stillstand der Fristen ist nicht anwendbar.
+<sup>3</sup> Sind die Voraussetzungen nach den Absätzen 1 und 2 nicht erfüllt, so teilt die ESTV dies der ersuchenden Behörde schriftlich mit und gibt ihr Gelegenheit, ihr Ersuchen schriftlich zu ergänzen.[^19]
 
-Art. 5a13
-
-Vereinbarungen über den Datenschutz
-
-Sieht das anwendbare Abkommen vor, dass die informierende Behörde Datenschutzbestimmungen bezeichnen kann, die von der empfangenden Behörde einzuhalten sind, so kann der Bundesrat Vereinbarungen über den Datenschutz abschliessen. Die einzuhaltenden Datenschutzbestimmungen müssen mindestens dem
-Schutzniveau des Bundesgesetzes vom 19. Juni 199214 über den Datenschutz entsprechen.
-
-2. Kapitel: Informationsaustausch auf Ersuchen15
-1. Abschnitt: Ausländische Amtshilfeersuchen16
-Art. 6
-
-Ersuchen
-
-1 Das Ersuchen eines ausländischen Staates muss schriftlich in einer schweizeri-
-
-schen Amtssprache oder in Englisch gestellt werden und die im anwendbaren Abkommen vorgesehenen Angaben enthalten.
-2 Enthält das anwendbare Abkommen keine Bestimmungen über den Inhalt eines
-
-Ersuchens und lässt sich aus dem Abkommen nichts anderes ableiten, so muss das
-Ersuchen folgende Angaben enthalten:
-
-12
-13
-
-14
-15
-
-16
-
-a.
-
-die Identität der betroffenen Person, wobei diese Identifikation auch auf andere Weise als durch Angabe des Namens und der Adresse erfolgen kann;
-
-b.
-
-eine Beschreibung der verlangten Informationen sowie Angaben zur Form,
-in der der ersuchende Staat diese Informationen zu erhalten wünscht;
-
-c.
-
-den Steuerzweck, für den die Informationen verlangt werden;
-
-d.
-
-die Gründe zur Annahme, dass die verlangten Informationen sich im ersuchten Staat oder im Besitz oder unter der Kontrolle einer Informationsinhabe-
-
-SR 172.021
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-SR 235.1
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-
-3
-
-651.1
-
-Doppelbesteuerung
-
-rin oder eines Informationsinhabers befinden, die oder der im ersuchten
-Staat ansässig ist;
-e.
-
-den Namen und die Adresse der mutmasslichen Informationsinhaberin oder
-des mutmasslichen Informationsinhabers, soweit bekannt;
-
-f.
-
-die Erklärung, dass das Ersuchen den gesetzlichen und reglementarischen
-Vorgaben sowie der Verwaltungspraxis des ersuchenden Staates entspricht,
-sodass die ersuchende Behörde diese Informationen, wenn sie sich in ihrer
-Zuständigkeit befinden würden, in Anwendung ihres Rechts oder im ordentlichen Rahmen ihrer Verwaltungspraxis erhalten könnte;
-
-g.
-
-die Erklärung, welche präzisiert, dass der ersuchende Staat die nach seinem
-innerstaatlichen Steuerverfahren üblichen Auskunftsquellen ausgeschöpft
-hat.
-
-2bis Der Bundesrat bestimmt den erforderlichen Inhalt eines Gruppenersuchens.17
-3 Sind die Voraussetzungen nach den Absätzen 1 und 2 nicht erfüllt, so teilt die
-
-ESTV dies der ersuchenden Behörde schriftlich mit und gibt ihr Gelegenheit, ihr
-Ersuchen schriftlich zu ergänzen.18
-Art. 7
-
-Nichteintreten
+###### Art. 7 Nichteintreten
 
 Auf das Ersuchen wird nicht eingetreten, wenn:
-a.
 
-es zum Zweck der Beweisausforschung gestellt worden ist;
+- a. es zum Zweck der Beweisausforschung gestellt worden ist;
+- b. Informationen verlangt werden, die von den Amtshilfebestimmungen des anwendbaren Abkommens nicht erfasst sind; oder
+- c. es den Grundsatz von Treu und Glauben verletzt, insbesondere wenn es auf Informationen beruht, die durch nach schweizerischem Recht strafbare Handlungen erlangt worden sind.
 
-b.
+## 2. Abschnitt: Informationsbeschaffung[^20]
 
-Informationen verlangt werden, die von den Amtshilfebestimmungen des
-anwendbaren Abkommens nicht erfasst sind; oder
+###### Art. 8 Grundsätze
 
-c.
+<sup>1</sup> Zur Beschaffung von Informationen dürfen nur Massnahmen durchgeführt werden, die nach schweizerischem Recht zur Veranlagung und Durchsetzung der Steuern, die Gegenstand des Ersuchens sind, durchgeführt werden könnten.
 
-es den Grundsatz von Treu und Glauben verletzt, insbesondere wenn es auf
-Informationen beruht, die durch nach schweizerischem Recht strafbare
-Handlungen erlangt worden sind.
+<sup>2</sup> Informationen, die sich im Besitz einer Bank, eines anderen Finanzinstituts, einer beauftragten oder bevollmächtigten Person, einer Treuhänderin oder eines Treuhänders befinden oder die sich auf Beteiligungen an einer Person beziehen, können verlangt werden, wenn das anwendbare Abkommen ihre Übermittlung vorsieht.
 
-2. Abschnitt: Informationsbeschaffung19
-Art. 8
+<sup>3</sup> Die ESTV wendet sich zur Beschaffung der Informationen an die Personen und Behörden nach den Artikeln 9–12, von denen sie annehmen kann, dass sie über die Informationen verfügen.
 
-Grundsätze
+<sup>4</sup> Die ersuchende Behörde hat keinen Anspruch auf Akteneinsicht oder Anwesenheit bei den Verfahrenshandlungen in der Schweiz.
 
-1 Zur Beschaffung von Informationen dürfen nur Massnahmen durchgeführt werden,
+<sup>5</sup> Die Kosten aus der Informationsbeschaffung werden nicht erstattet.
 
-die nach schweizerischem Recht zur Veranlagung und Durchsetzung der Steuern,
-die Gegenstand des Ersuchens sind, durchgeführt werden könnten.
-2 Informationen, die sich im Besitz einer Bank, eines anderen Finanzinstituts, einer
+<sup>6</sup> Anwältinnen und Anwälte, die nach dem Anwaltsgesetz vom 23. Juni 2000[^21] (BGFA) zur Vertretung vor schweizerischen Gerichten berechtigt sind, können die Herausgabe von Unterlagen und Informationen verweigern, die durch das Anwaltsgeheimnis geschützt sind.
 
-beauftragten oder bevollmächtigten Person, einer Treuhänderin oder eines Treuhän17
-18
-19
+###### Art. 9 Beschaffung von Informationen bei der betroffenen Person
 
-4
+<sup>1</sup> Ist die betroffene Person in der Schweiz beschränkt oder unbeschränkt steuerpflichtig, so verlangt die ESTV von ihr die Herausgabe der Informationen, die voraussichtlich für die Beantwortung des Ersuchens erforderlich sind. Sie setzt hierfür eine Frist.
 
-Eingefügt durch Ziff. I des BG vom 21. Màrz 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-Fassung gemäss Ziff. I des BG vom 21. Màrz 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+<sup>2</sup> Sie informiert die betroffene Person über den Inhalt des Ersuchens, soweit dies für die Informationsbeschaffung notwendig ist.
 
-Steueramtshilfegesetz
+<sup>3</sup> Die betroffene Person muss alle relevanten Informationen herausgeben, die sich in ihrem Besitz oder unter ihrer Kontrolle befinden.
 
-651.1
+<sup>4</sup> Die ESTV führt Verwaltungsmassnahmen wie Buchprüfungen oder Augenscheine durch, soweit dies für die Beantwortung des Ersuchens erforderlich ist. Sie informiert die für die Veranlagung der betroffenen Person zuständige kantonale Steuerverwaltung über die Massnahmen und gibt ihr Gelegenheit, an deren Durchführung teilzunehmen.
 
-ders befinden oder die sich auf Beteiligungen an einer Person beziehen, können
-verlangt werden, wenn das anwendbare Abkommen ihre Übermittlung vorsieht.
-3 Die ESTV wendet sich zur Beschaffung der Informationen an die Personen und
+<sup>5</sup> …[^22]
 
-Behörden nach den Artikeln 9–12, von denen sie annehmen kann, dass sie über die
-Informationen verfügen.
-4 Die ersuchende Behörde hat keinen Anspruch auf Akteneinsicht oder Anwesenheit
+###### Art. 10 Beschaffung von Informationen bei der Informationsinhaberin<br>oder dem Informationsinhaber
 
-bei den Verfahrenshandlungen in der Schweiz.
-5 Die Kosten aus der Informationsbeschaffung werden nicht erstattet.
-6 Anwältinnen und Anwälte, die nach dem Anwaltsgesetz vom 23. Juni 200020
+<sup>1</sup> Die ESTV verlangt von der Informationsinhaberin oder dem Informationsinhaber die Herausgabe der Informationen, die voraussichtlich für die Beantwortung des Ersuchens erforderlich sind. Sie setzt hierfür eine Frist.
 
-(BGFA) zur Vertretung vor schweizerischen Gerichten berechtigt sind, können die
-Herausgabe von Unterlagen und Informationen verweigern, die durch das Anwaltsgeheimnis geschützt sind.
-Art. 9
+<sup>2</sup> Sie informiert die Informationsinhaberin oder den Informationsinhaber über den Inhalt des Ersuchens, soweit dies für die Informationsbeschaffung notwendig ist.
 
-Beschaffung von Informationen bei der betroffenen Person
+<sup>3</sup> Die Informationsinhaberin oder der Informationsinhaber muss alle relevanten Informationen herausgeben, die sich in eigenem Besitz oder unter eigener Kontrolle befinden.
 
-1 Ist die betroffene Person in der Schweiz beschränkt oder unbeschränkt steuer-
+<sup>4</sup> …[^23]
 
-pflichtig, so verlangt die ESTV von ihr die Herausgabe der Informationen, die
-voraussichtlich für die Beantwortung des Ersuchens erforderlich sind. Sie setzt
-hierfür eine Frist.
-2 Sie informiert die betroffene Person über den Inhalt des Ersuchens, soweit dies für
+###### Art. 11 Beschaffung von Informationen im Besitz <br>der kantonalen Steuerverwaltungen
 
-die Informationsbeschaffung notwendig ist.
-3 Die betroffene Person muss alle relevanten Informationen herausgeben, die sich in
+<sup>1</sup> Die ESTV verlangt von den zuständigen kantonalen Steuerverwaltungen die Übermittlung der Informationen, die voraussichtlich für die Beantwortung des Ersuchens erforderlich sind. Soweit notwendig, kann sie die Übermittlung des vollständigen Steuerdossiers verlangen.
 
-ihrem Besitz oder unter ihrer Kontrolle befinden.
-4 Die ESTV führt Verwaltungsmassnahmen wie Buchprüfungen oder Augenscheine
+<sup>2</sup> Sie übermittelt den kantonalen Steuerverwaltungen den vollständigen Inhalt des Ersuchens und setzt für die Übermittlung der Informationen eine Frist.
 
-durch, soweit dies für die Beantwortung des Ersuchens erforderlich ist. Sie informiert die für die Veranlagung der betroffenen Person zuständige kantonale Steuerverwaltung über die Massnahmen und gibt ihr Gelegenheit, an deren Durchführung
-teilzunehmen.
-5 …21
+###### Art. 12 Beschaffung von Informationen im Besitz<br>anderer schweizerischer Behörden
 
-Art. 10
+<sup>1</sup> Die ESTV verlangt von den Behörden des Bundes, der Kantone und der Gemeinden die Übermittlung der Informationen, die voraussichtlich für die Beantwortung des Ersuchens erforderlich sind.
 
-Beschaffung von Informationen bei der Informationsinhaberin
-oder dem Informationsinhaber
+<sup>2</sup> Sie informiert die Behörden über den wesentlichen Inhalt des Ersuchens und setzt für die Übermittlung eine Frist.
 
-1 Die ESTV verlangt von der Informationsinhaberin oder dem Informationsinhaber
+###### Art. 13 Zwangsmassnahmen
 
-die Herausgabe der Informationen, die voraussichtlich für die Beantwortung des
-Ersuchens erforderlich sind. Sie setzt hierfür eine Frist.
-2 Sie informiert die Informationsinhaberin oder den Informationsinhaber über den
+<sup>1</sup>
 
-Inhalt des Ersuchens, soweit dies für die Informationsbeschaffung notwendig ist.
+Zwangsmassnahmen können angeordnet werden:
 
-20
-21
+- a. wenn das schweizerische Recht die Durchführung von Zwangsmassnahmen vorsieht; oder
+- b. zur Einforderung von Informationen nach Artikel 8 Absatz 2.
 
-SR 935.61
-Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung
-und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059;
-BBl 2015 5585).
+<sup>2</sup>
 
-5
+Die ESTV kann zur Beschaffung von Informationen ausschliesslich folgende Zwangsmassnahmen anwenden:
 
-651.1
+- a. die Durchsuchung von Räumen oder von Gegenständen und Unterlagen in Schriftform oder auf Bild- oder Datenträgern;
+- b. die Beschlagnahme von Gegenständen und Unterlagen in Schriftform oder auf Bild- oder Datenträgern;
+- c. die polizeiliche Vorführung gehörig vorgeladener Zeuginnen und Zeugen.
 
-Doppelbesteuerung
+<sup>3</sup> Die Zwangsmassnahmen sind vom Direktor oder von der Direktorin der ESTV oder von der zur Stellvertretung befugten Person anzuordnen.
 
-3 Die
+<sup>4</sup> Ist Gefahr im Verzug und kann eine Zwangsmassnahme nicht rechtzeitig angeordnet werden, so darf die mit dem Vollzug der Informationsbeschaffung betraute Person von sich aus eine Zwangsmassnahme durchführen. Diese Zwangsmassnahme hat nur Bestand, wenn sie vom Direktor oder von der Direktorin der ESTV oder von der zur Stellvertretung befugten Person innert drei Werktagen genehmigt wird.
 
-Informationsinhaberin oder der Informationsinhaber muss alle relevanten
-Informationen herausgeben, die sich in eigenem Besitz oder unter eigener Kontrolle
-befinden.
+<sup>5</sup> Die Polizeibehörden der Kantone und Gemeinden sowie andere Behörden unterstützen die ESTV bei der Durchführung der Zwangsmassnahmen.
 
-4 …22
+<sup>6</sup> Die betroffenen kantonalen Steuerverwaltungen können an der Durchführung der Zwangsmassnahmen teilnehmen.
 
-Art. 11
+<sup>7</sup> Im Übrigen sind die Artikel 42 sowie 45–50 Absätze 1 und 2 des Bundesgesetzes vom 22. März 1974[^24] über das Verwaltungsstrafrecht anwendbar.
 
-Beschaffung von Informationen im Besitz
-der kantonalen Steuerverwaltungen
+###### Art. 14 Information der beschwerdeberechtigten Personen
 
-1 Die ESTV verlangt von den zuständigen kantonalen Steuerverwaltungen die
-Übermittlung der Informationen, die voraussichtlich für die Beantwortung des
-Ersuchens erforderlich sind. Soweit notwendig, kann sie die Übermittlung des
-vollständigen Steuerdossiers verlangen.
-2 Sie übermittelt den kantonalen Steuerverwaltungen den vollständigen Inhalt des
+<sup>1</sup> Die ESTV informiert die betroffene Person über die wesentlichen Teile des Ersuchens.[^25]
 
-Ersuchens und setzt für die Übermittlung der Informationen eine Frist.
-Art. 12
+<sup>2</sup> Sie informiert die weiteren Personen, von deren Beschwerdeberechtigung nach Artikel 19 Absatz 2 sie aufgrund der Akten ausgehen muss, über das Amtshilfeverfahren.[^26]
 
-Beschaffung von Informationen im Besitz
-anderer schweizerischer Behörden
+<sup>3</sup> Ist eine Person nach Absatz 1 oder 2 (beschwerdeberechtigte Person) im Ausland ansässig, so ersucht die ESTV die Informationsinhaberin oder den Informationsinhaber, diese Person aufzufordern, in der Schweiz eine zur Zustellung bevollmächtigte Person zu bezeichnen. Sie setzt hierfür eine Frist.
 
-1 Die ESTV verlangt von den Behörden des Bundes, der Kantone und der Gemein-
+<sup>4</sup>
 
-den die Übermittlung der Informationen, die voraussichtlich für die Beantwortung
-des Ersuchens erforderlich sind.
-2 Sie informiert die Behörden über den wesentlichen Inhalt des Ersuchens und setzt
+Sie kann die im Ausland ansässige beschwerdeberechtigte Person direkt informieren, wenn:
 
-für die Übermittlung eine Frist.
-Art. 13
+- a. es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen; oder
+- b. die ersuchende Behörde diesem Vorgehen im Einzelfall ausdrücklich zustimmt.[^27]
 
-Zwangsmassnahmen
+<sup>5</sup> Kann eine beschwerdeberechtigte Person nicht erreicht werden, so informiert die ESTV sie auf dem Weg der ersuchenden Behörde oder durch Veröffentlichung im Bundesblatt über das Ersuchen. Sie fordert sie auf, eine zur Zustellung bevollmächtigte Person zu bezeichnen. Sie setzt hierfür eine Frist von zehn Tagen.[^28]
 
-1 Zwangsmassnahmen können angeordnet werden:
+###### Art. 14a[^29] Information bei Gruppenersuchen
 
-a.
+<sup>1</sup> Auf Verlangen der ESTV muss die Informationsinhaberin oder der Informationsinhaber die von einem Gruppenersuchen betroffenen Personen identifizieren.
 
-wenn das schweizerische Recht die Durchführung von Zwangsmassnahmen
-vorsieht; oder
+<sup>2</sup> Die ESTV informiert die beschwerdeberechtigten Personen mit Sitz oder Wohnsitz in der Schweiz über das Ersuchen.
 
-b.
+<sup>3</sup> Sie ersucht die Informationsinhaberin oder den Informationsinhaber darum, die beschwerdeberechtigten Personen mit Sitz oder Wohnsitz im Ausland über das Ersuchen zu informieren und sie gleichzeitig aufzufordern, eine zur Zustellung bevollmächtigte Person in der Schweiz zu bezeichnen.
 
-zur Einforderung von Informationen nach Artikel 8 Absatz 2.
+<sup>3bis</sup>
 
-2 Die
+Sie kann die im Ausland ansässige beschwerdeberechtigte Person direkt informieren, wenn:
 
-ESTV kann zur Beschaffung von Informationen ausschliesslich folgende
-Zwangsmassnahmen anwenden:
-a.
+- a. es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen; oder
+- b. die ersuchende Behörde diesem Vorgehen im Einzelfall ausdrücklich zustimmt.[^30]
 
-die Durchsuchung von Räumen oder von Gegenständen und Unterlagen in
-Schriftform oder auf Bild- oder Datenträgern;
+<sup>4</sup>
 
-b.
+Sie informiert zudem die vom Gruppenersuchen betroffenen Personen ohne Namensnennung durch Publikation im Bundesblatt:
 
-die Beschlagnahme von Gegenständen und Unterlagen in Schriftform oder
-auf Bild- oder Datenträgern;
+- a. über den Eingang und den Inhalt des Ersuchens;
+- b.[^31]
+  über ihre Pflicht, der ESTV eine der folgenden Adressen anzugeben:
+  - 1. ihre inländische Adresse, sofern sie ihren Sitz oder Wohnsitz in der Schweiz haben,
+  - 2. ihre ausländische Adresse, sofern es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen, oder
+  - 3. die Adresse einer zur Zustellung bevollmächtigten Person in der Schweiz;
+- c. über das vereinfachte Verfahren nach Artikel 16; und
+- d. darüber, dass eine Schlussverfügung für jede beschwerdeberechtigte Person erlassen wird, sofern diese nicht dem vereinfachten Verfahren zugestimmt hat.
 
-c.
+<sup>5</sup> Die Frist zur Angabe der Adresse nach Absatz 4 Buchstabe b beträgt 20 Tage. Sie beginnt am Tag nach der Publikation im Bundesblatt zu laufen.[^32]
 
-die polizeiliche Vorführung gehörig vorgeladener Zeuginnen und Zeugen.
+<sup>6</sup> Kann die ESTV eine Schlussverfügung den beschwerdeberechtigten Personen nicht zustellen, so notifiziert sie diesen die Verfügung ohne Namensnennung durch Mitteilung im Bundesblatt. Die Beschwerdefrist beginnt am Tag nach der Notifikation im Bundesblatt zu laufen.
 
-3 Die Zwangsmassnahmen sind vom Direktor oder von der Direktorin der ESTV
+###### Art. 15 Mitwirkungsrecht und Akteneinsicht
 
-oder von der zur Stellvertretung befugten Person anzuordnen.
-22
+<sup>1</sup> Die beschwerdeberechtigten Personen können sich am Verfahren beteiligen und Einsicht in die Akten nehmen.
 
-6
+<sup>2</sup> Soweit die ausländische Behörde Geheimhaltungsgründe hinsichtlich gewisser Aktenstücke glaubhaft macht, kann die ESTV einer beschwerdeberechtigten Person die Einsicht in die entsprechenden Aktenstücke nach Artikel 27 VwVG[^33] verweigern.[^34]
 
-Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung
-und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059;
-BBl 2015 5585).
+## 3. Abschnitt: Verfahren[^35]
 
-Steueramtshilfegesetz
+###### Art. 16 Vereinfachtes Verfahren
 
-651.1
+<sup>1</sup> Stimmen die beschwerdeberechtigten Personen der Übermittlung der Informationen an die ersuchende Behörde zu, so teilen sie dies der ESTV schriftlich mit. Diese Zustimmung ist unwiderruflich.
 
-4 Ist Gefahr im Verzug und kann eine Zwangsmassnahme nicht rechtzeitig angeord-
+<sup>2</sup> Die ESTV schliesst das Verfahren ab, indem sie die Informationen unter Hinweis auf die Zustimmung der beschwerdeberechtigten Personen an die ersuchende Behörde übermittelt.
 
-net werden, so darf die mit dem Vollzug der Informationsbeschaffung betraute
-Person von sich aus eine Zwangsmassnahme durchführen. Diese Zwangsmassnahme
-hat nur Bestand, wenn sie vom Direktor oder von der Direktorin der ESTV oder von
-der zur Stellvertretung befugten Person innert drei Werktagen genehmigt wird.
-5 Die Polizeibehörden der Kantone und Gemeinden sowie andere Behörden unter-
+<sup>3</sup> Betrifft die Zustimmung nur einen Teil der Informationen, so wird für die übrigen Informationen das ordentliche Verfahren durchgeführt.
 
-stützen die ESTV bei der Durchführung der Zwangsmassnahmen.
-6 Die betroffenen kantonalen Steuerverwaltungen können an der Durchführung der
+###### Art. 17 Ordentliches Verfahren
 
-Zwangsmassnahmen teilnehmen.
-7 Im Übrigen sind die Artikel 42 sowie 45–50 Absätze 1 und 2 des Bundesgesetzes
+<sup>1</sup> Die ESTV eröffnet jeder beschwerdeberechtigten Person eine Schlussverfügung, in der die Amtshilfeleistung begründet und der Umfang der zu übermittelnden Informationen bestimmt werden.
 
-vom 22. März 197423 über das Verwaltungsstrafrecht anwendbar.
-Art. 14
+<sup>2</sup> Informationen, die voraussichtlich nicht erheblich sind, dürfen nicht übermittelt werden. Sie werden von der ESTV ausgesondert oder unkenntlich gemacht.
 
-Information der beschwerdeberechtigten Personen
+<sup>3</sup> Einer im Ausland ansässigen beschwerdeberechtigten Person eröffnet die ESTV die Schlussverfügung über die zur Zustellung bevollmächtigte Person oder direkt, sofern es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen. Andernfalls eröffnet sie die Verfügung durch Veröffentlichung im Bundesblatt.[^36]
 
-1 Die ESTV informiert die betroffene Person über die wesentlichen Teile des Ersu-
+<sup>4</sup> Über den Erlass und den Inhalt der Schlussverfügung informiert sie gleichzeitig die betroffenen kantonalen Steuerverwaltungen.
 
-chens.24
-2 Sie informiert die weiteren Personen, von deren Beschwerdeberechtigung nach
+###### Art. 18 Kosten
 
-Artikel 19 Absatz 2 sie aufgrund der Akten ausgehen muss, über das Amtshilfeverfahren.25
-3 Ist eine Person nach Absatz 1 oder 2 (beschwerdeberechtigte Person) im Ausland
+<sup>1</sup> Die Amtshilfeersuchen werden ohne Kostenauferlegung ausgeführt.
 
-ansässig, so ersucht die ESTV die Informationsinhaberin oder den Informationsinhaber, diese Person aufzufordern, in der Schweiz eine zur Zustellung bevollmächtigte Person zu bezeichnen. Sie setzt hierfür eine Frist.
-4 Sie kann die im Ausland ansässige beschwerdeberechtigte Person direkt infor-
+<sup>2</sup>
 
-mieren, wenn:
-a.
+Die ESTV kann Kosten, die ihr im Zusammenhang mit dem Informationsaustausch erwachsen, der betroffenen Person, der Informationsinhaberin oder dem Informationsinhaber ganz oder teilweise auferlegen, wenn:
 
-es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen; oder
+- a. die Kosten einen ausserordentlichen Umfang erreichen; und
+- b. die betroffene Person, die Informationsinhaberin oder der Informationsinhaber durch eigenes Fehlverhalten wesentlich zur Entstehung der Kosten beigetragen hat.
 
-b.
+<sup>3</sup> Der Bundesrat umschreibt die Voraussetzungen nach Absatz 2 näher und regelt die Einzelheiten.
 
-die ersuchende Behörde diesem Vorgehen im Einzelfall ausdrücklich zustimmt.26
+###### Art. 18a[^37] Verstorbene Personen
 
-5 Kann eine beschwerdeberechtigte Person nicht erreicht werden, so informiert die
+Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnachfolgerinnen und Rechtsnachfolger erhalten Parteistellung.
 
-ESTV sie auf dem Weg der ersuchenden Behörde oder durch Veröffentlichung im
-Bundesblatt über das Ersuchen. Sie fordert sie auf, eine zur Zustellung bevollmächtigte Person zu bezeichnen. Sie setzt hierfür eine Frist von zehn Tagen.27
-23
-24
-25
-26
+###### Art. 19 Beschwerdeverfahren
 
-27
+<sup>1</sup> Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfügung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit der Schlussverfügung angefochten werden.
 
-SR 313.0
-Fassung gemäss Ziff. I des BG vom 21. Màrz 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-Fassung gemäss Ziff. I des BG vom 21. Màrz 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Fassung des dritten Satzes gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die
-gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059;
-BBl 2015 5585).
+<sup>2</sup> Zur Beschwerde berechtigt sind die betroffene Person sowie weitere Personen unter den Voraussetzungen von Artikel 48 VwVG[^38].
 
-7
+<sup>3</sup> Die Beschwerde hat aufschiebende Wirkung. Artikel 55 Absätze 2–4 VwVG ist anwendbar.
 
-651.1
+<sup>4</sup> Es findet grundsätzlich nur ein Schriftenwechsel statt.
 
-Doppelbesteuerung
+<sup>5</sup> Im Übrigen gelten die Bestimmungen über die Bundesrechtspflege.
 
-Art. 14a28
+###### Art. 20 Abschluss des Verfahrens
 
-Information bei Gruppenersuchen
+<sup>1</sup> Ist die Schlussverfügung oder der Beschwerdeentscheid rechtskräftig geworden, so übermittelt die ESTV die zum Austausch bestimmten Informationen an die ersuchende Behörde.
 
-1 Auf Verlangen der ESTV muss die Informationsinhaberin oder der Informations-
+<sup>2</sup> Sie weist die ersuchende Behörde auf die Einschränkung der Verwendbarkeit der übermittelten Informationen sowie auf die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren Abkommens hin.
 
-inhaber die von einem Gruppenersuchen betroffenen Personen identifizieren.
-2 Die ESTV informiert die beschwerdeberechtigten Personen mit Sitz oder Wohnsitz
+<sup>3</sup> Sieht das anwendbare Abkommen vor, dass die im Rahmen des Amtshilfeverfahrens erhaltenen Informationen auch für andere Zwecke als für Steuerzwecke verwendet oder an einen Drittstaat weitergeleitet werden dürfen, sofern die zuständige Behörde des ersuchten Staates dieser Verwendung oder Weiterleitung zustimmt, so erteilt die ESTV nach entsprechender Prüfung ihre Zustimmung.[^39] Sollen die erhaltenen Informationen an Strafbehörden weitergeleitet werden, so erteilt die ESTV die Zustimmung im Einvernehmen mit dem Bundesamt für Justiz.
 
-in der Schweiz über das Ersuchen.
-3 Sie ersucht die Informationsinhaberin oder den Informationsinhaber darum, die
+###### Art. 21 Verwendung der Informationen zur Durchsetzung <br>des schweizerischen Steuerrechts
 
-beschwerdeberechtigten Personen mit Sitz oder Wohnsitz im Ausland über das
-Ersuchen zu informieren und sie gleichzeitig aufzufordern, eine zur Zustellung
-bevollmächtigte Person in der Schweiz zu bezeichnen.
-3bis Sie kann die im Ausland ansässige beschwerdeberechtigte Person direkt informieren, wenn:
+<sup>1</sup> Zur Durchsetzung des schweizerischen Steuerrechts dürfen nur die der ersuchenden Behörde übermittelten Informationen verwendet werden.
 
-a.
+<sup>2</sup> Bankinformationen dürfen nur weiterverwendet werden, soweit sie nach schweizerischem Recht hätten beschafft werden können.
 
-es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen; oder
+<sup>3</sup> Wurden die Informationen aufgrund der Mitwirkungspflicht einer Person erlangt, so dürfen sie in einem Strafverfahren gegen diese Person nur verwendet werden, wenn die Person zustimmt oder die Informationen auch ohne ihre Mitwirkung hätten erlangt werden können.
 
-b.
+###### Art. 21a[^40] Verfahren mit nachträglicher Information der beschwerdeberechtigten Personen[^41]
 
-die ersuchende Behörde diesem Vorgehen im Einzelfall ausdrücklich zustimmt.29
+<sup>1</sup> Die ESTV informiert die beschwerdeberechtigten Personen ausnahmsweise erst nach Übermittlung der Informationen mittels Verfügung über ein Ersuchen, wenn die ersuchende Behörde glaubhaft macht, dass der Zweck der Amtshilfe und der Erfolg ihrer Untersuchung durch die vorgängige Information vereitelt würden.
 
-4 Sie informiert zudem die vom Gruppenersuchen betroffenen Personen ohne Na-
+<sup>2</sup> Wird gegen die Verfügung Beschwerde erhoben, so kann lediglich die Feststellung der Rechtswidrigkeit verlangt werden.
 
-mensnennung durch Publikation im Bundesblatt:
-a.
+<sup>3</sup> Die ESTV informiert die Informationsinhaberinnen, Informationsinhaber und Behörden, denen das Ersuchen zur Kenntnis gebracht wurde, über den Informationsaufschub. Diese Personen und Behörden dürfen die beschwerdeberechtigten Personen bis zu deren nachträglicher Information nicht über das Ersuchen informieren.
 
-über den Eingang und den Inhalt des Ersuchens;
+<sup>4</sup> und <sup>5</sup> …[^42]
 
-b.30
+## 4. Abschnitt: Schweizerische Amtshilfeersuchen[^43]
 
-über ihre Pflicht, der ESTV eine der folgenden Adressen anzugeben:
-1. ihre inländische Adresse, sofern sie ihren Sitz oder Wohnsitz in der
-Schweiz haben,
-2. ihre ausländische Adresse, sofern es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen, oder
-3. die Adresse einer zur Zustellung bevollmächtigten Person in der
-Schweiz;
+###### Art. 22
 
-c.
+<sup>1</sup> Die interessierten Steuerbehörden richten ihr Ersuchen um internationale Amtshilfe an die ESTV.
 
-über das vereinfachte Verfahren nach Artikel 16; und
+<sup>2</sup> Die ESTV prüft das Ersuchen und entscheidet, ob die Voraussetzungen nach den Amtshilfebestimmungen des anwendbaren Abkommens erfüllt sind. Sind die Voraussetzungen nicht erfüllt, so teilt sie dies der ersuchenden Behörde schriftlich mit und gibt ihr Gelegenheit, ihr Ersuchen schriftlich zu ergänzen.
 
-d.
+<sup>3</sup> Die ESTV leitet das Ersuchen an die zuständige ausländische Behörde weiter und begleitet das Amtshilfeverfahren bis zu seinem Abschluss.
 
-darüber, dass eine Schlussverfügung für jede beschwerdeberechtigte Person
-erlassen wird, sofern diese nicht dem vereinfachten Verfahren zugestimmt
-hat.
+<sup>4</sup> Gegen schweizerische Ersuchen um internationale Amtshilfe kann keine Beschwerde erhoben werden.
 
-5 Die Frist zur Angabe der Adresse nach Absatz 4 Buchstabe b beträgt 20 Tage. Sie
+<sup>5</sup> Die ESTV leitet die aus dem Ausland erhaltenen Informationen an die interessierten Steuerbehörden weiter und verweist gleichzeitig auf die Einschränkungen bei deren Verwendung und die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren Abkommens.
 
-beginnt am Tag nach der Publikation im Bundesblatt zu laufen.31
+<sup>5bis</sup> Die ESTV prüft, ob die aus dem Ausland erhaltenen Informationen für weitere schweizerische Behörden von Interesse sind, und leitet die Informationen an diese weiter, sofern dies nach dem anwendbaren Abkommen zulässig und nach schweizerischem Recht vorgesehen ist. Sie holt gegebenenfalls die Zustimmung der zuständigen Behörde des ersuchten Staates ein.[^44]
 
-28
-29
+<sup>6</sup> Amtshilfeersuchen zu Bankinformationen dürfen nur gestellt werden, soweit diese Informationen nach schweizerischem Recht beschafft werden könnten.
 
-30
+<sup>7</sup> Absatz 6 gilt nicht in Bezug auf Staaten, von denen die Schweiz Informationen ohne vorgängiges Ersuchen erhalten kann.[^45]
 
-31
+# 3. Kapitel:[^46] Spontaner Informationsaustausch
 
-8
+###### Art. 22a Grundsätze
 
-Eingefügt durch Ziff. I des BG vom 21. Màrz 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+<sup>1</sup> Der Bundesrat regelt die Pflichten im Zusammenhang mit dem spontanen Informationsaustausch im Einzelnen. Er orientiert sich dabei an den internationalen Standards und an der Praxis anderer Staaten.
 
-Steueramtshilfegesetz
+<sup>2</sup> Die ESTV und die kantonalen Steuerverwaltungen treffen die notwendigen Massnahmen, damit die Fälle identifiziert werden, in denen spontan Informationen auszutauschen sind.
 
-651.1
+<sup>3</sup> Die kantonalen Steuerverwaltungen stellen der ESTV die zur Übermittlung an die zuständigen ausländischen Behörden vorgesehenen Informationen unaufgefordert und fristgerecht zu.
 
-6 Kann
+<sup>4</sup> Die ESTV prüft diese Informationen und entscheidet, welche Informationen übermittelt werden.
 
-die ESTV eine Schlussverfügung den beschwerdeberechtigten Personen
-nicht zustellen, so notifiziert sie diesen die Verfügung ohne Namensnennung durch
-Mitteilung im Bundesblatt. Die Beschwerdefrist beginnt am Tag nach der Notifikation im Bundesblatt zu laufen.
-Art. 15
+<sup>5</sup> Das Eidgenössische Finanzdepartement (EFD) kann Weisungen erlassen; insbesondere kann es den kantonalen Steuerverwaltungen die Verwendung bestimmter Formulare vorschreiben und verlangen, dass gewisse Formulare ausschliesslich in elektronischer Form eingereicht werden.
 
-Mitwirkungsrecht und Akteneinsicht
+###### Art. 22b Information der beschwerdeberechtigten Personen
 
-1 Die beschwerdeberechtigten Personen können sich am Verfahren beteiligen und
+<sup>1</sup> Die ESTV informiert die betroffene Person und weitere Personen, von deren Beschwerdeberechtigung nach Artikel 48 VwVG[^47] sie aufgrund der Akten ausgehen muss, über den vorgesehenen spontanen Informationsaustausch.
 
-Einsicht in die Akten nehmen.
-2 Soweit
+<sup>2</sup> Sie informiert diese Personen ausnahmsweise erst nach dem spontanen Informationsaustausch über dessen Durchführung, wenn der Zweck der Amtshilfe und der Erfolg einer Untersuchung durch die vorgängige Information vereitelt würden. Im Übrigen gilt Artikel 21*a* Absätze 2 und 3 sinngemäss.
 
-die ausländische Behörde Geheimhaltungsgründe hinsichtlich gewisser
-Aktenstücke glaubhaft macht, kann die ESTV einer beschwerdeberechtigten Person
-die Einsicht in die entsprechenden Aktenstücke nach Artikel 27 VwVG32 verweigern.33
+<sup>3</sup> Kann eine beschwerdeberechtigte Person nicht erreicht werden, so informiert die ESTV sie durch Veröffentlichung im Bundesblatt über die vorgesehene Übermittlung von Informationen. Sie fordert sie auf, eine zur Zustellung bevollmächtigte Person zu bezeichnen. Sie setzt hierfür eine Frist.
 
-3. Abschnitt: Verfahren34
-Art. 16
-
-Vereinfachtes Verfahren
-
-1 Stimmen die beschwerdeberechtigten Personen der Übermittlung der Informatio-
-
-nen an die ersuchende Behörde zu, so teilen sie dies der ESTV schriftlich mit. Diese
-Zustimmung ist unwiderruflich.
-2 Die ESTV schliesst das Verfahren ab, indem sie die Informationen unter Hinweis
-
-auf die Zustimmung der beschwerdeberechtigten Personen an die ersuchende Behörde übermittelt.
-3 Betrifft die Zustimmung nur einen Teil der Informationen, so wird für die übrigen
-
-Informationen das ordentliche Verfahren durchgeführt.
-Art. 17
-
-Ordentliches Verfahren
-
-1 Die ESTV eröffnet jeder beschwerdeberechtigten Person eine Schlussverfügung, in
-
-der die Amtshilfeleistung begründet und der Umfang der zu übermittelnden Informationen bestimmt werden.
-2 Informationen, die voraussichtlich nicht erheblich sind, dürfen nicht übermittelt
-
-werden. Sie werden von der ESTV ausgesondert oder unkenntlich gemacht.
-3 Einer im Ausland ansässigen beschwerdeberechtigten Person eröffnet die ESTV
-
-die Schlussverfügung über die zur Zustellung bevollmächtigte Person oder direkt,
-
-32
-33
-34
-
-SR 172.021
-Fassung gemäss Ziff. I des BG vom 21. Màrz 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-
-9
-
-651.1
-
-Doppelbesteuerung
-
-sofern es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen.
-Andernfalls eröffnet sie die Verfügung durch Veröffentlichung im Bundesblatt.35
-4 Über den Erlass und den Inhalt der Schlussverfügung informiert sie gleichzeitig die
-
-betroffenen kantonalen Steuerverwaltungen.
-Art. 18
-
-Kosten
-
-1 Die Amtshilfeersuchen werden ohne Kostenauferlegung ausgeführt.
-2 Die ESTV kann Kosten, die ihr im Zusammenhang mit dem Informationsaustausch
-
-erwachsen, der betroffenen Person, der Informationsinhaberin oder dem Informationsinhaber ganz oder teilweise auferlegen, wenn:
-a.
-
-die Kosten einen ausserordentlichen Umfang erreichen; und
-
-b.
-
-die betroffene Person, die Informationsinhaberin oder der Informationsinhaber durch eigenes Fehlverhalten wesentlich zur Entstehung der Kosten
-beigetragen hat.
-
-3 Der Bundesrat umschreibt die Voraussetzungen nach Absatz 2 näher und regelt die
-
-Einzelheiten.
-Art. 19
-
-Beschwerdeverfahren
-
-1 Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfü-
-
-gung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit
-der Schlussverfügung angefochten werden.
-2 Zur Beschwerde berechtigt sind die betroffene Person sowie weitere Personen
-
-unter den Voraussetzungen von Artikel 48 VwVG36.
-3 Die Beschwerde hat aufschiebende Wirkung. Artikel 55 Absätze 2–4 VwVG ist
-
-anwendbar.
-4 Es findet grundsätzlich nur ein Schriftenwechsel statt.
-5 Im Übrigen gelten die Bestimmungen über die Bundesrechtspflege.
-
-Art. 20
-
-Abschluss des Verfahrens
-
-1 Ist die Schlussverfügung oder der Beschwerdeentscheid rechtskräftig geworden, so
-
-übermittelt die ESTV die zum Austausch bestimmten Informationen an die ersuchende Behörde.
-2 Sie weist die ersuchende Behörde auf die Einschränkung der Verwendbarkeit der
-
-übermittelten Informationen sowie auf die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren Abkommens hin.
-
-35
-
-36
-
-10
-
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-SR 172.021
-
-Steueramtshilfegesetz
-
-651.1
-
-3 Sieht das anwendbare Abkommen vor, dass die im Rahmen des Amtshilfeverfah-
-
-rens erhaltenen Informationen auch für andere Zwecke als für Steuerzwecke verwendet oder an einen Drittstaat weitergeleitet werden dürfen, sofern die zuständige
-Behörde des ersuchten Staates dieser Verwendung oder Weiterleitung zustimmt, so
-erteilt die ESTV nach entsprechender Prüfung ihre Zustimmung.37 Sollen die erhaltenen Informationen an Strafbehörden weitergeleitet werden, so erteilt die ESTV die
-Zustimmung im Einvernehmen mit dem Bundesamt für Justiz.
-Art. 21
-
-Verwendung der Informationen zur Durchsetzung
-des schweizerischen Steuerrechts
-
-1 Zur Durchsetzung des schweizerischen Steuerrechts dürfen nur die der ersuchen-
-
-den Behörde übermittelten Informationen verwendet werden.
-2 Bankinformationen dürfen nur weiterverwendet werden, soweit sie nach schweize-
-
-rischem Recht hätten beschafft werden können.
-3 Wurden die Informationen aufgrund der Mitwirkungspflicht einer Person erlangt,
-
-so dürfen sie in einem Strafverfahren gegen diese Person nur verwendet werden,
-wenn die Person zustimmt oder die Informationen auch ohne ihre Mitwirkung hätten
-erlangt werden können.
-Art. 21a38
-
-Verfahren mit nachträglicher Information der
-beschwerdeberechtigten Personen39
-
-1 Die ESTV informiert die beschwerdeberechtigten Personen ausnahmsweise erst
-
-nach Übermittlung der Informationen mittels Verfügung über ein Ersuchen, wenn
-die ersuchende Behörde glaubhaft macht, dass der Zweck der Amtshilfe und der
-Erfolg ihrer Untersuchung durch die vorgängige Information vereitelt würden.
-2 Wird gegen die Verfügung Beschwerde erhoben, so kann lediglich die Feststellung
-
-der Rechtswidrigkeit verlangt werden.
-3 Die
-
-ESTV informiert die Informationsinhaberinnen, Informationsinhaber und
-Behörden, denen das Ersuchen zur Kenntnis gebracht wurde, über den Informationsaufschub. Diese Personen und Behörden dürfen die beschwerdeberechtigten Personen bis zu deren nachträglicher Information nicht über das Ersuchen informieren.
-
-4 und 5 …40
-
-37
-
-38
-39
-
-40
-
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Eingefügt durch Ziff. I des BG vom 21. Màrz 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und
-die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059;
-BBl 2015 5585).
-
-11
-
-651.1
-
-Doppelbesteuerung
-
-4. Abschnitt: Schweizerische Amtshilfeersuchen41
-Art. 22
-1 Die interessierten Steuerbehörden richten ihr Ersuchen um internationale Amts-
-
-hilfe an die ESTV.
-2 Die ESTV prüft das Ersuchen und entscheidet, ob die Voraussetzungen nach den
-
-Amtshilfebestimmungen des anwendbaren Abkommens erfüllt sind. Sind die Voraussetzungen nicht erfüllt, so teilt sie dies der ersuchenden Behörde schriftlich mit
-und gibt ihr Gelegenheit, ihr Ersuchen schriftlich zu ergänzen.
-3 Die ESTV leitet das Ersuchen an die zuständige ausländische Behörde weiter und
-
-begleitet das Amtshilfeverfahren bis zu seinem Abschluss.
-4 Gegen
-
-schweizerische Ersuchen um internationale Amtshilfe kann keine Beschwerde erhoben werden.
-
-5 Die ESTV leitet die aus dem Ausland erhaltenen Informationen an die interessier-
-
-ten Steuerbehörden weiter und verweist gleichzeitig auf die Einschränkungen bei
-deren Verwendung und die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren Abkommens.
-5bis Die ESTV prüft, ob die aus dem Ausland erhaltenen Informationen für weitere
-schweizerische Behörden von Interesse sind, und leitet die Informationen an diese
-weiter, sofern dies nach dem anwendbaren Abkommen zulässig und nach schweizerischem Recht vorgesehen ist. Sie holt gegebenenfalls die Zustimmung der zuständigen Behörde des ersuchten Staates ein.42
-6 Amtshilfeersuchen zu Bankinformationen dürfen nur gestellt werden, soweit diese
-
-Informationen nach schweizerischem Recht beschafft werden könnten.
-7 Absatz 6 gilt nicht in Bezug auf Staaten, von denen die Schweiz Informationen
-
-ohne vorgängiges Ersuchen erhalten kann.43
-
-41
-
-42
-
-43
-
-12
-
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die ge-genseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-Eingefügt durch Art. 40 des BG vom 18. Dez. 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AS 2016 1297; BBl 2015 5437). Fassung
-gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung
-des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in
-Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-
-Steueramtshilfegesetz
-
-651.1
-
-3. Kapitel:44 Spontaner Informationsaustausch
-Art. 22a
-
-Grundsätze
-
-1 Der Bundesrat regelt die Pflichten im Zusammenhang mit dem spontanen Infor-
-
-mationsaustausch im Einzelnen. Er orientiert sich dabei an den internationalen
-Standards und an der Praxis anderer Staaten.
-2 Die ESTV und die kantonalen Steuerverwaltungen treffen die notwendigen Mass-
-
-nahmen, damit die Fälle identifiziert werden, in denen spontan Informationen auszutauschen sind.
-3 Die kantonalen Steuerverwaltungen stellen der ESTV die zur Übermittlung an die
-
-zuständigen ausländischen Behörden vorgesehenen Informationen unaufgefordert
-und fristgerecht zu.
-4 Die ESTV prüft diese Informationen und entscheidet, welche Informationen über-
-
-mittelt werden.
-5 Das Eidgenössische Finanzdepartement (EFD) kann Weisungen erlassen; insbe-
-
-sondere kann es den kantonalen Steuerverwaltungen die Verwendung bestimmter
-Formulare vorschreiben und verlangen, dass gewisse Formulare ausschliesslich in
-elektronischer Form eingereicht werden.
-Art. 22b
-
-Information der beschwerdeberechtigten Personen
-
-1 Die
-
-ESTV informiert die betroffene Person und weitere Personen, von deren
-Beschwerdeberechtigung nach Artikel 48 VwVG45 sie aufgrund der Akten ausgehen
-muss, über den vorgesehenen spontanen Informationsaustausch.
-2 Sie informiert diese Personen ausnahmsweise erst nach dem spontanen Informa-
-
-tionsaustausch über dessen Durchführung, wenn der Zweck der Amtshilfe und der
-Erfolg einer Untersuchung durch die vorgängige Information vereitelt würden. Im
-Übrigen gilt Artikel 21a Absätze 2 und 3 sinngemäss.
-3 Kann eine beschwerdeberechtigte Person nicht erreicht werden, so informiert die
-
-ESTV sie durch Veröffentlichung im Bundesblatt über die vorgesehene Übermittlung von Informationen. Sie fordert sie auf, eine zur Zustellung bevollmächtigte
-Person zu bezeichnen. Sie setzt hierfür eine Frist.
-Art. 22c
-
-Mitwirkungsrecht und Akteneinsicht der beschwerdeberechtigten
-Personen
+###### Art. 22c Mitwirkungsrecht und Akteneinsicht der beschwerdeberechtigten Personen
 
 Für das Mitwirkungsrecht und die Akteneinsicht gilt Artikel 15 sinngemäss.
 
-44
-
-45
-
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-SR 172.021
-
-13
-
-651.1
-
-Doppelbesteuerung
-
-Art. 22d
-
-Verfahren
+###### Art. 22d Verfahren
 
 Für die Verfahren gelten die Artikel 16, 17, 19 und 20 sinngemäss.
-Art. 22e
 
-Vom Ausland spontan übermittelte Informationen
+###### Art. 22e Vom Ausland spontan übermittelte Informationen
 
-1 Die ESTV leitet Informationen, die ihr andere Staaten spontan übermittelt haben,
+<sup>1</sup> Die ESTV leitet Informationen, die ihr andere Staaten spontan übermittelt haben, zur Anwendung und Durchsetzung des schweizerischen Steuerrechts den interessierten Steuerbehörden weiter. Sie weist diese Behörden auf die Einschränkungen bei der Verwendung der übermittelten Informationen sowie auf die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren Abkommens hin.
 
-zur Anwendung und Durchsetzung des schweizerischen Steuerrechts den interessierten Steuerbehörden weiter. Sie weist diese Behörden auf die Einschränkungen bei
-der Verwendung der übermittelten Informationen sowie auf die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren Abkommens hin.
-2 Sie leitet die von einem anderen Staat spontan übermittelten Informationen weite-
+<sup>2</sup> Sie leitet die von einem anderen Staat spontan übermittelten Informationen weiteren schweizerischen Behörden, für die die Informationen von Interesse sind, weiter, sofern dies nach dem anwendbaren Abkommen zulässig und nach schweizerischem Recht vorgesehen ist. Sie holt gegebenenfalls die Zustimmung der zuständigen Behörde des informierenden Staates ein.
 
-ren schweizerischen Behörden, für die die Informationen von Interesse sind, weiter,
-sofern dies nach dem anwendbaren Abkommen zulässig und nach schweizerischem
-Recht vorgesehen ist. Sie holt gegebenenfalls die Zustimmung der zuständigen
-Behörde des informierenden Staates ein.
+# 4. Kapitel:[^48] Datenbearbeitung, Schweigepflicht und Statistik
 
-4. Kapitel:46 Datenbearbeitung, Schweigepflicht und Statistik
-Art. 22f
+###### Art. 22f Datenbearbeitung
 
-Datenbearbeitung
+Die ESTV kann zur Erfüllung ihrer Aufgaben nach den anwendbaren Abkommen und diesem Gesetz Personendaten, einschliesslich Personendaten über administrative und strafrechtliche Verfolgungen und Sanktionen in Steuersachen, bearbeiten.
 
-Die ESTV kann zur Erfüllung ihrer Aufgaben nach den anwendbaren Abkommen
-und diesem Gesetz Personendaten, einschliesslich Personendaten über administrative und strafrechtliche Verfolgungen und Sanktionen in Steuersachen, bearbeiten.
-Art. 22g
+###### Art. 22g Informationssystem
 
-Informationssystem
+<sup>1</sup> Die ESTV betreibt ein Informationssystem zur Bearbeitung von Personendaten, einschliesslich Personendaten über administrative und strafrechtliche Verfolgungen und Sanktionen in Steuersachen, die sie gestützt auf die anwendbaren Abkommen und dieses Gesetz erhalten hat.
 
-1 Die ESTV betreibt ein Informationssystem zur Bearbeitung von Personendaten,
+<sup>2</sup> Die Daten dürfen nur durch Mitarbeiter und Mitarbeiterinnen der ESTV oder durch von der ESTV kontrollierte Fachpersonen bearbeitet werden.
 
-einschliesslich Personendaten über administrative und strafrechtliche Verfolgungen
-und Sanktionen in Steuersachen, die sie gestützt auf die anwendbaren Abkommen
-und dieses Gesetz erhalten hat.
-2 Die Daten dürfen nur durch Mitarbeiter und Mitarbeiterinnen der ESTV oder durch
+<sup>3</sup>
 
-von der ESTV kontrollierte Fachpersonen bearbeitet werden.
-3 Das Informationssystem dient der ESTV zur Erfüllung ihrer Aufgaben nach den
+Das Informationssystem dient der ESTV zur Erfüllung ihrer Aufgaben nach den anwendbaren Abkommen und diesem Gesetz. Es darf namentlich verwendet werden, um:
 
-anwendbaren Abkommen und diesem Gesetz. Es darf namentlich verwendet werden,
-um:
+- a. Informationen nach Massgabe der anwendbaren Abkommen und des schweizerischen Rechts zu empfangen und weiterzuleiten;
+- b. Rechtsverfahren im Zusammenhang mit den anwendbaren Abkommen und diesem Gesetz zu bearbeiten;
+- c. administrative und strafrechtliche Sanktionen zu verhängen und zu vollstrecken;
+- d. Amts- und Rechtshilfeersuchen zu bearbeiten;
+- e. die Begehung von Steuerdelikten zu bekämpfen;
+- f. Statistiken zu erstellen.
 
-46
+<sup>3bis</sup> Die ESTV kann den schweizerischen Steuerbehörden, denen sie vom Ausland spontan übermittelte Informationen weiterleitet, im Abrufverfahren Zugriff auf die Daten im Informationssystem gewähren, die diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.[^49]
 
-14
+<sup>4</sup>
 
-a.
+Der Bundesrat legt die Einzelheiten fest, insbesondere über:
 
-Informationen nach Massgabe der anwendbaren Abkommen und des
-schweizerischen Rechts zu empfangen und weiterzuleiten;
+- a. die Organisation und Führung des Informationssystems;
+- b. die Kategorien der bearbeiteten Personendaten;
+- c. den Katalog der Daten über administrative und strafrechtliche Verfolgungen und Sanktionen;
+- d. die Zugriffs- und Bearbeitungsberechtigungen;
+- e. die Dauer der Aufbewahrung, die Archivierung und die Vernichtung der Daten.
 
-b.
+###### Art. 22h Geheimhaltungspflicht
 
-Rechtsverfahren im Zusammenhang mit den anwendbaren Abkommen und
-diesem Gesetz zu bearbeiten;
+<sup>1</sup> Wer mit dem Vollzug eines anwendbaren Abkommens und dieses Gesetzes betraut ist oder zu deren Vollzug beigezogen wird, hat gegenüber anderen Amtsstellen und Privaten über die in Ausübung dieser Tätigkeit gemachten Wahrnehmungen Stillschweigen zu bewahren.
 
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+<sup>2</sup>
 
-Steueramtshilfegesetz
+Keine Geheimhaltungspflicht besteht:
 
-651.1
+- a. bei der Übermittlung von Informationen und bei Bekanntmachungen nach dem anwendbaren Abkommen und diesem Gesetz;
+- b. gegenüber Organen der Rechtspflege und der Verwaltung, die das EFD ermächtigt hat, im Einzelfall amtliche Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden einzuholen;
+- c. soweit das anwendbare Abkommen die Aufhebung der Geheimhaltungspflicht zulässt und im schweizerischen Recht eine gesetzliche Grundlage für diese Aufhebung besteht.
 
-c.
+###### Art. 22i Statistiken
 
-administrative und strafrechtliche Sanktionen zu verhängen und zu vollstrecken;
+<sup>1</sup> Die ESTV veröffentlicht die für die Länderüberprüfung des Global Forum über Transparenz und Informationsaustausch für Steuerzwecke erforderlichen Statistiken.
 
-d.
+<sup>2</sup> Es besteht kein Recht auf Zugang zu weiter gehenden als den nach Absatz 1 veröffentlichten Informationen.
 
-Amts- und Rechtshilfeersuchen zu bearbeiten;
+# 4a. Kapitel:[^50] Transparenz von Rechtseinheiten mit Hauptsitz im Ausland und tatsächlicher Verwaltung in der Schweiz
 
-e.
+###### Art. 22i<sup>bis</sup>
 
-die Begehung von Steuerdelikten zu bekämpfen;
+Hat eine Rechtseinheit mit Hauptsitz im Ausland ihre tatsächliche Verwaltung in der Schweiz, so muss sie am Ort der tatsächlichen Verwaltung ein Verzeichnis ihrer Inhaberinnen und Inhaber führen. Das Verzeichnis muss den Vor- und den Nachnamen oder die Firma sowie die Adresse dieser Personen enthalten.
 
-f.
+# 5. Kapitel:[^51] Strafbestimmungen
 
-Statistiken zu erstellen.
+###### Art. 22j Widerhandlungen gegen behördliche Anordnungen
 
-4 Der Bundesrat legt die Einzelheiten fest, insbesondere über:
+Leistet die betroffene Person, der Informationsinhaber oder die Informationsinhaberin einer von der ESTV unter Hinweis auf die Strafdrohung dieser Bestimmung ergangenen vollstreckbaren Verfügung zur Herausgabe der Informationen nach Artikel 9 oder 10 vorsätzlich nicht Folge, so wird er oder sie mit Busse bis zu 10 000 Franken bestraft.
 
-a.
+###### Art. 22k Verstoss gegen das Informationsverbot
 
-die Organisation und Führung des Informationssystems;
+Mit Busse bis zu 10 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen das Informationsverbot nach Artikel 21*a* Absatz 3 verstösst.
 
-b.
+###### Art. 22l Verfahren
 
-die Kategorien der bearbeiteten Personendaten;
+<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das Bundesgesetz vom 22. März 1974[^52] über das Verwaltungsstrafrecht anwendbar.
 
-c.
+<sup>2</sup> Verfolgende und urteilende Behörde ist die ESTV.
 
-den Katalog der Daten über administrative und strafrechtliche Verfolgungen
-und Sanktionen;
+# 6. Kapitel: Schlussbestimmungen[^53]
 
-d.
-
-die Zugriffs- und Bearbeitungsberechtigungen;
-
-e.
-
-die Dauer der Aufbewahrung, die Archivierung und die Vernichtung der Daten.
-
-Art. 22h
-
-Geheimhaltungspflicht
-
-1 Wer mit dem Vollzug eines anwendbaren Abkommens und dieses Gesetzes betraut
-
-ist oder zu deren Vollzug beigezogen wird, hat gegenüber anderen Amtsstellen und
-Privaten über die in Ausübung dieser Tätigkeit gemachten Wahrnehmungen Stillschweigen zu bewahren.
-2 Keine Geheimhaltungspflicht besteht:
-
-a.
-
-bei der Übermittlung von Informationen und bei Bekanntmachungen nach
-dem anwendbaren Abkommen und diesem Gesetz;
-
-b.
-
-gegenüber Organen der Rechtspflege und der Verwaltung, die das EFD ermächtigt hat, im Einzelfall amtliche Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden einzuholen;
-
-c.
-
-soweit das anwendbare Abkommen die Aufhebung der Geheimhaltungspflicht zulässt und im schweizerischen Recht eine gesetzliche Grundlage für
-diese Aufhebung besteht.
-
-Art. 22i
-
-Statistiken
-
-1 Die ESTV veröffentlicht die für die Länderüberprüfung des Global Forum über
-
-Transparenz und Informationsaustausch für Steuerzwecke erforderlichen Statistiken.
-2 Es besteht kein Recht auf Zugang zu weiter gehenden als den nach Absatz 1 veröf-
-
-fentlichten Informationen.
-
-15
-
-651.1
-
-Doppelbesteuerung
-
-5. Kapitel:47 Strafbestimmungen
-Art. 22j
-
-Widerhandlungen gegen behördliche Anordnungen
-
-Leistet die betroffene Person, der Informationsinhaber oder die Informationsinhaberin einer von der ESTV unter Hinweis auf die Strafdrohung dieser Bestimmung ergangenen vollstreckbaren Verfügung zur Herausgabe der Informationen
-nach Artikel 9 oder 10 vorsätzlich nicht Folge, so wird er oder sie mit Busse bis zu
-10 000 Franken bestraft.
-Art. 22k
-
-Verstoss gegen das Informationsverbot
-
-Mit Busse bis zu 10 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen
-das Informationsverbot nach Artikel 21a Absatz 3 verstösst.
-Art. 22l
-
-Verfahren
-
-1 Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist
-
-das Bundesgesetz vom 22. März 197448 über das Verwaltungsstrafrecht anwendbar.
-2 Verfolgende und urteilende Behörde ist die ESTV.
-
-6. Kapitel: Schlussbestimmungen49
-Art. 23
-
-Änderung bisherigen Rechts
+###### Art. 23 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 24
 
-Übergangsbestimmung
+###### Art. 24 Übergangsbestimmung
 
-Die Ausführungsbestimmungen, die sich auf den Bundesbeschluss vom 22. Juni
-195150 über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur
-Vermeidung der Doppelbesteuerung stützen, gelten weiter für die Amtshilfeersuchen, die beim Inkrafttreten dieses Gesetzes bereits eingereicht waren.
-Art. 24a51
+Die Ausführungsbestimmungen, die sich auf den Bundesbeschluss vom 22. Juni 1951[^54] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung stützen, gelten weiter für die Amtshilfeersuchen, die beim Inkrafttreten dieses Gesetzes bereits eingereicht waren.
 
-Übergangsbestimmungen zur Änderung vom 21. März 2014
+###### Art. 24a[^55] Übergangsbestimmungen zur Änderung vom 21. März 2014
 
-1 Die
+<sup>1</sup> Die Artikel 6 Absatz 2<sup>bis</sup> und 14*a* gelten für Gruppenersuchen, die seit dem 1. Februar 2013 eingereicht worden sind.
 
-Artikel 6 Absatz 2bis und 14a gelten für Gruppenersuchen, die seit dem
-1. Februar 2013 eingereicht worden sind.
+<sup>2</sup> Die Artikel 14 Absätze 1 und 2, 15 Absatz 2 sowie 21*a* der Änderung vom 21. März 2014 des vorliegenden Gesetzes gelten auch für Amtshilfeersuchen, die im Zeitpunkt des Inkrafttretens der Änderung vom 21. März 2014 bereits eingereicht waren.
 
-47
+###### Art. 25 Inkrafttreten
 
-48
-49
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-50
-51
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-16
-
-Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-SR 313.0
-Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die
-Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige
-Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-SR 672.2
-Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-
-Steueramtshilfegesetz
-
-651.1
-
-2 Die Artikel 14 Absätze 1 und 2, 15 Absatz 2 sowie 21a der Änderung vom
-21. März 2014 des vorliegenden Gesetzes gelten auch für Amtshilfeersuchen, die im
-Zeitpunkt des Inkrafttretens der Änderung vom 21. März 2014 bereits eingereicht
-waren.
-
-Art. 25
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Februar 201352
-
-52
-
-BRB vom 16. Jan. 2013
-
-17
-
-651.1
-
-Doppelbesteuerung
+Datum des Inkrafttretens: 1. Februar 2013[^56]
 
 Anhang
+
 (Art. 23)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Erlasse werden wie folgt geändert:
-…53
 
-53
+…*[^57]*
 
-18
-
-Die Änderungen können unter AS 2013 231 konsultiert werden.
+[^1]: SR 101
+[^2]: BBl 2011 6193
+[^3]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^4]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^5]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^6]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^7]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^8]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^9]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^10]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^11]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^12]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^13]: SR 172.021
+[^14]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^15]: SR 235.1
+[^16]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^17]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^18]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^19]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^20]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^21]: SR 935.61
+[^22]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^23]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^24]: SR 313.0
+[^25]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^26]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^27]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^28]: Fassung des dritten Satzes gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^29]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^30]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^31]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^32]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^33]: SR 172.021
+[^34]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^35]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^36]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^37]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^38]: SR 172.021
+[^39]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^40]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^41]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^42]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^43]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^44]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die ge-genseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^45]: Eingefügt durch Art. 40 des BG vom 18. Dez. 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AS 2016 1297; BBl 2015 5437). Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^46]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^47]: SR 172.021
+[^48]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^49]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^50]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^51]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^52]: SR 313.0
+[^53]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^54]: SR 672.2
+[^55]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^56]: BRB vom 16. Jan. 2013
+[^57]: Die Änderungen können unter AS 2013 231 konsultiert werden.
