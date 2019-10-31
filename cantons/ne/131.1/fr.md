@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "131.1"
 title: "Règlement d’exécution de la loi sur le droit de cité neuchâtelois"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/55791/fr"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/55793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10508"
 format: "pdf"
 ---
@@ -16,14 +16,15 @@ juillet
 
 Règlement
 d’exécution de la loi sur le droit de cité neuchâtelois
+(RLDCN)1)
 
 État au
-5 mai 2018
+1er novembre 2019
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la nationalité (LN), du 20 juin 20141) ;
-vu l'ordonnance fédérale sur la nationalité (OLN), du 17 juin 20162) ;
-vu la loi sur le droit de cité neuchâtelois (LDCN), du 27 mars 20173) ;
+vu la loi fédérale sur la nationalité (LN), du 20 juin 20142) ;
+vu l'ordonnance fédérale sur la nationalité (OLN), du 17 juin 20163) ;
+vu la loi sur le droit de cité neuchâtelois (LDCN), du 27 mars 20174) ;
 sur la proposition du conseiller d'État, chef du Département de la justice, de la
 sécurité et de la culture,
 arrête :
@@ -69,16 +70,13 @@ naturalisations
 
 Art. 6 1La commission cantonale des naturalisations est nommée par le
 Conseil d'État.
-
-o
-
-FO 2017 N 27
 1)
-RS 141.0
-2)
-RS 141.01
-3)
-RSN 131.0
+
+Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1er novembre 2019
+FO 2017 No 27
+2) RS 141.0
+3) RS 141.01
+4) RSN 131.0
 
 1
 
@@ -139,7 +137,7 @@ Documents à
 l'appui de la
 demande
 
-Art. 11 1La personne qui requiert la naturalisation doit accompagner sa
+Art. 115) 1La personne qui requiert la naturalisation doit accompagner sa
 demande d'autorisation fédérale des documents originaux récents suivants :
 a) formulaire de demande de naturalisation neuchâteloise ;
 b) confirmation des données d'état civil suisse ;
@@ -151,26 +149,39 @@ e) copie du titre de séjour en cours de validité ;
 f) attestation fiscale ;
 g) extraits de poursuites délivrés par les offices compétents des domiciles des
 cinq dernières années ;
-h) si la personne requérante est mariée ou partenaire enregistrée: extraits de
-poursuites délivrés par les offices compétents des domiciles des cinq
+
+5)
 
 2
 
+Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1er novembre 2019
+
 131.1
+h) si la personne requérante est mariée ou partenaire enregistrée: extraits de
+poursuites délivrés par les offices compétents des domiciles des cinq
 dernières années pour son ou sa conjoint-e ou pour son ou sa partenaire
 enregistré-e, même si cette personne ne demande pas la naturalisation ;
 i) attestation de l'office de recouvrement de l'État ;
-j) extrait du casier judiciaire ;
-k) passeport des langues selon le système d’évaluation reconnu par le
-Secrétariat d’Etat aux migrations ;
+j) abrogée ;
+k) passeport des langues délivré par le Secrétariat fide sur mandat du
+Secrétariat d’État aux migrations (SEM) ou certificat de langue reconnu
+pour obtenir ledit passeport ;
 l) attestation d'activité professionnelle dépendante ou indépendante, de
 scolarité ou formation en cours, de dépendance à l'aide sociale, ou d'octroi
 de rente AI.
-2
+Les personnes de langue maternelle française n’ont pas l’obligation de
+présenter le passeport des langues pour justifier de leurs compétences orales
+et écrites en français, de même que les personnes ayant fréquenté l’école
+obligatoire dans la langue française durant au moins 5 ans, ainsi que les
+personnes ayant obtenu un diplôme de degré secondaire II ou de degré
+tertiaire suite à une formation dispensée en français.
+1bis
 
 Quiconque souhaite faire valoir un handicap, une maladie, ou d’autres raisons
 personnelles majeures susceptibles de faire obstacle aux conditions de l’article
 17, lettres b et d LDCN, est tenu d’en apporter la preuve.
+2
+
 3
 
 Des documents supplémentaires peuvent être requis à tous les stades de la
@@ -187,13 +198,15 @@ Les enquêtes relatives aux candidat-e-s de la deuxième génération peuvent
 Perception de
 l'émolument
 
-Art. 13 1L'émolument cantonal est perçu en totalité au moment du dépôt de la
-demande de naturalisation.
+Art. 136) 1L'émolument cantonal est perçu en totalité au moment du dépôt de
+la demande de naturalisation.
+En cas de classement, en application de l’article 20 LDCN ou suite à un
+transfert de domicile dans un autre canton ou à l’étranger avant que la
+demande ne soit transmise à l’autorité fédérale avec un préavis favorable à
+l’octroi du droit de cité cantonal, un émolument de 300 francs (150 francs pour
+les moins de 18 ans) reste dû. Le solde de l’émolument cantonal est restitué.
 2
 
-En cas de classement, en application de l'article 20 LDCN, un émolument de
-300 francs (150 francs pour les moins de 18 ans) reste dû. Le solde de
-l'émolument cantonal est restitué.
 3
 
 Sous réserve du classement visé à l'alinéa 2, l'émolument reste entièrement
@@ -208,17 +221,21 @@ demande
 Art. 14 La personne qui requiert l'agrégation dépose sa demande sous forme
 écrite, accompagnée des documents originaux récents suivants :
 a) certificat individuel d'état civil ou certificat de famille ;
+6)
+
+Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1er novembre 2019
+
+3
+
+131.1
 b) extrait de casier judiciaire.
 Art. 15 Le service approuve la demande sur la base du dossier constitué par
 le Conseil communal comprenant les pièces déposées à l'appui de la demande
 et un rapport permettant la vérification des conditions de l'article 26 LDCN.
 
-3
-
-131.1
 TITRE V
 Émoluments
-Art. 164) 1Les émoluments perçus, par demande, par le canton et les
+Art. 167) 1Les émoluments perçus, par demande, par le canton et les
 communes sont les suivants :
 Canton
 Fr.
@@ -270,9 +287,9 @@ antérieur
 Sont abrogés :
 
 a) l'arrêté fixant la procédure d'enquête en matière de naturalisation
-d'étrangers de la deuxième génération, du 24 février 19995) ;
+d'étrangers de la deuxième génération, du 24 février 19998) ;
 b) l'arrêté fixant les émoluments prévus par la loi sur le droit de cité
-neuchâtelois à percevoir par l'Etat et les communes, du 6 juillet 20156).
+neuchâtelois à percevoir par l'Etat et les communes, du 6 juillet 20159).
 Disposition
 transitoire
 
@@ -282,16 +299,10 @@ soumises à l'ancien droit.
 Entrée en vigueur
 
 Art. 19 Le présent règlement entre en vigueur le 1er janvier 2018.
+7)
 
-Publication
-
-Art. 20 Le présent règlement est publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
-
-4)
-
-5)
-6)
+8)
+9)
 
 4
 
@@ -299,3 +310,12 @@ Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publ
 dans la FO, soit le 5 mai 2018
 FO 1999 N° 18
 FO 2015 N° 27
+
+131.1
+
+Publication
+
+Art. 20 Le présent règlement est publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
+
+5
