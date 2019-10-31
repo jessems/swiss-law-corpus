@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/68066/de"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/68068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ b. Finanzverwaltung
 
 a.
 
-Stand: 1. Juli 2019
+Stand: 1. November 2019
 
 17
 
@@ -168,7 +168,7 @@ e. Amt für Raumentwicklung
 5.16 Baukoordination
 1
 
-Stand: 1. Juli 2019
+Stand: 1. November 2019
 
 19
 
@@ -210,8 +210,8 @@ b. Amt für Justiz
 9. Grundstückerwerb durch Personen im Ausland
 10. Hilfe an Opfer von Straftaten
 11. Vollzug von Strafen und Massnahmen
+11a.20 Bewährungshilfe
 12. Untersuchungs- und Strafgefängnis
-13. Landesverweisung und Auslieferung
 
 20
 
@@ -225,6 +225,7 @@ e.
 
 Anhang 152.11
 
+13. Landesverweisung und Auslieferung
 14. Jagd
 15. Fischerei
 16. Hundeverzeichnis, Hundesteuer
@@ -263,7 +264,7 @@ d.18 Staatsanwaltschaft
 
 a.
 
-Stand: 1. Juli 2019
+Stand: 1. November 2019
 
 21
 
@@ -371,7 +372,7 @@ d. Amt für Umwelt
 3. Wassergefährdende Flüssigkeiten
 4. Abfallwirtschaft
 
-Stand: 1. Juli 2019
+Stand: 1. November 2019
 
 23
 
@@ -455,7 +456,7 @@ Sozialamt
 3. Pflegekinderaufsicht und –bewilligung
 4. Adoption
 5.8 Amtsbeistandschaft
-6. Bewährungshilfe
+6. …20
 7. Jugend- und Elternberatung
 8. Betäubungsmittel17
 9. Kleinsteinrichtungen und Wohngemeinschaften für Kinder und
@@ -484,7 +485,7 @@ d.8 Kindes- und Erwachsenenschutzbehörde
 a.
 b.
 
-Stand: 1. Juli 2019
+Stand: 1. November 2019
 
 25
 
@@ -606,7 +607,10 @@ seit 1. Juli 2018
 19
 Fassung gemäss Regierungsratsbeschluss vom 13. Mai 2019, A 2019, 816, in Kraft seit
 1. Juli 2019
+20
+Fassung gemäss Regierungsratsbeschluss vom 15. Oktober 2019, A 2019, 1768, in
+Kraft seit 1. November 2019
 
-Stand: 1. Juli 2019
+Stand: 1. November 2019
 
 27
