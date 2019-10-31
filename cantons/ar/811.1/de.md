@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1611/show_as_json"
+version: "2019-11-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1612/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 01.01.2019)
+vom 25.11.2007 (Stand 01.11.2019)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -785,6 +785,16 @@ beschliessen:
 
 <sup>4</sup> Verfügungen der Berufsverbände im Rahmen von Art. 42 und Art. 42a sind mit Rekurs beim Departement anfechtbar. \*
 
+# (15b) XVb. Systematische Verwendung der AHV-Versichertennummer \*
+
+###### Art. 66c \*
+
+<sup>1</sup> In Ergänzung der bundesrechtlichen Ermächtigungen kann das Departement Gesundheit und Soziales die AHV-Versichertennummer für folgende Aufgaben systematisch verwenden:
+
+- 1. die Prüfung der Kostengutsprachen und Spitalrechnungen;
+- 2. den Vollzug der Bestimmungen des Schutzes der Bevölkerung bei übertragbaren Krankheiten;
+- 3. für Berufsausübungsbewilligungen von Gesundheitsfachpersonen.
+
 # (16.) XVI. Schluss- und Übergangsbestimmungen
 
 ###### Art. 67 Besitzstand
@@ -943,6 +953,8 @@ Lf. Nr. / Abl. 1037
 | 19.02.2018 | 01.01.2019 | Art. 42 Abs. 2 | geändert | 1356 / 2018, S. 267 |
 | 19.02.2018 | 01.01.2019 | Art. 42a | eingefügt | 1356 / 2018, S. 267 |
 | 19.02.2018 | 01.01.2019 | Art. 66b Abs. 4 | eingefügt | 1356 / 2018, S. 267 |
+| 29.10.2018 | 01.11.2019 | Titel 15b | eingefügt | 1369 / 2018, S. 1503 |
+| 29.10.2018 | 01.11.2019 | Art. 66c | eingefügt | 1369 / 2018, S. 1503 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1061,6 +1073,8 @@ Lf. Nr. / Abl. 1037
 | Art. 66b | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 66b Abs. 3 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
 | Art. 66b Abs. 4 | 19.02.2018 | 01.01.2019 | eingefügt | 1356 / 2018, S. 267 |
+| Titel 15b | 29.10.2018 | 01.11.2019 | eingefügt | 1369 / 2018, S. 1503 |
+| Art. 66c | 29.10.2018 | 01.11.2019 | eingefügt | 1369 / 2018, S. 1503 |
 
 [^1]: KV (bGS 111.1)
 [^2]: Art. 39 BG über die Krankenversicherung (KVG; SR 832.10)
