@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/36877/de"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/36880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
 format: "pdf"
 ---
@@ -13,31 +13,29 @@ I C/21/3
 Verordnung zum Betrieb einer kantonalen
 Datenplattform gemäss dem Einführungsgesetz zum
 Registerharmonisierungsgesetz
-Vom 12. August 2014 (Stand 1. September 2018)
+Vom 12. August 2014 (Stand 1. November 2019)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und Artikel 14
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) und Artikel 14
 Absatz 3 des Einführungsgesetzes zum Registerharmonisierungsgesetz 2),
 verordnet:
 Art. 1
 
 Gegenstand
 
+Diese Verordnung regelt den Betrieb und die Nutzung einer kantonalen Datenplattform.
 1
 
-Diese Verordnung regelt den Betrieb und die Nutzung einer kantonalen Datenplattform.
 Art. 2
 
 Zuständigkeit
 
+Die Abteilung Informatik ist für die Sicherstellung des Betriebs der kantonalen Datenplattform zuständig.
 1
 
-Die Abteilung Informatik ist für die Sicherstellung des Betriebs der kantonalen Datenplattform zuständig.
 Art. 3
 
 Datenlieferung an Datenplattform
-
-1
 
 Die Einwohnerkontrollen der Gemeinden übermitteln von jeder in ihrem
 Einwohnerregister verzeichneten Personen die Personendaten (Identifikatoren und Merkmale) gemäss Artikel 6 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister
@@ -49,15 +47,16 @@ fortlaufend und unmittelbar der Datenplattform zu übermitteln.
 Die in elektronischer Form zu liefernden Personendaten haben die gleichen
 technischen Qualitätsanforderungen aufzuweisen, wie sie die eidgenössische Registerharmonisierungsgesetzgebung für die Lieferung der in Artikel 6
 RHG aufgeführten Personendaten an das Bundesamt für Statistik vorschreibt.
+1
+
 Art. 4
 
 Datenhoheit
 
-1
-
 Die Hoheit über die der Datenplattform gelieferten Daten bleibt bei den
 Gemeinden. Nur sie sind berechtigt, Daten zu ändern und Dritten über die in
 die Datenplattform aufgenommenen Personendaten Auskunft zu erteilen.
+1
 
 1)
 2)
@@ -74,8 +73,6 @@ Art. 5
 
 Zugriff auf Datenplattform
 
-1
-
 Die zugriffsberechtigten Verwaltungsstellen, der Gegenstand und die Modalitäten der Zugriffsberechtigung auf die Datenplattform werden im Anhang
 bezeichnet.
 2
@@ -91,27 +88,27 @@ c.
 Export: Berechtigung für den elektronischen Datenexport;
 d.
 Automatisiert: Berechtigung zum automatischen Bezug von Personendaten via Schnittstelle mit Fachapplikationen.
+1
+
 Art. 6
 
 Wegzug; Todesfall
 
-1
-
 Nach Ablauf von 3 Jahren seit dem Wegzug aus dem Kanton oder dem Todestag sind keine Zugriffe auf die Personendaten der Weggezogenen oder
 Verstorbenen mehr zu gewähren.
+1
+
 Art. 7
 
 Kontrolle
 
-1
-
 Datenzugriffe werden protokolliert.
 Die Abteilung Informatik kontrolliert stichprobenweise die erfolgten Zugriffe
 auf die Einhaltung dieser Verordnung.
+1
 2
 
 Art. 8
-1
 
 Verantwortung
 
@@ -120,6 +117,7 @@ nach Massgabe von Artikel 5 Absatz 2 bestimmten Zugriffsberechtigungen
 verfügbar sind.
 2
 Die Leitung der zum Datenbezug berechtigten Verwaltungsstelle überwacht die korrekte Handhabung der gewährten Zugriffsrechte.
+1
 
 2
 
@@ -156,6 +154,16 @@ Inhalt geändert
 
 SBE 2018 31
 
+01.10.2019
+
+01.11.2019
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2019 29
+
 3
 
 I C/21/3
@@ -191,11 +199,21 @@ Inhalt geändert
 
 SBE 2018 31
 
+Anhang Anhang 1
+
+01.10.2019
+
+01.11.2019
+
+Inhalt geändert
+
+SBE 2019 29
+
 4
 
 Anhang
-1. Merkmalsgruppen der Personendaten nach Artikel 6 RHG
-und Artikel 5b BPRAS1 sowie Artikel 4a Abstimmungsgesetz2
+1. Merkmalsgruppen der Personendaten nach Artikel 6 RHG und Artikel 20 ASG1
+sowie Artikel 5 GPR2
 Merkmalsgruppe
 Personendaten 1
 
@@ -213,6 +231,7 @@ Personendaten 8
 AuslandschweizerStimmregister
 
 1
+
 2
 
 Merkmale und Identifikatoren
@@ -224,6 +243,7 @@ Aliasname
 Anderer Name
 Vorname
 Rufname
+Name gemäss Deklaration
 Geburtsdatum
 Geschlecht
 Meldungsgemeinde
@@ -236,6 +256,7 @@ Heimatort
 Ausländerkategorie (Ausweis gültig bis)
 Geburtsort
 Zivilstand
+Offizieller Status Zivilstand
 Datum der Zivilstandsänderung
 Datum der Trennung
 Auflösungsgrund
@@ -262,8 +283,9 @@ Stimmrecht gültig ab/bis
 Sprache
 Geschlecht
 
-Bundesgesetz über die politischen Rechte der Auslandschweizer (SR 161.5)
-Gesetz über die Wahlen und Abstimmungen an der Urne (GS I D/22/2)
+Bundesgesetz über Schweizer Personen und Institutionen im Ausland (Auslandschweizergesetz,
+ASG; SR 195.1)
+Gesetz über die politischen Rechte (GS I D/22/2)
 
 3
 
@@ -273,6 +295,12 @@ x
 
 x
 
+x
+
+x
+x
+
+x
 x
 
 x
@@ -288,8 +316,6 @@ Automatisiert
 x
 
 Export
-
-x
 
 x
 
@@ -346,6 +372,8 @@ Finanzen und Gesundheit
 Hauptabteilung Steuern
 Finanzen und Gesundheit
 Staatskasse
+Kantonsspital Graubünden
+Krebsregister
 Bildung und Kultur
 Abteilung Landesbibliothek
 Bildung und Kultur
@@ -379,8 +407,6 @@ Arbeitslosenkasse
 Volkswirtschaft und Inneres
 Abteilung Kindes- und
 Erwachsenenschutz
-Volkswirtschaft und Inneres
-Abteilung Soziale Dienste
 
 Personendaten 1
 
@@ -419,53 +445,12 @@ x
 x
 
 x
-x
 
 x
 
 x
 
 x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 x
 
 x
@@ -534,131 +519,181 @@ x
 x
 
 x
+x
 
 x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 x
 
 x
 
 Exportberechtigung gilt nur für die Daten des Auslandschweizer-Stimmregisters
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 Automatisiert
-
-Historie
-
-Einfach-Abfrage
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
 
 x
 
 Export
 
+Personendaten 6
+
+x
+
+Historie
+
+Personendaten 5
+
+x
+
+Einfach-Abfrage
+
+Personendaten 4
+
 x
 
 AuslandschweizerStimmregister
 
-Personendaten 8
-
-Personendaten 7
-
-Personendaten 6
-
-Personendaten 5
-
-Personendaten 4
-
 Personendaten 3
 
+x
+
+Personendaten 8
+
 Personendaten 2
+
+x
+
+Personendaten 7
 
 Personendaten 1
 
 Verwaltungsstellen
+Volkswirtschaft und Inneres
+Abteilung Soziale Dienste
 Volkswirtschaft und Inneres
 Abteilung Landwirtschaft
 Sicherheit und Justiz
