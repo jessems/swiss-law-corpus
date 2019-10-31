@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/100468/fr"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/183273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 31.10.2019 (Actuelle)
-Document généré le : 08.10.2019
+Entrée en vigueur dès le 01.11.2019 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
 organique du Tribunal cantonal
@@ -50,6 +50,7 @@ Cour plénière
 Art. 2
 
 Constitution du Tribunal cantonal 5, 8
+
 a) Au début de la législature
 
 1 Après sa réélection et l'assermentation de ses membres, le Tribunal cantonal prend séance en Cour
@@ -58,33 +59,35 @@ plénière pour élire son président et son vice-président et constituer ses c
 qui suit la réélection.
 2 Il procède en outre à la désignation, pour cinq ans :
 
+5
+8
+
 a.
 
 du président de la Chambre des avocats et de son suppléant (art. 12 LPAv [C] ) ;
 
 b.
 
-du président de la Chambre des agents d'affaires brevetés et de son suppléant (art. 54 LPAg [D]
-);
+du président de la Chambre des agents d'affaires brevetés et de son suppléant (art. 54 LPAg [D] ) ;
 
 c.
 
 ...
 
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-8 Modifié par le Règlement du 08.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 08.12.2015 entré en vigueur le 01.01.2016
 
 1
 
 d.
 
-du juge compétent en matière de rectification des dossiers de police judiciaire (art. 8b de la loi
-du 1er décembre 1980 sur les dossiers de police judiciaire [E] ) ;
+du juge compétent en matière de rectification des dossiers de police judiciaire (art. 8b de la loi du 1er
+décembre 1980 sur les dossiers de police judiciaire [E] ) ;
 
 e.
 
-des trois membres de l'organe de conciliation et d'arbitrage prévu par la loi
-du 12 novembre 2001 sur le personnel de l'Etat de Vaud (art. 53 LPers-VD) [F] .
+des trois membres de l'organe de conciliation et d'arbitrage prévu par la loi du 12 novembre 2001 sur
+le personnel de l'Etat de Vaud (art. 53 LPers-VD) [F] .
 [C] Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
 
 [D] Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (BLV 179.11)
@@ -120,8 +123,8 @@ e.
 
 -
 
-un juge délégué à la Chambre patrimoniale cantonale, aux tribunaux d'arrondissement et
-au Tribunal des baux ;
+un juge délégué à la Chambre patrimoniale cantonale, aux tribunaux d'arrondissement et au
+Tribunal des baux ;
 
 -
 
@@ -134,8 +137,8 @@ un juge délégué aux justices de paix ;
 
 -
 
-un juge délégué aux offices des poursuites et des faillites et à l'Office cantonal du registre
-du commerce ;
+un juge délégué aux offices des poursuites et des faillites et à l'Office cantonal du registre du
+commerce ;
 
 attribue les juges suppléants aux sections du Tribunal cantonal.
 
@@ -156,8 +159,12 @@ Président et vice-président du Tribunal cantonal
 1 Le président et le vice-président du Tribunal cantonal sont élus, parmi les juges à plein temps, sur une
 
 base volontaire, indépendamment de l'ancienneté. Ils sont rééligibles (art. 70 LOJV [A] ).
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-8 Modifié par le Règlement du 08.12.2015 entré en vigueur le 01.01.2016
+
+5
+8
+
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 08.12.2015 entré en vigueur le 01.01.2016
 
 2
 
@@ -185,13 +192,13 @@ Art. 6
 
 a.
 
-sur les récusations (art. 50, al. 2 CPC[H] , 4a, al. 2 LVCPP [I] , 8a, al. 3, 5 et 7 CDPJ [J] , 22 LVLP [K] ,
-9 ss LPA-VD [G] ) ;
+sur les récusations (art. 50, al. 2 CPC[H] , 4a, al. 2 LVCPP [I] , 8a, al. 3, 5 et 7 CDPJ [J] , 22 LVLP [K] , 9 ss
+LPA-VD [G] ) ;
 
 b.
 
-sur la récusation du président de la Chambre des avocats ou de la Chambre du stage
-(art. 17 LPAv [C] ) ;
+sur la récusation du président de la Chambre des avocats ou de la Chambre du stage (art. 17 LPAv [C]
+);
 
 c.
 
@@ -225,20 +232,25 @@ Attributions juridictionnelles 5
 compétent pour :
 a.
 
-transmettre les demandes d'entraide judiciaire adressées à une autorité de la Confédération,
-d'un autre canton ou d'un Etat étranger, en matière civile et de poursuite (art. 194 ss CPC) ;
+2
+5
+8
+10
 
-2 Modifié par le Règlement du 02.12.2008 entré en vigueur le 01.01.2009
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-8 Modifié par le Règlement du 08.12.2015 entré en vigueur le 01.01.2016
-10 Modifié par le Règlement du 07.11.2017 entré en vigueur le 01.01.2018
+transmettre les demandes d'entraide judiciaire adressées à une autorité de la Confédération, d'un
+autre canton ou d'un Etat étranger, en matière civile et de poursuite (art. 194 ss CPC) ;
+
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 08.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 07.11.2017 entré en vigueur le 01.01.2018
 
 3
 
 b.
 
-refuser, le cas échéant, l'exécution d'une demande d'entraide judiciaire en matière civile
-émanant de l'une de ces autorités ;
+refuser, le cas échéant, l'exécution d'une demande d'entraide judiciaire en matière civile émanant de
+l'une de ces autorités ;
 
 c.
 
@@ -288,11 +300,11 @@ Art. 12
 
 tous les cas, elle ne comprend pas plus d'un juge cantonal suppléant.
 
-4
-
 2 En règle générale, les membres de chaque cour ou section, à l'exception du président, fonctionnent à
 
 tour de rôle comme juge rapporteur.
+
+4
 
 3 Sauf disposition contraire, les présidents de cour ou de section peuvent décider de siéger à cinq
 
@@ -304,6 +316,7 @@ membres pour juger une cause importante ou de principe.
 Art. 13
 
 Cursus 2
+
 a) Présidents et vice-présidents de cour ou de section
 
 1 Les membres de chaque cour ou section nomment leurs président et vice-président.
@@ -347,20 +360,24 @@ d) Préséance 5
 
 1 Le rang des juges cantonaux selon l'article 60 LOJV [A] détermine :
 
+2
+5
+
 a.
 
-l'ordre dans lequel ils sont énumérés dans le tableau général de composition des cours et
-sections (art. 9) et dans la désignation de la composition de la cour figurant en tête d'un
-jugement ou d'un arrêt (art. 238, al. 1, litt. a CPC[H] ) ;
-
-2 Modifié par le Règlement du 02.12.2008 entré en vigueur le 01.01.2009
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-
-5
+l'ordre dans lequel ils sont énumérés dans le tableau général de composition des cours et sections
+(art. 9) et dans la désignation de la composition de la cour figurant en tête d'un jugement ou d'un
+arrêt (art. 238, al. 1, litt. a CPC[H] ) ;
 
 b.
 
 l'ordre des places et l'ordre de la délibération (art. 63) en Cour plénière.
+
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+
+5
+
 [A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
 
 [H] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
@@ -391,8 +408,8 @@ registre du commerce (art. 85 LOJV, 7 de la loi sur le registre du commerce) ;
 
 b.
 
-registre pour l'engagement du bétail (art. 85 LOJV, 6 du règlement
-du 29 septembre 1961 concernant l'engagement du bétail et la tenue des registres[M] ) ;
+registre pour l'engagement du bétail (art. 85 LOJV, 6 du règlement du 29 septembre 1961 concernant
+l'engagement du bétail et la tenue des registres[M] ) ;
 
 c.
 
@@ -426,12 +443,19 @@ Chambre des curatelles 1, 4, 5, 6
 
 l'adulte et de l'enfant (art. 76 LOJV [N] ).
 
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-9 Modifié par le Règlement du 13.06.2017 entré en vigueur le 01.09.2017
-3 Modifié par le Règlement du 10.03.2009 entré en vigueur le 01.04.2009
-1 Modifié par le Règlement du 24.06.2008 entré en vigueur le 01.07.2008
-4 Modifié par le Règlement du 05.05.2009 entré en vigueur le 01.07.2009
-6 Modifié par le Règlement du 18.12.2012 entré en vigueur le 01.01.2013
+5
+9
+3
+1
+4
+6
+
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
+Modifié par le règlement du 10.03.2009 entré en vigueur le 01.04.2009
+Modifié par le règlement du 24.06.2008 entré en vigueur le 01.07.2008
+Modifié par le règlement du 05.05.2009 entré en vigueur le 01.07.2009
+Modifié par le règlement du 18.12.2012 entré en vigueur le 01.01.2013
 
 6
 
@@ -494,9 +518,13 @@ sur les étrangers (art. 25 al. 3 et 30 LVLEtr[R] ) ainsi que sur tout recours a
 matière pénale qui ne relève pas de la compétence d'une autre section.
 2 Elle statue également sur les demandes de distraction de for en matière pénale (art. 38, al. 2 CPP [S] ).
 
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-7 Modifié par le Règlement du 30.06.2015 entré en vigueur le 01.09.2015
-9 Modifié par le Règlement du 13.06.2017 entré en vigueur le 01.09.2017
+5
+7
+9
+
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 30.06.2015 entré en vigueur le 01.09.2015
+Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
 
 7
 
@@ -542,10 +570,9 @@ Première Cour de droit administratif et public
 
 -
 
-construction et aménagement du territoire, planification et construction d'installations de
-transport, de distribution d'eau et d'énergie, protection de l'environnement, protection des eaux,
-protection de la nature et du paysage, forêts, autorisation d'exproprier et droit public du
-logement (AC) ;
+construction et aménagement du territoire, planification et construction d'installations de transport,
+de distribution d'eau et d'énergie, protection de l'environnement, protection des eaux, protection de la
+nature et du paysage, forêts, autorisation d'exproprier et droit public du logement (AC) ;
 
 -
 
@@ -573,16 +600,19 @@ estimation fiscale des immeubles (EF) ;
 
 marchés publics (MP).
 
-9 Modifié par le Règlement du 13.06.2017 entré en vigueur le 01.09.2017
-2 Modifié par le Règlement du 02.12.2008 entré en vigueur le 01.01.2009
-
-8
-
 Art. 30
 
 Troisième Cour de droit administratif et public 9
 
 1 La troisième Cour de droit administratif et public connaît des recours dans les domaines suivants :
+
+9
+2
+
+Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+
+8
 
 -
 
@@ -594,9 +624,9 @@ action sociale (PS) ;
 
 -
 
-séjour et établissement des étrangers, y compris les assignations à résidence et les
-interdictions de périmètre (art. 13 et 14 LVLEtr[R] ) ainsi que la mise en oeuvre des expulsions
-judiciaires et les décisions sur leur report (art. 3 al. 1 ch. 3ter LVLEtr) (PE) ;
+séjour et établissement des étrangers, y compris les assignations à résidence et les interdictions de
+périmètre (art. 13 et 14 LVLEtr[R] ) ainsi que la mise en oeuvre des expulsions judiciaires et les
+décisions sur leur report (art. 3 al. 1 ch. 3ter LVLEtr) (PE) ;
 
 -
 
@@ -626,16 +656,14 @@ présidents de cour.
 
 Art. 32
 
-Juge instructeur
+Juge instructeur 11
 
 1 Le juge auquel la cause est attribuée (art. 31) ordonne les mesures d'instruction nécessaires et
 
 préside la cour appelée à statuer.
 
 2 La cour appelée à statuer est composée conformément à l'article 33.
-3 La composition de la cour est communiquée aux parties avant l'audience ou à la clôture de
-
-l'instruction.
+3 ...
 
 Art. 33
 
@@ -658,10 +686,6 @@ a.
 
 nécessité de connaissances techniques spécifiques ;
 
-9 Modifié par le Règlement du 13.06.2017 entré en vigueur le 01.09.2017
-
-9
-
 b.
 
 degré de complexité des questions juridiques à résoudre.
@@ -670,6 +694,11 @@ degré de complexité des questions juridiques à résoudre.
 4 Les assesseurs ayant la même spécialité sont désignés à tour de rôle, sous réserve de leur
 
 disponibilité.
+11
+
+Modifié par le règlement du 24.09.2019 entré en vigueur le 01.11.2019
+
+9
 
 Art. 34
 
@@ -704,6 +733,7 @@ met au net l'arrêt adopté par la section.
 Art. 36
 
 Cour des assurance sociales, Tribunal arbitral des assurances 2
+
 a) Attributions
 
 1 La Cour des assurances sociales connaît des causes qui lui sont attribuées par les
@@ -729,15 +759,17 @@ de complexité de l'affaire ou de l'importance des questions juridiques à réso
 mentionnées aux articles 94, alinéa 1 et 111, alinéa 1 LPA-VD [G] .
 3 Les mesures d'instruction sont déléguées à un juge de la cour.
 
-2 Modifié par le Règlement du 02.12.2008 entré en vigueur le 01.01.2009
-
-10
-
 4 La Cour des assurances sociales statue à trois juges sur les recours contre des décisions incidentes
 
 notifiées séparément, dans les cas prévus à l'article 74, alinéa 4 LPA-VD, applicable par renvoi de
 l'article 99 LPA-VD.
 [G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+2
+
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+
+10
 
 Art. 38
 
@@ -759,9 +791,9 @@ Cour d'appel civile 5
 
 Art. 40
 
-Section V
-
 …5
+
+Section V
 
 Commissions d'examens
 
@@ -777,22 +809,51 @@ un autre juge cantonal de la même section.
 3…
 
 Section VI
+Art. 42
 
 Greffe
+11
 
-Art. 42
 1 Le greffe est au service des cours et sections du Tribunal cantonal.
-2 Il procède à la répartition des affaires entre les juges.
+2 Le greffe procède à la répartition des affaires entre les juges selon un tour de rôle qui tient compte du
+
+taux d'activité des juges de la cour.
+
+3 Sur instructions du président de cour, il peut être dérogé à la répartition des affaires selon le tour de
+
+rôle pour de justes motifs, notamment en tenant compte des critères et circonstances suivants :
+-
+
+équilibre de la charge de travail des juges ;
+
+-
+
+absences telles que maladies, vacances, etc.;
+
+-
+
+distribution selon le genre (homme/femme) en fonction de la nature du litige.
+
+4 Les cas connexes sont en principe traités par la même composition.
+
+2
+5
+11
+
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 24.09.2019 entré en vigueur le 01.11.2019
+
+11
+
+5 Si un membre d'une cour doit siéger dans une autre cour, le président de celle-ci le désigne après
+
+l'avoir consulté, cela en accord avec le président de la cour à laquelle il appartient.
 
 Art. 43
 1 Le premier greffier est chef d'office au sens du règlement d'administration de l'ordre judiciaire [B] . Il
 
 assume la direction du greffe.
-
-2 Modifié par le Règlement du 02.12.2008 entré en vigueur le 01.01.2009
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-
-11
 
 2 En accord avec le président, il assure le recrutement, la formation et la gestion des emplois des
 
@@ -835,6 +896,8 @@ Art. 48
 tour de rôle des juges, notamment dans les délibérations et les suppléances.
 [A] Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
 
+12
+
 Art. 49
 1 Toute cour ou section qui, à l'occasion d'une affaire qui lui est soumise, constate un manquement
 
@@ -845,8 +908,6 @@ respectivement, à la Cour administrative ou au secrétaire général.
 
 administrative, laquelle se saisit du cas, respectivement le transmet à l'autorité de surveillance ou au
 secrétaire général.
-
-12
 
 Art. 50
 1 Toute réclamation contre une autorité, un magistrat ou un collaborateur judiciaire est transmise à la
@@ -886,6 +947,12 @@ Art. 55
 Art. 56
 1 La cour siège à huis clos, sauf pour les assermentations.
 
+5
+
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+
+13
+
 Art. 57
 1 Les dossiers des affaires soumises à la Cour plénière sont préalablement mis en circulation, sauf en
 
@@ -895,10 +962,6 @@ Art. 58
 1 La Cour administrative joint, le cas échéant, son préavis aux dossiers des affaires qu'elle soumet à la
 
 Cour plénière.
-
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-
-13
 
 Art. 59
 1 Pour les nominations de magistrats judiciaires de la compétence de la Cour plénière ou l'engagement
@@ -941,6 +1004,9 @@ Mode de nomination
 
 1 Les nominations ont lieu au scrutin secret et à la majorité absolue des suffrages.
 2 Pour déterminer la majorité absolue, les bulletins blancs sont comptés.
+
+14
+
 3 Si, après deux tours de scrutin, il n'y a pas de majorité absolue, la Cour plénière surseoit à la
 
 nomination et procède selon l'article 25, alinéa 2 LOJV [A] .
@@ -956,9 +1022,6 @@ Dispositions générales
 1 Lorsque les opérations préliminaires sont achevées et qu'une cause est en état d'être jugée, le dossier
 
 est mis en circulation auprès des juges et du greffier appelés à fonctionner dans cette affaire.
-
-14
-
 2 Le juge atteste par sa signature apposée sur le dossier qu'il en a pris connaissance.
 
 Art. 68
@@ -1011,6 +1074,16 @@ Cour de droit administratif et public et Cour des assurances sociales 2
 publique si le juge instructeur a fixé des débats (art. 97 LPA-VD [G] ). Elles délibèrent à huis clos.
 [G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
+5
+6
+2
+
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+Modifié par le règlement du 18.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+
+15
+
 Section V
 
 Jugements et arrêts
@@ -1019,13 +1092,6 @@ Art. 78
 1 Les jugements ou arrêts sont rédigés en règle générale par un greffier.
 2 Ils mentionnent en tête la composition de la cour ou de la section.
 3 Après approbation de leur rédaction, ils sont signés par le président et le cas échéant par le greffier.
-
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-6 Modifié par le Règlement du 18.12.2012 entré en vigueur le 01.01.2013
-2 Modifié par le Règlement du 02.12.2008 entré en vigueur le 01.01.2009
-
-15
-
 4 Dans les dix jours qui suivent, le juge dont l'argumentation a été écartée lors de la délibération,
 
 totalement ou partiellement, que ce soit sur la solution retenue ou sur la motivation, peut rédiger un
@@ -1070,6 +1136,16 @@ soumis au Code de procédure civile du 14 décembre 1966 (CPC-VD[H] ).
 
 [S] Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 
+9
+2
+5
+
+Modifié par le règlement du 13.06.2017 entré en vigueur le 01.09.2017
+Modifié par le règlement du 02.12.2008 entré en vigueur le 01.01.2009
+Modifié par le règlement du 07.12.2010 entré en vigueur le 01.01.2011
+
+16
+
 Chapitre IV
 
 Disposition finale
@@ -1078,8 +1154,4 @@ Art. 82
 1 Le présent règlement entre en vigueur le 1er janvier 2008.
 2 Il abroge le règlement organique du Tribunal cantonal du 7 juillet 1992.
 
-9 Modifié par le Règlement du 13.06.2017 entré en vigueur le 01.09.2017
-2 Modifié par le Règlement du 02.12.2008 entré en vigueur le 01.01.2009
-5 Modifié par le Règlement du 07.12.2010 entré en vigueur le 01.01.2011
-
-16
+17
