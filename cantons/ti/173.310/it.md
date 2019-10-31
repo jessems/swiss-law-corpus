@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2019-09-13"
-source: "https://www.lexfind.ch/tolv/115323/it"
+version: "2019-11-01"
+source: "https://www.lexfind.ch/tolv/115327/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -2099,8 +2099,8 @@ Direttore/trice Divisione dello sviluppo territoriale e della mobilità
 Aggiunto/a al/alla direttore/trice II
 Segretario/a II
 Sezione della mobilità
-Ufficio della pianificazione e tecnica del traffico
-Ufficio delle infrastrutture dei trasporti
+Ufficio della pianificazione della mobilità
+Ufficio della mobilità lenta e del supporto
 Ufficio dei trasporti pubblici
 Capo sezione II
 Capo ufficio III
