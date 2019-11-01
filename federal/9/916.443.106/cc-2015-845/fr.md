@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190914-fr-pdf-a.pdf"
+version: "2019-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191102-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 14 septembre 2019)
+du 18 novembre 2015 (Etat le 2 novembre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -256,8 +256,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 20 mars 2019 (RO 2019 973),
 du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
 (RO 2019 1955), du 1er juil. 2019 (RO 2019 2017), du 25 juil. 2019 (RO 2019 2271), du
-29 juil. 2019 (RO 2019 2375), du 22 août 2019 (RO 2019 2631) et du 12 sept. 2019, en
-vigueur depuis le 14 sept. 2019 (RO 2019 2893).
+29 juil. 2019 (RO 2019 2375), du 22 août 2019 (RO 2019 2631), du 12 sept. 2019
+(RO 2019 2893) et du 31 oct. 2019, en vigueur depuis le 2 nov. 2019 (RO 2019 3301).
 
 4
 
@@ -855,8 +855,8 @@ relatifs aux mouvements non commerciaux de chiens, de chats et de
 furets, l’établissement de listes de territoires et de pays tiers ainsi que
 les exigences en matière de format, de présentation et de langues
 applicables aux déclarations attestant la conformité à certaines conditions prévues par le règlement (UE) no 576/2013 du Parlement européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifié en dernier
-lieu par le règlement d’exécution (UE) 2016/561, JO L 96 du
-12.4.2016, p. 26.
+lieu par le règlement d’exécution (UE) 2019/1293, JO L 204
+du 2.8.2019, p. 3.
 
 11
 
@@ -1381,7 +1381,7 @@ Produits
 Provenance
 
 1. Lait en poudre pour nourrissons,
-Iles Féroé, Groenaliments pour nourrissons et denrées land
+Îles Féroé, Groenaliments pour nourrissons et denrées land
 alimentaires spéciales requises pour
 des raisons médicales pour l’homme autres pays tiers
 ou l’animal, à condition:
@@ -1392,7 +1392,7 @@ température ambiante;
 à moins que le produit ne soit en
 cours d’utilisation.
 2. Poissons frais éviscérés et produits
-Iles Féroé
+Îles Féroé
 à base de poisson.
 tous les pays tiers
 
@@ -1405,10 +1405,10 @@ sous le ch. I, let. b, et sous-produits
 animaux destinés à l’alimentation
 des animaux de compagnie.
 
-Iles Féroé, Groenland
+Îles Féroé, Groenland
 autres pays tiers
 
-Iles Féroé, Groenland
+Îles Féroé, Groenland
 
 Conditions
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190914/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190914-de-pdf-a.pdf"
+version: "2019-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191102/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191102-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 14. September 2019)
+vom 18. November 2015 (Stand am 2. November 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -249,8 +249,8 @@ vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom
 20. März 2019 (AS 2019 973), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
 (AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017),
 vom 25. Juli 2019 (AS 2019 2271), vom 29. Juli 2019 (AS 2019 2375), vom
-22. Aug. 2019 (AS 2019 2631) und vom 12. Sept. 2019, in Kraft seit 14. Sept. 2019
-(AS 2019 2893).
+22. Aug. 2019 (AS 2019 2631), vom 12. Sept. 2019 (AS 2019 2893) und vom
+31. Okt. 2019, in Kraft seit 2. Nov. 2019 (AS 2019 3301).
 
 4
 
@@ -865,8 +865,8 @@ Verbringung von Hunden, Katzen und Frettchen zu anderen als
 Handelszwecken, zur Erstellung der Listen der Gebiete und Drittländer sowie zur Festlegung der Anforderungen an Format, Layout
 und Sprache der Erklärungen zur Bestätigung der Einhaltung bestimmter Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des
 Europäischen Parlaments und des Rates, ABl. L 178 vom 28.6.2013,
-S. 109; zuletzt geändert durch Durchführungsverordnung (EU)
-2016/561, ABl. L 96 vom 12.4.2016, S. 26.
+S. 109; zuletzt geändert durch Durchführungsverordnung
+(EU) 2019/1293, ABl. L 204 vom 2.8.2019, S. 3.
 
 71. Durchführungsverordnung (EU)
 Nr. 743/2013
