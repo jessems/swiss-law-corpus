@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 lang: "fr"
-version: "2019-06-19"
-source: "https://www.lexfind.ch/tolv/178473/fr"
+version: "2019-11-02"
+source: "https://www.lexfind.ch/tolv/178474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -499,13 +499,15 @@ Modification du 31 janvier 2019
 
 Afin d’accompagner la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (ci-après : RFFA), les dispositions suivantes sont applicables selon les
 modalités définies ci-après :
-a) les articles 12 et 13, alinéa 3, ne sont pas applicables aux budgets 2020 à 2027. La réserve conjoncturelle est dissoute au 1 er janvier 2020 et sa reconstitution est effectuée à
-partir du 1er janvier 2028;
+a) les articles 12, alinéa 2, lettre b, et alinéas 3 et 5, et 13, alinéa 3, ne sont pas applicables aux budgets 2020 à 2027; (5)
+a bis) l’article 12, alinéa 2, lettre b, n’est pas applicable aux comptes 2020 à 2027. En cas d’exercice déficitaire, la réserve conjoncturelle est utilisée à concurrence des pertes
+réalisées qui excèdent la limite de déficit admissible au sens de la lettre c;(5)
 b) la démonstration du retour à un excédent de revenus prescrite à l’article 12, alinéa 4, est effectuée sans tenir compte des effets induits par RFFA sur les exercices 2020 à
 2027. Ces effets sont toutefois calculés et présentés séparément à titre d’information sur le risque dans les plans financiers quadriennaux concernés;
 c) l’article 14, alinéa 1, lettre a, n’est pas applicable aux budgets 2020 à 2027. Le déficit budgétaire admissible est toutefois limité à 372 millions de francs en 2020, ce montant
-étant graduellement réduit à raison de 23,25 millions de francs par année, jusqu’à 2027 y compris. Le budget 2028 ne présente pas d’excédent de charges. En cas d’excédent de
-charges au budget dépassant ces montants, la procédure de mesures d’assainissement obligatoires au sens de l’article 14, alinéa 1, lettre a, doit être initiée;
+étant graduellement réduit à raison de 23,25 millions de francs par année, jusqu’à 2027 y compris. Ce déficit budgétaire admissible peut être dépassé à hauteur de la réserve
+conjoncturelle disponible. En cas d’excédent de charges au budget dépassant le déficit budgétaire admissible et la réserve conjoncturelle disponible, la procédure de mesures
+d’assainissement obligatoires au sens de l’article 14, alinéa 1, lettre a, doit être initiée;(5)
 d) l’article 14, alinéa 1, lettre b, n’est pas applicable aux exercices consécutifs 2020 à 2022, 2021 à 2023, 2022 à 2024, 2023 à 2025, 2024 à 2026 et 2025 à 2027.
 
 RSG
@@ -528,14 +530,17 @@ Entrée en vigueur
 24.11.2017
 31.01.2019
 19.06.2019
+29.08.2019
 
 18.06.2016
 27.01.2018
 15.06.2019
 19.06.2019
+02.11.2019
 
 Modifications :
 1. n.t. : 58/h, 58/i
 2. n. : 42/4
 3. n. : 68
 4. n.t. : rectification selon 7C/1, B 2 05 (2, 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e)
+5. n. : 68/a bis; n.t. : 68/a, 68/c
