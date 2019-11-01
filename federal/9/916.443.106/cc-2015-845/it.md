@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190914/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190914-it-pdf-a.pdf"
+version: "2019-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191102-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 14 settembre 2019)
+del 18 novembre 2015 (Stato 2 novembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -249,8 +249,8 @@ del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 
 27 feb. 2019 (RU 2019 763), del 20 mar. 2019 (RU 2019 973), del 27 mar. 2019 (RU
 2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
 1° lug. 2019 (RU 2019 2017), del 25 lug. 2019 (RU 2019 2271), del 29 lug. 2019 (RU
-2019 2375), del 22 ago. 2019 (RU 2019 2631) e del 12 set. 2019, in vigore dal 14 set.
-2019 (RU 2019 2893).
+2019 2375), del 22 ago. 2019 (RU 2019 2631), del 12 set. 2019 (RU 2019 2893) e del
+31 ott. 2019, in vigore dal 2 nov. 2019 (RU 2019 3301).
 
 4
 
@@ -815,8 +815,9 @@ per i movimenti a carattere non commerciale di cani, gatti e furetti,
 alla definizione di elenchi di territori e paesi terzi, e ai requisiti relativi
 al formato, all’aspetto e alle lingue delle dichiarazioni attestanti il
 rispetto di determinate condizioni di cui al regolamento (UE)
-n. 576/2013 del Parlamento europeo e del Consiglio, GU L 178 del
-28.6.2013, pag. 109; modificato da ultimo dal regolamento di esecuzione (UE) 2016/561, GU L 96 del 12.4.2016, pag. 26.
+n. 576/2013 del Parlamento europeo e del Consiglio, GU L 178
+del 28.6.2013, pag. 109; modificato da ultimo dal regolamento di
+esecuzione (UE) 2019/1293, GU L 204 del 2.8.2019, pag. 3.
 
 71. Regolamento di
 esecuzione (UE)
