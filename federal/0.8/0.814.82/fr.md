@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2019-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190802-fr-pdf-a.pdf"
+version: "2019-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20191105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20191105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ Convention
 de Minamata sur le mercure
 Conclue le 10 octobre 2013
 Approuvée par l’Assemblée fédérale le 18 décembre 20151
-Instrument de ratification déposé par la Suisse le 25 mai 2017
+Instrument de ratification déposé par la Suisse le 25 mai 20162
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 2 août 2019)
+(Etat le 5 novembre 2019)
 
 Les Parties à la présente Convention,
 reconnaissant que le mercure est une substance chimique préoccupante à l’échelle
@@ -51,6 +51,8 @@ d’empêcher que de tels événements ne se reproduisent à l’avenir,
 RO 2017 3917; FF 2015 285
 1
 RO 2017 3915
+2
+Erratum du 5 nov. 2019 (RO 2019 3439).
 
 1
 
@@ -67,9 +69,9 @@ reconnaissant également les activités relatives au mercure menées par l’Org
 mondiale de la Santé en matière de protection de la santé humaine et le rôle des
 accords multilatéraux sur l’environnement pertinents, en particulier la Convention
 de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de
-leur élimination2 et la Convention de Rotterdam sur la procédure de consentement
+leur élimination3 et la Convention de Rotterdam sur la procédure de consentement
 préalable en connaissance de cause applicable à certains produits chimiques et
-pesticides dangereux3 qui font l’objet d’un commerce international,
+pesticides dangereux4 qui font l’objet d’un commerce international,
 reconnaissant que la présente Convention ainsi que d’autres accords internationaux
 relatifs à l’environnement et au commerce sont complémentaires,
 soulignant qu’aucune disposition de la présente Convention ne vise à modifier les
@@ -94,8 +96,8 @@ Définitions
 
 Aux fins de la présente Convention:
 
-2
 3
+4
 
 2
 
@@ -1831,7 +1833,7 @@ y compris les savons et crèmes de blanchissement de la peau,
 mais à l’exclusion des cosmétiques pour la zone oculaire dans
 lesquels le mercure est utilisé comme agent de conservation
 pour lequel aucun substitut efficace et sans danger
-n’est disponible4
+n’est disponible5
 
 2020
 
@@ -1852,7 +1854,7 @@ e) sphygmomanomètres.
 
 2020
 
-4
+5
 
 32
 
@@ -2122,7 +2124,7 @@ Liste des sources ponctuelles d’émissions atmosphériques
 de mercure et de composés du mercure
 Catégorie de sources ponctuelles:
 
-5
+6
 
 38
 
@@ -2137,7 +2139,7 @@ chaudières industrielles alimentées au charbon;
 –
 
 procédés de fusion et de grillage utilisés dans la production de métaux non
-ferreux5;
+ferreux6;
 
 –
 
@@ -2340,7 +2342,7 @@ relevé de tous ses frais et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 2 août 20196
+Champ d’application le 2 août 20197
 États parties
 
 Ratification
@@ -2426,7 +2428,7 @@ Guyana
 22 octobre
 24 septembre
 
-6
+7
 
 44
 
