@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2019-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190802/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190802-it-pdf-a.pdf"
+version: "2019-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20191105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20191105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ Convenzione
 di Minamata sul mercurio
 Conclusa il 10 ottobre 2013
 Approvata dall’Assemblea federale il 18 dicembre 20151
-Strumento di ratifica depositato dalla Svizzera il 25 maggio 2017
+Strumento di ratifica depositato dalla Svizzera il 25 maggio 20162
 Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 2 agosto 2019)
+(Stato 5 novembre 2019)
 
 Le parti della presente convenzione,
 riconoscendo che il mercurio è una sostanza chimica che suscita preoccupazioni a
@@ -50,6 +50,8 @@ modo che tali eventi non si ripetano in futuro;
 RU 2017 3917; FF 2015 289
 1
 RU 2017 3915
+2
+Correzione del 5 nov. 2019 (RU 2019 3439).
 
 1
 
@@ -60,9 +62,9 @@ Protezione dell’equilibrio ecologico
 sottolineando l’importanza del sostegno finanziario, tecnico, tecnologico e di sviluppo di capacità, in particolare per i paesi in via di sviluppo e le economie in transizione, al fine di rafforzare le capacità nazionali di gestione del mercurio e promuovere
 un’efficace attuazione della convenzione;
 riconoscendo inoltre le attività dell’Organizzazione mondiale della sanità per la
-tutela della salute umana in relazione al mercurio e il ruolo degli accordi multilaterali pertinenti in materia ambientale, in particolare la Convenzione di Basilea2 sul
+tutela della salute umana in relazione al mercurio e il ruolo degli accordi multilaterali pertinenti in materia ambientale, in particolare la Convenzione di Basilea3 sul
 controllo dei movimenti transfrontalieri di rifiuti pericolosi e del loro smaltimento e
-la Convenzione di Rotterdam3 sulla procedura di previo assenso informato per taluni
+la Convenzione di Rotterdam4 sulla procedura di previo assenso informato per taluni
 prodotti chimici e pesticidi pericolosi nel commercio internazionale;
 riconoscendo che la presente convenzione e altri accordi internazionali in materia di
 ambiente e commercio concorrono al medesimo obiettivo;
@@ -89,8 +91,8 @@ Definizioni
 
 Ai fini della presente convenzione:
 
-2
 3
+4
 
 2
 
@@ -1779,7 +1781,7 @@ Cosmetici (con tenore di mercurio superiore a 1 ppm)
 comprendenti saponi e creme schiarenti, ma ad esclusione
 dei cosmetici per la zona degli occhi in cui il mercurio
 è utilizzato come agente di conservazione per il quale
-non sono disponibili alternative efficaci e sicure4
+non sono disponibili alternative efficaci e sicure5
 
 2020
 
@@ -1798,7 +1800,7 @@ e) sfigmomanometri.
 
 2020
 
-4
+5
 
 I cosmetici, saponi o creme contenenti mercurio sotto forma di contaminante in tracce
 non considerati.
@@ -2073,7 +2075,7 @@ Elenco delle fonti puntuali di emissioni atmosferiche di mercurio
 e di composti di mercurio
 Categorie di fonti puntuali:
 
-5
+6
 
 –
 
@@ -2086,7 +2088,7 @@ caldaie industriali a carbone
 –
 
 processi di fusione e arrostimento utilizzati nella produzione di metalli non
-ferrosi5
+ferrosi6
 
 –
 
@@ -2287,7 +2289,7 @@ delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
 Mercurio. Conv. di Minamata
 
-Campo d’applicazione il 2 agosto 20196
+Campo d’applicazione il 2 agosto 20197
 Stati partecipanti
 
 Ratifica
@@ -2373,7 +2375,7 @@ Gibuti
 2 febbraio
 23 settembre
 
-6
+7
 
 Entrata in vigore
 
