@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2019-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190802/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190802-de-pdf-a.pdf"
+version: "2019-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20191105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20191105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ format: "pdf"
 von Minamata über Quecksilber
 Abgeschlossen am 10. Oktober 2013
 Von der Bundesversammlung genehmigt am 18. Dezember 20151
-Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2017
+Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 20162
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 2. August 2019)
+(Stand am 5. November 2019)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Quecksilber aufgrund seines weiträumigen Transports in der
@@ -49,6 +49,8 @@ in Erkenntnis der aus der Minamata-Krankheit gezogenen wichtigen Lehren, insbeso
 auf Gesundheit und Umwelt, sowie der Notwendigkeit, eine sachgerechte BehandAS 2017 3917; BBl 2015 287
 1
 Art. 1 Abs. 1 des BB vom 18. Dez. 2015 (AS 2017 3915).
+2
+Berichtigung vom 5. Nov. 2019 (AS 2019 3439).
 
 1
 
@@ -64,8 +66,8 @@ die wirksame Durchführung des Übereinkommens zu fördern,
 in Anerkennung der Tätigkeiten der Weltgesundheitsorganisation zum Schutz der
 menschlichen Gesundheit vor Quecksilber sowie der Rolle einschlägiger mehrseitiger Umweltübereinkünfte, insbesondere des Basler Übereinkommens über die
 Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer
-Entsorgung2 und des Rotterdamer Übereinkommens über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien
-sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel im internationalen Handel3,
+Entsorgung3 und des Rotterdamer Übereinkommens über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien
+sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel im internationalen Handel4,
 in der Erkenntnis, dass sich dieses Übereinkommen und andere völkerrechtliche
 Übereinkünfte in den Bereichen Umwelt und Handel wechselseitig unterstützen,
 nachdrücklich darauf hinweisend, dass dieses Übereinkommen nicht dazu bestimmt
@@ -87,8 +89,8 @@ Ziel
 Ziel dieses Übereinkommens ist es, die menschliche Gesundheit und die Umwelt vor
 anthropogenen Emissionen und Freisetzungen von Quecksilber und Quecksilberverbindungen zu schützen.
 
-2
 3
+4
 
 2
 
@@ -1791,7 +1793,7 @@ von mehr als 13 mg je Lampe
 Kosmetika (mit einem Quecksilbergehalt von mehr als 1 ppm)
 2020
 einschliesslich hautaufhellender Seifen und Cremes, jedoch Kosmetika für den Augenbereich ausschliessend, in denen Quecksilber
-als Konservierungsstoff verwendet wird und für die keine wirksamen und sicheren Ersatz-Konservierungsstoffe verfügbar sind4
+als Konservierungsstoff verwendet wird und für die keine wirksamen und sicheren Ersatz-Konservierungsstoffe verfügbar sind5
 Pestizide, Biozide und topische Antiseptika
 
 2020
@@ -1807,7 +1809,7 @@ e) Sphygmomanometer (Blutdruckmessgeräte).
 
 2020
 
-4
+5
 
 34
 
@@ -1909,7 +1911,7 @@ gehört insbesondere, jedoch nicht ausschliesslich, dass:
 i) die Verwendung von Quecksilber bezogen auf die Herstellung je Produktionsstätte bis zum Jahr 2020 um 50 Prozent
 gegenüber der Verwendung im Jahr 2010 verringert wird;
 ii) Massnahmen zur Verringerung der Abhängigkeit von
-Quecksilber aus dem primären Bergbau5 gefördert werden;
+Quecksilber aus dem primären Bergbau6 gefördert werden;
 iii) Massnahmen zur Verringerung der Emissionen und Freisetzungen von Quecksilber in die Umwelt ergriffen werden;
 iv) Forschung und Entwicklung im Bereich quecksilberfreier
 Katalysatoren und Prozesse unterstützt werden;
@@ -1920,7 +1922,7 @@ vi) sie über ihre unternommenen Bemühungen um die Entwicklung und/oder Ermittl
 Ausstieg aus der Quecksilberverwendung der Konferenz der
 Vertragsparteien nach Artikel 21 berichten.
 
-5
+6
 
 36
 
@@ -1947,7 +1949,7 @@ ii) Emissionen und Freisetzungen bezogen auf die Herstellung
 je Produktionsstätte bis zum Jahr 2020 um 50 Prozent im
 Vergleich zum Jahr 2010 verringert werden;
 iii) die Verwendung von neuem Quecksilber aus dem primären
-Quecksilberbergbau6 verboten wird;
+Quecksilberbergbau7 verboten wird;
 iv) Forschung und Entwicklung im Bereich quecksilberfreier
 Prozesse unterstützt werden;
 v) die Verwendung von Quecksilber fünf Jahre nach Feststellung durch die Konferenz der Vertragsparteien, dass quecksilberfreie Prozesse technisch und wirtschaftlich machbar
@@ -1971,7 +1973,7 @@ iv) zu Forschung und Entwicklung im Bereich quecksilberfreier
 Katalysatoren und Prozesse ermutigt wird;
 v) sie über ihre unternommenen Bemühungen um die Entwicklung und/oder Ermittlung von Alternativen und um den
 Ausstieg aus der Quecksilberverwendung der Konferenz
-6
+7
 
 Anmerkung d. Übers.: Es ist zu vermuten, dass auch hier «primary mercury mining»/
 «primärer Quecksilberbergbau» gemeint ist.
@@ -2085,7 +2087,7 @@ und Quecksilberverbindungen in die Atmosphäre
 Punktquellkategorie:
 –
 
-7
+8
 
 Kohlekraftwerke;
 
@@ -2095,7 +2097,7 @@ kohlebefeuerte Industriekesselanlagen;
 
 –
 
-Schmelz- und Röstprozesse bei der Gewinnung von Nichteisenmetallen7;
+Schmelz- und Röstprozesse bei der Gewinnung von Nichteisenmetallen8;
 
 –
 
@@ -2294,7 +2296,7 @@ alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
 Quecksilber. Übereink. von Minamata
 
-Geltungsbereich am 2. August 20198
+Geltungsbereich am 2. August 20199
 Vertragsstaaten
 
 Ratifikation
@@ -2479,7 +2481,7 @@ Island
 1. August
 2018
 
-8
+9
 
 AS 2017 3917 5133, 2018 1353 3439, 2019 967 2557.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
