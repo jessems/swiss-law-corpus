@@ -4,15 +4,15 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordinanza del 4 dicembre 2015 che istituisce provvedimenti nei confronti del Burundi"
 lang: "it"
-version: "2018-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20181108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20181108-it-pdf-a.pdf"
+version: "2019-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20191108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20191108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.121.8
 Ordinanza
 che istituisce provvedimenti nei confronti del Burundi
-del 4 dicembre 2015 (Stato 8 novembre 2018)
+del 4 dicembre 2015 (Stato 8 novembre 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 2002 sugli embarghi (LEmb)1,
@@ -178,8 +178,8 @@ alle sanzioni finanziarie
 
 4
 
-Non pubblicato nella RU (RU 2018 3905). È possibile ordinare il contenuto dell’all.
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
-al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
-economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
-Sanzioni/Embarghi > Sanzioni della Svizzera.
+Non pubblicato nella RU (RU 2018 3905, 2019 3445). È possibile ordinare il contenuto
+dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
+cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
+> Sanzioni/Embarghi > Sanzioni della Svizzera.

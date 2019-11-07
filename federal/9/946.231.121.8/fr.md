@@ -4,15 +4,15 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordonnance du 4 décembre 2015 instituant des mesures à l'encontre du Burundi"
 lang: "fr"
-version: "2018-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20181108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20181108-fr-pdf-a.pdf"
+version: "2019-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20191108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20191108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.121.8
 Ordonnance
 instituant des mesures à l’encontre du Burundi
-du 4 décembre 2015 (Etat le 8 novembre 2018)
+du 4 décembre 2015 (Etat le 8 novembre 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -46,7 +46,7 @@ et entités citées à la let. a ou b ou se trouvant sous leur contrôle.
 2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
 
 visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
-3 Le Secrétariat d’Etat à l’économie (SECO) peut, exceptionnellement, autoriser des
+3 Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, autoriser des
 
 versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés
 et le déblocage de ressources économiques gelées, afin:
@@ -90,10 +90,10 @@ a.
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les dettes et reconnaissances de dette, les titres et titres
-de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
+de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou
+autres revenus ou plus-values engendrés par des biens en capital; les crédits,
+les droits à des compensations, les cautions, les garanties d’exécution de
+contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
 fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 
 b.
@@ -104,8 +104,7 @@ effectuées par des instituts financiers;
 
 c.
 
-ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les
-immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
 
 d.
 
@@ -190,7 +189,7 @@ les sanctions financières
 
 4
 
-Non publiée au RO (RO 2018 3905). Le texte de l’annexe peut être commandé au SECO,
-secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+Non publiée au RO (RO 2018 3905, 2019 3445). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch >
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Sanctions / Embargos.
