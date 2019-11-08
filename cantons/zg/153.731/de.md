@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.731"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.731/versions/1762/show_as_json"
+version: "2019-11-09"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.731/versions/2018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20113"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit
 
-Vom 2. Oktober 2009 (Stand 1. Januar 2018)
+Vom 2. Oktober 2009 (Stand 9. November 2019)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -27,7 +27,7 @@ verfügt:
 
 - a) Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel[^5] (Arbeitsgesetz; § 6 Bst. zi DelVO);
 - b) Erteilung von Bewilligungen für ausländische Arbeitskräfte mit einer Dauer von mehr als einem Jahr;
-- c) Tätigkeit als Kontrollorgan gemäss Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA)[^6] sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit[^7] (§ 6 Bst. zk DelVO);
+- c) \* Tätigkeit als Kontrollorgan gemäss Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA)[^6] sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit[^7] (§ 6 Ziff. 19 DelV);
 - d) \* Vollzug des Bundesgesetzes über das Gewerbe der Reisenden[^8];
 - e) \* Vollzug des Bundesgesetzes über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten (SR 935.91).
 
@@ -52,6 +52,7 @@ GS 30, 299
 | 30.09.2013 | 01.01.2014 | Ziff. 1 Abs. 1, d) | geändert | GS 2013/059 |
 | 30.09.2013 | 01.01.2014 | Ziff. 1 Abs. 1, e) | eingefügt | GS 2013/059 |
 | 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
+| 18.10.2019 | 09.11.2019 | Ziff. 1 Abs. 1, c) | geändert | GS 2019/059 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -61,6 +62,7 @@ GS 30, 299
 | Ingress | 13.04.2010 | 01.05.2010 | geändert | GS 30, 469 |
 | Ingress | 30.09.2013 | 01.01.2014 | geändert | GS 2013/059 |
 | Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
+| Ziff. 1 Abs. 1, c) | 18.10.2019 | 09.11.2019 | geändert | GS 2019/059 |
 | Ziff. 1 Abs. 1, d) | 13.04.2010 | 01.05.2010 | eingefügt | GS 30, 469 |
 | Ziff. 1 Abs. 1, d) | 30.09.2013 | 01.01.2014 | geändert | GS 2013/059 |
 | Ziff. 1 Abs. 1, e) | 30.09.2013 | 01.01.2014 | eingefügt | GS 2013/059 |
