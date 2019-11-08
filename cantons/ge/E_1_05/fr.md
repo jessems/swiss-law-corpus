@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/175921/fr"
+version: "2019-11-09"
+source: "https://www.lexfind.ch/tolv/175922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -233,7 +233,8 @@ b) portant sur les assurances complémentaires à l’assurance-maladie obligato
 par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004.
 4 Il n’est pas prélevé de frais judiciaires ni alloué de dépens en matière de placement à des fins d’assistance. Les frais d’expertises peuvent être mis à la charge des parties dans
 l’aisance.
-5 Il n’est pas prélevé de frais pour les litiges concernant les contrats conclus avec les consommateurs (art. 32 CPC). (8)
+5 Il n’est pas prélevé de frais pour les litiges concernant les contrats conclus avec les consommateurs (art. 32 CPC). Cette exemption ne s’étend pas au cessionnaire en cas de
+cession de créance ou de dette.(15)
 Art. 23 Cas spéciaux
 1 Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt des parties au procès ou entre le taux applicable selon la présente loi et le travail effectif de l'avocat, la
 juridiction peut fixer un défraiement inférieur ou supérieur aux taux minimums et maximums prévus.
@@ -265,8 +266,8 @@ entreprend toute démarche utile de conciliation, notamment pour favoriser la co
 congé.
 2 Il peut, avec l’accord des parties, les reconvoquer en présence de représentants du département chargé du logement et de représentants des services sociaux.
 3 Lorsqu’il est appelé à statuer sur l’exécution d’un jugement d’évacuation d’un logement, il siège en présence de ces représentants.
-4 Après leur audition et l’audition des parties, il peut, pour des motifs humanitaires, surseoir à l’exécution du jugement d’évacuation dans la mesure nécessaire pour permettre le
 
+4 Après leur audition et l’audition des parties, il peut, pour des motifs humanitaires, surseoir à l’exécution du jugement d’évacuation dans la mesure nécessaire pour permettre le
 relogement du locataire ou du fermier.
 5 Dans ce dernier cas, la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, est applicable. Est réservé le recours de l’Etat contre le locataire ou le fermier à raison
 des sommes qu’il a payées.
@@ -350,8 +351,8 @@ Art. 39 Organisation de l’audition et obligation de collaborer
 1 Le Tribunal de protection n’est pas tenu de procéder à l’exhortation des parties.
 2 Conformément à l’article 448 CC, les parties et tout tiers ont l’obligation de collaborer à la procédure devant le Tribunal de protection. Le refus et les restrictions à l’obligation de
 témoigner telles que prévues par les articles 165 et 166 CPC ne peuvent pas être invoqués devant le Tribunal de protection.
-3 Si, bien que régulièrement convoquée, la personne concernée ne comparaît pas, le Tribunal de protection peut la faire amener par la force publique lorsqu’une des mesures suivantes
 
+3 Si, bien que régulièrement convoquée, la personne concernée ne comparaît pas, le Tribunal de protection peut la faire amener par la force publique lorsqu’une des mesures suivantes
 est instruite à son égard : curatelle de représentation, de coopération ou de portée générale, ou placement à des fins d’assistance.
 Art. 40 Représentant d'office
 1 Dans les procédures où une mesure restrictive de l’exercice des droits civils ou un placement à des fins d’assistance est instruit, le Tribunal de protection ordonne la représentation
@@ -429,8 +430,8 @@ position.
 5 En principe, il n’y a pas de débats devant la chambre de surveillance de la Cour de justice, sauf en matière de placement à des fins d’assistance.
 
 Chapitre II Procédure en matière de placement à des fins d’assistance (art. 426 à 439 CC)
-Section 1 Droit applicable – Compétence générale
 
+Section 1 Droit applicable – Compétence générale
 Art. 54 Compétences du Tribunal de protection
 1 Le Tribunal de protection prend les mesures prévues par les articles 426 et suivants CC et intervient conformément aux dispositions de la présente loi.
 2 Lorsqu’il se prononce sur la prolongation du placement ou dans les cas de recours, le Tribunal de protection a accès aux éléments pertinents du dossier médical de la personne
@@ -508,8 +509,8 @@ Art. 69 Sorties temporaires
 Art. 70 Requête de fin de placement
 1 La personne concernée, ses proches, la personne habilitée à décider des soins en son nom, la personne de confiance choisie par la personne concernée ou le médecin responsable
 du service dans lequel la prise en charge a lieu peuvent en tout temps adresser une requête au Tribunal de protection visant à mettre fin au placement.
-2 Le Tribunal de protection doit statuer dans les 5 jours ouvrables.
 
+2 Le Tribunal de protection doit statuer dans les 5 jours ouvrables.
 Art. 71 Information au Tribunal de protection
 Toute sortie sans autorisation, réhospitalisation, décès ou accident grave d’une personne placée par le Tribunal de protection doivent lui être signalés dans les 24 heures par la direction
 de l’institution de santé.
@@ -586,8 +587,8 @@ Art. 87 Rapport d’activité et rémunération du curateur
 concernée, ainsi que son activité.
 2 Le curateur soumet au Tribunal de protection son décompte de rémunération et de frais.
 Art. 88 Comptes de curatelle
-1 Les comptes du curateur donnent, par doit et avoir, le détail de toutes les recettes et dépenses faites pendant la période comptable; les pièces justificatives doivent être
 
+1 Les comptes du curateur donnent, par doit et avoir, le détail de toutes les recettes et dépenses faites pendant la période comptable; les pièces justificatives doivent être
 communiquées à l'appui.
 2 Si une opération a eu lieu en vertu d'une décision du Tribunal de protection, la date de cette décision est indiquée.
 3 Le compte du curateur est suivi d'un état de la fortune actuelle de la personne concernée et certifié exact par la signature du curateur.
@@ -668,8 +669,8 @@ Section 2 Levée
 Art. 101 Autorité compétente
 Lorsqu'il y a lieu à la levée des scellés, il y est procédé par le juge de paix.
 Art. 102 Qualité pour agir
-Tous ceux qui ont droit de requérir l'apposition des scellés peuvent en solliciter la levée.
 
+Tous ceux qui ont droit de requérir l'apposition des scellés peuvent en solliciter la levée.
 Art. 103 Convocation des intéressés
 Le juge de paix fixe le jour et l'heure de la levée des scellés. Il convoque les héritiers, les usufruitiers, l'exécuteur testamentaire, l'administrateur d'office, le représentant de la
 communauté héréditaire ainsi que toute personne qui invoque de justes motifs.
@@ -838,8 +839,8 @@ cadastrales volontaires.
 Art. 134 Disposition transitoire
 1 Sous réserve de l'alinéa 2, les plantations existantes au 10 juillet 1999 demeurent régies par l'ancien droit dans sa teneur au 1er janvier 1998.
 2 L'article 129, alinéa 3, est applicable aux plantations existantes situées à plus de 2 mètres de la limite parcellaire et dont la hauteur, au 10 juillet 1999, ne dépasse pas :
-a) 8 mètres, entre 2 et 5 mètres de la limite parcellaire;
 
+a) 8 mètres, entre 2 et 5 mètres de la limite parcellaire;
 b) 16 mètres, entre 5 et 10 mètres de cette limite.
 
 Sous-section 2 Clôtures
@@ -923,8 +924,8 @@ Art. 147 Enumération
 a) les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;
 b) les droits d’enregistrement;(13)
 c) les droits de succession;
-d) les créances résultant, au profit de l'Etat, des communes et des particuliers :
 
+d) les créances résultant, au profit de l'Etat, des communes et des particuliers :
 1° de la loi sur les routes, du 28 avril 1967 (art. 91),
 2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126),
 3° de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929 (art. 21),
@@ -1483,3 +1484,5 @@ n.t. : 38/c, 231
 14. n.t. : rectification selon 7C/1, B 2 05 (56/1, 119, 145/2, 147/1e, 147/4, 149/2, chap. II du titre V, 151 (note), 151/2, 157/1, 157/4, 159/1, 163/1, 166/1, section 2 du chap. II du03.09.2019 03.09.2019
 titre V, 170 (note), 170/1, 170/2, 170/3, 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/2, 175/3, 175/4, 178, 180, 181/1, 185/3, 229 (note), 229/1, 229/3, 233
 (note), 233/1, 233/2, 233/3, 237 phr. 1, 237/a, 239)
+15. n.t. : 22/5
+13.09.2019 09.11.2019
