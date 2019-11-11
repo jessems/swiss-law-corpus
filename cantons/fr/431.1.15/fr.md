@@ -1,47 +1,48 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze 2019/20 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
+title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "fr"
-version: "2018-10-30"
-source: "https://www.lexfind.ch/tolv/32101/fr"
+version: "2019-11-12"
+source: "https://www.lexfind.ch/tolv/32102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
 
 431.1.15
-Ordonnance limitant le nombre de places d'études au niveau
-bachelor en sciences du sport et de la motricité à l'Université
-de Fribourg pour l'année académique 2019/20
-du 30.10.2018 (version entrée en vigueur le 30.10.2018)
+Ordonnance limitant le nombre de places d'études
+au niveau bachelor en sciences du sport et de la motricité
+à l'Université de Fribourg pour l'année académique 2020/21
+du 12.11.2019 (version entrée en vigueur le 12.11.2019)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université;
+Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
-En automne 2007, la Faculté des sciences 1) de l'Université de Fribourg a
-ouvert des voies d'études de Bachelor of Science (BSc) en sciences du sport
-et de la motricité (SSM).
+En automne 2007, la Faculté des sciences 1) de l'Université de Fribourg a ouvert des voies d'études de Bachelor of Science (BSc) en sciences du sport et
+de la motricité (SSM).
 Rattachées à la section de médecine, ces voies d'études rencontrent un large
-intérêt. Ainsi, au 30 avril de chaque année, près de 100 candidats et candi dates demandent leur admission pour l'année académique à venir. Cependant, les infrastructures sportives disponibles sur le plateau de Pérolles et
-dans ses environs ne permettent pas d'accueillir annuellement des volées de
-plus de 50 étudiants et étudiantes, compte tenu des normes de sécurité à respecter dans l'organisation des enseignements de la formation pratique et mé thodologique. Des mesures de limitation du nombre de places d'études sont
-donc nécessaires.
-Sur la proposition de la Direction de l'instruction publique, de la culture et
-du sport,
+intérêt. Ainsi, au 30 avril de chaque année, près de 100 candidats et candidates demandent leur admission pour l'année académique à venir. Cependant,
+les infrastructures sportives disponibles sur le plateau de Pérolles et dans ses
+environs ne permettent pas d'accueillir annuellement des volées de plus de
+50 étudiants et étudiantes, compte tenu des normes de sécurité à respecter
+dans l'organisation des enseignements de la formation pratique et méthodologique. Des mesures de limitation du nombre de places d'études sont donc nécessaires.
+Sur la proposition de la Direction de l'instruction publique, de la culture et du
+sport,
 
 Arrête:
 Art. 1
 Champ d'application et but
 1
-La présente ordonnance s'applique à tous les candidats et toutes les candi dates qui souhaitent commencer un programme d'études de niveau bachelor
+La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor
 en SSM (branche principale ou branche complémentaire) à l'Université de
-Fribourg dès le semestre d'automne 2019.
+Fribourg dès le semestre d'automne 2020.
 2
-Elle règle la limitation du nombre de places d'études ainsi que la procé dure de sélection.
+Elle règle la limitation du nombre de places d'études ainsi que la procédure
+de sélection.
 
 1)
 
-Note d'auteur: Actuellement: Faculté des sciences et de médecine.
+Note d'auteur – Actuellement: Faculté des sciences et de médecine.
 
 1
 
@@ -49,24 +50,24 @@ Université, bachelor en sciences du sport et de la motricité – O
 
 431.1.15
 
+Elle ne s'applique pas aux candidats et candidates qui désirent poursuivre un
+programme d'études de niveau bachelor en SSM (branche principale ou
+branche complémentaire) à l'Université de Fribourg, pour lequel le volume de
+cours de la formation pratique et méthodologique restant à accomplir est jugé
+négligeable par la Faculté des sciences et de médecine. Dans ce cas, les candidats et candidates peuvent être admis, nonobstant les capacités d'accueil
+fixées à l'article 2.
 3
 
-Elle ne s'applique pas aux candidats et candidates qui désirent poursuivre
-un programme d'études de niveau bachelor en SSM (branche principale ou
-branche complémentaire) à l'Université de Fribourg pour lequel le volume
-de cours de la formation pratique et méthodologique restant à accomplir est
-jugé négligeable par la Faculté des sciences et de médecine. Dans ce cas,
-les candidats et candidates peuvent être admis, nonobstant les capacités
-d'accueil fixées à l'article 2.
 Art. 2
 Capacité d'accueil
 1
-Pour l'année académique 2019/20, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
+Pour l'année académique 2020/21, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
 Art. 3
 Test de capacités physiques et motrices (TCPM)
 1
-Les candidats et candidates qui choisissent un programme d'études en
-SSM sont soumis à un TCPM. La réussite de ce test est une condition à l'ad mission dans l'un de ces programmes d'études.
+Les candidats et candidates qui choisissent un programme d'études en SSM
+sont soumis à un TCPM. La réussite de ce test est une condition à l'admission
+dans l'un de ces programmes d'études.
 2
 Le descriptif des épreuves et des critères d'évaluation ainsi que les conditions de réussite du TCPM figurent dans une directive d'application.
 3
@@ -79,13 +80,12 @@ la fin du test par la personne chargée de la surveillance. Le résultat du test
 pris en compte est celui qui est atteint au moment de l'exclusion.
 2
 Quiconque essaie d'influer sur le résultat du TCPM en usant de procédés
-frauduleux peut être renvoyé avant la fin du test par la personne chargée de
-la surveillance. Est réputé frauduleux notamment l'usage de matériel non
-autorisé.
+frauduleux peut être renvoyé avant la fin du test par la personne chargée de la
+surveillance. Est réputé frauduleux notamment l'usage de matériel non autorisé.
 3
-Lorsque le renvoi d'un candidat ou d'une candidate est prononcé en cours
-de test pour cause de fraude ou que la fraude est constatée à l'issue du
-TCPM, le résultat de celui-ci est de zéro point.
+Lorsque le renvoi d'un candidat ou d'une candidate est prononcé en cours de
+test pour cause de fraude ou que la fraude est constatée à l'issue du TCPM, le
+résultat de celui-ci est de zéro point.
 Art. 5
 
 Limitation du nombre d'étudiants et étudiantes, décision d'admission et confirmation de la place d'études
@@ -94,16 +94,13 @@ Si le nombre de candidats et candidates ayant réussi le TCPM est supérieur
 au nombre de places d'études disponibles, celles-ci sont attribuées selon
 l'ordre des résultats obtenus au test.
 2
-La décision relative à l'attribution de la place d'études est communiquée
-aux candidats et candidates par le Décanat de la Faculté des sciences et de
-médecine, par écrit, au plus tard le 30 juillet 2019.
+La décision relative à l'attribution de la place d'études est communiquée aux
+candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2020.
 2
 
 Université, bachelor en sciences du sport et de la motricité – O
 
 431.1.15
-
-3
 
 L'attribution de la place d'études est soumise à la réserve que les autres
 conditions générales d'admission à l'Université de Fribourg soient remplies.
@@ -114,31 +111,31 @@ Toute personne qui veut faire valoir sa place d'études doit le confirmer au
 Décanat dans les dix jours à compter de la réception de la décision, selon la
 procédure indiquée sur la décision d'attribution de la place d'études.
 5
-En l'absence de cette confirmation, la décision d'attribution est annulée et
-la place d'études devient disponible. Il en va de même si la condition de
-l'alinéa 3 n'est pas remplie.
+En l'absence de cette confirmation, la décision d'attribution est annulée, et la
+place d'études devient disponible. Il en va de même si la condition de l'alinéa 3 n'est pas remplie.
 6
 La place d'études ainsi libérée est attribuée au meilleur candidat ou à la
 meilleure candidate qui n'a pas été sélectionné-e.
+3
+
 Art. 6
 Validité du TCPM
 1
-La validité du TCPM 2019 s'applique exclusivement pour un début
-d'études en automne 2019. Elle ne peut être reportée à l'année académique
-suivante.
+La validité du TCPM 2020 s'applique exclusivement pour un début d'études
+en automne 2020. Elle ne peut être reportée à l'année académique suivante.
 Art. 7
 Répétition du TCPM
 1
 Les candidats et candidates qui, en raison des résultats obtenus au TCPM,
 ne sont pas admis dans un programme d'études en SSM sont orientés sur les
-possibilités de changement de voies d'études et sur les formalités à entre prendre. L'article 5 al. 3 demeure réservé.
+possibilités de changement de voies d'études et sur les formalités à entreprendre. L'article 5 al. 3 demeure réservé.
 2
 Le candidat ou la candidate peut se réinscrire au plus tôt l'année suivante,
 pour un second et dernier essai au TCPM.
 Art. 8
 Dates du TCPM
 1
-Le TCPM a lieu les 1er et 2 juillet 2019.
+Le TCPM a lieu les 29 et 30 juin 2020.
 Art. 9
 Voies de droit
 1
@@ -153,22 +150,6 @@ Commission de recours de l'Université de Fribourg.
 
 3
 
-Université, bachelor en sciences du sport et de la motricité – O
-
-431.1.15
-
-Art. 10
-Abrogation
-1
-L'ordonnance du 16 janvier 2018 limitant le nombre de places d'études au
-niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2018/19 (RSF 431.1.15) est abrogée.
-Art. 11
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur immédiatement.
-
-4
-
 431.1.15
 
 Université, bachelor en sciences du sport et de la motricité – O
@@ -177,7 +158,7 @@ Adoption
 
 Elément touché
 
-30.10.2018
+12.11.2019
 
 Acte
 
@@ -187,17 +168,17 @@ acte de base
 
 Entrée en
 vigueur
-30.10.2018
+12.11.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-30.10.2018
+12.11.2019
 
 Source (ROF depuis 2002)
 
-2018_093
+2019_086
 
 Tableau des modifications – Par article
 Elément touché
@@ -208,8 +189,8 @@ modification
 acte de base
 
 Adoption
-30.10.2018
+12.11.2019
 
-5
+4
 
-2018_093
+2019_086
