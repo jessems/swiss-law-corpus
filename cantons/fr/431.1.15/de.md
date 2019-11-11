@@ -1,23 +1,23 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze 2019/20 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
+title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "de"
-version: "2018-10-30"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/5829/show_as_json"
+version: "2019-11-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/6197/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "lexwork"
 ---
 
 431.1.15
 
-Verordnung über die Beschränkung der Studienplätze 2019/20 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg
+Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg
 
-vom 30.10.2018 (Fassung in Kraft getreten am 30.10.2018)
+vom 12.11.2019 (Fassung in Kraft getreten am 12.11.2019)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf Artikel 24 des Gesetzes vom 19. November 1997 über die Universität;
+gestützt auf Artikel 24 des Gesetzes vom 19. November 1997 über die Universität (UniG);
 
 in Erwägung:
 
@@ -31,15 +31,15 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich und Zweck
 
-<sup>1</sup> Diese Verordnung gilt für alle Studienanwärterinnen und ‑anwärter, die ab dem Herbstsemester 2019 ein Studienprogramm des Bachelor of Science in SBW (Hauptfach oder Nebenfach) an der Universität Freiburg beginnen möchten.
+<sup>1</sup> Diese Verordnung gilt für alle Studienanwärterinnen und ‑anwärter, die ab dem Herbstsemester 2020 ein Studienprogramm des Bachelor of Science in SBW (Hauptfach oder Nebenfach) an der Universität Freiburg beginnen möchten.
 
 <sup>2</sup> Die Verordnung regelt die Beschränkung der Studienplätze und das Auswahlverfahren.
 
-<sup>3</sup> Die Verordnung gilt nicht für Studienanwärterinnen und ‑anwärter, die ein Studienprogramm des Bachelor of Science in SBW (Hauptfach oder Nebenfach) an der Universität Freiburg fortsetzten möchten, für welches das Volumen der verbleibenden Kurse der praktisch-methodischen Ausbildung von der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät als unbedeutend beurteilt wird. In diesem Fall können die Studienanwärterinnen und ‑anwärter ungeachtet der Aufnahmekapazität nach Artikel 2 zugelassen werden.
+<sup>3</sup> Die Verordnung gilt nicht für Studienanwärterinnen und ‑anwärter, die ein Studienprogramm des Bachelor of Science in SBW (Hauptfach oder Nebenfach) an der Universität Freiburg fortsetzen möchten, für welches das Volumen der verbleibenden Kurse der praktisch-methodischen Ausbildung von der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät als unbedeutend beurteilt wird. In diesem Fall können die Studienanwärterinnen und ‑anwärter ungeachtet der Aufnahmekapazität nach Artikel 2 zugelassen werden.
 
 ###### Art. 2 Aufnahmekapazität
 
-<sup>1</sup> Für das akademische Jahr 2019/20 wird die Aufnahmekapazität auf insgesamt 50 neue Studienplätze für alle SBW-Studienprogramme festgelegt.
+<sup>1</sup> Für das akademische Jahr 2020/21 wird die Aufnahmekapazität auf insgesamt 50 neue Studienplätze für alle SBW-Studienprogramme festgelegt.
 
 ###### Art. 3 Test der körperlichen und motorischen Fähigkeiten (TKMF)
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>1</sup> Übersteigt die Anzahl Studienanwärterinnen und ‑anwärter, die den TKMF bestanden haben, die Anzahl zur Verfügung stehender Studienplätze, so werden die Plätze in der Reihenfolge der beim TKMF erzielten Resultate zugeteilt.
 
-<sup>2</sup> Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und ‑anwärtern bis spätestens 30. Juli 2019 vom Dekanat der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät schriftlich mitgeteilt.
+<sup>2</sup> Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und ‑anwärtern bis spätestens 30. Juli 2020 vom Dekanat der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät schriftlich mitgeteilt.
 
 <sup>3</sup> Damit ein Studienplatz zugeteilt werden kann, müssen alle übrigen allgemeinen Zulassungsbedingungen der Universität Freiburg erfüllt sein. Die Dienststelle für Zulassung und Einschreibung erlässt ihren Entscheid unabhängig vom Verfahren, das in dieser Verordnung beschrieben wird.
 
@@ -73,7 +73,7 @@ beschliesst:
 
 ###### Art. 6 Gültigkeit des TKMF
 
-<sup>1</sup> Ein bestandener TKMF 2019 ist ausschliesslich für einen Studienbeginn im Herbst 2019 gültig. Er kann nicht auf das folgende akademische Jahr übertragen werden.
+<sup>1</sup> Ein bestandener TKMF 2020 ist ausschliesslich für einen Studienbeginn im Herbst 2020 gültig. Er kann nicht auf das folgende akademische Jahr übertragen werden.
 
 ###### Art. 7 Wiederholung des TKMF
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### Art. 8 Datum des TKMF
 
-<sup>1</sup> Der TKMF findet am 1. und 2. Juli 2019 statt.
+<sup>1</sup> Der TKMF findet am 29. und 30. Juni 2020 statt.
 
 ###### Art. 9 Rechtsmittel
 
@@ -93,26 +93,18 @@ beschliesst:
 
 <sup>3</sup> Gegen Entscheide des Rektorats kann bei der Rekurskommission der Universität Freiburg Beschwerde eingereicht werden.
 
-###### Art. 10 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Die Verordnung vom 16. Januar 2018 über die Beschränkung der Studienplätze für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg im akademischen Jahr 2018/19 (SGF 431.1.15) wird aufgehoben.
-
-###### Art. 11 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
-
-2018_093
+2019_086
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 30.10.2018 | Erlass | Grunderlass | 30.10.2018 | 2018_093 |
+| 12.11.2019 | Erlass | Grunderlass | 12.11.2019 | 2019_086 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 30.10.2018 | 30.10.2018 | 2018_093 |
+| Erlass | Grunderlass | 12.11.2019 | 12.11.2019 | 2019_086 |
 
-[^1]: Anmerkung des Autors: Heute: Mathematisch-Naturwissenschaftliche und Medizinische Fakultät.
+[^1]: Anmerkung des Autors – Heute: Mathematisch-Naturwissenschaftliche und Medizinische Fakultät.
