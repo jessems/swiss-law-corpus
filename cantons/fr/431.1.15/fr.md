@@ -1,23 +1,23 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze 2019/20 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
+title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "fr"
-version: "2018-10-30"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/5829/show_as_json"
+version: "2019-11-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/6197/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "lexwork"
 ---
 
 431.1.15
 
-Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2019/20
+Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2020/21
 
-du 30.10.2018 (version entrée en vigueur le 30.10.2018)
+du 12.11.2019 (version entrée en vigueur le 12.11.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université;
+Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
 
 Considérant:
 
@@ -31,15 +31,15 @@ Arrête:
 
 ###### Art. 1 Champ d'application et but
 
-<sup>1</sup> La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor en SSM (branche principale ou branche complémentaire) à l'Université de Fribourg dès le semestre d'automne 2019.
+<sup>1</sup> La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor en SSM (branche principale ou branche complémentaire) à l'Université de Fribourg dès le semestre d'automne 2020.
 
 <sup>2</sup> Elle règle la limitation du nombre de places d'études ainsi que la procédure de sélection.
 
-<sup>3</sup> Elle ne s'applique pas aux candidats et candidates qui désirent poursuivre un programme d'études de niveau bachelor en SSM (branche principale ou branche complémentaire) à l'Université de Fribourg pour lequel le volume de cours de la formation pratique et méthodologique restant à accomplir est jugé négligeable par la Faculté des sciences et de médecine. Dans ce cas, les candidats et candidates peuvent être admis, nonobstant les capacités d'accueil fixées à l'article 2.
+<sup>3</sup> Elle ne s'applique pas aux candidats et candidates qui désirent poursuivre un programme d'études de niveau bachelor en SSM (branche principale ou branche complémentaire) à l'Université de Fribourg, pour lequel le volume de cours de la formation pratique et méthodologique restant à accomplir est jugé négligeable par la Faculté des sciences et de médecine. Dans ce cas, les candidats et candidates peuvent être admis, nonobstant les capacités d'accueil fixées à l'article 2.
 
 ###### Art. 2 Capacité d'accueil
 
-<sup>1</sup> Pour l'année académique 2019/20, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
+<sup>1</sup> Pour l'année académique 2020/21, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
 
 ###### Art. 3 Test de capacités physiques et motrices (TCPM)
 
@@ -61,19 +61,19 @@ Arrête:
 
 <sup>1</sup> Si le nombre de candidats et candidates ayant réussi le TCPM est supérieur au nombre de places d'études disponibles, celles-ci sont attribuées selon l'ordre des résultats obtenus au test.
 
-<sup>2</sup> La décision relative à l'attribution de la place d'études est communiquée aux candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2019.
+<sup>2</sup> La décision relative à l'attribution de la place d'études est communiquée aux candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2020.
 
 <sup>3</sup> L'attribution de la place d'études est soumise à la réserve que les autres conditions générales d'admission à l'Université de Fribourg soient remplies. Le Service d'admission et d'inscription rend sa décision indépendamment de la procédure réglée par la présente ordonnance.
 
 <sup>4</sup> Toute personne qui veut faire valoir sa place d'études doit le confirmer au Décanat dans les dix jours à compter de la réception de la décision, selon la procédure indiquée sur la décision d'attribution de la place d'études.
 
-<sup>5</sup> En l'absence de cette confirmation, la décision d'attribution est annulée et la place d'études devient disponible. Il en va de même si la condition de l'alinéa 3 n'est pas remplie.
+<sup>5</sup> En l'absence de cette confirmation, la décision d'attribution est annulée, et la place d'études devient disponible. Il en va de même si la condition de l'alinéa 3 n'est pas remplie.
 
 <sup>6</sup> La place d'études ainsi libérée est attribuée au meilleur candidat ou à la meilleure candidate qui n'a pas été sélectionné‑e.
 
 ###### Art. 6 Validité du TCPM
 
-<sup>1</sup> La validité du TCPM 2019 s'applique exclusivement pour un début d'études en automne 2019. Elle ne peut être reportée à l'année académique suivante.
+<sup>1</sup> La validité du TCPM 2020 s'applique exclusivement pour un début d'études en automne 2020. Elle ne peut être reportée à l'année académique suivante.
 
 ###### Art. 7 Répétition du TCPM
 
@@ -83,7 +83,7 @@ Arrête:
 
 ###### Art. 8 Dates du TCPM
 
-<sup>1</sup> Le TCPM a lieu les 1<sup>er</sup> et 2 juillet 2019.
+<sup>1</sup> Le TCPM a lieu les 29 et 30 juin 2020.
 
 ###### Art. 9 Voies de droit
 
@@ -93,26 +93,18 @@ Arrête:
 
 <sup>3</sup> Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la Commission de recours de l'Université de Fribourg.
 
-###### Art. 10 Abrogation
-
-<sup>1</sup> L'ordonnance du 16 janvier 2018 limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2018/19 (RSF 431.1.15) est abrogée.
-
-###### Art. 11 Entrée en vigueur
-
-<sup>1</sup> La présente ordonnance entre en vigueur immédiatement.
-
-2018_093
+2019_086
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 30.10.2018 | Acte | acte de base | 30.10.2018 | 2018_093 |
+| 12.11.2019 | Acte | acte de base | 12.11.2019 | 2019_086 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 30.10.2018 | 30.10.2018 | 2018_093 |
+| Acte | acte de base | 12.11.2019 | 12.11.2019 | 2019_086 |
 
-[^1]: Note d'auteur: Actuellement: Faculté des sciences et de médecine.
+[^1]: Note d'auteur – Actuellement: Faculté des sciences et de médecine.
