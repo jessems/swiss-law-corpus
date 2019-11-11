@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui tenori massimi di contaminanti (Ordinanza sui contaminanti, OCont)"
 short: "OCont"
 lang: "it"
-version: "2018-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20181002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20181002-it-pdf-a.pdf"
+version: "2019-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20191112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20191112-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui tenori massimi di contaminanti
 817.022.15
 
 (Ordinanza sui contaminanti, OCont)
-del 16 dicembre 2016 (Stato 2 ottobre 2018)
+del 16 dicembre 2016 (Stato 12 novembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera e, nonché 95 capoverso 3 dell’ordinanza del
@@ -391,10 +391,9 @@ in conserva, surgelati o congelati
 
 2000
 
-817.022.15
-
 O sui contaminanti
 
+817.022.15
 Allegato 25
 (art. 2 cpv. 3 lett. b, 4 cpv. 4, 5 cpv. 1, 2 e 4 nonché 7 cpv. 1)
 
@@ -415,10 +414,10 @@ Parte A: spiegazioni
 7
 
 I tenori massimi si applicano alla parte commestibile delle derrate alimentari, salvo disposizioni contrarie.
-I tenori massimi delle aflatossine si riferiscono alla parte commestibile delle arachidi e della frutta a guscio. Se le arachidi e la frutta a guscio sono analizzati
-interi, nel calcolo del tenore delle aflatossine si suppone che tutta la contaminazione sia nella parte commestibile, tranne nel caso della frutta a guscio del Brasile.
-Qualora i relativi prodotti derivati o di trasformazione siano derivati o trasformati esclusivamente o quasi esclusivamente a partire dalla frutta a guscio in questione, i tenori massimi delle aflatossine definiti per la corrispondente frutta a guscio si applicano anche ai prodotti derivati o di trasformazione. Negli altri casi,
-ai prodotti derivati o di trasformazione si applica l’articolo 4 capoversi 1–3.
+I tenori massimi delle aflatossine si riferiscono alla parte commestibile delle arachidi e della frutta con guscio. Se le arachidi e la frutta con guscio sono analizzati interi, nel calcolo del tenore delle aflatossine si suppone che tutta la contaminazione sia nella parte commestibile, tranne nel caso delle noci del Brasile.
+Qualora i relativi prodotti derivati o di trasformazione siano derivati o trasformati esclusivamente o quasi esclusivamente a partire dalla frutta con guscio in
+questione, i tenori massimi delle aflatossine definiti per la corrispondente frutta con guscio si applicano anche ai prodotti derivati o di trasformazione. Negli altri
+casi, ai prodotti derivati o di trasformazione si applica l’articolo 4 capoversi 1–3.
 Per gli alimenti a base di cereali e gli altri alimenti destinati ai lattanti e ai bambini piccoli, i tenori massimi si riferiscono alla materia secca.
 Per gli alimenti per lattanti e gli alimenti di proseguimento, compresi il latte per lattanti e il latte di proseguimento, nonché per gli alimenti destinati ai lattanti e
 ai bambini piccoli, eccetto gli alimenti a base di cereali, i tenori massimi si riferiscono ai prodotti pronti al consumo (commercializzati come tali o ricostituiti
@@ -428,15 +427,16 @@ ai prodotti pronti al consumo (commercializzati come tali o ricostituiti secondo
 prodotti lattiero-caseari si riferiscono alla materia secca.
 I tenori massimi per i cereali non trasformati si applicano ai prodotti commercializzati per la prima trasformazione. Con «prima trasformazione» si intendono
 tutti i trattamenti fisici o termici della granella, diversi dall’essiccazione. Se non viene esercitata alcuna azione fisica sulla cariosside e quest’ultima rimane intatta dopo la pulizia e la cernita, le procedure di pulizia, di cernita o di essiccazione non sono considerate parte della «prima trasformazione». Nei sistemi di produzione e trasformazione integrati, i tenori massimi si applicano ai cereali non trasformati per quanto essi siano destinati alla prima trasformazione.
-Le arachidi, gli altri semi oleosi, la frutta a guscio, la frutta secca, il riso e il mais non conformi ai tenori massimi di aflatossine validi per i prodotti destinati al
+Le arachidi, gli altri semi oleosi, la frutta con guscio, la frutta secca, il riso e il mais non conformi ai tenori massimi di aflatossine validi per i prodotti destinati al
 consumo diretto o all’utilizzazione come ingredienti di derrate alimentari possono essere commercializzati, purché si tratti di derrate alimentari che:
 1 non sono destinate al consumo umano diretto o all’utilizzazione come ingredienti di derrate alimentari;
-
-Aggiornato dai n. II e III dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539).
+2 rispettano i tenori massimi per i prodotti da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti
+di derrate alimentari;
+Aggiornato dai n. II e III dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539) e dalla correzione del 12 nov. 2019 (RU 2019 3527).
 
 Derrate alimentari e oggetti d’uso
 
-2
+3
 
 9
 
@@ -444,9 +444,7 @@ Derrate alimentari e oggetti d’uso
 
 817.022.15
 
-rispettano i tenori massimi per i prodotti da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti
-di derrate alimentari;
-3 sono sottoposti a un trattamento che comporti la cernita o altro trattamento fisico e che, dopo tale trattamento, non superano i tenori massimi per i prodotti
+sono sottoposti a un trattamento che comporti la cernita o altro trattamento fisico e che, dopo tale trattamento, non superano i tenori massimi per i prodotti
 destinati al consumo diretto o all’utilizzazione come ingredienti di derrate alimentari, a condizione che il trattamento non produca altri residui nocivi;
 4 recano un’etichettatura che ne specifichi chiaramente la destinazione di utilizzazione, compresa l’indicazione «prodotto da sottoporre a cernita o ad altri
 trattamenti fisici, per abbassare il livello di contaminazione da aflatossine prima del consumo umano o dell’utilizzazione come ingredienti di derrate alimentari». Tale indicazione deve comparire sull’etichetta di ogni singola unità di imballaggio, quali ad esempio sacchi o casse, e sull’originale del documento di
@@ -516,11 +514,13 @@ presi i prodotti trasformati derivati da
 cereali
 fichi
 6
-frutta a guscio
+frutta con guscio
 5
-frutta a guscio e relativi prodotti di trasfor- 2
-mazione
+frutta con guscio e relativi prodotti di
+trasformazione
 frutta secca
+
+2
 5
 
 "
@@ -599,7 +599,7 @@ dell’utilizzazione quale ingrediente di derrate alimentari
 "
 
 "
-nocciole e frutta a guscio del Brasile
+nocciole e noci del Brasile
 "
 
 8
@@ -665,23 +665,25 @@ G1 e G2)
 "
 arachidi e altri semi oleosi e relativi prodot- 4
 ti di trasformazione
-4
 "
 cereali e prodotti derivati dai cereali,
+4
 compresi prodotti trasformati a base di
 cereali
 "
 fichi
 10
 "
-frutta a guscio
+frutta con guscio
 10
 "
 "
 
-frutta a guscio e relativi prodotti di trasfor- 4
-mazione
+frutta con guscio e relativi prodotti di
+trasformazione
 frutta secca
+
+4
 10
 
 "
@@ -709,7 +711,7 @@ mandorle, pistacchi e semi di albicocca
 11
 
 "
-nocciole e frutta a guscio del Brasile
+nocciole e noci del Brasile
 "
 
 10
@@ -1251,7 +1253,7 @@ gelatina
 
 17
 
-Aggiornato dai n. II e III dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539).
+Aggiornato dai n. II e III dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539) e dalla correzione del 12 nov. 2019 (RU 2019 3527).
 
 817.022.15
 
@@ -1792,7 +1794,7 @@ altre
 eccetto frattaglie
 senza visceri
 muscolo delle appendici e dell’addome
-eccetto frutta a guscio, mirtilli giganti americani,
+eccetto frutta con guscio, mirtilli giganti americani,
 ribes, sambuco e frutti del corbezzolo
 
 817.022.15
@@ -2925,7 +2927,7 @@ Tenore massimo
 
 Osservazioni
 
-20 µg/kg
+20 mg/kg
 
 non trasformati interi, macinati, moliti, frantumati, tritati immessi sul mercato per
 il consumatore finale
@@ -3352,7 +3354,8 @@ Le derrate alimentari liquide sono bevande, bevande alcoliche e aceto, anche con
 Le «derrate alimentari secondarie» sono derrate alimentari di relativa importanza dietetica che rappresentano soltanto un contributo marginale nel consumo
 alimentare della popolazione. Ne fanno parte le derrate alimentari elencate nella parte B, tabella 1.
 
-Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539). Correzione del 2 ott. 2018 (RU 2018 3313).
+Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539), dalla correzione del 2 ott. 2018 (RU 2018 3313) e dalla
+correzione del 12 nov. 2019 (RU 2019 3527).
 
 O sui contaminanti
 
@@ -3366,7 +3369,7 @@ Oli essenziali (deterpenati o no) compresi quelli detti «concreti» o «assolut
 nei prodotti analoghi, ottenute per «enfleurage» o macerazione; sottoprodotti terpenici residuali della deterpenazione degli oli essenziali; acque distillate aromatiche
 e soluzioni acquose di oli essenziali
 Grassi ed oli e loro frazioni, di pesci o di mammiferi marini, anche raffinati, ma non modificati chimicamente
-Verdura, frutta, frutta a guscio, scorze di frutta ed altre parti di piante, cotte negli zuccheri o candite (sgocciolate, diacciate o cristallizzate)
+Verdura, frutta, frutta con guscio, scorze di frutta ed altre parti di piante, cotte negli zuccheri o candite (sgocciolate, diacciate o cristallizzate)
 Garofani (antofilli, chiodi e steli)
 Lieviti, vivi o morti; altri microrganismi monocellulari morti; lieviti in polvere, preparati
 Coni di luppolo freschi o secchi, anche tritati, macinati o in forma di pellet; luppolina
@@ -3385,6 +3388,7 @@ Noci moscate, macis, amomi e cardamomi
 Provitamine e vitamine, naturali o riprodotte per sintesi, compresi i concentrati naturali, e loro derivati utilizzati principalmente come vitamine, miscelati o non
 miscelati fra loro, anche disciolti in qualsiasi soluzione
 Pepe del genere Piper; pimenti del genere Capsicum o del genere Pimenta, essiccati, tritati o polverizzati
+Succhi ed estratti vegetali; sostanze pectiche, pectinati e pectati; agar-agar e altre mucillagini e ispessenti derivati da vegetali, anche modificati
 
 45
 
@@ -3394,7 +3398,6 @@ Derrate alimentari e oggetti d’uso
 
 Derrate alimentari secondarie
 
-Succhi ed estratti vegetali; sostanze pectiche, pectinati e pectati; agar-agar e altre mucillagini e ispessenti derivati da vegetali, anche modificati
 Scorze di agrumi o di meloni, comprese quelle di angurie, fresche, congelate, presentate in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne
 temporaneamente la conservazione, oppure secche
 Fecola di manioca
@@ -3433,6 +3436,7 @@ Altri radionuclidi con un tempo di
 dimezzamento di oltre 10 giorni,
 eccetto C-14, tritio e K-40
 "
+"
 
 alimenti per lattanti e di proseguimento
 
@@ -3450,10 +3454,13 @@ derrate alimentari in generale
 altre, specialmente Cs-134 e Cs-137
 
 derrate alimentari liquide
+latte e derivati del latte
 
+1000
 1000
 
 specialmente Cs-134 e Cs-137
+"
 
 46
 
@@ -3479,7 +3486,6 @@ Bq/kg
 
 Osservazioni
 
-"
 Isotopi di iodio
 "
 "
@@ -3497,7 +3503,6 @@ Isotopi di stronzio
 "
 "
 
-latte e derivati del latte
 alimenti per lattanti e di proseguimento
 derrate alimentari di minor significato
 derrate alimentari in generale
@@ -3505,7 +3510,6 @@ derrate alimentari liquide
 latte e derivati del latte
 alimenti per lattanti e di proseguimento
 
-1000
 150
 20 000
 2000
@@ -3513,7 +3517,6 @@ alimenti per lattanti e di proseguimento
 500
 1
 
-"
 specialmente I-131
 "
 altre; specialmente I-131

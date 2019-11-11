@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Kontaminanten (Kontaminantenverordnung, VHK)"
 short: "VHK"
 lang: "de"
-version: "2018-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20181002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20181002-de-pdf-a.pdf"
+version: "2019-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20191112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20191112-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.15
 
 (Kontaminantenverordnung, VHK)
-vom 16. Dezember 2016 (Stand am 2. Oktober 2018)
+vom 16. Dezember 2016 (Stand am 12. November 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absatz 4 Buchstabe e und 95 Absatz 3 der Lebensmittelund Gebrauchsgegenständeverordnung vom 16. Dezember 20161 (LGV),
@@ -417,7 +417,7 @@ Die Höchstgehalte gelten für den essbaren Teil der Lebensmittel, soweit nichts
 Die Höchstgehalte für Aflatoxine beziehen sich auf den essbaren Teil der Erdnüsse und Hartschalenobst. Wenn Erdnüsse und Hartschalenobst «in der Schale»
 analysiert werden, wird bei der Berechnung des Aflatoxingehalts angenommen, dass die gesamte Kontamination den essbaren Teil betrifft; diese Annahme gilt
 nicht für Paranüsse.
-Wenn Folge- oder Verarbeitungserzeugnisse ausschliesslich oder fast ausschliesslich aus dem jeweiligen Hartschalenobstn hergestellt werden, gelten die für das
+Wenn Folge- oder Verarbeitungserzeugnisse ausschliesslich oder fast ausschliesslich aus dem jeweiligen Hartschalenobst hergestellt werden, gelten die für das
 Hartschalenobst festgelegten Aflatoxin-Höchstgehalte auch für die Folge- oder Verarbeitungserzeugnisse. In allen anderen Fällen gilt für die Folge- oder Verarbeitungserzeugnisse Artikel 4 Absätze 1–3.
 Bei Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder beziehen sich die Höchstgehalte auf die Trockenmasse.
 Bei Säuglingsanfangsnahrung und Folgenahrung, einschliesslich bei Säuglingsmilchnahrung und Folgemilch, sowie bei Beikost für Säuglinge und Kleinkinder,
@@ -518,22 +518,35 @@ beitungserzeugnisse
 "
 "
 
-"
-
 6
 Feigen
 2
 Getreide und Getreideerzeugnisse, einschliesslich verarbeiteter Getreideerzeugnisse
 Getreidebeikost und andere Beikost für Säuglin- 0,1
 ge und Kleinkinder
-Haselnüsse und Paranüsse
-8
+Hartschalenobst
+5
 
 ausgenommen Erdnüsse und andere Ölsaaten, die zum Zermahlen für die Erzeugung von raffiniertem Pflanzenöl bestimmt sind; die vor ihrem Verzehr oder ihrer
 Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
 ausgenommen pflanzliche Rohöle, die zum Raffinieren bestimmt sind, und raffinierte Pflanzenöle; zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt
 getrocknet
 übrige
+
+"
+"
+"
+
+9
+
+2
+
+"
+
+Hartschalenobst und seine Verarbeitungserzeugnisse
+Haselnüsse und Paranüsse
+
+8
 
 "
 "
@@ -560,22 +573,10 @@ Ingwer, Kurkuma
 8
 5
 
-"
-
-Reis
-
-5
-
-"
-
-Hartschalenobst
-
-5
-
-"
-
-9
-
+übrige; die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer
+Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
+übrige; zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat
+bestimmt
 die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
 zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt
 der vor seinem Verzehr oder seiner Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden soll
@@ -584,9 +585,6 @@ zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt
 einschliesslich Gewürzmischungen, die eine oder mehrere der oben genannten
 Gewürzsorten enthalten; getrocknetes Obst, ganz oder gemahlen, von Paprika und
 Chilipulver aus Capsicum spp., einschliesslich Cayennepfeffer
-der vor seinem Verzehr oder seiner Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden soll
-übrige; die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer
-Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
 
 817.022.15
 
@@ -609,13 +607,19 @@ Höchstgehalt
 
 Bemerkungen
 
-Hartschalenobst und seine Verarbeitungserzeugnisse
+"
+
+Reis
+
+5
+
+"
+
 Trockenobst
 
-2
+5
 
-übrige; zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat
-bestimmt
+der vor seinem Verzehr oder seiner Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden soll
 ausgenommen getrocknete Feigen, die vor ihrem Verzehr oder ihrer Verwendung
 als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
 ausgenommen getrocknete Feigen und ihre Verarbeitungserzeugnisse, die zum
@@ -627,8 +631,6 @@ getrocknet
 übrige
 
 "
-"
-"
 
 "
 
@@ -636,7 +638,6 @@ Aflatoxine (Sum- Erdnüsse und andere Ölsaaten
 me von B1, B2, G1
 und G2)
 
-5
 2
 15
 
@@ -647,13 +648,21 @@ beitungserzeugnisse
 
 "
 "
-"
 
 Feigen
 10
 Getreide und Getreideerzeugnisse, einschliess- 4
 lich verarbeiteter Getreideerzeugnisse
+Hartschalenobst
+10
+
+"
+"
+"
+
+Hartschalenobst und seine Verarbeitungserzeugnisse
 Haselnüsse und Paranüsse
+
 15
 
 "
@@ -671,26 +680,18 @@ Mandeln, Pistazien und Aprikosenkerne
 
 15
 
-"
-"
-
-"
-Paprika und Chilipulver, Pfeffer, Muskat,
-Ingwer, Kurkuma
-
-10
 10
 
-10
+4
 
+übrige; die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer
+Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
+übrige; zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat
+bestimmt
 die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
 zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt
 der vor seinem Verzehr oder seiner Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden soll
 die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
-zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt
-einschliesslich Gewürzmischungen, die eine oder mehrere der oben genannten
-Gewürzsorten enthalten; getrocknetes Obst, ganz oder gemahlen, von Paprika und
-Chilipulver aus Capsicum spp., einschliesslich Cayennepfeffer
 
 817.022.15
 
@@ -714,6 +715,16 @@ Höchstgehalt
 Bemerkungen
 
 "
+"
+
+"
+Paprika und Chilipulver, Pfeffer, Muskat,
+Ingwer, Kurkuma
+
+10
+10
+
+"
 
 Reis
 
@@ -721,28 +732,20 @@ Reis
 
 "
 
-Hartschalenobst
+Trockenobst
 
 10
 
-"
-
-Hartschalenobst und seine Verarbeitungserzeugnisse
-Trockenobst
-
-4
-
+zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt
+einschliesslich Gewürzmischungen, die eine oder mehrere der oben genannten
+Gewürzsorten enthalten; getrocknetes Obst, ganz oder gemahlen, von Paprika und
+Chilipulver aus Capsicum spp., einschliesslich Cayennepfeffer
 der vor seinem Verzehr oder seiner Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden soll
-übrige; die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer
-Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
-übrige; zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat
-bestimmt
 ausgenommen getrocknete Feigen, die vor ihrem Verzehr oder ihrer Verwendung
 als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen
 ausgenommen getrocknete Feigen und ihre Verarbeitungserzeugnisse, die zum
 unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt sind
 
-"
 "
 Aflatoxin M1
 "
@@ -757,7 +760,6 @@ Deoxynivalenol
 
 "
 
-10
 4
 
 diätetische Lebensmittel für besondere medizi- 0,025
@@ -821,9 +823,6 @@ Frühstückscerealien und Snacks auf Maisbasis
 
 750
 
-750
-750
-
 ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen
 bestimmt ist
 mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind
@@ -831,8 +830,25 @@ mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren mensch
 trocken, Wassergehalt ca. 12 %
 ausgenommen Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder
 
-Mais, unverarbeitet
+"
+"
+"
 
+Fumonisine
+(Summe von B1
+und B2)
+"
+"
+
+1250
+750
+750
+
+800
+
+Getreidebeikost und andere Beikost auf Maisba- 200
+sis für Säuglinge und Kleinkinder
+Mais, unverarbeitet
 4000
 
 "
@@ -843,43 +859,30 @@ Mais, zum unmittelbaren menschlichen Verzehr bestimmt
 
 "
 
-Maismahlerzeugnis als Grobgriess, Feingriess 1400
+Maismahlerzeugnis als Grobgriess, Feingriess
 oder Pellets
-Mehl und durch Aufblähen oder Rösten herge- 2000
-stelltes Maismahlerzeugnis
-Getreidebeikost und andere Beikost auf Maisba- 200
-sis für Säuglinge und Kleinkinder
+Mehl und durch Aufblähen oder Rösten hergestelltes Maismahlerzeugnis
 Getreide
-500 000
 Getreidekörner
-200 000
 
-"
-"
-"
+1400
 
-Fumonisine
-(Summe von B1
-und B2)
-"
-
-"
 "
 Mutterkorn
 "
 
 12
 
-1250
+2000
+500 000
+200 000
 
-800
 ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen
 bestimmt ist
 ausgenommen Frühstückscerealien und Snacks auf Maisbasis und Getreidebeikost
 und andere Beikost auf Maisbasis für Säuglinge und Kleinkinder; zum unmittelbaren menschlichen Verzehr bestimmte Lebensmittel auf Maisbasis
 mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind
 mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind
-
 bei Verarbeitung zu Mehl, Probenahme 1 kg
 bei Abgabe an die Konsumentin oder den Konsumenten, Probenahme 1 kg
 
@@ -2512,7 +2515,7 @@ bezogen auf Fett; einschliesslich Butterfett
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 6
+Anhang 67
 (Art. 2 Abs. 3 Bst. f, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1 )
 
 Höchstgehalte für polyzyklische aromatische Kohlenwasserstoffe in Lebensmitteln
@@ -2561,30 +2564,26 @@ Fleisch und Fleischerzeugnisse
 "
 "
 "
-"
+7
 
 32
-
-"
-Getreidebeikost und andere Beikost für Säuglinge und
-Kleinkinder
-Gewürze
-Krabben und krabbenartige Krebstiere (Brachyura und
-Anomura)
 
 2
 1
 5
+
+"
 2
-1
+Getreidebeikost und andere Beikost für Säuglinge und 1
+Kleinkinder
+Gewürze
 10
-2
+Bereinigt durch Berichtigung vom 12. Nov. 2019 (AS 2019 3527).
 
 wärmebehandelt; für den Verkauf an den Konsumenten oder der Konsumentin
 geräuchert
 
 getrocknet; ausgenommen Kardamom und geräucherter Capsicum spp.
-geräuchert; Höchstgehalt gilt für das Muskelfleisch der Extremitäten
 
 817.022.15
 
@@ -2608,20 +2607,16 @@ Höchstgehalt
 Bemerkungen
 
 "
+"
 
+Krabben und krabbenartige Krebstiere (Brachyura und 2
+Anomura)
 Krebstiere
-
 2
 
 "
 
-Kakaobohnen und daraus hergestellt Erzeugnisse
-
-5
-
-geräuchert; Höchstgehalt gilt für Muskelfleisch der Extremitäten und des
-Hinterleibes
-ausgenommen Kakaofasern und aus Kakaofasern hergestellte Erzeugnisse, die als Lebensmittelzutat verwendet werden sollen; bezogen auf Fett
+Kakaobohnen und daraus hergestellte Erzeugnisse
 
 "
 "
@@ -2658,8 +2653,8 @@ enthalten
 "
 "
 
-Säuglingsanfangsnahrung und Folgenahrung
 1
+Säuglingsanfangsnahrung und Folgenahrung
 Sprotten (Sprattus sprattus)
 5
 zum unmittelbaren menschlichen Verzehr oder zur
@@ -2669,6 +2664,13 @@ Fette
 
 33
 
+5
+
+geräuchert; Höchstgehalt gilt für das Muskelfleisch der Extremitäten
+geräuchert; Höchstgehalt gilt für Muskelfleisch der Extremitäten und des
+Hinterleibes
+ausgenommen Kakaofasern und aus Kakaofasern hergestellte Erzeugnisse, die als Lebensmittelzutat verwendet werden sollen; bezogen auf Fett
+
 für den unmittelbaren menschlichen Verzehr oder zur Verwendung als
 Lebensmittelzutat bestimmtes
 getrocknet
@@ -2676,7 +2678,7 @@ geräuchert
 frisch, gekühlt oder gefroren
 ausgenommen Sprotten, Sprotten in Konservendosen, Muscheln; geräuchert
 ausgenommen Nahrungsergänzungsmittel, die pflanzliche Öle enthalten;
-einschliesslich Nahrungsergänzungsmittel, die Kittharz, Gelée Royale
+einschliesslich Nahrungsergänzungsmittel, die Propolis, Gelée Royale
 oder Spirulina enthalten sowie Zubereitungen daraus; die Höchstgehalte
 gelten für Nahrungsergänzungsmittel wie sie im Handel erhältlich sind
 einschliesslich Säuglingsmilchnahrung und Folgemilch
@@ -2838,7 +2840,7 @@ Fette
 frisch, gekühlt oder gefroren
 ausgenommen Sprotten, Sprotten in Konservendosen, Muscheln; geräuchert
 ausgenommen Nahrungsergänzungsmittel, die pflanzliche Öle enthalten;
-einschliesslich Nahrungsergänzungsmittel, die Kittharz, Gelée Royale
+einschliesslich Nahrungsergänzungsmittel, die Propolis, Gelée Royale
 oder Spirulina enthalten sowie Zubereitungen daraus; die Höchstgehalte
 gelten für Nahrungsergänzungsmittel wie sie im Handel erhältlich sind
 einschliesslich Säuglingsmilchnahrung und Folgemilch
@@ -2905,7 +2907,7 @@ nicht übersteigen
 
 Kontaminantenverordnung
 
-Anhang 87
+Anhang 88
 (Art. 2 Abs. 3 Bst. h, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1)
 
 Höchstgehalte für pflanzeneigene Toxine
@@ -2931,7 +2933,7 @@ Höchstgehalt
 
 Bemerkungen
 
-20 µg/kg
+20 mg/kg
 
 unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, die für den Endverbraucher in Verkehr gebracht werden
 
@@ -2957,7 +2959,7 @@ pflanzliche Öle und Fette
 Säuglingsanfangsnahrung und Folgenah- 10 g/kg
 rung
 
-7
+8
 
 37
 
@@ -2969,7 +2971,7 @@ Bereinigt gemäss Ziff. III der V des BLV vom 12. März 2018, in Kraft seit 1. M
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 98
+Anhang 99
 (Art. 2 Abs. 3 Bst. i, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1)
 
 Höchstgehalte für weitere Kontaminanten in Lebensmitteln
@@ -3020,7 +3022,7 @@ shellfish poison)
 Okadainsäure
 "
 
-8
+9
 
 38
 
@@ -3268,7 +3270,7 @@ Produkte mit Hanfbestandteilen; bezogen auf Trockenmasse
 Kontaminantenverordnung
 
 817.022.15
-Anhang 109
+Anhang 1010
 (Art. 3, 4 Abs. 4, 5 Abs. 1 und 2 sowie 7 Abs. 1 )
 
 Höchstgehalte für Radionuklide nach einem nuklearen Unfall oder einem anderen radiologischen Notfall
@@ -3303,7 +3305,7 @@ Gemüse, Obst, Hartschalenobst, Fruchtschalen und andere Pflanzenteile, mit Zuck
 Gewürznelken, Mutternelken und Nelkenstiele
 Hefen, lebend oder nicht lebend; andere Einzeller-Mikroorganismen, nicht lebend; zubereitete Backtriebmittel in Pulverform
 Hopfen oder Blütenzapfen, frisch oder getrocknet, auch gemahlen, sonst zerkleinert oder in Form von Pellets; Lupulin
-9
+10
 
 41
 
