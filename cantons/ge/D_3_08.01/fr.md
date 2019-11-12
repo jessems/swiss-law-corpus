@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2018-11-07"
-source: "https://www.lexfind.ch/tolv/179662/fr"
+version: "2019-11-13"
+source: "https://www.lexfind.ch/tolv/190369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -136,6 +136,7 @@ c) laitiers
 
 Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
+
 Par an
 
 2 460 fr.
@@ -191,9 +192,12 @@ Charcuterie
 3° Pour les fromagers et laitiers sans magasin de vente, la moitié des taux indiqués sont ordinairement pris en compte.
 d) bouchers
 
-Adultes Enfants plus de 3 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
-jusqu’à 6 ans
-jusqu’à 13 ans
+Adultes
+
+Enfants
+plus de 6 ans plus de 13 ans jusqu’à 18 ans
+plus de 3 ans jusqu’à 6 ans jusqu’à 13 ans
+
 Par an
 
 2 760 fr.
@@ -252,12 +256,7 @@ Art. 9 Part privée aux frais de chauffage, éclairage, nettoyage, communication
 Pour les frais de chauffage, courant électrique, gaz, matériel de nettoyage, lessive, articles de ménage, raccordement à des moyens de communication modernes, radio et télévision,
 les montants suivants sont ordinairement pris en compte comme part privée aux frais généraux, si tous les frais de ce genre concernant le ménage privé ont été portés au débit de
 l’exploitation :
-Ménage avec 1 adulte
-
-Supplément par adulte en plus
-
-Supplément par enfant
-
+Ménage avec 1 adulte Supplément par adulte en plus Supplément par enfant
 Par an
 
 3 540 fr.
@@ -281,11 +280,8 @@ Art. 11 Déduction des salaires en nature des employés
 Les prestations en nature (nourriture, logement) accordées au personnel de l’entreprise doivent être débitées dans les comptes de l’entreprise à leur prix de revient, et non pas aux taux
 à forfait valables pour les employés. Si le prix de revient n’est pas connu et s’il n’est pas non plus déterminé sur la base d’un « compte de ménage », les montants suivants sont
 ordinairement déductibles pour la nourriture, par personne :
-Dans les hôtels
+Dans les hôtels Dans les autres exploitations
 et restaurants
-
-Dans les autres exploitations
-
 Par jour
 
 16 fr.
@@ -308,14 +304,7 @@ Sous-section 2 Prélèvements en nature et parts privées aux frais généraux d
 Art. 12 Prélèvements en nature
 1 Les montants indiqués ci-dessous représentent la valeur des denrées alimentaires de l’exploitant, de sa famille et des employés provenant de l’exploitation (auto-approvisionnement).
 Pour les employés de l’exploitation, leurs parts sont déduites au titre de salaire en nature, conformément à l’article 17.
-Adultes
-
-Enfants jusqu’à 6 ans
-
-plus de 6 ans jusqu’à 13 ans
-
-plus de 13 ans jusqu’à 18 ans
-
+Adultes Enfants jusqu’à 6 ans plus de 6 ans jusqu’à 13 ans plus de 13 ans jusqu’à 18 ans
 En règle générale
 
 960 fr.
@@ -365,12 +354,8 @@ Pour les frais de chauffage, courant électrique, gaz, matériel de nettoyage, l
 les montants suivants sont ordinairement pris en compte, par an, comme part privée aux frais généraux, si tous les frais de ce genre concernant le ménage privé ont été inscrits au
 débit de l’exploitation :
 Ménage
+Supplément par adulte en plus Supplément par enfant
 avec 1 adulte
-
-Supplément par adulte en plus
-
-Supplément par enfant
-
 Conditions favorables (selon l’article 9)
 
 3 540 fr.
@@ -401,15 +386,11 @@ Art. 16 Salaires en nature (pension et logement) pour employés agricoles
 1 Les salaires en nature des employés agricoles sont estimés de la manière suivante :
 a) pension
 
-Adultes
-
-Déjeuner
+Adultes Déjeuner
 
 Dîner
 
-Souper
-
-Pension complète
+Souper Pension complète
 
 jour
 
@@ -431,24 +412,15 @@ mois
 
 645 fr.
 
-an
-
-1 260 fr.
-
-3 600 fr.
-
-2 880 fr.
+1 260 fr. 3 600 fr. 2 880 fr.
 
 7 740 fr.
 
+an
+
 b) logement
 
-Adultes
-
-Logement
-
-Pension et logement
-
+Adultes Logement Pension et logement
 jour
 
 11,50 fr.
@@ -506,57 +478,24 @@ Art. 18 Pension et logement des salariés
 ci-après, par personne :
 Adultes
 jour
-Déjeuner
 
 mois
 
 an
 
-3,50 fr.
-
-105 fr.
-
-1 260 fr.
-
+3,50 fr. 105 fr. 1 260 fr.
+Déjeuner
+10 fr. 300 fr. 3 600 fr.
 Dîner
 
-10 fr.
-
-300 fr.
-
-3 600 fr.
-
+8 fr. 240 fr. 2 880 fr.
 Souper
-
-8 fr.
-
-240 fr.
-
-2 880 fr.
-
+21,50 fr. 645 fr. 7 740 fr.
 Pension complète
-
-21,50 fr.
-
-645 fr.
-
-7 740 fr.
-
+11,50 fr. 345 fr. 4 140 fr.
 Logement (chambre)
-
-11,50 fr.
-
-345 fr.
-
-4 140 fr.
-
+33 fr. 990 fr. 11 880 fr.
 Pension complète avec logement
-
-33 fr.
-
-990 fr.
-
-11 880 fr.
 
 Enfants
 jusqu’à 6 ans
@@ -567,21 +506,15 @@ jusqu’à 13 ans
 plus de 13 ans
 jusqu’à 18 ans
 
-jour
-
-mois
+jour mois
 
 an
 
-jour
-
-mois
+jour mois
 
 an
 
-jour
-
-mois
+jour mois
 
 an
 
@@ -602,8 +535,6 @@ fr.
 fr.
 
 fr.
-
-Déjeuner
 
 1
 
@@ -615,15 +546,11 @@ Déjeuner
 
 45
 
-540
-
-2,50
+540 2,50
 
 25
 
 900
-
-Dîner
 
 2,50
 
@@ -631,19 +558,7 @@ Dîner
 
 900
 
-5
-
-150
-
-1 800
-
-7,50
-
-225
-
-2 700
-
-Souper
+5 150 1 800 7,50 225 2 700
 
 2
 
@@ -651,78 +566,32 @@ Souper
 
 720
 
-4
+4 120 1 440
 
-120
+6 180 2 160
 
-1 440
+5,50 165 1 980 10,50 315 3 780
 
-6
+16 480 5 760
 
-180
-
-2 160
-
+Déjeuner
+Dîner
+Souper
 Pension complète
-
-5,50
-
-165
-
-1 980
-
-10,50
-
-315
-
-3 780
-
-16
-
-480
-
-5 760
-
-Logement (chambre)
-
 3
 
-90
+90 1 080
 
-1 080
+6 180 2 160
 
-6
+9 270 3 240
 
-180
+8,50 255 3 060 16,50 495 5 940
 
-2 160
+25 750 9 000
 
-9
-
-270
-
-3 240
-
-8,50
-
-255
-
-3 060
-
-16,50
-
-495
-
-5 940
-
-25
-
-750
-
-9 000
-
+Logement (chambre)
 Pension complète avec logement
-
 2 Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge du blanchissage et de l'entretien, il convient d’ajouter 80 francs par mois,
 respectivement 960 francs par an.
 3 Lorsque l’employeur ne met pas seulement une chambre à disposition, mais un appartement, est ajouté au revenu imposable, en lieu et place des forfaits susmentionnés, le montant
@@ -779,6 +648,7 @@ la demande, une contribution ecclésiastique, du 7 juillet 1945, est considéré
 
 Section 3 Déduction pour charges de famille
 (art. 39 LIPP)
+
 Art. 24 Détermination des charges de famille
 1 Le revenu au sens de l’article 39, alinéa 2, lettres b et c, LIPP s’entend de l’ensemble des revenus bruts, prestations et avantages, qu’ils soient uniques ou périodiques, en espèces ou
 en nature, exonérés ou non, et quelle qu’en soit l’origine, dont bénéficie la personne considérée.
@@ -787,22 +657,20 @@ que le rendement de la fortune mobilière et immobilière.
 
 Chapitre III Impôt sur la fortune
 Art. 25 Taux de capitalisation servant à l'estimation des immeubles locatifs (art. 50, lettre a, LIPP) (2)
-
 Principes(2)
-
 1 Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l’article 50, lettre a, LIPP, sont fixés sur la base des transactions constatées sur
 le marché immobilier entre le 1er janvier de l’année précédant l’année fiscale et le 30 juin de l’année fiscale. Une période d'observation plus longue peut être prise en considération
 notamment lorsque le nombre de transactions constatées durant la période est très faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du logement et de la planification foncière. (6)
-Année fiscale 2018
+Année fiscale 2019
 
-3 Pour l'année fiscale 2018, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 4,40% pour les immeubles de logements;
+3 Pour l'année fiscale 2019, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 3,91% pour les immeubles de logements;
 b) 5,35% pour les immeubles HBM, HLM, HCM et HM;
-c) 2,88% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
-d) 3,92% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
-e) 5,15% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (14)
+c) 3,04% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
+d) 4,01% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
+e) 4,54% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (15)
 Commission d'experts
 
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le Conseil d'Etat. Elle comprend :
@@ -871,11 +739,13 @@ Entrée en vigueur
 15.11.2017
 04.09.2018
 31.10.2018
+06.11.2019
 
 14.12.2016
 22.11.2017
 04.09.2018
 07.11.2018
+13.11.2019
 
 Modifications :
 1. n.t. : 20/2
@@ -896,3 +766,4 @@ a. : 2°cons.
 12. n.t. : 25/3
 13. n.t. : rectification selon 7C/1, B 2 05 (22/8, 25/4b)
 14. n.t. : 25/3
+15. n.t. : 25/3
