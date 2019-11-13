@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191102/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191102-de-pdf-a.pdf"
+version: "2019-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 2. November 2019)
+vom 18. November 2015 (Stand am 14. November 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -249,8 +249,8 @@ vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom
 20. März 2019 (AS 2019 973), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
 (AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017),
 vom 25. Juli 2019 (AS 2019 2271), vom 29. Juli 2019 (AS 2019 2375), vom
-22. Aug. 2019 (AS 2019 2631), vom 12. Sept. 2019 (AS 2019 2893) und vom
-31. Okt. 2019, in Kraft seit 2. Nov. 2019 (AS 2019 3301).
+22. Aug. 2019 (AS 2019 2631), vom 12. Sept. 2019 (AS 2019 2893), vom 31. Okt. 2019
+(AS 2019 3301) und vom 12. Nov. 2019, in Kraft seit 14. Nov. 2019 (AS 2019 3535).
 
 4
 
@@ -913,8 +913,8 @@ Durchführungsverordnung (EU) 2016/6 der Kommission vom
 Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
 nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
 der Durchführungsverordnung (EU) Nr. 322/2014, ABl. L 3 vom
-6.1.2016, S. 5; zuletzt geändert durch Durchführungsverordnung (EU)
-2017/2058, ABl. L 294 vom 11.11.2017, S. 29.
+6.1.2016, S. 5; zuletzt geändert durch Durchführungsverordnung
+(EU) 2019/1787, ABl. L 272 vom 25.10.2019, S. 140.
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI

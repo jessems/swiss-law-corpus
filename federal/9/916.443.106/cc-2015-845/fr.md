@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191102-fr-pdf-a.pdf"
+version: "2019-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 2 novembre 2019)
+du 18 novembre 2015 (Etat le 14 novembre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -122,7 +122,7 @@ art. 4 et 6 ainsi qu’aux annexes I et II de la décision 2007/275/CE3.
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 3 mars 2017, en vigueur depuis le
+Nouvelle teneur par le ch. I de l’O du DFI du 3 mars 2017, en vigueur depuis le
 1er avr. 2017 (RO 2017 1669).
 Décision 2007/275/CE de la Commission du 17 avril 2007 relative aux listes des animaux
 et des produits devant faire l’objet de contrôles aux postes d’inspection frontaliers conformément aux directives du Conseil 91/496/CEE et 97/78/CE, JO L 116 du 4.5.2007,
@@ -245,7 +245,7 @@ Directive
 
 5
 
-Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
+Mise à jour par le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
 du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du
 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017
@@ -257,7 +257,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
 (RO 2019 1955), du 1er juil. 2019 (RO 2019 2017), du 25 juil. 2019 (RO 2019 2271), du
 29 juil. 2019 (RO 2019 2375), du 22 août 2019 (RO 2019 2631), du 12 sept. 2019
-(RO 2019 2893) et du 31 oct. 2019, en vigueur depuis le 2 nov. 2019 (RO 2019 3301).
+(RO 2019 2893), du 31 oct. 2019 (RO 2019 3301) et du 12 nov. 2019, en vigueur depuis
+le 14 nov. 2019 (RO 2019 3535).
 
 4
 
@@ -923,7 +924,8 @@ denrées alimentaires et d’aliments pour animaux originaires ou en
 provenance du Japon à la suite de l’accident survenu à la centrale
 nucléaire de Fukushima, et abrogeant le règlement d’exécution (UE)
 no 322/2014, JO L 3 du 6.1.2016, p. 5; modifié en dernier lieu par le
-règlement d’exécution (UE) 2017/2058 JO L 294 du 11.11.2017, p 29.
+règlement d’exécution (UE) 2019/1787 JO L 272 du 25.10.2019,
+p. 140.
 
 82. Règlement
 d’exécution (UE)
@@ -1061,7 +1063,7 @@ Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. b, 
 
 14
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 11 juil. 2016 (RO 2016 2557) et du
+Mise à jour par le ch. I de l’O de l’OSAV du 11 juil. 2016 (RO 2016 2557) et du
 13 oct. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3441).
 Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive
 64/432/CEE du Conseil en ce qui concerne des garanties additionnelles pour les échanges
@@ -1127,7 +1129,7 @@ l’annexe XV, chap. 14, let. A, du règlement (UE) no 142/2011.
 Certificat sanitaire pour les dérivés lipidiques non destinés à la consommation humaine, à utiliser comme aliments pour animaux ou en dehors de la
 chaîne alimentaire animale et destinés à être expédiés vers l’UE ou à transi-
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 29 mai 2017, en vigueur depuis le
+Mise à jour par le ch. I de l’O de l’OSAV du 29 mai 2017, en vigueur depuis le
 31 mai 2017 (RO 2017 3265).
 Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du
 règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
@@ -1276,7 +1278,7 @@ viande, des produits à
 base de viande, du lait
 ou des produits laitiers
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 9 mai 2017, en vigueur depuis le
+Nouvelle teneur par le ch. I de l’O de l’OSAV du 9 mai 2017, en vigueur depuis le
 1er juin 2017 (RO 2017 3215).
 
 17
