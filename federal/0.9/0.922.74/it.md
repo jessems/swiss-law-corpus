@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena (con All.)"
 lang: "it"
-version: "2018-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20181229/it/xml/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20181229-it-xml-2.xml"
+version: "2019-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20191114/it/xml/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20191114-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Adesione svizzera notificata il 29 maggio 1980
 
 Entrata in vigore per la Svizzera il 29 maggio 1980
 
-(Stato 29 dicembre 2018)
+(Stato 14 novembre 2019)
 
 I Governi, i cui rappresentanti debitamente autorizzati hanno firmato la presente Convenzione,
 
@@ -177,9 +177,9 @@ Fatto a Washington il 2 dicembre 1946, in lingua inglese, l’originale dovendo 
 
 Allegato
 
-Campo d’applicazione il 15 aprile 2013
+Campo d’applicazione il 14 novembre 2019
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Antigua e Barbuda | 21 luglio | 1982 A | 21 luglio | 1982 |
 | Argentina** | 18 maggio | 1960 | 18 maggio | 1960 |
@@ -215,9 +215,7 @@ Campo d’applicazione il 15 aprile 2013
 | Gambia | 17 maggio | 2005 A | 17 maggio | 2005 |
 | Germania** | 2 luglio | 1982 A | 2 luglio | 1982 |
 | Ghana | 17 luglio | 2009 A | 17 luglio | 2009 |
-| Giappone | 21 aprile | 1951 A | 21 aprile | 1951 |
 | Grenada | 7 aprile | 1993 A | 7 aprile | 1993 |
-| Guatemala | 16 maggio | 2006 A | 16 maggio | 2006 |
 | Guinea | 21 giugno | 2000 A | 21 giugno | 2000 |
 | Guinea-Bissau | 29 maggio | 2007 A | 29 maggio | 2007 |
 | India | 9 marzo | 1981 A | 9 marzo | 1981 |
@@ -229,6 +227,7 @@ Campo d’applicazione il 15 aprile 2013
 | Kenya | 2 dicembre | 1981 A | 2 dicembre | 1981 |
 | Kiribati | 28 dicembre | 2004 A | 28 dicembre | 2004 |
 | Laos | 22 maggio | 2007 A | 22 maggio | 2007 |
+| Liberia | 10 agosto | 2018 A | 10 agosto | 2018 |
 | Lituania | 25 novembre | 2008 A | 25 novembre | 2008 |
 | Lussemburgo | 10 giugno | 2005 A | 10 giugno | 2005 |
 | Mali | 17 agosto | 2004 A | 17 agosto | 2004 |
@@ -260,6 +259,7 @@ Campo d’applicazione il 15 aprile 2013
 | Saint Vincent e Grenadine | 22 luglio | 1981 A | 22 luglio | 1981 |
 | Salomone, Isole | 10 maggio | 1993 A | 10 maggio | 1993 |
 | San Marino** | 16 aprile | 2002 A | 16 aprile | 2002 |
+| São Tomé e Príncipe | 18 maggio | 2018 A | 18 maggio | 2018 |
 | Senegal | 15 luglio | 1982 A | 15 luglio | 1982 |
 | Slovacchia | 22 marzo | 2005 A | 22 marzo | 2005 |
 | Slovenia | 20 settembre | 2006 A | 20 settembre | 2006 |
@@ -274,7 +274,7 @@ Campo d’applicazione il 15 aprile 2013
 | Tuvalu | 30 giugno | 2004 A | 30 giugno | 2004 |
 | Ungheria | 1° giugno | 2004 A | 1° giugno | 2004 |
 | Uruguay | 27 settembre | 2007 A | 27 settembre | 2007 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Art. 1 del DF del 4 mar. 1980 (RU 1980 1071).
 [^2]: Modificato dal Prot. del 19 nov. 1956 alla Conv. internazionale che regola la caccia alla balena.
