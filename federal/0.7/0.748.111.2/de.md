@@ -4,877 +4,234 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Vereinbarung vom 7. Dezember 1944 über den Transit internationaler Luftverkehrslinien"
 lang: "de"
-version: "2016-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20160223/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20160223-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20191114/de/xml/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20191114-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.748.111.2
 
-Vereinbarung
-über den Transit internationaler Luftverkehrslinien
-Abgeschlossen in Chicago am 7. Dezember 1944
-Unterzeichnet und angenommen von der Schweiz am 6. Juli 1945
-In Kraft getreten für die Schweiz am 6. Juli 1945
+BS **13** 649
 
-(Stand am 23. Februar 2016)
+Übersetzung
 
-Die Staaten, welche als Mitglieder der Internationalen Zivilluftfahrtsorganisation
-diese Vereinbarung über den Transit internationaler Luftverkehrslinien
-unterzeichnen und annehmen, erklären:
+Vereinbarung <br>über den Transit internationaler Luftverkehrslinien
 
-Art. I
-1. Abschnitt
-Jeder Vertragsstaat gewährt den andern Vertragsstaaten die folgenden Luftfreiheiten
-in Bezug auf regelmässige internationale Luftverkehrslinien:
-1.
+Abgeschlossen in Chicago am 7. Dezember 1944 <br>Unterzeichnet und angenommen von der Schweiz am 6. Juli 1945 <br>In Kraft getreten für die Schweiz am 6. Juli 1945
 
-das Vorrecht, sein Gebiet ohne Zwischenlandung zu überfliegen;
+(Stand am 14. November 2019)
 
-2.
+Die Staaten, welche als Mitglieder der Internationalen Zivilluftfahrtsorganisation diese Vereinbarung über den Transit internationaler Luftverkehrslinien <br>unterzeichnen und annehmen, erklären:
 
-das Vorrecht zu nichtkommerziellen Landungen.
+###### Art. I
 
-Die Vorrechte dieses Abschnittes sind nicht anwendbar in Bezug auf Flugplätze, die
-zu militärischen Zwecken, unter Ausschluss internationaler regelmässiger Luftverkehrslinien, gebraucht werden. In Gegenden, wo Feindseligkeiten ausgebrochen
-oder die militärisch besetzt sind sowie in Kriegszeiten längs der Nachschublinien zu
-solchen Gegenden, soll die Ausübung dieser Vorrechte der Genehmigung der zuständigen militärischen Stellen unterliegen.
-2. Abschnitt
-Die Ausübung der vorgenannten Vorrechte soll im Einklang sein mit den Bestimmungen der Provisorischen Vereinbarung über die Internationale Luftfahrt und, nach
-seinem Inkrafttreten, mit den Bestimmungen des Abkommens über die internationale Zivilluftfahrt2, beide abgeschlossen in Chicago am 7. Dezember 1944.
-3. Abschnitt
-Ein Vertragsstaat, welcher den Luftverkehrsunternehmungen eines andern Vertragsstaates das Vorrecht zu nichtkommerziellen Landungen gewährt, kann verlangen,
-dass diese Unternehmungen einen vernünftigen kommerziellen Dienst an den Punkten zur Verfügung stellen, an denen solche Landungen erfolgen.
+## Abschnitt
 
-BS 13 649
-1
-Übersetzung aus dem englischen Originaltext.
-2
-Siehe SR 0.748.0
+Jeder Vertragsstaat gewährt den andern Vertragsstaaten die folgenden Luftfreiheiten in Bezug auf regelmässige internationale Luftverkehrslinien:
 
-1
+- 1. das Vorrecht, sein Gebiet ohne Zwischenlandung zu überfliegen;
+- 2. das Vorrecht zu nichtkommerziellen Landungen.
 
-0.748.111.2
+Die Vorrechte dieses Abschnittes sind nicht anwendbar in Bezug auf Flugplätze, die zu militärischen Zwecken, unter Ausschluss internationaler regelmässiger Luftverkehrslinien, gebraucht werden. In Gegenden, wo Feindseligkeiten ausgebrochen oder die militärisch besetzt sind sowie in Kriegszeiten längs der Nachschublinien zu solchen Gegenden, soll die Ausübung dieser Vorrechte der Genehmigung der zuständigen militärischen Stellen unterliegen.
 
-Luftfahrt
+## Abschnitt
 
-Eine solche Forderung soll keine unterschiedliche Behandlung zwischen den die
-gleiche Strecke befliegenden Unternehmungen bewirken, soll der Kapazität der
-Luftfahrzeuge Rechnung tragen und soll in solcher Weise gestellt werden, dass der
-gewöhnliche Betrieb der betreffenden internationalen Luftverkehrslinien oder die
-Rechte und Pflichten der andern Vertragsstaaten nicht beeinträchtigt werden.
-4. Abschnitt
+Die Ausübung der vorgenannten Vorrechte soll im Einklang sein mit den Bestimmungen der Provisorischen Vereinbarung über die Internationale Luftfahrt und, nach seinem Inkrafttreten, mit den Bestimmungen des Abkommens über die internationale Zivilluftfahrt[^1], beide abgeschlossen in Chicago am 7. Dezember 1944.
+
+## Abschnitt
+
+Ein Vertragsstaat, welcher den Luftverkehrsunternehmungen eines andern Vertragsstaates das Vorrecht zu nichtkommerziellen Landungen gewährt, kann verlangen, dass diese Unternehmungen einen vernünftigen kommerziellen Dienst an den Punkten zur Verfügung stellen, an denen solche Landungen erfolgen.
+
+Eine solche Forderung soll keine unterschiedliche Behandlung zwischen den die gleiche Strecke befliegenden Unternehmungen bewirken, soll der Kapazität der Luftfahrzeuge Rechnung tragen und soll in solcher Weise gestellt werden, dass der gewöhnliche Betrieb der betreffenden internationalen Luftverkehrslinien oder die Rechte und Pflichten der andern Vertragsstaaten nicht beeinträchtigt werden.
+
+## Abschnitt
+
 Jeder Vertragsstaat kann, vorbehältlich der Bestimmungen dieser Vereinbarung:
-1.
 
-die von einer internationalen Luftverkehrslinie in seinem Gebiet einzuhaltende Flugstrecke und die Flugplätze bezeichnen, welche von dieser Luftverkehrslinie benützt werden dürfen;
+- 1. die von einer internationalen Luftverkehrslinie in seinem Gebiet einzuhaltende Flugstrecke und die Flugplätze bezeichnen, welche von dieser Luftverkehrslinie benützt werden dürfen;
+- 2. jeder solchen internationalen Luftverkehrslinie für die Benützung dieser Flugplätze und anderer Einrichtungen gerechte und vernünftige Abgaben auferlegen oder zulassen, dass sie auferlegt werden; diese Abgaben sollen nicht höher sein als die, welche für die Benützung dieser Flugplätze und Einrichtungen durch seine eigenen, auf gleichartigen internationalen Luftverkehrslinien eingesetzten Luftfahrzeuge entrichtet würden; vorbehalten bleibt, dass auf Vorstellung eines interessierten Vertragsstaates hin die für die Benützung der Flugplätze und anderer Einrichtungen erhobenen Abgaben Gegenstand einer Überprüfung durch den Rat bilden, der durch das vorgenannte Abkommen errichtet worden ist und der hierüber Bericht erstattet und dem oder den betroffenen Staaten Empfehlungen unterbreitet.
 
-2.
+## Abschnitt
 
-jeder solchen internationalen Luftverkehrslinie für die Benützung dieser
-Flugplätze und anderer Einrichtungen gerechte und vernünftige Abgaben
-auferlegen oder zulassen, dass sie auferlegt werden; diese Abgaben sollen
-nicht höher sein als die, welche für die Benützung dieser Flugplätze und Einrichtungen durch seine eigenen, auf gleichartigen internationalen Luftverkehrslinien eingesetzten Luftfahrzeuge entrichtet würden; vorbehalten bleibt,
-dass auf Vorstellung eines interessierten Vertragsstaates hin die für die Benützung der Flugplätze und anderer Einrichtungen erhobenen Abgaben Gegenstand einer Überprüfung durch den Rat bilden, der durch das vorgenannte Abkommen errichtet worden ist und der hierüber Bericht erstattet und
-dem oder den betroffenen Staaten Empfehlungen unterbreitet.
+Jeder Vertragsstaat behält sich das Recht vor, die Betriebsbewilligung für eine Luftverkehrsunternehmung eines andern Staates jeweilen dann zu verweigern oder zu widerrufen, wenn er nicht davon überzeugt ist, dass ein wesentlicher Teil des Eigentums und das tatsächliche Bestimmungsrecht innerhalb dieser Unternehmung in Händen von Staatsangehörigen eines Vertragsstaates liegen, oder wenn eine solche Luftverkehrsunternehmung sich den Gesetzen des Staates, über dessen Gebiet sie Luftverkehr betreibt, nicht unterzieht, oder wenn sie die ihr aus dieser Vereinbarung zufallenden Pflichten nicht erfüllt.
 
-5. Abschnitt
-Jeder Vertragsstaat behält sich das Recht vor, die Betriebsbewilligung für eine
-Luftverkehrsunternehmung eines andern Staates jeweilen dann zu verweigern oder
-zu widerrufen, wenn er nicht davon überzeugt ist, dass ein wesentlicher Teil des
-Eigentums und das tatsächliche Bestimmungsrecht innerhalb dieser Unternehmung
-in Händen von Staatsangehörigen eines Vertragsstaates liegen, oder wenn eine
-solche Luftverkehrsunternehmung sich den Gesetzen des Staates, über dessen Gebiet
-sie Luftverkehr betreibt, nicht unterzieht, oder wenn sie die ihr aus dieser Vereinbarung zufallenden Pflichten nicht erfüllt.
-Art. II
-1. Abschnitt
-Ein Vertragsstaat, welcher dafür hält, dass eine unter dieser Vereinbarung getroffene
-Massnahme eines andern Vertragsstaates für ihn ungerecht oder nachteilig sei, kann
-den Rat ersuchen, die Lage zu prüfen. Der Rat soll darauf die Angelegenheit untersuchen und soll die betreffenden Staaten zwecks Beratung zusammenberufen. Sollte
-eine solche Beratung die Schwierigkeit nicht lösen, so kann der Rat angemessene
-Schlussfolgerungen und Empfehlungen an die betreffenden Vertragsstaaten richten.
-Wenn hierauf einer der betreffenden Vertragsstaaten es nach Dafürhalten des Rates
-ohne vernünftigen Grund unterlassen sollte, die gebotenen Massnahmen zu treffen,
-so kann der Rat der Versammlung der vorgenannten Organisation empfehlen, dass
-dieser Vertragsstaat in seinen durch diese Vereinbarung erhaltenen Rechten und
-2
+###### Art. II
 
-Transit internationaler Luftverkehrslinien. Vereinb.
+## Abschnitt
 
-0.748.111.2
+Ein Vertragsstaat, welcher dafür hält, dass eine unter dieser Vereinbarung getroffene Massnahme eines andern Vertragsstaates für ihn ungerecht oder nachteilig sei, kann den Rat ersuchen, die Lage zu prüfen. Der Rat soll darauf die Angelegenheit untersuchen und soll die betreffenden Staaten zwecks Beratung zusammenberufen. Sollte eine solche Beratung die Schwierigkeit nicht lösen, so kann der Rat angemessene Schlussfolgerungen und Empfehlungen an die betreffenden Vertragsstaaten richten. Wenn hierauf einer der betreffenden Vertragsstaaten es nach Dafürhalten des Rates ohne vernünftigen Grund unterlassen sollte, die gebotenen Massnahmen zu treffen, so kann der Rat der Versammlung der vorgenannten Organisation empfehlen, dass dieser Vertragsstaat in seinen durch diese Vereinbarung erhaltenen Rechten und Vorrechten eingestellt werde, bis er solche Massnahmen getroffen haben wird. Die Versammlung kann mit Zweidrittelsmehrheit die Einstellung dieses Vertragsstaates für die Zeitspanne beschliessen, die ihr richtig erscheint, oder bis zum Zeitpunkt, in dem der Rat feststellt, dass die betreffenden Massnahmen durch diesen Staat getroffen worden sind.
 
-Vorrechten eingestellt werde, bis er solche Massnahmen getroffen haben wird. Die
-Versammlung kann mit Zweidrittelsmehrheit die Einstellung dieses Vertragsstaates
-für die Zeitspanne beschliessen, die ihr richtig erscheint, oder bis zum Zeitpunkt, in
-dem der Rat feststellt, dass die betreffenden Massnahmen durch diesen Staat getroffen worden sind.
-2. Abschnitt
-Wenn eine Streitigkeit zwischen zwei oder mehreren Vertragsstaaten betreffend die
-Auslegung oder Anwendung dieser Vereinbarung nicht durch Verhandlung geschlichtet werden kann, sind die Bestimmungen des Kapitels XVIII des vorgenannten Abkommens in gleicher Weise anwendbar wie dort vorgesehen in Bezug auf
-eine Streitigkeit betreffend die Auslegung oder Anwendung des genannten Abkommens.
-Art. III
-Diese Vereinbarung soll so lange in Kraft bleiben, wie das vorgenannte Abkommen,
-vorausgesetzt indessen, dass jeder an dieser Vereinbarung beteiligte Vertragsstaat
-dieselbe auf ein Jahr durch Mitteilung an die Regierung der Vereinigten Staaten von
-Amerika kündigen kann, welche alle andern Vertragsstaaten über eine solche Mitteilung und Kündigung sofort unterrichten soll.
-Art. IV
-Bis zum Inkrafttreten des vorgenannten Abkommens sollen hier alle Verweisungen
-auf es mit Ausnahme der in Art. II, 2. Abschnitt, und Art. V enthaltenen, als Verweisungen auf die Provisorische Vereinbarung über die Internationale Zivilluftfahrt,
-abgeschlossen in Chicago am 7. Dezember 1944, gelten; und Verweisungen auf die
-Internationale Zivilluftfahrtsorganisation, die Versammlung und den Rat sollen als
-jeweilige Verweisungen auf die Provisorische Organisation der internationalen
-Zivilluftfahrt, die Interimsversammlung und den Interimsrat gelten.
-Art. V
+## Abschnitt
+
+Wenn eine Streitigkeit zwischen zwei oder mehreren Vertragsstaaten betreffend die Auslegung oder Anwendung dieser Vereinbarung nicht durch Verhandlung geschlichtet werden kann, sind die Bestimmungen des Kapitels XVIII des vorgenannten Abkommens in gleicher Weise anwendbar wie dort vorgesehen in Bezug auf eine Streitigkeit betreffend die Auslegung oder Anwendung des genannten Abkommens.
+
+###### Art. III
+
+Diese Vereinbarung soll so lange in Kraft bleiben, wie das vorgenannte Abkommen, vorausgesetzt indessen, dass jeder an dieser Vereinbarung beteiligte Vertragsstaat dieselbe auf ein Jahr durch Mitteilung an die Regierung der Vereinigten Staaten von Amerika kündigen kann, welche alle andern Vertragsstaaten über eine solche Mitteilung und Kündigung sofort unterrichten soll.
+
+###### Art. IV
+
+Bis zum Inkrafttreten des vorgenannten Abkommens sollen hier alle Verweisungen auf es mit Ausnahme der in Art. II, 2. Abschnitt, und Art. V enthaltenen, als Verweisungen auf die Provisorische Vereinbarung über die Internationale Zivilluftfahrt, abgeschlossen in Chicago am 7. Dezember 1944, gelten; und Verweisungen auf die Internationale Zivilluftfahrtsorganisation, die Versammlung und den Rat sollen als jeweilige Verweisungen auf die Provisorische Organisation der internationalen Zivilluftfahrt, die Interimsversammlung und den Interimsrat gelten.
+
+###### Art. V
+
 Für die Anwendung dieser Vereinbarung soll «Gebiet» wie in Art. 2 des vorgenannten Abkommens verstanden sein.
-Art. VI
 
-Zeichnung und Annahme der Vereinbarung
+###### Art. VI Zeichnung und Annahme der Vereinbarung
 
-Die unterzeichneten Abgeordneten an der auf den 1. November 1944 nach Chicago
-einberufenen Konferenz für internationale Zivilluftfahrt haben ihre Unterschriften
-dieser Vereinbarung beigefügt in der Meinung, dass die Regierung der Vereinigten
-Staaten von Amerika zu dem frühest möglichen Zeitpunkt durch jede der Regierungen, in deren Namen die Vereinbarung unterzeichnet worden ist, unterrichtet
-werden soll, ob die Unterschrift in deren Namen eine Annahme der Vereinbarung
-durch diese Regierung und eine bindende Verpflichtung begründe.
-Jeder Mitgliedstaat der Internationalen Zivilluftfahrtsorganisation kann die vorliegende Vereinbarung als eine bindende Verpflichtung annehmen durch Mitteilung
-3
+Die unterzeichneten Abgeordneten an der auf den 1. November 1944 nach Chicago einberufenen Konferenz für internationale Zivilluftfahrt haben ihre Unterschriften dieser Vereinbarung beigefügt in der Meinung, dass die Regierung der Vereinigten Staaten von Amerika zu dem frühest möglichen Zeitpunkt durch jede der Regierungen, in deren Namen die Vereinbarung unterzeichnet worden ist, unterrichtet werden soll, ob die Unterschrift in deren Namen eine Annahme der Vereinbarung durch diese Regierung und eine bindende Verpflichtung begründe.
 
-0.748.111.2
+Jeder Mitgliedstaat der Internationalen Zivilluftfahrtsorganisation kann die vorliegende Vereinbarung als eine bindende Verpflichtung annehmen durch Mitteilung ihrer Annahme an die Regierung der Vereinigten Staaten, und diese Annahme soll rechtswirksam werden auf den Zeitpunkt des Empfangs dieser Mitteilung durch die vorgenannte Regierung.
 
-Luftfahrt
+Diese Vereinbarung soll zwischen den Vertragsstaaten mit ihrer Annahme durch jeden von ihnen in Kraft treten. Hierauf soll die Vereinbarung gegenüber jedem andern Staat als bindend gelten, welcher ihre Annahme der Regierung der Vereinigten Staaten mitteilt, und zwar auf den Zeitpunkt des Empfangs der Annahmeerklärung durch die vorgenannte Regierung. Die Regierung der Vereinigten Staaten soll alle Staaten, welche die Vereinbarung unterzeichnet oder angenommen haben werden, über den Zeitpunkt aller Annahmen derselben und über den Zeitpunkt des Inkrafttretens für jeden annehmenden Staat benachrichtigen.
 
-ihrer Annahme an die Regierung der Vereinigten Staaten, und diese Annahme soll
-rechtswirksam werden auf den Zeitpunkt des Empfangs dieser Mitteilung durch die
-vorgenannte Regierung.
-Diese Vereinbarung soll zwischen den Vertragsstaaten mit ihrer Annahme durch
-jeden von ihnen in Kraft treten. Hierauf soll die Vereinbarung gegenüber jedem
-andern Staat als bindend gelten, welcher ihre Annahme der Regierung der Vereinigten Staaten mitteilt, und zwar auf den Zeitpunkt des Empfangs der Annahmeerklärung durch die vorgenannte Regierung. Die Regierung der Vereinigten Staaten
-soll alle Staaten, welche die Vereinbarung unterzeichnet oder angenommen haben
-werden, über den Zeitpunkt aller Annahmen derselben und über den Zeitpunkt des
-Inkrafttretens für jeden annehmenden Staat benachrichtigen.
-Zu Urkund dessen zeichnen die unterzeichneten ordnungsgemäss Bevollmächtigten
-diese Vereinbarung im Namen ihrer Regierungen an den Daten, welche gegenüber
-ihren Unterschriften angebracht sind.
-Ausgefertigt in Chicago, am 7. Dezember 1944, in englischer Sprache. Ein in englischer, französischer und spanischer Sprache abgefasster Text, in dem jede Sprache
-in gleicher Weise gültig ist, soll zur Unterzeichnung in Washington, D. C., aufgelegt
-werden3. Die beiden Texte sind in den Archiven der Regierung der Vereinigten
-Staaten von Amerika zu hinterlegen, und beglaubigte Abschriften sind durch diese
-Regierung den Regierungen aller Staaten, welche diese Vereinbarung unterzeichnen
-oder sie annehmen, zu übermitteln.
+*Zu Urkund dessen* zeichnen die unterzeichneten ordnungsgemäss Bevollmächtigten diese Vereinbarung im Namen ihrer Regierungen an den Daten, welche gegenüber ihren Unterschriften angebracht sind.
 
-(Es folgen die Unterschriften)
+*Ausgefertigt*in Chicago, am 7. Dezember 1944, in englischer Sprache. Ein in englischer, französischer und spanischer Sprache abgefasster Text, in dem jede Sprache in gleicher Weise gültig ist, soll zur Unterzeichnung in Washington, D. C., aufgelegt werden[^2]. Die beiden Texte sind in den Archiven der Regierung der Vereinigten Staaten von Amerika zu hinterlegen, und beglaubigte Abschriften sind durch diese Regierung den Regierungen aller Staaten, welche diese Vereinbarung unterzeichnen oder sie annehmen, zu übermitteln.
 
-3
+*(Es folgen die Unterschriften)*
 
-4
+Geltungsbereich am 14. November 2019
 
-Solche in gleicher Weise gültige Übersetzungen wurden nie aufgelegt.
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Afghanistan | 17. Mai | 1945 | 17. Mai | 1945 |
+| Ägypten | 13. März | 1947 | 13. März | 1947 |
+| Albanien | 21. Oktober | 1997 B | 21. Oktober | 1997 |
+| Algerien | 16. April | 1964 | 16. April | 1964 |
+| Antigua und Barbuda | 16. November | 1988 N | 1. November | 1981 |
+| Argentinien | 4. Juni | 1946 | 4. Juni | 1946 |
+| Armenien | 29. Mai | 1996 | 29. Mai | 1996 |
+| Aserbaidschan | 3. März | 2000 B | 3. März | 2000 |
+| Äthiopien | 22. März | 1945 | 22. März | 1945 |
+| Australien | 28. August | 1945 | 28. August | 1945 |
+| Bahamas | 27. Mai | 1975 N | 26. Juni | 1975 |
+| Bahrain | 12. Oktober | 1971 | 12. Oktober | 1971 |
+| Bangladesch | 9. Februar | 1979 | 9. Februar | 1979 |
+| Barbados | 10. Juli | 1970 | 10. Juli | 1970 |
+| Belgien | 19. Juli | 1945 | 19. Juli | 1945 |
+| Benin | 23. April | 1963 | 23. April | 1963 |
+| Bolivien | 4. April | 1947 | 4. April | 1947 |
+| Bosnien und Herzegowina | 3. März | 1995 N | 6. März | 1992 |
+| Brunei | 4. Dezember | 1984 N | 1. Januar | 1984 |
+| Bulgarien | 21. September | 1970 | 21. September | 1970 |
+| Burkina Faso | 25. September | 1992 B | 25. September | 1992 |
+| Burundi | 18. Februar | 1968 | 18. Februar | 1968 |
+| Chile | 24. April | 1974 | 24. April | 1974 |
+| China* |  |  |  |  |
+| Hongkong <sup>a</sup> | 3. Juni | 1997 | 1. Juli | 1997 |
+| Macau <sup>b</sup> | 6. Oktober | 1999 | 20. Dezember | 1999 |
+| Cook-Inseln | 18. April | 2005 B | 18. April | 2005 |
+| Costa Rica | 1. Mai | 1958 | 1. Mai | 1958 |
+| Côte d’Ivoire | 20. März | 1961 | 20. März | 1961 |
+| Dänemark | 1. Dezember | 1948 | 1. Dezember | 1948 |
+| Deutschland | 9. Mai | 1956 | 8. Juni | 1956 |
+| Ecuador | 28. Juli | 1983 | 28. Juli | 1983 |
+| El Salvador | 1. Juni | 1945 | 1. Juni | 1945 |
+| Estland | 16. August | 1995 B | 16. August | 1995 |
+| Eswatini | 30. April | 1973 B | 30. April | 1973 |
+| Fidschi | 14. Februar | 1973 N | 14. Februar | 1973 |
+| Finnland | 9. April | 1957 | 9. April | 1957 |
+| Frankreich | 24. Juni | 1948 | 24. Juni | 1948 |
+| Gabun | 15. Januar | 1970 | 15. Januar | 1970 |
+| Georgien | 8. Oktober | 2003 | 8. Oktober | 2003 |
+| Griechenland | 21. September | 1945 | 21. September | 1945 |
+| Guatemala | 28. April | 1947 | 28. April | 1947 |
+| Guinea | 5. November | 1998 B | 5. November | 1998 |
+| Guyana* | 28. April | 1986 | 28. April | 1986 |
+| Honduras | 13. November | 1945 | 13. November | 1945 |
+| Indien | 2. Mai | 1945 | 2. Mai | 1945 |
+| Irak | 15. Juni | 1945 | 15. Juni | 1945 |
+| Iran | 19. April | 1950 | 19. April | 1950 |
+| Irland | 15. November | 1957 | 15. November | 1957 |
+| Island | 21. März | 1947 | 21. März | 1947 |
+| Israel | 16. Juni | 1954 | 16. Juni | 1954 |
+| Italien | 27. Juni | 1984 B | 27. Juni | 1984 |
+| Jamaika | 18. Oktober | 1963 | 18. Oktober | 1963 |
+| Japan | 20. Oktober | 1953 | 20. Oktober | 1953 |
+| Jordanien | 18. März | 1947 | 18. März | 1947 |
+| Kamerun | 30. März | 1960 | 30. März | 1960 |
+| Kasachstan | 9. Juli | 2007 B | 9. Juli | 2007 |
+| Katar | 25. Juni | 2008 | 25. Juni | 2008 |
+| Kongo (Brazzaville) | 26. August | 2013 | 26. August | 2013 |
+| Korea (Nord-) | 8. Februar | 1995 B | 8. Februar | 1995 |
+| Korea (Süd-) | 22. Juni | 1960 | 22. Juni | 1960 |
+| Kroatien | 12. Juni | 1993 N | 8. Oktober | 1991 |
+| Kuba | 20. Juni | 1947 | 20. Juni | 1947 |
+| Kuwait | 17. Juni | 1960 | 17. Juni | 1960 |
+| Lesotho | 2. Oktober | 1975 B | 2. Oktober | 1975 |
+| Lettland | 21. Mai | 1997 B | 21. Mai | 1997 |
+| Libanon | 5. Juni | 1974 | 5. Juni | 1974 |
+| Liberia | 19. März | 1945 | 19. März | 1945 |
+| Luxemburg | 28. April | 1948 | 28. April | 1948 |
+| Madagaskar | 14. Mai | 1962 | 14. Mai | 1962 |
+| Malawi | 27. März | 1975 B | 27. März | 1975 |
+| Malaysia | 31. Dezember | 1959 N | 31. August | 1957 |
+| Mali | 27. Mai | 1970 | 27. Mai | 1970 |
+| Malta | 4. Juni | 1965 | 4. Juni | 1965 |
+| Marokko | 26. August | 1957 | 26. August | 1957 |
+| Mauretanien | 11. Mai | 1979 | 11. Mai | 1979 |
+| Mauritius | 13. September | 1971 | 13. September | 1971 |
+| Mexiko | 25. Juni | 1946 | 25. Juni | 1946 |
+| Moldau | 21. November | 1994 B | 21. November | 1994 |
+| Monaco | 3. Januar | 1996 B | 3. Januar | 1996 |
+| Mongolei | 15. April | 2004 | 15. April | 2004 |
+| Montenegro | 5. Oktober | 2007 B | 5. Oktober | 2007 |
+| Mosambik | 18. August | 2016 | 18. August | 2016 |
+| Nauru | 25. August | 1975 B | 24. September | 1975 |
+| Nepal | 23. November | 1965 | 23. November | 1965 |
+| Neuseeland | 19. April | 1945 | 19. April | 1945 |
+| Nicaragua | 28. Dezember | 1945 | 28. Dezember | 1945 |
+| Niederlande | 12. Januar | 1945 | 12. Januar | 1945 |
+| Aruba | 9. Juni | 1996 | 1. Januar | 1986 |
+| Niger | 16. März | 1962 N | 3. August | 1960 |
+| Nigeria | 25. Januar | 1961 | 25. Januar | 1961 |
+| Nordmazedonien | 4. Januar | 1995 N | 8. September | 1991 |
+| Norwegen | 30. Januar | 1945 | 30. Januar | 1945 |
+| Oman | 23. Februar | 1973 B | 23. Februar | 1973 |
+| Österreich | 10. Dezember | 1958 | 10. Dezember | 1958 |
+| Pakistan | 24. März | 1948 N | 15. August | 1947 |
+| Palau | 3. November | 1995 B | 3. November | 1995 |
+| Panama | 8. Oktober | 1982 B | 8. Oktober | 1982 |
+| Paraguay | 27. Juli | 1945 | 27. Juli | 1945 |
+| Peru | 16. Oktober | 2017 | 16. Oktober | 2017 |
+| Philippinen* | 22. März | 1946 | 22. März | 1946 |
+| Polen | 6. April | 1945 | 6. April | 1945 |
+| Portugal | 1. September | 1959 | 1. September | 1959 |
+| Ruanda | 6. Juli | 1964 | 6. Juli | 1964 |
+| Sambia | 13. Oktober | 1965 | 13. Oktober | 1965 |
+| San Marino | 29. Juni | 2007 | 29. Juni | 2007 |
+| Schweden | 19. November | 1945 | 19. November | 1945 |
+| Schweiz | 6. Juli | 1945 | 6. Juli | 1945 |
+| Senegal | 8. März | 1961 | 8. März | 1961 |
+| Serbien | 10. Juli | 2002 N | 13. Januar | 2001 |
+| Seychellen | 16. Oktober | 1979 | 16. Oktober | 1979 |
+| Simbabwe | 29. Februar | 2008 B | 29. Februar | 2008 |
+| Singapur | 22. August | 1966 | 22. August | 1966 |
+| Slowakei | 6. März | 1995 N | 1. Januar | 1993 |
+| Slowenien | 28. Dezember | 1992 N | 25. Juni | 1991 |
+| Somalia | 10. Juni | 1964 | 10. Juni | 1964 |
+| Spanien | 30. Juli | 1945 | 30. Juli | 1945 |
+| Sri Lanka | 1. April | 1957 N | 4. Februar | 1948 |
+| Südafrika | 30. November | 1945 | 30. November | 1945 |
+| Suriname | 4. Januar | 2008 | 4. Januar | 2008 |
+| Syrien | 25. November | 2005 | 25. November | 2005 |
+| Thailand | 6. März | 1947 | 6. März | 1947 |
+| Togo | 16. September | 1965 N | 27. April | 1960 |
+| Trinidad und Tobago | 13. April | 1963 | 13. April | 1963 |
+| Tschechische Republik | 13. Dezember | 1994 N | 1. Januar | 1993 |
+| Tunesien | 26. April | 1962 | 26. April | 1962 |
+| Türkei | 6. Juni | 1945 | 6. Juni | 1945 |
+| Ukraine | 14. August | 1997 B | 14. August | 1997 |
+| Ungarn | 15. Januar | 1973 B | 15. Januar | 1973 |
+| Usbekistan | 17. Februar | 1997 B | 17. Februar | 1997 |
+| Vanuatu | 14. Januar | 1988 | 14. Januar | 1988 |
+| Venezuela | 28. März | 1946 | 28. März | 1946 |
+| Vereinigte Arabische Emirate | 25. Mai | 1972 B | 25. Mai | 1972 |
+| Vereinigte Staaten* | 8. Februar | 1945 | 8. Februar | 1945 |
+| Vereinigtes Königreich* | 31. März | 1945 | 31. März | 1945 |
+| Zypern | 12. Oktober | 1961 | 12. Oktober | 1961 |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Vereinigten Staaten von Amerika, Depositar für dieses Übereink.: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 31. Mai 1945 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 1. Sept. 1959 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-Transit internationaler Luftverkehrslinien. Vereinb.
-
-0.748.111.2
-
-Geltungsbereich am 23. Februar 20164
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Afghanistan
-Ägypten
-Albanien
-Algerien
-Antigua und Barbuda
-Argentinien
-Armenien
-Aserbaidschan
-Äthiopien
-Australien
-Bahamas
-Bahrain
-Bangladesch
-Barbados
-Belgien
-Benin
-Bolivien
-Bosnien und Herzegowina
-Brunei
-Bulgarien
-Burkina Faso
-Burundi
-Chile
-China*
-Hongkonga
-Macaub
-Cook-Inseln
-Costa Rica
-Côte d’Ivoire
-Dänemark
-Deutschland
-Ecuador
-El Salvador
-Estland
-Fidschi
-Finnland
-Frankreich
-Gabun
-
-17. Mai
-1945
-13. März
-1947
-21. Oktober
-1997 B
-16. April
-1964
-16. November 1988 N
-4. Juni
-1946
-29. Mai
-1996
-3. März
-2000 B
-22. März
-1945
-28. August
-1945
-27. Mai
-1975 N
-12. Oktober
-1971
-9. Februar
-1979
-10. Juli
-1970
-19. Juli
-1945
-23. April
-1963
-4. April
-1947
-3. März
-1995 N
-4. Dezember 1984 N
-21. September 1970
-25. September 1992 B
-18. Februar
-1968
-24. April
-1974
-
-17. Mai
-1945
-13. März
-1947
-21. Oktober 1997
-16. April
-1964
-1. November 1981
-4. Juni
-1946
-29. Mai
-1996
-3. März
-2000
-22. März
-1945
-28. August
-1945
-26. Juni
-1975
-12. Oktober 1971
-9. Februar
-1979
-10. Juli
-1970
-19. Juli
-1945
-23. April
-1963
-4. April
-1947
-6. März
-1992
-1. Januar
-1984
-21. September 1970
-25. September 1992
-18. Februar
-1968
-24. April
-1974
-
-3. Juni
-1997
-6. Oktober
-1999
-18. April
-2005 B
-1. Mai
-1958
-20. März
-1961
-1. Dezember 1948
-9. Mai
-1956
-28. Juli
-1983
-1. Juni
-1945
-16. August
-1995 B
-14. Februar
-1973 N
-9. April
-1957
-24. Juni
-1948
-15. Januar
-1970
-
-1. Juli
-1997
-20. Dezember 1999
-18. April
-2005
-1. Mai
-1958
-20. März
-1961
-1. Dezember 1948
-8. Juni
-1956
-28. Juli
-1983
-1. Juni
-1945
-16. August
-1995
-14. Februar
-1973
-9. April
-1957
-24. Juni
-1948
-15. Januar
-1970
-
-4
-
-AS 1972 862, 1976 660, 1981 1576, 1985 695, 1988 124 783, 1990 1568, 2005 1319,
-2008 103, 2013 2719 und 2016 737. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-5
-
-0.748.111.2
-
-Luftfahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Georgien
-Griechenland
-Guatemala
-Guinea
-Guyana*
-Honduras
-Indien
-Irak
-Iran
-Irland
-Island
-Israel
-Italien
-Jamaika
-Japan
-Jordanien
-Kamerun
-Kasachstan
-Katar
-Kongo (Brazzaville)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
-Lesotho
-Lettland
-Libanon
-Liberia
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Mali
-Malta
-Marokko
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko
-Moldau
-Monaco
-Mongolei
-Montenegro
-
-8. Oktober
-2003
-21. September 1945
-28. April
-1947
-5. November 1998 B
-28. April
-1986
-13. November 1945
-2. Mai
-1945
-15. Juni
-1945
-19. April
-1950
-15. November 1957
-21. März
-1947
-16. Juni
-1954
-27. Juni
-1984 B
-18. Oktober
-1963
-20. Oktober
-1953
-18. März
-1947
-30. März
-1960
-9. Juli
-2007 B
-25. Juni
-2008
-26. August
-2013
-8. Februar
-1995 B
-22. Juni
-1960
-12. Juni
-1993 N
-20. Juni
-1947
-17. Juni
-1960
-2. Oktober
-1975 B
-21. Mai
-1997 B
-5. Juni
-1974
-19. März
-1945
-28. April
-1948
-14. Mai
-1962
-27. März
-1975 B
-31. Dezember 1959 N
-27. Mai
-1970
-4. Juni
-1965
-26. August
-1957
-11. Mai
-1979
-13. September 1971
-4. Januar
-1995 N
-25. Juni
-1946
-21. November 1994 B
-3. Januar
-1996 B
-15. April
-2004
-5. Oktober
-2007 B
-
-8. Oktober 2003
-21. September 1945
-28. April
-1947
-5. November 1998
-28. April
-1986
-13. November 1945
-2. Mai
-1945
-15. Juni
-1945
-19. April
-1950
-15. November 1957
-21. März
-1947
-16. Juni
-1954
-27. Juni
-1984
-18. Oktober 1963
-20. Oktober 1953
-18. März
-1947
-30. März
-1960
-9. Juli
-2007
-25. Juni
-2008
-26. August
-2013
-8. Februar
-1995
-22. Juni
-1960
-8. Oktober 1991
-20. Juni
-1947
-17. Juni
-1960
-2. Oktober 1975
-21. Mai
-1997
-5. Juni
-1974
-19. März
-1945
-28. April
-1948
-14. Mai
-1962
-27. März
-1975
-31. August
-1957
-27. Mai
-1970
-4. Juni
-1965
-26. August
-1957
-11. Mai
-1979
-13. September 1971
-8. September 1991
-25. Juni
-1946
-21. November 1994
-3. Januar
-1996
-15. April
-2004
-5. Oktober 2007
-
-6
-
-Transit internationaler Luftverkehrslinien. Vereinb.
-
-0.748.111.2
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Nauru
-Nepal
-Neuseeland
-Nicaragua
-Niederlande
-Aruba
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan
-Palau
-Panama
-Paraguay
-Philippinen*
-Polen
-Portugal
-Ruanda
-Sambia
-San Marino
-Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-Südafrika
-Suriname
-Swasiland
-Syrien
-Thailand
-Togo
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei
-Ukraine
-
-25. August
-1975 B
-23. November 1965
-19. April
-1945
-28. Dezember 1945
-12. Januar
-1945
-9. Juni
-1996
-16. März
-1962 N
-25. Januar
-1961
-30. Januar
-1945
-23. Februar
-1973 B
-10. Dezember 1958
-24. März
-1948 N
-3. November 1995 B
-8. Oktober
-1982 B
-27. Juli
-1945
-22. März
-1946
-6. April
-1945
-1. September 1959
-6. Juli
-1964
-13. Oktober
-1965
-29. Juni
-2007
-19. November 1945
-6. Juli
-1945
-8. März
-1961
-10. Juli
-2002 N
-16. Oktober
-1979
-29. Februar
-2008 B
-22. August
-1966
-6. März
-1995 N
-28. Dezember 1992 N
-10. Juni
-1964
-30. Juli
-1945
-1. April
-1957 N
-30. November 1945
-4. Januar
-2008
-30. April
-1973 B
-25. November 2005
-6. März
-1947
-16. September 1965 N
-13. April
-1963
-13. Dezember 1994 N
-26. April
-1962
-6. Juni
-1945
-14. August
-1997 B
-
-24. September 1975
-23. November 1965
-19. April
-1945
-28. Dezember 1945
-12. Januar
-1945
-1. Januar
-1986
-3. August
-1960
-25. Januar
-1961
-30. Januar
-1945
-23. Februar
-1973
-10. Dezember 1958
-15. August
-1947
-3. November 1995
-8. Oktober 1982
-27. Juli
-1945
-22. März
-1946
-6. April
-1945
-1. September 1959
-6. Juli
-1964
-13. Oktober 1965
-29. Juni
-2007
-19. November 1945
-6. Juli
-1945
-8. März
-1961
-13. Januar
-2001
-16. Oktober 1979
-29. Februar
-2008
-22. August
-1966
-1. Januar
-1993
-25. Juni
-1991
-10. Juni
-1964
-30. Juli
-1945
-4. Februar
-1948
-30. November 1945
-4. Januar
-2008
-30. April
-1973
-25. November 2005
-6. März
-1947
-27. April
-1960
-13. April
-1963
-1. Januar
-1993
-26. April
-1962
-6. Juni
-1945
-14. August
-1997
-7
-
-0.748.111.2
-
-Luftfahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Ungarn
-Usbekistan
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Zypern
-
-15. Januar
-17. Februar
-14. Januar
-28. März
-25. Mai
-8. Februar
-31. März
-12. Oktober
-
-*
-
-a
-
-b
-
-8
-
-Inkrafttreten
-
-1973 B
-1997 B
-1988
-1946
-1972 B
-1945
-1945
-1961
-
-15. Januar
-17. Februar
-14. Januar
-28. März
-25. Mai
-8. Februar
-31. März
-12. Oktober
-
-1973
-1997
-1988
-1946
-1972
-1945
-1945
-1961
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Vereinigten Staaten von Amerika, Depositar für dieses
-Übereink.: www.state.gov/documents/organization/22698.rtf eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 31. Mai 1945 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 1. Sept. 1959 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
-chinesischen Erklärung vom 6. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
-der SAR Macau anwendbar.
+[^1]: Siehe SR 0.748.0
+[^2]: Solche in gleicher Weise gültige Übersetzungen wurden nie aufgelegt.
