@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191102-it-pdf-a.pdf"
+version: "2019-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 2 novembre 2019)
+del 18 novembre 2015 (Stato 14 novembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -249,8 +249,9 @@ del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 
 27 feb. 2019 (RU 2019 763), del 20 mar. 2019 (RU 2019 973), del 27 mar. 2019 (RU
 2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
 1° lug. 2019 (RU 2019 2017), del 25 lug. 2019 (RU 2019 2271), del 29 lug. 2019 (RU
-2019 2375), del 22 ago. 2019 (RU 2019 2631), del 12 set. 2019 (RU 2019 2893) e del
-31 ott. 2019, in vigore dal 2 nov. 2019 (RU 2019 3301).
+2019 2375), del 22 ago. 2019 (RU 2019 2631), del 12 set. 2019 (RU 2019 2893), del
+31 ott. 2019 (RU 2019 3301) e del 12 nov. 2019, in vigore dal 14 nov. 2019 (RU 2019
+3535).
 
 4
 
@@ -885,8 +886,8 @@ di alimenti per animali e prodotti alimentari originari del Giappone o
 da esso provenienti, a seguito dell’incidente alla centrale nucleare
 di Fukushima e che abroga il regolamento di esecuzione (UE)
 n. 322/2014, GU L 3 del 6.1.2016, pag. 5; modificata da ultimo dal
-regolamento di esecuzione (UE) 2017/2058, GU L 294
-dell’11.11.2017, pag. 29.
+regolamento di esecuzione (UE) 2019/1787, GU L 272
+del 25.10.2019, pag. 140.
 
 82. Regolamento di
 esecuzione
