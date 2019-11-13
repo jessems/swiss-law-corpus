@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2019-04-11"
-source: "https://www.lexfind.ch/tolv/16933/de"
+version: "2019-11-14"
+source: "https://www.lexfind.ch/tolv/16934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -977,7 +977,13 @@ Wohnanteils sowie Änderung von Baulinien im Bereich Marignanostrasse, Novarastr
 
 Beschlüsse des Einwohnerrates Riehen betreffend spezielle Nutzungsvorschriften
 für Pflanz- und Kleingärten. Im Brühl, Auf Hutzlen und In den Wenkenmatten. Vom
-27. November 2014 und 24. September 2015 .................................................................... 238
+27. November 2014 und 24. September 2015 ................................................................... 237
+
+232
+
+GRB betreffend Areal Eisenbahnweg. Festsetzung eines Bebauungsplans, Änderung
+von Baulinien sowie Abweisung von Einsprachen im Bereich Grenzacherstrasse und
+Eisenbahnweg (Areal Eisenbahnweg). Vom 18. September 2019 ................................... 239
 
 XII
 
@@ -9637,18 +9643,13 @@ In Kraft seit 6. 9. 2018.
 
 229
 
-Spezielle Bauvorschriften / Bebauungspläne
-
 730.150
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 226
 Basel
-Festsetzung eines Bebauungsplans im Bereich Lysbüchelstrasse, Elsässerstrasse, Gleisanlage sowie Aufhebung eines Teils des Bebauungsplans Nr. 165, Zonenänderung, Änderung Lärmempfindlichkeitsstufe, Änderung Wohnanteilplan, Festlegung Bau- und
-Strassenlinien
-Nichteintreten auf Einsprachen
-Ausgabenbewilligung für die Planung der öffentlichen Freiräume, Ausgabenbewilligung
-für die Finanzierung der Landerwerbskosten
-(Areal VoltaNord) 1)
+Bereich Lysbüchelstrasse, Elsässerstrasse (Areal VoltaNord) 1)
 GRB vom 16. Mai 2018
 Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 2), nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 17.0090.01 vom 20. Juni 2017 sowie in den Bericht der Bau- und Planungskommission
@@ -9677,19 +9678,13 @@ Der Regierungsrat wird ermächtigt, innerhalb der Grünanlagezone eine Naturschu
 Der Regierungsrat wird ermächtigt, auf Baufeld 5 eine Zone für Nutzungen im öffentlichen Interesse festzulegen und die maximale BGF im restlichen Baufeld 5 entsprechend anzupassen.
 
 Nutzungsart
-e) Es sind in den Baufeldern 2, 4, und 5 folgende Mindestwohn- und Mindestarbeitsanteile einzuhalten:
+e)
 
-1)
-2)
+Es sind in den Baufeldern 2, 4, und 5 folgende Mindestwohn- und Mindestarbeitsanteile einzuhalten:
 
-Titel redaktionell ergänzt.
-SG 730.100.
-
-230
-
-730.150
-
-Spezielle Bauvorschriften / Bebauungspläne
+Baufeld 2:
+Baufeld 4:
+Baufeld 5:
 
 Mindestwohnanteil
 
@@ -9703,13 +9698,21 @@ Mindestarbeitsanteil
 –
 –
 
-Baufeld 2:
-Baufeld 4:
-Baufeld 5:
-
 *davon 50 % im nördlichen Bereich des Baufelds
 
+1)
+2)
+
+Titel redaktionell ergänzt.
+SG 730.100.
+
+230
+
+Spezielle Bauvorschriften / Bebauungspläne
+
 f)
+
+730.150
 
 Im Baufeld 2 und im Total der Baufelder 4 und 5 sind jeweils Träger des gemeinnützigen
 Wohnungsbaus zu mindestens 30 % am realisierten Wohnanteil mittels Abgabe im Baurecht
@@ -9742,11 +9745,15 @@ Im Erdgeschoss realisierte Veloabstellplätze werden zur Bruttogeschossfläche n
 Öffentliche Turnhallen werden zur Bruttogeschossfläche nicht angerechnet.
 
 Vielfalt
-k) Baufeld 2 ist in drei bis fünf Baufelder zu unterteilen. Dabei sind mindestens zwei qualitativ
+k)
+l)
+
+Baufeld 2 ist in drei bis fünf Baufelder zu unterteilen. Dabei sind mindestens zwei qualitativ
 hochstehende Querachsen für den Langsamverkehr zu realisieren.
-l) In den im Bebauungsplan dafür definierten Flächen haben die Erdgeschosse strassenseitig eine
+In den im Bebauungsplan dafür definierten Flächen haben die Erdgeschosse strassenseitig eine
 Geschosshöhe von mindestens 4,5 m aufzuweisen. Gemessen wird von Oberkante Boden Erdgeschoss (Rohbau) bis Unterkante Boden 1. Obergeschoss (Rohbau). Abweichungen davon
 sind gestützt auf ein Varianzverfahren gemäss lit. a möglich.
+
 Natur- und Freiflächen
 m) Es ist innerhalb der westlichen Grünanlagezone eine Naturschutzzone mit einer Fläche von
 mindestens 1,25 ha festzulegen und eine entsprechende Schutzverordnung zu erlassen. Diese
@@ -9770,12 +9777,6 @@ p)
 Es gelten in allen Baufeldern die Immissionsgrenzwerte gemäss eidgenössischer Lärmschutzverordnung minus 5 dB. Der Regierungsrat kann für städtebaulich, architektonisch und lärmtechnisch sinnvolle Lösungen Ausnahmen von den im ersten Satz genannten Lärmgrenzwerten
 bis zu den Immissionsgrenzwerten für einzelne Gebäudeteile gewähren.
 
-231
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-730.150
-
 Störfall
 q)
 r)
@@ -9784,6 +9785,12 @@ Bauten und Nutzungen sind so zu realisieren, dass die Sicherheit der Bevölkerun
 risikorelevanten Anlagen nicht übermässig gefährdet wird und die Risiken tragbar bleiben.
 In den Baufeldern 2, 4 und 5 ist die Ansiedlung von Betrieben, welche bei ausserordentlichen
 Ereignissen Personen schwer schädigen können, ausgeschlossen.
+
+231
+
+730.150
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 Entwässerung
 s)
@@ -9819,17 +9826,16 @@ b)
 Für die Finanzierung der Landerwerbskosten der Arealentwicklung VoltaNord werden einmalige Ausgaben von insgesamt Fr. 2’390’000 bewilligt.
 Der Regierungsrat wird ermächtigt, weitere einmalige Ausgaben für die Finanzierung der
 Landerwerbskosten zu bewilligen:
-
-232
-
-730.150
-
-Spezielle Bauvorschriften / Bebauungspläne
-
 Flächen zwischen Bau- und Strassenlinie
 (Stand: Bebauungsplan VoltaNord)
 
 Fr. 100/m2 max. Fr. 350’000
+
+232
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
 
 X. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
@@ -9850,7 +9856,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 Riehen
 Liegenschaft Kilchgrundstrasse 62 und 70
 Gemeinderatsbeschluss vom 7. Februar 2017
-Der Gemeinderat der Gemeinde Riehen beschliesst, gestützt auf §§ 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1):
+Der Gemeinderat der Gemeinde Riehen beschliesst, gestützt auf §§ 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 362):
 1. Der Bebauungsplan Nr. 118.01.001 vom 1. November 2016 betreffend Liegenschaft Kilchgrundstrasse 62 und 70 wird festgesetzt.
 2. Zum Bebauungsplan werden folgende Bauvorschriften erlassen:
 2.1. Nutzung und Bebauung
@@ -9874,7 +9880,7 @@ b)
 
 c)
 d)
-1)
+362)
 
 Die im Bebauungsplan dargestellten Bäume sind unter Baumschutz gestellt. Mit den Baubegehren ist ein Baumschutzkonzept, welches die entsprechenden Massnahmen während der
 Bauphase aufzeigt, zur Bewilligung einzureichen.
@@ -9901,9 +9907,9 @@ f) Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzula
 dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
 
 Dieser Beschluss wird mit Rechtsmittelbelehrung publiziert. Er unterliegt der Genehmigung durch das
-Bau- und Verkehrsdepartement und wird nach Eintritt der Rechtskraft sofort wirksam. 2)
+Bau- und Verkehrsdepartement und wird nach Eintritt der Rechtskraft sofort wirksam. 363)
 
-2)
+363)
 
 In Kraft seit 1. 1. 2019.
 
@@ -9915,10 +9921,9 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 230
 Basel
-Zonenänderung, Festsetzung eines Bebauungsplans, Änderung des Wohnanteils sowie
-Änderung von Baulinien im Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse
-(Areal Studio Basel Bruderholz)
-vom 13. Februar 2019
+Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse (Areal Studio Basel
+Bruderholz)
+GRB vom 13. Februar 2019
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 18.1312.01 vom 25. September 2018 sowie in den Bericht der Bau- und Planungskommission Nr. 18.1312.02 vom 10. Januar 2019, beschliesst:
 I. Zonenänderung
 1. Der Zonenänderungsplan Nr. 14‘157 des Planungsamtes vom 23. Mai 2018 wird genehmigt.
@@ -9945,15 +9950,18 @@ Die Wärmeversorgung ist als Nahwärmeverbund mit erneuerbarer Energiequelle aus
 
 3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
 Gesamtkonzeption nicht beeinträchtigt wird.
-III. Änderung des Wohnanteilplans
-Die Änderung des Wohnanteilplans Nr. 14‘159 des Planungsamts vom 23. Mai 2018 wird genehmigt.
-IV. Änderung von Baulinien
-Der Baulinienplan Nr. 14‘160 des Planungsamts vom 23. Mai 2018 für die Änderung der Baulinien im
-Bereich Schäublinstrasse, Novarastrasse und Marignanostrasse wird genehmigt.
+III.
+IV.
+V. Publikation
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
+Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
+fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 2)
 
 1)
+2)
 
 SG 730.100.
+In Kraft seit 11. 4. 2019.
 
 236
 
@@ -9961,25 +9969,9 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-V. Publikation
-Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
-Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
-fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 2)
-
-2)
-
-In Kraft seit 11. 4. 2019.
-
-237
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-730.150
-
 231
 Riehen
-Spezielle Nutzungsvorschriften für Pflanz- und Kleingärten
-Im Brühl, Auf Hutzlen und In den Wenkenmatten
+Pflanz- und Kleingärten Im Brühl, Auf Hutzlen und In den Wenkenmatten
 Einwohnerratsbeschlüsse vom 27. November 2014 und 24. September 2015
 Der Einwohnerrat Riehen beschliesst auf Antrag des Gemeinderats und der Sachkommission Siedlung und Landschaft (SSL) sowie gestützt auf §§ 40c, 95, 103 und 105 des Bau- und Planungsgesetzes
 (BPG) vom 17. November 1999 1):
@@ -10010,6 +10002,7 @@ Gestaltung und ökologische Funktion der Pflanz- und Nutzgärten:
 4.2 Terrainveränderungen sind so gering wie möglich zu halten; Bodenbefestigungen sind auf ein
 absolutes Minimum zu reduzieren.
 4.3 Grundstückbegrenzende Hecken sind so anzulegen und zu pflegen, dass sie den Landschaftscharakter nicht beeinträchtigen und dem ökologischen Ausgleich dienen; bauliche Einfriedungen und Sichtschutzinstallationen sind bewilligungspflichtig.
+
 1)
 2)
 
@@ -10017,7 +10010,7 @@ SG 730.100.
 Für das Gebiet „Im Autal“ wurde der Plan spezielle Nutzungsvorschriften Nr. 101.04.006 mit Entscheid des Appellationsgerichts Basel-Stadt vom
 5. Juni 2018 (VD.2016.22) aufgehoben.
 
-238
+237
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10035,4 +10028,67 @@ Rechtskraft den Zeitpunkt der Wirksamkeit. 3)
 
 Wirksam seit 1. 1. 2017.
 
+238
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+232
+Basel
+Areal Eisenbahnweg
+GRB vom 18. September 2019
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und § 11 Abs. 5 des Umweltschutzgesetzes BaselStadt (USG BS) vom 13. März 1991 2), nach Einsichtnahme in den Ratschlag des Regierungsrates
+Nr. 18.1403.01 vom 16. Oktober 2018 sowie in den Bericht der Bau- und Planungskommission
+Nr. 18.1403.02 vom 19. Juni 2019, beschliesst:
+
+I. Festsetzung eines Bebauungsplans
+1. Der Bebauungsplan Nr. 14‘127 des Planungsamtes vom 5. März 2018 wird verbindlich erklärt.
+2. Der Bebauungsplan beinhaltet folgende Vorschriften:
+2.1. Baubereiche A und B
+a. In Baubereich A ist ein Gebäude mit 12 Vollgeschossen ohne Dachgeschoss zulässig. Die
+maximale Wandhöhe beträgt 39 m.
+b. In Baubereich B ist ein Gebäude mit 5 Vollgeschossen ohne Dachgeschoss zulässig. Die
+maximale Wandhöhe beträgt 18 m. Fenster gegen Baubereich C werden mit einem Lichtein fallswinkel von 60° angerechnet.
+c. Zulässig sind Wohn- und Dienstleistungsnutzungen bei einer maximalen Bruttogeschossfläche von 16‘800 m2. Es ist ein Mindestwohnanteil von 80 % einzuhalten.
+d. Die Baubereichsgrenzen dürfen nicht durch vorragende Bauteile überschritten werden.
+Ausgenommen sind ein Vordach gegen die Grenzacherstrasse, das maximal 12 m über
+die Grenze hinaus ragen darf, sowie Massnahmen zum Lärmschutz. Innerhalb der Baubereiche muss nicht an die Baulinie angebaut werden.
+e. Die Zu- und Wegfahrten der Einstellhalle sowie der Vorfahrt haben über die im Plan dargestellten Punkte zu erfolgen.
+f. Zusätzlich zum kantonalen Energiegesetz gelten die Zielwerte des SIA-Effizienzpfads
+Energie.
+g. Durch geeignete Massnahmen ist ein angemessener Schutz vor Störfalleinwirkungen
+durch die Eisenbahnanlage sicherzustellen. Die Massnahmen zum Schutz sind im Baubewilligungsverfahren zu dokumentieren.
+h. Der Aussenraum ist mit Blick auf die bestehenden Qualitäten nach einem Natur- und
+Freiraumkonzept hochwertig zu gestalten.
+i. Unterirdische Gebäudeteile, auch ungeheizte, sind bis zur Hochwasserkote von 248 m
+ü. M. mit einer minimalen Dämmung von 0.35 W/m2xK zu versehen. Gebäudeteile unterhalb der Vorfahrt gelten als unterirdisch.
+2.2. Baubereich C
+j. Gegen Baubereich B dürfen keine anrechenbaren Fenster angeordnet werden.
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
+Gesamtkonzeption nicht beeinträchtigt wird.
+
+1)
+2)
+
+SG 730.100
+SG 780.100
+
 239
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+II.
+III.
+IV. Publikation
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
+Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
+fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 3)
+
+3)
+
+In Kraft seit 14. 11. 2019.
+
+240
