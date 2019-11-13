@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Internationales Übereinkommen vom 2. Dezember 1946 zur Regelung des Walfangs (mit Anhang)"
 lang: "de"
-version: "2018-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20181229/de/xml/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20181229-de-xml-2.xml"
+version: "2019-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20191114/de/xml/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20191114-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,15 @@ AS **1980** 1072; BBl **1979** III 630
 
 Internationales Übereinkommen <br>zur Regelung des Walfangs
 
-Abgeschlossen in Washington am 2. Dezember 1946 <br>Von der Bundesversammlung genehmigt am 4. März 1980[^1] <br>Beitritt der Schweiz notifiziert am 29. Mai 1980 <br>In Kraft getreten für die Schweiz am 29. Mai 1980
+Abgeschlossen in Washington am 2. Dezember 1946
 
-(Stand am 29. Dezember 2018)
+Von der Bundesversammlung genehmigt am 4. März 1980[^1]
+
+Beitritt der Schweiz notifiziert am 29. Mai 1980
+
+In Kraft getreten für die Schweiz am 29. Mai 1980
+
+(Stand am 14. November 2019)
 
 Die Regierungen, deren ordnungsgemäss bevollmächtigte Vertreter dieses Übereinkommen unterzeichnet haben,
 
@@ -84,7 +90,7 @@ Die Kommission kann sowohl selbständig wie auch durch oder in Zusammenarbeit mi
 
 ###### Art. V
 
-1.[^3] Die Kommission kann von Zeit zu Zeit die Bestimmungen des Anhangs durch die Aufnahme von Vorschriften zur Erhaltung und Nutzung der Walbestände ändern, indem sie die folgenden Einzelheiten festsetzt:
+1.[^3] Die Kommission kann von Zeit zu Zeit die Bestimmungen des Anhangs durch die Aufnahme von Vorschriften zur Erhaltung und Nutzung der Walbestände ändern, indem sie die folgenden Einzelheiten festsetzt:
 
 - a. geschützte und ungeschützte Arten,
 - b. Fang- und Schonzeiten;
@@ -169,9 +175,9 @@ Gegeben zu Washington am 2. Dezember 1946 in einem Original in englischer Sprach
 
 Anhang
 
-Geltungsbereich am 15. April 2013
+Geltungsbereich am 14. November 2019
 
-| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Antigua und Barbuda | 21. Juli | 1982 B | 21. Juli | 1982 |
 | Argentinien** | 18. Mai | 1960 | 18. Mai | 1960 |
@@ -199,7 +205,6 @@ Geltungsbereich am 15. April 2013
 | Gambia | 17. Mai | 2005 B | 17. Mai | 2005 |
 | Ghana | 17. Juli | 2009 B | 17. Juli | 2009 |
 | Grenada | 7. April | 1993 B | 7. April | 1993 |
-| Guatemala | 16. Mai | 2006 B | 16. Mai | 2006 |
 | Guinea | 21. Juni | 2000 B | 21. Juni | 2000 |
 | Guinea-Bissau | 29. Mai | 2007 B | 29. Mai | 2007 |
 | Indien | 9. März | 1981 B | 9. März | 1981 |
@@ -207,7 +212,6 @@ Geltungsbereich am 15. April 2013
 | Island* | 10. Oktober | 2002 B | 10. Oktober | 2002 |
 | Israel | 7. Juni | 2006 B | 7. Juni | 2006 |
 | Italien** | 12. Februar | 1998 B | 12. Februar | 2002 |
-| Japan | 21. April | 1951 B | 21. April | 1951 |
 | Kambodscha | 1. Juni | 2006 B | 1. Juni | 2006 |
 | Kamerun | 14. Juni | 2005 B | 14. Juni | 2005 |
 | Kenia | 2. Dezember | 1981 B | 2. Dezember | 1981 |
@@ -217,6 +221,7 @@ Geltungsbereich am 15. April 2013
 | Korea (Süd-) | 29. Dezember | 1978 B | 29. Dezember | 1978 |
 | Kroatien | 10. Januar | 2007 B | 10. Januar | 2007 |
 | Laos | 22. Mai | 2007 B | 22. Mai | 2007 |
+| Liberia | 10. August | 2018 B | 10. August | 2018 |
 | Litauen | 25. November | 2008 B | 25. November | 2008 |
 | Luxemburg | 10. Juni | 2005 B | 10. Juni | 2005 |
 | Mali | 17. August | 2004 B | 17. August | 2004 |
@@ -246,6 +251,7 @@ Geltungsbereich am 15. April 2013
 | Russland | 11. September | 1948 | 10. November | 1948 |
 | Salomoninseln | 10. Mai | 1993 B | 10. Mai | 1993 |
 | San Marino** | 16. April | 2002 B | 16. April | 2002 |
+| São Tomé und Príncipe | 18. Mai | 2018 B | 18. Mai | 2018 |
 | Schweden** | 15. Juni | 1979 B | 15. Juni | 1979 |
 | Schweiz | 29. Mai | 1980 B | 29. Mai | 1980 |
 | Senegal | 15. Juli | 1982 B | 15. Juli | 1982 |
@@ -266,10 +272,7 @@ Geltungsbereich am 15. April 2013
 | Vereinigtes Königreich* ** | 17. Juni | 1947 | 10. November | 1948 |
 | Vereinigte Staaten** | 18. Juli | 1947 | 10. November | 1948 |
 | Zypern | 26. Februar | 2007 B | 26. Februar | 2007 |
-
-- * Vorbehalte und Erklärungen siehe hiernach.
-- ** Einwendunge.
-- Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Art. 1 des BB vom 4. März 1980 (AS 1980 1071)
 [^2]: Geändert durch das Protokoll vom 19. November 1956 zum Internationalen Übereinkommen zur Regelung des Walfangs.

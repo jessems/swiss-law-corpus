@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine (avec annexe)"
 lang: "fr"
-version: "2018-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20181229/fr/xml/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20181229-fr-xml-2.xml"
+version: "2019-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20191114/fr/xml/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20191114-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale<br>pour la réglementation de la chasse à la baleine
 
 Conclue à Washington le 2 décembre 1946<br>Approuvée par l’Assemblée fédérale le 4 mars 1980[^1]<br>Adhésion de la Suisse notifiée le 29 mai 1980<br>Entrée en vigueur pour la Suisse le 29 mai 1980
 
-(État le 29 décembre 2018)
+(État le 14 novembre 2019)
 
 Les Gouvernements dont les représentants dûment autorisés ont signé la présente Convention,
 
@@ -171,7 +171,7 @@ Fait à Washington, le 2 décembre 1946, en langue anglaise, l’original devant
 
 Annexe
 
-Champ d’application le 15 avril 2013
+Champ d’application le 14 novembre 2019
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -211,7 +211,6 @@ Champ d’application le 15 avril 2013
 | Gambie | 17 mai | 2005 A | 17 mai | 2005 |
 | Ghana | 17 juillet | 2009 A | 17 juillet | 2009 |
 | Grenade | 7 avril | 1993 A | 7 avril | 1993 |
-| Guatemala | 16 mai | 2006 A | 16 mai | 2006 |
 | Guinée | 21 juin | 2000 A | 21 juin | 2000 |
 | Guinée-Bissau | 29 mai | 2007 A | 29 mai | 2007 |
 | Hongrie | 1<sup>er</sup> juin | 2004 A | 1<sup>er</sup> juin | 2004 |
@@ -222,10 +221,10 @@ Champ d’application le 15 avril 2013
 | Islande* | 10 octobre | 2002 A | 10 octobre | 2002 |
 | Israël | 7 juin | 2006 A | 7 juin | 2006 |
 | Italie** | 12 février | 1998 A | 12 février | 1998 |
-| Japon | 21 avril | 1951 A | 21 avril | 1951 |
 | Kenya | 2 décembre | 1981 A | 2 décembre | 1981 |
 | Kiribati | 28 décembre | 2004 A | 28 décembre | 2004 |
 | Laos | 22 mai | 2007 A | 22 mai | 2007 |
+| Libéria | 10 août | 2018 A | 10 août | 2018 |
 | Lituanie | 25 novembre | 2008 A | 25 novembre | 2008 |
 | Luxembourg | 10 juin | 2005 A | 10 juin | 2005 |
 | Mali | 17 août | 2004 A | 17 août | 2004 |
@@ -259,6 +258,7 @@ Champ d’application le 15 avril 2013
 | Sainte-Lucie | 29 juin | 1981 A | 29 juin | 1981 |
 | Saint-Marin** | 16 avril | 2002 A | 16 avril | 2002 |
 | Saint-Vincent-et-les Grenadines | 22 juillet | 1981 A | 22 juillet | 1981 |
+| Sao Tomé-et-Principe | 18 mai | 2018 A | 18 mai | 2018 |
 | Sénégal | 15 juillet | 1982 A | 15 juillet | 1982 |
 | Slovaquie | 22 mars | 2005 A | 22 mars | 2005 |
 | Slovénie | 20 septembre | 2006 A | 20 septembre | 2006 |
@@ -269,7 +269,7 @@ Champ d’application le 15 avril 2013
 | Togo | 15 juin | 2005 A | 15 juin | 2005 |
 | Tuvalu | 30 juin | 2004 A | 30 juin | 2004 |
 | Uruguay | 27 septembre | 2007 A | 27 septembre | 2007 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés sur le sites des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies ou être obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treatie s .un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 1er de l’AF du 4 mars 1980 (RO 1980 1071)
 [^2]: Modifié par le Prot. du 19 nov. 1956 à la Convention internationale pour la réglementation de la chasse à la baleine.
