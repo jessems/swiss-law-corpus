@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20191001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20191001-de-pdf-a.pdf"
+version: "2019-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20191115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20191115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 1. Oktober 2019)
+vom 8. Juni 2012 (Stand am 15. November 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -478,6 +478,18 @@ befinden, sind gesperrt.
 nehmen und Organisationen Gelder zu überweisen oder diesen Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen. Das
 Verbot gilt nicht für den Kauf und den Transport von Erdölprodukten für Zwecke
 nach Artikel 3 Absatz 3 Buchstabe b.15
+2bis Das SECO kann Ausnahmen von dem Verbot nach Absatz 2 bewilligen für
+Finanztransaktionen, die notwendig sind:
+
+a.
+
+zur Erbringung humanitärer Hilfe oder zur Unterstützung der Zivilbevölkerung in Syrien durch öffentliche Stellen oder durch Unternehmen oder Organisationen, die dafür Beiträge des Bundes erhalten;
+
+b.
+
+zur Ausübung der amtlichen Tätigkeiten von diplomatischen oder konsularischen Vertretungen der Schweiz oder zur Erfüllung offizieller Missionen des
+Bundes.16
+
 3 Das
 
 SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter
@@ -499,35 +511,28 @@ d.
 
 Wahrung schweizerischer Interessen;
 
-e.16
+e.17
 
 finanziellen Unterstützung syrischer Staatsbürger, die nicht in Anhang 7
 aufgeführt sind und die in der Schweiz:
 1. eine allgemeine oder berufliche Ausbildung durchlaufen, oder
 2. in der akademischen Forschung tätig sind;
 
-f.17 Verwendung für humanitäre Zwecke;
-g.18 Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
-h.19 Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
-4 Das SECO kann die Freigabe von gesperrten Geldern und wirtschaftlichen Res-
+f.18 Verwendung für humanitäre Zwecke;
 
-sourcen der syrischen Zentralbank oder von gesperrten Geldern und wirtschaftlichen
-Ressourcen, die von der syrischen Zentralbank gehalten werden, oder die Bereitstel15
+15
 16
 17
 18
-19
 
 8
 
 Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 10. März 2017
 (AS 2017 705).
+Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 15. Nov. 2019
+(AS 2019 3429).
 Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
 (AS 2013 55).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
 Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 (AS 2015 45).
 
@@ -535,7 +540,12 @@ Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
-lung von Geldern und wirtschaftlichen Ressourcen für die syrische Zentralbank
+g.19 Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
+h.20 Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
+4 Das SECO kann die Freigabe von gesperrten Geldern und wirtschaftlichen Res-
+
+sourcen der syrischen Zentralbank oder von gesperrten Geldern und wirtschaftlichen
+Ressourcen, die von der syrischen Zentralbank gehalten werden, oder die Bereitstellung von Geldern und wirtschaftlichen Ressourcen für die syrische Zentralbank
 ausnahmsweise bewilligen für:
 a.
 
@@ -569,6 +579,10 @@ Verbote betreffend staatliche oder staatlich garantierte Anleihen
 
 Inkrafttreten dieser Verordnung ausgegeben worden sind, unmittelbar oder mittelbar
 an die Folgenden zu verkaufen oder von ihnen zu kaufen:
+
+19
+20
+
 a.
 
 Syrien oder seine Regierung und seine öffentlichen Einrichtungen, Unternehmen und Agenturen;
@@ -588,6 +602,17 @@ juristische Personen oder Organisationen, die im Eigentum oder unter der
 Kontrolle einer in Buchstabe a, b oder c genannten Person oder Organisation
 stehen.
 
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+
+9
+
+946.231.172.7
+
+Aussenhandel
+
 2 Es ist verboten, für eine in Absatz 1 genannte Person oder Organisation Vermitt-
 
 lungsdienste im Zusammenhang mit staatlich garantierten Anleihen, die nach Inkrafttreten dieser Verordnung ausgegeben worden sind, zu erbringen.
@@ -596,13 +621,7 @@ lungsdienste im Zusammenhang mit staatlich garantierten Anleihen, die nach Inkra
 gabe von staatlichen oder staatlich garantierten Anleihen durch Vermittlungsdienste,
 Werbung oder sonstige Dienstleistungen im Zusammenhang mit diesen Anleihen zu
 unterstützen.
-
-9
-
-946.231.172.7
-Art. 12a20
-
-Aussenhandel
+Art. 12a21
 
 Beschränkung der finanziellen Unterstützung des Handels
 
@@ -645,7 +664,7 @@ b.
 
 eine Beteiligung oder ein sonstiges Eigentumsrecht an einer Bank zu erwerben.
 
-Art. 13a21
+Art. 13a22
 
 Ausnahmen zu humanitären Zwecken
 
@@ -660,6 +679,21 @@ Verbote betreffend Versicherungen und Rückversicherungen
 
 ist verboten, Versicherungen und Rückversicherungen abzuschliessen, zu
 verlängern oder zu erneuern mit:
+
+21
+22
+
+10
+
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+
+Massnahmen gegenüber Syrien. V
+
+946.231.172.7
+
 a.
 
 Syrien oder seiner Regierung oder seinen öffentlichen Einrichtungen, Unternehmen und Agenturen;
@@ -673,20 +707,6 @@ Person oder Organisation handeln.
 2 Absatz 1 gilt nicht für obligatorische Versicherungen und Haftpflichtversicherun-
 
 gen für syrische Personen oder Organisationen in der Schweiz und für die Bereitstellung von Versicherungen für syrische diplomatische oder konsularische Vertretungen in der Schweiz.
-20
-21
-
-10
-
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-
-Massnahmen gegenüber Syrien. V
-
-946.231.172.7
-
 3 Absatz 1 Buchstabe b gilt nicht für Versicherungen für Privatpersonen und die
 
 entsprechenden Rückversicherungen.
@@ -700,7 +720,7 @@ oder Rückversicherungsvereinbarungen, die vor Inkrafttreten
 dieser Verordnung geschlossen wurden, dürfen erfüllt werden.
 
 4. Abschnitt: Weitere Beschränkungen
-Art. 1522
+Art. 1523
 
 Verbote betreffend den Luftverkehr
 
@@ -712,13 +732,17 @@ Flüge gesperrt.
 Frachtflüge gesperrt, ausgenommen sind gemischte Passagier- und Frachtflüge.
 3 Flüge zu humanitären Zwecken sind gestattet.
 
-Art. 1623
+Art. 1624
 
 Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser
 Verordnung direkt oder indirekt verhindert oder beeinträchtigt wurde; dieses Verbot
 gilt für Forderungen:
+
+23
+24
+
 a.
 
 der Regierung Syriens;
@@ -731,7 +755,17 @@ c.
 
 von natürlichen Personen, Unternehmen und Organisationen in Syrien;
 
+Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
+(AS 2013 55).
+Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
+(AS 2015 639).
+
+11
+
+946.231.172.7
 d.
+
+Aussenhandel
 
 von natürlichen Personen, Unternehmen und Organisationen, die im Auftrag
 oder zugunsten der syrischen Regierung oder von unter den Buchstaben b
@@ -744,22 +778,7 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 7 aufgeführten natürlichen Personen verboten.
-
-22
-23
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
-(AS 2015 639).
-
-11
-
-946.231.172.7
-
-Aussenhandel
-
-2 Das Staatssekretariat für Migration (SEM)24 kann Ausnahmen gewähren:
+2 Das Staatssekretariat für Migration (SEM)25 kann Ausnahmen gewähren:
 
 a.
 
@@ -774,7 +793,7 @@ c.
 zur Wahrung schweizerischer Interessen.
 
 5. Abschnitt: Vollzug und Strafbestimmungen
-Art. 1825
+Art. 1826
 
 Kontrolle und Vollzug
 
@@ -804,18 +823,9 @@ nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Angaben zur Art und
 
 zum Wert der betreffenden Gelder und wirtschaftlichen Ressourcen enthalten.
-Art. 20
-
-Strafbestimmungen
-
-1 Wer gegen die Artikel 2–17 verstösst, wird nach Artikel 9 EmbG bestraft.
-2 Wer gegen Artikel 19 verstösst, wird nach Artikel 10 EmbG bestraft.
-3 Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt;
-
-dieses kann Beschlagnahmungen oder Einziehungen anordnen.
-24
-
 25
+
+26
 
 12
 
@@ -826,10 +836,20 @@ Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 
 Massnahmen gegenüber Syrien. V
 
+Art. 20
+
 946.231.172.7
 
-6. Abschnitt: Veröffentlichung und Schlussbestimmungen26
-Art. 20a27
+Strafbestimmungen
+
+1 Wer gegen die Artikel 2–17 verstösst, wird nach Artikel 9 EmbG bestraft.
+2 Wer gegen Artikel 19 verstösst, wird nach Artikel 10 EmbG bestraft.
+3 Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt;
+
+dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+
+6. Abschnitt: Veröffentlichung und Schlussbestimmungen27
+Art. 20a28
 
 Veröffentlichung
 
@@ -839,7 +859,7 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 201128 über Massnahmen gegenüber Syrien wird
+Die Verordnung vom 18. Mai 201129 über Massnahmen gegenüber Syrien wird
 aufgehoben.
 Art. 22
 
@@ -847,9 +867,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 9. Juni 2012 in Kraft.
 
-26
 27
 28
+29
 
 Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
@@ -868,16 +888,16 @@ Anhang 1
 
 Güter, die zur internen Repression verwendet werden können
 
-29
 30
-
 31
+
+32
 
 14
 
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199829 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 201630 (GKV)31 erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199830 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 201631 (GKV)32 erfasst werden.
 
 2
 
@@ -1000,7 +1020,7 @@ der in dieser Liste aufgeführten Güter.
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 1a32
+Anhang 1a33
 (Art. 2a Abs. 1)
 
 Bewilligungspflicht betreffend bestimmte Güter
@@ -1054,7 +1074,7 @@ IX.A1.003
 Chemikalien in einer Konzentration von mindestens 95 Gewichtsprozent:
 2-Methoxyethanol (CAS 109-86-4)
 
-32
+33
 
 Referenznummer
 in Anhang 2
@@ -1771,14 +1791,14 @@ Leistung von mehr als 3 MW oder 5000 kVA
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 533
+Anhang 534
 (Art. 6 Abs. 1)
 
 Ausrüstung, Technologie und Software zu
 Überwachungszwecken
 1. Ausrüstungen
 
-33
+34
 
 –
 
@@ -1941,7 +1961,7 @@ zur Wiedergewinnung von Edelmetallen verwendet werden.
 
 Aussenhandel
 
-Anhang 734
+Anhang 735
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -1949,7 +1969,7 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-34
+35
 
 36
 
@@ -1963,7 +1983,7 @@ Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 835
+Anhang 836
 (Art. 9)
 
 Luxusgüter
@@ -2048,7 +2068,7 @@ ex 9307
 Bestecke aus Edelmetallen und mit Edelmetallen überzogene oder
 plattierte Bestecke
 
-35
+36
 
 Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 12. Aug. 2019, in Kraft seit
 13. Aug. 2019 (AS 2019 2561).
@@ -2192,7 +2212,7 @@ betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–
 
 Aussenhandel
 
-Anhang 936
+Anhang 937
 (Art. 9a Abs. 1)
 
 Kulturgüter
@@ -2262,7 +2282,7 @@ gedruckte Landkarten, die älter als 200 Jahre sind;
 Archive aller Art, mit Archivalien, die älter als 50 Jahre sind, auf allen
 Trägern;
 
-36
+37
 
 40
 
@@ -2312,7 +2332,7 @@ b. mehr als 100 Jahre alte Antiquitäten.
 
 Aussenhandel
 
-Anhang 1037
+Anhang 1038
 (Art. 4a)
 
 Flugturbinenkraftstoffe und Kraftstoffzusätze
@@ -2358,7 +2378,7 @@ Mineralien von mindestens 70 GHT).
 3811 29 00
 3811 90 90
 
-37
+38
 
 42
 
