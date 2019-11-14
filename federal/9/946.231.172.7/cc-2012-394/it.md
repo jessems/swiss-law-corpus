@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20191001-it-pdf-a.pdf"
+version: "2019-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20191115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20191115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 1° ottobre 2019)
+dell’8 giugno 2012 (Stato 15 novembre 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -437,6 +437,20 @@ persone fisiche, delle imprese o delle organizzazioni menzionate nell’allegato
 
 sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, tali averi e risorse economiche. Il divieto non si applica all’acquisto e al
 trasporto di prodotti petroliferi per gli scopi di cui all’articolo 3 capoverso 3 lettera b.15
+2bis La SECO può autorizzare deroghe al divieto di cui al capoverso 2 quando le
+transazioni finanziarie sono necessarie per:
+
+a.
+
+fornire aiuto umanitario e sostegno alla popolazione civile in Siria per il
+tramite di servizi pubblici o imprese e organizzazioni che ricevono a tal fine
+contributi federali;
+
+b.
+
+svolgere le attività ufficiali delle rappresentanze diplomatiche e consolari
+della Svizzera e adempiere missioni ufficiali della Confederazione.16
+
 3 La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti
 
 di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate per:
@@ -453,6 +467,18 @@ b.
 
 rispettare contratti esistenti;
 
+Nuovo testo giusta il n. I dell’O del 22 apr. 2015, in vigore dal 22 apr. 2015
+(RU 2015 1219).
+Nuovo testo giusta il n. I dell’O del 10 mar. 2017, in vigore dal 10 mar. 2017
+(RU 2017 705).
+Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 15 nov. 2019 (RU 2019 3429).
+
+7
+
+946.231.172.7
+
+Commercio con l’estero
+
 c.
 
 rispettare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale; oppure
@@ -461,29 +487,14 @@ d.
 
 tutelare interessi svizzeri;
 
-e.16
-
-sostenere finanziariamente i cittadini siriani non menzionati nell’allegato 7
+e.17 sostenere finanziariamente i cittadini siriani non menzionati nell’allegato 7
 che, in Svizzera:
 1. seguono una formazione generale o professionale, oppure
 2. effettuano attività di ricerca universitaria;
-
-Nuovo testo giusta il n. I dell’O del 22 apr. 2015, in vigore dal 22 apr. 2015
-(RU 2015 1219).
-Nuovo testo giusta il n. I dell’O del 10 mar. 2017, in vigore dal 10 mar. 2017
-(RU 2017 705).
-Introdotta dal n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-
-7
-
-946.231.172.7
-
-Commercio con l’estero
-
-f.17 utilizzarli a scopi umanitari;
-g.18 distruggere armi chimiche o impianti destinati alla fabbricazione di armi
+f.18 utilizzarli a scopi umanitari;
+g.19 distruggere armi chimiche o impianti destinati alla fabbricazione di armi
 chimiche;
-h.19 adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
+h.20 adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
 4 La SECO, eccezionalmente, può autorizzare la liberazione di risorse economiche e
 
 averi bloccati della Banca centrale della Siria o risorse economiche e averi bloccati
@@ -520,6 +531,14 @@ autorità pubbliche
 
 che siriane o garantite dalle autorità pubbliche siriane emesse dopo l’entrata in
 vigore della presente ordinanza:
+
+17
+18
+19
+20
+
+8
+
 a.
 
 alla Siria, al suo governo e ai suoi enti, imprese e agenzie pubblici;
@@ -527,6 +546,15 @@ alla Siria, al suo governo e ai suoi enti, imprese e agenzie pubblici;
 b.
 
 alle banche siriane;
+
+Introdotta dal n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
+Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+
+Provvedimenti nei confronti della Siria. O
+
+946.231.172.7
 
 c.
 
@@ -544,25 +572,9 @@ persona o un’organizzazione di cui al capoverso 1.
 3È
 
 vietato assistere una persona o un’organizzazione di cui al capoverso 1
-nell’emissione di obbligazioni pubbliche o garantite dalle autorità pubbliche pre-
-
-17
-18
-19
-
-8
-
-Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-
-Provvedimenti nei confronti della Siria. O
-
-946.231.172.7
-
-stando servizi di intermediazione, pubblicità o qualsiasi altro servizio relativo a dette
+nell’emissione di obbligazioni pubbliche o garantite dalle autorità pubbliche prestando servizi di intermediazione, pubblicità o qualsiasi altro servizio relativo a dette
 obbligazioni.
-Art. 12a20
+Art. 12a21
 
 Restrizione al sostegno finanziario al commercio
 
@@ -605,7 +617,7 @@ b.
 acquisire una partecipazione o un qualsiasi altro diritto di proprietà in una
 banca.
 
-Art. 13a21
+Art. 13a22
 
 Deroghe a scopi umanitari
 
@@ -618,10 +630,19 @@ Divieti concernenti assicurazioni e riassicurazioni
 1 È vietato concludere, prorogare o rinnovare assicurazioni o riassicurazioni con:
 
 a.
+21
+22
 
 la Siria o il suo governo e i suoi enti, imprese e agenzie pubblici;
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 
+9
+
+946.231.172.7
 b.
+
+Commercio con l’estero
 
 persone fisiche o giuridiche od organizzazioni che agiscono per conto o sotto
 la direzione di una persona giuridica o di un’organizzazione di cui alla lettera a.
@@ -633,19 +654,6 @@ messa a disposizione di assicurazioni per le rappresentanze diplomatiche o conso
 siriane in Svizzera.
 3 Il capoverso 1 lettera b non si applica alle assicurazioni di privati e alle rispettive
 riassicurazioni.
-
-20
-21
-
-Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-
-9
-
-946.231.172.7
-
-Commercio con l’estero
-
 4 Il capoverso 1 lettera b non si applica alle assicurazioni o alle riassicurazioni di
 
 proprietari di navi, aeromobili o veicoli noleggiati da una persona o da un’organizzazione di cui al capoverso 1 lettera a.
@@ -653,7 +661,7 @@ proprietari di navi, aeromobili o veicoli noleggiati da una persona o da un’or
 della presente ordinanza possono essere rispettati.
 
 Sezione 4: Ulteriori restrizioni
-Art. 1522
+Art. 1523
 
 Divieti concernenti il traffico aereo
 
@@ -663,13 +671,19 @@ Divieti concernenti il traffico aereo
 siriane, ad eccezione dei voli misti passeggeri-merci.
 3 Sono permessi i voli a scopi umanitari.
 
-Art. 1623
+Art. 1624
 
 Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui
 esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure
 previste dalla presente ordinanza. Questo divieto si applica ai crediti:
+
+23
+24
+
+10
+
 a.
 
 del governo della Siria;
@@ -687,20 +701,23 @@ d.
 delle persone fisiche, imprese e organizzazioni che agiscono per conto o a
 favore del governo siriano oppure per conto di persone, imprese e organizzazioni di cui alle lettere b e c.
 
+Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012
+(RU 2013 55).
+Nuovo testo giusta il n. I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015
+(RU 2015 639).
+
+Provvedimenti nei confronti della Siria. O
+
 Art. 17
+
+946.231.172.7
 
 Divieto d’entrata e di transito
 
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche di cui all’allegato 7.
-2 La Segreteria di Stato della migrazione (SEM)24 può concedere deroghe:
-
-22
-23
-24
-
-10
+2 La Segreteria di Stato della migrazione (SEM)25 può concedere deroghe:
 
 a.
 
@@ -713,20 +730,9 @@ se la persona in questione si sposta per partecipare a conferenze internazionali
 c.
 
 per tutelare interessi svizzeri.
-Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-Nuovo testo giusta il n. I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015
-(RU 2015 639).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
-gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-
-Provvedimenti nei confronti della Siria. O
-
-946.231.172.7
 
 Sezione 5: Esecuzione e disposizioni penali
-Art. 1825
+Art. 1826
 
 Controllo ed esecuzione
 
@@ -760,7 +766,23 @@ indugio alla SECO.
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
 
 averi e delle risorse economiche bloccati.
+
+25
+
+26
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
+gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014
+(RU 2015 45).
+
+11
+
+946.231.172.7
 Art. 20
+
+Commercio con l’estero
 
 Disposizioni penali
 
@@ -770,19 +792,8 @@ Disposizioni penali
 
 può ordinare sequestri o confische.
 
-25
-
-Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014
-(RU 2015 45).
-
-11
-
-946.231.172.7
-
-Commercio con l’estero
-
-Sezione 6: Pubblicazione e disposizioni finali26
-Art. 20a27
+Sezione 6: Pubblicazione e disposizioni finali27
+Art. 20a28
 
 Pubblicazione
 
@@ -792,7 +803,7 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 maggio 201128 che istituisce provvedimenti nei confronti della
+L’ordinanza del 18 maggio 201129 che istituisce provvedimenti nei confronti della
 Siria è abrogata.
 Art. 22
 
@@ -800,9 +811,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 9 giugno 2012.
 
-26
 27
 28
+29
 
 12
 
@@ -822,8 +833,8 @@ Beni che possono essere utilizzati per la repressione interna
 1.
 
 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 199829 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 201630 sul controllo dei beni a duplice impiego
-(OBDI)31.
+25 febbraio 199830 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 201631 sul controllo dei beni a duplice impiego
+(OBDI)32.
 
 2.
 
@@ -855,8 +866,8 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-29
 30
+31
 
 RS 514.511
 RS 946.202.1. L’all. 3 può essere consultato sul sito Internet seguente (SECO):
@@ -866,7 +877,7 @@ dei beni.
 Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
 pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 
-31
+32
 
 13
 
@@ -965,7 +976,7 @@ degli articoli di cui al presente elenco.
 
 Commercio con l’estero
 
-Allegato 1a32
+Allegato 1a33
 (art. 2a cpv. 1)
 
 Obbligo di autorizzazione per determinati beni
@@ -1018,7 +1029,7 @@ butiril-colinesterasi (BCHE)
 dietilentriammina (CAS 111-40-0)
 diclorometano (CAS 75-09-3)
 dimetilanilina (CAS 121-69-7)
-32
+33
 
 16
 
@@ -1752,14 +1763,14 @@ o 5 000 kVA
 
 Commercio con l’estero
 
-Allegato 533
+Allegato 534
 (art. 6 cpv. 1)
 
 Attrezzature, tecnologie e software impiegati a scopo
 di sorveglianza
 1. Elenco delle apparecchiature
 
-33
+34
 
 32
 
@@ -1938,14 +1949,14 @@ principalmente per il recupero dei metalli preziosi.
 
 Commercio con l’estero
 
-Allegato 734
+Allegato 735
 (art. 10 cpv. 1, 17 cpv. 1)
 
 Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
 di entrata e di transito nonché imprese e organizzazioni
 interessate dalle sanzioni finanziarie
 
-34
+35
 
 36
 
@@ -1960,7 +1971,7 @@ Svizzera.
 Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-Allegato 835
+Allegato 836
 (art. 9)
 
 Beni di lusso
@@ -2046,7 +2057,7 @@ ex 9307
 Articoli di coltelleria di metalli preziosi o placcati/ricoperti di metalli
 preziosi
 
-35
+36
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 12 ago. 2019, in vigore dal
 13 ago. 2019 (RU 2019 2561).
@@ -2192,7 +2203,7 @@ unitario di vendita è superiore a 600 CHF
 
 Commercio con l’estero
 
-Allegato 936
+Allegato 937
 (art. 9a cpv. 1)
 
 Beni culturali
@@ -2264,7 +2275,7 @@ Archivi di qualsiasi natura e supporto, comprendenti elementi aventi più di
 a.
 b.
 
-36
+37
 
 40
 
@@ -2307,7 +2318,7 @@ b. aventi più di 100 anni.
 
 Commercio con l’estero
 
-Allegato 1037
+Allegato 1038
 (art. 4a)
 
 Carboturbi e additivi per carburanti
@@ -2354,7 +2365,7 @@ di minerali bituminosi).
 3811 29 00
 3811 90 90
 
-37
+38
 
 42
 

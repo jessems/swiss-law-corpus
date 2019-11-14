@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20191001-fr-pdf-a.pdf"
+version: "2019-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20191115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20191115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 1er octobre 2019)
+du 8 juin 2012 (Etat le 15 novembre 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -493,6 +493,19 @@ Commerce extérieur
 visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques. Cette interdiction ne s’applique
 pas à l’achat ni au transport de produits pétroliers aux fins énoncées à l’art. 3, al. 3,
 let. b.15
+2bis Le SECO peut accorder des dérogations à l’interdiction prévue à l’al. 2 lorsque
+les transactions financières sont nécessaires pour:
+
+a.
+
+la fourniture d’une aide humanitaire ou d’une aide à la population civile en
+Syrie par des organismes publics ou par des entreprises et entités recevant
+des contributions de la Confédération à cette fin;
+
+b.
+
+l’exercice des activités officielles de représentations diplomatiques ou consulaires de la Suisse et l’accomplissement de missions officielles de la Confédération.16
+
 3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
 
 comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
@@ -512,43 +525,27 @@ d.
 
 de sauvegarder des intérêts suisses, ou
 
-e.16 de fournir un appui financier à des ressortissants syriens non inscrits sur la
+e.17 de fournir un appui financier à des ressortissants syriens non inscrits sur la
 liste figurant à l’annexe 7 qui:
 1. suivent un enseignement ou une formation professionnelle en Suisse, ou
 2. y sont engagés dans la recherche universitaire;
-f.17 de les utiliser à des fins humanitaires;
-g.18 de détruire des armes chimiques ou des installations destinées à la fabrication d’armes chimiques;
-h.19 de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires syriennes.
-4 Le SECO peut, exceptionnellement, autoriser la libération d’avoirs et de ressources
-
-économiques gelés de la Banque centrale de Syrie ou d’avoirs et de ressources
-économiques gelés détenus par la Banque centrale de Syrie, ou autoriser la mise à
-disposition d’avoirs et de ressources économiques destinées à la Banque centrale de
-Syrie pour permettre:
+f.18 de les utiliser à des fins humanitaires;
+g.19 de détruire des armes chimiques ou des installations destinées à la fabrication d’armes chimiques;
+h.20 de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires syriennes.
 
 15
 16
 17
 18
 19
+20
 
 8
 
-a.
-
-d’approvisionner en liquidités des établissements financiers ou de crédit
-pour le financement de transactions commerciales;
-
-b.
-
-d’honorer les crédits commerciaux;
-
-c.
-
-d’honorer les contrats commerciaux, dans la mesure où le paiement ne favorise pas une activité interdite au sens de la présente ordonnance.
-
 Nouvelle teneur selon le ch. I de l’O du 10 mars 2017, en vigueur depuis le 10 mars 2017
 (RO 2017 705).
+Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 15 nov. 2019
+(RO 2019 3429).
 Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
 (RO 2013 55).
 Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
@@ -561,6 +558,25 @@ Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc.
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
+
+4 Le SECO peut, exceptionnellement, autoriser la libération d’avoirs et de ressources
+
+économiques gelés de la Banque centrale de Syrie ou d’avoirs et de ressources
+économiques gelés détenus par la Banque centrale de Syrie, ou autoriser la mise à
+disposition d’avoirs et de ressources économiques destinées à la Banque centrale de
+Syrie pour permettre:
+a.
+
+d’approvisionner en liquidités des établissements financiers ou de crédit
+pour le financement de transactions commerciales;
+
+b.
+
+d’honorer les crédits commerciaux;
+
+c.
+
+d’honorer les contrats commerciaux, dans la mesure où le paiement ne favorise pas une activité interdite au sens de la présente ordonnance.
 
 5 Le SECO autorise les dérogations prévues aux al. 3 et 4 après avoir consulté les
 
@@ -606,7 +622,13 @@ ou à une entité visée à l’al. 1.
 
 d’obligations de l’État ou garanties par l’État, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre
 service relatif à celles-ci.
-Art. 12a20
+
+9
+
+946.231.172.7
+Art. 12a21
+
+Commerce extérieur
 
 Restrictions au soutien financier des échanges commerciaux
 
@@ -622,8 +644,6 @@ Relations bancaires interdites avec la Syrie
 
 1 Il est interdit aux banques:
 
-20
-
 a.
 
 d’ouvrir un compte auprès d’une banque syrienne;
@@ -631,15 +651,6 @@ d’ouvrir un compte auprès d’une banque syrienne;
 b.
 
 de nouer une nouvelle relation bancaire avec une banque syrienne;
-
-Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-
-9
-
-946.231.172.7
-
-Commerce extérieur
 
 c.
 
@@ -659,7 +670,7 @@ b.
 
 d’acquérir une participation ou toute autre part de capital dans une banque.
 
-Art. 13a21
+Art. 13a22
 
 Dérogations à des fins humanitaires
 
@@ -690,6 +701,21 @@ en Suisse.
 3 L’al. 1, let. b, ne s’applique pas à la livraison de services d’assurance à des particu-
 
 liers, ni aux services de réassurance connexes.
+
+21
+22
+
+10
+
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+
+Mesures à l’encontre de la Syrie. O
+
+946.231.172.7
+
 4 L’al. 1, let. b, ne s’applique pas à la livraison de services d’assurance ou de réassu-
 
 rance au propriétaire d’un navire, d’un aéronef ou d’un véhicule affrété ou loué par
@@ -702,33 +728,19 @@ Section 4
 
 Autres restrictions
 
-Art. 1522
+Art. 1523
 
 Interdictions concernant le trafic aérien
 
 1 L’accès aux aéroports suisses est interdit à tous les vols effectués par la Syrian
 
 Arab Airlines.
-21
-22
-
-10
-
-Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
-(RO 2013 55).
-
-Mesures à l’encontre de la Syrie. O
-
-946.231.172.7
-
 2 Il est en outre interdit à tous les vols de fret effectués par des transporteurs syriens,
 
 à l’exception des vols mixtes pour les passagers et le fret.
 3 Les vols à but humanitaire sont autorisés.
 
-Art. 1623
+Art. 1624
 
 Interdiction d’honorer certaines créances
 
@@ -760,11 +772,29 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe 7.
-2 Le Secrétariat d’État aux migrations (SEM)24 peut accorder des dérogations:
+2 Le Secrétariat d’État aux migrations (SEM)25 peut accorder des dérogations:
 
 a.
 
+23
+24
+25
+
 s’il existe des motifs humanitaires avérés;
+
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
+(RO 2013 55).
+Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015
+(RO 2015 639).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+11
+
+946.231.172.7
+
+Commerce extérieur
 
 b.
 
@@ -778,7 +808,7 @@ Section 5
 
 Exécution et dispositions pénales
 
-Art. 1825
+Art. 1826
 
 Contrôle et exécution
 
@@ -788,26 +818,6 @@ Contrôle et exécution
 2 L’Office fédéral de l’aviation civile surveille l’exécution des mesures prévues à
 
 l’art. 15.
-
-23
-24
-
-25
-
-Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015
-(RO 2015 639).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
-(RO 2015 45).
-
-11
-
-946.231.172.7
-
-Commerce extérieur
-
 3 Le
 
 SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
@@ -850,13 +860,24 @@ l’art. 10 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des
 saisies ou des confiscations.
 
+26
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014
+(RO 2015 45).
+
+Mesures à l’encontre de la Syrie. O
+
 Section 6
 
-Publication et dispositions finales26
+Publication et dispositions finales27
 
-Art. 20a27
+Art. 20a28
 
 Publication
+
+946.231.172.7
 
 Le texte de l’annexe 7 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
 Recueil systématique du droit fédéral (RS).
@@ -864,30 +885,23 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie28 est
+L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie29 est
 abrogée.
+Art. 22
 
-26
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 9 juin 2012.
+
 27
 28
-
-12
+29
 
 Nouvelle teneur selon le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des
 annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
 Introduit par le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
 O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
-
-Mesures à l’encontre de la Syrie. O
-
-Art. 22
-
-946.231.172.7
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 9 juin 2012.
 
 13
 
@@ -902,8 +916,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)29 et dans l’annexe 3 de
-l’ordonnance du 3 juin 201630 sur le contrôle des biens (OCB)31.
+du 25 février 1998 sur le matériel de guerre (OMG)30 et dans l’annexe 3 de
+l’ordonnance du 3 juin 201631 sur le contrôle des biens (OCB)32.
 
 2
 
@@ -944,8 +958,8 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-29
 30
+31
 
 RS 514.511
 Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
@@ -954,7 +968,7 @@ RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
 www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
 l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
 
-31
+32
 
 14
 
@@ -1067,7 +1081,7 @@ l’utilisation des biens cités dans la présente liste.
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 1a32
+Annexe 1a33
 (art. 2a, al. 1)
 
 Biens soumis à autorisation
@@ -1120,7 +1134,7 @@ diméthyléthanolamine (no CAS 108-01-0)
 IX.A1.003 Substances chimiques à une concentration d’au moins 95 %
 en poids:
 2-méthoxyéthanol (no CAS 109-86-4)
-32
+33
 
 Introduit par le ch. II de l’O du 1er juin 2018, en vigueur depuis le 1er juin 2018, à
 18 heures (RO 2018 2231).
@@ -1896,14 +1910,14 @@ Tous moteurs et machines génératrices électriques d’une puissance excédant
 
 Commerce extérieur
 
-Annexe 533
+Annexe 534
 (art. 6, al. 1)
 
 Équipements, technologies et logiciels destinés à être utilisés
 pour la surveillance
 1. Liste des équipements
 
-33
+34
 
 34
 
@@ -2080,14 +2094,14 @@ ou des composés de métaux précieux du type de ceux utilisés principalement p
 
 Commerce extérieur
 
-Annexe 734
+Annexe 735
 (art. 10, al. 1 et 17, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-34
+35
 
 38
 
@@ -2100,7 +2114,7 @@ Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération 
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 835
+Annexe 836
 (art. 9)
 
 Articles de luxe
@@ -2188,7 +2202,7 @@ ex 9307
 Couverts en métaux précieux ou en plaqué ou doublés de métaux
 précieux
 
-35
+36
 
 Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 12 août 2019, en vigueur depuis le
 13 août 2019 (RO 2019 2561).
@@ -2333,7 +2347,7 @@ dont le prix de vente unitaire est supérieur à 600 CHF
 
 Commerce extérieur
 
-Annexe 936
+Annexe 937
 (art. 9a, al. 1)
 
 Biens culturels
@@ -2408,7 +2422,7 @@ tout support;
 
 a.
 
-36
+37
 
 42
 
@@ -2454,7 +2468,7 @@ b. ayant plus de 100 ans.
 
 Commerce extérieur
 
-Annexe 1037
+Annexe 1038
 (art. 4a)
 
 Carburéacteurs et additifs pour carburants
@@ -2504,7 +2518,7 @@ d’huiles de pétrole ou de minéraux bitumineux).
 3811 29 00
 3811 90 90
 
-37
+38
 
 44
 
