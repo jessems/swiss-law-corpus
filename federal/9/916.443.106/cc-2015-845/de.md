@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191114-de-pdf-a.pdf"
+version: "2019-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 14. November 2019)
+vom 18. November 2015 (Stand am 16. November 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -238,19 +238,19 @@ Richtlinie
 5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016
-(AS 2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697),
-vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 2017
-(AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969),
-vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom
-29. Dez. 2017 (AS 2018 1), vom 7. März 2018 (AS 2018 997), vom 3. Okt. 2018
-(AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347),
-vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom
-20. März 2019 (AS 2019 973), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
-(AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017),
-vom 25. Juli 2019 (AS 2019 2271), vom 29. Juli 2019 (AS 2019 2375), vom
-22. Aug. 2019 (AS 2019 2631), vom 12. Sept. 2019 (AS 2019 2893), vom 31. Okt. 2019
-(AS 2019 3301) und vom 12. Nov. 2019, in Kraft seit 14. Nov. 2019 (AS 2019 3535).
+14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016 (AS
+2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom
+30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 2017 (AS
+2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom
+28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017
+(AS 2018 1), vom 7. März 2018 (AS 2018 997), vom 3. Okt. 2018 (AS 2018 3317), vom
+29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019
+(AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom 20. März 2019 (AS 2019 973),
+vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni
+2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017), vom 25. Juli 2019 (AS 2019
+2271), vom 29. Juli 2019 (AS 2019 2375), vom 22. Aug. 2019 (AS 2019 2631), vom 31.
+Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535) und vom 14. Nov. 2019,
+in Kraft seit 16. Nov. 2019 (AS 2019 3537).
 
 4
 
@@ -649,8 +649,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Durchführungsverordnung (EU) 2019/1395,
-ABl. L 234 vom 11.9.2019, S. 14.
+geändert durch Durchführungsverordnung (EU) 2019/1872,
+ABl. L 289 vom 8.11.2019, S. 47.
 
 50. Entscheidung
 2008/866/EG
@@ -798,10 +798,9 @@ Verordnung (EU) Nr. 142/2011 der Kommission vom
 Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
 tierische Nebenprodukte sowie zur Durchführung der Richtlinie
 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
-Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben
-und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch
-Durchführungsverordnung (EU) 2019/1177, ABl. L 185 vom
-11.7.2019, S. 26.
+Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
+Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2019/1177, ABl. L 185 vom 11.7.2019,
+S. 26.
 
 65. Beschluss
 2011/163/EU
@@ -986,14 +985,14 @@ Durchführungsverordnung (EU) 2018/1301, ABl. L 244 vom
 schluss (EU)
 18. Februar 2019 zur Festlegung der Liste der für die Einfuhr von
 2019/294
-Hunden, Katzen und Frettchen in die Union zugelassenen Gebiete
-und Drittländer sowie der Mustertiergesundheitsbescheinigung für
-eine solche Einfuhr, Fassung gemäss ABl. L 48 vom 20.2.2019, S. 41.
+Hunden, Katzen und Frettchen in die Union zugelassenen Gebiete und
+Drittländer sowie der Mustertiergesundheitsbescheinigung für eine
+solche Einfuhr, Fassung gemäss ABl. L 48 vom 20.2.2019, S. 41.
 90. Verordnung (EU)
 2019/759
 
-Verordnung (EU) 2019/759 der Kommission vom 13. Mai 2019
-mit Übergangsmassnahmen zur Anwendung der hygienerechtlichen
+Verordnung (EU) 2019/759 der Kommission vom 13. Mai 2019 mit
+Übergangsmassnahmen zur Anwendung der hygienerechtlichen
 Anforderungen für die Einfuhr von Lebensmitteln, die sowohl Erzeugnisse pflanzlichen Ursprungs als auch Verarbeitungserzeugnisse
 tierischen Ursprungs enthalten (zusammengesetzte Erzeugnisse),
 Fassung gemäss ABl. L 125 vom 14.5.2019, S. 11.
@@ -1340,8 +1339,8 @@ Produkt
 Herkunft
 
 Färöer, Grönland
-1. Säuglingsmilchpulver, Säuglingsnahrung und medizinische Spezialnahrung für Mensch oder Tier, wenn: Andere Drittstaaten
-– die Produkte bei Raumtemperatur
+1. Säuglingsmilchpulver, Säuglingsnahrung und medizinische Spezialnahrung für Mensch oder Tier, wenn:
+– die Produkte bei Raumtemperatur Andere Drittstaaten
 haltbar sind;
 – es sich um verpackte Markenprodukte zum direkten Verkauf
 an Endkonsumentinnen und
