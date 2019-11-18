@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 lang: "fr"
-version: "2019-06-08"
-source: "https://www.lexfind.ch/tolv/173037/fr"
+version: "2019-11-19"
+source: "https://www.lexfind.ch/tolv/173038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31197"
 format: "pdf"
 ---
@@ -197,13 +197,14 @@ Lorsque le premier niveau d’alerte est activé (niveau 1), le Conseil d’Etat
 a) la limitation de la vitesse sur l’autoroute de contournement à 80 km/h;
 b) la circulation différenciée de la classe 1 des véhicules définie dans le règlement d’application.
 Art. 15G(13) Niveau d’alerte 2
-Lorsque le deuxième niveau d’alerte est activé (niveau 2), outre les mesures définies à l’article 15E, le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
+Lorsque le deuxième niveau d’alerte est activé (niveau 2), outre les mesures définies à l’article 15F (14), le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
 a) la gratuité de tous les billets de l’offre de transport Unireso dès le lendemain de l’annonce du niveau d’alerte. Les titulaires d’abonnement ne peuvent prétendre ni à un
 remboursement ni à un dédommagement;
 b) la communication d’un avis intercantonal de pollution aux médias;
 c) la circulation différenciée de la classe 2 des véhicules polluants définie dans le règlement d’application.
 Art. 15H(13) Niveau d’alerte 3
-Lorsque le troisième niveau d’alerte est activé (niveau 3), outre les mesures prévues aux articles 15E et 15F, le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
+Lorsque le troisième niveau d’alerte est activé (niveau 3), outre les mesures prévues aux articles 15F (14) et 15G (14), le Conseil d’Etat ordonne la mise en œuvre des mesures
+suivantes :
 a) l’interdiction des feux en plein air et des feux de confort;
 b) la circulation différenciée de la classe 3 des véhicules définie dans le règlement d’application.
 Art. 15I(13) Exécution
@@ -260,9 +261,9 @@ l'installation n'est pas polluée par des substances dangereuses.
 Art. 22(6) Frais des travaux d'office
 1 Les frais des travaux d'office sont mis à la charge des intéressés par décision du département.
 2 La créance de l'Etat porte intérêts à 5%, lesquels commencent à courir 30 jours après la notification de ladite décision.
+
 Art. 23(6) Poursuites
 Les décisions définitives de l'autorité compétente infligeant une amende, mettant à la charge des intéressés les frais de travaux d'office ou des émoluments sont assimilés à des
-
 jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 24(6) Hypothèque légale
 1 Les créances en remboursement des frais entraînés par l'exécution de travaux d'office, en paiement d'émoluments ou d'amendes administratives qui concernent le propriétaire d'un
@@ -328,6 +329,7 @@ vigueur
 23.01.2015
 23.11.2018
 09.04.2019
+19.11.2019
 
 01.01.2011
 31.08.2010
@@ -336,6 +338,7 @@ vigueur
 21.03.2015
 26.01.2019
 08.06.2019
+19.11.2019
 
 Modifications :
 1. n.t. : 17/3
@@ -354,3 +357,4 @@ n.t. : 6/3, 6/4, chap. VI, chap. VII, 16
 11. n.t. : 2°cons.
 12. n. : chap. VIA, 15C, 15D, 15E, 15F, 15G, 15H, 15I
 13. n. : (d. : 7/2-3 >> 7/3-4) 7/2, 13A, ( d. : 15A-15I >> 15B-15J) 15A
+14. n.t. : rectification selon 7C/1, B 2 05 (15G phr. 1, 15H phr. 1)
