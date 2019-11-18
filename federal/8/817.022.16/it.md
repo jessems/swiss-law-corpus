@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente le informazioni sulle derrate alimentari (OID)"
 short: "OID"
 lang: "it"
-version: "2019-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20190820/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20190820-it-pdf-a.pdf"
+version: "2019-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20191119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20191119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente le informazioni sulle derrate alimentari
 (OID)
-del 16 dicembre 2016 (Stato 20 agosto 2019)
+del 16 dicembre 2016 (Stato 19 novembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 12 capoversi 3 e 4, 36 capoversi 3 e 4, 37 capoversi 3 e 4, 38
@@ -249,8 +249,7 @@ Derrate alimentari e oggetti d’uso
 le indicazioni di cui all’articolo 10 sugli ingredienti che potrebbero provocare allergie o altre reazioni indesiderate e sui coadiuvanti tecnologici di cui
 agli articoli 10 capoverso 10 e 19 capoverso 7 ODOA possono essere fornite
 oralmente solo se:
-1. sul prodotto figura in modo ben visibile che le informazioni possono
-essere richieste oralmente,
+1.5 figura per iscritto in modo ben visibile che le informazioni possono essere richieste oralmente,
 2. le informazioni sono a disposizione del personale per scritto oppure
 possono essere fornite direttamente da una persona competente in materia.
 
@@ -286,23 +285,22 @@ Denominazioni e indicazioni protette
 1 La
 
 denominazione specifica può essere sostituita da denominazioni che sono
-protette secondo l’ordinanza del 28 maggio 19975 sulle DOP/IGP, l’ordinanza del
-2 settembre 20156 DOP/IGP per prodotti non agricoli, una legislazione cantonale
+protette secondo l’ordinanza del 28 maggio 19976 sulle DOP/IGP, l’ordinanza del
+2 settembre 20157 DOP/IGP per prodotti non agricoli, una legislazione cantonale
 analoga oppure un trattato internazionale vincolante per la Svizzera.
 2 Le denominazioni specifiche riguardanti carne, preparazioni a base di carne e
 
-prodotti a base di carne di cui all’articolo 9 ODOA7 non possono essere sostituite da
+prodotti a base di carne di cui all’articolo 9 ODOA8 non possono essere sostituite da
 denominazioni di cui al capoverso 1; è fatto salvo l’articolo 9 capoverso 4 ODOA.
-3 L’utilizzo di denominazioni protette per il vino è disciplinato nell’ordinanza del 14
 
-novembre 20078 sul vino, l’ordinanza del DFI del 16 dicembre 20169 sulle bevande
-e nelle corrispondenti legislazioni cantonali.
 5
 6
 7
+8
 
 4
 
+Correzione del 19 nov. 2019 (RU 2019 3683).
 RS 910.12
 RS 232.112.2
 RS 817.022.108
@@ -310,6 +308,11 @@ RS 817.022.108
 Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
+
+3 L’utilizzo di denominazioni protette per il vino è disciplinato nell’ordinanza del 14
+
+novembre 20079 sul vino, l’ordinanza del DFI del 16 dicembre 201610 sulle bevande
+e nelle corrispondenti legislazioni cantonali.
 
 Sezione 3: Elenco degli ingredienti
 Art. 8
@@ -342,6 +345,9 @@ Eccezioni
 
 1 Non è necessario un elenco degli ingredienti nel caso di:
 
+9
+10
+
 a.
 
 frutta e verdura fresca, comprese le patate, che non sia stata sbucciata, tagliata o manipolata analogamente;
@@ -364,6 +370,15 @@ formaggio e burro nonché latte e panna fermentati, purché siano stati impiegat
 o fuso); qualora sia stato utilizzato sale (sale da cucina o sale comune)
 iodato o fluorato, è necessario fornire un’indicazione relativa alla iodurazione o alla fluorizzazione;
 
+RS 916.140
+RS 817.022.12
+
+5
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
+
 e.
 
 derrate alimentari fabbricate a partire da un solo ingrediente, se la denominazione specifica è identica alla denominazione degli ingredienti o se permette di identificare chiaramente il genere di ingredienti;
@@ -376,19 +391,6 @@ bevande con un tenore alcolico superiore allʼ1,2 per cento in volume.
 
 seguenti componenti di una derrata alimentare non devono essere compresi
 nell’elenco degli ingredienti:
-
-8
-9
-
-RS 916.140
-RS 817.022.12
-
-5
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
-
 a.
 
 componenti di un ingrediente eliminati temporaneamente durante la fabbricazione e poi aggiunti nuovamente alla derrata alimentare, senza superare
@@ -398,7 +400,7 @@ b.
 
 additivi ed enzimi alimentari:
 1. considerati additivi trasferiti ai sensi dell’articolo 4 dell’ordinanza del
-DFI del 25 novembre 201310 sugli additivi, purché essi non svolgano
+DFI del 25 novembre 201311 sugli additivi, purché essi non svolgano
 più alcuna funzione tecnologica nel prodotto finito, oppure
 2. utilizzati come sostanze ausiliarie per la preparazione;
 
@@ -436,15 +438,9 @@ Caratterizzazione
 
 1 Le sostanze di cui all’allegato 6 o gli ingredienti da esse ricavate e presenti nel
 
-prodotto finito, eventualmente anche in forma modificata, devono essere chiaramente definiti nell’elenco degli ingredienti, come «malto d’orzo», «emulsionante (lecitina di soia)», «aroma naturale di arachidi». Tale indicazione deve essere evidenziata
-mediante il carattere, lo stile, il colore dello sfondo o altri accorgimenti adeguati.
-2 Qualora l’elenco degli ingredienti non sia obbligatorio, l’indicazione deve com-
+prodotto finito, eventualmente anche in forma modificata, devono essere chiaramente definiti nell’elenco degli ingredienti, come «malto d’orzo», «emulsionante (leciti-
 
-prendere la parola «contiene», seguita dalla denominazione dell’ingrediente o del
-prodotto in questione conformemente all’allegato 6.
-3 Se in una derrata alimentare vari ingredienti o sostanze ausiliarie per la lavorazione
-
-di cui ai capoversi 1 e 2 sono stati ottenuti da un unico ingrediente o prodotto secon10
+11
 
 6
 
@@ -454,7 +450,15 @@ Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
 
-do l’allegato 6, ciò deve essere indicato chiaramente nella caratterizzazione per
+na di soia)», «aroma naturale di arachidi». Tale indicazione deve essere evidenziata
+mediante il carattere, lo stile, il colore dello sfondo o altri accorgimenti adeguati.
+2 Qualora l’elenco degli ingredienti non sia obbligatorio, l’indicazione deve com-
+
+prendere la parola «contiene», seguita dalla denominazione dell’ingrediente o del
+prodotto in questione conformemente all’allegato 6.
+3 Se in una derrata alimentare vari ingredienti o sostanze ausiliarie per la lavorazione
+
+di cui ai capoversi 1 e 2 sono stati ottenuti da un unico ingrediente o prodotto secondo l’allegato 6, ciò deve essere indicato chiaramente nella caratterizzazione per
 ciascuno di questi ingredienti o sostanze ausiliarie.
 4 L’indicazione di cui al capoverso 1 non è obbligatoria se la denominazione specifi-
 
@@ -503,6 +507,12 @@ apposte immediatamente dopo l’elenco degli ingredienti.
 cui all’allegato 6, non provocano allergie o altre reazioni indesiderate, è consentito
 rinunciare alla loro indicazione secondo i capoversi 1, 3 e 5.
 
+7
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
+
 Sezione 5:
 Indicazione quantitativa degli ingredienti
 Art. 12
@@ -520,12 +530,7 @@ c.
 
 messo in evidenza nella caratterizzazione con parole, immagini o rappresentazioni grafiche;
 
-7
-
-817.022.16
 d.
-
-Derrate alimentari e oggetti d’uso
 
 di fondamentale importanza per la caratterizzazione di una derrata alimentare e per la sua distinzione da altri prodotti, con i quali potrebbe essere confusa a causa della sua denominazione o del suo aspetto.
 
@@ -539,7 +544,7 @@ Art. 13
 1 Sulle derrate alimentari deve essere indicato il termine minimo di conservazione.
 2 Nel caso di derrate alimentari che devono essere conservate al freddo secondo
 
-l’articolo 24 dell’ordinanza del DFI del 16 dicembre 201611 sui requisiti igienici o
+l’articolo 24 dell’ordinanza del DFI del 16 dicembre 201612 sui requisiti igienici o
 secondo le prescrizioni termiche specifiche della stessa ordinanza, al posto del
 termine minimo di conservazione deve essere indicata la data di scadenza.
 3 I dettagli concernenti l’indicazione della data, le eccezioni concernenti l’obbligo di
@@ -551,6 +556,17 @@ Art. 14
 1 Qualora le derrate alimentari richiedano determinate condizioni di conservazione o
 
 di utilizzo, queste ultime devono essere indicate.
+
+12
+
+8
+
+RS 817.024.1
+
+Informazioni sulle derrate alimentari. O del DFI
+
+817.022.16
+
 2 Per consentire una conservazione o un utilizzo adeguato delle derrate alimentari
 
 dopo l’apertura della confezione, devono essere indicate, se del caso, le condizioni
@@ -576,15 +592,6 @@ una menzione quale «non ricongelare dopo lo scongelamento».
 5 La temperatura di conservazione può essere indicata all’interno di un pittogramma
 
 integrato da un dato numerico.
-11
-
-8
-
-RS 817.024.1
-
-Informazioni sulle derrate alimentari. O del DFI
-
-817.022.16
 
 Sezione 8: Indicazione del Paese di produzione e dell’origine
 Art. 15
@@ -639,13 +646,19 @@ e le miscele di miele sono considerate derrate alimentari trasformate.
 5 Per i prodotti della pesca catturati in mare, al posto del Paese di produzione deve
 
 essere indicata la zona di pesca secondo l’allegato 4.
+9
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
+
 6 È consentito rinunciare all’indicazione del Paese di produzione, se questo risulta
 
 dalla denominazione specifica o dall’indirizzo secondo l’articolo 3 capoverso 1
 lettera g. Nell’indirizzo devono figurare almeno il Paese, il numero postale d’avviamento e la località.
 7 L’indicazione del Paese di produzione può essere abbreviata qualora sia utilizzata
 
-un’abbreviazione conforme al codice ISO-2 secondo l’elenco dei Paesi per la statistica del commercio estero nella tariffa d’uso12 nella versione del 1° gennaio 2015.
+un’abbreviazione conforme al codice ISO-2 secondo l’elenco dei Paesi per la statistica del commercio estero nella tariffa d’uso13 nella versione del 1° gennaio 2015.
 Sono ammesse abbreviazioni solo per i Paesi riconosciuti dalla Svizzera.
 Art. 16
 
@@ -654,17 +667,6 @@ Indicazione dell’origine degli ingredienti
 1 L’origine di una materia prima secondo l’articolo 15 capoverso 2 che è utilizzata
 
 come ingrediente per la fabbricazione di derrate alimentari deve essere indicata se:
-12
-
-La tariffa d’uso è consultabile o ottenibile presso la Direzione generale delle dogane,
-Monbijoustrasse 40, 3003 Berna.
-
-9
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
-
 a.
 
 la parte di tale ingrediente nel prodotto finito è pari o superiore al 50 per
@@ -679,18 +681,18 @@ un’origine diversa.
 
 Paesi, devono essere indicati tutti i Paesi.
 In deroga al capoverso 1 lettera a, per gli ingredienti di origine animale di cui
-all’articolo 1 ODOA13 la provenienza dell’animale deve essere indicata se è contenuto nel prodotto finito in quantità pari o superiore al 20 per cento in massa.
+all’articolo 1 ODOA14 la provenienza dell’animale deve essere indicata se è contenuto nel prodotto finito in quantità pari o superiore al 20 per cento in massa.
 4 L’indicazione della provenienza di un ingrediente deve figurare nell’elenco degli
 
 ingredienti o nello stesso campo visivo.
-Art. 1714
+Art. 1715
 
 Indicazioni specifiche per la carne e il pesce
 
 1 Per singoli pezzi di carne di bovino devono essere indicati i numeri di autorizza-
 
 zione del macello e del laboratorio di sezionamento nonché il Paese in cui l’animale:
-a.15 è nato; e
+a.16 è nato; e
 b.
 
 ha trascorso la maggior parte della sua esistenza; o
@@ -703,6 +705,14 @@ c.
 
 UE/SEE» oppure «origine: non Svizzera» insieme all’indicazione «macellato in:
 (nome del Paese)» se:
+
+13
+14
+15
+16
+
+10
+
 a.
 
 la carne è stata prodotta al di fuori dell’UE ed è importata in Svizzera per
@@ -711,6 +721,16 @@ l’immissione sul mercato;
 b.
 
 le informazioni di cui al capoverso 1 non sono disponibili.
+
+La tariffa d’uso è consultabile o ottenibile presso la Direzione generale delle dogane,
+Monbijoustrasse 40, 3003 Berna.
+RS 817.022.108
+La correzione del 7 giu. 2017 concerne soltanto il testo francese (RU 2017 3339).
+Correzione del 12 giu. 2018 (RU 2018 2317).
+
+Informazioni sulle derrate alimentari. O del DFI
+
+817.022.16
 
 3 Per singoli pezzi di carne di suino, ovino, caprino e pollame devono essere indicati
 
@@ -728,13 +748,6 @@ ha trascorso la maggior parte della sua esistenza.
 gerata o congelata può recare l’indicazione «allevato al di fuori dell’UE/SEE» o
 «allevato al di fuori della Svizzera» insieme all’indicazione «macellato in: (nome del
 Paese di macellazione dell’animale)» se:
-
-13
-14
-15
-
-10
-
 a.
 
 la carne è stata prodotta al di fuori dell’UE ed è importata in Svizzera per
@@ -743,14 +756,6 @@ l’immissione sul mercato;
 b.
 
 le informazioni di cui al capoverso 3 non sono disponibili.
-
-RS 817.022.108
-La correzione del 7 giu. 2017 concerne soltanto il testo francese (RU 2017 3339).
-Correzione del 12 giu. 2018 (RU 2018 2317).
-
-Informazioni sulle derrate alimentari. O del DFI
-
-817.022.16
 
 5 Se gli animali sono nati, allevati e macellati nello stesso Paese, può essere riportata
 
@@ -771,7 +776,7 @@ essere indicato in «% vol.». Il margine di tolleranza è di più o meno 0,5 pe
 volume.
 2 La determinazione del tenore alcolico è disciplinata nell’ordinanza del 15 febbraio
 
-200616 sugli strumenti di misurazione e dalle disposizioni su di essa basate, emanate
+200617 sugli strumenti di misurazione e dalle disposizioni su di essa basate, emanate
 dal Dipartimento federale di giustizia e polizia.
 
 Sezione 10: Partita
@@ -784,7 +789,15 @@ Principio ed eccezioni
 stabilire la partita alla quale appartengono.
 2 Non è necessario indicare la partita:
 
-16
+17
+
+RS 941.210
+
+11
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
 
 a.
 
@@ -801,14 +814,8 @@ c.
 
 quando il termine minimo di conservazione, la data di scadenza, di imballaggio o di raccolta sono forniti nella caratterizzazione e indicano in modo
 chiaro e nell’ordine almeno il giorno e il mese;
-RS 941.210
 
-11
-
-817.022.16
 d.
-
-Derrate alimentari e oggetti d’uso
 
 sulle porzioni individuali di gelato, se l’indicazione è fornita sull’imballaggio collettivo.
 
@@ -853,8 +860,13 @@ grassi, carboidrati, proteine e sale.
 
 se una derrata alimentare:
 a.
+12
 
 reca un’indicazione nutrizionale o sulla salute;
+
+Informazioni sulle derrate alimentari. O del DFI
+
+817.022.16
 
 b.
 
@@ -863,7 +875,7 @@ reca la dicitura «senza glutine», «con contenuto di glutine molto basso»
 
 c.
 
-è definita nell’ordinanza del DFI del 16 dicembre 201617 sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali
+è definita nell’ordinanza del DFI del 16 dicembre 201618 sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali
 (ODPPE);
 
 d.
@@ -872,17 +884,7 @@ d.
 
 4 Il capoverso 3 si applica anche alle derrate alimentari di cui all’allegato 9.
 
-17
-
-12
-
-RS 817.022.104
-
-Informazioni sulle derrate alimentari. O del DFI
-
 Art. 23
-
-817.022.16
 
 Indicazioni supplementari
 
@@ -944,6 +946,17 @@ nutritivo.
 trascurabili, le informazioni al riguardo possono essere sostituite da un’indicazione
 quale «contiene quantità trascurabili di …». Questa indicazione deve essere riportata
 immediatamente accanto alla dichiarazione del valore nutritivo, ove presente.
+
+18
+
+RS 817.022.104
+
+13
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
+
 3 Un’indicazione indicante che il tenore di sale è dovuto esclusivamente al sodio
 
 naturalmente presente può figurare, ove opportuno, immediatamente accanto alla
@@ -962,11 +975,6 @@ Presentazione della dichiarazione del valore nutritivo
 a.
 
 figurare nello stesso campo visivo;
-13
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
 
 b.
 
@@ -1016,8 +1024,11 @@ possono tuttavia riferirsi alla derrata alimentare preparata a condizione che le
 4 Le indicazioni devono basarsi su valori medi desunti:
 
 a.
+14
 
 dallʼanalisi della derrata alimentare del fabbricante;
+
+Informazioni sulle derrate alimentari. O del DFI
 
 b.
 
@@ -1029,6 +1040,8 @@ dal calcolo in base ai dati generalmente documentati e accettati.
 
 Art. 27
 
+817.022.16
+
 Indicazione per 100 g o 100 ml
 
 1 Il valore energetico e le quantità di sostanze nutritive devono essere indicati per
@@ -1038,13 +1051,6 @@ Indicazione per 100 g o 100 ml
 
 delle quantità di riferimento stabilite nellʼallegato 10 parte A numero 1 per 100 g o
 100 ml.
-
-14
-
-Informazioni sulle derrate alimentari. O del DFI
-
-817.022.16
-
 3 Il valore energetico e le quantità di sostanze nutritive, diverse dalle vitamine e dai
 
 sali minerali, possono essere espressi anche in percentuale delle quantità di riferimento stabilite nellʼallegato 10 parte B per 100 g o 100 ml.
@@ -1089,6 +1095,12 @@ Disposizioni generali concernenti le indicazioni nutrizionali
 1 Le indicazioni nutrizionali sono indicazioni di natura linguistica o grafica, compre-
 
 si elementi grafici o simboli di qualsiasi forma, che spiegano, suggeriscono o sottintendono che una derrata alimentare ha particolari proprietà nutrizionali benefiche.
+15
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
+
 2 Una derrata alimentare possiede particolari proprietà nutrizionali benefiche:
 
 a.
@@ -1103,12 +1115,7 @@ in base alle sostanze nutritive o ad altre sostanze contenute nella derrata alim
 sulla base di prove scientifiche universalmente riconosciute, l’effetto
 nutrizionale o fisiologico indicato; o
 
-15
-
-817.022.16
 c.
-
-Derrate alimentari e oggetti d’uso
 
 in base al fatto che determinate sostanze nutritive o altre sostanze non sono
 contenute nella derrata alimentare o lo sono in proporzioni ridotte o accresciute.
@@ -1159,6 +1166,12 @@ un’autorizzazione dell’Ufficio federale della sicurezza alimentare e di vete
 
 altro tipo per la crescita, lo sviluppo e le funzioni dell’organismo o alle funzioni
 psicologiche e comportamentali oppure ancora alle proprietà dimagranti, di controllo
+16
+
+Informazioni sulle derrate alimentari. O del DFI
+
+817.022.16
+
 del peso, di riduzione dello stimolo della fame, di aumento del senso di sazietà o di
 diminuzione dell’apporto calorico.
 Art. 32
@@ -1171,12 +1184,6 @@ domanda di autorizzazione per un’indicazione sulla salute non elencata
 nell’allegato 14 deve essere presentata all’USAV in una lingua ufficiale della Confederazione o in inglese.
 
 2 Deve contenere le indicazioni seguenti:
-
-16
-
-Informazioni sulle derrate alimentari. O del DFI
-
-817.022.16
 
 a.
 
@@ -1234,7 +1241,12 @@ d.
 un’adeguata avvertenza per i prodotti che potrebbero presentare un rischio
 per la salute se consumati in quantità eccessive;
 
+17
+
+817.022.16
 e.
+
+Derrate alimentari e oggetti d’uso
 
 una dichiarazione secondo cui la malattia a cui fa riferimento l’indicazione è
 causata da più fattori di rischio e che dalla modifica di uno di questi fattori
@@ -1247,12 +1259,6 @@ un rischio di malattia).
 
 tare per la salute in generale o per il benessere derivante dallo stato di salute sono
 ammessi soltanto se associati a:
-17
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
-
 a.
 
 un’indicazione sulla salute autorizzata secondo l’articolo 31 capoverso 3;
@@ -1287,6 +1293,8 @@ e sulla salute
 
 1 Le indicazioni nutrizionali e sulla salute:
 
+18
+
 a.
 
 devono essere facilmente comprensibili;
@@ -1319,7 +1327,11 @@ h.
 
 non devono affermare, suggerire o sottintendere che un’alimentazione equilibrata e variata non possa in generale fornire le necessarie quantità di sostanze nutritive;
 
+Informazioni sulle derrate alimentari. O del DFI
+
 i.
+
+817.022.16
 
 non devono fare riferimento, con il testo scritto o con rappresentazioni figurative, grafiche o simboliche, a cambiamenti delle funzioni corporee che potrebbero suscitare timori nel consumatore.
 
@@ -1328,14 +1340,8 @@ non devono fare riferimento, con il testo scritto o con rappresentazioni figurat
 nutritiva o di un’altra sostanza con un effetto nutrizionale o fisiologico (altra sostanza) sono ammesse soltanto se:
 a.
 
-18
-
 la sostanza nutritiva o l’altra sostanza sono presenti nel prodotto finito in
 quantità significativa o tale da produrre, secondo prove scientifiche riconosciute, l’effetto nutrizionale o fisiologico indicato;
-
-Informazioni sulle derrate alimentari. O del DFI
-
-817.022.16
 
 b.
 
@@ -1375,6 +1381,12 @@ articoli 3–7 ODerr.
 
 sorgente.
 
+19
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
+
 Sezione 13: Marchio d’identificazione
 Art. 36
 
@@ -1382,25 +1394,12 @@ Principio ed eccezioni
 
 1 Alle derrate alimentari di origine animale sprovviste di un bollo di idoneità al
 
-consumo secondo l’articolo 8 dell’ordinanza del DFI del 23 novembre 200518 concernente l’igiene nella macellazione, deve essere apposto un marchio d’identificazione; fanno eccezione le derrate alimentari di origine animale che provengono da
+consumo secondo l’articolo 8 dell’ordinanza del DFI del 23 novembre 200519 concernente l’igiene nella macellazione, deve essere apposto un marchio d’identificazione; fanno eccezione le derrate alimentari di origine animale che provengono da
 unʼazienda non sottoposta ad autorizzazione secondo lʼarticolo 21 capoverso 2
 ODerr.
 2 Sugli imballaggi di uova non è necessario apporre un marchio di identificazione se
 
-è apposto il codice di un centro d’imballaggio secondo l’allegato VII parte VI sezione III del regolamento (UE) n. 1308/201319.
-18
-19
-
-RS 817.190.1
-Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre
-2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i re-
-
-19
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
-
+è apposto il codice di un centro d’imballaggio secondo l’allegato VII parte VI sezione III del regolamento (UE) n. 1308/201320.
 3 Il bollo di idoneità al consumo può essere rimosso dalla carne solo se questa è fatta
 
 a pezzi, trasformata o elaborata in altra maniera.
@@ -1434,10 +1433,25 @@ Art. 37
 Indicazioni necessarie
 
 Il marchio d’identificazione deve contenere:
+19
+20
+
+20
+
+RS 817.190.1
+Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre
+2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007 del
+Consiglio, GU L 347 del 20.12.2013, pag. 671, modificato da ultimo dal regolamento
+(UE) n. 2016/1614, GU L 242 del 9.9.2016, pag. 15.
+
+Informazioni sulle derrate alimentari. O del DFI
+
+817.022.16
+
 a.
 
 il nome del Paese in cui si trova l’azienda, per intero o abbreviato, conformemente all’allegato II lettera b numero 6 del regolamento (CE) n.
-853/200420;
+853/200421;
 
 b.
 
@@ -1456,22 +1470,6 @@ l’azienda di produzione.
 
 te. Se è apposto in un’azienda situata in Svizzera o nellʼUE, deve essere di forma
 ovale.
-
-20
-
-20
-
-golamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007 del
-Consiglio, GU L 347 del 20.12.2013, pag. 671, modificato da ultimo dal regolamento
-(UE) n. 2016/1614, GU L 242 del 9.9.2016, pag. 15.
-Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile
-2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale, GU L 139 del 30.04.2004, pag. 55, modificato da ultimo dal regolamento (UE)
-n. 2016/355, GU L 67 del 12.03.2016, pag. 22.
-
-Informazioni sulle derrate alimentari. O del DFI
-
-817.022.16
-
 3 Nel caso degli imballaggi contenenti carne a pezzi o sottoprodotti secondari della
 
 macellazione, il marchio d’identificazione deve essere fissato o stampato sull’imballaggio in modo che sia distrutto al momento dell’apertura. Ciò non è necessario
@@ -1488,7 +1486,7 @@ un nuovo marchio d’identificazione; quest’ultimo deve recare il numero di au
 6 Quando il marchio d’identificazione è apposto direttamente sui prodotti, i colori
 
 utilizzati devono essere ammessi secondo l’allegato 1 lettera a dell’ordinanza del
-DFI del 25 novembre 201321 sugli additivi ammessi nelle derrate alimentari.
+DFI del 25 novembre 201322 sugli additivi ammessi nelle derrate alimentari.
 
 Capitolo 3: Informazioni volontarie sulle derrate alimentari
 Art. 39
@@ -1501,13 +1499,25 @@ disponibile per le indicazioni obbligatorie.
 2 Se le informazioni sulle derrate alimentari di cui all’articolo 3 sono fornite su base
 
 volontaria, devono soddisfare i requisiti in materia.
+21
+
+22
+
+Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile
+2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale, GU L 139 del 30.04.2004, pag. 55, modificato da ultimo dal regolamento (UE)
+n. 2016/355, GU L 67 del 12.03.2016, pag. 22.
+RS 817.022.31
+
+21
+
+817.022.16
 Art. 40
+
+Derrate alimentari e oggetti d’uso
 
 «Vegetariano» o «vegetaliano»
 
 1 Le derrate alimentari possono recare le seguenti designazioni:
-
-21
 
 a.
 
@@ -1530,14 +1540,6 @@ latte, componenti del latte o miele;
 d.
 
 «vegano» o «vegetaliano», se non contengono ingredienti di origine animale.
-
-RS 817.022.31
-
-21
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
 
 2 Le derrate alimentari o gli ingredienti che sono fabbricati impiegando sostanze
 
@@ -1575,7 +1577,13 @@ sostituire gli ingredienti contenenti glutine con altri ingredienti che ne sono 
 5 È vietato fornire le informazioni di cui ai capoversi 1–4 sugli alimenti per lattanti e
 
 su quelli di proseguimento.
+22
+
+Informazioni sulle derrate alimentari. O del DFI
+
 Art. 42
+
+817.022.16
 
 Informazioni sulle derrate alimentari povere o prive di lattosio
 
@@ -1595,26 +1603,20 @@ non supera 2 g per 100 g di sostanza secca.
 consumo contiene meno di 0,1 g di lattosio per 100 g o 100 ml. Per gli integratori
 alimentari tale quantità si applica a una dose giornaliera.
 
-22
-
-Informazioni sulle derrate alimentari. O del DFI
-
-817.022.16
-
 Capitolo 4: Adeguamento degli allegati
 Art. 43
 1 L’USAV adegua gli allegati allo stato attuale della scienza e della tecnica nonché
 al diritto dei principali partner commerciali della Svizzera.
 2 Può stabilire disposizioni transitorie.
 3 Per quanto riguarda l’adeguamento degli allegati 13 e 14, tiene conto del registro
-comunitario di cui all’articolo 20 del regolamento (CE) n. 1924/200622.
+comunitario di cui all’articolo 20 del regolamento (CE) n. 1924/200623.
 
 Capitolo 5: Disposizioni finali
 Art. 44
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 23 novembre 200523 sulla caratterizzazione e la pubblicità
+L’ordinanza del DFI del 23 novembre 200524 sulla caratterizzazione e la pubblicità
 delle derrate alimentari è abrogata.
 Art. 45
 
@@ -1626,15 +1628,10 @@ mercato ancora fino al 19 gennaio 2022 secondo il diritto concernente i marchi
 commerciali o i nomi di produttori in vigore prima del 7 marzo 2008. Dopo il
 19 gennaio 2022 tali prodotti possono essere venduti ai consumatori secondo il
 diritto anteriore fino a esaurimento delle scorte.
-Art. 46
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° maggio 2017.
-
-22
 
 23
+
+24
 
 Regolamento (UE) n. 1924/2006 del Parlamento europeo e del Consiglio, del 20 dicembre
 2006, relativo alle indicazioni nutrizionali e sulla salute fornite sui prodotti alimentari,
@@ -1646,9 +1643,19 @@ n. 1047/2012, GU L 310 del 9.11.2012, pag. 36.
 23
 
 817.022.16
+Art. 46
 
 Derrate alimentari e oggetti d’uso
 
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° maggio 2017.
+
+24
+
+Informazioni sulle derrate alimentari. O del DFI
+
+817.022.16
 Allegato 1
 (art. 2 e 6 cpv. 1)
 
@@ -1710,13 +1717,13 @@ Sostanza nutritiva: grassi, carboidrati, fibre, proteine, sale nonché vitamine 
 sali minerali elencati nell’allegato 10 parte A numero 1 della presente ordinanza nonché sostanze che appartengono o sono componenti di una di tali
 categorie;
 
-24
-
-Informazioni sulle derrate alimentari. O del DFI
-
-9.
+25
 
 817.022.16
+
+Derrate alimentari e oggetti d’uso
+
+9.
 
 Dichiarazione del valore nutritivo o caratterizzazione del valore nutritivo:
 informazioni indicanti:
@@ -1801,11 +1808,12 @@ azoto totale (secondo Kjeldahl) × 6,25.
 
 Sale: il contenuto equivalente di sale calcolato mediante la formula: sale =
 sodio × 2,5.
-25
+
+26
+
+Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
-
-Derrate alimentari e oggetti d’uso
 
 21.
 
@@ -1822,13 +1830,13 @@ M.
 
 Frumento: tutte le specie di Triticum.
 
-26
+27
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
-Allegato 224
+Allegato 225
 (art. 3 cpv. 1 lett. q e cpv. 4)
 
 Derrate alimentari la cui caratterizzazione deve contenere
@@ -1875,15 +1883,15 @@ della presente ordinanza.
 Per quanto concerne i prodotti e le preparazioni a base di carne nonché i
 prodotti della pesca contenenti proteine aggiunte in quanto tali, incluse quelle idrolizzate, di diversa origine animale, la denominazione specifica della
 
-24
+25
+
+28
 
 Aggiornata dalla correzione del 12 giu. 2018 (RU 2018 2317).
 
-27
-
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 derrata alimentare deve recare la dicitura della presenza di tali proteine e della loro origine.
 6.
@@ -1914,7 +1922,7 @@ Derrate alimentari imballate in determinati gas
 
 «Confezionato in atmosfera protettiva»
 1.1 Derrate alimentari la cui conservazione è stata prolungata mediante
-gas di imballaggio ammessi dal regolamento (CE) n. 1333/200825
+gas di imballaggio ammessi dal regolamento (CE) n. 1333/200826
 2
 
 Derrate alimentari contenenti edulcoranti
@@ -1937,19 +1945,19 @@ me/sale di aspartame-acesulfame
 «contiene aspartame (una fonte di fenilalanina)» quando l’aspartame/sale di
 aspartame-acesulfame figura nell’elenco
 degli ingredienti soltanto mediante
-25
-
-28
+26
 
 Regolamento (UE) n. 1333/2008 del Parlamento europeo e del Consiglio, del 16 dicembre
 2008, relativo agli additivi alimentari, GU L 354 del 31.12.2008, pag. 16; modificato da
 ultimo dal regolamento (UE) n. 2016/691, GU L 120 del 5.5.2016, pag. 4.
 
+29
+
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
-
 Tipo o categoria di derrata alimentare
+
+Derrate alimentari e oggetti d’uso
 
 Indicazione/avvertenza
 
@@ -1991,15 +1999,15 @@ o superiore a 50 mg/l oppure nel ca- la dicitura deve accompagnare la denominazi
 so di bevande con un tenore alcolico superiore all’1,2 per cento
 in volume, di almeno 300 mg/l
 
-29
+30
 
 817.022.16
+
+Informazioni sulle derrate alimentari. O del DFI
 
 Tipo o categoria di derrata alimentare
 
 4
-
-Derrate alimentari e oggetti d’uso
 
 Indicazione/avvertenza
 
@@ -2048,13 +2056,13 @@ vegetali liberi in 100 g o 100 ml di
 derrata alimentare) deve essere dichiarato nell’elenco degli ingredienti;
 (3) dicitura che segnala che il prodotto
 è destinato esclusivamente alle persone
-che intendono ridurre i livelli di coleste30
+che intendono ridurre i livelli di coleste31
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
-
 Tipo o categoria di derrata alimentare
+
+Derrate alimentari e oggetti d’uso
 
 Indicazione/avvertenza
 
@@ -2092,44 +2100,35 @@ non trasformati a base di pesce conge- congelamento per i prodotti congelati
 lati
 più di una volta.
 
-31
+32
+
+Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
-
-Derrate alimentari e oggetti d’uso
-
 Allegato 3
 (art. 4 cpv. 3)
 
 Definizione di altezza della X
 
 Legenda
-1
-2
-3
-4
-5
-6
-7
+1 Linea ascendente
+2 Linea della maiuscola
+3 Linea mediana
+4 Linea di base
+5 Linea discendente
+6 Altezza della x
+7 Corpo del carattere
 
-32
-
-Linea ascendente
-Linea della maiuscola
-Linea mediana
-Linea di base
-Linea discendente
-Altezza della x
-Corpo del carattere
+33
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Allegato 4
-(art. 5 cpv. 126 lett. b n. 2 e 15 cpv. 5)
+(art. 5 cpv. 127 lett. b n. 2 e 15 cpv. 5)
 
-Zone di pesca FAO27
+Zone di pesca FAO28
 Zona di pesca
 
 Definizione della zona
@@ -2218,21 +2217,21 @@ Oceano Pacifico Antartico
 
 Zona FAO n. 88
 
-26
 27
+28
+
+34
 
 Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2017.
 FAO = Food and Agriculture Organisation of the United Nations (Organizzazione per
 l’alimentazione e l’agricoltura delle Nazioni Unite)
 
-33
-
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
-Allegato 528
+Allegato 529
 (art. 8 cpv. 5)
 
 Indicazione e denominazione degli ingredienti
@@ -2275,8 +2274,8 @@ concentrazione o della disidratazione.
 
 Ingredienti utilizzati in derrate alimen- Possono essere indicati secondo l’ordine
 tari concentrate o disidratate che sono delle proporzioni nel prodotto ricostituidestinate a essere ricostituite mediante to, purché l’elenco degli ingredienti sia
-accompagnato da diciture quali «ingrel’aggiunta di acqua
-dienti del prodotto ricostituito» o «ingredienti del prodotto pronto al consumo».
+l’aggiunta di acqua
+accompagnato da diciture quali «ingredienti del prodotto ricostituito» o «ingredienti del prodotto pronto al consumo».
 
 4.
 
@@ -2285,11 +2284,10 @@ dei quali predomina in modo significativo in termini di peso, utilizzati
 in una miscela come ingredienti
 di una derrata alimentare in proporzioni potenzialmente variabili
 
-28
+29
 
-Aggiornata dalla correzione del 12 giu. 2018 (RU 2018 2317).
-
-34
+Aggiornata dalle correzioni del 12 giu. 2018 (RU 2018 2317) e dal 19 nov. 2019
+(RU 2019 3683).
 
 Possono figurare nell’elenco degli
 ingredienti con la denominazione di
@@ -2300,11 +2298,13 @@ funghi presenti. In questi casi la miscela
 è indicata nell’elenco degli ingredienti,
 conformemente all’articolo 8 capoverso
 
+35
+
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
-
 Denominazione della categoria
+
+Derrate alimentari e oggetti d’uso
 
 Designazione
 
@@ -2345,6 +2345,8 @@ nell’allegato 6.
 
 Oli raffinati di origine vegetale
 
+36
+
 Possono essere raggruppati nell’elenco
 degli ingredienti sotto la denominazione
 di «oli vegetali», immediatamente
@@ -2355,9 +2357,15 @@ parzialmente idrogenato», a seconda dei
 casi, deve accompagnare l’indicazione
 di un olio idrogenato.
 
-9.
+817.022.16
 
-Grassi raffinati di origine vegetale
+Informazioni sulle derrate alimentari. O del DFI
+
+Denominazione della categoria
+
+Designazione
+
+9.
 
 Possono essere raggruppati nell’elenco
 degli ingredienti sotto la designazione
@@ -2369,17 +2377,9 @@ degli ingredienti sulla base del loro peso
 complessivo. L’espressione «totalmente
 o parzialmente idrogenato», a seconda
 dei casi, deve accompagnare
-35
-
-817.022.16
-
-Denominazione della categoria
-
-Derrate alimentari e oggetti d’uso
-
-Designazione
-
 l’indicazione di un grasso idrogenato.
+
+Grassi raffinati di origine vegetale
 
 Parte B
 Ingredienti designati con la denominazione di una categoria piuttosto
@@ -2427,6 +2427,16 @@ per via fisica o enzimatica
 
 «Amido(i)/fecola(e)»
 
+37
+
+817.022.16
+
+Denominazione della categoria
+
+Derrate alimentari e oggetti d’uso
+
+Designazione
+
 5.
 
 «Pesce(i)»
@@ -2439,20 +2449,9 @@ di un’altra derrata alimentare, purché la denominazione e la presentazione di
 Qualsiasi specie di formaggio quan- «Formaggio(i)»
 do il formaggio o una miscela
 di formaggi costituisce un ingrediente di un’altra derrata alimentare,
-purché la denominazione e la presenta-
-
-36
-
-817.022.16
-
-Informazioni sulle derrate alimentari. O del DFI
-
-Denominazione della categoria
-
-Designazione
-
-zione di quest’ultima non facciano riferimento a una precisa specie
+purché la denominazione e la presentazione di quest’ultima non facciano riferimento a una precisa specie
 di formaggio
+
 7.
 
 Tutte le spezie che non superino
@@ -2467,8 +2466,8 @@ peso del prodotto «Pianta(e) aromatica(che)» o «miscela di piante aromatiche�
 
 9.
 
-«Gomma base»
 Qualsiasi preparazione di gomma
+«Gomma base»
 utilizzata nella fabbricazione della
 gomma base per le gomme da masticare
 
@@ -2502,6 +2501,12 @@ di torsione o raffinato
 
 «Vino»
 
+38
+
+Informazioni sulle derrate alimentari. O del DFI
+
+817.022.16
+
 Parte C – Ingredienti designati con la categoria funzionale seguita
 dalla denominazione singola o dal numero E
 1.
@@ -2514,32 +2519,25 @@ Antiossidanti
 Coloranti
 Addensanti
 Conservanti
-
-37
-
-817.022.16
 Agenti antiagglomeranti
-Agenti antischiumogeni
-Agenti di carica
-Agenti di resistenza
-Agenti di rivestimento
-Agenti di trattamento della farina
-Agenti lievitanti
-Agenti schiumogeni
-Amidi modificati30
-Acidificanti
-
-Derrate alimentari e oggetti d’uso
-
 Correttori di acidità
+Agenti antischiumogeni
 Edulcoranti
+Agenti di carica
 Emulsionanti
+Agenti di resistenza
 Esaltatori di sapidità
+Agenti di rivestimento
 Gas propulsore
+Agenti di trattamento della farina
 Gelificanti
-Sali di fusione29
+Agenti lievitanti
+Sali di fusione30
+Agenti schiumogeni
 Sequestranti
+Amidi modificati31
 Stabilizzanti
+Acidificanti
 Umidificanti
 
 Parte D
@@ -2552,7 +2550,7 @@ Gli aromi devono essere designati con i termini:
 
 «aroma(i)» oppure con una denominazione più specifica o una descrizione
 dell’aroma se il componente aromatizzante contiene aromi ai sensi
-dell’articolo 2 capoverso 1 lettere b–h dell’ordinanza del DFI del 16 dicembre 201631 sugli aromi;
+dell’articolo 2 capoverso 1 lettere b–h dell’ordinanza del DFI del 16 dicembre 201632 sugli aromi;
 
 1.2
 
@@ -2567,7 +2565,20 @@ un aroma di affumicatura alle derrate alimentari.
 Il termine «naturale» è utilizzato per descrivere aromi conformi all’articolo
 10 dell’ordinanza del DFI sugli aromi.
 
+30
+31
+32
+
+Soltanto per i formaggi fusi o i prodotti a base di formaggio fuso.
+L’indicazione della denominazione singola o del numero E non è necessaria.
+RS 817.022.41
+
+39
+
+817.022.16
 3.
+
+Derrate alimentari e oggetti d’uso
 
 La chinina o la caffeina utilizzate come aromi nella fabbricazione o nella
 preparazione di derrate alimentari devono essere riportate nell’elenco degli
@@ -2578,26 +2589,12 @@ Parte E
 Designazione degli ingredienti composti
 1.
 
-29
-30
-31
-
-38
-
 Un ingrediente composto può figurare nell’elenco degli ingredienti sotto la
 sua denominazione specifica in rapporto al suo peso, purché quest’ultima sia
 immediatamente seguita dalla composizione di tale ingrediente. Per quanto
-
-Soltanto per i formaggi fusi o i prodotti a base di formaggio fuso.
-L’indicazione della categoria funzionale o del numero E non è necessaria.
-RS 817.022.41
-
-Informazioni sulle derrate alimentari. O del DFI
-
-817.022.16
-
 concerne gli additivi devono essere indicati solo quelli che hanno ancora
 tecnologicamente effetto sul prodotto finale. È fatto salvo l’articolo 10.
+
 2.
 
 L’elenco degli ingredienti previsto per gli ingredienti composti non è obbligatorio quando:
@@ -2616,11 +2613,11 @@ salvi l’articolo 9 capoverso 2 lettere a–d per gli additivi e l’articolo 1
 
 l’ingrediente composto è una derrata alimentare per la quale non è necessario un elenco degli ingredienti.
 
-39
+40
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Allegato 6
 (art. 10 e 11 cpv. 1–3 e 9)
@@ -2714,12 +2711,11 @@ lattiolo;
 
 frutta a guscio o noci: mandorle (Amygdalus communis L.), nocciole (Corylus avellana), noci comuni (Juglans regia), noci di anacardi (Anacardium
 occidentale), noci di pecan (Carya illinoiesis [Wangenh.] K. Koch), noci del
-
-40
-
-Informazioni sulle derrate alimentari. O del DFI
+41
 
 817.022.16
+
+Derrate alimentari e oggetti d’uso
 
 Brasile (Bertholletia excelsa), pistacchi (Pistacia vera), macadamia o noci
 del Queensland (Macadamia ternifolia) e prodotti derivati, tranne frutta a
@@ -2750,12 +2746,11 @@ lupini e prodotti a base di lupini;
 
 molluschi e prodotti a base di molluschi.
 
-41
+42
+
+Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
-
-Derrate alimentari e oggetti d’uso
-
 Allegato 7
 (art. 12 cpv. 2)
 
@@ -2825,11 +2820,11 @@ tale quantità o la quantità complessiva di tutti gli ingredienti menzionata ne
 peso dell’ingrediente o degli ingredienti utilizzati per fabbricare 100 g di
 prodotto finito;
 
-42
-
-Informazioni sulle derrate alimentari. O del DFI
+43
 
 817.022.16
+
+Derrate alimentari e oggetti d’uso
 
 4.2
 
@@ -2848,12 +2843,11 @@ la quantità degli ingredienti impiegati nelle derrate alimentari concentrate o
 disidratate da ricostituirsi mediante l’aggiunta di acqua, può essere indicata
 sulla base della loro proporzione ponderale nel prodotto ricostituito.
 
-43
+44
+
+Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
-
-Derrate alimentari e oggetti d’uso
-
 Allegato 8
 (art. 13 cpv. 3)
 
@@ -2902,17 +2896,15 @@ normalmente consumati entro le ventiquattro ore successive alla fabbricazione,
 e. aceti,
 f. sale da cucina,
 g. sorte di zuccheri allo stato solido,
-
-44
-
-Informazioni sulle derrate alimentari. O del DFI
-
-h.
-i.
+h. prodotti di confetteria consistenti quasi unicamente in zuccheri con
+sostanze aromatizzanti o coloranti,
+45
 
 817.022.16
+i.
 
-prodotti di confetteria consistenti quasi unicamente in zuccheri con sostanze aromatizzanti o coloranti,
+Derrate alimentari e oggetti d’uso
+
 gomme da masticare e prodotti analoghi da masticare;
 
 1.5
@@ -2967,11 +2959,11 @@ b. dall’indicazione del punto in cui essa figura nella caratterizzazione;
 
 la data comprende, nell’ordine e in forma chiara, il giorno, il mese e l’anno.
 
-45
+46
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Allegato 9
 (art. 21 cpv. 1 e 2 e 22 cpv. 4)
@@ -3069,12 +3061,11 @@ le bevande con un tenore alcolico superiore allʼ1,2 per cento in volume;
 21.
 
 le derrate alimentari immesse sfuse sul mercato.
-
-46
+47
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Allegato 10
 (art. 23 cpv. 1 lett. f, 27 cpv. 2 e 3, 28 cpv. 2 e 29 cpv. 1 lett. b n. 1)
@@ -3212,11 +3203,11 @@ il 7,5 per cento dei valori nutritivi di riferimento secondo il numero 1 per
 il 15 per cento dei valori nutritivi di riferimento secondo il numero 1 per
 porzione se l’imballaggio contiene una sola porzione.
 
-47
+48
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Parte B
 Quantità di riferimento per adulti per il consumo giornaliero
@@ -3254,11 +3245,11 @@ Sale
 
 6g
 
-48
+49
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Allegato 11
 (art. 25 cpv. 1 lett. b e 26 cpv. 2)
@@ -3311,12 +3302,11 @@ Vitamine e sali minerali
 le unità di misura indicate nell’allegato 10
 parte A numero 1
 
-49
+50
+
+Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
-
-Derrate alimentari e oggetti d’uso
-
 Allegato 12
 (art. 26 cpv. 1)
 
@@ -3359,12 +3349,13 @@ Eritritolo
 
 0 kJ/g = 0 kcal/g
 
-50
-
-Informazioni sulle derrate alimentari. O del DFI
+51
 
 817.022.16
-Allegato 1332
+
+Derrate alimentari e oggetti d’uso
+
+Allegato 1333
 (art. 29 cpv. 3)
 
 Indicazioni nutrizionali e condizioni per la loro applicazione
@@ -3425,15 +3416,15 @@ solo se il prodotto contiene non più di:
 1,5 g di grassi/100 ml nel caso dei liquidi; nel caso del latte parzialmente
 scremato 1,8 g di grassi per 100 ml.
 
-32
+33
+
+52
 
 Aggiornato dalla correzione del 20 ago. 2019 (RU 2019 2627).
 
-51
+Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
-
-Derrate alimentari e oggetti d’uso
 
 5
 
@@ -3495,11 +3486,11 @@ Ad alto contenuto di grassi insaturi
 Lʼindicazione che una derrata alimentare è ad alto contenuto di grassi insaturi e ogni
 altra indicazione che può avere lo stesso significato per il consumatore sono consentite solo se almeno il 70 per cento degli acidi grassi presenti nel prodotto derivano
 
-52
-
-Informazioni sulle derrate alimentari. O del DFI
+53
 
 817.022.16
+
+Derrate alimentari e oggetti d’uso
 
 dai grassi insaturi e a condizione che i grassi insaturi apportino oltre il 20 per cento
 del valore energetico del prodotto.
@@ -3553,13 +3544,13 @@ Lʼindicazione che una derrata alimentare è senza transacidi grassi e ogni altr
 la somma degli acidi grassi saturi e dei transacidi grassi non supera 0,1 g/100 g o
 100 ml.
 
-53
+54
 
-817.022.16
+Informazioni sulle derrate alimentari. O del DFI
 
 15
 
-Derrate alimentari e oggetti d’uso
+817.022.16
 
 A basso contenuto di colesterolo
 
@@ -3620,11 +3611,11 @@ o ogni altra derrata alimentare utilizzata per le sue proprietà dolcificanti.
 Se la derrata alimentare contiene naturalmente zuccheri, sullʼetichetta deve
 figurare la dicitura seguente: «contiene naturalmente zuccheri» oppure «contiene naturalmente sorte di zuccheri».
 
-54
-
-Informazioni sulle derrate alimentari. O del DFI
+55
 
 817.022.16
+
+Derrate alimentari e oggetti d’uso
 
 20
 
@@ -3639,7 +3630,7 @@ o un valore equivalente di sale, per 100 g o 100 ml.
 20.2
 
 Nel caso di acque diverse da quelle minerali naturali e di sorgente secondo
-gli articoli 5 e 12 dell’ordinanza del DFI del 16 dicembre 201633 sulle bevande, questo valore non deve superare 2 mg di sodio per 100 ml.
+gli articoli 5 e 12 dell’ordinanza del DFI del 16 dicembre 201634 sulle bevande, questo valore non deve superare 2 mg di sodio per 100 ml.
 
 20.3
 
@@ -3685,17 +3676,17 @@ altra indicazione che può avere lo stesso significato per il consumatore sono c
 al quale sia stato aggiunto sodio o sale e se il prodotto non contiene più di 0,12 g di
 sodio o un valore equivalente di sale per 100 g o 100 ml.
 
-33
+34
+
+56
 
 RS 817.022.12
 
-55
-
-817.022.16
+Informazioni sulle derrate alimentari. O del DFI
 
 24
 
-Derrate alimentari e oggetti d’uso
+817.022.16
 
 Fonte di fibre
 
@@ -3748,13 +3739,13 @@ minerali di cui allʼarticolo 23 capoverso 1 lettera f e ogni altra indicazione 
 avere lo stesso significato per il consumatore sono consentite solo se il prodotto
 contiene almeno il doppio della quantità significativa secondo lʼallegato 10.
 
-56
+57
 
-Informazioni sulle derrate alimentari. O del DFI
+817.022.16
 
 30
 
-817.022.16
+Derrate alimentari e oggetti d’uso
 
 «Contiene» [nome della sostanza nutritiva o di altro tipo]
 
@@ -3811,11 +3802,11 @@ Lʼindicazione «a tasso ridotto di zuccheri» e ogni altra indicazione che può
 avere lo stesso significato per il consumatore sono consentite solo se il valore energetico del prodotto riportante lʼindicazione è pari o inferiore al valore
 energetico di un prodotto analogo.
 
-57
+58
+
+Informazioni sulle derrate alimentari. O del DFI
 
 817.022.16
-
-Derrate alimentari e oggetti d’uso
 
 33
 
@@ -3854,20 +3845,20 @@ b. non supera 1 g per 100 g di sostanza secca.
 35.2
 
 A differenza delle paste alimentari di cui agli articoli 70–72 dell’ordinanza
-del DFI del 16 dicembre 201634 concernente le derrate alimentari di origine
+del DFI del 16 dicembre 201635 concernente le derrate alimentari di origine
 vegetale, i funghi e il sale commestibile, le paste alimentari povere di proteine possono contenere anche una percentuale variabile di amido o fecola.
 
-34
-
-58
+35
 
 RS 817.022.17
 
+59
+
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
-Allegato 14
+Allegato 1436
 (art. 31 cpv. 2 e 3, 32 cpv. 1, 33 e 34 cpv. 2 lett. b)
 
 Indicazioni sulla salute ammesse per le derrate alimentari, i componenti, i costituenti e le categorie di derrate
@@ -3877,9 +3868,9 @@ componenti, costituenti,
 categorie di derrate
 alimentari
 
--ciclodestrina
-
 Indicazione
+
+-ciclodestrina
 
 Condizioni per lʼimpiego
 
@@ -3906,13 +3897,17 @@ co (LA)
 -linolenico (ALA) e con lʼassunzione quotidiana di 10 g
 di acido linoleico (LA).
 
-59
+36
+
+60
+
+Aggiornato dalla correzione del 19 nov. 2019 (RU 2019 3683).
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -3947,10 +3942,10 @@ consumatore che lʼeffetto benefico si ottiene con
 lʼassunzione giornaliera di 250 mg di HPMC.
 Questa indicazione può essere impiegata solo per una
 L’indicazione non va utilizzata
-derrata alimentare che fornisce un apporto giornaliero
 per derrate alimentari destinate ai
-di 2 g di DHA e di EPA e che contiene DHA in combambini.
-binazione con acido eicosapentaenoico (EPA). L’indicazione deve essere accompagnata dall’informazione
+derrata alimentare che fornisce un apporto giornaliero
+bambini.
+di 2 g di DHA e di EPA e che contiene DHA in combinazione con acido eicosapentaenoico (EPA). L’indicazione deve essere accompagnata dall’informazione
 al consumatore che l’effetto benefico si ottiene
 con l’assunzione giornaliera di 2 g di DHA.
 Il consumatore deve essere inoltre informato di non
@@ -3966,13 +3961,13 @@ Lʼindicazione può essere usata solo per derrate alimentari
 che danno un apporto giornaliero di almeno 200 mg di
 DHA.
 
-60
+61
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4018,11 +4013,11 @@ Il consumatore deve essere inoltre informato di non
 superare il livello di assunzione giornaliera supplementare di 5 g di combinazioni di EPA e di DHA combinati
 allorché l’indicazione è utilizzata per integratori alimentari e/o derrate alimentari arricchiti.
 
-61
+62
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4053,7 +4048,7 @@ La sostituzione nella dieta dei grassi saturi
 con grassi insaturi contribuisce al mantenimento di livelli normali di colesterolo nel
 sangue. Lʼacido oleico è un grasso insaturo.
 
-62
+63
 
 Condizioni per lʼimpiego
 
@@ -4089,7 +4084,7 @@ ordinanza.
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4111,9 +4106,9 @@ Acido pantotenico
 
 Acqua
 
-35
+37
 
-63
+64
 
 RS 817.022.11
 
@@ -4143,14 +4138,14 @@ sotto qualunque forma.
 Restrizioni/avvertenze
 
 Lʼindicazione può essere utilizzata solo per le acque che soddisfano i requisiti dellʼordinanza del
-DFI del 16 dicembre 201635
+DFI del 16 dicembre 201637
 sull’acqua potabile e sulle acque
 per piscine e docce accessibili al
 pubblico.
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4188,9 +4183,14 @@ di amido lentamente digeribile.
 
 Amido resistente
 
-36
+Arabinoxilano
+(AX), fabbricato
+dall’endosperma
+del frumento
 
-64
+38
+
+65
 
 L’indicazione può essere impiegata solo per derrate
 alimentari nelle quali i carboidrati digeribili forniscono
@@ -4199,43 +4199,55 @@ almeno il 55 per cento di tali carboidrati è costituito da
 amido digeribile, costituito a sua volta da almeno il 40 per
 cento di amido lentamente digeribile.
 La presente indicazione sulla salute è protetta ai sensi
-del regolamento (UE) n. 851/201336.
+del regolamento (UE) n. 851/201338.
 Questa indicazione può essere impiegata solo per una
 La sostituzione di amidi digeribili con amiderrata alimentare in cui lʼamido digeribile è stato sostido resistente in un pasto contribuisce alla riduzione dellʼaumento del glucosio ematico tuito con amido resistente in modo da ottenere un contepost-prandiale.
 nuto finale di amido resistente pari almeno al 14 per
 cento dellʼamido totale.
+Lʼassunzione di Arabinoxilano nell’ambito
+Questa indicazione può essere impiegata solo per una
+di un pasto contribuisce alla riduzione
+derrata alimentare che contiene almeno 8 g di fibre ricche
+dellʼaumento del glucosio ematico postdi AX prodotte dallʼendosperma del frumento (almeno il
+prandiale.
+60 per cento di arabinoxilano in termini di peso) per 100 g
+di carboidrati disponibili in una porzione quantificata
+nell’ambito di un pasto. L’indicazione deve essere accompagnata dall’informazione al consumatore che l’effetto
+benefico si ottiene con l’assunzione di fibre ricche di AX
+prodotto dall’endosperma del frumento nell’ambito del
 
 Cfr. nota a piè di pagina relativa ai «flavanoli del cacao»
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
 categorie di derrate
 alimentari
 
+Beta-glucani
+
+Beta-glucani
+da orzo e avena
+
+Beta-glucano
+dellʼavena
+
+Betaina
+
+66
+
 Indicazione
 
-Arabinoxilano
-(AX), fabbricato
-dall’endosperma
-del frumento
+Condizioni per lʼimpiego
 
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che contiene almeno 8 g di fibre ricche
-di AX prodotte dallʼendosperma del frumento (almeno il
-60 per cento di arabinoxilano in termini di peso) per 100 g
-di carboidrati disponibili in una porzione quantificata
-nell’ambito di un pasto. L’indicazione deve essere accompagnata dall’informazione al consumatore che l’effetto
-benefico si ottiene con l’assunzione di fibre ricche di AX
-prodotto dall’endosperma del frumento nell’ambito del
+Restrizioni/avvertenze
+
 pasto.
-I beta-glucani contribuiscono al manteniQuesta indicazione può essere impiegata solo per una
-mento di livelli normali di colesterolo nel
+Questa indicazione può essere impiegata solo per una
 derrata alimentare che contiene almeno 1 g di beta-glucani
-sangue.
 da avena, crusca dʼavena, orzo o crusca dʼorzo o da
 miscele di tali fonti per porzione quantificata. Lʼindicazione deve essere accompagnata dallʼinformazione al
 consumatore che lʼeffetto benefico si ottiene con lʼassunzione giornaliera di 3 g di beta-glucani da avena, crusca
@@ -4250,19 +4262,91 @@ una porzione quantificata nellʼambito del pasto. Lʼindicazione deve essere acc
 consumatore che lʼeffetto benefico si ottiene con
 lʼassunzione di beta-glucani da orzo o avena nellʼambito
 del pasto.
+È stato dimostrato che il beta-glucano
+Il consumatore deve essere informato che lʼeffetto benefidellʼavena riduce il colesterolo nel sangue.
+co si ottiene con lʼassunzione quotidiana di 3 g di betaUn tasso elevato di colesterolo rappresenta
+glucano dellʼavena. L’indicazione può essere usata per le
+uno dei fattori di rischio per le malattie cardia- derrate alimentari che contengono almeno 1 g di betaglucano dell’avena per una porzione indicata.
+che coronariche.
+La betaina contribuisce al normale metaQuesta indicazione può essere impiegata solo per una
+Lʼindicazione deve essere accombolismo dellʼomocisteina.
+derrata alimentare che contiene almeno 500 mg di betai- pagnata dallʼinformazione al
+na per porzione quantificata. Lʼindicazione deve essere
+consumatore che unʼassunzione
+accompagnata dallʼinformazione al consumatore che
+quotidiana di betaina superiore a
+lʼeffetto benefico si ottiene con lʼassunzione giornaliera 4 g può comportare un notevole
+di 1,5 g di betaina.
+aumento dei livelli di colesterolo
+nel sangue.
+I beta-glucani contribuiscono al mantenimento di livelli normali di colesterolo nel
+sangue.
 
-Beta-glucani
+817.022.16
 
-Beta-glucani
-da orzo e avena
+Informazioni sulle derrate alimentari. O del DFI
 
-65
+Derrate alimentari,
+componenti, costituenti,
+categorie di derrate
+alimentari
 
-Lʼassunzione di Arabinoxilano nell’ambito
-di un pasto contribuisce alla riduzione
-dellʼaumento del glucosio ematico postprandiale.
+Indicazione
+
+Bevanda analcolica La sostituzione delle bevande acide contenenti zucchero, come le bevande analcoliche
+acida riformulata
+con le seguenti carat- (con un tenore di zuccheri pari, di norma, a 8–
+12 g/100 ml), con bevande riformulate contriteristiche:
+– meno di 1 g di
+buisce al mantenimento della mineralizzazione
+carboidrati ferdei denti.
+mentabili ogni
+100 ml (di zuccheri e altri carboidrati
+esclusi i polialcoli);
+– tra 0,3 e 0,8 moli
+di calcio per mole
+di acidificante;
+– pH compreso fra
+3,7 e 4,0.
+Biotina
+La biotina contribuisce al normale metabolismo energetico.
+Biotina
+
+La biotina contribuisce al normale funzionamento del sistema nervoso.
+
+Biotina
+
+La biotina contribuisce al normale metabolismo dei macronutrienti.
+
+Biotina
+
+La biotina contribuisce alla normale funzione psicologica.
+
+39
+
+67
+
+Cfr. nota a piè di pagina relativa ai «flavanoli del cacao»
 
 Condizioni per lʼimpiego
+
+Per poter recare l’indicazione sulla salute, le bevande
+acide riformulate devono essere conformi alla descrizione del prodotto alimentare oggetto dell’indicazione.
+La presente indicazione sulla salute è protetta ai sensi
+del regolamento (UE) n. 851/201339.
+
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di biotina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di biotina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di biotina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di biotina
+secondo l’allegato 13 numero 28 della presente ordinanza.
 
 Restrizioni/avvertenze
 
@@ -4277,114 +4361,7 @@ alimentari
 
 Indicazione
 
-Beta-glucano
-dellʼavena
-
-È stato dimostrato che il beta-glucano
-dellʼavena riduce il colesterolo nel sangue.
-Un tasso elevato di colesterolo rappresenta
-uno dei fattori di rischio per le malattie cardiache coronariche.
-La betaina contribuisce al normale metabolismo dellʼomocisteina.
-
 Condizioni per lʼimpiego
-
-Restrizioni/avvertenze
-
-Il consumatore deve essere informato che lʼeffetto benefico si ottiene con lʼassunzione quotidiana di 3 g di betaglucano dellʼavena. L’indicazione può essere usata per le
-derrate alimentari che contengono almeno 1 g di betaglucano dell’avena per una porzione indicata.
-Betaina
-Questa indicazione può essere impiegata solo per una
-Lʼindicazione deve essere accomderrata alimentare che contiene almeno 500 mg di betai- pagnata dallʼinformazione al
-consumatore che unʼassunzione
-na per porzione quantificata. Lʼindicazione deve essere
-accompagnata dallʼinformazione al consumatore che
-quotidiana di betaina superiore a
-lʼeffetto benefico si ottiene con lʼassunzione giornaliera 4 g può comportare un notevole
-aumento dei livelli di colesterolo
-di 1,5 g di betaina.
-nel sangue.
-Bevanda analcolica La sostituzione delle bevande acide contePer poter recare l’indicazione sulla salute, le bevande
-acida riformulata
-nenti zucchero, come le bevande analcoliche
-acide riformulate devono essere conformi alla descricon le seguenti carat- (con un tenore di zuccheri pari, di norma, a 8– zione del prodotto alimentare oggetto dell’indicazione.
-teristiche:
-12 g/100 ml), con bevande riformulate contri- La presente indicazione sulla salute è protetta ai sensi
-– meno di 1 g di
-buisce al mantenimento della mineralizzazione del regolamento (UE) n. 851/201337.
-carboidrati ferdei denti.
-mentabili ogni
-100 ml (di zuccheri e altri carboidrati
-esclusi i polialcoli);
-– tra 0,3 e 0,8 moli
-di calcio per mole
-di acidificante;
-37
-
-66
-
-Cfr. nota a piè di pagina relativa ai «flavanoli del cacao»
-
-817.022.16
-
-Informazioni sulle derrate alimentari. O del DFI
-
-Derrate alimentari,
-componenti, costituenti,
-categorie di derrate
-alimentari
-
-– pH compreso fra
-3,7 e 4,0.
-Biotina
-
-Indicazione
-
-Condizioni per lʼimpiego
-
-La biotina contribuisce al normale metabolismo energetico.
-
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di biotina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di biotina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di biotina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di biotina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di biotina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di biotina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di biotina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo se
-Contiene caffeina. La dicitura
-una porzione contiene almeno 75 mg di caffeina.
-«Non raccomandato per i bambini
-e durante la gravidanza» deve
-figurare nello stesso campo visivo
-della denominazione specifica.
-Contiene caffeina. La dicitura
-Questa indicazione può essere impiegata solo se
-
-Biotina
-
-La biotina contribuisce al normale funzionamento del sistema nervoso.
-
-Biotina
-
-La biotina contribuisce al normale metabolismo dei macronutrienti.
-
-Biotina
-
-La biotina contribuisce alla normale funzione psicologica.
 
 Biotina
 
@@ -4410,34 +4387,7 @@ attenzione e a combattere la sonnolenza.
 Caffeina
 
 La caffeina favorisce a breve termine
-
-67
-
-Restrizioni/avvertenze
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
-
-Derrate alimentari,
-componenti, costituenti,
-categorie di derrate
-alimentari
-
-Indicazione
-
-Condizioni per lʼimpiego
-
-Restrizioni/avvertenze
-
 il rendimento fisico.
-
-una porzione contiene almeno 75 mg di caffeina.
-
-«Non raccomandato per i bambini
-e durante la gravidanza» deve
-figurare nello stesso campo visivo
-della denominazione specifica.
 
 Calcio
 
@@ -4452,6 +4402,53 @@ Calcio
 
 Il calcio contribuisce al normale metabolismo
 energetico.
+
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di biotina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di biotina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di biotina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo se
+Contiene caffeina. La dicitura
+una porzione contiene almeno 75 mg di caffeina.
+«Non raccomandato per i bambini
+e durante la gravidanza» deve
+figurare nello stesso campo visivo
+della denominazione specifica.
+Questa indicazione può essere impiegata solo se
+Contiene caffeina. La dicitura
+una porzione contiene almeno 75 mg di caffeina.
+«Non raccomandato per i bambini
+e durante la gravidanza» deve
+figurare nello stesso campo visivo
+della denominazione specifica.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+
+68
+
+Restrizioni/avvertenze
+
+817.022.16
+
+Informazioni sulle derrate alimentari. O del DFI
+
+Derrate alimentari,
+componenti, costituenti,
+categorie di derrate
+alimentari
+
+Indicazione
+
+Condizioni per lʼimpiego
 
 Calcio
 
@@ -4476,91 +4473,93 @@ Calcio
 Il calcio è necessario per il mantenimento
 di ossa normali.
 
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secon-
+Calcio
 
-68
+Il calcio è necessario per il mantenimento
+di denti normali.
+
+Calcio
+
+Il calcio contribuisce a ridurre la perdita
+di minerale osseo nelle donne in postmenopausa. Una scarsa densità minerale ossea
+costituisce un fattore di rischio per le fratture
+ossee osteoporotiche.
+
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
+L’indicazione può essere utilizzata solo per le derrate
+Per le derrate alimentari addizioalimentari che apportano almeno 400 mg di calcio per
+nate di calcio l’indicazione può
+porzione quantificata.
+essere impiegata solo per quelle
+destinate alle donne di 50 anni e
+Il consumatore deve essere informato del fatto che
+l’indicazione si riferisce in modo specifico alle donne di 50più.
+anni e più e che l’effetto benefico si ottiene con
+l’assunzione quotidiana di almeno 1200 mg di calcio,
+considerate tutte le fonti.
+
+69
+
+Restrizioni/avvertenze
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
 categorie di derrate
 alimentari
 
-Calcio
-Calcio
-
-Calcio e vitamina D
-
-Calcio e vitamina D
-
-69
-
 Indicazione
 
 Condizioni per lʼimpiego
 
-Restrizioni/avvertenze
+Calcio e vitamina D
 
-do l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di calcio secondo l’allegato 13 numero 28 della presente ordinanza.
-L’indicazione può essere utilizzata solo per le derrate
-Il calcio contribuisce a ridurre la perdita
-Per le derrate alimentari addizioalimentari che apportano almeno 400 mg di calcio per
-di minerale osseo nelle donne in postmenonate di calcio l’indicazione può
-pausa. Una scarsa densità minerale ossea
-porzione quantificata.
-essere impiegata solo per quelle
-costituisce un fattore di rischio per le fratture Il consumatore deve essere informato del fatto che
-destinate alle donne di 50 anni e
-ossee osteoporotiche.
-l’indicazione si riferisce in modo specifico alle donne di 50più.
-anni e più e che l’effetto benefico si ottiene con
-l’assunzione quotidiana di almeno 1200 mg di calcio,
-considerate tutte le fonti.
 Il calcio e la vitamina D contribuiscono
-Per gli integratori alimentari
-L’indicazione può essere utilizzata solo per gli intea ridurre la perdita di minerale osseo nelle
-addizionati di calcio e di vitamina
-gratori alimentari che apportano almeno 400 mg di caldonne in postmenopausa. Una scarsa densità
-D l’indicazione può essere impiecio e 15 µg di vitamina D per porzione giornaliera.
-minerale ossea costituisce un fattore di rischio Il consumatore deve essere informato del fatto che
-gata solo per quelli destinati alle
+a ridurre la perdita di minerale osseo nelle
+donne in postmenopausa. Una scarsa densità
+minerale ossea costituisce un fattore di rischio
 per le fratture ossee osteoporotiche.
+
+Calcio e vitamina D
+
+Il calcio e la vitamina D sono necessari
+per la normale crescita e per lo sviluppo osseo nei bambini
+
+L’indicazione può essere utilizzata solo per gli intePer gli integratori alimentari
+gratori alimentari che apportano almeno 400 mg di caladdizionati di calcio e di vitamina
+cio e 15 µg di vitamina D per porzione giornaliera.
+D l’indicazione può essere impiegata solo per quelli destinati alle
+Il consumatore deve essere informato del fatto che
 donne di 50 anni e più.
 l’indicazione si riferisce in modo specifico alle donne
 di 50 anni e più e che l’effetto benefico si ottiene con
 l’assunzione quotidiana di almeno 1200 mg di calcio e
 20 µg di vitamina D, considerate tutte le fonti.
 Questa indicazione può essere impiegata solo per una
-Il calcio e la vitamina D sono necessari
-per la normale crescita e per lo sviluppo osderrata alimentare che è almeno una fonte di calcio e
-seo nei bambini
+derrata alimentare che è almeno una fonte di calcio e
 vitamina D secondo l’allegato 13 numero 28 della presente ordinanza.
-Il calcio è necessario per il mantenimento
-di denti normali.
+
+70
+
+Restrizioni/avvertenze
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4582,7 +4581,7 @@ digeribili
 Carboidrati non
 fermentabili
 
-70
+71
 
 Condizioni per lʼimpiego
 
@@ -4625,11 +4624,13 @@ fermentabili contribuisce al mantenimento della consumo di tali derrate alimenta
 pH della placca a un valore inferiore a 5,7 nel corso
 mineralizzazione dei denti.
 dell’assunzione e fino a 30 minuti dopo tale assunzione.
-1 Si definiscono carboidrati fermentabili tutti quei carboi-
+1 Si definiscono carboidrati fermentabili tutti quei carboidrati o miscele di carboidrati consumati nelle derrate
+alimentari o nelle bevande che riducono il pH della placca
+a un valore inferiore a 5,7, così come determinato in vivo o
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4654,15 +4655,12 @@ Cloruro
 Il cloruro contribuisce alla normale digestione mediante la produzione di acido cloridrico
 nello stomaco.
 
-71
+72
 
 Condizioni per lʼimpiego
 
 Restrizioni/avvertenze
 
-drati o miscele di carboidrati consumati nelle derrate
-alimentari o nelle bevande che riducono il pH della placca
-a un valore inferiore a 5,7, così come determinato in vivo o
 in situ da test telemetrici del pH della placca, a causa di
 fermentazione batterica nel corso dell’assunzione e fino a
 30 minuti dopo tale assunzione.
@@ -4683,15 +4681,15 @@ Questa indicazione può essere impiegata solo per derrate alimentari, eccetto gl
 che forniscono un apporto giornaliero di 3 g di chitosano. Lʼindicazione deve essere accompagnata
 dallʼinformazione al consumatore che lʼeffetto benefico
 si ottiene con lʼassunzione giornaliera di 3 g di chitosano.
-Lʼindicazione non può essere
 Questa indicazione può essere impiegata solo per una
-impiegata per il cloruro ottenuto a
+Lʼindicazione non può essere
 derrata alimentare che è almeno una fonte di cloruro
+impiegata per il cloruro ottenuto a
 secondo l’allegato 13 numero 28 della presente ordinanza. partire da cloruro di sodio.
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4756,13 +4754,13 @@ Cromo
 
 Il cromo contribuisce al normale metabolismo dei macronutrienti.
 
-72
+73
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4780,13 +4778,14 @@ Derrate alimentari
 a basso o a ridotto
 contenuto di acidi
 grassi saturi
+
 Derrate alimentari
 a basso o a ridotto
 contenuto di sodio
 
 Esteri di fitostanolo
 
-73
+74
 
 Condizioni per lʼimpiego
 
@@ -4800,9 +4799,9 @@ La riduzione dellʼassunzione di grassi satuQuesta indicazione può essere impie
 ri contribuisce al mantenimento di livelli norma- derrata alimentare a basso contenuto di acidi grassi saturi
 li di colesterolo nel sangue.
 (a basso contenuto di grassi saturi) secondo lʼallegato 13
-numero 11 della presente ordinanza o a ridotto contenuto di
-acidi grassi saturi (a tasso ridotto di una sostanza nutritiva)
-secondo l’allegato 13 numero 32 della presente ordinanza.
+numero 11 della presente ordinanza o a ridotto contenuto
+di acidi grassi saturi (a tasso ridotto di una sostanza nutritiva) secondo l’allegato 13 numero 32 della presente
+ordinanza.
 La riduzione del consumo di sodio contribui- Questa indicazione può essere impiegata solo per una
 sce al mantenimento di una normale pressione derrata alimentare a basso contenuto di sodio o sale seconsanguigna.
 do l’allegato 13 numero 20 della presente ordinanza o a
@@ -4826,7 +4825,7 @@ lʼeffetto «in 2–3 settimane».
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -4838,13 +4837,13 @@ Indicazione
 Fermenti vivi nello
 yogurt
 
-Per poter recare lʼindicazione, lo yogurt o il latte fermentato
 Nei soggetti che maldigeriscono il lattosio,
-i fermenti vivi nello yogurt o nel latte fermenta- deve contenere almeno 108 di microorganismi vivi e starter
-(unità formanti colonia) (Lactobacillus delbrueckii subsp.
+Per poter recare lʼindicazione, lo yogurt o il latte fermentai fermenti vivi nello yogurt o nel latte fermenta- to deve contenere almeno 108 di microorganismi vivi e
 to migliorano la digestione
-bulgaricus e Streptococcus thermophilus) per grammo.
+starter (unità formanti colonia) (Lactobacillus delbrueckii
 del lattosio contenuto nel prodotto.
+subsp. bulgaricus e Streptococcus thermophilus) per
+grammo.
 Il ferro contribuisce alla normale funzione
 Questa indicazione può essere impiegata solo per una
 cognitiva.
@@ -4879,6 +4878,10 @@ Questa indicazione può essere impiegata solo per una
 delle cellule.
 derrata alimentare che è almeno una fonte di ferro secondo
 l’allegato 13 numero 28 della presente ordinanza.
+Il ferro contribuisce al normale sviluppo cogni- Questa indicazione può essere impiegata solo per una
+tivo dei bambini
+derrata alimentare che è almeno una fonte di ferro secondo
+l’allegato 13 numero 28 della presente ordinanza.
 
 Ferro
 Ferro
@@ -4887,8 +4890,9 @@ Ferro
 Ferro
 Ferro
 Ferro
+Ferro
 
-74
+75
 
 Condizioni per lʼimpiego
 
@@ -4896,27 +4900,23 @@ Restrizioni/avvertenze
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
 categorie di derrate
 alimentari
 
-Ferro
-
 Indicazione
+
+Fibra di avena
+
+La fibra di avena contribuisce all’aumento
+della massa fecale.
 
 Condizioni per lʼimpiego
 
-Il ferro contribuisce al normale sviluppo cogni- Questa indicazione può essere impiegata solo per una
-tivo dei bambini
-derrata alimentare che è almeno una fonte di ferro secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Fibra di avena
-La fibra di avena contribuisce all’aumento
 Questa indicazione può essere impiegata solo per una
-della massa fecale.
 derrata alimentare con un elevato contenuto di tale fibra
 secondo l’allegato 13 numero 25 della presente ordinanza.
 Fibra di barbabietola La fibra di barbabietola da zucchero contribui- Questa indicazione può essere impiegata solo per una
@@ -4936,8 +4936,8 @@ ordinanza, che garantisce un’assunzione giornaliera di
 si ottiene con lʼassunzione giornaliera di almeno 10 g
 di fibre di frumento.
 Fibra di frumento
-La fibra di frumento da zucchero contribuisce Questa indicazione può essere impiegata solo per una
-all’aumento della massa fecale.
+La fibra di frumento contribuisce all’aumento Questa indicazione può essere impiegata solo per una
+della massa fecale.
 derrata alimentare con un elevato contenuto di fibra di
 frumento, secondo l’allegato 13 numero 25 della presente
 ordinanza, che garantisce un’assunzione giornaliera di
@@ -4950,69 +4950,16 @@ Questa indicazione può essere impiegata solo per una
 della massa fecale.
 derrata alimentare con un elevato contenuto di tale fibra
 secondo l’allegato 13 numero 25 della presente ordinanza.
-
-75
-
-Restrizioni/avvertenze
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
-
-Derrate alimentari,
-componenti, costituenti,
-categorie di derrate
-alimentari
-
-Indicazione
-
-Condizioni per lʼimpiego
-
 Fibra disegale
-
 La fibra di segale contribuisce alla normale
-funzione intestinale.
-
-Flavanoli del cacao
-
-I flavanoli del cacao aiutano a mantenere
-lʼelasticità dei vasi sanguigni, la quale contribuisce a un normale flusso sanguigno.
-
-Fluoruro
-
-Il fluoruro contribuisce al mantenimento del-
-
 Questa indicazione può essere impiegata solo per una
+funzione intestinale.
 derrata alimentare con un elevato contenuto di tale fibra
 secondo l’allegato 13 numero 25 della presente ordinanza.
-Il consumatore deve essere informato che lʼeffetto benefico si ottiene con l’assunzione giornaliera di 200 mg di
-flavanoli del cacao. Lʼindicazione può essere usata solo
-per bevande al cacao (con cacao in polvere) o per cioccolato fondente che forniscono un apporto giornaliero di
-almeno 200 mg di flavanoli del cacao con un grado di
-polimerizzazione compreso tra 1 e 10.
-La presente indicazione sulla salute è protetta ai sensi
-del regolamento (UE) n. 851/201338.
-Lʼindicazione può essere usata solo per capsule o compresse contenenti estratto di cacao ad alto contenuto di
-flavanoli che forniscano un apporto giornaliero di almeno
-200 mg di flavanoli del cacao con un grado di polimerizzazione compreso tra 1 e 10.
-La presente indicazione sulla salute è protetta ai sensi
-del regolamento (UE) 2015/53939.
-Questa indicazione può essere impiegata solo per una
-
-38
-
-39
 
 76
 
 Restrizioni/avvertenze
-
-Regolamento (UE) n. 851/2013 della Commissione del 3 settembre 2013 che autorizza alcune indicazioni sulla salute fornite sui prodotti alimentari, diverse da
-quelle facenti riferimento alla riduzione dei rischi di malattia e allo sviluppo e alla salute dei bambini e che modifica il regolamento (UE) n. 432/2012, versione
-della GU L 235 del 04.09.2013, pag. 3.
-Regolamento (UE) 2015/539 della Commissione del 31 marzo 2015 che autorizza un’indicazione sulla salute fornita sui prodotti alimentari, diversa da quelle
-facenti riferimento alla riduzione dei rischi di malattia e allo sviluppo e alla salute dei bambini, e che modifica il regolamento (UE) n. 432/2012, versione della
-GU L 88 del 01.04.2015, pag. 7.
 
 817.022.16
 
@@ -5027,34 +4974,65 @@ Indicazione
 
 Condizioni per lʼimpiego
 
-la mineralizzazione dei denti.
+Flavanoli del cacao
 
-derrata alimentare che è almeno una fonte di floruro
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per gli
-integratori alimentari che apportano almeno 400 µg di
-folato per porzione giornaliera.
+I flavanoli del cacao aiutano a mantenere
+lʼelasticità dei vasi sanguigni, la quale contribuisce a un normale flusso sanguigno.
+
+Fluoruro
+
+Il fluoruro contribuisce al mantenimento della mineralizzazione dei denti.
 
 Folato
 
 Il folato contribuisce alla crescita dei tessuti
 materni in gravidanza.
+
+Il consumatore deve essere informato che lʼeffetto benefico si ottiene con l’assunzione giornaliera di 200 mg di
+flavanoli del cacao. Lʼindicazione può essere usata solo
+per bevande al cacao (con cacao in polvere) o per cioccolato fondente che forniscono un apporto giornaliero di
+almeno 200 mg di flavanoli del cacao con un grado di
+polimerizzazione compreso tra 1 e 10.
+La presente indicazione sulla salute è protetta ai sensi
+del regolamento (UE) n. 851/201340.
+Lʼindicazione può essere usata solo per capsule o compresse contenenti estratto di cacao ad alto contenuto di
+flavanoli che forniscano un apporto giornaliero di almeno
+200 mg di flavanoli del cacao con un grado di polimerizzazione compreso tra 1 e 10.
+La presente indicazione sulla salute è protetta ai sensi
+del regolamento (UE) 2015/53941.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di floruro
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
+
+40
+
+41
+
+77
+
+Restrizioni/avvertenze
+
+Regolamento (UE) n. 851/2013 della Commissione del 3 settembre 2013 che autorizza alcune indicazioni sulla salute fornite sui prodotti alimentari, diverse da
+quelle facenti riferimento alla riduzione dei rischi di malattia e allo sviluppo e alla salute dei bambini e che modifica il regolamento (UE) n. 432/2012, versione
+della GU L 235 del 04.09.2013, pag. 3.
+Regolamento (UE) 2015/539 della Commissione del 31 marzo 2015 che autorizza un’indicazione sulla salute fornita sui prodotti alimentari, diversa da quelle
+facenti riferimento alla riduzione dei rischi di malattia e allo sviluppo e alla salute dei bambini, e che modifica il regolamento (UE) n. 432/2012, versione della
+GU L 88 del 01.04.2015, pag. 7.
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
+
+Derrate alimentari,
+componenti, costituenti,
+categorie di derrate
+alimentari
+
+Indicazione
+
+Condizioni per lʼimpiego
 
 Folato
 
@@ -5083,24 +5061,26 @@ Folato
 
 Il folato contribuisce alla riduzione della stanchezza e dellʼaffaticamento.
 
-Folato
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
 
-Il folato interviene nel processo di divisione
-delle cellule.
-
-Folato
-
-L’assunzione integrativa di folato aumenta
-lo stato del folato materno. Un basso stato
-del folato materno è un fattore di rischio per
-
-77
+78
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5111,26 +5091,17 @@ Indicazione
 
 Condizioni per lʼimpiego
 
-lo sviluppo di difetti del tubo neurale nel feto.
+Folato
 
-Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore vengono informati che la popolazione bersaglio è costituita da donne in età fertile e che
-l’effetto benefico è ottenuto con un’assunzione integrativa giornaliera di folato di 400 µg per almeno un
-mese prima e fino a tre mesi dopo il concepimento.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di fosforo
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di fosforo
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di fosforo
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di fosforo
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di fosforo
-secondo l’allegato 13 numero 28 della presente ordinanza.
+Il folato interviene nel processo di divisione
+delle cellule.
+
+Folato
+
+L’assunzione integrativa di folato aumenta
+lo stato del folato materno. Un basso stato
+del folato materno è un fattore di rischio per
+lo sviluppo di difetti del tubo neurale nel feto.
 
 Fosforo
 
@@ -5156,13 +5127,37 @@ Fosforo
 Il fosforo contribuisce al mantenimento
 di denti normali.
 
-78
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di folato secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per gli
+integratori alimentari che apportano almeno 400 µg di
+folato per porzione giornaliera.
+Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore vengono informati che la popolazione bersaglio è costituita da donne in età fertile e che
+l’effetto benefico è ottenuto con un’assunzione integrativa giornaliera di folato di 400 µg per almeno un
+mese prima e fino a tre mesi dopo il concepimento.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di fosforo
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di fosforo
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di fosforo
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di fosforo
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di fosforo
+secondo l’allegato 13 numero 28 della presente ordinanza.
+
+79
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5198,33 +5193,33 @@ o bevande sia almeno del 30 %.
 Questa indicazione può essere impiegata solo per una
 Deve essere segnalato un possibiderrata alimentare che fornisce un apporto giornaliero
 le pericolo di soffocamento per le
-di 4 g di glucomannano. Lʼindicazione deve essere accom- persone con difficoltà di deglutizione o in caso di ingestione
-pagnata dallʼinformazione al consumatore che lʼeffetto
+di 4 g di glucomannano. Lʼindicazione deve essere accom- persone con difficoltà di deglutipagnata dallʼinformazione al consumatore che lʼeffetto
+zione o in caso di ingestione
 benefico si ottiene con lʼassunzione giornaliera di 4 g di senza unʼadeguata assunzione di
-liquidi. Deve essere inoltre
 glucomannano.
+liquidi. Deve essere inoltre
 riportata lʼavvertenza che, affinché possa raggiungere lo stomaco,
 la sostanza deve sempre essere
 assunta con abbondante acqua.
 Questa indicazione può essere impiegata solo per una
 Deve essere segnalato un possibiderrata alimentare che contiene almeno 1 g di glucole pericolo di soffocamento per le
-mannano per porzione quantificata. Lʼindicazione deve
-persone con difficoltà di deglutiessere accompagnata dallʼinformazione al consumatore
+persone con difficoltà di deglutimannano per porzione quantificata. Lʼindicazione deve
 zione o in caso di ingestione
+essere accompagnata dallʼinformazione al consumatore
 che lʼeffetto benefico si ottiene con lʼassunzione giornalie- senza unʼadeguata assunzione di
 ra di 3 g di glucomannano in tre dosi da 1 g ciascuna, con liquidi. Deve essere inoltre
-1–2 bicchieri dʼacqua, prima dei pasti e nel contesto di una riportata lʼavvertenza che, affindieta ipocalorica.
-ché possa raggiungere lo stomaco,
+1–2 bicchieri dʼacqua, prima dei pasti e nel contesto di una riportata lʼavvertenza che, affinché possa raggiungere lo stomaco,
+dieta ipocalorica.
 la sostanza deve sempre essere
 assunta con abbondante acqua.
 
-79
+80
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5246,7 +5241,7 @@ Gomma da masticare senza zucchero
 
 Gomma da masticare senza zucchero
 
-80
+81
 
 Condizioni per lʼimpiego
 
@@ -5268,8 +5263,8 @@ placca dentaria. Un livello elevato di placca
 dentaria costituisce un fattore di rischio per
 lo sviluppo di carie nei bambini
 La gomma da masticare senza zucchero contri- Questa indicazione può essere impiegata solo per la
-buisce alla neutralizzazione degli acidi della
 gomma da masticare che ottemperi alle condizioni per
+buisce alla neutralizzazione degli acidi della
 placca.
 lʼuso dellʼindicazione nutrizionale «senza zuccheri»
 secondo l’allegato 13 numero 18 della presente ordinanza.
@@ -5282,12 +5277,13 @@ gomma da masticare che ottemperi alle condizioni per
 lʼuso dellʼindicazione nutrizionale «senza zuccheri»
 secondo l’allegato 13 numero 18 della presente ordinanza.
 Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore che lʼeffetto benefico si ottiene
+masticando la gomma ogniqualvolta si avverte la sensazione di bocca secca.
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5296,24 +5292,26 @@ alimentari
 
 Indicazione
 
+Gomma da masticare senza zucchero
+
+La gomma da masticare senza zucchero aiuta
+a ridurre la demineralizzazione dei denti. La
+demineralizzazione dei denti è un fattore di
+rischio nello sviluppo della carie dentaria.
+
 Condizioni per lʼimpiego
 
-masticando la gomma ogniqualvolta si avverte la sensazione di bocca secca.
-Gomma da mastica- La gomma da masticare senza zucchero aiuta Questa indicazione può essere impiegata solo per la
-re senza zucchero
-a ridurre la demineralizzazione dei denti. La
+Questa indicazione può essere impiegata solo per la
 gomma da masticare che ottemperi alle condizioni per
-demineralizzazione dei denti è un fattore di
 lʼuso dellʼindicazione nutrizionale «senza zuccheri»
-rischio nello sviluppo della carie dentaria.
 secondo l’allegato 13 numero 18 della presente ordinanza.
 Lʼindicazione deve essere accompagnata dallʼinformazione al consumatore che lʼeffetto benefico è ottenuto
 masticando 2–3 g di gomma da masticare senza zucchero
 per 20 minuti almeno tre volte al giorno dopo i pasti.
 Gomma da mastica- La gomma da masticare senza zucchero contri- Questa indicazione può essere impiegata solo per la
-gomma da masticare che ottemperi alle condizioni per
 re senza zucchero
 buisce alla neutralizzazione degli acidi della
+gomma da masticare che ottemperi alle condizioni per
 placca Gli acidi della placca sono un fattore di lʼuso dellʼindicazione nutrizionale «senza zuccheri»
 rischio nello sviluppo della carie dentaria
 secondo l’allegato 13 numero 18 della presente ordinanza.
@@ -5331,13 +5329,13 @@ secondo l’allegato 13 numero 18 della presente ordinanza.
 Il consumatore deve essere informato che lʼeffetto benefico si ottiene masticando la gomma per almeno 20 minuti
 dopo lʼassunzione di un cibo o di una bevanda.
 
-81
+82
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5366,43 +5364,45 @@ riportata lʼavvertenza che, affinché possa raggiungere lo stomaco,
 la sostanza deve sempre essere
 assunta con abbondante acqua.
 Questa indicazione può essere impiegata solo per una
-Idrossipropilmetilcel- Lʼassunzione di cellulosa metilica propilica
-Deve essere segnalato un possibiderrata alimentare che contiene 4 g di HPMC per porlulosa
+Deve essere segnalato un possibiIdrossipropilmetilcel- Lʼassunzione di cellulosa metilica propilica
+derrata alimentare che contiene 4 g di HPMC per porle pericolo di soffocamento per le
+lulosa
 idrossilata durante il pasto contribuisce alla
-le pericolo di soffocamento per le
-persone con difficoltà di deglutizione quantificata nellʼambito di un pasto. Lʼindica(HPMC)
+zione quantificata nellʼambito di un pasto. Lʼindica(HPMC)
 riduzione dellʼaumento del glucosio ematico
-zione o in caso di ingestione
-post-prandiale.
+persone con difficoltà di deglutipost-prandiale.
 zione deve essere accompagnata dallʼinformazione al
-senza unʼadeguata assunzione di
+zione o in caso di ingestione
 consumatore che lʼeffetto benefico si ottiene con
-liquidi. Deve essere inoltre
+senza unʼadeguata assunzione di
 lʼassunzione di 4 g di HPMC nellʼambito di un pasto.
+liquidi. Deve essere inoltre
 riportata lʼavvertenza che, affinché possa raggiungere lo stomaco,
 la sostanza deve sempre essere
 assunta con abbondante acqua.
-Deve essere segnalato un possibile
 Idrossipropilmetilcel- La cellulosa metilica propilica idrossilata
 Questa indicazione può essere impiegata solo per
-pericolo di soffocamento per le
+Deve essere segnalato un possibile
 lulosa
-contribuisce al mantenimento di livelli norma- una derrata alimentare che fornisce un apporto giorna(HPMC)
+contribuisce al mantenimento di livelli norma- una derrata alimentare che fornisce un apporto giornapericolo di soffocamento per le
+(HPMC)
 li di colesterolo nel sangue.
-liero di 5 g di pectine. Lʼindicazione deve essere accom- persone con difficoltà di deglutipagnata dallʼinformazione al consumatore che lʼeffetto
-zione o in caso di ingestione senza
-benefico si ottiene con lʼassunzione giornaliera di 5 g
+liero di 5 g di pectine. Lʼindicazione deve essere accom- persone con difficoltà di deglutizione o in caso di ingestione senza
+pagnata dallʼinformazione al consumatore che lʼeffetto
 unʼadeguata assunzione di liquidi.
-di HPMC.
+benefico si ottiene con lʼassunzione giornaliera di 5 g
 Deve essere inoltre riportata
+di HPMC.
 lʼavvertenza che, affinché possa
 raggiungere lo stomaco, la sostanza
+deve sempre essere assunta con
+abbondante acqua.
 
-82
+83
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5413,10 +5413,6 @@ Indicazione
 
 Condizioni per lʼimpiego
 
-Restrizioni/avvertenze
-
-deve sempre essere assunta con
-abbondante acqua.
 Inulina estratta
 da cicoria
 
@@ -5443,11 +5439,8 @@ di una pelle normale.
 
 Iodio
 
-Lo iodio contribuisce alla normale produ-
-
-40
-
-83
+Lo iodio contribuisce alla normale produzione di ormoni della tiroide e alla normale
+funzione tiroidea.
 
 Il consumatore deve essere informato che l’effetto benefico si ottiene con l’assunzione quotidiana di 12 g di
 inulina da cicoria. L’indicazione può essere usata solo per
@@ -5457,7 +5450,7 @@ frazionata di monosaccaridi (< 10 %), disaccaridi, fruttani
 di tipo inulinico e inulina estratta dalla cicoria con un
 grado di polimerizzazione medio ≥ 9.
 La presente indicazione sulla salute è protetta ai sensi
-del regolamento (UE) 2015/231440.
+del regolamento (UE) 2015/231442.
 Questa indicazione può essere impiegata solo per una
 derrata alimentare che è almeno una fonte di iodio secondo
 l’allegato 13 numero 28 della presente ordinanza.
@@ -5471,6 +5464,14 @@ Questa indicazione può essere impiegata solo per una
 derrata alimentare che è almeno una fonte di iodio secondo
 l’allegato 13 numero 28 della presente ordinanza.
 Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di iodio secondo
+l’allegato 13 numero 28 della presente ordinanza.
+
+42
+
+84
+
+Restrizioni/avvertenze
 
 Regolamento (UE) 2015/2314 della Commissione del 7 dicembre 2015 che autorizza un’indicazione sulla salute fornita sui prodotti alimentari, diversa da
 quelle facenti riferimento alla riduzione dei rischi di malattia e allo sviluppo e alla salute dei bambini, e che modifica il regolamento (UE) n. 432/2012, versione
@@ -5478,48 +5479,47 @@ della GU L 328 del 12.12.2015, pag. 46.
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
 categorie di derrate
 alimentari
 
-zione di ormoni della tiroide e alla normale
-funzione tiroidea.
+Indicazione
+
+Iodio
+
 Lo iodio contribuisce alla crescita normale
 dei bambini
 
-Iodio
 Lattasi
 
 Magnesio
 Magnesio
 Magnesio
 Magnesio
+Magnesio
+Magnesio
 
-41
+43
 
-84
-
-Indicazione
+85
 
 Condizioni per lʼimpiego
 
 Restrizioni/avvertenze
 
-derrata alimentare che è almeno una fonte di iodio secondo
-l’allegato 13 numero 28 della presente ordinanza.
 Questa indicazione può essere impiegata solo per una
 derrata alimentare che è almeno una fonte di iodio secondo
 l’allegato 13 numero 28 della presente ordinanza.
-I consumatori devono essere
 La lattasi migliora la digestione del lattosio
 Questa indicazione può essere impiegata solo per gli
+I consumatori devono essere
 nei soggetti che maldigeriscono il lattosio.
 integratori alimentari con una dose minima di 4500 unità inoltre avvertiti che la tolleranza
+di FCC43, con lʼavvertenza per il consumatore della
 al lattosio è variabile e che è
-di FCC41, con lʼavvertenza per il consumatore della
 necessità dellʼassunzione a ogni pasto contenente lattosio. opportuno chiedere consiglio
 circa il ruolo di tale sostanza nella
 propria dieta.
@@ -5539,12 +5539,21 @@ Il magnesio contribuisce al normale funziona- Questa indicazione può essere imp
 mento del sistema nervoso.
 derrata alimentare che è almeno una fonte di magnesio
 secondo l’allegato 13 numero 28 della presente ordinanza.
+Il magnesio contribuisce alla normale funzio- Questa indicazione può essere impiegata solo per una
+ne muscolare.
+derrata alimentare che è almeno una fonte di magnesio
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+Il magnesio contribuisce alla normale sintesi
+proteica.
+derrata alimentare che è almeno una fonte di magnesio
+secondo l’allegato 13 numero 28 della presente ordinanza.
 
 FCC = Food Chemicals Codex
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5555,32 +5564,22 @@ Indicazione
 
 Magnesio
 
-Il magnesio contribuisce alla normale funzione muscolare.
+Il magnesio contribuisce alla normale funzione psicologica.
 
 Magnesio
 Magnesio
 Magnesio
-Magnesio
-Magnesio
 Manganese
 Manganese
 Manganese
 Manganese
+Molibdeno
 
-85
+86
 
 Condizioni per lʼimpiego
 
 Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di magnesio
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-Il magnesio contribuisce alla normale sintesi
-proteica.
-derrata alimentare che è almeno una fonte di magnesio
-secondo l’allegato 13 numero 28 della presente ordinanza.
-Il magnesio contribuisce alla normale funzio- Questa indicazione può essere impiegata solo per una
-ne psicologica.
 derrata alimentare che è almeno una fonte di magnesio
 secondo l’allegato 13 numero 28 della presente ordinanza.
 Il magnesio contribuisce al mantenimento
@@ -5615,63 +5614,10 @@ Il manganese contribuisce alla protezione
 Questa indicazione può essere impiegata solo per una
 delle cellule dallo stress ossidativo.
 derrata alimentare che è almeno una fonte di manganese
-
-Restrizioni/avvertenze
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
-
-Derrate alimentari,
-componenti, costituenti,
-categorie di derrate
-alimentari
-
-Molibdeno
-Niacina
-Niacina
-Niacina
-Niacina
-Niacina
-Niacina
-
-86
-
-Indicazione
-
-Condizioni per lʼimpiego
-
 secondo l’allegato 13 numero 28 della presente ordinanza.
 Il molibdeno contribuisce al normale metaboli- Questa indicazione può essere impiegata solo per una
 smo degli amminoacidi solforati.
 derrata alimentare che è almeno una fonte di molibdeno
-secondo l’allegato 13 numero 28 della presente ordinanza.
-La niacina contribuisce al normale metaQuesta indicazione può essere impiegata solo per una
-bolismo energetico.
-derrata alimentare che è almeno una fonte di niacina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-La niacina contribuisce al normale funzionaQuesta indicazione può essere impiegata solo per una
-mento del sistema nervoso.
-derrata alimentare che è almeno una fonte di niacina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-La niacina contribuisce alla normale funzione Questa indicazione può essere impiegata solo per una
-psicologica.
-derrata alimentare che è almeno una fonte di niacina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-La niacina contribuisce al mantenimento
-Questa indicazione può essere impiegata solo per una
-di membrane mucose normali.
-derrata alimentare che è almeno una fonte di niacina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-La niacina contribuisce al mantenimento
-Questa indicazione può essere impiegata solo per una
-di una pelle normale.
-derrata alimentare che è almeno una fonte di niacina
-secondo l’allegato 13 numero 28 della presente ordinanza.
-La niacina contribuisce alla riduzione della
-Questa indicazione può essere impiegata solo per una
-stanchezza e dellʼaffaticamento.
-derrata alimentare che è almeno una fonte di niacina
 secondo l’allegato 13 numero 28 della presente ordinanza.
 
 Restrizioni/avvertenze
@@ -5679,6 +5625,70 @@ Restrizioni/avvertenze
 817.022.16
 
 Informazioni sulle derrate alimentari. O del DFI
+
+Derrate alimentari,
+componenti, costituenti,
+categorie di derrate
+alimentari
+
+Indicazione
+
+Condizioni per lʼimpiego
+
+Niacina
+
+La niacina contribuisce al normale metabolismo energetico.
+
+Niacina
+
+La niacina contribuisce al normale funzionamento del sistema nervoso.
+
+Niacina
+
+La niacina contribuisce alla normale funzione
+psicologica.
+
+Niacina
+
+La niacina contribuisce al mantenimento
+di membrane mucose normali.
+
+Niacina
+
+La niacina contribuisce al mantenimento
+di una pelle normale.
+
+Niacina
+
+La niacina contribuisce alla riduzione della
+stanchezza e dellʼaffaticamento.
+
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di niacina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di niacina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di niacina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di niacina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di niacina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di niacina
+secondo l’allegato 13 numero 28 della presente ordinanza.
+
+87
+
+Restrizioni/avvertenze
+
+817.022.16
+
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5720,7 +5730,7 @@ accompagnata dallʼinformazione al consumatore che
 lʼeffetto benefico si ottiene con lʼassunzione di 10 g
 di pectine nellʼambito di un pasto.
 
-87
+88
 
 Restrizioni/avvertenze
 
@@ -5743,7 +5753,7 @@ assunta con abbondante acqua.
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5800,14 +5810,15 @@ Le proteine contribuiscono al mantenimento
 Questa indicazione può essere impiegata solo per una
 di ossa normali.
 derrata alimentare che è almeno una fonte di proteine
+secondo l’allegato 13 numero 26 della presente ordinanza.
 
-88
+89
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5853,13 +5864,12 @@ del sistema immunitario.
 
 Rame
 
-Il rame contribuisce alla protezione del-
+Il rame contribuisce alla protezione delle cellule dallo stress ossidativo.
 
-89
+90
 
 Condizioni per lʼimpiego
 
-secondo l’allegato 13 numero 26 della presente ordinanza.
 Questa indicazione può essere impiegata solo per una
 derrata alimentare che fornisce un apporto giornaliero
 di 100 g di prugne secche. L’indicazione deve essere
@@ -5888,12 +5898,13 @@ Questa indicazione può essere impiegata solo per una
 derrata alimentare che è almeno una fonte di rame secondo
 l’allegato 13 numero 28 della presente ordinanza.
 Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di rame secondo
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Derrate alimentari e oggetti d’uso
+Informazioni sulle derrate alimentari. O del DFI
 
 Derrate alimentari,
 componenti, costituenti,
@@ -5902,11 +5913,8 @@ alimentari
 
 Indicazione
 
-le cellule dallo stress ossidativo.
-
 Condizioni per lʼimpiego
 
-derrata alimentare che è almeno una fonte di rame secondo
 l’allegato 13 numero 28 della presente ordinanza.
 Riboflavina o vitami- La riboflavina contribuisce al normale metaboli- Questa indicazione può essere impiegata solo per una
 na B2
@@ -5947,13 +5955,13 @@ smo del ferro.
 derrata alimentare che è almeno una fonte di riboflavina
 secondo l’allegato 13 numero 28 della presente ordinanza.
 
-90
+91
 
 Restrizioni/avvertenze
 
 817.022.16
 
-Informazioni sulle derrate alimentari. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Derrate alimentari,
 componenti, costituenti,
@@ -6012,47 +6020,7 @@ le cellule dallo stress ossidativo.
 derrata alimentare che è almeno una fonte di selenio
 secondo l’allegato 13 numero 28 della presente ordinanza.
 
-91
-
-Restrizioni/avvertenze
-
-817.022.16
-
-Derrate alimentari e oggetti d’uso
-
-Derrate alimentari,
-componenti, costituenti,
-categorie di derrate
-alimentari
-
-Indicazione
-
-Soluzioni di carboidrati-elettroliti
-
-Le soluzioni di carboidrati-elettroliti aumentano lʼassorbimento di acqua durante
-lʼesercizio fisico.
-
-Soluzioni dicarboidrati-elettroliti
-
 92
-
-Condizioni per lʼimpiego
-
-Per poter recare lʼindicazione, le soluzioni di carboidratielettroliti devono contenere 80–350 kcal/L da carboidrati e
-almeno il 75 per cento dellʼenergia deve essere fornito da
-carboidrati capaci di indurre unʼelevata risposta glicemica,
-quali glucosio, polimeri di glucosio e saccarosio. Inoltre
-le bevande devono contenere tra 20 mmol/l/L (460 mg/L)
-e 50 mmol/l/L (1150 mg/L) di sodio e devono avere
-unʼosmolarità compresa tra 200 e 330 mOsm/kg di acqua.
-Le soluzioni di carboidrati-elettroliti contriPer poter recare lʼindicazione, le soluzioni di carboidratibuiscono al mantenimento di prestazioni di
-elettroliti devono contenere 80–350 kcal/L da carboidrati
-resistenza durante lʼesercizio fisico prolungato. e almeno il 75 per cento dellʼenergia deve essere fornito
-da carboidrati capaci di indurre unʼelevata risposta glicemica, quali glucosio, polimeri di glucosio e saccarosio.
-Inoltre le bevande devono contenere tra 20 mmol/l/L
-(460 mg/L) e 50 mmol/l/L (1150 mg/L) di sodio e devono
-avere unʼosmolarità compresa tra 200 e 330 mOsm/kg
-di acqua.
 
 Restrizioni/avvertenze
 
@@ -6067,53 +6035,55 @@ alimentari
 
 Indicazione
 
+Soluzioni di carboidrati-elettroliti
+
+Le soluzioni di carboidrati-elettroliti aumentano lʼassorbimento di acqua durante
+lʼesercizio fisico.
+
 Condizioni per lʼimpiego
 
-Sostituti dello zucche- Lʼassunzione di derrate alimentari o bevande Lʼindicazione è consentita solo se gli zuccheri sono sostituiti
-ro, ossia edulcoranti che anziché zucchero contengono il prodotto
-nelle derrate alimentari o nelle bevande con sostituti dello
-intensi; xilitolo,
-sostitutivo dello zucchero X (nome del sostitu- zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo,
-sorbitolo, mannitolo, to dello zucchero)42 oppure le altre sorte di
-mannitolo, maltitolo, lactitolo, isomalto, eritritolo, sucrazucchero «D-tagatosio» o isomaltulosio induce losio o polidestrosio, o una loro combinazione, in modo
-maltitolo, lactitolo,
-un minore aumento del glucosio ematico, dopo tale che il contenuto di zuccheri in tali derrate alimentari
-isomalto, eritritolo,
-la loro assunzione, rispetto alle derrate alimenta-o bevande sia ridotto almeno nella misura specificata
-sucralosio
-e polidestrosio oppu- ri o alle bevande contenenti zucchero.
-nellʼallegato 13 numero 32 della presente ordinanza.
-Nel caso del D-tagatosio e dellʼisomaltulosio, essi devono
-re D-tagatosio
-sostituire quantità equivalenti di altri zuccheri nella stessa
-e isomaltulosio
-proporzione specificata nellʼallegato 13 numero 32 della
-presente ordinanza.
+Per poter recare lʼindicazione, le soluzioni di carboidratielettroliti devono contenere 80–350 kcal/L da carboidrati e
+almeno il 75 per cento dellʼenergia deve essere fornito da
+carboidrati capaci di indurre unʼelevata risposta glicemica,
+quali glucosio, polimeri di glucosio e saccarosio. Inoltre
+le bevande devono contenere tra 20 mmol/l/L (460 mg/L)
+e 50 mmol/l/L (1150 mg/L) di sodio e devono avere
+unʼosmolarità compresa tra 200 e 330 mOsm/kg di acqua.
+Soluzioni dicarboiLe soluzioni di carboidrati-elettroliti contriPer poter recare lʼindicazione, le soluzioni di carboidratidrati-elettroliti
+buiscono al mantenimento di prestazioni di
+elettroliti devono contenere 80–350 kcal/L da carboidrati
+resistenza durante lʼesercizio fisico prolungato. e almeno il 75 per cento dellʼenergia deve essere fornito
+da carboidrati capaci di indurre unʼelevata risposta glicemica, quali glucosio, polimeri di glucosio e saccarosio.
+Inoltre le bevande devono contenere tra 20 mmol/l/L
+(460 mg/L) e 50 mmol/l/L (1150 mg/L) di sodio e devono
+avere unʼosmolarità compresa tra 200 e 330 mOsm/kg
+di acqua.
 Sostituti dello zucche- Lʼassunzione di derrate alimentari o bevande Lʼindicazione è consentita solo se gli zuccheri sono
 ro, ossia edulcoranti che anziché zucchero contengono il prodotto
-sostituiti nelle derrate alimentari o nelle bevande che
+sostituiti nelle derrate alimentari o nelle bevande con
 intensi; xilitolo,
-sostitutivo dello zucchero X (nome del sostitu- riducono il pH della placca a un valore inferiore a 5,7
-sorbitolo, mannitolo, to dello zucchero)43 oppure le altre sorte di
-con sostituti dello zucchero, ossia edulcoranti intensi,
-zucchero «D-tagatosio» o isomaltulomaltitolo, lactitolo,
-xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto,
-sio contribuisce al mantenimento della minera- eritritolo, D-tagatosio, isomaltulosio, sucralosio o polideisomalto, eritritolo,
-lizzazione dei denti.
+sostitutivo dello zucchero X (nome del sostitu- sostituti dello zucchero, ossia edulcoranti intensi, xilitolo,
+44
+sorbitolo, mannitolo, to dello zucchero) oppure le altre sorte di
+sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritozucchero «D-tagatosio» o isomaltulosio induce lo, sucralosio o polidestrosio, o una loro combinazione, in
+maltitolo, lactitolo,
+un minore aumento del glucosio ematico, dopo modo tale che il contenuto di zuccheri in tali derrate
+isomalto, eritritolo,
+la loro assunzione, rispetto alle derrate alimenta-alimentari o bevande sia ridotto almeno nella misura
 sucralosio
-strosio, o una loro combinazione, in quantità tali che il
-e polidestrosio; Dconsumo di tali derrate alimentari o bevande non riduca il
-pH della placca a un valore inferiore a 5,7 nel corso
-tagatosio e isomaltulodellʼassunzione e fino a 30 minuti dopo tale assunzione.
-sio
-
-42
-43
+e polidestrosio oppu- ri o alle bevande contenenti zucchero.
+specificata nellʼallegato 13 numero 32 della presente
+re D-tagatosio
+ordinanza. Nel caso del D-tagatosio e dellʼisomaltulosio,
+e isomaltulosio
+essi devono sostituire quantità equivalenti di altri zuccheri
+nella stessa proporzione specificata nellʼallegato 13
+numero 32 della presente ordinanza.
+44
 
 93
 
 Nel caso del D-tagatosio e dell’isomaltulosio si legga qui «altre sorte di zuccheri»
-Vedi nota a piè di pagina relativa al D-tagatosio e all’isomaltulosio
 
 Restrizioni/avvertenze
 
@@ -6130,6 +6100,23 @@ Indicazione
 
 Condizioni per lʼimpiego
 
+Sostituti dello zucche- Lʼassunzione di derrate alimentari o bevande Lʼindicazione è consentita solo se gli zuccheri sono
+ro, ossia edulcoranti che anziché zucchero contengono il prodotto
+sostituiti nelle derrate alimentari o nelle bevande che
+intensi; xilitolo,
+sostitutivo dello zucchero X (nome del sostitu- riducono il pH della placca a un valore inferiore a 5,7
+sorbitolo, mannitolo, to dello zucchero)45 oppure le altre sorte di
+con sostituti dello zucchero, ossia edulcoranti intensi,
+zucchero «D-tagatosio» o isomaltulomaltitolo, lactitolo,
+xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto,
+sio contribuisce al mantenimento della minera- eritritolo, D-tagatosio, isomaltulosio, sucralosio o polideisomalto, eritritolo,
+lizzazione dei denti.
+sucralosio
+strosio, o una loro combinazione, in quantità tali che il
+e polidestrosio; Dconsumo di tali derrate alimentari o bevande non riduca il
+pH della placca a un valore inferiore a 5,7 nel corso
+tagatosio e isomaltulodellʼassunzione e fino a 30 minuti dopo tale assunzione.
+sio
 La sostituzione, nellʼambito di una dieta ipoca- Per poter recare lʼindicazione, una derrata alimentare deve
 Sostituto di un pasto per il controllo del lorica, di due pasti giornalieri con sostituti di un soddisfare i requisiti di cui allʼarticolo 33 lett. b ODPPE.
 peso
@@ -6138,11 +6125,11 @@ Per poter ottenere lʼeffetto indicato, è necessario sostituire
 ogni giorno due pasti con sostituti di un pasto.
 Sostituto di un paLa sostituzione, nellʼambito di una dieta ipoca- Per poter recare lʼindicazione, una derrata alimentare deve
 sto per il controllo
-lorica, di un pasto giornaliero con un sostituto di soddisfare i requisiti di cui allʼarticolo 33 lett. b ODPPE44.
+lorica, di un pasto giornaliero con un sostituto di soddisfare i requisiti di cui allʼarticolo 33 lett. b
 del peso
-un pasto contribuisce al mantenimento del peso Per poter ottenere lʼeffetto indicato, è necessario sostituire
-ogni giorno un pasto con un sostituto di un pasto.
-dopo la perdita di peso.
+un pasto contribuisce al mantenimento del peso ODPPE46. Per poter ottenere lʼeffetto indicato, è necessadopo la perdita di peso.
+rio sostituire ogni giorno un pasto con un sostituto di un
+pasto.
 Steroli e stanoli
 Gli steroli e gli stanoli vegetali contribuisLʼindicazione deve essere accompagnata dallʼinformavegetali
 cono al mantenimento di livelli normali
@@ -6151,10 +6138,12 @@ di colesterolo nel sangue.
 con lʼassunzione giornaliera di almeno 0,8 g di steroli
 o stanoli vegetali.
 
-44
+45
+46
 
 94
 
+Vedi nota a piè di pagina relativa al D-tagatosio e all’isomaltulosio
 RS 817.022.104
 
 Restrizioni/avvertenze
@@ -6678,6 +6667,7 @@ l’allegato 13 numero 28 della presente ordinanza.
 Lo zinco contribuisce al normale metaboliQuesta indicazione può essere impiegata solo per una
 smo degli acidi grassi.
 derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
 
 Vitamina K
 Zinco
@@ -6704,6 +6694,8 @@ categorie di derrate
 alimentari
 
 Indicazione
+
+Condizioni per lʼimpiego
 
 Zinco
 
@@ -6748,38 +6740,35 @@ Zinco
 Lo zinco contribuisce alla normale funzione
 del sistema immunitario.
 
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+Questa indicazione può essere impiegata solo per una
+derrata alimentare che è almeno una fonte di zinco secondo
+l’allegato 13 numero 28 della presente ordinanza.
+
 103
-
-Condizioni per lʼimpiego
-
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
-Questa indicazione può essere impiegata solo per una
-derrata alimentare che è almeno una fonte di zinco secondo
-l’allegato 13 numero 28 della presente ordinanza.
 
 Restrizioni/avvertenze
 
