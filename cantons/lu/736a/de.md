@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2019-10-29"
-source: "https://www.lexfind.ch/tolv/62788/de"
+version: "2019-11-19"
+source: "https://www.lexfind.ch/tolv/62790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 29. Oktober 2019)
+vom 4. Juli 2017 (Stand 19. November 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -84,11 +84,13 @@ Alberswil *
 Wolhusen *
 Willisau *
 Ballwil *
+Root *
 
 4. März 2018
 9. März 2018
 10. Februar 2019
 11. März 2019
+24. Juni 2019
 24. Juni 2019
 
 3. Juli 2018
@@ -96,6 +98,7 @@ Ballwil *
 2. Juli 2019
 17. September 2019
 29. Oktober 2019
+19. November 2019
 
 Nr. 736a
 
@@ -126,6 +129,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Willisau"
 Ziff. 1 Abs. 1, Tabelle,
 "Ballwil"
+Ziff. 1 Abs. 1, Tabelle,
+"Root"
 
 21.11.2017
 
@@ -176,6 +181,14 @@ G 2019-040
 eingefügt
 
 G 2019-049
+
+19.11.2019
+
+19.11.2019
+
+eingefügt
+
+G 2019-058
 
 4
 
@@ -236,6 +249,14 @@ G 2019-040
 
 29.10.2019
 
+eingefügt
+
+G 2019-049
+
+19.11.2019
+
+19.11.2019
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -248,6 +269,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Willisau"
 Ziff. 1 Abs. 1, Tabelle,
 "Ballwil"
+Ziff. 1 Abs. 1, Tabelle,
+"Root"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -255,4 +278,4 @@ G 2017-103
 
 eingefügt
 
-G 2019-049
+G 2019-058
