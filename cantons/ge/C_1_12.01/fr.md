@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180031/fr"
+version: "2019-11-19"
+source: "https://www.lexfind.ch/tolv/190304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -97,7 +97,6 @@ handicapés.
 Chapitre III Pédagogie spécialisée
 Art. 10 Offre
 1 L'offre en matière de pédagogie spécialisée couvre les prestations énoncées ci-après.
-
 Conseil et soutien
 
 2 Cette prestation comprend l'intervention sporadique ou l'assistance ponctuelle auprès des enfants ou des jeunes ainsi qu'auprès de leur entourage par des intervenants pourvus d'une
@@ -187,6 +186,7 @@ Art. 18 Transport
 L'évaluation du besoin de transport tient compte du handicap de l'enfant ou du jeune, de son degré d'autonomie et des circonstances de chaque cas.
 
 Section 4 Procédure et financement
+
 Art. 19 Requête ou signalement au secrétariat à la pédagogie spécialisée
 1 Toute demande de mesure individuelle renforcée en pédagogie spécialisée est adressée au secrétariat à la pédagogie spécialisée par les représentants légaux ou l'élève majeur, au
 moyen des formules officielles mises à disposition.
@@ -195,7 +195,6 @@ direction de l’institution le signale aux responsables légaux et les oriente 
 3 Lorsque l’école pressent chez un élève ou un jeune un besoin susceptible de faire l’objet d’une mesure individuelle renforcée en pédagogie spécialisée, elle le signale aux
 représentants légaux et leur propose sa collaboration pour le dépôt de la demande.
 4 Le secrétariat à la pédagogie spécialisée transmet à l'office médico-pédagogique une copie des demandes relatives à une mesure d'enseignement spécialisé déposées par les
-
 représentants légaux, afin de permettre à cet office d'anticiper les besoins dans ce domaine.
 5 A défaut de dépôt de demande relative à une mesure d'enseignement spécialisé par les représentants légaux, la direction de l'établissement scolaire signale la situation à l'office
 médico-pédagogique et en informe par écrit les représentants légaux. Sur la base de l'évaluation scolaire de l'élève et si nécessaire, l'office médico-pédagogique signale la situation au
@@ -263,9 +262,9 @@ Art. 28 Conditions et procédure d'accréditation
 1 Les structures d'enseignement spécialisé soumises à accréditation doivent répondre aux « Standards de qualité des cantons pour la reconnaissance des prestataires dans le
 domaine de la pédagogie spécialisée », adoptés par la Conférence suisse des directeurs cantonaux de l’instruction publique le 25 octobre 2007, figurant à l'annexe 3, lettres a à h, de
 l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée, dans son état au jour de l'entrée en vigueur du présent règlement.
-2 Les institutions à caractère résidentiel doivent en outre répondre aux conditions de l'ordonnance fédérale réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du
-19 octobre 1977.
+2 Les institutions à caractère résidentiel doivent en outre répondre aux conditions de l'ordonnance fédérale sur le placement d'enfants (10), du 19 octobre 1977.
 3 La demande d'accréditation est adressée par écrit à la direction générale de l'office de l’enfance et de la jeunesse (2) par le responsable ou la responsable de l'école ou de l'institution.
+
 4 La direction générale de l'office de l’enfance et de la jeunesse (2) délivre l'accréditation au responsable ou à la responsable de l'école ou de l'institution.
 Art. 29 Evaluation périodique
 1 Le secrétariat à la pédagogie spécialisée s'assure régulièrement que les conditions dont dépend l'accréditation des structures d'enseignement spécialisé sont respectées, notamment
@@ -277,7 +276,6 @@ sa délivrance ne sont plus réalisées.
 
 Section 3 Logopédistes et thérapeutes en psychomotricité exerçant à titre indépendant
 Art. 31 Conditions et procédure
-
 1 Pour être accrédités, les logopédistes et les thérapeutes en psychomotricité exerçant à titre indépendant doivent répondre aux conditions cumulatives suivantes :
 a) être en possession d'un diplôme reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique;
 b) être au bénéfice d'une autorisation de pratique délivrée par le département chargé de la santé;
@@ -518,7 +516,6 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – 5-méthyltétrahydrofolate-homocystéine S-méthyltransférase
 – Acrodermatite entéropatique avec déficit en zinc (E 83.2)
 – Acidurie 4-hydroxybutyrique
-
 – Agénésie du corps calleux
 – CCFDN (Q 87.0)
 – Chorée de Huntington (G 10)
@@ -594,6 +591,7 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Atkin-Flaitz
 – Syndrome de Bannayan-Riley-Ruvalcaba (Q 87.8)
 – Syndrome de Baraitser-Reardon (Q 87.8)
+
 – Syndrome de Bardet-Bield
 – Syndrome de Barroquer-Simmons
 – Syndrome de Basel-Vanagaite-Sirota (Q 04.3)
@@ -628,7 +626,6 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Da Silva
 – Syndrome de David
 – Syndrome de De Barsy
-
 – Syndrome de Die Smulders-Vles-Fryns
 – Syndrome de Debakan-Arima (Q 87.8)
 – Syndrome de Der Kaloustian-McIntosh-Silver
@@ -695,6 +692,7 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Kuzniecky
 – Syndrome de Lambert (Q 87.8)
 – Syndrome de Landau-Kleffner
+
 – Syndrome de Laurence-Moon (Q 87.8)
 – Syndrome de Laxova-Opitz ou de Waisman
 – Syndrome de Lennox-Gastaut (G 40.4)
@@ -738,7 +736,6 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Pallister-Killian (Q 99.8)
 – Syndrome de Pallister W
 – Syndrome de Partington
-
 – Syndrome de Pashayan
 – Syndrome de Passwell-Goodman-Siprkowski
 – Syndrome de Patau ou trisomie 13 (Q 91.4)
@@ -796,6 +793,7 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Tranebjareg-Svejgaard
 – Syndrome de Troyer
 – Syndrome de Van Benthem-Driessen-Hanveld
+
 – Syndrome de Varadi-Papp (Q 87.0)
 – Syndrome de Vasquez-Hurst
 – Syndrome de Verloes-Gillerot-Fryns (Q 56.3)
@@ -844,7 +842,6 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 ANNEXE II
 
 Liste des diagnostics CIM-10 donnant droit aux prestations d'école et d'éducation précoce spécialisée
-
 F 06 à F 09 :
 
 Troubles mentaux organiques
@@ -926,6 +923,7 @@ F 31 : Trouble affectif bipolaire
 F 33 : Trouble dépressif récurrent
 F 34 : Trouble de l'humeur persistant
 F 80 : Trouble spécifique du développement de la parole et du langage
+
 F 81 : Trouble spécifique du développement des acquisitions scolaires
 F 82 : Trouble spécifique du développement moteur
 F 83 : Trouble spécifique mixte du développement
@@ -1095,7 +1093,7 @@ C 71
 
 →
 OIC
-384 :
+384 : Médulloblastome, épendymome, gliome
 
 F 06 à F 09
 
@@ -1108,8 +1106,6 @@ F 84
 →
 OIC
 401 : Psychose primaire et autisme infantile
-
-Médulloblastome, épendymome, gliome
 
 G 10 / G 11 / G 12 →
 / G 13 / G 90.1 /
@@ -1166,6 +1162,7 @@ et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 7. a. : chap. VIII, 40
 8. n.t. : 3°cons., 1, 3/4, 6/1 phr. 1; a. : 1°cons.
 9. n.t. : rectification selon 7C/1, B 2 05 (1, 8/1)
+10. n.t. : rectification selon 7C/1, B 2 05 (28/2)
 
 09.11.2011 17.11.2011
 24.04.2013 01.05.2013
@@ -1179,6 +1176,7 @@ Modifications :
 16.12.2015
 20.01.2016
 04.09.2018
+19.11.2019
 
 15.05.2014
 30.07.2014
@@ -1187,3 +1185,4 @@ Modifications :
 19.12.2015
 27.01.2016
 04.09.2018
+19.11.2019
