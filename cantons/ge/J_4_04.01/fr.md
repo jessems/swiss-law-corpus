@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/178978/fr"
+version: "2019-11-19"
+source: "https://www.lexfind.ch/tolv/190641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ J 4 04.01
 
 Tableau historique
 du 25 juillet 2007
-(Entrée en vigueur : 1 er août 2007)
+(Entrée en vigueur : 1er août 2007)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (ci‑après : la loi); (7)
@@ -101,11 +101,11 @@ l'assurance-maladie.
 nécessaire pour couvrir le solde à l'assureur LAMal à titre d'avance. Ce montant est remboursé par le bénéficiaire au service de l'assurance-maladie. L'Hospice général est chargé de
 son encaissement, pour le compte du service de l'assurance-maladie. Lorsque le bénéficiaire refuse de rembourser le montant de cette avance, le complément d'aide sociale n'est pas
 octroyé et il est mis fin à l'avance.
+
 Art. 4A (7) Pensions alimentaires et contributions d'entretien
 1 En application de l'article 22, alinéa 3, de la loi, les pensions alimentaires ainsi que les contributions d'entretien fixées par le juge ou une autorité compétente sont prises en compte
 contre remise des justificatifs de versement et à concurrence des montants fixés par la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977, et son règlement
 d'application, du 2 juin 1986, pour autant qu'elles aient été régulièrement versées par le débiteur avant l'ouverture de son droit à l'aide sociale.
-
 2 Ne sont pas pris en compte les montants versés en remboursement d'arriérés de pensions alimentaires et de contributions d'entretien, que celles-ci fassent ou non l'objet de
 poursuites.
 3 Le paiement des pensions alimentaires et des contributions d'entretien fait l'objet d'un contrôle mensuel systématique. Sans preuve originale du paiement, ces montants ne sont pas
@@ -191,6 +191,7 @@ Art. 9 Liste des autres prestations circonstancielles
 1 En application de l'article 25, alinéa 1, lettre b, de la loi, les autres prestations circonstancielles décrites ci-après sont accordées au bénéficiaire de prestations d'aide financière aux
 conditions cumulatives et dans les limites suivantes :
 a) les frais concernent des prestations de tiers reçues durant une période d’aide financière au sens de l’article 28 de la loi;
+
 b) la facture du prestataire ou le décompte de l’assureur relatif à ces frais sont présentés au remboursement dans le délai de 3 mois à compter de la date à laquelle ils sont
 établis. (7)
 Franchises et quotes-parts
@@ -295,6 +296,7 @@ Section 6 Aide financière provisoire
 Art. 12 Etendue
 1 L’aide financière provisoire prévue par l’article 28, alinéa 3, de la loi peut être accordée lorsque la demande de prestations est incomplète sans faute du demandeur. Elle est limitée à
 trois mois.
+
 2 L’aide provisoire comprend toutes les prestations, à l’exception des prestations à caractère incitatif.
 
 Chapitre II Aide financière exceptionnelle
@@ -308,7 +310,6 @@ b) ne pas faire ménage commun avec son père et/ou sa mère. (3)
 3 En complément aux prestations définies à l'article 19, l’étudiant ou la personne en première formation est mis au bénéfice d’un supplément d’intégration en application de l'article 7 du
 présent règlement.
 4 L’étudiant de moins de 25 ans ou la personne en formation qui fait ménage commun avec son père et/ou sa mère est intégré au groupe familial de celui‑ci.
-
 5 Sont au bénéfice de l'aide ordinaire :
 a) les personnes en formation dans une filière professionnelle du degré secondaire II (23) (attestation fédérale ou certificat fédéral de capacité) ou tertiaire B (23) (écoles
 professionnelles supérieures);
@@ -355,7 +356,7 @@ Les prestations d’aide financière exceptionnelle octroyées aux personnes de 
 composition du groupe familial.
 
 Section 2 Prestations
-Art. 19 Aide financière (10)
+Art. 19 Aide financière(10)
 1 L’aide financière exceptionnelle est accordée au demandeur et au groupe familial, défini par l'article 13 de la loi, dont il fait partie.
 2 Elle comprend les prestations mensuelles suivantes : (3)
 a) le forfait d'entretien, soit :
@@ -377,6 +378,7 @@ g) la prise en charge des pensions alimentaires, dans les limites prévues par l
 h) l'allocation de régime au sens de l'article 5, alinéa 2. (7)
 3 Les personnes qui perçoivent une aide financière exceptionnelle en application de l'alinéa 2 ont droit à la prise en charge :
 a) des franchises et quote-part, au sens de l'article 9, alinéa 2, sur présentation du décompte de prestations;
+
 b) des frais dentaires au sens de l'article 9, alinéa 4;
 c) des frais de lunettes ou de lentilles au sens de l'article 9, alinéa 5;
 d) des frais spéciaux dus à la maladie ou au handicap au sens de l'article 9, alinéa 6;
@@ -397,7 +399,6 @@ b) une aide à la réinstallation à concurrence de 3 000 francs par dossier (pe
 c) une aide individuelle supplémentaire de 1 000 francs par personne adulte et de 500 francs par enfant composant le groupe familial;
 d) si nécessaire, une aide médicale destinée à la prise en charge de médicaments pendant une durée de 3 mois, à concurrence de 1 500 francs par dossier (personnes seules ou
 groupes familiaux).
-
 3 Les personnes qui perçoivent une prestation d'aide au retour en application de l'alinéa 2 ont en outre droit à la prise en charge des mesures d'accompagnement fournies par le centre
 cantonal de conseil en vue du retour, ainsi que par les organismes mandatés par celui-ci, telles que la recherche d'informations dans le pays du retour, l'assistance au voyage, le
 versement dans le pays de retour de l'aide financière pour la réalisation du projet de réinstallation sur la base des vérifications utiles, le suivi de la réalisation de ce projet.
@@ -460,6 +461,7 @@ Art. 23A(7) Composition et missions
 1 Le service de réinsertion professionnelle (ci-après : service) de l'Hospice général comprend des spécialistes formés à la réinsertion professionnelle. Il fonctionne comme un office
 régional de placement au sens de l’article 85b de la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982.
 2 Il gère de manière centralisée l'inscription au stage d'évaluation à l'emploi des personnes nouvellement inscrites à l'aide sociale ainsi que des personnes qui pourraient bénéficier des
+
 mesures d'insertion professionnelle prévues par la loi.
 3 A l'issue du stage d'évaluation à l'emploi, le service interprète les observations et recommandations émises par les prestataires. Sur cette base, le service peut soit :
 a) transférer la personne à un centre d'action sociale pour l'établissement d'un contrat d'aide sociale individuel selon l'article 15, lettres a, b et d, de la loi;
@@ -485,7 +487,6 @@ d) si la cible professionnelle n’est plus en adéquation avec le marché du tr
 alors transférée à un centre d'action sociale.
 Art. 23C(7) Collaboration entre services et pilotage
 1 Le service collabore étroitement avec le service des mesures pour l'emploi de l'office cantonal de l'emploi pour la mise en place, l'évaluation continue et l'adaptation du stage
-
 d'évaluation à l'emploi. Cette collaboration intervient de la manière suivante :
 a) le service des mesures pour l'emploi est responsable de la relation contractuelle avec le ou les prestataires;
 b) l'évaluation de la prestation et la décision d'éventuelles adaptations se font conjointement entre le service et le service des mesures pour l'emploi;
@@ -543,13 +544,14 @@ conditions énumérées à l'article 32, alinéa 3, lettres a à d, de la loi en
 2 Si le service estime la mesure appropriée dans le cadre du plan de réinsertion, il dépose une demande d'allocation de retour en emploi auprès de l'office cantonal de l'emploi. Cette
 demande est accompagnée du contrat de travail de droit privé conclu avec l'entreprise, conforme aux usages professionnels et locaux de la branche.
 3 Déposée auprès de l'office cantonal de l'emploi qui est compétent pour la suite de la procédure, la demande est régie par les articles 23 (préavis de la commission tripartite du marché
+
 de l'emploi), 27 (montant et versement de l'allocation) et 30 (réserves) du règlement d'exécution de la loi en matière de chômage, du 23 janvier 2008.(12)
 Art. 23H(18) Emploi de solidarité
 1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'un emploi de solidarité sans être inscrits auprès de l'office cantonal de l'emploi. Les modalités décrites à l'article
 45G de la loi en matière de chômage, du 11 novembre 1983, s'appliquent.
 2 Le service examine, selon des critères adaptés aux bénéficiaires de l'aide sociale, l'éligibilité de la personne pour un emploi de solidarité. Il dépose ensuite la candidature du
-bénéficiaire auprès du service des emplois de solidarité de l'office cantonal de l'emploi.
-3 Déposé auprès du service des emplois de solidarité, compétent pour la suite de la procédure, le dossier de candidature est soumis aux modalités prévues par les articles 41
+bénéficiaire auprès du service d’aide au retour à l’emploi (26) de l'office cantonal de l'emploi.
+3 Déposé auprès du service d’aide au retour à l’emploi (26), compétent pour la suite de la procédure, le dossier de candidature est soumis aux modalités prévues par les articles 41
 (changement d'emploi), 42 (convention), 43 (salaires), 44 (allocation complémentaire) et 44A (encouragement à la réinsertion) du règlement d'exécution de la loi en matière de
 chômage, du 23 janvier 2008.
 
@@ -623,6 +625,7 @@ c) d'autres prestations de première nécessité que l'Hospice général peut d�
 déplacements indispensables;
 d) la mise à disposition par l'Hospice général d'une permanence qui assure un soutien social et ponctuel en vue du retour.
 2 En complément des prestations d'aide d'urgence visées à l'alinéa 1, les personnes concernées bénéficient de la couverture d'une assurance obligatoire des soins, en application de
+
 l’article 92d de l’ordonnance fédérale sur l’assurance-maladie, du 27 juin 1995, avec prise en charge de la prime, franchise et quote-part, moyennant affiliation auprès d’un assureur
 faisant partie du réseau de soins asile.
 Art. 29B(1) Prestations d'aide financière
@@ -655,7 +658,6 @@ de 15 à 30 jours ouvrables s'agissant des personnes visées par la section 1A d
 la situation de l'intéressé. (1)
 4 Dans le cas où le demandeur ne dispose pas de documents permettant son identification par l'office, il lui est demandé de se soumettre à une identification formelle avec prise
 d'empreintes effectuée par la police, en collaboration avec l'office.
-
 5 Si l'office ne peut établir le document de contrôle dans l'immédiat, il établit un document provisoire.
 Art. 31 Procédure à l'Hospice général
 1 Pour obtenir les prestations d'aide d'urgence, le demandeur doit présenter à l'Hospice général le document de contrôle établi par l'office.
@@ -699,6 +701,7 @@ Art. 38 Autres bénéficiaires
 – 200 000 francs pour un couple marié ou lié par un partenariat enregistré.
 2 Ces montants sont majorés de 25 000 francs par enfant à charge, mineur ou en formation.
 3 Le revenu comprend le revenu imposable et une partie de la fortune déterminée selon le taux de conversion recommandé par la Conférence suisse des institutions d'action sociale
+
 (CSIAS).
 Art. 39 Montant de la contribution
 1 La contribution est déterminée en fonction d'une échelle fixée par directives, sur la base d'un accord négocié avec les parents, qui tient compte des éventuelles répercussions sur les
@@ -791,23 +794,47 @@ a. : 21
 11. n. : 10/3; n.t. : 22/2 phr. 1
 12. n.t. : 23F/3
 13. n.t. : rectification selon 7C/1, B 2 05 (9/17)
+
+10.12.2007 01.01.2008
+
 14. n.t. : rectification selon 7C/1, B 2 05 (5/3)
 15. n.t. : Remplacement de « service d'évaluation des lieux de placement de l'office de la jeunesse » par « service d'autorisation et de surveillance de l'accueil de jour de
 l'office de l'enfance et de la jeunesse » : 5/6
 16. n.t. : 29F
+
+01.01.2013 01.01.2013
+24.04.2013 01.05.2013
+
 17. n.t. : rectification selon 7C/1, B 2 05 (17/1a, 23C/3, 30 (note), 30/2, 34)
 18. n. : (d. : 23F-23H >> 23G-23I) 23F;
 n.t. : 7A/2, 7A/3
+
+15.05.2014 15.05.2014
+11.06.2014 01.09.2014
+
 19. n.t. : 23B/3, 23D/2
 20. n.t. : 7A, 23B/3, 23D/2
+
+23.07.2014 01.09.2014
+04.02.2015 01.01.2015
+
 21. n. : 23A/4, (d. : 23D/2 >> 23D/3) 23D/2;
 n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 22. n. : 43/5, 43/6, 43/7; n.t. : 4, 9/2, 9/3
 23. n.t. : rectification selon 7C/1, B 2 05 (13/5a, 23C/3)
+
+25.05.2016 01.01.2017
+
 24. n.t. : rectification selon 7C/1, B 2 05 (23C/3)
 25. n.t. : rectification selon 7C/1, B 2 05 (34)
 
-10.12.2007 01.01.2008
+14.05.2019 14.05.2019
+03.09.2019 03.09.2019
+
+26. n.t. : rectification selon 7C/1, B 2 05 (23H/2, 23H/3)
+
+19.11.2019 19.11.2019
+
 11.11.2008 11.11.2008
 17.06.2009 01.07.2009
 28.10.2009 01.01.2010
@@ -821,15 +848,8 @@ n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 27.06.2012 01.11.2012
 25.07.2012 01.08.2012
 03.09.2012 03.09.2012
-01.01.2013 01.01.2013
-24.04.2013 01.05.2013
+
 12.03.2014 01.04.2014
-15.05.2014 15.05.2014
-11.06.2014 01.09.2014
-23.07.2014 01.09.2014
-04.02.2015 01.01.2015
-25.05.2016 01.01.2017
+
 02.11.2016 01.01.2017
 04.09.2018 04.09.2018
-14.05.2019 14.05.2019
-03.09.2019 03.09.2019
