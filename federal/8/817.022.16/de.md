@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Verordnung des EDI vom 16. Dezember 2016 betreffend die Information über Lebensmittel (LIV)"
 short: "LIV"
 lang: "de"
-version: "2019-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20190820/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20190820-de-pdf-a.pdf"
+version: "2019-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20191119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20191119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ betreffend die Information über Lebensmittel
 817.022.16
 
 (LIV)
-vom 16. Dezember 2016 (Stand am 20. August 2019)
+vom 16. Dezember 2016 (Stand am 19. November 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 12 Absätze 3 und 4, 36 Absätze 3 und 4, 37 Absatz 3 und 4,
@@ -504,18 +504,16 @@ b.
 
 von den Konsumentinnen und Konsumenten normalerweise mit der Sachbezeichnung in Verbindung gebracht wird;
 
-7
-
-817.022.16
-
-Lebensmittel und Gebrauchsgegenstände
-
 c.
 
 in der Kennzeichnung durch Worte, Bilder oder grafische Darstellungen
 hervorgehoben wird;
+7
 
+817.022.16
 d.
+
+Lebensmittel und Gebrauchsgegenstände
 
 von wesentlicher Bedeutung für die Charakterisierung eines Lebensmittels
 und seine Unterscheidung von anderen Erzeugnissen ist, mit denen es aufgrund seiner Bezeichnung oder seines Aussehens verwechselt werden könnte.
@@ -566,15 +564,15 @@ b.
 
 Hinweise über die Behandlung des Produktes nach dem Auftauen;
 
+c.
+
+einen Vermerk wie «nach dem Auftauen nicht wieder einfrieren».
+
 SR 817.024.1
 
 Information über Lebensmittel. V des EDI
 
-c.
-
 817.022.16
-
-einen Vermerk wie «nach dem Auftauen nicht wieder einfrieren».
 
 5 Die Aufbewahrungstemperatur kann in Form eines Piktogramms angegeben wer-
 
@@ -768,7 +766,7 @@ Vorbehalten bleibt Artikel 5 Absatz 2.
 Art. 18
 1 Bei Getränken mit einem Alkoholgehalt von mehr als 1,2 Volumenprozent muss
 
-der Alkoholgehalt in «% vol» angegeben werden. Der tatsächliche Gehalt darf vom
+der Alkoholgehalt in «% vol.» angegeben werden. Der tatsächliche Gehalt darf vom
 angegebenen Gehalt um höchstens 0,5 Volumenprozent nach oben oder nach unten
 abweichen.
 2 Die Bestimmung des Alkoholgehalts richtet sich nach der Messmittel-Verordnung
@@ -2277,7 +2275,7 @@ Landwirtschaftsorganisation der Vereinten Nationen)
 
 Information über Lebensmittel. V des EDI
 
-Anhang 5
+Anhang 527
 (Art. 8 Abs. 5)
 
 Angabe und Bezeichnung der Zutaten
@@ -2336,8 +2334,12 @@ Können im Verzeichnis der Zutaten
 unter der Bezeichnung «Obst», «Gemüse» oder «Pilze» zusammengefasst
 werden, gefolgt vom Hinweis «in veränderlichen Gewichtsanteilen», wobei
 unmittelbar danach die vorhandenen
-Obst-, Gemüse- oder Pilzsorten aufzuführen sind. In diesen Fällen wird die
-Mischung nach Artikel 8 Absatz 2 nach
+Obst-, Gemüse- oder Pilzsorten aufzu-
+
+27
+
+Bereinigt duch Berichtigung vom 19. Nov. 2019 (AS 2019 3683).
+
 35
 
 817.022.16
@@ -2348,6 +2350,8 @@ Lebensmittel und Gebrauchsgegenstände
 
 Bezeichnung
 
+führen sind. In diesen Fällen wird die
+Mischung nach Artikel 8 Absatz 2 nach
 dem Gewichtsanteil der Gesamtheit der
 vorhandenen Obst-, Gemüse, oder
 Pilzsorten im Zutatenverzeichnis aufgeführt.
@@ -2366,9 +2370,9 @@ des Enderzeugnisses ausmachen
 
 7.
 
-Können im Verzeichnis der Zutaten mit
-Ähnliche und untereinander austauschbare Zutaten, die bei der Her- der Angabe «Enthält … oder …» aufgeführt werden, sofern mindestens eine
-stellung oder der Zubereitung eivon höchstens zwei Zutaten im Endernes Lebensmittels verwendet werzeugnis vorhanden ist. Diese Vorschrift
+Ähnliche und untereinander ausKönnen im Verzeichnis der Zutaten mit
+tauschbare Zutaten, die bei der Her- der Angabe «Enthält … oder …» aufgestellung oder der Zubereitung eiführt werden, sofern mindestens eine
+nes Lebensmittels verwendet wervon höchstens zwei Zutaten im Enderzeugnis vorhanden ist. Diese Vorschrift
 den können, ohne dass sie dessen
 Zusammensetzung, dessen Art oder gilt nicht für in Teil C dieses Anhangs
 dessen empfundenen Wert verändern, aufgeführte Lebensmittelzusatzstoffe
@@ -2404,8 +2408,7 @@ den übrigen Zutaten aufgezählt werden.
 
 Können im Verzeichnis der Zutaten
 unter der Bezeichnung «pflanzliche
-Fette» oder «Pflanzenfette» zusammengefasst werden, wobei unmittelbar
-danach eine Liste mit den Angaben der
+Fette» oder «Pflanzenfette» zusammen-
 
 817.022.16
 
@@ -2415,6 +2418,8 @@ Definition der Klasse
 
 Bezeichnung
 
+gefasst werden, wobei unmittelbar
+danach eine Liste mit den Angaben der
 speziellen pflanzlichen Herkunft aufzuführen ist, nach der der Hinweis «in
 veränderlichen Gewichtsanteilen»
 folgen kann. Im Falle einer Zusammenfassung werden die pflanzlichen Fette
@@ -2463,7 +2468,6 @@ Mischungen von Mehl aus zwei oder mehr Getreidearten
 Getreidearten, aus denen es hergestellt
 ist, in abnehmender Reihenfolge ihres
 Gewichtsanteils
-
 37
 
 817.022.16
@@ -2559,7 +2563,7 @@ diejenige Klasse anzugeben, der die Zutat aufgrund ihrer hauptsächlichen
 Wirkung für das betreffende Lebensmittel zuzuordnen ist. Vorbehalten
 bleibt Artikel 10.
 Antioxidationsmittel
-Modifizierte Stärke27
+Modifizierte Stärke28
 Backtriebmittel
 Säuerungsmittel
 Emulgator
@@ -2569,7 +2573,7 @@ Schaummittel
 Festigungsmittel
 Schaumverhüter
 Feuchthaltemittel
-Schmelzsalze28
+Schmelzsalze29
 Füllstoff
 Stabilisator
 Geliermittel
@@ -2593,7 +2597,7 @@ Aromen sind mit folgenden Begriffen zu bezeichnen:
 
 «Aroma/Aromen», einer genaueren Bezeichnung oder einer Beschreibung
 des Aromas, wenn der Aromabestandteil Aromen im Sinne von Artikel 2
-Absatz 1 Buchstaben b–h der Aromenverordnung des EDI vom 16. Dezember 201629 enthält;
+Absatz 1 Buchstaben b–h der Aromenverordnung des EDI vom 16. Dezember 201630 enthält;
 
 1.2
 
@@ -2601,11 +2605,11 @@ Absatz 1 Buchstaben b–h der Aromenverordnung des EDI vom 16. Dezember 201629 e
 Aromabestandteil Aromen im Sinne von Artikel 2 Absatz 1 Buchstabe e der
 Aromenverordnung des EDI enthält und den Lebensmitteln einen Räuchergeschmack verleiht.
 
-27
 28
 29
+30
 
-Die Angabe der Funktionsklasse oder der E-Nummer ist nicht erforderlich.
+Die Angabe der Einzelbezeichnung oder der E-Nummer ist nicht erforderlich.
 Nur im Fall von Schmelzkäse und von Erzeugnissen auf der Grundlage von Schmelzkäse.
 SR 817.022.41
 
@@ -3400,7 +3404,7 @@ Erythritol
 Information über Lebensmittel. V des EDI
 
 817.022.16
-Anhang 1330
+Anhang 1331
 (Art. 29 Abs. 3)
 
 Nährwertbezogene Angaben und Voraussetzungen
@@ -3459,7 +3463,7 @@ Fettarm
 Die Angabe, ein Lebensmittel sei fettarm, sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, ist nur
 zulässig, wenn das Produkt:
 
-30
+31
 
 Die Berichtigung vom 20. Aug. 2019 betrifft nur den französischen und italienischen Text
 (AS 2019 2627).
@@ -3686,7 +3690,7 @@ Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bed
 20.2
 
 Bei anderen Wässern als natürliches Mineral- und Quellwasser nach Artikel
-5 und Artikel 12 der Verordnung des EDI vom 16. Dezember 201631 über
+5 und Artikel 12 der Verordnung des EDI vom 16. Dezember 201632 über
 Getränke darf der Wert 2 mg Natrium pro 100 ml nicht übersteigen.
 
 20.3
@@ -3735,7 +3739,7 @@ Natrium oder Kochsalz oder irgendeine andere Zutat enthält, der Natrium oder
 Kochsalz zugesetzt wurde, und das Produkt nicht mehr als 0,12 g Natrium oder den
 entsprechenden Gehalt an Kochsalz pro 100 g oder 100 ml enthält.
 
-31
+32
 
 SR 817.022.12
 
@@ -3899,10 +3903,10 @@ b. höchstens 1 g pro 100 g Trockenmasse beträgt.
 
 35.2
 
-Eiweissarme Teigwaren können, in Abweichung von Teigwaren nach Artikel 70–72 der Verordnung des EDI vom 16. Dezember 201632 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz, wechselnde Anteile
+Eiweissarme Teigwaren können, in Abweichung von Teigwaren nach Artikel 70–72 der Verordnung des EDI vom 16. Dezember 201633 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz, wechselnde Anteile
 an Stärke enthalten.
 
-32
+33
 
 60
 
@@ -4739,7 +4743,7 @@ Jod trägt zur Erhaltung normaler Haut bei.
 
 Jod
 
-33
+34
 
 Verwendungsbedingungen
 
@@ -4766,7 +4770,7 @@ Kakaopulver) oder bei dunkler Schokolade verwendet
 werden, die mindestens eine tägliche Aufnahme von
 200 mg Kakaoflavanolen mit einem Polymerisationsgrad
 von 1–10 liefern.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201333 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201334 geschützt.
 Die Angabe darf nur für Kapseln oder Tabletten mit
 Kakaoextrakt mit einem hohen Anteil an Flavanolen
 verwendet werden, die mindestens eine tägliche Aufnahme
@@ -4815,7 +4819,7 @@ Muskelfunktion (Kontraktion) bei.
 
 Kohlenhydrate
 
-34
+35
 
 75
 
@@ -4823,7 +4827,7 @@ Verwendungsbedingungen
 
 Einschränkungen/Warnhinweise
 
-nung (EU) 2015/53934 geschützt.
+nung (EU) 2015/53935 geschützt.
 Die Angabe darf nur für Lebensmittel verwendet werden,
 die die Mindestanforderungen an eine Kaliumquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
@@ -4934,7 +4938,7 @@ Kupfer
 Kupfer
 Lactase
 
-35
+36
 
 77
 
@@ -4966,7 +4970,7 @@ die die Mindestanforderungen an eine Kupferquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Bei Personen, die Probleme mit der VerdauDie Angabe darf nur verwendet werden für Nahrungsung von Lactose haben, verbessert Lactase die ergänzungsmittel mit einem Mindestgehalt von
 Lactoseverdauung.
-4500 FCC35-Einheiten in Verbindung mit der an die
+4500 FCC36-Einheiten in Verbindung mit der an die
 Zielgruppe gerichteten Empfehlung der Einnahme bei
 jeder lactosehaltigen Mahlzeit.
 
@@ -4997,7 +5001,7 @@ Die Angabe darf nur bei Lebensmitteln verwendet werden, bei denen die verdaulich
 mindestens 55 % dieser Kohlenhydrate aus verdaulicher
 Stärke bestehen, wobei diese zu mindestens 40 % aus SDS
 besteht.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201336 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201337 geschützt.
 Die Verdauung der im Produkt enthaltenen
 Lebende JoghurtDamit die Angabe zulässig ist, sollte der Joghurt oder
 kulturen
@@ -5036,7 +5040,7 @@ hohen Gehalt an langsam verdaulicher Stärke
 einer Mahlzeit weniger stark an als beim Verzehr von Erzeugnissen mit geringem
 SDS-Gehalt.
 
-36
+37
 
 78
 
@@ -5130,7 +5134,7 @@ Mangan
 Mangan
 Mangan
 
-37
+38
 
 80
 
@@ -5149,7 +5153,7 @@ teilung.
 die die Mindestanforderungen an eine Magnesiumquelle
 nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Das Ersetzen von einer der täglichen MahlDamit die Angabe zulässig ist, sollte das Lebensmittel den
-zeiten im Rahmen einer kalorienarmen Ernäh- Anforderungen von Art .31 Bst. b VLBE37 entsprechen.
+zeiten im Rahmen einer kalorienarmen Ernäh- Anforderungen von Art .31 Bst. b VLBE38 entsprechen.
 rung durch einen solchen Mahlzeitersatz trägt Um die angegebene Wirkung zu erzielen, sollte täglich
 dazu bei, das Gewicht nach Gewichtsabnahme eine Mahlzeit durch einen solchen Mahlzeitersatz ersetzt
 werden.
@@ -5204,9 +5208,9 @@ Die Angabe darf nur für Lebensmittel verwendet werden,
 deren Verzehr eine tägliche Aufnahme von mindestens
 12 g nativem Zichorieninulin liefert, einer nicht fraktionierten Mischung von Monosacchariden (< 10 %), Disacchariden, inulinartigen Fructanen und aus Zichorienwurzeln gewonnenem Inulin mit einem mittleren
 Polymerisationsgrad von ≥ 9.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) 2015/231438 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) 2015/231439 geschützt.
 
-38
+39
 
 81
 
@@ -5247,11 +5251,11 @@ Niacin trägt zu einem normalen Energiestoffwechsel bei.
 Neuformulierte säuerliche Getränke dürfen nur dann mit
 der Angabe versehen werden, wenn sie der Beschreibung
 des Lebensmittels entsprechen, zu dem die Angabe gemacht wird.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201339 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201340 geschützt.
 
 Niacin
 
-39
+40
 
 82
 
@@ -6190,7 +6194,7 @@ Weizenkleie
 Weizenkleie trägt zur Beschleunigung
 der Darmpassage bei.
 
-40
+41
 
 97
 
@@ -6202,7 +6206,7 @@ Die Angabe darf nur für Wasser
 verwendet werden, das den
 Anforderungen der Verordnung
 des EDI vom 16. Dezember
-201640 über Trinkwasser sowie
+201641 über Trinkwasser sowie
 Wasser in öffentlich zugänglichen
 Bädern und Duschanlagen entspricht.
 Damit die Angabe zulässig ist, sind die Konsumentinnen Die Angabe darf nur für Wasser
@@ -6367,7 +6371,7 @@ die die Mindestanforderungen an eine Zinkquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Zuckerersatzstoffe,
 Der Verzehr von Lebensmitteln oder Geträn- Damit die Angabe zulässig ist, sollten Zuckerarten in Led. h. stark süssende ken, die anstelle von Zucker den Zuckerbensmitteln oder Getränken durch Zuckerersatzstoffe, d. h.
-Verbindungen; Xy- ersatzstoff X [Name des Zuckersatzstoffs])41 stark süssende Verbindungen wie Xylit, Sorbit, Mannit,
+Verbindungen; Xy- ersatzstoff X [Name des Zuckersatzstoffs])42 stark süssende Verbindungen wie Xylit, Sorbit, Mannit,
 oder die anderen Zuckerarten D-Tagatose
 lit, Sorbit, Mannit,
 Maltit, Lactit, Isomalt, Erythrit, Sucralose oder Polydextrose,
@@ -6385,7 +6389,7 @@ der Zuckergehalt um mindestens den Anteil reduziert ist, der
 nach Anhang 13 Ziffer 32 dieser Verordnung für einen
 reduzierten Anteil an einem Nährstoff gefordert wird.
 
-41
+42
 
 100
 
@@ -6406,7 +6410,7 @@ telbestandteile, Lebensmittelinhaltsstoffe, Lebensmittelkategorien
 Verwendungsbedingungen
 
 Zuckerersatzstoffe,
-Der Verzehr von Lebensmitteln oder Getränd. h. stark süssende ken, die anstelle von Zucker den ZuckerVerbindungen; Xy- ersatzstoff X (Name des Zuckerersatzstoffs)42
+Der Verzehr von Lebensmitteln oder Getränd. h. stark süssende ken, die anstelle von Zucker den ZuckerVerbindungen; Xy- ersatzstoff X (Name des Zuckerersatzstoffs)43
 lit, Sorbit, Manbzw. die anderen Zuckerarten D-Tagatose
 nit, Maltit, Lacoder Isomaltulose enthalten, trägt zur Erhaltit, Isomalt, Erythrit, tung der Zahnmineralisierung bei.
 Sucralose und Polydextrose; D-Tagatose
@@ -6446,7 +6450,7 @@ Zuckerfreier Kaugummi
 
 Zuckerfreier Kaugummi trägt zur Neutralisierung der Säuren des Zahnbelags bei.
 
-42
+43
 
 101
 
