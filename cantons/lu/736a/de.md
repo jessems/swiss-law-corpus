@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2019-10-29"
-source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/3441/show_as_json"
+version: "2019-11-19"
+source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/3444/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 29.10.2019)
+vom 04.07.2017 (Stand 19.11.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -34,6 +34,7 @@ beschliesst:
 | Wolhusen \* | 10. Februar 2019 | 2. Juli 2019 |
 | Willisau \* | 11. März 2019 | 17. September 2019 |
 | Ballwil \* | 24. Juni 2019 | 29. Oktober 2019 |
+| Root \* | 24. Juni 2019 | 19. November 2019 |
 
 K 2017 1947 | G 2017-084
 
@@ -48,6 +49,7 @@ K 2017 1947 | G 2017-084
 | Ziff. 1 Abs. 1, Tabelle, "Wolhusen" | 02.07.2019 | 02.07.2019 | eingefügt | G 2019-028 |
 | Ziff. 1 Abs. 1, Tabelle, "Willisau" | 17.09.2019 | 17.09.2019 | eingefügt | G 2019-040 |
 | Ziff. 1 Abs. 1, Tabelle, "Ballwil" | 29.10.2019 | 29.10.2019 | eingefügt | G 2019-049 |
+| Ziff. 1 Abs. 1, Tabelle, "Root" | 19.11.2019 | 19.11.2019 | eingefügt | G 2019-058 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -60,6 +62,7 @@ K 2017 1947 | G 2017-084
 | 02.07.2019 | 02.07.2019 | Ziff. 1 Abs. 1, Tabelle, "Wolhusen" | eingefügt | G 2019-028 |
 | 17.09.2019 | 17.09.2019 | Ziff. 1 Abs. 1, Tabelle, "Willisau" | eingefügt | G 2019-040 |
 | 29.10.2019 | 29.10.2019 | Ziff. 1 Abs. 1, Tabelle, "Ballwil" | eingefügt | G 2019-049 |
+| 19.11.2019 | 19.11.2019 | Ziff. 1 Abs. 1, Tabelle, "Root" | eingefügt | G 2019-058 |
 
 [^1]: G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und Baugesetzes (PBG; SRL Nr. 735) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. 736) aufgeführten älteren Bestimmungen der PBV, Stand 1. Oktober 2011.
 [^2]: SRL Nr. 736
