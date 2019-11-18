@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2019-07-20"
-source: "https://www.lexfind.ch/tolv/169895/fr"
+version: "2019-11-19"
+source: "https://www.lexfind.ch/tolv/190211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Loi sur l’exercice des droits politiques
 A 5 05
 
 Tableau historique
-du 15 octobre 1982 (a)
-(Entrée en vigueur : 1 er juillet 1983)
+du 15 octobre 1982(a)
+(Entrée en vigueur : 1er juillet 1983)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur les droits politiques, du 17 décembre 1976;
@@ -81,10 +81,10 @@ Les rôles électoraux sont clos le cinquième jour qui précède le dernier jou
 Chapitre II Domicile politique
 Art. 15 Domicile politique
 1 Le domicile politique est le lieu où l’électeur réside d’une façon durable; s’il a plusieurs résidences, celle où se trouve le centre de ses relations constitue le domicile politique.
+
 2 Le domicile professionnel dans le canton n’est pas constitutif d’un domicile politique.
 3 Nul ne peut avoir plusieurs domiciles politiques.
 Art. 16(9)
-
 Art. 17(9) Lieu où s’exerce le droit de vote
 1 L’électeur ou l’électrice exerce son droit de vote dans l’arrondissement électoral où il a son domicile politique.
 Suisses de l’étranger
@@ -173,7 +173,6 @@ Elections cantonales et communales
 a) 10 électeurs ou électrices pour les communes jusqu’à 800 habitants;
 b) 15 électeurs ou électrices pour les communes de 801 à 3 000 habitants;
 c) 25 électeurs ou électrices pour les communes de 3 001 à 50 000 habitants;
-
 d) 50 électeurs ou électrices pour les communes de 50 001 habitants et plus. (64)
 5 Pour le second tour d’une élection, les listes doivent être signées par les candidats. (64)
 6 Pour les élections cantonales et communales, si un bulletin contient un nombre de noms supérieur à celui des sièges à pourvoir, les noms en surnombre sont radiés, en partant de la
@@ -196,7 +195,7 @@ Obligations en cas de dépôt de listes de candidats
 1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections cantonales ou communales – dans les communes dépassant 10 000 habitants –
 soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Des
 dépenses totales de l'année écoulée inférieures à 15 000 francs entraînent une dispense de la vérification au sens des alinéas 9 et 10.(66)
-2 A défaut, la prise en charge par l'Etat, au sens des articles 30 et 82, n’est pas versée ou doit être restituée. (66)
+2 A défaut, la prise en charge par l'Etat, au sens des articles 30A (79) et 82, n’est pas versée ou doit être restituée. (66)
 3 L’autorité compétente transmet un modèle de comptes qui est adressé, au début de chaque année, aux partis politiques, associations ou groupements concernés en leur rappelant
 leurs obligations et les délais à respecter.
 4 Les dons anonymes ou sous pseudonymes sont interdits. Ils doivent être remboursés ou versés par le parti politique, l’association ou le groupement concerné à une association ou
@@ -246,6 +245,7 @@ déterminé.
 5 L’autorité compétente fixe les modalités de dépôt des affiches.
 6 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de l’affichage. Elle prend en charge les frais y relatifs.
 7 La commune prend en charge les frais relatifs à l'affichage des élections communales. (66)
+
 Art. 30B(66) Affichage en cas de proximité entre votations et élections
 Lorsque les périodes d’affichage pour des votations et des élections sont, au moins partiellement, simultanées, l’autorité compétente peut déroger aux règles fixées aux articles 30 et
 30A en matière de nombres, d’emplacements et de durée d’affichage.
@@ -259,7 +259,6 @@ b) (46)
 c) pour les imprimés relatifs à une opération électorale fédérale imprimés dans un autre canton. Toutefois, ces imprimés ne peuvent être diffusés dans le canton tant qu’une
 personne majeure, de nationalité suisse, domiciliée dans le canton, jouissant de ses droits politiques et déclarant en prendre la responsabilité, ne s’est pas annoncée au service
 des votations et élections(34).
-
 3 L’utilisation des armoiries publiques, y compris sur des supports électroniques, est interdite sauf pour les communications officielles. (46)
 
 Chapitre VII Organisation, aménagement du local de vote et matériel de vote
@@ -315,6 +314,7 @@ L’urne scellée à l’issue du dépouillement, respectivement du tri, contena
 élections ou au dépouillement centralisé. Ce transport peut être effectué par une entreprise privée.
 
 Chapitre VIII Impression et expédition des bulletins
+
 Section 1 Impression
 Art. 50 Définition
 1 Par bulletins, il faut comprendre :
@@ -333,7 +333,6 @@ Présentation des bulletins électoraux
 4 Les bulletins électoraux doivent mentionner l'objet, la date de l'opération électorale, les indications relatives aux candidats, les dénominations de listes et leur numéro d'ordre ainsi que
 le nom de la commune en matière communale.(66)
 5 Pour les élections cantonales, les indications relatives aux candidats comprennent obligatoirement le nom, le prénom et la commune de domicile tels que figurant dans le rôle des
-
 électeurs.(66)
 6 Pour les élections communales, les indications relatives aux candidats comprennent obligatoirement le nom et le prénom tels que figurant dans le rôle des électeurs. (66)
 7 Pour les élections cantonales et communales sans dépouillement par lecture électronique, des indications facultatives relatives aux candidats sont possibles mais limitées à 80
@@ -399,6 +398,7 @@ a) pour les votations :
 b) pour les élections avec bulletins des partis, associations ou groupements :
 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites,
 2° d’un bulletin officiel rempli à la main; (66)
+
 c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique; (66)
 d) du bulletin électronique spécifique aux élections pour le vote électronique. (72)
 Art. 57(38) Manière d’exprimer sa volonté
@@ -421,7 +421,6 @@ Absence de liste
 
 3 Si aucune candidature n’a été déposée pour l’élection à une fonction, le Conseil d’Etat fixe une élection complémentaire à la majorité relative pour repourvoir les postes vacants. (66)
 4 Si aucune candidature n’est déposée lors de cette élection complémentaire, le Conseil d’Etat fixe les modalités d’élection ou de désignation. (66)
-
 Art. 59(46) Vote au local
 1 L’électeur se rend au local de vote de son arrondissement et apporte son matériel électoral.
 2 Pour voter, il décline au préalable son identité et, le cas échéant, en justifie.
@@ -474,6 +473,7 @@ f) si, lors de l'élection au Conseil national, ils ne portent aucun nom des can
 g) si, lors d'une élection avec dépouillement par lecture électronique, la quantité des cases cochées est supérieure à celle des sièges à repourvoir; (66)
 h) si plusieurs bulletins ont été introduits dans une enveloppe de vote, indépendamment du contenu des bulletins. (66)
 2 Les bulletins électroniques sont nuls s'ils ne peuvent être correctement lus.
+
 Art. 65 Nullité des suffrages
 1 Les suffrages nominatifs ou de liste sont déclarés nuls :
 a) s’ils figurent au verso du bulletin;
@@ -499,7 +499,6 @@ Chapitre X Dépouillement
 Art. 66(46) Dépouillement dans les locaux de vote
 1 Après la clôture du scrutin, les jurés électoraux procèdent à l'ouverture des urnes.
 2 Pour les votations, les jurés procèdent au dépouillement des bulletins des électeurs s’étant rendus au local de vote.
-
 3 Pour les élections, les jurés procèdent à la préparation des bulletins ou des enveloppes de vote en vue du dépouillement centralisé. (64)
 4 Ces opérations sont publiques.
 5 Le service des votations et élections peut nommer un délégué pour assister la présidence.
@@ -547,6 +546,7 @@ par le Conseil d'Etat, pour une période correspondant à une législature du Gr
 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
 Art. 75B(38) Pouvoirs de contrôle
 1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations
+
 électorales.
 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations
 électorales.
@@ -575,7 +575,6 @@ Art. 78 Statistiques
 Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles, sur la base des documents de l’opération électorale.
 Art. 79 Destruction des documents
 1 Les registres, les cartes de vote et les bulletins de vote, ainsi que les données relatives au vote électronique, sont détruits, sur décision du directeur du service des votations et
-
 élections, en présence d’un délégué du service :
 a) à l'expiration d'un délai de 50 jours à compter de la validation d'une opération électorale;
 b) le cas échéant :
@@ -621,6 +620,7 @@ versés ou doivent être remboursés.
 Titre II Votations et élections
 Chapitre I Votations
 Section 1 Référendum et initiative en matière fédérale
+
 Art. 84 Référendum fédéral obligatoire ou facultatif et initiative fédérale
 La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à l’initiative, est régie par les dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
 Art. 84A(46) Autorité compétente pour le contrôle des signatures
@@ -659,7 +659,6 @@ b) désigner un mandataire chargé d’agir en leur nom et auquel les communicat
 c) soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures; (16)
 d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins :
 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale,
-
 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7)
 2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
 Art. 86A(53) Nombre de signatures
@@ -705,6 +704,7 @@ Art. 91 Contrôle des signatures
 3 Les inscriptions sur les listes sont annulées lorsque :
 a) elles proviennent d’électeurs non inscrits dans le canton ou la commune;
 b) elles proviennent d’électeurs dont l’identité ne peut être déterminée;
+
 c) elles proviennent d’électeurs dont la signature a été obtenue par un procédé réprimé par la loi;
 d) elles ne proviennent pas de l’électeur concerné;
 e) les informations exigées par l’article 87, alinéa 1, lettre c, sont incomplètes ou erronées. (46)
@@ -780,6 +780,7 @@ Art. 102 (53) Mode et date
 
 § 3 Conseillers administratifs, maires et adjoints
 Art. 103 Mode et date
+
 1 L’élection des conseillers administratifs, des maires et des adjoints a lieu conformément aux articles 53, 55 et 141 de la constitution de la République et canton de Genève, du 14
 octobre 2012. Les conseillers administratifs, maires et adjoints entrent en fonction le 1er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.(53)
 2 Les candidats doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre
@@ -818,7 +819,6 @@ prud’hommes.
 siège vacant.
 Art. 116A(57) Préavis
 1 Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre
-
 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.
 2 Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
 3 Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également dans quel délai les candidats qui ne sont pas encore au bénéfice d’un
@@ -854,6 +854,7 @@ Art. 121 (73) Eligibilité des juges prud’hommes
 a) de nationalité suisse, âgés de 18 ans révolus, exerçant depuis 1 an au moins leur activité professionnelle dans le canton ou, pour les personnes sans emploi au moment du
 dépôt de la candidature, ayant exercé en dernier lieu leur activité professionnelle dans le canton pendant 1 an au moins;
 b) de nationalité étrangère ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton.
+
 2 L’exercice effectif d’une activité en tant qu’employeur ou salarié, de même que le caractère privé ou public du rapport de travail, n’ont pas d’incidence sur l’éligibilité.
 Art. 122 (73) Mode d’élection
 1 Les groupes professionnels sont composés chacun de 15 à 45 juges prud’hommes employeurs et d’un nombre égal de juges prud’hommes salariés.
@@ -893,7 +894,6 @@ base d’une liste de candidats établie en commun par les partenaires sociaux, 
 2 Neuf mois avant les élections générales des juges prud’hommes, la commission de gestion du pouvoir judiciaire fixe le nombre des juges conciliateurs et des juges conciliateursassesseurs du Tribunal des prud’hommes à élire, après consultation de la présidence du Tribunal des prud’hommes et des partenaires sociaux. Elle en informe le Grand Conseil et le
 Conseil d’Etat.
 Art. 128 (17) Dépouillement
-
 Le dépouillement s’opère par les scrutateurs désignés conformément à la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985.
 Art. 129 (17) Publication des résultats
 Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
@@ -924,6 +924,7 @@ première fois à une fonction de magistrat à la Cour des comptes.
 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le
 siège vacant.
 Art. 143 (53)
+
 [Art. 144, 145, 146, 147, 148] (17)
 
 Chapitre III Elections proportionnelles
@@ -969,7 +970,6 @@ obtenus, augmenté d’une unité; le siège est attribué à la liste qui a ain
 2 En cas d’égalité de quotient, le siège est attribué à la liste ayant obtenu le plus grand nombre de suffrages de liste; s’il y a égalité, il est procédé à un tirage au sort par les soins de la
 chancellerie d’Etat.
 Art. 162 Listes apparentées
-
 1 Les listes d’un groupe de listes apparentées qui n’ont pas atteint le quorum de 7% sont éliminées du groupe.
 2 Pour la répartition des sièges, le groupe est considéré comme une seule liste; les sièges qui lui sont attribués sont ensuite répartis entre les listes qui le composent, conformément
 aux articles 160 et 161.
@@ -1044,7 +1044,6 @@ décision.
 Art. 181 (46) Ouverture des urnes
 Si l’examen du recours nécessite un nouveau dépouillement, l’ouverture des urnes ou de l’urne électronique, l’article 74 s’applique.
 Art. 182 (46) Nouveau scrutin
-
 1 Si à la suite d’un recours, un nouveau scrutin est nécessaire, le Conseil d’Etat en fixe la date. L’article 100, alinéa 1, ne s’applique pas.
 2 Lors de ce nouveau scrutin, seuls peuvent déposer une liste les partis politiques, les associations ou groupements qui ont participé au scrutin qui a été annulé.
 
@@ -1073,6 +1072,7 @@ d) concernant diverses opérations :
 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative,
 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords,
 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une
+
 initiative.(9)
 Art. 184 Jurés électoraux
 1 Les présidents, les vice-présidents et les jurés qui, sans justification, ne se présentent pas ou arrivent en retard et ceux qui, pendant le cours des opérations, s’éloignent sans
@@ -1173,40 +1173,111 @@ n.t. : 1, 3, 5/1-2, 6, 8-14, 17-18, 20-21, 22/1, 23, 24/1, 24/3-4, 25, 27-29, 30
 a. : 2, 4, 7, 16, 35, 44, 46-47, 49/2, 59/3, 60, 61/2-3, 68-70, 71/3, 97, 157, 174,
 183/a 4°, 183/a 7°, 183/b
 10. n. : (d. : 24/4 >> 24/5) 24/4, 54/3
-11. n.t. : 19/1, 22, 30/1-2
-12. n.t. : 93/1
-13. n.t. : 54/3
-14. n. : titre V, 192; n.t. : 120/1
-15. n. : (d. : 126/2 >> 126/3) 126/2;
-n.t. : 126/1, 128, 132/2b, 147;
-a. : 192
-16. n.t. : 86/1c, 89/1 phr. 1, 91/1-2
-17. n. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II;
-n.t. : 120-140;
-a. : 141-148
-18. n.t. : 180
-19. n. : 29A
-20. n.t. : 52-54
-21. n.t. : 51/2, 55; a. : 51/3-5
-22. n. : 66/5, 67/3-4; n.t. : 57
-23. n. : (d. : 24/5 >> 24/8) 24/5-7;
-n.t. : 24/4, 54/4, 116
-24. n. : titre V, 192, n.t. : 62/1
-25. n.t. : 72
-26. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4;
-n.t. : 30/1
-27. n.t. : 117/1
-28. n.t. : 103/2
-29. n.t. : 4°cons., 119/1;
-a. : chap. IV du titre II, 178
-30. n. : (d. : 119/3 >> 119/4) 119/3
-31. n. : § 7, 141, 142, 143
-32. n.t. : 3
 
 16.09.1983 01.01.1984
 17.01.1985 16.03.1985
 12.09.1985 01.01.1986
 21.06.1990 18.08.1990
+
+11. n.t. : 19/1, 22, 30/1-2
+12. n.t. : 93/1
+13. n.t. : 54/3
+
+25.04.1997 01.01.1998
+23.01.1998 21.03.1998
+05.11.1998 31.12.1998
+
+14. n. : titre V, 192; n.t. : 120/1
+15. n. : (d. : 126/2 >> 126/3) 126/2;
+n.t. : 126/1, 128, 132/2b, 147;
+a. : 192
+
+17.12.1998 27.02.1999
+25.02.1999 01.05.1999
+
+16. n.t. : 86/1c, 89/1 phr. 1, 91/1-2
+17. n. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II;
+n.t. : 120-140;
+a. : 141-148
+18. n.t. : 180
+
+20.05.1999 10.07.1999
+11.06.1999 16.10.1999
+
+19. n. : 29A
+20. n.t. : 52-54
+
+24.06.1999 21.08.1999
+14.04.2000 10.06.2000
+
+21. n.t. : 51/2, 55; a. : 51/3-5
+22. n. : 66/5, 67/3-4; n.t. : 57
+
+14.04.2000 10.06.2000
+01.12.2000 22.01.2001
+
+23. n. : (d. : 24/5 >> 24/8) 24/5-7;
+n.t. : 24/4, 54/4, 116
+24. n. : titre V, 192, n.t. : 62/1
+
+23.03.2001 19.05.2001
+
+25. n.t. : 72
+26. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4;
+n.t. : 30/1
+27. n.t. : 117/1
+
+05.10.2001 01.03.2002
+29.11.2001 01.02.2002
+
+28. n.t. : 103/2
+29. n.t. : 4°cons., 119/1;
+a. : chap. IV du titre II, 178
+
+26.04.2002 22.06.2002
+20.09.2002 16.11.2002
+
+30. n. : (d. : 119/3 >> 119/4) 119/3
+31. n. : § 7, 141, 142, 143
+
+14.11.2003 30.12.2003
+10.06.2005 26.01.2006
+
+32. n.t. : 3
+33. n.t. : 183 phr. 1, 184/1, 185/1, 186;
+a. : 187
+34. n.t. : rectification selon 7C/1, B 2 05 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e)
+
+27.01.2006 25.03.2006
+17.11.2006 27.01.2007
+
+35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3;
+n.t. : 53/1
+
+14.06.2007 28.08.2007
+
+36. n.t. : 119/1
+37. n.t. : 106/1
+38. n. : 50/2, 60, 62/3, 65A, chap. XIA du titre I, 75A, 75B, 75C, 183/a 4°, 189A;
+n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
+a. : 73/3
+39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2
+40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3)
+
+30.11.2007 29.01.2008
+24.01.2008 01.07.2008
+27.08.2009 01.01.2010
+
+41. n.t. : 75A/1
+42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72)
+43. n. : 119A; n.t. : 180
+44. n.t. : rectification selon 7C/1, B 2 05 (116/1, 117/1, 140/1 phr. 1)
+
+02.07.2010 31.08.2010
+31.08.2010 31.08.2010
+26.09.2010 01.01.2011
+01.01.2011 01.01.2011
+
 03.05.1991 11.01.1992
 24.02.1993 25.05.1993
 01.04.1993 22.05.1993
@@ -1214,59 +1285,18 @@ a. : chap. IV du titre II, 178
 20.10.1994 01.01.1995
 
 30.03.1995 01.01.1997
-25.04.1997 01.01.1998
-23.01.1998 21.03.1998
-05.11.1998 31.12.1998
-17.12.1998 27.02.1999
-25.02.1999 01.05.1999
-
-20.05.1999 10.07.1999
-11.06.1999 16.10.1999
 
 11.06.1999 01.01.2000
-24.06.1999 21.08.1999
-14.04.2000 10.06.2000
-14.04.2000 10.06.2000
-01.12.2000 22.01.2001
-23.03.2001 19.05.2001
-30.08.2001 01.01.2002
-05.10.2001 01.03.2002
-29.11.2001 01.02.2002
-25.01.2002 23.03.2002
-26.04.2002 22.06.2002
-20.09.2002 16.11.2002
-14.11.2003 30.12.2003
-10.06.2005 26.01.2006
-27.01.2006 25.03.2006
 
-33. n.t. : 183 phr. 1, 184/1, 185/1, 186;
-17.11.2006 27.01.2007
-a. : 187
-34. n.t. : rectification selon 7C/1, B 2 05 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e)
+30.08.2001 01.01.2002
+
+25.01.2002 23.03.2002
+
 20.02.2007 20.02.2007
-35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3;
-14.06.2007 28.08.2007
-n.t. : 53/1
-36. n.t. : 119/1
-30.11.2007 29.01.2008
-37. n.t. : 106/1
-24.01.2008 01.07.2008
-38. n. : 50/2, 60, 62/3, 65A, chap. XIA du titre I, 75A, 75B, 75C, 183/a 4°, 189A;
-27.08.2009 01.01.2010
-n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
-a. : 73/3
-39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2
+
 18.09.2009 26.01.2010
-40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3)
 18.05.2010 18.05.2010
-41. n.t. : 75A/1
-02.07.2010 31.08.2010
-42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72)
-31.08.2010 31.08.2010
-43. n. : 119A; n.t. : 180
-26.09.2010 01.01.2011
-44. n.t. : rectification selon 7C/1, B 2 05 (116/1, 117/1, 140/1 phr. 1)
-01.01.2011 01.01.2011
+
 45. n. : chap. XV du titre I, 83A, 83B;
 27.01.2011 29.03.2011
 n.t. : 29A
@@ -1297,18 +1327,23 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 21.03.2013 01.06.2013
 56. n.t. : 66/3
 28.06.2013 28.09.2013
-57. n. : 116A, 193
-04.10.2013 30.11.2013
-58. n.t. : 29A/5
-29.11.2013 01.02.2014
-59. n. : 117/5
-23.01.2014 22.03.2014
-60. n. : 41/1e:, n.t. : 49
-24.01.2014 01.05.2014
-61. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3)
-15.02.2014 15.02.2014
 
+57. n. : 116A, 193
+58. n.t. : 29A/5
+
+04.10.2013 30.11.2013
+29.11.2013 01.02.2014
+
+59. n. : 117/5
+60. n. : 41/1e:, n.t. : 49
+61. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3)
 62. n.t. : 142/1 phr. 1
+
+23.01.2014 22.03.2014
+24.01.2014 01.05.2014
+15.02.2014 15.02.2014
+13.03.2014 01.06.2014
+
 63. n.t. : 180
 64. n. : 24/9, (d. : 25/5 >> 25/6) 25/5, 25/7, 58/3;
 n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2;
@@ -1324,6 +1359,10 @@ a. : 20, 42/2, 81/2 (sous-note)
 n.t. : 60/8, 60/9;
 a. : 60/10
 70. n. : (d. : 53/2-3 >> 53/3-4) 53/2
+
+11.04.2014 14.06.2014
+06.06.2014 06.09.2014
+
 71. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3;
 n.t. : 85A/1, 85A/2
 72. n. : 14, 56/d, 60A, 60B, 60C, 60D, 164/5, 193/6;
@@ -1339,9 +1378,11 @@ n.t. : 89/1
 77. n.t. : rectification selon 7C/1, B 2 05 (45/3)
 78. n. : 60D/3, 60D/4; n.t. : 60D/2
 
-13.03.2014 01.06.2014
-11.04.2014 14.06.2014
-06.06.2014 06.09.2014
+01.09.2016 05.11.2016
+
+79. n.t. : rectification selon 7C/1, B 2 05 (29A/2)
+
+19.11.2019 19.11.2019
 
 10.10.2014 06.12.2014
 18.12.2014 01.07.2015
@@ -1351,7 +1392,7 @@ n.t. : 89/1
 29.01.2016 30.03.2016
 
 29.01.2016 30.03.2016
-01.09.2016 05.11.2016
+
 04.11.2016 14.01.2017
 
 25.11.2016 28.01.2017
