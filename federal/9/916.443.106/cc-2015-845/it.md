@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191116-it-pdf-a.pdf"
+version: "2019-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 16 novembre 2019)
+del 18 novembre 2015 (Stato 20 novembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -250,8 +250,7 @@ del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 
 2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
 1° lug. 2019 (RU 2019 2017), del 25 lug. 2019 (RU 2019 2271), del 29 lug. 2019 (RU
 2019 2375), del 22 ago. 2019 (RU 2019 2631), del 31 ott. 2019 (RU 2019 3301), del 12
-nov. 2019 (RU 2019 3535) e del 14 nov. 2019, in vigore dal 16 nov. 2019 (RU 2019
-3537).
+nov. 2019 (RU 2019 3535), del 14 nov. 2019 (RU 2019 3537) e del 18 nov. 2019, in vigore dal 20 nov. 2019 (RU 2019 3689).
 
 4
 
@@ -848,10 +847,10 @@ esecuzione
 Decisione di esecuzione 2013/503/UE della Commissione,
 dell’11 ottobre 2013, relativa al riconoscimento di parti dell’Unione
 come indenni dalla varroasi nelle api e che stabilisce le garanzie
-complementari richieste per gli scambi all’interno dell’Unione e per le
-importazioni a tutela della loro indennità da tale malattia, GU L 273
-del 15.10.2013, pag. 38; modificata da ultimo dalla decisione di
-esecuzione (UE) 2015/266, GU L 45 del 19.2.2015, pag. 16.
+complementari richieste per gli scambi all’interno dell’Unione e per
+le importazioni a tutela della loro indennità da tale malattia, GU L 273
+del 15.10.2013, pag. 38; modificata da ultimo dalla decisione
+di esecuzione (UE) 2019/1895, GU L 291 del 12.11.2019, pag. 54.
 
 73. a 77 …
 78. Regolamento di
