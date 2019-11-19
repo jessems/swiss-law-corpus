@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191116-de-pdf-a.pdf"
+version: "2019-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 16. November 2019)
+vom 18. November 2015 (Stand am 20. November 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -249,8 +249,8 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni
 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017), vom 25. Juli 2019 (AS 2019
 2271), vom 29. Juli 2019 (AS 2019 2375), vom 22. Aug. 2019 (AS 2019 2631), vom 31.
-Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535) und vom 14. Nov. 2019,
-in Kraft seit 16. Nov. 2019 (AS 2019 3537).
+Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom 14. Nov. 2019
+(AS 2019 3537) und vom 18. Nov. 2019, in Kraft seit 20. Nov. 2019 (AS 2019 3689).
 
 4
 
@@ -884,7 +884,7 @@ Varroose bei Bienen und zur Festlegung zusätzlicher, für den Handel
 innerhalb der Union und für Einfuhren erforderlicher Garantien zum
 Schutz des varroosefreien Status dieser Gebiete, ABl. L 273 vom
 15.10.2013, S. 38; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2015/266, ABl. L 45 vom 19.2.2015, S. 16.
+(EU) 2019/1895, ABl. L 291 vom 12.11.2019, S. 54.
 
 73.–77. …
 78. Durchführungsverordnung (EU)
@@ -981,13 +981,15 @@ die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert durch
 Durchführungsverordnung (EU) 2018/1301, ABl. L 244 vom
 28.9.2018, S. 10.
 
-89. Durchführungsbe- Durchführungsbeschluss (EU) 2019/294 der Kommission vom
-schluss (EU)
-18. Februar 2019 zur Festlegung der Liste der für die Einfuhr von
+89. Durchführungsbeschluss (EU)
 2019/294
+
+Durchführungsbeschluss (EU) 2019/294 der Kommission vom
+18. Februar 2019 zur Festlegung der Liste der für die Einfuhr von
 Hunden, Katzen und Frettchen in die Union zugelassenen Gebiete und
 Drittländer sowie der Mustertiergesundheitsbescheinigung für eine
 solche Einfuhr, Fassung gemäss ABl. L 48 vom 20.2.2019, S. 41.
+
 90. Verordnung (EU)
 2019/759
 

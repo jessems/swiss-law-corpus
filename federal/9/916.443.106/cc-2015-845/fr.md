@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191116-fr-pdf-a.pdf"
+version: "2019-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 16 novembre 2019)
+du 18 novembre 2015 (Etat le 20 novembre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -257,8 +257,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
 (RO 2019 1955), du 1er juil. 2019 (RO 2019 2017), du 25 juil. 2019 (RO 2019 2271), du
 29 juil. 2019 (RO 2019 2375), du 22 août 2019 (RO 2019 2631), du 31 oct. 2019 (RO
-2019 3301), du 12 nov. 2019 (RO 2019 3535) et du 14 nov. 2019, en vigueur depuis le
-16 nov. 2019 (RO 2019 3537).
+2019 3301), du 12 nov. 2019 (RO 2019 3535), du 14 nov. 2019 (RO 2019 3537) et du
+18 nov. 2019, en vigueur depuis le 20 nov. 2019 (RO 2019 3689).
 
 4
 
@@ -889,7 +889,8 @@ de la varroase des abeilles et fixant les garanties complémentaires
 obligatoires dans le cadre des échanges à l’intérieur de l’Union et des
 importations pour la protection du statut officiellement indemne de
 varroase, JO L 273 du 15.10.2013, p. 38; modifiée en dernier lieu par
-la décision d'exécution (UE) 2015/266, JO L 45 du 19.2.2015, p. 16.
+la décision d’exécution (UE) 2019/1895, JO L 291 du 12.11.2019,
+p. 54.
 
 73. à 77. …
 78. Règlement
