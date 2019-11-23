@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/172448/fr"
+version: "2019-11-24"
+source: "https://www.lexfind.ch/tolv/182463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -214,6 +214,10 @@ Zones protégées
 
 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du
 caractère architectural des quartiers et localités considérés.
+Art. 12A(77) Modification de zone en période de pénurie de logement
+En période de pénurie de logements, soit lorsque le taux de logements vacants est inférieur à 2%, et afin de favoriser la création de logements répondant aux besoins prépondérants de
+la population, le Conseil d’Etat ne peut proposer que des modifications de limites de zones soumises à la loi générale sur les zones de développement, du 29 juin 1957, à l’exception
+des périmètres qui ne sont pas destinés au logement.
 Art. 13(24) Autres plans d’affectation
 1 L’affectation et le régime d’aménagement des terrains compris à l’intérieur d’une ou plusieurs zones peuvent être précisés par divers types de plans et règlements, à savoir :
 a) les plans localisés de quartier visés par la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et par la loi générale
@@ -288,11 +292,11 @@ Compétence du Conseil d’Etat
 matériaux d'excavation non pollués au sens des articles 21A et 21B ou des plans localisés agricoles au sens de l'article 20, alinéa 4, ou des zones portant sur des surfaces de peu
 d'importance, mais au maximum de 1 000 m2 . Dans cette dernière hypothèse, la procédure prévue pour l'adoption des plans localisés de quartier par l'article 6 de la loi générale sur
 les zones de développement, du 29 juin 1957, est applicable par analogie.(57)
+
 Art. 15A(12) Proposition du Conseil d’Etat
 1 A cet effet, un avant-projet de loi est élaboré par le département de sa propre initiative ou sur demande du Conseil d’Etat, du Grand Conseil ou d’une commune. La demande du
 Grand Conseil est exprimée sous la forme d’une motion traitée conformément à l’alinéa 5 ci-après.(30)
 2 L’avant-projet est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme avant qu’il ne soit soumis, sur décision du Conseil d’Etat, à la
-
 procédure prévue à l’article 16.
 Proposition des communes
 
@@ -393,13 +397,13 @@ Zones d’activités mixtes
 
 7 Dans des périmètres déterminés, le Grand Conseil peut créer une zone à bâtir, répondant aux normes de l’une des 4 premières zones de construction, affectée à des besoins
 particuliers notamment dans le domaine des activités. Dans la mesure où cette zone prévoit une mixité d’activités, le plan de zone fixe la nature de celles-ci, leur implantation ou à
+
 défaut leur répartition par rapport aux possibilités constructives offertes par la zone. Un plan localisé de quartier, au sens de l’article 1 de la loi sur l’extension des voies de
 communication et l’aménagement des quartiers ou localités, du 9 mars 1929, ou un plan directeur, au sens de l’article 2 de la loi générale sur les zones de développement industriel ou
 d’activités mixtes, du 13 décembre 1984, fixe les modalités d’aménagement de la zone.(59)
 Zone affectée à de l’équipement public
 
 8 Les zones affectées à de l’équipement public sont destinées à des constructions, autres que du logement, nécessaires à la satisfaction des besoins d’équipement de l’Etat, des
-
 communes, d’établissements ou de fondations de droit public. Sauf disposition contraire de la loi de modification des limites de zones concernée, les constructions édifiées dans les
 zones affectées à de l’équipement public sont soumises aux dispositions applicables à la 3e zone. Les biens-fonds compris dans ces zones sont grevés d’un droit de préemption au
 profit de l’Etat ou des communes intéressées, lequel est mentionné au registre foncier et s’exerce conformément aux modalités prévues par les articles 30A, alinéa 2, et 30B de la
@@ -483,12 +487,12 @@ Zones de jardins familiaux
 Art. 25(1) Extension de la zone de verdure
 1 Le Conseil d’Etat propose au Grand Conseil l’extension de la zone de verdure au fur et à mesure de l’accroissement des besoins de l’agglomération urbaine.
 2 Il veille à inclure des surfaces répondant aux buts de ladite zone, telles que :
+
 a) parcs, jardins et squares situés dans les zones bâties;
 b) surfaces en bordure des cours d’eau et du lac;
 c) liaisons entre les zones d’habitat;
 d) surfaces séparant les zones d’habitat des zones industrielles;
 e) surfaces destinées au délassement, situées à l’extérieur de l’agglomération urbaine.
-
 3 Le Conseil d’Etat se fonde, dans l’exécution de sa tâche, sur les critères suivants :
 a) aspect naturel du site;
 b) situation par rapport à l’habitat;
@@ -568,12 +572,12 @@ périmètres définis à cette fin sont créés en fonction d’équipements exi
 2 Les biens-fonds compris dans une zone de développement affectée à de l’équipement public sont grevés d’un droit de préemption au profit de l’Etat ou des communes intéressées,
 lequel est mentionné au registre foncier. Lorsque ces biens-fonds sont destinés à des équipements cantonaux, le droit de préemption de l’Etat est prioritaire sur celui des communes.
 S’ils sont destinés à des équipements communaux, le droit de préemption de l’Etat est subsidiaire à celui des communes concernées. L’article 30B ci-après règle les modalités
+
 d’exercice du droit de préemption.
 3 Lorsque le propriétaire d’un bien-fonds inclus dans une zone de développement affectée à de l’équipement public en fait la demande, le bénéficiaire du droit de préemption est tenu
 d’exercer ce droit dans un délai de 2 ans et selon les modalités de l’article 30B. A défaut, et sous réserve de l’application d’autres lois, le propriétaire reprend la libre disposition de son
 bien-fonds selon les normes de la zone de fond. Le délai de 2 ans est toutefois suspendu en cas de recours contre la décision d’exercice du droit de préemption.
 4 Le Grand Conseil peut en outre déclarer d’utilité publique, au sens de l’article 3 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, l’acquisition de tout ou partie
-
 des biens-fonds compris dans une zone de développement affectée à l’équipement public.
 Art. 30B(11) Procédure
 Avis
@@ -619,20 +623,19 @@ Voie de recours
 8 Le recours à la chambre administrative de la Cour de justice (53) contre la décision de l’Etat ou de la commune d’exercer son droit de préemption est réservé. (27)
 
 Titre IIIA(51) Compensation des plus-values et indemnisation
-Art. 30C(51) Principe
-Les avantages et les inconvénients décrits aux articles 30E et 30F résultant de mesures d’aménagement du territoire font l’objet d’une compensation, selon les articles 30D à 30O.
+Art. 30C(76) Principe
+Les avantages et les inconvénients décrits aux articles 30E et 30F résultant de mesures d’aménagement du territoire font l’objet d’une compensation, selon les articles 30D à 30P.
 Art. 30D(51) Fonds de compensation
-1 Un fonds de compensation recueille le produit des taxes perçues en vertu des articles 30E et suivants. Il finance, dans la mesure de ses disponibilités :
+1 Sous la dénomination de « Fonds de compensation des mesures d’aménagement », il est créé un fonds affecté, qui recueille le produit des taxes perçues en vertu des articles 30E et
+suivants.(76) Son but est de financer, dans la mesure de ses possibilités : (76)
 a) les équipements communaux, à l'exception des équipements visés à l’article 19 de la loi fédérale, en fonction de la capacité financière de la commune concernée;
 b) le fonds de compensation agricole prévu par la loi sur la promotion de l’agriculture, du 21 octobre 2004;
 c) les indemnités versées en application de l’article 30F.
 2 La répartition du produit des taxes perçues entre les bénéficiaires définis aux lettres a et b de l’alinéa 1 est fixée par voie réglementaire après consultation des milieux concernés.
-3 Le fonds de compensation verse à la trésorerie générale de l'Etat de Genève les montants qui, sans la taxation prévue à l'article 30J, auraient été perçus au titre de l'impôt sur les
-bénéfices et gains immobiliers.(65)
-4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
+3 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds. (76)
 Art. 30E (51) Avantage
-1 L'augmentation de valeur d'un bien-fonds consécutive à une mesure d’aménagement est réputée avantage majeur constituant une plus-value lorsque celle-ci représente un montant
-total égal ou supérieur à 100 000 francs.
+1 L’augmentation de valeur d’un bien-fonds consécutive à une mesure d’aménagement est réputée avantage majeur constituant une plus-value lorsque celle-ci représente un montant
+total égal ou supérieur à 30 000 francs.(76)
 2 Par mesure d’aménagement, on entend la création d’une zone à bâtir ou d’une zone de développement en lieu et place d’une zone inconstructible.
 Art. 30F(51) Indemnisation
 1 Une indemnité ne peut être versée que lorsque les inconvénients provoqués par une mesure d’aménagement sont équivalents à une expropriation matérielle.
@@ -640,44 +643,59 @@ Art. 30F(51) Indemnisation
 Art. 30G(51) Assujettissement
 1 Le débiteur de la taxe sur la plus-value résultant d'une mesure d’aménagement au sens de l'article 30E est le propriétaire du bien-fonds au moment de l'adoption de celle-ci.
 2 Lorsque plusieurs personnes sont propriétaires d’un bien-fonds, elles sont solidairement obligées envers l’Etat.
+3 Lorsqu’une personne est propriétaire de plusieurs parcelles faisant l’objet de la même mesure d’aménagement, le calcul s’opère sur l’ensemble de ces parcelles. (76)
 Exemption
 
-3 L'Etat et les communes sont exemptés de la taxe sur la plus-value. (64)
+4 L'Etat et les communes sont exemptés de la taxe sur la plus-value. (76)
 Art. 30H(51) Calcul de la plus-value
 1 La plus-value équivaut à la différence de la valeur du bien-fonds, considérée avant et après l’adoption de la mesure d’aménagement au sens de l’article 30E. Elle est calculée sur la
 base des éléments déterminants existant au moment où la mesure d’aménagement est adoptée.
-2 Avant le déclassement, la valeur du bien-fonds est égale au prix payé pour l'acquisition du bien augmenté des impenses ou, à défaut de prix, à sa valeur vénale.
-3 Après le déclassement, la valeur du bien-fonds pour les zones à bâtir ordinaires tient notamment compte de l’affectation et de l’indice d’utilisation du sol. Pour les zones de
+2 Avant la mesure d’aménagement, la valeur du bien-fonds est égale au prix payé pour l’acquisition du bien augmenté des impenses ou, à défaut de prix, à sa valeur vénale. (76)
+3 Après la mesure d’aménagement, la valeur du bien-fonds pour les zones à bâtir ordinaires tient notamment compte de l’affectation et de l’indice d’utilisation du sol. Pour les zones de
 développement, elle tient compte des normes généralement appliquées dans les plans financiers, au titre des conditions particulières applicables aux projets de construction au sens
-de l’article 2, alinéa 1, lettre b, de la loi générale sur les zones de développement, du 29 juin 1957.
-4 Dans le calcul final de la plus-value, une somme de 30 francs par m 2 est forfaitairement portée en déduction.
-5 Il est tenu compte, cas échéant, des mesures de compensation simultanées consenties par le débiteur de la taxe sur la plus-value.
+de l’article 2, alinéa 1, lettre b, de la loi générale sur les zones de développement, du 29 juin 1957.(76)
+4 Il est tenu compte, cas échéant, des mesures de compensation simultanées, impliquant un gain de terrains de même catégorie que ceux faisant l’objet de la mesure d’aménagement
+considérée, consenties par le débiteur de la taxe sur la plus-value.(76)
+5 Les soultes versées en application d’une clause figurant dans un acte de vente, ou dans tout autre acte juridique équivalant économiquement à une vente, font partie du prix payé pour
+l’acquisition du bien. Le débiteur de la taxe au sens de l’article 30G est tenu d’en aviser immédiatement l’autorité de taxation, laquelle, si nécessaire, reconsidère sa décision en
+application de l’article 30L. (76)
+6 Pour le calcul de la taxe, le montant qui est utilisé dans un délai de 5 ans pour l’acquisition d’un bâtiment agricole de remplacement destiné à être exploité à titre personnel est déduit
+de l’avantage résultant d’un classement en zone à bâtir ou de développement. Si la taxation a déjà été effectuée, l’autorité de taxation reconsidère sa décision dans ce délai de 5 ans en
+application de l’article 30L par analogie.(76)
 Art. 30I(51) Taux de la taxe
 1 Le taux de la taxe sur la plus-value est de 20%. (64)
 2 Le montant de la taxe est adapté à l'indice suisse des prix à la consommation à dater de la notification du bordereau.
-Art. 30J (51) Taxation
-La taxation s’opère sur la base d’un bordereau notifié par le département simultanément à l’adoption de la mesure d’aménagement considérée. En cas d’annulation de la mesure
-d’aménagement par un tribunal, la décision de taxation est nulle de plein droit. La décision de taxation fait l'objet d'une mention au registre foncier. L'article 30I, alinéa 2, est réservé.
+
+Art. 30J (76) Taxation
+1 La taxation s’opère sur la base d’un bordereau notifié par le département chargé des finances lors de l’aliénation du terrain ou lors de la délivrance d’une autorisation de construire.
+En cas d’annulation de la mesure d’aménagement par un tribunal, la décision de taxation est nulle de plein droit.
+2 La taxation se prescrit par 5 ans à compter de l’aliénation du terrain ou de la délivrance de l’autorisation de construire. La prescription ne court plus si, avant son échéance, un
+bordereau a été notifié.
+3 La mesure d’aménagement du territoire susceptible de donner lieu à une décision de taxation fait l’objet d’une mention au registre foncier.
 Art. 30K(51) Perception
 La créance découlant de la taxe est exigible lors de l’aliénation du terrain ou 90 jours après l’entrée en force de l’autorisation définitive de construire.
-Art. 30L(64) Reconsidération
-Au cas où, postérieurement à la taxation au sens de l'article 30J et jusqu'à l'exigibilité de la créance au sens de l'article 30K, l’un des éléments entrant dans le calcul de celle-ci subit
-une modification de nature à influencer sensiblement les possibilités de mise en valeur du terrain et pour autant que celui-ci n'ait pas changé de propriétaire, le département peut,
-d’office ou à la demande de ce propriétaire, jusqu'à la perception de la créance au plus tard, procéder à une reconsidération de la taxation.
+Art. 30L(76) Reconsidération
+1 Au cas où, postérieurement à la taxation au sens de l’article 30J, alinéa 1, l’un des éléments entrant dans le calcul de celle-ci subit une modification sensible et pour autant que le
+terrain en cause n’ait pas changé de propriétaire, le département chargé des finances peut, d’office ou à la demande de ce propriétaire, procéder à une reconsidération de la taxation.
+2 La reconsidération se prescrit par 5 ans à compter de la date de notification du bordereau de taxation au sens de l’article 30J, alinéa 1. La prescription ne court plus si, avant son
+échéance, le département chargé des finances a reconsidéré la taxation ou le propriétaire a déposé une demande en reconsidération.
 Art. 30M(51) Hypothèque légale
-
 1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle
 garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62), accompagnée du bordereau de taxation.
 3 L'hypothèque est radiée, sur réquisition prise sans tarder du département, au paiement complet de la taxe. (64)
 Art. 30N(51) Recouvrement
-1 Les bordereaux définitifs relatifs au paiement des taxes, établis en application de l’article 30J, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur
-la poursuite pour dettes et la faillite, du 11 avril 1889. Le recouvrement est poursuivi à la requête du département, conformément aux dispositions de ladite loi.
+1 Les bordereaux relatifs au paiement des taxes, établis en application de l’article 30J, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la
+poursuite pour dettes et la faillite, du 11 avril 1889. Le recouvrement est poursuivi à la requête du département chargé des finances, conformément aux dispositions de ladite loi. (76)
 2 Les dispositions de l'article 86A de la loi générale sur les contributions publiques, du 9 novembre 1887, sont, le cas échéant, applicables au recouvrement de la taxe.
 3 Le paiement de la taxe prévue au présent titre constitue, le cas échéant, une impense déductible au sens de l'article 82, alinéa 8, de la loi générale sur les contributions publiques, du
 9 novembre 1887, et son acquittement ne dispense pas l’aliénateur ou ses ayants cause de tous autres impôts prévus par cette loi.
 Art. 30O(51) Règlement
 Le Conseil d'Etat peut fixer par voie de règlement les modalités d'application des articles 30C à 30N.
+Art. 30P (76) Réclamation
+1 Les décisions prises en application des articles 30J et 30L peuvent faire l’objet d’une réclamation.
+2 La réclamation doit être motivée et adressée par écrit à l’autorité de taxation, dans un délai de 30 jours à compter de la notification de la décision.
+3 L’autorité de taxation se prononce sur la réclamation.
 
 Titre IV(1) Restrictions de droit public
 Art. 31(1) Restrictions à la propriété
@@ -696,8 +714,8 @@ zones pour l’ensemble du territoire cantonal.
 Art. 34(40) Recours contre les décisions du département
 1 Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du
 département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
-2 Les décisions prises en application des articles 30J et 30L peuvent faire l’objet d’un recours au Tribunal administratif de première instance, dans sa composition prévue par l’article 44
-de la loi de procédure fiscale, du 4 octobre 2001. (64)
+2 Les décisions prises sur réclamation en application de l’article 30P peuvent faire l’objet d’un recours au Tribunal administratif de première instance, dans sa composition prévue par
+l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(76)
 Art. 35(24) Recours contre les plans d’affectation du sol
 1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
 présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).
@@ -730,6 +748,10 @@ adoptées avant cette date. (64)
 Modification du 12 mai 2017
 
 5 Le département supprime sans délai toute carte identifiant des zones réservées si celles-ci n’ont pas été adoptées selon la procédure visée à l’article 13C, alinéa 4. (72)
+Modification du 22 novembre 2019
+
+6 Les modifications apportées par la loi 12492, du 22 novembre 2019, ne s’appliquent qu’aux biens-fonds faisant l’objet de mesures d’aménagement du territoire adoptées dès la date
+de son entrée en vigueur.(76)
 
 RSG
 
@@ -1003,11 +1025,21 @@ Modifications et commentaire :
 73. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 74. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/5)
 75. n.t. : rectification selon 7C/1, B 2 05 (30B/1, 30B/4 phr. 1, 30B/4d, 30B/6)
+76. n. : (d. : 30G/3 >> 30G/4) 30G/3, 30H/6, 30P, 36/6;
+n.t. : 30C, 30D/1 phr. 1, 30D/1 phr. 2, 30E/1, 30H/2, 30H/3, 30H/4, 30H/5, 30J, 30L, 30N/1, 34/2;
+a. : 30D/3 ( d. : 30D/4 >> 30D/3)
+77. n. : 12A
 
 04.09.2018
 18.02.2019
 03.09.2019
+22.11.2019
 
 04.09.2018
 18.02.2019
 03.09.2019
+25.01.2020
+
+24.11.2019
+
+21.12.2019
