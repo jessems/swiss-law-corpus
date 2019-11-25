@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordonnance du DFI du 22 mars 2017 sur le dossier électronique du patient (ODEP-DFI)"
 short: "ODEP-DFI"
 lang: "fr"
-version: "2019-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20191015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20191015-fr-pdf-a.pdf"
+version: "2019-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20191126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20191126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le dossier électronique du patient
 816.111
 
 (ODEP-DFI)
-du 22 mars 2017 (Etat le 15 octobre 2019)
+du 22 mars 2017 (Etat le 26 novembre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2, 10, al. 3 à 5, 11, 12, al. 4, 18, 19, 22, al. 2, 28, al. 5, 30, al. 2 et 3,
@@ -562,8 +562,8 @@ référence10
 
 6
 
-Mise à jour selon le ch. II al. 1 de l’O du DFI du 24 juin 2019, en vigueur depuis le
-15 juil. 2019 (RO 2019 2075).
+Mise à jour par le ch. II al. 1 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075) et l’erratum du 26 nov. 2019 (RO 2019 3791).
 Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante:
 www.ehealth.admin.ch.
 
@@ -576,10 +576,12 @@ Annexe 311
 Métadonnées12
 
 11
+
 12
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019, en vigueur depuis le
-15 juil. 2019 (RO 2019 2075).
+15 juil. 2019 (RO 2019 2075). Mise à jour par l’erratum du 26 nov. 2019
+(RO 2019 3791).
 Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante:
 www.ehealth.admin.ch. Elle n’est pas traduite dans les langues officielles.
 
@@ -699,7 +701,7 @@ de l’ODEP-DFI,
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019 (RO 2019 2075). Mise
 à jour par le ch. I de l’O de l’OFSP du 24 sept. 2019, en vigueur depuis le 15 oct. 2019
-(RO 2019 3075).
+(RO 2019 3075) et l’erratum du 26 nov. 2019 (RO 2019 3791).
 Les profils d’intégration mentionnés peuvent être consultés gratuitement auprès de
 l’OFSP, Schwarzenburgstrasse 157, 3003 Berne, www.ehealth.admin.ch ou auprès d’IHE
 Suisse, Oberstrasse 222, 9014 Saint-Gall, www.ihe-suisse.ch. Les adaptations nationales
@@ -1135,7 +1137,7 @@ L’organisme de certification doit prouver qu’une partie du personnel possèd
 
 21
 
-Mise à jour selon le ch. II al. 1 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+Mise à jour par le ch. II al. 1 de l’O du DFI du 24 juin 2019, en vigueur depuis le
 15 juil. 2019 (RO 2019 2075).
 La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement
 auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
@@ -1220,7 +1222,7 @@ institutions de santé et des professionnels de la santé27
 18
 
 Introduite par le ch. II al. 3 de l’O du DFI du 24 juin 2019, en vigueur depuis le
-15 juil. 2019
-(RO 2019 2075).
+15 juil. 2019 (RO 2019 2075). Mise à jour par l’erratum du 26 nov. 2019
+(RO 2019 3791).
 Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante:
 www.ehealth.admin.ch. Elle n’est pas traduite dans les langues officielles.
