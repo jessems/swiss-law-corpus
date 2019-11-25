@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2019-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20191015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20191015-it-pdf-a.pdf"
+version: "2019-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20191126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20191126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cartella informatizzata del paziente
 816.111
 
 (OCIP-DFI)
-del 22 marzo 2017 (Stato 15 ottobre 2019)
+del 22 marzo 2017 (Stato 26 novembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoverso 2, 10 capoversi 3–5, 11, 12 capoverso 4, 18, 19,
@@ -212,6 +212,8 @@ Designazione
 Codice
 Paese
 
+Numero partecipante
+
 CIP
 
 Numero d’identificazione
@@ -223,11 +225,11 @@ Valore
 
 7
 
-6
-
-Numero
-partecipante
 1
+
+1
+
+6
 
 3
 
@@ -236,8 +238,6 @@ partecipante
 7
 
 6
-
-1
 
 I1
 
@@ -567,7 +567,7 @@ per le comunità e le comunità di riferimento10
 6
 
 Aggiornato dal n. II cpv. 1 dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
-(RU 2019 2075).
+(RU 2019 2075) e dalla correzione del 26 nov. 2019 (RU 2019 3791).
 Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
 
 Cartella informatizzata del paziente. O del DFI
@@ -581,8 +581,8 @@ Metadati per lo scambio di dati medici12
 11
 12
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 24 giu. 2019, in vigore dal
-15 lug. 2019 (RU 2019 2075).
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug.
+2019 (RU 2019 2075). Aggiornato dalla correzione del 26 nov. 2019 (RU 2019 3791).
 Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
 è tradotto nelle lingue ufficiali.
 
@@ -634,8 +634,7 @@ versione 2
 IHE IT Infrastructure
 Technical Framework,
 Volume 2a (ITI TF-2a),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 Record Audit Event
 [ITI-20]
@@ -646,8 +645,7 @@ Maintain Time [ITI-1]
 IHE IT Infrastructure
 Technical Framework,
 Volume 2a (ITI TF-2a),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 HPD
 
@@ -686,17 +684,16 @@ Patient Demographics
 IHE IT Infrastructure
 Technical Framework, Query HL7 V3 [ITI-47]
 Volume 2b (ITI TF-2b),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 Allegato 5
 complemento 1
 OCIP-DFI,
 versione 2
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 24 giu. 2019 15 lug. 2019
-(RU 2019 2075). Aggiornato dal n. I dell’O dell’UFSP del 24 set. 2019, in vigore dal
-15 ott. 2019 (RU 2019 3075).
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 24 giu. 2019 15 lug. 2019 (RU 2019
+2075). Aggiornato dal n. I dell’O dell’UFSP del 24 set. 2019, in vigore dal 15 ott. 2019
+(RU 2019 3075) e dalla correzione del 26 nov. 2019 (RU 2019 3791).
 I profili d’integrazione menzionati possono essere consultati gratuitamente presso
 l’UFSP, Schwarzenburgstrasse 157, 3003 Berna, www.ehealth.admin.ch o l’IHE Suisse,
 Oberstrasse 222, 9014 San Gallo, www.ihe-suisse.ch. Il testo degli adeguamenti nazionali
@@ -730,8 +727,7 @@ versione 2
 IHE IT Infrastructure
 Technical Framework,
 Volume 2b (ITI TF-2b),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 PIXV3 Query [ITI-45]
 PIXV3 Update Notification [ITI-46]
@@ -753,34 +749,29 @@ IHE IT Infrastructure
 Retrieve Value Set
 Technical Framework, [ITI-48]
 Volume 2b (ITI TF-2b),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 XCA
 
 IHE IT Infrastructure
 Technical Framework,
 Volume 2b (ITI TF-2b),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 XCA-I
 
-IHE Radiology
-Cross Gateway Retrieve No
-Technical Framework, Image Document Set
-Volume 3 (RAD-TF-3), [RAD-75]
-Revision 17.0,
-July 27, 2018
+IHE Radiology Techni- Cross Gateway Retrieve No
+cal Framework, Volume Image Document Set
+3 (RAD-TF-3), Revision [RAD-75]
+17.0, July 27, 2018
 
 XCPD
 
-IHE IT Infrastructure
 Cross Gateway Patient
+IHE IT Infrastructure
 Technical Framework, Discovery [ITI-55]
 Volume 2b (ITI TF-2b),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 Allegato 5
 complemento 1
@@ -789,23 +780,21 @@ versione 2
 
 XDM
 
-IHE IT Infrastructure
 Distribute Document
+IHE IT Infrastructure
 Technical Framework, Set on Media [ITI-32]
 Volume 2b (ITI TF-2b),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 No
 
 XDS
 
-IHE IT Infrastructure
 Registry Stored Query
+IHE IT Infrastructure
 Technical Framework, [ITI-18]
 Volume 2a (ITI TF-2a),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
 Allegato 5
 complemento 1
@@ -851,16 +840,10 @@ HL7v3 [ITI-44]
 
 XDS-I.b
 
-IHE Radiology
-Technical Framework,
-Volume 3 (RAD-TF-3),
-Revision 17.0,
-July 27, 2018
-
-Provide & Register
-Imaging Document
-Set – MTOM/XOP
-[RAD-68]
+IHE Radiology Techni- Provide & Register
+cal Framework, Volume Imaging Document
+3 (RAD-TF-3), ReviSet – MTOM/XOP
+sion 17.0, July 27, 2018 [RAD-68]
 
 Allegato 5
 complemento 1
@@ -868,17 +851,12 @@ OCIP-DFI,
 versione 2
 
 Retrieve Imaging Document Set [RAD-69]
-
 XDS Metadata IHE IT Infrastructure
-Update
-Technical Framework,
-Supplement XDS
-Metadata Update,
-Revision 1.10,
-July 24, 2018
-
 Update Document Set
-[ITI-57]
+Update
+Technical Framework, [ITI-57]
+Supplement XDS Metadata Update, Revision
+1.10, July 24, 2018
 
 Allegato 5
 complemento 1
@@ -886,8 +864,6 @@ OCIP-DFI,
 versione 2
 
 XUA
-
-Authenticate User
 
 Allegato 5
 complemento 1
@@ -899,9 +875,9 @@ versione 2
 IHE IT Infrastructure
 Technical Framework,
 Volume 2b (ITI TF-2b),
-Revision 15.0,
-July 24, 2018
+Revision 15.0, July 24, 2018
 
+Authenticate User
 Get X-User Assertion
 Provide X-User Assertion [ITI-40]
 
@@ -929,6 +905,13 @@ OCIP-DFI, profilo d’integrazione Audit Trail Consumption
 Retrieve ATNA Audit Event
 [ITI-81]
 
+IHE IT Infrastructure Technical
+Framework, Supplement Internet User Authorization (IUA),
+August 31, 2015
+
+Incorporate Authorization Token
+[ITI-72]
+
 11
 
 816.111
@@ -937,20 +920,9 @@ Cartella del paziente
 
 Profili d’integrazione Documento tecnico
 
-CH:CPI
-
-CH:PPQ
-
-12
-
 Transazioni
 
-IHE IT Infrastructure Technical
-Framework, Supplement Internet User Authorization (IUA),
-August 31, 2015
-
-Incorporate Authorization Token
-[ITI-72]
+CH:CPI
 
 Allegato 5 complemento 2.3
 OCIP-DFI, profilo d’integrazione Community Portal Index
@@ -964,6 +936,10 @@ OCIP-DFI, profilo d’integrazione Privacy Policy Query
 (CH:PPQ), versione 2
 
 Privacy Policy Feed (CH:PPQ-1)
+
+CH:PPQ
+
+12
 
 Community Information Delta
 Download (CH:CIDD)
@@ -1063,10 +1039,8 @@ b. sesso in combinazione con la classe di età.
 
 Numero degli adeguamenti ai diritti d’accesso, suddivisi per sesso in combinazione con la classe di età del paziente, effettuati per:
 a. stabilire il grado di riservatezza da attribuire ai nuovi dati medici registrati secondo l’articolo 4 lettera a OCIP;
-b. negare ai singoli professionisti della salute l’accesso alla sua cartella
-informatizzata secondo l’articolo 4 lettera b OCIP;
-c. essere informati sull’adesione di professionisti della salute ai gruppi
-secondo l’articolo 4 lettera c OCIP;
+b. negare ai singoli professionisti della salute l’accesso alla sua cartella informatizzata secondo l’articolo 4 lettera b OCIP;
+c. essere informati sull’adesione di professionisti della salute ai gruppi secondo l’articolo 4 lettera c OCIP;
 d. fissare la scadenza dei diritti d’accesso secondo l’articolo 4 lettera d
 OCIP;
 e. estendere il diritto d’accesso in caso di situazioni di emergenza medica
@@ -1232,6 +1206,6 @@ e dei professionisti della salute26
 18
 
 Introdotto dal n. II cpv. 3 dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
-(RU 2019 2075).
+(RU 2019 2075). Aggiornato dalla correzione del 26 nov. 2019 (RU 2019 3791).
 Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
 è tradotto nelle lingue ufficiali.
