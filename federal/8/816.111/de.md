@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Verordnung des EDI vom 22. März 2017 über das elektronische Patientendossier (EPDV-EDI)"
 short: "EPDV-EDI"
 lang: "de"
-version: "2019-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20191015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20191015-de-pdf-a.pdf"
+version: "2019-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20191126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20191126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 816.111
 
 (EPDV-EDI)
-vom 22. März 2017 (Stand am 15. Oktober 2019)
+vom 22. März 2017 (Stand am 26. November 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absatz 2, 10 Absätze 3–5, 11, 12 Absatz 4, 18, 19, 22
@@ -54,13 +54,6 @@ Metadaten für den Austausch medizinischer Daten2
 medizinischer Daten zu verwenden sind, sind in Anhang 3 festgelegt.3
 2 Das BAG kann die Metadaten dem Stand der Technik anpassen.
 
-Art. 4
-
-Austauschformate
-
-1 Die Austauschformate nach Artikel 10 Absatz 3 Buchstabe b EPDV sind in An-
-
-hang 4 festgelegt.
 AS 2017 2225
 1
 SR 816.11
@@ -74,9 +67,15 @@ Fassung gemäss Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli 
 1
 
 816.111
+Art. 4
 
 Patientendossier
 
+Austauschformate
+
+1 Die Austauschformate nach Artikel 10 Absatz 3 Buchstabe b EPDV sind in An-
+
+hang 4 festgelegt.
 2 Das BAG kann die Austauschformate dem Stand der Technik anpassen.
 
 Art. 5
@@ -109,7 +108,6 @@ Evaluation und Forschung
 
 Stammgemeinschaften zu liefernden Daten.4
 1bis Das BAG fordert die Daten periodisch ein und stellt die notwendigen Formulare
-
 zur Verfügung.5
 2 Das BAG kann die Daten nach Absatz 1 dem Stand der Technik anpassen.
 
@@ -122,19 +120,7 @@ Mindestanforderungen an das Personal
 Absatz 5 EPDV, das Zertifizierungen durchführt, sind in Anhang 7 festgelegt.
 2 Das BAG kann die Mindestanforderungen an die Qualifikation des Personals dem
 
-Stand der Technik anpassen. 6
-Art. 8
-
-Technische und organisatorische Zertifizierungsvoraussetzungen
-für Herausgeber von Identifikationsmitteln
-
-1 Die technischen und organisatorischen Zertifizierungsvoraussetzungen für Heraus-
-
-geber von Identifikationsmitteln nach Artikel 31 Absatz 2 EPDV sind in Anhang 8
-festgelegt.
-2 Das BAG kann die technischen und organisatorischen Zertifizierungsvorausset-
-
-zungen für Herausgeber von Identifikationsmitteln dem Stand der Technik anpassen.
+Stand der Technik anpassen.6
 
 4
 5
@@ -151,9 +137,21 @@ Eingefügt durch Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
 
 Elektronisches Patientendossier. V des EDI
 
-Art. 8a7
+Art. 8
 
 816.111
+
+Technische und organisatorische Zertifizierungsvoraussetzungen
+für Herausgeber von Identifikationsmitteln
+
+1 Die technischen und organisatorischen Zertifizierungsvoraussetzungen für Heraus-
+
+geber von Identifikationsmitteln nach Artikel 31 Absatz 2 EPDV sind in Anhang 8
+festgelegt.
+2 Das BAG kann die technischen und organisatorischen Zertifizierungsvorausset-
+
+zungen für Herausgeber von Identifikationsmitteln dem Stand der Technik anpassen.
+Art. 8a7
 
 Dienst zur Abfrage der Gesundheitseinrichtungen und
 Gesundheitsfachpersonen
@@ -582,18 +580,20 @@ Austauschformate13
 10
 
 11
+
 12
 
 13
 
 6
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
-2019 (AS 2019 2075).
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 24. Juni 2019, in Kraft seit
+15. Juli 2019 (AS 2019 2075) und der Berichtigung vom 26. Nov. 2019 (AS 2019 3791).
 Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
 werden.
-Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
-2019 (AS 2019 2075).
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit
+15. Juli 2019 (AS 2019 2075) und bereinigt gemäss der Berichtigung vom 26. Nov. 2019
+(AS 2019 3791).
 Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
 werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
 Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
@@ -694,7 +694,7 @@ Ausgabe 2
 
 Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019 (AS 2019 2075).
 Bereinigt gemäss Ziff. I der V des BAG vom 24. Sept. 2019, in Kraft seit 15. Okt. 2019
-(AS 2019 3075).
+(AS 2019 3075) und der Berichtigung vom 26. Nov. 2019 (AS 2019 3791).
 Die aufgeführten Integrationsprofile können kostenlos eingesehen werden beim BAG,
 Schwarzenburgstrasse 157, 3003 Bern, www.ehealth.admin.ch oder bei IHE Suisse,
 Oberstrasse 222, 9014 St. Gallen, www.ihe-suisse.ch. Der Text der nationalen Anpassungen der Integrationsprofile und der nationalen Integrationsprofile wird in der AS nicht
@@ -1041,8 +1041,8 @@ a. Kanton;
 
 17
 
-Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
-2019 (AS 2019 2075).
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit
+15. Juli 2019 (AS 2019 2075).
 
 11
 
@@ -1149,11 +1149,9 @@ im Bereich der Identifikation und Authentifizierung oder eine erfolg-
 Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
 2019 (AS 2019 2075).
 Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee
-70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG,
-Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
+70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee
-70, 8400 Winterthur www.snv.ch gegen Verrechnung bezogen oder beim BAG,
-Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
+70, 8400 Winterthur www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 
 13
 
@@ -1191,11 +1189,9 @@ Die Zertifizierungsstelle muss nachweisen, dass sie jeweils für die einzelnen
 Teilbereiche über qualifiziertes Personal verfügt. Die Begutachtung durch
 ein interdisziplinäres Team ist zulässig.
 
-Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee
-70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG,
+Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG,
 Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
-Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee
-70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG,
+Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG,
 Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 
 816.111
@@ -1218,14 +1214,16 @@ Gesundheitseinrichtungen und Gesundheitsfachpersonen26
 24
 
 25
+
 26
 
-Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
-2019 (AS 2019 2075).
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit
+15. Juli 2019 (AS 2019 2075).
 Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
 werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
-Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
-2019 (AS 2019 2075).
+Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 24. Juni 2019, in Kraft seit
+15. Juli 2019 (AS 2019 2075). Bereinigt gemäss Berichtigung vom 26. Nov. 2019
+(AS 2019 3791).
 Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
 werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
 
