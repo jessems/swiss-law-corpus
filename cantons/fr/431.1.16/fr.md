@@ -1,31 +1,31 @@
 ---
 jurisdiction: "FR"
 number: "431.1.16"
-title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2019/20"
+title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2020/21"
 lang: "fr"
-version: "2018-09-25"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.16/versions/5812/show_as_json"
+version: "2019-11-26"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.16/versions/6295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6688"
 format: "lexwork"
 ---
 
 431.1.16
 
-Ordonnance limitant le nombre de places d'études en Master of Medicine (MMed) à l'Université de Fribourg pour l'année académique 2019/20
+Ordonnance limitant le nombre de places d'études en Master of Medicine (MMed) à l'Université de Fribourg pour l'année académique 2020/21
 
-du 25.09.2018 (version entrée en vigueur le 25.09.2018)
+du 26.11.2019 (version entrée en vigueur le 26.11.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi du 19 novembre 1997 sur l'Université;
+Vu la loi du 19 novembre 1997 sur l'Université (LUni);
 
 Considérant:
 
 Le Grand Conseil du canton de Fribourg a approuvé, le 7 septembre 2016, la création à l'Université de Fribourg, en collaboration avec l'hôpital fribourgeois, d'un master en médecine humaine orienté vers la médecine de famille.
 
-La filière d'études commence au semestre d'automne 2019. Le nombre de places d'études disponibles est limité, en particulier en raison des exigences inhérentes à la formation clinique. Etant donné que l'on peut s'attendre à ce que les capacités d'accueil soient dépassées, les critères pour l'attribution des places d'études doivent être fixés.
+La filière d'études a commencé au semestre d'automne 2019. Le nombre de places d'études disponibles est limité, en particulier en raison des exigences inhérentes à la formation clinique. Etant donné que l'on peut s'attendre à ce que les capacités d'accueil soient dépassées, les critères pour l'attribution des places d'études doivent être fixés.
 
-La présente ordonnance a été préavisée favorablement par le Rectorat de l'Université de Fribourg, en sa séance du 25 juin 2018.
+La présente ordonnance a été préavisée favorablement par le Rectorat de l'Université de Fribourg, en sa séance du 25 novembre 2019.
 
 Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> La présente ordonnance s'applique aux étudiants et étudiantes qui effectuent le master en médecine humaine (Master of Medicine – MMed) à l'Université de Fribourg à partir du semestre d'automne 2019.
+<sup>1</sup> La présente ordonnance s'applique aux étudiants et étudiantes qui effectuent le master en médecine humaine (Master of Medicine – MMed) à l'Université de Fribourg à partir du semestre d'automne 2020.
 
 ###### Art. 2 Nombre de places d'études
 
@@ -72,20 +72,16 @@ Arrête:
 
 <sup>3</sup> Les décisions du Rectorat ou de la Commission de recours interne de l'Université de Fribourg peuvent faire l'objet d'un recours auprès de la Commission de recours de l'Université de Fribourg.
 
-###### Art. 7 Entrée en vigueur
-
-<sup>1</sup> Cette ordonnance entre en vigueur immédiatement.
-
-2018_080
+2019_092
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 25.09.2018 | Acte | acte de base | 25.09.2018 | 2018_080 |
+| 26.11.2019 | Acte | acte de base | 26.11.2019 | 2019_092 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 25.09.2018 | 25.09.2018 | 2018_080 |
+| Acte | acte de base | 26.11.2019 | 26.11.2019 | 2019_092 |
