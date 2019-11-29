@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "923.41"
 title: "Verordnung des Regierungsrates zur Unterseefischereiordnung"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/923.41/versions/1147/show_as_json"
+version: "2019-11-30"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/923.41/versions/2318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18225"
 format: "lexwork"
 ---
@@ -13,19 +13,20 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zur Unterseefischereiordnung[^1]
 
-vom 11.01.1982 (Stand 01.05.2015)
+vom 11.01.1982 (Stand 30.11.2019)
 
 ###### § 1 \* Patentgebühren und Fischereiabgaben
 
 <sup>1</sup> Die Gebühren für die Erteilung der Fischerkarten für die Fischerei im Untersee und Seerhein sowie die Fischereiabgaben werden wie folgt festgesetzt:
 
-| Fischerkarte | Gebühr Fr. | Fischereiabgabe Fr. |
+| Fischerkarte | Gebühr | Fischereiabgabe |
 |---|---|---|
-| Berufsfischerkarte A | 250.– | 250.– |
-| Berufsfischerkarte B | 75.– | 75.– |
-| Fischer-Gehilfenkarte | 20.– | –.– |
-| Sportfischer-Jahreskarte | 70.– | 50.– |
-| Sportfischer-Monatskarte | 30.– | 20.– |
+| Berufsfischerkarte A | Fr. 250 | Fr. 250 |
+| Berufsfischerkarte B | Fr. 75 | Fr. 75 |
+| Fischer-Gehilfenkarte | Fr. 20 | – |
+| Sportfischer-Jahreskarte | Fr. 70 | Fr. 50 |
+| Sportfischer-Monatskarte | Fr. 30 | Fr. 20 |
+| Sportfischer-Gastkarte \* | Fr. 50 | – |
 
 ###### § 1a \* Sportfischerei
 
@@ -34,6 +35,8 @@ vom 11.01.1982 (Stand 01.05.2015)
 <sup>2</sup> Es dürfen nicht mehr als 10 Felchen und 50 Barsche pro Patentinhaber im Boot mitgeführt werden[^3].
 
 <sup>3</sup> Das Filetieren von gefangenen Fischen auf dem See ist verboten.
+
+<sup>4</sup> Mit dem Zusatzpatent Sportfischer-Gastkarte sind Inhaber einer Sportfischer-Jahreskarte berechtigt, unter ihrer Aufsicht eine wechselnde Gastperson vom Boot aus, ohne zusätzliche Fanggeräte und bei gleichbleibenden Tagesfanglimiten mitfischen zu lassen. Pro Jahr und Sportfischer-Jahreskarteninhaber ist nur eine Sportfischer-Gastkarte zulässig. Die durch die Gastperson gefangenen Fische sind in der Fangstatistik des Inhabers der Sportfischer-Jahreskarte einzutragen. \*
 
 ###### § 1b \* Köderfische[^4]
 
@@ -50,7 +53,7 @@ vom 11.01.1982 (Stand 01.05.2015)
 
 ###### § 1d \* Widerhaken[^6] [^7]
 
-<sup>1</sup> Angler, welche über einen Sachkundenachweis gemäss Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei[^8] verfügen, dürfen Angelhaken mit Widerhaken verwenden. \*
+<sup>1</sup> Angler, welche über einen Sachkundenachweis gemäss Art. 5a der Verordnung zum Bundesgesetz über die Fischerei[^8] verfügen, dürfen Angelhaken mit Widerhaken verwenden. \*
 
 ###### § 2 Fangstatistik
 
@@ -66,7 +69,7 @@ vom 11.01.1982 (Stand 01.05.2015)
 
 ###### § 3 \* Zuständigkeit zur Strafverfolgung
 
-<sup>1</sup> Die Staatsanwaltschaft Kreuzlingen wird als die nach § 35 Absatz 1 der Unterseefischereiordnung[^9] für Gesuche um Übernahme der Strafverfolgung zuständige Behörde bezeichnet.
+<sup>1</sup> Die Staatsanwaltschaft Kreuzlingen wird als die nach § 35 Abs. 1 der Unterseefischereiordnung[^9] für Gesuche um Übernahme der Strafverfolgung zuständige Behörde bezeichnet.
 
 ###### § 4 Aufhebung bisherigen Rechtes
 
@@ -84,8 +87,10 @@ vom 11.01.1982 (Stand 01.05.2015)
 |---|---|---|---|---|
 | Erlass | 11.01.1982 | 23.01.1982 | Erstfassung | 3/1982 |
 | § 1 | 04.07.1995 | 01.10.1995 | geändert | 36/1995 |
+| § 1 Abs. 1, Tabelle, "Sportfischer-Gastkarte" | 26.11.2019 | 30.11.2019 | eingefügt | 48/2019 |
 | § 1a | 04.07.1995 | 01.10.1995 | eingefügt | 36/1995 |
 | § 1a Abs. 1 | 30.06.1998 | 29.08.1998 | eingefügt | 34/1998 |
+| § 1a Abs. 4 | 26.11.2019 | 30.11.2019 | eingefügt | 48/2019 |
 | § 1b | 19.11.2002 | 11.01.2003 | geändert | 1/2003 |
 | § 1c | 16.12.2008 | 28.02.2009 | geändert | 9/2009 |
 | § 1d | 16.12.2008 | 28.02.2009 | eingefügt | 9/2009 |
