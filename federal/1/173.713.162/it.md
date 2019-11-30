@@ -5,552 +5,280 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/826"
 title: "Regolamento del Tribunale penale federale del 31 agosto 2010 sulle spese, gli emolumenti, le ripetibili e le indennità della procedura penale federale (RSPPF)"
 short: "RSPPF"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-826-20190101-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20191201/it/xml/fedlex-data-admin-ch-eli-cc-2010-826-20191201-it-xml-5.xml"
+format: "akn"
 ---
 
 173.713.162
-Regolamento del Tribunale penale federale
-sulle spese, gli emolumenti, le ripetibili e le indennità
-della procedura penale federale
+
+Regolamento del Tribunale penale federale<br>sulle spese, gli emolumenti, le ripetibili e le indennità<br>della procedura penale federale
+
 (RSPPF)
-del 31 agosto 2010 (Stato 1° gennaio 2019)
+
+del 31 agosto 2010 (Stato 1° dicembre 2019)
 
 Il Tribunale penale federale (TPF),
-visti gli articoli 53 capoverso 2 lettera a e 73 della legge federale del 19 marzo 20101
-sull’organizzazione delle autorità penali (LOAP);
-visti gli articoli 63–65 della legge federale del 20 dicembre 19682 sulla procedura
-amministrativa (PA);
-visto l’articolo 25 capoverso 4 della legge federale del 22 marzo 19743 sul diritto
-penale amministrativo (DPA),
+
+visti gli articoli 53 capoverso 2 lettera a e 73 della legge federale del 19 marzo 2010[^1] sull’organizzazione delle autorità penali (LOAP); <br>visti gli articoli 63–65 della legge federale del 20 dicembre 1968[^2] sulla procedura amministrativa (PA); <br>visto l’articolo 25 capoverso 4 della legge federale del 22 marzo 1974[^3] sul diritto penale amministrativo (DPA),
+
 decreta:
 
-Capitolo 1: Spese procedurali
-Sezione 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Spese procedurali
 
-Spese procedurali
+## Sezione 1: Disposizioni generali
 
-1 Le spese procedurali comprendono gli emolumenti e i disborsi.
-2 Gli emolumenti sono dovuti per le operazioni compiute o ordinate dalla polizia
+###### Art. 1 Spese procedurali
 
-giudiziaria federale e dal Ministero pubblico della Confederazione nella procedura
-preliminare, dalla Corte penale nella procedura dibattimentale di primo grado, dalla
-Corte d’appello nelle procedure d’appello e di revisione e dalla Corte dei reclami
-penali del Tribunale penale federale nelle procedure di ricorso ai sensi dell’articolo 37 LOAP.4
-3 I disborsi sono gli importi versati a titolo di anticipo dalla Confederazione; essi
-comprendono segnatamente le spese della difesa d’ufficio e del gratuito patrocinio,
-di traduzione, di perizia, di partecipazione da parte di altre autorità, le spese postali e
-telefoniche ed altre spese analoghe.
-4 Per i casi semplici possono essere previsti emolumenti forfettari, comprensivi pure
+<sup>1</sup> Le spese procedurali comprendono gli emolumenti e i disborsi.
 
-dei disborsi.
+<sup>2</sup> Gli emolumenti sono dovuti per le operazioni compiute o ordinate dalla polizia giudiziaria federale e dal Ministero pubblico della Confederazione nella procedura preliminare, dalla Corte penale nella procedura dibattimentale di primo grado, dalla Corte d’appello nelle procedure d’appello e di revisione e dalla Corte dei reclami penali del Tribunale penale federale nelle procedure di ricorso ai sensi dell’articolo 37 LOAP.[^4]
 
-RU 2010 5817
-1
-RS 173.71
-2
-RS 172.021
-3
-RS 313.0
-4
-Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4579).
+<sup>3</sup> I disborsi sono gli importi versati a titolo di anticipo dalla Confederazione; essi comprendono segnatamente le spese della difesa d’ufficio e del gratuito patrocinio, di traduzione, di perizia, di partecipazione da parte di altre autorità, le spese postali e telefoniche ed altre spese analoghe.
 
-1
+<sup>4</sup> Per i casi semplici possono essere previsti emolumenti forfettari, comprensivi pure dei disborsi.
 
-173.713.162
-Art. 2
+###### Art. 2 Elenco delle spese
 
-Autorità giudiziarie federali
+<sup>1</sup> La polizia giudiziaria federale e il Ministero pubblico della Confederazione stilano separatamente il loro elenco delle spese.
 
-Elenco delle spese
+<sup>2</sup> La polizia giudiziaria federale trasmette il suo elenco delle spese al Ministero pubblico della Confederazione al termine della fase di investigazione di polizia.
 
-1 La polizia giudiziaria federale e il Ministero pubblico della Confederazione stilano
+<sup>3</sup> Il Ministero pubblico della Confederazione allega gli elenchi delle spese della procedura preliminare, compresi quelli per la messa in stato d’accusa, all’atto di accusa che trasmette alla Corte penale.[^5]
 
-separatamente il loro elenco delle spese.
-2 La polizia giudiziaria federale trasmette il suo elenco delle spese al Ministero
+<sup>4</sup> In caso di delega della causa all’autorità penale cantonale preposta al perseguimento penale, il Ministero pubblico della Confederazione allega agli atti gli elenchi delle spese della procedura federale.
 
-pubblico della Confederazione al termine della fase di investigazione di polizia.
-3 Il Ministero pubblico della Confederazione allega gli elenchi delle spese della
+<sup>5</sup> Quando emana un decreto di non luogo a procedere (art. 310 del Codice di procedura penale[^6], CPP), di abbandono (art. 319 e segg. CPP), un decreto d’accusa (art. 352 e segg. CPP), un decreto di confisca (376 e segg. CPP) o una decisione giudiziaria indipendente successiva (art. 363 e segg. CPP), il Ministero pubblico della Confederazione decide in merito alla riscossione delle spese.
 
-procedura preliminare, compresi quelli per la messa in stato d’accusa, all’atto di
-accusa che trasmette alla Corte penale.5
-4 In caso di delega della causa all’autorità penale cantonale preposta al perseguimen-
+<sup>6</sup> Alla chiusura dei dibattimenti, la Corte penale e la Corte d’appello allegano il proprio elenco delle spese a quelli trasmessi con l’atto di accusa. Prima della chiusura dei dibattimenti, il Ministero pubblico della Confederazione è tenuto a trasmettere alla Corte penale o alla Corte d’appello il suo elenco delle spese per l’esercizio dei suoi diritti di parte nella procedura giudiziaria.[^7]
 
-to penale, il Ministero pubblico della Confederazione allega agli atti gli elenchi delle
-spese della procedura federale.
-5 Quando emana un decreto di non luogo a procedere (art. 310 del Codice di proce-
+###### Art. 3 Anticipo delle spese nelle procedure di ricorso
 
-dura penale6, CPP), di abbandono (art. 319 e segg. CPP), un decreto d’accusa
-(art. 352 e segg. CPP), un decreto di confisca (376 e segg. CPP) o una decisione
-giudiziaria indipendente successiva (art. 363 e segg. CPP), il Ministero pubblico
-della Confederazione decide in merito alla riscossione delle spese.
-6 Alla chiusura dei dibattimenti, la Corte penale e la Corte d’appello allegano il
+<sup>1</sup> Nella misura in cui la legge lo prevede, le corti dei reclami penali possono riscuotere dal ricorrente un anticipo delle spese equivalente alle presunte spese di procedura. Se motivi particolari lo giustificano, si può rinunciare alla riscossione della totalità o di una parte dell’anticipo delle spese.[^8]
 
-proprio elenco delle spese a quelli trasmessi con l’atto di accusa. Prima della chiusura dei dibattimenti, il Ministero pubblico della Confederazione è tenuto a trasmettere alla Corte penale o alla Corte d’appello il suo elenco delle spese per l’esercizio
-dei suoi diritti di parte nella procedura giudiziaria.7
-Art. 3
+<sup>2</sup> Un termine appropriato è concesso per il versamento di questo importo.[^9]
 
-Anticipo delle spese nelle procedure di ricorso
+<sup>3</sup> La cassa del Tribunale penale federale è competente per riscuotere gli anticipi delle spese.
 
-1 Nella misura in cui la legge lo prevede, le corti dei reclami penali possono riscuo-
+###### Art. 4 Termine
 
-tere dal ricorrente un anticipo delle spese equivalente alle presunte spese di procedura. Se motivi particolari lo giustificano, si può rinunciare alla riscossione della
-totalità o di una parte dell’anticipo delle spese.8
-2 Un termine appropriato è concesso per il versamento di questo importo. Nel quadro
+Gli emolumenti e i disborsi sono esigibili a partire dal passaggio in giudicato della decisione.
 
-dell’assistenza internazionale in materia penale, il ricorso è irricevibile se l’anticipo
-non è versato entro questo termine (art. 63 cpv. 4 PA). Negli altri casi viene fissato
-un termine supplementare. Se l’anticipo delle spese non è versato entro questo secondo termine il ricorso è irricevibile.
-3 La cassa del Tribunale penale federale è competente per riscuotere gli anticipi delle
+## Sezione 2: Emolumenti
 
-spese.
+###### Art. 5 Basi di calcolo
 
-5
-6
-7
-8
+Gli emolumenti sono fissati in funzione dell’ampiezza e della difficoltà della causa, del modo di condotta processuale, della situazione finanziaria delle parti e dell’onere di lavoro della cancelleria.
 
-2
+###### Art. 6 Emolumenti riscossi nella procedura preliminare (art. 73 cpv. 3 lett. a LOAP)
 
-Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4579).
-RS 312.0
-Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4579).
-Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4579).
+<sup>1</sup> Gli emolumenti per le investigazioni di polizia e l’istruttoria comprendono le spese di ricerca o di istruttoria, le spese per le decisioni e altri atti di procedura nonché le spese della decisione definitiva.
 
-Spese, emolumenti, ripetibili e indennità della procedura penale federale.
-R del TPF
+<sup>2</sup> L’emolumento di istruttoria comprende le spese dell’attività di polizia svolta durante l’istruttoria.
 
-Art. 4
+<sup>3</sup>
 
-173.713.162
+Gli emolumenti riscossi per le investigazioni di polizia ammontano ai seguenti importi:
 
-Termine
+- a. in caso di chiusura con un decreto di non luogo a procedere (art. 310 CPP[^10]): da 200 a 5000 franchi;
+- b. in caso di apertura di un’istruttoria: da 200 a 50 000 franchi.
 
-Gli emolumenti e i disborsi sono esigibili a partire dal passaggio in giudicato della
-decisione.
+<sup>4</sup>
 
-Sezione 2: Emolumenti
-Art. 5
+Gli emolumenti riscossi per l’istruttoria ammontano ai seguenti importi:
 
-Basi di calcolo
+- a. in caso di chiusura con un decreto d’accusa (art. 352 e segg. CPP): da 200 a 20 000 franchi;
+- b. in caso di chiusura con un decreto d’abbandono (art. 319 e segg. CPP): da 200 a 40 000 franchi;
+- c. in caso di chiusura con un atto d’accusa (art. 324 e segg., 358 e segg., 374 e segg. CPP): da 1000 a 100 000 franchi;
+- d. in caso di chiusura con un’altra decisione (art. 316, 363 e segg., 376 e segg. CPP): da 200 a 20 000 franchi.
 
-Gli emolumenti sono fissati in funzione dell’ampiezza e della difficoltà della causa,
-del modo di condotta processuale, della situazione finanziaria delle parti e dell’onere
-di lavoro della cancelleria.
-Art. 6
+<sup>5</sup> Il totale degli emolumenti per le investigazioni di polizia e l’istruttoria non deve superare 100 000 franchi.
 
-Emolumenti riscossi nella procedura preliminare
-(art. 73 cpv. 3 lett. a LOAP)
-
-1 Gli emolumenti per le investigazioni di polizia e l’istruttoria comprendono le spese
-
-di ricerca o di istruttoria, le spese per le decisioni e altri atti di procedura nonché le
-spese della decisione definitiva.
-2 L’emolumento
-
-di istruttoria comprende le spese dell’attività di polizia svolta
-durante l’istruttoria.
-
-3 Gli emolumenti riscossi per le investigazioni di polizia ammontano ai seguenti im-
-
-porti:
-a.
-
-in caso di chiusura con un decreto di non luogo a procedere (art. 310 CPP9):
-da 200 a 5000 franchi;
-
-b.
-
-in caso di apertura di un’istruttoria: da 200 a 50 000 franchi.
-
-4 Gli emolumenti riscossi per l’istruttoria ammontano ai seguenti importi:
-
-a.
-
-in caso di chiusura con un decreto d’accusa (art. 352 e segg. CPP): da 200 a
-20 000 franchi;
-
-b.
-
-in caso di chiusura con un decreto d’abbandono (art. 319 e segg. CPP): da
-200 a 40 000 franchi;
-
-c.
-
-in caso di chiusura con un atto d’accusa (art. 324 e segg., 358 e segg., 374 e
-segg. CPP): da 1000 a 100 000 franchi;
-
-d.
-
-in caso di chiusura con un’altra decisione (art. 316, 363 e segg., 376 e segg.
-CPP): da 200 a 20 000 franchi.
-
-5 Il totale degli emolumenti per le investigazioni di polizia e l’istruttoria non deve
-
-superare 100 000 franchi.
-
-9
-
-RS 312.0
-
-3
-
-173.713.162
-Art. 7
-
-Autorità giudiziarie federali
-
-Emolumenti riscossi nella procedura di primo grado
-(art. 73 cpv. 3 lett. b LOAP)
+###### Art. 7 Emolumenti riscossi nella procedura di primo grado (art. 73 cpv. 3 lett. b LOAP)
 
 Nelle cause giudicate dalla Corte penale, gli emolumenti di giustizia variano tra:
-a.
 
-200 e 50 000 franchi davanti al giudice unico;
+- a. 200 e 50 000 franchi davanti al giudice unico;
+- b. 1000 e 100 000 franchi nella composizione di tre giudici.
 
-b.
+###### Art. 7<sup>bis</sup>[^11] Emolumenti riscossi nelle procedure d’appello e di revisione (art. 73 cpv. 3 lett. c LOAP)
 
-1000 e 100 000 franchi nella composizione di tre giudici.
+Nelle cause giudicate dalla Corte d’appello, gli emolumenti di giustizia variano tra 200 e 100 000 franchi.
 
-Art. 7bis 10
+###### Art. 8 Emolumenti riscossi davanti alla Corte dei reclami penali (art. 73 cpv. 3 lett. c LOAP, art. 63 cpv. 4<sup>bis</sup> e 5 PA, art. 25 cpv. 4 DPA)
 
-Emolumenti riscossi nelle procedure d’appello e di revisione
-(art. 73 cpv. 3 lett. c LOAP)
+<sup>1</sup> Per la procedura di reclamo ai sensi degli articoli 393 e seguenti del CPP[^12] e secondo il DPA possono essere riscossi degli emolumenti da 200 a 50 000 franchi.
 
-Nelle cause giudicate dalla Corte d’appello, gli emolumenti di giustizia variano tra
-200 e 100 000 franchi.
-Art. 8
+<sup>2</sup> Gli emolumenti per le altre procedure condotte secondo il CPP variano tra 200 e 20 000 franchi.
 
-Emolumenti riscossi davanti alla Corte dei reclami penali
-(art. 73 cpv. 3 lett. c LOAP, art. 63 cpv. 4bis e 5 PA, art. 25 cpv. 4 DPA)
+<sup>3</sup>
 
-1 Per la procedura di reclamo ai sensi degli articoli 393 e seguenti del CPP11 e se-
+Gli emolumenti riscossi per le procedure ai sensi della PA variano:
 
-condo il DPA possono essere riscossi degli emolumenti da 200 a 50 000 franchi.
-2 Gli emolumenti per le altre procedure condotte secondo il CPP variano tra 200 e
+- a. per le cause in cui non entra in linea di conto alcun interesse finanziario: da 100 a 5000 franchi;
+- b. per le altre cause: da 100 a 50 000 franchi.
 
-20 000 franchi.
-3 Gli emolumenti riscossi per le procedure ai sensi della PA variano:
+## Sezione 3: Disborsi
 
-a.
+###### Art. 9
 
-per le cause in cui non entra in linea di conto alcun interesse finanziario: da
-100 a 5000 franchi;
+<sup>1</sup> I disborsi sono fissati a seconda degli importi fatturati alla Confederazione o pagati da quest’ultima.
 
-b.
+<sup>2</sup> Sono escluse le spese di detenzione.
 
-per le altre cause: da 100 a 50 000 franchi.
+# Capitolo 2: Ripetibili ed indennità
 
-Sezione 3: Disborsi
-Art. 9
-1 I disborsi sono fissati a seconda degli importi fatturati alla Confederazione o pagati
+## Sezione 1: Ripetibili accordate alle parti
 
-da quest’ultima.
-2 Sono escluse le spese di detenzione.
+###### Art. 10
 
-10
-11
+Le disposizioni previste per la difesa d’ufficio si applicano pure al calcolo dell’indennità degli imputati assolti totalmente o parzialmente, alla difesa privata, nonché all’accusatore privato che ha vinto una causa, del tutto o in parte, oppure a terzi ai sensi dell’articolo 434 CPP[^13].
 
-4
+## Sezione 2: Ripetibili accordate all’avvocato d’ufficio
 
-Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4579).
-RS 312.0
+###### Art. 11 Principio
 
-Spese, emolumenti, ripetibili e indennità della procedura penale federale.
-R del TPF
+<sup>1</sup> Le spese di patrocinio comprendono l’onorario e le spese indispensabili, segnatamente quelle di trasferta, di vitto e di alloggio, nonché le spese postali e telefoniche.
 
-173.713.162
+<sup>2</sup> Il presente regolamento non si applica al rapporto tra l’avvocato di fiducia e la parte rappresentata nella procedura penale.
 
-Capitolo 2: Ripetibili ed indennità
-Sezione 1: Ripetibili accordate alle parti
-Art. 10
-Le disposizioni previste per la difesa d’ufficio si applicano pure al calcolo dell’indennità degli imputati assolti totalmente o parzialmente, alla difesa privata, nonché
-all’accusatore privato che ha vinto una causa, del tutto o in parte, oppure a terzi ai
-sensi dell’articolo 434 CPP12.
+###### Art. 12 Onorari
 
-Sezione 2: Ripetibili accordate all’avvocato d’ufficio
-Art. 11
+<sup>1</sup> L’onorario è fissato secondo il tempo, comprovato e necessario, impiegato dall’avvocato per la causa e necessario alla difesa della parte rappresentata. L’indennità oraria ammonta almeno a 200 e al massimo a 300 franchi.
 
-Principio
+Se l’avvocato non presenta alcuna nota delle spese entro la conclusione dell’udienza finale o entro un termine fissato da chi dirige il procedimento oppure, nelle procedure davanti alla Corte dei reclami penali, al più tardi al momento dell’inoltro dell’unica o ultima memoria, il giudice fissa l’onorario secondo libero apprezzamento.
 
-1 Le spese di patrocinio comprendono l’onorario e le spese indispensabili, segnata-
+###### Art. 13 Spese
 
-mente quelle di trasferta, di vitto e di alloggio, nonché le spese postali e telefoniche.
-2 Il presente regolamento non si applica al rapporto tra l’avvocato di fiducia e la
+<sup>1</sup> Le spese sono rimborsate secondo i costi effettivi.
 
-parte rappresentata nella procedura penale.
-Art. 12
+<sup>2</sup>
 
-Onorari
+Sono rimborsati al massimo:
 
-1 L’onorario è fissato secondo il tempo, comprovato e necessario, impiegato dall’av-
+- a. per le trasferte in Svizzera: il costo del biglietto ferroviario di prima classe con l’abbonamento a metà prezzo;
+- b. per le trasferte in aereo dall’estero: il prezzo del volo in classe economica;
+- c. per il pranzo e la cena: gli importi di cui all’articolo 43 dell’ordinanza del DFF del 6 dicembre 2001[^14] concernente l’ordinanza sul personale federale (O-OPers**)**;
+- d. per il pernottamento colazione compresa: il costo di una camera singola in un albergo di categoria tre stelle, nel luogo dell’atto di procedura;
+- e. per fotocopia 50 centesimi, rispettivamente 20 centesimi per grandi quantità.
 
-vocato per la causa e necessario alla difesa della parte rappresentata. L’indennità
-oraria ammonta almeno a 200 e al massimo a 300 franchi.
-2 Se l’avvocato non presenta alcuna nota delle spese entro la conclusione dell’udien-
+<sup>3</sup> Invece del prezzo del biglietto ferroviario può essere accordata a titolo eccezionale, in particolare in caso di notevole risparmio di tempo, un’indennità per l’utilizzo del veicolo privato; tale indennità è fissata in funzione dei chilometri percorsi, conformemente all’articolo 46 O-OPers.
 
-za finale o entro un termine fissato da chi dirige il procedimento oppure, nelle procedure davanti alla Corte dei reclami penali, al più tardi al momento dell’inoltro
-dell’unica o ultima memoria, il giudice fissa l’onorario secondo libero apprezzamento.
-Art. 13
+<sup>4</sup> Se circostanze particolari lo giustificano, invece dei costi effettivi di cui al capoverso 2 può essere versato un importo forfettario.
 
-Spese
-
-1 Le spese sono rimborsate secondo i costi effettivi.
-2 Sono rimborsati al massimo:
-
-12
-13
-
-a.
-
-per le trasferte in Svizzera: il costo del biglietto ferroviario di prima classe
-con l’abbonamento a metà prezzo;
-
-b.
-
-per le trasferte in aereo dall’estero: il prezzo del volo in classe economica;
-
-c.
-
-per il pranzo e la cena: gli importi di cui all’articolo 43 dell’ordinanza del
-DFF del 6 dicembre 200113 concernente l’ordinanza sul personale federale
-(O-OPers);
-
-d.
-
-per il pernottamento colazione compresa: il costo di una camera singola in
-un albergo di categoria tre stelle, nel luogo dell’atto di procedura;
-
-RS 312.0
-RS 172.220.111.31
-
-5
-
-173.713.162
-e.
-
-Autorità giudiziarie federali
-
-per fotocopia 50 centesimi, rispettivamente 20 centesimi per grandi quantità.
-
-3 Invece del prezzo del biglietto ferroviario può essere accordata a titolo eccezionale,
-
-in particolare in caso di notevole risparmio di tempo, un’indennità per l’utilizzo del
-veicolo privato; tale indennità è fissata in funzione dei chilometri percorsi, conformemente all’articolo 46 O-OPers.
-4 Se circostanze particolari lo giustificano, invece dei costi effettivi di cui al capoverso 2 può essere versato un importo forfettario.
-
-Art. 14
-
-Imposta sul valore aggiunto (IVA)
+###### Art. 14 Imposta sul valore aggiunto (IVA)
 
 Gli onorari e le spese si intendono IVA esclusa.
 
-Sezione 3: Indennità ai testimoni e alle persone informate sui fatti
-Art. 15
+## Sezione 3: Indennità ai testimoni e alle persone informate sui fatti
 
-Principio
+###### Art. 15 Principio
 
-1 I testimoni hanno diritto ad un’equa indennità per coprire la perdita di guadagno e
+<sup>1</sup> I testimoni hanno diritto ad un’equa indennità per coprire la perdita di guadagno e le spese.
 
-le spese.
-2 Chi dirige il procedimento può accordare ai testimoni provenienti da un altro
+<sup>2</sup> Chi dirige il procedimento può accordare ai testimoni provenienti da un altro Cantone o dall’estero un anticipo adeguato per le spese loro occasionate.
 
-Cantone o dall’estero un anticipo adeguato per le spese loro occasionate.
-3 I testimoni possono essere tenuti a presentare giustificativi.
+<sup>3</sup> I testimoni possono essere tenuti a presentare giustificativi.
 
-Art. 16
+###### Art. 16 Indennità ai testimoni
 
-Indennità ai testimoni
+<sup>1</sup>
 
-1 In funzione del dispendio di tempo, compresa la durata della trasferta, i testimoni
+In funzione del dispendio di tempo, compresa la durata della trasferta, i testimoni ricevono un’indennità forfettaria che varia:
 
-ricevono un’indennità forfettaria che varia:
-a.
+- a. tra 30 e 100 franchi, se il tempo dedicato al procedimento non eccede mezza giornata;
+- b. tra 50 e 150 franchi al giorno, se il tempo dedicato al procedimento eccede mezza giornata.
 
-tra 30 e 100 franchi, se il tempo dedicato al procedimento non eccede mezza
-giornata;
+<sup>2</sup> Nel caso di una perdita di guadagno sufficientemente comprovata o resa verosimile, l’indennità oscilla di regola tra 25 e 150 franchi all’ora.
 
-b.
+<sup>3</sup> Se circostanze particolari lo giustificano, chi dirige il procedimento può rimborsare l’effettiva perdita di guadagno. Una perdita di guadagno straordinariamente elevata non viene presa in considerazione.
 
-tra 50 e 150 franchi al giorno, se il tempo dedicato al procedimento eccede
-mezza giornata.
+###### Art. 17 Spese
 
-2 Nel caso di una perdita di guadagno sufficientemente comprovata o resa verosi-
+<sup>1</sup>
 
-mile, l’indennità oscilla di regola tra 25 e 150 franchi all’ora.
-3 Se circostanze particolari lo giustificano, chi dirige il procedimento può rimborsare
+Le spese sono rimborsate secondo i costi effettivi. Sono rimborsati al massimo:
 
-l’effettiva perdita di guadagno. Una perdita di guadagno straordinariamente elevata
-non viene presa in considerazione.
-Art. 17
+- a. per le trasferte in Svizzera: il costo del biglietto ferroviario di seconda classe con l’abbonamento a metà prezzo;
+- b. per le trasferte in aereo dall’estero: il prezzo del volo in classe economica;
+- c. per il pranzo e la cena: gli importi di cui all’articolo 43 O-OPers[^15];
+- d. per il pernottamento colazione compresa: il costo di una camera singola in un albergo di categoria tre stelle, nel luogo dell’atto di procedura.
 
-Spese
+<sup>2</sup> Invece del prezzo del biglietto ferroviario può essere accordata a titolo eccezionale, in particolare in caso di notevole risparmio di tempo, un’indennità per l’utilizzo del veicolo privato; tale indennità è fissata in funzione dei chilometri percorsi, conformemente all’articolo 46 O-OPers.
 
-1 Le spese sono rimborsate secondo i costi effettivi. Sono rimborsati al massimo:
+<sup>3</sup> Se per motivi di malattia, infermità, età o per altri motivi analoghi, il testimone ha dovuto ricorrere a un mezzo di trasporto speciale, gli vengono rimborsate tutte le spese necessarie. Se per motivi particolari, il testimone necessita di una persona d’accompagnamento, quest’ultima ha diritto alla stessa indennità di un testimone.
 
-6
+<sup>4</sup> Se circostanze particolari lo giustificano, invece dei costi effettivi di cui al capoverso 1 può essere versato un importo forfettario.
 
-a.
+###### Art. 18 Indennità alle persone informate sui fatti
 
-per le trasferte in Svizzera: il costo del biglietto ferroviario di seconda classe
-con l’abbonamento a metà prezzo;
+Le persone informate sui fatti o altri terzi che sono toccati da misure probatorie hanno diritto alla stessa indennità dei testimoni.
 
-b.
+## Sezione 4: Indennità a periti, traduttori e interpreti
 
-per le trasferte in aereo dall’estero: il prezzo del volo in classe economica;
+###### Art. 19 Indennità ai periti
 
-Spese, emolumenti, ripetibili e indennità della procedura penale federale.
-R del TPF
+<sup>1</sup> In linea di massima, i periti sono indennizzati in funzione delle prestazioni fornite. La tariffa è calcolata in base alle necessarie conoscenze professionali e alla difficoltà d’esecuzione; nel caso di periti liberi professionisti, l’indennità è calcolata di regola secondo le tariffe in uso nella rispettiva associazione professionale o secondo convenzione. Di regola, l’indennità è fissata in base all’onorario presentato dal perito.
 
-173.713.162
+<sup>2</sup> Prima di incaricare il perito, chi dirige il procedimento può chiedere un preventivo.
 
-c.
+<sup>3</sup> Se la fattura risulta eccessiva, chi dirige il procedimento può ridurre l’indennità. Le inadempienze del perito sono disciplinate dall’articolo 191 CPP[^16].
 
-per il pranzo e la cena: gli importi di cui all’articolo 43 O-OPers14;
+<sup>4</sup> Per le indennità di trasferta e di vitto nonché per le altre spese dei periti, si applicano per analogia, salvo convenzione contraria, le tariffe dell’articolo 13.
 
-d.
+<sup>5</sup> Gli onorari e le spese si intendono IVA esclusa.
 
-per il pernottamento colazione compresa: il costo di una camera singola in
-un albergo di categoria tre stelle, nel luogo dell’atto di procedura.
+###### Art. 20 Indennità a interpreti e traduttori
 
-2 Invece del prezzo del biglietto ferroviario può essere accordata a titolo eccezionale,
+<sup>1</sup> Di regola, l’indennità per gli interpreti oscilla tra 80 e 120 franchi all’ora e i traduttori sono indennizzati secondo la loro nota di onorario, ma al massimo secondo la tariffa applicabile alle prestazioni fornite da traduttori o revisori incaricati dall’Amministrazione federale[^17]. La tariffa è calcolata in funzione delle necessarie conoscenze linguistiche e professionali (segnatamente diploma professionale, laurea in lingue, formazione o esperienza professionale equivalenti).
 
-in particolare in caso di notevole risparmio di tempo, un’indennità per l’utilizzo del
-veicolo privato; tale indennità è fissata in funzione dei chilometri percorsi, conformemente all’articolo 46 O-OPers.
-3 Se per motivi di malattia, infermità, età o per altri motivi analoghi, il testimone ha
-dovuto ricorrere a un mezzo di trasporto speciale, gli vengono rimborsate tutte le
-spese necessarie. Se per motivi particolari, il testimone necessita di una persona
-d’accompagnamento, quest’ultima ha diritto alla stessa indennità di un testimone.
-4 Se circostanze particolari lo giustificano, invece dei costi effettivi di cui al capoverso 1 può essere versato un importo forfettario.
+<sup>2</sup> Se la fattura risulta eccessiva, segnatamente se il mandato non è stato eseguito correttamente o entro i termini prefissati, chi dirige il procedimento può ridurre l’indennità.
 
-Art. 18
+<sup>3</sup> Per le indennità di trasferta e di vitto nonché per le altre spese degli interpreti e traduttori si applicano per analogia, salvo convenzione contraria, le tariffe di cui all’articolo 17.
 
-Indennità alle persone informate sui fatti
+<sup>4</sup> Le indennità si intendono IVA esclusa.
 
-Le persone informate sui fatti o altri terzi che sono toccati da misure probatorie
-hanno diritto alla stessa indennità dei testimoni.
+# Capitolo 3: Disposizioni finali
 
-Sezione 4: Indennità a periti, traduttori e interpreti
-Art. 19
+###### Art. 21 Pagamento e rimborso delle spese procedurali
 
-Indennità ai periti
+<sup>1</sup> In linea di principio tutte le spese procedurali, le ripetibili nonché le indennità dovute all’avvocato d’ufficio sono pagate dal Ministero pubblico della Confederazione, rispettivamente, nei procedimenti di diritto penale amministrativo, dall’amministrazione interessata.
 
-1 In linea di massima, i periti sono indennizzati in funzione delle prestazioni fornite.
+<sup>2</sup> Le spese occasionate dal Tribunale nella procedura davanti alla Corte dei reclami penali o dopo la messa in stato d’accusa sono pagate dalla cassa del Tribunale penale federale.
 
-La tariffa è calcolata in base alle necessarie conoscenze professionali e alla difficoltà
-d’esecuzione; nel caso di periti liberi professionisti, l’indennità è calcolata di regola
-secondo le tariffe in uso nella rispettiva associazione professionale o secondo convenzione. Di regola, l’indennità è fissata in base all’onorario presentato dal perito.
-2 Prima di incaricare il perito, chi dirige il procedimento può chiedere un preventivo.
-3 Se la fattura risulta eccessiva, chi dirige il procedimento può ridurre l’indennità. Le
-inadempienze del perito sono disciplinate dall’articolo 191 CPP15.
-4 Per le indennità di trasferta e di vitto nonché per le altre spese dei periti, si appli-
+<sup>3</sup> La decisione indica in che misura l’imputato, l’accusatore privato, la persona assolta o condannata deve rimborsare alla Confederazione l’indennità accordata all’avvocato d’ufficio.
 
-cano per analogia, salvo convenzione contraria, le tariffe dell’articolo 13.
-5 Gli onorari e le spese si intendono IVA esclusa.
+<sup>4</sup> Se il mandato d’ufficio si estende su una lunga durata possono essere versati degli acconti il cui importo è deciso da chi dirige il procedimento.
 
-Art. 20
+###### Art. 22 Disposizioni finali e diritto transitorio
 
-Indennità a interpreti e traduttori
+<sup>1</sup> Il presente regolamento entra in vigore il 1° gennaio 2011.
 
-1 Di regola, l’indennità per gli interpreti oscilla tra 80 e 120 franchi all’ora e i tra-
+<sup>2</sup> Il regolamento del 26 settembre 2006[^18] sulle ripetibili nei procedimenti davanti al Tribunale penale federale e il regolamento dell’11 febbraio 2004[^19] sulle tasse di giustizia del Tribunale penale federale sono abrogati.
 
-duttori sono indennizzati secondo la loro nota di onorario, ma al massimo secondo la
-tariffa applicabile alle prestazioni fornite da traduttori o revisori incaricati dall’Am14
-15
+<sup>3</sup> Il presente regolamento si applica anche alle cause pendenti al momento della sua entrata in vigore.
 
-RS 172.220.111.31
-RS 312.0
+###### Art. 22a[^20] Disposizione transitoria della modifica del 21 agosto 2018
 
-7
+La modifica del 21 agosto 2018 si applica anche alle cause pendenti al momento della sua entrata in vigore.
 
-173.713.162
-
-Autorità giudiziarie federali
-
-ministrazione federale16. La tariffa è calcolata in funzione delle necessarie conoscenze linguistiche e professionali (segnatamente diploma professionale, laurea in
-lingue, formazione o esperienza professionale equivalenti).
-2 Se la fattura risulta eccessiva, segnatamente se il mandato non è stato eseguito
-
-correttamente o entro i termini prefissati, chi dirige il procedimento può ridurre l’indennità.
-3 Per le indennità di trasferta e di vitto nonché per le altre spese degli interpreti e
-
-traduttori si applicano per analogia, salvo convenzione contraria, le tariffe di cui
-all’articolo 17.
-4 Le indennità si intendono IVA esclusa.
-
-Capitolo 3: Disposizioni finali
-Art. 21
-
-Pagamento e rimborso delle spese procedurali
-
-1 In linea di principio tutte le spese procedurali, le ripetibili nonché le indennità
-
-dovute all’avvocato d’ufficio sono pagate dal Ministero pubblico della Confederazione, rispettivamente, nei procedimenti di diritto penale amministrativo, dall’amministrazione interessata.
-2 Le spese occasionate dal Tribunale nella procedura davanti alla Corte dei reclami
-
-penali o dopo la messa in stato d’accusa sono pagate dalla cassa del Tribunale
-penale federale.
-3 La
-
-decisione indica in che misura l’imputato, l’accusatore privato, la persona
-assolta o condannata deve rimborsare alla Confederazione l’indennità accordata
-all’avvocato d’ufficio.
-
-4 Se il mandato d’ufficio si estende su una lunga durata possono essere versati degli
-
-acconti il cui importo è deciso da chi dirige il procedimento.
-Art. 22
-
-Disposizioni finali e diritto transitorio
-
-1 Il presente regolamento entra in vigore il 1° gennaio 2011.
-2 Il regolamento del 26 settembre 200617 sulle ripetibili nei procedimenti davanti al
-
-Tribunale penale federale e il regolamento dell’11 febbraio 200418 sulle tasse di
-giustizia del Tribunale penale federale sono abrogati.
-3 Il presente regolamento si applica anche alle cause pendenti al momento della sua
-
-entrata in vigore.
-
-16
-17
-18
-
-8
-
-Allegato alle istruzioni della Cancelleria federale concernenti i mandati a traduttori e
-revisori privati: www.bk.admin.ch/themen/lang
-[RU 2006 4467, 2008 5959]
-[RU 2004 1585]
-
-Spese, emolumenti, ripetibili e indennità della procedura penale federale.
-R del TPF
-
-Art. 22a19
-
-173.713.162
-
-Disposizione transitoria della modifica del 21 agosto 2018
-
-La modifica del 21 agosto 2018 si applica anche alle cause pendenti al momento
-della sua entrata in vigore.
-
-19
-
-Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4579).
-
-9
-
-173.713.162
-
-10
-
-Autorità giudiziarie federali
+[^1]: RS 173.71
+[^2]: RS 172.021
+[^3]: RS 313.0
+[^4]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^5]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^6]: RS 312.0
+[^7]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^8]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^9]: Nuovo testo giusta il n. I dell’O del TPF del 20 ago. 2019, in vigore dal 1° dic. 2019 (RU 2019 3223).
+[^10]: RS 312.0
+[^11]: Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^12]: RS 312.0
+[^13]: RS 312.0
+[^14]: RS 172.220.111.31
+[^15]: RS 172.220.111.31
+[^16]: RS 312.0
+[^17]: Allegato alle istruzioni della Cancelleria federale concernenti i mandati a traduttori e revisori privati: www.bk.admin.ch/themen/lang
+[^18]: [RU 2006 4467, 2008 5959]
+[^19]: [RU 2004 1585]
+[^20]: Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
