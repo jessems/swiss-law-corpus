@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "547"
 title: "Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf"
 lang: "de"
-version: "2011-11-17"
-source: "https://www.lexfind.ch/tolv/7918/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/252515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2168"
 format: "pdf"
 ---
@@ -16,13 +16,11 @@ format: "pdf"
 Gesetz
 über die öffentlichen Ruhetage und den Sonntagsverkauf
 (Ruhetagsgesetz, RTG)
-Vom 10. Juni 2010 (Stand 17. November 2011)
-
+Vom 10. Juni 2010 (Stand 1. Dezember 2019)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf Art. 19 Abs. 6 und Art. 20a Abs. 1 des Bundesgesetzes vom
-13. März 19641)
-über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) sowie § 63
-der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19842),
+13. März 19641) über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) sowie § 63 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19842),
 beschliesst:3)
 
 1 Allgemeine Bestimmungen
@@ -155,11 +153,13 @@ Pro Kalenderjahr werden 4 Sonntage bezeichnet, an welchen Arbeitnehmende in Verk
 2 der bewilligungsfreien Sonntage dienen dem Saisonverkauf und 2 dem Adventsverkauf.
 3
 Die 4 bewilligungsfreien Sonntage dürfen nicht auf einen Feiertag gemäss § 2
-fallen. Vorbehalten bleibt § 9 Abs. 3.
+fallen. Vorbehalten bleibt § 8 Abs. 1bis. *
 § 8
 Saisonverkäufe
 1
 Die Volkswirtschafts- und Gesundheitsdirektion bestimmt jährlich 2 bewilligungsfreie Sonntage für die Saisonverkäufe; diese können nach Regionen unterschiedlich festgelegt werden.
+1bis
+In der Gemeinde Laufen kann einer der Saisonverkäufe auf den 1. Mai festgelegt werden. *
 2
 Den massgebenden Dachorganisationen der Arbeitgebenden- und der Arbeitnehmendenverbände steht ein gemeinsames Vorschlagsrecht zu.
 3
@@ -167,7 +167,6 @@ Die festgelegten Daten werden zu Jahresbeginn im Amtsblatt des Kantons
 Basel-Landschaft publiziert.
 4
 Der Regierungsrat regelt das Nötige.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0198
@@ -184,7 +183,7 @@ Am 2. und 4. Adventssonntag dürfen Arbeitnehmende bewilligungsfrei beschäftigt
 Die Gemeinden können durch Beschluss des Gemeinderates 1 oder 2 andere
 Adventssonntage bestimmen.
 3
-Die Gemeinde Laufen kann durch Beschluss des Gemeinderates anstelle eines zweiten Adventssonntages den 1. Mai als bewilligungsfreien Sonntag bestimmen.
+…*
 4
 Die abweichenden Beschlüsse sind der zuständigen Behörde mittels Einreichung der entsprechenden Protokollauszüge zur Kenntnis zu bringen.
 
@@ -214,7 +213,11 @@ der eidgenössischen Arbeitsgesetzgebung sowie die Sonntagsfahrbewilligungen, di
 Zuständigkeit
 1
 Der Regierungsrat bestimmt die Zuständigkeit für den Vollzug dieses Gesetzes.
-
+§ 15
+Strafbestimmungen
+1
+Wer dieses Gesetz verletzt, wird durch die zuständige Behörde verwarnt oder
+mit Busse bestraft.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0198
@@ -223,35 +226,30 @@ GS 37.0198
 
 5
 
-§ 15
-Strafbestimmungen
-1
-Wer dieses Gesetz verletzt, wird durch die zuständige Behörde verwarnt oder
-mit Busse bestraft.
 § 16
 Änderung bisherigen Rechts
 1
-Das Gesetz vom 7. Juni 2007 1) über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdgesetz) wird wie folgt geändert: ... 2)
+Das Gesetz vom 7. Juni 20074) über die Jagd und den Schutz wildlebender
+Säugetiere und Vögel (Jagdgesetz) wird wie folgt geändert: ...5)
 § 17
 Aufhebung bisherigen Rechts
 1
-Durch dieses Gesetz werden das Gesetz vom 26. September 1968 3) über die
-öffentlichen Ruhetage, die Verordnung vom 26. September 1968 4) zum Gesetz
-über die öffentlichen Ruhetage sowie die Verordnung vom 26. August 2008 5)
+Durch dieses Gesetz werden das Gesetz vom 26. September 19686) über die
+öffentlichen Ruhetage, die Verordnung vom 26. September 19687) zum Gesetz
+über die öffentlichen Ruhetage sowie die Verordnung vom 26. August 2008 8)
 über die bewilligungsfreie Beschäftigung von Arbeitnehmenden an Sonntagen
 in Verkaufsgeschäften aufgehoben.
 § 18
 Inkrafttreten
 1
-Der Regierungsrat bestimmt das Inkrafttreten.6)
+Der Regierungsrat bestimmt das Inkrafttreten.9)
 
-1)
-2)
-3)
 4)
 5)
 6)
+7)
+8)
+9)
 
 GS 36.345, SGS 520
 GS 37.201
@@ -268,8 +266,8 @@ GS 37.0198
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -298,6 +296,46 @@ GS 37.0198
 eingefügt
 
 GS 37.715
+
+12.09.2019
+
+01.12.2019
+
+§ 7 Abs. 3
+
+geändert
+
+GS 2019.066
+
+12.09.2019
+
+01.12.2019
+
+§ 8 Abs. 1bis
+
+eingefügt
+
+GS 2019.066
+
+12.09.2019
+
+01.12.2019
+
+§ 9 Abs. 3
+
+aufgehoben
+
+GS 2019.066
+
+12.09.2019
+
+01.12.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.066
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -307,10 +345,10 @@ GS 37.0198
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -338,56 +376,76 @@ eingefügt
 
 GS 37.715
 
+§ 7 Abs. 3
+
+12.09.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.066
+
+§ 8 Abs. 1bis
+
+12.09.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.066
+
+§ 9 Abs. 3
+
+12.09.2019
+
+01.12.2019
+
+aufgehoben
+
+GS 2019.066
+
+Anhang 1
+
+12.09.2019
+
+01.12.2019
+
+Inhalt geändert
+
+GS 2019.066
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0198
 
 Erlasstitel:
 
-Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf (Ruhetagsgesetz, RTG)
-
-Mit diesem Gesetz aufgehoben wurde:
-
-SGS-Nr.
-
-547
-
-Erlasstitel
-
-Gesetz über die öffentlichen Ruhetage
-
-GS-Nr.
-
-37.198
+Gesetz über die öffentlichen Ruhetage und den
+Sonntagsverkauf (Ruhetagsgesetz, RTG)
 
 SGS-Nr.
 
 547
 
-Erlassdatum 10. Juni 2010 (LRV 2010-061)
-
 GS-Nr.
 
-24.111
-
-In Kraft seit
+37.0198
 
 Erlassdatum
 
-26. September 1968
+10. Juni 2010 (LRV 2010-061)
 
-Dauer
-
-In Kraft ab 1. Juli 1969;
-aufgehoben mit W irkung ab 1. Januar 2011
+In Kraft seit
 
 1. Januar 2011
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -397,6 +455,14 @@ In Kraft seit
 
 Bemerkungen
 
+12.09.2019
+
+2019.066
+
+01.12.2019
+
+LRV 2019-327, Motion 2017-308
+
 17.11.2011
 
 37.715
@@ -404,6 +470,28 @@ Bemerkungen
 17.11.2011
 
 LRV 2011/309
+
+Mit diesem Gesetz aufgehoben wurde:
+Erlasstitel
+
+Gesetz über die öffentlichen Ruhetage
+
+SGS-Nr.
+
+547
+
+GS-Nr.
+
+24.111
+
+Erlassdatum
+
+26. September 1968
+
+Dauer
+
+In Kraft ab 1. Juli 1969;
+aufgehoben mit Wirkung ab 1. Januar 2011
 
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend):
 Datum
