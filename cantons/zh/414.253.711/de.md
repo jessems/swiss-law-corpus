@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/132838/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/132841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Departements Technik und Informatik (School of Engineering), die in
 Vertiefungen durchgeführt werden können:
 a.9 Aviatik
 b.5 Elektrotechnik
-c. Systemtechnik mit Vertiefung in
-– Mechatronik
+c.13 Systemtechnik mit Vertiefung in
+– Robotik und Mechatronik
 – Medizintechnik
 d.11 Maschinentechnik
 e.3 Energie- und Umwelttechnik
@@ -46,7 +46,7 @@ h.11 Wirtschaftsingenieurwesen mit Vertiefung in
 § 2. Einzelheiten zu den Studiengängen, insbesondere zu den zu Anhang
 belegenden Modulen, werden im Anhang geregelt.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 1
 
@@ -134,7 +134,7 @@ Engineering, im gewählten Studiengang, erreicht wurden.
 tionsrelevanten Pflicht- und Wahlpflichtmodulen. Die Module werden
 nach ECTS-Credits gewichtet.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 3
 
@@ -146,7 +146,8 @@ Bachelorstudiengänge School of Engineering – ZHAW
 § 16. Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of Science ZFH in
 a.9 Aviatik,
 b.5 Elektrotechnik,
-c. Systemtechnik mit Vertiefung in [Mechatronik oder Medizintechnik],
+c.13 Systemtechnik mit Vertiefung in [Robotik und Mechatronik oder
+Medizintechnik],
 d.11 Maschinentechnik,
 e.3 Energie- und Umwelttechnik,
 f.
@@ -228,7 +229,7 @@ I. Übergangsbestimmungen zur Änderung vom 18. Oktober 20124
 len und Vertiefungen gemäss der vor der Änderung vom 18. Oktober
 2012 geltenden Regelung fort.
 
-1. 4. 19 - 104
+1. 1. 20 - 107
 
 5
 
@@ -282,6 +283,17 @@ gemäss der Änderung vom 23. August 2018 unterstellt.
 2 Im Übrigen gilt die Studienordnung gemäss der Änderung vom
 23. August 2018.
 
+L. Übergangsbestimmung zur Änderung vom 22. August 201912
+§ 27.12 1 Studierende im Studiengang Systemtechnik, die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der vor der Änderung vom
+22. August 2019 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in die Vertiefung «Robotik und
+Mechatronik» übertreten.
+2 Studierende im Studiengang Systemtechnik, die ihr Studium im
+Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium
+mit den Vertiefungen gemäss der nach der Änderung vom 22. August
+2019 geltenden Regelung ab.
+3 Im Übrigen gilt mit Ausnahme der in den §§ 23–26 festgelegten
+Regelungen zu den Vertiefungstiteln die Studienordnung gemäss Änderung vom 22. August 2019.
+
 1
 
 OS 65, 246. Vom Fachhochschulrat genehmigt am 20. April 2010.
@@ -292,7 +304,19 @@ LS 414.252.3.
 Kraft seit 1. September 2013.
 5 Fassung gemäss B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft
 seit 1. September 2013.
-6 Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft
+2
+
+1. 1. 20 - 107
+
+7
+
+414.253.711
+
+6
+
+Bachelorstudiengänge School of Engineering – ZHAW
+
+Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft
 seit 1. September 2013.
 7 Fassung gemäss B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft
 seit 1. September 2013.
@@ -304,15 +328,16 @@ seit 1. April 2015.
 seit 1. Februar 2019.
 11 Fassung gemäss B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft
 seit 1. Februar 2019.
-2
+12 Eingefügt durch B vom 22. August 2019 (OS 74, 566; ABl 2019-10-11). In Kraft
+seit 1. Dezember 2019.
+13 Fassung gemäss B vom 22. August 2019 (OS 74, 566; ABl 2019-10-11). In Kraft
+seit 1. Dezember 2019.
 
-1. 4. 19 - 104
-
-7
-
-414.253.711
+8
 
 Bachelorstudiengänge School of Engineering – ZHAW
+
+414.253.711
 
 Anhang6
 zur Studienordnung für die Bachelorstudiengänge
@@ -330,4 +355,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-8
+1. 1. 20 - 107
+
+9
