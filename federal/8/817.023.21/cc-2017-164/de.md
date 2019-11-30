@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (Bedarfsgegenständeverordnung)"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-164-20170501-de-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20191201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-164-20191201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über Materialien und Gegenstände, die dazu bestimmt
 sind, mit Lebensmitteln in Berührung zu kommen
 (Bedarfsgegenständeverordnung)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Dezember 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 47 Absatz 5, 49 Absätze 3 und 4, 51 Absatz 2, 52 Absatz 2
@@ -32,9 +32,9 @@ Gegenstand und Geltungsbereich
 sind, mit Lebensmitteln in Berührung zu kommen (Bedarfsgegenstände), und legt
 die Anforderungen an sie fest.
 2 Nicht als Bedarfsgegenstände gelten Überzugsstoffe für Lebensmittel wie Käse,
-
 Fleisch- und Wurstwaren oder Obst, die mit den Lebensmitteln ein Ganzes bilden
 und mitverzehrt werden können.
+
 Art. 2
 
 Begriffe
@@ -132,11 +132,8 @@ jeglicher Art Materials besteht und sicherstellt, dass der Bedarfsgegenstand
 im fertigen Zustand den Bestimmungen der vorliegenden Verordnung entspricht;
 
 m. Lebensmittelsimulans: ein Testmedium, das Lebensmittel nachahmt; das Lebensmittelsimulans ahmt durch sein Verhalten die Migration aus Bedarfsgegenständen in das Lebensmittel nach;
-n.
-
-Farbstoffe: farbige Pulver, Pasten oder Flüssigkeiten, die den Bedarfsgegenständen absichtlich beigegeben werden, um ihnen Farbe zu verleihen; sie
-umfassen Färbemittel (lösliche Farbstoffe) sowie organische und anorganische Pigmente;
-
+n.2 Farbmittel: farbige Pulver, Pasten oder Flüssigkeiten, die den Bedarfsgegenständen absichtlich beigegeben werden, um ihnen Farbe zu verleihen, und
+die Farbstoffe sowie organische und anorganische Pigmente umfassen;
 o.
 
 Stoffe in Nanoform (Nanopartikel): ein ungebundener Stoff in Form eines
@@ -173,18 +170,23 @@ der Name oder die Firma und die Adresse der Herstellerin, der Importeurin
 oder der Händlerin.
 
 2 Auf die Angaben nach Absatz 1 Buchstabe a kann verzichtet werden, wenn die
-
 Bedarfsgegenstände aufgrund ihrer Beschaffenheit offensichtlich dafür bestimmt
 sind, mit Lebensmitteln in Berührung zu kommen.
-3 Die Angaben nach Absatz 1 können auch auf der Verpackung, einer Etikette oder
 
-einem Schild, das sich bei der Abgabe in unmittelbarer Nähe des Bedarfsgegenstandes befindet, angebracht werden. Die Angabe nach Absatz 1 Buchstabe c darf je3
+2
+
+Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+
+3
 
 817.023.21
 
 Lebensmittel und Gebrauchsgegenstände
 
-doch nur dann auf einem Schild angebracht werden, wenn sie aus technischen Gründen nicht direkt auf dem Bedarfsgegenstand angebracht werden kann.
+3 Die Angaben nach Absatz 1 können auch auf der Verpackung, einer Etikette oder
+
+einem Schild, das sich bei der Abgabe in unmittelbarer Nähe des Bedarfsgegenstandes befindet, angebracht werden. Die Angabe nach Absatz 1 Buchstabe c darf jedoch nur dann auf einem Schild angebracht werden, wenn sie aus technischen Gründen nicht direkt auf dem Bedarfsgegenstand angebracht werden kann.
 4 Werden
 
 die Bedarfsgegenstände nicht an Konsumentinnen und Konsumenten
@@ -245,6 +247,13 @@ Allgemeine Anforderungen
 
 die mit Überzügen versehen sind, dürfen höchstens 0,05 Massenprozent Blei,
 0,01 Massenprozent Cadmium und 0,03 Massenprozent Arsen aufweisen.
+1bis Abweichend von Absatz 1 ist die Verwendung von Bedarfsgegenständen aus
+Metall oder Metalllegierungen, die zum Kontakt mit Trinkwasser bestimmt sind und
+deren Gehalt an Blei, Cadmium und Arsen nicht mit dem vorgesehenen Grenzwert
+übereinstimmt, zulässig, wenn bei der Migration dieser Elemente ins Wasser die
+Werte gemäss Anhang 2 der Verordnung des EDI vom 16. Dezember 20163 über
+Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen
+eingehalten werden.4
 2 Bei
 
 verzinnten, vernickelten, verchromten, versilberten, vergoldeten oder mit
@@ -278,6 +287,19 @@ Edelstahl in Lebensmittelqualität.
 einer vorherigen Risikoanalyse zulässig, die nachweist, dass bei der vorgesehenen
 Anwendung kein Zink abgegeben wird.
 
+3
+4
+
+SR 817.022.11
+Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+
+5
+
+817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 5. Abschnitt: Bedarfsgegenstände aus Kunststoff
 Art. 10
 
@@ -291,26 +313,13 @@ Bedarfsgegenstände aus Kunststoff:
 Kunststoff bestehen,
 2. mehrschichtige Materialien und Gegenstände aus Kunststoff, die durch
 Klebstoffe oder andere Mittel zusammengehalten werden,
-
-5
-
-817.023.21
-
-Lebensmittel und Gebrauchsgegenstände
-
-3.
-
-Materialien und Gegenstände gemäss den Ziffern 1 und 2, die bedruckt
+3. Materialien und Gegenstände gemäss den Ziffern 1 und 2, die bedruckt
 oder mit einer Beschichtung überzogen sind,
-Kunststoffschichten oder -beschichtungen, die als Dichtungen in Kappen und Verschlüssen dienen und zusammen mit diesen Kappen und
+4. Kunststoffschichten oder -beschichtungen, die als Dichtungen in Kappen und Verschlüssen dienen und zusammen mit diesen Kappen und
 Verschlüssen zwei oder mehr Schichten verschiedener Arten von Materialien bilden,
-Kunststoffschichten in Mehrschicht-Verbundmaterialien und -gegenständen; hierunter fallen auch Kunststoffschichten zum Überziehen,
+5. Kunststoffschichten in Mehrschicht-Verbundmaterialien und -gegenständen; hierunter fallen auch Kunststoffschichten zum Überziehen,
 Kaschieren, Lackieren, Beschichten oder Imprägnieren dieser Bedarfsgegenstände sowie Kunststoffschichten, die auch andere Materialien
 enthalten;
-
-4.
-
-5.
 
 b.
 
@@ -353,22 +362,16 @@ c.
 
 Lösungsmittel;
 
-d.
-
-Salze (Doppelsalze und saure Salze eingeschlossen) des Aluminiums, Ammoniums, Bariums, Calciums, Eisens, Kaliums, Kobalts, Kupfers, Lithiums,
-Magnesiums, Mangans, Natriums und Zinks der zulässigen Säuren, Phenole
-oder Alkohole; die Bezeichnung «… Säure(n), Salze» erscheint in der Liste,
-wenn die zugehörigen freien Säuren nicht aufgeführt sind; in diesen Fällen
-bedeutet der Begriff «Salze» «Salze des Aluminiums, Ammoniums, Bariums, Calciums, Eisens, Kobalts, Kupfers, Lithiums, Magnesiums, Mangans,
-Kaliums, Natriums und Zinks»;
-
-e.
-
-Mischungen, die durch Mischung zugelassener Stoffe ohne chemische Reaktion der Bestandteile gewonnen wurden;
-
 Bedarfsgegenständeverordnung
 
 817.023.21
+
+d.5 zugelassene Salze des Aluminiums, Ammoniums, Bariums, Eisens, Kalium,
+Kalziums, Kobalts, Kupfers, Lithiums, Magnesiums, Mangans, Natriums
+und Zinks der zulässigen Säuren, Phenole oder Alkohole;
+e.
+
+Mischungen, die durch Mischung zugelassener Stoffe ohne chemische Reaktion der Bestandteile gewonnen wurden;
 
 f.
 
@@ -386,12 +389,9 @@ h.
 
 Stoffe einer Kunststoffschicht in Mehrschicht- oder VerbundmaterialBedarfsgegenständen, die nicht in direktem Kontakt mit Lebensmitteln stehen und durch eine funktionelle Barriere vom Lebensmittel getrennt sind.
 
-3 Bedarfsgegenstände
-
-aus Kunststoff können unbeabsichtigt vorhandene Stoffe
+3 Bedarfsgegenstände aus Kunststoff können unbeabsichtigt vorhandene Stoffe
 enthalten, wenn diese die Gesundheit der Konsumentinnen und Konsumenten nicht
 gefährden.
-
 4 Bewusst in Nanoform hergestellte Stoffe dürfen nur verwendet werden, wenn sie
 
 gemäss Anhang 2 zugelassen sind.
@@ -404,44 +404,50 @@ Gesamtmigrationsgrenzwert
 standteile nicht in Mengen von mehr als 10 mg ihrer gesamten abgegebenen Bestandteile je dm2 der mit Lebensmitteln in Berührung kommenden Fläche (mg/dm2)
 an Lebensmittel oder Lebensmittelsimulanzien abgeben.
 2 Abweichend von Absatz 1 dürfen Bedarfsgegenstände aus Kunststoff, die dazu
-
 bestimmt sind, mit für Säuglinge und Kleinkinder vorgesehenen Lebensmitteln
-gemäss der Verordnung des EDI vom 16. Dezember 20162 über Lebensmittel für
+gemäss der Verordnung des EDI vom 16. Dezember 20166 über Lebensmittel für
 Personen mit besonderem Ernährungsbedarf in Berührung zu kommen, ihre Bestandteile nicht in Mengen von mehr als 60 mg der gesamten abgegebenen Bestandteile je kg Lebensmittel oder Lebensmittelsimulans an Lebensmittel oder Lebensmittelsimulanzien abgeben.
+
+5
+6
+
+Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+SR 817.022.104
+
+7
+
+817.023.21
 Art. 13
+
+Lebensmittel und Gebrauchsgegenstände
 
 Spezifische Migrationsgrenzwerte
 
 1 Bestandteile von Bedarfsgegenständen aus Kunststoff dürfen nicht in Mengen in
 
 Lebensmittel übergehen, die die spezifischen Migrationsgrenzwerte (SML) in Anhang 2 übersteigen. Diese spezifischen Migrationsgrenzwerte (SML) werden berechnet als Milligramm des Stoffes je Kilogramm des Lebensmittels (mg/kg).
-die gemäss der Zusatzstoffverordnung vom 25. November 20133
-(ZuV) ebenfalls zugelassen sind, dürfen nicht in Mengen in Lebensmittelenderzeugnisse migrieren, die deren technische Eigenschaften verändern; ferner dürfen sie
+2 In Abweichung von Absatz 1 dürfen Zusatzstoffe, die gemäss der Zusatzstoffver-
 
-2 Zusatzstoffe,
+ordnung vom 25. November 20137 (ZuV) oder als Aromen gemäss der Aromenverordnung vom 16. Dezember 20168 zugelassen sind, nicht in Mengen in Lebensmittelenderzeugnisse migrieren, die deren technische Eigenschaften verändern; ferner
+dürfen sie nicht:
+a.
 
-2
-3
+über die in der ZuV, in der Aromenverordnung oder in Anhang 2 festgelegten Beschränkungen für Lebensmittel hinausgehen, für die ihre Verwendung
+als Lebensmittelzusatzstoff oder Aromastoff zugelassen ist; oder
 
-SR 817.022.104
-SR 817.022.31
+b.
 
-7
+über die in Anhang 2 festgelegten Beschränkungen für Lebensmittel hinausgehen, für die ihre Verwendung als Lebensmittelzusatzstoff oder Aromastoff
+nicht zugelassen ist.9
 
-817.023.21
-
-Lebensmittel und Gebrauchsgegenstände
-
-nicht gegen die in der ZuV vorgesehenen Beschränkungen für ihre Verwendung als
-zugelassene Lebensmittelzusätze oder Aromastoffe verstossen.
 Art. 14
 
 Spezifische Anforderungen an Kunststoffschichten, die nicht
 unmittelbar mit Lebensmitteln in Berührung kommen
 
-1 Kunststoffschichten, die nicht unmittelbar in Berührung mit Lebensmitteln kom-
+1 Kunststoffschichten, die nicht unmittelbar in Berührung mit Lebensmitteln kommen und durch eine funktionelle Barriere vom Lebensmittel getrennt sind,:
 
-men und durch eine funktionelle Barriere vom Lebensmittel getrennt sind,:
 a.
 
 brauchen den in diesem Abschnitt festgelegten Beschränkungen und Spezifikationen nicht zu entsprechen; oder
@@ -459,7 +465,9 @@ Kategorien gehören:
 a.
 
 Stoffe, die gemäss Anhang 2 Ziffer 1 der Chemikalienverordnung vom
-5. Juni 20154 (ChemV) als «erbgutverändernd», «krebserregend» oder «fortpflanzungsgefährdend» (CMR-Stoffe) der Kategorien 1A, 1B oder 2 eingestuft werden;
+5. Juni 201510 (ChemV) als «erbgutverändernd», «krebserregend» oder
+«fortpflanzungsgefährdend» (CMR-Stoffe) der Kategorien 1A, 1B oder 2
+eingestuft werden;
 
 b.
 
@@ -472,30 +480,35 @@ Konformitätserklärung
 1 Für Bedarfsgegenstände aus Kunststoff, für die Produkte aus Zwischenstufen ihrer
 
 Herstellung sowie für die zur Herstellung dieser Bedarfsgegenstände bestimmten
+7
+8
+9
+10
+
+8
+
+SR 817.022.31
+SR 817.022.41
+Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+SR 813.11
+
+Bedarfsgegenständeverordnung
+
+817.023.21
+
 Stoffe ist eine schriftliche Erklärung zur Verfügung zu stellen. Eine solche Erklärung ist nicht erforderlich für die Abgabe an die Konsumentinnen und Konsumenten.
 2 Die in Absatz 1 genannte schriftliche Erklärung muss von der verantwortlichen
-
 Person ausgestellt werden. Sie enthält die Angaben nach Anhang 3. Bei den gemäss
 den Vorschriften von Anhang 4 auf ihre Konformität geprüften Bedarfsgegenständen wird davon ausgegangen, dass sie den Konformitätsanforderungen in Bezug auf
 die Migrationsgrenzen entsprechen.
 3 Die schriftliche Erklärung muss die leichte Identifizierung der Bedarfsgegenstände,
-
 der Produkte aus Zwischenstufen der Herstellung oder der Stoffe ermöglichen, für
 die sie ausgestellt ist. Sie muss erneuert werden, wenn wesentliche Änderungen in
 der Zusammensetzung oder der Produktion vorgenommen werden, die zu Veränderungen bei der Migration aus den Bedarfsgegenständen führen, oder wenn neue
 wissenschaftliche Erkenntnisse vorliegen.
 
-4
-
-8
-
-SR 813.11
-
-Bedarfsgegenständeverordnung
-
 Art. 16
-
-817.023.21
 
 Unterlagen
 
@@ -534,7 +547,12 @@ ist, dass in dem ihrer Kontrolle unterstehenden Unternehmen die Anforderungen di
 
 2 Ferner gelten die Begriffsbestimmungen des 5. Abschnitts.
 
+9
+
+817.023.21
 Art. 18
+
+Lebensmittel und Gebrauchsgegenstände
 
 Bewilligungsgesuch für Recyclingverfahren
 
@@ -552,12 +570,7 @@ ein technisch-wissenschaftliches Dossier, das insbesondere folgende Angaben umfa
 3. Kriterien für die Beschreibung der Eigenschaften des recycelten Kunststoffs,
 4. gegebenenfalls Empfehlungen zu den Bedingungen für die Verwendung des recycelten Kunststoffs.
 
-9
-
-817.023.21
 Art. 19
-
-Lebensmittel und Gebrauchsgegenstände
 
 Bewilligung von Recyclingverfahren
 
@@ -611,31 +624,28 @@ Neben den in Artikel 15 geforderten Angaben enthält die Konformitätserklärung
 folgende Angaben:
 a.
 
-5
-
 10
 
 für recycelten Kunststoff:
 1. gegebenenfalls eine Erklärung, dass das Recyclingverfahren zugelassen
-wurde, sei es vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV), mit Angabe der Bewilligungsnummer, oder von der
-Europäischen Kommission, mit Angabe der Nummer im Gemeinschaftsregister der zugelassenen Recyclingverfahren im Sinne von Artikel 9 Absatz 1 der Verordnung (EG) Nr. 282/20085,
-2. gegebenenfalls eine Erklärung, dass das Kunststoff-Ausgangsmaterial,
-das Recyclingverfahren und der recycelte Kunststoff den Spezifikationen entsprechen, für die die Zulassung erteilt wurde,
-3. eine Erklärung, dass ein Qualitätssicherungssystem gemäss dem
-3. Abschnitt und den detaillierten Vorschriften in Anhang 5 eingerichtet
-wurde;
-
-Verordnung (EG) Nr. 282/2008 der Kommission vom 27. März 2008 über Materialien
-und Gegenstände aus recyceltem Kunststoff, die dazu bestimmt sind, mit Lebensmitteln
-in Berührung zu kommen, und zur Änderung der Verordnung (EG) Nr. 2023/2006,
-ABl. L 86 vom 28.03.2008, S. 9; zuletzt geändert durch die Verordnung (EG)
-Nr. 2016/1906, ABl. L 278 vom 23.10.2015, S. 11.
+wurde, sei es vom Bundesamt für Lebensmittelsicherheit und Veteri-
 
 Bedarfsgegenständeverordnung
+
+2.
+3.
 
 b.
 
 817.023.21
+
+närwesen (BLV), mit Angabe der Bewilligungsnummer, oder von der
+Europäischen Kommission, mit Angabe der Nummer im Gemeinschaftsregister der zugelassenen Recyclingverfahren im Sinne von Artikel 9 Absatz 1 der Verordnung (EG) Nr. 282/200811,
+gegebenenfalls eine Erklärung, dass das Kunststoff-Ausgangsmaterial,
+das Recyclingverfahren und der recycelte Kunststoff den Spezifikationen entsprechen, für die die Zulassung erteilt wurde,
+eine Erklärung, dass ein Qualitätssicherungssystem gemäss dem
+3. Abschnitt und den detaillierten Vorschriften in Anhang 5 eingerichtet
+wurde;
 
 für Bedarfsgegenstände aus recyceltem Kunststoff: gegebenenfalls eine Erklärung, dass das Recyclingverfahren zugelassen wurde, sei es vom BLV,
 mit Angabe der Bewilligungsnummer, oder von der Europäischen Kommission, mit Angabe der Nummer im Gemeinschaftsregister der zugelassenen
@@ -673,7 +683,21 @@ Zellglasfolien sind dünne Folien, die aus raffinierter Zellulose aus nicht wied
 den technischen Anforderungen zu genügen, können geeignete Stoffe entweder in
 der Masse oder auf der Oberfläche beigefügt werden. Zellglasfolien können auf
 einer oder auf beiden Seiten beschichtet sein.
+
+11
+
+Verordnung (EG) Nr. 282/2008 der Kommission vom 27. März 2008 über Materialien
+und Gegenstände aus recyceltem Kunststoff, die dazu bestimmt sind, mit Lebensmitteln
+in Berührung zu kommen, und zur Änderung der Verordnung (EG) Nr. 2023/2006,
+ABl. L 86 vom 28.03.2008, S. 9; zuletzt geändert durch die Verordnung (EG)
+Nr. 2016/1906, ABl. L 278 vom 23.10.2015, S. 11.
+
+11
+
+817.023.21
 Art. 23
+
+Lebensmittel und Gebrauchsgegenstände
 
 Bedruckte Seite von Zellglasfolien
 
@@ -688,24 +712,16 @@ Zulässige Stoffe
 fen oder Stoffgruppen und unter Einhaltung der dort genannten Voraussetzungen
 hergestellt werden.
 2 Zellglasfolien mit einer aus Zellulose gewonnenen Beschichtung dürfen nur aus
-
 den in Anhang 7 aufgeführten Stoffen oder Stoffgruppen und unter Einhaltung der
 dort genannten Voraussetzungen hergestellt werden.
 3 Kunststoffbeschichtete Zellglasfolien dürfen vor dem Anbringen der Beschichtung
-
-nur aus den in Anhang 6 aufgeführten Stoffen oder Stoffgruppen und unter Einhaltung der dort genannten Voraussetzungen hergestellt werden. Die Kunststoffbe11
-
-817.023.21
-
-Lebensmittel und Gebrauchsgegenstände
-
-schichtung darf nur aus den in Anhang 2 aufgeführten Stoffen oder Stoffgruppen
+nur aus den in Anhang 6 aufgeführten Stoffen oder Stoffgruppen und unter Einhaltung der dort genannten Voraussetzungen hergestellt werden. Die Kunststoffbeschichtung darf nur aus den in Anhang 2 aufgeführten Stoffen oder Stoffgruppen
 und unter Berücksichtigung der Anforderungen an Materialien und Gegenstände aus
 Kunststoff hergestellt werden.
 4 Die Anwendung anderer als der in den Absätzen 1–3 genannten Stoffe ist zulässig,
-
 wenn diese zum Färben oder Kleben eingesetzt werden und kein Übergang dieser
 Stoffe in oder auf Lebensmittel festgestellt werden kann.
+
 Art. 25
 
 Konformitätserklärung
@@ -731,21 +747,8 @@ Art. 26
 Teile von Bedarfsgegenständen aus Keramik, Glas, Email und ähnlichen
 Materialien, die mit Lebensmitteln in Berührung kommen, dürfen Blei und Cadmium höchstens in den in Anhang 8 festgelegten Mengen an Lebensmittel abgeben.
 
-2 Bedarfsgegenständen aus Keramik, Glas, Email oder ähnlichen Materialien muss
-
-auf allen Vermarktungsstufen, ausser im Einzelhandel, eine schriftliche Erklärung
-beigefügt sein, wonach sie den für sie geltenden Vorschriften entsprechen.
-
-9. Abschnitt: Bedarfsgegenstände aus Papier und Karton
-Art. 27
-1 Bedarfsgegenstände aus Papier und Karton müssen so beschaffen sein, dass sich
-
-Lebensmittel einwandfrei davon trennen lassen.
-2 Altpapier sowie Recyclingpapier und -karton dürfen nicht als Umhüllungs- oder
-
-Packmaterial für Lebensmittel verwendet werden, wenn es mit diesen in Berührung
-kommt; ausgenommen sind Eier, reines und trockenes Kochsalz sowie nicht saftabgebendes Obst und Gemüse, das geschält werden muss. Nicht als Altpapier gelten
-fabrikneue Produktionsabfälle oder -ausschüsse.
+2 Bedarfsgegenständen aus Keramik, die noch nicht mit Lebensmitteln in Berührung
+gekommen sind, muss auf allen Vermarktungsstufen, ausser im Einzelhandel, eine
 
 12
 
@@ -753,10 +756,25 @@ Bedarfsgegenständeverordnung
 
 817.023.21
 
-3 Abweichend von Absatz 2 kann eine Schicht aus recyceltem Papier oder Karton
+schriftliche Erklärung beigefügt sein, dass sie den geltenden Vorschriften entsprechen.12
 
-verwendet werden, falls diese nicht in Berührung mit den Lebensmitteln kommt,
-sofern das fertige Erzeugnis durch geeignete Massnahmen (zum Beispiel eine Sperrschicht) den Anforderungen von Artikel 49 LGV entspricht.
+9. Abschnitt: Bedarfsgegenstände aus Papier und Karton
+Art. 2713
+Recyclingpapier und -karton dürfen nur verwendet werden:
+a.
+
+wenn sie aus Produktionsabfällen nichtbedruckter frischer Fasern hergestellt
+werden, die den für sie geltenden Anforderungen entsprechen;
+
+b.
+
+für spezifische Anwendungen, wenn erwiesen ist, dass die Migration von
+Bestandteilen in Lebensmittel den Anforderungen von Artikel 49 LGV entspricht; oder
+
+c.
+
+falls die Migration von Bestandteilen in Lebensmittel durch geeignete Massnahmen (z. B. eine Sperrschicht oder Adsorptionsmittel) den Anforderungen
+von Artikel 49 LGV entspricht.
 
 10. Abschnitt: Paraffine, Wachse und Farbstoffe
 Art. 28
@@ -764,22 +782,24 @@ Art. 28
 Paraffine und Wachse
 
 Paraffine und Wachse, die zur Herstellung der unmittelbaren Verpackung von Lebensmitteln dienen, müssen:
-a.
-
-den Anforderungen der Pharmacopoea Europaea, 8. Ausgabe, entsprechen6;
-
+a.14 den Anforderungen der Pharmacopoea Helvetica15 entsprechen;
 b.
-
-frei von kanzerogenen Substanzen sein.
-
 Art. 29
 
+frei von kanzerogenen Substanzen sein.
 Farbstoffe
 
 Zum Bemalen der mit Lebensmitteln in Kontakt kommenden Teile von Bedarfsgegenständen dürfen verwendet werden:
+
+12
+13
+14
+15
+16
+
 a.
 
-die für Lebensmittel zugelassenen Farbstoffe gemäss der ZuV7;
+die für Lebensmittel zugelassenen Farbstoffe gemäss der ZuV16;
 
 b.
 
@@ -788,6 +808,20 @@ Bariumsulfat;
 c.
 
 Barytfarblacke, die frei von Bariumcarbonat und wasserlöslichen Bariumverbindungen sind;
+Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+Die Publikation ist beim Bundesamt für Bauten und Logistik im Shop Bundespublikationen, 3003 Bern, erhältlich: www.bundespublikationen.ch.
+SR 817.022.31
+
+13
+
+817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
 
 d.
 
@@ -803,11 +837,6 @@ Art. 30
 Geltungsbereich
 
 Dieser Abschnitt gilt für Bedarfsgegenstände, die unter folgende Kategorien fallen:
-
-6
-
-7
-
 a.
 
 Bedarfsgegenstände sowie Teile davon, die ausschliesslich aus Silikon bestehen;
@@ -816,17 +845,7 @@ b.
 
 Silikone, die zum Überziehen, Kaschieren, Lackieren, Beschichten oder Imprägnieren von Bedarfsgegenständen aus Verbundmaterialien dienen.
 
-Die aktuelle Version kann in französischer Sprache eingesehen werden auf der Website
-der Direction européenne de la qualité du médicament & soins de santé (EDQM) unter:
-www.edqm.eu > Pharmacopée européenne > Ph. Eur. 8ème Édition
-SR 817.022.31
-
-13
-
-817.023.21
 Art. 31
-
-Lebensmittel und Gebrauchsgegenstände
 
 Begriff
 
@@ -840,14 +859,10 @@ Zulässige Stoffe
 
 aufgeführten Stoffen und unter Einhaltung der dort genannten Voraussetzungen
 hergestellt werden.
-2 Ebenfalls zulässig sind die Salze (Doppelsalze und saure Salze eingeschlossen) des
+2 Ebenfalls zulässig sind die Salze des Aluminiums, Ammoniums, Bariums, Eisens,
 
-Aluminiums, Ammoniums, Bariums, Calciums, Eisens, Kobalts, Kupfers, Lithiums,
-Magnesiums, Mangans, Kaliums, Natriums und Zinks der zulässigen Säuren, Phenole oder Alkohole; die Bezeichnung «… Säure(n), Salz(e)» erscheint in der Liste,
-wenn die zugehörigen freien Säuren nicht aufgeführt sind. In diesen Fällen bedeutet
-der Begriff «Salze» «Salze des Aluminiums, Ammoniums, Bariums, Calciums,
-Eisens, Kobalts, Kupfers, Lithiums, Magnesiums, Mangans, Kaliums, Natriums und
-Zinks».
+Kaliums, Kalziums, Kobalts, Kupfers, Lithiums, Magnesiums, Mangans, Natriums
+und Zinks der zulässigen Säuren, Phenole oder Alkohole.17
 
 12. Abschnitt: Druckfarben
 Art. 33
@@ -859,6 +874,10 @@ Geltungsbereich
 standteile von Bedarfsgegenständen.
 2 Sie gelten nicht, wenn:
 
+17
+
+14
+
 a.
 
 die Druckfarbenschicht in direkte Berührung mit Lebensmitteln gelangt;
@@ -867,7 +886,14 @@ b.
 
 eine Migration der Stoffe aus den Druckfarben von den bedruckten Oberflächen in die Lebensmittel aufgrund der Beschaffenheit der Bedarfsgegenstände unmöglich ist;
 
+Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+
+Bedarfsgegenständeverordnung
+
 c.
+
+817.023.21
 
 das Auslaufen der Stoffe oder ihr Entweichen als Gas ausgeschlossen werden kann.
 
@@ -880,33 +906,21 @@ Begriff
 Bedarfsgegenstände-Oberfläche bestimmt sind, die nicht in direkte Berührung mit
 den Lebensmitteln kommt.
 2 Sie werden namentlich aus Bindemitteln, Farbstoffen, Pigmenten, Weichmachern,
-
 Lösungsmitteln, Trockenstoffen sowie weiteren Additiven hergestellt und durch ein
 geeignetes Druck- oder Lackierverfahren auf die Bedarfsgegenstände aufgebracht.
-3 In ihrem fertigen Zustand sind Druckfarbenschichten dünne Schichten aus trocke-
-
-ner oder erhärteter Farben oder Lacke auf der Oberfläche von Bedarfsgegenständen.
-14
-
-Bedarfsgegenständeverordnung
+3 In ihrem fertigen Zustand sind Druckfarbenschichten dünne Schichten aus trockener oder erhärteter Farben oder Lacke auf der Oberfläche von Bedarfsgegenständen.
 
 Art. 35
-
-817.023.21
 
 Zulässige Stoffe
 
 1 Druckfarben dürfen nur aus den in den Anhängen 2 und 10 aufgeführten Stoffen
 
 unter Einhaltung der dort genannten Voraussetzungen hergestellt werden.
-2 Ebenfalls zulässig sind die Salze (Doppelsalze und saure Salze eingeschlossen) des
+2 Ebenfalls zulässig sind die Salze des Aluminiums, Ammoniums, Bariums, Eisens,
 
-Aluminiums, Ammoniums, Bariums, Calciums, Eisens, Kobalts, Kupfers, Lithiums,
-Magnesiums, Mangans, Kaliums, Natriums und Zinks der zulässigen Säuren, Phenole oder Alkohole; die Bezeichnung «… Säure(n), Salz(e)» erscheint in der Liste,
-wenn die zugehörigen freien Säuren nicht aufgeführt sind. In diesen Fällen bedeutet
-der Begriff «Salze» «Salze des Aluminiums, Ammoniums, Bariums, Calciums,
-Eisens, Kobalts, Kupfers, Lithiums, Magnesiums, Mangans, Kaliums, Natriums und
-Zinks».
+Kaliums, Kalziums, Kobalts, Kupfers, Lithiums, Magnesiums, Mangans, Natriums
+und Zinks der zulässigen Säuren, Phenole oder Alkohole.18
 
 13. Abschnitt: Aktive und intelligente Bedarfsgegenstände
 Art. 36
@@ -914,6 +928,9 @@ Art. 36
 Begriffe
 
 Es gelten folgende Begriffsbestimmungen:
+
+18
+
 a.
 
 aktive Bedarfsgegenstände: Bedarfsgegenstände, die dazu bestimmt sind, die
@@ -934,6 +951,15 @@ Bestandteile: einzelne Stoffe oder Zusammensetzungen einzelner Stoffe, auf
 denen die aktive oder intelligente Funktion eines Bedarfsgegenstands beruht,
 einschliesslich der Produkte einer In-situ-Reaktion dieser Stoffe; nicht Bestandteile sind die passiven Teile wie etwa das Material, dem sie hinzugefügt oder in das sie integriert werden;
 
+Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+
+15
+
+817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 d.
 
 freisetzende aktive Bedarfsgegenstände: diejenige aktiven Bedarfsgegenstände, die derart beschaffen sind, dass sie gezielt Bestandteile enthalten, die
@@ -944,12 +970,7 @@ e.
 
 freigesetzte aktive Stoffe: diejenige Stoffe, die dazu bestimmt sind, aus freisetzenden aktiven Bedarfsgegenständen in oder auf das verpackte Lebensmittel oder in die das Lebensmittel umgebende Umwelt abgegeben zu werden, und die im Lebensmittel einen Zweck erfüllen.
 
-15
-
-817.023.21
 Art. 37
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen an aktive Bedarfsgegenstände
 
@@ -968,14 +989,12 @@ c.
 
 Stoffe, die in Bestandteilen verwendet werden, die nicht unmittelbar mit Lebensmitteln oder mit der das Lebensmittel umgebenden Umwelt in Berührung kommen und die von dem Lebensmittel durch eine funktionelle Barriere getrennt sind, sofern ihre Migration nicht nachweisbar ist und sie nicht zu
 einer der folgenden Kategorien gehören:
-1. Stoffe, die gemäss Anhang 2 Ziffer 1 ChemV8 als «erbgutverändernd»,
+1. Stoffe, die gemäss Anhang 2 Ziffer 1 ChemV19 als «erbgutverändernd»,
 «krebserregend» oder «fortpflanzungsgefährdend» (CMR-Stoffe) der
 Kategorien 1A, 1B oder 2 eingestuft werden,
 2. bewusst in Nanoform hergestellte Stoffe.
 
-2 Aktive Bedarfsgegenstände dürfen die Zusammensetzung oder die organolepti-
-
-schen Eigenschaften der Lebensmittel nur so verändern, dass das Lebensmittel
+2 Aktive Bedarfsgegenstände dürfen die Zusammensetzung oder die organoleptischen Eigenschaften der Lebensmittel nur so verändern, dass das Lebensmittel
 weiterhin der Lebensmittelgesetzgebung entspricht.
 3 In den Fällen, für die in einem bestimmten Abschnitt ein Gesamtmigrationsgrenz-
 
@@ -991,8 +1010,20 @@ Kennzeichnung
 ihre Funktion und ihr Verwendungszweck klar erkennbar sind.
 2 Freigesetzte aktive Stoffe gelten als Zutaten im Sinne der Verordnung des EDI
 
-vom 16. Dezember 20169 betreffend die Information über Lebensmittel (LIV) und
+vom 16. Dezember 201620 betreffend die Information über Lebensmittel (LIV) und
 unterliegen den Bestimmungen der LIV.
+
+19
+20
+
+16
+
+SR 813.11
+SR 817.022.16
+
+Bedarfsgegenständeverordnung
+
+817.023.21
 
 3 Damit die Konsumentinnen und Konsumenten nicht essbare Teile erkennen kön-
 
@@ -1009,20 +1040,7 @@ sofern technisch möglich: mit dem in Anhang 11 abgebildeten Symbol.
 4 Die in Absatz 3 vorgeschriebenen Angaben müssen gut sichtbar, deutlich lesbar
 
 und unverwischbar sein. Sie werden in einer Schriftgrösse aufgedruckt mit einer xHöhe nach Anhang 3 LIV von mindestens 3 mm.
-
-8
-9
-
-16
-
-SR 813.11
-SR 817.022.16
-
-Bedarfsgegenständeverordnung
-
 Art. 39
-
-817.023.21
 
 Konformitätserklärung
 
@@ -1046,6 +1064,45 @@ Anforderungen dieses Abschnitts genügen.
 oder intelligenten Bedarfsgegenstands, eine Beschreibung der Bedingungen und
 Ergebnisse von Tests, Berechnungen oder sonstigen Analysen sowie Unbedenklichkeitsnachweise oder eine die Konformität belegende Begründung umfassen.
 
+13a. Abschnitt:21 Lacke und Beschichtungen
+Art. 40a
+
+Begriff
+
+Lacke und Beschichtungen sind hauptsächlich aus organischem Material hergestelltes fertiges Material, wobei das organische Material als Film auf ein Substrat aufgetragen wird, um eine nicht selbsttragende Schutzschicht zu schaffen oder dem Substrat gewisse technische Eigenschaften zu verleihen.
+
+21
+
+Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
+
+17
+
+817.023.21
+Art. 40b
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anforderungen
+
+1 Für Lacke und Beschichtungen gelten die Anforderungen nach Anhang 13. Sie
+
+werden nach den Bestimmungen von Anhang 4 bewertet.
+2 Lackierten oder beschichteten Bedarfsgegenständen muss auf allen Vermarktungs-
+
+stufen, ausser im Einzelhandel, eine schriftliche Erklärung beigefügt sein, welche
+die Angaben nach Anhang 14 umfasst.
+3 Die
+
+Konformitätserklärung muss erneuert werden, wenn sich am Umfang der
+Migration aus dem Lack oder der Beschichtung, der bzw. die auf die Bedarfsgegenstände aufgetragen wurde, etwas ändert.
+
+4 Die verantwortliche Person muss geeignete Unterlagen vorlegen können, aus
+denen hervorgeht, dass die Konformitätserklärung eingehalten wird. Diese Unterlagen müssen spätestens zehn Tage nach Erhalt des Ersuchens vorgelegt werden. Sie
+umfassen eine Beschreibung der Bedingungen und der Ergebnisse von Prüfungen,
+Berechnungen, einschliesslich Modellberechnungen, sonstige Analysen sowie
+Unbedenklichkeitsnachweise oder eine die Konformität belegende Begründung.
+
 14. Abschnitt: Aktualisierung der Anhänge
 Art. 41
 1 Das BLV passt die Anhänge dem Stand von Wissenschaft und Technik sowie dem
@@ -1058,6 +1115,9 @@ Anhänge zu beantragen.
 4 Meldungen von neuen Stoffen ist ein Dossier beizulegen, das insbesondere folgen-
 
 de Angaben umfasst:
+
+18
+
 a.
 
 die Identität des Stoffs;
@@ -1083,18 +1143,16 @@ f.
 die Toxikologie des Stoffs sowie seiner betreffenden Abbauprodukte und
 Verunreinigungen.
 
-17
+Bedarfsgegenständeverordnung
 
 817.023.21
-
-Lebensmittel und Gebrauchsgegenstände
 
 15. Abschnitt: Schlussbestimmungen
 Art. 42
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 200510 über Bedarfsgegenstände wird
+Die Verordnung des EDI vom 23. November 200522 über Bedarfsgegenstände wird
 aufgehoben.
 Art. 43
 
@@ -1103,10 +1161,9 @@ Art. 43
 1 Es gelten die Übergangsbestimmungen nach Artikel 95 LGV, unter dem Vorbehalt
 
 von Absatz 2.
-2 Folgende
+2 Folgende Bewilligungen gemäss Artikel 10 der Verordnung des EDI vom
+23. November 200523 über Bedarfsgegenstände sind weiterhin gültig:
 
-Bewilligungen gemäss Artikel 10 der Verordnung des EDI vom
-23. November 200511 über Bedarfsgegenstände sind weiterhin gültig:
 a.
 
 Bewilligungen, die ein Unternehmen mit einem Produktionsstandort in der
@@ -1119,32 +1176,37 @@ b.
 Bewilligungen, die das BLV für Unternehmen und Produktionsstandorte im
 Ausland erteilt hat: bis zum 31. Dezember 2020.
 
-3 Die
-
-Übergangsbestimmung für die Verwendung von Bisphenol A gemäss Anhang 2 für die Herstellung von Säuglingsflaschen aus Polycarbonat gilt für ein Jahr
+3 Die Übergangsbestimmung für die Verwendung von Bisphenol A gemäss Anhang 2 für die Herstellung von Säuglingsflaschen aus Polycarbonat gilt für ein Jahr
 nach Inkrafttreten dieser Verordnung.
+
+Art. 43a24
+
+Übergangsbestimmungen zur Änderung vom 23. Oktober 2019
+
+1 Bedarfsgegenstände, die den Anforderungen von Anhang 13 Ziffer 2 der Änderung
+
+vom 23. Oktober 2019 nicht entsprechen, dürfen noch bis 31. Mai 2020 nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und an die Konsumentinnen und
+Konsumenten abgegeben werden.
+2 Die Bedarfsgegenstände, die den übrigen Anforderungen der Änderung vom 23.
+Oktober 2019 nicht entsprechen, dürfen nach bisherigem Recht noch bis
+30. November 2020 eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen
+noch bis zur Erschöpfung der Bestände an die Konsumentinnen und Konsumenten
+abgegeben werden.
+
 Art. 44
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-10
-11
-
-18
+22
+23
+24
 
 [AS 2005 6363, 2006 4989, 2008 1061 6047, 2010 977, 2013 899]
 AS 2005 6363
-
-Bedarfsgegenständeverordnung
-
-817.023.21
-Anhang 1
-(Art. 3 Abs. 1 Bst. a)
-
-Symbol zur Bezeichnung des Verwendungszwecks entsprechend
-gekennzeichneter Bedarfsgegenstände
+Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3371).
 
 19
 
@@ -1152,32 +1214,52 @@ gekennzeichneter Bedarfsgegenstände
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 2
-(Art. 11 Abs. 1, 2 Bst. g und 4, 13 Abs. 1, 14 Abs. 1 Bst. b, 24 Abs. 3, 32 Abs. 1
-sowie 35 Abs. 1)
+Anhang 1
+(Art. 3 Abs. 1 Bst. a)
 
-Liste der zulässigen Stoffe für die Herstellung von
-Kunststoffschichten für Bedarfsgegenstände aus Kunststoff und
-Anforderungen an diese Stoffe12
-
-12
+Symbol zur Bezeichnung des Verwendungszwecks entsprechend
+gekennzeichneter Bedarfsgegenstände
 
 20
-
-In der AS nicht veröffentlicht. Die Liste ist beim BLV, 3003 Bern erhältlich. Sie wird auf
-der Internetseite des BLV unter folgender Adresse veröffentlicht:
-www.blv.admin.ch/verpackungen.
 
 Bedarfsgegenständeverordnung
 
 817.023.21
-Anhang 3
+
+Anhang 225
+(Art. 11 Abs. 1, 2 Bst. g und 4, 13 Abs. 1, 14 Abs. 1 Bst. b,
+24 Abs. 3, 32 Abs. 1, 35 Abs. 1 und 43 Abs. 3)
+
+Liste der zulässigen Stoffe für die Herstellung von
+Kunststoffschichten für Bedarfsgegenstände aus Kunststoff und
+Anforderungen an diese Stoffe26
+
+25
+26
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 23. Okt. 2019, in Kraft seit
+1. Dez. 2019 (AS 2019 3371).
+Die Liste der zulässigen Stoffe für die Herstellung von Kunststoffschichten für Bedarfsgegenstände aus Kunststoff und die Anforderungen an diese Stoffe werden nicht in der
+AS veröffentlicht (Veröffentlichung durch Verweis gemäss Art. 5 des Publikationsgesetzes vom 18. Juni 2004, SR 170.512). Sie ist beim BLV, Schwarzenburgstrasse 155,
+3003 Bern, erhältlich. Sie kann auch im Internet abgerufen werden unter:
+www.blv.admin.ch/verpackungen
+
+21
+
+817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 327
 (Art. 15 Abs. 2)
 
 Konformitätserklärung für Bedarfsgegenstände aus Kunststoff
 Die in Artikel 15 Absatz 2 genannte schriftliche Erklärung enthält folgende Angaben:
 
-13
+27
+28
+
+22
 
 a.
 
@@ -1212,7 +1294,7 @@ g.
 
 ausreichende Informationen über die Stoffe, deren Verwendung in Lebensmitteln einer Einschränkung unterliegt, gewonnen aus Versuchsdaten oder
 theoretischen Berechnungen über deren spezifische Migrationswerte, sowie
-gegebenenfalls über Reinheitskriterien gemäss der ZuV13, damit der Anwender oder die Anwenderin dieser Bedarfsgegenstände die einschlägigen
+gegebenenfalls über Reinheitskriterien gemäss der ZuV28, damit der Anwender oder die Anwenderin dieser Bedarfsgegenstände die einschlägigen
 Vorschriften für Lebensmittel einhalten kann;
 
 h.
@@ -1221,22 +1303,29 @@ Spezifikationen zur Verwendung des Bedarfsgegenstands, z. B.:
 1. Arten von Lebensmitteln, die damit in Berührung kommen sollen,
 2. Dauer und Temperatur der Behandlung und Lagerung bei Berührung
 mit dem Lebensmittel,
-3. Verhältnis der mit Lebensmitteln in Berührung kommenden Fläche zum
-Volumen, anhand dessen die Konformität des Bedarfsgegenstands festgestellt wurde;
+3. das höchste Verhältnis der mit Lebensmitteln in Berührung kommenden
+Fläche zum Volumen, anhand dessen gemäss den Ziffern 2.1 und 2.2 in
+Anhang 4 die Konformität festgestellt wurde, oder gleichwertige Informationen;
+
+Bereinigt gemäss Ziff. II Abs. 3 der V des EDI vom 23. Okt. 2019, in Kraft seit
+1. Dez. 2019 (AS 2019 3371).
+SR 817.022.31
+
+Bedarfsgegenständeverordnung
 
 i.
 
+817.023.21
+
 falls in einem mehrschichtigen Bedarfsgegenstand aus Kunststoff eine funktionelle Barriere aus Kunststoff verwendet wird: Bestätigung, dass der Bedarfsgegenstand den Vorschriften von Artikel 14 entspricht.
 
-SR 817.022.31
-
-21
+23
 
 817.023.21
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 4
+Anhang 429
 (Art. 15 Abs. 2)
 
 Bestimmungen über die Bewertung der Einhaltung der
@@ -1258,53 +1347,32 @@ Lebensmittelsimulans
 Abkürzung
 
 Ethanol 10 Vol.-%
-Essigsäure 3 Vol.-%
-Ethanol 20 Vol.-%
-Ethanol 50 Vol-%
-Pflanzliches Öl (*)
-Poly(2,6-diphenyl-p-phenylenoxid), Partikelgrösse 60–80 Mesh,
-Porengrösse 200 nm
 
 Lebensmittelsimulans A
+
+Essigsäure 3 Gew.-%
+
 Lebensmittelsimulans B
+
+Ethanol 20 Vol.-%
+
 Lebensmittelsimulans C
+
+Ethanol 50 Vol.-%
+
 Lebensmittelsimulans D1
+
+Alle pflanzlichen Öle mit weniger als 1 % an
+unverseifbaren Stoffen
+
 Lebensmittelsimulans D2
+
+Poly(2,6-diphenyl-p-phenylenoxid),
+Partikelgrösse 60–80 Mesh, Porengrösse 200 nm
+
 Lebensmittelsimulans E
 
-(*) Dies kann irgendein pflanzliches Öl sein mit einer Fettsäureverteilung von:
-Anzahl der Kohlenstoffatome in der Fettsäurekette: Anzahl
-der Doppelbindungen
-
-6-12
-
-14
-
-16
-
-Bereich der Fettsäurezusammensetzung berechnet als Gew.% an Methylestern durch Gaschromatografie
-
-<1
-
-<1
-
-1,5–2
-
 1.2
-
-18:0
-
-18:1
-
-18:2
-
-18:3
-
-< 7 15–85
-
-5–70
-
-< 1,5
 
 Allgemeine Zuordnung von Lebensmittelsimulanzien zu
 Lebensmitteln
@@ -1313,176 +1381,164 @@ Die Lebensmittelsimulanzien A, B und C werden den Lebensmitteln mit hydrophilen 
 Lebensmittelsimulans C ist für alkoholische Lebensmittel mit einem Alkoholgehalt
 von bis zu 20 % und für Lebensmittel mit erheblichem Gehalt an organischen Zutaten, die das Lebensmittel lipophiler gestalten, zu verwenden.
 Die Lebensmittelsimulanzien D1 und D2 werden Lebensmitteln mit lipophilen
-Eigenschaften zugeordnet, die lipophile Stoffe extrahieren können. Lebensmittelsimulans D1 ist zu verwenden für alkoholische Lebensmittel mit einem Alkoholgehalt
-über 20 % und für Öl-in-Wasser-Emulsionen. Lebensmittelsimulans D2 ist für
-Lebensmittel zu verwenden, die an der Oberfläche freie Fette enthalten.
-Lebensmittelsimulans E wird für die Prüfung der spezifischen Migration in trockene
-Lebensmittel zugeordnet.
+Eigenschaften zugeordnet, die lipophile Stoffe extrahieren können. Lebensmittelsimulans D1 ist zu verwenden für alkoholische Lebensmittel mit einem Alkoholgehalt über 20 % und für Öl-in-Wasser-Emulsionen. Lebensmittelsimulans D2 ist
+für Lebensmittel zu verwenden, die an der Oberfläche freie Fette enthalten. Ein
+fettfreies Lebensmittel ist ein Lebensmittel, bei dem in Tabelle 2 in Migrationsprü29
 
-22
+24
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 23. Okt. 2019, in Kraft seit
+1. Dez. 2019 (AS 2019 3371).
 
 Bedarfsgegenständeverordnung
 
-1.3
-
 817.023.21
 
-Spezifische Zuordnung von Lebensmittelsimulanzien zu
-Lebensmitteln im Hinblick auf die Prüfung von
-Bedarfsgegenständen, die noch nicht mit Lebensmitteln in
-Berührung sind, auf Migration
+fungen ausschliesslich andere Lebensmittelsimulanzien als die Simulanzien D1 und
+D2 festgelegt sind.
+Lebensmittelsimulans E wird für die Prüfung der spezifischen Migration in trockene
+Lebensmittel zugeordnet.
+
+1.3
+
+Spezifische Zuordnung von Lebensmittelsimulanzien
+zu Lebensmitteln im Hinblick auf die Prüfung von
+Bedarfsgegenständen, die noch nicht mit Lebensmitteln
+in Berührung sind, auf Migration
 
 Zur Prüfung der Migration aus Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind, werden die Lebensmittelsimulanzien, die einer bestimmten
 Lebensmittelkategorie entsprechen, gemäss Tabelle 2 unten ausgewählt.
-Zur Prüfung der Gesamtmigration aus Bedarfsgegenständen, die dazu bestimmt sind,
-mit verschiedenen Lebensmittelkategorien oder einer Kombination aus Lebensmittelkategorien in Berührung zu kommen, gilt die Zuordnung der Lebensmittelsimulanzien unter Ziffer 1.4.
+Für Prüfungen der Migration aus Bedarfsgegenständen, die dazu bestimmt sind, mit
+Lebensmitteln, die nicht in Tabelle 2 unten aufgeführt sind, oder einer Kombination
+von Lebensmitteln in Berührung zu kommen, werden die allgemeinen Zuordnungen
+der Lebensmittelsimulanzien unter Ziffer 1.2 für Prüfungen auf spezifische Migration und die Zuordnungen der Lebensmittelsimulanzien unter Ziffer 1.4 für Prüfungen
+auf Gesamtmigration angewandt.
 Tabelle 2 enthält folgende Angaben:
-Spalte 1
-
-Referenznummer: enthält die Referenznummer der Lebensmittelkategorie.
-
-Spalte 2
-
-Bezeichnung des Lebensmittels: enthält eine Beschreibung der zu der
+Spalte 1 Referenznummer: enthält die Referenznummer der Lebensmittelkategorie.
+Spalte 2 Bezeichnung des Lebensmittels: enthält eine Beschreibung der zu der
 Lebensmittelkategorie zählenden Lebensmittel.
-
-Spalte 3
-
-Lebensmittelsimulans: enthält Unterspalten für die einzelnen Lebensmittelsimulanzien.
-
+Spalte 3 Lebensmittelsimulans: enthält Unterspalten für die einzelnen Lebensmittelsimulanzien.
 Das Lebensmittelsimulans, das in der entsprechenden Unterspalte von Spalte 3 mit
 dem Zeichen «X» versehen ist, wird verwendet zur Prüfung von Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind, auf Migration.
-Bei den Lebensmittelkategorien, bei denen in der Unterspalte D2 auf das Zeichen
-«X» durch einen Schrägstrich getrennt eine Zahl folgt, ist das Ergebnis der Migrationsprüfung durch diese Zahl zu dividieren, bevor das Ergebnis mit dem Migrationsgrenzwert verglichen wird. Die Zahl ist der Korrekturfaktor gemäss Ziffer 2.5.2.
+Bei den Lebensmittelkategorien, bei denen in der Unterspalte D2 oder E auf das
+Zeichen «X» durch einen Schrägstrich getrennt eine Zahl folgt, wird das Ergebnis
+der Migrationsprüfung korrigiert, indem es durch diese Zahl dividiert wird. Das
+korrigierte Prüfungsergebnis wird anschliessend mit dem Migrationsgrenzwert
+verglichen, um die Konformität festzustellen. Die Prüfungsergebnisse für Stoffe, die
+nicht in nachweisbaren Mengen migrieren können, werden nicht auf diese Art und
+Weise korrigiert.
 In der Lebensmittelkategorie 01.04 wird das Lebensmittelsimulans D2 ersetzt durch
-95 %-iges Ethanol.
+95 %iges Ethanol.
 Bei Lebensmittelkategorien, bei denen in der Unterspalte B auf das Zeichen «X» ein
 «(*)» folgt, kann die Prüfung in Lebensmittelsimulans B entfallen, wenn das Lebensmittel einen pH-Wert von über 4,5 besitzt.
 Bei Lebensmittelkategorien, bei denen in der Unterspalte D2 auf das Zeichen «X»
 ein «(**)» folgt, kann die Prüfung in Lebensmittelsimulans D2 entfallen, wenn
-durch einen geeigneten Test nachgewiesen werden kann, dass kein «Fettkontakt»
-mit dem Lebensmittelkontaktmaterial aus Kunststoff besteht.
-
-23
+25
 
 817.023.21
-Tabelle 2
-1
 
 Lebensmittel und Gebrauchsgegenstände
+
+durch einen geeigneten Test nachgewiesen werden kann, dass kein «Fettkontakt»
+mit dem Lebensmittelkontaktmaterial aus Kunststoff besteht.
+Tabelle 2
+1
 
 Zuordnung von Lebensmittelsimulanzien zu Lebensmitteln
 
 2
 
-Referenznummer Bezeichnung des Lebensmittels
+Referenz- Bezeichnung des Lebensmittels
+nummer
 
 01
-
-Getränke
-
 01.01
 
+01.02
+01.03
+01.04
+02
+02.01
+02.02
+02.03
+02.04
+02.05
+
+26
+
+Getränke
 Alkoholfreie Getränke oder alkoholische Getränke mit einem Alkoholgehalt von weniger als 6 Vol.-%:
 A. klare Getränke:
-
-3
-Lebensmittelsimulanzien
-A
-
-B
-
-C
-
-X(*)
-
-X
-
-D1
-
-D2
-
-E
-
 Wasser, Apfelwein, klare einfache
 oder konzentrierte Frucht- oder Gemüsesäfte, Obstnektar, Limonade, Sirup,
 Bitter, Kräutertee, Kaffee, Tee, Bier,
 Softdrinks, Energydrinks und dergleichen, aromatisiertes Wasser, flüssiger
 Kaffeeextrakt
 B. trübe Getränke:
+Säfte und Nektar sowie Softdrinks,
+die Fruchtfleisch enthalten, Most,
+der Fruchtfleisch enthält, flüssige
+Schokolade
+Alkoholische Getränke mit einem
+Alkoholgehalt zwischen 6 und
+20 Vol.-%
+Alkoholische Getränke mit einem
+Alkoholgehalt von mehr als 20 Vol.-%
+sowie alle Sahneliköre
+Sonstige: unvergällter Ethylalkohol
+Getreide, Getreideerzeugnisse,
+Feinbackwaren, Kekse, Kuchen und
+sonstige Backwaren
+Stärke
+Getreide, nicht verarbeitet, gepufft, in
+Flocken (einschliesslich Popcorn,
+Cornflakes und dergleichen)
+Getreidemehl und -griess
+Trockene Teigwaren, z. B. Makkaroni,
+Spaghetti und ähnliche Erzeugnisse,
+sowie frische Nudeln
+Feinbackwaren, Kekse, Kuchen, Brot
+und andere Backwaren, trocken:
+A. Mit Fettstoffen an der Oberfläche
+B. Sonstige
+
+3
+Lebensmittelsimulanzien
+A
+
+B
+
+C
 
 X(*)
 
 X
 
-Säfte und Nektar sowie Softdrinks, die
-Fruchtfleisch enthalten, Most, der
-Fruchtfleisch enthält, flüssige Schokolade
-01.02
+D1
 
-Alkoholische Getränke mit einem
-Alkoholgehalt zwischen 6 und 20 Vol.%
+D2
 
-01.03
-
-Alkoholische Getränke mit einem
-Alkoholgehalt von mehr als 20 Vol.-%
-sowie alle Sahneliköre
-
-01.04
-
-Sonstige: unvergällter Ethylalkohol
-
-02
-
-Getreide, Getreideerzeugnisse,
-Feinbackwaren, Kekse, Kuchen und
-sonstige Backwaren
-
-02.01
-
-Stärke
+E
 
 X
 
-02.02
-
-Getreide, nicht verarbeitet, gepufft, in
-Flocken (einschliesslich Popcorn,
-Cornflakes und dergleichen)
+X(*)
 
 X
-
-02.03
-
-Getreidemehl und -griess
-
 X
-
-02.04
-
-Trockene Teigwaren, z. B. Makkaroni,
-Spaghetti und ähnliche Erzeugnisse,
-sowie frische Nudeln
-
-X
-
-02.05
-
-Feinbackwaren, Kekse, Kuchen, Brot
-und andere Backwaren, trocken:
-
-24
-
-X
-
-X
-
 X(*)
 
 D2: Ersatz 95 %iges
 Ethanol
 
+X
+X
+X
+X
+
+X/3
+X
+
 817.023.21
 
 Bedarfsgegenständeverordnung
@@ -1491,7 +1547,22 @@ Bedarfsgegenständeverordnung
 
 2
 
-Referenznummer Bezeichnung des Lebensmittels
+Referenz- Bezeichnung des Lebensmittels
+nummer
+
+02.06
+
+03
+03.01
+
+03.02
+
+03.03
+
+04
+04.01
+
+04.02
 
 3
 Lebensmittelsimulanzien
@@ -1501,331 +1572,70 @@ B
 
 C
 
-A. Mit Fettstoffen an der Oberfläche
-
 D1
-
-D2
-
-B. Sonstige
-02.06
-
-X
 
 Feingebäck, Kuchen, Brot, Teig und
 sonstige Backwaren, frisch:
 A. Mit Fettstoffen an der Oberfläche
-
-X/3
-
 B. Sonstige
-03
-
-E
-
-X/3
-
-X
-
 Schokolade, Zucker und daraus
 gewonnene Erzeugnisse
 Zuckerwaren
-
-03.01
-
 Schokolade, mit Schokolade umhüllte
-Erzeugnisse, Schokoladeersatz und mit
-Schokoladeersatz umhüllte Erzeugnisse
-
-03.02
-
+Erzeugnisse, Schokoladeersatz und
+mit Schokoladeersatz umhüllte Erzeugnisse
 Zuckerwaren:
-
-03.03
-
-X/3
-
 A. In fester Form:
 I. Mit Fettstoffen an der Oberfläche
 II. Sonstige
-
-X/3
-
 B. In Teigform:
 I. Mit Fettstoffen an der Oberfläche
 II. Feucht
-
-X/2
-
-X
-
-X
-
 Zucker und Zuckererzeugnisse:
 A. In fester Form: Kristall oder Pulver
-Melassen, Zuckersirup, Honig und
+B. Melassen, Zuckersirup, Honig und
 dergleichen
-
-04
-
 Obst, Gemüse und daraus gewonnene Erzeugnisse
-
-04.01
-
-Ganze Früchte, frisch oder gekühlt,
-ungeschält
-
-04.02
-
-X
-X
-
+Früchte, frisch oder gekühlt:
+A. ungeschält und nicht geschnitten
+B. geschält und/oder geschnitten
 Verarbeitete Früchte:
 A. Trocken- oder Dörrobst, ganz, in
-Scheiben geschnitten, Mehl oder
-Pulver
-B. Früchte in Form von Püree, Konserven, Pasten oder im eigenen Saft
-oder in Zuckersirup (Konfitüre,
+Scheiben geschnitten oder in Form
+von Mehl oder Pulver
+B. Früchte in Form von Püree, Konserven, Pasten, im eigenen Saft oder in Zuckersirup (Konfitüre,
 Kompott und ähnliche Erzeugnisse)
-
-X
-
-X(*)
-
-X
-
-25
-
-817.023.21
-
-1
-
-2
-
-Referenznummer Bezeichnung des Lebensmittels
-
-Lebensmittel und Gebrauchsgegenstände
-
-3
-Lebensmittelsimulanzien
-A
-
-B
-
-C
-
 C. In Flüssigkeit haltbar gemachte
 Früchte:
 I. In ölhaltigem Medium
 II. In alkoholhaltigem Medium
-04.03
-
-D1
-
-D2
-
-X
-X
-
-Schalenfrüchte (Erdnüsse, Esskastanien, Mandeln, Haselnüsse, Walnüsse,
-Pinienkerne und dergleichen):
-A. Geschält, getrocknet, in Flocken
-oder in Pulverform
-
-X
-
-B. Geschält und geröstet
-
-X
-
-C. In Pasten- oder Cremeform
-04.04
-
-Ganzes Gemüse, frisch oder gekühlt,
-ungeschält
-
-04.05
-
-Verarbeitetes Gemüse:
-
-X
-
-A. Trocken- oder Dörrgemüse, ganz,
-in Scheiben geschnitten oder in
-Form von Mehl oder Pulver
-B. Frisches Gemüse, geschält oder
-geschnitten
-
-X
-
-X
-
-C. Gemüse in Form von Püree, Konserven, Pasten oder im eigenen Saft
-(einschliesslich in Essig und in Lake)
-D. Haltbar gemachtes Gemüse:
-I. In ölhaltigem Medium
-II. In alkoholhaltigem Medium
-
-X(*)
-
-X
-
-X
-
-X
-X
-
-05
-
-Fette und Öle
-
-05.01
-
-Tierische und pflanzliche Fette und
-Öle, natürlich oder behandelt (einschliesslich Kakaobutter, Schmalz,
-Butterschmalz)
-
-X
-
-05.02
-
-Margarine, Butter und andere Fette
-und Öle aus Wasser-in-Öl-Emulsionen
-
-X/2
-
-06
-
-Tierische Erzeugnisse und Eier
-
-06.01
-
-Fisch:
-A. Frisch, gekühlt, verarbeitet, gesalzen oder geräuchert, einschliesslich
-Fischeier
-
-26
-
-E
-
-X
-
-X/3(**)
-
-817.023.21
-
-Bedarfsgegenständeverordnung
-
-1
-
-2
-
-Referenznummer Bezeichnung des Lebensmittels
-
-B. Haltbar gemachter Fisch
-I. In ölhaltigem Medium
-II. In wässrigem Medium
-06.02
-
-3
-Lebensmittelsimulanzien
-A
-
-B
-
-C
-
-X(*)
-
-X
-
-X(*)
-
-X
-
-D1
-
-X
 
 D2
 
 E
 
-X
-
-Schalentiere und Weichtiere (einschliesslich Austern, essbarer Miesmuscheln, Schnecken):
-A. Frisch in der Schale
-B. Ohne Schale, verarbeitet, in der
-Schale verarbeitet oder gekocht
-I. In ölhaltigem Medium
-II. In wässrigem Medium
-
-06.03
-
-06.04
-
-X
-
-Fleisch aller Tierarten (einschliesslich
-Geflügel und Wild):
-A. Frisch, gekühlt, gesalzen, geräuchert
-
-X
-
-X/4(**)
-
-B. Verarbeitete Fleischerzeugnisse
-(z. B. Schinken, Salami, Speck,
-Wurst und sonstige) oder in Pastenoder Cremeform
-
-X
-
-X/4(**)
-
-C. Gebeizte Fleischerzeugnisse in
-ölhaltigem Medium
-
-X
-
-X
-
+X/3
 X
 
 X/3
 
-Haltbar gemachtes Fleisch:
-A. In fett- oder ölhaltigem Medium
-B. In wässrigem Medium
-
-06.05
-
+X/3
+X
+X/2
+X
+X
 X
 
+X/10
+X
+
+X(*)
+X
 X(*)
 
 X
 
-Ganze Eier, Eigelb, Eiweiss:
-A. In Pulverform oder getrocknet oder
-gefroren
-B. Flüssig und gekocht
-
-07
-
-Milcherzeugnisse
-
-07.01
-
-Milch
-A. Milch und Getränke auf Milchbasis, Vollmilch, teilweise getrocknet
-und entrahmt oder teilweise entrahmt
-B. Milchpulver einschliesslich Säuglingsanfangsnahrung (auf Grundlage von Vollmilchpulver)
-
 X
-X
-
-X
-
 X
 
 27
@@ -1836,9 +1646,45 @@ X
 
 2
 
-Referenznummer Bezeichnung des Lebensmittels
+Referenz- Bezeichnung des Lebensmittels
+nummer
 
-07.02
+04.03
+
+04.04
+
+04.05
+
+05
+05.01
+
+05.02
+06
+06.01
+
+06.02
+
+28
+
+Schalenfrüchte (Erdnüsse, Esskastanien, Mandeln, Haselnüsse, Walnüsse,
+Pinienkerne und dergleichen):
+A. Geschält, getrocknet, in Flocken
+oder in Pulverform
+B. Geschält und geröstet
+C. In Pasten- oder Cremeform
+Ganzes Gemüse, frisch oder gekühlt:
+A. ungeschält und nicht geschnitten
+B. geschält und/oder geschnitten
+Verarbeitetes Gemüse:
+A. Trocken- oder Dörrgemüse, ganz,
+in Scheiben geschnitten oder in
+Form von Mehl oder Pulver
+B. Gemüse in Form von Püree, Konserven, Pasten oder im eigenen Saft
+(einschliesslich in Essig und
+in Lake)
+C. Haltbar gemachtes Gemüse:
+I. In ölhaltigem Medium
+II. In alkoholhaltigem Medium
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -1850,86 +1696,232 @@ B
 
 C
 
-D1
-
-Fermentierte Milch wie Joghurt,
-Buttermilch und ähnliche Erzeugnisse
-
-X(*)
-
-X
-
-07.03
-
-Rahm und Sauerrahm
-
-X(*)
-
-X
-
-07.04
-
-Käse:
-
 D2
 
-A. Ganz, mit nicht essbarer Rinde
+E
+
+X
+X
+X
+X/10
+X
+
+X(*)
+X
+X(*)
 
 X
 
-B. Natürlicher Käse ohne Rinde oder
-mit essbarer Rinde (Gouda, Camembert und dergleichen) sowie
-Schmelzkäse
+X
+
+X
+X
+
+Fette und Öle
+Tierische und pflanzliche Fette und
+Öle, natürlich oder behandelt (einschliesslich Kakaobutter, Schmalz,
+Butterschmalz)
+Margarine, Butter und andere Fette
+und Öle aus Wasser-in-Öl-Emulsionen
+Tierische Erzeugnisse und Eier
+Fisch:
+A. Frisch, gekühlt, verarbeitet, gesalzen oder geräuchert, einschliesslich
+Fischeier
+B. Haltbar gemachter Fisch:
+I. In ölhaltigem Medium
+II. In wässrigem Medium
+Schalentiere und Weichtiere (einschliesslich Austern, essbarer Miesmuscheln und Schnecken):
+A. Frisch in der Schale
+B. Ohne Schale, verarbeitet, in der
+Schale verarbeitet oder gekocht
+I. In ölhaltigem Medium
+
+D1
+
+X
+
+X/2
+
+X
 
 X/3(**)
 
-C. Verarbeiteter Käse (Weichkäse,
-Hüttenkäse und ähnliche)
-D. Haltbar gemachter Käse
-I. In ölhaltigem Medium
-II. In wässrigem Medium (Feta,
-Mozzarella und ähnliche)
+X
+
+X
+X(*)
+
+X
+
+X
+
+X
+
+817.023.21
+
+Bedarfsgegenständeverordnung
+
+1
+
+2
+
+Referenz- Bezeichnung des Lebensmittels
+nummer
+
+06.03
+
+06.04
+
+06.05
+
+07
+07.01
+
+07.02
+07.03
+07.04
+
 08
-
-X(*)
-
-X
-
-X(*)
-
-X
-
-X
-
-X
-
-Verschiedene Erzeugnisse
-
 08.01
 
+II. In wässrigem Medium
+Fleisch aller Tierarten (einschliesslich
+Geflügel und Wild):
+A. Frisch, gekühlt, gesalzen, geräuchert
+B. Verarbeitete Fleischerzeugnisse
+(z. B. Schinken, Salami, Speck,
+Wurst und dergleichen) oder
+in Pasten- oder Cremeform
+C. Gebeizte Fleischerzeugnisse in
+ölhaltigem Medium
+Haltbar gemachtes Fleisch:
+A. In fett- oder ölhaltigem Medium
+B. In wässrigem Medium
+Ganze Eier, Eigelb, Eiweiss:
+A. In Pulverform oder getrocknet
+oder gefroren
+B. Flüssig und gekocht
+Milcherzeugnisse
+Milch:
+A. Vollmilch, teilweise getrocknet und
+entrahmt oder teilweise entrahmt
+sowie Getränke auf Milchbasis,
+B. Milchpulver einschliesslich Säuglingsanfangsnahrung (auf Grundlage von Vollmilchpulver)
+Fermentierte Milch wie Joghurt,
+Buttermilch und ähnliche Erzeugnisse
+Rahm und Sauerrahm
+Käse:
+A. Ganz, mit nicht essbarer Rinde
+B. Natürlicher Käse ohne Rinde
+oder mit essbarer Rinde (Gouda,
+Camembert und dergleichen) sowie Schmelzkäse
+C. Verarbeiteter Käse (Weichkäse,
+Hüttenkäse und dergleichen)
+D. Haltbar gemachter Käse:
+I. In ölhaltigem Medium
+II. In wässrigem Medium (Feta,
+Mozzarella und dergleichen)
+Verschiedene Erzeugnisse
 Essig
+
+3
+Lebensmittelsimulanzien
+A
+
+B
+
+C
+
+X(*)
+
+X
+
+D1
+
+D2
+
+X
+
+X/4(**)
+
+X
+
+X/4(**)
+
+X
+
+X
+
+X
+
+E
+
+X/3
+X(*)
+
+X
+X
+X
+
+X
+X
+X(*)
+
+X
+
+X(*)
+
+X
+X
+X/3(**)
+
+X(*)
+
+X
+
+X(*)
+
+X
+
+X
+
+X
+
+X
+
+29
+
+817.023.21
+
+1
+
+2
+
+Referenz- Bezeichnung des Lebensmittels
+nummer
 
 08.02
 
-Gebratene oder geröstete Lebensmittel:
-
 08.03
 
-X
+08.04
 
-A. Bratkartoffeln, Fettgebackenes und
-dergleichen
+08.05
+08.06
 
-X
+08.07
+08.08
 
-X/5
+08.09
+08.10
+08.11
 
+30
+
+Gebratene oder geröstete Lebensmittel:
+A. Bratkartoffeln, Fettgebackenes
+und dergleichen
 B. Tierischen Ursprungs
-
-X
-
-X/4
-
 Zubereitungen zum Herstellen von
 Suppen, Brühen, Saucen, in flüssiger,
 fester oder Pulverform (Extrakte,
@@ -1943,8 +1935,51 @@ B. In jeglicher anderen Form als in
 Pulverform oder getrocknet:
 I. Von fettiger Beschaffenheit
 II. Sonstige
+Saucen:
+A. Von wässriger Beschaffenheit
+B. Von fettiger Beschaffenheit, z. B.
+Mayonnaise, Saucen auf Mayonnaisebasis, Salatsaucen und sonstige Öl-Wasser-Mischungen, z. B.
+Saucen auf Kokosnussbasis
+Senf (ausgenommen Senf in Pulverform der Nummer 08.14)
+Belegte Brötchen, Sandwiches, Toasts,
+Pizza und dergleichen, die Lebensmittel jeglicher Art enthalten:
+A. Mit Fettstoffen an der Oberfläche
+B. Sonstige
+Speiseeis
+Getrocknete Lebensmittel:
+A. Mit Fettstoffen an der Oberfläche
+B. Sonstige
+Tiefgekühlte oder tiefgefrorene Lebensmittel
+Eingedickte Extrakte mit einem
+Alkoholgehalt von mindestens
+6 Vol.-%
+Kakao:
+A. Kakaopulver, einschliesslich
+entölten und stark entölten Kakaopulvers
 
-08.04
+Lebensmittel und Gebrauchsgegenstände
+
+3
+Lebensmittelsimulanzien
+A
+
+B
+
+C
+
+D1
+
+D2
+
+X
+
+X/5
+
+X
+
+X/4
+
+E
 
 X/5
 X
@@ -1956,24 +1991,31 @@ X(*)
 
 X
 
+X(*)
+X(*)
+
+X
+
+X(*)
+
 X/3
+X
+X
+X
 
-X(*)
+X/3(**)
 
 X
 
-Saucen
-A. Von wässriger Beschaffenheit
-B. Von fettiger Beschaffenheit, z. B.
-Mayonnaise, Saucen auf Mayonai-
-
-28
-
-E
+X/5
+X
+X
+X/5
+X
+X
+X(*)
 
 X
-
-X(*)
 
 X
 
@@ -1987,142 +2029,117 @@ Bedarfsgegenständeverordnung
 
 3
 
-Referenznummer Bezeichnung des Lebensmittels
+Referenz- Bezeichnung des Lebensmittels
+nummer
+
+08.12
+
+08.13
+08.14
+
+08.15
+
+1.4
 
 Lebensmittelsimulanzien
 A
 
 B
 
-X
-
-X(*)
-
 C
 
 D1
+
+B. Kakaomasse
+Kaffee, geröstet oder nicht geröstet,
+auch entkoffeiniert oder löslich,
+Kaffeeersatz, in Körner- oder Pulverform
+Aromatische Kräuter und sonstige
+Kräuter, z. B. Kamille, Malve, Minze,
+Tee, Lindenblüte und dergleichen
+Gewürze und Würzmittel in natürlichem Zustand, z. B. Zimt, Gewürznelken, Senfpulver, Pfeffer, Vanille,
+Safran, Salz und dergleichen
+Gewürze und Würzmittel in ölhaltigem
+Medium, z. B. Pesto Currypaste
 
 D2
 
 E
 
-sebasis, Salatsauce und sonstige
-Öl-Wasser-Mischungen, z. B. Saucen auf Kokosnussbasis
-08.05
-
-Senf (ausgenommen Senf in Pulverform der Nummer 08.14)
-
-08.06
-
-Sandwiches, geröstete Brotpizza und
-dergleichen, die Lebensmittel jeglicher
-Art enthalten:
-A. Mit Fettstoffen an der Oberfläche
-
-X/3(**)
-
-X
-
-X/5
-
-B. Sonstige
-08.07
-
-Speiseeis
-
-08.08
-
-Getrocknete Lebensmittel:
-
-X
-X
-
-A. Mit Fettstoffen an der Oberfläche
-
-X/5
-
-B. Sonstige
-
-X
-
-08.09
-
-Tiefgekühlte oder tiefgefrorene Lebensmittel
-
-X
-
-08.10
-
-Eingedickte Extrakte mit einem
-Alkoholgehalt von mindestens 6 Vol.%
-
-08.11
-
-X(*)
-
-X
-
-Kakao:
-A. Kakaopulver, einschliesslich
-entölten und stark entölten Kakaopulvers
-B. Kakaomasse
-
-X
-
 X/3
-
-08.12
-
-Kaffee, geröstet oder nicht geröstet,
-entkoffeiniert oder löslich, Kaffeeersatz, in Körner- oder Pulverform
-
 X
 
-08.13
-
-Aromatische Kräuter und sonstige
-Kräuter, z. B. Kamille, Malve, Minze,
-Tee, Lindenblüte und andere
-
+X
 X
 
-08.14
-
-Gewürze und Würzmittel in natürlichem Zustand, z. B. Zimt, Gewürznelken, Senfpulver, Pfeffer, Vanille,
-Safran, Salz und andere
-
 X
-
-08.15
-
-Gewürze und Würzmittel in ölhaltigem
-Medium, z. B. Pesto, Currypaste
-
-X
-
-29
-
-817.023.21
-
-1.4
-
-Lebensmittel und Gebrauchsgegenstände
 
 Zuordnung der Lebensmittelsimulanzien zur Prüfung der
 Gesamtmigration
 
-Zum Nachweis der Einhaltung des Gesamtmigrationsgrenzwerts wird für alle Arten
-von Lebensmitteln die Prüfung in destilliertem Wasser oder Wasser gleicher Qualität oder in Lebensmittelsimulans A und Lebensmittelsimulans B und Lebensmittelsimulans D2 durchgeführt.
-Zum Nachweis der Einhaltung des Gesamtmigrationsgrenzwerts wird für alle Arten
-von Lebensmitteln ausser für saure Lebensmittel die Prüfung in destilliertem Wasser
-oder Wasser gleicher Qualität oder in Lebensmittelsimulans A und Lebensmittelsimulans D2 durchgeführt.
-Zum Nachweis der Einhaltung des Gesamtmigrationsgrenzwerts wird für alle wässrigen und alkoholhaltigen Lebensmittel sowie Milcherzeugnisse die Prüfung in
-Lebensmittelsimulans D1 durchgeführt.
-Zum Nachweis der Einhaltung des Gesamtmigrationsgrenzwerts wird für alle wässrigen, sauren und alkoholhaltigen Lebensmittel sowie Milcherzeugnisse die Prüfung
-in Lebensmittelsimulans D1 und Lebensmittelsimulans B durchgeführt.
-Zum Nachweis der Einhaltung des Gesamtmigrationsgrenzwerts wird für alle wässrigen und alkoholhaltigen Lebensmittel bis zu einem Alkoholgehalt von 20 % die
-Prüfung in Lebensmittelsimulans C durchgeführt.
-Zum Nachweis der Einhaltung des Gesamtmigrationsgrenzwerts wird für alle wässrigen und sauren Lebensmittel sowie für alkoholische Lebensmittel mit einem Alkoholgehalt von bis zu 20 % die Prüfung in Lebensmittelsimulans C und Lebensmittelsimulans B durchgeführt.
+Für Prüfungen zum Nachweis der Einhaltung des Gesamtmigrationsgrenzwerts
+werden Lebensmittelsimulanzien gemäss Tabelle 3 verwendet.
+Tabelle 3 Zuordnung der Lebensmittelsimulanzien zum Nachweis
+der Einhaltung des Gesamtmigrationsgrenzwerts
+Betroffene Lebensmittel
+
+Lebensmittelsimulanzien, in denen die Prüfung
+durchzuführen ist
+
+Alle Arten von Lebensmitteln
+
+1) Destilliertes Wasser oder Wasser von
+gleicher Qualität oder Lebensmittelsimulans A;
+2) Lebensmittelsimulans B und
+3) Lebensmittelsimulans D2
+1) Destilliertes Wasser oder Wasser von
+gleicher Qualität oder Lebensmittelsimulans A;
+2) Lebensmittelsimulans D2
+Lebensmittelsimulans D1
+
+Alle Arten von Lebensmitteln ausser säurehaltigen Lebensmitteln
+
+Alle wässrigen und alkoholischen Lebensmittel und alle Milcherzeugnisse mit einem
+pH-Wert ≥ 4,5
+Alle wässrigen, säurehaltigen und alkoholischen
+Lebensmittel und alle Milcherzeugnisse mit
+einem pH-Wert < 4,5
+Alle wässrigen Lebensmittel und alkoholische
+Lebensmittel mit einem Alkoholgehalt bis zu
+20 %
+
+Lebensmittelsimulans D1 und
+Lebensmittelsimulans B
+Lebensmittelsimulans C
+
+31
+
+817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Betroffene Lebensmittel
+
+Lebensmittelsimulanzien, in denen die Prüfung
+durchzuführen ist
+
+Alle wässrigen und säurehaltigen Lebensmittel
+und alkoholische Lebensmittel mit einem Alkoholgehalt bis zu 20 %
+
+1) Lebensmittelsimulans C und
+2) Lebensmittelsimulans B
+
+1.5
+
+Allgemeine Ausnahmeregelung für die Zuordnung von
+Lebensmittelsimulanzien
+
+Abweichend von der Zuordnung von Lebensmittelsimulanzien gemäss den Ziffern 1.2 bis 1.4 dieses Anhangs reicht in dem Fall, dass Prüfungen mit mehreren
+Lebensmittelsimulanzien erforderlich sind, ein einziges Lebensmittelsimulans aus,
+wenn auf allgemein anerkannten wissenschaftlichen Verfahren beruhende Erkenntnisse belegen, dass dieses Simulans unter den gemäss den Ziffern 2.3 und 2.4.2
+ausgewählten einschlägigen Zeit- und Temperaturbedingungen das strengste Lebensmittelsimulans für den zu prüfenden Bedarfsgegenstand ist. In solchen Fällen
+muss die wissenschaftliche Grundlage für die Anwendung dieser Ausnahmeregelung
+Bestandteil der gemäss Artikel 16 dieser Verordnung vorzulegenden Belege sein.
 
 2
 
@@ -2134,14 +2151,10 @@ Für die Prüfung der Konformität der Migration aus Bedarfsgegenständen aus Ku
 
 Berechnung der Ergebnisse von Migrationsprüfungen
 
-1. Zur Überprüfung der Konformität werden die spezifischen Migrationswerte
-ausgedrückt in mg/kg unter Anwendung des tatsächlichen Verhältnisses Oberfläche
-zu Volumen bei der tatsächlichen oder geplanten Verwendung.
-2. Abweichend von Ziffer 1 wird für folgende Bedarfsgegenstände der Migrationswert in mg/kg ausgedrückt unter Anwendung eines Verhältnisses Oberfläche zu
+Zur Überprüfung der Konformität werden die spezifischen Migrationswerte ausgedrückt in mg/kg unter Anwendung des tatsächlichen Verhältnisses Oberfläche zu
+Volumen bei der tatsächlichen oder geplanten Verwendung.
+Abweichend von Paragraf 1 wird für folgende Bedarfsgegenstände der Migrationswert in mg/kg ausgedrückt unter Anwendung eines Verhältnisses Oberfläche zu
 Volumen von 6 dm2 je kg Lebensmittel:
-
-30
-
 a.
 
 Behältnisse und sonstige Gegenstände, die weniger als 500 ml oder g oder
@@ -2150,11 +2163,7 @@ aber mehr als 10 l fassen oder dazu bestimmt sind;
 b.
 
 Bedarfsgegenstände, bei denen aufgrund ihrer Form das Verhältnis zwischen
-Oberfläche des Bedarfsgegenstands und der mit ihr in Berührung kommenden Lebensmittelmenge nicht ermittelt werden kann;
-
-Bedarfsgegenständeverordnung
-
-817.023.21
+Oberfläche des Bedarfsgegenstands und der mit ihnen in Berührung kommenden Lebensmittelmenge nicht ermittelt werden kann;
 
 c.
 
@@ -2165,24 +2174,31 @@ d.
 Platten und Folien, die weniger als 500 ml oder g oder aber mehr als 10 l
 fassen.
 
-Dieser Paragraf gilt nicht für Bedarfsgegenstände aus Kunststoff, die dazu bestimmt
-sind, mit Lebensmitteln für Säuglinge und Kleinkinder gemäss der Verordnung des
-EDI vom 16. Dezember 201614 über Lebensmittel für Personen mit besonderem
-Ernährungsbedarf in Berührung gebracht zu werden, oder die bereits damit in Berührung sind.
-3. Abweichend von Ziffer 1 wird der spezifische Migrationswert für Kappen, Dichtungen, Stöpsel und ähnliche Dichtgegenstände ausgedrückt in:
+Paragraf 2 gilt nicht für Bedarfsgegenstände aus Kunststoff, die dazu bestimmt sind,
+mit Lebensmitteln für Säuglinge und Kleinkinder gemäss der Verordnung des EDI
+
+32
+
+Bedarfsgegenständeverordnung
+
+817.023.21
+
+vom 16. Dezember 201630 über Lebensmittel für Personen mit besonderem Ernährungsbedarf in Berührung gebracht zu werden, oder die bereits damit in Berührung
+sind.
+Abweichend von Paragraf 1 wird der spezifische Migrationswert für Kappen, Dichtungen, Stöpsel und ähnliche Dichtgegenstände ausgedrückt in:
 a.
 
 mg/kg unter Verwendung des tatsächlichen Inhalts des Behältnisses, für das
-der Verschluss bestimmt ist, oder in mg/dm2 unter Anwendung der gesamten
-Kontaktfläche zwischen Dichtgegenstand und abgedichtetem Behältnis, sofern die vorgesehene Verwendung des Gegenstands bekannt ist, wobei die
-Bestimmungen von Ziffer 2 zu berücksichtigen sind;
+der Verschluss bestimmt ist, unter Anwendung der gesamten Kontaktfläche
+zwischen Dichtgegenstand und abgedichtetem Behältnis, sofern die vorgesehene Verwendung des Gegenstands bekannt ist, wobei die Bestimmungen
+von Paragraf 2 zu berücksichtigen sind;
 
 b.
 
 mg/Gegenstand, sofern die vorgesehene Verwendung des Gegenstands nicht
 bekannt ist.
 
-4. Für Kappen, Dichtungen, Stöpsel und ähnliche Dichtgegenstände wird der Gesamtmigrationswert ausgedrückt in:
+Für Kappen, Dichtungen, Stöpsel und ähnliche Dichtgegenstände wird der Gesamtmigrationswert ausgedrückt in:
 a.
 
 mg/dm2 unter Anwendung der gesamten Kontaktfläche zwischen Dichtgegenstand und abgedichtetem Behältnis, sofern die vorgesehene Verwendung
@@ -2198,129 +2214,135 @@ bekannt ist.
 Bestimmungen über die Bewertung der Einhaltung der
 Migrationsgrenzwerte
 
-1. Bei Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind, ist
-die Überprüfung der Einhaltung des Gesamtmigrationsgrenzwerts in den Lebensmittelsimulanzien A, B, C, D1 und D2 in Übereinstimmung mit den Regeln unter
-Ziffer 2.3 durchzuführen.
-2. Bei Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind,
-kann das Screening auf Einhaltung des Gesamtmigrationsgrenzwerts unter Anwendung von Screeningverfahren gemäss den Regeln von Ziffer 2.3.4 durchgeführt
-werden. Hält ein Bedarfsgegenstand den Migrationsgrenzwert im Screeningverfahren nicht ein, so muss eine Schlussfolgerung der Nichteinhaltung durch Überprüfung
-der Einhaltung gemäss Ziffer 1 bestätigt werden.
-3. Bei Bedarfsgegenständen, die bereits mit Lebensmitteln in Berührung sind, wird
-die Überprüfung der Einhaltung der spezifischen Migrationsgrenzwerte gemäss den
+Bei Bedarfsgegenständen, die bereits mit Lebensmitteln in Berührung sind, wird die
+Überprüfung der Einhaltung der spezifischen Migrationsgrenzwerte gemäss den
 Bestimmungen in Ziffer 2.4.1 durchgeführt.
-14
+Bei Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind, ist
+die Überprüfung der Einhaltung des Gesamtmigrationsgrenzwerts in den Lebensmittelsimulanzien nach Ziffer 1 in Übereinstimmung mit den Regeln unter Ziffer 2.3
+durchzuführen.
+Bei Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind, kann
+das Screening auf Einhaltung des Gesamtmigrationsgrenzwerts unter Anwendung
+von Screeningverfahren gemäss den Regeln von Ziffer 2.3.4 durchgeführt werden.
+Hält ein Bedarfsgegenstand den Migrationsgrenzwert im Screeningverfahren nicht
+ein, so muss eine Schlussfolgerung der Nichteinhaltung durch Überprüfung der
+Einhaltung gemäss Paragraf 2 bestätigt werden.
+Bei Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind, wird
+die Überprüfung der Einhaltung der spezifischen Migrationsgrenzwerte in Lebensmitteln oder Lebensmittelsimulanzien, die in Ziffer 1 angegeben sind, gemäss Ziffer 2.4.2 durchgeführt.
+
+30
 
 SR 817.022.104
 
-31
+33
 
 817.023.21
 
 Lebensmittel und Gebrauchsgegenstände
 
-4. Bei Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind,
-wird die Überprüfung der Einhaltung der spezifischen Migrationsgrenzwerte in
-Lebensmitteln oder Lebensmittelsimulanzien gemäss Ziffer 2.4.2 durchgeführt.
-5. Bei Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind,
-kann ein Screening auf Einhaltung der spezifischen Migrationsgrenzwerte durch
-Anwendung von Screeningverfahren gemäss Ziffer 2.4.2.2 durchgeführt werden.
-Hält ein Bedarfsgegenstand die Migrationsgrenzwerte im Screeningverfahren nicht
-ein, so muss eine Schlussfolgerung der Nichteinhaltung durch Überprüfung der
-Einhaltung gemäss Ziffer 4 bestätigt werden.
-6. Die Ergebnisse der Prüfung auf spezifische Migration, die unter Verwendung von
+Bei Bedarfsgegenständen, die noch nicht mit Lebensmitteln in Berührung sind, kann
+ein Screening auf Einhaltung der spezifischen Migrationsgrenzwerte durch Anwendung von Screeningverfahren gemäss Ziffer 2.4.2.2 durchgeführt werden. Hält ein
+Bedarfsgegenstand die Migrationsgrenzwerte im Screeningverfahren nicht ein, so
+muss eine Schlussfolgerung der Nichteinhaltung durch Überprüfung der Einhaltung
+gemäss Paragraf 4 bestätigt werden.
+Die Ergebnisse der Prüfung auf spezifische Migration, die unter Verwendung von
 Lebensmitteln gewonnen werden, haben Vorrang vor den mit Lebensmittelsimulanzien gewonnenen. Die Ergebnisse der Prüfung auf spezifische Migration, die mit
 Hilfe von Lebensmittelsimulanzien gewonnen wurden, haben Vorrang vor den durch
 Screeningverfahren gewonnenen.
-7. Bevor die Prüfungsergebnisse für die spezifische Migration und die Gesamtmigration mit den Migrationsgrenzwerten verglichen werden, sind die Korrekturfaktoren
-in Ziffer 2.5 anzuwenden.
+Bevor die Prüfungsergebnisse für die spezifische Migration und die Gesamtmigration mit den Migrationsgrenzwerten verglichen werden, sind die Korrekturfaktoren in
+Ziffer 2.5 gemäss den dort genannten Regeln anzuwenden.
+Heissabfüllung: die Befüllung eines Gegenstands mit einem Lebensmittel, das zum
+Zeitpunkt der Befüllung eine Temperatur von höchstens 100 °C aufweist und danach
+innerhalb von 60 Minuten auf höchstens 50 °C oder innerhalb von 150 Minuten auf
+höchstens 30 °C abkühlt.
 
 2.3
 
-Gesamtmigration
+Prüfung auf Gesamtmigration
 
-Die Prüfung auf Gesamtmigration ist unter der in diesem Kapitel festgelegten Standardprüfungsbedingungen durchzuführen.
+Die Prüfung auf Gesamtmigration ist unter den in diesem Kapitel festgelegten Standardprüfungsbedingungen durchzuführen.
 
 2.3.1
 
 Standardprüfungsbedingungen
 
-Die Prüfung auf Gesamtmigration von Bedarfsgegenständen, die für die in Tabelle 3
+Die Prüfung auf Gesamtmigration von Bedarfsgegenständen, die für die in Tabelle 4
 Spalte 3 beschriebenen Lebensmittelkontaktbedingungen vorgesehen sind, wird für
-die in Spalte 2 festgelegte Dauer bei der in Spalte 2 festgelegten Temperatur durchgeführt. Die Prüfung OM 5 kann entweder 2 Stunden lang bei 100 °C (Lebensmittelsimulans D2) oder bei Rückfluss (Lebensmittelsimulanzien A, B, C, D1) oder
-1 Stunde lang bei 121 °C durchgeführt werden. Das Lebensmittelsimulans ist gemäss Ziffer 1 auszuwählen.
-Wird festgestellt, dass die Durchführung der Prüfungen unter den Kontaktbedingungen der Tabelle 3 physikalische oder sonstige Veränderungen im Probeexemplar
-verursacht, die unter den ungünstigsten vorhersehbaren Bedingungen für die Verwendung des zu prüfenden Bedarfsgegenstands nicht auftreten, sind die Migrationsprüfungen unter den ungünstigsten vorhersehbaren Verwendungsbedingungen
+die Dauer und bei der Temperatur durchgeführt, die in Spalte 2 festgelegt sind. Die
+Prüfung OM 5 kann entweder 2 Stunden lang bei 100 °C (Lebensmittelsimulans D2)
+oder bei Rückfluss (Lebensmittelsimulanzien A, B, C, D1) oder 1 Stunde lang bei
+121 °C durchgeführt werden. Das Lebensmittelsimulans ist gemäss Ziffer 1 auszuwählen.
+Wird festgestellt, dass die Durchführung der Prüfungen unter den Kontaktbedingungen in Tabelle 3 physikalische oder sonstige Veränderungen im Probeexemplar
+verursacht, die unter den ungünstigsten vorhersehbaren Bedingungen für die Verwendung des zu prüfenden Bedarfsgegenstands nicht auftreten, so sind die Migrationsprüfungen unter den ungünstigsten vorhersehbaren Verwendungsbedingungen
 durchzuführen, unter denen diese physikalischen oder sonstigen Veränderungen
 nicht auftreten.
 Unter die Prüfung OM 7 fallen auch die für OM 1, OM 2, OM 3, OM 4 und OM 5
-beschriebenen Lebensmittelkontaktbedingungen. Sie stellt die ungünstigsten Bedingungen für Simulanzien für fetthaltige Lebensmittel im Kontakt mit Nichtpolyolefinen dar. Falls es technisch nicht möglich ist, OM 7 mit dem Lebensmittelsimulans
-D2 durchzuführen, kann die Prüfung gemäss Ziffer 2.3.2 ersetzt werden.
-32
+beschriebenen Lebensmittelkontaktbedingungen. Sie stellt die ungünstigsten Bedingungen für das Lebensmittelsimulans D2 in Berührung mit Nichtpolyolefinen dar.
+
+34
 
 817.023.21
 
 Bedarfsgegenständeverordnung
 
+Ist es technisch nicht möglich, OM 7 mit dem Lebensmittelsimulans D2 durchzuführen, so kann die Prüfung gemäss Ziffer 2.3.2 ersetzt werden.
 Unter die Prüfung OM 6 fallen auch die für OM 1, OM 2, OM 3, OM 4 und OM 5
 beschriebenen Lebensmittelkontaktbedingungen. Sie stellt die ungünstigsten Bedingungen für die Lebensmittelsimulanzien A, B und C in Berührung mit Nichtpolyolefinen dar.
 Unter die Prüfung OM 5 fallen auch die für OM 1, OM 2, OM 3 und OM 4 beschriebenen Lebensmittelkontaktbedingungen. Sie stellt die ungünstigsten Bedingungen für alle Lebensmittelsimulanzien in Berührung mit Polyolefinen dar.
 Unter die Prüfung OM 2 fallen auch die für OM 1 und OM 3 beschriebenen Lebensmittelkontaktbedingungen.
+Tabelle 4
 
-Tabelle 3
+Standardbedingungen für die Prüfung der Gesamtmigration
 
-Standardprüfungsbedingungen
-
-Prüfung Nr.
-
-Berührungsdauer in Tagen [d] oder
-Vorgesehene Lebensmittelkontaktbedingungen
-Stunden [h] bei Berührungstemperatur
+Prüfung Nr. Kontaktdauer in Tagen [d] oder
+Stunden [h] bei Kontakttemperatur
 in [°C]
 
 OM 1
-
-10 Tage bei 20 °C
-
 OM 2
 
 OM 3
 
 OM 4
 OM 5
-
-Jeglicher Lebensmittelkontakt unter Tiefkühlungs- und Kühlungsbedingungen.
-10 Tage bei 40 °C
-Jegliche Langzeitlagerung bei Raumtemperatur oder darunter, einschliesslich Erhitzung auf 70 °C bis zu 2 Stunden lang oder
-Erhitzung auf 100 °C bis zu 15 Minuten
-lang.
-2 h bei 70 °C
-Jegliche Kontaktbedingungen, die eine
-Erhitzung auf 70 °C bis zu 2 Stunden lang
-oder auf 100 °C bis zu 15 Minuten lang
-umfassen und denen keine Langzeitlagerung bei Raumtemperatur oder unter Kühlung folgt.
-1 h bei 100 °C
-Hochtemperaturanwendungen für alle
-Lebensmittelsimulanzien bei einer Temperatur von bis zu 100 °C.
-Hochtemperaturanwendungen bis zu
-2 h bei 100 °C oder bei
-Rückfluss oder alternativ 1 h 121 °C.
-bei 121 °C
-
 OM 6
-
-4 h bei 100 °C oder bei
-Rückfluss
 
 OM 7
 
+Vorgesehene Lebensmittelkontaktbedingungen
+
+10 Tage bei 20 °C
+
+Jeglicher Lebensmittelkontakt unter Tiefkühlungsund Kühlungsbedingungen.
+10 Tage bei 40 °C
+Jegliche Langzeitlagerung bei Raumtemperatur
+oder darunter, einschliesslich Verpackung mittels
+Heissabfüllung und/oder Erhitzen auf eine Temperatur T, wobei 70 °C ≤ T ≤ 100 °C, während einer
+Dauer von höchstens t = 120/2^[(T–70)/10] Minuten.
+2 h bei 70 °C
+Jegliche Lebensmittelkontaktbedingungen, die
+Heissabfüllung und/oder Erhitzen auf eine Temperatur T umfassen, wobei 70 °C ≤ T ≤ 100 °C
+während einer Dauer von höchstens
+t = 120/2^[(T–70)/10] Minuten, woran sich keine
+Langzeitlagerung bei Raumtemperatur oder unter
+Kühlung anschliesst.
+1 h bei 100 °C
+Hochtemperaturanwendungen für alle Lebensmittelsimulanzien bei einer Temperatur von bis zu
+100 °C.
+2 h bei 100 °C oder bei Rück- Hochtemperaturanwendungen bis zu 121 °C.
+fluss oder alternativ
+1 h bei 121 °C
+4 h bei 100 °C oder
+Jegliche Lebensmittelkontaktbedingungen mit einer
+bei Rückfluss
+Temperatur über 40 °C und mit Lebensmitteln, für
+die laut Ziffer 1.3 Lebensmittelsimulanzien A, B, C
+oder D1 vorgesehen sind.
 2 h bei 175 °C
+Hochtemperaturanwendungen mit fetthaltigen
+Lebensmitteln, bei denen die Bedingungen von
+OM 5 überschritten werden.
 
-Jegliche Lebensmittelkontaktbedingungen
-mit Lebensmittelsimulanzien A, B oder C
-bei Temperaturen über 40 °C.
-Hochtemperaturanwendungen mit fetthaltigen Lebensmitteln, bei denen die Bedingungen von OM 5 überschritten werden.
-
-33
+35
 
 817.023.21
 
@@ -2330,56 +2352,107 @@ Lebensmittel und Gebrauchsgegenstände
 
 Ersatzprüfung für OM 7 mit Lebensmittelsimulans D2
 
-Falls es technisch nicht möglich ist, OM 7 mit dem Lebensmittelsimulans D2 durchzuführen, kann die Prüfung ersetzt werden durch die Prüfung OM 8 oder OM 9. Die
-jeweils unter der Prüfungsnummer beschriebenen Bedingungen sind anhand einer
-neuen Probe herzustellen.
+Ist es technisch nicht möglich, eine oder mehrere der Prüfungen OM 1 bis OM 6 mit
+dem Lebensmittelsimulans D2 durchzuführen, so werden die Migrationsprüfungen
+mit 95 %igem Ethanol und Isooctan durchgeführt. Werden unter den ungünstigsten
+vorhersehbaren Verwendungsbedingungen 100 °C überschritten, so ist zusätzlich
+eine Prüfung mit dem Lebensmittelsimulans E durchzuführen. Die Einhaltung der
+gesetzlichen Bestimmungen wird anhand der Ergebnisse derjenigen Prüfung festgestellt, bei der die höchste spezifische Migration auftritt.
+ist es technisch nicht möglich, die Prüfung OM 7 mit dem Lebensmittelsimulans D2
+durchzuführen, so kann die Prüfung je nach vorgesehener oder vorhersehbarer
+Verwendung entweder durch die Prüfung OM 8 oder durch die Prüfung OM 9
+ersetzt werden. Beide Prüfungen umfassen zwei Einzelprüfungen mit unterschiedlichen Bedingungen, wobei für jede Prüfung jeweils eine neue Probe zu verwenden
+ist. Die Einhaltung der gesetzlichen Bestimmungen wird anhand der Ergebnisse
+derjenigen Prüfung festgestellt, bei der die höchste Gesamtmigration auftritt.
+Tabelle 5
+
+Ersatzprüfung für OM 7 mit Lebensmittelsimulans D2
+
 Prüfung Nr. Prüfungsbedingungen
 
 Vorgesehene Lebensmittelkontaktbedingungen
 
+Umfasst die vorgesehenen
+Lebensmittelkontaktbedingungen beschrieben unter
+
 OM 8
 
-Lebensmittelsimulans E
-Nur Hochtemperatur2 Stunden lang bei 175 °C und anwendungen
-Lebensmittelsimulans D2
-2 Stunden lang bei 100 °C
+Nur Hochtemperaturanwendungen
+
+OM 1, OM 3, OM 4,
+OM 5 und OM 6
+
+Hochtemperaturanwendungen einschliesslich
+Langzeitlagerung bei
+Raumtemperatur
+
+OM 1, OM 2, OM 3,
+OM 4, OM 5 und
+OM 6
 
 OM 9
 
+2.3.3
+2.3.3.1
+
+Lebensmittelsimulans E
+2 Stunden lang bei 175 °C und
+Lebensmittelsimulans D2
+2 Stunden lang bei 100 °C
 Lebensmittelsimulans E
 2 Stunden lang bei 175 °C und
 Lebensmittelsimulans D2
 10 Tage lang bei 40 °C
 
-2.3.3
+Konformitätsprüfung
+Einwegbedarfsgegenstände
 
-Mehrweggegenstände
+Am Ende der vorgeschriebenen Kontaktdauer wird zur Prüfung der Konformität die
+Gesamtmigration im Lebensmittelsimulans unter Verwendung einer Analysemethode gemäss den Anforderungen in Artikel 11 der Verordnung (EG) Nr. 882/200431
+untersucht.
 
-Umfasst die vorgesehenen
-Lebensmittelkontaktbedingungen beschrieben unter
+31
 
-OM 1, OM 3, OM 4,
-OM 5 und OM 6
+36
 
-Hochtemperaturanwen- OM 1, OM 2, OM 3,
-dungen einschliesslich OM 4, OM 5 und OM 6
-Langzeitlagerung bei
-Raumtemperatur
+Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vom
+29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz;
+ABl. L 165 vom 30.4.2004, S. 1, zuletzt geändert durch die Durchführungsverordnung
+(EU) Nr. 2018/1587; ABl. L 264 vom 23.10.2018, S. 20.
 
-Ist ein Bedarfsgegenstand dazu bestimmt, mehrfach mit Lebensmitteln in Berührung
-zu kommen, so wird die Migrationsprüfung dreimal an ein und derselben Probe
-unter jeweiliger Verwendung einer anderen Portion des Lebensmittelsimulans
-durchgeführt.
-Seine Konformität wird anhand des bei der dritten Prüfung festgestellten Migrationswertes geprüft. Wird jedoch schlüssig nachgewiesen, dass der Migrationswert in
-der zweiten und dritten Prüfung nicht steigt, und wird der Gesamtmigrationsgrenzwert bei der ersten Prüfung nicht überschritten, so ist keine weitere Prüfung erforderlich.
+Bedarfsgegenständeverordnung
+
+2.3.3.2
+
+817.023.21
+
+Mehrwegbedarfsgegenstände
+
+Die betreffende Prüfung der Gesamtmigration wird dreimal an ein und derselben
+Probe unter Verwendung einer jeweils anderen Portion des Lebensmittelsimulans
+durchgeführt. Die Migration wird unter Verwendung einer Analysemethode gemäss
+den Anforderungen in Artikel 11 der Verordnung (EG) Nr. 882/2004 bestimmt. Die
+Gesamtmigration muss in der zweiten Prüfung niedriger sein als in der ersten Prüfung, und in der dritten Prüfung muss die Gesamtmigration niedriger sein als in der
+zweiten Prüfung. Die Konformität mit dem Gesamtmigrationsgrenzwert wird auf der
+Grundlage der in der dritten Prüfung ermittelten Gesamtmigration festgestellt.
+Wenn es technisch nicht möglich ist, dieselbe Probe dreimal zu prüfen, etwa wenn
+die Prüfung in Öl erfolgt, können zur Prüfung der Gesamtmigration unterschiedliche
+Proben während drei verschiedener Zeiträume, die dem Ein-, Zwei- und Dreifachen
+der für die Prüfung vorgesehenen Kontaktdauer entsprechen, geprüft werden. Als
+Gesamtmigration gilt die Differenz zwischen dem dritten und dem zweiten Prüfungsergebnis. Die Konformität wird anhand dieser Differenz festgestellt, die den
+Gesamtmigrationsgrenzwert nicht überschreiten darf. Darüber hinaus darf diese
+Differenz nicht grösser sein als das erste Prüfungsergebnis und als die Differenz
+zwischen dem zweiten und dem ersten Prüfungsergebnis.
+Belegen wissenschaftliche Erkenntnisse, dass beim zu prüfenden Bedarfsgegenstand
+die Gesamtmigration in der zweiten und der dritten Prüfung nicht ansteigt, und wird
+der Gesamtmigrationsgrenzwert in der ersten Prüfung nicht überschritten, so ist
+abweichend von Paragraf 1 die erste Prüfung allein ausreichend.
 
 2.3.4
 
 Screeningverfahren
 
-Für das Screening eines Bedarfsgegenstands auf Einhaltung der Migrationsgrenzwerte kann jedes der nachfolgenden Verfahren angewandt werden, das als strenger
-als die unter den Ziffern 2.3.1 und 2.3.2 beschriebene Prüfungsmethode angesehen
-wird.
+Für das Screening eines Bedarfsgegenstands auf Einhaltung der Migrationsgrenzwerte kann jedes der nachfolgenden Verfahren angewandt werden, das als mindestens genauso streng wie als die unter den Ziffern 2.3.1 und 2.3.2 beschriebene Prüfungsmethode angesehen wird.
 
 2.3.4.1
 
@@ -2388,23 +2461,23 @@ Restgehalt
 Beim Screening auf Gesamtmigration kann das Migrationspotenzial auf Grundlage
 des Restgehalts an migrierfähigen Stoffen, bestimmt in einer vollständigen Extraktion des Bedarfsgegenstands, berechnet werden.
 
-34
-
-Bedarfsgegenständeverordnung
-
 2.3.4.2
-
-817.023.21
 
 Ersatz für Lebensmittelsimulanzien
 
 Beim Screening auf Gesamtmigration können Lebensmittelsimulanzien ersetzt
-werden, sofern gestützt auf wissenschaftliche Erkenntnisse die Ersatzlebensmittelsimulanzien die Migration im Vergleich zu den geregelten Lebensmittelsimulanzien
-überschätzen.
+werden, wenn wissenschaftlich belegt ist, dass die Migration bei den Ersatzlebensmittelsimulanzien mindestens genauso hoch ist wie die Migration, die beim Einsatz
+der unter Ziffer 1 festgelegten Lebensmittelsimulanzien entsteht.
+
+37
+
+817.023.21
 
 2.4
 2.4.1
 2.4.1.1
+
+Lebensmittel und Gebrauchsgegenstände
 
 Spezifische Migration
 Prüfung von Bedarfsgegenständen, die bereits mit
@@ -2414,9 +2487,9 @@ Probenvorbereitung
 Der Bedarfsgegenstand wird wie auf der Verpackung angegeben oder – falls keine
 Angaben gemacht werden – unter für das verpackte Lebensmittel angemessenen
 Bedingungen gelagert. Der Kontakt zwischen Lebensmittel und Bedarfsgegenstand
-wird vor Ablauf der Haltbarkeit oder demjenigen Datum gelöst, bis zu dem das
-Erzeugnis nach Herstellerangaben aus Qualitäts- oder Sicherheitsgründen verwendet
-werden sollte.
+wird vor Ablauf der Haltbarkeit oder demjenigen Datum, bis zu dem das Erzeugnis
+nach Herstellerangaben aus Qualitäts- oder Sicherheitsgründen verwendet werden
+sollte, gelöst.
 
 2.4.1.2
 
@@ -2424,43 +2497,43 @@ Prüfungsbedingungen
 
 Das Lebensmittel ist gemäss den Zubereitungsangaben auf der Verpackung zu
 behandeln, wenn es in der Verpackung zubereitet werden soll. Die Teile des Lebensmittels, die nicht zum Verzehr bestimmt sind, sind zu entfernen und zu entsorgen. Der Rest wird homogenisiert und auf Migration untersucht. Die Untersuchungsergebnisse sind stets auf Grundlage der zum Verzehr bestimmten Masse des
-Lebensmittels in Berührung mit dem Lebensmittelkontaktmaterial anzugeben.
+Lebensmittels in Berührung mit dem Bedarfsgegenstand anzugeben.
 
 2.4.1.3
 
 Analyse der migrierten Stoffe
 
 Die spezifische Migration wird im Lebensmittel anhand einer Analysemethode
-gemäss Artikel 54 der Verordnung vom 16. Dezember 201615 über den Vollzug der
+gemäss Artikel 54 der Verordnung vom 16. Dezember 201632 über den Vollzug der
 Lebensmittelgesetzgebung (LMVV) untersucht.
 
 2.4.1.4
 
-Sonderfälle
+Berücksichtigung von Stoffen aus anderen Quellen
 
-Bei Kontamination aus anderen Quellen als Lebensmittelkontaktmaterialien ist dies
-bei der Konformitätsprüfung der Lebensmittelkontaktmaterialien zu berücksichtigen,
-insbesondere bei Phthalaten gemäss Anhang 2.
-
-15
-
-SR 817.042
-
-35
-
-817.023.21
+Ergeben sich im Zusammenhang mit der Lebensmittelprobe Belege dafür, dass ein
+Stoff teilweise oder vollständig aus einer oder mehreren Quellen stammt, die nicht
+mit dem zu prüfenden Bedarfsgegenstand identisch sind, so sind die Prüfungsergebnisse um die Menge dieses aus der anderen Quelle oder den anderen Quellen stammenden Stoffes zu korrigieren, bevor sie mit dem betreffenden spezifischen Migrationsgrenzwert verglichen werden.
 
 2.4.2
 2.4.2.1
-
-Lebensmittel und Gebrauchsgegenstände
 
 Prüfung von Bedarfsgegenständen, die noch nicht mit
 Lebensmitteln in Berührung sind, auf spezifische Migration
 Prüfungsmethode
 
 Bei Lebensmitteln wird die Einhaltung der Migrationsgrenzwerte unter den für die
-tatsächliche Verwendung vorhersehbaren extremsten Zeit- und Temperaturbedingungen unter Berücksichtigung der Ziffern 2.4.1.4, 2.4.2.1.1, 2.4.2.1.6 und 2.4.2.1.7.
+tatsächliche Verwendung vorhersehbaren extremsten Zeit- und Temperaturbedin32
+
+38
+
+SR 817.042
+
+Bedarfsgegenständeverordnung
+
+817.023.21
+
+gungen unter Berücksichtigung der Ziffern 2.4.1.4, 2.4.2.1.1, 2.4.2.1.6 und 2.4.2.1.7.
 geprüft.
 Bei Lebensmittelsimulanzien wird die Einhaltung der Migrationsgrenzwerte anhand
 konventioneller Migrationsprüfungen gemäss den Ziffern 2.4.2.1.1 bis 2.4.2.1.7
@@ -2473,66 +2546,117 @@ einem dem Bedarfsgegenstand entnommenen Probeexemplar oder in einem für
 diesen Bedarfsgegenstand repräsentativen Probeexemplar bestimmt. Für jedes
 Lebensmittelsimulans oder jede Lebensmittelart wird ein neues Probeexemplar
 verwendet. Es werden nur diejenigen Teile der Probe, die bei tatsächlicher Verwendung dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, mit dem
-Lebensmittelsimulanz oder dem Lebensmittel in Berührung gebracht.
+Lebensmittelsimulans oder dem Lebensmittel in Berührung gebracht.
 
 2.4.2.1.2 Wahl des Lebensmittelsimulans
 Diejenigen Bedarfsgegenstände, die dazu bestimmt sind, mit allen Arten von Lebensmitteln in Berührung zu kommen, werden mit den Lebensmittelsimulanzien A,
 B und D2 geprüft. Sind keine Stoffe vorhanden, die möglicherweise mit sauren
 Lebensmittelsimulanzien oder Lebensmitteln reagieren, so kann die Prüfung mit
-Lebensmittelsimulanz B entfallen.
+Lebensmittelsimulans B entfallen.
 Bedarfsgegenstände, die nur für besondere Arten von Lebensmitteln bestimmt sind,
 werden mit den unter Ziffer 1 für die Lebensmittelarten angegebenen Lebensmittelsimulanzien geprüft.
 
 2.4.2.1.3 Kontaktbedingungen bei Verwendung von
 Lebensmittelsimulanzien
 Die Probe wird mit dem Lebensmittelsimulans auf eine Weise in Berührung gebracht, die die ungünstigsten vorhersehbaren Verwendungsbedingungen hinsichtlich
-Berührungsdauer (Tabelle 4) und Berührungstemperatur (Tabelle 5) darstellt.
+Kontaktdauer (Tabelle 6) und Kontakttemperatur (Tabelle 7) darstellt.
+Abweichend von den in den Tabellen 6 und 7 festgelegten Bedingungen gelten
+folgende Regeln:
+a.
 
-36
+Wird festgestellt, dass die Durchführung der Prüfungen unter den kombinierten Kontaktbedingungen der Tabellen 6 und 7 physikalische oder sonstige Veränderungen im Probeexemplar verursacht, die unter den ungünstigsten vorhersehbaren Bedingungen für die Verwendung des zu prüfenden
+Bedarfsgegenstands nicht auftreten, so sind die Migrationsprüfungen unter
+den ungünstigsten vorhersehbaren Verwendungsbedingungen durchzufüh-
+
+39
 
 817.023.21
 
-Bedarfsgegenständeverordnung
+Lebensmittel und Gebrauchsgegenstände
 
-Tabelle 4
+ren, unter denen diese physikalischen oder sonstigen Veränderungen nicht
+auftreten.
+b.
 
-Berührungsdauer
+Wird der Bedarfsgegenstand während seiner vorgesehenen Verwendung
+ausschliesslich unter genau gesteuerten Zeit- und Temperaturbedingungen in
+Anlagen für die Lebensmittelverarbeitung eingesetzt, und zwar entweder als
+Teil der Lebensmittelverpackung oder als Teil der Anlage selbst, so kann die
+Prüfung unter den ungünstigsten vorhersehbaren Kontaktbedingungen
+durchgeführt werden, die während der Verarbeitung des Lebensmittels in
+dieser Anlage auftreten können.
 
-Berührungsdauer bei ungünstigster vorhersehbarer Verwendung
+c.
 
-Prüfdauer
+Ist der Bedarfsgegenstand ausschliesslich für den Einsatz bei Heissabfüllung
+vorgesehen, so ist nur eine zweistündige Prüfung bei 70 °C durchzuführen.
+Ist der Bedarfsgegenstand jedoch auch zur Lagerung bei Raumtemperatur
+oder darunter vorgesehen, so gelten abhängig von der Lagerungszeit die in
+den Tabellen 6 und 7 sowie die unter Ziffer 2.4.2.1.4 festgelegten Prüfungsbedingungen.
 
-t ≤ 5 Min.
-5 Min. < t ≤ 0,5 h
-0,5 h < t ≤ 1 h
-1h<t≤2h
-2h<t≤6h
-6 h < t ≤ 24 h
-1 Tage < t ≤ 3 Tage
-3 Tage < t ≤ 30 Tage
-> 30 Tage
+Ist es im Falle von Lebensmittelsimulans D2 technisch nicht möglich, Bedingungen
+herzustellen, die für die ungünstigsten vorhersehbaren Verwendungsbedingungen
+des Bedarfsgegenstands repräsentativ sind, so sind Migrationsprüfungen unter
+Verwendung von 95 %igem Ethanol und Isooctan durchzuführen. Übersteigt die
+Temperatur unter den ungünstigsten vorhersehbaren Verwendungsbedingungen
+100 °C, so ist zusätzlich eine Migrationsprüfung mit Lebensmittelsimulans E durchzuführen. Die Prüfung, die zur stärksten spezifischen Migration führt, wird verwendet, um die Konformität mit der vorliegenden Verordnung herzustellen.
+Tabelle 6
+
+Wahl der Prüfungsdauer
+
+Kontaktdauer bei ungünstigster vorhersehbarer Verwendung
+
+Für die Prüfung zu wählende Dauer
+
+t ≤ 5 min
 
 5 min
+
+5 min < t ≤ 0,5 h
+
 0,5 h
+
+0,5 h < t ≤ 1 h
+
 1h
+
+1h<t≤2h
+
 2h
+
+2h<t≤6h
+
 6h
+
+6 h < t ≤ 24 h
+
 24 h
+
+1 Tag < t ≤ 3 Tage
+
 3 Tage
+
+3 Tage < t ≤ 30 Tage
+
 10 Tage
-Vgl. spezifische Bedingungen
 
-Tabelle 5
+> 30 Tage
 
-Berührungstemperatur
+Siehe besondere Bedingungen
 
-Bedingungen für die Berührung bei ungünstigster vorhersehbarer Verwendung
+Tabelle 7
 
-Prüfungsbedingungen
+40
 
-Berührungstemperatur
+Wahl der Prüftemperatur
 
-Prüftemperatur
+Bedarfsgegenständeverordnung
+
+817.023.21
+
+Ungünstigste vorhersehbare Kontakttemperatur
+
+Für die Prüfung zu wählende Kontakttemperatur
 
 T ≤ 5 °C
 5 °C < T ≤ 20 °C
@@ -2543,7 +2667,7 @@ T ≤ 5 °C
 121 °C < T ≤ 130 °C
 130 °C < T ≤ 150 °C
 150 °C < T ≤ 175 °C
-T > 175 °C
+175 °C < T ≤ 200 °C
 
 5 °C
 20 °C
@@ -2554,79 +2678,92 @@ T > 175 °C
 130 °C (*)
 150 °C (*)
 175 °C (*)
-Temperatur an tatsächliche Temperatur
-an der Berührungsfläche mit dem Lebensmittel anpassen (*)
+200 °C (*)
 
 (*) Diese Temperatur ist nur bei Lebensmittelsimulanzien D2 und E zu verwenden. Bei unter
-Druck erhitzten Anwendungen kann die Migrationsprüfung unter Druck bei der entsprechenden Temperatur durchgeführt werden. Bei den Lebensmittelsimulanzien A, B, C oder D1 kann
-die Prüfung durch eine Prüfung bei 100 °C oder bei Rückflusstemperatur und einer viermal so
-langen Dauer wie entsprechend den Bedingungen in Tabelle 4 ausgewählt ersetzt werden.
+Druck erhitzten Anwendungen kann die Migrationsprüfung unter Druck bei der entsprechenden Temperatur durchgeführt werden. Bei den Lebensmittelsimulanzien A, B, C oder
+D1 kann die Prüfung durch eine Prüfung bei 100 °C oder bei Rückflusstemperatur und einer viermal so langen Dauer wie entsprechend den Bedingungen in Tabelle 6 ausgewählt
+ersetzt werden.
 
-Wird festgestellt, dass die Durchführung der Prüfungen unter den kombinierten
-Kontaktbedingungen der Tabellen 4 und 5 physikalische oder sonstige Veränderungen im Probeexemplar verursacht, die unter den ungünstigsten vorhersehbaren
-Bedingungen für die Verwendung des zu prüfenden Bedarfsgegenstands nicht auftreten, sind die Migrationsprüfungen unter den ungünstigsten vorhersehbaren Ver37
+2.4.2.1.4 Besondere Bedingungen für eine Kontaktdauer von mehr
+als 30 Tagen bei Raumtemperatur oder darunter
+Bei einer Kontaktdauer von mehr als 30 Tagen (Langzeitlagerung) bei Raumtemperatur oder darunter ist das Probeexemplar unter den Bedingungen einer beschleunigten Prüfung bei erhöhter Temperatur höchstens 10 Tage lang bei 60 °C zu prüfen.
+Erfolgt die Prüfung unter diesen Bedingungen einer beschleunigten Prüfung, darf
+das Probeexemplar keine physikalischen oder sonstigen Veränderungen im Vergleich zu den realen Verwendungsbedingungen erfahren, einschliesslich eines Phasenübergangs des Materials.
+a.
+
+Die Prüfung bei 20 °C und 10 Tagen Dauer deckt jegliche Lagerzeiten bei
+Tiefkühlbedingungen ab. Diese Prüfung kann den Einfrier- und Auftauprozess umfassen, wenn durch die Kennzeichnung oder sonstige Angaben sichergestellt ist, dass die Temperatur von 20 °C nicht überschritten wird und
+die Temperatur von –15 °C während der vorhersehbaren vorgesehenen Verwendung des Materials oder Gegenstands nicht länger als insgesamt 1 Tag
+überschritten wird.
+
+b.
+
+Die Prüfung bei 40 °C und 10 Tagen Dauer deckt jede Lagerungsdauer unter
+Kühlungs- und Tiefkühlungsbedingungen ab, einschliesslich Heissabfüllung
+und/oder Erhitzen auf 70 °C ≤ T ≤ 100 °C während einer Dauer von höchstens t = 120/2^[(T-70)/10 Minuten.
+
+c.
+
+Die Prüfung bei 50 °C und 10 Tagen Dauer deckt jede Lagerungsdauer von
+bis zu 6 Monaten bei Raumtemperatur ab, einschliesslich Heissabfüllung
+und/oder Erhitzen auf 70 °C ≤ T ≤ 100 °C während einer Dauer von höchstens t = 120/2^[(T–70)/10] Minuten.
+41
 
 817.023.21
 
 Lebensmittel und Gebrauchsgegenstände
 
-wendungsbedingungen durchzuführen, unter denen diese physikalischen oder sonstigen Veränderungen nicht auftreten.
+d.
 
-2.4.2.1.4 Besondere Bedingungen für eine Berührungsdauer von mehr
-als 30 Tagen bei Raumtemperatur und darunter
-Bei Berührungsdauer von mehr als 30 Tagen bei Raumtemperatur und darunter ist
-das Probeexemplar in einer beschleunigten Prüfung bei erhöhter Temperatur höchstens 10 Tage lang bei 60 ºC zu prüfen. Die Bedingungen für Prüfungsdauer und temperatur sind auf folgende Formel zu stützen:
-t2 = t1 × Exp [(-Ea/R) × (1/T1-1/T2)]
-Ea ist die im ungünstigsten Fall anzunehmende Aktivierungsenergie von 80 kJ/mol.
-R ist ein Faktor 8,31 J/Kelvin/mol.
-Exp -9627 × (1/T1-1/T2)
-t1 ist die Berührungsdauer.
-t2 ist die Prüfungsdauer.
-T1 ist die Berührungstemperatur in Kelvin. Bei Lagerung bei Raumtemperatur ist
-diese auf 298 K (25 °C) festgelegt. Unter Kühlungs- und Tiefkühlungsbedingungen
-ist sie auf 278 K (5 °C) festgelegt.
-T2 ist die Prüfungstemperatur in Kelvin.
-Die Prüfung bei 20 °C und 10 Tagen Dauer deckt jede Lagerungsdauer unter Tiefkühlbedingungen ab.
-Die Prüfung bei 40 °C und 10 Tagen Dauer deckt jede Lagerungsdauer unter Kühlungs- und Tiefkühlungsbedingungen ab, einschliesslich Erhitzung auf 70 °C für
-eine Dauer von bis zu 2 Stunden oder Erhitzung auf 100 °C für eine Dauer von bis
-zu 15 Minuten.
-Die Prüfung bei 50 °C und 10 Tagen Dauer deckt jede Lagerungsdauer unter Kühlungs- und Tiefkühlungsbedingungen ab, einschliesslich Erhitzung auf 70 °C für
-eine Dauer von bis zu 2 Stunden oder Erhitzung auf 100 °C für eine Dauer von bis
-zu 15 Minuten und einer Lagerungsdauer von bis zu 6 Monaten bei Raumtemperatur.
-Die Prüfung bei 60 °C und 10 Tagen Dauer deckt eine Langzeitlagerung von mehr
-als 6 Monaten bei Raumtemperatur und darunter ab, einschliesslich Erhitzung auf
-70 °C für eine Dauer von bis zu 2 Stunden oder Erhitzung auf 100 °C für eine Dauer
-von bis zu 15 Minuten.
-Die Prüfungshöchsttemperatur hängt von der Phasenübergangstemperatur des Polymers ab. Bei der Prüfungstemperatur sollte das Probeexemplar keine physikalischen
-Veränderungen erfahren.
-Bei Lagerung bei Raumtemperatur kann die Prüfungsdauer auf 10 Tage bei 40 °C
-verringert werden, wenn nach wissenschaftlichen Erkenntnissen die Migration des
+Die Prüfung bei 60 °C und 10 Tagen Dauer deckt die Lagerungsdauer über
+6 Monate bei Raumtemperatur und darunter ab, einschliesslich Heissabfüllung und/oder Erhitzen auf 70 °C ≤ T ≤ 100 °C während einer Dauer von
+höchstens t = 120/2^[(T–70)/10] Minuten.
 
-38
+e.
+
+Bei Lagerung bei Raumtemperatur können die Prüfungsbedingungen auf
+10 Tage bei 40 °C verringert werden, wenn durch wissenschaftliche Erkenntnisse belegt ist, dass die Migration des jeweiligen Stoffes im Polymer
+unter dieser Prüfungsbedingung ein Gleichgewicht erreicht hat.
+
+f.
+
+Falls die ungünstigsten vorhersehbaren Verwendungsbedingungen nicht
+durch die unter den Ziffern 1 bis 5 genannten Prüfungsbedingungen abgedeckt werden, sind die Bedingungen für Prüfdauer und -temperatur auf
+Grundlage folgender Formel festzulegen:
+t2 = t1 * Exp [9627 * (1/T2 – 1/T1)]
+t1 ist die Kontaktdauer.
+t2 ist die Prüfdauer
+T1 ist die Kontakttemperatur in Kelvin. Bei Lagerung bei Raumtemperatur
+ist diese auf 298 K (25 °C) festgelegt. Unter Kühlungsbedingungen ist sie
+auf 278 K (5 °C) festgelegt. Bei Lagerung unter Tiefkühlungsbedingungen
+ist sie auf 258 K (–15 °C) festgelegt.
+T2 ist die Prüftemperatur in Kelvin.
+
+2.4.2.1.5 Besondere Bedingungen für Kombinationen
+von Kontaktdauer und -temperatur
+Ist ein Bedarfsgegenstand für verschiedene Anwendungen unter verschiedenen
+Kombinationen von Kontaktdauer und -temperatur bestimmt, so ist die Prüfung auf
+diejenigen Prüfungsbedingungen zu beschränken, die nach wissenschaftlichen
+Erkenntnissen als die strengsten anerkannt sind.
+Ist der Bedarfsgegenstand für eine Lebensmittelkontaktanwendung bestimmt, bei der
+er nacheinander einer Kombination von mindestens zwei Kontaktdauern und
+-temperaturen ausgesetzt ist, so wird das Probeexemplar bei der Migrationsprüfung
+nacheinander allen für die Probe geltenden ungünstigsten vorhersehbaren Bedingungen unter Verwendung derselben Portion des Lebensmittelsimulans unterworfen.
+
+2.4.2.1.6 Mehrweggegenstände
+Ist der Bedarfsgegenstand dazu bestimmt, wiederholt mit Lebensmitteln in Berührung zu kommen, so wird jede Migrationsprüfung dreimal an ein und derselben
+Probe unter Verwendung einer jeweils anderen Portion des Lebensmittelsimulans
+durchgeführt. Seine Konformität wird anhand des bei der dritten Prüfung festgestellten Migrationswertes geprüft.
+Liegt ein schlüssiger Nachweis dafür vor, dass der Migrationswert in der zweiten
+und dritten Prüfung nicht steigt, und werden die Migrationsgrenzwerte bei der ersten
+Prüfung nicht überschritten, so ist keine weitere Prüfung erforderlich.
+42
 
 Bedarfsgegenständeverordnung
 
 817.023.21
 
-jeweiligen Stoffes im Polymer unter dieser Prüfungsbedingung Gleichgewicht
-erreicht hat.
-
-2.4.2.1.5 Besondere Bedingungen für Kombinationen von
-Berührungsdauer und -temperatur
-Ist ein Bedarfsgegenstand für verschiedene Anwendungen unter verschiedenen
-Kombinationen von Berührungsdauer und -temperatur bestimmt, so sollte die Prüfung auf diejenige Prüfungsbedingungen beschränkt werden, die nach wissenschaftlichen Erkenntnissen als die strengsten anerkannt sind.
-Ist der Bedarfsgegenstand für eine Lebensmittelkontaktanwendung bestimmt, bei der
-er nacheinander einer Kombination von mindestens zwei Berührungsdauern und temperaturen ausgesetzt ist, so wird das Probeexemplar bei der Migrationsprüfung
-nacheinander allen für die Probe geltenden ungünstigsten vorhersehbaren Bedingungen unter Verwendung derselben Portion des Lebensmittelsimulans durchgeführt.
-
-2.4.2.1.6 Mehrweggegenstände
-Ist der Bedarfsgegenstand dazu bestimmt, wiederholt mit Lebensmitteln in Berührung zu kommen, so wird die Migrationsprüfung/werden die Migrationsprüfungen
-dreimal an ein und derselben Probe unter Verwendung einer jeweils anderen Portion
-des Lebensmittelsimulans durchgeführt. Seine Konformität wird anhand des bei der
-dritten Prüfung festgestellten Migrationswertes geprüft.
-Liegt ein schlüssiger Nachweis dafür vor, dass der Migrationswert in der zweiten
-und dritten Prüfung nicht steigt, und werden die Migrationsgrenzwerte bei der ersten
-Prüfung nicht überschritten, so ist keine weitere Prüfung erforderlich.
 Bei Stoffen, für die der spezifische Migrationsgrenzwert in Anhang 2 Tabelle 1
 Spalte 8 oder Tabelle 2 Spalte 4 als nicht nachweisbar festgelegt ist, und bei nicht in
 der Liste aufgeführten Stoffen, die hinter einer funktionellen Barriere aus Kunststoff
@@ -2639,14 +2776,8 @@ Am Ende der vorgeschriebenen Berührungsdauer wird die spezifische Migration im
 Lebensmittel oder Lebensmittelsimulans unter Verwendung einer Analysemethode
 gemäss Artikel 54 LMVV über den Vollzug der Lebensmittelgesetzgebung untersucht.
 
-39
-
-817.023.21
-
-Lebensmittel und Gebrauchsgegenstände
-
-2.4.2.1.8 Konformitätsprüfung durch Restgehalt je mit Lebensmitteln
-in Kontakt stehender Fläche (QMA)
+2.4.2.1.8 Konformitätsprüfung durch den Restgehalt je mit
+Lebensmitteln in Kontakt stehender Fläche (QMA)
 Für Stoffe, die im Lebensmittelsimulans oder Lebensmittel instabil sind oder für die
 keine angemessene Analysemethode zur Verfügung steht, wird in Anhang 2 angegeben, dass die Konformitätsprüfung durch Prüfung des Restgehalts je 6 dm2 Berührungsfläche vorzunehmen ist. Bei Bedarfsgegenständen mit einem Fassungsvermögen zwischen 500 ml und 10 l wird die tatsächliche Berührungsfläche herangezogen.
 Bei Bedarfsgegenständen mit einem Fassungsvermögen unter 500 ml oder über 10 l
@@ -2659,10 +2790,16 @@ Screeningverfahren
 Für das Screening eines Bedarfsgegenstands auf Einhaltung der Migrationsgrenzwerte kann jedes der nachfolgenden Verfahren angewandt werden, das als strenger
 als die unter Ziffer 2.4.2.1 beschriebene Prüfungsmethode angesehen wird.
 
-2.4.2.2.1 Ersetzung der spezifischen Migration durch die
-Gesamtmigration
+2.4.2.2.1 Ersetzung der spezifischen Migration durch
+die Gesamtmigration
 Beim Screening auf spezifische Migration nichtflüchtiger Stoffe kann die Gesamtmigration unter Prüfungsbedingungen bestimmt werden, die mindestens so streng
 sind wie diejenigen für die spezifische Migration.
+
+43
+
+817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
 
 2.4.2.2.2 Restgehalt
 Beim Screening auf die spezifische Migration kann das Migrationspotenzial auf
@@ -2672,19 +2809,23 @@ vollständigen Migration berechnet werden.
 2.4.2.2.3 Migrationsmodellberechnung
 Beim Screening auf spezifische Migration kann das Migrationspotenzial auf Grundlage des Restgehalts des Stoffes im Bedarfsgegenstand unter Anwendung allgemein
 anerkannter, auf wissenschaftlichen Erkenntnissen basierender Diffusionsmodelle
-berechnet werden, die so angelegt sind, dass sie die tatsächliche Migration überschätzen.
+berechnet werden, die so angelegt sind, dass die tatsächlichen Migrationswerte
+niemals unterschätzt werden.
 
 2.4.2.2.4 Ersatz für Lebensmittelsimulanzien
 Beim Screening auf spezifische Migration können Lebensmittelsimulanzien durch
-Ersatzlebensmittelsimulanzien ersetzt werden, sofern die Tatsache, dass die Ersatz-
+Ersatzlebensmittelsimulanzien ersetzt werden, wenn wissenschaftlich belegt ist, dass
+die Migration bei den Ersatzlebensmittelsimulanzien mindestens genauso hoch ist
+wie die Migration, die beim Einsatz der unter Ziffer 2.4.2.1.2 festgelegten Lebensmittelsimulanzien entsteht.
 
-40
-
-Bedarfsgegenständeverordnung
-
-817.023.21
-
-lebensmittelsimulanzien die Migration im Vergleich zu den geregelten Lebensmittelsimulanzien überschätzen, auf wissenschaftliche Erkenntnisse gestützt ist.
+2.4.2.2.5 Einzige Prüfung im Falle aufeinanderfolgender
+Kombinationen von Kontaktdauer und -temperatur
+Ist der Bedarfsgegenstand für eine Anwendung im Kontakt mit Lebensmitteln bestimmt, bei der er nacheinander mindestens zwei Kombinationen von Kontaktdauer
+und -temperatur ausgesetzt ist, so kann auf Basis der höchsten zu prüfenden Kontakttemperatur gemäss den Ziffern 2.4.2.1.3 und/oder 2.4.2.1.4 unter Anwendung
+der Formel unter Ziffer 2.4.2.1.4 Bst. f eine einzige Kontaktdauer für die Migrationsprüfung festgelegt werden. Die Begründung dafür, dass die so festgelegte einzige
+Prüfung mindestens genauso streng ist wie alle Kombinationen von Kontaktdauer
+und -temperatur zusammengenommen, ist in den in Artikel 15 genannten Belegen zu
+dokumentieren.
 
 2.5
 2.5.1
@@ -2692,64 +2833,49 @@ lebensmittelsimulanzien die Migration im Vergleich zu den geregelten Lebensmitte
 Korrekturfaktoren, die beim Vergleich der Ergebnisse
 der Migrationsprüfung mit den Migrationsgrenzwerten
 angewandt werden
-Korrektur der spezifischen Migration in Lebensmitteln mit
-einem Fettgehalt von mehr als 20 % durch den
-Fettreduktionsfaktor (FRF)
+Korrektur der spezifischen Migration in Lebensmitteln
+mit einem Fettgehalt von mehr als 20 %
+durch den Fettreduktionsfaktor (FRF)
 
 Bei lipophilen Stoffen, bei denen in Anhang 2 in Spalte 7 angegeben ist, dass der
 FRF anwendbar ist, kann die spezifische Migration um den FRF korrigiert werden.
+
+44
+
+Bedarfsgegenständeverordnung
+
+817.023.21
+
 Der FRF wird gemäss der Formel FRF = (g Fett in Lebensmittel/kg Lebensmittel)/200 = (% Fett × 5)/100 bestimmt.
-Der FRF wird gemäss den folgenden Regeln angewandt.
+Der FRF wird gemäss den nachstehenden Regeln angewandt.
 Die Ergebnisse der Migrationsprüfung werden durch den FRF dividiert, bevor sie
 mit den Migrationsgrenzwerten verglichen werden.
 Die Korrektur um den FRF ist in folgenden Fällen nicht anwendbar:
 a.
 
-Wenn der Bedarfsgegenstand mit Lebensmitteln in Berührung gebracht wird
-bzw. werden soll, die für Säuglinge und Kleinkinder gemäss der Verordnung
-des EDI vom 16. Dezember 2016 über Lebensmittel für Personen mit besonderem Ernährungsbedarf bestimmt sind.
+für Bedarfsgegenstände, die mit Lebensmitteln in Berührung gebracht werden bzw. werden sollen, die für Säuglinge und Kleinkinder gemäss der Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel für Personen
+mit besonderem Ernährungsbedarf bestimmt sind;
 
 b.
 
-Für Bedarfsgegenstände, bei denen eine Schätzung des Verhältnisses von
+für Bedarfsgegenstände, bei denen eine Schätzung des Verhältnisses von
 Oberfläche zur Menge des mit ihr in Berührung stehenden Lebensmittels
 nicht durchführbar ist, beispielsweise aufgrund ihrer Form oder Verwendung, und die Migration unter Verwendung des konventionellen Umrechnungsfaktors Oberfläche/Volumen von 6 dm2/kg berechnet wird.
 
-Die Anwendung des FRF darf nicht zu einer spezifischen Migration über dem Gesamtmigrationsgrenzwert führen.
+Die spezifische Migration in Lebensmitteln oder Lebensmittelsimulanzien darf
+höchstens 60 mg/kg Lebensmittel vor Anwendung des FRF betragen.
+Erfolgt die Prüfung in Lebensmittelsimulans D2 oder E und werden die Prüfungsergebnisse durch Anwendung des in Ziffer 1 Tabelle 2 festgelegten Korrekturfaktors
+korrigiert, so kann diese Korrektur mit dem FRF kombiniert werden, indem beide
+Faktoren miteinander multipliziert werden. Der kombinierte Korrekturfaktor darf 5
+nicht übersteigen, es sei denn, der in Ziffer 1 Tabelle 2 festgelegte Korrekturfaktor
+beträgt mehr als 5.
 
-2.5.2
-
-Korrektur der Migration in Lebensmittelsimulanz D2
-
-Bei den Lebensmittelkategorien, bei denen in Tabelle 2 Spalte 3 Unterspalte D2 dem
-Zeichen «X» eine Zahl folgt, wird das Ergebnis der Prüfung der Migration in Lebensmittelsimulanz D2 durch diese Zahl dividiert.
-Die Ergebnisse der Migrationsprüfung werden durch den Korrekturfaktor dividiert,
-bevor sie mit den Migrationsgrenzwerten verglichen werden.
-Die Korrektur ist nicht anwendbar auf die spezifische Migration von in der Liste in
-Anhang 2 aufgeführten Stoffen, für die der spezifische Migrationsgrenzwert in
-Spalte 8 als «nicht nachweisbar» angegeben ist, und von nicht in der Liste aufgeführten, hinter einer funktionellen Barriere aus Kunststoff verwendeten Stoffen, für
-die Artikel 14 Absatz 1 Buchstabe b gelten und die nicht in nachweisbaren Mengen
-migrieren sollten.
-41
+45
 
 817.023.21
-
-2.5.3
 
 Lebensmittel und Gebrauchsgegenstände
 
-Kombination der unter Ziffer 2.5.1 und 2.5.2 genannten
-Korrekturfaktoren
-
-Die unter Ziffer 2.5.1 und 2.5.2 beschriebenen Korrekturfaktoren können bei der
-Migration von Stoffen, auf die der FRF bei Durchführung der Prüfung in Lebensmittelsimulans D2 anwendbar ist, durch Multiplikation beider Faktoren kombiniert
-werden. Der angewandte Höchstfaktor darf 5 nicht übersteigen.
-
-42
-
-Bedarfsgegenständeverordnung
-
-817.023.21
 Anhang 5
 (Art. 20 Bst. a Ziff. 3)
 
@@ -2763,6 +2889,9 @@ Diese Dokumentation des Qualitätssicherungssystems muss eine einheitliche Ausle
 von Qualitätsprogrammen, Plänen, Handbüchern, Aufzeichnungen und Massnahmen
 zur Gewährleistung der Rückverfolgbarkeit – ermöglichen.
 Sie umfasst insbesondere:
+
+46
+
 a.
 
 ein Handbuch zur Qualitätsstrategie mit einer klaren Definition der Qualitätsziele des Recyclers und Angaben zur Organisation des Unternehmens,
@@ -2788,13 +2917,9 @@ d.
 Angaben zu den Methoden zur Überwachung der Wirksamkeit des Qualitätssicherungssystems, insbesondere der Eignung des Systems zur Sicherstellung der angestrebten Qualität des recycelten Kunststoffs, einschliesslich
 der Kontrolle nichtkonformer Produkte;
 
-43
+Bedarfsgegenständeverordnung
 
 817.023.21
-
-44
-
-Lebensmittel und Gebrauchsgegenstände
 
 e.
 
@@ -2806,9 +2931,11 @@ f.
 
 Angaben zu den verwendeten Dokumentationsinstrumenten.
 
+47
+
 817.023.21
 
-Bedarfsgegenständeverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 6
 (Art. 24 Abs. 1 und 3)
@@ -2875,13 +3002,13 @@ als 1 Prozent (m/m)
 – Sorbit
 – Tetraethylenglykol
 – Triethylenglykol
-45
+48
 
 817.023.21
 
-Bezeichnung
+Bedarfsgegenständeverordnung
 
-Lebensmittel und Gebrauchsgegenstände
+Bezeichnung
 
 Einschränkungen
 
@@ -2920,13 +3047,13 @@ Stärkemehl
 – Calciumcarbonat, Magnesiumcarbonat,
 Calciumchlorid, Magnesiumchlorid
 
-46
+49
 
 817.023.21
 
-Bedarfsgegenständeverordnung
-
 Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
 
 Einschränkungen
 
@@ -2967,16 +3094,16 @@ angegeben) vorhanden sein.
 – Alkyl-(C8-C18)sulfonat, Natriumsalz
 – Dioctylsulfosuccinat, Natriumsalz
 – Distearat des Di-hydroxyethyldiethylentriamin-monoacetats
+50
 
 Nicht mehr als 0,05 mg/dm2 der
 unbeschichteten Folie
-47
 
 817.023.21
 
-Bezeichnung
+Bedarfsgegenständeverordnung
 
-Lebensmittel und Gebrauchsgegenstände
+Bezeichnung
 
 Einschränkungen
 
@@ -3015,13 +3142,13 @@ Ethylendiaminbasis
 c. Polyamid-Epichlorhydrinharze auf Basis von Adipinsäure, Diethylentriamin
 und Epichlorhydrin oder einem Gemisch von Epichlorhydrin und Ammoniak
 
-48
+51
 
 817.023.21
 
-Bedarfsgegenständeverordnung
-
 Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
 
 Einschränkungen
 
@@ -3041,19 +3168,18 @@ Aminomethylsulfonsäure, Sulfanilsäure,
 Butanol, Diaminobutan, Diaminodiethylamin, Diaminodipropylamin, Diaminopropan, Diethylentriamin, Triethylentetramin,
 Natriumsulfit, Methanol, Ethanol, Guanidin, Tetraethylenpentamin
 Vierte Gruppe
+– Reaktionsprodukte von aminierten Speiseölen und Polyethylenoxid
+– Laurylsulfat des Monoethanolamins
+
+52
 
 Die Gesamtmenge der Substanzen
 darf 0,01 mg/dm2 der unbeschichteten
 Folie nicht überschreiten.
 
-– Reaktionsprodukte von aminierten Speiseölen und Polyethylenoxid
-– Laurylsulfat des Monoethanolamins
-
-49
-
 817.023.21
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenständeverordnung
 
 Anhang 7
 (Art. 24 Abs. 2)
@@ -3104,13 +3230,13 @@ Cellulosenitrat beschichtet sind
 
 – Kasein
 
-50
+53
 
 817.023.21
 
-Bedarfsgegenständeverordnung
-
 Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
 
 Einschränkungen
 
@@ -3132,20 +3258,20 @@ seine Kondensationsprodukte mit Polyglycerin, Adipinsäure, Zitronensäure, Male
 Verankerungsmittel)
 3. Weichmacher
 
-Die Gesamtmenge der Substanzen darf
-6 mg/dm2 des Lacks auf der Berührungsfläche mit den Lebensmitteln nicht überschreiten.
-
 – Acetyltributylcitrat
 – Acetyl-tri-(2-ethylhexyl)citrat
 – Diisobutyladipat
 
-51
+54
+
+Die Gesamtmenge der Substanzen darf
+6 mg/dm2 des Lacks auf der Berührungsfläche mit den Lebensmitteln nicht überschreiten.
 
 817.023.21
 
-Bezeichnung
+Bedarfsgegenständeverordnung
 
-Lebensmittel und Gebrauchsgegenstände
+Bezeichnung
 
 Einschränkungen
 
@@ -3191,11 +3317,11 @@ Mengen beziehen sich jedoch auf die
 unbeschichtete Zellglasfolie einschliesslich des Lacks auf der Berührungsfläche
 mit den Lebensmitteln)
 
-52
+55
 
 817.023.21
 
-Bedarfsgegenständeverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 Bezeichnung
 
@@ -3240,11 +3366,11 @@ auf der Berührungsfläche mit den Lebensmitteln
 Nicht mehr als 0,2 mg/dm2 des Lacks auf
 der Berührungsfläche mit den Lebensmitteln
 
-53
+56
 
 817.023.21
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenständeverordnung
 
 Bezeichnung
 
@@ -3286,14 +3412,14 @@ Die Gesamtmenge der Substanzen darf
 – Tetrahydrofuran
 – Toluol
 
-54
-
 Nicht mehr als 0,2 mg/dm2 des Lacks auf
 der Berührungsfläche mit den Lebensmitteln
 
+57
+
 817.023.21
 
-Bedarfsgegenständeverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 8
 (Art. 26 Abs. 1)
@@ -3342,68 +3468,80 @@ Cadmium
 
 2.
 
+58
+
 Besteht ein Gegenstand aus einem Behälter und einem Deckel, so werden
 diese unter den gleichen Bedingungen geprüft. Die Summe der beiden Bleiund Cadmiumlässigkeitswerte wird auf die Fläche (Abs. 1 Bst. a) oder das
 Volumen (Abs. 1 Bst. b und c) des Behälters allein bezogen. Für die Beurteilung gelten die Grenzwerte in mg/dm2 oder mg/l, wie sie in Absatz 1 für den
 entsprechenden Behälter festgelegt sind.
 
-55
+817.023.21
+
+Bedarfsgegenständeverordnung
+
+Anhang 933
+(Art. 32 Abs. 1)
+
+Liste der zulässigen Stoffe für die Herstellung von
+Bedarfsgegenständen aus Silikon und Anforderungen
+an diese Stoffe34
+
+33
+34
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 23. Okt. 2019, in Kraft seit
+1. Dez. 2019 (AS 2019 3371).
+Die Liste der zulässigen Stoffe für die Herstellung von Bedarfsgegenständen aus Silikon
+und die Anforderungen an diese Stoffe werden nicht in der AS veröffentlicht (Veröffentlichung durch Verweis gemäss Art. 5 des Publikationsgesetzes vom 18. Juni 2004,
+SR 170.512). Sie ist beim BLV, Schwarzenburgstrasse 155, 3003 Bern, erhältlich. Sie
+kann auch im Internet abgerufen werden unter: www.blv.admin.ch/verpackungen
+
+59
 
 817.023.21
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 9
-(Art. 32 Abs. 1)
+Anhang 1035
+(Art. 35 Abs. 1)
 
 Liste der zulässigen Stoffe für die Herstellung von
-Bedarfsgegenständen aus Silikon und Anforderungen an diese
-Stoffe16
+Verpackungstinten und Anforderungen an diese Stoffe36
 
-16
+35
+36
 
-56
+60
 
-In der AS nicht veröffentlicht. Die Liste, die zugehörigen Anforderungen und die Vorschriften zur Prüfung der Einhaltung von Migrationsgrenzwerten sind beim BLV, 3003
-Bern erhältlich. Sie werden auf der Internetseite des BLV unter folgender Adresse veröffentlicht: www.blv.admin.ch/verpackungen
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 23. Okt. 2019, in Kraft seit
+1. Dez. 2019 (AS 2019 3371).
+Die Liste der zulässigen Stoffe für die Herstellung von Verpackungstinten und die Anforderungen an diese Stoffe werden nicht in der AS veröffentlicht (Veröffentlichung
+durch Verweis gemäss Art. 5 des Publikationsgesetzes vom 18. Juni 2004, SR 170.512).
+Sie ist beim BLV, Schwarzenburgstrasse 155, 3003 Bern, erhältlich. Sie kann auch im Internet abgerufen werden unter: www.blv.admin.ch/verpackungen
 
 Bedarfsgegenständeverordnung
 
 817.023.21
-Anhang 10
-(Art. 35 Abs. 1)
-
-Liste der zulässigen Stoffe für die Herstellung von Druckfarben
-und Anforderungen an diese Stoffe17
-
-17
-
-In der AS nicht veröffentlicht. Die Liste und die zugehörigen Anforderungen sind beim
-BLV, 3003 Bern erhältlich. Sie werden auf der Internetseite des BLV unter folgender
-Adresse veröffentlicht: www.blv.admin.ch/verpackungen
-
-57
-
-817.023.21
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 11
 (Art. 38 Abs. 3 Bst. b)
 
 Symbol «NICHT ESSBAR»
 
-58
-
-Bedarfsgegenständeverordnung
+61
 
 817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 12
 (Art. 39 Abs. 2)
 
 Konformitätserklärung für aktive und intelligente
 Bedarfsgegenstände
 Die in Artikel 39 Absatz 2 genannte schriftliche Erklärung enthält folgende Angaben:
+
+62
+
 a.
 
 Identität und Adresse der verantwortlichen Person, die die Konformitätserklärung ausstellt;
@@ -3453,12 +3591,11 @@ dem Lebensmittel,
 3. Verhältnis der mit Lebensmitteln in Berührung kommenden Fläche zum
 Volumen, anhand dessen die Konformität des Bedarfsgegenstands festgestellt wird;
 
-59
+Bedarfsgegenständeverordnung
 
-817.023.21
 j.
 
-Lebensmittel und Gebrauchsgegenstände
+817.023.21
 
 bei Verwendung einer funktionellen Barriere: Bestätigung, dass die aktiven
 oder intelligenten Bedarfsgegenstände Artikel 37 Absatz 1 Buchstabe c genügen; die Migration des Stoffes in Lebensmittel oder Lebensmittelsimulanzien darf mit statistischer Gewissheit durch eine Analysemethode bei einer
@@ -3474,4 +3611,150 @@ oder der für die Herstellung der Bestandteile bestimmten Stoffe ermöglichen, a
 sie sich bezieht, und ist erneut abzugeben, wenn wesentliche Änderungen in der
 Produktion Veränderungen bei der Migration bewirken oder wenn neue wissenschaftliche Erkenntnisse vorliegen.
 
-60
+63
+
+817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 1337
+(Art. 40b Abs. 1)
+
+Besondere Anforderungen für Lacke und Beschichtungen
+1.
+
+BADGE, BFDGE und NOGE
+
+1.1
+
+Spezifischer Migrationsgrenzwert für 2,2-Bis(4-hydroxyphenyl)propan-bis(2,3-epoxypropyl)ether (BADGE) und einige seiner Derivate, bei lackierten
+oder mit einer Oberflächenbeschichtung versehenen Bedarfsgegenständen:
+a. Die Summe der Migrationswerte folgender Stoffe:
+1. BADGE
+(CAS-Nr. 1675-54-3)
+2. BADGE.H2O
+(CAS-Nr. 76002-91-0)
+3. BADGE.2H2O
+(CAS-Nr. 5581-32-8)
+darf folgende Höchstwerte nicht übersteigen:
+– 9 mg/kg in Lebensmitteln oder Lebensmittelsimulanzien oder
+– 9 mg/6 dm2 gemäss den Fällen unter Ziffer 2.1 in Anhang 4.
+b.
+
+Die Summe der Migrationswerte folgender Stoffe:
+1. BADGE.HCl
+(CAS-Nr. 13836-48-1)
+2. BADGE.2HCl
+(CAS-Nr. 4809-35-2)
+(CAS-Nr. 227947-06-0)
+3. BADGE.H2O.HCl
+darf folgende Höchstwerte nicht übersteigen:
+– 1 mg/kg in Lebensmitteln oder Lebensmittelsimulanzien oder
+– 1 mg/6 dm2 gemäss den Fällen unter Ziffer 2.1 in Anhang 4.
+
+1.2
+
+Die Verwendung oder das Vorhandensein von Novolac-Glycidylether
+(NOGE), einschliesslich Bis(4-hydroxyphenyl)methan-bis-(2,3-epoxypropyl)ether (BFDGE, CAS-Nr. 39817-09-9), sind bei der Herstellung von Bedarfsgegenständen verboten.
+
+1.3
+
+Die Anforderungen gemäss den Ziffern 1.1 und 1.2 gelten nicht für Behälter
+und Lagertanks mit einem Fassungsvermögen von über 10 000 Litern sowie
+für sämtliche zu ihnen gehörenden oder mit ihnen verbundenen Rohrleitungen, die mit speziellen Beschichtungen («heavy-duty coatings») ausgekleidet sind.
+
+2.
+
+2,2-Bis(4-hydroxyphenyl)propan (BPA)
+
+2.1
+
+Die Menge an 2,2-Bis-(4-hydroxyphenyl)propan (BPA, CAS-Nr. 80-05-7),
+die aus Lacken und Beschichtungen, die auf Bedarfsgegenstände aufgebracht werden, in oder auf Lebensmittel übergeht, darf einen spezifischen
+Migrationsgrenzwert von 0,05 mg BPA je Kilogramm Lebensmittel (mg/kg)
+nicht überschreiten.
+
+37
+
+64
+
+Eingefügt durch Ziff. II Abs. 1 der V des EDI vom 23. Okt. 2019, in Kraft seit
+1. Dez. 2019 (AS 2019 3371).
+
+Bedarfsgegenständeverordnung
+
+817.023.21
+
+2.2
+
+Abweichend von Ziffer 2.1 ist keine Migration von BPA aus Lacken und
+Beschichtungen zulässig, die auf Bedarfsgegenstände aufgebracht werden,
+die dazu bestimmt sind, mit den folgenden Lebensmitteln gemäss der Verordnung des EDI vom 16. Dezember 201638 über Lebensmittel für Personen
+mit besonderem Ernährungsbedarf in Berührung zu kommen: Säuglingsanfangsnahrung, Folgenahrung, Getreidebeikost, andere Beikost, Lebensmittel
+für besondere medizinische Zwecke, die für die Ernährungsanforderungen
+von Säuglingen und Kleinkindern entwickelt wurden, sowie Milchgetränke
+und gleichartige Erzeugnisse, die für Kleinkinder bestimmt sind.
+
+3.
+
+Für den Kontakt mit Trinkwasser bestimmte Lacke und
+Beschichtungen
+Abweichend von den Ziffern 1 und 2 dürfen Lacke und Beschichtungen, die
+für den Kontakt mit Trinkwasser bestimmt sind, ihre Bestandteile nicht in
+Mengen übertragen, die die Werte gemäss diesem Anhang geteilt durch 20
+(SMLWasser = SMLLebensmittel/20) übersteigen.
+
+38
+
+SR 817.022.104
+
+65
+
+817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 1439
+(Art. 40b Abs. 2)
+
+Konformitätserklärung für Lacke und Beschichtungen
+Die in Artikel 40b Absatz 2 genannte Konformitätserklärung enthält folgende Angaben:
+
+39
+
+66
+
+a.
+
+Identität und Adresse der verantwortlichen Person, die die Konformitätserklärung ausstellt;
+
+b.
+
+Identität und Adresse der verantwortlichen Person, die den beschichteten
+Bedarfsgegenstand herstellt oder einführt;
+
+c.
+
+Identität des lackierten oder beschichteten Bedarfsgegenstands;
+
+d.
+
+Datum der Erklärung;
+
+e.
+
+Bestätigung, dass die Lackierung oder die Beschichtung den einschlägigen
+Gesetzesvorschriften entspricht;
+
+f.
+
+Spezifikationen zur Verwendung des beschichteten Bedarfsgegenstands,
+z. B.:
+1. Art oder Arten von Lebensmitteln, die damit in Berührung kommen
+sollen,
+2. Dauer und Temperatur der Behandlung und der Lagerung bei Berührung mit Lebensmitteln,
+3. das höchste Verhältnis der mit Lebensmitteln in Berührung kommenden
+Fläche zum Volumen, anhand dessen die Konformität mit den gesetzlichen Anforderungen festgestellt wurde.
+
+Eingefügt durch Ziff. II Abs. 1 der V des EDI vom 23. Okt. 2019, in Kraft seit
+1. Dez. 2019 (AS 2019 3371).
