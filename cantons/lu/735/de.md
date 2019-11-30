@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/735/versions/3435/show_as_json"
+version: "2019-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/735/versions/3447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 07.03.1989 (Stand 01.01.2019)
+vom 07.03.1989 (Stand 01.12.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -907,14 +907,20 @@ beschliesst:
 
 <sup>2</sup> Gemeinwesen im Sinn von § 5 des Gesetzes über die Grundstückgewinnsteuer[^16] sind von der Abgabe befreit. \*
 
-<sup>3</sup> Sofern ein Mehrwert von mehr als 100 000 Franken anfällt, wird eine Mehrwertabgabe erhoben: \*
+<sup>3</sup> Bei der neuen und dauerhaften Zuweisung von Land in eine Bauzone (Einzonung) wird eine Mehrwertabgabe erhoben, sofern ein Mehrwert von mehr als 50 000 Franken anfällt. \*
 
-- a. bei der neuen und dauerhaften Zuweisung von Land in eine Bauzone (Einzonung),
-- b. bei der Umzonung von Land von einer Bauzone in eine andere Bauzonenart (Umzonung) in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht,
-- c. bei der Anpassung von Nutzungsvorschriften (Aufzonung) in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht,
-- d. beim Erlass oder bei der Änderung eines Bebauungsplanes.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
 
-<sup>4</sup> Einzonungen von weniger als 300 m² sind von der Abgabe befreit. \*
+<sup>3<sup>bis</sup></sup> Sofern ein Mehrwert von mehr als 100 000 Franken anfällt, wird eine Mehrwertabgabe erhoben: \*
+
+- a. bei der Umzonung von Land von einer Bauzone in eine andere Bauzonenart (Umzonung) in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht,
+- b. bei der Anpassung von Nutzungsvorschriften (Aufzonung) in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht,
+- c. beim Erlass oder bei der Änderung eines Bebauungsplanes.
+
+<sup>4</sup> … \*
 
 <sup>5</sup> Parzellierungen zur Umgehung der Abgabepflicht bleiben unbeachtlich. \*
 
@@ -2309,7 +2315,14 @@ K 1989 376 | G 1989 97
 | § 105 Abs. 1 | 19.06.2017 | 01.01.2018 | geändert | G 2017-104 |
 | § 105 Abs. 2 | 19.06.2017 | 01.01.2018 | geändert | G 2017-104 |
 | § 105 Abs. 3 | 19.06.2017 | 01.01.2018 | eingefügt | G 2017-104 |
+| § 105 Abs. 3 | 09.09.2019 | 01.12.2019 | geändert | G 2019-052 |
+| § 105 Abs. 3, a. | 09.09.2019 | 01.12.2019 | aufgehoben | G 2019-052 |
+| § 105 Abs. 3, b. | 09.09.2019 | 01.12.2019 | aufgehoben | G 2019-052 |
+| § 105 Abs. 3, c. | 09.09.2019 | 01.12.2019 | aufgehoben | G 2019-052 |
+| § 105 Abs. 3, d. | 09.09.2019 | 01.12.2019 | aufgehoben | G 2019-052 |
+| § 105 Abs. 3<sup>bis</sup> | 09.09.2019 | 01.12.2019 | eingefügt | G 2019-052 |
 | § 105 Abs. 4 | 19.06.2017 | 01.01.2018 | eingefügt | G 2017-104 |
+| § 105 Abs. 4 | 09.09.2019 | 01.12.2019 | aufgehoben | G 2019-052 |
 | § 105 Abs. 5 | 19.06.2017 | 01.01.2018 | eingefügt | G 2017-104 |
 | § 105a | 19.06.2017 | 01.01.2018 | eingefügt | G 2017-104 |
 | § 105b | 19.06.2017 | 01.01.2018 | eingefügt | G 2017-104 |
@@ -2889,6 +2902,13 @@ K 1989 376 | G 1989 97
 | 04.12.2017 | 01.01.2019 | § 163 | aufgehoben | G 2018-055 |
 | 04.12.2017 | 01.01.2019 | § 164 | aufgehoben | G 2018-055 |
 | 04.12.2017 | 01.01.2019 | § 165 | aufgehoben | G 2018-055 |
+| 09.09.2019 | 01.12.2019 | § 105 Abs. 3 | geändert | G 2019-052 |
+| 09.09.2019 | 01.12.2019 | § 105 Abs. 3, a. | aufgehoben | G 2019-052 |
+| 09.09.2019 | 01.12.2019 | § 105 Abs. 3, b. | aufgehoben | G 2019-052 |
+| 09.09.2019 | 01.12.2019 | § 105 Abs. 3, c. | aufgehoben | G 2019-052 |
+| 09.09.2019 | 01.12.2019 | § 105 Abs. 3, d. | aufgehoben | G 2019-052 |
+| 09.09.2019 | 01.12.2019 | § 105 Abs. 3<sup>bis</sup> | eingefügt | G 2019-052 |
+| 09.09.2019 | 01.12.2019 | § 105 Abs. 4 | aufgehoben | G 2019-052 |
 
 [^1]: GR 1986 725
 [^2]: SRL Nr. 150
