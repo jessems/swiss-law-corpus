@@ -3,161 +3,90 @@ jurisdiction: "VS"
 number: "822.103"
 title: "Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/97988/de"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.103/versions/2596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19219"
-format: "pdf"
+format: "lexwork"
 ---
 
 822.103
 
-Beschluss
-betreffend die Entschädigungen an die
-Mitglieder des Arbeitsgerichtes und der
-Kantonalen Schlichtungskommission für
-Streitigkeiten nach dem Bundesgesetz über
-die Gleichstellung
-vom 16.02.2011 (Stand 01.01.2011)
+Beschluss<br>betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung
+
+vom 16.02.2011 (Stand 01.12.2019)
 
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 34 des kantonalen Arbeitsgesetzes vom 16. November
-1966;
+
+eingesehen Artikel 34 des kantonalen Arbeitsgesetzes vom 16. November 1966;
+
 auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
+
 beschliesst:
-Art. 1
-Die Sitzungsgelder der Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz
-über die Gleichstellung (nachfolgend: Kommission) werden wie folgt festgesetzt:
-1
 
-a)
+###### Art. 1
 
-b)
+<sup>1</sup> Die Sitzungsgelder der Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung (nachfolgend: Kommission) werden wie folgt festgesetzt:
 
-Präsident:
-1.
-pro Tag (max .8 Stunden Sitzung)
-2.
-pro Halbtag (max. 4 Stunden)
-3.
-pro Stunde
-Beisitzer:
-1.
-pro Tag (max .8 Stunden Sitzung)
-2.
-pro Halbtag (max. 4 Stunden)
-3.
-pro Stunde
+- a) Präsident:
+  -  pro Tag (max .8 Stunden Sitzung)
+  -  pro Halbtag (max. 4 Stunden)
+  -  pro Stunde
+- b) Beisitzer:
+  -  pro Tag (max .8 Stunden Sitzung)
+  -  pro Halbtag (max. 4 Stunden)
+  -  pro Stunde
 
-Fr. 500
-Fr. 250
-Fr. 100
-Fr. 350
-Fr. 200
-Fr. 50
+<sup>2</sup> Die Mitglieder des Arbeitsgerichts und der Kommission werden zusätzlich für die Vorbereitung und das Studium der Dossiers sowie der Präsident für Korrektur und Unterschrift der Entscheide wie folgt entschädigt:
 
-* Änderungstabellen am Schluss des Erlasses
+- a) Präsident:
+  -  pro Tag
+  -  pro Halbtag
+- b) Beisitzer:
+  -  pro Tag
+  -  pro Halbtag
 
-1
+###### Art. 2
 
-822.103
-Die Mitglieder des Arbeitsgerichts und der Kommission werden zusätzlich
-für die Vorbereitung und das Studium der Dossiers sowie der Präsident für
-Korrektur und Unterschrift der Entscheide wie folgt entschädigt:
-2
+<sup>1</sup> Die Entschädigung für die Mahlzeit beträgt 25 Franken.
 
-a)
+<sup>2</sup> Die Mitglieder haben in der Regel Anspruch auf die Vergütung von Transportauslagen (SBB-Fahrkarte 2. Klasse).
 
-b)
+<sup>3</sup> Wenn die Umstände die Benützung des Privatfahrzeugs rechtfertigen, wird eine Kilometer-Entschädigung von 70 Rappen bezahlt.
 
-Präsident:
-1.
-pro Tag
-2.
-pro Halbtag
-Beisitzer:
-1.
-pro Tag
-2.
-pro Halbtag
+<sup>4</sup> Es werden nur die effektiven Kosten vergütet.
 
-Fr. 400
-Fr. 200
-Fr. 150
-Fr. 100
+###### Art. 3
 
-Art. 2
-1
+<sup>1</sup> Die Mitglieder des Arbeitsgerichts bekommen eine Informatikentschädigung von 600 Franken pro Jahr. \*
 
-Die Entschädigung für die Mahlzeit beträgt 25 Franken.
+<sup>2</sup> Die anderen Spesen (Porti, Telefon, Kopien etc.) werden gemäss effektiven Kosten vergütet. \*
 
-Die Mitglieder haben in der Regel Anspruch auf die Vergütung von Transportauslagen (SBB-Fahrkarte 2. Klasse).
-2
+###### Art. 4
 
-Wenn die Umstände die Benützung des Privatfahrzeugs rechtfertigen,
-wird eine Kilometer-Entschädigung von 70 Rappen bezahlt.
-3
+<sup>1</sup> Die Entschädigungen werden pro Trimester nach einer von der Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse erstellten Abrechnung ausbezahlt.
 
-4
+###### Art. 5
 
-Es werden nur die effektiven Kosten vergütet.
+<sup>1</sup> Der Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes vom 18. Februar 2011 wird aufgehoben.
 
-Art. 3
-Die anderen Spesen (Porti, Telefon, Kopien etc.) werden gemäss effektiven Kosten vergütet.
-1
+###### Art. 6
 
-Art. 4
-Die Entschädigungen werden pro Trimester nach einer von der Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse erstellten Abrechnung
-ausbezahlt.
-1
+<sup>1</sup> Der vorliegende Beschluss wird im Amtsblatt publiziert, um am 1. Januar 2011 in Kraft zu treten.
 
-Art. 5
-Der Beschluss betreffend die Entschädigungen an die Mitglieder des
-Arbeitsgerichtes vom 18. Februar 2011 wird aufgehoben.
-1
+CSW BO/Abl. 13/2011
 
-Art. 6
-Der vorliegende Beschluss wird im Amtsblatt publiziert, um am 1. Januar
-2011 in Kraft zu treten.
-1
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 16.02.2011 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 13/2011 |
+| 11.12.2019 | 01.12.2019 | Art. 3 Abs. 1 | geändert | RO/AGS 2020-001 |
+| 11.12.2019 | 01.12.2019 | Art. 3 Abs. 2 | eingefügt | RO/AGS 2020-001 |
 
-822.103
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.02.2011
-
-Inkrafttreten
-01.01.2011
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 13/2011
-
-3
-
-822.103
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-4
-
-Beschluss
-16.02.2011
-
-Inkrafttreten
-01.01.2011
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 13/2011
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 16.02.2011 | 01.01.2011 | Erstfassung | BO/Abl. 13/2011 |
+| Art. 3 Abs. 1 | 11.12.2019 | 01.12.2019 | geändert | RO/AGS 2020-001 |
+| Art. 3 Abs. 2 | 11.12.2019 | 01.12.2019 | eingefügt | RO/AGS 2020-001 |
