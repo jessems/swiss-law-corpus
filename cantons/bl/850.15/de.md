@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/1705/show_as_json"
+version: "2019-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/2510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kinder- und Jugendhilfe
 
-Vom 03.12.2013 (Stand 01.01.2017)
+Vom 03.12.2013 (Stand 01.12.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,8 @@ beschliesst:
 
 - a. die Anerkennung von Wohnheimen und von Pflegefamilien;
 - b. die Beiträge an die Kosten von Kindern und Jugendlichen in Wohnheimen und in Pflegefamilien;
-- c. die Kostenbeteiligung der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 Sozialhilfegesetz weiterhin Anspruch auf Beiträge haben.
+- c. \* die Kostenbeteiligung der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Abs. 3 Sozialhilfegesetz weiterhin Anspruch auf Beiträge haben;
+- d. \* die Ausgestaltung von Leistungsvereinbarungen im Bereich der Familienpflege.
 
 # 1 Anerkennung von Wohnheimen
 
@@ -50,7 +51,9 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt) entscheidet über die Anerkennungsgesuche.
 
-<sup>2</sup> Vor einem Anerkennungsentscheid ist zu § 2 Absatz 1 Buchstabe e die Stellungnahme der Kommission «Ergänzende Hilfen zur Erziehung» Basel-Stadt und Basel-Landschaft einzuholen. \*
+<sup>2</sup> Vor einem Anerkennungsentscheid ist bezüglich des Bedarfs im Sinne von § 2 Abs. 1 Bst. e die Stellungnahme der Kommission «Ergänzende Hilfen zur Erziehung» Basel-Stadt und Basel-Landschaft einzuholen. \*
+
+<sup>2<sup>bis</sup></sup> Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden werden. \*
 
 <sup>3</sup> Das Amt unterstellt anerkannte Wohnheime, welche die Voraussetzungen der Interkantonalen Vereinbarung vom 13. Dezember 2002[^3] für soziale Einrichtungen (kurz: IVSE) erfüllen, dieser Vereinbarung.
 
@@ -93,7 +96,7 @@ beschliesst:
 
 <sup>2</sup> Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen gemäss § 7 Absatz 1 Buchstabe b und Absatz 2 erfüllt sind, wobei ausländische Heime im Besitze einer Betriebsbewilligung des Standortlandes und für die Unterbringung die Voraussetzungen gemäss Art. 2a Absatz 1 Buchstaben a und b der Verordnung vom 19. Oktober 1977[^4] über die Aufnahme von Pflegekindern erfüllt sein müssen. \*
 
-<sup>3</sup> Die Kindesschutzbehörde oder die indizierende Stelle muss den Nachweis erbringen, dass kein geeigneter Platz in einem anerkannten kantonalen oder ausserkantonalen Wohnheim zur Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird.
+<sup>3</sup> Die Kindesschutzbehörde oder die indizierende Stelle muss im Rahmen des Gesuchs um Anerkennung den Nachweis erbringen, dass kein geeigneter Platz in einem anerkannten kantonalen oder ausserkantonalen Wohnheim zur Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird und dass die Bedingungen gemäss Abs. 2 erfüllt sind. \*
 
 <sup>4</sup> Das Amt entscheidet über die Anerkennung.
 
@@ -131,7 +134,10 @@ beschliesst:
 
 ###### § 11 Anerkennung als Fachpflegefamilie
 
-<sup>1</sup> Eine anerkannte Pflegefamilie für ein bestimmtes Pflegekind kann als Fachpflegefamilie für das Pflegekind anerkannt werden, wenn sie die besondere Fachlichkeit, eine entsprechende Ausbildung sowie eine kontinuierliche Fortbildung nachweisen kann.
+<sup>1</sup> Eine anerkannte Pflegefamilie für ein bestimmtes Pflegekind kann als Fachpflegefamilie für das Pflegekind anerkannt werden, wenn sie: \*
+
+- a. \* eine besondere Fachlichkeit mit einer entsprechenden Ausbildung sowie eine kontinuierliche Fortbildung nachweisen kann und sich fachlich im Hinblick auf die spezifischen Bedürfnisse des Pflegekindes begleiten lässt oder
+- b. \* eine Grundbildung im Bereich Pflegekinderhilfe sowie eine kontinuierliche Fortbildung nachweisen kann und sich fachlich im Hinblick auf die spezifischen Bedürfnisse des Pflegekindes begleiten lässt.
 
 ###### § 12 Anerkennung als Pflegefamilie für Kriseninterventionen
 
@@ -151,19 +157,27 @@ beschliesst:
 
 <sup>2</sup> Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden werden.
 
+###### § 13a \* Leistungsvereinbarungen
+
+<sup>1</sup> Der Kanton kann mit Dienstleistungsanbietern in der Familienpflege Leistungsvereinbarungen zur Vermittlung von Plätzen in Pflegefamilien und deren Begleitung sowie für die Aus- und Weiterbildung von Pflegefamilien abschliessen.
+
+<sup>2</sup> Das Amt ist für den Abschluss der Leistungsvereinbarungen zuständig.
+
 # 3 Beiträge an Unterbringungen
 
 # 3.1 In Wohnheimen
 
 ###### § 14 Beiträge (§ 28 Abs. 1 Buchst. a, § 28 Abs. 2 SHG)
 
-<sup>1</sup> Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen oder benachbarten ausländischen Wohnheimen, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist.
+<sup>1</sup> Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen oder benachbarten ausländischen Wohnheimen und dezentralen sozialpädagogischen Angeboten anerkannter Heime, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist. \*
 
 <sup>2</sup> Beiträge an ausserkantonale Unterbringungen werden nur ausgerichtet, wenn der Nachweis erbracht ist, dass innerkantonal kein geeigneter Platz in einem anerkannten Wohnheim zur Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird.
 
 <sup>3</sup> Beiträge an die Aufenthalts- und Betreuungskosten in ausserkantonalen Wohnheimen werden ausgerichtet, wenn Angebot und Kosten eines geeigneten Platzes im interkantonalen Vergleich angemessen sind.
 
-<sup>4</sup> Er gewährt Beiträge an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in dezentralen, sozialpädagogischen Zusatzangeboten anerkannter Heime, sofern die Angebote gemäss den Regelungen des Bundesamtes für Justiz als beitragsberechtigt anerkannt sind.
+<sup>4</sup> … \*
+
+<sup>5</sup> Der Beitrag wird für den Eintritts- und Austrittsmonat abhängig vom Eintritts- bzw. Austrittsdatum anteilsmässig ausgerichtet. \*
 
 ###### § 15 Gesuch
 
@@ -195,13 +209,13 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 - b. bei Dauerpflege CHF 2'560 für ein Pflegekind pro Monat;
 - c. bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 85 für ein Pflegekind pro Tag.
 
-<sup>4</sup> In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen von den Höchstbeträgen gemäss Absätzen 2 und 3 abgewichen werden.
+<sup>4</sup> In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen sowie in Härtefällen bei allen Unterbringungen von den Höchstbeträgen gemäss Abs. 2 und 3 bis zu einer maximalen Höhe von CHF 7500.– für ein Pflegekind pro Monat abgewichen werden. \*
 
-<sup>5</sup> Bei Wochenpflege und Dauerpflege wird der Beitrag für den Eintritts- und Austrittsmonat abhängig vom Eintritts- und Austrittsdatum anteilsmässig ausgerichtet. \*
+<sup>5</sup> Bei Wochenpflege und Dauerpflege wird der Beitrag für den Eintritts- und Austrittsmonat abhängig vom Eintritts- bzw. Austrittsdatum anteilsmässig ausgerichtet. \*
 
 <sup>6</sup> Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 96 für ein Pflegekind pro Tag. Er wird höchstens während 90 Tagen ausgerichtet.
 
-<sup>7</sup> Die Beträge gemäss Absätze 2, 3, 4 und 6 beinhalten pauschalierte Auslagen für Unterkunft, Verpflegung und Kleidung von CHF 1070 pro Monat bei Dauerpflege und Wochenpflege bzw. CHF 35.70 pro Tag bei Kriseninterventionen und regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege.
+<sup>7</sup> Die Beträge gemäss Abs. 2, 3, 4 und 6 beinhalten pauschalierte Auslagen für Unterkunft und Verpflegung sowie Kleidung (in Ergänzung zur Herkunftsfamilie) von CHF 1070.– pro Monat bei Dauerpflege und Wochenpflege bzw. CHF 35.70 pro Tag bei Kriseninterventionen und regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege. \*
 
 <sup>8</sup> Hat ein Pflegekind Anspruch auf Hilflosenentschädigung bzw. Intensivpflegezuschlag, werden diese Leistungen für die Aufenthaltstage in der Pflegefamilie zusätzlich an die Pflegefamilie ausgerichtet.
 
@@ -211,7 +225,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>2</sup> Liegt eine unselbständige Tätigkeit im Sinne der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung vor, ist der Kanton AHV-rechtlicher Arbeitgeber. Vorbehalten sind Anstellungen von Pflegeeltern bei einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung. Diesfalls besteht ausschliesslich ein Arbeitsverhältnis mit dieser Organisation.
 
-<sup>3</sup> Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sowie die Entschädigungen sind in der Verordnung vom 12. März 2013[^7] über die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen.
+<sup>3</sup> Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sind in der Verordnung vom 12. März 2013[^7] über die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen. \*
 
 <sup>4</sup> Es erfolgt keine Anstellung im Sinne des Personalgesetzes. Für personalrechtliche Fragen gilt das Obligationenrecht.
 
@@ -229,7 +243,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 ###### § 21 Ausrichtung
 
-<sup>1</sup> Der Beitrag wird monatlich an die Pflegeeltern ausgerichtet.
+<sup>1</sup> Der Beitrag wird monatlich an die Pflegeeltern oder, bei Anstellung der Pflegeeltern bei einem Dienstleistungsanbieter im Bereich der Familienpflege, an diesen ausgerichtet. \*
 
 ###### § 22 Administration und Auszahlung der Beiträge
 
@@ -264,7 +278,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 - b. die Beratungsstelle der Stiftung Mosaik;
 - c. die Sozialberatung der Birmann-Stiftung;
 - d. die Kinder- und Jugendpsychiatrie im Falle einer kinder- und jugendpsychiatrischen Indikation;
-- e. der Schulpsychologische Dienst im Falle einer sonderschulischen Indikation;
+- e. \* …
 - f. das Amt für tageweise Aufenthalte behinderter Kinder und Jugendlichen zur Entlastung der Erziehungsberechtigten, auf Antrag derselben.
 
 <sup>2</sup> Gemeinden und Kindesschutzbehörden können an Stelle eines Sozialdienstes geeignete Personen mit der fachlichen Indikationsstellung und Fallbegleitung beauftragen. \*
@@ -294,6 +308,14 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 ###### § 27a \* Indikationsstellung und kindesschutzrechtliche Anordnung im Zusammenhang mit schulischen Massnahmen
 
 <sup>1</sup> Sind zusätzlich zur Fremdunterbringung von Kindern und Jugendlichen möglicherweise schulische Massnahmen indiziert, sind vor dem Entscheid über die Unterbringung angemessene, insbesondere auch integrative schulische Massnahmen unter Beiziehung der zuständigen Fachstelle zu prüfen.
+
+###### § 27b \* Begleitung von Fremdunterbringungen
+
+<sup>1</sup> Die anordnende oder indizierende Stelle begleitet die Fremdunterbringung bis zu deren Beendigung.
+
+<sup>2</sup> Sie kann eine geeignete Person mit der Begleitung der Fremdunterbringung beauftragen.
+
+<sup>3</sup> Geeignet ist eine Person, wenn sie die Voraussetzungen gemäss § 25 Abs. 3 erfüllt.
 
 # 4 Kostenbeteiligung
 
@@ -486,20 +508,58 @@ GS 38.0318
 | 20.12.2016 | 01.01.2017 | § 25 Abs. 2 | eingefügt | GS 2016.084 |
 | 20.12.2016 | 01.01.2017 | § 25 Abs. 3 | eingefügt | GS 2016.084 |
 | 20.12.2016 | 01.01.2017 | § 37 Abs. 2<sup>bis</sup> | geändert | GS 2016.084 |
+| 26.11.2019 | 01.12.2019 | § 1 Abs. 2, Bst. c. | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 1 Abs. 2, Bst. d. | eingefügt | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 3 Abs. 2 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 3 Abs. 2<sup>bis</sup> | eingefügt | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 8 Abs. 3 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 11 Abs. 1 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 11 Abs. 1, Bst. a. | eingefügt | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 11 Abs. 1, Bst. b. | eingefügt | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 13a | eingefügt | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 14 Abs. 1 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 14 Abs. 4 | aufgehoben | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 14 Abs. 5 | eingefügt | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 17 Abs. 4 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 17 Abs. 5 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 17 Abs. 7 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 18 Abs. 3 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 21 Abs. 1 | geändert | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 25 Abs. 1, Bst. e. | aufgehoben | GS 2019.068 |
+| 26.11.2019 | 01.12.2019 | § 27b | eingefügt | GS 2019.068 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 03.12.2013 | 01.01.2014 | Erstfassung | GS 38.0318 |
+| § 1 Abs. 2, Bst. c. | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 1 Abs. 2, Bst. d. | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
 | § 3 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
+| § 3 Abs. 2 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 3 Abs. 2<sup>bis</sup> | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
 | § 8 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
 | § 8 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
+| § 8 Abs. 3 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 11 Abs. 1 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 11 Abs. 1, Bst. a. | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
+| § 11 Abs. 1, Bst. b. | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
+| § 13a | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
+| § 14 Abs. 1 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 14 Abs. 4 | 26.11.2019 | 01.12.2019 | aufgehoben | GS 2019.068 |
+| § 14 Abs. 5 | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
+| § 17 Abs. 4 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
 | § 17 Abs. 5 | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
+| § 17 Abs. 5 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 17 Abs. 7 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 18 Abs. 3 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
+| § 21 Abs. 1 | 26.11.2019 | 01.12.2019 | geändert | GS 2019.068 |
 | § 25 Abs. 1, Bst. a<sup>bis</sup>. | 20.12.2016 | 01.01.2017 | eingefügt | GS 2016.084 |
+| § 25 Abs. 1, Bst. e. | 26.11.2019 | 01.12.2019 | aufgehoben | GS 2019.068 |
 | § 25 Abs. 2 | 20.12.2016 | 01.01.2017 | eingefügt | GS 2016.084 |
 | § 25 Abs. 3 | 20.12.2016 | 01.01.2017 | eingefügt | GS 2016.084 |
 | § 27a | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
+| § 27b | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.068 |
 | § 28 | 30.06.2015 | 01.08.2015 | Titel geändert | GS 2015.043 |
 | § 28 Abs. 1<sup>bis</sup> | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
 | § 28 Abs. 5 | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
