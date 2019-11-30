@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.200"
 title: "Heilmittelverordnung"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/99236/fr"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/244130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19416"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordonnance
 sur les produits thérapeutiques
-du 04.03.2009 (état 01.05.2018)
+du 04.03.2009 (état 01.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les produits thérapeutiques du 15 décembre 2000 et
@@ -29,7 +29,7 @@ Art. 1
 
 Buts et principes
 
-La présente ordonnance a pour but de préciser et de compléter les dispositions de la loi sur la santé concernant le contrôle et la mise dans le com merce des produits thérapeutiques afin de protéger la santé des patients et
+La présente ordonnance a pour but de préciser et de compléter les dispositions de la loi sur la santé concernant le contrôle et la mise dans le commerce des produits thérapeutiques afin de protéger la santé des patients et
 de la population.
 1
 
@@ -42,8 +42,8 @@ Art. 2
 
 Fabrication des médicaments
 
-La fabrication des médicaments selon une formule magistrale, une formule officinale ou selon une formule propre, en vertu de la loi fédérale, est
-soumise à autorisation cantonale.
+La fabrication des médicaments selon une formule magistrale, une formule
+officinale ou selon une formule propre, en vertu de la loi fédérale, est soumise à autorisation cantonale.
 1
 
 * Tableaux des modifications à la fin du document
@@ -51,21 +51,22 @@ soumise à autorisation cantonale.
 1
 
 812.200
-S'agissant des pharmacies, l'autorisation d'exploitation permet la fabrication de médicaments selon une formule magistrale, une formule officinale
-ou selon une formule propre.
+S'agissant des pharmacies, l'autorisation d'exploitation permet la fabrication de médicaments selon une formule magistrale, une formule officinale ou
+selon une formule propre.
 2
 
-Les entreprises autres qu'une pharmacie publique, une pharmacie d'hôpital ou une droguerie, doivent posséder une autorisation délivrée par l'institut suisse des produits thérapeutiques (ci-après: Swissmedic).
+Les entreprises autres qu'une pharmacie publique, une pharmacie d'hôpital
+ou une droguerie, doivent posséder une autorisation délivrée par l'institut
+suisse des produits thérapeutiques (ci-après: Swissmedic).
 3
 
 Art. 3
 
 Principe
 
-Les fabricants, distributeurs et répartiteurs fournissent les produits thérapeutiques uniquement aux personnes et aux maisons qui possèdent une
-autorisation de les délivrer. Tous les médicaments distribués ou vendus
-doivent être autorisés par Swissmedic. Les produits thérapeutiques pour
-les essais cliniques et les spécialités de comptoir font exception.
+Les fabricants, distributeurs et répartiteurs fournissent les produits thérapeutiques uniquement aux personnes et aux maisons qui possèdent une autorisation de les délivrer. Tous les médicaments distribués ou vendus
+doivent être autorisés par Swissmedic. Les produits thérapeutiques pour les
+essais cliniques et les spécialités de comptoir font exception.
 1
 
 3 Remise de produits thérapeutiques
@@ -96,9 +97,8 @@ Les spécialités pharmaceutiques doivent être remises au public dans leur
 emballage original.
 2
 
-Aucune autorisation ne sera accordée pour les spécialités de comptoir visées à l'article 6 dont Swissmedic a refusé l'autorisation, a proposé aux
-cantons d'interdire la vente ou a imposé la radiation. La prescription d'une
-telle spécialité par un médecin n'échappe pas à cette règle.
+Aucune autorisation ne sera accordée pour les spécialités de comptoir visées à l'article 6 dont Swissmedic a refusé l'autorisation, a proposé aux cantons d'interdire la vente ou a imposé la radiation. La prescription d'une telle
+spécialité par un médecin n'échappe pas à cette règle.
 3
 
 2
@@ -112,9 +112,9 @@ Les spécialités de comptoir que le pharmacien ou le droguiste fabrique luimêm
 fabrication et remise conformément aux directives du Département.
 1
 
-Sont dispensées d'une autorisation au sens de l'alinéa 1, les spécialités
-de comptoir qui sont conformes à une monographie spéciale de la Pharmacopée ou encore d'une autre pharmacopée ou d'un formularium reconnus
-par Swissmedic et qui sont destinés à être remis aux clients de l'établissement.
+Sont dispensées d'une autorisation au sens de l'alinéa 1, les spécialités de
+comptoir qui sont conformes à une monographie spéciale de la Pharmacopée ou encore d'une autre pharmacopée ou d'un formularium reconnus par
+Swissmedic et qui sont destinés à être remis aux clients de l'établissement.
 2
 
 3.2 Pharmacies publiques
@@ -122,8 +122,8 @@ Art. 7
 
 Autorisation d'exploiter une pharmacie - Conditions personnelles
 
-Le Département délivre l'autorisation d'exploiter une pharmacie lorsque
-les conditions suivantes sont remplies:
+Le Département délivre l'autorisation d'exploiter une pharmacie lorsque les
+conditions suivantes sont remplies:
 1
 
 a)
@@ -137,8 +137,7 @@ Lorsque plusieurs personnes sont responsables d'une même pharmacie,
 chacune d'elles doit satisfaire aux conditions personnelles liées à l'autorisation d'exploitation.
 2
 
-Lorsqu'un pharmacien exploite plusieurs officines, il est tenu d'exercer
-personnellement dans chacune d'elle et ne peut les ouvrir qu'alternativement.
+Lorsqu'un pharmacien exploite plusieurs officines, il est tenu d'exercer personnellement dans chacune d'elle et ne peut les ouvrir qu'alternativement.
 3
 
 Pour le surplus, la pharmacie doit répondre aux directives établies par le
@@ -150,18 +149,17 @@ Art. 8
 
 Présence
 
-Le ou les pharmaciens responsables assument personnellement l'exploitation de la pharmacie. A cet effet, ils doivent être présents aux heures
-d'ouverture.
+Le ou les pharmaciens responsables assument personnellement l'exploitation de la pharmacie. A cet effet, ils doivent être présents aux heures d'ouverture.
 1
 
-3
-
-812.200
 Si un pharmacien n'est pas toujours présent, il lui incombe de désigner un
 pharmacien remplaçant autorisé à pratiquer pour assumer la responsabilité
 de la pharmacie durant ses absences.
 2
 
+3
+
+812.200
 Pour le surplus, le ou les pharmaciens responsables doivent respecter les
 directives en la matière établies par le Département, la Société valaisanne
 de pharmacie entendue.
@@ -175,9 +173,10 @@ Le personnel de la pharmacie travaille sous la surveillance du pharmacien
 et ne doit être occupé qu'à des tâches correspondant à sa formation.
 1
 
-Le ou les pharmaciens responsables d'une pharmacie répondent de
-toutes les erreurs et fautes qui s'y commettent. Le droit du pharmacien responsable de se retourner contre les personnes effectivement en faute ainsi
-que les dispositions des lois pénales sont réservés.
+Le ou les pharmaciens responsables d'une pharmacie répondent de toutes
+les erreurs et fautes qui s'y commettent. Le droit du pharmacien responsable
+de se retourner contre les personnes effectivement en faute ainsi que les
+dispositions des lois pénales sont réservés.
 2
 
 Art. 10
@@ -198,22 +197,19 @@ e)
 
 f)
 
-4
-
 s'assurer de la qualité de tous les produits thérapeutiques qu'il délivre
 au public, les défauts constatés devant être annoncés sans délai au
 pharmacien cantonal et à l'entreprise qui les distribue;
-participer à la collecte et à l'élimination des produits thérapeutiques
-périmés ou altérés;
+participer à la collecte et à l'élimination des produits thérapeutiques périmés ou altérés;
 valider personnellement l'exécution des ordonnances médicales et la
 récepture des préparations magistrales;
 s'assurer de l'utilisation adéquate des médicaments qu'il met dans le
-commerce, notamment par une information appropriée des personnes concernées;
+commerce, notamment par une information appropriée des personnes
+concernées;
 contribuer à la lutte contre l'usage inadéquat et dangereux des médicaments, au besoin en informant le Département, les dispositions sur
 le secret professionnel étant réservées;
-contribuer à l'optimalisation de la qualité et du coût des pharmacothé rapies.
+contribuer à l'optimalisation de la qualité et du coût des pharmacothérapies.
 
-812.200
 Art. 11
 
 Service de garde
@@ -222,14 +218,70 @@ Le nom, l'adresse et le moyen d'atteindre la pharmacie de service doivent
 être affichés par toutes les pharmacies publiques participant au même service de garde.
 1
 
+4
+
+812.200
+Art. 11a * Domaine d'activité
+Seuls les pharmaciens titulaires d'un certificat de formation complémentaire en prise de sang et vaccination délivré par la Foederatio Pharmaceutica Helvetiae (FPH), ou un certificat jugé équivalent, sont habilités à vacciner
+et à effectuer des prises de sang.
+1
+
+Les pharmaciens sont habilités à prélever du sang provenant uniquement du système vasculaire capillaire par piqûre transcutanée.
+2
+
+Les pharmaciens sont habilités à effectuer certaines vaccinations qui
+sont définies par le département au moyen de directives.
+3
+
+4
+
+Conditions à la vaccination:
+
+a)
+
+b)
+c)
+
+la pharmacie doit être équipée d'un local approprié à l'activité de vaccination, disposant d'une isolation phonique et optique et dans lequel de
+strictes conditions d'hygiène sont observées;
+un processus adéquat à suivre en cas de situation d'urgence est intégré dans le système d'assurance de qualité de la pharmacie;
+l'assurance responsabilité civile de la pharmacie doit couvrir le risque
+lié aux activités de vaccination.
+
+Le prélèvement sanguin et la vaccination ne peuvent être réalisés que sur
+des patients agés d'au moins 16 ans et ne présentant pas de risque particulier.
+5
+
+Les pharmaciens ne sont habilités à pratiquer des analyses qu'à des fins
+de promotion de la santé et de prévention des maladies.
+6
+
+A la suite d'une analyse en pharmacie, les pharmaciens ne sont ni habilités
+à poser des diagnostiques ni à remettre un éventuel traitement médicamenteux y relatifs. Les résultats de l'analyse sont communiqués au patient avec
+un conseil adéquat. Sur demande du patient, le pharmacien communique
+les résultats au médecin désigné.
+7
+
+Seuls les pharmaciens dont les analyses satisfont aux critères de qualité
+posés par la loi sur l'assurance-maladie (LAMal) et ses ordonnances sont
+habilités à effectuer des analyses.
+8
+
+Les pharmaciens doivent assurer et garantir la documentation de l'acte effectué et du résultat, afin de permettre, en cas de besoin, sa traçabilité et la
+communication fiable du résultat aux autres professionnels de la santé.
+9
+
+5
+
+812.200
 3.3 Pharmacies des institutions
 Art. 12
 
 Autorisation d'exploiter
 
-Les institutions de santé qui détiennent un stock de médicaments destinés à leurs patients doivent être au bénéfice d'une autorisation d'exploiter
-une pharmacie d'institution, délivrée par le Département. L'autorisation doit
-mentionner le nom du pharmacien responsable.
+Les institutions de santé qui détiennent un stock de médicaments destinés
+à leurs patients doivent être au bénéfice d'une autorisation d'exploiter une
+pharmacie d'institution, délivrée par le Département. L'autorisation doit mentionner le nom du pharmacien responsable.
 1
 
 Les dispositions régissant l'exploitation des pharmacies publiques s'appliquent aux pharmacies des institutions.
@@ -255,34 +307,33 @@ déployées dans les différents services de l'institution.
 1
 
 Lorsque la pharmacie d'institution ne fait que gérer un stock restreint de
-médicaments et desservir l'institution, le travail peut être effectué par un
-professionnel de la santé au bénéfice d'une formation en pharmacothérapie, sous le contrôle et la responsabilité du pharmacien responsable. Le
-Département donne son aval pour ce type d'activité.
+médicaments et desservir l'institution, le travail peut être effectué par un professionnel de la santé au bénéfice d'une formation en pharmacothérapie,
+sous le contrôle et la responsabilité du pharmacien responsable. Le Département donne son aval pour ce type d'activité.
 2
 
-5
-
-812.200
 3.4 Pharmacie privée du médecin
 Art. 15
 
 Autorisation
 
-Le Département ne délivre à un médecin l'autorisation d'exploiter une
-pharmacie privée que si les conditions suivantes sont remplies:
+Le Département ne délivre à un médecin l'autorisation d'exploiter une pharmacie privée que si les conditions suivantes sont remplies:
 1
 
 a)
-b)
+
+6
 
 il n'existe pas de pharmacie publique dans la localité où se trouve le
 cabinet du médecin concerné;
+
+812.200
+b)
+
 il n'existe pas de pharmacie publique accessible de manière directe et
-régulière par un moyen de transport en commun dans une localité
-voisine.
+régulière par un moyen de transport en commun dans une localité voisine.
 
 L'autorisation est établie au nom du médecin qui en fait la demande. Le
-Département établit la liste des médecins autorisés à exploiter une pharma cie privée.
+Département établit la liste des médecins autorisés à exploiter une pharmacie privée.
 2
 
 L'autorisation tombe de plein droit lorsque l'exigence de l'alinéa 1 lettre a
@@ -317,14 +368,10 @@ Art. 18
 
 Réserves selon le concept du Service Sanitaire Coordonné
 
-Les pharmacies privées des médecins doivent tenir compte, au même
-titre que les autres partenaires du canton, des réserves telles qu'elles sont
-prévues dans le concept du Service Sanitaire Coordonné.
+Les pharmacies privées des médecins doivent tenir compte, au même titre
+que les autres partenaires du canton, des réserves telles qu'elles sont prévues dans le concept du Service Sanitaire Coordonné.
 1
 
-6
-
-812.200
 Art. 19
 
 Remise
@@ -333,10 +380,12 @@ Seuls les médecins sont autorisés à remettre aux patients les médicaments co
 1
 
 La prescription et la remise de produits thérapeutiques sont soumises aux
-mêmes règles générales que celles qui sont appliquées aux pharmacies
-publiques.
+mêmes règles générales que celles qui sont appliquées aux pharmacies publiques.
 2
 
+7
+
+812.200
 Art. 20
 1
 
@@ -363,8 +412,7 @@ Art. 22
 Autorisation - Principe
 
 Toute création, reprise, transformation ou tout transfert d'une droguerie
-exige, du droguiste responsable, le dépôt d'une requête adressée au Département. Les dispositions sur l'autorisation d'exploitation des pharmacies
-publiques sont applicables par analogie.
+exige, du droguiste responsable, le dépôt d'une requête adressée au Département. Les dispositions sur l'autorisation d'exploitation des pharmacies publiques sont applicables par analogie.
 1
 
 Le Département délivre l'autorisation d'exploiter une droguerie lorsque les
@@ -382,11 +430,7 @@ Lorsque plusieurs personnes sont responsables d'une même droguerie,
 chacune d'elles doit satisfaire aux conditions personnelles liées à l'autorisation d'exploitation.
 3
 
-7
-
-812.200
-Lorsqu'un droguiste exploite plusieurs drogueries, il est tenu d'exercer
-personnellement dans chacune d'elle et ne peut les ouvrir qu'alternativement.
+Lorsqu'un droguiste exploite plusieurs drogueries, il est tenu d'exercer personnellement dans chacune d'elle et ne peut les ouvrir qu'alternativement.
 4
 
 Pour le surplus, la droguerie doit répondre aux directives établies par le
@@ -394,6 +438,9 @@ Département conformément aux règles reconnues en la matière au niveau
 suisse, la Société valaisanne des droguistes étant entendue.
 5
 
+8
+
+812.200
 Art. 23
 
 Spécialités de comptoir
@@ -403,7 +450,7 @@ avec des principes actifs de liste D ou E de Swissmedic.
 1
 
 L'autorisation d'exploiter une droguerie permet la fabrication de spécialités
-de comptoir selon les modalités prévues à l'article 6 de la présente ordonnance.
+de comptoir selon les modalités prévues à l'article 6 de la présente ordon nance.
 2
 
 Art. 24
@@ -429,23 +476,22 @@ Art. 25
 
 Prescription - Principe
 
-Seuls sont autorisés à prescrire des produits thérapeutiques les chiropraticiens, les médecins, les médecins dentistes et les vétérinaires, chacun
-dans les limites de ses compétences.
+Seuls sont autorisés à prescrire des produits thérapeutiques les chiropraticiens, les médecins, les médecins dentistes et les vétérinaires, chacun dans
+les limites de ses compétences.
 1
 
 L'ordonnance doit être rédigée sur une formule à en-tête du prescripteur.
 Lorsque ce dernier se fait temporairement remplacer, son remplaçant peut
-utiliser la même formule et doit, en plus de sa signature, apposer son nom
-lisiblement.
+utiliser la même formule et doit, en plus de sa signature, apposer son nom lisiblement.
 2
 
-8
-
-812.200
 Le médecin qui rédige une ordonnance sur une formule à en-tête d'un hôpital ou d'un service particulier doit, en plus de sa signature, apposer un
 sceau personnel l'identifiant.
 3
 
+9
+
+812.200
 Art. 26
 
 Présentation de l'ordonnance
@@ -474,8 +520,8 @@ Exécution des ordonnances
 Les pharmaciens sont seuls autorisés à exécuter les ordonnances médicales. Ils doivent en toute circonstance se conformer aux dispositions magistrales ou pharmaceutiques.
 1
 
-Ils doivent s'assurer que l'ordonnance émane d'un membre des professions médicales habilité à la formuler, en vérifier l'authenticité et en valider
-le contenu.
+Ils doivent s'assurer que l'ordonnance émane d'un membre des professions médicales habilité à la formuler, en vérifier l'authenticité et en valider le
+contenu.
 2
 
 Ils doivent en outre contrôler si la personne qui présente l'ordonnance a le
@@ -489,8 +535,8 @@ Validation des ordonnances
 En cas de dépassement de la dose usuelle sans remarque expresse du
 médecin (point d'exclamation) ou de suspicion d'erreur, le pharmacien s'en
 tient aux prescriptions de la Pharmacopoea Helvetica ou de la littérature ad
-hoc en ne délivrant que la plus petite quantité du médicament. Il doit
-prendre immédiatement contact avec l'auteur de l'ordonnance.
+hoc en ne délivrant que la plus petite quantité du médicament. Il doit prendre
+immédiatement contact avec l'auteur de l'ordonnance.
 1
 
 Lorsque le pharmacien relève une incompatibilité ou une interaction médicamenteuse notoire ou importante, voire une contre-indication, il en informe
@@ -498,13 +544,13 @@ l'auteur de l'ordonnance. Il en est de même lorsque l'ordonnance n'est pas
 clairement rédigée ou contient une anomalie.
 2
 
-9
-
-812.200
 Les ordonnances soupçonnées d'être des faux ne doivent pas être exécutées. L'auteur présumé de l'ordonnance doit être immédiatement contacté.
 Les ordonnances litigieuses doivent être conservées et adressées au pharmacien cantonal.
 3
 
+10
+
+812.200
 Art. 29
 
 Renouvellement
@@ -518,8 +564,9 @@ en principe, une validité de six mois.
 2
 
 Le renouvellement d'un médicament dont la dose prescrite par le médecin
-dépasse la dose usuelle ne peut se faire que s'il l'autorise en le mentionnant sur l'ordonnance. Le médecin doit pratiquer d'une manière identique
-pour le renouvellement d'une spécialité pharmaceutique de la liste A.
+dépasse la dose usuelle ne peut se faire que s'il l'autorise en le mentionnant
+sur l'ordonnance. Le médecin doit pratiquer d'une manière identique pour le
+renouvellement d'une spécialité pharmaceutique de la liste A.
 3
 
 Le pharmacien doit être en mesure de retrouver le nom des médicaments
@@ -531,8 +578,7 @@ Art. 30
 Remplacement d'un médicament
 
 Dans le cas où le pharmacien n'aurait pas à disposition un médicament
-prescrit, il ne peut, sauf s'il est impossible d'atteindre l'auteur de la prescription, lui en substituer un autre sans le consentement du médecin. Il en
-avertira ce dernier dès que possible.
+prescrit, il ne peut, sauf s'il est impossible d'atteindre l'auteur de la prescription, lui en substituer un autre sans le consentement du médecin. Il en avertira ce dernier dès que possible.
 1
 
 2
@@ -543,53 +589,55 @@ Art. 31
 
 Prescription de stupéfiants
 
-Les stupéfiants utilisés en médecine humaine sont prescrits par le médecin sur des formules spéciales réservées uniquement à cet usage. Ces formules sont fournies aux médecins par le Service de la santé publique. Les
-ordonnances sont traitées conformément aux dispositions de la législation
-fédérale. La délivrance de stupéfiants est régie par la législation spéciale.
+Les stupéfiants utilisés en médecine humaine sont prescrits par le médecin
+sur des formules spéciales réservées uniquement à cet usage. Ces formules
+sont fournies aux médecins par le Service de la santé publique. Les ordonnances sont traitées conformément aux dispositions de la législation fédérale. La délivrance de stupéfiants est régie par la législation spéciale.
 1
 
-10
-
-812.200
 Art. 32
 
 Registre des ordonnances
 
 Le pharmacien tient un registre des ordonnances ou un autre moyen permettant de les enregistrer, où il inscrit, sous un numéro d'ordre, toutes les
-ordonnances de préparations magistrales, de médicaments non enregistrés, de stupéfiants. Les informations suivantes doivent y figurer:
+ordonnances de préparations magistrales, de médicaments non enregistrés,
+de stupéfiants. Les informations suivantes doivent y figurer:
 1
 
 a)
 b)
 c)
-d)
-e)
-f)
 
 le numéro d'identification;
 la date de la remise;
 l'auteur de la prescription;
+11
+
+812.200
+d)
+e)
+f)
+
 la composition;
 le mode d'emploi;
 l'identification du patient.
 
-Ces données doivent être conservées pendant dix ans, même par un
-pharmacien successeur.
+Ces données doivent être conservées pendant dix ans, même par un pharmacien successeur.
 2
 
-Le pharmacien cantonal peut exiger que certaines spécialités, en raison
-du risque d'abus qu'elles peuvent engendrer, soient inscrites sur le registre
-des ordonnances.
+Le pharmacien cantonal peut exiger que certaines spécialités, en raison du
+risque d'abus qu'elles peuvent engendrer, soient inscrites sur le registre des
+ordonnances.
 3
 
 Art. 33
 
 Identification des médicaments
 
-Les préparations magistrales et les spécialités pharmaceutiques prescrites "sine confectione" doivent être munies d'une étiquette mentionnant le
-nom de la pharmacie et du patient, la posologie, la date de délivrance, le
-numéro d'identification du registre des ordonnances ainsi que la date de
-péremption. Ces prescriptions sont applicables aux médecins qui dispensent des médicaments à leurs patients.
+Les préparations magistrales et les spécialités pharmaceutiques prescrites
+"sine confectione" doivent être munies d'une étiquette mentionnant le nom
+de la pharmacie et du patient, la posologie, la date de délivrance, le numéro
+d'identification du registre des ordonnances ainsi que la date de péremption.
+Ces prescriptions sont applicables aux médecins qui dispensent des médicaments à leurs patients.
 1
 
 Toute substance médicamenteuse délivrée en vrac doit être munie d'une
@@ -605,26 +653,24 @@ Restitution des ordonnances
 
 Tout patient est en droit de demander la restitution de son ordonnance ou
 copie de celle-ci lorsque le pharmacien est tenu de conserver l'ordonnance
-originale. Le timbre de la pharmacie doit être apposé sur l'ordonnance ou
-sa copie, avec la date de l'exécution et la preuve de la remise.
+originale. Le timbre de la pharmacie doit être apposé sur l'ordonnance ou sa
+copie, avec la date de l'exécution et la preuve de la remise.
 1
 
-11
-
-812.200
 Art. 35
 
 Abus et dépendance
 
-Le pharmacien doit s'efforcer de lutter contre l'abus de médicaments, particulièrement de ceux qui peuvent engendrer une dépendance. En cas
-d'abus manifeste, il est de son devoir d'informer l'auteur de l'ordonnance, le
-médecin traitant et, le cas échéant, le pharmacien cantonal ou le médecin
-cantonal.
+Le pharmacien doit s'efforcer de lutter contre l'abus de médicaments, particulièrement de ceux qui peuvent engendrer une dépendance. En cas d'abus
+manifeste, il est de son devoir d'informer l'auteur de l'ordonnance, le médecin traitant et, le cas échéant, le pharmacien cantonal ou le médecin cantonal.
 1
 
 La publicité et la promotion de médicaments susceptibles d'abus et de dépendance sont interdites, conformément aux dispositions fixées par Swissmedic.
 2
 
+12
+
+812.200
 La remise de médicaments susceptibles d'abus et de dépendance peut
 être refusée si l'on soupçonne une utilisation abusive de ces derniers.
 3
@@ -640,19 +686,19 @@ Les médicaments des listes A à C ne doivent pas être mis en libre service.
 Il en est de même, en principe, pour les médicaments de liste D.
 1
 
-Les médicaments de liste D ne peuvent être présentés en libre service
-que si le conseil par une personne compétente est possible et s'ils ne font
-pas l'objet de restriction de publicité par Swissmedic en raison d'un risque
-d'accoutumance, de dépendance ou d'usage abusif.
+Les médicaments de liste D ne peuvent être présentés en libre service que
+si le conseil par une personne compétente est possible et s'ils ne font pas
+l'objet de restriction de publicité par Swissmedic en raison d'un risque d'accoutumance, de dépendance ou d'usage abusif.
 2
 
 Art. 36a * Utilisation de médicaments soumis à ordonnance dans le cadre
 professionnel
-Toute personne utilisant, dans le cadre de sa profession, des médicaments soumis à ordonnance doit être au bénéfice d'une autorisation délivrée par le département.
+Toute personne utilisant, dans le cadre de sa profession, des médicaments
+soumis à ordonnance doit être au bénéfice d'une autorisation délivrée par le
+département.
 1
 
-Outre les personnes exerçant une profession médicale, les personnes
-suivantes peuvent obtenir une telle autorisation:
+Outre les personnes exerçant une profession médicale, les personnes suivantes peuvent obtenir une telle autorisation:
 2
 
 a)
@@ -661,15 +707,12 @@ c)
 d)
 e)
 
-12
-
 les sages-femmes diplômées;
 les hygiénistes dentaires diplômés;
 les chiropraticiens diplômés;
 les ambulanciers diplômés;
 les personnes titulaires d'un diplôme fédéral en médecine complémentaire.
 
-812.200
 Le département précise par voie de directives les médicaments que les
 personnes visées à l’alinéa 2 peuvent utiliser.
 3
@@ -678,6 +721,9 @@ Le service de la santé publique exerce la surveillance et peut procéder à
 des contrôles. Il peut déléguer ces derniers à des institutions appropriées.
 4
 
+13
+
+812.200
 4 Inspections et contrôles
 Art. 37
 
@@ -695,15 +741,17 @@ fédérale et cantonale en vigueur.
 2
 
 Une inspection complémentaire doit être effectuée si des insuffisances et
-des contestations émanent d'une inspection périodique. Les frais inhérents
-à ce nouveau contrôle sont à la charge de la personne inspectée.
+des contestations émanent d'une inspection périodique. Les frais inhérents à
+ce nouveau contrôle sont à la charge de la personne inspectée.
 3
 
 Art. 38
 
 Stupéfiants
 
-Le pharmacien cantonal procède au contrôle de la mise dans le commerce des stupéfiants dans les pharmacies, les hôpitaux et chez les personnes autorisées à détenir, préparer et utiliser des stupéfiants, conformément aux dispositions de la législation sur les stupéfiants.
+Le pharmacien cantonal procède au contrôle de la mise dans le commerce
+des stupéfiants dans les pharmacies, les hôpitaux et chez les personnes autorisées à détenir, préparer et utiliser des stupéfiants, conformément aux
+dispositions de la législation sur les stupéfiants.
 1
 
 Le médecin cantonal procède au contrôle de l'utilisation médicale des stupéfiants.
@@ -717,24 +765,25 @@ Lors d'inspection, le pharmacien cantonal ou les organes de contrôle sont
 habilités à effectuer des prélèvements de matières premières, de semi-produits et de produits finis, sans verser d'indemnités.
 1
 
-Une quittance est délivrée sur demande au propriétaire de la marchandise, et un second prélèvement similaire est effectué à son intention en vue
-d'une contre-expertise.
+Une quittance est délivrée sur demande au propriétaire de la marchandise,
+et un second prélèvement similaire est effectué à son intention en vue d'une
+contre-expertise.
 2
 
-13
-
-812.200
 L'examen de prélèvements peut être confié au Laboratoire cantonal ou à
 des instituts spécialisés reconnus.
 3
 
-Le pharmacien cantonal est autorisé à vérifier les factures, bulletins de livraison ou autres pièces justificatives lorsque le contrôle s'avère nécessaire. L'accès à tous les locaux doit être garanti. Tous les renseignements
-demandés par les organes de contrôle doivent être fournis.
+Le pharmacien cantonal est autorisé à vérifier les factures, bulletins de livraison ou autres pièces justificatives lorsque le contrôle s'avère nécessaire.
+L'accès à tous les locaux doit être garanti. Tous les renseignements demandés par les organes de contrôle doivent être fournis.
 4
 
+14
+
+812.200
 Les produits périmés, non autorisés ou altérés peuvent être séquestrés
-lors de l'inspection. Aucun frais n'est remboursé. Des sanctions peuvent
-être prises lorsque des contrôles adéquats n'ont manifestement pas été effectués.
+lors de l'inspection. Aucun frais n'est remboursé. Des sanctions peuvent être
+prises lorsque des contrôles adéquats n'ont manifestement pas été effectués.
 5
 
 Art. 40
@@ -751,8 +800,7 @@ Confiscation et destruction
 Le pharmacien cantonal peut confisquer par voie administrative les substances et objets qui ont donné lieu à contestation ou à plainte.
 1
 
-Si aucune confiscation n'a lieu par voie pénale, le pharmacien cantonal
-décide de l'utilisation ultérieure ou de la destruction des substances ou objets.
+Si aucune confiscation n'a lieu par voie pénale, le pharmacien cantonal décide de l'utilisation ultérieure ou de la destruction des substances ou objets.
 2
 
 5 Dispositions diverses et finales
@@ -769,13 +817,10 @@ Art. 43
 
 Sanctions et mesures administratives
 
-Les personnes qui ne respectent pas les dispositions de la présente ordonnance sont passibles des sanctions et mesures administratives prévues
-par la législation fédérale et cantonale en la matière.
+Les personnes qui ne respectent pas les dispositions de la présente ordonnance sont passibles des sanctions et mesures administratives prévues par
+la législation fédérale et cantonale en la matière.
 1
 
-14
-
-812.200
 Art. 44
 
 Abrogation
@@ -792,77 +837,71 @@ Entrée en vigueur
 
 Le Département est chargé de l'application de la présente ordonnance.
 
+15
+
+812.200
 Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur en même
 temps que la loi sur la santé du 14 février 2008.
 2
 
-15
+16
 
 812.200
 
 Tableau des modifications par date de décision
-Décision
+Adoption
+04.03.2009
+21.03.2018
+09.10.2019
+
+Entrée en vigueur
+01.07.2009
+01.05.2018
+01.12.2019
 
 Elément
+Acte législatif
+Art. 36a
+Art. 11a
 
 Modification
-
-Source publication
-
-04.03.2009
-
-Entrée en
-vigueur
-01.07.2009
-
-Acte législatif
-
-BO/Abl. 17/2009
-
-21.03.2018
-
-01.05.2018
-
-Art. 36a
-
-première
-version
+première version
+introduit
 introduit
 
-16
-
+Source publication
+BO/Abl. 17/2009
 BO/Abl. 13/2018
+RO/AGS 2019-087
+
+17
 
 812.200
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-04.03.2009
-
-Entrée en
-vigueur
-01.07.2009
-
+Art. 11a
 Art. 36a
 
+18
+
+Adoption
+04.03.2009
+09.10.2019
 21.03.2018
 
+Entrée en vigueur
+01.07.2009
+01.12.2019
 01.05.2018
 
 Modification
-
-Source publication
-
-première
-version
+première version
+introduit
 introduit
 
+Source publication
 BO/Abl. 17/2009
+RO/AGS 2019-087
 BO/Abl. 13/2018
-
-17

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.200"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/99236/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/244130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19416"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 812.200
 
 Heilmittelverordnung
-vom 04.03.2009 (Stand 01.05.2018)
+vom 04.03.2009 (Stand 01.12.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über Arzneimittel und Medizinprodukte vom
@@ -27,12 +27,12 @@ Art. 1
 
 Zweck und Grundsätze
 
-Die vorliegende Verordnung bezweckt die Präzisierung und Ergänzung
-der Bestimmungen des Gesundheitsgesetzes über die Kontrolle und die
-Vermarktung von Heilmitteln, um die Gesundheit der Patienten und der Bevölkerung zu schützen.
+Die vorliegende Verordnung bezweckt die Präzisierung und Ergänzung der
+Bestimmungen des Gesundheitsgesetzes über die Kontrolle und die Vermarktung von Heilmitteln, um die Gesundheit der Patienten und der Bevölkerung zu schützen.
 1
 
-Die Heilmittel können nur vermarktet werden, wenn sie den Bestimmungen der kantonalen und der eidgenössischen Gesetzgebung entsprechen.
+Die Heilmittel können nur vermarktet werden, wenn sie den Bestimmungen
+der kantonalen und der eidgenössischen Gesetzgebung entsprechen.
 2
 
 2 Herstellung und Vertrieb
@@ -45,7 +45,8 @@ untersteht einer kantonalen Bewilligung.
 1
 
 Was die Apotheken angeht, erlaubt die Betriebsbewilligung die Herstellung
-von Arzneimitteln nach einer Magistralrezeptur, einer offizinalen Zubereitung oder nach eigener Formel.
+von Arzneimitteln nach einer Magistralrezeptur, einer offizinalen Zubereitung
+oder nach eigener Formel.
 2
 
 * Änderungstabellen am Schluss des Erlasses
@@ -77,7 +78,8 @@ Allgemeines
 Auf die Verschreibung und die Abgabe der Heilmittel findet die Bundesgesetzgebung über Arzneimittel und Medizinprodukte Anwendung.
 1
 
-Das Departement ist befugt, engere Verkaufsbeschränkungen festzulegen, um den Missbrauch beim Arzneimittelkonsum zu bekämpfen.
+Das Departement ist befugt, engere Verkaufsbeschränkungen festzulegen,
+um den Missbrauch beim Arzneimittelkonsum zu bekämpfen.
 2
 
 Die Arzneimittel, deren Zusammensetzung weder bekannt noch publiziert
@@ -88,16 +90,15 @@ Art. 5
 
 Pharmazeutische Spezialitäten
 
-Die pharmazeutischen Spezialitäten, die verschrieben, vermarktet oder
-abgegeben werden, müssen von Swissmedic bewilligt sein.
+Die pharmazeutischen Spezialitäten, die verschrieben, vermarktet oder abgegeben werden, müssen von Swissmedic bewilligt sein.
 1
 
 Die pharmazeutischen Spezialitäten müssen der Öffentlichkeit in ihrer Originalverpackung abgegeben werden.
 2
 
 Es wird keine Bewilligung erteilt für die unter Artikel 6 fallenden Hausspezialitäten, für die Swissmedic die Bewilligung verweigert, den Kantonen ein
-Verkaufsverbot vorgeschlagen oder die Löschung durchgesetzt hat. Die
-Verschreibung einer solchen Spezialität durch einen Arzt entgeht dieser Regel nicht.
+Verkaufsverbot vorgeschlagen oder die Löschung durchgesetzt hat. Die Verschreibung einer solchen Spezialität durch einen Arzt entgeht dieser Regel
+nicht.
 3
 
 2
@@ -136,10 +137,12 @@ muss jede von ihnen die persönlichen Bedingungen erfüllen, die mit der
 Betriebsbewilligung verbunden sind.
 2
 
-Sofern ein Apotheker mehrere Apotheken betreibt, ist er verpflichtet, in jeder von ihnen persönlich tätig zu sein, und er kann sie nur alternierend offen halten.
+Sofern ein Apotheker mehrere Apotheken betreibt, ist er verpflichtet, in jeder von ihnen persönlich tätig zu sein, und er kann sie nur alternierend offen
+halten.
 3
 
-Überdies muss die Apotheke den Weisungen entsprechen, die vom Departement nach den einschlägigen in der Schweiz anerkannten Regeln erlassen worden sind, unter Anhörung des Walliser Apothekervereins.
+Überdies muss die Apotheke den Weisungen entsprechen, die vom Departement nach den einschlägigen in der Schweiz anerkannten Regeln erlassen
+worden sind, unter Anhörung des Walliser Apothekervereins.
 4
 
 Art. 8
@@ -155,8 +158,8 @@ anwesend sein.
 
 812.200
 Wenn ein Apotheker nicht immer anwesend ist, hat er die Pflicht, einen
-Ersatzapotheker mit einer Berufsausübungsbewilligung zu bestimmen, um
-in seiner Abwesenheit die Verantwortung für die Apotheke zu übernehmen.
+Ersatzapotheker mit einer Berufsausübungsbewilligung zu bestimmen, um in
+seiner Abwesenheit die Verantwortung für die Apotheke zu übernehmen.
 2
 
 Ausserdem müssen der oder die verantwortlichen Apotheker die einschlägigen vom Departement erlassenen Weisungen befolgen, unter Anhörung
@@ -167,21 +170,19 @@ Art. 9
 
 Personal der Apotheke
 
-Das Personal der Apotheke arbeitet unter der Aufsicht des Apothekers
-und darf nur mit Aufgaben beschäftigt werden, die seiner Ausbildung entsprechen.
+Das Personal der Apotheke arbeitet unter der Aufsicht des Apothekers und
+darf nur mit Aufgaben beschäftigt werden, die seiner Ausbildung entsprechen.
 1
 
 Der oder die Apotheker, die für eine Apotheke verantwortlich sind, haften
-für alle Irrtümer und Fehler, die darin begangen werden. Das Recht des
-verantwortlichen Apothekers, auf die tatsächlich schuldigen Personen zurückzugreifen, sowie die Bestimmungen der Strafgesetze bleiben vorbehalten.
+für alle Irrtümer und Fehler, die darin begangen werden. Das Recht des verantwortlichen Apothekers, auf die tatsächlich schuldigen Personen zurückzugreifen, sowie die Bestimmungen der Strafgesetze bleiben vorbehalten.
 2
 
 Art. 10
 
 Verantwortlichkeit
 
-Der Apotheker ist gehalten, seine Berufspflichten zu befolgen. Er muss
-insbesondere:
+Der Apotheker ist gehalten, seine Berufspflichten zu befolgen. Er muss insbesondere:
 1
 
 a)
@@ -206,7 +207,8 @@ sich der angemessenen Verwendung der Arzneimittel vergewissern,
 die er vertreibt, insbesondere durch eine geeigneten Information der
 betreffenden Personen;
 zum Kampf gegen die unangemessene und gefährliche Nutzung der
-Arzneimittel beitragen, nötigenfalls unter Meldung an das Departement, wobei die Bestimmungen über das Berufsgeheimnis vorbehalten bleiben;
+Arzneimittel beitragen, nötigenfalls unter Meldung an das Departement, wobei die Bestimmungen über das Berufsgeheimnis vorbehalten
+bleiben;
 zur Optimierung der Qualität und der Kosten der pharmazeutischen
 Behandlungen beitragen.
 
@@ -215,9 +217,57 @@ Art. 11
 
 Bereitschaftsdienst
 
-Der Name, die Adresse und das Mittel zur Erreichung der Dienst habenden Apotheke müssen in allen öffentlichen Apotheken, die sich am selben
-Bereitschaftsdienst beteiligen, ausgehängt werden.
+Der Name, die Adresse und das Mittel zur Erreichung der Dienst habenden
+Apotheke müssen in allen öffentlichen Apotheken, die sich am selben Bereitschaftsdienst beteiligen, ausgehängt werden.
 1
+
+Art. 11a * Tätigkeitsgebiet
+Es dürfen nur Apotheker Impfungen oder Blutentnahmen vornehmen, die
+den Weiterbildungstitel der Foederatio Pharmaceutica Helvetiae (FPH) Impfen und Blutentnahme oder ein als gleichwertig anerkanntes Zertifikat erworben haben.
+1
+
+Apotheker sind ausschliesslich zur transkutanen kapillaren Blutentnahme
+befugt.
+2
+
+Apotheker sind befugt gewisse Impfungen vorzunehmen, die vom Departement in Richtlinien vorgegeben werden.
+3
+
+4
+
+Bedingungen für die Imfpung:
+
+a)
+
+b)
+c)
+
+die Apotheke muss für die Impfung über passende Räumlichkeiten
+verfügen, mit einem nicht einsehbaren und akustisch abgetrennten Bereich, in dem die Hygienevorschriften strikte eingehalten werden;
+ein sachgerechter Notfallplan wird ins Qualitätssicherungssystem der
+Apotheke aufgenommen;
+die Haftpflichtversicherung der Apotheke muss die Impftätigkeit mitumfassen.
+
+Blutentnahme und Impfung dürfen nur bei Patienten über 16 Jahren durchgeführt werden, die keine besonderen gesundheitlichen Risiken aufweisen.
+5
+
+Apotheker dürfen ausschliesslich Untersuchungen durchführen, die der
+Gesundheitsförderung und Prävention von Krankheiten dienen.
+6
+
+Nach einer Untersuchung in der Apotheke sind Apotheker weder befugt
+Diagnosen zu erstellen noch allfällige entsprechende medikamentöse Behandlungen zu verordnen. Die Untersuchungsergebnisse werden den Patienten mit einer passenden Beratung mitgeteilt. Auf Anfrage des Patienten
+kann der Apothker die Ergebnisse einem bestimmten Arzt mitteilen.
+7
+
+Es dürfen nur Apotheker Untersuchungen durchführen, deren Untersuchungen die Qualitätskriterien gemäss dem Gesetz über die Krankenversicherung (KVG) und den entsprechenden Verordnungen erfüllen.
+8
+
+5
+
+812.200
+Die Apothker müssen eine Patientendokumentation anlegen, mit dem vorgenommenen Eingriff und dem Ergebnis, um gegebenfalls die Rückverfolgbarkeit und zuverlässige Kommunikation des Ergebnisses an weitere Gesundheitsfachpersonen zu ermöglichen.
+9
 
 3.3 Institutionsapotheken
 Art. 12
@@ -248,8 +298,7 @@ Verantwortlichkeit des Apothekers
 
 Jede Institutionsapotheke muss der Verantwortlichkeit eines Apothekers
 unterstehen, der die Arzneimittelversorgung sicherstellt. Der Beschäftigungsgrad des verantwortlichen Apothekers hängt von der Bettenzahl und
-den Tätigkeiten ab, die in den verschiedenen Abteilungen der Institution
-ausgeübt werden.
+den Tätigkeiten ab, die in den verschiedenen Abteilungen der Institution ausgeübt werden.
 1
 
 Wenn die Institutionsapotheke nur ein beschränktes Arzneimittellager führt
@@ -258,7 +307,7 @@ geleistet werden, die über eine Ausbildung in der Arzneimittelbehandlung
 verfügt. Diese Art von Tätigkeit bedarf der Zustimmung des Departements.
 2
 
-5
+6
 
 812.200
 3.4 Privatapotheke des Arztes
@@ -278,8 +327,7 @@ es gibt keine öffentliche Apotheke in einem Nachbarort, die mit einem
 öffentlichen Verkehrsmittel direkt und regelmässig erreichbar ist.
 
 Die Bewilligung wird auf den Namen des Arztes erteilt, der das Gesuch
-stellt. Das Departement erstellt die Liste der Ärzte, die zum Betrieb einer
-Privatapotheke ermächtigt sind.
+stellt. Das Departement erstellt die Liste der Ärzte, die zum Betrieb einer Privatapotheke ermächtigt sind.
 2
 
 Die Bewilligung fällt von Rechts wegen dahin, wenn die Anforderung von
@@ -299,9 +347,8 @@ a)
 b)
 c)
 
-einen Lagerraum mit einer genügend grossen Fläche, der kühl, gut
-beleuchtet und mit Mobiliar ausgestattet ist, das eine klare Einteilung
-der Arzneimittel ermöglicht;
+einen Lagerraum mit einer genügend grossen Fläche, der kühl, gut beleuchtet und mit Mobiliar ausgestattet ist, das eine klare Einteilung der
+Arzneimittel ermöglicht;
 ein Kühlgerät;
 einen Tresorschrank für die Betäubungsmittel.
 
@@ -318,10 +365,11 @@ Art. 18
 Reserven gemäss Konzept des koordinierten Sanitätsdienstes
 
 Die Privatapotheken der Ärzte müssen wie die anderen Partner des
-Kantons die Reserven berücksichtigen, wie sie im Konzept des koordinierten Sanitätsdienstes vorgesehen sind.
+Kantons die Reserven berücksichtigen, wie sie im Konzept des koordinierten
+Sanitätsdienstes vorgesehen sind.
 1
 
-6
+7
 
 812.200
 Art. 19
@@ -339,8 +387,7 @@ Art. 20
 
 Lagerverwaltung
 
-Die Lagerverwaltung muss organisiert sein, um jeglichen Irrtum bei der
-Abgabe zu vermeiden.
+Die Lagerverwaltung muss organisiert sein, um jeglichen Irrtum bei der Abgabe zu vermeiden.
 1
 
 Die Arzneimittel, die in einer Privatapotheke zur Verfügung stehen, sind
@@ -360,11 +407,13 @@ Art. 22
 
 Bewilligung - Grundsatz
 
-Jede Schaffung, Übernahme, Umwandlung oder Übertragung einer Drogerie erfordert seitens des verantwortlichen Drogisten die Einreichung eines Gesuchs an das Departement. Die Bestimmungen über die Bewilligung
-zum Betrieb von öffentlichen Apotheken finden in analoger Weise Anwendung.
+Jede Schaffung, Übernahme, Umwandlung oder Übertragung einer Drogerie erfordert seitens des verantwortlichen Drogisten die Einreichung eines
+Gesuchs an das Departement. Die Bestimmungen über die Bewilligung zum
+Betrieb von öffentlichen Apotheken finden in analoger Weise Anwendung.
 1
 
-Das Departement erteilt die Bewilligung zum Betrieb einer Drogerie, sofern die folgenden Bedingungen erfüllt sind:
+Das Departement erteilt die Bewilligung zum Betrieb einer Drogerie, sofern
+die folgenden Bedingungen erfüllt sind:
 2
 
 a)
@@ -379,15 +428,15 @@ muss jede von ihnen die persönlichen Bedingungen erfüllen, die mit der
 Betriebsbewilligung verbunden sind.
 3
 
-7
+8
 
 812.200
-Falls ein Drogist mehrere Drogerien betreibt, ist er verpflichtet, in jeder
-von ihnen persönlich tätig zu sein, und er kann sie nur alternierend offen
-halten.
+Falls ein Drogist mehrere Drogerien betreibt, ist er verpflichtet, in jeder von
+ihnen persönlich tätig zu sein, und er kann sie nur alternierend offen halten.
 4
 
-Überdies muss die Drogerie den Weisungen entsprechen, die vom Departement nach den einschlägigen in der Schweiz anerkannten Regeln erlassen werden, unter Anhörung der Walliser Drogistenvereinigung.
+Überdies muss die Drogerie den Weisungen entsprechen, die vom Departement nach den einschlägigen in der Schweiz anerkannten Regeln erlassen
+werden, unter Anhörung der Walliser Drogistenvereinigung.
 5
 
 Art. 23
@@ -406,10 +455,8 @@ Art. 24
 
 Arbeiten
 
-Die Drogerien können Detailhandel mit Arzneien, medikamentösen und
-homöopathischen Substanzen, oder mit pharmazeutischen Spezialitäten
-der Swissmedic Listen D und E, mit chemischen Produkten und giftigen
-Substanzen für die Landwirtschaft, die Industrie, die wissenschaftlichen Laboratorien und die Haushalte betreiben.
+Die Drogerien können Detailhandel mit Arzneien, medikamentösen und homöopathischen Substanzen, oder mit pharmazeutischen Spezialitäten der
+Swissmedic Listen D und E, mit chemischen Produkten und giftigen Substanzen für die Landwirtschaft, die Industrie, die wissenschaftlichen Laboratorien und die Haushalte betreiben.
 1
 
 2
@@ -421,8 +468,7 @@ b)
 
 Rezepte von Ärzten, Zahnärzten oder Tierärzten auszuführen, und
 dies ungeachtet der Art des verschriebenen Heilmittels;
-jene Produkte vorzubereiten, zu besitzen und zu verkaufen, deren
-Vorbereitung, Besitz und Verkauf den Apothekern vorbehalten ist.
+jene Produkte vorzubereiten, zu besitzen und zu verkaufen, deren Vorbereitung, Besitz und Verkauf den Apothekern vorbehalten ist.
 
 3.6 Verschreibung und Abgabe
 Art. 25
@@ -433,11 +479,13 @@ Zur Verschreibung von Heilmitteln berechtigt sind einzig Chiropraktiker,
 Ärzte, Zahnärzte und Tierärzte, und zwar jeder im Rahmen seiner Kompetenzen.
 1
 
-Das Rezept muss auf einem Formular mit dem Briefkopf des Verschreibers abgefasst werden. Lässt sich dieser vorübergehend vertreten, kann
-sein Vertreter dasselbe Formular benutzen und muss nebst seiner Unterschrift auch seinen Namen in leserlicher Form anbringen.
+Das Rezept muss auf einem Formular mit dem Briefkopf des Verschreibers
+abgefasst werden. Lässt sich dieser vorübergehend vertreten, kann sein
+Vertreter dasselbe Formular benutzen und muss nebst seiner Unterschrift
+auch seinen Namen in leserlicher Form anbringen.
 2
 
-8
+9
 
 812.200
 Der Arzt, der ein Rezept auf einem Formular mit dem Briefkopf eines
@@ -468,9 +516,8 @@ Art. 27
 
 Ausführung der Rezepte
 
-Nur die Apotheker sind berechtigt, die ärztlichen Rezepte auszuführen.
-Sie müssen unter allen Umständen die magistralen oder pharmazeutischen
-Bestimmungen einhalten.
+Nur die Apotheker sind berechtigt, die ärztlichen Rezepte auszuführen. Sie
+müssen unter allen Umständen die magistralen oder pharmazeutischen Bestimmungen einhalten.
 1
 
 Sie müssen sich vergewissern, dass das Rezept von einem Vertreter der
@@ -496,12 +543,12 @@ Wenn der Apotheker eine Unvereinbarkeit, eine offenkundige oder bedeutende medik
 das Rezept nicht klar abgefasst ist oder eine Anomalie enthält.
 2
 
-9
+10
 
 812.200
 Möglicherweise gefälschte Rezepte müssen nicht ausgeführt werden. Mit
-dem angeblichen Verfasser des Rezepts muss sofort Kontakt aufgenommen werden. Die umstrittenen Rezepte müssen aufbewahrt und an den
-Kantonsapotheker gesandt werden.
+dem angeblichen Verfasser des Rezepts muss sofort Kontakt aufgenommen
+werden. Die umstrittenen Rezepte müssen aufbewahrt und an den Kantonsapotheker gesandt werden.
 3
 
 Art. 29
@@ -509,7 +556,9 @@ Art. 29
 Wiederholung
 
 Rezepte für Arzneimittel, die nach dem Willen des Arztes nicht wiederholt
-abgegeben werden dürfen, ohne dass sie neu verschrieben werden, müssen bei der Ausstellung mit dem Vermerk ''ne repetatur'' oder ''NR'' versehen werden.
+abgegeben werden dürfen, ohne dass sie neu verschrieben werden, müssen
+bei der Ausstellung mit dem Vermerk ''ne repetatur'' oder ''NR'' versehen
+werden.
 1
 
 Gibt der Arzt nicht klar etwas anderes an, sind die Rezepte grundsätzlich
@@ -530,9 +579,8 @@ Art. 30
 Ersetzung eines Arzneimittels
 
 Falls der Apotheker ein verschriebenes Medikament nicht zur Verfügung
-hat, kann er es ohne die Zustimmung des Arztes nicht durch ein anderes
-ersetzen, ausser wenn es unmöglich ist, den Verfasser der Verschreibung
-zu erreichen. Er benachrichtigt diesen so bald als möglich.
+hat, kann er es ohne die Zustimmung des Arztes nicht durch ein anderes ersetzen, ausser wenn es unmöglich ist, den Verfasser der Verschreibung zu
+erreichen. Er benachrichtigt diesen so bald als möglich.
 1
 
 Das Recht zur Ersetzung eines Arzneimittels durch ein Generikum bleibt
@@ -544,19 +592,18 @@ Art. 31
 Verschreibung von Betäubungsmitteln
 
 Die in der Humanmedizin verwendeten Betäubungsmittel werden vom Arzt
-auf speziellen Formularen verschrieben, die einzig diesem Zweck vorbehalten sind. Diese Formulare werden den Ärzten von der Dienststelle für Gesundheitswesen geliefert. Die Rezepte werden den Bestimmungen der
-Bundesgesetzgebung entsprechend behandelt. Die Abgabe von Bestäubungsmitteln wird von der Spezialgesetzgebung geregelt.
+auf speziellen Formularen verschrieben, die einzig diesem Zweck vorbehalten sind. Diese Formulare werden den Ärzten von der Dienststelle für Gesundheitswesen geliefert. Die Rezepte werden den Bestimmungen der Bundesgesetzgebung entsprechend behandelt. Die Abgabe von Bestäubungsmitteln wird von der Spezialgesetzgebung geregelt.
 1
 
-10
+11
 
 812.200
 Art. 32
 
 Rezeptregister
 
-Der Apotheker führt ein Rezeptregister oder ein anderes Mittel zu deren
-Erfassung, worin er unter einer laufenden Nummer alle Rezepte für Magistralpräparate, nicht registrierte Arzneimittel sowie Betäubungsmittel einträgt. Die folgenden Informationen müssen darin enthalten sein:
+Der Apotheker führt ein Rezeptregister oder ein anderes Mittel zu deren Erfassung, worin er unter einer laufenden Nummer alle Rezepte für Magistralpräparate, nicht registrierte Arzneimittel sowie Betäubungsmittel einträgt. Die
+folgenden Informationen müssen darin enthalten sein:
 1
 
 a)
@@ -586,17 +633,16 @@ Art. 33
 Identifizierung der Arzneimittel
 
 Die Magistralpräparate und die pharmazeutischen Spezialitäten, die ''sine
-confectione'' verschrieben werden, müssen mit einer Etikette versehen
-sein, die den Namen der Apotheke und des Patienten, die Dosierung, das
-Abgabedatum, die Erkennungsnummer aus dem Rezeptregister sowie das
-Verfalldatum erwähnt. Diese Vorschriften gelten auch für die Ärzte, die ihren Patienten Arzneimittel verabreichen.
+confectione'' verschrieben werden, müssen mit einer Etikette versehen sein,
+die den Namen der Apotheke und des Patienten, die Dosierung, das Abgabedatum, die Erkennungsnummer aus dem Rezeptregister sowie das Verfalldatum erwähnt. Diese Vorschriften gelten auch für die Ärzte, die ihren Patienten Arzneimittel verabreichen.
 1
 
 Jede medikamentöse Substanz, die lose abgegeben wird, muss mit einer
 Etikette versehen sein, die den Inhalt und das Abfülldatum erwähnt.
 2
 
-Die Abgabe von Giftstoffen ist durch die einschlägige Spezialgesetzgebung geregelt.
+Die Abgabe von Giftstoffen ist durch die einschlägige Spezialgesetzgebung
+geregelt.
 3
 
 Art. 34
@@ -609,15 +655,14 @@ aufzubewahren. Der Stempel der Apotheke muss auf das Rezept oder auf
 dessen Kopie aufgesetzt werden, zusammen mit dem Datum der Ausführung und dem Nachweis der Abgabe.
 1
 
-11
+12
 
 812.200
 Art. 35
 
 Missbrauch und Abhängigkeit
 
-Der Apotheker muss sich bemühen, gegen den Missbrauch von Arzneimitteln zu kämpfen, insbesondere von jenen, die zur Abhängigkeit führen können. Im Fall von offensichtlichem Missbrauch ist es seine Pflicht, den Verfasser des Rezepts, den behandelnden Arzt und gegebenenfalls den
-Kantonsapotheker oder den Kantonsarzt zu benachrichtigen.
+Der Apotheker muss sich bemühen, gegen den Missbrauch von Arzneimitteln zu kämpfen, insbesondere von jenen, die zur Abhängigkeit führen können. Im Fall von offensichtlichem Missbrauch ist es seine Pflicht, den Verfasser des Rezepts, den behandelnden Arzt und gegebenenfalls den Kantonsapotheker oder den Kantonsarzt zu benachrichtigen.
 1
 
 Die Werbung für und die Förderung von Arzneimitteln, die zu Missbrauch
@@ -637,13 +682,15 @@ Art. 36
 
 Selbstbedienung
 
-Die Arzneimittel der Listen A bis C dürfen nicht in Selbstbedienung abgegeben werden. Dasselbe gilt grundsätzlich auch für die Arzneimittel der Liste D.
+Die Arzneimittel der Listen A bis C dürfen nicht in Selbstbedienung abgegeben werden. Dasselbe gilt grundsätzlich auch für die Arzneimittel der Liste
+D.
 1
 
 Die Arzneimittel der Liste D können nur zur Selbstbedienung angeboten
 werden, wenn die Beratung durch eine Fachperson gewährleistet ist und
 wenn sie nicht Gegenstand einer Werbebeschränkung durch Swissmedic
-bilden, weil sie das Risiko von Angewöhnung, Abhängigkeit oder Missbrauch in sich bergen.
+bilden, weil sie das Risiko von Angewöhnung, Abhängigkeit oder Missbrauch
+in sich bergen.
 2
 
 Art. 36a * Anwendung von verschreibungspflichtigen Medikamenten im
@@ -659,19 +706,20 @@ a)
 b)
 c)
 d)
-12
 
 diplomierte Hebammen;
 diplomierte Dentalhygienikerinnen und Dentalhygieniker;
 diplomierte Chiropraktorinnen und Chiropraktoren;
 diplomierte Rettungssanitäterinnen und -sanitäter;
+13
 
 812.200
 e)
 
 Personen mit einem Diplom einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin.
 
-Das Departement kann die Arzneimittel in einer Richtlinie festlegen, welche durch die in Absatz 2 genannten Personen angewendet werden dürfen.
+Das Departement kann die Arzneimittel in einer Richtlinie festlegen, welche
+durch die in Absatz 2 genannten Personen angewendet werden dürfen.
 3
 
 Die Dienststelle für Gesundheitswesen übt die Aufsicht aus und kann
@@ -683,35 +731,32 @@ Art. 37
 
 Periodische Inspektionen
 
-Die Inspektionen und Kontrollen obliegen der Dienststelle für Gesundheitswesen. Diese delegiert ihre Befugnisse an den Kantonsapotheker oder
-in besonderen Situationen an einen von ihm bezeichneten Inspektor, wobei
-die Kompetenzen des tierärztlichen Dienstes im Bereich der Kontrolle der
-arzneihaltigen Futtermittel vorbehalten bleiben.
+Die Inspektionen und Kontrollen obliegen der Dienststelle für Gesundheitswesen. Diese delegiert ihre Befugnisse an den Kantonsapotheker oder in
+besonderen Situationen an einen von ihm bezeichneten Inspektor, wobei die
+Kompetenzen des tierärztlichen Dienstes im Bereich der Kontrolle der arzneihaltigen Futtermittel vorbehalten bleiben.
 1
 
-Die Inspektionen und Kontrollen werden periodisch vorgenommen, um
-sich der guten Führung der Unternehmen und der Einhaltung der geltenden
-Gesetzgebung von Bund und Kanton zu vergewissern.
+Die Inspektionen und Kontrollen werden periodisch vorgenommen, um sich
+der guten Führung der Unternehmen und der Einhaltung der geltenden Gesetzgebung von Bund und Kanton zu vergewissern.
 2
 
-Eine zusätzliche Inspektion muss durchgeführt werden, falls sich aus einer periodischen Inspektion Mangelhaftigkeiten oder Beanstandungen ergeben. Die Kosten, die mit dieser erneuten Kontrolle verbunden sind, gehen zu Lasten der inspizierten Person.
+Eine zusätzliche Inspektion muss durchgeführt werden, falls sich aus einer
+periodischen Inspektion Mangelhaftigkeiten oder Beanstandungen ergeben.
+Die Kosten, die mit dieser erneuten Kontrolle verbunden sind, gehen zu Lasten der inspizierten Person.
 3
 
 Art. 38
 
 Betäubungsmittel
 
-Der Kantonsapotheker führt die Kontrolle der Vermarktung der Betäubungsmittel in den Apotheken, in den Spitälern und bei den Personen
-durch, die berechtigt sind, den Bestimmungen der Betäubungsmittelgesetzgebung entsprechend Betäubungsmittel zu besitzen, zuzubereiten und zu
-benutzen.
+Der Kantonsapotheker führt die Kontrolle der Vermarktung der Betäubungsmittel in den Apotheken, in den Spitälern und bei den Personen durch,
+die berechtigt sind, den Bestimmungen der Betäubungsmittelgesetzgebung
+entsprechend Betäubungsmittel zu besitzen, zuzubereiten und zu benutzen.
 1
 
 Der Kantonsarzt führt die Kontrolle der medizinischen Benutzung der Betäubungsmittel durch.
 2
 
-13
-
-812.200
 Art. 39
 
 Entnahme von Proben
@@ -719,8 +764,12 @@ Entnahme von Proben
 Anlässlich einer Inspektion sind der Kantonsapotheker oder die Kontrollorgane befugt, entschädigungslos Proben von Rohstoffen, halbfertigen Erzeugnissen und fertigen Produkten zu entnehmen.
 1
 
+14
+
+812.200
 Auf Verlangen wird dem Eigentümer der Ware eine Quittung ausgestellt,
-und es wird für ihn im Hinblick auf eine Gegenexpertise eine zweite ähnliche Probe entnommen.
+und es wird für ihn im Hinblick auf eine Gegenexpertise eine zweite ähnliche
+Probe entnommen.
 2
 
 Die Untersuchung der Proben kann dem Kantonslabor oder anerkannten
@@ -747,27 +796,27 @@ Art. 41
 
 Einziehung und Vernichtung
 
-Der Kantonsapotheker kann auf dem Verwaltungswege die Einziehung
-von Substanzen und Gegenständen vornehmen, die Anlass zu einer Beanstandung oder Beschwerde gegeben haben.
+Der Kantonsapotheker kann auf dem Verwaltungswege die Einziehung von
+Substanzen und Gegenständen vornehmen, die Anlass zu einer Beanstandung oder Beschwerde gegeben haben.
 1
 
 Falls keine strafrechtliche Einziehung erfolgt, entscheidet der Kantonsapotheker über die weitere Verwendung oder die Vernichtung der Substanzen
 oder Gegenstände.
 2
 
-14
-
-812.200
 5 Verschiedene Bestimmungen und Schlussbestim-mungen
 Art. 42
 
 Gebühren
 
 Für die Bewilligungen und weiteren Verfügungen, die in Anwendung des
-Gesundheitsgesetzes und der vorliegenden Verordnung ausgestellt werden, ist eine Gebühr zu bezahlen, deren Betrag vom Staatsrat festgelegt
-wird.
+Gesundheitsgesetzes und der vorliegenden Verordnung ausgestellt werden,
+ist eine Gebühr zu bezahlen, deren Betrag vom Staatsrat festgelegt wird.
 1
 
+15
+
+812.200
 Art. 43
 
 Administrative Massnahmen und Sanktionen
@@ -795,7 +844,7 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit
 dem Gesundheitsgesetz vom 14. Februar 2008 in Kraft.
 2
 
-15
+16
 
 812.200
 
@@ -803,46 +852,56 @@ dem Gesundheitsgesetz vom 14. Februar 2008 in Kraft.
 Beschluss
 04.03.2009
 21.03.2018
-
-16
+09.10.2019
 
 Inkrafttreten
 01.07.2009
 01.05.2018
+01.12.2019
 
 Element
 Erlass
 Art. 36a
+Art. 11a
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 
 Quelle Publikation
 BO/Abl. 17/2009
 BO/Abl. 13/2018
+RO/AGS 2019-087
+
+17
 
 812.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 11a
 Art. 36a
+
+18
 
 Beschluss
 04.03.2009
+09.10.2019
 21.03.2018
 
 Inkrafttreten
 01.07.2009
+01.12.2019
 01.05.2018
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 17/2009
+RO/AGS 2019-087
 BO/Abl. 13/2018
-
-17
