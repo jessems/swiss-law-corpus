@@ -4,15 +4,15 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/793"
 title: "Ordinanza del DFF del 22 novembre 2013 sulle agevolazioni fiscali per l'imposta sugli oli minerali"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20170101-it-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20191201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20191201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 641.612
 Ordinanza del DFF
 sulle agevolazioni fiscali per l’imposta sugli oli minerali
-del 22 novembre 2013 (Stato 1° gennaio 2017)
+del 22 novembre 2013 (Stato 1° dicembre 2019)
 
 Il Dipartimento federale delle finanze (DFF),
 vista la legge del 21 giugno 19961 sull’imposizione degli oli minerali;
@@ -26,24 +26,47 @@ Le agevolazioni fiscali sono concesse secondo la tariffa di cui all’allegato 1
 
 Sezione 2:
 Restituzione dell’imposta a imprese di trasporto concessionarie
-Art. 2
+Art. 23
 
-Restituzione per veicoli stradali non dotati di filtro antiparticolato o
-di un sistema equivalente
+Restituzione per corse con veicoli stradali non dotati di filtro
+antiparticolato o di un sistema equivalente
 
-Per i veicoli stradali non dotati di filtro antiparticolato o di un sistema equivalente,
-l’impresa di trasporto ha diritto alla restituzione del supplemento fiscale sugli oli
-minerali.
+Per le corse con veicoli stradali non dotati di filtro antiparticolato o di un sistema
+equivalente, l’impresa di trasporto ha diritto alla restituzione del supplemento fiscale
+sugli oli minerali se le corse sono effettuate per il trasporto di persone con una
+concessione dell’Ufficio federale dei trasporti (UFT).
 Art. 3
 
-Restituzione per veicoli stradali dotati di filtro antiparticolato o di un
-sistema equivalente e per determinati veicoli EURO IV, EURO V ed
-EEV
+Restituzione per corse con veicoli stradali dotati di filtro
+antiparticolato o di un sistema equivalente e con determinati veicoli
+EURO IV, EURO V ed EEV4
 
-1 Per i seguenti veicoli l’impresa di trasporto ha diritto alla restituzione del supple-
+1 Per le corse con i seguenti veicoli stradali, l’impresa di trasporto ha diritto alla
 
-mento fiscale sugli oli minerali e alla restituzione parziale dell’imposta sugli oli
-minerali:
+restituzione del supplemento fiscale sugli oli minerali e alla restituzione parziale
+dell’imposta sugli oli minerali se le corse sono effettuate per il trasporto di persone
+con una concessione dell’UFT: 5
+RU 2013 4489
+1
+RS 641.61
+2
+RS 641.611
+3
+Nuovo testo giusta il n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3069).
+4
+Nuovo testo giusta il n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3069).
+5
+Nuovo testo giusta il n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3069).
+
+1
+
+641.612
+
+Imposte
+
 a.
 
 veicoli stradali dotati di filtro antiparticolato o di un sistema equivalente;
@@ -54,22 +77,10 @@ veicoli EURO IV, EURO V ed EEV non dotati di filtro antiparticolato o di
 un sistema equivalente e che, secondo la licenza di circolazione, sono stati
 messi in circolazione per la prima volta entro il 31 dicembre 2007.
 
-RU 2013 4489
-1
-RS 641.61
-2
-RS 641.611
-
-1
-
-641.612
-
-Imposte
-
 2 Per veicoli stradali con filtro antiparticolato si intendono i veicoli dotati di sistemi
 
 di filtro antiparticolato che soddisfano i criteri di cui all’allegato 4 numero 32
-dell’ordinanza del 16 dicembre 19853 contro l’inquinamento atmosferico.
+dell’ordinanza del 16 dicembre 19856 contro l’inquinamento atmosferico.
 3 Per veicoli stradali con un sistema equivalente al filtro antiparticolato si intendono
 
 i veicoli che:
@@ -82,31 +93,26 @@ b.
 
 raggiungono una massa di particelle inferiore a 0,01 g/kWh e un numero di
 particelle inferiore a 5*1012/kWh per ciclo di prova definito secondo il tipo
-nella direttiva 88/77/CEE4; o che
+nella direttiva 88/77/CEE7; o che
 
 c.
 
 rispettano i limiti d’emissione Euro VI secondo il regolamento (UE)
-n. 582/20115.
+n. 582/20118.
 
 4 Alla
 
 domanda di restituzione occorre allegare una prova corrispondente.
 Quest’ultima può essere fornita analogamente a quella relativa all’osservanza delle
 prescrizioni sui gas di scarico conformemente alle istruzioni dell’Ufficio federale
-delle strade del 17 settembre 20106 sull’esonero dell’approvazione del tipo.
-
-Sezione 3: ...
-Art. 4 e 57
-
-3
-4
-
-5
+delle strade del 17 settembre 20109 sull’esonero dell’approvazione del tipo.
 
 6
-
 7
+
+8
+
+9
 
 2
 
@@ -123,21 +129,78 @@ GU L 167 del 25.6.2011, pag. 1; modificato da ultimo dal regolamento (UE) n. 64/
 della Commissione del 23 gennaio 2012, GU L 28 del 31.1.2012, pag. 1.
 Le istruzioni possono essere consultate e scaricate dal sito dell’Ufficio federale delle
 strade: www.astra.admin.ch > Documentazione > Legislazione > Prescrizioni > Documenti da scaricare concernenti la circolazione stradale > Istruzioni.
-Abrogati dal n. I dell’O del DFF del 25 mag. 2016, con effetto dal 1° ago. 2016
-(RU 2016 2683).
 
 Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
 
+Art. 3a10
+
 641.612
+
+Restituzione per corse con veicoli su rotaia
+
+Per le corse con veicoli su rotaia, l’impresa di trasporto ha diritto alla restituzione
+del supplemento fiscale sugli oli minerali e alla restituzione parziale dell’imposta
+sugli oli minerali se le corse sono effettuate per il trasporto di persone con una
+concessione dell’UFT.
+Art. 3b11
+
+Restituzione per corse con battelli
+
+1 Per le corse con battelli, l’impresa di trasporto ha diritto alla restituzione del sup-
+
+plemento fiscale sugli oli minerali e alla restituzione parziale dell’imposta sugli oli
+minerali se le corse:
+a.
+
+sono effettuate per il trasporto di persone con una concessione dell’UFT; o
+
+b.
+
+sono effettuate per il trasporto transfrontaliero di persone con autorizzazione
+federale, a condizione che vi sia un’indennità dei costi non coperti ai sensi
+dell’articolo 28 della legge del 20 marzo 200912 sul trasporto di viaggiatori.
+
+2 Sulle acque di confine sussiste il diritto alla restituzione ai sensi del capoverso 1
+anche per le corse su tratti di linea al di fuori del territorio nazionale svizzero, se
+almeno uno degli attracchi della linea si trova nel territorio nazionale svizzero.
+
+Art. 3c13
+
+Restituzione per corse di sostituzione, di rinforzo e a vuoto
+
+Il diritto alla restituzione ai sensi degli articoli 2–3b vale anche per le corse di sostituzione e di rinforzo nonché per le corse a vuoto effettuate per necessità d’esercizio.
+
+Sezione 3: ...
+Art. 4 e 514
 
 Sezione 4: Restituzione dell’imposta per gli idrocarburi gassosi
 Art. 6
 L’imposta è restituita:
 a.
 
-sull’1,2 per mille del volume imponibile all’atto del carico nelle autocisterne;
+10
+11
+12
+13
+14
 
+sull’1,2 per mille del volume imponibile all’atto del carico nelle autocisterne;
+Introdotto dal n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3069).
+Introdotto dal n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3069).
+RS 745.1
+Introdotto dal n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3069).
+Abrogati dal n. I dell’O del DFF del 25 mag. 2016, con effetto dal 1° ago. 2016
+(RU 2016 2683).
+
+3
+
+641.612
 b.
+
+Imposte
 
 sullo 0,9 per mille del volume imponibile all’atto del carico nei carri cisterna
 ferroviari.
@@ -150,7 +213,7 @@ Calcolo del consumo secondo norma
 1 Per calcolare il consumo secondo norma di un’azienda agricola si parte dal presup-
 
 posto che esso sia costituito per il 16 per cento da benzina e per l’84 per cento da
-olio diesel. Il petrolio, il white spirit e i biocarburanti sono equiparati all’olio diesel.8
+olio diesel. Il petrolio, il white spirit e i biocarburanti sono equiparati all’olio diesel.15
 2 Il consumo secondo norma è calcolato come segue: [(cifra di superficie + 0,5) ×
 
 130 litri × 0,16] + [(cifra di superficie + 0,5) × 100 litri × 0,84].
@@ -165,7 +228,9 @@ Determinazione e calcolo della cifra di superficie
 
 pali seguenti:
 
-8
+15
+
+4
 
 a.
 
@@ -195,14 +260,6 @@ piantagioni di alberi da frutta e colture di bacche;
 f.
 
 vivai di alberi da frutta e forestali;
-Nuovo testo giusta il n. I dell’O del DFF del 25 mag. 2016, in vigore dal 1° ago. 2016
-(RU 2016 2683).
-
-3
-
-641.612
-
-Imposte
 
 g.
 
@@ -219,6 +276,12 @@ foreste;
 j.
 
 canne;
+Nuovo testo giusta il n. I dell’O del DFF del 25 mag. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2683).
+
+641.612
+
+Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
 
 k.
 
@@ -231,14 +294,14 @@ Coefficiente
 
 a.
 
+b.
+
 terreno prativo:
 – sfruttato in modo estensivo
 – altro
 
 0,7
 1,0
-
-b.
 
 aerodromi, piazze d’esercizio e almende
 
@@ -263,8 +326,6 @@ piantagioni di alberi da frutta e colture di bacche 1,5
 f.
 
 vivai di alberi da frutta e forestali
-
-1,5
 
 g.
 
@@ -296,14 +357,14 @@ colture di fiori da recidere
 
 3
 
+1,5
+
 Sezione 6: Restituzione dell’imposta alla silvicoltura
 Art. 9
 1 La restituzione è concessa per le macchine, i veicoli, i lavori e i trasporti di cui
 
 all’allegato 3 ed è calcolata in base al consumo secondo norma ivi menzionato.
 2 Se sono impiegati diversi generi di carburanti:
-
-4
 
 a.
 
@@ -315,23 +376,27 @@ b.
 per i lavori secondo l’allegato 3 numeri 2–4 il richiedente deve fornire indicazioni separate sulle quantità e sulle superfici per i veicoli e le macchine
 muniti di motore a benzina o di motore diesel.
 
-Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
-
-641.612
-
 3 Sono considerate aziende forestali ai sensi dell’articolo 61 capoverso 2 OIOm le
 
 persone che gestiscono una foresta a proprio rischio e pericolo.
 
+5
+
+641.612
+
+Imposte
+
 Sezione 7:
 Restituzione dell’imposta per l’estrazione della pietra da taglio naturale
-Art. 10
-1 La restituzione è concessa per i seguenti lavori effettuati con le macchine di cui al
-capoverso 2:
+Art. 1016
+1 La restituzione è concessa per i seguenti lavori effettuati con macchine e veicoli di
+cui al capoverso 2:
 
 a.
 
-lavori preparatori dell’estrazione della pietra da taglio naturale;
+lavori preparatori dell’estrazione della pietra da taglio naturale, compresi il
+ripristino dello stato naturale e la rinaturalizzazione con materiale proprio; è
+escluso il deposito di materiale esterno;
 
 b.
 
@@ -339,17 +404,18 @@ spaccatura e taglio di grandi blocchi dalla roccia in loco;
 
 c.
 
-trasporto dei blocchi al cantiere di lavorazione situato nell’area della cava o
-nelle immediate vicinanze;
+trasporti all’interno del cantiere nell’area della cava;
 
 d.
 
-taglio dei blocchi in lastrame.
+taglio dei blocchi in lastre con bordi irregolari e con superfici non rifinite
+(lastrame).
 
-2 La restituzione è concessa per le seguenti macchine: escavatrici cingolate, escava-
+2 La restituzione è concessa in particolare per le macchine e i veicoli seguenti:
 
-trici a ragno, trax, caricatrici pneumatiche, carrelli elevatori, autogru, dumper e
-compressori.
+escavatrici cingolate, escavatrici a ragno, trax, caricatrici pneumatiche, carrelli
+elevatori, autogru, tagliatrici-abbattitrici, strumenti per spaccare le pietre, seghe a
+filo, seghe alternative multiple, compressori, dumper, autocarri.
 
 Sezione 8: Altre restituzioni dell’imposta
 Art. 11
@@ -365,46 +431,51 @@ Art. 12
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFF del 28 novembre 19969 sulle agevolazioni fiscali e l’interesse
+L’ordinanza del DFF del 28 novembre 199617 sulle agevolazioni fiscali e l’interesse
 di mora per l’imposta sugli oli minerali è abrogata.
 Art. 13
 
 Modifica di un altro atto normativo
 
-…10
-9
-10
+…18
+16
+17
+18
 
+6
+
+Nuovo testo giusta il n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3069).
 [RU 1997 48, 2001 3383, 2002 3647, 2006 3929, 2007 819 2697, 2008 693, 2010 3211,
 2011 5639]
 La mod. può essere consultata alla RU 2013 4489.
 
-5
+Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
 
 641.612
+
 Art. 14
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
-6
-
-Imposte
+7
 
 641.612
 
-Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
+Imposte
 
-Allegato 111
+Allegato 119
 (art. 1)
 
 Agevolazioni fiscali
-Voce di tariffa12 Designazione della merce
+Voce di tariffa20 Designazione della merce
 
 Aliquota di favore
 Imposta
 
 Impiego
 
-Supplemento fiscale
+Supplemento
+fiscale
 
 per 1000 l
 a 15 °C
@@ -435,24 +506,30 @@ Gruppo 1: Trasporti pubblici
 
 1919
 
-11
-12
+2010
+
+19
+
+20
+
+8
 
 benzolo
-154.–
 toluolo
-154.–
 xilolo
-154.–
 naftalene
-154.–
-altre miscele d’idrocarburi aromatici 154.–
+altre miscele d’idrocarburi aromatici
 oli di creosoto
-154.–
 altri prodotti della voce 2707
-154.–
 oli greggi di petrolio o di minerali
 bituminosi
+
+154.–
+154.–
+154.–
+154.–
+154.–
+154.–
 154.–
 
 esente
@@ -461,97 +538,72 @@ esente
 esente
 esente
 esente
+esente
+
+154.–
+
 esente
 
 benzina e sue frazioni
+154.–
+161.50
 white spirit
 oli di questa voce
+172.80
 petrolio:
 – impiegato nei veicoli stradali:
 – – secondo l’articolo 3
+165.60
 – – secondo l’articolo 2
+439.50
 – impiegato nei veicoli su rotaia
 o nei battelli
+165.60
 olio diesel:
 – impiegato nei veicoli stradali:
 – – secondo l’articolo 3
+172.80
 – – secondo l’articolo 2
+458.70
 – impiegato nei veicoli su rotaia
 o nei battelli
-oli di questa voce:
+172.80
+oli in questa voce:
 – impiegati nei veicoli stradali:
 – – secondo l’articolo 3
+172.80
 – – secondo l’articolo 2
+458.70
 – impiegati nei veicoli su rotaia
 o nei battelli
-
-154.–
-161.50
 172.80
+quota di oli minerali in miscele di
+questa voce e quota di biodiesel senza
+agevolazione fiscale
 
 esente
 esente
 esente
-
-165.60
-439.50
-
 esente
 esente
-
-165.60
-
 esente
-
-172.80
-458.70
-
+esente
+esente
+esente
+esente
 esente
 esente
 
-172.80
-
-esente
-
-172.80
-458.70
-
-esente
-esente
-
-172.80
-
-esente
-
-esente
-
-Corse di imprese
-pubbliche di trasporto
-effettuate nell’ambito di
-una concessione del
-Dipartimento federale
-dell’ambiente, dei
-trasporti, dell’energia e
-delle comunicazioni:
-– con veicoli su rotaia;
-– con battelli;
-– su strada.
-Sono incluse le corse di
-sostituzione o di rinforzo nonché le corse a
-vuoto effettuate per
-necessità d’esercizio.
-
-Aggiornato dal n. II cpv. 1 dell’O del DFF del 25 mag. 2016 (RU 2016 2683) e dal n. I
-dell’O del DFF del 28 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4157).
+Aggiornato dal n. II cpv. 1 dell’O del DFF del 25 mag. 2016 (RU 2016 2683), dal n. I
+dell’O del DFF del 28 ott. 2016 (RU 2016 4157) e dal n. II dell’O del DFF del 18 set.
+2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
 Vedi RS 632.10, Allegato
-
-7
 
 641.612
 
-Voce di tariffa
+Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
 
-2010
+Voce di tariffa20 Designazione della merce
 
 2711.
 1110
@@ -560,32 +612,33 @@ Voce di tariffa
 1410
 1910
 
-Imposte
+2110
+2910
 
-Designazione della merce
-
-quota di oli minerali in miscele di
-questa voce e quota di biodiesel
-senza agevolazione fiscale
 – impiegati nei veicoli stradali:
 – – secondo l’articolo 3
 – – secondo l’articolo 2
-– impiegati nei veicoli su rotaia o
-nei battelli
+– impiegati nei veicoli su rotaia
+o nei battelli
 gas di petrolio e altri idrocarburi
 gassosi:
 – liquefatti:
 – – gas naturale
 – – propano
 – – butani
-– – etilene, propilene, butilene e
-butadiene
+– – etilene, propilene, butilene
+e butadiene
+– – altri
+
+– allo stato gassoso:
+– – gas naturale
 – – altri
 
 Aliquota di favore
 Imposta
 
-Supplemento fiscale
+Supplemento
+fiscale
 
 172.80
 458.70
@@ -616,13 +669,6 @@ Impiego
 per 1000 kg
 fr.
 
-– allo stato gassoso:
-– – gas naturale
-– – altri
-
-2110
-2910
-
 66.70
 66.70
 
@@ -635,6 +681,9 @@ fr.
 
 2901.
 
+2905.
+3826.
+
 1011
 2110
 2210
@@ -642,29 +691,7 @@ fr.
 2411
 2911
 
-2905.
-
-1110
-3826.
-0010
-
-2710.
-1211
-1912
-
-8
-
 idrocarburi aciclici, gassosi
-
-metanolo
-quota di oli minerali in miscele di
-questa voce e quota di biodiesel
-senza agevolazione fiscale
-– impiegati nei veicoli stradali:
-– – secondo l’articolo 3
-– – secondo l’articolo 2
-– impiegati nei veicoli su rotaia o
-nei battelli
 
 91.80
 91.80
@@ -684,39 +711,84 @@ esente
 
 esente
 
+1110
+
+metanolo
+
+0010
+
+quota di oli minerali in miscele di
+questa voce e quota di biodiesel senza
+agevolazione fiscale
+– impiegati nei veicoli stradali:
+– – secondo l’articolo 3
 172.80
+– – secondo l’articolo 2
 458.70
-
-esente
-esente
-
+– impiegati nei veicoli su rotaia
+o nei battelli
 172.80
 
+esente
+esente
 esente
 
 Gruppo 2: Agricoltura, silvicoltura, estrazione della pietra da taglio
 naturale, pesca professionale
-Per l’agricoltura, la
-silvicoltura, l’estrazione
-della pietra da taglio
+2710.
+1211
+1912
+
 benzina e sue frazioni
+olio diesel
+
 154.–
+172.80
+
 esente
+esente
+
+Per l’agricoltura, la
+silvicoltura,
+l’estrazione della
+pietra da taglio
 naturale e la pesca
 professionale
-olio diesel
-172.80 esente
+
+9
 
 641.612
 
-Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
+Imposte
 
-Voce di tariffa
+Voce di tariffa20 Designazione della merce
+
+Aliquota di favore
+Imposta
 
 2010
 3826.
 0010
 
+172.80
+quota di oli minerali in miscele di
+questa voce e quota di biodiesel senza
+agevolazione fiscale
+quota di oli minerali in miscele di
+questa voce e quota di biodiesel senza
+172.80
+agevolazione fiscale
+
+Impiego
+
+Supplemento
+fiscale
+
+esente
+
+esente
+
+Gruppo 3: Carburanti per determinate utilizzazioni stazionarie21
 2707.
 
 1010
@@ -727,11 +799,38 @@ Voce di tariffa
 9110
 9910
 
-2709.
+benzolo
+toluolo
+xilolo
+naftalene
+altre miscele d’idrocarburi aromatici
+oli di creosoto
+altri prodotti della voce 2707
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
 0010
 
-2710.
+oli greggi di petrolio o di minerali
+bituminosi
+
+8.80
+
+esente
 
 1211
 1212
@@ -741,6 +840,60 @@ Voce di tariffa
 1919
 2010
 
+benzina e sue frazioni
+white spirit
+oli di questa voce
+petrolio
+olio diesel
+oli di questa voce
+quota di oli minerali in miscele di
+questa voce
+
+8.80
+9.20
+3.—
+9.50
+3.—
+3.—
+
+esente
+esente
+esente
+esente
+esente
+esente
+
+3.—
+
+esente
+
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+2709.
+2710.
+
 2901.
 
 1091
@@ -749,7 +902,9 @@ Voce di tariffa
 
 2902.
 
-13
+21
+
+10
 
 1110
 1910
@@ -758,120 +913,48 @@ Voce di tariffa
 4110
 4210
 4310
-4410
-6010
-7010
-9010
 
-Designazione della merce
-
-quota di oli minerali in miscele di
-questa voce e quota di biodiesel
-senza agevolazione fiscale
-quota di oli minerali in miscele di
-questa voce e quota di biodiesel
-senza agevolazione fiscale
-
-Aliquota di favore
-Imposta
-
-Supplemento fiscale
-
-172.80
-
-esente
-
-172.80
-
-esente
-
-Impiego
-
-Gruppo 3: Carburanti per determinate utilizzazioni stazionarie13
-– Propulsione di
-benzolo
-8.80 esente
-motori per impianti
-toluolo
-8.80 esente
-di cogenerazione
-xilolo
-8.80 esente
-forza-calore
-– Propulsione di
-naftalene
-8.80 esente
-impianti fissi per la
-altre miscele d’idrocarburi aromatici 8.80 esente
-produzione di eneroli di creosoto
-8.80 esente
-8.80 esente
-gia elettrica e di imaltri prodotti della voce 2707
-pianti trasportabili,
-ma funzionanti sul
-oli greggi di petrolio o di minerali
-posto, esclusi i genebituminosi
-8.80 esente
-ratori appartenenti a
-macchine e veicoli
-benzina e sue frazioni
-8.80 esente
-diesel-elettrici
-9.20 esente
-white spirit
-– Prova al banco di
-oli di questa voce
-3.— esente
-motori nuovi di copetrolio
-9.50 esente
-struzione propria
-olio diesel
-3.— esente
-– Propulsione di
-oli di questa voce
-3.— esente
-motori di pompe di
-quota di oli minerali in miscele di
-calore fisse (per la
-questa voce
-3.— esente
-produzione di calore
-o la produzione alternata di calore e
 idrocarburi aciclici, diversi da quelli
-freddo)
 gassosi
-8.80 esente
-8.80 esente
-8.80 esente
+
 idrocarburi ciclici
-8.80 esente
-8.80 esente
-8.80 esente
-8.80 esente
-8.80 esente
-8.80 esente
-8.80 esente
-8.80 esente
-8.80 esente
-8.80 esente
-8.80 esente
+
+– Propulsione di
+motori per impianti di cogenerazione forzacalore
+– Propulsione di
+impianti fissi
+per la produzione di energia
+elettrica e di
+impianti trasportabili, ma
+funzionanti sul
+posto, esclusi i
+generatori appartenenti a
+macchine e veicoli dieselelettrici
+– Prova al banco
+di motori nuovi
+di costruzione
+propria
+– Propulsione di
+motori di pompe di calore fisse (per la produzione di
+calore o la produzione alternata di calore e
+freddo)
 
 I motori a combustione interna fissi nonché le turbine a gas possono essere fatti funzionare soltanto con combustibili e carburanti secondo l’all. 5 dell’O del 16 dic. 1985 contro
 l’inquinamento atmosferico (RS 814.318.142.1).
 
-9
-
 641.612
 
-Voce di tariffa
+Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
 
-Imposte
-
-Designazione della merce
+Voce di tariffa20 Designazione della merce
 
 Aliquota di favore
 Imposta
 
+4410
+6010
+7010
+9010
 2905.
 1110
 1210
@@ -903,12 +986,15 @@ Imposta
 0010
 …
 
-10
+8.80
+8.80
+8.80
+8.80
 
-alcoli aciclici e loro derivati
-alogenati, solfonati, nitrati o nitrosi
-
-Supplemento fiscale
+esente
+esente
+esente
+esente
 
 8.80
 8.80
@@ -968,8 +1054,8 @@ esente
 
 quota di oli minerali in miscele di
 questa voce
-carburanti provenienti da altre
-materie prime
+carburanti provenienti da altre materie
+prime
 
 3.—
 
@@ -979,19 +1065,24 @@ esente
 
 esente
 
+alcoli aciclici e loro derivati alogenati,
+solfonati, nitrati o nitrosi
+
 eteri, eteri-alcoli, eteri-fenoli, eterialcoli-fenoli, perossidi di alcoli,
-perossidi di eteri, perossidi di
-chetoni (di costituzione chimica
-definita o no) e loro derivati alogenati, solfonati, nitrati o nitrosi
+perossidi di eteri, perossidi di chetoni
+(di costituzione chimica definita o no)
+e loro derivati alogenati, solfonati,
+nitrati o nitrosi
 
 inibitori di ossidazione, additivi
 peptizzanti, preparazioni per migliorare la viscosità, additivi contro la
 corrosione e altri additivi preparati,
 per oli minerali o per altri liquidi
-adoperati per gli stessi scopi degli
-oli minerali, diversi dagli additivi
-per oli lubrificanti
-solventi e diluenti organici compositi, non nominati né compresi altrove;
+adoperati per gli stessi scopi degli oli
+minerali, diversi dagli additivi per oli
+lubrificanti
+solventi e diluenti organici compositi,
+non nominati né compresi altrove;
 preparazioni per togliere pitture e
 vernici
 alchilbenzeni e alchilnaftaleni in
@@ -999,13 +1090,16 @@ miscele
 
 Impiego
 
+Supplemento
+fiscale
+
+11
+
 641.612
 
-Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
+Imposte
 
-Voce di tariffa
-
-Designazione della merce
+Voce di tariffa20 Designazione della merce
 
 Aliquota di favore
 Imposta
@@ -1020,26 +1114,25 @@ oli per il riscaldamento:
 
 Impiego
 
-Supplemento fiscale
+Supplemento
+fiscale
 
 esente
 
 – Propulsione di
-motori per impianti
-di cogenerazione
-forza-calore
+motori per impianti di cogenerazione forzacalore
 – Propulsione di
-impianti fissi per la
-produzione di energia elettrica e di impianti trasportabili,
-ma funzionanti sul
-posto, esclusi i generatori appartenenti a
-macchine e veicoli
-diesel-elettrici
+impianti fissi
+per la produzione di energia
+elettrica e di
+impianti trasportabili, ma
+funzionanti sul
+posto, esclusi i
+generatori appartenenti a
+macchine e veicoli dieselelettrici
 – Propulsione di
-motori di pompe di
-calore fisse (per la
-produzione di calore
-o la produzione alternata di calore e
+motori di pompe di calore fisse (per la produzione di
+calore o la produzione alternata di calore e
 freddo)
 
 per 1000 kg
@@ -1092,6 +1185,8 @@ Fr.
 2110
 2910
 
+12
+
 – allo stato gassoso:
 – – gas naturale
 – – altri
@@ -1101,46 +1196,50 @@ Fr.
 esente
 
 – Propulsione di
-turbine per comprimere il gas naturale
-trasportato in gasdotti di transito ecc.
+turbine per
+comprimere il
+gas naturale trasportato in gasdotti di transito
+ecc.
 – Propulsione di
-turbine e motori a
-gas di impianti fissi
-per la produzione di
-energia elettrica e di
-impianti di cogenerazione forza-calore
-– Prova al banco di
-motori e di turbine a
-gas nuovi, di costruzione propria
-– Propulsione di
-turbine e motori a
-gas di pompe di calore fisse (per la
-produzione di calore
-o la produzione alternata di calore e
-freddo)
-
-11
+turbine e motori
+a gas di impianti
+fissi per la produzione di
+energia elettrica
+e di impianti di
 
 641.612
 
-Voce di tariffa
+Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
 
-Imposte
-
-Designazione della merce
+Voce di tariffa20 Designazione della merce
 
 Aliquota di favore
 Imposta
 
 Impiego
 
-Supplemento fiscale
+Supplemento
+fiscale
 
+cogenerazione
+forza-calore
+– Prova al banco
+di motori e di
+turbine a gas
+nuovi, di costruzione propria
+– Propulsione di
+turbine e motori
+a gas di pompe
+di calore fisse
+(per la produzione di calore o
+la produzione
+alternata di calore e freddo)
 per 1000 l
 à 15 °C
 fr.
 
 2901.
+
 1011
 2110
 2210
@@ -1182,27 +1281,25 @@ petrolio per aeromobili
 
 esente
 
-gasolio
-
-3.—
-
-esente
-
 – Propulsione di
-turbine e motori a
-gas di impianti fissi
-per la produzione di
-energia elettrica e di
-impianti di cogenerazione forza-calore
-– Prova al banco di
-motori e di turbine a
-gas nuovi, di costruzione propria
+turbine e motori
+a gas di impianti
+fissi per la produzione di
+energia elettrica
+e di impianti di
+cogenerazione
+forza-calore
+– Prova al banco
+di motori e di
+turbine a gas
+nuovi, di costruzione propria
 – Propulsione di
-turbine e motori a
-gas di pompe di calore fisse (per la
-produzione di calore
-o la produzione alternata di calore e
-freddo)
+turbine e motori
+a gas di pompe
+di calore fisse
+(per la produzione di calore o
+la produzione
+alternata di calore e freddo)
 
 Gruppo 4: Altri
 2710.
@@ -1211,10 +1308,6 @@ Gruppo 4: Altri
 1291
 2710.
 1911
-2710.
-1999
-
-12
 
 Trasformazione
 petrolchimica
@@ -1222,8 +1315,37 @@ Riscaldamento
 industriale
 Test di reattori sul
 banco di prova
-Lavatura di gas greggi
-in impianti petrolchimici
+
+13
+
+641.612
+
+Imposte
+
+Voce di tariffa20 Designazione della merce
+
+Aliquota di favore
+Imposta
+
+2710.
+1999
+
+14
+
+gasolio
+
+3.—
+
+Impiego
+
+Supplemento
+fiscale
+
+esente
+
+Lavatura di gas
+greggi in impianti
+petrolchimici
 
 641.612
 
@@ -1292,7 +1414,7 @@ Olio diesel
 1196
 1275
 
-13
+15
 
 641.612
 
@@ -1339,7 +1461,8 @@ terzi:
 3
 – scortecciatrici manuali, per m stero
 0,5
-– grandi scortecciatrici e grandi macchine per diramare, per m3 ste- 0,8
+3
+– grandi scortecciatrici e grandi macchine per diramare, per m ste- 0,8
 ro
 – macchine per sminuzzare le ramaglie e piccole truciolatrici fino a 0,7
 100 CV, per m3 di trucioli
@@ -1356,7 +1479,7 @@ b. esbosco con argani a motore, gru teleferiche fisse e mobili
 – sopra a 800 m, per m3 di legname trasportato
 1,2
 
-14
+16
 
 Olio diesel
 
@@ -1383,18 +1506,18 @@ Olio diesel
 Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
 
 641.612
-Allegato 414
+Allegato 422
 (art. 4 cpv. 1)
 
-14
+22
 
 Abrogato dal n. II cpv. 2 dell’O del DFF del 25 mag. 2016, con effetto dal 1° ago. 2016
 (RU 2016 2683).
 
-15
+17
 
 641.612
 
-16
+18
 
 Imposte
