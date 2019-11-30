@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "547.11"
 title: "Verordnung über die öffentlichen Ruhetage und den Sonntagsverkauf"
 lang: "de"
-version: "2012-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/547.11/versions/2319/show_as_json"
+version: "2019-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/547.11/versions/2509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3833"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die öffentlichen Ruhetage und den Sonntagsverkauf
 
 (Ruhetagsverordnung, RTV)
 
-Vom 14.12.2010 (Stand 01.03.2012)
+Vom 14.12.2010 (Stand 01.12.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -34,6 +34,8 @@ beschliesst:
 <sup>1</sup> Massgebende Dachorganisationen im Sinne von § 8 Abs. 2 des Gesetzes sind die Wirtschaftskammer Baselland und der Gewerkschaftsbund Baselland.
 
 <sup>2</sup> Die 2 bewilligungsfreien Sonntage werden in Abstimmung mit den örtlichen Gewerbe- und Industrievereinen aus 6 möglichen Daten ausgewählt.
+
+<sup>2<sup>bis</sup></sup> In der Gemeinde Laufen steht neben den 6 möglichen Daten auch der 1. Mai für einen Saisonverkauf zur Auswahl. \*
 
 <sup>3</sup> Der Vorschlag muss bis spätestens 31. Dezember des Vorjahres schriftlich beim Kantonalen Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland) eingereicht werden.
 
@@ -84,6 +86,7 @@ GS 37.0315
 | 14.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 37.0315 |
 | 14.02.2012 | 01.03.2012 | Ingress | geändert | GS 37.831 |
 | 14.02.2012 | 01.03.2012 | § 5a | eingefügt | GS 37.831 |
+| 26.11.2019 | 01.12.2019 | § 2 Abs. 2<sup>bis</sup> | eingefügt | GS 2019.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -91,6 +94,7 @@ GS 37.0315
 |---|---|---|---|---|
 | Erlass | 14.12.2010 | 01.01.2011 | Erstfassung | GS 37.0315 |
 | Ingress | 14.02.2012 | 01.03.2012 | geändert | GS 37.831 |
+| § 2 Abs. 2<sup>bis</sup> | 26.11.2019 | 01.12.2019 | eingefügt | GS 2019.067 |
 | § 5a | 14.02.2012 | 01.03.2012 | eingefügt | GS 37.831 |
 
 [^1]: GS 29.276, SGS 100
