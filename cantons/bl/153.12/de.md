@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.12"
 title: "Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.12/versions/1549/show_as_json"
+version: "2019-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.12/versions/3924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3041"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls
 
-Vom 27.06.2000 (Stand 01.01.2016)
+Vom 27.06.2000 (Stand 01.12.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 32 Absatz 2 Buchstabe a des Gesetzes vom 25. September 1997[^1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz),
+gestützt auf § 32 Abs. 2 Bst. a des Gesetzes über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^1],
 
 beschliesst:
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3 Unbefristetes Arbeitsverhältnis
 
-<sup>1</sup> Beim unbefristeten Arbeitsverhältnis wird im Falle von Arbeitsunfähigkeit nach Ablauf der Probezeit der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen ab dem 1. Tag der Arbeitsunfähigkeit und während maximal 730 Tagen pro Fall ausbezahlt. Vorbehalten bleibt § 4 Absatz 2. \*
+<sup>1</sup> Beim unbefristeten Arbeitsverhältnis wird im Falle von Arbeitsunfähigkeit nach Ablauf der Probezeit der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen ab dem 1. Tag der Arbeitsunfähigkeit und während maximal 730 Tagen pro Fall ausbezahlt. Vorbehalten bleibt § 4 Abs. 2. \*
 
 <sup>2</sup> Arbeitsunfähigkeit, die durch Wiederaufnahme der Arbeit während weniger als 90 Kalendertagen unterbrochen wird, gilt als zusammenhängend, sofern sie nicht nach vertrauensärztlichem Zeugnis auf verschiedene Krankheiten oder Unfälle zurückzuführen ist.
 
@@ -51,9 +51,9 @@ beschliesst:
 
 <sup>1</sup> Den vom Volk, vom Landrat, vom Regierungsrat oder vom Kantonsgericht gewählten Mitarbeiterinnen und Mitarbeitern wird im Falle von Arbeitsunfähigkeit der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen ab dem 1. Tag der Arbeitsunfähigkeit und während maximal 730 Tagen pro Fall ausbezahlt.
 
-<sup>2</sup> Die Bestimmungen von § 3 Absatz 2 und Absatz 3 gelten sinngemäss.
+<sup>2</sup> Die Bestimmungen von § 3 Abs. 2 und Abs. 3 gelten sinngemäss.
 
-<sup>3</sup> Endet das Arbeitsverhältnis infolge Nichtwiederwahl oder weil sich die Mitarbeiterin bzw. der Mitarbeiter infolge Arbeitsunfähigkeit der Wiederwahl nicht mehr stellt und dauert die Arbeitsunfähigkeit über den Ablauf der Amtsperiode hinaus fort, so erlischt der Lohnanspruch erst bei Wiedereintritt der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht gemäss Absatz 1.
+<sup>3</sup> Endet das Arbeitsverhältnis infolge Nichtwiederwahl oder weil sich die Mitarbeiterin bzw. der Mitarbeiter infolge Arbeitsunfähigkeit der Wiederwahl nicht mehr stellt und dauert die Arbeitsunfähigkeit über den Ablauf der Amtsperiode hinaus fort, so erlischt der Lohnanspruch erst bei Wiedereintritt der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht gemäss Abs. 1.
 
 ###### § 4 Probezeit und befristetes Arbeitsverhältnis
 
@@ -66,20 +66,20 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Bei lückenlos aufeinanderfolgenden befristeten Verträgen im Geltungsbereich des kantonalen Personalrechts bemisst sich der Anspruch auf Lohnzahlung nach der kumulierten Gesamtdauer der aufeinanderfolgenden befristeten Verträge. \*
 
-<sup>2</sup> Die Dauer der Lohnzahlung bei Arbeitsunfähigkeit während der Probezeit folgt den Grundsätzen von Absatz 1.
+<sup>2</sup> Die Dauer der Lohnzahlung bei Arbeitsunfähigkeit während der Probezeit folgt den Grundsätzen von Abs. 1.
 
 ###### § 5 Kürzung, Verweigerung oder Rückforderung der Lohnzahlung
 
-<sup>1</sup> Die Anstellungsbehörden können Lohnzahlungen kürzen, verweigern oder bei bereits erfolgter Zahlung zurückfordern bei
+<sup>1</sup> Die Anstellungsbehörden können Lohnzahlungen kürzen, verweigern oder bei bereits erfolgter Zahlung zurückfordern bei:
 
-- a. absichtlichem Herbeiführen einer Arbeitsunfähigkeit,
-- b. pflichtwidrigem Verhalten während der gemeldeten Arbeitsunfähigkeit,
-- c. absichtlich verspätetem Arztbesuch,
-- d. selbst zu verantwortender ungünstiger Beeinflussung des Heilungsverlaufes,
-- e. Nichtbefolgen der Melde- und Auskunftsplicht,
+- a. absichtlichem Herbeiführen einer Arbeitsunfähigkeit;
+- b. pflichtwidrigem Verhalten während der gemeldeten Arbeitsunfähigkeit;
+- c. absichtlich verspätetem Arztbesuch;
+- d. selbst zu verantwortender ungünstiger Beeinflussung des Heilungsverlaufes;
+- e. Nichtbefolgen der Melde- und Auskunftsplicht;
 - f. Verweigerung der Abtretung von Ansprüchen gegen Dritte.
 
-<sup>2</sup> Werden bei unfallbedingter Arbeitsunfähigkeit Versicherungsleistungen gemäss Bundesgesetz vom 20. März 1981[^2] über die Unfallversicherung (UVG) gekürzt oder nicht erbracht, so gilt dies auch für die Lohnzahlung gemäss § 3 und § 4.
+<sup>2</sup> Werden bei unfallbedingter Arbeitsunfähigkeit Versicherungsleistungen gemäss Bundesgesetz über die Unfallversicherung (UVG) vom 20. März 1981[^2] gekürzt oder nicht erbracht, so gilt dies auch für die Lohnzahlung gemäss § 3 und § 4.
 
 ###### § 5a \* Nettolohn bei Arbeitsunfähigkeit
 
@@ -101,9 +101,12 @@ beschliesst:
 
 ###### § 9 Versicherungsdeckung bei Beendigung des Arbeitsverhältnisses und bei unbezahltem Urlaub
 
-<sup>1</sup> Bei Beendigung des Arbeitsverhältnisses bleibt die Versicherungsdeckung der Unfallversicherung bis zum Antritt einer neuen Stelle, längstens jedoch während 30 Kalendertagen, vollumfänglich bestehen.
+<sup>1</sup> Bei Beendigung des Arbeitsverhältnisses bleibt die Versicherungsdeckung der Unfallversicherung bis zum Antritt einer neuen Stelle, längstens jedoch während 31 Kalendertagen, vollumfänglich bestehen. \*
 
-<sup>2</sup> Bei unbezahltem Urlaub von bis zu 30 Kalendertagen bleiben Mitarbeiterinnen und Mitarbeiter gegen die Folgen von Unfall versichert. Dauert der unbezahlte Urlaub länger als 30 Kalendertage, schliesst die Anstellungsbehörde im Namen und auf Rechnung der Mitarbeiterin oder des Mitarbeiters eine Unfallversicherung (sogenannte Abredeversicherung) ab.
+<sup>2</sup> Bei unbezahltem Urlaub von bis zu 31 Kalendertagen bleiben Mitarbeiterinnen und Mitarbeiter gegen die Folgen von Unfall versichert. Dauert der unbezahlte Urlaub länger als 31 Kalendertage, schliesst die Anstellungsbehörde im Namen und auf Rechnung der Mitarbeiterin oder des Mitarbeiters folgende Versicherungen ab: \*
+
+- a. \* ab dem 32. Kalendertag für maximal weitere 180 Tage (bis zum 211. Tag) eine Abredeversicherung;
+- b. \* ab dem 212. Tag bis zum letzten Tag des unbezahlten Urlaubs eine Zusatzversicherung.
 
 # 4 Leistungen Dritter
 
@@ -161,7 +164,7 @@ beschliesst:
 
 ###### § 18 Unterbruch der Ferien
 
-<sup>1</sup> Erkrankt oder verunfallt eine Mitarbeiterin oder ein Mitarbeiter während der Ferien dermassen, dass eine Arbeitsunfähigkeit bestehen würde, können die durch die Gesundheitsstörung verlorenen Ferientage nachbezogen werden, wenn
+<sup>1</sup> Erkrankt oder verunfallt eine Mitarbeiterin oder ein Mitarbeiter während der Ferien dermassen, dass eine Arbeitsunfähigkeit bestehen würde, können die durch die Gesundheitsstörung verlorenen Ferientage nachbezogen werden, wenn:
 
 - a. die Gesundheitsstörung länger als 3 Kalendertage andauert,
 - b. die Krankheits- oder Unfalltage durch ein am Ferienort ausgestelltes Arztzeugnis bestätigt werden und
@@ -175,9 +178,9 @@ beschliesst:
 
 <sup>1</sup> Im Falle von bei Inkrafttreten dieser Verordnung vorbestehender Arbeitsunfähigkeit infolge Krankheit oder Unfalls wird die Lohnfortzahlungsdauer gemäss § 3 und § 4 ab Beginn der Arbeitsunfähigkeit berechnet.
 
-###### § 19a \* Übergangsbestimmung zu § 4 Absatz 1<sup>bis</sup>
+###### § 19a \* Übergangsbestimmung zu § 4 Abs. 1<sup>bis</sup>
 
-<sup>1</sup> Die Lohnfortzahlungsdauer gemäss § 4 Absatz 1<sup>bis</sup> kommt nicht zur Anwendung, wenn die Arbeitsunfähigkeit infolge Krankheit oder Unfall vor Inkrafttreten dieser Bestimmung eingetreten ist.
+<sup>1</sup> Die Lohnfortzahlungsdauer gemäss § 4 Abs. 1<sup>bis</sup> kommt nicht zur Anwendung, wenn die Arbeitsunfähigkeit infolge Krankheit oder Unfall vor Inkrafttreten dieser Bestimmung eingetreten ist.
 
 ###### § 20 Aufhebung bisherigen Rechts
 
@@ -206,6 +209,10 @@ GS 33.1289
 | 28.06.2016 | 01.01.2016 | § 4 Abs. 1<sup>bis</sup> | eingefügt | GS 2016.025 |
 | 28.06.2016 | 01.01.2016 | § 13 Abs. 1<sup>bis</sup> | eingefügt | GS 2016.025 |
 | 28.06.2016 | 01.01.2016 | § 19a | eingefügt | GS 2016.025 |
+| 05.11.2019 | 01.12.2019 | § 9 Abs. 1 | geändert | GS 2019.060 |
+| 05.11.2019 | 01.12.2019 | § 9 Abs. 2 | geändert | GS 2019.060 |
+| 05.11.2019 | 01.12.2019 | § 9 Abs. 2, Bst. a. | eingefügt | GS 2019.060 |
+| 05.11.2019 | 01.12.2019 | § 9 Abs. 2, Bst. b. | eingefügt | GS 2019.060 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -219,10 +226,14 @@ GS 33.1289
 | § 3a | 07.07.2009 | 01.08.2009 | eingefügt | GS 36.1164 |
 | § 4 Abs. 1<sup>bis</sup> | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
 | § 5a | 23.04.2013 | 01.04.2013 | totalrevidiert | GS 38.114 |
+| § 9 Abs. 1 | 05.11.2019 | 01.12.2019 | geändert | GS 2019.060 |
+| § 9 Abs. 2 | 05.11.2019 | 01.12.2019 | geändert | GS 2019.060 |
+| § 9 Abs. 2, Bst. a. | 05.11.2019 | 01.12.2019 | eingefügt | GS 2019.060 |
+| § 9 Abs. 2, Bst. b. | 05.11.2019 | 01.12.2019 | eingefügt | GS 2019.060 |
 | § 13 Abs. 1<sup>bis</sup> | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
 | § 19a | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
 
-[^1]: SGS 150, GS 32.1008
+[^1]: SGS 150
 [^2]: SR 832.20
 [^3]: SR 311.0
 [^4]: GS 26.404, SGS 157.71
