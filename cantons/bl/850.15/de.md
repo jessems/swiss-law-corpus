@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/14283/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/14285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "pdf"
 ---
@@ -15,7 +15,8 @@ format: "pdf"
 
 Verordnung
 über die Kinder- und Jugendhilfe
-Vom 3. Dezember 2013 (Stand 1. Januar 2017)
+Vom 3. Dezember 2013 (Stand 1. Dezember 2019)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) sowie
 § 28a des Gesetzes vom 21. Juni 20012) über die Sozial-, die Jugend- und die
@@ -33,10 +34,11 @@ die Anerkennung von Wohnheimen und von Pflegefamilien;
 b.
 die Beiträge an die Kosten von Kindern und Jugendlichen in Wohnheimen
 und in Pflegefamilien;
-c.
-die Kostenbeteiligung der Unterhaltspflichtigen, der Minderjährigen mit
+c. * die Kostenbeteiligung der Unterhaltspflichtigen, der Minderjährigen mit
 eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung
-sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 Sozialhilfegesetz weiterhin Anspruch auf Beiträge haben.
+sowie der jungen Erwachsenen, die gemäss § 28 Abs. 3 Sozialhilfegesetz
+weiterhin Anspruch auf Beiträge haben;
+d. * die Ausgestaltung von Leistungsvereinbarungen im Bereich der Familienpflege.
 
 1 Anerkennung von Wohnheimen
 
@@ -49,8 +51,6 @@ a.
 sie eine Einrichtung der stationären Jugendhilfe sind;
 b.
 sie überwiegend Minderjährige zur Betreuung aufnehmen;
-c.
-sie im Besitze einer Betriebsbewilligung sind;
 1) GS 29.276, SGS 100
 2) GS 34.0143, SGS 850
 
@@ -62,8 +62,10 @@ GS 38.0318
 
 850.15
 
+c.
 d.
 
+sie im Besitze einer Betriebsbewilligung sind;
 sie ihre Betriebsrechungen offenlegen, eine Kostenrechnung führen und
 einen wirtschaftlichen Betrieb gewährleisten können;
 ihr Platzangebot und ihr Konzept einem ausgewiesenem qualitativen und
@@ -79,8 +81,12 @@ Entscheid
 Das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt) entscheidet
 über die Anerkennungsgesuche.
 2
-Vor einem Anerkennungsentscheid ist zu § 2 Absatz 1 Buchstabe e die Stellungnahme der Kommission «Ergänzende Hilfen zur Erziehung» Basel-Stadt
-und Basel-Landschaft einzuholen. *
+Vor einem Anerkennungsentscheid ist bezüglich des Bedarfs im Sinne
+von § 2 Abs. 1 Bst. e die Stellungnahme der Kommission «Ergänzende Hilfen
+zur Erziehung» Basel-Stadt und Basel-Landschaft einzuholen. *
+2bis
+Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden
+werden. *
 3
 Das Amt unterstellt anerkannte Wohnheime, welche die Voraussetzungen der
 Interkantonalen Vereinbarung vom 13. Dezember 2002 1) für soziale Einrichtungen (kurz: IVSE) erfüllen, dieser Vereinbarung.
@@ -148,9 +154,11 @@ Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen
 für die Unterbringung die Voraussetzungen gemäss Art. 2a Absatz 1 Buchstaben a und b der Verordnung vom 19. Oktober 19771) über die Aufnahme von
 Pflegekindern erfüllt sein müssen. *
 3
-Die Kindesschutzbehörde oder die indizierende Stelle muss den Nachweis erbringen, dass kein geeigneter Platz in einem anerkannten kantonalen oder
-ausserkantonalen Wohnheim zur Verfügung steht bzw. innert angemessener
-Frist zur Verfügung stehen wird.
+Die Kindesschutzbehörde oder die indizierende Stelle muss im Rahmen des
+Gesuchs um Anerkennung den Nachweis erbringen, dass kein geeigneter
+Platz in einem anerkannten kantonalen oder ausserkantonalen Wohnheim zur
+Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird
+und dass die Bedingungen gemäss Abs. 2 erfüllt sind. *
 4
 Das Amt entscheidet über die Anerkennung.
 
@@ -169,7 +177,7 @@ GS 38.0318
 Anerkennung (§ 30 Abs. 2 SHG)
 1
 Pflegefamilien, die Minderjährige im Sinne von Artikel 4 Absatz 1 und 2 der
-Verordnung vom 19. Oktober 19771) über die Aufnahme von Pflegekindern aufnehmen, können anerkannt werden.
+Verordnung vom 19. Oktober 19772) über die Aufnahme von Pflegekindern aufnehmen, können anerkannt werden.
 2
 Anerkannt werden können auch Pflegefamilien, die Minderjährige zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege in ihren
 Haushalt aufnehmen.
@@ -187,7 +195,7 @@ Anerkennung als Pflegefamilie
 Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden:
 a.
 wenn sie im Besitze einer Bewilligung zur Aufnahme des Pflegekindes
-gemäss § 76 Absatz 1 des Gesetzes vom 16. November 2006 2) über die
+gemäss § 76 Absatz 1 des Gesetzes vom 16. November 2006 3) über die
 Einführung des Zivilgesetzbuches (EG ZGB) ist oder
 b.
 wenn sie einen empfehlenden Bericht einer Fachstelle in Sozial- oder Familienberatung vorlegt, sofern sie in einem Kanton wohnt, der für das
@@ -211,8 +219,8 @@ den Kontakt mit der Schule oder mit der Arbeitgeberin oder dem Arbeitgeber;
 e.
 die Aufenthalte bei den Eltern.
 
-1) SR 211.222.338
-2) GS 36.0153, SGS 211
+2) SR 211.222.338
+3) GS 36.0153, SGS 211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -225,8 +233,15 @@ GS 38.0318
 § 11
 Anerkennung als Fachpflegefamilie
 1
-Eine anerkannte Pflegefamilie für ein bestimmtes Pflegekind kann als Fachpflegefamilie für das Pflegekind anerkannt werden, wenn sie die besondere
-Fachlichkeit, eine entsprechende Ausbildung sowie eine kontinuierliche Fortbildung nachweisen kann.
+Eine anerkannte Pflegefamilie für ein bestimmtes Pflegekind kann als Fachpflegefamilie für das Pflegekind anerkannt werden, wenn sie: *
+a. * eine besondere Fachlichkeit mit einer entsprechenden Ausbildung sowie
+eine kontinuierliche Fortbildung nachweisen kann und sich fachlich im
+Hinblick auf die spezifischen Bedürfnisse des Pflegekindes begleiten lässt
+oder
+*
+b.
+eine Grundbildung im Bereich Pflegekinderhilfe sowie eine kontinuierliche
+Fortbildung nachweisen kann und sich fachlich im Hinblick auf die spezifischen Bedürfnisse des Pflegekindes begleiten lässt.
 § 12
 Anerkennung als Pflegefamilie für Kriseninterventionen
 1
@@ -242,7 +257,7 @@ d.
 mit einem Pflegefamiliendienst zusammenarbeitet und
 e.
 sich verpflichtet, bei Bedarf ein Kind in einer Krisensituation unverzüglich
-für eine Zeit von höchstens 90 Tagen bei sich aufzunehmen und bei einem voraussichtlichen Pflegeverhältnis von mehr als 2 Wochen einen
+für eine Zeit von höchstens 90 Tagen bei sich aufzunehmen und bei ei nem voraussichtlichen Pflegeverhältnis von mehr als 2 Wochen einen
 Pflegevertrag gemäss § 10 Absätze 2 und 3 abzuschliessen.
 2
 Die Anerkennung ist auf maximal 2 Jahre befristet.
@@ -253,16 +268,12 @@ Das Amt entscheidet über Anerkennungsgesuche.
 2
 Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden
 werden.
-
-3 Beiträge an Unterbringungen
-
-3.1 In Wohnheimen
-§ 14
-Beiträge (§ 28 Abs. 1 Buchst. a, § 28 Abs. 2 SHG)
+§ 13a * Leistungsvereinbarungen
 1
-Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen oder benachbarten
-ausländischen Wohnheimen, sofern die Unterbringung fachlich indiziert oder
-kindesschutzrechtlich angeordnet ist.
+Der Kanton kann mit Dienstleistungsanbietern in der Familienpflege Leistungsvereinbarungen zur Vermittlung von Plätzen in Pflegefamilien und deren
+Begleitung sowie für die Aus- und Weiterbildung von Pflegefamilien abschliessen.
+2
+Das Amt ist für den Abschluss der Leistungsvereinbarungen zuständig.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -272,6 +283,16 @@ GS 38.0318
 
 850.15
 
+3 Beiträge an Unterbringungen
+
+3.1 In Wohnheimen
+§ 14
+Beiträge (§ 28 Abs. 1 Buchst. a, § 28 Abs. 2 SHG)
+1
+Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen oder benachbarten
+ausländischen Wohnheimen und dezentralen sozialpädagogischen Angeboten
+anerkannter Heime, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist. *
+2
 Beiträge an ausserkantonale Unterbringungen werden nur ausgerichtet, wenn
 der Nachweis erbracht ist, dass innerkantonal kein geeigneter Platz in einem
 anerkannten Wohnheim zur Verfügung steht bzw. innert angemessener Frist
@@ -280,10 +301,9 @@ zur Verfügung stehen wird.
 Beiträge an die Aufenthalts- und Betreuungskosten in ausserkantonalen
 Wohnheimen werden ausgerichtet, wenn Angebot und Kosten eines geeigneten Platzes im interkantonalen Vergleich angemessen sind.
 4
-Er gewährt Beiträge an die Aufenthalts- und Betreuungskosten von Kindern
-und Jugendlichen in dezentralen, sozialpädagogischen Zusatzangeboten anerkannter Heime, sofern die Angebote gemäss den Regelungen des Bundesamtes für Justiz als beitragsberechtigt anerkannt sind.
-2
-
+…*
+5
+Der Beitrag wird für den Eintritts- und Austrittsmonat abhängig vom Eintrittsbzw. Austrittsdatum anteilsmässig ausgerichtet. *
 § 15
 Gesuch
 1
@@ -297,21 +317,6 @@ Ausrichtung
 1
 Der Beitrag wird an das Wohnheim ausgerichtet.
 
-3.2 In anerkannten Pflegefamilien
-§ 17
-Beiträge (§ 28 Abs. 1 Buchst. b, § 28 Abs. 2 SHG)
-1
-Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten von
-Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen Pflegefamilien, Fachpflegefamilien und Pflegefamilien für
-Kriseninterventionen, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist.
-2
-Der Beitrag für die Unterbringung in einer anerkannten Pflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
-a.
-bei Wochenpflege CHF 1'250 für ein Pflegekind pro Monat;
-b.
-bei Dauerpflege CHF 1'680 für ein Pflegekind pro Monat;
-c.
-bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 52 für ein Pflegekind pro Tag.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
@@ -320,6 +325,22 @@ GS 38.0318
 
 850.15
 
+3.2 In anerkannten Pflegefamilien
+§ 17
+Beiträge (§ 28 Abs. 1 Buchst. b, § 28 Abs. 2 SHG)
+1
+Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten von
+Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen Pflegefamilien, Fachpflegefamilien und Pflegefamilien
+für Kriseninterventionen, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist.
+2
+Der Beitrag für die Unterbringung in einer anerkannten Pflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
+a.
+bei Wochenpflege CHF 1'250 für ein Pflegekind pro Monat;
+b.
+bei Dauerpflege CHF 1'680 für ein Pflegekind pro Monat;
+c.
+bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 52 für ein Pflegekind pro Tag.
+3
 Der Beitrag für die Unterbringung in einer anerkannten Fachpflegefamilie entspricht
 dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 a.
@@ -329,22 +350,21 @@ bei Dauerpflege CHF 2'560 für ein Pflegekind pro Monat;
 c.
 bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 85 für ein Pflegekind pro Tag.
 4
-In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen von den Höchstbeträgen gemäss Absätzen 2 und 3 abgewichen
-werden.
+In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen sowie in Härtefällen bei allen Unterbringungen von den Höchstbeträgen gemäss Abs. 2 und 3 bis zu einer maximalen Höhe von CHF 7500.– für
+ein Pflegekind pro Monat abgewichen werden. *
 5
 Bei Wochenpflege und Dauerpflege wird der Beitrag für den Eintritts- und
-Austrittsmonat abhängig vom Eintritts- und Austrittsdatum anteilsmässig ausgerichtet. *
+Austrittsmonat abhängig vom Eintritts- bzw. Austrittsdatum anteilsmässig ausgerichtet. *
 6
 Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 96 für ein Pflegekind pro Tag. Er wird höchstens
 während 90 Tagen ausgerichtet.
 7
-Die Beträge gemäss Absätze 2, 3, 4 und 6 beinhalten pauschalierte Auslagen
-für Unterkunft, Verpflegung und Kleidung von CHF 1070 pro Monat bei Dauerpflege und Wochenpflege bzw. CHF 35.70 pro Tag bei Kriseninterventionen
-und regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege.
+Die Beträge gemäss Abs. 2, 3, 4 und 6 beinhalten pauschalierte Auslagen für
+Unterkunft und Verpflegung sowie Kleidung (in Ergänzung zur Herkunftsfamilie) von CHF 1070.– pro Monat bei Dauerpflege und Wochenpflege bzw.
+CHF 35.70 pro Tag bei Kriseninterventionen und regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege. *
 8
 Hat ein Pflegekind Anspruch auf Hilflosenentschädigung bzw. Intensivpflegezuschlag, werden diese Leistungen für die Aufenthaltstage in der Pflegefamilie
 zusätzlich an die Pflegefamilie ausgerichtet.
-3
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -364,9 +384,10 @@ Liegt eine unselbständige Tätigkeit im Sinne der Bundesgesetzgebung über
 die Alters- und Hinterlassenenversicherung vor, ist der Kanton AHV-rechtlicher
 Arbeitgeber. Vorbehalten sind Anstellungen von Pflegeeltern bei einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung. Diesfalls besteht ausschliesslich ein Arbeitsverhältnis mit dieser Organisation.
 3
-Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sowie die Entschädigungen sind in der Verordnung
-vom 12. März 20131) über die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die Bestimmungen über die Vergütungsfortzahlung
-gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen.
+Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sind in der Verordnung vom 12. März 2013 1) über
+die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die
+Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung
+des Pflegeverhältnisses führen. *
 4
 Es erfolgt keine Anstellung im Sinne des Personalgesetzes. Für personalrechtliche Fragen gilt das Obligationenrecht.
 § 19
@@ -387,7 +408,8 @@ dem Beginn des Aufenthaltes in der Pflegefamilie einzureichen. Bei Kriseninterve
 § 21
 Ausrichtung
 1
-Der Beitrag wird monatlich an die Pflegeeltern ausgerichtet.
+Der Beitrag wird monatlich an die Pflegeeltern oder, bei Anstellung der Pfle geeltern bei einem Dienstleistungsanbieter im Bereich der Familienpflege, an
+diesen ausgerichtet. *
 
 1) GS 38.0081, SGS 153.18
 
@@ -423,7 +445,7 @@ Beitragsverfügung
 1
 Das Amt prüft die Gesuche gemäss §§ 15 und 20, bei Gesuchen durch die indizierende Stelle zudem die fachliche Indikation, und verfügt die Beiträge.
 2
-Es stützt sich inhaltlich auf die Indikation oder die kindesschutzrechtliche An ordnung ab.
+Es stützt sich inhaltlich auf die Indikation oder die kindesschutzrechtliche Anordnung ab.
 3
 Beiträge können grundsätzlich erst ab dem Zeitpunkt der Beitragsverfügung
 geltend gemacht werden. Ausgenommen sind Kriseninterventionen.
@@ -440,12 +462,12 @@ c.
 die Sozialberatung der Birmann-Stiftung;
 d.
 die Kinder- und Jugendpsychiatrie im Falle einer kinder- und jugendpsychiatrischen Indikation;
-e.
-der Schulpsychologische Dienst im Falle einer sonderschulischen Indikation;
+e. * …
 f.
 das Amt für tageweise Aufenthalte behinderter Kinder und Jugendlichen
 zur Entlastung der Erziehungsberechtigten, auf Antrag derselben.
-
+2
+Gemeinden und Kindesschutzbehörden können an Stelle eines Sozialdienstes geeignete Personen mit der fachlichen Indikationsstellung und Fallbegleitung beauftragen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
@@ -454,12 +476,10 @@ GS 38.0318
 
 850.15
 
-Gemeinden und Kindesschutzbehörden können an Stelle eines Sozialdienstes geeignete Personen mit der fachlichen Indikationsstellung und Fallbegleitung beauftragen. *
 3
+
 Geeignet ist eine Person, wenn sie über einen Hochschulabschluss in Sozialer Arbeit oder eine vergleichbare Qualifikation sowie über eine mehrjährige
 Berufserfahrung in der Kinder- und Jugendhilfe verfügt. *
-2
-
 § 26
 Fachliche Indikation (§ 28 Abs. 2 SHG)
 1
@@ -493,9 +513,18 @@ Minderjährigen angeordneten Unterbringungen.
 Indikationsstellung und kindesschutzrechtliche Anordnung im
 Zusammenhang mit schulischen Massnahmen
 1
-Sind zusätzlich zur Fremdunterbringung von Kindern und Jugendlichen mögli cherweise schulische Massnahmen indiziert, sind vor dem Entscheid über die
+Sind zusätzlich zur Fremdunterbringung von Kindern und Jugendlichen möglicherweise schulische Massnahmen indiziert, sind vor dem Entscheid über die
 Unterbringung angemessene, insbesondere auch integrative schulische Massnahmen unter Beiziehung der zuständigen Fachstelle zu prüfen.
-
+§ 27b * Begleitung von Fremdunterbringungen
+1
+Die anordnende oder indizierende Stelle begleitet die Fremdunterbringung bis
+zu deren Beendigung.
+2
+Sie kann eine geeignete Person mit der Begleitung der Fremdunterbringung
+beauftragen.
+3
+Geeignet ist eine Person, wenn sie die Voraussetzungen gemäss § 25 Abs. 3
+erfüllt.
 1) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
@@ -526,21 +555,23 @@ von der Anzahl untergebrachter Kinder oder Jugendlicher einer unterhaltspflichti
 Die gesamte Kostenbeteiligung darf den Kantonsbeitrag nicht übersteigen.
 4
 Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Absatz 1 Buchstabe a oder b der kantonalen Asylverordnung vom 16. Oktober
-20072) an der Deckung der Kosten der stationären Unterbringung.
+20071) an der Deckung der Kosten der stationären Unterbringung.
 5
-Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Ansprüche auf Beiträge haben, die Kostenbeteiligung angemessen reduzieren. *
+Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 des
+Sozialhilfegesetzes weiterhin Ansprüche auf Beiträge haben, die Kostenbeteiligung angemessen reduzieren. *
 § 29
 Kostenbeteiligung nach Monaten
 1
-Die Kostenbeteiligung wird nach Kalendermonaten erhoben. Vorbehalten bleiben §§ 30 und 36.
+Die Kostenbeteiligung wird nach Kalendermonaten erhoben. Vorbehalten
+bleiben §§ 30 und 36.
 2
 Sie entfällt für den betreffenden Kalendermonat, wenn sich ein Kind oder eine
-Jugendliche bzw. ein Jugendlicher regulär weniger als 10 Tage eines Kalen dermonats im Wohnheim oder in der Pflegefamilie aufhält.
+Jugendliche bzw. ein Jugendlicher regulär weniger als 10 Tage eines Kalendermonats im Wohnheim oder in der Pflegefamilie aufhält.
 3
 Ist ein Kind oder eine Jugendliche bzw. ein Jugendlicher zur Wochenpflege
-oder im gleichen Umfang im Heim untergebracht, reduziert sich die Kostenbe teiligung um 20%.
+oder im gleichen Umfang im Heim untergebracht, reduziert sich die Kostenbeteiligung um 20%.
 
-2) GS 36.0303, SGS 850.19
+1) GS 36.0303, SGS 850.19
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -626,8 +657,7 @@ Kostenbeteiligung der übrigen Unterhaltspflichtigen
 Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für die
 übrigen Unterhaltspflichtigen mit einem massgebenden Jahreseinkommen:
 a.
-über CHF 95'000
-15% desselben pro rata,jedoch höchstens CHF 2'500
+über CHF 95'000 15% desselben pro rata,jedoch höchstens CHF 2'500
 pro Monat;
 b.
 über CHF 90'000 bis CHF 95'000
@@ -668,10 +698,10 @@ null.
 
 Kostenbeteiligung der Minderjährigen ohne Unterhaltspflichtige sowie der jungen Erwachsenen (§ 28a Abs. 1bis SHG)
 1
-Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für Minderjährige ohne Unterhaltspflichtige, die ein eigenes Einkommen erzielen bzw.
-Verwandtenunterstützung erhalten, sowie für junge Erwachsene, die gemäss
-§ 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben,
-mit einem massgebenden Jahreseinkommen
+Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für
+Minderjährige ohne Unterhaltspflichtige, die ein eigenes Einkommen erzielen
+bzw. Verwandtenunterstützung erhalten, sowie für junge Erwachsene, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge
+haben, mit einem massgebenden Jahreseinkommen
 a.
 über CHF 35'000 60% desselben pro rata, jedoch höchstens CHF 2'500
 pro Monat;
@@ -732,8 +762,8 @@ Massgebendes Jahreseinkommen
 Das massgebende Jahreseinkommen besteht aus dem im vorangegangenen
 Kalenderjahr erzielten Gesamteinkommen:
 a. * beider unterhaltspflichtiger Personen oder der unterhaltspflichtigen Person unter Beizug des anrechenbaren Gesamteinkommens des Beistands
-einer gesetzlich verpflichteten Person oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw.
-Verwandtenunterstützung im Falle von § 32;
+einer gesetzlich verpflichteten Person oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen
+bzw. Verwandtenunterstützung im Falle von § 32;
 b.
 der unterhaltspflichtigen Person sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung im Falle von § 33;
 c.
@@ -749,6 +779,8 @@ GS 38.0318
 15
 
 850.15
+
+2
 
 Das Gesamteinkommen besteht aus:
 a. * dem Zwischentotal der steuerbaren Einkünfte gemäss Steuergesetzgebung, wobei aus nicht selbst bewohnten Liegenschaften das Nettoeinkommen angerechnet wird;
@@ -782,7 +814,6 @@ Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunter
 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, richtet sich
 das massgebende Jahreseinkommen für den Rest des laufenden Kalenderjahres sowie für das folgende Kalenderjahr nach den Einkommensverhältnissen
 im 1. Kalendermonat nach Eintritt der Veränderung.
-2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -816,7 +847,7 @@ unselbständig Erwerbende wird wie folgt geändert: ... 5)
 § 40
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 5. September 20066) über die Kinder- und Jugendhilfe
+Die Verordnung vom 5. September 2006 6) über die Kinder- und Jugendhilfe
 wird aufgehoben.
 § 41
 Inkrafttreten
@@ -1116,6 +1147,126 @@ geändert
 
 GS 2016.084
 
+26.11.2019
+
+01.12.2019
+
+§ 1 Abs. 2, lit. c.
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 1 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 3 Abs. 2bis
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 8 Abs. 3
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 11 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 11 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 13a
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 14 Abs. 4
+
+aufgehoben
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 14 Abs. 5
+
+eingefügt
+
+GS 2019.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
@@ -1123,6 +1274,93 @@ GS 38.0318
 850.15
 
 18
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.11.2019
+
+01.12.2019
+
+§ 17 Abs. 4
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 17 Abs. 5
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 17 Abs. 7
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 18 Abs. 3
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 21 Abs. 1
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 25 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 27b
+
+eingefügt
+
+GS 2019.068
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+19
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1145,6 +1383,26 @@ Erstfassung
 
 GS 38.0318
 
+§ 1 Abs. 2, lit. c.
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 1 Abs. 2, lit. d.
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
 § 3 Abs. 2
 
 20.12.2016
@@ -1154,6 +1412,26 @@ GS 38.0318
 geändert
 
 GS 2016.084
+
+§ 3 Abs. 2
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 3 Abs. 2bis
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
 
 § 8 Abs. 1
 
@@ -1175,6 +1453,96 @@ geändert
 
 GS 2016.084
 
+§ 8 Abs. 3
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 11 Abs. 1
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 11 Abs. 1, lit. a.
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 11 Abs. 1, lit. b.
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 13a
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 14 Abs. 1
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 14 Abs. 4
+
+26.11.2019
+
+01.12.2019
+
+aufgehoben
+
+GS 2019.068
+
+§ 14 Abs. 5
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 17 Abs. 4
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
 § 17 Abs. 5
 
 20.12.2016
@@ -1185,6 +1553,46 @@ geändert
 
 GS 2016.084
 
+§ 17 Abs. 5
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 17 Abs. 7
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 18 Abs. 3
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 21 Abs. 1
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
 § 25 Abs. 1, lit. abis.
 
 20.12.2016
@@ -1194,6 +1602,16 @@ GS 2016.084
 eingefügt
 
 GS 2016.084
+
+§ 25 Abs. 1, lit. e.
+
+26.11.2019
+
+01.12.2019
+
+aufgehoben
+
+GS 2019.068
 
 § 25 Abs. 2
 
@@ -1224,6 +1642,16 @@ GS 2016.084
 eingefügt
 
 GS 2015.043
+
+§ 27b
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
 
 § 28
 
@@ -1324,6 +1752,23 @@ GS 2015.043
 aufgehoben
 
 GS 2015.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 37 Abs. 2, lit. e.
 
