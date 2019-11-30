@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2018-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20180415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20180415-fr-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20191201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20191201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de justice et police
 172.213.1
 
 (Org DFJP)
-du 17 novembre 1999 (Etat le 15 avril 2018)
+du 17 novembre 1999 (Etat le 1er décembre 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -87,7 +87,7 @@ civile;
 c.
 
 la migration: il met en œuvre la politique suisse en matière d’étrangers et
-d’asile et, après entente avec les départements intéressés, en assure la coordination avec les politiques des autres Etats européens;
+d’asile et, après entente avec les départements intéressés, en assure la coordination avec les politiques des autres États européens;
 
 d.4 …
 e.5 l’ordre économique: il élabore, si nécessaire après entente avec le Département fédéral de l’économie, de la formation et de la recherche (DEFR)6, les
@@ -285,7 +285,7 @@ Organisation du DFJP. O
 b.
 
 consolider le système fédéral, notamment dans les domaines des droits de
-l’homme, de la démocratie et des principes de l’Etat de droit;
+l’homme, de la démocratie et des principes de l’État de droit;
 
 c.
 
@@ -306,7 +306,7 @@ a.
 
 il veille à la légalité des actes législatifs, des arrêtés et des décisions de
 l’Assemblée fédérale, du Conseil fédéral et de l’administration fédérale,
-notamment au respect des droits fondamentaux et à l’observation des principes de l’Etat de droit, de l’ordre de compétences fédéral et autres principes
+notamment au respect des droits fondamentaux et à l’observation des principes de l’État de droit, de l’ordre de compétences fédéral et autres principes
 constitutionnels;
 
 b.
@@ -326,7 +326,7 @@ requis dans les domaines suivants:
 a.
 
 droit constitutionnel, notamment les règles fondamentales du fédéralisme, de
-la démocratie et de l’Etat de droit ainsi que d’autres domaines constitutionnels qui ne ressortissent pas de la compétence d’autres offices fédéraux, y
+la démocratie et de l’État de droit ainsi que d’autres domaines constitutionnels qui ne ressortissent pas de la compétence d’autres offices fédéraux, y
 compris l’élaboration et la mise en œuvre d’accords en matière de droits de
 l’homme, ces dernières tâches étant partagées avec le DFAE;
 
@@ -421,7 +421,7 @@ Organisation du DFJP. O
 
 des droits de l’homme et les Comités des Nations Unies contre la torture, pour
 l’élimination de la discrimination à l’égard des femmes et pour l’élimination de la
-discrimination raciale.22 A cette fin, il peut inviter des experts.23
+discrimination raciale.22 À cette fin, il peut inviter des experts.23
 10 Il exécute les conventions relatives au droit international privé et au droit international de procédure civile, sous réserve de la compétence d’autres offices fédéraux.
 11 Il gère un organe responsable du traitement électronique des données juridiques.
 12 Il prépare les formulaires pour les actes du tribunal et des parties conformément
@@ -498,7 +498,7 @@ Objectifs et fonctions
 pour les questions relevant de la police. En prenant des mesures préventives, répressives et d’accompagnement, il poursuit notamment les objectifs suivants:31
 a.
 
-protéger l’Etat de droit helvétique et ses fondements démocratiques;
+protéger l’État de droit helvétique et ses fondements démocratiques;
 
 b.
 
@@ -636,8 +636,8 @@ Anciennement let. e.
 Anciennement let. f.
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4787).
-Introduite par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon le
-ch. 4 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en
+Introduite par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon
+l’annexe ch. 4 de l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en
 vigueur depuis le 1er janv. 2013 (RO 2012 6731).
 
 9
@@ -667,16 +667,16 @@ chantage puisse intervenir en tout temps et gère l’état-major central en cas
 8 Il exploite les systèmes d’information dans les domaines de la police et de la pour-
 
 suite pénale.51
-9 …52
+9 Il peut mettre à la disposition des autorités cantonales des dispositifs techniques
+
+spéciaux et des programmes informatiques spéciaux de surveillance de la correspondance par télécommunication (art. 269bis à 269quater du code de procédure pénale52;
+art. 35, al. 3, et 36, al. 2, de la loi fédérale du 18 mars 2016 sur la surveillance de la
+correspondance par poste et télécommunication [LSCPT]53).54
 10 Il traite des questions et des demandes de renseignements portant sur des affaires
 
 policières, gère les relations policières internationales en matière d’entraide administrative et assure la collaboration policière avec des tribunaux internationaux.
 11 Il administre les centres communs de coopération policière et douanière de
-Genève et Chiasso.53
-12 Il est responsable, d’entente avec le DFAE, du détachement, de l’engagement et
-de la conduite d’attachés de police. La compétence du chef de mission d’édicter des
-directives est réservée.54
-13 …55
+Genève et Chiasso.55
 
 46
 47
@@ -701,22 +701,25 @@ Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1e
 Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
 Nouvelle teneur selon le ch. I del’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6305).
-Abrogé par le ch. II de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 2010 2945).
+RS 312.0
+RS 780.1
+Nouvelle teneur selon le ch. II de l’O du 27 fév. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 981).
 Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4787).
-Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4787).
-Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Abrogé par le ch. I de l’O du
-12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
 
 Organisation du DFJP. O
 
 172.213.1
 
+12 Il est responsable, d’entente avec le DFAE, du détachement, de l’engagement et
+de la conduite d’attachés de police. La compétence du chef de mission d’édicter des
+directives est réservée.56
+13 …57
 14 Il exerce une surveillance sur les laboratoires qui effectuent des analyses forensiques d’ADN et sur les laboratoires qui établissent des profils d’ADN dans les
-domaines civil et administratif.56
+domaines civil et administratif.58
 15 Il dirige et coordonne, d’entente avec le DFAE et les autorités cantonales, les
-engagements de l’équipe suisse d’identification des victimes (Disaster Victim Identification; DVI) à l’étranger.57
+engagements de l’équipe suisse d’identification des victimes (Disaster Victim Identification; DVI) à l’étranger.59
 
 Art. 11
 
@@ -726,28 +729,18 @@ Compétences particulières
 
 gers qui mettent en danger la sécurité intérieure ou extérieure de la Suisse; il consulte préalablement le Service de renseignement de la Confédération (SRC). Après
 avoir entendu le DFAE et le SRC, il transmet au DFJP les cas d’importance politique et les propositions d’expulsion de Suisse en vertu de l’art. 121, al. 2, de la
-Constitution58; le DFJP peut les soumettre au Conseil fédéral pour décision.59
-2 …60
+Constitution60; le DFJP peut les soumettre au Conseil fédéral pour décision.61
+2 …62
 3 Il est l’autorité de décision pour les documents d’identité demandés à l’étranger
 
-conformément à la loi du 22 juin 2001 sur les documents d’identité61.
+conformément à la loi du 22 juin 2001 sur les documents d’identité63.
 4 Il prend des mesures en collaboration avec les cantons en vue de prévenir la vio-
 
-lence lors de manifestations sportives.62
+lence lors de manifestations sportives.64
 5 Fedpol est responsable du séquestre et de la confiscation de matériel de propagande
 
-dont le contenu incite à la violence; il consulte préalablement le SRC.63
-Art. 11a64
+dont le contenu incite à la violence; il consulte préalablement le SRC.65
 
-Conventions avec les cantons dans le domaine policier
-
-1 La Confédération peut collaborer avec les cantons dans le cadre d’organisations de
-
-conseil et de formation dans le domaine policier et exploiter des services communs.
-Elle peut soutenir les cantons sur le plan opérationnel.
-2 Le Conseil fédéral convient avec les cantons des modalités de la collaboration
-
-visée à l’al. 1, en particulier pour ce qui est de l’exécution des tâches, de l’organisation et du financement.
 56
 57
 58
@@ -756,9 +749,13 @@ visée à l’al. 1, en particulier pour ce qui est de l’exécution des tâche
 61
 62
 63
-
 64
+65
 
+Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4787).
+Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Abrogé par le ch. I de l’O du
+12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
 Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4787).
 Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -770,30 +767,39 @@ Abrogé par le ch. I de l’O du 2 mars 2018, avec effet au 15 avr. 2018 (RO 201
 RS 143.1
 Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4787).
-Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon le
-ch. II 9 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-Introduit par le ch. I de l’O du 2 mars 2018, en vigueur depuis le 15 avr. 2018
-(RO 2018 1241).
+Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon de
+l’annexe 4 ch. II 9 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 
 11
 
 172.213.1
+Art. 11a66
 
 Conseil fédéral et administration fédérale
 
-Section 565
+Conventions avec les cantons dans le domaine policier
 
-Secrétariat d’Etat aux migrations66
+1 La Confédération peut collaborer avec les cantons dans le cadre d’organisations de
+
+conseil et de formation dans le domaine policier et exploiter des services communs.
+Elle peut soutenir les cantons sur le plan opérationnel.
+2 Le Conseil fédéral convient avec les cantons des modalités de la collaboration
+
+visée à l’al. 1, en particulier pour ce qui est de l’exécution des tâches, de l’organisation et du financement.
+
+Section 567
+
+Secrétariat d’État aux migrations68
 
 Art. 12
 
 Objectifs et fonctions
 
-1 Le Secrétariat d’Etat aux migrations (SEM) est l’autorité compétente de la Confé-
+1 Le Secrétariat d’État aux migrations (SEM) est l’autorité compétente de la Confé-
 
 dération pour les questions relevant de l’immigration et de l’émigration, du droit des
 étrangers et de la nationalité suisse, ainsi qu’en matière d’asile et de réfugiés. Il
-poursuit notamment les objectifs suivants:67
+poursuit notamment les objectifs suivants:69
 a.
 
 assurer une politique cohérente en matière d’étrangers, notamment en ce qui
@@ -816,22 +822,37 @@ vivant en Suisse et à une évolution démographique et sociale équilibrée.
 
 2 Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines des étrangers et de
 
-la nationalité, le SEM68 exerce les fonctions suivantes:
+la nationalité, le SEM70 exerce les fonctions suivantes:
+a.
 
-65
 66
 67
 68
+69
+70
 
 12
 
-a.
-
 en collaboration avec le DFAE et d’autres services fédéraux intéressés, il
 crée les bases de la politique suisse en matière de visas et met au point des
+
+Introduit par le ch. I de l’O du 2 mars 2018, en vigueur depuis le 15 avr. 2018
+(RO 2018 1241).
+Nouvelle teneur selon le ch. I de l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4813).
+Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4451).
+Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4451).
+Nouvelle expression selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4451). Il a été tenu compte de cette mod. dans tout le texte.
+
+Organisation du DFJP. O
+
+172.213.1
+
 stratégies, qu’il met en œuvre, visant à lutter contre les abus commis dans le
 domaine du droit des étrangers, compte tenu de la situation internationale;
-
 b.
 
 en collaboration avec le DEFR, il évalue quels sont les intérêts macroéconomiques en relation avec la politique des étrangers;
@@ -847,19 +868,6 @@ il assure la surveillance de l’application du droit des étrangers dans les ca
 e.
 
 il traite toutes les questions relevant de la nationalité suisse.
-
-Nouvelle teneur selon le ch. I de l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4813).
-Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4451).
-Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4451).
-Nouvelle expression selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4451). Il a été tenu compte de cette mod. dans tout le texte.
-
-Organisation du DFJP. O
-
-172.213.1
 
 3 Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines de l’asile et des
 
@@ -908,28 +916,13 @@ Tâches particulières
 internationaux touchant la libre circulation et l’établissement.
 2 D’entente avec le DFAE, il prépare des accords de réadmission et de transit, ainsi
 
-que des conventions de partenariat dans le domaine des migrations, et les exécute.69
-3 Il établit des pièces de légitimation pour les réfugiés, les personnes sans papiers et
+que des conventions de partenariat dans le domaine des migrations, et les exécute.71
 
-les apatrides.
-4 En outre, il entretient un service d’information et de conseil en vue du placement
-
-de stagiaires.70
-Art. 14
-
-Compétences particulières
-
-1 Le SEM est habilité à régler toutes les affaires relevant de la nationalité suisse.
-
-69
-
-70
+71
 
 Nouvelle teneur selon le ch. I 3 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en
 vigueur partielle des mod. du 16 déc. 2005 de la loi sur l’asile, de la LF sur l’assurancemaladie et de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le
 1er janv. 2007 (RO 2006 4739).
-Nouvelle teneur selon l’art. 76 ch. 2 de l’O du 7 oct. 2015 sur les Suisses de l’étranger, en
-vigueur depuis le 1er nov. 2015 (RO 2015 3879).
 
 13
 
@@ -937,51 +930,66 @@ vigueur depuis le 1er nov. 2015 (RO 2015 3879).
 
 Conseil fédéral et administration fédérale
 
+3 Il établit des pièces de légitimation pour les réfugiés, les personnes sans papiers et
+
+les apatrides.
+4 En outre, il entretient un service d’information et de conseil en vue du placement
+
+de stagiaires.72
+Art. 14
+
+Compétences particulières
+
+1 Le SEM est habilité à régler toutes les affaires relevant de la nationalité suisse.
 2 Il a qualité pour recourir devant le Tribunal fédéral, dans les domaines du droit des
 
-étrangers et de la nationalité, contre des décisions cantonales de dernière instance.71
+étrangers et de la nationalité, contre des décisions cantonales de dernière instance.73
 3 Il est compétent en matière de reconnaissance de la qualité d’apatride.
 
 Section 6
 
 …
 
-Art. 15 et 1672
+Art. 15 et 1674
 
 Section 7
 
 …
 
-Art. 17 et 1873
+Art. 17 et 1875
 
 Section 8
 
 …
 
-Art. 19 à 2174
+Art. 19 à 2176
 
 Section 9
 
 …
 
-Art. 22 à 2475
-
-71
+Art. 22 à 2477
 
 72
 73
+
 74
 75
+76
+77
 
 14
 
+Nouvelle teneur selon l’art. 76 ch. 2 de l’O du 7 oct. 2015 sur les Suisses de l’étranger, en
+vigueur depuis le 1er nov. 2015 (RO 2015 3879).
 Nouvelle teneur selon le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
 révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
 (RO 2006 4705).
 Abrogée par le ch. II 2 de l’O du 25 juin 2003, avec effet au 1er juil. 2003
 (RO 2003 2122).
 Abrogée par le ch. I de l’O du 28 juin 2000, avec effet au 1er juil. 2000 (RO 2000 1849).
-Abrogés par le ch. 3 de l’annexe à l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, avec effet au 1er janv. 2013 (RO 2012 6887).
+Abrogés par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie,
+avec effet au 1er janv. 2013 (RO 2012 6887).
 Abrogée par le ch. I de l’O du 3 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4813).
 
 Organisation du DFJP. O
@@ -989,12 +997,12 @@ Organisation du DFJP. O
 172.213.1
 
 Chapitre 3 Unités de l’administration fédérale décentralisée
-Section 176
+Section 178
 Service chargé de la surveillance de la correspondance par poste et
 télécommunication
-Art. 2577
+Art. 2579
 Le service chargé de la surveillance de la correspondance par poste et télécommunication au sens de l’art. 3 de la loi fédérale du 18 mars 2016 sur la surveillance de la
-correspondance par poste et télécommunication (LSCPT)78 est rattaché administrativement au Secrétariat général.
+correspondance par poste et télécommunication (LSCPT)80 est rattaché administrativement au Secrétariat général.
 Art. 26 et 27
 Abrogés
 
@@ -1010,7 +1018,7 @@ autorités et aux particuliers accès à des informations concernant le droit é
 donne des avis sur des questions de droit relevant de son domaine d’activité.
 2 Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre
 
-1978 sur l’Institut suisse de droit comparé79.
+1978 sur l’Institut suisse de droit comparé81.
 
 Section 3
 
@@ -1018,17 +1026,17 @@ Institut fédéral de la Propriété intellectuelle
 
 Art. 29
 1 Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de
-l’Institut fédéral de la Propriété intellectuelle80, ce dernier est l’autorité compétente
-de la Confédération pour les questions relevant des biens immatériels81. Il accomplit
+l’Institut fédéral de la Propriété intellectuelle82, ce dernier est l’autorité compétente
+de la Confédération pour les questions relevant des biens immatériels83. Il accomplit
 ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
-
-76
-77
 
 78
 79
+
 80
 81
+82
+83
 
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5051).
@@ -1051,9 +1059,9 @@ Conseil fédéral et administration fédérale
 autres tâches que le Conseil fédéral lui confie.
 3 Il a qualité pour recourir devant le Tribunal fédéral dans son domaine de compé-
 
-tences.82
+tences.84
 
-Section 483
+Section 485
 
 Autorité fédérale de surveillance en matière de révision
 
@@ -1065,34 +1073,34 @@ de surveillance des organes de révision des sociétés ouvertes au public et d�
 administrative et judiciaire dans le domaine de la surveillance de la révision.
 2 Son statut, ses tâches, ses compétences et son organisation sont régis par la loi du
 
-16 décembre 2005 sur la surveillance de la révision84, par l’ordonnance du 22 août
-2007 sur la surveillance de la révision85 et par les accords internationaux applicables.
+16 décembre 2005 sur la surveillance de la révision86, par l’ordonnance du 22 août
+2007 sur la surveillance de la révision87 et par les accords internationaux applicables.
 
-Section 586
+Section 588
 
 Commission fédérale des maisons de jeu
 
 Art. 29b
 1 L’organisation et les tâches de la Commission fédérale des maisons de sont régies
 
-par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu87.
+par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu89.
 2 La commission et son secrétariat sont rattachés administrativement au Secrétariat
 
 général.
 
-82
-83
 84
 85
 86
 87
+88
+89
 
 16
 
 Introduit par le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
 totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-Introduite par le ch. II 2 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
-révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
+Introduite par l’annexe ch. II 2 de l’O du 22 août 2007 sur la surveillance de la révision,
+en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
 RS 221.302
 RS 221.302.3
 Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
@@ -1103,19 +1111,19 @@ Organisation du DFJP. O
 
 172.213.1
 
-Section 688
+Section 690
 Commission arbitrale fédérale pour la gestion de droits d’auteur et de
 droits voisins
 Art. 29c
 1 L’organisation et les tâches de la Commission arbitrale fédérale pour la gestion de
 
 droits d’auteur et de droits voisins sont régies par les art. 55 à 60 de la loi du
-9 octobre 1992 sur le droit d’auteur89.
+9 octobre 1992 sur le droit d’auteur91.
 2 La commission et son secrétariat sont rattachés administrativement au Secrétariat
 
 général.
 
-Section 790
+Section 792
 
 Institut fédéral de métrologie
 
@@ -1125,7 +1133,7 @@ Art. 29d
 ration pour les questions de métrologie.
 2 Son organisation et ses tâches sont régies par la loi fédérale du 17 juin 2011 sur la
 
-métrologie91 et par la loi du 17 juin 2011 sur l’Institut fédéral de métrologie92.
+métrologie93 et par la loi du 17 juin 2011 sur l’Institut fédéral de métrologie94.
 3 METAS a qualité pour recourir devant le Tribunal fédéral dans son domaine de
 
 compétences.
@@ -1145,16 +1153,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-88
-89
 90
 91
 92
+93
+94
 
 Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5051).
 RS 231.1
-Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6887).
+Introduite par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie,
+en vigueur depuis le 1er janv. 2013 (RO 2012 6887).
 RS 941.20
 RS 941.27
 
@@ -1172,13 +1181,13 @@ I
 L’acte législatif suivant est abrogé:
 Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la
 Commission européenne des droits de l’homme et la Cour européenne des droits de
-l’homme93
+l’homme95
 II
 Les actes législatifs suivants sont modifiés comme suit:
-…94
+…96
 
-93
-94
+95
+96
 
 18
 
