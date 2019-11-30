@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.26"
 title: "Convention collective de travail pour les métiers techniques de la métallurgie du bâtiment dans le canton de Genève"
 lang: "fr"
-version: "2018-11-01"
-source: "https://www.lexfind.ch/tolv/170334/fr"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/190605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30930"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ J 1 50.26
 
 Tableau historique
 du 14 octobre 2014
-(Entrée en vigueur : 1 er mai 2016)
+(Entrée en vigueur : 1er mai 2016)
 
 Préambule
 Convention collective de travail
@@ -190,7 +190,6 @@ Art. 6
 Congé de formation syndicale
 Afin de donner aux responsables syndicaux, membres d'une association professionnelle signataire de la convention collective de travail, la possibilité d'acquérir ou de développer
 leurs connaissances nécessaires à l'exercice de leurs fonctions, des congés extraordinaires, dits de formation syndicale, leur sont accordés selon les modalités suivantes :
-
 a)
 
 le total annuel des heures à disposition pour les congés de formation syndicale ne doit pas dépasser 1% des heures travaillées par les travailleurs syndiqués; au besoin, cette
@@ -590,6 +589,7 @@ Les suppléments de salaire à verser en cas de travail en dehors de l’horaire
 Les suppléments ne sont dus que si le travail correspondant a été ordonné par l’employeur ou son remplaçant.
 
 Art. 19
+
 Indemnités de déplacement et de repas
 a)
 
@@ -705,100 +705,129 @@ iv)
 
 0,70 franc/km
 
-si plus de 4 kms et plus
-de 5 heures
+si plus de 4 kms et plus de 5 si plus de 4 kms et plus de 5 heures
+heures
 
 si plus de 4 kms et plus de 5 heures
-
-si plus de 4 kms et plus de 5 heures
-
-i)
-
-Véhicule fourni par l'entreprise, aller et retour à l'entreprise.
-
-ii)
-
-Véhicule fourni par l'entreprise y compris pour l'aller et retour au domicile.
-
-iii)
-
-Véhicule non fourni par l'entreprise pour se rendre sur le chantier.
 
 (+ 15 francs
 si plus de 4 kms et plus de 5 heures)
 
+i) Véhicule fourni par l'entreprise, aller et retour à l'entreprise.
+ii) Véhicule fourni par l'entreprise y compris pour l'aller et retour au domicile.
+iii) Véhicule non fourni par l'entreprise pour se rendre sur le chantier.
 iv) Véhicule non fourni par l'entreprise pour exécuter le travail sur le chantier.
-b) Déplacement professionnel hors des frontières cantonales :
-1. Le temps nécessité par le déplacement depuis le siège de l'entreprise hors des frontières cantonales est compté dans le temps de travail.
-2. Les frais de transports sont à la charge de l’employeur.
-3. Lorsque le travailleur doit se loger au lieu de travail, l’employeur prend à sa charge, en sus des frais de transport, les frais de nourriture et de logement.
+b)
+
+Déplacement professionnel hors des frontières cantonales :
+
+1.
+
+Le temps nécessité par le déplacement depuis le siège de l'entreprise hors des frontières cantonales est compté dans le temps de travail.
+
+2.
+
+Les frais de transports sont à la charge de l’employeur.
+
+3.
+
+Lorsque le travailleur doit se loger au lieu de travail, l’employeur prend à sa charge, en sus des frais de transport, les frais de nourriture et de logement.
+
 Art. 20
 Retenue
 Conformément aux dispositions de l'article 323a CO et en référence à celles de l'article 337d CO, le salaire de 3 journées de travail est retenu au travailleur. Cette retenue est
 restituée si le travailleur quitte régulièrement l'entreprise et rend, en bon état, tous les outils qui lui ont été confiés et qu'il a dû pouvoir garder sous clé.
 Art. 21
 Adaptation des salaires au coût de la vie
-1. L’adaptation du salaire au coût de la vie fait l’objet d’une négociation dans le cadre de la Commission paritaire professionnelle, sur la base d’une comparaison entre l’indice
+1.
+
+L’adaptation du salaire au coût de la vie fait l’objet d’une négociation dans le cadre de la Commission paritaire professionnelle, sur la base d’une comparaison entre l’indice
 suisse des prix à la consommation du mois de septembre de l’année écoulée et l’indice du mois de septembre de l’année immédiatement antérieure.
-2. La Commission paritaire professionnelle dispose de toute latitude pour une adaptation immédiate, anticipée, différée ou annulée, en pourcent ou en francs et centimes, des
+
+2.
+
+La Commission paritaire professionnelle dispose de toute latitude pour une adaptation immédiate, anticipée, différée ou annulée, en pourcent ou en francs et centimes, des
 salaires effectifs individuels et des salaires minimaux.
+
 Art. 22
 Indemnités professionnelles diverses
-1. Certains travaux sont soumis au versement d’une indemnité.
-2. Dans le cadre des métiers de la ferblanterie et de l’installation sanitaire :
-a.
+1.
 
-un supplément de 50 centimes par heure de travail est versé pour l’enlèvement de la neige et les travaux de cuivrage;
+Certains travaux sont soumis au versement d’une indemnité.
 
-b.
+2.
 
-un supplément de 50% du salaire horaire est versé pour les travaux reconnus comme dangereux, tels que travaux sur tours, clochers et réparations de nacelle.
+Dans le cadre des métiers de la ferblanterie et de l’installation sanitaire :
+a. un supplément de 50 centimes par heure de travail est versé pour l’enlèvement de la neige et les travaux de cuivrage;
+b. un supplément de 50% du salaire horaire est versé pour les travaux reconnus comme dangereux, tels que travaux sur tours, clochers et réparations de nacelle.
 
-3. Dans le cadre des métiers de la construction métallique, de la serrurerie et du store métallique, un supplément est versé au travailleur pour les travaux réputés dangereux,
+3.
+
+Dans le cadre des métiers de la construction métallique, de la serrurerie et du store métallique, un supplément est versé au travailleur pour les travaux réputés dangereux,
 salissants ou nuisibles à la santé. Son montant sera fixé de cas en cas entre l’employeur et le travailleur.
-4. Dans le cadre des métiers du chauffage et de la ventilation, une allocation de base de 3 francs par jour majorée de 0,50 franc par heure est versée pour chaque travailleur pour :
-a.
 
-le nettoyage des chaudières (démontage, nettoyage de chaque élément remontage);
+4.
 
-b.
-
-le nettoyage à côté du feu de chaudières non démontées (décrassage ou nettoyage au jet du revêtement intérieur);
-
-c.
-
-la démolition de chaudières;
-
-d.
-
-le nettoyage d’installations de ventilation de cuisine;
-
-e.
-
-le nettoyage intérieur de bouilleurs et d’accumulateurs de chaleur.
+Dans le cadre des métiers du chauffage et de la ventilation, une allocation de base de 3 francs par jour majorée de 0,50 franc par heure est versée pour chaque travailleur pour :
+a. le nettoyage des chaudières (démontage, nettoyage de chaque élément remontage);
+b. le nettoyage à côté du feu de chaudières non démontées (décrassage ou nettoyage au jet du revêtement intérieur);
+c. la démolition de chaudières;
+d. le nettoyage d’installations de ventilation de cuisine;
+e. le nettoyage intérieur de bouilleurs et d’accumulateurs de chaleur.
 
 Art. 23
 Habits de travail
-1. En application de l'article 327a CO, l'employeur fournit au travailleur les habits de travail nécessaires. Après le temps d’essai, l’employeur met à sa disposition, en principe tous
+
+1.
+
+En application de l'article 327a CO, l'employeur fournit au travailleur les habits de travail nécessaires. Après le temps d’essai, l’employeur met à sa disposition, en principe tous
 les 6 mois, un habit de travail et un équipement de sécurité.
-2. En aucun cas, cette prestation de l'employeur ne peut être remplacée par le versement d'une indemnité, ni par la remise de bons négociables.
-3. Le nettoyage et l'entretien de ces vêtements de travail sont à la charge du travailleur.
+
+2.
+
+En aucun cas, cette prestation de l'employeur ne peut être remplacée par le versement d'une indemnité, ni par la remise de bons négociables.
+
+3.
+
+Le nettoyage et l'entretien de ces vêtements de travail sont à la charge du travailleur.
+
 Art. 24
 Treizième salaire
-a) Principe
+a)
+
+Principe
+
 L’employeur verse au travailleur, dans la règle en fin d’année, un 13 e salaire correspondant à 8,33% du salaire annuel brut (pour un maximum de 40 heures par semaine, sans les
 primes ni les gratifications) soumis à l’AVS (13e salaire dit complet).
-b) Imputations
+b)
+
+Imputations
+
 Les rétributions spéciales que l'employeur est tenu de verser au travailleur au sens de l'article 322d, 1 er alinéa CO, peuvent être imputées sur le 13 e salaire à concurrence de leur
 montant.
-c) Versement « prorata temporis »
+c)
+
+Versement « prorata temporis »
+
 En cas de cessation des rapports de travail, le versement du 13 e salaire est effectué « prorata temporis ».
-d) Maladie de longue durée
-1. Un complément au 13 e salaire est versé aux travailleurs à compter d’une interruption de travail de 90 jours civils pour cause de maladie, sans reprise de travail excédant 5 jours,
+d)
+
+Maladie de longue durée
+
+1.
+
+Un complément au 13 e salaire est versé aux travailleurs à compter d’une interruption de travail de 90 jours civils pour cause de maladie, sans reprise de travail excédant 5 jours,
 cette interruption pouvant, au maximum, être fractionnée en deux périodes. Le complément est calculé avec effet rétroactif au premier jour de la maladie.
-2. Le travailleur a droit au versement d'un complément équivalent à 8,33% des indemnités journalières de l'assurance-maladie.
-3. En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse le complément au 13 e salaire en cas de maladie de
+
+2.
+
+Le travailleur a droit au versement d'un complément équivalent à 8,33% des indemnités journalières de l'assurance-maladie.
+
+3.
+
+En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse le complément au 13 e salaire en cas de maladie de
 longue durée aux travailleurs ayant subi une longue maladie au sens de l'article 24 susmentionné, si les conditions suivantes sont réalisées :
+
 i.
 
 Le travailleur doit formuler une demande auprès de la Caisse de compensation compétente précitée dans les deux mois suivant la date du paiement du 13 e salaire par
@@ -811,33 +840,51 @@ Le travailleur doit faire attester son absence par la Caisse maladie compétente
 IV Prestations sociales
 Art. 25
 Vacances
-a) Droit aux vacances
+a)
+
+Droit aux vacances
+
 Tout travailleur ayant travaillé au cours des 12 mois qui précèdent le 1 er janvier de chaque année, période désignée sous les termes « exercice-vacances », a droit à des vacances
 payées.
-b) Durée des vacances
-1. La durée exacte des vacances est déterminée pour chaque travailleur d'après le nombre de jours de travail qu’il a effectué pendant le précédent exercice-vacances.
-2. A ces jours de travail s'ajoutent les jours de vacances payés et, pour les travailleurs ayant plus de 6 mois d'activité pendant l'exercice-vacances considéré (127 jours et plus), les
+b)
+
+Durée des vacances
+
+1.
+
+La durée exacte des vacances est déterminée pour chaque travailleur d'après le nombre de jours de travail qu’il a effectué pendant le précédent exercice-vacances.
+
+2.
+
+A ces jours de travail s'ajoutent les jours de vacances payés et, pour les travailleurs ayant plus de 6 mois d'activité pendant l'exercice-vacances considéré (127 jours et plus), les
 jours de maladie, d'accident, de service militaire obligatoire en Suisse et d'exercice d'un mandat public.
-3. Les jours de travail effectués ou assimilés sont calculés de la manière suivante :
+
+3.
+
+Les jours de travail effectués ou assimilés sont calculés de la manière suivante :
 8 heures égalent un jour (maximum 173,3 heures par mois).
-4. Les jours de maladie, d'accident, de service militaire obligatoire en Suisse et d'exercice d'un mandat public sont pris en considération globalement dans la mesure suivante :
-–
 
-pendant la première année d'emploi dans l'entreprise : à concurrence de 25% des jours de travail effectivement accomplis;
+4.
 
-–
+Les jours de maladie, d'accident, de service militaire obligatoire en Suisse et d'exercice d'un mandat public sont pris en considération globalement dans la mesure suivante :
+– pendant la première année d'emploi dans l'entreprise : à concurrence de 25% des jours de travail effectivement accomplis;
+– à partir d'un an de contrat de travail dans l'entreprise : à concurrence d'au moins 40% des jours de travail effectivement accomplis.
 
-à partir d'un an de contrat de travail dans l'entreprise : à concurrence d'au moins 40% des jours de travail effectivement accomplis.
+5.
 
-5. Pour les citoyens ayant accompli leur école de recrues dans l'année de référence, les normes ci-dessus sont élargies pour correspondre aux jours de travail perdus de ce fait.
-6. Toutefois, pour tenir compte des diverses situations, les parties sont convenues de modalités d'application en ce qui concerne la prise des vacances, modalités figurant dans les
+Pour les citoyens ayant accompli leur école de recrues dans l'année de référence, les normes ci-dessus sont élargies pour correspondre aux jours de travail perdus de ce fait.
+
+6.
+
+Toutefois, pour tenir compte des diverses situations, les parties sont convenues de modalités d'application en ce qui concerne la prise des vacances, modalités figurant dans les
 dispositions ci-après.
-c) Barème des vacances
+
+c)
+
+Barème des vacances
+
 Tout travailleur, ayant à son crédit pour le précédent exercice-vacances 244 jours de travail et plus , a droit à :
-i)
-
-22 jours de vacances payées, s’il a atteint l’âge de 20 ans révolus.
-
+i) 22 jours de vacances payées, s’il a atteint l’âge de 20 ans révolus.
 Le nombre de jours de vacances indemnisés est déterminé au moyen du barème suivant :
 Jours de travail
 
@@ -975,33 +1022,19 @@ Dès
 
 22
 
-ii)
-
-27 jours de vacances, s’il remplit l’une des conditions suivantes :
-
-–
-
-être âgé de moins de 20 ans révolus;
-
-–
-
-être âgé de 50 ans révolus;
-
-–
-
-totaliser 25 ans, en qualité de personnel d’exploitation, chez des employeurs soumis à une convention collective de la métallurgie du bâtiment à Genève, ou ayant signé
+ii) 27 jours de vacances, s’il remplit l’une des conditions suivantes :
+– être âgé de moins de 20 ans révolus;
+– être âgé de 50 ans révolus;
+– totaliser 25 ans, en qualité de personnel d’exploitation, chez des employeurs soumis à une convention collective de la métallurgie du bâtiment à Genève, ou ayant signé
 auprès de l'office cantonal de l'inspection et des relations du travail l'engagement officiel de respecter les conditions de travail et les prestations sociales en usage dans un
 métier de la métallurgie du bâtiment à Genève.
-
 Le nombre de jours de vacances, indemnisés pour les travailleurs remplissant ces conditions, est déterminé au moyen du barème suivant :
 Jours de travail
-
-Jours de vacances indemnisés
-
 Dès
 
 10 jours
 
+Jours de vacances indemnisés
 1
 
 Dès
@@ -1157,12 +1190,10 @@ Dès
 Dès
 
 244 jours
-iii)
 
 27
 
-32 jours de vacances lorsque le travailleur atteint l’âge de 60 ans révolus.
-
+iii) 32 jours de vacances lorsque le travailleur atteint l’âge de 60 ans révolus.
 Le nombre de jours de vacances indemnisés pour les travailleurs de plus de 60 ans est déterminé au moyen du barème suivant :
 Jours de travail
 
@@ -1360,486 +1391,701 @@ Dès
 
 32
 
-d) Fixation et paiement des vacances
-1. Pour prendre leurs vacances, les salariés disposent de 15 mois à compter de la fin de l'exercice-vacances au cours duquel ils ont acquis leur droit.
-2. Les vacances sont prises individuellement suite à un accord entre l'employeur et le travailleur.
-3. Le travailleur devra obligatoirement prendre un jour de vacances lors du pont de l’Ascension et un jour de vacances lors du pont du Jeûne genevois (a).
-4. Une semaine doit obligatoirement être prise au moment du pont de fin d'année, afin d'éviter les rattrapages d'heures à des fins compensatoires. Demeure réservé le cas des
+d)
+
+Fixation et paiement des vacances
+
+1.
+
+Pour prendre leurs vacances, les salariés disposent de 15 mois à compter de la fin de l'exercice-vacances au cours duquel ils ont acquis leur droit.
+
+2.
+
+Les vacances sont prises individuellement suite à un accord entre l'employeur et le travailleur.
+
+3.
+
+Le travailleur devra obligatoirement prendre un jour de vacances lors du pont de l’Ascension et un jour de vacances lors du pont du Jeûne genevois (a).
+
+4.
+
+Une semaine doit obligatoirement être prise au moment du pont de fin d'année, afin d'éviter les rattrapages d'heures à des fins compensatoires. Demeure réservé le cas des
 travailleurs devant, à cette époque, assurer un service de dépannage. Le solde des jours de vacances peut être fractionné mais en deux périodes au plus.
-5. Le travailleur âgé de 60 ans révolus devra obligatoirement prendre une semaine de vacances, soit l’équivalent de 5 jours ouvrables, à la suite du pont de fin d’année. Il peut
+
+5.
+
+Le travailleur âgé de 60 ans révolus devra obligatoirement prendre une semaine de vacances, soit l’équivalent de 5 jours ouvrables, à la suite du pont de fin d’année. Il peut
 exceptionnellement être dérogé à cette obligation pour autant que l’employeur ait expressément donné son accord.
-6. A titre exceptionnel, il peut être dérogé à l'obligation relative au pont de fin d'année en ce sens que la quatrième semaine de vacances peut être prise dans le courant de l'année,
+
+6.
+
+A titre exceptionnel, il peut être dérogé à l'obligation relative au pont de fin d'année en ce sens que la quatrième semaine de vacances peut être prise dans le courant de l'année,
 pour autant que l'employeur ait expressément donné son accord. Dans ce cas d'exception, le travailleur doit signer, sur la feuille de vacances, sa renonciation à toute prétention
 de salaire ou d'indemnité quelconque pour les jours non travaillés au moment du pont de fin d'année.
-7. Les entreprises qui procèdent à une fermeture annuelle pour cause de vacances doivent en informer leur personnel avant le 28 février de chaque année, en indiquant exactement
+
+7.
+
+Les entreprises qui procèdent à une fermeture annuelle pour cause de vacances doivent en informer leur personnel avant le 28 février de chaque année, en indiquant exactement
 la ou les date(s) de fermeture choisie(s).
-8. En cas de fermeture complète de l'entreprise pendant le pont de fin d'année, dont les dates sont décidées par la Commission paritaire, le travailleur ainsi empêché de travailler et
+
+8.
+
+En cas de fermeture complète de l'entreprise pendant le pont de fin d'année, dont les dates sont décidées par la Commission paritaire, le travailleur ainsi empêché de travailler et
 qui n'a pas droit aux indemnités de vacances correspondantes, ne peut prétendre à aucun salaire ni indemnité quelconque pour les heures ainsi perdues.
-9. Les employeurs sont tenus d'informer leurs travailleurs lors de leur engagement des conditions relatives à la prise des vacances en fin d'année.
+
+9.
+
+Les employeurs sont tenus d'informer leurs travailleurs lors de leur engagement des conditions relatives à la prise des vacances en fin d'année.
+
 10. En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse l'indemnité sur la base des éléments en sa possession.
+
 11. En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse les indemnités de vacances relatives à la quatrième
 semaine de vacances, la semaine précédant Noël.
-e) Montant de l'indemnité de vacances
+e)
+
+Montant de l'indemnité de vacances
+
 Le montant de l'indemnité de vacances est calculé sur la base du dernier salaire horaire gagné par l'ayant droit avant la prise des vacances, connu de la Caisse de compensation
 prévue à l'article 39 au moment du calcul, en tenant compte d'un horaire de 8 heures par jour de vacances.
 Art. 26
 Indemnités pour jours fériés
-1. Le manque à gagner résultant pour le travailleur de l'arrêt du travail pendant les jours fériés suivants :
-–
+1.
 
-1 er janvier (Nouvel An)
-
-–
-
-Vendredi saint
-
-–
-
-Lundi de Pâques
-
-–
-
-Ascension
-
-–
-
-Lundi de Pentecôte
-
-–
-
-1 er août
-
-–
-
-Jeûne genevois(a)
-
-–
-
-Noël
-
-–
-
-31 décembre (Restauration)
+Le manque à gagner résultant pour le travailleur de l'arrêt du travail pendant les jours fériés suivants :
+– 1 er janvier (Nouvel An)
+– Vendredi saint
+– Lundi de Pâques
+– Ascension
+– Lundi de Pentecôte
+– 1 er août
+– Jeûne genevois(a)
+– Noël
+– 31 décembre (Restauration)
 
 est compensé par une indemnité équivalant au salaire perdu.
-2. Lorsqu'un jour férié indemnisé coïncide avec un samedi ou un dimanche, l'indemnité est accordée, au titre de jour férié payé, pour un autre jour désigné d'un commun accord par
+2.
+
+Lorsqu'un jour férié indemnisé coïncide avec un samedi ou un dimanche, l'indemnité est accordée, au titre de jour férié payé, pour un autre jour désigné d'un commun accord par
 les parties signataires de la convention collective.
-3. Le versement des indemnités est effectué par les employeurs sur la base des instructions et pour le compte de la Caisse de compensation compétente prévue à l'article 39.
+
+3.
+
+Le versement des indemnités est effectué par les employeurs sur la base des instructions et pour le compte de la Caisse de compensation compétente prévue à l'article 39.
+
 Art. 27
 Indemnités pour inspection militaire
-1. Les travailleurs régulièrement engagés ont droit, lorsqu'ils sont appelés à l'inspection d'armes et d'habillement, à l'indemnisation du 100% de la perte du salaire pendant une
+1.
+
+Les travailleurs régulièrement engagés ont droit, lorsqu'ils sont appelés à l'inspection d'armes et d'habillement, à l'indemnisation du 100% de la perte du salaire pendant une
 demi-journée au maximum.
-2. En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse cette indemnité sur présentation du livret de service, à
+
+2.
+
+En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse cette indemnité sur présentation du livret de service, à
 condition que le travailleur ait travaillé le jour de l'inspection aussi longtemps que possible le matin ou l'après-midi.
+
 Art. 28
 Indemnités pour absences justifiées
+1.
 
-1. Pour compenser la perte de salaire causée par l'arrêt du travail pendant les jours d'absences justifiées, les travailleurs qui travaillent régulièrement dans une entreprise visée par
+Pour compenser la perte de salaire causée par l'arrêt du travail pendant les jours d'absences justifiées, les travailleurs qui travaillent régulièrement dans une entreprise visée par
 la présente convention collective de travail ont droit aux indemnités suivantes :
-a) naissance d'un enfant légitime :
+
+a)
+
+naissance d'un enfant légitime :
 
 1 jour
 
-b) mariage de l’intéressé :
+b)
+
+mariage de l’intéressé :
 
 2 jours
 
-c) décès d’enfants, frères et sœurs, parents ou beaux-parents ne faisant pas ménage commun avec le travailleur :
+c)
+
+décès d’enfants, frères et sœurs, parents ou beaux-parents ne faisant pas ménage commun avec le travailleur :
 
 2 jours
 
-d) décès de proches parents (épouse, partenaire enregistré, propres enfants, frères et sœurs, parents ou beaux-parents)
+d)
+
+décès de proches parents (épouse, partenaire enregistré, propres enfants, frères et sœurs, parents ou beaux-parents)
 faisant ménage commun avec le travailleur :
 
 3 jours
 
-e) déménagement, avec changement d'adresse officiel :
+e)
+
+déménagement, avec changement d'adresse officiel :
 
 1 jour (maximum une fois par année civile)
 
 f)
 
-dans les limites de la législation en vigueur
-
 absences dues à une fonction publique ou une obligation légale :
 
-2. L'indemnité pour absences justifiées est égale à 100% du salaire perdu calculé à raison de 8 heures par jour.
-3. En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente paie ces indemnités.
-Art. 29
-Assurance-maladie
-a) Assurance perte de salaire
-1. Pour les cas de maladie, en lieu et place du droit au salaire pour un temps limité (article 324a CO), est instituée une assurance-maladie obligatoire pour tous les travailleurs.
-2. Les indemnités journalières couvrent le 80% du salaire brut en cas de maladie dès le deuxième jour ouvrable pour lequel le médecin atteste une incapacité de travail. Les
-indemnités sont calculées en fonction du salaire individuel du travailleur et selon l'horaire normal de travail prévu par la convention collective.
-3. La durée des prestations est de 720 jours dans l'espace de 900 jours consécutifs.
-4. Dans les cas de maladie ayant fait l'objet d'une réserve, la durée des prestations sera ramenée aux normes admises par les tribunaux des prud'hommes pour les cas de maladie.
-5. Moyennant versement régulier des contributions mises à leur charge, les employeurs sont libérés de toute obligation découlant de l’article 324a CO en cas de maladie, même si le
-travailleur a négligé de s’assurer.
-6. Pour le surplus, le règlement de l'assurance est applicable.
-7. En cas d'accident reconnu par la SUVA, l'assurance paie, sans supplément de prime, 80% du salaire brut dès la survenance de l'accident et les deux premiers jours suivant le
-jour de l'accident.
-8. En outre, l'assurance prend en charge les heures perdues lors d'accidents bagatelles.
-b) Primes
-1. Les primes pour l’assurance perte de gain en cas de maladie ressortent de l’Annexe IV à la présente convention collective de travail dont elle fait partie intégrante.
-2. Elles sont versées par chaque employeur à la Caisse d'assurance par l'intermédiaire de l’institution compétente prévue à l'article 39.
-Art. 30
-Assurance-accidents
-1. Chaque employeur doit assurer ses travailleurs contre les accidents professionnels et non professionnels auprès de la SUVA, conformément aux dispositions de la loi fédérale
-sur l’assurance-accidents, du 20 mars 1981.
-2. La prime pour l'assurance des accidents non professionnels est à la charge du travailleur et est déduite lors de chaque paie.
-Art. 31
-Assurance 2 e pilier
-1. Tout le personnel d’exploitation doit être assuré pour l’assurance 2 e pilier avec les conditions suivantes :
-–
-
-Cotisation d'au moins 11% calculée sur le salaire AVS total dès le 1 er janvier qui suit le 17 e anniversaire.
-
-–
-
-La part de cotisation payée par l’employeur est, pour chaque travailleur, au moins égale à la part de cotisation versée par le travailleur.
-
-–
-
-Libération du paiement des cotisations pour les assurés invalides ou en maladie-accident pendant plus de 90 jours civils consécutifs.
-
-2. Outre les minimaux légaux, les prestations doivent être au minimum les suivantes :
-–
-
-rente d’invalidité : le capital-épargne simulé au jour de la retraite sans intérêt et converti au taux admis par le Conseil fédéral;
-
-–
-
-rente de conjoint ou partenaire enregistré survivant : 60% de la rente d’invalidité;
-
-–
-
-rente d’orphelin : 20% de la rente d’invalidité ou de la rente annuelle de vieillesse.
-
-3. Les employeurs et travailleurs liés par la présente convention collective sont obligatoirement affiliés à la Fondation de Prévoyance de la Métallurgie du Bâtiment (FPMB) dont le
-règlement fait partie intégrante de la présente convention.
-Art. 32
-Service militaire
-a) Allocations légales pour perte de gain
-La compensation de la perte de salaire résultant de l'accomplissement de service militaire obligatoire dans l'armée suisse est assurée sur la base des dispositions légales (loi fédérale
-sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952, et son règlement d'exécution, du 24 novembre 2004) réglant le versement
-d'allocations aux militaires par l'intermédiaire de la Caisse de compensation pour militaires.
-b) Prestations complémentaires
-1. Pendant les écoles de recrues, soit pendant le service obligatoire, les allocations légales allouées par la Caisse de compensation pour militaires sont complétées jusqu'à
-concurrence de :
-–
-
-50% du salaire net effectivement perdu pour les travailleurs célibataires;
-
-–
-
-80% du salaire net effectivement perdu pour les travailleurs mariés ou liés par un partenariat enregistré et pour les célibataires avec charge légale d'entretien.
-
-2. Pendant les autres services obligatoires, à savoir le service civil, le service de protection civile, les écoles de cadres, jusqu'à quatre semaines par année, les allocations légales
-sont complétées à concurrence de :
-–
-
-100% du salaire net effectivement perdu pour tous les travailleurs, quel que soit leur état civil;
-
-puis, de la cinquième semaine à la dix-septième semaine, à concurrence de :
-–
-
-50% du salaire net effectivement perdu pour les travailleurs célibataires;
-
-–
-
-80% du salaire net effectivement perdu pour les travailleurs mariés ou liés par un partenariat enregistré et pour les célibataires avec charge légale d'entretien.
-
-3. Pour avoir droit aux prestations complémentaires, les intéressés doivent remplir les conditions suivantes :
-1.
-
-totaliser 3 mois d'activité au moins en qualité de salarié dans l'industrie du bâtiment à Genève avant l'entrée au service militaire ou être appelé à un service de plus de 3 mois;
+dans les limites de la législation en vigueur
 
 2.
 
-remettre une attestation d'un employeur lié à la présente convention justifiant la reprise immédiate du travail après le service militaire.
+L'indemnité pour absences justifiées est égale à 100% du salaire perdu calculé à raison de 8 heures par jour.
 
-4. En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse les prestations complémentaires prévues par la
+3.
+
+En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente paie ces indemnités.
+
+Art. 29
+Assurance-maladie
+a)
+
+Assurance perte de salaire
+
+1.
+
+Pour les cas de maladie, en lieu et place du droit au salaire pour un temps limité (article 324a CO), est instituée une assurance-maladie obligatoire pour tous les travailleurs.
+
+2.
+
+Les indemnités journalières couvrent le 80% du salaire brut en cas de maladie dès le deuxième jour ouvrable pour lequel le médecin atteste une incapacité de travail. Les
+indemnités sont calculées en fonction du salaire individuel du travailleur et selon l'horaire normal de travail prévu par la convention collective.
+
+3.
+
+La durée des prestations est de 720 jours dans l'espace de 900 jours consécutifs.
+
+4.
+
+Dans les cas de maladie ayant fait l'objet d'une réserve, la durée des prestations sera ramenée aux normes admises par les tribunaux des prud'hommes pour les cas de maladie.
+
+5.
+
+Moyennant versement régulier des contributions mises à leur charge, les employeurs sont libérés de toute obligation découlant de l’article 324a CO en cas de maladie, même si
+le travailleur a négligé de s’assurer.
+
+6.
+
+Pour le surplus, le règlement de l'assurance est applicable.
+
+7.
+
+En cas d'accident reconnu par la SUVA, l'assurance paie, sans supplément de prime, 80% du salaire brut dès la survenance de l'accident et les deux premiers jours suivant le
+jour de l'accident.
+
+8.
+
+En outre, l'assurance prend en charge les heures perdues lors d'accidents bagatelles.
+
+b)
+
+Primes
+
+1.
+
+Les primes pour l’assurance perte de gain en cas de maladie ressortent de l’Annexe IV à la présente convention collective de travail dont elle fait partie intégrante.
+
+2.
+
+Elles sont versées par chaque employeur à la Caisse d'assurance par l'intermédiaire de l’institution compétente prévue à l'article 39.
+
+Art. 30
+Assurance-accidents
+1.
+
+Chaque employeur doit assurer ses travailleurs contre les accidents professionnels et non professionnels auprès de la SUVA, conformément aux dispositions de la loi fédérale
+sur l’assurance-accidents, du 20 mars 1981.
+
+2.
+
+La prime pour l'assurance des accidents non professionnels est à la charge du travailleur et est déduite lors de chaque paie.
+
+Art. 31
+Assurance 2 e pilier
+1.
+
+Tout le personnel d’exploitation doit être assuré pour l’assurance 2 e pilier avec les conditions suivantes :
+– Cotisation d'au moins 11% calculée sur le salaire AVS total dès le 1 er janvier qui suit le 17 e anniversaire.
+– La part de cotisation payée par l’employeur est, pour chaque travailleur, au moins égale à la part de cotisation versée par le travailleur.
+– Libération du paiement des cotisations pour les assurés invalides ou en maladie-accident pendant plus de 90 jours civils consécutifs.
+
+2.
+
+Outre les minimaux légaux, les prestations doivent être au minimum les suivantes :
+– rente d’invalidité : le capital-épargne simulé au jour de la retraite sans intérêt et converti au taux admis par le Conseil fédéral;
+– rente de conjoint ou partenaire enregistré survivant : 60% de la rente d’invalidité;
+– rente d’orphelin : 20% de la rente d’invalidité ou de la rente annuelle de vieillesse.
+
+3.
+
+Les employeurs et travailleurs liés par la présente convention collective sont obligatoirement affiliés à la Fondation de Prévoyance de la Métallurgie du Bâtiment (FPMB) dont le
+règlement fait partie intégrante de la présente convention.
+
+Art. 32
+Service militaire
+a)
+
+Allocations légales pour perte de gain
+
+La compensation de la perte de salaire résultant de l'accomplissement de service militaire obligatoire dans l'armée suisse est assurée sur la base des dispositions légales (loi fédérale
+sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952, et son règlement d'exécution, du 24 novembre 2004) réglant le versement
+d'allocations aux militaires par l'intermédiaire de la Caisse de compensation pour militaires.
+b)
+
+Prestations complémentaires
+
+1.
+
+Pendant les écoles de recrues, soit pendant le service obligatoire, les allocations légales allouées par la Caisse de compensation pour militaires sont complétées jusqu'à
+concurrence de :
+– 50% du salaire net effectivement perdu pour les travailleurs célibataires;
+– 80% du salaire net effectivement perdu pour les travailleurs mariés ou liés par un partenariat enregistré et pour les célibataires avec charge légale d'entretien.
+
+2.
+
+Pendant les autres services obligatoires, à savoir le service civil, le service de protection civile, les écoles de cadres, jusqu'à quatre semaines par année, les allocations légales
+sont complétées à concurrence de :
+– 100% du salaire net effectivement perdu pour tous les travailleurs, quel que soit leur état civil;
+
+puis, de la cinquième semaine à la dix-septième semaine, à concurrence de :
+– 50% du salaire net effectivement perdu pour les travailleurs célibataires;
+– 80% du salaire net effectivement perdu pour les travailleurs mariés ou liés par un partenariat enregistré et pour les célibataires avec charge légale d'entretien.
+3.
+
+Pour avoir droit aux prestations complémentaires, les intéressés doivent remplir les conditions suivantes :
+1. totaliser 3 mois d'activité au moins en qualité de salarié dans l'industrie du bâtiment à Genève avant l'entrée au service militaire ou être appelé à un service de plus de 3 mois;
+2. remettre une attestation d'un employeur lié à la présente convention justifiant la reprise immédiate du travail après le service militaire.
+
+4.
+
+En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse les prestations complémentaires prévues par la
 présente clause.
+
 Art. 33
 Assurance-vieillesse et survivants (AVS), Assurance-invalidité (AI), Allocations pour perte de gain (APG), Assurance-chômage (AC)
 Les travailleurs sont assurés conformément aux dispositions des lois fédérales sur l'assurance-vieillesse et survivants (AVS), l'assurance-invalidité (AI), les allocations pour perte de
 gain (APG) et l'assurance-chômage (AC).
 Art. 34
 Retraite anticipée
-1. Les parties ont instauré une retraite anticipée qui fait l’objet d’une convention collective séparée, la Convention collective pour la retraite anticipée dans la métallurgie du bâtiment
+1.
+
+Les parties ont instauré une retraite anticipée qui fait l’objet d’une convention collective séparée, la Convention collective pour la retraite anticipée dans la métallurgie du bâtiment
 (CCRAMB).
-2. La CCRAMB est obligatoire pour tous les employeurs et travailleurs liés par la présente convention et elle fait partie intégrante de la présente convention.
-3. Les employeurs et travailleurs liés par la présente convention collective sont obligatoirement affiliés à la Fondation pour la Retraite Anticipée de la Métallurgie du Bâtiment à
+
+2.
+
+La CCRAMB est obligatoire pour tous les employeurs et travailleurs liés par la présente convention et elle fait partie intégrante de la présente convention.
+
+3.
+
+Les employeurs et travailleurs liés par la présente convention collective sont obligatoirement affiliés à la Fondation pour la Retraite Anticipée de la Métallurgie du Bâtiment à
 Genève (RAMB) dont le règlement fait partie intégrante de la présente convention.
+
 V Obligations générales des employeurs et des travailleurs
 Art. 35
 Hygiène et sécurité au travail
-1. L’employeur prend toutes les mesures utiles et appropriées aux circonstances pour protéger la vie et la santé des travailleurs, notamment en veillant à l’application des
+1.
+
+L’employeur prend toutes les mesures utiles et appropriées aux circonstances pour protéger la vie et la santé des travailleurs, notamment en veillant à l’application des
 prescriptions de la SUVA et de la directive de la commission fédérale de coordination pour la sécurité au travail relative à l’appel des médecins du travail et aux spécialistes de la
 sécurité au travail (MSST).
-2. Le travailleur est tenu de se conformer à ces mesures et doit utiliser les moyens de sécurité et de prévention mis à sa disposition par l'entreprise.
 
-3. Le travailleur doit attirer l'attention de l'employeur ou de son représentant sur les défectuosités ou les dommages qu'il pourrait remarquer et pouvant présenter des risques
+2.
+
+Le travailleur est tenu de se conformer à ces mesures et doit utiliser les moyens de sécurité et de prévention mis à sa disposition par l'entreprise.
+
+3.
+
+Le travailleur doit attirer l'attention de l'employeur ou de son représentant sur les défectuosités ou les dommages qu'il pourrait remarquer et pouvant présenter des risques
 d’accidents.
-4. Tout accident doit être annoncé sans délai au chef de l’entreprise ou à ses représentants s’ils sont sur place, sinon au bureau de l’entreprise.
-5. La victime est tenue de demander et/ou d’accepter tout de suite des soins médicaux.
+
+4.
+
+Tout accident doit être annoncé sans délai au chef de l’entreprise ou à ses représentants s’ils sont sur place, sinon au bureau de l’entreprise.
+
+5.
+
+La victime est tenue de demander et/ou d’accepter tout de suite des soins médicaux.
+
 Art. 36
 Travail au noir
-1. Il est formellement interdit aux travailleurs d'exécuter des travaux relevant de la profession, à titre lucratif ou non, soit pour leur propre compte, soit pour le compte de tiers autres
+1.
+
+Il est formellement interdit aux travailleurs d'exécuter des travaux relevant de la profession, à titre lucratif ou non, soit pour leur propre compte, soit pour le compte de tiers autres
 qu'un employeur régulièrement établi, signataire de la présente convention collective de travail.
-2. Toute infraction à ces dispositions constitue non seulement un juste motif de résiliation au sens de l'article 337 CO, mais est en outre passible des sanctions et amendes
+
+2.
+
+Toute infraction à ces dispositions constitue non seulement un juste motif de résiliation au sens de l'article 337 CO, mais est en outre passible des sanctions et amendes
 décidées par la Commission paritaire professionnelle.
-3. De leur côté, les employeurs ne peuvent utiliser les services occasionnels de travailleurs qui sont au bénéfice d'un emploi régulier.
+
+3.
+
+De leur côté, les employeurs ne peuvent utiliser les services occasionnels de travailleurs qui sont au bénéfice d'un emploi régulier.
+
 Art. 37
 Obligations des employeurs et des travailleurs
-1. L'employeur est tenu :
-a)
+1.
 
-de traiter le travailleur correctement, de le renseigner exactement et clairement sur les travaux à exécuter et de répartir les tâches selon la position professionnelle du
+L'employeur est tenu :
+a) de traiter le travailleur correctement, de le renseigner exactement et clairement sur les travaux à exécuter et de répartir les tâches selon la position professionnelle du
 travailleur et les fonctions qu'il occupe dans l'entreprise;
-
-b)
-
-de mettre à temps et en bon état à disposition du travailleur les matériaux, l'outillage et les pièces nécessaires à l'exécution régulière du travail. L'outillage est fourni au
+b) de mettre à temps et en bon état à disposition du travailleur les matériaux, l'outillage et les pièces nécessaires à l'exécution régulière du travail. L'outillage est fourni au
 travailleur avec un inventaire signé par lui et doit pouvoir être mis sous clé;
-
-c)
-
-d'accorder au travailleur le temps nécessaire, pendant les heures de travail, au maintien en état du chantier et de l'outillage et de porter, aussi vite que possible, remède aux
+c) d'accorder au travailleur le temps nécessaire, pendant les heures de travail, au maintien en état du chantier et de l'outillage et de porter, aussi vite que possible, remède aux
 dommages ou défauts que le travailleur lui signale au sujet de l'outillage;
-
-d)
-
-de tenir à disposition et en bon état dans l'entreprise une pharmacie pourvue du matériel de pansement nécessaire;
-
-e)
-
-de faire son possible pour que les locaux de travail et les chantiers de montage soient protégés contre les intempéries et aménagés de telle sorte que le travail ne porte pas
+d) de tenir à disposition et en bon état dans l'entreprise une pharmacie pourvue du matériel de pansement nécessaire;
+e) de faire son possible pour que les locaux de travail et les chantiers de montage soient protégés contre les intempéries et aménagés de telle sorte que le travail ne porte pas
 préjudice à la santé des travailleurs;
+f) de s'assurer de l'existence et du bon état des installations sanitaires.
 
-f)
+2.
 
-de s'assurer de l'existence et du bon état des installations sanitaires.
-
-2. Le travailleur est tenu :
-a)
-
-d'exécuter les travaux qui lui sont confiés conformément aux instructions de l'employeur ou de son représentant, selon toutes les règles de l'art. En cas d'inobservation des
+Le travailleur est tenu :
+a) d'exécuter les travaux qui lui sont confiés conformément aux instructions de l'employeur ou de son représentant, selon toutes les règles de l'art. En cas d'inobservation des
 instructions ou de malfaçons, de remettre en ordre ou faire mettre en ordre à ses frais les travaux mal exécutés et de prendre à sa charge la réparation des dégâts dus à sa
 négligence;
-
-b)
-
-d'établir avec soin et d'après les indications de l'employeur les rapports exigés sur les travaux exécutés;
-
-c)
-
-d'avoir soin des matériaux et de l'outillage qui lui sont confiés, d'entretenir régulièrement cet outillage et de remplacer immédiatement à ses frais les outils perdus ou
+b) d'établir avec soin et d'après les indications de l'employeur les rapports exigés sur les travaux exécutés;
+c) d'avoir soin des matériaux et de l'outillage qui lui sont confiés, d'entretenir régulièrement cet outillage et de remplacer immédiatement à ses frais les outils perdus ou
 manquants;
-
-d)
-
-de rendre, après la fin des travaux, les plans, descriptifs, etc., qui les concernent et qui lui ont été confiés;
-
-e)
-
-de se conduire correctement envers toutes les personnes avec lesquelles il entre en relation dans l'exercice de son métier et d'éviter tout acte qui pourrait faire du tort à son
+d) de rendre, après la fin des travaux, les plans, descriptifs, etc., qui les concernent et qui lui ont été confiés;
+e) de se conduire correctement envers toutes les personnes avec lesquelles il entre en relation dans l'exercice de son métier et d'éviter tout acte qui pourrait faire du tort à son
 employeur ou donner lieu à des réclamations;
+f) de ne pas consommer des substances prohibées pendant la durée du travail;
+g) d'avertir immédiatement son employeur s'il est empêché de se rendre à son travail;
+h) après avoir été malade ou victime d'un accident, d'avertir son employeur dans la mesure du possible 24 heures avant la reprise du travail;
+i) de respecter les règles de sécurité et d’hygiène au travail (MSST).
 
-f)
+3.
 
-de ne pas consommer des substances prohibées pendant la durée du travail;
+Si un ou plusieurs travailleurs sont attribués à un chef, ils lui sont soumis et doivent suivre ses instructions. Le chef est responsable de tous les travaux de ses subalternes.
 
-g)
-
-d'avertir immédiatement son employeur s'il est empêché de se rendre à son travail;
-
-h)
-
-après avoir été malade ou victime d'un accident, d'avertir son employeur dans la mesure du possible 24 heures avant la reprise du travail;
-
-i)
-
-de respecter les règles de sécurité et d’hygiène au travail (MSST).
-
-3. Si un ou plusieurs travailleurs sont attribués à un chef, ils lui sont soumis et doivent suivre ses instructions. Le chef est responsable de tous les travaux de ses subalternes.
 VI Institutions professionnelles
 Art. 38
 Commission paritaire professionnelle
-1. Une Commission paritaire professionnelle est instituée. Elle comprend un nombre égal de représentants des employeurs et des travailleurs, désignés par les parties signataires
+1.
+
+Une Commission paritaire professionnelle est instituée. Elle comprend un nombre égal de représentants des employeurs et des travailleurs, désignés par les parties signataires
 de la présente convention collective.
-2. Pour être valables, ses décisions doivent être prises à la majorité des voix de chaque délégation.
-3. Ses tâches et compétences sont définies à l’article 43.
+
+2.
+
+Pour être valables, ses décisions doivent être prises à la majorité des voix de chaque délégation.
+
+3.
+
+Ses tâches et compétences sont définies à l’article 43.
+
 Art. 39
 Caisses de compensation
-1. L’Association des maîtres ferblantiers et installateurs sanitaires du canton de Genève, METAL Genève, Association genevoise de la construction métallique et du store et l’AGCVsuissetec, Association genevoise des entreprises de chauffage et de ventilation, disposent d’une Caisse de compensation pour assurer, aux employeurs qui y sont entièrement
-affiliés, une égale répartition des prestations qu’ils doivent assumer en vertu des articles 24, 26, 27, 28, 29 et 33 de la présente convention collective de travail.
-2. Toutes les personnes physiques ou morales, employant des travailleurs de l’une des professions visées par la présente convention collective de travail sur le territoire du canton
+1.
+
+L’Association des maîtres ferblantiers et installateurs sanitaires du canton de Genève, METAL Genève, Association genevoise de la construction métallique et du store et
+l’AGCV-suissetec, Association genevoise des entreprises de chauffage et de ventilation, disposent d’une Caisse de compensation pour assurer, aux employeurs qui y sont
+entièrement affiliés, une égale répartition des prestations qu’ils doivent assumer en vertu des articles 24, 26, 27, 28, 29 et 33 de la présente convention collective de travail.
+
+2.
+
+Toutes les personnes physiques ou morales, employant des travailleurs de l’une des professions visées par la présente convention collective de travail sur le territoire du canton
 de Genève et qui sont membres des associations patronales signataires de la convention, peuvent s’affilier à la Caisse de compensation de son métier, si elle existe.
-3. En outre, tout employeur qui participe à titre individuel à la convention collective de travail peut également être rattaché à la Caisse de compensation des associations patronales
+
+3.
+
+En outre, tout employeur qui participe à titre individuel à la convention collective de travail peut également être rattaché à la Caisse de compensation des associations patronales
 signataires.
-4. Dans la mesure où ses affiliés contribuent au fonds de compensation et aux frais d'administration de la Caisse de compensation compétente en proportion des salaires payés par
+
+4.
+
+Dans la mesure où ses affiliés contribuent au fonds de compensation et aux frais d'administration de la Caisse de compensation compétente en proportion des salaires payés par
 eux ou des heures de travail effectuées par leurs travailleurs, elle les couvre pour les prestations à assumer en vertu de la présente convention collective de travail.
-5. En cas de suspension de paiement des prestations décidée par leur Caisse, les entreprises en assurent directement le paiement à leurs travailleurs d’exploitation.
-6. Toutes contestations relatives aux droits et obligations des personnes ou sociétés astreintes à contribuer à la Caisse de compensation compétente seront tranchées sur la base
+
+5.
+
+En cas de suspension de paiement des prestations décidée par leur Caisse, les entreprises en assurent directement le paiement à leurs travailleurs d’exploitation.
+
+6.
+
+Toutes contestations relatives aux droits et obligations des personnes ou sociétés astreintes à contribuer à la Caisse de compensation compétente seront tranchées sur la base
 des statuts, règlements et décisions de cette institution.
+
 Art. 40
 Fonds de la contribution professionnelle
-1. Il est institué dans les métiers visés par la présente convention collective de travail une contribution professionnelle, obligatoire, à la charge de tous les travailleurs qui y sont
+1.
+
+Il est institué dans les métiers visés par la présente convention collective de travail une contribution professionnelle, obligatoire, à la charge de tous les travailleurs qui y sont
 soumis.
-2. Le taux de cette contribution est fixé à 1% du salaire brut effectif.
-3. Le montant en est retenu sur le salaire du travailleur par l'employeur qui le verse à l’institution compétente désignée par la Commission paritaire professionnelle.
-4. Après la fin de chaque exercice annuel, les travailleurs ayant justifié le paiement de cette contribution ont droit au remboursement des cotisations syndicales au maximum jusqu’à
+
+2.
+
+Le taux de cette contribution est fixé à 1% du salaire brut effectif.
+
+3.
+
+Le montant en est retenu sur le salaire du travailleur par l'employeur qui le verse à l’institution compétente désignée par la Commission paritaire professionnelle.
+
+4.
+
+Après la fin de chaque exercice annuel, les travailleurs ayant justifié le paiement de cette contribution ont droit au remboursement des cotisations syndicales au maximum jusqu’à
 concurrence de 90% du montant de la contribution professionnelle acquittée.
-5. Le Fonds de la contribution professionnelle est constitué de la participation de 10% des travailleurs syndiqués et de la totalité des contributions professionnelles perçues des
+
+5.
+
+Le Fonds de la contribution professionnelle est constitué de la participation de 10% des travailleurs syndiqués et de la totalité des contributions professionnelles perçues des
 travailleurs non syndiqués.
-6. Le « Fonds de la contribution professionnelle » fait l'objet d'un règlement spécial, faisant partie intégrante de la présente convention collective de travail, précisant notamment les
+
+6.
+
+Le « Fonds de la contribution professionnelle » fait l'objet d'un règlement spécial, faisant partie intégrante de la présente convention collective de travail, précisant notamment les
 modalités d'application, la gestion paritaire et l'utilisation des montants à disposition, lesquels sont affectés exclusivement à des fins professionnelles (rédaction et impression des
 conventions collectives de travail, formation et perfectionnement professionnels, contrôle des chantiers, mesures favorisant l'application de la convention collective).
+
 Art. 41
 Contribution aux frais d'exécution de la convention collective de travail
-1. L'employeur et le travailleur sont astreints à verser une contribution mensuelle aux frais d'exécution de la convention collective.
-2. Le taux de cette contribution est fixé à l’Annexe V à la présente convention collective de travail dont elle fait partie intégrante.
-3. L’employeur est responsable du versement de ces contributions à la Commission paritaire professionnelle, qui est habilitée à facturer, encaisser et poursuivre.
-4. Les contributions sont échues à la fin de chaque mois. La Commission paritaire professionnelle se réserve la possibilité de les encaisser sur une période plus longue.
-5. Si l’employeur ne communique pas la masse des salaires dans les délais impartis par la Commission paritaire professionnelle, et après avis comminatoire de celle-ci, la
+1.
+
+L'employeur et le travailleur sont astreints à verser une contribution mensuelle aux frais d'exécution de la convention collective.
+
+2.
+
+Le taux de cette contribution est fixé à l’Annexe V à la présente convention collective de travail dont elle fait partie intégrante.
+
+3.
+
+L’employeur est responsable du versement de ces contributions à la Commission paritaire professionnelle, qui est habilitée à facturer, encaisser et poursuivre.
+
+4.
+
+Les contributions sont échues à la fin de chaque mois. La Commission paritaire professionnelle se réserve la possibilité de les encaisser sur une période plus longue.
+
+5.
+
+Si l’employeur ne communique pas la masse des salaires dans les délais impartis par la Commission paritaire professionnelle, et après avis comminatoire de celle-ci, la
 contribution aux frais d’exécution pourra être fixée d’office.
-6. La contribution des membres des associations signataires aux frais d'exécution de la convention collective est comprise dans leur cotisation.
-7. Dans le contexte du présent article, la situation des membres des associations adhérentes à la convention collective est analogue à celle des membres des associations
+
+6.
+
+La contribution des membres des associations signataires aux frais d'exécution de la convention collective est comprise dans leur cotisation.
+
+7.
+
+Dans le contexte du présent article, la situation des membres des associations adhérentes à la convention collective est analogue à celle des membres des associations
 signataires.
+
 VII Clauses générales
 Art. 42
 Exécution commune
-
 Les parties contractantes ont le droit d’exiger en commun l’observation de la présente convention collective de travail par les employeurs et travailleurs concernés, conformément à
 l’article 357b CO.
 Art. 43
 Tâches de la Commission paritaire professionnelle
-1. La Commission paritaire professionnelle est chargée des tâches suivantes :
-a) veiller à l’application de la présente convention collective et prendre toutes mesures à cet effet, comme :
-i)
+1.
 
-obtenir, dans les délais impartis, des employeurs les preuves du respect des obligations conventionnelles. Il s’agit notamment des fiches salariales dûment contresignées et
+La Commission paritaire professionnelle est chargée des tâches suivantes :
+
+a)
+
+veiller à l’application de la présente convention collective et prendre toutes mesures à cet effet, comme :
+i) obtenir, dans les délais impartis, des employeurs les preuves du respect des obligations conventionnelles. Il s’agit notamment des fiches salariales dûment contresignées et
 des contrats de travail des travailleurs soumis à la présente convention; des attestations relatives à la durée des vacances des travailleurs; un document de l'assureur 2 e
 pilier attestant le respect des conditions d'assurance prévue par la CCT; un document de l'assureur perte de gain en cas de maladie attestant le respect des conditions
 d'assurance prévue par la CCT;
-
-ii)
-
-exiger la fourniture d’attestations relatives au paiement des charges sociales;
-
-iii)
-
-procéder à des contrôles comptables auprès des employeurs;
-
+ii) exiger la fourniture d’attestations relatives au paiement des charges sociales;
+iii) procéder à des contrôles comptables auprès des employeurs;
 iv) veiller au port d'un badge d'identification personnelle pour les travailleurs;
-v)
+v) prendre la décision de subordonner des entreprises à la présente convention.
 
-prendre la décision de subordonner des entreprises à la présente convention.
+b)
 
-b) traiter en premier lieu de différends et conflits individuels concernant l’interprétation et l’application de la présente convention collective sous réserve de recours à la juridiction
+traiter en premier lieu de différends et conflits individuels concernant l’interprétation et l’application de la présente convention collective sous réserve de recours à la juridiction
 compétente;
-c) prononcer des peines conventionnelles ou donner des avertissements et prononcer la mise à charge des frais d’exécution;
-d) procéder à l’encaissement et au recouvrement des peines conventionnelles, au besoin par voie judiciaire;
-e) procéder à l’encaissement et au recouvrement des frais d’exécution, au besoin par voie judiciaire;
+
+c)
+
+prononcer des peines conventionnelles ou donner des avertissements et prononcer la mise à charge des frais d’exécution;
+
+d)
+
+procéder à l’encaissement et au recouvrement des peines conventionnelles, au besoin par voie judiciaire;
+
+e)
+
+procéder à l’encaissement et au recouvrement des frais d’exécution, au besoin par voie judiciaire;
+
 f)
 
 arrêter les dates du pont de fin d'année prévu à l'article 13;
 
-g) gérer et approuver les comptes de la contribution professionnelle.
-2. La Commission paritaire professionnelle peut déléguer ses tâches à des tiers.
+g)
+
+gérer et approuver les comptes de la contribution professionnelle.
+
+2.
+
+La Commission paritaire professionnelle peut déléguer ses tâches à des tiers.
+
 Art. 44
 Peines conventionnelles
-a) Principe
+a)
+
+Principe
+
 La Commission paritaire professionnelle a la compétence d'infliger des amendes aux employeurs et aux travailleurs ayant transgressé leurs obligations conventionnelles.
-b) Montant
-1. Le montant de la peine est arrêté notamment selon les critères suivants :
-–
+b)
 
-faute commise (intention, négligence grave, négligence légère, etc.);
+Montant
 
-–
+1.
 
-violation unique ou multiple des dispositions conventionnelles;
+Le montant de la peine est arrêté notamment selon les critères suivants :
+– faute commise (intention, négligence grave, négligence légère, etc.);
+– violation unique ou multiple des dispositions conventionnelles;
+– gravité de cette violation;
+– récidive;
+– réparation totale ou partielle par le fautif avant le prononcé de la peine conventionnelle;
+– taille de l’entreprise/nombre d’ouvriers.
 
-–
+2.
 
-gravité de cette violation;
-
-–
-
-récidive;
-
-–
-
-réparation totale ou partielle par le fautif avant le prononcé de la peine conventionnelle;
-
-–
-
-taille de l’entreprise/nombre d’ouvriers.
-
-2. Les infractions à la présente convention collective sont passibles d’une amende de 10 000 francs au plus par cas. Ce montant peut être porté à 20 000 francs en cas de récidive
+Les infractions à la présente convention collective sont passibles d’une amende de 10 000 francs au plus par cas. Ce montant peut être porté à 20 000 francs en cas de récidive
 ou de violation grave des dispositions de la présente convention.
-3. Lorsque l’employeur n’a pas du tout ou pas totalement versé des prestations prévues par la présente convention collective, il est passible d’une amende pouvant aller jusqu’à
+
+3.
+
+Lorsque l’employeur n’a pas du tout ou pas totalement versé des prestations prévues par la présente convention collective, il est passible d’une amende pouvant aller jusqu’à
 100% de la valeur des prestations dues.
-4. La Commission paritaire professionnelle peut de plus imposer aux employeurs ou travailleurs, pour lesquels les contrôles ont prouvé le non-respect de leurs obligations
+
+4.
+
+La Commission paritaire professionnelle peut de plus imposer aux employeurs ou travailleurs, pour lesquels les contrôles ont prouvé le non-respect de leurs obligations
 conventionnelles, la prise en charge des frais de contrôle et de procédure y relatifs.
-c) Paiement
+
+c)
+
+Paiement
+
 Le versement du montant de l’amende doit avoir lieu dans les 30 jours suivant la notification de la décision définitive à ce sujet.
-d) Affectation
+d)
+
+Affectation
+
 Le produit des peines conventionnelles est affecté à couvrir les frais d’application et de contrôle de la convention collective.
 Art. 45
 Paix du travail
-1. Pour sauvegarder la paix du travail, les parties chercheront à élucider réciproquement, selon les règles de la bonne foi, les principaux différends et les conflits éventuels et à les
+1.
+
+Pour sauvegarder la paix du travail, les parties chercheront à élucider réciproquement, selon les règles de la bonne foi, les principaux différends et les conflits éventuels et à les
 résoudre sur la base et dans le sens des dispositions mentionnées ci-après.
-2. Les associations contractantes s'engagent à respecter, pendant toute la durée de la convention collective, la paix absolue du travail au sens de l'article 357a, alinéa 2 CO Cet
+
+2.
+
+Les associations contractantes s'engagent à respecter, pendant toute la durée de la convention collective, la paix absolue du travail au sens de l'article 357a, alinéa 2 CO Cet
 engagement est pris par les associations aussi bien au nom de leurs membres que de leurs représentants.
-3. Sont considérées comme violation de la paix absolue du travail toutes mesures ou actions, individuelles ou collectives, ayant pour effet d'entraver la bonne marche du travail ou
+
+3.
+
+Sont considérées comme violation de la paix absolue du travail toutes mesures ou actions, individuelles ou collectives, ayant pour effet d'entraver la bonne marche du travail ou
 de l'interrompre, notamment toutes pressions ou mesures de combat, telles que grèves, lock-out, etc.
+
 Art. 46
 Instances arbitrales et civiles
-1. Tribunal arbitral
-1. Au cas où l'une des parties contractantes à la présente convention estimerait que la paix absolue du travail n'a pas été respectée, elle peut recourir immédiatement à un Tribunal
+1.
+
+Tribunal arbitral
+
+1.
+
+Au cas où l'une des parties contractantes à la présente convention estimerait que la paix absolue du travail n'a pas été respectée, elle peut recourir immédiatement à un Tribunal
 arbitral dont la tâche unique est de se prononcer sur tous les cas d'infraction aux dispositions impératives du présent article.
-2. Le Tribunal arbitral est présidé par un juge de carrière, désigné d'un commun accord par les parties dans les 30 jours qui suivent la signature de la convention collective de
-travail. A défaut d'entente entre elles dans ce délai, le Président du Tribunal arbitral sera nommé par le Président de la Cour de Justice de Genève, sur requête de la partie la plus
-diligente.
-3. Le Président du Tribunal arbitral est assisté de 3 juges assesseurs désignés par la partie patronale parmi les chefs d'entreprises liés par la convention collective de travail et de 3
+
+2.
+
+Le Tribunal arbitral est présidé par un juge de carrière, désigné d'un commun accord par les parties dans les 30 jours qui suivent la signature de la convention collective de
+travail. A défaut d'entente entre elles dans ce délai, le Président du Tribunal arbitral sera nommé par le Président de la Cour de Justice de Genève, sur requête de la partie la
+plus diligente.
+
+3.
+
+Le Président du Tribunal arbitral est assisté de 3 juges assesseurs désignés par la partie patronale parmi les chefs d'entreprises liés par la convention collective de travail et de 3
 juges assesseurs travailleurs désignés par les organisations ouvrières signataires de la convention collective de travail parmi les travailleurs assujettis à ladite convention.
-4. Au moment de la signature de la convention, les parties se communiqueront mutuellement la liste des 3 juges assesseurs proposés par elles, à laquelle elles ajouteront 2
+
+4.
+
+Au moment de la signature de la convention, les parties se communiqueront mutuellement la liste des 3 juges assesseurs proposés par elles, à laquelle elles ajouteront 2
 suppléants.
-5. Sous réserve des dispositions impératives du code de procédure civile, le Président du Tribunal arbitral établit lui-même la procédure à suivre qui doit être aussi simple que
+
+5.
+
+Sous réserve des dispositions impératives du code de procédure civile, le Président du Tribunal arbitral établit lui-même la procédure à suivre qui doit être aussi simple que
 rapide.
-6. Dès réception d'une plainte en violation de la paix absolue du travail, il convoque sans délai le Tribunal arbitral ainsi que les représentants des parties en cause. Il fait en sorte
+
+6.
+
+Dès réception d'une plainte en violation de la paix absolue du travail, il convoque sans délai le Tribunal arbitral ainsi que les représentants des parties en cause. Il fait en sorte
 que les sentences arbitrales soient rendues dans les 48 heures qui suivent la comparution des parties. Ces dernières peuvent être représentées par leur secrétaire permanent.
-7. Après avoir entendu les représentants des parties, le Tribunal arbitral se prononce sans appel.
-8. Si la plainte en violation de la paix absolue du travail est reconnue fondée, le Tribunal arbitral détermine librement le montant des dommages-intérêts qui doit être alloué à la
+
+7.
+
+Après avoir entendu les représentants des parties, le Tribunal arbitral se prononce sans appel.
+
+8.
+
+Si la plainte en violation de la paix absolue du travail est reconnue fondée, le Tribunal arbitral détermine librement le montant des dommages-intérêts qui doit être alloué à la
 partie lésée sans toutefois dépasser la somme de 5 000 francs respectivement 10 000 francs en cas de récidive.
-9. Le montant des dommages-intérêts fixé par le Tribunal arbitral doit être versé en main à la partie lésée dans les 30 jours qui suivent le prononcé du jugement.
+
+9.
+
+Le montant des dommages-intérêts fixé par le Tribunal arbitral doit être versé en main à la partie lésée dans les 30 jours qui suivent le prononcé du jugement.
+
 10. Le Tribunal arbitral statue librement sur la répartition des frais.
-2. Procédure civile
+2.
+
+Procédure civile
+
 L’application des articles 1ss de la loi sur le Tribunal des prud’hommes et de ses règlements et des articles 1ss de la loi concernant la Chambre des relations collectives de travail
 ainsi que son règlement sont réservées pour toutes les questions ne ressortant pas de la compétence du tribunal arbitral prévu à l’article 47, chiffre 1, de la présente convention
 collective de travail.
-3. For
+3.
+
+For
+
 Tout différend sera porté devant les instances du lieu du siège de la Commission paritaire professionnelle.
 Art. 47
 Relations avec des tiers
-1. Les parties s'interdisent mutuellement de conclure avec une autre organisation (patronale ou ouvrière), ou individuellement avec des entreprises ou des travailleurs, des
+1.
+
+Les parties s'interdisent mutuellement de conclure avec une autre organisation (patronale ou ouvrière), ou individuellement avec des entreprises ou des travailleurs, des
 conventions analogues ou différentes de la présente, ou tout autre accord de quelque nature que ce soit.
-2. L'une des parties ne peut déroger à cette règle qu'avec l'accord préalable de l'autre partie.
-3. Sont réservées les adhésions à la présente convention collective, au sens de l'article 356b CO, selon lequel les deux parties doivent donner individuellement leur consentement
+
+2.
+
+L'une des parties ne peut déroger à cette règle qu'avec l'accord préalable de l'autre partie.
+
+3.
+
+Sont réservées les adhésions à la présente convention collective, au sens de l'article 356b CO, selon lequel les deux parties doivent donner individuellement leur consentement
 exprès.
-4. Les parties contractantes s'efforceront d'obtenir que des employeurs et des travailleurs se soumettent à la présente convention au sens de l'article 356b CO.
+
+4.
+
+Les parties contractantes s'efforceront d'obtenir que des employeurs et des travailleurs se soumettent à la présente convention au sens de l'article 356b CO.
 
 Art. 48
 Entrée en vigueur et durée de la convention collective
-1. La date d’entrée en vigueur de la présente Convention collective de travail est la même que celle de l’arrêté du Conseil d’Etat genevois en étendant le champ d’application.
-2. Elle est valable jusqu'au 31 décembre 2018, à moins que les parties contractantes n'en décident la prolongation.
+1.
+
+La date d’entrée en vigueur de la présente Convention collective de travail est la même que celle de l’arrêté du Conseil d’Etat genevois en étendant le champ d’application.
+
+2.
+
+Elle est valable jusqu'au 31 décembre 2018, à moins que les parties contractantes n'en décident la prolongation.
+
 Ainsi fait et signé à Genève, le 14 octobre 2014.
 Annexe I
 Apprentis
-1. Soumission à la CCT
+1.
+
+Soumission à la CCT
+
 Les apprentis sont soumis à la présente CCT, à l’exception des dispositions suivantes :
 Art. 14
 
@@ -1873,8 +2119,14 @@ Art. 34
 
 Retraite anticipée
 
-2. Rémunération des apprentis
-a) Les apprentis CFC installateurs en chauffage, monteurs frigoristes et constructeurs d’installations de ventilation sont rémunérés de la manière suivante :
+2.
+
+Rémunération des apprentis
+
+a)
+
+Les apprentis CFC installateurs en chauffage, monteurs frigoristes et constructeurs d’installations de ventilation sont rémunérés de la manière suivante :
+
 Degré
 
 Salaire minimum mensuel
@@ -1895,7 +2147,10 @@ Salaire minimum mensuel
 
 1 850 francs
 
-b) Les apprentis CFC constructeurs métalliques et polybâtisseurs option « systèmes de protection solaire » sont rémunérés de la manière suivante :
+b)
+
+Les apprentis CFC constructeurs métalliques et polybâtisseurs option « systèmes de protection solaire » sont rémunérés de la manière suivante :
+
 Degré
 
 Salaire minimum mensuel
@@ -1916,7 +2171,10 @@ Salaire minimum mensuel
 
 1 850 francs
 
-c) Les apprentis CFC ferblantiers et installateurs sanitaires sont rémunérés de la manière suivante :
+c)
+
+Les apprentis CFC ferblantiers et installateurs sanitaires sont rémunérés de la manière suivante :
+
 Degré
 
 Salaire minimum mensuel
@@ -1933,7 +2191,10 @@ Salaire minimum mensuel
 
 1 500 francs
 
-d) Les apprentis CFC installateurs électriciens, télématiciens, électriciens de montage sont rémunérés de la manière suivante :
+d)
+
+Les apprentis CFC installateurs électriciens, télématiciens, électriciens de montage sont rémunérés de la manière suivante :
+
 Degré
 
 Salaire minimum mensuel
@@ -1954,16 +2215,27 @@ Salaire minimum mensuel
 
 1 850 francs
 
-3. Vacances des apprentis
+3.
+
+Vacances des apprentis
+
 Les apprentis de moins de 20 ans bénéficient de 6 semaines de vacances par année en 1 re et 2 e années d’apprentissage, et de 5 semaines en 3 e et 4 e années.
 Les apprentis de plus de 20 ans sont mis au bénéfice de la cinquième semaine de vacances pour autant qu’ils suivent leur premier apprentissage.
-4. Assurance 2 e pilier
+4.
+
+Assurance 2 e pilier
+
 Les apprentis sont soumis au 2 e pilier dès le 1 er janvier de l’année des 18 ans uniquement pour l’assurance décès-invalidité.
 Annexe II
 Salaires minimaux
-1. Salaires minimaux
+1.
+
+Salaires minimaux
+
 En application de l’article 16 de la convention collective de travail les salaires minimaux sont les suivants :
-A. Branche chauffage, climatisation, ventilation et isolation
+A.
+
+Branche chauffage, climatisation, ventilation et isolation
 Salaire horaire
 
 Salaire mensuel
@@ -2000,7 +2272,9 @@ Aide-monteur
 
 Monteur A
 
-B. Branche constructions métalliques, serrurerie et store métallique
+B.
+
+Branche constructions métalliques, serrurerie et store métallique
 Salaire horaire
 
 Salaire mensuel
@@ -2062,12 +2336,6 @@ Salaire horaire
 
 Salaire mensuel
 
-C. Branche ferblanterie et installations sanitaires
-Monteur A
-
-D. Branche de l’installation électrique
-
-Installateurs électriciens (monteur A)
 1 re année après l’apprentissage
 
 26,92 francs
@@ -2122,11 +2390,25 @@ Aide-monteur
 
 4 277,05 francs
 
+C.
+
+Branche ferblanterie et installations sanitaires
+
+Monteur A
+
+D.
+
+Branche de l’installation électrique
+
+Installateurs électriciens (monteur A)
+
 Télématiciens (monteur A)
 
 Electriciens de montage (monteur A)
 
-2.(2)
+2.(3) Augmentation des salaires réels
+En application de l’article 16, alinéa 4, de la convention collective de travail, les salaires réels sont augmentés de 50 francs par mois (pour un travail à temps complet) ou de 0,30 franc
+de l’heure, dès le 1er janvier 2020.
 Annexe III
 Suppléments de salaire en cas de travail en dehors de l’horaire normal
 En application de l’article 18 de la convention collective de travail, les suppléments de salaire suivants doivent être versés en cas de travail en dehors de l’horaire normal de travail
@@ -2159,7 +2441,9 @@ Suppléments
 urgentes de dommages causées par le froid)
 Si le travail de nuit se prolonge au-delà de minuit, il donne droit à une indemnité de repas de 13 francs, à moins que le maître de l’ouvrage ne fournisse au travailleur un repas
 pendant la nuit.
-B. Branche constructions métalliques, serrurerie et store métallique
+B.
+
+Branche constructions métalliques, serrurerie et store métallique
 Heures, jours
 
 Suppléments
@@ -2181,7 +2465,9 @@ Suppléments
 100%
 
 – Le dimanche
-C. Branche ferblanterie et installations sanitaires
+C.
+
+Branche ferblanterie et installations sanitaires
 Heures, jours
 
 Suppléments
@@ -2205,7 +2491,9 @@ Suppléments
 – Le dimanche
 Les heures effectuées en dehors de l’horaire normal seront compensées par un arrêt de travail correspondant durant la quinzaine suivante, sous réserve des règles prévues par la
 législation fédérale en matière de travail.
-D. Branche de l’installation électrique
+D.
+
+Branche de l’installation électrique
 Heures, jours
 
 Suppléments
@@ -2239,8 +2527,13 @@ l’employeur.
 Annexe V (1)
 Taux de cotisations pour les frais d’exécution à la CCT
 Le taux de la contribution aux frais d’exécution de la présente convention collective de travail prévue à l’article 41 est de :
-a) 0,5% de la masse des salaires déterminants au sens de l'AVS pour l'employeur;
-b) 0,15% du salaire brut au sens de l’AVS pour le travailleur.
+a)
+
+0,5% de la masse des salaires déterminants au sens de l'AVS pour l'employeur;
+
+b)
+
+0,15% du salaire brut au sens de l’AVS pour le travailleur.
 
 RSG
 
@@ -2263,12 +2556,15 @@ vigueur
 
 26.07.2017
 05.09.2018
+11.09.2019
 
 01.10.2017
 01.11.2018
+01.12.2019
 
 a. ad 13.1, 25/d.3, 26.1 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : annexe IV, annexe V
 2. a. : annexe II (chiffre 2)
+3. n. : annexe II (chiffre 2)
