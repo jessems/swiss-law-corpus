@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/1671/show_as_json"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur la profession d'avocat
 
 (RLPAv)
 
-du 20.02.2002 (état 01.01.2017)
+du 20.02.2002 (état 01.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -99,7 +99,7 @@ arrête:
 
 <sup>1</sup> Il y a deux sessions d'examen par année, l'une au printemps et l'autre en automne.
 
-<sup>2</sup> L'examen écrit a lieu dans les premières quinzaines de mai et de novembre.
+<sup>2</sup> L'examen écrit est informatisé et a lieu dans les premières quinzaines de mai et de novembre. \*
 
 <sup>3</sup> La date des épreuves orales est fixée par la commission des examens; les candidats en sont avisés au moins une semaine à l'avance.
 
@@ -109,9 +109,12 @@ arrête:
 
 <sup>1<sup>bis</sup></sup> Est seul admis à l'examen le stagiaire titulaire d'une licence ou d'un master en droit délivrés par une université suisse, ou d'un diplôme équivalent au sens de l'article 7 alinéa 1 lettre a de la loi fédérale sur la libre circulation des avocats. \*
 
-<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 1<sup>er</sup> avril pour la session de printemps et le 1<sup>er</sup> octobre pour la session d'automne.
+<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 15 mars pour la session de printemps et le 15 septembre pour la session d'automne. \*
 
-<sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages de l'article 6 et versement d'un émolument de 1'800 francs pour l'organisation des épreuves écrites et orales; en cas d'échec à l'examen écrit, la moitié de l'émolument d'inscription est restituée au candidat. \*
+<sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages de l'article 6 et versement de l'émolument suivant: \*
+
+- a) \* 900 francs pour les épreuves écrites;
+- b) \* 900 francs pour les épreuves orales.
 
 <sup>4</sup> La délivrance du brevet donne par ailleurs droit à la perception d'un émolument de 160 francs. \*
 
@@ -165,7 +168,9 @@ arrête:
 
 <sup>2</sup> Chaque épreuve se déroule sans interruption, sous la surveillance d'un membre de la commission.
 
-<sup>3</sup> Le candidat dispose des textes légaux ainsi que de la documentation remise officiellement.
+<sup>3</sup> Il est mis à disposition de chaque candidat une donnée d’examen sur un support papier ainsi qu’un accès informatique limité aux législations fédérale et cantonale. \*
+
+<sup>4</sup> Le candidat qui influe ou tente d'influer de manière illicite sur le résultat des examens, notamment en utilisant des moyens non autorisés, est exclu de la session et considéré comme y ayant échoué. \*
 
 ###### Art. 17 c) Epreuves orales
 
@@ -276,6 +281,12 @@ arrête:
 
 <sup>1</sup> Le présent règlement entre en vigueur en même temps que la loi.
 
+# T1 Disposition transitoire de la modification du 16 octobre 2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Le présent acte législatif produit ses effets la première fois pour tous les candidats inscrits à la session d'examen du printemps 2020.
+
 RCV BO/Abl. 19/2002
 
 # Tableau des modifications par date de décision
@@ -307,6 +318,15 @@ RCV BO/Abl. 19/2002
 | 18.06.2014 | 01.01.2015 | Art. 23 al. 2, b) | modifié | BO/Abl. 26/2014 |
 | 18.06.2014 | 01.01.2015 | Art. 23 al. 2, c) | abrogé | BO/Abl. 26/2014 |
 | 13.04.2016 | 01.01.2017 | Art. 25 al. 1, a) | modifié | BO/Abl. 17/2016 |
+| 16.10.2019 | 01.12.2019 | Art. 9 al. 2 | modifié | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 al. 2 | modifié | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 al. 3 | modifié | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 al. 3, a) | introduit | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 al. 3, b) | introduit | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 16 al. 3 | modifié | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 16 al. 4 | introduit | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Titre T1 | introduit | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. T1-1 | introduit | RO/AGS 2019-089 |
 
 # Tableau des modifications par disposition
 
@@ -321,9 +341,14 @@ RCV BO/Abl. 19/2002
 | Art. 2 al. 2, d) | 04.12.2013 | 01.03.2014 | abrogé | BO/Abl. 9/2014 |
 | Art. 3 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 4 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
+| Art. 9 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
 | Art. 10 al. 1<sup>bis</sup> | 15.11.2006 | 01.01.2007 | introduit | BO/Abl. 47/2006 |
+| Art. 10 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
 | Art. 10 al. 3 | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 10 al. 3 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 10 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
+| Art. 10 al. 3, a) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Art. 10 al. 3, b) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
 | Art. 10 al. 4 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 12 al. 1 | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 1, a) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
@@ -331,9 +356,13 @@ RCV BO/Abl. 19/2002
 | Art. 12 al. 1, c) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 1, d) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 2 | 07.09.2005 | 01.01.2006 | introduit | BO/Abl. 46/2005 |
+| Art. 16 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
+| Art. 16 al. 4 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
 | Art. 17 al. 3 | 04.12.2013 | 01.03.2014 | abrogé | BO/Abl. 9/2014 |
 | Art. 22 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 23 al. 2, b) | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 23 al. 2, c) | 18.06.2014 | 01.01.2015 | abrogé | BO/Abl. 26/2014 |
 | Art. 25 | 18.04.2012 | 01.01.2012 | révisé totalement | BO/Abl. 19/2012 |
 | Art. 25 al. 1, a) | 13.04.2016 | 01.01.2017 | modifié | BO/Abl. 17/2016 |
+| Titre T1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Art. T1-1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
