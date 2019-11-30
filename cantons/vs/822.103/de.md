@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.103"
 title: "Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung"
 lang: "de"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.103/versions/1049/show_as_json"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.103/versions/2596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19219"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung
 
-vom 16.02.2011 (Stand 01.01.2011)
+vom 16.02.2011 (Stand 01.12.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -57,7 +57,9 @@ beschliesst:
 
 ###### Art. 3
 
-<sup>1</sup> Die anderen Spesen (Porti, Telefon, Kopien etc.) werden gemäss effektiven Kosten vergütet.
+<sup>1</sup> Die Mitglieder des Arbeitsgerichts bekommen eine Informatikentschädigung von 600 Franken pro Jahr. \*
+
+<sup>2</sup> Die anderen Spesen (Porti, Telefon, Kopien etc.) werden gemäss effektiven Kosten vergütet. \*
 
 ###### Art. 4
 
@@ -78,9 +80,13 @@ CSW BO/Abl. 13/2011
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 16.02.2011 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 13/2011 |
+| 11.12.2019 | 01.12.2019 | Art. 3 Abs. 1 | geändert | RO/AGS 2020-001 |
+| 11.12.2019 | 01.12.2019 | Art. 3 Abs. 2 | eingefügt | RO/AGS 2020-001 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.02.2011 | 01.01.2011 | Erstfassung | BO/Abl. 13/2011 |
+| Art. 3 Abs. 1 | 11.12.2019 | 01.12.2019 | geändert | RO/AGS 2020-001 |
+| Art. 3 Abs. 2 | 11.12.2019 | 01.12.2019 | eingefügt | RO/AGS 2020-001 |

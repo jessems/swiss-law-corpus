@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.103"
 title: "Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.103/versions/1049/show_as_json"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.103/versions/2596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19219"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les indemnités dues aux membres du Tribunal du travail et de la Commission cantonale de conciliation pour les litiges relevant de la loi fédérale sur l'égalité
 
-du 16.02.2011 (état 01.01.2011)
+du 16.02.2011 (état 01.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -57,7 +57,9 @@ arrête:
 
 ###### Art. 3
 
-<sup>1</sup> Les autres frais (ports, télécommunications, copies etc.) sont indemnisés selon leur coût effectif.
+<sup>1</sup> Les membres du Tribunal du travail ont droit à une indemnité informatique de 600 francs par an. \*
+
+<sup>2</sup> Les autres frais (ports, télécommunications, copies etc.) sont indemnisés selon leur coût effectif. \*
 
 ###### Art. 4
 
@@ -78,9 +80,13 @@ RCV BO/Abl. 13/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 16.02.2011 | 01.01.2011 | Acte législatif | première version | BO/Abl. 13/2011 |
+| 11.12.2019 | 01.12.2019 | Art. 3 al. 1 | modifié | RO/AGS 2020-001 |
+| 11.12.2019 | 01.12.2019 | Art. 3 al. 2 | introduit | RO/AGS 2020-001 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 16.02.2011 | 01.01.2011 | première version | BO/Abl. 13/2011 |
+| Art. 3 al. 1 | 11.12.2019 | 01.12.2019 | modifié | RO/AGS 2020-001 |
+| Art. 3 al. 2 | 11.12.2019 | 01.12.2019 | introduit | RO/AGS 2020-001 |
