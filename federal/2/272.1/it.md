@@ -5,419 +5,232 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Ordinanza del 18 giugno 2010 sulla comunicazione per via elettronica nell'ambito di procedimenti civili e penali nonché di procedure d'esecuzione e fallimento (OCE-PCPE)"
 short: "OCE-PCPE"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20170101-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20191201/it/xml/fedlex-data-admin-ch-eli-cc-2010-413-20191201-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulla comunicazione per via elettronica
-nell’ambito di procedimenti civili e penali nonché di
-procedure d’esecuzione e fallimento
-
 272.1
 
-(OCE-PCPE)1
-del 18 giugno 2010 (Stato 1° gennaio 2017)
+Ordinanza<br>sulla comunicazione per via elettronica <br>nell’ambito di procedimenti civili e penali nonché di <br>procedure d’esecuzione e fallimento
+
+(OCE-PCPE)[^1]
+
+del 18 giugno 2010 (Stato 1° dicembre 2019)
 
 Il Consiglio federale svizzero,
-visti gli articoli 130 capoverso 2, 139 capoverso 2 e 400 capoverso 1 del Codice
-di procedura civile (CPC) 2;
-visti gli articoli 15 capoverso 2, 33a capoversi 2 e 4 e 34 capoverso 2 della legge
-federale dell’11 aprile 18893 sulla esecuzione e sul fallimento (LEF);
-visti gli articoli 86 capoverso 2, 110 capoverso 2 e 445 del Codice di procedura
-penale (CPP) 4,5
+
+visti gli articoli 130 capoverso 2, 139 capoverso 2 e 400 capoverso 1 del Codice <br>di procedura civile (CPC) [^2]; <br>visti gli articoli 15 capoverso 2, 33*a* capoversi 2 e 4 e 34 capoverso 2 della legge federale dell’11 aprile 1889[^3] sulla esecuzione e sul fallimento (LEF); <br>visti gli articoli 86 capoverso 2, 110 capoverso 2 e 445 del Codice di procedura penale (CPP) [^4],[^5]
+
 ordina:
 
-Sezione 1:
+# Sezione 1: Disposizioni generali
 
-Disposizioni generali
+###### Art. 1 Oggetto e campo d’applicazione
 
-Art. 1
+<sup>1</sup> La presente ordinanza disciplina le modalità della comunicazione per via elettronica tra le parti e le autorità per i procedimenti retti dal CPC, dalla LEF e dal CPP.
 
-Oggetto e campo d’applicazione
+<sup>2</sup> La presente ordinanza non si applica ai procedimenti dinnanzi al Tribunale federale.
 
-1 La presente ordinanza disciplina le modalità della comunicazione per via elettro-
-
-nica tra le parti e le autorità per i procedimenti retti dal CPC, dalla LEF e dal CPP.
-2 La presente ordinanza non si applica ai procedimenti dinnanzi al Tribunale fede-
-
-rale.
-Art. 2
-
-Piattaforme riconosciute per la trasmissione sicura
+###### Art. 2 Piattaforme riconosciute per la trasmissione sicura
 
 Una piattaforma per la trasmissione sicura (piattaforma di trasmissione) è riconosciuta se:
-a.6 per la firma e il criptaggio applica chiavi crittografiche basate su certificati
-rilasciati da un prestatore di servizi di certificazione riconosciuto (prestatore
-riconosciuto) secondo la legge del 18 marzo 20167 sulla firma elettronica
-(FiEle);
-RU 2010 3105
-1
-Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1535).
-2
-RS 272
-3
-RS 281.1
-4
-RS 312.0
-5
-Nuovo testo giusta il n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
-vigore dal 1° gen. 2017 (RU 2016 4667).
-6
-Nuovo testo giusta il n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
-vigore dal 1° gen. 2017 (RU 2016 4667).
-7
-RS 943.03
 
-1
+- a.[^6] per la firma e il criptaggio applica chiavi crittografiche basate su certificati rilasciati da un prestatore di servizi di certificazione riconosciuto (prestatore riconosciuto) secondo la legge del 18 marzo 2016[^7] sulla firma elettronica (FiEle);
+- b.[^8] rilascia senza indugio una ricevuta, indicante il momento della ricezione di un atto scritto sulla piattaforma di trasmissione o il momento della consegna al destinatario; su tale ricevuta e sull’indicazione del momento della ricezione, confermato da un sistema marcatempo sincronizzato, va apposto un sigillo elettronico regolamentato (art. 2 lett. d FiEle);
+- c. attesta quali documenti sono stati trasmessi;
+- d.[^9] protegge adeguatamente dall’accesso non autorizzato gli atti scritti, le citazioni, le decisioni, le sentenze e altre comunicazioni (comunicazioni); se la piattaforma di trasmissione si trova al di fuori dell’ambito protetto dell’autorità, gli atti scritti e le comunicazioni devono essere depositati sulla piattaforma di trasmissione in forma criptata ed essere leggibili soltanto dall’autorità e dal destinatario;
+- e. garantisce il criptaggio conformemente agli standard tecnici dell’Amministrazione federale;
+- f. è in grado di comunicare con le autorità federali conformemente agli standard tecnici dell’Amministrazione federale in materia di trasmissione sicura;
+- g. garantisce la comunicazione con le altre piattaforme di trasmissione riconosciute e mette a disposizione gratuitamente funzioni di interoperabilità ed elenchi di partecipanti.
 
-272.1
+###### Art. 3 Procedura di riconoscimento
 
-Procedura civile
+<sup>1</sup>
 
-b.8 rilascia senza indugio una ricevuta, indicante il momento della ricezione di
-un atto scritto sulla piattaforma di trasmissione o il momento della consegna
-al destinatario; su tale ricevuta e sull’indicazione del momento della ricezione, confermato da un sistema marcatempo sincronizzato, va apposto un
-sigillo elettronico regolamentato (art. 2 lett. d FiEle);
-c.
+Il Dipartimento federale di giustizia e polizia (DFGP) decide in merito alle domande di riconoscimento. Può disciplinare più dettagliatamente la procedura di riconoscimento e in particolare stabilire:[^10]
 
-attesta quali documenti sono stati trasmessi;
+- a. le esigenze funzionali e d’esercizio che devono essere adempite;
+- b. le modalità di messa a disposizione delle funzioni di interoperabilità e degli elenchi di partecipanti;
+- c. i dati da inoltrare con la domanda.
 
-d.
+<sup>2</sup> Può revocare il riconoscimento se constata, d’ufficio o su denuncia, che le condizioni di cui all’articolo 2 non sono più adempite.
 
-protegge adeguatamente dall’accesso non autorizzato gli atti scritti e le decisioni; se la piattaforma di trasmissione si trova al di fuori dell’ambito protetto dell’autorità, gli atti scritti e le decisioni devono essere depositati sulla
-piattaforma di trasmissione in forma criptata ed essere leggibili soltanto
-dall’autorità o dal destinatario;
+<sup>3</sup> L’emolumento per la decisione è calcolato in base al dispendio di tempo; la tariffa oraria ammonta a 250 franchi. Per il rimanente, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^11] sugli emolumenti.
 
-e.
+# Sezione 2: Comunicazione di atti scritti a un’autorità
 
-garantisce il criptaggio conformemente agli standard tecnici dell’Amministrazione federale;
-
-f.
-
-è in grado di comunicare con le autorità federali conformemente agli standard tecnici dell’Amministrazione federale in materia di trasmissione sicura;
-
-g.
-
-garantisce la comunicazione con le altre piattaforme di trasmissione riconosciute e mette a disposizione gratuitamente funzioni di interoperabilità ed
-elenchi di partecipanti.
-
-Art. 3
-
-Procedura di riconoscimento
-
-1 Il
-
-Dipartimento federale di giustizia e polizia (DFGP) decide in merito alle
-domande di riconoscimento. Può disciplinare più dettagliatamente la procedura di
-riconoscimento e in particolare stabilire:9
-a.
-
-le esigenze funzionali e d’esercizio che devono essere adempite;
-
-b.
-
-le modalità di messa a disposizione delle funzioni di interoperabilità e degli
-elenchi di partecipanti;
-
-c.
-
-i dati da inoltrare con la domanda.
-
-2 Può revocare il riconoscimento se constata, d’ufficio o su denuncia, che le condi-
-
-zioni di cui all’articolo 2 non sono più adempite.
-3 L’emolumento per la decisione è calcolato in base al dispendio di tempo; la tariffa
-
-oraria ammonta a 250 franchi. Per il rimanente, si applicano le disposizioni
-dell’ordinanza generale dell’8 settembre 200410 sugli emolumenti.
-
-8
-9
-10
-
-2
-
-Nuovo testo giusta il n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
-vigore dal 1° gen. 2017 (RU 2016 4667).
-Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1535).
-RS 172.041.1
-
-Comunicazione per via elettronica nell’ambito di procedimenti civili
-e penali nonché di procedure d’esecuzione e fallimento. O
-
-Sezione 2:
-
-Comunicazione di atti scritti a un’autorità
-
-Art. 4
-
-Atti scritti
-
-272.1
+###### Art. 4 Atti scritti
 
 Gli atti scritti destinati a un’autorità sono inviati all’indirizzo indicato sulla piattaforma di trasmissione riconosciuta da essa utilizzata.
-Art. 5
 
-Lista
+###### Art. 5 Lista
 
-1 La Cancelleria federale pubblica su Internet una lista degli indirizzi delle autorità.
-2 Per ogni autorità la lista indica:
+<sup>1</sup> La Cancelleria federale pubblica su Internet una lista degli indirizzi delle autorità.
 
-a.
+<sup>2</sup>
 
-l’indirizzo elettronico;
+Per ogni autorità la lista indica:
 
-b.
+- a. l’indirizzo elettronico;
+- b. l’indirizzo per la trasmissione per via elettronica;
+- c. l’indirizzo al quale figurano i certificati da utilizzare per la verifica della firma elettronica dell’autorità.
 
-l’indirizzo per la trasmissione per via elettronica;
+<sup>3</sup> La Cancelleria federale può disciplinare la registrazione e l’aggiornamento delle iscrizioni.
 
-c.
+###### Art. 6 Formato
 
-l’indirizzo al quale figurano i certificati da utilizzare per la verifica della
-firma elettronica dell’autorità.
+<sup>1</sup> Le parti trasmettono i loro atti scritti e gli allegati nel formato PDF.
 
-3 La Cancelleria federale può disciplinare la registrazione e l’aggiornamento delle
+<sup>2</sup> Il DFGP può stabilire in un’ordinanza che i dati sul procedimento devono essere comunicati in forma strutturata insieme all’atto scritto. Disciplina le prescrizioni tecniche e il formato dei dati.[^12]
 
-iscrizioni.
-Art. 6
+###### Art. 7[^13]
 
-Formato
+###### Art. 8 Certificato
 
-1 Le parti trasmettono i loro atti scritti e gli allegati nel formato PDF.
-2 Il DFGP può stabilire in un’ordinanza che i dati sul procedimento devono essere
+Se non è accessibile sulla piattaforma di trasmissione utilizzata dall’autorità né figura nella lista del prestatore riconosciuto, il certificato qualificato munito del codice per la verifica della firma deve essere allegato all’invio.
 
-comunicati in forma strutturata insieme all’atto scritto. Disciplina le prescrizioni
-tecniche e il formato dei dati.11
-Art. 712
-Art. 8
+###### Art. 8a[^14] Trasmissione successiva in forma cartacea
 
-Certificato
+<sup>1</sup>
 
-Se non è accessibile sulla piattaforma di trasmissione utilizzata dall’autorità né
-figura nella lista del prestatore riconosciuto, il certificato qualificato munito del
-codice per la verifica della firma deve essere allegato all’invio.
-Art. 8a13
+Un’autorità può esigere che atti e allegati le siano inoltrati successivamente in forma cartacea se per problemi tecnici:
 
-Trasmissione successiva in forma cartacea
+- a. non riesce ad aprirli; o
+- b. non riesce a leggerli a schermo o in forma stampata.
 
-1 Un’autorità può esigere che atti e allegati le siano inoltrati successivamente in
+<sup>2</sup> Essa invita le parti interessate a inoltrare i documenti in forma cartacea entro un termine adeguato motivando la sua richiesta.
 
-forma cartacea se per problemi tecnici:
-a.
-11
-12
-13
+###### Art. 8b[^15] Rispetto dei termini
 
-non riesce ad aprirli; o
-Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1535).
-Abrogato dal n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, con effetto dal
-1° gen. 2017 (RU 2016 4667).
-Introdotto dal n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal
-1° gen. 2017 (RU 2016 4667).
+<sup>1</sup> Il momento determinante per il rispetto di un termine è quello in cui la piattaforma di trasmissione utilizzata dalle parti rilascia la ricevuta che attesta la ricezione dell’atto scritto a destinazione dell’autorità (ricevuta di consegna).
 
-3
+<sup>2</sup> Il DFGP stabilisce come registrare nella ricevuta il momento della consegna.
 
-272.1
-b.
+# Sezione 3: Notificazione da parte di un’autorità
 
-Procedura civile
+###### Art. 9 Condizioni
 
-non riesce a leggerli a schermo o in forma stampata.
+<sup>1</sup> Chi intende ricevere comunicazioni per via elettronica deve registrarsi in una piattaforma di trasmissione.[^16]
 
-2 Essa invita le parti interessate a inoltrare i documenti in forma cartacea entro un
+<sup>2</sup> Le comunicazioni possono essere notificate per via elettronica alle parti registrate in una piattaforma di trasmissione che hanno acconsentito a tale tipo di notificazione per il procedimento in questione o, in generale, per tutti i procedimenti dinanzi a una determinata autorità.
 
-termine adeguato motivando la sua richiesta.
-Art. 8b14
+<sup>3</sup> Chi è regolarmente parte in un procedimento dinanzi a una determinata autorità oppure rappresenta regolarmente parti dinanzi a detta autorità può comunicare a quest’ultima di trasmettergli le comunicazioni per via elettronica in uno o in tutti i procedimenti.
 
-Rispetto dei termini
+<sup>4</sup> Il consenso può essere revocato in qualsiasi momento.
 
-1 Il momento determinante per il rispetto di un termine è quello in cui la piattaforma
+<sup>5</sup> Il consenso e la revoca richiedono la forma scritta o un’altra forma che permetta la documentazione su testo; possono anche avvenire oralmente ed essere messi a verbale.
 
-di trasmissione utilizzata dalle parti rilascia la ricevuta che attesta la ricezione
-dell’atto scritto a destinazione dell’autorità (ricevuta di consegna).
-2 Il DFGP stabilisce come registrare nella ricevuta il momento della consegna.
+###### Art. 10 Modalità
 
-Sezione 3:
+<sup>1</sup> Per la notificazione è utilizzata una piattaforma di trasmissione riconosciuta.
 
-Notificazione da parte di un’autorità
+<sup>2</sup> Le comunicazioni sono trasmesse in formato PDF/A, gli allegati in formato PDF.
 
-Art. 9
+<sup>3</sup> Le comunicazioni sono provviste di una firma elettronica qualificata (art. 2 lett. e FiEle<sup>[^17]</sup>).[^18]
 
-Condizioni
+<sup>4</sup> Le copie elettroniche delle comunicazioni possono essere provviste di un sigillo elettronico regolamentato dell’autorità (art. 2 lett. d FiEle).[^19]
 
-1 Chi intende ricevere citazioni, decisioni, sentenze e altre comunicazioni (comuni-
+###### Art. 11 Momento della notificazione
 
-cazioni) per via elettronica deve registrarsi in una piattaforma di trasmissione.
-2 Le comunicazioni possono essere notificate per via elettronica alle parti registrate
+<sup>1</sup> Il momento della notificazione corrisponde al momento in cui questa è scaricata dalla piattaforma di trasmissione.
 
-in una piattaforma di trasmissione che hanno acconsentito a tale tipo di notificazione
-per il procedimento in questione o, in generale, per tutti i procedimenti dinanzi a una
-determinata autorità.
-3 Chi è regolarmente parte in un procedimento dinanzi a una determinata autorità
+<sup>2</sup> Se la notificazione è indirizzata alla casella di posta elettronica del destinatario, installata previa identificazione personale del titolare su una piattaforma di trasmissione riconosciuta, sono applicabili per analogia le disposizioni del CPC e del CPP in caso di invio postale raccomandato (art. 138 cpv. 3 lett. a CPC e art. 85 cpv. 4 lett. a CPP).
 
-oppure rappresenta regolarmente parti dinanzi a detta autorità può comunicare a
-quest’ultima di trasmettergli le comunicazioni per via elettronica in uno o in tutti i
-procedimenti.
-4 Il consenso può essere revocato in qualsiasi momento.
-5 Il consenso e la revoca richiedono la forma scritta o un’altra forma che permetta la
+# Sezione 4: Cambio del supporto
 
-documentazione su testo; possono anche avvenire oralmente ed essere messi a
-verbale.
-Art. 10
+###### Art. 12 Trasmissione successiva di decisioni e sentenze per via elettronica
 
-Modalità
+<sup>1</sup> Le parti possono chiedere che l’autorità trasmetta loro successivamente per via elettronica le decisioni e le sentenze che sono state loro notificate in altro modo.
 
-1 Per la notificazione è utilizzata una piattaforma di trasmissione riconosciuta.
-2 Le comunicazioni sono trasmesse in formato PDF/A, gli allegati in formato PDF.
-3 Le comunicazioni sono provviste di una firma elettronica qualificata (art. 2 lett. e
+<sup>2</sup> L’autorità allega al documento elettronico l’attestazione che esso coincide con la decisione o la sentenza.
 
-FiEle15).16
+###### Art. 13 Stampa su carta di un atto scritto in forma elettronica
 
-14
-15
-16
+<sup>1</sup>
 
-4
+L’autorità verifica la firma elettronica in merito:
 
-Introdotto dal n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal
-1° gen. 2017 (RU 2016 4667).
-RS 943.03
-Nuovo testo giusta il n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
-vigore dal 1° gen. 2017 (RU 2016 4667).
+- a. all’integrità del documento;
+- b. all’identità del firmatario;
+- c. alla validità e alla qualità della firma elettronica, compresi eventuali attributi importanti giuridicamente;
+- d. alla data e ora della firma elettronica, compresa la qualità di tali indicazioni.
 
-Comunicazione per via elettronica nell’ambito di procedimenti civili
-e penali nonché di procedure d’esecuzione e fallimento. O
+<sup>2</sup> Alla stampa su carta l’autorità aggiunge il risultato della verifica della firma elettronica e l’attestazione che detta stampa riproduce correttamente il contenuto dell’atto scritto comunicato in forma elettronica.
 
-272.1
+<sup>3</sup> L’attestazione va datata, firmata e corredata dei dati del firmatario.
 
-4 Le copie elettroniche delle comunicazioni possono essere provviste di un sigillo
+# Sezione 4a:[^20] Fase pilota di sistemi di comunicazione alternativi
 
-elettronico regolamentato dell’autorità (art. 2 lett. d FiEle).17
-Art. 11
+###### Art. 13a
 
-Momento della notificazione
+<sup>1</sup> I Cantoni, con l’autorizzazione del DFGP, possono impiegare sistemi di comunicazione alternativi in aggiunta alle piattaforme di trasmissione riconosciute.
 
-1 Il momento della notificazione corrisponde al momento in cui questa è scaricata
+<sup>2</sup> A questi sistemi di comunicazione e all’autorizzazione del DFGP si applicano, fatti salvi i seguenti capoversi, le disposizioni delle sezioni 1–4 sulle piattaforme di trasmissione e sul loro riconoscimento.
 
-dalla piattaforma di trasmissione.
-2 Se la notificazione è indirizzata alla casella di posta elettronica del destinatario,
+<sup>3</sup>
 
-installata previa identificazione personale del titolare su una piattaforma di trasmissione riconosciuta, sono applicabili per analogia le disposizioni del CPC e del CPP
-in caso di invio postale raccomandato (art. 138 cpv. 3 lett. a CPC e art. 85 cpv. 4 lett.
-a CPP).
+L’autorizzazione è concessa se:
 
-Sezione 4:
+- a. la fase pilota del sistema serve a collaudare soluzioni tecniche;
+- b. le condizioni di cui all’articolo 2 lettere a–e sono adempiute;
+- c. la comunicazione si svolge mediante le pagine Internet del Cantone; e
+- d. il campo d’applicazione del sistema è definito.
 
-Cambio del supporto
+<sup>4</sup> Il campo d’applicazione del sistema è reso pubblico nella lista degli indirizzi delle autorità in aggiunta alle indicazioni di cui all’articolo 5.
 
-Art. 12
+<sup>5</sup> Le parti possono scegliere se inoltrare gli atti scritti in forma elettronica mediante una piattaforma di trasmissione riconosciuta o mediante il sistema di comunicazione alternativo nel campo d’applicazione dello stesso.
 
-Trasmissione successiva di decisioni e sentenze
-per via elettronica
+<sup>6</sup> Le comunicazioni possono essere notificate alle parti mediante un sistema di comunicazione alternativo, nella misura in cui le parti hanno acconsentito (art. 9) a tale sistema di comunicazione. Se è registrato sia su una piattaforma di trasmissione riconosciuta sia in un sistema di comunicazione alternativo, il destinatario può scegliere la modalità della notifica.
 
-1 Le parti possono chiedere che l’autorità trasmetta loro successivamente per via
+# Sezione 5: Procedura collettiva nell’ambito dell’esecuzione e del fallimento
 
-elettronica le decisioni e le sentenze che sono state loro notificate in altro modo.
-2 L’autorità allega al documento elettronico l’attestazione che esso coincide con la
+###### Art. 14
 
-decisione o la sentenza.
-Art. 13
+<sup>1</sup> Il DFGP definisce le direttive tecniche e organizzative e il formato dei dati in base ai quali le persone fisiche e le persone giuridiche di diritto pubblico o privato scambiano con gli uffici di esecuzione e fallimento, come membri di una rete interna in un gruppo di utenti chiuso, i dati sull’esecuzione e sul fallimento.[^21]
 
-Stampa su carta di un atto scritto in forma elettronica
+<sup>2</sup> Definisce la piattaforma di trasmissione e la firma elettronica, basata su un certificato di un prestatore riconosciuto, da utilizzare.
 
-1 L’autorità verifica la firma elettronica in merito:
+<sup>3</sup> Sulla piattaforma di comunicazione è installata una casella di posta elettronica per ogni membro della rete interna.
 
-a.
+# Sezione 6: Disposizioni finali
 
-all’integrità del documento;
+###### Art. 15[^22] Disposizione transitoria
 
-b.
+<sup>1</sup> Il DFGP può, su richiesta, riconoscere provvisoriamente una piattaforma di trasmissione se da un esame sommario della domanda di riconoscimento risulta che le condizioni dell’articolo 2 sono probabilmente adempite.
 
-all’identità del firmatario;
+<sup>2</sup> I riconoscimenti provvisori secondo il capoverso 1 nonché quelli secondo il diritto anteriore sono validi fino alla decisione definitiva, ma al massimo fino al 31 dicembre 2016.[^23]
 
-c.
+###### Art. 15a[^24] Disposizioni transitorie della modifica del 23 novembre 2016
 
-alla validità e alla qualità della firma elettronica, compresi eventuali attributi
-importanti giuridicamente;
+Per le ricevute secondo l’articolo 2 lettera b, fino al 31 dicembre 2018 è sufficiente apporre una firma elettronica avanzata (art. 2 lett. b FiEle[^25]) basata su un certificato rilasciato da un prestatore riconosciuto.
 
-d.
-
-alla data e ora della firma elettronica, compresa la qualità di tali indicazioni.
-
-2 Alla stampa su carta l’autorità aggiunge il risultato della verifica della firma elet-
-
-tronica e l’attestazione che detta stampa riproduce correttamente il contenuto
-dell’atto scritto comunicato in forma elettronica.
-3 L’attestazione va datata, firmata e corredata dei dati del firmatario.
-
-17
-
-Introdotto dal n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal
-1° gen. 2017 (RU 2016 4667).
-
-5
-
-272.1
-
-Procedura civile
-
-Sezione 5:
-Procedura collettiva nell’ambito dell’esecuzione e del fallimento
-Art. 14
-1 Il DFGP definisce le direttive tecniche e organizzative e il formato dei dati in base
-
-ai quali i creditori e gli uffici d’esecuzione e fallimento si scambiano, come membri
-di una rete interna in un gruppo di utenti chiuso, i dati sull’esecuzione e sul fallimento.
-2 Definisce la piattaforma di trasmissione e la firma elettronica, basata su un certificato di un prestatore riconosciuto, da utilizzare.
-3 Sulla piattaforma di comunicazione è installata una casella di posta elettronica per
-
-ogni membro della rete interna.
-
-Sezione 6:
-
-Disposizioni finali
-
-Art. 1518
-
-Disposizione transitoria
-
-1 Il DFGP può, su richiesta, riconoscere provvisoriamente una piattaforma di tra-
-
-smissione se da un esame sommario della domanda di riconoscimento risulta che le
-condizioni dell’articolo 2 sono probabilmente adempite.
-2 I riconoscimenti provvisori secondo il capoverso 1 nonché quelli secondo il diritto
-
-anteriore sono validi fino alla decisione definitiva, ma al massimo fino al
-31 dicembre 2016.19
-Art. 15a20
-
-Disposizioni transitorie della modifica del 23 novembre 2016
-
-Per le ricevute secondo l’articolo 2 lettera b, fino al 31 dicembre 2018 è sufficiente
-apporre una firma elettronica avanzata (art. 2 lett. b FiEle21) basata su un certificato
-rilasciato da un prestatore riconosciuto.
-Art. 16
-
-Entrata in vigore
+###### Art. 16 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-18
-19
-20
-21
-
-6
-
-Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1535).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5565).
-Introdotto dal n. II 6 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal
-1° gen. 2017 (RU 2016 4667).
-RS 943.03
+[^1]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
+[^2]: RS 272
+[^3]: RS 281.1
+[^4]: RS 312.0
+[^5]: Nuovo testo giusta l’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^6]: Nuovo testo giusta l’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^7]: RS 943.03
+[^8]: Nuovo testo giusta l’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^9]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
+[^10]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
+[^11]: RS 172.041.1
+[^12]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
+[^13]: Abrogato dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, con effetto dal 1° gen. 2017 (RU 2016 4667).
+[^14]: Introdotto dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^15]: Introdotto dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^16]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
+[^17]: RS 943.03
+[^18]: Nuovo testo giusta l’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^19]: Introdotto dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^20]: Introdotta dal n. I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
+[^21]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
+[^22]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
+[^23]: Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5565).
+[^24]: Introdotto dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^25]: RS 943.03
