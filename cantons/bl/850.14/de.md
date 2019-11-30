@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.14"
 title: "Verordnung über die Bewilligung und Beaufsichtigung von Heimen"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.14/versions/2489/show_as_json"
+version: "2019-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.14/versions/2506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3433"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Bewilligung und Beaufsichtigung von Heimen
 
 (Heimverordnung)
 
-Vom 25.09.2001 (Stand 01.01.2017)
+Vom 25.09.2001 (Stand 01.12.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -78,6 +78,8 @@ beschliesst:
 ###### § 7 Bewilligungs- und Aufsichtsbehörde (§ 26 Abs. 1 SHG)
 
 <sup>1</sup> Zuständige Behörde im Sinne von Art. 2 Abs. 2 Bst. a der eigenössischen Pflegekinderverordnung[^4] ist für die Bewilligung und die Aufsicht eines Heims für Kinder und Jugendliche das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt). \*
+
+<sup>1<sup>bis</sup></sup> Das Amt legt die Voraussetzungen in Ausführung der Art. 14 und 15 der eidgenössischen Pflegekinderverordnung fest. \*
 
 <sup>2</sup> ... \*
 
@@ -215,6 +217,7 @@ GS 34.0278
 | 04.12.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | wg. GS 37.1145 |
 | 04.12.2012 | 01.01.2013 | § 8a | totalrevidiert | wg. GS 37.1145 |
 | 06.12.2016 | 01.01.2017 | § 17 Abs. 1, Bst. a. | aufgehoben | GS 2016.072 |
+| 19.11.2019 | 01.12.2019 | § 7 Abs. 1<sup>bis</sup> | eingefügt | GS 2019.065 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -229,6 +232,7 @@ GS 34.0278
 | § 6 Abs. 1, Bst. a. | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 6 Abs. 1, Bst. b. | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 7 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
+| § 7 Abs. 1<sup>bis</sup> | 19.11.2019 | 01.12.2019 | eingefügt | GS 2019.065 |
 | § 7 Abs. 2 | 19.08.2003 | 01.07.2003 | aufgehoben | GS 34.1152 |
 | § 7 Abs. 3 | 18.10.2011 | 01.01.2012 | geändert | GS 37.655 |
 | § 8 | 05.09.2006 | 01.01.2007 | totalrevidiert | GS 35.980 |
