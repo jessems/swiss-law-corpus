@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/16878/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/182807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Mandaten an unselbständig
 Erwerbende
-Vom 12. März 2013 (Stand 1. Januar 2019)
+Vom 12. März 2013 (Stand 1. Dezember 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -27,8 +27,9 @@ beschliesst:
 § 1
 Geltungsbereich
 1
-Diese Verordnung gilt für unselbständig Erwerbende, die für den Kanton Basel-Landschaft Mandate übernehmen und nicht Mitarbeitende im Sinn der
-§ 1 und § 2 des Gesetzes vom 25. September 19972) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) sind.
+Diese Verordnung gilt für unselbständig Erwerbende, die für den Kanton Basel-Landschaft Mandate übernehmen und nicht Mitarbeitende im Sinn der § 1
+und § 2 des Gesetzes vom 25. September 19972) über die Arbeitsverhältnisse
+der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) sind.
 § 2
 Begriffe
 1
@@ -45,8 +46,8 @@ Das Mandatsverhältnis wird vertraglich vereinbart.
 2
 Aus dem Vertrag entsteht nur ein Vergütungsanspruch für geleistete Einsätze.
 
-1) SGS 100
-2) SGS 150
+1) GS 29.276, SGS 100
+2) GS 32.1008, SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -74,9 +75,9 @@ Andernfalls wird die Vergütung als Pauschale vereinbart.
 § 5
 Inkonvenienzen
 1
-Dort wo keine abweichenden Regelungen vorgesehen sind und keine
+Dort, wo keine abweichenden Regelungen vorgesehen sind und keine
 Pauschalen vereinbart wurden, wird der ordentliche Vergütungsansatz für Einsätze an Sonn- und Feiertagen und zwischen 20.00 Uhr und 6.00 Uhr um
-CHF 10 je Stunde erhöht.
+CHF 10.– je Stunde erhöht.
 2
 Pikettentschädigungen werden nur gewährt, wenn solche Entschädigungen
 für die entsprechende Tätigkeit in dieser Verordnung explizit genannt sind und
@@ -84,14 +85,8 @@ die Vergütung nicht als Pauschale vereinbart wurde.
 § 6
 Auslagenersatz
 1
-Auslagen
-können
-maximal
-gemäss
-den
-Ansätzen
-der
-Verordnung vom 15. Juni 19991) über den Auslagenersatz entschädigt werden.
+Auslagen können maximal gemäss den Ansätzen der Verordnung vom
+15. Juni 19991) über den Auslagenersatz entschädigt werden.
 2
 Der Aufwand für die An- und Rückfahrt zum Einsatzort wird in der Regel nicht
 vergütet.
@@ -107,7 +102,7 @@ gesetzlichen Grenze gegen Nichtberufsunfall versichert.
 Bei ununterbrochenem Mandatsverhältnis kommen die Bestimmungen der
 Vorsorgeeinrichtung für die Mitarbeitenden des Kantons zur Anwendung.
 
-1) SGS 153.15
+1) GS 33.0691, SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -120,11 +115,8 @@ GS 38.0081
 § 8
 Familien- und Erziehungszulagen
 1
-Die Mandatierten haben Anspruch auf Ausrichtung von Familienzulagen (Kinderund
-Ausbildungszulagen)
-entsprechend
-dem
-Einführungsgesetz vom 7. Mai 20091) zum Bundesgesetz über die Familienzulagen.
+Die Mandatierten haben Anspruch auf Ausrichtung von Familienzulagen (Kinder- und Ausbildungszulagen) entsprechend dem Einführungsgesetz vom
+7. Mai 20092) zum Bundesgesetz über die Familienzulagen.
 2
 Aus dem Mandatsverhältnis entsteht kein Anspruch auf Erziehungszulagen.
 § 9
@@ -160,7 +152,7 @@ Mandate an Mitarbeitende des Kantons Basel-Landschaft
 Eine besondere Abgeltung von Mandaten an Mitarbeitende des Kantons Basel-Landschaft kann nur erfolgen, wenn das Mandat nicht zum Stelleninhalt
 des Mitarbeitenden gehört und das Mandat ausserhalb der Arbeitszeit ausgeführt wird.
 
-1) SGS 838
+2) GS 36.1200, SGS 838
 2) SR 834.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -193,11 +185,11 @@ Das Personalamt kann zur Anwendung dieser Verordnung Richtlinien erlassen.
 Dolmetscherinnen, Dolmetscher, Übersetzerinnen und Übersetzer
 1
 Für Übersetzungsaufgaben an qualifizierte Dolmetscherinnen, Dolmetschern,
-Übersetzerinnen und Übersetzer erfolgt eine Stundenvergütung von CHF 70.
+Übersetzerinnen und Übersetzer erfolgt eine Stundenvergütung von CHF 70.–.
 2
 Für besonders anspruchsvolle Aufgaben kann Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzer mit langjähriger Berufserfahrung und
 abgeschlossenem Hochschulabschluss eine erhöhte Stundenvergütung von
-CHF 90 gewährt werden.
+CHF 90.– gewährt werden.
 § 18
 Weinlesekontrolle
 1
@@ -205,14 +197,14 @@ Die Kontrolltätigkeit wird im Stundenlohn gemäss Lohnklasse 20, Erfahrungsstuf
 § 19
 Wartungsbeauftragte Lokale Anlagen (ARA)
 1
-Der Vergütungssatz beträgt CHF 42 pro Stunde.
+Der Vergütungssatz beträgt CHF 42.– pro Stunde.
 2
 Mit der Pauschale sind allfällige Auslagen abgegolten.
 § 20
 Beurteilung der Aufnahme von Kindern in Pflege und Adoption
 1
-Die Sachverständigentätigkeit im Bereich der Aufnahme von Kindern zur Pflege und Adoption wird nach effektivem Zeitaufwand pauschal mit CHF 140 pro
-Stunde entschädigt.
+Die Sachverständigentätigkeit im Bereich der Aufnahme von Kindern zur Pflege und Adoption wird nach effektivem Zeitaufwand pauschal mit
+CHF 140.– pro Stunde entschädigt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -233,8 +225,8 @@ wissenschaftliche Fächer und Erfahrungsstufe 7.
 3
 Für nicht im Dienste des Kantons stehende Expertinnen und Experten bestimmt sich die Vergütung für die Mitarbeit bei den Qualifikationsverfahren
 (Teil- und Lehrabschlussprüfungen) der beruflichen Grundbildung wie folgt: *
-a. * Prüfungsexpertinnen und –experten: CHF 45 pro Stunde;
-b. * Chefexpertinnen und –experten: CHF 60 pro Stunde.
+a. * Prüfungsexpertinnen und -experten: CHF 45.– pro Stunde;
+b. * Chefexpertinnen und -experten: CHF 60.– pro Stunde.
 4
 Der Zeitaufwand für die Expertentätigkeit umfasst: Prüfungsvorbereitung,
 Teilnahme an den Prüfungen, Korrekturen, Besprechung und Konferenzen.
@@ -256,18 +248,18 @@ Erläuterungen bei Besichtigungen und Exkursionen.
 Die Vergütung beträgt, inklusive einer anschliessenden Diskussion, für die
 Kategorie a:
 a.
-bis 30 Minuten: CHF 90;
+bis 30 Minuten: CHF 90.–;
 b.
-bis 60 Minuten: CHF 160;
+bis 60 Minuten: CHF 160.–;
 c.
-bis 90 Minuten: CHF 220;
+bis 90 Minuten: CHF 220.–;
 d.
-bis 120 Minuten: CHF 280;
+bis 120 Minuten: CHF 280.–;
 e.
-über 120 Minuten: CHF 350.
+über 120 Minuten: CHF 350.–.
 3
 Die Vergütung für die Kategorie b beträgt bei einer Dauer bis 60 Minuten
-CHF 60, darüber CHF 120.
+CHF 60.–, darüber CHF 120.–.
 4
 Mitarbeitende des Kantons erhalten keine Vergütung. Teilzeitbeschäftigten im
 kantonalen Dienst, sofern sie nicht im Rahmen ihres Amtsauftrages handeln,
@@ -303,7 +295,7 @@ Die Vergütungen von externen Expertinnen und Experten erfolgt im Stundenlohn ge
 Betreuung von Lehrkräften an den Schulen
 1
 Die Betreuung von Lehrkräften durch Fachpersonen oder Mentoratspersonen
-wird mit CHF 50 pro Stunde vergütet.
+wird mit CHF 50.– pro Stunde vergütet.
 2
 Im Bereich der Volksschule sind die Kosten durch das Amt für Volksschulen,
 im Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
@@ -314,9 +306,9 @@ im Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
 § 28
 Kursleitungen für die Fachstelle Erwachsenenbildung
 1
-Die Vergütung pro Unterrichtslektion beträgt CHF 100.
+Die Vergütung pro Unterrichtslektion beträgt CHF 100.–.
 2
-Die Vergütung pro Unterrichtstag beträgt CHF 1'200.
+Die Vergütung pro Unterrichtstag beträgt CHF 1'200.–.
 3
 Bei mehr als 16 Teilnehmenden kann eine Co-Kursleitung eingesetzt werden.
 Ihre Entschädigung beträgt 80 % des ordentlichen Ansatzes für die Kursleitung.
@@ -329,11 +321,11 @@ Kantons Basel-Landschaft
 1
 Die Honoraransätze pro Tag für die Kursleitung betragen:
 a.
-CHF 2'000 pro Tag für Personalentwicklungsseminare;
+CHF 2'000.– pro Tag für Personalentwicklungsseminare;
 b.
-CHF 2'200 pro Tag für Führungsausbildungen;
+CHF 2'200.– pro Tag für Führungsausbildungen;
 c.
-CHF 1'200 pro Tag für IT-/Computer-Anwender/innen-Seminare;
+CHF 1'200.– pro Tag für IT-/Computer-Anwender/innen-Seminare;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
@@ -343,126 +335,126 @@ GS 38.0081
 153.18
 
 d.
-CHF 100 pro Stunde für Sport- und Gesundheitskurse.
+CHF 100.– pro Stunde für Sport- und Gesundheitskurse.
 2
-Für halbtägige Weiterbildungsveranstaltungen reduziert sich der TagesAnsatz auf die Hälfte.
+Für halbtägige Weiterbildungsveranstaltungen reduziert sich der Tagesansatz
+auf die Hälfte.
 3
-Die Kursleiterinnen und -leiter von ganz- und halbtägigen Kursen können ma ximal CHF 200 für tatsächlich entstandene Auslagen (Kosten für den Weg zum
-Einsatzort ausgenommen) pro durchgeführte Weiterbildungsveranstaltungen
-geltend machen.
+Die Kursleiterinnen und -leiter von ganz- und halbtägigen Kursen können ma ximal CHF 200.– für tatsächlich entstandene Auslagen (Kosten für den Weg
+zum Einsatzort ausgenommen) pro durchgeführte Weiterbildungsveranstaltungen geltend machen.
 § 30
 Sportkurse des Kantons Basel-Landschaft
 1
 Für die Leitung von Sportkursen und anderen Tätigkeiten im Sportunterricht
 und der Sportförderung gelten folgende Entschädigungsansätze:
 a.
-Referate: stundenweise CHF 150, ganztägig max. CHF 1'200;
+Referate: stundenweise CHF 150.–, ganztägig max. CHF 1'200.–;
 b.
-Vor- und Nachbereitung (inkl. allgemeine Unkosten): pauschal CHF 150;
+Vor- und Nachbereitung (inkl. allgemeine Unkosten): pauschal
+CHF 150.–;
 c.
 Vorbesprechungen von Kursen und andere Besprechungen: pauschal
-CHF 25–50;
+CHF 25–50.–;
 d.
 Auslagenersatz für eigene Wintersport-/Saisonkarte: ganztägig max.
-CHF 25;
+CHF 25.–;
 e.
 Betreuung, Begleitung und Beurteilung von Diplomarbeiten: pauschal
-CHF 300;
+CHF 300.–;
 f.
-Leitung einer Veranstaltung: stundenweise CHF 50; ganztägig: max.
-CHF 200; Pauschalvergütung für Vereine/Organisationen: pauschal
-CHF 200;
+Leitung einer Veranstaltung: stundenweise CHF 50.–; ganztägig: max.
+CHF 200.–; Pauschalvergütung für Vereine/Organisationen: pauschal
+CHF 200.–;
 g.
 Betreuung und Begleitung durch Sportamt-Mitarbeitende: stundenweise
-CHF 40; ganztägig max. CHF 200;
+CHF 40.–; ganztägig max. CHF 200.–;
 h.
 Ausbildungskurse:
 1.
-Verantwortliche Kursleitung, ganztägig, mind. 6 Std.: CHF 300;
+verantwortliche Kursleitung, ganztägig, mind. 6 Std.: CHF 300.–;
 2.
-Vor- und Nachbereitung: GK, pauschal: CHF 250, MF, pauschal:
-CHF 130;
+Vor- und Nachbereitung: GK, pauschal: CHF 250.–, MF, pauschal:
+CHF 130.–;
 3.
-Klassenleitung: ganztägig, mind. 6 Std.: CHF 300; stundenweise für
-kürzere Einsätze: CHF 50;
+Klassenleitung: ganztägig, mind. 6 Std.: CHF 300.–; stundenweise
+für kürzere Einsätze: CHF 50.–;
 i.
-Kursleitung in der Lehrerfortbildung: stundenweise: CHF 100; ganztägig:
-max. CHF 600;
+Kursleitung in der Lehrerfortbildung: stundenweise: CHF 100.–; ganztägig: max. CHF 600.–;
 j.
 Lagerleitung:
 1.
-Lagerleitung in Sportwochen: ganztägig, 6–12 Std., mit Übernachtung: CHF 200; ganztägig, 6–12 Std., ohne Übernachtung:
-CHF 170;
+Lagerleitung in Sportwochen: ganztägig, 6–12 Std., mit Übernachtung: CHF 200.–; ganztägig, 6–12 Std., ohne Übernachtung:
+CHF 170.–;
 2.
-Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 120; ganztägig, ohne Übernachtung:
-CHF 80;
-3.
-Rekognoszierung: ganztägig, mit Übernachtung: CHF 200; ganztägig, ohne Übernachtung: CHF 150;
+Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 120.–; ganztägig, ohne Übernachtung:
+CHF 80.–;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
 
-8
-
 153.18
 
+8
+3.
 k.
-
-Klassenleitung:
-1.
-Klassenleitung für J+S/ESA Leitende und Spezialisten mit Ausbildung (z.B. Sozialpädagogen, Physiotherapeuten): ganztägig, mit
-Übernachtung: CHF 150; ganztägig, ohne Übernachtung: CHF 120;
-2.
-Schlusstag nach Aufwand: stundenweise: CHF 25–50;
-3.
-Spezialisten, z.B. Bergführer: ganztägig, mit Übernachtung:
-CHF 450;
-Talent Eye-Hauptleiter:
-1.
-Leitung eines 75-minütigen Trainings inkl. Vor-Nachbereitung:
-pauschal CHF 100;
-2.
-Schnuppertraining normal (Begleitung und Betreuung): pauschal
-CHF 100;
-3.
-Schnuppertraining überlang (nach vorheriger Absprache): pauschal
-max. CHF 150;
-4.
-Elterngespräche, Vorbereitung und Durchführung: stundenweise
-CHF 50;
-5.
-Sitzungspauschale: pauschal CHF 50;
-6.
-Aufnahme-, Zwischen-, Endtest (inkl. Vorbereitung): pauschal bis 3
-Std. CHF 100; pauschal ab 3 Std. CHF 200;
-Talent Eye-Hilfsleiter und Testleiter:
-1.
-Leitung eines 75-minütigen Trainings: pauschal CHF 100;
-2.
-Aufnahme-, Zwischen-, Endtest pro Test: pauschal CHF 100.
 
 l.
 
 m.
 
+Rekognoszierung: ganztägig, mit Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung: CHF 150.–;
+Klassenleitung:
+1.
+Klassenleitung für J+S/ESA Leitende und Spezialisten mit Ausbildung (z.B. Sozialpädagogen, Physiotherapeuten): ganztägig, mit
+Übernachtung: CHF 150.–; ganztägig, ohne Übernachtung:
+CHF 120.–;
+2.
+Schlusstag nach Aufwand: stundenweise: CHF 25–50.–;
+3.
+Spezialisten, z.B. Bergführer: ganztägig, mit Übernachtung:
+CHF 450.–;
+Talent Eye-Hauptleiter:
+1.
+Leitung eines 75-minütigen Trainings inkl. Vor-Nachbereitung:
+pauschal CHF 100.–;
+2.
+Schnuppertraining normal (Begleitung und Betreuung): pauschal
+CHF 100.–;
+3.
+Schnuppertraining überlang (nach vorheriger Absprache): pauschal
+max. CHF 150.–;
+4.
+Elterngespräche, Vorbereitung und Durchführung: stundenweise
+CHF 50.–;
+5.
+Sitzungspauschale: pauschal CHF 50.–;
+6.
+Aufnahme-, Zwischen-, Endtest (inkl. Vorbereitung): pauschal bis
+3 Std. CHF 100.–; pauschal ab 3 Std. CHF 200.–;
+Talent Eye-Hilfsleiter und Testleiter:
+1.
+Leitung eines 75-minütigen Trainings: pauschal CHF 100.–;
+2.
+Aufnahme-, Zwischen-, Endtest pro Test: pauschal CHF 100.–.
+
 § 31
 Wachbeauftragte in Bezirksgefängnissen
 1
 Ein Wachauftrag von 17.15 Uhr bis 7.30 Uhr in den Bezirksgefängnissen wird
-pauschal mit CHF 225 entschädigt. Die Pauschale beinhaltet auch die Inkonvenienzzulagen, die Pikettentschädigung, die Nacht- und Schichtzulagen.
+pauschal mit CHF 225.– entschädigt. Die Pauschale beinhaltet auch die Inkonvenienzzulagen, die Pikettentschädigung, die Nacht- und Schichtzulagen.
 2
 Beauftragte zur Besuchsüberwachung in den Gefängnissen werden pauschal
-mit CHF 50 pro Stunde entschädigt.
+mit CHF 50.– pro Stunde entschädigt.
 § 32
 Trainingsprogramm gegen häusliche Gewalt
 1
 Die Durchführung eines Kurses gegen häusliche Gewalt wird pauschal mit
-CHF 300 pro Kurs vergütet.
+CHF 300.– pro Kurs vergütet.
 2
 Die Vorbereitung der Kurse, Intervisionen und Supervisionen werden mit
-CHF 60 pro Stunde vergütet.
+CHF 60.– pro Stunde vergütet.
 3
-Einzel- und Paargespräche werden mit CHF 90 pro Stunde vergütet.
+Einzel- und Paargespräche werden mit CHF 90.– pro Stunde vergütet.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -471,36 +463,9 @@ GS 38.0081
 153.18
 
 9
+§ 32a *
 
-§ 32a * Pflegefamilien
-1
-Die Unterbringung in einer anerkannten Pflegefamilie wird pauschal mit
-höchstens folgenden Beträgen entschädigt:
-a.
-bei Wochenpflege CHF 180 für ein Pflegekind pro Monat;
-b.
-bei Dauerpflege CHF 610 für ein Pflegekind pro Monat;
-c.
-bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 16.30 für ein Pflegekind pro Tag.
-2
-Die Unterbringung in einer anerkannten Fachpflegefamilie wird pauschal mit
-höchstens folgenden Beträgen entschädigt:
-a.
-bei Wochenpflege CHF 960 für ein Pflegekind pro Monat;
-b.
-bei Dauerpflege CHF 1490 für ein Pflegekind pro Monat;
-c.
-bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 49.30 für ein Pflegekind pro Tag.
-3
-In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen von den maximalen Pauschalen gemäss Abs. 1 und 2 abgewichen
-werden.
-4
-Bei Wochenpflege und Dauerpflege wird die Entschädigung unabhängig vom
-Eintritts- und Austrittsdatum für den ganzen Eintritts- und Austrittsmonat ausgerichtet.
-5
-Die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für
-Kriseninterventionen wird pauschal mit höchstens CHF 60.30 für ein Pflegekind
-pro Tag entschädigt. Die Pauschale wird höchstens während 90 Tagen ausgerichtet.
+…
 
 3 Schlussbestimmungen
 § 33
@@ -516,36 +481,27 @@ Die Verordnung vom 15. März 20051) über die Schulvergütung an den
 Schulen des Kantons Basel Landschaft wird wie folgt geändert: ... 2)
 b.
 Die Verordnung vom 26. März 1991 3) über die Vergütung für den Unterricht in den Weiterbildungskursen der gewerblich-industriellen Berufsschulen wird wie folgt geändert: ...4)
-1)
-2)
-3)
-4)
-
-GS 35.478, SGS 156.11
-Vgl. GS 38.81
-GS 30.557, SGS 156.12
-Vgl. GS 38.81
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0081
-
-10
-
-153.18
-
 c.
-
 Die Verordnung vom 17. März 2009 5) über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung wird wie
 folgt geändert: ...6)
-
 § 35
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juni 2013 in Kraft.
 
-5) GS 36.1015, SGS 681.16
-6) Vgl. GS 38.81
+1)
+2)
+3)
+4)
+5)
+6)
+
+GS 35.478, SGS 156.11
+Vgl. GS 38.81
+GS 30.557, SGS 156.12
+Vgl. GS 38.81
+GS 36.1015, SGS 681.16
+Vgl. GS 38.81
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -553,7 +509,7 @@ GS 38.0081
 
 153.18
 
-11
+10
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -626,13 +582,23 @@ eingefügt
 
 GS 2019.023
 
+26.11.2019
+
+01.12.2019
+
+§ 32a
+
+aufgehoben
+
+GS 2019.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
 
 153.18
 
-12
+11
 
 Änderungstabelle - Nach Artikel
 Element
@@ -704,6 +670,16 @@ GS 38.133
 eingefügt
 
 wg. GS 38.318
+
+§ 32a
+
+26.11.2019
+
+01.12.2019
+
+aufgehoben
+
+GS 2019.068
 
 * Änderungstabellen am Schluss des Erlasses
 
