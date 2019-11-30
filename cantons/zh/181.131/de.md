@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/133459/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/133461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a. für die Kirchgemeinden unter Vorbehalt abweichender Bestimmungen der Finanzv
 b.10 für die Zentralkasse der Landeskirche der Standard Swiss GAAP
 FER.
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 1
 
@@ -136,7 +136,7 @@ b. die verfolgten und umgesetzten Projekte,
 c. den Stand der Umsetzung von Legislaturzielen und Arbeitsschwerpunkten.
 § 12.14
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 3
 
@@ -232,7 +232,7 @@ ordnung nichts anderes bestimmt.
 rates über den Finanzhaushalt und das Rechnungswesen der Kirch- (§§ 36–38 FiVO)
 gemeinden richtet sich nach der Verordnung über die Aufsicht und
 Visitation in den Kirchgemeinden.
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 5
 
@@ -331,7 +331,7 @@ anwendbar.
 (§ 52 FiVO)
 stelle zulässig.
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 7
 
@@ -421,7 +421,7 @@ einmalige Ausgabe behandelt.
 2 Die Wirtschaftlichkeit der Ausgaben für Leasing ist im Einzelfall
 auszuweisen.
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 9
 
@@ -502,15 +502,15 @@ ten eines Projekts oder Beschaffungsgeschäfts.
 §§ 45–47.14
 § 48.13 1 Die Abschreibung des Verwaltungsvermögens erfolgt in Abschreibunder Regel planmässig linear über die Nutzungsdauern gemäss Abs. 2. gen (§ 65 Abs. 1
 und 2 FiVO)
-2 Die Anlagekategorien und die entsprechenden Nutzungsdauern
-richten sich nach den für die Kirchgemeinden massgebenden Bestimmungen.
+2 Der Kirchenrat regelt die Anlagekategorien und die entsprechen19
+den Nutzungsdauern in einem Reglement.
 3 Grundstücke, Darlehen und Beteiligungen des Verwaltungsvermögens werden nicht abgeschrieben. Bei Bedarf findet eine Wertberichtigung statt.
 §§ 49–53.14
 § 54. Der Kirchenrat erlässt Richtlinien betreffend die Anlage Anlagerichtlinien
 des Finanzvermögens der Landeskirche.
 §§ 55–58.14
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 11
 
@@ -608,7 +608,7 @@ Rahmen von § 86 a Abs. 1 und 2 FiVO auf Gesuch hin nach Massgabe (§ 86 a Abs. 
 FiVO)
 der bewilligten Kredite ausgerichtet.13
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 13
 
@@ -696,7 +696,7 @@ c. für den Integrationsbeitrag drei Jahre nach Eintritt der Rechtskraft
 des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss.
 5 Im Übrigen regelt der Kirchenrat das Verfahren.
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 15
 
@@ -787,7 +787,7 @@ FiVO)
 Dienste, so beachten sie bei der Verrechnung des Aufwands, dass ihre
 Erträge aus den Leistungen zugunsten der Kirchgemeinden ihre jährlichen Kosten nicht übersteigen.
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 17
 
@@ -877,7 +877,7 @@ a. das Finanzvermögen nach Verkehrswerten,
 b. die Rückstellungen und die Rechnungsabgrenzungen nach den Nominalwerten.
 IV. Das Verwaltungsvermögen wird nicht neu bewertet.
 
-1. 10. 19 - 106
+1. 1. 20 - 107
 
 19
 
@@ -935,6 +935,8 @@ Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 2018-09-07). In Kraft seit 1. Dezember 2018.
 17 Fassung gemäss B des Kirchenrates vom 13. März 2019 (OS 74, 219; ABl 201903-22). In Kraft seit 1. Juni 2019.
 18 Fassung gemäss B des Kirchenrates vom 8. Mai 2019 (OS 74, 317; ABl 201905-10). In Kraft seit 1. August 2019.
-1. 10. 19 - 106
+19 Fassung gemäss B des Kirchenrates vom 18. September 2019 (OS 74, 564; ABl
+2019-09-20). In Kraft seit 1. Dezember 2019.
+1. 1. 20 - 107
 
 21
