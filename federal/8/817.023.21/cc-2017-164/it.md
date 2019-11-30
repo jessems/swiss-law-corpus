@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui materiali e gli oggetti destinati a entrare in contatto con le derrate alimentari (Ordinanza sui materiali e gli oggetti)"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-164-20170501-it-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20191201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-164-20191201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFI
 sui materiali e gli oggetti destinati a entrare in contatto con
 le derrate alimentari
 (Ordinanza sui materiali e gli oggetti)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° dicembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 47 capoverso 5, 49 capoversi 3 e 4, 51 capoverso 2, 52 capoverso 2 e
@@ -131,11 +131,8 @@ O sui materiali e gli oggetti
 
 817.023.21
 
-n.
-
-coloranti: polveri, paste o liquidi colorati che vengono aggiunti intenzionalmente ai materiali per conferire un colore; comprendono le tinture (coloranti
-solubili) e i pigmenti organici e inorganici;
-
+n.2 materia colorante: polvere, pasta o liquido colorato aggiunti intenzionalmente ai materiali per conferire loro una colorazione e che comprende i
+coloranti e i pigmenti organici e inorganici;
 o.
 
 sostanza in nanoforma (nanoparticella): ogni sostanza libera, sotto forma di
@@ -173,14 +170,17 @@ del venditore.
 2 Si può rinunciare alle indicazioni di cui al capoverso 1 lettera a, se i materiali e gli
 oggetti, per la loro stessa natura, sono chiaramente destinati a entrare in contatto con
 derrate alimentari.
-3 Le indicazioni di cui al capoverso 1 possono anche essere apposte sull’imbal-
-
-laggio, su un’etichetta o su un cartellino situato nelle immediate vicinanze del materiale o dell’oggetto al momento della consegna. L’indicazione di cui al capoverso 1
+3 Le indicazioni di cui al capoverso 1 possono anche essere apposte sull’imballaggio, su un’etichetta o su un cartellino situato nelle immediate vicinanze del materiale o dell’oggetto al momento della consegna. L’indicazione di cui al capoverso 1
 lettera c può essere apposta su un cartellino unicamente se, per ragioni tecniche, non
 può essere apposta direttamente sul materiale o sull’oggetto.
 4 Se i materiali e gli oggetti non sono consegnati ai consumatori, le indicazioni
 
 possono figurare sui materiali o sugli oggetti, sulla documentazione di accompagnamento, sulle etichette oppure sugli imballaggi.
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
 
 3
 
@@ -222,7 +222,6 @@ Documentazione
 concernente le specifiche, le formulazioni di fabbricazione e i processi di fabbricazione sempre che siano significativi per la conformità e la sicurezza di materiali e
 oggetti finiti.
 2 La persona responsabile deve allestire e conservare un’adeguata documentazione
-
 concernente le registrazioni delle varie operazioni di fabbricazione svolte sempre
 che siano significativi per la conformità e la sicurezza di materiali e oggetti finiti, e
 concernente i risultati del sistema di controllo della qualità.
@@ -237,17 +236,23 @@ Requisiti generali
 rivestimento, possono contenere piombo, cadmio o arsenico in tenore non superiore
 allo 0,05 per cento in massa di piombo, allo 0,01 per cento in massa di cadmio e allo
 0,03 per cento in massa di arsenico.
-2 Quando i materiali e oggetti sono ricoperti da uno strato di stagno, nichelio, cromo,
-argento, oro o qualsiasi altro metallo, il rivestimento deve sempre essere in buono
-stato.
+1bis In deroga al capoverso 1, i materiali e gli oggetti di metallo o lega metallica
+destinati a entrare in contatto con l’acqua potabile che presentano un tenore di piombo, cadmio o arsenico non conforme ai valori indicati possono essere utilizzati se le
+migrazioni di questi elementi nell’acqua rispettano i valori di cui all’allegato 2
 
 4
 
 O sui materiali e gli oggetti
 
-Art. 9
-
 817.023.21
+
+dell’ordinanza del DFI del 16 dicembre 20163 sull’acqua potabile e sull’acqua per
+piscine e docce accessibili al pubblico.4
+2 Quando i materiali e oggetti sono ricoperti da uno strato di stagno, nichelio, cromo,
+argento, oro o qualsiasi altro metallo, il rivestimento deve sempre essere in buono
+stato.
+
+Art. 9
 
 Requisiti specifici
 
@@ -260,19 +265,16 @@ mento duraturo. Sono eccettuati i materiali e gli oggetti di cui è dimostrato c
 comportano pericoli di intossicazione (p. es. recipienti per cuocere caramello, per
 sbattere a neve le uova, per produrre formaggi, birra o acquavite, la rubinetteria).
 3 I materiali e gli oggetti di stagno devono essere composti almeno del 97 per cento
-
 in massa di stagno e possono contenere al massimo lo 0,05 per cento in massa di
 piombo e al massimo lo 0,01 per cento in massa di cadmio. Lo stagno utilizzato per
 rivestire l’acciaio (banda stagnata o ferro stagnato) deve contenere per il tipo Sn
 99,85 al massimo lo 0,01 per cento in massa di piombo e lo 0,01 per cento in massa
 di cadmio.
 4 Gli apparecchi metallici per la mescita di bevande contenenti acidi come vino,
-
 birra ecc. (p. es. tubazioni, sifoni, rubinetti di mescita) non possono essere fatti di
 nichelio o essere nichelati. È eccettuato l’acciaio inossidabile ferritico e austenitico
 di qualità alimentare.
 5 L’utilizzo di materiali e oggetti di zinco è ammesso solo se è stata effettuata
-
 un’analisi dei rischi comprovante l’inerzia nel campo di applicazione in questione.
 
 Sezione 5: Materiali e oggetti di plastica
@@ -283,6 +285,9 @@ Definizioni
 Si intende per:
 a.
 
+3
+4
+
 materiali e oggetti di plastica:
 1. materiali e articoli, e parti di essi, realizzati esclusivamente in plastica,
 2. materiali e oggetti multistrato di plastica tenuti insieme da adesivi o con
@@ -290,7 +295,19 @@ altri mezzi,
 3. materiali e oggetti di cui ai numeri 1 e 2 stampati o rivestiti,
 4. strati di plastica o rivestimenti di plastica che costituiscono guarnizioni
 di coperchi e chiusure e che con tali coperchi e chiusure formano un insieme di due o più strati di differenti tipi di materiali,
-5. strati di plastica in materiali e oggetti multistrato multimateriali, compresi gli strati usati per rivestire, verniciare, laccare, stratificare o impregnare detti materiali e oggetti, e gli strati di plastica contenenti altri
+RS 817.022.11
+Introdotto dal n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+5
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
+
+5.
+
+strati di plastica in materiali e oggetti multistrato multimateriali, compresi gli strati usati per rivestire, verniciare, laccare, stratificare o impregnare detti materiali e oggetti, e gli strati di plastica contenenti altri
 materiali;
 
 b.
@@ -302,27 +319,27 @@ c.
 
 materiali od oggetti di plastica multistrato: materiale od oggetto composto
 da due o più strati di plastica;
-5
 
-817.023.21
 d.
+
+materiali od oggetti multistrato multimateriali: materiale od oggetto composto da due o più strati di vari tipi di materiali, di cui almeno uno di plastica.
 
 Art. 11
 
-Derrate alimentari e oggetti d’uso
-
-materiali od oggetti multistrato multimateriali: materiale od oggetto composto da due o più strati di vari tipi di materiali, di cui almeno uno di plastica.
 Sostanze ammesse e condizioni di utilizzo
 
 1 Per la produzione di materiali e oggetti di plastica possono essere utilizzate solo le
 
 sostanze contenute negli elenchi dell’allegato 2; devono essere rispettati i requisiti
 indicati in questo allegato.
-2 In
-
-deroga al capoverso 1, le sostanze qui appresso che non sono contenute
+2 In deroga al capoverso 1, le sostanze qui appresso che non sono contenute
 nellʼallegato 2 possono essere utilizzate nella produzione di materiali e oggetti di
 plastica, nella misura in cui non mettano in pericolo la salute dei consumatori:
+
+5
+
+6
+
 a.
 
 sostanze ausiliarie della polimerizzazione;
@@ -335,13 +352,10 @@ c.
 
 solventi;
 
-d.
+d.5
 
-sali (compresi i sali doppi e i sali acidi) di alluminio, ammonio, bario, calcio,
-cobalto, rame, ferro, litio, magnesio, manganese, potassio, sodio e zinco di
-acidi, fenoli o alcoli ammessi; la denominazione «acido/i di…, sale/i di»
-compare nell’elenco quando gli acidi liberi non sono menzionati; in questi
-casi, il significato di «sali» è «sali di alluminio, ammonio, bario, calcio, cobalto, rame, ferro, litio, magnesio, manganese, potassio, sodio e zinco»;
+tutti i sali di alluminio, ammonio, bario, calcio, cobalto, ferro, litio, magnesio, manganese, potassio, rame, sodio e zinco degli acidi, dei fenoli o degli
+alcoli ammessi;
 
 e.
 
@@ -361,7 +375,14 @@ qualora utilizzati come monomeri o altre sostanze di partenza, i prepolimeri
 e le sostanze macromolecolari naturali o sintetiche così come le loro miscele, eccetto le macromolecole ottenute per fermentazione microbica, se i monomeri o le sostanze di partenza necessarie alla loro sintesi figurano negli
 elenchi dell’allegato 2;
 
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+O sui materiali e gli oggetti
+
 h.
+
+817.023.21
 
 le sostanze di uno strato di plastica nei materiali e oggetti multistrato o multimateriali non a diretto contatto con la derrata alimentare e separato da essa
 da una barriera funzionale.
@@ -372,14 +393,7 @@ zionalmente nella misura in cui non mettano in pericolo la salute dei consumator
 4 Le sostanze prodotte intenzionalmente in nanoforma possono essere utilizzate solo
 
 se sono autorizzate secondo l’allegato 2.
-
-6
-
-O sui materiali e gli oggetti
-
 Art. 12
-
-817.023.21
 
 Limite di migrazione globale
 
@@ -391,7 +405,7 @@ con le derrate alimentari (mg/dm2).
 2 In deroga al capoverso 1, i materiali e gli oggetti di plastica destinati a entrare in
 
 contatto con derrate alimentari per lattanti e bambini piccoli, così come definiti
-dall’ordinanza del DFI del 16 dicembre 20162 sulle derrate alimentari per le persone
+dall’ordinanza del DFI del 16 dicembre 20166 sulle derrate alimentari per le persone
 con particolari esigenze nutrizionali, non devono cedere i loro costituenti alle derrate
 alimentari o ai simulanti alimentari in quantità superiori a 60 mg di costituenti totali
 rilasciati per kg di derrata alimentare o di simulante alimentare.
@@ -404,19 +418,48 @@ Limiti di migrazione specifica
 alimentari in quantità superiori ai limiti di migrazione specifica (LMS) di cui
 all’allegato 2. Tali limiti sono espressi in mg di sostanza per kg di derrata alimentare
 (mg/kg).
-2 Gli additivi che sono anche ammessi come additivi alimentari dall’ordinanza del
-25 novembre 20133 sugli additivi (OAdd) non devono migrare nelle derrate alimentari in quantità tali da modificare le proprietà tecniche delle derrate alimentari. Non
-devono inoltre violare le restrizioni previste nellʼOAdd per il loro utilizzo come
-additivi alimentari o sostanze aromatizzanti autorizzati.
+2 In deroga al capoverso 1, gli additivi che sono anche ammessi come additivi ali-
 
+mentari dall’ordinanza del 25 novembre 20137 sugli additivi (OAdd) o come aromi
+dall’ordinanza del 16 dicembre 20168 sugli aromi non devono migrare nelle derrate
+alimentari in quantità tali da modificare le proprietà tecniche delle derrate alimentari
+finali e non devono:
+
+6
+7
+8
+9
+
+a.
+
+violare le restrizioni previste nell’OAdd, nell’ordinanza sugli aromi o
+nell’allegato 2, per le derrate alimentari in cui è ammesso il loro utilizzo
+come additivi alimentari o sostanze aromatizzanti; oppure
+
+b.
+
+violare le restrizioni previste nell’allegato 2, per le derrate alimentari in cui
+non è ammesso il loro utilizzo come additivi alimentari o sostanze aromatizzanti.9
+
+RS 817.022.104
+RS 817.022.31
+RS 817.022.41
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+7
+
+817.023.21
 Art. 14
+
+Derrate alimentari e oggetti d’uso
 
 Requisiti specifici applicabili agli strati di plastica che non entrano a
 diretto contatto con la derrata alimentare
 
 1 Gli strati di plastica che non entrano a diretto contatto con la derrata alimentare e
-che ne sono separati mediante una barriera funzionale possono:
 
+che ne sono separati mediante una barriera funzionale possono:
 a.
 
 non rispettare le restrizioni e le specifiche previste nella presente sezione; o
@@ -426,36 +469,21 @@ b.
 essere prodotti con sostanze che non sono elencate nell’allegato 2.
 
 2 La migrazione delle sostanze di cui al capoverso 1 lettera b nella derrata o nel
-
 simulante alimentare non deve essere rilevabile.
 3 Le sostanze secondo il capoverso 1 lettera b non devono appartenere alle seguenti
-
 categorie:
-
-2
-3
-4
 
 a.
 
 sostanze classificate come «mutagene», «cancerogene» o «tossiche per la
 riproduzione» (sostanze CMR) di categoria 1A, 1B o 2 ai sensi dell’allegato
-2 numero 1 dell’ordinanza del 5 giugno 20154 sui prodotti chimici (OPChim);
+2 numero 1 dell’ordinanza del 5 giugno 201510 sui prodotti chimici (OPChim);
 
 b.
 
 sostanze prodotte intenzionalmente in nanoforma.
 
-RS 817.022.104
-RS 817.022.31
-RS 813.11
-
-7
-
-817.023.21
 Art. 15
-
-Derrate alimentari e oggetti d’uso
 
 Dichiarazione di conformità
 
@@ -483,9 +511,18 @@ sta, la documentazione atta a dimostrare che i materiali e gli oggetti, i prodot
 fase intermedia della fabbricazione e le sostanze destinate alla fabbricazione dei
 materiali e oggetti sono conformi ai requisiti della presente sezione.
 2 La documentazione deve contenere tra l’altro le condizioni e i risultati delle prove,
-
 dei calcoli, compresa la modellizzazione, delle altre analisi, e comprende le prove
 della sicurezza o le argomentazioni a dimostrazione della conformità.
+
+10
+
+8
+
+RS 813.11
+
+O sui materiali e gli oggetti
+
+817.023.21
 
 Sezione 6: Materiali e oggetti di plastica riciclata
 Art. 17
@@ -516,17 +553,10 @@ Domanda di autorizzazione di un processo di riciclo
 
 La domanda di autorizzazione di cui allʼarticolo 50 ODerr deve comprendere:
 a.
-8
 
 il nome e l’indirizzo dell’impresa e del sito di riciclo in Svizzera;
 
-O sui materiali e gli oggetti
-
 b.
-
-Art. 19
-
-817.023.21
 
 un fascicolo tecnico e scientifico che comprende in particolare:
 1. la caratterizzazione dell’input di materia plastica,
@@ -534,6 +564,9 @@ un fascicolo tecnico e scientifico che comprende in particolare:
 3. i criteri per caratterizzare la plastica riciclata,
 4. se del caso, eventuali raccomandazioni relative alle condizioni per
 lʼimpiego della plastica riciclata.
+
+Art. 19
+
 Autorizzazione del processo di riciclo
 
 La decisione riguardante lʼautorizzazione include i dati seguenti:
@@ -570,6 +603,11 @@ h.
 
 allʼoccorrenza, le prescrizioni concernenti il controllo della conformità del
 processo di riciclo alle condizioni dell’autorizzazione;
+9
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
 
 i.
 
@@ -586,34 +624,17 @@ Dichiarazione di conformità e conservazione della documentazione
 Oltre alle prescrizioni di cui all’articolo 15, la dichiarazione deve contenere:
 a.
 
-5
-
 per la plastica riciclata:
 1. all’occorrenza, una dichiarazione attestante che il processo di riciclo è
 stato autorizzato dall’Ufficio federale della sicurezza alimentare e di
 veterinaria (USAV), con indicazione del numero dell’autorizzazione, o
 dalla Commissione europea, con indicazione del numero di registro
 comunitario dei processi di riciclo autorizzati ai sensi dell’articolo 9
-paragrafo 1 del regolamento (CE) n. 282/20085,
-
-Regolamento (CE) n. 282/2008 della Commissione del 27 marzo 2008 relativo ai materiali e agli oggetti di plastica riciclata destinati al contatto con gli alimenti e che modifica il
-regolamento (CE) n. 2023/2006, GU L 86 del 28.3.2008, pag. 9; modificato da ultimo dal
-regolamento (CE) n. 2015/1906, GU L 278 del 23.10.2015, pag. 11.
-
-9
-
-817.023.21
-
-Derrate alimentari e oggetti d’uso
-
-2.
-
-all’occorrenza, una dichiarazione attestante che l’input di materia plastica, il processo di riciclo e la plastica riciclata siano conformi alla caratterizzazione per la quale è stata concessa l’autorizzazione,
-una dichiarazione che certifichi l’esistenza di un sistema di garanzia
+paragrafo 1 del regolamento (CE) n. 282/200811,
+2. all’occorrenza, una dichiarazione attestante che l’input di materia plastica, il processo di riciclo e la plastica riciclata siano conformi alla caratterizzazione per la quale è stata concessa l’autorizzazione,
+3. una dichiarazione che certifichi l’esistenza di un sistema di garanzia
 della qualità conforme alla sezione 3 e alle regole dettagliate definite
 nell’allegato 5;
-
-3.
 
 b.
 
@@ -644,7 +665,19 @@ pellicole di cellulosa rigenerata ricoperte con una vernice composta di plastica
 
 2 Non sono applicabili ai budelli sintetici.
 
+11
+
+10
+
+Regolamento (CE) n. 282/2008 della Commissione del 27 marzo 2008 relativo ai materiali e agli oggetti di plastica riciclata destinati al contatto con gli alimenti e che modifica il
+regolamento (CE) n. 2023/2006, GU L 86 del 28.3.2008, pag. 9; modificato da ultimo dal
+regolamento (CE) n. 2015/1906, GU L 278 del 23.10.2015, pag. 11.
+
+O sui materiali e gli oggetti
+
 Art. 22
+
+817.023.21
 
 Definizione
 
@@ -666,14 +699,8 @@ Sostanze ammesse
 
 mente a partire dalle sostanze o dai gruppi di sostanze menzionati all’allegato 6 e
 nelle condizioni ivi previste.
-
-10
-
-O sui materiali e gli oggetti
-
-817.023.21
-
 2 Le pellicole di cellulosa rigenerata ricoperte con una vernice derivata da cellulosa
+
 possono essere fabbricate unicamente a partire dalle sostanze o dai gruppi di sostanze menzionati all’allegato 7 e nelle condizioni ivi previste.
 3 Prima dell’applicazione della vernice, le pellicole di cellulosa rigenerata ricoperte
 
@@ -683,8 +710,8 @@ ivi previste. La vernice composta di plastica può essere fabbricata unicamente 
 partire dalle sostanze o dai gruppi di sostanze menzionati all’allegato 2, tenendo
 conto dei requisiti applicabili ai materiali e agli oggetti di plastica.
 4 L’impiego di sostanze non menzionate ai capoversi 1–3 è ammesso se esse sono
-
 utilizzate come coloranti o come adesivi e non è rilevabile alcuna traccia di migrazione di dette sostanze all’interno o sulla superficie delle derrate alimentari.
+
 Art. 25
 
 Dichiarazione di conformità
@@ -698,23 +725,8 @@ dichiarazione scritta che ne attesti la conformità alle norme ad essi applicabi
 rigenerata che, per la loro stessa natura, sono chiaramente destinati a entrare in
 contatto con derrate alimentari.
 3 Quando sono indicate modalità d’impiego particolari, i materiali e gli oggetti in
+
 pellicola di cellulosa rigenerata devono essere etichettati di conseguenza.
-
-Sezione 8: Materiali e oggetti di ceramica, vetro, smalto e simili
-Art. 26
-1 Le parti di materiali e oggetti di ceramica, vetro, smalto e materiali simili che
-
-vengono a contatto con derrate alimentari possono rilasciare a queste ultime al
-massimo i quantitativi di piombo e cadmio fissati nell’allegato 8.
-2 Nelle fasi della commercializzazione diverse della vendita al dettaglio i materiali e
-oggetti di ceramica, vetro, smalto e materiali simili devono essere accompagnati da
-una dichiarazione scritta che ne attesti la conformità alle norme ad essi applicabili.
-
-Sezione 9: Materiali e oggetti di carta e cartone
-Art. 27
-1 I materiali e gli oggetti di carta e di cartone devono avere una consistenza tale da
-permettere di staccare in modo ineccepibile le derrate alimentari dai materiali e dagli
-oggetti stessi.
 
 11
 
@@ -722,13 +734,33 @@ oggetti stessi.
 
 Derrate alimentari e oggetti d’uso
 
-2 La carta usata, la carta e il cartone riciclati non possono essere impiegati per avvolgere o imballare derrate alimentari con le quali entrano in contatto; fanno eccezione la frutta e la verdura che non liberano succo e che devono essere pelate o
-sbucciate nonché le uova e il sale da cucina asciutto e puro. Gli scarti nuovi di
-fabbricazione non sono considerati carta usata.
-3 In deroga al capoverso 2, è consentito utilizzare uno strato in carta o in cartone
+Sezione 8: Materiali e oggetti di ceramica, vetro, smalto e simili
+Art. 26
+1 Le parti di materiali e oggetti di ceramica, vetro, smalto e materiali simili che
+vengono a contatto con derrate alimentari possono rilasciare a queste ultime al
+massimo i quantitativi di piombo e cadmio fissati nell’allegato 8.
+2 Nelle fasi della commercializzazione diverse dalla vendita al dettaglio, i materiali e
+oggetti di ceramica che non sono ancora entrati in contatto con derrate alimentari
+devono essere accompagnati da una dichiarazione scritta che ne attesti la conformità
+alle norme applicabili.12
 
-riciclato che non sia a contatto con la derrata alimentare a condizione che, per mezzo
-di adeguati accorgimenti (p. es. una barriera funzionale) il prodotto finito soddisfi i
+Sezione 9: Materiali e oggetti di carta e cartone
+Art. 2713
+La carta e il cartone riciclati possono essere utilizzati unicamente:
+a.
+
+se sono stati fabbricati utilizzando ritagli della produzione di fibre vergini
+non stampate che soddisfano i requisiti loro applicabili;
+
+b.
+
+per applicazioni specifiche, se è dimostrato che la migrazione di componenti
+nelle derrate alimentari soddisfa i requisiti di cui all’articolo 49 ODerr; oppure
+
+c.
+
+se, mediante misure adeguate (ad esempio una barriera funzionale o elementi
+assorbenti), la migrazione di componenti nelle derrate alimentari soddisfa i
 requisiti di cui all’articolo 49 ODerr.
 
 Sezione 10: Paraffina, cere e coloranti
@@ -738,15 +770,33 @@ Paraffine e cere
 
 Le paraffine e le cere destinate alla fabbricazione di contenitori a diretto contatto con
 derrate alimentari devono:
-a.
-
-soddisfare i requisiti della Pharmacopoea Europaea, 8a edizione6;
-
+a.14 soddisfare i requisiti della Pharmacopoea Helvetica15;
 b.
+
+12
+13
+14
+15
+
+12
 
 essere prive di sostanze cancerogene.
 
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+La pubblicazione può essere ottenuta presso l’Ufficio federale delle costruzioni e della
+logistica, Vendita delle pubblicazioni federali, 3003 Berna,
+www.pubblicazionifederali.admin.ch.
+
+O sui materiali e gli oggetti
+
 Art. 29
+
+817.023.21
 
 Coloranti
 
@@ -754,7 +804,7 @@ Per dipingere le parti di materiali o oggetti che vengono a contatto con derrate
 alimentari, possono essere usati:
 a.
 
-i coloranti ammessi conformemente all’OAdd7;
+i coloranti ammessi conformemente all’OAdd16;
 
 b.
 
@@ -779,28 +829,16 @@ Campo di applicazione
 
 Le disposizioni della presente sezione si applicano ai materiali e agli oggetti attribuibili alle seguenti categorie:
 a.
-6
-
-7
-
-12
 
 i materiali e gli oggetti e parti di essi, realizzati esclusivamente in silicone;
 
-La versione attuale può essere consultata in francese sul sito Internet della Direzione
-europea della qualità dei medicinali e cura della salute (DEQM): www.edqm.eu >Pharmacopée européenne > Ph. Eur. 8ème Édition
-RS 817.022.31
-
-O sui materiali e gli oggetti
-
 b.
-
-Art. 31
-
-817.023.21
 
 i siliconi utilizzati per rivestire, verniciare, laccare, stratificare o impregnare
 materiali e oggetti multimateriali.
+
+Art. 31
+
 Definizione
 
 I siliconi (polisilossani) sono polimeri macromolecolari caratterizzati da legami
@@ -815,11 +853,22 @@ Sostanze ammesse
 
 dalle sostanze menzionate negli elenchi degli allegati 2 e 9 e nelle condizioni ivi
 previste.
-2 Sono ammessi anche i sali (compresi i sali doppi e i sali acidi) di alluminio, ammonio, bario, calcio, cobalto, rame, ferro, litio, magnesio, manganese, potassio,
-sodio e zinco di acidi, fenoli o alcoli ammessi; la denominazione «acido/i di…, sale/i
-di...» compare nell’elenco quando gli acidi liberi non sono menzionati. In questi
-casi, il significato di «sali» è «sali di alluminio, ammonio, bario, calcio, cobalto,
-rame, ferro, litio, magnesio, manganese, potassio, sodio e zinco».
+2 Sono ammessi anche tutti i sali di alluminio, ammonio, bario, calcio, cobalto, ferro,
+litio, magnesio, manganese, potassio, rame, sodio e zinco degli acidi, dei fenoli o
+degli alcoli ammessi.17
+
+16
+17
+
+RS 817.022.31
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+13
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
 
 Sezione 12: Inchiostri per imballaggi
 Art. 33
@@ -857,16 +906,10 @@ contatto diretto con le derrate alimentari.
 
 ti, solventi, essiccativi nonché altri additivi e sono applicati sui materiali e sugli
 oggetti con un adeguato procedimento di stampa o verniciatura.
-13
-
-817.023.21
-
-Derrate alimentari e oggetti d’uso
-
 3 Nel loro stato finale gli strati di inchiostro per imballaggi sono costituiti da fini
+
 pellicole di inchiostro o di vernice di stampa essiccate o indurite sulla superficie dei
 materiali e degli oggetti.
-
 Art. 35
 
 Sostanze ammesse
@@ -874,13 +917,21 @@ Sostanze ammesse
 1 Gli inchiostri per imballaggi possono essere fabbricati soltanto con le sostanze
 
 menzionate negli allegati 2 e 10 e rispettando le condizioni ivi stabilite.
-2 Sono ammessi anche i sali (compresi i sali doppi e i sali acidi) di alluminio, am-
+2 Sono ammessi anche tutti i sali di alluminio, ammonio, bario, calcio, cobalto, ferro,
 
-monio, bario, calcio, cobalto, rame, ferro, litio, magnesio, manganese, potassio,
-sodio e zinco di acidi, fenoli o alcoli ammessi; la denominazione «acido/i di…, sale/i
-di...» compare nell’elenco quando gli acidi liberi non sono menzionati. In questi
-casi, il significato di «sali» è «sali di alluminio, ammonio, bario, calcio, cobalto,
-rame, ferro, litio, magnesio, manganese, potassio, sodio e zinco».
+litio, magnesio, manganese, potassio, rame, sodio e zinco degli acidi, dei fenoli o
+degli alcoli ammessi.18
+
+18
+
+14
+
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+O sui materiali e gli oggetti
+
+817.023.21
 
 Sezione 13: Materiali e oggetti attivi e intelligenti
 Art. 36
@@ -888,9 +939,6 @@ Art. 36
 Definizioni
 
 Si intende per:
-
-14
-
 a.
 
 materiali e oggetti attivi: materiali e oggetti destinati a prolungare la durata
@@ -920,17 +968,16 @@ dagli oggetti attivi rilascianti nelle o sulle derrate alimentari confezionate o
 nell’ambiente delle derrate alimentari e che svolgono una funzione in tali
 derrate.
 
-O sui materiali e gli oggetti
-
 Art. 37
-
-817.023.21
 
 Requisiti dei materiali e degli oggetti attivi
 
 1 Nei componenti di materiali e oggetti attivi e intelligenti possono essere utilizzate
 
 soltanto le seguenti sostanze:
+
+19
+
 a.
 
 gli additivi ammessi per la fabbricazione di derrate alimentari;
@@ -948,10 +995,19 @@ da queste derrate da una barriera funzionale, purché la loro migrazione non
 sia rilevabile e non appartengano a nessuna delle seguenti categorie:
 1. sostanze classificate come «mutagene», «cancerogene» o «tossiche per
 la riproduzione» (sostanze CMR) di categoria 1A, 1B o 2 ai sensi
-dell’allegato 2 numero 1 OPChim8,
+dell’allegato 2 numero 1 OPChim19,
 2. sostanze prodotte intenzionalmente in nanoforma.
+RS 813.11
 
-2 I materiali e gli oggetti attivi possono modificare la composizione o le caratteristiche organolettiche delle derrate alimentari solo in maniera tale che, anche dopo la
+15
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
+
+2 I materiali e gli oggetti attivi possono modificare la composizione o le caratteristi-
+
+che organolettiche delle derrate alimentari solo in maniera tale che, anche dopo la
 modifica, le derrate alimentari siano ancora conformi alla legislazione applicabile
 alle derrate alimentari.
 3 La quantità di sostanza attiva rilasciata non è computata nel valore della migrazio-
@@ -968,8 +1024,9 @@ Etichettatura
 che la loro funzione e la loro destinazione d’uso siano definite chiaramente.
 2 Le sostanze attive rilasciate sono considerate ingredienti ai sensi dell’ordinanza del
 
-DFI del 16 dicembre 20169 relativa alle informazioni sulle derrate alimentari (OID)
+DFI del 16 dicembre 201620 relativa alle informazioni sulle derrate alimentari (OID)
 e sono soggette alle disposizioni dellʼOID.
+
 3 Qualora diano l’impressione di essere commestibili, i materiali e gli oggetti attivi e
 
 intelligenti o le parti di essi devono recare, affinché il consumatore possa individuare
@@ -983,23 +1040,10 @@ b.
 sempre che tecnicamente possibile, il simbolo riprodotto nell’allegato 11.
 
 4 Le informazioni di cui al capoverso 3 devono essere ben visibili, chiaramente
-
 leggibili e indelebili. Devono essere stampate in un corpo di caratteri la cui altezza
 x, come definita nell’allegato 3 OID, sia uguale o superiore a 3 mm.
 
-8
-9
-
-RS 813.11
-
-RS 817.022.16
-
-15
-
-817.023.21
 Art. 39
-
-Derrate alimentari e oggetti d’uso
 
 Dichiarazione di conformità
 
@@ -1009,8 +1053,8 @@ zione scritta deve accompagnare i materiali e gli oggetti attivi e intelligenti,
 destinati alla fabbricazione di tali materiali e oggetti e le sostanze destinate alla
 fabbricazione dei componenti.
 2 La dichiarazione scritta di cui al capoverso 1 è emessa dalla persona responsabile e
-
 contiene le informazioni previste nell’allegato 12.
+
 Art. 40
 
 Documentazione
@@ -1020,12 +1064,51 @@ Documentazione
 un’adeguata documentazione dalla quale risulta che i materiali e gli oggetti attivi e
 intelligenti, nonché i componenti destinati alla fabbricazione di tali materiali e
 oggetti, sono conformi ai requisiti della presente sezione.
-2 La
-
-documentazione deve contenere informazioni concernenti l’adeguatezza e
+2 La documentazione deve contenere informazioni concernenti l’adeguatezza e
 l’efficacia dei materiali e degli oggetti attivi e intelligenti, le condizioni e i risultati
+20
+
+16
+
+RS 817.022.16
+
+O sui materiali e gli oggetti
+
+817.023.21
+
 delle prove, dei calcoli o delle altre analisi, nonché le prove della sicurezza o le
 argomentazioni a dimostrazione della conformità.
+
+Sezione 13a:21 Vernici e rivestimenti
+Art. 40a
+
+Definizione
+
+Le vernici e i rivestimenti sono materiali finiti, preparati essenzialmente a partire da
+materiali organici che sono applicati su un substrato sotto forma di pellicola per
+creare uno strato protettivo non autoportante o per conferire al substrato determinate
+proprietà tecniche.
+Art. 40b
+
+Requisiti
+
+1 Le vernici e i rivestimenti sono soggetti ai requisiti dell’allegato 13. Sono valutati
+
+secondo le regole di cui all’allegato 4.
+2 Nelle fasi della commercializzazione diverse dalla vendita al dettaglio, i materiali e
+
+gli oggetti verniciati o rivestiti devono essere accompagnati da una dichiarazione
+scritta di conformità contenente le informazioni di cui all’allegato 14.
+3 Si redige una nuova versione della dichiarazione di conformità per rispecchiare
+
+qualsiasi cambiamento dei livelli di migrazione dalla vernice o dal rivestimento
+applicati ai materiali e agli oggetti.
+4 La persona responsabile fornisce la documentazione appropriata che dimostra il
+
+rispetto della dichiarazione di conformità. Questa documentazione deve essere
+fornita non oltre dieci giorni dalla ricezione della domanda. Essa indica le condizioni
+e i risultati delle prove, dei calcoli, compresa la modellizzazione, e delle altre analisi,
+e contiene le prove della sicurezza o le argomentazioni che ne dimostrano la conformità.
 
 Sezione 14: Aggiornamento degli allegati
 Art. 41
@@ -1035,12 +1118,20 @@ dei più importanti partner commerciali della Svizzera.
 3 Chiunque può chiedere all’USAV che negli allegati sia inserita una nuova sostan-
 
 za.
-4 L’annuncio
 
-di una nuova sostanza deve essere accompagnato da un fascicolo
+21
+
+Introdotta dal n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+17
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
+
+4 L’annuncio di una nuova sostanza deve essere accompagnato da un fascicolo
 comprendente in particolare:
-
-16
 
 a.
 
@@ -1069,16 +1160,12 @@ f.
 la tossicologia della sostanza nonché dei relativi prodotti di degradazione e
 impurità.
 
-O sui materiali e gli oggetti
-
-817.023.21
-
 Sezione 15: Disposizioni finali
 Art. 42
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 23 novembre 200510 sui materiali e gli oggetti è abrogata.
+L’ordinanza del DFI del 23 novembre 200522 sui materiali e gli oggetti è abrogata.
 Art. 43
 
 Disposizioni transitorie
@@ -1087,8 +1174,8 @@ Disposizioni transitorie
 
 95 ODerr.
 2 Le autorizzazioni di cui all’articolo 10 dell’ordinanza del DFI del 23 novembre
+200523 sui materiali e gli oggetti restano valide:
 
-200511 sui materiali e gli oggetti restano valide:
 a.
 
 per le autorizzazioni concesse a un’impresa che possiede un sito di produzione in Svizzera; le autorizzazioni ricevono un numero conformemente
@@ -1103,19 +1190,43 @@ per le autorizzazioni concesse dallʼUSAV a imprese e siti di produzione situati
 disposizione transitoria relativa all’uso del bisfenolo A conformemente
 all’allegato 2 per la fabbricazione di biberon in policarbonato è valida per un anno
 dallʼentrata in vigore della presente ordinanza.
+
+22
+23
+
+18
+
+[RU 2005 6363, 2006 4989, 2008 1061 6047, 2010 977, 2013 899]
+RU 2005 6363
+
+O sui materiali e gli oggetti
+
+Art. 43a24
+
+817.023.21
+
+Disposizioni transitorie della modifica del 23 ottobre 2019
+
+1 I materiali e gli oggetti non conformi ai requisiti dell’allegato 13 numero 2 della
+
+modifica del 23 ottobre 2019 possono essere importati, fabbricati, caratterizzati e
+consegnati ai consumatori secondo il diritto anteriore fino al 31 maggio 2020.
+2 Gli materiali e oggetti non conformi agli altri requisiti della modifica del 23 ottobre
+
+2019 possono essere importati, fabbricati e caratterizzati secondo il diritto anteriore
+fino al 30 novembre 2020. Possono essere consegnati ai consumatori fino a esaurimento delle scorte.
 Art. 44
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-10
-11
+24
 
-[RU 2005 6363, 2006 4989, 2008 1061 6047, 2010 977, 2013 899]
-RU 2005 6363
+Introdotto dal n. I dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
 
-17
+19
 
 817.023.21
 
@@ -1127,31 +1238,35 @@ Allegato 1
 Simbolo riportato sui materiali e sugli oggetti, indicante l’uso al
 quale sono destinati
 
-18
+20
 
 O sui materiali e gli oggetti
 
 817.023.21
 
-Allegato 2
-(art. 11 cpv. 1, 2 lett. g e 4, 13 cpv. 1, 14 cpv. 1 lett. b, 24 cpv. 3, 32 cpv. 1 e 35
-cpv. 1)
+Allegato 225
+(art. 11 cpv. 1, 2 lett. g, e 4, 13 cpv. 1, 14 cpv. 1 lett. b, 24 cpv. 3,
+32 cpv. 1, 35 cpv. 1 e 43 cpv. 3)
 
-Elenco delle sostanze autorizzate per la produzione di strati di
-plastica di materiali e oggetti di plastica, requisiti in merito12
+Elenco delle sostanze ammesse per la produzione di strati
+di plastica di materiali e oggetti di plastica, requisiti in merito26
 
-12
+25
+26
 
-Non pubblicato nella RU. L’elenco può essere ottenuto presso l’USAV, 3003 Berna, ed è
-pubblicato sul relativo sito Internet al seguente indirizzo: www.blv.admin.ch/imballaggi
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+L’elenco non è pubblicato né nella RU, né nella RS. Può essere ottenuto presso l’USAV,
+Schwarzenburgstrasse 155, 3003 Berna. Può anche essere consultato su sito Internet al
+seguente indirizzo: www.blv.admin.ch > Oggetti d’uso > Imballaggi
 
-19
+21
 
 817.023.21
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 3
+Allegato 327
 (art. 15 cpv. 2)
 
 Dichiarazione di conformità dei materiali e degli oggetti di
@@ -1159,9 +1274,10 @@ plastica
 La dichiarazione scritta di cui all’articolo 15 capoverso 2 deve contenere le seguenti
 informazioni:
 
-13
+27
+28
 
-20
+22
 
 a.
 
@@ -1193,7 +1309,7 @@ g.
 
 informazioni adeguate circa le sostanze soggette a restrizioni nelle derrate
 alimentari, ottenute da dati sperimentali o da calcoli teorici sui rispettivi livelli di migrazione specifica e, allʼoccorrenza, criteri di purezza secondo
-l’OAdd13, così da consentire agli utilizzatori di detti materiali od oggetti di
+l’OAdd28, così da consentire agli utilizzatori di detti materiali od oggetti di
 rispettare le disposizioni pertinenti applicabili alle derrate alimentari;
 
 h.
@@ -1201,21 +1317,22 @@ h.
 le specifiche relative all’uso del materiale o dell’oggetto, quali:
 1. i tipi di derrate alimentari con cui è destinato a entrare in contatto,
 2. la durata e la temperatura di trattamento e immagazzinamento a contatto con la derrata alimentare,
-3. il rapporto tra la superficie a contatto con la derrata alimentare e il
-volume utilizzato per determinare la conformità del materiale o dell’oggetto;
+3. il rapporto massimo tra il volume e la superficie a contatto con la derrata alimentare, in base al quale è stata verificata la conformità secondo i
+numeri 2.1 e 2.2 dell’allegato 4 o a informazioni equivalenti;
 
 i.
 
 in caso di utilizzo di una barriera funzionale in un materiale o in un oggetto
 multistrato, la conferma che il materiale o lʼoggetto è conforme alle prescrizioni di cui all’articolo 14.
-
+Aggiornato dal n. II cpv. 3 dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
 RS 817.022.31
 
 817.023.21
 
 O sui materiali e gli oggetti
 
-Allegato 4
+Allegato 429
 (art. 15 cpv. 2)
 
 Regole per la valutazione della conformità ai limiti di migrazione
@@ -1226,123 +1343,101 @@ dei materiali e degli oggetti di plastica
 Simulanti alimentari
 Elenco dei simulanti alimentari
 
-Per la dimostrazione di conformità di materiali e oggetti di plastica non ancora
-venuti a contatto con le derrate alimentari si assegnano i simulanti alimentari elencati nella tabella 1.
-Tabella 1
-
-Simulanti alimentari
-
+Per la dimostrazione di conformità di materiali e oggetti di materia plastica non
+ancora venuti a contatto con le derrate alimentari si assegnano i simulanti alimentari
+elencati nella tabella 1.
+Tabella 1 Simulanti alimentari
 Simulante alimentare
 
 Abbreviazione
 
 Etanolo 10 % (v/v)
-Acido acetico 3 % (v/v)
+
+Simulante A
+
+Acido acetico 3 % (m/v)
+
+Simulante B
+
 Etanolo 20 % (v/v)
+
+Simulante C
+
 Etanolo 50 % (v/v)
-Olio vegetale (*)
+
+Simulante D1
+
+Qualunque olio vegetale contenente meno dell’1 %
+di sostanza insaponificabile
+
+Simulante D2
+
 Poli(ossido di 2,6-difenil-p-fenilene), dimensioni delle
 particelle 60–80 mesh, dimensioni dei pori 200 nm
 
-Simulante A
-Simulante B
-Simulante C
-Simulante D1
-Simulante D2
 Simulante E
-
-(*) Qualunque olio vegetale con una distribuzione di acidi grassi di:
-N. di atomi di carbonio nella catena di acidi grassi:
-n. di insaturazione
-
-6-12
-
-14
-
-16
-
-18:0
-
-18:1
-
-18:2
-
-18:3
-
-Gamma di composizione degli acidi grassi espressa in
-percentuale (m/m) di metilestere per gascromatografia
-
-<1
-
-<1
-
-1,5–2
-
-<7
-
-15–85 5–70
-
-< 1,5
 
 1.2
 
 Assegnazione generale di simulanti per le derrate alimentari
 
-I simulanti alimentari A, B e C sono assegnati per le derrate alimentari che hanno un
+I simulanti alimentari A, B e C sono assegnati per le derrate alimentari che hanno
 carattere idrofilo e sono in grado di estrarre sostanze idrofile. Il simulante alimentare
-B è utilizzato per le derrate alimentari il cui pH è inferiore a 4,5. Il simulante alimentare C va utilizzato per le derrate alimentari alcoliche il cui contenuto di alcol è
-inferiore o uguale a 20 per cento e per le derrate alimentari che contengono una
+B è utilizzato per le derrate alimentari il cui pH è inferiore a 4,5. Il simulante alimentare C è utilizzato per le derrate alimentari alcoliche il cui contenuto di alcol è
+inferiore o uguale al 20 per cento e per le derrate alimentari che contengono una
 quantità significativa di ingredienti organici che li rendono più lipofili.
-I simulanti alimentari D1 e D2 sono designati per le derrate alimentari che hanno un
-carattere lipofilo e sono in grado di estrarre sostanze lipofile. Il simulante alimentare
-D1 è utilizzato per le derrate alimentari alcolici il cui contenuto alcolico è superiore
-a 20 per cento e per le emulsioni del tipo olio in acqua. Il simulante D2 è utilizzato
-per le derrate alimentari che contengono grassi liberi nella superficie.
-Il simulante alimentare E è assegnato per le prove di migrazione specifica nelle
-derrate alimentari secche.
-21
+I simulanti alimentari D1 e D2 sono designati per le derrate alimentari che hanno
+carattere lipofilico e sono in grado di estrarre sostanze lipofile. Il simulante alimentare D1 è utilizzato per le derrate alimentari alcoliche il cui contenuto alcolico è
+superiore al 20 per cento e per le emulsioni di olio in acqua. Il simulante D2 è utilizzato per le derrate alimentari che contengono grassi liberi in superficie. Un alimento
+non grasso è una derrata alimentare per la quale la tabella 2 prevede, per le prove di
+migrazione, solo simulanti alimentari diversi dai simulanti D1 o D2.
+29
+
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+23
 
 817.023.21
 
-1.3
-
 Derrate alimentari e oggetti d’uso
+
+Il simulante alimentare E è assegnato per le prove di migrazione specifica nelle
+derrate alimentari secche.
+
+1.3
 
 Assegnazione specifica dei simulanti alimentari per le derrate
 alimentari in vista delle prove di migrazione di materiali e
 oggetti non ancora venuti a contatto con le derrate alimentari
 
 Per le prove di migrazione da materiali e oggetti non ancora venuti a contatto con le
-derrate alimentari, vengono scelti i simulanti alimentari corrispondenti a una determinata categoria alimentare secondo quanto indicato nella tabella 2 qui appresso.
-Per le prove di migrazione globale da materiali e oggetti destinati a entrare in contatto con diverse categorie alimentari o con una combinazione di categorie alimentari,
-si applica l’assegnazione del simulante alimentare di cui al numero 1.4.
+derrate alimentari, sono scelti i simulanti alimentari corrispondenti a una determinata
+categoria di derrate alimentari secondo quanto indicato nella tabella 2 qui appresso.
+Per le prove di migrazione da materiali e oggetti destinati a entrare in contatto con
+derrate alimentari che non figurano nella successiva tabella 2 o con una combinazione di derrate alimentari, si applicano le assegnazioni generali dei simulanti alimentari di cui al numero 1.2 per le prove di migrazione specifica e le assegnazioni
+dei simulanti alimentari di cui al numero 1.4 per le prove di migrazione globale.
 La tabella 2 contiene le seguenti informazioni:
-Colonna 1:
-
-N. di riferimento: numero di riferimento della categoria alimentare.
-
-Colonna 2:
-
-Descrizione della derrata alimentare: descrizione delle derrate alimentari comprese nella categoria alimentare.
-
-Colonna 3:
-
-Simulante alimentare: sottocolonne per ciascuno dei simulanti alimentari.
-
+Colonna 1: N. di riferimento: numero di riferimento della categoria di derrate
+alimentari.
+Colonna 2: Descrizione della derrata alimentare: descrizione delle derrate alimentari comprese nella categoria di derrate alimentari.
+Colonna 3: Simulante alimentare: sottocolonne per ciascuno dei simulanti alimentari.
 Il simulante alimentare la cui sottocolonna della colonna 3 contiene una croce (X) è
 utilizzato per le prove di migrazione di materiali e oggetti non ancora venuti a contatto con derrate alimentari.
-Quando per una categoria alimentare la croce nella sottocolonna D2 è seguita da una
-barra obliqua e da un numero, il risultato della prova di migrazione va diviso per tale
-numero prima di procedere al confronto tra il risultato e il limite di migrazione. Il
-numero corrisponde al coefficiente di correzione di cui al numero 2.5.2.
-Per la categoria alimentare 01.04 è opportuno sostituire il simulante alimentare D2
-con etanolo al 95 per cento.
-Quando per una categoria alimentare la croce nella sottocolonna B è seguita da (*),
-la prova nel simulante B può essere omessa se il pH della derrata alimentare è superiore a 4,5.
-Quando per una categoria alimentare la croce nella sottocolonna D2 è seguita da
-(**), la prova nel simulatore alimentare D2 può essere omessa se è possibile dimostrare tramite un’altra prova adeguata che non c’è alcun contatto fra derrate alimentari grasse e il materiale di plastica destinato al contatto con le derrate alimentari.
+Quando per una categoria di derrate alimentari la croce nella sottocolonna D2 o E è
+seguita da una barra obliqua e da un numero, il risultato della prova di migrazione
+deve essere corretto dividendolo per tale numero. Il risultato della prova corretto
+deve quindi essere confrontato con il limite di migrazione per stabilire la conformità.
+I risultati delle prove per le sostanze che non migrano in quantità rilevabile non sono
+corretti in questo modo.
+Per la categoria di derrate alimentari 01.04 è opportuno sostituire il simulante alimentare D2 con etanolo al 95 per cento.
+Quando per una categoria di derrate alimentari la croce nella sottocolonna B è seguita da (*), la prova nel simulante B può essere omessa se il pH della derrata alimentare è superiore a 4,5.
+Quando per una categoria di derrate alimentari la croce nella sottocolonna D2 è
+seguita da (**), la prova nel simulante alimentare D2 può essere omessa se è possibile dimostrare, mediante una prova adeguata, che non c’è alcun contatto fra derrate
+alimentari grasse e il materiale di materia plastica destinato a entrare in contatto con
+le derrate alimentari.
 
-22
+24
 
 817.023.21
 
@@ -1356,24 +1451,72 @@ Assegnazione di simulanti per le derrate alimentari
 
 2
 
+3
+
 N. di
 riferimento
 
 Descrizione della derrata alimentare
 
+Simulanti alimentari
+
 01
-
-Bevande
-
 01.01
 
+Bevande
 Bevande non alcoliche o bevande con
 gradazione alcolica inferiore a 6 % vol:
 A. Bevande limpide:
+Acque, sidri, succhi filtrati di frutta
+o di ortaggi semplici o concentrati,
+nettari di frutta, limonate, sciroppi,
+bitter, infusi vegetali, caffè, tè, birre,
+bevande analcoliche, energetiche e
+simili, acqua aromatizzata, estratto
+di caffè liquido
+B. Bevande torbide:
+Succhi, nettari e bevande analcoliche
+contenenti polpa di frutta, mosti
+contenenti polpa di frutta, cioccolato
+liquido
+Bevande con gradazione alcolica
+compresa fra 6 % e 20 % vol.
+Bevande con gradazione alcolica
+superiore al 20 % e creme di liquori
+Altri: alcol etilico non denaturato
 
-3
-Simulanti alimentari
+01.02
+01.03
+01.04
+02
+02.01
+02.02
+02.03
+02.04
+02.05
+
+02.06
+
 A
+
+Cereali, derivati dei cereali, prodotti
+della biscotteria, della panetteria e
+della pasticceria
+Amidi e fecole
+Cereali allo stato originario, in fiocchi,
+soffiati (compresi pop corn, corn flakes
+e simili)
+Farine di cereali e semole
+Paste secche: ad esempio maccheroni,
+spaghetti e prodotti simili e paste
+fresche
+Prodotti della panetteria secca, della
+biscotteria e della pasticceria secca:
+A. aventi sostanze grasse in superficie
+B. altri
+Prodotti della panetteria e della pasticceria fresca:
+A. aventi sostanze grasse in superficie
+B. altri
 
 B
 
@@ -1389,205 +1532,143 @@ D2
 
 E
 
-Acque, sidri, succhi filtrati di frutta o
-di ortaggi semplici o concentrati,
-nettari di frutta, limonate, sciroppi,
-bitter, infusi vegetali, caffè, tè, birre,
-bevande analcoliche, energetiche e
-simili, acqua aromatizzata, estratto di
-caffè liquido
-B. Bevande torbide:
+X
 
 X(*)
 
 X
-
-Succhi, nettari e bevande analcoliche
-contenenti polpa di frutta, mosti
-contenenti polpa di frutta, cioccolato
-liquido
-01.02
-
-Bevande con gradazione alcolica
-compresa fra 6 % e 20 % vol.
-
-01.03
-
-Bevande con gradazione alcolica
-superiore al 20 % vol. e creme di
-liquori
-
-01.04
-
-Altri: alcol etilico non denaturato
-
-02
-
-Cereali, derivati dei cereali, prodotti
-della biscotteria, della panetteria e
-della pasticceria
-
-02.01
-
-Amidi e fecole
-
 X
-
-02.02
-
-Cereali allo stato originario, in fiocchi,
-soffiati (compresi pop corn, corn flakes
-e simili)
-
-X
-
-02.03
-
-Farine di cereali e semole
-
-X
-
-02.04
-
-Paste secche: ad esempio maccheroni,
-spaghetti e prodotti simili e paste
-fresche
-
-X
-
-02.05
-
-Prodotti della panetteria secca, della
-biscotteria e della pasticceria secca:
-A. aventi sostanze grasse in superficie
-B. altri
-
-X
-X
-
 X(*)
 
 D2: Sostituto: etanolo
 al 95 %
 
+X
+X
+X
+X
+
 X/3
 X
 
-23
+X/3
+X
+
+25
 
 817.023.21
+
+Derrate alimentari e oggetti d’uso
 
 1
 
 2
+
+3
 
 N. di
 riferimento
 
 Descrizione della derrata alimentare
 
-02.06
-
-Derrate alimentari e oggetti d’uso
-
-3
 Simulanti alimentari
-A
 
-B
-
-C
-
-D1
-
-D2
-
-A. aventi sostanze grasse in superficie
-
-X/3
-
-B. altri
 03
 
 Cioccolato, zucchero e loro derivati
 Dolciumi
-
-03.01
-
-Cioccolato, prodotti rivestiti di cioccolato, succedanei e prodotti rivestiti di
-succedanei
-
-03.02
-
+Cioccolato, prodotti rivestiti
+di cioccolato, succedanei e prodotti
+rivestiti di succedanei
 Dolciumi:
-
-03.03
-
-X
-
-X/3
-
 A. in forma solida:
-I. aventi sostanze grasse in superficie
+I. aventi sostanze grasse
+in superficie
 II. altri
-
-X/3
-
 B. in forma di pasta
-I. aventi sostanze grasse in superficie
+I. aventi sostanze grasse
+in superficie
 II. umidi
-
-X/2
-
-X
-
-X
-
 Zuccheri e prodotti a base di zuccheri
 A. in forma solida: in cristalli o
 polvere
 B. melassa, sciroppi di zucchero,
 miele e simili
 
+03.01
+03.02
+
+03.03
+
 04
-
-Frutta, ortaggi e loro derivati
-
 04.01
-
-Frutta intera, fresca o refrigerata, non
-pelata
 
 04.02
 
-Frutta trasformata
+04.03
 
-X
-X
+04.04
 
-A. frutta secca o disidratata, intera o a
-pezzi, o sotto forma di farina o polvere
+26
+
+A
+
+Frutta, ortaggi e loro derivati
+Frutta, fresca o refrigerata:
+A. non pelata e non a pezzi
+B. pelata e/o a pezzi
+Frutta trasformata:
+A. frutta secca o disidratata, intera
+o a pezzi, o sotto forma di farina
+o polvere
 B. frutta sotto forma di purea, conserva o pasta o nel suo stesso succo o
 sciroppo di zucchero (marmellate,
 composta e prodotti similari)
-
-X
-
-X(*)
-
-X
-
 C. frutta conservata in un mezzo
 liquido:
 I. in mezzo oleoso
 II. in mezzo alcolico
+Frutta in guscio (arachidi, castagne,
+mandorle, nocciole, noci, pinoli e
+simili):
+A. sbucciata, secca, in fiocchi o in
+polvere
+B. sbucciata e tostata
+C. in forma di pasta o di crema
+Ortaggi interi, freschi o refrigerati:
 
-24
+B
+
+C
+
+D1
+
+D2
 
 E
 
-Prodotti della panetteria e della pasticceria fresca:
+X/3
 
+X/3
+X
+X/2
+X
+X
+X
+
+X/10
+X
+
+X(*)
+X
+X(*)
+
+X
+
+X
+X
+
+X
 X
 X
 
@@ -1599,54 +1680,56 @@ O sui materiali e gli oggetti
 
 2
 
+3
+
 N. di
 riferimento
 
 Descrizione della derrata alimentare
 
-04.03
-
-3
+Simulanti alimentari
 
 04.05
 
+05
+05.01
+05.02
+06
+06.01
+
+06.02
+
+06.03
+
 A
+
+A. non pelati e non a pezzi
+B. pelati e/o a pezzi
+Ortaggi trasformati:
+A. ortaggi secchi o disidratati, interi
+o a pezzi, sotto forma di farina
+o polvere
+B. ortaggi sotto forma di purea,
+conserva, pasta o nel loro stesso
+succo (compresi sott’aceto e
+in salamoia)
+C. ortaggi conservati:
+I. in mezzo oleoso
+II. in mezzo alcolico
 
 B
 
 C
 
-D1
-
 D2
 
-A. sbucciata, secca, in fiocchi o in
-polvere
+E
 
+X/10
 X
 
-B. sbucciata e tostata
-
+X(*)
 X
-X
-
-Ortaggi interi, freschi o refrigerati, non
-pelati
-Ortaggi trasformati:
-A. ortaggi secchi o disidratati, interi o
-a pezzi, sotto forma di farina o polvere
-B. ortaggi freschi, pelati o in pezzi
-
-X
-
-X
-
-C. ortaggi sotto forma di purea,
-conserva, pasta o nel loro stesso
-succo (compresi sott’aceto e in salamoia)
-D. ortaggi conservati:
-I. in mezzo oleoso
-
 X(*)
 
 X
@@ -1654,55 +1737,44 @@ X
 X
 
 X
-
-II. in mezzo alcolico
-
 X
 
-05
-
 Grassi e oli
-
-05.01
-
 Grassi e oli animali e vegetali, naturali
 o lavorati (compresi il burro di cacao,
 lo strutto, il burro fuso)
-
-X
-
-05.02
-
 Margarina, burro e altri grassi costituiti
 da emulsioni di acqua in olio
-
-X/2
-
-06
-
 Prodotti animali e uova
-
-06.01
-
 Pesci:
 A. freschi, refrigerati, trasformati,
-salati o affumicati, comprese le uova di pesce
+salati o affumicati, comprese
+le uova di pesce
 B. conserve di pesce:
 I. in mezzo oleoso
 II. in mezzo acquoso
+Crostacei e molluschi (comprese le
+ostriche, i mitili e le lumache)
+A. freschi nel loro carapace o nella
+loro conchiglia
+B. senza carapace o conchiglia,
+trasformati, conservati o cotti con il
+carapace o la conchiglia
+I. in mezzo oleoso
+II. in mezzo acquoso
+Carni di ogni specie zoologica
+(compresi i volatili e la selvaggina):
+A. fresche, refrigerate, salate,
+affumicate
+B. prodotti trasformati a base
+di carne (prosciutto, salame,
+pancetta, salsiccia e simili) o sotto
+forma di pasta o di crema
 
-06.02
+D1
 
-E
-
-Frutta in guscio (arachidi, castagne,
-mandorle, nocciole, noci, pinoli e
-simili):
-
-C. in forma di pasta o di crema
-04.04
-
-Simulanti alimentari
+X
+X/2
 
 X
 
@@ -1715,143 +1787,155 @@ X(*)
 
 X
 
-Crostacei e molluschi (comprese le
-ostriche, i mitili, le lumache)
+X(*)
 
-25
+X
+
+X
+
+X
+
+X
+
+X/4(**)
+
+X
+
+X/4(**)
+
+27
 
 817.023.21
+
+Derrate alimentari e oggetti d’uso
 
 1
 
 2
+
+3
 
 N. di
 riferimento
 
 Descrizione della derrata alimentare
 
-Derrate alimentari e oggetti d’uso
-
-3
 Simulanti alimentari
-A
-
-B
-
-C
-
-D1
-
-D2
-
-E
-
-A. freschi nella conchiglia
-B. senza conchiglia, trasformati,
-conservati o cotti con la conchiglia
-I. in mezzo oleoso
-
-X
-
-II. in mezzo acquoso
-06.03
 
 06.04
 
-X(*)
+06.05
 
-X
+07
+07.01
 
-Carni di ogni specie zoologica (compresi i volatili e la selvaggina)
-A. fresche, refrigerate, salate, affumicate
+07.02
+07.03
+07.04
 
-X
+08
+08.01
+08.02
 
-X/4(**)
+08.03
 
-B. prodotti trasformati a base di carne
-(prosciutto, salame, pancetta, salsicce e altri) o sotto forma di pasta
-o di crema
+28
 
-X
+A
 
-X/4(**)
-
-C. prodotti a base di carne marinata in
-mezzo oleoso
-
-X
-
-X
-
+C. prodotti a base di carne marinata
+in mezzo oleoso
 Conserve di carne:
 A. in mezzo grasso o oleoso
 B. in mezzo acquoso
-
-06.05
-
-X
-
-X
-
-X/3
-X(*)
-
-X
-
-Uova intere, tuorlo, albume
-A. in polvere o essiccati o congelati
-
-X
-
+Uova intere, tuorlo, albume:
+A. in polvere, essiccati o congelati
 B. liquidi e cotti
-07
-
 Prodotti lattiero-caseari
-
-07.01
-
-Latte
-
-X
-
+Latte:
 A. latte intero, parzialmente disidratato e parzialmente o totalmente
 scremato e bevande a base di latte
-
-X
-
-B. latte in polvere comprese le formule per lattanti (a base di latte
-intero in polvere)
-07.02
-
-X
-
-Latte fermentato, come yogurt, latticello e prodotti analoghi
-
-X(*)
-
-X
-
-07.03
-
-Crema e crema acida
-
-X(*)
-
-X
-
-07.04
-
+B. latte in polvere comprese le formule per lattanti (a base di latte intero
+in polvere)
+Latte fermentato, come yogurt,
+latticello e prodotti analoghi
+Panna e panna acida
 Formaggi:
 A. interi, con crosta non commestibile
 B. formaggi naturali senza crosta o
 con crosta commestibile (gouda,
+camembert e simili) e formaggi a
+pasta filante
+C. formaggi trasformati (formaggi
+molli, cottage cheese e simili)
+D. formaggi conservati:
+I. in mezzo oleoso
+II. in mezzo acquoso (feta,
+mozzarella e simili)
+Prodotti vari
+Aceto
+Derrate alimentari fritte o arrostite:
+A. patate fritte, frittelle e simili
+B. di origine animale
+Preparazioni per zuppe, minestre,
+brodi o salse (estratti, concentrati);
+preparazioni alimentari composte
+omogeneizzate, piatti pronti, compresi
+lievito e agenti lievitanti:
 
-26
+B
+
+C
+
+D1
 
 X
+
+D2
+
+E
+
+X
+
+X
+
+X/3
+X(*)
+
+X
+X
+X
+
+X
+X
+X(*)
+
+X
+
+X(*)
+
+X
+X
 X/3(**)
+
+X(*)
+
+X
+
+X(*)
+
+X
+
+X
+
+X
+
+X
+X
+X
+
+X/5
+X/4
 
 817.023.21
 
@@ -1861,105 +1945,41 @@ O sui materiali e gli oggetti
 
 2
 
+3
+
 N. di
 riferimento
-
-3
 
 Descrizione della derrata alimentare
 
 Simulanti alimentari
+
+08.04
+
+08.05
+08.06
+
+08.07
+08.08
+
+08.09
+08.10
+08.11
+
+08.12
+08.13
+08.14
+
+08.15
+
 A
 
-B
-
-C
-
-D1
-
-D2
-
-E
-
-camembert e simili) e formaggi a
-pasta filante
-C. formaggi trasformati (formaggi
-molli, cottage cheese e simili)
-
-X(*)
-
-X
-
-X(*)
-
-X
-
-08
-
-II. in mezzo acquoso (feta, mozzarella e simili)
-Prodotti vari
-
-08.01
-
-Aceto
-
-X
-
-08.02
-
-Derrate alimentari fritte o arrostite:
-
-D. formaggi conservati:
-I. in mezzo oleoso
-
-08.03
-
-X
-
-X
-
-A. patate fritte, frittelle e simili
-
-X
-
-X/5
-
-B. di origine animale
-
-X
-
-X/4
-
-Preparazioni per zuppe, minestre, brodi
-o salse (estratti, concentrati); preparazioni alimentari composte omogeneizzate, piatti pronti, compresi lievito e
-agenti lievitanti:
 A. in polvere o secchi:
 I. dal carattere grasso
-
-X/5
-
 II. altri
 B. in qualsiasi altra forma:
 I. dal carattere grasso
-
-X
-X
-
 II. altri
-08.04
-
-X(*)
-
-X/3
-
-X(*)
-
-X
-
-X(*)
-
-X
-
 Salse:
 A. dal carattere acquoso
 B. dal carattere grasso, ad esempio
@@ -1967,50 +1987,37 @@ maionese, salse derivate dalla
 maionese, salse per insalate e altre
 emulsioni olio/acqua, ad esempio
 salse a base di noce di cocco
-
-X
-
-X(*)
-
-X
-
-08.05
-
 Mostarde (a eccezione di quelle in
 polvere comprese nella voce 08.14)
-
-X
-
-X(*)
-
-X/3(**)
-
-08.06
-
-Panini, tartine, pane tostato, pizza e
-simili contenenti ogni genere di derrate
+Tartine, panini, toast, pizza e simili
+contenenti ogni genere di derrate
 alimentari
-
-27
-
-817.023.21
-
-1
-
-2
-
-N. di
-riferimento
-
-Descrizione della derrata alimentare
-
 A. aventi sostanze grasse in superficie
-
-Derrate alimentari e oggetti d’uso
-
-3
-Simulanti alimentari
-A
+B. altri
+Gelati
+Derrate alimentari secche:
+A. aventi sostanze grasse in superficie
+B. altri
+Derrate alimentari congelate
+e surgelate
+Estratti concentrati con gradazione
+alcolica uguale o superiore a 6 % vol.
+Cacao:
+A. cacao in polvere, compreso cacao
+magro e cacao fortemente sgrassato
+B. pasta di cacao
+Caffè anche torrefatto o decaffeinato o
+solubile, surrogati del caffè in grani o
+in polvere
+Piante aromatiche e altre piante ad
+esempio camomilla, malva, menta, tè,
+tiglio e simili
+Spezie e aromi allo stato naturale, ad
+esempio cannella, chiodi di garofano,
+mostarda in polvere, pepe, vaniglia,
+zafferano, sale e simili
+Spezie e aromi in un mezzo oleoso, ad
+esempio pesto, pasta di curry
 
 B
 
@@ -2018,18 +2025,7 @@ C
 
 D1
 
-X
-
 D2
-
-B. altri
-08.07
-
-Gelati
-
-08.08
-
-Derrate alimentari secche:
 
 E
 
@@ -2037,102 +2033,108 @@ X/5
 X
 X
 
-A. aventi sostanze grasse in superficie
-
-X/5
-
-B. altri
-
-X
-
-08.09
-
-Derrate alimentari congelate e surgelate
-
-X
-
-08.10
-
-Estratti concentrati con gradazione
-alcolica uguale o superiore a 6 % vol.
-
-08.11
-
-Cacao:
-
+X(*)
 X(*)
 
 X
 
-A. cacao in polvere, compreso cacao
-magro e cacao fortemente sgrassato
-B. pasta di cacao
+X(*)
+X(*)
+
+X
+
+X(*)
+
+X/3
+X
+X
+X
+
+X/3(**)
+
+X
+
+X/5
+X
+X
+X/5
+X
+X
+X(*)
+
+X
 
 X
 X/3
-
-08.12
-
-Caffè anche torrefatto o decaffeinato o
-solubile, surrogati del caffè in grani o
-in polvere
+X
+X
+X
 
 X
 
-08.13
-
-Piante aromatiche e altre piante ad
-esempio camomilla, malva, menta, tè,
-tiglio e altre
-
-X
-
-08.14
-
-Spezie e aromi allo stato naturale, ad
-esempio cannella, chiodi di garofano,
-mostarda in polvere, pepe, vaniglia,
-zafferano, sale e altre
-
-X
-
-08.15
-
-Spezie e aromi in un mezzo oleoso, ad
-esempio pesto, pasta di curry
-
-1.4
-
-Assegnazione del simulante alimentare per la prova di
-migrazione globale
-
-X
-
-Per dimostrare la conformità al limite di migrazione globale per tutti i tipi di derrate
-alimentari, la prova si effettua in acqua distillata o in acqua di qualità equivalente o
-nei simulanti alimentari A, B e D2.
-Per dimostrare la conformità al limite di migrazione globale per tutti i tipi di derrate
-alimentari eccetto quelle acide, la prova si effettua in acqua distillata o in acqua di
-qualità equivalente o nei simulanti alimentari A e D2.
-
-28
-
-O sui materiali e gli oggetti
+29
 
 817.023.21
 
-Per dimostrare la conformità al limite di migrazione globale per tutti i tipi di derrate
-alimentari acquose e alcoliche e per i prodotti lattiero-caseari, la prova si effettua nel
-simulante alimentare D1.
-Per dimostrare la conformità al limite di migrazione globale per tutti i tipi di derrate
-alimentari acquose, acide e alcoliche e per i prodotti lattiero-caseari, la prova si
-effettua nei simulanti alimentari D1 e B.
-Per dimostrare la conformità al limite di migrazione globale per tutti i tipi di derrate
-alimentari acquose e alcoliche contenenti alcol fino al 20 per cento, la prova si
-effettua nel simulante alimentare C.
-Per dimostrare la conformità al limite di migrazione globale per tutti i tipi di derrate
-alimentari acquose, acide e alcoliche contenenti alcol fino al 20 per cento, la prova si
-effettua nei simulanti alimentari C e B.
+1.4
+
+Derrate alimentari e oggetti d’uso
+
+Assegnazione del simulante alimentare per la prova
+di migrazione globale
+
+I simulanti alimentari da utilizzare per le prove volte a dimostrare il rispetto del
+limite di migrazione globale sono selezionati conformemente alla tabella 3:
+Tabella 3
+Assegnazione dei simulanti alle derrate alimentari per dimostrare il rispetto
+del limite di migrazione globale
+Derrate alimentari interessate
+
+Simulanti alimentari nei quali devono essere eseguite
+le prove
+
+Tutti i tipi di derrate alimentari
+
+1) Acqua distillata o di qualità equivalente
+o simulante alimentare A;
+2) simulante alimentare B; e
+3) simulante alimentare D2
+1) Acqua distillata o di qualità equivalente
+o simulante alimentare A;
+2) simulante alimentare D2
+Simulante alimentare D1
+
+Tutti i tipi di derrate alimentari, tranne quelle
+acide
+Tutte le derrate alimentari acquose e alcoliche e
+tutti i prodotti lattiero-caseari con un pH ≥ 4,5
+Tutte le derrate alimentari acquose, acide
+e alcoliche e tutti i prodotti lattiero-caseari
+con un pH ≤ 4,5
+Tutte le derrate alimentari acquose e le derrate
+alimentari con gradazione alcolica fino al 20 %
+Tutte le derrate alimentari acquose e acide e le
+derrate alimentari con gradazione alcolica fino al
+20 %
+
+1.5
+
+Simulante alimentare D1 e
+simulante alimentare B
+Simulante alimentare C
+1) Simulante alimentare C; e
+2) simulante alimentare B.
+
+Deroga generale all’assegnazione di simulanti alimentari
+
+In deroga alle assegnazioni dei simulanti alimentari di cui ai numeri 1.2–1.4 del
+presente allegato, quando sono prescritte prove con più di un simulante alimentare,
+un unico simulante è sufficiente se, sulla base degli elementi di prova acquisiti
+ricorrendo a metodi scientifici generalmente riconosciuti, tale simulante alimentare
+risulta essere il più rigoroso per il particolare materiale o oggetto sottoposto a prova,
+nelle condizioni di durata e temperatura selezionate in conformità con i numeri 2.3 e
+2.4.2. In questo caso la base scientifica su cui si fonda tale deroga deve fare parte dei
+documenti richiesti in virtù dell’articolo 16.
 
 2
 
@@ -2141,23 +2143,31 @@ Prove di conformità
 Per le prove di conformità della migrazione da materiali e oggetti di plastica si
 applicano le seguenti regole generali.
 
+30
+
+O sui materiali e gli oggetti
+
 2.1
+
+817.023.21
 
 Espressione dei risultati delle prove di migrazione
 
-1. Ai fini della verifica della conformità, i valori della migrazione specifica sono
+Ai fini della verifica della conformità, i valori della migrazione specifica sono
 espressi in mg/kg sulla base dell’effettivo rapporto superficie/volume per l’uso
 previsto o prevedibile.
-2. In deroga al numero 1, il valore della migrazione è espresso in mg/kg sulla base
-di un rapporto superficie/volume pari a 6 dm2 per kg di derrata alimentare per quanto concerne:
+In deroga al paragrafo 1, il valore della migrazione è espresso in mg/kg sulla base di
+un rapporto superficie/volume pari a 6 dm2 per kg di derrata alimentare per quanto
+concerne:
 a.
 
 contenitori e altri oggetti contenenti o destinati a contenere una quantità inferiore a 500 ml o g o superiore a 10 l;
 
 b.
 
-materiali e oggetti per i quali, a causa della loro forma, non sia possibile valutare il rapporto tra la superficie di tali materiali od oggetti e la quantità di
-derrate alimentari a contatto con essi;
+materiali e oggetti per i quali, a causa della loro forma, non sia possibile
+valutare il rapporto tra la superficie di tali materiali od oggetti e la quantità
+di derrate alimentari a contatto con essi;
 
 c.
 
@@ -2167,34 +2177,24 @@ d.
 
 fogli e pellicole contenenti quantità inferiori a 500 ml o g o superiori a 10 l.
 
-Il presente numero non si applica ai materiali e agli oggetti di plastica destinati a
-entrare in contatto o già a contatto con derrate alimentari per lattanti e bambini
-piccoli così come definiti dall’ordinanza del DFI del 16 dicembre 201614 sulle
-derrate alimentari per le persone con particolari esigenze nutrizionali.
-3. In deroga al numero 1, per coperchi, guarnizioni, tappi e altri dispositivi di chiusura simili il valore di migrazione specifica è espresso in:
-
-14
-
-RS 817.022.104
-
-29
-
-817.023.21
-
-Derrate alimentari e oggetti d’uso
-
+Il paragrafo 2 non si applica ai materiali e agli oggetti di materia plastica destinati a
+entrare in contatto o già a contatto con derrate alimentari per lattanti e bambini nella
+prima infanzia ai sensi dell’ordinanza del DFI del 16 dicembre 201630 sulle derrate
+alimentari destinate alle persone con particolari esigenze nutrizionali.
+In deroga al paragrafo 1, per coperchi, guarnizioni, tappi e altri dispositivi di chiusura il valore di migrazione specifica è espresso in:
 a.
 
 mg/kg, sulla base del contenuto effettivo del contenitore al quale è destinata
-la chiusura, o in mg/dm2, sulla base della superficie di contatto totale del dispositivo di chiusura e del contenitore chiuso, se la destinazione dell’oggetto
-è nota, tenendo conto delle disposizioni di cui al numero 2;
+la chiusura, applicando la superficie di contatto totale del dispositivo di
+chiusura e del contenitore chiuso, se la destinazione dell’oggetto è nota,
+tenendo conto delle disposizioni di cui al numero 2;
 
 b.
 
 mg/oggetto se la destinazione dell’oggetto non è nota.
 
-4. Per coperchi, guarnizioni, tappi e altri dispositivi di chiusura simili il valore di
-migrazione globale è espresso in:
+Per coperchi, guarnizioni, tappi e altri dispositivi di chiusura il valore di migrazione
+globale è espresso in:
 a.
 
 mg/dm2, sulla base della superficie di contatto totale del dispositivo di chiusura e del contenitore chiuso, se la destinazione dell’oggetto è nota;
@@ -2205,34 +2205,49 @@ mg/oggetto se la destinazione dell’oggetto non è nota.
 
 2.2
 
-Norme per la valutazione della conformità ai limiti di
-migrazione
+Regole per la valutazione della conformità ai limiti
+di migrazione
 
-1. Per i materiali e gli oggetti non ancora a contatto con derrate alimentari, la verifica della conformità ai limiti di migrazione globale è effettuata sui simulanti alimentari A, B, C, D1 e D2 assegnati conformemente alle disposizioni del numero 2.3.
-2. Per i materiali e gli oggetti non ancora a contatto con derrate alimentari, lo screening della conformità ai limiti di migrazione globale può essere effettuato ricorrendo
-a metodi di screening conformemente alle norme di cui al numero 2.3.4. Se durante
-la procedura di screening un materiale o un oggetto risulta non rispettare il limite di
-migrazione, la non conformità deve essere confermata da una verifica conformemente al numero 1.
-3. Per i materiali e gli oggetti già a contatto con derrate alimentari, la verifica della
-conformità ai limiti di migrazione specifica è effettuata conformemente alle disposizioni del numero 2.4.1.
-4. Per i materiali e gli oggetti non ancora a contatto con derrate alimentari, la verifica della conformità ai limiti di migrazione specifica è effettuata su derrate o simulanti alimentari conformemente al numero 2.4.2.
-5. Per i materiali e gli oggetti non ancora a contatto con derrate alimentari, lo screening della conformità ai limiti di migrazione specifica può essere effettuato ricorrendo a metodi di screening conformemente al numero 2.4.2.2. Se durante la procedura
-di screening un materiale o un oggetto risulta non essere conforme ai limiti di migrazione, la non conformità deve essere confermata da una verifica secondo il numero 4.
-6. I risultati delle prove di migrazione specifica ottenuti nelle derrate alimentari
-prevalgono sui risultati ottenuti nei simulanti alimentari. I risultati delle prove di
-migrazione specifica ottenuti nei simulanti alimentari prevalgono sui risultati ottenuti con la procedura di screening.
-7. Prima di confrontare i risultati delle prove di migrazione specifica e globale con i
-limiti di migrazione, si applicano i fattori di correzione di cui al numero 2.5.
+Per i materiali e gli oggetti già a contatto con derrate alimentari, la verifica della
+conformità ai limiti di migrazione specifica è effettuata conformemente alle regole
+di cui al numero 2.4.1.
 
 30
 
+RS 817.022.104
+
+31
+
 817.023.21
 
-O sui materiali e gli oggetti
+Derrate alimentari e oggetti d’uso
+
+Per i materiali e gli oggetti non ancora a contatto con derrate alimentari, la verifica
+della conformità ai limiti di migrazione globale è effettuata sui simulanti alimentari
+indicati al numero 1 conformemente alle regole di cui al numero 2.3.
+Per i materiali e gli oggetti non ancora a contatto con derrate alimentari, può essere
+effettuato uno screening della conformità ai limiti di migrazione globale ricorrendo a
+diversi metodi conformemente alle regole di cui al numero 2.3.4. Se lo screening
+indica che un materiale o un oggetto non rispetta il limite di migrazione, la non
+conformità deve essere confermata da una verifica secondo il paragrafo 2.
+Per i materiali e gli oggetti non ancora a contatto con derrate alimentari, la verifica
+della conformità ai limiti di migrazione specifica è effettuata su derrate o simulanti
+alimentari indicati al numero 1 conformemente alle regole di cui al numero 2.4.2.
+Per i materiali e gli oggetti non ancora a contatto con derrate alimentari, può essere
+effettuato uno screening della conformità ai limiti di migrazione specifica ricorrendo
+a diversi metodi conformemente alle regole di cui al numero 2.4.2.2. Se lo screening
+indica che un materiale o un oggetto non rispetta i limiti di migrazione, la non conformità deve essere confermata da una verifica secondo il paragrafo 4.
+I risultati delle prove di migrazione specifica ottenuti nelle derrate alimentari prevalgono sui risultati ottenuti nei simulanti alimentari. I risultati delle prove di migrazione specifica ottenuti nei simulanti alimentari prevalgono sui risultati ottenuti mediante metodi di screening.
+Prima di confrontare i risultati delle prove di migrazione specifica e globale con i
+limiti di migrazione, si applicano i fattori di correzione di cui al numero 2.5 conformemente alle disposizioni in esso contenute.
+Riempimento a caldo: il riempimento di qualsiasi oggetto con una derrata alimentare
+a una temperatura non superiore a 100 °C al momento del riempimento, dopo di che
+la derrata alimentare si raffredda per raggiungere una temperatura uguale o inferiore
+a 50 °C entro 60 minuti oppure una temperatura di 30 °C entro 150 minuti.
 
 2.3
 
-Migrazione globale
+Prove di migrazione globale
 
 Le prove di migrazione globale sono effettuate alle condizioni standardizzate definite di seguito.
 
@@ -2241,424 +2256,554 @@ Le prove di migrazione globale sono effettuate alle condizioni standardizzate de
 Condizioni di prova standardizzate
 
 La prova di migrazione globale per i materiali e gli oggetti destinati a entrare in
-contatto con le derrate alimentari alle condizioni descritte nella tabella 3 colonna 3
-va effettuata per il tempo e la temperatura specificati nella colonna 2. La prova OM5
+contatto con le derrate alimentari alle condizioni descritte nella tabella 4 colonna 3 è
+effettuata per la durata e la temperatura specificate nella colonna 2. La prova OM5
 può essere effettuata per 2 ore a 100 °C (simulante D2) o a una temperatura di
-riflusso (simulante A, B, C, D1) o per 1 ora a 121 °C. Il simulante alimentare è
-scelto conformemente al numero 1.
+riflusso (simulanti A, B, C, D1) o per 1 ora a 121 °C. Il simulante alimentare è scelto
+conformemente al numero 1.
 Qualora si osservi che effettuando le prove nelle condizioni di contatto specificate
-nella tabella 3 i provini subiscono cambiamenti fisici o di altra natura che non si
-verificano nelle peggiori condizioni d’uso prevedibili del materiale o dell’oggetto in
-esame, è opportuno effettuare le prove di migrazione nelle peggiori condizioni d’uso
-prevedibili in cui detti cambiamenti fisici o di altra natura non si verificano.
-La prova OM7 comprende anche le condizioni di contatto con derrate alimentari
-descritte per OM1, OM2, OM3, OM4, OM5. Corrisponde alle condizioni peggiori
-per i simulanti alimentari delle derrate alimentari grasse a contatto con non poliolefine. Qualora sia tecnicamente impossibile svolgere la prova OM7 con il simulante
-D2, la prova può essere sostituita conformemente al numero 2.3.2.
-La prova OM6 comprende anche le condizioni di contatto con derrate alimentari
-descritte per OM1, OM2, OM3, OM4 e OM5. Corrisponde alle condizioni peggiori
-per i simulanti A, B e C a contatto con non poliolefine.
-La prova OM5 comprende anche le condizioni di contatto con derrate alimentari
-descritte per OM1, OM2, OM3, OM4. Corrisponde alle condizioni peggiori per tutti
-i simulanti alimentari a contatto con poliolefine.
-La prova OM2 comprende anche le condizioni di contatto con derrate alimentari
-descritte per OM1 e OM3.
-Tabella 3
-
-Condizioni di prova standardizzate
-
-N. prova
-
-Tempo di contatto in giorni [g] o ore [h] Condizioni di contatto previste con le derrate alimentari
-alla temperatura di contatto in [°C]
-
-OM1
-
-10 g a 20 °C
-
-OM2
-
-10 g a 40 °C
-
-Qualunque contatto con la derrata alimentare in condizioni di congelamento e refrigeramento
-Qualunque conservazione prolungata a
-temperatura ambiente o inferiore, compreso il riscaldamento fino a 70 °C per una
-durata fino a 2 ore o il riscaldamento fino a
-100 °C per una durata fino a 15 minuti.
-
-31
-
-817.023.21
-
-Derrate alimentari e oggetti d’uso
-
-N. prova
-
-Tempo di contatto in giorni [g] o ore [h] Condizioni di contatto previste con le derrate alimentari
-alla temperatura di contatto in [°C]
-
-OM3
-
-2 h a 70 °C
-
-OM4
-OM5
-OM6
-OM7
-
-2.3.2
-
-Qualunque condizione di contatto che
-includa il riscaldamento fino a 70 °C per
-una durata fino a 2 ore o fino a 100 °C per
-una durata fino a 15 minuti non seguita da
-conservazione prolungata a temperatura
-ambiente o di refrigerazione.
-1 h a 100 °C
-Applicazioni ad alta temperatura per tutti i
-simulanti alimentari ad una temperatura
-fino a 100 °C.
-2 h a 100 °C o alla tempera- Applicazioni ad alta temperatura fino a 121
-tura di riflusso oppure 1 h a °C.
-121 °C
-4 h a 100 °C o alla tempera- Qualunque condizione di contatto con i
-tura di riflusso
-simulanti A, B o C, ad una temperatura
-superiore a 40 °C.
-2 h a 175 °C
-Applicazioni ad alta temperatura con
-derrate alimentari grasse che superano le
-condizioni di OM5.
-
-Prove sostitutive per OM7 con il simulante D2
-
-Qualora sia tecnicamente impossibile svolgere la prova OM7 con il simulante D2,
-può essere sostituita dalle prove OM8 o OM9. Entrambe le condizioni di prova
-descritte per le rispettive prove vanno ricreate con un nuovo campione di prova.
-N. prova
-
-Condizioni di prova
-
-OM8
-
-Simulante E per 2 h a 175 Solo applicazioni ad alta OM1, OM3, OM4,
-°C e simulante D2 per 2 h temperatura
-OM5 e OM6
-a 100 °C
-Simulante E per 2 h a 175 Applicazioni ad alta
-OM1, OM2, OM3,
-°C e simulante D2 per 10 g temperatura compresa OM4, OM5 e OM6
-a 40 °C
-la conservazione prolungata a temperatura ambiente
-
-OM9
-
-2.3.3
-
-Condizioni di contatto previste con Comprende le condizioni di
-le derrate alimentari
-contatto previste con le
-derrate alimentari descritte in
-
-Oggetti a uso ripetuto
-
-Se il materiale o l’oggetto è destinato a entrare ripetutamente in contatto con le
-derrate alimentari, le prove di migrazione sono effettuate tre volte su un campione
-singolo utilizzando ogni volta una nuova porzione di simulante alimentare.
-
+nella tabella 3 i campioni subiscono cambiamenti fisici o di altra natura che non si
 32
 
 O sui materiali e gli oggetti
 
 817.023.21
 
-La verifica di conformità va effettuata sulla base del livello di migrazione riscontrato
-nella terza prova. Tuttavia, in presenza di una prova inconfutabile che il livello di
-migrazione non aumenta nella seconda e nella terza prova e se nella prima prova non
-si superano i limiti di migrazione, non sono necessarie altre prove.
+verificano nelle peggiori condizioni d’uso prevedibili del materiale o dell’oggetto in
+esame, è opportuno effettuare le prove di migrazione nelle peggiori condizioni d’uso
+prevedibili in cui detti cambiamenti fisici o di altra natura non si verificano.
+La prova OM7 comprende anche le condizioni di contatto con derrate alimentari
+descritte per le prove OM1, OM2, OM3, OM4, OM5. Essa corrisponde alle condizioni peggiori per il simulante D2 a contatto con materiali non poliolefinici. In caso
+sia tecnicamente impossibile svolgere la prova OM7 con il simulante alimentare D2,
+la prova può essere sostituita come descritto al numero 2.3.2.
+La prova OM6 comprende anche le condizioni di contatto con derrate alimentari
+descritte per le prove OM1, OM2, OM3, OM4 e OM5. Corrisponde alle condizioni
+peggiori per i simulanti A, B e C a contatto con materiali non poliolefinici.
+La prova OM5 comprende anche le condizioni di contatto con derrate alimentari
+descritte per le prove OM1, OM2, OM3, OM4. Essa corrisponde alle condizioni
+peggiori per tutti i simulanti alimentari a contatto con materiali poliolefinici.
+La prova OM2 comprende anche le condizioni di contatto con derrate alimentari
+descritte per le prove OM1 e OM3.
+Tabella 4
+
+Condizioni di prova standardizzate per la migrazione globale
+
+N. prova
+
+Tempo di contatto in giorni [gg]
+o ore [h] alla temperatura di contatto
+in [°C]
+
+Condizioni di contatto previste con le derrate alimentari
+
+OM1
+
+10 gg a 20 °C
+
+OM2
+
+10 gg a 40 °C
+
+OM3
+
+2 h a 70 °C
+
+OM4
+
+1 h a 100 °C
+
+OM5
+
+2 h a 100 °C o alla temperatura di riflusso oppure, in
+alternativa, 1 h a 121 °C
+4 h a 100 °C o alla temperatura di riflusso
+
+Qualunque contatto con la derrata alimentare in
+condizioni di congelamento e refrigeramento
+Qualunque conservazione prolungata a temperatura
+ambiente o inferiore, compreso quando imballata in
+condizioni di riempimento a caldo e/o riscaldamento fino a una temperatura T, laddove 70 °C ≤ T ≤
+100 °C per una durata massima t = 120/2^[(T-70)/
+10] minuti.
+Qualunque condizione di contatto che comprenda il
+riempimento a caldo e/o il riscaldamento a una
+temperatura T, laddove 70 °C ≤ T ≤ 100 °C per una
+durata massima t = 120/2^[(T-70)/10] minuti, cui
+non segue una conservazione prolungata a temperatura ambiente o allo stato refrigerato.
+Applicazioni ad alta temperatura per tutti i simulanti alimentari a una temperatura fino a 100 °C.
+Applicazioni ad alta temperatura fino a 121 °C.
+
+OM6
+
+OM7
+
+2 h a 175 °C
+
+Qualunque condizione di contatto a una temperatura superiore a 40 °C e con derrate alimentari per le
+quali il numero 1.3 prevede i simulanti A, B, C o
+D1.
+Applicazioni ad alta temperatura con derrate
+alimentari grasse che superano le condizioni di
+OM5.
+
+33
+
+817.023.21
+
+2.3.2
+
+Derrate alimentari e oggetti d’uso
+
+Prove sostitutive per la prova OM7 con il simulante D2
+
+In caso sia tecnicamente impossibile effettuare una o più prove da OM1 a OM6 con
+il simulante alimentare D2, le prove di migrazione sono effettuate utilizzando etanolo al 95 % e isottano. È inoltre effettuata una prova supplementare con il simulante
+alimentare E nel caso in cui le peggiori condizioni d’uso prevedibili superino i
+100 °C. La prova avente come risultato la migrazione specifica più elevata è utilizzata per stabilire la conformità alla legislazione.
+In caso sia tecnicamente impossibile effettuare la prova OM7 con il simulante D2,
+essa può essere sostituita dalle prove OM8 o OM9 in funzione dell’uso previsto o
+prevedibile. Entrambe le prove comportano condizioni diverse e per ognuna di esse
+è utilizzato un nuovo campione. Le condizioni di prova che comportano la migrazione globale più elevata sono utilizzate per stabilire la conformità alla legislazione.
+Tabella 5
+
+Prove sostitutive per la prova OM7 con il simulante D2
+
+N. prova
+
+Condizioni di prova
+
+Condizioni di contatto previste
+con le derrate alimentari
+
+Comprende le condizioni
+di contatto previste con le
+derrate alimentari descritte
+in
+
+OM8
+
+Simulante E per 2 h a 175 °C
+e simulante D2 per 2 h a
+100 °C
+Simulante E per 2 h a 175 °C
+e simulante D2 per 10 gg a
+40 °C
+
+Solo applicazioni ad alta
+temperatura
+
+OM1, OM3, OM4,
+OM5 e OM6
+
+OM9
+
+2.3.3
+2.3.3.1
+
+Applicazioni ad alta
+OM1, OM2, OM3,
+temperatura con conserva- OM4, OM5 e OM6
+zione prolungata
+a temperatura ambiente
+
+Verifica della conformità
+Materiali e oggetti monouso
+
+Al termine del tempo di contatto prescritto, per verificare la conformità è analizzata
+la migrazione globale nel simulante alimentare secondo un metodo analitico conforme alle prescrizioni di cui all’articolo 11 del regolamento (CE) n. 882/200431.
+
+31
+
+34
+
+Regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio,
+del 29 aprile 2004, relativo ai controlli ufficiali intesi a verificare la conformità alla
+normativa in materia di mangimi e di alimenti e alle norme sulla salute e sul benessere
+degli animali, GU L 165 del 30.4.2004, pag. 1; modificato da ultimo dal regolamento
+di esecuzione (UE) n. 2018/1587, GU L 264 del 23.10.2018, pag. 20.
+
+O sui materiali e gli oggetti
+
+2.3.3.2
+
+817.023.21
+
+Materiali e oggetti a uso ripetuto
+
+La prova di migrazione globale applicabile è effettuata tre volte su un unico campione, utilizzando ogni volta un’altra porzione del simulante alimentare. La migrazione
+va determinata secondo un metodo analitico conforme alle prescrizioni di cui
+all’articolo 11 del regolamento (CE) n. 882/2004. La migrazione globale nella
+seconda prova deve essere inferiore rispetto alla prima prova e la migrazione globale
+nella terza prova deve essere inferiore rispetto alla seconda prova. La conformità al
+limite di migrazione globale viene verificata in base al livello della migrazione
+globale riscontrato nella terza prova.
+Se è tecnicamente impossibile sottoporre a prova lo stesso campione per tre volte, ad
+esempio in caso di prove in olio, la prova di migrazione globale può essere effettuata
+utilizzando campioni diversi per tre diversi periodi di durata corrispondenti a uno,
+due e tre volte il tempo di contatto applicabile. La differenza tra i risultati della terza
+e della seconda prova sono considerati rappresentativi della migrazione globale. La
+conformità è verificata in base a tale differenza, che non deve superare il limite di
+migrazione globale. Inoltre essa non deve essere superiore al primo risultato e alla
+differenza tra i risultati della seconda e della prima prova.
+In deroga al primo paragrafo, se è stabilito, in base a dati scientifici, che per il materiale o l’oggetto sottoposto a prova la migrazione globale non aumenta nella seconda
+e nella terza prova, e se il limite di migrazione globale non è superato nella prima
+prova, quest’ultima è sufficiente.
 
 2.3.4
 
-Approcci di screening
+Metodi di screening
 
 Per effettuare lo screening di un materiale o di un oggetto al fine di determinarne la
-conformità ai limiti di migrazione, è possibile applicare uno qualsiasi degli approcci
-seguenti, considerati più severi del metodo di verifica descritto ai numeri 2.3.1 e
-2.3.2.
+conformità ai limiti di migrazione, è possibile applicare uno qualsiasi dei metodi
+seguenti, considerati severi almeno quanto il metodo di verifica descritto ai numeri
+2.3.1 e 2.3.2.
 
 2.3.4.1
 
 Contenuto residuo
 
-Per effettuare lo screening della migrazione globale, è possibile calcolare la migrazione potenziale sulla base del contenuto residuo di sostanze migrabili determinate
+Per effettuare lo screening della migrazione globale è possibile calcolare la migrazione potenziale sulla base del contenuto residuo di sostanze migrabili determinate
 in un’estrazione completa del materiale o dell’oggetto.
 
 2.3.4.2
 
 Sostituti di simulanti alimentari
 
-Per effettuare lo screening della migrazione globale, è possibile sostituire i simulanti
-alimentari se, in base a evidenze scientifiche, il sostituto del simulante alimentare
-sovrastima la migrazione rispetto ai simulanti alimentari regolamentati.
-
-2.4
-2.4.1
-2.4.1.1
-
-Migrazione specifica
-Prove di migrazione specifica da materiali e oggetti già a
-contatto con derrate alimentari
-Preparazione del campione
-
-Il materiale od oggetto va conservato come indicato sull’etichetta della confezione o,
-in mancanza di istruzioni, in condizioni adeguate alle derrate alimentari confezionate. La derrata alimentare va rimossa dal contatto con il materiale o lʼoggetto prima
-della scadenza o di qualunque data entro cui, secondo il fabbricante, il prodotto deve
-essere consumato per motivi di qualità o di sicurezza.
-
-2.4.1.2
-
-Condizioni di prova
-
-La derrata alimentare va trattata in conformità alle istruzioni di cottura indicate sulla
-confezione, se per essa è prevista la cottura con la confezione. Le parti di derrata
-alimentare che non sono destinate a essere consumate vanno rimosse ed eliminate. Il
-resto va omogeneizzato e analizzato per la migrazione. I risultati analitici devono
-sempre essere espressi in base alla massa di derrata alimentare destinata a essere
-consumata che è a contatto con il materiale o lʼoggetto.
-
-33
-
-817.023.21
-
-2.4.1.3
-
-Derrate alimentari e oggetti d’uso
-
-Analisi delle sostanze migrate
-
-La migrazione specifica è analizzata nelle derrate alimentari secondo un metodo
-analitico conforme alle disposizioni dell’articolo 54 dell’ordinanza del 16 dicembre
-201615 sull’esecuzione della legislazione sulle derrate alimentari (OELDerr).
-
-2.4.1.4
-
-Casi particolari
-
-Se vi è una contaminazione da fonti diverse dai materiali a contatto con le derrate
-alimentari, è necessario tenerne conto durante le prove di conformità dei materiali a
-contatto con le derrate alimentari, in particolare per quanto concerne gli ftalati di cui
-all’allegato 2.
-
-2.4.2
-2.4.2.1
-
-Prove di migrazione specifica da materiali e oggetti non
-ancora a contatto con derrate alimentari
-Metodo di verifica
-
-La verifica della conformità ai limiti di migrazione nelle derrate alimentari va effettuata nelle condizioni più estreme di tempo e temperatura prevedibili per l’impiego
-effettivo, tenendo conto dei numeri 2.4.1.4, 2.4.2.1.1, 2.4.2.1.6 e 2.4.2.1.7.
-La verifica della conformità ai limiti della migrazione nei simulanti alimentari ai
-limiti di migrazione va effettuata utilizzando prove di migrazione convenzionali
-secondo le regole definite nei numeri da 2.4.2.1.1 a 2.4.2.1.7.
-
-2.4.2.1.1 Preparazione del campione
-Il materiale o l’oggetto deve essere trattato conformemente alle istruzioni di accompagnamento o alle disposizioni contenute nella dichiarazione di conformità.
-La migrazione è determinata sul materiale o sull’oggetto o, in presenza di difficoltà
-pratiche, su un provino preso dal materiale o dall’oggetto o su un provino rappresentativo del materiale e dellʼoggetto stesso. Per ciascun simulante alimentare o tipo di
-derrata alimentare viene utilizzato un nuovo provino. Sono messe a contatto con il
-simulante alimentare o con la derrata alimentare soltanto le parti del campione
-effettivamente destinate al contatto con le derrate alimentari nelle condizioni
-d’impiego reali.
-
-2.4.2.1.2 Scelta del simulante alimentare
-I materiali e gli oggetti destinati a entrare in contatto con tutti i tipi di derrate alimentari vanno sottoposti a prove con i simulanti A, B e D2. Tuttavia, in mancanza di
-sostanze che potrebbero reagire con simulanti o derrate alimentari acide, la prova
-con il simulante B può essere omessa.
-15
-
-34
-
-RS 817.042
-
-817.023.21
-
-O sui materiali e gli oggetti
-
-I materiali e gli oggetti destinati solo a certi tipi di derrate alimentari vanno sottoposti a prove con i simulanti indicati per i tipi di derrate alimentari di cui al numero 1.
-
-2.4.2.1.3 Condizioni di contatto nell’impiego di simulanti alimentari
-Il campione va messo a contatto con il simulante alimentare in maniera tale da
-riprodurre le peggiori condizioni d’uso prevedibili per quanto riguarda il tempo
-(tabella 4) e la temperatura (tabella 5) di contatto.
-Tabella 4
-
-Tempo di contatto
-
-Tempo di contatto nelle peggiori condizioni d’uso prevedibili
-
-Durata della prova
-
-t ≤ 5 min
-5 min < t ≤ 0,5 h
-0,5 h < t ≤ 1 h
-1h<t≤2h
-2h<t≤6h
-6 h < t ≤ 24 h
-1 g < t ≤ 3 gg
-3 gg < t ≤ 30 gg
-> 30 gg
-
-5 min
-0,5 h
-1h
-2h
-6h
-24 h
-3 gg
-10 gg
-Vedere condizioni specifiche
-
-Tabella 5
-
-Temperatura di contatto
-
-Condizioni di contatto nelle peggiori condizioni d’uso
-prevedibili
-
-Condizioni di prova
-
-Temperature di contatto
-
-Temperatura della prova
-
-T ≤ 5 °C
-5 °C < T ≤ 20 °C
-20 °C < T ≤ 40 °C
-40 °C < T ≤ 70 °C
-70 °C < T ≤ 100 °C
-100 °C < T ≤ 121 °C
-121 °C < T ≤ 130 °C
-130 °C < T ≤ 150 °C
-150 °C < T ≤ 175 °C
-T > 175 °C
-
-5 °C
-20 °C
-40 °C
-70 °C
-100 °C o temperatura di riflusso
-121 °C (*)
-130 °C (*)
-150 °C (*)
-175 °C (*)
-Regolare la temperatura alla temperatura effettiva dell’interfaccia con la derrata alimentare (*)
-
-(*) Questa temperatura va utilizzata solo per i simulanti D2 ed E. Per applicazioni riscaldate
-sotto pressione può essere effettuata una prova di migrazione sotto pressione alla temperatura
-adeguata. Per i simulanti A, B, C o D1 la prova può essere sostituita da una prova a 100 °C o
+Per effettuare lo screening della migrazione globale è possibile sostituire i simulanti
+alimentari se, in base a dati scientifici, detti sostituti comportano una migrazione
+elevata almeno quanto quella che si otterrebbe utilizzando i simulanti alimentari
+specificati al numero 1.
 
 35
 
 817.023.21
 
+2.4
+2.4.1
+2.4.1.1
+
 Derrate alimentari e oggetti d’uso
 
-alla temperatura di riflusso per una durata corrispondente a quattro volte la durata selezionata
-secondo le condizioni indicate nella tabella 4.
+Migrazione specifica
+Prove di migrazione specifica da materiali e oggetti già
+a contatto con derrate alimentari
+Preparazione del campione
 
-Qualora si osservi che effettuando le prove nelle condizioni di contatto specificate
-nelle tabelle 4 e 5 i provini subiscono cambiamenti fisici o di altra natura che non si
-verificano nelle peggiori condizioni d’uso prevedibili del materiale o dell’oggetto in
-esame, è opportuno effettuare le prove di migrazione nelle peggiori condizioni d’uso
-prevedibili in cui detti cambiamenti fisici o di altra natura non si verificano.
+Il materiale o oggetto è conservato come indicato sull’etichetta della confezione o, in
+mancanza di istruzioni, in condizioni adeguate alle derrate alimentari confezionate.
+La derrata alimentare è rimossa dal contatto con il materiale o oggetto prima della
+scadenza o prima di qualunque data entro cui, secondo il fabbricante, la derrata
+alimentare deve essere consumata per motivi di qualità o di sicurezza.
 
-2.4.2.1.4 Condizioni specifiche per tempi di contatto superiori a
-30 giorni a temperatura ambiente e inferiore alla
-temperatura ambiente
-Per tempi di contatto superiori a 30 giorni a temperatura ambiente, o inferiore, il
-provino è sottoposto ad una prova accelerata a temperatura elevata per una durata
-massima di 10 giorni a 60 °C. Le condizioni di durata e di temperatura della prova
-sono basate sulla formula seguente.
-t2 = t1 * Exp [(-Ea/R) * (1/T1-1/T2)]
-Ea corrisponde all’energia di attivazione di 80 kJ/mol nel caso peggiore.
-R è un fattore 8,31 J/Kelvin/mol.
-Exp -9627 * (1/T1-1/T2)
-t1 è il tempo di contatto.
-t2 è la durata della prova.
-T1 è la temperatura di contatto in Kelvin. Tale temperatura è regolata a 298 K
-(25 °C) per la conservazione a temperatura ambiente e a 278 K (5 °C) per condizioni
-di refrigerazione e congelamento.
-T2 è la temperatura di prova in Kelvin.
-La prova per 10 giorni a 20 °C comprende tutte le durate di conservazione in condizioni di congelamento.
-La prova per 10 giorni a 40 °C comprende tutte le durate di conservazione in condizioni di refrigerazione e congelamento, compreso il riscaldamento fino a 70 °C per
-una durata fino a 2 ore o il riscaldamento fino a 100 °C per una durata fino a 15
-minuti.
-La prova per 10 giorni a 50 °C comprende tutte le durate di conservazione in condizioni di refrigerazione e congelamento compreso il riscaldamento fino a 70 °C per
-una durata fino a 2 ore o il riscaldamento fino a 100 °C per una durata fino a 15
-minuti e durate di conservazione fino a sei mesi a temperatura ambiente.
-La prova per 10 giorni a 60 °C comprende la conservazione prolungata per oltre sei
-mesi a temperatura ambiente incluso il riscaldamento fino a 70 °C per una durata
-fino a 2 ore o il riscaldamento fino a 100 °C per una durata fino a 15 minuti.
-La temperatura di prova massima è determinata dalla temperatura della transizione
-di fase del polimero. Alla temperatura di prova il provino non deve subire cambiamenti fisici.
+2.4.1.2
+
+Condizioni di prova
+
+La derrata alimentare è trattata conformemente alle istruzioni di cottura indicate
+sulla confezione, se per essa è prevista la cottura con la confezione. Le parti di
+derrata alimentare che non sono destinate a essere consumate sono rimosse ed eliminate. Il resto è omogeneizzato e analizzato per la migrazione. I risultati analitici sono
+sempre espressi in base alla massa di derrata alimentare destinata a essere consumata
+che è a contatto con il materiale o l’oggetto.
+
+2.4.1.3
+
+Analisi delle sostanze migrate
+
+La migrazione specifica è analizzata nelle derrate alimentari secondo un metodo
+analitico conforme alle disposizioni dell’articolo 54 dell’ordinanza del 16 dicembre
+201632 sull’esecuzione della legislazione sulle derrate alimentari (OELDerr).
+
+2.4.1.4
+
+Considerazione di sostanze provenienti da altre fonti
+
+Nel caso in cui vi siano prove legate al campione di derrata alimentare secondo cui
+una sostanza proviene, interamente o in parte, da una fonte o da fonti diverse dal
+materiale o dall’oggetto che è stato sottoposto a prova, i risultati della prova sono
+corretti tenendo conto della quantità di tale sostanza proveniente da altra fonte o
+dalle altre fonti prima di confrontarli con il limite di migrazione specifica applicabile.
+
+32
+
 36
+
+RS 817.042
 
 O sui materiali e gli oggetti
 
+2.4.2
+2.4.2.1
+
 817.023.21
 
-Per la conservazione a temperatura ambiente la durata della prova può essere ridotta
-a 10 giorni a 40 °C in presenza di dati scientifici che confermano che la migrazione
-della rispettiva sostanza nel polimero ha raggiunto l’equilibrio in dette condizioni di
-prova.
+Prove di migrazione specifica su materiali e oggetti
+non ancora a contatto con derrate alimentari
+Metodo di verifica
 
-2.4.2.1.5 Condizioni specifiche per combinazioni di tempi e
-temperature di contatto
-Se un materiale o un oggetto è destinato a diverse applicazioni che comprendono
-diverse combinazioni di tempo e temperatura di contatto, la prova deve essere limitata alle condizioni di prova riconosciute come più severe sulla base di evidenze
-scientifiche.
-Se il materiale o l’oggetto è destinato a un’applicazione a contatto con una derrata
-alimentare che lo sottopone in successione a una combinazione di due o più tempi e
-temperature, la prova di migrazione è effettuata sottoponendo il provino in successione a tutte le peggiori condizioni d’impiego prevedibili appropriate al campione,
-utilizzando la stessa porzione di simulante alimentare.
+La verifica della conformità con i limiti di migrazione nelle derrate alimentari è
+effettuata nelle condizioni più estreme di durata e temperatura prevedibili per
+l’impiego effettivo, tenendo conto dei numeri 2.4.1.4, 2.4.2.1.1, 2.4.2.1.6 e 2.4.2.1.7.
+La verifica della conformità della migrazione nei simulanti alimentari ai limiti di
+migrazione va effettuata utilizzando prove di migrazione convenzionali secondo le
+regole definite nei numeri da 2.4.2.1.1 a 2.4.2.1.7.
 
-2.4.2.1.6 Oggetti ad uso ripetuto
-Se il materiale o l’oggetto è destinato a entrare ripetutamente in contatto con le
-derrate alimentari, le prove di migrazione sono effettuate tre volte su un campione
-singolo utilizzando ogni volta una nuova porzione di simulante alimentare. La
-verifica di conformità va effettuata sulla base del livello di migrazione riscontrato
-nella terza prova.
-Tuttavia, in presenza di una prova inconfutabile che il livello di migrazione non
-aumenta nella seconda e nella terza prova e se nella prima prova non si superano i
-limiti di migrazione, non sono necessarie altre prove.
-Il materiale o lʼoggetto deve rispettare il limite di migrazione specifica già nella
-prima prova per le sostanze il cui limite di migrazione specifica è indicato come non
-rilevabile nell’allegato 2 tabella 1 colonna 8 o tabella 2 colonna 4 e per le sostanze
-non comprese negli elenchi utilizzate dietro una barriera funzionale di plastica
-disciplinate dalle regole di cui all’articolo 14 capoversi 1–2, che non dovrebbero
-migrare in quantità rilevabili.
+2.4.2.1.1 Preparazione del campione
+Il materiale o l’oggetto è trattato conformemente alle istruzioni di accompagnamento
+o alle indicazioni contenute nella dichiarazione di conformità.
+La migrazione è determinata sul materiale o sull’oggetto o, se ciò non è possibile, su
+un campione preso dal materiale o dall’oggetto o su un campione rappresentativo del
+materiale e dell’oggetto. Per ciascun simulante alimentare o tipo di derrata alimentare è utilizzato un nuovo campione. Sono messe a contatto con il simulante alimentare o con la derrata alimentare soltanto le parti del campione effettivamente destinate
+al contatto con le derrate alimentari nelle condizioni d’impiego reali.
 
-2.4.2.1.7 Analisi delle sostanze che migrano
-Al termine del tempo di contatto prescritto, la migrazione specifica è analizzata nella
-derrata o nel simulante alimentare impiegando un metodo analitico conformementeall’articolo 54 OELDerr.
+2.4.2.1.2 Scelta del simulante alimentare
+I materiali e gli oggetti destinati a entrare in contatto con tutti i tipi di derrate alimentari sono sottoposti a prove con i simulanti A, B e D2. Tuttavia, in mancanza di
+sostanze che potrebbero reagire con simulanti o derrate alimentari acide, la prova
+con il simulante B può essere omessa.
+I materiali e gli oggetti destinati solo a certi tipi di derrate alimentari sono sottoposti
+a prove con i simulanti indicati per i tipi di derrate alimentari di cui al numero 1.
 
+2.4.2.1.3 Condizioni di contatto nell’impiego di simulanti alimentari
+Il campione è messo a contatto con il simulante alimentare in maniera tale da riprodurre le peggiori condizioni d’uso prevedibili per quanto riguarda la durata (tabella
+6) e la temperatura (tabella 7) di contatto.
+In deroga alle condizioni di cui alle tabelle 6 e 7 si applicano le seguenti disposizioni:
+a.
+
+qualora si osservi che effettuando le prove nelle condizioni di contatto specificate nelle tabelle 6 e 7 i campioni subiscono cambiamenti fisici o di altra
+natura che non si verificano nelle peggiori condizioni d’uso prevedibili del
+materiale o dell’oggetto in esame, si devono effettuare le prove di migrazione nelle peggiori condizioni d’uso prevedibili in cui detti cambiamenti fisici o di altra natura non si verificano;
 37
 
 817.023.21
 
 Derrate alimentari e oggetti d’uso
 
+b.
+
+se durante l’uso previsto il materiale o l’oggetto è sottoposto solo a condizioni di durata e temperatura controllate con precisione nelle apparecchiature
+di trasformazione delle derrate alimentari, come componente dell’imballaggio o dell’apparecchiatura stessa, la prova può essere effettuata nelle peggiori condizioni d’uso prevedibili durante la trasformazione della derrata alimentare in tale apparecchiatura;
+
+c.
+
+se il materiale o l’oggetto è destinato a essere utilizzato solamente in condizioni di riempimento a caldo, è effettuata solo una prova di due ore a 70 °C.
+Se tuttavia il materiale o l’oggetto è destinato a essere utilizzato anche per la
+conservazione a temperatura ambiente o inferiore, si applicano, in funzione
+della durata della conservazione, le condizioni di prova di cui alle tabelle 6 e
+7 o di cui al numero 2.4.2.1.4.
+
+Qualora le condizioni di prova rappresentative per le peggiori condizioni d’uso
+prevedibili per il materiale o l’oggetto non siano tecnicamente possibili nel simulante alimentare D2, le prove di migrazione vengono effettuate utilizzando etanolo al
+95 % e isottano. Inoltre, se nelle peggiori condizioni d’uso prevedibili la temperatura
+supera i 100 °C, è effettuata una prova di migrazione utilizzando il simulante alimentare E. La prova avente come risultato la migrazione specifica più elevata è
+utilizzata per stabilire la conformità con la presente ordinanza.
+Tabella 6
+
+Selezione della durata della prova
+
+Tempo di contatto nelle peggiori condizioni d’uso prevedibili
+
+Durata da selezionare per la prova
+
+t ≤ 5 min
+
+5 min
+
+5 min < t ≤ 0,5 h
+
+0,5 h
+
+0,5 h < t ≤ 1 h
+
+1h
+
+1h<t≤2h
+
+2h
+
+2h<t≤6h
+
+6h
+
+6 h < t ≤ 24 h
+
+24 h
+
+1 g < t ≤ 3 gg
+
+3 gg
+
+3 gg < t ≤ 30 gg
+
+10 gg
+
+> 30 gg
+
+Vedere condizioni specifiche
+
+Tabella 7
+
+Selezione della temperatura di contatto
+
+Peggior temperatura di contatto prevedibile
+
+Temperatura di contatto da selezionare per la prova
+
+T ≤ 5 °C
+
+5 °C
+
+5 °C < T ≤ 20 °C
+
+20 °C
+
+20 °C < T ≤ 40 °C
+
+40 °C
+
+40 °C < T ≤ 70 °C
+
+70 °C
+
+70 °C < T ≤ 100 °C
+
+100 °C o temperatura di riflusso
+
+38
+
+817.023.21
+
+O sui materiali e gli oggetti
+
+Peggior temperatura di contatto prevedibile
+
+Temperatura di contatto da selezionare per la prova
+
+100 °C < T ≤ 121 °C
+
+121 °C (*)
+
+121 °C < T ≤ 130 °C
+
+130 °C (*)
+
+130 °C < T ≤ 150 °C
+
+150 °C (*)
+
+150 °C < T ≤ 175 °C
+
+175 °C (*)
+
+175 °C < T ≤ 200 °C
+
+200 °C (*)
+
+(*) Questa temperatura è utilizzata solo per i simulanti D2 e E. Per applicazioni riscaldate sotto
+pressione può essere effettuata una prova di migrazione sotto pressione alla temperatura
+adeguata. Per i simulanti A, B, C o D1 la prova può essere sostituita da una prova a 100 °C
+o alla temperatura di riflusso per una durata corrispondente a quattro volte la durata selezionata secondo le condizioni indicate nella tabella 6.
+
+2.4.2.1.4 Condizioni specifiche per tempi di contatto superiori
+a 30 giorni a temperatura ambiente o a una temperatura
+inferiore
+Per tempi di contatto superiori a 30 giorni a temperatura ambiente o a una temperatura inferiore, il campione è sottoposto a una prova accelerata a temperatura elevata
+per una durata massima di 10 giorni a 60 °C. Quando le prove sono effettuate in tali
+condizioni accelerate il campione non subisce cambiamenti fisici o di altro genere
+rispetto alle condizioni d’uso reali, compresa una fase di transizione del materiale.
+a.
+
+La prova per 10 giorni a 20 °C comprende tutte le durate di conservazione in
+condizioni di congelamento. Tale prova può comprendere i processi di congelamento e scongelamento se l’etichettatura o altre istruzioni garantiscono
+che non sono superati i 20 °C e che, durante l’uso previsto o prevedibile del
+materiale o dell’oggetto, il tempo complessivo superiore a – 15 °C non supera un giorno in totale.
+
+b.
+
+La prova per 10 giorni a 40 °C comprende tutte le durate di conservazione in
+condizioni di refrigerazione e congelamento, comprese le condizioni di
+riempimento a caldo e/o riscaldamento fino a 70 °C ≤ T ≤ 100 °C per t =
+120/2^[(T-70)/10) minuti al massimo.
+
+c.
+
+La prova per 10 giorni a 50 °C comprende tutte le durate di conservazione
+fino a 6 mesi a temperatura ambiente, comprese le condizioni di riempimento a caldo e/o riscaldamento fino a 70 °C ≤ T ≤ 100 °C per t = 120/2^[(T70)/10) minuti al massimo.
+
+d.
+
+La prova per 10 giorni a 60 °C comprende tutte le durate di conservazione
+superiori a 6 mesi a temperatura ambiente o a una temperatura inferiore,
+comprese le condizioni di riempimento a caldo e/o riscaldamento fino a 70
+°C ≤ T ≤ 100 °C per t = 120/2^[(T-70)/10) minuti al massimo.
+
+e.
+
+Per la conservazione a temperatura ambiente le condizioni della prova possono essere ridotte a 10 giorni a 40 °C in presenza di dati scientifici che con-
+
+39
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
+
+fermano che la migrazione della rispettiva sostanza nel polimero ha raggiunto l’equilibrio in dette condizioni di prova.
+f.
+
+Per le peggiori condizioni prevedibili di uso previsto non contemplate dalle
+condizioni di prova di cui ai numeri da 1 a 5, le condizioni di durata e di
+temperatura della prova sono basate sulla formula seguente:
+t2= t1* Exp [9627 * (1/T2– 1/T1)]
+t1 è il tempo di contatto.
+t2 è la durata della prova.
+T1 è la temperatura di contatto in gradi Kelvin. Per la conservazione a temperatura ambiente è fissata a 298 K (25 °C). Per le condizioni di refrigerazione è fissata a 278 K (5 °C). Per la conservazione in condizioni di congelamento è fissata a 258 K (– 15 °C).
+T2 è la temperatura di prova in gradi Kelvin.
+
+2.4.2.1.5 Condizioni specifiche per combinazioni di durata e
+temperature di contatto
+Se un materiale o un oggetto è destinato a diverse applicazioni che comprendono
+diverse combinazioni di durata e di temperatura di contatto, la prova è limitata alle
+condizioni di prova riconosciute come più severe sulla base dei dati scientifici.
+Se il materiale o l’oggetto è destinato a un’applicazione a contatto con una derrata
+alimentare che lo sottopone in successione a una combinazione di due o più durate e
+temperature, la prova di migrazione è effettuata sottoponendo il campione in successione a tutte le peggiori condizioni d’impiego prevedibili appropriate al campione,
+utilizzando la stessa porzione di simulante alimentare.
+
+2.4.2.1.6 Oggetti ad uso ripetuto
+Se il materiale o l’oggetto è destinato a entrare ripetutamente in contatto con le
+derrate alimentari, la prova (le prove) di migrazione è (sono) effettuata(e) tre volte
+su un campione singolo utilizzando ogni volta una nuova porzione di simulante
+alimentare. La verifica di conformità è effettuata sulla base del livello di migrazione
+riscontrato nella terza prova.
+Tuttavia, in presenza di una prova inconfutabile che il livello di migrazione non
+aumenta nella seconda e nella terza prova e se nella prima prova non si superano i
+limiti di migrazione, non sono necessarie altre prove.
+Il materiale o l’oggetto deve rispettare il limite di migrazione specifica già nella
+prima prova per le sostanze il cui limite di migrazione specifica è indicato come
+«non rilevabile» nell’allegato 2 tabella 1 colonna 8 o tabella 2 colonna 4 e per le
+sostanze non comprese negli elenchi utilizzate dietro una barriera funzionale di
+plastica disciplinate dalle disposizioni di cui all’articolo 14 capoversi 1 e 2, che non
+dovrebbero migrare in quantità rilevabili.
+
+40
+
+O sui materiali e gli oggetti
+
+817.023.21
+
+2.4.2.1.7 Analisi delle sostanze che migrano
+Al termine del tempo di contatto prescritto, la migrazione specifica è analizzata nella
+derrata o nel simulante alimentare impiegando un metodo analitico conformemente
+all’articolo 54 OELDerr.
+
 2.4.2.1.8 Verifica della conformità sulla base del contenuto residuo per
 superficie a contatto con la derrata alimentare (QMA)
 Per le sostanze instabili nel simulante o nella derrata alimentare o per cui non è
 disponibile un metodo analitico adeguato, l’allegato 2 indica che la verifica della
-conformità va effettuata verificando il contenuto residuo per 6 dm2 di superficie di
+conformità si effettua verificando il contenuto residuo per 6 dm2 di superficie di
 contatto. Per i materiali e gli oggetti che contengono fra 500 ml e 10 l si applica la
 superficie effettivamente a contatto. Per i materiali e gli oggetti che contengono
 meno di 500 ml o più di 10 l nonché per quelli per cui non è pratico calcolare la
-superficie di contatto effettiva, si suppone che la superficie di contatto corrisponda a
-6 dm2 per kg di derrata alimentare.
+superficie di contatto effettiva, la superficie di contatto è fissata a 6 dm2 per kg di
+derrata alimentare.
 
 2.4.2.2
 
@@ -2666,34 +2811,44 @@ Approcci di screening
 
 Per effettuare lo screening di un materiale o di un oggetto al fine di determinarne la
 conformità ai limiti di migrazione, è possibile applicare uno qualsiasi degli approcci
-seguenti, considerati più severi del metodo di verifica descritto al numero 2.4.2.1.
+seguenti, considerati severi almeno tanto quanto il metodo di verifica descritto al
+numero 2.4.2.1.
 
 2.4.2.2.1 Sostituzione della migrazione specifica con la migrazione
 globale
-Per effettuare lo screening della migrazione specifica delle sostanze non volatili, è
+Per effettuare lo screening della migrazione specifica delle sostanze non volatili è
 possibile applicare la determinazione della migrazione globale a condizioni di prova
 severe almeno quanto quelle per la migrazione specifica.
 
 2.4.2.2.2 Contenuto residuo
-Per effettuare lo screening della migrazione specifica, è possibile calcolare la migrazione potenziale sulla base del contenuto residuo di sostanza nel materiale o
+Per effettuare lo screening della migrazione specifica è possibile calcolare la migrazione potenziale sulla base del contenuto residuo di sostanza nel materiale o
 nell’oggetto supponendo una migrazione completa.
 
 2.4.2.2.3 Modellizzazione della migrazione
-Per effettuare lo screening della migrazione specifica, è possibile calcolare la migrazione potenziale in base al contenuto residuo di sostanza nel materiale o nell’oggetto
-applicando i modelli di diffusione universalmente riconosciuti basati su dati scientifici costruiti per sovrastimare la migrazione effettiva.
+Per effettuare lo screening della migrazione specifica è possibile calcolare il potenziale di migrazione in base al contenuto residuo di sostanza nel materiale o
+nell’oggetto applicando i modelli di diffusione universalmente riconosciuti basati su
+dati scientifici, costruiti in modo da non dover mai sottostimare i livelli di migrazione effettivi.
+41
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
 
 2.4.2.2.4 Sostituti di simulanti alimentari
-Per effettuare lo screening della migrazione specifica, è possibile sostituire i simulanti alimentari con sostituti di simulanti se, in base a dati scientifici, detti sostituti
-sovrastimano la migrazione rispetto ai simulanti alimentari regolamentati.
+Per effettuare lo screening della migrazione specifica è possibile sostituire i simulanti alimentari se, in base a dati scientifici, detti sostituti comportano una migrazione
+elevata almeno quanto la migrazione che si otterrebbe utilizzando i simulanti alimentari specificati al numero 2.4.2.1.2.
 
-38
-
-O sui materiali e gli oggetti
+2.4.2.2.5 Prova unica per combinazioni successive di durata e
+temperatura
+Se il materiale o l’oggetto è destinato a un’applicazione a contatto con le derrate
+alimentari in cui è sottoposto, in successione, a due o più combinazioni di durata e di
+temperatura, può essere definito un tempo di contatto unico sulla base della temperatura di contatto più elevata di cui alla sezione 2.4.2.1.3 e/o 2.4.2.1.4 utilizzando
+l’equazione indicata di cui alla lettera f della sezione 2.4.2.1.4. Il ragionamento
+secondo cui la prova unica è severa almeno quanto le combinazioni di durata e
+temperatura complessivamente intese è contenuto nella documentazione giustificativa di cui all’articolo 15.
 
 2.5
 2.5.1
-
-817.023.21
 
 Fattori di correzione applicati nel confronto tra i risultati
 delle prove di migrazione e i limiti di migrazione
@@ -2703,65 +2858,48 @@ mediante il coefficiente di riduzione per i grassi (Fat
 Reduction Factor - FRF)
 
 Per le sostanze lipofile per le quali nell’allegato 2 colonna 7 è indicato che l’FRF è
-applicabile, la migrazione specifica può essere corretta utilizzando lʼFRF. Questo
+applicabile, la migrazione specifica può essere corretta utilizzando l’FRF. Questo
 fattore si determina con la formula FRF = (g di grassi nella derrata alimentare/kg di
 derrata alimentare)/200 = (% grassi × 5)/100.
 L’FRF deve essere applicato secondo le regole seguenti.
-I risultati della prova di migrazione vanno divisi per l’FRF prima di procedere al
+I risultati della prova di migrazione sono divisi per l’FRF prima di procedere al
 confronto con i limiti di migrazione.
 La correzione mediante l’FRF non si applica nei seguenti casi:
+
+42
+
 a.
 
 quando il materiale o l’oggetto è a contatto o è destinato a entrare in contatto
-con derrate alimentari per lattanti e bambini piccoli così come definiti
-dall’ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali;
+con derrate alimentari per lattanti e bambini nella prima infanzia ai sensi
+dell’ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali;
 
 b.
 
-ai materiali e agli oggetti per i quali non è pratico stimare – in ragione ad
-esempio della loro forma o impiego – il rapporto tra la loro superficie e la
-quantità di derrata alimentare a contatto con essi e per i quali la migrazione è
-calcolata utilizzando il fattore di conversione convenzionale area/volume di
-6 dm2/kg.
-
-L’applicazione dell’FRF non deve determinare una migrazione specifica superiore al
-limite di migrazione globale.
-
-2.5.2
-
-Correzione della migrazione nel simulante alimentare D2
-
-Per le categorie alimentari per le quali nella tabella 2 colonna 3 sotto-colonna D2 la
-croce è seguita da un numero, il risultato della prova di migrazione nel simulante D2
-va diviso per tale numero.
-I risultati della prova di migrazione vanno divisi per il coefficiente di correzione
-prima di procedere al confronto con i limiti di migrazione.
-La correzione non è applicabile alla migrazione specifica per le sostanze incluse
-nell’elenco riportato nell’allegato 2 per le quali il limite di migrazione specifica
-nella colonna 8 è «non rilevabile» e per le sostanze non comprese negli elenchi
-utilizzate dietro una barriera funzionale di plastica, per le quali valgono le disposizioni dell’articolo 14 capoverso 1 lettera b, che non dovrebbero migrare in quantità
-rilevabili.
-
-39
-
-817.023.21
-
-2.5.3
-
-Derrate alimentari e oggetti d’uso
-
-Combinazione dei fattori di correzione 2.5.1 e 2.5.2
-
-I fattori di correzione descritti ai numeri 2.5.1. e 2.5.2. possono essere combinati per
-la migrazione di sostanze per cui l’FRF è applicabile quando si effettua la prova nel
-simulante D2 moltiplicando entrambi i fattori. Il fattore massimo applicato non deve
-superare 5.
-
-40
+ai materiali e agli oggetti per i quali non è possibile stimare, ad esempio a
+causa della loro forma o del loro impiego, il rapporto tra la loro superficie e
+la quantità di derrata alimentare a contatto con essi e per i quali la migrazione è calcolata utilizzando il fattore di conversione convenzionale
+area/volume di 6 dm2/kg.
 
 O sui materiali e gli oggetti
 
 817.023.21
+
+La migrazione specifica nella derrata alimentare o nel simulante alimentare non
+supera il valore di 60 mg/kg di derrata alimentare prima dell’applicazione dell’FRF.
+Quando si effettua una prova nel simulante alimentare D2 o E e quando i risultati
+della prova sono corretti in applicazione del coefficiente di correzione di cui al
+numero 1 tabella 2, tale correzione può essere applicata in combinazione con l’FRF
+moltiplicando entrambi i coefficienti. Il coefficiente di correzione combinato non
+deve essere superiore a 5, a meno che il coefficiente di correzione di cui al numero 1
+tabella 2 sia superiore a 5.
+
+43
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
+
 Allegato 5
 (art. 20 lett. a n. 3)
 
@@ -2775,6 +2913,9 @@ un’interpretazione uniforme delle politiche e delle procedure seguite in mater
 qualità, ad esempio programmi di qualità, piani, manuali, registri e misure prese per
 garantire la rintracciabilità.
 La documentazione comprende in particolare quanto segue:
+
+44
+
 a.
 
 un manuale delle politiche di qualità, contenente una chiara definizione degli
@@ -2809,11 +2950,9 @@ f.
 
 gli strumenti di registrazione adottati.
 
-41
-
 817.023.21
 
-Derrate alimentari e oggetti d’uso
+O sui materiali e gli oggetti
 
 Allegato 6
 (art. 24 cpv. 1 e 3)
@@ -2878,11 +3017,11 @@ inferiore o uguale all’1 % (m/m) di sostanza.
 – Glicole trietilenico
 – Urea
 
-42
+45
 
 817.023.21
 
-O sui materiali e gli oggetti
+Derrate alimentari e oggetti d’uso
 
 Denominazione
 
@@ -2928,13 +3067,13 @@ a C20 e/o con acido adipico, citrico,
 12-idrossistearico (ossistearina) e
 ricinoleico
 
-43
+46
 
 817.023.21
 
-Denominazione
+O sui materiali e gli oggetti
 
-Derrate alimentari e oggetti d’uso
+Denominazione
 
 Limitazioni
 
@@ -2982,13 +3121,13 @@ e potassio
 – Diamminoetano di N,N’ distearolo,
 N,N’ dipalmitolo e N,N’ dioliolo
 
-44
+47
 
 817.023.21
 
-O sui materiali e gli oggetti
-
 Denominazione
+
+Derrate alimentari e oggetti d’uso
 
 Limitazioni
 
@@ -3029,18 +3168,18 @@ base di acido adipico, dietilentriammina ed epicloridrina o una
 miscela di epicloridrina e ammoniaca
 d. Resina poliammidepoliamminaepicloridrina a base di epicloridrina, dimetiladipato e dietilentriammina
 
-45
+48
 
 817.023.21
 
-Denominazione
+O sui materiali e gli oggetti
 
-Derrate alimentari e oggetti d’uso
+Denominazione
 
 Limitazioni
 
 e. Resina poliammidepoliamminaepicloridrina a base di epicloridrina, adipammide e diamminopropilmetilammina
-– Polietilenammine e polietilenimmineInferiore o uguale a 0,75 mg per dm2 di
+– Polietilenammine e polietilenimmine Inferiore o uguale a 0,75 mg per dm2 di
 pellicola non ricoperta.
 Contenuto di formaldeide libera inferiore o
 – Prodotto di condensazione di
@@ -3050,18 +3189,19 @@ ti seguenti:
 acido amminometilsolfonico, acido
 solfanilico, butanolo, diamminobutano, diamminodietilammina, diammino-dipropilammina, diamminopropano, dietilentriammina, trietilentetrammina, solfito di sodio, metanolo, etanolo, guanidina, tetraetilenpentammina
 Quarta classe
-– Prodotti di reazioni di ammine di oli
-alimentari con ossido di polietilene
-– Laurilsolfato di monoetanolammina
-
-46
 
 La quantità totale delle sostanze non deve
 essere superiore a 0,01 mg per dm2 di pellicola non ricoperta.
 
+– Prodotti di reazioni di ammine di oli
+alimentari con ossido di polietilene
+– Laurilsolfato di monoetanolammina
+
+49
+
 817.023.21
 
-O sui materiali e gli oggetti
+Derrate alimentari e oggetti d’uso
 
 Allegato 7
 (art. 24 cpv. 2)
@@ -3123,13 +3263,13 @@ polimerizzazione, idrogenazione o
 disproporzione e i loro esteri di metile, etile o alcoli polivalenti da C2
 a C6 o miscele di questi alcoli
 
-47
+50
 
 817.023.21
 
-Denominazione
+O sui materiali e gli oggetti
 
-Derrate alimentari e oggetti d’uso
+Denominazione
 
 Limitazioni
 
@@ -3163,15 +3303,15 @@ essere superiore a 6 mg per dm2 di vernice sul lato a contatto con le derrate al
 – Di-n-esilazelato
 – Dicicloesilftalato
 
-48
-
 Inferiore o uguale a 4,0 mg per dm2 di
 vernice sul lato a contatto con le derrate
 alimentari.
 
+51
+
 817.023.21
 
-O sui materiali e gli oggetti
+Derrate alimentari e oggetti d’uso
 
 Denominazione
 
@@ -3223,13 +3363,13 @@ saturi o insaturi, con un numero pari di atomi di carbonio da C8 a C20
 compresi e dell’acido ricinoleico
 con gli alcoli lineari etilico, butilico, amilico e oleico
 
-49
+52
 
 817.023.21
 
-Denominazione
+O sui materiali e gli oggetti
 
-Derrate alimentari e oggetti d’uso
+Denominazione
 
 Limitazioni
 
@@ -3289,13 +3429,13 @@ alimentari.
 – Isobutilacetato
 – Isopropilacetato
 – Propilacetato
-50
+53
 
 817.023.21
 
-O sui materiali e gli oggetti
-
 Denominazione
+
+Derrate alimentari e oggetti d’uso
 
 Limitazioni
 
@@ -3314,15 +3454,15 @@ acetato
 – Tetraidrofurano
 – Toluene
 
+54
+
 Inferiore o uguale a 0,06 mg per dm2 di
 vernice sul lato a contatto con le derrate
 alimentari.
 
-51
-
 817.023.21
 
-Derrate alimentari e oggetti d’uso
+O sui materiali e gli oggetti
 
 Allegato 8
 (art. 26 cpv. 1)
@@ -3368,54 +3508,11 @@ cadmio
 
 2.
 
-52
-
 Se un oggetto si compone di recipiente e coperchio, entrambi sono esaminati
 alle stesse condizioni. La somma dei due valori di rilascio per il piombo e
 per il cadmio si riferisce alla superficie (cpv. 1 lett. a) o al volume (cpv. 1
 lett. b e c) del solo recipiente. Per la valutazione si applicano i valori limite
 in mg/dm2 o in mg/l fissati al capoverso 1 per il recipiente corrispondente.
-
-O sui materiali e gli oggetti
-
-817.023.21
-Allegato 9
-(art. 32 cpv. 1)
-
-Elenco delle sostanze ammesse nella fabbricazione di materiali e
-oggetti di silicone e requisiti in merito16
-
-16
-
-Non pubblicato nella RU. L’elenco può essere ottenuto presso l’USAV, 3003 Berna, ed è
-pubblicato sul relativo sito Internet al seguente indirizzo: www.blv.admin.ch/imballaggi
-
-53
-
-817.023.21
-
-Derrate alimentari e oggetti d’uso
-
-Allegato 10
-(art. 35 cpv. 1)
-
-Elenco delle sostanze ammesse per la fabbricazione degli
-inchiostri per imballaggi e requisiti in merito17
-
-17
-
-54
-
-Non pubblicato nella RU. L’elenco può essere ottenuto presso l’USAV, 3003 Berna, ed è
-pubblicato sul relativo sito Internet al seguente indirizzo: www.blv.admin.ch/imballaggi
-
-O sui materiali e gli oggetti
-
-817.023.21
-Allegato 11
-(art. 38 cpv. 3 lett. b)
-
-Simbolo «Non mangiare»
 
 55
 
@@ -3423,6 +3520,58 @@ Simbolo «Non mangiare»
 
 Derrate alimentari e oggetti d’uso
 
+Allegato 933
+(art. 32 cpv. 1)
+
+Elenco delle sostanze ammesse nella fabbricazione di materiali e
+oggetti di silicone e requisiti in merito34
+
+33
+34
+
+56
+
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+L’elenco non è pubblicato né nella RU, né nella RS. Può essere ottenuto presso l’USAV,
+Schwarzenburgstrasse 155, 3003 Berna. Può anche essere consultato su sito Internet al
+seguente indirizzo: www.blv.admin.ch > Oggetti d’uso > Imballaggi
+
+817.023.21
+
+O sui materiali e gli oggetti
+
+Allegato 1035
+(art. 35 cpv. 1)
+
+Elenco delle sostanze ammesse per la fabbricazione degli
+inchiostri per imballaggi e requisiti in merito36
+
+35
+36
+
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+L’elenco non è pubblicato né nella RU, né nella RS. Può essere ottenuto presso l’USAV,
+Schwarzenburgstrasse 155, 3003 Berna. Può anche essere consultato su sito Internet al
+seguente indirizzo: www.blv.admin.ch > Oggetti d’uso > Imballaggi
+
+57
+
+817.023.21
+
+Derrate alimentari e oggetti d’uso
+
+Allegato 11
+(art. 38 cpv. 3 lett. b)
+
+Simbolo «Non mangiare»
+
+58
+
+O sui materiali e gli oggetti
+
+817.023.21
 Allegato 12
 (art. 39 cpv. 2)
 
@@ -3430,9 +3579,6 @@ Dichiarazione di conformità per i materiali e oggetti attivi e
 intelligenti
 La dichiarazione scritta di cui all’articolo 39 capoverso 2 deve contenere le seguenti
 informazioni:
-
-56
-
 a.
 
 l’identità e l’indirizzo della persona responsabile che emette la dichiarazione
@@ -3488,11 +3634,11 @@ dell’oggetto;
 j.
 
 in caso di utilizzazione di una barriera funzionale, la conferma che il materiale o l’oggetto attivo o intelligente è conforme all’articolo 37 capoverso 1
-lettera c; la migrazione della sostanza nella derrata o nel simulante alimenta-
-
-O sui materiali e gli oggetti
+lettera c; la migrazione della sostanza nella derrata o nel simulante alimenta59
 
 817.023.21
+
+Derrate alimentari e oggetti d’uso
 
 re non deve essere rilevabile quando è misurata con certezza statistica mediante un metodo di analisi avente un limite di rilevazione di 0,01 mg/kg;
 questo limite va sempre espresso come concentrazione nelle derrate alimentari o nei simulanti alimentari; si applica a un gruppo di composti, se strutturalmente e tossicologicamente correlati, in particolare isomeri o composti
@@ -3501,10 +3647,157 @@ La dichiarazione scritta deve consentire di individuare facilmente i materiali e
 fabbricazione dei componenti e deve essere rinnovata quando modifiche significative della produzione comportano cambiamenti della migrazione o quando sono
 disponibili nuovi dati scientifici.
 
-57
+60
+
+O sui materiali e gli oggetti
+
+817.023.21
+Allegato 1337
+(art. 40b cpv. 1)
+
+Requisiti particolari per le vernici e i rivestimenti
+1.
+
+BADGE, BFDGE e NOGE
+
+1.1
+
+Limite specifico di migrazione per il 2,2-bis(4-idrossifenil)propano bis(2,3epossipropil) etere (BADGE) e alcuni suoi derivati, materiali e oggetti dotati
+di vernice o rivestimento superficiale:
+a. La somma delle migrazioni delle sostanze seguenti:
+1. BADGE
+(N. CAS 1675-54-3)
+2. BADGE.H2O
+(N. CAS 76002-91-0)
+3. BADGE.2H2O
+(N. CAS 5581-32-8)
+non deve superare i seguenti limiti:
+– 9 mg/kg nelle derrate o nei simulanti alimentari; oppure
+– 9 mg/6 dm2 conformemente ai casi previsti al numero 2.1
+dell’allegato 4
+b. La somma delle migrazioni delle sostanze seguenti:
+1. BADGE.HCl
+(N. CAS 13836-48-1)
+2. BADGE.2HCl
+(N. CAS 4809-35-2)
+(N. CAS 227947-06-0)
+3. BADGE.H2O.HCl
+non deve superare i seguenti limiti:
+– 1 mg/kg nelle derrate o nei simulanti alimentari; oppure
+– 1 mg/6 dm2 conformemente ai casi previsti al numero 2.1
+dell’allegato 4
+
+1.2
+
+Lʼutilizzo e/o la presenza di glicidil eteri del Novolac (NOGE), ivi compreso
+il bis(4-idrossifenil)metano bis(2,3-epossipropil) etere (BFDGE, n. CAS
+39817-09-9) sono vietati nella fabbricazione dei materiali e degli oggetti.
+
+1.3
+
+I requisiti di cui ai numeri 1.1 e 1.2 non si applicano ai contenitori o ai
+serbatoi di stoccaggio di capacità superiore a 10 000 litri o alle tubature a
+essi in dotazione o a essi collegate, dotati di rivestimenti speciali denominati
+«ad alto rendimento».
+
+2.
+
+2,2-bis(4-idrossifenil)propano (BPA)
+
+2.1
+
+La migrazione nelle o sulle derrate alimentari del 2,2-bis(4-idrossifenil)propano (BPA, n. CAS 80-05-7) proveniente da vernici o rivestimenti
+applicati su materiali e oggetti non deve superare un limite di migrazione
+specifica di 0,05 mg di BPA per kg di derrata alimentare (mg/kg).
+
+2.2
+
+In deroga al numero 2.1, non è ammessa alcuna migrazione di BPA proveniente da vernici o rivestimenti applicati a materiali e oggetti specificamente
+
+37
+
+Introdotto dal n. II cpv. 1 dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+61
 
 817.023.21
 
-58
+Derrate alimentari e oggetti d’uso
+
+destinati a venire a contatto con formule per lattanti, formule di proseguimento, alimenti a base di cereali, alimenti per la prima infanzia, alimenti a
+fini medici speciali creati per soddisfare le esigenze nutrizionali dei lattanti e
+dei bambini nella prima infanzia o bevande a base di latte e prodotti analoghi
+specificamente destinati ai bambini nella prima infanzia ai sensi dell’ordinanza del DFI del 16 dicembre 201638 sulle derrate alimentari destinate alle
+persone con particolari esigenze nutrizionali.
+
+3.
+
+Vernici e rivestimenti destinati a entrare in contatto con l’acqua
+potabile
+In deroga ai numeri 1 e 2, le vernici e i rivestimenti destinati a entrare in
+contatto con l’acqua potabile non devono cedere i loro costituenti in quantità
+superiori ai valori figuranti nel presente allegato divisi per 20
+(LMSacqua = LMSderrate alimentari/20).
+
+38
+
+62
+
+RS 817.022.104
+
+O sui materiali e gli oggetti
+
+817.023.21
+Allegato 1439
+(art. 40b cpv. 2)
+
+Dichiarazione di conformità per le vernici e i rivestimenti
+La dichiarazione di conformità di cui all’articolo 40b capoverso 2 deve contenere le
+seguenti informazioni:
+
+39
+
+a.
+
+l’identità e l’indirizzo della persona responsabile che rilascia la dichiarazione di conformità;
+
+b.
+
+l’identità e l’indirizzo della persona responsabile che fabbrica o importa il
+materiale o l’oggetto che ne è dotato;
+
+c.
+
+l’identità del materiale o dell’oggetto che ne è dotato;
+
+d.
+
+la data della dichiarazione;
+
+e.
+
+la conferma che la vernice o il rivestimento è conforme alle prescrizioni legali applicabili;
+
+f.
+
+le specifiche relative all’utilizzo del materiale o dell’oggetto che ne è dotato,
+quali:
+1. i tipi di derrate alimentari destinate a essere messe a contatto con il
+materiale o l’oggetto,
+2. la durata e la temperatura di trattamento e conservazione a contatto con
+le derrate alimentari,
+3. il massimo rapporto tra superficie a contatto con la derrata alimentare e
+il volume, per il quale è stata accertata la conformità in base ai requisiti
+legali.
+
+Introdotto dal n. II cpv. 1 dell’O del DFI del 23 ott. 219, in vigore dal 1° dic. 2019
+(RU 2019 3371).
+
+63
+
+817.023.21
+
+64
 
 Derrate alimentari e oggetti d’uso
