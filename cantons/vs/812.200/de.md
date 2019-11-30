@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.200"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/812.200/versions/2421/show_as_json"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/812.200/versions/2567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 04.03.2009 (Stand 01.05.2018)
+vom 04.03.2009 (Stand 01.12.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -116,6 +116,30 @@ verordnet:
 ###### Art. 11 Bereitschaftsdienst
 
 <sup>1</sup> Der Name, die Adresse und das Mittel zur Erreichung der Dienst habenden Apotheke müssen in allen öffentlichen Apotheken, die sich am selben Bereitschaftsdienst beteiligen, ausgehängt werden.
+
+###### Art. 11a \* Tätigkeitsgebiet
+
+<sup>1</sup> Es dürfen nur Apotheker Impfungen oder Blutentnahmen vornehmen, die den Weiterbildungstitel der Foederatio Pharmaceutica Helvetiae (FPH) Impfen und Blutentnahme oder ein als gleichwertig anerkanntes Zertifikat erworben haben.
+
+<sup>2</sup> Apotheker sind ausschliesslich zur transkutanen kapillaren Blutentnahme befugt.
+
+<sup>3</sup> Apotheker sind befugt gewisse Impfungen vorzunehmen, die vom Departement in Richtlinien vorgegeben werden.
+
+<sup>4</sup> Bedingungen für die Imfpung:
+
+- a) die Apotheke muss für die Impfung über passende Räumlichkeiten verfügen, mit einem nicht einsehbaren und akustisch abgetrennten Bereich, in dem die Hygienevorschriften strikte eingehalten werden;
+- b) ein sachgerechter Notfallplan wird ins Qualitätssicherungssystem der Apotheke aufgenommen;
+- c) die Haftpflichtversicherung der Apotheke muss die Impftätigkeit mitumfassen.
+
+<sup>5</sup> Blutentnahme und Impfung dürfen nur bei Patienten über 16 Jahren durchgeführt werden, die keine besonderen gesundheitlichen Risiken aufweisen.
+
+<sup>6</sup> Apotheker dürfen ausschliesslich Untersuchungen durchführen, die der Gesundheitsförderung und Prävention von Krankheiten dienen.
+
+<sup>7</sup> Nach einer Untersuchung in der Apotheke sind Apotheker weder befugt Diagnosen zu erstellen noch allfällige entsprechende medikamentöse Behandlungen zu verordnen. Die Untersuchungsergebnisse werden den Patienten mit einer passenden Beratung mitgeteilt. Auf Anfrage des Patienten kann der Apothker die Ergebnisse einem bestimmten Arzt mitteilen.
+
+<sup>8</sup> Es dürfen nur Apotheker Untersuchungen durchführen, deren Untersuchungen die Qualitätskriterien gemäss dem Gesetz über die Krankenversicherung (KVG) und den entsprechenden Verordnungen erfüllen.
+
+<sup>9</sup> Die Apothker müssen eine Patientendokumentation anlegen, mit dem vorgenommenen Eingriff und dem Ergebnis, um gegebenfalls die Rückverfolgbarkeit und zuverlässige Kommunikation des Ergebnisses an weitere Gesundheitsfachpersonen zu ermöglichen.
 
 ## 3.3 Institutionsapotheken
 
@@ -393,10 +417,12 @@ CSW BO/Abl. 17/2009
 |---|---|---|---|---|
 | 04.03.2009 | 01.07.2009 | Erlass | Erstfassung | BO/Abl. 17/2009 |
 | 21.03.2018 | 01.05.2018 | Art. 36a | eingefügt | BO/Abl. 13/2018 |
+| 09.10.2019 | 01.12.2019 | Art. 11a | eingefügt | RO/AGS 2019-087 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 04.03.2009 | 01.07.2009 | Erstfassung | BO/Abl. 17/2009 |
+| Art. 11a | 09.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-087 |
 | Art. 36a | 21.03.2018 | 01.05.2018 | eingefügt | BO/Abl. 13/2018 |
