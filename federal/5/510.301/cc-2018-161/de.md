@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/161"
 title: "Verordnung vom 21. Februar 2018 über die Verwaltung der Armee (VVA)"
 short: "VVA"
 lang: "de"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-161-20180401-de-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20191201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-161-20191201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.301
 
 (VVA)
-vom 21. Februar 2018 (Stand am 1. April 2018)
+vom 21. Februar 2018 (Stand am 1. Dezember 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 142 Absatz 3 und 150 Absatz 1 des Militärgesetzes
@@ -72,7 +72,9 @@ SR 510.30
 
 Militärische Organisation und Verwaltung
 
-2 Angestellte des Bundes können die Funktion als Rechnungsführerin oder Rechnungsführer im Rahmen ihrer beruflichen Tätigkeit ausüben.
+2 Angestellte des Bundes können die Funktion als Rechnungsführerin oder Rech-
+
+nungsführer im Rahmen ihrer beruflichen Tätigkeit ausüben.
 3 In besonderen Fällen bezeichnet die LBA die Rechnungsführerin oder den Rech-
 
 nungsführer.
@@ -122,12 +124,12 @@ Kontrollen durch.
 2 Die Kontrollen sind in Diensten von höchstens einem Monat Dauer mindestens
 
 einmal, in längeren Diensten mindestens einmal monatlich durchzuführen.
-
 3 Die Kontrollstelle trägt die Kontrolle in die Buchhaltungsunterlagen der administ-
 
 rativ unterstellten Person ein und bescheinigt die Kontrolle sowie die ordnungsgemässe Buchführung. Sie teilt das Ergebnis der Kontrolle der Kommandantin oder
 dem Kommandanten mit.
 4 Bei Unregelmässigkeiten ordnet die Kommandantin oder der Kommandant die
+
 notwendigen Massnahmen an und meldet den Sachverhalt auf dem Dienstweg.
 
 2
@@ -144,7 +146,6 @@ Grundsätze
 1 Die LBA legt die Form der Truppenbuchhaltung, die Grundsätze sowie die zu
 
 verwendenden Applikationen und Formulare fest.
-
 2 Der Lehrverband Logistik erstellt die Ausbildungsgrundlagen.
 
 Art. 8
@@ -189,7 +190,6 @@ Buchhaltungsperiode
 1 Die Buchhaltungsperiode der Truppenbuchhaltung dauert maximal einen Kalen-
 
 dermonat.
-
 2 Über Ausnahmen entscheidet die LBA.
 
 Art. 11
@@ -212,11 +212,9 @@ Kreditbegehren
 
 vorgesehen sind, so reicht sie oder er auf dem Dienstweg ein Kreditbegehren an die
 LBA ein.
-
 2 Über Kreditbegehren bis zu 50 000 Franken entscheidet die LBA, über Begehren
 
 um höhere Beträge die Gruppe Verteidigung.
-
 3 Die LBA führt über die Kreditbegehren Kontrolle und legt das Abrechnungsver-
 
 fahren fest.
@@ -229,7 +227,6 @@ Grundsätze
 1 Die Rechnungsführerin oder der Rechnungsführer hat für die sichere Aufbewah-
 
 rung der Gelder während des Dienstes zu sorgen.
-
 2 Die Vermengung von eigenem Geld mit Geldern der Kassen ist verboten.
 3 Dienstkassen, Depotkassen, Kantinenkassen und Materialverlustkassen dürfen nur
 
@@ -254,12 +251,10 @@ Kantinenkasse
 1 Sofern die Truppe eine Kantine führt, muss sie eine Kantinenkasse führen. Bei der
 
 Auflösung der Kantine ist der allfällige Überschuss in der Dienstkasse zu vereinnahmen und auszuweisen.
-
 2 Die LBA entscheidet über das Sortiment und die Gewinnspanne und regelt die
 
 Gewinnverwendung.
 Art. 17
-
 1 Eine
 
 Materialverlustkasse
@@ -340,7 +335,6 @@ Militärische Organisation und Verwaltung
 2 Vorauszahlungen, Darlehen und Vorschüsse an Lieferantinnen und Lieferanten
 
 sind verboten.
-
 3 Die Jahresbuchhaltungen sind bargeldlos zu führen.
 4 Über Ausnahmen im Einzelfall entscheidet die LBA.
 
@@ -351,8 +345,8 @@ Revision
 
 1 Die Kontrollstelle überprüft die Buchhaltung, bevor diese weitergeleitet wird.
 2 Jede Kontrollstelle ist gegenüber ihrer übergeordneten Stelle für die Kontrolle
-verantwortlich.
 
+verantwortlich.
 Art. 25
 
 Aufgebot von Rechnungsführerinnen oder Rechnungsführern
@@ -361,10 +355,9 @@ Aufgebot von Rechnungsführerinnen oder Rechnungsführern
 
 führer zur Rechnungsabgabe, Auskunftserteilung oder zu ergänzenden Arbeiten
 aufbieten. Für solche Aufgebote werden keine finanziellen Entschädigungen entrichtet.
-
 2 Die LBA kann in besonderen Fällen für die Kontrolle ausserordentlicher Ausgaben
-Fachleute beiziehen.
 
+Fachleute beiziehen.
 Art. 26
 
 Revision im Assistenz- und im Aktivdienst
@@ -376,7 +369,6 @@ zu erfolgen. Fehler und Mängel sind sofort zu beheben.
 2 Die LBA trifft die zur Behebung der Fehler und Mängel erforderlichen Massnah-
 
 men.
-
 Art. 27
 
 Aufbewahrung der Buchhaltungsunterlagen
@@ -506,7 +498,6 @@ Rekrut
 2 Dienstleistungen, die der Stellung in einem höheren Grad entsprechen, berechtigen
 
 nicht zu einem höheren Sold.
-
 3 Im Gradsold sind die Vergütungen für den Transport des Militärgepäcks von der
 
 Wohnung zur Bahnstation und zurück inbegriffen.
@@ -531,9 +522,9 @@ c.
 Stufe Truppenkörper oder des Grades eines Hauptmanns.
 
 2 Die Gruppe Verteidigung regelt die Höhe der Soldzulage unter Berücksichtigung
+
 des Grades und der Funktion der Angehörigen der Armee sowie der Natur, der
 Dauer und der Besonderheiten der Grundausbildungsdienste.
-
 Art. 33
 
 Funktionssold
@@ -579,7 +570,6 @@ Urlaub
 1 Angehörige der Armee sind für die Dauer der allgemeinen Urlaube sowie für die
 
 Reisetage von persönlichen Urlauben soldberechtigt.
-
 2 Im Urlaub aus dem Dienst Entlassene sind bis zum Tag des Urlaubsantritts sold-
 
 berechtigt.
@@ -602,7 +592,6 @@ Erkrankung: zivilmedizinische Versorgung
 1 Erkrankte Angehörige der Armee sind bei einer Abklärung in einem Zivilspital bis
 
 zu drei Tage soldberechtigt.
-
 2 Bei einer länger dauernden Behandlung in einem Zivilspital oder bei der Verset-
 
 zung in häusliche Behandlung scheidet die betroffene Person direkt aus dem Dienst
@@ -632,10 +621,10 @@ Militärische Organisation und Verwaltung
 Untersuchungsrichter oder der Untersuchungsrichterin zuhanden der Gerichtskasse
 abzuliefern.
 2 Wird das Verfahren eingestellt oder die beschuldigte Person freigesprochen, so
+
 werden ihr die zurückbehaltenen Gelder vollständig ausbezahlt. Die Gerichtskasse
 vergütet ihr den Sold für die Zeit der Haft, längstens aber bis zur Entlassung der
 Truppe.
-
 Art. 42
 
 Arrest
@@ -646,11 +635,9 @@ Art. 43
 
 Todesfall
 
-1 Für
+1 Für im Dienst verstorbene Angehörige der Armee ist die Besoldung bis zum To-
 
-im Dienst verstorbene Angehörige der Armee ist die Besoldung bis zum
-Todestag zu berechnen.
-
+destag zu berechnen.
 2 Für die Bestattung können folgende Kosten zulasten der Dienstkasse übernommen
 
 werden:
@@ -677,7 +664,6 @@ Zeitpunkt, Vorschüsse
 2 Angehörige der Armee können bei der Kommandantin oder dem Kommandanten
 
 um Soldvorschüsse ersuchen.
-
 3 Die Kommandantin oder der Kommandant darf Soldvorschüsse nur im Rahmen
 
 der bereits geleisteten Diensttage anordnen.
@@ -712,10 +698,9 @@ Verpflegungsmittel
 1 Der Verpflegungskredit ist für die Beschaffung aller Lebensmittel für die Verpfle-
 
 gung der Truppe (Verpflegungsmittel) bestimmt.
-
 2 Die LBA bestimmt die produktespezifischen Qualitätsmerkmale und die Herkunft
-der Verpflegungsmittel.
 
+der Verpflegungsmittel.
 Art. 48
 
 Benützung des Verpflegungskredits
@@ -723,13 +708,13 @@ Benützung des Verpflegungskredits
 1 Der nicht beanspruchte Verpflegungskredit aus Schulen und Kursen verfällt am
 
 Ende der Dienstleistung.
-
 2 Wird der Verpflegungskredit überschritten, so ist der Fehlbetrag in der Dienstkasse
 
 als Einnahme zugunsten des Bundes zu verbuchen. Eine Übertragung auf den nächsten Dienst ist nicht gestattet. Die Kommandantinnen und Kommandanten von Formationen können in begründeten Fällen einen Ausgleich innerhalb ihrer Formation
 anordnen.
-3 In besonderen Fällen entscheidet die LBA, ob Überschreitungen des Verpflegungskredits als Ausgaben zulasten des Bundes übernommen werden.
+3 In
 
+besonderen Fällen entscheidet die LBA, ob Überschreitungen des Verpflegungskredits als Ausgaben zulasten des Bundes übernommen werden.
 Art. 49
 
 Notverpflegung und Tagesportion
@@ -737,7 +722,6 @@ Notverpflegung und Tagesportion
 1 Die LBA legt die Zusammensetzung der Spezialration und Notration (Notverpfle-
 
 gung) fest.
-
 2 Für den Aktivdienst legt die LBA im Einvernehmen mit den Organen der wirt-
 
 schaftlichen Landesversorgung die Tagesportion fest.
@@ -755,6 +739,7 @@ Verpflegung bei einer Mobilmachung
 
 bei einer Mobilmachung eine vollständige Verpflegungsautonomie der
 Angehörigen der Armee befohlen, so werden diese für den ersten Tag mit 10 Franken und für den zweiten Tag mit 15 Franken entschädigt.
+
 2 Es bestehen für diese Tage keine weiteren Verpflegungsberechtigungen.
 
 11
@@ -775,9 +760,10 @@ Art. 53
 Haushalt
 
 1 Die Verpflegung wird grundsätzlich im Truppenhaushalt zubereitet.
-2 Jede Formation führt in der Regel einen eigenen Haushalt. Formationen, für welche die Führung eines eigenen Haushalts nicht möglich oder unzweckmässig ist,
-sind dem Haushalt einer anderen Formation anzuschliessen.
+2 Jede Formation führt in der Regel einen eigenen Haushalt. Formationen, für wel-
 
+che die Führung eines eigenen Haushalts nicht möglich oder unzweckmässig ist,
+sind dem Haushalt einer anderen Formation anzuschliessen.
 Art. 54
 
 Überwachung
@@ -786,7 +772,6 @@ Art. 54
 
 tige Vorkehrungen die Verpflegung der Truppe sichergestellt ist und dass die Truppe
 gesund und ausreichend verpflegt wird.
-
 2 Sie sorgen dafür, dass keine Lebensmittel verschwendet oder missbräuchlich ver-
 
 wendet werden.
@@ -799,7 +784,6 @@ Serviceentschädigung
 auf den Waffenplätzen und den dazugehörenden Aussenstandorten wird zulasten der
 Dienstkasse eine Entschädigung für Bedienung, Gedeck, Tischwäsche und kleine
 Zutaten (Serviceentschädigung) ausgerichtet, sofern die LBA dies bewilligt hat.
-
 2 In allen übrigen Fällen übernimmt der Bund keine Kosten für die Serviceentschä-
 
 digung. Solche Kosten fallen ausschliesslich zulasten des Angehörigen der Armee.
@@ -810,8 +794,9 @@ Abgabe an Dritte
 1 Rechnungsführerinnen und Rechnungsführer haben für die Abgabe von Truppen-
 
 verpflegung an Dritte Entschädigungen zu verlangen.
+2 Sie verlangen von Bundesangestellten und auf Waffenplätzen stationierten kanto-
 
-2 Sie verlangen von Bundesangestellten und auf Waffenplätzen stationierten kantonalen Mitarbeiterinnen und Mitarbeitern pro Frühstück 7 Franken und pro Mittagund Nachtessen je 10 Franken, sofern ein dienstliches Interesse an vom Truppenhaushalt bezogener Verpflegung besteht.
+nalen Mitarbeiterinnen und Mitarbeitern pro Frühstück 7 Franken und pro Mittagund Nachtessen je 10 Franken, sofern ein dienstliches Interesse an vom Truppenhaushalt bezogener Verpflegung besteht.
 3 In den übrigen Fällen ist die Bewilligung durch die Kommandantin oder den
 
 Kommandant bei der LBA einzuholen. Diese legt die Entschädigung im Einzelfall
@@ -842,8 +827,8 @@ Naturalverpflegung ausserhalb des Truppenhaushalts
 
 Verpflegungsmittel einer Gaststätte oder einer Privatperson zur Zubereitung gegen
 Entrichtung einer Entschädigung abzugeben.
-
 2 Für die Zubereitung der Verpflegung durch Gaststätten oder Private beträgt die
+
 Entschädigung inklusive Küchenbenützung und Brennmaterial:
 Fr.
 
@@ -906,21 +891,20 @@ Selbstsorge
 1 Die Truppe beschafft die Verpflegungsmittel im Ausbildungs- und im Assistenz-
 
 dienst durch freien Einkauf (Selbstsorge).
-
 2 Im
 
 Aktivdienst erfolgt die Selbstsorge nach den Weisungen des Kommandos
 Operationen.
 
-3 Durch Selbstsorge beschaffte Verpflegungsmittel, die nicht bis Dienstende aufgebraucht werden können, sind bestmöglich zugunsten der Dienstkasse und unter
-Gutschrift des vereinnahmten Betrags in der Verpflegungsabrechnung zu verkaufen.
+3 Durch Selbstsorge beschaffte Verpflegungsmittel, die nicht bis Dienstende aufge-
 
+braucht werden können, sind bestmöglich zugunsten der Dienstkasse und unter
+Gutschrift des vereinnahmten Betrags in der Verpflegungsabrechnung zu verkaufen.
 Art. 62
 
 Verbrauch von Verpflegungsmitteln
 
-Die den Truppen gelieferten Verpflegungsmittel sind ausschliesslich für ihren
-Eigenverbrauch bestimmt.
+Die den Truppen gelieferten Verpflegungsmittel sind ausschliesslich für ihren Eigenverbrauch bestimmt.
 Art. 63
 
 Armeeproviant
@@ -945,7 +929,6 @@ oder für deren Benützung eine vertragliche Regelung besteht, haben die Kommand
 2 Stellungspflichtige haben während der Teilnahme an der Rekrutierung Anspruch
 
 auf die nötige Unterkunft.
-
 14
 
 Verwaltung der Armee. V
@@ -980,6 +963,7 @@ Vorübergehende Abwesenheit
 fünf Nächten kann die Truppe die Unterkunftsräume mit ihren Einrichtungen belegt
 lassen. Bei längerer Abwesenheit sind die Unterkunftsräume zurückzugeben.
 2 Zimmer sind zu räumen, sofern die Abwesenheit länger als drei Nächte dauert oder
+
 an einem andern Ort Zimmerunterkunft bezogen wird.
 3 Die LBA kann Ausnahmen bewilligen.
 
@@ -996,7 +980,6 @@ höher als die vom Bundesrat festgesetzte Zimmerentschädigung, so trägt die Ge
 mit Betten oder Matratzen und dem nötigen Mobiliar einzurichten. Den Gemeinden
 werden dafür die Entschädigungen für Kantonnemente sowie für Matratzen- oder
 Bettbenützung ausgerichtet.
-
 3 Beziehen die in Absatz 1 genannten Personen mit Bewilligung der Kommandantin
 
 oder des Kommandanten andere als von der Gemeinde zugewiesene Zimmer oder
@@ -1004,7 +987,6 @@ Unterkünfte, so haben sie die Mehrkosten zu tragen.
 4 In besonderen Fällen kann die LBA die Zimmerentschädigung bis auf höchstens
 
 200 Franken pro Person und Nacht erhöhen.
-
 5 Die Angehörigen der Armee haben die Zimmerkosten mit der Logisgeberin oder
 
 dem Logisgeber selber abzurechnen.
@@ -1029,7 +1011,6 @@ Pauschalentschädigung
 meinden und Privaten Pauschalentschädigungen vereinbaren. Für nicht vom Bund
 subventionierte, ständig eingerichtete Kantonnemente kann sie eine Erhöhung der
 Pauschalentschädigung um bis zu 40 Prozent pro Person und Tag bewilligen.
-
 2 Sie gibt ein Verzeichnis der Gemeinden und Privaten heraus, mit welchen Pau-
 
 schalentschädigungen vereinbart worden sind.
@@ -1048,7 +1029,6 @@ Benützung von Zeltplätzen und Sportanlagen
 
 Kommandantinnen und Kommandanten bei der LBA vorgängig ein Gesuch um
 Entschädigung einzureichen.
-
 2 Die LBA kann die Entschädigung im Rahmen der Kantonnementsentschädigungen
 
 bewilligen.
@@ -1153,9 +1133,9 @@ Zimmer zu nächtigen, so wird weder eine Zimmerentschädigung noch eine Logisent
 Militärische Organisation und Verwaltung
 
 2 Das militärische Personal hat, sofern es nicht besoldeten Militärdienst leistet, für
+
 seine Unterkunft selbst aufzukommen und seine Zimmer der Quartiergeberin oder
 dem Quartiergeber direkt zu bezahlen.
-
 Art. 80
 
 Schiessanlagen
@@ -1165,11 +1145,14 @@ Schiessanlagen
 ne der Truppe zur Verfügung stellen, richtet der Bund für die Aufsicht während des
 Schiessens auf elektrischen Transportscheiben- und Duellanlagen sowie elektronischen Trefferanzeigeanlagen auf Verlangen eine Stundenentschädigung von
 25 Franken pro Stunde aus.
-2 Wird keine Stundenentschädigung verlangt, so richtet der Bund für die Bereitstellung, Übernahme und Übergabe der Anlage eine einmalige Entschädigung von
-50 Franken aus.
-3 Zusätzlich richtet der Bund für die Benützung der Schiessanlage, des Scheibenund Zeigermaterials, einschliesslich Aufziehen von neuen Scheibenbildern, sowie
-für den Material- und Stromverbrauch folgende Entschädigungen pro Schuss aus:
+2 Wird keine Stundenentschädigung verlangt, so richtet der Bund für die Bereitstel-
 
+lung, Übernahme und Übergabe der Anlage eine einmalige Entschädigung von
+50 Franken aus.
+3 Zusätzlich richtet der Bund für die Benützung der Schiessanlage, des Scheiben-
+
+und Zeigermaterials, einschliesslich Aufziehen von neuen Scheibenbildern, sowie
+für den Material- und Stromverbrauch folgende Entschädigungen pro Schuss aus:
 a.
 
 bei einfachen Schiessanlagen (Zugscheiben): 17 Rappen;
@@ -1222,14 +1205,12 @@ Vereinbarung
 
 Die LBA legt im Einvernehmen mit den Transportunternehmen des öffentlichen
 Verkehrs das Vertragswerk für die Reisen und Transporte der Truppe, Stellungspflichtigen und Militärbehörden fest.
-Art. 85
+Art. 853
 
 Anrecht
 
-Bei Reisen zulasten des Bundes haben Offizierinnen und Offiziere sowie höhere
-Unteroffizierinnen und höhere Unteroffiziere Anrecht auf die Benützung der
-1. Klasse, alle übrigen Angehörigen der Armee sowie Stellungspflichtige auf die
-Benützung der 2. Klasse.
+Bei Reisen zulasten des Bundes haben Offiziere, Offiziersanwärterinnen und -anwärter, höhere Unteroffiziere sowie höhere Unteroffiziersanwärterinnen und -anwärter Anrecht auf die Benützung der 1. Klasse, alle übrigen Angehörigen der Armee
+sowie Stellungspflichtige auf die Benützung der 2. Klasse.
 Art. 86
 
 Rückerstattung von Billettkosten
@@ -1269,16 +1250,21 @@ Reisevergütung an Auslandschweizerinnen und Auslandschweizer:
 und Auslandschweizer, die andere Ausbildungsdienste
 leisten, müssen die Reisekosten für die Hin- und Rückreise zwischen dem ausländischen Wohnort und der Grenzübergangsstation oder dem Flughafen selber bezahlen.
 
-2 Sofern eine Kommandantin oder ein Kommandant aus Kadermangel die Einberu-
+3
 
-fung von Angehörigen der Armee mit Auslandurlaub zu diesen Ausbildungsdiensten
-als unbedingt erforderlich erachtet und die Angehörigen der Armee bereit sind, den
+Fassung gemäss Ziff. III der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019
+(AS 2019 3233).
+
 19
 
 510.301
 
 Militärische Organisation und Verwaltung
 
+2 Sofern eine Kommandantin oder ein Kommandant aus Kadermangel die Einberu-
+
+fung von Angehörigen der Armee mit Auslandurlaub zu diesen Ausbildungsdiensten
+als unbedingt erforderlich erachtet und die Angehörigen der Armee bereit sind, den
 Dienst freiwillig zu leisten, kann die LBA auf begründetes vordienstliches Gesuch
 die Rückerstattung der Billettkosten für die Hin- und Rückreise zwischen dem
 ausländischen Wohnort und der Grenzübergangsstation oder dem Flughafen bewilligen.
@@ -1313,7 +1299,6 @@ Epidemien
 1 Bei Epidemien oder in anderen besonderen Fällen kann die Oberfeldärztin oder der
 
 Oberfeldarzt auf Antrag der Kommandantin oder des Kommandanten die vorübergehende Anstellung von gelerntem Zivilkrankenpflegepersonal bewilligen.
-
 2 Das mit Bewilligung der Oberfeldärztin oder des Oberfeldarztes angestellte zivile
 
 Krankenpflegepersonal wird nach Anordnungen des Kommandos Operationen
@@ -1328,23 +1313,23 @@ Art. 94
 Vorladen von Sanitätsoffizierinnen und Sanitätsoffizieren
 
 Die Oberfeldärztin oder der Oberfeldarzt kann Sanitätsoffizierinnen oder Sanitätsoffiziere, die ihre Pflichten in Bezug auf das sanitätsdienstliche Rapportwesen nicht
-oder mangelhaft erfüllen, zur Erstellung oder Bereinigung der Rapporte, zur Auskunftserteilung oder zu ergänzenden Arbeiten über das Kommando Ausbildung
-vorladen. Für solche Vorladungen werden keine Kosten erstattet.
+oder mangelhaft erfüllen, zur Erstellung oder Bereinigung der Rapporte, zur Aus-
 
 20
 
 Verwaltung der Armee. V
 
-Art. 95
-
 510.301
+
+kunftserteilung oder zu ergänzenden Arbeiten über das Kommando Ausbildung
+vorladen. Für solche Vorladungen werden keine Kosten erstattet.
+Art. 95
 
 Medikamente
 
 1 Medikamente sind in der Regel bei der Armeeapotheke zu beziehen; kleine Bezüge
 
 dürfen im freien Handel erfolgen.
-
 2 Die LBA regelt die Einzelheiten des Bezugs.
 
 Art. 96
@@ -1363,8 +1348,10 @@ Einsatz von Sanitätsformationen in Zivilspitälern
 Angehörige der Sanitätstruppen zu Dienstleistungen in Zivilspitälern
 eingesetzt, so ist für die Leistungen des Spitals eine Entschädigung pro Person und
 Einsatztag an die Spitalverwaltung auszurichten.
-2 Für die Leistungen beim Einsatz von Angehörigen der Sanitätstruppen in Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
 
+2 Für die Leistungen beim Einsatz von Angehörigen der Sanitätstruppen in Zivil-
+
+spitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
 a.
 
 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch das Kommando Operationen angeordnet oder bewilligt
@@ -1374,11 +1361,9 @@ b.
 
 3 Franken bei Fachausbildung zu Spezialistinnen und Spezialisten der Sanitätstruppen und bei Spitalpraktika während den Sanitätsrekrutenschulen.
 
-3 In
+3 In der Pauschalentschädigung enthalten sind die Kosten für Bereitstellung der
 
-der Pauschalentschädigung enthalten sind die Kosten für Bereitstellung der
-Büros, Reinigung der verschiedenen Arbeitsräume, Abgabe, Reinigung und
-Instandstellung der Spitalwäsche und sonstige Nebenauslagen.
+Büros, Reinigung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der Spitalwäsche und sonstige Nebenauslagen.
 
 8. Kapitel: Zivile Seelsorgerinnen und Seelsorger
 Art. 98
@@ -1386,7 +1371,6 @@ Art. 98
 
 Armeeseelsorger aufgeboten werden, so darf eine zivile Seelsorgerin oder ein ziviler
 Seelsorger beigezogen werden.
-
 2 Zivile Seelsorgerinnen und Seelsorger, die bei besonderen Militärgottesdiensten
 
 mitwirken, werden zu den ortsüblichen Ansätzen zulasten der Dienstkasse entschädigt.
@@ -1448,7 +1432,6 @@ Miete, Einsatz
 1 Die LBA schliesst mit der Halterin oder dem Halter eines zu mietenden zivilen
 
 Fahrzeugs einen privatrechtlichen Mietvertrag ab.
-
 2 Die gemieteten Fahrzeuge werden von Angehörigen der Armee bedient.
 3 Sie verkehren mit ihren kantonalen Kontrollschildern. Ausnahmefahrzeuge, die
 
@@ -1468,7 +1451,6 @@ Einsatz von Ausnahmefahrzeugen
 
 die in ihrem zivilen Beruf solche Fahrzeuge führen und eine entsprechende militärische Fahrberechtigung besitzen.
 2 Zuständig für den Einsatz ist die LBA in Zusammenarbeit mit dem Kommando
-
 Operationen und den Kantonen.
 
 3. Abschnitt:
@@ -1477,7 +1459,6 @@ Art. 104
 1 Die LBA kann zugunsten der Truppe Transport- oder Arbeitsaufträge an Trans-
 
 portunternehmen oder Garagenbetriebe erteilen.
-
 2 Die zivilen Fahrzeuge werden von zivilem Personal bedient.
 3 Für die Benützung von privaten Garagenbetrieben werden bezahlt:
 Motorrad oder
@@ -1486,8 +1467,8 @@ der Geländepersonenwagen
 Fr.
 
 a. einmalige Benützung von Waschplatz
-inkl. Schlauchmaterial und Wasser
 2.—
+inkl. Schlauchmaterial und Wasser
 b. Zuschlag für:
 – Benützung des Liftes
 –
@@ -1528,7 +1509,6 @@ Grundsätze
 3 Der Halterin oder dem Halter sind vor der Verwendung die Bedingungen nach den
 
 Artikeln 106–109 bekanntzugeben.
-
 4 Dienstlich verwendete Fahrzeuge sind von der Halterin, dem Halter oder der von
 
 ihr oder ihm beauftragten Person zu führen.
@@ -1589,7 +1569,10 @@ Haftung
 
 Bund übernimmt Schäden an dienstlich verwendeten zivilen Fahrzeugen,
 sofern nicht Dritte dafür haftbar gemacht werden können.
-2 Wird der Schaden von der Kaskoversicherung der Halterin oder des Halters übernommen, so ersetzt der Bund den Selbstbehalt oder den Bonusverlust.
+
+2 Wird der Schaden von der Kaskoversicherung der Halterin oder des Halters über-
+
+nommen, so ersetzt der Bund den Selbstbehalt oder den Bonusverlust.
 3 Der Bund haftet nicht für Schäden, die die Fahrzeugführerin oder der Fahrzeugfüh-
 
 rer vorsätzlich oder grobfahrlässig herbeiführt.
@@ -1600,7 +1583,6 @@ Verwendung ohne Bewilligung
 1 Die Verwendung ziviler Fahrzeuge ohne Bewilligung gibt keinen Anspruch auf
 
 Vergütung.
-
 2 Für Schäden bei Verwendung ohne Bewilligung besteht keine Haftung des Bundes.
 
 24
@@ -1630,7 +1612,6 @@ Selbstsorge
 
 durch freien Einkauf (Selbstsorge) nur in Ausnahmefällen durch die LBA bewilligt
 werden.
-
 2 Im
 
 Aktivdienst kann das Kommando Operationen im Einvernehmen mit den
@@ -1645,9 +1626,7 @@ Art. 112
 dienstes innerhalb der Formation verantwortlich. Sie oder er regelt aufgrund der
 Weisungen für den Postdienst sowie im Einvernehmen mit der Feldpostunteroffizierin oder dem Feldpostunteroffizier und den beteiligten Stellen der Schweizerischen
 Post den Nachschub und Rückschub der Post in ihrem oder seinem Bereich.
-
 2 Die Fourierin oder der Fourier ist für die Organisation des Postdienstes innerhalb
-
 der Formation verantwortlich.
 
 2. Abschnitt: Telefon
@@ -1659,8 +1638,9 @@ Zivile Anschlüsse
 
 terinnen von Fernmeldediensten geführten militärdienstlichen Telefongespräche
 kostenpflichtig.
+2 Im Aktivdienst geniessen die Kommandostellen für die militärdienstlichen Tele-
 
-2 Im Aktivdienst geniessen die Kommandostellen für die militärdienstlichen Telefongespräche Kostenfreiheit.
+fongespräche Kostenfreiheit.
 
 25
 
@@ -1675,7 +1655,6 @@ Militärische Organisation und Verwaltung
 
 oder des Abonnenten übernehmen, wenn sie sich länger als 24 Stunden am gleichen
 Ort aufhält und die gelegentliche Benützung des zivilen Anschlusses nicht ausreicht.
-
 2 Die zuständige Stelle der betroffenen Anbieterin von Fernmeldediensten hält vor
 
 der Übernahme den Kostenstand fest und teilt der Abonnentin oder dem Abonnenten
@@ -1691,15 +1670,15 @@ eines zivilen Anschlusses nicht ausreicht.
 2 Die Truppe, die für die Übernahme von Fernmeldeleitungen besonders ausgebildet
 
 ist, darf an den von der zuständigen Stelle der betroffenen Anbieterin von Fernmeldediensten bezeichneten Punkten geeignete Militärapparate anschliessen.
+3 Die Anbieterinnen von Fernmeldediensten legen die Preise für militärische An-
 
-3 Die Anbieterinnen von Fernmeldediensten legen die Preise für militärische Anschlüsse fest.
+schlüsse fest.
 
 3. Abschnitt: Datenleitungen
 Art. 116
 1 Für militärische Zwecke können Anschlüsse an die Sprach- und Datennetze der
 
 Anbieterinnen von Fernmeldediensten erstellt werden.
-
 2 Ausser
 
 den Anbieterinnen von Fernmeldediensten oder der Führungsunterstützungsbrigade darf nur die dafür besonders ausgebildete Truppe Anschlussleitungen
@@ -1815,9 +1794,7 @@ das Bundesamt für Landestopografie betreffend Rechnungsstellung für Karten, di
 
 2 Bestehen gegen eine Angehörige oder einen Angehörigen der Armee aus demsel-
 
-ben Schadenereignis verschiedene Ersatzansprüche, so entscheidet eine Stelle
-gesamthaft. Die beteiligten Stellen einigen sich über die Zuständigkeit.
-
+ben Schadenereignis verschiedene Ersatzansprüche, so entscheidet eine Stelle gesamthaft. Die beteiligten Stellen einigen sich über die Zuständigkeit.
 3 Im Zweifelsfall oder bei Uneinigkeit der beteiligten Stellen bezeichnet das VBS
 
 die für den erstinstanzlichen Entscheid zuständige Stelle.
@@ -1846,13 +1823,13 @@ Verfahren bei Haftung der Formationen
 
 Artikel 140 MG kann die Formation innert 30 Tagen nach Erhalt der Rechnung bei
 der zuständigen Stelle schriftlich Einsprache erheben.
-
 2 Die Einsprache hat den genauen Sachverhalt sowie die Begründung für die voll-
 
 ständige oder teilweise Ablehnung der Haftung zu enthalten. Die Beweismittel sind
 anzugeben und, soweit die Formation sie in Händen hat, beizulegen.
 3 Die zuständige Stelle klärt den Sachverhalt ab und entscheidet über die Haftung.
 4 Zur Anordnung von Soldabzügen wegen Verlustes und Beschädigung von Material
+
 ist die Kommandantin oder der Kommandant der Formation oder Schule zuständig.
 
 15. Kapitel: Schlussbestimmungen
@@ -1869,11 +1846,11 @@ Aufhebung anderer Erlasse
 Die folgenden Erlasse werden aufgehoben:
 1.
 
-die Verordnung vom 29. November 19953 über die Verwaltung der Armee;
+die Verordnung vom 29. November 19954 über die Verwaltung der Armee;
 
 2.
 
-die Verordnung des VBS vom 12. Dezember 19954 über die Verwaltung der
+die Verordnung des VBS vom 12. Dezember 19955 über die Verwaltung der
 Armee.
 
 Art. 123
@@ -1882,9 +1859,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2018 in Kraft.
 
-3
-
 4
+
+5
 
 [AS 1996 340 2752, 1997 2622 2779 Ziff. II 26, 1999 878 3532, 2000 2976, 2001 2706,
 2002 4201, 2003 4007, 2004 3197, 2006 4269, 2008 4871, 2009 4291 Beilage Ziff. 2
@@ -1940,27 +1917,22 @@ nach den Ziffern 1.2.3, 1.2.4 und 1.2.5 ausgerichtet werden.
 Kantonnementsraum
 (inkl. Liegestelle, Matratze, Kissen, Kissenüberzug, Einrichtungen, elektrische Energie
 für Beleuchtung und Kleingeräte, WC,
-WC-Papier, Waschgelegenheit, Wasser,
+WC-Papier, Waschgelegenheit, Wasser, Reinigungsmittel, Abwasserreinigung)
 ×
-Reinigungsmittel, Abwasserreinigung)
 Duschen
 (inkl. elektrische Energie für Beleuchtung
-und Kleingeräte, Wasser, Kosten für Warmwasseraufbereitung, Reinigungsmittel,
-×
-Abwasserreinigung)
+und Kleingeräte, Wasser, Kosten für Warmwasseraufbereitung, Reinigungsmittel, Abwas×
+serreinigung)
 Essraum
-(inkl. Mobiliar, elektrische Energie für
-Beleuchtung und Kleingeräte, WC,
+(inkl. Mobiliar, elektrische Energie für Beleuchtung und Kleingeräte, WC,
 WC-Papier, Handwaschgelegenheit, Wasser,
-Reinigungsmittel, Abwasserreinigung)
 ×
+Reinigungsmittel, Abwasserreinigung)
 Essgeschirr
 ×
 Küche
 (inkl. Kochapparate und sonstige Ausrüstung
-sowie Geräte, elektrische Energie für
-Beleuchtung und Kleingeräte, Wasser,
-Abwasserreinigung)
+sowie Geräte, elektrische Energie für Beleuchtung und Kleingeräte, Wasser, Abwasserreinigung)
 ×
 Sonderleistungen
 Notunterkunft
@@ -1969,8 +1941,7 @@ Notunterkunft
 Kantonnemente für höheres Kader, sofern die ×
 Unterkunft in Zimmern nicht möglich ist
 (inkl. Leistungen nach den Ziffern 1.2.1–1.2.5,
-Betten mit Wäsche; Reinigung der Wäsche
-zulasten der Dienstkasse)
+Betten mit Wäsche; Reinigung der Wäsche zulasten der Dienstkasse)
 
 Räume in
 Truppenunterkünften
@@ -2045,14 +2016,13 @@ Bettstellen mit Matratzen
 Küchen
 pro Tag
 pro Tag
+40.—
+40.—
 Benützung für Kleinküchenbetriebe
-40.—
-40.—
-(inkl. Kochherd, -geräte, -geschirr,
-Brennmaterial und Beleuchtung)
-20.—
-20.—
+(inkl. Kochherd, -geräte, -geschirr, Brennmaterial und Beleuchtung)
 Benützung für das Aufwärmen der Speisen
+20.—
+20.—
 Zuschlag für Kurzeinquartierungen
 Alle Entschädigungen nach den Ziffern 1.1–1.4 erhöhen sich bei Einquartierungen
 von bis zu drei Tagen um 25 Prozent.
@@ -2151,8 +2121,7 @@ Zuschlag für grössere Räume
 Spezialeinrichtungen für Untersuchungs- und Krankenzimmer:
 a. Betten mit Matratzen
 und Wäsche;
-b. Betten mit Matratzen
-ohne Wäsche;
+b. Betten mit Matratzen ohne Wäsche;
 c. Matratzen mit Bettwäsche
 Reinigung der Wäsche zulasten
 der Dienstkasse
@@ -2228,8 +2197,8 @@ nützungstag
 je weitere
 10 m2 oder
 Teile davon/
-effektiven Benützungstag
-3.—
+effektiven Be3.—
+nützungstag
 
 11.—
 
@@ -2249,17 +2218,7 @@ Je
 5.1.1
 5.1.2
 
-Allgemeine Magazine
-Raum bis 30 m2
-Zuschlag für grössere Räume
-
 5.2
-
-Eingerichtete Magazine mit
-Gleisanschluss, Verladerampen, Warenaufzügen und
-anderen Einrichtungen
-Raum bis zu 30 m2
-Zuschlag für grössere Räume
 
 5.2.1
 5.2.2
@@ -2269,49 +2228,20 @@ Zuschlag für grössere Räume
 
 6.2
 6.2.1
-
-Stallungen
-Pauschalentschädigung
-In dieser Entschädigung sind
-alle Leistungen nach Ziffer 6.2
-enthalten. Werden nicht alle
-Leistungen erbracht, sind
-die entsprechenden Ansätze in
-Abzug zu bringen.
-Einzelne Leistungen
-Stallungen
-
 6.2.2
-
-Beleuchtung
-
 6.2.3
-
-Stalleinrichtungen
-
 7.
-
-Werkstätte
-inkl. Beleuchtung und Heizung
-Eingerichtete und ausgerüstete
-Werkstätte bei Benützung durch
-Truppenhandwerker/innen
-Benützung von Maschinen und
-Werkzeugen
-Stromverbrauch
-
 7.1
 7.2
 7.3
 
-Tag
-je weitere
-10 m2 oder
-Teile davon/
-Tag
+Allgemeine Magazine
+Raum bis 30 m2
+Zuschlag für grössere Räume
 
-10 m2 oder
+Tag
 je weitere
+10 m2 oder
 Teile davon/
 Tag
 
@@ -2336,39 +2266,56 @@ Fr.
 3.—
 
 1.—
-
 1.—
-
+Eingerichtete Magazine mit
+Gleisanschluss, Verladerampen, Warenaufzügen und anderen Einrichtungen
+Raum bis zu 30 m2
 5.—
-
 5.—
-
+Zuschlag für grössere Räume
+10 m2 oder
+je weitere
+Teile davon/
 1.—
-
 1.—
-
-Pferd oder
-Maultier und
 Tag
-
+Stallungen
+Pauschalentschädigung
+Pferd oder
+In dieser Entschädigung sind
+Maultier und
+alle Leistungen nach Ziffer 6.2
+Tag
+enthalten. Werden nicht alle Leistungen erbracht, sind
+die entsprechenden Ansätze in
+Abzug zu bringen.
 3.—
+Einzelne Leistungen
+Stallungen
 Pferd oder
 Maultier
-und Tag
-Pferd oder
-Maultier
-und Tag
-Pferd oder
-Maultier
-und Tag
-
 2.10
+und Tag
+Beleuchtung
+Pferd oder
+Maultier
 –.30
+und Tag
+Stalleinrichtungen
+Pferd oder
+Maultier
 –.60
-
+und Tag
+Werkstätte
+inkl. Beleuchtung und Heizung
 Je effektiven Arbeitsplatz und effektiven Tag
-12 Franken
+Eingerichtete und ausgerüstete
+Werkstätte bei Benützung durch 12 Franken
+Truppenhandwerker/innen
 nach ortsüblichen Tarifen
+Benützung von Maschinen und
+Werkzeugen
+Stromverbrauch
 nach ortsüblichen Tarifen
 
 33
