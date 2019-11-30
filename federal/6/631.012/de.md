@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20191101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20191101-de-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20191201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20191201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. November 2019)
+vom 4. April 2007 (Stand am 1. Dezember 2019)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -767,10 +767,10 @@ brutto
 
 Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereinigt
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 2016
-(AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016 (AS
-2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017 (AS 2017
-6665), der OZD vom 4. Dez. 2018 (AS 2018 4947), vom 17. Sept. 2019 (AS 2019 2957)
-und vom 22. Okt. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3275).
+(AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016
+(AS 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017
+(AS 2017 6665), der OZD vom 4. Dez. 2018 (AS 2018 4947) und vom 19. Nov. 2019, in
+Kraft seit 1. Dez. 2019 (AS 2019 3745).
 
 631.012
 
@@ -1189,7 +1189,21 @@ zu technischen Zwecken
 1008.
 1008.
 1008.
+
+29 29
+30 20
+40 29
+50 29
+60 39
+
+Kanariensaat
+Fonio (Digitaria spp.)
+Quinoa (Chenopodium quinoa)
+Triticale
+Anderes Getreide
+
 1008.
+90 27
 1102.
 1102.
 1102.
@@ -1204,12 +1218,6 @@ zu technischen Zwecken
 
 14
 
-29 29
-30 20
-40 29
-50 29
-60 39
-90 27
 20 10
 90 51
 90 61
@@ -1222,11 +1230,6 @@ zu technischen Zwecken
 19 39
 19 99
 
-Kanariensaat
-Fonio (Digitaria spp.)
-Quinoa (Chenopodium quinoa)
-Triticale
-Anderes Getreide
 Mehl von Mais
 Mehl von Reis
 Mehl von anderem Getreide
@@ -1237,10 +1240,10 @@ brutto
 
 frei
 1.50
-6.50
-6.50
-6.50
-6.50
+5.50
+5.50
+5.50
+5.50
 20.—
 20.—
 20.—
@@ -1411,7 +1414,7 @@ brutto
 10.—
 10.—
 10.—
-9.––
+10.20
 —.60
 
 10.—
@@ -1420,7 +1423,7 @@ brutto
 40.—
 —.35
 10.—
-11.40
+10.80
 
 15
 
