@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "181.1"
 title: "Loi d'organisation judiciaire"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/46506/fr"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/46507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8719"
 format: "pdf"
 ---
@@ -88,8 +88,8 @@ b) Election; âge
 limite; période de
 fonction
 
-Art. 87) 1 Les juges et les procureurs sont élus par le Parlement pour la
-durée de la législature. Ils sont rééligibles.
+Art. 87) 1 Les juges, le procureur général et les procureurs sont élus par le
+Parlement pour la durée de la législature. Ils sont rééligibles.24)
 2 Les juges permanents et les procureurs ne peuvent exercer leur fonction
 
 au-delà du mois au cours duquel ils atteignent l'âge de 65 ans. Les juges
@@ -488,32 +488,51 @@ CHAPITRE VI : Ministère public
 
 Organisation
 
-Art. 437)
-public.
-
-1 Quatre à six postes de procureurs sont attribués au Ministère
-
+Art. 437)24) 1 Quatre à six postes de procureurs, y compris le procureur
+général, sont attribués au Ministère public.
 2
 
 Le collège des procureurs désigne, pour la durée d'une année, un
-procureur général et un procureur général suppléant.
-3 Le procureur général représente le Ministère public et le dirige sur le plan
+procureur général suppléant. Il est immédiatement rééligible.
+3 Le procureur général
 
-administratif.
-4
-
-Les procureurs se répartissent les affaires entre eux. En cas de
-désaccord, le procureur général tranche.
+définit, en concertation avec le Gouvernement, la
+politique criminelle suivie par le Ministère public. Il assume la direction du
+Ministère public et en détermine l'organisation du travail.
 
 9
 
 181.1
-5 Les procureurs agissent à titre indépendant. Ils se suppléent en cas de
+
+4 Il a en particulier les compétences suivantes :
+
+présider le collège des procureurs;
+donner des instructions pour la bonne marche du Ministère public et
+édicter le règlement interne du Ministère public, qui doit être approuvé
+par le Tribunal cantonal;
+édicter des directives pour les procureurs et la police afin d'assurer
+l'exercice uniforme de l'action publique sur le plan pénal;
+représenter le Ministère public à l'extérieur; il peut déléguer cette tâche;
+délivrer l'avis du Ministère public dans le cadre des consultations
+auxquelles procèdent les autorités cantonales, fédérales ou d'autres
+autorités, lorsqu'il est consulté.
+5
+
+Dans le cadre de ses compétences, le procureur général consulte au
+préalable le collège des procureurs quant à la définition de la politique
+criminelle et au règlement du Ministère public.
+6 Au surplus, il exerce les compétences attribuées aux procureurs et est
+
+soumis aux dispositions applicables à ceux-ci.
+7
+
+Les procureurs se répartissent les affaires entre eux. En cas de
+désaccord, le procureur général tranche.
+8 Les procureurs agissent à titre indépendant
+
+et se suppléent en cas de
 
 besoin.
-6 Pour le surplus, le Ministère public édicte son règlement interne. Celui-ci
-
-doit être approuvé par le Tribunal cantonal.
 Procureur
 extraordinaire
 
@@ -529,6 +548,11 @@ Principes
 Art. 46 1 Les autorités judiciaires disposent chacune d’un greffe qui assume
 les tâches ordinaires de secrétariat et de gestion en se conformant aux
 instructions des juges, des procureurs et des greffiers.8)
+
+10
+
+181.1
+
 2 Sous
 
 réserve des dispositions qui suivent, l’administration judiciaire est
@@ -557,10 +581,6 @@ concernée, autoriser les employés de l’ordre judiciaire à exercer une activ
 accessoire, dans la mesure où cette activité n'est pas incompatible avec
 l'exercice de leur fonction et ne porte pas préjudice à l'image du service
 public.
-
-10
-
-181.1
 
 Greffiers du
 Tribunal cantonal
@@ -591,6 +611,11 @@ administratives du Tribunal de première instance.20)
 
 désigner un greffier extraordinaire ayant la formation professionnelle voulue.
 L’article 50, alinéa 3, est applicable.
+
+11
+
+181.1
+
 Greffiers du
 Ministère public
 
@@ -609,12 +634,8 @@ audiences
 
 Art. 53 Le service des audiences des tribunaux est assuré par leurs
 employés et, au besoin, par la gendarmerie.
-
-11
-
-181.1
-
 SECTION 2 : Rapports de service
+
 Nature des
 rapports de
 service
@@ -656,6 +677,10 @@ indemnités
 Art. 598) 1 Les traitements et les indemnités des juges, des procureurs et
 des autres personnes affectées à l’administration judiciaire sont fixés selon
 la législation applicable au personnel de l'Etat.
+
+12
+
+181.1
 2 Les juges suppléants et les juges extraordinaires touchent des indemnités
 
 selon les barèmes arrêtés par le Parlement.
@@ -663,11 +688,6 @@ selon les barèmes arrêtés par le Parlement.
 
 leur sont pas imputables à faute ont droit à une indemnité équivalant à trois
 mois de traitement au minimum et à six mois de traitement au maximum.
-
-12
-
-181.1
-
 SECTION 3 : Financement des tribunaux
 Prise en charge
 des frais
@@ -710,16 +730,17 @@ Le Tribunal cantonal peut édicter, sous forme de circulaires, des
 instructions relatives notamment à l'interprétation et à l'application du droit
 de procédure, ainsi qu'à l'organisation et au fonctionnement des autorités
 judiciaires, à la gestion des dossiers ou à la publication des jugements.
+
+13
+
+181.1
+
 SECTION 3 : Responsabilité disciplinaire
 Principe
 
 Art. 65 1 Les juges et les procureurs sont passibles de sanctions
 disciplinaires lorsqu’ils se rendent coupables de violation grave des devoirs
 de leur charge.8)
-
-13
-
-181.1
 2 Est notamment réputé violation grave des devoirs de la charge :
 
 a) l’omission répétée, intentionnellement ou par négligence grave,
@@ -758,18 +779,15 @@ jusqu'à son terme par le Conseil de surveillance dans la composition qui
 6 Le Conseil de surveillance édicte son règlement interne, en précisant en
 
 particulier les règles relatives à la suppléance des membres.8)
-Sanctions
-disciplinaires
-
-Art. 67 Les sanctions disciplinaires sont les suivantes :
-a) la menace de destitution, infligée sous forme d’avertissement;
-b) l'amende jusqu'à 5'000 francs;
-c) le transfert dans une classe inférieure de traitement;
-d) la destitution.
 
 14
 
 181.1
+
+Sanctions
+disciplinaires
+
+Art. 67 Les sanctions disciplinaires sont les suivantes :
 
 Enquête
 
@@ -780,6 +798,12 @@ Ouverture de la
 procédure
 
 Art. 69 1 Le Conseil de surveillance agit d'office ou sur requête.
+
+a) la menace de destitution, infligée sous forme d’avertissement;
+b) l'amende jusqu'à 5'000 francs;
+c) le transfert dans une classe inférieure de traitement;
+d) la destitution.
+
 2
 
 Après un examen préliminaire, il peut refuser d'ouvrir une enquête ou
@@ -816,6 +840,10 @@ l'établissement des faits. Il peut se faire assister par une personne de son
 choix. Il a le droit d'alléguer des faits et de fournir des preuves. Il peut
 consulter le dossier et participer aux actes de l'enquête dès l'ouverture de la
 procédure disciplinaire.
+
+15
+
+181.1
 3
 
 L'enquêteur établit un rapport qui énonce les faits et les discute sous
@@ -823,14 +851,7 @@ l'angle du respect des devoirs de la charge.
 4 Il invite le juge ou le procureur concerné à se déterminer. Le cas échéant,
 
 il complète son rapport au vu des déterminations reçues.
-
-15
-
-181.1
-
-5 L'enquêteur transmet son rapport final au Conseil de
-
-surveillance de la
+5 L'enquêteur transmet son rapport final au Conseil de surveillance de la
 
 magistrature.
 6
@@ -872,12 +893,12 @@ décision ont lieu à huis clos.8)
 
 Les membres du Conseil de surveillance sont soumis au secret de
 fonction.
-Art. 7119)
 
 16
 
 181.1
 
+Art. 7119)
 CHAPITRE IX : Dispositions transitoires et finales
 Compétences du
 Gouvernement
@@ -918,12 +939,12 @@ Article 16a, alinéa 1
 …12)
 Article 19b
 …12)
-Article 20
-…12)
 
 17
 
 181.1
+Article 20
+…12)
 Loi du 30 juin 1983 instituant le Tribunal des baux à loyer et à ferme 14)
 Article 10, alinéa 1
 …12)
@@ -999,31 +1020,31 @@ Loi sur le statut des magistrats, fonctionnaires et employés de la
 République et Canton du Jura (RSJU 173.11)
 Les modifications ont été insérées dans les actes législatifs concernés.
 
-1)
-2)
-3)
-4)
-
-RSJU 101
-RSJU 170.31
-RSJU 175.1
-RSJU 173.11
+Disposition transitoire de la modification du 26 juin 2019
+Au moment de l'entrée en vigueur de la présente modification, le Parlement
+élit le procureur général, qui entre en fonction au début du mois suivant
+l'élection.
 
 19
 
 181.1
-5)
 
-RSJU 171.21
-Entrée en vigueur le 15 juin 2000 : articles 7, 10, 12, 13, 15, alinéa 3, 30, 33, 36, alinéa
+1)
+
+RSJU 101
+RSJU 170.31
+3) RSJU 175.1
+4) RSJU 173.11
+5) RSJU 171.21
+6) Entrée en vigueur le 15 juin 2000 : articles 7, 10, 12, 13, 15, alinéa 3, 30, 33, 36, alinéa
 1, 38, 40, 46, 47, 51, alinéas 1 et 2, 55, 56, 58 et 59, alinéa 1.
 Entrée en vigueur le 1er janvier 2001 : les autres dispositions
 7) Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le
 1er décembre 2010
 8) Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier
 2011
-9) Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier 2011
-10) Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
+9) Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
+10) Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier 2011
 11) Introduite par le ch. I de la loi du 16 juin 2010. Abrogée par le ch. I de la loi du 29 janvier
 2014, en vigueur depuis le 1er mai 2014
 12) Texte inséré dans ladite loi
@@ -1037,15 +1058,17 @@ de l’Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
 18) Introduite par le ch. X de la loi du 1 er octobre 2014 portant modification des actes
 législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
 l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
-19) Abrogé par le ch. X de la loi du 1 er octobre 2014 portant modification des actes législatifs
+19) Abrogé par le ch. X de la loi du 1er octobre 2014 portant modification des actes législatifs
 liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des
 enseignants, en vigueur depuis le 1er janvier 2015
 20) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le
 1er mars 2016
-21) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
+21) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1er mars 2016
 22) Abrogée par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 23) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er août
 2016
-6)
+24) Nouvelle teneur selon le ch. I de la loi du 26 juin 2019, en vigueur depuis le
+1er décembre 2019
+2)
 
 20
