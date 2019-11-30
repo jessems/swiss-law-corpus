@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/161"
 title: "Ordinanza del 21 febbraio 2018 concernente l'amministrazione dell'esercito (OAE)"
 short: "OAE"
 lang: "it"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-161-20180401-it-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20191201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-161-20191201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301
 
 (OAE)
-del 21 febbraio 2018 (Stato 1° aprile 2018)
+del 21 febbraio 2018 (Stato 1° dicembre 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 142 capoverso 3 e 150 capoverso 1 della legge militare
@@ -75,6 +75,7 @@ RS 510.30
 Organizzazione e amministrazione militare
 
 2 Gli impiegati della Confederazione possono esercitare la funzione di contabile
+
 nell’ambito della loro attività professionale.
 3 In casi particolari la BLEs designa il contabile.
 
@@ -88,10 +89,9 @@ lità, delle casse e delle merci ha luogo in buona e debita forma. La consegna �
 documentata in un verbale, la cui esattezza è attestata dalla persona che la effettua e
 dalla persona che la riceve. Il comandante prende conoscenza della consegna e vi
 appone la firma. Il verbale dev’essere allegato alla contabilità.
-
 2 La persona uscente è responsabile della sua gestione e può essere tenuta a prestare
-il suo aiuto per il disbrigo di affari in sospeso.
 
+il suo aiuto per il disbrigo di affari in sospeso.
 Art. 5
 
 Organo di controllo della contabilità della truppa
@@ -122,17 +122,13 @@ Controlli
 1 Durante il servizio di una formazione gli organi di controllo eseguono, senza
 
 preavviso, controlli presso i contabili a loro subordinati amministrativamente.
-
 2 I controlli devono essere eseguiti almeno una volta nei servizi della durata mas-
 
 sima di un mese e almeno una volta al mese in quelli di durata superiore.
-
 3 L’organo di controllo iscrive il controllo nei documenti contabili della persona
 
 subordinata amministrativamente e certifica il controllo e la contabilità regolamentare. Comunica il risultato dei controlli al comandante.
-
 4 Nel caso di irregolarità il comandante ordina le misure necessarie e notifica la
-
 fattispecie per la via di servizio.
 
 Sezione 2: Contabilità
@@ -143,7 +139,6 @@ Principi
 1 La BLEs stabilisce la forma della contabilità della truppa, i principi nonché le
 
 applicazioni e i moduli da utilizzare.
-
 2
 
 Amministrazione dell’esercito. O
@@ -180,8 +175,11 @@ c.
 se eccezionalmente il contabile non è in grado di giudicare l’esattezza materiale o l’autorizzazione di una spesa o di un’entrata, l’autorizzazione è
 richiesta per scritto dal comandante o dall’organo tecnico competente.
 
-2 L’Aggruppamento Difesa emana istruzioni per disciplinare il diritto di firma
+2 L’Aggruppamento
+
+Difesa emana istruzioni per disciplinare il diritto di firma
 nell’ambito dei servizi.
+
 3 La BLEs emana istruzioni per disciplinare il diritto di firma dei beneficiari di
 
 importi in contanti.
@@ -249,8 +247,8 @@ Cassa di cantina
 lamento della cantina, l’eventuale utile dev’essere versato alla cassa di servizio,
 allegandovi i giustificativi.
 2 La BLEs decide in merito all’assortimento e ai margini di guadagno e disciplina
-l’impiego degli utili.
 
+l’impiego degli utili.
 Art. 17
 
 Cassa delle perdite di materiale
@@ -260,7 +258,6 @@ Cassa delle perdite di materiale
 menti di materiale sono pagati mediante deduzioni dal soldo secondo l’articolo 45 o
 da singoli militari. La cassa delle perdite di materiale dev’essere liquidata alla fine
 del servizio.
-
 2 La BLEs decide in merito all’utilizzo dei fondi al momento della liquidazione della
 
 cassa.
@@ -316,7 +313,6 @@ relative verifiche nonché certificarle con la loro firma.
 2 Le fatture possono essere pagate soltanto dopo la certificazione della loro esat-
 
 tezza.
-
 3 Le forniture e le prestazioni a favore della formazione devono essere sottoposte ai
 
 medesimi controlli della qualità e della quantità nonché alla medesima verifica
@@ -341,7 +337,6 @@ Revisione
 2 Ogni organo di controllo è responsabile della verifica nei confronti del suo organo
 
 superiore.
-
 5
 
 510.301
@@ -367,7 +362,6 @@ Revisione in servizio d’appoggio o in servizio attivo
 il servizio attivo, la revisione delle contabilità deve iniziare immediatamente. La
 revisione avviene man mano che si ricevono i conti. Gli errori e le omissioni devono
 essere corretti senza indugio.
-
 2 La BLEs adotta le misure necessarie per correggere errori e omissioni.
 
 Art. 27
@@ -484,7 +478,6 @@ recluta
 2 I servizi in una funzione superiore a quella del proprio grado non danno diritto a un
 
 soldo più elevato.
-
 3 Nel soldo del grado sono comprese le indennità per il trasporto dei bagagli militari
 
 dal domicilio alla stazione ferroviaria e viceversa.
@@ -513,9 +506,10 @@ di corpo di truppa o del grado di capitano.
 
 Organizzazione e amministrazione militare
 
-2 L’Aggruppamento Difesa disciplina l’ammontare del supplemento di soldo tenendo conto del grado e della funzione dei militari nonché della natura, della durata e
-delle particolarità dei servizi d’istruzione di base.
+2 L’Aggruppamento Difesa disciplina l’ammontare del supplemento di soldo tenen-
 
+do conto del grado e della funzione dei militari nonché della natura, della durata e
+delle particolarità dei servizi d’istruzione di base.
 Art. 33
 
 Soldo di funzione
@@ -555,7 +549,6 @@ Congedo
 1 I militari hanno diritto al soldo per la durata dei congedi generali e per i giorni di
 
 viaggio dei congedi personali.
-
 2 I militari licenziati dal servizio durante un congedo hanno diritto al soldo sino al
 
 giorno della loro partenza in congedo.
@@ -566,7 +559,6 @@ Malattia: assistenza medica militare
 1 I militari malati hanno diritto al soldo fintanto che sono in cura presso la truppa in
 
 un’infermeria o in un centro medico regionale.
-
 2 I militari ammalatisi durante un congedo e ritornati alla truppa senza essere stati
 
 annunciati all’assicurazione militare hanno diritto al soldo per i giorni di malattia.
@@ -584,7 +576,6 @@ Malattia: assistenza medica civile
 1 In caso di accertamenti in un ospedale civile i militari malati hanno diritto al soldo
 
 fino a tre giorni.
-
 2 Nel caso di una cura di lunga durata in un ospedale civile o di trasferimento alla
 
 cura a domicilio, la persona interessata è stralciata direttamente dal servizio. Dal
@@ -620,7 +611,6 @@ Decesso
 1 Per i militari deceduti in servizio il soldo dev’essere conteggiato sino al giorno del
 
 decesso.
-
 2 Per il funerale possono essere addebitate alla cassa di servizio le seguenti spese:
 
 a.
@@ -652,8 +642,9 @@ Momento, anticipi
 
 Organizzazione e amministrazione militare
 
-3 Il comandante può ordinare anticipi sul soldo soltanto nei limiti dei giorni di servizio già prestati.
+3 Il comandante può ordinare anticipi sul soldo soltanto nei limiti dei giorni di servi-
 
+zio già prestati.
 Art. 45
 
 Trattenute sul soldo
@@ -670,7 +661,6 @@ Credito per la sussistenza
 1 Il credito per la sussistenza in natura per persona e giorno ammonta a 15 franchi al
 
 massimo.
-
 2 L’importo è stabilito periodicamente dalla BLEs.
 
 Art. 47
@@ -705,7 +695,6 @@ Sussistenza di soccorso e razione giornaliera
 1 La BLEs stabilisce la composizione delle razioni speciali e delle razioni di soccor-
 
 so (sussistenza di soccorso).
-
 2 In caso di servizio attivo, la BLEs stabilisce la razione giornaliera d’intesa con gli
 
 organi dell’approvvigionamento economico del Paese.
@@ -745,9 +734,9 @@ Ordinario
 
 1 La sussistenza è di norma preparata nell’ordinario della truppa.
 2 Ogni formazione ha di norma un ordinario proprio. Le formazioni per le quali non
+
 è possibile o è inopportuno un ordinario proprio devono essere aggregate
 all’ordinario di un’altra formazione.
-
 Art. 54
 
 Sorveglianza
@@ -777,11 +766,9 @@ Fornitura a terzi
 1 Per la sussistenza della truppa fornita a terzi i contabili devono chiedere i relativi
 
 contributi.
-
 2 I contabili chiedono agli impiegati della Confederazione e ai collaboratori canto-
 
 nali stazionati sulle piazze d’armi 7 franchi per ogni colazione e 10 franchi per ogni
-
 11
 
 510.301
@@ -793,7 +780,6 @@ presso l’ordinario della truppa.
 3 Negli altri casi il comandante deve ottenere l’autorizzazione dalla BLEs. Questa
 
 stabilisce il contributo caso per caso.
-
 4 Tutte le entrate provenienti da sussistenza fornita dalla truppa a terzi sono versate
 
 alla cassa di servizio della formazione e accreditate nel conteggio della sussistenza.
@@ -840,6 +826,7 @@ in un ristorante (sussistenza in pensione).
 
 al massimo per persona e giorno. Devono essere pagati soltanto i pasti effettivamente serviti.
 3 In caso di servizi singoli, l’indennità per la sussistenza in pensione per il giorno
+
 dell’entrata in servizio e quello del licenziamento può essere conteggiata come
 segue:
 
@@ -877,10 +864,10 @@ Acquisto libero
 
 servizio d’istruzione e in servizio d’appoggio la truppa si procura i viveri
 mediante acquisto libero.
+
 2 In servizio attivo l’acquisto libero avviene secondo le istruzioni del Comando
 
 Operazioni.
-
 3 I viveri procurati mediante acquisto libero che non possono essere consumati entro
 
 la fine del servizio devono essere venduti alle migliori condizioni possibili e il
@@ -917,7 +904,6 @@ Art. 64
 
 ne, o per il cui utilizzo esiste un contratto, i comandanti devono richiederli e utilizzarli. Le assegnazioni del Comando Operazioni sono vincolanti per la truppa.
 2 Durante la partecipazione al reclutamento le persone soggette all’obbligo di leva
-
 hanno diritto all’alloggio necessario.
 
 Sezione 2: Accantonamenti
@@ -945,7 +931,6 @@ Assenza temporanea
 
 sua disposizione i locali e le installazioni negli accantonamenti. In caso di
 un’assenza più lunga, i locali devono essere resi.
-
 2 Le camere devono essere sgomberate se l’assenza si protrae per più di tre notti o se
 
 sono occupate altre camere in un nuovo stazionamento.
@@ -959,11 +944,10 @@ Camere
 
 ficiali superiori e i militari donna è superiore all’indennità stabilita dal Consiglio
 federale per la camera, il Comune si assume i costi supplementari.
-
 2 Se l’alloggio in camere non è possibile, si devono approntare accantonamenti
+
 particolari con letti o materassi e con la mobilia necessaria. In tal caso, i Comuni
 ricevono le indennità per gli accantonamenti e per l’utilizzo dei letti o materassi.
-
 14
 
 Amministrazione dell’esercito. O
@@ -974,7 +958,6 @@ Amministrazione dell’esercito. O
 
 pano camere o accantonamenti diversi da quelli designati dal Comune, devono
 assumersi i costi supplementari.
-
 4 In casi particolari la BLEs può aumentare l’indennità per la camera fino a 200
 
 franchi al massimo per persona e notte.
@@ -1057,7 +1040,6 @@ Aliquote
 ma è di franchi 70 al massimo per persona e notte. In casi speciali la BLEs può
 aumentare l’indennità di pernottamento fino a 200 franchi al massimo per persona e
 notte.
-
 2 L’indennità è aumentata del 25 per cento quando la camera è occupata per non più
 
 di quattro notti.
@@ -1107,7 +1089,6 @@ Camera privata
 1 Se durante il servizio i militari sono autorizzati a pernottare nella propria camera,
 
 non è pagata né un’indennità per la camera, né un’indennità di pernottamento.
-
 2 Il personale militare, purché non presti servizio militare con soldo, deve assumersi
 
 le spese d’alloggio e pagare la camera direttamente all’alloggiatore.
@@ -1120,7 +1101,6 @@ Impianti di tiro
 dalle società di tiro, su richiesta la Confederazione paga un’indennità di 25 franchi
 l’ora per la sorveglianza durante il tiro in impianti elettrici con bersagli scorrevoli o
 di duello come pure in impianti elettronici di segnalazione dei colpiti.
-
 2 Se non è richiesta alcuna indennità oraria, la Confederazione paga un’indennità
 
 unica di 50 franchi per la preparazione, la consegna e la ripresa dell’impianto.
@@ -1179,11 +1159,14 @@ Accordo
 La BLEs, d’intesa con le imprese di trasporto pubblico, definisce l’accordo per i
 viaggi e i trasporti della truppa, delle persone soggette all’obbligo di leva e delle
 autorità militari.
-Art. 85
+Art. 853
 
 Diritto
 
-Quando viaggiano a spese della Confederazione, gli ufficiali e i sottufficiali superiori hanno diritto al biglietto di prima classe; gli altri militari nonché le persone soggette all’obbligo di leva hanno diritto al biglietto di seconda classe.
+Quando viaggiano a spese della Confederazione, gli ufficiali, gli aspiranti ufficiali, i
+sottufficiali superiori e gli aspiranti sottufficiali superiori hanno diritto al biglietto di
+prima classe; gli altri militari nonché le persone soggette all’obbligo di leva hanno
+diritto al biglietto di seconda classe.
 Art. 86
 
 Rimborso del prezzo del biglietto
@@ -1216,7 +1199,19 @@ Il Dipartimento federale della difesa, della protezione della popolazione e dell
 dell’entrata in servizio il prezzo del biglietto dal domicilio all’estero fino al luogo
 d’entrata in servizio e il giorno del licenziamento il prezzo del biglietto dal luogo di
 licenziamento fino al domicilio all’estero.
+
+3
+
+18
+
+Nuovo testo giusta il n. III dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3233).
+
+Amministrazione dell’esercito. O
+
 Art. 89
+
+510.301
 
 Indennità di viaggio a Svizzeri all’estero: altri servizi d’istruzione
 
@@ -1224,19 +1219,11 @@ Indennità di viaggio a Svizzeri all’estero: altri servizi d’istruzione
 
 stessi le spese per il viaggio di andata e di ritorno tra il domicilio all’estero e la
 stazione di confine o l’aeroporto.
-
-18
-
-Amministrazione dell’esercito. O
-
-510.301
-
-2 Se, in seguito alla mancanza di quadri, il comandante ritiene indispensabile chia-
-
-mare per un servizio d’istruzione militari in congedo all’estero e i militari sono
+2 Se, in seguito alla mancanza di quadri, il comandante ritiene indispensabile chiamare per un servizio d’istruzione militari in congedo all’estero e i militari sono
 disposti a prestare volontariamente servizio, la BLEs può autorizzare il rimborso del
 prezzo del biglietto per il viaggio di andata e di ritorno tra il domicilio all’estero e la
 stazione di confine o l’aeroporto, su domanda motivata presentata prima del servizio.
+
 Art. 90
 
 Indennità di viaggio a Svizzeri all’estero: servizio attivo
@@ -1284,22 +1271,21 @@ Convocazione di ufficiali sanitari
 
 Gli ufficiali sanitari che non adempiono o adempiono solo parzialmente i loro obblighi riguardo alla stesura di rapporti medici possono essere convocati dal medico in
 capo dell’esercito, per il tramite del Comando Istruzione, per redigere o completare
-tali rapporti, dare informazioni o eseguire lavori completivi. Per tali convocazioni
-non sono rimborsate spese.
-
 19
 
 510.301
-Art. 95
 
 Organizzazione e amministrazione militare
+
+tali rapporti, dare informazioni o eseguire lavori completivi. Per tali convocazioni
+non sono rimborsate spese.
+Art. 95
 
 Medicamenti
 
 1 I medicamenti vanno ritirati di norma presso la Farmacia dell’esercito; sono am-
 
 messi piccoli acquisti nel commercio libero.
-
 2 La BLEs disciplina i dettagli del ritiro e dell’acquisto.
 
 Art. 96
@@ -1317,6 +1303,7 @@ Impiego di formazioni sanitarie in ospedali civili
 
 militari delle truppe sanitarie vengono impiegati in ospedali civili,
 all’amministrazione dell’ospedale è pagata un’indennità per le prestazioni dell’ospedale per persona e giorno di servizio.
+
 2 Per le prestazioni fornite in occasione dell’impiego di militari delle truppe sanitarie
 
 in ospedali civili è pagata, per persona e giorno, un’indennità forfettaria di:
@@ -1343,15 +1330,15 @@ assistenza spirituale, si può far capo a un cappellano civile.
 
 colari vengono indennizzati secondo le tariffe locali, a carico della cassa di servizio.
 
-Capitolo 9: Sussistenza degli animali dell’esercito
-Art. 99
-La BLEs disciplina la sussistenza degli animali dell’esercito.
-
 20
 
 Amministrazione dell’esercito. O
 
 510.301
+
+Capitolo 9: Sussistenza degli animali dell’esercito
+Art. 99
+La BLEs disciplina la sussistenza degli animali dell’esercito.
 
 Capitolo 10: Disposizione e impiego di veicoli civili
 Sezione 1: In generale
@@ -1381,8 +1368,8 @@ d.
 un compito non possa essere adempiuto ricorrendo a mezzi di trasporto pubblici.
 
 2 L’allestimento del bilancio di previsione, l’attribuzione dei crediti e la disposizione
-
 per l’impiego di veicoli civili avviene d’intesa con la BLEs.
+
 Art. 101
 
 Definizioni
@@ -1390,7 +1377,6 @@ Definizioni
 1 Sono considerati veicoli tutti i veicoli a motore, i veicoli speciali nonché i veicoli
 
 senza motore.
-
 2 Sono considerati veicoli speciali le autogrù nonché le macchine e gli attrezzi da
 
 cantiere.
@@ -1407,29 +1393,28 @@ noleggio di diritto privato.
 3 Circolano con le loro targhe di controllo cantonali. I veicoli speciali che non circo-
 
 lano su strade pubbliche non devono essere immatricolati.
+
+21
+
+510.301
 Art. 103
+
+Organizzazione e amministrazione militare
 
 Impiego di veicoli speciali
 
 1 Per la guida di veicoli speciali sono impiegati militari che nella loro professione
 
 civile guidano tali veicoli e possiedono una corrispondente autorizzazione a condurre militare.
-
 2 La BLEs, in collaborazione con il Comando Operazioni e i Cantoni, è competente
 
 per l’impiego.
-21
-
-510.301
-
-Organizzazione e amministrazione militare
 
 Sezione 3: Mandati a imprese di trasporto e autofficine
 Art. 104
 1 La BLEs può assegnare mandati di lavoro o di trasporto a favore della truppa a
 
 imprese di trasporto o autofficine.
-
 2 I veicoli civili sono guidati da personale civile.
 3 Per l’utilizzo degli impianti di autofficine private sono pagati gli importi seguenti:
 
@@ -1486,11 +1471,17 @@ Principi
 3 Prima dell’utilizzo devono essere comunicate al detentore le condizioni di cui agli
 
 articoli 106–109.
-
 4 I veicoli civili utilizzati in servizio militare devono essere guidati dal detentore o
 
 da una persona da lui incaricata.
+
+22
+
+Amministrazione dell’esercito. O
+
 Art. 106
+
+510.301
 
 Autorizzazione
 
@@ -1498,13 +1489,6 @@ Autorizzazione
 
 durata di otto giorni al massimo se il medesimo scopo non può essere raggiunto, in
 tempo utile, ricorrendo a mezzi di trasporto pubblici o se non sono disponibili veicoli militari adeguati.
-
-22
-
-Amministrazione dell’esercito. O
-
-510.301
-
 2 Sono competenti per rilasciare l’autorizzazione:
 
 a.
@@ -1527,7 +1511,6 @@ Indennità
 1 L’indennità copre le spese d’esercizio e di manutenzione derivanti dall’utilizzo dei
 
 veicoli in servizio militare, comprese le tasse e l’assicurazione.
-
 2 L’indennità chilometrica per l’utilizzo di veicoli privati in servizio militare è di:
 
 a.
@@ -1545,11 +1528,12 @@ Responsabilità
 1 La Confederazione si assume i danni arrecati ai veicoli civili utilizzati in servizio
 
 militare, sempre che terzi non ne possano essere resi responsabili.
-
 2 Se il danno è assunto dall’assicurazione casco del detentore, la Confederazione
-risarcisce a quest’ultimo la franchigia o la perdita del bonus.
-3 La Confederazione non risponde dei danni provocati intenzionalmente o per negligenza grave dal conducente del veicolo.
 
+risarcisce a quest’ultimo la franchigia o la perdita del bonus.
+3 La Confederazione non risponde dei danni provocati intenzionalmente o per negli-
+
+genza grave dal conducente del veicolo.
 Art. 109
 
 Utilizzo senza autorizzazione
@@ -1559,6 +1543,12 @@ Utilizzo senza autorizzazione
 
 tuali danni.
 
+23
+
+510.301
+
+Organizzazione e amministrazione militare
+
 Capitolo 11: Carburanti
 Art. 110
 
@@ -1567,23 +1557,16 @@ Approvvigionamento e contingentamento
 1 La truppa si procura i carburanti presso i distributori di carburanti designati dalla
 
 BLEs, presso truppe della logistica o presso depositi di carburante di rifornimento.
-
 2 L’approvvigionamento della truppa con carburanti avviene mediante rifornimento.
 3 L’Aggruppamento Difesa può ordinare un contingentamento dei carburanti.
 
-23
-
-510.301
 Art. 111
-
-Organizzazione e amministrazione militare
 
 Acquisto libero
 
 1 In servizio d’istruzione e in servizio d’appoggio la BLEs può ordinare l’acquisto
 
 libero di carburanti soltanto in casi eccezionali.
-
 2 In servizio attivo il Comando Operazioni, d’intesa con gli organi dell’approvvi-
 
 gionamento economico del Paese, può ordinare l’acquisto libero per determinate
@@ -1597,6 +1580,7 @@ Art. 112
 della sua formazione. Egli disciplina la consegna e il ritiro della posta nel suo ambito, secondo le istruzioni per il servizio postale e d’intesa con il sottufficiale della
 posta da campo e gli organi interessati della Posta Svizzera.
 2 Il furiere è responsabile dell’organizzazione del servizio postale all’interno della
+
 sua formazione.
 
 Sezione 2: Telefono
@@ -1613,14 +1597,20 @@ telecomunicazione sono a pagamento.
 2 In servizio attivo, per gli organi di comando le conversazioni telefoniche durante il
 
 servizio militare sono gratuite.
+
+24
+
+Amministrazione dell’esercito. O
+
 Art. 114
+
+510.301
 
 Rilevamento di allacciamenti civili
 
 1 La truppa può, con il consenso dell’abbonato, rilevare un allacciamento civile, se
 
 essa rimane nel medesimo luogo per più di 24 ore e l’utilizzo saltuario dell’allacciamento civile non è sufficiente.
-
 2 Prima del rilevamento, il servizio competente del fornitore di servizi di telecomu-
 
 nicazione interessato legge il contatore e comunica all’abbonato e alla truppa la data
@@ -1633,12 +1623,6 @@ Allacciamenti militari
 
 comando può farsi installare un allacciamento proprio dal servizio competente di un
 fornitore di servizi di telecomunicazione.
-24
-
-Amministrazione dell’esercito. O
-
-510.301
-
 2 La truppa appositamente istruita per procedere al rilevamento di linee di telecomu-
 
 nicazione è autorizzata ad allacciare apparecchi militari appropriati ai punti di raccordo designati dal servizio competente del fornitore di servizi di telecomunicazione
@@ -1663,9 +1647,15 @@ Art. 117
 1 Di norma le truppe ritirano il loro materiale d’ufficio ordinario presso il centro
 
 logistico competente.
-
 2 Per fabbisogni straordinari o supplementari, le formazioni possono acquistare il
+
 loro materiale d’ufficio nel commercio privato; la BLEs disciplina le condizioni.
+
+25
+
+510.301
+
+Organizzazione e amministrazione militare
 
 Capitolo 14: Risarcimento dei danni
 Art. 118
@@ -1673,6 +1663,8 @@ Art. 118
 Competenza
 
 1 Sono competenti per decidere in prima istanza sulle pretese di carattere pecuniario:
+
+26
 
 a.
 
@@ -1686,13 +1678,6 @@ l’articolo 139 capoverso 1 LM,
 militari secondo l’articolo 137 LM,
 4. i diritti di regresso nei confronti di militari secondo l’articolo 138 LM,
 sempre che non sia competente un altro ufficio;
-25
-
-510.301
-
-26
-
-Organizzazione e amministrazione militare
 
 b.
 
@@ -1723,25 +1708,36 @@ vigilanza insufficiente sulla stessa,
 5. le domande di risarcimento dovute alla perdita e allo sperpero di munizione o esplosivi e del loro materiale d’imballaggio,
 6. le domande di risarcimento riguardanti la perdita, il danneggiamento e
 la manutenzione insufficiente dell’equipaggiamento personale nonché
-del rimanente equipaggiamento dell’esercito, sempre che non sia competente un altro ufficio,
-7. la restituzione o l’acquisto di oggetti dell’equipaggiamento personale,
-8. le domande di risarcimento riguardanti il danneggiamento e la manutenzione insufficiente di edifici e installazioni, nonché le perdite di materiale sulle piazze d’armi e di tiro cantonali e federali,
-9. le pretese riguardanti la consegna di veicoli,
-10. le pretese riguardanti il noleggio di mezzi telematici,
-11. le pretese concernenti la cura sanitaria di militari ammalati o infortunati,
-12. le pretese concernenti il noleggio, la perdita o il danneggiamento di
-materiale sanitario o installazioni sanitarie,
-13. le pretese di militari riguardanti la vendita e l’utilizzo di animali
-dell’esercito nonché la cura di animali dell’esercito ammalati o feriti,
 
 Amministrazione dell’esercito. O
 
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
 510.301
 
-14. le domande di risarcimento per la perdita, il danneggiamento e la manutenzione insufficiente di materiale speciale nonché di infrastrutture
+del rimanente equipaggiamento dell’esercito, sempre che non sia competente un altro ufficio,
+la restituzione o l’acquisto di oggetti dell’equipaggiamento personale,
+le domande di risarcimento riguardanti il danneggiamento e la manutenzione insufficiente di edifici e installazioni, nonché le perdite di materiale sulle piazze d’armi e di tiro cantonali e federali,
+le pretese riguardanti la consegna di veicoli,
+le pretese riguardanti il noleggio di mezzi telematici,
+le pretese concernenti la cura sanitaria di militari ammalati o infortunati,
+le pretese concernenti il noleggio, la perdita o il danneggiamento di
+materiale sanitario o installazioni sanitarie,
+le pretese di militari riguardanti la vendita e l’utilizzo di animali
+dell’esercito nonché la cura di animali dell’esercito ammalati o feriti,
+le domande di risarcimento per la perdita, il danneggiamento e la manutenzione insufficiente di materiale speciale nonché di infrastrutture
 permanenti delle Forze aeree,
-15. la consegna di cavalli dell’esercito di proprietà della Confederazione
+la consegna di cavalli dell’esercito di proprietà della Confederazione
 per lo sport, le attività fuori del servizio e manifestazioni speciali;
+
 e.
 
 l’Ufficio federale dell’armamento, nei casi che concernono le domande di
@@ -1760,7 +1756,6 @@ accordano sulla competenza.
 3 In caso di dubbio o di disaccordo degli uffici interessati, il DDPS designa l’ufficio
 
 competente per la decisione di prima istanza.
-
 4 La Segreteria generale del DDPS può delegare, mediante istruzioni particolari, il
 
 disbrigo di casi di danno di scarsa entità alle unità amministrative del DDPS o alla
@@ -1779,6 +1774,11 @@ Procedura in caso di responsabilità delle formazioni
 
 do l’articolo 140 LM, la formazione può fare opposizione per scritto presso l’ufficio
 competente entro 30 giorni dal ricevimento della fattura.
+27
+
+510.301
+
+Organizzazione e amministrazione militare
 
 2 L’opposizione deve contenere la descrizione esatta dei fatti nonché il motivo del
 
@@ -1788,12 +1788,6 @@ e, se in possesso della formazione, devono essere allegati.
 4 Il comandante della formazione o della scuola è competente per ordinare trattenute
 
 sul soldo per perdita o danneggiamento di materiale.
-
-27
-
-510.301
-
-Organizzazione e amministrazione militare
 
 Capitolo 15: Disposizioni finali
 Art. 121
@@ -1808,11 +1802,11 @@ Abrogazione di altri atti normativi
 Sono abrogate:
 1.
 
-l’ordinanza del 29 novembre 19953 concernente l’amministrazione dell’esercito;
+l’ordinanza del 29 novembre 19954 concernente l’amministrazione dell’esercito;
 
 2.
 
-l’ordinanza del DDPS del 12 dicembre 19954 concernente l’amministrazione
+l’ordinanza del DDPS del 12 dicembre 19955 concernente l’amministrazione
 dell’esercito.
 
 Art. 123
@@ -1821,9 +1815,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2018.
 
-3
-
 4
+
+5
 
 28
 
@@ -1866,8 +1860,8 @@ Indennità forfettarie
 Queste indennità comprendono tutte
 le prestazioni secondo il numero 1.2.
 Se non sono fornite tutte le prestazioni,
-l’indennità va proporzionalmente ridotta.
 ×
+l’indennità va proporzionalmente ridotta.
 Prestazioni singole
 Per le persone che alloggiano in camere possono essere pagate soltanto le indennità secondo i
 numeri 1.2.3, 1.2.4 e 1.2.5.
@@ -1876,14 +1870,14 @@ Locale di accantonamento
 (compresi lettiere, materassi, cuscini, federe
 di cuscini, installazioni, elettricità per
 l’illuminazione e per piccoli apparecchi, gabinetti, carta igienica, lavabi, acqua, materiale
-di pulizia, depurazione delle acque)
 ×
+di pulizia, depurazione delle acque)
 Docce
 (compresi elettricità per l’illuminazione e
 per piccoli apparecchi, acqua, spese per
 la preparazione dell’acqua calda, materiale
-di pulizia, depurazione delle acque)
 ×
+di pulizia, depurazione delle acque)
 Refettorio
 (compresi mobilio, elettricità per l’illuminazione e per piccoli apparecchi, gabinetti, carta
 igienica, lavabi, acqua, materiale di pulizia, depurazione delle acque)
@@ -2327,8 +2321,8 @@ rimorchi
 motore fino
 dei veicoli
 a 3,5 t di
-peso totale
 fuoristrada
+peso totale
 fr.
 fr.
 
