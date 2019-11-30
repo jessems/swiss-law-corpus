@@ -5,148 +5,102 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/270"
 title: "Verordnung vom 4. Mai 2016 über Gebühren für Verfügungen und Dienstleistungen des Bundesamtes für Polizei (Gebührenverordnung fedpol, GebV-fedpol)"
 short: "GebV-fedpol"
 lang: "de"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-270-20170201-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20191201/de/xml/fedlex-data-admin-ch-eli-cc-2016-270-20191201-de-xml-1.xml"
+format: "akn"
 ---
 
 172.043.60
-Verordnung
-über Gebühren für Verfügungen und Dienstleistungen
-des Bundesamtes für Polizei
+
+Verordnung <br>über Gebühren für Verfügungen und Dienstleistungen des Bundesamtes für Polizei
+
 (Gebührenverordnung fedpol, GebV-fedpol)
-vom 4. Mai 2016 (Stand am 1. Februar 2017)
+
+vom 4. Mai 2016 (Stand am 1. Dezember 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 19971,
+
+gestützt auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes <br>vom 21. März 1997[^1],
+
 verordnet:
 
-Art. 1
+###### Art. 1 Grundsatz und Geltungsbereich
 
-Grundsatz und Geltungsbereich
+<sup>1</sup>
 
-1 Das Bundesamt für Polizei (fedpol) erhebt Gebühren für folgende Verfügungen
+Das Bundesamt für Polizei (fedpol) erhebt Gebühren für folgende Verfügungen und Dienstleistungen:
 
-und Dienstleistungen:
-a.
+- a. Verfügungen gestützt auf die Artikel 13*e* und Artikel 24*c* des Bundesgesetzes vom 21. März 1997[^2] über Massnahmen zur Wahrung der inneren Sicherheit;
+- b. Verfügungen über eine vorübergehende Aufhebung eines Einreiseverbots oder einer Ausweisung gestützt auf die Artikel 67 Absatz 5 und 68 Absatz 3 des Ausländer- und Integrationsgesetzes[^3] vom 16. Dezember 2005[^4];
+- c. Dienstleistungen gestützt auf Artikel 2 Buchstabe b des Bundesgesetzes vom 7. Oktober 1994[^5] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei und Zollzusammenarbeit mit anderen Staaten;
+- d. Verfügungen und Dienstleistungen gestützt auf Artikel 2 Absatz 1 der Verordnung vom 14. Juni 1993[^6] zum Bundesgesetz über den Datenschutz;
+- e.[^7] Sicherheitsbescheinigungen, die von Schweizer Staatsangehörigen für die von ausländischen Behörden verlangten Personensicherheitskontrollen beantragt werden und dem Zweck der erleichterten Einreise in deren Hoheitsgebiet dienen;
+- f.[^8] Zurverfügungstellen von besonderen technischen Geräten sowie von besonderen Informatikprogrammen für die Überwachung des Fernmeldeverkehrs durch die kantonalen Behörden gestützt auf Artikel 10 Absatz 9 der Organisationsverordnung vom 17. November 1999[^9] für das Eidgenössische Justiz- und Polizeidepartement, sofern fedpol daraus ausserordentliche Kosten entstehen.
 
-Verfügungen gestützt auf die Artikel 13e und Artikel 24c des Bundesgesetzes vom 21. März 19972 über Massnahmen zur Wahrung der inneren
-Sicherheit;
+<sup>2</sup>
 
-b.
+Diese Verordnung gilt nicht für Verfügungen und Dienstleistungen, die fedpol gestützt auf die folgenden Erlasse erlässt oder erbringt:
 
-Verfügungen über eine vorübergehende Aufhebung eines Einreiseverbots
-oder einer Ausweisung gestützt auf die Artikel 67 Absatz 5 und 68 Absatz 3
-des Ausländergesetzes vom 16. Dezember 20053;
+- a. Öffentlichkeitsgesetz vom 17. Dezember 2004[^10];
+- b. Bundesgesetz vom 23. Dezember 2011[^11] über den ausserprozessualen Zeugenschutz;
+- c. Ausweisverordnung vom 20. September 2002[^12];
+- d. Waffenverordnung vom 2. Juli 2008[^13];
+- e. Sprengstoffverordnung vom 27. November 2000[^14].
 
-c.
+###### Art. 2 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Dienstleistungen gestützt auf Artikel 2 Buchstabe b des Bundesgesetzes vom
-7. Oktober 19944 über die kriminalpolizeilichen Zentralstellen des Bundes
-und gemeinsame Zentren für Polizei und Zollzusammenarbeit mit anderen
-Staaten;
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^15].
 
-d.
+###### Art. 3 Gebührenbemessung im Allgemeinen[^16]
 
-Verfügungen und Dienstleistungen gestützt auf Artikel 2 Absatz 1 der Verordnung vom 14. Juni 19935 zum Bundesgesetz über den Datenschutz;
+<sup>1</sup> Die Gebühren werden unter Vorbehalt von Artikel 3*a* nach Zeitaufwand festgelegt.[^17]
 
-e.6 Sicherheitsbescheinigungen, die von Schweizer Staatsangehörigen für die
-von ausländischen Behörden verlangten Personensicherheitskontrollen beantragt werden und dem Zweck der erleichterten Einreise in deren Hoheitsgebiet dienen.
-2 Diese Verordnung gilt nicht für Verfügungen und Dienstleistungen, die fedpol
+<sup>2</sup> Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis 100–250 Franken.
 
-gestützt auf die folgenden Erlasse erlässt oder erbringt:
-AS 2016 1369
-1
-SR 172.010
-2
-SR 120
-3
-SR 142.20
-4
-SR 360
-5
-SR 235.11
-6
-Eingefügt durch Ziff. I der V vom 11. Jan. 2017, in Kraft seit 1. Febr. 2017
-(AS 2017 245).
+###### Art. 3a[^18] Gebühren für die Nutzung von besonderen Informatikprogrammen
 
-1
+<sup>1</sup> Die Gebühr für die Nutzung eines besonderen Informatikprogramms zur Überwachung des Fernmeldeverkehrs beträgt 13 750 Franken.
 
-172.043.60
+<sup>2</sup> Dieser Gebührenansatz gilt für die Nutzung eines besonderen Informatikprogramms während längstens eines Monats und pro Zielgerät.
 
-Bundesrat und Bundesverwaltung
+<sup>3</sup> Für jede Verlängerung der Nutzung eines besonderen Informatikprogramms erhebt fedpol eine neue Gebühr nach Absatz 1.
 
-a.
+<sup>4</sup> Die Gebühren fallen auch dann an, wenn eine Überwachung angeordnet und durchgeführt, aber nicht genehmigt wurde.
 
-Öffentlichkeitsgesetz vom 17. Dezember 20047;
+<sup>5</sup> Verzögerungen oder Datenverluste bei der Durchführung von Überwachungen aus technischen Gründen sowie technische Probleme bei der Überwachung führen zu keiner Reduktion der Gebühren.
 
-b.
+<sup>6</sup> Fedpol evaluiert alle zwei Jahre die Bemessung der Gebühren. Es erstattet dem Eidgenössischen Justiz- und Polizeidepartement nach Abschluss der Evaluation Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
 
-Bundesgesetz vom 23. Dezember 20118 über den ausserprozessualen Zeugenschutz;
+###### Art. 4 Gebührenzuschlag
 
-c.
+Für Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit kann fedpol Zuschläge bis zu 50 Prozent der ordentlichen Gebühr erheben.
 
-Ausweisverordnung vom 20. September 20029;
+###### Art. 5 Inkasso
 
-d.
+<sup>1</sup> Fedpol kann die Gebühren im Voraus, per Nachnahme oder per Rechnung einfordern.
 
-Waffenverordnung vom 2. Juli 200810;
+<sup>2</sup> Im Ausland sind die Gebühren im Voraus in der entsprechenden Landeswährung zu bezahlen. Ist die Landeswährung nicht in Schweizerfranken konvertierbar, so gilt Artikel 7 Absatz 2 der Gebührenverordnung EDA vom 7. Oktober 2015[^19].
 
-e.
-
-Sprengstoffverordnung vom 27. November 200011.
-
-Art. 2
-
-Anwendbarkeit der Allgemeinen Gebührenverordnung
-
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200412.
-Art. 3
-
-Gebührenbemessung
-
-1 Die Gebühren werden nach Zeitaufwand festgelegt.
-2 Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis 100–250 Franken.
-
-Art. 4
-
-Gebührenzuschlag
-
-Für Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit
-oder Dringlichkeit kann fedpol Zuschläge bis zu 50 Prozent der ordentlichen Gebühr
-erheben.
-Art. 5
-
-Inkasso
-
-1 Fedpol kann die Gebühren im Voraus, per Nachnahme oder per Rechnung einfor-
-
-dern.
-2 Im Ausland sind die Gebühren im Voraus in der entsprechenden Landeswährung
-
-zu bezahlen. Ist die Landeswährung nicht in Schweizerfranken konvertierbar, so gilt
-Artikel 7 Absatz 2 der Gebührenverordnung EDA vom 7. Oktober 201513.
-Art. 6
-
-Inkrafttreten
+###### Art. 6 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2016 in Kraft.
 
-7
-8
-9
-10
-11
-12
-13
-
-2
-
-SR 152.3
-SR 312.2
-SR 143.11
-SR 514.541
-SR 941.411
-SR 172.041.1
-SR 191.11
+[^1]: SR 172.010
+[^2]: SR 120
+[^3]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^4]: SR 142.20
+[^5]: SR 360
+[^6]: SR 235.11
+[^7]: Eingefügt durch Ziff. I der V vom 11. Jan. 2017, in Kraft seit 1. Febr. 2017 (AS 2017 245).
+[^8]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
+[^9]: SR 172.213.1
+[^10]: SR 152.3
+[^11]: SR 312.2
+[^12]: SR 143.11
+[^13]: SR 514.541
+[^14]: SR 941.411
+[^15]: SR 172.041.1
+[^16]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
+[^17]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
+[^18]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
+[^19]: SR 191.11

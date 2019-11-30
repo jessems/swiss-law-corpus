@@ -5,148 +5,102 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/270"
 title: "Ordinanza del 4 maggio 2016 sugli emolumenti per le decisioni e le prestazioni dell'Ufficio federale di polizia (Ordinanza sugli emolumenti di fedpol, OEm-fedpol)"
 short: "OEm-fedpol"
 lang: "it"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-270-20170201-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20191201/it/xml/fedlex-data-admin-ch-eli-cc-2016-270-20191201-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sugli emolumenti per le decisioni e le prestazioni
-dell’Ufficio federale di polizia
-
 172.043.60
+
+Ordinanza<br>sugli emolumenti per le decisioni e le prestazioni dell’Ufficio federale di polizia
 
 (Ordinanza sugli emolumenti di fedpol, OEm-fedpol)
-del 4 maggio 2016 (Stato 1° febbraio 2017)
+
+del 4 maggio 2016 (Stato 1° dicembre 2019)
 
 Il Consiglio federale svizzero,
-visto l’articolo 46a della legge del 21 marzo 19971 sull’organizzazione del Governo
-e dell’Amministrazione,
+
+visto l’articolo 46*a* della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione,
+
 ordina:
 
-Art. 1
+###### Art. 1 Principio e campo d’applicazione
 
-Principio e campo d’applicazione
+<sup>1</sup>
 
-1 L’Ufficio federale di polizia (fedpol) riscuote emolumenti per:
+L’Ufficio federale di polizia (fedpol) riscuote emolumenti per:
 
-a.
+- a. le decisioni ai sensi degli articoli 13*e* e 24*c*della legge federale del 21 marzo 1997[^2] sulle misure per la salvaguardia della sicurezza interna;
+- b. le decisioni concernenti la sospensione temporanea di un divieto d’entrata o di un’espulsione ai sensi degli articoli 67 capoverso 5 e 68 capoverso 3 della legge federale del 16 dicembre 2005[^3] sugli stranieri e la loro integrazione[^4];
+- c. le prestazioni ai sensi dell’articolo 2 lettera b della legge federale del 7 ottobre 1994[^5] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati;
+- d. le decisioni e le prestazioni ai sensi dell’articolo 2 capoverso 1 dell’ordinanza del 14 giugno 1993[^6] relativa alla legge federale sulla protezione dei dati;
+- e.[^7] le attestazioni di sicurezza richieste da cittadini svizzeri ai fini di un controllo di sicurezza relativo alle persone da parte di autorità estere e destinate ad agevolare l’entrata sul territorio di queste ultime;
+- f.[^8] la messa a disposizione di apparecchi tecnici speciali nonché di programmi informatici speciali per la sorveglianza del traffico delle telecomunicazioni da parte delle autorità cantonali ai sensi dell’articolo 10 capoverso 9 dell’ordinanza del 17 novembre 1999[^9] sull’organizzazione del Dipartimento federale di giustizia e polizia, sempre che ne risultino costi straordinari per fedpol.
 
-le decisioni ai sensi degli articoli 13e e 24c della legge federale del 21 marzo
-19972 sulle misure per la salvaguardia della sicurezza interna;
+<sup>2</sup>
 
-b.
+La presente ordinanza non si applica alle decisioni emanate e alle prestazioni fornite da fedpol in virtù dei seguenti atti normativi:
 
-le decisioni concernenti la sospensione temporanea di un divieto d’entrata o
-di un’espulsione ai sensi degli articoli 67 capoverso 5 e 68 capoverso 3 della
-legge federale del 16 dicembre 20053 sugli stranieri;
+- a. legge del 17 dicembre 2004[^10] sulla trasparenza;
+- b. legge federale del 23 dicembre 2011[^11] sulla protezione extraprocessuale dei testimoni;
+- c. ordinanza del 20 settembre 2002[^12] sui documenti d’identità;
+- d. ordinanza del 2 luglio 2008[^13] sulle armi;
+- e. ordinanza del 27 novembre 2000[^14] sugli esplosivi.
 
-c.
+###### Art. 2 Applicabilità dell’ordinanza generale sugli emolumenti
 
-le prestazioni ai sensi dell’articolo 2 lettera b della legge federale del 7 ottobre 19944 sugli Uffici centrali di polizia giudiziaria della Confederazione e i
-centri comuni di cooperazione di polizia e doganale con altri Stati;
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^15] sugli emolumenti.
 
-d.
+###### Art. 3 Calcolo degli emolumenti in generale[^16]
 
-le decisioni e le prestazioni ai sensi dell’articolo 2 capoverso 1 dell’ordinanza del 14 giugno 19935 relativa alla legge federale sulla protezione dei
-dati;
+<sup>1</sup> Fatto salvo l’articolo 3*a*, gli emolumenti sono calcolati in base al tempo impiegato.[^17]
 
-e.6 le attestazioni di sicurezza richieste da cittadini svizzeri ai fini di un
-controllo di sicurezza relativo alle persone da parte di autorità estere e destinate ad agevolare l’entrata sul territorio di queste ultime.
-2 La presente ordinanza non si applica alle decisioni emanate e alle prestazioni
+<sup>2</sup> La tariffa oraria ammonta a 100–250 franchi a seconda delle conoscenze specifiche richieste.
 
-fornite da fedpol in virtù dei seguenti atti normativi:
-a.
+###### Art. 3a[^18] Emolumenti per l’utilizzo di programmi informatici speciali
 
-legge del 17 dicembre 20047 sulla trasparenza;
+<sup>1</sup> L’emolumento per l’utilizzo di un programma informatico speciale di sorveglianza del traffico delle telecomunicazioni ammonta a 13 750 franchi.
 
-RU 2016 1369
-1
-RS 172.010
-2
-RS 120
-3
-RS 142.20
-4
-RS 360
-5
-RS 235.11
-6
-Introdotta dal n. I dell’O dell’11 gen. 2017, in vigore dal 1° feb. 2017 (RU 2017 245).
-7
-RS 152.3
+<sup>2</sup> Questa tariffa si applica all’utilizzo di un programma informatico speciale per un periodo massimo di un mese e per ciascun apparecchio target.
 
-1
+<sup>3</sup> Per ogni proroga dell’utilizzo di un programma informatico speciale, fedpol riscuote un nuovo emolumento ai sensi del capoverso 1.
 
-172.043.60
+<sup>4</sup> Gli emolumenti sono dovuti anche nel caso in cui una sorveglianza sia stata ordinata ed eseguita, ma non approvata.
 
-Consiglio federale e Amministrazione federale
+<sup>5</sup> Ritardi o perdite di dati sopraggiunti, per motivi tecnici, durante l’esecuzione di sorveglianze nonché problemi tecnici sopraggiunti durante la sorveglianza non comportano una riduzione degli emolumenti.
 
-b.
+<sup>6</sup> Fedpol valuta ogni due anni il calcolo degli emolumenti. Conclusa la valutazione, presenta un rapporto al Dipartimento federale di giustizia e polizia e gli sottopone proposte per il seguito.
 
-legge federale del 23 dicembre 20118 sulla protezione extraprocessuale dei
-testimoni;
+###### Art. 4 Supplemento
 
-c.
+Per le prestazioni di eccezionale entità o di particolare difficoltà o urgenza, fedpol può riscuotere un supplemento che può ammontare fino al 50 per cento dell’emolumento ordinario.
 
-ordinanza del 20 settembre 20029 sui documenti d’identità;
+###### Art. 5 Incasso
 
-d.
+<sup>1</sup> Fedpol può riscuotere gli emolumenti in anticipo, contro rimborso o dietro fatturazione.
 
-ordinanza del 2 luglio 200810 sulle armi;
+<sup>2</sup> All’estero, gli emolumenti devono essere pagati nella moneta locale. Se la moneta locale non è convertibile in franchi svizzeri, si applica l’articolo 7 capoverso 2 dell’ordinanza del 7 ottobre 2015[^19] sugli emolumenti del DFAE.
 
-e.
-
-ordinanza del 27 novembre 200011 sugli esplosivi.
-
-Art. 2
-
-Applicabilità dell’ordinanza generale sugli emolumenti
-
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 200412 sugli emolumenti.
-Art. 3
-
-Calcolo degli emolumenti
-
-1 Gli emolumenti sono calcolati in base al tempo impiegato.
-2 La tariffa oraria ammonta a 100–250 franchi a seconda delle conoscenze specifiche
-
-richieste.
-Art. 4
-
-Supplemento
-
-Per le prestazioni di eccezionale entità o di particolare difficoltà o urgenza, fedpol
-può riscuotere un supplemento che può ammontare fino al 50 per cento dell’emolumento ordinario.
-Art. 5
-
-Incasso
-
-1 Fedpol può riscuotere gli emolumenti in anticipo, contro rimborso o dietro fattura-
-
-zione.
-2 All’estero, gli emolumenti devono essere pagati nella moneta locale. Se la moneta
-
-locale non è convertibile in franchi svizzeri, si applica l’articolo 7 capoverso 2
-dell’ordinanza del 7 ottobre 201513 sugli emolumenti del DFAE.
-Art. 6
-
-Entrata in vigore
+###### Art. 6 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2016.
 
-8
-9
-10
-11
-12
-13
-
-2
-
-RS 312.2
-RS 143.11
-RS 514.541
-RS 941.411
-RS 172.041.1
-RS 191.11
+[^1]: RS 172.010
+[^2]: RS 120
+[^3]: RS 142.20
+[^4]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
+[^5]: RS 360
+[^6]: RS 235.11
+[^7]: Introdotta dal n. I dell’O dell’11 gen. 2017, in vigore dal 1° feb. 2017 (RU 2017 245).
+[^8]: Introdotta dal n. I dell’O del 27 feb. 2019, in vigore dal 1° dic. 2019 (RU 2019 981).
+[^9]: RS 172.213.1
+[^10]: RS 152.3
+[^11]: RS 312.2
+[^12]: RS 143.11
+[^13]: RS 514.541
+[^14]: RS 941.411
+[^15]: RS 172.041.1
+[^16]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° dic. 2019 (RU 2019 981).
+[^17]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° dic. 2019 (RU 2019 981).
+[^18]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° dic. 2019 (RU 2019 981).
+[^19]: RS 191.11
