@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/4529/show_as_json"
+version: "2019-12-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/4860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 111.100
 
 Gemeindeordnung der Bürgergemeinde der Stadt Basel[^1]
 
-Vom 22. Oktober 1985 (Stand 1. Oktober 2017)
+Vom 22. Oktober 1985 (Stand 1. Dezember 2019)
 
 Der Weitere Bürgerrat der Stadt Basel erlässt
 
@@ -157,7 +157,7 @@ folgende Gemeindeordnung:
 
 ###### § 6 Referendum und Initiative
 
-<sup>1</sup> 1Die Stimmberechtigten entscheiden über dem Referendum unterliegende Beschlüsse des Bürgergemeinderates, wenn dieser es selbst beschliesst oder wenn dies von 1'000 Stimmberechtigten innert 30 Tagen nach erfolgter Veröffentlichung beim Bürgerrat schriftlich verlangt wird.
+<sup>1</sup> Die Stimmberechtigten entscheiden über dem Referendum unterliegende Beschlüsse des Bürgergemeinderates, wenn dieser es selbst beschliesst oder wenn dies von 1'000 Stimmberechtigten innert 30 Tagen nach erfolgter Veröffentlichung beim Bürgerrat schriftlich verlangt wird.
 
 <sup>2</sup> Mindestens 2'000 Stimmberechtigte können beim Bürgergemeinderat mit einer Initiative das Begehren um Erlass, Abänderung oder Aufhebung einer in dessen Kompetenz fallenden Ordnung oder eines dem Referendum unterliegenden Beschlusses stellen.
 
@@ -239,6 +239,8 @@ folgende Gemeindeordnung:
 <sup>1</sup> Der Bürgergemeinderat ist während der Geltungsdauer von Leistungsaufträgen grundsätzlich an seine Vorgaben gebunden.
 
 <sup>2</sup> Er kann zusätzliche Leistungen beschliessen, wenn er die dazu erforderlichen Mittel als Nachkredit bereitstellt.
+
+<sup>2<sup>bis</sup></sup> Ist erkennbar, dass ein verabschiedeter Leistungsauftrag (Produktegruppe inklusive Globalbudget) während der beschlossenen Geltungsdauer vollständig oder teilweise nicht eingehalten werden kann, beantragt der Bürgerrat dem Bürgergemeinderat eine Anpassung. \*
 
 <sup>3</sup> Im Übrigen kann der Bürgergemeinderat seine Vorgaben während der Geltungsdauer nur dann ändern, wenn sich die Verhältnisse grundlegend verändert haben und dies nicht voraussehbar war.
 
@@ -711,6 +713,7 @@ KB 23.11.1985
 | 28.03.2017 | 01.10.2017 | § 21j | aufgehoben | KB 19.08.2017 |
 | 28.03.2017 | 01.10.2017 | § 21k | aufgehoben | KB 19.08.2017 |
 | 28.03.2017 | 01.10.2017 | § 27 Abs. 1 | geändert | KB 19.08.2017 |
+| 18.06.2019 | 01.12.2019 | § 12a Abs. 2<sup>bis</sup> | eingefügt | KB 21.09.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -767,6 +770,7 @@ KB 23.11.1985
 | § 12 Abs. 1 | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 12 Abs. 3 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
 | § 12a | 02.11.2004 | 06.09.2005 | eingefügt | - |
+| § 12a Abs. 2<sup>bis</sup> | 18.06.2019 | 01.12.2019 | eingefügt | KB 21.09.2019 |
 | § 12b | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12c | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12d | 02.11.2004 | 06.09.2005 | eingefügt | - |
