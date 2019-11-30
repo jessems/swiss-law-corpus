@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/1671/show_as_json"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Gesetz über den Anwaltsberuf
 
 (RAnwG)
 
-vom 20.02.2002 (Stand 01.01.2017)
+vom 20.02.2002 (Stand 01.12.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -99,7 +99,7 @@ beschliesst:
 
 <sup>1</sup> Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling, die andere im Herbst.
 
-<sup>2</sup> Die schriftliche Prüfung findet in der ersten Hälfte des Monats Mai beziehungsweise November statt.
+<sup>2</sup> Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälfte des Monats Mai beziehungsweise November statt. \*
 
 <sup>3</sup> Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission festgelegt; die Kandidaten werden mindestens eine Woche im Voraus darüber unterrichtet.
 
@@ -109,9 +109,12 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Zur Prüfung sind nur Praktikanten zugelassen, die über ein mit dem Lizentiat oder Master abgeschlossenes juristisches Studium an einer schweizerischen Hochschule oder über ein gleichwertiges Hochschuldiplom im Sinne von Artikel 7 des Bundesgesetztes über die Freizügigkeit der Anwältinnen und Anwälte verfügen. \*
 
-<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten, für die Frühjahrsession bis spätestens 1. April, für die Herbstsession bis spätestens 1. Oktober.
+<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten, für die Frühjahrsession bis spätestens 15. März, für die Herbstsession bis spätestens 15. September. \*
 
-<sup>3</sup> Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen gemäss Artikel 6 erfüllt sind und eine Gebühr von 1'800 Franken für die Organisation der mündlichen und schriftlichen Prüfungen bezahlt ist; bei Nichtbestehen der schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr zurückerstattet. \*
+<sup>3</sup> Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 6 erfüllt sind und die folgende Gebühr gezahlt wurde: \*
+
+- a) \* 900 Franken für die schriftlichen Prüfungen;
+- b) \* 900 Franken für die mündlichen Prüfungen.
 
 <sup>4</sup> Die Erteilung des Diploms berechtigt andererseits zur Erhebung einer Gebühr von 160 Franken. \*
 
@@ -165,7 +168,9 @@ beschliesst:
 
 <sup>2</sup> Jede Prüfung erfolgt ohne Unterbrechung, unter Aufsicht eines Mitgliedes der Kommission.
 
-<sup>3</sup> Die Gesetzestexte und die Unterlagen werden dem Kandidaten offiziell zur Verfügung gestellt.
+<sup>3</sup> Jedem Kandidaten werden Prüfungsunterlagen auf Papier sowie einen eingeschränkten Internetzugang zur eidgenössischen und kantonalen Gesetzgebung zur Verfügung gestellt. \*
+
+<sup>4</sup> Der Kandidat, der die Ergebnisse der Prüfungen widerrechtlich beeinflusst oder zu beeinflussen versucht, insbesondere durch den Einsatz unbefugter Mittel, wird von der Session ausgeschlossen und seine Prüfungen gelten als nicht bestanden. \*
 
 ###### Art. 17 c) Mündliche Prüfungen
 
@@ -276,6 +281,12 @@ beschliesst:
 
 <sup>1</sup> Dieses Reglement tritt gleichzeitig mit dem Gesetz in Kraft.
 
+# T1 Übergangsbestimmung der Änderung vom 16. Oktober 2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die Prüfungssession im Frühling 2020 eingeschrieben sind.
+
 CSW BO/Abl. 19/2002
 
 # Änderungstabelle - Nach Beschluss
@@ -307,6 +318,15 @@ CSW BO/Abl. 19/2002
 | 18.06.2014 | 01.01.2015 | Art. 23 Abs. 2, b) | geändert | BO/Abl. 26/2014 |
 | 18.06.2014 | 01.01.2015 | Art. 23 Abs. 2, c) | aufgehoben | BO/Abl. 26/2014 |
 | 13.04.2016 | 01.01.2017 | Art. 25 Abs. 1, a) | geändert | BO/Abl. 17/2016 |
+| 16.10.2019 | 01.12.2019 | Art. 9 Abs. 2 | geändert | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 Abs. 2 | geändert | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 Abs. 3 | geändert | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 Abs. 3, a) | eingefügt | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 10 Abs. 3, b) | eingefügt | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 16 Abs. 3 | geändert | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. 16 Abs. 4 | eingefügt | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Titel T1 | eingefügt | RO/AGS 2019-089 |
+| 16.10.2019 | 01.12.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-089 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -321,9 +341,14 @@ CSW BO/Abl. 19/2002
 | Art. 2 Abs. 2, d) | 04.12.2013 | 01.03.2014 | aufgehoben | BO/Abl. 9/2014 |
 | Art. 3 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 4 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 9 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
 | Art. 10 Abs. 1<sup>bis</sup> | 15.11.2006 | 01.01.2007 | eingefügt | BO/Abl. 47/2006 |
+| Art. 10 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
 | Art. 10 Abs. 3 | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 10 Abs. 3 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 10 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
+| Art. 10 Abs. 3, a) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Art. 10 Abs. 3, b) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
 | Art. 10 Abs. 4 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 12 Abs. 1 | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 1, a) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
@@ -331,9 +356,13 @@ CSW BO/Abl. 19/2002
 | Art. 12 Abs. 1, c) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 1, d) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 2 | 07.09.2005 | 01.01.2006 | eingefügt | BO/Abl. 46/2005 |
+| Art. 16 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
+| Art. 16 Abs. 4 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
 | Art. 17 Abs. 3 | 04.12.2013 | 01.03.2014 | aufgehoben | BO/Abl. 9/2014 |
 | Art. 22 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 23 Abs. 2, b) | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 23 Abs. 2, c) | 18.06.2014 | 01.01.2015 | aufgehoben | BO/Abl. 26/2014 |
 | Art. 25 | 18.04.2012 | 01.01.2012 | totalrevidiert | BO/Abl. 19/2012 |
 | Art. 25 Abs. 1, a) | 13.04.2016 | 01.01.2017 | geändert | BO/Abl. 17/2016 |
+| Titel T1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Art. T1-1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
