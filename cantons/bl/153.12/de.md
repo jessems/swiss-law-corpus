@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.12"
 title: "Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/11922/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/239496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3041"
 format: "pdf"
 ---
@@ -17,12 +17,10 @@ Verordnung
 über die Lohnansprüche der Mitarbeiterinnen und
 Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder
 Unfalls
-Vom 27. Juni 2000 (Stand 1. Januar 2016)
-
+Vom 27. Juni 2000 (Stand 1. Dezember 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 32 Absatz 2 Buchstabe a des Gesetzes vom 25. September
-19971) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des
-Kantons (Personalgesetz),
+gestützt auf § 32 Abs. 2 Bst. a des Gesetzes über die Arbeitsverhältnisse der
+Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 19971),
 beschliesst:
 
 1 Allgemeines
@@ -42,10 +40,10 @@ Arbeitsunfähigkeit
 Als Arbeitsunfähigkeit gilt eine vollständige oder teilweise Verhinderung an
 der Ausübung der arbeitsvertraglichen Pflichten infolge Krankheit oder Unfalls.
 2
-Ärztlich verordnete Erholungsurlaube oder Kuren (wie Badekuren) können der
-Arbeitsunfähigkeit ganz oder teilweise gleichgestellt werden.
+Ärztlich verordnete Erholungsurlaube oder Kuren (wie Badekuren) können
+der Arbeitsunfähigkeit ganz oder teilweise gleichgestellt werden.
 
-1) SGS 150, GS 32.1008
+1) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -60,7 +58,7 @@ GS 33.1289
 Unbefristetes Arbeitsverhältnis
 1
 Beim unbefristeten Arbeitsverhältnis wird im Falle von Arbeitsunfähigkeit nach
-Ablauf der Probezeit der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen ab dem 1. Tag der Arbeitsunfähigkeit und während maximal 730 Tagen pro Fall ausbezahlt. Vorbehalten bleibt § 4 Absatz 2. *
+Ablauf der Probezeit der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen ab dem 1. Tag der Arbeitsunfähigkeit und während maximal 730 Tagen pro Fall ausbezahlt. Vorbehalten bleibt § 4 Abs. 2. *
 2
 Arbeitsunfähigkeit, die durch Wiederaufnahme der Arbeit während weniger
 als 90 Kalendertagen unterbrochen wird, gilt als zusammenhängend, sofern sie
@@ -77,11 +75,11 @@ Den vom Volk, vom Landrat, vom Regierungsrat oder vom Kantonsgericht
 gewählten Mitarbeiterinnen und Mitarbeitern wird im Falle von Arbeitsunfähigkeit der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen ab dem
 1. Tag der Arbeitsunfähigkeit und während maximal 730 Tagen pro Fall ausbezahlt.
 2
-Die Bestimmungen von § 3 Absatz 2 und Absatz 3 gelten sinngemäss.
+Die Bestimmungen von § 3 Abs. 2 und Abs. 3 gelten sinngemäss.
 3
 Endet das Arbeitsverhältnis infolge Nichtwiederwahl oder weil sich die Mitarbeiterin bzw. der Mitarbeiter infolge Arbeitsunfähigkeit der Wiederwahl nicht
 mehr stellt und dauert die Arbeitsunfähigkeit über den Ablauf der Amtsperiode
-hinaus fort, so erlischt der Lohnanspruch erst bei Wiedereintritt der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht gemäss Absatz 1.
+hinaus fort, so erlischt der Lohnanspruch erst bei Wiedereintritt der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht gemäss Abs. 1.
 § 4
 Probezeit und befristetes Arbeitsverhältnis
 1
@@ -105,32 +103,32 @@ GS 33.1289
 
 153.12
 
-1bis
-
 Bei lückenlos aufeinanderfolgenden befristeten Verträgen im Geltungsbereich des kantonalen Personalrechts bemisst sich der Anspruch auf Lohnzahlung nach der kumulierten Gesamtdauer der aufeinanderfolgenden befristeten
 Verträge. *
 2
-Die Dauer der Lohnzahlung bei Arbeitsunfähigkeit während der Probezeit folgt
-den Grundsätzen von Absatz 1.
+Die Dauer der Lohnzahlung bei Arbeitsunfähigkeit während der Probezeit
+folgt den Grundsätzen von Abs. 1.
+1bis
+
 § 5
 Kürzung, Verweigerung oder Rückforderung der Lohnzahlung
 1
 Die Anstellungsbehörden können Lohnzahlungen kürzen, verweigern oder bei
-bereits erfolgter Zahlung zurückfordern bei
+bereits erfolgter Zahlung zurückfordern bei:
 a.
-absichtlichem Herbeiführen einer Arbeitsunfähigkeit,
+absichtlichem Herbeiführen einer Arbeitsunfähigkeit;
 b.
-pflichtwidrigem Verhalten während der gemeldeten Arbeitsunfähigkeit,
+pflichtwidrigem Verhalten während der gemeldeten Arbeitsunfähigkeit;
 c.
-absichtlich verspätetem Arztbesuch,
+absichtlich verspätetem Arztbesuch;
 d.
-selbst zu verantwortender ungünstiger Beeinflussung des Heilungsverlaufes,
+selbst zu verantwortender ungünstiger Beeinflussung des Heilungsverlaufes;
 e.
-Nichtbefolgen der Melde- und Auskunftsplicht,
+Nichtbefolgen der Melde- und Auskunftsplicht;
 f.
 Verweigerung der Abtretung von Ansprüchen gegen Dritte.
 2
-Werden bei unfallbedingter Arbeitsunfähigkeit Versicherungsleistungen gemäss Bundesgesetz vom 20. März 19811) über die Unfallversicherung (UVG)
+Werden bei unfallbedingter Arbeitsunfähigkeit Versicherungsleistungen gemäss Bundesgesetz über die Unfallversicherung (UVG) vom 20. März 19812)
 gekürzt oder nicht erbracht, so gilt dies auch für die Lohnzahlung gemäss § 3
 und § 4.
 § 5a *
@@ -152,7 +150,7 @@ Der Regierungsrat kann auf Antrag des Personalamtes in Härtefällen über die
 in § 3 und § 4 genannte Dauer hinaus volle oder reduzierte Lohnzahlung
 gewähren.
 
-1) SR 832.20
+2) SR 832.20
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -174,10 +172,14 @@ Versicherungsdeckung bei Beendigung des Arbeitsverhältnisses und bei unbezahlte
 1
 Bei Beendigung des Arbeitsverhältnisses bleibt die Versicherungsdeckung
 der Unfallversicherung bis zum Antritt einer neuen Stelle, längstens jedoch
-während 30 Kalendertagen, vollumfänglich bestehen.
+während 31 Kalendertagen, vollumfänglich bestehen. *
 2
-Bei unbezahltem Urlaub von bis zu 30 Kalendertagen bleiben Mitarbeiterinnen und Mitarbeiter gegen die Folgen von Unfall versichert. Dauert der unbezahlte Urlaub länger als 30 Kalendertage, schliesst die Anstellungsbehörde im
-Namen und auf Rechnung der Mitarbeiterin oder des Mitarbeiters eine Unfallversicherung (sogenannte Abredeversicherung) ab.
+Bei unbezahltem Urlaub von bis zu 31 Kalendertagen bleiben Mitarbeiterinnen und Mitarbeiter gegen die Folgen von Unfall versichert. Dauert der unbezahlte Urlaub länger als 31 Kalendertage, schliesst die Anstellungsbehörde im
+Namen und auf Rechnung der Mitarbeiterin oder des Mitarbeiters folgende
+Versicherungen ab: *
+a. * ab dem 32. Kalendertag für maximal weitere 180 Tage (bis zum 211.
+Tag) eine Abredeversicherung;
+b. * ab dem 212. Tag bis zum letzten Tag des unbezahlten Urlaubs eine Zusatzversicherung.
 
 4 Leistungen Dritter
 § 10
@@ -197,22 +199,21 @@ Der Mitarbeiterin oder dem Mitarbeiter mit einem durch die Militärversicherung 
 gedeckten Gesundheitsschaden richtet die Anstellungsbehörde ab Ende des
 Dienstes den Lohn gemäss § 3 und § 4 aus.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1289
+
+5
+
+153.12
+
 5 Pflichten der Mitarbeiterinnen und Mitarbeiter
 § 12
 Informationspflicht
 1
 Jede Arbeitsunfähigkeit ist unverzüglich der vorgesetzten Stelle zu melden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1289
-
-153.12
-
-5
 2
-
 Die Anstellungsbehörde führt über die Absenzen eine schriftliche Kontrolle.
-
 § 13
 Bescheinigung der Arbeitsunfähigkeit
 1
@@ -248,11 +249,6 @@ Die Kosten dieser Untersuchung trägt die Anstellungsbehörde.
 3
 Gelangt die Vertrauensärztin oder der Vertrauensarzt zu einer anderen medizinischen Beurteilung der Arbeitsunfähigkeit als die von der Mitarbeiterin oder
 dem Mitarbeiter beigezogene Ärztin oder der beigezogene Arzt, so ist der Befund der Vertrauensärztin bzw. des Vertrauensarztes massgebend.
-§ 17
-Ärztliche Geheimhaltungspflicht
-1
-Die Mitarbeiterinnen und Mitarbeiter haben auf Verlangen die behandelnden
-Ärzte und Ärztinnen von der Geheimhaltungspflicht gegenüber den Vertrauensärztinnen und -ärzten zu entbinden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1289
@@ -261,16 +257,20 @@ GS 33.1289
 
 153.12
 
+§ 17
+Ärztliche Geheimhaltungspflicht
+1
+Die Mitarbeiterinnen und Mitarbeiter haben auf Verlangen die behandelnden
+Ärzte und Ärztinnen von der Geheimhaltungspflicht gegenüber den Vertrauensärztinnen und -ärzten zu entbinden.
 2
-
-Der Vertrauensarzt ist zur Verschwiegenheit verpflichtet und hat das Berufsgeheimnis im Sinne von Art. 321 des Schweizerischen Strafgesetzbuches1) gegenüber den Mitarbeitenden der Anstellungsbehörde zu wahren.
+Der Vertrauensarzt ist zur Verschwiegenheit verpflichtet und hat das Berufsgeheimnis im Sinne von Art. 321 des Schweizerischen Strafgesetzbuches3) gegenüber den Mitarbeitenden der Anstellungsbehörde zu wahren.
 § 18
 Unterbruch der Ferien
 1
 Erkrankt oder verunfallt eine Mitarbeiterin oder ein Mitarbeiter während der
 Ferien dermassen, dass eine Arbeitsunfähigkeit bestehen würde, können die
 durch die Gesundheitsstörung verlorenen Ferientage nachbezogen werden,
-wenn
+wenn:
 a.
 die Gesundheitsstörung länger als 3 Kalendertage andauert,
 b.
@@ -286,26 +286,34 @@ Der Anstellungsbehörde ist die Gesundheitsstörung unverzüglich zu melden.
 1
 Im Falle von bei Inkrafttreten dieser Verordnung vorbestehender Arbeitsunfähigkeit infolge Krankheit oder Unfalls wird die Lohnfortzahlungsdauer gemäss
 § 3 und § 4 ab Beginn der Arbeitsunfähigkeit berechnet.
-§ 19a * Übergangsbestimmung zu § 4 Absatz 1 bis
+§ 19a * Übergangsbestimmung zu § 4 Abs. 1bis
 1
-Die Lohnfortzahlungsdauer gemäss § 4 Absatz 1bis kommt nicht zur Anwendung, wenn die Arbeitsunfähigkeit infolge Krankheit oder Unfall vor Inkrafttreten
-dieser Bestimmung eingetreten ist.
+Die Lohnfortzahlungsdauer gemäss § 4 Abs. 1bis kommt nicht zur Anwendung,
+wenn die Arbeitsunfähigkeit infolge Krankheit oder Unfall vor Inkrafttreten dieser Bestimmung eingetreten ist.
 § 20
 Aufhebung bisherigen Rechts
 1
 Durch diese Verordnung werden aufgehoben:
 a.
-Die Regierungsratsverordnung vom 24. Mai 1977 2) über die Lohnansprüche der Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls;
+Die Regierungsratsverordnung vom 24. Mai 19774) über die Lohnansprüche der Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls;
 b.
-Die Verordnung vom 1. März 19883) über die Aushilfsangestellten.
+Die Verordnung vom 1. März 19885) über die Aushilfsangestellten.
+3) SR 311.0
+4) GS 26.404, SGS 157.71
+5) GS 29.587, SGS 152.21
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1289
+
+7
+
+153.12
+
 § 21
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2000 in Kraft.
-
-1) SR 311.0
-2) GS 26.404, SGS 157.71
-3) GS 29.587, SGS 152.21
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -313,7 +321,7 @@ GS 33.1289
 
 153.12
 
-7
+8
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -426,13 +434,53 @@ eingefügt
 
 GS 2016.025
 
+05.11.2019
+
+01.12.2019
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2019.060
+
+05.11.2019
+
+01.12.2019
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2019.060
+
+05.11.2019
+
+01.12.2019
+
+§ 9 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2019.060
+
+05.11.2019
+
+01.12.2019
+
+§ 9 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2019.060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1289
 
 153.12
 
-8
+9
 
 Änderungstabelle - Nach Artikel
 Element
@@ -524,6 +572,46 @@ GS 2016.025
 totalrevidiert
 
 GS 38.114
+
+§ 9 Abs. 1
+
+05.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.060
+
+§ 9 Abs. 2
+
+05.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.060
+
+§ 9 Abs. 2, lit. a.
+
+05.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.060
+
+§ 9 Abs. 2, lit. b.
+
+05.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.060
 
 § 13 Abs. 1bis
 
