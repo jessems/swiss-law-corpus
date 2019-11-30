@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20190501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20190501-it-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20191201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20191201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 1° maggio 2019)
+del 28 giugno 2000 (Stato 1° dicembre 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -1876,7 +1876,7 @@ Cantone di Ginevra
 
 2.
 
-Cantone di Lucerna
+Cantone di Lucerna, finché non è entrata in vigore la modifica del 9 settembre 2019 della legge del 7 marzo 1989 sulla pianificazione e sulle costruzioni del Cantone di Lucerna (Planungs- und Baugesetz [PBG; SRL 735]).
 
 3.
 
@@ -1886,12 +1886,8 @@ Cantone di Svitto
 
 Cantone di Zurigo
 
-5.
-
-Cantone di Zugo, finché non è entrata in vigore la modifica dell’8 novembre
-2018 della legge del 26 novembre 1998 sulla pianificazione e sulle costruzioni del Cantone di Zugo (Planungs- und Baugesetz [PBG; BGS 721.11]).
-
-Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1309).
+Introdotto dal n. I dell’O del 10 apr. 2019 (RU 2019 1309). Aggiornato dal n. I dell’O del
+13 nov. 2019, in vigore il 1° dic. 2019 (RU 2019 3565).
 
 27
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20190501-de-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20191201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20191201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 1. Mai 2019)
+vom 28. Juni 2000 (Stand am 1. Dezember 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -1489,7 +1489,7 @@ Verfügung fest.60
 Art. 42c61
 Art. 43
 
-Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG) 62
+Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG)62
 
 1 Zweckänderungen und Erweiterungen von zonenwidrig gewordenen gewerblichen
 
@@ -1816,10 +1816,9 @@ Diese Verordnung tritt am 1. September 2000 in Kraft.
 
 26
 
-700.1
-
 Raumplanungsverordnung
 
+700.1
 Anhang77
 (Art. 52a Abs. 5)
 
@@ -1836,7 +1835,8 @@ Kanton Genf
 
 2.
 
-Kanton Luzern
+Kanton Luzern, solange die Änderung vom 9. September 2019 des Planungs- und Baugesetzes des Kantons Luzern vom 7. März 1989 (PBG;
+SRL 735) nicht in Kraft getreten ist
 
 3.
 
@@ -1846,13 +1846,8 @@ Kanton Schwyz
 
 Kanton Zürich
 
-5.
-
-Kanton Zug, solange die Änderung vom 8. November 2018 des Planungsund Baugesetzes vom 26. November 1998 des Kantons Zug (PBG;
-BGS 721.11) noch nicht in Kraft getreten ist.
-
-Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019
-(AS 2019 1309).
+Eingefügt durch Ziff. I der V vom 10. April 2019 (AS 2019 1309). Bereinigt gemäss
+Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3565).
 
 27
 
