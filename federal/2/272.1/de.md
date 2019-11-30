@@ -5,430 +5,232 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Verordnung vom 18. Juni 2010 über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (VeÜ-ZSSV)"
 short: "VeÜ-ZSSV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20170101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20191201/de/xml/fedlex-data-admin-ch-eli-cc-2010-413-20191201-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung
-über die elektronische Übermittlung
-im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren
-
 272.1
 
-(VeÜ-ZSSV)1
-vom 18. Juni 2010 (Stand am 1. Januar 2017)
+Verordnung <br>über die elektronische Übermittlung <br>im Rahmen von Zivil- und Strafprozessen sowie <br>von Schuldbetreibungs- und Konkursverfahren
+
+(VeÜ-ZSSV)[^1]
+
+vom 18. Juni 2010 (Stand am 1. Dezember 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 130 Absatz 2, 139 Absatz 2 und 400 Absatz 1 der
-Zivilprozessordnung (ZPO)2,
-auf die Artikel 15 Absatz 2, 33a Absätze 2 und 4 sowie 34 Absatz 2 des
-Bundesgesetzes vom 11. April 18893 über Schuldbetreibung und Konkurs (SchKG)
-und auf die Artikel 86 Absatz 2, 110 Absatz 2 und 445 der Strafprozessordnung
-(StPO)4,5
+
+gestützt auf die Artikel 130 Absatz 2, 139 Absatz 2 und 400 Absatz 1 der Zivilprozessordnung (ZPO)[^2], <br>auf die Artikel 15 Absatz 2, 33*a*Absätze 2 und 4 sowie 34 Absatz 2 des Bundesgesetzes vom 11. April 1889[^3] über Schuldbetreibung und Konkurs (SchKG) <br>und auf die Artikel 86 Absatz 2, 110 Absatz 2 und 445 der Strafprozessordnung (StPO)[^4],[^5]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt die Modalitäten des elektronischen Verkehrs zwischen
+<sup>1</sup> Diese Verordnung regelt die Modalitäten des elektronischen Verkehrs zwischen den Verfahrensbeteiligten und den Behörden im Rahmen von Verfahren, auf welche die ZPO, das SchKG oder die StPO Anwendung findet.
 
-den Verfahrensbeteiligten und den Behörden im Rahmen von Verfahren, auf welche
-die ZPO, das SchKG oder die StPO Anwendung findet.
-2 Sie gilt nicht für Verfahren vor dem Bundesgericht.
+<sup>2</sup> Sie gilt nicht für Verfahren vor dem Bundesgericht.
 
-Art. 2
-
-Anerkannte Plattform für die sichere Zustellung
+###### Art. 2 Anerkannte Plattform für die sichere Zustellung
 
 Eine Plattform für die sichere Zustellung (Zustellplattform) wird anerkannt, wenn sie:
-a.6 für Signatur und Verschlüsselung kryptografische Schlüssel einsetzt, die auf
-Zertifikaten einer nach dem Bundesgesetz vom 18. März 20167 über die
-elektronische Signatur (ZertES) anerkannten Anbieterin von Zertifizierungsdiensten (anerkannte Anbieterin) basieren;
 
-AS 2010 3105
-1
-Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1535).
-2
-SR 272
-3
-SR 281.1
-4
-SR 312.0
-5
-Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-6
-Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-7
-SR 943.03
+- a.[^6] für Signatur und Verschlüsselung kryptografische Schlüssel einsetzt, die auf Zertifikaten einer nach dem Bundesgesetz vom 18. März 2016[^7] über die elektronische Signatur (ZertES) anerkannten Anbieterin von Zertifizierungsdiensten (anerkannte Anbieterin) basieren;
+- b.[^8] unverzüglich eine Quittung ausstellt mit dem Zeitpunkt des Eingangs einer Eingabe auf der Zustellplattform oder der Übergabe durch die Plattform an die Adressatin oder den Adressaten; diese Quittung und der von einem synchronisierten Zeitstempeldienst bestätigte Zeitpunkt ist mit einem geregelten elektronischen Siegel (Art. 2 Bst. d ZertES) zu versehen;
+- c. nachweist, welche Dokumente übermittelt wurden;
+- d.[^9] die Eingaben sowie die Vorladungen, Verfügungen, Entscheide und anderen Mitteilungen (Mitteilungen) in geeigneter Weise vor unberechtigtem Zugriff durch Dritte schützt; liegt die Zustellplattform ausserhalb des geschützten Bereichs der Behörde, so dürfen die Eingaben und Mitteilungen nur in verschlüsselter Form auf der Zustellplattform abgelegt werden und nur für die Behörde und die Adressatin oder den Adressaten lesbar sein;
+- e. die Verschlüsselung nach den technischen Standards der Bundesverwaltung gewährleistet;
+- f. imstande ist, mit den Bundesbehörden nach den technischen Standards der Bundesverwaltung bezüglich sicherer Übermittlung zu kommunizieren;
+- g. den Verkehr mit den andern anerkannten Zustellplattformen sicherstellt und die Nutzung von Vermittlungsfunktionen und Teilnehmerverzeichnissen unentgeltlich zur Verfügung stellt.
 
-1
+###### Art. 3 Anerkennungsverfahren
 
-272.1
+<sup>1</sup>
 
-Zivilrechtspflege
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD) entscheidet über Anerkennungsgesuche. Es kann die Einzelheiten des Anerkennungsverfahrens regeln und insbesondere bestimmen:[^10]
 
-b.8 unverzüglich eine Quittung ausstellt mit dem Zeitpunkt des Eingangs einer
-Eingabe auf der Zustellplattform oder der Übergabe durch die Plattform an
-die Adressatin oder den Adressaten; diese Quittung und der von einem synchronisierten Zeitstempeldienst bestätigte Zeitpunkt ist mit einem geregelten
-elektronischen Siegel (Art. 2 Bst. d ZertES) zu versehen;
-c.
+- a. welche funktionalen und betrieblichen Anforderungen zu erfüllen sind;
+- b. wie Vermittlungsfunktionen und Teilnehmerverzeichnisse bereitzuhalten sind; und
+- c. welche Angaben mit dem Gesuch einzureichen sind.
 
-nachweist, welche Dokumente übermittelt wurden;
+<sup>2</sup> Es kann die Anerkennung entziehen, wenn es von Amtes wegen oder auf Anzeige hin feststellt, dass die Voraussetzungen nach Artikel 2 nicht mehr erfüllt sind.
 
-d.
+<sup>3</sup> Die Entscheidgebühr wird nach Zeitaufwand berechnet; der Stundenansatz beträgt 250 Franken. Im Übrigen sind die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^11] anwendbar.
 
-die Eingaben und Verfügungen in geeigneter Weise vor unberechtigtem Zugriff durch Dritte schützt; liegt die Zustellplattform ausserhalb des geschützten Bereichs der Behörde, so dürfen die Eingaben und Verfügungen nur in
-verschlüsselter Form auf der Zustellplattform abgelegt werden und nur für
-die Behörde und die Adressatin oder den Adressaten lesbar sein;
+# 2. Abschnitt: Eingaben an eine Behörde
 
-e.
-
-die Verschlüsselung nach den technischen Standards der Bundesverwaltung
-gewährleistet;
-
-f.
-
-imstande ist, mit den Bundesbehörden nach den technischen Standards der
-Bundesverwaltung bezüglich sicherer Übermittlung zu kommunizieren;
-
-g.
-
-den Verkehr mit den andern anerkannten Zustellplattformen sicherstellt und
-die Nutzung von Vermittlungsfunktionen und Teilnehmerverzeichnissen unentgeltlich zur Verfügung stellt.
-
-Art. 3
-
-Anerkennungsverfahren
-
-1 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) entscheidet über Aner-
-
-kennungsgesuche. Es kann die Einzelheiten des Anerkennungsverfahrens regeln und
-insbesondere bestimmen:9
-a.
-
-welche funktionalen und betrieblichen Anforderungen zu erfüllen sind;
-
-b.
-
-wie Vermittlungsfunktionen und Teilnehmerverzeichnisse bereitzuhalten
-sind; und
-
-c.
-
-welche Angaben mit dem Gesuch einzureichen sind.
-
-2 Es kann die Anerkennung entziehen, wenn es von Amtes wegen oder auf Anzeige
-
-hin feststellt, dass die Voraussetzungen nach Artikel 2 nicht mehr erfüllt sind.
-3 Die Entscheidgebühr wird nach Zeitaufwand berechnet; der Stundenansatz beträgt
-
-250 Franken. Im Übrigen sind die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200410 anwendbar.
-
-8
-9
-10
-
-2
-
-Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1535).
-SR 172.041.1
-
-Elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren.V
-
-272.1
-
-2. Abschnitt: Eingaben an eine Behörde
-Art. 4
-
-Eingaben
+###### Art. 4 Eingaben
 
 Eingaben an eine Behörde sind an die Adresse auf der von ihr verwendeten anerkannten Zustellplattform zu senden.
-Art. 5
 
-Verzeichnis
+###### Art. 5 Verzeichnis
 
-1 Die Bundeskanzlei veröffentlicht im Internet ein Verzeichnis der Behördenadressen.
-2 Das Verzeichnis führt für jede Behörde auf:
+<sup>1</sup> Die Bundeskanzlei veröffentlicht im Internet ein Verzeichnis der Behördenadressen.
 
-a.
+<sup>2</sup>
 
-die Internetadresse;
+Das Verzeichnis führt für jede Behörde auf:
 
-b.
+- a. die Internetadresse;
+- b. die Adresse für die elektronische Eingabe;
+- c. die Adresse der Zertifikate, die für die Überprüfung der elektronischen Signatur der Behörde zu verwenden sind.
 
-die Adresse für die elektronische Eingabe;
+<sup>3</sup> Die Bundeskanzlei kann die Aufnahme und die Nachführung der Einträge regeln.
 
-c.
+###### Art. 6 Format
 
-die Adresse der Zertifikate, die für die Überprüfung der elektronischen Signatur der Behörde zu verwenden sind.
+<sup>1</sup> Die Verfahrensbeteiligten haben ihre Eingaben einschliesslich Beilagen im Format PDF zu übermitteln.
 
-3 Die Bundeskanzlei kann die Aufnahme und die Nachführung der Einträge regeln.
+<sup>2</sup> Das EJPD kann durch Verordnung festlegen, dass die Verfahrensdaten zusammen mit der Eingabe in strukturierter Form eingereicht werden können. Es regelt die technischen Vorgaben und das Datenformat.[^12]
 
-Art. 6
+###### Art. 7[^13]
 
-Format
+###### Art. 8 Zertifikat
 
-1 Die Verfahrensbeteiligten haben ihre Eingaben einschliesslich Beilagen im Format
+Ist das qualifizierte Zertifikat mit dem Signaturprüfschlüssel weder auf der von der Behörde verwendeten Zustellplattform zugänglich noch im Verzeichnis der anerkannten Anbieterin aufgeführt, so muss es der Sendung beigefügt werden.
 
-PDF zu übermitteln.
-2 Das EJPD kann durch Verordnung festlegen, dass die Verfahrensdaten zusammen
+###### Art. 8a[^14] Nachreichung auf Papier
 
-mit der Eingabe in strukturierter Form eingereicht werden können. Es regelt die
-technischen Vorgaben und das Datenformat.11
-Art. 712
-Art. 8
+<sup>1</sup>
 
-Zertifikat
+Eine Behörde kann die Nachreichung von Eingaben und Beilagen auf Papier verlangen, wenn diese aufgrund von technischen Problemen:
 
-Ist das qualifizierte Zertifikat mit dem Signaturprüfschlüssel weder auf der von der
-Behörde verwendeten Zustellplattform zugänglich noch im Verzeichnis der anerkannten Anbieterin aufgeführt, so muss es der Sendung beigefügt werden.
-Art. 8a13
+- a. von der Behörde nicht geöffnet werden können; oder
+- b. für die Behörde beim Anzeigen am Bildschirm oder in gedruckter Form nicht lesbar sind.
 
-Nachreichung auf Papier
+<sup>2</sup> Sie gewährt den betroffenen Verfahrensbeteiligten unter Angabe des Grundes eine angemessene Frist für die Nachreichung.
 
-1 Eine
+###### Art. 8b[^15] Wahrung einer Frist
 
-Behörde kann die Nachreichung von Eingaben und Beilagen auf Papier
-verlangen, wenn diese aufgrund von technischen Problemen:
-a.
+<sup>1</sup> Für die Wahrung einer Frist ist der Zeitpunkt massgebend, in dem die von den Verfahrensbeteiligten verwendete Zustellplattform die Quittung ausstellt, dass sie die Eingabe zuhanden der Behörde erhalten hat (Abgabequittung).
 
-11
-12
-13
+<sup>2</sup> Das EJPD bestimmt, wie dieser Zeitpunkt auf der Abgabequittung festgehalten wird.
 
-von der Behörde nicht geöffnet werden können; oder
-Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1535).
-Aufgehoben durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, mit Wirkung seit 1. Jan. 2017 (AS 2016 4667).
-Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+# 3. Abschnitt: Zustellung durch eine Behörde
 
-3
+###### Art. 9 Voraussetzungen
 
-272.1
+<sup>1</sup> Wer Mitteilungen auf elektronischem Weg zugestellt erhalten will, hat sich auf einer anerkannten Zustellplattform einzutragen.[^16]
 
-Zivilrechtspflege
+<sup>2</sup> Verfahrensbeteiligten, die sich auf der Zustellplattform eingetragen haben, können die Mitteilungen auf elektronischem Weg zugestellt werden, sofern sie dieser Art der Zustellung entweder für das konkrete Verfahren oder generell für sämtliche Verfahren vor einer bestimmten Behörde zugestimmt haben.
 
-b.
+<sup>3</sup> Eine Person, die regelmässig Partei in einem Verfahren vor einer bestimmten Behörde ist oder regelmässig Parteien vor einer bestimmten Behörde vertritt, kann dieser Behörde mitteilen, dass ihr in einem oder in allen Verfahren die Mitteilungen auf elektronischem Weg zu eröffnen sind.
 
-für die Behörde beim Anzeigen am Bildschirm oder in gedruckter Form
-nicht lesbar sind.
+<sup>4</sup> Die Zustimmung kann jederzeit widerrufen werden.
 
-2 Sie gewährt den betroffenen Verfahrensbeteiligten unter Angabe des Grundes eine
+<sup>5</sup> Zustimmung und Widerruf müssen schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, erfolgen; sie können auch mündlich zu Protokoll gegeben werden.
 
-angemessene Frist für die Nachreichung.
-Art. 8b14
+###### Art. 10 Modalitäten
 
-Wahrung einer Frist
+<sup>1</sup> Die Zustellung erfolgt über eine anerkannte Zustellplattform.
 
-1 Für die Wahrung einer Frist ist der Zeitpunkt massgebend, in dem die von den
+<sup>2</sup> Die Mitteilungen werden im Format PDF/A, die Beilagen im Format PDF übermittelt.
 
-Verfahrensbeteiligten verwendete Zustellplattform die Quittung ausstellt, dass sie
-die Eingabe zuhanden der Behörde erhalten hat (Abgabequittung).
-2 Das EJPD bestimmt, wie dieser Zeitpunkt auf der Abgabequittung festgehalten
+<sup>3</sup> Die Mitteilungen werden mit einer qualifizierten elektronischen Signatur versehen (Art. 2 Bst. e ZertES[^17]).[^18]
 
-wird.
+<sup>4</sup> Elektronische Kopien von Mitteilungen können mit einem geregelten elektronischen Siegel (Art. 2 Bst. d ZertES) der Behörde versehen werden.[^19]
 
-3. Abschnitt: Zustellung durch eine Behörde
-Art. 9
+###### Art. 11 Zeitpunkt der Zustellung
 
-Voraussetzungen
+<sup>1</sup> Die Zustellung gilt im Zeitpunkt des Herunterladens von der Zustellplattform als erfolgt.
 
-1 Wer Vorladungen, Verfügungen, Entscheide und andere Mitteilungen (Mitteilun-
+<sup>2</sup> Erfolgt die Zustellung in ein elektronisches Postfach der Adressatin oder des Adressaten, das auf einer anerkannten Zustellplattform nach persönlicher Identifikation der Inhaberin oder des Inhabers des Postfaches eingerichtet wurde, so sind die Bestimmungen der ZPO und der StPO über die Zustellung eingeschriebener Sendungen sinngemäss anwendbar (Art. 138 Abs. 3 Bst. a ZPO bzw. Art. 85 Abs. 4 Bst. a StPO).
 
-gen) auf elektronischem Weg zugestellt erhalten will, hat sich auf einer anerkannten
-Zustellplattform einzutragen.
-2 Verfahrensbeteiligten, die sich auf der Zustellplattform eingetragen haben, können
+# 4. Abschnitt: Trägerwandel
 
-die Mitteilungen auf elektronischem Weg zugestellt werden, sofern sie dieser Art
-der Zustellung entweder für das konkrete Verfahren oder generell für sämtliche
-Verfahren vor einer bestimmten Behörde zugestimmt haben.
-3 Eine Person, die regelmässig Partei in einem Verfahren vor einer bestimmten
+###### Art. 12 Zusätzliche elektronische Zustellung von Verfügungen <br>und Entscheiden
 
-Behörde ist oder regelmässig Parteien vor einer bestimmten Behörde vertritt, kann
-dieser Behörde mitteilen, dass ihr in einem oder in allen Verfahren die Mitteilungen
-auf elektronischem Weg zu eröffnen sind.
-4 Die Zustimmung kann jederzeit widerrufen werden.
-5 Zustimmung und Widerruf müssen schriftlich oder in einer anderen Form, die den
+<sup>1</sup> Verfahrensbeteiligte können verlangen, dass ihnen die Behörde Verfügungen und Entscheide, die ihnen nicht elektronisch zugestellt worden sind, zusätzlich auch elektronisch zustellt.
 
-Nachweis durch Text ermöglicht, erfolgen; sie können auch mündlich zu Protokoll
-gegeben werden.
-Art. 10
+<sup>2</sup> Die Behörde fügt dem elektronischen Dokument die Bestätigung bei, dass es mit der Verfügung oder dem Entscheid übereinstimmt.
 
-Modalitäten
+###### Art. 13 Papierausdruck einer elektronischen Eingabe
 
-1 Die Zustellung erfolgt über eine anerkannte Zustellplattform.
-2 Die Mitteilungen werden im Format PDF/A, die Beilagen im Format PDF übermit-
+<sup>1</sup>
 
-telt.
+Die Behörde überprüft die elektronische Signatur bezüglich:
 
-14
+- a. Integrität des Dokuments;
+- b. Identität der unterzeichnenden Person;
+- c. Gültigkeit und Qualität der elektronischen Signatur einschliesslich allfälliger rechtlich bedeutender Attribute;
+- d. Datum und Uhrzeit der elektronischen Signatur einschliesslich Qualität dieser Angaben.
 
-4
+<sup>2</sup> Sie fügt dem Papierausdruck das Ergebnis der Signaturprüfung und eine Bestätigung bei, dass der Papierausdruck den Inhalt der elektronischen Eingabe korrekt wiedergibt.
 
-Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+<sup>3</sup> Die Bestätigung ist zu datieren, zu unterzeichnen und mit Angaben zur unterzeichnenden Person zu versehen.
 
-Elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren.V
+# 4a. Abschnitt:[^20] Alternative Übermittlungssysteme im Pilotbetrieb
 
-272.1
+###### Art. 13a
 
-3 Die Mitteilungen werden mit einer qualifizierten elektronischen Signatur versehen
+<sup>1</sup> Die Kantone können mit Bewilligung des EJPD zusätzlich zu den anerkannten Zustellplattformen alternative Übermittlungssysteme einsetzen.
 
-(Art. 2 Bst. e ZertES15).16
-4 Elektronische Kopien von Mitteilungen können mit einem geregelten elektroni-
+<sup>2</sup> Für diese Übermittlungssysteme und die Bewilligung des EJPD gelten unter Vorbehalt der nachstehenden Absätze die Bestimmungen der Abschnitte 1–4 über die Zustellplattformen und deren Anerkennung.
 
-schen Siegel (Art. 2 Bst. d ZertES) der Behörde versehen werden.17
-Art. 11
+<sup>3</sup>
 
-Zeitpunkt der Zustellung
+Die Bewilligung wird erteilt, wenn:
 
-1 Die Zustellung gilt im Zeitpunkt des Herunterladens von der Zustellplattform als
+- a. das System im Pilotbetrieb der Erprobung technischer Lösungen dient;
+- b. die Voraussetzungen nach Artikel 2 Buchstaben a–e erfüllt sind;
+- c. die Übermittlung über Internetseiten des Kantons abgewickelt wird; und
+- d. der Anwendungsbereich des Systems definiert ist.
 
-erfolgt.
-2 Erfolgt
+<sup>4</sup> Der Anwendungsbereich des Systems wird im Verzeichnis der Behördenadressen zusätzlich zu den Angaben nach Artikel 5 veröffentlicht.
 
-die Zustellung in ein elektronisches Postfach der Adressatin oder des
-Adressaten, das auf einer anerkannten Zustellplattform nach persönlicher Identifikation der Inhaberin oder des Inhabers des Postfaches eingerichtet wurde, so sind die
-Bestimmungen der ZPO und der StPO über die Zustellung eingeschriebener Sendungen sinngemäss anwendbar (Art. 138 Abs. 3 Bst. a ZPO bzw. Art. 85 Abs. 4
-Bst. a StPO).
+<sup>5</sup> Die Verfahrensbeteiligten haben die Wahl, elektronische Eingaben über eine anerkannte Zustellplattform oder über das alternative Übermittlungssystem einzureichen.
 
-4. Abschnitt: Trägerwandel
-Art. 12
+<sup>6</sup> Mitteilungen können Verfahrensbeteiligten über ein alternatives Übermittlungssystem zugestellt werden, sofern die Zustimmung der Partei (Art. 9) sich auf dieses Übermittlungssystem bezieht. Ist die Empfängerin oder der Empfänger sowohl auf einer anerkannten Zustellplattform als auch bei einem alternativen Übermittlungssystem eingetragen, so kann sie oder er den Zustellweg wählen.
 
-Zusätzliche elektronische Zustellung von Verfügungen
-und Entscheiden
+# 5. Abschnitt: Massenverfahren im Bereich Schuldbetreibung und Konkurs
 
-1 Verfahrensbeteiligte können verlangen, dass ihnen die Behörde Verfügungen und
+###### Art. 14
 
-Entscheide, die ihnen nicht elektronisch zugestellt worden sind, zusätzlich auch
-elektronisch zustellt.
-2 Die Behörde fügt dem elektronischen Dokument die Bestätigung bei, dass es mit
+<sup>1</sup> Das EJPD regelt die technischen und organisatorischen Vorgaben und das Datenformat, nach denen natürliche Personen sowie juristische Personen des privaten und des öffentlichen Rechts mit Betreibungs- und Konkursämtern in einer geschlossenen Benutzergruppe Betreibungs- und Konkursdaten austauschen.[^21]
 
-der Verfügung oder dem Entscheid übereinstimmt.
-Art. 13
+<sup>2</sup> Es bestimmt die zu verwendende Zustellplattform und die zu verwendende elektronische Signatur, die auf einem Zertifikat einer anerkannten Anbieterin basiert.
 
-Papierausdruck einer elektronischen Eingabe
+<sup>3</sup> Für jede Verbundteilnehmerin und jeden Verbundteilnehmer wird auf der Zustellplattform ein Postfach eingerichtet.
 
-1 Die Behörde überprüft die elektronische Signatur bezüglich:
+# 6. Abschnitt: Schlussbestimmungen
 
-15
-16
-17
+###### Art. 15[^22] Übergangsbestimmung
 
-a.
+<sup>1</sup> Das EJPD kann auf Verlangen eine Zustellplattform vorläufig anerkennen, wenn aus dem Anerkennungsgesuch nach summarischer Prüfung ersichtlich ist, dass die Voraussetzungen nach Artikel 2 wahrscheinlich erfüllt sind.
 
-Integrität des Dokuments;
+<sup>2</sup> Vorläufige Anerkennungen nach Absatz 1 sowie solche nach bisherigem Recht gelten bis zum definitiven Entscheid, längstens aber bis zum 31. Dezember 2016.[^23]
 
-b.
+###### Art. 15a[^24] Übergangsbestimmung zur Änderung vom 23. November 2016
 
-Identität der unterzeichnenden Person;
+Für Quittungen nach Artikel 2 Buchstabe b genügt bis 31. Dezember 2018 das Anbringen einer fortgeschrittenen elektronischen Signatur (Art. 2 Bst. b ZertES[^25]), die auf einem Zertifikat einer anerkannten Anbieterin basiert.
 
-c.
-
-Gültigkeit und Qualität der elektronischen Signatur einschliesslich allfälliger
-rechtlich bedeutender Attribute;
-
-d.
-
-Datum und Uhrzeit der elektronischen Signatur einschliesslich Qualität dieser Angaben.
-
-SR 943.03
-Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-
-5
-
-272.1
-
-Zivilrechtspflege
-
-2 Sie fügt dem Papierausdruck das Ergebnis der Signaturprüfung und eine Bestäti-
-
-gung bei, dass der Papierausdruck den Inhalt der elektronischen Eingabe korrekt
-wiedergibt.
-3 Die Bestätigung ist zu datieren, zu unterzeichnen und mit Angaben zur unterzeich-
-
-nenden Person zu versehen.
-
-5. Abschnitt:
-Massenverfahren im Bereich Schuldbetreibung und Konkurs
-Art. 14
-1 Das EJPD regelt die technischen und organisatorischen Vorgaben und das Daten-
-
-format, nach denen Gläubigerinnen und Gläubiger sowie Betreibungs- und Konkursämter in einer geschlossenen Benutzergruppe als Verbundteilnehmende Betreibungs- und Konkursdaten austauschen.
-2 Es bestimmt die zu verwendende Zustellplattform und die zu verwendende elekt-
-
-ronische Signatur, die auf einem Zertifikat einer anerkannten Anbieterin basiert.
-3 Für jede Verbundteilnehmerin und jeden Verbundteilnehmer wird auf der Zustell-
-
-plattform ein Postfach eingerichtet.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 1518
-
-Übergangsbestimmung
-
-1 Das EJPD kann auf Verlangen eine Zustellplattform vorläufig anerkennen, wenn
-
-aus dem Anerkennungsgesuch nach summarischer Prüfung ersichtlich ist, dass die
-Voraussetzungen nach Artikel 2 wahrscheinlich erfüllt sind.
-2 Vorläufige Anerkennungen nach Absatz 1 sowie solche nach bisherigem Recht
-
-gelten bis zum definitiven Entscheid, längstens aber bis zum 31. Dezember 2016.19
-Art. 15a20
-
-Übergangsbestimmung zur Änderung vom 23. November 2016
-
-Für Quittungen nach Artikel 2 Buchstabe b genügt bis 31. Dezember 2018 das
-Anbringen einer fortgeschrittenen elektronischen Signatur (Art. 2 Bst. b ZertES21),
-die auf einem Zertifikat einer anerkannten Anbieterin basiert.
-
-18
-19
-20
-21
-
-6
-
-Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1535).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5565).
-Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-SR 943.03
-
-Elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren.V
-
-Art. 16
-
-272.1
-
-Inkrafttreten
+###### Art. 16 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-7
-
-272.1
-
-8
-
-Zivilrechtspflege
+[^1]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1535).
+[^2]: SR 272
+[^3]: SR 281.1
+[^4]: SR 312.0
+[^5]: Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^6]: Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^7]: SR 943.03
+[^8]: Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^9]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3451).
+[^10]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1535).
+[^11]: SR 172.041.1
+[^12]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1535).
+[^13]: Aufgehoben durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, mit Wirkung seit 1. Jan. 2017 (AS 2016 4667).
+[^14]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^15]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^16]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3451).
+[^17]: SR 943.03
+[^18]: Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^19]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^20]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3451).
+[^21]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3451).
+[^22]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1535).
+[^23]: Fassung gemäss Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5565).
+[^24]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^25]: SR 943.03
