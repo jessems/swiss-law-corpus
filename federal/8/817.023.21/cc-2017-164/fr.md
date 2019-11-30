@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les matériaux et objets destinés à entrer en contact avec les denrées alimentaires (Ordonnance sur les matériaux et objets)"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-164-20170501-fr-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20191201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-164-20191201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du DFI
 sur les matériaux et objets destinés à entrer en contact avec
 les denrées alimentaires
 (Ordonnance sur les matériaux et objets)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er décembre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 47, al. 5, 49, al. 3 et 4, 51, al. 2, 52, al. 2 et 95, al. 3, de l’ordonnance
@@ -142,12 +142,9 @@ O sur les matériaux et objets
 
 m. simulant de denrée alimentaire: le milieu d’essai qui imite une denrée alimentaire et qui, par son comportement, reproduit la migration dans la denrée
 alimentaire à partir des matériaux destinés à entrer en contact avec des denrées alimentaires;
-n.
-
-colorants: les poudres, pâtes ou liquides colorés qui sont ajoutés à dessein
-aux matériaux pour leur donner une couleur; ils comprennent les teintures
-(colorants solubles) et les pigments organiques et inorganiques;
-
+n.2 matière colorante: poudre, pâte ou liquide coloré qui est ajouté à dessein aux
+matériaux pour leur donner une couleur et qui comprend les colorants et les
+pigments organiques et inorganiques;
 o.
 
 substance se présentant sous une forme nanométrique (nanoparticule): toute
@@ -193,8 +190,10 @@ denrées alimentaires.
 
 sur un écriteau se trouvant à proximité immédiate des matériaux et objets au moment
 de la remise. L’indication visée à l’al. 1, let. c, ne peut figurer sur un écriteau que si,
-pour des raisons techniques, elle ne peut être apposée directement sur le matériau ou
-l’objet.
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
 
 3
 
@@ -202,6 +201,8 @@ l’objet.
 
 Denrées alimentaires et objets usuels
 
+pour des raisons techniques, elle ne peut être apposée directement sur le matériau ou
+l’objet.
 4 Quand les matériaux et objets ne sont pas destinés à être remis à des consomma-
 
 teurs, les indications peuvent être apposées sur les matériaux et objets, la documentation d’accompagnement, l’étiquette ou l’emballage.
@@ -258,17 +259,21 @@ Exigences générales
 verts d’un revêtement, ne peuvent contenir du plomb, du cadmium ou de l’arsenic à
 des teneurs supérieures à 0,05 % masse de plomb, 0,01 % masse de cadmium et 0,03
 % masse d’arsenic.
-
 4
 
 O sur les matériaux et objets
 
 817.023.21
 
+1bis En dérogation à l’al. 1, les matériaux et objets en métal ou en alliage métallique
+destinés à entrer en contact avec de l’eau potable et dont la teneur en plomb, en
+cadmium ou en arsenic n’est pas conforme aux valeurs indiquées peuvent être utilisés si les migrations dans l’eau de ces éléments respectent les valeurs figurant à
+l’annexe 2 de l’ordonnance du DFI du 16 décembre 2016 sur l’eau potable et l’eau
+des installations de baignade et de douche accessibles au public3.4
 2 Lorsque les matériaux et objets sont couverts d’une couche d’étain, de nickel, de
-
 chrome, d’argent, d’or ou de tout autre métal, le revêtement doit toujours être en bon
 état.
+
 Art. 9
 
 Exigences spécifiques
@@ -283,6 +288,7 @@ démontré qu’ils ne présentent pas de risque d’intoxication (par ex. réci
 cuisson de caramel, pour battre les œufs en neige, pour la fabrication de fromage, de
 bière ou d’eau-de-vie, robinetterie).
 3 Les matériaux et objets en étain doivent contenir au moins 97 % masse d’étain et
+
 au plus 0,05 % masse de plomb et 0,01 % masse de cadmium. L’étain employé pour
 le revêtement de l’acier (fer blanc ou fer étamé) doit contenir pour la nuance Sn
 99,85 % au plus 0,01 % masse de plomb et 0,01 % masse de cadmium.
@@ -306,25 +312,41 @@ Définitions
 On entend par:
 a.
 
+3
+4
+
 matériaux et objets en matière plastique:
 1. les matériaux et objets ainsi que leurs éléments constitués exclusivement de matière plastique,
-2. les matériaux et objets en matière plastique multicouches dont les différentes couches sont reliées entre elles à l’aide d’adhésifs ou par tout
-autre moyen,
-3. les matériaux et objets visés aux ch. 1 et 2 imprimés ou recouverts d’un
-revêtement,
-4. les couches en matière plastique ou revêtements en matière plastique
-formant des joints de capsules et de fermetures, qui composent avec ces
-capsules et fermetures un ensemble de deux ou plusieurs couches de
-matériaux de nature différente,
-5. les couches en matière plastique de matériaux et d’objets multimatériaux multicouches, y compris les couches utilisées pour recouvrir,
+
+RS 817.022.11
+Introduit par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3371).
+
 5
 
 817.023.21
 
 Denrées alimentaires et objets usuels
 
+2.
+
+les matériaux et objets en matière plastique multicouches dont les différentes couches sont reliées entre elles à l’aide d’adhésifs ou par tout
+autre moyen,
+les matériaux et objets visés aux ch. 1 et 2 imprimés ou recouverts d’un
+revêtement,
+les couches en matière plastique ou revêtements en matière plastique
+formant des joints de capsules et de fermetures, qui composent avec ces
+capsules et fermetures un ensemble de deux ou plusieurs couches de
+matériaux de nature différente,
+les couches en matière plastique de matériaux et d’objets multimatériaux multicouches, y compris les couches utilisées pour recouvrir,
 doubler, vernir, enduire ou imprégner ces matériaux et objets, et les
 couches en matière plastique contenant d’autres matériaux;
+
+3.
+4.
+
+5.
+
 b.
 
 matière plastique: un polymère auquel des additifs ou d’autres substances
@@ -354,6 +376,8 @@ d’objets en matière plastique.
 l’annexe 2 peuvent être utilisées dans la fabrication de matériaux et d’objets en
 matière plastique pour autant qu’il n’en résulte aucun danger pour la santé du consommateur:
 
+5
+
 6
 
 a.
@@ -368,19 +392,23 @@ c.
 
 les solvants;
 
-d.
+d.5
 
-les sels (y c. les sels doubles et les sels acides) d’aluminium, d’ammonium,
-de baryum, de calcium, de cobalt, de cuivre, de fer, de lithium, de magnésium, de manganèse, de potassium, de sodium et de zinc des acides, phénols
-ou alcools autorisés; la désignation «acide(s) de …, sel(s) de …» apparaît
-dans la liste lorsque le ou les acides libres correspondants n’y figurent pas;
-dans ce cas, le terme «sels» signifie «sels d’aluminium, d’ammonium, de baryum, de calcium, de cobalt, de cuivre, de fer, de lithium, de magnésium, de
-manganèse, de potassium, de sodium et de zinc»;
+tous les sels d’aluminium, d’ammonium, de baryum, de calcium, de cobalt,
+de cuivre, de fer, de lithium, de magnésium, de manganèse, de potassium, de
+sodium et de zinc des acides, phénols ou alcools admis;
 
 e.
 
 les mélanges obtenus en mélangeant des substances autorisées sans réaction
 chimique des composants;
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+
+O sur les matériaux et objets
+
+817.023.21
 
 f.
 
@@ -393,23 +421,16 @@ g.
 
 lorsqu’ils sont utilisés comme monomères ou autres substances de départ, les
 prépolymères et les substances macromoléculaires naturelles ou synthétiques, ainsi que leurs mélanges, à l’exception des macromolécules obtenues
-
-O sur les matériaux et objets
-
-817.023.21
-
 par fermentation microbienne, si les monomères ou substances de départ nécessaires à leur synthèse figurent sur les listes de l’annexe 2;
+
 h.
 
 les substances d’une couche en matière plastique dans les matériaux et objets
 multicouches ou multimatériaux qui n’est pas en contact direct avec la denrée alimentaire et qui en est séparée par une barrière fonctionnelle.
 
-3 Les
-
-matériaux et objets en matière plastique peuvent contenir des substances
+3 Les matériaux et objets en matière plastique peuvent contenir des substances
 présentes involontairement pour autant qu’il n’en résulte aucun danger pour la santé
 du consommateur.
-
 4 Les
 
 substances produites intentionnellement sous une forme nanométrique ne
@@ -423,13 +444,13 @@ Limite de migration globale
 peuvent céder leurs constituants aux denrées alimentaires ou aux simulants de denrées alimentaires en des quantités dépassant 10 mg de constituants totaux par dm2 de
 surface destinée à entrer en contact avec des denrées alimentaires (mg/dm2).
 2 En dérogation à l’al. 1, les matériaux et objets en matière plastique destinés à
-
 entrer en contact avec des denrées alimentaires pour nourrissons et enfants en bas
 âge au sens de l’ordonnance du DFI du 16 décembre 2016 sur les aliments pour des
-personnes avec des besoins particuliers2 ne peuvent céder leurs constituants aux
+personnes avec des besoins particuliers6 ne peuvent céder leurs constituants aux
 denrées alimentaires ou aux simulants de denrées alimentaires en des quantités
 dépassant 60 mg de constituants totaux par kg de denrée alimentaire ou de simulant
 de denrée alimentaire.
+
 Art. 13
 
 Limites de migration spécifiques
@@ -437,24 +458,11 @@ Limites de migration spécifiques
 1 Les matériaux et objets en matière plastique ne peuvent céder leurs constituants
 
 aux denrées alimentaires en des quantités dépassant les limites de migration spécifiques (LMS) établies à l’annexe 2. Ces limites de migration spécifiques sont exprimées en mg de substance par kg de denrée alimentaire (mg/kg).
-2 Les
+2 En dérogation à l’al. 1, les additifs qui sont également admis en tant qu’additifs
+alimentaires par l’ordonnance du 25 novembre 2013 sur les additifs (OAdd)7 ou en
 
-additifs qui sont également autorisés en tant qu’additifs alimentaires par
-l’ordonnance du 25 novembre 2013 sur les additifs (OAdd)3 ne peuvent migrer dans
-les denrées alimentaires en des quantités modifiant les caractéristiques techniques
-des denrées alimentaires finales et ne peuvent excéder les restrictions prévues dans
-l’OAdd pour les denrées alimentaires dans lesquelles leur utilisation comme additifs
-alimentaires ou substances aromatisantes est autorisée.
-Art. 14
-
-Exigences spécifiques applicables aux couches en matière plastique
-qui n’entrent pas en contact direct avec la denrée alimentaire
-
-1 Les couches en matière plastique qui n’entrent pas en contact direct avec la denrée
-
-alimentaire et qui en sont séparées par une barrière fonctionnelle peuvent:
-2
-3
+6
+7
 
 RS 817.022.104
 RS 817.022.31
@@ -465,6 +473,29 @@ RS 817.022.31
 
 Denrées alimentaires et objets usuels
 
+tant qu’arômes par l’ordonnance du 16 décembre 2016 sur les arômes8 ne peuvent
+migrer dans les denrées alimentaires en des quantités modifiant les caractéristiques
+techniques des denrées alimentaires finales et ne peuvent:
+a.
+
+excéder les restrictions prévues dans l’OAdd, dans l’ordonnance sur les
+arômes ou à l’annexe 2 pour les denrées alimentaires dans lesquelles leur
+utilisation comme additifs alimentaires ou substances aromatisantes est admise, ou
+
+b.
+
+excéder les restrictions prévues à l’annexe 2 pour les denrées alimentaires
+dans lesquelles leur utilisation comme additifs alimentaires ou substances
+aromatisantes n’est pas admise.9
+
+Art. 14
+
+Exigences spécifiques applicables aux couches en matière plastique
+qui n’entrent pas en contact direct avec la denrée alimentaire
+
+1 Les couches en matière plastique qui n’entrent pas en contact direct avec la denrée
+
+alimentaire et qui en sont séparées par une barrière fonctionnelle peuvent:
 a.
 
 ne pas respecter les restrictions et spécifications prévues dans la présente
@@ -486,7 +517,7 @@ a.
 substances classées comme «mutagènes», «cancérogènes» ou «toxiques pour
 la reproduction» (substances CMR) de catégorie 1A, 1B ou 2, définies à
 l’annexe 2, ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques
-(OChim)4;
+(OChim)10;
 
 b.
 
@@ -502,15 +533,28 @@ tique, les produits issus de stades intermédiaires de leur fabrication et les s
 destinées à la fabrication de ces matériaux et objets. Une telle déclaration n’est pas
 nécessaire pour la remise au consommateur final.
 2 La déclaration écrite visée à l’al. 1 est établie par la personne responsable. Elle
-
 contient les informations prévues à l’annexe 3. Les matériaux et objets évalués
 conformément aux règles fixées à l’annexe 4 sont présumés satisfaire aux exigences
 de l’évaluation de la conformité aux limites de migration.
-3 La déclaration écrite permet d’identifier facilement les matériaux, objets et pro-
+8
+9
+10
 
-duits issus de stades intermédiaires de leur fabrication ou substances pour lesquels
+8
+
+RS 817.022.41
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+RS 813.11
+
+O sur les matériaux et objets
+
+817.023.21
+
+3 La déclaration écrite permet d’identifier facilement les matériaux, objets et produits issus de stades intermédiaires de leur fabrication ou substances pour lesquels
 elle est établie. Elle doit être renouvelée lorsque des modifications substantielles de
 la composition ou de la production induisent des changements concernant la migration à partir des matériaux ou objets ou lorsque de nouvelles connaissances scientifiques sont disponibles.
+
 Art. 16
 
 Documentation
@@ -525,16 +569,6 @@ section.
 
 des calculs, y compris des modélisations, et des autres analyses et contient les
 preuves de la sécurité ou les arguments démontrant la conformité.
-
-4
-
-8
-
-RS 813.11
-
-O sur les matériaux et objets
-
-817.023.21
 
 Section 6
 
@@ -576,7 +610,16 @@ un dossier technique et scientifique qui comprend en particulier:
 1. la caractérisation de la matière première plastique,
 2. le procédé de recyclage, en particulier l’aptitude du procédé de traitement à décontaminer la matière première plastique,
 3. les critères de spécification du plastique recyclé,
-4. le cas échéant, des recommandations relatives aux conditions dans le
+
+9
+
+817.023.21
+
+Denrées alimentaires et objets usuels
+
+4.
+
+le cas échéant, des recommandations relatives aux conditions dans le
 domaine d’application du plastique recyclé.
 
 Art. 19
@@ -614,12 +657,6 @@ g.
 le cas échéant, les conditions relatives au domaine d’application du plastique
 recyclé obtenu par le procédé de recyclage;
 
-9
-
-817.023.21
-
-Denrées alimentaires et objets usuels
-
 h.
 
 le cas échéant, les exigences concernant la vérification de la conformité du
@@ -640,19 +677,29 @@ Déclaration de conformité et tenue d’une documentation
 En plus des conditions fixées à l’art. 15, la déclaration de conformité contient:
 a.
 
+11
+
+10
+
 pour les matières plastiques recyclées:
 1. une déclaration certifiant, le cas échéant, que le procédé de recyclage a
 été autorisé soit par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV), avec indication du numéro de
 l’autorisation, soit par la Commission européenne, avec indication du
 numéro du registre communautaire des procédés de recyclage autorisés
-au sens de l’art. 9, par. 1, du règlement (CE) n° 282/20085,
+au sens de l’art. 9, par. 1, du règlement (CE) n° 282/200811,
 2. une déclaration certifiant, le cas échéant, que la matière première plastique, le procédé de recyclage et le plastique recyclé sont conformes
 aux spécifications pour lesquelles l’autorisation a été accordée,
 3. une déclaration certifiant qu’un système d’assurance qualité conforme à
 la section 3 et aux règles détaillées établies dans l’annexe 5 est en
 place;
+Règlement (CE) n° 282/2008 de la Commission du 27 mars 2008 relatif aux matériaux et
+aux objets en matière plastique recyclée destinés à entrer en contact avec des denrées alimentaires et modifiant le règlement (CE) n° 2023/2006, JO L 86 du 28.3.2008, p. 9; modifié en dernier lieu par le règlement (CE) no 2015/1906, JO L 278 du 23.10.2015, p. 11.
+
+O sur les matériaux et objets
 
 b.
+
+817.023.21
 
 pour les matériaux et objets en plastique recyclé, une déclaration certifiant,
 le cas échéant, que le procédé de recyclage a été autorisé soit par l’OSAV,
@@ -672,11 +719,6 @@ Champ d’application
 
 tués de pellicules de cellulose régénérée (cellophane), qui sont des produits finis ou
 des parties de produits finis et qui appartiennent à l’une des catégories suivantes:
-
-5
-
-10
-
 a.
 
 pellicules de cellulose régénérée non vernies;
@@ -685,14 +727,7 @@ b.
 
 pellicules de cellulose régénérée vernies au moyen d’un vernis dérivé de cellulose;
 
-Règlement (CE) n° 282/2008 de la Commission du 27 mars 2008 relatif aux matériaux et
-aux objets en matière plastique recyclée destinés à entrer en contact avec des denrées alimentaires et modifiant le règlement (CE) n° 2023/2006, JO L 86 du 28.3.2008, p. 9; modifié en dernier lieu par le règlement (CE) no 2015/1906, JO L 278 du 23.10.2015, p. 11.
-
-O sur les matériaux et objets
-
 c.
-
-817.023.21
 
 pellicules de cellulose régénérée vernies au moyen d’un vernis composé de
 matière plastique.
@@ -723,19 +758,24 @@ Substances admises
 partir des substances ou groupes de substances mentionnés à l’annexe 6, dans les
 conditions qui y sont fixées.
 2 Les pellicules de cellulose régénérée vernies au moyen d’un vernis dérivé de
-
 cellulose ne peuvent être fabriquées qu’à partir des substances ou groupes de substances mentionnés à l’annexe 7, dans les conditions qui y sont fixées.
 3 Les pellicules de cellulose régénérée vernies au moyen d’un vernis composé de
 
 matière plastique ne peuvent être fabriquées avant l’application du vernis qu’à partir
-des substances ou groupes de substances mentionnés à l’annexe 6, dans les conditions qui y sont fixées. Le vernis composé de matière plastique ne peut être fabriqué
+des substances ou groupes de substances mentionnés à l’annexe 6, dans les condi11
+
+817.023.21
+
+Denrées alimentaires et objets usuels
+
+tions qui y sont fixées. Le vernis composé de matière plastique ne peut être fabriqué
 qu’à partir des substances ou groupes de substances mentionnés à l’annexe 2 en
 tenant compte des exigences applicables aux matériaux et objets en matière plastiques.
 4 L’emploi de substances autres que celles visées aux al. 1 à 3 est admis lorsqu’elles
-
 sont utilisées comme matières colorantes ou comme adhésifs et à condition
 qu’aucune migration de ces substances dans ou sur les denrées alimentaires ne
 puisse être mise en évidence.
+
 Art. 25
 
 Déclaration de conformité
@@ -745,16 +785,8 @@ Déclaration de conformité
 objets en pellicule de cellulose régénérée qui sont destinés à être mis en contact avec
 les denrées alimentaires doivent être accompagnés d’une déclaration écrite attestant
 leur conformité aux règles qui leur sont applicables.
-2 L’al. 1 ne s’applique pas aux matériaux et objets en pellicule de cellulose régéné-
-
-rée, qui, de par leur nature, sont manifestement destinés à entrer en contact avec les
+2 L’al. 1 ne s’applique pas aux matériaux et objets en pellicule de cellulose régénérée, qui, de par leur nature, sont manifestement destinés à entrer en contact avec les
 denrées alimentaires.
-11
-
-817.023.21
-
-Denrées alimentaires et objets usuels
-
 3 Lorsque des conditions d’utilisation particulières sont indiquées, les matériaux ou
 
 objets en pellicule de cellulose régénérée sont étiquetés en conséquence.
@@ -769,32 +801,38 @@ analogues qui entrent en contact avec les denrées alimentaires ne peuvent céde
 de plomb ni de cadmium que les quantités maximales fixées à l’annexe 8.
 2 Aux stades de la commercialisation autres que la vente au détail, les matériaux et
 
-objets en céramique, en verre, en émail ou en autres matériaux analogues qui sont
-destinés à être mis en contact avec les denrées alimentaires doivent être accompagnés d’une déclaration écrite attestant leur conformité aux règles qui leur sont applicables.
-
-Section 9
-
-Matériaux et objets en papier ou en carton
-
-Art. 27
-1 Les matériaux et objets en papier ou en carton doivent être de qualité telle qu’ils
-
-n’attachent pas aux denrées alimentaires emballées.
-2 Les vieux papiers, les papiers et cartons recyclés ne peuvent pas être utilisés pour
-
-emballer des aliments avec lesquels ils entrent en contact; sont exclus les œufs, le sel
-de cuisine sec et pur ainsi que les fruits et légumes qui ne libèrent pas de jus et qui
-doivent être décortiqués ou pelés. Ne sont pas considérés comme vieux papiers les
-déchets ou rebuts de fabrication neufs.
-3 En dérogation à l’al. 2, une couche en papier ou en carton recyclé qui n’est pas en
-
-contact avec la denrée alimentaire peut être utilisée si, par des mesures appropriées
-(par ex. une couche barrière), le produit fini satisfait aux exigences de l’art. 49
-ODAlOUs.
+objets en céramique qui n’ont pas encore été mis en contact avec des denrées alimentaires doivent être accompagnés d’une déclaration écrite attestant leur conformité aux règles applicables.12
 
 12
 
+12
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+
 O sur les matériaux et objets
+
+Section 9
+
+817.023.21
+
+Matériaux et objets en papier ou en carton
+
+Art. 2713
+Les papiers et cartons recyclés peuvent être utilisés uniquement:
+a.
+
+s’ils sont fabriqués à partir de chutes de production de fibres vierges nonimprimées qui répondent aux exigences qui leur sont applicables;
+
+b.
+
+pour des applications spécifiques s’il est démontré que la migration de composants dans les denrées alimentaires satisfait aux exigences de l’art. 49
+ODAlOUs, ou
+
+c.
+
+si, par des mesures appropriées (par ex. une couche barrière ou des adsorbants), la migration de composants dans les denrées alimentaires satisfait
+aux exigences de l’art. 49 ODAlOUs.
 
 Section 10
 
@@ -804,27 +842,26 @@ Art. 28
 
 Paraffines et cires
 
-817.023.21
-
 Les paraffines et les cires servant à la fabrication de l’emballage en contact direct
 avec les denrées alimentaires doivent:
-a.
-
-satisfaire aux exigences de la Pharmacopoea Europaea, 8ème édition6;
-
+a.14 satisfaire aux exigences de la Pharmacopoea Helvetica15;
 b.
-
-être exemptes de substances cancérigènes.
-
 Art. 29
 
+être exemptes de substances cancérigènes.
 Colorants
 
 Pour colorier les parties d’objets mis en contact avec les denrées alimentaires, il est
 permis d’utiliser:
+
+13
+14
+15
+16
+
 a.
 
-les colorants admis conformément à l’OAdd7;
+les colorants admis conformément à l’OAdd16;
 
 b.
 
@@ -841,6 +878,20 @@ l’oxyde de chrome(III);
 e.
 
 le cuivre et les alliages de cuivre.
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+L’ouvrage peut être obtenu auprès de l’Office fédéral des constructions et de la logistique,
+Vente des publications fédérales, 3003 Berne: www.publicationsfederales.ch.
+RS 817.022.31
+
+13
+
+817.023.21
+
+Denrées alimentaires et objets usuels
 
 Section 11
 
@@ -869,21 +920,7 @@ Les silicones (polysiloxanes) sont des polymères macromoléculaires caractéris
 des liaisons Si-O-Si et Si-C. Les silicones comprennent une gamme de produits
 présentant une multitude de propriétés et d’applications: élastomères de silicones,
 fluides de silicones, pâtes de silicones, résines de silicones.
-
-6
-
-7
-
-Version actuelle: disponible sur le site de la Direction européenne de la qualité du médicament & soins de santé (EDQM) www.edqm.eu >Pharmacopée européenne > Ph. Eur.
-8ème Édition
-RS 817.022.31
-
-13
-
-817.023.21
 Art. 32
-
-Denrées alimentaires et objets usuels
 
 Substances admises
 
@@ -891,15 +928,10 @@ Substances admises
 
 tances mentionnées dans les listes des annexes 2 et 9, aux conditions qui y sont
 fixées.
-2 Sont également admis les sels (sels doubles et sels acides compris) d’aluminium,
+2 Sont également admis tous les sels d’aluminium, d’ammonium, de baryum, de
 
-d’ammonium, de baryum, de calcium, de cobalt, de cuivre, de fer, de lithium, de
-magnésium, de manganèse, de potassium, de sodium et de zinc des acides, phénols
-et alcools admis; la désignation «acide(s) de …, sel(s) de …» apparaît dans la liste
-lorsque le ou les acides libres correspondants n’y figurent pas. Dans ce cas, le terme
-«sels» signifie «sels d’aluminium, d’ammonium, de baryum, de calcium, de cobalt,
-de cuivre, de fer, de lithium, de magnésium, de manganèse, de potassium, de sodium
-et de zinc».
+calcium, de cobalt, de cuivre, de fer, de lithium, de magnésium, de manganèse, de
+potassium, de sodium et de zinc des acides, phénols ou alcools admis.17
 
 Section 12
 
@@ -913,6 +945,10 @@ Champ d’application
 
 que partie spécifique des matériaux et objets.
 2 Elles ne s’appliquent pas lorsque:
+
+17
+
+14
 
 a.
 
@@ -928,8 +964,14 @@ c.
 
 le maculage ou le transfert via une phase gazeuse des substances peut être
 exclu.
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+
+O sur les matériaux et objets
 
 Art. 34
+
+817.023.21
 
 Définitions
 
@@ -938,6 +980,7 @@ Définitions
 destinées à être imprimées sur la surface des matériaux et objets qui n’entre pas en
 contact direct avec les denrées alimentaires.
 2 Elles sont fabriquées à partir de substances tels que liants, colorants, pigments,
+
 plastifiants, solvants, siccatifs et autres additifs et sont appliquées sur les matériaux
 et objets par un processus d’impression ou de vernissage adéquat.
 3 Les couches d’encres d’emballage, dans leur état fini, sont de fines pellicules
@@ -945,27 +988,18 @@ et objets par un processus d’impression ou de vernissage adéquat.
 d’encre ou de vernis d’imprimerie sèches ou durcies sur la surface des matériaux et
 objets.
 Art. 35
-1 Les
 
 Substances admises
 
+1 Les
+
 encres d’emballage ne peuvent être fabriquées qu’à partir des substances
 mentionnées aux annexes 2 et 10, dans les conditions qui y sont fixées.
-14
 
-O sur les matériaux et objets
+2 Sont également admis tous les sels d’aluminium, d’ammonium, de baryum, de
 
-817.023.21
-
-2 Sont également admis les sels (sels doubles et sels acides compris) d’aluminium,
-
-d’ammonium, de baryum, de calcium, de cobalt, de cuivre, de fer, de lithium, de
-magnésium, de manganèse, de potassium, de sodium et de zinc des acides, phénols
-et alcools admis; la désignation «acide(s) de …, sel(s) de …» apparaît dans la liste
-lorsque le ou les acides libres correspondants n’y figurent pas. Dans ce cas, le terme
-«sels» signifie «sels d’aluminium, d’ammonium, de baryum, de calcium, de cobalt,
-de cuivre, de fer, de lithium, de magnésium, de manganèse, de potassium, de sodium
-et de zinc».
+calcium, de cobalt, de cuivre, de fer, de lithium, de magnésium, de manganèse, de
+potassium, de sodium et de zinc des acides, phénols ou alcools admis.18
 
 Section 13
 
@@ -976,6 +1010,9 @@ Art. 36
 Définitions
 
 On entend par:
+
+18
+
 a.
 
 matériaux et objets actifs: les matériaux et objets destinés à prolonger la durée de conservation ou à maintenir ou améliorer l’état des denrées alimentaires emballées; ils sont conçus de façon à incorporer délibérément des
@@ -995,6 +1032,15 @@ substances à l’origine de la fonction active ou intelligente d’un matériau
 d’un objet, y compris les produits d’une réaction in situ de ces substances;
 les parties passives, comme le matériau auquel les substances sont ajoutées
 ou dans lequel elles sont incorporées, ne sont pas des constituants;
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+
+15
+
+817.023.21
+
+Denrées alimentaires et objets usuels
 
 d.
 
@@ -1020,11 +1066,6 @@ matériaux et objets actifs et intelligents:
 a.
 
 les additifs admis dans la fabrication des denrées alimentaires;
-15
-
-817.023.21
-
-Denrées alimentaires et objets usuels
 
 b.
 
@@ -1036,7 +1077,7 @@ c.
 les substances utilisées dans des constituants qui ne sont pas en contact direct avec les denrées alimentaires ou l’environnement des denrées alimentaires et sont séparés de ces denrées par une barrière fonctionnelle, pour autant que leur migration ne soit pas décelable et qu’elles n’appartiennent à
 aucune des catégories suivantes:
 1. substances classées comme «mutagènes», «cancérogènes» ou «toxiques
-pour la reproduction» (substances CMR) de catégorie 1A, 1B ou 2, définies à l’annexe 2, ch. 1, OChim8,
+pour la reproduction» (substances CMR) de catégorie 1A, 1B ou 2, définies à l’annexe 2, ch. 1, OChim19,
 2. substances produites intentionnellement sous une forme nanométrique.
 
 2 Les matériaux et objets actifs ne peuvent modifier la composition ou les caractères
@@ -1050,19 +1091,31 @@ lequel le constituant est incorporé, la quantité de substance active libérée
 incluse dans la valeur de la migration globale mesurée.
 Art. 38
 
-Etiquetage
+Étiquetage
 
 1 Les matériaux et objets actifs ou intelligents doivent être étiquetés de manière à ce
 
 que leur fonction et leur utilisation soient clairement définies.
 2 Les substances actives libérées sont considérées comme des ingrédients au sens de
 
-de l'ordonnance du DFI du 16 décembre 2016 concernant l'information des consommateurs sur les denrées alimentaires (OIDAl)9, et sont soumises aux dispositions
-de ladite ordonnance.
-3 Afin de permettre au consommateur d’identifier les parties non comestibles si les
+de l'ordonnance du DFI du 16 décembre 2016 concernant l'information des consommateurs sur les denrées alimentaires (OIDAl)20, et sont soumises aux dispositions de ladite ordonnance.
 
+19
+20
+
+16
+
+RS 813.11
+RS 817.022.16
+
+O sur les matériaux et objets
+
+817.023.21
+
+3 Afin de permettre au consommateur d’identifier les parties non comestibles si les
 matériaux et objets actifs et intelligents ou certaines parties de ces matériaux et
 objets donnent l’impression d’être comestibles, ils portent:
+
 a.
 
 la mention «NE PAS MANGER», et
@@ -1082,23 +1135,10 @@ Déclaration de conformité
 1 Aux stades de la commercialisation autres que la vente au détail, une déclaration
 
 écrite doit accompagner les matériaux et objets actifs et intelligents, qu’ils soient ou
-8
-9
-
-16
-
-RS 813.11
-RS 817.022.16
-
-O sur les matériaux et objets
-
-817.023.21
-
 non en contact avec des denrées alimentaires, les constituants destinés à la fabrication de ces matériaux et objets ou les substances destinés à la fabrication de ces
 constituants.
-2 La déclaration écrite visée à l’al. 1 est établie par la personne responsable et con-
+2 La déclaration écrite visée à l’al. 1 est établie par la personne responsable et contient les informations prévues à l’annexe 12.
 
-tient les informations prévues à l’annexe 12.
 Art. 40
 
 Documentation
@@ -1112,6 +1152,46 @@ objets satisfont aux exigences de la présente section.
 
 l’efficacité des matériaux ou objets actifs ou intelligents, les conditions et les résultats des essais, des calculs ou des autres analyses et les preuves de l’innocuité ou les
 arguments démontrant la conformité.
+
+Section 13a21 Vernis et revêtements
+Art. 40a
+
+Définition
+
+Les vernis et revêtements sont des matériaux finis, préparés essentiellement à partir
+de matières organiques qui sont appliquées sur un substrat sous la forme d’un film
+pour créer une couche protectrice non autoporteuse ou conférer au substrat certaines
+propriétés techniques.
+
+21
+
+Introduite par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3371).
+
+17
+
+817.023.21
+Art. 40b
+
+Denrées alimentaires et objets usuels
+
+Exigences
+
+1 Les vernis et revêtements sont soumis aux exigences de l’annexe 13. Ils sont
+
+évalués conformément aux règles définies à l’annexe 4.
+2 Aux stades de la commercialisation autres que la vente au détail, les matériaux et
+
+objets enduits de vernis ou de revêtements doivent être accompagnés d’une déclaration écrite de conformité contenant les informations visées à l’annexe 14.
+3 La déclaration de conformité est renouvelée pour refléter les éventuels change-
+
+ments intervenus dans les niveaux de migration à partir du vernis ou du revêtement
+qui a été appliqué sur les matériaux et objets.
+4 La personne responsable fournit la documentation appropriée démontrant le respect
+
+de la déclaration de conformité. Cette documentation doit être fournie au plus tard
+dix jours après la réception de la demande. Elle fait état des conditions et des résultats des essais, des calculs, y compris des modélisations, et des autres analyses et
+contient les preuves de la sécurité ou les arguments démontrant la conformité.
 
 Section 14
 
@@ -1128,6 +1208,9 @@ dans les annexes.
 4 L’annonce d’une nouvelle substance doit être accompagnée d’un dossier contenant
 
 en particulier:
+
+18
+
 a.
 
 l’identité de la substance;
@@ -1153,11 +1236,7 @@ f.
 
 la toxicologie de la substance, de ses produits de dégradation et de ses impuretés.
 
-17
-
-817.023.21
-
-Denrées alimentaires et objets usuels
+O sur les matériaux et objets
 
 Section 15
 
@@ -1167,19 +1246,19 @@ Art. 42
 
 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 23 novembre 2005 sur les objets et matériaux10 est abrogée.
+817.023.21
+
+L’ordonnance du DFI du 23 novembre 2005 sur les objets et matériaux22 est abrogée.
 Art. 43
 
 Dispositions transitoires
 
-1 Sous
+1 Sous réserve de l’al. 2, les dispositions transitoires sont réglées à l'art. 95 ODA-
 
-réserve de l’al. 2, les dispositions transitoires sont réglées à l'art. 95
-ODAlOUs.
-
+lOUs.
 2 Les autorisations visées à l’art. 10 de l’ordonnance du DFI du 23 novembre 2005
-sur les objets et matériaux11 restent valables:
 
+sur les objets et matériaux23 restent valables:
 a.
 
 pour les autorisations accordées à une entreprise ayant un site de production
@@ -1195,28 +1274,33 @@ des entreprises et des sites de production situés à l’étranger.
 
 l’annexe 2 pour la fabrication de biberons en polycarbonate a effet pendant une
 année suivant l’entrée en vigueur de la présente ordonnance.
+Art. 43a24
+
+Dispositions transitoires relatives à la modification du 23 octobre
+2019
+
+1 Les matériaux et objets qui ne sont pas conformes aux exigences de l’annexe 13,
+
+ch. 2, de la modification du 23 octobre 2019 peuvent encore être importés, fabriqués,
+étiquetés et remis aux consommateurs selon l’ancien droit jusqu’au 31 mai 2020.
+2 Les matériaux et objets qui ne sont pas conformes aux autres dispositions de la
+
+modification du 23 octobre 2019 peuvent encore être importés, fabriqués et étiquetés
+selon l’ancien droit jusqu’au 30 novembre 2020. Ils peuvent être remis aux consommateurs jusqu’à épuisement des stocks.
 Art. 44
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2017.
 
-10
-11
-
-18
+22
+23
+24
 
 [RO 2005 6363, 2006 4989, 2008 1061 6047, 2010 977, 2013 899]
 RO 2005 6363
-
-O sur les matériaux et objets
-
-817.023.21
-Annexe 1
-(art. 3, al. 1, let. a)
-
-Symbole figurant sur les matériaux et objets indiquant l’usage
-auquel ils sont destinés
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
 
 19
 
@@ -1224,32 +1308,50 @@ auquel ils sont destinés
 
 Denrées alimentaires et objets usuels
 
-Annexe 2
-(art. 11, al. 1, 2, let. g, et 4, 13, al. 1, 14, al. 1, let. b,
-24, al. 3, 32, al. 1, et 35, al. 1)
+Annexe 1
+(art. 3, al. 1, let. a)
 
-Liste des substances admises pour la fabrication de couches en
-matière plastique de matériaux et objets en matière plastique,
-exigences y relatives12
-
-12
+Symbole figurant sur les matériaux et objets indiquant l’usage
+auquel ils sont destinés
 
 20
-
-Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, 3003 Berne et est
-publiée sur son site Internet à l’adresse suivante: www.blv.admin.ch/emballages.
 
 O sur les matériaux et objets
 
 817.023.21
-Annexe 3
+Annexe 225
+(art. 11, al. 1, 2, let. g, et 4, 13, al. 1, 14, al. 1, let. b,
+24, al. 3, 32, al. 1, 35, al. 1, et 43, al. 3)
+
+Liste des substances admises pour la fabrication de couches en
+matière plastique de matériaux et objets en matière plastique,
+exigences y relatives26
+
+25
+26
+
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, Schwarzenburgstrasse 155, 3003 Berne ou être consultée sur Internet, à l’adresse suivante:
+www.blv.admin.ch/emballages.
+
+21
+
+817.023.21
+
+Denrées alimentaires et objets usuels
+
+Annexe 327
 (art. 15, al. 2)
 
 Déclaration de conformité des matériaux et objets en matière
 plastique
 La déclaration écrite visée à l’art. 15, al. 2, contient les informations suivantes:
 
-13
+27
+28
+
+22
 
 a.
 
@@ -1285,7 +1387,7 @@ d’assurer la conformité à ces restrictions;
 g.
 
 des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas
-échéant, les critères de pureté conformément à l’OAdd13, pour permettre à
+échéant, les critères de pureté conformément à l’OAdd28, pour permettre à
 l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
 
 h.
@@ -1296,34 +1398,35 @@ que:
 celui-ci,
 2. la durée et la température du traitement et de l’entreposage au contact
 de la denrée alimentaire,
-3. le rapport surface en contact avec la denrée alimentaire/volume utilisé
-pour établir la conformité du matériau ou de l’objet;
+3. le rapport surface en contact avec la denrée alimentaire/volume le plus
+élevé dont la conformité a été vérifiée conformément aux ch. 2.1 et 2.2
+de l’annexe 4 ou à des informations équivalentes;
+
+Mise à jour par le ch. II al. 3 de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+RS 817.022.31
+
+O sur les matériaux et objets
 
 i.
 
-lorsqu’une barrière fonctionnelle est utilisée dans un matériau ou objet multicouches, la confirmation que le matériau ou l’objet répond aux prescriptions de l’art. 14.
-RS 817.022.31
+817.023.21
 
-21
+lorsqu’une barrière fonctionnelle est utilisée dans un matériau ou objet multicouches, la confirmation que le matériau ou l’objet répond aux prescriptions de l’art. 14.
+
+23
 
 817.023.21
 
 Denrées alimentaires et objets usuels
 
-Annexe 4
+Annexe 429
 (art. 15, al. 2)
 
 Règles relatives à l’évaluation de la conformité aux limites de
 migration des matériaux et objets en matière plastique
-1
-1.1
-
-Simulants de denrées alimentaires
-Liste des simulants de denrées alimentaires
-
 La conformité des matériaux et objets en matière plastique qui ne sont pas encore en
 contact avec des denrées alimentaires est démontrée à l’aide des simulants de denrées alimentaires énumérés dans le tableau 1.
-
 Tableau 1
 
 Simulants de denrées alimentaires
@@ -1333,39 +1436,32 @@ Simulant de denrée alimentaire
 Abréviation
 
 Éthanol à 10 % (v/v)
-Acide acétique à 3 % (v/v)
-Éthanol à 20 % (v/v)
-Éthanol à 50 % (v/v)
-Huile végétale (*)
-Oxyde de poly(2,6-diphényl-p-phénylène), taille des
-particules 60-80 mesh, taille des pores 200 nm
 
 Simulant A
+
+Acide acétique à 3 % (m/v)
+
 Simulant B
+
+Éthanol à 20 % (v/v)
+
 Simulant C
+
+Éthanol à 50 % (v/v)
+
 Simulant D1
+
+Toute huile végétale contenant moins de 1 %
+d’insaponifiable
+
 Simulant D2
+
+Oxyde de poly(2,6-diphényl-p-phénylène), taille
+des particules 60 à 80 mesh, taille des pores 200 nm
+
 Simulant E
 
-(*) Il peut s’agir de n’importe quelle huile végétale présentant une répartition des acides gras de
-Nombre d’atomes de carbone dans la chaîne
-d’acides gras: nombre d’insaturations
-
-6-12
-
-14
-
-Teneur en acides gras exprimée en % (m/m)
-d’esters méthyliques, mesurée par chromatographie en phase gazeuse
-
-<1
-
-< 1 1,5-2
-
 1.2
-
-16 18:0 18:1 18:2 18:3
-< 7 15-85 5-70 < 1.5
 
 Affectation générale des simulants aux denrées alimentaires
 
@@ -1376,34 +1472,43 @@ les denrées alimentaires contenant une quantité significative d’ingrédients
 Les simulants D1 et D2 sont affectés aux denrées alimentaires à caractère lipophile
 qui peuvent extraire des substances lipophiles. Le simulant D1 est utilisé pour les
 denrées alimentaires alcooliques ayant une teneur en alcool supérieure à 20 % et
+pour l’huile dans les émulsions aqueuses. Le simulant D2 est utilisé pour les denrées
+alimentaires contenant des matières grasses libres en surface. Un aliment non gras
+est une denrée alimentaire pour laquelle, dans les essais de migration, seuls des
+simulants de denrées alimentaires autres que les simulants D1 ou D2 sont désignés
+dans le tableau 2.
+Le simulant E est affecté aux essais de migration spécifique dans des denrées alimentaires sèches.
+29
 
-22
+24
+
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
 
 O sur les matériaux et objets
 
-817.023.21
-
-pour l’huile dans les émulsions aqueuses. Le simulant D2 est utilisé pour les denrées
-alimentaires contenant des matières grasses libres en surface.
-Le simulant E est affecté aux essais de migration spécifique dans des denrées alimentaires sèches.
-
 1.3
 
-Affectation spécifique des simulants à des denrées alimentaires
-en vue des essais de migration à partir de matériaux et d’objets
-qui ne sont pas encore en contact avec des denrées alimentaires
+817.023.21
+
+Affectation spécifique des simulants à des denrées
+alimentaires en vue des essais de migration à partir
+de matériaux et d’objets qui ne sont pas encore en contact
+avec des denrées alimentaires
 
 Pour les essais de migration à partir de matériaux et d’objets qui ne sont pas encore
 en contact avec des denrées alimentaires, les simulants correspondant à une catégorie de denrées alimentaires donnée doivent être sélectionnés en fonction du tableau 2
 ci-après.
-Pour les essais de migration globale à partir de matériaux et d’objets destinés à
-entrer en contact avec différentes catégories ou une combinaison de catégories de
-denrées alimentaires, l’affectation du simulant visée au ch. 1.4 s’applique.
-
+Pour les essais de migration à partir de matériaux et d’objets destinés à entrer en
+contact avec des denrées alimentaires qui ne sont pas énumérées dans le tableau 2
+ci-dessous, ou une combinaison de denrées alimentaires, les affectations générales
+des simulants de denrées alimentaires au ch. 1.2 sont utilisées pour des essais de
+migration spécifique, et pour les essais de migration globale, les affectations des
+simulants de denrées alimentaires visées au ch. 1.4 s’appliquent.
 Le tableau 2 contient les informations suivantes:
 Colonne 1:
 
-N° de référence: le numéro de référence de la catégorie de denrées
+No de référence: le numéro de référence de la catégorie de denrées
 alimentaires.
 
 Colonne 2:
@@ -1419,10 +1524,11 @@ denrée alimentaire.
 Le simulant dont la sous-colonne de la colonne 3 contient une croix (X) doit être
 utilisé pour les essais de migration à partir de matériaux et d’objets qui ne sont pas
 encore en contact avec des denrées alimentaires.
-Pour les catégories de denrées alimentaires pour lesquelles la sous-colonne D2
+Pour les catégories de denrées alimentaires pour lesquelles la sous-colonne D2 ou E
 contient un X suivi d’une barre oblique et d’un chiffre, le résultat de l’essai de
-migration est divisé par ledit chiffre avant d’être comparé à la limite de migration.
-Ce chiffre est le facteur de correction visé au ch. 2.5.2.
+migration est corrigé en divisant le résultat par ledit chiffre. Le résultat de l’essai
+corrigé est ensuite comparé à la limite de migration pour établir la conformité. Les
+résultats des essais pour les substances qui ne peuvent pas migrer en quantité décelable ne sont pas corrigés de cette manière.
 Pour la catégorie de denrées alimentaires 01.04., le simulant D2 est remplacé par de
 l’éthanol à 95 %.
 Pour les catégories de denrées alimentaires pour lesquelles la sous-colonne B contient un X suivi du signe (*), l’essai dans le simulant B peut être omis si le pH de la
@@ -1431,42 +1537,31 @@ Pour les catégories de denrées alimentaires pour lesquelles la sous-colonne D2
 contient un X suivi du signe (**), l’essai dans le simulant D2 peut être omis s’il est
 possible, par un essai approprié, de démontrer qu’aucun «contact gras» ne s’établit
 avec la matière plastique en contact avec les denrées alimentaires.
-23
+
+25
 
 817.023.21
 Tableau 2
-1
 
 Denrées alimentaires et objets usuels
 
 Affectation des simulants aux denrées alimentaires
 
+1
+
 2
 
+3
+
 N° de
-Description des denrées alimentaires
 référence
+
+Description des denrées alimentaires
+
+Simulants
 
 01
 01.01
-
-3
-Simulants
-A
-
-B
-
-C
-
-X(*)
-
-X
-
-D1
-
-D2
-
-E
 
 Boissons
 Boissons non alcoolisées ou boissons
@@ -1480,78 +1575,80 @@ bitter, infusions, café, thé, bières,
 boissons gazeuses, boissons énergétiques et autres, eau aromatisée, extrait
 de café liquide
 B. Boissons troubles:
-
-X(*)
-
-X
-
 Jus, nectars et boissons gazeuses
 contenant de la pulpe de fruit, moûts
 contenant de la pulpe de fruit, chocolat
 liquide
-01.02
-
-Boissons alcoolisées titrant de 6 à 20
-% vol.
-
-01.03
-
-Boissons alcoolisées titrant plus de 20
-% vol. et toutes les liqueurs à base de
-crème
-
-01.04
-
+Boissons alcoolisées titrant de 6 à
+20 % vol.
+Boissons alcoolisées titrant plus de
+20 % vol. et toutes les liqueurs à base
+de crème
 Divers: alcool éthylique non dénaturé
 
+01.02
+01.03
+01.04
 02
-
-Céréales, dérivés de céréales, produits de la biscuiterie, de la boulangerie et de la pâtisserie
-Amidons et fécules
-
 02.01
 02.02
+02.03
+02.04
+02.05
 
-X
+26
+
+A
+
+Céréales, dérivés de céréales,
+produits de la biscuiterie, de la
+boulangerie et de la pâtisserie
+Amidons et fécules
+Céréales en l’état, en flocons,
+en paillettes (y c. le maïs soufflé et
+les pétales de maïs et autres)
+Farines de céréales et semoules
+Pâtes alimentaires sèches, par ex.
+macaronis, spaghettis et produits
+similaires et pâtes fraîches
+Produits de la boulangerie sèche, de
+la biscuiterie et de la pâtisserie sèche:
+A. présentant des matières grasses
+en surface
+B. autres
+
+B
+
+C
+
+X(*)
+
 X
 
 X(*)
 
-D2: Remplacer par de
-l’éthanol à 95 %
+D1
+
+D2
+
+E
 
 X
 
-Céréales en l’état, en flocons, en
-paillettes (y c. le maïs soufflé et les
-pétales de maïs et autres)
+X
+X
+X(*)
+
+D2: Remplacer par
+de l’éthanol à 95 %
 
 X
-
-02.03
-
-Farines de céréales et semoules
-
 X
-
-02.04
-
-Pâtes alimentaires sèches, par ex.
-macaronis, spaghettis et produits
-similaires et pâtes fraîches
-
 X
-
-02.05
-
-Produits de la boulangerie sèche, de la
-biscuiterie et de la pâtisserie sèche:
-A. présentant des matières grasses en
-surface
-
-24
+X
 
 X/3
+X
 
 817.023.21
 
@@ -1561,491 +1658,235 @@ O sur les matériaux et objets
 
 2
 
+3
+
 N° de
-Description des denrées alimentaires
 référence
 
-3
+Description des denrées alimentaires
+
 Simulants
-A
 
-B
-
-C
-
-D1
-
-D2
-
-B. autres
 02.06
 
-Produits de la boulangerie et de la
-pâtisserie fraîche
-A. présentant des matières grasses en
-surface
-
-X/3
-
+Produits de la boulangerie et de
+la pâtisserie fraîche
+A. présentant des matières grasses
+en surface
 B. autres
+
 03
-
-Chocolats, sucres et leurs dérivés
-
 03.01
-
-Produits de la confiserie
-Chocolats, produits enrobés de chocolat, succédanés et produits enrobés de
-succédanés
-
 03.02
 
 03.03
 
-E
+04
+04.01
 
-X
+04.02
 
-X
+04.03
 
-X/3
+A
 
+Chocolats, sucres et leurs dérivés
+Produits de la confiserie
+Chocolats, produits enrobés de chocolat, succédanés et produits enrobés
+de succédanés
 Produits de la confiserie:
 A. sous forme solide:
 I. présentant des matières grasses
 en surface
 II. autres
-
-X/3
-
-B. sous forme de pâtes
+B. sous forme de pâtes:
 I. présentant des matières grasses
 en surface
 II. humides
-
-X/2
-
-X
-
-X
-
-Sucres et sucreries
+Sucres et sucreries:
 A. sous forme solide: cristaux ou
 poudre
 B. mélasse, sirops de sucre, miel et
 similaires
-
-04
-04.01
-
 Fruits, légumes et leurs dérivés
-Fruits entiers, frais ou réfrigérés, non
-pelés
-
-04.02
-
+Fruits, frais ou réfrigérés:
+A. non pelés et non coupés
+B. pelés et / ou coupés
 Fruits transformés
-
-X
-X
-
 A. fruits secs, ou déshydratés, entiers,
 en tranches, sous forme de farine
 ou de poudre
-B. fruits sous forme de purée, conserve ou pâte, dans leur jus ou dans
-du sirop de sucre (confiture, compote et produits similaires)
-
-X
-
-X(*)
-
-X
-
-25
-
-817.023.21
-
-1
-
-2
-
-Denrées alimentaires et objets usuels
-
-3
-
-N° de
-Description des denrées alimentaires
-référence
-
-Simulants
-A
-
-B
-
-C
-
-D1
-
+B. fruits sous forme de purée, conserve ou pâte, dans leur jus ou
+dans du sirop de sucre (confiture,
+compote et produits similaires)
 C. fruits conservés dans un milieu
 liquide:
 I. en milieu huileux
-X
-
+II. en milieu alcoolique
 Fruits à coques (arachides, châtaignes,
 amandes, noisettes, noix communes,
 pignons et autres):
-A. décortiqués, séchés, en flocons ou
-en poudre
-
-X
-
-B. décortiqués et grillés
-C. sous forme de pâte ou de crème
-04.04
-
-Légumes entiers, frais ou réfrigérés,
-non pelés
-
-04.05
-
-Légumes transformés
-
-X
-X
-
-A. Légumes secs ou déshydratés,
-entiers, en tranches ou sous forme
-de farine ou de poudre
-B. Légumes frais, pelés ou découpés
-
-X
-
-X
-
-C. Légumes sous forme de purée,
-conserve ou de pâte ou dans leur
-jus (y c. dans du vinaigre ou en
-saumure)
-D. Légumes en conserve:
-I. en milieu huileux
-
-X(*)
-
-05
-05.01
-
-Graisses et huiles
-Graisses et huiles animales et végétales, naturelles ou élaborées (y c. le
-beurre de cacao, le saindoux, le beurre
-fondu)
-
-05.02
-
-Margarine, beurre et autres matières
-grasses constituées d’émulsions d’eau
-dans l’huile
-
-06
-06.01
-
-Produits animaux et œufs
-Poissons:
-A. frais, réfrigérés, transformés, salés
-ou fumés, y compris les œufs de
-poisson
-
-X
-
-X
-
-II. en milieu alcoolique
-
-26
-
-E
-
-X
-
-II. en milieu alcoolique
-04.03
-
-D2
-
-X
-X
-
-X
-
-X/2
-
-X
-
-X/3(**)
-
-817.023.21
-
-O sur les matériaux et objets
-
-1
-
-2
-
-3
-
-N° de
-Description des denrées alimentaires
-référence
-
-B. conserve de poisson:
-I. en milieu huileux
-
-Simulants
-A
-
-C
-
-X(*)
-
-X
-
-D1
-
-X
-
-II. en milieu aqueux
-06.02
 
 B
 
+C
+
+D1
+
 D2
 
 E
 
-X
-
-Crustacés et mollusques (y c. les
-huitres, les moules et les escargots)
-A. frais dans leur carapace ou coquille
-B. sans carapace ou coquille, transformés, en conserve ou cuits avec
-leur carapace ou coquille
-I. en milieu huileux
-
-X
-
-II. en milieu aqueux
-06.03
-
-06.04
-
-X(*)
-
-X
-
-Viandes de toutes espèces zoologiques
-(y c. la volaille et le gibier)
-A. fraîches, réfrigérées, salées, fumées
-
-X
-
-X/4(**)
-
-B. produits transformés à base de
-viande (jambon, saucisson, bacon,
-saucisse et autres) ou sous forme de
-pâte, de crème
-
-X
-
-X/4(**)
-
-C. produits à base de viande marinée
-en milieu huileux
-
-X
-
-X
-
-Conserves de viande:
-A. en milieu gras ou huileux
-B. en milieu aqueux
-
-06.05
-
-X
-
+X/3
 X
 
 X/3
+
+X/3
+X
+X/2
+X
+X
+X
+
+X/10
+X
+
+X(*)
+X
 X(*)
 
 X
 
-Œufs entiers, jaune d’œuf, blanc d’œuf
-A. en poudre, séchés ou congelés
-
 X
-
-B. liquides et cuits
-07
-07.01
-
-X
-
-Produits laitiers
-Lait
-A. lait entier, partiellement déshydraté
-et partiellement ou totalement
-écrémé et boissons lactées
-
-X
-
-B. poudre de lait y compris les préparations pour nourrissons (à base de
-poudre de lait entier)
-07.02
-
-Lait fermenté, tel que le yoghourt, le
-lait battu et les produits similaires
-
-X
-
-X(*)
-
 X
 
 27
 
 817.023.21
 
+Denrées alimentaires et objets usuels
+
 1
 
 2
 
-Denrées alimentaires et objets usuels
-
 3
 
 N° de
-Description des denrées alimentaires
 référence
 
-07.03
-
-Crème et crème aigre
-
-07.04
-
-Fromages:
+Description des denrées alimentaires
 
 Simulants
+
+04.04
+
+04.05
+
+05
+05.01
+
+05.02
+
+06
+06.01
+
+06.02
+
+28
+
 A
+
+A. décortiqués, séchés, en flocons
+ou en poudre
+B. décortiqués et grillés
+C. sous forme de pâte ou de crème
+Légumes entiers, frais ou réfrigérés:
+A. non pelés et non coupés
+B. pelés et / ou coupés
+Légumes transformés:
+A. Légumes secs ou déshydratés,
+entiers, en tranches ou sous forme
+de farine ou de poudre
+B. Légumes sous forme de purée,
+conserve ou de pâte ou dans leur
+jus (y c. dans du vinaigre ou en
+saumure)
+C. Légumes en conserve:
+I. en milieu huileux
+II. en milieu alcoolique
 
 B
 
 C
 
-X(*)
-
-D1
-
 D2
-
-A. entiers, à croûte non comestible
-
-X
-
-B. fromage naturel sans croûte ou à
-croûte comestible (gouda, camembert et autres) et fromage fondant
-
-X/3(**)
-
-C. fromage transformé (fromage à
-pâte molle, cottage et autres)
-D. conserves de fromage:
-I. en milieu huileux
-
-X(*)
-
-08.02
-
-08.03
-
-X
-
-X
-
-II. en milieu aqueux (féta, mozzarella et autres)
-08
-08.01
-
-X
-X(*)
-
-Produits divers
-Vinaigre
-
-X
-
-X
-
-Denrées alimentaires frites ou rôties:
-A. pommes de terre frites, beignets et
-autres
-
-X
-
-X/5
-
-B. d’origine animale
-
-X
-
-X/4
-
-Préparations pour soupes, potages,
-bouillons ou sauces (extraits, concentrés), préparations alimentaires composites homogénéisées, plats préparés, y
-compris levures et substances fermentantes:
-A. en poudre ou séchés:
-I. à caractère gras
-
-X/5
-
-II. autres
-B. sous toute autre forme:
-I. à caractère gras
-
-X
-X
-
-II. autres
-08.04
-
-X(*)
-
-X/3
-
-X(*)
-
-X
-
-X(*)
-
-X
-
-Sauces:
-A. à caractère aqueux
-B. à caractère gras telles que mayonnaise, sauces dérivées de la mayonnaise, crème pour salade et autres
-mélanges d’huile et d’eau comme
-les sauces à base de noix de coco
-
-28
 
 E
 
 X
+X
+X
+X/10
+X
+
+X(*)
+X
+X(*)
+
+X
+
+X
+
+X
+X
+
+Graisses et huiles
+Graisses et huiles animales et végétales, naturelles ou élaborées (y c. le
+beurre de cacao, le saindoux, le beurre
+fondu)
+Margarine, beurre et autres matières
+grasses constituées d’émulsions d’eau
+dans l’huile
+Produits animaux et œufs
+Poissons:
+A. frais, réfrigérés, transformés, salés
+ou fumés, y compris les œufs de
+poisson
+B. conserve de poisson:
+I. en milieu huileux
+II. en milieu aqueux
+Crustacés et mollusques (y c. les
+huitres, les moules et les escargots):
+A. frais dans leur carapace ou coquille
+B. sans carapace ou coquille, transformés, en conserve ou cuits avec
+leur carapace ou coquille
+I. en milieu huileux
+II. en milieu aqueux
+
+D1
+
+X
+
+X/2
+
+X
+
+X/3(**)
+
+X
+
+X
+X(*)
 
 X
 
 X(*)
+
+X
+
+X
 
 X
 
@@ -2060,29 +1901,74 @@ O sur les matériaux et objets
 3
 
 N° de
-Description des denrées alimentaires
 référence
 
-08.05
-
-Moutardes (à l’exception des moutardes en poudre de position 08.14)
-
-08.06
-
-Tartines, sandwichs, toasts, pizza et
-autres contenant toutes espèces
-d’aliments:
-A. présentant des matières grasses en
-surface
+Description des denrées alimentaires
 
 Simulants
+
+06.03
+
+Viandes de toutes espèces zoologiques
+(y c. la volaille et le gibier):
+A. fraîches, réfrigérées, salées, fumées
+B. produits transformés à base de
+viande (jambon, saucisson, bacon,
+saucisse et autres) ou sous forme
+de pâte, de crème
+C. produits à base de viande marinée
+en milieu huileux
+Conserves de viande:
+A. en milieu gras ou huileux
+B. en milieu aqueux
+Œufs entiers, jaune d’œuf, blanc
+d’œuf:
+A. en poudre, séchés ou congelés
+B. liquides et cuits
+
+06.04
+
+06.05
+
+07
+07.01
+
+07.02
+07.03
+07.04
+
+08
+08.01
+08.02
+
 A
 
+Produits laitiers
+Lait:
+A. lait entier, partiellement déshydraté
+et partiellement ou totalement
+écrémé et boissons lactées
+B. poudre de lait y compris les préparations pour nourrissons (à base de
+poudre de lait entier)
+Lait fermenté, tel que le yoghourt, le
+lait battu et les produits similaires
+Crème et crème aigre
+Fromages:
+A. entiers, à croûte non comestible
+B. fromage naturel sans croûte ou à
+croûte comestible (gouda, camembert et autres) et fromage fondant
+C. fromage transformé (fromage à
+pâte molle, cottage et autres)
+D. conserves de fromage:
+I. en milieu huileux
+II. en milieu aqueux (féta, mozzarella et autres)
+Produits divers
+Vinaigre
+Denrées alimentaires frites ou rôties:
+A. pommes de terre frites, beignets et
+autres
+
 B
-
-X
-
-X(*)
 
 C
 
@@ -2091,98 +1977,55 @@ D1
 D2
 
 X
+X
 
-X/5
+X/4(**)
+X/4(**)
 
-B. autres
-08.07
+X
 
-Glaces
+X
 
-08.08
-
-Aliments secs:
+X
 
 E
 
+X/3
+X(*)
+
+X
+
+X
+X
+
+X
+X
+X(*)
+
+X
+
+X(*)
+
+X
+X
 X/3(**)
-
-X
-X
-
-A. présentant des matières grasses en
-surface
-
-X/5
-
-B. autres
-
-X
-
-08.09
-
-Aliments congelés ou surgelés
-
-X
-
-08.10
-
-Extraits concentrés titrant plus 6 % vol.
-d’alcool ou plus
-
-08.11
-
-Cacao:
 
 X(*)
 
 X
 
-A. cacao en poudre, y compris maigre
-et très maigre
-B. pâte de cacao
-
-X
-X/3
-
-08.12
-
-Café, même torréfié ou décaféiné ou
-soluble, succédanés de café, en granulés ou en poudre
+X(*)
 
 X
 
-08.13
-
-Plantes aromatiques et autres plantes
-telles que camomille, mauve, menthe,
-thé, tilleul et autres
+X
 
 X
 
-08.14
-
-Épices et aromates à l’état ordinaire
-telles que cannelles, clous de girofle,
-moutarde en poudre, poivre, vanille,
-safran, sel et autres
-
+X
 X
 
-08.15
-
-Épices et aromates en milieu huileux
-telles que pesto, pâtes de curry
-
-1.4
-
-X
-
-Affectation des simulants pour les essais de migration globale
-
-Pour démontrer le respect de la limite de migration globale pour tous les types de
-denrées alimentaires, il y a lieu de procéder aux essais dans de l’eau distillée ou de
-l’eau de qualité équivalente ou dans les simulants A, B et D2.
+X/5
 
 29
 
@@ -2190,21 +2033,244 @@ l’eau de qualité équivalente ou dans les simulants A, B et D2.
 
 Denrées alimentaires et objets usuels
 
-Pour démontrer le respect de la limite de migration globale pour tous les types de
-denrées alimentaires à l’exception des denrées alimentaires acides, il y a lieu de
-procéder aux essais dans de l’eau distillée ou de l’eau de qualité équivalente ou dans
-les simulants A et D2.
-Pour démontrer le respect de la limite de migration globale pour toutes les denrées
-alimentaires aqueuses et alcooliques et pour les produits laitiers, il y a lieu de procéder aux essais dans le simulant D1.
-Pour démontrer le respect de la limite de migration globale pour toutes les denrées
-alimentaires aqueuses, acides et alcooliques et pour les produits laitiers, il y a lieu de
-procéder aux essais dans les simulants D1 et B.
-Pour démontrer le respect de la limite de migration globale pour toutes les denrées
-alimentaires aqueuses et les denrées alimentaires alcooliques titrant jusqu’à 20 %, il
-y a lieu de procéder aux essais dans le simulant C.
-Pour démontrer le respect de la limite de migration globale pour toutes les denrées
-alimentaires aqueuses et acides et les denrées alimentaires alcooliques titrant jusqu’à
-20 %, il y a lieu de procéder aux essais dans les simulants C et B.
+1
+
+2
+
+3
+
+N° de
+référence
+
+Description des denrées alimentaires
+
+Simulants
+
+08.03
+
+08.04
+
+08.05
+08.06
+
+08.07
+08.08
+
+08.09
+08.10
+08.11
+
+08.12
+
+30
+
+A
+
+B. d’origine animale
+Préparations pour soupes, potages,
+bouillons ou sauces (extraits, concentrés), préparations alimentaires composites homogénéisées, plats préparés, y
+compris levures et substances fermentantes:
+A. en poudre ou séchés:
+I. à caractère gras
+II. autres
+B. sous toute autre forme:
+I. à caractère gras
+II. autres
+Sauces:
+A. à caractère aqueux
+B. à caractère gras telles que mayonnaise, sauces dérivées de la mayonnaise, crème pour salade et autres
+mélanges d’huile et d’eau comme
+les sauces à base de noix de coco
+Moutardes (à l’exception des moutardes en poudre de position 08.14)
+Tartines, sandwichs, toasts, pizza et
+autres contenant toutes espèces
+d’aliments:
+A. présentant des matières grasses en
+surface
+B. autres
+Glaces
+Aliments secs:
+A. présentant des matières grasses en
+surface
+B. autres
+Aliments congelés ou surgelés
+Extraits concentrés titrant plus 6 % vol.
+d’alcool ou plus
+Cacao:
+A. cacao en poudre, y compris maigre
+et très maigre
+B. pâte de cacao
+Café, même torréfié ou décaféiné ou
+soluble, succédanés de café, en granulés ou en poudre
+
+B
+
+C
+
+D1
+
+X
+
+D2
+
+E
+
+X/4
+
+X/5
+X
+X
+
+X(*)
+X(*)
+
+X
+
+X(*)
+X(*)
+
+X
+
+X(*)
+
+X/3
+X
+X
+X
+
+X/3(**)
+
+X
+
+X/5
+X
+X
+X/5
+X
+X
+X(*)
+
+X
+
+X
+X/3
+X
+
+817.023.21
+
+O sur les matériaux et objets
+
+1
+
+2
+
+3
+
+N° de
+référence
+
+Description des denrées alimentaires
+
+Simulants
+
+08.13
+
+Plantes aromatiques et autres plantes
+telles que camomille, mauve, menthe,
+thé, tilleul et autres
+Épices et aromates à l’état ordinaire
+telles que cannelles, clous de girofle,
+moutarde en poudre, poivre, vanille,
+safran, sel et autres
+Épices et aromates en milieu huileux
+telles que pesto, pâtes de curry
+
+08.14
+
+08.15
+
+1.4
+
+A
+
+B
+
+C
+
+D1
+
+D2
+
+E
+
+X
+X
+
+X
+
+Affectation des simulants pour les essais de migration globale
+
+Les simulants de denrées alimentaires à utiliser pour les essais visant à démontrer
+que la limite de migration globale est respectée sont sélectionnés conformément au
+tableau 3:
+Tableau 3
+Affectation des simulants aux denrées alimentaires pour démontrer le respect
+de la limite de migration globale
+Denrées alimentaires concernées
+
+Simulants de denrées alimentaires dans lesquels
+les essais doivent être exécutés
+
+Tous types de denrées alimentaires
+
+1) Eau distillée ou eau de qualité équivalente ou simulant de denrée alimentaire A;
+2) simulant de denrée alimentaire B, et
+3) simulant de denrée alimentaire D2.
+1) Eau distillée ou eau de qualité équivalente ou simulant de denrée alimentaire A;
+2) simulant de denrée alimentaire D2
+Simulant de denrée alimentaire D1
+
+Tous types de denrées alimentaires, à
+l’exception des denrées alimentaires acides
+
+Toutes les denrées alimentaires aqueuses et
+alcooliques et tous les produits laitiers ayant
+un pH ≥ 4,5
+Toutes les denrées alimentaires aqueuses,
+acides et alcooliques et tous les produits laitiers
+ayant un pH < 4,5
+Toutes les denrées alimentaires aqueuses et
+les denrées alimentaires alcooliques titrant
+jusqu’à 20 %
+Toutes les denrées alimentaires aqueuses et
+acides et les denrées alimentaires alcooliques
+titrant jusqu’à 20 %
+
+Simulant de denrée alimentaire D1 et
+simulant de denrée alimentaire B
+Simulant de denrée alimentaire C
+1) Simulant de denrée alimentaire C, et
+2) simulant de denrée alimentaire B.
+
+31
+
+817.023.21
+
+1.5
+
+Denrées alimentaires et objets usuels
+
+Dérogation générale à l’affectation des simulants de denrées
+alimentaires
+
+Par dérogation aux affectations des simulants de denrées alimentaires aux points 1.2
+à 1.4 de la présente annexe, lorsqu’un essai effectué avec plusieurs simulants est
+requis, un seul simulant suffit si, sur la base des preuves acquises au moyen de
+méthodes scientifiques généralement admises, ce simulant s’avère être le simulant
+de denrée alimentaire le plus sévère pour le matériau ou l’objet faisant l’objet de
+l’essai dans les conditions de durée et de température applicables sélectionnées
+conformément aux ch. 2.3 et 2.4.2. La base scientifique sur laquelle cette dérogation
+est appliquée doit dans ce cas faire partie des documents exigés au titre de l’art. 16.
 
 2
 
@@ -2218,10 +2284,10 @@ règles générales exposées ci-après.
 
 Expression des résultats des essais de migration
 
-1. Aux fins de la vérification de la conformité, les valeurs de migration spécifiques
+Aux fins de la vérification de la conformité, les valeurs de migration spécifiques
 sont exprimées en mg/kg, sur la base du véritable rapport surface/volume dans les
 conditions d’utilisation réelles ou prévues.
-2. Par dérogation au ch. 1, la valeur de migration est exprimée en mg/kg, sur la base
+Par dérogation au par. 1, la valeur de migration est exprimée en mg/kg, sur la base
 d’un rapport surface/volume de 6 dm2 par kg de denrée alimentaire pour:
 a.
 
@@ -2243,29 +2309,33 @@ d.
 les feuilles et films contenant moins de 500 millilitres ou grammes ou plus
 de 10 litres.
 
-Le présent paragraphe ne s’applique pas aux matériaux et objets en matière plastique
-qui sont destinés à entrer en contact ou qui sont déjà en contact avec des denrées
-alimentaires pour nourrissons et enfants en bas âge au sens de l’ordonnance du DFI
+Le par. 2 ne s’applique pas aux matériaux et objets en matière plastique qui sont
+destinés à entrer en contact ou qui sont déjà en contact avec des denrées alimentaires
+pour nourrissons et enfants en bas âge au sens de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins
+nutritionnels particuliers30.
+Par dérogation au par. 1, pour les capsules, joints, bouchons et autres dispositifs de
+fermeture, la valeur de migration spécifique est exprimée en:
+
 30
+
+32
+
+RS 817.022.104
 
 O sur les matériaux et objets
 
 817.023.21
 
-du 16 décembre 2016 sur les aliments pour des personnes avec des besoins particuliers14.
-3. Par dérogation au ch. 1, pour les capsules, joints, bouchons et autres dispositifs de
-fermeture, la valeur de migration spécifique est exprimée en:
 a.
 
-mg/kg, sur la base du contenu réel du récipient auquel la fermeture est destinée, ou en mg/dm2, sur la base de la surface de contact totale du dispositif de
-fermeture et du récipient fermé, si la destination de l’objet est connue,
-compte tenu également des dispositions du ch. 2;
+mg/kg, sur la base du contenu réel du récipient auquel la fermeture est destinée, en appliquant la surface de contact totale du dispositif de fermeture et
+du récipient fermé, si la destination de l’objet est connue, compte tenu également des dispositions du par. 2;
 
 b.
 
 mg/objet si la destination de l’objet est inconnue.
 
-4. Pour les capsules, joints, bouchons et autres dispositifs de fermeture, la valeur de
+Pour les capsules, joints, bouchons et autres dispositifs de fermeture, la valeur de
 migration globale est exprimée en:
 a.
 
@@ -2278,47 +2348,49 @@ mg/objet si la destination de l’objet est inconnue.
 
 2.2
 
-Règles relatives à l’évaluation de la conformité aux limites de
-migration
+Règles relatives à l’évaluation de la conformité aux limites
+de migration
 
-1. Pour les matériaux et objets qui ne sont pas encore en contact avec des denrées
+Pour les matériaux et objets qui sont déjà en contact avec des denrées alimentaires,
+le contrôle de la conformité aux limites de migration spécifiques s’effectue selon les
+règles fixées au ch. 2.4.1.
+Pour les matériaux et objets qui ne sont pas encore en contact avec des denrées
 alimentaires, le contrôle de la conformité à la limite de migration globale s’effectue
-dans les simulants de denrées alimentaires A, B, C, D1 et D2 désignés selon les
-règles fixées au ch. 2.3.
-2. Pour les matériaux et objets qui ne sont pas encore en contact avec des denrées
+dans les simulants de denrées alimentaires désignés au ch. 1 selon les règles fixées
+au ch. 2.3.
+Pour les matériaux et objets qui ne sont pas encore en contact avec des denrées
 alimentaires, un examen de la conformité à la limite de migration globale peut être
 effectué selon différentes méthodes, conformément aux règles fixées au ch. 2.3.4. Si
 l’examen indique que le matériau ou l’objet ne respecte pas la limite de migration, la
-non-conformité doit être confirmée par un contrôle au sens du ch. 1.
-3. Pour les matériaux et objets qui sont déjà en contact avec des denrées alimentaires, le contrôle de la conformité aux limites de migration spécifiques s’effectue
-selon les règles fixées au ch. 2.4.1.
-4. Pour les matériaux et objets qui ne sont pas encore en contact avec des denrées
+non-conformité doit être confirmée par un contrôle au sens du par. 2.
+Pour les matériaux et objets qui ne sont pas encore en contact avec des denrées
 alimentaires, le contrôle de la conformité aux limites de migration spécifiques
-s’effectue dans des denrées alimentaires ou dans les simulants de denrées alimentaires désignés au ch. 2.4.2.
-5. Pour les matériaux et objets qui ne sont pas encore en contact avec des denrées
+s’effectue dans des denrées alimentaires ou dans les simulants de denrées alimentaires désignés au ch. 1 selon les règles fixées au ch. 2.4.2.
+Pour les matériaux et objets qui ne sont pas encore en contact avec des denrées
 alimentaires, un examen de la conformité à la limite de migration spécifique peut
-être effectué selon différentes méthodes, conformément aux règles fixées au ch.
-2.4.2.2. Si l’examen indique que le matériau ou l’objet ne respecte pas les limites de
-migration, la non-conformité doit être confirmée par un contrôle au sens du ch. 4.
-
-14
-
-RS 817.022.104
-
-31
+être effectué selon différentes méthodes, conformément aux règles fixées au
+ch. 2.4.2.2. Si l’examen indique que le matériau ou l’objet ne respecte pas les limites
+de migration, la non-conformité doit être confirmée par un contrôle au sens du par.
+4.
+Les résultats des essais de migration spécifique obtenus dans les denrées alimentaires priment ceux obtenus dans les simulants de denrées alimentaires. Les résultats
+des essais de migration spécifique obtenus dans les simulants de denrées alimentaires priment ceux obtenus par des méthodes d’examen.
+Avant de comparer les résultats des essais de migration globale et spécifique avec
+les limites de migration, les facteurs de correction prévus au ch. 2.5 sont appliqués
+conformément aux dispositions qui y sont énoncés.
+33
 
 817.023.21
 
 Denrées alimentaires et objets usuels
 
-6. Les résultats des essais de migration spécifique obtenus dans les denrées alimentaires priment ceux obtenus dans les simulants de denrées alimentaires. Les résultats
-des essais de migration spécifique obtenus dans les simulants de denrées alimentaires priment ceux obtenus par des méthodes d’examen.
-7. Avant de comparer les résultats des essais de migration globale et spécifique avec
-les limites de migration, les facteurs de correction prévus au ch. 2.5 sont appliqués.
+Remplissage à chaud: le remplissage de tout objet avec une denrée alimentaire à une
+température ne dépassant pas 100 °C au moment du remplissage, à l’issue duquel la
+denrée alimentaire se refroidit pour atteindre une température de 50 °C ou moins en
+60 minutes, ou une température de 30 °C ou moins en 150 minutes.
 
 2.3
 
-Migration globale
+Essais de migration globale
 
 Les essais de migration globale sont réalisés dans les conditions d’essai normalisées
 exposées ci-après.
@@ -2328,7 +2400,7 @@ exposées ci-après.
 Conditions d’essai normalisées
 
 L’essai de migration globale pour les matériaux et objets destinés aux conditions de
-contact décrites à la colonne 3 du tableau 3 est réalisé dans les conditions de durée et
+contact décrites à la colonne 3 du tableau 4 est réalisé dans les conditions de durée et
 de température précisées à la colonne 2. L’essai MG5 peut être réalisé soit pendant 2
 heures à 100 °C (simulant D2) ou à la température de reflux (simulants A, B, C, D1),
 soit pendant 1 heure à 121 °C. Le simulant est sélectionné conformément au ch. 1.
@@ -2339,10 +2411,8 @@ l’objet à l’étude, il convient d’appliquer aux essais de migration les p
 prévisibles d’utilisation dans lesquelles ces modifications physiques ou autres ne se
 produisent pas.
 L’essai MG7 couvre également les conditions de contact avec des denrées alimentaires décrites pour les essais MG1, MG2, MG3, MG4 et MG5. Il représente les
-pires conditions pour les simulants de denrées alimentaires grasses en contact avec
-des matériaux non polyoléfiniques. S’il est techniquement impossible de réaliser
-l’essai MG7 avec le simulant D2, l’essai peut être remplacé par celui décrit au ch.
-2.3.2.
+pires conditions pour le simulant D2 en contact avec des matériaux non polyoléfiniques. S’il est techniquement impossible de réaliser l’essai MG7 avec le simulant
+D2, l’essai peut être remplacé par celui décrit au ch. 2.3.2.
 L’essai MG6 couvre également les conditions de contact décrites pour les essais
 MG1, MG2, MG3, MG4 et MG5. Il représente les pires conditions pour les simulants A, B et C en contact avec des matériaux non polyoléfiniques.
 L’essai MG5 couvre également les conditions de contact décrites pour les essais
@@ -2351,90 +2421,96 @@ en contact avec des polyoléfines.
 L’essai MG2 couvre également les conditions de contact décrites pour les essais
 MG1 et MG3.
 
-32
+34
 
 817.023.21
 
 O sur les matériaux et objets
 
-Tableau 3
+Tableau 4
 
-Conditions d’essais normalisées
+Conditions normalisées relatives aux essais de migration globale
 
-N° de l’essai
+N° de
+l’essai
 
-Durée de contact en jours [j] ou heures Conditions de contact prévues
-[h] à la température de contact [°C]
+Durée de contact en jours [j]
+ou heures [h] à la température
+de contact [°C]
+
+Conditions de contact prévues
 
 MG1
-
-10 j à 20 °C
-
-Tout contact à l’état congelé et à l’état
-réfrigéré
-
 MG2
 
+10 j à 20 °C
 10 j à 40 °C
-
-Tout entreposage de longue durée à température ambiante ou à une température
-inférieure, y compris le chauffage à 70 °C
-au maximum pendant 2 heures au maximum ou le chauffage à 100 °C au maximum pendant 15 minutes au maximum.
 
 MG3
 
 2 h à 70 °C
 
-Toute condition comprenant le chauffage à
-70 °C au maximum pendant 2 heures au
-maximum ou le chauffage à 100 °C au
-maximum pendant 15 minutes au maximum, non suivie d’un entreposage de
-longue durée à température ambiante ou à
-l’état réfrigéré.
-
 MG4
 
 1 h à 100 °C
 
-Applications à haute température pour tous
-les simulants à une température maximale
-de 100 °C.
-
 MG5
 
-soit 2 h à 100 °C ou à la
-température
+soit 2 h à 100 °C ou à
+la température de reflux,
+soit 1 h à 121 °C
+4 h à 100 °C ou à la température de reflux
 
-Applications à haute température pour à
-une température maximale de 121 °C.
+Tout contact à l’état congelé et à l’état réfrigéré
+Tout entreposage de longue durée à température
+ambiante ou à une température inférieure, y compris en cas d’emballage sous conditions de remplissage à chaud et/ou de chauffage à une température
+T où 70 °C ≤ T ≤ 100 °C pendant une durée maximale de t = 120/2^[(T-70)/ 10] minutes.
+Toute condition de contact comprenant le remplissage à chaud et/ou le chauffage à une température T
+où 70 °C ≤ T ≤ 100 °C pendant une durée maximale
+de t = 120/2^[(T-70)/10] minutes, non suivie d’un
+entreposage de longue durée à température ambiante ou à l’état réfrigéré.
+Applications à haute température pour tous les
+simulants à une température maximale de 100 °C.
+Applications à haute température pour à une température maximale de 121 °C.
 
-de reflux, soit 1 h à 121 °C
 MG6
-
-4 h à 100 °C ou à la tempéra- Toute condition de contact avec les simuture de reflux
-lants A, B ou C à une température supérieure à 40 °C.
 
 MG7
 
+2.3.2
+
 2 h à 175 °C
 
-Applications à haute température avec des
-denrées alimentaires grasses dans des
-conditions excédant celle de l’essai MG5.
+Toute condition de contact à une température
+supérieure à 40 °C, et avec des denrées alimentaires
+pour lesquelles le ch. 1.3 affecte les simulants A, B,
+C ou D1.
+Applications à haute température avec des denrées
+alimentaires grasses dans des conditions excédant
+celles de l’essai MG5.
 
-33
+Essai substitutif pour l’essai MG7 avec le simulant D2
+
+S’il est techniquement impossible d’exécuter un ou plusieurs des essais MG1 à MG6
+avec le simulant D2, les essais de migration sont réalisés au moyen d’éthanol à 95 %
+et d’isooctane. Si dans les pires conditions prévisibles d’utilisation prévue, la température est supérieure à 100 °C, un essai supplémentaire est effectué au moyen du
+simulant E. L’essai entraînant la plus forte migration spécifique est utilisé pour
+établir la conformité avec la législation.
+S’il est techniquement impossible de réaliser l’essai MG7 avec le simulant D2,
+l’essai peut être remplacé soit par l’essai MG8 soit par l’essai MG9, en fonction de
+l’utilisation prévue ou prévisible. Les deux essais sont soumis à des conditions
+d’essai différentes, et un nouvel échantillon est utilisé pour chaque essai. La condition d’essai entraînant la plus forte migration globale est utilisée pour établir la
+conformité avec la législation.
+
+35
 
 817.023.21
-
-2.3.2
+Tableau 5
 
 Denrées alimentaires et objets usuels
 
 Essai substitutif pour l’essai MG7 avec le simulant D2
 
-S’il est techniquement impossible de réaliser l’essai MG7 avec le simulant D2,
-l’essai peut être remplacé par l’essai MG8 ou MG9. Les conditions d’essai décrites
-pour chaque essai doivent être réalisées avec un nouvel échantillon.
 N°
 de l’essai
 
@@ -2449,43 +2525,83 @@ dans
 MG8
 
 Simulant E pendant 2 h à
+175 °C et simulant D2 pendant 2 h à 100 °C
+Simulant E pendant 2 h à
 175 °C et simulant D2
-pendant 2 h à 100 °C
+pendant 10 j à 40 °C
 
-Uniquement applications à haute température
+Uniquement applications
+à haute température
 
 MG1, MG3, MG4,
 MG5 et MG6
 
-MG9
-
-Simulant E pendant 2 h à
 Applications à haute
-MG1, MG2, MG3,
-175 °C et simulant D2 pen- température avec entre- MG4, MG5 et
-dant 10 j à 40 °C
-posage de longue durée MG6
+température avec entreposage de longue durée
 à température ambiante
 
+MG1, MG2, MG3,
+MG4, MG5 et MG6
+
+MG9
+
 2.3.3
+2.3.3.1
 
-Objets réutilisables
+Vérification de la conformité
+Objets et matériaux à usage unique
 
-Lorsqu’un matériau ou objet est destiné à entrer en contact répété avec des denrées
-alimentaires, l’essai de migration doit être effectué trois fois sur un échantillon
-unique, en utilisant chaque fois une autre portion de simulant.
-La conformité est contrôlée sur la base du niveau de migration constaté lors du
-troisième essai. Cependant, s’il existe une preuve décisive que le niveau de migration n’augmente pas aux deuxième et troisième essais, et si la limite de migration
-globale n’est pas dépassée au premier essai, il n’est pas nécessaire de procéder à un
-nouvel essai.
+Au terme de la durée de contact prescrite, aux fins du contrôle de la conformité, la
+migration globale est analysée dans le simulant à l’aide d’une méthode d’analyse
+conforme aux dispositions de l’art. 11 du règlement (CE) no 882/200431.
+
+2.3.3.2
+
+Objets et matériaux réutilisables
+
+L’essai de migration globale applicable est effectué trois fois sur un échantillon
+unique, en utilisant chaque fois une autre portion de simulant. La migration est
+déterminée à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 11
+du règlement (CE) no 882/2004. La migration globale lors du deuxième essai est
+inférieure à celle du premier essai, et la migration globale lors du troisième essai est
+inférieure à celle du deuxième essai. La conformité avec la limite de migration
+globale est vérifiée sur la base du niveau de migration globale constaté lors du
+troisième essai.
+S’il est techniquement impossible de soumettre le même échantillon à trois essais,
+comme dans le cas d’un essai effectué dans de l’huile, l’essai de migration globale
+peut être effectué par des essais de différents échantillons pendant trois périodes
+différentes d’une durée correspondant à un, deux et trois fois la durée d’essai de
+contact applicable. La différence entre les résultats des troisième et deuxième essais
+est considérée comme représentant la migration globale. La conformité est vérifiée
+sur la base de cette différence, qui ne dépasse pas la limite de migration globale. En
+outre, elle n’est pas supérieure au premier résultat ni à la différence entre les résultats du deuxième et du premier essai.
+
+31
+
+36
+
+Règlement (CE) no 882/2004 du Parlement européen et du Conseil du 29 avril 2004
+relatif aux contrôles officiels effectués pour s’assurer de la conformité avec la législation
+sur les aliments pour animaux et les denrées alimentaires et avec les dispositions relatives
+à la santé animale et au bien-être des animaux, JO L 165 du 30.4.2004, p. 1; modifié en
+dernier lieu par le règlement d’exécution (UE) 2018/1587, JO L 264 du 23.10.2018,
+p. 20.
+
+O sur les matériaux et objets
+
+817.023.21
+
+Par dérogation au premier paragraphe, lorsque, sur la base de données scientifiques,
+il est établi que pour le matériau ou l’objet soumis à l’essai, la migration globale
+n’augmente pas au cours des deuxième et troisième essais, et si la limite de migration globale n’est pas dépassée lors du premier essai, le premier essai est suffisant.
 
 2.3.4
 
 Méthodes d’examen
 
-Pour l’examen de la conformité d’un matériau ou objet aux limites de migration,
-toute méthode visée ci-après jugée plus sévère que la méthode de contrôle décrite
-aux ch. 2.3.1 et 2.3.2 peut être appliquée.
+Pour l’examen du respect des limites de migration par un matériau ou un objet, toute
+méthode visée ci-après jugée au moins aussi sévère que la méthode de contrôle
+décrite aux ch. 2.3.1 et 2.3.2 peut être appliquée.
 
 2.3.4.1
 
@@ -2495,19 +2611,14 @@ Pour l’examen de la migration globale, la migration potentielle peut être cal
 partir de la teneur résiduelle en substances susceptibles de migrer déterminée lors
 d’une extraction complète du matériau ou de l’objet.
 
-34
-
-O sur les matériaux et objets
-
 2.3.4.2
-
-817.023.21
 
 Substituts de simulants
 
-Pour l’examen de la migration globale, les simulants peuvent être remplacés si, sur
-la base de données scientifiques, leurs substituts surestiment la migration par rapport
-aux simulants réglementaires.
+Pour l’examen de la migration globale, les simulants peuvent être remplacés par des
+simulants de substitution si, sur la base de données scientifiques, ces substituts
+entraînent une migration qui est au moins aussi sévère que la migration qui serait
+obtenue au moyen des stimulants spécifiés au ch. 1.
 
 2.4
 2.4.1
@@ -2532,33 +2643,31 @@ La denrée alimentaire est traitée conformément aux instructions de cuisson fi
 sur l’emballage lorsqu’elle doit être cuite dans celui-ci. Les parties de denrée alimentaire non destinées à la consommation sont retirées et jetées. Le reste est homogénéisé et analysé. Les résultats d’analyse sont toujours exprimés sur la base de la
 masse de denrée alimentaire destinée à la consommation qui est en contact avec le
 matériau ou l’objet.
-
-2.4.1.3
-
-Analyse des substances cédées
-
-La migration spécifique est analysée dans la denrée alimentaire à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 54 de l’ordonnance du 16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires
-(OELDAl)15.
-
-2.4.1.4
-
-Cas particuliers
-
-Lorsque la contamination provient de sources autres que les matériaux en contact
-avec les denrées alimentaires, il y a lieu d’en tenir compte lors des essais de conformité desdits matériaux, en particulier pour les phtalates visés à l’annexe 2.
-
-15
-
-RS 817.042
-
-35
+37
 
 817.023.21
 
-2.4.2
-2.4.2.1
+2.4.1.3
 
 Denrées alimentaires et objets usuels
+
+Analyse des substances cédées
+
+La migration spécifique est analysée dans la denrée alimentaire à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 54 de l’ordonnance du 16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires (OELDAl)32.
+
+2.4.1.4
+
+Prise en compte de substances provenant d’autres sources
+
+Dans le cas où il existe des preuves liées à l’échantillon de denrée alimentaire
+qu’une substance provient partiellement ou totalement d’une ou de plusieurs sources
+autres que le matériau ou l’objet pour lequel l’essai est effectué, les résultats de
+l’essai sont corrigés en fonction de la quantité de cette substance provenant de
+l’autre ou des autres sources avant de comparer les résultats de l’essai à la limite de
+migration spécifique applicable.
+
+2.4.2
+2.4.2.1
 
 Essais de migration spécifique sur des matériaux et objets qui
 ne sont pas encore en contact avec des denrées alimentaires
@@ -2581,6 +2690,16 @@ mises en contact avec le simulant ou la denrée alimentaire.
 2.4.2.1.2 Choix du simulant
 Les matériaux et objets destinés à entrer en contact avec tous les types de denrées
 alimentaires doivent être testés avec les simulants A, B et D2. Toutefois, en
+32
+
+38
+
+RS 817.042
+
+O sur les matériaux et objets
+
+817.023.21
+
 l’absence de substances susceptibles de réagir avec le simulant de denrées alimentaires acides ou des denrées alimentaires acides, l’essai dans le simulant B peut être
 omis.
 Les matériaux et objets uniquement destinés à des types déterminés de denrées
@@ -2589,136 +2708,204 @@ denrées alimentaires dans le ch. 1.
 
 2.4.2.1.3 Conditions de contact lors du recours aux simulants
 L’échantillon est mis en contact avec le simulant de manière à reproduire les pires
-conditions d’emploi prévisibles quant à la durée de contact (tableau 4) et à la température de contact (tableau 5).
+conditions d’emploi prévisibles quant à la durée de contact (tableau 6) et à la température de contact (tableau 7).
+Par dérogation aux conditions fixées dans les tableaux 6 et 7, les règles suivantes
+s’appliquent:
+a.
 
-36
+s’il est constaté que l’application des conditions d’essai prévues dans les tableaux 6 et 7 provoque dans l’échantillon d’essai des modifications physiques ou autres qui ne se produisent pas dans les pires conditions prévisibles d’utilisation du matériau ou de l’objet à l’étude, il convient d’appliquer aux essais de migration les pires conditions prévisibles d’utilisation
+dans lesquelles ces modifications physiques ou autres ne se produisent pas;
+
+b.
+
+si le matériau ou l’objet est soumis, au cours de la période d’utilisation prévue, exclusivement à des conditions de durée et de température contrôlées
+avec précision dans des installations de transformation de la denrée alimentaire, soit dans le cadre du conditionnement de la denrée alimentaire, soit
+dans le cadre des installations de transformation elles-mêmes, l’essai peut
+être effectué dans les pires conditions de contact prévisibles susceptibles de
+se produire lors de la transformation de la denrée alimentaire dans ladite installation;
+
+c.
+
+si le matériau ou l’objet n’est destiné à être employé que dans des conditions
+de remplissage à chaud, seul un essai de deux heures à 70 °C est effectué.
+Toutefois, si le matériau ou l’objet est destiné à être utilisé également aux
+fins d’une conservation à température ambiante ou à une température inférieure, les conditions d’essai fixées dans les tableaux 6 et 7 de la présente
+section ou du ch. 2.4.2.1.4 s’appliquent en fonction de la durée de stockage.
+
+Si les conditions d’essai représentatives pour les pires conditions prévisibles
+d’utilisation prévue du matériau ou de l’objet ne sont pas techniquement réalisables
+dans le simulant D2, les essais de migration sont effectués avec de l’éthanol à 95 %
+et de l’isooctane. En outre, un essai de migration est effectué au moyen d’un simulant E si la température dans les pires conditions prévisibles d’utilisation prévue est
+supérieure à 100 °C. L’essai qui conduit à la plus forte migration spécifique est
+utilisé pour établir la conformité avec le présent règlement.
+
+39
 
 817.023.21
+Tableau 6
 
-O sur les matériaux et objets
+Denrées alimentaires et objets usuels
 
-Tableau 4
-
-Durée de contact
+Sélection de la durée d’essai
 
 Durée de contact dans les pires conditions d’emploi prévisibles
 
-Durée d’essai
+Durée à sélectionner pour l’essai
 
 t ≤ 5 min
-5 min < t ≤ 0,5 h
-0,5 h < t ≤ 1 h
-1h<t≤2h
-2h<t≤6h
-6 h < t ≤ 24 h
-1j<t≤3j
-3 j < t ≤ 30 j
-> 30 j
 
 5 min
+
+5 min < t ≤ 0,5 h
+
 0,5 h
+
+0,5 h < t ≤ 1 h
+
 1h
+
+1h<t≤2h
+
 2h
+
+2h<t≤6h
+
 6h
+
+6 h < t ≤ 24 h
+
 24 h
+
+1j<t≤3j
+
 3j
+
+3 j < t ≤ 30 j
+
 10 j
-Voir conditions spécifiques
 
-Tableau 5
+> 30 j
 
-Température de contact
+Voir les conditions spécifiques
 
-Conditions de contact dans les pires conditions d’emploi
-prévisibles
+Tableau 7
 
-Conditions d’essai
+Sélection de la température de contact
 
-Températures de contact
-
-Température d’essai
+Pires température de contact prévisible
 
 T ≤ 5 °C
-5 °C < T ≤ 20 °C
-20 °C < T ≤ 40 °C
-40 °C < T ≤ 70 °C
-70 °C < T ≤ 100 °C
-100 °C < T ≤ 121 °C
-121 °C < T ≤ 130 °C
-130 °C < T ≤ 150 °C
-150 °C < T ≤ 175 °C
-T > 175 °C
+
+Température de contact à sélectionner pour l’essai
 
 5 °C
+
+5 °C < T ≤ 20 °C
+
 20 °C
+
+20 °C < T ≤ 40 °C
+
 40 °C
+
+40 °C < T ≤ 70 °C
+
 70 °C
+
+70 °C < T ≤ 100 °C
+
 100 °C ou température de reflux
+
+100 °C < T ≤ 121 °C
+
 121 °C (*)
+
+121 °C < T ≤ 130 °C
+
 130 °C (*)
+
+130 °C < T ≤ 150 °C
+
 150 °C (*)
+
+150 °C < T ≤ 175 °C
+
 175 °C (*)
-Régler la température sur la température
-réelle au niveau de l’interface avec la
-denrée alimentaire (*)
 
-(*) Cette température n’est utilisé que pour les simulants D2 et E. Pour les applications chauffées sous pression, l’essai de migration peut être réalisé sous pression à la température appropriée. Pour les simulants A, B, C ou D1, l’essai peut être remplacé par un essai à 100 °C ou à la
-température de reflux pendant une durée quadruple de celle choisie conformément aux conditions du tableau 4.
+175 °C < T ≤ 200 °C
 
-S’il est constaté que l’application des conditions d’essai prévues dans les tableaux 4
-et 5 provoque dans l’échantillon d’essai des modifications physiques ou autres qui
-ne se produisent pas dans les pires conditions prévisibles d’utilisation du matériau
-ou de l’objet à l’étude, il convient d’appliquer aux essais de migration les pires
-conditions prévisibles d’utilisation dans lesquelles ces modifications physiques ou
-autres ne se produisent pas.
-37
+200 °C (*)
+
+(*) Cette température n’est utilisée que pour les simulants D2 et E. Pour les applications
+chauffées sous pression, l’essai de migration peut être réalisé sous pression à la température
+appropriée. Pour les simulants A, B, C ou D1, l’essai peut être remplacé par un essai à 100
+°C ou à la température de reflux pendant une durée quadruple de celle choisie conformément aux conditions du tableau 6.
+
+40
+
+O sur les matériaux et objets
 
 817.023.21
-
-Denrées alimentaires et objets usuels
 
 2.4.2.1.4 Conditions spécifiques applicables aux durées de contact
 supérieures à 30 jours à température ambiante ou à une
 température inférieure
 Pour les durées de contact supérieures à 30 jours à température ambiante ou à une
 température inférieure, l’échantillon est testé lors d’un essai accéléré à température
-élevée pendant maximum 10 jours à 60 °C. Les conditions de durée et de température de l’essai se fondent sur la formule ci-dessous.
-t2 = t1 * Exp [(-Ea/R) * (1/T1-1/T2)]
-Ea est l’énergie d’activation la plus défavorable de 80 kJ/mol.
-R est un facteur de 8,31 J/Kelvin/mol.
-Exp -9627 * (1/T1-1/T2)
+élevée pendant maximum 10 jours à 60 °C. Si l’essai est effectué dans ces conditions d’essai accéléré, l’échantillon d’essai ne subit aucune modification physique ou
+autre par rapport aux conditions réelles d’utilisation, y compris une phase de transition du matériau.
+a.
+
+L’essai pendant 10 jours à 20 °C couvre toutes les durées d’entreposage à
+l’état congelé. Cet essai peut inclure les processus de congélation et de décongélation si l’étiquetage ou d’autres instructions garantissent qu’une température de 20 °C n’est pas dépassée et que la température de – 15 °C n’est
+pas dépassée pendant plus d’un jour au total lors de l’utilisation prévue ou
+prévisible du matériau ou de l’objet.
+
+b.
+
+L’essai pendant 10 jours à 40 °C couvre toutes les durées d’entreposage à
+l’état réfrigéré et congelé, y compris les conditions de remplissage à chaud
+et/ou le chauffage à 70 °C ≤ T ≤ 100 °C au maximum pendant t = 120/2^[(T70)/10] minutes au maximum.
+
+c.
+
+L’essai pendant 10 jours à 50 °C couvre toutes les durées d’entreposage de
+maximum 6 mois à température ambiante, y compris les conditions de remplissage à chaud et/ou le chauffage à 70 °C ≤ T ≤ 100 °C au maximum pendant t = 120/2^[(T-70)/10] minutes au maximum.
+
+d.
+
+L’essai pendant 10 jours à 60 °C couvre toutes les durées d’entreposage de
+plus de 6 mois à température ambiante ou à une température inférieure, y
+compris les conditions de remplissage à chaud et/ou le chauffage à 70 °C ≤
+T ≤ 100 °C au maximum pendant t = 120/2^[(T-70)/10] minutes au maximum.
+
+e.
+
+Pour l’entreposage à température ambiante, les conditions d’essai peuvent
+être ramenées à 10 jours à 40 °C s’il est prouvé scientifiquement que la migration de la substance concernée dans le polymère a atteint l’équilibre dans
+ces conditions d’essai.
+
+f.
+
+Pour les pires conditions prévisibles d’utilisation prévue non couvertes par
+les conditions d’essai énoncées aux ch. 1 à 5, les conditions de durée et de
+température de l’essai se fondent sur la formule ci-dessous:
+t2 = t1 * Exp [9627 * (1/T2 – 1/T1)]
 t1 est la durée de contact.
 t2 est la durée d’essai.
-T1 est la température de contact en degrés Kelvin. Pour l’entreposage à température
-ambiante, elle est fixée à 298 K (25 °C). Pour l’entreposage à l’état réfrigéré et
-congelé, elle est fixée à 278 K (5 °C).
+T1 est la température de contact en degrés Kelvin. Pour l’entreposage à température ambiante, elle est fixée à 298 K (25 °C). Pour l’entreposage à l’état
+réfrigéré, elle est fixée à 278 K (5 °C). Pour l’entreposage à l’état congelé,
+elle est fixée à 258 K (–15 °C).
 T2 est la température d’essai en degrés Kelvin.
-L’essai pendant 10 jours à 20 °C couvre toutes les durées d’entreposage à l’état
-congelé.
-L’essai pendant 10 jours à 40 °C couvre toutes les durées d’entreposage à l’état
-réfrigéré et congelé, y compris le chauffage à 70 °C au maximum pendant 2 heures
-au maximum ou le chauffage à 100 °C au maximum pendant 15 minutes au maximum.
-L’essai pendant 10 jours à 50 °C couvre toutes les durées d’entreposage à l’état
-réfrigéré et congelé, y compris le chauffage à 70 °C au maximum pendant 2 heures
-au maximum ou le chauffage à 100 °C au maximum pendant 15 minutes au maximum et les durées d’entreposage de maximum six mois à température ambiante.
-L’essai pendant 10 jours à 60 °C couvre l’entreposage de longue durée de plus de
-six mois à température ambiante ou à une température inférieure, y compris le
-chauffage à 70 °C au maximum pendant 2 heures au maximum ou le chauffage à
-100 °C au maximum pendant 15 minutes au maximum.
-La température d’essai maximale est déterminée par la température de transition de
-phase du polymère. À la température d’essai, l’échantillon d’essai ne doit subir
-aucune modification physique.
-Pour l’entreposage à température ambiante, la durée d’essai peut être ramenée à 10
-jours à 40 °C s’il est prouvé scientifiquement que la migration de la substance concernée dans le polymère a atteint l’équilibre dans ces conditions d’essai.
 
-38
-
-O sur les matériaux et objets
+41
 
 817.023.21
 
-2.4.2.1.5 Conditions spécifiques applicables aux combinaisons de
-durées et de températures de contact
+Denrées alimentaires et objets usuels
+
+2.4.2.1.5 Conditions spécifiques applicables aux combinaisons
+de durées et de températures de contact
 Lorsqu’un matériau ou objet est destiné à plusieurs applications correspondant à
 différentes combinaisons de durée et de température de contact, l’essai doit être
 limité aux conditions d’essai considérées comme les plus strictes sur la base des
@@ -2754,11 +2941,11 @@ lesquelles il n’existe pas de méthode d’analyse appropriée, l’annexe 2 i
 contrôle de la conformité s’effectue en vérifiant la teneur résiduelle pour 6 dm2 de
 surface de contact. Pour les matériaux et objets d’une contenance de 500 ml à 10 l,
 la surface de contact réelle est appliquée. Pour les matériaux et objets d’une contenance inférieure à 500 ml et supérieure à 10 l ainsi que pour les objets pour lesquels
-39
+42
+
+O sur les matériaux et objets
 
 817.023.21
-
-Denrées alimentaires et objets usuels
 
 il n’est pas possible de calculer la surface de contact réelle, la surface de contact est
 fixée à 6 dm2 par kg de denrée alimentaire.
@@ -2768,8 +2955,8 @@ fixée à 6 dm2 par kg de denrée alimentaire.
 Méthodes d’examen
 
 Pour l’examen du respect des limites de migration par un matériau ou un objet, toute
-méthode visée ci-après jugée plus sévère que la méthode de contrôle décrite au ch.
-2.4.2.1 peut être appliquée.
+méthode visée ci-après jugée au moins aussi sévère que la méthode de contrôle
+décrite au ch. 2.4.2.1 peut être appliquée.
 
 2.4.2.2.1 Remplacement de la migration spécifique par la migration
 globale
@@ -2784,21 +2971,33 @@ l’hypothèse d’une migration complète.
 2.4.2.2.3 Modélisation de la migration
 Pour l’examen de la migration spécifique, la migration potentielle peut être calculée
 à partir de la teneur résiduelle de la substance dans le matériau ou l’objet en appliquant des modèles de diffusion généralement reconnus, fondés sur des données
-scientifiques, et établis de manière à surestimer la migration réelle.
+scientifiques, et établis de manière à ne jamais sous-estimer les niveaux réels de
+migration.
 
 2.4.2.2.4 Substituts de simulants
 Pour l’examen de la migration spécifique, les simulants peuvent être remplacés par
 des simulants de substitution si, sur la base de données scientifiques, ces substituts
-surestiment la migration par rapport aux simulants réglementaires.
+entraînent une migration qui est au moins aussi sévère que la migration qui serait
+obtenue au moyen des simulants spécifiés au ch. 2.4.2.1.2.
 
-40
+2.4.2.2.5 Essai unique pour des combinaisons successives de durée et
+de température
+Si le matériau ou l’objet est destiné à une application de contact avec des denrées
+alimentaires où il est soumis successivement à deux ou plusieurs combinaisons de
+durée et de température de contact, une durée de contact unique peut être définie
+pour l’essai de migration, sur la base de la température d’essai de contact la plus
+43
 
-O sur les matériaux et objets
+817.023.21
+
+Denrées alimentaires et objets usuels
+
+élevée de la section 2.4.2.1.3 et/ou 2.4.2.1.4, au moyen de l’équation décrite à la
+let. f de la section 2.4.2.1.4. Le raisonnement justifiant que l’essai unique qui en
+résulte soit au moins aussi sévère que toutes les combinaisons de durée et de température prises ensemble est établi dans la documentation prévue à l’art. 15.
 
 2.5
 2.5.1
-
-817.023.21
 
 Facteurs de correction appliqués pour comparer les résultats
 des essais de migration avec les limites de migration
@@ -2817,49 +3016,26 @@ La correction par le FRTMG n’est pas applicable dans les cas suivants:
 a.
 
 lorsque le matériau ou l’objet est en contact ou est destiné à être mis en contact avec des denrées alimentaires pour nourrissons ou enfants en bas âge au
-sens de l’ordonnance du DFI 16 décembre 2016 sur les aliments pour les
-personnes avec des besoins particuliers.
+sens de l’ordonnance du DFI 16 décembre 2016 sur les denrées alimentaires
+destinées aux personnes ayant des besoins nutritionnels particuliers;
 
-b. s’il s’agit de matériaux et d’objets pour lesquels il n’est pas possible
+b.
+
+s’il s’agit de matériaux et d’objets pour lesquels il n’est pas possible
 d’estimer le rapport entre la surface de ces matériaux ou objets et la quantité
 de denrée alimentaire à leur contact, par exemple en raison de leur forme ou
 de leur utilisation, et pour lesquels la migration est calculée en utilisant le
 facteur de conversion conventionnel surface-volume de 6 dm2/kg.
-L’application du FRTMG ne doit pas entraîner de migration spécifique dépassant la
-limite de migration globale.
 
-2.5.2
+La migration spécifique dans la denrée alimentaire ou le simulant n’excède pas
+60 mg/kg de denrée alimentaire avant application du FRTMG.
+Lorsque l’essai est réalisé dans le simulant D2 ou E et que les résultats de l’essai
+sont corrigés par application du facteur de correction établi au ch. 1, tableau 2, cette
+correction peut être appliquée en combinaison avec le FRTMG en multipliant les
+deux facteurs. Le facteur de correction combiné ne doit pas être supérieur à 5, sauf si
+le facteur de correction établi au ch. 1, tableau 2, est supérieur à 5.
 
-Correction de la migration dans le simulant D2
-
-Pour les catégories de denrées alimentaires pour lesquelles la sous-colonne D2 de la
-colonne 3 du tableau 2 contient un X suivi d’un chiffre, le résultat de l’essai de
-migration dans le simulant D2 est divisé par ce chiffre.
-Les résultats de l’essai de migration sont divisés par le facteur de correction avant la
-comparaison avec les limites de migration.
-La correction n’est pas applicable à la migration spécifique des substances figurant
-dans la liste à l’annexe 2 au regard desquelles la mention «non décelable» figure
-dans la colonne 8 et des substances non répertoriées utilisées derrière une barrière
-fonctionnelle en matière plastique régies par les dispositions de l’art. 14, al. 1, let. b,
-qui ne doivent pas migrer en quantité décelable.
-
-41
-
-817.023.21
-
-2.5.3
-
-Denrées alimentaires et objets usuels
-
-Combinaison des facteurs de correction visés aux
-ch. 2.5.1 et 2.5.2
-
-Les facteurs de correction décrits aux ch. 2.5.1 et 2.5.2 peuvent être combinés pour
-la migration des substances auxquelles s’applique le FRTMG lorsque l’essai est
-réalisé dans le simulant D2, en multipliant les deux facteurs. Le facteur maximal
-appliqué ne peut excéder 5.
-
-42
+44
 
 O sur les matériaux et objets
 
@@ -2912,7 +3088,7 @@ f.
 
 les outils de documentation adoptés.
 
-43
+45
 
 817.023.21
 
@@ -2978,7 +3154,7 @@ inférieure ou égale à 1 % (m/m) en substance.
 – Triéthylèneglycol
 – Urée
 
-44
+46
 
 817.023.21
 
@@ -3030,7 +3206,7 @@ modifiés par voie chimique
 – Carbonates et chlorures de calcium
 et de magnésium
 
-45
+47
 
 817.023.21
 
@@ -3076,7 +3252,7 @@ de sodium
 de sodium
 – Alkyl (C8–C18)sulfate de sodium
 – Alkyl (C8–C18)sulfonate de sodium
-46
+48
 
 La quantité totale des substances ne peut
 dépasser 1 mg/dm2 de la pellicule non
@@ -3143,7 +3319,7 @@ a. Résines polyamide-épichlorhydrine à base de diaminopropyl
 méthylamine et
 d’épichlorhydrine
 
-47
+49
 
 817.023.21
 
@@ -3154,9 +3330,7 @@ Denrées alimentaires et objets usuels
 Restrictions
 
 b. Résines polyamideépichlorhydrine à base
-d’épichlorhydrine, d’acide
-adipique, de caprolactame, de
-diéthylène-triamine et/ou
+d’épichlorhydrine, d’acide adipique, de caprolactame, de diéthylène-triamine et/ou
 d’éthylènediamine
 c. Résines polyamideépichlorhydrine à base d’acide
 adipique, de diéthylènetriamine
@@ -3183,7 +3357,7 @@ Quatrième classe
 alimentaires aminées et de polyoxyéthylène
 – Laurylsulfate de monoéthanolamine
 
-48
+50
 
 La quantité totale des substances ne peut
 dépasser 0,01 mg/dm2 de la pellicule non
@@ -3228,7 +3402,7 @@ La quantité totale des substances ne peut
 dépasser 50 mg/dm2 du vernis sur la face
 en contact avec les denrées alimentaires.
 
-– Ethers éthylique, hydroxyéthylique,
+– Éthers éthylique, hydroxyéthylique,
 hydroxypropylique et méthylique
 de cellulose
 – Nitrate de cellulose
@@ -3249,7 +3423,7 @@ cellulose.
 
 – Caséine
 
-49
+51
 
 817.023.21
 
@@ -3290,7 +3464,7 @@ agents d’ancrage)
 – Acétyl citrate de tris(2-éthylhexyle)
 – Adipate de di-isobutyle
 – Adipate de di-n-butyle
-50
+52
 
 La quantité totale des substances ne peut
 dépasser 6 mg/dm2 du vernis sur la face
@@ -3357,7 +3531,7 @@ denrées alimentaires.
 
 – 1-Héxadécanol et 1-octadécanol
 
-51
+53
 
 817.023.21
 
@@ -3424,7 +3598,7 @@ dépasser 0,6 mg/dm2 du vernis sur la face
 en contact avec les denrées alimentaires.
 
 – Acétate de butyle
-52
+54
 
 817.023.21
 
@@ -3458,7 +3632,7 @@ Inférieur ou égal à 0,06 mg/dm2 du vernis
 sur la face en contact avec les denrées
 alimentaires.
 
-53
+55
 
 817.023.21
 
@@ -3510,7 +3684,7 @@ cadmium
 
 2.
 
-54
+56
 
 Lorsqu’un objet est constitué d’un récipient muni d’un couvercle, le récipient et la surface interne du couvercle sont examinés dans les mêmes conditions. La somme des deux taux de cession de plomb ou de cadmium ainsi
 obtenue est rapportée, selon le cas, à la surface (al. 1, let. a) ou au volume
@@ -3521,35 +3695,41 @@ l’al. 1 pour le récipient en question.
 O sur les matériaux et objets
 
 817.023.21
-Annexe 9
+Annexe 933
 (art. 32, al. 1)
 
 Liste des substances admises pour la fabrication des matériaux et
-objets en silicone et exigences y relatives16
+objets en silicone et exigences y relatives34
 
-16
+33
+34
 
-Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, 3003 Berne et est
-publiée sur son site Internet à l’adresse suivante: www.blv.admin.ch/emballages.
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, Schwarzenburgstrasse 155, 3003 Berne ou être consultée sur Internet, à l’adresse suivante:
+www.blv.admin.ch/emballages.
 
-55
+57
 
 817.023.21
 
 Denrées alimentaires et objets usuels
 
-Annexe 10
+Annexe 1035
 (art. 35, al. 1)
 
 Liste des substances admises pour la fabrication des encres
-d’emballages et exigences y relatives17
+d’emballages et exigences y relatives36
 
-17
+35
+36
 
-56
+58
 
-Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, 3003 Berne et est
-publiée sur son site Internet à l’adresse suivante: www.blv.admin.ch/emballages.
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+Non publiée au RO. Cette liste peut être obtenue auprès de l’OSAV, Schwarzenburgstrasse 155, 3003 Berne ou être consultée sur Internet, à l’adresse suivante:
+www.blv.admin.ch/emballages.
 
 O sur les matériaux et objets
 
@@ -3559,7 +3739,7 @@ Annexe 11
 
 Symbole indiquant «Ne pas manger»
 
-57
+59
 
 817.023.21
 
@@ -3572,7 +3752,7 @@ Déclaration de conformité pour les matériaux et objets actifs et
 intelligents
 La déclaration écrite visée à l’art. 39, al. 2, contient les informations suivantes:
 
-58
+60
 
 a.
 
@@ -3647,10 +3827,151 @@ La déclaration écrite permet d’identifier facilement les matériaux et objet
 intelligents, les constituants destinés à leur production ou les substances destinées à
 la production des constituants et est renouvelée lorsque des modifications substantielles de la production induisent des changements concernant la migration ou lorsque de nouvelles données scientifiques sont disponibles.
 
-59
+61
 
 817.023.21
 
-60
+Denrées alimentaires et objets usuels
+
+Annexe 1337
+(art. 40b, al. 1)
+
+Exigences particulières pour les vernis et les revêtements
+1.
+
+BADGE, BFDGE et NOGE
+
+1.1
+
+Limite spécifique de migration pour le 2,2-bis(4-hydroxyphényl)propane
+bis(2,3-époxypropyl) éther (BADGE), et certains de ses dérivés, des matériaux et objets enduits d’un vernis ou d’un revêtement de surface:
+a. La somme des migrations des substances suivantes:
+1. BADGE
+(No CAS 1675-54-3)
+2. BADGE.H2O
+(No CAS 76002-91-0)
+3. BADGE.2H2O
+(No CAS 5581-32-8)
+ne doit pas dépasser les limites suivantes:
+– 9 mg/kg dans les denrées alimentaires ou simulateurs
+d’aliments, ou
+– 9 mg/6 dm2 conformément aux cas prévus au ch. 2.1 de
+l’annexe 4
+b. La somme des migrations des substances suivantes:
+1. BADGE.HCl
+(No CAS 13836-48-1)
+2. BADGE.2HCl
+(No CAS 4809-35-2)
+3. BADGE.H2O.HCl
+(No CAS 227947-06-0)
+ne doit pas dépasser les limites suivantes:
+– 1 mg/kg dans les denrées alimentaires ou simulateurs
+d’aliments, ou
+– 1 mg/6 dm2 conformément aux cas prévus au ch. 2.1 de
+l’annexe 4
+
+1.2
+
+L’utilisation et/ou la présence de Novolac glycidyl éthers (NOGE), y compris de Bis(4-hydroxyphényl)-méthane bis(2,3-époxypropyl) éther (BFDGE,
+No CAS 39817-09-9), dans la fabrication des matériaux et objets sont interdites.
+
+1.3
+
+Les exigences des ch. 1.1 et 1.2 ne s’appliquent pas aux conteneurs ou
+réservoirs de stockage d’une capacité supérieure à 10 000 litres ou aux canalisations qui les équipent ou auxquelles ils sont reliés, enduits de revêtements spéciaux dits « à haut rendement ».
+
+2.
+
+2,2-Bis(4-hydroxyphényl)propane (BPA)
+
+2.1
+
+La migration dans ou sur des denrées alimentaires du 2,2-bis(4-hydroxyphényl)propane (BPA, No CAS 80-05-7) provenant de vernis ou de revêtements appliqués sur des matériaux et objets ne doit pas excéder une limite de
+
+37
+
+62
+
+Introduite par le ch. II al. 1 de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
+
+O sur les matériaux et objets
+
+817.023.21
+
+migration spécifique de 0,05 mg de BPA par kg de denrées alimentaires
+(mg/kg).
+2.2
+
+En dérogation au ch. 2.1, aucune migration de BPA n’est autorisée à partir
+de vernis ou de revêtements appliqués sur des matériaux et objets spécifiquement destinés à entrer en contact avec des préparations pour nourrissons,
+des préparations de suite, des préparations à base de céréales, des denrées
+alimentaires pour bébés, des denrées alimentaires destinées à des fins médicales spéciales mises au point pour répondre aux besoins nutritionnels des
+nourrissons et des enfants en bas âge ou des boissons à base de lait et des
+produits similaires spécifiquement destinés aux enfants en bas âge au sens de
+l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers38.
+
+3.
+
+Vernis et revêtements destinés à entrer en contact avec l’eau
+potable
+En dérogation aux ch. 1 et 2, les vernis et revêtements destinés à entrer en
+contact avec l’eau potable ne peuvent céder leurs constituants en des quantités dépassant les valeurs figurant à cette annexe divisées par 20 (LMSeau =
+LMSdenrées alimentaires/20).
+
+38
+
+RS 817.022.104
+
+63
+
+817.023.21
 
 Denrées alimentaires et objets usuels
+
+Annexe 1439
+(art. 40b, al. 2)
+
+Déclaration de conformité pour les vernis et les revêtements
+La déclaration de conformité visée à l’art. 40b, al. 2, contient les informations suivantes:
+
+39
+
+64
+
+a.
+
+l’identité et l’adresse de la personne responsable qui établit la déclaration de
+conformité;
+
+b.
+
+l’identité et l’adresse de la personne responsable qui fabrique ou importe le
+matériau ou l’objet enduit;
+
+c.
+
+l’identité du matériau ou de l’objet enduit;
+
+d.
+
+la date de la déclaration;
+
+e.
+
+la confirmation de la conformité du verni ou revêtement aux prescriptions
+légales applicables;
+
+f.
+
+des spécifications relatives à l’utilisation du matériau ou de l’objet enduit,
+telles que:
+1. les types de denrées alimentaires destinées à être mises en contact avec
+celui-ci,
+2. la durée et la température du traitement et de l’entreposage au contact
+de denrées alimentaires,
+3. le rapport surface en contact avec la denrée alimentaire/volume le plus
+élevé dont la conformité a été vérifié conformément aux exigences légales.
+
+Introduite par le ch. II al. 1 de l’O du DFI du 23 oct. 2019, en vigueur depuis le
+1er déc. 2019 (RO 2019 3371).
