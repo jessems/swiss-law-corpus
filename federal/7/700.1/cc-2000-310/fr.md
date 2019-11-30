@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20190501-fr-pdf-a.pdf"
+version: "2019-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20191201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20191201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 1er mai 2019)
+du 28 juin 2000 (Etat le 1er décembre 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -94,8 +94,7 @@ du territoire;
 d.
 
 quelles possibilités permettent de garantir une utilisation mesurée du sol, de
-réduire à un minimum les atteintes à l’environnement et de réaliser une
-occupation plus rationnelle du territoire;
+réduire à un minimum les atteintes à l’environnement et de réaliser une occupation plus rationnelle du territoire;
 
 e.
 
@@ -137,7 +136,7 @@ Plan directeur cantonal
 
 Art. 4
 
-Etudes de base
+Études de base
 
 1 Les études de base comprennent les études et plans sectoriels (art. 6, al. 2 et 3,
 
@@ -245,8 +244,7 @@ zones à bâtir existantes ou nouvellement créées;
 
 c.
 
-de garantir par des mesures d’aménagement les surfaces prévues pour le
-déclassement;
+de garantir par des mesures d’aménagement les surfaces prévues pour le déclassement;
 
 d.
 
@@ -437,7 +435,7 @@ elle définit notamment:
 a.
 
 les objectifs visés dans le domaine en question et comment elle entend les
-faire concorder entre eux et avec ceux de l’organisation du territoire; et
+faire concorder entre eux et avec ceux de l’organisation du territoire, et
 
 b.
 
@@ -472,7 +470,7 @@ constitue la meilleure solution;
 c.
 
 que si les incidences majeures du projet sur le territoire et l’environnement
-peuvent être appréciées d’une manière qui corresponde à ce niveau de planification; et
+peuvent être appréciées d’une manière qui corresponde à ce niveau de planification, et
 
 d.
 
@@ -498,7 +496,7 @@ de participation (art. 19).
 
 Art. 17
 
-Elaboration et adaptation
+Élaboration et adaptation
 
 1 Le service fédéral compétent élabore les conceptions et les plans sectoriels, leurs
 
@@ -716,9 +714,9 @@ Art. 27
 
 Fixation de chiffres indicatifs par la Confédération
 
-1 Le DETEC et le Département fédéral de l’économie, de la formation et de la
+1 Le DETEC et le Département fédéral de l’économie, de la formation et de la re-
 
-recherche déterminent, sous forme de chiffres indicatifs, la surface totale minimale
+cherche déterminent, sous forme de chiffres indicatifs, la surface totale minimale
 d’assolement et sa répartition entre les cantons; la décision est publiée dans la
 Feuille fédérale.14
 2 L’Office fédéral de l’agriculture informe les cantons des études et des plans sur
@@ -755,12 +753,11 @@ agricoles; ils indiquent dans leur plan directeur les mesures nécessaires à ce
 a.
 
 lorsqu’un objectif que le canton également estime important ne peut pas être
-atteint judicieusement sans recourir aux surfaces d’assolement; et
+atteint judicieusement sans recourir aux surfaces d’assolement, et
 
 b.
 
-lorsqu’il peut être assuré que les surfaces sollicitées seront utilisées de
-manière optimale selon l’état des connaissances.15
+lorsqu’il peut être assuré que les surfaces sollicitées seront utilisées de manière optimale selon l’état des connaissances.15
 
 2 Les cantons s’assurent que leur part de la surface totale minimale d’assolement
 
@@ -809,7 +806,7 @@ LAT avec les cantons.
 
 Section 2
 
-Equipement17
+Équipement17
 
 Art. 31
 
@@ -923,9 +920,7 @@ a.20 les biens culturels au sens de l’art. 1, let. a et b, de l’ordonnance d
 de catastrophe ou de situation d’urgence21;
 b.
 
-les périmètres, ensembles et éléments individuels figurant à l’Inventaire
-fédéral des sites construits d’importance nationale à protéger en Suisse et
-assortis d’un objectif de sauvegarde A22;
+les périmètres, ensembles et éléments individuels figurant à l’Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse et assortis d’un objectif de sauvegarde A22;
 
 c.
 
@@ -944,8 +939,7 @@ l’art. 24d, al. 2, LAT ou de l’art. 39, al. 2, de la présente ordonnance en
 
 f.
 
-les objets qui, dans le plan directeur approuvé par la Confédération, sont
-désignés comme étant des biens culturels d’importance cantonale au sens de
+les objets qui, dans le plan directeur approuvé par la Confédération, sont désignés comme étant des biens culturels d’importance cantonale au sens de
 l’art. 18a, al. 3, LAT.
 
 Section 4
@@ -968,9 +962,8 @@ plan directeur cantonal (art. 8 LAT) le prévoit.
 
 14
 
-Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 29 oct. 2014 sur la protection des
-biens culturels en cas de conflit armé, de catastrophe ou de situation d’urgence, en
-vigueur depuis le 1er janvier 2015 (RO 2014 3555).
+Nouvelle teneur selon l’annexe ch. II 3 de l’O du 29 oct. 2014 sur la protection des biens
+culturels en cas de conflit armé, de catastrophe ou de situation d’urgence, en vigueur depuis le 1er janvier 2015 (RO 2014 3555).
 RS 520.31
 La carte des objets peut être consultée gratuitement sur le site de l’organe de coordination
 de la géoinformation au niveau fédéral à l’adresse suivante: map.geo.admin.ch >
@@ -1017,7 +1010,7 @@ eux proviennent de l’exploitation où se trouvent lesdites constructions et in
 
 b.
 
-si la préparation, le stockage ou la vente ne revêt pas un caractère industriel;
+si la préparation, le stockage ou la vente ne revêt pas un caractère industriel,
 et
 
 c.
@@ -1038,7 +1031,7 @@ si la construction ou l’installation est nécessaire à l’exploitation en qu
 b.
 
 si aucun intérêt prépondérant ne s’oppose à l’implantation de la construction
-ou de l’installation à l’endroit prévu; et
+ou de l’installation à l’endroit prévu, et
 
 c.
 
@@ -1093,7 +1086,7 @@ produite si:
 a.
 
 les installations nécessaires sont placées dans des bâtiments centraux existant à l’intérieur de l’exploitation agricole et qui ne sont plus utilisés pour
-l’agriculture; et
+l’agriculture, et
 
 b.
 
@@ -1230,7 +1223,7 @@ une seule personne physique est propriétaire peut être érigée pour plusieurs
 a.32 si les exploitations constituent une communauté d’exploitation ou une communauté partielle d’exploitation reconnue par l’autorité cantonale compétente;
 b.
 
-si le contrat signé par tous les membres de la communauté est joint à la demande; et
+si le contrat signé par tous les membres de la communauté est joint à la demande, et
 
 c.
 
@@ -1249,7 +1242,7 @@ mode de production indépendant du sol lorsque:33
 a.
 
 la marge brute du secteur de production indépendante du sol est inférieure à
-celle de la production dépendante du sol; ou
+celle de la production dépendante du sol, ou
 
 b.
 
@@ -1258,7 +1251,7 @@ le potentiel en matières sèches de la culture végétale représente au moins
 
 2 La comparaison des marges brutes et des matières sèches doit être effectuée en
 
-fonction de valeurs standard. A défaut, on utilisera des critères de calcul comparables.
+fonction de valeurs standard. À défaut, on utilisera des critères de calcul comparables.
 3 Si le critère de la marge brute aboutit à un potentiel de développement interne plus
 
 élevé que le critère des matières sèches, il faudra, dans tous les cas, veiller à ce que
@@ -1332,7 +1325,7 @@ règle générale pas occuper plus de la moitié de la construction ou du comple
 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
 (RO 2007 3641).
-Anciennement sect. 4
+Anciennement section 4
 
 19
 
@@ -1355,7 +1348,7 @@ si l’aspect dudit paysage dépend du maintien de ces constructions;
 c.
 
 si la conservation à long terme de ces constructions ne peut être assurée
-d’une autre manière; et
+d’une autre manière, et
 
 d.
 
@@ -1627,8 +1620,8 @@ Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 201
 (RO 2014 909).
 Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014
 (RO 2014 909).
-Introduit par le ch. I de l’O du 4 juil. 2007 (RO 2007 3641). Abrogé par le ch. I de
-l’O du 2 avr. 2014, avec effet au 1er mai 2014 (RO 2014 909).
+Introduit par le ch. I de l’O du 4 juil. 2007 (RO 2007 3641). Abrogé par le ch. I de l’O du
+2 avr. 2014, avec effet au 1er mai 2014 (RO 2014 909).
 
 23
 
@@ -1782,8 +1775,8 @@ domaines sectoriels déterminés.
 65
 66
 
-Anciennement sect. 5
-Anciennement sect. 6
+Anciennement section 5
+Anciennement section 6
 Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014
 (RO 2014 909).
 
@@ -1929,16 +1922,13 @@ Aménagement national, régional et local du territoire
 b.
 
 des zones affectées à des besoins publics dans lesquelles le canton planifie
-des infrastructures qui sont d’une très grande importance et présentent un
-caractère urgent sont créées; ou
+des infrastructures qui sont d’une très grande importance et présentent un caractère urgent sont créées, ou
 
 c.
 
-d’autres zones d’importance cantonale sont créées pour répondre à une
-nécessité urgente et, au moment de l’approbation au sens de l’art. 26 LAT,
-des mesures de planification déterminent et sécurisent la surface qui doit être
-déclassée; l’obligation de déclassement tombe si le plan directeur approuvé
-le rend superflu.
+d’autres zones d’importance cantonale sont créées pour répondre à une nécessité urgente et, au moment de l’approbation au sens de l’art. 26 LAT, des
+mesures de planification déterminent et sécurisent la surface qui doit être déclassée; l’obligation de déclassement tombe si le plan directeur approuvé le
+rend superflu.
 
 3 Dans les cantons ayant conféré aux communes la compétence exclusive de déter-
 
@@ -1983,7 +1973,8 @@ Canton de Genève
 
 2.
 
-Canton de Lucerne
+Canton de Lucerne, tant que la modification du 9 septembre 2019 de la loi
+du 7 mars 1989 sur l’aménagement et les constructions du canton de Lucerne (Planungs- und Baugesetz [PBG; SRL 735]) n’est pas entrée en vigueur
 
 3.
 
@@ -1993,15 +1984,8 @@ Canton de Schwyz
 
 Canton de Zurich
 
-5.
-
-Canton de Zoug, tant que la modification du 8 novembre 2018 de la loi du
-26 novembre 1998 sur l’aménagement et les constructions du canton de
-Zoug (Planungs- und Baugesetz [PBG; BGS 721.11]) n’est pas entrée en
-vigueur.
-
-Introduite par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019
-(RO 2019 1309).
+Introduite par le ch. I de l’O du 10 avr. 2019 (RO 2019 1309). Mise à jour par le ch. I de
+l’O du 13 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3565).
 
 29
 
