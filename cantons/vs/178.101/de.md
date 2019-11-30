@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/1403/show_as_json"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2569/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Notariatsgesetz
 
 (RNG)
 
-vom 07.09.2005 (Stand 01.01.2017)
+vom 07.09.2005 (Stand 01.12.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -92,7 +92,7 @@ beschliesst:
 
 <sup>1</sup> Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling und die andere im Herbst.
 
-<sup>2</sup> Die schriftliche Prüfung findet in der ersten Hälfte des Monats Mai und November statt.
+<sup>2</sup> Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälfte des Monats Mai und November statt. \*
 
 <sup>3</sup> Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission festgelegt. Die Kandidaten werden mindestens eine Woche im Voraus darüber unterrichtet.
 
@@ -100,9 +100,12 @@ beschliesst:
 
 <sup>1</sup> Das Departement entscheidet erstinstanzlich über die Zulassung eines Kandidaten zur Prüfung.
 
-<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten. Für die Frühjahrssession bis spätestens am 1. April und für die Herbstsession bis spätestens am 1. Oktober.
+<sup>2</sup> Zulassungsgesuche sind schriftlich an das Departement zu richten. Für die Frühjahrssession bis spätestens am 15. März und für die Herbstsession bis spätestens am 15. September. \*
 
-<sup>3</sup> Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 4 erfüllt sind und eine Gebühr von 1'800 Franken für die Organisation der mündlichen und schriftlichen Prüfungen bezahlt ist. Bei Nichtbestehen der schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr zurückerstattet. \*
+<sup>3</sup> Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 4 erfüllt sind und die folgende Gebühr gezahlt wurde: \*
+
+- a) \* 900 Franken für die schriftlichen Prüfungen;
+- b) \* 900 Franken für die mündlichen Prüfungen.
 
 ###### Art. 9 Notariatsprüfungskommission a) Zusammensetzung
 
@@ -156,7 +159,9 @@ beschliesst:
 
 <sup>2</sup> Jede Prüfung erfolgt ohne Unterbrechung. Die Aufsicht wird durch die Kommission organisiert.
 
-<sup>3</sup> Die Gesetzestexte und die Unterlagen werden dem Kandidaten offiziell zur Verfügung gestellt.
+<sup>3</sup> Jedem Kandidaten werden Prüfungsunterlagen auf Papier sowie einen eingeschränkten Internetzugang zur eidgenössischen und kantonalen Gesetzgebung zur Verfügung gestellt. \*
+
+<sup>4</sup> Der Kandidat, der die Ergebnisse der Prüfungen widerrechtlich beeinflusst oder zu beeinflussen versucht, insbesondere durch den Einsatz unbefugter Mittel, wird von der Session ausgeschlossen und seine Prüfungen gelten als nicht bestanden. \*
 
 ###### Art. 15 c) Mündliche Prüfungen
 
@@ -457,6 +462,12 @@ Der Notar sagt dem Erklärenden: "Schwören Sie (Versprechen Sie), dass die von 
 
 <sup>1</sup> Das vorliegende Reglement tritt am selben Datum wie das Notariatsgesetz in Kraft.
 
+# T1 Übergangsbestimmung der Änderung vom 16. Oktober 2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die Prüfungssession im Frühling 2020 eingeschrieben sind.
+
 CSW BO/Abl. 46/2005
 
 # Änderungstabelle - Nach Beschluss
@@ -471,6 +482,15 @@ CSW BO/Abl. 46/2005
 | 18.06.2014 | 01.01.2015 | Art. 9 Abs. 2 | geändert | BO/Abl. 26/2014 |
 | 18.06.2014 | 01.01.2015 | Art. 21 Abs. 1 | geändert | BO/Abl. 26/2014 |
 | 22.06.2016 | 01.01.2017 | Art. 9 Abs. 1 | geändert | BO/Abl. 27/2016 |
+| 16.10.2019 | 01.12.2019 | Art. 7 Abs. 2 | geändert | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 8 Abs. 2 | geändert | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 8 Abs. 3 | geändert | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 8 Abs. 3, a) | eingefügt | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 8 Abs. 3, b) | eingefügt | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 14 Abs. 3 | geändert | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 14 Abs. 4 | eingefügt | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Titel T1 | eingefügt | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-088 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -478,9 +498,18 @@ CSW BO/Abl. 46/2005
 |---|---|---|---|---|
 | Erlass | 07.09.2005 | 01.01.2006 | Erstfassung | BO/Abl. 46/2005 |
 | Art. 1 Abs. 5 | 01.06.2011 | 17.06.2011 | eingefügt | BO/Abl. 24/2011 |
+| Art. 7 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
+| Art. 8 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
 | Art. 8 Abs. 3 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 8 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
+| Art. 8 Abs. 3, a) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
+| Art. 8 Abs. 3, b) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
 | Art. 9 Abs. 1 | 22.06.2016 | 01.01.2017 | geändert | BO/Abl. 27/2016 |
 | Art. 9 Abs. 2 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 14 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
+| Art. 14 Abs. 4 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
 | Art. 20 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 20 Abs. 2 | 10.12.2007 | 01.01.2008 | aufgehoben | BO/Abl. 50/2007 |
 | Art. 21 Abs. 1 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Titel T1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
+| Art. T1-1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/1403/show_as_json"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2569/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur le notariat
 
 (RLN)
 
-du 07.09.2005 (état 01.01.2017)
+du 07.09.2005 (état 01.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -92,7 +92,7 @@ arrête:
 
 <sup>1</sup> Il y a deux sessions d'examen par année, l'une au printemps et l'autre en automne.
 
-<sup>2</sup> L'examen écrit a lieu dans les premières quinzaines de mai et de novembre.
+<sup>2</sup> L'examen écrit est informatisé et a lieu dans les premières quinzaines de mai et de novembre. \*
 
 <sup>3</sup> La date des épreuves orales est fixée par la commission des examens; les candidats en sont avisés au moins une semaine à l'avance.
 
@@ -100,9 +100,12 @@ arrête:
 
 <sup>1</sup> Le département décide, en première instance de l'admission d'un candidat à l'examen.
 
-<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 1<sup>er</sup> avril pour la session de printemps et le 1<sup>er</sup> octobre pour la session d'automne.
+<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 15 mars pour la session de printemps et le 15 septembre pour la session d'automne. \*
 
-<sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages au sens de l'article 4 et versement d'un émolument de 1'800 francs pour l'organisation des épreuves écrites et orales; en cas d'échec à l'examen écrit, la moitié de l'émolument d'inscription est restituée au candidat. \*
+<sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages au sens de l'article 4 et versement de l'émolument suivant: \*
+
+- a) \* 900 francs pour les épreuves écrites;
+- b) \* 900 francs pour les épreuves orales.
 
 ###### Art. 9 Commission des examens de notaire a) Composition
 
@@ -156,7 +159,9 @@ arrête:
 
 <sup>2</sup> Chaque épreuve se déroule sans interruption, la surveillance étant organisée par la commission.
 
-<sup>3</sup> Le candidat dispose des textes légaux ainsi que de la documentation remise officiellement.
+<sup>3</sup> Il est mis à disposition de chaque candidat une donnée d’examen sur un support papier ainsi qu’un accès informatique limité aux législations fédérale et cantonale. \*
+
+<sup>4</sup> Le candidat qui influe ou tente d'influer de manière illicite sur le résultat des examens, notamment en utilisant des moyens non autorisés, est exclu de la session et considéré comme y ayant échoué. \*
 
 ###### Art. 15 c) Epreuves orales
 
@@ -457,6 +462,12 @@ Le notaire dit au déclarant: "Vous jurez (ou vous promettez) que la déclaratio
 
 <sup>1</sup> Le présent règlement entre en vigueur à la même date que la loi sur le notariat.
 
+# T1 Disposition transitoire de la modification du 16 octobre 2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Le présent acte législatif produit ses effets la première fois pour tous les candidats inscrits à la session d'examen du printemps 2020.
+
 RCV BO/Abl. 46/2005
 
 # Tableau des modifications par date de décision
@@ -471,6 +482,15 @@ RCV BO/Abl. 46/2005
 | 18.06.2014 | 01.01.2015 | Art. 9 al. 2 | modifié | BO/Abl. 26/2014 |
 | 18.06.2014 | 01.01.2015 | Art. 21 al. 1 | modifié | BO/Abl. 26/2014 |
 | 22.06.2016 | 01.01.2017 | Art. 9 al. 1 | modifié | BO/Abl. 27/2016 |
+| 16.10.2019 | 01.12.2019 | Art. 7 al. 2 | modifié | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 8 al. 2 | modifié | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 8 al. 3 | modifié | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 8 al. 3, a) | introduit | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 8 al. 3, b) | introduit | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 14 al. 3 | modifié | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. 14 al. 4 | introduit | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Titre T1 | introduit | RO/AGS 2019-088 |
+| 16.10.2019 | 01.12.2019 | Art. T1-1 | introduit | RO/AGS 2019-088 |
 
 # Tableau des modifications par disposition
 
@@ -478,9 +498,18 @@ RCV BO/Abl. 46/2005
 |---|---|---|---|---|
 | Acte législatif | 07.09.2005 | 01.01.2006 | première version | BO/Abl. 46/2005 |
 | Art. 1 al. 5 | 01.06.2011 | 17.06.2011 | introduit | BO/Abl. 24/2011 |
+| Art. 7 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
+| Art. 8 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
 | Art. 8 al. 3 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 8 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
+| Art. 8 al. 3, a) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
+| Art. 8 al. 3, b) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
 | Art. 9 al. 1 | 22.06.2016 | 01.01.2017 | modifié | BO/Abl. 27/2016 |
 | Art. 9 al. 2 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 14 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
+| Art. 14 al. 4 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
 | Art. 20 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 20 al. 2 | 10.12.2007 | 01.01.2008 | abrogé | BO/Abl. 50/2007 |
 | Art. 21 al. 1 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Titre T1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
+| Art. T1-1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
