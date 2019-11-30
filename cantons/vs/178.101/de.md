@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/95862/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/95864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend das Notariatsgesetz
 (RNG)
-vom 07.09.2005 (Stand 01.01.2017)
+vom 07.09.2005 (Stand 01.12.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 57 Absatz 1 der Verfassung des Kantons Wallis und
@@ -158,8 +158,7 @@ Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling und
 die andere im Herbst.
 1
 
-Die schriftliche Prüfung findet in der ersten Hälfte des Monats Mai und
-November statt.
+Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälf te des Monats Mai und November statt. *
 2
 
 3
@@ -178,18 +177,17 @@ Kandidaten zur Prüfung.
 1
 
 Zulassungsgesuche sind schriftlich an das Departement zu richten. Für
-die Frühjahrssession bis spätestens am 1. April und für die Herbstsession
-bis spätestens am 1. Oktober.
+die Frühjahrssession bis spätestens am 15. März und für die Herbstsession
+bis spätestens am 15. September. *
 2
 
-Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde,
+Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde,
 dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im
-Sinne von Artikel 4 erfüllt sind und eine Gebühr von 1'800 Franken für die
-Organisation der mündlichen und schriftlichen Prüfungen bezahlt ist. Bei
-Nichtbestehen der schriftlichen Prüfung wird dem Kandidaten die Hälfte der
-Zulassungsgebühr zurückerstattet. *
+Sinne von Artikel 4 erfüllt sind und die folgende Gebühr gezahlt wurde: *
 3
 
+a) * 900 Franken für die schriftlichen Prüfungen;
+b) * 900 Franken für die mündlichen Prüfungen.
 Art. 9
 
 Notariatsprüfungskommission
@@ -224,12 +222,12 @@ Verwaltungsrechtspflege betreffend den Ausstand sind auf die Mitglieder
 der Kommission anwendbar.
 1
 
-4
-
-178.101
 Für den Fall des Ausstandes von Mitgliedern oder deren Stellvertreter bezeichnet der Staatsrat die Vertreter. Die Kommission muss wie im vorliegenden Reglement vorgesehen zusammengesetzt sein.
 2
 
+4
+
+178.101
 Art. 11
 1
 
@@ -283,9 +281,6 @@ Der Kandidat, der die schriftliche Prüfung bestanden hat, wird zur mündlichen 
 Im Übrigen legt die Kommission die Prüfungsmodalitäten fest und informiert darüber die Kandidaten.
 3
 
-5
-
-178.101
 Art. 14
 
 b) Schriftliche Prüfungsarbeiten
@@ -298,9 +293,18 @@ Jede Prüfung erfolgt ohne Unterbrechung. Die Aufsicht wird durch die
 Kommission organisiert.
 2
 
-Die Gesetzestexte und die Unterlagen werden dem Kandidaten offiziell
-zur Verfügung gestellt.
+5
+
+178.101
+Jedem Kandidaten werden Prüfungsunterlagen auf Papier sowie einen
+eingeschränkten Internetzugang zur eidgenössischen und kantonalen Gesetzgebung zur Verfügung gestellt. *
 3
+
+Der Kandidat, der die Ergebnisse der Prüfungen widerrechtlich beeinflusst
+oder zu beeinflussen versucht, insbesondere durch den Einsatz unbefugter
+Mittel, wird von der Session ausgeschlossen und seine Prüfungen gelten
+als nicht bestanden. *
+4
 
 Art. 15
 
@@ -905,6 +909,13 @@ Inkrafttreten
 Das vorliegende Reglement tritt am selben Datum wie das Notariatsgesetz in Kraft.
 1
 
+T1 Übergangsbestimmung der Änderung vom 16. Oktober
+2019 *
+Art. T1-1 *
+Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die
+Prüfungssession im Frühling 2020 eingeschrieben sind.
+1
+
 17
 
 178.101
@@ -919,6 +930,15 @@ Beschluss
 18.06.2014
 18.06.2014
 22.06.2016
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
 
 18
 
@@ -931,6 +951,15 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2017
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
 
 Element
 Erlass
@@ -941,6 +970,15 @@ Art. 8 Abs. 3
 Art. 9 Abs. 2
 Art. 21 Abs. 1
 Art. 9 Abs. 1
+Art. 7 Abs. 2
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 3, a)
+Art. 8 Abs. 3, b)
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -951,6 +989,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 46/2005
@@ -961,6 +1008,15 @@ BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 27/2016
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
 
 178.101
 
@@ -968,32 +1024,59 @@ BO/Abl. 27/2016
 Element
 Erlass
 Art. 1 Abs. 5
+Art. 7 Abs. 2
+Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 8 Abs. 3
+Art. 8 Abs. 3, a)
+Art. 8 Abs. 3, b)
 Art. 9 Abs. 1
 Art. 9 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
 Art. 20 Abs. 1
 Art. 20 Abs. 2
 Art. 21 Abs. 1
+Titel T1
+Art. T1-1
 
 Beschluss
 07.09.2005
 01.06.2011
+16.10.2019
+16.10.2019
 18.06.2014
+16.10.2019
+16.10.2019
+16.10.2019
 22.06.2016
 18.06.2014
+16.10.2019
+16.10.2019
 04.12.2013
 10.12.2007
 18.06.2014
+16.10.2019
+16.10.2019
 
 Inkrafttreten
 01.01.2006
 17.06.2011
+01.12.2019
+01.12.2019
 01.01.2015
+01.12.2019
+01.12.2019
+01.12.2019
 01.01.2017
 01.01.2015
+01.12.2019
+01.12.2019
 01.03.2014
 01.01.2008
 01.01.2015
+01.12.2019
+01.12.2019
 
 Änderung
 Erstfassung
@@ -1002,17 +1085,35 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 aufgehoben
 geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 46/2005
 BO/Abl. 24/2011
+RO/AGS 2019-088
+RO/AGS 2019-088
 BO/Abl. 26/2014
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
 BO/Abl. 27/2016
 BO/Abl. 26/2014
+RO/AGS 2019-088
+RO/AGS 2019-088
 BO/Abl. 9/2014
 BO/Abl. 50/2007
 BO/Abl. 26/2014
+RO/AGS 2019-088
+RO/AGS 2019-088
 
 19

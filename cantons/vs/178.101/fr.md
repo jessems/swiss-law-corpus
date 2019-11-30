@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/95862/fr"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/95864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 concernant la loi sur le notariat
 (RLN)
-du 07.09.2005 (état 01.01.2017)
+du 07.09.2005 (état 01.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 57 alinéa 1 de la Constitution cantonale et 88 de la loi sur
@@ -160,7 +160,8 @@ Il y a deux sessions d'examen par année, l'une au printemps et l'autre en
 automne.
 1
 
-L'examen écrit a lieu dans les premières quinzaines de mai et de novembre.
+L'examen écrit est informatisé et a lieu dans les premières quinzaines de
+mai et de novembre. *
 2
 
 La date des épreuves orales est fixée par la commission des examens;
@@ -178,16 +179,15 @@ Le département décide, en première instance de l'admission d'un candidat
 à l'examen.
 1
 
-Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 1er avril pour la session de printemps et le 1 er octobre
-pour la session d'automne.
+Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 15 mars pour la session de printemps et le 15 septembre pour la session d'automne. *
 2
 
 Elles ne sont admises que moyennant vérification que les conditions sont
-remplies sur le vu des attestations de stages au sens de l'article 4 et versement d'un émolument de 1'800 francs pour l'organisation des épreuves
-écrites et orales; en cas d'échec à l'examen écrit, la moitié de l'émolument
-d'inscription est restituée au candidat. *
+remplies sur le vu des attestations de stages au sens de l'article 4 et versement de l'émolument suivant: *
 3
 
+a) * 900 francs pour les épreuves écrites;
+b) * 900 francs pour les épreuves orales.
 Art. 9
 
 Commission des examens de notaire
@@ -294,9 +294,18 @@ Le candidat a quatre heures à sa disposition pour chaque épreuve écrite.
 Chaque épreuve se déroule sans interruption, la surveillance étant organisée par la commission.
 2
 
-Le candidat dispose des textes légaux ainsi que de la documentation remise officiellement.
+Il est mis à disposition de chaque candidat une donnée d’examen sur un
+support papier ainsi qu’un accès informatique limité aux législations fédérale et cantonale. *
 3
 
+Le candidat qui influe ou tente d'influer de manière illicite sur le résultat
+des examens, notamment en utilisant des moyens non autorisés, est exclu
+de la session et considéré comme y ayant échoué. *
+4
+
+5
+
+178.101
 Art. 15
 
 c) Epreuves orales
@@ -308,9 +317,7 @@ désignée à cet effet, successivement pour tous les candidats qui y sont admis
 2
 
 L'examen oral est public.
-5
 
-178.101
 Art. 16
 
 Appréciation des épreuves
@@ -364,6 +371,9 @@ pas ou abandonne l'épreuve en cours, est censé avoir échoué. La commission d
 Le candidat surpris à tricher est réputé avoir échoué. Il ne peut se repré senter à l'examen qu'au plus tôt une année après.
 3
 
+6
+
+178.101
 Art. 19
 
 Notification des résultats
@@ -372,13 +382,9 @@ Dans les 15 jours qui suivent la fin de la session, la commission fait rap port 
 1
 
 a)
-6
-
-le résultat de l'examen;
-
-178.101
 b)
 
+le résultat de l'examen;
 la note obtenue pour chaque épreuve; les notes insuffisantes doivent
 être motivées succinctement.
 
@@ -427,6 +433,9 @@ La Chambre de surveillance prévient et réprime les atteintes à la dignité
 professionnelle en veillant au respect des règles professionnelles de l'Association (statuts, code de déontologie).
 1
 
+7
+
+178.101
 Art. 23
 
 Composition et délibérations
@@ -435,9 +444,6 @@ La Chambre de surveillance désigne son président. Elle ne peut siéger
 que si trois membres au moins sont présents.
 1
 
-7
-
-178.101
 Si la Chambre de surveillance ne peut siéger valablement par suite d'empêchement ou de récusation de ses membres, l'Association des notaires
 valaisans nomme un ou plusieurs membre(s) extraordinaire(s).
 2
@@ -476,6 +482,9 @@ Cette lecture terminée, le notaire lève la main et prononce les mots: "Je le
 jure" ou "je le promets".
 2
 
+8
+
+178.101
 Art. 25
 
 Sceau
@@ -488,9 +497,6 @@ Le sceau porte l'écusson cantonal, le nom et le prénom du notaire, sa
 qualité et sa résidence.
 2
 
-8
-
-178.101
 Il est interdit au notaire d'employer le sceau à d'autres usages que ceux
 prévus par la loi.
 3
@@ -534,6 +540,9 @@ sûretés, les prétentions de chacun se réduisent proportionnellement au
 montant de leurs créances, arrêtées par le jugement ou la convention.
 3
 
+9
+
+178.101
 Art. 28
 
 Etude secondaire
@@ -545,9 +554,6 @@ L'étude secondaire doit remplir les conditions de l'article 18 alinéa 1 de la
 loi sur le notariat.
 2
 
-9
-
-178.101
 L'autorisation d'ouvrir une étude secondaire ne donne pas droit à la délivrance d'un deuxième sceau. Elle fait l'objet d'une publication au bulletin officiel.
 3
 
@@ -582,6 +588,9 @@ pièces justificatives des comptes, les reçus concernant les papiers-valeurs,
 ainsi que les quittances ou récépissés séparés pour les montants en espèces versés.
 3
 
+10
+
+178.101
 5 Surveillance administrative
 Art. 30
 
@@ -591,9 +600,6 @@ Le canton est divisé en six arrondissements d'inspection correspondant
 aux arrondissements du registre foncier.
 1
 
-10
-
-178.101
 Le conservateur du registre foncier ou son suppléant procèdent à l'inspection des études des notaires de leur arrondissement, ainsi qu'à leurs minutes. En cas d'empêchement, le chef du service cantonal du registre foncier désigne un inspecteur ad hoc.
 2
 
@@ -633,6 +639,9 @@ Le notaire attestera dans l'acte qu'il a rendu les parties attentives à l'exist
 instrumenté.
 1
 
+11
+
+178.101
 Art. 34
 
 Acte de vente lié portant sur un immeuble
@@ -647,9 +656,6 @@ Dans les autres cas, il sera fait état dans l'acte des éléments subjectivemen
 éléments.
 2
 
-11
-
-178.101
 Art. 35
 
 Droit de préemption
@@ -692,8 +698,11 @@ contient.
 
 2
 
+12
+
 Il en va de même pour les copies des actes délivrés en brevet.
 
+178.101
 7 Répertoires
 Art. 39
 
@@ -707,9 +716,6 @@ Pour le surplus, la forme des répertoires est arrêtée par l'inspectorat des
 minutes des notaires. Elle est obligatoire.
 2
 
-12
-
-178.101
 Art. 40
 
 Périodicité
@@ -758,6 +764,9 @@ Chaque boîte d'archives indique sur la tranche les numéros de répertoires
 des actes qu'elle contient.
 3
 
+13
+
+178.101
 Les minutes, testaments olographes ou autres documents confiés faisant
 l'objet d'un acte en dépôt, les copies d'actes en brevet, ainsi que toutes les
 pièces justificatives mentionnées dans ces actes, de même que les répertoires sont conservés par le notaire à l'abri de toute détérioration, du vol et
@@ -768,9 +777,6 @@ Lors de la cessation des fonctions, le notaire doit, dans les 60 jours, remettre
 à l'article 26 alinéa 2 de la loi sur le notariat.
 5
 
-13
-
-178.101
 Art. 43
 
 Archives
@@ -813,6 +819,9 @@ Dès qu'il a connaissance du décès du testateur ou d'une des parties à
 l'acte, le notaire en informe l'autorité compétente conformément aux exigences posées par le droit fédéral.
 3
 
+14
+
+178.101
 Art. 45
 
 Centrale valaisanne des testaments
@@ -828,9 +837,6 @@ La centrale valaisanne des testaments avise le notaire et le juge de commune con
 Toute inscription ou avis émanant de la centrale valaisanne des testaments donne lieu à la perception d'un émolument de 20 francs.
 3
 
-14
-
-178.101
 Le service cantonal du registre foncier est responsable de la centrale valaisanne des testaments. Il peut émettre des directives en la matière.
 4
 
@@ -874,6 +880,9 @@ Les juges de commune, les notaires et toute personne justifiant d'un intérêt l
 centrale pour savoir si un testament a été annoncé.
 1
 
+15
+
+178.101
 10 Dispositions finales et transitoires
 Art. 49
 
@@ -891,9 +900,6 @@ La tenue des répertoires et la conservation des actes reçus avant l'entrée
 en vigueur du présent règlement demeurent soumises à l'ancien droit.
 3
 
-15
-
-178.101
 Dans l'année à compter de l'entrée en vigueur du présent règlement,
 toutes les autorisations d'ouvrir une étude secondaire délivrées sous l'ancien droit deviennent caduques, sauf décision contraire du département,
 rendue sur requête de l'intéressé.
@@ -920,6 +926,13 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur à la même date que la loi sur le
 notariat.
+1
+
+T1 Disposition transitoire de la modification du 16 octobre
+2019 *
+Art. T1-1 *
+Le présent acte législatif produit ses effets la première fois pour tous les
+candidats inscrits à la session d'examen du printemps 2020.
 1
 
 16
@@ -952,6 +965,15 @@ BO/Abl. 46/2005
 18.06.2014
 18.06.2014
 22.06.2016
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
 
 01.01.2008
 17.06.2011
@@ -960,6 +982,15 @@ BO/Abl. 46/2005
 01.01.2015
 01.01.2015
 01.01.2017
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
 
 Art. 20 al. 2
 Art. 1 al. 5
@@ -968,6 +999,15 @@ Art. 8 al. 3
 Art. 9 al. 2
 Art. 21 al. 1
 Art. 9 al. 1
+Art. 7 al. 2
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 3, a)
+Art. 8 al. 3, b)
+Art. 14 al. 3
+Art. 14 al. 4
+Titre T1
+Art. T1-1
 
 première
 version
@@ -978,6 +1018,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
 
 BO/Abl. 50/2007
 BO/Abl. 24/2011
@@ -986,6 +1035,15 @@ BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 27/2016
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
 
 17
 
@@ -1005,28 +1063,55 @@ vigueur
 01.01.2006
 
 Art. 1 al. 5
+Art. 7 al. 2
+Art. 8 al. 2
 Art. 8 al. 3
+Art. 8 al. 3
+Art. 8 al. 3, a)
+Art. 8 al. 3, b)
 Art. 9 al. 1
 Art. 9 al. 2
+Art. 14 al. 3
+Art. 14 al. 4
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 21 al. 1
+Titre T1
+Art. T1-1
 
 01.06.2011
+16.10.2019
+16.10.2019
 18.06.2014
+16.10.2019
+16.10.2019
+16.10.2019
 22.06.2016
 18.06.2014
+16.10.2019
+16.10.2019
 04.12.2013
 10.12.2007
 18.06.2014
+16.10.2019
+16.10.2019
 
 17.06.2011
+01.12.2019
+01.12.2019
 01.01.2015
+01.12.2019
+01.12.2019
+01.12.2019
 01.01.2017
 01.01.2015
+01.12.2019
+01.12.2019
 01.03.2014
 01.01.2008
 01.01.2015
+01.12.2019
+01.12.2019
 
 18
 
@@ -1041,14 +1126,32 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
 abrogé
 modifié
+introduit
+introduit
 
 BO/Abl. 46/2005
 BO/Abl. 24/2011
+RO/AGS 2019-088
+RO/AGS 2019-088
 BO/Abl. 26/2014
+RO/AGS 2019-088
+RO/AGS 2019-088
+RO/AGS 2019-088
 BO/Abl. 27/2016
 BO/Abl. 26/2014
+RO/AGS 2019-088
+RO/AGS 2019-088
 BO/Abl. 9/2014
 BO/Abl. 50/2007
 BO/Abl. 26/2014
+RO/AGS 2019-088
+RO/AGS 2019-088
