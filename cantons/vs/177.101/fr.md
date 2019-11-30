@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/182050/fr"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/182051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 concernant la loi sur la profession d'avocat
 (RLPAv)
-du 20.02.2002 (état 01.01.2017)
+du 20.02.2002 (état 01.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 4 alinéa 2, 9, 13 alinéa 7, 15 et 23 alinéa 2 de la loi sur la
@@ -174,7 +174,8 @@ Il y a deux sessions d'examen par année, l'une au printemps et l'autre en
 automne.
 1
 
-L'examen écrit a lieu dans les premières quinzaines de mai et de novembre.
+L'examen écrit est informatisé et a lieu dans les premières quinzaines de
+mai et de novembre. *
 2
 
 3
@@ -196,16 +197,16 @@ Est seul admis à l'examen le stagiaire titulaire d'une licence ou d'un
 master en droit délivrés par une université suisse, ou d'un diplôme équivalent au sens de l'article 7 alinéa 1 lettre a de la loi fédérale sur la libre circulation des avocats. *
 1bis
 
-Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 1er avril pour la session de printemps et le 1 er octobre
-pour la session d'automne.
+Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 15 mars pour la session de printemps et le 15 septembre pour la session d'automne. *
 2
 
 Elles ne sont admises que moyennant vérification que les conditions sont
-remplies sur le vu des attestations de stages de l'article 6 et versement
-d'un émolument de 1'800 francs pour l'organisation des épreuves écrites et
-orales; en cas d'échec à l'examen écrit, la moitié de l'émolument d'inscription est restituée au candidat. *
+remplies sur le vu des attestations de stages de l'article 6 et versement de
+l'émolument suivant: *
 3
 
+a) * 900 francs pour les épreuves écrites;
+b) * 900 francs pour les épreuves orales.
 La délivrance du brevet donne par ailleurs droit à la perception d'un émolument de 160 francs. *
 4
 
@@ -230,18 +231,13 @@ b) Rémunération
 Les membres de la commission d'examen perçoivent les indemnités suivantes: *
 1
 
-a) *
-b) *
-c) *
-d) *
+a) * 300 francs pour la préparation des thèmes;
+b) * 150 francs par candidat, pour la correction des épreuves écrites;
+c) * 300 francs par candidat, pour les épreuves orales;
 4
 
-300 francs pour la préparation des thèmes;
-150 francs par candidat, pour la correction des épreuves écrites;
-300 francs par candidat, pour les épreuves orales;
-150 francs pour la surveillance des épreuves écrites.
-
 177.101
+d) * 150 francs pour la surveillance des épreuves écrites.
 Pour le surplus, l'arrêté sur les indemnités de commissions est applicable. *
 2
 
@@ -308,15 +304,21 @@ b) Epreuves écrites
 
 Le candidat a quatre heures à sa disposition pour chaque épreuve écrite.
 
+5
+
+177.101
 Chaque épreuve se déroule sans interruption, sous la surveillance d'un
 membre de la commission.
 2
 
-5
-
-177.101
-Le candidat dispose des textes légaux ainsi que de la documentation remise officiellement.
+Il est mis à disposition de chaque candidat une donnée d’examen sur un
+support papier ainsi qu’un accès informatique limité aux législations fédérale et cantonale. *
 3
+
+Le candidat qui influe ou tente d'influer de manière illicite sur le résultat
+des examens, notamment en utilisant des moyens non autorisés, est exclu
+de la session et considéré comme y ayant échoué. *
+4
 
 Art. 17
 
@@ -371,6 +373,9 @@ Le candidat a réussi l'examen écrit si la moyenne de ses notes aux
 épreuves écrites atteint 4 et s'il n'a pas obtenu deux notes inférieures à 4.
 1
 
+6
+
+177.101
 Art. 20
 
 b) Résultat final
@@ -382,14 +387,10 @@ orales ensemble:
 1
 
 a)
-6
-
-trois fois la note 3.5 ou une note plus faible;
-
-177.101
 b)
 c)
 
+trois fois la note 3.5 ou une note plus faible;
 deux fois la note 2.5 ou une note plus faible;
 une fois la note 1.
 
@@ -543,6 +544,13 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur en même temps que la loi.
 
+T1 Disposition transitoire de la modification du 16 octobre
+2019 *
+Art. T1-1 *
+Le présent acte législatif produit ses effets la première fois pour tous les
+candidats inscrits à la session d'examen du printemps 2020.
+1
+
 9
 
 177.101
@@ -620,6 +628,15 @@ Art. 2 al. 2, a)
 18.06.2014
 18.06.2014
 13.04.2016
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
 
 01.03.2014
 01.03.2014
@@ -633,6 +650,15 @@ Art. 2 al. 2, a)
 01.01.2015
 01.01.2015
 01.01.2017
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
 
 Art. 2 al. 2, b)
 Art. 2 al. 2, c)
@@ -646,6 +672,15 @@ Art. 10 al. 4
 Art. 23 al. 2, b)
 Art. 23 al. 2, c)
 Art. 25 al. 1, a)
+Art. 9 al. 2
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10 al. 3, a)
+Art. 10 al. 3, b)
+Art. 16 al. 3
+Art. 16 al. 4
+Titre T1
+Art. T1-1
 
 première
 version
@@ -675,6 +710,15 @@ modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
 
 10
 
@@ -702,6 +746,15 @@ BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 17/2016
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
 
 177.101
 
@@ -735,9 +788,14 @@ Art. 2 al. 2, c)
 Art. 2 al. 2, d)
 Art. 3 al. 1
 Art. 4 al. 1
+Art. 9 al. 2
 Art. 10 al. 1bis
+Art. 10 al. 2
 Art. 10 al. 3
 Art. 10 al. 3
+Art. 10 al. 3
+Art. 10 al. 3, a)
+Art. 10 al. 3, b)
 Art. 10 al. 4
 Art. 12 al. 1
 Art. 12 al. 1, a)
@@ -745,6 +803,8 @@ Art. 12 al. 1, b)
 Art. 12 al. 1, c)
 Art. 12 al. 1, d)
 Art. 12 al. 2
+Art. 16 al. 3
+Art. 16 al. 4
 Art. 17 al. 3
 Art. 22 al. 1
 Art. 23 al. 2, b)
@@ -756,9 +816,14 @@ Art. 25
 04.12.2013
 04.12.2013
 04.12.2013
+16.10.2019
 15.11.2006
+16.10.2019
 07.09.2005
 18.06.2014
+16.10.2019
+16.10.2019
+16.10.2019
 18.06.2014
 07.09.2005
 07.09.2005
@@ -766,6 +831,8 @@ Art. 25
 07.09.2005
 07.09.2005
 07.09.2005
+16.10.2019
+16.10.2019
 04.12.2013
 04.12.2013
 18.06.2014
@@ -777,9 +844,14 @@ Art. 25
 01.03.2014
 01.03.2014
 01.03.2014
+01.12.2019
 01.01.2007
+01.12.2019
 01.01.2006
 01.01.2015
+01.12.2019
+01.12.2019
+01.12.2019
 01.01.2015
 01.01.2006
 01.01.2006
@@ -787,6 +859,8 @@ Art. 25
 01.01.2006
 01.01.2006
 01.01.2006
+01.12.2019
+01.12.2019
 01.03.2014
 01.03.2014
 01.01.2015
@@ -794,10 +868,16 @@ Art. 25
 01.01.2012
 
 Art. 25 al. 1, a)
+Titre T1
+Art. T1-1
 
 13.04.2016
+16.10.2019
+16.10.2019
 
 01.01.2017
+01.12.2019
+01.12.2019
 
 Modification
 
@@ -814,6 +894,13 @@ modifié
 abrogé
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -821,7 +908,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
+introduit
 modifié
 introduit
 abrogé
@@ -831,6 +918,8 @@ abrogé
 révisé
 totalement
 modifié
+introduit
+introduit
 
 BO/Abl. 19/2002
 BO/Abl. 47/2006
@@ -841,9 +930,14 @@ BO/Abl. 9/2014
 BO/Abl. 9/2014
 BO/Abl. 9/2014
 BO/Abl. 9/2014
+RO/AGS 2019-089
 BO/Abl. 47/2006
+RO/AGS 2019-089
 BO/Abl. 46/2005
 BO/Abl. 26/2014
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
 BO/Abl. 26/2014
 BO/Abl. 46/2005
 BO/Abl. 46/2005
@@ -851,11 +945,15 @@ BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
+RO/AGS 2019-089
+RO/AGS 2019-089
 BO/Abl. 9/2014
 BO/Abl. 9/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 19/2012
 BO/Abl. 17/2016
+RO/AGS 2019-089
+RO/AGS 2019-089
 
 11

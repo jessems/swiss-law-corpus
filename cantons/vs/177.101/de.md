@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/182050/de"
+version: "2019-12-01"
+source: "https://www.lexfind.ch/tolv/182051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend das Gesetz über den Anwaltsberuf
 (RAnwG)
-vom 20.02.2002 (Stand 01.01.2017)
+vom 20.02.2002 (Stand 01.12.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 4 Absatz 2, 9, 13 Absatz 7, 15 und 23 Absatz 2 des
@@ -181,7 +181,7 @@ Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling, die
 andere im Herbst.
 1
 
-Die schriftliche Prüfung findet in der ersten Hälfte des Monats Mai beziehungsweise November statt.
+Die schriftliche Prüfung ist computergestützt und findet in der ersten Hälf te des Monats Mai beziehungsweise November statt. *
 2
 
 Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission festgelegt; die Kandidaten werden mindestens eine Woche im Voraus
@@ -200,13 +200,16 @@ Sinne von Artikel 7 des Bundesgesetztes über die Freizügigkeit der Anwältinne
 1bis
 
 Zulassungsgesuche sind schriftlich an das Departement zu richten, für die
-Frühjahrsession bis spätestens 1. April, für die Herbstsession bis spätestens 1. Oktober.
+Frühjahrsession bis spätestens 15. März, für die Herbstsession bis spätestens 15. September. *
 2
 
-Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde,
-dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen gemäss Artikel 6 erfüllt sind und eine Gebühr von 1'800 Franken für die Orga nisation der mündlichen und schriftlichen Prüfungen bezahlt ist; bei Nichtbestehen der schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr zurückerstattet. *
+Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde,
+dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im
+Sinne von Artikel 6 erfüllt sind und die folgende Gebühr gezahlt wurde: *
 3
 
+a) * 900 Franken für die schriftlichen Prüfungen;
+b) * 900 Franken für die mündlichen Prüfungen.
 Die Erteilung des Diploms berechtigt andererseits zur Erhebung einer Gebühr von 160 Franken. *
 4
 
@@ -313,9 +316,15 @@ Jede Prüfung erfolgt ohne Unterbrechung, unter Aufsicht eines Mitgliedes
 der Kommission.
 2
 
-Die Gesetzestexte und die Unterlagen werden dem Kandidaten offiziell
-zur Verfügung gestellt.
+Jedem Kandidaten werden Prüfungsunterlagen auf Papier sowie einen
+eingeschränkten Internetzugang zur eidgenössischen und kantonalen Gesetzgebung zur Verfügung gestellt. *
 3
+
+Der Kandidat, der die Ergebnisse der Prüfungen widerrechtlich beeinflusst
+oder zu beeinflussen versucht, insbesondere durch den Einsatz unbefugter
+Mittel, wird von der Session ausgeschlossen und seine Prüfungen gelten
+als nicht bestanden. *
+4
 
 Art. 17
 
@@ -328,13 +337,13 @@ nacheinander befragt.
 Zur Vorbereitung des Plädoyers stehen dem Kandidaten sechs auf einander folgende Stunden in Klausur zur Verfügung.
 2
 
-3
-
 6
+
+177.101
+3
 
 …*
 
-177.101
 Art. 18
 
 Bewertung der Prüfungen
@@ -537,11 +546,18 @@ Der Kandidat, der sein Praktikum vor dem Inkrafttreten dieses Reglements begonne
 Art. 28
 1
 
-10
-
 Inkrafttreten
 
 Dieses Reglement tritt gleichzeitig mit dem Gesetz in Kraft.
+
+T1 Übergangsbestimmung der Änderung vom 16. Oktober
+2019 *
+Art. T1-1 *
+Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die
+Prüfungssession im Frühling 2020 eingeschrieben sind.
+1
+
+10
 
 177.101
 
@@ -572,6 +588,15 @@ Beschluss
 18.06.2014
 18.06.2014
 13.04.2016
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
 
 Inkrafttreten
 01.06.2002
@@ -599,6 +624,15 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2017
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
+01.12.2019
 
 Element
 Erlass
@@ -626,6 +660,15 @@ Art. 10 Abs. 4
 Art. 23 Abs. 2, b)
 Art. 23 Abs. 2, c)
 Art. 25 Abs. 1, a)
+Art. 9 Abs. 2
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 3, a)
+Art. 10 Abs. 3, b)
+Art. 16 Abs. 3
+Art. 16 Abs. 4
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -653,6 +696,15 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 19/2002
@@ -680,6 +732,15 @@ BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 17/2016
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
 
 11
 
@@ -696,9 +757,14 @@ Art. 2 Abs. 2, c)
 Art. 2 Abs. 2, d)
 Art. 3 Abs. 1
 Art. 4 Abs. 1
+Art. 9 Abs. 2
 Art. 10 Abs. 1bis
+Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10 Abs. 3
+Art. 10 Abs. 3
+Art. 10 Abs. 3, a)
+Art. 10 Abs. 3, b)
 Art. 10 Abs. 4
 Art. 12 Abs. 1
 Art. 12 Abs. 1, a)
@@ -706,12 +772,16 @@ Art. 12 Abs. 1, b)
 Art. 12 Abs. 1, c)
 Art. 12 Abs. 1, d)
 Art. 12 Abs. 2
+Art. 16 Abs. 3
+Art. 16 Abs. 4
 Art. 17 Abs. 3
 Art. 22 Abs. 1
 Art. 23 Abs. 2, b)
 Art. 23 Abs. 2, c)
 Art. 25
 Art. 25 Abs. 1, a)
+Titel T1
+Art. T1-1
 
 12
 
@@ -725,9 +795,14 @@ Beschluss
 04.12.2013
 04.12.2013
 04.12.2013
+16.10.2019
 15.11.2006
+16.10.2019
 07.09.2005
 18.06.2014
+16.10.2019
+16.10.2019
+16.10.2019
 18.06.2014
 07.09.2005
 07.09.2005
@@ -735,12 +810,16 @@ Beschluss
 07.09.2005
 07.09.2005
 07.09.2005
+16.10.2019
+16.10.2019
 04.12.2013
 04.12.2013
 18.06.2014
 18.06.2014
 18.04.2012
 13.04.2016
+16.10.2019
+16.10.2019
 
 Inkrafttreten
 01.06.2002
@@ -752,9 +831,14 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.03.2014
+01.12.2019
 01.01.2007
+01.12.2019
 01.01.2006
 01.01.2015
+01.12.2019
+01.12.2019
+01.12.2019
 01.01.2015
 01.01.2006
 01.01.2006
@@ -762,12 +846,16 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
+01.12.2019
+01.12.2019
 01.03.2014
 01.03.2014
 01.01.2015
 01.01.2015
 01.01.2012
 01.01.2017
+01.12.2019
+01.12.2019
 
 Änderung
 Erstfassung
@@ -779,6 +867,13 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -786,7 +881,7 @@ geändert
 geändert
 geändert
 geändert
-geändert
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -795,6 +890,8 @@ geändert
 aufgehoben
 totalrevidiert
 geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 19/2002
@@ -806,9 +903,14 @@ BO/Abl. 9/2014
 BO/Abl. 9/2014
 BO/Abl. 9/2014
 BO/Abl. 9/2014
+RO/AGS 2019-089
 BO/Abl. 47/2006
+RO/AGS 2019-089
 BO/Abl. 46/2005
 BO/Abl. 26/2014
+RO/AGS 2019-089
+RO/AGS 2019-089
+RO/AGS 2019-089
 BO/Abl. 26/2014
 BO/Abl. 46/2005
 BO/Abl. 46/2005
@@ -816,9 +918,13 @@ BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
+RO/AGS 2019-089
+RO/AGS 2019-089
 BO/Abl. 9/2014
 BO/Abl. 9/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 19/2012
 BO/Abl. 17/2016
+RO/AGS 2019-089
+RO/AGS 2019-089
