@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.200"
 title: "Heilmittelverordnung"
 lang: "fr"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/812.200/versions/2421/show_as_json"
+version: "2019-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/812.200/versions/2567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur les produits thérapeutiques
 
-du 04.03.2009 (état 01.05.2018)
+du 04.03.2009 (état 01.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -116,6 +116,30 @@ ordonne:
 ###### Art. 11 Service de garde
 
 <sup>1</sup> Le nom, l'adresse et le moyen d'atteindre la pharmacie de service doivent être affichés par toutes les pharmacies publiques participant au même service de garde.
+
+###### Art. 11a \* Domaine d'activité
+
+<sup>1</sup> Seuls les pharmaciens titulaires d'un certificat de formation complémentaire en prise de sang et vaccination délivré par la Foederatio Pharmaceutica Helvetiae (FPH), ou un certificat jugé équivalent, sont habilités à vacciner et à effectuer des prises de sang.
+
+<sup>2</sup> Les pharmaciens sont habilités à prélever du sang provenant uniquement du système vasculaire capillaire par piqûre transcutanée.
+
+<sup>3</sup> Les pharmaciens sont habilités à effectuer certaines vaccinations qui sont définies par le département au moyen de directives.
+
+<sup>4</sup> Conditions à la vaccination:
+
+- a) la pharmacie doit être équipée d'un local approprié à l'activité de vaccination, disposant d'une isolation phonique et optique et dans lequel de strictes conditions d'hygiène sont observées;
+- b) un processus adéquat à suivre en cas de situation d'urgence est intégré dans le système d'assurance de qualité de la pharmacie;
+- c) l'assurance responsabilité civile de la pharmacie doit couvrir le risque lié aux activités de vaccination.
+
+<sup>5</sup> Le prélèvement sanguin et la vaccination ne peuvent être réalisés que sur des patients agés d'au moins 16 ans et ne présentant pas de risque particulier.
+
+<sup>6</sup> Les pharmaciens ne sont habilités à pratiquer des analyses qu'à des fins de promotion de la santé et de prévention des maladies.
+
+<sup>7</sup> A la suite d'une analyse en pharmacie, les pharmaciens ne sont ni habilités à poser des diagnostiques ni à remettre un éventuel traitement médicamenteux y relatifs. Les résultats de l'analyse sont communiqués au patient avec un conseil adéquat. Sur demande du patient, le pharmacien communique les résultats au médecin désigné.
+
+<sup>8</sup> Seuls les pharmaciens dont les analyses satisfont aux critères de qualité posés par la loi sur l'assurance-maladie (LAMal) et ses ordonnances sont habilités à effectuer des analyses.
+
+<sup>9</sup> Les pharmaciens doivent assurer et garantir la documentation de l'acte effectué et du résultat, afin de permettre, en cas de besoin, sa traçabilité et la communication fiable du résultat aux autres professionnels de la santé.
 
 ## 3.3 Pharmacies des institutions
 
@@ -393,10 +417,12 @@ RCV BO/Abl. 17/2009
 |---|---|---|---|---|
 | 04.03.2009 | 01.07.2009 | Acte législatif | première version | BO/Abl. 17/2009 |
 | 21.03.2018 | 01.05.2018 | Art. 36a | introduit | BO/Abl. 13/2018 |
+| 09.10.2019 | 01.12.2019 | Art. 11a | introduit | RO/AGS 2019-087 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 04.03.2009 | 01.07.2009 | première version | BO/Abl. 17/2009 |
+| Art. 11a | 09.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-087 |
 | Art. 36a | 21.03.2018 | 01.05.2018 | introduit | BO/Abl. 13/2018 |
