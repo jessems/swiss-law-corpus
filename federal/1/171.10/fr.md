@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2018-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20181126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20181126-fr-pdf-a.pdf"
+version: "2019-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20191202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20191202-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
