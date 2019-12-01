@@ -5,149 +5,82 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/229"
 title: "Bundesgesetz vom 22. Dezember 1999 über die Mitwirkung der Kantone an der Aussenpolitik des Bundes (BGMK)"
 short: "BGMK"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/229/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-229-20000701-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/229/20191202/de/xml/fedlex-data-admin-ch-eli-cc-2000-229-20191202-de-xml-2.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Mitwirkung der Kantone an der
-Aussenpolitik des Bundes
-
 138.1
+
+Bundesgesetz*<br>*über die Mitwirkung der Kantone an der <br>Aussenpolitik des Bundes
 
 (BGMK)
-vom 22. Dezember 1999 (Stand am 20. Juni 2000)
+
+vom 22. Dezember 1999 (Stand am 2. Dezember 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 15. Dezember 19972,
+
+gestützt auf Artikel 173 Absatz 2 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 15. Dezember 1997[^2],
+
 beschliesst:
 
-Art. 1
-Grundsatz
-Die Kantone wirken an der Vorbereitung aussenpolitischer Entscheide mit, die ihre
-Zuständigkeiten betreffen oder ihre wesentlichen Interessen berühren.
-2
-Wesentliche Interessen der Kantone sind namentlich dann berührt, wenn die
-Aussenpolitik des Bundes wichtige Vollzugsaufgaben der Kantone betrifft.
-3
-Die Mitwirkung der Kantone darf die aussenpolitische Handlungsfähigkeit des
-Bundes nicht beeinträchtigen.
-1
+###### Art. 1 Grundsatz
 
-Art. 2
-Zweck der Mitwirkung
+<sup>1</sup> Die Kantone wirken an der Vorbereitung aussenpolitischer Entscheide mit, die ihre Zuständigkeiten betreffen oder ihre wesentlichen Interessen berühren.
+
+<sup>2</sup> Wesentliche Interessen der Kantone sind namentlich dann berührt, wenn die Aussenpolitik des Bundes wichtige Vollzugsaufgaben der Kantone betrifft.
+
+<sup>3</sup> Die Mitwirkung der Kantone darf die aussenpolitische Handlungsfähigkeit des Bundes nicht beeinträchtigen.
+
+###### Art. 2 Zweck der Mitwirkung
+
 Die Mitwirkung der Kantone an der Aussenpolitik des Bundes soll:
-a.
 
-gewährleisten, dass die Interessen der Kantone bei der Vorbereitung und
-Umsetzung aussenpolitischer Entscheide des Bundes berücksichtigt werden;
+- a. gewährleisten, dass die Interessen der Kantone bei der Vorbereitung und Umsetzung aussenpolitischer Entscheide des Bundes berücksichtigt werden;
+- b.[^3] dazu beitragen, die Zuständigkeiten der Kantone beim Abschluss, bei der Änderung und bei der Kündigung völkerrechtlicher Verträge nach Möglichkeit zu wahren;
+- c. die Aussenpolitik des Bundes innenpolitisch abstützen.
 
-b.
+###### Art. 3 Information der Kantone
 
-dazu beitragen, die Zuständigkeiten der Kantone beim Abschluss völkerrechtlicher Verträge nach Möglichkeit zu wahren;
+<sup>1</sup> Grundlage der Mitwirkung ist die gegenseitige Information.
 
-c.
+<sup>2</sup> Der Bund informiert die Kantone rechtzeitig und umfassend über aussenpolitische Vorhaben, die Zuständigkeiten der Kantone betreffen oder deren wesentliche Interessen berühren.
 
-die Aussenpolitik des Bundes innenpolitisch abstützen.
+<sup>3</sup> Die Information über die Aussenpolitik des Bundes ist so zu gestalten, dass sie es den Kantonen erleichtert, ihren Beitrag an die bessere innenpolitische Abstützung der Aussenpolitik des Bundes zu leisten.
 
-Art. 3
-1
+###### Art. 4 Anhörung der Kantone
 
-Information der Kantone
+<sup>1</sup> Bei der Vorbereitung aussenpolitischer Entscheide, die Zuständigkeiten der Kantone betreffen oder deren wesentliche Interessen berühren, hört der Bund die Kantone an, soweit sie dies verlangen. Er kann sie auch von sich aus anhören.
 
-Grundlage der Mitwirkung ist die gegenseitige Information.
+<sup>2</sup> Bevor der Bund Verhandlungen aufnimmt, hört er die Kantone in der Regel an. Die Anhörung ergänzt das Vernehmlassungsverfahren zu völkerrechtlichen Verträgen.
 
-2
+<sup>3</sup> Der Bundesrat berücksichtigt die Stellungnahmen der Kantone. Sind die Zuständigkeiten der Kantone betroffen, so kommt deren Stellungnahmen besonderes Gewicht zu; weicht der Bundesrat von den Stellungnahmen der Kantone ab, so teilt er ihnen die massgeblichen Gründe mit.
 
-Der Bund informiert die Kantone rechtzeitig und umfassend über aussenpolitische
-Vorhaben, die Zuständigkeiten der Kantone betreffen oder deren wesentliche Interessen berühren.
+###### Art. 5 Mitwirkung bei der Vorbereitung von Verhandlungsmandaten und bei Verhandlungen
 
-3
+<sup>1</sup> Betreffen aussenpolitische Vorhaben die Zuständigkeiten der Kantone, so zieht der Bund für die Vorbereitung der Verhandlungsmandate und in der Regel auch für die Verhandlungen Vertreterinnen und Vertreter der Kantone bei.
 
-Die Information über die Aussenpolitik des Bundes ist so zu gestalten, dass sie es
-den Kantonen erleichtert, ihren Beitrag an die bessere innenpolitische Abstützung
-der Aussenpolitik des Bundes zu leisten.
+<sup>2</sup> Er kann dies auch dann tun, wenn die Zuständigkeiten der Kantone nicht betroffen sind.
 
-AS 2000 1477
-SR 101
-BBl 1998 1163
+<sup>3</sup> Die Vertreterinnen und Vertreter werden von den Kantonen vorgeschlagen und vom Bund bestimmt.
 
-1
-2
-
-1
-
-138.1
-
-Art. 4
-
-Bund und Kantone
-
-Anhörung der Kantone
-
-1
-
-Bei der Vorbereitung aussenpolitischer Entscheide, die Zuständigkeiten der Kantone betreffen oder deren wesentliche Interessen berühren, hört der Bund die Kantone an, soweit sie dies verlangen. Er kann sie auch von sich aus anhören.
-
-2
-
-Bevor der Bund Verhandlungen aufnimmt, hört er die Kantone in der Regel an.
-Die Anhörung ergänzt das Vernehmlassungsverfahren zu völkerrechtlichen Verträgen.
-
-3
-
-Der Bundesrat berücksichtigt die Stellungnahmen der Kantone. Sind die Zuständigkeiten der Kantone betroffen, so kommt deren Stellungnahmen besonderes
-Gewicht zu; weicht der Bundesrat von den Stellungnahmen der Kantone ab, so teilt
-er ihnen die massgeblichen Gründe mit.
-Art. 5
-
-Mitwirkung bei der Vorbereitung von Verhandlungsmandaten und
-bei Verhandlungen
-
-1
-
-Betreffen aussenpolitische Vorhaben die Zuständigkeiten der Kantone, so zieht der
-Bund für die Vorbereitung der Verhandlungsmandate und in der Regel auch für die
-Verhandlungen Vertreterinnen und Vertreter der Kantone bei.
-
-2
-
-Er kann dies auch dann tun, wenn die Zuständigkeiten der Kantone nicht betroffen
-sind.
-
-3
-
-Die Vertreterinnen und Vertreter werden von den Kantonen vorgeschlagen und
-vom Bund bestimmt.
-Art. 6
-
-Vertraulichkeit der Informationen
+###### Art. 6 Vertraulichkeit der Informationen
 
 Die vertrauliche Behandlung der Informationen muss gewährleistet sein.
-Art. 7
 
-Mitwirkung bei der Umsetzung internationalen Rechts
+###### Art. 7 Mitwirkung bei der Umsetzung internationalen Rechts
 
-Soweit die Umsetzung des internationalen Rechts den Kantonen obliegt, sind diese
-verpflichtet, die erforderlichen Anpassungen rechtzeitig vorzunehmen.
-Art. 8
+Soweit die Umsetzung des internationalen Rechts den Kantonen obliegt, sind diese verpflichtet, die erforderlichen Anpassungen rechtzeitig vorzunehmen.
 
-Referendum und Inkrafttreten
+###### Art. 8 Referendum und Inkrafttreten
 
-1
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Dieses Gesetz untersteht dem fakultativen Referendum.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-2
+Datum des Inkrafttretens: 1. Juli 2000[^4]
 
-Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Juli 2000 3
-
-3
-
-2
-
-BRB vom 24. Mai 2000 (AS 2000 1479).
+[^1]: SR 101
+[^2]: BBl 1998 1163
+[^3]: Fassung gemäss Ziff. I 3 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^4]: BRB vom 24. Mai 2000 (AS 2000 1479).

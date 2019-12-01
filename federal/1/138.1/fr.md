@@ -5,130 +5,82 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/229"
 title: "Loi fédérale du 22 décembre 1999 sur la participation des cantons à la politique extérieure de la Confédération (LFPC)"
 short: "LFPC"
 lang: "fr"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/229/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-229-20000701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/229/20191202/fr/xml/fedlex-data-admin-ch-eli-cc-2000-229-20191202-fr-xml-2.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la participation des cantons à la politique
-extérieure de la Confédération
-
 138.1
+
+Loi fédérale<br>sur la participation des cantons à la politique<br>extérieure de la Confédération
 
 (LFPC)
-du 22 décembre 1999 (Etat le 20 juin 2000)
+
+du 22 décembre 1999 (Etat le 2 décembre 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 173, al. 2, de la Constitution fédérale1,
-vu le message du Conseil fédéral du 15 décembre 19972,
+
+vu l’art. 173, al. 2, de la Constitution fédérale[^1],<br>vu le message du Conseil fédéral du 15 décembre 1997[^2],
+
 arrête:
 
-Art. 1
+###### Art. 1 Principe
 
-Principe
+<sup>1</sup> Les cantons sont associés à la préparation des décisions relevant de la politique extérieure qui affectent leurs compétences ou leurs intérêts essentiels.
 
-1 Les cantons sont associés à la préparation des décisions relevant de la politique
+<sup>2</sup> Les intérêts essentiels des cantons sont affectés notamment lorsque la politique extérieure de la Confédération touche d’importantes tâches d’exécution des cantons.
 
-extérieure qui affectent leurs compétences ou leurs intérêts essentiels.
-2 Les intérêts essentiels des cantons sont affectés notamment lorsque la politique
+<sup>3</sup> La participation des cantons ne doit pas entraver la capacité d’action de la Confédération en matière de politique extérieure.
 
-extérieure de la Confédération touche d’importantes tâches d’exécution des cantons.
-3 La participation des cantons ne doit pas entraver la capacité d’action de la Confé-
-
-dération en matière de politique extérieure.
-Art. 2
-
-But
+###### Art. 2 But
 
 La participation des cantons à la politique extérieure de la Confédération vise à:
-a.
 
-garantir la prise en considération des intérêts des cantons lors de la préparation et de la mise en œuvre des décisions de la Confédération en matière de
-politique extérieure;
+- a. garantir la prise en considération des intérêts des cantons lors de la préparation et de la mise en œuvre des décisions de la Confédération en matière de politique extérieure;
+- b.[^3] contribuer dans la mesure du possible à sauvegarder, lors de la conclusion, de la modification ou de la dénonciation de traités internationaux, les compétences des cantons;
+- c. soutenir la politique extérieure de la Confédération sur le plan interne.
 
-b.
+###### Art. 3 Information des cantons
 
-contribuer dans la mesure du possible à sauvegarder, lors de la conclusion
-de traités internationaux, les compétences des cantons;
+<sup>1</sup> La participation des cantons à la politique extérieure de la Confédération est fondée sur l’échange réciproque d’informations.
 
-c.
+<sup>2</sup> La Confédération informe les cantons à temps et de manière détaillée des projets de politique extérieure qui affectent leurs compétences ou leurs intérêts essentiels.
 
-soutenir la politique extérieure de la Confédération sur le plan interne.
+<sup>3</sup> L’information sur la politique extérieure de la Confédération doit être conçue de telle manière qu’elle aide les cantons à donner à la politique extérieure de la Confédération une meilleure assise dans la politique intérieure.
 
-Art. 3
+###### Art. 4 Consultation des cantons
 
-Information des cantons
+<sup>1</sup> Lors de la préparation de décisions de politique extérieure qui affectent leurs compétences ou leurs intérêts essentiels, la Confédération consulte les cantons qui en font la demande. Elle peut également les consulter de sa propre initiative.
 
-1 La participation des cantons à la politique extérieure de la Confédération est fon-
+<sup>2</sup> En règle générale, elle consulte les cantons avant d’entamer des négociations. La consultation complète la procédure de consultation en matière de traités internationaux.
 
-dée sur l’échange réciproque d’informations.
-2 La Confédération informe les cantons à temps et de manière détaillée des projets de
+<sup>3</sup> Le Conseil fédéral tient compte des prises de position des cantons. Dans les domaines affectant les compétences des cantons, ces prises de position revêtent un poids particulier; lorsque le Conseil fédéral s’écarte des prises de position des cantons, il leur en communique les raisons essentielles.
 
-politique extérieure qui affectent leurs compétences ou leurs intérêts essentiels.
+###### Art. 5 Participation des cantons à la préparation des mandats de négociation et aux négociations
 
-RO 2000 1477
-RS 101
-FF 1998 953
+<sup>1</sup> Si les compétences des cantons sont affectées, la Confédération associe des représentants des cantons à la préparation des mandats de négociation ainsi que, en règle générale, aux négociations.
 
-1
-2
+<sup>2</sup> Elle peut le faire si les compétences des cantons ne sont pas affectées.
 
-1
+<sup>3</sup> Les cantons proposent leurs représentants; ceux-ci sont nommés par la Confédération.
 
-138.1
-
-Confédération et cantons
-
-3 L’information sur la politique extérieure de la Confédération doit être conçue de
-
-telle manière qu’elle aide les cantons à donner à la politique extérieure de la Confédération une meilleure assise dans la politique intérieure.
-Art. 4
-
-Consultation des cantons
-
-1 Lors de la préparation de décisions de politique extérieure qui affectent leurs com-
-
-pétences ou leurs intérêts essentiels, la Confédération consulte les cantons qui en
-font la demande. Elle peut également les consulter de sa propre initiative.
-2 En règle générale, elle consulte les cantons avant d’entamer des négociations. La
-consultation complète la procédure de consultation en matière de traités internationaux.
-3 Le Conseil fédéral tient compte des prises de position des cantons. Dans les domaines affectant les compétences des cantons, ces prises de position revêtent un
-poids particulier; lorsque le Conseil fédéral s’écarte des prises de position des cantons, il leur en communique les raisons essentielles.
-
-Art. 5
-
-Participation des cantons à la préparation des mandats
-de négociation et aux négociations
-
-1 Si les compétences des cantons sont affectées, la Confédération associe des représentants des cantons à la préparation des mandats de négociation ainsi que, en règle
-générale, aux négociations.
-2 Elle peut le faire si les compétences des cantons ne sont pas affectées.
-3 Les cantons proposent leurs représentants; ceux-ci sont nommés par la Confédéra-
-
-tion.
-Art. 6
-
-Confidentialité des informations
+###### Art. 6 Confidentialité des informations
 
 La confidentialité du traitement des informations doit être garantie.
-Art. 7
 
-Adaptations découlant de la mise en œuvre du droit international
+###### Art. 7 Adaptations découlant de la mise en œuvre du droit international
 
-Dans la mesure où la mise en œuvre du droit international leur incombe, les cantons
-sont tenus de procéder à temps aux adaptations nécessaires.
-Art. 8
+Dans la mesure où la mise en œuvre du droit international leur incombe, les cantons sont tenus de procéder à temps aux adaptations nécessaires.
 
-Référendum et entrée en vigueur
+###### Art. 8 Référendum et entrée en vigueur
 
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-Date de l'entrée en vigueur: 1er juillet 20003
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-3
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2000[^4]
 
-2
-
-ACF du 24 mai 2000 (RO 2000 1479)
+[^1]: RS 101
+[^2]: FF 1998 953
+[^3]: Nouvelle teneur selon le ch. I 3 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux , en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
+[^4]: ACF du 24 mai 2000 (RO 2000 1479)
