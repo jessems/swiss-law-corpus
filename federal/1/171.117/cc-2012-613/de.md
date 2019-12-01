@@ -5,348 +5,165 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/613"
 title: "Verordnung der Bundesversammlung vom 28. September 2012 über die Pflege der internationalen Beziehungen des Parlamentes (VPiB)"
 short: "VPiB"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/613/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-613-20121001-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/613/20191202/de/xml/fedlex-data-admin-ch-eli-cc-2012-613-20191202-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung der Bundesversammlung
-über die Pflege der internationalen Beziehungen
-des Parlamentes
-
 171.117
+
+Verordnung der Bundesversammlung<br>über die Pflege der internationalen Beziehungen <br>des Parlamentes
 
 (VPiB)
-vom 28. September 2012 (Stand am 1. Oktober 2012)
+
+vom 28. September 2012 (Stand am 2. Dezember 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 60 des Parlamentsgesetzes vom 13. Dezember 20021,
-nach Einsicht in den Bericht der Aussenpolitischen Kommission des Ständerates
-vom 12. Mai 20112
-und in die Stellungnahme des Bundesrates vom 10. Juni 20113,
+
+gestützt auf Artikel 60 des Parlamentsgesetzes vom 13. Dezember 2002[^1], <br>nach Einsicht in den Bericht der Aussenpolitischen Kommission des Ständerates vom 12. Mai 2011[^2] <br>und in die Stellungnahme des Bundesrates vom 10. Juni 2011[^3],
+
 beschliesst:
-Art. 1
 
-Aussenpolitische Kommissionen
+###### Art. 1 Aussenpolitische Kommissionen
 
-1 Die Aussenpolitischen Kommissionen (APK) sind zuständig für die Pflege der
+<sup>1</sup> Die Aussenpolitischen Kommissionen (APK) sind zuständig für die Pflege der Beziehungen zu Parlamenten anderer Staaten, es sei denn, es wird eine ständige Delegation nach Artikel 4 oder eine nicht ständige Delegation nach Artikel 5 eingesetzt.
 
-Beziehungen zu Parlamenten anderer Staaten, es sei denn, es wird eine ständige
-Delegation nach Artikel 4 oder eine nicht ständige Delegation nach Artikel 5 eingesetzt.
-2 Zur Erfüllung dieser Aufgabe verfügen die APK über einen jährlichen Kredit im
+<sup>2</sup> Zur Erfüllung dieser Aufgabe verfügen die APK über einen jährlichen Kredit im Rahmen des Voranschlages der Bundesversammlung.
 
-Rahmen des Voranschlages der Bundesversammlung.
-3 Für Besuche im Ausland setzen die APK beider Räte nicht ständige Delegationen
+<sup>3</sup> Für Besuche im Ausland setzen die APK beider Räte nicht ständige Delegationen ein. Nicht ständige Delegationen der APK des Nationalrates setzen sich in der Regel aus höchstens acht, nicht ständige Delegationen der APK des Ständerates aus höchstens sechs Kommissionsmitgliedern zusammen. Gemeinsame nicht ständige Delegationen setzen sich in der Regel aus höchstens acht Kommissionsmitgliedern zusammen.
 
-ein. Nicht ständige Delegationen der APK des Nationalrates setzen sich in der Regel
-aus höchstens acht, nicht ständige Delegationen der APK des Ständerates aus höchstens sechs Kommissionsmitgliedern zusammen. Gemeinsame nicht ständige Delegationen setzen sich in der Regel aus höchstens acht Kommissionsmitgliedern zusammen.
-4 Die APK jedes Rates bestimmt die von ihr in nicht ständigen Delegationen ent-
+<sup>4</sup> Die APK jedes Rates bestimmt die von ihr in nicht ständigen Delegationen entsandten Mitglieder. Sie berücksichtigt dabei angemessen die Stärke der Fraktionen.
 
-sandten Mitglieder. Sie berücksichtigt dabei angemessen die Stärke der Fraktionen.
-5 Die APK koordinieren ihre Tätigkeiten zur Pflege der Beziehungen zu Parlamen-
+<sup>5</sup> Die APK koordinieren ihre Tätigkeiten zur Pflege der Beziehungen zu Parlamenten anderer Staaten untereinander und mit den anderen international tätigen Organen der Bundesversammlung.
 
-ten anderer Staaten untereinander und mit den anderen international tätigen Organen
-der Bundesversammlung.
-Art. 2
+###### Art. 2 Ständige Delegationen in internationalen parlamentarischen <br>Versammlungen
 
-Ständige Delegationen in internationalen parlamentarischen
-Versammlungen
+Die Bundesversammlung ist in den folgenden internationalen parlamentarischen Versammlungen durch ständige Delegationen vertreten:
 
-Die Bundesversammlung ist in den folgenden internationalen parlamentarischen
-Versammlungen durch ständige Delegationen vertreten:
-AS 2012 5365
-1
-SR 171.10
-2
-BBl 2011 6443
-3
-Im Bundesblatt nicht veröffentlicht.
+- a. Interparlamentarische Union (IPU);
+- b. Parlamentarische Versammlung des Europarates (PV-ER);
+- c. Parlamentarischer Ausschuss der Europäischen Freihandelsassoziation (PA‑EFTA);
+- d. Internationale Versammlung der Parlamentarier französischer Sprache (APF);
+- e. Parlamentarische Versammlung der Organisation für Sicherheit und Zusammenarbeit in Europa (PV-OSZE);
+- f. Parlamentarische Versammlung des nordatlantischen Verteidigungsbündnisses (PV-NATO).
 
-1
+###### Art. 3 Pflege der Beziehungen mit dem Europäischen Parlament
 
-171.117
+<sup>1</sup> Die Delegation im parlamentarischen Ausschuss der EFTA pflegt auch die Beziehungen mit dem Europäischen Parlament (EFTA/EU-Delegation).
 
-Bundesversammlung
+<sup>2</sup> Die Präsidentinnen oder Präsidenten der APK und der EFTA/EU-Delegation haben das Recht, mit dem Europäischen Parlament Beziehungen zu pflegen.
 
-a.
+<sup>3</sup> Sind die Parlamentsdienste nicht selbst in der Lage, die notwendigen Arbeiten auszuführen, können sie die Direktion für europäische Angelegenheiten[^4] und die Kontaktstelle auf der Schweizer Mission bei der EU in Brüssel beiziehen.
 
-Interparlamentarische Union (IPU);
+<sup>4</sup> Zur Koordination führen die APK beider Räte jährlich eine Aussprache mit der EFTA/EU-Delegation über die Beziehungen mit dem Europäischen Parlament durch.
 
-b.
+<sup>5</sup> Die EFTA/EU-Delegation erstellt zu europapolitischen Fragen, die in der Bundesversammlung behandelt werden, in der Regel einen Mitbericht, soweit sie nicht selbst Berichterstatterin ist.
 
-Parlamentarische Versammlung des Europarates (PV-ER);
-
-c.
-
-Parlamentarischer Ausschuss der Europäischen Freihandelsassoziation
-(PA-EFTA);
-
-d.
-
-Internationale Versammlung der Parlamentarier französischer Sprache
-(APF);
-
-e.
-
-Parlamentarische Versammlung der Organisation für Sicherheit und Zusammenarbeit in Europa (PV-OSZE);
-
-f.
-
-Parlamentarische Versammlung des nordatlantischen Verteidigungsbündnisses (PV-NATO).
-
-Art. 3
-
-Pflege der Beziehungen mit dem Europäischen Parlament
-
-1 Die Delegation im parlamentarischen Ausschuss der EFTA pflegt auch die Bezie-
-
-hungen mit dem Europäischen Parlament (EFTA/EU-Delegation).
-2 Die Präsidentinnen oder Präsidenten der APK und der EFTA/EU-Delegation haben
-
-das Recht, mit dem Europäischen Parlament Beziehungen zu pflegen.
-3 Sind die Parlamentsdienste nicht selbst in der Lage, die notwendigen Arbeiten
-
-auszuführen, können sie das Integrationsbüro EDA/EVD und die Kontaktstelle auf
-der Schweizer Mission bei der EU in Brüssel beiziehen.
-4 Zur Koordination führen die APK beider Räte jährlich eine Aussprache mit der
-EFTA/EU-Delegation über die Beziehungen mit dem Europäischen Parlament
-durch.
-5 Die EFTA/EU-Delegation erstellt zu europapolitischen Fragen, die in der Bundes-
-
-versammlung behandelt werden, in der Regel einen Mitbericht, soweit sie nicht
-selbst Berichterstatterin ist.
-Art. 4
-
-Ständige Delegationen zur Pflege der Beziehungen mit Parlamenten
-der Nachbarländer
+###### Art. 4 Ständige Delegationen zur Pflege der Beziehungen mit Parlamenten der Nachbarländer
 
 Die Bundesversammlung pflegt mit folgenden ständigen Delegationen die Beziehungen zu den Parlamenten der Nachbarländer:
 
-2
+- a. Delegation für die Beziehungen zum Deutschen Bundestag;
+- b. Delegation für die Beziehungen zum österreichischen Parlament;
+- c. Delegation für die Beziehungen zum französischen Parlament;
+- d. Delegation für die Beziehungen zum italienischen Parlament;
+- e. Delegation für die Beziehungen zum Landtag des Fürstentums Liechtenstein.
 
-a.
+###### Art. 5 Nicht ständige Delegationen
 
-Delegation für die Beziehungen zum Deutschen Bundestag;
+<sup>1</sup>
 
-b.
+Die Bundesversammlung kann nicht ständige Delegationen entsenden:
 
-Delegation für die Beziehungen zum österreichischen Parlament;
+- a. in weitere internationale parlamentarische Institutionen und Konferenzen;
+- b. zur Pflege bilateraler Kontakte mit Parlamenten von Drittstaaten.
 
-c.
+<sup>2</sup>
 
-Delegation für die Beziehungen zum französischen Parlament;
+Die nicht ständigen Delegationen werden eingesetzt:
 
-d.
+- a. von der Präsidentin oder dem Präsidenten des jeweiligen Rates, wenn die Delegation aus einem oder zwei Mitgliedern des gleichen Rates besteht;
+- b. von dem jeweiligen Büro, wenn die Delegation aus mehr als zwei Mitgliedern des gleichen Rates besteht;
+- c. von den Präsidentinnen oder Präsidenten der beiden Räte, wenn die Delegation aus höchstens zwei Mitgliedern des National- und des Ständerates besteht.
+- d. von der Koordinationskonferenz, wenn die Delegation aus mehr als zwei Mitgliedern des National- und des Ständerates besteht.
 
-Delegation für die Beziehungen zum italienischen Parlament;
+###### Art. 6 Zusammensetzung der ständigen Delegationen
 
-e.
+<sup>1</sup>
 
-Delegation für die Beziehungen zum Landtag des Fürstentums Liechtenstein.
+Die ständigen Delegationen in internationalen parlamentarischen Versammlungen setzen sich wie folgt zusammen:
 
-Pflege der internationalen Beziehungen des Parlamentes
+- a. *IPU:*aus fünf Mitgliedern des Nationalrates und drei Mitgliedern des Ständerates; ist ein Delegationsmitglied verhindert, so kann die Delegationspräsidentin oder der Delegationspräsident eine Vertretung aus der gleichen Fraktion bestimmen;
+- b. *PV-ER:* aus vier Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates; als Ersatzmitglieder werden vier Mitglieder des Nationalrates und zwei Mitglieder des Ständerates bestimmt;
+- c. *Europäisches Parlament und Parlamentarischer Ausschuss der EFTA:* aus drei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates; als Ersatzmitglieder werden drei Mitglieder des Nationalrates und zwei Mitglieder des Ständerates bestimmt;
+- d. *APF:* aus drei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates; als Ersatzmitglieder werden drei Mitglieder des Nationalrates und zwei Mitglieder des Ständerates bestimmt; die Delegation besteht ausschliesslich aus Parlamentarierinnen und Parlamentariern französischer Sprache;
+- e. *PV-OSZE:* aus drei Mitgliedern des Nationalrates und drei Mitgliedern des Ständerates; als Ersatzmitglieder werden ein Mitglied des Nationalrates und ein Mitglied des Ständerates bestimmt;
+- f. *PV-NATO:* aus zwei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates; als Ersatzmitglieder werden ein Mitglied des Nationalrates und ein Mitglied des Ständerates bestimmt; die Delegation besteht in der Regel aus den Präsidentinnen oder den Präsidenten und den Vizepräsidentinnen oder den Vizepräsidenten der Sicherheitspolitischen Kommissionen beider Räte; als Ersatzmitglieder werden in der Regel die Altpräsidentinnen oder die Altpräsidenten dieser Kommissionen bestimmt.
 
-Art. 5
+<sup>2</sup> Die ständigen Delegationen zur Pflege der Beziehungen mit Parlamenten der Nachbarländer setzen sich zusammen aus drei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates. Als Ersatzmitglieder werden drei Mitglieder des Nationalrates und zwei Mitglieder des Ständerates bestimmt. Bei der Bestellung der Delegationen werden die Sprachkenntnisse der Delegationsmitglieder berücksichtigt.
 
-171.117
+###### Art. 7 Organisation
 
-Nicht ständige Delegationen
+<sup>1</sup> Die Delegationen konstituieren sich selbst. Sie bestimmen für die Dauer von zwei Jahren eine Präsidentin oder einen Präsidenten und eine Vizepräsidentin oder einen Vizepräsidenten.
 
-1 Die Bundesversammlung kann nicht ständige Delegationen entsenden:
+<sup>2</sup> Die Mitglieder der Delegationen nach Artikel 2 Buchstaben b–f können sich nur durch Ersatzmitglieder vertreten lassen.
 
-a.
+<sup>3</sup> Die Delegationen entscheiden mit der Mehrheit der stimmenden Mitglieder.
 
-in weitere internationale parlamentarische Institutionen und Konferenzen;
+###### Art. 8 Aufgaben
 
-b.
+<sup>1</sup> Die ständigen Delegationen in den internationalen parlamentarischen Versammlungen nehmen im Auftrag der Bundesversammlung an den Tätigkeiten dieser Versammlungen teil. Sie halten sich an die Reglemente und die Praxis der jeweiligen internationalen parlamentarischen Versammlung.
 
-zur Pflege bilateraler Kontakte mit Parlamenten von Drittstaaten.
+<sup>2</sup> Die ständigen Delegationen zur Pflege der Beziehungen mit Parlamenten der Nachbarländer treffen sich periodisch und im Rahmen der zur Verfügung stehenden Delegationsmittel mit den Delegationen ihrer Partnerländer.
 
-2 Die nicht ständigen Delegationen werden eingesetzt:
+<sup>3</sup> Sie nehmen Rücksicht auf die in den Parlamenten ihrer Partnerländer geltenden Bestimmungen und auf die übliche Praxis für die Pflege der Beziehungen mit anderen Staaten.
 
-a.
+<sup>4</sup> Die Delegationen nach den Absätzen 1 und 2 koordinieren ihre Aktivitäten mit den APK. Eine gemeinsame Vertretung aller Delegationen diskutiert mindestens einmal jährlich mit den APK wichtige Themen.
 
-von der Präsidentin oder dem Präsidenten des jeweiligen Rates, wenn die
-Delegation aus einem oder zwei Mitgliedern des gleichen Rates besteht;
+<sup>5</sup> In einer jährlichen Konferenz koordinieren die Präsidentinnen und Präsidenten der Delegationen und jene der APK die Tätigkeiten der Delegationen und Kommissionen.
 
-b.
+###### Art. 9 Berichterstattung
 
-von dem jeweiligen Büro, wenn die Delegation aus mehr als zwei Mitgliedern des gleichen Rates besteht;
+<sup>1</sup> Die APK erstatten den Räten mindestens einmal pro Legislaturperiode schriftlich Bericht über die Tätigkeit der Delegationen nach Artikel 1.
 
-c.
+<sup>2</sup> Die ständigen Delegationen in den internationalen parlamentarischen Versammlungen erstatten den Räten jährlich schriftlich Bericht über ihre Tätigkeit. Die Berichte werden von den APK beziehungsweise, für den Bericht der Delegation zur PV-NATO, von den Sicherheitspolitischen Kommissionen der beiden Räte vorberaten.
 
-von den Präsidentinnen oder Präsidenten der beiden Räte, wenn die Delegation aus höchstens zwei Mitgliedern des National- und des Ständerates besteht.
+<sup>3</sup> Die ständigen Delegationen nach Artikel 4, vertreten durch ihre Präsidentin oder ihren Präsidenten, erstatten den Räten mindestens einmal pro Legislaturperiode schriftlich Bericht über ihre Tätigkeit. Die Berichte werden von den APK der beiden Räte vorberaten.
 
-d.
+###### Art. 9a[^5] Öffentliches Register der amtlichen Reisen von Ratsmitgliedern im Ausland
 
-von der Koordinationskonferenz, wenn die Delegation aus mehr als zwei
-Mitgliedern des National- und des Ständerates besteht.
+<sup>1</sup> Die Parlamentsdienste führen ein öffentliches Register über die Reisen von Ratsmitgliedern im Ausland, die sie gestützt auf diese Verordnung zulasten der Rechnung der Bundesversammlung unternehmen.
 
-Art. 6
+<sup>2</sup>
 
-Zusammensetzung der ständigen Delegationen
+Das Register enthält folgende Angaben:
 
-1 Die ständigen Delegationen in internationalen parlamentarischen Versammlungen
+- a. Liste der Reisen jeweils mit Angabe des verantwortlichen Organs, des Grundes, des Zielortes und der Namen der teilnehmenden Ratsmitglieder;
+- b. jährliche Kosten der Reisen pro Organ.
 
-setzen sich wie folgt zusammen:
-a.
+###### Art. 10 Mitgliederbeiträge
 
-IPU: aus fünf Mitgliedern des Nationalrates und drei Mitgliedern des Ständerates; ist ein Delegationsmitglied verhindert, so kann die Delegationspräsidentin oder der Delegationspräsident eine Vertretung aus der gleichen
-Fraktion bestimmen;
+Erfordert die Mitgliedschaft der Schweiz in einer internationalen parlamentarischen Versammlung einen Mitgliederbeitrag, so wird dieser durch den Bund entrichtet.
 
-b.
+###### Art. 11 Mandat beim Europarat
 
-PV-ER: aus vier Mitgliedern des Nationalrates und zwei Mitgliedern des
-Ständerates; als Ersatzmitglieder werden vier Mitglieder des Nationalrates
-und zwei Mitglieder des Ständerates bestimmt;
+Das Mandat der Mitglieder der Delegation bei der Parlamentarischen Versammlung des Europarates beginnt und endet in der Regel mit dem Amtsjahr des Europarates. Für Delegationsmitglieder, die aus der Bundesversammlung ausscheiden, endet das Mandat spätestens am Ende der nächsten Session der Parlamentarischen Versammlung.
 
-c.
+###### Art. 12 Beteiligung an Delegationen des Bundesrates
 
-Europäisches Parlament und Parlamentarischer Ausschuss der EFTA: aus
-drei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates; als
-Ersatzmitglieder werden drei Mitglieder des Nationalrates und zwei Mitglieder des Ständerates bestimmt;
+Ratsmitglieder können von Mitgliedern des Bundesrates zu bilateralen Besuchen und Konferenzen im Inland oder Ausland eingeladen werden. Sie erhalten dafür ein Taggeld. Weitere Kosten gehen zu Lasten des Bundesrates.
 
-d.
+###### Art. 13 Aufhebung bisherigen Rechts
 
-APF: aus drei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates; als Ersatzmitglieder werden drei Mitglieder des Nationalrates und
-zwei Mitglieder des Ständerates bestimmt; die Delegation besteht ausschliesslich aus Parlamentarierinnen und Parlamentariern französischer
-Sprache;
+Die Verordnung vom 3. Oktober 2003[^6] über parlamentarische Delegationen wird aufgehoben.
 
-e.
-
-PV-OSZE: aus drei Mitgliedern des Nationalrates und drei Mitgliedern des
-Ständerates; als Ersatzmitglieder werden ein Mitglied des Nationalrates und
-ein Mitglied des Ständerates bestimmt;
-
-f.
-
-PV-NATO: aus zwei Mitgliedern des Nationalrates und zwei Mitgliedern des
-Ständerates; als Ersatzmitglieder werden ein Mitglied des Nationalrates und
-ein Mitglied des Ständerates bestimmt; die Delegation besteht in der Regel
-aus den Präsidentinnen oder den Präsidenten und den Vizepräsidentinnen
-3
-
-171.117
-
-Bundesversammlung
-
-oder den Vizepräsidenten der Sicherheitspolitischen Kommissionen beider
-Räte; als Ersatzmitglieder werden in der Regel die Altpräsidentinnen oder
-die Altpräsidenten dieser Kommissionen bestimmt.
-2 Die
-
-ständigen Delegationen zur Pflege der Beziehungen mit Parlamenten der
-Nachbarländer setzen sich zusammen aus drei Mitgliedern des Nationalrates und
-zwei Mitgliedern des Ständerates. Als Ersatzmitglieder werden drei Mitglieder des
-Nationalrates und zwei Mitglieder des Ständerates bestimmt. Bei der Bestellung der
-Delegationen werden die Sprachkenntnisse der Delegationsmitglieder berücksichtigt.
-Art. 7
-
-Organisation
-
-1 Die Delegationen konstituieren sich selbst. Sie bestimmen für die Dauer von zwei
-
-Jahren eine Präsidentin oder einen Präsidenten und eine Vizepräsidentin oder einen
-Vizepräsidenten.
-2 Die Mitglieder der Delegationen nach Artikel 2 Buchstaben b–f können sich nur
-
-durch Ersatzmitglieder vertreten lassen.
-3 Die Delegationen entscheiden mit der Mehrheit der stimmenden Mitglieder.
-
-Art. 8
-
-Aufgaben
-
-1 Die ständigen Delegationen in den internationalen parlamentarischen Versamm-
-
-lungen nehmen im Auftrag der Bundesversammlung an den Tätigkeiten dieser
-Versammlungen teil. Sie halten sich an die Reglemente und die Praxis der jeweiligen internationalen parlamentarischen Versammlung.
-2 Die
-
-ständigen Delegationen zur Pflege der Beziehungen mit Parlamenten der
-Nachbarländer treffen sich periodisch und im Rahmen der zur Verfügung stehenden
-Delegationsmittel mit den Delegationen ihrer Partnerländer.
-
-3 Sie nehmen Rücksicht auf die in den Parlamenten ihrer Partnerländer geltenden
-
-Bestimmungen und auf die übliche Praxis für die Pflege der Beziehungen mit anderen Staaten.
-Die Delegationen nach den Absätzen 1 und 2 koordinieren ihre Aktivitäten mit
-den APK. Eine gemeinsame Vertretung aller Delegationen diskutiert mindestens
-einmal jährlich mit den APK wichtige Themen.
-
-4
-
-In einer jährlichen Konferenz koordinieren die Präsidentinnen und Präsidenten der
-Delegationen und jene der APK die Tätigkeiten der Delegationen und Kommissionen.
-
-5
-
-Art. 9
-
-Berichterstattung
-
-1 Die APK erstatten den Räten mindestens einmal pro Legislaturperiode schriftlich
-
-Bericht über die Tätigkeit der Delegationen nach Artikel 1.
-
-4
-
-Pflege der internationalen Beziehungen des Parlamentes
-
-171.117
-
-2 Die
-
-ständigen Delegationen in den internationalen parlamentarischen Versammlungen erstatten den Räten jährlich schriftlich Bericht über ihre Tätigkeit. Die
-Berichte werden von den APK beziehungsweise, für den Bericht der Delegation zur
-PV-NATO, von den Sicherheitspolitischen Kommissionen der beiden Räte vorberaten.
-
-3 Die ständigen Delegationen nach Artikel 4, vertreten durch ihre Präsidentin oder
-
-ihren Präsidenten, erstatten den Räten mindestens einmal pro Legislaturperiode
-schriftlich Bericht über ihre Tätigkeit. Die Berichte werden von den APK der beiden
-Räte vorberaten.
-Art. 10
-
-Mitgliederbeiträge
-
-Erfordert die Mitgliedschaft der Schweiz in einer internationalen parlamentarischen
-Versammlung einen Mitgliederbeitrag, so wird dieser durch den Bund entrichtet.
-Art. 11
-
-Mandat beim Europarat
-
-Das Mandat der Mitglieder der Delegation bei der Parlamentarischen Versammlung
-des Europarates beginnt und endet in der Regel mit dem Amtsjahr des Europarates.
-Für Delegationsmitglieder, die aus der Bundesversammlung ausscheiden, endet das
-Mandat spätestens am Ende der nächsten Session der Parlamentarischen Versammlung.
-Art. 12
-
-Beteiligung an Delegationen des Bundesrates
-
-Ratsmitglieder können von Mitgliedern des Bundesrates zu bilateralen Besuchen
-und Konferenzen im Inland oder Ausland eingeladen werden. Sie erhalten dafür ein
-Taggeld. Weitere Kosten gehen zu Lasten des Bundesrates.
-Art. 13
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 3. Oktober 20034 über parlamentarische Delegationen wird
-aufgehoben.
-Art. 14
-
-Inkrafttreten
+###### Art. 14 Inkrafttreten
 
 Diese Verordnung der Bundesversammlung tritt am 1. Oktober 2012 in Kraft.
 
-4
-
-[AS 2003 3617]
-
-5
-
-171.117
-
-6
-
-Bundesversammlung
+[^1]: SR 171.10
+[^2]: BBl 2011 6443
+[^3]: Im Bundesblatt nicht veröffentlicht.
+[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^5]: Eingefügt durch Ziff. II der V der BVers vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3467; BBl 2017 6797 6865).
+[^6]: [AS 2003 3617]
