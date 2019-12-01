@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 short: "GRN"
 lang: "de"
-version: "2018-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20181126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20181126-de-pdf-a.pdf"
+version: "2019-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20191202/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20191202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Geschäftsreglement des Nationalrates
 171.13
 
 (GRN)
-vom 3. Oktober 2003 (Stand am 26. November 2018)
+vom 3. Oktober 2003 (Stand am 2. Dezember 2019)
 
 Der Nationalrat (N),
 gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
@@ -406,7 +406,8 @@ Verteilung der Sitze
 1 Folgende Sitze werden in sinngemässer Anwendung der Artikel 40 und 41 des
 
 Bundesgesetzes vom 17. Dezember 19767 über die politischen Rechte auf die Fraktionen verteilt:
-a.8 die Gesamtzahl der Sitze in den ständigen Kommissionen nach Artikel 10;
+a.8 die Gesamtzahl der Sitze in den ständigen Kommissionen nach Artikel 10
+Ziffern 1–11;
 abis.9 die Sitze in einzelnen weiteren Kommissionen;
 
 5
@@ -420,8 +421,8 @@ abis.9 die Sitze in einzelnen weiteren Kommissionen;
 Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
 Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
 SR 161.1
-Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010, in Kraft seit
-5. Dez. 2011 (AS 2010 4543; BBl 2010 5977 5983).
+Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit
+2. Dez. 2019 (AS 2018 3473; BBl 2017 6797 6865).
 Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
 

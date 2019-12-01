@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Regolamento del Consiglio nazionale del 3 ottobre 2003 (RCN)"
 short: "RCN"
 lang: "it"
-version: "2018-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20181126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20181126-it-pdf-a.pdf"
+version: "2019-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20191202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20191202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio nazionale
 171.13
 
 (RCN)
-del 3 ottobre 2003 (Stato 26 novembre 2018)
+del 3 ottobre 2003 (Stato 2 dicembre 2019)
 
 Il Consiglio nazionale,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -405,7 +405,7 @@ Ripartizione dei seggi
 1 I seggi seguenti sono ripartiti fra i gruppi parlamentari in applicazione analogica
 
 degli articoli 40 e 41 della legge federale del 17 dicembre 19767 sui diritti politici:
-a.8 numero complessivo dei seggi nelle commissioni permanenti di cui all’articolo 10;
+a.8 numero complessivo dei seggi nelle commissioni permanenti di cui all’articolo 10 numeri 1–11;
 abis.9 seggi in singole altre commissioni;
 b.
 
@@ -436,8 +436,8 @@ di legislatura), in vigore dal 30 nov. 2015 (RU 2015 4485; FF 2015 5737).
 Introdotto dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore
 dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
 RS 161.1
-Nuovo testo giusta il n. I del D del CN del 1° ott. 2010, in vigore dal 5 dic. 2011
-(RU 2010 4543; FF 2010 5241 5247).
+Nuovo testo giusta il n. I del D del CN del 15 giu. 2018, in vigore dal 2 dic. 2019
+(RU 2018 3473; FF 2017 5807 5873).
 Introdotta dal n. I del D del CN del 3 ott. 2008, in vigore dal 2 mar. 2009 (RU 2009 733;
 FF 2008 1583 2665).
 Abrogato dal n. I del D del CN del 3 ott. 2008, con effetto dal 2 mar. 2009 (RU 2009 733;
