@@ -5,1150 +5,624 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordinanza dell'Assemblea federale del 3 ottobre 2003 relativa alla legge sul Parlamento e all'amministrazione parlamentare (Ordinanza sull'amministrazione parlamentare, Oparl)"
 short: "Oparl"
 lang: "it"
-version: "2018-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20181126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20181126-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20191202/it/xml/fedlex-data-admin-ch-eli-cc-2003-512-20191202-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza dell’Assemblea federale
-relativa alla legge sul Parlamento
-e all’amministrazione parlamentare
-
 171.115
+
+Ordinanza dell’Assemblea federale<br>relativa alla legge sul Parlamento<br>e all’amministrazione parlamentare
 
 (Ordinanza sull’amministrazione parlamentare, Oparl)
-del 3 ottobre 2003 (Stato 26 novembre 2018)
+
+del 3 ottobre 2003 (Stato 2 dicembre 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 4 capoverso 1, 5 capoverso 2 e 70 capoverso 1 della legge
-del 13 dicembre 20021 sul Parlamento (LParl);
-visto il rapporto dell’Ufficio del Consiglio degli Stati del 16 maggio 20032;
-visto il parere del Consiglio federale del 6 giugno 20033,
+
+visti gli articoli 4 capoverso 1, 5 capoverso 2 e 70 capoverso 1 della legge<br>del 13 dicembre 2002[^1] sul Parlamento (LParl);<br>visto il rapporto dell’Ufficio del Consiglio degli Stati del 16 maggio 2003[^2];<br>visto il parere del Consiglio federale del 6 giugno 2003[^3],
+
 decreta:
 
-Capitolo 1: Disposizioni d’applicazione della legge sul Parlamento
-Sezione 1: Bollettino ufficiale
-Art. 1
+# Capitolo 1: Disposizioni d’applicazione della legge sul Parlamento
 
-Contenuto
+## Sezione 1: Bollettino ufficiale
 
-1 Il Bollettino ufficiale è pubblicato dai Servizi del Parlamento. Vi sono verbalizzati
+###### Art. 1 Contenuto
 
-integralmente i dibattiti e le decisioni del Consiglio nazionale e del Consiglio degli
-Stati, nonché dell’Assemblea federale plenaria.
-2 Il Bollettino ufficiale è pubblicato continuativamente in forma elettronica; dopo
-ogni sessione è edita anche una versione stampata.
+<sup>1</sup> Il Bollettino ufficiale è pubblicato dai Servizi del Parlamento. Vi sono verbalizzati integralmente i dibattiti e le decisioni del Consiglio nazionale e del Consiglio degli Stati, nonché dell’Assemblea federale plenaria.
 
-Art. 2
+<sup>2</sup> Il Bollettino ufficiale è pubblicato continuativamente in forma elettronica; dopo ogni sessione è edita anche una versione stampata.
 
-Correzioni
+###### Art. 2 Correzioni
 
-1 Gli oratori ricevono per esame una bozza dei loro interventi e possono effettuare
+<sup>1</sup> Gli oratori ricevono per esame una bozza dei loro interventi e possono effettuare correzioni formali. Correzioni materiali non sono ammesse. In casi litigiosi, decide definitivamente l’Ufficio della Camera.
 
-correzioni formali. Correzioni materiali non sono ammesse. In casi litigiosi, decide
-definitivamente l’Ufficio della Camera.
-2 I testi sono considerati approvati se entro tre giorni lavorativi dopo la loro rice-
+<sup>2</sup> I testi sono considerati approvati se entro tre giorni lavorativi dopo la loro ricezione non pervengono correzioni al servizio competente.
 
-zione non pervengono correzioni al servizio competente.
-Art. 3
+###### Art. 3 Archiviazione
 
-Archiviazione
+Le registrazioni sonore effettuate per la compilazione del Bollettino ufficiale sono versate all’Archivio federale.
 
-Le registrazioni sonore effettuate per la compilazione del Bollettino ufficiale sono
-versate all’Archivio federale.
+## Sezione 2: Verbali e altri documenti delle commissioni[^4]
 
-RU 2003 3605
-1
-RS 171.10
-2
-FF 2003 4384
-3
-FF 2003 4408
+###### Art. 4 Verbali delle deliberazioni
 
-1
+<sup>1</sup> I Servizi del Parlamento redigono i processi verbali delle sedute delle commissioni.
 
-171.115
+<sup>2</sup>
 
-Assemblea federale
+I processi verbali delle deliberazioni servono:
 
-Sezione 2: Verbali delle sedute delle commissioni
-Art. 4
+- a. alla preparazione dell’ulteriore trattazione degli oggetti in deliberazione nella Camera o in successive sedute di commissione;
+- b. da base per la redazione di rapporti e quale comprova delle decisioni della commissione;
+- c. all’interpretazione successiva degli atti legislativi e delle decisioni della commissione.
 
-Verbali delle deliberazioni
+<sup>3</sup> Le deliberazioni in commissione sono verbalizzate analiticamente. È fatto salvo l’articolo 5.
 
-1 I Servizi del Parlamento redigono i processi verbali delle sedute delle commissioni.
-2 I processi verbali delle deliberazioni servono:
+<sup>4</sup> Le deliberazioni vengono registrate ai fini della redazione del verbale.
 
-a.
+<sup>5</sup> La registrazione non può essere utilizzata ad altri scopi e viene cancellata tre mesi dopo la seduta. In casi motivati, le commissioni e delegazioni di vigilanza possono conservare le registrazioni anche al di là dei tre mesi.
 
-alla preparazione dell’ulteriore trattazione degli oggetti in deliberazione
-nella Camera o in successive sedute di commissione;
+###### Art. 5 Verbali delle decisioni
 
-b.
+Il presidente della commissione può far verbalizzare le sole decisioni se le deliberazioni non hanno verosimilmente importanza per la successiva interpretazione dell’atto legislativo o delle decisioni della commissione.
 
-da base per la redazione di rapporti e quale comprova delle decisioni della
-commissione;
+###### Art. 5a[^5] Classificazione
 
-c.
+<sup>1</sup> I verbali delle sedute delle commissioni sono classificati «ad uso interno», sempre che la commissione non li classifichi altrimenti.
 
-all’interpretazione successiva degli atti legislativi e delle decisioni della
-commissione.
+<sup>2</sup> Gli altri documenti sono classificati «ad uso interno», sempre che non siano già pubblici o la commissione li classifichi altrimenti. Se l’autore ha classificato il documento «confidenziale» o «segreto», tale classificazione è mantenuta. È fatta salva la declassificazione conformemente all’articolo 8 capoversi 3–6.
 
-3 Le deliberazioni in commissione sono verbalizzate analiticamente. È fatto salvo
+###### Art. 6 Distribuzione dei verbali
 
-l’articolo 5.
-4 Le deliberazioni vengono registrate ai fini della redazione del verbale.
-5 La registrazione non può essere utilizzata ad altri scopi e viene cancellata tre mesi
-dopo la seduta. In casi motivati, le commissioni e delegazioni di vigilanza possono
-conservare le registrazioni anche al di là dei tre mesi.
+<sup>1</sup>
 
-Art. 5
+I verbali delle commissioni vengono distribuiti:
 
-Verbali delle decisioni
+- a. ai membri della commissione;
+- b. al presidente della commissione omologa dell’altra Camera;
+- c. alle unità amministrative competenti dei Servizi del Parlamento;
+- d. ai rappresentanti delle autorità federali che hanno partecipato alla seduta.
 
-Il presidente della commissione può far verbalizzare le sole decisioni se le deliberazioni non hanno verosimilmente importanza per la successiva interpretazione
-dell’atto legislativo o delle decisioni della commissione.
-Art. 6
+<sup>2</sup> Le altre persone che hanno partecipato alla seduta ricevono l’estratto del verbale concernente la parte di seduta alla quale hanno presenziato.
 
-Distribuzione dei verbali
+<sup>3</sup> Il presidente della Camera e i membri della commissione omologa dell’altra Camera ricevono i verbali se ne fanno richiesta.
 
-1 I verbali delle commissioni vengono distribuiti:
+<sup>4</sup>
 
-a.
+I verbali concernenti i seguenti oggetti in deliberazione sono distribuiti su richiesta ai membri delle due Camere:[^6]
 
-ai membri della commissione;
+- a. disegni e progetti di atti legislativi;
+- b. iniziative parlamentari;
+- c. iniziative dei Cantoni;
+- d. mozioni dell’altra Camera;
+- e. petizioni;
+- f. rapporti che non concernono l’alta vigilanza.
 
-b.
+<sup>5</sup> ...[^7]
 
-al presidente della commissione omologa dell’altra Camera;
+###### Art. 6a[^8] Extranet
 
-c.
+<sup>1</sup> I verbali delle commissioni sono resi elettronicamente accessibili in un sistema informatico protetto (Extranet), per quanto tecnicamente possibile.
 
-alle unità amministrative competenti dei Servizi del Parlamento;
+<sup>2</sup> I deputati hanno accesso in Extranet ai verbali delle commissioni concernenti gli oggetti in deliberazione di cui all’articolo 6 capoverso 4.[^9]
 
-d.
+<sup>2bis</sup> I membri delle commissioni di cui all’articolo 10 numeri 3–11 del Regolamento del Consiglio nazionale del 3 ottobre 2003[^10] e all’articolo 7 numeri 3–11 del Regolamento del Consiglio degli Stati del 20 giugno 2003[^11] hanno inoltre accesso in Extranet ai verbali concernenti gli affari interni delle proprie commissioni e delle commissioni dell’altra Camera con compiti uguali o analoghi (commissione omologa).[^12]
 
-ai rappresentanti delle autorità federali che hanno partecipato alla seduta.
+<sup>2ter</sup> I competenti collaboratori dei Servizi del Parlamento hanno accesso ai verbali delle commissioni.[^13]
 
-2 Le altre persone che hanno partecipato alla seduta ricevono l’estratto del verbale
+<sup>3</sup> ...[^14]
 
-concernente la parte di seduta alla quale hanno presenziato.
-3 Il
+<sup>4</sup> Il presidente della commissione può eccezionalmente rinunciare alla messa a disposizione elettronica in Extranet qualora preponderanti interessi privati o pubblici lo giustifichino. I membri della commissione ne sono informati.
 
-presidente della Camera e i membri della commissione omologa dell’altra
-Camera ricevono i verbali se ne fanno richiesta.
+###### Art. 6b[^15] Accesso delle segreterie dei gruppi parlamentari a Extranet
 
-4 I verbali concernenti i seguenti oggetti in deliberazione sono distribuiti su richiesta
+<sup>1</sup>
 
-ai membri delle due Camere:4
+Le segreterie dei gruppi parlamentari hanno accesso in Extranet ai verbali:[^16]
 
-4
+- a. concernenti oggetti in deliberazione di cui all’articolo 6 capoverso 4;
+- b.[^17] concernenti gli affari interni delle commissioni di cui all’articolo 10 numeri 3–11 del Regolamento del Consiglio nazionale del 3 ottobre 2003[^18] e all’articolo 7 numeri 3–11 del Regolamento del Consiglio degli Stati del 20 giugno 2003[^19];
+- c. concernenti affari interni dell’Ufficio del Consiglio nazionale.
 
-2
+<sup>2</sup> I verbali delle commissioni sono distribuiti ai segretari dei gruppi parlamentari nella misura in cui non siano disponibili in Extranet.
 
-Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2795; FF 2008 7181 7189).
+<sup>3</sup> Il presidente della commissione può rinunciare alla distribuzione o alla messa a disposizione elettronica in Extranet dei verbali relativi ad affari interni della commissione qualora interessi preponderanti privati o pubblici lo giustifichino.
 
-O sull’amministrazione parlamentare
+###### Art. 6c[^20] Accesso dei collaboratori personali dei deputati a Extranet
 
-a.
+<sup>1</sup> Ogni deputato può designare un collaboratore personale autorizzato ad accedere in Extranet ai verbali delle commissioni di cui il deputato è membro, ad eccezione dei verbali cui le segreterie dei gruppi parlamentari non hanno accesso (art. 6*b*).
 
-disegni e progetti di atti legislativi;
+<sup>2</sup> Il collaboratore personale è tenuto al segreto d’ufficio conformemente all’articolo 8 LParl.
 
-b.
+<sup>3</sup>
 
-iniziative parlamentari;
+Il deputato fornisce ai servizi del Parlamento i dati seguenti riguardo al collaboratore personale da lui designato e comunica le eventuali modifiche degli stessi:
 
-c.
+- a. cognome e nome;
+- b. altri datori di lavoro e attività svolte per conto di questi ultimi;
+- c. indirizzo;
+- d. numero d’assicurato AVS.
 
-iniziative dei Cantoni;
+<sup>4</sup> I Servizi del Parlamento pubblicano in un registro i nomi dei deputati e i dati dei collaboratori personali di cui al capoverso 3 lettere a e b.
 
-d.
+###### Art. 7 Diritto di consultazione dei verbali
 
-mozioni dell’altra Camera;
+<sup>1</sup>
 
-e.
+Terminati i dibattiti o a votazione finale avvenuta, se del caso scaduto il termine di referendum o a votazione popolare avvenuta, i verbali delle commissioni su oggetti in deliberazione secondo l’articolo 6 capoverso 4 possono essere consultati, su domanda:
 
-petizioni;
+- a. per l’applicazione del diritto;
+- b. per scopi scientifici.
 
-f.
+<sup>2</sup> L’approvazione delle domande ai sensi del capoverso 1 compete al segretario generale dell’Assemblea federale.
 
-rapporti che non concernono l’alta vigilanza.
+<sup>3</sup> Nel caso di oggetti ancora in deliberazione secondo l’articolo 6 capoverso 4, il presidente della commissione può eccezionalmente permettere la consultazione dei verbali prima della chiusura dei dibattiti se sono dati motivi importanti.
 
-171.115
+<sup>4</sup> Sulle domande di consultazione dei verbali che non concernono oggetti in deliberazione secondo l’articolo 6 capoverso 4 decide il presidente della commissione competente. Il presidente autorizza la consultazione se non vi si oppongono motivi importanti. Se necessario, sente l’autorità federale interessata.
 
-5 Le commissioni e delegazioni di vigilanza disciplinano la distribuzione dei verbali
+<sup>5</sup> Chi ottiene l’autorizzazione di consultare i verbali deve rispettarne la riservatezza. In particolare, non può citarli letteralmente né rendere nota la posizione assunta dai singoli partecipanti.
 
-nel settore dell’alta vigilanza.
-Art. 6a5
+<sup>6</sup> La consultazione può essere subordinata all’adempimento di condizioni ed oneri; in particolare può essere chiesto che i dati personali siano resi anonimi.
 
-Extranet
+###### Art. 8[^21] Altri documenti[^22]
 
-1 I verbali delle commissioni sono resi elettronicamente accessibili in un sistema
+<sup>1</sup> Ai documenti delle commissioni diversi dai verbali si applicano le disposizioni concernenti la distribuzione dei verbali delle commissioni, la loro disponibilità elettronica e il diritto di consultarli.[^23]
 
-informatico protetto (Extranet), per quanto tecnicamente possibile.
-2 L’accesso ai verbali delle commissioni in Extranet è dato:
+<sup>2</sup> I documenti voluminosi sono resi disponibili sia in forma cartacea sia in forma elettronica.
 
-a.
+<sup>3</sup> La commissione può declassificare e pubblicare documenti importanti di cui al capoverso 1 sempre che non vi si oppongano interessi degni di protezione. Immediatamente dopo aver concluso le deliberazioni a destinazione della Camera, la commissione valuta in particolare se determinati documenti siano essenziali per comprendere le sue proposte.[^24]
 
-ai membri delle commissioni;
+<sup>4</sup> Prima di una declassificazione conformemente al capoverso 3 l’autore del docu-mento è sentito.[^25]
 
-b.
+<sup>5</sup>
 
-ai membri dell’altra Camera con compiti uguali o analoghi (commissione
-omologa);
+La pubblicazione dei seguenti documenti richiede l’approvazione dell’autore:
 
-c.
+- a. documenti che la commissione ha ottenuto grazie ai propri diritti di informazione e di consultazione nell’ambito della politica estera (art. 152 LParl);
+- b. documenti che, conformemente all’articolo 150 capoverso 2 LParl, la commissione non ha il diritto di esigere.[^26]
 
-ai competenti collaboratori dei Servizi del Parlamento;
+<sup>6</sup> Se tra la commissione e il Consiglio federale vi è disaccordo sul fatto che un documento rientri fra quelli di cui al capoverso 5, è determinante il parere del Consiglio federale. Nel caso di una commissione di vigilanza, è tuttavia questa a decidere in via definitiva.[^27]
 
-d. 6 …
-3 Le commissioni e delegazioni di vigilanza disciplinano i diritti di accesso in mate-
+###### Art. 8a[^28] Verbali e altri documenti delle commissioni e delegazioni di vigilanza
 
-ria di alta vigilanza.
-4 Il
+Le commissioni e delegazioni di vigilanza disciplinano la distribuzione, la disponibilità elettronica e la classificazione dei verbali e degli altri documenti nel settore dell’alta vigilanza nonché l’accesso a tali documenti.
 
-presidente della commissione può eccezionalmente rinunciare alla messa a
-disposizione elettronica in Extranet qualora preponderanti interessi privati o pubblici
-lo giustifichino. I membri della commissione ne sono informati.
-Art. 6b7
+###### Art. 9[^29] Verbali e altri documenti degli Uffici e delle delegazioni di cui agli articoli 38 e 60 LParl
 
-Accesso delle segreterie dei gruppi parlamentari a Extranet
+Gli articoli 4–8 si applicano per analogia ai verbali e agli altri documenti degli Uffici e delle delegazioni di cui agli articoli 38 e 60 LParl.
 
-1 Le segreterie dei gruppi parlamentari hanno accesso in Extranet ai verbali:8
+## Sezione 3: Controllo parlamentare dell’amministrazione
 
-a.
+###### Art. 10
 
-concernenti oggetti in deliberazione di cui all’articolo 6 capoverso 4;
+<sup>1</sup>
 
-b.9 concernenti gli affari interni delle commissioni di cui all’articolo 10 numeri 3–11 del Regolamento del Consiglio nazionale del 3 ottobre 200310 e
+L’Organo parlamentare di controllo dell’amministrazione (OPCA), su mandato delle Commissioni della gestione:
 
-5
-6
-7
-8
-9
-10
+- a. effettua valutazioni nell’ambito dell’alta vigilanza parlamentare e segnala alle Commissioni della gestione tematiche meritevoli d’essere chiarite;
+- b. verifica le valutazioni attuate dall’amministrazione federale e del loro utilizzo nei processi decisionali.
 
-Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47;
-FF 2006 6899 6907).
-Abrogata dal n. I dell’O dell’AF del 20 mar. 2009, con effetto dal 1° lug. 2009
-(RU 2009 2795; FF 2008 7181 7189).
-Introdotto dal n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2795; FF 2008 7181 7189).
-Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018
-(RU 2018 3467; FF 2007 5807 5873).
-Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018
-(RU 2018 3467; FF 2007 5807 5873).
-RS 171.13
+<sup>2</sup> Con il consenso delle Commissioni della gestione, l’OPCA può effettuare, su mandato di altre commissioni parlamentari, valutazioni nel settore di competenza di queste ultime nonché esaminare le valutazioni eseguite dall’Amministrazione federale e il loro utilizzo nei processi decisionali.[^30]
 
-3
+<sup>3</sup> L’OPCA dispone degli stessi diritti all’informazione della segreteria delle Commissioni della gestione. Può far capo a periti esterni e conferire loro pertinenti diritti.
 
-171.115
+<sup>4</sup> Per far capo ai periti, l’OPCA dispone autonomamente di un apposito credito, sul cui impiego riferisce annualmente alle Commissioni della gestione.
 
-Assemblea federale
+<sup>5</sup> L’OPCA è altresì autonomo nello svolgimento dei mandati conferitogli. Esso coordina le sua attività con quelle degli altri organi di controllo della Confederazione.
 
-all’articolo 7 numeri 3–11 del Regolamento del Consiglio degli Stati del
-20 giugno 200311;
-c.
+<sup>6</sup> I rapporti dell’OPCA vengono pubblicati se non vi si oppongono interessi degni di protezione. La decisione spetta alle commissioni che hanno sollecitato l’inchiesta.
 
-concernenti affari interni dell’Ufficio del Consiglio nazionale.
+## Sezione 4: Accreditamento di operatori dei mezzi di comunicazione
 
-2 I verbali delle commissioni sono distribuiti ai segretari dei gruppi parlamentari
+###### Art. 11
 
-nella misura in cui non siano disponibili in Extranet.
-3 Il presidente della commissione può rinunciare alla distribuzione o alla messa a
+<sup>1</sup> Gli accreditamenti effettuati dalla Cancelleria federale valgono anche per l’Assemblea federale.
 
-disposizione elettronica in Extranet dei verbali relativi ad affari interni della commissione qualora interessi preponderanti privati o pubblici lo giustifichino.
-Art. 7
+<sup>2</sup> I Servizi del Parlamento possono procedere a accreditamenti giornalieri.
 
-Diritto di consultazione dei verbali
+<sup>3</sup> L’ordinanza del 21 dicembre 1990[^31] sull’accreditamento dei giornalisti è applicabile per analogia.
 
-1 Terminati i dibattiti o a votazione finale avvenuta, se del caso scaduto il termine di
+<sup>4</sup> Negli ambiti di competenza dell’Assemblea federale, la Delegazione amministrativa può privare delle agevolazioni connesse all’accreditamento gli operatori che abusano gravemente della libertà di movimento loro concessa. L’interessato dev’essere previamente sentito.
 
-referendum o a votazione popolare avvenuta, i verbali delle commissioni su oggetti
-in deliberazione secondo l’articolo 6 capoverso 4 possono essere consultati, su
-domanda:
-a.
+## Sezione 5: Radiotelevisione e diffusione dei dibattiti parlamentari[^32]
 
-per l’applicazione del diritto;
-
-b.
-
-per scopi scientifici.
-
-2 L’approvazione delle domande ai sensi del capoverso 1 compete al segretario
-
-generale dell’Assemblea federale.
-3 Nel caso di oggetti ancora in deliberazione secondo l’articolo 6 capoverso 4, il
-
-presidente della commissione può eccezionalmente permettere la consultazione dei
-verbali prima della chiusura dei dibattiti se sono dati motivi importanti.
-4 Sulle domande di consultazione dei verbali che non concernono oggetti in deli-
-
-berazione secondo l’articolo 6 capoverso 4 decide il presidente della commissione
-competente. Il presidente autorizza la consultazione se non vi si oppongono motivi
-importanti. Se necessario, sente l’autorità federale interessata.
-5 Chi ottiene l’autorizzazione di consultare i verbali deve rispettarne la riservatezza.
-
-In particolare, non può citarli letteralmente né rendere nota la posizione assunta dai
-singoli partecipanti.
-6 La consultazione può essere subordinata all’adempimento di condizioni ed oneri;
-
-in particolare può essere chiesto che i dati personali siano resi anonimi.
-Art. 812
-
-Documenti
-
-1 Le disposizioni concernenti la distribuzione dei verbali delle commissioni, la loro
-
-disponibilità elettronica e il diritto di consultarli si applicano per analogia ai documenti delle commissioni.
-2 I documenti voluminosi sono resi disponibili sia in forma cartacea sia in forma
-
-elettronica.
-
-11
-12
-
-4
-
-RS 171.14
-Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008
-(RU 2008 47; FF 2006 6899 6907).
-
-O sull’amministrazione parlamentare
-
-Art. 9
-
-171.115
-
-Verbali e documenti degli Uffici e delle delegazioni
-
-Gli articoli 4–8 si applicano per analogia anche alla verbalizzazione delle sedute
-degli Uffici e delle delegazioni delle Camere.
-
-Sezione 3: Controllo parlamentare dell’amministrazione
-Art. 10
-1 L’Organo parlamentare di controllo dell’amministrazione (OPCA), su mandato
-
-delle Commissioni della gestione:
-a.
-
-effettua valutazioni nell’ambito dell’alta vigilanza parlamentare e segnala
-alle Commissioni della gestione tematiche meritevoli d’essere chiarite;
-
-b.
-
-verifica le valutazioni attuate dall’amministrazione federale e del loro utilizzo nei processi decisionali.
-
-2 Con il consenso delle Commissioni della gestione, l’OPCA può effettuare, su
-
-mandato di altre commissioni parlamentari, valutazioni nel settore di competenza di
-queste ultime nonché esaminare le valutazioni eseguite dall’Amministrazione federale e il loro utilizzo nei processi decisionali.13
-3 L’OPCA dispone degli stessi diritti all’informazione della segreteria delle Com-
-
-missioni della gestione. Può far capo a periti esterni e conferire loro pertinenti diritti.
-4 Per far capo ai periti, l’OPCA dispone autonomamente di un apposito credito, sul
-
-cui impiego riferisce annualmente alle Commissioni della gestione.
-5 L’OPCA
-
-è altresì autonomo nello svolgimento dei mandati conferitogli. Esso
-coordina le sua attività con quelle degli altri organi di controllo della Confederazione.
-6 I rapporti dell’OPCA vengono pubblicati se non vi si oppongono interessi degni di
-
-protezione. La decisione spetta alle commissioni che hanno sollecitato l’inchiesta.
-
-Sezione 4: Accreditamento di operatori dei mezzi di comunicazione
-Art. 11
-1 Gli accreditamenti effettuati dalla Cancelleria federale valgono anche per l’Assem-
-
-blea federale.
-2 I Servizi del Parlamento possono procedere a accreditamenti giornalieri.
-3 L’ordinanza del 21 dicembre 199014 sull’accreditamento dei giornalisti è applicabile per analogia.
-
-13
-14
-
-Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018
-(RU 2018 3467; FF 2007 5807 5873).
-[RU 1991 210. RU 2007 7011 art. 16]
-
-5
-
-171.115
-
-Assemblea federale
-
-4 Negli ambiti di competenza dell’Assemblea federale, la Delegazione amministra-
-
-tiva può privare delle agevolazioni connesse all’accreditamento gli operatori che
-abusano gravemente della libertà di movimento loro concessa. L’interessato
-dev’essere previamente sentito.
-
-Sezione 5: Radiotelevisione e diffusione dei dibattiti parlamentari15
-Art. 12
-
-Registrazione audiovisiva dei dibattiti parlamentari
+###### Art. 12 Registrazione audiovisiva dei dibattiti parlamentari
 
 I Servizi del Parlamento provvedono alla produzione di una registrazione audiovisiva fededegna dei dibattiti parlamentari.
-Art. 13
 
-Utilizzazione della registrazione audiovisiva
+###### Art. 13 Utilizzazione della registrazione audiovisiva
 
-I Servizi del Parlamento mettono a disposizione delle emittenti radiotelevisive la
-registrazione audiovisiva.
-Art. 1416
+I Servizi del Parlamento mettono a disposizione delle emittenti radiotelevisive la registrazione audiovisiva.
 
-Trasmissione in diretta
+###### Art. 14[^33] Trasmissione in diretta
 
-I dibattiti delle Camere e dell’Assemblea federale plenaria sono trasmessi in diretta
-pubblicamente. Le riprese sono messe a disposizione dei terzi e possono essere da
-questi ritrasmesse in diretta.
-Art. 15
+I dibattiti delle Camere e dell’Assemblea federale plenaria sono trasmessi in diretta pubblicamente. Le riprese sono messe a disposizione dei terzi e possono essere da questi ritrasmesse in diretta.
 
-Altre registrazioni
+###### Art. 15 Altre registrazioni
 
-Chi intende effettuare da sé registrazioni nelle Camere dev’esserne autorizzato dai
-rispettivi Uffici.
+Chi intende effettuare da sé registrazioni nelle Camere dev’esserne autorizzato dai rispettivi Uffici.
 
-Sezione 6: Pubblicazioni biografiche
-Art. 16
-1 I servizi del Parlamento allestiscono brevi biografie dei membri dell’Assemblea
-federale e del Consiglio federale. Vi figurano segnatamente:
+## Sezione 6: Pubblicazioni biografiche
 
-15
-16
+###### Art. 16
 
-6
+<sup>1</sup>
 
-a.
+I servizi del Parlamento allestiscono brevi biografie dei membri dell’Assemblea federale e del Consiglio federale. Vi figurano segnatamente:
 
-cognomi e nomi;
+- a. cognomi e nomi;
+- b. data e luogo di nascita;
+- c. luogo d’origine e luogo di domicilio;
+- d. formazione, titoli e attività professionale;
+- e. cariche politiche e altri mandati;
+- f. attività nelle commissioni;
+- g. indirizzo per gli invii di servizio;
+- h. grado militare;
+- i. fotografia.
 
-b.
+<sup>2</sup>
 
-data e luogo di nascita;
+I dati seguenti possono essere pubblicati soltanto con il consenso scritto dell’interessato:
 
-c.
+- a. indirizzo privato (abitazione e recapito postale);
+- b. indirizzo di posta elettronica;
+- c. stato civile;
+- d. numero dei figli.
 
-luogo d’origine e luogo di domicilio;
+<sup>3</sup> Le biografie sono pubblicate in un manuale; possono essere diffuse anche via Internet.
 
-d.
+## Sezione 7:[^34] Diritto di polizia
 
-formazione, titoli e attività professionale;
+###### Art. 16a Tessere di accesso
 
-e.
+<sup>1</sup> Chi intende accedere al Palazzo del Parlamento deve essere in possesso di una tessera di accesso.
 
-cariche politiche e altri mandati;
+<sup>2</sup>
 
-Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018
-(RU 2018 3467; FF 2007 5807 5873).
-Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018
-(RU 2018 3467; FF 2007 5807 5873).
+Vi sono due tipi di tessere di accesso:
 
-O sull’amministrazione parlamentare
+- a. le tessere di accesso permanenti, fornite alle persone che lavorano o entrano regolarmente nel Palazzo del Parlamento;
+- b. le tessere di accesso giornaliere, fornite alle persone che entrano nel Palazzo del Parlamento per singoli giorni.
 
-f.
+<sup>3</sup> Le richieste di tessere di accesso permanenti devono essere rivolte al centro di autorizzazione del Dipartimento, della Cancelleria federale o dei Servizi del Parlamento. Le tessere sono rilasciate dal servizio del Parlamento incaricato della sicurezza.
 
-attività nelle commissioni;
+<sup>4</sup> Le richieste di tessere di accesso giornaliere devono essere rivolte al servizio del Parlamento incaricato della sicurezza. Le tessere sono rilasciate da questo servizio.
 
-g.
+###### Art. 16b Dati e protezione dei dati
 
-indirizzo per gli invii di servizio;
+<sup>1</sup>
 
-h.
+Chi intende chiedere una tessera di accesso permanente è tenuto a fornire al centro di autorizzazione i dati seguenti:
 
-grado militare;
+- a. cognome e nome;
+- b. funzione;
+- c. indirizzo;
+- d. numero AVS;
+- e. fotografia.
 
-i.
+<sup>2</sup> I centri di autorizzazione verificano l’esattezza dei dati di cui al capoverso 1.
 
-fotografia.
+<sup>3</sup>
 
-171.115
+Chi intende chiedere una tessera di accesso giornaliera è tenuto a fornire al servizio incaricato della sicurezza i dati seguenti:
 
-2 I dati seguenti possono essere pubblicati soltanto con il consenso scritto dell’inte-
+- a. cognome e nome;
+- b. indirizzo;
+- c. numero di un documento di legittimazione ufficiale o di una tessera di legittimazione del personale della Confederazione.
 
-ressato:
-a.
+<sup>4</sup>
 
-indirizzo privato (abitazione e recapito postale);
+I dati di cui ai capoversi 1 e 3 sono conservati dal servizio incaricato della sicurezza:
 
-b.
+- a. per la durata dell’autorizzazione di accesso e per un anno a decorrere dalla scadenza della stessa, in caso di tessere di accesso permanenti;
+- b. per un anno, in caso di tessere di accesso giornaliere.
 
-indirizzo di posta elettronica;
+<sup>5</sup> Solo il servizio incaricato della sicurezza ha accesso ai dati raccolti.
 
-c.
+<sup>6</sup> I dati relativi agli spostamenti delle persone nel Palazzo del Parlamento non sono elaborati, tranne che in casi di emergenza. Sono cancellati al più tardi 30 giorni dopo essere stati rilevati.
 
-stato civile;
+<sup>7</sup> Il segretario generale dell’Assemblea federale può permettere che la tessera di accesso del personale dei Servizi del Parlamento sia impiegata per altri scopi, in particolare per la registrazione delle ore lavorative.
 
-d.
+## Sezione 8:[^35] Trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica
 
-numero dei figli.
+###### Art. 16c Basi legali e competenze
 
-3 Le biografie sono pubblicate in un manuale; possono essere diffuse anche via
+<sup>1</sup> L’ordinanza del 22 febbraio 2012[^36] sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione si applica per analogia anche ai membri dell’Assemblea federale e ai collaboratori delle segreterie dei gruppi parlamentari, salvo disposizioni contrarie della presente ordinanza.
 
-Internet.
+<sup>2</sup> Le competenze che l’ordinanza sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione attribuisce al servizio previsto dal piano di protezione dei dati di un organo federale sono assunte, per quanto concerne l’Assemblea federale e le segreterie dei gruppi parlamentari, dall’incaricato della sicurezza dell’Assemblea federale.
 
-Sezione 7:17 Diritto di polizia
-Art. 16a
+###### Art. 16d Analisi nominale in riferimento a persone a causa di abuso o sospetto di abuso
 
-Tessere di accesso
+<sup>1</sup> Se una proposta di analisi nominale in riferimento a persone a causa di abuso o sospetto di abuso è presentata all’incaricato della sicurezza dell’Assemblea federale, questi ne informa per scritto la persona interessata e chiede il suo consenso all’analisi.
 
-1 Chi intende accedere al Palazzo del Parlamento deve essere in possesso di una
+<sup>2</sup>
 
-tessera di accesso.
-2 Vi sono due tipi di tessere di accesso:
+Prima dell’analisi il delegato della Delegazione amministrativa verifica:
 
-a.
+- a. che il sospetto concreto di abuso sia sufficientemente comprovato per scritto oppure che l’abuso sia documentato; e
+- b. che la persona interessata sia stata informata per scritto dell’esistenza di un sospetto concreto di abuso o dell’abuso documentato.
 
-le tessere di accesso permanenti, fornite alle persone che lavorano o entrano
-regolarmente nel Palazzo del Parlamento;
+<sup>3</sup>
 
-b.
+Se non vi è il consenso della persona interessata, l’analisi deve essere autorizzata:
 
-le tessere di accesso giornaliere, fornite alle persone che entrano nel Palazzo
-del Parlamento per singoli giorni.
+- a. per i deputati: dalla Delegazione amministrativa;
+- b. per i collaboratori delle segreterie dei gruppi parlamentari: dal presidente del gruppo interessato.
 
-3 Le richieste di tessere di accesso permanenti devono essere rivolte al centro di
+<sup>4</sup> L’incaricato della sicurezza dell’Assemblea federale incarica i Servizi del Parlamento (gestore) di procedere a un’analisi nominale di dati amministrati o non amministrati concernenti la persona interessata.
 
-autorizzazione del Dipartimento, della Cancelleria federale o dei Servizi del Parlamento. Le tessere sono rilasciate dal servizio del Parlamento incaricato della sicurezza.
-4 Le richieste di tessere di accesso giornaliere devono essere rivolte al servizio del
+<sup>5</sup> I Servizi del Parlamento trasmettono il risultato dell’analisi all’incaricato della sicurezza dell’Assemblea federale. Quest’ultimo ne informa la persona interessata e la Delegazione amministrativa o il presidente del gruppo parlamentare interessato.
 
-Parlamento incaricato della sicurezza. Le tessere sono rilasciate da questo servizio.
-Art. 16b
+## Sezione 9:[^37] Sistemi d’informazione e valutazioni
 
-Dati e protezione dei dati
+###### Art. 16e Sistemi d’informazione
 
-1 Chi intende chiedere una tessera di accesso permanente è tenuto a fornire al centro
+<sup>1</sup> I Servizi del Parlamento gestiscono sistemi d’informazione per valutare i dati ai fini dell’adempimento dei compiti dell’Assemblea federale, dei suoi organi, dei deputati e dei collaboratori delle segreterie dei gruppi parlamentari e dei Servizi del Parlamento.
 
-di autorizzazione i dati seguenti:
+<sup>2</sup> Nei sistemi d’informazione di cui al capoverso 1 sono trattati e correlati in particolare dati provenienti dai sistemi d’informazione relativi agli oggetti dei dibattiti e delle deliberazioni parlamentari, alle votazioni nelle Camere e alle deliberazioni nelle commissioni.
 
-17
+<sup>3</sup>
 
-a.
+Nei sistemi d’informazione di cui al capoverso 1, i seguenti dati provenienti da altre fonti d’informazione possono essere correlati:
 
-cognome e nome;
+- a. dati dell’Amministrazione federale, sempre che ciò sia consentito conformemente alle disposizioni vigenti nell’Amministrazione federale in materia di protezione dei dati e delle informazioni e l’unità amministrativa competente accordi l’accesso a questi dati;
+- b. dati provenienti da informazioni pubbliche di organizzazioni statali e private.
 
-b.
+<sup>4</sup> Se sono trattate informazioni classificate quali verbali e altri documenti delle commissioni, i diritti d’accesso a tali informazioni sono limitati conformemente agli articoli 6*a*–6*c*.[^38]
 
-funzione;
+###### Art. 16f Valutazioni, comunicazione dei dati e accesso da parte dell’Amministrazione federale
 
-Introdotta dal n. I dell’O dell’AF del 18 giu. 2004, in vigore dal 1° lug. 2004
-(RU 2004 2993; FF 2004 1415 1421).
+<sup>1</sup> La Conferenza di coordinamento definisce la portata e i destinatari delle valutazioni.
 
-7
+<sup>2</sup> Per i processi di disbrigo degli affari, essa può accordare l’accesso ai sistemi d’informazione e alle valutazioni. Definisce l’estensione dell’accesso.
 
-171.115
+# Capitolo 2: Amministrazione parlamentare
 
-Assemblea federale
+## Sezione 1: Compiti dei Servizi del Parlamento e collaborazione
 
-c.
+###### Art. 17 Compiti
 
-indirizzo;
+<sup>1</sup> I Servizi del Parlamento sono servizi amministrativi centrali che assistono l’Assemblea federale e i suoi organi nell’adempimento dei loro compiti.
 
-d.
+<sup>2</sup> Svolgono i compiti di cui all’articolo 64 LParl.
 
-numero AVS;
+<sup>3</sup> Le unità amministrative dei Servizi del Parlamento che eseguono mandati per conto di singoli deputati sono tenute a mantenere segreta l’identità di questi ultimi.
 
-e.
+###### Art. 18 Collaborazione con l’amministrazione federale
 
-fotografia.
+<sup>1</sup> I Servizi del Parlamento trattano direttamente con le unità amministrative della Confederazione nonché con altri enti incaricati di compiti federali.
 
-2 I centri di autorizzazione verificano l’esattezza dei dati di cui al capoverso 1.
-3 Chi intende chiedere una tessera di accesso giornaliera è tenuto a fornire al servizio
-incaricato della sicurezza i dati seguenti:
+<sup>2</sup> Se non possono fornire essi stessi le prestazioni amministrative necessarie ai lavori parlamentari, i Servizi del Parlamento possono avvalersi della collaborazione dei servizi competenti dell’amministrazione federale.
 
-a.
+<sup>3</sup> Per l’adempimento dei loro compiti, i Servizi del Parlamento possono chiedere informazioni tecniche e giuridiche ai dipartimenti e ai servizi dipartimentali.
 
-cognome e nome;
+###### Art. 19 Collaborazione con terzi
 
-b.
+I Servizi del Parlamento possono, per singole prestazioni, concludere contratti con terzi.
 
-indirizzo;
+## Sezione 2: Organizzazione e direzione dei Servizi del Parlamento
 
-c.
+###### Art. 20 Delegazione amministrativa
 
-numero di un documento di legittimazione ufficiale o di una tessera di legittimazione del personale della Confederazione.
+<sup>1</sup> La Delegazione amministrativa ha la direzione suprema dei Servizi del Parlamento. Vigila sulla loro gestione e sulle loro finanze.
 
-4 I dati di cui ai capoversi 1 e 3 sono conservati dal servizio incaricato della sicu-
+<sup>2</sup>
 
-rezza:
-a.
+La Delegazione amministrativa è in particolare competente per:
 
-per la durata dell’autorizzazione di accesso e per un anno a decorrere dalla
-scadenza della stessa, in caso di tessere di accesso permanenti;
+- a. l’elaborazione dei progetti di preventivo e di consuntivo dell’Assemblea federale;
+- b. la costituzione, la modifica e la risoluzione dei rapporti di lavoro del personale dei Servizi del Parlamento conformemente all’articolo 27 capoverso 1;
+- c. l’approvazione del regolamento interno dei Servizi del Parlamento;
+- d. il disciplinamento del controllo gestionale e del sistema dei rapporti relativo al personale dei Servizi del Parlamento;
+- e. l’esercizio delle attribuzioni di polizia di cui all’articolo 69 capoverso 1 LParl; in subordine, questa competenza è esercitata dal segretario generale dell’Assemblea federale;
+- f. tutti gli altri affari amministrativi dell’Assemblea federale e dei Servizi del Parlamento che non sono riservati o delegati ad altri organi dell’Assemblea federale o al segretario generale.
 
-b.
+###### Art. 21 Delegato
 
-per un anno, in caso di tessere di accesso giornaliere.
+<sup>1</sup> La Delegazione amministrativa designa come delegato un proprio membro, per un biennio.
 
-5 Solo il servizio incaricato della sicurezza ha accesso ai dati raccolti.
-6 I dati relativi agli spostamenti delle persone nel Palazzo del Parlamento non sono
+<sup>2</sup>
 
-elaborati, tranne che in casi di emergenza. Sono cancellati al più tardi 30 giorni dopo
-essere stati rilevati.
-7 Il segretario generale dell’Assemblea federale può permettere che la tessera di
-accesso del personale dei Servizi del Parlamento sia impiegata per altri scopi, in
-particolare per la registrazione delle ore lavorative.
+Il delegato:
 
-Sezione 8:18
-Trattamento di dati personali derivanti dall’utilizzazione
-dell’infrastruttura elettronica
-Art. 16c
+- a. rappresenta la Delegazione nei confronti dei Servizi del Parlamento;
+- b. sorveglia ed esamina la gestione e le finanze dei Servizi del Parlamento;
+- c. provvede affinché siano osservate le direttive e le decisioni della Delegazione;
+- d. riferisce alla Delegazione circa il rispetto delle finalità e del preventivo dei Servizi del Parlamento e le sottopone proposte in merito.
 
-Basi legali e competenze
+<sup>3</sup> In casi urgenti in questioni di personale, il delegato può, dopo aver consultato il presidente, esercitare le pertinenti attribuzioni spettanti alla Delegazione.
 
-1 L’ordinanza del 22 febbraio 201219 sul trattamento di dati personali derivanti
+###### Art. 22 Segretario generale dell’Assemblea federale
 
-dall’utilizzazione dell’infrastruttura elettronica della Confederazione si applica per
-analogia anche ai membri dell’Assemblea federale e ai collaboratori delle segreterie
-dei gruppi parlamentari, salvo disposizioni contrarie della presente ordinanza.
-2 Le
+<sup>1</sup> Il segretario generale dell’Assemblea federale è a capo dei Servizi del Parlamento e ne presiede la Direzione.
 
-competenze che l’ordinanza sul trattamento di dati personali derivanti
-dall’utilizzazione dell’infrastruttura elettronica della Confederazione attribuisce al
-servizio previsto dal piano di protezione dei dati di un organo federale sono assunte,
+<sup>2</sup> Egli dirige inoltre la segreteria del Consiglio nazionale e dell’Assemblea federale.
 
-18
-19
+###### Art. 23 Segretario del Consiglio degli Stati
 
-8
+<sup>1</sup> Il segretario del Consiglio degli Stati ne dirige la segreteria. È nel contempo segretario generale aggiunto dell’Assemblea federale.
 
-Introdotta dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015
-(RU 2015 2889; FF 2015 913 923).
-RS 172.010.442
+<sup>2</sup> Assume la supplenza del segretario generale nell’Assemblea federale plenaria e nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.[^39]
 
-O sull’amministrazione parlamentare
+###### Art. 24 Direzione
 
-171.115
+<sup>1</sup> La composizione della Direzione è definita nel regolamento interno dei Servizi del Parlamento.[^40]
 
-per quanto concerne l’Assemblea federale e le segreterie dei gruppi parlamentari,
-dall’incaricato della sicurezza dell’Assemblea federale.
-Art. 16d
+<sup>2</sup>
 
-Analisi nominale in riferimento a persone a causa di abuso o
-sospetto di abuso
+La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adempimento dei compiti seguenti:[^41]
 
-1 Se una proposta di analisi nominale in riferimento a persone a causa di abuso o
+- a. emanazione del regolamento relativo all’organizzazione e ai compiti dei Servizi del Parlamento;
+- b. attuazione della politica del personale e governo delle risorse;
+- c. elaborazione del piano finanziario, del preventivo e del consuntivo a destinazione della Delegazione amministrativa;
+- d. presentazione di un resoconto periodico sulla propria attività gestionale al delegato della Delegazione amministrativa.
 
-sospetto di abuso è presentata all’incaricato della sicurezza dell’Assemblea federale,
-questi ne informa per scritto la persona interessata e chiede il suo consenso
-all’analisi.
-2 Prima dell’analisi il delegato della Delegazione amministrativa verifica:
+<sup>3</sup> La Direzione provvede affinché le pratiche amministrative si svolgano con efficienza e fa in modo che il personale ed i mezzi materiali siano impiegati con razionalità.
 
-a.
+## Sezione 3: Rapporti di lavoro
 
-che il sospetto concreto di abuso sia sufficientemente comprovato per scritto
-oppure che l’abuso sia documentato; e
+###### Art. 25 Principio
 
-b.
+Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 2000[^42] sul personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono pure applicabili le disposizioni emanate in esecuzione di tale legge.
 
-che la persona interessata sia stata informata per scritto dell’esistenza di un
-sospetto concreto di abuso o dell’abuso documentato.
+###### Art. 26 Segretario generale dell’Assemblea federale
 
-3 Se non vi è il consenso della persona interessata, l’analisi deve essere autorizzata:
+<sup>1</sup> La Conferenza di coordinamento nomina il segretario generale dell’Assemblea federale. La nomina necessita della ratifica dell’Assemblea federale plenaria.
 
-a.
+<sup>2</sup> Il mandato del segretario generale dura quattro anni. Decorre dal 1° gennaio che segue l’inizio della legislatura del Consiglio nazionale e termina il 31 dicembre che segue l’inizio della legislatura seguente.
 
-per i deputati: dalla Delegazione amministrativa;
+<sup>3</sup> Il mandato è prorogato di altri quattro anni se entro il 30 giugno dell’ultimo anno del mandato la Conferenza di coordinamento non scioglie il rapporto di lavoro.
 
-b.
+###### Art. 27 Assunzione del personale dei Servizi del Parlamento
 
-per i collaboratori delle segreterie dei gruppi parlamentari: dal presidente del
-gruppo interessato.
+<sup>1</sup>
 
-4 L’incaricato della sicurezza dell’Assemblea federale incarica i Servizi del Parla-
+La Delegazione amministrativa è competente per la costituzione, la modifica e la risoluzione dei rapporti di lavoro:
 
-mento (gestore) di procedere a un’analisi nominale di dati amministrati o non amministrati concernenti la persona interessata.
-5 I Servizi del Parlamento trasmettono il risultato dell’analisi all’incaricato della
+- a.[^43] ...
+- b. del segretario del Consiglio degli Stati; l’Ufficio del Consiglio degli Stati è previamente sentito;
+- b<sup>bis</sup>.[^44] dei capisettore;
+- c. del segretario delle Commissioni della gestione e della Delegazione della gestione;
+- d.[^45] del segretario delle Commissioni delle finanze e della Delegazione delle finanze.
 
-sicurezza dell’Assemblea federale. Quest’ultimo ne informa la persona interessata e
-la Delegazione amministrativa o il presidente del gruppo parlamentare interessato.
+<sup>1bis</sup> La Delegazione amministrativa nomina un incaricato della sicurezza dell’Assemblea federale. Questi è competente, in tutti i settori della sicurezza, della pianificazione e dell’organizzazione di misure di protezione per deputati e collaboratori dei Servizi del Parlamento.[^46]
 
-Sezione 9:20
-Sistemi d’informazione e valutazioni
-Art. 16e
+<sup>2</sup> Il segretario generale è competente per la costituzione, la modifica e la risoluzione dei rapporti di lavoro del personale rimanente.
 
-Sistemi d’informazione
+<sup>3</sup> Prima di assumere i segretari delle commissioni e delle delegazioni, vanno sentiti i presidenti delle commissioni e delegazioni interessate.
 
-1 I Servizi del Parlamento gestiscono sistemi d’informazione per valutare i dati ai
+###### Art. 28 Competenza per altre questioni in materia di personale
 
-fini dell’adempimento dei compiti dell’Assemblea federale, dei suoi organi, dei
-deputati e dei collaboratori delle segreterie dei gruppi parlamentari e dei Servizi del
-Parlamento.
-2 Nei sistemi d’informazione di cui al capoverso 1 sono trattati e correlati in partico-
+<sup>1</sup>
 
-lare dati provenienti dai sistemi d’informazione relativi agli oggetti dei dibattiti e
-delle deliberazioni parlamentari, alle votazioni nelle Camere e alle deliberazioni
-nelle commissioni.
+Sono competenti per le decisioni in materia di personale che non ricadono negli articoli 26 e 27:
 
-20
+- a.
+  il delegato della Delegazione amministrativa per le decisioni concernenti:
+  - 1. il segretario generale dell’Assemblea federale,
+  - 2. il personale la cui assunzione spetta alla Delegazione amministrativa;
+- b. il segretario generale dell’Assemblea federale per tutti gli altri casi.
 
-Introdotta dal n. I O dell’AF del 16 mar. 2018, in vigore dal 26 ott. 2018 (RU 2018 3549;
-FF 2017 5885 5897).
+<sup>2</sup> Nei casi in cui l’ordinanza del 3 luglio 2001[^47] sul personale federale (Opers) subordini una decisione in materia di personale all’accordo o all’informazione del Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
 
-9
+###### Art. 29 Commissione del personale
 
-171.115
+<sup>1</sup> La Commissione del personale viene in particolare sentita dalla Direzione nelle questioni riguardanti il personale.
 
-Assemblea federale
+<sup>2</sup> La durata del mandato dei membri della Commissione del personale è di quattro anni. Decorre dal 1° gennaio dopo l’inizio della legislatura del Consiglio nazionale.
 
-3 Nei sistemi d’informazione di cui al capoverso 1, i seguenti dati provenienti da
+###### Art. 30 Eccezioni riguardo ai colloqui con i collaboratori
 
-altre fonti d’informazione possono essere correlati:
-a.
+<sup>1</sup> Le disposizioni concernenti i colloqui con i collaboratori e la valutazione del personale non sono applicabili ai collaboratori dei Servizi del Parlamento con un grado di occupazione uguale o inferiore al 25 per cento o con un contratto di lavoro a tempo determinato.
 
-dati dell’Amministrazione federale, sempre che ciò sia consentito conformemente alle disposizioni vigenti nell’Amministrazione federale in materia
-di protezione dei dati e delle informazioni e l’unità amministrativa competente accordi l’accesso a questi dati;
+<sup>2</sup> Con i collaboratori di cui al capoverso 1 si tiene almeno una volta ogni due anni un colloquio sulle reciproche aspettative; questo colloquio non incide sullo stipendio.
 
-b.
+<sup>3</sup> Il 1° gennaio di ogni anno lo stipendio dei collaboratori di cui al capoverso 1 viene aumentato almeno del 2 per cento e al massimo del 3 per cento, fino al raggiungimento dell’importo massimo del livello di valutazione A della classe di stipendio convenuta nel contratto di lavoro. Stipendi più elevati o altri scatti di stipendio non sono possibili.
 
-dati provenienti da informazioni pubbliche di organizzazioni statali e private.
-
-4 Se sono trattate informazioni classificate quali verbali e altri documenti delle com-
-
-missioni, i diritti d’accesso a tali informazioni sono limitati conformemente agli articoli 6a e 6b.
-Art. 16f
-
-Valutazioni, comunicazione dei dati e accesso da parte
-dell’Amministrazione federale
-
-1 La Conferenza di coordinamento definisce la portata e i destinatari delle valuta-
-
-zioni.
-2 Per i processi di disbrigo degli affari, essa può accordare l’accesso ai sistemi d’in-
-
-formazione e alle valutazioni. Definisce l’estensione dell’accesso.
-
-Capitolo 2: Amministrazione parlamentare
-Sezione 1: Compiti dei Servizi del Parlamento e collaborazione
-Art. 17
-
-Compiti
-
-1I
-
-Servizi del Parlamento sono servizi amministrativi centrali che assistono
-l’Assemblea federale e i suoi organi nell’adempimento dei loro compiti.
-
-2 Svolgono i compiti di cui all’articolo 64 LParl.
-3 Le unità amministrative dei Servizi del Parlamento che eseguono mandati per
-
-conto di singoli deputati sono tenute a mantenere segreta l’identità di questi ultimi.
-Art. 18
-
-Collaborazione con l’amministrazione federale
-
-1 I Servizi del Parlamento trattano direttamente con le unità amministrative della
-
-Confederazione nonché con altri enti incaricati di compiti federali.
-2 Se non possono fornire essi stessi le prestazioni amministrative necessarie ai lavori
-
-parlamentari, i Servizi del Parlamento possono avvalersi della collaborazione dei
-servizi competenti dell’amministrazione federale.
-3 Per l’adempimento dei loro compiti, i Servizi del Parlamento possono chiedere
-
-informazioni tecniche e giuridiche ai dipartimenti e ai servizi dipartimentali.
-
-10
-
-O sull’amministrazione parlamentare
-
-Art. 19
-
-171.115
-
-Collaborazione con terzi
-
-I Servizi del Parlamento possono, per singole prestazioni, concludere contratti con
-terzi.
-
-Sezione 2: Organizzazione e direzione dei Servizi del Parlamento
-Art. 20
-
-Delegazione amministrativa
-
-1 La Delegazione amministrativa ha la direzione suprema dei Servizi del Parlamento.
-
-Vigila sulla loro gestione e sulle loro finanze.
-2 La Delegazione amministrativa è in particolare competente per:
-
-a.
-
-l’elaborazione dei progetti di preventivo e di consuntivo dell’Assemblea
-federale;
-
-b.
-
-la costituzione, la modifica e la risoluzione dei rapporti di lavoro del personale dei Servizi del Parlamento conformemente all’articolo 27 capoverso 1;
-
-c.
-
-l’approvazione del regolamento interno dei Servizi del Parlamento;
-
-d.
-
-il disciplinamento del controllo gestionale e del sistema dei rapporti relativo
-al personale dei Servizi del Parlamento;
-
-e.
-
-l’esercizio delle attribuzioni di polizia di cui all’articolo 69 capoverso 1
-LParl; in subordine, questa competenza è esercitata dal segretario generale
-dell’Assemblea federale;
-
-f.
-
-tutti gli altri affari amministrativi dell’Assemblea federale e dei Servizi del
-Parlamento che non sono riservati o delegati ad altri organi dell’Assemblea
-federale o al segretario generale.
-
-Art. 21
-
-Delegato
-
-1 La Delegazione amministrativa designa come delegato un proprio membro, per un
-
-biennio.
-2 Il delegato:
-
-a.
-
-rappresenta la Delegazione nei confronti dei Servizi del Parlamento;
-
-b.
-
-sorveglia ed esamina la gestione e le finanze dei Servizi del Parlamento;
-
-c.
-
-provvede affinché siano osservate le direttive e le decisioni della Delegazione;
-
-d.
-
-riferisce alla Delegazione circa il rispetto delle finalità e del preventivo dei
-Servizi del Parlamento e le sottopone proposte in merito.
-
-3 In casi urgenti in questioni di personale, il delegato può, dopo aver consultato il
-
-presidente, esercitare le pertinenti attribuzioni spettanti alla Delegazione.
-
-11
-
-171.115
-Art. 22
-
-Assemblea federale
-
-Segretario generale dell’Assemblea federale
-
-1 Il segretario generale dell’Assemblea federale è a capo dei Servizi del Parlamento
-
-e ne presiede la Direzione.
-2 Egli dirige inoltre la segreteria del Consiglio nazionale e dell’Assemblea federale.
-
-Art. 23
-
-Segretario del Consiglio degli Stati
-
-1 Il segretario del Consiglio degli Stati ne dirige la segreteria. È nel contempo segre-
-
-tario generale aggiunto dell’Assemblea federale.
-2 Assume la supplenza del segretario generale nell’Assemblea federale plenaria e
-
-nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.21
-Art. 24
-
-Direzione
-
-1 La composizione della Direzione è definita nel regolamento interno dei Servizi del
-
-Parlamento.22
-2 La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adem-
-
-pimento dei compiti seguenti:23
-a.
-
-emanazione del regolamento relativo all’organizzazione e ai compiti dei
-Servizi del Parlamento;
-
-b.
-
-attuazione della politica del personale e governo delle risorse;
-
-c.
-
-elaborazione del piano finanziario, del preventivo e del consuntivo a destinazione della Delegazione amministrativa;
-
-d.
-
-presentazione di un resoconto periodico sulla propria attività gestionale al
-delegato della Delegazione amministrativa.
-
-3 La Direzione provvede affinché le pratiche amministrative si svolgano con effi-
-
-cienza e fa in modo che il personale ed i mezzi materiali siano impiegati con razionalità.
-
-Sezione 3: Rapporti di lavoro
-Art. 25
-
-Principio
-
-Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 200024 sul
-personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono
-pure applicabili le disposizioni emanate in esecuzione di tale legge.
-21
-22
-23
-24
-
-12
-
-Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-RS 172.220.1
-
-O sull’amministrazione parlamentare
-
-Art. 26
-
-171.115
-
-Segretario generale dell’Assemblea federale
-
-1 La Conferenza di coordinamento nomina il segretario generale dell’Assemblea
-
-federale. La nomina necessita della ratifica dell’Assemblea federale plenaria.
-2 Il mandato del segretario generale dura quattro anni. Decorre dal 1° gennaio che
-
-segue l’inizio della legislatura del Consiglio nazionale e termina il 31 dicembre che
-segue l’inizio della legislatura seguente.
-3 Il mandato è prorogato di altri quattro anni se entro il 30 giugno dell’ultimo anno
-
-del mandato la Conferenza di coordinamento non scioglie il rapporto di lavoro.
-Art. 27
-
-Assunzione del personale dei Servizi del Parlamento
-
-1 La Delegazione amministrativa è competente per la costituzione, la modifica e la
-
-risoluzione dei rapporti di lavoro:
-a.25 ...
-b.
-
-del segretario del Consiglio degli Stati; l’Ufficio del Consiglio degli Stati è
-previamente sentito;
-
-bbis.26 dei capisettore;
-c.
-
-del segretario delle Commissioni della gestione e della Delegazione della
-gestione;
-
-d.27 del segretario delle Commissioni delle finanze e della Delegazione delle finanze.
-1bis La Delegazione amministrativa nomina un incaricato della sicurezza dell’Assemblea federale. Questi è competente, in tutti i settori della sicurezza, della pianificazione e dell’organizzazione di misure di protezione per deputati e collaboratori dei
-Servizi del Parlamento.28
-2 Il segretario generale è competente per la costituzione, la modifica e la risoluzione
-dei rapporti di lavoro del personale rimanente.
-3 Prima di assumere i segretari delle commissioni e delle delegazioni, vanno sentiti i
-
-presidenti delle commissioni e delegazioni interessate.
-Art. 28
-
-Competenza per altre questioni in materia di personale
-
-1 Sono competenti per le decisioni in materia di personale che non ricadono negli
-
-articoli 26 e 27:
-a.
-25
-26
-27
-28
-
-il delegato della Delegazione amministrativa per le decisioni concernenti:
-Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-Introdotta dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018
-(RU 2018 3467; FF 2007 5807 5873).
-Introdotto dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015
-(RU 2015 2889; FF 2015 913 923).
-
-13
-
-171.115
-1.
-2.
-b.
-
-Assemblea federale
-
-il segretario generale dell’Assemblea federale,
-il personale la cui assunzione spetta alla Delegazione amministrativa;
-
-il segretario generale dell’Assemblea federale per tutti gli altri casi.
-
-2 Nei casi in cui l’ordinanza del 3 luglio 200129 sul personale federale (Opers)
-
-subordini una decisione in materia di personale all’accordo o all’informazione del
-Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si
-rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
-Art. 29
-
-Commissione del personale
-
-1 La Commissione del personale viene in particolare sentita dalla Direzione nelle
-
-questioni riguardanti il personale.
-2 La durata del mandato dei membri della Commissione del personale è di quattro
-
-anni. Decorre dal 1° gennaio dopo l’inizio della legislatura del Consiglio nazionale.
-Art. 30
-
-Eccezioni riguardo ai colloqui con i collaboratori
-
-1 Le disposizioni concernenti i colloqui con i collaboratori e la valutazione del
-
-personale non sono applicabili ai collaboratori dei Servizi del Parlamento con un
-grado di occupazione uguale o inferiore al 25 per cento o con un contratto di lavoro
-a tempo determinato.
-2 Con i collaboratori di cui al capoverso 1 si tiene almeno una volta ogni due anni un
-
-colloquio sulle reciproche aspettative; questo colloquio non incide sullo stipendio.
-3 Il 1° gennaio di ogni anno lo stipendio dei collaboratori di cui al capoverso 1 viene
-
-aumentato almeno del 2 per cento e al massimo del 3 per cento, fino al raggiungimento dell’importo massimo del livello di valutazione A della classe di stipendio
-convenuta nel contratto di lavoro. Stipendi più elevati o altri scatti di stipendio non
-sono possibili.
-Art. 31
-
-Requisito della cittadinanza svizzera
+###### Art. 31 Requisito della cittadinanza svizzera
 
 Le seguenti funzioni sono riservate a persone di cittadinanza svizzera:
-a.
 
-segretario generale dell’Assemblea federale;
+- a. segretario generale dell’Assemblea federale;
+- b.<sup></sup>[^48] ...
+- c. segretario del Consiglio degli Stati;
+- d. segretario delle Commissioni della gestione e della Delegazione della gestione;
+- e. segretario delle Commissioni delle finanze e della Delegazione delle finanze.
 
-b. 30 ...
+###### Art. 32 Valutazione della funzione
 
-29
-30
+<sup>1</sup> L’autorità competente secondo l’articolo 27 capoversi 1 e 2 valuta ogni funzione e la assegna a una classe di stipendio.
 
-14
+<sup>2</sup> Il servizio competente in materia di personale elabora una raccomandazione in merito.
 
-c.
+<sup>3</sup> Sono applicabili per analogia i criteri di valutazione di cui all’Opers[^49] e le direttive del Dipartimento federale delle finanze. Possono essere consultati gli organi di valutazione competenti secondo l’articolo 53 lettere a e b Opers.
 
-segretario del Consiglio degli Stati;
+<sup>4</sup> Prima di assegnare una funzione alle classi di stipendio 32–38, la Delegazione amministrativa consulta la Delegazione delle finanze.
 
-d.
+###### Art. 33 Tempo di lavoro, vacanze e congedi
 
-segretario delle Commissioni della gestione e della Delegazione della
-gestione;
+Per le esigenze specifiche del funzionamento del Parlamento, il segretario generale dell’Assemblea federale può adeguare e completare le prescrizioni applicabili all’amministrazione federale in materia di tempo di lavoro, vacanze e congedi; ne sono esclusi la durata del lavoro annuo, il diritto alle vacanze e il congedo maternità.
 
-e.
+###### Art. 34 Altre prestazioni del datore di lavoro
 
-segretario delle Commissioni delle finanze e della Delegazione delle
-finanze.
+Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale dell’Assemblea federale può adeguare o completare le disposizioni esecutive del Dipartimento federale delle finanze <sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^50], concernenti le altre prestazioni del datore di lavoro.
 
-RS 172.220.111.3
-Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+###### Art. 35 Limitazione del diritto di sciopero
 
-O sull’amministrazione parlamentare
+<sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^51], adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
 
-Art. 32
+<sup>2</sup> Il delegato della Delegazione amministrativa designa nel caso concreto le persone a cui è negato l’esercizio del diritto di sciopero.
 
-171.115
+# Capitolo 3: Disposizioni finali
 
-Valutazione della funzione
+###### Art. 36 Diritto applicabile
 
-1 L’autorità competente secondo l’articolo 27 capoversi 1 e 2 valuta ogni funzione e
+Le regolamentazioni amministrative applicabili all’Amministrazione federale si applicano anche ai Servizi del Parlamento salvo diversa disposizione della Delegazione amministrativa.
 
-la assegna a una classe di stipendio.
-2 Il servizio competente in materia di personale elabora una raccomandazione in
+###### Art. 37 Diritto previgente: abrogazione
 
-merito.
-3 Sono applicabili per analogia i criteri di valutazione di cui all’Opers31 e le direttive
+L’ordinanza dell’Assemblea federale del 7 ottobre 1988[^52] sui Servizi del Parlamento è abrogata.
 
-del Dipartimento federale delle finanze. Possono essere consultati gli organi di
-valutazione competenti secondo l’articolo 53 lettere a e b Opers.
-4 Prima di assegnare una funzione alle classi di stipendio 32–38, la Delegazione
+###### Art. 38 Entrata in vigore
 
-amministrativa consulta la Delegazione delle finanze.
-Art. 33
+Eccettuato l’articolo 23 capoverso 2, la presente ordinanza entra in vigore il 1° dicembre 2003. La Conferenza di coordinamento determina l’entrata in vigore dell’articolo 23 capoverso 2.
 
-Tempo di lavoro, vacanze e congedi
+# Disposizione transitoria della modifica del 22 giugno 2007[^53]
 
-Per le esigenze specifiche del funzionamento del Parlamento, il segretario generale
-dell’Assemblea federale può adeguare e completare le prescrizioni applicabili
-all’amministrazione federale in materia di tempo di lavoro, vacanze e congedi; ne
-sono esclusi la durata del lavoro annuo, il diritto alle vacanze e il congedo maternità.
-Art. 34
+Gli attuali segretari generali aggiunti conservano tale titolo sino alla risoluzione del rapporto di lavoro.
 
-Altre prestazioni del datore di lavoro
-
-Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale
-dell’Assemblea federale può adeguare o completare le disposizioni esecutive del
-Dipartimento federale delle finanze 1 I collaboratori dei Servizi del Parlamento che,
-nell’ambito dell’articolo 96 Opers32, concernenti le altre prestazioni del datore di
-lavoro.
-Art. 35
-
-Limitazione del diritto di sciopero
-
-adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo
-svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
-2 Il delegato della Delegazione amministrativa designa nel caso concreto le persone
-a cui è negato l’esercizio del diritto di sciopero.
-
-Capitolo 3: Disposizioni finali
-Art. 36
-
-Diritto applicabile
-
-Le regolamentazioni amministrative applicabili all’Amministrazione federale si
-applicano anche ai Servizi del Parlamento salvo diversa disposizione della Delegazione amministrativa.
-
-31
-32
-
-RS 172.220.111.3
-RS 172.220.111.3
-
-15
-
-171.115
-Art. 37
-
-Assemblea federale
-
-Diritto previgente: abrogazione
-
-L’ordinanza dell’Assemblea federale del 7 ottobre 198833 sui Servizi del Parlamento
-è abrogata.
-Art. 38
-
-Entrata in vigore
-
-Eccettuato l’articolo 23 capoverso 2, la presente ordinanza entra in vigore il
-1° dicembre 2003. La Conferenza di coordinamento determina l’entrata in vigore
-dell’articolo 23 capoverso 2.
-
-Disposizione transitoria della modifica del 22 giugno 200734
-Gli attuali segretari generali aggiunti conservano tale titolo sino alla risoluzione del
-rapporto di lavoro.
-
-33
-34
-
-16
-
-[RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
-RU 2007 3475; FF 2007 3917
+[^1]: RS 171.10
+[^2]: FF 2003 4384
+[^3]: FF 2003 4408
+[^4]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^5]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^6]: Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009 (RU 2009 2795; FF 2008 7181 7189).
+[^7]: Abrogato dal n. I dell’O dell’AF del 15 giu. 2018, con effetto dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^8]: Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47; FF 2006 6899 6907).
+[^9]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^10]: RS 171.13
+[^11]: RS 171.14
+[^12]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^13]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^14]: Abrogato dal n. I dell’O dell’AF del 15 giu. 2018, con effetto dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^15]: Introdotto dal n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009 (RU 2009 2795; FF 2008 7181 7189).
+[^16]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^17]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^18]: RS 171.13
+[^19]: RS 171.14
+[^20]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^21]: Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47; FF 2006 6899 6907).
+[^22]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^23]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^24]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^25]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^26]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^27]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^28]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^29]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^30]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^31]: [RU 1991 210. RU 2007 7011 art. 16]
+[^32]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^33]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^34]: Introdotta dal n. I dell’O dell’AF del 18 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 2993; FF 2004 1415 1421).
+[^35]: Introdotta dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
+[^36]: RS 172.010.442
+[^37]: Introdotta dal n. I O dell’AF del 16 mar. 2018, in vigore dal 26 ott. 2018 (RU 2018 3549; FF 2017 5885 5897).
+[^38]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^39]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^40]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^41]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^42]: RS 172.220.1
+[^43]: Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^44]: Introdotta dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^45]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^46]: Introdotto dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
+[^47]: RS 172.220.111.3
+[^48]: Abrogata dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^49]: RS 172.220.111.3
+[^50]: RS 172.220.111.3
+[^51]: RS 172.220.111.3
+[^52]: [RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
+[^53]: RU 2007 3475; FF 2007 3917
