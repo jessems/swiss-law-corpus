@@ -5,2016 +5,1030 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20180101-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20191202/it/xml/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20191202-it-xml-4.xml"
+format: "akn"
 ---
 
 172.010
-Legge
-sull’organizzazione del Governo e dell’Amministrazione
+
+Legge<br>sull’organizzazione del Governo e dell’Amministrazione
+
 (LOGA)
-del 21 marzo 1997 (Stato 1° gennaio 2018)
+
+del 21 marzo 1997 (Stato 2 dicembre 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 173 capoverso 2 della Costituzione federale1;2
-visto il messaggio del Consiglio federale del 16 ottobre 19963,
+
+visto l’articolo 173 capoverso 2 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 16 ottobre 1996[^3],
+
 decreta:
 
-Titolo primo: Principi
-Art. 1
+# Titolo primo: Principi
 
-Governo
+###### Art. 1 Governo
 
-1 Il Consiglio federale è la suprema autorità direttiva ed esecutiva della Confedera-
+<sup>1</sup> Il Consiglio federale è la suprema autorità direttiva ed esecutiva della Confederazione.
 
-zione.
-2 È composto di sette membri.
-3 È assistito dal cancelliere della Confederazione.
+<sup>2</sup> È composto di sette membri.
 
-Art. 2
+<sup>3</sup> È assistito dal cancelliere della Confederazione.
 
-Amministrazione federale
+###### Art. 2 Amministrazione federale
 
-1 L’Amministrazione federale è subordinata al Consiglio federale. È composta dei
+<sup>1</sup> L’Amministrazione federale è subordinata al Consiglio federale. È composta dei dipartimenti e della Cancelleria federale.
 
-dipartimenti e della Cancelleria federale.
-2 I singoli dipartimenti si articolano in uffici, che possono unirsi in gruppi. Essi
+<sup>2</sup> I singoli dipartimenti si articolano in uffici, che possono unirsi in gruppi. Essi dispongono ciascuno di una segreteria generale.
 
-dispongono ciascuno di una segreteria generale.
-3 Dell’Amministrazione federale fanno inoltre parte unità amministrative decentrate,
+<sup>3</sup> Dell’Amministrazione federale fanno inoltre parte unità amministrative decentrate, in virtù delle loro rispettive disposizioni organizzative.
 
-in virtù delle loro rispettive disposizioni organizzative.
-4 La legislazione federale può attribuire compiti amministrativi a organizzazioni e
+<sup>4</sup> La legislazione federale può attribuire compiti amministrativi a organizzazioni e persone di diritto pubblico o privato al di fuori dell’Amministrazione federale.
 
-persone di diritto pubblico o privato al di fuori dell’Amministrazione federale.
-Art. 3
+###### Art. 3 Principi dell’attività governativa e amministrativa
 
-Principi dell’attività governativa e amministrativa
+<sup>1</sup> Il Consiglio federale e l’Amministrazione federale operano sulla base della Costituzione e della legge.
 
-1 Il Consiglio federale e l’Amministrazione federale operano sulla base della Costi-
+<sup>2</sup> Si adoperano in favore del bene comune, salvaguardano i diritti dei cittadini nonché le competenze dei Cantoni e promuovono la cooperazione tra Confederazione e Cantoni.
 
-tuzione e della legge.
+<sup>3</sup> Operano secondo i principi dell’efficacia e dell’economicità.
 
-RU 1997 2022
-1
-RS 101
-2
-Nuovo testo giusta il n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti
-dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941;
-FF 2009 7407).
-3
-FF 1996 V 1
-
-1
-
-172.010
-
-Consiglio federale e Amministrazione federale
-
-2 Si adoperano in favore del bene comune, salvaguardano i diritti dei cittadini non-
-
-ché le competenze dei Cantoni e promuovono la cooperazione tra Confederazione e
-Cantoni.
-3 Operano secondo i principi dell’efficacia e dell’economicità.
-
-Art. 4
-
-Responsabilità politica
+###### Art. 4 Responsabilità politica
 
 Il Consiglio federale assume le funzioni governative quale Collegio.
-Art. 5
 
-Controllo dei compiti della Confederazione
+###### Art. 5 Controllo dei compiti della Confederazione
 
-Il Consiglio federale controlla costantemente i compiti della Confederazione e
-l’adempimento dei medesimi nonché l’organizzazione dell’Amministrazione federale quanto alla loro necessità e corrispondenza con gli obiettivi che scaturiscono
-dalla Costituzione e dalla legge. Elabora soluzioni orientate al futuro per l’attività
-dello Stato.
+Il Consiglio federale controlla costantemente i compiti della Confederazione e l’adempimento dei medesimi nonché l’organizzazione dell’Amministrazione federale quanto alla loro necessità e corrispondenza con gli obiettivi che scaturiscono dalla Costituzione e dalla legge. Elabora soluzioni orientate al futuro per l’attività dello Stato.
 
-Titolo secondo: Il Governo
-Capitolo 1: Il Consiglio federale
-Sezione 1: Funzioni
-Art. 6
+# Titolo secondo: Il Governo
 
-Incombenze governative
+## Capitolo 1: Il Consiglio federale
 
-1 Il Consiglio federale definisce gli obiettivi e i mezzi della politica governativa.
-2 Accorda la priorità alle incombenze governative.
-3 Prende tutti i provvedimenti necessari per garantire in qualsiasi momento l’attività
+### Sezione 1: Funzioni
 
-del Governo.
-4 Si adopera per l’unità della Svizzera in quanto Stato e per la coesione nazionale,
+###### Art. 6 Incombenze governative
 
-salvaguardando la diversità inerente al federalismo. Contribuisce affinché gli altri
-organi dello Stato siano in grado di eseguire in modo appropriato e tempestivo i
-compiti che incombono loro in virtù della Costituzione e della legge.
-Art. 7
+<sup>1</sup> Il Consiglio federale definisce gli obiettivi e i mezzi della politica governativa.
 
-Legislazione
+<sup>2</sup> Accorda la priorità alle incombenze governative.
 
-Fatto salvo il diritto d’iniziativa parlamentare, il Consiglio federale dirige la fase
-preliminare della procedura legislativa. Sottopone all’Assemblea federale i disegni
-di modifica della Costituzione, di leggi e decreti federali ed emana le ordinanze,
-purché ne sia autorizzato dalla Costituzione o dalla legge.
+<sup>3</sup> Prende tutti i provvedimenti necessari per garantire in qualsiasi momento l’attività del Governo.
 
-2
+<sup>4</sup> Si adopera per l’unità della Svizzera in quanto Stato e per la coesione nazionale, salvaguardando la diversità inerente al federalismo. Contribuisce affinché gli altri organi dello Stato siano in grado di eseguire in modo appropriato e tempestivo i compiti che incombono loro in virtù della Costituzione e della legge.
 
-Organizzazione del Governo e dell’Amministrazione. L
+###### Art. 7 Legislazione
 
-Art. 7a4
+Fatto salvo il diritto d’iniziativa parlamentare, il Consiglio federale dirige la fase preliminare della procedura legislativa. Sottopone all’Assemblea federale i disegni di modifica della Costituzione, di leggi e decreti federali ed emana le ordinanze, purché ne sia autorizzato dalla Costituzione o dalla legge.
 
-172.010
+###### Art. 7a[^4] Conclusione, modifica e denuncia di trattati internazionali da parte del Consiglio federale[^5]
 
-Conclusione autonoma di trattati internazionali da parte
-del Consiglio federale
+<sup>1</sup> Il Consiglio federale può concludere, modificare o denunciare autonomamente trattati internazionali sempre che ne sia autorizzato da una legge federale o da un trattato internazionale approvato dall’Assemblea federale. L’autorizzazione a concludere il trattato internazionale comprende anche l’autorizzazione a modificarlo e a denunciarlo.[^6]
 
-1 Il Consiglio federale può concludere autonomamente trattati internazionali nella
+<sup>1bis</sup> Il Consiglio federale denuncia autonomamente i trattati internazionali di cui la Costituzione federale prescrive la denuncia.[^7]
 
-misura in cui ne sia autorizzato da una legge federale o da un trattato internazionale
-approvato dall’Assemblea federale.
-2 Parimenti in modo autonomo può concludere trattati internazionali di portata limi-
+<sup>2</sup> Può concludere autonomamente trattati internazionali di portata limitata. Può procedere in modo autonomo a modifiche o denunce di portata limitata.[^8]
 
-tata.5
-3 Sono considerati di portata limitata segnatamente i trattati internazionali che:
+<sup>3</sup>
 
-a.
+Sono considerati di portata limitata segnatamente i trattati internazionali o le modifiche di trattati internazionali che:[^9]
 
-non istituiscono nuovi obblighi per la Svizzera, né comportano la rinuncia a
-diritti esistenti;
+- a. non istituiscono nuovi obblighi per la Svizzera, né comportano la rinuncia a diritti esistenti;
+- b. servono all’esecuzione di trattati già approvati dall’Assemblea federale e si limitano a precisare i diritti, gli obblighi o i principi organizzativi già sanciti nel trattato di base;
+- c. sono diretti alle autorità e disciplinano questioni tecnico-amministrative.[^10]
 
-b.
+<sup>4</sup>
 
-servono all’esecuzione di trattati già approvati dall’Assemblea federale e si
-limitano a precisare i diritti, gli obblighi o i principi organizzativi già sanciti
-nel trattato di base;
+Non sono considerati di portata limitata segnatamente i trattati internazionali o le modifiche di trattati internazionali che:[^11]
 
-c.
+- a. adempiono una delle condizioni di applicazione del referendum facoltativo di cui all’articolo 141 capoverso 1 lettera d della Costituzione federale;
+- b. contengono disposizioni concernenti materie il cui disciplinamento è di esclusiva competenza dei Cantoni;
+- c. comportano spese uniche di oltre cinque milioni di franchi o spese ricorrenti di oltre due milioni di franchi all’anno.[^12]
 
-sono diretti alle autorità e disciplinano questioni tecnico-amministrative.6
+###### Art. 7b[^13] Applicazione provvisoria di trattati internazionali da parte <br>del Consiglio federale
 
-4 Non sono considerati di portata limitata segnatamente i trattati internazionali che:
+<sup>1</sup> Nel caso in cui la conclusione o la modifica di un trattato internazionale competa all’Assemblea federale, il Consiglio federale può deciderne o convenirne l’applicazione provvisoria senza l’approvazione dell’Assemblea federale se la salvaguardia di importanti interessi della Svizzera e una particolare urgenza lo richiedono.[^14]
 
-a.
+<sup>1bis</sup> Il Consiglio federale rinuncia all’applicazione provvisoria se vi si oppongono le commissioni competenti di ambo le Camere.[^15]
 
-adempiono una delle condizioni di applicazione del referendum facoltativo
-di cui all’articolo 141 capoverso 1 lettera d della Costituzione federale;
+<sup>2</sup> L’applicazione provvisoria cessa dopo sei mesi se nel frattempo il Consiglio federale non ha sottoposto all’Assemblea federale il disegno di decreto federale concernente l’approvazione del trattato in questione.
 
-b.
+<sup>3</sup> Il Consiglio federale notifica la fine dell’applicazione provvisoria agli Stati contraenti.
 
-contengono disposizioni concernenti materie il cui disciplinamento è di
-esclusiva competenza dei Cantoni;
+###### Art. 7b<sup>bis</sup>[^16] Denuncia urgente di trattati internazionali da parte del Consiglio federale
 
-c.
+<sup>1</sup> Nel caso in cui la denuncia di un trattato internazionale competa all’Assemblea federale, il Consiglio federale può denunciare il trattato senza l’approvazione dell’Assemblea federale se la salvaguardia di importanti interessi della Svizzera e una particolare urgenza lo richiedono.
 
-comportano spese uniche di oltre cinque milioni di franchi o spese ricorrenti
-di oltre due milioni di franchi all’anno.7
+<sup>2</sup> Il Consiglio federale rinuncia alla denuncia urgente se vi si oppongono le commissioni competenti di ambo le Camere.
 
-Art. 7b8
+###### Art. 7c[^17] Ordinanze concernenti la salvaguardia degli interessi del Paese
 
-Applicazione provvisoria di trattati internazionali da parte
-del Consiglio federale
+<sup>1</sup> Se la salvaguardia degli interessi del Paese lo esige, il Consiglio federale può emanare un’ordinanza fondandosi direttamente sull’articolo 184 capoverso 3 della Costituzione federale.
 
-1 Nel caso in cui l’Assemblea federale è competente per l’approvazione di un trattato
+<sup>2</sup> Il Consiglio federale limita in modo adeguato la durata di validità dell’ordinanza; la durata di validità è al massimo di quattro anni.
 
-internazionale, il Consiglio federale può deciderne o convenirne l’applicazione provvisoria se la salvaguardia di importanti interessi della Svizzera e una particolare
-urgenza lo richiedono.
+<sup>3</sup> Può prorogarne una volta la durata di validità. In questo caso, l’ordinanza decade se entro sei mesi dall’entrata in vigore della proroga il Consiglio federale non sottopone all’Assemblea federale un progetto di base legale per il contenuto dell’ordinanza.
 
-4
-5
+<sup>4</sup>
 
-6
+L’ordinanza decade inoltre:
 
-7
+- a. se il progetto di cui al capoverso 3 è respinto dall’Assemblea federale; o
+- b. al più tardi con l’entrata in vigore della base legale di cui al capoverso 3.
 
-8
+###### Art. 7d[^18] Ordinanze concernenti la salvaguardia della sicurezza interna<br>o esterna
 
-Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
-1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-Nuovo testo giusta il n. I 1 della LF del 26 set. 2014 sulla competenza di concludere
-trattati internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali, in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 969).
-Introdotto dal n. I 1 della LF del 26 set. 2014 sulla competenza di concludere trattati
-internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali,
-in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 969).
-Introdotto dal n. I 1 della LF del 26 set. 2014 sulla competenza di concludere trattati
-internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali,
-in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 969).
-Introdotto dal n. I 1 della LF del 8 ott. 2004 sull’applicazione provvisoria di trattati
-internazionali, in vigore dal 1° apr. 2005 (RU 2005 1245; FF 2004 665 883).
+<sup>1</sup> Per far fronte a gravi turbamenti, esistenti o imminenti, dell’ordine pubblico o della sicurezza interna o esterna, il Consiglio federale può emanare un’ordinanza fondata sull’articolo 185 capoverso 3 della Costituzione federale.
 
-3
+<sup>2</sup>
 
-172.010
+L’ordinanza decade:
 
-Consiglio federale e Amministrazione federale
+- a.
+  sei mesi dopo la sua entrata in vigore, se il Consiglio federale non ha sottoposto all’Assemblea federale:
+  - 1. un progetto di base legale per il contenuto dell’ordinanza, o
+  - 2. un progetto di ordinanza dell’Assemblea federale conformemente all’articolo 173 capoverso 1 lettera c della Costituzione federale, destinato a sostituire l’ordinanza del Consiglio federale;
+- b. se il progetto è respinto dall’Assemblea federale; o
+- c. quando la base legale o l’ordinanza dell’Assemblea federale che la sostituisce entra in vigore.
 
-1bis Il Consiglio federale rinuncia all’applicazione provvisoria se vi si oppongono le
-commissioni competenti di ambo le Camere.9
-2 L’applicazione provvisoria cessa dopo sei mesi se nel frattempo il Consiglio fede-
+<sup>3</sup> L’ordinanza dell’Assemblea federale di cui al capoverso 2 lettera a numero 2 decade al più tardi tre anni dopo la sua entrata in vigore.
 
-rale non ha sottoposto all’Assemblea federale il disegno di decreto federale concernente l’approvazione del trattato in questione.
-3 Il Consiglio federale notifica la fine dell’applicazione provvisoria agli Stati con-
+###### Art. 7e[^19] Decisioni a salvaguardia degli interessi del Paese<br>o della sicurezza interna o esterna
 
-traenti.
-Art. 7c10
+<sup>1</sup>
 
-Ordinanze concernenti la salvaguardia degli interessi del Paese
+Il Consiglio federale può emanare una decisione fondata sull’articolo 184 capoverso 3 o sull’articolo 185 capoverso 3 della Costituzione federale:
 
-1 Se la salvaguardia degli interessi del Paese lo esige, il Consiglio federale può
+- a. se la salvaguardia degli interessi del Paese lo esige; o
+- b. per far fronte a gravi turbamenti, esistenti o imminenti, dell’ordine pubblico o della sicurezza interna o esterna.
 
-emanare un’ordinanza fondandosi direttamente sull’articolo 184 capoverso 3 della
-Costituzione federale.
-2 Il Consiglio federale limita in modo adeguato la durata di validità dell’ordinanza;
+<sup>2</sup> Il Consiglio federale informa l’organo competente dell’Assemblea federale al più tardi 24 ore dopo la propria decisione.
 
-la durata di validità è al massimo di quattro anni.
-3 Può prorogarne una volta la durata di validità. In questo caso, l’ordinanza decade
+###### Art. 8 Organizzazione e direzione dell’Amministrazione federale[^20]
 
-se entro sei mesi dall’entrata in vigore della proroga il Consiglio federale non sottopone all’Assemblea federale un progetto di base legale per il contenuto dell’ordinanza.
-4 L’ordinanza decade inoltre:
+<sup>1</sup> Il Consiglio federale definisce un’organizzazione razionale dell’Amministrazione federale e la modifica quando le circostanze lo richiedono. In questo contesto può derogare a disposizioni organizzative di altre leggi federali; sono esclusi i casi nei quali l’Assemblea federale limita espressamente la competenza organizzativa del Consiglio federale.[^21]
 
-a.
+<sup>2</sup> Aumenta l’efficienza dell’Amministrazione federale e ne incoraggia le capacità d’innovazione.
 
-se il progetto di cui al capoverso 3 è respinto dall’Assemblea federale; o
+<sup>3</sup> Vigila costantemente e sistematicamente sull’Amministrazione federale.
 
-b.
+<sup>4</sup> Controlla, conformemente alle disposizioni particolari, le unità amministrative decentrate e gli organi esterni all’Amministrazione incaricati di compiti amministrativi della Confederazione.
 
-al più tardi con l’entrata in vigore della base legale di cui al capoverso 3.
+<sup>5</sup>
 
-Art. 7d11
+Ove sia opportuno, definisce gli obiettivi strategici delle seguenti unità rese autonome:
 
-Ordinanze concernenti la salvaguardia della sicurezza interna
-o esterna
+- a.
+  persone di diritto pubblico o privato:
+  - 1. non appartenenti all’Amministrazione federale centrale,
+  - 2. istituite dalla legislazione federale o in cui la Confederazione detiene la maggioranza del capitale e dei voti, e
+  - 3. incaricate di compiti amministrativi;
+- b. il settore dei politecnici federali.[^22]
 
-1 Per far fronte a gravi turbamenti, esistenti o imminenti, dell’ordine pubblico o della
+###### Art. 9 Esecuzione e giurisdizione
 
-sicurezza interna o esterna, il Consiglio federale può emanare un’ordinanza fondata
-sull’articolo 185 capoverso 3 della Costituzione federale.
-2 L’ordinanza decade:
+<sup>1</sup> Il Consiglio federale provvede all’esecuzione degli atti normativi e delle altre decisioni dell’Assemblea federale.
 
-a.
+<sup>2</sup> Esercita la giurisdizione amministrativa attribuitagli dalla legge.
 
-9
+###### Art. 10 Informazione
 
-10
+<sup>1</sup> Il Consiglio federale assicura l’informazione dell’Assemblea federale, dei Cantoni e del pubblico.
 
-11
+<sup>2</sup> Provvede ad informare in modo coerente, tempestivo e continuo sulla propria valutazione della situazione, sulla pianificazione, sulle sue decisioni e sui suoi provvedimenti.
 
-4
+<sup>3</sup> Rimangono salve le disposizioni particolari relative alla salvaguardia d’interessi pubblici o privati preponderanti.
 
-sei mesi dopo la sua entrata in vigore, se il Consiglio federale non ha sottoposto all’Assemblea federale:
-1. un progetto di base legale per il contenuto dell’ordinanza, o
+###### Art. 10a[^23] Portavoce del Consiglio federale
 
-Introdotto dal n. I 1 della LF del 26 set. 2014 sulla competenza di concludere trattati
-internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali,
-in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 969).
-Introdotto dal n. I 1 della LF del 17 dic. 2010 concernente la salvaguardia della
-democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie,
-in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
-Introdotto dal n. I 1 della LF del 17 dic. 2010 concernente la salvaguardia della
-democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie,
-in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
+<sup>1</sup> Il Consiglio federale designa un membro della direzione della Cancelleria federale quale portavoce del Consiglio federale.
 
-Organizzazione del Governo e dell’Amministrazione. L
+<sup>2</sup>
 
-2.
+Il portavoce del Consiglio federale:
 
-172.010
+- a. informa l’opinione pubblica su incarico del Consiglio federale;
+- b. fornisce consulenza al Consiglio federale e ai suoi membri nelle questioni inerenti all’informazione e alla comunicazione;
+- c. coordina le attività d’informazione del Consiglio federale, dei dipartimenti e della Cancelleria federale.
 
-un progetto di ordinanza dell’Assemblea federale conformemente
-all’articolo 173 capoverso 1 lettera c della Costituzione federale, destinato a sostituire l’ordinanza del Consiglio federale;
-
-b.
-
-se il progetto è respinto dall’Assemblea federale; o
-
-c.
-
-quando la base legale o l’ordinanza dell’Assemblea federale che la sostituisce entra in vigore.
-
-3 L’ordinanza
-
-dell’Assemblea federale di cui al capoverso 2 lettera a numero 2
-decade al più tardi tre anni dopo la sua entrata in vigore.
-Art. 7e12
-
-Decisioni a salvaguardia degli interessi del Paese
-o della sicurezza interna o esterna
-
-1 Il Consiglio federale può emanare una decisione fondata sull’articolo 184 capo-
-
-verso 3 o sull’articolo 185 capoverso 3 della Costituzione federale:
-a.
-
-se la salvaguardia degli interessi del Paese lo esige; o
-
-b.
-
-per far fronte a gravi turbamenti, esistenti o imminenti, dell’ordine pubblico
-o della sicurezza interna o esterna.
-
-2 Il Consiglio federale informa l’organo competente dell’Assemblea federale al più
-
-tardi 24 ore dopo la propria decisione.
-Art. 8
-
-Organizzazione e direzione dell’Amministrazione federale13
-
-1 Il Consiglio federale definisce un’organizzazione razionale dell’Amministrazione
-
-federale e la modifica quando le circostanze lo richiedono. In questo contesto può
-derogare a disposizioni organizzative di altre leggi federali; sono esclusi i casi nei
-quali l’Assemblea federale limita espressamente la competenza organizzativa del
-Consiglio federale.14
-2 Aumenta l’efficienza dell’Amministrazione federale e ne incoraggia le capacità
-
-d’innovazione.
-3 Vigila costantemente e sistematicamente sull’Amministrazione federale.
-4 Controlla,
-
-conformemente alle disposizioni particolari, le unità amministrative
-decentrate e gli organi esterni all’Amministrazione incaricati di compiti amministrativi della Confederazione.
-
-5 Ove sia opportuno, definisce gli obiettivi strategici delle seguenti unità rese auto-
-
-nome:
-12
-
-13
-
-14
-
-Introdotto dal n. I 1 della LF del 17 dic. 2010 concernente la salvaguardia della
-democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie,
-in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002 concernente l’adeguamento di
-disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187;
-FF 2001 3431).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002 concernente l’adeguamento di
-disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187;
-FF 2001 3431).
-
-5
-
-172.010
-
-Consiglio federale e Amministrazione federale
-
-a.
-
-persone di diritto pubblico o privato:
-1. non appartenenti all’Amministrazione federale centrale,
-2. istituite dalla legislazione federale o in cui la Confederazione detiene la
-maggioranza del capitale e dei voti, e
-3. incaricate di compiti amministrativi;
-
-b.
-
-il settore dei politecnici federali.15
-
-Art. 9
-
-Esecuzione e giurisdizione
-
-1 Il Consiglio federale provvede all’esecuzione degli atti normativi e delle altre
-
-decisioni dell’Assemblea federale.
-2 Esercita la giurisdizione amministrativa attribuitagli dalla legge.
-
-Art. 10
-
-Informazione
-
-1 Il Consiglio federale assicura l’informazione dell’Assemblea federale, dei Cantoni
-
-e del pubblico.
-2 Provvede ad informare in modo coerente, tempestivo e continuo sulla propria valu-
-
-tazione della situazione, sulla pianificazione, sulle sue decisioni e sui suoi provvedimenti.
-3 Rimangono salve le disposizioni particolari relative alla salvaguardia d’interessi
-
-pubblici o privati preponderanti.
-Art. 10a16
-
-Portavoce del Consiglio federale
-
-1 Il Consiglio federale designa un membro della direzione della Cancelleria federale
-
-quale portavoce del Consiglio federale.
-2 Il portavoce del Consiglio federale:
-
-a.
-
-informa l’opinione pubblica su incarico del Consiglio federale;
-
-b.
-
-fornisce consulenza al Consiglio federale e ai suoi membri nelle questioni
-inerenti all’informazione e alla comunicazione;
-
-c.
-
-coordina le attività d’informazione del Consiglio federale, dei dipartimenti e
-della Cancelleria federale.
-
-Art. 11
-
-Relazioni pubbliche
+###### Art. 11 Relazioni pubbliche
 
 Il Consiglio federale cura le relazioni con l’opinione pubblica e s’informa sulle opinioni e sulle aspettative manifestate nella pubblica discussione.
-15
 
-16
+### Sezione 2: Procedura e organizzazione
 
-6
+###### Art. 12 Principio di collegialità
 
-Introdotto dal n. I 2 della LF del 17 dic. 2010 sulla partecipazione dell’Assemblea
-federale alla determinazione dell’orientamento strategico delle unità rese autonome,
-in vigore dal 1° gen. 2012 (RU 2011 5859; FF 2010 2933 2969).
-Introdotto dal n. I della LF del 24 mar. 2000 (RU 2000 2095; FF 1997 III 1291, 1999
-2180). Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
-(RU 2013 4549; FF 2002 1895, 2010 6895).
+<sup>1</sup> Il Consiglio federale prende le sue decisioni collegialmente.
 
-Organizzazione del Governo e dell’Amministrazione. L
+<sup>2</sup> I membri del Consiglio federale sostengono le decisioni del Collegio.
 
-172.010
+###### Art. 12a[^24] Obbligo d’informare
 
-Sezione 2: Procedura e organizzazione
-Art. 12
+<sup>1</sup> I membri del Consiglio federale e il cancelliere della Confederazione informano regolarmente il Consiglio federale sui loro affari e in particolare sui rischi e gli eventuali problemi connessi.
 
-Principio di collegialità
+<sup>2</sup> Il Consiglio federale può esigere che i suoi membri e il cancelliere della Confederazione gli forniscano determinate informazioni.
 
-1 Il Consiglio federale prende le sue decisioni collegialmente.
-2 I membri del Consiglio federale sostengono le decisioni del Collegio.
+###### Art. 13 Deliberazioni
 
-Art. 12a17
+<sup>1</sup> Il Consiglio federale prende le sue decisioni sugli affari preponderanti o di rilevanza politica dopo avere deliberato in comune e simultaneamente.
 
-Obbligo d’informare
+<sup>2</sup> Può sbrigare gli altri affari secondo una procedura semplificata.
 
-1 I membri del Consiglio federale e il cancelliere della Confederazione informano
+<sup>3</sup> Il contenuto essenziale delle deliberazioni e le decisioni del Consiglio federale sono sempre documentati per scritto. Il verbale delle sedute del Consiglio federale ne garantisce la tracciabilità; serve al Consiglio federale quale strumento di direzione.[^25]
 
-regolarmente il Consiglio federale sui loro affari e in particolare sui rischi e gli
-eventuali problemi connessi.
-2 Il Consiglio federale può esigere che i suoi membri e il cancelliere della Confederazione gli forniscano determinate informazioni.
-
-Art. 13
-
-Deliberazioni
-
-1 Il Consiglio federale prende le sue decisioni sugli affari preponderanti o di rile-
-
-vanza politica dopo avere deliberato in comune e simultaneamente.
-2 Può sbrigare gli altri affari secondo una procedura semplificata.
-3 Il contenuto essenziale delle deliberazioni e le decisioni del Consiglio federale
-
-sono sempre documentati per scritto. Il verbale delle sedute del Consiglio federale
-ne garantisce la tracciabilità; serve al Consiglio federale quale strumento di direzione.18
-Art. 14
-
-Direttive
+###### Art. 14 Direttive
 
 All’occorrenza, il Consiglio federale delinea gli obiettivi sostanziali e gli orientamenti di fondo indispensabili alla preparazione degli affari preponderanti o di rilevanza politica.
-Art. 15
 
-Procedura di corapporto
+###### Art. 15 Procedura di corapporto
 
-1 Gli affari deferiti per decisione al Consiglio federale sono sottoposti per corapporto
+<sup>1</sup> Gli affari deferiti per decisione al Consiglio federale sono sottoposti per corapporto ai membri del Consiglio federale.
 
-ai membri del Consiglio federale.
-2 La Cancelleria federale regola la procedura di corapporto.
+<sup>2</sup> La Cancelleria federale regola la procedura di corapporto.
 
-Art. 16
+###### Art. 16 Convocazione delle sedute
 
-Convocazione delle sedute
+<sup>1</sup> Il Consiglio federale si riunisce ogni qualvolta gli affari lo richiedano.
 
-1 Il Consiglio federale si riunisce ogni qualvolta gli affari lo richiedano.
+<sup>2</sup> Il Consiglio federale è convocato dal cancelliere della Confederazione su ordine del presidente della Confederazione.
 
-17
-18
+<sup>3</sup> Ciascun membro del Consiglio federale può chiedere in qualsiasi momento la convocazione di una seduta.
 
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895). La correzione della Commissione di redazione dell’AF del 22
-mag. 2017, pubblicata il 30 mag. 2017 concerne soltanto il testo francese (RU 2017
-3259).
+<sup>4</sup> In casi urgenti il presidente della Confederazione può derogare alla procedura ordinaria di convocazione e di deliberazione.
 
-7
+###### Art. 17 Riunioni e sedute speciali
 
-172.010
+Il Consiglio federale organizza riunioni e sedute speciali su questioni di ampia importanza.
 
-Consiglio federale e Amministrazione federale
+###### Art. 18 Presidenza e partecipanti
 
-2 Il Consiglio federale è convocato dal cancelliere della Confederazione su ordine
+<sup>1</sup> Il presidente della Confederazione dirige le deliberazioni del Consiglio federale.
 
-del presidente della Confederazione.
-3 Ciascun membro del Consiglio federale può chiedere in qualsiasi momento la con-
+<sup>2</sup> Il cancelliere della Confederazione partecipa alle deliberazioni del Consiglio federale con voto consultivo. Ha diritto di proposta per quanto concerne l’adempimento dei compiti della Cancelleria federale.[^26]
 
-vocazione di una seduta.
-4 In casi urgenti il presidente della Confederazione può derogare alla procedura
-ordinaria di convocazione e di deliberazione.
+<sup>3</sup> I vicecancellieri assistono alle deliberazioni salvo diversa disposizione del Consiglio federale.
 
-Art. 17
+<sup>4</sup> Qualora sembri opportuno per miglior cognizione e formazione della propria opinione, il Consiglio federale invita alle deliberazioni quadri dirigenti come pure specialisti interni ed esterni all’Amministrazione federale.
 
-Riunioni e sedute speciali
+###### Art. 19 Quorum
 
-Il Consiglio federale organizza riunioni e sedute speciali su questioni di ampia
-importanza.
-Art. 18
+<sup>1</sup> Le deliberazioni sono valide se sono presenti almeno quattro membri del Consiglio federale.
 
-Presidenza e partecipanti
+<sup>2</sup> Il Consiglio federale decide a maggioranza dei voti. È permessa l’astensione dal voto; una decisione per essere valida deve ottenere i voti di almeno tre membri.
 
-1 Il presidente della Confederazione dirige le deliberazioni del Consiglio federale.
-2 Il cancelliere della Confederazione partecipa alle deliberazioni del Consiglio fede-
+<sup>3</sup> Il presidente partecipa alla votazione. A parità di voti il suo voto conta doppio, sempreché non si tratti di nomine.
 
-rale con voto consultivo. Ha diritto di proposta per quanto concerne l’adempimento
-dei compiti della Cancelleria federale.19
-3 I vicecancellieri assistono alle deliberazioni salvo diversa disposizione del Con-
+###### Art. 20 Obbligo di ricusazione
 
-siglio federale.
-4 Qualora sembri opportuno per miglior cognizione e formazione della propria opi-
+<sup>1</sup> I membri del Consiglio federale e le persone citate nell’articolo 18 si ricusano in qualsiasi affare in cui abbiano un interesse personale diretto.
 
-nione, il Consiglio federale invita alle deliberazioni quadri dirigenti come pure specialisti interni ed esterni all’Amministrazione federale.
-Art. 19
+<sup>2</sup> Se si tratta di prendere decisioni o statuire su ricorsi, si applicano le disposizioni sulla ricusazione della legge federale del 20 dicembre 1968[^27] sulla procedura amministrativa.
 
-Quorum
+###### Art. 21 Porte chiuse
 
-1 Le deliberazioni sono valide se sono presenti almeno quattro membri del Consiglio
+Le deliberazioni del Consiglio federale come pure la procedura di corapporto ai sensi dell’articolo 15 non sono pubbliche. L’informazione è retta dall’articolo 10.
 
-federale.
-2 Il Consiglio federale decide a maggioranza dei voti. È permessa l’astensione dal
+###### Art. 22[^28] Supplenza
 
-voto; una decisione per essere valida deve ottenere i voti di almeno tre membri.
-3 Il presidente partecipa alla votazione. A parità di voti il suo voto conta doppio,
+<sup>1</sup> Il Consiglio federale designa al suo interno un supplente per ogni membro.
 
-sempreché non si tratti di nomine.
-Art. 20
+<sup>2</sup> Ciascun membro del Consiglio federale provvede affinché in caso di eventi imprevisti il suo supplente sia informato in modo rapido ed esaustivo degli affari importanti e delle decisioni da prendere.
 
-Obbligo di ricusazione
+<sup>3</sup> Ciascun membro del Consiglio federale e il rispettivo supplente provvedono a una corretta trasmissione degli affari.
 
-1 I membri del Consiglio federale e le persone citate nell’articolo 18 si ricusano in
+###### Art. 23[^29] Delegazioni del Consiglio federale
 
-qualsiasi affare in cui abbiano un interesse personale diretto.
-2 Se si tratta di prendere decisioni o statuire su ricorsi, si applicano le disposizioni
+<sup>1</sup> Il Consiglio federale può, per determinati affari, costituire delegazioni al suo interno. Esse di regola sono composte di tre membri.
 
-sulla ricusazione della legge federale del 20 dicembre 196820 sulla procedura amministrativa.
+<sup>2</sup> Le delegazioni preparano le deliberazioni e le decisioni del Consiglio federale oppure conducono trattative in nome del Collegio governativo con altre autorità svizzere o estere oppure con privati. Non hanno poteri decisionali.
 
-19
-20
+<sup>3</sup> Le delegazioni informano regolarmente il Consiglio federale sulle loro deliberazioni.
 
-8
+<sup>4</sup> La Cancelleria federale dirige la segreteria che, in particolare, mette a verbale le deliberazioni delle delegazioni e gestisce la documentazione.
 
-Nuovo testo del per. giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
-(RU 2013 4549; FF 2002 1895, 2010 6895).
-RS 172.021
+###### Art. 24 Ordinanza sull’organizzazione
 
-Organizzazione del Governo e dell’Amministrazione. L
+Il Consiglio federale disciplina in un’ordinanza i dettagli concernenti l’esercizio delle sue funzioni.
 
-Art. 21
+## Capitolo 2: Il presidente della Confederazione
 
-172.010
+###### Art. 25 Funzioni nel Collegio governativo
 
-Porte chiuse
+<sup>1</sup> Il presidente della Confederazione dirige il Consiglio federale.
 
-Le deliberazioni del Consiglio federale come pure la procedura di corapporto ai
-sensi dell’articolo 15 non sono pubbliche. L’informazione è retta dall’articolo 10.
-Art. 2221
+<sup>2</sup>
 
-Supplenza
+Il presidente della Confederazione:
 
-1 Il Consiglio federale designa al suo interno un supplente per ogni membro.
-2 Ciascun membro del Consiglio federale provvede affinché in caso di eventi imprevisti il suo supplente sia informato in modo rapido ed esaustivo degli affari importanti e delle decisioni da prendere.
-3 Ciascun membro del Consiglio federale e il rispettivo supplente provvedono a una
+- a. provvede affinché le incombenze del Consiglio federale siano assunte e adempiute tempestivamente, con efficacia e in modo coordinato;
+- a<sup>bis</sup>.[^30] coordina gli affari preponderanti che concernono diversi dipartimenti o che hanno una portata maggiore per il Paese;
+- b.[^31] prepara le deliberazioni del Consiglio federale, fissa gli affari da deliberare e fa da conciliatore in caso di divergenze;
+- b<sup>bis</sup>.[^32] può incaricare un membro del Consiglio federale di sottoporre entro un termine stabilito un determinato affare al Consiglio federale;
+- c. controlla che la vigilanza del Consiglio federale sull’Amministrazione federale sia organizzata ed espletata in modo appropriato;
+- d. può in ogni momento ordinare chiarimenti su determinati affari e propone al Consiglio federale le misure opportune.
 
-corretta trasmissione degli affari.
-Art. 2322
+###### Art. 26 Decisioni presidenziali
 
-Delegazioni del Consiglio federale
+<sup>1</sup> In casi urgenti, il presidente della Confederazione ordina provvedimenti cautelari.
 
-1 Il
+<sup>2</sup> Se è impossibile una deliberazione ordinaria o straordinaria, decide in luogo del Consiglio federale.
 
-Consiglio federale può, per determinati affari, costituire delegazioni al suo
-interno. Esse di regola sono composte di tre membri.
+<sup>3</sup> Deve successivamente sottoporre le sue decisioni all’approvazione del Consiglio federale.
 
-2 Le delegazioni preparano le deliberazioni e le decisioni del Consiglio federale
+<sup>4</sup> Il Consiglio federale può inoltre autorizzare il presidente della Confederazione a decidere personalmente questioni di natura prevalentemente formale.
 
-oppure conducono trattative in nome del Collegio governativo con altre autorità
-svizzere o estere oppure con privati. Non hanno poteri decisionali.
-3 Le delegazioni informano regolarmente il Consiglio federale sulle loro delibera-
+###### Art. 27 Supplenza
 
-zioni.
-4 La Cancelleria federale dirige la segreteria che, in particolare, mette a verbale le
+<sup>1</sup> Il vicepresidente supplisce il presidente della Confederazione e ne assume tutte le incombenze qualora questi sia impedito di espletare le sue funzioni.
 
-deliberazioni delle delegazioni e gestisce la documentazione.
-Art. 24
+<sup>2</sup> Il Consiglio federale può delegare al vicepresidente determinate competenze presidenziali.
 
-Ordinanza sull’organizzazione
+###### Art. 28 Rappresentanza
 
-Il Consiglio federale disciplina in un’ordinanza i dettagli concernenti l’esercizio
-delle sue funzioni.
+Il presidente della Confederazione rappresenta il Consiglio federale nel Paese e all’estero.
 
-Capitolo 2: Il presidente della Confederazione
-Art. 25
-
-Funzioni nel Collegio governativo
-
-1 Il presidente della Confederazione dirige il Consiglio federale.
-2 Il presidente della Confederazione:
-
-a.
-
-21
-22
-
-provvede affinché le incombenze del Consiglio federale siano assunte e
-adempiute tempestivamente, con efficacia e in modo coordinato;
-
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
-(RU 2013 4549; FF 2002 1895, 2010 6895).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
-(RU 2013 4549; FF 2002 1895, 2010 6895).
-
-9
-
-172.010
-
-Consiglio federale e Amministrazione federale
-
-abis.23 coordina gli affari preponderanti che concernono diversi dipartimenti o che
-hanno una portata maggiore per il Paese;
-b.24 prepara le deliberazioni del Consiglio federale, fissa gli affari da deliberare e
-fa da conciliatore in caso di divergenze;
-bbis.25 può incaricare un membro del Consiglio federale di sottoporre entro un
-termine stabilito un determinato affare al Consiglio federale;
-c.
-
-controlla che la vigilanza del Consiglio federale sull’Amministrazione federale sia organizzata ed espletata in modo appropriato;
-
-d.
-
-può in ogni momento ordinare chiarimenti su determinati affari e propone al
-Consiglio federale le misure opportune.
-
-Art. 26
-
-Decisioni presidenziali
-
-1 In casi urgenti, il presidente della Confederazione ordina provvedimenti cautelari.
-2 Se è impossibile una deliberazione ordinaria o straordinaria, decide in luogo del
-
-Consiglio federale.
-3 Deve successivamente sottoporre le sue decisioni all’approvazione del Consiglio
-
-federale.
-4 Il Consiglio federale può inoltre autorizzare il presidente della Confederazione a
-
-decidere personalmente questioni di natura prevalentemente formale.
-Art. 27
-
-Supplenza
-
-1 Il vicepresidente supplisce il presidente della Confederazione e ne assume tutte le
-
-incombenze qualora questi sia impedito di espletare le sue funzioni.
-2 Il Consiglio federale può delegare al vicepresidente determinate competenze presi-
-
-denziali.
-Art. 28
-
-Rappresentanza
-
-Il presidente della Confederazione rappresenta il Consiglio federale nel Paese e
-all’estero.
-Art. 29
-
-Rapporti con i Cantoni
+###### Art. 29 Rapporti con i Cantoni
 
 Il presidente della Confederazione cura i rapporti della Confederazione con i Cantoni in questioni comuni di natura generale.
 
-23
-24
-25
+###### Art. 29a[^33] Servizio presidenziale
 
-10
+<sup>1</sup> Il presidente della Confederazione dispone di un servizio presidenziale per l’adempimento dei suoi compiti specifici, in particolare in materia di relazioni internazionali, comunicazione, protocollo e aspetti organizzativi.
 
-Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
-(RU 2013 4549; FF 2002 1895, 2010 6895).
-Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
+<sup>2</sup> Il servizio presidenziale è aggregato alla Cancelleria federale.
 
-Organizzazione del Governo e dell’Amministrazione. L
+## Capitolo 3: Il cancelliere della Confederazione
 
-Art. 29a26
+###### Art. 30 Funzioni
 
-172.010
+<sup>1</sup> Il cancelliere della Confederazione è il capo dello stato maggiore del Consiglio federale.
 
-Servizio presidenziale
-
-1 Il presidente della Confederazione dispone di un servizio presidenziale per l’adem-
-
-pimento dei suoi compiti specifici, in particolare in materia di relazioni internazionali, comunicazione, protocollo e aspetti organizzativi.
-2 Il servizio presidenziale è aggregato alla Cancelleria federale.
-
-Capitolo 3: Il cancelliere della Confederazione
-Art. 30
-
-Funzioni
-
-1 Il cancelliere della Confederazione è il capo dello stato maggiore del Consiglio
-
-federale.
-2 Il cancelliere della Confederazione:
-
-a.
-
-assiste il presidente della Confederazione e il Consiglio federale nell’adempimento dei loro compiti;
-
-b.
-
-nei confronti dell’Assemblea federale esegue i compiti attribuitigli dalla
-Costituzione e dalla legge.
-
-Art. 31
-
-Organizzazione
-
-1 Il cancelliere della Confederazione dirige la Cancelleria federale e riguardo ad essa
-
-ha lo statuto di un capo di dipartimento.
-2 I vicecancellieri sono i supplenti del cancelliere della Confederazione.
-3 L’organizzazione e la direzione della Cancelleria federale sono rette, salvo dispo-
-
-sizioni contrarie del Consiglio federale, dalle disposizioni applicabili all’insieme
-dell’Amministrazione federale, ad esclusione di quelle che si riferiscono alle segreterie generali dei dipartimenti.
-Art. 32
-
-Consulenza e assistenza
+<sup>2</sup>
 
 Il cancelliere della Confederazione:
 
-26
+- a. assiste il presidente della Confederazione e il Consiglio federale nell’adempimento dei loro compiti;
+- b. nei confronti dell’Assemblea federale esegue i compiti attribuitigli dalla Costituzione e dalla legge.
 
-a.
+###### Art. 31 Organizzazione
 
-consiglia e assiste il presidente della Confederazione e il Consiglio federale
-nella pianificazione e nel coordinamento a livello governativo;
+<sup>1</sup> Il cancelliere della Confederazione dirige la Cancelleria federale e riguardo ad essa ha lo statuto di un capo di dipartimento.
 
-b.
+<sup>2</sup> I vicecancellieri sono i supplenti del cancelliere della Confederazione.
 
-elabora per il presidente della Confederazione il programma di lavoro e la
-pianificazione degli affari del Consiglio federale e vigila sull’esecuzione dei
-medesimi;
+<sup>3</sup> L’organizzazione e la direzione della Cancelleria federale sono rette, salvo disposizioni contrarie del Consiglio federale, dalle disposizioni applicabili all’insieme dell’Amministrazione federale, ad esclusione di quelle che si riferiscono alle segreterie generali dei dipartimenti.
 
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
+###### Art. 32 Consulenza e assistenza
 
-11
+Il cancelliere della Confederazione:
 
-172.010
+- a. consiglia e assiste il presidente della Confederazione e il Consiglio federale nella pianificazione e nel coordinamento a livello governativo;
+- b. elabora per il presidente della Confederazione il programma di lavoro e la pianificazione degli affari del Consiglio federale e vigila sull’esecuzione dei medesimi;
+- c.[^34] coopera alla preparazione e all’attuazione delle deliberazioni del Consiglio federale ed è responsabile della messa a verbale e della stesura delle decisioni;
+- c<sup>bis</sup>.[^35] vigila per conto del Consiglio federale sullo stato dei suoi affari e dei mandati dell’Assemblea federale, nonché sulla loro conformità materiale al programma di legislatura, agli obiettivi annuali del Consiglio federale e ad altre pianificazioni della Confederazione e, in caso di nuovi sviluppi, può presentare proposte al Consiglio federale;
+- c<sup>ter</sup>.[^36] provvede a un’analisi a lungo termine e continua della situazione e del contesto e ne riferisce regolarmente al Consiglio federale;
+- d. prepara, operando in stretto contatto con i dipartimenti, i rapporti del Consiglio federale all’Assemblea federale sulle direttive della politica governativa e sulla gestione del Consiglio federale;
+- e. consiglia il presidente della Confederazione e il Consiglio federale sulla direzione generale dell’Amministrazione federale e assume funzioni di vigilanza;
+- f. assiste il Consiglio federale nei suoi rapporti con l’Assemblea federale;
+- g.[^37] consiglia e assiste il Consiglio federale nell’individuare tempestivamente situazioni di crisi e nel farvi fronte.
 
-Consiglio federale e Amministrazione federale
+###### Art. 33 Coordinamento
 
-c.27 coopera alla preparazione e all’attuazione delle deliberazioni del Consiglio
-federale ed è responsabile della messa a verbale e della stesura delle decisioni;
-cbis.28 vigila per conto del Consiglio federale sullo stato dei suoi affari e dei mandati dell’Assemblea federale, nonché sulla loro conformità materiale al programma di legislatura, agli obiettivi annuali del Consiglio federale e ad altre
-pianificazioni della Confederazione e, in caso di nuovi sviluppi, può presentare proposte al Consiglio federale;
-cter.29 provvede a un’analisi a lungo termine e continua della situazione e del contesto e ne riferisce regolarmente al Consiglio federale;
-d.
+<sup>1</sup> Il cancelliere della Confederazione cura il coordinamento fra i dipartimenti.
 
-prepara, operando in stretto contatto con i dipartimenti, i rapporti del Consiglio federale all’Assemblea federale sulle direttive della politica governativa
-e sulla gestione del Consiglio federale;
+<sup>1bis</sup> Il cancelliere della Confederazione assume l’organizzazione dei compiti interdipartimentali di coordinamento per individuare tempestivamente situazioni di crisi e farvi fronte.[^38]
 
-e.
+<sup>2</sup> Cura inoltre il coordinamento con l’amministrazione del Parlamento. Consulta in particolare il segretario generale dell’Assemblea federale allorquando affari del Consiglio federale o di servizi ad esso subordinati concernono direttamente la procedura e l’organizzazione della stessa o dei servizi del Parlamento. Può partecipare con voto consultivo alle sedute della Delegazione amministrativa dell’Assemblea federale.[^39]
 
-consiglia il presidente della Confederazione e il Consiglio federale sulla
-direzione generale dell’Amministrazione federale e assume funzioni di vigilanza;
+###### Art. 33a[^40] Diritto all’informazione
 
-f.
+Per adempiere i suoi compiti, il cancelliere della Confederazione può esigere che i dipartimenti gli forniscano informazioni.
 
-assiste il Consiglio federale nei suoi rapporti con l’Assemblea federale;
+###### Art. 34[^41] Informazione
 
-g.30 consiglia e assiste il Consiglio federale nell’individuare tempestivamente situazioni di crisi e nel farvi fronte.
-Art. 33
+<sup>1</sup> In collaborazione con i dipartimenti, il portavoce del Consiglio federale prende le misure necessarie per informare l’opinione pubblica.
 
-Coordinamento
+<sup>2</sup> Il cancelliere della Confederazione garantisce l’informazione interna tra Consiglio federale e dipartimenti.
 
-1 Il cancelliere della Confederazione cura il coordinamento fra i dipartimenti.
-1bis Il cancelliere della Confederazione assume l’organizzazione dei compiti interdipartimentali di coordinamento per individuare tempestivamente situazioni di crisi e
-farvi fronte.31
-2 Cura inoltre il coordinamento con l’amministrazione del Parlamento. Consulta in
+# Titolo terzo: L’Amministrazione federale
 
-particolare il segretario generale dell’Assemblea federale allorquando affari del Consiglio federale o di servizi ad esso subordinati concernono direttamente la procedura e
-l’organizzazione della stessa o dei servizi del Parlamento. Può partecipare con voto
-consultivo alle sedute della Delegazione amministrativa dell’Assemblea federale.32
+## Capitolo 1: Direzione e principi direttivi
 
-27
-28
-29
-30
-31
-32
+###### Art. 35 Direzione
 
-12
+<sup>1</sup> Il Consiglio federale e i capi di dipartimento dirigono l’Amministrazione federale.
 
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
-(RU 2013 4549; FF 2002 1895, 2010 6895).
-Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000
-273; FF 1999 4178 4961).
+<sup>2</sup> Ciascun membro del Consiglio federale dirige un dipartimento.
 
-Organizzazione del Governo e dell’Amministrazione. L
+<sup>3</sup> Il Consiglio federale ripartisce i dipartimenti fra i suoi membri; questi hanno l’obbligo di assumere il dipartimento loro assegnato.
 
-Art. 33a33
+<sup>4</sup> Il Consiglio federale può modificare in ogni momento la ripartizione dei dipartimenti.
 
-172.010
+###### Art. 36 Principi direttivi
 
-Diritto all’informazione
+<sup>1</sup> Il Consiglio federale e i capi di dipartimento definiscono gli obiettivi dell’Amministrazione federale e fissano le priorità.
 
-Per adempiere i suoi compiti, il cancelliere della Confederazione può esigere che i
-dipartimenti gli forniscano informazioni.
-Art. 3434
+<sup>2</sup> Quando delegano l’esecuzione diretta dei compiti a gruppi di lavoro o a unità dell’Amministrazione federale, li dotano delle competenze e dei mezzi necessari.
 
-Informazione
+<sup>3</sup> Valutano le prestazioni dell’Amministrazione federale e controllano periodicamente gli obiettivi che le hanno posto.
 
-1 In collaborazione con i dipartimenti, il portavoce del Consiglio federale prende le
+<sup>4</sup> Vegliano affinché i collaboratori siano selezionati con cura e assicura il loro perfezionamento.
 
-misure necessarie per informare l’opinione pubblica.
-2 Il cancelliere della Confederazione garantisce l’informazione interna tra Consiglio
+## Capitolo 2: I dipartimenti
 
-federale e dipartimenti.
+### Sezione 1: Capi di dipartimento
 
-Titolo terzo: L’Amministrazione federale
-Capitolo 1: Direzione e principi direttivi
-Art. 35
+###### Art. 37 Direzione e responsabilità
 
-Direzione
+<sup>1</sup> Il capo di dipartimento dirige il dipartimento e ne assume la responsabilità politica.
 
-1 Il Consiglio federale e i capi di dipartimento dirigono l’Amministrazione federale.
-2 Ciascun membro del Consiglio federale dirige un dipartimento.
-3 Il Consiglio federale ripartisce i dipartimenti fra i suoi membri; questi hanno l’ob-
+<sup>2</sup>
 
-bligo di assumere il dipartimento loro assegnato.
-4 Il Consiglio federale può modificare in ogni momento la ripartizione dei diparti-
+Il capo di dipartimento:
 
-menti.
-Art. 36
+- a. definisce gli orientamenti generali della sua direzione;
+- b. delega se necessario l’esecuzione diretta dei compiti dipartimentali a unità amministrative subordinate e a singoli collaboratori;
+- c. fissa, nei limiti della presente legge, l’organizzazione del suo dipartimento.
 
-Principi direttivi
+###### Art. 38 Strumenti di direzione
 
-1 Il Consiglio federale e i capi di dipartimento definiscono gli obiettivi dell’Ammi-
+In seno al dipartimento il capo di dipartimento ha per principio il diritto illimitato di dare istruzioni, procedere a controlli e intervenire personalmente. Sono salve le disposizioni particolari concernenti talune unità amministrative o le competenze specifiche conferite dalla legislazione federale.
 
-nistrazione federale e fissano le priorità.
-2 Quando delegano l’esecuzione diretta dei compiti a gruppi di lavoro o a unità
+###### Art. 38a[^42] Convenzioni sulle prestazioni
 
-dell’Amministrazione federale, li dotano delle competenze e dei mezzi necessari.
-3 Valutano le prestazioni dell’Amministrazione federale e controllano periodicamen-
+<sup>1</sup>
 
-te gli obiettivi che le hanno posto.
-4 Vegliano affinché i collaboratori siano selezionati con cura e assicura il loro per-
+I dipartimenti gestiscono mediante convenzioni annuali sulle prestazioni:
 
-fezionamento.
+- a. le unità amministrative dell’Amministrazione federale centrale;
+- b. le unità amministrative dell’Amministrazione federale decentralizzata che non tengono una contabilità propria.
 
-33
-34
+<sup>2</sup> Il Controllo federale delle finanze è escluso dalla gestione mediante convenzione sulle prestazioni. Il Consiglio federale può prevedere altre eccezioni.
 
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
-(RU 2000 2095; FF 1997 III 1291, 1999 2180).
+<sup>3</sup> Se gruppi e uffici gestiscono unità amministrative che dispongono di un proprio preventivo globale, il dipartimento può delegare loro la competenza di concludere le convenzioni sulle prestazioni con tali unità amministrative.
 
-13
+<sup>4</sup> Nella convenzione sulle prestazioni i compiti delle unità amministrative sono articolati in progetti e gruppi di prestazioni. I compiti devono essere associati a obiettivi misurabili.
 
-172.010
+<sup>5</sup> Le unità amministrative presentano annualmente un rapporto sul conseguimento degli obiettivi. All’inizio di ogni programma di legislatura controllano la struttura e gli obiettivi dei loro gruppi di prestazioni.
 
-Consiglio federale e Amministrazione federale
-
-Capitolo 2: I dipartimenti
-Sezione 1: Capi di dipartimento
-Art. 37
-
-Direzione e responsabilità
-
-1 Il capo di dipartimento dirige il dipartimento e ne assume la responsabilità politica.
-2 Il capo di dipartimento:
-
-a.
-
-definisce gli orientamenti generali della sua direzione;
-
-b.
-
-delega se necessario l’esecuzione diretta dei compiti dipartimentali a unità
-amministrative subordinate e a singoli collaboratori;
-
-c.
-
-fissa, nei limiti della presente legge, l’organizzazione del suo dipartimento.
-
-Art. 38
-
-Strumenti di direzione
-
-In seno al dipartimento il capo di dipartimento ha per principio il diritto illimitato di
-dare istruzioni, procedere a controlli e intervenire personalmente. Sono salve le
-disposizioni particolari concernenti talune unità amministrative o le competenze specifiche conferite dalla legislazione federale.
-Art. 38a35
-
-Convenzioni sulle prestazioni
-
-1 I dipartimenti gestiscono mediante convenzioni annuali sulle prestazioni:
-
-a.
-
-le unità amministrative dell’Amministrazione federale centrale;
-
-b.
-
-le unità amministrative dell’Amministrazione federale decentralizzata che
-non tengono una contabilità propria.
-
-2 Il Controllo federale delle finanze è escluso dalla gestione mediante convenzione
-
-sulle prestazioni. Il Consiglio federale può prevedere altre eccezioni.
-3 Se gruppi e uffici gestiscono unità amministrative che dispongono di un proprio
-
-preventivo globale, il dipartimento può delegare loro la competenza di concludere le
-convenzioni sulle prestazioni con tali unità amministrative.
-4 Nella convenzione sulle prestazioni i compiti delle unità amministrative sono arti-
-
-colati in progetti e gruppi di prestazioni. I compiti devono essere associati a obiettivi
-misurabili.
-5 Le unità amministrative presentano annualmente un rapporto sul conseguimento
-
-degli obiettivi. All’inizio di ogni programma di legislatura controllano la struttura e
-gli obiettivi dei loro gruppi di prestazioni.
-Art. 39
-
-Collaboratori personali
+###### Art. 39 Collaboratori personali
 
 Il capo di dipartimento può nominare collaboratori personali, di cui definisce i compiti.
-35
 
-14
+###### Art. 40 Informazione
 
-Introdotto dal n. 2 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione
-dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+Il capo di dipartimento adotta, d’intesa con la Cancelleria federale, le misure necessarie per la pubblica informazione sull’attività del suo dipartimento e designa chi è responsabile dell’informazione.
 
-Organizzazione del Governo e dell’Amministrazione. L
+### Sezione 2: Segreterie generali
 
-Art. 40
+###### Art. 41 Statuto
 
-172.010
+<sup>1</sup> Ogni dipartimento è dotato di una segreteria generale che svolge la funzione di stato maggiore generale del dipartimento. La segreteria generale può essere incaricata anche di compiti di altra natura.
 
-Informazione
+<sup>2</sup> Il segretario generale è il capo di stato maggiore del dipartimento.
 
-Il capo di dipartimento adotta, d’intesa con la Cancelleria federale, le misure necessarie per la pubblica informazione sull’attività del suo dipartimento e designa chi è
-responsabile dell’informazione.
+###### Art. 42 Funzioni
 
-Sezione 2: Segreterie generali
-Art. 41
+<sup>1</sup> Il segretario generale assiste il capo di dipartimento nella pianificazione, nell’organizzazione e nel coordinamento delle attività dipartimentali, come pure negli affari che competono al capo di dipartimento.
 
-Statuto
+<sup>2</sup> Assume compiti di vigilanza conformemente alle istruzioni del capo di dipartimento.
 
-1 Ogni dipartimento è dotato di una segreteria generale che svolge la funzione di
+<sup>3</sup> Vigila affinché i programmi e le attività del dipartimento siano coordinati con quelli degli altri dipartimenti e del Consiglio federale.
 
-stato maggiore generale del dipartimento. La segreteria generale può essere incaricata anche di compiti di altra natura.
-2 Il segretario generale è il capo di stato maggiore del dipartimento.
+<sup>4</sup> Assiste il capo di dipartimento nella preparazione delle deliberazioni del Consiglio federale.
 
-Art. 42
+### Sezione 3: Uffici e gruppi di uffici
 
-Funzioni
+###### Art. 43 Statuto e funzioni
 
-1 Il segretario generale assiste il capo di dipartimento nella pianificazione, nell’or-
+<sup>1</sup> Gli uffici sono le unità amministrative principali; essi curano gli affari amministrativi.
 
-ganizzazione e nel coordinamento delle attività dipartimentali, come pure negli
-affari che competono al capo di dipartimento.
-2 Assume compiti di vigilanza conformemente alle istruzioni del capo di diparti-
+<sup>2</sup> Il Consiglio federale definisce in un’ordinanza l’articolazione dell’Amministrazione federale in uffici. Attribuisce agli uffici campi d’attività quanto più possibile connessi e ne fissa i compiti.
 
-mento.
-3 Vigila affinché i programmi e le attività del dipartimento siano coordinati con
+<sup>3</sup> Il Consiglio federale attribuisce gli uffici ai dipartimenti secondo criteri gestionali e con riguardo alla coesione dei compiti e agli equilibri materiali e politici. Può in ogni tempo ridistribuire gli uffici.
 
-quelli degli altri dipartimenti e del Consiglio federale.
-4 Assiste il capo di dipartimento nella preparazione delle deliberazioni del Consiglio
+<sup>4</sup> I capi di dipartimento definiscono la struttura di base degli uffici subordinati ai loro dipartimenti. Con l’approvazione del Consiglio federale possono riunire gli uffici in gruppi.
 
-federale.
+<sup>5</sup> I direttori definiscono la struttura particolareggiata dei loro uffici.
 
-Sezione 3: Uffici e gruppi di uffici
-Art. 43
+###### Art. 44[^43]
 
-Statuto e funzioni
+###### Art. 45 Direzione e responsabilità
 
-1 Gli uffici sono le unità amministrative principali; essi curano gli affari amministra-
+I direttori dei gruppi e degli uffici sono responsabili di fronte ai loro superiori della direzione delle unità amministrative loro subordinate e dell’esecuzione dei compiti loro assegnati.
 
-tivi.
-2 Il Consiglio federale definisce in un’ordinanza l’articolazione dell’Amministra-
+### Sezione 4: Segretari di Stato[^44]
 
-zione federale in uffici. Attribuisce agli uffici campi d’attività quanto più possibile
-connessi e ne fissa i compiti.
-3 Il Consiglio federale attribuisce gli uffici ai dipartimenti secondo criteri gestionali
+###### Art. 45a[^45] Nomina e funzione
 
-e con riguardo alla coesione dei compiti e agli equilibri materiali e politici. Può in
-ogni tempo ridistribuire gli uffici.
-4 I capi di dipartimento definiscono la struttura di base degli uffici subordinati ai loro
+<sup>1</sup> Il Consiglio federale può conferire il titolo di segretario di Stato ai direttori di uffici o di gruppi responsabili di settori di competenza importanti di un dipartimento. Gli uffici o i gruppi diretti da un segretario di Stato possono portare la designazione di Segreteria di Stato.
 
-dipartimenti. Con l’approvazione del Consiglio federale possono riunire gli uffici in
-gruppi.
-5 I direttori definiscono la struttura particolareggiata dei loro uffici.
+<sup>2</sup> I segretari di Stato assistono e sgravano i capi di dipartimento segnatamente nelle relazioni con l’estero.
 
-15
+###### Art. 46[^46] Conferimento temporaneo del titolo di «segretario di Stato»
 
-172.010
+Il Consiglio federale può conferire temporaneamente il titolo di «segretario di Stato» a persone dell’Amministrazione federale che, su suo mandato, rappresentano la Svizzera in negoziati internazionali al più alto livello.
 
-Consiglio federale e Amministrazione federale
+## Capitolo 3:[^47] Emolumenti
 
-Art. 4436
-Art. 45
+###### Art. 46a
 
-Direzione e responsabilità
+<sup>1</sup> Il Consiglio federale emana disposizioni sulla riscossione di adeguati emolumenti per le decisioni e le prestazioni di servizi dell’amministrazione federale.
 
-I direttori dei gruppi e degli uffici sono responsabili di fronte ai loro superiori della
-direzione delle unità amministrative loro subordinate e dell’esecuzione dei compiti
-loro assegnati.
+<sup>2</sup>
 
-Sezione 4: Segretari di Stato37
-Art. 45a38
+Esso stabilisce le modalità di riscossione, in particolare:
 
-Nomina e funzione
+- a. la procedura di riscossione;
+- b. l’ammontare degli emolumenti;
+- c. la responsabilità in caso di pluralità di persone assoggettate all’emolumento;
+- d. la prescrizione del diritto di riscossione.
 
-1 Il Consiglio federale può conferire il titolo di segretario di Stato ai direttori di uffici
+<sup>3</sup> Il Consiglio federale stabilisce gli emolumenti tenendo conto del principio di equivalenza e del principio di copertura dei costi.
 
-o di gruppi responsabili di settori di competenza importanti di un dipartimento. Gli
-uffici o i gruppi diretti da un segretario di Stato possono portare la designazione di
-Segreteria di Stato.
-2 I segretari di Stato assistono e sgravano i capi di dipartimento segnatamente nelle
+<sup>4</sup> Può prevedere eccezioni all’assoggettamento se la decisione o la prestazione di servizi riveste un interesse pubblico preponderante.
 
-relazioni con l’estero.
-Art. 4639
+# Titolo quarto: Competenze, pianificazione e coordinamento
 
-Conferimento temporaneo del titolo di «segretario di Stato»
+## Capitolo 1: Competenze
 
-Il Consiglio federale può conferire temporaneamente il titolo di «segretario di Stato»
-a persone dell’Amministrazione federale che, su suo mandato, rappresentano la
-Svizzera in negoziati internazionali al più alto livello.
+###### Art. 47 Decisioni
 
-Capitolo 3:40 Emolumenti
-Art. 46a
-1 Il Consiglio federale emana disposizioni sulla riscossione di adeguati emolumenti
-per le decisioni e le prestazioni di servizi dell’amministrazione federale.
-2 Esso stabilisce le modalità di riscossione, in particolare:
+<sup>1</sup> La decisione di un affare spetta, secondo l’entità del medesimo, al Consiglio federale, a un dipartimento, a un gruppo oppure a un ufficio.
 
-36
+<sup>2</sup> Il Consiglio federale stabilisce mediante ordinanza quale unità amministrativa sia legittimata a decidere in singoli affari oppure in un insieme di settori.
 
-37
-38
-39
-40
+<sup>3</sup> Nel caso in cui i dipartimenti non si accordino sulla competenza, decide il presidente della Confederazione.
 
-16
+<sup>4</sup> Le unità amministrative superiori e il Consiglio federale possono in ogni tempo avocare a sé la decisione su singole questioni.
 
-a.
+<sup>5</sup> Rimangono salve le competenze stabilite imperativamente dalla legislazione federale sull’organizzazione giudiziaria. Se il ricorso al Consiglio federale è inammissibile, quest’ultimo può dare istruzioni all’autorità federale amministrativa competente su come interpretare la legge.
 
-la procedura di riscossione;
+<sup>6</sup> Gli affari del Consiglio federale spettano di diritto al dipartimento competente per materia, in quanto le relative decisioni siano impugnabili con ricorso al Tribunale amministrativo federale. Rimane salvo il ricorso contro le decisioni del Consiglio federale di cui all’articolo 33 lettere a e b della legge del 17 giugno 2005[^48] sul Tribunale amministrativo federale.[^49]
 
-b.
+###### Art. 48 Attività normativa
 
-l’ammontare degli emolumenti;
+<sup>1</sup> Il Consiglio federale può delegare ai dipartimenti la competenza di emanare norme di diritto. Esso tiene conto al riguardo della portata di tali norme.
 
-Abrogato dal n. 2 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione
-dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014
-711).
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
-(RU 2013 4549; FF 2002 1895, 2010 6895).
-Introdotto dal n. I 3 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
-dal 1° gen. 2005 (RU 2004 1633; FF 2003 4857).
+<sup>2</sup> Una tale delega a gruppi o uffici è ammissibile soltanto se autorizzata da una legge federale o da un decreto federale di obbligatorietà generale.
 
-Organizzazione del Governo e dell’Amministrazione. L
+###### Art. 48a[^50] Conclusione, modifica e denuncia di trattati internazionali
 
-172.010
+<sup>1</sup> Il Consiglio federale può delegare a un dipartimento la competenza di concludere, modificare e denunciare trattati internazionali. Per trattati di portata limitata o per modifiche e denunce di portata limitata può delegare questa competenza anche a un gruppo o a un ufficio federale.
 
-c.
+<sup>2</sup> Riferisce annualmente all’Assemblea federale sui trattati conclusi, modificati e denunciati da esso stesso, dai dipartimenti, dai gruppi o dagli uffici federali. Soltanto la Delegazione delle Commissioni della gestione viene informata dei trattati confidenziali o segreti.
 
-la responsabilità in caso di pluralità di persone assoggettate all’emolumento;
+###### Art. 49 Diritto di firma
 
-d.
+<sup>1</sup>
 
-la prescrizione del diritto di riscossione.
+Il capo di dipartimento può conferire alle seguenti persone il diritto di firmare in suo nome taluni atti o il mandato di firmarli:
 
-3 Il
+- a. al segretario generale o ai suoi supplenti;
+- b. ai membri della direzione di gruppi e uffici;
+- c. ad altre persone della segreteria generale nell’ambito delle competenze del dipartimento quale istanza di ricorso.
 
-Consiglio federale stabilisce gli emolumenti tenendo conto del principio di
-equivalenza e del principio di copertura dei costi.
+<sup>2</sup> Parimenti può delegare la firma di decisioni.[^51]
 
-4 Può prevedere eccezioni all’assoggettamento se la decisione o la prestazione di
+<sup>3</sup> I direttori dei gruppi e degli uffici come pure i segretari generali regolano il diritto di firma nel loro settore di competenza. I contratti, le decisioni o altri obblighi formali della Confederazione di importo superiore a 100 000 franchi richiedono la doppia firma.[^52]
 
-servizi riveste un interesse pubblico preponderante.
+<sup>4</sup> L’apertura di un conto bancario o postale in Svizzera richiede una firma supplementare dell’Amministrazione federale delle finanze.[^53]
 
-Titolo quarto: Competenze, pianificazione e coordinamento
-Capitolo 1: Competenze
-Art. 47
+<sup>5</sup> Il Consiglio federale può, in casi particolari, consentire deroghe all’obbligo della doppia firma.[^54]
 
-Decisioni
+###### Art. 50 Rapporti con l’esterno
 
-1 La decisione di un affare spetta, secondo l’entità del medesimo, al Consiglio fede-
+<sup>1</sup> Il Consiglio federale fissa i principi che regolano le relazioni internazionali dell’Amministrazione federale.
 
-rale, a un dipartimento, a un gruppo oppure a un ufficio.
-2 Il Consiglio federale stabilisce mediante ordinanza quale unità amministrativa sia
+<sup>2</sup> Le relazioni con i Governi cantonali sono di competenza del Consiglio federale e dei capi di dipartimento.
 
-legittimata a decidere in singoli affari oppure in un insieme di settori.
-3 Nel caso in cui i dipartimenti non si accordino sulla competenza, decide il presi-
+<sup>3</sup> I direttori dei gruppi e degli uffici intrattengono relazioni dirette, nei limiti della loro competenza, con altre autorità e servizi federali, cantonali e comunali, nonché con privati.
 
-dente della Confederazione.
-4 Le unità amministrative superiori e il Consiglio federale possono in ogni tempo
+## Capitolo 2: Pianificazione e coordinamento[^55]
 
-avocare a sé la decisione su singole questioni.
-5 Rimangono salve le competenze stabilite imperativamente dalla legislazione fede-
+###### Art. 51 Pianificazione
 
-rale sull’organizzazione giudiziaria. Se il ricorso al Consiglio federale è inammissibile, quest’ultimo può dare istruzioni all’autorità federale amministrativa competente su come interpretare la legge.
-6 Gli affari del Consiglio federale spettano di diritto al dipartimento competente per
+I dipartimenti, i gruppi e gli uffici pianificano le loro attività nell’ambito della pianificazione generale del Consiglio federale. I dipartimenti informano il Consiglio federale delle rispettive pianificazioni.
 
-materia, in quanto le relative decisioni siano impugnabili con ricorso al Tribunale
-amministrativo federale. Rimane salvo il ricorso contro le decisioni del Consiglio
-federale di cui all’articolo 33 lettere a e b della legge del 17 giugno 200541 sul Tribunale amministrativo federale.42
-Art. 48
+###### Art. 52 Coordinamento a livello governativo
 
-Attività normativa
+Il Consiglio federale e le sue delegazioni, nonché la Cancelleria federale, adempiono i compiti di coordinamento attribuiti loro dalla Costituzione e dalla legge.
 
-1 Il Consiglio federale può delegare ai dipartimenti la competenza di emanare norme
+###### Art. 53 Conferenza dei segretari generali
 
-di diritto. Esso tiene conto al riguardo della portata di tali norme.
-2 Una tale delega a gruppi o uffici è ammissibile soltanto se autorizzata da una legge
+<sup>1</sup> La Conferenza dei segretari generali dirige, sotto la presidenza del cancelliere della Confederazione, i lavori di coordinamento in seno all’Amministrazione federale.
 
-federale o da un decreto federale di obbligatorietà generale.
+<sup>2</sup> Essa assume il coordinamento di compiti o affari dei quali non si occupa nessun altro organo di coordinamento, specialmente nel quadro della preparazione degli affari del Consiglio federale.
 
-41
-42
+<sup>3</sup> Su decisione del Consiglio federale, può trattare affari interdipartimentali e prepararli per il Consiglio stesso.
 
-RS 173.32
-Nuovo testo giusta il n. 9 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+<sup>4</sup> Il segretario generale dell’Assemblea federale può partecipare con voto consultivo alla Conferenza dei segretari generali.[^56]
 
-17
+###### Art. 54 Conferenza dei responsabili dell’informazione
 
-172.010
-Art. 48a43
+<sup>1</sup> La Conferenza dei responsabili dell’informazione riunisce il portavoce del Consiglio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.[^57]
 
-Consiglio federale e Amministrazione federale
+<sup>2</sup> La Conferenza tratta i problemi correnti dei Dipartimenti e del Consiglio federale in materia d’informazione; coordina e pianifica l’informazione.[^58]
 
-Conclusione di trattati internazionali
+<sup>3</sup> È presieduta dal portavoce del Consiglio federale.[^59]
 
-1 Il Consiglio federale può delegare a un dipartimento la competenza di concludere
+###### Art. 55 Altri organi permanenti di stato maggiore, pianificazione e coordinamento
 
-trattati internazionali. Per trattati di portata limitata, può delegare questa competenza
-anche a un aggruppamento o a un ufficio federale.
-2 Riferisce annualmente all’Assemblea federale sui trattati conclusi da esso stesso,
-dai dipartimenti, dagli aggruppamenti o dagli uffici federali. Soltanto la Delegazione
-delle Commissioni della gestione viene informata dei trattati non pubblicati in virtù
-dell’articolo 6 della legge del 18 giugno 200444 sulle pubblicazioni ufficiali.45
+Il Consiglio federale e i dipartimenti possono istituire altre conferenze o unità amministrative indipendenti incaricate di compiti di stato maggiore, di pianificazione e di coordinamento.
 
-Art. 49
+###### Art. 56 Gruppi di lavoro interdipartimentali
 
-Diritto di firma
+Il Consiglio federale può istituire gruppi di lavoro incaricati di importanti compiti interdipartimentali di durata limitata.
 
-1 Il capo di dipartimento può conferire alle seguenti persone il diritto di firmare in
+## Capitolo 3: Consulenza esterna e commissioni extraparlamentari[^60]
 
-suo nome taluni atti o il mandato di firmarli:
-a.
+### Sezione 1: Consulenza esterna[^61]
 
-al segretario generale o ai suoi supplenti;
+###### Art. 57 …[^62]
 
-b.
+<sup>1</sup> Il Consiglio federale e i dipartimenti possono far capo alla consulenza di organizzazioni e persone esterne all’Amministrazione federale.
 
-ai membri della direzione di gruppi e uffici;
+<sup>2</sup> …[^63]
 
-c.
+### Sezione 2:[^64] Commissioni extraparlamentari
 
-ad altre persone della segreteria generale nell’ambito delle competenze del
-dipartimento quale istanza di ricorso.
+###### Art. 57a Scopo
 
-2 Parimenti può delegare la firma di decisioni.46
-3 I direttori dei gruppi e degli uffici come pure i segretari generali regolano il diritto
-di firma nel loro settore di competenza. I contratti, le decisioni o altri obblighi formali della Confederazione di importo superiore a 100 000 franchi richiedono la
-doppia firma.47
-4 L’apertura di un conto bancario o postale in Svizzera richiede una firma supple-
+<sup>1</sup> Le commissioni extraparlamentari prestano costantemente consulenza al Consiglio federale e all’Amministrazione federale nell’adempimento dei loro compiti.
 
-mentare dell’Amministrazione federale delle finanze.48
-5 Il Consiglio federale può, in casi particolari, consentire deroghe all’obbligo della
+<sup>2</sup> Esse prendono decisioni in quanto ne siano autorizzate da una legge federale.
 
-doppia firma.49
-Art. 50
+###### Art. 57b Condizioni
 
-Rapporti con l’esterno
+Può essere istituita una commissione extraparlamentare qualora l’adempimento dei compiti:
 
-1 Il
+- a. richieda conoscenze specialistiche particolari di cui l’Amministrazione federale non dispone;
+- b. richieda il coinvolgimento precoce dei Cantoni o di altre cerchie interessate; o
+- c. debba avvenire mediante un’unità dell’Amministrazione federale decentralizzata non vincolata a istruzioni.
 
-Consiglio federale fissa i principi che regolano le relazioni internazionali
-dell’Amministrazione federale.
+###### Art. 57c Istituzione
 
-43
-44
-45
-46
-47
-48
-49
+<sup>1</sup> Si rinuncia a istituire una commissione extraparlamentare qualora il compito possa essere adempiuto più adeguatamente da un’unità dell’Amministrazione federale centrale oppure da un’organizzazione o persona esterna all’Amministrazione federale.
 
-18
+<sup>2</sup> Il Consiglio federale istituisce commissioni extraparlamentari e ne nomina i membri.
 
-Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
-1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-RS 170.512
-Nuovo testo giusta il n. 1 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
-(RU 2015 3977; FF 2013 6069).
-Nuovo testo giusta il n. II 5 della LF del 20 mar. 2008 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Nuovo testo giusta il n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione
-2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-Introdotto dal n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
-2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-Introdotto dal n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
-2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+<sup>3</sup> I membri rimangono in funzione quattro anni.
 
-Organizzazione del Governo e dell’Amministrazione. L
+<sup>4</sup> Se un seggio è vacante si procede a una nomina complementare.
 
-172.010
+###### Art. 57d Verifica
 
-2 Le relazioni con i Governi cantonali sono di competenza del Consiglio federale e
+La ragion d’essere, i compiti e la composizione delle commissioni extraparlamentari sono verificati globalmente ogni quattro anni, in occasione del loro rinnovo integrale.
 
-dei capi di dipartimento.
-3 I direttori dei gruppi e degli uffici intrattengono relazioni dirette, nei limiti della
+###### Art. 57e Composizione
 
-loro competenza, con altre autorità e servizi federali, cantonali e comunali, nonché
-con privati.
+<sup>1</sup> Le commissioni extraparlamentari constano di regola di 15 membri al massimo.
 
-Capitolo 2: Pianificazione e coordinamento50
-Art. 51
+<sup>2</sup> Considerati i loro compiti, nelle commissioni devono essere rappresentati in modo equilibrato i due sessi, le lingue, le regioni, i gruppi d’età e i gruppi d’interesse.
 
-Pianificazione
+<sup>3</sup> I dipendenti dell’Amministrazione federale possono essere nominati membri di una commissione soltanto in singoli casi motivati.
 
-I dipartimenti, i gruppi e gli uffici pianificano le loro attività nell’ambito della pianificazione generale del Consiglio federale. I dipartimenti informano il Consiglio
-federale delle rispettive pianificazioni.
-Art. 52
+###### Art. 57f Indicazione delle relazioni d’interesse
 
-Coordinamento a livello governativo
+<sup>1</sup> Prima della loro nomina, i membri delle commissioni rendono pubbliche le loro relazioni d’interesse. Il Consiglio federale emana le corrispondenti disposizioni d’esecuzione.
 
-Il Consiglio federale e le sue delegazioni, nonché la Cancelleria federale, adempiono
-i compiti di coordinamento attribuiti loro dalla Costituzione e dalla legge.
-Art. 53
+<sup>2</sup> Chi rifiuta di rendere pubbliche le sue relazioni d’interesse non può essere nominato membro di una commissione.
 
-Conferenza dei segretari generali
+###### Art. 57g[^65] Indennizzo
 
-1 La Conferenza dei segretari generali dirige, sotto la presidenza del cancelliere della
+<sup>1</sup> Il Consiglio federale stabilisce criteri uniformi per l’indennizzo dei membri delle commissioni.
 
-Confederazione, i lavori di coordinamento in seno all’Amministrazione federale.
-2 Essa assume il coordinamento di compiti o affari dei quali non si occupa nessun
+<sup>2</sup> L’importo degli indennizzi è di pubblico dominio.
 
-altro organo di coordinamento, specialmente nel quadro della preparazione degli
-affari del Consiglio federale.
-3 Su decisione del Consiglio federale, può trattare affari interdipartimentali e prepa-
+## Capitolo 4:[^66] Trattamento dei dati
 
-rarli per il Consiglio stesso.
-4 Il segretario generale dell’Assemblea federale può partecipare con voto consultivo
+### Sezione 1: Documentazione della corrispondenza e degli affari[^67]
 
-alla Conferenza dei segretari generali.51
-Art. 54
+###### Art. 57h[^68]
 
-Conferenza dei responsabili dell’informazione
+<sup>1</sup>
 
-1 La Conferenza dei responsabili dell’informazione riunisce il portavoce del Consi-
+Ogni organo federale conformemente alla legge federale del 19 giugno 1992[^69] sulla protezione dei dati può gestire un sistema d’informazione e di documentazione per la registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza e degli affari. Questo sistema può contenere dati personali degni di particolare protezione e profili della personalità, in quanto essi siano desumibili dalla corrispondenza o risultino dalla natura dell’affare. L’organo federale interessato può memorizzare dati personali soltanto allo scopo di:
 
-glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.52
+- a. trattare i suoi affari;
+- b. organizzare lo svolgimento del lavoro;
+- c. constatare se tratta i dati riguardanti una determinata persona;
+- d. facilitare l’accesso alla documentazione.
 
-50
+<sup>2</sup> Soltanto i collaboratori dell’organo federale interessato hanno accesso ai dati personali e soltanto in quanto tali dati siano necessari per adempiere i loro compiti.
 
-51
-52
+<sup>3</sup> Il Consiglio federale emana disposizioni d’esecuzione sull’organizzazione e la gestione di questi sistemi d’informazione e di documentazione nonché sulla protezione dei dati personali ivi contenuti.
 
-Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle
-commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941;
-FF 2007 6027).
-Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 273; FF 1999 4178 4961).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
-(RU 2000 2095; FF 1997 III 1291, 1999 2180).
+### Sezione 2:[^70] Trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica
 
-19
+###### Art. 57i Rapporto con altre leggi federali
 
-172.010
+Le disposizioni della presente sezione non si applicano nel caso in cui il trattamento dei dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica sia disciplinato in un’altra legge federale.
 
-Consiglio federale e Amministrazione federale
+###### Art. 57j Principi
 
-2 La Conferenza tratta i problemi correnti dei Dipartimenti e del Consiglio federale
+<sup>1</sup> Gli organi federali secondo la legge federale del 19 giugno 1992[^71] sulla protezione dei dati non possono registrare e analizzare dati personali derivanti dall’utilizzazione della loro infrastruttura elettronica o dell’infrastruttura elettronica gestita su loro incarico, a meno che le finalità citate negli articoli 57*l*–57*o*lo richiedano.
 
-in materia d’informazione; coordina e pianifica l’informazione.53
-3 È presieduta dal portavoce del Consiglio federale.54
+<sup>2</sup> Il trattamento dei dati secondo la presente sezione può comprendere anche dati degni di particolare protezione e profili della personalità.
 
-Art. 55
+###### Art. 57k Infrastruttura elettronica
 
-Altri organi permanenti di stato maggiore, pianificazione e coordinamento
+L’infrastruttura elettronica comprende tutti gli impianti e gli apparecchi fissi o mobili utilizzati per registrare dati personali; essa comprende in particolare:
 
-Il Consiglio federale e i dipartimenti possono istituire altre conferenze o unità
-amministrative indipendenti incaricate di compiti di stato maggiore, di pianificazione e di coordinamento.
-Art. 56
+- a. impianti di elaborazione di dati, componenti di rete e programmi;
+- b. supporti di memoria;
+- c. apparecchi telefonici;
+- d. stampanti, scanner, apparecchi fax e fotocopiatrici;
+- e. sistemi di registrazione del tempo di lavoro;
+- f. sistemi di controllo degli accessi e dei locali;
+- g. sistemi di geolocalizzazione.
 
-Gruppi di lavoro interdipartimentali
+###### Art. 57l Registrazione di dati personali
 
-Il Consiglio federale può istituire gruppi di lavoro incaricati di importanti compiti
-interdipartimentali di durata limitata.
+Gli organi federali possono registrare dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica per le seguenti finalità:
 
-Capitolo 3: Consulenza esterna e commissioni extraparlamentari55
-Sezione 1: Consulenza esterna56
-Art. 57
+- a. tutti i dati, compresi i contenuti della posta elettronica: per garantirne la salvaguardia (copie di riserva);
+- b.
+  i dati riguardanti l’utilizzazione dell’infrastruttura elettronica:
+  - 1. per mantenere la sicurezza delle informazioni e dei servizi,
+  - 2. per assicurare la manutenzione tecnica dell’infrastruttura elettronica,
+  - 3. per controllare il rispetto dei regolamenti di utilizzazione,
+  - 4. per risalire agli accessi a collezioni di dati,
+  - 5. per registrare i costi derivanti dall’utilizzazione dell’infrastruttura elettronica;
+- c. i dati concernenti i tempi di lavoro del personale: per la gestione del tempo di lavoro;
+- d. i dati concernenti l’ingresso o l’uscita dagli edifici e locali degli organi federali e la permanenza al loro interno: per garantire la sicurezza.
 
-…57
+###### Art. 57m Analisi non riferita a persone
 
-1 Il Consiglio federale e i dipartimenti possono far capo alla consulenza di organiz-
+L’analisi dei dati registrati non riferita a persone è ammessa per le finalità di cui all’articolo 57*l*.
 
-zazioni e persone esterne all’Amministrazione federale.
-2 …58
+###### Art. 57n Analisi non nominale in riferimento a persone
 
-Sezione 2:59 Commissioni extraparlamentari
-Art. 57a
+L’analisi non nominale dei dati registrati in riferimento a persone è ammessa per campioni al fine di:
 
-Scopo
+- a. controllare l’utilizzazione dell’infrastruttura elettronica;
+- b. controllare i tempi di lavoro del personale.
 
-1 Le commissioni extraparlamentari prestano costantemente consulenza al Consiglio
+###### Art. 57o Analisi nominale in riferimento a persone
 
-federale e all’Amministrazione federale nell’adempimento dei loro compiti.
-53
-54
-55
+<sup>1</sup>
 
-56
-57
-58
-59
+L’analisi nominale dei dati registrati in riferimento a persone è ammessa al fine di:
 
-20
+- a. accertare un sospetto concreto di abuso dell’infrastruttura elettronica e perseguire un abuso dimostrato;
+- b. analizzare e riparare guasti dell’infrastruttura elettronica nonché far fronte alle minacce concrete per tale infrastruttura;
+- c. mettere a disposizione i servizi necessari;
+- d. registrare e fatturare le prestazioni fornite;
+- e. controllare i tempi di lavoro individuali.
 
-Nuovo testo giusta il n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 273; FF 1999 4178 4961).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
-(RU 2000 2095; FF 1997 III 1291, 1999 2180).
-Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle
-commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941;
-FF 2007 6027).
-Introdotto dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-Introdotta dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+<sup>2</sup>
 
-Organizzazione del Governo e dell’Amministrazione. L
+Le analisi di cui al capoverso 1 lettera a possono essere effettuate soltanto:
 
-172.010
+- a. da un organo federale;
+- b. previa informazione scritta alla persona interessata.
 
-2 Esse prendono decisioni in quanto ne siano autorizzate da una legge federale.
+###### Art. 57p Prevenzione di abusi
 
-Art. 57b
+L’organo federale adotta le misure tecniche e organizzative necessarie per prevenire gli abusi.
 
-Condizioni
+###### Art. 57q Disposizioni d’esecuzione
 
-Può essere istituita una commissione extraparlamentare qualora l’adempimento dei
-compiti:
-a.
+<sup>1</sup>
 
-richieda conoscenze specialistiche particolari di cui l’Amministrazione federale non dispone;
+Il Consiglio federale disciplina in particolare:
 
-b.
+- a. la registrazione, la conservazione e la distruzione dei dati;
+- b. la procedura per il trattamento dei dati;
+- c. l’accesso ai dati;
+- d. le misure tecniche e organizzative per garantire la sicurezza dei dati.
 
-richieda il coinvolgimento precoce dei Cantoni o di altre cerchie interessate;
-o
+<sup>2</sup> I dati possono essere conservati soltanto per la durata necessaria.
 
-c.
+<sup>3</sup> Sempreché un’ordinanza dell’Assemblea federale non disponga altrimenti, le presenti disposizioni d’esecuzione si applicano ai dati concernenti membri dell’Assemblea federale o il personale dei Servizi del Parlamento.
 
-debba avvenire mediante un’unità dell’Amministrazione federale decentralizzata non vincolata a istruzioni.
+# Titolo quinto: Disposizioni diverse e finali
 
-Art. 57c
+## Capitolo 1: Statuto giuridico
 
-Istituzione
+###### Art. 58 Sede ufficiale
 
-1 Si rinuncia a istituire una commissione extraparlamentare qualora il compito possa
+La sede del Consiglio federale, dei dipartimenti e della Cancelleria federale è la città di Berna.
 
-essere adempiuto più adeguatamente da un’unità dell’Amministrazione federale
-centrale oppure da un’organizzazione o persona esterna all’Amministrazione federale.
-2 Il Consiglio federale istituisce commissioni extraparlamentari e ne nomina i mem-
+###### Art. 59 Residenza dei membri del Consiglio federale e del cancelliere della Confederazione
 
-bri.
-3 I membri rimangono in funzione quattro anni.
-4 Se un seggio è vacante si procede a una nomina complementare.
+I membri del Consiglio federale e il cancelliere della Confederazione possono scegliere liberamente il proprio luogo di residenza ma devono poter raggiungere in breve tempo la sede ufficiale.
 
-Art. 57d
+###### Art. 60 Incompatibilità professionali
 
-Verifica
+<sup>1</sup> I membri del Consiglio federale e il cancelliere della Confederazione non possono ricoprire alcuna altra carica al servizio della Confederazione o di un Cantone, né esercitare un’altra professione o un’industria.
 
-La ragion d’essere, i compiti e la composizione delle commissioni extraparlamentari
-sono verificati globalmente ogni quattro anni, in occasione del loro rinnovo integrale.
-Art. 57e
+<sup>2</sup> Non possono nemmeno essere direttori, gestori o membri dell’amministrazione, dell’organo di vigilanza o dell’organo di controllo di un’organizzazione che svolge un’attività economica.
 
-Composizione
+<sup>3</sup> È vietato ai membri del Consiglio federale e al cancelliere della Confederazione esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne cavalleresche da autorità estere.[^72]
 
-1 Le commissioni extraparlamentari constano di regola di 15 membri al massimo.
-2 Considerati i loro compiti, nelle commissioni devono essere rappresentati in modo
+###### Art. 61[^73] Incompatibilità personale
 
-equilibrato i due sessi, le lingue, le regioni, i gruppi d’età e i gruppi d’interesse.
-3 I dipendenti dell’Amministrazione federale possono essere nominati membri di una
+<sup>1</sup>
 
-commissione soltanto in singoli casi motivati.
-Art. 57f
+Non possono essere simultaneamente membri del Consiglio federale:
 
-Indicazione delle relazioni d’interesse
+- a. due persone che sono unite in matrimonio, vivono in unione domestica registrata o convivono di fatto;
+- b. i parenti, compresi gli affini, in linea retta e fino al quarto grado in linea collaterale;
+- c. due persone i cui coniugi o partner registrati sono fratelli o sorelle.
 
-1 Prima della loro nomina, i membri delle commissioni rendono pubbliche le loro
+<sup>2</sup> Questa regola, applicata per analogia, vale anche tra il cancelliere della Confederazione e i membri del Consiglio federale.
 
-relazioni d’interesse. Il Consiglio federale emana le corrispondenti disposizioni
-d’esecuzione.
-2 Chi rifiuta di rendere pubbliche le sue relazioni d’interesse non può essere nomi-
+###### Art. 61a[^74]
 
-nato membro di una commissione.
-21
+## Capitolo 2: Approvazione di atti normativi cantonali[^75]
 
-172.010
-Art. 57g60
+###### Art. 61b[^76]
 
-Consiglio federale e Amministrazione federale
+<sup>1</sup> Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le loro leggi ed ordinanze per approvazione; l’approvazione è condizione di validità.
 
-Indennizzo
+<sup>2</sup> Nei casi non controversi l’approvazione è data dai dipartimenti.
 
-1 Il Consiglio federale stabilisce criteri uniformi per l’indennizzo dei membri delle
+<sup>3</sup> Nei casi controversi decide il Consiglio federale. Esso può approvare anche con riserva.
 
-commissioni.
-2 L’importo degli indennizzi è di pubblico dominio.
+## Capitolo 3: Informazione sui trattati intercantonali e sui trattati dei Cantoni con l’estero[^77]
 
-Capitolo 4:61 Trattamento dei dati
-Sezione 1: Documentazione della corrispondenza e degli affari62
-Art. 57h63
-1 Ogni organo federale conformemente alla legge federale del 19 giugno 199264 sulla
+###### Art. 61c[^78] Obbligo di informare
 
-protezione dei dati può gestire un sistema d’informazione e di documentazione per la
-registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza e degli
-affari. Questo sistema può contenere dati personali degni di particolare protezione e
-profili della personalità, in quanto essi siano desumibili dalla corrispondenza o
-risultino dalla natura dell’affare. L’organo federale interessato può memorizzare dati
-personali soltanto allo scopo di:
-a.
+<sup>1</sup> I Cantoni che concludono trattati con altri Cantoni o con l’estero (Cantoni contraenti) ne informano la Confederazione. Riguardo ai trattati con l’estero informano la Confederazione prima di concluderli. Confederazione e Cantoni cercano soluzioni definite di comune accordo.
 
-trattare i suoi affari;
+<sup>2</sup>
 
-b.
+Sono eccettuati i trattati che:
 
-organizzare lo svolgimento del lavoro;
+- a. servono all’esecuzione di trattati già portati a conoscenza della Confederazione;
+- b. sono soprattutto diretti alle autorità o disciplinano questioni tecnico-amministrative.
 
-c.
+###### Art. 62[^79] Procedura
 
-constatare se tratta i dati riguardanti una determinata persona;
+<sup>1</sup> La Confederazione pubblica nel Foglio federale ragguagli sui trattati portati a sua conoscenza.
 
-d.
+<sup>2</sup> Il dipartimento competente esamina se un trattato non contraddice al diritto federale o agli interessi della Confederazione. Comunica il risultato dell’esame ai Cantoni contraenti entro due mesi dalla pubblicazione di cui al capoverso 1. I Cantoni non contraenti (Cantoni terzi) comunicano entro lo stesso termine le loro eventuali obiezioni ai Cantoni contraenti.
 
-facilitare l’accesso alla documentazione.
+<sup>3</sup> In caso di obiezioni, il dipartimento e i Cantoni terzi cercano di pervenire a una soluzione definita di comune accordo con i Cantoni contraenti.
 
-2 Soltanto i collaboratori dell’organo federale interessato hanno accesso ai dati per-
+<sup>4</sup> Quando non si raggiunge un’intesa, il Consiglio federale e i Cantoni terzi possono sollevare reclamo presso l’Assemblea federale entro sei mesi dalla pubblicazione di cui al capoverso 1.
 
-sonali e soltanto in quanto tali dati siano necessari per adempiere i loro compiti.
-3 Il
+## Capitolo 4:[^80] Accentramento delle procedure decisionali
 
-Consiglio federale emana disposizioni d’esecuzione sull’organizzazione e la
-gestione di questi sistemi d’informazione e di documentazione nonché sulla protezione dei dati personali ivi contenuti.
+###### Art. 62a Consultazione
 
-60
-61
+<sup>1</sup> Se, per progetti quali costruzioni e impianti, una legge prevede l’accentramento delle decisioni presso una sola autorità (autorità direttiva), questa chiede un parere alle autorità specializzate interessate prima di prendere una decisione.
 
-62
-63
-64
+<sup>2</sup> Quando vi sono più autorità specializzate interessate, l’autorità direttiva le consulta simultaneamente; se ragioni particolari lo giustificano, essa può consultarle una dopo l’altra.
 
-22
+<sup>3</sup> L’autorità direttiva impartisce alle autorità specializzate un termine per esprimere il loro parere; di regola, il termine è di due mesi.
 
-In vigore dal 1° gen. 2010 (RU 2009 6135).
-Originario cap. 3. Introdotto dal n. I della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal
-1° set. 2000 (RU 2000 1891; FF 1999 7979).
-Introdotto n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione
-dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
-Originario art. 57a.
-RS 235.1
+<sup>4</sup> L’autorità direttiva e le autorità specializzate stabiliscono di comune accordo i casi eccezionali in cui non occorre chiedere pareri.
 
-Organizzazione del Governo e dell’Amministrazione. L
+###### Art. 62b Eliminazione delle divergenze
 
-172.010
+<sup>1</sup> Se vi sono contraddizioni tra i pareri delle autorità specializzate o se non li condivide, l’autorità direttiva le riunisce entro 30 giorni per un colloquio di eliminazione delle divergenze; a tal fine può avvalersi di altre autorità o specialisti.
 
-Sezione 2:65
-Trattamento di dati personali derivanti dall’utilizzazione
-dell’infrastruttura elettronica
-Art. 57i
+<sup>2</sup> Se l’eliminazione delle divergenze riesce, il suo risultato è vincolante per l’autorità direttiva.
 
-Rapporto con altre leggi federali
+<sup>3</sup> Se l’eliminazione delle divergenze fallisce, decide l’autorità direttiva; in caso di divergenze sostanziali tra unità amministrative di uno stesso dipartimento, questo dà istruzioni all’autorità direttiva sulla decisione da prendere. Se sono interessati più dipartimenti, questi si accordano tra di loro. I pareri divergenti vanno riportati nella motivazione della decisione.
 
-Le disposizioni della presente sezione non si applicano nel caso in cui il trattamento
-dei dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica sia disciplinato in un’altra legge federale.
-Art. 57j
+<sup>4</sup> Le autorità interessate possono emettere un parere autonomo a destinazione delle autorità di ricorso anche una volta esperita la procedura di eliminazione delle divergenze.
 
-Principi
+###### Art. 62c Termine
 
-1 Gli organi federali secondo la legge federale del 19 giugno 199266 sulla protezione
+<sup>1</sup> Il Consiglio federale stabilisce un termine per decidere sulle procedure di approvazione dei piani di costruzione e degli impianti.
 
-dei dati non possono registrare e analizzare dati personali derivanti dall’utilizzazione
-della loro infrastruttura elettronica o dell’infrastruttura elettronica gestita su loro
-incarico, a meno che le finalità citate negli articoli 57l–57o lo richiedano.
-2 Il trattamento dei dati secondo la presente sezione può comprendere anche dati
+<sup>2</sup> Se uno di questi termini non può essere rispettato, l’autorità direttiva informa il richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
 
-degni di particolare protezione e profili della personalità.
-Art. 57k
+## Capitolo 5:[^81] Esenzione fiscale e protezione della proprietà della Confederazione
 
-Infrastruttura elettronica
+###### Art. 62d Esenzione fiscale
 
-L’infrastruttura elettronica comprende tutti gli impianti e gli apparecchi fissi o
-mobili utilizzati per registrare dati personali; essa comprende in particolare:
-a.
+La Confederazione nonché i suoi istituti, aziende e fondazioni dipendenti sono esenti da qualsiasi imposta cantonale e comunale; sono eccettuati gli immobili che non servono direttamente a scopi di pubblica utilità.
 
-impianti di elaborazione di dati, componenti di rete e programmi;
+###### Art. 62e Responsabilità civile
 
-b.
+<sup>1</sup> I Cantoni rispondono dei danni arrecati alla proprietà della Confederazione in seguito a turbamenti dell’ordine pubblico.
 
-supporti di memoria;
+<sup>2</sup> Le norme cantonali e comunali sugli obblighi di assicurazione non si applicano alla Confederazione.
 
-c.
+## Capitolo 6:[^82] Diritto di polizia
 
-apparecchi telefonici;
+###### Art. 62f
 
-d.
-
-stampanti, scanner, apparecchi fax e fotocopiatrici;
-
-e.
-
-sistemi di registrazione del tempo di lavoro;
-
-f.
-
-sistemi di controllo degli accessi e dei locali;
-
-g.
-
-sistemi di geolocalizzazione.
-
-Art. 57l
-
-Registrazione di dati personali
-
-Gli organi federali possono registrare dati personali derivanti dall’utilizzazione
-dell’infrastruttura elettronica per le seguenti finalità:
-
-65
-66
-
-a.
-
-tutti i dati, compresi i contenuti della posta elettronica: per garantirne la salvaguardia (copie di riserva);
-
-b.
-
-i dati riguardanti l’utilizzazione dell’infrastruttura elettronica:
-1. per mantenere la sicurezza delle informazioni e dei servizi,
-2. per assicurare la manutenzione tecnica dell’infrastruttura elettronica,
-
-Introdotta dal n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione
-dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
-RS 235.1
-
-23
-
-172.010
-3.
-4.
-5.
-
-Consiglio federale e Amministrazione federale
-
-per controllare il rispetto dei regolamenti di utilizzazione,
-per risalire agli accessi a collezioni di dati,
-per registrare i costi derivanti dall’utilizzazione dell’infrastruttura elettronica;
-
-c.
-
-i dati concernenti i tempi di lavoro del personale: per la gestione del tempo
-di lavoro;
-
-d.
-
-i dati concernenti l’ingresso o l’uscita dagli edifici e locali degli organi federali e la permanenza al loro interno: per garantire la sicurezza.
-
-Art. 57m
-
-Analisi non riferita a persone
-
-L’analisi dei dati registrati non riferita a persone è ammessa per le finalità di cui
-all’articolo 57l.
-Art. 57n
-
-Analisi non nominale in riferimento a persone
-
-L’analisi non nominale dei dati registrati in riferimento a persone è ammessa per
-campioni al fine di:
-a.
-
-controllare l’utilizzazione dell’infrastruttura elettronica;
-
-b.
-
-controllare i tempi di lavoro del personale.
-
-Art. 57o
-
-Analisi nominale in riferimento a persone
-
-1 L’analisi nominale dei dati registrati in riferimento a persone è ammessa al fine di:
-
-a.
-
-accertare un sospetto concreto di abuso dell’infrastruttura elettronica e perseguire un abuso dimostrato;
-
-b.
-
-analizzare e riparare guasti dell’infrastruttura elettronica nonché far fronte
-alle minacce concrete per tale infrastruttura;
-
-c.
-
-mettere a disposizione i servizi necessari;
-
-d.
-
-registrare e fatturare le prestazioni fornite;
-
-e.
-
-controllare i tempi di lavoro individuali.
-
-2 Le analisi di cui al capoverso 1 lettera a possono essere effettuate soltanto:
-
-a.
-
-da un organo federale;
-
-b.
-
-previa informazione scritta alla persona interessata.
-
-Art. 57p
-
-Prevenzione di abusi
-
-L’organo federale adotta le misure tecniche e organizzative necessarie per prevenire
-gli abusi.
-Art. 57q
-
-Disposizioni d’esecuzione
-
-1 Il Consiglio federale disciplina in particolare:
-
-24
-
-Organizzazione del Governo e dell’Amministrazione. L
-
-a.
-
-la registrazione, la conservazione e la distruzione dei dati;
-
-b.
-
-la procedura per il trattamento dei dati;
-
-c.
-
-l’accesso ai dati;
-
-d.
-
-le misure tecniche e organizzative per garantire la sicurezza dei dati.
-
-172.010
-
-2 I dati possono essere conservati soltanto per la durata necessaria.
-3 Sempreché
-
-un’ordinanza dell’Assemblea federale non disponga altrimenti, le
-presenti disposizioni d’esecuzione si applicano ai dati concernenti membri dell’Assemblea federale o il personale dei Servizi del Parlamento.
-
-Titolo quinto: Disposizioni diverse e finali
-Capitolo 1: Statuto giuridico
-Art. 58
-
-Sede ufficiale
-
-La sede del Consiglio federale, dei dipartimenti e della Cancelleria federale è la città
-di Berna.
-Art. 59
-
-Residenza dei membri del Consiglio federale e del cancelliere della
-Confederazione
-
-I membri del Consiglio federale e il cancelliere della Confederazione possono scegliere liberamente il proprio luogo di residenza ma devono poter raggiungere in
-breve tempo la sede ufficiale.
-Art. 60
-
-Incompatibilità professionali
-
-1 I membri del Consiglio federale e il cancelliere della Confederazione non possono
-
-ricoprire alcuna altra carica al servizio della Confederazione o di un Cantone, né
-esercitare un’altra professione o un’industria.
-2 Non possono nemmeno essere direttori, gestori o membri dell’amministrazione,
-
-dell’organo di vigilanza o dell’organo di controllo di un’organizzazione che svolge
-un’attività economica.
-3 È vietato ai membri del Consiglio federale e al cancelliere della Confederazione
-
-esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne
-cavalleresche da autorità estere.67
-Art. 6168
-
-Incompatibilità personale
-
-1 Non possono essere simultaneamente membri del Consiglio federale:
-
-67
-68
-
-Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
-di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114; FF 1999 6784).
-Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-
-25
-
-172.010
-
-Consiglio federale e Amministrazione federale
-
-a.
-
-due persone che sono unite in matrimonio, vivono in unione domestica registrata o convivono di fatto;
-
-b.
-
-i parenti, compresi gli affini, in linea retta e fino al quarto grado in linea collaterale;
-
-c.
-
-due persone i cui coniugi o partner registrati sono fratelli o sorelle.
-
-2 Questa regola, applicata per analogia, vale anche tra il cancelliere della Confedera-
-
-zione e i membri del Consiglio federale.
-Art. 61a69
-
-Capitolo 2: Approvazione di atti normativi cantonali70
-Art. 61b71
-1 Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le
-
-loro leggi ed ordinanze per approvazione; l’approvazione è condizione di validità.
-2 Nei casi non controversi l’approvazione è data dai dipartimenti.
-3 Nei casi controversi decide il Consiglio federale. Esso può approvare anche con
-
-riserva.
-
-Capitolo 3:
-Informazione sui trattati intercantonali e sui trattati dei Cantoni con
-l’estero72
-Art. 61c73
-
-Obbligo di informare
-
-1 I Cantoni che concludono trattati con altri Cantoni o con l’estero (Cantoni con-
-
-traenti) ne informano la Confederazione. Riguardo ai trattati con l’estero informano
-la Confederazione prima di concluderli. Confederazione e Cantoni cercano soluzioni
-definite di comune accordo.
-2 Sono eccettuati i trattati che:
-
-69
-
-70
-71
-72
-73
-
-26
-
-Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543;
-FF 2001 3097 4867). Abrogato dal n. 2 dell’all. alla LF del 17 giu. 2011 (Richieste di
-soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497
-6537).
-Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal
-1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore
-dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-
-Organizzazione del Governo e dell’Amministrazione. L
-
-172.010
-
-a.
-
-servono all’esecuzione di trattati già portati a conoscenza della Confederazione;
-
-b.
-
-sono soprattutto diretti alle autorità o disciplinano questioni tecnico-amministrative.
-
-Art. 6274
-
-Procedura
-
-1 La Confederazione pubblica nel Foglio federale ragguagli sui trattati portati a sua
-
-conoscenza.
-2 Il dipartimento competente esamina se un trattato non contraddice al diritto federa-
-
-le o agli interessi della Confederazione. Comunica il risultato dell’esame ai Cantoni
-contraenti entro due mesi dalla pubblicazione di cui al capoverso 1. I Cantoni non
-contraenti (Cantoni terzi) comunicano entro lo stesso termine le loro eventuali
-obiezioni ai Cantoni contraenti.
-3 In caso di obiezioni, il dipartimento e i Cantoni terzi cercano di pervenire a una
-
-soluzione definita di comune accordo con i Cantoni contraenti.
-4 Quando non si raggiunge un’intesa, il Consiglio federale e i Cantoni terzi possono
-
-sollevare reclamo presso l’Assemblea federale entro sei mesi dalla pubblicazione di
-cui al capoverso 1.
-
-Capitolo 4:75 Accentramento delle procedure decisionali
-Art. 62a
-
-Consultazione
-
-1 Se, per progetti quali costruzioni e impianti, una legge prevede l’accentramento
-
-delle decisioni presso una sola autorità (autorità direttiva), questa chiede un parere
-alle autorità specializzate interessate prima di prendere una decisione.
-2 Quando vi sono più autorità specializzate interessate, l’autorità direttiva le consulta
-
-simultaneamente; se ragioni particolari lo giustificano, essa può consultarle una
-dopo l’altra.
-3 L’autorità direttiva impartisce alle autorità specializzate un termine per esprimere il
-loro parere; di regola, il termine è di due mesi.
-4 L’autorità direttiva e le autorità specializzate stabiliscono di comune accordo i casi
-
-eccezionali in cui non occorre chiedere pareri.
-
-74
-
-75
-
-Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo
-giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d ’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-
-27
-
-172.010
-Art. 62b
-
-Consiglio federale e Amministrazione federale
-
-Eliminazione delle divergenze
-
-1 Se vi sono contraddizioni tra i pareri delle autorità specializzate o se non li condi-
-
-vide, l’autorità direttiva le riunisce entro 30 giorni per un colloquio di eliminazione
-delle divergenze; a tal fine può avvalersi di altre autorità o specialisti.
-2 Se l’eliminazione delle divergenze riesce, il suo risultato è vincolante per l’autorità
-
-direttiva.
-3 Se l’eliminazione delle divergenze fallisce, decide l’autorità direttiva; in caso di
-
-divergenze sostanziali tra unità amministrative di uno stesso dipartimento, questo dà
-istruzioni all’autorità direttiva sulla decisione da prendere. Se sono interessati più
-dipartimenti, questi si accordano tra di loro. I pareri divergenti vanno riportati nella
-motivazione della decisione.
-4 Le autorità interessate possono emettere un parere autonomo a destinazione delle
-
-autorità di ricorso anche una volta esperita la procedura di eliminazione delle divergenze.
-Art. 62c
-
-Termine
-
-1 Il Consiglio federale stabilisce un termine per decidere sulle procedure di appro-
-
-vazione dei piani di costruzione e degli impianti.
-2 Se uno di questi termini non può essere rispettato, l’autorità direttiva informa il
-
-richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
-
-Capitolo 5:76
-Esenzione fiscale e protezione della proprietà della Confederazione
-Art. 62d
-
-Esenzione fiscale
-
-La Confederazione nonché i suoi istituti, aziende e fondazioni dipendenti sono esenti
-da qualsiasi imposta cantonale e comunale; sono eccettuati gli immobili che non
-servono direttamente a scopi di pubblica utilità.
-Art. 62e
-
-Responsabilità civile
-
-1 I Cantoni rispondono dei danni arrecati alla proprietà della Confederazione in
-
-seguito a turbamenti dell’ordine pubblico.
-2 Le norme cantonali e comunali sugli obblighi di assicurazione non si applicano alla
-
-Confederazione.
-
-76
-
-28
-
-Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento,
-in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-
-Organizzazione del Governo e dell’Amministrazione. L
-
-172.010
-
-Capitolo 6:77 Diritto di polizia
-Art. 62f
 Il diritto di polizia negli edifici federali è esercitato dalla Confederazione.
 
-Capitolo 7:78 Disposizioni finali
-Art. 63
+## Capitolo 7:[^83] Disposizioni finali
 
-Abrogazione della legge sull’organizzazione dell’amministrazione
+###### Art. 63 Abrogazione della legge sull’organizzazione dell’amministrazione
 
-La legge federale del 19 settembre 197879 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
-Art. 6480
-Art. 6581
-Art. 66
+La legge federale del 19 settembre 1978[^84] sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
 
-Referendum ed entrata in vigore
+###### Art. 64[^85]
 
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+###### Art. 65[^86]
 
-Data dell’entrata in vigore: 1° ottobre 199782
+###### Art. 66 Referendum ed entrata in vigore
 
-77
-78
-79
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-80
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-81
-82
-
-Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002
-sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-Originario Cap. 3.
-[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
-1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
-1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486 1498
-all. n. 1, 1997 2187 all. n. 2]
-Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
-organizzative del diritto federale, con effetto dal 1° feb. 2003 (RU 2003 187; FF 2001
-3431).
-Abrogato dall’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione,
-con effetto dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
-DCF del 3 set. 1997
-
-29
-
-172.010
-
-Consiglio federale e Amministrazione federale
+Data dell’entrata in vigore: 1° ottobre 1997[^87]
 
 Allegato
 
-Modifica di altre leggi federali
-… 83
+# Modifica di altre leggi federali
 
-83
+… [^88]
 
-30
-
-Le mod. possono essere consultate alla RU 1997 2022.
+[^1]: RS 101
+[^2]: Nuovo testo giusta il n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
+[^3]: FF 1996 V 1
+[^4]: Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+[^5]: Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^6]: Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^7]: Introdotto dal n. I 2 della LF della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^8]: Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^9]: Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^10]: Introdotto dal n. I 1 della LF del 26 set. 2014 sulla competenza di concludere trattati internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali, in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 6669).
+[^11]: Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^12]: Introdotto dal n. I 1 della LF del 26 set. 2014 sulla competenza di concludere trattati internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali, in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 6669).
+[^13]: Introdotto dal n. I 1 della LF del 8 ott. 2004 sull’applicazione provvisoria di trattati internazionali, in vigore dal 1° apr. 2005 (RU 2005 1245; FF 2004 665 883).
+[^14]: Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^15]: Introdotto dal n. I 1 della LF del 26 set. 2014 sulla competenza di concludere trattati internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali, in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 6669).
+[^16]: Introdotto dal n. I 2 della LF della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^17]: Introdotto dal n. I 1 della LF del 17 dic. 2010 concernente la salvaguardia della democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie, in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
+[^18]: Introdotto dal n. I 1 della LF del 17 dic. 2010 concernente la salvaguardia della democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie, in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
+[^19]: Introdotto dal n. I 1 della LF del 17 dic. 2010 concernente la salvaguardia della democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie, in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
+[^20]: Nuovo testo giusta il n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
+[^21]: Nuovo testo giusta il n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
+[^22]: Introdotto dal n. I 2 della LF del 17 dic. 2010 sulla partecipazione dell’Assemblea federale alla determinazione dell’orientamento strategico delle unità rese autonome, in vigore dal 1° gen. 2012 (RU 2011 5859; FF 2010 2933 2969).
+[^23]: Introdotto dal n. I della LF del 24 mar. 2000 (RU 2000 2095; FF 1997 III 1291, 1999 2180). Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^24]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^25]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895). La correzione della Commissione di redazione dell’AF del 22 mag. 2017, pubblicata il 30 mag. 2017 concerne soltanto il testo francese (RU 2017 3259).
+[^26]: Nuovo testo del per. giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^27]: RS 172.021
+[^28]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^29]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^30]: Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^31]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^32]: Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^33]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^34]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^35]: Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^36]: Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^37]: Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^38]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^39]: Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
+[^40]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^41]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000 2095; FF 1997 III 1291, 1999 2180).
+[^42]: Introdotto dal n. 2 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^43]: Abrogato dal n. 2 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^44]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^45]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^46]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549; FF 2002 1895, 2010 6895).
+[^47]: Introdotto dal n. I 3 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen. 2005 (RU 2004 1633; FF 2003 4857).
+[^48]: RS 173.32
+[^49]: Nuovo testo giusta il n. 9 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^50]: Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543; FF 2001 3097 4867). Nuovo testo giusta il n. I 2 della LF del 21 giu. 2019 sulle competenze di concludere, modificare e denunciare trattati internazionali, in vigore dal 2 dic. 2019 (RU 2019 3119; FF 2018 2929 4491).
+[^51]: Nuovo testo giusta il n. II 5 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^52]: Nuovo testo giusta il n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^53]: Introdotto dal n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^54]: Introdotto dal n. I 1 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^55]: Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^56]: Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
+[^57]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000 2095; FF 1997 III 1291, 1999 2180).
+[^58]: Nuovo testo giusta il n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 273; FF 1999 4178 4961).
+[^59]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000 2095; FF 1997 III 1291, 1999 2180).
+[^60]: Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^61]: Introdotto dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^62]: Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^63]: Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^64]: Introdotta dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+[^65]: In vigore dal 1° gen. 2010 (RU 2009 6135).
+[^66]: Originario cap. 3. Introdotto dal n. I della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
+[^67]: Introdotto n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
+[^68]: Originario art. 57a.
+[^69]: RS 235.1
+[^70]: Introdotta dal n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
+[^71]: RS 235.1
+[^72]: Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114; FF 1999 6784).
+[^73]: Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^74]: Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543; FF 2001 3097 4867). Abrogato dal n. 2 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+[^75]: Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^76]: Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^77]: Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^78]: Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^79]: Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+[^80]: Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d ’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^81]: Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+[^82]: Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+[^83]: Originario Cap. 3.
+[^84]: [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2art. 1288 all. n. 2 510, 1993 1770, 1995 978 4093all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546all. n. 1 1486 1498 all. n. 1, 1997 2187 all. n. 2]
+[^85]: Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, con effetto dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
+[^86]: Abrogato dall’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione, con effetto dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
+[^87]: DCF del 3 set. 1997.
+[^88]: Le mod. possono essere consultate alla RU 1997 2022.
