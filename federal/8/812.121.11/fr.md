@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20190501-fr-pdf-a.pdf"
+version: "2019-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20191203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20191203-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur les tableaux des stupéfiants, des substances
 psychotropes, des précurseurs et des adjuvants chimiques
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
-du 30 mai 2011 (Etat le 1er mai 2019)
+du 30 mai 2011 (Etat le 3 décembre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 1, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants
@@ -801,7 +801,7 @@ GTIN
 Tableau
 
 coca, extraits
-A l’exception des extraits de coca dont la teneur totale
+À l’exception des extraits de coca dont la teneur totale
 en cocaïne, en ecgonine ou en tout autre alcaloïde ecgoninique ne dépasse pas 1,25 ppm ou 1,25 milligramme
 par litre ou kilogramme.
 
@@ -900,8 +900,7 @@ d
 8
 
 RS 812.212.21. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
-2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019. Il a été
-tenu compte de cette mod. dans tout le texte.
+2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019. Il a été tenu compte de cette mod. dans tout le texte.
 
 O sur les tableaux des stupéfiants
 
@@ -2376,8 +2375,7 @@ morphine
 
 a
 
-morphine-méthobromide et autres dérivés
-morphiniques à azote pentavalent
+morphine-méthobromide et autres dérivés morphiniques à azote pentavalent
 
 7611746079002
 
@@ -2585,8 +2583,7 @@ voir sous opium, teinture standardisée 1 % morphine
 
 a
 
-opium à fumer et les résidus provenant de sa
-fabrication ou de son utilisation
+opium à fumer et les résidus provenant de sa fabrication ou de son utilisation
 
 7611746131007
 
@@ -2890,8 +2887,7 @@ GTIN
 
 Tableau
 
-phénobarbital (-)-propylhéxédrine (1:1)
-(barbéxaclone)
+phénobarbital (-)-propylhéxédrine (1:1) (barbéxaclone)
 
 7611746168010
 
@@ -3555,7 +3551,7 @@ coca, feuilles de
 a
 
 coca, extraits
-A l’exception des extraits de coca dont la teneur totale en
+À l’exception des extraits de coca dont la teneur totale en
 cocaïne, en ecgonine ou en tout autre alcaloïde ecgoninique ne dépasse pas 1,25 ppm ou 1,25 milligramme par
 litre ou kilogramme.
 
@@ -3737,8 +3733,7 @@ drotébanol
 
 a
 
-ecgonine et ses esters et dérivés qui sont
-transformables en ecgonine et cocaïne
+ecgonine et ses esters et dérivés qui sont transformables en ecgonine et cocaïne
 
 7611746041009
 
@@ -4054,8 +4049,7 @@ morphine
 
 a
 
-morphine-méthobromide et autres dérivés
-morphiniques à azote pentavalent
+morphine-méthobromide et autres dérivés morphiniques à azote pentavalent
 
 7611746079002
 
@@ -4921,8 +4915,7 @@ phénobarbital
 
 b
 
-phénobarbital (-)-propylhéxédrine (1:1)
-(barbéxaclone)
+phénobarbital (-)-propylhéxédrine (1:1) (barbéxaclone)
 
 7611746168010
 
@@ -5227,8 +5220,7 @@ d
 10
 
 Mise à jour selon le ch. I al. 1 des O du DFI du 5 sept. 2014 (RO 2014 3011), du
-18 août 2017 (RO 2017 5003) et le ch. I de l’O du DFI du 18 mars 2019, en vigueur
-depuis le 1er mai 2019 (RO 2019 1057).
+18 août 2017 (RO 2017 5003) et le ch. I de l’O du DFI du 18 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1057).
 
 37
 
@@ -6236,8 +6228,7 @@ ocfentanil, N-(2-fluorophényl)-2-méthoxy-N-[1-(2phényléthyl)pipéridin-4-yl]
 
 d
 
-opium à fumer et les résidus provenant de sa
-fabrication ou de son utilisation
+opium à fumer et les résidus provenant de sa fabrication ou de son utilisation
 
 7611746131007
 
@@ -6600,8 +6591,9 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011 (RO 2011 5649). M
 jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803), du 8 nov. 2013
 (RO 2013 4515), du 3 nov. 2014 (RO 2014 4381), du 2 nov. 2015 (RO 2015 5093), du
 1er nov. 2016 (RO 2016 4197), ch. I al. 1 de l’O du DFI du 18 août 2017 (RO 2017 5003),
-le ch. I des O du DFI du 2 fév. 2018 (RO 2018 949), du 2 nov. 2018 (RO 2018 4287) et
-du 18 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1057).
+le ch. I des O du DFI du 2 fév. 2018 (RO 2018 949), du 2 nov. 2018 (RO 2018 4287), du
+18 mars 2019 (RO 2019 1057) et du 24 oct. 2019, en vigueur depuis le 3 déc. 2019 à 10h
+(RO 2019 4089).
 RS 812.121.1
 
 12
@@ -6803,7 +6795,7 @@ Désignation
 17
 
 Ethcathinone
-2-Ethylamino-1-phényl-propan-1-one
+2-Éthylamino-1-phényl-propan-1-one
 
 18
 
@@ -6953,7 +6945,7 @@ Désignation
 42
 
 JWH-210
-4-Ethylnaphthalen-1-yl-(1-pentylindol-3-yl)méthanone
+4-Éthylnaphthalen-1-yl-(1-pentylindol-3-yl)méthanone
 
 43
 
@@ -7096,8 +7088,8 @@ AM-2233
 
 67
 
-AB001
-1-Pentyl-3-(1-adamantyl)indole
+AB-001
+1-pentyl-3-(adamantoyl)indole
 
 68
 
@@ -7183,7 +7175,7 @@ URB-754
 
 4-Hydroxy-N-méthyl-N-éthyltryptamine
 4-HO-MET
-3-(2-(Ethyl(méthyl)amino)éthyl)-1H-indol-4-ole
+3-(2-(Éthyl(méthyl)amino)éthyl)-1H-indol-4-ole
 
 83
 
@@ -7500,8 +7492,7 @@ L’usage industriel de même que l’usage scientifique sont soustraits au cont
 
 131
 
-Toute substance dont la structure est dérivée de substances décrites au
-numéro 130 du présent tableau, suite à une substitution au niveau de l’atome
+Toute substance dont la structure est dérivée de substances décrites au numéro 130 du présent tableau, suite à une substitution au niveau de l’atome
 d’azote du groupe amine avec un groupe benzyle, que ce dernier soit substitué ou non de quelque manière que ce soit dans le cycle phényl du groupe
 benzyle. Font exception les substances soumises au contrôle mentionnées
 dans les tableaux a, b, d et f.
@@ -7787,8 +7778,7 @@ EG-018
 
 Deschlorétizolam
 2-éthyl-9-méthyl-4-phényl-6H-thiéno[3,2-f][1,2,4]triazolo[4,3a][1,4]diazépine
-L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au
-contrôle.
+L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 63
 
@@ -7804,15 +7794,13 @@ Désignation
 
 Flubromazolam
 8-bromo-6-(2-fluorophényl)-1-méthyl-4H-[1,2,4]triazolo[4,3a][1,4]benzodiazépine
-L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au
-contrôle.
+L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 177
 
 Fladrafinil
 2-{[bis(4-fluorphényl)méthyl]sulfinyl}-N-hydroxyacétamide
-L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au
-contrôle.
+L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 178
 
@@ -7918,8 +7906,8 @@ Méthyl-2-(9-(cyclohexylméthyl)-9H-carbazol-3-ylcarbonylamino)-3,3diméthylbuta
 
 195
 
-Ethylnaphthidate
-Ethyl-2-(naphthalèn-2-yl)-2-(pipéridin-2-yl)acétate
+Éthylnaphthidate
+Éthyl-2-(naphthalèn-2-yl)-2-(pipéridin-2-yl)acétate
 HDEP-28
 
 196
@@ -7985,7 +7973,7 @@ au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 205
 
-Ephénidine
+Éphénidine
 N-éthyl-1,2-diphényléthanamine
 
 206
@@ -8180,13 +8168,11 @@ alkyle, aryle, halogène et hydroxyle;
 que
 – le groupe amine de la 4-aminopipéridine est substitué par un groupe aryle
 ou hétéroaryle, ce groupe pouvant en outre être substitué dans n’importe
-quelle mesure et n’importe quelle position par des groupes alcoxyle,
-alkyle, halogène et hydroxyle;
+quelle mesure et n’importe quelle position par des groupes alcoxyle, alkyle, halogène et hydroxyle;
 et que,
 – le groupe amine de la 4-aminopipéridine est substitué par n’importe quel
 groupe acyle.
-L’usage industriel de même que l’usage scientifique sont soustraits au
-contrôle. L’usage privé n’est pas soustrait au contrôle.
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 68
 
@@ -8202,15 +8188,13 @@ Désignation
 
 Flunitrazolam
 1-méthyl-8-nitro-6-(2-fluorophényl)-4H-[1,2,4]triazolo[4,3a][1,4]benzodiazépine
-L’usage industriel de même que l’usage scientifique sont soustraits au
-contrôle. L’usage privé n’est pas soustrait au contrôle.
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 238
 
 Adinazolam
 1-(8-chloro-6-phenyl-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazépine-1-yl)N,N-diméthylméthanamine
-L’usage industriel de même que l’usage scientifique sont soustraits au
-contrôle. L’usage privé n’est pas soustrait au contrôle.
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 239
 
@@ -8234,15 +8218,13 @@ méthyl-3-(3,4-dichlorophényl)-8-méthyl-8-azabicyclo[3.2.1]octan-2carboxylate
 Fluclotizolam
 2-chloro-4-(2-fluorophényl)-9-méthyl-6H-thiéno[3,2-f][1,2,4]triazolo[4,3-a]
 [1,4]diazépine
-L’usage industriel de même que l’usage scientifique sont soustraits au
-contrôle. L’usage privé n’est pas soustrait au contrôle.
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 243
 
 Troparil
 méthyl-8-méthyl-3-phényl-8-azabicyclo[3.2.1]octan-2-carboxylate
-L’usage industriel de même que l’usage scientifique sont soustraits au
-contrôle. L’usage privé n’est pas soustrait au contrôle.
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 244
 
@@ -8258,10 +8240,8 @@ EMB-FUBINACA
 246
 
 Métizolam
-4-(2-chlorphényl)-2-éthyl-6H-thiéno[3,2-f][1,2,4]triazol[4,3-a][1,4]
-diazépine
-L’usage industriel de même que l’usage scientifique sont soustraits au
-contrôle. L’usage privé n’est pas soustrait au contrôle.
+4-(2-chlorphényl)-2-éthyl-6H-thiéno[3,2-f][1,2,4]triazol[4,3-a][1,4] diazépine
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 69
 
@@ -8276,10 +8256,8 @@ Désignation
 247
 
 Flualprazolam
-8-chloro-6-(2-fluorophényl)-1-méthyl-4H-[1,2,4]triazolo[4,3-a][1,4]
-benzodiazépine
-L’usage industriel de même que l’usage scientifique sont soustraits au
-contrôle. L’usage privé n’est pas soustrait au contrôle.
+8-chloro-6-(2-fluorophényl)-1-méthyl-4H-[1,2,4]triazolo[4,3-a][1,4] benzodiazépine
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 248
 
@@ -8303,7 +8281,147 @@ au contrôle.
 Cumyl-4CN-BINACA
 1-(4-cyanobutyl)-N-(2-phénylpropan-2-yl)indazol-3-carboxamide
 
+252
+
+N,N-diméthylamphétamine
+N,N,-triméthylphénéthylamine
+Metrotonine
+
+253
+
+DPT
+N,N-dipropyltryptamine
+
+254
+
+5F-EMB-PINACA
+Éthyl-2-[[1-(5-fluoropentyl)indazole-3-carbonyl]amino]-3-méthylbutanoate
+5F-AEB
+
+255
+
+5F-cumyl-pegaclone
+5-(5-fluoropentyl)-2-(2-phénylpropane-2-yl)-2,5-dihydro-1H-pyrido[4,3b]indole-1-one
+
+256
+
+5F-MDMB-P7AICA
+Méthyl-2-[(1-(5-fluoropentyl)-1H-pyrrol[2,3-b]pyridine-3-carboxamido)]3,3-diméthylbutanoate
+
+257
+
+3-HO-PCP
+3-[1-(1-pipéridinyl)cyclohexyl]phénol
+3-hydroxyphéncyclidine
+
+258
+
+Bromazolam
+8-bromo-1-méthyl-6-phényl-4H-[1,2,4]triazolo[4,3-a]benzodiazépine
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
+
 70
+
+812.121.11
+
+O sur les tableaux des stupéfiants
+
+Numéro
+
+Désignation
+
+259
+
+5F-MDMB-PICA
+Méthyl-N-[[1-(5-fluoropentyl)-1H-indole-3-ylcarbonyl]amino]-3,3diméthylbutanoate
+5F-MDMB-2201
+
+260
+
+4'-fluoro-4-méthylaminorex
+5-(4-fluorophényl)-4,5-dihydro-4-méthyl-2-oxazolamine
+4F-MAR
+
+261
+
+Thiothinone
+2-(méthylamino)-1-(2-thiophényl)-1-propanone
+βk-MPA
+
+262
+
+MMB-CHMINACA
+Méthyl-2-[[1-(cyclohexylméthyl)-1H-indazole-3-carbonyl]amino]-3méthylbutanoate
+AMB-CHMINACA
+
+263
+
+Dérivés de l’acide lysergique
+Toute substance (autre que la méthylergométrine, le méthysergide,
+l’amésergide ou qu’une des substances soumises à contrôle figurant dans les
+tableaux a, b, d et f), dont la structure est dérivée de l’amide de l’acide
+lysergique (ergine),
+R2
+O
+
+N
+R3
+
+N
+R6
+
+N
+R1
+
+dès lors que:
+– l’azote du cycle à cinq atomes (R1) n’est pas substitué ou est substitué
+par un quelconque groupe alkyle ou carbonyle,
+
+71
+
+812.121.11
+
+Numéro
+
+Substances thérapeutiques
+
+Désignation
+
+que
+– l’azote du groupe amide (R2 et R3) n’est pas substitué ou est substitué
+dans n’importe quelle mesure par des groupes alkyles, alkényles, alcoxyalkyles ou hydroxyalkyles,
+et que
+– l’azote (R6) est substitué par un quelconque groupe alkyle ou alkényle.
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
+264
+
+Dérivés du nitazène
+Toute substance (à l’exception des substances soumises à contrôle figurant
+dans les tableaux a, b, d et f), dont la structure est dérivée du nitazène,
+R2
+N
+
+R3
+
+N
+
+O
+N
+O
+
+N
+
+R1
+
+dès lors que:
+– le cycle phényl (R1) est substitué d’une quelconque manière et dans
+n’importe quelle mesure,
+et que
+– l’azote du groupe amine (R2 et R3) est substitué dans n’importe quelle
+mesure par des groupes alkyles.
+L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+72
 
 O sur les tableaux des stupéfiants
 
@@ -8412,7 +8530,7 @@ Nouvelle teneur selon le ch. I al. 2 de l’O du DFI du 18 août 2017 (RO 2017 5
 à jour selon le ch. I de l’O du DFI du 18 mars 2019, en vigueur depuis le 1er mai 2019
 (RO 2019 1057).
 
-71
+73
 
 812.121.11
 
@@ -8500,7 +8618,7 @@ figurant dans le tableau f.
 acide-3-méthyl-3-phényloxiranecarboxylique ainsi que ses esters à
 partir de 100g
 
-72
+74
 
 O sur les tableaux des stupéfiants
 
@@ -8537,7 +8655,7 @@ figurant dans le tableau f.
 
 v
 
-73
+75
 
 812.121.11
 
@@ -8555,7 +8673,7 @@ Bolivie
 Chili
 Colombie
 
-Equateur
+Équateur
 Mexique
 Pérou
 
@@ -8578,21 +8696,21 @@ Chili
 Colombie
 Corée (Sud)
 Costa Rica
-Egypte
+Égypte
 El Salvador
-Emirats arabes unis
-Equateur
-Ethiopie
+Émirats arabes unis
+Équateur
+Éthiopie
 
 14
 15
 
-74
+76
 
 Guatemala
 Haïti
 Honduras
-Iles Caïmans
+Îles Caïmans
 Inde
 Jordanie
 Kazakhstan
