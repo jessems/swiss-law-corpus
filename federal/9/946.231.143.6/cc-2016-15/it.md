@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2019-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20190618/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20190618-it-pdf-a.pdf"
+version: "2019-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20191203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20191203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 18 giugno 2019)
+dell’11 novembre 2015 (Stato 3 dicembre 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -2447,10 +2447,12 @@ interessate dalle sanzioni finanziarie
 
 44
 
-Non pubblicato nella RU (RU 2016 383 1477 3699, 2017 243, 2018 2421 e 2019 1893). È
-possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli
-all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+Non pubblicato nella RU (RU 2016 383 1477 3699, 2017 243, 2018 2421, 2019 1893 e
+4093). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della
+SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+Svizzera.
 
 946.231.143.6
 
