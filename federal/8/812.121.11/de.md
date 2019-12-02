@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20190501-de-pdf-a.pdf"
+version: "2019-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20191203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20191203-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Verzeichnisse der Betäubungsmittel,
 psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
-vom 30. Mai 2011 (Stand am 1. Mai 2019)
+vom 30. Mai 2011 (Stand am 3. Dezember 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 25. Mai 20111
@@ -6467,8 +6467,8 @@ gemäss Ziff. I der V des EDI vom 20. Nov. 2012 (AS 2012 6803), vom 8. Nov. 2013
 (AS 2013 4515), vom 3. Nov. 2014 (AS 2014 4381), vom 2. Nov. 2015 (AS 2015 5093),
 vom 1. Nov. 2016 (AS 2016 4197), Ziff. I Abs. 1 der V des EDI vom 18. Aug. 2017
 (AS 2017 5003), Ziff. I der V des EDI vom 2. Febr. 2018 (AS 2018 949), vom
-2. Nov. 2018 (AS 2018 4287) und vom 18. März 2019, in Kraft seit 1. Mai 2019
-(AS 2019 1057).
+2. Nov. 2018 (AS 2018 4287), vom 18. März 2019 (AS 2019 1057) und vom
+24. Okt. 2019, in Kraft seit 3. Dez. 2019 um 10 Uhr (AS 2019 4089).
 SR 812.121.1
 
 12
@@ -6916,7 +6916,7 @@ AM-2233
 
 67
 
-AB001
+AB-001
 1-Pentyl-3-(1-adamantoyl)indol
 
 68
@@ -7953,6 +7953,14 @@ ALD-52
 
 …
 
+64
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
 236
 
 Fentanyle
@@ -7969,14 +7977,6 @@ Halogen- und Hydroxygruppen in beliebigem Ausmass und beliebiger
 Position weiter substituiert sein kann;
 sowie zusätzlich
 – an der Aminogruppe des 4-Aminopiperidins mit einer beliebigen Acylgruppe substituiert ist.
-64
-
-Betäubungsmittelverzeichnisverordnung
-
-812.121.11
-
-Nummer Bezeichnung
-
 Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
 237
 
@@ -7994,6 +7994,14 @@ Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Ver
 
 Dichloropan
 Methyl-3-(3,4-dichlorophenyl)-8-methyl-8-azabicyclo[3.2.1]octan-2carboxylat
+
+65
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
 
 240
 
@@ -8025,14 +8033,6 @@ Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Ver
 Cyclopropylfentanyl
 N-Phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]cyclopropancarboxamid
 
-65
-
-812.121.11
-
-Heilmittel
-
-Nummer Bezeichnung
-
 245
 
 EMB-FUBINACA
@@ -8062,6 +8062,14 @@ Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Ver
 Methoxyacetylfentanyl
 2-Methoxy-N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]acetamid
 
+66
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
 250
 
 1,4-Butandiol
@@ -8073,11 +8081,145 @@ Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
 CUMYL-4CN-BINACA
 1-(4-Cyanobutyl)-N-(2-phenylpropan-2-yl)indazol-3-carboxamid
 
-66
+252
+
+N,N-Dimethylamphetamin
+N,N,-Trimethylphenethylamin
+Metrotonin
+
+253
+
+DPT
+N,N-Dipropyltryptamin
+
+254
+
+5F-EMB-PINACA
+Ethyl-2-[[1-(5-fluorpentyl)indazol-3-carbonyl]amino]-3-methylbutanoat
+5F-AEB
+
+255
+
+5F-Cumyl-Pegaclone
+5-(5-Fluorpentyl)-2-(2-phenylpropan-2-yl)-2,5-dihydro-1H-pyrido[4,3b]indol-1-on
+
+256
+
+5F-MDMB-P7AICA
+Methyl-2-[(1-(5-fluorpentyl)-1H-pyrrol[2,3-b]pyridin-3-carboxamido)]-3,3dimethylbutanoat
+
+257
+
+3-HO-PCP
+3-[1-(1-Piperidinyl)cyclohexyl]phenol
+3-Hydroxyphencyclidin
+
+258
+
+Bromazolam
+8-Brom-1-methyl-6-phenyl-4H-[1,2,4]triazol[4,3-a]benzodiazepine
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+259
+
+5F-MDMB-PICA
+Methyl-N-[[1-(5-fluorpentyl)-1H-indol-3-ylcarbonyl]amino]-3,3dimethylbutanoat
+5F-MDMB-2201
+
+260
+
+4'-Fluor-4-methylaminorex
+5-(4-Fluorphenyl)-4,5-dihydro-4-methyl-2-oxazolamin
+4F-MAR
+
+261
+
+Thiothinon
+2-(Methylamino)-1-(2-thiophenyl)-1-propanon
+βk-MPA
+
+67
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
+
+262
+
+MMB-CHMINACA
+Methyl-2-[[1-(cyclohexylmethyl)-1H-indazol-3-carbonyl]amino]-3methylbutanoat
+AMB-CHMINACA
+
+263
+
+Lysergsäurederivate
+Jede Substanz (ausgenommen Methylergometrin, Methysergid, Amesergid
+oder kontrollierte Substanzen der Verzeichnisse a, b, d und f), deren Struktur
+abgeleitet wird von Lysergsäureamid (Ergin),
+R2
+O
+
+N
+R3
+
+N
+R6
+
+N
+R1
+
+sofern sie:
+– am Stickstoff des Fünferrings (R1) unsubstituiert oder mit einer beliebigen Alkyl- oder Carbonylgruppe substituiert ist;
+und zusätzlich
+– am Stickstoff der Amidgruppe (R2 und R3) unsubstituiert oder in beliebigem Ausmass mit Alkyl-, Alkenyl- Alkoxyalkyl- oder Hydroxyalkylgruppen substituiert ist;
+sowie zusätzlich
+– am Stickstoff (R6) mit einer beliebigen Alkyl-, oder Alkenylgruppe
+substituiert ist.
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+68
+
+812.121.11
 
 Betäubungsmittelverzeichnisverordnung
 
+Nummer Bezeichnung
+
+264
+
+Nitazenderivate
+Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a,
+b, d und f), deren Struktur abgeleitet wird von Nitazen,
+R2
+N
+
+R3
+
+N
+
+O
+N
+O
+
+N
+
+R1
+
+sofern sie:
+– am Phenylring (R1) in beliebiger Weise und beliebigem Ausmass substituiert ist;
+sowie zusätzlich
+– am Stickstoff der Amingruppe (R2 und R3) in beliebigem Ausmass mit
+Alkylgruppen substituiert ist.
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+69
+
 812.121.11
+
+Heilmittel
+
 Anhang 713
 (Art. 2 Abs. 3)
 
@@ -8178,14 +8320,14 @@ N-Phenethyl-4-piperidon (NPP)
 
 13
 
+70
+
 Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 18. Aug. 2017 (AS 2017 5003). Bereinigt gemäss Ziff. I der V des EDI vom 18. März 2019, in Kraft seit 1. Mai 2019
 (AS 2019 1057).
 
-67
+Betäubungsmittelverzeichnisverordnung
 
 812.121.11
-
-Heilmittel
 
 Nummer Bezeichnung
 
@@ -8256,15 +8398,14 @@ Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum
 
 110
 
-68
-
 N-Alkyl-N-[3’,4’-(Methylendioxy)phenyl]propan-2-ylcarbaminsäure
 und deren Ester ab 100g
 Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f.
-
-Betäubungsmittelverzeichnisverordnung
+71
 
 812.121.11
+
+Heilmittel
 
 Nummer Bezeichnung
 
@@ -8272,15 +8413,15 @@ Nummer Bezeichnung
 
 v
 
+72
+
 N-[3’,4’-(Methylendioxy)phenyl]propan-2-ylcarbaminsäure und deren
 Ester ab 100g
 Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f.
 
-69
-
 812.121.11
 
-Heilmittel
+Betäubungsmittelverzeichnisverordnung
 
 Anhang 814
 (Art. 2 Abs. 4)
@@ -8324,8 +8465,6 @@ Indien
 
 14
 
-70
-
 Jordanien
 Kanada
 Kasachstan
@@ -8357,3 +8496,11 @@ Vereinigte Arabische Emirate
 
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 18. Aug. 2017, in Kraft seit
 1. Okt. 2017 (AS 2017 5003).
+
+73
+
+812.121.11
+
+74
+
+Heilmittel

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20190501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20190501-it-pdf-a.pdf"
+version: "2019-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20191203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20191203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sugli elenchi degli stupefacenti, delle sostanze psicotrope,
 dei precursori e dei coadiuvanti chimici
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
-del 30 maggio 2011 (Stato 1° maggio 2019)
+del 30 maggio 2011 (Stato 3 dicembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 1 dell’ordinanza del 25 maggio 20111 sul controllo degli
@@ -6316,8 +6316,9 @@ Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649). Agg
 dai n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803), dell’8 nov. 2013 (RU 2013
 4515), del 3 nov. 2014 (RU 2014 4381), del 2 nov. 2015 (RU 2015 5093), del 1° nov.
 2016 (RU 2016 4197), dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017 (RU 2017 5003),
-dai n. I delle O del DFI del 2 feb. 2018 (RU 2018 949), del 2 nov. 2018 (RU 2018 4287) e
-del 18 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1057).
+dai n. I delle O del DFI del 2 feb. 2018 (RU 2018 949), del 2 nov. 2018 (RU 2018 4287),
+del 18 mar. 2019 (RU 2019 1057) e del 24 ott. 2019, in vigore dalle 10.00 del 3 dic. 2019
+(RU 2019 4089).
 RS 812.121.1
 
 11
@@ -6793,8 +6794,8 @@ AM-2233
 
 67
 
-AB001
-1-Pentil-3-(1-adamantoil)indolo
+AB-001
+1-pentil-3-(1-adamantoil)indolo
 
 68
 
@@ -7990,6 +7991,158 @@ Cumyl-4CN-BINACA
 O del DFI sugli elenchi degli stupefacenti
 
 812.121.11
+
+Numero
+
+Designazione
+
+252
+
+N,N-dimetilamfetamina
+N,N,-trimetilfeniletilammina
+Metrotonina
+
+253
+
+DPT
+N,N-dipropiltriptamina
+
+254
+
+5F-EMB-PINACA
+Etil-2-[[1-(5-fluoropentil)indazolo-3-carbonil]ammino]-3-metilbutanoato
+5F-AEB
+
+255
+
+5F-Cumil-Pegaclone
+5-(5-fluoropentil)-2-(2-fenilpropano-2-il)-2,5-diidro-1H-pirido[4,3-b]indolo1-one
+
+256
+
+5F-MDMB-P7AICA
+Metil-2-[(1-(5-fluoropentil)-1H-pirrolo[2,3-b]piridina-3-carbossamide)]-3,3dimetilbutanoato
+
+257
+
+3-HO-PCP
+3-[1-(1-piperidinil)cicloesil]fenolo
+3-idrossifenciclidina
+
+258
+
+Bromazolam
+8-bromo-1-metil-6-fenil-4H-[1,2,4]triazolo[4,3-a]benzodiazepina
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+259
+
+5F-MDMB-PICA
+Metil-N-[[1-(5-fluoropentil)-1H-indolo-3-ilcarbonil]ammino]-3,3dimetilbutanoato
+5F-MDMB-2201
+
+260
+
+4'-fluoro-4-metilaminorex
+5-(4-fluorofenil)-4,5-diidro-4-metil-2-ossazolamina
+4F-MAR
+
+261
+
+Tiotinone
+2-(metilammino)-1-(2-tiofenil)-1-propanone
+βk-MPA
+
+262
+
+MMB-CHMINACA
+Metil-2-[[1-(cicloesilmetil)-1H-indazolo-3-carbonil]ammino]-3metilbutanoato
+AMB-CHMINACA
+
+65
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
+
+263
+
+Derivati dell’acido lisergico
+Qualsiasi sostanza (tranne metilergometrina, metisergide, amesergide o le
+sostanze controllate degli elenchi a, b, d nonché f) la cui struttura deriva
+dall’ammide dell’acido lisergico (ergina),
+R2
+O
+
+N
+R3
+
+N
+R6
+
+N
+R1
+
+a condizione che:
+– nell’azoto dell’anello a cinque termini (R1) non sia sostituita o sia sostituita da un qualsiasi gruppo alchilico o carbonilico;
+e inoltre
+– nell’azoto del gruppo ammide (R2 e R3) non sia sostituita o sia sostituita
+in qualsiasi misura da gruppi alchilici, alchenilici, alcossialchilici o idrossialchilici;
+e che infine
+– nell’azoto (R6) sia sostituita da un qualsiasi gruppo alchilico o alchenilico.
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+66
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Numero
+
+Designazione
+
+264
+
+Derivati del nitazene
+Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d
+nonché f) la cui struttura deriva dal nitazene,
+R2
+N
+
+R3
+
+N
+
+O
+N
+O
+
+N
+
+R1
+
+a condizione che:
+– nell’anello fenilico (R1) sia sostituita in qualsiasi modo e in qualsiasi
+misura;
+e inoltre
+– nell’azoto del gruppo amminico (R2 e R3) sia sostituita in qualsiasi
+misura con gruppi alchilici.
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+67
+
+812.121.11
+
+Sostanze terapeutiche
+
 Allegato 712
 (art. 2 cpv. 3)
 
@@ -8094,15 +8247,15 @@ N-fenetil-4-piperidone (NPP)
 
 12
 
+68
+
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFI del 18 ago. 2017 (RU 2017 5003).
 Aggiornato dal n. I dell’O del DFI del 18 mar. 2019, in vigore dal 1° mag. 2019
 (RU 2019 1057).
 
-65
+O del DFI sugli elenchi degli stupefacenti
 
 812.121.11
-
-Sostanze terapeutiche
 
 Numero
 
@@ -8181,11 +8334,11 @@ da 100g
 Sono escluse dal controllo le aziende con autorizzazione di esercizio per
 l’impiego di sostanze controllate dell’elenco f.
 
-66
-
-O del DFI sugli elenchi degli stupefacenti
+69
 
 812.121.11
+
+Sostanze terapeutiche
 
 Numero
 
@@ -8205,11 +8358,11 @@ da 100 g
 Sono escluse dal controllo le aziende con autorizzazione di esercizio per
 l’impiego di sostanze controllate dell’elenco f.
 
-67
+70
 
 812.121.11
 
-Sostanze terapeutiche
+O del DFI sugli elenchi degli stupefacenti
 
 Allegato 813
 (art. 2. cpv. 4)
@@ -8284,9 +8437,15 @@ Etiopia
 13
 14
 
-68
-
 Aggiornato dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017, in vigore dal 1° ott. 2017
 (RU 2017 5003).
 Paesi designati come tali dall’Organo internazionale di controllo degli stupefacenti
 (International Narcotics Control Board) dell’ONU oppure dall’Unione europea.
+
+71
+
+812.121.11
+
+72
+
+Sostanze terapeutiche
