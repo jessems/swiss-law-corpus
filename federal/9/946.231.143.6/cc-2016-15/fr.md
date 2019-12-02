@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2019-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20190618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20190618-fr-pdf-a.pdf"
+version: "2019-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20191203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20191203-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 18 juin 2019)
+du 11 novembre 2015 (Etat le 3 décembre 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -47,9 +47,9 @@ effectuées par des instituts financiers;
 c.
 
 personne ou entité iranienne:
-1. l’Etat iranien ou toute autorité publique de cet Etat,
+1. l’État iranien ou toute autorité publique de cet État,
 2. toute personne physique résidant ou domiciliée en Iran, à l’exception
-des membres du personnel diplomatique de la Suisse et d’Etats tiers qui
+des membres du personnel diplomatique de la Suisse et d’États tiers qui
 exercent une fonction officielle en Iran,
 3. toute personne morale ou toute entité ayant son siège en Iran,
 4. toute personne morale ou toute entité à l’intérieur ou à l’extérieur de
@@ -141,7 +141,7 @@ l’uranium, du retraitement de combustible nucléaire et de l’eau lourde et q
 incompatibles avec le Plan d’action global commun du 14 juillet 20152 portant sur le
 dossier nucléaire iranien et visant à lever les sanctions internationales frappant
 l’Iran.
-3 Le Secrétariat d’Etat à l’économie (SECO) accorde l’autorisation pour les biens
+3 Le Secrétariat d’État à l’économie (SECO) accorde l’autorisation pour les biens
 
 visés à l’al. 2 et à l’annexe 2 partie 1, et pour les services connexes dans le cadre de
 la procédure prévue à l’art. 16 de l’ordonnance du 3 juin 20163 sur le contrôle des
@@ -469,7 +469,7 @@ Interdiction de séjour et de transit
 citées aux annexes 5 et 6.
 2 Le
 
-Secrétariat d’Etat aux migrations (SEM) peut accorder des dérogations en
+Secrétariat d’État aux migrations (SEM) peut accorder des dérogations en
 conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies pour des personnes physiques visées à l’annexe 5.
 
 3 Il peut, pour des personnes physiques visées à l’annexe 6, accorder des déroga-
@@ -819,7 +819,7 @@ d. polychlorotrifluoroéthylène (PCTFE), par exemple
 Kel-F ®;
 e. fluoroélastomères (p. ex. Viton ®, Tecnoflon ®);
 f. polytétrafluoroéthylène (PTFE).
-II.A1.004 Equipement individuel pour détecter les rayonnements
+II.A1.004 Équipement individuel pour détecter les rayonnements
 1A004c
 d’origine nucléaire, y compris les dosimètres personnels.
 Note: ce numéro ne couvre pas les systèmes de détection
@@ -1207,7 +1207,7 @@ N.B. VOIR EGALEMENT II.A2.014.
 Note: Pour l’acier inoxydable contenant plus de 25 % de
 nickel et 20 % de chrome en poids, voir le numéro
 II.A2.014.a.
-II.A2.009 Equipements industriels et leurs composants, autres que
+II.A2.009 Équipements industriels et leurs composants, autres que
 ceux visés sous 2B350d, comme suit:
 N.B. VOIR EGALEMENT II.A2.015.
 échangeurs de chaleur ou condenseurs avec une surface
@@ -1344,7 +1344,7 @@ Désignation
 Note technique: le ‹carbone-graphite› est un composé de
 carbone et de graphite amorphes dont la teneur en graphite
 est égale ou supérieure à 8 % en poids.
-II.A2.015 Equipements industriels et leurs composants, autres que
+II.A2.015 Équipements industriels et leurs composants, autres que
 ceux visés sous 2B350d, comme suit:
 
 2B350d
@@ -1503,7 +1503,7 @@ a) filtres HEPA (High Efficiency Particulate Air);
 b) filtres ULPA (Ultra-Low Penetration Air).
 Note: le numéro II.A2.025 ne vise pas les filtres à air
 spécialement conçus pour les équipements médicaux.
-A3. Electronique
+A3. Électronique
 II.A3.001 Alimentations en courant continu à haute tension, présen- 3A227
 tant les deux caractéristiques suivantes:
 a. capables de produire de façon continue, pendant une
@@ -1582,7 +1582,7 @@ qui fonctionnent selon une séquence de contrôle communiquée mutuellement entr
 et l’unité de contrôle du véhicule.
 A6. Capteurs et lasers
 II.A6.001 Barreaux en grenat d’yttrium aluminium (YAG).
-II.A6.002 Equipements optiques et leurs composants, autres que
+II.A6.002 Équipements optiques et leurs composants, autres que
 ceux visés sous 6A002 et 6A004b, comme suit:
 
 6A002
@@ -1797,7 +1797,7 @@ II.A7.001 Systèmes de navigation à inertie (INS) et leurs composants spéciale
 7A103
 
 I. systèmes de navigation inertiels qui sont homologués
-pour une utilisation sur «aéronefs civils» par les autorités civiles d’un Etat participant à l’Arrangement de
+pour une utilisation sur «aéronefs civils» par les autorités civiles d’un État participant à l’Arrangement de
 Wassenaar et leurs composants spécialement conçus,
 comme suit:
 a. systèmes de navigation à inertie (INS) (à cardan et
@@ -1879,7 +1879,7 @@ Désignation
 II. Théodolites comprenant un équipement inertiel spécialement conçu à des fins géodésiques civiles et pour offrir une précision d’azimut, de cap ou d’indication du
 Nord égale ou inférieure à (meilleure que) 6 arcs/ minute (valeur efficace) à une latitude de 45 degrés, et
 leurs composants spécialement conçus.
-III. Equipement inertiel ou autre contenant des accéléromètres désignés sous 7A001 ou 7A101, lorsque ceux-ci
+III. Équipement inertiel ou autre contenant des accéléromètres désignés sous 7A001 ou 7A101, lorsque ceux-ci
 sont spécialement conçus et développés comme capteurs MWD (mesure en cours de forage) pour
 l’utilisation dans des opérations d’entretien de puits.
 II.A7.002 Accéléromètres contenant un transducteur céramique
@@ -1985,7 +1985,7 @@ f. 2,4,6-trinitrotoluène (TNT).
 
 4
 
-Equipements de protection autres que ceux cités dans la rubrique ML 13 de
+Équipements de protection autres que ceux cités dans la rubrique ML 13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
 
 27
@@ -2085,7 +2085,7 @@ s’ils renferment un agent chimique;
 
 14
 
-Equipements spécialement conçus pour la production des biens cités dans la
+Équipements spécialement conçus pour la production des biens cités dans la
 présente liste.
 
 15
@@ -2102,36 +2102,36 @@ Commerce extérieur
 Annexe 4
 (art. 5, al. 1)
 
-Equipements, technologies et logiciels destinés à être utilisés
+Équipements, technologies et logiciels destinés à être utilisés
 pour la surveillance
 1. Liste des équipements
 –
 
-Equipements d’inspection approfondie des paquets.
+Équipements d’inspection approfondie des paquets.
 
 –
 
-Equipements d’interception des réseaux, y compris les équipements de gestion des interceptions (IMS) et les équipements de conservation des données.
+Équipements d’interception des réseaux, y compris les équipements de gestion des interceptions (IMS) et les équipements de conservation des données.
 
 –
 
-Equipements de surveillance des radiofréquences.
+Équipements de surveillance des radiofréquences.
 
 –
 
-Equipements de brouillage des réseaux et des satellites.
+Équipements de brouillage des réseaux et des satellites.
 
 –
 
-Equipements d’infection à distance.
+Équipements d’infection à distance.
 
 –
 
-Equipements de reconnaissance et de traitement de la voix.
+Équipements de reconnaissance et de traitement de la voix.
 
 –
 
-Equipements d’interception et de surveillance de:
+Équipements d’interception et de surveillance de:
 IMSI (International Mobile Subscriber Identity): identité internationale
 d’abonné mobile. C’est le code d’identification unique de chaque appareil
 téléphonique mobile, qui est intégré dans la carte SIM et permet
@@ -2154,7 +2154,7 @@ entre le téléphone mobile et le réseau.
 
 38
 
-Equipements tactiques d’interception et de surveillancede : SMS (Short
+Équipements tactiques d’interception et de surveillancede : SMS (Short
 Message System ; service de messages courts), GSM (Global System for
 Mobile Communications; système mondial de communications mobiles),
 GPS (Global Positioning System; système de positionnement à capacité globale), GPRS (General Package Radio Service ; service général de radiocommunication par paquets), UMTS (Universal Mobile Telecommunication
@@ -2168,30 +2168,30 @@ Division Multiple Access; accès multiple par différence de code), PSTN
 (Public Switch Telephone Network ; réseau téléphonique public commuté).
 –
 
-Equipements d’interception et de surveillance de données de DHCP (Dynamic Host Configuration Protocol; protocole de configuration dynamique
+Équipements d’interception et de surveillance de données de DHCP (Dynamic Host Configuration Protocol; protocole de configuration dynamique
 d’hôte), SMTP (Simple Mail Transfer Protocol; protocole de transfert de
 courrier simple) et GTP (GPRS Tunneling Protocol; protocole tunnel
 GPRS).
 
 –
 
-Equipements de reconnaissance et de profilage de formes.
+Équipements de reconnaissance et de profilage de formes.
 
 –
 
-Equipements de criminalistique.
+Équipements de criminalistique.
 
 –
 
-Equipements de traitement sémantique.
+Équipements de traitement sémantique.
 
 –
 
-Equipements de violation de codes WEP et WPA.
+Équipements de violation de codes WEP et WPA.
 
 –
 
-Equipements d’interception pour les protocoles VoIP propriétaires ou standard.
+Équipements d’interception pour les protocoles VoIP propriétaires ou standard.
 
 2. Logiciels pour le développement, la production ou l’utilisation des
 équipements selon ch. 1
@@ -2270,9 +2270,9 @@ par les sanctions financières
 32
 
 Cette annexe n’est pas publiée au RO (RO 2016 383 1477 3699, 2017 243, 2018 2421,
-2019 1893). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération
-économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+2019 1893 4093). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg
+36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions >
+Sanctions/Embargos > Sanctions de la Suisse.
 
 41
 
