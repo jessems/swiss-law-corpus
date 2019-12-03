@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2019-06-19"
-source: "https://www.lexfind.ch/tolv/180532/fr"
+version: "2019-12-04"
+source: "https://www.lexfind.ch/tolv/190203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ A 2 24.01
 
 Tableau historique
 du 16 mai 2018
-(Entrée en vigueur : 1 er juin 2018)
+(Entrée en vigueur : 1er juin 2018)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’organisation des institutions de droit public, du 22 septembre 2017 (ci-après : la loi),
@@ -81,8 +81,8 @@ d) membre
 500 francs par séance
 
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 6 (1) Autres institutions de droit public (art. 3, al. 1, lettres g, i, m à r, t et u, et 22, al. 1, de la loi)
-1 La rémunération annuelle des membres du conseil des institutions figurant à l’article 3, alinéa 1, lettres g, i, m à r, t et u, de la loi est fixée comme suit :
+Art. 6 (1) Autres institutions de droit public (art. 3, al. 1, lettres g, i, m à r, t, u et w, et 22, al. 1, de la loi) (5)
+1 La rémunération annuelle des membres du conseil des institutions figurant à l’article 3, alinéa 1, lettres g, i, m à r, t, u et w, de la loi est fixée comme suit : (5)
 a) président
 
 45 000 francs
@@ -111,6 +111,7 @@ d) membre
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
 Art. 7 (1) Caisse publique de prêts sur gages (art. 3, al. 1, lettre h, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la caisse publique de prêts sur gages est fixée comme suit :
+
 a) président
 
 4 000 francs
@@ -220,11 +221,13 @@ Art. 11(1) Fondation Eclosion (art. 3, al. 1, lettre s, et 22, al. 1, de la loi)
 a) président
 b) vice-président
 c) président de commission
-d) membre
 
 15 000 francs
 10 000 francs(4)
 15 000 francs
+
+d) membre
+
 aucune
 
 2 Les jetons de présence des membres du conseil de la Fondation Eclosion sont les suivants :
@@ -325,6 +328,7 @@ c) membre
 2 000 francs
 
 2 Les jetons de présence des membres du conseil d’administration de l’autorité cantonale de surveillance des fondations et des institutions de prévoyance sont les suivants :
+
 a) président
 
 500 francs par séance
@@ -337,7 +341,6 @@ c) membre
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
 Art. 21(1) Fonds cantonal de compensation de l’assurance-maternité (art. 22, al. 1, de la loi ainsi qu’art. 13, al. 6, de la loi instituant une assurance en cas de maternité et
 d’adoption, du 21 avril 2005)
-
 1 La rémunération annuelle des membres du conseil d’administration du fonds cantonal de compensation de l’assurance-maternité est fixée comme suit :
 a) président 15 000 francs
 b) membre
@@ -406,6 +409,7 @@ Art. 31(1) Organisation du scrutin (art. 39 et 47, al. 3 de la loi)
 date du dépouillement.
 3 Les candidats ne peuvent se présenter que s’ils sont appuyés par 10 signatures de membres du personnel ayant le droit de vote.
 4 Les listes de candidatures sont déposées auprès des institutions, sous réserve de l’alinéa 6.
+
 5 Les élections ont lieu par correspondance ou par voie électronique via le système genevois CHVote.
 6 Les institutions peuvent faire appel au service des votations et élections notamment pour le dépouillement ou le vote électronique. L’article 33 du règlement d’application de la loi sur
 l’exercice des droits politiques, du 12 décembre 1994, est applicable.
@@ -418,7 +422,6 @@ Genève.
 
 Chapitre V(1) Dispositions finales et transitoires
 Art. 34(1) Clause abrogatoire
-
 Sont abrogés :
 a) le règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de l’emploi, des affaires sociales et de la santé, du
 22 décembre 1993;
@@ -450,14 +453,17 @@ R sur l’organisation des institutions de droit public
 14.11.2018
 30.01.2019
 12.06.2019
+27.11.2019
 
 29.08.2018
 01.01.2019
 06.02.2019
 19.06.2019
+04.12.2019
 
 Modifications :
 1. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 34/c, 36
 2. n.t. : 15/1
 3. a. : 15, 16, 17, 18, 24/6
 4. n.t. : 11/1b
+5. n.t. : 6 (note), 6/1 phr. 1
