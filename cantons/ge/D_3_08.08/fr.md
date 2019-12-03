@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.08"
 title: "Règlement relatif à la valeur locative"
 lang: "fr"
-version: "2018-11-07"
-source: "https://www.lexfind.ch/tolv/180538/fr"
+version: "2019-12-04"
+source: "https://www.lexfind.ch/tolv/180539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32059"
 format: "pdf"
 ---
@@ -63,17 +63,8 @@ a) les valeurs de l'indice conformément à l'information (indice IA);
 b) les valeurs de l'indice des logements à loyer libre du tableau T 05.04.1.01 (indice IB);
 c) l'indice à appliquer à la valeur locative (indice IC).
 4 A titre indicatif, ce tableau mentionne également la variation en pourcent de l'indice IC.
-Période fiscale
-
-Indice IA
-
-Indice IB
-
-Indice IC
-
-Variation
+Période fiscale Indice IA Indice IB Indice IC Variation
 en %
-
 2007
 
 100,0
@@ -114,6 +105,16 @@ en %
 
 +4,7
 
+2019
+
+–
+
+144,9
+
+117,4
+
++0,9 (1)
+
 RSG
 
 Intitulé
@@ -122,10 +123,17 @@ D 3 08.08
 
 R relatif à la valeur locative
 
-Modification : néant
-
 Date d'adoption
-31.10.2018
 
 Entrée en vigueur
+
+31.10.2018
+
 07.11.2018
+
+27.11.2019
+
+04.12.2019
+
+Modification :
+1. n.t. : annexe (tableau)
