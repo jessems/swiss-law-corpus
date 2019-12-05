@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.010"
 title: "Verordnung über die Befugnisse des Präsidiums und der Departemente"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/98649/fr"
+version: "2019-12-06"
+source: "https://www.lexfind.ch/tolv/98650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19318"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les attributions de la présidence et des
 départements
-du 01.05.2017 (état 01.05.2017)
+du 01.05.2017 (état 06.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 53 de la Constitution cantonale;
@@ -98,8 +98,6 @@ Les attributions des départements sont notamment les suivantes:
 
 a)
 
-b)
-
 2
 
 Département des finances et de l’énergie (DFE):
@@ -117,21 +115,23 @@ l’approvisionnement et l’utilisation de l’énergie,
 l’informatique,
 7.
 les registres fonciers, la géomatique et la vente aux étrangers,
-8.
-les affaires extérieures;
+8. * les affaires extérieures,
+9. * les bâtiments et infrastructures publics,
+10. * la protection des sites et monuments historiques;
+
+172.010
+b)
+
+c)
+
+d)
+
 Département de la santé, des affaires sociales et de la culture
 (DSSC):
 1.
 la santé publique,
 2.
 le laboratoire cantonal,
-
-172.010
-
-c)
-
-d)
-
 3.
 les affaires vétérinaires,
 4.
@@ -146,7 +146,8 @@ la protection des travailleurs et les relations du travail,
 les poursuites et faillites,
 9.
 la promotion de l’égalité et de la famille,
-10. la Caisse de compensation et l'Office cantonal AI;
+10. * la Caisse de compensation et l'Office cantonal AI,
+11. * les fouilles et les recherches archéologiques;
 Département de l’économie et de la formation (DEF):
 1.
 le développement économique,
@@ -180,6 +181,14 @@ les affaires militaires,
 la police du feu, la protection civile et la protection de la population,
 4.
 les relations avec la justice et le ministère public,
+3
+
+172.010
+
+e)
+
+4
+
 5.
 l’exécution des peines et les établissements pénitentiaires,
 6.
@@ -190,14 +199,6 @@ la circulation routière et la navigation,
 les affaires intérieures,
 9.
 les finances communales,
-3
-
-172.010
-
-e)
-
-4
-
 10. les institutions,
 11. l’encouragement du sport;
 Département de la mobilité, du territoire et de l’environnement
@@ -212,16 +213,15 @@ l’achèvement et l’entretien de l’autoroute,
 le domaine du droit public des constructions,
 5.
 les transports publics,
-6.
-les bâtiments et infrastructures publics,
+6. * …
 7.
 la nature, les forêts et le paysage,
 8.
 la protection de l’environnement,
 9.
 la chasse, la pêche et la faune,
-10. la protection des sites et monuments historiques,
-11. les fouilles et les recherches archéologiques,
+10. * …
+11. * …
 12. la construction du Rhône,
 13. le développement territorial,
 14. les dangers naturels,
@@ -231,11 +231,6 @@ la chasse, la pêche et la faune,
 
 Tableau des modifications par date de décision
 Décision
-01.05.2017
-
-Entrée en
-vigueur
-01.05.2017
 
 Elément
 
@@ -243,12 +238,62 @@ Modification
 
 Source publication
 
+01.05.2017
+
+Entrée en
+vigueur
+01.05.2017
+
 Acte législatif
+
+BO/Abl. 22/2017
+
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+
+Art. 4 al. 1, a), 8.
+Art. 4 al. 1, a), 9.
+Art. 4 al. 1, a), 10.
+Art. 4 al. 1, b), 10.
+Art. 4 al. 1, b), 11.
+Art. 4 al. 1, e), 6.
+Art. 4 al. 1, e), 10.
+Art. 4 al. 1, e), 11.
 
 première
 version
+modifié
+introduit
+introduit
+modifié
+introduit
+abrogé
+abrogé
+abrogé
 
-BO/Abl. 22/2017
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
 
 5
 
@@ -263,11 +308,38 @@ Acte législatif
 
 01.05.2017
 
-6
-
 Entrée en
 vigueur
 01.05.2017
+
+Art. 4 al. 1, a), 8.
+Art. 4 al. 1, a), 9.
+Art. 4 al. 1, a), 10.
+Art. 4 al. 1, b), 10.
+Art. 4 al. 1, b), 11.
+Art. 4 al. 1, e), 6.
+Art. 4 al. 1, e), 10.
+Art. 4 al. 1, e), 11.
+
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+22.05.2019
+
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+06.12.2019
+
+6
 
 Modification
 
@@ -275,5 +347,21 @@ Source publication
 
 première
 version
+modifié
+introduit
+introduit
+modifié
+introduit
+abrogé
+abrogé
+abrogé
 
 BO/Abl. 22/2017
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103

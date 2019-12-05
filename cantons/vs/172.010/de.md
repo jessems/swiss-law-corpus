@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.010"
 title: "Verordnung über die Befugnisse des Präsidiums und der Departemente"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/98649/de"
+version: "2019-12-06"
+source: "https://www.lexfind.ch/tolv/98650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19318"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Befugnisse des Präsidiums und der
 Departemente
-vom 01.05.2017 (Stand 01.05.2017)
+vom 01.05.2017 (Stand 06.12.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 53 der Kantonsverfassung;
@@ -118,15 +118,12 @@ Energieversorgung und -nutzung,
 Informatik,
 7.
 Grundbuchämter, Geomatik und Verkauf an Ausländer,
-8.
-auswärtige Angelegenheiten;
+8. * auswärtige Angelegenheiten,
+9. * öffentliche Bauten und Infrastruktur,
+10. * Ortsbildschutz und Denkmalpflege;
 Departement für Gesundheit, Soziales und Kultur (DGSK):
 1.
 Gesundheitswesen,
-2.
-Kantonslaboratorium,
-3.
-Veterinärwesen,
 
 172.010
 
@@ -134,6 +131,10 @@ c)
 
 d)
 
+2.
+Kantonslaboratorium,
+3.
+Veterinärwesen,
 4.
 Förderung kultureller Aktivitäten,
 5.
@@ -146,7 +147,8 @@ Arbeitnehmerschutz und Arbeitsverhältnisse,
 Schuldbetreibung und Konkurs,
 9.
 Förderung von Gleichstellung und Familie,
-10. Ausgleichskasse und IV-Stelle Wallis;
+10. * Ausgleichskasse und IV-Stelle Wallis,
+11. * archäologische Ausgrabungen und Studien;
 Departement für Volkswirtschaft und Bildung (DVB):
 1.
 Wirtschaftsentwicklung,
@@ -186,11 +188,6 @@ Strafvollzug und Strafanstalten,
 Zivilstandswesen, Fremdenpolizei und Integration,
 7.
 Strassenverkehr und Schifffahrt,
-8.
-innere Angelegenheiten,
-9.
-Gemeindefinanzen,
-10. Institutionen,
 3
 
 172.010
@@ -199,6 +196,11 @@ e)
 
 4
 
+8.
+innere Angelegenheiten,
+9.
+Gemeindefinanzen,
+10. Institutionen,
 11. Sportförderung;
 Departement für Mobilität, Raumentwicklung und Umwelt (DMRU):
 1.
@@ -211,16 +213,15 @@ Fertigstellung und Unterhalt der Autobahn,
 öffentliches Baurecht,
 5.
 öffentlicher Verkehr,
-6.
-öffentliche Bauten und Infrastruktur,
+6. * …
 7.
 Natur, Wald und Landschaft,
 8.
 Umweltschutz,
 9.
 Jagd, Fischerei und Wildtiere,
-10. Ortsbildschutz und Denkmalpflege,
-11. archäologische Ausgrabungen und Studien,
+10. * …
+11. * …
 12. Rhonewasserbau,
 13. Raumentwicklung,
 14. Naturgefahren,
@@ -231,18 +232,79 @@ Jagd, Fischerei und Wildtiere,
 Änderungstabelle - Nach Beschluss
 Beschluss
 01.05.2017
+22.05.2019
+22.05.2019
+22.05.2019
 
 Inkrafttreten
 01.05.2017
+06.12.2019
+06.12.2019
+06.12.2019
+
+22.05.2019
+
+06.12.2019
+
+22.05.2019
+
+06.12.2019
+
+22.05.2019
+22.05.2019
+
+06.12.2019
+06.12.2019
+
+22.05.2019
+
+06.12.2019
 
 Element
 Erlass
+Art. 4 Abs. 1, a), 8.
+Art. 4 Abs. 1, a), 9.
+Art. 4 Abs. 1, a),
+10.
+Art. 4 Abs. 1, b),
+10.
+Art. 4 Abs. 1, b),
+11.
+Art. 4 Abs. 1, e), 6.
+Art. 4 Abs. 1, e),
+10.
+Art. 4 Abs. 1, e),
+11.
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 22/2017
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+
+geändert
+
+RO/AGS 2019-103
+
+eingefügt
+
+RO/AGS 2019-103
+
+aufgehoben
+aufgehoben
+
+RO/AGS 2019-103
+RO/AGS 2019-103
+
+aufgehoben
+
+RO/AGS 2019-103
 
 5
 
@@ -251,17 +313,78 @@ BO/Abl. 22/2017
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1, a), 8.
+Art. 4 Abs. 1, a), 9.
+Art. 4 Abs. 1, a),
+10.
+Art. 4 Abs. 1, b),
+10.
+Art. 4 Abs. 1, b),
+11.
+Art. 4 Abs. 1, e), 6.
+Art. 4 Abs. 1, e),
+10.
+Art. 4 Abs. 1, e),
+11.
 
 6
 
 Beschluss
 01.05.2017
+22.05.2019
+22.05.2019
+22.05.2019
 
 Inkrafttreten
 01.05.2017
+06.12.2019
+06.12.2019
+06.12.2019
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 22/2017
+RO/AGS 2019-103
+RO/AGS 2019-103
+RO/AGS 2019-103
+
+22.05.2019
+
+06.12.2019
+
+geändert
+
+RO/AGS 2019-103
+
+22.05.2019
+
+06.12.2019
+
+eingefügt
+
+RO/AGS 2019-103
+
+22.05.2019
+22.05.2019
+
+06.12.2019
+06.12.2019
+
+aufgehoben
+aufgehoben
+
+RO/AGS 2019-103
+RO/AGS 2019-103
+
+22.05.2019
+
+06.12.2019
+
+aufgehoben
+
+RO/AGS 2019-103
