@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.010"
 title: "Verordnung über die Befugnisse des Präsidiums und der Departemente"
 lang: "fr"
-version: "2017-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.010/versions/2316/show_as_json"
+version: "2019-12-06"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.010/versions/2574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19318"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur les attributions de la présidence et des départements
 
-du 01.05.2017 (état 01.05.2017)
+du 01.05.2017 (état 06.12.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -72,7 +72,9 @@ ordonne:
   -  l’approvisionnement et l’utilisation de l’énergie,
   -  l’informatique,
   -  les registres fonciers, la géomatique et la vente aux étrangers,
-  -  les affaires extérieures;
+  -  les affaires extérieures,
+  -  les bâtiments et infrastructures publics,
+  -  la protection des sites et monuments historiques;
 - b) Département de la santé, des affaires sociales et de la culture (DSSC):
   -  la santé publique,
   -  le laboratoire cantonal,
@@ -83,7 +85,8 @@ ordonne:
   -  la protection des travailleurs et les relations du travail,
   -  les poursuites et faillites,
   -  la promotion de l’égalité et de la famille,
-  -  la Caisse de compensation et l'Office cantonal AI;
+  -  la Caisse de compensation et l'Office cantonal AI,
+  -  les fouilles et les recherches archéologiques;
 - c) Département de l’économie et de la formation (DEF):
   -  le développement économique,
   -  le tourisme, l’industrie, le commerce, le travail,
@@ -117,12 +120,12 @@ ordonne:
   -  l’achèvement et l’entretien de l’autoroute,
   -  le domaine du droit public des constructions,
   -  les transports publics,
-  -  les bâtiments et infrastructures publics,
+  -  …
   -  la nature, les forêts et le paysage,
   -  la protection de l’environnement,
   -  la chasse, la pêche et la faune,
-  -  la protection des sites et monuments historiques,
-  -  les fouilles et les recherches archéologiques,
+  -  …
+  -  …
   -  la construction du Rhône,
   -  le développement territorial,
   -  les dangers naturels,
@@ -135,9 +138,25 @@ RCV BO/Abl. 22/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 01.05.2017 | 01.05.2017 | Acte législatif | première version | BO/Abl. 22/2017 |
+| 22.05.2019 | 06.12.2019 | Art. 4 al. 1, a), 8. | modifié | RO/AGS 2019-103 |
+| 22.05.2019 | 06.12.2019 | Art. 4 al. 1, a), 9. | introduit | RO/AGS 2019-103 |
+| 22.05.2019 | 06.12.2019 | Art. 4 al. 1, a), 10. | introduit | RO/AGS 2019-103 |
+| 22.05.2019 | 06.12.2019 | Art. 4 al. 1, b), 10. | modifié | RO/AGS 2019-103 |
+| 22.05.2019 | 06.12.2019 | Art. 4 al. 1, b), 11. | introduit | RO/AGS 2019-103 |
+| 22.05.2019 | 06.12.2019 | Art. 4 al. 1, e), 6. | abrogé | RO/AGS 2019-103 |
+| 22.05.2019 | 06.12.2019 | Art. 4 al. 1, e), 10. | abrogé | RO/AGS 2019-103 |
+| 22.05.2019 | 06.12.2019 | Art. 4 al. 1, e), 11. | abrogé | RO/AGS 2019-103 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 01.05.2017 | 01.05.2017 | première version | BO/Abl. 22/2017 |
+| Art. 4 al. 1, a), 8. | 22.05.2019 | 06.12.2019 | modifié | RO/AGS 2019-103 |
+| Art. 4 al. 1, a), 9. | 22.05.2019 | 06.12.2019 | introduit | RO/AGS 2019-103 |
+| Art. 4 al. 1, a), 10. | 22.05.2019 | 06.12.2019 | introduit | RO/AGS 2019-103 |
+| Art. 4 al. 1, b), 10. | 22.05.2019 | 06.12.2019 | modifié | RO/AGS 2019-103 |
+| Art. 4 al. 1, b), 11. | 22.05.2019 | 06.12.2019 | introduit | RO/AGS 2019-103 |
+| Art. 4 al. 1, e), 6. | 22.05.2019 | 06.12.2019 | abrogé | RO/AGS 2019-103 |
+| Art. 4 al. 1, e), 10. | 22.05.2019 | 06.12.2019 | abrogé | RO/AGS 2019-103 |
+| Art. 4 al. 1, e), 11. | 22.05.2019 | 06.12.2019 | abrogé | RO/AGS 2019-103 |
