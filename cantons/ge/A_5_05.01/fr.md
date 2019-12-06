@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/172991/fr"
+version: "2019-12-07"
+source: "https://www.lexfind.ch/tolv/182174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -268,7 +268,7 @@ Art. 14D(12) Dépouillement de l’urne électronique
 3 Une délégation de la commission électorale centrale assiste au dépouillement de l’urne électronique.
 4 La commission électorale centrale vérifie que le résultat obtenu dans l’urne de contrôle correspond à ce qui a été protocolé.
 5 Les membres de la commission électorale centrale et du personnel impliqué sont tenus de garder le secret sur toutes les opérations de dépouillement jusqu'à la fin du scrutin.
-Art. 14E (a) Publication du code source
+Art. 14E (31) Publication du code source
 1 La publication du code source est limitée uniquement à la console n'ayant aucune connexion réseau, soit le module qui déchiffre l'urne électronique contenant les bulletins
 électroniques.
 2 Toute personne qui le souhaite peut accéder à la partie publiée du code source mentionné à l'alinéa 1.
@@ -389,31 +389,39 @@ Art. 26A(12) Divergence sur un candidat
 1 En cas de divergence entre le nom et le prénom d’un candidat à une élection, le nom du candidat est seul pris en considération.
 2 Cette règle ne s’applique pas lorsque plusieurs candidats portent le même nom.
 3 Dans les cas d'homonymie, les suffrages peuvent être attribués uniquement s'il n'y a aucune ambiguïté sur la volonté de l'électeur. (20)
-Art. 26B(20) Jurés du dépouillement centralisé (23)
-1 La chancellerie d’Etat désigne les personnes chargées de diriger, de surveiller ou de participer à la préparation des opérations électorales et au dépouillement – à l'exception des
-jurés électoraux qui sont désignés conformément à la procédure prévue par l'article 37 de la loi – selon les catégories suivantes :
-a) les jurés de dépouillement, qui sont chargés principalement du dépouillement des bulletins de vote et exercent leurs droits politiques dans le canton de Genève;
-b) les jurés professionnels, dont l'activité liée au dépouillement relève de leur cahier des charges au sein de l’administration cantonale;
-c) les jurés miliciens – qui exercent leurs droits politiques à Genève, dans un autre canton ou à l'étranger –, dont l'activité de préparation et d'aide au déroulement du
-dépouillement (support, organisation, etc.) s'exerce sans contact direct avec les bulletins de vote.
-2 Les jurés doivent avoir entre 18 ans et 65 ans révolus. Font exception :
-a) les jurés de dépouillement et miliciens âgés de 65 ans révolus mais dont la présence est indispensable au bon fonctionnement du service (par exemple pour les fonctions
-techniques ou d'encadrement en cas d'absence d'un remplaçant formé);
-b) les jurés de dépouillement, professionnels et miliciens dont l'âge se situe entre 15 ans et 18 ans, s'ils sont indispensables au bon fonctionnement du service (par exemple des
-apprentis de l'Etat).
-3 Les départements et la chancellerie d'Etat sont tenus de mettre à disposition les collaborateurs dont la participation aux travaux de dépouillement est nécessaire.
-4 L'activité des jurés lors des opérations électorales est soumise à la plus stricte confidentialité.
+Art. 26B(32) Jurés du dépouillement centralisé(23)
+1 La chancellerie d’Etat désigne les personnes chargées de diriger, de surveiller ou de participer à la préparation et à la clôture des opérations électorales, ainsi qu’au dépouillement.
+2 Les catégories des personnes officiant comme jurés sont les suivantes :
+a) les jurés de dépouillement, qui sont chargés principalement du dépouillement des bulletins de vote. Les personnes concernées doivent être titulaires des droits politiques en
+Suisse, au niveau communal, cantonal ou fédéral;
+b) les jurés professionnels, dont les activités liées aux opérations électorales ou au dépouillement relèvent de leur cahier des charges au sein de l’administration cantonale;
+c) les jurés miliciens, dont l'activité de préparation et d'aide au déroulement des opérations électorales ou du dépouillement – telles que les activités de support, d'organisation,
+etc. – s'exerce sans contact direct avec les bulletins de vote.
+3 Les personnes officiant comme jurés selon l'alinéa 2 ne peuvent pas être candidates à l'opération électorale faisant l'objet du dépouillement centralisé ou être membre de la
+commission électorale centrale.
+4 Les personnes officiant comme jurés doivent avoir entre 18 ans et 65 ans révolus. Font exception :
+a) les jurés de dépouillement et miliciens âgés de 65 ans révolus mais dont la présence est indispensable au bon déroulement des opérations électorales ou du dépouillement,
+par exemple pour les fonctions techniques ou d'encadrement en cas d'absence d'un remplaçant formé;
+b) les jurés de dépouillement, professionnels et miliciens dont l'âge se situe entre 15 ans et 18 ans, s'ils sont indispensables au bon déroulement des opérations électorales ou du
+dépouillement, par exemple des apprentis de l'Etat.
+5 Les départements et la chancellerie d'Etat sont tenus de mettre à disposition le personnel dont la participation aux opérations électorales et au dépouillement est nécessaire.
+6 Les personnes officiant comme jurés sont soumises au secret de fonction pour toutes les informations dont elles ont connaissance dans l’exercice de leurs fonctions.
 Art. 26C(20) Indemnités
 1 La chancellerie d’Etat verse des indemnités aux jurés de dépouillement et aux jurés miliciens selon les montants fixés à l'alinéa 4.
 2 Aucune indemnité n'est versée aux jurés professionnels.
 3 Les indemnités constituent des revenus tirés d’une activité lucrative dépendante au sens du droit de l’AVS.
-4 Pour la préparation des opérations électorales, les opérations de dépouillement ainsi que les opérations de clôture, les indemnités suivantes sont versées :
-a) par heure, à raison de 4 heures au minimum 32 francs
-b) par heure de nuit, entre 24 h et 6 h
+4 Pour la préparation et la clôture des opérations électorales, ainsi que pour le dépouillement, les indemnités suivantes sont versées :
+a) par heure de jour (heures effectives)
 
-54 francs
+32 francs
 
-5 En plus des indemnités prévues à l’alinéa 4, les indemnités forfaitaires suivantes sont versées :
+b) par heure de nuit, entre 24 h et 6 h (heures effectives)
+
+54 francs(32)
+
+5 La mobilisation des personnes officiant comme jurés dans les locaux de dépouillement durant les week-ends électoraux fait l'objet d'une rémunération selon les tarifs prévus à l’alinéa
+4 à raison de 3 heures minimum pour le samedi et de 4 heures minimum pour le dimanche. (32)
+6 En plus des indemnités prévues à l’alinéa 4, les indemnités forfaitaires suivantes sont versées :
 a) indemnité pour un chef de groupe
 
 100 francs
@@ -434,7 +442,7 @@ e) indemnité pour un chef de service adjoint
 
 150 francs
 
-f) indemnité pour un juré de dépouillement délégué par le service dans un local de vote 100 francs
+f) indemnité pour un juré de dépouillement délégué par le service dans un local de vote 100 francs (32)
 
 Section 2 Elections au système proportionnel
 Art. 27 Bulletins portant plus de noms que de sièges à pourvoir
@@ -455,13 +463,13 @@ Art. 30(20)
 Art. 31 Décompte des bulletins
 Les bulletins doivent être comptés en tenant compte des catégories suivantes :
 a) compacts;
+
 b) modifiés;
 c) sans dénomination de liste;
 d) blancs;
 e) nuls.
 
 Chapitre XI Participation de l’Etat aux frais électoraux
-
 Art. 32(12) Montants
 1 La participation de l’Etat aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, dont les listes remplissent les conditions fixées par
 la loi, est fixée comme suit :
@@ -602,7 +610,6 @@ Céligny
 Pregny-Chambésy
 
 Chêne-Bougeries Presinge
-
 Chêne-Bourg
 
 Puplinge
@@ -1608,11 +1615,11 @@ R d’application de la loi sur l’exercice des droits politiques
 
 19.12.2018
 13.03.2019
-13.03.2019
 
 22.12.2018
 20.03.2019
 01.04.2019
+07.12.2019
 
 Modifications et commentaire :
 1. n.t. : 8
@@ -1660,8 +1667,12 @@ a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
 29. n. : (d. : 33/6 >> 33/7) 33/6;
 n.t. : 33/7 (sous-note)
 30. n. : (d. : 33/7 >> 33/8) 33/7; n.t. : 33/6
-31. n.t. : 27/1, annexe 1, annexe 2, annexe 5
-a. ad 14E : (entrée en vigueur différée)
+31. n.t. : 27/1, annexe 1, annexe 2, annexe 5;
+n. : 14E
+32. n. : (d. : 26C/5 >> 26C/6) 26C/5;
+n.t. : 26B, 26C/4
+
+27.11.2019
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
