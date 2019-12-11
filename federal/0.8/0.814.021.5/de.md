@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190814/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190814-de-pdf-a.pdf"
+version: "2019-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20191212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20191212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Angenommen in Kigali am 15. Oktober 2016 an der 28. Tagung der Vertragsparteien
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 14. August 2019)
+(Stand am 12. Dezember 2019)
 
 Übersetzung
 Art. 1
@@ -773,7 +773,7 @@ entsprechenden Berichtspflichten nach Artikel 7 vorläufig anwenden wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 14. August 20195
+Geltungsbereich am 12. Dezember 20195
 Vertragsstaaten
 
 Ratifikation
@@ -782,15 +782,18 @@ Inkrafttreten
 
 Albanien
 Andorra
+Argentinien
 Armenien
 Äthiopien
 Australien
 Barbados
 Belgien
 Benin
+Bhutan
 Bulgarien
 Burkina Faso
 Chile
+Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark a
@@ -815,17 +818,15 @@ Korea (Nord-)
 Kroatien
 Kuba
 Laos
+Lesotho
 Lettland
 Litauen
-Luxemburg
-Malawi
-Malediven
-Mali
 
 18. Januar
 2019
 23. Januar
 2019
+22. November 2019
 2. Mai
 2019
 5. Juli
@@ -838,11 +839,14 @@ Mali
 2018
 19. März
 2018
+27. September 2019
 1. Mai
 2018
 26. Juli
 2018
 19. September 2017
+22. August
+2019
 23. Mai
 2018
 29. November 2017
@@ -879,20 +883,19 @@ Mali
 20. Juni
 2019
 16. November 2017
+7. Oktober
+2019
 17. August
 2018
 24. Juli
 2018
-16. November 2017
-21. November 2017
-13. November 2017
-31. März
-2017
 
 18. April
 2019
 23. April
 2019
+20. Februar
+2020
 31. Juli
 2019
 3. Oktober
@@ -905,12 +908,14 @@ Mali
 2019
 1. Januar
 2019
+26. Dezember 2019
 1. Januar
 2019
 1. Januar
 2019
 1. Januar
 2019
+20. November 2019
 1. Januar
 2019
 1. Januar
@@ -958,14 +963,8 @@ Mali
 18. September 2019
 1. Januar
 2019
-1. Januar
-2019
-1. Januar
-2019
-1. Januar
-2019
-1. Januar
-2019
+5. Januar
+2020
 1. Januar
 2019
 1. Januar
@@ -975,8 +974,7 @@ Mali
 
 12
 
-AS 2018 5421, 2019 601 2255 2663. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2018 5421, 2019 601 2255 2663, 2020 254. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.021.5
 
@@ -989,11 +987,17 @@ Ratifikation
 
 Inkrafttreten
 
+Luxemburg
+Malawi
+Malediven
+Mali
 Marshallinseln
+Mauritius
 Mexiko
 Mikronesien
 Montenegro
 Namibia
+Neuseeland
 Niederlande
 Niger
 Nigeria
@@ -1008,9 +1012,11 @@ Polen
 Portugal
 Ruanda
 Samoa
+São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
+Seychellen
 Slowakei
 Slowenien
 Sri Lanka
@@ -1026,16 +1032,24 @@ Ungarn
 Uruguay
 Vanuatu
 Vereinigtes Königreich
-Zypern
 
+16. November 2017
+21. November 2017
+13. November 2017
+31. März
+2017
 15. Mai
 2017
+1. Oktober
+2019
 25. September 2018
 12. Mai
 2017
 23. April
 2019
 16. Mai
+2019
+3. Oktober
 2019
 8. Februar
 2018
@@ -1060,10 +1074,14 @@ Zypern
 2017
 23. März
 2018
+4. Oktober
+2019
 17. November 2017
 7. November 2018
 31. August
 2018
+20. August
+2019
 16. November 2017
 7. Dezember 2018
 28. September 2018
@@ -1084,11 +1102,18 @@ Zypern
 20. April
 2018
 14. November 2017
-22. Juli
-2019
 
 1. Januar
 2019
+1. Januar
+2019
+1. Januar
+2019
+1. Januar
+2019
+1. Januar
+2019
+30. Dezember 2019
 1. Januar
 2019
 1. Januar
@@ -1097,6 +1122,8 @@ Zypern
 2019
 14. August
 2019
+1. Januar
+2020
 1. Januar
 2019
 1. Januar
@@ -1124,12 +1151,15 @@ Zypern
 2019
 1. Januar
 2019
+2. Januar
+2020
 1. Januar
 2019
 1. Januar
 2019
 1. Januar
 2019
+18. November 2019
 1. Januar
 2019
 1. Januar
@@ -1160,6 +1190,26 @@ Zypern
 2019
 1. Januar
 2019
+13
+
+0.814.021.5
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Vietnam
+Zypern
+
+27. September 2019
+22. Juli
+2019
+
+26. Dezember 2019
 20. Oktober
 2019
 
@@ -1168,10 +1218,4 @@ Die französischen und englischen Texte können auf der Internetseite der Verein
 3003 Bern bezogen werden.
 a Die Änderung des Montrealer Protokolls gilt nicht für Grönland.
 
-13
-
-0.814.021.5
-
 14
-
-Schutz des ökologischen Gleichgewichts
