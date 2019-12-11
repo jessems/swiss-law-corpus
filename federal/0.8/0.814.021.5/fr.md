@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190814/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190814-fr-pdf-a.pdf"
+version: "2019-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20191212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20191212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Adopté à la 28ème Réunion des Parties à Kigali le 15 octobre 2016
 Instrument de ratification déposé par la Suisse le 7 novembre 2018
 Entré en vigueur pour la Suisse le 1er janvier 2019
 
-(Etat le 14 août 2019)
+(Etat le 12 décembre 2019)
 
 Texte original
 Art. 1
@@ -429,7 +429,6 @@ ans***
 (HCFC-123)
 (HCFC-123)**
 (HCFC-124)
-(HCFC-124)**
 
 1
 1
@@ -439,7 +438,6 @@ ans***
 3
 —
 2
-—
 
 Groupe I
 CHFCl2
@@ -450,7 +448,6 @@ C2HF2Cl3
 C2HF3Cl2
 CHCl2CF3
 C2HF4Cl
-CHFClCF3
 
 0,04
 0,055
@@ -460,7 +457,6 @@ CHFClCF3
 0,02 –0,06
 0,02
 0,02 –0,04
-0,022
 
 151
 1810
@@ -478,6 +474,8 @@ Protection de l’équilibre écologique
 
 Substance
 
+CHFClCF3
+(HCFC-124)**
 C2H2FCl3
 (HCFC-131)
 C2H2F2Cl2
@@ -504,21 +502,21 @@ C3HF4Cl3
 (HCFC-224)
 C3HF5Cl2
 (HCFC-225)
-CF3CF2CHCl2
 (HCFC-225ca)**
+CF3CF2CHCl2
 CF2ClCF2CHClF (HCFC-225cb)**
 C3HF6Cl
 (HCFC-226)
-C3H2FCl5
 (HCFC-231)
-(HCFC-232)
+C3H2FCl5
 C3H2F2Cl4
+(HCFC-232)
 C3H2F3Cl3
 (HCFC-233)
-C3H2F4Cl2
 (HCFC-234)
-(HCFC-235)
+C3H2F4Cl2
 C3H2F5Cl
+(HCFC-235)
 C3H3FCl4
 (HCFC-241)
 C3H3F2Cl3
@@ -541,6 +539,10 @@ C3H6FCl
 (HCFC-271)
 *
 
+**
+
+8
+
 Nombre
 Potentiel
 Potentiel de
@@ -549,6 +551,7 @@ couche d’ozone*
 global sur 100
 ans***
 
+—
 3
 4
 3
@@ -581,6 +584,7 @@ ans***
 9
 5
 
+0,022
 0,007–0,05
 0,008–0,05
 0,02 –0,06
@@ -629,12 +633,9 @@ d’appauvrissement de la couche d’ozone de l’isomère au potentiel d’appa
 la couche d’ozone le plus élevé et la valeur inférieure à l’estimation du potentiel
 d’appauvrissement de la couche d’ozone de l’isomère au potentiel d’appauvrissement de
 la couche d’ozone le plus faible.
-** Désigne les substances les plus viables commercialement, dont les valeurs indiquées pour
+Désigne les substances les plus viables commercialement, dont les valeurs indiquées pour
 le potentiel d’appauvrissement de la couche d’ozone doivent être utilisées aux fins du
 Protocole.
-*** S’agissant des substances pour lesquelles aucun PRG n’est indiqué, la valeur zéro a été
-
-8
 
 0.814.021.5
 
@@ -653,6 +654,7 @@ couche d’ozone*
 global sur 100
 ans***
 
+*** S’agissant des substances pour lesquelles aucun PRG n’est indiqué, la valeur zéro a été
 appliquée par défaut jusqu’à ce qu’une valeur du PRG soit incluse au moyen de la procédure prévue au par. 9 a) ii) de l’art. 2.
 
 L’annexe ci-après est ajoutée au Protocole après l’Annexe E:
@@ -805,7 +807,7 @@ réglementation énoncée à l’art. 2J et qu’elle s’acquittera de l’obli
 
 Protection de l’équilibre écologique
 
-Champ d’application le 14 août 20195
+Champ d’application le 12 décembre 20195
 États parties
 
 Ratification
@@ -814,12 +816,14 @@ Afrique du Sud
 Albanie
 Allemagne
 Andorre
+Argentine
 Arménie
 Australie
 Autriche
 Barbade
 Belgique
 Bénin
+Bhoutan
 Bulgarie
 Burkina Faso
 Canada
@@ -844,21 +848,23 @@ Grenade
 Guinée-Bissau
 Hongrie
 Honduras
+Îles Cook
 Îles Marshall
 Irlande
 Japon
-Kiribati
 
 1er août
 18 janvier
 14 novembre
 23 janvier
+22 novembre
 2 mai
 27 octobre
 27 septembre
 19 avril
 4 juin
 19 mars
+27 septembre
 1er mai
 26 juillet
 3 novembre
@@ -883,10 +889,10 @@ Kiribati
 22 octobre
 14 septembre
 28 janvier
+22 août
 15 mai
 12 mars
 18 décembre
-26 octobre
 
 5
 
@@ -899,11 +905,13 @@ Entrée en vigueur
 2017
 2019
 2019
+2019
 2017
 2018
 2018
 2018
 2018
+2019
 2018
 2018
 2017
@@ -928,8 +936,8 @@ Entrée en vigueur
 2018
 2018
 2019
+2019
 2017
-2018
 2018
 2018
 
@@ -937,12 +945,14 @@ Entrée en vigueur
 18 avril
 1er janvier
 23 avril
+20 février
 31 juillet
 1er janvier
 1er janvier
 1er janvier
 1er janvier
 1er janvier
+26 décembre
 1er janvier
 1er janvier
 1er janvier
@@ -967,7 +977,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 28 avril
-1er janvier
+20 novembre
 1er janvier
 1er janvier
 1er janvier
@@ -976,6 +986,8 @@ Entrée en vigueur
 2019
 2019
 2019
+2020
+2019
 2019
 2019
 2019
@@ -1011,7 +1023,7 @@ Entrée en vigueur
 2019
 2019
 
-RO 2018 5421, 2019 601 2255 2663.
+RO 2018 5421, 2019 601 2255 2663, 2020 251.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1024,13 +1036,16 @@ Am. au Prot. de Montréal
 
 Ratification
 
+Kiribati
 Laos
+Lesotho
 Lettonie
 Lituanie
 Luxembourg
 Malawi
 Maldives
 Mali
+Maurice
 Mexique
 Micronésie
 Monténégro
@@ -1039,6 +1054,7 @@ Niger
 Nigéria
 Nioué
 Norvège
+Nouvelle-Zélande
 Ouganda
 Palaos
 Panama
@@ -1051,7 +1067,9 @@ République tchèque
 Royaume-Uni
 Rwanda
 Samoa
+Sao Tomé-et-Principe
 Sénégal
+Seychelles
 Slovaquie
 Slovénie
 Sri Lanka
@@ -1063,15 +1081,17 @@ Tonga
 Trinité-et-Tobago
 Tuvalu
 Union européenne*
-Uruguay
 
+26 octobre
 16 novembre
+7 octobre
 17 août
 24 juillet
 16 novembre
 21 novembre
 13 novembre
 31 mars
+1er octobre
 25 septembre
 12 mai
 23 avril
@@ -1080,6 +1100,7 @@ Uruguay
 20 décembre
 24 avril
 6 septembre
+3 octobre
 21 juin
 29 août
 28 septembre
@@ -1092,7 +1113,9 @@ Uruguay
 14 novembre
 23 mai
 23 mars
+4 octobre
 31 août
+20 août
 16 novembre
 7 décembre
 28 septembre
@@ -1104,17 +1127,19 @@ Uruguay
 17 novembre
 21 septembre
 27 septembre
-12 septembre
 
 Entrée en vigueur
 
+2018
 2017
+2019
 2018
 2018
 2017
 2017
 2017
 2017
+2019
 2018
 2017
 2019
@@ -1123,6 +1148,7 @@ Entrée en vigueur
 2018
 2018
 2017
+2019
 2018
 2017
 2018
@@ -1135,7 +1161,9 @@ Entrée en vigueur
 2017
 2017
 2018
+2019
 2018
+2019
 2017
 2018
 2018
@@ -1146,20 +1174,23 @@ Entrée en vigueur
 2018
 2017
 2017
-2018
 2018
 
 1er janvier
 1er janvier
+5 janvier
 1er janvier
 1er janvier
 1er janvier
 1er janvier
 1er janvier
+1er janvier
+30 décembre
 1er janvier
 1er janvier
 22 juillet
 14 août
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -1176,7 +1207,9 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+2 janvier
 1er janvier
+18 novembre
 1er janvier
 1er janvier
 1er janvier
@@ -1188,10 +1221,10 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
-1er janvier
 
 2019
 2019
+2020
 2019
 2019
 2019
@@ -1207,6 +1240,20 @@ Entrée en vigueur
 2019
 2019
 2019
+2020
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2020
 2019
 2019
 2019
@@ -1220,17 +1267,6 @@ Entrée en vigueur
 2019
 2019
 2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-
 13
 
 0.814.021.5
@@ -1241,16 +1277,23 @@ Protection de l’équilibre écologique
 
 Ratification
 
-Vanuatu
-
-20 avril
-
 Entrée en vigueur
 
+Uruguay
+Vanuatu
+Vietnam
+
+12 septembre 2018
+20 avril
 2018
+27 septembre 2019
 
 1er janvier
+1er janvier
+26 décembre
 
+2019
+2019
 2019
 
 * Réserves et déclarations.
