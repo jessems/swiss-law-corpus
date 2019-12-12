@@ -2,3408 +2,1607 @@
 jurisdiction: "CH"
 sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
-title: "Accordo del 21 giugno 1999 fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (con allegati e atto finale)"
+title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (con allegati e atto finale)"
 lang: "it"
-version: "2019-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20190615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20190615-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20191213/it/xml/fedlex-data-admin-ch-eli-cc-2002-257-20191213-it-xml-1.xml"
+format: "akn"
 ---
+
+0.740.72
+
+RU **2002** 1649; FF **1999** 5092
 
 Testo originale
 
-0.740.72
+Accordo<br>fra la Confederazione Svizzera e la Comunità europea**[^1]**<br>sul trasporto di merci e di passeggeri su strada<br>e per ferrovia
 
-Accordo
-fra la Confederazione Svizzera e la Comunità europea1
-sul trasporto di merci e di passeggeri su strada
-e per ferrovia
 Concluso il 21 giugno 1999
-Approvato dall’Assemblea federale l’8 ottobre 19992
+
+Approvato dall’Assemblea federale l’8 ottobre 1999[^2]
+
 Ratificato con strumenti depositati il 16 ottobre 2000
+
 Entrato in vigore il 1° giugno 2002
 
-(Stato 15 giugno 2019)
+(Stato 13 dicembre 2019)
 
 La Confederazione Svizzera,
+
 in appresso denominata «la Svizzera»,
+
 la Comunità europea,
+
 in appresso denominata «la Comunità»,
+
 entrambe denominate in appresso «le parti contraenti»,
-consapevoli del reciproco interesse delle parti contraenti nel promuovere la cooperazione e gli scambi, in particolare attraverso la reciproca concessione dell’accesso ai
-rispettivi mercati dei trasporti, come previsto dall’articolo 13 dell’Accordo del
-2 maggio 19923 fra la Comunità economica europea e la Confederazione Svizzera
-sul trasporto di merci su strada e per ferrovia, in appresso denominato «l’Accordo
-del 1992»;
-desiderose di sviluppare una politica dei trasporti coordinata allo scopo di incoraggiare l’uso di mezzi di trasporto di merci e passeggeri più rispettosi dell’ambiente,
-nell’ottica di unire la tutela dell’ambiente all’efficacia dei sistemi di trasporto,
-segnatamente nella regione alpina;
+
+consapevoli del reciproco interesse delle parti contraenti nel promuovere la cooperazione e gli scambi, in particolare attraverso la reciproca concessione dell’accesso ai rispettivi mercati dei trasporti, come previsto dall’articolo 13 dell’Accordo del 2 maggio 1992[^3] fra la Comunità economica europea e la Confederazione Svizzera sul trasporto di merci su strada e per ferrovia, in appresso denominato «l’Accordo del 1992»;
+
+desiderose di sviluppare una politica dei trasporti coordinata allo scopo di incoraggiare l’uso di mezzi di trasporto di merci e passeggeri più rispettosi dell’ambiente, nell’ottica di unire la tutela dell’ambiente all’efficacia dei sistemi di trasporto, segnatamente nella regione alpina;
+
 desiderose di garantire una concorrenza leale fra i diversi modi di trasporto, considerando che essi devono coprire i costi cui danno origine;
-consapevoli della necessità di garantire la coerenza fra la politica svizzera dei trasporti ed i principi generali della politica comunitaria dei trasporti, in particolare nel
-contesto dell’attuazione di un quadro legislativo e regolamentare coordinato,
+
+consapevoli della necessità di garantire la coerenza fra la politica svizzera dei trasporti ed i principi generali della politica comunitaria dei trasporti, in particolare nel contesto dell’attuazione di un quadro legislativo e regolamentare coordinato,
+
 convengono quanto segue:
 
-RU 2002 1649; FF 1999 5092
-1
-Attualmente: Unione europea.
-2
-Art. 1 cpv. 1 lett. f del DC dell’8 ott. 1999 (RU 2002 1527).
-3
-[RU 1993 1198]
+# Titolo I: Disposizioni generali
 
-1
+###### Art. 1 Principi e obiettivi generali
 
-0.740.72
+<sup>1.</sup> Il presente Accordo fra la Comunità e la Svizzera è inteso, da un lato, a liberalizzare l’accesso delle parti contraenti ai rispettivi mercati del trasporto stradale e ferroviario di merci e passeggeri, allo scopo di garantire uno scorrimento più agevole del traffico sull’itinerario tecnicamente, geograficamente ed economicamente più adatto per tutti i modi di trasporto contemplati dall’Accordo, e, dall’altro, è volto a determinare le modalità di una politica coordinata dei trasporti.
 
-Ordinamento generale e trasporto combinato
+<sup>2.</sup> Le disposizioni dell’Accordo e la loro applicazione si basano sul principio della reciprocità e della libera scelta del modo di trasporto.
 
-Titolo I:
-Disposizioni generali
-Art. 1
+<sup>3.</sup> Le parti contraenti si impegnano a non adottare misure discriminatorie nell’ambito dell’applicazione del presente Accordo.
 
-Principi e obiettivi generali
+###### Art. 2 Campo d’applicazione
 
-1. Il presente Accordo fra la Comunità e la Svizzera è inteso, da un lato, a liberalizzare l’accesso delle parti contraenti ai rispettivi mercati del trasporto stradale e ferroviario di merci e passeggeri, allo scopo di garantire uno scorrimento più agevole
-del traffico sull’itinerario tecnicamente, geograficamente ed economicamente più
-adatto per tutti i modi di trasporto contemplati dall’Accordo, e, dall’altro, è volto a
-determinare le modalità di una politica coordinata dei trasporti.
-2. Le disposizioni dell’Accordo e la loro applicazione si basano sul principio della
-reciprocità e della libera scelta del modo di trasporto.
-3. Le parti contraenti si impegnano a non adottare misure discriminatorie nell’ambito dell’applicazione del presente Accordo.
-Art. 2
+<sup>1.</sup> Il presente Accordo si applica ai trasporti bilaterali su strada di merci e passeggeri fra le parti contraenti, al transito attraverso il loro territorio fatto salvo l’Accordo del 1992 e fatto salvo l’articolo 7, paragrafo 3, e alle operazioni di trasporto su strada di merci e passeggeri a carattere triangolare e al gran cabotaggio per la Svizzera.
 
-Campo d’applicazione
+<sup>2.</sup> Il presente Accordo si applica al trasporto ferroviario internazionale di merci e passeggeri, nonché al trasporto combinato internazionale. Esso non si applica alle imprese ferroviarie la cui attività è limitata all’esercizio dei soli servizi di trasporto urbani, extraurbani o regionali.
 
-1. Il presente Accordo si applica ai trasporti bilaterali su strada di merci e passeggeri fra le parti contraenti, al transito attraverso il loro territorio fatto salvo l’Accordo
-del 1992 e fatto salvo l’articolo 7, paragrafo 3, e alle operazioni di trasporto su
-strada di merci e passeggeri a carattere triangolare e al gran cabotaggio per la Svizzera.
-2. Il presente Accordo si applica al trasporto ferroviario internazionale di merci e
-passeggeri, nonché al trasporto combinato internazionale. Esso non si applica alle
-imprese ferroviarie la cui attività è limitata all’esercizio dei soli servizi di trasporto
-urbani, extraurbani o regionali.
-3. Il presente Accordo si applica alle operazioni di trasporto effettuate da imprese di
-trasporto su strada o da imprese ferroviarie con sede in una delle parti contraenti.
-Art. 3
+<sup>3.</sup> Il presente Accordo si applica alle operazioni di trasporto effettuate da imprese di trasporto su strada o da imprese ferroviarie con sede in una delle parti contraenti.
 
-Definizioni
+###### Art. 3 Definizioni
 
-1. Trasporti stradali
+<sup>1.</sup> Trasporti stradali
+
 Ai fini del presente Accordo si intende per:
 
-2
+- – *professione di trasportatore di merci su strada:* l’attività di un’impresa che esegue, mediante un veicolo a motore oppure mediante complessi di veicoli, il trasporto di merci per conto terzi;
+- – *professione di trasportatore di passeggeri su strada:* l’attività di un’impresa che esegue, per conto terzi, trasporti internazionali di passeggeri a mezzo autobus;
+- *–* *impresa:* qualsiasi persona fisica o giuridica con o senza scopo di lucro, od associazione o gruppo di persone senza personalità giuridica con o senza scopo di lucro, nonché qualsiasi organismo che rivesta funzioni di autorità pubblica, il quale abbia personalità giuridica o dipenda da un’autorità avente personalità giuridica;
+- – *veicolo:* veicolo a motore immatricolato nel territorio di una parte contraente, o complesso di veicoli adibito esclusivamente al trasporto merci di cui almeno la motrice sia immatricolata nel territorio di una parte contraente, od ogni autoveicolo atto, secondo il tipo di costruzione e l’attrezzatura, a trasportare più di nove persone, conducente compreso, e destinato a tal fine;
+- – *trasporto internazionale*: spostamento di un veicolo il cui punto di partenza si trovi nel territorio di una parte contraente e la cui destinazione sia situata nel territorio dell’altra parte contraente o in un paese terzo e viceversa, nonché lo spostamento del veicolo a vuoto relativo al percorso sopra citato; qualora il punto di partenza o di destinazione dello spostamento sia situato in un paese terzo, il trasporto deve essere effettuato da un veicolo immatricolato nel territorio della parte contraente in cui si trova il punto di partenza o di destinazione dello spostamento;
+- – *transito*: il trasporto di merci o di passeggeri effettuato senza operazioni di carico o scarico e lo spostamento del veicolo a vuoto attraverso il territorio di una parte contraente;
+- – *gran cabotaggio per la Svizzera*: qualsiasi trasporto di merci per conto terzi effettuato con partenza da uno Stato membro della Comunità verso un altro Stato membro con un veicolo immatricolato in Svizzera, sia che detto veicolo – nel corso dello stesso viaggio e secondo l’itinerario abituale – transiti o meno dalla Svizzera;
+- *–* *traffico triangolare con paesi terzi*: qualsiasi trasporto di merci o passeggeri effettuato con partenza dal territorio di una parte contraente verso un paese terzo e viceversa, con un veicolo immatricolato nel territorio dell’altra parte contraente, sia che detto veicolo – nel corso dello stesso viaggio e secondo l’itinerario abituale – transiti o meno dal paese in cui è immatricolato;
+- – *autorizzazione*: autorizzazione, licenza o concessione richiesta secondo la legislazione della parte contraente.
 
-–
+<sup>2.</sup> Trasporti ferroviari
 
-professione di trasportatore di merci su strada: l’attività di un’impresa che
-esegue, mediante un veicolo a motore oppure mediante complessi di veicoli,
-il trasporto di merci per conto terzi;
-
-–
-
-professione di trasportatore di passeggeri su strada: l’attività di un’impresa
-che esegue, per conto terzi, trasporti internazionali di passeggeri a mezzo
-autobus;
-
-–
-
-impresa: qualsiasi persona fisica o giuridica con o senza scopo di lucro, od
-associazione o gruppo di persone senza personalità giuridica con o senza
-scopo di lucro, nonché qualsiasi organismo che rivesta funzioni di autorità
-pubblica, il quale abbia personalità giuridica o dipenda da un’autorità avente
-personalità giuridica;
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-–
-
-veicolo: veicolo a motore immatricolato nel territorio di una parte contraente, o complesso di veicoli adibito esclusivamente al trasporto merci di
-cui almeno la motrice sia immatricolata nel territorio di una parte contraente,
-od ogni autoveicolo atto, secondo il tipo di costruzione e l’attrezzatura, a trasportare più di nove persone, conducente compreso, e destinato a tal fine;
-
-–
-
-trasporto internazionale: spostamento di un veicolo il cui punto di partenza
-si trovi nel territorio di una parte contraente e la cui destinazione sia situata
-nel territorio dell’altra parte contraente o in un paese terzo e viceversa, nonché lo spostamento del veicolo a vuoto relativo al percorso sopra citato; qualora il punto di partenza o di destinazione dello spostamento sia situato in un
-paese terzo, il trasporto deve essere effettuato da un veicolo immatricolato
-nel territorio della parte contraente in cui si trova il punto di partenza o di
-destinazione dello spostamento;
-
-–
-
-transito: il trasporto di merci o di passeggeri effettuato senza operazioni di
-carico o scarico e lo spostamento del veicolo a vuoto attraverso il territorio
-di una parte contraente;
-
-–
-
-gran cabotaggio per la Svizzera: qualsiasi trasporto di merci per conto terzi
-effettuato con partenza da uno Stato membro della Comunità verso un altro
-Stato membro con un veicolo immatricolato in Svizzera, sia che detto veicolo – nel corso dello stesso viaggio e secondo l’itinerario abituale – transiti
-o meno dalla Svizzera;
-
-–
-
-traffico triangolare con paesi terzi: qualsiasi trasporto di merci o passeggeri
-effettuato con partenza dal territorio di una parte contraente verso un paese
-terzo e viceversa, con un veicolo immatricolato nel territorio dell’altra parte
-contraente, sia che detto veicolo – nel corso dello stesso viaggio e secondo
-l’itinerario abituale – transiti o meno dal paese in cui è immatricolato;
-
-–
-
-autorizzazione: autorizzazione, licenza o concessione richiesta secondo la
-legislazione della parte contraente.
-
-2. Trasporti ferroviari
 Ai fini del presente Accordo si intende per:
-–
 
-impresa ferroviaria: qualsiasi impresa, privata o pubblica, la cui attività
-principale sia la prestazione di servizi di trasporto di merci e/o passeggeri
-per ferrovia e che garantisca obbligatoriamente la trazione. Per la trazione si
-può usare materiale non di proprietà dell’impresa ferroviaria interessata, e si
-può far ricorso a personale ad essa non appartenente;
+- – *impresa ferroviaria*: qualsiasi impresa, privata o pubblica, la cui attività principale sia la prestazione di servizi di trasporto di merci e/o passeggeri per ferrovia e che garantisca obbligatoriamente la trazione. Per la trazione si può usare materiale non di proprietà dell’impresa ferroviaria interessata, e si può far ricorso a personale ad essa non appartenente;
+- – *raggruppamento internazionale*: qualsiasi associazione comprendente almeno due imprese ferroviarie stabilite in Stati membri diversi della Comunità, o di cui una abbia sede in Svizzera, che abbia lo scopo di fornire servizi di trasporto internazionale fra la Comunità e la Svizzera;
+- – *gestore dell’infrastruttura*: qualsiasi ente pubblico o impresa incaricati in particolare della creazione e della manutenzione dell’infrastruttura ferroviaria e della gestione dei sistemi di controllo e di sicurezza;
+- – *licenza*: un’autorizzazione rilasciata dall’autorità competente di una parte contraente ad un’impresa cui è riconosciuta la qualità di impresa ferroviaria. Tale qualità può essere limitata alla prestazione di determinati tipi di servizi di trasporto;
+- – *autorità responsabile della licenza*: gli organismi incaricati da ciascuna parte contraente di rilasciare le licenze;
+- – *tracciato*: capacità d’infrastruttura necessaria per far viaggiare un convoglio ferroviario tra due località in un determinato momento;
+- – *ripartizione*: l’assegnazione delle capacità di infrastruttura ferroviaria da parte di un organismo a ciò preposto;
+- – *organismo di ripartizione*: l’autorità e/o il gestore dell’infrastruttura incaricati da una delle parti contraenti di ripartire le capacità di infrastruttura;
+- – *servizi urbani ed extraurbani*: i servizi di trasporto che soddisfano le esigenze di un centro urbano o di un agglomerato, nonché le esigenze in materia di trasporto fra detto centro o agglomerato e le sue zone periferiche;
+- – *servizi regionali*: i servizi di trasporto destinati a soddisfare le esigenze di trasporto di una regione;
+- – *trasporto combinato*: il trasporto di merci effettuato da veicoli stradali o da unità di carico viaggianti per ferrovia per una parte del tragitto e su strada per i percorsi iniziali e/o terminali.
+- – *prezzi ferroviari competitivi*: i prezzi ferroviari sono considerati competitivi quando i prezzi ferroviari medi in Svizzera non sono più elevati dei costi stradali, quali definiti all’allegato 9, per un analogo tragitto.
 
-–
+###### Art. 4 Riserva dell’Accordo del 1992
 
-raggruppamento internazionale: qualsiasi associazione comprendente almeno due imprese ferroviarie stabilite in Stati membri diversi della Comunità, o
-di cui una abbia sede in Svizzera, che abbia lo scopo di fornire servizi di trasporto internazionale fra la Comunità e la Svizzera;
+Fatte salve le deroghe introdotte dal presente Accordo, i diritti e gli obblighi delle parti contraenti derivanti dall’Accordo del 1992 non sono modificati dalle disposizioni del presente Accordo.
 
-–
+# Titolo II: Trasporti stradali internazionali
 
-gestore dell’infrastruttura: qualsiasi ente pubblico o impresa incaricati in
-particolare della creazione e della manutenzione dell’infrastruttura ferroviaria e della gestione dei sistemi di controllo e di sicurezza;
+## A. Disposizioni comuni
 
-3
+###### Art. 5 Accesso alla professione
 
-0.740.72
+<sup>1.</sup>
 
-Ordinamento generale e trasporto combinato
+Le imprese che intendono esercitare l’attività di trasportatore su strada devono soddisfare i tre requisiti seguenti:
 
-–
+- a. onorabilità;
+- b. adeguata capacità finanziaria;
+- c. competenza professionale.
 
-licenza: un’autorizzazione rilasciata dall’autorità competente di una parte
-contraente ad un’impresa cui è riconosciuta la qualità di impresa ferroviaria.
-Tale qualità può essere limitata alla prestazione di determinati tipi di servizi
-di trasporto;
+<sup>2.</sup> Le relative disposizioni applicabili figurano nella sezione 1 dell’allegato 1.
 
-–
-
-autorità responsabile della licenza: gli organismi incaricati da ciascuna parte
-contraente di rilasciare le licenze;
-
-–
-
-tracciato: capacità d’infrastruttura necessaria per far viaggiare un convoglio
-ferroviario tra due località in un determinato momento;
-
-–
-
-ripartizione: l’assegnazione delle capacità di infrastruttura ferroviaria da
-parte di un organismo a ciò preposto;
-
-–
-
-organismo di ripartizione: l’autorità e/o il gestore dell’infrastruttura incaricati da una delle parti contraenti di ripartire le capacità di infrastruttura;
-
-–
-
-servizi urbani ed extraurbani: i servizi di trasporto che soddisfano le esigenze di un centro urbano o di un agglomerato, nonché le esigenze in materia di trasporto fra detto centro o agglomerato e le sue zone periferiche;
-
-–
-
-servizi regionali: i servizi di trasporto destinati a soddisfare le esigenze di
-trasporto di una regione;
-
-–
-
-trasporto combinato: il trasporto di merci effettuato da veicoli stradali o da
-unità di carico viaggianti per ferrovia per una parte del tragitto e su strada
-per i percorsi iniziali e/o terminali.
-
-–
-
-prezzi ferroviari competitivi: i prezzi ferroviari sono considerati competitivi
-quando i prezzi ferroviari medi in Svizzera non sono più elevati dei costi
-stradali, quali definiti all’allegato 9, per un analogo tragitto.
-
-Art. 4
-
-Riserva dell’Accordo del 1992
-
-Fatte salve le deroghe introdotte dal presente Accordo, i diritti e gli obblighi delle
-parti contraenti derivanti dall’Accordo del 1992 non sono modificati dalle disposizioni del presente Accordo.
-
-Titolo II:
-Trasporti stradali internazionali
-A. Disposizioni comuni
-Art. 5
-
-Accesso alla professione
-
-1. Le imprese che intendono esercitare l’attività di trasportatore su strada devono
-soddisfare i tre requisiti seguenti:
-
-4
-
-a.
-
-onorabilità;
-
-b.
-
-adeguata capacità finanziaria;
-
-c.
-
-competenza professionale.
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-2. Le relative disposizioni applicabili figurano nella sezione 1 dell’allegato 1.
-Art. 6
-
-Norme sociali
+###### Art. 6 Norme sociali
 
 Le disposizioni applicabili in materia sociale figurano nella sezione 2 dell’allegato 1.
-Art. 7
 
-Norme tecniche
+###### Art. 7 Norme tecniche
 
-1. Fatti salvi i paragrafi 2 e 3, la Svizzera adotta, entro un termine di sei mesi dalla
-firma del presente Accordo, regimi equivalenti alla legislazione comunitaria relativa
-ai requisiti tecnici che disciplinano il trasporto stradale, alla quale fa riferimento
-nella sezione 3 dell’allegato 1.
-2. La Svizzera dispone di un periodo transitorio di 2 anni a decorrere dall’entrata in
-vigore del presente Accordo, per rendere la sua legislazione in materia di controllo
-tecnico dei veicoli equivalente al diritto comunitario.
-3. Con decorrenza dal 1º gennaio 2001, il limite del peso massimo autorizzato a
-pieno carico per i veicoli articolati e gli autotreni applicato dalla Svizzera è di 34
-tonnellate per tutti i tipi di traffico.
-Con decorrenza dal 1º gennaio 2005, la Svizzera rende la sua legislazione relativa al
-peso massimo autorizzato nel traffico internazionale per detti veicoli equivalente a
-quella in vigore nella Comunità al momento della firma dell’Accordo.
-4. L’introduzione delle tariffe di uso della rete stradale definite all’articolo 40 si
-effettua parallelamente al progressivo aumento del limite di peso previsto al paragrafo 3.
-5. Ciascuna parte contraente si impegna a non applicare ai veicoli omologati nel territorio dell’altra parte contraente condizioni più restrittive di quelle in vigore nel
-proprio territorio.
-Art. 8
+<sup>1.</sup> Fatti salvi i paragrafi 2 e 3, la Svizzera adotta, entro un termine di sei mesi dalla firma del presente Accordo, regimi equivalenti alla legislazione comunitaria relativa ai requisiti tecnici che disciplinano il trasporto stradale, alla quale fa riferimento nella sezione 3 dell’allegato 1.
 
-Regime transitorio per il peso dei veicoli
+<sup>2.</sup> La Svizzera dispone di un periodo transitorio di 2 anni a decorrere dall’entrata in vigore del presente Accordo, per rendere la sua legislazione in materia di controllo tecnico dei veicoli equivalente al diritto comunitario.
 
-1. In vista della progressiva instaurazione del regime definitivo di cui all’articolo 7,
-paragrafo 3, secondo comma, i trasporti di merci per mezzo di un veicolo il cui peso
-effettivo a pieno carico superi 28 t (prima del 31.12.2000) o 34 t (fra l’1.1.2001 e
-il 31.12.2004) ma non superi 40 t, effettuati con partenza dalla Comunità per una
-destinazione situata oltre la zona svizzera vicina alla frontiera, quale definita all’allegato 6 (e viceversa), o eseguiti transitando attraverso la Svizzera, sono soggetti a
-contingente tramite pagamento di una tariffa per l’uso dell’infrastruttura, secondo le
-modalità previste ai paragrafi 2, 3 e 4. Questo contingente può anche essere usato da
-veicoli immatricolati in Svizzera per operazioni di trasporto all’interno del territorio
-svizzero.
-2. La Comunità riceve un contingente di 250 000 autorizzazioni per il 2000. La
-Svizzera riceve un contingente di 250 000 autorizzazioni per il 2000. Nel caso in cui
-l’Accordo non entri in vigore il 1º gennaio 2000, il numero di autorizzazioni previste
-per il 2000 sarà ridotto proporzionalmente.
+<sup>3.</sup> Con decorrenza dal 1º gennaio 2001, il limite del peso massimo autorizzato a pieno carico per i veicoli articolati e gli autotreni applicato dalla Svizzera è di 34 tonnellate per tutti i tipi di traffico.
 
-5
+Con decorrenza dal 1º gennaio 2005, la Svizzera rende la sua legislazione relativa al peso massimo autorizzato nel traffico internazionale per detti veicoli equivalente a quella in vigore nella Comunità al momento della firma dell’Accordo.
 
-0.740.72
+<sup>4.</sup> L’introduzione delle tariffe di uso della rete stradale definite all’articolo 40 si effettua parallelamente al progressivo aumento del limite di peso previsto al paragrafo 3.
 
-Ordinamento generale e trasporto combinato
+<sup>5.</sup> Ciascuna parte contraente si impegna a non applicare ai veicoli omologati nel territorio dell’altra parte contraente condizioni più restrittive di quelle in vigore nel proprio territorio.
 
-3. La Comunità riceve un contingente di 300 000 autorizzazioni sia per il 2001 che
-per il 2002. La Svizzera riceve un contingente di 300 000 autorizzazioni sia per il
-2001 che per il 2002.
-4. La Comunità riceve un contingente di 400 000 autorizzazioni sia per il 2003 che
-per il 2004. La Svizzera riceve un contingente di 400 000 autorizzazioni sia per il
-2003 che per il 2004.
-5. L’uso delle autorizzazioni previste ai paragrafi 2, 3, e 4 è soggetto, per ogni operatore svizzero o comunitario, al versamento di una tariffa per l’uso dell’infrastruttura svizzera, calcolata e riscossa secondo le modalità riprese nell’allegato 2.
-6. A decorrere dal 1º gennaio 2005 i veicoli conformi alle norme tecniche di cui
-all’articolo 7, paragrafo 3, secondo comma, sono esentati, conformemente all’articolo 32, da ogni regime di contingenti o autorizzazioni.
+###### Art. 8 Regime transitorio per il peso dei veicoli
 
-B. Trasporti internazionali di merci su strada
-Art. 9
+<sup>1.</sup> In vista della progressiva instaurazione del regime definitivo di cui all’articolo 7, paragrafo 3, secondo comma, i trasporti di merci per mezzo di un veicolo il cui peso effettivo a pieno carico superi 28 t (prima del 31.12.2000) o 34 t (fra l’1.1.2001 e il 31.12.2004) ma non superi 40 t, effettuati con partenza dalla Comunità per una destinazione situata oltre la zona svizzera vicina alla frontiera, quale definita all’allegato 6 (e viceversa), o eseguiti transitando attraverso la Svizzera, sono soggetti a contingente tramite pagamento di una tariffa per l’uso dell’infrastruttura, secondo le modalità previste ai paragrafi 2, 3 e 4. Questo contingente può anche essere usato da veicoli immatricolati in Svizzera per operazioni di trasporto all’interno del territorio svizzero.
 
-Trasporti di merci fra i territori delle parti contraenti
+<sup>2.</sup> La Comunità riceve un contingente di 250 000 autorizzazioni per il 2000. La Svizzera riceve un contingente di 250 000 autorizzazioni per il 2000. Nel caso in cui l’Accordo non entri in vigore il 1º gennaio 2000, il numero di autorizzazioni previste per il 2000 sarà ridotto proporzionalmente.
 
-1. I trasporti internazionali di merci su strada eseguiti per conto terzi e i viaggi dei
-veicoli a vuoto fra i territori delle parti contraenti sono effettuati dietro rilascio della
-licenza comunitaria per i trasportatori comunitari istituita dal regolamento (CEE)
-n. 881/924, il cui modello figura all’allegato 3, e dietro rilascio, per i trasportatori
-svizzeri, di un’autorizzazione svizzera analoga.
-2. Le licenze così rilasciate sostituiscono, per i trasporti che rientrano nel campo
-d’applicazione del presente Accordo, le autorizzazioni bilaterali scambiate fra gli
-Stati membri della Comunità e la Svizzera, necessarie fino all’entrata in vigore del
-presente Accordo.
-3. I trasporti menzionati nell’allegato 4 sono esonerati da ogni regime di licenza e
-da ogni autorizzazione di trasporto.
-4. Le procedure in materia di rilascio, uso, rinnovo e ritiro delle licenze e le procedure relative all’assistenza reciproca sono disciplinate dalle disposizioni del regolamento (CEE) n. 881/92 per i trasportatori comunitari e da equivalenti disposizioni
-svizzere.
-Art. 10
+<sup>3.</sup> La Comunità riceve un contingente di 300 000 autorizzazioni sia per il 2001 che per il 2002. La Svizzera riceve un contingente di 300 000 autorizzazioni sia per il 2001 che per il 2002.
 
-Trasporti di merci in transito attraverso il territorio delle parti
-contraenti
+<sup>4.</sup> La Comunità riceve un contingente di 400 000 autorizzazioni sia per il 2003 che per il 2004. La Svizzera riceve un contingente di 400 000 autorizzazioni sia per il 2003 che per il 2004.
 
-1. I trasporti internazionali di merci su strada effettuati per conto terzi e i viaggi a
-vuoto effettuati in transito attraverso il territorio delle parti contraenti sono liberalizzati. Detti trasporti sono eseguiti dietro rilascio delle licenze di cui all’articolo 9.
-2. Sono applicabili i paragrafi 2, 3 e 4 dell’articolo 9.
-4
+<sup>5.</sup> L’uso delle autorizzazioni previste ai paragrafi 2, 3, e 4 è soggetto, per ogni operatore svizzero o comunitario, al versamento di una tariffa per l’uso dell’infrastruttura svizzera, calcolata e riscossa secondo le modalità riprese nell’allegato 2.
 
-6
+<sup>6.</sup> A decorrere dal 1º gennaio 2005 i veicoli conformi alle norme tecniche di cui all’articolo 7, paragrafo 3, secondo comma, sono esentati, conformemente all’articolo 32, da ogni regime di contingenti o autorizzazioni.
 
-Nel testo attuale, modificato dal regolamento CEE n. 484/2002 (vedi art. 3 della Dec.
-n. 2/2004 del Comitato dei trasporti terrestri Comunità/Svizzera del 22 giu. 2004 –
-RU 2004 3679).
+## B. Trasporti internazionali di merci su strada
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+###### Art. 9 Trasporti di merci fra i territori delle parti contraenti
 
-Art. 11
+<sup>1.</sup> I trasporti internazionali di merci su strada eseguiti per conto terzi e i viaggi dei veicoli a vuoto fra i territori delle parti contraenti sono effettuati dietro rilascio della licenza comunitaria per i trasportatori comunitari istituita dal regolamento (CEE) n. 881/92[^4], il cui modello figura all’allegato 3, e dietro rilascio, per i trasportatori svizzeri, di un’autorizzazione svizzera analoga.
 
-0.740.72
+<sup>2.</sup> Le licenze così rilasciate sostituiscono, per i trasporti che rientrano nel campo d’applicazione del presente Accordo, le autorizzazioni bilaterali scambiate fra gli Stati membri della Comunità e la Svizzera, necessarie fino all’entrata in vigore del presente Accordo.
 
-Transito attraverso l’Austria
+<sup>3.</sup> I trasporti menzionati nell’allegato 4 sono esonerati da ogni regime di licenza e da ogni autorizzazione di trasporto.
 
-Un sistema di ecopunti equivalente a quello previsto dall’articolo 11 del Protocollo
-n. 9 dell’Atto di adesione dell’Austria all’Unione europea è applicato per il transito
-degli operatori svizzeri attraverso il territorio dell’Austria, entro i limiti di validità di
-detto protocollo. Il metodo di calcolo, le regole dettagliate e le procedure di gestione
-e di controllo degli ecopunti sono definiti con un Accordo amministrativo stabilito
-d’intesa comune dalle parti contraenti al momento della conclusione del presente
-Accordo e sono conformi, mutatis mutandis, alle disposizioni del Protocollo n. 9
-sopra citato.
-Art. 12
+<sup>4.</sup> Le procedure in materia di rilascio, uso, rinnovo e ritiro delle licenze e le procedure relative all’assistenza reciproca sono disciplinate dalle disposizioni del regolamento (CEE) n. 881/92 per i trasportatori comunitari e da equivalenti disposizioni svizzere.
 
-Gran cabotaggio per la Svizzera
+###### Art. 10 Trasporti di merci in transito attraverso il territorio delle parti contraenti
 
-1. A decorrere dal 2001, il gran cabotaggio per la Svizzera è ammesso alle seguenti
-condizioni:
-–
+<sup>1.</sup> I trasporti internazionali di merci su strada effettuati per conto terzi e i viaggi a vuoto effettuati in transito attraverso il territorio delle parti contraenti sono liberalizzati. Detti trasporti sono eseguiti dietro rilascio delle licenze di cui all’articolo 9.
 
-i trasporti di questo tipo sono effettuati dietro rilascio della licenza svizzera
-di cui all’articolo 9, paragrafo 1;
+<sup>2.</sup> Sono applicabili i paragrafi 2, 3 e 4 dell’articolo 9.
 
-–
+###### Art. 11 Transito attraverso l’Austria
 
-essi sono limitati ad una operazione di trasporto, sulla via del ritorno, successiva ad un trasporto di merci fra la Svizzera e uno Stato membro della
-Comunità.
+Un sistema di ecopunti equivalente a quello previsto dall’articolo 11 del Protocollo n. 9 dell’Atto di adesione dell’Austria all’Unione europea è applicato per il transito degli operatori svizzeri attraverso il territorio dell’Austria, entro i limiti di validità di detto protocollo. Il metodo di calcolo, le regole dettagliate e le procedure di gestione e di controllo degli ecopunti sono definiti con un Accordo amministrativo stabilito d’intesa comune dalle parti contraenti al momento della conclusione del presente Accordo e sono conformi, mutatis mutandis, alle disposizioni del Protocollo n. 9 sopra citato.
 
-2. Fino a tale data, tuttavia, possono essere esercitati i diritti esistenti, derivanti
-dagli accordi bilaterali in vigore. Tali diritti sono elencati nell’allegato 5 del presente
-Accordo.
-3. A decorrere dal 2005 il gran cabotaggio per la Svizzera è totalmente libero. I trasporti sono effettuati dietro rilascio della licenza svizzera di cui all’articolo 9, paragrafo 1.
-Art. 13
+###### Art. 12 Gran cabotaggio per la Svizzera
 
-Traffico triangolare con paesi terzi
+<sup>1.</sup>
 
-1. Il regime che disciplina il traffico triangolare con i paesi terzi sarà stabilito di
-comune accordo dopo la conclusione dell’Accordo necessario, da un lato, fra la
-Comunità ed il paese terzo interessato e, dall’altro, fra la Svizzera e lo stesso paese
-terzo. Tale regime è volto a garantire la reciprocità di trattamento fra gli operatori
-comunitari e svizzeri relativamente a tale tipo di trasporti.
-2. In attesa della conclusione di accordi fra la Comunità ed i paesi terzi interessati, il
-presente Accordo non modifica le disposizioni relative ai trasporti triangolari contenute negli accordi bilaterali conclusi fra gli Stati membri della Comunità e la Svizzera riguardo al trasporto con i paesi terzi. Un elenco di tali diritti è riportato
-nell’allegato 5 del presente Accordo.
-3. Per tener conto della definizione del regime di cui al paragrafo 1, la Svizzera conclude accordi bilaterali con detti paesi terzi o li adatta nella misura necessaria.
+A decorrere dal 2001, il gran cabotaggio per la Svizzera è ammesso alle seguenti condizioni:
 
-7
+- – i trasporti di questo tipo sono effettuati dietro rilascio della licenza svizzera di cui all’articolo 9, paragrafo 1;
+- – essi sono limitati ad una operazione di trasporto, sulla via del ritorno, successiva ad un trasporto di merci fra la Svizzera e uno Stato membro della Comunità.
 
-0.740.72
-Art. 14
+<sup>2.</sup> Fino a tale data, tuttavia, possono essere esercitati i diritti esistenti, derivanti dagli accordi bilaterali in vigore. Tali diritti sono elencati nell’allegato 5 del presente Accordo.
 
-Ordinamento generale e trasporto combinato
+<sup>3.</sup> A decorrere dal 2005 il gran cabotaggio per la Svizzera è totalmente libero. I trasporti sono effettuati dietro rilascio della licenza svizzera di cui all’articolo 9, paragrafo 1.
 
-Trasporto fra due punti situati nel territorio di uno Stato membro
-della Comunità o fra due punti situati nel territorio della Svizzera
+###### Art. 13 Traffico triangolare con paesi terzi
 
-I trasporti fra due punti situati nel territorio di uno Stato membro della Comunità ed
-effettuati da un veicolo immatricolato in Svizzera e i trasporti fra due punti situati
-nel territorio della Svizzera ed effettuati da un veicolo immatricolato in uno Stato
-membro della Comunità non sono autorizzati dal presente Accordo.
-Art. 15
+<sup>1.</sup> Il regime che disciplina il traffico triangolare con i paesi terzi sarà stabilito di comune accordo dopo la conclusione dell’Accordo necessario, da un lato, fra la Comunità ed il paese terzo interessato e, dall’altro, fra la Svizzera e lo stesso paese terzo. Tale regime è volto a garantire la reciprocità di trattamento fra gli operatori comunitari e svizzeri relativamente a tale tipo di trasporti.
 
-Divieto di circolare la notte e la domenica ed esenzioni dal limite di
-peso
+<sup>2.</sup> In attesa della conclusione di accordi fra la Comunità ed i paesi terzi interessati, il presente Accordo non modifica le disposizioni relative ai trasporti triangolari contenute negli accordi bilaterali conclusi fra gli Stati membri della Comunità e la Svizzera riguardo al trasporto con i paesi terzi. Un elenco di tali diritti è riportato nell’allegato 5 del presente Accordo.
 
-1. Il divieto di circolare la notte in territorio svizzero si applica soltanto alla fascia
-oraria compresa fra le ore 22 e le ore 5.
-2. Le esenzioni dal limite di peso e le esenzioni dal divieto di circolare la notte e la
-domenica figurano nell’allegato 6.
-3. Le esenzioni dal divieto di circolare la notte sono concesse in via non discriminatoria e possono essere ritirate presso un unico sportello. Esse sono concesse
-pagando un importo destinato a coprire i costi amministrativi.
-Art. 16
+<sup>3.</sup> Per tener conto della definizione del regime di cui al paragrafo 1, la Svizzera conclude accordi bilaterali con detti paesi terzi o li adatta nella misura necessaria.
 
-Abolizione di alcune esenzioni dal limite di peso
+###### Art. 14 Trasporto fra due punti situati nel territorio di uno Stato membro della Comunità o fra due punti situati nel territorio della Svizzera
 
-Le disposizioni dell’allegato 6, II, punti 3 e 4 dell’Accordo del 1992 non saranno più
-applicabili a decorrere dall’entrata in vigore del presente Accordo.
+I trasporti fra due punti situati nel territorio di uno Stato membro della Comunità ed effettuati da un veicolo immatricolato in Svizzera e i trasporti fra due punti situati nel territorio della Svizzera ed effettuati da un veicolo immatricolato in uno Stato membro della Comunità non sono autorizzati dal presente Accordo.
 
-C. Trasporti internazionali di passeggeri a mezzo autobus
-Art. 17
+###### Art. 15 Divieto di circolare la notte e la domenica ed esenzioni dal limite di peso
 
-Condizioni applicabili ai trasportatori
+<sup>1.</sup> Il divieto di circolare la notte in territorio svizzero si applica soltanto alla fascia oraria compresa fra le ore 22 e le ore 5.
 
-1. Ogni trasportatore per conto terzi è ammesso ad effettuare i servizi di trasporto
-definiti nell’articolo 1 dell’allegato 7 senza discriminazioni riguardo alla nazionalità
-o al luogo di stabilimento, purché:
-–
+<sup>2.</sup> Le esenzioni dal limite di peso e le esenzioni dal divieto di circolare la notte e la domenica figurano nell’allegato 6.
 
-sia abilitato, nello Stato membro della Comunità in cui è stabilito o in Svizzera, ad effettuare trasporti a mezzo autobus, con servizi regolari, compresi i
-servizi regolari specializzati, o con servizi occasionali;
+<sup>3.</sup> Le esenzioni dal divieto di circolare la notte sono concesse in via non discriminatoria e possono essere ritirate presso un unico sportello. Esse sono concesse pagando un importo destinato a coprire i costi amministrativi.
 
-–
+###### Art. 16 Abolizione di alcune esenzioni dal limite di peso
 
-soddisfi le regolamentazioni in materia di sicurezza stradale per quanto concerne le norme applicabili ai conducenti e ai veicoli.
+Le disposizioni dell’allegato 6, II, punti 3 e 4 dell’Accordo del 1992 non saranno più applicabili a decorrere dall’entrata in vigore del presente Accordo.
 
-2. Ogni trasportatore che esercita l’attività per conto proprio è ammesso ad effettuare i servizi di trasporto di cui all’articolo 1, punto 3, dell’allegato 7 senza discriminazioni riguardo alla nazionalità o al luogo di stabilimento, purché:
+## C. Trasporti internazionali di passeggeri a mezzo autobus
 
-8
+###### Art. 17 Condizioni applicabili ai trasportatori
 
-–
+<sup>1.</sup>
 
-sia abilitato, nello Stato membro della Comunità in cui è stabilito od in Svizzera, ad effettuare trasporti a mezzo autobus in base alle condizioni
-d’accesso al mercato fissate dalla legislazione nazionale;
+Ogni trasportatore per conto terzi è ammesso ad effettuare i servizi di trasporto definiti nell’articolo 1 dell’allegato 7 senza discriminazioni riguardo alla nazionalità o al luogo di stabilimento, purché:
 
-–
+- – sia abilitato, nello Stato membro della Comunità in cui è stabilito o in Svizzera, ad effettuare trasporti a mezzo autobus, con servizi regolari, compresi i servizi regolari specializzati, o con servizi occasionali;
+- – soddisfi le regolamentazioni in materia di sicurezza stradale per quanto concerne le norme applicabili ai conducenti e ai veicoli.
 
-soddisfi le regolamentazioni in materia di sicurezza stradale per quanto concerne le norme applicabili ai conducenti e ai veicoli.
+<sup>2.</sup>
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+Ogni trasportatore che esercita l’attività per conto proprio è ammesso ad effettuare i servizi di trasporto di cui all’articolo 1, punto 3, dell’allegato 7 senza discriminazioni riguardo alla nazionalità o al luogo di stabilimento, purché:
 
-0.740.72
+- – sia abilitato, nello Stato membro della Comunità in cui è stabilito od in Svizzera, ad effettuare trasporti a mezzo autobus in base alle condizioni d’accesso al mercato fissate dalla legislazione nazionale;
+- – soddisfi le regolamentazioni in materia di sicurezza stradale per quanto concerne le norme applicabili ai conducenti e ai veicoli.
 
-3. Per effettuare trasporti internazionali di passeggeri a mezzo autobus, i trasportatori che soddisfano ai requisiti di cui al paragrafo 1 devono essere in possesso di una
-licenza comunitaria nel caso di trasportatori comunitari, o di un’analoga licenza
-svizzera nel caso di trasportatori svizzeri.
-Il modello, le procedure in materia di rilascio, uso, e rinnovo delle licenze sono
-disciplinati dal regolamento (CEE) n. 684/92, modificato dal regolamento (CE)
-n. 11/98 per i trasportatori comunitari e da disposizioni equivalenti per i trasportatori
-svizzeri.
-Art. 18
+<sup>3.</sup> Per effettuare trasporti internazionali di passeggeri a mezzo autobus, i trasportatori che soddisfano ai requisiti di cui al paragrafo 1 devono essere in possesso di una licenza comunitaria nel caso di trasportatori comunitari, o di un’analoga licenza svizzera nel caso di trasportatori svizzeri.
 
-Accesso al mercato
+Il modello, le procedure in materia di rilascio, uso, e rinnovo delle licenze sono disciplinati dal regolamento (CEE) n. 684/92, modificato dal regolamento (CE) n. 11/98 per i trasportatori comunitari e da disposizioni equivalenti per i trasportatori svizzeri.
 
-1. I servizi occasionali definiti all’articolo 1, punto 2.1 dell’allegato 7 sono esentati
-da qualsiasi autorizzazione.
-2. I servizi regolari specializzati, definiti all’articolo 1, punto 1.2 dell’allegato 7
-sono esentati da qualsiasi autorizzazione purché siano regolati, nel territorio della
-Comunità, da un contratto stipulato fra l’organizzatore ed il trasportatore.
-3. Sono altresì esentati da qualsiasi autorizzazione gli spostamenti dei veicoli a
-vuoto relativi ai servizi di trasporto di cui ai paragrafi 1 e 2.
-4. I servizi regolari sono soggetti ad autorizzazione conformemente agli articoli 2 e
-seguenti dell’allegato 7.
-5. I servizi regolari specializzati non regolati da un contratto stipulato fra l’organizzatore ed il trasportatore sono soggetti ad autorizzazione nel territorio della
-Comunità conformemente agli articoli 2 e seguenti dell’allegato 7.
+###### Art. 18 Accesso al mercato
+
+<sup>1.</sup> I servizi occasionali definiti all’articolo 1, punto 2.1 dell’allegato 7 sono esentati da qualsiasi autorizzazione.
+
+<sup>2.</sup> I servizi regolari specializzati, definiti all’articolo 1, punto 1.2 dell’allegato 7 sono esentati da qualsiasi autorizzazione purché siano regolati, nel territorio della Comunità, da un contratto stipulato fra l’organizzatore ed il trasportatore.
+
+<sup>3.</sup> Sono altresì esentati da qualsiasi autorizzazione gli spostamenti dei veicoli a vuoto relativi ai servizi di trasporto di cui ai paragrafi 1 e 2.
+
+<sup>4.</sup> I servizi regolari sono soggetti ad autorizzazione conformemente agli articoli 2 e seguenti dell’allegato 7.
+
+<sup>5.</sup> I servizi regolari specializzati non regolati da un contratto stipulato fra l’organizzatore ed il trasportatore sono soggetti ad autorizzazione nel territorio della Comunità conformemente agli articoli 2 e seguenti dell’allegato 7.
+
 In Svizzera tali servizi sono esentati da qualsiasi autorizzazione.
-6. I trasporti su strada effettuati per conto proprio, di cui all’articolo 1, punto 3 dell’allegato 7, sono esentati da autorizzazione e sono soggetti, nel territorio della
-Comunità, ad un regime di attestazione.
-Art. 19
 
-Traffico triangolare con paesi terzi
+<sup>6.</sup> I trasporti su strada effettuati per conto proprio, di cui all’articolo 1, punto 3 dell’allegato 7, sono esentati da autorizzazione e sono soggetti, nel territorio della Comunità, ad un regime di attestazione.
 
-1. Il regime che disciplina il traffico triangolare con paesi terzi sarà determinato di
-comune accordo dopo la conclusione dell’Accordo necessario, da un lato, fra la
-Comunità ed il paese terzo interessato e, dall’altro, fra la Svizzera e detto paese
-terzo. Tale regime è destinato a garantire la reciprocità di trattamento fra gli operatori comunitari e svizzeri relativamente a tale tipo di trasporti.
-2. In attesa della conclusione di accordi fra la Comunità e i paesi terzi interessati, il
-presente Accordo non modifica le disposizioni del paragrafo 1 in materia di trasporto che figurano negli accordi bilaterali stipulati fra gli Stati membri della Comunità e la Svizzera relativamente al trasporto con i paesi terzi. Un elenco di tali diritti
-è riportato nell’allegato 8 del presente Accordo.
-3. Per tenere conto della definizione del regime di cui al paragrafo 1, la Svizzera
-conclude accordi bilaterali con detti paesi terzi o li adegua nella misura necessaria.
+###### Art. 19 Traffico triangolare con paesi terzi
 
-9
+<sup>1.</sup> Il regime che disciplina il traffico triangolare con paesi terzi sarà determinato di comune accordo dopo la conclusione dell’Accordo necessario, da un lato, fra la Comunità ed il paese terzo interessato e, dall’altro, fra la Svizzera e detto paese terzo. Tale regime è destinato a garantire la reciprocità di trattamento fra gli operatori comunitari e svizzeri relativamente a tale tipo di trasporti.
 
-0.740.72
-Art. 20
+<sup>2.</sup> In attesa della conclusione di accordi fra la Comunità e i paesi terzi interessati, il presente Accordo non modifica le disposizioni del paragrafo 1 in materia di trasporto che figurano negli accordi bilaterali stipulati fra gli Stati membri della Comunità e la Svizzera relativamente al trasporto con i paesi terzi. Un elenco di tali diritti è riportato nell’allegato 8 del presente Accordo.
 
-Ordinamento generale e trasporto combinato
+<sup>3.</sup> Per tenere conto della definizione del regime di cui al paragrafo 1, la Svizzera conclude accordi bilaterali con detti paesi terzi o li adegua nella misura necessaria.
 
-Trasporto fra due punti situati nel territorio di una stessa parte
-contraente
+###### Art. 20 Trasporto fra due punti situati nel territorio di una stessa parte contraente
 
-1. Le operazioni di trasporto fra due punti situati nel territorio di una stessa parte
-contraente, effettuati da trasportatori stabiliti nel territorio dell’altra parte contraente,
-non sono autorizzati dal presente Accordo.
-2. Tuttavia possono continuare ad essere esercitati i diritti esistenti che derivano dai
-vigenti accordi bilaterali conclusi fra gli Stati membri della Comunità e la Svizzera,
-purché non vi sia alcuna discriminazione fra trasportatori comunitari, né distorsione
-della concorrenza. Un elenco di tali diritti è riportato nell’allegato 8 del presente
-Accordo.
-Art. 21
+<sup>1.</sup> Le operazioni di trasporto fra due punti situati nel territorio di una stessa parte contraente, effettuati da trasportatori stabiliti nel territorio dell’altra parte contraente, non sono autorizzati dal presente Accordo.
 
-Procedure
+<sup>2.</sup> Tuttavia possono continuare ad essere esercitati i diritti esistenti che derivano dai vigenti accordi bilaterali conclusi fra gli Stati membri della Comunità e la Svizzera, purché non vi sia alcuna discriminazione fra trasportatori comunitari, né distorsione della concorrenza. Un elenco di tali diritti è riportato nell’allegato 8 del presente Accordo.
 
-Le procedure in materia di rilascio, uso, rinnovo e scadenza delle autorizzazioni e le
-procedure relative alla reciproca assistenza sono disciplinate dalle disposizioni dell’allegato 7 del presente Accordo.
-Art. 22
+###### Art. 21 Procedure
 
-Disposizione transitoria
+Le procedure in materia di rilascio, uso, rinnovo e scadenza delle autorizzazioni e le procedure relative alla reciproca assistenza sono disciplinate dalle disposizioni dell’allegato 7 del presente Accordo.
 
-Le autorizzazioni per i servizi di trasporto esistenti alla data di entrata in vigore del
-presente Accordo restano valide fino alla loro scadenza, sempreché i servizi in questione continuino ad essere soggetti ad autorizzazione.
+###### Art. 22 Disposizione transitoria
 
-Titolo III:
-Trasporti ferroviari internazionali
-Art. 23
+Le autorizzazioni per i servizi di trasporto esistenti alla data di entrata in vigore del presente Accordo restano valide fino alla loro scadenza, sempreché i servizi in questione continuino ad essere soggetti ad autorizzazione.
 
-Autonomia gestionale
+# Titolo III: Trasporti ferroviari internazionali
+
+###### Art. 23 Autonomia gestionale
 
 Le parti contraenti si impegnano a:
-–
-
-garantire l’autonomia gestionale delle imprese ferroviarie, dotandole in particolare di indipendenza giuridica e permettendo loro di adattare le proprie
-attività al mercato e di gestirle sotto la responsabilità dei loro organi direttivi;
-
-–
-
-separare la gestione dell’infrastruttura ferroviaria dall’esercizio dei servizi di
-trasporto delle imprese ferroviarie, perlomeno a livello contabile. L’aiuto
-concesso ad una di queste due attività non può essere trasferito all’altra.
-
-Art. 24
-
-Diritti di accesso all’infrastruttura ferroviaria e diritti di transito
-
-1. Le imprese ferroviarie e i raggruppamenti internazionali godono dei diritti di
-accesso e/o di transito definiti dalla legislazione comunitaria di cui all’allegato 1,
-sezione 4.
-2. Le imprese ferroviarie stabilite nel territorio di una parte contraente godono del
-diritto di accesso all’infrastruttura ferroviaria nel territorio dell’altra parte contraente
-per l’esercizio di servizi di trasporto combinati internazionali.
-10
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-3. Le imprese ferroviarie e i raggruppamenti internazionali che fanno uso del diritto
-di accesso e/o di transito concludono con i gestori dell’infrastruttura ferroviaria utilizzata gli accordi amministrativi, tecnici e finanziari necessari per disciplinare gli
-aspetti di controllo e di sicurezza del traffico inerenti ai servizi di trasporto internazionale di cui ai paragrafi 1 e 2.
-Art. 25
-
-Licenze ferroviarie
-
-1. La concessione di una licenza conforme al tipo di servizio ferroviario da prestare
-è un presupposto indispensabile per ogni domanda di accesso all’infrastruttura ferroviaria o per ogni domanda di transito, e, di conseguenza, per il diritto di esercitare
-servizi di trasporto. Detta licenza non dà diritto, di per sé, all’accesso all’infrastruttura ferroviaria.
-2. Un’impresa ferroviaria ha diritto di richiedere una licenza in Svizzera o nello
-Stato membro della Comunità in cui è stabilita. Le parti contraenti non rilasciano
-licenze né prorogano la loro validità nei casi in cui non siano riuniti i requisiti fissati
-dal presente Accordo.
-3. Le licenze sono rilasciate dall’autorità responsabile e appositamente designata,
-alle imprese esistenti ed ad imprese nuove, sotto la responsabilità delle parti contraenti.
-4. Le licenze sono riconosciute nella Comunità o in Svizzera su base di reciprocità.
-5. Esse sono soggette a requisiti fissati dalle parti contraenti in materia di onorabilità, capacità finanziaria e competenza professionale, nonché di copertura della
-responsabilità civile, per tutto il periodo di validità. Le disposizioni applicabili in
-materia figurano nella sezione 4 dell’allegato 1.
-6. Le licenze restano valide fintantoché l’impresa ferroviaria adempie gli obblighi
-previsti dalle disposizioni legali sopra citate. Tuttavia, l’autorità responsabile può
-prescrivere che esse siano riesaminate a intervalli regolari.
-7. Le procedure di verifica, modifica, sospensione o ritiro di una licenza sono disciplinate dalle disposizioni legali sopra citate.
-Art. 26
-
-Attribuzione del certificato di sicurezza
-
-1. Le parti contraenti prevedono l’obbligo per le imprese ferroviarie di presentare
-anche un certificato di sicurezza che stabilisca le norme ad esse imposte in materia
-di sicurezza, per garantire un servizio sicuro sui percorsi considerati.
-2. L’impresa ferroviaria può richiedere il certificato di sicurezza presso un organo
-designato dalla parte contraente in cui si trova l’infrastruttura usata.
-3. Per ottenere il certificato di sicurezza, l’impresa ferroviaria deve rispettare le prescrizioni della legislazione svizzera per la parte di percorso situata in Svizzera, e
-della legislazione in vigore nella Comunità per la parte di percorso situata nel territorio della Comunità.
-
-11
-
-0.740.72
-Art. 27
-
-Ordinamento generale e trasporto combinato
-
-Attribuzione di tracciati
-
-1. Ciascuna parte contraente designa il responsabile della ripartizione delle capacità,
-sia che si tratti di un’autorità specifica, sia che si tratti del gestore dell’infrastruttura.
-L’organismo di ripartizione che deve essere a conoscenza di tutti i tracciati disponibili, provvede affinché:
-–
-
-la capacità di infrastruttura ferroviaria sia ripartita su base equa e non
-discriminatoria;
-
-–
-
-fatte salve le disposizioni di cui ai paragrafi 3 e 4 del presente articolo, la
-procedura di ripartizione permetta un uso efficace e ottimale dell’infrastruttura ferroviaria.
-
-2. L’impresa ferroviaria o il raggruppamento internazionale che richiede l’attribuzione di uno o più tracciati ferroviari si rivolge all’organismo (o agli organismi) di
-ripartizione della parte contraente sul cui territorio si trova la località di partenza del
-servizio di trasporto. L’organismo di ripartizione, cui è stata presentata la domanda
-di assegnazione di capacità di infrastruttura ferroviaria, informa immediatamente gli
-altri organismi corrispondenti interessati. Questi ultimi adottano una decisione al più
-tardi entro un mese dalla data di ricevimento delle informazioni necessarie; ciascun
-organismo di ripartizione può respingere una domanda. L’organismo di ripartizione
-cui è stata presentata la domanda decide in merito ad essa, di concerto con gli altri
-organismi corrispondenti interessati, al più tardi entro due mesi dalla data di presentazione di tutte le informazioni necessarie. Le procedure per il trattamento di una
-domanda di capacità di infrastruttura sono disciplinate dalle disposizioni figuranti
-nella sezione 4 dell’allegato 1.
-3. La Comunità e la Svizzera possono adottare le misure necessarie a garantire che
-in sede di ripartizione delle capacità di infrastruttura ferroviaria sia data priorità ai
-seguenti servizi ferroviari:
-a)
 
-servizi prestati nell’interesse del pubblico;
+- – garantire l’autonomia gestionale delle imprese ferroviarie, dotandole in particolare di indipendenza giuridica e permettendo loro di adattare le proprie attività al mercato e di gestirle sotto la responsabilità dei loro organi direttivi;
+- – separare la gestione dell’infrastruttura ferroviaria dall’esercizio dei servizi di trasporto delle imprese ferroviarie, perlomeno a livello contabile. L’aiuto concesso ad una di queste due attività non può essere trasferito all’altra.
 
-b)
+###### Art. 24 Diritti di accesso all’infrastruttura ferroviaria e diritti di transito
 
-servizi prestati totalmente o parzialmente su un’infrastruttura costruita a tal
-fine o sistemata per tali servizi (ad es. linee per l’alta velocità o linee specializzate per il trasporto di merci).
+<sup>1.</sup> Le imprese ferroviarie e i raggruppamenti internazionali godono dei diritti di accesso e/o di transito definiti dalla legislazione comunitaria di cui all’allegato 1, sezione 4.
 
-4. La Comunità e la Svizzera possono incaricare l’organismo di ripartizione di concedere diritti speciali, nella ripartizione delle capacità di infrastruttura, su base non
-discriminatoria, alle imprese ferroviarie che forniscono determinati servizi o li forniscono in determinate regioni, se tali diritti sono indispensabili per garantire un buon
-livello di servizio pubblico o un uso efficace delle capacità di infrastruttura, o per
-consentire il finanziamento di nuove infrastrutture.
-5. Le parti contraenti possono prevedere la possibilità che le domande di accesso
-all’infrastruttura siano accompagnate dal deposito di una cauzione, ovvero che sia
-costituita una garanzia analoga.
-6. La Comunità e la Svizzera adottano e pubblicano le procedure di ripartizione
-delle capacità di infrastruttura ferroviaria, informandone inoltre il Comitato misto
-istituito dall’articolo 51 del presente Accordo.
+<sup>2.</sup> Le imprese ferroviarie stabilite nel territorio di una parte contraente godono del diritto di accesso all’infrastruttura ferroviaria nel territorio dell’altra parte contraente per l’esercizio di servizi di trasporto combinati internazionali.
 
-12
+<sup>3.</sup> Le imprese ferroviarie e i raggruppamenti internazionali che fanno uso del diritto di accesso e/o di transito concludono con i gestori dell’infrastruttura ferroviaria utilizzata gli accordi amministrativi, tecnici e finanziari necessari per disciplinare gli aspetti di controllo e di sicurezza del traffico inerenti ai servizi di trasporto internazionale di cui ai paragrafi 1 e 2.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+###### Art. 25 Licenze ferroviarie
 
-Art. 28
+<sup>1.</sup> La concessione di una licenza conforme al tipo di servizio ferroviario da prestare è un presupposto indispensabile per ogni domanda di accesso all’infrastruttura ferroviaria o per ogni domanda di transito, e, di conseguenza, per il diritto di esercitare servizi di trasporto. Detta licenza non dà diritto, di per sé, all’accesso all’infrastruttura ferroviaria.
 
-0.740.72
+<sup>2.</sup> Un’impresa ferroviaria ha diritto di richiedere una licenza in Svizzera o nello Stato membro della Comunità in cui è stabilita. Le parti contraenti non rilasciano licenze né prorogano la loro validità nei casi in cui non siano riuniti i requisiti fissati dal presente Accordo.
 
-Conti e tariffe di uso
+<sup>3.</sup> Le licenze sono rilasciate dall’autorità responsabile e appositamente designata, alle imprese esistenti ed ad imprese nuove, sotto la responsabilità delle parti contraenti.
 
-1. I conti del gestore di un’infrastruttura devono presentare, per un periodo ragionevole, un equilibrio fra il gettito ottenuto con la riscossione di tali tariffe e con eventuali contributi statali da un lato, e i costi dell’infrastruttura dall’altro.
-2. Il gestore dell’infrastruttura applica tariffe di uso dell’infrastruttura ferroviaria di
-cui garantisce la gestione, che sono versate dalle imprese ferroviarie o dai raggruppamenti internazionali che usano l’infrastruttura stessa.
-3. Le tariffe di uso dell’infrastruttura sono fissate secondo la natura del servizio, il
-tempo di servizio, la situazione del mercato, nonché il tipo e l’usura dell’infrastruttura.
-4. Le tariffe sono pagate direttamente al gestore/ai gestori dell’infrastruttura.
-5. Ciascuna parte contraente stabilisce le modalità di fissazione delle tariffe di uso
-previa consultazione del gestore dell’infrastruttura. Le tariffe per servizi di natura
-equivalente su un medesimo mercato sono applicate in modo non discriminatorio.
-6. Il gestore dell’infrastruttura comunica in tempo utile alle imprese ferroviarie o ai
-raggruppamenti internazionali che usano le sue infrastrutture per effettuare i servizi
-di cui all’articolo 24 ogni modifica rilevante della qualità o capacità dell’infrastruttura in questione.
-Art. 29
+<sup>4.</sup> Le licenze sono riconosciute nella Comunità o in Svizzera su base di reciprocità.
 
-Ricorso
+<sup>5.</sup> Esse sono soggette a requisiti fissati dalle parti contraenti in materia di onorabilità, capacità finanziaria e competenza professionale, nonché di copertura della responsabilità civile, per tutto il periodo di validità. Le disposizioni applicabili in materia figurano nella sezione 4 dell’allegato 1.
 
-1. La Comunità e la Svizzera adottano tutte le misure necessarie a garantire che le
-decisioni prese in materia di ripartizione delle capacità di infrastruttura o di riscossione delle tariffe possano essere oggetto di ricorso dinanzi ad un organo indipendente. Tale organo si pronuncia entro un termine di due mesi dalla comunicazione di
-tutte le informazioni necessarie.
-2. Le parti contraenti adottano tutte le misure necessarie a garantire che le decisioni
-prese conformemente al paragrafo 1 e all’articolo 25, paragrafo 3 siano soggette a
-controllo giurisdizionale.
+<sup>6.</sup> Le licenze restano valide fintantoché l’impresa ferroviaria adempie gli obblighi previsti dalle disposizioni legali sopra citate. Tuttavia, l’autorità responsabile può prescrivere che esse siano riesaminate a intervalli regolari.
 
-Titolo IV:
-Politica coordinata dei trasporti
-A. Disposizioni generali
-Art. 30
+<sup>7.</sup> Le procedure di verifica, modifica, sospensione o ritiro di una licenza sono disciplinate dalle disposizioni legali sopra citate.
 
-Obiettivi
+###### Art. 26 Attribuzione del certificato di sicurezza
 
-1. Le parti contraenti convengono di sviluppare, nella misura necessaria, una politica coordinata dei trasporti di merci e passeggeri. Tale politica è intesa ad associare
-l’efficienza dei sistemi di trasporto alla tutela dell’ambiente, garantendo così una
-mobilità sostenibile.
-2. Le parti contraenti si adoperano per instaurare un’ampia comparabilità delle condizioni di trasporto – aspetti fiscali compresi – nei rispettivi territori, allo scopo, in
-particolare, di evitare una deviazione del traffico nelle regioni alpine, o di ottenere in
-tale zona una migliore distribuzione del traffico.
-13
+<sup>1.</sup> Le parti contraenti prevedono l’obbligo per le imprese ferroviarie di presentare anche un certificato di sicurezza che stabilisca le norme ad esse imposte in materia di sicurezza, per garantire un servizio sicuro sui percorsi considerati.
 
-0.740.72
-Art. 31
+<sup>2.</sup> L’impresa ferroviaria può richiedere il certificato di sicurezza presso un organo designato dalla parte contraente in cui si trova l’infrastruttura usata.
 
-Ordinamento generale e trasporto combinato
+<sup>3.</sup> Per ottenere il certificato di sicurezza, l’impresa ferroviaria deve rispettare le prescrizioni della legislazione svizzera per la parte di percorso situata in Svizzera, e della legislazione in vigore nella Comunità per la parte di percorso situata nel territorio della Comunità.
 
-Misure
+###### Art. 27 Attribuzione di tracciati
 
-1. Per realizzare tale obiettivo le parti contraenti adottano misure volte a garantire
-una concorrenza leale fra i diversi modi di trasporto e all’interno di essi, e ad agevolare l’uso di mezzi di trasporto merci e passeggeri maggiormente rispettosi dell’ambiente.
-2. Come complemento alle disposizioni dei titoli II e III, tali misure comprendono:
-–
+<sup>1.</sup>
 
-lo sviluppo di infrastrutture ferroviarie attraverso le Alpi e la messa a disposizione di servizi di trasporto ferroviari e combinati competitivi in termini di
-prezzi e di qualità;
+Ciascuna parte contraente designa il responsabile della ripartizione delle capacità, sia che si tratti di un’autorità specifica, sia che si tratti del gestore dell’infrastruttura. L’organismo di ripartizione che deve essere a conoscenza di tutti i tracciati disponibili, provvede affinché:
 
-–
+- – la capacità di infrastruttura ferroviaria sia ripartita su base equa e non discriminatoria;
+- – fatte salve le disposizioni di cui ai paragrafi 3 e 4 del presente articolo, la procedura di ripartizione permetta un uso efficace e ottimale dell’infrastruttura ferroviaria.
 
-l’adozione di sistemi di tariffe di uso per i trasporti stradali;
+<sup>2.</sup> L’impresa ferroviaria o il raggruppamento internazionale che richiede l’attribuzione di uno o più tracciati ferroviari si rivolge all’organismo (o agli organismi) di ripartizione della parte contraente sul cui territorio si trova la località di partenza del servizio di trasporto. L’organismo di ripartizione, cui è stata presentata la domanda di assegnazione di capacità di infrastruttura ferroviaria, informa immediatamente gli altri organismi corrispondenti interessati. Questi ultimi adottano una decisione al più tardi entro un mese dalla data di ricevimento delle informazioni necessarie; ciascun organismo di ripartizione può respingere una domanda. L’organismo di ripartizione cui è stata presentata la domanda decide in merito ad essa, di concerto con gli altri organismi corrispondenti interessati, al più tardi entro due mesi dalla data di presentazione di tutte le informazioni necessarie. Le procedure per il trattamento di una domanda di capacità di infrastruttura sono disciplinate dalle disposizioni figuranti nella sezione 4 dell’allegato 1.
 
-–
+<sup>3.</sup>
 
-disposizioni di accompagnamento.
+La Comunità e la Svizzera possono adottare le misure necessarie a garantire che in sede di ripartizione delle capacità di infrastruttura ferroviaria sia data priorità ai seguenti servizi ferroviari:
 
-3. Le misure adottate dalle parti contraenti nell’ambito del presente Accordo sono
-applicate progressivamente e, se possibile, in maniera coordinata.
-Art. 32
+- a) servizi prestati nell’interesse del pubblico;
+- b) servizi prestati totalmente o parzialmente su un’infrastruttura costruita a tal fine o sistemata per tali servizi (ad es. linee per l’alta velocità o linee specializzate per il trasporto di merci).
 
-Principi
+<sup>4.</sup> La Comunità e la Svizzera possono incaricare l’organismo di ripartizione di concedere diritti speciali, nella ripartizione delle capacità di infrastruttura, su base non discriminatoria, alle imprese ferroviarie che forniscono determinati servizi o li forniscono in determinate regioni, se tali diritti sono indispensabili per garantire un buon livello di servizio pubblico o un uso efficace delle capacità di infrastruttura, o per consentire il finanziamento di nuove infrastrutture.
 
-Fatto salvo il disposto dell’articolo 47, le misure di cui all’articolo 31 devono essere
-conformi ai seguenti principi:
-–
+<sup>5.</sup> Le parti contraenti possono prevedere la possibilità che le domande di accesso all’infrastruttura siano accompagnate dal deposito di una cauzione, ovvero che sia costituita una garanzia analoga.
 
-divieto di discriminazione, diretta o indiretta, in base alla nazionalità del trasportatore, al luogo di immatricolazione del veicolo o all’origine e/o alla
-destinazione del trasporto;
+<sup>6.</sup> La Comunità e la Svizzera adottano e pubblicano le procedure di ripartizione delle capacità di infrastruttura ferroviaria, informandone inoltre il Comitato misto istituito dall’articolo 51 del presente Accordo.
 
-–
+###### Art. 28 Conti e tariffe di uso
 
-libera scelta del modo di trasporto;
+<sup>1.</sup> I conti del gestore di un’infrastruttura devono presentare, per un periodo ragionevole, un equilibrio fra il gettito ottenuto con la riscossione di tali tariffe e con eventuali contributi statali da un lato, e i costi dell’infrastruttura dall’altro.
 
-–
+<sup>2.</sup> Il gestore dell’infrastruttura applica tariffe di uso dell’infrastruttura ferroviaria di cui garantisce la gestione, che sono versate dalle imprese ferroviarie o dai raggruppamenti internazionali che usano l’infrastruttura stessa.
 
-rinuncia all’introduzione di restrizioni quantitative unilaterali;
+<sup>3.</sup> Le tariffe di uso dell’infrastruttura sono fissate secondo la natura del servizio, il tempo di servizio, la situazione del mercato, nonché il tipo e l’usura dell’infrastruttura.
 
-–
+<sup>4.</sup> Le tariffe sono pagate direttamente al gestore/ai gestori dell’infrastruttura.
 
-territorialità;
+<sup>5.</sup> Ciascuna parte contraente stabilisce le modalità di fissazione delle tariffe di uso previa consultazione del gestore dell’infrastruttura. Le tariffe per servizi di natura equivalente su un medesimo mercato sono applicate in modo non discriminatorio.
 
-–
+<sup>6.</sup> Il gestore dell’infrastruttura comunica in tempo utile alle imprese ferroviarie o ai raggruppamenti internazionali che usano le sue infrastrutture per effettuare i servizi di cui all’articolo 24 ogni modifica rilevante della qualità o capacità dell’infrastruttura in questione.
 
-proporzionalità della tassazione rispetto ai costi legati al trasporto, inclusi i
-criteri relativi al tipo di veicolo;
+###### Art. 29 Ricorso
 
-–
+<sup>1.</sup> La Comunità e la Svizzera adottano tutte le misure necessarie a garantire che le decisioni prese in materia di ripartizione delle capacità di infrastruttura o di riscossione delle tariffe possano essere oggetto di ricorso dinanzi ad un organo indipendente. Tale organo si pronuncia entro un termine di due mesi dalla comunicazione di tutte le informazioni necessarie.
 
-trasparenza;
+<sup>2.</sup> Le parti contraenti adottano tutte le misure necessarie a garantire che le decisioni prese conformemente al paragrafo 1 e all’articolo 25, paragrafo 3 siano soggette a controllo giurisdizionale.
 
-–
+# Titolo IV: Politica coordinata dei trasporti
 
-comparabilità delle condizioni d’uso fra tratti transalpini;
+## A. Disposizioni generali
 
-–
+###### Art. 30 Obiettivi
 
-assenza di distorsioni nei flussi di traffico nelle regioni alpine;
+<sup>1.</sup> Le parti contraenti convengono di sviluppare, nella misura necessaria, una politica coordinata dei trasporti di merci e passeggeri. Tale politica è intesa ad associare l’efficienza dei sistemi di trasporto alla tutela dell’ambiente, garantendo così una mobilità sostenibile.
 
-–
+<sup>2.</sup> Le parti contraenti si adoperano per instaurare un’ampia comparabilità delle condizioni di trasporto – aspetti fiscali compresi – nei rispettivi territori, allo scopo, in particolare, di evitare una deviazione del traffico nelle regioni alpine, o di ottenere in tale zona una migliore distribuzione del traffico.
 
-reciprocità.
+###### Art. 31 Misure
 
-B. Trasporto ferroviario e trasporto combinato
-Art. 33
+<sup>1.</sup> Per realizzare tale obiettivo le parti contraenti adottano misure volte a garantire una concorrenza leale fra i diversi modi di trasporto e all’interno di essi, e ad agevolare l’uso di mezzi di trasporto merci e passeggeri maggiormente rispettosi dell’ambiente.
 
-Obiettivi
+<sup>2.</sup>
 
-1. Le parti contraenti si prefiggono di predisporre un’offerta ferroviaria e di trasporto combinato sufficiente in termini di capacità e competitiva, dal punto di vista
-economico e della qualità del servizio, con il trasporto stradale nella regione alpina,
-rispettando al tempo stesso i principi elencati nell’articolo 32 e garantendo il libero
-gioco delle forze di mercato, in particolare nell’ambito dell’apertura dell’accesso
+Come complemento alle disposizioni dei titoli II e III, tali misure comprendono:
 
-14
+- – lo sviluppo di infrastrutture ferroviarie attraverso le Alpi e la messa a disposizione di servizi di trasporto ferroviari e combinati competitivi in termini di prezzi e di qualità;
+- – l’adozione di sistemi di tariffe di uso per i trasporti stradali;
+- – disposizioni di accompagnamento.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+<sup>3.</sup> Le misure adottate dalle parti contraenti nell’ambito del presente Accordo sono applicate progressivamente e, se possibile, in maniera coordinata.
 
-0.740.72
+###### Art. 32 Principi
 
-alle infrastrutture ferroviarie di cui al titolo III, così come l’autonomia delle imprese
-ferroviarie.
-2. A tal fine le parti contraenti:
-–
+Fatto salvo il disposto dell’articolo 47, le misure di cui all’articolo 31 devono essere conformi ai seguenti principi:
 
-adottano, nei limiti delle rispettive competenze, misure relative alle infrastrutture ed al servizio, sia in Svizzera che nel territorio comunitario, in
-modo da garantire la redditività a lungo termine, la coerenza e l’integrazione
-dell’offerta svizzera in un sistema ferroviario su lunga distanza;
+- – divieto di discriminazione, diretta o indiretta, in base alla nazionalità del trasportatore, al luogo di immatricolazione del veicolo o all’origine e/o alla destinazione del trasporto;
+- – libera scelta del modo di trasporto;
+- – rinuncia all’introduzione di restrizioni quantitative unilaterali;
+- – territorialità;
+- – proporzionalità della tassazione rispetto ai costi legati al trasporto, inclusi i criteri relativi al tipo di veicolo;
+- – trasparenza;
+- – comparabilità delle condizioni d’uso fra tratti transalpini;
+- – assenza di distorsioni nei flussi di traffico nelle regioni alpine;
+- – reciprocità.
 
-–
+## B. Trasporto ferroviario e trasporto combinato
 
-si impegnano altresì a sviluppare l’interconnessione e l’interoperabilità fra le
-rispettive reti ferroviarie e di trasporto combinato. Le parti contraenti garantiscono a tale scopo la necessaria collaborazione con le organizzazioni internazionali e le istituzioni interessate e incaricano il Comitato misto di seguire
-questi aspetti.
+###### Art. 33 Obiettivi
 
-3. Le parti contraenti si impegnano ad attuare le disposizioni necessarie per promuovere, parallelamente all’introduzione della fiscalità stradale di cui all’articolo 40, l’offerta agli utenti di un servizio di trasporto ferroviario e di trasporto combinato che, in termini di capacità, prezzo e qualità, consenta di garantire un’equa
-ripartizione del traffico sui vari tratti transalpini.
-Art. 34
+<sup>1.</sup> Le parti contraenti si prefiggono di predisporre un’offerta ferroviaria e di trasporto combinato sufficiente in termini di capacità e competitiva, dal punto di vista economico e della qualità del servizio, con il trasporto stradale nella regione alpina, rispettando al tempo stesso i principi elencati nell’articolo 32 e garantendo il libero gioco delle forze di mercato, in particolare nell’ambito dell’apertura dell’accesso alle infrastrutture ferroviarie di cui al titolo III, così come l’autonomia delle imprese ferroviarie.
 
-Capacità dell’offerta ferroviaria
+<sup>2.</sup>
 
-1. Le parti contraenti confermano i rispettivi impegni enunciati negli articoli 5 e 6
-dell’Accordo del 1992, che prevede, per la Svizzera, la costruzione della Nuova ferrovia transalpina (NFTA), e per la Comunità l’aumento della capacità delle vie
-d’accesso alla NFTA da nord e da sud. Esse convengono che tali nuove infrastrutture ferroviarie saranno realizzate secondo la sagoma C dell’UIC.
-2. Per la Comunità, le misure relative all’infrastruttura di cui al paragrafo 1 si inseriscono fra quelle adottate nell’ambito, e alle condizioni, della decisione 1692/96/CE
-del Parlamento europeo e del Consiglio, sugli orientamenti comunitari per lo sviluppo della rete transeuropea dei trasporti, comprendenti gli assi di trasporto ferroviario e di trasporto combinato attraverso le Alpi, in particolare le vie d’accesso alle
-infrastrutture ferroviarie svizzere, nonché le strutture per il trasporto combinato.
-3. Le parti contraenti lavorano di concerto allo scopo di permettere alle rispettive
-autorità competenti di pianificare e realizzare in modo coordinato le misure riguardanti l’infrastruttura ferroviaria e di trasporto combinato, necessarie per adempiere
-agli impegni enunciati ai paragrafi 1 e 2, e di armonizzare il calendario dei lavori in
-funzione delle capacità richieste. Esse perseguiranno al contempo l’obiettivo di far
-fruttare gli investimenti effettuati ed adotteranno ogni misura utile in sede di Comitato misto.
-4. Il Comitato misto può istituire un sottocomitato incaricato di vigilare sul coordinamento dei progetti di infrastruttura nella regione alpina. Il sottocomitato si compone di rappresentanti della Svizzera, della Comunità e degli Stati membri della
-Comunità situati nella regione alpina.
+A tal fine le parti contraenti:
 
-15
+- – adottano, nei limiti delle rispettive competenze, misure relative alle infrastrutture ed al servizio, sia in Svizzera che nel territorio comunitario, in modo da garantire la redditività a lungo termine, la coerenza e l’integrazione dell’offerta svizzera in un sistema ferroviario su lunga distanza;
+- – si impegnano altresì a sviluppare l’interconnessione e l’interoperabilità fra le rispettive reti ferroviarie e di trasporto combinato. Le parti contraenti garantiscono a tale scopo la necessaria collaborazione con le organizzazioni internazionali e le istituzioni interessate e incaricano il Comitato misto di seguire questi aspetti.
 
-0.740.72
-Art. 35
+<sup>3.</sup> Le parti contraenti si impegnano ad attuare le disposizioni necessarie per promuovere, parallelamente all’introduzione della fiscalità stradale di cui all’articolo 40, l’offerta agli utenti di un servizio di trasporto ferroviario e di trasporto combinato che, in termini di capacità, prezzo e qualità, consenta di garantire un’equa ripartizione del traffico sui vari tratti transalpini.
 
-Ordinamento generale e trasporto combinato
+###### Art. 34 Capacità dell’offerta ferroviaria
 
-Parametri economici
+<sup>1.</sup> Le parti contraenti confermano i rispettivi impegni enunciati negli articoli 5 e 6 dell’Accordo del 1992, che prevede, per la Svizzera, la costruzione della Nuova ferrovia transalpina (NFTA), e per la Comunità l’aumento della capacità delle vie d’accesso alla NFTA da nord e da sud. Esse convengono che tali nuove infrastrutture ferroviarie saranno realizzate secondo la sagoma C dell’UIC.
 
-1. Le parti contraenti adottano tutte le misure necessarie al raggiungimento dell’obiettivo di cui all’articolo 33. A questo scopo esse provvedono affinché il trasporto ferroviario di merci e il trasporto combinato attraverso la Svizzera restino,
-incluso il trasporto combinato accompagnato, competitivi, a comparabile livello di
-prezzi e qualità di servizio, con il trasporto stradale sullo stesso itinerario, rispettando al tempo stesso la garanzia d’autonomia delle imprese ferroviarie.
-2. Per predisporre un’adeguata offerta ferroviaria e di trasporto combinato, le parti
-contraenti possono sostenere finanziariamente gli investimenti in infrastruttura ferroviaria, attrezzature fisse o mobili necessarie per il trasbordo fra modi di trasporto
-terrestri, materiali specificamente adattati al trasporto combinato e usati a tale scopo
-e, nei limiti consentiti dalle rispettive legislazioni, i costi d’esercizio dei servizi di
-trasporto combinato in transito attraverso il territorio svizzero, purché tali provvedimenti contribuiscano ad aumentare il livello di qualità e di competitività in termini
-di prezzi dell’offerta ferroviaria e di trasporto combinato e non creino distorsioni
-sproporzionate della concorrenza fra gli operatori. La fissazione dei prezzi per il tragitto ferroviario resta attribuita alle autorità o agli organismi competenti.
-3. Le parti contraenti possono altresì stipulare contratti di servizio pubblico con le
-imprese ferroviarie per garantire sufficienti servizi di trasporto ferroviario, tenuto
-conto in particolare dei fattori sociali e ambientali.
-4. Le parti contraenti, nei limiti delle rispettive competenze, si adoperano affinché
-l’effetto sul mercato di eventuali aiuti pubblici concessi da una delle parti non sia
-contrastato dal comportamento dell’altra, o di un organismo avente sede sul suo territorio o nel territorio dell’altra parte contraente.
-5. Il Comitato misto vigila affinché le parti contraenti applichino le disposizioni del
-presente articolo.
-Art. 36
+<sup>2.</sup> Per la Comunità, le misure relative all’infrastruttura di cui al paragrafo 1 si inseriscono fra quelle adottate nell’ambito, e alle condizioni, della decisione 1692/96/CE del Parlamento europeo e del Consiglio, sugli orientamenti comunitari per lo sviluppo della rete transeuropea dei trasporti, comprendenti gli assi di trasporto ferroviario e di trasporto combinato attraverso le Alpi, in particolare le vie d’accesso alle infrastrutture ferroviarie svizzere, nonché le strutture per il trasporto combinato.
 
-Parametri di qualità
+<sup>3.</sup> Le parti contraenti lavorano di concerto allo scopo di permettere alle rispettive autorità competenti di pianificare e realizzare in modo coordinato le misure riguardanti l’infrastruttura ferroviaria e di trasporto combinato, necessarie per adempiere agli impegni enunciati ai paragrafi 1 e 2, e di armonizzare il calendario dei lavori in funzione delle capacità richieste. Esse perseguiranno al contempo l’obiettivo di far fruttare gli investimenti effettuati ed adotteranno ogni misura utile in sede di Comitato misto.
 
-1. Le parti contraenti convengono di adottare tutte le misure necessarie per il raggiungimento dell’obiettivo di cui all’articolo 33. A tal fine esse si impegnano a promuovere il trasporto combinato.
-2. Nella fase di regime transitorio di cui all’articolo 8 la Svizzera si impegna altresì,
-conformemente alle disposizioni del titolo II dell’accordo del 1992, a predisporre
-un’offerta di trasporto combinato accompagnato («strada viaggiante») che sia competitiva, in termini di qualità e prezzi, col trasporto su strada.
-3. Le parti contraenti adottano tutte le misure necessarie per promuovere il trasporto
-combinato. Esse vigilano in particolare che siano applicate le disposizioni seguenti:
+<sup>4.</sup> Il Comitato misto può istituire un sottocomitato incaricato di vigilare sul coordinamento dei progetti di infrastruttura nella regione alpina. Il sottocomitato si compone di rappresentanti della Svizzera, della Comunità e degli Stati membri della Comunità situati nella regione alpina.
 
-16
+###### Art. 35 Parametri economici
 
-–
+<sup>1.</sup> Le parti contraenti adottano tutte le misure necessarie al raggiungimento dell’obiettivo di cui all’articolo 33. A questo scopo esse provvedono affinché il trasporto ferroviario di merci e il trasporto combinato attraverso la Svizzera restino, incluso il trasporto combinato accompagnato, competitivi, a comparabile livello di prezzi e qualità di servizio, con il trasporto stradale sullo stesso itinerario, rispettando al tempo stesso la garanzia d’autonomia delle imprese ferroviarie.
 
-rispetto delle norme tecniche e sociali per il trasporto su strada, in particolare
-i tempi di guida e di riposo, i limiti di velocità, le prescrizioni in materia di
-pesi e dimensioni massimi;
+<sup>2.</sup> Per predisporre un’adeguata offerta ferroviaria e di trasporto combinato, le parti contraenti possono sostenere finanziariamente gli investimenti in infrastruttura ferroviaria, attrezzature fisse o mobili necessarie per il trasbordo fra modi di trasporto terrestri, materiali specificamente adattati al trasporto combinato e usati a tale scopo e, nei limiti consentiti dalle rispettive legislazioni, i costi d’esercizio dei servizi di trasporto combinato in transito attraverso il territorio svizzero, purché tali provvedimenti contribuiscano ad aumentare il livello di qualità e di competitività in termini di prezzi dell’offerta ferroviaria e di trasporto combinato e non creino distorsioni sproporzionate della concorrenza fra gli operatori. La fissazione dei prezzi per il tragitto ferroviario resta attribuita alle autorità o agli organismi competenti.
 
-–
+<sup>3.</sup> Le parti contraenti possono altresì stipulare contratti di servizio pubblico con le imprese ferroviarie per garantire sufficienti servizi di trasporto ferroviario, tenuto conto in particolare dei fattori sociali e ambientali.
 
-riduzione dei controlli alle frontiere per i trasporti ferroviari e trasferimento
-di tali controlli al luogo di imbarco o di sbarco, conformemente alla Con-
+<sup>4.</sup> Le parti contraenti, nei limiti delle rispettive competenze, si adoperano affinché l’effetto sul mercato di eventuali aiuti pubblici concessi da una delle parti non sia contrastato dal comportamento dell’altra, o di un organismo avente sede sul suo territorio o nel territorio dell’altra parte contraente.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+<sup>5.</sup> Il Comitato misto vigila affinché le parti contraenti applichino le disposizioni del presente articolo.
 
-0.740.72
+###### Art. 36 Parametri di qualità
 
-venzione, del 20 maggio 19875 tra la Comunità economica europea e la
-Svizzera nonché tra i paesi dell’AELS, relativa ad un regime comune di
-transito;
-–
+<sup>1.</sup> Le parti contraenti convengono di adottare tutte le misure necessarie per il raggiungimento dell’obiettivo di cui all’articolo 33. A tal fine esse si impegnano a promuovere il trasporto combinato.
 
-agevolazione dell’organizzazione della catena di trasporto combinato attraverso la semplificazione delle condizioni regolamentari ed amministrative
-che disciplinano ciascuna parte contraente;
+<sup>2.</sup> Nella fase di regime transitorio di cui all’articolo 8 la Svizzera si impegna altresì, conformemente alle disposizioni del titolo II dell’accordo del 1992, a predisporre un’offerta di trasporto combinato accompagnato («strada viaggiante») che sia competitiva, in termini di qualità e prezzi, col trasporto su strada.
 
-–
+<sup>3.</sup>
 
-motivazione degli operatori del settore del trasporto combinato e delle
-imprese ferroviarie a migliorare la qualità del servizio.
+Le parti contraenti adottano tutte le misure necessarie per promuovere il trasporto combinato. Esse vigilano in particolare che siano applicate le disposizioni seguenti:
 
-Un elenco di parametri ferroviari figura nell’allegato 9. Tali parametri sono presi in
-considerazione per il ricorso all’articolo 46.
-4. Nell’ambito delle proprie competenze, le parti contraenti si impegnano ad adottare misure adeguate per permettere la rapida costituzione di corridoi di trasporto
-merci per ferrovia e si scambiano regolarmente informazioni su qualsiasi misura
-intendano adottare in materia.
-5. Il Comitato misto redige ogni due anni una relazione sull’attuazione delle misure
-di cui al presente articolo.
+- – rispetto delle norme tecniche e sociali per il trasporto su strada, in particolare i tempi di guida e di riposo, i limiti di velocità, le prescrizioni in materia di pesi e dimensioni massimi;
+- – riduzione dei controlli alle frontiere per i trasporti ferroviari e trasferimento di tali controlli al luogo di imbarco o di sbarco, conformemente alla Convenzione, del 20 maggio 1987[^5] tra la Comunità economica europea e la Svizzera nonché tra i paesi dell’AELS, relativa ad un regime comune di transito;
+- – agevolazione dell’organizzazione della catena di trasporto combinato attraverso la semplificazione delle condizioni regolamentari ed amministrative che disciplinano ciascuna parte contraente;
+- – motivazione degli operatori del settore del trasporto combinato e delle imprese ferroviarie a migliorare la qualità del servizio.
 
-C. Sistemi di tariffazione dei trasporti stradali
-Art. 37
+Un elenco di parametri ferroviari figura nell’allegato 9. Tali parametri sono presi in considerazione per il ricorso all’articolo 46.
 
-Obiettivi
+<sup>4.</sup> Nell’ambito delle proprie competenze, le parti contraenti si impegnano ad adottare misure adeguate per permettere la rapida costituzione di corridoi di trasporto merci per ferrovia e si scambiano regolarmente informazioni su qualsiasi misura intendano adottare in materia.
 
-Conformemente agli obiettivi del titolo III dell’Accordo del 1992, le parti contraenti,
-nell’ambito delle loro competenze e secondo le loro rispettive procedure, si prefiggono di introdurre progressivamente una tariffazione basata sull’imputazione ai
-veicoli circolanti su strada e agli altri modi di trasporto, dei costi cui danno origine.
-Art. 38
+<sup>5.</sup> Il Comitato misto redige ogni due anni una relazione sull’attuazione delle misure di cui al presente articolo.
 
-Principi
+## C. Sistemi di tariffazione dei trasporti stradali
 
-1. I sistemi di tariffazione si basano sui principi enunciati nell’articolo 32, in particolare la non discriminazione, la proporzionalità e la trasparenza.
-2. La tariffazione è costituita da tasse sui veicoli, imposte sul carburante e tariffe di
-uso della rete stradale.
-3. Per il raggiungimento degli obiettivi menzionati nell’articolo 37 sono scelte di
-preferenza misure che non provocano deviazioni di traffico rispetto all’itinerario
-tecnicamente, economicamente e geograficamente più idoneo fra il punto di partenza
-e il punto di destinazione finale del trasporto.
-4. Le misure sono applicate in modo da non ostacolare la libera circolazione dei
-beni o dei servizi fra le parti contraenti, in particolare per quanto riguarda la gestione
-e la riscossione dei pedaggi o delle tariffe di uso della rete, l’assenza di controlli e di
-verifiche sistematiche alle frontiere fra le parti contraenti, e l’assenza di formalità
+###### Art. 37 Obiettivi
 
-5
+Conformemente agli obiettivi del titolo III dell’Accordo del 1992, le parti contraenti, nell’ambito delle loro competenze e secondo le loro rispettive procedure, si prefiggono di introdurre progressivamente una tariffazione basata sull’imputazione ai veicoli circolanti su strada e agli altri modi di trasporto, dei costi cui danno origine.
 
-RS 0.631.242.04
+###### Art. 38 Principi
 
-17
+<sup>1.</sup> I sistemi di tariffazione si basano sui principi enunciati nell’articolo 32, in particolare la non discriminazione, la proporzionalità e la trasparenza.
 
-0.740.72
+<sup>2.</sup> La tariffazione è costituita da tasse sui veicoli, imposte sul carburante e tariffe di uso della rete stradale.
 
-Ordinamento generale e trasporto combinato
+<sup>3.</sup> Per il raggiungimento degli obiettivi menzionati nell’articolo 37 sono scelte di preferenza misure che non provocano deviazioni di traffico rispetto all’itinerario tecnicamente, economicamente e geograficamente più idoneo fra il punto di partenza e il punto di destinazione finale del trasporto.
 
-eccessive. Per evitare difficoltà sotto tali aspetti, la Svizzera si adopera per applicare
-la regolamentazione comunitaria vigente in materia.
-5. Le disposizioni del presente capitolo si applicano ai veicoli aventi un peso massimo autorizzato figurante sulla carta di circolazione pari o superiore a 12 tonnellate.
-Il presente Accordo non impedisce tuttavia alle parti contraenti di adottare, sul proprio territorio, misure riguardanti veicoli aventi un peso massimo autorizzato inferiore a 12 tonnellate.
-6. Le parti contraenti non concedono, direttamente o indirettamente, aiuti di Stato
-alle imprese, in particolare quelle di trasporto, destinati a compensare l’impatto che
-ha su tali imprese l’imputazione dei costi alle operazioni di trasporto tramite le
-tariffe di uso previste dal presente Accordo.
-Art. 39
+<sup>4.</sup> Le misure sono applicate in modo da non ostacolare la libera circolazione dei beni o dei servizi fra le parti contraenti, in particolare per quanto riguarda la gestione e la riscossione dei pedaggi o delle tariffe di uso della rete, l’assenza di controlli e di verifiche sistematiche alle frontiere fra le parti contraenti, e l’assenza di formalità eccessive. Per evitare difficoltà sotto tali aspetti, la Svizzera si adopera per applicare la regolamentazione comunitaria vigente in materia.
 
-Interoperabilità degli strumenti
+<sup>5.</sup> Le disposizioni del presente capitolo si applicano ai veicoli aventi un peso massimo autorizzato figurante sulla carta di circolazione pari o superiore a 12 tonnellate. Il presente Accordo non impedisce tuttavia alle parti contraenti di adottare, sul proprio territorio, misure riguardanti veicoli aventi un peso massimo autorizzato inferiore a 12 tonnellate.
 
-Per garantire un livello adeguato di interoperabilità dei sistemi elettronici di riscossione delle tariffe di uso della rete stradale, le parti contraenti si consultano in sede
-di Comitato misto.
-Art. 40
+<sup>6.</sup> Le parti contraenti non concedono, direttamente o indirettamente, aiuti di Stato alle imprese, in particolare quelle di trasporto, destinati a compensare l’impatto che ha su tali imprese l’imputazione dei costi alle operazioni di trasporto tramite le tariffe di uso previste dal presente Accordo.
 
-Misure svizzere
+###### Art. 39 Interoperabilità degli strumenti
 
-1. Per realizzare gli obiettivi definiti all’articolo 37, e in vista dell’aumento del
-limite di peso fissato all’articolo 7, paragrafo 3, la Svizzera introduce un sistema di
-tariffazione sui veicoli non discriminatorio in due fasi, che cominciano rispettivamente il 1° gennaio 2001 e il 1º gennaio 2005. Questo sistema di tariffazione si basa
-in modo particolare sui principi di cui all’articolo 38, paragrafo 1, nonché sulle
-modalità definite all’allegato 10.
-2. Le tariffe sono differenziate in base a 3 categorie di norme sulle emissioni
-(EURO). Nel sistema di tariffazione applicabile a decorrere dal 1° gennaio 2005, la
-differenza di tariffe fra una categoria e l’altra deve essere quanto più ampia possibile, ma non deve superare il 15 per cento della media ponderata delle tariffe menzionata al paragrafo 4.
-3. a.
+Per garantire un livello adeguato di interoperabilità dei sistemi elettronici di riscossione delle tariffe di uso della rete stradale, le parti contraenti si consultano in sede di Comitato misto.
 
-Nel sistema di tariffazione applicabile a decorrere dal 1º gennaio 2001, gli
-importi massimi non possono superare, per un veicolo il cui peso effettivo a
-pieno carico non sia superiore a 34 tonnellate e per un tragitto di 300 km
-attraverso la catena alpina, rispettivamente 205 CHF per i veicoli non conformi alle norme EURO, 172 CHF per i veicoli conformi alla norma
-EURO I, e 145 CHF per i veicoli conformi alla norma EURO II.
+###### Art. 40 Misure svizzere
 
-b.
+<sup>1.</sup> Per realizzare gli obiettivi definiti all’articolo 37, e in vista dell’aumento del limite di peso fissato all’articolo 7, paragrafo 3, la Svizzera introduce un sistema di tariffazione sui veicoli non discriminatorio in due fasi, che cominciano rispettivamente il 1° gennaio 2001 e il 1º gennaio 2005. Questo sistema di tariffazione si basa in modo particolare sui principi di cui all’articolo 38, paragrafo 1, nonché sulle modalità definite all’allegato 10.
 
-In deroga al paragrafo 3 a, la Comunità riceve nel periodo dal 1° gennaio
-2001 al 31 dicembre 2004, un contingente annuo valido per 220 000 viaggi
-(sola andata) di veicoli a vuoto o caricati con prodotti leggeri, a condizione
-che il peso totale effettivo a pieno carico del veicolo non superi 28 tonnellate, effettuati in transito attraverso la parte svizzera della catena alpina, dietro pagamento di una tariffa di uso dell’infrastruttura di importo pari a
-50 CHF nel 2001, 60 CHF nel 2002, 70 CHF nel 2003 e 80 CHF nel 2004.
-La Svizzera riceve anche un contingente alle medesime condizioni. Le procedure normali di controllo saranno applicabili.
+<sup>2.</sup> Le tariffe sono differenziate in base a 3 categorie di norme sulle emissioni (EURO). Nel sistema di tariffazione applicabile a decorrere dal 1° gennaio 2005, la differenza di tariffe fra una categoria e l’altra deve essere quanto più ampia possibile, ma non deve superare il 15 per cento della media ponderata delle tariffe menzionata al paragrafo 4.
 
-18
+- 3. a. Nel sistema di tariffazione applicabile a decorrere dal 1º gennaio 2001, gli importi massimi non possono superare, per un veicolo il cui peso effettivo a pieno carico non sia superiore a 34 tonnellate e per un tragitto di 300 km attraverso la catena alpina, rispettivamente 205 CHF per i veicoli non conformi alle norme EURO, 172 CHF per i veicoli conformi alla norma EURO I, e 145 CHF per i veicoli conformi alla norma EURO II.
+- b. In deroga al paragrafo 3 a, la Comunità riceve nel periodo dal 1° gennaio 2001 al 31 dicembre 2004, un contingente annuo valido per 220 000 viaggi (sola andata) di veicoli a vuoto o caricati con prodotti leggeri, a condizione che il peso totale effettivo a pieno carico del veicolo non superi 28 tonnellate, effettuati in transito attraverso la parte svizzera della catena alpina, dietro pagamento di una tariffa di uso dell’infrastruttura di importo pari a 50 CHF nel 2001, 60 CHF nel 2002, 70 CHF nel 2003 e 80 CHF nel 2004. La Svizzera riceve anche un contingente alle medesime condizioni. Le procedure normali di controllo saranno applicabili.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+<sup>4.</sup> Nel sistema di tariffazione applicabile a decorrere dal 1º gennaio 2005, la media ponderata delle tariffe non supera 325 CHF per un veicolo avente un peso effettivo a pieno carico non superiore a 40 tonnellate e che percorre un tragitto di 300 km attraverso la catena alpina. La tariffa per la categoria più inquinante non supera 380 CHF.
 
-0.740.72
+<sup>5.</sup> Una parte delle tariffe di cui ai paragrafi 3 e 4 può essere costituita da pedaggi per l’uso delle infrastrutture speciali alpine. Tale parte non può rappresentare più del 15 per cento delle tariffe menzionate ai paragrafi 3 e 4.
 
-4. Nel sistema di tariffazione applicabile a decorrere dal 1º gennaio 2005, la media
-ponderata delle tariffe non supera 325 CHF per un veicolo avente un peso effettivo a
-pieno carico non superiore a 40 tonnellate e che percorre un tragitto di 300 km
-attraverso la catena alpina. La tariffa per la categoria più inquinante non supera
-380 CHF.
-5. Una parte delle tariffe di cui ai paragrafi 3 e 4 può essere costituita da pedaggi
-per l’uso delle infrastrutture speciali alpine. Tale parte non può rappresentare più del
-15 per cento delle tariffe menzionate ai paragrafi 3 e 4.
-6. Le ponderazioni di cui al paragrafo 4 sono determinate in funzione del numero di
-veicoli per ogni categoria di norme EURO circolanti in Svizzera. Il numero di veicoli di ogni categoria è stabilito in base a rilevamenti che verranno esaminati dal
-Comitato misto. Il Comitato misto determina la ponderazione in base ad esami biennali, per tenere conto dell’evoluzione della struttura del parco veicoli in circolazione
-in Svizzera e dell’evoluzione delle norme EURO. Il primo esame avrà luogo entro il
-1° luglio 2004.
-Art. 41
+<sup>6.</sup> Le ponderazioni di cui al paragrafo 4 sono determinate in funzione del numero di veicoli per ogni categoria di norme EURO circolanti in Svizzera. Il numero di veicoli di ogni categoria è stabilito in base a rilevamenti che verranno esaminati dal Comitato misto. Il Comitato misto determina la ponderazione in base ad esami biennali, per tenere conto dell’evoluzione della struttura del parco veicoli in circolazione in Svizzera e dell’evoluzione delle norme EURO. Il primo esame avrà luogo entro il 1° luglio 2004.
 
-Misure comunitarie
+###### Art. 41 Misure comunitarie
 
-La Comunità continua a sviluppare sistemi di tariffe applicabili sul suo territorio,
-correlati ai costi cui dà origine l’uso dell’infrastruttura. Tali sistemi sono fondati sul
-principio «l’utente paga».
-Art. 42
+La Comunità continua a sviluppare sistemi di tariffe applicabili sul suo territorio, correlati ai costi cui dà origine l’uso dell’infrastruttura. Tali sistemi sono fondati sul principio «l’utente paga»*.*
 
-Riesame del livello delle tariffe
+###### Art. 42 Riesame del livello delle tariffe
 
-1. A decorrere dal 1º gennaio 2007, ogni due anni i livelli massimi delle tariffe stabilite dall’articolo 40, paragrafo 4, sono adeguati per tenere conto del tasso di inflazione in Svizzera nei due anni precedenti. A tal fine, al più tardi il 30 settembre
-dell’anno precedente l’adeguamento, la Svizzera comunica al Comitato misto i dati
-statistici necessari per motivare l’adeguamento previsto. Nei 30 giorni successivi a
-questa comunicazione, il Comitato misto si riunisce, su richiesta della Comunità, per
-consultarsi sull’adeguamento previsto.
-Qualora fra la data della firma del presente Accordo e il 31 dicembre 2004 il tasso
-medio di inflazione in Svizzera sia superiore al 2 per cento annuo, i livelli massimi
-delle tariffe stabilite dall’articolo 40, paragrafo 4, saranno adeguati per tenere conto
-esclusivamente dell’inflazione che supera il tasso medio del 2 per cento annuo. Si
-applica la procedura di cui al comma precedente.
-2. A decorrere dal 1º gennaio 2007 il Comitato misto può, su richiesta di una delle
-parti contraenti, riesaminare i livelli massimi delle tariffe stabilite dall’articolo 40,
-paragrafo 4, in vista dell’adozione, di comune accordo, di una decisione per adeguarle. Tale esame viene effettuato in funzione dei seguenti criteri:
-–
+<sup>1.</sup> A decorrere dal 1º gennaio 2007, ogni due anni i livelli massimi delle tariffe stabilite dall’articolo 40, paragrafo 4, sono adeguati per tenere conto del tasso di inflazione in Svizzera nei due anni precedenti. A tal fine, al più tardi il 30 settembre dell’anno precedente l’adeguamento, la Svizzera comunica al Comitato misto i dati statistici necessari per motivare l’adeguamento previsto. Nei 30 giorni successivi a questa comunicazione, il Comitato misto si riunisce, su richiesta della Comunità, per consultarsi sull’adeguamento previsto.
 
-il livello e la struttura delle tariffe delle due parti contraenti, ed in particolare
-quelle relative a tratti transalpini comparabili;
+Qualora fra la data della firma del presente Accordo e il 31 dicembre 2004 il tasso medio di inflazione in Svizzera sia superiore al 2 per cento annuo, i livelli massimi delle tariffe stabilite dall’articolo 40, paragrafo 4, saranno adeguati per tenere conto esclusivamente dell’inflazione che supera il tasso medio del 2 per cento annuo. Si applica la procedura di cui al comma precedente.
 
-–
+<sup>2.</sup>
 
-la distribuzione del traffico fra tratti transalpini comparabili;
+A decorrere dal 1º gennaio 2007 il Comitato misto può, su richiesta di una delle parti contraenti, riesaminare i livelli massimi delle tariffe stabilite dall’articolo 40, paragrafo 4, in vista dell’adozione, di comune accordo, di una decisione per adeguarle. Tale esame viene effettuato in funzione dei seguenti criteri:
 
-–
+- – il livello e la struttura delle tariffe delle due parti contraenti, ed in particolare quelle relative a tratti transalpini comparabili;
+- – la distribuzione del traffico fra tratti transalpini comparabili;
+- – l’evoluzione della ripartizione modale del traffico nella regione alpina;
+- – lo sviluppo dell’infrastruttura ferroviaria attraverso l’arco alpino.
 
-l’evoluzione della ripartizione modale del traffico nella regione alpina;
+## D. Misure d’accompagnamento
 
-–
+###### Art. 43 Agevolazione dei controlli alle frontiere
 
-lo sviluppo dell’infrastruttura ferroviaria attraverso l’arco alpino.
-19
+<sup>1.</sup> Le parti contraenti si impegnano a snellire e a semplificare le formalità che gravano sul trasporto, in particolare in campo doganale.
 
-0.740.72
+<sup>2.</sup> L’Accordo del 21 novembre 1990[^6] tra la Comunità economica europea e la Confederazione Svizzera riguardante l’agevolazione dei controlli e delle formalità nei trasporti di merci, la Convenzione del 20 maggio 1987[^7] relativa ad un regime comune di transito e, per il trasporto ferroviario, l’Accordo fra imprese ferroviarie relativo all’ispezione tecnica per la cessione di carri merci nel trasporto internazionale, servono come base per le misure adottate dalle parti contraenti in applicazione del paragrafo 1.
 
-Ordinamento generale e trasporto combinato
+###### Art. 44 Norme ecologiche per veicoli commerciali
 
-D. Misure d’accompagnamento
-Art. 43
+<sup>1.</sup> Per una migliore tutela dell’ambiente, e fermi restando gli obblighi derivanti dall’articolo 7, le parti contraenti si prefiggono in particolare l’obiettivo di introdurre norme ecologiche che garantiscano un livello di protezione elevato, per ridurre i gas di scarico, le emissioni di particolato ed il rumore prodotto dai veicoli commerciali pesanti.
 
-Agevolazione dei controlli alle frontiere
+<sup>2.</sup> Nel corso dell’elaborazione di queste norme le parti contraenti si consultano a scadenze regolari.
 
-1. Le parti contraenti si impegnano a snellire e a semplificare le formalità che gravano sul trasporto, in particolare in campo doganale.
-2. L’Accordo del 21 novembre 19906 tra la Comunità economica europea e la Confederazione Svizzera riguardante l’agevolazione dei controlli e delle formalità nei
-trasporti di merci, la Convenzione del 20 maggio 19877 relativa ad un regime comune di transito e, per il trasporto ferroviario, l’Accordo fra imprese ferroviarie relativo
-all’ispezione tecnica per la cessione di carri merci nel trasporto internazionale,
-servono come base per le misure adottate dalle parti contraenti in applicazione del
-paragrafo 1.
-Art. 44
+<sup>3.</sup> La categoria di emissioni (EURO) dei veicoli pesanti (quale definita nella legislazione comunitaria), se non è menzionata nella carta di circolazione del veicolo, è verificata a partire dalla data della prima messa in circolazione figurante su detta carta oppure, ove del caso, sulla base di un documento aggiuntivo speciale, redatto dalle autorità competenti dello Stato di rilascio.
 
-Norme ecologiche per veicoli commerciali
+###### Art. 45 Osservatorio del traffico
 
-1. Per una migliore tutela dell’ambiente, e fermi restando gli obblighi derivanti
-dall’articolo 7, le parti contraenti si prefiggono in particolare l’obiettivo di introdurre
-norme ecologiche che garantiscano un livello di protezione elevato, per ridurre i gas
-di scarico, le emissioni di particolato ed il rumore prodotto dai veicoli commerciali
-pesanti.
-2. Nel corso dell’elaborazione di queste norme le parti contraenti si consultano a
-scadenze regolari.
-3. La categoria di emissioni (EURO) dei veicoli pesanti (quale definita nella legislazione comunitaria), se non è menzionata nella carta di circolazione del veicolo, è
-verificata a partire dalla data della prima messa in circolazione figurante su detta
-carta oppure, ove del caso, sulla base di un documento aggiuntivo speciale, redatto
-dalle autorità competenti dello Stato di rilascio.
-Art. 45
+<sup>1.</sup> Un Osservatorio permanente di rilevamento del traffico stradale, ferroviario e combinato nella regione alpina è istituito dall’entrata in vigore del presente Accordo. L’Osservatorio trasmette annualmente una relazione sull’andamento del traffico al Comitato misto di cui all’articolo 51 del presente Accordo. Il Comitato misto può anche chiedere all’Osservatorio di preparare una relazione speciale, in particolare nei casi di applicazione delle disposizioni degli articoli 46 e 47 del presente Accordo.
 
-Osservatorio del traffico
+<sup>2.</sup> I lavori dell’Osservatorio sono finanziati dalle parti contraenti. Il criterio di ripartizione dei finanziamenti è determinato dal Comitato misto.
 
-1. Un Osservatorio permanente di rilevamento del traffico stradale, ferroviario e
-combinato nella regione alpina è istituito dall’entrata in vigore del presente Accordo.
-L’Osservatorio trasmette annualmente una relazione sull’andamento del traffico al
-Comitato misto di cui all’articolo 51 del presente Accordo. Il Comitato misto può
-anche chiedere all’Osservatorio di preparare una relazione speciale, in particolare
-nei casi di applicazione delle disposizioni degli articoli 46 e 47 del presente Accordo.
-2. I lavori dell’Osservatorio sono finanziati dalle parti contraenti. Il criterio di ripartizione dei finanziamenti è determinato dal Comitato misto.
-3. Le parti contraenti determinano le modalità amministrative di funzionamento
-dell’Osservatorio con una decisione del Comitato misto che sarà presa in occasione
-della prima riunione del Comitato stesso.
-6
-7
+<sup>3.</sup> Le parti contraenti determinano le modalità amministrative di funzionamento dell’Osservatorio con una decisione del Comitato misto che sarà presa in occasione della prima riunione del Comitato stesso.
 
-20
+## E. Misure correttive
 
-RS 0.631.242.05
-RS 0.631.242.04
+###### Art. 46 Misure unilaterali di salvaguardia
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+<sup>1.</sup> Qualora, dopo il 1º gennaio 2005, malgrado prezzi ferroviari competitivi e malgrado la corretta applicazione delle misure previste all’articolo 36 relative ai parametri di qualità, si rilevino difficoltà nello smaltimento del traffico stradale transalpino in Svizzera e qualora, per un periodo di 10 settimane, il tasso medio di uso delle capacità relative all’offerta ferroviaria sul territorio svizzero (trasporto combinato accompagnato e non) sia inferiore al 66 per cento, la Svizzera, in deroga alle modalità di cui all’articolo 40, paragrafi 4 e 5, può aumentare di non oltre il 12,5 per cento le tariffe di uso di cui all’articolo 40, paragrafo 4. Il prodotto di tale aumento è integralmente destinato al trasporto ferroviario e combinato allo scopo di rafforzarne la competitività rispetto al trasporto su strada.
 
-0.740.72
+<sup>2.</sup> In circostanze identiche a quelle di cui al paragrafo 1, che si verifichino sul suo territorio, la Comunità può ricorrere, in condizioni comparabili, a misure analoghe per porre rimedio alla situazione.
 
-E. Misure correttive
-Art. 46
+- 3. a. La portata e la durata della misura di salvaguardia di cui ai paragrafi precedenti sono limitate a quanto strettamente indispensabile per rimediare alla situazione. La durata è al massimo di sei mesi ma può essere prorogata una volta per sei mesi. Il Comitato misto può decidere di comune accordo ulteriori proroghe.
+- b.
+  Se una parte contraente si è già avvalsa in precedenza delle misure di cui ai paragrafi 1 e 2, la loro applicazione da parte di questa parte contraente è in tal caso soggetta alle condizioni seguenti:
+  - – se il periodo di applicazione delle misure precedenti non ha superato sei mesi, l’applicazione di nuove misure è autorizzata soltanto al termine di un periodo di dodici mesi a decorrere dalla fine dell’applicazione precedente;
+  - – se il periodo di applicazione ha superato sei mesi, l’applicazione di nuove misure è autorizzata soltanto al termine di un periodo di diciotto mesi a decorrere dalla fine dell’applicazione precedente;
+  - – in nessun caso possono esservi due periodi di applicazione di misure di salvaguardia durante un periodo di cinque anni, calcolato a decorrere dall’inizio del primo periodo di applicazione delle misure di salvaguardia.
 
-Misure unilaterali di salvaguardia
+In casi specifici il Comitato misto può decidere di comune accordo deroghe alle limitazioni di cui sopra.
 
-1. Qualora, dopo il 1º gennaio 2005, malgrado prezzi ferroviari competitivi e malgrado la corretta applicazione delle misure previste all’articolo 36 relative ai parametri di qualità, si rilevino difficoltà nello smaltimento del traffico stradale transalpino in Svizzera e qualora, per un periodo di 10 settimane, il tasso medio di uso
-delle capacità relative all’offerta ferroviaria sul territorio svizzero (trasporto combinato accompagnato e non) sia inferiore al 66 per cento, la Svizzera, in deroga alle
-modalità di cui all’articolo 40, paragrafi 4 e 5, può aumentare di non oltre il 12,5 per
-cento le tariffe di uso di cui all’articolo 40, paragrafo 4. Il prodotto di tale aumento è
-integralmente destinato al trasporto ferroviario e combinato allo scopo di rafforzarne
-la competitività rispetto al trasporto su strada.
-2. In circostanze identiche a quelle di cui al paragrafo 1, che si verifichino sul suo
-territorio, la Comunità può ricorrere, in condizioni comparabili, a misure analoghe
-per porre rimedio alla situazione.
-3. a.
+<sup>4.</sup> Prima di ricorrere alle misure di cui ai paragrafi precedenti, la parte contraente interessata informa della propria intenzione il Comitato misto, che si riunisce per esaminare la questione. In assenza di una decisione contraria del Comitato misto, la parte contraente interessata può adottare la misura prevista dopo un termine di 30 giorni dalla data di notifica della misura al Comitato misto.
 
-b.
+###### Art. 47 Misure di salvaguardia consensuali
 
-La portata e la durata della misura di salvaguardia di cui ai paragrafi precedenti sono limitate a quanto strettamente indispensabile per rimediare alla
-situazione. La durata è al massimo di sei mesi ma può essere prorogata una
-volta per sei mesi. Il Comitato misto può decidere di comune accordo ulteriori proroghe.
-Se una parte contraente si è già avvalsa in precedenza delle misure di cui ai
-paragrafi 1 e 2, la loro applicazione da parte di questa parte contraente è in
-tal caso soggetta alle condizioni seguenti:
-– se il periodo di applicazione delle misure precedenti non ha superato sei
-mesi, l’applicazione di nuove misure è autorizzata soltanto al termine di
-un periodo di dodici mesi a decorrere dalla fine dell’applicazione precedente;
-– se il periodo di applicazione ha superato sei mesi, l’applicazione di
-nuove misure è autorizzata soltanto al termine di un periodo di diciotto
-mesi a decorrere dalla fine dell’applicazione precedente;
-– in nessun caso possono esservi due periodi di applicazione di misure di
-salvaguardia durante un periodo di cinque anni, calcolato a decorrere
-dall’inizio del primo periodo di applicazione delle misure di salvaguardia.
-
-In casi specifici il Comitato misto può decidere di comune accordo deroghe alle
-limitazioni di cui sopra.
-4. Prima di ricorrere alle misure di cui ai paragrafi precedenti, la parte contraente
-interessata informa della propria intenzione il Comitato misto, che si riunisce per
-esaminare la questione. In assenza di una decisione contraria del Comitato misto, la
-parte contraente interessata può adottare la misura prevista dopo un termine di
-30 giorni dalla data di notifica della misura al Comitato misto.
+<sup>1.</sup> In caso di gravi distorsioni nei flussi di traffico attraverso l’arco alpino, che arrecano pregiudizio agli obiettivi definiti all’articolo 30 del presente Accordo, il Comitato misto si riunisce, su richiesta di una delle parti contraenti, per stabilire le misure atte a rimediare a tale situazione. La parte contraente richiedente ne informa immediatamente l’Osservatorio del traffico, che entro 14 giorni redige una relazione sulla situazione e sulle eventuali misure da adottare.
 
-21
+<sup>2.</sup> Il Comitato misto si riunisce entro 15 giorni dalla richiesta e procede ad un esame della situazione, tenendo nel debito conto la relazione dell’Osservatorio del traffico. Il Comitato misto decide le eventuali misure da prendere entro un termine di 60 giorni a decorrere dalla prima riunione sulla questione. Tali termini possono essere prorogati di comune accordo.
 
-0.740.72
-Art. 47
-
-Ordinamento generale e trasporto combinato
-
-Misure di salvaguardia consensuali
-
-1. In caso di gravi distorsioni nei flussi di traffico attraverso l’arco alpino, che arrecano pregiudizio agli obiettivi definiti all’articolo 30 del presente Accordo, il Comitato misto si riunisce, su richiesta di una delle parti contraenti, per stabilire le misure
-atte a rimediare a tale situazione. La parte contraente richiedente ne informa immediatamente l’Osservatorio del traffico, che entro 14 giorni redige una relazione sulla
-situazione e sulle eventuali misure da adottare.
-2. Il Comitato misto si riunisce entro 15 giorni dalla richiesta e procede ad un esame
-della situazione, tenendo nel debito conto la relazione dell’Osservatorio del traffico.
-Il Comitato misto decide le eventuali misure da prendere entro un termine di
-60 giorni a decorrere dalla prima riunione sulla questione. Tali termini possono
-essere prorogati di comune accordo.
-3. Le misure di salvaguardia hanno campo di applicazione e durata limitati a quanto
-è strettamente indispensabile per rimediare alla situazione. Devono essere scelte
-prioritariamente le misure che meno perturbano il funzionamento del presente
-Accordo.
-Art. 48
+<sup>3.</sup> Le misure di salvaguardia hanno campo di applicazione e durata limitati a quanto è strettamente indispensabile per rimediare alla situazione. Devono essere scelte prioritariamente le misure che meno perturbano il funzionamento del presente Accordo.
 
-Misure in caso di crisi
+###### Art. 48 Misure in caso di crisi
 
-Qualora il traffico attraverso l’arco alpino sia gravemente perturbato per cause di
-forza maggiore, per esempio a seguito di una catastrofe naturale, le parti si concerteranno per prendere, ciascuna per il suo territorio, tutte le disposizioni atte a permettere lo scorrimento del traffico. Sarà data priorità ai trasporti sensibili, per esempio
-alle derrate deperibili.
-
-Titolo V:
-Disposizioni generali e finali
-Art. 49
+Qualora il traffico attraverso l’arco alpino sia gravemente perturbato per cause di forza maggiore, per esempio a seguito di una catastrofe naturale, le parti si concerteranno per prendere, ciascuna per il suo territorio, tutte le disposizioni atte a permettere lo scorrimento del traffico. Sarà data priorità ai trasporti sensibili, per esempio alle derrate deperibili.
 
-Applicazione dell’Accordo
-
-1. Le parti contraenti adottano tutte le misure di carattere generale o particolare atte
-a garantire l’adempimento degli obblighi del presente Accordo.
-2. Esse si astengono dall’adottare qualsiasi misura che possa compromettere il conseguimento degli obiettivi del presente Accordo.
-3. Le disposizioni del presente Accordo relative ai limiti di peso massimo autorizzato per i veicoli articolati e gli autotreni e per la tariffazione dei trasporti saranno
-applicate secondo una procedura in due fasi, dal 1° gennaio 2001 al 31 dicembre
-2004 e a decorrere dal 1° gennaio 2005.
-Art. 50
-
-Misure di riequilibro
-
-Qualora una parte contraente constati che l’altra parte contraente non rispetta gli
-obblighi stabiliti dal presente Accordo, o che essa non applica una decisione del
-Comitato misto, la parte contraente lesa, previa consultazione in sede di Comitato
-misto, può adottare le misure atte a mantenere l’equilibrio del presente Accordo. Le
-22
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-parti contraenti forniscono al Comitato misto tutti gli elementi utili per esaminare a
-fondo la situazione.
-Art. 51
+# Titolo V: Disposizioni generali e finali
 
-Comitato misto
+###### Art. 49 Applicazione dell’Accordo
 
-1. Viene istituito un Comitato misto denominato «Comitato dei trasporti terrestri
-Comunità/Svizzera», composto da rappresentanti delle parti contraenti, responsabile
-della gestione e della corretta applicazione del presente Accordo. A tal fine esso
-formula raccomandazioni e adotta decisioni nei casi previsti dall’Accordo stesso.
-Tali decisioni sono eseguite dalle parti secondo le rispettive norme. Il Comitato
-misto si pronuncia di comune accordo.
-2. Il Comitato misto garantisce in particolare la verifica e l’applicazione delle disposizioni del presente Accordo, e segnatamente quelle dell’articolo 27, paragrafo 6, e
-degli articoli 33, 34, 35, 36, 39, 40, 42, 45, 46, 47 e 54. Esso applica altresì le clausole di adeguamento e di revisione di cui agli articoli 52 e 55.
-3. Per una corretta esecuzione del presente Accordo le parti contraenti procedono
-regolarmente a scambi di informazioni e, su richiesta di una di esse, si consultano in
-sede di Comitato misto. Le parti si comunicano a vicenda i dati forniti dalle autorità
-incaricate di applicare il presente Accordo ed in particolare di rilasciare le autorizzazioni e di procedere ai controlli. Tali autorità scambiano direttamente la propria corrispondenza.
-4. Il Comitato misto adotta, mediante decisione, il proprio regolamento interno, che
-contiene, fra le altre disposizioni, le modalità per indire le riunioni, designare la presidenza e definirne il mandato.
-5. Il Comitato misto si riunisce in funzione delle esigenze, e almeno una volta
-all’anno. Ciascuna parte contraente può chiedere che venga indetta una riunione.
-6. Il Comitato misto può decidere di costituire gruppi di lavoro o di esperti per assisterlo nello svolgimento dei propri compiti.
-7. Il Comitato svolge altresì le funzioni precedentemente esercitate dal Comitato
-misto denominato «Comitato dei trasporti terrestri Comunità/Svizzera», istituito dall’articolo 18 dell’Accordo del 1992.
-Art. 52
+<sup>1.</sup> Le parti contraenti adottano tutte le misure di carattere generale o particolare atte a garantire l’adempimento degli obblighi del presente Accordo.
 
-Evoluzione del diritto
+<sup>2.</sup> Esse si astengono dall’adottare qualsiasi misura che possa compromettere il conseguimento degli obiettivi del presente Accordo.
 
-1. Il presente Accordo non pregiudica il diritto di ciascuna parte contraente di
-modificare autonomamente, fatto salvo il rispetto del principio di non discriminazione e fatte salve le disposizioni del presente Accordo, la sua legislazione interna nei
-settori contemplati dal presente Accordo.
-2. Quando una parte contraente elabora una nuova legislazione in uno dei settori
-contemplati dal presente Accordo, essa richiede in via informale il parere di esperti
-dell’altra parte. Durante il periodo che precede l’adozione formale della nuova legislazione, le parti contraenti si scambiano informazioni e si consultano nella misura
-necessaria. Uno scambio di opinioni preliminare ha luogo in sede di Comitato misto
-su richiesta di una delle parti contraenti, in particolare sulle conseguenze che una
-tale modifica comporta per il funzionamento dell’Accordo.
-23
+<sup>3.</sup> Le disposizioni del presente Accordo relative ai limiti di peso massimo autorizzato per i veicoli articolati e gli autotreni e per la tariffazione dei trasporti saranno applicate secondo una procedura in due fasi, dal 1° gennaio 2001 al 31 dicembre 2004 e a decorrere dal 1° gennaio 2005.
 
-0.740.72
+###### Art. 50 Misure di riequilibro
 
-Ordinamento generale e trasporto combinato
+Qualora una parte contraente constati che l’altra parte contraente non rispetta gli obblighi stabiliti dal presente Accordo, o che essa non applica una decisione del Comitato misto, la parte contraente lesa, previa consultazione in sede di Comitato misto, può adottare le misure atte a mantenere l’equilibrio del presente Accordo. Le parti contraenti forniscono al Comitato misto tutti gli elementi utili per esaminare a fondo la situazione.
 
-3. Una volta adottata la legislazione modificata, e comunque entro otto giorni dalla
-sua pubblicazione nella Gazzetta ufficiale delle Comunità europee o nella Raccolta
-ufficiale delle leggi federali, la parte contraente interessata notifica all’altra parte
-contraente il testo delle nuove disposizioni. Su richiesta di una delle parti contraenti,
-si procede ad uno scambio di opinioni in sede di Comitato misto relativamente alle
-conseguenze dell’emendamento sul funzionamento dell’Accordo, al più tardi entro
-un termine di due mesi dalla data della richiesta.
-4. Il Comitato misto:
-–
+###### Art. 51 Comitato misto
 
-adotta una decisione relativa alla revisione degli allegati 1, 3, 4, e 7 o propone una revisione delle disposizioni del presente Accordo per integrarvi,
-per quanto necessario su base di reciprocità, le modifiche apportate alla legislazione in questione, oppure
+<sup>1.</sup> Viene istituito un Comitato misto denominato «Comitato dei trasporti terrestri Comunità/Svizzera», composto da rappresentanti delle parti contraenti, responsabile della gestione e della corretta applicazione del presente Accordo. A tal fine esso formula raccomandazioni e adotta decisioni nei casi previsti dall’Accordo stesso. Tali decisioni sono eseguite dalle parti secondo le rispettive norme. Il Comitato misto si pronuncia di comune accordo.
 
-–
+<sup>2.</sup> Il Comitato misto garantisce in particolare la verifica e l’applicazione delle disposizioni del presente Accordo, e segnatamente quelle dell’articolo 27, paragrafo 6, e degli articoli 33, 34, 35, 36, 39, 40, 42, 45, 46, 47 e 54. Esso applica altresì le clausole di adeguamento e di revisione di cui agli articoli 52 e 55.
 
-adotta una decisione in base alla quale le modifiche della legislazione in
-questione sono ritenute conformi al presente Accordo, oppure
+<sup>3.</sup> Per una corretta esecuzione del presente Accordo le parti contraenti procedono regolarmente a scambi di informazioni e, su richiesta di una di esse, si consultano in sede di Comitato misto. Le parti si comunicano a vicenda i dati forniti dalle autorità incaricate di applicare il presente Accordo ed in particolare di rilasciare le autorizzazioni e di procedere ai controlli. Tali autorità scambiano direttamente la propria corrispondenza.
 
-–
+<sup>4.</sup> Il Comitato misto adotta, mediante decisione, il proprio regolamento interno, che contiene, fra le altre disposizioni, le modalità per indire le riunioni, designare la presidenza e definirne il mandato.
 
-decide qualsiasi altra misura intesa a preservare il corretto funzionamento
-del presente Accordo.
+<sup>5.</sup> Il Comitato misto si riunisce in funzione delle esigenze, e almeno una volta all’anno. Ciascuna parte contraente può chiedere che venga indetta una riunione.
 
-5. Il Comitato misto decide in merito alle modalità di adeguamento del presente
-Accordo alle pertinenti disposizioni dei futuri accordi fra la Comunità e la Svizzera
-da un lato, e i paesi terzi dall’altro, di cui agli articoli 13 e 19.
-6. Per raggiungere gli obiettivi fissati dal presente Accordo, le parti contraenti adottano, in base al calendario stabilito all’articolo 49, tutte le misure necessarie affinché
-i diritti e gli obblighi equivalenti a quelli contenuti negli atti giuridici della Comunità
-e che figurano nell’allegato 1 trovino applicazione nelle loro relazioni.
-Art. 53
+<sup>6.</sup> Il Comitato misto può decidere di costituire gruppi di lavoro o di esperti per assisterlo nello svolgimento dei propri compiti.
 
-Riservatezza
+<sup>7.</sup> Il Comitato svolge altresì le funzioni precedentemente esercitate dal Comitato misto denominato «Comitato dei trasporti terrestri Comunità/Svizzera», istituito dall’articolo 18 dell’Accordo del 1992.
 
-I rappresentanti, gli esperti e gli altri agenti delle parti contraenti sono tenuti, anche
-dopo la cessazione delle loro funzioni, a non divulgare le informazioni ottenute
-nell’ambito del presente Accordo, che per la loro natura sono coperte dal segreto
-professionale.
-Art. 54
+###### Art. 52 Evoluzione del diritto
 
-Composizione delle controversie
+<sup>1.</sup> Il presente Accordo non pregiudica il diritto di ciascuna parte contraente di modificare autonomamente, fatto salvo il rispetto del principio di non discriminazione e fatte salve le disposizioni del presente Accordo, la sua legislazione interna nei settori contemplati dal presente Accordo.
 
-Ciascuna parte può sottoporre al Comitato misto una controversia relativa all’interpretazione o all’applicazione del presente Accordo. Il Comitato cercherà di risolvere
-la vertenza. Sono forniti al Comitato misto tutti gli elementi d’informazione utili che
-permettano un esame approfondito della situazione per trovare una soluzione accettabile. A tale scopo il Comitato misto esamina tutte le possibilità che consentano di
-mantenere il corretto funzionamento del presente Accordo.
-Art. 55
+<sup>2.</sup> Quando una parte contraente elabora una nuova legislazione in uno dei settori contemplati dal presente Accordo, essa richiede in via informale il parere di esperti dell’altra parte. Durante il periodo che precede l’adozione formale della nuova legislazione, le parti contraenti si scambiano informazioni e si consultano nella misura necessaria. Uno scambio di opinioni preliminare ha luogo in sede di Comitato misto su richiesta di una delle parti contraenti, in particolare sulle conseguenze che una tale modifica comporta per il funzionamento dell’Accordo.
 
-Revisione dell’Accordo
+<sup>3.</sup> Una volta adottata la legislazione modificata, e comunque entro otto giorni dalla sua pubblicazione nella Gazzetta ufficiale delle Comunità europee o nella Raccolta ufficiale delle leggi federali, la parte contraente interessata notifica all’altra parte contraente il testo delle nuove disposizioni. Su richiesta di una delle parti contraenti, si procede ad uno scambio di opinioni in sede di Comitato misto relativamente alle conseguenze dell’emendamento sul funzionamento dell’Accordo, al più tardi entro un termine di due mesi dalla data della richiesta.
 
-1. Se una parte contraente desidera una revisione delle disposizioni del presente
-Accordo, essa ne informa il Comitato misto. Fatti salvi i paragrafi 2 e 3, la modifica
-del presente Accordo entrerà in vigore dopo l’espletamento delle rispettive procedure interne.
-24
+<sup>4.</sup>
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+Il Comitato misto:
 
-0.740.72
+- – adotta una decisione relativa alla revisione degli allegati 1, 3, 4, e 7 o propone una revisione delle disposizioni del presente Accordo per integrarvi, per quanto necessario su base di reciprocità, le modifiche apportate alla legislazione in questione, oppure
+- – adotta una decisione in base alla quale le modifiche della legislazione in questione sono ritenute conformi al presente Accordo, oppure
+- – decide qualsiasi altra misura intesa a preservare il corretto funzionamento del presente Accordo.
 
-2. Gli allegati 1, 3, 4 e 7 possono essere modificati, con decisione del Comitato
-misto conformemente all’articolo 51, paragrafo 1, per tenere conto dell’evoluzione
-della legislazione comunitaria in materia.
-3. Gli allegati 5, 6, 8, e 9 possono essere modificati con decisione del Comitato
-misto conformemente all’articolo 51, paragrafo 1.
-Art. 56
+<sup>5.</sup> Il Comitato misto decide in merito alle modalità di adeguamento del presente Accordo alle pertinenti disposizioni dei futuri accordi fra la Comunità e la Svizzera da un lato, e i paesi terzi dall’altro, di cui agli articoli 13 e 19.
 
-Allegati
+<sup>6.</sup> Per raggiungere gli obiettivi fissati dal presente Accordo, le parti contraenti adottano, in base al calendario stabilito all’articolo 49, tutte le misure necessarie affinché i diritti e gli obblighi equivalenti a quelli contenuti negli atti giuridici della Comunità e che figurano nell’allegato 1 trovino applicazione nelle loro relazioni.
+
+###### Art. 53 Riservatezza
+
+I rappresentanti, gli esperti e gli altri agenti delle parti contraenti sono tenuti, anche dopo la cessazione delle loro funzioni, a non divulgare le informazioni ottenute nell’ambito del presente Accordo, che per la loro natura sono coperte dal segreto professionale.
+
+###### Art. 54 Composizione delle controversie
+
+Ciascuna parte può sottoporre al Comitato misto una controversia relativa all’interpretazione o all’applicazione del presente Accordo. Il Comitato cercherà di risolvere la vertenza. Sono forniti al Comitato misto tutti gli elementi d’informazione utili che permettano un esame approfondito della situazione per trovare una soluzione accettabile. A tale scopo il Comitato misto esamina tutte le possibilità che consentano di mantenere il corretto funzionamento del presente Accordo.
+
+###### Art. 55 Revisione dell’Accordo
+
+<sup>1.</sup> Se una parte contraente desidera una revisione delle disposizioni del presente Accordo, essa ne informa il Comitato misto. Fatti salvi i paragrafi 2 e 3, la modifica del presente Accordo entrerà in vigore dopo l’espletamento delle rispettive procedure interne.
+
+<sup>2.</sup> Gli allegati 1, 3, 4 e 7 possono essere modificati, con decisione del Comitato misto conformemente all’articolo 51, paragrafo 1, per tenere conto dell’evoluzione della legislazione comunitaria in materia.
+
+<sup>3.</sup> Gli allegati 5, 6, 8, e 9 possono essere modificati con decisione del Comitato misto conformemente all’articolo 51, paragrafo 1.
+
+###### Art. 56 Allegati
 
 Gli allegati 1-10 sono parte integrante del presente Accordo.
-Art. 57
 
-Campo d’applicazione territoriale
+###### Art. 57 Campo d’applicazione territoriale
 
-Il presente Accordo si applica, da un lato, ai territori in cui si applica il trattato che
-istituisce la Comunità europea e alle condizioni previste da tale trattato e, dall’altro,
-al territorio della Svizzera.
-Art. 58
+Il presente Accordo si applica, da un lato, ai territori in cui si applica il trattato che istituisce la Comunità europea e alle condizioni previste da tale trattato e, dall’altro, al territorio della Svizzera.
 
-Clausole finali
+###### Art. 58 Clausole finali
 
-1. Il presente Accordo sarà ratificato o approvato dalle parti conformemente alle
-rispettive procedure. Esso entrerà in vigore il primo giorno del secondo mese successivo all’ultima notifica del deposito degli strumenti di ratifica o di approvazione dei
-sette accordi seguenti:
-–
+<sup>1.</sup>
 
-Accordo sul trasporto di merci e passeggeri su strada e per ferrovia;
+Il presente Accordo sarà ratificato o approvato dalle parti conformemente alle rispettive procedure. Esso entrerà in vigore il primo giorno del secondo mese successivo all’ultima notifica del deposito degli strumenti di ratifica o di approvazione dei sette accordi seguenti:
 
-–
+- – Accordo sul trasporto di merci e passeggeri su strada e per ferrovia;
+- – Accordo sulla libera circolazione delle persone[^8];
+- – Accordo sul trasporto aereo[^9];
+- – Accordo sul commercio di prodotti agricoli[^10];
+- – Accordo sul riconoscimento reciproco in materia di valutazione della conformità[^11];
+- – Accordo su alcuni aspetti degli appalti pubblici[^12];
+- – Accordo sulla cooperazione scientifica e tecnologica[^13].
 
-Accordo sulla libera circolazione delle persone8;
+<sup>2.</sup> Il presente Accordo è concluso per un periodo iniziale di sette anni ed è rinnovato a tempo indeterminato tranne se la Comunità o la Svizzera notificano all’altra parte contraente la propria intenzione contraria, prima della scadenza del periodo iniziale. In caso di notifica, si applicano le disposizioni del paragrafo 4.
 
-–
+<sup>3.</sup> La Comunità o la Svizzera possono denunciare il presente Accordo notificando tale decisione all’altra parte contraente. In caso di notifica si applicano le disposizioni del paragrafo 4.
 
-Accordo sul trasporto aereo9;
+<sup>4.</sup> I sette accordi menzionati al paragrafo 1 cessano di essere applicabili sei mesi dopo il ricevimento della notifica dell’intenzione di non rinnovare l’Accordo di cui al paragrafo 2 o alla denuncia di cui al paragrafo 3.
 
-–
+Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove, in duplice copia in lingua danese, finlandese, francese, greca, inglese, italiana, olandese, portoghese, spagnola, svedese e tedesca, ciascun testo facente ugualmente fede.
 
-Accordo sul commercio di prodotti agricoli10;
+| Per la<br>Confederazione svizzera: Pascal Couchepin<br>Joseph Deiss | Per<br>l’Unione europea: Joschka Fischer<br>Hans van den Broek |
+|---|---|
 
-–
+# Elenco degli allegati
 
-Accordo sul riconoscimento reciproco in materia di valutazione della conformità11;
+*Allegato 1*articolo 5, paragrafo 2; articolo 6; articolo 7, paragrafo 1; articolo 24, paragrafo 1; articolo 25, paragrafo 5 e articolo 27, paragrafo 2:
 
-–
+Disposizioni applicabili
 
-Accordo su alcuni aspetti degli appalti pubblici12;
+*Allegato 2*articolo 8, paragrafo 5:
 
-–
+Modalità di applicazione delle tariffe di cui all’articolo 8
 
-Accordo sulla cooperazione scientifica e tecnologica13.
+*Allegato 3*articolo 9, paragrafo 1:
 
-2. Il presente Accordo è concluso per un periodo iniziale di sette anni ed è rinnovato
-a tempo indeterminato tranne se la Comunità o la Svizzera notificano all’altra parte
-contraente la propria intenzione contraria, prima della scadenza del periodo iniziale.
-In caso di notifica, si applicano le disposizioni del paragrafo 4.
-3. La Comunità o la Svizzera possono denunciare il presente Accordo notificando
-tale decisione all’altra parte contraente. In caso di notifica si applicano le disposizioni del paragrafo 4.
+Modello di licenza per il trasporto internazionale di merci su strada
 
-8
-9
-10
-11
-12
-13
+*Allegato 4*articolo 9, paragrafo 3:
 
-RS 0.142.112.681
-RS 0.748.127.192.68
-RS 0.916.026.81
-RS 0.946.526.81
-RS 0.172.052.68
-RS 0.420.513.1
+Elenco dei trasporti esonerati da ogni regime di licenza o autorizzazione
 
-25
+*Allegato 5*articoli 12 e 13:
 
-0.740.72
+Elenco dei diritti esistenti, derivanti dagli accordi bilaterali in vigore
 
-Ordinamento generale e trasporto combinato
+*Allegato 6*articolo 15, paragrafo 2:
 
-4. I sette accordi menzionati al paragrafo 1 cessano di essere applicabili sei mesi
-dopo il ricevimento della notifica dell’intenzione di non rinnovare l’Accordo di cui
-al paragrafo 2 o alla denuncia di cui al paragrafo 3.
-Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove, in duplice
-copia in lingua danese, finlandese, francese, greca, inglese, italiana, olandese, portoghese, spagnola, svedese e tedesca, ciascun testo facente ugualmente fede.
+Esenzioni dal limite di peso e dal divieto di circolare la notte e la domenica
 
-Per la
-Confederazione svizzera:
+*Allegato 7*articoli 17, 18 e 21:
 
-Per
-l’Unione europea:
+Servizi di trasporto internazionale di viaggiatori e procedure relative alle autorizzazioni
 
-Pascal Couchepin
-Joseph Deiss
+*Allegato 8*articoli 19 e 20:
 
-Joschka Fischer
-Hans van den Broek
+Elenco dei diritti esistenti, derivanti dagli accordi bilaterali in vigore
 
-26
+*Allegato 9*articolo 36:
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+Parametri di qualità dei servizi di trasporto ferroviario e combinato
 
-0.740.72
+*Allegato 10*articolo 40, paragrafo 1:
 
-Elenco degli allegati
+Modalità di applicazione delle tariffe di cui all’articolo 40.
+
 Allegato 1
 
-articolo 5, paragrafo 2; articolo 6; articolo 7, paragrafo 1; articolo 24, paragrafo 1; articolo 25, paragrafo 5 e articolo 27, paragrafo 2:
-Disposizioni applicabili
+# Disposizioni applicabili
+
+Conformemente all’articolo 52, paragrafo 6, del presente Accordo la Svizzera applica disposizioni legali equivalenti alle disposizioni menzionate di seguito:
+
+Disposizioni pertinenti del diritto dell’Unione europea
+
+## Sezione 1: Accesso alla professione
+
+Direttiva 2006/1/CE del Parlamento europeo e del Consiglio, del 18 gennaio 2006, relativa all’utilizzazione di veicoli noleggiati senza conducente per il trasporto di merci su strada (versione codificata) (GU L 33 del 4.2.2006, pag. 82).
+
+Regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che stabilisce norme comuni sulle condizioni da rispettare per esercitare l’attività di trasportatore su strada e abroga la direttiva 96/26/CE del Consiglio (GU L 300 del 14.11.2009, pag. 51), modificato da ultimo dal regolamento (UE) n. 517/2013 del Consiglio, del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
+
+Regolamento (CE) n. 1072/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale del trasporto di merci su strada (GU L 300 del 14.11.2009, pag. 72), modificato da ultimo dal regolamento (UE) n. 517/2013, del Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
+
+Ai fini del presente Accordo:
+
+- a) l’Unione europea e la Confederazione Svizzera esentano i cittadini della Confederazione Svizzera, degli Stati membri dell’Unione europea e degli Stati membri dello Spazio economico europeo dall’obbligo di essere muniti dell’attestato di conducente;
+- b) la Confederazione Svizzera potrà esentare i cittadini di altri Stati, diversi da quelli menzionati alla lettera a), dall’obbligo di essere muniti dell’attestato di conducente solo previa consultazione e con accordo dell’Unione europea;
+- c) le disposizioni del capo III del regolamento (CE) n. 1072/2009 (relative al cabotaggio) non si applicano.
+
+Regolamento (CE) n. 1073/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale dei servizi di trasporto effettuati con autobus e che modifica il regolamento (CE) n. 561/2006 (GU L 300 del 14.11.2009, pag. 88), modificato da ultimo dal regolamento (UE) n. 517/2013 del Consiglio, del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
+
+Ai fini del presente Accordo, le disposizioni del capo V del regolamento (CE) n. 1073/2009 (relative al cabotaggio) non si applicano.
+
+Decisione 2009/992/UE della Commissione, del 17 dicembre 2009, sui requisiti minimi relativi ai dati da inserire nel registro elettronico nazionale delle imprese di trasporto su strada (GU L 339 del 22.12.2009, pag. 36).
+
+Regolamento (UE) n. 1213/2010 della Commissione, del 16 dicembre 2010, che stabilisce norme comuni sull’interconnessione dei registri elettronici nazionali delle imprese di trasporto su strada (GU L 335 del 18.12.2010, pag. 21).
+
+Regolamento (UE) n. 361/2014 della Commissione, del 9 aprile 2014, recante modalità di esecuzione del regolamento (CE) n. 1073/2009 con riguardo ai documenti per il trasporto internazionale di passeggeri mediante autobus e che abroga il regolamento (CE) n. 2121/98 della Commissione (GU L 107 del 10.4.2014, pag. 39).
+
+Regolamento (UE) 2016/403 della Commissione, del 18 marzo 2016, che integra il regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio per quanto riguarda la classificazione di infrazioni gravi alle norme dell’Unione che possono portare alla perdita dell’onorabilità del trasportatore su strada e che modifica l’allegato III della direttiva 2006/22/CE del Parlamento europeo e del Consiglio (GU L 74 del 19.3.2016, pag. 8).
+
+## Sezione 2: Norme sociali
+
+Direttiva 2002/15/CE del Parlamento europeo e del Consiglio, dell’11 marzo 2002, concernente l’organizzazione dell’orario di lavoro delle persone che effettuano operazioni mobili di autotrasporto (GU L 80 del 23.3.2002, pag. 35).
+
+Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003, sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE) n. 3820/85 del Consiglio e la direttiva 91/439/CEE del Consiglio e che abroga la direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4).
+
+Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del 15 marzo 2006, relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore dei trasporti su strada e che modifica i regolamenti del Consiglio (CEE) n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento (CEE) n. 3820/85 del Consiglio (GU L 102 dell’11.4.2006, pag. 1), modificato da ultimo dal regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio del 4 febbraio 2014 (GU L 60 del 28.2.2014, pag. 1).
+
+Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006, sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE) n. 3821/85 del Consiglio relativi a disposizioni in materia sociale nel settore dei trasporti su strada e che abroga la direttiva 88/599/CEE del Consiglio (GU L 102 dell’11.4.2006, pag. 35), modificata da ultimo dal regolamento (UE) 2016/403 della Commissione del 18 marzo 2016 (GU L 74 del 19.3.2016, pag. 8).
+
+Regolamento (UE) n. 581/2010 della Commissione, del 1° luglio 2010, sui periodi massimi per il trasferimento dei dati pertinenti dalle unità elettroniche di bordo e dalle carte del conducente (GU L 168 del 2.7.2010, pag. 16).
+
+Regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio, del 4 febbraio 2014, relativo ai tachigrafi nel settore dei trasporti su strada, che abroga il regolamento (CEE) n. 3821/85 del Consiglio relativo all’apparecchio di controllo nel settore dei trasporti su strada e modifica il regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore dei trasporti su strada (GU L 60 del 28.2.2014, pag. 1).
+
+Regolamento di esecuzione (UE) 2016/68 della Commissione, del 21 gennaio 2016, relativo alle procedure comuni e alle specifiche necessarie per interconnettere i registri elettronici delle carte del conducente (GU L 15 del 22.1.2016, pag. 51), modificato dal regolamento di esecuzione (UE) 2017/1503 della Commissione, del 25 agosto 2017 (GU L 221 del 26.8.2017, pag. 10).
+
+Regolamento di esecuzione (UE) 2016/799 della Commissione, del 18 marzo 2016, che applica il regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio recante le prescrizioni per la costruzione, il collaudo, il montaggio, il funzionamento e la riparazione dei tachigrafi e dei loro componenti (GU L 139 del 26.5.2016, pag. 1), modificato dal regolamento di esecuzione (UE) 2018/502 della Commissione, del 28 febbraio 2018 (GU L 85 del 28.3.2018, pag. 1).
+
+Regolamento di esecuzione (UE) 2017/548 della Commissione, del 23 marzo 2017, che stabilisce un modulo standard per la giustificazione scritta relativa alla rimozione o alla rottura del sigillo del tachigrafo (GU L 79 del 24.3.2017, pag. 1).
+
+Decisione di esecuzione (UE) 2017/1013 della Commissione, del 30 marzo 2017, che stabilisce il formulario tipo per le relazioni di cui all’articolo 17 del regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio (GU L 153 del 16.6.2017, pag. 28).
+
+## Sezione 3: Norme tecniche
+
+Veicoli a motore
+
+Direttiva 70/157/CEE del Consiglio, del 6 febbraio 1970, concernente il ravvicinamento delle legislazioni degli Stati membri relative al livello sonoro ammissibile e al dispositivo di scappamento dei veicoli a motore (GU L 42 del 23.2.1970, pag. 16), modificata da ultimo dalla direttiva 2007/34/CE della Commissione, del 14 giugno 2007 (GU L 155 del 15.6.2007, pag. 49).
+
+Direttiva 88/77/CEE del Consiglio, del 3 dicembre 1987, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da prendere contro l’emissione di inquinanti gassosi e di particolato prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli e contro l’emissione di inquinanti gassosi prodotti dai motori ad accensione comandata alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione di veicoli (GU L 36 del 9.2.1988, pag. 33), modificata da ultimo dalla direttiva 2001/27/CE della Commissione, del 10 aprile 2001 (GU L 107 del 18.4.2001, pag. 10).
+
+Direttiva 91/671/CEE del Consiglio, del 16 dicembre 1991, per il ravvicinamento delle legislazioni degli Stati membri relative all’uso obbligatorio delle cinture di sicurezza sugli autoveicoli di peso inferiore a 3,5 tonnellate (GU L 373 del 31.12.1991, pag. 26), modificata da ultimo dalla direttiva di esecuzione 2014/37/UE della Commissione, del 27 febbraio 2014 (GU L 59 del 28.2.2014, pag. 32).
+
+Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il montaggio e l’impiego di limitatori di velocità per talune categorie di autoveicoli nella Comunità (GU L 57 del 2.3.1992, pag. 27), modificata dalla direttiva 2002/85/CE del Parlamento europeo e del Consiglio, del 5 novembre 2002 (GU L 327 del 4.12.2002, pag. 8).
+
+Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59), modificata da ultimo dalla direttiva 2002/7/CE del Parlamento europeo e del Consiglio, del 18 febbraio 2002 (GU L 67 del 9.3.2002, pag. 47).
+
+Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998, relativo al riconoscimento intracomunitario del segno distintivo dello Stato membro di immatricolazione dei veicoli a motore e dei loro rimorchi (GU L 299 del 10.11.1998, pag. 1).
+
+Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giugno 2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1), modificata da ultimo dalla direttiva 2010/47/UE della Commissione, del 5 luglio 2010 (GU L 173 dell’8.7.2010, pag. 33).
+
+Direttiva 2005/55/CE del Parlamento europeo e del Consiglio, del 28 settembre 2005, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da prendere contro l’emissione di inquinanti gassosi e di particolato prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli e contro l’emissione di inquinanti gassosi prodotti dai motori ad accensione comandata alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione di veicoli (GU L 275 del 20.10.2005, pag. 1), modificata da ultimo dalla direttiva 2008/74/CE della Commissione, del 18 luglio 2008 (GU L 192 del 19.7.2008, pag. 51).
+
+Regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio, del 18 giugno 2009, relativo all’omologazione dei veicoli a motore e dei motori riguardo alle emissioni dei veicoli pesanti (euro VI) e all’accesso alle informazioni relative alla riparazione e alla manutenzione del veicolo e che modifica il regolamento (CE) n. 715/2007 e la direttiva 2007/46/CE e che abroga le direttive 80/1269/CEE, 2005/55/CE e 2005/78/CE (GU L 188 del 18.7.2009, pag. 1), modificato da ultimo dal regolamento (UE) n. 133/2014 della Commissione, del 31 gennaio 2014 (GU L 47 del 18.2.2014, pag. 1).
+
+Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati (GU L 200 del 31.7.2009, pag. 1), modificato da ultimo dal regolamento (UE) 2016/1004 della Commissione, del 22 giugno 2016 (GU L 165 del 23.6.2016, pag. 1).
+
+Regolamento (UE) n. 582/2011 della Commissione, del 25 maggio 2011, recante attuazione e modifica del regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio per quanto riguarda le emissioni dei veicoli pesanti (Euro VI) e recante modifica degli allegati I e III della direttiva 2007/46/CE del Parlamento europeo e del Consiglio (GU L 167 del 25.6.2011, pag. 1), modificato da ultimo dal regolamento (UE) n. 627/2014 della Commissione, del 12 giugno 2014 (GU L 174 del 13.6.2014, pag. 28).
+
+Direttiva 2014/45/UE del Parlamento europeo e del Consiglio, del 3 aprile 2014, relativa ai controlli tecnici periodici dei veicoli a motore e dei loro rimorchi e recante abrogazione della direttiva 2009/40/CE (GU L 127 del 29.4.2014, pag. 51).
+
+Regolamento (UE) n. 540/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, relativo al livello sonoro dei veicoli a motore e i dispositivi silenziatori di sostituzione, che modifica la direttiva 2007/46/CE e che abroga la direttiva 70/157/CEE (GU L 158 del 27.5.2014, pag. 131), modificato dal regolamento delegato (UE) 2017/1576 della Commissione, del 26 giugno 2017 (GU L 239 del 19.9.2017, pag. 3).
+
+Trasporto di merci pericolose
+
+Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva 2008/54/CE del Parlamento europeo e del Consiglio, del 17 giugno 2008 (GU L 162 del 21.6.2008, pag. 11).
+
+Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del 24 settembre 2008, relativa al trasporto interno di merci pericolose (GU L 260 del 30.9.2008, pag. 13), modificata da ultimo dalla direttiva (UE) 2018/1846 della Commissione, del 23 novembre 2018 (GU L 299 del 26.11.2018, pag. 58).
+
+Ai fini del presente Accordo, in Svizzera si applicano le seguenti deroghe alla direttiva 2008/68/CE:
+
+### 1. Trasporto su strada
+
+Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera a), della direttiva 2008/68/CE:
+
+RO-a-CH-1
+
+Oggetto: trasporti di combustibile diesel e gasolio per riscaldamento (numero ONU 1202) in contenitori cisterna.
+
+Riferimento all’allegato I capo I.1 di detta direttiva: 1.1.3.6 e 6.8
+
+Contenuto dell’allegato della direttiva: esenzioni relative alle quantità trasportate per unità di trasporto, prescrizioni relative alla costruzione di cisterne.
+
+Contenuto della legislazione nazionale: i contenitori cisterna non costruiti conformemente alle disposizioni del punto 6.8 ma secondo la legislazione nazionale, di capacità pari o inferiore a 1210 litri e utilizzati per il trasporto di gasolio per riscaldamento o combustibile diesel con numero ONU 1202, possono beneficiare delle esenzioni stabilite al punto 1.1.3.6 dell’ADR.
+
+Riferimento iniziale alla legislazione nazionale: appendice 1 punto 1.1.3.6.3 lettera b) e punto 6.14 dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR; RS *741.621*).
+
+Data di scadenza: 1° gennaio 2023.
+
+RO-a-CH-2
+
+Oggetto: esenzione dall’obbligo di detenere un documento di trasporto per determinate quantità di merci pericolose come specificato al punto 1.1.3.6.
+
+Riferimento all’allegato I, capo I.1 di detta direttiva: punti 1.1.3.6 e 5.4.1.
+
+Contenuto dell’allegato della direttiva: obbligo di essere muniti di un documento di trasporto.
+
+Contenuto della legislazione nazionale: il trasporto di container vuoti e non puliti appartenenti alla categoria di trasporto 4 e di bombole per gas, piene o vuote, per gli apparecchi di respirazione utilizzate dai servizi di emergenza e come attrezzature subacquee, in quantità non superiori ai limiti stabiliti al punto 1.1.3.6, non è soggetto all’obbligo di essere muniti di un documento di trasporto di cui al punto 5.4.1.
+
+Riferimento iniziale alla legislazione nazionale: appendice 1 punto 1.1.3.6.3 lettera c) dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR; RS *741.621*).
+
+Data di scadenza: 1° gennaio 2023.
+
+RO-a-CH-3
+
+Oggetto: trasporti di cisterne vuote non pulite da parte delle imprese di revisione degli impianti di deposito di liquidi nocivi alle acque.
+
+Riferimento all’allegato I, capo I.1 di detta direttiva: punti 6.5, 6.8, 8.2 e 9.
+
+Contenuto dell’allegato della direttiva: costruzione, equipaggiamento e ispezione delle cisterne e dei veicoli; formazione del conducente.
+
+Contenuto della legislazione nazionale: veicoli e cisterne/container vuoti non puliti utilizzati dalle imprese di revisione degli impianti di deposito di liquidi nocivi alle acque, utilizzati per contenere liquidi mentre le cisterne fisse sono sottoposte a interventi di revisione, non sono soggetti agli obblighi di costruzione, equipaggiamento e ispezione né agli obblighi in materia di etichettatura e marcatura con pannello arancione previsti dall’ADR. Sono soggetti a disposizioni speciali in materia di etichettatura e identificazione e non è obbligatorio che il conducente abbia seguito la formazione di cui al punto 8.2.
+
+Riferimento iniziale alla legislazione nazionale: appendice 1, punto 1.1.3.6.3.10 dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR; RS *741.621*).
+
+Data di scadenza: 1° gennaio 2023.
+
+Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera b), punto i), della direttiva 2008/68/CE:
+
+RO-bi-CH-1
+
+Oggetto: trasporto di rifiuti domestici contenenti merci pericolose a impianti per lo smaltimento dei rifiuti.
+
+Riferimento all’allegato I, capo I.1. di detta direttiva: punti 2, 4.1.10, 5.2 e 5.4.
+
+Contenuto dell’allegato della direttiva: classificazione, imballaggio combinato, marcatura ed etichettatura, documentazione.
+
+Contenuto della legislazione nazionale: le norme contengono disposizioni relative alla classificazione semplificata di rifiuti domestici contenenti merci pericolose (rifiuti domestici), svolta da un esperto riconosciuto dall’autorità competente, all’uso di recipienti per la raccolta adeguati e alla formazione del conducente. I rifiuti domestici che non possono essere classificati dall’esperto possono essere trasportati presso un centro di trattamento in piccole quantità identificate per imballaggio e per unità di trasporto.
+
+Riferimento iniziale alla legislazione nazionale: appendice 1 punto 1.1.3.7 del 29 novembre 2002 dell’ordinanza concernente il trasporto di merci pericolose su strada (SDR; RS *741.621*).
+
+Osservazioni: queste norme si applicano solo al trasporto di rifiuti domestici contenenti merci pericolose tra i siti pubblici per il trattamento e gli impianti per lo smaltimento dei rifiuti.
+
+Data di scadenza: 1° gennaio 2023.
+
+RO-bi-CH-2
+
+Oggetto: trasporto per la restituzione di fuochi d’artificio.
+
+Riferimento all’allegato I, capo I.1 di detta direttiva: punti 2.1.2 e 5.4
+
+Contenuto dell’allegato della direttiva: classificazione e documentazione.
+
+Contenuto della legislazione nazionale: allo scopo di facilitare il trasporto per la restituzione di fuochi d’artificio con numeri ONU 0335, 0336 e 0337 dai dettaglianti ai fornitori, sono previste esenzioni relative all’indicazione della massa netta e della classificazione del prodotto sul documento di trasporto.
+
+Riferimento iniziale alla legislazione nazionale: appendice 1 punto 1.1.3.8 dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR; RS *741.621*).
+
+Osservazioni: il controllo dettagliato del contenuto esatto di ogni elemento invenduto in ogni confezione è praticamente impossibile per i prodotti destinati alla vendita al dettaglio.
+
+Data di scadenza: 1° gennaio 2023.
+
+RO-bi-CH-3
+
+Oggetto: certificato di formazione ADR per i viaggi compiuti al fine di trasportare veicoli guasti, i viaggi relativi a riparazioni, i viaggi effettuati per esaminare veicoli cisterna/cisterne e i viaggi compiuti su veicoli cisterna da esperti responsabili dell’esame del veicolo in questione.
+
+Riferimento all’allegato I, capo I.1 di detta direttiva: punto 8.2.1.
+
+Contenuto dell’allegato della direttiva: i conducenti dei veicoli devono seguire appositi corsi di formazione.
+
+Contenuto della legislazione nazionale: i corsi e i certificati di formazione ADR non sono richiesti nel caso di viaggi compiuti per trasportare veicoli guasti o per eseguire prove relative alle riparazioni, viaggi effettuati su veicoli cisterna per esaminare il veicolo o la sua cisterna e viaggi compiuti da esperti responsabili dell’esame del veicolo cisterna.
+
+Riferimento iniziale alla legislazione nazionale: istruzioni del 30 settembre 2008 del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) sul trasporto su strada di merci pericolose.
+
+Osservazioni: in alcuni casi i veicoli guasti o sottoposti a riparazioni e i veicoli cisterna che vengono preparati per un’ispezione tecnica o sottoposti a controlli durante tale ispezione contengono ancora merci pericolose.
+
+Continuano ad applicarsi le disposizioni di cui ai punti 1.3 e 8.2.3.
+
+Data di scadenza: 1° gennaio 2023.
+
+### 2. Trasporto per ferrovia
+
+Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera a), della direttiva 2008/68/CE, del 24 settembre 2008, relativa al trasporto interno di merci pericolose:
+
+RA-a-CH-1
+
+Oggetto: trasporti di combustibile diesel e gasolio per riscaldamento con numero ONU 1202 in contenitori cisterna.
+
+Riferimento all’allegato II, capo II.1 di detta direttiva: punto 6.8.
+
+Contenuto dell’allegato della direttiva: prescrizioni relative alla costruzione di cisterne.
+
+Contenuto della legislazione nazionale: sono autorizzati i contenitori cisterna non costruiti conformemente alle disposizioni del punto 6.8 ma secondo la legislazione nazionale, di capacità pari o inferiore a 1210 litri e utilizzati per il trasporto di gasolio per riscaldamento o combustibile diesel con numero ONU 1202.
+
+Riferimento iniziale alla legislazione nazionale: allegato all’ordinanza del DATEC del 3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD, RS *742.401.6*) e appendice 1 punto 6.14 dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR, RS *741.621*).
+
+Data di scadenza: 1° gennaio 2023.
+
+RA-a-CH-2
+
+Oggetto: documento di trasporto.
+
+Riferimento all’allegato I capo II.1. di detta direttiva: punto 5.4.1.1.1.
+
+Contenuto dell’allegato della direttiva: informazioni generali richieste nel documento di trasporto.
+
+Contenuto della legislazione nazionale: si può usare un termine collettivo nel documento di trasporto se un elenco contenente le informazioni obbligatorie come stabilito sopra accompagna detto documento di trasporto.
+
+Riferimento iniziale alla legislazione nazionale: allegato dell’ordinanza del DATEC del 3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD, RS *742.401.6*).
+
+Data di scadenza: 1° gennaio 2023.
+
+Direttiva 2010/35/UE del Parlamento europeo e del Consiglio, del 16 giugno 2010, in materia di attrezzature a pressione trasportabili e che abroga le direttive del Consiglio 76/767/CEE, 84/525/CEE, 84/526/CEE, 84/527/CEE e 1999/36/CE (GU L 165 del 30.6.2010, pag. 1).
+
+## Sezione 4: Diritti di accesso e di transito ferroviario
+
+Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
+
+Direttiva 95/18/CE del Consiglio, del 19 giugno 1995, relativa alle licenze delle imprese ferroviarie (GU L 143 del 27.6.1995, pag. 70).
+
+Direttiva 95/19/CE del Consiglio, del 19 giugno 1995, riguardante la ripartizione delle capacità di infrastruttura ferroviaria e la riscossione dei diritti per l’utilizzo dell’infrastruttura (GU L 143 del 27.6.1995, pag. 75).
+
+Direttiva 2004/49/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativa alla sicurezza delle ferrovie comunitarie e recante modifica della direttiva 95/18/CE del Consiglio relativa alle licenze delle imprese ferroviarie e della direttiva 2001/14/CE relativa alla ripartizione della capacità di infrastruttura ferroviaria, all’imposizione dei diritti per l’utilizzo dell’infrastruttura ferroviaria e alla certificazione di sicurezza (direttiva sulla sicurezza delle ferrovie) (GU L 164 del 30.4.2004, pag. 44), modificata da ultimo dalla direttiva 2014/88/UE della Commissione, del 9 luglio 2014 (GU L 201 del 10.7.2014, pag. 9).
+
+Direttiva 2007/59/CE del Parlamento europeo e del Consiglio, del 23 ottobre 2007, relativa alla certificazione dei macchinisti addetti alla guida di locomotori e treni sul sistema ferroviario della Comunità (GU L 315 del 3.12.2007, pag. 51), modificata da ultimo dalla direttiva (UE) 2016/882 della Commissione, del 1° giugno 2016 (GU L 146 del 3.6.2016, pag. 22)[^14].
+
+Regolamento (CE) n. 653/2007 della Commissione, del 13 giugno 2007, sull’uso di un formato europeo comune per i certificati di sicurezza e i relativi modelli di domanda conformemente all’articolo 10 della direttiva 2004/49/CE del Parlamento europeo e del Consiglio e sulla validità dei certificati di sicurezza rilasciati nell’ambito della direttiva 2001/14/CE del Parlamento europeo e del Consiglio (GU L 153 del 14.6.2007, pag. 9), modificato dal regolamento (UE) n. 445/2011 della Commissione, del 10 maggio 2011 (GU L 122 dell’11.5.2011, pag. 22).
+
+Decisione 2007/756/CE della Commissione, del 9 novembre 2007, che adotta una specifica comune per il registro di immatricolazione nazionale di cui all’articolo 14, paragrafi 4 e 5, delle direttive 96/48/CE e 2001/16/CE (GU L 305 del 23.11.2007, pag. 30), modificata dalla decisione 2011/107/UE della Commissione, del 10 febbraio 2011 (GU L 43 del 17.2.2011, pag. 33).
+
+Direttiva 2008/57/CE del Parlamento europeo e del Consiglio, del 17 giugno 2008, relativa all’interoperabilità del sistema ferroviario comunitario (rifusione) (GU L 191 del 18.7.2008, pag. 1), modificata da ultimo dalla direttiva 2014/38/UE della Commissione, del 10 marzo 2014 (GU L 70 dell’11.3.2014, pag. 20).
+
+Decisione 2009/965/CE della Commissione, del 30 novembre 2009, riguardante il documento di riferimento di cui all’articolo 27 paragrafo 4 della direttiva 2008/57/CE del Parlamento europeo e del Consiglio relativa all’interoperabilità del sistema ferroviario comunitario (GU L 341 del 22.12.2009, pag. 1), modificata dalla decisione di esecuzione (UE) 2015/2299 della Commissione, del 17 novembre 2015 (GU L 324 del 10.12.2015, pag. 15).
+
+Regolamento (UE) n. 36/2010 della Commissione, del 3 dicembre 2009, relativo ai modelli comunitari di licenza di conduzione treni, certificato complementare, copia autenticata del certificato complementare e i moduli di domanda di licenza di conduzione treni, a norma della direttiva 2007/59/CE del Parlamento europeo e del Consiglio (GU L 13 del 19.1.2010, pag. 1).
+
+Decisione 2010/713/UE della Commissione, del 9 novembre 2010, concernente i moduli per le procedure di valutazione della conformità, dell’idoneità all’impiego e della verifica CE da utilizzare per le specifiche tecniche di interoperabilità adottate nell’ambito della direttiva 2008/57/CE del Parlamento europeo e del Consiglio (GU L 319 del 4.12.2010, pag. 1).
+
+Regolamento (UE) n. 1158/2010 della Commissione, del 9 dicembre 2010, relativo a un metodo di sicurezza comune per valutare la conformità ai requisiti di ottenimento di certificati di sicurezza della rete ferroviaria (GU L 326 del 10.12.2010, pag. 11).
+
+Regolamento (UE) n. 1169/2010 della Commissione, del 10 dicembre 2010, concernente un metodo di sicurezza comune per la valutazione della conformità ai requisiti per ottenere un’autorizzazione di sicurezza per l’infrastruttura ferroviaria (GU L 327 dell’11.12.2010, pag. 13).
+
+Regolamento (UE) n. 201/2011 della Commissione, del 1° marzo 2011, relativo al modello di dichiarazione di conformità a un tipo autorizzato di veicolo ferroviario (GU L 57 del 2.3.2011, pag. 8).
+
+Decisione 2011/275/UE della Commissione, del 26 aprile 2011, relativa a una specifica tecnica di interoperabilità per il sottosistema «infrastruttura» del sistema ferroviario transeuropeo convenzionale (GU L 126 del 14.5.2011, pag. 53), modificata dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012 (GU L 217 del 14.8.2012, pag. 20).
+
+Regolamento (UE) n. 445/2011 della Commissione, del 10 maggio 2011, relativo ad un sistema di certificazione dei soggetti responsabili della manutenzione di carri merci e che modifica il regolamento (CE) n. 653/2007 (GU L 122 dell’11.5.2011, pag. 22).
+
+Regolamento (UE) n. 454/2011 della Commissione, del 5 maggio 2011, relativo alle specifiche tecniche di interoperabilità per il sottosistema «applicazioni telematiche per i passeggeri» del sistema ferroviario transeuropeo (GU L 123 del 12.5.2011, pag. 11), modificato da ultimo dal regolamento di esecuzione (UE) 2019/775 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 103).
+
+Decisione di esecuzione 2011/665/UE della Commissione, del 4 ottobre 2011, relativa al registro europeo dei tipi di veicoli ferroviari autorizzati (GU L 264 dell’8.10.2011, pag. 32).
+
+Decisione 2011/765/UE della Commissione, del 22 novembre 2011, relativa ai criteri per il riconoscimento dei centri di formazione coinvolti nella formazione dei macchinisti addetti alla guida di locomotori e treni, nonché ai criteri per il riconoscimento degli esaminatori dei macchinisti e ai criteri per l’organizzazione degli esami a norma della direttiva 2007/59/CE del Parlamento europeo e del Consiglio (GU L 314 del 29.11.2011, pag. 36).
+
+Decisione 2012/88/UE della Commissione, del 25 gennaio 2012, relativa alla specifica tecnica di interoperabilità per i sottosistemi «controllo-comando e segnalamento» del sistema ferroviario transeuropeo (GU L 51 del 23.2.2012, pag. 1), modificata da ultimo dalla decisione (UE) 2015/14 della Commissione, del 5 gennaio 2015 (GU L 3 del 7.1.2015, pag. 44).
+
+Decisione 2012/757/UE della Commissione, del 14 novembre 2012, relativa alla specifica tecnica di interoperabilità per il sottosistema «esercizio e gestione del traffico» del sistema ferroviario nell’Unione europea e che modifica la decisione 2007/756/CE (GU L 345 del 15.12.2012, pag. 1), modificata dalla decisione 2013/710/UE della Commissione, del 2 dicembre 2013 (GU L 323 del 4.12.2013, pag. 35); in Svizzera si applicano le seguenti norme nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
+
+- – CH-TSI OPE-001: Processi legati all’esercizio ferroviario: registrazione della comunicazione verbale (ITF-GI) (norma potenzialmente incompatibile con la decisione 2012/757/UE, da verificare entro il 31 dicembre 2020);
+- – CH-TSI OPE-002: Processi legati all’esercizio ferroviario: metodologia per le comunicazioni (norma potenzialmente incompatibile con la decisione 2012/757/UE, da verificare entro il 31 dicembre 2020);
+- – CH-TSI OPE-003: Processi legati all’esercizio ferroviario: lingua da utilizzare nell’esercizio (norma potenzialmente incompatibile con la decisione 2012/757/UE, da verificare entro il 31 dicembre 2020);
+- – CH-TSI OPE-004: Processi legati all’esercizio ferroviario: chiamata d’emergenza (norma potenzialmente incompatibile con la decisione 2012/757/UE, da verificare entro il 31 dicembre 2020).
+
+Regolamento (UE) n. 1078/2012 della Commissione, del 16 novembre 2012, relativo a un metodo di sicurezza comune per il monitoraggio che devono applicare le imprese ferroviarie, i gestori dell’infrastruttura che hanno ottenuto un certificato di sicurezza o un’autorizzazione di sicurezza e i soggetti responsabili della manutenzione (GU L 320 del 17.11.2012, pag. 8).
+
+Regolamento (UE) n. 321/2013 della Commissione, del 13 marzo 2013, relativo alla specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – carri merci» del sistema ferroviario nell’Unione europea e che abroga la decisione 2006/861/CE della Commissione (GU L 104 del 12.4.2013, pag. 1), modificato da ultimo dal regolamento (UE) 2015/924 della Commissione, dell’8 giugno 2015 (GU L 150 del 17.6.2015, pag. 10).
+
+Regolamento di esecuzione (UE) n. 402/2013 della Commissione, del 30 aprile 2013, relativo al metodo comune di sicurezza per la determinazione e valutazione dei rischi e che abroga il regolamento (CE) n. 352/2009 (GU L 121 del 3.5.2013, pag. 8), modificato dal regolamento di esecuzione (UE) 2015/1136 della Commissione, del 13 luglio 2015 (GU L 185 del 14.7.2015, pag. 6).
+
+Decisione di esecuzione 2014/880/UE della Commissione, del 26 novembre 2014, concernente le specifiche comuni del registro dell’infrastruttura ferroviaria e che abroga la decisione di esecuzione 2011/633/UE (GU L 356 del 12.12.2014, pag. 489).
+
+Regolamento (UE) n. 1300/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per l’accessibilità del sistema ferroviario dell’Unione per le persone con disabilità e le persone a mobilità ridotta (GU L 356 del 12.12.2014, pag. 1), modificato da ultimo dal regolamento di esecuzione (UE) 2019/772 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 1).
+
+Regolamento (UE) n. 1301/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per il sottosistema «energia» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 179), modificato da ultimo dal regolamento di esecuzione (UE) 2018/868 della Commissione, del 13 giugno 2018 (GU L 149 del 14.6.2018, pag. 16).
+
+Regolamento (UE) n. 1302/2014 della Commissione, del 18 novembre 2014, relativo a una specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – Locomotive e materiale rotabile per il trasporto di passeggeri» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 228), modificato da ultimo dal regolamento di esecuzione (UE) 2018/868 della Commissione, del 13 giugno 2018 (GU L 149 del 14.6.2018, pag. 16); in Svizzera si applicano le seguenti disposizioni nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
+
+- – CH-TSI LOC&PAS-001: Larghezza dell’archetto del pantografo;
+- – CH-TSI LOC&PAS-002: Tracciato degli scambi stretto / prove per la circolazione sugli scambi;
+- – CH-TSI LOC&PAS-003: Raggi di curvatura stretti r < 250 m;
+- – CH-TSI LOC&PAS-004: Sforzo di spostamento del binario;
+- – CH-TSI LOC&PAS 005: Difetto di sopraelevazione;
+- – CH-TSI LOC&PAS-006: Approvazione di veicoli con tecnica d’inclinazione secondo la categoria N;
+- – CH-TSI LOC&PAS-007: Ungibordini;
+- – CH-TSI LOC&PAS-009: Emissioni dei gas di scarico dei veicoli termici (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
+- – CH-TSI LOC&PAS-010: Segnale d’allarme ottico in testa al treno: 3 luci rosse;
+- – CH-TSI LOC&PAS-011: Limitazione della potenza di trazione;
+- – CH-TSI LOC&PAS-012: Ammettenza;
+- – CH-TSI LOC&PAS 013: Interazione pantografo/linea di contatto;
+- – CH-TSI LOC&PAS-014: Compatibilità con dispositivi d’annuncio di binario libero;
+- – CH-TSI LOC&PAS-017: Sagoma - in generale;
+- – CH-TSI LOC&PAS-018: Raggio minimo di curvature;
+- – CH-TSI LOC&PAS-019: Il «non leading input signal» (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
+- – CH-TSI LOC&PAS-020: Il «sleeping input signal» in comando multiplo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
+- – CH-TSI LOC&PAS-022: Richiamo della frenatura imposta (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
+- – CH-TSI LOC&PAS-025: Azionamento impedito per la separazione dell’equipaggiamento ETCS di bordo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
+- – CH-TSI LOC&PAS-026: Divieto di SIGNUM/ZUB su veicoli con ERTMS/ETCS Baseline 3
+- – CH-TSI LOC&PAS-027: Radiotelecomando manuale nel servizio di manovra (regime d’esercizio «Shunting») (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
+- – CH-TSI LOC&PAS-028: Sagoma, zona delle porte;
+- – CH-TSI LOC&PAS-029: Sicurezza contro il deragliamento Y/Q;
+- – CH-TSI LOC&PAS-030: Impiego di sistemi di frenatura che non generano forze di aderenza;
+- – CH-TSI LOC&PAS-031: Disinserimento sicuro della trazione (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
+- – CH-TSI LOC&PAS-035: Sufficienti prestazioni di frenatura in caso di frenatura imposta (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
+- – CH-TSI LOC&PAS-037: ETCS Service Brake (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020).
+
+Regolamento (UE) n. 1303/2014 della Commissione, del 18 novembre 2014, relativo alla specifica tecnica di interoperabilità concernente la «sicurezza nelle gallerie ferroviarie» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 394).
+
+Regolamento (UE) n. 1304/2014 della Commissione, del 26 novembre 2014, relativo alla specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – rumore», che modifica la decisione 2008/232/CE e abroga la decisione 2011/229/UE (GU L 356 del 12.12.2014, pag. 421).
+
+Regolamento (UE) n. 1305/2014 della Commissione, dell’11 dicembre 2014, relativo alla specifica tecnica di interoperabilità per il sottosistema «applicazioni telematiche per il trasporto merci» del sistema ferroviario dell’Unione europea e che abroga il regolamento (CE) n. 62/2006 (GU L 356 del 12.12.2014, pag. 438), modificato da ultimo dal regolamento di esecuzione (UE) 2019/778 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 356).
+
+Regolamento di esecuzione (UE) 2015/171 della Commissione, del 4 febbraio 2015, su taluni aspetti della procedura per il rilascio di licenze alle imprese ferroviarie (GU L 29 del 5.2.2015, pag. 3).
+
+Regolamento di esecuzione (UE) 2015/909 della Commissione, del 12 giugno 2015, relativo alle modalità di calcolo dei costi direttamente legati alla prestazione del servizio ferroviario (GU L 148 del 13.6.2015, pag. 17).
+
+Direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, relativa all’interoperabilità del sistema ferroviario dell’Unione europea (GU L 138 del 26.5.2016, pag. 44); in Svizzera si applicano soltanto le seguenti disposizioni: articoli 7 (paragrafi da 1 a 3), da 8 a 10, 12, 15, 17, 21 (senza il paragrafo 7), da 22 a 25, da 27 a 42, 44, 45 e 49, nonché gli allegati II, III e IV.
+
+Direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, sulla sicurezza delle ferrovie (GU L 138 del 26.5.2016, pag. 102); in Svizzera si applicano soltanto le seguenti disposizioni: articoli 9, 10 (senza paragrafo 7), 13, 14 e 17, nonché l’allegato III.
+
+Regolamento (UE) 2016/919 della Commissione, del 27 maggio 2016, relativo alla specifica tecnica di interoperabilità per i sottosistemi «controllo-comando e segnalamento» del sistema ferroviario nell’Unione europea (GU L 158 del 15.6.2016, pag. 1); in Svizzera si applicano le seguenti norme nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
+
+- – CH-TSI CCS-003: Attivazione / disattivazione della trasmissione del pacchetto 44 al sistema SIGNUM/ZUB;
+- – CH-TSI CCS-005: Attestazione Quality of Service per la radiocomunicazione di dati GSM-R (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-006: Perdita «non leading permitted» nel regime d’esercizio «Non Leading» (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-007: Norme concernenti le curve di frenatura per ERTMS/ETCS Baseline 2;
+- – CH-TSI CCS-008: Implementazione minima di Change Request (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-011: Funzionalità degli Euroloop;
+- – CH-TSI CCS-015: Controllo contemporaneo di due canali dati GSM-R;
+- – CH-TSI CCS-016: Impiego di una progettazione specifica del paese (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-018: Divieto del Level STM/NTC per SIGNUM/ZUB;
+- – CH-TSI CCS-019: Ripresa e visualizzazione automatica di dati treno (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-022: Circolazione a ritroso nel regime d’esercizio «Unfitted»;
+- – CH-TSI CCS-023: Visualizzazione di messaggi di testo;
+- – CH-TSI CCS-024: Dati del treno: NC_TRAIN, M_AXLELOAD, V_MAXTRAIN (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-026: Online Monitoring dell’equipaggiamento della tratta sul veicolo;
+- – CH-TSI CCS-032: Immissione unica del numero di treno per l’equipaggiamento ETCS di bordo e la GSM-RCabRadio (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-033: Funzionalità GSM-R Voice (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-034: Regime d’esercizio «Non Leading»;
+- – CH-TSI CCS-035: Testi da visualizzare sulla DMI (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-TSI CCS-038: Rivelazione in caso di notevole ampliamento dell’intervallo di confidenza dell’odometria (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
+- – CH-CSM-RA-001: Programma di attestazione della sicurezza per l’ottenimento di un’omologazione ETCS in Svizzera;
+- – CH-CSM-RA-002: Requisiti in caso di velocità superiori a 200 km/h;
+- – CH-CSM-RA-003: Qualità dei dati treno.
+
+Regolamento di esecuzione (UE) 2018/545 della Commissione, del 4 aprile 2018, che stabilisce modalità pratiche per la procedura di autorizzazione dei veicoli ferroviari e la procedura di autorizzazione dei tipi di veicoli ferroviari a norma della direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio (GU L 90 del 6.4.2018, pag. 66).
+
+Regolamento delegato (UE) 2018/761 della Commissione, del 16 febbraio 2018, che istituisce metodi comuni di sicurezza per la supervisione da parte delle autorità nazionali preposte alla sicurezza in seguito al rilascio di un certificato di sicurezza unico o di un’autorizzazione di sicurezza a norma della direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 1077/2012 della Commissione (GU L 129 del 25.5.2018, pag. 16).
+
+Regolamento delegato (UE) 2018/762 della Commissione, dell’8 marzo 2018, che stabilisce metodi comuni di sicurezza relativi ai requisiti del sistema di gestione della sicurezza a norma della direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio e che abroga i regolamenti della Commissione (UE) n. 1158/2010 e (UE) n. 1169/2010 (GU L 129 del 25.5.2018, pag. 26).
+
+Regolamento di esecuzione (UE) 2018/763 della Commissione, del 9 aprile 2018, che stabilisce le modalità pratiche per il rilascio dei certificati di sicurezza unici alle imprese ferroviarie a norma della direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio e che abroga il regolamento (CE) n. 653/2007 della Commissione (GU L 129 del 25.5.2018, pag. 49).
+
+Regolamento di esecuzione (UE) 2019/250 della Commissione, del 12 febbraio 2019, relativo ai modelli di dichiarazioni e di certificati «CE» per i sottosistemi e i componenti di interoperabilità ferroviari, relativo al modello di dichiarazione di conformità a un tipo di veicolo ferroviario autorizzato e alle procedure «CE» di verifica dei sottosistemi conformemente alla direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 201/2011 (GU L 42 del 13.2.2019, pag. 9)
+
+Raccomandazione (UE) 2019/780 della Commissione, del 16 maggio 2019, sulle modalità pratiche per il rilascio delle autorizzazioni di sicurezza ai gestori delle infrastrutture (GU L 139 I del 27.5.2019, pag. 390).
+
+## Sezione 5: Altri settori
+
+Direttiva 92/82/CEE del Consiglio, del 19 ottobre 1992, relativa al ravvicinamento delle aliquote di accisa sugli oli minerali (GU L 316 del 31.10.1992, pag. 19).
+
+Direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativa ai requisiti minimi di sicurezza per le gallerie della rete stradale transeuropea (GU L 167 del 30.4.2004, pag. 39).
+
+Direttiva 2008/96/CE del Parlamento europeo e del Consiglio, del 19 novembre 2008, sulla gestione della sicurezza delle infrastrutture stradali (GU L 319 del 29.11.2008, pag. 59).
 
 Allegato 2
 
-articolo 8, paragrafo 5:
-Modalità di applicazione delle tariffe di cui all’articolo 8
+# Modalità di applicazione delle tariffe di cui all’articolo 8
+
+1. Le tariffe svizzere per i veicoli muniti dell’autorizzazione di cui all’articolo 8, paragrafo 2 e il cui peso totale effettivo a pieno carico supera 28 tonnellate è di:
+
+- – 180 CHF per uno spostamento in transito attraverso il territorio della Svizzera;
+- – 70 CHF per uno spostamento bilaterale, andata e ritorno, da o verso il territorio della Svizzera.
+
+2. La tariffa svizzera massima per i veicoli muniti dell’autorizzazione di cui all’articolo 8, paragrafo 3 e il cui peso totale effettivo a pieno carico supera 34 tonnellate ma non supera 40 tonnellate e che percorrono una distanza di 300 km attraverso la catena alpina, sarà di 252 CHF per un veicolo che non soddisfa le norme EURO, 211 CHF per un veicolo che soddisfa la norma EURO I e 178 CHF per un veicolo che rispetta almeno la norma EURO II. Le tariffe sono applicate secondo le modalità di cui all’articolo 40.
+
+3. La tariffa svizzera massima per i veicoli muniti dell’autorizzazione di cui all’articolo 8, paragrafo 4 e il cui peso totale effettivo a pieno carico supera 34 tonnellate ma non supera 40 tonnellate e che percorrono una distanza di 300 km attraverso la catena alpina, sarà di 300 CHF per un veicolo che non soddisfa le norme EURO, 240 CHF per un veicolo che soddisfa la norma EURO I e 210 CHF per un veicolo che rispetta almeno la norma EURO II. La tariffa è applicata secondo le modalità di cui all’articolo 40.
 
 Allegato 3
 
-articolo 9, paragrafo 1:
-Modello di licenza per il trasporto internazionale di merci su
-strada
+# Comunità europea
+
+(a)
+
+(Carta di cellulosa di colore azzurro Pantone 290 o di un colore il più simile possibile a quest’ultimo - formato DIN A4, 100 g/m<sup>2</sup> o superiore)
+
+(Prima pagina della licenza)
+
+(Testo redatto nella/nelle o in una delle lingue ufficiali dello Stato membro che rilascia la licenza)
+
+| Sigla distintiva dello Stato membro che rilascia la licenza[^15] | Denominazione dell’autorità o dell’organismo competente |
+|---|---|
+
+**Licenza n. …<br>o<br>copia certificata conforme n. …**
+
+per il trasporto internazionale di merci su strada per conto terzi
+
+La presente licenza autorizza[^16]
+
+a effettuare, su tutte le relazioni di traffico, per i tragitti effettuati sul territorio della Comunità, trasporti internazionali di merci su strada per conto terzi secondo la definizione del regolamento (CE) n. 1072/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale del trasporto di merci su strada, conformemente alle disposizioni generali della presente licenza.
+
+| Osservazioni particolari: ............................................................................................................ ……………………………………........................................................................................... ……………………………………........................................................................................... |  |
+|---|---|
+| La presente licenza è valida dal ....................................................................... | al ………………………………………....... |
+| Rilasciata a: …………........................................................ | il ………...…………….................................... |
+| ………………………………………………………………………..[^17] |  |
+
+(b)
+
+(Seconda pagina della licenza)
+
+(Testo redatto nella, nelle o in una delle lingue ufficiali dello Stato membro che rilascia la licenza)
+
+**Disposizioni generali**
+
+La presente licenza è rilasciata a norma del regolamento (CE) n. 1072/2009.
+
+Essa permette al titolare di effettuare, su tutte le relazioni di traffico, per i tragitti effettuati sul territorio della Comunità e, se del caso, alle condizioni che essa stabilisce, trasporti internazionali di merci su strada per conto terzi:
+
+- – il cui punto di partenza ed il cui punto di arrivo si trovano in due Stati membri diversi, con o senza transito attraverso uno o più Stati membri o paesi terzi;
+- – in partenza da uno Stato membro e a destinazione di un paese terzo o viceversa, con o senza transito attraverso uno o più Stati membri o paesi terzi;
+- – tra paesi terzi con transito sul territorio di uno o più Stati membri,
+
+nonché gli spostamenti a vuoto in relazione con tali trasporti.
+
+Nel caso di un trasporto in partenza da uno Stato membro e a destinazione di un paese terzo e viceversa, la presente autorizzazione è valida sul territorio della Comunità. Essa è valida nello Stato membro di carico e scarico solo una volta concluso l’accordo necessario tra la Comunità e il paese terzo in questione ai sensi del regolamento (CE) n. 1072/2009.
+
+La presente licenza è personale e non è cedibile a terzi.
+
+L’autorità competente dello Stato membro che l’ha rilasciata può ritirarla qualora il trasportatore:
+
+- – abbia omesso di osservare tutte le condizioni cui è soggetto l’uso della licenza;
+- – abbia fornito informazioni inesatte circa i dati richiesti per il rilascio o il rinnovo della licenza.
+
+L’originale della licenza deve essere conservato dall’impresa di trasporto.
+
+Una copia certificata conforme della licenza deve trovarsi a bordo del veicolo[^18]. Nel caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio non siano immatricolati o ammessi alla circolazione a nome del titolare della licenza stessa o siano immatricolati o ammessi alla circolazione in un altro Stato.
+
+La licenza deve essere esibita ogniqualvolta gli agenti preposti al controllo ne facciano richiesta.
+
+Il titolare è tenuto a rispettare sul territorio di ogni Stato membro le disposizioni legislative, regolamentari e amministrative in vigore in tale Stato, in particolare quelle in materia di trasporto e di circolazione.
 
 Allegato 4
 
-articolo 9, paragrafo 3:
-Elenco dei trasporti esonerati da ogni regime di licenza o autorizzazione
+# Trasporti e spostamenti a vuoto in relazione con tali trasporti esonerati da ogni regime di licenza o autorizzazione di trasporto
 
-Allegato 5
-
-articoli 12 e 13:
-Elenco dei diritti esistenti, derivanti dagli accordi bilaterali in
-vigore
-
-Allegato 6
-
-articolo 15, paragrafo 2:
-Esenzioni dal limite di peso e dal divieto di circolare la notte e la
-domenica
-
-Allegato 7
-
-articoli 17, 18 e 21:
-Servizi di trasporto internazionale di viaggiatori e procedure
-relative alle autorizzazioni
-
-Allegato 8
-
-articoli 19 e 20:
-Elenco dei diritti esistenti, derivanti dagli accordi bilaterali in
-vigore
-
-Allegato 9
-
-articolo 36:
-Parametri di qualità dei servizi di trasporto ferroviario e combinato
-
-Allegato 10
-
-articolo 40, paragrafo 1:
-Modalità di applicazione delle tariffe di cui all’articolo 40.
-
-27
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-Allegato 114
-
-Disposizioni applicabili
-Conformemente all’articolo 52 paragrafo 6 del presente Accordo la Svizzera applica
-disposizioni legali equivalenti alle disposizioni menzionate qui di seguito:
-Disposizioni pertinenti del diritto dell’Unione europea
-
-Sezione 1: Accesso alla professione
-Direttiva 2006/1/CE del Parlamento europeo e del Consiglio, del 18 gennaio 2006,
-relativa all’utilizzazione di veicoli noleggiati senza conducente per il trasporto di
-merci su strada (versione codificata) (GU L 33 del 4.2.2006, pag. 82).
-Regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio, del 21
-ottobre 2009, che stabilisce norme comuni sulle condizioni da rispettare per esercitare l’attività di trasportatore su strada e abroga la direttiva 96/26/CE del Consiglio
-(GU L 300 del 14.11.2009, pag. 51), modificata da ultimo dal regolamento (UE)
-n. 517/2013 del Consiglio, del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
-Regolamento (CE) n. 1072/2009 del Parlamento europeo e del Consiglio, del 21
-ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale del
-trasporto di merci su strada (GU L 300 del 14.11.2009, pag. 72), modificato da
-ultimo dal regolamento (UE) n. 517/2013, del Consiglio del 13 maggio 2013
-(GU L 158 del 10.6.2013, pag. 1).
-Ai fini del presente Accordo:
-a)
-
-l’Unione europea e la Confederazione Svizzera esentano dall’obbligo di
-essere muniti dell’attestato di conducente i cittadini della Confederazione
-Svizzera, degli Stati membri dell’Unione europea e degli Stati membri dello
-Spazio economico europeo;
-
-b)
-
-la Confederazione Svizzera può esentare cittadini di altri Stati, diversi da
-quelli menzionati alla lettera a), dall’obbligo di essere muniti dell’attestato di
-conducente solo previa consultazione e accordo dell’Unione europea;
-
-c)
-
-le disposizioni del capo III del regolamento (CE) n. 1072/2009 (relative al
-cabotaggio) non sono applicabili.
-
-Regolamento (CE) n. 1073/2009 del Parlamento europeo e del Consiglio, del
-21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale dei
-servizi di trasporto effettuati con autobus e che modifica il regolamento (CE)
-n. 561/2006 (GU L 300 del 14.11.2009, pag. 88), modificato da ultimo dal regolamento (UE) n. 517/2013 del Consiglio, del 13 maggio 2013 (GU L 158 del
-10.6.2013, pag. 1).
-
-14
-
-28
-
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2019 del Comitato dei trasporti terrestri
-Comunità/Svizzera del 7 giu. 2019, in vigore per la Svizzera dal 15 giu. 2019
-(RU 2019 1987).
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-Ai fini del presente Accordo, le disposizioni del capo V del regolamento (CE)
-n. 1073/2009 (relative al cabotaggio) non sono applicabili.
-Decisione 2009/992/UE della Commissione, del 17 dicembre 2009, sui requisiti
-minimi relativi ai dati da inserire nel registro elettronico nazionale delle imprese di
-trasporto su strada (GU L 339 del 22.12.2009, pag. 36).
-Regolamento (UE) n. 1213/2010 della Commissione, del 16 dicembre 2010, che
-stabilisce norme comuni sull’interconnessione dei registri elettronici nazionali delle
-imprese di trasporto su strada (GU L 335 del 18.12.2010, pag. 21).
-Regolamento (UE) n. 361/2014 della Commissione, del 9 aprile 2014, recante modalità di esecuzione del regolamento (CE) n. 1073/2009 del Parlamento europeo e del
-Consiglio con riguardo ai documenti per il trasporto internazionale di passeggeri
-mediante autobus e che abroga il regolamento (CE) n. 2121/98 della Commissione
-(GU L 107 del 10.4.2014, pag. 39).
-Regolamento (UE) 2016/403 della Commissione, del 18 marzo 2016, che integra il
-regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio per quanto
-riguarda la classificazione di infrazioni gravi alle norme dell’Unione che possono
-portare alla perdita dell’onorabilità del trasportatore su strada e che modifica
-l’allegato III della direttiva 2006/22/CE del Parlamento europeo e del Consiglio
-(GU L 74 del 19.3.2016, pag. 8).
-
-Sezione 2: Norme sociali
-Direttiva 2002/15/CE del Parlamento europeo e del Consiglio, dell’11 marzo 2002,
-concernente l’organizzazione dell’orario di lavoro delle persone che effettuano
-operazioni mobili di autotrasporto (GU L 80 del 23.3.2002, pag. 35).
-Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003,
-sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli
-stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE)
-n. 3820/85 del Consiglio e la direttiva 91/439/CEE del Consiglio e che abroga la
-direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4).
-Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del
-15 marzo 2006, relativo all’armonizzazione di alcune disposizioni in materia sociale
-nel settore dei trasporti su strada e che modifica i regolamenti del Consiglio (CEE)
-n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento (CEE) n. 3820/85 del Consiglio (GU L 102 dell’11.4.2006, pag. 1), modificato da ultimo dal regolamento (UE)
-n. 165/2014 del Parlamento europeo e del Consiglio del 4 febbraio 2014 (GU L 60
-del 28.2.2014, pag. 1).
-Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006,
-sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE)
-n. 3821/85 relativi a disposizioni in materia sociale nel settore dei trasporti su strada
-e che abroga la direttiva 88/599/CEE del Consiglio (GU L 102 dell’11.4.2006,
-pag. 35), modificata da ultimo dal regolamento (UE) 2016/403 della Commissione
-del 18 marzo 2016 (GU L 74 del 19.3.2016, pag. 8).
-
-29
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-Regolamento (UE) n. 581/2010 della Commissione, del 1° luglio 2010, sui periodi
-massimi per il trasferimento dei dati pertinenti dalle unità elettroniche di bordo e
-dalle carte del conducente (GU L 168 del 2.7.2010, pag. 16).
-Regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio, del
-4 febbraio 2014, relativo ai tachigrafi nel settore dei trasporti su strada, che abroga il
-regolamento (CEE) n. 3821/85 del Consiglio relativo all’apparecchio di controllo nel
-settore dei trasporti su strada e modifica il regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio relativo all’armonizzazione di alcune disposizioni in
-materia sociale nel settore dei trasporti su strada (GU L 60 del 28.2.2014, pag. 1).
-Regolamento di esecuzione (UE) 2016/68 della Commissione, del 21 gennaio 2016,
-relativo alle procedure comuni e alle specifiche necessarie per interconnettere i
-registri elettronici delle carte del conducente (GU L 15 del 22.1.2016, pag. 51),
-modificato dal regolamento di esecuzione (UE) 2017/1503 della Commissione, del
-25 agosto 2017 (GU L 221 del 26.8.2017, pag. 10).
-Regolamento di esecuzione (UE) 2016/799 della Commissione, del 18 marzo 2016,
-che applica il regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio
-recante le prescrizioni per la costruzione, il collaudo, il montaggio, il funzionamento
-e la riparazione dei tachigrafi e dei loro componenti (GU L 139 del 26.5.2016,
-pag. 1), modificato dal regolamento di esecuzione (UE) 2018/502 della Commissione, del 28 febbraio 2018 (GU L 85 del 28.3.2018, pag. 1).
-Regolamento di esecuzione (UE) 2017/548 della Commissione, del 23 marzo 2017,
-che stabilisce un modulo standard per la giustificazione scritta relativa alla rimozione o alla rottura del sigillo del tachigrafo (GU L 79 del 24.3.2017, pag. 1).
-Decisione di esecuzione (UE) 2017/1013 della Commissione, del 30 marzo 2017,
-che stabilisce il formulario tipo per le relazioni di cui all’articolo 17 del regolamento
-(CE) n. 561/2006 del Parlamento europeo e del Consiglio (GU L 153 del 16.6.2017,
-pag. 28).
-
-Sezione 3: Norme tecniche
-Veicoli a motore
-Direttiva 70/157/CEE del Consiglio, del 6 febbraio 1970, concernente il ravvicinamento delle legislazioni degli Stati membri relative al livello sonoro ammissibile e al
-dispositivo di scappamento dei veicoli a motore (GU L 42 del 23.2.1970, pag. 16),
-modificata da ultimo dalla direttiva 2007/34/CE della Commissione, del 14 giugno
-2007 (GU L 155 del 15.6.2007, pag. 49).
-Direttiva 88/77/CEE del Consiglio, del 3 dicembre 1987, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da prendere
-contro l’emissione di inquinanti gassosi e di particolato prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli e l’emissione di inquinanti
-gassosi prodotti dai motori ad accensione comandata alimentati con gas naturale o
-con gas di petrolio liquefatto destinati alla propulsione di veicoli (GU L 36 del
-9.2.1988, pag. 33), modificata da ultimo dalla direttiva 2001/27/CE della Commissione, del 10 aprile 2001 (GU L 107 del 18.4.2001, pag. 10).
-30
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-Direttiva 91/671/CEE del Consiglio, del 16 dicembre 1991, per il ravvicinamento
-delle legislazioni degli Stati membri relative all’uso obbligatorio delle cinture di
-sicurezza sugli autoveicoli di peso inferiore a 3,5 tonnellate (GU L 373 del
-31.12.1991, pag. 26), modificata da ultimo dalla direttiva di esecuzione 2014/37/UE
-della Commissione, del 27 febbraio 2014 (GU L 59 del 28.2.2014, pag. 32).
-Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il montaggio e
-l’impiego di limitatori di velocità per talune categorie di autoveicoli nella Comunità
-(GU L 57 del 2.3.1992, pag. 27), modificata dalla direttiva 2002/85/CE del Parlamento europeo e del Consiglio, del 5 novembre 2002 (GU L 327 del 4.12.2002,
-pag. 8).
-Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel
-traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59), modificata dalla direttiva 2002/7/CE del
-Parlamento europeo e del Consiglio, del 18 febbraio 2002 (GU L 67 del 9.3.2002,
-pag. 47).
-Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998, relativo al riconoscimento intracomunitario del segno distintivo dello Stato membro di immatricolazione dei veicoli a motore e dei loro rimorchi (GU L 299 del 10.11.1998, pag. 1).
-Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giugno 2000,
-relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1), modificata da ultimo dalla direttiva
-2010/47/UE della Commissione, del 5 luglio 2010 (GU L 173 dell’8.7.2010,
-pag. 33).
-Direttiva 2005/55/CE del Parlamento europeo e del Consiglio, del 28 settembre
-2005, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai
-provvedimenti da prendere contro l’emissione di inquinanti gassosi e di particolato
-prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli e
-l’emissione di inquinanti gassosi prodotti dai motori ad accensione comandata
-alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione
-di veicoli (GU L 275 del 20.10.2005, pag. 1), modificata da ultimo dalla direttiva
-2008/74/CE della Commissione, del 18 luglio 2008 (GU L 192 del 19.7.2008,
-pag. 51).
-Regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio, del
-18 giugno 2009, relativo all’omologazione dei veicoli a motore e dei motori riguardo
-alle emissioni dei veicoli pesanti (euro VI) e all’accesso alle informazioni relative
-alla riparazione e alla manutenzione del veicolo e che modifica il regolamento (CE)
-n. 715/2007 e la direttiva 2007/46/CE e che abroga le direttive 80/1269/CEE,
-2005/55/CE e 2005/78/CE (GU L 188 del 18.7.2009, pag. 1), modificato da ultimo
-dal regolamento (UE) n. 133/2014 della Commissione, del 31 gennaio 2014
-(GU L 47 del 18.2.2014, pag. 1).
-Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del
-13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a
-motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati
-(GU L 200 del 31.7.2009, pag. 1), modificato da ultimo dal regolamento (UE)
-31
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-2016/1004 della Commissione, del 22 giugno 2016 (GU L 165 del 23.6.2016,
-pag. 1).
-Regolamento (UE) n. 582/2011 della Commissione, del 25 maggio 2011, recante
-attuazione e modifica del regolamento (CE) n. 595/2009 del Parlamento europeo e
-del Consiglio per quanto riguarda le emissioni dei veicoli pesanti (Euro VI) e recante
-modifica degli allegati I e III della direttiva 2007/46/CE del Parlamento europeo e
-del Consiglio (GU L 167 del 25.6.2011, pag. 1), modificato da ultimo dal regolamento (UE) n. 627/2014 della Commissione, del 12 giugno 2014 (GU L 174 del
-13.6.2014, pag. 28).
-Direttiva 2014/45/UE del Parlamento europeo e del Consiglio, del 3 aprile 2014,
-relativa ai controlli tecnici periodici dei veicoli a motore e dei loro rimorchi e recante abrogazione della direttiva 2009/40/CE (GU L 127 del 29.4.2014, pag. 51).
-Regolamento (UE) n. 540/2014 del Parlamento europeo e del Consiglio, del
-16 aprile 2014, relativo al livello sonoro dei veicoli a motore e i dispositivi silenziatori di sostituzione, che modifica la direttiva 2007/46/CE e che abroga la direttiva
-70/157/CEE (GU L del 27.5.2014, pag. 131), modificato dal regolamento delegato
-(UE) 2017/1576 della Commissione, del 26 giugno 2017 (GU L 239 del 19.9.2017,
-pag. 3).
-Trasporto di merci pericolose
-Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure
-uniformi in materia di controllo dei trasporti su strada di merci pericolose
-(GU L 249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva
-2008/54/CE del Parlamento europeo e del Consiglio, del 17 giugno 2008 (GU L 162
-del 21.6.2008, pag. 11).
-Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del 24 settembre
-2008, relativa al trasporto interno di merci pericolose (GU L 260 del 30.9.2008,
-pag. 13), modificata da ultimo dalla direttiva (UE) 2018/1846 della Commissione,
-del 23 novembre 2018 (GU L 299 del 26.11.2018, pag. 58).
-Ai fini del presente Accordo, alla Svizzera si applicano le seguenti deroghe alla
-direttiva 2008/68/CE:
-
-1. Trasporto su strada
-Deroghe per la Svizzera a norma dell’articolo 6 paragrafo 2 lettera a della direttiva
-2008/68/CE, del 24 settembre 200815, relativa al trasporto interno di merci pericolose:
-RO-a-CH-1
-Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (numero ONU
-1202) in container cisterna.
-Riferimento all’allegato I capo I.1 della presente direttiva: 1.1.3.6 e 6.8
-
-15
-
-32
-
-GU L 260 del 30.9.2008, pag. 13
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-Contenuto dell’allegato della direttiva: esenzioni relative alle quantità trasportate per
-unità di trasporto, regolamenti concernenti la costruzione di cisterne.
-Contenuto della normativa nazionale: i container cisterna non costruiti conformemente al punto 6.8 ma alla legislazione nazionale, che hanno capacità inferiore o
-pari a 1210 litri e sono utilizzati per il trasporto di combustibile diesel o gasolio per
-riscaldamento (numero ONU 1202), possono beneficiare delle esenzioni stabilite al
-punto 1.1.3.6 dell’ADR.
-Riferimento iniziale alla normativa nazionale: appendice 1 numeri 1.1.3.6.3 lettera b) e 6.14 dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci
-pericolose su strada (SDR; RS 741.621).
-Data di scadenza: 1° gennaio 2023.
-RO-a-CH-2
-Oggetto: esenzione dall’obbligo di detenere un documento di trasporto per determinate quantità di merci pericolose come specificato al punto 1.1.3.6.
-Riferimento all’allegato I, capo I.1 della presente direttiva: 1.1.3.6 e 5.4.1.
-Contenuto dell’allegato della direttiva: obbligo di detenere un documento di trasporto.
-Contenuto della normativa nazionale: il trasporto di container vuoti e non puliti
-appartenenti alla categoria di trasporto 4 e di bombole per gas, piene o vuote, per gli
-apparecchi di respirazione utilizzate dai servizi di emergenza o come attrezzature
-subacquee, in quantità non superiori ai limiti stabiliti al punto 1.1.3.6, non è soggetto
-all’obbligo di detenere un documento di trasporto di cui al punto 5.4.1.
-Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.6.3 lettera c
-dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
-strada (SDR; RS 741.621).
-Data di scadenza: 1° gennaio 2023.
-RO-a-CH-3
-Oggetto: trasporti di cisterne vuote non pulite da parte delle imprese che gestiscono
-impianti di stoccaggio di liquidi pericolosi per l’acqua.
-Riferimento all’allegato I, capo I.1 della presente direttiva: 6.5, 6.8, 8.2 e 9.
-Contenuto dell’allegato della direttiva: costruzione, equipaggiamento e ispezione
-delle cisterne e dei veicoli; formazione del conducente.
-Contenuto della normativa nazionale: i veicoli e cisterne/container vuoti non puliti
-utilizzati da imprese che forniscono assistenza a impianti di stoccaggio di liquidi
-pericolosi per l’acqua, utilizzati per contenere liquidi mentre le cisterne fisse sono
-sottoposte ad interventi di assistenza, non sono soggetti agli obblighi di costruzione,
-equipaggiamento e ispezione né agli obblighi in materia di etichettatura e marcatura
-con pannello arancione previsti dall’ADR. Sono soggetti a obblighi speciali in
-materia di etichettatura e identificazione e non è obbligatorio che il conducente
-abbia seguito la formazione di cui al punto 8.2.
-
-33
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.6.10
-dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
-strada (SDR; RS 741.621).
-Data di scadenza: 1° gennaio 2023.
-Deroghe per la Svizzera a norma dell’articolo 6 paragrafo 2 lettera b, punto i, della
-direttiva 2008/68/CE, del 24 settembre 2008, relativa al trasporto interno di merci
-pericolose:
-RO-bi-CH-1
-Oggetto: trasporto di rifiuti domestici contenenti merci pericolose a impianti per lo
-smaltimento dei rifiuti.
-Riferimento all’allegato I, capo I.1. della presente direttiva: 2, 4.1.10, 5.2 e 5.4.
-Contenuto dell’allegato della direttiva: classificazione, imballaggio combinato,
-etichettatura e indicazioni poste sull’imballaggio, documentazione.
-Contenuto della normativa nazionale: le norme contengono disposizioni relative alla
-classificazione semplificata di rifiuti domestici contenenti merci pericolose (domestiche) svolta da un esperto riconosciuto dall’autorità competente, all’uso di recipienti adeguati e alla formazione del conducente. I rifiuti domestici che non possono
-essere classificati dall’esperto possono essere trasportati presso un centro di trattamento in piccole quantità identificate per imballaggio e unità di trasporto.
-Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.7
-dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
-strada (SDR; RS 741.621).
-Osservazioni: queste norme si applicano solo al trasporto di rifiuti domestici contenenti merci pericolose tra i siti pubblici per il trattamento e gli impianti per lo smaltimento dei rifiuti.
-Data di scadenza: 1° gennaio 2023.
-RO-bi-CH-2
-Oggetto: trasporto per la restituzione di fuochi d’artificio.
-Riferimento all’allegato I, capo I.1 della presente direttiva: 2.1.2, 5.4
-Contenuto dell’allegato della direttiva: classificazione e documentazione.
-Contenuto della normativa nazionale: allo scopo di facilitare il trasporto per la
-restituzione di fuochi d’artificio con numeri ONU 0335, 0336 e 0337 dai dettaglianti
-ai fornitori, sono previste esenzioni relative all’indicazione della massa netta e della
-classificazione del prodotto sul documento di trasporto.
-Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.8
-dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
-strada (SDR; RS 741.621).
-
-34
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-Osservazioni: il controllo dettagliato del contenuto esatto di ogni elemento invenduto in ogni confezione è praticamente impossibile per i prodotti destinati alla
-vendita al dettaglio.
-Data di scadenza: 1° gennaio 2023.
-RO-bi-CH-3
-Oggetto: certificato di formazione ADR per i viaggi compiuti al fine di trasportare
-veicoli guasti, i viaggi relativi a riparazioni, i viaggi effettuati per esaminare veicoli
-cisterna/cisterne e i viaggi compiuti su veicoli cisterna da esperti responsabili
-dell’esame del veicolo in questione.
-Riferimento all’allegato I, capo I.1 della presente direttiva: 8.2.1.
-Contenuto dell’allegato della direttiva: i conducenti dei veicoli devono seguire
-appositi corsi di formazione.
-Contenuto della normativa nazionale: la formazione e i certificati ADR non sono
-richiesti nel caso di viaggi finalizzati a trasportare veicoli guasti o per eseguire prove
-relative alle riparazioni, viaggi effettuati su veicoli cisterna per esaminare il veicolo
-cisterna o la sua cisterna e viaggi compiuti da esperti responsabili dell’esame del
-veicolo cisterna.
-Riferimento iniziale alla normativa nazionale: istruzioni del 30 settembre 2008 del
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) sul trasporto su strada di merci pericolose.
-Osservazioni: in alcuni casi i veicoli guasti o sottoposti a riparazioni e i veicoli
-cisterna che vengono preparati per un’ispezione tecnica o sottoposti a controlli
-durante tale ispezione contengono ancora merci pericolose.
-Le disposizioni di cui al capitolo 1.3 e al punto 8.2.3 rimangono applicabili.
-Data di scadenza: 1° gennaio 2023.
-
-2. Trasporto per ferrovia
-Deroghe per la Svizzera a norma dell’articolo 6 paragrafo 2 lettera a della direttiva
-2008/68/CE, del 24 settembre 2008, relativa al trasporto interno di merci pericolose:
-RA-a-CH-1
-Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (numero ONU
-1202) in container cisterna.
-Riferimento all’allegato II, capo II.1 della presente direttiva: 6.8.
-Contenuto dell’allegato della direttiva: regolamenti concernenti la costruzione di
-cisterne.
-Contenuto della normativa nazionale: sono autorizzati i container cisterna non
-costruiti ai sensi del punto 6.8 ma secondo la normativa nazionale, con una capacità
-pari o inferiore a 1210 litri e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202.
-35
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC del
-3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
-impianti di trasporto a fune (RSD, RS 742.401.6) e appendice 1 numero 6.14
-dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
-strada (SDR, RS 741.621).
-Data di scadenza: 1° gennaio 2023.
-RA-a-CH-2
-Oggetto: obbligo di documento di trasporto.
-Riferimento all’allegato II, capo II.1, della presente direttiva: 5.4.1.1.1.
-Contenuto dell’allegato della direttiva: informazioni di carattere generale richieste
-nel documento di trasporto.
-Contenuto della normativa nazionale: uso di un termine collettivo nel documento di
-trasporto e di un elenco allegato contenente le informazioni obbligatorie come
-stabilito sopra.
-Riferimento iniziale alla normativa nazionale: allegato dell’ordinanza del DATEC
-del 3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
-impianti di trasporto a fune (RSD, RS 742.401.6).
-Data di scadenza: 1° gennaio 2023.
-Direttiva 2010/35/UE del Parlamento europeo e del Consiglio, del 16 giugno 2010,
-in materia di attrezzature a pressione trasportabili e che abroga le direttive del
-Consiglio 76/767/CEE, 84/525/CEE, 84/526/CEE, 84/527/CEE e 1999/36/CE
-(GU L 165 del 30.6.2010, pag. 1).
-
-Sezione 4: Diritti di accesso e di transito ferroviario
-Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle
-ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
-Direttiva 95/18/CE del Consiglio, del 19 giugno 1995, relativa alle licenze delle
-imprese ferroviarie (GU L 143 del 27.6.1995, pag. 70).
-Direttiva 95/19/CE del Consiglio, del 19 giugno 1995, riguardante la ripartizione
-delle capacità di infrastruttura ferroviaria e la riscossione dei diritti per l’utilizzo
-dell’infrastruttura (GU L 143 del 27.6.1995, pag. 75).
-Direttiva 2004/49/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004,
-relativa alla sicurezza delle ferrovie comunitarie e recante modifica della direttiva
-95/18/CE del Consiglio relativa alle licenze delle imprese ferroviarie e della direttiva
-2001/14/CE relativa alla ripartizione della capacità di infrastruttura ferroviaria,
-all’imposizione dei diritti per l’utilizzo dell’infrastruttura ferroviaria e alla certificazione di sicurezza (direttiva sulla sicurezza delle ferrovie) (GU L 164 del 30.4.2004,
-pag. 44), modificata da ultimo dalla direttiva 2014/88/UE della Commissione, del
-9 luglio 2014 (GU L 201 del 10.7.2014, pag. 9).
-
-36
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-Direttiva 2007/59/CE del Parlamento europeo e del Consiglio, del 23 ottobre 2007,
-relativa alla certificazione dei macchinisti addetti alla guida di locomotori e treni sul
-sistema ferroviario della Comunità (GU L 315 del 3.12.2007, pag. 51), modificata da
-ultimo dalla direttiva (UE) 2016/882 della Commissione, del 1° giugno 2016
-(GU L 146 del 3.6.2016, pag. 22).16
-Regolamento (CE) n. 653/2007 della Commissione, del 13 giugno 2007, sull’uso di
-un formato europeo comune per i certificati di sicurezza e i relativi modelli di domanda conformemente all’articolo 10 della direttiva 2004/49/CE del Parlamento
-europeo e del Consiglio e sulla validità dei certificati di sicurezza rilasciati
-nell’ambito della direttiva 2001/14/CE del Parlamento europeo e del Consiglio
-(GU L 153 del 14.6.2007, pag. 9), modificato dal regolamento (UE) n. 445/2011
-della Commissione, del 10 maggio 2011 (GU L 122 dell’11.5.2011, pag. 22).
-Decisione 2007/756/CE della Commissione, del 9 novembre 2007, che adotta una
-specifica comune per il registro di immatricolazione nazionale di cui all’articolo 14,
-paragrafi 4 e 5, delle direttive 96/48/CE e 2001/16/CE (GU L 305 del 23.11.2007,
-pag. 30), modificata dalla decisione 2011/107/UE della Commissione, del 10 febbraio 2011 (GU L 43 del 17.2.2011, pag. 33).
-Direttiva 2008/57/CE del Parlamento europeo e del Consiglio, del 17 giugno 2008,
-relativa all’interoperabilità del sistema ferroviario comunitario (rifusione)
-(GU L 191 del 18.7.2008, pag. 1), modificata da ultimo dalla direttiva 2014/38/UE
-della Commissione, del 10 marzo 2014 (GU L 70 dell’11.3.2014, pag. 20).
-Decisione 2009/965/CE della Commissione, del 30 novembre 2009, riguardante il
-documento di riferimento di cui all’articolo 27 paragrafo 4 della direttiva
-2008/57/CE del Parlamento europeo e del Consiglio relativa all’interoperabilità del
-sistema ferroviario comunitario (GU L 341 del 22.12.2009, pag. 1), modificata dalla
-decisione di esecuzione (UE) 2015/2299 della Commissione, del 17 novembre 2015
-(GU L 324 del 10.12.2015, pag. 15).
-Regolamento (UE) n. 36/2010 della Commissione, del 3 dicembre 2009, relativo ai
-modelli comunitari di licenza di conduzione treni, certificato complementare, copia
-autenticata del certificato complementare e i moduli di domanda di licenza di conduzione treni, a norma della direttiva 2007/59/CE del Parlamento europeo e del
-Consiglio (GU L 13 del 19.1.2010, pag. 1).
-Decisione 2010/713/UE della Commissione, del 9 novembre 2010, concernente i
-moduli per le procedure di valutazione della conformità, dell’idoneità all’impiego e
-della verifica CE da utilizzare per le specifiche tecniche di interoperabilità adottate
-nell’ambito della direttiva 2008/57/CE del Parlamento europeo e del Consiglio
-(GU L 319 del 4.12.2010, pag. 1).
-16
-
-Ai fini della direttiva 2007/59/CE del Parlamento europeo e del Consiglio, del
-23 ottobre 2007, la licenza di macchinista e il certificato complementare rilasciati in
-conformità all’articolo 4 paragrafo 1 lettere a e b di questa direttiva sono riconosciuti
-sulla base della reciprocità. Conformemente all’articolo 22 paragrafo 1 della direttiva
-2007/59/CE, le autorità competenti della Confederazione Svizzera e degli Stati membri
-dell’Unione europea tengono un registro delle licenze e forniscono, su richiesta motivata,
-informazioni sullo status delle suddette licenze. Sempre su richiesta motivata, queste informazioni sono messe a disposizione anche dei datori di lavoro dei macchinisti (art. 2 e 3
-della Decisione n. 2/2016 del Comitato misto, del 10 giugno 2016; RU 2016 2373).
-
-37
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-Regolamento (UE) n. 1158/2010 della Commissione, del 9 dicembre 2010, relativo a
-un metodo di sicurezza comune per valutare la conformità ai requisiti di ottenimento
-di certificati di sicurezza della rete ferroviaria (GU L 326 del 10.12.2010, pag. 11).
-Regolamento (UE) n. 1169/2010 della Commissione, del 10 dicembre 2010, concernente un metodo di sicurezza comune per la valutazione della conformità ai requisiti
-per ottenere un’autorizzazione di sicurezza per l’infrastruttura ferroviaria (GU L 327
-dell’11.12.2010, pag. 13).
-Regolamento (UE) n. 201/2011 della Commissione, del 1° marzo 2011, relativo al
-modello di dichiarazione di conformità a un tipo autorizzato di veicolo ferroviario
-(GU L 57 del 2.3.2011, pag. 8).
-Decisione 2011/275/UE della Commissione, del 26 aprile 2011, relativa a una specifica tecnica di interoperabilità per il sottosistema «infrastruttura» del sistema ferroviario transeuropeo convenzionale (GU L 126 del 14.5.2011, pag. 53), modificata
-dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012 (GU L 217 del
-14.8.2012, pag. 20).
-Regolamento (UE) n. 445/2011 della Commissione, del 10 maggio 2011, relativo ad
-un sistema di certificazione dei soggetti responsabili della manutenzione di carri
-merci e che modifica il regolamento (CE) n. 653/2007 (GU L 122 dell’11.5.2011,
-pag. 22).
-Regolamento (UE) n. 454/2011 della Commissione, del 5 maggio 2011, relativo alle
-specifiche tecniche di interoperabilità per il sottosistema «applicazioni telematiche
-per i passeggeri» del sistema ferroviario transeuropeo (GU L 123 del 12.5.2011,
-pag. 11), modificato da ultimo dal regolamento (UE) 2015/302 della Commissione,
-del 25 febbraio 2015 (GU L 55 del 26.2.2015, pag. 2).
-Decisione di esecuzione 2011/665/UE della Commissione, del 4 ottobre 2011,
-relativa al registro europeo dei tipi di veicoli ferroviari autorizzati (GU L 264
-dell’8.10.2011, pag. 32).
-Decisione 2011/765/UE della Commissione, del 22 novembre 2011, relativa ai
-criteri per il riconoscimento dei centri di formazione coinvolti nella formazione dei
-macchinisti addetti alla guida di locomotori e treni, nonché ai criteri per il riconoscimento degli esaminatori dei macchinisti e ai criteri per l’organizzazione degli
-esami a norma della direttiva 2007/59/CE del Parlamento europeo e del Consiglio
-(GU L 314 del 29.11.2011, pag. 36).
-Decisione 2012/88/UE della Commissione, del 25 gennaio 2012, relativa alla specifica tecnica di interoperabilità per i sottosistemi «controllo-comando e segnalamento» del sistema ferroviario transeuropeo (GU L 51 del 23.2.2012, pag. 1), modificata
-da ultimo dalla decisione (UE) 2015/14 della Commissione, del 5 gennaio 2015
-(GU L 3 del 7.1.2015, pag. 44).
-Decisione 2012/757/UE della Commissione, del 14 novembre 2012, relativa alla
-specifica tecnica di interoperabilità per il sottosistema «esercizio e gestione del
-traffico» del sistema ferroviario nell’Unione europea e che modifica la decisione
-2007/756/CE (GU L 345 del 15.12.2012, pag. 1), modificata dalla decisione
-2013/710/UE della Commissione, del 2 dicembre 2013 (GU L 323 del 4.12.2013,
-pag. 35).
-38
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-Regolamento (UE) n. 1077/2012 della Commissione, del 16 novembre 2012, relativo a un metodo di sicurezza comune per la supervisione da parte delle autorità
-nazionali preposte alla sicurezza dopo il rilascio di un certificato di sicurezza o di
-un’autorizzazione di sicurezza (GU L 320 del 17.11.2012, pag. 3).
-Regolamento (UE) n. 1078/2012 della Commissione, del 16 novembre 2012, relativo a un metodo di sicurezza comune per il monitoraggio che devono applicare le
-imprese ferroviarie, i gestori dell’infrastruttura che hanno ottenuto un certificato di
-sicurezza o un’autorizzazione di sicurezza e i soggetti responsabili della manutenzione (GU L 320 del 17.11.2012, pag. 8).
-Regolamento (UE) n. 321/2013 della Commissione, del 13 marzo 2013, relativo alla
-specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – carri
-merci» del sistema ferroviario nell’Unione europea e che abroga la decisione
-2006/861/CE della Commissione (GU L 104 del 12.4.2013, pag. 1), modificato dal
-regolamento (UE) n. 1236/2013 della Commissione, del 2 dicembre 2013
-(GU L 322 del 3.12.2013, pag. 23).
-Regolamento di esecuzione (UE) n. 402/2013 della Commissione, del 30 aprile
-2013, relativo al metodo comune di sicurezza per la determinazione e valutazione
-dei rischi e che abroga il regolamento (CE) n. 352/2009 (GU L 121 del 3.5.2013,
-pag. 8), modificato dal regolamento di esecuzione (UE) 2015/1136 della Commissione, del 13 luglio 2015 (GU L 185 del 14.7.2015, pag. 6).
-Decisione di esecuzione 2014/880/UE della Commissione, del 26 novembre 2014,
-concernente le specifiche comuni del registro dell’infrastruttura ferroviaria e che
-abroga la decisione di esecuzione 2011/633/UE (GU L 356 del 12.12.2014,
-pag. 489).
-Regolamento (UE) n. 1300/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per l’accessibilità del sistema ferroviario dell’Unione per le persone con disabilità e le persone a mobilità ridotta
-(GU L 356 del 12.12.2014, pag. 110).
-Regolamento (UE) n. 1301/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per il sottosistema «energia» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 179).
-Regolamento (UE) n. 1302/2014 della Commissione, del 18 novembre 2014, relativo a una specifica tecnica di interoperabilità per il sottosistema «materiale rotabile –
-Locomotive e materiale rotabile per il trasporto di passeggeri» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 228).
-Regolamento (UE) n. 1303/2014 della Commissione, del 18 novembre 2014, relativo alla specifica tecnica di interoperabilità concernente la «sicurezza nelle gallerie
-ferroviarie» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014,
-pag. 394).
-Regolamento (UE) n. 1304/2014 della Commissione, del 26 novembre 2014, relativo alla specifica tecnica di interoperabilità per il sottosistema «materiale rotabile –
-rumore», che modifica la decisione 2008/232/CE e abroga la decisione 2011/229/UE
-(GU L 356 del 12.12.2014, pag. 421).
-
-39
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-Regolamento (UE) n. 1305/2014 della Commissione, dell’11 dicembre 2014, relativo alla specifica tecnica di interoperabilità per il sottosistema «applicazioni telematiche per il trasporto merci» del sistema ferroviario dell’Unione europea e che abroga il regolamento (CE) n. 62/2006 (GU L 356 del 12.12.2014, pag. 438).
-Regolamento di esecuzione (UE) 2015/171 della Commissione, del 4 febbraio 2015,
-su taluni aspetti della procedura per il rilascio di licenze alle imprese ferroviarie
-(GU L 29 del 5.2.2015, pag. 3).
-Regolamento di esecuzione (UE) 2015/909 della Commissione, del 12 giugno 2015,
-relativo alle modalità di calcolo dei costi direttamente legati alla prestazione del
-servizio ferroviario (GU L 148 del 13.6.2015, pag. 17).
-
-Sezione 5: Altri settori
-Direttiva 92/82/CEE del Consiglio, del 19 ottobre 1992, relativa al ravvicinamento
-delle aliquote di accisa sugli oli minerali (GU L 316 del 31.10.1992, pag. 19).
-Direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004,
-relativa ai requisiti minimi di sicurezza per le gallerie della rete stradale transeuropea (GU L 167 del 30.4.2004, pag. 39).
-Direttiva 2008/96/CE del Parlamento europeo e del Consiglio, del 19 novembre
-2008, sulla gestione della sicurezza delle infrastrutture stradali (GU L 319 del
-29.11.2008, pag. 59).
-
-40
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-Allegato 2
-
-Modalità di applicazione delle tariffe di cui all’articolo 8
-1. Le tariffe svizzere per i veicoli muniti dell’autorizzazione di cui all’articolo 8,
-paragrafo 2 e il cui peso totale effettivo a pieno carico supera 28 tonnellate è di:
-–
-
-180 CHF per uno spostamento in transito attraverso il territorio della Svizzera;
-
-–
-
-70 CHF per uno spostamento bilaterale, andata e ritorno, da o verso il territorio della Svizzera.
-
-2. La tariffa svizzera massima per i veicoli muniti dell’autorizzazione di cui all’articolo 8, paragrafo 3 e il cui peso totale effettivo a pieno carico supera 34 tonnellate
-ma non supera 40 tonnellate e che percorrono una distanza di 300 km attraverso la
-catena alpina, sarà di 252 CHF per un veicolo che non soddisfa le norme EURO,
-211 CHF per un veicolo che soddisfa la norma EURO I e 178 CHF per un veicolo
-che rispetta almeno la norma EURO II. Le tariffe sono applicate secondo le modalità
-di cui all’articolo 40.
-3. La tariffa svizzera massima per i veicoli muniti dell’autorizzazione di cui all’articolo 8, paragrafo 4 e il cui peso totale effettivo a pieno carico supera 34 tonnellate
-ma non supera 40 tonnellate e che percorrono una distanza di 300 km attraverso la
-catena alpina, sarà di 300 CHF per un veicolo che non soddisfa le norme EURO,
-240 CHF per un veicolo che soddisfa la norma EURO I e 210 CHF per un veicolo
-che rispetta almeno la norma EURO II. La tariffa è applicata secondo le modalità di
-cui all’articolo 40.
-
-41
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-Allegato 317
-
-Comunità europea
-(a)
-(Carta di cellulosa di colore azzurro Pantone 290 o di un colore il più simile possibile a quest’ultimo - formato DIN A4, 100 g/m2 o superiore)
-(Prima pagina della licenza)
-(Testo redatto nella/nelle o in una delle lingue ufficiali dello Stato membro che rilascia la licenza)
-Sigla distintiva dello Stato membro che
-rilascia la licenza18
-
-17
-
-18
-
-42
-
-Denominazione dell’autorità o
-dell’organismo competente
-
-Nuovo testo giusta l’art. 1 n. 2 della Dec. n. 1/2015 del Comitato dei trasporti terrestri
-Comunità/Svizzera del 16 dic. 2015, in vigore per la Svizzera dal 1° gen. 2016
-(RU 2016 433).
-Sigla distintiva dello Stato: (A) Austria, (B) Belgio, (BG) Bulgaria, (CY) Cipro, (CZ)
-Repubblica Ceca, (D) Germania, (DK) Danimarca, (E) Spagna, (EST) Estonia, (GR) Grecia, (F) Francia, (FIN) Finlandia, (HR) Croazia, (I) Italia, (IRL) Irlanda, (H) Ungheria,
-(L) Lussemburgo, (LT) Lituania, (LV) Lettonia, (MT) Malta, (NL) Paesi Bassi, (P) Portogallo, (PL) Polonia, (RO) Romania, (S) Svezia, (SLO) Slovenia, (SK) Slovacchia, (UK)
-Regno Unito.
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-Licenza n. …
-o
-copia certificata conforme n. …
-per il trasporto internazionale di merci su strada per conto terzi
-La presente licenza autorizza19 ......................................................................................
-.......................................................................................................................................
-.......................................................................................................................................
-.......................................................................................................................................
-a effettuare, su tutte le relazioni di traffico, per i tragitti effettuati sul territorio della
-Comunità, trasporti internazionali di merci su strada per conto terzi secondo la definizione del regolamento (CE) n. 1072/2009 del Parlamento europeo e del Consiglio,
-del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale
-del trasporto di merci su strada, conformemente alle disposizioni generali della
-presente licenza.
-Osservazioni particolari: ............................................................................................................
-……………………………………...........................................................................................
-……………………………………...........................................................................................
-La presente licenza è valida dal
-....................................................................... al ……………………………………….......
-Rilasciata a:
-il
-…………........................................................ ………...……………....................................
-………………………………………………………………………..20
-
-(b)
-(Seconda pagina della licenza)
-(Testo redatto nella, nelle o in una delle lingue ufficiali dello Stato membro che rilascia la licenza)
-Disposizioni generali
-La presente licenza è rilasciata a norma del regolamento (CE) n. 1072/2009.
-Essa permette al titolare di effettuare, su tutte le relazioni di traffico, per i tragitti
-effettuati sul territorio della Comunità e, se del caso, alle condizioni che essa stabilisce, trasporti internazionali di merci su strada per conto terzi:
-
-19
-20
-
-Nome o ragione sociale e indirizzo completo del trasportatore.
-Firma e timbro dell’autorità o organismo competente che rilascia la licenza.
-
-43
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-–
-
-il cui punto di partenza ed il cui punto di arrivo si trovano in due Stati membri diversi, con o senza transito attraverso uno o più Stati membri o paesi
-terzi;
-
-–
-
-in partenza da uno Stato membro e a destinazione di un paese terzo o viceversa, con o senza transito attraverso uno o più Stati membri o paesi terzi;
-
-–
-
-tra paesi terzi con transito sul territorio di uno o più Stati membri,
-
-nonché gli spostamenti a vuoto in relazione con tali trasporti.
-Nel caso di un trasporto in partenza da uno Stato membro e a destinazione di un
-paese terzo e viceversa, la presente autorizzazione è valida sul territorio della Comunità. Essa è valida nello Stato membro di carico e scarico solo una volta concluso
-l’accordo necessario tra la Comunità e il paese terzo in questione ai sensi del regolamento (CE) n. 1072/2009.
-La presente licenza è personale e non è cedibile a terzi.
-L’autorità competente dello Stato membro che l’ha rilasciata può ritirarla qualora il
-trasportatore:
-–
-
-abbia omesso di osservare tutte le condizioni cui è soggetto l’uso della licenza;
-
-–
-
-abbia fornito informazioni inesatte circa i dati richiesti per il rilascio o il rinnovo della licenza.
-
-L’originale della licenza deve essere conservato dall’impresa di trasporto.
-Una copia certificata conforme della licenza deve trovarsi a bordo del veicolo21. Nel
-caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si
-riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio
-non siano immatricolati o ammessi alla circolazione a nome del titolare della licenza
-stessa o siano immatricolati o ammessi alla circolazione in un altro Stato.
-La licenza deve essere esibita ogniqualvolta gli agenti preposti al controllo ne facciano richiesta.
-Il titolare è tenuto a rispettare sul territorio di ogni Stato membro le disposizioni
-legislative, regolamentari e amministrative in vigore in tale Stato, in particolare
-quelle in materia di trasporto e di circolazione.
-
-21
-
-44
-
-Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro o un
-veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato membro, adibiti esclusivamente al trasporto merci.
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-Allegato 422
-
-Trasporti e spostamenti a vuoto in relazione con tali trasporti
-esonerati da ogni regime di licenza o autorizzazione di trasporto
 1. I trasporti postali effettuati nell’ambito di un regime di servizio universale.
+
 2. I trasporti di veicoli danneggiati o da riparare.
-3. I trasporti di merci con autoveicoli la cui massa a carico autorizzata, compresa
-quella dei rimorchi, non superi 3,5 tonnellate.
+
+3. I trasporti di merci con autoveicoli la cui massa a carico autorizzata, compresa quella dei rimorchi, non superi 3,5 tonnellate.
+
 4. I trasporti di merci con autoveicoli sempreché sussistano le condizioni seguenti:
-a)
 
-le merci trasportate appartengono all’impresa o sono state da essa vendute,
-acquistate, date o prese in affitto, prodotte, estratte, trasformate o riparate;
-
-b)
-
-il trasporto serve a far affluire le merci all’impresa, a spedirle dall’impresa
-stessa, oppure a spostarle all’interno dell’impresa o, per esigenze aziendali,
-all’esterno dell’impresa stessa;
-
-c)
-
-gli autoveicoli adibiti a tale trasporto sono guidati da personale impiegato
-dall’impresa o messo a disposizione da quest’ultima conformemente a un
-obbligo contrattuale;
-
-d)
-
-i veicoli che trasportano le merci appartengono all’impresa o sono stati da
-questa acquistati a credito o noleggiati, a condizione che in quest’ultimo caso essi soddisfino le condizioni previste dalla direttiva 2006/1/CE23;
-Questa disposizione non si applica in caso di uso di un veicolo di sostituzione durante un guasto di breve durata del veicolo usato normalmente;
-
-e)
-
-il trasporto deve costituire soltanto un’attività accessoria nell’ambito di tutte
-le attività dell’impresa.
+- a) le merci trasportate appartengono all’impresa o sono state da essa vendute, acquistate, date o prese in affitto, prodotte, estratte, trasformate o riparate;
+- b) il trasporto serve a far affluire le merci all’impresa, a spedirle dall’impresa stessa, oppure a spostarle all’interno dell’impresa o, per esigenze aziendali, all’esterno dell’impresa stessa;
+- c) gli autoveicoli adibiti a tale trasporto sono guidati da personale impiegato dall’impresa o messo a disposizione da quest’ultima conformemente a un obbligo contrattuale;
+- d) i veicoli che trasportano le merci appartengono all’impresa o sono stati da questa acquistati a credito o noleggiati, a condizione che in quest’ultimo caso essi soddisfino le condizioni previste dalla direttiva 2006/1/CE[^19];
+- Questa disposizione non si applica in caso di uso di un veicolo di sostituzione durante un guasto di breve durata del veicolo usato normalmente;
+- e) il trasporto deve costituire soltanto un’attività accessoria nell’ambito di tutte le attività dell’impresa.
 
 5. I trasporti di medicinali, apparecchi e attrezzature mediche, nonché di altri articoli necessari in caso di soccorsi urgenti, soprattutto in caso di calamità naturali.
 
-22
-
-23
-
-Nuovo testo giusta l’art. 1 n. 3 della Dec. n. 1/2015 del Comitato dei trasporti terrestri
-Comunità/Svizzera del 16 dic. 2015, in vigore per la Svizzera dal 1° gen. 2016
-(RU 2016 433).
-Direttiva 2006/1/CE del Parlamento europeo e del Consiglio, del 18 gennaio 2006,
-relativa all’utilizzazione di veicoli noleggiati senza conducente per il trasporto di merci su
-strada (versione codificata) (GU L 33 del 4.2.2006, pag. 82).
-
-45
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Allegato 5
 
-Elenco delle disposizioni contenute negli accordi bilaterali
-stradali firmati dalla Svizzera con gli Stati membri della
-Comunità e relativi al trasporto di merci nel traffico triangolare
-Paese:
+# Elenco delle disposizioni contenute negli accordi bilaterali stradali firmati dalla Svizzera con gli Stati membri della Comunità e relativi al trasporto di merci nel traffico triangolare
+
+| Paese: | Accordo firmato il: | Entrato in vigore il: | Condizioni: |
+|---|---|---|---|
+| Germania | 17.12.1953[^20] | 1.2.1954 | *Articolo 7<br>*Secondo il diritto nazionale: traffico triangolare propriamente detto autorizzato; traffico triangolare impropriamente detto vietato. |
+| Austria | 22.10.1958[^21] | 4.4.1959 | *Articolo 8*<br>Gli imprenditori che hanno il diritto di effettuare trasporti di merci sono autorizzati a trasportare, su veicoli immatricolati in uno degli Stati contraenti:a. merci a destinazione o in provenienza da uno degli Stati Traffico triangolare propriamente detto autorizzato. Traffico triangolare impropriamente detto vietato. |
+| Belgio | 25.2.1975[^22] | 24.7.1975 | *Articolo 4, paragrafo 1, lettera b<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
+| Danimarca | 27.8.1981[^23] | 25.3.1982 | *Articolo 4, paragrafo 2<br>*I trasporti in provenienza da un paese terzo a destinazione dell’altra parte contraente, o in partenza dall’altra parte contraente e a destinazione di un paese terzo sono soggetti ad autorizzazione rilasciata caso per caso dall’altra parte contraente. |
+| Spagna | 23.1.1963[^24] | 21.8.1963 | *Protocollo del 29 ottobre 1971:<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
+| Finlandia | 16.1.1980[^25] | 28.5.1981 | *Articolo 6, paragrafo 2* *+ verbale* della riunione della Commissione mista elvetico-finlandese del 23 e 24 maggio 1989 punto 2.2.:<br>traffico triangolare propriamente detto e impropriamente detto consentito previa autorizzazione. |
+| Francia | 20.11.1951[^26] | 1.4.1952 | Secondo il diritto nazionale. *Trasportatori svizzeri*: traffico triangolare propriamente e impropriamente detto vietato in Francia. *Trasportatori francesi*: traffico triangolare propriamente e impropriamente detto autorizzato in Svizzera. |
+| Grecia | 8.8.1970[^27] | 6.9.1971 | *Articolo 3 + verbale*della riunione della Commissione mista greco-svizzera, svoltasi dall’11 al 13 dicembre 1972 = Traffico triangolare propriamente e impropriamente detto consentito (con autorizzazioni speciali contingentate). |
+| Italia | –– | –– | Verbale della riunione della Commissione mista italo-svizzera del 14 giugno 1993. *Trasportatori svizzeri*: autorizzazioni contingentate per il traffico triangolare propriamente detto. Il traffico triangolare impropriamente detto è vietato. *Trasportatori italiani*: traffico triangolare propriamente detto consentito, senza necessità di autorizzazione. Autorizzazioni contingentate per il traffico triangolare impropriamente detto. |
+| Irlanda | –– | –– | Secondo il diritto nazionale. *Trasportatori svizzeri*: traffico triangolare propriamente e impropriamente detto vietato, salvo autorizzazione rilasciata dalle autorità irlandesi. *Trasportatori irlandesi*: traffico triangolare propriamente e impropriamente detto consentito nel traffico con la Svizzera. |
+| Lussemburgo | 17.5.1972[^28] | 1.6.1972 | L’Accordo si applica esclusivamente al trasporto di viaggiatori. Non sono stati presi accordi sul trasporto di merci. Traffico triangolare consentito secondo il diritto nazionale. (Applicazione del principio della reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito. |
+| Paesi Bassi | 20.5.1952[^29] | 15.6.1952 | L’Accordo si applica esclusivamente al trasporto di viaggiatori. Non sono stati presi accordi sul trasporto di merci. Traffico triangolare consentito secondo il diritto nazionale. (Applicazione del principio della reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito. |
+| Portogallo | 28.6.1973[^30] | 1.1.1974 | Traffico triangolare propriamente ed impropriamente detto liberalizzato in virtù della decisione presa nella riunione della Commissione mista elvetico-portoghese del <br>6 giugno 1996. |
+| Regno Unito | 20.12.1974[^31] | 21.11.1975 | *Articolo 3, lettera b<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
+| Svezia | 12.12.1973[^32] | 22.4.1974 | *Articolo 4, paragrafi 1 e 2<br>*Traffico triangolare consentito con autorizzazioni speciali contingentate. |
+| Traffico triangolare propriamente detto = quando il veicolo transita, secondo l’itinerario normale, nel paese in cui è immatricolato. Per esempio, un veicolo svizzero che effettua un trasporto dalla Germania all’Italia passando per la Svizzera. [tab]Traffico triangolare impropriamente detto = quando il veicolo non transita nel paese in cui è immatricolato. Per esempio un veicolo svizzero che effettua un trasporto dalla Germania all’Italia passando per l’Austria. |  |  |  |
 
-Accordo firmato il: Entrato in vigore il: Condizioni:
-
-Germania
-
-17.12.195324
-
-1.2.1954
-
-Austria
-
-22.10.195825
-
-4.4.1959
-
-Belgio
-
-25.2.197526
-
-24.7.1975
-
-Danimarca
-
-27.8.198127
-
-25.3.1982
-
-Spagna
-
-23.1.196328
-
-21.8.1963
-
-Finlandia
-
-16.1.198029
-
-28.5.1981
-
-24
-25
-26
-27
-28
-29
-
-46
-
-RS 0.741.619.136
-RS 0.741.619.163
-RS 0.741.619.172
-RS 0.741.619.314
-RS 0.741.619.332
-RS 0.741.619.345
-
-Articolo 7
-Secondo il diritto nazionale: traffico triangolare propriamente detto autorizzato; traffico
-triangolare impropriamente detto vietato.
-Articolo 8
-Gli imprenditori che hanno il diritto di
-effettuare trasporti di merci sono autorizzati a
-trasportare, su veicoli immatricolati in uno
-degli Stati contraenti:
-a. merci a destinazione o in provenienza da
-uno degli Stati
-Traffico triangolare propriamente detto
-autorizzato.
-Traffico triangolare impropriamente detto
-vietato.
-Articolo 4, paragrafo 1, lettera b
-Traffico triangolare propriamente detto
-autorizzato.
-Traffico triangolare impropriamente detto
-vietato.
-Articolo 4, paragrafo 2
-I trasporti in provenienza da un paese terzo a
-destinazione dell’altra parte contraente, o in
-partenza dall’altra parte contraente e a
-destinazione di un paese terzo sono soggetti
-ad autorizzazione rilasciata caso per caso
-dall’altra parte contraente.
-Protocollo del 29 ottobre 1971:
-Traffico triangolare propriamente detto
-autorizzato.
-Traffico triangolare impropriamente detto
-vietato.
-Articolo 6, paragrafo 2 + verbale della
-riunione della Commissione mista elveticofinlandese del 23 e 24 maggio 1989 punto
-2.2.:
-traffico triangolare propriamente detto e
-impropriamente detto consentito previa
-autorizzazione.
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-Paese:
-
-Accordo firmato il: Entrato in vigore il: Condizioni:
-
-Francia
-
-20.11.195130
-
-1.4.1952
-
-Grecia
-
-8.8.197031
-
-6.9.1971
-
-Italia
-
-––
-
-––
-
-Irlanda
-
-––
-
-––
-
-Lussemburgo 17.5.197232
-
-1.6.1972
-
-20.5.195233
-
-15.6.1952
-
-Paesi Bassi
-
-30
-31
-32
-33
-
-0.740.72
-
-Secondo il diritto nazionale.
-Trasportatori svizzeri: traffico triangolare
-propriamente e impropriamente detto vietato
-in Francia.
-Trasportatori francesi: traffico triangolare
-propriamente e impropriamente detto autorizzato in Svizzera.
-Articolo 3 + verbale della riunione della
-Commissione mista greco-svizzera, svoltasi
-dall’11 al 13 dicembre 1972 = Traffico
-triangolare propriamente e impropriamente
-detto consentito (con autorizzazioni speciali
-contingentate).
-Verbale della riunione della Commissione
-mista italo-svizzera del 14 giugno 1993.
-Trasportatori svizzeri: autorizzazioni
-contingentate per il traffico triangolare
-propriamente detto. Il traffico triangolare
-impropriamente detto è vietato.
-Trasportatori italiani: traffico triangolare
-propriamente detto consentito, senza
-necessità di autorizzazione. Autorizzazioni
-contingentate per il traffico triangolare
-impropriamente detto.
-Secondo il diritto nazionale.
-Trasportatori svizzeri: traffico triangolare
-propriamente e impropriamente detto vietato,
-salvo autorizzazione rilasciata dalle autorità
-irlandesi.
-Trasportatori irlandesi: traffico triangolare
-propriamente e impropriamente detto
-consentito nel traffico con la Svizzera.
-L’Accordo si applica esclusivamente al
-trasporto di viaggiatori. Non sono stati presi
-accordi sul trasporto di merci. Traffico
-triangolare consentito secondo il diritto
-nazionale. (Applicazione del principio della
-reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito.
-L’Accordo si applica esclusivamente al
-trasporto di viaggiatori. Non sono stati presi
-accordi sul trasporto di merci. Traffico
-triangolare consentito secondo il diritto
-nazionale. (Applicazione del principio della
-reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito.
-
-RS 0.741.619.349.1
-RS 0.741.619.372
-RS 0.741.619.518
-RS 0.741.619.636
-
-47
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-Paese:
-
-Accordo firmato il: Entrato in vigore il: Condizioni:
-
-Portogallo
-
-28.6.197334
-
-1.1.1974
-
-Regno Unito 20.12.197435
-
-21.11.1975
-
-12.12.197336
-
-22.4.1974
-
-Svezia
-
-Traffico triangolare propriamente ed
-impropriamente detto liberalizzato in virtù
-della decisione presa nella riunione della
-Commissione mista elvetico-portoghese del
-6 giugno 1996.
-Articolo 3, lettera b
-Traffico triangolare propriamente detto
-autorizzato.
-Traffico triangolare impropriamente detto
-vietato.
-Articolo 4, paragrafi 1 e 2
-Traffico triangolare consentito con autorizzazioni speciali contingentate.
-
-Traffico triangolare propriamente detto = quando il veicolo transita, secondo l’itinerario
-normale, nel paese in cui è immatricolato. Per esempio, un veicolo svizzero che effettua un
-trasporto dalla Germania all’Italia passando per la Svizzera.
-Traffico triangolare impropriamente detto = quando il veicolo non transita nel paese in cui è
-immatricolato. Per esempio un veicolo svizzero che effettua un trasporto dalla Germania
-all’Italia passando per l’Austria.
-
-34
-35
-36
-
-48
-
-RS 0.741.619.654
-RS 0.741.619.367
-RS 0.741.619.714
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
 Allegato 6
 
-Esenzioni dal limite di peso e dal divieto di circolare la notte e la
-domenica
-I. Esenzione dal limite di peso per il periodo che scade il
-31 dicembre 2004
-Per viaggi che hanno origine all’estero a destinazione della zona svizzera vicina alla
-frontiera37 (e viceversa), sono autorizzate eccezioni, senza versamento di corrispettivi in denaro, per merci di qualunque tipo fino ad un peso totale di 40 t e, per il trasporto di contenitori ISO di 40 piedi in traffico combinato, fino a 44 t. Alcuni uffici
-doganali applicano pesi inferiori in funzione delle caratteristiche della rete stradale.
+# Esenzioni dal limite di peso e dal divieto di circolare la notte e la domenica
 
-II. Altre esenzioni dal limite di peso
-Per viaggi che hanno origine all’estero e destinati ad una località situata oltre la zona
-svizzera vicina alla frontiera38 (e viceversa) e per il transito attraverso la Svizzera
-può essere autorizzato un peso totale superiore al peso massimo autorizzato in
-Svizzera nel caso di trasporti non contemplati dall’articolo 8.
-a)
+## I. Esenzione dal limite di peso per il periodo che scade il 31 dicembre 2004
 
-per il trasporto di merci indivisibili quando, nonostante l’uso di un veicolo
-appropriato, le prescrizioni non possono essere rispettate;
+Per viaggi che hanno origine all’estero a destinazione della zona svizzera vicina alla frontiera[^33] (e viceversa), sono autorizzate eccezioni, senza versamento di corrispettivi in denaro, per merci di qualunque tipo fino ad un peso totale di 40 t e, per il trasporto di contenitori ISO di 40 piedi in traffico combinato, fino a 44 t. Alcuni uffici doganali applicano pesi inferiori in funzione delle caratteristiche della rete stradale.
 
-b)
+## II. Altre esenzioni dal limite di peso
 
-per il trasferimento o l’uso di veicoli speciali, in particolare veicoli da lavoro
-che, tenuto conto dell’uso cui sono destinati, non possono rispettare le prescrizioni in materia di pesi;
+Per viaggi che hanno origine all’estero e destinati ad una località situata oltre la zona svizzera vicina alla frontiera[^34] (e viceversa) e per il transito attraverso la Svizzera può essere autorizzato un peso totale superiore al peso massimo autorizzato in Svizzera nel caso di trasporti non contemplati dall’articolo 8.
 
-c)
+- a) per il trasporto di merci indivisibili quando, nonostante l’uso di un veicolo appropriato, le prescrizioni non possono essere rispettate;
+- b) per il trasferimento o l’uso di veicoli speciali, in particolare veicoli da lavoro che, tenuto conto dell’uso cui sono destinati, non possono rispettare le prescrizioni in materia di pesi;
+- c) per i trasporti di veicoli danneggiati o da riparare, in caso di urgenza;
+- d) per i trasporti di prodotti destinati al rifornimento degli aerei (*catering*);
+- e) per i percorsi stradali iniziali e finali di un trasporto combinato, di norma entro un raggio di 30 km dal terminale.
 
-per i trasporti di veicoli danneggiati o da riparare, in caso di urgenza;
+## III. Esenzione dal divieto di circolare la notte e la domenica
 
-d)
-
-per i trasporti di prodotti destinati al rifornimento degli aerei (catering);
-
-e)
-
-per i percorsi stradali iniziali e finali di un trasporto combinato, di norma
-entro un raggio di 30 km dal terminale.
-
-III. Esenzione dal divieto di circolare la notte e la domenica
 Sono previste le eccezioni seguenti al divieto di circolare la notte e la domenica:
-a)
 
-37
+- a)
+  *senza autorizzazione speciale*:
+  - – i viaggi effettuati per prestare i primi soccorsi in caso di catastrofi;
+  - – i viaggi effettuati per prestare i primi soccorsi in caso di incidenti in servizio, in particolare nelle imprese di trasporti pubblici e nei trasporti aerei;
+- b) *con autorizzazione speciale*:
+-
+  Per il trasporto di merci che, per la loro stessa natura, giustificano viaggi di notte e, per motivi fondati, di domenica, vale a dire:
+  - – prodotti agricoli deperibili (ad esempio bacche, ortofrutticoli, piante, compresi i fiori recisi, o succhi di frutta appena spremuti), durante tutto l’anno civile;
+  - – suini e pollame destinati alla macellazione;
+  - – latte fresco e prodotti lattiero-caseari deperibili;
+  - – materiale da circo, strumenti musicali di orchestre, accessori di teatro, ecc.;
+  - – quotidiani con articoli redazionali e invii postali spediti nel quadro del mandato legale di prestazione di servizi.
 
-38
+Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizzazioni valide per un periodo massimo di dodici mesi per un numero indeterminato di viaggi, a condizione che questi siano della stessa natura.
 
-senza autorizzazione speciale:
-– i viaggi effettuati per prestare i primi soccorsi in caso di catastrofi;
-– i viaggi effettuati per prestare i primi soccorsi in caso di incidenti in
-servizio, in particolare nelle imprese di trasporti pubblici e nei trasporti
-aerei;
+Allegato 7
 
-La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio
-doganale.
-La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio
-doganale.
+# Trasporti internazionali di viaggiatori in autobus
 
-49
-
-0.740.72
-b)
-
-Ordinamento generale e trasporto combinato
-
-con autorizzazione speciale:
-Per il trasporto di merci che, per la loro stessa natura, giustificano viaggi di
-notte e, per motivi fondati, di domenica, vale a dire:
-– prodotti agricoli deperibili (ad esempio bacche, ortofrutticoli, piante,
-compresi i fiori recisi, o succhi di frutta appena spremuti), durante tutto
-l’anno civile;
-– suini e pollame destinati alla macellazione;
-– latte fresco e prodotti lattiero-caseari deperibili;
-– materiale da circo, strumenti musicali di orchestre, accessori di teatro,
-ecc.;
-– quotidiani con articoli redazionali e invii postali spediti nel quadro del
-mandato legale di prestazione di servizi.
-
-Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizzazioni valide per un periodo massimo di dodici mesi per un numero indeterminato di
-viaggi, a condizione che questi siano della stessa natura.
-
-50
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-Allegato 739
-
-Trasporti internazionali di viaggiatori in autobus
-Art. 1
-
-Definizioni
+###### Art. 1 Definizioni
 
 Ai fini del presente Accordo si applicano le definizioni seguenti:
-1.
 
-Servizi regolari
+- 1. *Servizi regolari*
+- 1.1 Per servizi regolari si intendono i servizi che effettuano il trasporto di viaggiatori con una frequenza e su un itinerario determinati e dove i viaggiatori possono salire a bordo e scendere a fermate prestabilite. I servizi regolari sono accessibili a tutti, fatto salvo, se del caso, l’obbligo di prenotare.
+- Un eventuale adeguamento delle condizioni di esercizio del servizio non ne modifica il carattere regolare.
+- 1.2 Chiunque sia l’organizzatore dei trasporti, sono considerati altresì servizi regolari quelli che effettuano il trasporto di determinate categorie di viaggiatori, a esclusione di altri viaggiatori, purché tali servizi siano effettuati alle condizioni indicate al punto 1.1. Tali servizi sono denominati «servizi regolari specializzati».
+-
+  I servizi regolari specializzati comprendono in particolare:
+  - a) il trasporto di lavoratori dal domicilio al luogo di lavoro;
+  - b) il trasporto di scolari e studenti dal domicilio all’istituto scolastico.
+- L’adeguamento dell’organizzazione del trasporto alle diverse necessità degli utenti non modifica il carattere regolare dei servizi specializzati.
+- 1.3 L’organizzazione di servizi paralleli o temporanei, che servono la medesima clientela dei servizi regolari esistenti, la mancata effettuazione di talune fermate o l’effettuazione di fermate supplementari da parte di servizi regolari esistenti sono soggette alle medesime norme che disciplinano questi ultimi.
+- 2. *Servizi occasionali*
+- 2.1 Per servizi occasionali si intendono i servizi che non rispondono alla definizione di servizi regolari, compresi i servizi regolari specializzati, e che sono segnatamente caratterizzati dal fatto che trasportano gruppi costituiti su iniziativa di un committente o del trasportatore medesimo.
+- L’organizzazione di servizi paralleli o temporanei, paragonabili ai servizi regolari esistenti e che servono la medesima clientela di questi ultimi, è soggetta ad autorizzazione secondo la procedura di cui alla sezione I.
+- 2.2 I servizi di cui al presente punto 2 non perdono il carattere di servizio occasionale per il fatto di essere effettuati con una certa frequenza.
+- 2.3 I servizi occasionali possono essere offerti da un gruppo di trasportatori che agiscono per conto del medesimo committente.
+- I nomi dei trasportatori, nonché, se del caso, i punti in cui si effettuano le coincidenze durante il percorso, sono comunicati alle autorità competenti degli Stati membri dell’Unione europea interessati e della Svizzera, secondo modalità da definirsi ad opera del Comitato misto.
+- 3. *Trasporto per conto proprio*
+-
+  Per trasporti per conto proprio si intendono i trasporti effettuati da una persona fisica o giuridica, senza scopo di lucro e a fini non commerciali, quando:
+  - – l’attività di trasporto costituisce per tale persona fisica o giuridica soltanto un’attività accessoria;
+  - – i veicoli usati sono di proprietà di tale persona fisica o giuridica ovvero sono stati da essa acquistati a rate o hanno formato oggetto di un contratto di leasing a lungo termine e sono guidati da un dipendente di tale persona fisica o giuridica o da tale persona medesima, o ancora da personale impiegato dall’impresa o messo a disposizione da quest’ultima conformemente a un obbligo contrattuale.
 
-1.1
+## Sezione I: Servizi regolari soggetti ad autorizzazione
 
-Per servizi regolari si intendono i servizi che effettuano il trasporto di viaggiatori con una frequenza e su un itinerario determinati e dove i viaggiatori
-possono salire a bordo e scendere a fermate prestabilite. I servizi regolari sono accessibili a tutti, fatto salvo, se del caso, l’obbligo di prenotare.
-Un eventuale adeguamento delle condizioni di esercizio del servizio non ne
-modifica il carattere regolare.
+###### Art. 2 Natura dell’autorizzazione
 
-1.2
+<sup>1.</sup> L’autorizzazione è redatta a nome del trasportatore; non può essere ceduta da questi a terzi. Tuttavia, il trasportatore che ha ricevuto l’autorizzazione può, con il consenso delle autorità di cui all’articolo 3, paragrafo 1 del presente allegato, far svolgere il servizio da un subappaltatore. In tal caso il nome di quest’ultimo e la sua funzione di subappaltatore sono indicati nell’autorizzazione. Il subappaltatore deve soddisfare le condizioni indicate all’articolo 17 dell’Accordo.
 
-Chiunque sia l’organizzatore dei trasporti, sono considerati altresì servizi
-regolari quelli che effettuano il trasporto di determinate categorie di viaggiatori, a esclusione di altri viaggiatori, purché tali servizi siano effettuati alle
-condizioni indicate al punto 1.1. Tali servizi sono denominati «servizi regolari specializzati».
-I servizi regolari specializzati comprendono in particolare:
-a) il trasporto di lavoratori dal domicilio al luogo di lavoro;
-b) il trasporto di scolari e studenti dal domicilio all’istituto scolastico.
-L’adeguamento dell’organizzazione del trasporto alle diverse necessità degli
-utenti non modifica il carattere regolare dei servizi specializzati.
+Nel caso di un consorzio di imprese per l’esercizio di un servizio regolare, l’autorizzazione è redatta a nome di tutte le imprese. Essa è rilasciata all’impresa che gestisce il consorzio, con copia alle altre imprese. L’autorizzazione indica i nomi di tutti gli esercenti.
 
-1.3
+<sup>2.</sup> La validità massima dell’autorizzazione è di cinque anni.
 
-L’organizzazione di servizi paralleli o temporanei, che servono la medesima
-clientela dei servizi regolari esistenti, la mancata effettuazione di talune fermate o l’effettuazione di fermate supplementari da parte di servizi regolari
-esistenti sono soggette alle medesime norme che disciplinano questi ultimi.
+<sup>3.</sup>
 
-2.
+L’autorizzazione definisce quanto segue:
 
-Servizi occasionali
+- a) il tipo di servizio;
+- b) l’itinerario su cui si effettua il servizio, in particolare il punto di partenza e il punto di arrivo;
+- c) il periodo di validità dell’autorizzazione;
+- d) le fermate e gli orari.
 
-2.1
+<sup>4.</sup> L’autorizzazione deve essere conforme al modello fissato dal regolamento (UE) n. 361/2014[^35].
 
-Per servizi occasionali si intendono i servizi che non rispondono alla definizione di servizi regolari, compresi i servizi regolari specializzati, e che sono
-segnatamente caratterizzati dal fatto che trasportano gruppi costituiti su iniziativa di un committente o del trasportatore medesimo.
-L’organizzazione di servizi paralleli o temporanei, paragonabili ai servizi
-regolari esistenti e che servono la medesima clientela di questi ultimi, è soggetta ad autorizzazione secondo la procedura di cui alla sezione I.
+<sup>5.</sup> L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari sul territorio delle Parti contraenti.
 
-39
+<sup>6.</sup> L’impresa che gestisce un servizio regolare può utilizzare veicoli di rinforzo per far fronte a situazioni temporanee e eccezionali.
 
-Nuovo testo giusta l’art. 1 n. 1 della Dec. n. 1/2015 del Comitato dei trasporti terrestri
-Comunità/Svizzera del 16 dic. 2015, in vigore per la Svizzera dal 1° gen. 2016
-(RU 2016 433).
+In tal caso, il trasportatore deve provvedere affinché i documenti seguenti si trovino a bordo del veicolo:
 
-51
+- – una copia dell’autorizzazione del servizio regolare;
+- – una copia del contratto stipulato tra l’impresa che gestisce il servizio regolare e l’impresa che mette a disposizione i veicoli di rinforzo o un documento equivalente;
+- – una copia certificata conforme della licenza comunitaria per i trasportatori dell’Unione europea o di un’analoga licenza svizzera per i trasportatori svizzeri, rilasciata all’impresa che fornisce i veicoli supplementari per il servizio.
 
-0.740.72
+###### Art. 3 Presentazione delle domande di autorizzazione
 
-Ordinamento generale e trasporto combinato
+<sup>1.</sup> La presentazione delle domande di autorizzazione da parte degli operatori dell’Unione europea è effettuata conformemente alle disposizioni dell’articolo 7 del regolamento (CE) n. 1073/2009[^36] e la presentazione delle domande di autorizzazione da parte degli operatori svizzeri conformemente alle disposizioni del capitolo 3 dell’ordinanza del 4 novembre 2009[^37] sul trasporto di viaggiatori (OTV). Per i servizi esonerati da autorizzazione in Svizzera ma soggetti ad autorizzazione nell’Unione europea, la presentazione delle domande di autorizzazione da parte degli operatori svizzeri sarà effettuata presso le autorità competenti svizzere se il punto di partenza di questi servizi è situato in Svizzera.
 
-2.2
+<sup>2.</sup> Le domande devono essere conformi al modello fissato dal regolamento (UE) n. 361/2014.
 
-I servizi di cui al presente punto 2 non perdono il carattere di servizio occasionale per il fatto di essere effettuati con una certa frequenza.
+<sup>3.</sup> A sostegno della domanda di autorizzazione, il richiedente fornisce tutte le informazioni complementari che ritiene utili o che gli sono chieste dalle autorità competenti per l’autorizzazione, in particolare uno schema di guida che consenta di controllare l’osservanza della normativa relativa ai tempi di guida e ai periodi di riposo, nonché una copia della licenza comunitaria per il trasporto internazionale di viaggiatori su strada per conto terzi per i trasportatori dell’Unione europea o di un’analoga licenza svizzera per i trasportatori svizzeri, rilasciata all’impresa che gestisce il servizio regolare.
 
-2.3
+###### Art. 4 Procedura di autorizzazione
 
-I servizi occasionali possono essere offerti da un gruppo di trasportatori che
-agiscono per conto del medesimo committente.
-I nomi dei trasportatori, nonché, se del caso, i punti in cui si effettuano le
-coincidenze durante il percorso, sono comunicati alle autorità competenti
-degli Stati membri dell’Unione europea interessati e della Svizzera, secondo
-modalità da definirsi ad opera del Comitato misto.
+<sup>1.</sup> L’autorizzazione è rilasciata con l’accordo delle autorità competenti delle Parti contraenti nel cui territorio vengono presi a bordo o fatti scendere i viaggiatori. L’autorità di rilascio inoltra a queste ultime – nonché alle autorità competenti degli Stati membri dell’Unione europea il cui territorio è attraversato senza che siano presi a bordo o deposti viaggiatori – una copia della domanda e di ogni altra documentazione utile, insieme con la propria valutazione.
 
-3.
+<sup>2.</sup> Le autorità competenti della Svizzera e degli Stati membri dell’Unione europea cui è stato chiesto l’accordo notificano entro due mesi la loro decisione alle autorità di rilascio. Tale termine decorre dalla data di ricevimento della richiesta di accordo che figura nell’avviso di ricevimento. La mancata risposta entro tale termine da parte delle autorità consultate vale come risposta positiva e l’autorità di rilascio concede l’autorizzazione. La decisione notificata dalle autorità competenti degli Stati membri cui è stato chiesto l’accordo, se negativa, è opportunamente motivata.
 
-Trasporto per conto proprio
-Per trasporti per conto proprio si intendono i trasporti effettuati da una
-persona fisica o giuridica, senza scopo di lucro e a fini non commerciali,
-quando:
-– l’attività di trasporto costituisce per tale persona fisica o giuridica soltanto un’attività accessoria;
-– i veicoli usati sono di proprietà di tale persona fisica o giuridica ovvero
-sono stati da essa acquistati a rate o hanno formato oggetto di un contratto di leasing a lungo termine e sono guidati da un dipendente di tale
-persona fisica o giuridica o da tale persona medesima, o ancora da personale impiegato dall’impresa o messo a disposizione da quest’ultima
-conformemente a un obbligo contrattuale.
+<sup>3.</sup> Fatti salvi i paragrafi 7 e 8, l’autorità di rilascio prende una decisione entro quattro mesi dalla data di presentazione della domanda da parte del trasportatore.
 
-Sezione I: Servizi regolari soggetti ad autorizzazione
-Art. 2
+<sup>4.</sup>
 
-Natura dell’autorizzazione
+L’autorizzazione è rilasciata a meno che:
 
-1. L’autorizzazione è redatta a nome del trasportatore; non può essere ceduta da
-questi a terzi. Tuttavia, il trasportatore che ha ricevuto l’autorizzazione può, con il
-consenso delle autorità di cui all’articolo 3, paragrafo 1 del presente allegato, far
-svolgere il servizio da un subappaltatore. In tal caso il nome di quest’ultimo e la sua
-funzione di subappaltatore sono indicati nell’autorizzazione. Il subappaltatore deve
-soddisfare le condizioni indicate all’articolo 17 dell’Accordo.
-Nel caso di un consorzio di imprese per l’esercizio di un servizio regolare, l’autorizzazione è redatta a nome di tutte le imprese. Essa è rilasciata all’impresa che
-gestisce il consorzio, con copia alle altre imprese. L’autorizzazione indica i nomi di
-tutti gli esercenti.
-2. La validità massima dell’autorizzazione è di cinque anni.
-3. L’autorizzazione definisce quanto segue:
+- a) il richiedente non sia in grado di effettuare il servizio oggetto della domanda con il materiale di cui dispone direttamente;
+- b) il richiedente non abbia rispettato in passato le normative nazionali o internazionali in materia di trasporti su strada, in particolare le condizioni e i requisiti relativi alle autorizzazioni per servizi di trasporto internazionale di viaggiatori, o abbia commesso gravi infrazioni delle regolamentazioni in materia di trasporti stradali, in particolare per quanto riguarda le norme applicabili ai veicoli e le ore di guida e di riposo dei conducenti;
+- c) in caso di domanda di rinnovo dell’autorizzazione, le condizioni di quest’ultima non siano state rispettate;
+- d) l’autorità competente di una Parte contraente decida, in base ad analisi dettagliata, che il servizio interessato comprometterebbe gravemente, sulle tratte dirette interessate, l’esistenza di un servizio comparabile coperto da uno o più contratti di servizio pubblico conformi al diritto in vigore della Parte contraente. In questo caso, l’autorità competente definisce criteri non discriminatori che permettano di determinare se il servizio oggetto della domanda comprometterebbe gravemente l’esistenza del servizio comparabile summenzionato e li comunica al Comitato misto su richiesta di quest’ultimo;
+- e) l’autorità competente di una Parte contraente decida, in base ad analisi dettagliata, che lo scopo principale del servizio non è trasportare passeggeri tra fermate ubicate nei territori delle Parti contraenti.
+- Qualora un servizio internazionale di autobus esistente comprometta gravemente, sulle tratte dirette interessate, l’esistenza di un servizio comparabile coperto da uno o più contratti di servizio pubblico conformi al diritto della Parte contraente in seguito a circostanze eccezionali impossibili da prevedere al momento del rilascio dell’autorizzazione, l’autorità competente di una Parte contraente può, con l’accordo del Comitato misto, sospendere o ritirare l’autorizzazione ad esercitare un servizio internazionale di autobus dopo un preavviso di sei mesi al trasportatore.
+- Il fatto che un trasportatore offra prezzi inferiori a quelli offerti da altri trasportatori stradali, oppure che il collegamento in questione sia già effettuato da altri trasportatori stradali, non può costituire di per sé una giustificazione per respingere la domanda.
 
-52
+<sup>5.</sup> L’autorità di rilascio può respingere le domande esclusivamente per motivi compatibili con il presente Accordo.
 
-a)
+<sup>6.</sup> Se la procedura per la formazione dell’accordo di cui al paragrafo 1 non ha esito positivo, si può adire il Comitato misto.
 
-il tipo di servizio;
+<sup>7.</sup> Il Comitato misto adotta quanto prima una decisione, che entra in vigore entro trenta giorni dalla sua notifica alla Svizzera e agli Stati membri dell’Unione europea interessati.
 
-b)
+<sup>8.</sup> Dopo aver espletato la procedura prevista nel presente articolo, l’autorità di rilascio ne informa tutte le autorità di cui al paragrafo 1, inviando loro, se del caso, una copia dell’autorizzazione.
 
-l’itinerario su cui si effettua il servizio, in particolare il punto di partenza e il
-punto di arrivo;
+###### Art. 5 Rilascio e rinnovo dell’autorizzazione
 
-c)
+<sup>1.</sup> Al termine della procedura di cui all’articolo 4 del presente allegato, l’autorità di rilascio concede l’autorizzazione o ne respinge formalmente la domanda.
 
-il periodo di validità dell’autorizzazione;
+<sup>2.</sup> Il rigetto di una domanda deve essere motivato. Le parti contraenti garantiscono ai trasportatori la possibilità di far valere i propri interessi in caso di rigetto della loro domanda.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+<sup>3.</sup> L’articolo 4 del presente allegato si applica, mutatis mutandis, alle domande di rinnovo di un’autorizzazione o di modifica delle condizioni poste all’esecuzione dei servizi soggetti ad autorizzazione.
 
-d)
+In caso di una modifica scarsamente rilevante delle condizioni di esercizio, segnatamente un adeguamento delle frequenze, delle tariffe e degli orari, è sufficiente che l’autorità di rilascio comunichi l’informazione relativa alla modifica alle autorità competenti dell’altra Parte contraente.
 
-0.740.72
+###### Art. 6 Scadenza dell’autorizzazione
 
-le fermate e gli orari.
+La procedura da seguire in materia di scadenza di un’autorizzazione è conforme alle disposizioni dell’articolo 10 del regolamento (CE) n. 1073/2009 e all’articolo 46 OTV.
 
-4. L’autorizzazione deve essere conforme al modello fissato dal regolamento (UE)
-n. 361/201440.
-5. L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari
-sul territorio delle Parti contraenti.
-6. L’impresa che gestisce un servizio regolare può utilizzare veicoli di rinforzo per
-far fronte a situazioni temporanee e eccezionali.
-In tal caso, il trasportatore deve provvedere affinché i documenti seguenti si trovino
-a bordo del veicolo:
-–
+###### Art. 7 Obblighi dei trasportatori
 
-una copia dell’autorizzazione del servizio regolare;
+<sup>1.</sup> Salvo in caso di forza maggiore, l’impresa che gestisce un servizio regolare è tenuta ad adottare, sino alla scadenza dell’autorizzazione, tutte le misure necessarie per garantire un servizio di trasporto che risponda alle norme di continuità, regolarità e capacità, nonché alle altre condizioni fissate dall’autorità competente in conformità dell’articolo 2, paragrafo 3 del presente allegato.
 
-–
+<sup>2.</sup> Il trasportatore è tenuto a pubblicare l’itinerario su cui si effettua il servizio, le fermate, gli orari, le tariffe e le altre condizioni di esercizio, in modo da garantire a tutti gli utenti facile accesso a tali informazioni.
 
-una copia del contratto stipulato tra l’impresa che gestisce il servizio regolare e l’impresa che mette a disposizione i veicoli di rinforzo o un documento equivalente;
+<sup>3.</sup> La Svizzera e gli Stati membri dell’Unione europea interessati hanno la facoltà di apportare, di comune accordo e d’intesa con il titolare dell’autorizzazione, modifiche alle condizioni di esercizio di un servizio regolare.
 
-–
+## Sezione II: Servizi occasionali e altri servizi non soggetti ad autorizzazione
 
-una copia certificata conforme della licenza comunitaria per i trasportatori
-dell’Unione europea o di un’analoga licenza svizzera per i trasportatori svizzeri, rilasciata all’impresa che fornisce i veicoli supplementari per il servizio.
+###### Art. 8 Documento di controllo
 
-Art. 3
+<sup>1.</sup> Per i servizi di cui all’articolo 18, paragrafo 1 dell’Accordo è necessario un documento di controllo (foglio di viaggio).
 
-Presentazione delle domande di autorizzazione
+<sup>2.</sup> I trasportatori che effettuano servizi occasionali devono compilare il foglio di viaggio prima di ciascun viaggio.
 
-1. La presentazione delle domande di autorizzazione da parte degli operatori
-dell’Unione europea è effettuata conformemente alle disposizioni dell’articolo 7 del
-regolamento (CE) n. 1073/200941 e la presentazione delle domande di autorizzazione da parte degli operatori svizzeri conformemente alle disposizioni del capitolo 3
-dell’ordinanza del 4 novembre 200942 sul trasporto di viaggiatori (OTV). Per i
-servizi esonerati da autorizzazione in Svizzera ma soggetti ad autorizzazione
-nell’Unione europea, la presentazione delle domande di autorizzazione da parte
-degli operatori svizzeri sarà effettuata presso le autorità competenti svizzere se il
-punto di partenza di questi servizi è situato in Svizzera.
-2. Le domande devono essere conformi al modello fissato dal regolamento (UE)
-n. 361/2014.
-3. A sostegno della domanda di autorizzazione, il richiedente fornisce tutte le informazioni complementari che ritiene utili o che gli sono chieste dalle autorità competenti per l’autorizzazione, in particolare uno schema di guida che consenta di controllare l’osservanza della normativa relativa ai tempi di guida e ai periodi di riposo,
-40
+<sup>3.</sup> I libretti di fogli di viaggio sono rilasciati dalle autorità competenti della Svizzera e dello Stato membro dell’Unione europea in cui è stabilito il trasportatore, o da organismi da esse designati.
 
-41
+<sup>4.</sup> Il modello del documento di controllo e le modalità di uso sono determinati dal regolamento (UE) n. 361/2014.
 
-42
+<sup>5.</sup> Nel caso dei servizi di cui all’articolo 18, paragrafo 2 dell’Accordo, il contratto, o una copia certificata conforme di esso, funge da documento di controllo.
 
-Regolamento (UE) n. 361/2014 della Commissione, del 9 aprile 2014, recante modalità di
-esecuzione del regolamento (CE) n. 1073/2009 con riguardo ai documenti per il trasporto
-internazionale di passeggeri mediante autobus e che abroga il regolamento (CE) n.
-2121/98 della Commissione (GU L 107 del 10.4.2014, pag. 39).
-Regolamento (CE) n. 1073/2009 del Parlamento europeo e del Consiglio, del 21 ottobre
-2009, che fissa norme comuni per l’accesso al mercato internazionale dei servizi di trasporto effettuati con autobus e che modifica il regolamento (CE) n. 561/2006 (GU L 300
-del 14.11.2009, pag. 88), modificato da ultimo dal regolamento (UE) n. 517/2013 del
-Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
-RS 745.11
+###### Art. 9 Attestazione
 
-53
+L’attestazione di cui all’articolo 18, paragrafo 6 dell’Accordo è rilasciata dall’autorità competente della Svizzera o dello Stato membro dell’Unione europea in cui è immatricolato il veicolo.
 
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
-nonché una copia della licenza comunitaria per il trasporto internazionale di viaggiatori su strada per conto terzi per i trasportatori dell’Unione europea o di
-un’analoga licenza svizzera per i trasportatori svizzeri, rilasciata all’impresa che
-gestisce il servizio regolare.
-Art. 4
-
-Procedura di autorizzazione
-
-1. L’autorizzazione è rilasciata con l’accordo delle autorità competenti delle Parti
-contraenti nel cui territorio vengono presi a bordo o fatti scendere i viaggiatori.
-L’autorità di rilascio inoltra a queste ultime – nonché alle autorità competenti degli
-Stati membri dell’Unione europea il cui territorio è attraversato senza che siano presi
-a bordo o deposti viaggiatori – una copia della domanda e di ogni altra documentazione utile, insieme con la propria valutazione.
-2. Le autorità competenti della Svizzera e degli Stati membri dell’Unione europea cui
-è stato chiesto l’accordo notificano entro due mesi la loro decisione alle autorità di
-rilascio. Tale termine decorre dalla data di ricevimento della richiesta di accordo che
-figura nell’avviso di ricevimento. La mancata risposta entro tale termine da parte delle
-autorità consultate vale come risposta positiva e l’autorità di rilascio concede
-l’autorizzazione. La decisione notificata dalle autorità competenti degli Stati membri
-cui è stato chiesto l’accordo, se negativa, è opportunamente motivata.
-3. Fatti salvi i paragrafi 7 e 8, l’autorità di rilascio prende una decisione entro quattro mesi dalla data di presentazione della domanda da parte del trasportatore.
-4. L’autorizzazione è rilasciata a meno che:
-
-54
-
-a)
-
-il richiedente non sia in grado di effettuare il servizio oggetto della domanda
-con il materiale di cui dispone direttamente;
-
-b)
-
-il richiedente non abbia rispettato in passato le normative nazionali o internazionali in materia di trasporti su strada, in particolare le condizioni e i requisiti relativi alle autorizzazioni per servizi di trasporto internazionale di
-viaggiatori, o abbia commesso gravi infrazioni delle regolamentazioni in
-materia di trasporti stradali, in particolare per quanto riguarda le norme applicabili ai veicoli e le ore di guida e di riposo dei conducenti;
-
-c)
-
-in caso di domanda di rinnovo dell’autorizzazione, le condizioni di quest’ultima non siano state rispettate;
-
-d)
-
-l’autorità competente di una Parte contraente decida, in base ad analisi dettagliata, che il servizio interessato comprometterebbe gravemente, sulle tratte dirette interessate, l’esistenza di un servizio comparabile coperto da uno o
-più contratti di servizio pubblico conformi al diritto in vigore della Parte
-contraente. In questo caso, l’autorità competente definisce criteri non discriminatori che permettano di determinare se il servizio oggetto della domanda comprometterebbe gravemente l’esistenza del servizio comparabile
-summenzionato e li comunica al Comitato misto su richiesta di quest’ultimo;
-
-e)
-
-l’autorità competente di una Parte contraente decida, in base ad analisi dettagliata, che lo scopo principale del servizio non è trasportare passeggeri tra
-fermate ubicate nei territori delle Parti contraenti.
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-Qualora un servizio internazionale di autobus esistente comprometta gravemente, sulle tratte dirette interessate, l’esistenza di un servizio comparabile
-coperto da uno o più contratti di servizio pubblico conformi al diritto della
-Parte contraente in seguito a circostanze eccezionali impossibili da prevedere al momento del rilascio dell’autorizzazione, l’autorità competente di una
-Parte contraente può, con l’accordo del Comitato misto, sospendere o ritirare
-l’autorizzazione ad esercitare un servizio internazionale di autobus dopo un
-preavviso di sei mesi al trasportatore.
-Il fatto che un trasportatore offra prezzi inferiori a quelli offerti da altri trasportatori stradali, oppure che il collegamento in questione sia già effettuato
-da altri trasportatori stradali, non può costituire di per sé una giustificazione
-per respingere la domanda.
-5. L’autorità di rilascio può respingere le domande esclusivamente per motivi compatibili con il presente Accordo.
-6. Se la procedura per la formazione dell’accordo di cui al paragrafo 1 non ha esito
-positivo, si può adire il Comitato misto.
-7. Il Comitato misto adotta quanto prima una decisione, che entra in vigore entro
-trenta giorni dalla sua notifica alla Svizzera e agli Stati membri dell’Unione europea
-interessati.
-8. Dopo aver espletato la procedura prevista nel presente articolo, l’autorità di rilascio ne informa tutte le autorità di cui al paragrafo 1, inviando loro, se del caso, una
-copia dell’autorizzazione.
-Art. 5
-
-Rilascio e rinnovo dell’autorizzazione
-
-1. Al termine della procedura di cui all’articolo 4 del presente allegato, l’autorità di
-rilascio concede l’autorizzazione o ne respinge formalmente la domanda.
-2. Il rigetto di una domanda deve essere motivato. Le parti contraenti garantiscono
-ai trasportatori la possibilità di far valere i propri interessi in caso di rigetto della
-loro domanda.
-3. L’articolo 4 del presente allegato si applica, mutatis mutandis, alle domande di
-rinnovo di un’autorizzazione o di modifica delle condizioni poste all’esecuzione dei
-servizi soggetti ad autorizzazione.
-In caso di una modifica scarsamente rilevante delle condizioni di esercizio, segnatamente un adeguamento delle frequenze, delle tariffe e degli orari, è sufficiente che
-l’autorità di rilascio comunichi l’informazione relativa alla modifica alle autorità
-competenti dell’altra Parte contraente.
-Art. 6
-
-Scadenza dell’autorizzazione
-
-La procedura da seguire in materia di scadenza di un’autorizzazione è conforme alle
-disposizioni dell’articolo 10 del regolamento (CE) n. 1073/2009 e all’articolo 46
-OTV.
-
-55
-
-0.740.72
-Art. 7
-
-Ordinamento generale e trasporto combinato
-
-Obblighi dei trasportatori
-
-1. Salvo in caso di forza maggiore, l’impresa che gestisce un servizio regolare è
-tenuta ad adottare, sino alla scadenza dell’autorizzazione, tutte le misure necessarie
-per garantire un servizio di trasporto che risponda alle norme di continuità, regolarità
-e capacità, nonché alle altre condizioni fissate dall’autorità competente in conformità
-dell’articolo 2, paragrafo 3 del presente allegato.
-2. Il trasportatore è tenuto a pubblicare l’itinerario su cui si effettua il servizio, le
-fermate, gli orari, le tariffe e le altre condizioni di esercizio, in modo da garantire a
-tutti gli utenti facile accesso a tali informazioni.
-3. La Svizzera e gli Stati membri dell’Unione europea interessati hanno la facoltà di
-apportare, di comune accordo e d’intesa con il titolare dell’autorizzazione, modifiche alle condizioni di esercizio di un servizio regolare.
-
-Sezione II:
-Servizi occasionali e altri servizi non soggetti ad autorizzazione
-Art. 8
-
-Documento di controllo
-
-1. Per i servizi di cui all’articolo 18, paragrafo 1 dell’Accordo è necessario un
-documento di controllo (foglio di viaggio).
-2. I trasportatori che effettuano servizi occasionali devono compilare il foglio di
-viaggio prima di ciascun viaggio.
-3. I libretti di fogli di viaggio sono rilasciati dalle autorità competenti della Svizzera
-e dello Stato membro dell’Unione europea in cui è stabilito il trasportatore, o da
-organismi da esse designati.
-4. Il modello del documento di controllo e le modalità di uso sono determinati dal
-regolamento (UE) n. 361/2014.
-5. Nel caso dei servizi di cui all’articolo 18, paragrafo 2 dell’Accordo, il contratto, o
-una copia certificata conforme di esso, funge da documento di controllo.
-Art. 9
-
-Attestazione
-
-L’attestazione di cui all’articolo 18, paragrafo 6 dell’Accordo è rilasciata dall’autorità competente della Svizzera o dello Stato membro dell’Unione europea in cui è
-immatricolato il veicolo.
 Essa è conforme al modello fissato dal regolamento (UE) n. 361/2014.
 
-56
+## Sezione III: Controlli e sanzioni
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+###### Art. 10 Titoli di trasporto
 
-0.740.72
+<sup>1.</sup>
 
-Sezione III: Controlli e sanzioni
-Art. 10
+I trasportatori che effettuano un servizio regolare, ad esclusione dei servizi regolari specializzati, forniscono un titolo di trasporto individuale o collettivo sul quale figurano:
 
-Titoli di trasporto
+- – i punti di partenza e di arrivo nonché, se del caso, il ritorno;
+- – la durata di validità del titolo di trasporto;
+- – la tariffa del trasporto.
 
-1. I trasportatori che effettuano un servizio regolare, ad esclusione dei servizi regolari specializzati, forniscono un titolo di trasporto individuale o collettivo sul quale
-figurano:
-–
+<sup>2.</sup> Il titolo di trasporto di cui al paragrafo 1 deve essere esibito ogniqualvolta gli agenti preposti al controllo ne facciano richiesta.
 
-i punti di partenza e di arrivo nonché, se del caso, il ritorno;
+###### Art. 11 Controlli su strada e presso le imprese
 
-–
+<sup>1.</sup> Nel caso di un trasporto per conto terzi devono trovarsi a bordo del veicolo ed essere esibiti agli agenti preposti al controllo che ne facciano richiesta, la copia certificata conforme della licenza comunitaria per i trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori svizzeri, nonché, a seconda della natura del servizio, l’autorizzazione (o una copia conforme di essa) o il foglio di viaggio.
 
-la durata di validità del titolo di trasporto;
+Nel caso di un trasporto per conto proprio, deve trovarsi a bordo del veicolo ed essere esibita agli agenti preposti al controllo che ne facciano richiesta, l’attestazione (o una copia conforme di essa).
 
-–
+<sup>2.</sup> I trasportatori che effettuano trasporti internazionali di viaggiatori con autobus autorizzano i controlli intesi a garantire che i servizi siano effettuati correttamente, in particolare per quanto riguarda i tempi di guida e i periodi di riposo.
 
-la tariffa del trasporto.
+###### Art. 12 Assistenza reciproca e sanzioni
 
-2. Il titolo di trasporto di cui al paragrafo 1 deve essere esibito ogniqualvolta gli
-agenti preposti al controllo ne facciano richiesta.
-Art. 11
+<sup>1.</sup> Le autorità competenti delle Parti contraenti si prestano reciproca assistenza ai fini dell’applicazione e del controllo sull’applicazione stessa delle disposizioni previste dal presente allegato. Esse procedono a scambi d’informazioni tramite i punti di contatto nazionali istituiti conformemente all’articolo 18 del regolamento (CE) n. 1071/2009[^38].
 
-Controlli su strada e presso le imprese
+<sup>2.</sup>
 
-1. Nel caso di un trasporto per conto terzi devono trovarsi a bordo del veicolo ed
-essere esibiti agli agenti preposti al controllo che ne facciano richiesta, la copia certificata conforme della licenza comunitaria per i trasportatori dell’Unione europea o
-dell’analoga licenza svizzera per i trasportatori svizzeri, nonché, a seconda della
-natura del servizio, l’autorizzazione (o una copia conforme di essa) o il foglio di
-viaggio.
-Nel caso di un trasporto per conto proprio, deve trovarsi a bordo del veicolo ed
-essere esibita agli agenti preposti al controllo che ne facciano richiesta, l’attestazione
-(o una copia conforme di essa).
-2. I trasportatori che effettuano trasporti internazionali di viaggiatori con autobus
-autorizzano i controlli intesi a garantire che i servizi siano effettuati correttamente,
-in particolare per quanto riguarda i tempi di guida e i periodi di riposo.
-Art. 12
+Le autorità competenti della Parte contraente sul territorio della quale è stabilito il trasportatore ritirano la licenza comunitaria per i trasportatori dell’Unione europea o l’analoga licenza svizzera per i trasportatori svizzeri se il titolare:
 
-Assistenza reciproca e sanzioni
+- a) non soddisfa più alle condizioni di cui all’articolo 17, paragrafo 1 dell’Accordo; oppure
+- b) ha fornito informazioni inesatte sui dati necessari per ottenere il rilascio della licenza comunitaria per i trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori svizzeri.
 
-1. Le autorità competenti delle Parti contraenti si prestano reciproca assistenza ai
-fini dell’applicazione e del controllo sull’applicazione stessa delle disposizioni
-previste dal presente allegato. Esse procedono a scambi d’informazioni tramite i
-punti di contatto nazionali istituiti conformemente all’articolo 18 del regolamento
-(CE) n. 1071/200943.
-2. Le autorità competenti della Parte contraente sul territorio della quale è stabilito il
-trasportatore ritirano la licenza comunitaria per i trasportatori dell’Unione europea o
-l’analoga licenza svizzera per i trasportatori svizzeri se il titolare:
-a)
-43
+<sup>3.</sup> L’autorità di rilascio ritira l’autorizzazione se il titolare non soddisfa più alle condizioni che ne hanno determinato il rilascio in base al presente Accordo e in particolare in seguito a richiesta in tal senso avanzata dalle autorità competenti della Parte contraente sul territorio della quale è stabilito il trasportatore. Esse ne informano immediatamente le autorità competenti dell’altra Parte contraente.
 
-non soddisfa più alle condizioni di cui all’articolo 17, paragrafo 1
-dell’Accordo; oppure
+<sup>4.</sup> In caso di infrazione grave della normative in materia di trasporti e sicurezza stradale, in particolare per quanto riguarda le norme applicabili ai veicoli, ai periodi di guida e di riposo dei conducenti e all’organizzazione senza autorizzazione dei servizi paralleli o temporanei di cui all’articolo 1, punto 2.1, le autorità competenti della Parte contraente sul cui territorio è stabilito il trasportatore che ha commesso l’infrazione possono procedere in particolare al ritiro della licenza comunitaria per i trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori svizzeri, oppure al ritiro temporaneo e/o parziale delle copie conformi della licenza comunitaria per i trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori svizzeri.
 
-Regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio, del 21 ottobre
-2009, che stabilisce norme comuni sulle condizioni da rispettare per esercitare l’attività di
-trasportatore su strada e abroga la direttiva 96/26/CE del Consiglio (GU L 300 del
-14.11.2009, pag. 51), modificata da ultimo dal regolamento (UE) n. 517/2013 del Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
+Tali sanzioni sono stabilite in funzione della gravità dell’infrazione commessa dal titolare della licenza comunitaria per i trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori svizzeri, e del numero totale delle copie conformi di cui egli dispone per il suo traffico internazionale.
 
-57
+Le autorità competenti della Parte contraente di stabilimento comunicano alle autorità competenti della Parte contraente sul cui territorio le infrazioni sono state accertate, quanto prima e comunque entro sei settimane dalla decisione definitiva al riguardo, se è stata applicata una delle sanzioni summenzionate. Qualora non sia stata applicata una di queste sanzioni, le autorità competenti della Parte contraente di stabilimento ne indicano i motivi.
 
-0.740.72
-b)
+<sup>5.</sup>
 
-Ordinamento generale e trasporto combinato
+Quando le autorità competenti di una Parte contraente vengono a conoscenza di un’infrazione grave del presente allegato o della legislazione in materia di trasporti su strada imputabile a un trasportatore non residente, la Parte contraente nel cui territorio è stata accertata l’infrazione comunica alle autorità competenti della Parte contraente sul cui territorio è stabilito il trasportatore, quanto prima e comunque entro sei settimane dalla decisione definitiva al riguardo, le seguenti informazioni:
 
-ha fornito informazioni inesatte sui dati necessari per ottenere il rilascio della licenza comunitaria per i trasportatori dell’Unione europea o dell’analoga
-licenza svizzera per i trasportatori svizzeri.
-
-3. L’autorità di rilascio ritira l’autorizzazione se il titolare non soddisfa più alle condizioni che ne hanno determinato il rilascio in base al presente Accordo e in particolare in seguito a richiesta in tal senso avanzata dalle autorità competenti della
-Parte contraente sul territorio della quale è stabilito il trasportatore. Esse ne informano immediatamente le autorità competenti dell’altra Parte contraente.
-4. In caso di infrazione grave della normative in materia di trasporti e sicurezza
-stradale, in particolare per quanto riguarda le norme applicabili ai veicoli, ai periodi
-di guida e di riposo dei conducenti e all’organizzazione senza autorizzazione dei
-servizi paralleli o temporanei di cui all’articolo 1, punto 2.1, le autorità competenti
-della Parte contraente sul cui territorio è stabilito il trasportatore che ha commesso
-l’infrazione possono procedere in particolare al ritiro della licenza comunitaria per i
-trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori
-svizzeri, oppure al ritiro temporaneo e/o parziale delle copie conformi della licenza
-comunitaria per i trasportatori dell’Unione europea o dell’analoga licenza svizzera
-per i trasportatori svizzeri.
-Tali sanzioni sono stabilite in funzione della gravità dell’infrazione commessa dal
-titolare della licenza comunitaria per i trasportatori dell’Unione europea o
-dell’analoga licenza svizzera per i trasportatori svizzeri, e del numero totale delle
-copie conformi di cui egli dispone per il suo traffico internazionale.
-Le autorità competenti della Parte contraente di stabilimento comunicano alle autorità competenti della Parte contraente sul cui territorio le infrazioni sono state accertate, quanto prima e comunque entro sei settimane dalla decisione definitiva al riguardo, se è stata applicata una delle sanzioni summenzionate. Qualora non sia stata
-applicata una di queste sanzioni, le autorità competenti della Parte contraente di
-stabilimento ne indicano i motivi.
-5. Quando le autorità competenti di una Parte contraente vengono a conoscenza di
-un’infrazione grave del presente allegato o della legislazione in materia di trasporti
-su strada imputabile a un trasportatore non residente, la Parte contraente nel cui
-territorio è stata accertata l’infrazione comunica alle autorità competenti della Parte
-contraente sul cui territorio è stabilito il trasportatore, quanto prima e comunque
-entro sei settimane dalla decisione definitiva al riguardo, le seguenti informazioni:
-a)
-
-una descrizione dell’infrazione e la data e l’ora in cui è stata commessa;
-
-b)
-
-la categoria, il tipo e la gravità dell’infrazione; e
-
-c)
-
-le sanzioni irrogate e le sanzioni eseguite.
+- a) una descrizione dell’infrazione e la data e l’ora in cui è stata commessa;
+- b) la categoria, il tipo e la gravità dell’infrazione; e
+- c) le sanzioni irrogate e le sanzioni eseguite.
 
 Le autorità competenti della Parte contraente ospitante possono esigere che le autorità competenti della Parte contraente di stabilimento impongano sanzioni amministrative, conformemente al paragrafo 4.
-6. Le Parti contraenti provvedono affinché i trasportatori abbiano il diritto di ricorrere contro qualsiasi sanzione amministrativa ad essi irrogata secondo il presente
-articolo.
-58
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+<sup>6.</sup> Le Parti contraenti provvedono affinché i trasportatori abbiano il diritto di ricorrere contro qualsiasi sanzione amministrativa ad essi irrogata secondo il presente articolo.
 
-Art. 13
+###### Art. 13 Iscrizione nei registri elettronici nazionali
 
-0.740.72
-
-Iscrizione nei registri elettronici nazionali
-
-Le Parti contraenti provvedono affinché le infrazioni gravi della legislazione in
-materia di trasporti su strada imputabili a trasportatori stabiliti nel loro territorio che
-hanno dato luogo a una sanzione da parte delle autorità competenti di uno Stato
-membro dell’Unione europea o della Svizzera, così come il ritiro temporaneo o
-permanente della licenza comunitaria per i trasportatori dell’Unione europea o
-dell’analoga licenza svizzera per i trasportatori svizzeri o della copia certificata
-conforme della licenza comunitaria o dell’analoga licenza svizzera siano iscritti nel
-registro elettronico nazionale delle imprese di trasporto su strada. Le iscrizioni nel
-registro che riguardano il ritiro temporaneo o permanente di una licenza comunitaria
-per i trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori svizzeri sono conservate nella banca dati per almeno due anni a decorrere dalla
-scadenza del periodo di ritiro in caso di ritiro temporaneo, o dalla data di ritiro in
-caso di ritiro permanente.
-
-59
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
+Le Parti contraenti provvedono affinché le infrazioni gravi della legislazione in materia di trasporti su strada imputabili a trasportatori stabiliti nel loro territorio che hanno dato luogo a una sanzione da parte delle autorità competenti di uno Stato membro dell’Unione europea o della Svizzera, così come il ritiro temporaneo o permanente della licenza comunitaria per i trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori svizzeri o della copia certificata conforme della licenza comunitaria o dell’analoga licenza svizzera siano iscritti nel registro elettronico nazionale delle imprese di trasporto su strada. Le iscrizioni nel registro che riguardano il ritiro temporaneo o permanente di una licenza comunitaria per i trasportatori dell’Unione europea o dell’analoga licenza svizzera per i trasportatori svizzeri sono conservate nella banca dati per almeno due anni a decorrere dalla scadenza del periodo di ritiro in caso di ritiro temporaneo, o dalla data di ritiro in caso di ritiro permanente.
 
 Allegato 8
 
-Elenco delle disposizioni contenute negli accordi stradali
-bilaterali conclusi dalla Svizzera con i diversi Stati membri della
-Comunità e relative al rilascio di autorizzazioni al trasporto di
-viaggiatori nel traffico triangolare
-Paese:
+# Elenco delle disposizioni contenute negli accordi stradali bilaterali conclusi dalla Svizzera con i diversi Stati membri della Comunità e relative al rilascio di autorizzazioni al trasporto di viaggiatori nel traffico triangolare
 
-Accordo firmato il: Entrato in vigore il: Condizioni:
-
-Germania
-
-17.12.195344
-
-1.2.1954
-
-Austria
-
-22.10.195845
-
-4.4.1959
-
-Belgio
-
-25.2.197546
-
-24.7.1975
-
-Danimarca
-
-27.8.198147
-
-25.3.1982
-
-Spagna
-
-23.1.196348
-
-21.8.1963
-
-Finlandia
-
-16.1.198049
-
-28.5.1981
-
-Francia
-
-20.11.195150
-
-1.4.1952
-
-Grecia
-
-8.8.197051
-
-6.9.1971
-
-Italia
-
-–
-
-–
-
-Irlanda
-
-–
-
-–
-
-Lussemburgo 17.5.197252
-
-1.6.1972
-
-20.5.195253
-
-15.6.1952
-
-Paesi Bassi
-
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-
-60
-
-RS 0.741.619.136
-RS 0.741.619.163
-RS 0.741.619.172
-RS 0.741.619.314
-RS 0.741.619.332
-RS 0.741.619.345
-RS 0.741.619.349.1
-RS 0.741.619.372
-RS 0.741.619.518
-RS 0.741.619.636
-
-Articoli 4 e 5
-– secondo il diritto nazionale
-– rispetto della reciprocità
-Articolo 6
-– secondo il diritto nazionale
-– rispetto della reciprocità
-Articolo 3
-– secondo il diritto nazionale
-Articoli 3 e 5
-– secondo il diritto nazionale
-Articoli 2 e 3
-– autorizzazione esplicita dell’altra parte
-contraente
-– di comune accordo (reciprocità)
-Articolo 3
-– secondo il diritto nazionale
-Capitolo II
-– di comune accordo
-– rispetto della reciprocità
-Articolo 2
-– di comune accordo (reciprocità)
-Secondo il diritto nazionale (non esistono
-accordi bilaterali)
-Secondo il diritto nazionale (non esistono
-accordi bilaterali)
-Articolo 3
-– secondo il diritto nazionale
-Paragrafo 2, punto 2
-– secondo il diritto nazionale
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-Paese:
-
-Accordo firmato il: Entrato in vigore il: Condizioni:
-
-Portogallo
-
-28.6.197354
-
-1.1.1974
-
-Regno Unito 20.12.197455
-
-21.11.1975
-
-12.12.197356
-
-22.4.1974
-
-Svezia
-
-54
-55
-56
-
-0.740.72
-
-Protocollo dell’Accordo, punti 5 e 6
-– intesa reciproca
-– reciprocità
-Secondo il diritto nazionale (l’accordo
-concerne esclusivamente il trasporto di
-merci)
-Articolo 3
-– secondo il diritto nazionale
-
-RS 0.741.619.654
-RS 0.741.619.367
-RS 0.741.619.714
-
-61
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
+| Paese: | Accordo firmato il: | Entrato in vigore il: | Condizioni: |
+|---|---|---|---|
+| Germania | 17.12.1953[^39] | 1.2.1954 | Articoli 4 e 5 – secondo il diritto nazionale– rispetto della reciprocità |
+| Austria | 22.10.1958[^40] | 4.4.1959 | Articolo 6 – secondo il diritto nazionale– rispetto della reciprocità |
+| Belgio | 25.2.1975[^41] | 24.7.1975 | Articolo 3 – secondo il diritto nazionale |
+| Danimarca | 27.8.1981[^42] | 25.3.1982 | Articoli 3 e 5 – secondo il diritto nazionale |
+| Spagna | 23.1.1963[^43] | 21.8.1963 | Articoli 2 e 3 – autorizzazione esplicita dell’altra parte contraente– di comune accordo (reciprocità) |
+| Finlandia | 16.1.1980[^44] | 28.5.1981 | Articolo 3 – secondo il diritto nazionale |
+| Francia | 20.11.1951[^45] | 1.4.1952 | Capitolo II – di comune accordo– rispetto della reciprocità |
+| Grecia | 8.8.1970[^46] | 6.9.1971 | Articolo 2 – di comune accordo (reciprocità) |
+| Italia | – | – | Secondo il diritto nazionale (non esistono accordi bilaterali) |
+| Irlanda | – | – | Secondo il diritto nazionale (non esistono accordi bilaterali) |
+| Lussemburgo | 17.5.1972[^47] | 1.6.1972 | Articolo 3 – secondo il diritto nazionale |
+| Paesi Bassi | 20.5.1952[^48] | 15.6.1952 | Paragrafo 2, punto 2 – secondo il diritto nazionale |
+| Portogallo | 28.6.1973[^49] | 1.1.1974 | Protocollo dell’Accordo, punti 5 e 6 – intesa reciproca– reciprocità |
+| Regno Unito | 20.12.1974[^50] | 21.11.1975 | Secondo il diritto nazionale (l’accordo concerne esclusivamente il trasporto di merci) |
+| Svezia | 12.12.1973[^51] | 22.4.1974 | Articolo 3 – secondo il diritto nazionale |
 
 Allegato 9
 
-Parametri di qualità dei servizi di trasporto ferroviario e
-combinato
+# Parametri di qualità dei servizi di trasporto ferroviario e combinato
+
 Qualora la Svizzera intenda ricorrere alle misure di salvaguardia di cui all’articolo 46 dell’Accordo, devono essere soddisfatte le seguenti condizioni:
-1. Il prezzo medio del trasporto ferroviario o combinato attraverso la Svizzera non è
-superiore al costo per un veicolo di 40 tonnellate di peso massimo autorizzato su un
-percorso di 300 km attraverso la catena delle Alpi. Il prezzo medio per il trasporto
-combinato accompagnato («strada viaggiante»), in particolare, non è superiore ai
-costi di quello stradale (tariffe stradali e costi variabili).
+
+1. Il prezzo medio del trasporto ferroviario o combinato attraverso la Svizzera non è superiore al costo per un veicolo di 40 tonnellate di peso massimo autorizzato su un percorso di 300 km attraverso la catena delle Alpi. Il prezzo medio per il trasporto combinato accompagnato («strada viaggiante»), in particolare, non è superiore ai costi di quello stradale (tariffe stradali e costi variabili).
+
 2. La Svizzera ha preso provvedimenti atti a migliorare la competitività del trasporto combinato e del trasporto ferroviario di merci attraverso il suo territorio.
-3. I parametri utilizzati per valutare la competitività del trasporto ferroviario di
-merci e del trasporto combinato comprendono almeno:
-–
 
-62
+3. I parametri utilizzati per valutare la competitività del trasporto ferroviario di merci e del trasporto combinato comprendono almeno:
 
-l’adeguamento degli orari e della velocità alle esigenze degli utenti;
+- – l’adeguamento degli orari e della velocità alle esigenze degli utenti;
+- – il livello di responsabilità e di garanzia sul servizio;
+- – il rispetto degli impegni di qualità del servizio e il risarcimento agli utenti in caso di mancato rispetto di questi impegni da parte degli operatori svizzeri;
+- – le condizioni di prenotazione.
 
-–
-
-il livello di responsabilità e di garanzia sul servizio;
-
-–
-
-il rispetto degli impegni di qualità del servizio e il risarcimento agli utenti in
-caso di mancato rispetto di questi impegni da parte degli operatori svizzeri;
-
-–
-
-le condizioni di prenotazione.
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
 Allegato 10
 
-Modalità di applicazione delle tariffe previste all’articolo 40
+# Modalità di applicazione delle tariffe previste all’articolo 40
+
 Fatte salve le disposizioni dell’articolo 40, paragrafi 3b e 5, le tariffe previste all’articolo 40 sono applicate secondo le modalità seguenti:
-(a) per i trasporti su un itinerario in Svizzera la cui distanza è inferiore o superiore a 300 km, esse sono modificate in maniera proporzionale per tener conto del rapporto di distanza effettivamente percorsa in Svizzera;
-(b) esse sono proporzionali alla categoria per peso del veicolo.
 
-63
+- (a) per i trasporti su un itinerario in Svizzera la cui distanza è inferiore o superiore a 300 km, esse sono modificate in maniera proporzionale per tener conto del rapporto di distanza effettivamente percorsa in Svizzera;
+- (b) esse sono proporzionali alla categoria per peso del veicolo.
 
-0.740.72
+# Atto finale
 
-Ordinamento generale e trasporto combinato
+*I plenipotenziari della Confederazione Svizzera,*
 
-Atto finale
-
-I plenipotenziari della Confederazione Svizzera,
 e
-della Comunità europea,
-riuniti addì 21 giugno millenovecentonovantanove a Lussemburgo per la firma
-dell’accordo tra la Comunità europea e la Confederazione svizzera sul trasporto di
-merci e di passeggeri su strada e per ferrovia, hanno adottato i testi delle dichiarazioni comuni elencate in appresso e acclusi al presente Atto finale:
+
+*della* *Comunità europea,*
+
+riuniti addì 21 giugno millenovecentonovantanove a Lussemburgo per la firma dell’accordo tra la Comunità europea e la Confederazione svizzera sul trasporto di merci e di passeggeri su strada e per ferrovia, hanno adottato i testi delle dichiarazioni comuni elencate in appresso e acclusi al presente Atto finale:
+
 Dichiarazione comune relativa all’articolo 38, paragrafo 6,
+
 Dichiarazione comune in merito a futuri negoziati supplementari,
+
 Hanno altresì preso atto delle dichiarazioni seguenti, accluse al presente Atto finale:
+
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati,
+
 Dichiarazione della Svizzera relativa all’utilizzazione dei contingenti (40 T),
+
 Dichiarazione della CE relativa all’utilizzazione dei contingenti (40 T),
+
 Dichiarazione della Svizzera relativa all’articolo 40, paragrafo 4,
-Dichiarazione della Svizzera relativa alla semplificazione delle procedure doganali
-(art. 43, par. 1).
+
+Dichiarazione della Svizzera relativa alla semplificazione delle procedure doganali (art. 43, par. 1).
+
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove.
 
-Per la
-Confederazione svizzera:
+| Per la<br>Confederazione svizzera: Pascal Couchepin<br>Joseph Deiss | Per<br>l’Unione europea: Joschka Fischer<br>Hans van den Broek |
+|---|---|
 
-Per
-l’Unione europea:
+# Dichiarazione comune relativa all’articolo 38, paragrafo 6
 
-Pascal Couchepin
-Joseph Deiss
+Le Parti contraenti dichiarano che le disposizioni dell’articolo 38, paragrafo 6 non pregiudicano l’applicazione, nel quadro del sistema federale svizzero, degli strumenti attinenti alla perequazione finanziaria federale.
 
-Joschka Fischer
-Hans van den Broek
+# Dichiarazione comune in merito a futuri negoziati supplementari
 
-64
+La Comunità europea e la Confederazione Svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali l’aggiornamento del protocollo n. 2[^52] dell’Accordo di libero scambio del 1972 e la partecipazione svizzera a determinati programmi comunitari per la formazione, la gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+# Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 
-0.740.72
+Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di esperti:
 
-Dichiarazione comune relativa all’articolo 38, paragrafo 6
-Le Parti contraenti dichiarano che le disposizioni dell’articolo 38, paragrafo 6 non
-pregiudicano l’applicazione, nel quadro del sistema federale svizzero, degli strumenti attinenti alla perequazione finanziaria federale.
-
-Dichiarazione comune in merito a futuri negoziati supplementari
-La Comunità europea e la Confederazione Svizzera dichiarano che intendono
-avviare negoziati per la conclusione di accordi nei settori di comune interesse quali
-l’aggiornamento del protocollo n. 257 dell’Accordo di libero scambio del 1972 e la
-partecipazione svizzera a determinati programmi comunitari per la formazione, la
-gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
-rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
-
-Dichiarazione relativa alla partecipazione della Svizzera ai comitati
-Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
-esperti:
-–
-
-Comitati dei programmi per la ricerca, compreso il Comitato per la ricerca
-scientifica e tecnica (CREST);
-
-–
-
-Commissione amministrativa per la sicurezza sociale dei lavoratori migranti;
-
-–
-
-Gruppo di coordinamento sul reciproco riconoscimento dei diplomi di istruzione superiore;
-
-–
-
-Comitati consultivi per le rotte aeree e per l’applicazione delle norme di
-concorrenza nel settore dei trasporti aerei.
+- – Comitati dei programmi per la ricerca, compreso il Comitato per la ricerca scientifica e tecnica (CREST);
+- – Commissione amministrativa per la sicurezza sociale dei lavoratori migranti;
+- – Gruppo di coordinamento sul reciproco riconoscimento dei diplomi di istruzione superiore;
+- – Comitati consultivi per le rotte aeree e per l’applicazione delle norme di concorrenza nel settore dei trasporti aerei.
 
 I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
-Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dai presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica
-per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’Accordo SEE58.
 
-57
-58
+Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dai presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità dell’articolo 100 dell’Accordo SEE[^53].
 
-RS 0.632.401.2
-FF 1992 IV 481
+# Dichiarazione della Svizzera relativa all’utilizzazione dei contingenti (40 t)
 
-65
+La Svizzera dichiara che, per i trasporti di importazione, di esportazione e di transito, sarà utilizzato al massimo il 50 per cento dei contingenti fissati all’articolo 8 dell’Accordo per i veicoli svizzeri il cui peso totale effettivo a pieno carico non superi 40 tonnellate.
 
-0.740.72
+# Dichiarazione della CE relativa all’utilizzazione dei contingenti (40 t)
 
-Ordinamento generale e trasporto combinato
+La Comunità dichiara che, secondo le sue stime attuali, per le operazioni di trasporto bilaterale dovrebbe essere utilizzato il 50 per cento circa dei suoi contingenti fissati a norma dell’articolo 8.
 
-Dichiarazione della Svizzera relativa all’utilizzazione dei contingenti
-(40 t)
-La Svizzera dichiara che, per i trasporti di importazione, di esportazione e di transito, sarà utilizzato al massimo il 50 per cento dei contingenti fissati all’articolo 8
-dell’Accordo per i veicoli svizzeri il cui peso totale effettivo a pieno carico non superi 40 tonnellate.
+# Dichiarazione della Svizzera relativa all’articolo 40, paragrafo 4
 
-Dichiarazione della CE relativa all’utilizzazione dei contingenti (40 t)
-La Comunità dichiara che, secondo le sue stime attuali, per le operazioni di trasporto
-bilaterale dovrebbe essere utilizzato il 50 per cento circa dei suoi contingenti fissati a
-norma dell’articolo 8.
+Per quanto riguarda l’applicazione dei diritti di cui all’articolo 40, paragrafo 4, dell’Accordo, la Svizzera dichiara che fisserà i diritti effettivi applicabili fino all’apertura del primo tunnel di base oppure il 1° gennaio 2008, a seconda di quale data sia precedente, ad un livello inferiore all’importo massimo consentito ai sensi di questa disposizione. In base all’attuale pianificazione, la Svizzera intende fissare il livello nel 2005, nel 2006 e nel 2007 a 292.50 CHF in media e a 350 CHF al massimo.
 
-Dichiarazione della Svizzera relativa all’articolo 40, paragrafo 4
-Per quanto riguarda l’applicazione dei diritti di cui all’articolo 40, paragrafo 4,
-dell’Accordo, la Svizzera dichiara che fisserà i diritti effettivi applicabili fino
-all’apertura del primo tunnel di base oppure il 1° gennaio 2008, a seconda di quale
-data sia precedente, ad un livello inferiore all’importo massimo consentito ai sensi di
-questa disposizione. In base all’attuale pianificazione, la Svizzera intende fissare il
-livello nel 2005, nel 2006 e nel 2007 a 292.50 CHF in media e a 350 CHF al massimo.
+# Dichiarazione della Svizzera relativa alla semplificazione delle procedure doganali (art. 43, par. 1)
 
-Dichiarazione della Svizzera relativa alla semplificazione delle
-procedure doganali (art. 43, par. 1)
-Per facilitare le operazioni di sdoganamento ai punti di frontiera tra l’Unione e la
-Svizzera, la Svizzera ha accettato le seguenti misure, che saranno approvate su base
-prioritaria nel corso del 1999 nell’ambito del Comitato misto istituito a norma
-dell’Accordo del 1992:
+Per facilitare le operazioni di sdoganamento ai punti di frontiera tra l’Unione e la Svizzera, la Svizzera ha accettato le seguenti misure, che saranno approvate su base prioritaria nel corso del 1999 nell’ambito del Comitato misto istituito a norma dell’Accordo del 1992:
 
-66
+- – garantire, in collaborazione con gli uffici doganali dei paesi confinanti, che l’orario di apertura degli uffici nei principali punti di attraversamento della frontiera sia sufficientemente lungo per permettere ai veicoli pesanti di iniziare il viaggio attraverso la Svizzera non appena cessa il divieto notturno oppure di proseguire il viaggio fino a quando inizi il divieto. A tal fine può essere applicato, se necessario, un onere extra che rispecchi i costi supplementari. Tale onere, tuttavia, non deve superare 8 CHF;
+- – realizzare, entro il 1º gennaio 2000, e mantenere in seguito, in collaborazione con le autorità doganali dei paesi confinanti, i tempi di sdoganamento per i veicoli pesanti di 30 minuti per ogni punto di attraversamento tra la Svizzera e l’Unione (misurati dall’entrata nel primo ufficio doganale fino allo sdoganamento presso il secondo).
 
-–
-
-garantire, in collaborazione con gli uffici doganali dei paesi confinanti, che
-l’orario di apertura degli uffici nei principali punti di attraversamento della
-frontiera sia sufficientemente lungo per permettere ai veicoli pesanti di iniziare il viaggio attraverso la Svizzera non appena cessa il divieto notturno
-oppure di proseguire il viaggio fino a quando inizi il divieto. A tal fine può
-essere applicato, se necessario, un onere extra che rispecchi i costi supplementari. Tale onere, tuttavia, non deve superare 8 CHF;
-
-–
-
-realizzare, entro il 1º gennaio 2000, e mantenere in seguito, in collaborazione con le autorità doganali dei paesi confinanti, i tempi di sdoganamento
-per i veicoli pesanti di 30 minuti per ogni punto di attraversamento tra la
-Svizzera e l’Unione (misurati dall’entrata nel primo ufficio doganale fino
-allo sdoganamento presso il secondo).
+[^1]: Attualmente: Unione europea.
+[^2]: Art. 1 cpv. 1 lett. f del DC dell’8 ott. 1999 (RU 2002 1527).
+[^3]: [RU 1993 1198]
+[^4]: Nel testo attuale, modificato dal regolamento CEE n. 484/2002 (vedi art. 3 della Dec. n. 2/2004 del Comitato dei trasporti terrestri Comunità/Svizzera del 22 giu. 2004 – RU 2004 3679).
+[^5]: RS 0.631.242.04
+[^6]: RS 0.631.242.05
+[^7]: RS 0.631.242.04
+[^8]: RS 0.142.112.681
+[^9]: RS 0.748.127.192.68
+[^10]: RS 0.916.026.81
+[^11]: RS 0.946.526.81
+[^12]: RS 0.172.052.68
+[^13]: RS 0.420.513.1
+[^14]: Ai fini della direttiva 2007/59/CE del Parlamento europeo e del Consiglio, del 23 ottobre 2007, la licenza di macchinista e il certificato complementare rilasciati in conformità all’articolo 4, paragrafo 1, lettere a e b, di questa direttiva sono riconosciuti sulla base della reciprocità. Conformemente all’articolo 22, paragrafo 1, della direttiva 2007/59/CE, le autorità competenti della Confederazione Svizzera e degli Stati membri dell’Unione europea tengono un registro delle licenze e forniscono, su richiesta motivata, informazioni sullo status delle suddette licenze. Sempre su richiesta motivata, queste informazioni sono messe a disposizione anche dei datori di lavoro dei macchinisti (art. 2 e 3 della decisione n. 2/2016 del Comitato misto, del 10 giugno 2016; RU 2016 2373).
+[^15]: Sigla distintiva dello Stato: (A) Austria, (B) Belgio, (BG) Bulgaria, (CY) Cipro, (CZ) Repubblica Ceca, (D) Germania, (DK) Danimarca, (E) Spagna, (EST) Estonia, (GR) Grecia, (F) Francia, (FIN) Finlandia, (HR) Croazia, (I) Italia, (IRL) Irlanda, (H) Ungheria, (L) Lussemburgo, (LT) Lituania, (LV) Lettonia, (MT) Malta, (NL) Paesi Bassi, (P) Portogallo, (PL) Polonia, (RO) Romania, (S) Svezia, (SLO) Slovenia, (SK) Slovacchia, (UK) Regno Unito.
+[^16]: Nome o ragione sociale e indirizzo completo del trasportatore.
+[^17]: Firma e timbro dell’autorità o organismo competente che rilascia la licenza.
+[^18]: Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato membro, adibiti esclusivamente al trasporto merci.
+[^19]: Direttiva 2006/1/CE del Parlamento europeo e del Consiglio, del 18 gennaio 2006, relativa all’utilizzazione di veicoli noleggiati senza conducente per il trasporto di merci su strada (versione codificata) (GU L 33 del 4.2.2006, pag. 82).
+[^20]: RS 0.741.619.136
+[^21]: RS 0.741.619.163
+[^22]: RS 0.741.619.172
+[^23]: RS 0.741.619.314
+[^24]: RS 0.741.619.332
+[^25]: RS 0.741.619.345
+[^26]: RS 0.741.619.349.1
+[^27]: RS 0.741.619.372
+[^28]: RS 0.741.619.518
+[^29]: RS 0.741.619.636
+[^30]: RS 0.741.619.654
+[^31]: RS 0.741.619.367
+[^32]: RS 0.741.619.714
+[^33]: La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio doganale.
+[^34]: La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio doganale.
+[^35]: Regolamento (UE) n. 361/2014 della Commissione, del 9 aprile 2014, recante modalità di esecuzione del regolamento (CE) n. 1073/2009 con riguardo ai documenti per il trasporto internazionale di passeggeri mediante autobus e che abroga il regolamento (CE) n. 2121/98 della Commissione (GU L 107 del 10.4.2014, pag. 39).
+[^36]: Regolamento (CE) n. 1073/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale dei servizi di trasporto effettuati con autobus e che modifica il regolamento (CE) n. 561/2006 (GU L 300 del 14.11.2009, pag. 88), modificato da ultimo dal regolamento (UE) n. 517/2013 del Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
+[^37]: RS 745.11
+[^38]: Regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che stabilisce norme comuni sulle condizioni da rispettare per esercitare l’attività di trasportatore su strada e abroga la direttiva 96/26/CE del Consiglio (GU L 300 del 14.11.2009, pag. 51), modificata da ultimo dal regolamento (UE) n. 517/2013 del Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
+[^39]: RS 0.741.619.136
+[^40]: RS 0.741.619.163
+[^41]: RS 0.741.619.172
+[^42]: RS 0.741.619.314
+[^43]: RS 0.741.619.332
+[^44]: RS 0.741.619.345
+[^45]: RS 0.741.619.349.1
+[^46]: RS 0.741.619.372
+[^47]: RS 0.741.619.518
+[^48]: RS 0.741.619.636
+[^49]: RS 0.741.619.654
+[^50]: RS 0.741.619.367
+[^51]: RS 0.741.619.714
+[^52]: RS 0.632.401.2
+[^53]: FF 1992 IV 481
