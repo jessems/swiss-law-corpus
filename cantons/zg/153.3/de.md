@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/102332/de"
+version: "2019-12-14"
+source: "https://www.lexfind.ch/tolv/207672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung
 (DelV)
-Vom 28. November 2017 (Stand 1. Juli 2019)
+Vom 28. November 2017 (Stand 14. Dezember 2019)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19981),
@@ -140,8 +140,10 @@ BGS 162.1
 153.3
 4
 
-Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes (PBG) vom 26. November 1998 1)
-Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungsund Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19762)):
+Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes (PBG) vom 26. November
+19981), Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet
+sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April
+19762)): *
 1.
 Der Regierungsrat ist offensichtlich nicht zuständig.
 2.
@@ -204,16 +206,15 @@ der Jagdprüfungen und Anordnungen von Massnahmen zur Verhütung
 und Bekämpfung von Wildkrankheiten (§ 6 Abs. 1 und 2 sowie
 § 26 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 19903));
-3.
-Beschluss über die Unterschutzstellung von nicht kantonseigenen
-Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung
-von kantonalen Beiträgen an die Restaurierung; Diese Zuständigkeit
-betrifft nur Denkmäler, bei denen der mutmassliche erstmalige
-Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung
-den Betrag von Fr. 200'000.– nicht übersteigen wird und die
-Standortgemeinde damit einverstanden ist (§ 10 Abs. 1 Bst. a, b und d
-und § 25 Abs. 1 des Gesetzes über Denkmalpflege, Archäologie und
-Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 19904));
+3. * Beschluss über die Genehmigung von vertraglichen Unterschutzstellungen von nicht kantonseigenen Denkmälern sowie die Ausrichtung
+von kantonalen Beiträgen an die Restaurierung; diese Zuständigkeit
+betrifft nur Denkmäler, bei denen der erstmalige mutmassliche
+Kantonsbeitrag an die Restaurierung infolge der Unterschutzstellung
+den Betrag von Fr. 375'000.– nicht übersteigen wird und die
+Standortgemeinde damit einverstanden ist (§ 11 Abs. 5 Bst. a und d
+sowie § 24a Abs. 2 des Gesetzes über Denkmalpflege, Archäologie
+und Kulturgüterschutz (Denkmalschutzgesetz, DMSG) vom 26. April
+19904));
 4.
 Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen
 oder erheblichen Sachwerten vor Naturereignissen, sofern der
@@ -837,6 +838,8 @@ Beschluss
 12.03.2019
 12.03.2019
 12.03.2019
+10.12.2019
+10.12.2019
 
 18
 
@@ -869,6 +872,8 @@ Inkrafttreten
 23.03.2019
 23.03.2019
 23.03.2019
+14.12.2019
+14.12.2019
 
 Element
 Erlass
@@ -899,6 +904,8 @@ Erlass
 § 9 Abs. 1, 1.
 § 9 Abs. 1, 2.
 § 9 Abs. 1, 3.
+§ 3 Abs. 4
+§ 4 Abs. 1, 3.
 
 Änderung
 Erstfassung
@@ -929,6 +936,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 2017/075
@@ -959,6 +968,8 @@ GS 2019/020
 GS 2019/020
 GS 2019/020
 GS 2019/020
+GS 2019/086
+GS 2019/086
 
 153.3
 
@@ -970,7 +981,9 @@ Erlass
 § 2 Abs. 3, 2.
 § 2 Abs. 3, 3.
 § 3 Abs. 1, 2.
+§ 3 Abs. 4
 § 3 Abs. 6
+§ 4 Abs. 1, 3.
 § 4 Abs. 1, 10.
 § 4 Abs. 1, 17.
 § 4 Abs. 1, 18.
@@ -1000,7 +1013,9 @@ Beschluss
 10.07.2018
 10.07.2018
 12.03.2019
+10.12.2019
 12.03.2019
+10.12.2019
 12.03.2019
 12.03.2019
 12.03.2019
@@ -1030,7 +1045,9 @@ Inkrafttreten
 03.11.2018
 03.11.2018
 23.03.2019
+14.12.2019
 23.03.2019
+14.12.2019
 23.03.2019
 23.03.2019
 23.03.2019
@@ -1063,6 +1080,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1090,7 +1109,9 @@ GS 2018/033
 GS 2018/033
 GS 2018/033
 GS 2019/020
+GS 2019/086
 GS 2019/020
+GS 2019/086
 GS 2019/020
 GS 2019/020
 GS 2019/020
