@@ -3,23 +3,23 @@ jurisdiction: "ZG"
 number: "423.11"
 title: "Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz"
 lang: "de"
-version: "2019-06-29"
-source: "https://bgs.zg.ch/api/de/texts_of_law/423.11/versions/1988/show_as_json"
+version: "2019-12-14"
+source: "https://bgs.zg.ch/api/de/texts_of_law/423.11/versions/2232/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20599"
 format: "lexwork"
 ---
 
 423.11
 
-Gesetz<br>über Denkmalpflege, Archäologie und Kulturgüterschutz
+Gesetz<br>über Denkmalpflege, Archäologie und Kulturgüterschutz \*
 
-(Denkmalschutzgesetz)
+(Denkmalschutzgesetz, DMSG)
 
-Vom 26. April 1990 (Stand 29. Juni 2019)
+Vom 26. April 1990 (Stand 14. Dezember 2019)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1] sowie in Vollziehung von Art. 25 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli 1966[^2], des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^3], der Kulturgüterschutzverordnung vom 17. Oktober 1984[^4], \*
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1] sowie in Vollziehung von Art. 25 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli 1966[^2], des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen (KGSG) vom 20. Juni 2014[^3], der Verordnung über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen (KGSV) vom 29. Oktober 2014[^4], \*
 
 beschliesst:
 
@@ -27,23 +27,25 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Dieses Gesetz regelt die Erforschung, Erhaltung und Pflege der Denkmäler sowie den Schutz der Kulturgüter bei bewaffneten Konflikten und in Katastrophenfällen.
+<sup>1</sup> Dieses Gesetz regelt die Erforschung, Erhaltung und Pflege der Denkmäler sowie den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen. \*
 
 ###### § 2 Begriff des Denkmals und des Kulturgutes
 
-<sup>1</sup> Denkmäler nach diesem Gesetz sind Siedlungsteile, Gebäudegruppen, gestaltete Freiräume, Verkehrsanlagen, Einzelbauten, archäologische Stätten und Funde sowie in einer engen Beziehung hiezu stehende bewegliche Objekte, die einen sehr hohen wissenschaftlichen, kulturellen oder heimatkundlichen Wert aufweisen. \*
+<sup>1</sup> Denkmäler nach diesem Gesetz sind Siedlungsteile, Gebäudegruppen, gestaltete Freiräume, Verkehrsanlagen, Einzelbauten, archäologische Stätten und Funde sowie in einer engen Beziehung hiezu stehende bewegliche Objekte, die einen äusserst hohen wissenschaftlichen, kulturellen oder heimatkundlichen Wert aufweisen (zwei von drei Kriterien müssen kumulativ erfüllt sein). \*
 
-<sup>2</sup> Für den Begriff des Kulturgutes gilt das Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten[^5].
+<sup>2</sup> Für den Begriff des Kulturgutes gilt das Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen[^5]. \*
 
 <sup>3</sup> Je nach ihrem Wert sind Denkmäler und Kulturgüter von nationaler, regionaler oder lokaler Bedeutung.
 
-###### § 3 Schutzziele
+###### § 3 Erhaltung und Sicherung von Denkmälern \*
 
-<sup>1</sup> Denkmäler sollen von den Eigentümern und den Fachinstanzen gepflegt, wissenschaftlich erforscht und in ihrem Bestand gesichert werden.
+<sup>1</sup> Denkmäler sollen von der Eigentümerschaft und den Fachinstanzen gepflegt, wissenschaftlich erforscht und dem Schutzumfang entsprechend in ihrem Bestand gesichert werden. \*
+
+<sup>2</sup> Bei der Anwendung der Schutzbestimmungen ist den Bedürfnissen der Eigentümerschaft Rechnung zu tragen. \*
 
 ###### § 4 Verzeichnis der geschützten Denkmäler (Denkmalverzeichnis)
 
-<sup>1</sup> Objekte, an deren Erhaltung ein sehr hohes öffentliches Interesse besteht, werden unter kantonalen Schutz gestellt und in das Verzeichnis der geschützten Denkmäler eingetragen. \*
+<sup>1</sup> Objekte, an deren Erhaltung ein äusserst hohes öffentliches Interesse besteht, werden unter kantonalen Schutz gestellt und in das Verzeichnis der geschützten Denkmäler eingetragen. \*
 
 ###### § 5 Inventar der schützenswerten Denkmäler
 
@@ -52,6 +54,8 @@ beschliesst:
 ###### § 5a \*
 
 <sup>1</sup> Das Verzeichnis nach § 4 und das Inventar nach § 5 sind ins GIS Kanton Zug gemäss Gesetz über Geoinformation im Kanton Zug[^6] aufzunehmen. \*
+
+<sup>2</sup> Die Inventarblätter zu den schützenswerten und den geschützten Denkmälern werden im GIS Zug veröffentlicht. \*
 
 ###### § 6 Ortsbildschutz
 
@@ -69,48 +73,44 @@ beschliesst:
 
 ###### § 9 Kulturgüterschutz bei bewaffneten Konflikten
 
-<sup>1</sup> Die Sicherung und Respektierung von Kulturgütern bei bewaffneten Konflikten ist im Sinne des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^7] und der Kulturgüterschutzverordnung vom 17. Oktober 1984[^8] zu gewährleisten.
+<sup>1</sup> Die Sicherung und Respektierung von Kulturgütern bei bewaffneten Konflikten ist im Sinne des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen (KGSG) vom 20. Juni 2014[^7] und der Verordnung über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen (KGSV) vom 29. Oktober 2014[^8] zu gewährleisten. \*
 
 # 2. Zuständigkeiten
 
 ###### § 10 Regierungsrat
 
-<sup>1</sup> Der Regierungsrat beschliesst:[^9] \*
+<sup>1</sup> Der Regierungsrat fasst Beschluss über \*
 
-- a) die Eintragung von Objekten in das Denkmalverzeichnis;
-- b) die Änderung oder Aufhebung des Schutzes;
-- c) Massnahmen des Kulturgüterschutzes bei bewaffneten Konflikten und bei Katastrophenfällen;
-- d) die kantonalen Beiträge.
+- a) \* die Unterschutzstellung eines Denkmals, falls der Schutz nicht einvernehmlich mittels öffentlich-rechtlichem Vertrag zustande kommt;
+- b) \* die Genehmigung von vertraglichen Unterschutzstellungen, sofern die Standortgemeinde nicht zustimmt oder der erstmalige mutmassliche Kantonsbeitrag an die Restaurierung infolge der Unterschutzstellung den vom Regierungsrat festgelegten Betrag übersteigen wird;
+- c) \* die Aufhebung des Schutzes eines Denkmals, sofern diese nicht einvernehmlich erfolgt;
+- d) \* die kantonalen Beiträge, die den vom Regierungsrat festgelegten Betrag übersteigen;
+- e) \* Massnahmen des Kulturgüterschutzes bei bewaffneten Konflikten, bei Katastrophen und in Notlagen;
 
-<sup>2</sup> Er ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^10].[^11] \*
+<sup>2</sup> Er ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^9].[^10] \*
 
-<sup>3</sup> Er wählt die kantonale Denkmalkommission. \*
+<sup>3</sup> … \*
 
 ###### § 11 Direktion des Innern
 
 <sup>1</sup> Die Direktion des Innern erlässt alle behördlichen Entscheide im Rahmen dieses Gesetzes, soweit sie nicht dem Regierungsrat zustehen, und übt die unmittelbare Aufsicht über das Amt für Denkmalpflege und Archäologie aus.
 
-<sup>2</sup> Sie vollzieht in Zusammenarbeit mit der Sicherheitsdirektion die Massnahmen für den Kulturgüterschutz bei bewaffneten Konflikten und Katastrophenfällen.
+<sup>2</sup> Sie vollzieht in Zusammenarbeit mit der Sicherheitsdirektion die Massnahmen für den Kulturgüterschutz bei bewaffneten Konflikten, bei Katastrophen und in Notlagen. \*
 
 <sup>3</sup> … \*
 
-###### § 12 Denkmalkommission – Organisation
+<sup>4</sup> Steht fest, dass eine einvernehmliche vertragliche Unterschutzstellung nicht zustande kommt, so stellt die Direktion des Innern innerhalb von drei Monaten nach Abschluss des Schriftenwechsels Antrag an den Regierungsrat, soweit nicht von einer Unterschutzstellung abgesehen wird. \*
 
-<sup>1</sup> Die Denkmalkommission besteht aus mindestens sieben Mitgliedern. Die Einwohnergemeinden und kantonalen Vereinigungen, die sich statutengemäss dem Denkmalschutz oder verwandten Zielen widmen und seit mindestens fünf Jahren bestehen, haben bei der Wahl der Kommission ein Vorschlagsrecht. Im Übrigen achtet der Regierungsrat auf eine ausgewogene Interessenvertretung. Kommissionspräsident ist von Amtes wegen der Direktor des Innern. \*
+<sup>5</sup> Die Direktion des Innern entscheidet über \*
 
-<sup>2</sup> Der Leiter des Amtes für Denkmalpflege und Archäologie nimmt an den Kommissionssitzungen mit beratender Stimme teil.
+- a) die Genehmigung von vertraglichen Unterschutzstellungen, sofern die Standortgemeinde zustimmt und der erstmalige mutmassliche Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den vom Regierungsrat festgelegten Betrag nicht übersteigen wird;
+- b) die Aufhebung des Schutzes eines Denkmals, sofern diese einvernehmlich erfolgt.
+- c) die Änderung des Schutzes bei unter Schutz gestellten Denkmälern, sofern die Standortgemeinde einverstanden ist;
+- d) die Ausrichtung von kantonalen Beiträgen, sofern der Kantonsbeitrag den vom Regierungsrat festgelegen Betrag nicht übersteigt.
 
-###### § 13 Denkmalkommission – Aufgaben
+###### § 12 \* …
 
-<sup>1</sup> Der Denkmalkommission kommen folgende Aufgaben zu:
-
-- a) Beratung des Amtes für Denkmalpflege und Archäologie in grundlegenden Fragen;
-- b) Antragstellung an die Direktion des Innern zuhanden des Regierungsrates
-  -  für die Einstufung und Eintragung von Denkmälern in das kantonale Denkmalverzeichnis;
-  -  für die Änderung oder Aufhebung des Schutzes;
-  -  für Beiträge an Restaurierungen;
-- c) Antragstellung an die Direktion des Innern für die Aufnahme von Objekten in das Inventar der schützenswerten Denkmäler;
-- d) Mitwirkung bei Stellungnahmen zu wichtigen planerischen und baulichen Massnahmen im Bereich des Denkmal- und Kulturgüterschutzes.
+###### § 13 \* …
 
 ###### § 14 Amt für Denkmalpflege und Archäologie
 
@@ -127,7 +127,8 @@ beschliesst:
 - i) \* Durchführung von Kulturgüterschutzmassnahmen in Zusammenarbeit mit dem Amt für Zivilschutz und Militär;
 - k) Öffentlichkeitsarbeit;
 - l) wissenschaftliche Erforschung der Denkmäler und Veröffentlichung der Ergebnisse;
-- m) Kontrolle der Beitragszahlungen.
+- m) \* Kontrolle der Beitragszahlungen;
+- n) \* Erarbeitung und Abschluss des Unterschutzstellungsvertrags.
 
 <sup>2</sup> Die Fachberichte des Amtes für Denkmalpflege und Archäologie sind öffentlich zugänglich. Der Persönlichkeitsschutz von betroffenen Privaten ist gewährleistet.
 
@@ -157,7 +158,7 @@ beschliesst:
 
 ###### § 19 Massnahmen im Hinblick auf den Kulturgüterschutz bei bewaffneten Konflikten
 
-<sup>1</sup> Kulturgüter von nationaler und regionaler Bedeutung, welche bei bewaffneten Konflikten und in Katastrophenfällen besonderen Schutzes bedürfen, sind nach Massgabe des Bundesrechts zu bezeichnen, zu dokumentieren und wo nötig mit baulichen Massnahmen zu sichern.
+<sup>1</sup> Kulturgüter von nationaler und regionaler Bedeutung, welche bei bewaffneten Konflikten, bei Katastrophen und in Notlagen besonderen Schutzes bedürfen, sind nach Massgabe des Bundesrechts zu bezeichnen, zu dokumentieren und wo nötig mit baulichen Massnahmen zu sichern. \*
 
 <sup>2</sup> Der Regierungsrat bestimmt nach Anhörung der Eigentümer und der Gemeinden die betreffenden Objekte. Er kann das Zusammenlegen von Schutzbauten vorschreiben.
 
@@ -169,7 +170,17 @@ beschliesst:
 
 <sup>1</sup> Objekte, deren Schutz erwogen wird, sind im kantonalen Inventar der schützenswerten Denkmäler zu verzeichnen. Die Direktion des Innern unterrichtet den Eigentümer und die Standortgemeinde des Denkmals über die Aufnahme ins Inventar.
 
+<sup>1a</sup> Vor der Aufnahme eines Objekts in das Inventar der schützenswerten Denkmäler lädt die Direktion des Innern die Standortgemeinde sowie die Eigentümerschaft zur Stellungnahme ein. \*
+
 <sup>2</sup> Beabsichtigt der Eigentümer eines inventarisierten Denkmals, irgendwelche Änderungen am Objekt vorzunehmen, hat er dies dem Bauamt der Standortgemeinde zuhanden des Amtes für Denkmalpflege und Archäologie mitzuteilen. Die Behörden der Standortgemeinde haben entsprechend Mitteilung zu machen, wenn sie sich mit Bauermittlungs- oder Baugesuchen befassen, welche inventarisierte Denkmäler betreffen.
+
+<sup>3</sup> Das Inventar der schützenswerten Denkmäler ist periodisch zu aktualisieren, in der Regel im Rahmen der gemeindlichen Ortsplanungsrevisionen. \*
+
+###### § 21a \* Unterschutzstellung von Denkmälern – Form und Inhalt
+
+<sup>1</sup> Die Unterschutzstellung erfolgt in der Regel mittels öffentlich-rechtlichem Vertrag oder, falls kein Vertrag zustande kommt, durch behördlichen Entscheid.
+
+<sup>2</sup> Im Vertrag oder im Entscheid wird das Denkmal als Objekt von regionaler oder lokaler Bedeutung klassiert. Es sind die notwendigen Auflagen und Bedingungen insbesondere hinsichtlich des Schutzumfangs festzulegen.
 
 ###### § 22 Unterschutzstellung von Denkmälern – Vorsorgliche Massnahmen
 
@@ -183,24 +194,41 @@ beschliesst:
 
 <sup>1</sup> Plant der Eigentümer eines Denkmals, das von Eigentumsbeschränkungen nach diesem Gesetz betroffen werden kann, ein bewilligungspflichtiges Bauvorhaben, kann er bei der Direktion des Innern einen anfechtbaren Vorentscheid erwirken. Dieser gibt die zu erwartenden denkmalpflegerischen oder archäologischen Schutzmassnahmen an.
 
-###### § 24 Unterschutzstellung von Denkmälern – Einleitung des Verfahrens für die Unterschutzstellung
+###### § 24 Unterschutzstellung von Denkmälern – Einleitung des Verfahrens \*
 
-<sup>1</sup> Die Direktion des Innern leitet das Verfahren für die Unterschutzstellung ein. Der Eigentümer des Denkmals, die Standortgemeinde und die Denkmalkommission besitzen das Antragsrecht und sind in diesem Verfahren Parteien.
+<sup>1</sup> Die Direktion des Innern leitet das Unterschutzstellungsverfahren ein \*
 
-<sup>2</sup> Die nicht antragstellenden Instanzen, bzw. der Eigentümer sind zur Vernehmlassung einzuladen.
+- a) \* auf Antrag der Eigentümerschaft oder der Standortgemeinde;
+- b) \* oder wenn bei einer geplanten Veränderung der vermutete Schutzcharakter eines inventarisierten Objektes gefährdet wird.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Neben der Eigentümerschaft ist auch die Standortgemeinde Partei im Unterschutzstellungsverfahren und im Verfahren betreffend Aufhebung oder Änderung des Schutzes. \*
+
+###### § 24a \* Unterschutzstellung von Denkmälern – Einvernehmliche Unterschutzstellung mittels Vertrag
+
+<sup>1</sup> Die einvernehmliche Unterschutzstellung erfolgt mittels öffentlich-rechtlichem Vertrag zwischen der Eigentümerschaft des Denkmals und dem Amt für Denkmalpflege und Archäologie.
+
+<sup>2</sup> Der Vertrag ist von der dafür zuständigen Behörde zu genehmigen.
+
+<sup>3</sup> Die Genehmigung ist zu verweigern, wenn die Unterschutzstellungsvoraussetzungen nach § 25 Abs. 1 dieses Gesetzes nicht gegeben sind.
 
 ###### § 25 Unterschutzstellung von Denkmälern – Beschluss über die Unterschutzstellung
 
-<sup>1</sup> Der Regierungsrat entscheidet über die Unterschutzstellung. Er beschliesst sie, wenn[^12] \*
+<sup>1</sup> Soweit der Schutz des Denkmals mittels öffentlich-rechtlichem Vertrag mit der Eigentümerschaft nicht sichergestellt werden kann, entscheidet der Regierungsrat über die Unterschutzstellung und den Schutzumfang. Er beschliesst sie, wenn \*
 
-- a) \* das Denkmal von sehr hohem wissenschaftlichen, kulturellen oder heimatkundlichen Wert ist;
-- b) das öffentliche Interesse an dessen Erhaltung allfällige entgegenstehende Privatinteressen überwiegt;
-- c) die Massnahme verhältnismässig ist;
+- a) \* das Denkmal von äusserst hohem wissenschaftlichen, kulturellen oder heimatkundlichen Wert ist (zwei von drei Kriterien müssen kumulativ erfüllt sein);
+- b) \* das öffentliche Interesse an dessen Erhaltung allfällige entgegenstehende Privatinteressen oder anderweitige öffentliche Interessen überwiegt;
+- c) \* die Massnahme verhältnismässig ist und eine langfristige Nutzung ermöglicht wird;
 - d) die dem Gemeinwesen entstehenden Kosten auch auf Dauer tragbar erscheinen.
 
-<sup>2</sup> Mit dem Beschluss wird das Denkmal als Objekt von regionaler oder lokaler Bedeutung klassiert. Es sind die notwendigen Auflagen und Bedingungen sowie allfällige finanzielle Leistungen festzulegen.
+<sup>2</sup> … \*
 
 <sup>3</sup> … \*
+
+<sup>4</sup> Objekte, die jünger als 70 Jahre alt sind, können nicht gegen den Willen der Eigentümerschaft unter Schutz gestellt werden, sofern sie nicht von regionaler oder nationaler Bedeutung sind. Bei Bauten bezieht sich das Alter auf das Datum der rechtskräftigen Baubewilligung. Massgebend ist das Alter zum Beginn des Unterschutzstellungsverfahrens oder zum Zeitpunkt der Einreichung eines Bau- oder Abbruchgesuchs durch die Eigentümerschaft.[^11] \*
+
+<sup>5</sup> Der Regierungsrat entscheidet grundsätzlich innerhalb von drei Monaten nach Antrag der Direktion des Innern. Diese Frist darf in begründeten Fällen überschritten werden. \*
 
 ###### § 26 Unterschutzstellung von Denkmälern – Sorgfaltspflicht des Eigentümers
 
@@ -224,17 +252,23 @@ beschliesst:
 
 <sup>1</sup> Veränderungen des Bauzustandes oder der geschützten Ausstattung eines unter Schutz gestellten Denkmals bedürfen der Zustimmung der Direktion des Innern.
 
+<sup>1a</sup> Geschützte Baudenkmäler können nach den Bedürfnissen des heutigen Lebens und Wohnens für bisherige oder passende neue Zwecke genutzt und unter Berücksichtigung ihres Werts verändert werden. \*
+
 <sup>2</sup> Ist gleichzeitig eine Baubewilligung der Gemeindebehörde erforderlich, holt diese vorher die Zustimmung der Direktion des Innern ein.
+
+<sup>2a</sup> Anpassungen der inneren Bausubstanz, welche eine alters- und behindertengerechte Nutzung oder einen zeitgemässen Wohnstandard bezwecken, werden bewilligt, sofern diesen nicht schwerwiegende denkmalpflegerische Interessen entgegenstehen. \*
 
 ###### § 31 Änderung oder Aufhebung des Schutzes
 
 <sup>1</sup> Der Eigentümer und die Standortgemeinde eines geschützten Denkmals können die Änderung oder Aufhebung des Schutzes bei der Direktion des Innern beantragen und geltend machen, der Schutz sei nicht länger begründet.
 
-<sup>2</sup> Der Regierungsrat[^13] kann ein Denkmal aus dem Verzeichnis streichen oder den Umfang des Schutzes neu umschreiben, wenn ein überwiegendes öffentliches Interesse dies verlangt oder wichtige Gründe der Unterschutzstellung nicht mehr gegeben sind.
+<sup>2</sup> Der Regierungsrat kann ein Denkmal aus dem Verzeichnis streichen, wenn ein überwiegendes öffentliches Interesse dies verlangt oder wichtige Gründe der Unterschutzstellung nicht mehr gegeben sind. \*
+
+<sup>3</sup> Die Direktion des Innern genehmigt vertragliche Anpassungen des Schutzumfangs bei unter Schutz gestellten Denkmälern, sofern die Standortgemeinde damit einverstanden ist. Stimmt die Standortgemeinde der vertraglichen Anpassung nicht zu, erfolgt die Genehmigung durch den Regierungsrat. \*
 
 ###### § 32 Materielle Enteignung und Heimschlagsrecht
 
-<sup>1</sup> Wenn die Unterschutzstellung oder der Umgebungsschutz gemäss § 29 den Eigentümer wie eine Enteignung trifft, ist volle Entschädigung zu leisten. Im Streitfall wird die Entschädigung von der Schätzungskommission nach den Bestimmungen des Planungs- und Baugesetzes festgesetzt[^14].
+<sup>1</sup> Wenn die Unterschutzstellung oder der Umgebungsschutz gemäss § 29 den Eigentümer wie eine Enteignung trifft, ist volle Entschädigung zu leisten. Im Streitfall wird die Entschädigung von der Schätzungskommission nach den Bestimmungen des Planungs- und Baugesetzes festgesetzt[^12].
 
 <sup>2</sup> Der Eigentümer eines unter Schutz gestellten Denkmals kann nach Ablauf von zwei Jahren seit der rechtskräftigen Unterschutzstellung verlangen, dass das Denkmal, bei Gebäuden mit Einschluss eines angemessenen Umgeländes, vom Kanton erworben wird, wenn ihn die Unterschutzstellung wie eine Enteignung trifft. Der Erwerbspreis entspricht der Entschädigung, die bei Enteignung zu leisten wäre.
 
@@ -242,17 +276,21 @@ beschliesst:
 
 ###### § 33 Ersatzvornahme
 
-<sup>1</sup> Kommt der Eigentümer eines geschützten Denkmals seinen Verpflichtungen gemäss § 26 trotz Mahnung nicht nach, kann der Regierungsrat die Ersatzvornahme nach den Bestimmungen des Planungs- und Baugesetzes für den Kanton Zug[^15] zu Lasten des Eigentümers anordnen. Der Kanton hat für seine Forderungen und Schadenersatzansprüche ein gesetzliches Grundpfandrecht im Sinne von § 137 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^16].
+<sup>1</sup> Kommt der Eigentümer eines geschützten Denkmals seinen Verpflichtungen gemäss § 26 trotz Mahnung nicht nach, kann der Regierungsrat die Ersatzvornahme nach den Bestimmungen des Planungs- und Baugesetzes für den Kanton Zug[^13] zu Lasten des Eigentümers anordnen. Der Kanton hat für seine Forderungen und Schadenersatzansprüche ein gesetzliches Grundpfandrecht im Sinne von § 137 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^14].
 
 # 4. Finanzielle Leistungen
 
 ###### § 34 Beiträge an geschützte Denkmäler
 
-<sup>1</sup> Kanton und Gemeinden leisten je gleich hohe Beiträge an die Kosten der Restaurierung von geschützten Denkmälern. Sie leisten auch Beiträge an die bedeutenderen Unterhaltsarbeiten.
+<sup>1</sup> Der Kanton leistet 75 % und die Gemeinden 25 % an die Kosten der Restaurierung von geschützten Denkmälern. Sie leisten zudem Beiträge an die bedeutenderen Unterhaltsarbeiten. \*
 
-<sup>2</sup> Die Beiträge gelten in der Regel den substanzerhaltenden Aufwendungen. Der Beitragssatz beträgt bei Objekten von lokaler und von regionaler Bedeutung 30% und bei Wandgemälden, Fresken, Skulpturen und dergleichen 70%. \*
+<sup>2</sup> Die Beiträge gelten in der Regel den substanzerhaltenden Aufwendungen. Der Beitragssatz beträgt bei Objekten von lokaler und von regionaler Bedeutung 50 % und bei Wandgemälden, Fresken, Skulpturen und dergleichen 70 %. \*
 
 <sup>3</sup> Beiträge des Kantons und der Gemeinden können zurückgefordert werden, wenn Bedingungen, die an die Gewährung des Beitrages geknüpft wurden, nicht eingehalten werden.
+
+<sup>4</sup> Gesuche um Beiträge an geschützte Denkmäler sind vor Baubeginn beim Amt für Denkmalpflege und Archäologie einzureichen. Ausnahmsweise ist eine nachträgliche Gesuchseinreichung möglich, wenn die Arbeiten von der Kantonalen Denkmalpflege begleitet worden sind. \*
+
+<sup>5</sup> Beiträge werden nur entrichtet, wenn die Restaurierung oder die Unterhaltsarbeiten von der Denkmalpflege begleitet werden. \*
 
 ###### § 35 Beiträge an Massnahmen des Ortsbildschutzes
 
@@ -266,7 +304,7 @@ beschliesst:
 
 ###### § 37 Beiträge an Massnahmen des Kulturgüterschutzes
 
-<sup>1</sup> An die baulichen und nichtbaulichen Massnahmen des Kulturgüterschutzes bei bewaffneten Konflikten und Katastrophenfällen gemäss Art. 24 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^17] leisten der Kanton und die Standortgemeinde gleich hohe Beiträge, die zusammen dem Bundesbeitrag entsprechen.
+<sup>1</sup> An die baulichen und nichtbaulichen Massnahmen des Kulturgüterschutzes bei bewaffneten Konflikten und Katastrophenfällen gemäss Art. 24 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^15] leisten der Kanton und die Standortgemeinde gleich hohe Beiträge, die zusammen dem Bundesbeitrag entsprechen.
 
 ###### § 38 Bewilligung der finanziellen Mittel
 
@@ -278,17 +316,17 @@ beschliesst:
 
 ###### § 39 Rechtsschutz
 
-<sup>1</sup> Ein nach diesem Gesetz getroffener behördlicher Entscheid kann von den Parteien gemäss Verwaltungsrechtspflegegesetz[^18] mit Beschwerden an den Regierungsrat bzw. an das Verwaltungsgericht weitergezogen werden.
+<sup>1</sup> Ein nach diesem Gesetz getroffener behördlicher Entscheid kann von den Parteien gemäss Verwaltungsrechtspflegegesetz[^16] mit Beschwerde an den Regierungsrat bzw. an das Verwaltungsgericht weitergezogen werden. \*
 
-<sup>2</sup> Das Beschwerderecht gegen Entscheide des Regierungsrates im Verfahren der Unterschutzstellung von Denkmälern gemäss den §§ 25 ff. steht auch den in § 12 Abs. 1 genannten kantonalen Vereinigungen zu. Der Regierungsrat bezeichnet diese Vereinigungen zu Beginn jeder Legislaturperiode.
+<sup>2</sup> Das Beschwerderecht gegen Entscheide des Regierungsrats bzw. der Direktion des Innern im Verfahren der Unterschutzstellung von Denkmälern gemäss den §§ 24 ff. dieses Gesetzes steht auch denjenigen kantonalen Vereinigungen zu, die sich statutengemäss dem Denkmalschutz oder verwandten Zielen widmen und seit mindestens fünf Jahren bestehen. Der Regierungsrat bezeichnet diese Vereinigungen zu Beginn jeder Legislaturperiode. \*
 
 ###### § 40 Strafbestimmung
 
-<sup>1</sup> Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen hat, wer eine bei der Gewährung eines Beitrages an die Erhaltung oder Instandstellung eines geschützten Denkmals gestellte Bedingung nicht erfüllt, wird gemäss Übertretungsstrafgesetz[^19] bestraft. Die Bestrafung gemäss dem Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^20] bleibt vorbehalten. \*
+<sup>1</sup> Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen hat, wer eine bei der Gewährung eines Beitrages an die Erhaltung oder Instandstellung eines geschützten Denkmals gestellte Bedingung nicht erfüllt, wird gemäss Übertretungsstrafgesetz[^17] bestraft. Die Bestrafung gemäss dem Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^18] bleibt vorbehalten. \*
 
 ###### § 41 Bedeutung der bisherigen Verzeichnisse
 
-<sup>1</sup> Die nach dem Gesetz über den Schutz historischer Baudenkmäler vom 27. Februar 1964[^21] unter Schutz gestellten Denkmäler bleiben nach dem vorliegenden Gesetz geschützt.
+<sup>1</sup> Die nach dem Gesetz über den Schutz historischer Baudenkmäler vom 27. Februar 1964[^19] unter Schutz gestellten Denkmäler bleiben nach dem vorliegenden Gesetz geschützt.
 
 <sup>2</sup> Die im kantonalen Richtplan 1987 aufgeführten regionalen Kulturobjekte sowie die aus den Ortsplanungen hervorgehenden gemeindlichen Kulturobjekte gelten nebst den archäologischen Fundstätten bis auf weiteres als schützenswerte Denkmäler im Sinne von § 5.
 
@@ -296,15 +334,21 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Gesetz über den Schutz historischer Baudenkmäler vom 27. Februar 1964[^22];
-- b) der Kantonsratsbeschluss betreffend die Gründung einer Stiftung zur Förderung der urgeschichtlichen Forschung und eines urgeschichtlichen Museums im Kanton Zug vom 13. September 1928[^23];
-- c) die Verordnung betreffend wissenschaftliche Funde im Kanton Zug und Gründung eines urgeschichtlichen Museums vom 17. September 1928[^24].
+- a) das Gesetz über den Schutz historischer Baudenkmäler vom 27. Februar 1964[^20];
+- b) der Kantonsratsbeschluss betreffend die Gründung einer Stiftung zur Förderung der urgeschichtlichen Forschung und eines urgeschichtlichen Museums im Kanton Zug vom 13. September 1928[^21];
+- c) die Verordnung betreffend wissenschaftliche Funde im Kanton Zug und Gründung eines urgeschichtlichen Museums vom 17. September 1928[^22].
 
-<sup>2</sup> Das Gesetz über die Organisation der Staatsverwaltung vom 10. April 1967 wird wie folgt geändert:[^25]
+<sup>2</sup> Das Gesetz über die Organisation der Staatsverwaltung vom 10. April 1967 wird wie folgt geändert:[^23]
 
 ###### § 43 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung auf den 1. Januar 1991 in Kraft.
+
+###### § 44 \* Übergangsbestimmungen zu den Änderungen vom 31. Januar 2019
+
+<sup>1</sup> Verfahren betreffend die Unterschutzstellung bzw. Inventarentlassung von Denkmälern, die im Zeitpunkt des Inkrafttretens des neuen Rechts hängig sind, werden nach neuem Recht abgeschlossen.
+
+<sup>2</sup> Verfahren betreffend Beiträge an geschützte Denkmäler, die im Zeitpunkt des Inkrafttretens des neuen Rechts rechtskräftig zugesichert sind, werden nach bisherigem Recht abgeschlossen.
 
 GS 23, 545
 
@@ -335,6 +379,60 @@ GS 23, 545
 | 28.11.2017 | 01.01.2018 | § 11 Abs. 3 | aufgehoben | GS 2017/075 |
 | 28.11.2017 | 01.01.2018 | § 25 Abs. 1 | geändert | GS 2017/075 |
 | 28.11.2017 | 01.01.2018 | § 25 Abs. 3 | aufgehoben | GS 2017/075 |
+| 31.01.2019 | 14.12.2019 | Erlasstitel | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | Ingress | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 1 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 2 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 2 Abs. 2 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 3 | Titel geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 3 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 3 Abs. 2 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 4 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 5a Abs. 2 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 9 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 10 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 10 Abs. 1, a) | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 10 Abs. 1, b) | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 10 Abs. 1, c) | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 10 Abs. 1, d) | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 10 Abs. 1, e) | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 10 Abs. 3 | aufgehoben | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 11 Abs. 2 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 11 Abs. 4 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 11 Abs. 5 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 12 | aufgehoben | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 13 | aufgehoben | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 14 Abs. 1, m) | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 14 Abs. 1, n) | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 19 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 21 Abs. 1a | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 21 Abs. 3 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 21a | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 24 | Titel geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 24 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 24 Abs. 1, a) | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 24 Abs. 1, b) | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 24 Abs. 2 | aufgehoben | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 24 Abs. 3 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 24a | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 25 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 25 Abs. 1, a) | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 25 Abs. 1, b) | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 25 Abs. 1, c) | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 25 Abs. 2 | aufgehoben | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 25 Abs. 4 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 25 Abs. 5 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 30 Abs. 1a | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 30 Abs. 2a | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 31 Abs. 2 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 31 Abs. 3 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 34 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 34 Abs. 2 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 34 Abs. 4 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 34 Abs. 5 | eingefügt | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 39 Abs. 1 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 39 Abs. 2 | geändert | GS 2019/085 |
+| 31.01.2019 | 14.12.2019 | § 44 | eingefügt | GS 2019/085 |
 | 11.04.2019 | 29.06.2019 | Ingress | geändert | GS 2019/037 |
 | 11.04.2019 | 29.06.2019 | § 5a Abs. 1 | geändert | GS 2019/037 |
 
@@ -343,30 +441,84 @@ GS 23, 545
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.04.1990 | 01.01.1991 | Erstfassung | GS 23, 545 |
+| Erlasstitel | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| Ingress | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | Ingress | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 1 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | § 2 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 925 |
+| § 2 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 2 Abs. 2 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 3 | 31.01.2019 | 14.12.2019 | Titel geändert | GS 2019/085 |
+| § 3 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 3 Abs. 2 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
 | § 4 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 925 |
+| § 4 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | § 5a | 29.03.2012 | 01.01.2013 | eingefügt | GS 31, 507 |
 | § 5a Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 5a Abs. 2 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
 | § 6 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 9 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | § 10 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 10 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 10 Abs. 1, a) | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 10 Abs. 1, b) | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 10 Abs. 1, c) | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 10 Abs. 1, d) | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 10 Abs. 1, e) | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
 | § 10 Abs. 2 | 05.07.2007 | 01.01.2008 | geändert | GS 29, 332 |
 | § 10 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 10 Abs. 3 | 05.07.2007 | 01.01.2008 | eingefügt | GS 29, 332 |
+| § 10 Abs. 3 | 31.01.2019 | 14.12.2019 | aufgehoben | GS 2019/085 |
+| § 11 Abs. 2 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | § 11 Abs. 3 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 | § 11 Abs. 3 | 28.11.2017 | 01.01.2018 | aufgehoben | GS 2017/075 |
+| § 11 Abs. 4 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 11 Abs. 5 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 12 | 31.01.2019 | 14.12.2019 | aufgehoben | GS 2019/085 |
 | § 12 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 925 |
+| § 13 | 31.01.2019 | 14.12.2019 | aufgehoben | GS 2019/085 |
 | § 14 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 925 |
 | § 14 Abs. 1, i) | 26.09.2006 | 01.01.2007 | geändert | GS 28, 797 |
+| § 14 Abs. 1, m) | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 14 Abs. 1, n) | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 19 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 21 Abs. 1a | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 21 Abs. 3 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 21a | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 24 | 31.01.2019 | 14.12.2019 | Titel geändert | GS 2019/085 |
+| § 24 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 24 Abs. 1, a) | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 24 Abs. 1, b) | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 24 Abs. 2 | 31.01.2019 | 14.12.2019 | aufgehoben | GS 2019/085 |
+| § 24 Abs. 3 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 24a | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
 | § 25 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 25 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | § 25 Abs. 1, a) | 28.08.2008 | 01.01.2009 | geändert | GS 29, 925 |
+| § 25 Abs. 1, a) | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 25 Abs. 1, b) | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 25 Abs. 1, c) | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 25 Abs. 2 | 31.01.2019 | 14.12.2019 | aufgehoben | GS 2019/085 |
 | § 25 Abs. 3 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 | § 25 Abs. 3 | 28.11.2017 | 01.01.2018 | aufgehoben | GS 2017/075 |
+| § 25 Abs. 4 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 25 Abs. 5 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
 | § 27 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
 | § 27 Abs. 3 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 779 |
+| § 30 Abs. 1a | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 30 Abs. 2a | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 31 Abs. 2 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 31 Abs. 3 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 34 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | § 34 Abs. 2 | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
+| § 34 Abs. 2 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 34 Abs. 4 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 34 Abs. 5 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
+| § 39 Abs. 1 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
+| § 39 Abs. 2 | 31.01.2019 | 14.12.2019 | geändert | GS 2019/085 |
 | § 40 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 44 | 31.01.2019 | 14.12.2019 | eingefügt | GS 2019/085 |
 
 [^1]: BGS 111.1
 [^2]: SR 451
@@ -376,20 +528,18 @@ GS 23, 545
 [^6]: BGS 215.71
 [^7]: SR 520.3
 [^8]: SR 520.31
-[^9]: Delegation an die Direktion des Innern für den Beschluss über die Unterschutzstellung von nicht kantonseigenen Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr. 200'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§ 4 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^10]: SR 451
-[^11]: Delegation an die Direktion des Innern für die Ausrichtung von Bundesbeiträgen, die dem Kanton im Rahmen einer Programmvereinbarung mit dem Bund an die Restaurierung von Denkmälern sowie an archäologischen Grabungen und Bauuntersuchungen zur Verfügung gestellt werden. Diese Zuständigkeit betrifft Denkmäler sowie alle archäologischen Grabungen und Bauuntersuchungen, bei denen der mutmassliche Bundesbeitrag an die Restaurierung den Betrag von Fr. 200'000.– nicht übersteigen wird (§ 4 Abs. 1 Ziff. 15 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^12]: Delegation an die Direktion des Innern für den Beschluss über die Unterschutzstellung von nicht kantonseigenen Denkmälern. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr. 200'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§ 4 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^13]: Vgl. Vorbehalt von § 11 Abs. 3
-[^14]: BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
-[^15]: BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
-[^16]: BGS 211.1
-[^17]: SR 520.3
-[^18]: BGS 162.1
-[^19]: BGS 311.1
-[^20]: SR 520.3
-[^21]: GS 18, 575
-[^22]: GS 18, 575
-[^23]: GS 12, 343
-[^24]: GS 12, 345
-[^25]: Die Änderungen sind im entsprechenden Erlass eingebaut (vgl. BGS 153.1).
+[^9]: SR 451
+[^10]: Delegation an die Direktion des Innern für die Ausrichtung von Bundesbeiträgen, die dem Kanton im Rahmen einer Programmvereinbarung mit dem Bund an die Restaurierung von Denkmälern sowie an archäologischen Grabungen und Bauuntersuchungen zur Verfügung gestellt werden. Diese Zuständigkeit betrifft Denkmäler sowie alle archäologischen Grabungen und Bauuntersuchungen, bei denen der mutmassliche Bundesbeitrag an die Restaurierung den Betrag von Fr. 200'000.– nicht übersteigen wird (§ 4 Abs. 1 Ziff. 15 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^11]: Per 1. April 2021 aufgehoben durch das Urteil 1C_43/2020 des Bundesgerichts vom 1. April 2021 betreffend Änderung des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Beschwerde gegen das Gesetz des Kantonsrats des Kantons Zug vom 31. Januar 2019 (GS 2019/085)
+[^12]: BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
+[^13]: BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
+[^14]: BGS 211.1
+[^15]: SR 520.3
+[^16]: BGS 162.1
+[^17]: BGS 311.1
+[^18]: SR 520.3
+[^19]: GS 18, 575
+[^20]: GS 18, 575
+[^21]: GS 12, 343
+[^22]: GS 12, 345
+[^23]: Die Änderungen sind im entsprechenden Erlass eingebaut (vgl. BGS 153.1).
