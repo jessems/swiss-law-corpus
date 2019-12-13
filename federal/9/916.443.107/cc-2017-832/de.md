@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2019-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20191207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20191207-de-pdf-a.pdf"
+version: "2019-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20191214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20191214-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 7. Dezember 2019)
+vom 18. Dezember 2017 (Stand am 14. Dezember 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -120,11 +120,12 @@ Eingefügt durch Ziff. I der V des BLV vom 13. Juni 2018, in Kraft seit 15. Juni
 (AS 2018 2327).
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
-Fassung gemäss Ziff. I der V des BLV vom 5. Dez. 2019, in Kraft seit 7. Dez. 2019
-(AS 2019 4095).
-Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014
-mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
-2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1994, ABl. L 308 vom 29.11.2019, S. 112.
+Fassung gemäss Ziff. I der V des BLV vom 13. Dez. 2019, in Kraft seit 14. Dez. 2019
+(AS 2019 4285).
+Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit
+tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest
+in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
+2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/2114, ABl. L 318 vom 10.12.2019, S. 163.
 Richtlinie 2002/60/EG des Rates vom 27. Juni 2002 zur Festlegung von besonderen
 Vorschriften für die Bekämpfung der Afrikanischen Schweinepest sowie zur Änderungen
 der Richtlinie 92/119/EWG hinsichtlich der Teschener Krankheit und der Afrikanischen
@@ -239,8 +240,8 @@ Anhang24
 Betroffene Mitgliedstaaten und Gebiete
 1
 
-Nach dem Durchführungsbeschluss 2014/709/EU geregelte
-Gebiete
+Nach dem Durchführungsbeschluss 2014/709/EU
+geregelte Gebiete
 
 Die Mitgliedstaaten der EU sowie die Gebiete mit erhöhtem Risiko betreffend Einschleppung der Afrikanischen Schweinepest sind in folgendem Durchführungsbeschluss festgelegt:
 EU-Grunderlass
@@ -248,14 +249,14 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
 mit Publikationsdaten
 
-Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
+Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission
 2014/709/EU
-9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur
-Bekämpfung der Afrikanischen Schweinepest in bestimmten
+vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen
+zur Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/1994, ABl. L 308 vom
-29.11.2019, S. 112.
+durch Durchführungsbeschluss (EU) 2019/2114, ABl. L 318
+vom 10.12.2019, S. 163.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -286,8 +287,8 @@ Griechenland
 24
 
 Fassung gemäss Ziff. II der V des BLV vom 27. Aug. 2019 (AS 2019 2665). Bereinigt
-gemäss Ziff. II der V des BLV vom 5. Dez. 2019, in Kraft seit 7. Dez. 2019
-(AS 2019 4095).
+gemäss Ziff. II der V des BLV vom 13. Dez. 2019, in Kraft seit 14. Dez. 2019
+(AS 2019 4285).
 
 5
 
