@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/2005/show_as_json"
+version: "2019-12-14"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/2254/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Delegationsverordnung
 
 (DelV)
 
-Vom 28. November 2017 (Stand 1. Juli 2019)
+Vom 28. November 2017 (Stand 14. Dezember 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>3</sup> Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben (§ 6 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^12]).
 
-<sup>4</sup> Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes (PBG) vom 26. November 1998[^13] Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^14]):
+<sup>4</sup> Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes (PBG) vom 26. November 1998[^13], Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^14]): \*
 
 - 1. Der Regierungsrat ist offensichtlich nicht zuständig.
 - 2. Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich nicht zur Beschwerde legitimiert.
@@ -89,7 +89,7 @@ beschliesst:
 
 - 1. Beistandspflicht gegenüber den Gemeinden (§ 35 Abs. 1 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz, GG) vom 4. September 1980[^17]);
 - 2. Erlass von Vorschriften über die Jagdprüfung, Abschluss von Vereinbarungen mit anderen Kantonen über die gegenseitige Anerkennung der Jagdprüfungen und Anordnungen von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten (§ 6 Abs. 1 und 2 sowie § 26 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^18]);
-- 3. Beschluss über die Unterschutzstellung von nicht kantonseigenen Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung; Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr. 200'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§ 10 Abs. 1 Bst. a, b und d und § 25 Abs. 1 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 1990[^19]);
+- 3. \* Beschluss über die Genehmigung von vertraglichen Unterschutzstellungen von nicht kantonseigenen Denkmälern sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung; diese Zuständigkeit betrifft nur Denkmäler, bei denen der erstmalige mutmassliche Kantonsbeitrag an die Restaurierung infolge der Unterschutzstellung den Betrag von Fr. 375'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§ 11 Abs. 5 Bst. a und d sowie § 24a Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz, DMSG) vom 26. April 1990[^19]);
 - 4. Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Abs. 1 Bst. d des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember 1998[^20]);
 - 5. Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Abs. 1 Bst. e des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember 1998[^21]);
 - 6. Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Abs. 1 Bst. f des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember 1998[^22]);
@@ -252,6 +252,8 @@ GS 2017/075
 | 12.03.2019 | 23.03.2019 | § 9 Abs. 1, 1. | geändert | GS 2019/020 |
 | 12.03.2019 | 23.03.2019 | § 9 Abs. 1, 2. | eingefügt | GS 2019/020 |
 | 12.03.2019 | 23.03.2019 | § 9 Abs. 1, 3. | eingefügt | GS 2019/020 |
+| 10.12.2019 | 14.12.2019 | § 3 Abs. 4 | geändert | GS 2019/086 |
+| 10.12.2019 | 14.12.2019 | § 4 Abs. 1, 3. | geändert | GS 2019/086 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -263,7 +265,9 @@ GS 2017/075
 | § 2 Abs. 3, 2. | 10.07.2018 | 03.11.2018 | geändert | GS 2018/033 |
 | § 2 Abs. 3, 3. | 10.07.2018 | 03.11.2018 | eingefügt | GS 2018/033 |
 | § 3 Abs. 1, 2. | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
+| § 3 Abs. 4 | 10.12.2019 | 14.12.2019 | geändert | GS 2019/086 |
 | § 3 Abs. 6 | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
+| § 4 Abs. 1, 3. | 10.12.2019 | 14.12.2019 | geändert | GS 2019/086 |
 | § 4 Abs. 1, 10. | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
 | § 4 Abs. 1, 17. | 12.03.2019 | 23.03.2019 | geändert | GS 2019/020 |
 | § 4 Abs. 1, 18. | 12.03.2019 | 23.03.2019 | eingefügt | GS 2019/020 |
