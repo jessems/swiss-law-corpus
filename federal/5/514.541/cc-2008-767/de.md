@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2019-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20190815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20190815-de-pdf-a.pdf"
+version: "2019-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20191214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20191214-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.541
 
 (Waffenverordnung, WV)
-vom 2. Juli 2008 (Stand am 15. August 2019)
+vom 2. Juli 2008 (Stand am 14. Dezember 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Waffengesetz vom 20. Juni 19971 (WG)
@@ -1305,7 +1305,7 @@ dem Waffengesetz verantwortlich ist, benötigt eine Waffenhandelsbewilligung.
 gesetzlichen Vorschriften jederzeit eingehalten werden.
 Art. 3052
 
-Buchführung und Meldung
+Buchführung und Meldung an die Zentralstelle Waffen
 (Art. 21 und 24 Abs. 4 WG)53
 
 1 Die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen müssen die Unter-
@@ -1327,7 +1327,8 @@ Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
 (AS 2010 2827).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019
+(AS 2019 2377).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
 
@@ -1361,9 +1362,69 @@ schweizerische Staatsgebiet verbracht haben.55
 rin, Bezeichnung, Kaliber, Waffennummer und Herkunftsland der jeweiligen Lieferung.56
 6 Die Zentralstelle Waffen erstellt ein elektronisches Formular für die Meldung.57
 
+Art. 30a58
+
+Elektronische Meldungen an die kantonale Behörde
+(Art. 21 Abs. 1bis WG)
+
+1 Die
+
+Inhaber und Inhaberinnen von Waffenhandelsbewilligungen müssen den
+zuständigen Behörden des Kantons, in dem sie ihren Sitz haben, und des Kantons, in
+dem die erwerbende Person ihren Wohnsitz hat, folgende Transaktionen von Feuerwaffen und wesentlichen Bestandteilen von Feuerwaffen innerhalb von 20 Tagen
+elektronisch melden:
+a.
+
+Beschaffung in der Schweiz;
+
+b.
+
+Verbringen ins schweizerische Staatsgebiet;
+
+c.
+
+Verkauf oder sonstiger Vertrieb an eine Person in der Schweiz.
+
+2 Die elektronische Meldung muss folgende Angaben enthalten:
+
+a.
+
+Art, Hersteller, Bezeichnung, Kaliber und Nummer der Waffe oder des wesentlichen Waffenbestandteils sowie Datum der Transaktion;
+
+b.
+
+im Fall der Beschaffung oder des Verbringens: die Personalien der übertragenden Person;
+
+c.
+
+im Fall des Verkaufs oder sonstigen Vertriebs: die Personalien und gegebenenfalls die Registernummer der erwerbenden Person.
+
+3 Wurde die elektronische Meldung erstattet, so entfallen die Meldungen nach den
+
+Artikeln 9c, 11 Absatz 3 und 17 Absatz 7 WG sowie nach Artikel 9e dieser Verordnung.
+55
+56
+57
+58
+
+20
+
+Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019
+(AS 2019 2377).
+
+Waffenverordnung
+
+514.541
+
+4 Die Kantone legen die Art und Weise der elektronischen Meldung fest. Sie infor-
+
+mieren die Zentralstelle Waffen auf Anfrage über die Meldungen und die registrierten Waffen.
 Art. 31
 
-Markierung von Feuerwaffen58
+Markierung von Feuerwaffen59
 (Art. 18a WG)
 
 1 Auf Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und Feuerwaffen-
@@ -1384,22 +1445,13 @@ Herstellungsland oder Herstellungsort;
 
 d.
 
-Herstellungsjahr.59
+Herstellungsjahr.60
 
 2 Zusätzlich zur Markierung nach Absatz 1 sind von den Inhabern und Inhaberinnen
 
 von Waffenhandelsbewilligungen auf Feuerwaffen, wesentlichen Bestandteilen von
 Feuerwaffen und Feuerwaffenzubehör, die in das schweizerische Staatsgebiet verbracht werden, in nachfolgend aufgeführter Reihenfolge unverzüglich und deutlich
 sichtbar anzubringen:
-
-55
-56
-57
-58
-59
-
-20
-
 a.
 
 der Dreibuchstabencode für die Schweiz «CHE»;
@@ -1408,43 +1460,55 @@ b.
 
 die Markierungsnummer nach Artikel 28a;
 
-Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-
-Waffenverordnung
-
 c.
 
-514.541
-
 die beiden letzten Ziffern des Jahres, in welchem die Gegenstände in die
-Schweiz verbracht wurden.60
+Schweiz verbracht wurden.61
 
 3 Bei zusammengebauten Feuerwaffen genügt die Markierung von nur einem we-
 
-sentlichen Bestandteil.61
+sentlichen Bestandteil.62
 4 Feuerwaffen, wesentliche Bestandteile von Feuerwaffen und Feuerwaffenzubehör,
 
 die nicht vorschriftsgemäss markiert sind, dürfen in das schweizerische Staatsgebiet
 verbracht werden:
+
+59
+60
+61
+62
+63
+
 a.
 
 zur Veredelung;
 
 b.
 
-zu Ausstellungs- und Demonstrationszwecken.62
+zu Ausstellungs- und Demonstrationszwecken.63
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Juli 2013
+(AS 2012 6781).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+
+21
+
+514.541
+
+Militärische Ausrüstung
 
 5 Die
 
 Zentralstelle Waffen kann das Verbringen unmarkierter Feuerwaffen für
-weitere Zwecke bewilligen. Die Bewilligung ist zu befristen.63
-Art. 31a64
+weitere Zwecke bewilligen. Die Bewilligung ist zu befristen.64
+Art. 31a65
 
 Markierung von Munition
 (Art. 18b WG)
@@ -1471,47 +1535,45 @@ Art. 32
 
 Ausnahmebewilligung für nichtgewerbsmässige Herstellung und
 nichtgewerbsmässigen Umbau
-(Art. 19 Abs. 3 WG)65
+(Art. 19 Abs. 3 WG)66
 
 1 Ausnahmebewilligungen
 
 für die nichtgewerbsmässige Herstellung von wesentlichen oder besonders konstruierten Waffenbestandteilen dürfen erteilt werden,
 wenn diese Bestandteile für die Reparatur bestehender Waffen benötigt werden.
 
-60
-61
-62
-63
+2 Ausnahmebewilligungen für den nichtgewerbsmässigen Umbau von Waffen zu
+
+solchen nach Artikel 5 Absatz 1 oder 2 WG dürfen ausschliesslich für berufliche
+oder sportliche Zwecke erteilt werden.67
+3 Für die nichtgewerbsmässige Herstellung von Waffen nach Artikel 5 Absatz 1 oder
+
+2 WG und von verbotener Munition nach Artikel 6 WG sowie für den nichtgewerbsmässigen Umbau von Feuerwaffen zu Seriefeuerwaffen dürfen keine Ausnahmebewilligungen erteilt werden.68
+
 64
 65
+66
+67
+68
 
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Juli 2013
-(AS 2012 6781).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
+22
+
 Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
 (AS 2010 2827).
 Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
 (AS 2019 2377).
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
 
-21
+Waffenverordnung
+
+Art. 32a69
 
 514.541
-
-Militärische Ausrüstung
-
-2 Ausnahmebewilligungen für den nichtgewerbsmässigen Umbau von Waffen zu
-
-solchen nach Artikel 5 Absatz 1 oder 2 WG dürfen ausschliesslich für berufliche
-oder sportliche Zwecke erteilt werden.66
-3 Für die nichtgewerbsmässige Herstellung von Waffen nach Artikel 5 Absatz 1 oder
-
-2 WG und von verbotener Munition nach Artikel 6 WG sowie für den nichtgewerbsmässigen Umbau von Feuerwaffen zu Seriefeuerwaffen dürfen keine Ausnahmebewilligungen erteilt werden.67
-Art. 32a68
 
 Bewilligung für nichtgewerbsmässigen Umbau und Meldung des
 Umbaus bei Ausnahmen von der Bewilligungspflicht
@@ -1555,33 +1617,29 @@ das Abändern oder Entfernen dazu dient, die eine Waffennummer der anderen anzup
 2 Ausnahmebewilligungen zum Verkürzen von Waffen dürfen für die Jagd erteilt
 
 werden.
-
-66
-67
-68
-
-22
-
-Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-
-Waffenverordnung
-
-514.541
-
 3 Das Verkürzen von Handfeuerwaffen zu Faustfeuerwaffen ist verboten.
 
-Art. 33a69
+Art. 33a70
 
 Gültigkeit von Ausnahmebewilligungen
 
 Ausnahmebewilligungen nach den Artikeln 32 und 33 können nur in schriftlich
 begründeten Einzelfällen, für eine bestimmte Person und grundsätzlich nur für eine
 einzige Waffe erteilt werden. Sie sind zu befristen und können mit Auflagen verbunden werden.
+
+69
+70
+
+Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+
+23
+
+514.541
+
+Militärische Ausrüstung
 
 5. Kapitel:
 Verbringen in das schweizerische Staatsgebiet und Ausfuhr
@@ -1599,51 +1657,36 @@ Staatsgebiet
 von Waffen, Waffenzubehör, wesentlichen Waffenbestandteilen oder besonders
 konstruierten Waffenbestandteilen nach Artikel 5 Absätze 1 und 2 WG in das
 schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit den
-folgenden Beilagen bei der Zentralstelle Waffen einzureichen:70
+folgenden Beilagen bei der Zentralstelle Waffen einzureichen:71
 a.
 
 Kopie der Waffenhandelsbewilligung;
 
-b.71
+b.72
 
 kantonale Ausnahmebewilligung nach Artikel 5 Absatz 6 WG;
 
-c.72 ...
+c.73 ...
 1bis Bezieht sich das Gesuch auf das gewerbsmässige Verbringen von Waffen nach
 Artikel 5 Absatz 1 Buchstabe a, e oder f WG oder ihren besonders konstruierten
 Bestandteilen, so verlangt die Zentralstelle Waffen den Nachweis, dass die ausnahmebewilligungspflichtigen Gegenstände für die Sicherstellung der Bedürfnisse von
-Behörden im Sinne von Artikel 2 Absatz 1 WG oder von anderen Bestellern notwendig sind. Sie beschränkt die Ausnahmebewilligung entsprechend.73
-
-69
-70
-71
-72
-73
-
-Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 15. Aug. 2019
-(AS 2019 2377).
-Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-
-23
-
-514.541
-
-Militärische Ausrüstung
-
+Behörden im Sinne von Artikel 2 Absatz 1 WG oder von anderen Bestellern notwendig sind. Sie beschränkt die Ausnahmebewilligung entsprechend.74
 1ter In den übrigen Fällen kann die Zentralstelle Waffen die Ausnahmebewilligung
 
-für eine unbeschränkte Anzahl Waffen, wesentliche Waffenbestandteile und Waffenzubehöre erteilen.74
+für eine unbeschränkte Anzahl Waffen, wesentliche Waffenbestandteile und Waffenzubehöre erteilen.75
 2 Das Gesuch um eine Ausnahmebewilligung für das gewerbsmässige Verbringen
 
 von verbotener Munition nach Artikel 26 in das schweizerische Staatsgebiet ist auf
 dem dafür vorgesehenen Formular und mit den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:
+
+71
+72
+73
+74
+75
+
+24
+
 a.
 
 Kopie der Waffenhandelsbewilligung;
@@ -1653,7 +1696,22 @@ b.
 Nachweis, dass die ausnahmebewilligungspflichtige Munition für die Sicherstellung der Bedürfnisse von Behörden im Sinne von Artikel 2 Absatz 1
 WG oder von Sicherheitsfirmen notwendig ist.
 
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 15. Aug. 2019
+(AS 2019 2377).
+Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+
+Waffenverordnung
+
 Art. 35
+
+514.541
 
 Bewilligung für nichtgewerbsmässiges Verbringen in das
 schweizerische Staatsgebiet
@@ -1664,25 +1722,17 @@ schweizerische Staatsgebiet
 von Waffen, Waffenzubehör, wesentlichen Waffenbestandteilen oder besonders
 konstruierten Waffenbestandteilen nach Artikel 5 Absätze 1 und 2 WG in das
 schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit den
-folgenden Beilagen bei der Zentralstelle Waffen einzureichen:75
-a.76 kantonale Ausnahmebewilligung nach Artikel 5 Absatz 6 WG;
+folgenden Beilagen bei der Zentralstelle Waffen einzureichen:76
+a.77 kantonale Ausnahmebewilligung nach Artikel 5 Absatz 6 WG;
 b.
 
 Kopie des gültigen Passes oder der gültigen Identitätskarte.
 
-1bis Die Artikel 40–43 sind sinngemäss anwendbar.77
+1bis Die Artikel 40–43 sind sinngemäss anwendbar.78
 2 Das Gesuch um eine Ausnahmebewilligung für nichtgewerbsmässiges Verbringen
 
 von verbotener Munition nach Artikel 26 in das schweizerische Staatsgebiet ist auf
 dem dafür vorgesehenen Formular und mit den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:
-
-74
-75
-76
-77
-
-24
-
 a.
 
 Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate
@@ -1696,19 +1746,6 @@ c.
 
 Angabe des Grundes für das Verbringen in das schweizerische Staatsgebiet
 (Art. 26 Abs. 2).
-
-Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-
-Waffenverordnung
-
-514.541
 
 2. Abschnitt:
 Gewerbsmässiges Verbringen in das schweizerische Staatsgebiet
@@ -1729,7 +1766,24 @@ Bewilligung erfüllt sind.
 3 Die Bewilligung ist sechs Monate gültig. Die zuständige Behörde kann die Gültig-
 
 keit um höchstens drei Monate verlängern.
+
+76
+77
+78
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+
+25
+
+514.541
 Art. 37
+
+Militärische Ausrüstung
 
 Generalbewilligung für Nichtfeuerwaffen
 (Art. 24b WG)
@@ -1761,29 +1815,35 @@ Bewilligung erfüllt sind.
 
 3 Die Bewilligung ist zwölf Monate gültig.
 
-25
-
-514.541
-
-Militärische Ausrüstung
-
 3. Abschnitt:
 Nichtgewerbsmässiges Verbringen in das schweizerische Staatsgebiet
 Art. 39
 
 Bewilligung für nichtgewerbsmässiges Verbringen
 in das schweizerische Staatsgebiet
-(Art. 25 Abs. 1 und 2bis WG)78
+(Art. 25 Abs. 1 und 2bis WG)79
 
 1 Das Gesuch um die Bewilligung für das nichtgewerbsmässige Verbringen von
+
 Waffen, wesentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen
 in das schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit
 den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:
-
-a.79 Original des von der zuständigen kantonalen Behörde ausgestellten Waffenerwerbsscheins, wenn der zu verbringende Gegenstand waffenerwerbsscheinpflichtig ist;
-b.80 Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate
+a.80 Original des von der zuständigen kantonalen Behörde ausgestellten Waffenerwerbsscheins, wenn der zu verbringende Gegenstand waffenerwerbsscheinpflichtig ist;
+b.81 Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate
 vor der Einreichung des Gesuchs ausgestellt wurde, wenn es sich um Waffen
 oder wesentliche Bestandteile nach Artikel 10 Absatz 1 WG oder um Munition oder Munitionsbestandteile handelt;
+79
+80
+81
+
+26
+
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+
+Waffenverordnung
+
 c.
 
 Kopie des gültigen Passes oder der gültigen Identitätskarte;
@@ -1791,6 +1851,8 @@ Kopie des gültigen Passes oder der gültigen Identitätskarte;
 d.
 
 amtliche Bestätigung nach Artikel 9a WG.
+
+514.541
 
 2 Die
 
@@ -1817,22 +1879,7 @@ schweizerische Staatsgebiet.
 Reise, namentlich anhand einer Einladung zu einer Jagd- oder Sportveranstaltung,
 glaubhaft machen können und die mitgeführten Feuerwaffen im Europäischen
 Feuerwaffenpass eingetragen sind.
-
-78
-79
-80
-
-26
-
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-
-Waffenverordnung
-
-514.541
-
-4 …81
+4 …82
 
 Art. 41
 
@@ -1855,6 +1902,18 @@ Verbringen von Feuerwaffen in das schweizerische Staatsgebiet
 
 Personen folgender Kategorien benötigen für das vorübergehende Verbringen von
 Feuerwaffen in das schweizerische Staatsgebiet keine Bewilligung:
+
+82
+
+Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010
+(AS 2010 2827).
+
+27
+
+514.541
+
+Militärische Ausrüstung
+
 a.
 
 in der Schweiz akkreditierte ausländische Mitglieder des Personals der diplomatischen Missionen, der ständigen Missionen bei den internationalen Organisationen, der konsularischen Posten und der Sondermissionen;
@@ -1867,9 +1926,9 @@ c.
 
 staatlich beauftragte Sicherheitsbegleiter im Rahmen angemeldeter offizieller Besuche;
 
-d. 82 Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die
+d. 83 Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die
 zusammen mit Mitarbeitern und Mitarbeiterinnen schweizerischer Grenzschutzbehörden bei operativen Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken;
-e.83 Mitglieder ausländischer Polizeibehörden im Rahmen internationaler Einsätze oder Ausbildungen.
+e.84 Mitglieder ausländischer Polizeibehörden im Rahmen internationaler Einsätze oder Ausbildungen.
 Art. 43
 
 Ausnahmen von der Zuführungs- und Anmeldepflicht beim
@@ -1877,32 +1936,13 @@ Verbringen in das schweizerische Zollgebiet
 (Art. 23 WG)
 
 Von der Zuführungs- und der Anmeldepflicht nach den Artikeln 21 und 25 des
-Zollgesetzes vom 18. März 200584 sind befreit:
-
-81
-82
-83
-84
-
-Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010
-(AS 2010 2827).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-SR 631.0
-
-27
-
-514.541
-
-Militärische Ausrüstung
-
+Zollgesetzes vom 18. März 200585 sind befreit:
 a.
 
 ausländische Mitglieder des Personals der diplomatischen Missionen, der
 ständigen Missionen bei den internationalen Organisationen, der konsularischen Posten und der Sondermissionen, wenn die Waffen, wesentlichen
 Waffenbestandteile, Munition und Munitionsbestandteile als persönliche
-Gebrauchsgegenstände im Sinne des Übereinkommens vom 26. Juni 199085
+Gebrauchsgegenstände im Sinne des Übereinkommens vom 26. Juni 199086
 über die vorübergehende Verwendung gelten;
 
 b.
@@ -1915,14 +1955,35 @@ c.
 
 von der Schweiz beauftragte Sicherheitsbegleiter bei angemeldeten offiziellen Besuchen im Ausland, wenn sie ihre Waffen und die dazugehörige Munition wieder in das schweizerische Zollgebiet verbringen;
 
-cbis.86 Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die
+cbis.87 Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die
 zusammen mit Mitarbeitern und Mitarbeiterinnen schweizerischer Grenzschutzbehörden bei operativen Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken;
 d.
 
-Personen, die glaubhaft machen, dass sie ihre Waffen und die dazugehörige
-Munition für die Jagd oder den Schiess- oder Kampfsport im Ausland benötigt haben und dass es sich um dieselben Waffen handelt, die sie zu diesem
-Zweck ausgeführt haben;
+83
+84
+85
+86
+87
 
+28
+
+Personen, die glaubhaft machen, dass sie ihre Waffen und die dazugehörige
+Munition für die Jagd oder den Schiess- oder Kampfsport im Ausland benö-
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+SR 631.0
+SR 0.631.24
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+
+Waffenverordnung
+
+514.541
+
+tigt haben und dass es sich um dieselben Waffen handelt, die sie zu diesem
+Zweck ausgeführt haben;
 e.
 
 Personen, die glaubhaft machen, dass sie ihre Waffen und die dazugehörige
@@ -1930,7 +1991,7 @@ Munition für die Jagd oder den Schiess- oder Kampfsport in der Schweiz
 benötigen und dass sie die Waffen wieder ausführen werden.
 
 4. Abschnitt: Ausfuhr
-Art. 4487
+Art. 4488
 
 Meldepflicht und Begleitschein
 (Art. 22b WG)
@@ -1940,12 +2001,6 @@ Meldepflicht und Begleitschein
 in einen Schengen-Staat ausführen will, muss dies der Zentralstelle Waffen auf dem
 dafür vorgesehenen Formular melden.
 2 Die Meldung muss folgende Angaben enthalten:
-
-85
-86
-87
-
-28
 
 a.
 
@@ -1960,14 +2015,6 @@ c.
 Anzahl, Art der Waffen, der wesentlichen Bestandteile oder der Munition,
 Hersteller oder Herstellerin, Bezeichnung, Kaliber und Waffennummer;
 
-SR 0.631.24
-Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
-(AS 2010 2827).
-
-Waffenverordnung
-
 d.
 
 Transportmittel;
@@ -1975,8 +2022,6 @@ Transportmittel;
 e.
 
 Absendetag und voraussichtlicher Ankunftstag.
-
-514.541
 
 3 Die Zentralstelle Waffen stellt den Begleitschein aus, wenn:
 
@@ -1992,17 +2037,32 @@ Bestimmungsstaates vorlegt, wonach der Endempfänger oder die Endempfängerin zu
 c.
 
 der Endempfänger oder die Endempfängerin bei einem auszuführenden Gegenstand, der waffenerwerbsscheinpflichtig ist, die Kopie des von der zuständigen kantonalen Behörde ausgestellten Waffenerwerbsscheins oder bei
-Waffen oder wesentlichen Waffenbestandteilen nach Artikel 10 WG die Kopie des Vertrages nach Artikel 11 WG beilegt.88
+Waffen oder wesentlichen Waffenbestandteilen nach Artikel 10 WG die Kopie des Vertrages nach Artikel 11 WG beilegt.89
 
 4 Werden die Gegenstände von einem Inhaber oder einer Inhaberin einer Waffen-
 
 handelsbewilligung an eine am Bestimmungsort zum Waffenhandel berechtigte
 Person ausgeführt, so sind die Angaben nach Absatz 2 Buchstaben d und e und die
-Beilagen nach Absatz 3 Buchstabe c nicht erforderlich.89
+Beilagen nach Absatz 3 Buchstabe c nicht erforderlich.90
 5 Kann die Bestätigung nach Absatz 4 Buchstabe b nicht beigebracht werden, so
 
 kann die Zentralstelle Waffen eine Bestätigung ausstellen.
-Art. 4590
+88
+89
+90
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
+(AS 2010 2827).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+
+29
+
+514.541
+
+Militärische Ausrüstung
+
+Art. 4591
 Art. 46
 
 Europäischer Feuerwaffenpass
@@ -2033,22 +2093,6 @@ zwei aktuelle Passfotos.
 4 Die zuständige kantonale Behörde vermerkt im Europäischen Feuerwaffenpass alle
 
 Waffen, zu deren Besitz der Gesuchsteller oder die Gesuchstellerin berechtigt ist.
-
-88
-89
-90
-
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010
-(AS 2010 2827).
-
-29
-
-514.541
-
-Militärische Ausrüstung
-
 5 Der Europäische Feuerwaffenpass ist fünf Jahre gültig. Die Gültigkeitsdauer kann
 
 zweimal um je zwei Jahre verlängert werden.
@@ -2065,6 +2109,17 @@ Verschluss von Seriefeuerwaffen und zu halbautomatischen Feuerwaffen
 umgebauten Seriefeuerwaffen ist getrennt von der übrigen Waffe und unter Verschluss aufzubewahren.
 
 2 Vorbehalten bleiben die besonderen Vorschriften der Militärgesetzgebung.
+
+91
+
+30
+
+Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010
+(AS 2010 2827).
+
+Waffenverordnung
+
+514.541
 
 2. Abschnitt: Waffentragen
 Art. 48
@@ -2098,14 +2153,7 @@ Kandidatin zur Prüfung zugelassen.
 
 nur abzulegen, wenn diese länger als drei Jahre zurückliegt. Auf die theoretische
 Prüfung kann unter der gleichen Voraussetzung verzichtet werden, wenn die gesetzlichen Vorschriften nicht massgeblich geändert haben und keine Zweifel an der ausreichenden Kenntnis der rechtlichen Voraussetzungen des Waffengebrauchs bestehen.
-
-30
-
-Waffenverordnung
-
-Art. 4991
-
-514.541
+Art. 4992
 
 Waffentragbewilligungen für Diplomaten und staatlich beauftragte
 Sicherheitsbegleiter und Sicherheitsbegleiterinnen
@@ -2130,6 +2178,17 @@ Rahmenbewilligung auf dem Gebiet der schweizerischen Flughäfen
 
 schaften und den zuständigen ausländischen Behörden nach Artikel 27a Absatz 2 WG.
 2 Die Rahmenbewilligung regelt insbesondere:
+
+92
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+
+31
+
+514.541
+
+Militärische Ausrüstung
 
 a.
 
@@ -2159,17 +2218,6 @@ Art. 51
 
 berechtigt, angemessen erscheint.
 2 Beim Transport von Feuerwaffen darf sich in Magazinen keine Munition befinden.
-
-91
-
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-
-31
-
-514.541
-
-Militärische Ausrüstung
 
 7. Kapitel: Bewilligungen, Kontrolle und administrative Sanktionen
 Art. 52
@@ -2205,11 +2253,23 @@ Nachweis der vom Waffengesetz verlangten besonderen Fähigkeiten.
 sowie einen Mustervertrag für die Übertragung einer Waffe oder eines wesentlichen
 Waffenbestandteils ohne Waffenerwerbsschein (Art. 11 Abs. 1 WG). Die Formulare
 und der Mustervertrag können bei der zuständigen kantonalen Behörde bezogen
-werden.92
+werden.93
 3 Formulare, die bei den zuständigen Behörden eingereicht oder an diese zurückge-
 
 sandt wurden, sind nach 15 Jahren zu vernichten.
+
+93
+
+32
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+
+Waffenverordnung
+
 Art. 53
+
+514.541
 
 Kontrolle
 (Art. 29 WG)
@@ -2228,33 +2288,21 @@ die Bewilligung geknüpften Bedingungen und Auflagen betrieben werden.
 über das Verbringen von Waffen, wesentlichen Waffenbestandteilen, besonders
 konstruierten Waffenbestandteilen, Munition und Munitionsbestandteilen in das
 schweizerische Staatsgebiet und über die Ausfuhr solcher Gegenstände.
-
-92
-
-32
-
-Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-
-Waffenverordnung
-
 Art. 54
 
-514.541
-
 Verfahren nach einer Beschlagnahme ohne Rückgabemöglichkeit
-(Art. 31 Abs. 5 WG)93
+(Art. 31 Abs. 5 WG)94
 
 1 Ist der nach Artikel 31 WG beschlagnahmte Gegenstand verwertbar, so kann die
 
-zuständige Behörde frei darüber verfügen.94
+zuständige Behörde frei darüber verfügen.95
 2 Ist der Gegenstand nicht verwertbar, so kann ihn die zuständige Behörde aufbe-
 
 wahren, zerstören oder an einen wissenschaftlichen Dienst der Kriminalpolizei oder
-ein Museum einer öffentlich-rechtlichen Körperschaft übertragen.95
+ein Museum einer öffentlich-rechtlichen Körperschaft übertragen.96
 3 Die eigentumsberechtigte Person ist zu entschädigen, wenn ihr der Gegenstand
 
-nicht zurückgegeben werden kann.96
+nicht zurückgegeben werden kann.97
 4 Wird der Gegenstand veräussert, so entspricht die Entschädigung dem erzielten
 
 Erlös. In den übrigen Fällen entspricht sie dem effektiven Wert des Gegenstandes.
@@ -2263,7 +2311,27 @@ abgezogen.
 5 Kann kein Entschädigungsverfahren durchgeführt werden, insbesondere weil die
 
 eigentumsberechtigte Person unbekannt oder nicht auffindbar ist, so verfällt der erzielte Erlös dem Staat.
-Art. 54a97
+
+94
+95
+96
+97
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
+(AS 2010 2827).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
+(AS 2010 2827).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
+(AS 2010 2827).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
+(AS 2010 2827).
+
+33
+
+514.541
+Art. 54a98
+
+Militärische Ausrüstung
 
 Definitive Einziehung bei fehlender Markierung
 (Art. 31 WG)
@@ -2273,7 +2341,7 @@ die unzulässigerweise ohne Markierung nach Artikel 31 Absatz 2 in das schweizer
 einzuziehen.
 
 8. Kapitel: Gebühren
-Art. 5598
+Art. 5599
 
 Gebührenansätze
 (Art. 32 WG)
@@ -2283,35 +2351,11 @@ Aufbewahrung beschlagnahmter Waffen und missbräuchlich getragener gefährlicher
 Gegenstände sowie für Vorkehrungen im Zusammenhang mit der Beschlagnahme,
 der definitiven Einziehung und der Verwertung von Gegenständen nach Artikel 4
 WG gelten die Gebühren nach Anhang 1.
-93
-94
-95
-96
-97
-98
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
-(AS 2010 2827).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
-(AS 2010 2827).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
-(AS 2010 2827).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
-(AS 2010 2827).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Juli 2013
-(AS 2012 6781).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-
-33
-
-514.541
 Art. 56
-
-Militärische Ausrüstung
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200499.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004100.
 Art. 57
 
 Inkasso
@@ -2321,17 +2365,14 @@ Gebühren bis zu 1000 Franken können zum Voraus oder per Nachnahme erhoben
 werden.
 
 9. Kapitel: Zentralstelle Waffen
-Art. 58100
+Art. 58101
 
 Aufgaben
 (Art. 31c WG)
 
 Die Zentralstelle Waffen nimmt insbesondere die folgenden Aufgaben wahr:
 
-99
-100
-
-34
+98
 
 a.
 
@@ -2340,6 +2381,20 @@ Sie überprüft die Echtheit von ausländischen Bestätigungen und erteilt amtli
 b.
 
 Sie stellt Begleitscheine aus (Art. 22b Abs. 1 WG).
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Juli 2013
+(AS 2012 6781).
+99
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+100 SR 172.041.1
+101 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+
+34
+
+Waffenverordnung
+
+514.541
 
 c.
 
@@ -2379,14 +2434,6 @@ i.
 Sie weist Inhabern und Inhaberinnen von Waffenhandelsbewilligungen die
 Markierungsnummer zu (Art. 28a).
 
-SR 172.041.1
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-
-Waffenverordnung
-
-514.541
-
 j.
 
 Sie koordiniert die Tätigkeiten der kantonalen Vollzugsbehörden und nimmt
@@ -2396,17 +2443,21 @@ k.
 
 Sie erlässt Richtlinien und erarbeitet Unterlagen für die Prüfung der Waffenhandelsbewilligung und der Waffentragbewilligung.
 
-l.101 Sie stellt gesetzlich vorgesehene Formulare in elektronischer Form zuhanden
+l.102 Sie stellt gesetzlich vorgesehene Formulare in elektronischer Form zuhanden
 der zuständigen kantonalen Behörden bereit.
 
 10. Kapitel: Datenbearbeitung und Datenschutz
-Art. 59102
+Art. 59103
 
 Inhalt der DARUE
 
 1 Die DARUE enthält folgende Daten der Inhaber und Inhaberinnen von Waffen-
 
 handelsbewilligungen, die mit Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen oder Feuerwaffenzubehör handeln:
+
+102
+103
+
 a.
 
 Name, Vorname, Geburtsname, Geburtsdatum, Adresse und Staatsangehörigkeit;
@@ -2418,8 +2469,16 @@ Markierungsnummer;
 c.
 
 Ausstellungs- und Ablaufdatum der Generalbewilligung für Waffen, Waffenbestandteile und Munition nach Artikel 24c WG;
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
 
+35
+
+514.541
 d.
+
+Militärische Ausrüstung
 
 Zeichen des Herstellers oder der Herstellerin und Markierungsmuster in
 Form von grafischen Darstellungen.
@@ -2429,7 +2488,7 @@ Form von grafischen Darstellungen.
 wesentlichen Bestandteilen von Feuerwaffen oder Feuerwaffenzubehör handeln,
 haben der Zentralstelle Waffen die Angaben nach Absatz 1 Buchstaben a und d
 mitzuteilen.
-Art. 59a103
+Art. 59a104
 
 Inhalt der DANTRAG
 
@@ -2446,28 +2505,14 @@ c.
 
 die Daten über die Koordination der Tätigkeiten der kantonalen Vollzugsbehörden.
 
-101
-102
-
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-103 Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-
-35
-
-514.541
-Art. 60104
-
-Militärische Ausrüstung
+Art. 60105
 
 In den Datenbanken enthaltene Personalien und zusätzliche Daten
 (Art. 32b WG)
 
 1 Als Personalien enthalten:
 
-a.105 die DEWA, die DEWS, die DEBBWA, die ASWA, die elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und
+a.106 die DEWA, die DEWS, die DEBBWA, die ASWA, die elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und
 das gemeinsame harmonisierte Informationssystem über den Erwerb und
 den Besitz von Feuerwaffen: Name, Vorname, Geburtsname, Geburtsdatum,
 Adresse und Staatsangehörigkeit;
@@ -2487,7 +2532,7 @@ die DAWA: Daten zum Hersteller oder zur Herstellerin, zum Kaliber und
 zum Datum der Rücknahme der Feuerwaffe durch die zuständige Stelle der
 Militärverwaltung.
 
-Art. 61106
+Art. 61107
 
 Zugriffsrechte
 (Art. 32c WG)
@@ -2495,6 +2540,22 @@ Zugriffsrechte
 1 Die folgenden Behörden haben für den Vollzug der Waffengesetzgebung im Ab-
 
 rufverfahren Zugriff auf die Daten der DEWA, der DEBBWA, der DAWA, der
+
+104
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+105 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+106 Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+107 Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+
+36
+
+Waffenverordnung
+
+514.541
+
 DARUE, der DANTRAG und des gemeinsamen harmonisierten Informationssystems über den Erwerb und den Besitz von Feuerwaffen:
 a.
 
@@ -2538,21 +2599,7 @@ die kantonalen Kreiskommandos.
 3 Die Bundeskriminalpolizei und die Internationale Polizeikooperation von fedpol
 
 haben zur Erfüllung ihrer Aufgaben nach dem Bundesgesetz vom 7. Oktober
-1994107 über kriminalpolizeiliche Zentralstellen des Bundes, der Strafprozessord104
-
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-105 Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-106 Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-107 SR 360
-
-36
-
-Waffenverordnung
-
-514.541
-
-nung108 und dem Bundesgesetz vom 23. Dezember 2011109 über den ausserprozessualen Zeugenschutz im Abrufverfahren Zugriff auf die Daten der DEWA, der
+1994108 über kriminalpolizeiliche Zentralstellen des Bundes, der Strafprozessordnung109 und dem Bundesgesetz vom 23. Dezember 2011110 über den ausserprozessualen Zeugenschutz im Abrufverfahren Zugriff auf die Daten der DEWA, der
 DEBBWA, der DAWA, der DANTRAG und des gemeinsamen harmonisierten
 Informationssystems über den Erwerb und den Besitz von Feuerwaffen.
 4 Den kantonalen Strafverfolgungsbehörden kann zur Erfüllung ihrer Aufgaben nach
@@ -2562,9 +2609,31 @@ DEBBWA, der DAWA der DANTRAG und des gemeinsamen harmonisierten
 Informationssystems über den Erwerb und den Besitz von Feuerwaffen gewährt
 werden.
 5 Auf die Daten der DEWS darf nur die Zentralstelle Waffen zugreifen.
+5bis Die Behörden, die für die Erteilung von Bewilligungen nach dem WG zuständig
+sind, dürfen bis 10 Jahre nach Vernichtung der Waffe auf die Daten der elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und
+des gemeinsamen harmonisierten Informationssystems über den Erwerb und den
+Besitz von Feuerwaffen zugreifen. Die Behörden, die im Bereich der Prävention von
+Straftaten oder der Verfolgung von Straftaten tätig sind, dürfen bis zur Löschung
+darauf zugreifen.111
 6 Die Einzelheiten der Zugriffsrechte sind in Anhang 3 geregelt.
 
-Art. 62110
+108
+109
+110
+111
+
+SR 360
+SR 312.0
+SR 312.2
+Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019
+(AS 2019 2377).
+
+37
+
+514.541
+Art. 62112
+
+Militärische Ausrüstung
 
 Verwendung des Identitätsverwaltungs-Systems des Bundes
 (Art. 32c Abs. 7 WG)
@@ -2580,38 +2649,23 @@ und den Besitz von Feuerwaffen aus dem Identitätsverwaltungs-System des Bundes
 für jeden Benutzer und jede Benutzerin regelmässig Namensdaten, Kurzzeichen,
 lokale Identifikatoren, E-Mail-Adresse, Adressdaten sowie Daten zu Anstellungen,
 Funktionen und Rollen bekanntgeben.
-Art. 63111
+Art. 63113
 Art. 64
 
 Bekanntgabe der Daten an einen Staat, der durch keines
-der Schengen-Assoziierungsabkommen gebunden ist112
+der Schengen-Assoziierungsabkommen gebunden ist114
 (Art. 32e WG)
 
 Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 32e WG liegt
 vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer Bearbeitung
 Folgendes gewährleisten:
+
+112
+113
+
 a.
 
 Die Grundsätze der Rechtmässigkeit, von Treu und Glauben der Datenbearbeitung sowie der Richtigkeit der Daten werden beachtet.
-
-108
-109
-110
-111
-
-SR 312.0
-SR 312.2
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010
-(AS 2010 2827).
-112 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-
-37
-
-514.541
-
-Militärische Ausrüstung
 
 b.
 
@@ -2647,6 +2701,18 @@ i.
 Die betroffene Person hat ein Recht auf Auskunft über die sie betreffenden
 Daten.
 
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010
+(AS 2010 2827).
+114 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+
+38
+
+Waffenverordnung
+
+514.541
+
 j.
 
 Die Datensicherheit ist gewährleistet.
@@ -2661,65 +2727,80 @@ Art. 65
 Rechte der Betroffenen
 
 Die Rechte der Betroffenen richten sich nach dem Bundesgesetz vom 19. Juni
-1992113 über den Datenschutz.
-Art. 66114
+1992115 über den Datenschutz.
+Art. 66116
 
 Dauer der Datenaufbewahrung
-(Art. 32c Abs. 4 W Art. 32c Abs. 8 WG G)115
+(Art. 32c Abs. 4 W Art. 32c Abs. 8 WG G)117
 
 1 Die Daten der DEWA, der DEWS, der DEBBWA, der DAWA, der ASWA, der
 
-DARUE und der DANTRAG werden während 50 Jahren aufbewahrt.116
+DARUE und der DANTRAG werden während 50 Jahren aufbewahrt.118
 2 Die
 
-Daten des elektronischen Informationssystems über den Erwerb und den
+Daten der elektronischen Informationssysteme über den Erwerb und den
 Besitz von Feuerwaffen und des gemeinsamen harmonisierten Informationssystems
-über den Erwerb und den Besitz von Feuerwaffen werden während mindestens
-30 Jahren aufbewahrt. Die Löschung der Daten im elektronischen Informationssystem führt auch zur Löschung der Daten im gemeinsamen harmonisierten Informationssystem über den Erwerb und den Besitz von Feuerwaffen.117
-
-113
-114
-
-SR 235.1
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
-(AS 2010 2827).
-115 Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-116 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-117 Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-
-38
-
-Waffenverordnung
-
-Art. 66a118
-
-514.541
+über den Erwerb und den Besitz von Feuerwaffen werden während 30 Jahren nach
+Vernichtung der Waffe aufbewahrt. Die Löschung der Daten im elektronischen
+Informationssystem eines Kantons führt auch zur Löschung der Daten im gemeinsamen harmonisierten Informationssystem über den Erwerb und den Besitz von
+Feuerwaffen.119
+Art. 66a120
 
 Protokollierung
 
 Die Bearbeitung von Daten in den Datenbanken nach Artikel 32a Absatz 1 WG und
 nach Artikel 59a dieser Verordnung wird protokolliert. Die Protokolle werden ein
 Jahr aufbewahrt.
-Art. 66b119
+Art. 66b121
 
 Archivierung
 
-Das Anbieten von Personendaten aus der Datenbank nach Artikel 59a an das Bundesarchiv richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992120 über
+Das Anbieten von Personendaten aus der Datenbank nach Artikel 59a an das Bundesarchiv richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992122 über
 den Datenschutz und nach Artikel 6 des Archivierungsgesetzes vom 26. Juni
-1998121.
-Art. 66c122
+1998123.
+
+115
+116
+117
+118
+119
+120
+121
+122
+123
+
+SR 235.1
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
+(AS 2010 2827).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019
+(AS 2019 2377).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+SR 235.1
+SR 152.1
+
+39
+
+514.541
+Art. 66c124
+
+Militärische Ausrüstung
 
 Datensicherheit
 
 1 Die Gewährleistung der Datensicherheit richtet sich nach der Verordnung vom
 
-14. Juni 1993123 zum Bundesgesetz über den Datenschutz, der Bundesinformatikverordnung vom 9. Dezember 2011124 sowie den Weisungen des IRB vom 27.
-September 2004125 über die Informatiksicherheit in der Bundesverwaltung.
+14. Juni 1993125 zum Bundesgesetz über den Datenschutz, der Bundesinformatikverordnung vom 9. Dezember 2011126 sowie den Weisungen des IRB vom 27.
+September 2004127 über die Informatiksicherheit in der Bundesverwaltung.
 2 Die Zentralstelle Waffen trifft die erforderlichen organisatorischen Massnahmen,
 
 um den unbefugten Zugriff auf die Daten zu verhindern.
-Art. 66d126
+Art. 66d128
 
 Bearbeitungsreglement
 
@@ -2733,40 +2814,6 @@ Vollzug durch die Zollverwaltung
 (Art. 40 Abs. 4 WG)
 
 1 Die Zollveranlagung richtet sich nach den Bestimmungen der Zollgesetzgebung.
-
-118
-119
-120
-121
-122
-123
-124
-125
-
-126
-
-Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-SR 235.1
-SR 152.1
-Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-SR 235.11
-SR 172.010.58
-Der Text der Weisungen ist unter folgender Internetadresse abrufbar:
-www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen > Weisung
-Informatiksicherheit
-Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-
-39
-
-514.541
-
-Militärische Ausrüstung
-
 2 Die Zollverwaltung meldet der Bewilligungsbehörde vollständig gelöschte Bewil-
 
 ligungen für das Verbringen von Waffen in das schweizerische Staatsgebiet. Sie
@@ -2782,10 +2829,34 @@ Polizei auf.
 
 erstellt die Zollverwaltung nach Rücksprache mit der Polizei die Feststellungsprotokolle und übergibt diese zusammen mit den beschlagnahmten Gegenständen der
 zuständigen Untersuchungsbehörde zur Einleitung eines Strafverfahrens.
-Art. 68127
+
+124
+125
+126
+127
+
+128
+
+40
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+SR 235.11
+SR 172.010.58
+Der Text der Weisungen ist unter folgender Internetadresse abrufbar:
+www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen > Weisung
+Informatiksicherheit
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+
+Waffenverordnung
+
+Art. 68129
+
+514.541
 
 Meldungen kantonaler Behörden an die Zentralstelle Waffen
-(Art. 30a, 31 Abs. 4 und 32k WG)128
+(Art. 30a, 31 Abs. 4 und 32k WG)130
 
 1 Die kantonalen Vollzugsbestimmungen sind der Zentralstelle Waffen mitzuteilen.
 2 Die zuständige Behörde des Wohnsitzkantons meldet der Zentralstelle Waffen im
@@ -2795,7 +2866,7 @@ verweigert oder entzogen oder deren Waffe eingezogen wurde:
 a.
 
 Name, Vorname, Geburtsname, Geburtsdatum, Adresse, Staatsangehörigkeit
-und Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 1946129 über die Alters- und Hinterlassenenversicherung (AHVVersichertennummer) sowie die Umstände, die zur Verweigerung oder zum
+und Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 1946131 über die Alters- und Hinterlassenenversicherung (AHVVersichertennummer) sowie die Umstände, die zur Verweigerung oder zum
 Entzug der Bewilligung oder zur Einziehung der Waffe Anlass gegeben haben;
 
 b.
@@ -2804,20 +2875,11 @@ Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowi
 
 c.
 
-Datum der Erfassung in der Datenbank.130
+Datum der Erfassung in der Datenbank.132
 
 3 Ferner meldet sie der Zentralstelle Waffen im automatisierten Verfahren die Daten
 
 nach Absatz 2 Buchstaben a–c von Personen:
-
-127
-128
-129
-130
-131
-
-40
-
 a.
 
 ohne Niederlassungsbewilligung in der Schweiz, die im Inland eine Waffe
@@ -2825,22 +2887,11 @@ oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben 
 
 b.
 
-mit Wohnsitz in einem anderen Schengen-Staat, die im Inland eine Feuerwaffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben.131
-
-Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6781).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-SR 831.10
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-
-Waffenverordnung
-
-514.541
+mit Wohnsitz in einem anderen Schengen-Staat, die im Inland eine Feuerwaffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben.133
 
 4 Die Erteilung und der Entzug von Waffenhandelsbewilligungen sind der Zentral-
 
-stelle Waffen im automatisierten Verfahren unverzüglich zu melden. Die Zentralstelle Waffen informiert das Staatssekretariat für Wirtschaft.132
+stelle Waffen im automatisierten Verfahren unverzüglich zu melden. Die Zentralstelle Waffen informiert das Staatssekretariat für Wirtschaft.134
 Art. 69
 
 Meldungen der Militärverwaltung an die Zentralstelle Waffen
@@ -2850,8 +2901,32 @@ Die Logistikbasis der Armee meldet der Zentralstelle Waffen im automatisierten
 Verfahren folgende Daten von Personen, die beim Austritt aus der Armee eine
 Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil zu
 Eigentum erhalten haben oder denen die persönliche Waffe oder die Leihwaffe
-abgenommen, entzogen oder nicht abgegeben wurde:133
-a.134 Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHVVersichertennummer sowie die Umstände, die zur Abnahme, zum Entzug
+abgenommen, entzogen oder nicht abgegeben wurde:135
+
+129
+130
+131
+132
+133
+134
+135
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+SR 831.10
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Ursprünglich: Abs. 3
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+
+41
+
+514.541
+
+Militärische Ausrüstung
+
+a.136 Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHVVersichertennummer sowie die Umstände, die zur Abnahme, zum Entzug
 oder zur Nichtabgabe der Waffe Anlass gegeben haben;
 b.
 
@@ -2861,7 +2936,7 @@ c.
 
 Datum der Erfassung in der Datenbank.
 
-Art. 70135
+Art. 70137
 
 Meldungen der Zentralstelle Waffen
 (Art. 32c Abs. 4 und 5 WG)
@@ -2891,24 +2966,8 @@ Verfahren folgende Daten von Personen, denen die persönliche Waffe oder die
 Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde:
 a.
 
-132
-133
-134
-135
-
 Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHVVersichertennummer sowie die Umstände, die zur Abnahme, zum Entzug
 oder zur Nichtabgabe der Waffe Anlass gegeben haben;
-
-Ursprünglich: Abs. 3
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-
-41
-
-514.541
-
-Militärische Ausrüstung
 
 b.
 
@@ -2918,7 +2977,7 @@ c.
 
 Datum der Erfassung in der Datenbank.
 
-Art. 71136
+Art. 71138
 
 Meldung des rechtmässigen Besitzes von Feuerwaffen und
 Bestätigung
@@ -2931,9 +2990,26 @@ zudem eine elektronische Einreichung der Meldung ermöglichen.
 2 Die
 
 zuständige kantonale Behörde bestätigt den Besitz von Waffen, die nach
-Artikel 42b Absatz 1 WG gemeldet wurden oder unter die Ausnahme von Artikel 42b Absatz 2 WG fallen. Sie bestimmt, ob die Bestätigungen von Amtes wegen
+Artikel 42b Absatz 1 WG gemeldet wurden oder unter die Ausnahme von Arti-
+
+136
+137
+138
+
+42
+
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+(AS 2019 2377).
+
+Waffenverordnung
+
+514.541
+
+kel 42b Absatz 2 WG fallen. Sie bestimmt, ob die Bestätigungen von Amtes wegen
 oder auf Gesuch hin erfolgen.
-Art. 71a137
+Art. 71a139
 
 Übergangsbestimmung zur Änderung vom 14. Juni 2019
 
@@ -2950,41 +3026,56 @@ Bestandteilen dieser Waffen ohne Ausnahmebewilligung erlaubt.
 
 für Feuerwaffen, die bereits vor Inkrafttreten der Änderung ausgestellt wurden,
 bleibt das Verbringen von Feuerwaffen nach Absatz 2 und von wesentlichen Bestandteilen dieser Waffen ins schweizerische Staatsgebiet ohne Ausnahmebewilligung erlaubt.
-4 ...138
+4 Die Kantone legen die Art und Weise der elektronischen Meldungen nach Arti-
+
+kel 30a erst fest, wenn die notwendigen Informatiksysteme zur Verfügung stehen.
+Bis zu diesem Zeitpunkt müssen die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen bezüglich Feuerwaffen und wesentlichen Bestandteilen von Feuerwaffen folgende Meldungen erstatten:
+a.
+
+die Meldungen nach den Artikeln 9c, 11 Absatz 3 und 17 Absatz 7 WG sowie nach Artikel 9e dieser Verordnung, wobei für diese Meldungen eine
+Frist von 20 statt 30 Tagen gilt;
+
+b.
+
+Meldungen über das Verbringen von Feuerwaffen und wesentlichen Bestandteilen von Feuerwaffen ins schweizerische Staatsgebiet; diese Meldungen müssen die Angaben nach Artikel 30a Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Sitz des
+Inhabers oder der Inhaberin der Waffenhandelsbewilligung zu richten;
+
+c.
+
+Meldungen über den Ersatz von Waffenbestandteilen nach Artikel 9d und
+Artikel 20 Absatz 2; diese Meldungen müssen die Angaben nach Artikel 30a
+Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige
+kantonale Behörde am Wohnsitz der erwerbenden Person zu richten.140
 
 Art. 72
 
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 4 geregelt.
+139
 
-136
-
-Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
+Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
 (AS 2019 2377).
-137 Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019
-(AS 2019 2377).
-138 In Kraft ab 14. Dez. 2019.
+140 In Kraft seit 14. Dez. 2019 (AS 2019 2377).
 
-42
-
-Waffenverordnung
-
-Art. 73
+43
 
 514.541
+Art. 73
+
+Militärische Ausrüstung
 
 Inkrafttreten
 
 Diese Verordnung tritt am 12. Dezember 2008 in Kraft.
 
-43
+44
 
 514.541
 
-Militärische Ausrüstung
+Waffenverordnung
 
-Anhang 1139
+Anhang 1141
 (Art. 55)
 
 Gebühren
@@ -2995,9 +3086,7 @@ Franken
 
 a.
 
-139
-
-44
+141
 
 Waffenerwerbsschein für:
 1. …
@@ -3063,18 +3152,16 @@ vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781), Ziff. II Abs. 1 de
 3. Juni 2016 (AS 2016 2117) und 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019
 2377).
 
+45
+
 514.541
 
-Waffenverordnung
+Militärische Ausrüstung
 
 änderungen (zuzüglich der effektiven Kosten gemäss
 Rechnungstellung der Prüfstelle) (Art. 19 und 20 WG)
 
 Franken
-
-100.—
-
-g.
 
 Bestätigung der Zentralstelle Waffen
 (Art. 6b Abs. 2 und 9a Abs. 2 WG und Art. 58 Bst. a)
@@ -3133,6 +3220,12 @@ Verlängerung der Einzelbewilligung
 
 m. Generalbewilligung für Nichtfeuerwaffen (Art. 37)
 
+46
+
+100.—
+
+g.
+
 150.—
 
 n.
@@ -3189,11 +3282,10 @@ u.
 Waffentragbewilligung für Bedienstete ausländischer Fluggesellschaften (Art. 50 Abs. 3)
 
 50.—
-45
 
 514.541
 
-Militärische Ausrüstung
+Waffenverordnung
 
 Franken
 
@@ -3231,21 +3323,24 @@ zbis. Vorkehrungen im Zusammenhang mit der Beschlagnahme,
 der definitiven Einziehung und der Verwertung von Waffen
 und missbräuchlich getragenen gefährlichen Gegenständen
 
-46
-
 maximal
 150.—
 
-Waffenverordnung
+47
 
 514.541
-Anhang 2140
+
+Militärische Ausrüstung
+
+Anhang 2142
 (Art. 1 und 26 Abs. 1 Bst. c)
 
 Reizstoffe
 Als Reizstoffe gelten:
 
-140
+142
+
+48
 
 a.
 
@@ -3266,24 +3361,26 @@ CR (Dibenz(b,f)-1,4-oxazepin).
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
 (AS 2010 2827).
 
-47
-
 514.541
 
-Militärische Ausrüstung
+Waffenverordnung
 
-Anhang 3141
+Anhang 3143
 (Art. 61 Abs. 6)
 
 Zugriffsrechte
 A
-= Abfrage online
+Aa
 B
+leer
+
+= Abfrage online
+= Abfrage online bis 10 Jahre nach Vernichtung der Waffe
 = Bearbeiten
-leer = kein Zugriff
+= kein Zugriff
 
 Bundesbehörden
-Stab fedpol
+Kriminalprävention und Direktionsstab fedpol
 
 Datenschutzberater/in
 
@@ -3317,6 +3414,10 @@ A
 
 A
 
+Polizeisysteme und Identifikation fedpol
+
+Zentralstelle Waffen
+
 DEWA
 
 DEWS
@@ -3345,11 +3446,7 @@ B
 
 B
 
-A
-
-Dienste fedpol
-
-Zentralstelle Waffen
+Aa
 
 Informatik-Leistungserbringer fedpol
 
@@ -3357,6 +3454,8 @@ Projektleiter/in und
 Systemadministratoren/
 Systemadministratorinnen
 
+143
+
 DEWA
 
 DEWS
@@ -3387,48 +3486,62 @@ A
 
 A
 
-DEWS
+Fassung gemäss Ziff. II Abs. 2 der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019
+(AS 2019 2377).
 
-DEBBWA
+49
 
-DAWA
+514.541
 
-DARUE
+Militärische Ausrüstung
 
-DANTRAG
-
-Informationssystem nach
-Art. 32a
-Abs. 3 WG
-
-A
-
-A
-
-A
-
-A
-
-Bundeskriminalpolizei
+Bundeskriminalpolizei fedpol
 DEWA
 
 Abteilung Ermittlungen
 Spezialeinsätze
 
-141
-
-48
+DEWS
 
 A
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016
-(AS 2016 2117).
+DEBBWA
 
-514.541
+DAWA
 
-Waffenverordnung
+A
 
-Internationale Polizeikooperation
+A
+
+DARUE
+
+DANTRAG
+
+Informationssystem nach
+Art. 32a
+Abs. 3 WG
+
+A
+
+A
+
+DANTRAG
+
+Informationssystem nach
+Art. 32a
+Abs. 3 WG
+
+A
+
+A
+
+DANTRAG
+
+Informationssystem nach
+Art. 32a
+Abs. 3 WG
+
+Internationale Polizeikooperation fedpol
 DEWA
 
 Einsatzzentrale
@@ -3441,6 +3554,8 @@ DEBBWA
 
 DAWA
 
+DARUE
+
 A
 
 A
@@ -3451,28 +3566,10 @@ DAWA
 
 DARUE
 
-DANTRAG
-
-Informationssystem nach
-Art. 32a
-Abs. 3 WG
-
-A
-
-A
-
-DANTRAG
-
-Informationssystem nach
-Art. 32a
-Abs. 3 WG
-
 Eidgenössische Zollverwaltung
 DEWA
 
 DEWS
-
-DARUE
 
 Grenzwachtkorps
 
@@ -3494,13 +3591,15 @@ A
 
 A
 
-A
+Aa
+
+Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz
+und Sport
+DEWA
 
 DEBBWA
 
 DAWA
-
-DARUE
 
 Logistikbasis der
 Armee
@@ -3529,18 +3628,11 @@ A
 
 A
 
-DEBBWA
-
-DAWA
-
-A
-
-A
-
-VBS
-DEWA
+50
 
 DEWS
+
+DARUE
 
 DANTRAG
 
@@ -3548,12 +3640,24 @@ Informationssystem nach
 Art. 32a
 Abs. 3 WG
 
+514.541
+
+Waffenverordnung
+
 Kantonale Behörden
 DEWA
 
 kantonale Kreiskommandos
 
 DEWS
+
+DEBBWA
+
+DAWA
+
+A
+
+A
 
 DARUE
 
@@ -3591,7 +3695,7 @@ A
 
 A
 
-A
+Aa
 
 Staatsanwaltschaften
 
@@ -3607,7 +3711,7 @@ A
 
 A
 
-49
+51
 
 514.541
 
@@ -3621,22 +3725,22 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 21. September 1998142 über Waffen, Waffenzubehör und
+Verordnung vom 21. September 1998144 über Waffen, Waffenzubehör und
 Munition;
 
 2.
 
-Verordnung des EJPD vom 1. Februar 2002143 über verbotene Munition.
+Verordnung des EJPD vom 1. Februar 2002145 über verbotene Munition.
 
 II
 Die nachfolgenden Verordnungen werden wie folgt geändert:
-…144
+…146
 
-142
+144
 
 [AS 1998 2549, 2001 1009, 2002 319 Ziff. II 2671, 2003 5143, 2005 2695 Ziff. II 4,
 2007 1469 Anhang 4 Ziff. 11]
-143 [AS 2002 258]
-144 Die Änd. können unter AS 2008 5525 konsultiert werden.
+145 [AS 2002 258]
+146 Die Änd. können unter AS 2008 5525 konsultiert werden.
 
-50
+52
