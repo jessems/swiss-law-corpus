@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convention du 9 septembre 1996 relative à la collecte, au dépôt et à la réception des déchets survenant en navigation rhénane et intérieure (avec annexes)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20110101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20110101-fr-xml-2.xml"
+version: "2019-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20191218/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20191218-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>relative à la collecte, au dépôt et à la réception des déche
 
 Conclue à Strasbourg le 9 septembre 1996<br>Approuvée par l’Assemblée fédérale le 19 décembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 16 juillet 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 2009
 
-(Etat le 1<sup>er</sup> janvier 2011)
+(État le 18 décembre 2019)
 
 La République fédérale d’Allemagne,<br>le Royaume de Belgique,<br>la République française,<br>le Grand Duché de Luxembourg,<br>le Royaume des Pays-Bas,<br>la Confédération suisse,
 
@@ -46,18 +46,20 @@ Aux fins de l’application de la présente Convention les termes suivants dési
 - c) «déchets huileux et graisseux survenant lors de l’exploitation du bâtiment»: huiles usagées, eaux de fond de cale et autres déchets huileux ou graisseux, tels que graisses usagées, filtres usagés, chiffons usagés, récipients et emballages de ces déchets;
 - d) «eau de fond de cale»: eau huileuse provenant des fonds de cale de la salle des machines, du pic, des cofferdams et des compartiments latéraux;
 - e) «autres déchets survenant lors de l’exploitation du bâtiment»: eaux usées domestiques, ordures ménagères, boues de curage, slops et autres déchets spéciaux tels que définis dans le Règlement d’application, Partie C;
-- f) «déchets liés à la cargaison»: déchets et eaux usées survenant à bord du bâtiment du fait de la cargaison; n’en font pas partie la cargaison restante et les résidus de manutention tels que définis dans le Règlement d’application, Partie B;
+- f)[^3] «déchets liés à la cargaison»: déchets et eaux usées survenant à bord du bâtiment du fait de la cargaison; n’en font pas partie la cargaison restante, les vapeurs et les résidus de manutention tels que définis dans le Règlement d’application, Partie B;
+- ff)[^4] «vapeurs»: composés gazeux qui s’évaporent d’une cargaison liquide (résidus gazeux de cargaison liquide);
 - g) «bâtiment»: bateau de navigation intérieure, navire de mer ou engin flottant;
 - h) «bateau à passagers»: un bateau construit et aménagé pour le transport de passagers;
 - i) «navire de mer»: bateau admis à la navigation maritime ou côtière et affecté à titre principal à cette navigation;
-- j) «station de réception»: bâtiment ou installation à terre agréé par les autorités compétentes pour recueillir les déchets survenant à bord;
+- j)[^5] «station de réception»: installation fixe ou mobile agréée par les autorités compétentes pour recueillir les déchets survenant à bord ou les vapeurs;
 - k) «conducteur»: personne qui assure la conduite du bâtiment;
 - l) «bâtiment motorisé»: bâtiment dont les moteurs principaux ou auxiliaires, à l’exclusion des moteurs des guindeaux d’ancres, sont des moteurs à combustion interne;
 - m) «gazole»: carburant exempté de droits de douane et d’autres droits et destiné aux bateaux de navigation intérieure;
 - n) «station d’avitaillement»: station où les bâtiments s’approvisionnent en gazole;
+- nn)[^6] «exploitant d’une station de réception»: personne qui exploite à titre professionnel une station de réception;
 - o) «exploitant de l’installation de manutention»: personne effectuant à titre professionnel le chargement ou le déchargement de bâtiments;
 - p) «affréteur»: personne ayant donné l’ordre de transport;
-- q) «transporteur»[^3]: personne qui, à titre professionnel, prend en charge l’exécution du transport de marchandises;
+- q) «transporteur»[^7]: personne qui, à titre professionnel, prend en charge l’exécution du transport de marchandises;
 - r) «destinataire de la cargaison»: personne habilitée à prendre livraison de la cargaison.
 
 ###### Art. 2 Champ d’application géographique
@@ -162,7 +164,7 @@ Le conducteur, les autres membres d’équipage, les autres personnes se trouvan
 
 <sup>(2)</sup> Le conducteur est tenu de respecter les obligations prévues dans le Règlement d’application. En particulier, il devra se conformer à l’interdiction qui lui est faite, sauf exceptions prévues dans le Règlement d’application, de jeter, de déverser ou de laisser s’écouler dans la voie d’eau à partir du bâtiment tous déchets survenant à bord ainsi que des parties de cargaison.
 
-(3)[^4] A défaut de responsabilité du conducteur, le transporteur, l’armateur ou le propriétaire du bâtiment sont dans cet ordre responsables de l’observation des obligations prévues par la présente Convention.
+(3)[^8] A défaut de responsabilité du conducteur, le transporteur, l’armateur ou le propriétaire du bâtiment sont dans cet ordre responsables de l’observation des obligations prévues par la présente Convention.
 
 ###### Art. 13 Obligations du transporteur, de l’affréteur<br>et du destinataire de la cargaison ainsi que des exploitants<br>d’installations de manutention et de stations de réception
 
@@ -305,7 +307,7 @@ Annexe 2
 | Partie B | Collecte, dépôt et réception des déchets liés à la cargaison. |
 | Partie C | Collecte, dépôt et réception d’autres déchets survenant lors<br>de l’exploitation du bâtiment. |
 
-Appendices**[^5]**
+Appendices[^9]
 
 | I. | Modèle de carnet de contrôle des huiles usagées |
 |---|---|
@@ -700,7 +702,7 @@ Si possible les ordures ménagères doivent être déposées séparément selon 
 
 <sup>(2)</sup> L’exploitant de la station de réception doit attester au conducteur le dépôt des slops conformément aux prescriptions nationales.
 
-## Champ d’application le 13 octobre 2009
+Champ d’application le 13 octobre 2009
 
 | Etats parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -713,6 +715,10 @@ Si possible les ordures ménagères doivent être déposées séparément selon 
 
 [^1]: RO 2009 5291
 [^2]: RS 0.631.253.224.1
-[^3]: RO 2012 1279. Il a été tenu compte du remplacement de cette expression dans tout le présent texte.
-[^4]: RO 2012 1279
-[^5]: Les appendices I à V ne sont pas publiés dans le RO. Des tirés à part peuvent être commandés à l’OFCL, Vente des publications fédérales, 3003 Berne.
+[^3]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 18 déc. 2019, en vigueur pour la Suisse depuis le 18 déc. 2019 (RO 2024 294; FF 2023 999).
+[^4]: Introduite par la mod. adoptée par la Conférence des États parties le 18 déc. 2019, en vigueur pour la Suisse depuis le 18 déc. 2019 (RO 2024 294; FF 2023 999).
+[^5]: Nouvelle teneur selon la mod. adoptée par la Conférence des États parties le 18 déc. 2019, en vigueur pour la Suisse depuis le 18 déc. 2019 (RO 2024 294; FF 2023 999).
+[^6]: Introduite par la mod. adoptée par la Conférence des États parties le 18 déc. 2019, en vigueur pour la Suisse depuis le 18 déc. 2019 (RO 2024 294; FF 2023 999).
+[^7]: RO 2012 1279. Il a été tenu compte du remplacement de cette expression dans tout le présent texte.
+[^8]: RO 2012 1279
+[^9]: Les appendices I à V ne sont pas publiés dans le RO. Des tirés à part peuvent être commandés à l’OFCL, Vente des publications fédérales, 3003 Berne.
