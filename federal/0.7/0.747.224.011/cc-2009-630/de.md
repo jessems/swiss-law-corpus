@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt (mit Anlagen)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20110101/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20110101-de-xml-2.xml"
+version: "2019-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20191218/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20191218-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen in Strassburg am 9. September 1996 <br>Von der Bundesversammlung genehmigt am 19. Dezember 1997[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 1998 <br>In Kraft getreten für die Schweiz am 1. November 2009
 
-(Stand am 1. Januar 2011)
+(Stand am 18. Dezember 2019)
 
 Die Bundesrepublik Deutschland, <br>Das Königreich Belgien, <br>Die Französische Republik, <br>Das Grossherzogtum Luxemburg, <br>Das Königreich der Niederlande, <br>Die Schweizerische Eidgenossenschaft,
 
@@ -46,15 +46,17 @@ Im Sinne dieses Übereinkommens bedeutet der Ausdruck:
 - c) «öl- und fetthaltiger Schiffsbetriebsabfall» Altöl, Bilgenwasser und anderen öl- oder fetthaltigen Abfall wie Altfett, Altfilter, Altlappen, Gebinde und Verpackungen dieser Abfälle;
 - d) «Bilgenwasser» ölhaltiges Wasser aus Bilgen des Maschinenraumbereiches, Pieks, Kofferdämmen und Wallgängen;
 - e) «sonstiger Schiffsbetriebsabfall» häusliches Abwasser, Hausmüll, Klärschlamm, Slops und übrigen Sonderabfall im Sinne des Teils C der Anwendungsbestimmung;
-- f) «Abfall aus dem Ladungsbereich» Abfall und Abwasser, die im Zusammenhang mit der Ladung an Bord des Fahrzeugs entstehen; hierzu gehören nicht Restladungen und Umschlagsrückstände im Sinne des Teils B der Anwendungsbestimmung;
+- f)[^3] «Abfall aus dem Ladungsbereich» Abfall und Abwasser, die im Zusammenhang mit der Ladung an Bord des Fahrzeuges entstehen; hierzu gehören nicht Restladungen, Dämpfe und Umschlagsrückstände im Sinne des Teil B der Anwendungsbestimmung;
+- ff)[^4] «Dämpfe» gasförmige Verbindungen, die aus flüssiger Ladung verdunsten (gasförmige Rückstände flüssiger Ladung);
 - g) «Fahrzeug» ein Binnenschiff, Seeschiff oder schwimmendes Gerät;
 - h) «Fahrgastschiff» ein zur Beförderung von Fahrgästen gebautes und eingerichtetes Schiff;
 - i) «Seeschiff» ein Schiff, das zur See- oder Küstenfahrt zugelassen und vorwiegend dafür bestimmt ist;
-- j) «Annahmestelle» ein Fahrzeug oder eine Einrichtung an Land, die von den zuständigen Behörden zur Annahme von Schiffsabfällen zugelassen ist;
+- j)[^5] «Annahmestelle» eine ortsfeste oder mobile Einrichtung, die von den zuständigen Behörden zur Annahme von Schiffsabfällen oder Dämpfen zugelassen ist;
 - k) «Schiffsführer» die Person, unter deren Führung das Fahrzeug steht;
 - l) «motorgetriebenes Fahrzeug» ein Fahrzeug, dessen Haupt- oder Hilfsmotoren mit Ausnahme der Ankerwindenmotoren Verbrennungskraftmaschinen sind;
 - m) «Gasöl» den zoll- und abgabenrechtlich befreiten Treibstoff für Binnenschiffe;
 - n) «Bunkerstelle» eine Stelle, an der die Fahrzeuge das Gasöl beziehen;
+- nn)[^6] «Betreiber einer Annahmestelle» eine Person, die gewerbsmässig eine Annahmestelle betreibt;
 - o) «Betreiber der Umschlagsanlage» eine Person, die gewerbsmässig die Be- oder Entladung von Fahrzeugen ausführt;
 - p) «Befrachter» die Person, die den Beförderungsauftrag erteilt hat;
 - q) «Frachtführer» eine Person, die es gewerbsmässig übernimmt, die Beförderung von Gütern auszuführen;
@@ -303,7 +305,7 @@ Anlage 2
 | Teil B | Sammlung, Abgabe und Annahme von Abfällen aus dem Ladungsbereich. |
 | Teil C | Sammlung, Abgabe und Annahme von sonstigen Schiffsbetriebsabfällen. |
 
-Anhänge**[^3]**
+Anhänge[^7]
 
 | I. | Muster für ein Ölkontrollbuch |
 |---|---|
@@ -325,4 +327,8 @@ Anhänge**[^3]**
 
 [^1]: AS 2009 5291
 [^2]: SR 0.631.253.224.1
-[^3]: Der Text der Anhänge I–V wird in der AS nicht veröffentlicht. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
+[^3]: Fassung gemäss der von der Konferenz der Vertragsparteien am 18. Dez. 2019 angenommen Änderung, in Kraft getreten für die Schweiz am 18. Dez. 2019 (AS 2024 294; BBl 2023 999).
+[^4]: Eingefügt durch die von der Konferenz der Vertragsparteien am 18. Dez. 2019 angenommen Änderung, in Kraft getreten für die Schweiz am 18. Dez. 2019 (AS 2024 294; BBl 2023 999).
+[^5]: Fassung gemäss der von der Konferenz der Vertragsparteien am 18. Dez. 2019 angenommen Änderung, in Kraft getreten für die Schweiz am 18. Dez. 2019 (AS 2024 294; BBl 2023 999).
+[^6]: Eingefügt durch die von der Konferenz der Vertragsparteien am 18. Dez. 2019 angenommen Änderung, in Kraft getreten für die Schweiz am 18. Dez. 2019 (AS 2024 294; BBl 2023 999).
+[^7]: Der Text der Anhänge I–V wird in der AS nicht veröffentlicht. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
