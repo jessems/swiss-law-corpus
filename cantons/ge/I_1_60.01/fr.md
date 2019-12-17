@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/177646/fr"
+version: "2019-12-18"
+source: "https://www.lexfind.ch/tolv/182461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -43,14 +43,18 @@ Art. 3A (16) Composition du conseil de fondation
 2 Les membres représentant la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme et les milieux économiques sont nommés sur proposition de l’entité
 représentée.
 3 Les membres représentant les milieux du tourisme doivent disposer de compétences dans le domaine du tourisme.
-4 La notion de « milieux du tourisme » vise les représentants des milieux économiques concernés par la promotion touristique. Eu égard à leur contribution au financement du tourisme,
-il s'agit des milieux de l'hôtellerie, de la restauration, du voyage, du commerce et des autres secteurs de l'économie genevoise concernés par la promotion touristique.
-Art. 4 (16) Rapport de gestion
-En application de l'article 3, alinéa 4, de la loi, le conseil de fondation adresse au Conseil d'Etat un rapport de gestion détaillé de l'année écoulée au plus tard le 31 octobre. Le Conseil
-d'Etat transfère ce rapport au Grand Conseil pour information.
+4 La notion de « milieux du tourisme » vise les représentants des milieux économiques concernés par la promotion touristique. Les milieux du tourisme comprennent notamment les
+secteurs de l'hôtellerie, de la restauration, du voyage, du commerce et des autres secteurs de l'économie genevoise concernés par la promotion touristique. (24)
+5 La notion d'experts de la promotion comprend les personnes ayant exercé des activités relatives à l'organisation d'événements, au développement de la notoriété et de l’image ou à la
+diffusion d'informations. (24)
+Art. 4 (24) Rapport de gestion
+En application de l'article 3, alinéa 4, de la loi, le conseil de fondation adresse au Conseil d'Etat un rapport de gestion détaillé de l'année écoulée au plus tard le 30 juin. Le Conseil
+d'Etat transmet ce rapport au Grand Conseil pour information.
 Art. 5 Affectation des subventions
 Les subventions de l’Etat, de la Ville et des autres communes intéressées sont affectées à la promotion du tourisme.
-Art. 5A (16)
+Art. 5A (24) Suivi par l'Etat de l'utilisation des produits des taxes de séjour et de promotion du tourisme
+Une convention établie entre le département et la fondation définit les modalités de contrôle et de suivi relatives à l'utilisation des produits des taxes de séjour et de promotion du
+tourisme.
 
 Chapitre II(16)
 Art. 6 (16)
@@ -67,43 +71,17 @@ c) locataire à long terme : celui qui a conclu un contrat de location pour une 
 Art. 8 (1) Exonération
 Outre les cas visés à l’article 10 de la loi, sont exonérées de la taxe de séjour, les personnes dont la prestation d’hébergement, à titre de prestation sociale ou d’assistance, est prise en
 charge par un organisme social ou étatique.
-Art. 9 (11) Classification des établissements d'hébergement
-1 La classification (étoiles) des établissements d'hébergement est celle déterminée par Hôtellerie suisse, la Société des cafetiers, restaurateurs et hôteliers de Genève, ainsi que
-l'association Tourism & Business Hotels.
-Etablissement non classé
-
-2 L’autorité de perception détermine la catégorie de l’établissement d’hébergement qui n’est pas classé ou qui conteste sa classification. (19)
+Art. 9 (24)
 Art. 10(11) Taxe par nuitée
-1 En application de l'article 12, alinéa 2, de la loi, les montants de la taxe de séjour par personne et par nuitée, dont une partie du produit est affectée au financement d'un titre de
-transport conformément à l'article 8 de la loi, sont les suivants :
-a) établissement 5 étoiles
+1 En application de l'article 12, alinéa 3, de la loi, les montants de la taxe de séjour par personne et par nuitée sont les suivants :
+a) tarif unique
 
-4,75 fr.
+3,75 fr.
 
-b) établissement 4 étoiles
-
-4,00 fr.
-
-c) établissement 3 étoiles et relais
-
-3,30 fr.
-
-d) établissement 2 étoiles
-
-2,80 fr.
-
-e) établissement 1 étoile et assimilés
-
-2,50 fr.
-
-f) camping et auberge de jeunesse
-
-1,65 fr.(14)
-
+b) tarif appliqué aux campings 2,50 fr.(24)
 2 Le montant de la taxe de séjour forfaitaire au sens de l'article 13 de la loi est de 60 francs par personne.
 
 Titre IV Taxe de promotion du tourisme(11)
-
 Chapitre I Dispositions générales
 Art. 11 Assujettissement
 Avantage direct
@@ -113,6 +91,7 @@ marchandises.
 Avantage indirect
 
 2 Retirent un avantage indirect du tourisme, ceux qui travaillent en relation avec des entreprises qui satisfont des besoins des visiteurs extérieurs.
+
 Art. 12 Secteurs géographiques et localisation (11)
 1 Le canton de Genève est divisé en deux secteurs A et B en vue de la perception de la taxe de promotion du tourisme prévue par l'article 25 de la loi. (11)
 2 La taxe de promotion du tourisme fait l'objet de taxations différenciées selon le secteur géographique, à l'exception des activités économiques visées par l'article 26, alinéa 3 du
@@ -438,15 +417,29 @@ g) plus de 100 personnes :
 
 Art. 27A(11) Etablissements d'hébergement
 1 Il est compté un lit, au sens de l'article 25A, alinéa 4, de la loi, par chambre d'hôtel.
-2 La taxe de base par chambre due par les établissements d'hébergement, quelle que soit leur localisation est fixée comme suit :
+2 La classification (étoiles) des établissements d'hébergement est celle déterminée par Hôtellerie suisse, la Société des cafetiers, restaurateurs et hôteliers de Genève, ainsi que
+l'association Tourism & Business Hotels.(24)
+Etablissement non classé
+
+3 L’autorité de perception détermine la catégorie de l’établissement d’hébergement qui n’est pas classé ou qui conteste sa classification. (24)
+4 La taxe de base par chambre due par les établissements d'hébergement, quelle que soit leur localisation est fixée comme suit :
 a) 1 étoile :
 
 20 fr.
 
-b) 2 étoiles : 40 fr.
-c) 3 étoiles : 60 fr.
-d) 4 étoiles : 80 fr.
-e) 5 étoiles : 130 fr.
+b) 2 étoiles :
+
+40 fr.
+
+c) 3 étoiles :
+
+60 fr.
+
+d) 4 étoiles :
+
+80 fr.
+
+e) 5 étoiles : 130 fr.(24)
 
 Art. 27B(11) Activités conjointes
 Lorsque plusieurs activités économiques sont pratiquées conjointement, le montant de la taxe la plus élevée est retenu.
@@ -508,9 +501,9 @@ Art. 34(11) Renseignements et pièces justificatives
 le cadre des contrôles prévus par l’article 30 de la loi.
 2 L'autorité de perception peut demander la comparution personnelle des débiteurs.
 Art. 35 Sommation
-
 La sommation prévue à l’article 29, alinéa 1, de la loi est adressée au débiteur qui n’a pas retourné les formules ou fourni les renseignements et pièces justificatives nécessaires dans
 les délais impartis, par pli recommandé et à ses frais.
+
 Art. 36 Taxation d’office
 1 Si le débiteur n'a pas donné suite à la sommation dans le délai fixé ou s'il a refusé de fournir des indications ou justificatifs demandés, l'autorité de perception procède à la taxation
 d’office sur la base de tous les indices concluants dont il a connaissance.(11)
@@ -535,7 +528,7 @@ Conseil et du Conseil d’Etat.
 
 ANNEXES
 Plan secteur A aéroport
-Plan secteur A centre-ville
+Plan secteur A centre-ville (25)
 
 RSG
 
@@ -603,6 +596,12 @@ a. : 5A, 6, chap. II du titre II
 13.09.2018
 23. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 18.02.2019
+24. n. : 3A/5, 5A, (d. : 27A/2 >> 27A/4) 27A/2, 27A/3;
+11.12.2019
+n.t. : 3A/4, 4, 10/1;
+a. : 9
+25. n.t. : annexes (plan secteur A centre-ville)
+18.12.2019
 
 18.06.1994
 
@@ -632,3 +631,6 @@ Modifications :
 04.09.2018
 13.09.2018
 18.02.2019
+01.01.2020
+
+01.01.2020
