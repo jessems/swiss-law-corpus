@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/179900/fr"
+version: "2019-12-18"
+source: "https://www.lexfind.ch/tolv/179901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -532,7 +532,11 @@ RSG
 
 Intitulé
 
-Date d'adoption
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 D 1 05.15
 
@@ -541,8 +545,6 @@ R sur l'établissement des états financiers
 10.12.2014
 
 17.12.2014
-
-Entrée en vigueur
 
 1. n. : (d. : 7/1b-c >> 7/1c-d) 7/1b, 13A, annexe II (ch. 33, 34, 35, 36. 37, 38);
 n.t. : 2, 6/2, 7/3b, annexe II (intitulé, barre de titre)
@@ -578,10 +580,12 @@ n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
 03.04.2019
 19.06.2019
 18.09.2019
+11.12.2019
 
 10.04.2019
 19.06.2019
 01.10.2019
+18.12.2019
 
 Modifications :
 
@@ -601,3 +605,7 @@ a. : annexe II (ch. 25)
 9. n.t. : 17
 10. n.t. : rectification selon 7C/1, B 2 05 (21/2b)
 11. n. : annexe IV (ch. 11)
+12. n. : (d. : annexe I (tableau A, ch. 8-18) >> annexe I (tableau A, ch. 9-19)) annexe I (tableau A, ch. 8), annexe II (ch. 42), ( d. : annexe III (ch. 8-18) >> annexe III
+(ch. 9-19)) annexe III (ch. 8);
+n.t. : 6/1, 6/2, annexe II (barre de titre, ch. 40);
+a. : 7/b (d. : 7/c-e >> 7/b-d)
