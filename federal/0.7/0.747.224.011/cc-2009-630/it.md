@@ -4,22 +4,22 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convenzione del 9 settembre 1996 sulla raccolta, il deposito e il ritiro di rifiuti nella navigazione sul Reno e nella navigazione interna (con annessi)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20110101/it/xml/fedlex-data-admin-ch-eli-cc-2009-630-20110101-it-xml-2.xml"
+version: "2019-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20191218/it/xml/fedlex-data-admin-ch-eli-cc-2009-630-20191218-it-xml-2.xml"
 format: "akn"
 ---
 
 0.747.224.011
 
-RU **2009** 5293; FF **1997** III 325
+<sup></sup>RU **2009** 5293; FF **1997** III 325
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione<br>sulla raccolta, il deposito e il ritiro di rifiuti<br>nella navigazione sul Reno e nella navigazione interna
 
-Conclusa a Strasburgo il 9 settembre 1996<br>Approvata dall’Assemblea federale il 19 dicembre 1997[^2]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 1998<br>Entrata in vigore per la Svizzera il 1° novembre 2009
+Conclusa a Strasburgo il 9 settembre 1996<br>Approvata dall’Assemblea federale il 19 dicembre 1997[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 1998<br>Entrata in vigore per la Svizzera il 1° novembre 2009
 
-(Stato 1° gennaio 2011)
+(Stato 18 dicembre 2019)
 
 La Repubblica federale di Germania,<br>Il Regno del Belgio,<br>La Repubblica francese,<br>Il Granducato del Lussemburgo,<br>Il Regno dei Paesi Bassi,<br>La Confederazione Svizzera,
 
@@ -29,7 +29,7 @@ convinti della necessità di adottare a tal fine normative uniformi e concertate
 
 convinti inoltre che la raccolta, il deposito, il ritiro e l’eliminazione dei rifiuti di bordo debbano essere finanziati sulla base del principio di causalità;
 
-considerato in particolare che l’applicazione di una tassa fissata uniformemente a livello internazionale e basata sui quantitativi di gasolio venduto alla navigazione interna, riscossa per il ritiro e l’eliminazione dei rifiuti oleosi e grassi della navigazione, non contravviene al principio dell’esenzione doganale e fiscale negli Stati rivieraschi del Reno e in Belgio, sancito dalla Convenzione del 16 maggio 1952[^3] sul trattamento doganale e fiscale del gasolio adoperato come provvisione di bordo nella navigazione sul Reno;
+considerato in particolare che l’applicazione di una tassa fissata uniformemente a livello internazionale e basata sui quantitativi di gasolio venduto alla navigazione interna, riscossa per il ritiro e l’eliminazione dei rifiuti oleosi e grassi della navigazione, non contravviene al principio dell’esenzione doganale e fiscale negli Stati rivieraschi del Reno e in Belgio, sancito dalla Convenzione del 16 maggio 1952[^2] sul trattamento doganale e fiscale del gasolio adoperato come provvisione di bordo nella navigazione sul Reno;
 
 animati dal desiderio che altri Stati, le cui vie navigabili interne sono collegate con quelle degli Stati contraenti, aderiscano alla presente Convenzione,
 
@@ -46,15 +46,17 @@ Ai fini della presente Convenzione si intendono per:
 - c) «rifiuti della navigazione oleosi e grassi»: oli usati, acqua di sentina e altri rifiuti oleosi o grassi quali grassi usati, filtri usati e stracci usati, nonché i recipienti e gli imballaggi di detti rifiuti;
 - d) «acqua di sentina»: acqua oleosa proveniente dalle sentine nella zona macchine, dai gavoni, dai cofferdamm e dai compartimenti laterali;
 - e) «altri rifiuti della navigazione»: acque di scarico domestiche, immondizie domestiche, fanghi di depurazione, slops e altri rifiuti speciali ai sensi della parte C delle disposizioni d’esecuzione;
-- f) «rifiuti provenienti dal carico»: rifiuti e acque di scarico provenienti dal carico a bordo dell’imbarcazione; non ne fanno parte il carico restante e i residui del trasbordo ai sensi della parte B delle disposizioni d’esecuzione;
+- f)[^3] «rifiuti provenienti dal carico»: rifiuti e acque di scarico provenienti dal carico a bordo dell’imbarcazione; non ne fanno parte il carico restante, i vapori e i residui del trasbordo ai sensi della parte B delle disposizioni d’esecuzione;
+- ff)[^4] «vapori»: composti gassosi che evaporano da carichi liquidi (residui gassosi di un carico liquido);
 - g) «imbarcazioni»: imbarcazioni per la navigazione interna, imbarcazioni marittime o apparecchi galleggianti;
 - h) «imbarcazioni passeggeri»: imbarcazioni costruite e predisposte per il trasporto di passeggeri;
 - i) «imbarcazioni marittime»: imbarcazioni ammesse per la navigazione marittima o costiera e prevalentemente destinate a tale scopo;
-- j) «centri di ritiro»: imbarcazioni o installazioni a terra autorizzati dalle autorità competenti a ritirare i rifiuti di bordo;
+- j)[^5] «centri di ritiro»: installazioni fisse o mobili autorizzate dalle autorità competenti a ritirare i rifiuti di bordo o i vapori;
 - k) «conduttore»: persona al comando dell’imbarcazione;
 - l) «imbarcazione motorizzata»: un’imbarcazione i cui motori principali o ausiliari, ad eccezione di quelli per l’avvolgimento dell’ancora, funzionano a combustione interna;
 - m) «gasolio»: carburante esente da dazi e tasse destinato alle imbarcazioni per la navigazione interna;
 - n) «stazioni di rifornimento»: stazioni presso le quali le imbarcazioni si riforniscono di gasolio;
+- nn)[^6] «esercente del centro di ritiro»: persona che gestisce professionalmente un centro di ritiro;
 - o) «esercente dell’impianto di trasbordo»: persona che esercita professionalmente operazioni di carico e scarico delle imbarcazioni;
 - p) «noleggiatore»: persona che ha conferito il mandato di trasporto;
 - q) «vettore»: persona che si assume professionalmente il trasporto di merci;
@@ -305,7 +307,7 @@ Annesso 2
 | Parte B: | Raccolta, deposito e ritiro di rifiuti provenienti dal carico. |
 | Parte C: | Raccolta, deposito e ritiro di altri rifiuti prodotti nell’esercizio dell’imbarcazione. |
 
-Appendici**[^4]**
+Appendici[^7]
 
 | I. | Modello per un libretto di controllo degli oli usati. |
 |---|---|
@@ -710,7 +712,10 @@ Per le imbarcazioni giusta l’articolo 9.01 paragrafo 3 per le quali il rispett
 | Paesi Bassi | 10 luglio | 2000 | 1° novembre | 2009 |
 | Svizzera | 16 luglio | 1998 | 1° novembre | 2009 |
 
-[^1]: I testi originale francese e tedesco sono pubblicati sotto lo stesso numero nell’ediz. franc., rispettivamente ted., della presente Raccolta.
-[^2]: RU 2009 5291
-[^3]: RS 0.631.253.224.1
-[^4]: Il testo delle appendici I–V non è pubblicato nella RU. Estratti sono ottenibili in lingua tedesca e francese presso l’Ufficio centrale federale degli stampati e del materiale, Vendita di pubblicazioni federali, 3003 Berna.
+[^1]: RU 2009 5291
+[^2]: RS 0.631.253.224.1
+[^3]: Nuovo testo giusta la mod. della Conferenza delle Parti del 18 dic. 2019, in vigore per la Svizzera dal 18 dic. 2019 (RU 2024 294; FF 2023 999).
+[^4]: Introdotta dalla mod. della Conferenza delle Parti del 18 dic. 2019, in vigore per la Svizzera dal 18 dic. 2019 (RU 2024 294; FF 2023 999).
+[^5]: Nuovo testo giusta la mod. della Conferenza delle Parti del 18 dic. 2019, in vigore per la Svizzera dal 18 dic. 2019 (RU 2024 294; FF 2023 999).
+[^6]: Introdotta dalla mod. della Conferenza delle Parti del 18 dic. 2019, in vigore per la Svizzera dal 18 dic. 2019 (RU 2024 294; FF 2023 999).
+[^7]: Il testo delle appendici I–V non è pubblicato nella RU. Estratti sono ottenibili in lingua tedesca e francese presso l’Ufficio centrale federale degli stampati e del materiale, Vendita di pubblicazioni federali, 3003 Berna.
