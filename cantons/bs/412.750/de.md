@@ -1,21 +1,21 @@
 ---
 jurisdiction: "BS"
 number: "412.750"
-title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf"
+title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung"
 lang: "de"
-version: "2017-08-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/4326/show_as_json"
+version: "2019-12-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/4724/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "lexwork"
 ---
 
 412.750
 
-Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf
+Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung \*
 
-(Sonderpädagogikverordnung, SPV)
+(Sonderpädagogik- und Spitalschulverordnung, SPSSV)
 
-Vom 21. Dezember 2010 (Stand 14. August 2017)
+Vom 21. Dezember 2010 (Stand 19. Dezember 2019)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Schulung und Förderung der Schülerinnen und Schüler mit besonderem Bildungsbedarf während der obligatorischen und nachobligatorischen Schulzeit bis längstens zum 20. Altersjahr.
+<sup>1</sup> Diese Verordnung regelt die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf während der obligatorischen und nachobligatorischen Schulzeit bis längstens zum 20. Altersjahr sowie von Schülerinnen und Schülern mit oder ohne besonderem Bildungsbedarf in Spitalschulen. \*
 
 <sup>2</sup> Die Förderung und Unterstützung von Kindern im Vorschulalter ist nicht Gegenstand dieser Verordnung; sie richtet sich nach § 64a des Schulgesetzes oder nach dem Gesetz betreffend die kantonale Jugendhilfe vom 17. Oktober 1984.
 
@@ -156,7 +156,7 @@ beschliesst:
 
 <sup>4</sup> Der schulpsychologische Dienst stellt auf der Grundlage des Antrags der Schulleitung und des standardisierten Abklärungsverfahrens (SAV) den Förderbedarf der Schülerin oder des Schülers fest. Er holt die Stellungnahme der Erziehungsberechtigten zu seiner Abklärung und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit der Stellungnahme der Erziehungsberechtigten und dem Antrag der Schulleitung der Stabsstelle Zusätzliche Unterstützung zur Vorbereitung des Entscheids zuhanden der Leiterin oder des Leiters Volksschule bzw. der zuständigen Stelle der Gemeinden zugestellt. \*
 
-<sup>5</sup> Wenn die Grundlagen für die Entscheidung nicht eindeutig oder die Beteiligten sich uneinig sind, wird der Entscheid durch die Stabsstelle Zusätzliche Unterstützung gemeinsam mit der Leiterin oder dem Leiter der zuständigen Abklärungsstelle und der zuständigen Schulkreisleitung oder der zuständigen Stelle der Gemeinden vorbereitet. \*
+<sup>5</sup> Wenn die Grundlagen für die Entscheidung nicht eindeutig oder die Beteiligten sich uneinig sind, wird der Entscheid durch die Stabsstelle Zusätzliche Unterstützung gemeinsam mit der Leiterin oder dem Leiter der zuständigen Abklärungsstelle und der zuständigen Stelle der Volksschulleitung oder der zuständigen Stelle der Gemeinden vorbereitet. \*
 
 <sup>6</sup> Die Leiterin oder der Leiter Volksschule bzw. die zuständige Stelle der Gemeinden entscheidet über die Zuteilung der verstärkten Massnahme. Sie oder er berücksichtigt dabei das Kindeswohl, den Abklärungsbericht, die Stellungnahme der Erziehungsberechtigten, die Positionen der betroffenen Schulleitungen, das zur Verfügung stehende Angebot und die zur Verfügung stehenden Ressourcen. Sie oder er legt insbesondere fest: \*
 
@@ -338,6 +338,14 @@ beschliesst:
 - d) die Leistungsanbieterin oder der Leistungsanbieter verfolgt einen gemeinnützigen Zweck;
 - e) die operative und strategische Leitung der nichtstaatlichen Leistungsanbieterin oder des nichtstaatlichen Leistungsanbieters sind personell getrennt.
 
+# VIII<sup>bis</sup>. Spitalschulung \*
+
+###### § 26a \*
+
+<sup>1</sup> Für Schülerinnen und Schüler mit Aufenthaltsort im Kanton Basel-Stadt ist der Besuch eines Spitalschulangebots kostenlos.
+
+<sup>2</sup> In ihrem Zuständigkeitsbereich erteilen die Leiterin oder der Leiter Volksschulen, die Leiterin oder der Leiter Mittelschulen und Berufsbildung oder die zuständige Stelle der Gemeinden auf begründetes Gesuch der Spitalschulleitung hin Kostengutsprache für die Schulung und Förderung einer Schülerin oder eines Schülers mit Aufenthalt im Kanton Basel-Stadt in einem ausserkantonalen Spital oder einer ausserkantonalen Klinik.
+
 # IX. Zuständigkeiten
 
 ###### § 27 Stabsstelle Zusätzliche Unterstützung \*
@@ -398,7 +406,6 @@ KB 29.12.2010
 | 18.06.2013 | 23.06.2013 | § 9 Abs. 1, lit. c) | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 9 Abs. 2 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 10 Abs. 4 | geändert | - |
-| 18.06.2013 | 23.06.2013 | § 10 Abs. 5 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 10 Abs. 6 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 10 Abs. 8 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 10a | eingefügt | - |
@@ -441,12 +448,19 @@ KB 29.12.2010
 | 12.12.2017 | 14.08.2017 | § 12a Abs. 3 | geändert | KB 16.12.2017 |
 | 12.12.2017 | 14.08.2017 | § 12a Abs. 4 | geändert | KB 16.12.2017 |
 | 12.12.2017 | 14.08.2017 | § 29 Abs. 2 | geändert | KB 16.12.2017 |
+| 10.12.2019 | 19.12.2019 | Erlasstitel | geändert | KB 14.12.2019 |
+| 10.12.2019 | 19.12.2019 | § 1 Abs. 1 | geändert | KB 14.12.2019 |
+| 10.12.2019 | 19.12.2019 | § 10 Abs. 5 | geändert | KB 14.12.2019 |
+| 10.12.2019 | 19.12.2019 | Titel VIII<sup>bis</sup>. | eingefügt | KB 14.12.2019 |
+| 10.12.2019 | 19.12.2019 | § 26a | eingefügt | KB 14.12.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | KB 29.12.2010 |
+| Erlasstitel | 10.12.2019 | 19.12.2019 | geändert | KB 14.12.2019 |
+| § 1 Abs. 1 | 10.12.2019 | 19.12.2019 | geändert | KB 14.12.2019 |
 | § 3 Abs. 3 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 4 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 4 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
@@ -466,7 +480,7 @@ KB 29.12.2010
 | § 9 Abs. 1, lit. c) | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 9 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 10 Abs. 4 | 18.06.2013 | 23.06.2013 | geändert | - |
-| § 10 Abs. 5 | 18.06.2013 | 23.06.2013 | geändert | - |
+| § 10 Abs. 5 | 10.12.2019 | 19.12.2019 | geändert | KB 14.12.2019 |
 | § 10 Abs. 6 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 10 Abs. 8 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 10a | 18.06.2013 | 23.06.2013 | eingefügt | - |
@@ -499,6 +513,8 @@ KB 29.12.2010
 | § 24 Abs. 2, lit. c) | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 25 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 26 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
+| Titel VIII<sup>bis</sup>. | 10.12.2019 | 19.12.2019 | eingefügt | KB 14.12.2019 |
+| § 26a | 10.12.2019 | 19.12.2019 | eingefügt | KB 14.12.2019 |
 | § 27 | 18.06.2013 | 23.06.2013 | Titel geändert | - |
 | § 27 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 29 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
