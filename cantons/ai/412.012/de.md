@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/5574/de"
+version: "2019-12-19"
+source: "https://www.lexfind.ch/tolv/227174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Landesschulkommissionsbeschluss zur
 Gymnasialverordnung
-vom 29. November 2006 (Stand 1. Februar 2017)
+vom 29. November 2006 (Stand 19. Dezember 2019)
 Die Landesschulkommission des Kantons Appenzell I. Rh.,
 in Ausführung von Art. 16 Abs. 2, Art. 18, Art. 19 Abs. 2, Art. 24 Abs. 2, Art.
 28 und Art. 29 der Gymnasialverordnung vom 30. November 1998 (GymV),
@@ -55,8 +55,9 @@ Die Teilnahme an Fortbildungskursen unterliegt der Genehmigung durch
 die Schulleitung.
 1
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 412.012
 
@@ -929,20 +930,21 @@ Nach Abschluss der Prüfungen setzt die Maturitätskommission die Ergebnisse fes
 
 Die Maturitätsnoten werden gesetzt: *
 
-a)
-b)
+a) *
 
 18
 
 in den Fächern, in denen eine Maturitätsprüfung stattfindet, je zur
-Hälfte aufgrund der Leistungen im letzten Ausbildungsjahr (Zeugnisnoten) und der Leistung an der Maturitätsprüfung;
-in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr (Zeugnisnoten), in dem das Fach unterrichtet wurde;
+Hälfte aufgrund der Leistungen im letzten Ausbildungsjahr (Semesternoten in Zehnteln) und der Leistung an der Maturitätsprüfung;
 
 Kanton Appenzell Innerrhoden
+b) *
 c)
 
 412.012
 
+in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr (Semesternoten in Zehnteln), in dem das Fach unterrichtet
+wurde;
 in der Maturaarbeit aufgrund des Arbeitsprozesses, der schriftlichen
 Arbeit und der mündlichen Präsentation.
 
@@ -985,16 +987,13 @@ Art. 61
 Der Maturitätsausweis enthält:
 
 a)
-b)
 
 die Aufschrift «Schweizerische Eidgenossenschaft» sowie als Untertitel: «Kanton Appenzell Innerrhoden»;
-den Vermerk «Maturitätsausweis ausgestellt nach den Erlassen des
-Bundesrates und der EDK über die Anerkennung von gymnasialen
-Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
 
 19
 
 412.012
+b)
 c)
 d)
 e)
@@ -1005,6 +1004,9 @@ i)
 
 Kanton Appenzell Innerrhoden
 
+den Vermerk «Maturitätsausweis ausgestellt nach den Erlassen des
+Bundesrates und der EDK über die Anerkennung von gymnasialen
+Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
 den Namen der Schule, die ihn ausstellt: "Gymnasium St. Antonius
 Appenzell“;
 den Namen, Vornamen, Heimatort (für Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum des Inhabers;
@@ -1036,18 +1038,28 @@ Werden bei der Rückgabe von leihweise überlassenen Lehrmitteln Schäden festge
 die Lehrmittel den fehlbaren Schülern in Rechnung gestellt.
 3
 
-Art. 64
-Das Gymnasium hat die Lehrmittel, welche diesen Bestimmungen unterliegen, bei der kantonalen Lehrmittelverwaltung zu beziehen.
-1
-
 20
 
 Kanton Appenzell Innerrhoden
 
 412.012
 
+Art. 64
+Das Gymnasium hat die Lehrmittel, welche diesen Bestimmungen unterliegen, bei der kantonalen Lehrmittelverwaltung zu beziehen.
+1
+
 IX. Schlussbestimmung
 Art. 64bis * …
+Art. 64ter *
+Die Änderung des Landesschulkommissionsbeschlusses vom 19. Dezember 2019 zur Revision des Landesschulkommissionsbeschlusses vom 29.
+November 2006 gilt für Schüler, die im Schuljahr 2020/21 oder später die
+vierte Gymnasialklasse besuchen.
+1
+
+2
+
+Für die übrigen Schüler gilt das bisherige Recht.
+
 Art. 65 *
 1
 
@@ -1645,6 +1657,36 @@ geändert
 
 -
 
+19.12.2019
+
+19.12.2019
+
+Art. 57 Abs. 2, a)
+
+geändert
+
+2019-57
+
+19.12.2019
+
+19.12.2019
+
+Art. 57 Abs. 2, b)
+
+geändert
+
+2019-57
+
+19.12.2019
+
+19.12.2019
+
+Art. 64ter
+
+eingefügt
+
+2019-57
+
 23
 
 412.012
@@ -2157,6 +2199,26 @@ geändert
 
 -
 
+Art. 57 Abs. 2, a)
+
+19.12.2019
+
+19.12.2019
+
+geändert
+
+2019-57
+
+Art. 57 Abs. 2, b)
+
+19.12.2019
+
+19.12.2019
+
+geändert
+
+2019-57
+
 Art. 58
 
 27.08.2008
@@ -2226,6 +2288,16 @@ Art. 64bis
 aufgehoben
 
 -
+
+Art. 64ter
+
+19.12.2019
+
+19.12.2019
+
+eingefügt
+
+2019-57
 
 Art. 65
 
