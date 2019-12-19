@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2019-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20190118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20190118-it-pdf-a.pdf"
+version: "2019-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20191220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20191220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 18 gennaio 2019)
+del 22 giugno 2005 (Stato 20 dicembre 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),2
@@ -359,10 +359,10 @@ soggette alle sanzioni finanziarie
 
 7
 
-Non pubblicato nella RU (RU 2018 863 1655, 2019 225). È possibile ordinarne il contenuto
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
-al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
-economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
+Non pubblicato nella RU (RU 2018 863 1655, 2019 225 e 4731). È possibile ordinarne il
+contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch> Politica esterna e
+cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
 Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 946.231.12
