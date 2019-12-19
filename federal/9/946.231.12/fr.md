@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2019-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20190118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20190118-fr-pdf-a.pdf"
+version: "2019-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20191220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20191220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 18 janvier 2019)
+du 22 juin 2005 (Etat le 20 décembre 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,2
@@ -77,7 +77,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15
 Commerce extérieur
 
 3bis La fourniture de biens et services prévue à l’al. 3, let. b et c, doit être notifiée au
-Secrétariat d’Etat à l’économie (SECO) au moins 30 jours à l’avance.4
+Secrétariat d’État à l’économie (SECO) au moins 30 jours à l’avance.4
 4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens5 et de la
 
 loi fédérale du 13 décembre 1996 sur le matériel de guerre6 sont réservées.
@@ -175,7 +175,7 @@ Interdiction d’entrée et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées aux annexes 1 et 2.
-2 Le Secrétariat d’Etat aux migrations peut, en conformité avec les décisions du
+2 Le Secrétariat d’État aux migrations peut, en conformité avec les décisions du
 
 comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations pour
 des personnes physiques visées à l’annexe 1.
@@ -221,7 +221,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15
 
 Commerce extérieur
 
-2 Le Secrétariat d’Etat aux migrations11 surveille l’exécution de l’interdiction
+2 Le Secrétariat d’État aux migrations11 surveille l’exécution de l’interdiction
 d’entrée et de transit prévue à l’art. 4.
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
@@ -337,9 +337,7 @@ La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org
 subsidiaires > Sanctions > Comité du Conseil concernant la République démocratique du
 Congo > Matériaux relatifs à la liste de sanctions.
 La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch
-> Economie extérieure et Coopération économique > Contrôles à l’exportation et
-sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée
-auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+> Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 Mesures à l’encontre de la République démocratique du Congo. O
 
@@ -354,11 +352,10 @@ par les sanctions financières
 
 18
 
-Non publiée au RO (RO 2018 863 1655, 2019 225). Le texte de l’annexe peut être
+Non publiée au RO (RO 2018 863 1655, 2019 225 4731). Le texte de l’annexe peut être
 commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Economie extérieure et Coopération économique > Relations
-économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions
-de la Suisse.
+www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de
+la Suisse.
 
 7
 
