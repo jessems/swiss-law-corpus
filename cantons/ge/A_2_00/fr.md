@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2019-06-15"
-source: "https://www.lexfind.ch/tolv/176732/fr"
+version: "2019-12-21"
+source: "https://www.lexfind.ch/tolv/190192/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ A 2 00
 
 Tableau historique
 du 14 octobre 2012
-(Entrée en vigueur : 1 er juin 2013)
+(Entrée en vigueur : 1er juin 2013)
 
 Préambule
 Le peuple de Genève,
@@ -50,9 +50,9 @@ Art. 5 Langue
 Art. 6 Droit de cité
 La loi règle l’acquisition et la perte de la nationalité genevoise.
 Art. 7 Armoiries et devise
-1 Les armoiries de la République et canton de Genève représentent la réunion de l​aigle noire à tête couronnée sur fond jaune et de la clé d​or sur fond rouge. Le cimier
+1 Les armoiries de la République et canton de Genève représentent la réunion de l​aigle noire à tête couronnée sur fond jaune et de la clé d​or sur fond rouge. Le cimier représente un soleil
 
-représente un soleil apparaissant sur le bord supérieur et portant le trigramme IHS en lettres grecques.
+apparaissant sur le bord supérieur et portant le trigramme IHS en lettres grecques.
 
 2 La devise est « Post tenebras lux ».
 
@@ -88,10 +88,10 @@ Art. 15 Egalité
 Art. 16 Droits des personnes handicapées
 1 L’accès des personnes handicapées aux bâtiments, installations et équipements, ainsi qu’aux prestations destinées au public, est garanti.
 2 Dans leurs rapports avec l’Etat, les personnes handicapées ont le droit d’obtenir des informations et de communiquer sous une forme adaptée à leurs besoins et à leurs capacités.
+
 3 La langue des signes est reconnue.
 Art. 17 Interdiction de l’arbitraire et protection de la bonne foi
 Toute personne a le droit d’être traitée sans arbitraire et conformément aux règles de la bonne foi.
-
 Art. 18 Droit à la vie et à l’intégrité
 1 Toute personne a droit à la sauvegarde de sa vie et de son intégrité physique et psychique.
 2 La torture et tout autre traitement ou peine cruels, inhumains ou dégradants sont interdits.
@@ -162,6 +162,7 @@ conciliation.
 Art. 38 Droit au logement
 Le droit au logement est garanti. Toute personne dans le besoin a droit d’être logée de manière appropriée.
 Art. 39 Droit à un niveau de vie suffisant
+
 1 Toute personne a droit à la couverture de ses besoins vitaux afin de favoriser son intégration sociale et professionnelle.
 2 Toute personne a droit aux soins et à l’assistance personnelle nécessaires en raison de son état de santé, de son âge ou d’une déficience.
 Art. 40 Garanties de procédure
@@ -170,7 +171,6 @@ Art. 40 Garanties de procédure
 3 Toute personne qui ne dispose pas de ressources suffisantes a droit à l’assistance juridique gratuite pour autant que sa cause ne paraisse pas dépourvue de toute chance de succès.
 Art. 41 Mise en œuvre
 1 Les droits fondamentaux doivent être respectés, protégés et réalisés dans l’ensemble de l’ordre juridique.
-
 2 Quiconque assume une tâche publique est tenu de respecter, de protéger et de réaliser les droits fondamentaux.
 3 Dans la mesure où ils s’y prêtent, les droits fondamentaux s’appliquent aux rapports entre particuliers.
 4 L’Etat dispense une éducation au respect de la dignité humaine et des droits fondamentaux.
@@ -253,7 +253,6 @@ Art. 57 Initiative législative
 Art. 58 Clause de retrait
 L’initiative indique la composition du comité d’initiative compétent pour la retirer.
 Art. 59 Délai
-
 Les signatures à l’appui d’une initiative doivent être déposées dans un délai de 4 mois dès la publication de son lancement.
 Art. 60 Examen de la validité
 1 La validité de l’initiative est examinée par le Conseil d’Etat.
@@ -320,6 +319,7 @@ Art. 72 Examen de la validité
 de l’unité de la matière était manifeste d’emblée, l’initiative est déclarée nulle.
 3 L’initiative dont une partie n’est pas conforme au droit est déclarée partiellement nulle si la ou les parties qui subsistent sont en elles-mêmes valides. A défaut, l’initiative est déclarée nulle.
 Art. 73 Prise en considération
+
 1 Le conseil municipal se prononce sur l’initiative.
 2 S’il l’accepte, il la concrétise par une délibération.
 3 S’il refuse l’initiative, il peut lui opposer un contreprojet.
@@ -338,7 +338,6 @@ Art. 76 Concrétisation
 Si le corps électoral accepte une initiative ou un contreprojet non formulé, le conseil municipal est tenu d’adopter une délibération conforme dans un délai de 12 mois.
 
 Chapitre VI Référendum communal
-
 Art. 77 Délibérations des conseils municipaux
 1 Les délibérations des conseils municipaux sont soumises au corps électoral communal si le référendum est demandé par :
 a) 16% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
@@ -400,6 +399,7 @@ Art. 89 Relations avec l’administration
 Le Conseil d’Etat fournit au Grand Conseil tous les renseignements utiles à l’exercice de ses fonctions.
 Art. 90 Commissions
 1 Le Grand Conseil constitue des commissions afin de préparer ses débats. La loi en limite le nombre.
+
 2 Il peut déléguer, par voie législative, certaines décisions aux commissions. Il peut toujours évoquer un objet déterminé.
 3 Les commissions disposent du personnel et des moyens techniques requis pour l’accomplissement de leur mission.
 4 Elles peuvent se procurer des renseignements, consulter des documents, mener des enquêtes et obtenir la collaboration active du pouvoir exécutif.
@@ -422,7 +422,6 @@ Art. 95 Poursuite pénale
 La poursuite pénale des membres du Conseil d’Etat, de la magistrature du pouvoir judiciaire et de la Cour des comptes pour des infractions commises dans l’exercice de leurs fonctions est soumise à
 l’autorisation préalable du Grand Conseil.
 Art. 96 Finances
-
 Le Grand Conseil adopte le budget annuel, autorise les dépenses et approuve les comptes annuels. Il fixe les impôts.
 Art. 97 Vote du budget
 En adoptant le budget, le Grand Conseil ne peut dépasser la somme totale des dépenses inscrites dans le projet qui lui est soumis sans prévoir concurremment la couverture financière de ce
@@ -480,6 +479,7 @@ Art. 108 Budget et comptes
 Chaque année le Conseil d’Etat présente au Grand Conseil le budget des recettes et des dépenses. Il lui rend compte de l’état des finances et des activités de l’administration.
 Art. 109 Procédure législative
 1 Le Conseil d’Etat dirige la phase préparatoire de la procédure législative.
+
 2 Il peut présenter des projets de loi, des amendements et des propositions au Grand Conseil.
 3 Dans ses rapports au Grand Conseil, il relève les conséquences économiques, financières, écologiques et sociales à long terme des projets législatifs.
 4 Il promulgue les lois. Il est chargé de leur exécution et adopte à cet effet les règlements et arrêtés nécessaires.
@@ -505,7 +505,6 @@ Art. 114 Chancellerie d’Etat
 4 L’article 103 est applicable.
 Art. 115 Instance de médiation
 1 Une instance de médiation indépendante est compétente pour traiter de façon extrajudiciaire les différends entre l’administration et les administrés.
-
 2 Le Grand Conseil élit la personne responsable de l’instance de médiation après consultation du Conseil d’Etat pour la durée de la législature.
 
 Chapitre III Pouvoir judiciaire
@@ -559,6 +558,7 @@ Art. 128 Principes
 1 La Cour des comptes assure un contrôle indépendant et autonome de l’administration cantonale, des communes, des institutions de droit public et des organismes privés subventionnés ou dans
 lesquels les pouvoirs publics exercent une influence prépondérante.
 2 Les contrôles opérés par la Cour des comptes relèvent du libre choix de celle-ci et font l’objet de rapports rendus publics, pouvant comporter des recommandations. Ces rapports sont
+
 communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
 3 La Cour des comptes exerce son contrôle selon les critères de la légalité des activités, de la régularité des comptes et du bon emploi des fonds publics. Elle a également pour tâche l’évaluation
 des politiques publiques.
@@ -586,7 +586,6 @@ Art. 134 Participation
 Les communes encouragent la population à participer à l’élaboration de la planification et des décisions communales. Les autorités en rendent compte dans la motivation de leurs décisions.
 Art. 135 Concertation
 1 Le canton tient compte des conséquences de son activité pour les communes.
-
 2 Il met en place un processus de concertation avec les communes, dès le début de la procédure de planification et de décision.
 Art. 136 Collaboration intercommunale
 1 En vue de l’accomplissement de leurs tâches, les communes peuvent collaborer entre elles, ainsi qu’avec des collectivités voisines situées de l’autre côté de la frontière cantonale ou nationale.
@@ -637,6 +636,7 @@ Art. 145 Politique régionale
 1 La politique régionale vise le développement durable, équilibré et solidaire de la région franco-valdo-genevoise.
 2 Le canton promeut une collaboration institutionnelle transfrontalière permanente, cohérente et démocratique, avec la participation des collectivités publiques et des milieux socio-économiques et
 associatifs.
+
 Art. 146 Coopération internationale
 1 L’Etat soutient la vocation internationale de Genève en tant que centre de dialogue, de décision et de coopération internationale, fondé sur la tradition humanitaire et le droit, ainsi que sur les
 valeurs de paix et de solidarité.
@@ -668,7 +668,6 @@ Chapitre II Finances publiques
 Art. 152 Principes
 1 L’Etat établit une planification financière globale.
 2 La gestion des finances publiques est économe et efficace.
-
 3 En règle générale, l’Etat équilibre son budget de fonctionnement.
 4 Il tient compte de la situation conjoncturelle et se dote de réserves anticycliques. Les déficits doivent être compensés à moyen terme.
 5 Le budget et les comptes du canton, des communes et des institutions de droit public sont publiés.
@@ -752,7 +751,6 @@ Art. 170 Sous-sol et géothermie
 2 Il peut l’exercer lui-même ou le confier à des tiers.
 
 Section 4 Santé
-
 Art. 171 Principes
 1 L’Etat garantit l’accès au système de santé et aux soins.
 2 Il répond de la planification sanitaire d’ensemble et de la satisfaction des besoins en matière hospitalière et ambulatoire, d’établissements médicaux, de soins et médico-sociaux, ainsi que d’aide et
@@ -794,6 +792,7 @@ L’Etat encourage l’accès à la propriété du logement.
 Art. 181 Soutien aux communes
 1 Le canton aide financièrement les communes qui accueillent de nouveaux logements, notamment d’utilité publique.
 2 Il soutient la construction de nouvelles infrastructures.
+
 Art. 182 Autres mesures
 1 L’Etat prend les mesures propres à la remise sur le marché des logements laissés vides dans un but spéculatif.
 2 Il veille à ce que soit constitué un socle pérenne de logements sociaux.
@@ -817,8 +816,10 @@ Art. 186 Emploi
 2 Il encourage le dialogue social et la conclusion de conventions collectives de travail.
 Art. 187 Agriculture
 1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité.
-2 Il promeut les produits agricoles du canton.
-3 Il soutient la formation et l’emploi dans l’agriculture.
+2 L’Etat prend des mesures afin de réduire les risques liés à l’utilisation de produits phytosanitaires. Il encourage le développement de méthodes alternatives permettant d’en limiter l’usage,
+notamment par un soutien économique ou technique. (6)
+3 Il promeut les produits agricoles du canton. (6)
+4 Il soutient la formation et l’emploi dans l’agriculture. (6)
 Art. 188 Consommation
 L’Etat veille à l’information et à la protection des consommatrices et consommateurs.
 Art. 189 Banque cantonale
@@ -833,10 +834,18 @@ Art. 190 Principes
 4 Il encourage la mobilité douce.
 Art. 191 Transports publics
 1 L’Etat développe le réseau des transports publics et l’offre au niveau de l’agglomération.
-
 2 Il favorise l’utilisation de transports publics respectueux de l’environnement.
 3 Il veille à ce qu’ils soient accessibles à l’ensemble de la population et couvrent ses besoins prépondérants.
 4 Un établissement autonome de droit public gère les transports publics.
+Art. 191A(7) Trafic aérien
+1 L’Aéroport international de Genève est un établissement de droit public.
+2 Dans le cadre défini par la Confédération et les limites de ses compétences, l’Etat tient compte du caractère urbain de l’aéroport et recherche un équilibre entre son importance pour la vie
+économique, sociale et culturelle et la limitation des nuisances pour la population et l’environnement.
+3 L’Etat prend en particulier toutes les mesures adéquates pour limiter les nuisances dues au trafic aérien, notamment le bruit, les pollutions atmosphériques et les émissions de gaz à effet de serre
+et pour mettre en œuvre les principes d’accomplissement des tâches publiques, définies dans la présente constitution, de protection de l’environnement, d’aménagement du territoire et de promotion
+de la santé.
+4 L’Aéroport international de Genève rend compte aux autorités cantonales et communales de la façon dont les objectifs précités sont planifiés puis mis en œuvre au regard du cadre et des limites
+définis par la Confédération. Il soumet en particulier régulièrement au Grand Conseil pour approbation un rapport relatif aux actions entreprises et principaux objectifs à moyen et long terme.
 Art. 192 Infrastructures
 1 Le canton planifie à long terme et réalise les infrastructures nécessaires au développement de l’agglomération.
 2 La conception et la réalisation des voies de communication, des infrastructures de transport public et de mobilité douce accompagnent les projets de constructions dédiés au logement, à l’emploi,
@@ -862,6 +871,7 @@ Art. 194 Formation obligatoire
 Art. 195 Accès à la formation
 1 L’Etat facilite l’accès à la formation et promeut l’égalité des chances.
 2 Il lutte contre l’illettrisme et l’analphabétisme.
+
 Art. 196 Enseignement supérieur
 1 L’enseignement supérieur est dispensé par l’Université et les hautes écoles spécialisées.
 2 Celles-ci visent un haut niveau de qualité et une reconnaissance internationale. Elles promeuvent l’interdisciplinarité. Elles contribuent au développement de la vie scientifique, culturelle,
@@ -914,7 +924,6 @@ Art. 210 Population étrangère
 2 Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
 Art. 211 Associations et bénévolat
 1 L’Etat reconnaît et soutient le rôle des associations et du bénévolat dans la vie collective.
-
 2 Il respecte l’autonomie des associations.
 3 Il peut nouer des partenariats pour des activités d’intérêt général.
 
@@ -939,6 +948,7 @@ Section 13 Culture, patrimoine et loisirs
 Art. 216 (5) Art et culture
 1 L'Etat promeut la création artistique et l'activité culturelle. Il garantit leur diversité, leur accessibilité et leur enseignement. Il encourage les échanges culturels.
 2 A cette fin, il met à disposition des moyens, des espaces et des instruments de travail adéquats.
+
 3 Le canton coordonne une politique culturelle cohérente sur le territoire, en concertation avec les communes. Les acteurs culturels sont consultés.
 4 Le canton et les communes élaborent et mettent en œuvre une stratégie de cofinancement pour la création artistique et les institutions culturelles.
 Art. 217 Patrimoine culturel
@@ -994,7 +1004,6 @@ son étendue.
 Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76
 (initiatives populaires)
 1 L’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant l’entrée en vigueur de la présente constitution.
-
 2 Les initiatives constitutionnelles pendantes sont transformées par le Grand Conseil en projet de révision de la présente constitution. (a)
 Art. 230 Disposition transitoire ad art. 65 à 70 et 77 à 79
 (référendums)
@@ -1019,6 +1028,7 @@ Art. 233 Disposition transitoire ad art. 82
 Tant qu’une législation d’application n’aura pas été adoptée, les députées et députés suppléants sont élus conformément aux principes suivants :
 a) chaque liste ayant obtenu des sièges a droit à un nombre de députées et députés suppléants correspondant à un tiers du nombre de ses sièges;
 b) sont députées ou députés suppléants les candidates et candidats ayant obtenu le plus de suffrages après le dernier élu de la liste;
+
 c) en cas d’absence lors d’une séance plénière ou de commission, un membre du Grand Conseil peut se faire remplacer par une députée ou un député suppléant.
 Art. 234 Disposition transitoire ad art. 126
 (désignation du Conseil supérieur de la magistrature)
@@ -1055,6 +1065,8 @@ Entrée en vigueur
 25.09.2016
 24.09.2017
 19.05.2019
+24.11.2019
+24.11.2019
 
 14.10.2012
 30.03.2016
@@ -1062,6 +1074,8 @@ Entrée en vigueur
 22.10.2016
 21.10.2017
 15.06.2019
+21.12.2019
+21.12.2019
 
 Modifications et commentaire :
 a. ad 229/2, 231 : (autre date d’entrée en vigueur)
@@ -1070,3 +1084,5 @@ a. ad 229/2, 231 : (autre date d’entrée en vigueur)
 3. n.t. : 55/5
 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1
 5. n.t. : 216
+6. n. : (d. : 187/2-3 >> 187/3-4) 187/2
+7. n. : 191A
