@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/180285/fr"
+version: "2019-12-21"
+source: "https://www.lexfind.ch/tolv/180287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -241,8 +241,6 @@ selon le principe des douzièmes provisoires.
 Art. 27 Vote du budget
 1 Le vote du budget par le Grand Conseil rend caduc le budget temporaire construit sur le principe des douzièmes provisoires.
 2 Les crédits supplémentaires octroyés sont annulés à la fin de la période des douzièmes provisoires.
-Art. 27A(2) Centimes additionnels
-Les centimes additionnels cantonaux au sens de l'article 289 de la loi générale sur les contributions publiques, du 9 novembre 1887, sont perçus selon la dernière loi budgétaire votée.
 
 Chapitre V Aspects budgétaires des financements spéciaux et fonds affectés
 Art. 28 Principes
@@ -266,9 +264,9 @@ b) informer le Conseil d’Etat de la prise en compte ou non des conséquences f
 4 Avant que le projet de loi ne soit soumis au Conseil d’Etat, la direction générale des finances de l’Etat procède à un contrôle formel des dispositions financières du projet de loi, en
 vue de valider ou non le préavis financier. La procédure de validation a également pour fin d’assurer une présentation et un contenu harmonisés des projets de loi contenant des
 dispositions financières.
-
 Art. 31 Tableaux financiers
 1 Tout projet de loi ou de règlement susceptible d’avoir des conséquences financières doit être accompagné par des tableaux financiers établis par le département concerné
+
 conformément aux modèles édictés par la direction générale des finances de l’Etat.
 2 Les tableaux indiquent l’ensemble des conséquences financières du projet de loi ou de règlement. Les départements sont responsables de l’évaluation des éléments financiers
 figurant dans ces tableaux.
@@ -358,10 +356,10 @@ g) de l’enregistrement dans ses comptes et budgets des charges et revenus lié
 2 L’office cantonal des bâtiments(7) n’est pas compétent en matière de terrains acquis et de dotations octroyées dans le cadre de la loi pour la construction de logements d’utilité
 publique, du 24 mai 2007.
 Art. 41 Office cantonal des systèmes d’information et du numérique (7)
-
 1 L’office cantonal des systèmes d’information et du numérique (7) est notamment responsable :
 a) du contrôle de gestion transversal en matière de systèmes d’information;
 b) du système de contrôle interne transversal en matière de systèmes d’information;
+
 c) de l’évaluation financière relative aux actifs corporels et incorporels des systèmes d’information et de communication pour les comptes et la planification financière;
 d) de la communication à la direction générale des finances de l’Etat et aux autres départements concernés des opérations liées aux actifs corporels et incorporels des systèmes
 d’information et de communication susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
@@ -452,11 +450,11 @@ E02 Energie
 E03 Gestion des eaux
 E04 Agriculture et nature
 F Formation
-
 F01 Enseignement obligatoire et orientation
 F02 Enseignement secondaire II et formation continue
 F03 Enseignement spécialisé et prestations médico-psychologiques
 F04 Enfance, jeunesse et soutien à la parentalité
+
 F05 Hautes écoles
 F06 Prestations transversales liées à la formation
 G Aménagement et logement
@@ -522,6 +520,10 @@ vigueur
 04.09.2018
 15.11.2018
 
+18.12.2019
+
+21.12.2019
+
 Modifications :
 1. n.t. : 22/1
 2. n. : 1°cons., 27A; n.t. : 25/1, 25/3
@@ -531,3 +533,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (6/2, 21/2b, 37/1a, 37/1b, 37/1c, 37/1d, 41 (note), 41/1, 41/2, 43/1 (sous-note), 43/1, 43/2, 43/3 (sous-note), 43/3)
 7. n.t. : rectification selon 7C/1, B 2 05 (16/2, 24/4, 24/5, 34, 37 (note), 37/1 phr. 1, 37/1c, 37/1d, 37/2, 40 (note), 40/1 phr. 1, 40/2, 41 (note), 41/1 phr. 1, 41/2, 43/1,
 43/2b, 43/3 phr. 1, 43/3b)
+8. a. : 27A
