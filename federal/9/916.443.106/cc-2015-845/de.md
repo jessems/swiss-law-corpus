@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191120-de-pdf-a.pdf"
+version: "2019-12-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191221-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 20. November 2019)
+vom 18. November 2015 (Stand am 21. Dezember 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -238,19 +238,19 @@ Richtlinie
 5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016 (AS
-2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom
-30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 2017 (AS
-2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom
-28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017
-(AS 2018 1), vom 7. März 2018 (AS 2018 997), vom 3. Okt. 2018 (AS 2018 3317), vom
-29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019
-(AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom 20. März 2019 (AS 2019 973),
-vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni
-2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017), vom 25. Juli 2019 (AS 2019
-2271), vom 29. Juli 2019 (AS 2019 2375), vom 22. Aug. 2019 (AS 2019 2631), vom 31.
-Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom 14. Nov. 2019
-(AS 2019 3537) und vom 18. Nov. 2019, in Kraft seit 20. Nov. 2019 (AS 2019 3689).
+14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016
+(AS 2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697),
+vom 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom
+27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 28. Nov. 2017
+(AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
+vom 3. Okt. 2018 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom
+21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019
+(AS 2019 763), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087),
+vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017), vom 25. Juli 2019
+(AS 2019 2271), vom 29. Juli 2019 (AS 2019 2375), vom 22. Aug. 2019 (AS 2019 2631),
+vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom
+14. Nov. 2019 (AS 2019 3537), vom 18. Nov. 2019 (AS 2019 3689) und vom
+19. Dez. 2019, in Kraft seit 21. Dez. 2019 (AS 2019 4727).
 
 4
 
@@ -321,7 +321,7 @@ Nr. 999/2001
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
 Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
 und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) 2019/319, ABl. L 61 vom 28.2.2019, S. 1.
+Verordnung (EU) 2019/1091, ABl. L 173 vom 27.6.2019, S. 42.
 
 14. Verordnung (EG)
 Nr. 178/2002
@@ -460,22 +460,15 @@ Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55;
 zuletzt geändert durch Verordnung (EU) 2017/1981, ABl. L 285 vom
 1.11.2017, S. 10.
 
-30. Verordnung (EG)
-Nr. 854/2004
-
-Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und
-des Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften
-für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs, ABl. L 139 vom
-30.4.2004, S. 206; zuletzt geändert durch Verordnung (EU)
-2017/1979, ABl. L 285 vom 1.11.2017, S. 6.
-
+30. …
 30a.Verordnung (EG)
 Nr. 1/2005
 
 Verordnung (EG) Nr. 1/2005 des Rates vom 22. Dezember 2004 über
 den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sowie zur Änderung der Richtlinien 64/432/EWG und
-93/119/EG und der Verordnung (EG) Nr. 1255/97, Fassung gemäss
-ABl. L 3 vom 5.1.2005, S. 1.
+93/119/EG und der Verordnung (EG) Nr. 1255/97, ABl. L 3 vom
+5.1.2005, S. 1; geändert durch Verordnung (EU) 2017/625, ABl. L 95
+vom 7.4.2017, S. 1.
 
 31. …
 32. Entscheidung
@@ -501,20 +494,20 @@ Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung
 Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen
 Parlaments und des Rates und zur Änderung der Verordnungen (EG)
 Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005,
-S. 27; zuletzt geändert durch Verordnung (EU) 2017/1980,
+S. 27; zuletzt geändert durch Durchführungsverordnung
+(EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
 
 7
 
 916.443.106
 
-EU-Grunderlass
-
 Landwirtschaftliche Produktion
+
+EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
 
-ABl. L 285 vom 1.11.2017, S. 8.
 35. Entscheidung
 2006/168/EG
 
@@ -557,15 +550,7 @@ Wassertierkrankheiten, ABl. L 328 vom 24.11.2006, S. 14; zuletzt
 geändert durch Durchführungsrichtlinie 2014/22/EU, ABl. L 44 vom
 14.2.2014, S. 45.
 
-40. Entscheidung
-2006/766/EG
-
-Entscheidung 2006/766/EG der Kommission vom 6. November 2006
-zur Aufstellung der Listen der Drittländer und Gebiete, aus denen die
-Einfuhr von Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken sowie Fischereierzeugnissen zulässig ist, ABl. L 320 vom
-18.11.2006, S. 53; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2018/1668, ABl. L 278 vom 8.11.2018, S. 26.
-
+40. …
 41. Entscheidung
 2007/25/EG
 
@@ -592,6 +577,14 @@ Gebieten davon nach ihrem BSE-Risiko, ABl. L 172 vom 30.6.2007,
 S. 84; zuletzt geändert durch Durchführungsbeschluss (EU)
 2017/1396, ABl. L 197 vom 28.7.2017, S. 9.
 
+44. Entscheidung
+2007/642/EG
+
+Entscheidung 2007/642/EG der Kommission vom 4. Oktober 2007
+über Sofortmassnahmen für die Einfuhr von zum Verzehr bestimmten
+Fischereierzeugnissen aus Albanien, Fassung gemäss ABl. L 260 vom
+5.10.2007, S. 21.
+
 8
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
@@ -603,14 +596,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-44. Entscheidung
-2007/642/EG
-
-Entscheidung 2007/642/EG der Kommission vom 4. Oktober 2007
-über Sofortmassnahmen für die Einfuhr von zum Verzehr bestimmten
-Fischereierzeugnissen aus Albanien, Fassung gemäss ABl. L 260 vom
-5.10.2007, S. 21.
 
 45. Entscheidung
 2007/777/EG
@@ -680,6 +665,15 @@ Tieren in Aquakultur und Aquakulturerzeugnissen sowie zur Festlegung einer Liste
 S. 41; zuletzt geändert durch Durchführungsverordnung (EU)
 2016/1096, ABl. L 182 vom 7.7.2016, S. 28.
 
+53. Verordnung (EG)
+Nr. 1252/2008
+
+Verordnung (EG) Nr. 1252/2008 der Kommission vom 12. Dezember
+2008 zur Abweichung von der Verordnung (EG) Nr. 1251/2008 und
+zur Aussetzung der Einfuhr von Sendungen bestimmter Tiere in
+Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss ABl. L
+337 vom 16.12.2008, S. 76.
+
 9
 
 916.443.106
@@ -690,15 +684,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-53. Verordnung (EG)
-Nr. 1252/2008
-
-Verordnung (EG) Nr. 1252/2008 der Kommission vom 12. Dezember
-2008 zur Abweichung von der Verordnung (EG) Nr. 1251/2008 und
-zur Aussetzung der Einfuhr von Sendungen bestimmter Tiere in
-Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss ABl. L
-337 vom 16.12.2008, S. 76.
 
 54. Verordnung (EG)
 Nr. 119/2009
@@ -715,12 +700,12 @@ Durchführungsverordnung (EU) Nr. 191/2013, ABl. L 62 vom
 Nr. 1069/2009
 
 Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und
-des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für
-den menschlichen Verzehr bestimmte tierische Nebenprodukte und
+des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht
+für den menschlichen Verzehr bestimmte tierische Nebenprodukte und
 zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung
 über tierische Nebenprodukte), ABl. L 300 vom 14.11.2009, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 1385/2013, ABl. L 354
-vom 28.12.2013, S. 86.
+zuletzt geändert durch Verordnung (EU) 2019/1009, ABl. L 170
+vom 25.6.2019, S. 1.
 
 56. Richtlinie
 2009/156/EG
@@ -761,6 +746,16 @@ menschlichen Verzehr in die Europäische Union, ABl. L 175 vom
 10.7.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
 (EU) 2019/366, ABl. L 65 vom 6.3.2019, S. 1.
 
+61. Beschluss
+2010/381/EU
+
+Beschluss 2010/381/EU der Kommission vom 8. Juli 2010 über
+Sofortmassnahmen für aus Indien eingeführte Sendungen mit zum
+menschlichen Verzehr bestimmten Aquakulturerzeugnissen,
+ABl. L 174 vom 9.7.2010, S. 51; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1774, ABl. L 271 vom 6.10.2016, S. 7.
+
+62. …
+
 10
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
@@ -773,15 +768,6 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
 
-61. Beschluss
-2010/381/EU
-
-Beschluss 2010/381/EU der Kommission vom 8. Juli 2010 über
-Sofortmassnahmen für aus Indien eingeführte Sendungen mit zum
-menschlichen Verzehr bestimmten Aquakulturerzeugnissen,
-ABl. L 174 vom 9.7.2010, S. 51; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1774, ABl. L 271 vom 6.10.2016, S. 7.
-
-62. …
 63. Beschluss
 2010/472/EU
 
@@ -928,20 +914,23 @@ Publikationsdaten
 82. Durchführungsverordnung (EU)
 2016/759
 
-Durchführungsverordnung (EU) 2016/759 der Kommission vom
-28. April 2016 zur Erstellung der Listen der Drittländer, Teile von
-Drittländern und Gebiete, aus denen die Mitgliedstaaten die Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den menschlichen Verzehr in die Union zulassen, zur Festlegung der Bescheinigungsanforderungen, zur Änderung der Verordnung (EG) Nr.
-2074/2005 und zur Aufhebung der Entscheidung 2003/812/EG,
-ABl. L 126 vom 14.5.2016, S. 13; zuletzt geändert durch Durchführungsverordnung (EU) 2017/731, ABl. L 108 vom 26.4.2017, S. 7.
+Durchführungsverordnung (EU) 2016/759 der Kommission
+vom 28. April 2016 zur Erstellung der Listen der Drittländer, Teile
+von Drittländern und Gebiete, aus denen die Mitgliedstaaten die
+Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den
+menschlichen Verzehr in die Union zulassen, zur Festlegung der
+Bescheinigungsanforderungen, zur Änderung der Verordnung (EG)
+Nr. 2074/2005 und zur Aufhebung der Entscheidung 2003/812/EG,
+ABl. L 126 vom 14.5.2016, S. 13; zuletzt geändert durch Durchführungsverordnung (EU) 2019/628, ABl. L 131 vom 17.5.2019, S. 101.
 
 83. Verordnung (EU)
 2017/185
 
-Verordnung (EU) 2017/185 der Kommission vom 2. Februar 2017 zur
-Festlegung von Übergangsmassnahmen für die Anwendung gewisser
-Bestimmungen der Verordnungen (EG) Nr. 853/2004 und (EG)
-Nr. 854/2004 des Europäischen Parlaments und des Rates, ABl. L 29
-vom 3.2.2017, S. 21.
+Verordnung (EU) 2017/185 der Kommission vom 2. Februar 2017
+zur Festlegung von Übergangsmassnahmen für die Anwendung
+gewisser Bestimmungen der Verordnungen (EG) Nr. 853/2004 und
+(EG) Nr. 854/2004 des Europäischen Parlaments und des Rates,
+Fassung gemäss ABl. L 29 vom 3.2.2017, S. 21.
 
 84. Durchführungsbeschluss (EU)
 2017/675
@@ -963,12 +952,13 @@ vom 23.11.2017, S. 58.
 86. Durchführungsbeschluss (EU)
 2018/320
 
-Durchführungsbeschluss (EU) 2018/320 der Kommission vom
-28. Februar 2018 über bestimmte Massnahmen zum Schutz der
-Tiergesundheit beim Handel mit Salamandern innerhalb der Union
-und bei der Verbringung solcher Tiere in die Union im Hinblick auf
-den Pilz Batrachochytrium salamandrivorans, Fassung gemäss
-ABl. L 62 vom 5.3.2018, S. 18.
+Durchführungsbeschluss (EU) 2018/320 der Kommission
+vom 28. Februar 2018 über bestimmte Massnahmen zum Schutz
+der Tiergesundheit beim Handel mit Salamandern innerhalb der Union
+und bei der Verbringung solcher Tiere in die Union im Hinblick
+auf den Pilz Batrachochytrium salamandrivorans, ABl. L 62
+vom 5.3.2018, S. 18; geändert durch Durchführungsbeschluss (EU)
+2019/1998, ABl. L 310 vom 2.12.2019, S. 35.
 
 87. …
 88. Durchführungsverordnung (EU)
@@ -990,6 +980,17 @@ Hunden, Katzen und Frettchen in die Union zugelassenen Gebiete und
 Drittländer sowie der Mustertiergesundheitsbescheinigung für eine
 solche Einfuhr, Fassung gemäss ABl. L 48 vom 20.2.2019, S. 41.
 
+13
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
+
 90. Verordnung (EU)
 2019/759
 
@@ -998,17 +999,6 @@ Verordnung (EU) 2019/759 der Kommission vom 13. Mai 2019 mit
 Anforderungen für die Einfuhr von Lebensmitteln, die sowohl Erzeugnisse pflanzlichen Ursprungs als auch Verarbeitungserzeugnisse
 tierischen Ursprungs enthalten (zusammengesetzte Erzeugnisse),
 Fassung gemäss ABl. L 125 vom 14.5.2019, S. 11.
-
-13
-
-916.443.106
-
-EU-Grunderlass
-
-Landwirtschaftliche Produktion
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
 
 91. Durchführungsbe- Durchführungsbeschluss (EU) 2019/1351 der Kommission vom
 schluss (EU)
@@ -1019,6 +1009,36 @@ Schweinen mit Ursprung in der Republik Serbien nach Auftreten der
 Afrikanischen Schweinepest in diesem Land und zur Änderung des
 Durchführungsbeschlusses 2013/426/EU, Fassung gemäss
 ABl. L 216I vom 20.8.2019, S. 1.
+92. Delegierte
+Verordnung (EU)
+2019/625
+
+Delegierte Verordnung (EU) 2019/625 der Kommission vom 4. März
+2019 zur Ergänzung der Verordnung (EU) 2017/625 des Europäischen
+Parlaments und des Rates hinsichtlich der Anforderungen an den
+Eingang von Sendungen bestimmter für den menschlichen Verzehr
+bestimmter Tiere und Waren in die Union, Fassung gemäss
+ABl. L 131 vom 17.5.2019, S. 18.
+
+93. Durchführungsverordnung (EU)
+2019/626
+
+Durchführungsverordnung (EU) 2019/626 der Kommission
+vom 5. März 2019 betreffend die Listen der Drittländer oder Drittlandsgebiete, aus denen der Eingang bestimmter für den menschlichen
+Verzehr bestimmter Tiere und Waren in die Europäische Union
+zugelassen ist, zur Änderung der Durchführungsverordnung (EU)
+2016/759 in Bezug auf diese Listen, ABl. L 131 vom 17.5.2019, S. 31;
+geändert durch Durchführungsverordnung (EU) 2019/1981,
+ABl. L 308 vom 29.11.2019, S. 72.
+
+94. Durchführungsver- Durchführungsverordnung (EU) 2019/628 der Kommission
+ordnung (EU)
+vom 8. April 2019 zu den Mustern amtlicher Bescheinigungen für
+2019/628
+bestimmte Tiere und Waren und zur Änderung der Verordnung (EG)
+Nr. 2074/2005 und der Durchführungsverordnung (EU) 2016/759 in
+Bezug auf diese Musterbescheinigungen, Fassung gemäss ABl. L 131
+vom 17.5.2019, S. 101.
 
 14
 
