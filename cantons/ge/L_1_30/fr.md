@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2019-11-24"
-source: "https://www.lexfind.ch/tolv/182463/fr"
+version: "2019-12-21"
+source: "https://www.lexfind.ch/tolv/190741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ L 1 30
 
 Tableau historique
 du 4 juin 1987
-(Entrée en vigueur : 1 er août 1987)
+(Entrée en vigueur : 1er août 1987)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu l’article 36 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 (ci-après : la loi fédérale);
@@ -98,12 +98,12 @@ plan directeur a force obligatoire pour les autorités.
 7 Un exemplaire est déposé au département et dans les communes où il peut être consulté.
 Art. 6 (48) Modification du plan directeur cantonal
 1 Les communes peuvent en tout temps, si les conditions de l’article 9, alinéa 2, de la loi fédérale sont remplies, proposer des modifications du plan directeur cantonal en s’adressant à
+
 cet effet au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
 3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
 pour approbation à l’office fédéral compétent.
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
-
 Art. 7 (48) Réexamen
 1 Tous les 10 ans, le plan directeur cantonal est réexaminé intégralement et, au besoin, remanié.
 2 La procédure des articles 3 à 5 doit être suivie.
@@ -192,6 +192,7 @@ application de l’article 13B(63).
 conservatoire subséquente prise en vertu de l’article 13B(63), la durée effective de cette suspension vient en déduction du délai prévu pour l’approbation du projet de modification du
 régime des zones par le Grand Conseil, suite à la décision du département (43) de refuser provisoirement la délivrance de l’autorisation de construire sollicitée. Le délai prévu par cette
 disposition pour la mise à l’enquête publique du projet de plan d’affectation reste inchangé.
+
 7 Est réputé peu ou pas bâti au sens de l’alinéa 3 un périmètre dont l’indice d’utilisation du sol n'excède pas 0,07.
 Art. 12(1) Plans de zones
 1 Pour déterminer l’affectation du sol sur l’ensemble du territoire cantonal, celui-ci est réparti en zones, dont les périmètres sont fixés par des plans annexés à la présente loi.
@@ -202,7 +203,6 @@ c) les zones protégées.
 Zones ordinaires
 
 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent.
-
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
@@ -279,6 +279,7 @@ est, pour la parcelle concernée, réduite de celle correspondant aux effets de 
 conservatoire.
 3 Seule la publication dans la Feuille d’avis officielle de la décision d’adoption de la zone réservée permet de la porter à la connaissance du public par le biais d’une carte ou de tout
 autre moyen de publicité.
+
 4 Pour le surplus, la procédure est précisée par le règlement d’application de la présente loi.
 Art. 14(3) Loi sur les constructions et les installations diverses
 Les dispositions résultant des plans et règlements visés aux articles 12 et 13 sont complétées par celles de la loi sur les constructions et les installations diverses, du 14 avril 1988.
@@ -292,7 +293,6 @@ Compétence du Conseil d’Etat
 matériaux d'excavation non pollués au sens des articles 21A et 21B ou des plans localisés agricoles au sens de l'article 20, alinéa 4, ou des zones portant sur des surfaces de peu
 d'importance, mais au maximum de 1 000 m2 . Dans cette dernière hypothèse, la procédure prévue pour l'adoption des plans localisés de quartier par l'article 6 de la loi générale sur
 les zones de développement, du 29 juin 1957, est applicable par analogie.(57)
-
 Art. 15A(12) Proposition du Conseil d’Etat
 1 A cet effet, un avant-projet de loi est élaboré par le département de sa propre initiative ou sur demande du Conseil d’Etat, du Grand Conseil ou d’une commune. La demande du
 Grand Conseil est exprimée sous la forme d’une motion traitée conformément à l’alinéa 5 ci-après.(30)
@@ -371,6 +371,7 @@ a) la 4 e zone urbaine (4 e zone A);
 b) la 4 e zone rurale (4 e zone B) applicable aux villages et aux hameaux. Si la loi de modification des limites de zones le prévoit, elle peut être destinée à des activités agricoles ou
 viticoles à titre égal ou prépondérant par rapport à l’habitat. L’article 110 de la loi sur les constructions et les installations diverses, du 14 avril 1988, est réservé. Le changement
 de destination d’une construction à vocation agricole n’est autorisé que dans la mesure où il ne lèse aucun intérêt prépondérant de l’agriculture.(67)
+
 5 e zone
 
 3 La 5 e zone est une zone résidentielle destinée aux villas; des exploitations agricoles peuvent également y trouver place. Le propriétaire, l’ayant droit ou le locataire d’une villa peut, à
@@ -397,7 +398,6 @@ Zones d’activités mixtes
 
 7 Dans des périmètres déterminés, le Grand Conseil peut créer une zone à bâtir, répondant aux normes de l’une des 4 premières zones de construction, affectée à des besoins
 particuliers notamment dans le domaine des activités. Dans la mesure où cette zone prévoit une mixité d’activités, le plan de zone fixe la nature de celles-ci, leur implantation ou à
-
 défaut leur répartition par rapport aux possibilités constructives offertes par la zone. Un plan localisé de quartier, au sens de l’article 1 de la loi sur l’extension des voies de
 communication et l’aménagement des quartiers ou localités, du 9 mars 1929, ou un plan directeur, au sens de l’article 2 de la loi générale sur les zones de développement industriel ou
 d’activités mixtes, du 13 décembre 1984, fixe les modalités d’aménagement de la zone.(59)
@@ -463,6 +463,7 @@ c) les limites de cette zone selon un périmètre tracé au plus près des const
 ou construits.
 2 Les zones de hameaux sont des zones spéciales au sens de l'article 18 de la loi fédérale, vouées à la protection des hameaux. La délivrance d'une autorisation de construire est
 subordonnée à l'adoption d'un plan de site, dont la procédure se déroule en principe simultanément à celle relative à la création de cette zone de hameaux.
+
 3 Sauf dispositions particulières fixées par le plan de site, les normes de la 4 e zone rurale sont applicables.
 
 Section 4(38) Zone des bois et forêts
@@ -487,7 +488,6 @@ Zones de jardins familiaux
 Art. 25(1) Extension de la zone de verdure
 1 Le Conseil d’Etat propose au Grand Conseil l’extension de la zone de verdure au fur et à mesure de l’accroissement des besoins de l’agglomération urbaine.
 2 Il veille à inclure des surfaces répondant aux buts de ladite zone, telles que :
-
 a) parcs, jardins et squares situés dans les zones bâties;
 b) surfaces en bordure des cours d’eau et du lac;
 c) liaisons entre les zones d’habitat;
@@ -545,6 +545,7 @@ Art. 29(1) Zones à protéger
 1 Sont désignées comme zones à protéger au sens de l’article 17 de la loi fédérale :
 a) les eaux publiques et privées ainsi que les rives telles que définies par la loi sur les eaux, du 5 juillet 1961, et la loi sur le domaine public, du 24 juin 1961;
 b) les sites et paysages au sens de l’article 35 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les réserves naturelles;
+
 c) la zone de la Vieille-Ville et du secteur sud des anciennes fortifications, selon les dispositions des articles 83 à 88 de la loi sur les constructions et les installations diverses; (3)
 d) les ensembles du XIXe siècle et du début du XX e siècle, selon les articles 89 à 93 de la loi sur les constructions et les installations diverses; (3)
 e) la zone du vieux Carouge, selon les articles 94 à 104 de la loi sur les constructions et les installations diverses; (3)
@@ -572,7 +573,6 @@ périmètres définis à cette fin sont créés en fonction d’équipements exi
 2 Les biens-fonds compris dans une zone de développement affectée à de l’équipement public sont grevés d’un droit de préemption au profit de l’Etat ou des communes intéressées,
 lequel est mentionné au registre foncier. Lorsque ces biens-fonds sont destinés à des équipements cantonaux, le droit de préemption de l’Etat est prioritaire sur celui des communes.
 S’ils sont destinés à des équipements communaux, le droit de préemption de l’Etat est subsidiaire à celui des communes concernées. L’article 30B ci-après règle les modalités
-
 d’exercice du droit de préemption.
 3 Lorsque le propriétaire d’un bien-fonds inclus dans une zone de développement affectée à de l’équipement public en fait la demande, le bénéficiaire du droit de préemption est tenu
 d’exercer ce droit dans un délai de 2 ans et selon les modalités de l’article 30B. A défaut, et sous réserve de l’application d’autres lois, le propriétaire reprend la libre disposition de son
@@ -635,6 +635,7 @@ c) les indemnités versées en application de l’article 30F.
 3 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds. (76)
 Art. 30E (51) Avantage
 1 L’augmentation de valeur d’un bien-fonds consécutive à une mesure d’aménagement est réputée avantage majeur constituant une plus-value lorsque celle-ci représente un montant
+
 total égal ou supérieur à 30 000 francs.(76)
 2 Par mesure d’aménagement, on entend la création d’une zone à bâtir ou d’une zone de développement en lieu et place d’une zone inconstructible.
 Art. 30F(51) Indemnisation
@@ -665,7 +666,6 @@ application de l’article 30L par analogie.(76)
 Art. 30I(51) Taux de la taxe
 1 Le taux de la taxe sur la plus-value est de 20%. (64)
 2 Le montant de la taxe est adapté à l'indice suisse des prix à la consommation à dater de la notification du bordereau.
-
 Art. 30J (76) Taxation
 1 La taxation s’opère sur la base d’un bordereau notifié par le département chargé des finances lors de l’aliénation du terrain ou lors de la délivrance d’une autorisation de construire.
 En cas d’annulation de la mesure d’aménagement par un tribunal, la décision de taxation est nulle de plein droit.
@@ -708,6 +708,7 @@ Art. 32(3) Plans de zones
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
+
 Art. 33(1) Plans communaux
 Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de
 zones pour l’ensemble du territoire cantonal.
@@ -786,43 +787,6 @@ a. ad 32/1 : plans à disposition au service des plans de zones et de l’inform
 11. n. : 30A-30B; a. : 19/6
 12. n. : 15A; n.t. : 15, 16/1, 16/4, 16/6
 13. n. : 19/6; n.t. : 19/1-2
-14. n.t. : 22/3
-15. n.t. : dénomination du département (2/4, 4/2a, 34)
-16. n.t. : 22/1-2
-17. n. : (d. : 19/5-6 >> 19/6-7) 19/5; n.t. : 24/4
-18. n.t. : 28
-19. n.t. : 19/3
-20. n.t. : 19/2
-21. n.t. : 22/2
-22. n. : 29/j
-23. n. : 3/3; n.t. : 3/1, 13
-24. n. : 16/7, 35; n.t. : 13, 34
-25. n. : 13/1h, 13/2; n.t. : 13/1e
-26. n.t. : 23/1-2; a. : 23/3-4
-27. n.t. : 16/5, 30B/8, 35/3
-28. n. : 13/I, 15/2, 20/4; n.t. : 35/1
-29. n.t. : 20/2
-30. n. : 15A/5; n.t. : 15A/1, 16/1, 16/4
-31. n. : 13/3
-32. n. : 13/1j
-33. n. : 11A; a. : 13/2
-34. n. : 13/1k, 29/2-4
-35. n. : chap. I-II du titre II, 11bis, 36;
-n.t. : titre II
-36. n. : 2° cons., 27A-27D;
-n.t. : 22/1, 26, 27;
-a. : 26A
-37. n. : 13/1l, 20/1c, 20/5-9; n.t. : 15/2
-38. n. : (d. : section 3-5 du chap. III du titre III >> section 4-6 du chap. III du titre III) section 3 du chap. III du titre III
-39. n. : 29/k
-40. n. : 13A-13B; n.t. : 34; a. : 17
-41. a. : 27D/2d
-42. n.t. : 13/1e
-43. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11A, 12, 13B, 20, 21, 24, 26, 27C, 27D, 31, 34)
-44. a. : 20/9
-45. n.t. : 11bis/8
-46. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/6)
-47. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 4/5; n.t. : 4/3
 
 18.09.1987
 
@@ -844,28 +808,6 @@ a. : 26A
 11.02.1993
 29.04.1993
 17.09.1993
-18.02.1994
-28.04.1994
-23.06.1994
-21.10.1994
-21.10.1994
-24.03.1995
-24.03.1995
-24.03.1995
-04.05.1995
-02.10.1997
-23.01.1998
-04.12.1998
-20.05.1999
-11.06.1999
-28.10.1999
-17.03.2000
-31.08.2000
-30.08.2001
-22.03.2002
-30.05.2002
-15.11.2002
-29.11.2002
 
 01.04.1989
 02.12.1989
@@ -877,28 +819,109 @@ a. : 26A
 17.04.1993
 26.06.1993
 13.11.1993
+
+14. n.t. : 22/3
+15. n.t. : dénomination du département (2/4, 4/2a, 34)
+
+18.02.1994
+28.04.1994
+
 23.04.1994
 25.06.1994
+
+16. n.t. : 22/1-2
+17. n. : (d. : 19/5-6 >> 19/6-7) 19/5; n.t. : 24/4
+
+23.06.1994
+21.10.1994
+
 13.08.1994
 17.12.1994
+
+18. n.t. : 28
+19. n.t. : 19/3
+20. n.t. : 19/2
+
+21.10.1994
+24.03.1995
+24.03.1995
+
 01.04.1995
 20.05.1995
 20.05.1995
+
+21. n.t. : 22/2
+22. n. : 29/j
+
+24.03.1995
+04.05.1995
+
 20.05.1995
 01.07.1995
+
+23. n. : 3/3; n.t. : 3/1, 13
+24. n. : 16/7, 35; n.t. : 13, 34
+
+02.10.1997
+23.01.1998
+
 01.01.1998
 21.03.1998
+
+25. n. : 13/1h, 13/2; n.t. : 13/1e
+26. n.t. : 23/1-2; a. : 23/3-4
+
+04.12.1998
+20.05.1999
+
 06.02.1999
 15.11.1999
+
+27. n.t. : 16/5, 30B/8, 35/3
+28. n. : 13/I, 15/2, 20/4; n.t. : 35/1
+
+11.06.1999
+28.10.1999
+
 01.01.2000
 01.01.2000
+
+29. n.t. : 20/2
+30. n. : 15A/5; n.t. : 15A/1, 16/1, 16/4
+31. n. : 13/3
+
+17.03.2000
+31.08.2000
+30.08.2001
+
 13.05.2000
 28.10.2000
 27.10.2001
+
+32. n. : 13/1j
+33. n. : 11A; a. : 13/2
+
+22.03.2002
+30.05.2002
+
 18.05.2002
 27.07.2002
+
+34. n. : 13/1k, 29/2-4
+35. n. : chap. I-II du titre II, 11bis, 36;
+n.t. : titre II
+
+15.11.2002
+29.11.2002
+
 11.01.2003
 25.01.2003
+
+36. n. : 2° cons., 27A-27D;
+n.t. : 22/1, 26, 27;
+a. : 26A
+37. n. : 13/1l, 20/1c, 20/5-9; n.t. : 15/2
+38. n. : (d. : section 3-5 du chap. III du titre III >> section 4-6 du chap. III du titre III) section 3 du chap. III du titre III
 
 28.03.2003
 
@@ -906,23 +929,38 @@ a. : 26A
 
 28.03.2003
 27.06.2003
+
+24.05.2003
+23.08.2003
+
+39. n. : 29/k
+40. n. : 13A-13B; n.t. : 34; a. : 17
+41. a. : 27D/2d
+42. n.t. : 13/1e
+43. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11A, 12, 13B, 20, 21, 24, 26, 27C, 27D, 31, 34)
+
 05.12.2003
 01.04.2004
 24.09.2004
 28.04.2005
 30.05.2006
-09.06.2006
-18.09.2008
-11.11.2008
-20.02.2009
 
-24.05.2003
-23.08.2003
 31.01.2004
 29.05.2004
 30.11.2004
 28.06.2005
 30.05.2006
+
+44. a. : 20/9
+45. n.t. : 11bis/8
+46. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/6)
+47. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 4/5; n.t. : 4/3
+
+09.06.2006
+18.09.2008
+11.11.2008
+20.02.2009
+
 29.08.2006
 01.01.2009
 11.11.2008
@@ -931,10 +969,26 @@ a. : 26A
 48. n.t. : 3, 4/1, 5, 6, 7, 8, 10/8 phr. 2,
 11/1 phr. 2;
 a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
+
+03.04.2009
+
+09.06.2009
+
 49. n.t. : 15/2
 50. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 51. n. : titre IIIA, 30C, 30D, 30E, 30F, 30G, 30H, 30I, 30J, 30K, 30L, 30M, 30N, 30O, 34/2, 35A, 36/2, 36/3
 52. n.t. : 4/3 phr. 1
+
+18.09.2009
+18.05.2010
+01.07.2010
+02.07.2010
+
+24.11.2009
+18.05.2010
+01.01.2011
+31.08.2010
+
 53. n.t. : rectification selon 7C/1, B 2 05 (13A/4, 30B/8, 35/1)
 54. n. : 10/11, 13/1m
 55. n.t. : rectification selon 7C/1, B 2 05 (34/2)
@@ -942,103 +996,101 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 57. n. : 13/1n, section 2A du chap. III du titre III, 21A, 21B;
 n.t. : 15/2;
 a. : 20/4 (d. : 20/5-8 >> 20/4-7)
-58. n.t. : 26/1
-59. n.t. : 13/1b, 19/6, 19/7, 30
-60. n.t. : 12/4
-61. n.t. : rectification selon 7C/1, B 2 05 (35A)
-62. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
-63. n.t. : rectification selon 7C/1, B 2 05 (11/5, 11/6)
-64. n. : 30G/3, 36/4;
-n.t. : 30I/1, 30L, 30M/3, 34/2
-65. n.t. : 30D/3
-66. n.t. : rectification selon 7C/1, B 2 05 (2/4)
-67. n.t. : 19/2b
-68. n.t. : 4
-69. n.t. : 20/3, 20/5
-70. n. : 19/8
-71. n. : (d. : 16/2-7 >> 16/3-8) 16/2;
-n.t. : 16/4, 16/5, 16/7
-72. n. : 13C, 36/5
 
-03.04.2009
-
-09.06.2009
-
-18.09.2009
-18.05.2010
-01.07.2010
-02.07.2010
 01.01.2011
 23.06.2011
 06.09.2011
 22.09.2011
 13.10.2011
 
-24.11.2009
-18.05.2010
-01.01.2011
-31.08.2010
 01.01.2011
 30.08.2011
 06.09.2011
 27.09.2011
 07.11.2012
 
+58. n.t. : 26/1
+59. n.t. : 13/1b, 19/6, 19/7, 30
+60. n.t. : 12/4
+61. n.t. : rectification selon 7C/1, B 2 05 (35A)
+
 16.03.2012
 22.03.2012
 11.05.2012
 15.05.2012
-03.09.2012
-04.03.2013
-04.10.2013
 
 12.05.2012
 28.08.2013
 28.07.2012
 15.05.2012
+
+62. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
+63. n.t. : rectification selon 7C/1, B 2 05 (11/5, 11/6)
+64. n. : 30G/3, 36/4;
+n.t. : 30I/1, 30L, 30M/3, 34/2
+
+03.09.2012
+04.03.2013
+04.10.2013
+
 03.09.2012
 04.03.2013
 01.05.2014
 
+65. n.t. : 30D/3
+66. n.t. : rectification selon 7C/1, B 2 05 (2/4)
+67. n.t. : 19/2b
+
 04.10.2013
 15.05.2014
 05.06.2015
-15.10.2015
-18.03.2016
-22.04.2016
-23.09.2016
 
 01.01.2014
 15.05.2014
 29.08.2015
-19.12.2015
-17.05.2016
-18.06.2016
-19.11.2016
-
-12.05.2017
-
-29.07.2017
 
 Modifications et commentaire :
 
+68. n.t. : 4
+69. n.t. : 20/3, 20/5
+
+15.10.2015
+18.03.2016
+
+19.12.2015
+17.05.2016
+
+70. n. : 19/8
+71. n. : (d. : 16/2-7 >> 16/3-8) 16/2;
+n.t. : 16/4, 16/5, 16/7
+
+22.04.2016
+23.09.2016
+
+18.06.2016
+19.11.2016
+
+72. n. : 13C, 36/5
 73. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 74. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/5)
 75. n.t. : rectification selon 7C/1, B 2 05 (30B/1, 30B/4 phr. 1, 30B/4d, 30B/6)
 76. n. : (d. : 30G/3 >> 30G/4) 30G/3, 30H/6, 30P, 36/6;
 n.t. : 30C, 30D/1 phr. 1, 30D/1 phr. 2, 30E/1, 30H/2, 30H/3, 30H/4, 30H/5, 30J, 30L, 30N/1, 34/2;
 a. : 30D/3 ( d. : 30D/4 >> 30D/3)
-77. n. : 12A
 
+12.05.2017
 04.09.2018
 18.02.2019
 03.09.2019
 22.11.2019
 
+29.07.2017
 04.09.2018
 18.02.2019
 03.09.2019
 25.01.2020
+
+77. n. : 12A
 
 24.11.2019
 
