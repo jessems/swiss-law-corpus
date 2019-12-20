@@ -3,229 +3,91 @@ jurisdiction: "ZG"
 number: "153.716"
 title: "Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie"
 lang: "de"
-version: "2014-07-07"
-source: "https://www.lexfind.ch/tolv/115785/de"
+version: "2019-12-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.716/versions/2063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21182"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 153.716
 
-Verfügung über die Delegation von Befugnissen der
-Direktion des Innern im Bereich des Denkmalschutzes und
-der Archäologie an das Amt für Denkmalpflege und
-Archäologie
-Vom 27. Mai 2008 (Stand 7. Juli 2014)
+Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie
+
+Vom 27. Mai 2008 (Stand 21. Dezember 2019)
 
 Die Direktion des Innern des Kantons Zug,
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
-Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19981),
+
+gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998[^1],
+
 verfügt:
-Ziff. 1
-1
-Die Befugnis der Direktion des Innern zur Zustimmung bei archäologi­
-schen Grabungen und Bauuntersuchungen gemäss § 18 Abs. 1 des Gesetzes
-über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutz­
-gesetz) vom 26. April 19902) wird wie folgt delegiert: *
-a) * für archäologische Ausgrabungen im Bereich der Ur­ und Frühge­
-schichte an die Leiterin oder den Leiter der Abteilung Ur­ und Frühge­
-schichte;
-b) * für Bauuntersuchungen und archäologische Ausgrabungen im Bereich
-des Mittelalters und der Neuzeit an die Leiterin oder den Leiter der
-Abteilung Bauforschung und Mittelalterarchäologie.
-2
-Die Delegation beschränkt sich auf die Zustimmung bei archäologischen
-Grabungen und Bauuntersuchungen, denen die Eigentümerschaft des
-Grundstücks oder des Baudenkmals zugestimmt hat und bei denen kein
-Zeitplan gemäss § 18 Abs. 2 Denkmalschutzgesetz erforderlich ist. In allen
-anderen Fällen bleibt die Zustimmung der Direktion des Innern vorbehal­
-ten. *
 
-1)
-2)
+###### Ziff. 1
 
-BGS 153.1
-BGS 423.11
+<sup>1</sup> Die Befugnis der Direktion des Innern zur Zustimmung bei archäologischen Grabungen und Bauuntersuchungen gemäss § 18 Abs. 1 sowie zur Festlegung und Unterbreitung des Zeitplans gemäss § 18 Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 1990[^2] wird wie folgt delegiert: \*
+
+- a) \* für archäologische Ausgrabungen im Bereich der Ur- und Frühgeschichte an die Leiterin oder den Leiter der Abteilung Ur- und Frühgeschichte;
+- b) \* für Bauuntersuchungen und archäologische Ausgrabungen im Bereich des Mittelalters und der Neuzeit an die Leiterin oder den Leiter der Abteilung Bauforschung und Mittelalterarchäologie.
+
+<sup>2</sup> … \*
+
+###### Ziff. 2
+
+<sup>1</sup> Die Befugnis der Direktion des Innern zur Einleitung des Verfahrens für die Unterschutzstellung gemäss § 24 Denkmalschutzgesetz wird an die Leiterin oder den Leiter der Abteilung Denkmalpflege und Bauberatung delegiert. \*
+
+###### Ziff. 3
+
+<sup>1</sup> Die Befugnis der Direktion des Innern zur Ausrichtung von kantonalen Beiträgen an die Restaurierung von geschützten Denkmälern nach § 4 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV)[^3] in Verbindung mit §§ 11 Abs. 5 Bst. d und 34 des Denkmalschutzgesetzes wird, sofern der Kantonsbeitrag an die Restaurierung den Betrag von 50’000 Franken nicht übersteigt, an die Leiterin oder den Leiter der Abteilung Denkmalpflege und Bauberatung delegiert. \*
+
+###### Ziff. 4 \*
+
+<sup>1</sup> Die Befugnis der Direktion des Innern zur Zustimmung für die Veränderung des Bauzustands oder der geschützten Ausstattung eines unter Schutz gestellten Denkmals gemäss § 30 Denkmalschutzgesetz wird an die Leiterin oder den Leiter der Abteilung Denkmalpflege und Bauberatung delegiert. \*
+
+###### Ziff. 5 \*
+
+<sup>1</sup> Diese Verfügung tritt am 1. Juli 2008 in Kraft.
 
 GS 29, 747
 
-1
+# Änderungstabelle - Nach Beschluss
 
-153.716
-Ziff. 2
-1
-Die Befugnis der Direktion des Innern zur Einleitung des Verfahrens für
-die Unterschutzstellung gemäss § 24 Denkmalschutzgesetz wird an die
-Leiterin oder den Leiter der Abteilung Denkmalpflege und Bauberatung de­
-legiert. *
-Ziff. 3
-1
-Die Befugnis der Direktion des Innern zur Ausrichtung von kantonalen
-Beiträgen an die Restaurierung von geschützten Denkmälern nach
-§ 11 Abs. 3 in Verbindung mit § 34 des Denkmalschutzgesetzes wird, so­
-fern der Kantonsbeitrag an die Restaurierung den Betrag von 50’000 Fran­
-ken nicht übersteigt, an die Leiterin oder den Leiter der Abteilung Denkmal­
-pflege und Bauberatung delegiert. *
-Ziff. 4 *
-1
-Die Befugnis der Direktion des Innern zur Zustimmung für die Verände­
-rung des Bauzustands oder der geschützten Ausstattung eines unter Schutz
-gestellten Denkmals gemäss § 30 Denkmalschutzgesetz wird an die Leiterin
-oder den Leiter der Abteilung Denkmalpflege und Bauberatung delegiert. *
-Ziff. 5 *
-1
-Diese Verfügung tritt am 1. Juli 2008 in Kraft.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 27.05.2008 | 01.07.2008 | Erlass | Erstfassung | GS 29, 747 |
+| 21.12.2011 | 01.01.2012 | Ziff. 2 Abs. 1 | geändert | GS 31, 369 |
+| 21.12.2011 | 01.01.2012 | Ziff. 3 Abs. 1 | geändert | GS 31, 369 |
+| 21.12.2011 | 01.01.2012 | Ziff. 4 | eingefügt | GS 31, 369 |
+| 21.12.2011 | 01.01.2012 | Ziff. 5 | eingefügt | GS 31, 369 |
+| 07.07.2014 | 07.07.2014 | Ziff. 1 Abs. 1 | geändert | GS 2014/039 |
+| 07.07.2014 | 07.07.2014 | Ziff. 1 Abs. 1, a) | eingefügt | GS 2014/039 |
+| 07.07.2014 | 07.07.2014 | Ziff. 1 Abs. 1, b) | eingefügt | GS 2014/039 |
+| 07.07.2014 | 07.07.2014 | Ziff. 1 Abs. 2 | eingefügt | GS 2014/039 |
+| 07.07.2014 | 07.07.2014 | Ziff. 2 Abs. 1 | geändert | GS 2014/039 |
+| 07.07.2014 | 07.07.2014 | Ziff. 3 Abs. 1 | geändert | GS 2014/039 |
+| 07.07.2014 | 07.07.2014 | Ziff. 4 Abs. 1 | geändert | GS 2014/039 |
+| 17.12.2019 | 21.12.2019 | Ziff. 1 Abs. 1 | geändert | GS 2019/092 |
+| 17.12.2019 | 21.12.2019 | Ziff. 1 Abs. 2 | aufgehoben | GS 2019/092 |
+| 17.12.2019 | 21.12.2019 | Ziff. 3 Abs. 1 | geändert | GS 2019/092 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-153.716
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.05.2008 | 01.07.2008 | Erstfassung | GS 29, 747 |
+| Ziff. 1 Abs. 1 | 07.07.2014 | 07.07.2014 | geändert | GS 2014/039 |
+| Ziff. 1 Abs. 1 | 17.12.2019 | 21.12.2019 | geändert | GS 2019/092 |
+| Ziff. 1 Abs. 1, a) | 07.07.2014 | 07.07.2014 | eingefügt | GS 2014/039 |
+| Ziff. 1 Abs. 1, b) | 07.07.2014 | 07.07.2014 | eingefügt | GS 2014/039 |
+| Ziff. 1 Abs. 2 | 07.07.2014 | 07.07.2014 | eingefügt | GS 2014/039 |
+| Ziff. 1 Abs. 2 | 17.12.2019 | 21.12.2019 | aufgehoben | GS 2019/092 |
+| Ziff. 2 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | GS 31, 369 |
+| Ziff. 2 Abs. 1 | 07.07.2014 | 07.07.2014 | geändert | GS 2014/039 |
+| Ziff. 3 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | GS 31, 369 |
+| Ziff. 3 Abs. 1 | 07.07.2014 | 07.07.2014 | geändert | GS 2014/039 |
+| Ziff. 3 Abs. 1 | 17.12.2019 | 21.12.2019 | geändert | GS 2019/092 |
+| Ziff. 4 | 21.12.2011 | 01.01.2012 | eingefügt | GS 31, 369 |
+| Ziff. 4 Abs. 1 | 07.07.2014 | 07.07.2014 | geändert | GS 2014/039 |
+| Ziff. 5 | 21.12.2011 | 01.01.2012 | eingefügt | GS 31, 369 |
 
-Änderungstabelle ­ Nach Beschluss
-Beschluss
-27.05.2008
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-
-Inkrafttreten
-01.07.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-
-Element
-Erlass
-Ziff. 2 Abs. 1
-Ziff. 3 Abs. 1
-Ziff. 4
-Ziff. 5
-Ziff. 1 Abs. 1
-Ziff. 1 Abs. 1, a)
-Ziff. 1 Abs. 1, b)
-Ziff. 1 Abs. 2
-Ziff. 2 Abs. 1
-Ziff. 3 Abs. 1
-Ziff. 4 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 29, 747
-GS 31, 369
-GS 31, 369
-GS 31, 369
-GS 31, 369
-GS 2014/039
-GS 2014/039
-GS 2014/039
-GS 2014/039
-GS 2014/039
-GS 2014/039
-GS 2014/039
-
-3
-
-153.716
-
-Änderungstabelle ­ Nach Artikel
-Element
-Erlass
-Ziff. 1 Abs. 1
-Ziff. 1 Abs. 1, a)
-Ziff. 1 Abs. 1, b)
-Ziff. 1 Abs. 2
-Ziff. 2 Abs. 1
-Ziff. 2 Abs. 1
-Ziff. 3 Abs. 1
-Ziff. 3 Abs. 1
-Ziff. 4
-Ziff. 4 Abs. 1
-Ziff. 5
-
-4
-
-Beschluss
-27.05.2008
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-21.12.2011
-07.07.2014
-21.12.2011
-07.07.2014
-21.12.2011
-07.07.2014
-21.12.2011
-
-Inkrafttreten
-01.07.2008
-07.07.2014
-07.07.2014
-07.07.2014
-07.07.2014
-01.01.2012
-07.07.2014
-01.01.2012
-07.07.2014
-01.01.2012
-07.07.2014
-01.01.2012
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-
-GS Fundstelle
-GS 29, 747
-GS 2014/039
-GS 2014/039
-GS 2014/039
-GS 2014/039
-GS 31, 369
-GS 2014/039
-GS 31, 369
-GS 2014/039
-GS 31, 369
-GS 2014/039
-GS 31, 369
+[^1]: BGS 153.1
+[^2]: BGS 423.11
+[^3]: BGS 153.3
