@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.100"
 title: "Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.100/versions/4371/show_as_json"
+version: "2019-12-23"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.100/versions/4727/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 3. Juni 2015 (Stand 1. Juli 2016)
+Vom 3. Juni 2015 (Stand 23. Dezember 2019)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -919,7 +919,7 @@ beschliesst:
 
 ###### § 87
 
-<sup>1</sup> Das Appellationsgericht besteht aus vier Präsidentinnen oder Präsidenten mit je einem Pensum von 100 Stellenprozent, zwei Präsidentinnen oder Präsidenten mit je einem Pensum von 50 Stellenprozent, einer Präsidentin oder einem Präsidenten mit einem Pensum von 70 Stellenprozent und einer Präsidentin oder einem Präsidenten mit einem Pensum von 60 Stellenprozent sowie aus mindestens 14 Richterinnen und Richtern.
+<sup>1</sup> Das Appellationsgericht besteht aus fünf Präsidentinnen oder Präsidenten mit je einem Pensum von 100 Stellenprozent, zwei Präsidentinnen oder Präsidenten mit je einem Pensum von 50 Stellenprozent, einer Präsidentin oder einem Präsidenten mit einem Pensum von 70 Stellenprozent und einer Präsidentin oder einem Präsidenten mit einem Pensum von 60 Stellenprozent sowie aus mindestens 14 Richterinnen und Richtern. \*
 
 ## 6.2. Zuständigkeit
 
@@ -1147,12 +1147,14 @@ KB 06.06.2015
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.06.2015 | 01.07.2016 | Erlass | Erstfassung | KB 06.06.2015 |
+| 16.10.2019 | 23.12.2019 | § 87 Abs. 1 | geändert | KB 23.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.06.2015 | 01.07.2016 | Erstfassung | KB 06.06.2015 |
+| § 87 Abs. 1 | 16.10.2019 | 23.12.2019 | geändert | KB 23.10.2019 |
 
 [^1]: SG 111.100.
 [^2]: § 97 Abs. 4: Verweis redaktionell berichtigt.
