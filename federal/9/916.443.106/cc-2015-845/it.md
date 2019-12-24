@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191221-it-pdf-a.pdf"
+version: "2019-12-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191225-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 21 dicembre 2019)
+del 18 novembre 2015 (Stato 25 dicembre 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -189,8 +189,8 @@ Produzione agricola
 Allegato 15
 (art. 1)
 
-Atti normativi determinanti dell’UE sulle condizioni di
-importazione e transito armonizzate
+Atti normativi determinanti dell’UE sulle condizioni
+di importazione e transito armonizzate
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
@@ -242,15 +242,15 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 27 mag. 2016 (RU 2016 1661), dell’11 ott. 2016 (RU
 2016 3437), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 30
 gen. 2017 (RU 2017 471), del 24 mar. 2017 (RU 2017 1679), del 27 giu. 2017 (RU 2017
-3635), dell’8 ago. 2017 (RU 2017 3969), del 28 nov. 2017 (RU 2017 6511), del 27 nov.
-2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1), del 3 ott. 2018 (RU 2018 3317), del
-29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU 2019 347), del 14 feb. 2019 (RU
-2019 617), del 27 feb. 2019 (RU 2019 763), del 27 mar. 2019 (RU 2019 1049), del 2 apr.
-2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del 1° lug. 2019 (RU 2019
-2017), del 25 lug. 2019 (RU 2019 2271), del 29 lug. 2019 (RU 2019 2375), del 22 ago.
-2019 (RU 2019 2631), del 31 ott. 2019 (RU 2019 3301), del 12 nov. 2019 (RU 2019
-3535), del 14 nov. 2019 (RU 2019 3537), del 18 nov. 2019 (RU 2019 3689) e del 19 dic.
-2019, in vigore dal 21 dic. 2109 (RU 2019 4727).
+3635), dell’8 ago. 2017 (RU 2017 3969), del 28 nov. 2017 (RU 2017 6511), del
+27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1), del 3 ott. 2018 (RU 2018
+3317), del 29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU 2019 347), del
+14 feb. 2019 (RU 2019 617), del 27 feb. 2019 (RU 2019 763), del 27 mar. 2019 (RU 2019
+1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
+22 ago. 2019 (RU 2019 2631), del 31 ott. 2019 (RU 2019 3301), del 12 nov. 2019 (RU
+2019 3535), del 14 nov. 2019 (RU 2019 3537), del 18 nov. 2019 (RU 2019 3689), del
+19 dic. 2019 (RU 2019 4727) e del 23 dic. 2019, in vigore dal 25 dic. 2109 (RU 2019
+5019).
 
 4
 
@@ -577,8 +577,8 @@ che definisce le condizioni sanitarie e di polizia sanitaria nonché i
 modelli dei certificati per le importazioni da paesi terzi di prodotti
 a base di carne e stomaci, vesciche e intestini trattati destinati
 al consumo umano e abroga la decisione 2005/432/CE, GU L 312
-del 30.11.2007, pag. 49; modificata da ultimo dalla decisione
-di esecuzione (UE) 2019/1095, GU L 173 del 27.6.2019, pag. 93.
+del 30.11.2007, pag. 49; modificata da ultimo dal regolamento (UE)
+2019/2124, GU L 321 del 12.12.2019, pag. 73.
 
 46. Decisione
 2008/636/CE
@@ -613,8 +613,8 @@ dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori,
 zone o compartimenti da cui sono consentiti le importazioni e il
 transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
-23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2019/1872, GU L 289 dell’8.11.2019, pag. 47.
+23.8.2008, pag. 1; modificato da ultimo dal regolamento (UE)
+2019/2124, GU L 321 del 12.12.2019, pag. 73.
 50. Decisione
 2008/866/CE
 
@@ -639,24 +639,24 @@ n. 1251/2008
 2006/88/CE per quanto riguarda le condizioni e le certificazioni
 necessarie per l’immissione sul mercato e l’importazione nella
 Comunità di animali d’acquacoltura e i relativi prodotti e che
-stabilisce un elenco di specie vettrici, GU L 337 del 16.12.2008, pag.
-41; modificato da ultimo dal regolamento di esecuzione 2016/1096,
-GU L 182 del 7.7.2016, pag. 28.
+stabilisce un elenco di specie vettrici, GU L 337 del 16.12.2008,
+pag. 41; modificato da ultimo dal regolamento (UE) 2019/2124,
+GU L 321 del 12.12.2019, pag. 73.
 53. Regolamento (CE) Regolamento (CE) n. 1252/2008 della Commissione, del 12 dicembre
 n. 1252/2008
 2008, che deroga al regolamento (CE) n. 1251/2008 e sospende le
 importazioni dalla Malaysia nella Comunità delle partite di alcuni
 animali d’acquacoltura, versione della GU L 337 del 16.12.2008,
 pag. 76.
-54. Regolamento (CE) Regolamento (CE) n. 119/2009 della Commissione, del 9 febbraio
+54. Regolamento (CE) Regolamento (CE) n. 119/2009 della Commissione, del
 n. 119/2009
-2009, che stabilisce un elenco di paesi terzi, o di parti di essi, nonché i
-requisiti di certificazione veterinaria ai fini dell’importazione nella
-Comunità, o del transito sul suo territorio, della carne dei leporidi
-selvatici, di alcuni mammiferi terrestri selvatici e dei conigli
-d’allevamento, GU L 39 del 10.2.2009, pag. 12; modificato da ultimo
-dal regolamento di esecuzione (UE) n. 191/2013, GU L 62 del
-6.3.2013, pag. 22.
+9 febbraio 2009, che stabilisce un elenco di paesi terzi, o di parti
+di essi, nonché i requisiti di certificazione veterinaria ai fini
+dell’importazione nella Comunità, o del transito sul suo territorio,
+della carne dei leporidi selvatici, di alcuni mammiferi terrestri
+selvatici e dei conigli d’allevamento, GU L 39 del 10.2.2009, pag. 12;
+modificato da ultimo dal regolamento (UE) 2019/2124, GU L 321
+del 12.12.2019, pag. 73.
 55. Regolamento (CE) Regolamento (CE) n. 1069/2009 del Parlamento europeo e del
 n. 1069/2009
 Consiglio, del 21 ottobre 2009, recante norme sanitarie relative
@@ -703,13 +703,13 @@ n. 206/2010
 parti autorizzati a introdurre nell’Unione europea determinati animali
 e carni fresche e che definisce le condizioni di certificazione
 veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
-regolamento di esecuzione (UE) 2019/1162, GU L 182 dell’8.7.2019,
-pag. 1.
+regolamento (UE) 2019/2124, GU L 321 del 12.12.2019, pag. 73.
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
 crudo e prodotti a base di latte destinati al consumo umano, GU L 175
-del 10.7.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2019/366, GU L 65 del 6.3.2019, pag. 1.
+del 10.7.2010, pag. 1; modificato da ultimo dal regolamento (UE)
+2019/2124, GU L 321 del 12.12.2019, pag. 73.
 61. Decisione
 2010/381/UE
 
@@ -736,8 +736,8 @@ recante norme sanitarie relative ai sottoprodotti di origine animale e
 ai prodotti derivati non destinati al consumo umano, e della direttiva
 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli
 non sottoposti a controlli veterinari alla frontiera, GU L 54 del
-26.2.2011, pag. 1, modificato da ultimo dal regolamento di esecuzione
-(UE) 2019/1177, GU L 185 dell’11.7.2019, pag. 26.
+26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
+2019/2124, GU L 321 del 12.12.2019, pag. 73.
 
 10
 
@@ -769,13 +769,13 @@ Decisione di esecuzione 2011/630/UE della Commissione, del
 animali della specie bovina, GU L 247 del 24.9.2011, pag. 32; modificata da ultimo dalla decisione di esecuzione (UE) 2015/569, GU L 93
 del 9.4.2015, pag. 72.
 
-67. Regolamento (UE) Regolamento (UE) n. 28/2012 della Commissione, dell’11 gennaio
+67. Regolamento (UE) Regolamento (UE) n. 28/2012 della Commissione,
 n. 28/2012
-2012, che fissa requisiti per importare nell’Unione e per consentire il
-transito attraverso di essa di alcuni prodotti composti e che modifica la
-decisione 2007/275/CE nonché il regolamento (CE) n. 1162/2009,
-GU L 12 del 14.1.2012, pag. 1; modificato da ultimo dal regolamento
-di esecuzione (UE) 2017/731, GU L 108 del 26.4.2017, pag. 7.
+dell’11 gennaio 2012, che fissa requisiti per importare nell’Unione e
+per consentire il transito attraverso di essa di alcuni prodotti composti
+e che modifica la decisione 2007/275/CE nonché il regolamento (CE)
+n. 1162/2009, GU L 12 del 14.1.2012, pag. 1; modificato da ultimo
+dal regolamento (UE) 2019/2124, GU L 321 del 12.12.2019, pag. 73.
 68. Decisione di
 esecuzione
 2012/137/UE
@@ -881,15 +881,15 @@ del 25.10.2019, pag. 140.
 esecuzione
 (UE) 2016/759
 
-Regolamento di esecuzione (UE) 2016/759 della Commissione,
-del 28 aprile 2016, relativo alla definizione di elenchi di paesi terzi,
-parti di paesi terzi e territori dai quali gli Stati membri autorizzano
+Regolamento di esecuzione (UE) 2016/759 della Commissione, del
+28 aprile 2016, relativo alla definizione di elenchi di paesi terzi, parti
+di paesi terzi e territori dai quali gli Stati membri autorizzano
 l’introduzione nell’Unione di determinati prodotti di origine animale
-destinati al consumo umano e alla determinazione delle specifiche
-dei certificati, recante modifica del regolamento (CE) n. 2074/2005 e
+destinati al consumo umano e alla determinazione delle specifiche dei
+certificati, recante modifica del regolamento (CE) n. 2074/2005 e
 abrogazione della decisione 2003/812/CE, GU L 126 del 14.5.2016,
-pag. 13; modificato da ultimo dal regolamento di esecuzione (UE)
-2019/628, GU L 131 del 17.5.2019, pag. 101.
+pag. 13; modificato da ultimo dal regolamento (UE) 2019/2124,
+GU L 321 del 12.12.2019, pag. 73.
 
 83. Regolamento (UE) Regolamento (UE) 2017/185 della Commissione, del 2 febbraio 2017,
 2017/185

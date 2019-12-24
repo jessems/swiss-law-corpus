@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191221-de-pdf-a.pdf"
+version: "2019-12-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191225-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 21. Dezember 2019)
+vom 18. November 2015 (Stand am 25. Dezember 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -238,19 +238,18 @@ Richtlinie
 5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016
-(AS 2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697),
-vom 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom
-27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 28. Nov. 2017
-(AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
-vom 3. Okt. 2018 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom
-21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019
-(AS 2019 763), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087),
-vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017), vom 25. Juli 2019
-(AS 2019 2271), vom 29. Juli 2019 (AS 2019 2375), vom 22. Aug. 2019 (AS 2019 2631),
-vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom
-14. Nov. 2019 (AS 2019 3537), vom 18. Nov. 2019 (AS 2019 3689) und vom
-19. Dez. 2019, in Kraft seit 21. Dez. 2019 (AS 2019 4727).
+14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016 (AS
+2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom
+30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017
+(AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 28. Nov. 2017 (AS 2017 6511),
+vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 3. Okt. 2018
+(AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347),
+vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom 27. März
+2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni 2019 (AS 2019
+1955), vom 22. Aug. 2019 (AS 2019 2631), vom 31. Okt. 2019 (AS 2019 3301), vom 12.
+Nov. 2019 (AS 2019 3535), vom 14. Nov. 2019 (AS 2019 3537), vom 18. Nov. 2019 (AS
+2019 3689), vom 19. Dez. 2019 (AS 2019 4727) und vom 23. Dez. 2019, in Kraft seit 25.
+Dez. 2019 (AS 2019 5019).
 
 4
 
@@ -606,8 +605,8 @@ der Musterveterinärbescheinigungen für die Einfuhr bestimmter
 Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für
 den menschlichen Verzehr aus Drittländern sowie zur Aufhebung
 der Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1095,
-ABl. L 173 vom 27.6.2019, S. 93.
+zuletzt geändert durch Verordnung (EU) 2019/2124, ABl. L 321 vom
+12.12.2019, S. 73.
 
 46. Entscheidung
 2008/636/EG
@@ -634,8 +633,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Durchführungsverordnung (EU) 2019/1872,
-ABl. L 289 vom 8.11.2019, S. 47.
+geändert durch Verordnung (EU) 2019/2124, ABl. L 321 vom
+12.12.2019, S. 73.
 
 50. Entscheidung
 2008/866/EG
@@ -662,8 +661,8 @@ Verordnung (EG) Nr. 1251/2008 der Kommission vom
 Rates hinsichtlich der Bedingungen und Bescheinigungsvorschriften
 für das Inverkehrbringen und die Einfuhr in die Gemeinschaft von
 Tieren in Aquakultur und Aquakulturerzeugnissen sowie zur Festlegung einer Liste von Überträgerarten, ABl. L 337 vom 16.12.2008,
-S. 41; zuletzt geändert durch Durchführungsverordnung (EU)
-2016/1096, ABl. L 182 vom 7.7.2016, S. 28.
+S. 41; zuletzt geändert durch Verordnung (EU) 2019/2124, ABl. L 321
+vom 12.12.2019, S. 73.
 
 53. Verordnung (EG)
 Nr. 1252/2008
@@ -692,9 +691,9 @@ Verordnung (EG) Nr. 119/2009 der Kommission vom 9. Februar 2009
 zur Erstellung einer Liste von Drittländern und Teilen von Drittländern für die Einfuhr von Fleisch von wildlebenden Hasenartigen,
 bestimmten wildlebenden Landsäugetieren und Nutzkaninchen in die
 Gemeinschaft und für die Durchfuhr derartigen Fleisches durch die
-Gemeinschaft sowie zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 39 vom 10.2.2009, S. 12; geändert durch
-Durchführungsverordnung (EU) Nr. 191/2013, ABl. L 62 vom
-6.3.2013, S. 22.
+Gemeinschaft sowie zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 39 vom 10.2.2009, S. 12; zuletzt geändert
+durch Verordnung (EU) 2019/2124, ABl. L 321 vom 12.12.2019,
+S. 73.
 
 55. Verordnung (EG)
 Nr. 1069/2009
@@ -733,8 +732,8 @@ zur Erstellung von Listen der Drittländer, Gebiete und Teile davon,
 aus denen das Verbringen bestimmter Tiere und bestimmten frischen
 Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
-20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) 2019/1162, ABl. L 182 vom 8.7.2019, S. 1.
+20.3.2010, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2124,
+ABl. L 321 vom 12.12.2019, S. 73.
 
 60. Verordnung (EU)
 Nr. 605/2010
@@ -743,8 +742,8 @@ Verordnung (EU) Nr. 605/2010 der Kommission vom 2. Juli 2010 zur
 Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
 für das Verbringen von Milcherzeugnissen und Rohmilch zum
 menschlichen Verzehr in die Europäische Union, ABl. L 175 vom
-10.7.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) 2019/366, ABl. L 65 vom 6.3.2019, S. 1.
+10.7.2010, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2124,
+ABl. L 321 vom 12.12.2019, S. 73.
 
 61. Beschluss
 2010/381/EU
@@ -785,8 +784,7 @@ Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften
 tierische Nebenprodukte sowie zur Durchführung der Richtlinie
 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
 Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
-Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2019/1177, ABl. L 185 vom 11.7.2019,
-S. 26.
+Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2124, ABl. L 321 vom 12.12.2019, S. 73.
 
 65. Beschluss
 2011/163/EU
@@ -812,8 +810,8 @@ Verordnung (EU) Nr. 28/2012 der Kommission vom 11. Januar 2012
 mit Bescheinigungsanforderungen für die Einfuhr in und die Durchfuhr durch die Europäische Union bestimmter zusammengesetzter
 Erzeugnisse und zur Änderung der Entscheidung 2007/275/EG und
 der Verordnung (EG) Nr. 1162/2009, ABl. L 12 vom 14.1.2012, S. 1;
-zuletzt geändert durch Durchführungsverordnung(EU) 2017/731,
-ABl. L 108 vom 26.4.2017, S. 7.
+zuletzt geändert durch Verordnung (EU) 2019/2124, ABl. L 321 vom
+12.12.2019, S. 73.
 
 68. Durchführungsbeschluss
 2012/137/EU
@@ -830,17 +828,6 @@ Einfuhr bestimmter Vogelarten in die Union sowie der dafür geltenden
 Quarantänebedingungen, Fassung gemäss ABl. L 47 vom 20.2.2013,
 S. 1.
 
-11
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 70. Durchführungsverordnung (EU)
 Nr. 577/2013
 
@@ -852,6 +839,17 @@ und Sprache der Erklärungen zur Bestätigung der Einhaltung bestimmter Bedingun
 Europäischen Parlaments und des Rates, ABl. L 178 vom 28.6.2013,
 S. 109; zuletzt geändert durch Durchführungsverordnung
 (EU) 2019/1293, ABl. L 204 vom 2.8.2019, S. 3.
+
+11
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 71. Durchführungsverordnung (EU)
 Nr. 743/2013
@@ -891,8 +889,6 @@ Neuseeland in die Union sowie zur Aufhebung der Entscheidung
 81. Durchführungsverordnung (EU)
 2016/6
 
-12
-
 Durchführungsverordnung (EU) 2016/6 der Kommission vom
 5. Januar 2016 mit besonderen Bedingungen für die Einfuhr von
 Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
@@ -900,6 +896,27 @@ nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
 der Durchführungsverordnung (EU) Nr. 322/2014, ABl. L 3 vom
 6.1.2016, S. 5; zuletzt geändert durch Durchführungsverordnung
 (EU) 2019/1787, ABl. L 272 vom 25.10.2019, S. 140.
+
+82. Durchführungsverordnung (EU)
+2016/759
+
+Durchführungsverordnung (EU) 2016/759 der Kommission vom
+28. April 2016 zur Erstellung der Listen der Drittländer, Teile von
+Drittländern und Gebiete, aus denen die Mitgliedstaaten die Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den menschlichen Verzehr in die Union zulassen, zur Festlegung der Bescheinigungsanforderungen, zur Änderung der Verordnung (EG) Nr.
+2074/2005 und zur Aufhebung der Entscheidung 2003/812/EG,
+ABl. L 126 vom 14.5.2016, S. 13; zuletzt geändert durch Verordnung
+(EU) 2019/2124, ABl. L 321 vom 12.12.2019, S. 73.
+
+83. Verordnung (EU)
+2017/185
+
+Verordnung (EU) 2017/185 der Kommission vom 2. Februar 2017
+zur Festlegung von Übergangsmassnahmen für die Anwendung
+gewisser Bestimmungen der Verordnungen (EG) Nr. 853/2004 und
+(EG) Nr. 854/2004 des Europäischen Parlaments und des Rates,
+Fassung gemäss ABl. L 29 vom 3.2.2017, S. 21.
+
+12
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
@@ -910,27 +927,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-82. Durchführungsverordnung (EU)
-2016/759
-
-Durchführungsverordnung (EU) 2016/759 der Kommission
-vom 28. April 2016 zur Erstellung der Listen der Drittländer, Teile
-von Drittländern und Gebiete, aus denen die Mitgliedstaaten die
-Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den
-menschlichen Verzehr in die Union zulassen, zur Festlegung der
-Bescheinigungsanforderungen, zur Änderung der Verordnung (EG)
-Nr. 2074/2005 und zur Aufhebung der Entscheidung 2003/812/EG,
-ABl. L 126 vom 14.5.2016, S. 13; zuletzt geändert durch Durchführungsverordnung (EU) 2019/628, ABl. L 131 vom 17.5.2019, S. 101.
-
-83. Verordnung (EU)
-2017/185
-
-Verordnung (EU) 2017/185 der Kommission vom 2. Februar 2017
-zur Festlegung von Übergangsmassnahmen für die Anwendung
-gewisser Bestimmungen der Verordnungen (EG) Nr. 853/2004 und
-(EG) Nr. 854/2004 des Europäischen Parlaments und des Rates,
-Fassung gemäss ABl. L 29 vom 3.2.2017, S. 21.
 
 84. Durchführungsbeschluss (EU)
 2017/675
@@ -980,17 +976,6 @@ Hunden, Katzen und Frettchen in die Union zugelassenen Gebiete und
 Drittländer sowie der Mustertiergesundheitsbescheinigung für eine
 solche Einfuhr, Fassung gemäss ABl. L 48 vom 20.2.2019, S. 41.
 
-13
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 90. Verordnung (EU)
 2019/759
 
@@ -1009,6 +994,18 @@ Schweinen mit Ursprung in der Republik Serbien nach Auftreten der
 Afrikanischen Schweinepest in diesem Land und zur Änderung des
 Durchführungsbeschlusses 2013/426/EU, Fassung gemäss
 ABl. L 216I vom 20.8.2019, S. 1.
+
+13
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
+
 92. Delegierte
 Verordnung (EU)
 2019/625
