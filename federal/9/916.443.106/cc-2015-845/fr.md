@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191221/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191221-fr-pdf-a.pdf"
+version: "2019-12-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20191225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20191225-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 21 décembre 2019)
+du 18 novembre 2015 (Etat le 25 décembre 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -254,10 +254,10 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347), du
 14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 27 mars 2019
 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019 (RO 2019 1955), du
-1er juil. 2019 (RO 2019 2017), du 25 juil. 2019 (RO 2019 2271), du 29 juil. 2019
-(RO 2019 2375), du 22 août 2019 (RO 2019 2631), du 31 oct. 2019 (RO 2019 3301), du
-12 nov. 2019 (RO 2019 3535), du 14 nov. 2019 (RO 2019 3537), du 18 nov. 2019
-(RO 2019 3689) et du 19 déc. 2019, en vigueur depuis le 21 déc. 2019 (RO 2019 4727).
+22 août 2019 (RO 2019 2631), du 31 oct. 2019 (RO 2019 3301), du 12 nov. 2019
+(RO 2019 3535), du 14 nov. 2019 (RO 2019 3537), du 18 nov. 2019 (RO 2019 3689), du
+19 déc. 2019 (RO 2019 4727) et du 23 déc. 2019, en vigueur depuis le 25 déc. 2019
+(RO 2019 5019).
 
 4
 
@@ -610,8 +610,8 @@ les modèles de certificats pour l’importation de certains produits à
 base de viande et d’estomacs, vessies et boyaux traités destinés à
 la consommation humaine en provenance de pays tiers, et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée
-en dernier lieu par la décision d’exécution (UE) 2019/1095, JO L 173
-du 27.6.2019, p. 93.
+en dernier lieu par le règlement (UE) 2019/2124, JO L 321 du
+12.12.2019, p. 73
 
 46. Décision
 2008/636/CE
@@ -635,8 +635,8 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
-23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2019/1872, JO L 289 du 8.11.2019, p. 47.
+23.8.2008, p. 1; modifié en dernier lieu par le règlement (UE)
+2019/2124, JO L 321 du 12.12.2019, p. 73
 
 50. Décision
 2008/866/CE
@@ -663,8 +663,8 @@ Règlement (CE) no 1251/2008 de la Commission du
 Conseil en ce qui concerne les conditions et les exigences de certification applicables à la mise sur le marché et à l’importation dans la
 Communauté d’animaux d’aquaculture et de produits issus de ces
 animaux et établissant une liste des espèces vectrices, JO L 337 du
-16.12.2008, p. 41; modifié en dernier lieu par le règlement
-d’exécution (UE) 2016/1096, JO L 182 du 7.7.2016, p. 28.
+16.12.2008, p. 41; modifié en dernier lieu par le règlement (UE)
+2019/2124, JO L 321 du 12.12.2019, p. 73
 
 53. Règlement (CE)
 no 1252/2008
@@ -691,8 +691,7 @@ Règlement (CE) no 119/2009 de la Commission du 9 février 2009
 l’importation dans la Communauté ou le transit par celle-ci de viandes
 de léporidés sauvages, de certains mammifères terrestres sauvages et
 de lapins d’élevage, ainsi que les exigences applicables à la certification vétérinaire, JO L 39 du 10.2.2009, p. 12; modifié en dernier lieu
-par le règlement d’exécution (UE) no 191/2013, JO L 62 du 6.3.2013,
-p. 22.
+par le règlement (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73
 
 55. Règlement (CE)
 no 1069/2009
@@ -733,7 +732,7 @@ ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par
-le règlement d’exécution (UE) 2019/1162, JO L 182 du 8.7.2019, p. 1.
+le règlement (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73
 
 60. Règlement (UE)
 no 605/2010
@@ -743,8 +742,8 @@ arrêtant les conditions sanitaires et de police sanitaire ainsi que les
 exigences en matière de certification vétérinaire pour l’introduction
 dans l’Union européenne de lait cru et de produits laitiers destinés
 à la consommation humaine, JO L 175 du 10.7.2010, p. 1; modifié
-en dernier lieu par le règlement d’exécution (UE) 2019/366, JO L 65
-du 6.3.2019, p. 1.
+en dernier lieu par le règlement (UE) 2019/2124, JO L 321 du
+12.12.2019, p. 73
 
 61. Décision
 2010/381/UE
@@ -780,13 +779,13 @@ p. 29.
 no 142/2011
 
 Règlement (UE) no 142/2011 de la Commission du 25 février 2011
-portant application du règlement (CE) n 1069/2009 du Parlement
+portant application du règlement (CE) no 1069/2009 du Parlement
 européen et du Conseil établissant des règles sanitaires applicables aux
 sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
-règlement d’exécution (UE) 2019/1177, JO L 185 du 11.7.2019, p. 26.
+règlement (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73.
 
 65. Décision
 2011/163/UE
@@ -813,7 +812,7 @@ Règlement (UE) no 28/2012 de la Commission du 11 janvier 2012
 fixant les exigences de certification applicables à certains produits
 composés importés dans l’Union ou transitant par celle-ci, et modifiant la décision 2007/275/CE et le règlement (CE) no 1162/2009,
 JO L 12 du 14.1.2012, p. 1; modifié en dernier lieu par le règlement
-d’exécution (UE) 2017/731, JO L 108 du 26.4.2017, p. 7.
+Délégué (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73
 
 68. Décision
 d’exécution
@@ -926,8 +925,8 @@ autoriser l’introduction dans l’Union de certains produits d’origine
 animale destinés à la consommation humaine, fixant les exigences en
 matière de certification, modifiant le règlement (CE) no 2074/2005 et
 abrogeant la décision 2003/812/CE, JO L 126 du 14.5.2016, p. 13;
-modifié en dernier lieu par le règlement d’exécution (UE) 2019/628,
-JO L 131 du 17.5.2019, p. 101
+modifié en dernier lieu par le règlement (UE) 2019/2124, JO L 321 du
+12.12.2019, p. 73
 
 83. Règlement (UE)
 2017/185
