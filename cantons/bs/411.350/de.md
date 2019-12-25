@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.350"
 title: "Verordnung für die Schulleitungen der Volksschulen"
 lang: "de"
-version: "2017-11-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.350/versions/4285/show_as_json"
+version: "2019-12-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.350/versions/4739/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4701"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung für die Schulleitungen der Volksschulen
 
-Vom 26. Juni 2012 (Stand 23. November 2017)
+Vom 26. Juni 2012 (Stand 26. Dezember 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -233,15 +233,17 @@ beschliesst:
 
 # VI. Anstellung der Mitglieder der Schulleitung
 
-###### § 17 Ausbildungsvoraussetzungen
+###### § 17 Anstellungsvoraussetzungen \*
 
-<sup>1</sup> Voraussetzung für die Anstellung als Schulleitungsmitglied sind die folgenden Anforderungen:
+<sup>1</sup> Die Anstellung als Schulleitungsmitglied setzt voraus: \*
 
-- a) eine Lehrberechtigung;
-- b) Unterrichtserfahrung;
-- c) eine anerkannte Schulleitungsausbildung.
+- a) \* eine Lehrberechtigung sowie Unterrichtserfahrung oder eine gleichwertige Ausbildung in einem ausserschulischen, pädagogischen Bereich sowie Berufserfahrung;
+- b) \* eine anerkannte Schulleitungsausbildung;
+- c) \* Schulleitungsmitglieder, die eine gleichwertige Führungsausbildung absolviert haben, können von einzelnen Modulen der Schulleitungsausbildung dispensiert werden.
 
-<sup>2</sup> Die Schulleitungsausbildung kann auch unmittelbar nach der Anstellung erworben werden.
+<sup>2</sup> Die Ausbildung gemäss Abs. 1 lit. b kann auch unmittelbar nach der Anstellung erworben werden. \*
+
+<sup>3</sup> In jeder Schulleitung muss mindestens eine Person über eine Lehrberechtigung und Unterrichtserfahrung verfügen. \*
 
 ###### § 18 Anstellung
 
@@ -259,7 +261,7 @@ beschliesst:
 
 ###### § 21 Weiterbeschäftigung als Lehrperson
 
-<sup>1</sup> Schulleitungsmitglieder haben nach Aufgabe der Schulleitungstätigkeit Anspruch auf Weiterbeschäftigung als Lehrperson.
+<sup>1</sup> Schulleitungsmitglieder haben nach Aufgabe der Schulleitungstätigkeit Anspruch auf Weiterbeschäftigung als Lehrperson, sofern sie über eine Lehrberechtigung sowie Unterrichtserfahrung verfügen. \*
 
 # VII. Zusammenarbeit mit anderen Stellen
 
@@ -353,6 +355,14 @@ KB 30.06.2012
 | 14.11.2017 | 23.11.2017 | § 23 Abs. 1 | geändert | KB 18.11.2017 |
 | 14.11.2017 | 23.11.2017 | § 23 Abs. 2 | geändert | KB 18.11.2017 |
 | 14.11.2017 | 23.11.2017 | § 23 Abs. 3 | geändert | KB 18.11.2017 |
+| 17.12.2019 | 26.12.2019 | § 17 | Titel geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 17 Abs. 1 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 17 Abs. 1, lit. a) | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 17 Abs. 1, lit. b) | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 17 Abs. 1, lit. c) | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 17 Abs. 2 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 17 Abs. 3 | eingefügt | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 21 Abs. 1 | geändert | KB 21.12.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -406,6 +416,14 @@ KB 30.06.2012
 | § 16 Abs. 2, lit. n) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
 | § 16 Abs. 2, lit. p) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
 | § 16 Abs. 2, lit. q<sup>bis</sup>) | 14.11.2017 | 23.11.2017 | eingefügt | KB 18.11.2017 |
+| § 17 | 17.12.2019 | 26.12.2019 | Titel geändert | KB 21.12.2019 |
+| § 17 Abs. 1 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 17 Abs. 1, lit. a) | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 17 Abs. 1, lit. b) | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 17 Abs. 1, lit. c) | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 17 Abs. 2 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 17 Abs. 3 | 17.12.2019 | 26.12.2019 | eingefügt | KB 21.12.2019 |
+| § 21 Abs. 1 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 22 Abs. 1<sup>bis</sup> | 14.11.2017 | 23.11.2017 | eingefügt | KB 18.11.2017 |
 | § 22 Abs. 2 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
 | § 22 Abs. 3 | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
