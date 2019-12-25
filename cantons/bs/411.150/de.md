@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.150"
 title: "Verordnung betreffend die Tätigkeit der Schulräte der Volksschulen"
 lang: "de"
-version: "2013-08-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.150/versions/2588/show_as_json"
+version: "2019-12-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.150/versions/4740/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4712"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Tätigkeit der Schulräte der Volksschulen
 
-Vom 23. Dezember 2008 (Stand 12. August 2013)
+Vom 23. Dezember 2008 (Stand 26. Dezember 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3 Aufgaben des Schulrats
 
-<sup>1</sup> Der Schulrat vermittelt bei die Schule betreffenden Problemen und Konflikten zwischen schulinternen und/oder schulexternen Personen und Organisationen. \*
+<sup>1</sup> Der Schulrat vermittelt bei die Schule betreffenden Konflikten zwischen schulinternen und/oder schulexternen Personen und Organisationen. \*
 
 <sup>2</sup> Der engere Schulrat, bestehend aus der Präsidentin bzw. dem Präsidenten und den schulexternen Mitgliedern, hat zudem folgende Aufgaben und Befugnisse:
 
@@ -53,24 +53,26 @@ beschliesst:
 
 <sup>3</sup> Bei den Geschäften nach Abs. 2 haben die schulinternen Mitglieder beratende Stimme.
 
-###### § 4
+###### § 4 Vermittlungsverfahren \*
 
-<sup>1</sup> Betroffene Personen und Organisationen können bei die Schule betreffenden Problemen den Gesamtschulrat um Vermittlung ersuchen. \*
+<sup>1</sup> Betroffene Personen und Organisationen können bei die Schule betreffenden Konflikten die Präsidentin oder den Präsidenten um Vermittlung ersuchen. \*
 
 <sup>2</sup> Um Vermittlung ersuchen können
 
 - a) \* schulinterne und schulexterne Personen wie Schülerinnen und Schüler, Lehr- und Fachpersonen, Mitglieder der Schulleitung, Erziehungsberechtigte, Anwohnerinnen und Anwohner;
-- b) \* Organisationen, welche die betroffenen Personen oder deren Interessen vertreten, wie das Schülerinnen- und Schülerparlament, die Schulkonferenz, der Elternrat oder der Quartierverein.
+- b) \* Organisationen, welche die betroffenen Personen oder deren Interessen vertreten, wie der Schülerinnen- und Schülerrat, die Schulkonferenz, der Elternrat oder der Quartierverein.
 
 <sup>3</sup> Um eine Vermittlung kann ersucht werden, wenn die betroffenen Personen oder Organisationen zuvor erfolglos direkt eine Lösung gesucht haben.
 
 <sup>4</sup> Um eine Vermittlung kann nur ersucht werden, wenn alle Betroffenen und die Schulleitung mit der Vermittlung einverstanden sind.
 
-<sup>5</sup> Im Ersuchen ist der Sachverhalt zu schildern und darzulegen, zwischen welchen Personen und/oder Organisationen vermittelt werden soll.
+<sup>5</sup> Im Ersuchen ist der Sachverhalt zu schildern und darzulegen, zwischen welchen Personen und/oder Organisationen vermittelt werden soll. Das Ersuchen kann mit einem Vorschlag ergänzt werden, wer mit der Vermittlung betraut werden soll. \*
 
-<sup>6</sup> Die Präsidentin bzw. der Präsident lädt alle Betroffenen zur nächsten Schulratssitzung ein. Sie können von einer Person ihres Vertrauens begleitet werden.
+<sup>5<sup>bis</sup></sup> Die Präsidentin oder der Präsident kann selbst vermitteln oder den Gesamtschulrat, einen Ausschuss oder ein einzelnes Mitglied mit der Vermittlung betrauen. \*
 
-<sup>7</sup> Der Schulrat versucht, eine für alle Parteien zufriedenstellende Lösung zu finden. Gelingt keine Einigung, gibt er eine Empfehlung zur Lösung ab.
+<sup>6</sup> Das Vermittlungsorgan lädt alle Betroffenen zu einer Besprechung ein. Sie können von einer Person ihres Vertrauens begleitet werden. \*
+
+<sup>7</sup> Das Vermittlungsorgan versucht, eine für alle Parteien zufriedenstellende Lösung zu finden. Gelingt keine Einigung, gibt es eine Empfehlung zur Lösung ab. \*
 
 ###### § 5 Aufgaben der Präsidentin bzw. des Präsidenten
 
@@ -83,11 +85,11 @@ beschliesst:
 
 ###### § 6 Aufgaben der Präsidentin bzw. des Präsidenten und der einzelnen schulexternen Mitglieder des Schulrats
 
-<sup>1</sup> Die Präsidentin bzw. der Präsident und die schulexternen Mitglieder des Schulrats nehmen regelmässig am Unterricht, an Elternabenden, Schulkonferenzen und anderen Schulanlässen teil und verschaffen sich dadurch einen Einblick in die Arbeit der Schule. \*
+<sup>1</sup> Die Präsidentin bzw. der Präsident und die schulexternen Mitglieder des Schulrats nehmen regelmässig am Unterricht, an Elternveranstaltungen, Schulkonferenzen und anderen Schulanlässen teil und verschaffen sich dadurch einen Einblick in die Arbeit der Schule. \*
 
 <sup>2</sup> Sie kündigen in der Regel die Unterrichtsbesuche vorher an.
 
-<sup>3</sup> Rückmeldungen zu ihren Eindrücken richten sie an die Lehrperson und die Schulleitung.
+<sup>3</sup> Rückmeldungen zu ihren Eindrücken richten sie an die Lehr- und/oder Fachperson und die Schulleitung. \*
 
 ###### § 7 Anspruch auf Informationen
 
@@ -155,7 +157,7 @@ beschliesst:
 
 Die Präsidentin bzw. der Präsident muss eine schulexterne Person sein.
 
-<sup>2</sup> In Schulhäusern der Sekundarstufe I kann der Schulrat mit zwei Vertretungen der Schülerschaft aus zwei zusätzlichen schulinternen Mitgliedern bestehen. \*
+<sup>2</sup> In den Sekundarschulen kann der Schulrat mit zwei Vertretungen der Schülerschaft aus zwei zusätzlichen schulinternen Mitgliedern bestehen. \*
 
 <sup>3</sup> Die Amtsdauer beträgt vier Jahre. Scheidet ein Mitglied vorzeitig aus, wird ein Ersatz für den Rest der Amtsdauer gewählt. Bei der Vertretung der Lehr- und Fachpersonen rückt die Ersatzvertretung nach. \*
 
@@ -189,9 +191,9 @@ Die Präsidentin bzw. der Präsident muss eine schulexterne Person sein.
 
 <sup>1</sup> Die Schulleitung bestimmt die Vertretung der Schulleitung.
 
-<sup>2</sup> Die Schulkonferenz wählt die Vertretung und Ersatzvertretung der Lehr- und Fachpersonen. Die Wahlen sind geheim. Gewählt ist jeweils die Kandidatin oder der Kandidat, der am meisten Stimmen auf sich vereinigt (relatives Mehr). Nach einer vollständig geleisteten Amtsperiode ist die bisherige Vertretung für die unmittelbar darauf folgende Amtsperiode nicht wieder wählbar. \*
+<sup>2</sup> Die Schulkonferenz wählt die Vertretung und Ersatzvertretung der Lehr- und Fachpersonen. Gewählt ist jeweils die Kandidatin oder der Kandidat, die oder der am meisten Stimmen auf sich vereinigt (relatives Mehr). \*
 
-<sup>3</sup> Die Schülerschaft einer Schule der Sekundarstufe I (Orientierungs- und Weiterbildungsschule), wenn vorhanden das Schülerinnen- und Schülerparlament, kann zwei Vertretungen aus ihrem Kreis wählen. \*
+<sup>3</sup> Die Schülerschaft einer Sekundarschule, wenn vorhanden der Schülerinnen- und Schülerrat, kann zwei Vertretungen aus ihrem Kreis wählen. \*
 
 ###### § 20 Entlassung und Nichtwiederwahl
 
@@ -260,6 +262,19 @@ KB 31.12.2008
 | 07.05.2013 | 12.08.2013 | § 18 Abs. 1, lit. a) | geändert | - |
 | 07.05.2013 | 12.08.2013 | § 19 Abs. 2 | geändert | - |
 | 07.05.2013 | 12.08.2013 | § 21 Abs. 3 | geändert | - |
+| 17.12.2019 | 26.12.2019 | § 3 Abs. 1 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 4 | Titel geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 4 Abs. 1 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 4 Abs. 2, lit. b) | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 4 Abs. 5 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 4 Abs. 5<sup>bis</sup> | eingefügt | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 4 Abs. 6 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 4 Abs. 7 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 6 Abs. 1 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 6 Abs. 3 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 16 Abs. 2 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 19 Abs. 2 | geändert | KB 21.12.2019 |
+| 17.12.2019 | 26.12.2019 | § 19 Abs. 3 | geändert | KB 21.12.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -268,23 +283,36 @@ KB 31.12.2008
 | Erlass | 23.12.2008 | 10.08.2009 | Erstfassung | KB 31.12.2008 |
 | § 2 Abs. 1, lit. a) | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 3 Abs. 1 | 23.06.2009 | 10.08.2009 | geändert | - |
+| § 3 Abs. 1 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 3 Abs. 2, lit. a) | 23.06.2009 | 10.08.2009 | geändert | - |
 | § 3 Abs. 2, lit. e) | 23.06.2009 | 10.08.2009 | geändert | - |
+| § 4 | 17.12.2019 | 26.12.2019 | Titel geändert | KB 21.12.2019 |
 | § 4 Abs. 1 | 23.06.2009 | 10.08.2009 | geändert | - |
+| § 4 Abs. 1 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 4 Abs. 2, lit. a) | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 4 Abs. 2, lit. b) | 23.06.2009 | 10.08.2009 | geändert | - |
+| § 4 Abs. 2, lit. b) | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 4 Abs. 5 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 4 Abs. 5<sup>bis</sup> | 17.12.2019 | 26.12.2019 | eingefügt | KB 21.12.2019 |
+| § 4 Abs. 6 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 4 Abs. 7 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 6 Abs. 1 | 23.06.2009 | 10.08.2009 | geändert | - |
+| § 6 Abs. 1 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
+| § 6 Abs. 3 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 8 Abs. 3 | 07.05.2013 | 12.08.2013 | eingefügt | - |
 | § 10 Abs. 1 | 23.06.2009 | 10.08.2009 | geändert | - |
 | § 12 Abs. 3 | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 15 Abs. 1 | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 16 Abs. 1, lit. c) | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 16 Abs. 2 | 07.05.2013 | 12.08.2013 | geändert | - |
+| § 16 Abs. 2 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 16 Abs. 3 | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 16a | 07.05.2013 | 12.08.2013 | eingefügt | - |
 | § 18 Abs. 1, lit. a) | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 19 Abs. 2 | 07.05.2013 | 12.08.2013 | geändert | - |
+| § 19 Abs. 2 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 19 Abs. 3 | 23.06.2009 | 10.08.2009 | geändert | - |
+| § 19 Abs. 3 | 17.12.2019 | 26.12.2019 | geändert | KB 21.12.2019 |
 | § 21 Abs. 3 | 07.05.2013 | 12.08.2013 | geändert | - |
 | § 23 | 23.06.2009 | 10.08.2009 | Titel geändert | - |
 | § 23 Abs. 1 | 23.06.2009 | 10.08.2009 | geändert | - |
