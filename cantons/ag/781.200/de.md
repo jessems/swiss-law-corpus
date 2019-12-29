@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.200"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern"
 lang: "de"
-version: "2016-12-31"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/2293/show_as_json"
+version: "2019-12-30"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/2774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewäs
 
 (EG Umweltrecht, EG UWR)
 
-Vom 04.09.2007 (Stand 31.12.2016)
+Vom 04.09.2007 (Stand 30.12.2019)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -329,7 +329,8 @@ beschliesst:
 <sup>1</sup> Mit Busse bis Fr. 50'000.– wird bestraft, wer vorsätzlich oder fahrlässig
 
 - a) die Vorschriften dieses Gesetzes über die Entsorgung von Sonderabfällen aus Haushaltungen verletzt,
-- b) die Bewilligungspflicht für Abfallbehandlungsanlagen und für Bohrungen missachtet oder
+- b) \* die Bewilligungspflicht für Abfallbehandlungsanlagen und für Bohrungen missachtet,
+- b<sup>bis</sup>) \* Abfälle liegen lässt, wegwirft oder an Orten lagert, die dafür nicht zugelassen sind oder
 - c) in anderer Weise den nach diesem Gesetz erlassenen Verfügungen und Entscheiden zuwiderhandelt.
 
 <sup>2</sup> Die Strafbestimmungen des Bundes und der Gemeinden bleiben vorbehalten.
@@ -422,6 +423,8 @@ Schmid
 | 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. c) | geändert | 2016/7-03 |
 | 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. d) | eingefügt | 2016/7-03 |
 | 21.06.2016 | 31.12.2016 | § 42 Abs. 2 | eingefügt | 2016/7-03 |
+| 14.05.2019 | 30.12.2019 | § 38 Abs. 1, lit. b) | geändert | 2019/7-03 |
+| 14.05.2019 | 30.12.2019 | § 38 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2019/7-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -445,6 +448,8 @@ Schmid
 | § 30 Abs. 3, lit. b), 6. | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
 | § 30 Abs. 3, lit. c) | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
 | § 30 Abs. 3, lit. d) | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 38 Abs. 1, lit. b) | 14.05.2019 | 30.12.2019 | geändert | 2019/7-03 |
+| § 38 Abs. 1, lit. b<sup>bis</sup>) | 14.05.2019 | 30.12.2019 | eingefügt | 2019/7-03 |
 | § 39 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 39 Abs. 3 | 13.02.2012 | 29.10.2012 | eingefügt | 2012/6-06 |
 | § 42 Abs. 2 | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
