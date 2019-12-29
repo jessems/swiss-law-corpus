@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.200"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern"
 lang: "de"
-version: "2016-12-31"
-source: "https://www.lexfind.ch/tolv/5112/de"
+version: "2019-12-30"
+source: "https://www.lexfind.ch/tolv/237505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "pdf"
 ---
@@ -14,15 +14,13 @@ format: "pdf"
 Einführungsgesetz zur Bundesgesetzgebung über den
 Schutz von Umwelt und Gewässern (EG Umweltrecht, EG
 UWR)
-Vom 4. September 2007 (Stand 31. Dezember 2016)
+Vom 4. September 2007 (Stand 30. Dezember 2019)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz
-(Umweltschutzgesetz, USG) vom 7. Oktober 1983 1), Art. 45 des Bundesgesetzes
-über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar
-1991 2), Art. 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und
-Zubereitungen (Chemikaliengesetz, ChemG) vom 15. Dezember 2000 3) sowie
-§§ 42 und 44 der Kantonsverfassung,
+gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983 1), Art. 45 des Bundesgesetzes über
+den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991 2),
+Art. 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) vom 15. Dezember 2000 3) sowie §§ 42 und 44
+der Kantonsverfassung,
 beschliesst:
 
 1. Zweck
@@ -48,7 +46,7 @@ SR 814.20
 SR 813.1
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2008 S. 187
+2008 S. 187
 
 1
 
@@ -64,14 +62,15 @@ Verkaufsstellen müssen Sonderabfälle aus Haushaltungen von Produkten, die sie
 im Sortiment führen, zurücknehmen und umweltgerecht entsorgen. Kleinmengen
 sind kostenlos zurückzunehmen.
 2
-Privatpersonen müssen Kleinmengen von Sonderabfällen einer Verkaufsstelle
-zurückgeben oder, wenn dies nicht möglich oder nicht zumutbar ist, der kommunalen Spezialsammlung mitgeben.
+Privatpersonen müssen Kleinmengen von Sonderabfällen einer Verkaufsstelle zurückgeben oder, wenn dies nicht möglich oder nicht zumutbar ist, der kommunalen
+Spezialsammlung mitgeben.
 3
 Die Gemeinden führen mindestens einmal im Jahr eine kostenlose Spezialsammlung für diese Sonderabfälle durch oder schaffen ein gleichwertiges Angebot.
 4
 Die kantonale Fachstelle bezeichnet jene Betriebe, bei denen grosse Mengen von
 Sonderabfällen aus Haushaltungen gegen Bezahlung abgegeben werden können. Die
-Betriebe müssen über eine kantonale Bewilligung für die Entgegennahme von Sonderabfällen verfügen.
+Betriebe müssen über eine kantonale Bewilligung für die Entgegennahme von
+Sonderabfällen verfügen.
 § 4
 Entsorgung durch Gemeinwesen
 1
@@ -85,8 +84,7 @@ entsorgt.
 § 5
 Deponienachsorge
 1
-Rahmenbedingungen und Zeitraum für die Sicherstellung der Nachsorge einer
-Deponie werden in der Errichtungs- beziehungsweise der Betriebsbewilligung nach
+Rahmenbedingungen und Zeitraum für die Sicherstellung der Nachsorge einer Deponie werden in der Errichtungs- beziehungsweise der Betriebsbewilligung nach
 Massgabe der eingelagerten Abfälle, der örtlichen Verhältnisse sowie einer Risikoanalyse festgelegt.
 2
 Der Nachsorgezeitraum beträgt für Reaktordeponien minimal 50 Jahre, für Reststoffdeponien minimal 30 Jahre und für Inertstoffdeponien minimal 10 Jahre nach
@@ -115,6 +113,7 @@ Voraussetzungen für die Bewilligungserteilung nicht mehr erfüllt sind oder geg
 Bestimmungen des Bau- und Umweltrechts verstossen wird.
 § 7
 Abfallplanung nach Bundesrecht
+1
 Der Regierungsrat verfasst unter Mitwirkung der Gemeinden, der Anlagenbetreibenden und der betroffenen Gemeindeverbände einen Bericht zur Abfallentsorgung
 und orientiert den Grossen Rat über dessen Inhalt. *
 2
@@ -129,18 +128,17 @@ zeigt auf, wie diese behoben werden können.
 Der Bericht stellt die Abfallplanung gemäss den bundesrechtlichen Vorschriften
 dar und ist periodisch, mindestens alle 8 Jahre, den Verhältnissen und dem Stand der
 Abfalltechnik anzupassen.
-1
 
 3. Belastete Standorte
 § 8
 Ausfallkosten
+1
 Die nach Abzug allfälliger Beiträge Dritter verbleibenden Kosten für die Untersuchung, Überwachung und Sanierung von belasteten Standorten tragen der Kanton
 und die Standortgemeinde je zur Hälfte, falls die Verursachenden nicht ermittelt
 werden können oder zahlungsunfähig sind.
 2
-Projekte für die Untersuchung, Überwachung und Sanierung von solchen Standorten werden von der Standortgemeinde erarbeitet und realisiert.
-1
-
+Projekte für die Untersuchung, Überwachung und Sanierung von solchen
+Standorten werden von der Standortgemeinde erarbeitet und realisiert.
 § 9
 
 Ablagerungsstandorte von Siedlungsabfällen und belastete Standorte bei
@@ -149,8 +147,7 @@ Schiessanlagen
 Der Kanton beteiligt sich gemäss § 43 an den Kosten für die Untersuchung, Überwachung und Sanierung von Standorten, auf denen zu einem wesentlichen Teil Siedlungsabfälle abgelagert wurden, sowie von belasteten Standorten bei Schiessanlagen, zu 30 %, wenn die Sanierungskosten auch vom Bund abgegolten werden oder
 bereits wurden.
 2
-Der Kanton kann Untersuchungen von belasteten Standorten im Interesse einer
-raschen Verursacherabklärung von sich aus einleiten und vorfinanzieren.
+Der Kanton kann Untersuchungen von belasteten Standorten im Interesse einer raschen Verursacherabklärung von sich aus einleiten und vorfinanzieren.
 
 3
 
@@ -159,13 +156,12 @@ raschen Verursacherabklärung von sich aus einleiten und vorfinanzieren.
 § 10
 Regelung der Schadendienste
 1
-Der Regierungsrat regelt die Organisation der öffentlichen Schadendienste zur
-Abwehr von Gewässer-, Boden- und Luftverunreinigungen durch Verordnung.
+Der Regierungsrat regelt die Organisation der öffentlichen Schadendienste zur Abwehr von Gewässer-, Boden- und Luftverunreinigungen durch Verordnung.
 § 11
 Kantonale Beiträge an die Schadendienste
 1
-Der Kanton leistet den Schadendiensten mit Sonderaufgaben zur Abwehr von Gewässer-, Boden- und Luftverunreinigungen Beiträge an die Kosten der Ausbildung
-sowie der Anschaffung und des Unterhalts der dazu nötigen besonderen Geräte.
+Der Kanton leistet den Schadendiensten mit Sonderaufgaben zur Abwehr von
+Gewässer-, Boden- und Luftverunreinigungen Beiträge an die Kosten der Ausbildung sowie der Anschaffung und des Unterhalts der dazu nötigen besonderen Geräte.
 2
 Der Regierungsrat regelt die Einzelheiten und die Höhe der kantonalen Beiträge an
 die Kosten nach Massgabe des Nutzens für den Kanton durch Verordnung.
@@ -225,8 +221,8 @@ Generelle Entwässerungspläne
 1
 Die Gemeinden sind für die umweltgerechte Siedlungsentwässerung verantwortlich. Sie erstellen für ihr Gemeindegebiet die generellen Entwässerungspläne (GEP).
 2
-Die GEP sind Grundlage für die Umsetzung der Abwasserentsorgung und
--reinigung und deren verursachergerechte Finanzierung. Sie sind laufend nachzuführen und in der Regel alle 15 Jahre zu aktualisieren.
+Die GEP sind Grundlage für die Umsetzung der Abwasserentsorgung und -reinigung und deren verursachergerechte Finanzierung. Sie sind laufend nachzuführen
+und in der Regel alle 15 Jahre zu aktualisieren.
 3
 Die Gemeindeverbände erstellen, soweit notwendig, generelle Entwässerungspläne
 für das Verbandsgebiet (VGEP).
@@ -246,6 +242,7 @@ wenn dies in seinem Interesse liegt.
 781.200
 § 19
 Öffentliche Abwasseranlagen
+1
 Die Gemeinden oder Gemeindeverbände betreiben und unterhalten die öffentlichen
 Anlagen für die Ableitung und Reinigung des Abwassers.
 2
@@ -253,8 +250,6 @@ Sie können diese Aufgabe an Dritte delegieren.
 3
 Das zuständige Departement kann im Interesse einer ökologischen und wirtschaftlichen Optimierung eine für mehrere Gemeinden gemeinsame Abwasserreinigung
 verlangen.
-1
-
 § 20
 Übernahme von privaten Kanalisationsleitungen
 1
@@ -290,8 +285,7 @@ festlegen.
 Massnahmenplan Luftreinhaltung
 1
 Der Regierungsrat bezeichnet die Gebiete, bei denen feststeht oder zu erwarten ist,
-dass übermässige Immissionen auftreten, sofern diese nicht von einer einzelnen
-stationären Anlage verursacht sind.
+dass übermässige Immissionen auftreten, sofern diese nicht von einer einzelnen stationären Anlage verursacht sind.
 6
 
 781.200
@@ -310,6 +304,7 @@ Wirksamkeit in der Regel alle 5 Jahre.
 9. Lärmschutz
 § 25
 Erleichterungen nach Bundesrecht beim Lärmschutz
+1
 Erleichterungen nach den bundesrechtlichen Vorschriften über den Lärmschutz
 dürfen nur mit Zustimmung der kantonalen Behörde gewährt werden.
 2
@@ -318,31 +313,27 @@ bei deren Erschliessung werden von der kantonalen Behörde bewilligt.
 3
 Sie verschärft bei überschrittenen Immissionsgrenzwerten die Anforderungen an
 die Schalldämmung der Aussenbauteile und bestimmt die nötigen Ersatzmassnahmen.
-1
 
 10. Weitere Umweltbereiche
 § 26
 Antennenstandorte
+1
 Der am besten geeignete Standort von Antennen, die den bundesrechtlichen Vorschriften über den Schutz vor nichtionisierender Strahlung unterstehen, ist gestützt
 auf eine Abwägung der Interessen der Betreiberinnen beziehungsweise der Betreiber
 und der Standortgemeinde sowie gegebenenfalls betroffener Nachbargemeinden zu
 wählen. Die Interessenabwägung berücksichtigt insbesondere Aspekte des Landschafts- und des Ortsbildschutzes sowie der Siedlungsentwicklung.
-1
-
 § 27
 Lichtemissionen
+1
 Beleuchtungsanlagen, die Aussenbereiche erhellen oder Kulturgüter beleuchten,
 sind so einzurichten, dass sie ausserhalb ihres Bestimmungsbereichs keine störenden
 Immissionen verursachen.
 2
-Die dauerhafte Installation und der regelmässige Betrieb von Anlagen, die im
-Freien Licht- oder Lasereffekte erzeugen, oder ähnlicher künstlicher, himmelwärts
-gerichteter Lichtquellen sind verboten.
+Die dauerhafte Installation und der regelmässige Betrieb von Anlagen, die im Freien Licht- oder Lasereffekte erzeugen, oder ähnlicher künstlicher, himmelwärts gerichteter Lichtquellen sind verboten.
 3
 Der vorübergehende Betrieb von Anlagen, die im Freien Licht- oder Lasereffekte
 erzeugen, darf keine für Tiere und Pflanzen schädlichen Immissionen verursachen.
 Er bedarf einer Bewilligung durch die zuständige Gemeindebehörde.
-1
 
 7
 
@@ -368,14 +359,16 @@ durch Kontrollen und die Überwachung vor Ort.
 2
 Sie bezeichnen jene Stellen, welche für die kommunalen Vollzugsaufgaben verantwortlich sind.
 3
-Die Gemeinden vollziehen die Vorschriften über den Umwelt- und Gewässerschutz betreffend
+Die Gemeinden vollziehen die Vorschriften über den Umwelt- und Gewässerschutz
+betreffend
 a)
 Lärmschutz bei ortsfesten Anlagen sowie bei beweglichen Geräten und Maschinen,
 b) * Luftreinhaltung bei
 1. * Öl- und Gasfeuerungsanlagen mit einer Feuerungswärmeleistung bis
 1 Megawatt sowie bei Feststofffeuerungen mit einer Feuerungswärmeleistung bis 70 Kilowatt nach den Weisungen der kantonalen Fachstelle,
 2. * Emissionen aus Privathaushaltungen und Wohnsiedlungen,
-3. * Emissionen aus Gastgewerbebetrieben und der nicht industriellen Lebensmittelverarbeitung,
+3. * Emissionen aus Gastgewerbebetrieben und der nicht industriellen
+Lebensmittelverarbeitung,
 4. * Emissionen aus Einstellhallen,
 5. * Emissionen aus der Hobbytierhaltung,
 6. * Emissionen von Baustellen, wenn das Projekt nicht der UVP unterstellt
@@ -387,12 +380,14 @@ d) * Lichtemissionen.
 Der Gemeinderat nimmt Immissionsklagen und Beanstandungen der Bevölkerung
 wegen Verstössen gegen das Umweltrecht entgegen und entscheidet in seinem Zuständigkeitsbereich.
 5
-Im Zuständigkeitsbereich des Kantons leitet er die Immissionsklagen und Beanstandungen mit seiner Stellungnahme und einem Antrag zum Entscheid an die kantonale Fachstelle weiter.
+Im Zuständigkeitsbereich des Kantons leitet er die Immissionsklagen und Beanstandungen mit seiner Stellungnahme und einem Antrag zum Entscheid an die
+kantonale Fachstelle weiter.
 8
 
 781.200
 § 31
 Kantonale Zustimmung bei Baubewilligungsverfahren
+1
 Bevor der Gemeinderat im Baubewilligungsverfahren über ein Vorhaben entscheidet, das massgeblich von umweltrechtlichen Vorschriften betroffen ist, holt er die
 Zustimmung des zuständigen Departements ein.
 2
@@ -403,8 +398,9 @@ Bewilligung verlangt wird,
 b)
 mit einer Gas- oder Ölfeuerungsanlage mit einer Feuerungswärmeleistung von
 mehr als 1 Megawatt, mit einer Holz- oder Kohlefeuerungsanlage mit einer
-Feuerungswärmeleistung von mehr als 70 Kilowatt sowie mit speziellen Anlagen mit Feuerungsabgasen wie namentlich Zementöfen, Verbrennungsanlagen für Siedlungs- oder Sonderabfälle, thermische Nachverbrennungsanlagen
-und Deponiegasbehandlungsanlagen,
+Feuerungswärmeleistung von mehr als 70 Kilowatt sowie mit speziellen Anlagen mit Feuerungsabgasen wie namentlich Zementöfen, Verbrennungsanlagen
+für Siedlungs- oder Sonderabfälle, thermische Nachverbrennungsanlagen und
+Deponiegasbehandlungsanlagen,
 c)
 die der Umweltverträglichkeitsprüfung unterliegen,
 d)
@@ -415,19 +411,17 @@ f)
 im Geltungsbereich der Verordnung über den Schutz vor nichtionisierender
 Strahlung (NISV) vom 23. Dezember 1999 2),
 g)
-aus Industrie und Gewerbe, die aufgrund der Bundesvorschriften und der
-Bestimmungen in diesem Gesetz der Aufsicht und Kontrolle durch die kantonale Fachstelle unterstehen.
-1
-
+aus Industrie und Gewerbe, die aufgrund der Bundesvorschriften und der Bestimmungen in diesem Gesetz der Aufsicht und Kontrolle durch die kantonale
+Fachstelle unterstehen.
 § 32
 UVP, massgebliches Verfahren
 1
-Überlässt das Bundesrecht die Festsetzung des massgeblichen Verfahrens (Leitverfahren) für die Durchführung der Umweltverträglichkeitsprüfung (UVP) dem Kanton, wird die Umweltverträglichkeit in demjenigen Verfahren geprüft, in dem das
-Vorhaben öffentlich aufgelegt wird.
+Überlässt das Bundesrecht die Festsetzung des massgeblichen Verfahrens (Leitverfahren) für die Durchführung der Umweltverträglichkeitsprüfung (UVP) dem
+Kanton, wird die Umweltverträglichkeit in demjenigen Verfahren geprüft, in dem
+das Vorhaben öffentlich aufgelegt wird.
 2
 Wird im Hinblick auf ein Vorhaben eine Nutzungsplanung durchgeführt, erfolgt
-die erste Stufe der UVP bereits in diesem Verfahren. Für Nutzungspläne, die nur
-eine Freihaltung bezwecken, ist keine UVP erforderlich.
+die erste Stufe der UVP bereits in diesem Verfahren. Für Nutzungspläne, die nur eine Freihaltung bezwecken, ist keine UVP erforderlich.
 3
 Wird das Vorhaben in mehreren Verfahren öffentlich aufgelegt, wird die UVP
 möglichst frühzeitig und in jedem Verfahren so weit durchgeführt, wie die Auswirkungen des Projekts auf die Umwelt für den jeweiligen Entscheid bekannt sein müssen. Einwände gegen UVP-pflichtige Anlagen sind nur so weit zulässig, als sie nicht
@@ -460,8 +454,7 @@ Die kantonale Fachstelle beurteilt zuhanden der Prüfbehörde die Umweltverträg
 UVP, Publikationsvorschriften
 1
 Bei Vorhaben, die der UVP unterliegen, publiziert die Prüfbehörde das Gesuch im
-kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde unter
-Hinweis auf die öffentliche Auflage.
+kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde unter Hinweis auf die öffentliche Auflage.
 2
 Entscheide über Vorhaben, die der UVP unterliegen, werden in denselben Publikationsorganen veröffentlicht.
 
@@ -480,7 +473,8 @@ sowie zu deren Feststellung und Behebung, wenn die hierfür verantwortlichen Per
 § 37
 Verursacherprinzip und Gebühren
 1
-Wer Massnahmen nach dem Umweltschutzrecht von Bund oder Kanton verursacht, trägt dafür die Kosten.
+Wer Massnahmen nach dem Umweltschutzrecht von Bund oder Kanton verursacht,
+trägt dafür die Kosten.
 2
 Für Bewilligungen, Kontrollen und besondere Dienstleistungen des Kantons wird
 eine kostendeckende Gebühr bis Fr. 50'000.– erhoben. Der Regierungsrat regelt die
@@ -497,15 +491,17 @@ Mit Busse bis Fr. 50'000.– wird bestraft, wer vorsätzlich oder fahrlässig
 a)
 die Vorschriften dieses Gesetzes über die Entsorgung von Sonderabfällen aus
 Haushaltungen verletzt,
-b)
-die Bewilligungspflicht für Abfallbehandlungsanlagen und für Bohrungen
-missachtet oder
+b) * die Bewilligungspflicht für Abfallbehandlungsanlagen und für Bohrungen
+missachtet,
+bbis) * Abfälle liegen lässt, wegwirft oder an Orten lagert, die dafür nicht zugelassen
+sind oder
 c)
 in anderer Weise den nach diesem Gesetz erlassenen Verfügungen und Entscheiden zuwiderhandelt.
 2
 Die Strafbestimmungen des Bundes und der Gemeinden bleiben vorbehalten.
 § 39
 Strafverfahren
+1
 Der Gemeinderat kann in seinem Zuständigkeitsbereich Bussen im Anwendungsbereich der Umwelt- und Gewässerschutzgesetzgebung bis Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung.
 2
 Kommt eine Busse über Fr. 2'000.– in Frage, erstattet die Behörde Strafanzeige bei
@@ -513,7 +509,6 @@ der Staatsanwaltschaft für die Bezirke. *
 3
 Kanton und Gemeinden haben in den Strafverfahren die Rechte einer Partei und
 können sich durch ihre Organe vertreten lassen. *
-1
 
 14. Übergangs- und Schlussbestimmungen
 § 40
@@ -522,21 +517,21 @@ Ausführungsbestimmungen
 Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes nötigen Ausführungsbestimmungen.
 § 41
 Wirkungskontrolle
+1
 Das zuständige Departement überprüft in regelmässigen Abständen die Wirkungen
 dieses Gesetzes und schlägt dem Regierungsrat nötige Anpassungen vor.
-1
-
 § 42
 Anwendung auf laufende Verfahren
 1
 Laufende Bewilligungsverfahren gemäss § 31, über die beim Inkrafttreten dieses
 Gesetzes noch nicht rechtskräftig entschieden wurde, werden nach altem Recht abgewickelt.
-2
-Bereits vor Erlass der Einzelverfügungen gemäss § 14 Abs. 3 erfolgte Genehmigungen durch die kantonale Fachstelle gelten in noch hängigen Verfahren als Vorprüfung gemäss § 14 Abs. 2. *
 
 11
 
 781.200
+2
+
+Bereits vor Erlass der Einzelverfügungen gemäss § 14 Abs. 3 erfolgte Genehmigungen durch die kantonale Fachstelle gelten in noch hängigen Verfahren als Vorprüfung gemäss § 14 Abs. 2. *
 § 43
 Kostenbeteiligung des Kantons gemäss § 9
 1
@@ -549,18 +544,16 @@ Abwasserkataster gemäss § 22
 Der Abwasserkataster gemäss § 22 muss spätestens 8 Jahre nach Inkrafttreten dieses Gesetzes vorliegen.
 § 45
 Bestehende Beleuchtungseinrichtungen
+1
 Bestehende Beleuchtungseinrichtungen gemäss § 27 Abs. 1, die den Vorgaben
 nicht entsprechen, sind im Rahmen der ordentlichen Erneuerung anzupassen.
 2
 Bestehende Anlagen gemäss § 27 Abs. 2 sind innerhalb eines Jahrs nach Inkrafttreten dieses Gesetzes stillzulegen.
-1
-
 § 46
 Publikation und Inkrafttreten
 1
 Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Nach der Genehmigung
-durch den Bund und nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk bestimmt der Regierungsrat den Zeitpunkt des
-Inkrafttretens.
+durch den Bund und nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
 
 Aarau, 4. September 2007
 
@@ -605,6 +598,8 @@ Beschluss
 21.06.2016
 21.06.2016
 21.06.2016
+14.05.2019
+14.05.2019
 
 Inkrafttreten
 01.01.2011
@@ -628,6 +623,8 @@ Inkrafttreten
 31.12.2016
 31.12.2016
 31.12.2016
+30.12.2019
+30.12.2019
 
 Element
 § 39 Abs. 2
@@ -651,6 +648,8 @@ Element
 § 30 Abs. 3, lit. c)
 § 30 Abs. 3, lit. d)
 § 42 Abs. 2
+§ 38 Abs. 1, lit. b)
+§ 38 Abs. 1, lit. bbis)
 
 Änderung
 geändert
@@ -674,29 +673,33 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2010/5-3
-AGS 2012/6-6
-AGS 2012/6-6
-AGS 2013/1-13
-AGS 2013/1-13
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
+2010/5-03
+2012/6-06
+2012/6-06
+2013/1-13
+2013/1-13
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2019/7-03
+2019/7-03
 
 13
 
@@ -721,6 +724,8 @@ Element
 § 30 Abs. 3, lit. b), 6.
 § 30 Abs. 3, lit. c)
 § 30 Abs. 3, lit. d)
+§ 38 Abs. 1, lit. b)
+§ 38 Abs. 1, lit. bbis)
 § 39 Abs. 2
 § 39 Abs. 3
 § 42 Abs. 2
@@ -746,6 +751,8 @@ Beschluss
 21.06.2016
 21.06.2016
 21.06.2016
+14.05.2019
+14.05.2019
 16.03.2010
 13.02.2012
 21.06.2016
@@ -769,6 +776,8 @@ Inkrafttreten
 31.12.2016
 31.12.2016
 31.12.2016
+30.12.2019
+30.12.2019
 01.01.2011
 29.10.2012
 31.12.2016
@@ -794,28 +803,32 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 
 AGS Fundstelle
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2013/1-13
-AGS 2013/1-13
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2016/7-3
-AGS 2010/5-3
-AGS 2012/6-6
-AGS 2016/7-3
-AGS 2012/6-6
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2013/1-13
+2013/1-13
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2016/7-03
+2019/7-03
+2019/7-03
+2010/5-03
+2012/6-06
+2016/7-03
+2012/6-06
