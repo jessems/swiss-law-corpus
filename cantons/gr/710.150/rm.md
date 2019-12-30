@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.150"
 title: "Reglement über die Tresorerie des Kantons Graubünden"
 lang: "rm"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/52529/rm"
+version: "2019-12-31"
+source: "https://www.lexfind.ch/tolv/52532/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9875"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.150
 
 Reglament davart la tresoraria dal chantun Grischun
-dals 19-03-2013 (versiun dals 01-04-2013)
+dals 19-03-2013 (versiun dals 31-12-2019)
 
 Sa basond sin l'art. 42 al. 1 da l'ordinaziun da finanzas dal chantun Grischun (OFC)1)
 relaschà da la regenza ils 19 da mars 2013
@@ -21,9 +21,9 @@ Basa legala e champ d'applicaziun
 1
 Quest reglament vala per l'administraziun chantunala e regla la gestiun da las
 investiziuns finanzialas, dals meds finanzials liquids e dals debits. Las investiziuns
-da la facultad finanziala che vegnan tegnidas or da ponderaziuns strategicas u en
-l'interess public na vegnan betg registradas. Ellas n'èn betg ina part da las
-investiziuns finanzialas en il senn da quest reglament.
+da la facultad finanziala che vegnan tegnidas en l'interess politic ed en l'interess da
+l'execuziun d'incumbensas chantunalas na vegnan betg registradas. Ellas n'èn betg
+ina part da las investiziuns finanzialas en il senn da quest reglament. *
 2
 Sa basond sin las ordinaziuns da lescha speziala ston ils instituts autonoms da dretg
 public che vegnan menziunads qua sutvart observar confurm al senn las
@@ -279,37 +279,45 @@ Quest reglament entra en vigur il 1. d'avrigl 2013.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 19-03-2013
+19-12-2019
 
 6
 
 Entrada en vigur
 01-04-2013
+31-12-2019
 
 Element
 relasch
+Art. 1 al. 1
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2019-035
 
 710.150
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1
 
 Conclus
 19-03-2013
+19-12-2019
 
 Entrada en vigur
 01-04-2013
+31-12-2019
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2019-035
 
 7

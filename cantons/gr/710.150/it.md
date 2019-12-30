@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.150"
 title: "Reglement über die Tresorerie des Kantons Graubünden"
 lang: "it"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/52529/it"
+version: "2019-12-31"
+source: "https://www.lexfind.ch/tolv/52532/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9875"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.150
 
 Regolamento sulla tesoreria del Cantone dei Grigioni
-del 19 marzo 2013 (stato 1 aprile 2013)
+del 19 marzo 2013 (stato 31 dicembre 2019)
 
 emanato dal Governo il 19 marzo 2013
 visto l'art. 42 cpv. 1 dell'ordinanza sulla gestione finanziaria cantonale (OGFC) 1)
@@ -20,9 +20,9 @@ Art. 1
 Basi legali e campo d'applicazione
 1
 Il presente regolamento vale per l'Amministrazione cantonale e disciplina la gestione degli investimenti finanziari, delle liquidità e dei debiti. Non vengono inclusi gli
-investimenti dei beni patrimoniali detenuti a seguito di considerazioni strategiche o
-nell'interesse pubblico. Essi non rientrano negli investimenti finanziari ai sensi del
-presente regolamento.
+investimenti dei beni patrimoniali detenuti per interessi politici e nell'interesse dello
+svolgimento di compiti cantonali. Essi non rientrano negli investimenti finanziari ai
+sensi del presente regolamento. *
 2
 In virtù delle disposizioni di leggi speciali, in caso di investimenti di fondi e di assunzione di capitale di terzi i seguenti istituti autonomi di diritto pubblico devono rispettare le direttive conformemente agli articoli 3, 5 capoverso 2, 6 e 7:
 a)
@@ -237,37 +237,45 @@ Il presente regolamento entra in vigore il 1° aprile 2013.
 Tabella modifiche - Secondo decisione
 Decisione
 19.03.2013
+19.12.2019
 
 6
 
 Entrata in vigore
 01.04.2013
+31.12.2019
 
 Elemento
 atto normativo
+Art. 1 cpv. 1
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2019-035
 
 710.150
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
 
 Decisione
 19.03.2013
+19.12.2019
 
 Entrata in vigore
 01.04.2013
+31.12.2019
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2019-035
 
 7
