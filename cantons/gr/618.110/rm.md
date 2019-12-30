@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/51898/rm"
+version: "2019-12-31"
+source: "https://www.lexfind.ch/tolv/245024/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun tar la lescha introductiva tar la legislaziun
 davart las persunas estras e davart ils fatgs d'asil
 (OtLItLEA)
-dals 30-06-2009 (versiun dals 01-12-2012)
+dals 30-06-2009 (versiun dals 31-12-2019)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 30 da zercladur 2009
@@ -261,7 +261,7 @@ Art. 23
 Cunvegnas d'integraziun
 1
 L'uffizi po far cunvegnas d'integraziun tenor la lescha federala davart las persunas
-estras1).
+estras3).
 2
 Per far – tras obligaziuns legalas – cunvegnas d'integraziun pli extendidas cun ina
 persuna estra entaifer lur champ d'incumbensas pon las autoritads chantunalas u
@@ -270,7 +270,7 @@ communalas consultar il post spezialisà per l'integraziun.
 L'uffizi sto vegnir infurmà davart cunvegnas pli extendidas d'integraziun ch'èn
 vegnidas fatgas.
 
-1)
+3)
 
 CS 142.20
 
@@ -347,11 +347,12 @@ Art. 28
 3. cumpetenzas da concessiun e da pajament
 1
 L'uffizi po conceder contribuziuns finanzialas unicas fin 100 000 francs e
-contribuziuns periodicas annualas fin 50 000 francs a projects u a mesiras
-d'integraziun.
+contribuziuns periodicas annualas sur 3 onns e dapli fin 40 000 francs a projects u a
+mesiras d'integraziun. *
 2
 La concessiun da contribuziuns unicas pli autas u da contribuziuns periodicas
-annualas sa drizza tenor l'artitgel 51 da l'ordinaziun davart las finanzas.
+annualas sa drizza tenor l'artitgel 44 da l'ordinaziun da finanzas dal chantun
+Grischun4). *
 3
 En cas da contribuziuns finanzialas unicas u periodicas da passa 30 000 francs
 dovri ina cunvegna da prestaziun. En cas da contribuziuns finanzialas pli bassas pon
@@ -376,15 +377,20 @@ a l'uffizi in rapport final sco er il quint final confurm a las prescripziuns.
 En cas da projects e da mesiras d'integraziun da plirs onns ston ultra da quai vegnir
 inoltrads annualmain rapports intermediars tenor las prescripziuns da l'uffizi sco er il
 quint final da mintga onn.
-3
-L'uffizi examinescha ils projects u las mesiras d'integraziun areguard la destinaziun
-ad in intent specific ed areguard la cuntanschibladad da las finamiras. En cas che las
-prescripziuns na vegnan betg ademplidas, pon vegnir reducids ils meds finanzials
-permess.
+
+4)
+
+DG 710.110
 
 7
 
 618.110
+3
+
+L'uffizi examinescha ils projects u las mesiras d'integraziun areguard la destinaziun
+ad in intent specific ed areguard la cuntanschibladad da las finamiras. En cas che las
+prescripziuns na vegnan betg ademplidas, pon vegnir reducids ils meds finanzials
+permess.
 Art. 31
 6. modalitads dal pajament
 1
@@ -432,15 +438,16 @@ Mesiras e projects che promovan l'acquisiziun d'ina lingua chantunala e
 l'integraziun da fugitivas e da fugitivs renconuschids sco er da persunas ch'èn
 admessas provisoricamain ston – sche pussaivel – vegnir coordinadas cun projects
 existents e cun mesiras d'integraziun existentas.
-3
-L'uffizi examinescha ils projects u las mesiras d'integraziun ch'èn vegnids iniziads
-areguard lur efficacitad ed areguard lur persistenza.
-4
-…*
 
 8
 
 618.110
+3
+
+L'uffizi examinescha ils projects u las mesiras d'integraziun ch'èn vegnids iniziads
+areguard lur efficacitad ed areguard lur persistenza.
+4
+…*
 Art. 34
 Cooperaziun
 1
@@ -492,15 +499,16 @@ vegnir refinanziadas en in'autra moda.
 2
 Sco smesiradas valan las grevezzas, sche las expensas necessarias en ils secturs
 respectivs s'augmentan per almain 10 pertschient.
+9
+
+618.110
 3
+
 I vegnan gulivadas maximalmain trais quarts da las grevezzas finanzialas
 smesiradas.
 4
 Dumondas per ina gulivaziun finanziala ston vegnir inoltradas a l'uffizi ensemen
 cun ils documents necessaris.
-9
-
-618.110
 Art. 38 *
 
 …
@@ -544,6 +552,10 @@ prendids davent fin ad ina summa d'in spendi adequat.
 En cas d'in pajament d'in agid chantunal per il return decida l'uffizi tenor liber
 appreziar davart l'adossament dals custs per la partenza da la Svizra e dals custs
 d'execuziun.
+
+10
+
+618.110
 Art. 43
 
 Agid chantunal per il return
@@ -557,13 +569,8 @@ ord atgna iniziativa u sin basa d'ina disposiziun correspundenta.
 3
 L'agid per il return po er vegnir pajà per promover la reintegraziun en il stadi
 d'origin u en in terz stadi.
-10
-
-618.110
 4
-
 Per pudair pajar l'agid per il return na dovri betg ina durada da dimora minimala.
-
 Art. 44
 2. object
 1
@@ -604,21 +611,20 @@ ina dumonda a la confederaziun.
 2
 Las persunas estras n'han nagin dretg da far ina dumonda per survegnir in agid
 federal per il return.
-
 11
 
 618.110
 7. Disposiziuns finalas
 Art. 49
 
-Aboliziun e midada da relaschs1)
+Aboliziun e midada da relaschs5)
 
 Art. 50
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. d'avust 2009.
 
-1)
+5)
 
 12
 
@@ -634,6 +640,8 @@ Conclus
 25-09-2012
 25-09-2012
 25-09-2012
+19-12-2019
+19-12-2019
 
 Entrada en vigur
 01-08-2009
@@ -642,6 +650,8 @@ Entrada en vigur
 01-12-2012
 01-12-2012
 01-12-2012
+31-12-2019
+31-12-2019
 
 Element
 relasch
@@ -650,6 +660,8 @@ Art. 1
 Art. 25 al. 3
 Art. 33 al. 4
 Art. 38
+Art. 28 al. 1
+Art. 28 al. 2
 
 Modificaziun
 emprima versiun
@@ -658,9 +670,12 @@ revisiun totala
 aboliziun
 aboliziun
 aboliziun
+midada
+midada
 
 Publicaziun en la CUL
--
+2019-035
+2019-035
 
 13
 
@@ -672,6 +687,8 @@ relasch
 Art. 1
 Art. 15 al. 3
 Art. 25 al. 3
+Art. 28 al. 1
+Art. 28 al. 2
 Art. 33 al. 4
 Art. 38
 
@@ -682,6 +699,8 @@ Conclus
 25-09-2012
 23-03-2010
 25-09-2012
+19-12-2019
+19-12-2019
 25-09-2012
 25-09-2012
 
@@ -690,6 +709,8 @@ Entrada en vigur
 01-11-2012
 01-04-2010
 01-12-2012
+31-12-2019
+31-12-2019
 01-12-2012
 01-12-2012
 
@@ -698,8 +719,12 @@ emprima versiun
 revisiun totala
 aboliziun
 aboliziun
+midada
+midada
 aboliziun
 aboliziun
 
 Publicaziun en la CUL
+2019-035
+2019-035
 -

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/51898/it"
+version: "2019-12-31"
+source: "https://www.lexfind.ch/tolv/245024/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla legge d'applicazione della
 legislazione federale sugli stranieri e sull'asilo (OLAdLSA)
-del 30 giugno 2009 (stato 1 dicembre 2012)
+del 30 giugno 2009 (stato 31 dicembre 2019)
 
 emanata dal Governo il 30 giugno 2009
 visto l'art. 45 della Costituzione cantonale1)
@@ -24,7 +24,7 @@ Art. 1 *
 Ufficio della migrazione e del diritto civile
 1. Principio
 1
-L'Ufficio della migrazione e del diritto civile dei Grigioni (Ufficio) è il servizio responsabile ai sensi della legge d'applicazione della legislazione federale sugli stranieri e sull'asilo 2) e della relativa legislazione, per quanto i compiti non vengano assegnati esplicitamente a un altro servizio.
+L'Ufficio della migrazione e del diritto civile dei Grigioni (Ufficio) è il servizio re sponsabile ai sensi della legge d'applicazione della legislazione federale sugli stranieri e sull'asilo2) e della relativa legislazione, per quanto i compiti non vengano assegnati esplicitamente a un altro servizio.
 Art. 2
 2. Interlocutore in materia di integrazione e razzismo
 1
@@ -93,7 +93,8 @@ presa di posizione.
 Art. 7
 2. Domande di persone all'estero
 1
-Le domande di persone che soggiornano all'estero vanno di regola inoltrate all'Ufficio.
+Le domande di persone che soggiornano all'estero vanno di regola inoltrate
+all'Ufficio.
 2
 Le domande di ricongiungimento familiare vanno inoltrate al comune di domicilio
 del richiedente.
@@ -144,7 +145,7 @@ Obbligo di notifica
 1
 I comuni notificano all'Ufficio la fine della convivenza di uno straniero.
 2
-Le autorità cantonali e comunali notificano all'Ufficio tutte le infrazioni alla legi slazione federale sugli stranieri e sull'asilo.
+Le autorità cantonali e comunali notificano all'Ufficio tutte le infrazioni alla legislazione federale sugli stranieri e sull'asilo.
 
 3
 
@@ -228,7 +229,7 @@ Art. 23
 Accordi di integrazione
 1
 L'Ufficio può stipulare accordi di integrazione conformemente alla legge federale
-sugli stranieri1).
+sugli stranieri3).
 2
 Nel loro ambito di competenza, chiamando a consulto il Servizio specializzato per
 l'integrazione, le autorità cantonali o comunali possono concludere con gli stranieri
@@ -236,7 +237,7 @@ accordi di integrazione più ampi, tramite obblighi legali.
 3
 L'Ufficio deve essere informato degli accordi di integrazione più ampi conclusi.
 
-1)
+3)
 
 RS 142.20
 
@@ -254,7 +255,7 @@ Le autorità cantonali e i comuni promuovono l'integrazione tramite le strutture
 indipendentemente dalla loro origine, di accedere in misura uguale alla vita sociale,
 economica e culturale.
 2
-I comuni che nell'ambito delle strutture ordinarie della scuola dell'obbligo non hanno messo a disposizione le misure di integrazione necessarie alla pomozione linguistica di bambini e di giovani conformemente alle direttive del Dipartimento dell'edu cazione, cultura e protezione dell'ambiente, possono essere chiamati dall'Ufficio della formazione professionale a sostenere le spese dei corsi di lingua in vista dell'inte grazione professionale.
+I comuni che nell'ambito delle strutture ordinarie della scuola dell'obbligo non hanno messo a disposizione le misure di integrazione necessarie alla pomozione linguistica di bambini e di giovani conformemente alle direttive del Dipartimento dell'educazione, cultura e protezione dell'ambiente, possono essere chiamati dall'Ufficio della formazione professionale a sostenere le spese dei corsi di lingua in vista dell'inte grazione professionale.
 Art. 25
 2. Promozione dell'integrazione sussidiaria
 1
@@ -291,7 +292,7 @@ Art. 27
 I contributi finanziari vengono stanziati nell'ambito dei crediti approvati, se sono
 soddisfatti i requisiti del programma di integrazione. Non vi è alcun diritto a un con tributo finanziario.
 2
-Progetti o misure di integrazione che non soddisfano le direttive della Confedera zione (programma finalizzato) possono essere sostenuti finanziariamente se corrispondono all'orientamento strategico della promozione cantonale dell'integrazione.
+Progetti o misure di integrazione che non soddisfano le direttive della Confederazione (programma finalizzato) possono essere sostenuti finanziariamente se corrispondono all'orientamento strategico della promozione cantonale dell'integrazione.
 Esso si basa sul programma di integrazione per la popolazione residente permanente
 straniera del Cantone dei Grigioni.
 3
@@ -300,9 +301,10 @@ Art. 28
 3. Competenze per la garanzia e il versamento
 1
 L'Ufficio può stanziare contributi finanziari una tantum fino a 100 000 franchi,
-nonché contributi annuali fino a 50 000 franchi a progetti o misure di integrazione.
+nonché contributi annuali per un periodo di tre anni e oltre fino a 40 000 franchi a
+progetti o misure di integrazione. *
 2
-L'autorizzazione di contributi una tantum o annuali superiori si conforma all'articolo 51 dell'ordinanza sulla gestione finanziaria.
+L'autorizzazione di contributi una tantum o annuali superiori si conforma all'articolo 44 dell'ordinanza sulla gestione finanziaria cantonale4). *
 3
 In caso di contributi finanziari una tantum o ricorrenti che superano i 30 000 franchi, è necessario un accordo di prestazioni. In caso di contributi finanziari inferiori
 possono essere conclusi accordi di prestazioni a discrezione dell'Ufficio.
@@ -324,7 +326,10 @@ inoltrati, secondo le direttive, un rapporto conclusivo e un conteggio finale.
 2
 Nel caso di progetti o misure d'integrazione pluriennali vanno inoltre inoltrati rapporti intermedi annuali secondo le direttive dell'Ufficio, come pure il conteggio finale annuale.
 3
-L'Ufficio verifica i progetti o le misure d'integrazione per quanto riguarda la destinazione vincolata e il raggiungimento degli obiettivi. In caso di mancato adempimento delle direttive sono possibili riduzioni dei mezzi finanziari autorizzati.
+L'Ufficio verifica i progetti o le misure d'integrazione per quanto riguarda la desti nazione vincolata e il raggiungimento degli obiettivi. In caso di mancato adempimento delle direttive sono possibili riduzioni dei mezzi finanziari autorizzati.
+4)
+
+CSC 710.110
 
 7
 
@@ -370,7 +375,7 @@ Misure e progetti per la promozione dell'apprendimento di una lingua cantonale e
 dell'integrazione professionale di rifugiati riconosciuti e di persone ammesse provvisoriamente vanno possibilmente coordinati con i progetti e le misure d'integrazione
 esistenti.
 3
-L'Ufficio esamina l'efficacia e la continuità dei progetti e delle misure d'integrazio ne adottati.
+L'Ufficio esamina l'efficacia e la continuità dei progetti e delle misure d'integrazione adottati.
 4
 …*
 Art. 34
@@ -498,7 +503,7 @@ l'aiuto cantonale al ritorno è di regola escluso.
 Un comportamento abusivo e il rifiuto dell'obbligo di collaborazione portano
 all'esclusione dall'aiuto al ritorno.
 3
-L'aiuto al ritorno decade se lo straniero senza un valido motivo non lascia regolar mente il paese. È escluso ogni ulteriore aiuto al ritorno.
+L'aiuto al ritorno decade se lo straniero senza un valido motivo non lascia regolarmente il paese. È escluso ogni ulteriore aiuto al ritorno.
 Art. 46
 4. Concessione e assegnazione
 1
@@ -523,14 +528,14 @@ di un aiuto al ritorno del diritto federale.
 7. Disposizioni finali
 Art. 49
 
-Abrogazione e modifica di atti normativi 1)
+Abrogazione e modifica di atti normativi5)
 
 Art. 50
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° agosto 2009.
 
-1)
+5)
 
 Le modifiche del diritto previgente non vengono indicate.
 
@@ -546,6 +551,8 @@ Decisione
 25.09.2012
 25.09.2012
 25.09.2012
+19.12.2019
+19.12.2019
 
 12
 
@@ -556,6 +563,8 @@ Entrata in vigore
 01.12.2012
 01.12.2012
 01.12.2012
+31.12.2019
+31.12.2019
 
 Elemento
 atto normativo
@@ -564,6 +573,8 @@ Art. 1
 Art. 25 cpv. 3
 Art. 33 cpv. 4
 Art. 38
+Art. 28 cpv. 1
+Art. 28 cpv. 2
 
 Cambiamento
 prima versione
@@ -572,9 +583,12 @@ revisione totale
 abrogazione
 abrogazione
 abrogazione
+modifica
+modifica
 
 Rimando AGS
--
+2019-035
+2019-035
 
 618.110
 
@@ -584,6 +598,8 @@ atto normativo
 Art. 1
 Art. 15 cpv. 3
 Art. 25 cpv. 3
+Art. 28 cpv. 1
+Art. 28 cpv. 2
 Art. 33 cpv. 4
 Art. 38
 
@@ -592,6 +608,8 @@ Decisione
 25.09.2012
 23.03.2010
 25.09.2012
+19.12.2019
+19.12.2019
 25.09.2012
 25.09.2012
 
@@ -600,6 +618,8 @@ Entrata in vigore
 01.11.2012
 01.04.2010
 01.12.2012
+31.12.2019
+31.12.2019
 01.12.2012
 01.12.2012
 
@@ -608,10 +628,14 @@ prima versione
 revisione totale
 abrogazione
 abrogazione
+modifica
+modifica
 abrogazione
 abrogazione
 
 Rimando AGS
+2019-035
+2019-035
 -
 
 13
