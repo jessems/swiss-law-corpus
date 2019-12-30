@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.150"
 title: "Reglement über die Tresorerie des Kantons Graubünden"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/52529/de"
+version: "2019-12-31"
+source: "https://www.lexfind.ch/tolv/52532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9875"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.150
 
 Reglement über die Tresorerie des Kantons Graubünden
-Vom 19. März 2013 (Stand 1. April 2013)
+Vom 19. März 2013 (Stand 31. Dezember 2019)
 
 Gestützt auf Art. 42 Abs. 1 der Verordnung über den kantonalen Finanzhaushalt
 (FHV)1)
@@ -20,9 +20,9 @@ von der Regierung erlassen am 19. März 2013
 Art. 1
 Gesetzliche Grundlagen und Geltungsbereich
 1
-Dieses Reglement gilt für die Kantonale Verwaltung und regelt die Bewirtschaftung der Finanzanlagen, der liquiden Mittel und der Schulden. Nicht erfasst werden
-Anlagen des Finanzvermögens, welche aus strategischen Überlegungen oder im öffentlichen Interesse gehalten werden. Sie sind nicht Bestandteil der Finanzanlagen
-im Sinne dieses Reglements.
+Dieses Reglement gilt für die kantonale Verwaltung und regelt die Bewirtschaftung
+der Finanzanlagen, der liquiden Mittel und der Schulden. Nicht erfasst werden Anla gen des Finanzvermögens, welche im politischen Interesse und im Interesse des
+Vollzugs von Kantonsaufgaben gehalten werden. Sie sind nicht Bestandteil der Finanzanlagen im Sinne dieses Reglements. *
 2
 Gestützt auf die spezialgesetzlichen Verordnungen haben die nachstehenden selbstständigen öffentlich-rechtlichen Anstalten bei der Anlage von Mitteln und der Aufnahme von Fremdmitteln die Vorgaben gemäss den Artikeln 3, 5 Absatz 2, 6 und 7
 sinngemäss einzuhalten:
@@ -239,37 +239,45 @@ Dieses Reglement tritt am 1. April 2013 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.03.2013
+19.12.2019
 
 6
 
 Inkrafttreten
 01.04.2013
+31.12.2019
 
 Element
 Erlass
+Art. 1 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2019-035
 
 710.150
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
 
 Beschluss
 19.03.2013
+19.12.2019
 
 Inkrafttreten
 01.04.2013
+31.12.2019
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2019-035
 
 7
