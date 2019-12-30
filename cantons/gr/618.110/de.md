@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/51898/de"
+version: "2019-12-31"
+source: "https://www.lexfind.ch/tolv/245024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zur Ausländer- und
 Asylgesetzgebung (RVzEGzAAG)
-Vom 30. Juni 2009 (Stand 1. Dezember 2012)
+Vom 30. Juni 2009 (Stand 31. Dezember 2019)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 30. Juni 2009
@@ -165,7 +165,8 @@ Steuerung
 1. Integrationskommission
 1
 Die Regierung setzt zur Bestimmung der strategischen Ausrichtung der kantonalen
-Integrationsförderung unter dem Vorsitz des Amtes eine Integrationskommission ein.
+Integrationsförderung unter dem Vorsitz des Amtes eine Integrationskommission
+ein.
 2
 Diese setzt sich zusammen aus Vertreterinnen und Vertretern von Dienststellen, die
 in ihrem Aufgabenbereich von Migrationsfragen betroffen sind, Vertreterinnen und
@@ -187,8 +188,8 @@ Koordination
 Die zuständigen kantonalen Behörden und Gemeinden sorgen im Rahmen der Regelstrukturen, insbesondere in den Bereichen Bildung, Arbeit und soziale Sicherheit
 für eine Koordination ihrer Integrationsmassnahmen.
 2
-Sie orientieren das Amt über bestehende Integrationsangebote und ziehen es bei der
-Planung von Integrationsmassnahmen in geeigneter Weise bei.
+Sie orientieren das Amt über bestehende Integrationsangebote und ziehen es bei
+der Planung von Integrationsmassnahmen in geeigneter Weise bei.
 Art. 18
 2. Subsidiäre Integrationsförderung
 1
@@ -199,9 +200,7 @@ Art. 19
 Information
 1. Allgemeines
 1
-Die zuständigen kantonalen Behörden und Gemeinden sorgen für eine angemesse ne Information über die Aufgaben der Regelstrukturen sowie den damit verbundenen
-Rechten und Pflichten.
-
+Die zuständigen kantonalen Behörden und Gemeinden sorgen für eine angemessene Information über die Aufgaben der Regelstrukturen sowie den damit verbundenen Rechten und Pflichten.
 4
 
 618.110
@@ -232,15 +231,14 @@ Arbeitsgruppen einsetzen.
 Art. 23
 Integrationsvereinbarungen
 1
-Das Amt kann Integrationsvereinbarungen gemäss dem Bundesgesetz über Ausländerinnen und Ausländer1) abschliessen.
+Das Amt kann Integrationsvereinbarungen gemäss dem Bundesgesetz über Ausländerinnen und Ausländer3) abschliessen.
 2
-Kantonale oder kommunale Behörden können für den Abschluss von weiterführenden Vereinbarungen zur Integration über gesetzliche Verpflichtungen in ihrem
-Zuständigkeitsbereich mit einer Ausländerin oder einem Ausländer die Fachstelle Integration beratend beiziehen.
+Kantonale oder kommunale Behörden können für den Abschluss von weiterführenden Vereinbarungen zur Integration über gesetzliche Verpflichtungen in ihrem Zuständigkeitsbereich mit einer Ausländerin oder einem Ausländer die Fachstelle Integration beratend beiziehen.
 3
 Das Amt ist über abgeschlossene weiterführende Vereinbarungen zur Integration in
 Kenntnis zu setzen.
 
-1)
+3)
 
 SR 142.20
 
@@ -259,14 +257,13 @@ Sie stellen Angebote bereit, um allen Anspruchsberechtigten ungeachtet ihrer Her
 2
 Gemeinden, welche die erforderlichen Integrationsmassnahmen zur sprachlichen
 Förderung von Kindern und Jugendlichen im Rahmen der Regelstrukturen der
-Grundschule nicht gemäss den Richtlinien des Erziehungs-, Kultur- und Umwelt schutzdepartements bereitgestellt haben, können vom Amt für Berufsbildung zur
+Grundschule nicht gemäss den Richtlinien des Erziehungs-, Kultur- und Umweltschutzdepartements bereitgestellt haben, können vom Amt für Berufsbildung zur
 Übernahme der Kosten von Sprachkursen im Hinblick auf die berufliche Integration
 verpflichtet werden.
 Art. 25
 2. Subsidiäre Integrationsförderung
 1
-An Integrationsprojekte oder -massnahmen, die keiner Strukturfinanzierung
-zugänglich sind, können finanzielle Beiträge gewährt werden.
+An Integrationsprojekte oder -massnahmen, die keiner Strukturfinanzierung zugänglich sind, können finanzielle Beiträge gewährt werden.
 2
 Im Sinne einer Anschubfinanzierung können zeitlich befristet finanzielle Beiträge
 an Integrationsmassnahmen gewährt werden, sofern die Regelstrukturen den spezifischen Bedürfnissen nicht genügend Rechnung tragen. Bei ausgewiesenem Bedarf
@@ -293,8 +290,7 @@ Art. 27
 2. Förderungsbereiche
 1
 Finanzielle Beiträge werden im Rahmen der bewilligten Kredite gewährt, sofern
-die Anforderungen des Integrationsprogramms erfüllt sind. Es besteht kein Anspruch
-auf einen finanziellen Beitrag.
+die Anforderungen des Integrationsprogramms erfüllt sind. Es besteht kein Anspruch auf einen finanziellen Beitrag.
 2
 Integrationsprojekte oder -massnahmen, die nicht den Bundesvorgaben (Schwerpunktprogramm) entsprechen, können finanziell unterstützt werden, wenn sie der
 strategischen Ausrichtung der kantonalen Integrationsförderung entsprechen. Diese
@@ -305,10 +301,11 @@ Art. 28
 3. Zusicherungs- und Auszahlungskompetenzen
 1
 Das Amt kann an Integrationsprojekte oder -massnahmen einmalige finanzielle
-Beiträge bis 100 000 Franken und jährlich wiederkehrende Beiträge bis 50 000 Franken gewähren.
+Beiträge bis 100 000 Franken und jährlich wiederkehrende Beiträge über drei und
+mehr Jahre bis 40 000 Franken gewähren. *
 2
 Die Bewilligung von höheren einmaligen oder jährlich wiederkehrenden Beiträgen
-richtet sich nach Artikel 51 Finanzverordnung.
+richtet sich nach Artikel 44 der Verordnung über den kantonalen Finanzhaushalt4). *
 3
 Bei einmaligen oder wiederkehrenden finanziellen Beiträgen über 30 000 Franken
 bedarf es einer Leistungsvereinbarung. Bei tieferen finanziellen Beiträgen können
@@ -330,11 +327,15 @@ Art. 30
 Nach Abschluss des Integrationsprojektes oder -massnahme sind dem Amt entsprechend den Vorgaben ein Schlussbericht sowie die Schlussabrechnung einzureichen.
 2
 Bei mehrjährigen Integrationsprojekten oder -massnahmen sind überdies jährlich
-Zwischenberichte nach Vorgaben des Amtes sowie die Jahresschlussabrechnung einzureichen.
+Zwischenberichte nach Vorgaben des Amtes sowie die Jahresschlussabrechnung
+einzureichen.
 3
 Das Amt überprüft die Integrationsprojekte oder -massnahmen hinsichtlich der
 Zweckgebundenheit und Zielerreichung. Bei Nichterfüllen der Vorgaben können
 Kürzungen der bewilligten finanziellen Mittel vorgenommen werden.
+4)
+
+BR 710.110
 
 7
 
@@ -377,8 +378,7 @@ Das Amt hat die Integrationspauschale gemäss dem von der Regierung erlassenen
 Integrationskonzept für anerkannte Flüchtlinge und vorläufig aufgenommene Personen zweckgebunden zu verwenden.
 2
 Massnahmen und Projekte zur Förderung des Erwerbs einer Kantonssprache und
-der beruflichen Integration von anerkannten Flüchtlingen und vorläufig aufgenommenen Personen sind nach Möglichkeit mit bestehenden Integrationsprojekten und
--massnahmen zu koordinieren.
+der beruflichen Integration von anerkannten Flüchtlingen und vorläufig aufgenommenen Personen sind nach Möglichkeit mit bestehenden Integrationsprojekten und massnahmen zu koordinieren.
 3
 Das Amt überprüft die eingeleiteten Integrationsprojekte und -massnahmen auf deren Wirksamkeit und Nachhaltigkeit.
 4
@@ -417,8 +417,8 @@ sich weniger als sieben Jahre in der Schweiz aufhalten, sowie Schutzbedürftige 
 4
 Personen des Asylbereichs, die ihren Ausreisepflichten nicht nachkommen und
 nicht ausgeschafft werden können, werden in Ausreisezentren untergebracht, sofern
-sie die Voraussetzungen für Nothilfe erfüllen. In den Ausreisezentren wird einzig die
-gesetzliche Nothilfe gewährt.
+sie die Voraussetzungen für Nothilfe erfüllen. In den Ausreisezentren wird einzig
+die gesetzliche Nothilfe gewährt.
 Art. 36
 2. Kosten
 1
@@ -428,7 +428,8 @@ Art. 37
 3. Finanzieller Ausgleich
 1
 Ein finanzieller Ausgleich wird der Gemeinde nur gewährt, wenn die durch ein
-Kollektivzentrum entstehenden übermässigen finanziellen Belastungen nicht auf andere Weise refinanziert werden können.
+Kollektivzentrum entstehenden übermässigen finanziellen Belastungen nicht auf
+andere Weise refinanziert werden können.
 2
 Als übermässig gelten die Belastungen, wenn die notwendigen Ausgaben in den jeweiligen Bereichen eine Erhöhung von mindestens zehn Prozent zur Folge haben.
 3
@@ -514,14 +515,14 @@ Die zugesicherte Rückkehrhilfe verfällt, wenn die ausländische Person ohne en
 Art. 46
 4. Gewährung und Ausrichtung
 1
-Das Amt entscheidet nach freiem Ermessen über die Gewährung von Rückkehrhil fe.
+Das Amt entscheidet nach freiem Ermessen über die Gewährung von Rückkehrhilfe.
 2
-Das Verfahren um Gewährung und Ausrichtung der kantonalen Rückkehrhilfe richtet sich sinngemäss nach den Vorschriften des Bundes über die Rückkehrhilfe.
+Das Verfahren um Gewährung und Ausrichtung der kantonalen Rückkehrhilfe
+richtet sich sinngemäss nach den Vorschriften des Bundes über die Rückkehrhilfe.
 Art. 47
 5. Rückforderung
 1
-Ausländische Personen, die nach der Ausrichtung von Rückkehrhilfe nicht ausreisen oder wieder in die Schweiz einreisen, haben die ausgerichteten Leistungen
-zurückzuerstatten.
+Ausländische Personen, die nach der Ausrichtung von Rückkehrhilfe nicht ausreisen oder wieder in die Schweiz einreisen, haben die ausgerichteten Leistungen zurückzuerstatten.
 Art. 48
 Bundesrechtliche Rückkehrhilfe
 1
@@ -530,24 +531,23 @@ Liegen die Voraussetzungen für die Ausrichtung der bundesrechtlichen Rückkehrh
 Die ausländischen Personen haben keinen Anspruch auf eine Antragstellung für die
 Ausrichtung einer bundesrechtlichen Rückkehrhilfe.
 
+7. Schlussbestimmungen
+Art. 49
+5)
+
+Aufhebung und Änderung von Erlassen5)
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
 11
 
 618.110
-7. Schlussbestimmungen
-Art. 49
-
-Aufhebung und Änderung von Erlassen1)
-
 Art. 50
 Inkraftsetzung
 1
 Diese Verordnung tritt auf den 1. August 2009 in Kraft.
 
-1)
-
 12
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 618.110
 
@@ -559,6 +559,8 @@ Beschluss
 25.09.2012
 25.09.2012
 25.09.2012
+19.12.2019
+19.12.2019
 
 Inkrafttreten
 01.08.2009
@@ -567,6 +569,8 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.12.2012
+31.12.2019
+31.12.2019
 
 Element
 Erlass
@@ -575,6 +579,8 @@ Art. 1
 Art. 25 Abs. 3
 Art. 33 Abs. 4
 Art. 38
+Art. 28 Abs. 1
+Art. 28 Abs. 2
 
 Änderung
 Erstfassung
@@ -583,9 +589,12 @@ totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
--
+2019-035
+2019-035
 
 13
 
@@ -597,6 +606,8 @@ Erlass
 Art. 1
 Art. 15 Abs. 3
 Art. 25 Abs. 3
+Art. 28 Abs. 1
+Art. 28 Abs. 2
 Art. 33 Abs. 4
 Art. 38
 
@@ -607,6 +618,8 @@ Beschluss
 25.09.2012
 23.03.2010
 25.09.2012
+19.12.2019
+19.12.2019
 25.09.2012
 25.09.2012
 
@@ -615,6 +628,8 @@ Inkrafttreten
 01.11.2012
 01.04.2010
 01.12.2012
+31.12.2019
+31.12.2019
 01.12.2012
 01.12.2012
 
@@ -623,8 +638,12 @@ Erstfassung
 totalrevidiert
 aufgehoben
 aufgehoben
+geändert
+geändert
 aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2019-035
+2019-035
 -
