@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/62257/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/62258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Informatiksicherheit und über die Nutzung
 von Informatikmitteln
 (Informatiksicherheitsverordnung)
-vom 22. November 2016 (Stand 1. Januar 2019)
+vom 22. November 2016 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 19 Absatz 3, 20 Absätze 2 und 4 des Informatikgesetzes
@@ -83,7 +83,7 @@ Absatz 3 und 26 auch nichtkantonale Geräte darunter.
 3
 
 Die Begriffe der Personendaten und der Organe richten sich nach dem Gesetz über den
-Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 5.
+Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 19905.
 4
 
 Anonym bedeutet, dass keine Rückschlüsse auf eine einzelne Person möglich sind.
@@ -334,9 +334,8 @@ Nr. 26b
 § 14
 
 Entzug Zutritts- und Zugriffsrechte
-Zutritts- und Zugriffsrechte von Anwenderinnen und Anwendern, Auftragnehmern
-oder Drittbenutzern müssen von den zuständigen Organen sofort entzogen werden, wenn
-deren Anstellung, deren Auftrag oder eine entsprechende Nutzungsvereinbarung beendet
+Zutritts- und Zugriffsrechte von Anwenderinnen und Anwendern, Auftragnehmern oder
+Drittbenutzern müssen von den zuständigen Organen sofort entzogen werden, wenn deren Anstellung, deren Auftrag oder eine entsprechende Nutzungsvereinbarung beendet
 ist. Ändern Anstellung, Auftrag oder Nutzungsvereinbarung, sind die Zutritts- und Zugriffsrechte umgehend anzupassen.
 1
 
@@ -800,8 +799,8 @@ Nr. 26b
 
 15
 
-Die Umsetzung der §§ 8 Absatz 3 und 24 Absatz 1 hat bis zum 31. Dezember 2019 zu
-erfolgen.
+Die Umsetzung der §§ 8 Absatz 3 und 24 Absatz 1 hat bis zum 31. Dezember 2022 zu
+erfolgen. *
 
 16
 
@@ -811,22 +810,27 @@ Nr. 26b
 Element
 Erlass
 § 2 Abs. 1
+§ 35 Abs. 2
 
 Beschlussdatum
 22.11.2016
 20.11.2018
+10.12.2019
 
 Inkrafttreten
 01.01.2017
 01.01.2019
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 Fundstelle G
 G 2016-54
 G 2018-072
+G 2019-075
 
 Nr. 26b
 
@@ -836,19 +840,24 @@ Nr. 26b
 Beschlussdatum
 22.11.2016
 20.11.2018
+10.12.2019
 
 Inkrafttreten
 01.01.2017
 01.01.2019
+01.01.2020
 
 Element
 Erlass
 § 2 Abs. 1
+§ 35 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 Fundstelle G
 G 2016-54
 G 2018-072
+G 2019-075
