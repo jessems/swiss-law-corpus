@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/95501/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/95502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die berufliche Vorsorge der Magistraten *
-vom 23.06.1999 (Stand 01.01.2015)
+vom 23.06.1999 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 2 der
@@ -48,6 +48,85 @@ Die Magistraten der Justiz und der Staatsanwaltschaft sowie der Staatskanzler si
 
 …*
 
+Art. 2a *
+
+Massgebendes Gehalt
+
+Das massgebende Jahresgehalt der monatlich entlöhnten Magistraten besteht aus dem Grundgehalt und den allfälligen Erfahrungsanteilen. Der 13.
+Monatslohn und allfällige Gratifikationen sind nicht versichert.
+1
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+172.13
+Das massgebende Jahresgehalt der nicht monatlich entlöhnten Magistraten besteht aus dem ausbezahlten Bruttogehalt. Der 13. Monatslohn und
+allfällige Gratifikationen sind nicht versichert.
+2
+
+Art. 2b *
+
+Versichertes Gehalt
+
+Das versicherte Gehalt entspricht dem massgebenden Gehalt abzüglich
+eines Koordinationsbetrages.
+1
+
+Der Koordinationsbetrag entspricht 15 Prozent des massgebenden Gehaltes.
+2
+
+Das versicherte Gehalt dient als Basis für die Festlegung der Beiträge und
+Leistungen. Für die nicht monatlich entlöhnten Magistraten werden die Beiträge auf Basis des ausbezahlten Bruttogehalts abzüglich eines Koordinationsbetrages von 15 Prozent berechnet. Für letztere entspricht das versicherte Jahresgehalt der Kumulation der ausbezahlten Bruttogehälter der
+letzten 12 Monate, abzüglich des Koordinationsfaktors. Diese Bestimmung
+findet analoge Anwendung auf die variablen Bestandteile des Gehalts.
+3
+
+Das versicherte Gehalt wird an jede Änderung des massgebenden Gehalts angepasst.
+4
+
+Der Staatsrat erlässt mittels Verordnung die notwendigen Ausführungsbestimmungen.
+5
+
+Art. 2c *
+
+Referenzrentenalter
+
+Das Referenzrentenalter für sämtliche Magistraten entspricht dem gesetzlichen AHV-Rentenalter.
+1
+
+Art. 2d *
+
+Flexibles Rentenalter
+
+Die Magistraten verfügen über die Möglichkeit eines flexiblen Rentenalters
+zwischen 58 und 70 Jahren.
+1
+
+Nach Eintritt des gesetzlichen AHV-Rentenalters ist, in analoger Anwendung der Bestimmungen zum Personal der Kantonsverwaltung, die Zustimmung der zuständigen Behörde erforderlich.
+2
+
+2
+
+172.13
+Art. 2e *
+
+Finanzierung der Vorsorge
+
+Die Arbeitgeberbeiträge für die Altersvorsorge, die Risikoversicherung und
+die Deckung der administrativen Kosten der PKWAL machen insgesamt
+mindestens 12 Prozent und höchstens 14,5 Prozent der versicherbaren
+Lohnsumme aus. Ihre Höhe richtet sich nach den 57 Prozent der Finanzierung der Beiträge zulasten des Staates Wallis, der Risikostruktur und der
+Altersstruktur der Versicherten, den langfristigen Ertragsaussichten, der
+Änderung des technischen Zinssatzes und des Umwandlungssatzes sowie
+der Wirtschaftslage des Staates Wallis.
+1
+
+Die Versicherten der OPK erhalten die Möglichkeit, aus mindestens drei
+verschiedenen Sparmodellen auszuwählen. Durch höhere Sparbeiträge
+können sie ihre Altersgutschriften verbessern. Die zusätzlichen Sparbeiträge gehen ausschliesslich zu Lasten des Arbeitnehmers.
+2
+
 Art. 3 *
 
 Staatsräte
@@ -56,11 +135,6 @@ a) Allgemeines und Übergangsbestimmungen
 Die Mitglieder des Staatsrates, die ab dem 1. Januar 2015 gewählt werden, sind der PKWAL angeschlossen und deren Bestimmungen unterworfen.
 1
 
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-172.13
 Die Mitglieder des Staatsrates, die vor dem 1. Januar 2015 gewählt werden, unterstehen weiterhin der Ruhegehaltsordnung gemäss Reglement für
 eine Ruhegehaltsordnung der Magistraten der Exekutive, der Justiz und
 der Staatsanwaltschaft vom 30. März 1979 (nachfolgend: Reglement vom
@@ -85,6 +159,9 @@ Wallis integrierte Ordnung, die weder den Bundesbestimmungen über die
 berufliche Vorsorge noch den für diesen Bereich zuständigen Aufsichtsbehörden unterliegt.
 1
 
+3
+
+172.13
 Art. 3b *
 
 c) Finanzierung der Ruhegehaltsordnung
@@ -117,9 +194,6 @@ Altersjahr wird die Pension für jedes ganze oder angebrochene Jahr zwischen dem
 dem 58. Altersjahr um zwei Prozent verringert.
 4
 
-2
-
-172.13
 Die ausscheidenden Magistraten ohne Anspruch auf eine Pension erhalten eine Entschädigung, die basierend auf dem Jahresgehalt (inkl. 13. Mo natslohn), dem Alter bei Amtsantritt und der Dauer der Amtszeit gemäss
 Anhang zum vorliegenden Gesetz berechnet wird. Bruchteile eines Jahres
 werden prorata temporis berücksichtigt. Es wird keine Freizügigkeitsleistung gewährt.
@@ -135,8 +209,11 @@ Auf die bei Inkrafttreten dieses Gesetzes ausgerichteten Pensionen bleiben die f
 
 Art. 5 *
 
+4
+
 …
 
+172.13
 Art. 6
 
 b) Anschluss an die VPSW (PKWAL seit dem 1. Januar 2010) *
@@ -165,9 +242,6 @@ Art. 7
 Bei den Staatsräten, die zum Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes im Amt sind, erfolgt die Anwendung des Koordinationsbetrages für die Berechnung der Leistungen in Berücksichtigung der versicherten Gehälter (frühere und neue) im Verhältnis zu ihrer tatsächlichen Anwendungsdauer.
 1
 
-3
-
-172.13
 Andererseits findet die Klausel der Pensionskürzung im Falle des Rücktritts oder der Nichtwiederwahl vor dem erfüllten 58. Altersjahr keine Anwendung.
 2
 
@@ -189,6 +263,9 @@ Alle dem vorliegenden Text widersprechenden Bestimmungen gelten als
 aufgehoben.
 1
 
+5
+
+172.13
 Die Bestimmungen des Reglements vom 30. März 1979 bleiben nur insoweit gültig, soweit sie dem vorliegenden Gesetz und seiner Verordnung
 nicht entgegenstehen.
 2
@@ -219,9 +296,6 @@ Austrittsleistungen werden ebenfalls garantiert.
 Die vorliegende Änderung hebt unter Vorbehalt der Übergangsbestimmungen alle ihr widersprechenden Bestimmungen auf.
 3
 
-4
-
-172.13
 A1 Anhang 1 zu Artikel 3c Absatz 1 *
 Art. A1-1 * Berechnung der Entschädigung im Sinne von Artikel 3c Absatz
 5
@@ -264,6 +338,15 @@ von 50- bis 54-jährig
 40%
 
 38%
+
+6
+
+172.13
+Alter bei Amtsantritt
+
+Satz Mann
+
+Satz Frau
 
 von 55- bis 59-jährig
 
@@ -316,7 +399,7 @@ Koeffizient
 
 10.80
 
-5
+7
 
 172.13
 
@@ -485,7 +568,47 @@ Art. A1-1
 
 eingefügt
 
-6
+14.12.2018
+
+01.01.2020
+
+Art. 2a
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 2b
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 2c
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 2d
+
+eingefügt
+
+14.12.2018
+
+01.01.2020
+
+Art. 2e
+
+eingefügt
+
+8
 
 Quelle Publikation
 RO/AGS 1999 f 385 | d
@@ -528,6 +651,16 @@ BO/Abl. 27/2014,
 51/2014
 BO/Abl. 27/2014,
 51/2014
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
 
 172.13
 
@@ -591,6 +724,46 @@ Art. 2 Abs. 3
 01.01.2015
 
 aufgehoben
+
+Art. 2a
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 2b
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 2c
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 2d
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
+
+Art. 2e
+
+14.12.2018
+
+01.01.2020
+
+eingefügt
 
 Art. 3
 
@@ -711,6 +884,16 @@ BO/Abl. 38/2010,
 52/2010
 BO/Abl. 27/2014,
 51/2014
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
 BO/Abl. 27/2014,
 51/2014
 BO/Abl. 27/2014,
@@ -738,4 +921,4 @@ BO/Abl. 27/2014,
 BO/Abl. 27/2014,
 51/2014
 
-7
+9

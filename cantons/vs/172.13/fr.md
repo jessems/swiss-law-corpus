@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/95501/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/95502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur la prévoyance professionnelle des
 magistrats *
-du 23.06.1999 (état 01.01.2015)
+du 23.06.1999 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 lettre a et 42 alinéa 2 de la Constitution canto nale;
@@ -50,6 +50,86 @@ celle-ci. *
 
 …*
 
+Art. 2a *
+
+Traitement déterminant
+
+Le traitement annuel déterminant des magistrats rémunérés au mois est
+représenté par le traitement de base et les éventuelles parts d’expérience.
+Le 13e salaire et les gratifications éventuelles ne sont pas assurés.
+1
+
+* Tableaux des modifications à la fin du document
+
+1
+
+172.13
+Le traitement annuel déterminant des magistrats non rémunérés au mois
+est représenté par le traitement brut servi. Le 13 e salaire et les gratifications éventuelles ne sont pas assurées.
+2
+
+Art. 2b *
+
+Traitement assuré
+
+Le traitement assuré est égal au traitement déterminant réduit d’un montant de coordination.
+1
+
+Le montant de coordination est égal à 15 pour cent du traitement déterminant.
+2
+
+Le traitement assuré sert de base à la détermination des cotisations et
+des prestations. Pour les magistrats non rémunérés au mois, les cotisations sont calculées sur la base du traitement brut servi diminué d’un montant de coordination de 15 pour cent. Pour ces derniers, le traitement assuré annuel correspond au cumul des traitements bruts servis au cours des
+12 derniers mois, diminué du facteur de coordination. Cette disposition est
+applicable par analogie aux éléments variables du traitement.
+3
+
+Le traitement assuré est adapté à chaque modification du traitement déterminant.
+4
+
+5
+
+Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance.
+
+Art. 2c *
+
+Age de référence de la retraite
+
+L'âge de référence pour la retraite de tous les magistrats correspond à
+l’âge de retraite légal AVS.
+1
+
+Art. 2d *
+
+Age de la retraite flexible
+
+Les magistrats ont la possibilité d’avoir un âge flexible de retraite entre 58
+et 70 ans.
+1
+
+Au-delà de l’âge légal AVS, l’accord de l’autorité compétente est nécessaire, par analogie aux dispositions régissant le personnel de l’administration cantonale.
+2
+
+2
+
+172.13
+Art. 2e *
+
+Financement de la prévoyance
+
+Les cotisations patronales pour la prévoyance vieillesse, l’assurance
+risque et la couverture des frais administratifs de CPVAL représentent globalement au moins 12 pour cent et au plus 14,5 pour cent de la masse salariale assurable. Leur montant est déterminé en fonction de la part de 57
+pour cent du financement des cotisations à charge de l’Etat du Valais, de la
+structure des risques et de la structure des âges des assurés, des perspectives de rendement à long terme, de la modification du taux d’intérêt technique et des taux de conversion ainsi que de la situation économique de
+l’Etat du Valais.
+1
+
+Les assurés de la CPO peuvent choisir au minimum entre 3 modèles
+d'épargne différents. Ils peuvent améliorer leurs bonifications de vieillesse
+grâce à des cotisations d'épargne plus élevées. Les cotisations d'épargne
+supplémentaires sont exclusivement à la charge de l'employé.
+2
+
 Art. 3 *
 
 Conseillers d'Etat
@@ -59,11 +139,6 @@ Les membres du Conseil d'Etat élus dès le 1er janvier 2015 sont affiliés à
 CPVAL et soumis aux dispositions régissant celle-ci.
 1
 
-* Tableaux des modifications à la fin du document
-
-1
-
-172.13
 Les membres du Conseil d'Etat élus avant le 1 er janvier 2015 demeurent
 soumis au régime de pensions établi par le règlement concernant le régime
 de pensions des magistrats de l'ordre exécutif, judiciaire et du Ministère public du 30 mars 1979 (ci-après: règlement du 30 mars 1979) sous réserve
@@ -96,6 +171,9 @@ Les contributions des magistrats sont portées en recettes dans les
 comptes de l'Etat du Valais.
 1
 
+3
+
+172.13
 Les montants nécessaires au paiement des prestations (pensions, indemnités) sont prélevés sur le compte de l'Etat du Valais et constituent des dépenses.
 2
 
@@ -121,9 +199,6 @@ ou fraction d'année de différence entre l'âge du bénéficiaire à l'ouvertur
 droit à la pension et l'âge de 58 ans.
 4
 
-2
-
-172.13
 Les magistrats sortant qui n'ont pas droit à une pension reçoivent une indemnité calculée sur la base du traitement annuel (y.c. le 13 e salaire), de
 l'âge d'entrée en fonction et de la durée de fonction conformément à l'annexe de la présente loi. Une fraction d'année est prise en compte prorata
 temporis. Aucune prestation de libre passage n'est attribuée.
@@ -152,6 +227,9 @@ cantonaux), respectivement seize ans (autres magistrats), sont affiliés à la
 CPPEV conformément à l'article 2 de la présente loi.
 1
 
+4
+
+172.13
 L'Etat transfère à la CPPEV les prestations de libre passage, conformément à l'article 13 du règlement du 30 mars 1979 et aux dispositions du
 droit fédéral en matière de prévoyance professionnelle, et verse, en sus, à
 dite caisse des montants complémentaires affectés au rachat d'années
@@ -177,9 +255,6 @@ pension en cas de démission ou de non-réélection avant l'âge de 58 ans
 révolus.
 2
 
-3
-
-172.13
 Art. 8 *
 
 Ordonnance et règlement
@@ -213,6 +288,9 @@ La présente loi est sujette au référendum facultatif.
 
 La présente loi entre en vigueur le 1er janvier 2000.
 
+5
+
+172.13
 T1 Disposition transitoire de la modification du 12.06.2014 *
 Art. T1-1 *
 Les pensions en cours lors de l’entrée en vigueur de la présente modification demeurent régies par les anciennes dispositions et sont garanties à
@@ -232,9 +310,6 @@ L'indemnité au sens de l'article 3a alinéa 5 est déterminée en appliquant
 au dernier traitement annuel (y.c. le 13 e salaire) les éléments de calcul suivants:
 1
 
-4
-
-172.13
 Age d'entrée en fonction
 
 Taux homme
@@ -298,6 +373,13 @@ Coefficient
 
 2.05
 
+6
+
+172.13
+Année de fonction
+
+Coefficient
+
 3
 
 3.25
@@ -322,7 +404,7 @@ Coefficient
 
 10.80
 
-5
+7
 
 172.13
 
@@ -495,6 +577,46 @@ Art. A1-1
 
 introduit
 
+14.12.2018
+
+01.01.2020
+
+Art. 2a
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 2b
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 2c
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 2d
+
+introduit
+
+14.12.2018
+
+01.01.2020
+
+Art. 2e
+
+introduit
+
 RO/AGS 1999 f 385 | d
 391
 RO/AGS 2009 f 84, 382
@@ -535,8 +657,18 @@ BO/Abl. 27/2014,
 51/2014
 BO/Abl. 27/2014,
 51/2014
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
 
-6
+8
 
 modifié
 
@@ -598,6 +730,46 @@ Art. 2 al. 3
 01.01.2015
 
 abrogé
+
+Art. 2a
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 2b
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 2c
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 2d
+
+14.12.2018
+
+01.01.2020
+
+introduit
+
+Art. 2e
+
+14.12.2018
+
+01.01.2020
+
+introduit
 
 Art. 3
 
@@ -717,6 +889,16 @@ BO/Abl. 38/2010,
 52/2010
 BO/Abl. 27/2014,
 51/2014
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
+RO/AGS 2019-105,
+2019-106
 BO/Abl. 27/2014,
 51/2014
 BO/Abl. 27/2014,
@@ -753,4 +935,8 @@ Art. 1 al. 2
 
 Art. 2 al. 1
 
-7
+9
+
+172.13
+
+10
