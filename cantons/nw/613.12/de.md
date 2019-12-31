@@ -3,95 +3,83 @@ jurisdiction: "NW"
 number: "613.12"
 title: "Vollzugsverordnung betreffend die Entschädigung für die Angehörigen der Feuerwehr"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/181438/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/613.12/versions/812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32155"
-format: "pdf"
+format: "lexwork"
 ---
 
 613.12
-Vollzugsverordnung
-betreffend die Entschädigung für die Angehörigen der
-Feuerwehr
+
+Vollzugsverordnung<br>betreffend die Entschädigung für die Angehörigen der Feuerwehr
+
 (Feuerwehrentschädigungsverordnung, FEV)
-vom 27. März 20181
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 35
-des Gesetzes vom 13. Dezember 2017 über den Brandschutz und die
-Feuerwehr (Brandschutz- und Feuerwehrgesetz, BFG)2,
-bes c h l ies s t:
-§1
+vom 27.03.2018 (Stand 01.01.2020)
 
-Geltungsbereich
+Der Regierungsrat von Nidwalden,
 
-Diese Verordnung regelt die Entschädigungen für die Angehörigen der
-Feuerwehr in den Gemeinden.
-§2
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 35 des Gesetzes vom 13. Dezember 2017 über den Brandschutz und die Feuerwehr (Brandschutz- und Feuerwehrgesetz, BFG)[^1],
 
-Entschädigungen
-1. Grundsätze
+beschliesst:
 
-Für Ernstfälle gemäss Art. 19 BFG2 sowie für andere Dienstleistungen
-gemäss Art. 20 BFG werden je Stunde die folgenden Entschädigungen
-ausgerichtet:
-1. für die Offiziere Fr. 40.-;
-2. für die Unteroffiziere Fr. 35.-;
-3. für die Mitglieder der Mannschaft Fr. 30.-.
-2 Für alle übrigen Verrichtungen für die Feuerwehr, wie insbesondere
-für Übungen, Feuerwachen, Wartungs- und Instandstellungsarbeiten,
-Dienstfahrten sowie das Erstellen von Einsatzplänen werden unter Vorbehalt von § 3 je Stunde Fr. 25.- ausgerichtet.
-3 Die Abrechnung erfolgt je angefangene halbe Stunde.
-4 Für bestimmte Aufgaben gemäss Abs. 2 können die Gemeinden im
-Feuerwehrreglement anstelle von Stundenentschädigungen Pauschalen
-vorsehen.
-1
+###### § 1 Geltungsbereich
 
-Stand: 1. Juli 2018
+<sup>1</sup> Diese Verordnung regelt die Entschädigungen für die Angehörigen der Feuerwehr in den Gemeinden.
 
-1
+###### § 2 Entschädigungen 1. Grundsätze
 
-613.12
-§3
+<sup>1</sup> Für Ernstfälle gemäss Art. 21 BFG[^2] sowie für andere Dienstleistungen gemäss Art. 22 BFG werden je Stunde die folgenden Entschädigungen ausgerichtet: \*
 
-Feuerwehrentschädigungsverordnung, FEV
+- 1. für die Offiziere:
+- 2. für die Unteroffiziere:
+- 3. für die Mitglieder der Mannschaft:
 
-2. Pikettdienst
+<sup>2</sup> Für alle übrigen Verrichtungen für die Feuerwehr, wie insbesondere für Übungen, Feuerwachen, Wartungs- und Instandstellungsarbeiten, Dienstfahrten sowie das Erstellen von Einsatzplänen werden unter Vorbehalt von § 3 je Stunde Fr. 25.– ausgerichtet.
 
-Für den Pikettdienst an Sonn- und Feiertagen wird eine Pauschalentschädigung von Fr. 100.- pro Tag ausgerichtet.
-§4
+<sup>3</sup> Die Abrechnung erfolgt je angefangene halbe Stunde.
 
-3. Aus- und Weiterbildung
+<sup>4</sup> Für bestimmte Aufgaben gemäss Abs. 2 können die Gemeinden im Feuerwehrreglement anstelle von Stundenentschädigungen Pauschalen vorsehen.
 
-Für den Besuch von Aus- und Weiterbildungen werden die folgenden
-pauschalen Entschädigungen ausgerichtet:
-1. für Ganztagesanlässe Fr. 300.-;
-2. für Halbtagesanlässe Fr. 150.-.
-§5
+###### § 3 2. Pikettdienst
 
-Spesen
+<sup>1</sup> Für den Pikettdienst an Sonn- und Feiertagen wird eine Pauschalentschädigung von Fr. 100.– pro Tag ausgerichtet.
 
-Die Angehörigen der Feuerwehr haben Anspruch auf Ersatz der Spesen,
-die mit dem Besuch von Aus- und Weiterbildungen und dergleichen in
-Zusammenhang stehen.
-§6
+###### § 4 3. Aus- und Weiterbildung
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Für den Besuch von Aus- und Weiterbildungen werden die folgenden pauschalen Entschädigungen ausgerichtet:
 
-Die Vollzugsverordnung vom 4. Dezember 2012 zum Feuerschutzgesetz
-betreffend die Entschädigung für die Angehörigen der Feuerwehr (Feuerwehrentschädigungsverordnung, FEV)3 wird aufgehoben.
-§7
+- 1. für Ganztagesanlässe:
+- 2. für Halbtagesanlässe:
 
-Inkrafttreten
+###### § 5 Spesen
 
-Diese Verordnung tritt am 1. Juli 2018 in Kraft.
-____________________
-1
+<sup>1</sup> Die Angehörigen der Feuerwehr haben Anspruch auf Ersatz der Spesen, die mit dem Besuch von Aus- und Weiterbildungen und dergleichen in Zusammenhang stehen.
+
+###### § 6 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Vollzugsverordnung vom 4. Dezember 2012 zum Feuerschutzgesetz betreffend die Entschädigung für die Angehörigen der Feuerwehr (Feuerwehrentschädigungsverordnung, FEV)[^3] wird aufgehoben.
+
+###### § 7 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2018 in Kraft.
 
 A 2018, 656
-NG 613.1
-3
-A 2012, 1881
-2
 
-2
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.03.2018 | 01.07.2018 | Erlass | Erstfassung | A 2018, 656 |
+| 10.12.2019 | 01.01.2020 | § 2 Abs. 1 | geändert | A 2019, 2233 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.03.2018 | 01.07.2018 | Erstfassung | A 2018, 656 |
+| § 2 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
+
+[^1]: NG 613.1
+[^2]: NG 613.1
+[^3]: A 2012, 1881
