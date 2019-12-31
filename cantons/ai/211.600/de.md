@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.600"
 title: "Geodatengesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.600/versions/1160/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.600/versions/1729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geodatengesetz
 
 (GeoDG)
 
-vom 01.05.2011 (Stand 01.07.2011)
+vom 01.05.2011 (Stand 01.01.2020)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>1</sup> Geodaten des kantonalen Rechts sind öffentlich zugänglich und können von jeder Person genutzt werden, sofern dem keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen oder nicht das übrige kantonale Recht anderes vorschreibt.
 
-<sup>2</sup> Zugang und Nutzung unterliegen, soweit das Gesetz keine besondere Vorschrift enthält, dem Gesetz über den Datenschutz. Sie können an Bedingungen und Auflagen geknüpft werden.
+<sup>2</sup> Zugang und Nutzung unterliegen, soweit das Gesetz keine besondere Vorschrift enthält, der Datenschutzgesetzgebung. Sie können an Bedingungen und Auflagen geknüpft werden. \*
 
 ###### Art. 7 Austausch unter Behörden
 
@@ -194,9 +194,11 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 01.05.2011 | 01.07.2011 | Erlass | Erstfassung | - |
+| 28.04.2019 | 01.01.2020 | Art. 6 Abs. 2 | geändert | 2019-31 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 01.05.2011 | 01.07.2011 | Erstfassung | - |
+| Art. 6 Abs. 2 | 28.04.2019 | 01.01.2020 | geändert | 2019-31 |
