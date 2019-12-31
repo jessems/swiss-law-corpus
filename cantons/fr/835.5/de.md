@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.5"
 title: "Jugendgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.5/versions/5566/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.5/versions/6122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jugendgesetz
 
 (JuG)
 
-vom 12.05.2006 (Fassung in Kraft getreten am 01.01.2013)
+vom 12.05.2006 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -164,7 +164,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat bezeichnet die Direktion, die die Stelle einer oder eines Jugendbeauftragten besetzt[^2] und im Rahmen des Staatsvoranschlags die spezifischen Finanzmittel für die Wahrnehmung dieses Auftrags erteilt.
 
-<sup>2</sup> Die Stelle wird mit je einer Vertreterin oder einem Vertreter der beiden Sprachgemeinschaften besetzt.
+<sup>2</sup> Die Anstellung erfolgt unter Berücksichtigung der Interessen der beiden Sprachgemeinschaften. Die Stelle kann im Jobsharing besetzt werden.
 
 ###### Art. 19 Jugendbeauftragte/r – Aufgaben
 
@@ -266,6 +266,14 @@ beschliesst:
 
 <sup>2</sup> Wenn der Unterhalt von Kindern oder Jugendlichen nach den Grundsätzen der Sozialhilfe vom Gemeinwesen übernommen werden muss, geht die Unterhaltsforderung gegenüber Vater und Mutter an das Gemeinwesen über.
 
+###### Art. 30a Aufsicht über die Ausübung des persönlichen Verkehrs
+
+<sup>1</sup> Die Direktion kann Leistungsaufträge mit geeigneten Stellen, die Kindesschutzmassnahmen umsetzen, abschliessen.
+
+<sup>2</sup> Diese Aufträge betreffen namentlich die Aufsicht über die Ausübung des persönlichen Verkehrs des Kindes mit seiner Mutter und seinem Vater.
+
+<sup>3</sup> Die beauftragten Stellen berichten über die Aufgabenerfüllung und leiten die erforderlichen Informationen an die Direktion weiter.
+
 ## 4.4 Familienexterne Betreuung
 
 ###### Art. 31 Begriff
@@ -325,6 +333,8 @@ beschliesst:
 | 15.06.2012 | Art. 22 | geändert | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 23 | geändert | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 24 | geändert | 01.01.2013 | 2012_052 |
+| 11.09.2019 | Art. 18 Abs. 2 | geändert | 01.01.2020 | 2019_072 |
+| 11.09.2019 | Art. 30a | eingefügt | 01.01.2020 | 2019_072 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -332,9 +342,11 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.05.2006 | 01.01.2007 | 2006_039 |
 | Art. 8 | geändert | 09.06.2011 | 01.10.2011 | 2011_054 |
+| Art. 18 Abs. 2 | geändert | 11.09.2019 | 01.01.2020 | 2019_072 |
 | Art. 22 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 23 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 24 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 30a | eingefügt | 11.09.2019 | 01.01.2020 | 2019_072 |
 
 [^1]: Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
 [^2]: Heute: Direktion für Gesundheit und Soziales.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.5"
 title: "Jugendgesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.5/versions/5566/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.5/versions/6122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'enfance et la jeunesse
 
 (LEJ)
 
-du 12.05.2006 (version entrée en vigueur le 01.01.2013)
+du 12.05.2006 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -164,7 +164,7 @@ Décrète:
 
 <sup>1</sup> Le Conseil d'Etat désigne la Direction chargée de pourvoir le poste de délégué-e à l'enfance et à la jeunesse[^2] et d'allouer, dans le cadre du budget de l'Etat, les moyens financiers spécifiques pour la réalisation de cette mission.
 
-<sup>2</sup> Le poste est occupé par deux personnes représentant les deux communautés linguistiques.
+<sup>2</sup> L'engagement est fait dans le respect des intérêts des deux communautés linguistiques. Le poste peut être occupé en «job-sharing».
 
 ###### Art. 19 Poste de délégué-e à l'enfance et à la jeunesse – Tâches
 
@@ -266,6 +266,14 @@ Décrète:
 
 <sup>2</sup> Lorsque l'entretien des enfants ou des jeunes doit être assumé selon les principes de l'aide sociale par la collectivité publique, celle-ci exerce son droit de subrogation à l'encontre des père et mère.
 
+###### Art. 30a Surveillance de l'exercice des relations personnelles
+
+<sup>1</sup> La Direction peut conclure des mandats de prestations avec les structures spécialisées qui assument des mesures de protection de l'enfant.
+
+<sup>2</sup> Les mandats portent notamment sur la surveillance de l'exercice des relations personnelles de l'enfant avec ses père et mère.
+
+<sup>3</sup> Les délégataires rendent compte de l'exécution de la tâche et transmettent les informations requises à la Direction.
+
 ## 4.4 Milieux d'accueil extrafamiliaux
 
 ###### Art. 31 Définition
@@ -325,6 +333,8 @@ Décrète:
 | 15.06.2012 | Art. 22 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 23 | modifié | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 24 | modifié | 01.01.2013 | 2012_052 |
+| 11.09.2019 | Art. 18 al. 2 | modifié | 01.01.2020 | 2019_072 |
+| 11.09.2019 | Art. 30a | introduit | 01.01.2020 | 2019_072 |
 
 # Tableau des modifications – Par article
 
@@ -332,9 +342,11 @@ Décrète:
 |---|---|---|---|---|
 | Acte | acte de base | 12.05.2006 | 01.01.2007 | 2006_039 |
 | Art. 8 | modifié | 09.06.2011 | 01.10.2011 | 2011_054 |
+| Art. 18 al. 2 | modifié | 11.09.2019 | 01.01.2020 | 2019_072 |
 | Art. 22 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 23 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 24 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 30a | introduit | 11.09.2019 | 01.01.2020 | 2019_072 |
 
 [^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
 [^2]: Actuellement: Direction de la santé et des affaires sociales.
