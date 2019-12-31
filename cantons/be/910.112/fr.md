@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101171/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 910.112
 
 Ordonnance
-sur la préservation des bases naturelles de la vie et des paysages
+sur la préservation des bases naturelles de la vie et des paysages *
 (OPBNP)
-du 05.11.1997 (état au 01.01.2019)
+du 05.11.1997 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 41, 44, 45 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB)1),
@@ -32,21 +32,23 @@ La présente ordonnance contient les dispositions d'exécution de la loi cantona
 Art. 2 *
 Principe
 1
-L’Office de l’agriculture et de la nature (OAN) entretient un Service de la protection des sols.
+L’Office de l’agriculture et de la nature (OAN) comprend un Service des sols. *
 2
 
-a
+Ce service
+
+surveille et évalue les sols au sens de l’ordonnance fédérale du 1 er juillet
+1998 sur les atteintes portées aux sols (OSol)2);
+a1 * recense et exploite des informations sur les sols;
 b
-c
+prend les mesures préventives nécessaires;
+c * dresse un rapport périodique sur l’état des sols bernois et les mesures
+prises pour les exploiter durablement;
+d * a compétence pour exécuter les dispositions fédérales et cantonales
+concernant la protection des sols dans la construction;
+a
 
 1)
-
-Ce service
-surveille et évalue les sols au sens de l’ordonnance fédérale du 1 er juillet
-1998 sur les atteintes portées aux sols (OSol) 2);
-prend les mesures préventives nécessaires;
-dresse un rapport périodique sur l’état des sols bernois et les mesures
-prises pour les exploiter durablement.
 
 RSB 910.1
 RS 814.12
@@ -55,8 +57,17 @@ RS 814.12
 2)
 
 910.112
+e*
+
+f*
 
 2
+
+établit des rapports spécialisés à l'intention de l'Office des affaires communales et de l’organisation du territoire (OACOT), conformément à l'article 22 du décret du 22 mars 1994 concernant la procédure d'octroi du
+permis de construire (DPC)3), lorsqu'un projet de construction hors de la
+zone à bâtir affecte des intérêts agricoles;
+établit des rapports spécialisés en cas d'utilisation de terres cultivables et
+de surfaces d'assolement.
 
 Art. 2a *
 Encouragement d’une exploitation durable des ressources *
@@ -84,11 +95,74 @@ L’OAN verse les subventions dans le cadre des crédits approuvés. *
 
 Si les crédits approuvés s’avèrent insuffisants, la priorité est donnée aux subventions versées à des surfaces pour lesquelles existent déjà des obligations
 contractuelles. Les subventions pour les mesures les plus coûteuses sont ensuite réduites ou supprimées en premier lieu. *
+
+3)
+
+RSB 725.1
+
+3
+
+910.112
+
 3
 
 S’il s’avère nécessaire, au moment du versement des subventions, de faire
-un choix parmi les surfaces nouvellement déclarées, la préférence sera donnée aux surfaces subventionnées par la Confédération, pour autant que le ver sement de subventions cantonales constitue une condition préalable à l’octroi
+un choix parmi les surfaces nouvellement déclarées, la préférence sera donnée aux surfaces subventionnées par la Confédération, pour autant que le versement de subventions cantonales constitue une condition préalable à l’octroi
 de subventions fédérales. *
+Art. 2c *
+Tâches découlant de la protection des sols dans la construction
+1
+L'exécution de la protection des sols dans la construction a en particulier pour
+objectif
+a
+b
+
+d'éviter le compactage du sol;
+de garantir des apports de terre non polluée sur les couches supérieure et
+sous-jacente du sol ou le décapage de celles-ci dans les régles de l'art
+(remodelage de terrain);
+c
+de garantir des remises en culture respectueuses du sol.
+2
+Le Service des sols doit être entendu dans toute procédure administrative
+portant sur les sols. Il établit des rapports spécialisés sur les projets en ques tion.
+Art. 2d *
+
+Permis de construire obligatoire et exigences légales de protection du sol
+1
+Compte tenu de l'article 7 DPC, tout remodelage de terrain est soumis à l'obtention d'un permis de construire, sous réserve de l'article 6, alinéa 1, lettre i
+DPC.
+2
+
+Les remodelages de terrain hors de la zone à bâtir sont en principe soumis à
+l'exigence de l'amélioration des indices d'aptitude culturale par rapport à l'état
+antérieur du terrain (obligation d'amélioration).
+3
+
+Ils ne doivent en principe entraîner aucune modification des couches et de la
+structure du sol qui pourrait compromettre sa fertilité à long terme ou porter atteinte à l’environnement (interdiction de dégradation).
+Art. 2e *
+Charges relatives à la protection des sols
+1
+Le Service des sols peut demander d'assortir le permis de construire des
+charges suivantes:
+a
+b
+c
+
+fourniture d'un programme de protection des sols;
+suivi du projet de construction par un expert certifié ou une experte certifiée des sols;
+édiction de mesures pour parer aux atteintes biologiques, chimiques et
+physiques portées aux sols;
+
+910.112
+d
+e
+
+4
+
+respect des prescriptions pour la réalisation de travaux de terrassement;
+réalisation de mesures de remise en culture.
 
 3…*
 Art. 3 *
@@ -106,10 +180,6 @@ Art. 5 *
 Art. 6 *
 
 …
-
-3
-
-910.112
 
 Art. 7 *
 
@@ -142,6 +212,15 @@ l’octroi de subventions fédérales au sens de l'article 61 de l’ordonnance 
 
 Les subventions ne sont versées qu'à des exploitants et exploitantes qui ont
 droit à des contributions à la biodiversité selon l'OPD. *
+
+1)
+
+RS 910.13
+
+5
+
+910.112
+
 Art. 13 *
 Parcelles et objets donnant droit à subvention
 1
@@ -153,20 +232,12 @@ d*
 e
 f*
 
-1)
-
 font partie de la surface agricole utile,
 sont aménagés et exploités selon les directives d'un projet de mise en réseau approuvé,
 …
 …
 ne se situent pas dans la zone à bâtir,
 ont été déclarés en tant que surfaces ou objets de promotion de la biodiversité lors du recensement des données agricoles de l'année en cours.
-
-RS 910.13
-
-910.112
-
-4
 
 Art. 14 *
 
@@ -208,6 +279,11 @@ et en les consultant. *
 
 La teneur des projets de mise en réseau doit être harmonisée avec celle des
 plans et concepts nationaux et cantonaux existants. *
+
+910.112
+
+6
+
 3
 
 L'OAN peut édicter des directives formelles relatives à l'harmonisation de la
@@ -222,11 +298,6 @@ Art. 15b * 3a.Tâches du service de coordination régional (SCR)
 Le SCR consolide le rapport de projet visé à l'article 17, alinéa 1 ainsi que le
 rapport intermédiaire et le rapport final conformément aux prescriptions de
 l'OAN.
-
-5
-
-910.112
-
 2
 
 En vertu de l'article 20, alinéa 4, il examine chaque année les surfaces et objets de promotion de la biodiversité nouvellement déclarés pour les subventions à la mise en réseau conformément aux prescriptions de l'OAN.
@@ -256,6 +327,11 @@ conférence régionale, la région d'aménagement ou le parc naturel régional.
 3
 
 L'OAN dispose d'un siège permanent au sein du SCR. Ce siège peut être délégué à un spécialiste approprié.
+
+7
+
+910.112
+
 4
 
 L'OAN peut convoquer un groupe de suivi du SCR; la convocation est impérative sur proposition d'au moins un tiers des membres du SCR. Composé de
@@ -276,10 +352,7 @@ mise en réseau selon l'OPD seront abrogés le 1er janvier 2017. *
 
 …*
 
-910.112
 3
-
-6
 
 …*
 
@@ -309,6 +382,10 @@ l'annexe 4, lettre B, chiffre 4.3 OPD. *
 
 …*
 
+910.112
+
+8
+
 Art. 17a * Recours à des consultants ou consultantes *
 1
 Pour la vulgarisation en matière de mise en réseau selon
@@ -334,10 +411,6 @@ l’aide financière de la Confédération selon l’article 61, alinéa 4 OPD.
 
 …*
 
-7
-
-910.112
-
 Art. 19 *
 Durée d'utilisation obligatoire et exploitation
 1
@@ -351,15 +424,19 @@ Après le terme de la période de réalisation du projet de mise en réseau, les
 exploitants et exploitantes peuvent décider s'il convient de maintenir la surface
 ou l'objet comme élément de mise en réseau pour la prochaine période de réalisation. *
 3
+4
 
 …*
-
-4
 
 En cas de réduction des taux des subventions ou de modification importante
 des conditions et modalités fixées par l'OAN ou l'OFAG au détriment des exploitants et exploitantes, ces derniers peuvent reprendre les modifications ou
 désinscrire les surfaces et objets concernés et renoncer ainsi aux subventions
 à la mise en réseau. *
+
+9
+
+910.112
+
 Art. 20 *
 Demande
 1
@@ -383,10 +460,6 @@ confirme à l’OAN quelles surfaces et quels objets font partie intégrante du 
 L'OAN approuve les demandes qui lui sont envoyées. Les conventions écrites
 qui prévoient des dérogations aux prescriptions relatives à l’exploitation au
 sens de l’article 62, alinéa 5 OPD, sont en particulier soumises à approbation. *
-
-910.112
-
-8
 
 4.2 Contributions à la qualité du paysage *
 Art. 20a *
@@ -419,6 +492,10 @@ Art. 20e *
 
 …
 
+910.112
+
+10
+
 Art. 20f *
 
 …
@@ -448,11 +525,6 @@ l’article 104 OPD. *
 
 Pour les contrôles selon l’alinéa 1, il fait appel à des organisations de contrôle
 accréditées selon les normes EN 45004 ou ISO/IEC 17020. *
-
-9
-
-910.112
-
 3
 
 Il veille à ce que la coordination des contrôles selon l’alinéa 1 ainsi que leur
@@ -485,6 +557,15 @@ surfaces et objets déjà soutenus l’année précédente. *
 Art. 20n * Réduction, refus, remboursement
 1
 L'OAN peut réduire, refuser des subventions ou en demander le remboursement lorsque les conditions de l'article 105 OPD sont remplies. *
+
+1)
+
+RS 910.15
+
+11
+
+910.112
+
 2
 
 Si les conditions temporelles ne peuvent pas être respectées en raison d'un
@@ -502,15 +583,7 @@ modifications d’un projet en cours, il ne sera pas exigé de remboursement pou
 les prestations déjà fournies. *
 5
 
-1)
-
 …*
-
-RS 910.15
-
-910.112
-
-10
 
 5 Protection des plantes dans l'agriculture
 Art. 21
@@ -547,6 +620,11 @@ Pour surveiller l’état de santé des plantes cultivées et les dangers pesant
 les surfaces affectées à l’agriculture, les collaborateurs et collaboratrices de
 l’OAN et des communes sont en tout temps habilités à accéder sans préavis
 aux biens-fonds. *
+
+910.112
+
+12
+
 Art. 22
 Déclaration obligatoire
 1
@@ -560,11 +638,6 @@ Organismes nuisibles
 1
 Sont réputés organismes nuisibles au sens de la présente ordonnance les espèces, souches ou biotypes de végétaux, d’animaux ou d’agents pathogènes
 qui menacent les plantes agricoles cultivées et sont difficiles à combattre.
-
-11
-
-910.112
-
 2
 
 Les plantes agricoles cultivées sont réputées menacées lorsqu’une forte propagation d’organismes nuisibles sur de grandes distances est vraisemblable et
@@ -600,31 +673,33 @@ l’espace qui les entoure dans un rayon de 500 mètres; les objets protégés s
 notamment:
 a
 b
-c
 
 les cultures commerciales de fruits à pépins,
 les pépinières avec des plantes hôtes du feu bactérien,
-les vergers d’arbres fruitiers à pépins haute-tige particulièrement précieux.
-2
-La culture et la plantation des plantes hôtes du feu bactérien particulièrement
-susceptibles d’être infectées, visées à l’annexe 1, sont interdites sur tout le territoire cantonal.
-3
 
-a
-b
-
-A des fins de prévention, la Station phytosanitaire peut
-fixer, en accord avec le vétérinaire cantonal ou la vétérinaire cantonale et
-les associations d’apiculteurs et apicultrices, des restrictions de temps et
-de lieu pour le déplacement de colonies d’abeilles,
-décider un arrachage préventif du Cotonéaster (cotonéaster à feuilles entières, alisier nain).
+13
 
 910.112
 
-12
+c
 
+les vergers d’arbres fruitiers à pépins haute-tige particulièrement précieux.
+La culture et la plantation des plantes hôtes du feu bactérien particulièrement
+susceptibles d’être infectées, visées à l’annexe 1, sont interdites sur tout le territoire cantonal.
+2
+
+3
+
+A des fins de prévention, la Station phytosanitaire peut
+
+a
+
+fixer, en accord avec le vétérinaire cantonal ou la vétérinaire cantonale et
+les associations d’apiculteurs et apicultrices, des restrictions de temps et
+de lieu pour le déplacement de colonies d’abeilles,
+b
+décider un arrachage préventif du Cotonéaster (cotonéaster à feuilles entières, alisier nain).
 4
-
 L’OAN peut édicter des directives internes à l’administration après consultation des associations communales, concernant notamment
 a
 b
@@ -669,29 +744,29 @@ les objets dont la valeur a été réduite ou perdue suite à des mesures de dé
 
 …*
 
+910.112
+
+14
+
 Art. 26
 3. Demandes de subvention
 1
 Les demandes de subvention doivent être déposées à la Station phytosanitaire avant la mise en œuvre de la mesure.
 2
-3
 
 …*
+
+3
 
 Les demandes d'indemnisation au sens de l'article 25, 3 e alinéa doivent être
 motivées et déposées immédiatement après le constat des dégâts, mais au
 plus tard dans l'année qui suit la mise en œuvre de la mesure qui les a causés.
-
-13
-
-910.112
-
 Art. 26a * 4. Versement des subventions
 1
-L’OAN verse les subventions selon les articles 24 et 25 dans le cadre du crédit approuvé.
+L’OAN verse les subventions selon les articles 24 et 25 dans le cadre du cré dit approuvé.
 2
 
-Si le crédit approuvé s’avère insuffisant, la préférence sera donnée aux surfaces et objets subventionnés par la Confédération, pour autant que le verse ment de subventions cantonales constitue une condition préalable à l’octroi de
+Si le crédit approuvé s’avère insuffisant, la préférence sera donnée aux surfaces et objets subventionnés par la Confédération, pour autant que le versement de subventions cantonales constitue une condition préalable à l’octroi de
 subventions fédérales.
 Art. 26b *
 
@@ -713,6 +788,15 @@ de lutte sont indemnisées par un montant forfaitaire compris entre 25 et 50
 francs au plus par heure, selon les exigences requises de la part du personnel
 employé; les taux d’indemnisation des frais sont définis selon l’article 6, alinéa
 1 de l’ordonnance fédérale du 6 décembre 1994 concernant les aides financières pour les indemnités versées en vertu de la loi sur l’agriculture (ordonnance sur les indemnités dans l’agriculture)1).
+
+1)
+
+RS 916.013
+
+15
+
+910.112
+
 3
 
 Les dépenses en machines supportées par les communes et par les personnes mandatées par elles sont indemnisées en fonction des coûts d’intervention, qui doivent être calculés selon le prix d’acquisition, la durée d’utilisation, la mise à contribution annuelle et les frais d’exploitation de la machine
@@ -723,14 +807,7 @@ Art. 26c * Objets protégés et mesures de protection
 1
 Les stations de fécondation destinées à l'apiculture peuvent être mises sous
 protection sur demande des organismes responsables.
-1)
-
-RS 916.013
-
-910.112
 2
-
-14
 
 Le Service de l'apiculture peut ordonner les mesures de protection suivantes:
 
@@ -762,6 +839,11 @@ Art. 26e * 2. Commission spécialisée
 1
 L'OAN peut nommer une commission spécialisée pour l'examen matériel
 préalable des demandes.
+
+910.112
+
+16
+
 2
 
 Les organisations d'élevage d'abeilles de race actives dans le canton, les organisations faîtières des sociétés apicoles des deux régions linguistiques ainsi
@@ -776,10 +858,6 @@ Art. 26f * 3. Surveillance
 Pour veiller au respect des mesures de protection ordonnées, les collaborateurs et collaboratrices de l'OAN sont en tout temps habilités à accéder aux
 biens-fonds et aux ruchers afin d'y effectuer des contrôles et des prélèvements
 d'échantillons.
-
-15
-
-910.112
 
 6 Subventions à l'exploitation
 Art. 27 *
@@ -813,7 +891,11 @@ L’OAN fixe les régions prioritaires (art. 27, al. 1, lit. a), ainsi que les t
 subventionnement par hectare et par an y relatifs. Les régions prioritaires sont
 définies en fonction de l’impact social du changement structurel sur la base de
 critères économiques régionaux, démographiques et agricoles. *
+
+17
 3
+
+910.112
 
 …*
 
@@ -828,11 +910,6 @@ Détermination des surfaces et des exploitations d’estivage donnant droit à s
 L'OAN établit avec l'aide de l'Office de l'information géographique des plans à
 l'échelle 1:5000 et des listes par communes des terrains déclives affectés à
 l'agriculture, des exploitations et pâturages d'estivage donnant droit à subvention ainsi que des pâturages communautaires attenants. *
-
-910.112
-
-16
-
 2
 
 Il peut recourir à la collaboration des communes ou aux services de géomètres conservateurs ou géomètres conservatrices ou de particuliers.
@@ -866,6 +943,11 @@ Les subventions cantonales ne sont versées que si le même sinistre donne
 droit à une subvention du Fonds suisse de secours en cas de dommages non
 assurables causés par les éléments, et si moins de 90 pour cent de l'ampleur
 déterminante du dommage ont été couverts.
+
+910.112
+
+18
+
 3
 
 L'ampleur déterminante du dommage et la procédure d'estimation sont régies
@@ -875,10 +957,6 @@ par les directives de ce fonds.
 L'OAN ou l'autorité supérieure compétente en matière financière statue sur
 les demandes de subvention sur la base de l'avis de dommage déposé par la
 commune dans les trois mois qui suivent la date à laquelle a été causé le dommage ou la date de sa constatation. *
-
-17
-
-910.112
 
 8 Accès aux données et voies de droit
 Art. 34 *
@@ -925,22 +1003,19 @@ les préfectures,
 le Service juridique de la Direction de l’économie publique,
 les consultants ou consultantes auxquels l'OAN fait appel pour les projets
 de mise en réseau et de qualité du paysage.
+
+19
+
+910.112
+
 4
+
 L’OAN dresse une liste de tous les droits d’accès attribués nommément à des
 personnes internes et externes à l’office.
 5
 
 L'Intendance des impôts et l'OAN limitent l'accès par appel des données de
 telle manière que les services lançant l'appel ne puissent accéder qu'aux données dont ils ont besoin pour accomplir leurs tâches.1) *
-
-1)
-
-Ancien alinéa 3
-
-910.112
-
-18
-
 Art. 35
 Voies de droit
 1
@@ -958,7 +1033,7 @@ Tribunal administratif fédéral. *
 4
 
 La procédure cantonale de recours est régie au surplus par les dispositions
-de la loi du 23 mai 1989 sur la procédure et la juridiction administratives 1).
+de la loi du 23 mai 1989 sur la procédure et la juridiction administratives 2).
 
 9 Dispositions transitoires et finales
 Art. 36 *
@@ -980,34 +1055,36 @@ Art. 39 *
 Art. 40
 Modification d'un acte législatif
 1
-L'ordonnance du 4 juillet 1990 sur la protection du sol 2) est modifiée comme
+L'ordonnance du 4 juillet 1990 sur la protection du sol 3) est modifiée comme
 suit:
 Art. 41
 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
+
+1)
+2)
+3)
+
+ordonnance du 13 avril 1983 fixant les subsides ordinaires à prélever sur
+le fonds des dommages causés par les éléments,
+Ancien alinéa 3
+RSB 155.21
+Abrogée par O du 29. 10. 2008 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O d'organisation TTE, OO TTE); RSB 152.221.191
+
+910.112
 2.
 3.
 4.
 
-1)
-2)
+20
 
-ordonnance du 13 avril 1983 fixant les subsides ordinaires à prélever sur
-le fonds des dommages causés par les éléments,
 ordonnance du 13 octobre 1982 sur les contributions à l'exploitation,
 ordonnance du 12 juillet 1972 concernant la protection des cultures contre
 les organismes des espèces végétales et animales constituant un danger
 général,
 règlement du 27 décembre 1983 sur l'examen de conducteur de motopompe.
-
-RSB 155.21
-Abrogée par O du 29. 10. 2008 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O d'organisation TTE, OO TTE); RSB 152.221.191
-
-19
-
-910.112
 
 Art. 42
 Entrée en vigueur
@@ -1042,14 +1119,13 @@ Art. T5-1 *
 Si l'ordonnance du Département fédéral de l'économie (DFE) du 15 avril 2002
 sur les végétaux interdits1) ne contient pas déjà des interdictions de cultiver et
 de planter, l'interdiction de cultiver et de planter selon l'article 23, alinéa 2 s'applique à partir du 1er juin 2010.
-
 1)
 
 RS 916.205.1
 
-910.112
+21
 
-20
+910.112
 
 T6 Disposition transitoire de la modification du 14.12.2016 *
 Art. T6-1 *
@@ -1059,6 +1135,12 @@ dont la situation ou la superficie correspondent aux exigences des anciens proje
 projet cantonal de mise en réseau peuvent être déplacées ou désinscrites jusqu'au 31 décembre 2020 sans obligation de remboursement, à condition
 qu'une confirmation établie par un consultant ou une consultante selon l'article
 17a, alinéa 1 soit fournie.
+
+T7 Disposition transitoire de la modification du 23.10.2019 *
+Art. T7-1 *
+1
+L'article 2, alinéas 1 et 2, lettres a1, d, e et f ainsi que les articles 2c à 2e sont
+applicables à partir du 1er juillet 2020.
 
 A1 Annexe 1: à l'article 23 *
 Art. A1-1 * Plantes hôtes du feu bactérien(Erwinia amylovora)particulièrement susceptibles d'être infectées
@@ -1086,9 +1168,9 @@ Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 
-21
-
 910.112
+
+22
 
 Tableau des modifications par date de décision
 Décision
@@ -1309,7 +1391,7 @@ abrogé
 06-109
 06-109
 
-910.112
+23
 Décision
 18.10.2006
 18.10.2006
@@ -1356,7 +1438,7 @@ Décision
 12.03.2008
 12.03.2008
 
-22
+910.112
 Entrée en vigueur
 01.01.2007
 01.01.2007
@@ -1544,7 +1626,7 @@ modifié
 08-39
 08-39
 
-23
+910.112
 Décision
 12.03.2008
 12.03.2008
@@ -1591,7 +1673,7 @@ Décision
 30.04.2014
 30.04.2014
 
-910.112
+24
 Entrée en vigueur
 01.06.2008
 01.06.2008
@@ -1779,7 +1861,7 @@ modifié
 14-47
 14-47
 
-910.112
+25
 Décision
 30.04.2014
 30.04.2014
@@ -1826,7 +1908,7 @@ Décision
 14.12.2016
 14.12.2016
 
-24
+910.112
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -2014,7 +2096,7 @@ titre modifié
 17-001
 17-001
 
-25
+910.112
 Décision
 14.12.2016
 14.12.2016
@@ -2060,7 +2142,7 @@ Décision
 14.11.2018
 14.11.2018
 
-910.112
+26
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -2244,19 +2326,118 @@ introduit
 18-079
 18-079
 
+27
+Décision
+
 910.112
 
-26
+24.04.2019
+
+Entrée en vigueur
+01.01.2020
+
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Titre de l'acte législatif
+Art. 2 al. 1
+Art. 2 al. 2, a1
+Art. 2 al. 2, c
+Art. 2 al. 2, d
+Art. 2 al. 2, e
+Art. 2 al. 2, f
+Art. 2c
+Art. 2d
+Art. 2e
+Titre T7
+Art. T7-1
+
+modifié
+
+19-033
+
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
+
+910.112
+
+28
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+05.11.1997
+24.04.2019
+
+Entrée en vigueur
+01.01.1998
+01.01.2020
+
 Texte législatif
+Titre de l'acte législatif
 Préambule
 Titre 2
 Art. 2
+Art. 2 al. 1
+Art. 2 al. 2, a1
+Art. 2 al. 2, c
+Art. 2 al. 2, d
+Art. 2 al. 2, e
+Art. 2 al. 2, f
 Art. 2a
 Art. 2a
 Art. 2a al. 1
@@ -2265,6 +2446,9 @@ Art. 2b
 Art. 2b al. 1
 Art. 2b al. 2
 Art. 2b al. 3
+Art. 2c
+Art. 2d
+Art. 2e
 Titre 3
 Art. 3
 Art. 4
@@ -2283,22 +2467,22 @@ Art. 12 al. 1
 Art. 12 al. 2
 Art. 13
 Art. 13 al. 1
-Art. 13 al. 1
-Art. 13 al. 1, c
-Art. 13 al. 1, d
-Art. 13 al. 1, f
-Art. 14
-Art. 14 al. 1
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 2
-Art. 14 al. 2
-Art. 14 al. 3
 
-05.11.1997
+première version
+modifié
+
+97-111
+19-033
+
 14.12.2016
 30.04.2014
 30.04.2014
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 10.12.2008
 30.04.2014
 30.04.2014
@@ -2307,6 +2491,9 @@ Art. 14 al. 3
 10.12.2008
 10.12.2008
 10.12.2008
+23.10.2019
+23.10.2019
+23.10.2019
 18.10.2006
 18.10.2006
 02.02.2000
@@ -2325,23 +2512,16 @@ Art. 14 al. 3
 14.12.2016
 03.09.2003
 30.04.2014
-14.12.2016
-12.03.2008
-12.03.2008
-14.12.2016
-03.09.2003
-30.04.2014
-14.12.2016
-12.03.2008
-30.04.2014
-14.12.2016
-12.03.2008
 
-Entrée en vigueur
-01.01.1998
 01.01.2017
 01.01.2014
 01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.03.2009
 01.01.2014
 01.01.2014
@@ -2350,6 +2530,9 @@ Entrée en vigueur
 01.03.2009
 01.03.2009
 01.03.2009
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2007
 01.01.2007
 01.01.2000
@@ -2368,26 +2551,16 @@ Entrée en vigueur
 01.01.2017
 01.10.2003
 01.01.2014
-01.01.2017
-01.06.2008
-01.06.2008
-01.01.2017
-01.10.2003
-01.01.2014
-01.01.2017
-01.06.2008
-01.01.2014
-01.01.2017
-01.06.2008
 
-Modification
-
-Référence ROB
-
-première version
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
 modifié
 titre modifié
 modifié
@@ -2396,6 +2569,9 @@ introduit
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
 abrogé
 abrogé
 modifié
@@ -2414,22 +2590,16 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
 
-97-111
 17-001
 14-47
 14-47
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
 09-6
 14-47
 14-47
@@ -2438,6 +2608,9 @@ abrogé
 09-6
 09-6
 09-6
+19-059
+19-059
+19-059
 06-109
 06-109
 00-22
@@ -2456,19 +2629,8 @@ abrogé
 17-001
 03-84
 14-47
-17-001
-08-39
-08-39
-17-001
-03-84
-14-47
-17-001
-08-39
-14-47
-17-001
-08-39
 
-27
+29
 
 910.112
 
@@ -2476,6 +2638,17 @@ Elément
 
 Décision
 
+Art. 13 al. 1
+Art. 13 al. 1, c
+Art. 13 al. 1, d
+Art. 13 al. 1, f
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 2
+Art. 14 al. 2
+Art. 14 al. 3
 Art. 14 al. 4
 Art. 15
 Art. 15
@@ -2509,6 +2682,200 @@ Art. 17 al. 1
 Art. 17 al. 2
 Art. 17 al. 2
 Art. 17 al. 3
+
+14.12.2016
+12.03.2008
+12.03.2008
+14.12.2016
+03.09.2003
+30.04.2014
+14.12.2016
+12.03.2008
+30.04.2014
+14.12.2016
+12.03.2008
+12.03.2008
+03.09.2003
+14.12.2016
+14.12.2016
+14.12.2016
+12.03.2008
+14.12.2016
+03.09.2003
+14.12.2016
+14.12.2016
+18.10.2006
+29.06.2011
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+03.09.2003
+14.12.2016
+18.10.2006
+12.03.2008
+29.06.2011
+14.12.2016
+29.06.2011
+14.12.2016
+14.12.2016
+03.09.2003
+29.06.2011
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+30.04.2014
+
+Entrée en vigueur
+01.01.2017
+01.06.2008
+01.06.2008
+01.01.2017
+01.10.2003
+01.01.2014
+01.01.2017
+01.06.2008
+01.01.2014
+01.01.2017
+01.06.2008
+01.06.2008
+01.10.2003
+01.01.2017
+01.01.2017
+01.01.2017
+01.06.2008
+01.01.2017
+01.10.2003
+01.01.2017
+01.01.2017
+01.01.2007
+01.08.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.10.2003
+01.01.2017
+01.01.2007
+01.06.2008
+01.08.2011
+01.01.2017
+01.08.2011
+01.01.2017
+01.01.2017
+01.10.2003
+01.08.2011
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+titre modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+17-001
+08-39
+08-39
+17-001
+03-84
+14-47
+17-001
+08-39
+14-47
+17-001
+08-39
+08-39
+03-84
+17-001
+17-001
+17-001
+08-39
+17-001
+03-84
+17-001
+17-001
+06-109
+11-64
+17-001
+17-001
+17-001
+17-001
+17-001
+03-84
+17-001
+06-109
+08-39
+11-64
+17-001
+11-64
+17-001
+17-001
+03-84
+11-64
+14-47
+17-001
+14-47
+17-001
+14-47
+
+910.112
+
+30
+
+Elément
+
+Décision
+
 Art. 17 al. 4
 Art. 17 al. 5
 Art. 17 al. 5
@@ -2520,200 +2887,6 @@ Art. 17a al. 1
 Art. 17a al. 1
 Art. 17a al. 2
 Art. 17a al. 2
-
-12.03.2008
-03.09.2003
-14.12.2016
-14.12.2016
-14.12.2016
-12.03.2008
-14.12.2016
-03.09.2003
-14.12.2016
-14.12.2016
-18.10.2006
-29.06.2011
-14.12.2016
-14.12.2016
-14.12.2016
-14.12.2016
-14.12.2016
-03.09.2003
-14.12.2016
-18.10.2006
-12.03.2008
-29.06.2011
-14.12.2016
-29.06.2011
-14.12.2016
-14.12.2016
-03.09.2003
-29.06.2011
-30.04.2014
-14.12.2016
-30.04.2014
-14.12.2016
-30.04.2014
-14.12.2016
-18.10.2006
-29.06.2011
-30.04.2014
-14.12.2016
-29.06.2011
-14.12.2016
-30.04.2014
-14.12.2016
-30.04.2014
-14.12.2016
-
-Entrée en vigueur
-01.06.2008
-01.10.2003
-01.01.2017
-01.01.2017
-01.01.2017
-01.06.2008
-01.01.2017
-01.10.2003
-01.01.2017
-01.01.2017
-01.01.2007
-01.08.2011
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.10.2003
-01.01.2017
-01.01.2007
-01.06.2008
-01.08.2011
-01.01.2017
-01.08.2011
-01.01.2017
-01.01.2017
-01.10.2003
-01.08.2011
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2007
-01.08.2011
-01.01.2014
-01.01.2017
-01.08.2011
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-
-Modification
-
-Référence ROB
-
-abrogé
-modifié
-titre modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-
-08-39
-03-84
-17-001
-17-001
-17-001
-08-39
-17-001
-03-84
-17-001
-17-001
-06-109
-11-64
-17-001
-17-001
-17-001
-17-001
-17-001
-03-84
-17-001
-06-109
-08-39
-11-64
-17-001
-11-64
-17-001
-17-001
-03-84
-11-64
-14-47
-17-001
-14-47
-17-001
-14-47
-17-001
-06-109
-11-64
-14-47
-17-001
-11-64
-17-001
-14-47
-17-001
-14-47
-17-001
-
-910.112
-
-28
-
-Elément
-
-Décision
-
 Art. 17a al. 3
 Art. 18
 Art. 18 al. 2
@@ -2747,19 +2920,19 @@ Art. 20g
 Art. 20h
 Titre 4.3
 Art. 20i
-Art. 20k
-Art. 20l
-Art. 20l al. 1
-Art. 20l al. 1
-Art. 20l al. 2
-Art. 20l al. 3
-Art. 20l al. 4
-Art. 20l al. 4
-Art. 20l al. 5
-Art. 20l al. 5
-Art. 20m
 
 14.12.2016
+18.10.2006
+29.06.2011
+30.04.2014
+14.12.2016
+29.06.2011
+14.12.2016
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+14.12.2016
 30.04.2014
 14.12.2016
 03.09.2003
@@ -2792,20 +2965,20 @@ Art. 20m
 30.04.2014
 29.06.2011
 29.06.2011
-18.10.2006
-18.10.2006
-30.04.2014
-14.12.2016
-14.12.2016
-30.04.2014
-29.06.2011
-14.12.2016
-30.04.2014
-14.12.2016
-03.09.2003
 
 Entrée en vigueur
 01.01.2017
+01.01.2007
+01.08.2011
+01.01.2014
+01.01.2017
+01.08.2011
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
 01.01.2014
 01.01.2017
 01.10.2003
@@ -2838,22 +3011,22 @@ Entrée en vigueur
 01.01.2014
 01.08.2011
 01.08.2011
-01.01.2007
-01.01.2007
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2014
-01.08.2011
-01.01.2017
-01.01.2014
-01.01.2017
-01.10.2003
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 abrogé
@@ -2887,19 +3060,19 @@ abrogé
 abrogé
 modifié
 abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
 
 17-001
+06-109
+11-64
+14-47
+17-001
+11-64
+17-001
+14-47
+17-001
+14-47
+17-001
+17-001
 14-47
 17-001
 03-84
@@ -2932,19 +3105,8 @@ modifié
 14-47
 11-64
 11-64
-06-109
-06-109
-14-47
-17-001
-17-001
-14-47
-11-64
-17-001
-14-47
-17-001
-03-84
 
-29
+31
 
 910.112
 
@@ -2952,6 +3114,17 @@ Elément
 
 Décision
 
+Art. 20k
+Art. 20l
+Art. 20l al. 1
+Art. 20l al. 1
+Art. 20l al. 2
+Art. 20l al. 3
+Art. 20l al. 4
+Art. 20l al. 4
+Art. 20l al. 5
+Art. 20l al. 5
+Art. 20m
 Art. 20m al. 1
 Art. 20m al. 2
 Art. 20m al. 3
@@ -2985,18 +3158,18 @@ Art. 26b
 Titre 5a.
 Art. 26c
 Art. 26d
-Art. 26e
-Art. 26f
-Art. 27
-Art. 27 al. 1
-Art. 28
-Art. 29
-Art. 29 al. 1
-Art. 29 al. 2
-Art. 29 al. 3
-Art. 29 al. 4
-Art. 29 al. 4
 
+18.10.2006
+18.10.2006
+30.04.2014
+14.12.2016
+14.12.2016
+30.04.2014
+29.06.2011
+14.12.2016
+30.04.2014
+14.12.2016
+03.09.2003
 18.10.2006
 30.04.2014
 14.12.2016
@@ -3030,19 +3203,19 @@ Art. 29 al. 4
 14.11.2018
 14.11.2018
 14.11.2018
-14.11.2018
-14.11.2018
-18.10.2006
-30.04.2014
-18.10.2006
-18.10.2006
-18.10.2006
-18.10.2006
-28.06.2000
-28.06.2000
-18.10.2006
 
 Entrée en vigueur
+01.01.2007
+01.01.2007
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2014
+01.08.2011
+01.01.2017
+01.01.2014
+01.01.2017
+01.10.2003
 01.01.2007
 01.01.2014
 01.01.2017
@@ -3076,22 +3249,22 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
-01.01.2007
-01.01.2014
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2000
-01.01.2000
-01.01.2007
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
 modifié
 modifié
 abrogé
@@ -3125,18 +3298,18 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
 
+06-109
+06-109
+14-47
+17-001
+17-001
+14-47
+11-64
+17-001
+14-47
+17-001
+03-84
 06-109
 14-47
 17-001
@@ -3170,26 +3343,26 @@ modifié
 18-079
 18-079
 18-079
-18-079
-18-079
-06-109
-14-47
-06-109
-06-109
-06-109
-06-109
-00-55
-00-55
-06-109
 
 910.112
 
-30
+32
 
 Elément
 
 Décision
 
+Art. 26e
+Art. 26f
+Art. 27
+Art. 27 al. 1
+Art. 28
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 29 al. 4
+Art. 29 al. 4
 Art. 30
 Art. 30 al. 1
 Art. 30 al. 1
@@ -3223,17 +3396,18 @@ Art. T3-1
 Art. T3-1
 Art. T3-1 al. 1
 Art. T3-1 al. 4
-Titre T4
-Titre T4
-Art. T4-1
-Art. T4-1
-Titre T5
-Art. T5-1
-Titre T6
-Art. T6-1
-Titre A1
-Art. A1-1
 
+14.11.2018
+14.11.2018
+18.10.2006
+30.04.2014
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+28.06.2000
+28.06.2000
+18.10.2006
 18.10.2006
 26.01.2005
 18.10.2006
@@ -3267,18 +3441,19 @@ Art. A1-1
 14.12.2016
 22.10.2003
 22.10.2003
-18.10.2006
-14.12.2016
-18.10.2006
-14.12.2016
-12.03.2008
-12.03.2008
-14.12.2016
-14.12.2016
-12.03.2008
-12.03.2008
 
 Entrée en vigueur
+01.01.2019
+01.01.2019
+01.01.2007
+01.01.2014
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2000
+01.01.2000
+01.01.2007
 01.01.2007
 01.04.2005
 01.01.2007
@@ -3312,21 +3487,22 @@ Entrée en vigueur
 01.01.2017
 01.01.2004
 01.01.2004
-01.01.2007
-01.01.2017
-01.01.2007
-01.01.2017
-01.06.2008
-01.06.2008
-01.01.2017
-01.01.2017
-01.06.2008
-01.06.2008
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -3360,17 +3536,18 @@ introduit
 abrogé
 modifié
 modifié
-introduit
-abrogé
-introduit
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 
+18-079
+18-079
+06-109
+14-47
+06-109
+06-109
+06-109
+06-109
+00-55
+00-55
+06-109
 06-109
 05-11
 06-109
@@ -3404,6 +3581,72 @@ introduit
 17-001
 03-97
 03-97
+
+33
+
+910.112
+
+Elément
+
+Décision
+
+Titre T4
+Titre T4
+Art. T4-1
+Art. T4-1
+Titre T5
+Art. T5-1
+Titre T6
+Art. T6-1
+Titre T7
+Art. T7-1
+Titre A1
+Art. A1-1
+
+18.10.2006
+14.12.2016
+18.10.2006
+14.12.2016
+12.03.2008
+12.03.2008
+14.12.2016
+14.12.2016
+23.10.2019
+23.10.2019
+12.03.2008
+12.03.2008
+
+Entrée en vigueur
+01.01.2007
+01.01.2017
+01.01.2007
+01.01.2017
+01.06.2008
+01.06.2008
+01.01.2017
+01.01.2017
+01.01.2020
+01.01.2020
+01.06.2008
+01.06.2008
+
+Modification
+
+Référence ROB
+
+introduit
+abrogé
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
 06-109
 17-001
 06-109
@@ -3412,5 +3655,7 @@ introduit
 08-39
 17-001
 17-001
+19-059
+19-059
 08-39
 08-39

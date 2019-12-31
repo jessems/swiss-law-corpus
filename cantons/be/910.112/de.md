@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101171/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/101175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ format: "pdf"
 910.112
 
 Verordnung
-über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft (LKV)
-vom 05.11.1997 (Stand 01.01.2019)
+über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft *
+(ELKV)
+vom 05.11.1997 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41, 44, 45 und 51 des Kantonalen Landwirtschaftsgesetzes
-vom 16. Juni 1997 (KLwG) 1),
+vom 16. Juni 1997 (KLwG)1),
 auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
@@ -33,25 +34,21 @@ Erhaltung der Lebensgrundlagen und der Kulturlandschaft.
 Art. 2 *
 Grundsatz
 1
-Das Amt für Landwirtschaft und Natur (LANAT) unterhält eine Fachstelle Bodenschutz.
+Das Amt für Landwirtschaft und Natur (LANAT) unterhält eine Fachstelle Boden. *
 2
 
-a
-b
-c
-
 Die Fachstelle
-überwacht und beurteilt den Boden im Sinne der eidgenössischen Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo)2),
-trifft die erforderlichen Vorsorgemassnahmen,
-erstellt periodisch einen Bericht über den Zustand des Berner Bodens und
-die Massnahmen zu dessen nachhaltiger Nutzung.
 
-Art. 2a *
-Förderung der nachhaltigen Ressourcennutzung *
-1
-Die Fachstelle Bodenschutz oder im Bereich des Pflanzenschutzes die Fachstelle Pflanzenschutz (Art. 21 Abs. 1) kann Projekte zur Verbesserung der
-Nachhaltigkeit in der Nutzung natürlicher Ressourcen durch finanzielle Beiträge
-fördern. *
+a
+
+überwacht und beurteilt den Boden im Sinne der eidgenössischen Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo)2),
+a1 * schafft und verwaltet Bodeninformationen,
+b
+trifft die erforderlichen Vorsorgemassnahmen,
+c * erstellt periodisch einen Bericht über den Zustand des Berner Bodens und
+die Massnahmen zu dessen nachhaltiger Nutzung,
+d * ist zuständig für den Vollzug der eidgenössischen und kantonalen Bestimmungen betreffend den baulichen Bodenschutz,
+
 1)
 
 BSG 910.1
@@ -61,9 +58,24 @@ SR 814.12
 2)
 
 910.112
+e*
+
+f*
 
 2
 
+reicht für Bauvorhaben ausserhalb der Bauzone zuhanden des Amts für
+Gemeinden und Raumordnung (AGR) gemäss Artikel 22 des Dekrets vom
+22. März 1994 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD)3) Fachberichte ein, wenn landwirtschaftliche Interessen
+betroffen sind,
+reicht Fachberichte bei der Beanspruchung von Kulturland und Fruchtfolgeflächen ein.
+
+Art. 2a *
+Förderung der nachhaltigen Ressourcennutzung *
+1
+Die Fachstelle Bodenschutz oder im Bereich des Pflanzenschutzes die Fachstelle Pflanzenschutz (Art. 21 Abs. 1) kann Projekte zur Verbesserung der
+Nachhaltigkeit in der Nutzung natürlicher Ressourcen durch finanzielle Beiträge
+fördern. *
 2
 
 Sie kann sich vertraglich verpflichten, Bewirtschafterinnen und Bewirtschaftern während einer bestimmten Vertragsdauer Förderbeiträge zu entrichten sowie die Kosten für die Vornahme der erforderlichen Kontrollen durch Dritte
@@ -91,6 +103,58 @@ bestehen. Danach werden vorab die Beiträge für die kostenintensivsten Massnahm
 Muss bei der Ausrichtung der Beiträge unter den neu angemeldeten Flächen
 ausgewählt werden, sind die mit Bundesbeiträgen geförderten Flächen zu bevorzugen, soweit die Ausrichtung von Kantonsbeiträgen eine Voraussetzung
 zur Auslösung von Bundesbeiträgen darstellt. *
+3)
+
+BSG 725.1
+
+3
+
+910.112
+
+Art. 2c *
+Aufgaben beim baulichen Bodenschutz
+1
+Der Vollzug des baulichen Bodenschutzes bezweckt insbesondere
+a
+b
+
+die Vermeidung von Bodenverdichtungen,
+den fachgerechten Ab- und Auftrag von unverschmutztem Ober- und Unterboden (Terrainveränderungen),
+c
+die bodenschonende Rekultivierung.
+2
+Die Fachstelle Boden ist in Verwaltungsverfahren anzuhören, wenn Boden
+betroffen ist. Sie erstellt Fachberichte zu den Vorhaben.
+Art. 2d *
+Baubewilligungspflicht und bodenschutzrechtliche Anforderungen
+1
+Für Terrainveränderungen ist unter Vorbehalt von Artikel 6 Absatz 1 Buchstabe i BewD sowie unter Berücksichtigung von Artikel 7 BewD eine Baubewilli gung erforderlich.
+2
+
+Terrainveränderungen ausserhalb der Bauzone müssen grundsätzlich zu einer Verbesserung der landwirtschaftlichen Nutzungseignung im Vergleich zum
+Ausgangszustand führen (Verbesserungsgebot).
+3
+
+Sie dürfen grundsätzlich nicht zu einer Veränderung der Bodenstruktur oder
+des Bodenaufbaus führen, welche die Bodenfruchtbarkeit langfristig gefährden
+oder andere Umweltbereiche beeinträchtigen können (Verschlechterungsverbot).
+Art. 2e *
+Bodenschutzauflagen
+1
+Die Fachstelle Boden kann insbesondere folgende Auflagen beantragen:
+a
+b
+c
+d
+e
+
+Einreichung eines Bodenschutzkonzepts,
+Begleitung des Bauvorhabens durch eine zertifizierte bodenkundliche
+Fachperson,
+Massnahmen im Zusammenhang mit den biologischen, chemischen und
+physikalischen Belastungen des Bodens,
+Vorgaben zur Ausführung von Erdarbeiten,
+Umsetzung von Rekultivierungsmassnahmen.
 
 3…*
 Art. 3 *
@@ -104,6 +168,10 @@ Art. 4 *
 Art. 5 *
 
 …
+
+910.112
+
+4
 
 Art. 6 *
 
@@ -124,10 +192,6 @@ Art. 9 *
 Art. 10 *
 
 …
-
-3
-
-910.112
 
 Art. 11 *
 
@@ -157,6 +221,9 @@ d*
 e
 f*
 
+1)
+2)
+
 der landwirtschaftlichen Nutzfläche angehören,
 nach den Vorgaben eines genehmigten Vernetzungsprojektes angelegt
 und bewirtschaftet werden,
@@ -164,6 +231,13 @@ und bewirtschaftet werden,
 …
 nicht in der Bauzone liegen,
 bei der Agrardatenerhebung des laufenden Jahres als Biodiversitätsförderflächen oder -objekte angemeldet worden sind.
+
+SR 910.13
+SR 910.13
+
+5
+
+910.112
 
 Art. 14 *
 
@@ -179,13 +253,6 @@ Ein Vernetzungsprojekt ist ein Vorhaben, das in einem bestimmten Projektperimete
 
 …*
 
-1)
-2)
-
-SR 910.13
-SR 910.13
-
-910.112
 4
 
 …*
@@ -194,8 +261,6 @@ Art. 15 *
 1
 …*
 2
-
-4
 
 2. Weisungen *
 
@@ -228,6 +293,11 @@ Zwischen- und Schlussbericht gemäss den Vorgaben des LANAT.
 
 Sie überprüft nach Artikel 20 Absatz 4 jährlich die für Vernetzungsbeiträge
 neu angemeldeten Biodiversitätsförderflächen und –objekte gemäss den Vorgaben des LANAT.
+
+910.112
+
+6
+
 3
 
 Sie bestimmt die Beratungspersonen nach Artikel 17a gemäss den Vorgaben
@@ -240,11 +310,6 @@ Fachpersonen beiziehen.
 
 Die Leistungsvereinbarung zwischen der RKS und dem LANAT bezeichnet
 allfällig weitere Aufgaben der RKS.
-
-5
-
-910.112
-
 Art. 15c * 3b. Organisation der RKS
 1
 Für jeden Projektperimeter besteht eine RKS. Diese besteht aus mindestens
@@ -282,16 +347,15 @@ DZV zum Gegenstand haben, werden am 1. Januar 2017 ausser Kraft gesetzt. *
 
 …*
 
+7
+
+910.112
+
 Art. 17 *
 5. Projektdauer und Überprüfung
 1
 Das Projekt ist auf acht Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft das LANAT gestützt auf einen entsprechenden Bericht der RKS den
 Stand der Umsetzung und nimmt zusammen mit dem Bundesamt für Landwirtschaft (BLW) eine Standortbestimmung vor. *
-
-910.112
-
-6
-
 2
 
 Zeigt sich aufgrund der Standortbestimmung nach Absatz 1, dass die gestützt
@@ -340,16 +404,15 @@ Artikel 61 Absatz 4 DZV.
 
 …*
 
+910.112
+
+8
+
 Art. 19 *
 Verpflichtungsdauer und Bewirtschaftung
 1
 Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die Flächen oder
 Objekte mindestens bis zum Ablauf der Umsetzungsperiode des Vernetzungsprojekts nach dessen Vorgaben und den Bedingungen der DZV für Biodiversitätsförderflächen und -objekte zu bewirtschaften; Absatz 4 bleibt vorbehalten. *
-
-7
-
-910.112
-
 2
 
 Nach Ablauf der Umsetzungsperiode des Vernetzungsprojekts können die Bewirtschafterinnen und Bewirtschafter neu entscheiden, ob die Fläche oder das
@@ -389,21 +452,20 @@ betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitis
 Das LANAT genehmigt die eingereichten Gesuche. Gegenstand der Genehmigung sind insbesondere auch die schriftlich vereinbarten Abweichungen von
 den Nutzungsvorschriften nach Artikel 62 Absatz 5 DZV1). *
 
+1)
+
+SR 910.13
+
+9
+
+910.112
+
 4.2 Landschaftsqualitätsbeiträge *
 Art. 20a *
 1
 Der Kanton kann im Rahmen von Projekten zur Erhaltung, Förderung und
 Weiterentwicklung vielfältiger Kulturlandschaften Landschaftsqualitätsbeiträge
 ausrichten.
-
-1)
-
-SR 910.13
-
-910.112
-
-8
-
 2
 
 Die Landschaftsqualitätsbeiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf Direktzahlungen nach der DZV haben; Voraussetzungen und Rahmenbedingungen der Beitragsausrichtung richten sich im Übrigen nach den Artikeln 63 und 64 DZV.
@@ -450,30 +512,31 @@ Art. 20k *
 Art. 20l * Kontrollen in den Betrieben
 1
 Das LANAT ist verantwortlich für die Durchführung der öffentlich-rechtlichen
-Kontrollen gemäss Artikel 104 DZV1). *
+Kontrollen gemäss Artikel 104 DZV2). *
 2
 
 Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die
 gemäss EN 45004 bzw. ISO/IEC 17020 akkreditiert sind. *
+
+2)
+
+SR 910.13
+
+910.112
+
+10
+
 3
 
-Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1 sowie deren Häufigkeit nach der eidgenössischen Verordnung vom 23. Oktober
+Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1 so wie deren Häufigkeit nach der eidgenössischen Verordnung vom 23. Oktober
 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben
 (VKKL2)) richten. *
 4
 
 Erhält die RKS Kenntnis von der Nichteinhaltung kantonaler Bewirtschaftungsvorgaben, so meldet sie dies dem LANAT. *
 5
-1)
-2)
 
 …*
-SR 910.13
-SR 910.15
-
-9
-
-910.112
 
 Art. 20m * Auszahlung
 1
@@ -510,7 +573,15 @@ laufenden Projekts auf Vernetzungsbeiträge (Art. 19 Abs. 4) oder auf Landschaft
 zurückgefordert. *
 5
 
+2)
+
 …*
+
+SR 910.15
+
+11
+
+910.112
 
 5 Landwirtschaftlicher Pflanzenschutz
 Art. 21
@@ -526,17 +597,11 @@ Den Gemeinden obliegen gegen Abgeltung nach Artikel 26b folgende Massnahmen zur 
 a
 
 Information der Bevölkerung über Meldepflicht, Ansprechpersonen, Befallssituation, Massnahmen und Vorgehen zur Bekämpfung,
-
-910.112
-
-10
-
 b
-c
-d
-
 Annahme und Bearbeitung von Verdachtsmeldungen,
+c
 Entfernung und Vernichtung befallener Pflanzen oder Pflanzenteile,
+d
 Bezeichnung von Schutzobjekten und Abschluss von Bewirtschaftungsverträgen,
 e
 Gebietsüberwachung,
@@ -562,6 +627,11 @@ Schadorganismen
 Als Schadorganismen im Sinne dieser Verordnung gelten Arten, Stämme oder
 Biotypen von Pflanzen, Tieren oder Krankheitserregern, die landwirtschaftliche
 Kulturpflanzen bedrohen und schwierig zu bekämpfen sind.
+
+910.112
+
+12
+
 2
 
 Landwirtschaftliche Kulturpflanzen gelten als bedroht, wenn eine starke Ausbreitung der Schadorganismen über grosse Distanzen hinweg wahrscheinlich
@@ -576,11 +646,6 @@ Art. 22b * 2. Obligatorische Bekämpfungsmassnahmen
 1
 Die Fachstelle für Pflanzenschutz kann die Bekämpfung von bestimmten
 Schadorganismen auf Parzellen, von denen eine Bedrohung im Sinne von Artikel 22a ausgeht, obligatorisch erklären. *
-
-11
-
-910.112
-
 2
 
 Die Bewirtschafterinnen und Bewirtschafter von Parzellen, die vom Obligatorium nach Absatz 1 erfasst sind, müssen die entsprechenden Schadorganismen
@@ -610,36 +675,35 @@ besonders wertvolle Hochstammkernobstgärten.
 Im ganzen Kantonsgebiet sind der Anbau und das Anpflanzen besonders anfälliger Wirtspflanzen des Feuerbrands nach Anhang 1 verboten. 1)
 3
 
-Die Fachstelle für Pflanzenschutz kann zum Zweck der Prävention
-
 a
+b
+1)
 
+Die Fachstelle für Pflanzenschutz kann zum Zweck der Prävention
 in Absprache mit der Kantonstierärztin oder dem Kantonstierarzt und den
 Imkervereinigungen zeitliche und örtliche Beschränkungen des Verstellens von Bienenvölkern verfügen,
-b
 eine vorbeugende Rodung des Cotoneasters Ehrh. (Stein-, Zwergmispel)
 verfügen.
+Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD)
+vom 15. April 2002 über die verbotenen Pflanzen (SR 916.205.1) Anbau- und Anpflanzverbote
+enthält, gilt das Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.
+
+13
+
+910.112
+
 4
+
 Das LANAT kann nach Anhörung der kommunalen Verbände verwaltungsinterne Weisungen erlassen, insbesondere über
 a
 b
 c
 d
 
-1)
-
 die Ausscheidung von Schutzobjekten,
 die Gebietsüberwachung,
 die Berichterstattung,
 das Gesuchs- und Abrechnungswesen.
-
-Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD)
-vom 15. April 2002 über die verbotenen Pflanzen (SR 916.205.1) Anbau- und Anpflanzverbote
-enthält, gilt das Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.
-
-910.112
-
-12
 
 Art. 24
 
@@ -679,13 +743,17 @@ Art. 26
 Beitragsgesuche sind vor Durchführung der Massnahme bei der Fachstelle
 für Pflanzenschutz einzureichen.
 2
+3
 
 …*
 
-3
-
 Das Gesuch um Abfindung nach Artikel 25 Absatz 3 ist sofort nach Feststellung des Schadens, spätestens aber innert Jahresfrist seit Durchführung der
 schädigenden Massnahme einzureichen und zu begründen.
+
+910.112
+
+14
+
 Art. 26a * 4. Auszahlung
 1
 Das LANAT richtet die Beiträge nach den Artikeln 24 und 25 im Rahmen des
@@ -695,11 +763,6 @@ genehmigten Kredits aus.
 Reicht der genehmigte Kredit nicht aus, sind die mit Bundesbeiträgen geförderten Flächen und Gegenstände zu bevorzugen, soweit die Ausrichtung von
 Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen
 darstellt.
-
-13
-
-910.112
-
 Art. 26b *
 
 Abgeltung für Massnahmen der Gemeinden zur Bekämpfung des
@@ -730,30 +793,28 @@ empfohlenen Ansätze gelten als Richtwerte.
 Art. 26c * Schutzobjekte und -massnahmen
 1
 Belegstationen, die der Bienenzucht dienen, können auf Gesuch der Trägerorganisationen geschützt werden.
+1)
+
+SR 916.013
+
+15
 2
+
+910.112
+
+Die Fachstelle Bienen kann als Schutzmassnahmen anordnen, dass
 
 a
 
-b
-
-1)
-
-Die Fachstelle Bienen kann als Schutzmassnahmen anordnen, dass
 um A-Belegstationen die folgenden beiden Schutzzonen errichtet werden:
 1
 Kernzone, in der nur Drohnenvölker der Belegstation zugelassen
 sind,
 2
 weitere Zone, in der nur Drohnenvölker der von der Belegstation definierten Rassenlinien zugelassen sind;
+b
 um B-Belegstationen eine Schutzzone errichtet wird, in der nur Bienenvölker der gleichen Rasse wie diejenige der Belegstation zugelassen sind.
-SR 916.013
-
-910.112
-
-14
-
 3
-
 Die Fachstelle Bienen veröffentlicht Schutzmassnahmen im Amtsblatt und im
 jeweiligen Amtsanzeiger.
 Art. 26d *
@@ -788,20 +849,21 @@ Grundsatz
 Der Kanton kann für Flächen nach Artikel 35 DZV mit mehr als 35 Prozent
 Hangneigung (Steillagen) in Ergänzung der Hangbeiträge des Bundes Bewirtschaftungsbeiträge ausrichten, wenn *
 a
-b
 
 die Flächen in Schwerpunktregionen nach Artikel 29 Absatz 2 liegen und
+
+910.112
+
+16
+
+b
+
 es sich um Wiesen handelt, deren landwirtschaftliche Nutzung und Pflege
 gefährdet ist, und deswegen die Biodiversität und wertvolle traditionelle
 Kulturlandschaften verloren zu gehen drohen.
 2
 Soweit das kantonale Recht keine abweichenden Bestimmungen enthält, gilt
 für die Ausrichtung der Bewirtschaftungsbeiträge die bundesrechtliche Regelung gemäss DZV.
-
-15
-
-910.112
-
 Art. 28 *
 Beitragsberechtigte Personen
 1
@@ -840,6 +902,11 @@ Die öffentlich aufzulegenden Pläne sowie die Verzeichnisse sind nachzuführen.
 
 Die Bewirtschafterinnen und Bewirtschafter vermerken Änderungen in der Bewirtschaftungsart oder in der Nutzungsberechtigung jährlich im elektronischen
 Erhebungsformular für die Ausrichtung der Direktzahlungen gemäss DZV. *
+
+17
+
+910.112
+
 Art. 31 *
 Auszahlung
 1
@@ -848,10 +915,6 @@ Art. 32 *
 Kontrolle der Bewirtschaftung
 1
 Das LANAT integriert die Kontrollen der Bewirtschaftung in die öffentlichrechtlichen Kontrollen nach der Landwirtschaftsgesetzgebung des Bundes.
-
-910.112
-
-16
 
 7 Elementarschäden
 Art. 33
@@ -886,15 +949,16 @@ b
 die Daten der amtlichen Vermessung und
 das steuerbare Einkommen und das steuerbare Vermögen der einzelnen
 Beitragsempfängerinnen und Beitragsempfänger.
-2
-Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für
-die Geltendmachung der Direktzahlungen zugewiesenen Zugangsdaten Zugriff
-auf die von ihnen hinterlegten Betriebsdaten und die Daten der ihnen eröffneten Verfügungen haben.
-
-17
 
 910.112
 
+18
+
+2
+
+Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für
+die Geltendmachung der Direktzahlungen zugewiesenen Zugangsdaten Zugriff
+auf die von ihnen hinterlegten Betriebsdaten und die Daten der ihnen eröffneten Verfügungen haben.
 3
 
 Es kann für die eigenen Abteilungen sowie für folgende Stellen ein Abrufverfahren einrichten, soweit für den Vollzug dieser Verordnung übertragene oder
@@ -944,6 +1008,13 @@ Entscheide der Volkswirtschaftsdirektion, die Bundesbeiträge betreffen, unterli
 
 Für das kantonale Beschwerdeverfahren gelten im übrigen die Bestimmungen
 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege 1).
+1)
+
+BSG 155.21
+
+19
+
+910.112
 
 9 Übergangs- und Schlussbestimmungen
 Art. 36 *
@@ -953,14 +1024,6 @@ Art. 36 *
 Art. 37 *
 
 …
-
-1)
-
-BSG 155.21
-
-910.112
-
-18
 
 Art. 38 *
 
@@ -1006,19 +1069,20 @@ Gesuche um die Ausrichtung von kantonalen Umstellungsbeiträgen werden
 nach den bis zum 31. Dezember 1998 geltenden Bestimmungen beurteilt, sofern sie vor dem 1. April 1999 eingereicht worden sind und die Anerkennung
 des betroffenen Gewerbes als Kontrollbetrieb ebenfalls vor diesem Datum erfolgt ist.
 
-T2 … *
-Art. T2-1 * …
-
-T3 … *
-Art. T3-1 * …
 1)
 
 Aufgehoben durch Änderung vom 29. 10. 2008 der V über die Organisation und die Aufgaben
 der Bau-, Verkehrs- und Energiedirektion, BSG 152.221.191, BAG 08–125
 
-19
-
 910.112
+
+20
+
+T2 … *
+Art. T2-1 * …
+
+T3 … *
+Art. T3-1 * …
 
 T4 … *
 Art. T4-1 * …
@@ -1036,6 +1100,20 @@ Vor der Stichtagserhebung 2017 angemeldete Flächen, die bezüglich Lage
 oder Grösse den Anforderungen der damaligen Vernetzungsprojekte entsprechen, aber den Anforderungen des neuen kantonalen Vernetzungsprojekts
 nicht mehr genügen, können bis am 31. Dezember 2020 ohne Rückzahlungspflicht an einen anderen Ort verlegt oder abgemeldet werden, sofern die Bestätigung einer Beratungsperson nach Artikel 17a Absatz 1 vorliegt.
 
+T7 Übergangsbestimmung der Änderung vom 23.10.2019 *
+Art. T7-1 *
+1
+Artikel 2 Absätze 1 und 2 Buchstaben a1, d, e und f sowie Artikel 2c bis 2e
+sind ab dem 1. Juli 2020 anwendbar.
+
+1)
+
+SR 916.205.1
+
+21
+
+910.112
+
 A1 Anhang 1: zu Artikel 23 *
 Art. A1-1 * Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
 1
@@ -1048,8 +1126,6 @@ e
 f
 g
 
-1)
-
 Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte)
 Cotoneaster Ehrh. (Stein-, Zwergmispel)
 Crataegus L. (Weissdorn)
@@ -1058,19 +1134,15 @@ Photinia davidiana und Photinia nussia (Stranvaesia)
 Pyracantha Roem. (Feuerdorn)
 Zierformen der Gattungen Cydonia Mill. (Quitte) und Pyrus L. (Birne)
 
-SR 916.205.1
-
-910.112
 Bern, 5. November 1997
 
-20
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 
-21
-
 910.112
+
+22
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1293,7 +1365,7 @@ BAG-Fundstelle
 06-109
 06-109
 
-910.112
+23
 Beschluss
 18.10.2006
 18.10.2006
@@ -1341,7 +1413,7 @@ Beschluss
 12.03.2008
 12.03.2008
 
-22
+910.112
 Inkrafttreten
 01.01.2007
 01.01.2007
@@ -1530,7 +1602,7 @@ BAG-Fundstelle
 08-39
 08-39
 
-23
+910.112
 Beschluss
 12.03.2008
 12.03.2008
@@ -1578,7 +1650,7 @@ Beschluss
 30.04.2014
 30.04.2014
 
-910.112
+24
 Inkrafttreten
 31.12.2013
 01.06.2008
@@ -1767,7 +1839,7 @@ BAG-Fundstelle
 14-47
 14-47
 
-910.112
+25
 Beschluss
 30.04.2014
 30.04.2014
@@ -1815,7 +1887,7 @@ Beschluss
 14.12.2016
 14.12.2016
 
-24
+910.112
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -2004,7 +2076,7 @@ BAG-Fundstelle
 17-001
 17-001
 
-25
+910.112
 Beschluss
 14.12.2016
 14.12.2016
@@ -2045,8 +2117,14 @@ Beschluss
 14.11.2018
 14.11.2018
 14.11.2018
+24.04.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 
-910.112
+26
 Inkrafttreten
 01.01.2017
 01.01.2017
@@ -2087,6 +2165,12 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 17 Abs. 2
@@ -2128,6 +2212,12 @@ Art. 26c
 Art. 26d
 Art. 26e
 Art. 26f
+Erlasstitel
+Art. 2 Abs. 1
+Art. 2 Abs. 2, a1
+Art. 2 Abs. 2, c
+Art. 2 Abs. 2, d
+Art. 2 Abs. 2, e
 
 Änderung
 geändert
@@ -2167,6 +2257,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -2210,17 +2306,72 @@ BAG-Fundstelle
 18-079
 18-079
 18-079
+19-033
+19-059
+19-059
+19-059
+19-059
+19-059
+
+27
+Beschluss
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+910.112
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. 2 Abs. 2, f
+Art. 2c
+Art. 2d
+Art. 2e
+Titel T7
+Art. T7-1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
 
 910.112
 
-26
+28
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
 Ingress
 Titel 2
 Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2, a1
+Art. 2 Abs. 2, c
+Art. 2 Abs. 2, d
+Art. 2 Abs. 2, e
+Art. 2 Abs. 2, f
 Art. 2a
 Art. 2a
 Art. 2a Abs. 1
@@ -2229,6 +2380,9 @@ Art. 2b
 Art. 2b Abs. 1
 Art. 2b Abs. 2
 Art. 2b Abs. 3
+Art. 2c
+Art. 2d
+Art. 2e
 Titel 3
 Art. 3
 Art. 4
@@ -2249,22 +2403,19 @@ Art. 13
 Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 1, c
-Art. 13 Abs. 1, d
-Art. 13 Abs. 1, f
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 14 Abs. 2
-Art. 14 Abs. 2
-Art. 14 Abs. 3
-Art. 14 Abs. 4
 
 Beschluss
 05.11.1997
+24.04.2019
 14.12.2016
 30.04.2014
 30.04.2014
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 10.12.2008
 30.04.2014
 30.04.2014
@@ -2273,6 +2424,9 @@ Beschluss
 10.12.2008
 10.12.2008
 10.12.2008
+23.10.2019
+23.10.2019
+23.10.2019
 18.10.2006
 18.10.2006
 02.02.2000
@@ -2293,22 +2447,19 @@ Beschluss
 30.04.2014
 14.12.2016
 12.03.2008
-12.03.2008
-14.12.2016
-03.09.2003
-30.04.2014
-14.12.2016
-12.03.2008
-30.04.2014
-14.12.2016
-12.03.2008
-12.03.2008
 
 Inkrafttreten
 01.01.1998
+01.01.2020
 01.01.2017
 01.01.2014
 01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.03.2009
 01.01.2014
 01.01.2014
@@ -2317,6 +2468,9 @@ Inkrafttreten
 01.03.2009
 01.03.2009
 01.03.2009
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2007
 01.01.2007
 01.01.2000
@@ -2337,22 +2491,19 @@ Inkrafttreten
 01.01.2014
 01.01.2017
 01.06.2008
-01.06.2008
-01.01.2017
-01.10.2003
-01.01.2014
-01.01.2017
-01.06.2008
-01.01.2014
-01.01.2017
-01.06.2008
-01.06.2008
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -2361,6 +2512,9 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -2380,23 +2534,20 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 aufgehoben
 
 BAG-Fundstelle
 97-111
+19-033
 17-001
 14-47
 14-47
+19-059
+19-059
+19-059
+19-059
+19-059
+19-059
 09-6
 14-47
 14-47
@@ -2405,6 +2556,9 @@ BAG-Fundstelle
 09-6
 09-6
 09-6
+19-059
+19-059
+19-059
 06-109
 06-109
 00-22
@@ -2425,19 +2579,19 @@ BAG-Fundstelle
 14-47
 17-001
 08-39
-08-39
-17-001
-03-84
-14-47
-17-001
-08-39
-14-47
-17-001
-08-39
-08-39
 
-27
+29
 Element
+Art. 13 Abs. 1, d
+Art. 13 Abs. 1, f
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
 Art. 15
 Art. 15
 Art. 15 Abs. 1
@@ -2473,6 +2627,198 @@ Art. 17 Abs. 3
 Art. 17 Abs. 4
 Art. 17 Abs. 5
 Art. 17 Abs. 5
+
+910.112
+Beschluss
+12.03.2008
+14.12.2016
+03.09.2003
+30.04.2014
+14.12.2016
+12.03.2008
+30.04.2014
+14.12.2016
+12.03.2008
+12.03.2008
+03.09.2003
+14.12.2016
+14.12.2016
+14.12.2016
+12.03.2008
+14.12.2016
+03.09.2003
+14.12.2016
+14.12.2016
+18.10.2006
+29.06.2011
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+03.09.2003
+14.12.2016
+18.10.2006
+12.03.2008
+29.06.2011
+14.12.2016
+29.06.2011
+14.12.2016
+14.12.2016
+03.09.2003
+29.06.2011
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+18.10.2006
+29.06.2011
+
+Inkrafttreten
+01.06.2008
+01.01.2017
+01.10.2003
+01.01.2014
+01.01.2017
+01.06.2008
+01.01.2014
+01.01.2017
+01.06.2008
+01.06.2008
+01.10.2003
+01.01.2017
+01.01.2017
+01.01.2017
+01.06.2008
+01.01.2017
+01.10.2003
+01.01.2017
+01.01.2017
+01.01.2007
+01.08.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.10.2003
+01.01.2017
+01.01.2007
+01.06.2008
+01.08.2011
+01.01.2017
+01.08.2011
+01.01.2017
+01.01.2017
+01.10.2003
+01.08.2011
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2007
+01.08.2011
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+08-39
+17-001
+03-84
+14-47
+17-001
+08-39
+14-47
+17-001
+08-39
+08-39
+03-84
+17-001
+17-001
+17-001
+08-39
+17-001
+03-84
+17-001
+17-001
+06-109
+11-64
+17-001
+17-001
+17-001
+17-001
+17-001
+03-84
+17-001
+06-109
+08-39
+11-64
+17-001
+11-64
+17-001
+17-001
+03-84
+11-64
+14-47
+17-001
+14-47
+17-001
+14-47
+17-001
+06-109
+11-64
+
+910.112
+Element
 Art. 17 Abs. 5
 Art. 17 Abs. 5
 Art. 17a
@@ -2483,198 +2829,6 @@ Art. 17a Abs. 2
 Art. 17a Abs. 2
 Art. 17a Abs. 3
 Art. 18
-
-910.112
-Beschluss
-03.09.2003
-14.12.2016
-14.12.2016
-14.12.2016
-12.03.2008
-14.12.2016
-03.09.2003
-14.12.2016
-14.12.2016
-18.10.2006
-29.06.2011
-14.12.2016
-14.12.2016
-14.12.2016
-14.12.2016
-14.12.2016
-03.09.2003
-14.12.2016
-18.10.2006
-12.03.2008
-29.06.2011
-14.12.2016
-29.06.2011
-14.12.2016
-14.12.2016
-03.09.2003
-29.06.2011
-30.04.2014
-14.12.2016
-30.04.2014
-14.12.2016
-30.04.2014
-14.12.2016
-18.10.2006
-29.06.2011
-30.04.2014
-14.12.2016
-29.06.2011
-14.12.2016
-30.04.2014
-14.12.2016
-30.04.2014
-14.12.2016
-14.12.2016
-30.04.2014
-
-Inkrafttreten
-01.10.2003
-01.01.2017
-01.01.2017
-01.01.2017
-01.06.2008
-01.01.2017
-01.10.2003
-01.01.2017
-01.01.2017
-01.01.2007
-01.08.2011
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.10.2003
-01.01.2017
-01.01.2007
-01.06.2008
-01.08.2011
-01.01.2017
-01.08.2011
-01.01.2017
-01.01.2017
-01.10.2003
-01.08.2011
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2007
-01.08.2011
-01.01.2014
-01.01.2017
-01.08.2011
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2014
-
-Änderung
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-BAG-Fundstelle
-03-84
-17-001
-17-001
-17-001
-08-39
-17-001
-03-84
-17-001
-17-001
-06-109
-11-64
-17-001
-17-001
-17-001
-17-001
-17-001
-03-84
-17-001
-06-109
-08-39
-11-64
-17-001
-11-64
-17-001
-17-001
-03-84
-11-64
-14-47
-17-001
-14-47
-17-001
-14-47
-17-001
-06-109
-11-64
-14-47
-17-001
-11-64
-17-001
-14-47
-17-001
-14-47
-17-001
-17-001
-14-47
-
-910.112
-Element
 Art. 18 Abs. 2
 Art. 19
 Art. 19 Abs. 1
@@ -2710,6 +2864,198 @@ Art. 20k
 Art. 20l
 Art. 20l Abs. 1
 Art. 20l Abs. 1
+
+30
+Beschluss
+30.04.2014
+14.12.2016
+29.06.2011
+14.12.2016
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+14.12.2016
+30.04.2014
+14.12.2016
+03.09.2003
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+18.10.2006
+14.12.2016
+14.12.2016
+03.09.2003
+30.04.2014
+14.12.2016
+14.12.2016
+14.12.2016
+18.10.2006
+18.10.2006
+14.12.2016
+29.06.2011
+30.04.2014
+14.12.2016
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+03.09.2003
+30.04.2014
+29.06.2011
+29.06.2011
+18.10.2006
+18.10.2006
+30.04.2014
+14.12.2016
+
+Inkrafttreten
+01.01.2014
+01.01.2017
+01.08.2011
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.10.2003
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2007
+01.01.2017
+01.01.2017
+01.10.2003
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2007
+01.01.2007
+01.01.2017
+01.08.2011
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.10.2003
+01.01.2014
+01.08.2011
+01.08.2011
+01.01.2007
+01.01.2007
+01.01.2014
+01.01.2017
+
+Änderung
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+14-47
+17-001
+11-64
+17-001
+14-47
+17-001
+14-47
+17-001
+17-001
+14-47
+17-001
+03-84
+14-47
+17-001
+14-47
+17-001
+06-109
+17-001
+17-001
+03-84
+14-47
+17-001
+17-001
+17-001
+06-109
+06-109
+17-001
+11-64
+14-47
+17-001
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+03-84
+14-47
+11-64
+11-64
+06-109
+06-109
+14-47
+17-001
+
+31
+Element
 Art. 20l Abs. 2
 Art. 20l Abs. 3
 Art. 20l Abs. 4
@@ -2720,198 +3066,6 @@ Art. 20m
 Art. 20m Abs. 1
 Art. 20m Abs. 2
 Art. 20m Abs. 3
-
-28
-Beschluss
-14.12.2016
-03.09.2003
-30.04.2014
-14.12.2016
-30.04.2014
-14.12.2016
-18.10.2006
-14.12.2016
-14.12.2016
-03.09.2003
-30.04.2014
-14.12.2016
-14.12.2016
-14.12.2016
-18.10.2006
-18.10.2006
-14.12.2016
-29.06.2011
-30.04.2014
-14.12.2016
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-03.09.2003
-30.04.2014
-29.06.2011
-29.06.2011
-18.10.2006
-18.10.2006
-30.04.2014
-14.12.2016
-14.12.2016
-30.04.2014
-29.06.2011
-14.12.2016
-30.04.2014
-14.12.2016
-03.09.2003
-18.10.2006
-30.04.2014
-14.12.2016
-
-Inkrafttreten
-01.01.2017
-01.10.2003
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2007
-01.01.2017
-01.01.2017
-01.10.2003
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2007
-01.01.2007
-01.01.2017
-01.08.2011
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.10.2003
-01.01.2014
-01.08.2011
-01.08.2011
-01.01.2007
-01.01.2007
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2014
-01.08.2011
-01.01.2017
-01.01.2014
-01.01.2017
-01.10.2003
-01.01.2007
-01.01.2014
-01.01.2017
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-
-BAG-Fundstelle
-17-001
-03-84
-14-47
-17-001
-14-47
-17-001
-06-109
-17-001
-17-001
-03-84
-14-47
-17-001
-17-001
-17-001
-06-109
-06-109
-17-001
-11-64
-14-47
-17-001
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-03-84
-14-47
-11-64
-11-64
-06-109
-06-109
-14-47
-17-001
-17-001
-14-47
-11-64
-17-001
-14-47
-17-001
-03-84
-06-109
-14-47
-17-001
-
-29
-Element
 Art. 20m Abs. 4
 Art. 20n
 Art. 20n Abs. 1
@@ -2947,19 +3101,19 @@ Art. 26f
 Art. 27
 Art. 27 Abs. 1
 Art. 28
-Art. 29
-Art. 29 Abs. 1
-Art. 29 Abs. 2
-Art. 29 Abs. 3
-Art. 29 Abs. 4
-Art. 29 Abs. 4
-Art. 30
-Art. 30 Abs. 1
-Art. 30 Abs. 1
-Art. 30 Abs. 4
 
 910.112
 Beschluss
+14.12.2016
+30.04.2014
+29.06.2011
+14.12.2016
+30.04.2014
+14.12.2016
+03.09.2003
+18.10.2006
+30.04.2014
+14.12.2016
 30.04.2014
 03.09.2003
 18.10.2006
@@ -2995,18 +3149,18 @@ Beschluss
 18.10.2006
 30.04.2014
 18.10.2006
-18.10.2006
-18.10.2006
-18.10.2006
-28.06.2000
-28.06.2000
-18.10.2006
-18.10.2006
-26.01.2005
-18.10.2006
-29.06.2011
 
 Inkrafttreten
+01.01.2017
+01.01.2014
+01.08.2011
+01.01.2017
+01.01.2014
+01.01.2017
+01.10.2003
+01.01.2007
+01.01.2014
+01.01.2017
 01.01.2014
 01.10.2003
 01.01.2007
@@ -3042,18 +3196,18 @@ Inkrafttreten
 01.01.2007
 01.01.2014
 01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2000
-01.01.2000
-01.01.2007
-01.01.2007
-01.04.2005
-01.01.2007
-01.08.2011
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 eingefügt
 geändert
@@ -3086,21 +3240,21 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+17-001
+14-47
+11-64
+17-001
+14-47
+17-001
+03-84
+06-109
+14-47
+17-001
 14-47
 03-84
 06-109
@@ -3136,19 +3290,19 @@ BAG-Fundstelle
 06-109
 14-47
 06-109
-06-109
-06-109
-06-109
-00-55
-00-55
-06-109
-06-109
-05-11
-06-109
-11-64
 
 910.112
 Element
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 29 Abs. 4
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 1
+Art. 30 Abs. 4
 Art. 31
 Art. 32
 Art. 33 Abs. 4
@@ -3184,13 +3338,19 @@ Art. T4-1
 Art. T4-1
 Titel T5
 Art. T5-1
-Titel T6
-Art. T6-1
-Titel A1
-Art. A1-1
 
-30
+32
 Beschluss
+18.10.2006
+18.10.2006
+18.10.2006
+28.06.2000
+28.06.2000
+18.10.2006
+18.10.2006
+26.01.2005
+18.10.2006
+29.06.2011
 18.10.2006
 18.10.2006
 22.10.2003
@@ -3226,12 +3386,18 @@ Beschluss
 14.12.2016
 12.03.2008
 12.03.2008
-14.12.2016
-14.12.2016
-12.03.2008
-12.03.2008
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2000
+01.01.2000
+01.01.2007
+01.01.2007
+01.04.2005
+01.01.2007
+01.08.2011
 01.01.2007
 01.01.2007
 01.01.2004
@@ -3267,12 +3433,18 @@ Inkrafttreten
 01.01.2017
 01.06.2008
 01.06.2008
-01.01.2017
-01.01.2017
-01.06.2008
-01.06.2008
 
 Änderung
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3306,14 +3478,20 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+06-109
+06-109
+06-109
+00-55
+00-55
+06-109
+06-109
+05-11
+06-109
+11-64
 06-109
 06-109
 03-97
@@ -3349,7 +3527,45 @@ BAG-Fundstelle
 17-001
 08-39
 08-39
+
+33
+Element
+Titel T6
+Art. T6-1
+Titel T7
+Art. T7-1
+Titel A1
+Art. A1-1
+
+910.112
+Beschluss
+14.12.2016
+14.12.2016
+23.10.2019
+23.10.2019
+12.03.2008
+12.03.2008
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2020
+01.01.2020
+01.06.2008
+01.06.2008
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 17-001
 17-001
+19-059
+19-059
 08-39
 08-39
