@@ -4,729 +4,327 @@ sr: "732.179"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/81"
 title: "Règlement du DETEC du 27 janvier 2016 sur l'organisation, les principes et les buts du placement des avoirs ainsi que sur le cadre des placements du fonds de désaffectation et du fonds de gestion des déchets radioactifs pour les installations nucléaires"
 lang: "fr"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/81/20160215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-81-20160215-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/81/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-81-20200101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Règlement du DETEC
-
 732.179
 
-sur l’organisation, les principes et les buts du placement des avoirs
-ainsi que sur le cadre des placements du fonds de désaffectation et du
-fonds de gestion des déchets radioactifs pour les installations nucléaires
-du 27 janvier 2016 (Etat le 15 février 2016)
+Règlement du DETEC<br>sur l’organisation, les principes et les buts du placement des avoirs <br>ainsi que sur le cadre des placements du fonds de désaffectation et du fonds de gestion des déchets radioactifs pour les installations nucléaires
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication (DETEC),
-vu l’art. 29a, al. 2, let. a, de l’ordonnance du 7 décembre 2007 sur le fonds de
-désaffectation et sur le fonds de gestion (OFDG)1,
+du 27 janvier 2016 (Etat le 1<sup>er</sup> janvier 2020)
+
+Le Département fédéral de l’environnement, des transports, de l’énergie et<br>de la communication (DETEC),
+
+vu l’art. 29*a*, al. 2, let. a, de l’ordonnance du 7 décembre 2007 sur le fonds de désaffectation et sur le fonds de gestion (OFDG)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Objet
 
-Objet
+###### Art. 1
 
-Art. 1
-En complément de la loi du 21 mars 2003 sur l’énergie nucléaire (LENu)2 et de
-l’OFDG, le présent règlement fixe l’organisation et le fonctionnement des fonds, les
-principes et les buts du placement des avoirs ainsi que le cadre de ces placements.
+En complément de la loi du 21 mars 2003 sur l’énergie nucléaire (LENu)[^2] et de l’OFDG, le présent règlement fixe l’organisation et le fonctionnement des fonds, les principes et les buts du placement des avoirs ainsi que le cadre de ces placements.
 
-Section 2
+# Section 2 Organisation
 
-Organisation
+###### Art. 2 Organes
 
-Art. 2
+<sup>1</sup> Le fonds de désaffectation et le fonds de gestion disposent d’une organisation commune.
 
-Organes
+<sup>2</sup> Les organes visés à l’art. 20, al. 1, OFDG accomplissent leurs tâches avec le même personnel pour les deux fonds.
 
-1 Le fonds de désaffectation et le fonds de gestion disposent d’une organisation
+###### Art. 3 Exigences posées aux membres de la commission
 
-commune.
-2 Les organes visés à l’art. 20, al. 1, OFDG accomplissent leurs tâches avec le même
+<sup>1</sup> Les membres de la commission doivent offrir la garantie d’une activité irréprochable. Ils disposent des compétences spécifiques requises pour l’accomplissement de leurs tâches.
 
-personnel pour les deux fonds.
-Art. 3
+<sup>2</sup> ...[^3]
 
-Exigences posées aux membres de la commission
+<sup>3</sup> Les membres de la commission qui représentent les propriétaires d’une installation nucléaire tenus de verser des contributions doivent être des membres de la direction de l’entreprise propriétaire ou des personnes directement subordonnées à la direction qui disposent d’une vue d’ensemble complète des affaires dudit propriétaire.
 
-1 Les membres de la commission doivent offrir la garantie d’une activité irrépro-
+<sup>4</sup> Au début de leur mandat et en cas de changements, les membres de la commission déclarent leurs liens d’intérêts. Ces liens sont examinés chaque année et publiés sous forme électronique.
 
-chable. Ils disposent des compétences spécifiques requises pour l’accomplissement
-de leurs tâches.
-2 Pour la représentation des sexes et des communautés linguistiques, les art. 8c, al. 1,
+###### Art. 4 Droit de proposition concernant la composition de la commission
 
-et 8cbis, al. 1, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)3 s’appliquent par analogie. A titre exceptionnel, il peut être dérogé à ces exigences pour des raisons de qualification.
-RO 2016 479
-1
-RS 732.17
-2
-RS 732.1
-3
-RS 172.010.1
+<sup>1</sup> Les membres indépendants proposent à la commission une personne issue de leurs rangs pour assumer la présidence. L’Office fédéral de l’énergie (OFEN) propose à la commission, après entente avec la présidence, les autres membres indépendants.
 
-1
+<sup>2</sup> Les représentants des propriétaires proposent à la commission une personne issue de leurs rangs pour assumer la vice-présidence. Les propriétaires proposent à la commission les autres personnes chargées de les représenter.
 
-732.179
+<sup>3</sup> La commission propose au DETEC, à l’attention du Conseil fédéral, les candidats à la présidence et à la vice-présidence ainsi que les autres candidats à un siège à la commission. Le Département fédéral des finances propose au Conseil fédéral un collaborateur de l’Administration fédérale des finances (AFF) en tant que membre.
 
-Energie nucléaire
+###### Art. 5 Tâches de la commission
 
-3 Les membres de la commission qui représentent les propriétaires d’une installation
+<sup>1</sup>
 
-nucléaire tenus de verser des contributions doivent être des membres de la direction
-de l’entreprise propriétaire ou des personnes directement subordonnées à la direction
-qui disposent d’une vue d’ensemble complète des affaires dudit propriétaire.
-4 Au début de leur mandat et en cas de changements, les membres de la commission
-déclarent leurs liens d’intérêts. Ces liens sont examinés chaque année et publiés sous
-forme électronique.
+En plus des tâches mentionnées à l’art. 23 OFDG, la commission assume notamment les tâches suivantes:
 
-Art. 4
+- a. elle définit la procédure de sélection des membres du comité de placements et du comité en charge des coûts;
+- b.
+  elle propose au DETEC:
+  - 1. le profil de compétence des membres de la commission, des présidents du comité de placements et du comité en charge des coûts ainsi que des membres desdits comités,
+  - 2. le degré d’occupation des membres de la commission et des comités,
+  - 3. pour autant qu’elle le juge nécessaire, le montant de la rémunération des membres indépendants de la commission et des comités;
+- c. elle fixe la rémunération des spécialistes auxquels il est fait appel;
+- d.
+  elle édicte les directives requises, notamment:
+  - 1. la directive relative à l’exercice des droits de vote des actionnaires des fonds lors de l’assemblée générale de sociétés anonymes,
+  - 2. la directive relative à l’indemnisation des frais;
+- e. elle approuve la stratégie de placement sur proposition du comité de placements;
+- f. elle vérifie le respect des directives, des principes et des restrictions en matière de placement;
+- g.[^4] ...
+- h. elle remet chaque année à l’OFEN un rapport sur la gestion des risques;
+- i. elle propose au DETEC une société de révision expérimentée et enregistrée auprès de l’Autorité fédérale de surveillance en matière de révision, à l’attention du Conseil fédéral;
+- j. elle désigne le service chargé du contrôle des investissements et fixe le concept de surveillance et d’établissement des rapports pour le contrôle des investissements;
+- k. elle approuve le budget annuel pour les coûts administratifs des fonds;
+- l. elle fixe les échéances de paiement des acomptes de contributions à verser chaque année;
+- m.[^5] ...
+- n. elle conclut les contrats pour les deux fonds, sous réserve des compétences en matière de dépenses visées à l’art. 19, al. 1;
+- o. elle fixe les principes concernant l’information du grand public.
 
-Droit de proposition concernant la composition de la commission
+<sup>2</sup> Elle peut confier à son comité d’autres tâches qui ne sont mentionnées ni à l’art. 23 OFDG ni à l’al. 1.[^6]
 
-1 Les membres indépendants proposent à la commission une personne issue de leurs
+###### Art. 6 Comité de la commission
 
-rangs pour assumer la présidence. L’Office fédéral de l’énergie (OFEN) propose à la
-commission, après entente avec la présidence, les autres membres indépendants.
-2 Les représentants des propriétaires proposent à la commission une personne issue
+<sup>1</sup>
 
-de leurs rangs pour assumer la vice-présidence. Les propriétaires proposent à la
-commission les autres personnes chargées de les représenter.
-3 La commission propose au DETEC, à l’attention du Conseil fédéral, les candidats
+Le comité de la commission se compose:
 
-à la présidence et à la vice-présidence ainsi que les autres candidats à un siège à la
-commission. Le Département fédéral des finances propose au Conseil fédéral un
-collaborateur de l’Administration fédérale des finances (AFF) en tant que membre.
-Art. 5
+- a. du président de la commission;
+- b. du vice-président de la commission;
+- c. des présidents du comité de placements et du comité en charge des coûts;
+- d.[^7] ...
 
-Tâches de la commission
+<sup>2</sup> Le président de la commission dirige le comité.
 
-En plus des tâches mentionnées à l’art. 23 OFDG, la commission assume notamment
-les tâches suivantes:
+<sup>3</sup> D’autres membres de la commission peuvent être invités aux séances du comité en vue du traitement de questions spécifiques.
 
-2
+<sup>4</sup> Le comité de la commission siège au moins tous les trois mois.
 
-a.
+<sup>5</sup> Le comité de la commission atteint le quorum lorsque la majorité de ses membres est présente. Les décisions sont prises à la majorité simple des membres présents. Le président prend part au vote; en cas d’égalité des voix, celle du président est prépondérante.
 
-elle définit la procédure de sélection des membres du comité de placements
-et du comité en charge des coûts;
-
-b.
-
-elle propose au DETEC:
-1. le profil de compétence des membres de la commission, des présidents
-du comité de placements et du comité en charge des coûts ainsi que des
-membres desdits comités,
-2. le degré d’occupation des membres de la commission et des comités,
-3. pour autant qu’elle le juge nécessaire, le montant de la rémunération
-des membres indépendants de la commission et des comités;
-
-c.
-
-elle fixe la rémunération des spécialistes auxquels il est fait appel;
-
-d.
-
-elle édicte les directives requises, notamment:
-1. la directive relative à l’exercice des droits de vote des actionnaires des
-fonds lors de l’assemblée générale de sociétés anonymes,
-2. la directive relative à l’indemnisation des frais;
-
-e.
-
-elle approuve la stratégie de placement sur proposition du comité de placements;
-
-f.
-
-elle vérifie le respect des directives, des principes et des restrictions en
-matière de placement;
-
-Organisation, principes et buts du placement des avoirs ainsi que cadre des
-placements du fonds de désaffectation et du fonds de gestion des déchets
-radioactifs pour les installations nucléaires. R du DETEC
-
-732.179
-
-g.
-
-elle approuve les rapports d’activité du comité de placements et du comité
-en charge des coûts;
-
-h.
-
-elle remet chaque année à l’OFEN un rapport sur la gestion des risques;
-
-i.
-
-elle propose au DETEC une société de révision expérimentée et enregistrée
-auprès de l’Autorité fédérale de surveillance en matière de révision, à
-l’attention du Conseil fédéral;
-
-j.
-
-elle désigne le service chargé du contrôle des investissements et fixe le concept de surveillance et d’établissement des rapports pour le contrôle des
-investissements;
-
-k.
-
-elle approuve le budget annuel pour les coûts administratifs des fonds;
-
-l.
-
-elle fixe les échéances de paiement des acomptes de contributions à verser
-chaque année;
-
-m. elle décide du montant et de la date des restitutions définies à l’art. 13a, al. 1
-et 2, OFDG;
-n.
-
-elle conclut les contrats pour les deux fonds, sous réserve des compétences
-en matière de dépenses visées à l’art. 19, al. 1;
-
-o.
-
-elle fixe les principes concernant l’information du grand public.
-
-Art. 6
-
-Comité de la commission
-
-1 Le comité de la commission se compose:
-
-a.
-
-du président de la commission;
-
-b.
-
-du vice-président de la commission;
-
-c.
-
-des présidents du comité de placements et du comité en charge des coûts;
-
-d.
-
-d’un membre de la commission désigné par les propriétaires.
-
-2 Le président de la commission dirige le comité.
-3 D’autres membres de la commission peuvent être invités aux séances du comité en
-
-vue du traitement de questions spécifiques.
-4 Le comité de la commission siège au moins tous les trois mois.
-5 Le comité de la commission atteint le quorum lorsque la majorité de ses membres
-
-est présente. Les décisions sont prises à la majorité simple des membres présents. Le
-président prend part au vote; en cas d’égalité des voix, celle du président est prépondérante.
-Art. 7
-
-Tâches du comité de la commission
+###### Art. 7 Tâches du comité de la commission
 
 Le comité de la commission assume notamment les tâches suivantes:
-a.
 
-il gère les affaires courantes sur mandat de la commission;
+- a. il gère les affaires courantes sur mandat de la commission;
+- b.
+  il prépare les décisions de la commission, notamment:
+  - 1. les propositions de candidats pour la commission, le comité de placements et le comité en charge des coûts,
+  - 2. la proposition à l’attention du DETEC concernant la fixation du degré d’occupation des membres de la commission et des comités,
+  - 3. la proposition à l’attention du DETEC concernant les rétributions des membres indépendants de la commission et des comités;
+- c. il remet un rapport trimestriel à l’OFEN, notamment concernant les affaires courantes ainsi que l’évolution et l’état de la fortune;
+- d. il est responsable de la communication interne et externe;
+- e. il informe la commission de ses activités;
+- f.[^8] il exécute d’autres tâches, que la commission lui confie.
 
-b.
+###### Art. 8 Comité de placements
 
-il prépare les décisions de la commission, notamment:
-3
+<sup>1</sup> Le comité de placements comprend 8 à 12 membres. Un membre est nommé par l’AFF.
 
-732.179
-1.
-2.
-3.
+<sup>2</sup> Pour la représentation des sexes et des communautés linguistiques, les art. 8*c*, al. 1, et 8*c*<sup>bis</sup>, al. 1, OLOGA[^9] s’appliquent par analogie. À titre exceptionnel, il peut être dérogé à ces exigences pour des raisons de qualification.
 
-Energie nucléaire
+<sup>3</sup> Un membre indépendant de la commission assume la présidence du comité de placements.
 
-les propositions de candidats pour la commission, le comité de placements et le comité en charge des coûts,
-la proposition à l’attention du DETEC concernant la fixation du degré
-d’occupation des membres de la commission et des comités,
-la proposition à l’attention du DETEC concernant les rétributions des
-membres indépendants de la commission et des comités;
+<sup>4</sup> Les membres du comité de placements disposent des compétences spécifiques requises pour assumer les tâches du comité de placements. Ils satisfont au profil de compétence établi par le DETEC.
 
-c.
+<sup>5</sup> La rétribution des membres du comité de placements se fonde par analogie sur l’art. 21*c*, al. 1 et 3, OFDG.
 
-il remet un rapport trimestriel à l’OFEN, notamment concernant les affaires
-courantes ainsi que l’évolution et l’état de la fortune;
+<sup>6</sup> Le comité de placements siège au moins quatre fois par an.
 
-d.
+<sup>7</sup> L’art. 25 OFDG s’applique par analogie en ce qui concerne le quorum et le vote.
 
-il est responsable de la communication interne et externe;
-
-e.
-
-il informe la commission de ses activités.
-
-Art. 8
-
-Comité de placements
-
-1 Le comité de placements comprend 8 à 12 membres. Un membre est nommé par
-
-l’AFF.
-2 Pour la représentation des sexes et des communautés linguistiques, les art. 8c, al. 1,
-
-et 8cbis, al. 1, OLOGA4 s’appliquent par analogie. A titre exceptionnel, il peut être
-dérogé à ces exigences pour des raisons de qualification.
-3 Un membre indépendant de la commission assume la présidence du comité de
-
-placements.
-4 Les membres du comité de placements disposent des compétences spécifiques
-
-requises pour assumer les tâches du comité de placements. Ils satisfont au profil de
-compétence établi par le DETEC.
-5 La rétribution des membres du comité de placements se fonde par analogie sur
-
-l’art. 21c, al. 1 et 3, OFDG.
-6 Le comité de placements siège au moins quatre fois par an.
-7 L’art. 25 OFDG s’applique par analogie en ce qui concerne le quorum et le vote.
-
-Art. 9
-
-Tâches du comité de placements
+###### Art. 9 Tâches du comité de placements
 
 Le comité de placements assume notamment les tâches suivantes:
 
-4
+- a. il administre, coordonne et surveille la gestion de la fortune;
+- b. il élabore la stratégie de placement à l’attention de la commission et est responsable de sa mise en œuvre. La stratégie de placement comprend la distribution des moyens des fonds dans les différentes catégories de placements. Elle est fixée de manière individuelle pour chaque gestionnaire tenu au versement de contributions ou de manière uniforme pour tous les gestionnaires tenus au versement de contributions. Elle tient compte de la capacité de risque des gestionnaires;
+- c. il fixe le processus de placement;
+- d. il surveille, en accord avec le service chargé du contrôle des investissements, l’activité des gérants de fortune et le respect des directives, des principes et des restrictions en matière de placement;
+- e. il surveille et évalue périodiquement les risques de placement auxquels sont exposés les fonds;
+- f. il supervise les spécialistes auxquels il a fait appel ainsi que les travaux confiés au bureau;
+- g. il informe la commission de ses activités et de la mise en œuvre des directives en matière de placement.
 
-4
+###### Art. 10 Comité en charge des coûts
 
-a.
+<sup>1</sup> Le comité en charge des coûts comprend 8 à 12 membres.
 
-il administre, coordonne et surveille la gestion de la fortune;
+<sup>2</sup> Pour la représentation des sexes et des communautés linguistiques, les art. 8*c*, al. 1, et 8*c*<sup>bis</sup>, al. 1, OLOGA[^10] s’appliquent par analogie. À titre exceptionnel, il peut être dérogé à ces exigences pour des raisons de qualification.
 
-b.
+<sup>3</sup> Un membre indépendant de la commission assume la présidence du comité en charge des coûts.
 
-il élabore la stratégie de placement à l’attention de la commission et est responsable de sa mise en œuvre. La stratégie de placement comprend la
-distribution des moyens des fonds dans les différentes catégories de placements. Elle est fixée de manière individuelle pour chaque gestionnaire tenu
-au versement de contributions ou de manière uniforme pour tous les gestionnaires tenus au versement de contributions. Elle tient compte de la capacité
-de risque des gestionnaires;
+<sup>4</sup> Les membres du comité en charge des coûts disposent des compétences spécifiques requises pour assumer les tâches du comité en charge des coûts. Ils satisfont au profil de compétence établi par le DETEC.
 
-c.
+<sup>5</sup> La rétribution des membres du comité en charge des coûts se fonde par analogie sur l’art. 21*c*, al. 1 et 3, OFDG.
 
-il fixe le processus de placement;
+<sup>6</sup> Le comité en charge des coûts se réunit en fonction des besoins.
 
-RS 172.010.1
+<sup>7</sup> L’art. 25 OFDG s’applique par analogie en ce qui concerne le quorum et le vote.
 
-Organisation, principes et buts du placement des avoirs ainsi que cadre des
-placements du fonds de désaffectation et du fonds de gestion des déchets
-radioactifs pour les installations nucléaires. R du DETEC
-
-732.179
-
-d.
-
-il surveille, en accord avec le service chargé du contrôle des investissements,
-l’activité des gérants de fortune et le respect des directives, des principes et
-des restrictions en matière de placement;
-
-e.
-
-il surveille et évalue périodiquement les risques de placement auxquels sont
-exposés les fonds;
-
-f.
-
-il supervise les spécialistes auxquels il a fait appel ainsi que les travaux confiés au bureau;
-
-g.
-
-il informe la commission de ses activités et de la mise en œuvre des directives en matière de placement.
-
-Art. 10
-
-Comité en charge des coûts
-
-1 Le comité en charge des coûts comprend 8 à 12 membres.
-2 Pour la représentation des sexes et des communautés linguistiques, les art. 8c, al. 1,
-et 8cbis, al. 1, OLOGA5 s’appliquent par analogie. A titre exceptionnel, il peut être
-dérogé à ces exigences pour des raisons de qualification.
-3 Un membre indépendant de la commission assume la présidence du comité en
-
-charge des coûts.
-4 Les membres du comité en charge des coûts disposent des compétences spécifiques
-
-requises pour assumer les tâches du comité en charge des coûts. Ils satisfont au
-profil de compétence établi par le DETEC.
-5 La rétribution des membres du comité en charge des coûts se fonde par analogie
-
-sur l’art. 21c, al. 1 et 3, OFDG.
-6 Le comité en charge des coûts se réunit en fonction des besoins.
-7 L’art. 25 OFDG s’applique par analogie en ce qui concerne le quorum et le vote.
-
-Art. 11
-
-Tâches du comité en charge des coûts
+###### Art. 11 Tâches du comité en charge des coûts
 
 Le comité en charge des coûts assume notamment les tâches suivantes:
 
-5
+- a. il élabore à l’attention de la commission la proposition au DETEC concernant les exigences pour l’étude sur le montant prévisible des coûts de désaffectation et de gestion des déchets de chaque installation nucléaire (étude de coûts);
+- b. il surveille l’élaboration de l’étude de coûts et coordonne son contrôle sur mandat de la commission. Il établit à cet effet un rapport de contrôle;
+- c. il prépare à l’attention de la commission la proposition au DETEC pour la fixation du montant prévisible des coûts de désaffectation et de gestion des déchets de chaque installation nucléaire;
+- d. sur la base du modèle actuariel, il calcule à l’attention de la commission le montant des contributions annuelles dues par les propriétaires d’installations nucléaires conformément aux art. 8 et 8*a* OFDG;
+- e. sur la base du modèle actuariel, il vérifie le plan de constitution des provisions des propriétaires pour les coûts de gestion des déchets précédant la mise hors service définitive des centrales nucléaires conformément à l’art. 19 OFDG;
+- f. il calcule à l’attention de la commission d’éventuels remboursements;
+- g. il assure le controlling des coûts de désaffectation et de gestion des déchets encourus et surveille le paiement par le bureau des moyens des fonds aux propriétaires;
+- h. il informe la commission de ses activités.
 
-a.
+###### Art. 12 Groupes d’experts et groupes de travail
 
-il élabore à l’attention de la commission la proposition au DETEC concernant les exigences pour l’étude sur le montant prévisible des coûts de
-désaffectation et de gestion des déchets de chaque installation nucléaire
-(étude de coûts);
+La présidence des groupes d’experts et des groupes de travail est assurée par un membre indépendant de la commission ou d’un comité.
 
-b.
+###### Art. 13 Bureau
 
-il surveille l’élaboration de l’étude de coûts et coordonne son contrôle sur
-mandat de la commission. Il établit à cet effet un rapport de contrôle;
+<sup>1</sup> Au moins un représentant du bureau prend part aux séances de la commission et de ses comités avec voix consultative.
 
-c.
+<sup>2</sup>
 
-il prépare à l’attention de la commission la proposition au DETEC pour la
-fixation du montant prévisible des coûts de désaffectation et de gestion des
-déchets de chaque installation nucléaire;
+La gestion du bureau ne peut être assurée que par un organe:
 
-RS 172.010.1
+- a. disposant de plusieurs années d’expérience dans ce domaine d’activités ou dans un domaine comparable;
+- b. n’ayant avec les propriétaires d’installations nucléaires, l’économie de l’électricité et les services chargés de l’administration et de la préservation de la fortune des fonds aucun lien qui puisse sembler impliquer un parti pris.
 
-5
+<sup>3</sup> Le bureau dispose des ressources humaines et techniques requises pour pouvoir traiter efficacement les affaires des deux fonds. Il satisfait notamment aux conditions visées dans la loi du 10 octobre 1997 sur le blanchiment d’argent[^11].
 
-732.179
+<sup>4</sup> Une suppléance est assurée pour l’exécution des tâches du bureau.
 
-Energie nucléaire
-
-d.
-
-sur la base du modèle actuariel, il calcule à l’attention de la commission le
-montant des contributions annuelles dues par les propriétaires d’installations
-nucléaires conformément aux art. 8 et 8a OFDG;
-
-e.
-
-sur la base du modèle actuariel, il vérifie le plan de constitution des provisions des propriétaires pour les coûts de gestion des déchets précédant la
-mise hors service définitive des centrales nucléaires conformément à
-l’art. 19 OFDG;
-
-f.
-
-il calcule à l’attention de la commission d’éventuels remboursements;
-
-g.
-
-il assure le controlling des coûts de désaffectation et de gestion des déchets
-encourus et surveille le paiement par le bureau des moyens des fonds aux
-propriétaires;
-
-h.
-
-il informe la commission de ses activités.
-
-Art. 12
-
-Groupes d’experts et groupes de travail
-
-La présidence des groupes d’experts et des groupes de travail est assurée par un
-membre indépendant de la commission ou d’un comité.
-Art. 13
-
-Bureau
-
-1 Au moins un représentant du bureau prend part aux séances de la commission et de
-
-ses comités avec voix consultative.
-2 La gestion du bureau ne peut être assurée que par un organe:
-
-a.
-
-disposant de plusieurs années d’expérience dans ce domaine d’activités ou
-dans un domaine comparable;
-
-b.
-
-n’ayant avec les propriétaires d’installations nucléaires, l’économie de
-l’électricité et les services chargés de l’administration et de la préservation
-de la fortune des fonds aucun lien qui puisse sembler impliquer un parti pris.
-
-3 Le bureau dispose des ressources humaines et techniques requises pour pouvoir
-
-traiter efficacement les affaires des deux fonds. Il satisfait notamment aux conditions
-visées dans la loi du 10 octobre 1997 sur le blanchiment d’argent6.
-4 Une suppléance est assurée pour l’exécution des tâches du bureau.
-
-Art. 14
-
-Tâches du bureau
+###### Art. 14 Tâches du bureau
 
 Le bureau assume notamment les tâches suivantes:
 
-6
+- a. il s’occupe des affaires courantes conformément aux directives du comité de la commission;
+- b. il établit chaque année le budget des coûts administratifs à l’attention de la commission;
+- c. il vérifie les calculs du comité en charge des coûts visés à l’art. 11, let. d.
 
-6
+###### Art. 15 Organe de révision
 
-a.
+<sup>1</sup> Si un organe de révision opère aussi bien pour un propriétaire d’installation nucléaire que pour les fonds de désaffectation et de gestion, il y a lieu de s’assurer que les réviseurs responsables sont des personnes différentes. L’organe de révision confirme par écrit qu’aucun échange de données écrites ou orales concernant la révision des fonds et la révision du propriétaire d’installation nucléaire n’a lieu entre les personnes participant aux contrôles.
 
-il s’occupe des affaires courantes conformément aux directives du comité de
-la commission;
+<sup>2</sup> ...[^12]
 
-b.
+###### Art. 16 Gestion des risques et système de contrôle interne
 
-il établit chaque année le budget des coûts administratifs à l’attention de la
-commission;
+La commission assure une gestion des risques appropriée et un système de contrôle interne. Les directives du 24 septembre 2010 sur la politique de gestion des risques menée par la Confédération[^13] sont applicables par analogie pour la gestion des risques.
 
-c.
+###### Art. 17 Communication
 
-il vérifie les calculs du comité en charge des coûts visés à l’art. 11, let. d.
-RS 955.0
+La communication doit être objective, politiquement neutre, claire et transparente. À cette fin, on communique de manière indépendante et autonome, en tenant compte des prescriptions sur la publicité ad hoc des propriétaires cotés en Bourse.
 
-Organisation, principes et buts du placement des avoirs ainsi que cadre des
-placements du fonds de désaffectation et du fonds de gestion des déchets
-radioactifs pour les installations nucléaires. R du DETEC
+###### Art. 18 Confidentialité, conflits d’intérêts et récusation
 
-Art. 15
+<sup>1</sup> Toutes les personnes et institutions impliquées dans la gestion de fortune sont soumises à un devoir de discrétion concernant toutes les informations dont elles ont connaissance dans l’exercice de leur activité.
 
-732.179
+<sup>2</sup> Elles ne peuvent pas accepter ou obtenir des avantages personnels en rapport avec l’exercice de leur activité concernant les fonds. Les avantages de faible importance, conformes aux usages sociaux, ne sont pas concernés par cette disposition. Les cadeaux en nature d’une valeur marchande ne dépassant pas 200 francs sont considérés comme étant de faible importance.
 
-Organe de révision
+<sup>3</sup> Les membres indépendants de la commission, des comités et des groupes d’experts doivent se récuser en cas de conflits d’intérêts en relation avec leur personne, leur travail ou leurs mandataires.
 
-1 Si
+<sup>4</sup> Les membres de la commission, des comités et des groupes d’experts représentant les intérêts des propriétaires doivent se récuser en cas de conflits d’intérêts lors de litiges impliquant les propriétaires représentés et le fonds de désaffectation ou de gestion, ou en cas de conflits d’intérêts en relation avec leur personne.[^14]
 
-un organe de révision opère aussi bien pour un propriétaire d’installation
-nucléaire que pour les fonds de désaffectation et de gestion, il y a lieu de s’assurer
-que les réviseurs responsables sont des personnes différentes. L’organe de révision
-confirme par écrit qu’aucun échange de données écrites ou orales concernant la
-révision des fonds et la révision du propriétaire d’installation nucléaire n’a lieu entre
-les personnes participant aux contrôles.
+###### Art. 19 Compétences financières
 
-2 L’organe de révision confirme la plausibilité du modèle actuariel sur la base des
+<sup>1</sup>
 
-résultats de nouvelles études de coûts et avant la taxation des contributions; il vérifie
-que ce modèle fonctionne correctement et que les données des études de coûts sont
-reprises.
-Art. 16
+Les personnes et les organes ci-après peuvent prendre des engagements financiers dans le cadre du budget approuvé à concurrence des montants suivants:
 
-Gestion des risques et système de contrôle interne
+- a. le bureau: jusqu’à 20 000 francs par opération;
+- b. le président du comité de placements ou du comité en charge des coûts: jusqu’à 50 000 francs par opération;
+- c. le président: jusqu’à 50 000 francs par opération;
+- d. le comité de la commission: jusqu’à 250 000 francs par opération;
+- e. la commission: plus de 250 000 francs.
 
-La commission assure une gestion des risques appropriée et un système de contrôle
-interne. Les directives du 24 septembre 2010 sur la politique de gestion des risques
-menée par la Confédération7 sont applicables par analogie pour la gestion des
-risques.
-Art. 17
+<sup>2</sup> Seule la commission est habilitée à prendre des engagements concernant les opérations non budgétisées.
 
-Communication
+###### Art. 20 Réglementation des signatures
 
-La communication doit être objective, politiquement neutre, claire et transparente. A
-cette fin, on communique de manière indépendante et autonome, en tenant compte
-des prescriptions sur la publicité ad hoc des propriétaires cotés en Bourse.
-Art. 18
+<sup>1</sup> Les signatures individuelles ne sont pas autorisées.
 
-Confidentialité, conflits d’intérêts et récusation
+<sup>2</sup>
 
-1 Toutes les personnes et institutions impliquées dans la gestion de fortune sont
+En complément à la réglementation figurant à l’art. 24, al. 1, OFDG, les entités ou personnes suivantes ont le droit de signature pour les fonds:
 
-soumises à un devoir de discrétion concernant toutes les informations dont elles ont
-connaissance dans l’exercice de leur activité.
-2 Elles ne peuvent pas accepter ou obtenir des avantages personnels en rapport avec
+- a. dans les cas visés à l’art. 19, let. a: le bureau avec signature double;
+- b. dans les cas visés à l’art. 19, let. b: le président du comité de placements ou du comité en charge des coûts conjointement avec un membre du bureau.
 
-l’exercice de leur activité concernant les fonds. Les avantages de faible importance,
-conformes aux usages sociaux, ne sont pas concernés par cette disposition. Les
-cadeaux en nature d’une valeur marchande ne dépassant pas 200 francs sont considérés comme étant de faible importance.
-3 Les membres indépendants de la commission, des comités et des groupes d’experts
+# Section 3 Gestion de fortune
 
-doivent se récuser en cas de conflits d’intérêts en relation avec leur personne, leur
-travail ou leurs mandataires.
-4 Les membres de la commission, des comités et des groupes d’experts représentant
+###### Art. 21[^15]
 
-les intérêts des propriétaires doivent se récuser en cas de conflits d’intérêts lors de
-litiges entre les propriétaires représentés et le fonds de désaffectation ou de gestion,
-ou en cas de conflits d’intérêts en relation avec leur personne.
-7
+###### Art. 22 Buts du placement de la fortune
 
-FF 2010 5965
+Le capital des fonds doit être géré de telle sorte qu’il puisse couvrir, compte tenu des contributions annuelles, les coûts probables de désaffectation et de gestion de chaque installation nucléaire jusqu’à la mise hors service définitive, en tenant compte des paramètres de l’annexe 1 de l’OFDG.
 
-7
+###### Art. 23 Cadre des placements
 
-732.179
-Art. 19
+<sup>1</sup>
 
-Energie nucléaire
+Lors du placement des moyens des fonds, il convient:
 
-Compétences financières
+- a. de veiller à la sécurité, notamment à la solvabilité des débiteurs;
+- b. de garantir la liquidité nécessaire;
+- c. de répartir le risque de manière appropriée en ce qui concerne les catégories de placement, les régions, les secteurs économiques et les débiteurs (répartition des risques);
+- d. d’obtenir un rendement approprié.
 
-1 Les personnes et les organes ci-après peuvent prendre des engagements financiers
+<sup>2</sup>
 
-dans le cadre du budget approuvé à concurrence des montants suivants:
-a.
+En plus des restrictions visées à l’art. 16 OFDG, il faut tenir compte des restrictions d’investissement suivantes:
 
-le bureau: jusqu’à 20 000 francs par opération;
+- a. les produits assortis de l’obligation de fournir des versements complémentaires ne sont pas autorisés. Ne sont pas considérés comme des produits assortis de l’obligation de fournir des versements complémentaires les placements comme le private equity, qui comportent des investissements fixés à l’avance (commitment) et un droit de retrait dans un délai défini;
+- b.
+  les instruments financiers dérivés sont en principe seulement autorisés lorsque les conditions cumulatives suivantes sont remplies:
+  - 1. ils n’ont aucun effet de levier sur l’ensemble de la fortune,
+  - 2. toutes les obligations qui découlent des opérations sur dérivés sont couvertes,
+  - 3. la liquidité des instruments financiers dérivés et la solvabilité de la contrepartie sont observées;
+- c. dans le domaine des investissements alternatifs, les instruments financiers dérivés sont admis sans restriction dans le cas de placements collectifs de capitaux à responsabilité limitée, notamment pour les fonds ou les limited partnerships sans obligation de fournir des versements complémentaires;
+- d.
+  le prêt de titres (securities lending) est régi, par analogie, par l’art. 76 de l’ordonnance du 22 novembre 2006 sur les placements collectifs[^16] et par l’ordonnance de la FINMA du 27 août 2014 sur les placements collectifs[^17]. Au demeurant, le prêt de titres est seulement admis:
+  - 1. s’il s’effectue exclusivement avec des garanties et, dans le cas des placements directs, et s’il est effectué par la banque dépositaire sur la base d’un contrat écrit,
+  - 2. si, s’agissant des actions de sociétés anonymes suisses cotées, il ne compromet pas l’exercice des droits des actionnaires.
 
-b.
-
-le président du comité de placements ou du comité en charge des coûts:
-jusqu’à 50 000 francs par opération;
-
-c.
-
-le président: jusqu’à 50 000 francs par opération;
-
-d.
-
-le comité de la commission: jusqu’à 250 000 francs par opération;
-
-e.
-
-la commission: plus de 250 000 francs.
-
-2 Seule la commission est habilitée à prendre des engagements concernant les opéra-
-
-tions non budgétisées.
-Art. 20
-
-Réglementation des signatures
-
-1 Les signatures individuelles ne sont pas autorisées.
-2 En complément à la réglementation figurant à l’art. 24, al. 1, OFDG, les entités ou
-
-personnes suivantes ont le droit de signature pour les fonds:
-a.
-
-dans les cas visés à l’art. 19, let. a: le bureau avec signature double;
-
-b.
-
-dans les cas visés à l’art. 19, let. b: le président du comité de placements ou
-du comité en charge des coûts conjointement avec un membre du bureau.
-
-Section 3
-
-Gestion de fortune
-
-Art. 21
-
-Gestion séparée de la fortune
-
-La fortune des deux fonds est gérée séparément.
-Art. 22
-
-Buts du placement de la fortune
-
-Le capital des fonds doit être géré de telle sorte qu’il puisse couvrir, compte tenu des
-contributions annuelles, les coûts probables de désaffectation et de gestion de
-chaque installation nucléaire jusqu’à la mise hors service définitive, en tenant
-compte des paramètres de l’annexe 1 de l’OFDG.
-Art. 23
-
-Cadre des placements
-
-1 Lors du placement des moyens des fonds, il convient:
-
-8
-
-a.
-
-de veiller à la sécurité, notamment à la solvabilité des débiteurs;
-
-b.
-
-de garantir la liquidité nécessaire;
-
-c.
-
-de répartir le risque de manière appropriée en ce qui concerne les catégories
-de placement, les régions, les secteurs économiques et les débiteurs (répartition des risques);
-
-Organisation, principes et buts du placement des avoirs ainsi que cadre des
-placements du fonds de désaffectation et du fonds de gestion des déchets
-radioactifs pour les installations nucléaires. R du DETEC
-
-d.
-
-732.179
-
-d’obtenir un rendement approprié.
-
-2 En plus des restrictions visées à l’art. 16 OFDG, il faut tenir compte des restric-
-
-tions d’investissement suivantes:
-a.
-
-les produits assortis de l’obligation de fournir des versements complémentaires ne sont pas autorisés. Ne sont pas considérés comme des produits assortis de l’obligation de fournir des versements complémentaires les placements comme le private equity, qui comportent des investissements fixés à
-l’avance (commitment) et un droit de retrait dans un délai défini;
-
-b.
-
-les instruments financiers dérivés sont en principe seulement autorisés lorsque les conditions cumulatives suivantes sont remplies:
-1. ils n’ont aucun effet de levier sur l’ensemble de la fortune,
-2. toutes les obligations qui découlent des opérations sur dérivés sont couvertes,
-3. la liquidité des instruments financiers dérivés et la solvabilité de la contrepartie sont observées;
-
-c.
-
-dans le domaine des investissements alternatifs, les instruments financiers
-dérivés sont admis sans restriction dans le cas de placements collectifs de
-capitaux à responsabilité limitée, notamment pour les fonds ou les limited
-partnerships sans obligation de fournir des versements complémentaires;
-
-d.
-
-le prêt de titres (securities lending) est régi, par analogie, par l’art. 76 de
-l’ordonnance du 22 novembre 2006 sur les placements collectifs8 et par
-l’ordonnance de la FINMA du 27 août 2014 sur les placements collectifs9.
-Au demeurant, le prêt de titres est seulement admis:
-1. s’il s’effectue exclusivement avec des garanties et, dans le cas des placements directs, et s’il est effectué par la banque dépositaire sur la base
-d’un contrat écrit,
-2. si, s’agissant des actions de sociétés anonymes suisses cotées, il ne
-compromet pas l’exercice des droits des actionnaires.
-
-Art. 24
-
-Processus de placement
+###### Art. 24 Processus de placement
 
 La gestion de fortune doit être organisée comme un processus continu.
-Art. 25
 
-Contrôle des investissements
+###### Art. 25 Contrôle des investissements
 
-1 Le service chargé du contrôle des investissements doit être un prestataire de ser-
+<sup>1</sup> Le service chargé du contrôle des investissements doit être un prestataire de services externe.
 
-vices externe.
-2 Il ne doit avoir avec les gérants de fortune aucun lien qui puisse sembler impliquer
+<sup>2</sup> Il ne doit avoir avec les gérants de fortune aucun lien qui puisse sembler impliquer un parti pris. Outre ses activités de contrôle, il peut donner des conseils aux fonds. L’activité de conseil ne doit toutefois pas entraîner de conflits d’intérêts.
 
-un parti pris. Outre ses activités de contrôle, il peut donner des conseils aux fonds.
-L’activité de conseil ne doit toutefois pas entraîner de conflits d’intérêts.
-8
-9
+###### Art. 26 Tâches du service chargé du contrôle des investissements
 
-RS 951.311
-RS 951.312
+Le service chargé du contrôle des investissements assume les tâches suivantes sur mandat de la commission:
 
-9
+- a. il surveille l’activité des gérants de fortune et, en accord avec le comité de placements, le respect des dispositions contractuelles ainsi que des directives, des principes et des restrictions en matière de placement;
+- b. il examine les nouveaux contrats passés avec les gérants de fortune et les modifications apportées à ces contrats;
+- c. il évalue la performance des placements des gérants de fortune, en particulier sur la base des indicateurs de performance et des indicateurs de risque;
+- d. il assure un reporting significatif.
 
-732.179
-Art. 26
+# Section 4 Entrée en vigueur
 
-Energie nucléaire
+###### Art. 27
 
-Tâches du service chargé du contrôle des investissements
-
-Le service chargé du contrôle des investissements assume les tâches suivantes sur
-mandat de la commission:
-a.
-
-il surveille l’activité des gérants de fortune et, en accord avec le comité de
-placements, le respect des dispositions contractuelles ainsi que des directives, des principes et des restrictions en matière de placement;
-
-b.
-
-il examine les nouveaux contrats passés avec les gérants de fortune et les
-modifications apportées à ces contrats;
-
-c.
-
-il évalue la performance des placements des gérants de fortune, en particulier sur la base des indicateurs de performance et des indicateurs de risque;
-
-d.
-
-il assure un reporting significatif.
-
-Section 4
-
-Entrée en vigueur
-
-Art. 27
 Le présent règlement entre en vigueur le 15 février 2016.
 
-10
+[^1]: RS 732.17
+[^2]: RS 732.1
+[^3]: Abrogé par le ch. I de l’O du DETEC du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4221).
+[^4]: Abrogée par le ch. I de l’O du DETEC du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4221).
+[^5]: Abrogée par le ch. I de l’O du DETEC du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4221).
+[^6]: Introduit par le ch. I de l’O du DETEC du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4221).
+[^7]: Abrogée par le ch. I de l’O du DETEC du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4221).
+[^8]: Introduite par le ch. I de l’O du DETEC du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4221).
+[^9]: RS 172.010.1
+[^10]: RS 172.010.1
+[^11]: RS 955.0
+[^12]: Abrogé par le ch. I de l’O du DETEC du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4221).
+[^13]: FF 2010 5965
+[^14]: Nouvelle teneur selon le ch. I de l’O du DETEC du 6 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4221).
+[^15]: Abrogé par le ch. I de l’O du DETEC du 6 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4221).
+[^16]: RS 951.311
+[^17]: RS 951.312
