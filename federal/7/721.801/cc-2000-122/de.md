@@ -5,118 +5,78 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/122"
 title: "Verordnung vom 2. Februar 2000 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsverordnung, WRV)"
 short: "WRV"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-122-20061001-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2000-122-20200101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Nutzbarmachung der Wasserkräfte
-
 721.801
+
+Verordnung <br>über die Nutzbarmachung der Wasserkräfte
 
 (Wasserrechtsverordnung, WRV)
-vom 2. Februar 2000 (Stand am 12. September 2006)
+
+vom 2. Februar 2000 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 72 des Wasserrechtsgesetzes vom 22. Dezember 19161 (WRG),
+
+gestützt auf Artikel 72 des Wasserrechtsgesetzes vom 22. Dezember 1916[^1] (WRG),
+
 verordnet:
-Art. 1
 
-Zuständigkeiten
+###### Art. 1[^2] Zuständigkeiten
 
-1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+<sup>1</sup>
 
-tion (Departement):
-a.
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK):
 
-wählt die Mitglieder der Eidgenössischen Wasserwirtschaftskommission und
-der schweizerischen Delegationen in den zwischenstaatlichen Kommissionen für die Grenzkraftwerke sowie die Bundeskommissäre für die Grenzkraftwerke;
+- a. erteilt, ändert, erneuert und verlängert Konzessionen im Zuständigkeitsbereich des Bundes und erteilt dazugehörende Zusatzkonzessionen;
+- b. erlässt vorsorgliche Massnahmen, soweit es in der Hauptsache zuständig ist;
+- c. wählt die Mitglieder der Eidgenössischen Wasserwirtschaftskommission und der schweizerischen Delegationen in den zwischenstaatlichen Kommissionen für die Grenzkraftwerke sowie die Bundeskommissärinnen und -kommissäre für die Grenzkraftwerke.
 
-b.
+<sup>2</sup>
 
-sorgt im internationalen Verhältnis bei Änderungen des Wasserzinsmaximums für die notwendige Abstimmung (Art. 49 Abs. 1 WRG).
+Das Bundesamt für Energie (BFE) ist insbesondere für folgende Aufgaben zuständig:
 
-2 Das Bundesamt für Energie (Bundesamt):2
+- a. Es übt die Oberaufsicht über die Wasserkraftnutzung aus (Art. 1 Abs. 1 WRG).
+- b. Es stimmt sich mit den ausländischen Behörden ab, insbesondere im Hinblick auf den Abschluss von Staatsverträgen im Anwendungsbereich des Wasserrechtsgesetzes, führt mit diesen Behörden Verhandlungen und nimmt die dafür notwendigen Arbeiten vor.
+- c. Es leitet alle wasserrechtlichen Verfahren einschliesslich der Sanierungsverfahren nach Artikel 7 Absatz 1 Buchstabe e WRG, erlässt die erforderlichen Zwischenverfügungen und erledigt Aufgaben, die den Verfahren vor- und nachgelagert sind.
+- d. Es setzt die vom UVEK erteilten Konzessionen in Kraft.
+- e. Es bewilligt den vorzeitigen Baubeginn; vorbehalten bleiben subventionsrechtliche Bestimmungen.
+- f. Es entscheidet über Fristverlängerungsgesuche, die sich auf die Umsetzung von Anordnungen der Konzession und der zusammen mit der Konzession erteilten Bewilligungen beziehen.
+- g. Es nimmt die Anlagen und Umweltmassnahmen ab.
+- h. Es überwacht die Umsetzung von Konzessionen und Bewilligungen sowie die Einhaltung der relevanten Erlasse und Staatsverträge; es setzt die in Konzession und Bewilligungen enthaltenen Anordnungen durch.
+- i. Es erlässt die Verfügungen, die zum Vollzug der Konzession und der zusammen mit der Konzession erteilten Bewilligungen erforderlich sind.
+- j. Es erhebt die Abgaben nach Artikel 49 Absatz 1 zweiter Satz WRG zur Finanzierung der Ausgleichsbeiträge und richtet diese aus.
+- k. Es bewilligt untergeordnete Änderungen von bestehenden Anlagen und den durch das UVEK bewilligten Bau- und Umweltmassnahmen.
+- l. Es bewilligt den Testbetrieb von alternativen Geräten für die Nutzung der Wasserkraft.
 
-a.
+###### Art. 2 Behandlungsfristen bei Konzessionsverfahren des Bundes
 
-übt die Oberaufsicht über die Wasserkraftnutzung aus (Art. 1 Abs. 1 WRG);
+<sup>1</sup> Das BFE[^3] überprüft die Gesuchsunterlagen innert Monatsfrist auf ihre Vollständigkeit und lässt sie nötigenfalls ergänzen.
 
-b.
+<sup>2</sup> Sind die Gesuchsunterlagen vollständig, so legt sie das BFE innert Monatsfrist öffentlich auf. Einsprachen sind innert sechs Monaten nach Ablauf der Einsprachefrist in Einspracheverhandlungen zu erörtern.
 
-...3
+<sup>3</sup> Das UVEK[^4] entscheidet innert vier Monaten nach Abschluss des Instruktionsverfahrens über das Wasserkraftvorhaben.
 
-c.
+<sup>4</sup> Diese Fristen können vom BFE verlängert werden, wenn dies zur Koordination mit dem Verfahren eines beteiligten Nachbarstaates oder aus anderen wichtigen Gründen nötig ist.
 
-leitet das Verfahren bei Bundeskonzessionen (Art. 62a–62k WRG);
+###### Art. 3 Erleichterungen für kleinere Wasserkraftwerke
 
-d.
+<sup>1</sup> Die Kantone können bestimmen, dass die Baupläne von Wasserkraftwerken mit einer Leistung unter 300 kW nicht öffentlich bekannt gemacht werden müssen (Art. 21 Abs. 2 WRG), wenn die im Konzessionsverfahren aufgelegten Pläne unverändert ausgeführt werden.
 
-setzt die in Bundeskonzessionen enthaltenen Anordnungen und Auflagen
-durch und überwacht die Nutzung der verliehenen Rechte.
+<sup>2</sup> Sie können für den Bau von Wasserkraftwerken mit einer Leistung unter 300 kW das kantonale Enteignungsrecht für anwendbar erklären; vorbehalten bleiben die Artikel 10 und 18 des Bundesgesetzes vom 20. Juni 1930[^5] über die Enteignung.[^6]
 
-Art. 2
+###### Art. 4 Schlussbestimmungen
 
-Behandlungsfristen bei Konzessionsverfahren des Bundes
+<sup>1</sup> Die Verordnung vom 26. Dezember 1917[^7] betreffend die beschränkte Anwendung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte auf kleinere Wasserwerke wird aufgehoben.
 
-1 Das Bundesamt überprüft die Gesuchsunterlagen innert Monatsfrist auf ihre Voll-
+<sup>2</sup> Diese Verordnung tritt am 1. März 2000 in Kraft.
 
-ständigkeit und lässt sie nötigenfalls ergänzen.
-2 Sind die Gesuchsunterlagen vollständig, so legt sie das Bundesamt innert Monats-
-
-frist öffentlich auf. Einsprachen sind innert sechs Monaten nach Ablauf der Einsprachefrist in Einspracheverhandlungen zu erörtern.
-
-AS 2000 732
-1
-SR 721.80
-2
-Fassung gemäss Ziff. II der V vom 23. Aug. 2006 über die Änderung von Verordnungen
-im Zusammenhang mit der Auflösung des Bundesamtes für Wasser und Geologie,
-in Kraft seit 1. Okt. 2006 (AS 2006 3585).
-3
-Aufgehoben durch Ziff. II der V vom 23. Aug. 2006 über die Änderung von
-Verordnungen im Zusammenhang mit der Auflösung des Bundesamtes für Wasser und
-Geologie, mit Wirkung seit 1. Okt. 2006 (AS 2006 3585).
-
-1
-
-721.801
-
-Öffentliche Werke
-
-3 Das Departement entscheidet innert vier Monaten nach Abschluss des Instruktions-
-
-verfahrens über das Wasserkraftvorhaben.
-4 Diese Fristen können vom Bundesamt verlängert werden, wenn dies zur Koordina-
-
-tion mit dem Verfahren eines beteiligten Nachbarstaates oder aus anderen wichtigen
-Gründen nötig ist.
-Art. 3
-
-Erleichterungen für kleinere Wasserkraftwerke
-
-1 Die Kantone können bestimmen, dass die Baupläne von Wasserkraftwerken mit
-
-einer Leistung unter 300 kW nicht öffentlich bekannt gemacht werden müssen
-(Art. 21 Abs. 2 WRG), wenn die im Konzessionsverfahren aufgelegten Pläne unverändert ausgeführt werden.
-2 Sie können für den Bau von Wasserkraftwerken mit einer Leistung unter 300 kW
-
-das kantonale Enteignungsrecht für anwendbar erklären; vorbehalten bleiben die
-Artikel 10, 18 und 46 des Bundesgesetzes vom 20. Juni 19304 über die Enteignung.
-Art. 4
-
-Schlussbestimmungen
-
-1 Die Verordnung vom 26. Dezember 19175 betreffend die beschränkte Anwendung
-
-des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte auf kleinere Wasserwerke wird aufgehoben.
-2 Diese Verordnung tritt am 1. März 2000 in Kraft.
-
-4
-5
-
-2
-
-SR 711
-[BS 4 747; AS 1996 2243 Ziff. I 62]
+[^1]: SR 721.80
+[^2]: Fassung gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103).
+[^3]: Ausdruck gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^4]: Ausdruck gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^5]: SR 711
+[^6]: Fassung gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103).
+[^7]: [BS 4 747; AS 1996 2243 Ziff. I 62]
