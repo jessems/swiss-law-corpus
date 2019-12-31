@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/69064/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/69065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13491"
 format: "pdf"
 ---
 
 810.1
 Gesundheitsgesetz
-vom 3. Dezember 2015 (Stand 1. Februar 2016)
+vom 3. Dezember 2015 (Stand 1. Januar 2020)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 34 und 60 der Kantonsverfassung vom 19. Mai 1968 1),
 beschliesst:
@@ -271,9 +271,8 @@ und die Ausrichtung von Beiträgen für gemeinwirtschaftliche Leistungen im Rahm
 
 2
 
-Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat, unter sinngemässer Anwendung des Bevölkerungsschutzgesetzes5), des Zivilschutzgesetzes6) und des Bundesgesetzes über die
-Bekämpfung übertragbarer Krankheiten7), alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich
-sind. Er kann insbesondere:
+Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat, unter sinngemässer Anwendung des Bevölkerungsschutzgesetzes5), des Zivilschutzgesetzes6) und des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten 7), alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.
+Er kann insbesondere:
 a.
 die Angehörigen aller Berufe und aller Einrichtungen des Gesundheitswesens zum Einsatz verpflichten;
 b.
@@ -606,8 +605,7 @@ sie arbeitet eng mit den Einwohnergemeinden und den kommunalen Bildungsbehörden
 3
 
 Er bzw. sie ist verantwortlich für die übertragenen Aufgaben betreffend
-Durchführung der Gesundheitskontrollen und Gesundheitsberatungen
-gemäss den Vorschriften über die Schulgesundheit.
+Durchführung der Gesundheitskontrollen und Gesundheitsberatungen gemäss den Vorschriften über die Schulgesundheit.
 3. Kantonsspital, Heime, Kliniken und Organisationen der Hilfe und
 Pflege zu Hause; Organisation und Zuständigkeit
 3.1. Kantonsspital
@@ -744,7 +742,8 @@ b.
 die hauswirtschaftlichen Dienstleistungen.
 2
 
-Der Kanton gewährt der kantonalen Spitexträgerorganisation einen Pauschalbeitrag an die leistungsunabhängigen Grundleistungen.
+Der Kanton gewährt der kantonalen Spitexträgerorganisation einen
+Pauschalbeitrag an die leistungsunabhängigen Grundleistungen.
 3
 
 Der Kanton gewährt Beiträge an Organisationen, die Mahlzeitendienste
@@ -781,7 +780,8 @@ Bewilligungspflicht
 1
 
 Eine Berufsausübungsbewilligung des Finanzdepartements benötigt,
-wer privatwirtschaftlich und in eigener fachlicher Verantwortung einen Beruf im Bereich des Gesundheitswesens ausübt, der:
+wer privatwirtschaftlich und in eigener fachlicher Verantwortung einen
+Beruf im Bereich des Gesundheitswesens ausübt, der:
 a.
 unter das Bundesgesetz über die universitären Medizinalberufe 14)
 fällt;
@@ -853,8 +853,8 @@ der Beseitigung von gesundheitlichen Störungen oder der Verbesserung des Gesund
 2
 
 Personen, die eine bewilligungsfreie Tätigkeit gemäss Absatz 1 ausüben, sind gegenüber dem Finanzdepartement und den übrigen für den
-Bereich des Gesundheitswesens zuständigen kantonalen Behörden auskunfts- und meldepflichtig. Der Regierungsrat regelt die weiteren Modalitäten der Auskunfts- und Meldepflicht bei bewilligungsfreien Tätigkeiten
-in Ausführungsbestimmungen.
+Bereich des Gesundheitswesens zuständigen kantonalen Behörden auskunfts- und meldepflichtig. Der Regierungsrat regelt die weiteren Modalitäten der Auskunfts- und Meldepflicht bei bewilligungsfreien Tätigkeiten in
+Ausführungsbestimmungen.
 
 16
 
@@ -874,7 +874,7 @@ Bewilligungsvoraussetzungen
 
 1
 
-Die Bewilligungsvoraussetzungen für Personen, welche dem Bundesgesetz über die universitären Medizinalberufe17) oder dem Bundesgesetz
+Die Bewilligungsvoraussetzungen für Personen, welche dem Bundesgesetz über die universitären Medizinalberufe 17) oder dem Bundesgesetz
 über die Psychologieberufe18) unterstehen, richten sich nach Bundesrecht.
 2
 
@@ -978,7 +978,7 @@ Tarife
 1
 
 Zur Wahrung öffentlicher Interessen kann der Regierungsrat Höchsttarife für Leistungen im Bereich des Gesundheitswesens erlassen. Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Krankenversicherung19), des Bundesgesetzes über die Unfallversicherung 20), des
-Bundesgesetzes über die Invalidenversicherung21) und des Bundesgesetzes über die Militärversicherung22).
+Bundesgesetzes über die Invalidenversicherung 21) und des Bundesgesetzes über die Militärversicherung22).
 4.2. Rechte und Pflichten bei der Berufsausübung
 Art. 38
 1
@@ -1113,7 +1113,8 @@ werden, mit Ausnahme von Legalinspektionen, amtsärztliche und andere
 amtlich angeordnete gesundheitspolizeiliche Verrichtungen vorzunehmen.
 2
 
-Der Regierungsrat legt die Tarife für solche Verrichtungen in Ausführungsbestimmungen kostendeckend fest. Er orientiert sich dabei soweit möglich an den Sozialversicherungstarifen.
+Der Regierungsrat legt die Tarife für solche Verrichtungen in Ausführungsbestimmungen kostendeckend fest. Er orientiert sich dabei soweit
+möglich an den Sozialversicherungstarifen.
 Art. 42
 
 Ambulanter Notfalldienst
@@ -1132,8 +1133,7 @@ in den ambulanten Notfalldienst in angemessener Weise miteinbezogen.
 810.1
 3
 
-Von der Notfalldienstpflicht befreit sind der Kantonsarzt bzw. die
-Kantonsärztin, der Kantonstierarzt bzw. die Kantonstierärztin und der
+Von der Notfalldienstpflicht befreit sind der Kantonsarzt bzw. die Kantonsärztin, der Kantonstierarzt bzw. die Kantonstierärztin und der
 Kantonszahnarzt bzw. die Kantonszahnärztin.
 4
 
@@ -1464,8 +1464,7 @@ Der Datenzugriff ist in diesem Fall durch ein Rollen- und Berechtigungskonzept g
 übergeordneten Rechts.
 3
 
-Die für die Kontrolle der Rechnungen der ausserkantonalen Spitäler
-zuständigen Behörden sind berechtigt, im Zusammenhang mit der Spitalfinanzierung stichprobenartig zu kontrollieren, ob Personen, die in einem
+Die für die Kontrolle der Rechnungen der ausserkantonalen Spitäler zuständigen Behörden sind berechtigt, im Zusammenhang mit der Spitalfinanzierung stichprobenartig zu kontrollieren, ob Personen, die in einem
 ausserkantonalem Spital behandelt wurden, im Kanton Wohnsitz haben.
 4
 
@@ -1501,8 +1500,7 @@ Behandlungsauftrag
 
 1
 
-Der Behandlungsauftrag umfasst alle Massnahmen, die nach den Erkenntnissen der Fachkunde zur Besserung des Gesundheitszustands
-nötig sind.
+Der Behandlungsauftrag umfasst alle Massnahmen, die nach den Erkenntnissen der Fachkunde zur Besserung des Gesundheitszustands nötig sind.
 2
 
 Die Vornahme einzelner medizinischer Massnahmen sowie die Medikamenteneinnahme können jederzeit vom Patienten bzw. von der Patientin
@@ -1542,9 +1540,9 @@ SR 210
 810.1
 2
 
-Bei Minderjährigen, welche hinsichtlich des Entscheids über die Durchführung der Massnahme noch nicht urteilsfähig sind, oder bei
-urteilsunfähigen Personen, welche keine oder keine gültige Willenserklärung in der Form einer Patientenverfügung abgegeben haben, ist die
-Zustimmung der jeweiligen gesetzlichen Vertretung erforderlich. In Notfällen darf die Zustimmung vermutet werden.
+Bei Minderjährigen, welche hinsichtlich des Entscheids über die Durchführung der Massnahme noch nicht urteilsfähig sind, oder bei urteilsunfähigen Personen, welche keine oder keine gültige Willenserklärung in der
+Form einer Patientenverfügung abgegeben haben, ist die Zustimmung der
+jeweiligen gesetzlichen Vertretung erforderlich. In Notfällen darf die Zustimmung vermutet werden.
 3
 
 Für Massnahmen ohne Eingriffscharakter und einfache Eingriffe genügt
@@ -2039,7 +2037,7 @@ Kantonsapothekerin, kann innerhalb von 30 Tagen schriftlich und begründet Besch
 2
 
 Im Übrigen richtet sich der Rechtsschutz nach den Bestimmungen der
-Kantonsverfassung40) und des Staatsverwaltungsgesetzes 41).
+Kantonsverfassung40) und des Staatsverwaltungsgesetzes41).
 Art. 79
 
 Rechtsmittel im Bereich des Kantonsspitals
@@ -2054,13 +2052,13 @@ Beschwerden der Mitarbeiter bzw. Mitarbeiterinnen sind an den direkten
 Vorgesetzten bzw. an die direkte Vorgesetzte zu richten.
 3
 
-Wird keine Einigung erreicht, so können Patienten und Patientinnen sowie Mitarbeiter bzw. Mitarbeiterinnen bei der Spitalleitung Beschwerde
-führen.
+Wird keine Einigung erreicht, so können Patienten und Patientinnen sowie Mitarbeiter bzw. Mitarbeiterinnen bei der Spitaldirektion Beschwerde
+führen. *
 4
 
-Gegen Verfügungen und Entscheide der Spitalleitung kann innerhalb
+Gegen Verfügungen und Entscheide der Spitaldirektion kann innerhalb
 von 30 Tagen schriftlich und begründet Beschwerde beim Spitalrat geführt
-werden.
+werden. *
 40)
 41)
 
@@ -2092,8 +2090,9 @@ dem Inkrafttreten dieses Gesetzes.
 2
 
 Bereits erteilte Berufsausübungsbewilligungen für die Ausübung von
-komplementärmedizinischen Tätigkeiten in den Bereichen Ayurveda-Medizin, Homöopathie, traditionelle chinesische Medizin und traditionelle europäische Naturheilkunde bleiben während einer Übergangsfrist
-von sieben Jahren nach dem Inkrafttreten dieses Gesetzes gültig.
+komplementärmedizinischen Tätigkeiten in den Bereichen AyurvedaMedizin, Homöopathie, traditionelle chinesische Medizin und traditionelle
+europäische Naturheilkunde bleiben während einer Übergangsfrist von
+sieben Jahren nach dem Inkrafttreten dieses Gesetzes gültig.
 3
 
 Übrige Bewilligungen, die aufgrund der früheren Gesetzgebung erteilt
@@ -2139,8 +2138,7 @@ Wochenbett zu Hause pflegt.
 
 Falls die amtsärztlichen Aufgaben inskünftig einmal nicht mehr vom
 Kantonsarzt bzw. von der Kantonsärztin in Personalunion wahrgenommen
-werden sollten, entfällt die Dispensation des Kantonsarztes bzw. der
-Kantonsärztin vom ambulanten Notfalldienst.
+werden sollten, entfällt die Dispensation des Kantonsarztes bzw. der Kantonsärztin vom ambulanten Notfalldienst.
 11
 
 Bis zum Abschluss bzw. Inkrafttreten einer Vereinbarung über die Sicherstellung der psychiatrischen Grundversorgung im Sinne von Art. 22
@@ -2186,6 +2184,10 @@ OGS 1993, 145, OGS 1999, 81, OGS 2001, 9, OGS 2003, 64, OGS
 (OGS 1991, 82, OGS 2012, 29),
 - Verordnung über die Förderung der Betagtenbetreuung vom 27. Juni
 2008; GDB 830.42 (OGS 1008, 52)
+Geändert durch:
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 33), Botschaft und Vorlage des
+Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und
+28.Juni 2019 (22.19.06), in Kraft seit 1. Januar 2020 (OGS 2019, 40)
 
 42
 
@@ -2203,14 +2205,24 @@ Element
 Fundstelle
 
 03.12.2015
+28.06.2019
+28.06.2019
 
 01.02.2016
+01.01.2020
+01.01.2020
 
 Erlass
+Art. 79 Abs. 3
+Art. 79 Abs. 4
 
 Erstfassung
+geändert
+geändert
 
 OGS 2015, 64
+OGS 2019, 33
+OGS 2019, 33
 
 43
 
@@ -2228,13 +2240,23 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 79 Abs. 3
+Art. 79 Abs. 4
 
 03.12.2015
+28.06.2019
+28.06.2019
 
 01.02.2016
+01.01.2020
+01.01.2020
 
 Erstfassung
+geändert
+geändert
 
 OGS 2015, 64
+OGS 2019, 33
+OGS 2019, 33
 
 44
