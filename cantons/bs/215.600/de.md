@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.600"
 title: "Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse im Kanton Basel-Stadt"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.600/versions/2912/show_as_json"
+version: "2020-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.600/versions/4731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3574"
 format: "lexwork"
 ---
@@ -13,291 +13,325 @@ format: "lexwork"
 
 Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse im Kanton Basel-Stadt
 
-Vom 15. Juni 1993 (Stand 1. Januar 1998)
+(NAV LW)
+
+Vom 15. Oktober 2019 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf Art. 359 Abs. 2 des Schweizerischen Obligationenrechts vom 30. März 1911[^1] und § 215 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 27. April 1911[^2],
+gestützt auf Art. 359 Abs. 2 des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^1] und § 215 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911[^2],
 
-erlässt folgenden Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse im Kanton Basel-Stadt:
+beschliesst:
 
-# I. Geltungsbereich
+# I. Allgemeine Bestimmungen
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Die Bestimmungen dieses Normalarbeitsvertrages finden Anwendung auf Arbeitsverhältnisse zwischen Personen, die ausschliesslich oder überwiegend in einem landwirtschaftlichen Betrieb oder landwirtschaftlichen Haushalt im Kanton Basel-Stadt beschäftigt sind (nachstehend Personal genannt), und ihren Arbeitgeberinnen und Arbeitgebern (nachstehend Arbeitgebende oder Arbeitgeberschaft genannt).
+<sup>1</sup> Dieser Normalarbeitsvertrag findet Anwendung auf alle Arbeitsverhältnisse in einem landwirtschaftlichen Betrieb oder einem landwirtschaftlichen Haushalt im Kanton Basel-Stadt.
 
-<sup>2</sup> Sofern kein schriftlicher Vertrag auf der Basis der Richtlinien einer anerkannten schweizerischen Vermittlungsstelle vorliegt, sind Praktika sowie Au-pair-Verhältnisse eingeschlossen, soweit sich aus der besonderen Natur dieser Anstellungsverhältnisse keine Abweichungen zwingend ergeben.
+<sup>2</sup> Keine Anwendung findet dieser Normalarbeitsvertrag auf die folgenden mitarbeitenden Familienmitglieder der Arbeitgeberin oder des Arbeitgebers, ausgenommen bei Lehrverhältnissen:
 
-<sup>3</sup> Der Normalarbeitsvertrag gilt auch für Lehrlinge und Lehrtöchter, soweit im Lehrvertrag keine abweichenden Bestimmungen vereinbart sind.
+- a) Ehegatten, Ehegattinnen;
+- b) eingetragene Partner, eingetragene Partnerinnen;
+- c) Verwandte in auf- und absteigender Linie;
+- d) Schwiegersöhne und Schwiegertöchter, sofern sie voraussichtlich den Betrieb zur Selbstbewirtschaftung übernehmen werden;
+- e) faktische Lebenspartnerinnen und Lebenspartner.
 
-# II. Dauer und Beendigung des Arbeitsverhältnisses
+<sup>3</sup> Der Normalarbeitsvertrag gilt auch für Praktika, Au-Pair- und für Lehrverhältnisse, sofern keine abweichenden Regelungen bestehen.
 
-###### § 2 Probezeit
+###### § 2 Abweichungen
 
-<sup>1</sup> Die ersten zwei Wochen des Arbeitsverhältnisses gelten als Probezeit.
+<sup>1</sup> Vom Normalarbeitsvertrag kann in einem schriftlichen Einzelarbeitsvertrag abgewichen werden. Das pauschale Wegbedingen von Vorschriften ist unzulässig.
 
-<sup>2</sup> Für Personal, das eine Dienstwohnung bezieht, besteht keine Probezeit.
+<sup>2</sup> Bestimmungen dieses Normalarbeitsvertrages können nur geändert werden, soweit sie nicht durch Gesetze des Bundes oder der Kantone als zwingend vorgeschrieben werden.
 
-<sup>3</sup> Bei Lehrverträgen beträgt die Probezeit gemäss Art. 15 der Verordnung über die landwirtschaftliche Berufsbildung einen Monat, soweit sich aus dem Lehrvertrag bzw. den Vorschriften über die landwirtschaftliche Berufsbildung keine abweichenden Bestimmungen ergeben.
+###### § 3 Ergänzendes Recht
 
-###### § 3 Kündigung
+<sup>1</sup> Soweit dieser Normalarbeitsvertrag keine Bestimmungen enthält und die Parteien keine zulässigen schriftlichen Abreden getroffen haben, finden die Bestimmungen des OR Anwendung.
 
-<sup>1</sup> Das Arbeitsverhältnis kann von beiden Parteien wie folgt gekündigt werden:
+# II. Antritt und Beendigung des Arbeitsverhältnisses
 
-- a) während der Probezeit auf das Ende des der Kündigung folgenden dritten Arbeitstages;
-- b) nach Ablauf der Probezeit im ersten Dienstjahr mit einer Kündigungsfrist von einem Monat auf das Ende eines Monats;
-- c) ab dem zweiten bis und mit dem fünften Dienstjahr mit einer Kündigungsfrist von zwei Monaten auf das Ende eines Monats;
-- d) ab sechstem Dienstjahr mit einer Kündigungsfrist von drei Monaten auf das Ende eines Monats;
-- e) bei Personal mit Dienstwohnung in jedem Fall mit einer Kündigungsfrist von drei Monaten;
-- f) bei landwirtschaftlichen Praktika bis einem Jahr jederzeit auf zwei Wochen.
+###### § 4 Probezeit
 
-<sup>2</sup> Wird dem Personal von der Arbeitgeberschaft eine Unterkunft überlassen, wird mit der Auflösung des Arbeitsverhältnisses auch das Recht auf die Benützung der Wohngelegenheit hinfällig. Bei einer Entlassung während der Probezeit bleibt die Kündigungsfrist für das Zimmer gemäss Art. 266 e und 266 g OR vorbehalten.
+<sup>1</sup> Wird das Arbeitsverhältnis für eine Dauer von weniger als vier Monate eingegangen, beträgt die Probezeit zwei Wochen. Wird eine längere oder eine unbestimmte Dauer vereinbart, beträgt die Probezeit vier Wochen. Die Probezeit gilt für das befristete und unbefristete Arbeitsverhältnis.
 
-<sup>3</sup> Das Erlöschen des Rechts auf Benützung der Wohngelegenheit muss dem betroffenen Personal gemäss den Art. 266 l–n OR durch schriftliche Kündigung auf dem vom Kanton genehmigten Formular durch die Arbeitgeberschaft ausdrücklich eröffnet werden.
+<sup>2</sup> Die Probezeit kann durch schriftliche Abrede auf höchstens drei Monate verlängert werden.
 
-# III. Einsatz und Weiterbildung des Personals
+<sup>3</sup> Bei Lehrverträgen beträgt die Probezeit vier Wochen.
 
-###### § 4 Einsatz
+<sup>4</sup> Ist das Arbeitsverhältnis mit einer Unterkunft verbunden, besteht keine Probezeit.
 
-<sup>1</sup> Das Personal ist seiner Ausbildung und seinen Fähigkeiten gemäss einzusetzen.
+###### § 5 Kündigung
 
-###### § 5 Weiterbildung
+<sup>1</sup> Eine Kündigung hat schriftlich zu erfolgen.
 
-<sup>1</sup> Die Arbeitgebenden fördern die berufliche Weiterbildung des Personals. Berufsbezogene Weiterbildung, die auf Veranlassung der Arbeitgebenden erfolgt, gilt als Arbeitszeit.
+<sup>2</sup> Während der Probezeit kann das Arbeitsverhältnis jederzeit unter Einhaltung einer Kündigungsfrist von sieben Tagen gekündigt werden.
 
-# IV. Arbeits- und Freizeit, Ferien und Absenzen
+<sup>3</sup> Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis unter Einhaltung der folgenden Kündigungsfrist jeweils auf das Ende eines Monats gekündigt werden:
 
-###### § 6 Arbeitszeit
+- a) im 1. Dienstjahr ein Monat;
+- b) im 2. und 3. Dienstjahr zwei Monate;
+- c) ab dem 4. Dienstjahr drei Monate.
 
-<sup>1</sup> Die tägliche Arbeitszeit beträgt zehn Stunden.
+<sup>4</sup> Soll das befristete Arbeitsverhältnis nach Ablauf der Probezeit kündbar sein, so bedarf dies der schriftlichen Vereinbarung zwischen den Vertragsparteien.
 
-<sup>2</sup> Die wöchentliche Arbeitszeit beträgt:
+###### § 6 Kündigung der Unterkunft
 
-- a) in Betrieben mit Viehhaltung
-- b) in Betrieben ohne Viehhaltung
+<sup>1</sup> Ist das Arbeitsverhältnis mit einer Unterkunft verbunden, endet der Anspruch auf deren Benutzung zur gleichen Zeit wie das Arbeitsverhältnis. Die Kündigung der Unterkunft gemäss den Art. 266 l–n OR muss auf dem vom Kanton genehmigten Formular eröffnet werden.
 
-<sup>3</sup> An öffentlichen Ruhetagen bleibt die Arbeit auf die unerlässlichen Verrichtungen beschränkt. In Betrieben mit mehreren Arbeitnehmern oder Arbeitnehmerinnen ist eine Sonntagsdienstordnung aufzustellen.
+###### § 7 Kündigungsschutz
 
-<sup>4</sup> Das Personal hat bei Bedarf die ihm zumutbaren Überstunden zu leisten. Sie werden mit zusätzlicher Freizeit kompensiert oder durch zusätzliche Lohnzahlung mit 25% Lohnzuschlag abgegolten. Die Arbeitgebenden haben eine einwandfreie Kontrolle der Überstunden zu führen. Die Überstunden sind am Ende jedes Monats abzurechnen und im Verlauf von drei Monaten zu kompensieren, sofern sie nicht mit Lohnzuschlag entschädigt werden.
+<sup>1</sup> Vorbehalten bleiben die zwingenden Bestimmungen über den Kündigungsschutz (missbräuchliche Kündigung, Kündigung zur Unzeit sowie die fristlose Auflösung des Arbeitsverhältnisses) gemäss den Art. 336 ff. OR.
 
-<sup>5</sup> Dem Personal, welches das 18. Lebensjahr noch nicht zurückgelegt hat, muss eine zusammenhängende Ruhezeit von mindestens elf Stunden gewährt werden.
+###### § 8 Arbeitszeugnis
 
-###### § 7 Freizeit
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer können von der Arbeitgeberschaft jederzeit ein Zeugnis verlangen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr Verhalten ausspricht. Spätestens am letzten Tag des Arbeitsverhältnisses ist das Arbeitszeugnis unaufgefordert auszuhändigen.
 
-<sup>1</sup> Pro Arbeitswoche hat das Personal mindestens Anspruch auf einen freien Tag. In der Regel sollen wenigstens zwei freie Tage pro Monat auf einen Sonntag fallen.
+# III. Arbeits- und Ruhezeit, Freie Tage und Ferien
 
-###### § 8 Ferien
+###### § 9 Arbeitszeit
 
-<sup>1</sup> Das Personal hat folgende Ferienansprüche pro Dienstjahr:
+<sup>1</sup> Die tägliche Arbeitszeit beträgt 9 Stunden. Die wöchentliche Arbeitszeit beträgt 49.5 Stunden.
 
-- a) bis zum vollendeten 20. Altersjahr fünf Wochen;
-- b) nach vollendetem 50. Altersjahr – sofern schon mindestens fünf Dienstjahre im gleichen Betrieb – fünf Wochen;
-- c) alle übrigen vier Wochen.
+<sup>2</sup> Die wöchentliche Höchstarbeitszeit beträgt 55 Stunden.
 
-<sup>2</sup> Dauert das Arbeitsverhältnis weniger als ein Jahr, wird der Ferienanspruch im Verhältnis zur Dienstdauer gekürzt.
+<sup>3</sup> Die Vertragsparteien können saisonal unterschiedliche Arbeitszeiten vereinbaren. Dabei darf die in Abs. 1 festgelegte Arbeitszeit im Durchschnitt eines Dienstjahres oder bei kürzeren Arbeitsverhältnissen während der gesamten Dauer der Anstellung nicht überschritten werden. Bei unverschuldeter Arbeitsverhinderung entstehen dadurch keine Über- oder Minusstunden.
 
-<sup>3</sup> Gesetzliche Feiertage und Abwesenheit, für welche die Arbeitgebenden gemäss den §§ 9 und 13 zur Lohnzahlung verpflichtet sind, dürfen nicht auf die Ferien angerechnet werden.
+<sup>4</sup> Die Arbeitgebenden haben die Arbeitszeiten schriftlich zu erfassen. Die Arbeitnehmerinnen und Arbeitnehmer haben jederzeit das Recht, diese Unterlagen einzusehen. Kommt die Arbeitgeberschaft dieser Pflicht nicht nach, werden Aufzeichnungen der Arbeitnehmerin oder des Arbeitnehmers im Streitfall als Beweismittel zugelassen.
 
-<sup>4</sup> Die Arbeitgebenden bestimmen den Zeitpunkt der Ferien. Sie nehmen dabei auf die Wünsche des Personals so weit Rücksicht, als dies mit den Interessen des Betriebes oder Haushaltes vereinbar ist. Die Ferien sind jährlich, ausnahmsweise innert der ersten sechs Monate des folgenden Jahres, zu gewähren.
+###### § 10 Pausen
 
-<sup>5</sup> Während der Ferien sind der Barlohn und, soweit freie Verpflegung gewährt wird, eine Kostgeldentschädigung zu entrichten. Letztere richtet sich nach der Naturallohnbewertung der AHV oder nach dem im Einzelvertrag vereinbarten Betrag.
+<sup>1</sup> In der Arbeitszeit ist eine viertelstündige Pause pro Halbtag inbegriffen. Über die Mittagszeit ist in der Regel eine unbezahlte Pause von einer Stunde, mindestens jedoch eine halbe Stunde, zu gewähren. Darin inbegriffen ist die Essenszeit.
 
-###### § 9 Bezahlte Absenzen
+###### § 11 Überstunden
 
-<sup>1</sup> Das Personal hat bei folgenden Ereignissen Anrecht auf bezahlte Freizeit, ohne dass ihm diese Tage an die Ferien oder die freien Tage angerechnet werden:
+<sup>1</sup> Als Überstunden gelten diejenigen Stunden, welche die wöchentliche Arbeitszeit bis zur wöchentlichen Höchstarbeitszeit übersteigen.
 
-- a) Heirat des Personals
-- b) Heirat von Söhnen, Töchtern, Geschwistern, Grosskindern
-- c) Niederkunft der Gattin oder Partnerin
-- d) Erkrankung von Angehörigen, sofern es an der notwendigen Betreuung fehlt
-- e) Todesfall von Ehegatte, Kindern, Eltern, Schwiegereltern, Geschwistern oder von Personen, die im gleichen Haushalt gelebt haben: vom Todestag an bis und mit dem Tage der Bestattung
-- f) Bestattung von anderen Verwandten oder anderen nahestehenden Personen:
-  -  während der hierzu erforderlichen Zeit, für Bestattung in Basel und Umgebung[^3]
-  -  bei grösserer Entfernung
-- g) Wohnungswechsel
+<sup>2</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben Überstunden zu leisten, wenn sie betrieblich notwendig und zumutbar sind.
 
-# V. Lohn
+<sup>3</sup> Die Arbeitgebenden haben die Überstunden schriftlich zu erfassen und in der Lohnabrechnung auszuweisen.
 
-###### § 10 Art und Höhe des Lohnes
+<sup>4</sup> Allfällige Überstunden werden mit Zustimmung der Arbeitnehmerin oder des Arbeitnehmers durch Freizeit von gleicher Dauer innerhalb desselben Dienstjahres kompensiert oder durch entsprechende monatliche Lohnzahlung mit einem Zuschlag von 25 Prozent abgegolten.
 
-<sup>1</sup> Die Arbeitgebenden haben dem Personal den Lohn zu entrichten, der verabredet oder mangels Abrede üblich ist. Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten des Personals entsprechen. Er ist regelmässig zu überprüfen und unter Berücksichtigung der Leistungen und Dienstjahre des Personals sowie einer allfälligen Teuerung neu festzusetzen.
+###### § 12 Überzeit
 
-<sup>2</sup> Lebt das Personal in Hausgemeinschaft mit der Arbeitgeberschaft, bildet der Wert für Unterkunft und Verpflegung einen Teil des Lohnes. Dieser Wert richtet sich nach der Naturallohnbewertung der AHV oder nach dem im Einzelarbeitsvertrag vereinbarten Betrag.
+<sup>1</sup> Als Überzeit gelten diejenigen Stunden, welche die wöchentliche Höchstarbeitszeit übersteigen.
 
-<sup>3</sup> Allfällige Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohnes nicht berücksichtigt werden und sind ohne irgendwelche Abzüge auszurichten.
+<sup>2</sup> Die wöchentliche Höchstarbeitszeit von 55 Stunden darf ausnahmsweise wegen Dringlichkeit der Arbeit, ausserordentlichen Arbeitsanfalls sowie zur Vermeidung oder Beseitigung von Betriebsstörungen überschritten werden.
 
-###### § 11 Lohnauszahlung
+<sup>3</sup> Die Überzeit darf im Kalenderjahr nicht mehr als 100 Stunden betragen.
 
-<sup>1</sup> Dem Personal ist auf Ende jedes Monats eine detaillierte schriftliche Lohnabrechnung mit Bruttolohn sowie Zuschlägen und Abzügen sowie nicht beanspruchten Naturalleistungen auszuhändigen. Der Lohnabrechnungsblock des Schweizerischen Bauernverbandes erfüllt die entsprechenden Anforderungen.
+<sup>4</sup> Die Arbeitgebenden haben die Überzeit schriftlich zu erfassen und in der Lohnabrechnung auszuweisen.
 
-<sup>2</sup> Der Barlohn samt Sozialzulagen sowie der allfällige Lohnzuschlag für Überstunden und ausserordentliche Sonn- und Feiertagsarbeit sind spätestens am Ende jedes Monats auszuzahlen.
+<sup>5</sup> Kompensation und Abgeltung erfolgen analog den Überstunden.
 
-###### § 12 Lohnrückbehalt
+###### § 13 Ruhezeit
 
-<sup>1</sup> Von den ersten beiden Monatslöhnen kann je ein Zehntel des Bruttolohnes (Bar- und Naturallohn) zurückbehalten werden.
+<sup>1</sup> Den Arbeitnehmerinnen und Arbeitnehmern ist im Durchschnitt über einen Zeitraum von zwei Wochen eine tägliche Ruhezeit von mindestens elf aufeinanderfolgenden Stunden zu gewähren.
 
-<sup>2</sup> In Fällen, in denen die Arbeitgeberschaft eine Vermittlungsgebühr und/oder Reisekosten auslegen musste, darf der Lohnrückbehalt im ersten Monat entsprechend höher sein; er darf jedoch insgesamt höchstens die Hälfte eines Bruttomonatslohnes ausmachen.
+<sup>2</sup> Arbeitnehmerinnen und Arbeitnehmer, die das 18. Lebensjahr noch nicht zurückgelegt haben, ist immer eine zusammenhängende Ruhezeit von mindestens elf Stunden zu gewähren.
 
-<sup>3</sup> Lohnrückbehalte sind spätestens nach sechs Monaten dem Personal auszubezahlen, soweit sie zwei Zehntel eines Bruttomonatslohnes überschreiten.
+###### § 14 Freie Tage
 
-###### § 13 Lohn bei unverschuldeter Verhinderung des Personals
+<sup>1</sup> Pro Arbeitswoche besteht Anspruch auf eineinhalb freie Tage. Hiervon ist ein Tag zusammenhängend zu gewähren. Freie Halbtage können für längstens vier Wochen zusammengelegt werden.
 
-<sup>1</sup> Wird das Personal aus Gründen, die in seiner Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne sein Verschulden an der Arbeitsleistung verhindert, so hat es in folgendem Umfang Anspruch auf Unterhaltund Lohn (Art. 324 a OR):
+<sup>2</sup> Pro Monat müssen mindestens zwei ganze Ruhetage auf einen Sonntag fallen.
 
-- a) bis zu einer Arbeitsdauer von drei Monaten, vorbehältlich lit. b., ¼ der bis zur Krankheit ununterbrochenen Anstellungsdauer, im Maximum
-- b) bis zu einer Arbeitsdauer von drei Monaten, wenn ein Arbeitsverhältnis für mehr als drei Monate vereinbart ist, ¼ der bis zur Krankheit ununterbrochenen Anstellungsdauer, im Maximum
-- c) bei einer Arbeitsdauer von mehr als drei Monaten im 1. Dienstjahr
-- d) im 2. und 3. Dienstjahr
-- e) im 4. bis 10. Dienstjahr
-- f) im 11. bis 15. Dienstjahr
-- g) im 16. bis 20. Dienstjahr
-- h) nach mehr als 20 Dienstjahren
+<sup>3</sup> Der Halbtag gilt als frei, wenn die arbeitsfreie Zeit entweder zwischen 00.00 - 12.00 Uhr oder 12.00 - 24.00 Uhr liegt und die tägliche Arbeitszeit höchstens sechs Stunden beträgt.
 
-<sup>2</sup> Bei Schwangerschaft, Niederkunft und Mutterschaft der Angestellten haben die Arbeitgebenden den Lohn im gleichen Umfang zu entrichten.
+<sup>4</sup> Bei der Beanspruchung und der Gewährung der freien Tage, Ruhe- und Freizeit ist auf die Bedürfnisse beider Parteien angemessen Rücksicht zu nehmen.
 
-<sup>3</sup> Die Arbeitgebenden können vom Personal ein ärztliches Zeugnis verlangen, wenn dieses aus gesundheitlichen Gründen (im Sinne vonAbs. 1 und 2) während mehr als drei Tagen an der Arbeitsleistung verhindert ist. In Zweifelsfällen können die Arbeitgebenden vom ersten Tag an ein Zeugnis verlangen.
+###### § 15 Sonntage und gesetzliche Feiertage
 
-<sup>4</sup> Wohnt das Personal bei der Arbeitgeberschaft, hat es Anspruch auf angemessene Pflege, soweit die Arbeitgebenden diese zu leisten vermögen.
+<sup>1</sup> An Sonn- und Feiertagen sind die Arbeiten auf das betriebsnotwendige Minimum zu beschränken.
 
-# VI. Versicherungen
+<sup>2</sup> Gesetzliche Feiertage, die in die Ferien fallen, gelten nicht als Ferientage.
 
-###### § 14 Krankenversicherung (Krankenpflege und Krankentaggeld)
+<sup>3</sup> Feiertage, die während einer Krankheit, eines Unfalls, eines Mutterschaftsurlaubs oder eines Militär-, Schutz- oder Zivildienstes anfallen, können nicht nachbezogen werden.
 
-<sup>1</sup> Das im Kanton Basel-Stadt wohnhafte Personal hat sich gemäss Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 obligatorisch für Krankenpflege (Arzt, Arznei, Spitalkosten in der Allgemeinen Abteilung) zu versichern.
+<sup>4</sup> Der Nationalfeiertag am 1. August und die vom Kanton festgelegten gesetzlichen Feiertage gelten als zusätzliche freie Tage.
 
-<sup>2</sup> Die Arbeitgebenden haben den Lohn gemäss § 13 nicht zu entrichten, wenn sie mindestens zur Hälfte auf eigene Kosten zugunsten des Personals eine bei weiblichem Personal auch Schwangerschaft und Mutterschaft einschliessende Krankentaggeldversicherung abgeschlossen haben, die während 720 von 900 aufeinander folgenden Tagen mindestens 80% des Bruttolohnes erbringt, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst worden ist. Wird diese Krankentaggeldversicherung mit einer Wartefrist von mehr als zwei Tagen abgeschlossen, so haben die Arbeitgebenden während der Karenztage 80% der Leistungen gemäss § 13 zu erbringen.
+###### § 16 Ferien
 
-<sup>3</sup> Falls das Personal während der Krankheit Naturallohnleistungen der Arbeitgebenden erhält, so können sie die entsprechenden Beträge gemäss § 10 Abs. 2 vom Krankentaggeld in Abzug bringen.
+<sup>1</sup> Es besteht folgender Anspruch auf bezahlte Ferien pro Dienstjahr:
 
-###### § 15 Unfallversicherung
+- a) Jugendliche bis zum vollendeten 20. Altersjahr fünf Wochen;
+- b) Arbeitnehmerinnen und Arbeitnehmer nach vollendetem 50. Altersjahr fünf Wochen;
+- c) alle übrigen Arbeitnehmerinnen und Arbeitnehmer vier Wochen.
 
-<sup>1</sup> Jede einzelne Arbeitgeberschaft hat das Personal, auch wenn es bei mehreren beschäftigt ist, gemäss dem Bundesgesetz über die Unfallversicherung (UVG) vom 20. März 1981 und den zugehörigen Verordnungen gegen Unfälle zu versichern.
+<sup>2</sup> Für ein angebrochenes Dienstjahr sind Ferien anteilsmässig entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Jahr zu gewähren.
 
-<sup>2</sup> Personal, dessen wöchentliche Arbeitszeit bei einer Arbeitgeberschaft nicht mindestens zwölf Stunden beträgt, muss von dieser nur für Berufsunfälle und Berufskrankheiten versichert werden.
+<sup>3</sup> Die Arbeitgebenden bestimmen den Zeitpunkt der Ferien und nehmen dabei auf die Wünsche der Arbeitnehmerinnen und Arbeitnehmer Rücksicht. Mindestens zwei Ferienwochen pro Dienstjahr müssen zusammenhängend gewährt werden.
 
-<sup>3</sup> Die Prämie für die Berufsunfallversicherung unter Einschluss der Versicherung gegen Berufskrankheiten übernehmen die Arbeitgebenden, die Prämie für die Nichtberufsunfallversicherung das Personal.
+###### § 17 Bezahlter Urlaub
 
-<sup>4</sup> Die Arbeitgebenden haben den Lohn nicht zu entrichten, soweit die Unfallversicherung mindestens 80% des Lohnausfalles vergütet. § 14 Abs. 3 gilt sinngemäss.
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben ohne Anrechnung an die Ferien oder freien Tage Anrecht auf bezahlten Urlaub bei folgenden Ereignissen:
 
-###### § 16 AHV, IV, EO, ALV
+- a) 3 Tage bei eigener Heirat oder Eintragung der eigenen Partnerschaft;
+- b) 3 Tage bei Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, Tod der Lebenspartnerin oder des Lebenspartners;
+- c) 3 Tage bei Tod eines Kindes oder eines Elternteils;
+- d) 2 Tage bei Niederkunft der Ehegattin, der eingetragenen Partnerin oder Lebenspartnerin;
+- e) 2 Tage bei Adoption eines Kindes;
+- f) 1 Tag bei Taufe oder bei vergleichbaren Glaubensbekenntnissen anderer Religionen eines Kindes;
+- g) 1 Tag bei Heirat oder Eintragung der Partnerschaft eines Kindes;
+- h) 1 Tag bei Tod von Geschwistern, Grosseltern, Grosskindern, Schwiegereltern, Schwägerin und Schwager;
+- i) 1 Tag bei Wechsel der eigenen Wohnung.
 
-<sup>1</sup> Die Arbeitgebenden haben vom Bruttolohn (Bar- und Naturallohn) des Personals die gesetzlichen Beiträge an ihre Ausgleichskasse zu überweisen.
+###### § 18 Mutterschaftsurlaub
 
-<sup>2</sup> Die Beitragspflicht richtet sich insbesondere nach den Vorschriften über die Alters-, Hinterlassenen- und Invalidenversicherung, die Erwerbsersatzordnung, die Familienzulagen in der Landwirtschaft und die Arbeitslosenversicherung.
+<sup>1</sup> Die Arbeitnehmerin hat nach der Geburt Anspruch auf einen Mutterschaftsurlaub von mindestens 14 Wochen.
 
-<sup>3</sup> Die Beiträge gehen – ausser für die Familienzulagen – je zur Hälfte zu Lasten der Arbeitgebenden und des Personals. Die Beitragspflicht beginnt mit dem 1. Januar des Kalenderjahres, das der Vollendung des 17. Altersjahres des Personals folgt. Die Beiträge für die Familienzulagen in der Landwirtschaft gehen zu Lasten der Arbeitgebenden.
+###### § 19 Aus- und Weiterbildung
 
-###### § 17 Berufliche Vorsorge
+<sup>1</sup> Die Arbeitgebenden fördern die berufliche Aus- und Weiterbildung der Arbeitnehmerinnen und Arbeitnehmer.
 
-<sup>1</sup> Die Arbeitgebenden sind verpflichtet, das der obligatorischen Vorsorge unterstellte Personal nach den Vorschriften des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) bei einer registrierten Vorsorgeeinrichtung zu versichern.
+<sup>2</sup> Weiterbildungen, die auf Veranlassung der Arbeitgebenden erfolgen, gelten als Arbeitszeit. Die Kosten sind von den Arbeitgebenden vollumfänglich zu übernehmen.
 
-<sup>2</sup> Die Arbeitgebenden haben mindestens gleich hohe Beiträge zu entrichten wie das Personal.
+# IV. Lohn und unverschuldete Arbeitsverhinderung
 
-###### § 18 Abgangsentschädigung
+###### § 20 Höhe des Lohnes
 
-<sup>1</sup> Endigt das Arbeitsverhältnis von mindestens 50 Jahre altem Personal nach zwanzig oder mehr Dienstjahren bei der selben Arbeitgeberschaft, so hat dieses Personal Anrecht auf eine Abgangsentschädigung entsprechend dem Bruttolohn von zwei bis acht Monaten gemäss der nachstehenden Tabelle.
+<sup>1</sup> Der Brutto-Monatslohn (Bar- und Naturallohn) ist schriftlich zu vereinbaren und soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der Arbeitnehmerin oder des Arbeitnehmers entsprechen. Er ist jährlich wenigstens einmal zu überprüfen und den Leistungen und Dienstjahren der Arbeitnehmerinnen und Arbeitnehmer sowie einer Teuerung anzupassen.
 
-<sup>2</sup> Die Abgangsentschädigung gemäss Abs. 1 beträgt in Monatslöhnen:
+<sup>2</sup> Die Monatslöhne gemäss der "Lohnrichtlinie für familienfremde Arbeitnehmende in der Schweizer Landwirtschaft, inklusive landw. Hauswirtschaft" [^3] gelten als Mindestsatz. Sie sind im Verhältnis der wöchentlichen Arbeitszeit gemäss § 9 Abs. 1 umzurechnen.
 
-nach nach zurückgelegtem Altersjahr
+<sup>3</sup> Allfällige Familienzulagen richten sich nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft. Diese dürfen bei der Festsetzung des Grundlohnes nicht berücksichtigt werden und sind den Arbeitnehmerinnen und Arbeitnehmern ohne Abzüge auszurichten.
 
-Dienst-
+###### § 21 Naturallohn
 
-jahren **50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65**
+<sup>1</sup> Leben Arbeitnehmerinnen und Arbeitnehmer in Hausgemeinschaft mit der Arbeitgeberschaft, so hat diese für ausreichende Verpflegung und/oder einwandfreie Unterkunft zu sorgen. Diese Leistungen gelten als Naturallohn.
 
-**20** 2 2 2 2 2 2 2 2 2 2 3 3 3 3 3 3
+<sup>2</sup> Der Anspruch auf Naturallohn besteht auch während der Ferien, der freien Tage, des bezahlten Urlaubs, des Mutterschaftsurlaubs und bei unverschuldeter Arbeitsverhinderung.
 
-**21** 2 2 2 2 2 2 2 2 3 3 3 3 3 3 3 3
+<sup>3</sup> Beziehen Arbeitnehmerinnen und Arbeitnehmer einen Teil des Lohnes in Form von Naturallohn, richtet sich der Wert dieser Leistungen nach der Naturallohnbewertung der AHV oder nach dem im Einzelarbeitsvertrag vereinbarten Betrag, wobei dieser den Naturallohn gemäss AHV nicht übersteigen darf. Bei Ausfall einer Naturallohn-Leistung haben die Arbeitgebenden eine entsprechende Entschädigung zu bezahlen.
 
-**22** 2 2 2 2 2 3 3 3 3 3 3 3 3 3 4 4
+###### § 22 Lohnauszahlung und Lohnabrechnung
 
-**23** 2 2 2 3 3 3 3 3 3 3 3 4 4 4 4 4
+<sup>1</sup> Lohn und Zulagen sind spätestens am Ende des Monats auszuzahlen.
 
-**24** 3 3 3 3 3 3 3 3 3 4 4 4 4 4 4 4
+<sup>2</sup> Den Arbeitnehmerinnen und Arbeitnehmern ist mit der Lohnzahlung eine schriftliche Lohnabrechnung auszuhändigen, woraus alle Zulagen, Zuschläge und Abzüge ersichtlich sind.
 
-**25** 3 3 3 3 3 3 4 4 4 4 4 4 4 4 4 4
+<sup>3</sup> Die Lohnabrechnung hat den Überstunden-, Überzeit- und Feriensaldo auszuweisen.
 
-**26** 3 3 3 3 4 4 4 4 4 4 4 4 5 5 5 5
+###### § 23 Lohn bei unverschuldeter Arbeitsverhinderung
 
-**27** 3 3 4 4 4 4 4 4 4 4 5 5 5 5 5 5
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben bei unverschuldeter Arbeitsverhinderung unter dem Vorbehalt von Regelungen über Versicherungsleistungen Anspruch auf die nachfolgenden Leistungen gemäss Abs. 2, sofern das Arbeitsverhältnis mehr als drei Monate gedauert hat oder für mehr als drei Monate eingegangen wurde.
 
-**28** 4 4 4 4 4 4 4 4 5 5 5 5 5 5 5 6
+<sup>2</sup> Der Anspruch entsteht, wenn die Arbeitnehmerin oder der Arbeitnehmer aus Gründen, die in ihrer beziehungsweise seiner Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes an der Arbeitsleistung verhindert ist. Die Arbeitgeberschaft hat ihr beziehungsweise ihm den Brutto-Monatslohn während folgender Dauer zu entrichten:
 
-**29** 4 4 4 4 4 4 5 5 5 5 5 5 5 6 6 6
+- a) im 1. Dienstjahr 1 Monat;
+- b) im 2. und 3. Dienstjahr 2 Monate;
+- c) im 4. bis 10. Dienstjahr 3 Monate;
+- d) im 11. bis 15. Dienstjahr 4 Monate;
+- e) im 16. bis 20. Dienstjahr 5 Monate;
+- f) ab dem 21. Dienstjahr 6 Monate.
 
-**30** 4 4 4 4 5 5 5 5 5 5 6 6 6 6 6 6
+<sup>3</sup> Ist die Arbeitnehmerin wegen einer Schwangerschaft an der Arbeitsleistung verhindert, besteht die Lohnfortzahlungspflicht in gleichem Umfang.
 
-**31** 4 4 5 5 5 5 5 5 5 6 6 6 6 6 6 7
+<sup>4</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben den Arbeitgebenden eine allfällige Arbeitsunfähigkeit unverzüglich zu melden. Dauert sie mehr als drei Arbeitstage, ist der Arbeitgeberschaft umgehend und unaufgefordert ein ärztliches Zeugnis vorzulegen.
 
-**32** 5 5 5 5 5 5 5 6 6 6 6 6 6 7 7 7
+###### § 24 Dienstaltersgeschenke
 
-**33** 5 5 5 5 5 6 6 6 6 6 6 7 7 7 7 7
+<sup>1</sup> Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf folgende Dienstaltersgeschenke:
 
-**34** 5 5 5 6 6 6 6 6 6 7 7 7 7 7 7 8
+- a) nach 5 Dienstjahren einen Fünftel des Brutto-Monatslohns;
+- b) nach 10 Dienstjahren einen Drittel des Brutto-Monatslohns;
+- c) nach 15 Dienstjahren die Hälfte des Brutto-Monatslohns;
+- d) nach 20 Dienstjahren drei Viertel des Brutto-Monatslohns;
+- e) nach 25 Dienstjahren einen Brutto-Monatslohn.
 
-**35** 5 5 6 6 6 6 6 6 7 7 7 7 7 8 8 8
+<sup>2</sup> Das Dienstaltersgeschenk kann ganz oder teilweise in der Form von Ferien bezogen werden. Die Bezugsart ist der Arbeitgeberschaft rechtzeitig anfangs Jahr mitzuteilen. Ein Dienstaltersgeschenk von einem Brutto-Monatslohn entspricht einem Ferienbezug von 22 Arbeitstagen. Ein Dienstaltergeschenk von weniger als einem Monatslohn ergibt einen entsprechend geringeren Ferienanspruch.
 
-**36** 5 6 6 6 6 6 7 7 7 7 7 7 8 8 8 8
+# V. Versicherungen, Berufliche Vorsorge und Abgangsentschädigung
 
-**37** 6 6 6 6 7 7 7 7 7 8 8 8 8 8 8
+###### § 25 Sozialabzüge
 
-**38** 6 7 7 7 7 7 8 8 8 8 8 8 8 8
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer sind bei den staatlichen Sozialwerken (AHV, IV, EO, ALV, FLG) zu versichern. Die Arbeitgebenden sind verpflichtet, mindestens die halbe Prämie für die AHV, IV, EO, ALV und den ganzen Beitrag für die Familienzulagen zu übernehmen.
 
-**39** 7 7 7 7 8 8 8 8 8 8 8 8
+###### § 26 Berufliche Vorsorge
 
-**40** 7 8 8 8 8 8 8 8 8 8 8 8
+<sup>1</sup> Die Arbeitgebenden haben die Arbeitnehmerinnen und Arbeitnehmer gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG) vom 25. Juni 1982 bei einer Pensionskasse zu versichern. Die Arbeitgebenden übernehmen mindestens die halbe Prämie.
 
-<sup>3</sup> Die sich aus Beiträgen der Arbeitgeberschaft ergebenden Leistungen einer Personalfürsorgeeinrichtung können auf die Abgangsentschädigung angerechnet werden.
+###### § 27 Abgangsentschädigung
+
+<sup>1</sup> Unterstehen Arbeitnehmerinnen und Arbeitnehmer nicht der obligatorischen beruflichen Vorsorge oder erbringt die berufliche Alters-, Hinterbliebenen- und Invalidenvorsorge keine mindestens gleichwertigen Leistungen, haben Arbeitgebende bei Auflösung des Arbeitsverhältnisses von mindestens 50-jährigen Angestellten mit 20 oder mehr Dienstjahren im gleichen Betrieb folgende Abgangsentschädigung auszurichten:
+
+- a) bei 20 - 25 Dienstjahren 2 Brutto-Monatslöhne;
+- b) bei 26 - 30 Dienstjahren 3 Brutto-Monatslöhne;
+- c) bei 31 - 35 Dienstjahren 4 Brutto-Monatslöhne;
+- d) bei 36 - 40 Dienstjahren 5 Brutto-Monatslöhne;
+- e) bei über 40 Dienstjahren 6 Brutto-Monatslöhne.
+
+###### § 28 Unfallversicherung
+
+<sup>1</sup> Die Arbeitgebenden sind verpflichtet, die Arbeitnehmerinnen und Arbeitnehmer gemäss den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981 zu versichern. Die Prämie für die Versicherung der Berufsunfälle bezahlen die Arbeitgebenden. Die Prämie für die Versicherung von Nichtbetriebsunfällen kann den Arbeitnehmerinnen und Arbeitnehmern vom Lohn abgezogen werden.
+
+###### § 29 Krankenversicherung und Krankentaggeldversicherung
+
+<sup>1</sup> Die Arbeitgebenden kontrollieren, ob die Arbeitnehmerinnen und Arbeitnehmer auf eigene Kosten die obligatorische Krankenpflegeversicherung gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 abgeschlossen haben.
+
+<sup>2</sup> Die Arbeitgebenden haben zu Gunsten der Arbeitnehmerinnen und Arbeitnehmer eine Krankentaggeldversicherung abzuschliessen, die nach einer Wartefrist von 30 Tagen während 730 von 900 aufeinanderfolgenden Tagen 80 Prozent des Brutto-Monatslohnes zahlt. Bei der Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern im ordentlichen Rentenalter verkürzt sich die Taggeldleistung auf 180 Tage.
+
+<sup>3</sup> Wurde keine genügende Krankentaggeldversicherung abgeschlossen, haben die Arbeitgebenden die Leistungen selbst zu erbringen.
+
+<sup>4</sup> Während der Wartefrist haben die Arbeitgebenden den vollständigen Brutto-Monatslohn zu entrichten.
+
+<sup>5</sup> Die Prämien der Krankentaggeldversicherung werden mindestens hälftig von den Arbeitgebenden übernommen.
+
+###### § 30 Mutterschaftsversicherung
+
+<sup>1</sup> Die Mutterschaftsentschädigung richtet sich nach dem Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952. Bei Arbeitnehmerinnen, welche davon nicht erfasst werden, richtet sich die Lohnfortzahlung nach der Regelung über die unverschuldete Arbeitsverhinderung.
+
+# VI. Schutz der Arbeitnehmerinnen und Arbeitnehmer
+
+###### § 31 Schutz der Persönlichkeit
+
+<sup>1</sup> Die Arbeitgebenden haben die Persönlichkeit und Gesundheit der Arbeitnehmerinnen und Arbeitnehmer zu achten und zu schützen.
+
+###### § 32 Arbeitssicherheit und Arbeitshygiene
+
+<sup>1</sup> Die Arbeitgebenden sind verpflichtet, ausreichende Massnahmen zur Sicherung der Arbeitshygiene, der Arbeitssicherheit, der Unfallverhütung und der allgemeinen Schadensverhütung zu ergreifen, um die Gesundheit und das Leben der Arbeitnehmerinnen und Arbeitnehmer zu schützen.
+
+<sup>2</sup> Die Arbeitnehmerinnen und Arbeitnehmer sind verpflichtet, diese Massnahmen einzuhalten und zu unterstützen.
+
+###### § 33 Schutz für schwangere Frauen und stillende Mütter
+
+<sup>1</sup> Für arbeitende schwangere Frauen und stillende Mütter gelten die Schutzbestimmungen des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 und seiner Verordnungen analog.
+
+###### § 34 Schutz für Jugendliche
+
+<sup>1</sup> Für Jugendliche gelten die Schutzbestimmungen des ArG und der Verordnung 5 zum Arbeitsgesetz (Jugendarbeitsschutzverordnung, ArGV 5) vom 28. September 2007 analog.
 
 # VII. Schlussbestimmungen
 
-###### § 19 Auskunft
+###### § 35 Aushändigung des Normalarbeitsvertrages und Auskunft
 
-<sup>1</sup> Auskünfte über die Anwendung des Normalarbeitsvertrages können beim Einigungsamt[^4] eingeholt werden. Ebenso ist dort der Text des Normalarbeitsvertrages erhältlich.
+<sup>1</sup> Arbeitgebende haben den Arbeitnehmerinnen und Arbeitnehmern bei Beginn des Arbeitsverhältnisses ein Exemplar dieses Normalarbeitsvertrages auszuhändigen. Dieselbe Pflicht besteht bei Änderungen dieses Normalarbeitsvertrages.
 
-###### § 20 Schriftenkontrolle, Fremdenpolizei und Steuerverwaltung
+<sup>2</sup> Arbeitgebende haben den Arbeitnehmerinnen und Arbeitnehmern die "Lohnrichtlinie für familienfremde Arbeitnehmende in der Schweizer Landwirtschaft, inklusive landw. Hauswirtschaft" bei Beginn des Anstellungsverhältnisses auszuhändigen.
 
-<sup>1</sup> Arbeitgebende und Personal haben die Vorschriften über die Einwohnerkontrolle (Schriftenabgabe) zu beachten.
+<sup>3</sup> Auskünfte über den Normalarbeitsvertrag können beim Landwirtschaftlichen Zentrum Ebenrain und beim Amt für Wirtschaft und Arbeit (AWA) eingeholt werden.
 
-<sup>2</sup> Arbeitgebende, die ausländisches Personal anstellen wollen, haben sich vor Vertragsabschluss bei der Fremdenpolizei[^5], dem Arbeitsamt und der Steuerverwaltung über die erforderlichen Bewilligungen und Auflagen zu erkundigen.
+###### § 36 Gerichtsstandsklausel
 
-###### § 21 Abweichungen vom Normalarbeitsvertrag
+<sup>1</sup> Für arbeitsrechtliche Streitigkeiten ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Ort, an dem die Arbeitnehmerin oder der Arbeitnehmer gewöhnlich die Arbeit verrichtet, zuständig.
 
-<sup>1</sup> Die Arbeitgeberschaft übergibt dem Personal ein Exemplar dieses Normalarbeitsvertrages.
+Dieser Normalarbeitsvertrag ist zu publizieren; er tritt am 1. Januar 2020 in Kraft. Auf den gleichen Zeitpunkt wird der Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse im Kanton Basel-Stadt vom 15. Juni 1993 aufgehoben.
 
-<sup>2</sup> Vorschriften dieses Normalarbeitsvertrages können nur geändert oder wegbedungen werden, soweit sie nicht durch Gesetze (OR, UVG usw.) zwingend vorgeschrieben werden.
-
-<sup>3</sup> Vereinbarungen, die von den §§ 6–13 dieses Normalarbeitsvertrages abweichen, bedürfen der schriftlichen Form.
-
-<sup>4</sup> Vorschriften dieses Normalarbeitsvertrages können zudem nur wegbedungen werden, soweit ausdrücklich eine andere Regelung der betreffenden Punkte vereinbart wird; das pauschale Wegbedingen der Vorschriften dieses Normalarbeitsvertrages ist unzulässig.
-
-<sup>5</sup> In allen Fällen, in denen dieser Normalarbeitsvertrag keine Regelung aufstellt, gelangen die Bestimmungen des Schweizerischen Obligationenrechts zur Anwendung.
-
-###### § 22 Aufgehobener Normalarbeitsvertrag
-
-<sup>1</sup> Durch diesen Normalarbeitsvertrag wird der Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis im Kanton Basel-Stadt vom 11. März 1955 aufgehoben.
-
-###### § 23 Inkrafttreten
-
-<sup>1</sup> Dieser Normalarbeitsvertrag ist zu publizieren; er wird am 1. Juli 1993 wirksam.
-
-KB 19.06.1993
+KB 02.11.2019
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 15.06.1993 | 01.07.1993 | Erlass | Erstfassung | KB 19.06.1993 |
+| 15.10.2019 | 01.01.2020 | Erlass | Erstfassung | KB 02.11.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 15.06.1993 | 01.07.1993 | Erstfassung | KB 19.06.1993 |
+| Erlass | 15.10.2019 | 01.01.2020 | Erstfassung | KB 02.11.2019 |
 
-[^1]: SR 220.
-[^2]: SG 211.100.
-[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
-[^4]: § 19: Ausdruck «Amt für Gewerbe, Industrie und Berufsbildung» geändert in «Einigungsamt» durch RRB vom 13. 1. 1998 (wirksam seit 1. 1. 1998, publiziert am 17. 1. 1998).
-[^5]: § 20 Abs. 2: Umbenennung der Fremdenpolizei anlässlich der Organisationsstrukturänderung (RRB vom 14. 1. 1997) in «Einwohnerdienste Basel-Stadt, Internationale Kundschaft». Heutige Bezeichnung: Einwohner- und Zivilstandsamt.
+[^1]: SR 220
+[^2]: SG 211.100
+[^3]: Lohnrichtlinie für familienfremde Arbeitnehmende in der Schweizer Landwirtschaft, inklusive landw. Hauswirtschaft" des Schweizerischen Bauernverbands (SBV), Schweizerischen Bäuerinnen- und Landfrauenverbandes (SBLV) und der Schweizerischen Arbeitsgemeinschaft für Berufsverbände landwirtschaftlicher Angestellter (ABLA).
