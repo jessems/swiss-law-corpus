@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/125175/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/125189/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.05.2019)
+du 22.02.1995 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -741,7 +741,7 @@ Ordonnance du 23 avril 1986 sur la réclame extérieure et la réclame routière
 
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
-Abrogée par la modification du 28. 6. 2006 de l'O sur la Haute école pédagogique germano phone (OHEP); RSB 436.911; ROB 06–77
+Abrogée par la modification du 28. 6. 2006 de l'O sur la Haute école pédagogique germanophone (OHEP); RSB 436.911; ROB 06–77
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
@@ -1299,9 +1299,9 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
-01.08.2001
 01.01.2001
+01.08.2001
+01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2567,8 +2567,8 @@ Entrée en vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2741,8 +2741,138 @@ modifiés
 19-017
 
 27
+Décision
 
 154.21
+Elément
+
+Modification
+
+Référence ROB
+
+23.10.2019
+
+Entrée en vigueur
+01.01.2020
+
+Annexe 02A
+
+19-062
+
+23.10.2019
+
+01.01.2020
+
+Annexe 02C
+
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Annexe 02E
+Annexe 02G
+Annexe 02H
+Annexe 03
+
+23.10.2019
+
+01.01.2020
+
+Annexe 04A
+
+23.10.2019
+
+01.01.2020
+
+Annexe 05A
+
+23.10.2019
+23.10.2019
+
+01.01.2020
+01.01.2020
+
+Annexe 05C
+Annexe 07
+
+23.10.2019
+30.10.2019
+20.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+
+Annexe 08
+Annexe 08
+Annexe 05A
+
+20.11.2019
+20.11.2019
+20.11.2019
+20.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Annexe 05B
+Annexe 05C
+Annexe 05A
+Annexe 05C
+
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
+Contenu modifié
+introduit
+introduit
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
+Contenu modifié
+Titre et contenu
+modifiés
+Titre modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-062
+19-065
+19-076
+19-076
+19-078
+19-084
+19-084
+
+154.21
+
+28
 
 Tableau des modifications par disposition
 Elément
@@ -2925,9 +3055,9 @@ modifié
 
 09-57
 
-154.21
+29
 
-28
+154.21
 
 Elément
 
@@ -3099,9 +3229,9 @@ modifié
 
 09-57
 
-29
-
 154.21
+
+30
 
 Elément
 
@@ -3150,11 +3280,7 @@ Annexe 01
 Annexe 01
 Annexe 01
 Annexe 01
-Annexe 02B
-Annexe 02B
-Annexe 02B
-Annexe 02B
-Annexe 02B
+Annexe 02A
 
 modifié
 
@@ -3222,11 +3348,7 @@ modifié
 27.05.2009
 22.09.2010
 09.11.2011
-23.10.1996
-23.10.1996
-11.12.1996
-26.11.1997
-21.10.1998
+23.10.2019
 
 01.08.1996
 01.08.2006
@@ -3250,39 +3372,7 @@ modifié
 01.08.2009
 01.01.2011
 01.01.2012
-01.01.1997
-01.01.1997
-01.01.1997
-01.02.1998
-01.04.1999
-
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
+01.01.2020
 
 96-49
 06-63
@@ -3306,15 +3396,55 @@ Contenu modifié
 09-57
 10-71
 11-134
+19-062
+
+23.10.1996
+23.10.1996
+11.12.1996
+
+01.01.1997
+01.01.1997
+01.01.1997
+
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+Annexe 02B
+Annexe 02B
+Annexe 02B
+
 96-96
 96-97
 97-10
-98-2
-98-75
+
+31
 
 154.21
-
-30
 
 Elément
 
@@ -3349,6 +3479,8 @@ Annexe 02B
 Annexe 02B
 Annexe 02B
 Annexe 02B
+Annexe 02B
+Annexe 02B
 Annexe 02C
 Annexe 02C
 Annexe 02C
@@ -3362,9 +3494,9 @@ Annexe 02C
 Annexe 02C
 Annexe 02C
 Annexe 02C
-Annexe 02D
-Annexe 02D
 
+26.11.1997
+21.10.1998
 19.05.1999
 27.10.1999
 19.01.2000
@@ -3407,17 +3539,17 @@ Annexe 02D
 16.10.2013
 21.10.2015
 21.10.2015
-26.11.1997
-21.10.1998
 
 Entrée en vigueur
+01.02.1998
+01.04.1999
 01.08.1999
 01.01.2000
 01.08.2000
 01.01.2001
+01.01.2001
 01.08.2001
 01.01.2002
-01.01.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3434,8 +3566,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2014
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2019
@@ -3453,8 +3585,6 @@ Entrée en vigueur
 01.01.2014
 01.01.2016
 01.01.2016
-01.02.1998
-01.01.1999
 
 Modification
 
@@ -3502,9 +3632,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-introduit
+Contenu modifié
 Contenu modifié
 
+98-2
+98-75
 99-53
 99-92
 00-16
@@ -3547,17 +3679,24 @@ Contenu modifié
 13-83
 15-81
 15-82
-98-2
-98-75
-
-31
 
 154.21
+
+32
 
 Elément
 
 Décision
 
+Annexe 02C
+
+23.10.2019
+
+Entrée en vigueur
+01.01.2020
+
+Annexe 02D
+Annexe 02D
 Annexe 02D
 Annexe 02D
 Annexe 02E
@@ -3576,6 +3715,8 @@ Annexe 02E
 Annexe 02E
 Annexe 02E
 
+26.11.1997
+21.10.1998
 22.10.2003
 22.10.2003
 23.10.1996
@@ -3594,7 +3735,8 @@ Annexe 02E
 26.10.2016
 20.03.2019
 
-Entrée en vigueur
+01.02.1998
+01.01.1999
 01.01.2004
 01.01.2004
 01.01.1997
@@ -3613,6 +3755,7 @@ Entrée en vigueur
 01.01.2017
 01.05.2019
 
+Annexe 02E
 Annexe 02F
 Annexe 02F
 Annexe 02F
@@ -3620,13 +3763,8 @@ Annexe 02F
 Annexe 02F
 Annexe 02F
 Annexe 02F
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
+Annexe 02G
+Annexe 02H
 Annexe 03
 Annexe 03
 Annexe 03
@@ -3640,6 +3778,7 @@ Annexe 03
 Annexe 03
 Annexe 03
 
+23.10.2019
 26.11.1997
 21.10.1998
 25.10.2000
@@ -3647,6 +3786,8 @@ Annexe 03
 26.02.2003
 22.10.2003
 09.11.2011
+23.10.2019
+23.10.2019
 29.10.1997
 26.11.1997
 17.06.1998
@@ -3659,14 +3800,8 @@ Annexe 03
 20.10.2004
 25.05.2005
 22.11.2006
-26.11.2008
-27.10.2010
-15.12.2010
-09.11.2011
-04.11.2015
-13.12.2017
-17.01.2018
 
+01.01.2020
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3674,6 +3809,8 @@ Annexe 03
 01.05.2003
 01.01.2004
 01.01.2012
+01.01.2020
+01.01.2020
 01.01.1998
 01.02.1998
 01.09.1998
@@ -3686,6 +3823,130 @@ Annexe 03
 01.01.2005
 01.09.2005
 01.02.2007
+
+Modification
+
+Référence ROB
+
+Titre et contenu
+modifiés
+introduit
+Contenu modifié
+abrogé
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+introduit
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+19-062
+98-2
+98-75
+03-96
+03-96
+96-97
+98-2
+00-114
+01-75
+03-31
+03-96
+04-53
+04-77
+11-134
+15-81
+15-82
+16-044
+16-057
+16-069
+19-017
+19-062
+98-2
+98-75
+00-114
+01-75
+03-31
+03-96
+11-134
+19-062
+19-062
+97-103
+98-2
+98-44
+99-1
+01-16
+01-79
+02-40
+03-9
+03-11
+04-80
+05-57
+07-13
+
+33
+
+154.21
+
+Elément
+
+Décision
+
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+
+26.11.2008
+27.10.2010
+15.12.2010
+09.11.2011
+04.11.2015
+13.12.2017
+17.01.2018
+24.10.2018
+14.11.2018
+23.10.2019
+
+Entrée en vigueur
 01.02.2009
 01.01.2011
 01.03.2011
@@ -3693,12 +3954,595 @@ Annexe 03
 01.01.2016
 01.01.2018
 29.01.2018
+01.01.2019
+01.01.2019
+01.01.2020
+
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+
+25.10.1995
+20.10.1999
+25.10.2000
+18.09.2002
+25.06.2003
+17.09.2008
+24.06.2009
+21.10.2009
+25.08.2010
+26.10.2011
+09.11.2011
+08.02.2017
+14.11.2018
+23.10.2019
+
+01.01.1996
+01.01.2000
+01.01.2001
+22.08.2002
+01.09.2003
+01.01.2009
+01.09.2009
+01.01.2010
+01.11.2010
+01.01.2012
+01.01.2012
+01.04.2017
+01.01.2019
+01.01.2020
+
+Annexe 04B
+Annexe 04B
+Annexe 04B
+Annexe 04B
+Annexe 04B
+Annexe 04B
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+
+29.08.2007
+14.10.2009
+09.11.2011
+04.09.2013
+03.09.2014
+03.09.2014
+20.12.1995
+29.05.1996
+28.04.1999
+12.05.1999
+27.10.1999
+17.11.1999
+20.12.2000
+23.10.2002
+17.09.2003
+01.03.2006
+25.10.2006
+12.08.2009
+
+01.11.2007
+01.01.2010
+01.01.2012
+01.01.2014
+01.01.2015
+01.01.2015
+01.03.1996
+01.08.1996
+01.07.1999
+01.08.1999
+01.01.2000
+01.03.2000
+01.01.2001
+01.10.2002
+01.01.2004
+01.06.2006
+01.01.2007
+01.01.2010
 
 Modification
 
 Référence ROB
 
-abrogé
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+09-2
+10-96
+11-5
+11-134
+15-91
+17-071
+18-010
+18-073
+18-086
+19-062
+95-102
+99-90
+00-110
+02-58
+03-70
+08-107
+09-71
+09-127
+10-68
+11-129
+11-134
+17-006
+18-081
+19-062
+07-93
+09-119
+11-134
+13-72
+14-77
+14-77
+96-11
+96-41
+99-42
+99-51
+99-94
+00-2
+01-9
+02-78
+03-88
+06-36
+06-115
+09-92
+
+154.21
+
+34
+
+Elément
+
+Décision
+
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+Annexe 05A
+
+09.11.2011
+23.05.2012
+11.12.2013
+11.12.2013
+20.09.2017
+23.10.2019
+
+Entrée en vigueur
+01.01.2012
+01.08.2012
+01.03.2014
+01.03.2014
+01.01.2018
+01.01.2020
+
+Annexe 05A
+
+20.11.2019
+
+01.01.2020
+
+Annexe 05A
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 05C
+Annexe 06
+Annexe 06
+Annexe 06
+Annexe 06
+Annexe 06
+
+20.11.2019
+20.12.1995
+24.04.1996
+20.11.1996
+28.10.1998
+24.10.2001
+22.01.2003
+26.02.2003
+20.10.2004
+17.05.2006
+25.10.2006
+20.08.2008
+12.08.2009
+11.01.2012
+19.02.2014
+03.12.2014
+10.02.2016
+25.04.2018
+20.11.2019
+26.02.1997
+17.09.2003
+23.03.2005
+17.10.2007
+29.04.2009
+23.12.2009
+27.10.2010
+03.12.2014
+23.10.2019
+20.11.2019
+20.11.2019
+18.10.1995
+27.11.2002
+20.10.2004
+27.04.2005
+30.06.2010
+
+01.01.2020
+01.03.1996
+01.07.1996
+01.01.1997
+01.01.1999
+01.01.2002
+01.04.2003
+01.05.2003
+01.01.2005
+01.01.2007
+01.11.2006
+01.11.2008
+01.11.2009
+01.04.2012
+01.05.2014
+01.02.2015
+01.04.2016
+01.06.2018
+01.01.2020
+01.05.1997
+01.01.2004
+01.06.2005
+01.01.2008
+01.07.2009
+01.03.2010
+01.01.2011
+01.02.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.1996
+01.01.2003
+01.01.2005
+01.07.2005
+01.09.2010
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+11-134
+12-45
+14-15
+14-15
+17-046
+19-062
+19-076
+19-084
+96-10
+96-35
+97-1
+98-77
+01-81
+03-19
+03-31
+04-84
+06-66
+06-114
+08-94
+09-91
+12-15
+14-29
+15-4
+16-016
+18-036
+19-076
+97-28
+03-88
+05-25
+07-108
+09-49
+10-10
+10-108
+15-4
+19-062
+19-078
+19-084
+95-86
+03-4
+04-86
+05-35
+10-60
+
+35
+
+154.21
+
+Elément
+
+Décision
+
+Annexe 06
+Annexe 06
+Annexe 06
+Annexe 06
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+
+09.11.2011
+21.05.2014
+05.11.2014
+16.09.2015
+09.08.1995
+09.10.1996
+18.12.1996
+08.10.1997
+25.10.2000
+27.11.2002
+25.06.2003
+23.06.2004
+30.06.2004
+05.04.2005
+07.11.2007
+07.05.2008
+09.11.2011
+21.05.2014
+26.10.2016
+08.02.2017
+20.09.2017
+22.08.2018
+23.10.2019
+
+Entrée en vigueur
+01.01.2012
+01.08.2014
+01.01.2015
+01.01.2016
+01.10.1995
+01.01.1997
+01.04.1997
+01.01.1998
+01.01.2001
+01.01.2003
+01.08.2003
+01.08.2004
+01.09.2004
+01.08.2005
+01.08.2008
+01.08.2008
+01.01.2012
+01.08.2014
+01.01.2017
+01.04.2017
+01.02.2018
+01.10.2018
+01.01.2020
+
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+
+17.09.1997
+21.01.1998
+24.06.1998
+14.10.1998
+17.03.2004
+20.10.2004
+26.01.2005
+24.08.2005
+26.10.2005
+16.08.2006
+20.06.2007
+29.10.2008
+29.10.2008
+14.10.2009
+22.09.2010
+24.11.2010
+04.05.2011
+26.10.2011
+09.11.2011
+25.01.2012
+
+01.01.1998
+01.04.1998
+01.10.1998
+28.12.1998
+01.07.2004
+01.01.2005
+01.04.2005
+01.11.2005
+01.01.2006
+01.11.2006
+01.09.2007
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2011
+01.02.2011
+01.08.2011
+01.01.2012
+01.01.2012
+01.04.2012
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -3736,512 +4580,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
-03-96
-03-96
-96-97
-98-2
-00-114
-01-75
-03-31
-03-96
-04-53
-04-77
-11-134
-15-81
-15-82
-16-044
-16-057
-16-069
-19-017
-98-2
-98-75
-00-114
-01-75
-03-31
-03-96
-11-134
-97-103
-98-2
-98-44
-99-1
-01-16
-01-79
-02-40
-03-9
-03-11
-04-80
-05-57
-07-13
-09-2
-10-96
-11-5
-11-134
-15-91
-17-071
-18-010
-
-154.21
-
-32
-
-Elément
-
-Décision
-
-Annexe 03
-Annexe 03
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04B
-Annexe 04B
-Annexe 04B
-Annexe 04B
-Annexe 04B
-Annexe 04B
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05A
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-
-24.10.2018
-14.11.2018
-25.10.1995
-20.10.1999
-25.10.2000
-18.09.2002
-25.06.2003
-17.09.2008
-24.06.2009
-21.10.2009
-25.08.2010
-26.10.2011
-09.11.2011
-08.02.2017
-14.11.2018
-29.08.2007
-14.10.2009
-09.11.2011
-04.09.2013
-03.09.2014
-03.09.2014
-20.12.1995
-29.05.1996
-28.04.1999
-12.05.1999
-27.10.1999
-17.11.1999
-20.12.2000
-23.10.2002
-17.09.2003
-01.03.2006
-25.10.2006
-12.08.2009
-09.11.2011
-23.05.2012
-11.12.2013
-11.12.2013
-20.09.2017
-20.12.1995
-24.04.1996
-20.11.1996
-28.10.1998
-24.10.2001
-22.01.2003
-
-Entrée en vigueur
-01.01.2019
-01.01.2019
-01.01.1996
-01.01.2000
-01.01.2001
-22.08.2002
-01.09.2003
-01.01.2009
-01.09.2009
-01.01.2010
-01.11.2010
-01.01.2012
-01.01.2012
-01.04.2017
-01.01.2019
-01.11.2007
-01.01.2010
-01.01.2012
-01.01.2014
-01.01.2015
-01.01.2015
-01.03.1996
-01.08.1996
-01.07.1999
-01.08.1999
-01.01.2000
-01.03.2000
-01.01.2001
-01.10.2002
-01.01.2004
-01.06.2006
-01.01.2007
-01.01.2010
-01.01.2012
-01.08.2012
-01.03.2014
-01.03.2014
-01.01.2018
-01.03.1996
-01.07.1996
-01.01.1997
-01.01.1999
-01.01.2002
-01.04.2003
-
-Modification
-
-Référence ROB
-
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-
-18-073
-18-086
-95-102
-99-90
-00-110
-02-58
-03-70
-08-107
-09-71
-09-127
-10-68
-11-129
-11-134
-17-006
-18-081
-07-93
-09-119
-11-134
-13-72
-14-77
-14-77
-96-11
-96-41
-99-42
-99-51
-99-94
-00-2
-01-9
-02-78
-03-88
-06-36
-06-115
-09-92
-11-134
-12-45
-14-15
-14-15
-17-046
-96-10
-96-35
-97-1
-98-77
-01-81
-03-19
-
-33
-
-154.21
-
-Elément
-
-Décision
-
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05C
-Annexe 05C
-Annexe 05C
-Annexe 05C
-Annexe 05C
-Annexe 05C
-Annexe 05C
-Annexe 05C
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-
-26.02.2003
-20.10.2004
-17.05.2006
-25.10.2006
-20.08.2008
-12.08.2009
-11.01.2012
-19.02.2014
-03.12.2014
-10.02.2016
-25.04.2018
-26.02.1997
-17.09.2003
-23.03.2005
-17.10.2007
-29.04.2009
-23.12.2009
-27.10.2010
-03.12.2014
-18.10.1995
-27.11.2002
-20.10.2004
-27.04.2005
-30.06.2010
-09.11.2011
-21.05.2014
-05.11.2014
-16.09.2015
-09.08.1995
-09.10.1996
-18.12.1996
-08.10.1997
-25.10.2000
-27.11.2002
-25.06.2003
-23.06.2004
-30.06.2004
-05.04.2005
-07.11.2007
-07.05.2008
-09.11.2011
-21.05.2014
-26.10.2016
-08.02.2017
-
-Entrée en vigueur
-01.05.2003
-01.01.2005
-01.01.2007
-01.11.2006
-01.11.2008
-01.11.2009
-01.04.2012
-01.05.2014
-01.02.2015
-01.04.2016
-01.06.2018
-01.05.1997
-01.01.2004
-01.06.2005
-01.01.2008
-01.07.2009
-01.03.2010
-01.01.2011
-01.02.2015
-01.01.1996
-01.01.2003
-01.01.2005
-01.07.2005
-01.09.2010
-01.01.2012
-01.08.2014
-01.01.2015
-01.01.2016
-01.10.1995
-01.01.1997
-01.04.1997
-01.01.1998
-01.01.2001
-01.01.2003
-01.08.2003
-01.08.2004
-01.09.2004
-01.08.2005
-01.08.2008
-01.08.2008
-01.01.2012
-01.08.2014
-01.01.2017
-01.04.2017
-
-Modification
-
-Référence ROB
-
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Titre modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-
-03-31
-04-84
-06-66
-06-114
-08-94
-09-91
-12-15
-14-29
-15-4
-16-016
-18-036
-97-28
-03-88
-05-25
-07-108
-09-49
-10-10
-10-108
-15-4
-95-86
-03-4
-04-86
-05-35
-10-60
 11-134
 14-52
 14-109
@@ -4262,35 +4601,38 @@ Contenu modifié
 14-52
 16-069
 17-006
+17-044
+18-059
+19-062
+97-75
+98-7
+98-45
+98-74
+04-24
+04-86
+05-11
+05-104
+05-129
+06-91
+07-75
+08-124
+08-125
+09-118
+10-76
+10-104
+11-44
+11-125
+11-134
+12-22
 
 154.21
 
-34
+36
 
 Elément
 
 Décision
 
-Annexe 07
-Annexe 07
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4316,28 +4658,6 @@ Annexe 09
 Annexe 10
 Annexe 10
 
-20.09.2017
-22.08.2018
-17.09.1997
-21.01.1998
-24.06.1998
-14.10.1998
-17.03.2004
-20.10.2004
-26.01.2005
-24.08.2005
-26.10.2005
-16.08.2006
-20.06.2007
-29.10.2008
-29.10.2008
-14.10.2009
-22.09.2010
-24.11.2010
-04.05.2011
-26.10.2011
-09.11.2011
-25.01.2012
 17.10.2012
 04.09.2013
 18.09.2013
@@ -4346,6 +4666,8 @@ Annexe 10
 05.11.2014
 21.10.2015
 11.11.2015
+23.10.2019
+30.10.2019
 25.10.1995
 20.12.1995
 01.04.1998
@@ -4362,28 +4684,6 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
-01.02.2018
-01.10.2018
-01.01.1998
-01.04.1998
-01.10.1998
-28.12.1998
-01.07.2004
-01.01.2005
-01.04.2005
-01.11.2005
-01.01.2006
-01.11.2006
-01.09.2007
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2011
-01.02.2011
-01.08.2011
-01.01.2012
-01.01.2012
-01.04.2012
 01.01.2013
 01.01.2014
 01.01.2014
@@ -4392,6 +4692,8 @@ Entrée en vigueur
 01.01.2015
 01.01.2016
 01.01.2016
+01.01.2020
+01.01.2020
 01.01.1996
 01.03.1996
 01.07.1998
@@ -4419,27 +4721,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
+Titre modifié
 Contenu modifié
 abrogé
 introduit
@@ -4456,28 +4738,6 @@ Contenu modifié
 introduit
 Contenu modifié
 
-17-044
-18-059
-97-75
-98-7
-98-45
-98-74
-04-24
-04-86
-05-11
-05-104
-05-129
-06-91
-07-75
-08-124
-08-125
-09-118
-10-76
-10-104
-11-44
-11-125
-11-134
-12-22
 12-86
 13-72
 13-80
@@ -4486,6 +4746,8 @@ Contenu modifié
 14-109
 15-82
 15-95
+19-062
+19-065
 95-101
 96-11
 98-20
@@ -4500,10 +4762,6 @@ Contenu modifié
 18-078
 12-97
 17-011
-
-35
-
-154.21
 
 1
 
@@ -4776,13 +5034,12 @@ temps requis
 154.21-A2A
 
 Annexe 2A: Emoluments du Secrétariat général de la Direction de
-l'économie publique et des unités organisationnelles qui lui sont
-rattachées
-(état au 01.05.1995)
+l'économie, de l’énergie et de l’environnement et des unités
+organisationnelles qui lui sont rattachées
+(état au 01.01.2020)
 
 Les émoluments suivants sont régis par l'article 8 de la partie générale. Ils ne
-sont pas applicables aux unités organisationnelles dont les émoluments sont
-réglés dans les annexes II B à II E.
+sont pas applicables aux unités organisationnelles dont les émoluments sont réglés dans les annexes II B à II E.
 1.
 2.
 
@@ -5680,8 +5937,9 @@ gratuit
 
 154.21-A2C
 
-Annexe 2C: Emoluments de l'Office des forêts (OFOR)
-(état au 01.01.2016)
+Annexe 2C: Emoluments de l'Office des forêts et des dangers naturels
+(OFDN)
+(état au 01.01.2020)
 
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
@@ -5729,12 +5987,10 @@ Vérification d'exportations
 3.
 3.1
 3.2
-3.3
 
 Planification forestière/gestion
 Autorisation de coupe
 Approbation des dispositions contraignantes du plan de gestion
-...
 
 1.1
 1.2
@@ -5781,6 +6037,11 @@ gratuit
 gratuit
 
 2
+
+154.21-A2C
+Points
+
+3.3
 3.4
 3.5
 
@@ -5815,9 +6076,8 @@ gratuit
 7.4
 7.5
 7.6
-8.
 
-154.21-A2C
+...
 Matériel forestier de reproduction: établissement de certificats d'origine
 Remise de plans et cartes forestiers spéciaux ainsi que de récapitulations (prestations SIG comprises)
 a Frais de traitement
@@ -5861,9 +6121,7 @@ Délégation de prestations de service extraordinaires à des tiers et indemnisa
 de dépenses particulières
 Retrait du mandat de prestations lors du non respect des clauses du contrat
 Délégation de la gestion des forêts domaniales à des tiers
-Formation forestière
 
-Points
 30 à 50
 
 30 à 200
@@ -5901,10 +6159,12 @@ gratuit
 154.21-A2C
 Points
 
+8.
 8.1 à
 8.3
 8.4
 
+Formation forestière
 ...
 Reconnaissance de la formation de base obligatoire
 a Reconnaissance d'une expérience pratique équivalente
@@ -5921,11 +6181,11 @@ gratuit
 154.21-A2E
 
 Annexe 2E: Emoluments de l'Office de l’économie (OEC)
-(état au 01.05.2019)
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
+(état au 01.01.2020)
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
+4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
+par l'article 8 de la partie générale.
 Points
 1.
 
@@ -6019,7 +6279,6 @@ gratuit
 2
 
 154.21-A2E
-
 3.3.1
 3.3.2
 3.4
@@ -6062,62 +6321,61 @@ Acquisition d'immeubles par des personnes à l'étranger
 Investigations et décisions en rapport avec l'obligation de surveiller
 
 5.2
-
-Attribution des contingents et contrôle des décisions des autorités de première instance
-Protection contre les immissions, protection contre le bruit, protection de l'air,
-rayonnement non ionisant et pollution lumineuse
-
-3.5.6
-4.
-4.1
-4.2
-
 6.
 6.1
-
-Contrôles de réception, contrôles de fonctionnement et contrôles périodiques
-
 6.2
-
-Rapports techniques, prises de position et expertises
-
 6.3
-
-Décisions d'assainissement
-
 6.4
-
-Mesures sur des installations stationnaires
-
 6.4.1
-
-Exécution de la mesure
-
 6.4.2
 6.4.3
 6.4.4
-
-Utilisation d'appareils de mesures, en supplément par appareil et par utilisation
-Appréciation d'une installation soumise à une obligation de mesure
-Réalisation de mesures sur des groupes électrogènes de secours jusqu’à 800 kW
-Installations de combustion alimentées à huile de chauffage « extra légère » ou au gaz
-jusqu’à 1 MW
-Gestion (formulaires, évaluations) des installations de combustion d'une puissance
-calorifique ne dépassant pas un mégawatt alimentées à l'huile «extra-légère» ou au
-gaz, par contrôle de combustion
-...
-Installations de combustion alimentées au bois ne dépassant pas 70 kW
-Gestion (formulaires, évaluations) des installations de combustion alimentées au bois et
-d'une puissance calorifique ne dépassant pas 70 kW, par contrôle de combustion
-Mesure périodique des installations de combustion alimentées manuellement au bois ne
-dépassant pas 70 kW et soumises à l’obligation de mesure
-
 6.5
 6.5.1
 6.5.2
 6.6
 6.6.1
 6.6.2
+6.6.3
+6.6.4
+6.6.5
+7.
+
+Attribution des contingents et contrôle des décisions des autorités de première instance
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+...
+…
+…
+…
+…
+…
+…
+Crédits à la consommation
+
+7.1
+
+Investigations et décisions en rapport avec l'obligation de surveiller
+
+7.2
+7.2.1
+
+Autorisation pour l'octroi et l'entremise de prêts et de crédits
+Emolument de base
+
+3.5.6
+4.
+4.1
+4.2
 
 100
 selon le
@@ -6138,65 +6396,19 @@ temps requis
 
 selon le
 temps requis
-selon le
-temps requis
-selon le
-temps requis
-selon le
-temps requis
-100 à 500
-50 à 250
-350 à 750
-
-16
-
-16
-260
+400
 
 3
 
 154.21-A2E
+7.2.2
+7.2.3
 
-6.6.4
-
-Mesure périodique des installations de combustion alimentées automatiquement au
-bois ne dépassant pas 70 kW et soumises à l’obligation de mesure
-Mesure supplémentaire des émissions de poussières
-
-6.6.5
-
-Mesure liée à une plainte
-
-7.
-
-Crédits à la consommation
-
-7.1
-
-Investigations et décisions en rapport avec l'obligation de surveiller
-
-7.2
-7.2.1
-
-Autorisation pour l'octroi et l'entremise de prêts et de crédits
-Emolument de base
 Supplément en cas de participation de plusieurs personnes, par personne
 supplémentaire associée à la gestion
 Supplément en cas de changements de personnes associées à la gestion, pour chaque
 autre personne
 
-6.6.3
-
-7.2.2
-7.2.3
-
-240
-35
-selon le
-temps requis
-selon le
-temps requis
-400
 100
 100
 
@@ -6214,30 +6426,24 @@ Location de poids des offices de vérification
 
 8.2.1
 8.2.2
-
-Jusqu'à 100 kg
-Plus de 100 kg jusqu'à 500 kg
-
-35
-60
-
 8.2.3
 8.2.4
 
+Jusqu'à 100 kg
+Plus de 100 kg jusqu'à 500 kg
 Plus de 500 kg jusqu'à 1000 kg
 Plus de 1000 kg
-
-90
-120
 
 8.3
 
 …
 
 8.3.1
-8.3.2
 
 …
+
+8.3.2
+
 …
 
 8.4
@@ -6245,16 +6451,10 @@ Plus de 1000 kg
 Taux de débours selon le droit fédéral sur l'étalonnage
 
 8.4.1
-
-Indemnité pour véhicule, par km
-
-0,8
-
 8.4.2
 
+Indemnité pour véhicule, par km
 Indemnité pour véhicule avec remorque, par km
-
-1
 
 8.4.3
 
@@ -6262,18 +6462,11 @@ Transport d'appareils
 
 8.4.3.1
 8.4.3.2
+8.4.3.3
 
 Appareils mesureurs des gaz d'échappement
 Appareils mesureurs pour distributeurs mélangeurs (deux temps)
-
-40
-20
-
-8.4.3.3
-
 Appareils mesureurs pour distributeurs d'essence
-
-40
 
 8.4.4
 
@@ -6281,36 +6474,30 @@ Transport de poids-étalons pour instruments de pesage d'une capacité de pesage
 maximale
 
 8.4.4.1
-
-Jusqu'à 10 kg
-
-10
-
 8.4.4.2
 
+Jusqu'à 10 kg
 Plus de 10 kg jusqu'à 50 kg
 
+10
 20
 
 8.4.4.3
+8.4.4.4
 
 Plus de 50 kg jusqu'à 100 kg
+Plus de 100 kg jusqu'à 200 kg
 
 30
-
-8.4.4.4
-8.4.4.5
-
-Plus de 100 kg jusqu'à 200 kg
-Plus de 200 kg jusqu'à 500 kg
-
 35
-45
 
+8.4.4.5
 8.4.4.6
 
+Plus de 200 kg jusqu'à 500 kg
 Plus de 500 kg jusqu'à 1000 kg
 
+45
 60
 
 8.4.4.7
@@ -6328,10 +6515,6 @@ des frais
 9.
 
 Travail au noir
-
-4
-
-154.21-A2E
 
 9.1
 
@@ -6354,6 +6537,18 @@ Taxes touristiques
 
 Examen préalable facultatif des règlements afférents aux taxes de séjour et à celles de
 promotion du tourisme
+
+35
+60
+90
+120
+
+0,8
+1
+
+40
+20
+40
 
 selon le
 temps requis
@@ -6497,47 +6692,131 @@ selon les charges
 
 1
 
+154.21-A2G
+
+Annexe 2G: Emoluments du Laboratoire cantonal (LC)
+(état au 01.01.2020)
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
+4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
+par l'article 8 de la partie générale.
+Points
+Contrôles en application de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (loi sur la protection de l'environnement, LPE)1 et contestations relevant de la législation
+1.1 fédérale sur les produits chimiques et de l'ordonnance fédérale du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie
+navigable (ordonnance sur les conseillers à la sécurité, OCS)2
+Les émoluments perçus pour le contrôle des denrées alimentaires sont régis par la législation
+1.2
+fédérale sur les denrées alimentaires.
+
+1
+2
+
+RS 814.01
+RS 741.622
+
+selon le
+temps requis
+
+1
+
+154.21-A2H
+
+Annexe 2H: Emoluments de l'Office de l’environnement et de l’énergie
+(OEE)
+(état au 01.01.2020)
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
+régis par l'article 8 de la partie générale.
+
+1.1
+
+Contrôles de réception, contrôles de fonctionnement et contrôles périodiques
+
+1.2
+
+Rapports techniques, prises de position et expertises
+
+1.3
+
+Décisions d'assainissement
+
+1.4
+
+Mesures sur des installations stationnaires
+
+1.4.1
+
+Exécution de la mesure
+
+1.4.2
+1.4.3
+1.4.4
+
+1.6.4
+
+Utilisation d'appareils de mesures, en supplément par appareil et par utilisation
+Appréciation d'une installation soumise à une obligation de mesure
+Réalisation de mesures sur des groupes électrogènes de secours jusqu’à 800 kW
+Installations de combustion alimentées à huile de chauffage « extra légère » ou au
+gaz jusqu’à 1 MW
+Gestion (formulaires, évaluations) des installations de combustion d'une puissance
+calorifique ne dépassant pas un mégawatt alimentées à l'huile «extra-légère» ou
+au gaz, par contrôle de combustion
+Installations de combustion alimentées au bois ne dépassant pas 70 kW
+Gestion (formulaires, évaluations) des installations de combustion alimentées au
+bois et d'une puissance calorifique ne dépassant pas 70 kW, par contrôle de combustion
+Mesure périodique des installations de combustion alimentées manuellement au
+bois ne dépassant pas 70 kW et soumises à l’obligation de mesure
+Mesure périodique des installations de combustion alimentées automatiquement
+au bois ne dépassant pas 70 kW et soumises à l’obligation de mesure
+Mesure supplémentaire des émissions de poussières
+
+1.6.5
+
+Mesure liée à une plainte
+
+1.5
+1.5.1
+1.6
+1.6.1
+1.6.2
+1.6.3
+
+Points
+selon le temps requis
+selon le temps requis
+selon le temps requis
+selon le temps requis
+100 à 500
+50 à 250
+350 à 750
+
+16
+
+16
+260
+240
+35
+selon le temps requis
+
+1
+
 154.21-A3
 
-Annexe 3: Emoluments de la Direction de la santé publique et de la
-prévoyance sociale
-(état au 01.01.2019)
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
+Annexe 3: Emoluments de la Direction de la santé, des affaires sociales et
+de l’intégration
+(état au 01.01.2020)
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
+4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
+par l'article 8 de la partie générale.
 Points
 1.
 1.1
 1.2
 1.3
-1.4
-2.
-2.1
-2.1.1
-et
-2.1.2
-2.2
-2.3
-2.4
-2.5
-2.6
-2.7
-2.8
-2.9
-3.
-3.1
-3.2
-3.3
-3.4
-3.4.1
-3.5
-3.6
-3.6.1
-3.6.2
-3.7
 
-Office des personnes âgées et handicapées
+Office des personnes âgées et des personnes handicapées
 Autorisation d'exercer des professions des soins infirmiers
 Autorisation d'exploiter délivrée aux foyers
 Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
@@ -6546,36 +6825,59 @@ Autorisation d'exploiter délivrée aux services d'aide et de soins à domicile
 Office du médecin cantonal
 Autorisation d'exercer
 
+1.4
+2.
+2.1
+2.1.1
+et
+...
+2.1.2
+Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
+2.2
+autorisation d'exercer
+2.3
+Autorisation de pratiquer à la charge de l'assurance-maladie obligatoire
+2.4
+Autorisation d'exploiter
+2.5
+Autorisation délivrée en matière de désinfections et de désinfestations
+Autorisation délivrée pour la prescription, la dispensation et l'administration de
+2.6
+stupéfiants entrant dans le traitement des toxicomanes
+2.7
+Etablissement de laissez-passer pour cadavres
+2.8
+Déliement du secret professionnel
+2.9
+Mesures de surveillance applicables aux activités non soumises à autorisation
+3.
+Office du pharmacien cantonal
+3.1
+Autorisation d'exercer
+Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
+3.2
+autorisation d'exercer
+3.3
+Autorisation d'exploiter
+3.4
+Autorisation délivrée dans le domaine des médicaments
+Contrôle des médicaments annoncés et fabriqués selon une formule propre, par
+3.4.1
+médicament
+3.5
+…
+3.6
+Autorisation délivrée dans le domaine des stupéfiants
+3.6.1 Carnet à souches pour la prescription de stupéfiants, par pièce
+3.6.2 Carnet à souches pour la prescription de stupéfiants, par envoi
+3.7
+Inspections
+
 300 à 700
 200 à 2000
 50 à 200
 300 à 600
 300 à 1000
-
-...
-Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
-autorisation d'exercer
-Autorisation de pratiquer à la charge de l'assurance-maladie obligatoire
-Autorisation d'exploiter
-Autorisation délivrée en matière de désinfections et de désinfestations
-Autorisation délivrée pour la prescription, la dispensation et l'administration de
-stupéfiants entrant dans le traitement des toxicomanes
-Etablissement de laissez-passer pour cadavres
-Déliement du secret professionnel
-Mesures de surveillance applicables aux activités non soumises à autorisation
-Office du pharmacien cantonal
-Autorisation d'exercer
-Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
-autorisation d'exercer
-Autorisation d'exploiter
-Autorisation délivrée dans le domaine des médicaments
-Contrôle des médicaments annoncés et fabriqués selon une formule propre, par
-médicament
-…
-Autorisation délivrée dans le domaine des stupéfiants
-Carnet à souches pour la prescription de stupéfiants, par pièce
-Carnet à souches pour la prescription de stupéfiants, par envoi
-Inspections
 
 50 à 200
 200 à 600
@@ -6599,114 +6901,88 @@ gratuit
 
 154.21-A3
 Points
-
-3.7.1
-
-3.7.2
-3.7.3
-4.
-4.1
-4.2
-5.
-5.1
-5.2
-5.3
-
-5.4
-5.5
-5.6
-6.
-6.1
-
-6.2
-
-6.3
-6.4
-6.5
-6.5.1
-à
-6.5.6
-
-1
-2
-3
-4
-
-Inspections ordinaires
+3.7.1 Inspections ordinaires
 a Pharmacies publiques
+300 à 700
 b Pharmacies d'hôpitaux et entreprises de stockage de sang
+selon le temps requis
 c Pharmacies privées
+300 à 500
 d Drogueries
-Inspections extraordinaires
-Analyse des échantillons contestés conformément à l’article 65, alinéa 4 de
-l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le
-1
-secteur sanitaire (ordonnance sur la santé publique, OSP) , forfait
+200 à 500
+3.7.2 Inspections extraordinaires
+selon le temps requis
+Analyse des échantillons contestés conformément à l’article 65, alinéa 4 de l’or3.7.3 donnance du 24 octobre 2001 sur les activités professionnelles dans le secteur
+200
+sanitaire (ordonnance sur la santé publique, OSP)1, forfait
+4.
 Office des hôpitaux
 Autorisation d'exploiter délivrée aux fournisseurs de soins hospitaliers et aux
+4.1
+300 à 3000
 fournisseurs de prestations de sauvetage
 Autorisation délivrée aux ménages privés prenant en charge et soignant des
+4.2
+100 à 300
 toxicomanes
-Office des affaires sociales
+5.
+Office de l'intégration et de l'action sociale
+5.1
 Autorisation d'exploiter délivrée aux foyers
+200 à 2000
+5.2
 …
-Renseignements fournis aux autorités sociales, aux institutions sociales publiques et privées et aux particuliers dans les domaines relevant de la législation
+Renseignements fournis aux autorités sociales, aux institutions sociales pu5.3
+bliques et privées et aux particuliers dans les domaines relevant de la législation
+gratuit
 sur l'aide sociale
-Procédures en vue de l’octroi de l'aide à plus long terme, de l’indemnisation et de
+Procédures en vue de l’octroi de l'aide à plus long terme, de l’indemnisation et
+de
+5.4
+gratuit
 la réparation morale au sens de l'article 30, alinéa 1 de la loi fédérale du 23 mars
 2007 sur l'aide aux victimes d'infractions (LAVI)2
 Décompte des dépenses de l'aide sociale admises à la compensation des
+5.5
+gratuit
 charges
+5.6
 Admission des frais de traitement à la compensation des charges
-Laboratoire cantonal
-Contrôles en application de la loi fédérale du 7 octobre 1983 sur la protection de
-l'environnement (loi sur la protection de l'environnement, LPE) 3 et contestations
-relevant de la législation fédérale sur les produits chimiques et de l'ordonnance
-du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable (ordonnance sur les
-conseillers à la sécurité, OCS)4
-Les émoluments perçus pour le contrôle des denrées alimentaires sont régis par
-la législation fédérale sur les denrées alimentaires.
-...
+gratuit
+6.
 …
+6.1
+6.2
+…
+6.3
+….
+6.4
 ...
+6.5
+…
+6.5.1
+à
+...
+6.5.6
+6.6 à
+...
+6.6.3
+6.7
+...
+6.7.1 ...
+6.7.2 ...
+6.7.3 ...
+6.7.4 ...
+
+1
+2
 
 RSB 811.111
 RS 312.5
-RS 814.01
-RS 741.622
-
-300 à 700
-selon le temps requis
-300 à 500
-200 à 500
-selon le temps requis
-200
-
-300 à 3000
-100 à 300
-
-200 à 2000
-
-gratuit
-
-gratuit
-gratuit
-gratuit
-
-selon le temps requis
 
 3
 
 154.21-A3
-Points
-
-6.6 à
-6.6.3
-6.7
-6.7.1
-6.7.2
-6.7.3
-6.7.4
 7.
 7.1
 8.
@@ -6724,29 +7000,28 @@ Points
 1
 2
 
-...
-...
-...
-...
-...
-...
+Points
 Office juridique
 Attestation d'entrée en force délivrée aux particuliers prenant des décisions dans
+gratuit
 l'exécution des tâches cantonales qui leur sont confiées
 Divers
 Corapports et expertises du Collège de santé ou des commissions spécialisées
-Autorisations, contrôles et autres mesures prises dans le domaine de la protection de l'environnement
-Corapports et expertises dans le domaine de la protection de l'environnement
-Autorisations, mesures de contrôle et autres dispositions de la Commission
-cantonale d'éthique de la recherche
-Autorisation pour la mise sur pied de prestations relevant de l'aide sociale institu1
-tionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc])
+100 à 10’000
+…
+…
+Autorisations, mesures de contrôle et autres dispositions de la Commission can200 à 10’000
+tonale d'éthique de la recherche
+Autorisation pour la mise sur pied de prestations relevant de l'aide sociale instigratuit
+tutionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc])1
 Dispositions communes
-Reconnaissance d'autorisations extracantonales d'exercer la profession selon les
-dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI) 2
-Les émoluments perçus pour le renouvellement ou la modification d'autorisations
-se situent dans les mêmes limites que celles de leur octroi.
+Reconnaissance d'autorisations extracantonales d'exercer la profession selon
+les dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur
+gratuit
+(LMI)2
+Les émoluments perçus pour le renouvellement ou la modification d'autorisations se situent dans les mêmes limites que celles de leur octroi.
 Révocation et retrait d'autorisations
+selon le temps requis
 Les émoluments perçus pour les inspections prescrites par la législation spéciale
 sont à la charge de la personne ou de l'établissement inspecté. Ils sont fonction
 du temps et du travail investis et peuvent être forfaitaires.
@@ -6754,30 +7029,17 @@ du temps et du travail investis et peuvent être forfaitaires.
 RSB 860.1
 RS 943.02
 
-gratuit
-
-100 à 10’000
-50 à 1000
-100 à 10’000
-200 à 10’000
-gratuit
-
-gratuit
-
-selon le temps requis
-
 1
 
 154.21-A4A
 
-Annexe 4A: Emoluments de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques (à l'exception des bureaux du
-registre foncier)
-(état au 01.01.2019)
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
+Annexe 4A: Emoluments de la Direction de l’intérieur et de la justice (à
+l'exception des bureaux du registre foncier)
+(état au 01.01.2020)
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
+4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
+par l'article 8 de la partie générale.
 Points
 1.
 
@@ -6789,51 +7051,49 @@ Points
 2.5
 2.6
 2.7
-
 2.8
-
 2.9
 2.10
 2.11
 2.12
 2.13
+2.14
 
 1
 2
 3
+4
 
 Dispositions générales
-Aucun émolument n'est prélevé pour l'examen préalable de règlements et
-de plans communaux et régionaux qui doivent obligatoirement être approuvés.
-Emoluments de l'Office des affaires communales et de l'organisation
-du territoire
+Aucun émolument n'est prélevé pour l'examen préalable de règlements et de
+plans communaux et régionaux qui doivent obligatoirement être approuvés.
+Emoluments de l'Office des affaires communales et de l'organisation du
+territoire
 Octroi d'une autorisation de déroger aux dispositions relatives aux finances
-Autorisation du changement de l’affectation de libéralités de tiers (fondation
-dépendante)
+Autorisation du changement de l’affectation de libéralités de tiers (fondation dépendante)
 Octroi d'une dérogation au taux de dépréciation minimal
-Préparation de l'arrêté du Conseil-exécutif fixant un budget communal (art.
-76 LCo1
-Examen préalable d'un acte législatif communal effectué à la demande de
-la commune (art. 55, al. 2 LCo)
-Prestations de service fournies à la demande de la commune, telles que
-collaboration aux opérations de remises de pouvoirs ou aux évaluations
-des postes de travail
-Traitement d'oppositions téméraires (art. 61, al. 5 LC2) dans le cadre de
-procédures relatives aux plans d'affectation
-Lorsque le temps employé pour une décision rendue au sujet d'une zone
-communale ou régionale réservée est particulièrement élevé, notamment
-en cas de traitement et d'admission d'oppositions nombreuses et complexes
-Prolongation de la durée de validité d'une zone communale ou régionale
-réservée
+Préparation de l'arrêté du Conseil-exécutif fixant un budget communal (art. 76
+LCo1
+Examen préalable d'un acte législatif communal effectué à la demande de la
+commune (art. 55, al. 2 LCo)
+Prestations de service fournies à la demande de la commune, telles que collaboration aux opérations de remises de pouvoirs ou aux évaluations des postes
+de travail
+Traitement d'oppositions téméraires (art. 61, al. 5 LC2) dans le cadre de procédures relatives aux plans d'affectation
+Lorsque le temps employé pour une décision rendue au sujet d'une zone communale ou régionale réservée est particulièrement élevé, notamment en cas de
+traitement et d'admission d'oppositions nombreuses et complexes
+Prolongation de la durée de validité d'une zone communale ou régionale réservée
 Autorisation de construire sur une zone cantonale réservée
 Exécution par substitution en matière de droit de l'aménagement
 Octroi anticipé du permis de construire (art. 37, lit. c LC)
-Autorisation de commencer à construire de façon anticipée (art. 39, al. 3
-DPC3)
+Autorisation de commencer à construire de façon anticipée (art. 39, al. 3 DPC 3)
+Prise de position ou décision sur la conformité à l'affectation de la zone agricole
+et octroi d'une dérogation au sens des articles 24 ss et 37a de la loi fédérale sur
+l'aménagement du territoire4
 
 RSB 170.11
 RSB 721.0
 RSB 725.1
+RS 700
 
 400
 100 à 2000
@@ -6842,21 +7102,18 @@ selon le temps requis
 selon le temps requis
 selon le temps requis
 200 à 2000
-
 400 à 4000
-
 200 à 2000
 400
 selon le temps requis
 300
 300
+50 à 1000
 
 2
 
 154.21-A4A
 Points
-
-2.14
 2.15
 2.16
 2.17
@@ -6866,68 +7123,64 @@ Points
 2.21
 2.22
 
-Prise de position ou décision sur la conformité à l'affectation de la zone
-agricole et octroi d'une dérogation au sens des articles 24 ss et 37a de la
-1
-loi fédérale sur l'aménagement du territoire
-Rapports techniques et prises de position en matière de police des constructions dans les procédures d'octroi du permis de construire
-Octroi de dérogation à l'une ou l'autre des prescriptions au sens de l'article
-2
-6, alinéa 3 LRLR
-Autorisation de construire sur la zone de protection des rives au sens de
-l'article 5, alinéa 3 LRLR et sur la bande de terrain interdite à la construction au sens de l'article 8, alinéa 2 LRLR
-Décisions au sens de l'article 31, alinéa 2 de l'ordonnance fédérale sur la
-3
-protection contre le bruit
-Attribution de degrés de sensibilité dans des cas particuliers pour des
-installations fixes
-Décisions d'assainissement au sens de la loi fédérale sur la protection de
-l'environnement4
-Traitement de demandes préalables ainsi que d’affaires par la Commission
-cantonale de protection des sites et du paysage
-Traitement des demandes de permis de construire (dans la procédure
-5
-coordonnée selon l'art. 88, al. 6 LC )
+Rapports techniques et prises de position en matière de police des constructions
+dans les procédures d'octroi du permis de construire
+Octroi de dérogation à l'une ou l'autre des prescriptions au sens de l'article 6,
+alinéa 3 LRLR1
+Autorisation de construire sur la zone de protection des rives au sens de l'article
+5, alinéa 3 LRLR et sur la bande de terrain interdite à la construction au sens de
+l'article 8, alinéa 2 LRLR
+Décisions au sens de l'article 31, alinéa 2 de l'ordonnance fédérale sur la protection contre le bruit2
+Attribution de degrés de sensibilité dans des cas particuliers pour des installations fixes
+Décisions d'assainissement au sens de la loi fédérale sur la protection de l'environnement3
+Traitement de demandes préalables ainsi que d’affaires par la Commission cantonale de protection des sites et du paysage
+Traitement des demandes de permis de construire (dans la procédure coordonnée selon l'art. 88, al. 6 LC4)
 – demandes de permis de construire ordinaires
 – demandes de permis de construire générales
 – demandes de permis de construire ordinaires (projet d'exécution), consécutives à l'octroi d'un permis général
-Pour le traitement des oppositions non réglées, il convient de facturer en
-plus un émolument calculé en fonction du temps requis.
+Pour le traitement des oppositions non réglées, il convient de facturer en plus un
+émolument calculé en fonction du temps requis.
 
 2.23
-
-Reproduction de vues aériennes, de cartes, de plans de zones informatisés
-et autres (lorsque le format est supérieur à A3)
-
-2.24
-
-Prestations de l'atelier de l'OACOT pour des tiers (à l'extérieur de la JCE)
-
-2.25
 3.
-
-Attribution d'un crédit de trajets
-Emoluments de l'Office des mineurs
-Décisions en matière de placement d'enfants pour autant qu'il n'y ait pas
-d'exonération de frais
-Décisions en matière d'adoption
-
 3.1
 3.2
+3.3
+3.4
+4.
+4.1 à
+4.1.19
+4.2
+4.2.1
+4.3 à
+4.3.11
+4.4
 
 1
 2
 3
 4
-5
 
-RS 700
+Reproduction de vues aériennes, de cartes, de plans de zones informatisés et
+autres (lorsque le format est supérieur à A3)
+Emoluments de l'Office des mineurs
+Décisions en matière de placement d'enfants pour autant qu'il n'y ait pas d'exonération de frais
+Décisions en matière d'adoption
+Décisions dispensant du consentement d'un des parents naturels pour procéder
+à une adoption (dans la mesure où ces frais ne sont pas versés au fond)
+Décisions en matière de placement d'enfants en vue d'adoptions
+Emoluments de l'Office des assurances sociales
+...
+...
+...
+...
+Assurance-maladie
+
 RSB 704.01
 RS 814.41
 RS 814.01
 RSB 721.0
 
-50 à 1000
 selon le temps requis
 400
 400
@@ -6936,72 +7189,84 @@ selon le temps requis
 selon le temps requis
 250 à 2500
 
-selon le temps
-requis, au moins
-1000
-selon le temps
-requis, au moins 700
-selon le temps
-requis, au moins 500
+selon le temps requis, au moins 1000
+selon le temps requis, au moins 700
+selon le temps requis, au moins 500
 
-selon le temps
-requis, 100 au
-minimum
-selon le temps
-requis, 100 au
-minimum
-400
+selon le temps requis, 100 au minimum
 
 100 à 600
 350 à 800
+350 à 500
+300 à 500
 
 3
 
 154.21-A4A
-Points
-
-Décisions dispensant du consentement d'un des parents naturels pour
-3.3
-procéder à une adoption (dans la mesure où ces frais ne sont pas versés
-au fond)
-3.4
-Décisions en matière de placement d'enfants en vue d'adoptions
-4.
-Emoluments de l'Office des assurances sociales
-4.1 à 4.1.19 ...
-4.2
-...
-4.2.1
-...
-4.3 à 4.3.11 ...
-4.4
-Assurance-maladie
 4.4.1
-Affiliation d'office à une caisse-maladie
 4.4.2
-Suppression de l'affiliation d'office
 4.4.3
-Exemption de l'obligation de s'assurer
 4.4.4
-Assujettissement à l'obligation de s'assurer
-Les ayants droit à la réduction des primes sont exonérés des émoluments
 4.4.5
-figurant sous chiffres 4.4.1 à 4.4.4.
-Compensation des charges entre les caisses de compensation pour alloca4.5
-tions familiales
+4.5
 4.5.1
+4.5.2
+5.
+5.1
+5.2
+5.3
+
+5.4
+5.5
+
+Affiliation d'office à une caisse-maladie
+Suppression de l'affiliation d'office
+Exemption de l'obligation de s'assurer
+Assujettissement à l'obligation de s'assurer
+Les ayants droit à la réduction des primes sont exonérés des émoluments figurant sous chiffres 4.4.1 à 4.4.4.
+Compensation des charges entre les caisses de compensation pour allocations
+familiales
 Rappel concernant l’annonce des chiffres au sens de l’article 16f LCAFam 1
 Décision en matière de part des charges au sens de l’article 16d, alinéa 2
-4.5.2
 LCAFam
+Emoluments de l'Office de l'information géographique
+…
+…
+Données géographiques sous forme numérique (frais de préparation)
+a premier fichier de données, par commande
+b tout fichier supplémentaire de la même commande
+Données géographiques sous forme graphique
+Traitement plus frais de matériel (papier, film, etc.)
+Accès à l’infrastructure cantonale des données géographiques
+a exigences supplémentaires posées à l’infrastructure technique
+b mise en place et entretien de l’accès aux niveaux d’autorisation B et C
+c prestations spécifiques aux clients
+
+5.6
+5.6.1
 
 1
+2
+
+Accès par des outils informatiques à des systèmes d'information sur les données relatives aux immeubles
+Système d'information sur les données relatives aux immeubles GRUDIS, par
+année civile
+a Banques, caisses de pension et assurances
+La base de calcul de l'émolument est le volume hypothécaire dans le canton de
+Berne, autrement dit toutes les créances qui sont couvertes par des immeubles
+sis dans le canton de Berne. Les créances hypothécaires englobent les investissements hypothécaires et les avances fermes contre couverture hypothécaire.
+Est déterminant le volume hypothécaire au 31 décembre de l'année précédente.
+b Assurance immobilière
+c Communes
+La base de calcul est le nombre de membres (P) de la commune au 31 décembre de l'année précédente. Pour les communes municipales, P correspond
+à la population résidente moyenne au sens de l'article 7 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges
+(LPFC)2
+L'émolument est au plus de
 
 RSB 832.71
+RSB 631.1
 
-350 à 500
-300 à 500
-
+Points
 100
 100
 100
@@ -7009,6 +7274,139 @@ RSB 832.71
 
 25
 60
+
+135
+60
+selon le temps requis
+
+selon le temps requis
+et le surcoût d’exploitation
+
+0,01 pour mille du volume hypothécaire
+5000
+
+150 + P * 0.30
+
+10’000
+
+4
+
+154.21-A4A
+Points
+
+5.6.2
+
+5.7
+5.8
+
+L'accès est gratuit pour les syndicats de communes dans la mesure où toutes
+les communes affiliées disposent d'un accès payant à GRUDIS. Si certaines
+communes ne disposent pas d'un tel accès, le syndicat de communes doit s'acquitter de leurs émoluments.
+d Géomètres conservateurs et géomètres conservatrices
+La base de calcul est la somme du nombre d'habitants et d'habitantes (P) au 31
+décembre de l'année précédente de toutes les communes dont la mensuration
+officielle est exécutée par le géomètre conservateur ou la géomètre conservatrice. P correspond à la population résidente moyenne au sens de l'article 7
+LPFC.
+e Notaires inscrits au registre des notaires du canton de Berne
+f Centrales d'approvisionnement et centres d'élimination des déchets
+La base de calcul est le nombre de personnes approvisionnées (P).
+L'émolument se calcule selon la formule suivante:
+36 *√P
+Sont déterminantes les conditions au 31 décembre de l'année précédente pour
+le nombre de personnes approvisionnées.
+L'émolument est au moins de
+L'émolument est au plus de
+Lorsqu'il n'est pas possible de déterminer le nombre de personnes approvisionnées, l'émolument est de
+g Caisse de compensation du canton de Berne
+h Autorités de la Confédération
+Système d'information sur les données relatives aux immeubles eGRIS (Terravis)
+a Banques, caisses de pension et assurances
+Extrait électronique de données du registre foncier, communication et conduite
+des transactions par voie électronique. En cas d'utilisation d'eGRIS (Terravis) et
+de GRUDIS, un seul émolument est perçu.
+b Personnes appelées à authentifier
+Extrait électronique de données du registre foncier, communication et conduite
+des transactions par voie électronique. En cas d'utilisation d'eGRIS (Terravis) et
+de GRUDIS, un seul émolument est perçu
+Extrait électronique de données du registre foncier sans communication et conduite des transactions par voie électronique: émolument par extrait téléchargé,
+de
+c Avocats et avocates
+Extrait électronique de données du registre foncier sans communication et conduite des transactions par voie électronique: émolument par extrait téléchargé,
+de
+d Autorités de la Confédération
+Extrait électronique de données du registre foncier sans communication et conduite des transactions par voie électronique: émolument par extrait téléchargé,
+de
+En cas d'utilisation d'eGRIS (Terravis) et de GRUDIS, un seul émolument est
+perçu.
+Documents imprimés au préalable
+Travaux spéciaux
+
+P * 0.065
+
+1500
+
+5000
+25’000
+5000
+gratuit
+3000
+
+0,01 pour mille du volume hypothécaire
+
+1500
+
+8
+
+8
+
+8
+3000
+40 à 200
+
+5
+
+154.21-A4A
+
+Frais de traitement
+5.9
+
+Marchés publics
+a émolument de base
+b préparation des documents d'appel d'offres
+
+5.10
+
+Domaine des contrats d'entreprise
+a émolument de base
+b frais de traitement
+
+5.11
+
+5.12
+
+Divers
+a port et emballage
+b express et télécopie
+c location d'instruments techniques
+d remise de données en petites quantités
+Cadastre RDPPF
+a extrait simple, par immeuble
+b certification conforme lors de la production d'un extrait
+
+Points
+selon le du temps requis
+500 à 2500
+jusqu'à 2 pour cent
+du prix d'adjudication
+500 à 2500
+jusqu'à 4 pour mille
+de la somme du décompte
+5 à 25
+5 à 25
+50 à 250 par jour
+10 à 50
+50
+10
 
 1
 
@@ -7388,9 +7786,9 @@ RSB 215.326.2
 
 154.21-A5A
 
-Annexe 5A: Émoluments de la Direction de la police et des affaires
-militaires (sans l'OCRN et la Police cantonale)
-(état au 01.01.2018)
+Annexe 5A: Émoluments de la Direction de la sécurité (sans l'OCRN et la
+Police cantonale)
+(état au 01.01.2020)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -7411,11 +7809,11 @@ Points
 Secrétariat général
 ...
 ...
-Office de la population et des migrations
+Office de la population
 Service de l'état civil et des naturalisations
 Naturalisations
 Admission de personnes suisses au droit de cité cantonal, par demande (art. 8,
-al. 2 LDC 1)
+al. 2 LDC1)
 Examen et enregistrement de la décision communale d'admission au droit de
 cité de personnes déjà titulaires du droit de cité cantonal, par demande (art. 8,
 al. 1 LDC)
@@ -7427,7 +7825,7 @@ couples étrangers mariés ou liés par un partenariat enregistré, avec ou sans
 enfants mineurs, par demande (art. 16 LDC)
 Octroi du droit de cité cantonal et de la nationalité suisse qui en découle à des
 personnes étrangères mineures naturalisées sans leurs parents (art. 16 LDC)
-Annulation de la naturalisation ordinaire (art. 36, al. 3 LN 2)
+Annulation de la naturalisation ordinaire (art. 36, al. 3 LN2)
 Libération de la nationalité suisse, par demande (art. 37, al. 1 LN)
 Libération d'un droit de cité communal, par demande (art. 23, al. 1 LDC)
 Procédure de constatation de la nationalité suisse, par demande (art. 44 LN)
@@ -7440,8 +7838,8 @@ Rejet d'une demande de naturalisation
 
 Suspension ou disjonction d'une demande de naturalisation
 Refus d'entrer en matière sur une demande de naturalisation ou radiation du
-rôle d'une procédure de naturalisation
-État civil
+rôle d'une procédure de naturalisation pour une demande déposée par une
+personne étrangère avec ou sans enfants mineurs
 
 3.1.1.1
 3.1.1.2
@@ -7452,7 +7850,6 @@ rôle d'une procédure de naturalisation
 3.1.1.5
 
 3.1.1.12
-3.1.2
 
 1
 2
@@ -7476,12 +7873,17 @@ les
 chiffres 3.1.1.1
 à 3.1.1.5
 gratuit
-240
+240 à 1000
 
 2
 
 154.21-A5A
+Points
 
+3.1.1.13
+
+3.1.1.14
+3.1.2
 3.1.2.1
 3.1.2.2
 
@@ -7506,26 +7908,28 @@ gratuit
 5.3.1
 5.3.2 à 5.3.4
 5.3.5
-5.3.6
-5.4
-5.4.1
-5.4.2
 
 1
 2
 3
 4
 
-1
-
-Traitement d'une requête en changement de nom (art. 30, al. 1 CC )
-Communication de données personnelles aux autorités de la commune d'origine (art. 49a, al. 2 OEC 2 et art. 16, al. 1 OCEC 3)
+Refus d'entrer en matière sur une demande de naturalisation ou radiation du
+rôle d'une procédure de naturalisation pour une demande déposée par des
+personnes étrangères mariées ou en partenariat enregistré, avec ou sans
+enfants mineurs
+Refus d'entrer en matière sur une demande de naturalisation ou radiation du
+rôle d'une procédure de naturalisation pour une demande déposée par une
+personne étrangère mineure naturalisée sans ses parents
+État civil
+Traitement d'une requête en changement de nom (art. 30, al. 1 CC 1)
+Communication de données personnelles aux autorités de la commune d'origine (art. 49a OEC2 et art. 16, al. 1 OCEC3)
 a sur demande, dans un cas particulier
 b communication systématique d'événements, par événement
 c liste d'effectifs, par liste
 Traitement de demandes relatives au droit de cité suite à une fusion de communes, par demande (art. 3, al. 2 et 31, al. 1 LDC)
 Les autres émoluments du service de l'état civil sont régis par l'ordonnance
-fédérale sur les émoluments en matière d'état civil (OEEC 4)
+fédérale sur les émoluments en matière d'état civil (OEEC4)
 Service des documents d'identité
 Apposition d'un certificat de conformité sur une copie de document d'identité
 (art. 15 OiLDI)
@@ -7543,22 +7947,22 @@ jusqu'à 100 places
 «Instructions techniques abris privés spéciaux, ITAS 1982», par abri
 ...
 ...
-Réception d'abris construits et équipés, conformément aux «Instructions techniques pour la construction d'abris privés, ITAP 1984»
+Réception d'abris construits et équipés, conformément aux «Instructions
+techniques pour la construction d'abris privés, ITAP 1984»
 Par abri, pour des abris contenant:
 jusqu'à 100 places
 ...
 101 places et plus
-...
-Réception d'abris construits et équipés, conformément aux «Instructions techniques pour abris spéciaux, ITAS 1982», par abri
-...
-...
 
 RS 210
 RS 211.112.2
 RSB 212.121
 RS 172.042.110
 
-Points
+240 à 1500
+
+240 à 500
+
 100 à 1000
 
 gratuit
@@ -7577,13 +7981,15 @@ gratuit
 120
 250
 
-800
-
 3
 
 154.21-A5A
 Points
 
+5.3.6
+5.4
+5.4.1
+5.4.2
 5.5
 
 5.6
@@ -7596,6 +8002,11 @@ Points
 5.11
 5.12
 
+...
+Réception d'abris construits et équipés, conformément aux «Instructions
+techniques pour abris spéciaux, ITAS 1982», par abri
+...
+...
 Pour les modifications de projet intervenues après coup ou les demandes de
 modification d'abris existants, soit pour des demandes de réception exceptionnelles, les tarifs des chiffres 5.1 à 5.4 peuvent être augmentés jusqu'à concurrence du double de ces montants.
 Examen des demandes de libération de l'obligation de construire des abris, par
@@ -7603,13 +8014,17 @@ demande
 Examen des demandes de désaffectation d'abris, par demande
 Étude de demandes d'adaptation d'abri, par demande
 Il n'est pas perçu d'émoluments pour des constructions de protection civile
-faisant l'objet de demandes émanant de la Confédération, du canton, de communes, d'Églises nationales, de fondations et de homes privés dont la participation des collectivités publiques est majoritaire ainsi que lorsqu'il s'agit de
-mesures volontaires.
+faisant l'objet de demandes émanant de la Confédération, du canton, de
+communes, d'Églises nationales, de fondations et de homes privés dont la
+participation des collectivités publiques est majoritaire ainsi que lorsqu'il s'agit
+de mesures volontaires.
 Réception et autorisation d'exploiter, contrôle, fermeture, fermeture partielle et
 suppression d'installations de tir sportif permanentes, par installation
 Autorisation d'exploiter pour installations de tir sportif non permanentes, par
 installation
 Traitement de contrôles de plausibilité, à partir du troisième contrôle par organisation de protection civile et par année, par prise de position
+
+800
 
 180
 210
@@ -7625,7 +8040,7 @@ Traitement de contrôles de plausibilité, à partir du troisième contrôle par
 
 Annexe 5B: Emoluments de l'Office de la circulation routière et de la
 navigation (OCRN)
-(état au 01.06.2018)
+(état au 01.01.2020)
 Les émoluments suivants sont exprimés en francs.
 CHF
 1.
@@ -7668,23 +8083,22 @@ Examens et courses de contrôle pour toutes les catégories
 1.8.2
 1.8.3
 
-1.8.4
-1.8.5
-1.8.6
+1
 
 Autres examens pratiques de conduite de véhicules ou de bateaux ne
 figurant pas dans le présent tarif
 Examens théoriques de conduite de véhicules et de bateaux
 a Examen en groupe
 b Examen individuel
-c…
+c Examen individuel conformément à l'ordonnance réglant l'admission des
+chauffeurs (OACP)1
 Examen d'aptitude à la conduite
 Examen d'aptitude psychologique à circuler dans le trafic, effectué par le
 personnel de l'Office de la circulation routière et de la navigation
 Examen d'aptitude physique à la conduite pour personnes handicapées
 Entretien de conseil préalable à l'examen formel de l'aptitude et des
-qualifications nécessaires à la conduite (notamment par le biais d'une
-course de contrôle)
+qualifications nécessaires à la conduite (notamment par le biais d'une course
+de contrôle)
 ...
 Expertises de véhicules
 Voitures automobiles légères (expertise complète, expertise partielle)
@@ -7692,11 +8106,8 @@ Voitures automobiles lourdes (expertise complète, expertise partielle)
 Tracteurs, chariots à moteur, monoaxes (expertise complète, expertise
 partielle)
 a véhicules agricoles
-b véhicules industriels
-Machines de travail légères (expertise complète, expertise partielle)
-Machines de travail lourdes (expertise complète, expertise partielle)
-Chariots de travail (industriels et agricoles) jusqu'à 3500 kg de poids total
-(expertise complète, expertise partielle)
+
+RS 741.521
 
 80.– à 400.–
 80.– à 400.–
@@ -7710,6 +8121,7 @@ concernée
 80.– à 400.–
 
 20.– à 100.–
+30.– à 150.–
 60.– à 300.–
 
 150.– à 750.–
@@ -7720,16 +8132,12 @@ gratuit
 120.– à 600.–
 
 60.– à 300.–
-120.– à 600.–
-120.– à 600.–
-120.– à 600.–
-60.– à 300.–
 
 2
 
-154.21-A5B
-CHF
-
+1.8.4
+1.8.5
+1.8.6
 1.8.7
 1.8.8
 1.8.9
@@ -7738,6 +8146,12 @@ CHF
 1.8.12
 1.8.13
 
+154.21-A5B
+b véhicules industriels
+Machines de travail légères (expertise complète, expertise partielle)
+Machines de travail lourdes (expertise complète, expertise partielle)
+Chariots de travail (industriels et agricoles) jusqu'à 3500 kg de poids total
+(expertise complète, expertise partielle)
 Chariots de travail (industriels et agricoles) de plus de 3500 kg de poids total
 (expertise complète, expertise partielle)
 Remorques jusqu'à 3500 kg de poids total, y compris remorques de travail
@@ -7767,9 +8181,9 @@ d'expertises) et autres inspections préalables à des expertises
 Traitement de rapports d'expertises (OEA, déclaration ou attestation de
 1.8.19
 conformité)
-Traitement ou inspection partielle à la suite d'une action de rappel lancée
+Traitement ou inspection partielle à la suite d'une action de rappel lancée par
 1.8.20
-par l'autorité fédérale compétente ou l'importateur
+l'autorité fédérale compétente ou l'importateur
 a exigeant une activité administrative minime
 b exigeant une activité administrative importante
 Traitement des rapports d'expertises asa pour les cycles et des rapports
@@ -7787,13 +8201,12 @@ et de l'équipement, mesures, inspection de contrôle, inspection partielle
 a bateaux de plaisance et de sport
 b bateaux destinés au transport professionnel de personnes et de
 marchandises
-c bateaux de construction particulière
-d mesure des émissions de bruit
-1.11.2 Contrôle administratif suite à des constats
-Traitement d'une demande en vue de passer un examen dans un autre
-1.12
-canton
 
+CHF
+120.– à 600.–
+120.– à 600.–
+120.– à 600.–
+60.– à 300.–
 120.– à 600.–
 60.– à 300.–
 120.– à 600.–
@@ -7822,21 +8235,20 @@ par personne
 
 50.– à 300.–
 150.– à 750.–
-150.– à 750.–
-100.– à 400.–
-30.– à 120.–
-20.– à 100.–
 
 3
 
 154.21-A5B
-CHF
 
-1.13
-
+c bateaux de construction particulière
+d mesure des émissions de bruit
+1.11.2 Contrôle administratif suite à des constats
+Traitement d'une demande en vue de passer un examen dans un autre
+1.12
+canton
 Désistement tardif ou non présentation à un examen, une expertise ou une
+1.13
 inspection
-
 1.13.1 Absence sans excuse
 1.13.2 Réception de l'excuse après le délai expressément notifié sur la convocation
 a expertise de véhicule, examen pratique ou théorique de conduite pour
@@ -7881,18 +8293,20 @@ l'exercice de la profession
 2.2.3 Inspection de cours de formation pratique de base des élèves motocyclistes
 2.2.4
 
+Inspection de leçons de conduite
+
 2.2.5
 
-Inspection de leçons de conduite
 Non-respect de l'obligation d'annonce et d'enregistrement dans le système
 informatique des cours de sensibilisation et de formation pratique de base
 (saisie, radiation et modification de cours, de dates, de participants et
 participantes, de responsables de cours, etc.)
-a Retard dans la saisie ou la radiation d'un cours de formation ou
-d'instruction (avant qu'il ne débute)
-b Retard dans la saisie ou la radiation de personnes participant à un cours
-de formation ou d'instruction (avant qu'il ne débute)
-c Saisie après coup d'un cours de formation ou d'instruction
+
+CHF
+150.– à 750.–
+100.– à 400.–
+30.– à 120.–
+20.– à 100.–
 
 tarif selon l'émolument
 applicable à l'examen,
@@ -7924,14 +8338,15 @@ gratuit
 300.– à 1500.– par
 inspecteur ou inspectrice
 
-30.– à 150.–
-30.– à 150.–
-30.– à 150.–
-
 4
 
 154.21-A5B
 CHF
+a Retard dans la saisie ou la radiation d'un cours de formation ou
+d'instruction (avant qu'il ne débute)
+b Retard dans la saisie ou la radiation de personnes participant à un cours
+de formation ou d'instruction (avant qu'il ne débute)
+c Saisie après coup d'un cours de formation ou d'instruction
 d Saisie après coup de participants ou participantes à un cours de formation
 ou d'instruction
 
@@ -7953,8 +8368,6 @@ ou d'instruction
 3.1.7
 3.1.8
 3.2
-3.2.1
-3.2.2
 
 Suppression ou interruption d'une inspection en raison de circonstances
 imputables à la personne concernée
@@ -7993,15 +8406,14 @@ permis de conduire au format carte de crédit
 Annexes ou compléments faits par écrit au permis de conduire au format
 carte de crédit
 Autres permis, autorisations ou attestations ne figurant pas explicitement
-dans le présent tarif pour les détenteurs et détentrices de permis de
-conduire ou les moniteurs et monitrices de conduite
+dans le présent tarif pour les détenteurs et détentrices de permis de conduire
+ou les moniteurs et monitrices de conduite
 Permis de détenteurs et détentrices de véhicules à moteur, de bateaux et de
 cyclomoteurs
-Etablissement d'une nouvelle combinaison détenteur ou détentrice,
-véhicule/bateau, plaques de contrôle ou signes distinctifs/vignette
-Etablissement d'un permis de circulation collectif pour véhicules à moteur,
-remorques ou bateaux
 
+30.– à 150.–
+30.– à 150.–
+30.– à 150.–
 30.– à 150.–
 selon l'émolument
 d'inspection de la
@@ -8023,13 +8435,13 @@ catégorie concernée
 40.– à 120.–
 30.– à 150.–
 
-20.– à 100.–
-60.– à 100.–
-
 5
 
 154.21-A5B
 CHF
+
+3.2.1
+3.2.2
 
 3.2.3
 3.2.4
@@ -8055,6 +8467,10 @@ CHF
 3.3
 3.3.1
 
+Etablissement d'une nouvelle combinaison détenteur ou détentrice,
+véhicule/bateau, plaques de contrôle ou signes distinctifs/vignette
+Etablissement d'un permis de circulation collectif pour véhicules à moteur,
+remorques ou bateaux
 Changement de la compagnie d'assurance-responsabilité civile, de la
 description du véhicule, ainsi que l'enregistrement ou l'annulation de
 conditions particulières, de décisions ou d'autorisations, prolongation de la
@@ -8099,9 +8515,9 @@ a manifestations de sport cycliste et pédestre locales et régionales et
 manifestations sportives similaires
 b manifestations de sport cycliste extra-régionales et polyathlon
 c manifestations de sport motorisé sans caractère de compétition
-d autres manifestations de sport motorisé
-e manifestations de sport nautique
-f autorisations pour le sport nautique
+
+20.– à 100.–
+60.– à 100.–
 
 20.– à 60.–
 20.– à 60.–
@@ -8130,9 +8546,6 @@ f autorisations pour le sport nautique
 70.– à 350.–
 100.– à 500.–
 100.– à 500.–
-200.– à 1000.–
-150.– à 750.–
-150.– à 750.–
 
 6
 
@@ -8147,20 +8560,23 @@ f autorisations pour le sport nautique
 3.3.6
 3.3.7
 3.4
-3.4.1
 
 154.21-A5B
+d autres manifestations de sport motorisé
+e manifestations de sport nautique
+f autorisations pour le sport nautique
 g correspondance, visites ou entretiens coûteux (surtaxe)
 h traitement accéléré de demandes déposées hors délai (surtaxe)
 Véhicules et transports spéciaux
 a autorisations jusqu'à 40 tonnes de poids total, longueur jusqu'à 25 mètres,
 largeur jusqu'à 3 mètres, hauteur jusqu'à 4 mètres, porte-à-faux avant
 jusqu'à 5 mètres, porte-à-faux arrière jusqu'à 7 mètres, jusqu'à trois courses
-ou parcours, dont la durée de validité est d'un mois au maximum
-b autorisations similaires à celles figurant sous le point a, avec une durée
-de validité d'un an au maximum
-c autorisations similaires à celles figurant sous le point a, avec une durée
-de validité de plusieurs années
+aller et retour vers un lieu de dépôt ou d'intervention déterminé, dont la
+durée de validité est d'un mois au maximum
+b autorisations similaires à celles figurant sous le point a, avec une durée de
+validité d'un an au maximum
+c autorisations similaires à celles figurant sous le point a, avec une durée de
+validité de plusieurs années
 d suppléments pour les autorisations dont les données sont supérieures à
 celles figurant sous le point a:
 1. exception relative au poids, par tranche d'une tonne
@@ -8175,17 +8591,16 @@ damage des pistes de ski, les véhicules agricoles spéciaux, les véhicules
 pour forains
 f traitement spécial des demandes ayant été présentées trop tard
 Autorisations pour les courses de nuit ou du dimanche
-a autorisations valables jusqu'à un mois et autorisations pour les courses
-d'intérêt public
+a autorisations valables jusqu'à un mois au plus et autorisations pour les
+courses d'intérêt public
 b autorisations valables durant plusieurs mois
 Autorisations pour les véhicules réservés au trafic interne d'une entreprise,
 permettant d'emprunter la voie publique sans plaques de contrôle ni permis
 de circulation
 a autorisations valables pour une année au maximum
 b autorisations valables durant plusieurs années
-c inclusion d'autres véhicules dans des autorisations pluriannuelles en
-cours de validité, les émoluments pouvant dépasser le cadre prévu à la
-lettre b
+c inclusion d'autres véhicules dans des autorisations pluriannuelles en cours
+de validité, les émoluments pouvant dépasser le cadre prévu à la lettre b
 Autres autorisations spéciales relevant du droit fédéral ou cantonal et n'étant
 pas spécifiquement mentionnées
 a exigeant une activité administrative minime
@@ -8194,11 +8609,11 @@ c exigeant une grande activité administrative
 ...
 Courses d'essai
 Plaques de contrôle et signes distinctifs
-Délivrance de plaques de contrôle ou remplacement de plaques de contrôle
-pour des véhicules à moteurs, bateaux, cyclomoteurs ou remorques
-a une seule plaque
 
 CHF
+200.– à 1000.–
+150.– à 750.–
+150.– à 750.–
 100.– à 500.–
 50.− à 250.−
 
@@ -8228,9 +8643,12 @@ CHF
 500.– à 2000.–
 200.– à 1000.–
 
-10.– à 50.–
-
 7
+
+154.21-A5B
+CHF
+
+3.4.1
 
 3.4.2
 3.4.3
@@ -8255,12 +8673,13 @@ CHF
 4.1.3
 
 4.1.4
-4.1.5
 
-154.21-A5B
+Délivrance de plaques de contrôle ou remplacement de plaques de contrôle
+pour des véhicules à moteurs, bateaux, cyclomoteurs ou remorques
+a une seule plaque
 b un jeu de plaques
-Délivrance de plaques de contrôle qui ont été déposées provisoirement,
-pour des véhicules à moteur ou des remorques
+Délivrance de plaques de contrôle qui ont été déposées provisoirement, pour
+des véhicules à moteur ou des remorques
 Prolongation d'une année de la durée de dépôt des plaques de contrôle d'un
 véhicule à moteur ou d'une remorque
 Emolument pour transfert administratif d'un numéro d'immatriculation entre
@@ -8275,7 +8694,7 @@ et que le même numéro reste associé au même véhicule.
 ...
 Traitement express des commandes de plaques de contrôle (surtaxe)
 Annulation d'une acquisition de numéro faite par Internet (art. 26a OCCR),
-pour un montant dépassant CHF 500.–
+pour un montant dépassant CHF 100.–
 Autorisation de conserver un signe distinctif pour bateau
 ...
 Autorisations pour des transformations techniques effectuées sur des
@@ -8302,11 +8721,8 @@ maladie physique ou mentale
 Interdiction de circuler avec des véhicules automobiles qui ne requièrent pas
 de permis de conduire ainsi que pour les voituriers, hormis les interdictions
 provisoires de circuler dues à une maladie physique ou mentale
-Enseignement des règles de la circulation routière
-a prescription selon l'article 40 OAC ou cours de perfectionnement pour les
-conducteurs et conductrices de véhicules à moteur
 
-CHF
+10.– à 50.–
 20.– à 100.–
 20.– à 60.–
 20.– à 60.–
@@ -8315,8 +8731,8 @@ CHF
 50.– à 250.–
 
 10.– à 50.–
-5 à 15% du montant, mais
-au moins 50.–
+5 à 15% du montant,
+mais au moins 50.–
 60.– à 200.–
 
 30.– à 150.–
@@ -8332,9 +8748,12 @@ gratuit
 
 60.– à 300.–
 
-100.– à 400.–
-
 8
+
+154.21-A5B
+CHF
+
+4.1.5
 
 4.1.6
 4.1.7
@@ -8357,11 +8776,13 @@ gratuit
 5.
 5.1
 
-154.21-A5B
+Enseignement des règles de la circulation routière
+a prescription selon l'article 40 OAC ou cours de perfectionnement pour les
+conducteurs et conductrices de véhicules à moteur
 b émolument par suite d'absence
 Traitement d'une demande de restitution d'un permis d'élève conducteur ou
-conductrice ou d'un permis de conduire retiré ou d'une demande
-d'annulation d'une interdiction de circuler ou d'une décision de refus
+conductrice ou d'un permis de conduire retiré ou d'une demande d'annulation
+d'une interdiction de circuler ou d'une décision de refus
 Autres décisions et mesures selon la LCR, l'OAC ou la LNI qui ne sont pas
 mentionnées explicitement sous le chiffre 4.1
 Mesures prononcées à l'encontre de moniteurs et monitrices de conduite
@@ -8376,8 +8797,8 @@ Traitement d'une demande de reconsidération dans la procédure
 administrative
 Décisions concernant l'exécution d'une mesure administrative
 Mesures prononcées à l'encontre de détenteurs et détentrices de véhicules
-et de bateaux, respectivement de plaques de contrôle, de signes distinctifs
-et de permis
+et de bateaux, respectivement de plaques de contrôle, de signes distinctifs et
+de permis
 Retrait de permis de circulation pour des véhicules ou bateaux et/ou des
 plaques de contrôle/signes distinctifs
 a pour les cas simples
@@ -8398,23 +8819,16 @@ Prestations relevant de l'informatique
 a personnel
 b matériel
 
-5.2.2
+5.2
+5.2.1
 
 c frais de programmation et de production pour des prestations à caractère
 unique ou périodique
 Renseignements
 Renseignements concernant les détenteurs et détentrices, transmis par
 moyens électroniques
-…
 
-5.2.3
-
-Accès aux données par procédure d'appel électronique
-
-5.2
-5.2.1
-
-CHF
+100.– à 400.–
 100.– à 400.–
 80.– à 400.–
 100.– à 500.–
@@ -8443,13 +8857,19 @@ selon l'accord contractuel
 
 0.20 à 2.– par
 renseignement
-selon convention
-contractuelle
 
 9
 
 154.21-A5B
 CHF
+
+5.2.2
+
+…
+
+5.2.3
+
+Accès aux données par procédure d'appel électronique
 
 5.2.4
 
@@ -8457,6 +8877,7 @@ Renseignements concernant les détenteurs et détentrices (avec recherches)
 a petit nombre de questions simples posées en même temps (forfait)
 b grand nombre de questions simples, ou questions complexes
 
+5.2.5
 5.3
 
 5.4
@@ -8464,6 +8885,8 @@ b grand nombre de questions simples, ou questions complexes
 
 5.6
 
+Établissement d'extraits de données issues de registres des véhicules (p. ex.
+pour une remise en circulation)
 Travaux particuliers concernant la perception des impôts de circulation et
 des émoluments
 a taxation semestrielle et par plaque de contrôle
@@ -8502,13 +8925,16 @@ Exonération et réduction de l'émolument
 Les organisations permanentes ou temporaires d'utilité publique ou de
 bienfaisance peuvent être exonérées totalement ou partiellement des
 émoluments figurant dans la présente annexe.
-Lorsque commande est passée en grand nombre pour une même
-prestation, le seuil inférieur appliqué pour la prestation peut être abaissé de
-75 pour cent au plus.
+Lorsque commande est passée en grand nombre pour une même prestation,
+le seuil inférieur appliqué pour la prestation peut être abaissé de 75 pour
+cent au plus.
 
+selon convention
+contractuelle
 20.– à 100.–
 en fonction des frais
 effectifs
+50.– à 250.–
 
 10.– à 50.–
 100.– à 500.–
@@ -8519,8 +8945,8 @@ effectifs
 
 2.– à 5.– par km
 25.– à 125.– par client ou
-cliente et en fonction de la
-distance parcourue
+cliente et en fonction de
+la distance parcourue
 10.– à 50.– par client ou
 cliente
 20.– à 100.–
@@ -8534,7 +8960,7 @@ effectifs
 154.21-A5C
 
 Annexe 5C: Emoluments de la Police cantonale (POCA)
-(état au 01.02.2015)
+(état au 01.01.2020)
 
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
@@ -8569,7 +8995,8 @@ Points
 Travail du personnel
 Instruction et travaux y relatifs avant ou après l'instruction, travail sur les
 lieux
-Constats, expertises, évaluations et enquêtes préliminaires (dans la mesure imputable), mesures spécifiques (acoustique du bruit)
+Constats, expertises, évaluations et enquêtes préliminaires (dans la
+mesure imputable), mesures spécifiques (acoustique du bruit)
 Transfert de personnes en établissement et transport de personnes pour
 les établissements
 Recherches et expertises dans des domaines spécifiques, participation à
@@ -8580,7 +9007,7 @@ Service d'ordre dépassant le service ordinaire de la police, avec service
 de piquet lors de manifestations, dans la mesure où aucune autre collectivité ne s'en charge
 Actions de recherche, par cas
 Décisions prononcées sur la base de la loi du 8 juin 1997 sur la police
-(LPol) 1 ou du concordat du 15 novembre 2007 instituant des mesures
+(LPol)1 ou du concordat du 15 novembre 2007 instituant des mesures
 contre la violence lors de manifestations sportives. 2
 Moyens, matériel et appareils
 Moyens d'engagement
@@ -8654,7 +9081,7 @@ Motocycle, par km
 Voiture, par km
 Véhicule spécial, par km
 Véhicule spécial, par heure de fonctionnement (s'il n'y a pas d'indemnisation par km)
-Camion lance-eau, avec personnel, par 24 h (sauf règlement particulier
+Camion lance-eau, avec personnel, par 24 h (sauf règlement particulier)
 Bateaux
 ...
 Bateau avec moteur hors-bord, par heure
@@ -8705,10 +9132,8 @@ Remise de carburant lors de pannes
 3.5
 
 Points
-2
-25 par m ou 35 par
-3
-m (par mois)
+25 par m2 ou 35 par
+m3 (par mois)
 frais effectifs
 
 100
@@ -8732,7 +9157,7 @@ frais effectifs
 1,5
 2,5
 100
-10’000
+10 000
 
 100
 150
@@ -8800,8 +9225,9 @@ Les installations d'alarme des édifices servant des buts purement idéels
 Emolument pour fausse alarme (sauf alarme incendie) dans le cas d'une
 installation avec ou sans raccordement direct à la police, si un engagement policier est déclenché; facturation à partir de la deuxième fausse
 alarme survenue la même année civile
-pour les installations d'alarme avec raccordement à la police ou les installations où l'alarme est transmise à la Police cantonale par une centrale
-d'alarme privée via Alarmlink
+pour les installations d'alarme avec raccordement à la police ou les
+installations où l'alarme est transmise à la Police cantonale par une
+centrale d'alarme privée via Alarmlink
 pour les installations d'alarme où l'alarme est transmise à la Police cantonale par une centrale d'alarme privée au moyen du téléphone ou par un
 autre moyen (sans utilisation du système Alarmlink)
 pour les installations d'alarme où l'alarme est directement transmise à la
@@ -8851,33 +9277,51 @@ Points
 selon le temps requis
 50
 80
-310
+130
 50
 
 4
 
-154.21-A5C
-Points
-
+5.3
+5.3.1
+5.3.2
+5.3.3
+5.4
+5.5
+5.6
+5.7
 6.
 6.1
 6.1.1
 6.1.2
 6.1.3
-
 6.2
 
+154.21-A5C
+Points
+Exécution de la législation sur les prestations de sécurité par des entreprises de sécurité privées
+Procédure de demande d'une autorisation d'exploitation (octroi ou rejet)
+500 à 1000
+Avertissement ou retrait de l'autorisation d'exploitation
+300 à 800
+Contrôle
+selon le temps requis
+Examen de la capacité à subir la détention
+selon le temps requis
+Cours sur les services de circulation
+200 à 400
+Cours sur les contrôles d'identité
+200 à 400
+Cours sur les amendes d'ordre
+200 à 400
 Divers
 Les émoluments de la présente annexe peuvent être réduits lorsque
 la perception totale de l'émolument ne respecterait manifestement pas le
-principe de proportionnalité
+principe de proportionnalité;
 l'acte administratif s'applique à une organisation permanente ou provisoire
-d'utilité publique ou de bienfaisance
-l'événement se situe dans l'intérêt culturel ou économique et plus particulièrement touristique d'un large public, sert le sport populaire ou poursuit
-des buts politiques dans le cadre de l'ordre juridique
-La POCA statue sur les demandes de réduction allant jusqu'à
-CHF 5'000.-, la Direction de la police et des affaires militaires sur les
-demandes concernant une réduction plus importante.
+d'utilité publique ou de bienfaisance.
+…
+…
 
 1
 
@@ -9007,11 +9451,11 @@ selon le temps requis
 
 154.21-A7
 
-Annexe 7: Emoluments de la Direction de l'instruction publique
-(état au 01.10.2018)
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
+Annexe 7: Emoluments de la Direction de l'instruction publique et de la
+culture
+(état au 01.01.2020)
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
 Points
 1.
@@ -9052,15 +9496,13 @@ Carte d'utilisateur annuelle
 Carte d'utilisateur annuelle pour les personnes percevant l'AVS et les personnes en formation
 Prêts individuels à des particuliers (non membres du corps enseignant)
 Rappels
-Office de l'enseignement préscolaire et obligatoire, du conseil et de
-l'orientation
+Office de l'école obligatoire et du conseil
 Autorisation d'écoles privées
 Diplôme de conseiller d'éducation - psychologue scolaire, conseillère d'éducation - psychologue scolaire
 Colloque final
 Répétition
 Examen de reconnaissance
-Office de l'enseignement secondaire du 2e degré et de la formation
-professionnelle
+Office des écoles moyennes et de la formation professionnelle
 Formations en école de culture générale
 Examen du certificat d'école de culture générale
 Examen de maturité spécialisée
@@ -9084,7 +9526,6 @@ Classes professionnelles de graphisme
 10
 2
 10 à 50
-
 de 600 à 2400
 
 300
@@ -9107,7 +9548,6 @@ de 600 à 2400
 
 154.21-A7
 Points
-
 3.7a
 3.8
 3.8.1
@@ -9130,8 +9570,7 @@ Points
 1
 
 Procédure d’admission pour les formations transitoires ; coûts pour le test
-1
-linguistique selon le CECR
+linguistique selon le CECR 1
 Filières de formation professionnelle supérieure
 Inscription
 Examen de diplôme
@@ -9177,523 +9616,259 @@ Selon le montant facturé
 
 154.21-A8
 
-Annexe 8: Emoluments de la Direction des travaux publics, des transports
-et de l'énergie
-(état au 01.01.2016)
+Annexe 8: Emoluments de la Direction des travaux publics et des
+transports
+(état au 01.01.2020)
 
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
-La détermination précise du nombre de points à l'intérieur des fourchettes indiquées incombe aux offices, qui se référeront à des critères objectifs. Les émoluments qui, constituant des cas isolés, ne figurent pas dans la liste ci-dessous,
-seront calculés en fonction des frais effectifs.
-Les émoluments des offices non mentionnés de la Direction des travaux publics, des transports et de l'énergie sont régis par la partie générale de l'ordonnance sur les émoluments.
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps requis
+sont régis par l'article 8 de la partie générale.
+Les émoluments des offices non mentionnés de la Direction des travaux publics
+et des transports sont régis par la partie générale de l'ordonnance sur les émoluments.
 Points
 1.
-2.
-2.1
-2.2
-2.3
+1.1
+1.1.1
+1.1.2
+1.1.3
+1.2
+1.2.1
 
-2.4
+1.2.2
 
-...
-Emoluments de l'Office de l'information géographique
-…
-…
-Données géographiques sous forme numérique (frais de préparation)
-a premier fichier de données, par commande
-b tout fichier supplémentaire de la même commande
-Données géographiques sous forme graphique
-Traitement plus frais de matériel (papier, film, etc.)
+1.2.3
 
-2.5
+1.2.4
+1.2.5
 
-Accès à l’infrastructure cantonale des données géographiques
-a exigences supplémentaires posées à l’infrastructure technique
-b mise en place et entretien de l’accès aux niveaux d’autorisation B et C
-c prestations spécifiques aux clients
+1.2.6
+1.2.7
+1.2.8
+1.3
+1.3.1
 
-2.6
-2.6.1
+Emoluments de l'Office des eaux et des déchets
+Dispositions générales
+Réceptions et contrôles, pour autant que l'un des chiffres ci-après ne les règlent pas
+Rapports techniques
+Examens préalables facultatifs de règlements
+Utilisation des eaux
+Octroi, renouvellement et modification importante de concessions et d'autorisations d'utilisation
+a utilisation des forces hydrauliques
+b utilisation d'eau d'usage
+Modifications peu importantes de concessions, approbation du transfert d'une
+concession et modification peu importante d'une autorisation d'utilisation
+Permis de construire au sens de l'article 18a LUE:
+pour les premiers 500'000 francs des coûts de construction: 5 pour mille de
+ces coûts
+pour les 500'000 francs suivants: 3 pour mille de ces coûts
+pour les coûts de construction supplémentaires: 1 pour mille de ces coûts
+Autorisation de début anticipé des travaux
+Prescription de mesures nécessaires à la désaffectation ou à la démolition de
+l'ouvrage et au rétablissement du cours d'eau dans son état initial
+a utilisation des forces hydrauliques
+b utilisation d'eau d'usage
+Abrogation d'un droit immémorial (art. 6 LUE)
+Réduction de la taxe d'eau au sens de l'article 18 DRE
+Restriction provisoire de droits d'utilisation si un intérêt public prépondérant
+l'exige ou en période de sécheresse
+Alimentation en eau et protection des eaux
+Approbation de règlements, de règles d'organisation, de contrats et de plans
+au sens de la LAEE et de la LCPE et procédures relatives aux subventions du
+Fonds pour l'alimentation en eau et du Fonds d'assainissement
 
-Accès par des outils informatiques à des systèmes d'information sur les données relatives aux immeubles
-Système d'information sur les données relatives aux immeubles GRUDIS, par
-année civile
-a Banques, caisses de pension et assurances
-La base de calcul de l'émolument est le volume hypothécaire dans le canton de
-Berne, autrement dit toutes les créances qui sont couvertes par des immeubles
-sis dans le canton de Berne. Les créances hypothécaires englobent les investissements hypothécaires et les avances fermes contre couverture hypothécaire.
-Est déterminant le volume hypothécaire au 31 décembre de l'année précédente.
-b Assurance immobilière
+jusqu'à 10'000
+selon le temps requis
+selon le temps requis
 
-135
-60
-En fonction du temps
-requis
+1600 à 11'400
+350 bis 11'400
+120 à 2300
 
-en fonction du temps
-requis et du surcoût
-d’exploitation
+au minimum 500 et
+au maximum 50'000
+360
 
-0,01 pour mille du
-volume hypothécaire
-5000
+1000 à 10'000
+120 à 2300
+gratuit
+gratuit
+gratuit
+
+gratuit
 
 2
 
 154.21-A8
+1.3.2
+
+Examen préalable obligatoire de règlements d'organisation
+Traitement des demandes de permis de construire dans le cadre de procé1.3.3
+dures pour la garantie d'implantation de conduites publiques
+1.3.4
+Autorisation en matière de protection des eaux
+Décisions d'assainissement au sens de la législation fédérale sur la protection
+1.3.5
+des eaux et sur la pêche
+Contrôles d'installations d'épuration des eaux usées
+a contrôles périodiques d'installations > 200 équivalents-habitants (EH)
+1.3.6
+b contrôles par sondage d'installations ≤ 200 EH
+c autres contrôles
+Rappel écrit aux propriétaires d'installations d'entreposage et de systèmes de
+1.3.7
+détection des fuites quant à l'obligation de procéder à des contrôles ou de remédier aux défauts constatés
+1.3.8
+Interventions du Service des sinistres
+1.4
+Régulation des eaux
+Actionnement des vannes des pertuis
+a forfait de base
+b frais supplémentaires par heure:
+- jours ouvrables entre 8 h et 17 h
+- jours ouvrables entre 6 h et 8 h et entre 17 h et 22 h ainsi que les fins de
+semaine et les jours fériés entre 6 h et 22 h
+- la nuit entre 22 h et 6 h
+1.5
+Correction des eaux du Jura
+Décision relative à la contribution communale aux frais de l'entretien courant
+du réseau des canaux des Ire et IIe corrections des eaux du Jura
+2.
+Emoluments de l'Office des ponts et chaussées
+2.1
+Législation sur les routes
+2.1.1 Décisions relevant du droit de la circulation routière
+2.1.2 Dérogation à une mesure en matière de circulation routière
+Autorisations d'usage commun accru ou octroi d'une concession d'usage priva2.1.3
+tif
+Contrôles et autres travaux en lien avec l'utilisation de routes cantonales au2.1.4
+delà de l'usage commun
+2.1.5 Dérogation à la distance à la route
+2.1.6 Autorisation de raccordement routier
+2.1.7 Décision de rétablissement de l'état antérieur
+Prestation en propre pour le rétablissement de l'état antérieur de routes souil2.1.8
+lées outre mesure, endommagées ou usées outre mesure
+2.1.9 Rapport technique Chemins pédestres et de randonnée
+2.1.10 Préparation de données sur les accidents
+2.2
+Législation sur l'aménagement des eaux
+2.2.1 Approbation de plans d'aménagement des eaux
+2.2.2 Permis d'aménagement des eaux
+2.2.3 Autorisation de procéder à l'exécution anticipée
+2.2.4 Définition de la répartition des coûts
+2.2.5 Compensation d'avantages particuliers
+Décision relative à la contribution communale aux frais liés à l'obligation d'amé2.2.6
+nager les eaux de l'Aar
+
 Points
-
-2.6.2
-
-1
-
-c Communes
-La base de calcul est le nombre de membres (P) de la commune au 31 décembre de l'année précédente. Pour les communes municipales, P correspond
-à la population résidente moyenne au sens de l'article 7 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges
-(LPFC) 1
-L'émolument est au plus de
-L'accès est gratuit pour les syndicats de communes dans la mesure où toutes
-les communes affiliées disposent d'un accès payant à GRUDIS. Si certaines
-communes ne disposent pas d'un tel accès, le syndicat de communes doit
-s'acquitter de leurs émoluments.
-d Géomètres conservateurs et géomètres conservatrices
-La base de calcul est la somme du nombre d'habitants et d'habitantes (P) au 31
-décembre de l'année précédente de toutes les communes dont la mensuration
-officielle est exécutée par le géomètre conservateur ou la géomètre conservatrice. P correspond à la population résidente moyenne au sens de l'article 7
-LPFC.
-e Notaires inscrits au registre des notaires du canton de Berne
-f Centrales d'approvisionnement et centres d'élimination des déchets
-La base de calcul est le nombre de personnes approvisionnées (P).
-L'émolument se calcule selon la formule suivante:
-36 *√P
-Sont déterminantes les conditions au 31 décembre de l'année précédente pour
-le nombre de personnes approvisionnées.
-L'émolument est au moins de
-L'émolument est au plus de
-Lorsqu'il n'est pas possible de déterminer le nombre de personnes approvisionnées, l'émolument est de
-g Caisse de compensation du canton de Berne
-h Autorités de la Confédération
-Système d'information sur les données relatives aux immeubles eGRIS (Terravis)
-a Banques, caisses de pension et assurances
-Extrait électronique de données du registre foncier, communication et conduite
-des transactions par voie électronique. En cas d'utilisation d'eGRIS (Terravis) et
-de GRUDIS, un seul émolument est perçu.
-b Personnes appelées à authentifier
-Extrait électronique de données du registre foncier, communication et conduite
-des transactions par voie électronique. En cas d'utilisation d'eGRIS (Terravis) et
-de GRUDIS, un seul émolument est perçu
-Extrait électronique de données du registre foncier sans communication et
-conduite des transactions par voie électronique: émolument par extrait téléchargé, de
-c Avocats et avocates
-
-RSB 631.1
-
-150 + P * 0.30
-
-10’000
-
-P * 0.065
-
-1500
-
-5000
-25’000
-5000
 gratuit
-3000
-
-0,01 pour mille du
-volume hypothécaire
-
-1500
-
-8
-
-3
-
-154.21-A8
-Points
-
-2.7
-2.8
-
-Extrait électronique de données du registre foncier sans communication et
-conduite des transactions par voie électronique: émolument par extrait téléchargé, de
-d Autorités de la Confédération
-Extrait électronique de données du registre foncier sans communication et
-conduite des transactions par voie électronique: émolument par extrait téléchargé, de
-En cas d'utilisation d'eGRIS (Terravis) et de GRUDIS, un seul émolument est
-perçu.
-Documents imprimés au préalable
-Travaux spéciaux
-Frais de traitement
-
-2.9
-
-Marchés publics
-a émolument de base
-b préparation des documents d'appel d'offres
-
-2.10
-
-Domaine des contrats d'entreprise
-a émolument de base
-b frais de traitement
-
-2.11
-
-2.12
-
-3.
-3.1
-3.2
-
-3.3
-
-3.3.1
-
-3.3.2
-3.3.3
-
-1
-
-8
-
-8
-3000
-40 à 200
-en fonction du temps
-requis
-500 à 2 500
-jusqu'à 2 pour cent
-du prix d'adjudication
-500 à 2 500
-jusqu'à 4 pour mille
-de la somme du
-décompte
-
-Divers
-a port et emballage
-5 à 25
-b express et télécopie
-5 à 25
-c location d'instruments techniques
-50 à 250 par jour
-d remise de données en petites quantités
-10 à 50
-Cadastre RDPPF
-a extrait simple, par immeuble
-50
-b certification conforme lors de la production d'un extrait
-10
-Emoluments de l'Office des eaux et des déchets
-Demandes de remboursement de subventions
-120 à 580
-Réceptions et contrôles donnant lieu à des contestations
-120 à 580
-Approbation du tracé des conduites au sens de la loi sur l'alimentation en eau
-(LAEE) et de la loi cantonale sur la protection des eaux (LCPE), procédure de
-délimitation de zones de protection au sens de la LAEE, ainsi qu'utilisation des
-forces hydrauliques et de l'eau d'usage au sens de la loi sur l'utilisation des eaux
-(LUE)
-Approbation du tracé des conduites au sens de la LAEE
 selon le temps requis
-a en cas de charge de travail particulièrement importante, notamment lors du
-460 à 4590
-traitement et de l'admission d'oppositions nombreuses et complexes
-b traitement d'oppositions téméraires
-230 à 2290
-Approbation de zones de protection au sens de la LAEE
-gratuit
-Autorisations d'élaboration d'un projet au sens de l'article 17 LUE 1
-350 à 5730
-
-RSB 631.1
-
-4
-
-154.21-A8
-Points
-
-3.3.4
-3.3.5
-
-3.3.6
-3.3.7
-
-3.3.8
-3.4
-3.4.1
-
-Octroi et modification de concessions et d'autorisations d'utilisation au sens de
-la LUE
-Permis de construire au sens de l'article 19 LUE: 1 pour mille des coûts de
-construction, auquel s'ajoutent:
-a traitement d'oppositions non liquidées, exigeant beaucoup de travail
-b traitement de demandes de dérogation, par demande
-Autres décisions sur la base de la LUE et de la législation en matière de protection des eaux
-Permis d'aménagement des eaux, autorisations de police des eaux:
-a Emolument forfaitaire de base
-b Emolument de traitement
-Cas particuliers servant l'intérêt public
-Correction des eaux du Jura et évacuation du bois flottant
-Utilisation du bateau de transport, par heure (sans personnel de service):
-a sans utilisation du treuil
-b avec utilisation du treuil
-c avec utilisation du treuil et des stabilisateurs
-Les utilisations de longue durée peuvent être facturées sur une base forfaitaire.
-Selon les moyens engagés, un émolument forfaitaire de mise à disposition peut
-également être perçu
-Utilisation de matériel supplémentaire
-
-3.4.2
-3.4.3
-3.4.4
-3.5
-
-3.6
-3.7
-
-3.8
-
-Utilisation du bateau faucardeur sur le lac de Wohlen, par heure d'exploitation
-Les utilisations de longue durée peuvent être facturées sur une base forfaitaire.
-Utilisation d'autres véhicules nautiques, par heure d'exploitation
-Les utilisations de longue durée peuvent être facturées sur une base forfaitaire.
-Utilisation de machines et d'engins, notamment de véhicules destinés à la
-correction des eaux du Jura, par heure d'exploitation
-Actionnement des vannes sur demande spéciale
-a émolument forfaitaire de base
-b frais supplémentaires durant les heures de travail (8 h à 17 h), par heure
-c frais supplémentaires en dehors des heures de travail (17 h à 22 h et 6 h à
-8 h), par heure
-d frais supplémentaires durant la nuit (22 h à 6 h), par heure
-Autorisations de forage (à l'exclusion des cas concernés par la législation sur les
-mines)
-a Autorisations en matière de protection des eaux
-b Contrôles effectués par sondages ne donnant lieu à aucune contestation et
-ne faisant pas l'objet d'une réglementation particulière ci-après :
-Des émoluments différents des tarifs indiqués ci-dessous peuvent être appliqués
-aux prestations fournies par des particuliers en permanence ou occasionnellement, dans le cadre des dispositions légales.
-Conseils et contrôles STEP: sont gratuits les contrôles périodiques des installations de plus de 100 EH et les contrôles effectués par sondages, sans avis
-préalable, des installations de moins de 100 EH. Les autres cas sont soumis aux
-émoluments suivants:
-a Petites STEP
-
-350 à 5730
-120 à 22 920
-selon le temps requis
-60
-120 à 2300
-
-138
+170 à 4590
 120 à 2300
 gratuit
-
-290
-360
-390
-
-120 à 570
-selon les frais effectifs
-520
-35 à 170
-20 à 120
+gratuit
+230 à 920
+gratuit
+selon le temps requis
 
 170
 140
 170
 230
+
 gratuit
-120 à 4590
+
+100 à 2000
+100 à 1000
+100 à 2000
+selon le temps requis
+100 à 2000
+100 à 2000
+selon le temps requis
+selon le temps requis
+100 à 1000
+gratuit
+1000 à 10'000
+500 à 5000
+200
+selon le temps requis
+selon le temps requis
 gratuit
 
-230 à 580
-
-5
-
-154.21-A8
-
-3.9
-
-3.10
-3.11
-
-3.12 à
-3.12.7
-3.13
-
-1
-2
-
-b Autres STEP
-c Contrôles supplémentaires
-d Diagnostic et suppression des dérangements
-a Autorisations de réceptionner des déchets selon l'OMoD 1
-2
-b Autorisations au sens de l'article 19 de la loi sur les déchets
-c Autorisations d'exploiter des décharges bioactives et des décharges pour
-résidus stabilisés
-d Autorisations d'exploiter des décharges de matériaux inertes
-e Autorisations de postes de collecte communaux
 3
-Extractions de matériaux (par 100 m )
-L'émolument est de 500 points au moins et de 20’000 points au plus
-Installations de citernes
-3
-a Autorisations de citerne: la valeur inférieure s'applique aux citernes de 2,9 m
-3
-et moins, la valeur supérieure à celles de 2501 à 3000,9 m . L'émolument
-augmente de 200 points par tranche supplémentaire de 500 m3 pour les citernes de 3001 m3 et plus. A l'intérieur de la fourchette indiquée, il existe une
-gradation détaillée déterminée en fonction du contenu des citernes
-b Décisions ordonnant l'exécution par substitution
-c Exécution par substitution
-d Décisions concernant des citernes (mise hors service)
-e Décisions rendues en cas de dommages: gratuites. Les frais qui en découlent
-sont toutefois pris intégralement en considération dans le décompte final.
-f Extraits de registres et de répertoires électroniques, par adresse
-...
-Laboratoire de la protection des eaux et du sol
-a L'émolument pour les analyses effectuées par le laboratoire de la protection
-des eaux et du sol est en principe fixé sur la base du tarif des laboratoires
-officiels de contrôle des denrées alimentaires en Suisse, en vigueur au moment
-où le mandat est donné.
-b Lors de modifications des méthodes d'investigation servant de base au tarif, il
-convient d'adapter les taux par analogie.
-c Les émoluments perçus pour les nouvelles méthodes d'investigation et les
-explications supplémentaires des résultats quantitatifs sont fixés selon les frais
-occasionnés.
-d En cas d'analyse simultanée de plusieurs échantillons de même nature, un
-rabais de quantité est accordé si cette manière de procéder permet des économies de travail. La remise est de 10% à partir de 5 échantillons et de 20% à
-partir de 10 échantillons. Les prescriptions particulières de la Confédération sur
-les analyses qu'elle subventionne sont réservées.
-e Les travaux effectués à l'extérieur sont facturés selon le temps requis et les
-frais effectifs, en sus de l'émolument perçu pour les analyses.
-
-RS 814.610
-RSB 822.1
-
-Points
-230 à 920
-350 à 920
-120 à 920
-120 à 3440
-230 à 1720
-1150 à 3440
-120 à 860
-120 à 350
-2à6
-
-130 à 3100
-
-290
-350
-120
-
-0,2 à 0,6
-
-6
 
 154.21-A8
 Points
-f Le remboursement des frais des expertises judiciaires doit être demandé au
-tribunal concerné, notamment lors d'analyses effectuées sur mandat de la
-police ou de la surveillance de la pêche et liées à des faits dénoncés au juge
-pénal.
+2.2.7
+2.2.8
+2.2.9
+2.2.10
+2.2.11
+2.2.12
+2.2.13
+2.2.14
+2.3
+2.3.1
+2.3.2
+2.3.3
+2.3.4
+2.3.5
+2.3.6
+2.3.7
+3.
+3.1
+3.2
+4.
+4.1
+4.2
 
-4. ...
-5.
-
-6.
-6.1
-6.2
-7.
-
-1
-2
-
-Emoluments de l'Office des ponts et chaussées
-a Décisions en matière de police de construction des routes et de circulation
-routière, rapports officiels, rapports techniques
-– Emolument forfaitaire de base
-– Emolument de traitement
-b Autorisations de police des eaux
-– Emolument forfaitaire de base
-– Emolument de traitement
-c Approbation de plans d'aménagement des eaux
-d Décisions concernant les contributions d'une commune au coût des eaux
-1
-d'une autre commune au sens de l'article 37 LAE
-– Emolument forfaitaire de base
-– Emolument de traitement
-2
-e Décisions statuant sur la qualification des eaux au sens de l'article 38 OAE
-– Emolument forfaitaire de base
-– Emolument de traitement
-f Intervention souterraine sous une route pour des conduites, points par mètre
-linéaire
-g ...
-h ...
-i Utilisation d'une partie de la surface de la route, points par mètre carré
-k Emolument de prélèvement de gravier dans les eaux à des fins artisanales,
-par m3:
-Les montants seront fixés compte tenu de l'intérêt public que présente l'extraction et de l'importance économique qu'elle revêt pour le bénéficiaire de l'autorisation. Les accords spéciaux (forfait) prévus pour l'extraction à long terme au
-moyen d'installations fixes sont réservés. Ils nécessitent le consentement de la
-Direction des finances.
-Elaboration de la décision
-– Emolument forfaitaire de base
-– Emolument de traitement
+Décision relative à la contribution aux indemnisations dans les zones inondables
+Décision relative aux frais supplémentaires suite à l'utilisation des eaux
+Décision relative à la violation de l'obligation d'aménager les eaux
+Rétablissement de l'état conforme à la loi
+Autorisation de la police des eaux
+Concession d'extraction de gravier à des fins commerciales
+Autorisation d'extraction de gravier à des fins commerciales
+Décision statuant sur la qualification des eaux
+Autres prestations
+Exécution par substitution selon la loi sur les rives des lacs et des rivières
+Assentiment au permis de construire dans des secteurs exposés au bruit
+Rapport technique de la Police de construction des routes
+Rapport technique Bruit routier
+Rapport technique Dangers naturels
+Rapport technique Voies de communication historiques
+Autres rapports techniques
 Emoluments de l'Office des transports publics et de la coordination des
 transports
 Autorisations annuelles, renouvellements, contrôles, approbations de plans
 Octroi, renouvellement, transfert, modification, révocation d'autorisations de
 transport de personnes
 Tarifs de l'Office des immeubles et des constructions
-
-RSB 751.11
-RSB 751.111.1
-
-120
-100 à 800
-120
-100 à 800
-300 à 2000
-
-120
-300 à 3000
-120
-300 à 2000
-10 à 40
-
-5 à 30
-
-5 à 15
-
-120
-100 à 800
-
-30 à 1000
-selon le temps requis
-
-7
-
-154.21-A8
-Points
-
-7.1
-7.2
-7.2
-
 Autorisation de poser une conduite d'eau ou une canalisation sur un bien-fonds
 appartenant au canton où les règlements des collectivités publiques interdisent
 expressément la perception d'une indemnité pour l'établissement d'une conduite
 Décisions concernant l'utilisation de voies d'eau publiques
-Décisions concernant l'utilisation de voies d'eau publiques
+
+gratuit
+selon le temps requis
+selon le temps requis
+selon le temps requis
+selon le temps requis
+1000 à 10'000
+500 à 5000
+1000 à 5000
+selon le temps requis
+selon le temps requis
+selon le temps requis
+150 à 600
+selon le temps requis
+100 à 1000
+selon le temps requis
+
+30 à 1000
+selon le temps requis
 
 50 à 500
-200 à 2000
 200 à 2000
 
 1
