@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Loi fédérale du 22 décembre 1916 sur l'utilisation des forces hydrauliques (Loi sur les forces hydrauliques, LFH)"
 short: "LFH"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20180101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur l’utilisation des forces hydrauliques
 721.80
 
 (Loi sur les forces hydrauliques1, LFH2)
-du 22 décembre 1916 (Etat le 1er janvier 2018)
+du 22 décembre 1916 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 23 et 24bis de la constitution fédérale3;
-vu le message du Conseil fédéral du 19 avril 19124,
+vu les art. 76 et 81 de la Constitution3,4
+vu le message du Conseil fédéral du 19 avril 19125,
 décrète:
 
 Chapitre I
@@ -73,9 +73,11 @@ Introduit par le ch. I 1 de la LF du 18 juin 2010, en vigueur depuis le 1er janv
 Introduite par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 3
-[RS 1 3; RO 1976 711]. Aux art. mentionnées correspondent actuellement les art. 76 et 81
-de la Cst. du 18 avr. 1998 (RS 101).
+RS 101
 4
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3099; FF 2018 3539).
+5
 FF 1912 II 815, 1916 III 459
 
 1
@@ -96,24 +98,25 @@ cantonale
 
 peuvent l’utiliser ou la céder à des tiers sans l’approbation de l’autorité
 cantonale.
-2 L’approbation est refusée si le projet d’utilisation est contraire à
+2 L’approbation est refusée si le projet d’utilisation
 
+est contraire à
 l’intérêt public ou à l’utilisation rationnelle du cours d’eau.
+
 Art. 5
 II. Droits de la
 Confédération
 1. En général
 
 1 Le Conseil fédéral édicte les dispositions générales propres à assurer
-
 et à développer l’utilisation rationnelle des forces hydrauliques.
 2 Il peut en outre édicter des prescriptions particulières à un cours
 
 d’eau ou à une section de cours d’eau déterminée.
-3 L’Office fédéral de l’énergie5 (office) a le droit d’examiner si les
+3 L’Office fédéral de l’énergie6 (office) a le droit d’examiner si les
 
 projets d’usines assurent, dans leur plan d’ensemble, l’utilisation
-rationnelle des forces hydrauliques.6
+rationnelle des forces hydrauliques.7
 Art. 6
 1 S’il s’agit de mettre en valeur une section de cours d’eau située sur le
 2. Cours d’eau
@@ -122,23 +125,20 @@ territoire de plusieurs cantons ou, dans une seule et même usine, pluterritoire
 plusieurs cantons sieurs sections situées dans des cantons différents et que les cantons ne
 
 puissent s’entendre, le Département fédéral de l’environnement, des
-transports, de l’énergie et de la communication7 (département) statue,
-après avoir entendu les cantons.8
+transports, de l’énergie et de la communication8 (département) statue,
+après avoir entendu les cantons.9
 2 Il tient équitablement compte de la législation des cantons, ainsi que
-
 des avantages et des inconvénients qui résultent de l’entreprise pour
 chacun d’eux.
-3 Si la modification du cours d’eau ou l’occupation des terrains res-
-
-treint dans une mesure excessive l’établissement de la population d’un
+3 Si la modification du cours d’eau ou l’occupation des terrains restreint dans une mesure excessive l’établissement de la population d’un
 canton ou ses moyens d’existence, le département ne doit pas accorder
-la concession sans le consentement du canton.9
+la concession sans le consentement du canton.10
 
-5
 6
 7
 8
 9
+10
 
 2
 
@@ -156,22 +156,48 @@ L sur les foces hydrauliques
 
 721.80
 
-Art. 710
+Art. 711
 3. Cours d’eau
 internationaux
 
-S’agissant des sections de cours d’eau touchant à la frontière nationale,
-il appartient au département, après avoir entendu les cantons intéressés, de constituer les droits d’utilisation ou d’autoriser la communauté
-qui en dispose à les mettre en valeur elle-même.
-Art. 7a11
+1 En cas d’utilisation de la force hydraulique de sections de cours d’eau
 
+touchant à la frontière nationale, le département est compétent pour:
+a.
+
+accorder les droits d’utilisation;
+
+b.
+
+autoriser la communauté qui dispose de la force d’un tel cours
+d’eau à l’utiliser elle-même;
+
+c.
+
+lors de l’octroi du droit d’utilisation, fixer, conformément au droit
+cantonal, les prestations à fournir et les conditions à remplir;
+
+d.
+
+statuer sur l’approbation des plans nécessaires à la construction
+ou à la modification des installations et accorder ainsi les autorisations requises par le droit fédéral;
+
+e.
+
+ordonner des mesures d’assainissement et des mesures relatives à l’exploitation; le département peut habiliter le canton à
+ordonner les mesures nécessaires.
+
+2 Le Conseil fédéral peut conclure des conventions internationales
+relatives aux objets mentionnés à l’al. 1.
+3 Les autorités compétentes statuent en associant à leur décision les
+communautés qui disposent de la force de cours d’eau et les cantons.
+
+Art. 7a12
 3bis. Exploitation
 de bassins de
 retenue
 
-1 Pour remplir les obligations de droit international de la Confédéra-
-
-tion, le département peut, après avoir consulté les cantons et les intéressés, prendre des dispositions en ce qui concerne l’exploitation de
+1 Pour remplir les obligations de droit international de la Confédération, le département peut, après avoir consulté les cantons et les intéressés, prendre des dispositions en ce qui concerne l’exploitation de
 bassins de retenue.
 2 Si ces mesures portent atteinte aux droits acquis, l’indemnité prévue
 
@@ -184,41 +210,18 @@ d’énergie
 
 1 L’eau ou l’énergie produite par la force hydraulique ne peuvent être
 
-dérivées à l’étranger sans l’autorisation du département.12
-2 L’autorisation
-
-est refusée si l’exportation est contraire à l’intérêt
+dérivées à l’étranger sans l’autorisation du département.13
+2 L’autorisation est refusée si l’exportation est contraire à l’intérêt
 public et s’il est à prévoir que l’eau ou l’énergie trouveront une utilisation convenable en Suisse dans le temps pour lequel l’autorisation est
 demandée.
 
-3 L’autorisation est accordée pour une durée déterminée et aux condi-
-
-tions que fixe le département; elle peut être révoquée en tout temps,
-moyennant indemnité, pour raison d’intérêt public. Si l’indemnité n’est
-pas fixée par l’acte d’autorisation, elle est déterminée en équité.13
-Art. 9
-5. Dérivation
-d’un canton dans
-un autre
-
-1 La dérivation d’énergie électrique d’un canton dans un autre ne peut
-
-être restreinte que dans la mesure où l’intérêt public du canton exportateur le justifie.
-2 Le département statue en cas de contestation.14
-
-10
 11
 12
 13
-14
 
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3099; FF 2018 3539).
 Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
@@ -228,6 +231,21 @@ Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1
 721.80
 
 Police des eaux et économie hydraulique
+
+3 L’autorisation est accordée pour une durée déterminée et aux condi-
+
+tions que fixe le département; elle peut être révoquée en tout temps,
+moyennant indemnité, pour raison d’intérêt public. Si l’indemnité n’est
+pas fixée par l’acte d’autorisation, elle est déterminée en équité.14
+Art. 9
+5. Dérivation
+d’un canton dans
+un autre
+
+1 La dérivation d’énergie électrique d’un canton dans un autre ne peut
+
+être restreinte que dans la mesure où l’intérêt public du canton exportateur le justifie.
+2 Le département statue en cas de contestation.15
 
 Art. 10
 6. Contrats
@@ -239,7 +257,7 @@ distribution
 
 mettre au département, à sa demande, les conventions par lesquelles ils
 s’interdisent la vente d’énergie dans une zone déterminée. Le département peut en ordonner la modification si elles sont contraires à
-l’intérêt public.15
+l’intérêt public.16
 2 Les
 
 dispositions du présent article s’appliquent par analogie aux
@@ -255,7 +273,7 @@ le district, la commune ou la corporation refusent, pendant un temps
 prolongé, d’utiliser eux-mêmes ou de laisser utiliser la force d’un
 cours d’eau public dont ils disposent, le gouvernement cantonal peut,
 au nom de l’ayant droit, accorder l’utilisation.
-2 Les parties peuvent recourir dans les trente jours au département.16
+2 Les parties peuvent recourir dans les trente jours au département.17
 
 Art. 12
 8. Forces
@@ -265,13 +283,37 @@ Confédération
 a. Droit de la
 Confédération
 
+14
+15
+16
+17
+18
+
+4
+
 1 La Confédération peut requérir la force d’un cours d’eau public pour
 
-ses entreprises de transport et de communications.17
+ses entreprises de transport et de communications.18
+
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 1985, en vigueur depuis le 1er janv. 1986
+(RO 1985 1839; FF 1984 III 1445).
+
+L sur les foces hydrauliques
+
+721.80
+
 1bis Elle tient compte des besoins et des possibilités de développement
 
 des cantons d’où proviennent les eaux, en particulier de leurs intérêts à
-l’utilisation de la force hydraulique.18
+l’utilisation de la force hydraulique.19
 2 Si une section de cours d’eau est déjà utilisée, la Confédération peut
 acquérir le droit d’utilisation et les installations, soit en expropriant
 l’usinier, soit en faisant usage du droit de rachat ou de retour.
@@ -288,63 +330,28 @@ redevance annuelle.
 2 Si la section est déjà utilisée, la Confédération doit dédommager la
 
 communauté de la perte subie, notamment de la perte de la redevance
-15
-16
-17
-18
-
-4
-
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 1985, en vigueur depuis le 1er janv. 1986
-(RO 1985 1839; FF 1984 III 1445).
-Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-
-L sur les foces hydrauliques
-
-721.80
-
 annuelle, et, si les circonstances le justifient, de la perte du droit de
 rachat ou de retour.
 3 Si le canton percevait, au moment de la cession, l’impôt spécial
 
 prévu à l’art. 49, al. 3, il doit également être dédommagé de cette
 perte.
-4 …19
+4 …20
 
 Art. 14
 c. Compensation
 pour perte
 d’impôts
 
-1 A titre de compensation pour la perte d’impôts cantonaux, commu-
+1 À titre de compensation pour la perte d’impôts cantonaux, commu-
 
 naux et autres, la Confédération paye aux cantons sur le territoire desquels elle requiert des forces hydrauliques une indemnité de 11 francs
-par an et par kilowatt théorique installé.20
-1bis L’al. 1 est aussi applicable lorsque la Confédération utilise les forces hydrauliques en vertu d’une concession ou d’un autre titre juridique.21
+par an et par kilowatt théorique installé.21
+1bis L’al. 1 est aussi applicable lorsque la Confédération utilise les forces hydrauliques en vertu d’une concession ou d’un autre titre juridique.22
 1ter L’indemnité pour la perte d’impôts ne doit pas dépasser le montant
-
 des impôts qui devraient être payés dans le cas d’une utilisation des
 forces hydrauliques par une société anonyme exploitant une usine de
-partenaires.22
-2 Si les sections de cours d’eau utilisées sont situées sur le territoire de
-
-plusieurs cantons, la part de chacun est fixée dans la proportion où il
-contribue à créer la force.
-3 Il appartient au canton de verser tout ou partie de l’indemnité aux
-
-communes, districts ou autres communautés subissant une perte d’impôts.
-4 …23
-
-Art. 15
-9. Régularisation
-des cours d’eau
-a. Exécution des
-travaux
+partenaires.23
 
 19
 20
@@ -352,12 +359,8 @@ travaux
 22
 23
 
-1 Dans l’intérêt d’une meilleure utilisation des forces hydrauliques et
-dans celui de la navigation, la Confédération peut, après avoir entendu
-les cantons intéressés, décréter la régularisation du niveau et de
-l’écoulement des lacs, ainsi que la création de bassins d’accumulation.
-Si l’occupation des terrains restreint dans une mesure excessive l’éta-
-
+Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
 Abrogé par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au 1er janv. 1994
 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
@@ -366,8 +369,6 @@ Introduit par le ch. I de la LF du 21 déc. 1967, en vigueur depuis le 1er juil.
 (RO 1968 841; FF 1967 I 1037).
 Introduit par le ch. I de la LF du 21 déc. 1967, en vigueur depuis le 1er juil. 1968
 (RO 1968 841; FF 1967 I 1037).
-Abrogé par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au 1er janv. 1994
-(RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
 
 5
 
@@ -375,10 +376,28 @@ Abrogé par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au 1er j
 
 Police des eaux et économie hydraulique
 
-blissement de la population ou ses moyens d’existence, l’assentiment
+2 Si les sections de cours d’eau utilisées sont situées sur le territoire de
+
+plusieurs cantons, la part de chacun est fixée dans la proportion où il
+contribue à créer la force.
+3 Il appartient au canton de verser tout ou partie de l’indemnité aux
+
+communes, districts ou autres communautés subissant une perte d’impôts.
+4 …24
+
+Art. 15
+9. Régularisation
+des cours d’eau
+a. Exécution des
+travaux
+
+1 Dans l’intérêt d’une meilleure utilisation des forces hydrauliques et
+dans celui de la navigation, la Confédération peut, après avoir entendu
+les cantons intéressés, décréter la régularisation du niveau et de
+l’écoulement des lacs, ainsi que la création de bassins d’accumulation.
+Si l’occupation des terrains restreint dans une mesure excessive l’établissement de la population ou ses moyens d’existence, l’assentiment
 du canton est nécessaire.
 2 L’Assemblée fédérale statue sur l’exécution de l’ouvrage et sur la
-
 répartition des frais entre la Confédération et les cantons.
 3 Si plusieurs cantons sont intéressés, les frais sont répartis proportion-
 
@@ -386,7 +405,7 @@ nellement à leur intérêt.
 4 Les communes, corporations et particuliers intéressés peuvent être
 
 appelés par l’autorité cantonale à participer aux frais de l’ouvrage, en
-proportion des avantages qu’ils en retirent. …24
+proportion des avantages qu’ils en retirent. …25
 Art. 16
 b. Règlement de
 barrage
@@ -401,10 +420,26 @@ publics en vertu d’un droit privé des riverains (art. 2, al. 2) est suborpriv
 I. Généralités
 donnée à l’autorisation du canton.
 2 L’autorité cantonale veille à ce que les prescriptions fédérales et
-
 cantonales sur la police des eaux soient observées et à ce que les droits
 d’utilisation existants ne soient pas lésés.
-3 Les art. 5, 7a, 8 et 11 et le chap. II sont applicables par analogie.25
+3 Les art. 5, 7a, 8 et 11 et le chap. II sont applicables par analogie.26
+
+24
+25
+26
+
+6
+
+Abrogé par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au 1er janv. 1994
+(RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
+Phrase abrogée par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au
+1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+
+L sur les foces hydrauliques
+
+721.80
 
 Art. 18
 II. Imposition
@@ -413,35 +448,16 @@ des usines
 Si le canton perçoit un impôt spécial sur l’énergie produite par des usines établies en vertu d’un droit privé, cet impôt ne doit pas grever les
 usines plus fortement que la redevance prévue à l’art. 49 ne grève les
 usines concédées.
+Art. 1927
 
 III. Expropriation de l’ayant
 droit
 
 1 Si une entreprise d’intérêt public a besoin d’une force qui appartient
 
-Art. 1926
-
-24
-25
-26
-
-6
-
 aux riverains en vertu d’un droit privé (art. 17) et qu’elle n’obtienne
 pas du canton l’expropriation de la force ainsi que des terrains et des
 droits réels nécessaires, le département peut la lui accorder. L’expropriation est régie dans ce cas par le droit fédéral.
-
-Phrase abrogée par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au
-1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-
-L sur les foces hydrauliques
-
-721.80
-
 2 Lorsque la Confédération exproprie elle-même, le droit fédéral et
 
 l’art. 12, al. 1bis, sont toujours applicables.
@@ -459,7 +475,7 @@ sur l’énergie électrique auquel il avait droit en vertu de sa législation
 
 sation pour la perte d’impôts cantonaux, communaux et autres, une
 indemnité de 11 francs par an et par kilowatt théorique installé;
-l’art. 14 est applicable par analogie.27
+l’art. 14 est applicable par analogie.28
 
 Chapitre II De l’utilisation des cours d’eau
 Art. 21
@@ -469,17 +485,29 @@ autorités
 I. Police
 des eaux
 
-1 Les
-
-usines hydrauliques doivent être établies conformément aux
+1 Les usines hydrauliques doivent être établies conformément aux
 prescriptions fédérales et cantonales sur la police des eaux.
-
-2 Avant le commencement des travaux, les plans des usines sont sou-
-
-mis à une enquête publique avec délai d’opposition convenable.
+2 Avant le commencement des travaux, les plans des usines sont soumis à une enquête publique avec délai d’opposition convenable.
 3 Sur les cours d’eau corrigés à l’aide de subventions fédérales, l’éta-
 
-blissement des usines est subordonné à l’autorisation du département.28
+blissement des usines est subordonné à l’autorisation du département.29
+27
+28
+29
+
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+
+7
+
+721.80
+
+Police des eaux et économie hydraulique
+
 Art. 22
 II. Protection
 des sites
@@ -495,27 +523,9 @@ ble le paysage.
 compensatoires en vue de combler le manque à gagner résultant d’une
 restriction considérable de l’utilisation de forces hydrauliques en tant
 que celui-ci est imputable à la sauvegarde et à la protection de sites
-d’importance nationale dignes d’être protégés.29
-
-27
-28
-29
-
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur
-depuis le 1er nov. 1992 (RO 1992 1860; FF 1987 II 1081).
-
-7
-
-721.80
-
-Police des eaux et économie hydraulique
-
-4 …30
-5 Le Conseil fédéral fixe les modalités de l’indemnisation.31
+d’importance nationale dignes d’être protégés.30
+4 …31
+5 Le Conseil fédéral fixe les modalités de l’indemnisation.32
 
 Art. 23
 III. Pêche
@@ -523,7 +533,7 @@ III. Pêche
 Les usiniers sont tenus d’établir les installations nécessaires pour la
 protection du poisson, de les améliorer, si le besoin s’en fait sentir, et
 de prendre toutes autres mesures à cet effet.
-Art. 2432
+Art. 2433
 
 IV. Protection
 de la navigation
@@ -531,9 +541,7 @@ de la navigation
 de cours d’eau
 navigables
 
-1 Est navigable, au sens de la présente loi, le Rhin en aval de Rheinfel-
-
-den, y compris les principaux sites portuaires de Birsfelden, Birsfelden-Au, Bâle-St. Johann et Bâle-Kleinhüningen.
+1 Est navigable, au sens de la présente loi, le Rhin en aval de Rheinfelden, y compris les principaux sites portuaires de Birsfelden, Birsfelden-Au, Bâle-St. Johann et Bâle-Kleinhüningen.
 2 La possibilité d’aménager les sections de cours d’eau suivantes pour
 
 la navigation, y compris les principaux sites portuaires, est réservée:
@@ -550,28 +558,17 @@ pour le Rhône, du lac Léman jusqu’à la frontière nationale.
 sur la navigation intérieure, dans quelle mesure les eaux sont ouvertes
 à la navigation et quelles installations ils affectent ou autorisent à cette
 fin.
-Art. 2533
-2. Planification
-en vue de la
-protection du
-tracé des voies
-navigables
 
 30
-
 31
+
 32
 33
-34
 
 8
 
-Dans la perspective d’aménager, pour la navigation, les cours d’eau
-cités à l’art. 24, al. 2, la Confédération établit un plan sectoriel selon la
-loi fédérale du 22 juin 1979 sur l’aménagement du territoire34. Les
-plans directeurs cantonaux en tiennent compte conformément à la loi
-susmentionnée.
-
+Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur
+depuis le 1er nov. 1992 (RO 1992 1860; FF 1987 II 1081).
 Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux
 (RO 1992 1860; FF 1987 II 1081). Abrogé par le ch. II 15 de la LF du 6 oct. 2006 sur la
 réforme de la péréquation financière et de la répartition des tâches entre la Confédération
@@ -580,15 +577,25 @@ Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des 
 depuis le 1er nov. 1992 (RO 1992 1860; FF 1987 II 1081).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-RS 700
 
 L sur les foces hydrauliques
 
 721.80
 
-Art. 2635
+Art. 2534
+2. Planification
+en vue de la
+protection du
+tracé des voies
+navigables
+
+Dans la perspective d’aménager, pour la navigation, les cours d’eau
+cités à l’art. 24, al. 2, la Confédération établit un plan sectoriel selon la
+loi fédérale du 22 juin 1979 sur l’aménagement du territoire35. Les
+plans directeurs cantonaux en tiennent compte conformément à la loi
+susmentionnée.
+Art. 2636
+
 3. Aménagements pour
 la navigation
 aux abords
@@ -605,7 +612,7 @@ Si cette obligation restreint l’utilisation au-delà de ce qui est fixé dans
 la concession, la restriction doit être compensée par une indemnité. Si
 les parties ne parviennent pas à s’entendre, la concession doit être
 limitée par une expropriation proportionnelle à l’obligation du titulaire.
-Art. 2736
+Art. 2737
 4. Décision
 d’aménager les
 voies navigables
@@ -615,41 +622,25 @@ voies navigables
 al. 2, pour la navigation doit faire l’objet d’un arrêté fédéral sujet au
 référendum facultatif.
 2 Aucun traité international en la matière ne peut être approuvé avant
-
 l’entrée en vigueur de l’arrêté fédéral.
+
 Art. 28
 V. Flottage
 
-1 Celui qui construit une usine est tenu d’établir et de desservir les
-
-installations nécessaires au flottage, si les frais qui en résultent sont
-proportionnés à l’importance du flottage.
-2 Le propriétaire d’une usine existante ne peut être astreint à construire
-
-des installations servant au flottage et à les desservir que moyennant
-une indemnité équitable. …37
-Art. 2938
-VI. Hydrométrie
-1. Collecte des
-données de base
-
+34
 35
 36
 37
-38
 
-1 La Confédération et les cantons ont le droit d’effectuer des relevés
-
-hydrométriques dans les cours d’eau privés et publics et d’exécuter les
-travaux nécessaires à cet effet, en particulier d’installer des stations de
-mesures. Si besoin est, ils peuvent acquérir les droits et les biens-fonds
+1 Celui qui construit une usine est tenu d’établir et de desservir les
+installations nécessaires au flottage, si les frais qui en résultent sont
+proportionnés à l’importance du flottage.
 
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
+RS 700
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
-Phrase abrogée par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au
-1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 
@@ -659,6 +650,20 @@ Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1
 
 Police des eaux et économie hydraulique
 
+2 Le propriétaire d’une usine existante ne peut être astreint à construire
+
+des installations servant au flottage et à les desservir que moyennant
+une indemnité équitable. …38
+Art. 2939
+VI. Hydrométrie
+1. Collecte des
+données de base
+
+1 La Confédération et les cantons ont le droit d’effectuer des relevés
+
+hydrométriques dans les cours d’eau privés et publics et d’exécuter les
+travaux nécessaires à cet effet, en particulier d’installer des stations de
+mesures. Si besoin est, ils peuvent acquérir les droits et les biens-fonds
 nécessaires par la voie de l’expropriation. Les cantons peuvent exproprier selon le droit fédéral.
 2 Les
 
@@ -672,17 +677,22 @@ la Confédération et lui communiquent les résultats.
 avec le détenteur de l’installation. S’ils sont nécessaires du fait de
 l’installation, son détenteur en supporte les coûts; à défaut, les frais
 sont supportés par la collectivité publique qui les a ordonnés.
-4 Les relevés prévus par la loi fédérale du 24 janvier 199139 sur la protection des eaux demeurent réservés.
+4 Les relevés prévus par la loi fédérale du 24 janvier 199140 sur la protection des eaux demeurent réservés.
 
-Art. 29a40
+Art. 29a41
 2. Statistiques
 et recherches
 
-1 La Confédération établit, en collaboration avec les cantons, les sta-
-
-tistiques nécessaires à l’exécution de la présente loi. Elle élabore en
+1 La Confédération établit, en collaboration avec les cantons, les statistiques nécessaires à l’exécution de la présente loi. Elle élabore en
 particulier des tableaux sur l’ensemble des aménagements hydro-électriques existants ainsi que sur l’ensemble des prélèvements et restitutions d’eau.
 2 Elle effectue des recherches:
+
+38
+39
+40
+41
+
+10
 
 a.
 
@@ -696,6 +706,18 @@ pour encourager l’utilisation rationnelle de la force hydraulique;
 c.
 
 pour encourager la modernisation des installations existantes.
+
+Phrase abrogée par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au
+1er janv. 1994 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+RS 814.20
+Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+
+L sur les foces hydrauliques
+
+721.80
 
 3 Elle rend les résultats accessibles au public sous une forme appro-
 
@@ -714,25 +736,10 @@ des droits d’eau
 1 Les cantons tiennent un registre des droits d’eau et des installations
 
 Art. 31
-
-39
-40
-
-10
-
 qui intéressent l’utilisation des forces hydrauliques.
-
-RS 814.20
-Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-
-L sur les foces hydrauliques
-
-721.80
-
 2 Le département édicte les dispositions nécessaires à l’organisation et
 
-à la tenue de ce registre.41
+à la tenue de ce registre.42
 Art. 32
 B. Rapports des 1 Les usagers peuvent exiger que, dans la régularisation du niveau et
 usagers entre eux
@@ -746,34 +753,23 @@ d’eux.
 des eaux et l’enlèvement des objets charriés, sont réglés par les cantons dans les limites des droits acquis; toutefois, si les installations
 intéressées empruntent le territoire de plusieurs cantons ou si les cours
 d’eau touchent à la frontière nationale, les prescriptions sont édictées
-par le département.42
-3 Si l’autorité n’arrive pas à concilier les intérêts des usagers sans tou-
-
-cher à des droits acquis, elle peut, sur demande, en restreindre l’exercice moyennant une indemnité à payer par les usagers qui sont avantagés de ce chef. La décision de l’autorité cantonale fixant l’indemnité
+par le département.43
+3 Si l’autorité n’arrive pas à concilier les intérêts des usagers sans toucher à des droits acquis, elle peut, sur demande, en restreindre l’exercice moyennant une indemnité à payer par les usagers qui sont avantagés de ce chef. La décision de l’autorité cantonale fixant l’indemnité
 peut être attaquée en dernière instance devant une autorité judiciaire,
-selon le droit cantonal.43
+selon le droit cantonal.44
+
 Art. 33
 b. Contribution
 obligatoire
+
+42
+43
+44
 
 1 Si des usiniers retirent un profit durable et important d’installations
 
 que des tiers ont établies à leurs frais, ils peuvent être astreints par ces
 tiers à contribuer aux frais de construction et d’entretien, à condition
-toutefois qu’ils profitent effectivement des avantages obtenus et que la
-contribution n’excède pas la valeur des bénéfices qu’ils réalisent. Elle
-peut consister en un capital ou en une redevance périodique.
-2 Les contributions sont fixées par l’autorité cantonale ou, s’il s’agit
-
-d’usines intéressant plusieurs cantons, par le département.44
-3 L’autorité compétente peut, si les circonstances l’exigent, ordonner
-
-en tout temps la constitution d’une société de tous les intéressés.
-
-41
-42
-43
-44
 
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
@@ -781,14 +777,21 @@ Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1
 (RO 1997 991; FF 1995 IV 964).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le
 1er mai 1997 (RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
 
 11
 
 721.80
 
 Police des eaux et économie hydraulique
+
+toutefois qu’ils profitent effectivement des avantages obtenus et que la
+contribution n’excède pas la valeur des bénéfices qu’ils réalisent. Elle
+peut consister en un capital ou en une redevance périodique.
+2 Les contributions sont fixées par l’autorité cantonale ou, s’il s’agit
+
+d’usines intéressant plusieurs cantons, par le département.45
+3 L’autorité compétente peut, si les circonstances l’exigent, ordonner
+en tout temps la constitution d’une société de tous les intéressés.
 
 Art. 34
 II. Formation de
@@ -810,7 +813,7 @@ société coopérative.
 
 pation aux charges, aux avantages et, le cas échéant, à la revision des
 statuts, relèvent de l’autorité cantonale ou, si les usines sont situées
-dans des cantons différents, du département.45
+dans des cantons différents, du département.46
 3 Les autres contestations entre sociétaires sont du ressort des tribu-
 
 naux ordinaires.
@@ -821,15 +824,32 @@ a. Conditions
 1 Si plusieurs usagers ont un avantage notable à former une société,
 
 l’autorité cantonale peut ordonner la constitution de la société. Ce droit
-appartient au département si les droits d’utilisation intéressent le territoire de plusieurs cantons et que ceux-ci ne puissent s’entendre.46
+appartient au département si les droits d’utilisation intéressent le territoire de plusieurs cantons et que ceux-ci ne puissent s’entendre.47
 2 Cette mesure ne sera prise qu’à la requête de la majorité des intéres-
 
 sés, représentant la majeure partie de la force, et à la condition que les
 installations communes n’imposent à aucun des participants des charges excédant ses ressources.
 3 Si un droit d’utilisation est accordé après la constitution de la société,
-
 l’autorité peut obliger le titulaire à entrer dans la société en payant une
 contribution équitable.
+
+45
+46
+47
+
+12
+
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+
+L sur les foces hydrauliques
+
+721.80
+
 Art. 37
 b. Statuts
 
@@ -844,21 +864,6 @@ s’entendre.
 société, la participation de ses membres aux charges et aux avantages
 communs, la revision des statuts et la dissolution de la société.
 3 Toute modification des statuts doit être approuvée par l’autorité.
-
-45
-46
-
-12
-
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-
-L sur les foces hydrauliques
-
-721.80
-
 4 Si les circonstances changent ou que des raisons d’équité l’exigent,
 
 l’autorité peut, après avoir entendu la société, reviser les statuts.
@@ -872,24 +877,36 @@ Chapitre III Des concessions de droits d’eau
 Art. 38
 A. Compétence
 
-1 Les concessions de droits d’eau sont accordées par l’autorité compé-
-
-tente du canton dans le territoire duquel se trouve la section de cours
+1 Les concessions de droits d’eau sont accordées par l’autorité compétente du canton dans le territoire duquel se trouve la section de cours
 d’eau à utiliser.
 2 Si une section de cours d’eau emprunte le territoire de plusieurs can-
 
 tons, les droits d’eau sont octroyés par les cantons intéressés. Si ceuxci ne peuvent s’entendre dans un délai raisonnable, le département
-octroie la concession. Il statue de même sur les contestations qui s’élèvent entre cantons relativement à l’étendue des droits que la concession leur réserve et à la façon de les exercer en commun.47
+octroie la concession. Il statue de même sur les contestations qui s’élèvent entre cantons relativement à l’étendue des droits que la concession leur réserve et à la façon de les exercer en commun.48
 3 Enfin, le département octroie les droits d’eau sur les sections tou-
 
-chant à la frontière nationale.48
+chant à la frontière nationale.49
 Art. 39
 B. Intérêt public
 
+48
+49
+
 En statuant sur les demandes de concession, l’autorité tient compte de
 l’intérêt public, de l’utilisation rationnelle du cours d’eau et des intérêts existants.
-Art. 40
 
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+
+13
+
+721.80
+
+Police des eaux et économie hydraulique
+
+Art. 40
 C. Concessionnaire
 I. En général
 
@@ -898,45 +915,26 @@ I. En général
 concession est accordée à une personne physique ou morale
 nominalement désignée ou à une communauté de personnes.
 
-2 à 4 …49.
+2 à 4 …50
 
 Art. 41
 II. En cas de
 compétition
 
-47
-48
-49
-
 En cas de compétition, la préférence est donnée à l’entreprise qui sert
 le mieux l’intérêt public, et, si les entreprises en compétition le servent
-
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Abrogés par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991;
-FF 1995 IV 964).
-
-13
-
-721.80
-
-Police des eaux et économie hydraulique
-
 dans la même mesure, à celle qui assure la meilleure utilisation du
 cours d’eau.
-Art. 42
+
 III. Transfert
 
 1 La concession ne peut être transférée sans l’agrément de l’autorité
 
+Art. 42
 concédante.
-2 L’agrément ne peut être refusé si l’acquéreur satisfait à toutes les exi-
-
-gences de la concession et si le transfert n’est pas contraire à l’intérêt
+2 L’agrément ne peut être refusé si l’acquéreur satisfait à toutes les exigences de la concession et si le transfert n’est pas contraire à l’intérêt
 public.
-3 …50
+3 …51
 
 Art. 43
 D. Droit du
@@ -949,25 +947,12 @@ limites de l’acte de concession le droit d’utiliser le cours d’eau.
 2 Une fois concédé, le droit d’utilisation ne peut être retiré ou restreint
 
 sauf pour cause d’utilité publique et moyennant indemnité
-3 …51
+3 …52
 
 Art. 44
 II. Restriction du
 fait de travaux
 publics
-
-1 Si l’utilisation de la force est entravée de façon permanente par des
-
-travaux publics modifiant le cours d’eau, le concessionnaire a droit à
-une indemnité à moins qu’il ne puisse, sans frais excessifs, adapter son
-usine au cours d’eau modifié. L’autorité qui fait exécuter les travaux
-fixe l’indemnité en se fondant sur la prétention émise par le concessionnaire.52
-2 Si la construction ou l’exploitation d’une usine sont entravées ou
-
-interrompues temporairement par des travaux de correction du cours
-d’eau, ou par d’autres travaux de la police des eaux, le concessionnaire
-n’a droit à aucune indemnité, à moins que ces travaux ne soient prolongés sans nécessité.
-3 …53
 
 50
 51
@@ -976,18 +961,32 @@ n’a droit à aucune indemnité, à moins que ces travaux ne soient prolongés 
 
 14
 
+1 Si l’utilisation de la force est entravée de façon permanente par des
+
+travaux publics modifiant le cours d’eau, le concessionnaire a droit à
+une indemnité à moins qu’il ne puisse, sans frais excessifs, adapter son
+usine au cours d’eau modifié. L’autorité qui fait exécuter les travaux
+fixe l’indemnité en se fondant sur la prétention émise par le concessionnaire.53
+
+Abrogés par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991;
+FF 1995 IV 964).
 Abrogé par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991;
 FF 1995 IV 964).
 Abrogé par le ch. 29 de l’annexe à la LF du 4 oct. 1991, avec effet au 1er janv. 1994
 (RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
 Nouvelle teneur selon le ch. 29 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
-Abrogé par le ch. 29 de l’annexe à la LF du 4 oct. 1991 , avec effet au 1er janv. 1994
-(RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
 
 L sur les foces hydrauliques
 
 721.80
+
+2 Si la construction ou l’exploitation d’une usine sont entravées ou
+
+interrompues temporairement par des travaux de correction du cours
+d’eau, ou par d’autres travaux de la police des eaux, le concessionnaire
+n’a droit à aucune indemnité, à moins que ces travaux ne soient prolongés sans nécessité.
+3 …54
 
 Art. 45
 III. Rapports
@@ -1009,45 +1008,24 @@ opposent.
 2 Les contestations relatives à l’exercice du droit d’expropriation sont
 
 tranchées par l’autorité concédante, à moins qu’il ne s’agisse d’exproprier un droit d’utilisation qu’elle a concédé elle-même; dans ce cas,
-les contestations relèvent du département.54
+les contestations relèvent du département.55
 3 Si des immeubles nécessaires à la réalisation des travaux sont situés
 dans un canton autre que celui qui a octroyé la concession, le droit
-d’expropriation est accordé par le département.55
+d’expropriation est accordé par le département.56
 4 Si la concession est accordée par le département, celui qui la requiert
 
 dispose du droit d’expropriation prévu par la loi fédérale du 20 juin
-1930 sur l’expropriation (LEx)56.57
-Art. 4758
-b. Droit applicable
-
-La procédure d’expropriation et l’indemnisation sont régies par la
-LEx59; les dispositions contraires fixées dans la présente loi sont réservées.
-
-E. Obligations
-du concessionnaire
-I. En vertu de la
-concession
-1. En général
-
-1 L’autorité
-
-Art. 48
+1930 sur l’expropriation (LEx)57.58
 
 54
 55
-
 56
-57
 
+57
 58
 
-59
-
-concédante fixe, conformément au droit cantonal, les
-prestations et conditions imposées au concessionnaire, telles que taxes,
-redevance annuelle, livraison d’eau ou d’énergie, durée de la concession, normes des tarifs électriques, participation de la communauté au
-bénéfice, droit de retour et rachat.
-
+Abrogé par le ch. 29 de l’annexe à la LF du 4 oct. 1991 , avec effet au 1er janv. 1994
+(RO 1992 288, 1993 877 art. 2, al. 1; FF 1991 II 461).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la
@@ -1057,10 +1035,6 @@ RS 711
 Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071;
 FF 1998 2221).
-Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er mars 2000
-(RO 1999 3071; FF 1998 2221).
-RS 711
 
 15
 
@@ -1068,6 +1042,23 @@ RS 711
 
 Police des eaux et économie hydraulique
 
+Art. 4759
+b. Droit applicable
+
+La procédure d’expropriation et l’indemnisation sont régies par la
+LEx60; les dispositions contraires fixées dans la présente loi sont réservées.
+Art. 48
+
+E. Obligations
+du concessionnaire
+I. En vertu de la
+concession
+1. En général
+
+1 L’autorité concédante fixe, conformément au droit cantonal, les
+prestations et conditions imposées au concessionnaire, telles que taxes,
+redevance annuelle, livraison d’eau ou d’énergie, durée de la concession, normes des tarifs électriques, participation de la communauté au
+bénéfice, droit de retour et rachat.
 2 La totalité de ces prestations ne doit pas grever sensiblement l’utili-
 
 sation de la force.
@@ -1075,31 +1066,59 @@ sation de la force.
 
 force, le département peut, après avoir entendu le canton, fixer le
 maximum des charges du concessionnaire en plus de la redevance
-annuelle et des taxes.60 Il peut en réserver l’augmentation pour le cas
+annuelle et des taxes.61 Il peut en réserver l’augmentation pour le cas
 où les circonstances se modifieraient sensiblement en faveur du concessionnaire.
-Art. 4961
+Art. 4962
 2. Taxes et
 redevance
 annuelle
 a. En général
 
-1 La redevance hydraulique annuelle ne peut excéder 80 francs par
+1 La redevance hydraulique annuelle ne peut excéder 110 francs par
 
-kilowatt théorique jusqu’à fin 2010, 100 francs jusqu’à fin 2014 et 110
-francs jusqu’à fin 2019. Sur ces montants, la Confédération peut
-percevoir au plus 1 franc par kilowatt théorique afin d’assurer les
-montants compensatoires alloués aux cantons et aux communes en
-vertu de l’art. 22, al. 3 à 5.62 Si les rapports internationaux sont touchés, la Confédération veille à ce que chaque modification du taux
-maximal de la redevance hydraulique fasse l’objet d’un accord international.
+kilowatt théorique jusqu’à fin 2024. Sur ce montant, la Confédération
+peut percevoir au plus 1 franc par kilowatt théorique afin de financer
+les montants compensatoires alloués aux cantons et aux communes en
+vertu de l’art. 22, al. 3 à 5.63
 1bis En temps utile, le Conseil fédéral soumet à l’Assemblée fédérale
 un projet d’acte fixant le taux maximal de la redevance hydraulique
-applicable à partir du 1er janvier 2020. 63
-2 Les usines faisant l’objet d’une concession et l’énergie qu’elles pro-
+applicable à partir du 1er janvier 2025.64
+2 Les aménagements hydro-électriques faisant l’objet d’une concession
 
-duisent ne peuvent être grevées d’impôts spéciaux. Toutefois, si la
-législation cantonale fixe une redevance maximum inférieure au taux
-admis par les prescriptions fédérales, le canton peut percevoir un impôt
-spécial, pourvu que les deux taxes réunies n’excèdent pas ce taux.
+et l’énergie qu’ils produisent ne peuvent être grevés d’impôts spé-
+
+59
+
+60
+61
+62
+63
+64
+
+16
+
+Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 1999 3071; FF 1998 2221).
+RS 711
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3099; FF 2018 3539).
+Introduit par le ch. I 1 de la LF du 18 juin 2010 (RO 2010 5061; FF 2009 1019 1045,
+2010 321). Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3099; FF 2018 3539).
+
+L sur les foces hydrauliques
+
+721.80
+
+ciaux.65 Toutefois, si la législation cantonale fixe une redevance
+maximum inférieure au taux admis par les prescriptions fédérales, le
+canton peut percevoir un impôt spécial, pourvu que les deux taxes réunies
+n’excèdent pas ce taux.
 3 La taxe de concession, la redevance annuelle et les autres prestations
 
 ne seront pas plus élevées pour l’énergie dérivée dans d’autres cantons
@@ -1109,27 +1128,6 @@ que pour l’énergie employée dans le canton même.
 1 mégawatt sont exemptés de la redevance hydraulique annuelle. Pour
 ceux dont la puissance s’échelonne entre 1 et 2 mégawatts, il convient
 de prévoir, au plus, une augmentation linéaire allant jusqu’au maximum prévu à l’al. 1.
-
-60
-61
-62
-63
-
-16
-
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur des 1re et 2e phrases selon le ch. I 1 de la LF du 18 juin 2010, en vigueur
-depuis le 1er janv. 2011 (RO 2010 5061; FF 2009 1019 1045, 2010 321).
-Introduit par le ch. I 1 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5061; FF 2009 1019 1045, 2010 321).
-
-L sur les foces hydrauliques
-
-721.80
-
 Art. 50
 b. Réduction
 durant la période
@@ -1139,18 +1137,64 @@ de construction
 
 vance.
 2 Pendant les six premières années à partir de l’expiration du délai de
-
 construction, le concessionnaire peut exiger que la redevance annuelle
 soit réduite en proportion de la force effectivement utilisée, mais de
 moitié au plus.
+
+Art. 50a66
+bbis. Réduction
+en cas d’octroi
+de contributions
+d’investissement
+
+réductions suivantes s’appliquent aux aménagements hydroélectriques pour lesquels une contribution d’investissement est versée
+conformément à l’art. 26 de la loi du 30 septembre 2016 sur l’énergie
+(LEne)67:
+
+1 Les
+
+a.
+
+aucune redevance hydraulique ne peut être perçue sur la puissance théorique totale d’une nouvelle installation (art. 24, al. 1,
+let. b, ch. 1, LEne) pendant le délai accordé pour sa construction
+et pendant les dix ans qui suivent sa mise en service;
+
+b.
+
+aucune redevance hydraulique ne peut être perçue sur la puissance théorique supplémentaire d’une installation existante qui a
+été notablement agrandie ou rénovée (art. 24, al. 1, let. b, ch. 2,
+LEne) pendant les dix ans qui suivent sa mise en service.
+
+2 Les réductions s’appliquent aussi aux impôts spéciaux mentionnés à
+
+l’art. 49, al. 2.
+
+65
+66
+67
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3099; FF 2018 3539).
+Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3099; FF 2018 3539).
+RS 730.0
+
+17
+
+721.80
+
+Police des eaux et économie hydraulique
+
 Art. 51
 c. Calcul de la
 redevance
+maximum
+exigible68
 
-1 La puissance qui fait règle pour le calcul de la redevance est la puis-
+1 La puissance théorique déterminante pour le calcul de la redevance
 
-sance théorique moyenne de l’eau, calculée d’après les hauteurs de
-chute et les débits utilisables.
+est la puissance théorique moyenne de l’eau, calculée d’après les
+hauteurs de chute et les débits utilisables.69
 2 La hauteur de chute utilisable est définie par la différence des ni-
 
 veaux d’eau mesurés entre la prise d’eau et le point de déversement
@@ -1161,16 +1205,16 @@ tées effectivement par le cours d’eau, jusqu’à concurrence du débit
 maximum que peuvent absorber les installations prévues dans la concession.
 4 Le Conseil fédéral édicte les dispositions de détail nécessaires.
 
-Art. 5264
+Art. 5270
 3. Concessions
 fédérales
 
 Si la concession est accordée par le département, celui-ci fixe, après
 avoir entendu les cantons et en tenant compte équitablement de leur
 législation, les prestations dues à chacun d’eux.
-Art. 52a65
+Art. 52a71
 
-4. Emoluments
+4. Émoluments
 en cas de
 concessions
 fédérales
@@ -1182,29 +1226,35 @@ Art. 53
 II. En vertu
 de la loi
 
-64
-65
-
 1 Le concessionnaire est tenu de fournir aux communes l’eau indispen-
 
 sable à leurs services publics si elles ne peuvent s’en procurer ailleurs
 qu’à des frais excessifs. Toutefois la dérivation d’eau ne doit pas entraver sérieusement l’exploitation de l’usine.
+2 Les exercices de sapeurs-pompiers doivent gêner le moins possible
 
+l’exploitation.
+
+68
+69
+70
+71
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3099; FF 2018 3539).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3099; FF 2018 3539).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 
-17
+L sur les foces hydrauliques
 
 721.80
 
-Police des eaux et économie hydraulique
-
-2 Les exercices de sapeurs-pompiers doivent gêner le moins possible
-
-l’exploitation.
-Art. 5466
+Art. 5472
 F. Teneur de la
 concession
 I. Dispositions
@@ -1266,9 +1316,7 @@ Art. 55
 II. Dispositions
 facultatives
 
-66
-
-18
+72
 
 Outre les dispositions obligatoires, les concessions peuvent contenir
 d’autres prescriptions, notamment:
@@ -1285,20 +1333,22 @@ c.
 
 sur la participation de la communauté concédante à l’administration et sur sa part aux bénéfices;
 
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 991; FF 1995 IV 964).
-
-L sur les foces hydrauliques
-
 d.
-
-721.80
 
 sur les tarifs pour la vente de l’énergie, sur la cession de
 l’énergie à titre gratuit ou à prix réduit, sur la réduction des
 prix de vente en raison du rendement financier et sur l’alimentation d’une région en énergie;
 
-e.67 …
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+(RO 1997 991; FF 1995 IV 964).
+
+19
+
+721.80
+
+Police des eaux et économie hydraulique
+
+e.73 …
 Art. 56
 III. Comptabilité
 
@@ -1321,7 +1371,7 @@ normale
 Le Conseil fédéral peut établir, dans les limites de la présente loi, des
 dispositions types, servant de règle à l’autorité concédante pour
 l’octroi de concessions ou de certaines catégories de concessions.
-Art. 5868
+Art. 5874
 
 G. Durée de la
 concession
@@ -1329,7 +1379,7 @@ concession
 La durée de la concession est de quatre-vingts ans au plus, à compter
 de la mise en service de l’aménagement. L’art. 58a, al. 2, demeure
 réservé.
-Art. 58a69
+Art. 58a75
 
 Gbis. Renouvellement de la
 concession
@@ -1341,10 +1391,17 @@ avant cette date.
 
 présentée au moins quinze ans avant l’échéance de celle-ci. Les autorités compétentes décident, au moins dix ans avant l’expiration, si, en
 principe, elles sont prêtes à l’accorder.
+3 Les nouvelles prescriptions sur les débits résiduels s’appliquent sans
 
-67
-68
-69
+restrictions cinq ans au plus tard après la date fixée pour l’expiration
+de la concession.
+4 La durée maximale d’une concession renouvelée avant son échéance
+
+se compte à partir du jour de l’entrée en vigueur convenue avec le con73
+74
+75
+
+20
 
 Abrogée par le ch. I de la LF du 13 déc. 1996, avec effet au 1er mai 1997 (RO 1997 991;
 FF 1995 IV 964).
@@ -1353,19 +1410,11 @@ Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1
 Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 
-19
-
 721.80
 
-Police des eaux et économie hydraulique
+L sur les foces hydrauliques
 
-3 Les nouvelles prescriptions sur les débits résiduels s’appliquent sans
-
-restrictions cinq ans au plus tard après la date fixée pour l’expiration
-de la concession.
-4 La durée maximale d’une concession renouvelée avant son échéance
-
-se compte à partir du jour de l’entrée en vigueur convenue avec le concessionnaire. Cette dernière doit avoir lieu au plus tard 25 ans après la
+cessionnaire. Cette dernière doit avoir lieu au plus tard 25 ans après la
 décision d’octroi de la concession.
 Art. 59
 H. Immatriculation au registre
@@ -1388,12 +1437,11 @@ les cantons, sous réserve des dispositions suivantes.
 un délai convenable est fixé, durant lequel il pourra être fait opposition
 à l’octroi de la concession, pour atteinte à des intérêts publics ou privés.
 3 La publication ne peut entraîner la perte des droits qui n’auraient pas
-
 été déclarés en temps utile.
 3bis La concession peut être octroyée sans appel d’offres. La procédure
 
 d’octroi des concessions
-discriminatoire.70
+discriminatoire.76
 
 doit
 
@@ -1409,7 +1457,7 @@ non-
 
 un espace limité, ne concernent qu’un ensemble restreint et clairement
 défini de personnes et dont les effets sont moindres. Lorsqu’ils renoncent à l’enquête publique visée à l’al. 2, les cantons garantissent que
-les personnes concernées peuvent néanmoins faire valoir leurs droits.71
+les personnes concernées peuvent néanmoins faire valoir leurs droits.77
 4 Le Conseil fédéral peut édicter d’autres dispositions de procédure.
 
 Art. 61
@@ -1419,13 +1467,11 @@ intercantonaux
 1 Si la concession intéresse plusieurs cantons, chacun d’eux appliquera
 
 sa propre procédure.
-2 En cas de contestation, le département statue.72
+2 En cas de contestation, le département statue.78
 
-70
-71
-72
-
-20
+76
+77
+78
 
 Introduit par le ch. I 1 de la LF du 23 déc. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2012 3229; FF 2011 2711 3659).
@@ -1434,11 +1480,13 @@ le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 
+21
+
 721.80
 
-L sur les foces hydrauliques
+Police des eaux et économie hydraulique
 
-Art. 6273
+Art. 6279
 III. Concessions
 fédérales
 1. Compétences
@@ -1446,13 +1494,11 @@ fédérales
 1 Lorsqu’il octroie la concession, le département statue également sur
 
 l’approbation des plans nécessaires à la construction ou à la modification des installations.
-2 La procédure de concession est régie par la présente loi et, subsidiai-
-
-rement, par la LEx74.
+2 La procédure de concession est régie par la présente loi et, subsidiairement, par la LEx80.
 2bis La concession peut être octroyée sans appel d’offres. La procédure
 
 d’octroi des concessions
-discriminatoire.75
+discriminatoire.81
 
 doit
 
@@ -1472,7 +1518,7 @@ fédéral.
 requis. Le droit cantonal est pris en compte dans la mesure où il
 n’entrave pas de manière disproportionnée l’accomplissement des
 tâches du concessionnaire.
-Art. 62a76
+Art. 62a82
 2. Procédure
 ordinaire
 a. Ouverture
@@ -1480,7 +1526,7 @@ a. Ouverture
 La demande de concession doit être adressée avec les documents
 requis à l’office. Ce dernier vérifie si le dossier est complet et, au
 besoin, le fait compléter.
-Art. 62b77
+Art. 62b83
 
 b. Piquetage
 
@@ -1492,13 +1538,15 @@ les modifications requises par l’ouvrage projeté.
 
 vent être adressées sans retard à l’office, mais au plus tard à l’expiration du délai de mise à l’enquête.
 
-73
+79
 
-74
-75
-76
+80
+81
+82
 
-77
+83
+
+22
 
 Nouvelle teneur selon le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er mars 2000
@@ -1513,13 +1561,11 @@ Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la s
 des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071;
 FF 1998 2221).
 
-21
+L sur les foces hydrauliques
 
 721.80
 
-Police des eaux et économie hydraulique
-
-Art. 62c78
+Art. 62c84
 c. Consultation,
 publication et
 mise à l’enquête
@@ -1528,22 +1574,23 @@ mise à l’enquête
 
 prononcer dans les trois mois. Si la situation le justifie, il peut exceptionnellement prolonger ce délai.
 2 La demande doit être publiée dans les organes officiels des cantons et
+
 des communes concernés et mise à l’enquête pendant 30 jours.
 3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à
 
-44 LEx79.
-Art. 62d80
+44 LEx85.
+Art. 62d86
 d. Avis personnel
 
 Celui qui requiert la concession adresse aux intéressés, au plus tard
-lors de la mise à l’enquête de la demande, un avis personnel les informant des droits à exproprier, conformément à l’art. 31 LEx81.
-Art. 62e82
+lors de la mise à l’enquête de la demande, un avis personnel les informant des droits à exproprier, conformément à l’art. 31 LEx87.
+Art. 62e88
 
 e. Opposition
 
 1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
 
-cembre 1968 sur la procédure administrative83 ou de la LEx84 peut
+cembre 1968 sur la procédure administrative89 ou de la LEx90 peut
 faire opposition auprès de l’office pendant le délai de mise à l’enquête.
 Toute personne qui n’a pas fait opposition est exclue de la suite de la
 procédure.
@@ -1553,18 +1600,16 @@ des d’indemnité ou de réparation en nature doivent être déposées dans
 le même délai. Les oppositions et les demandes déposées ultérieurement en vertu des art. 39 à 41 LEx doivent être adressées à l’office.
 3 Les communes font valoir leurs droits par voie d’opposition.
 
-78
-
-79
-80
-
-81
-82
-
-83
 84
 
-22
+85
+86
+
+87
+88
+
+89
+90
 
 Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071;
@@ -1580,12 +1625,14 @@ FF 1998 2221).
 RS 172.021
 RS 711
 
-L sur les foces hydrauliques
+23
 
 721.80
 
-Art. 62f 85
-f. Elimination
+Police des eaux et économie hydraulique
+
+Art. 62f 91
+f. Élimination
 des divergences
 au sein de
 l’administration
@@ -1593,14 +1640,14 @@ fédérale
 
 La procédure d’élimination des divergences au sein de l’administration
 fédérale est régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration86.
-Art. 62g87
+l’organisation du gouvernement et de l’administration92.
+Art. 62g93
 
 3. Décision
 
 Lorsqu’il octroie la concession, le département statue également sur
 les oppositions en matière d’expropriation.
-Art. 62h88
+Art. 62h94
 
 4. Procédure
 simplifiée
@@ -1614,8 +1661,7 @@ qu’un ensemble restreint et bien défini de personnes;
 
 b.
 
-aux transformations d’installations intervenant durant la
-période de validité de la concession qui n’altèrent pas sensiblement l’aspect extérieur du site, n’affectent pas les intérêts
+aux transformations d’installations intervenant durant la période de validité de la concession qui n’altèrent pas sensiblement l’aspect extérieur du site, n’affectent pas les intérêts
 dignes de protection de tiers et n’ont que des effets minimes
 sur l’aménagement du territoire et sur l’environnement;
 
@@ -1636,12 +1682,14 @@ des communes. Il leur accorde un délai raisonnable pour se prononcer.
 surplus, la procédure ordinaire d’octroi de la concession est
 applicable. En cas de doute, cette dernière est appliquée.
 
-85
+91
 
-86
-87
+92
+93
 
-88
+94
+
+24
 
 Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071;
@@ -1654,13 +1702,11 @@ Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la s
 des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071;
 FF 1998 2221).
 
-23
+L sur les foces hydrauliques
 
 721.80
 
-Police des eaux et économie hydraulique
-
-Art. 62i89
+Art. 62i95
 5. Procédure
 d’estimation;
 envoi en
@@ -1670,53 +1716,49 @@ anticipé
 1 Après clôture de la procédure d’octroi de la concession, une procé-
 
 dure d’estimation est ouverte, au besoin, devant la commission
-d’estimation, conformément à la LEx90. Seules les prétentions qui ont
+d’estimation, conformément à la LEx96. Seules les prétentions qui ont
 été produites sont prises en considération.
 2 L’office transmet au président de la commission d’estimation les
 
 plans approuvés, le plan d’expropriation, le tableau des droits expropriés ainsi que les prétentions qui ont été produites.
 3 Le président de la commission d’estimation peut autoriser l’envoi en
-
 possession anticipé lorsque la décision d’octroi de la concession est
 exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il
 ne bénéficie pas de l’entrée en possession anticipée. Au surplus,
 l’art. 76 LEx est applicable.
-Art. 62k91
+
+Art. 62k97
 6. Participation
 des cantons
 
 1 Lorsque la construction d’installations, notamment l’excavation de
-
 galeries et de cavernes, produit une quantité considérable de matériaux
 qui ne peuvent être ni recyclés ni entreposés à proximité de l’installation, les cantons concernés désignent les sites nécessaires à leur
 élimination.
 2 Si le canton concerné n’a pas délivré d’autorisation ou que celle-ci
-
 n’est pas encore entrée en force lorsque le département rend sa décision, ce dernier peut désigner un site pour l’entreposage intermédiaire
 des matériaux et fixer les charges et conditions nécessaires à son utilisation. En pareil cas, les dispositions de la présente loi relatives à la
 procédure sont applicables. Le canton désigne les sites nécessaires à
 l’élimination des matériaux dans un délai de cinq ans.
-Art. 6392
+
+Art. 6398
 K. Fin de la
 concession
 I. Rachat
 
 1 La communauté qui dispose de la force d’un cours d’eau peut se
-
 réserver un droit de rachat lors de l’octroi de la concession.
 2 Le rachat ne peut être exercé qu’une fois les deux tiers de la durée de
 
 la concession écoulés; le délai de notification ne peut être inférieur à
 cinq ans.
 
-89
+95
 
-90
-91
+96
+97
 
-92
-
-24
+98
 
 Introduit par le le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071;
@@ -1728,9 +1770,11 @@ FF 1998 2221).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 
-L sur les foces hydrauliques
+25
 
 721.80
+
+Police des eaux et économie hydraulique
 
 3 Sauf dispositions contraires de la concession et du droit cantonal
 
@@ -1778,7 +1822,7 @@ IV. Conséquences de
 l’extinction
 1. En général
 
-A moins que la concession n’en dispose autrement, le concessionnaire
+À moins que la concession n’en dispose autrement, le concessionnaire
 dont les installations cessent d’être utilisées par suite de l’extinction ou
 de la caducité de la concession est tenu d’exécuter les travaux nécessaires pour prévenir les dangers résultant de la cessation de l’exploitation.
 
@@ -1790,12 +1834,14 @@ cantonaux
 1 Lorsqu’une usine fait retour à la communauté concédante, celle-ci a
 
 Art. 67
+
+26
+
 le droit, à moins que la concession n’en dispose autrement:
 a.
 
 de reprendre gratuitement les installations de retenue et de
-prise d’eau, les canaux d’amenée ou de fuite, les moteurs
-hydrauliques et les bâtiments qui les abritent, que ces ouvrages
+prise d’eau, les canaux d’amenée ou de fuite, les moteurs hydrauliques et les bâtiments qui les abritent, que ces ouvrages
 soient établis sur le domaine public ou sur le domaine privé,
 ainsi que le sol servant à l’exploitation de ces installations;
 
@@ -1803,11 +1849,9 @@ b.
 
 de reprendre, moyennant une indemnité équitable, les installations servant à la production et au transport de l’énergie.
 
-25
+L sur les foces hydrauliques
 
 721.80
-
-Police des eaux et économie hydraulique
 
 2 Le concessionnaire peut exiger que la communauté reprenne les ins-
 
@@ -1823,11 +1867,11 @@ d’agrandissement, pour autant qu’il ait procédé à la modernisation ou à
 l’agrandissement en accord avec la communauté titulaire du droit de
 retour. Le dédommagement correspond au plus à la valeur résiduelle
 de l’investissement, compte tenu des taux d’amortissement usuels dans
-la branche et des fluctuations monétaires.93
+la branche et des fluctuations monétaires.99
 5 La communauté titulaire du droit de retour peut, avec l’assentiment
-
 du concessionnaire, apporter la valeur du droit de retour comme participation dans l’entreprise existante. Elle peut l’utiliser de toute autre
-façon conforme à l’intérêt public.94
+façon conforme à l’intérêt public.100
+
 Art. 68
 b. Cours d’eau
 intercantonaux
@@ -1839,7 +1883,7 @@ la copropriété de ces cantons. La part de chaque canton est fixée dans
 la proportion où il contribue à créer la force.
 2 Si les cantons ne peuvent s’entendre sur l’usage des installations et
 
-sur la part de chacun d’eux, le département statue (art. 6).95
+sur la part de chacun d’eux, le département statue (art. 6).101
 Art. 69
 3. Par suite
 d’expiration, de
@@ -1854,28 +1898,26 @@ propriété de la communauté concédante. Demeurent réservées les disposition
 
 utilisées, la communauté payera une indemnité équitable au concessionnaire.
 3 Si le concessionnaire perd ses droits par suite de déchéance ou de
-
 renonciation, la communauté conserve la faculté de reprendre l’usine
-93
-94
-95
 
-26
+99
 
 Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
-Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+100 Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+101 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
 
-L sur les foces hydrauliques
+27
 
 721.80
 
+Police des eaux et économie hydraulique
+
 en vertu des dispositions de la concession sur le rachat ou le retour. Il
 sera tenu compte de l’exercice anticipé de ces droits.
-Art. 69a96
+Art. 69a102
 V. Travaux de
 transformation
 avant
@@ -1893,7 +1935,7 @@ I. Entre usagers
 Les contestations entre le concessionnaire et d’autres usagers du même
 cours d’eau relativement à l’étendue de leurs droits sont du ressort des
 tribunaux.
-Art. 7197
+Art. 71103
 
 II. Entre
 l’autorité
@@ -1906,9 +1948,8 @@ sion, les contestations entre le concessionnaire et l’autorité concédante
 au sujet des droits et des obligations découlant de la concession relèvent en première instance de l’autorité judiciaire cantonale, en seconde
 instance du Tribunal fédéral.
 2 Si la concession a été accordée par plusieurs cantons, par le Conseil
-
 fédéral ou par le département, ce dernier rend une décision en cas de
-litige. Cette décision est sujette à recours conformément aux dispositions générales de la procédure fédérale.98
+litige. Cette décision est sujette à recours conformément aux dispositions générales de la procédure fédérale.104
 
 Chapitre IV
 Dispositions d’exécution et dispositions transitoires
@@ -1924,26 +1965,24 @@ I. En général
 
 qui ne sont pas applicables aux petites usines hydrauliques.
 
-96
-97
-98
+102
 
 Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
+103 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997
 (RO 1997 991; FF 1995 IV 964).
-Nouvelle teneur selon le ch. 67 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur
+104 Nouvelle teneur selon le ch. 67 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
-27
+28
+
+L sur les foces hydrauliques
 
 721.80
 
-Police des eaux et économie hydraulique
+3 …105
 
-3 …99
-
-Art. 73100
+Art. 73106
 II. Commission
 d’économie des
 eaux
@@ -1959,24 +1998,22 @@ I. Effet rétroactif
 
 1 Les art. 7a, 8, 9, 12 à 16 et le chapitre II sont applicables à tous les
 
-droits d’eau existants.101
-2 Sont
-
-applicables aux droits d’eau constitués antérieurement au
+droits d’eau existants.107
+2 Sont applicables aux droits d’eau constitués antérieurement au
 25 octobre 1908, les dispositions du chapitre III concernant: les travaux publics entravant l’exploitation d’une usine (art. 44), le droit
 d’expropriation (art. 46, 47), la fourniture d’eau pour des services
 publics (art. 53) et les contestations (art. 70 et 71). Toutefois si, postérieurement à cette date, un supplément de force est concédé au propriétaire d’une ancienne usine, les dispositions de la présente loi sur
 les prestations périodiques sont applicables à la force supplémentaire.
-
-3 …102
+3 …108
 3bis L’art. 49, al. 1 est applicable dans la mesure où il ne porte pas
-atteinte à des droits acquis.103
+
+atteinte à des droits acquis.109
 4 L’art.
 
 50 n’est pas applicable aux droits d’eau accordés entre le
 25 octobre 1908 et l’entrée en vigueur de la présente loi.
 
-5 …104
+5 …110
 
 Art. 75
 II. Mesures
@@ -1989,16 +2026,14 @@ ront les dispositions d’exécution qui sont de leur ressort et dresseront
 le registre des droits d’eau pour leur territoire.
 2 Ils pourront édicter ces dispositions par voie d’ordonnance.
 
-99
-100
+105
+106
 
-101
-102
-103
+107
+108
+109
 
-104
-
-28
+110
 
 Abrogé par le ch. 67 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
@@ -2014,15 +2049,16 @@ teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 19
 (RO 1997 991; FF 1995 IV 964).
 Disp. trans. sans objet.
 
-L sur les foces hydrauliques
+29
 
 721.80
 
-3 Afin de constater les droits d’utilisation existants, les cantons invite-
+Police des eaux et économie hydraulique
 
-ront, par sommation publique, les ayants droit à les produire; les droits
+3 Afin de constater les droits d’utilisation existants, les cantons inviteront, par sommation publique, les ayants droit à les produire; les droits
 non produits pourront être déclarés nuls ou présumés tels.
-Art. 75a105
+
+Art. 75a111
 III. Dispositions
 transitoires
 relatives à la
@@ -2032,8 +2068,7 @@ modification du
 Les anciennes règles de procédure s’appliquent:
 a.
 
-aux demandes d’approbation des plans en cours d’examen
-depuis deux ans ou plus;
+aux demandes d’approbation des plans en cours d’examen depuis deux ans ou plus;
 
 b.
 
@@ -2052,19 +2087,13 @@ aux recours pendants.
 Art. 76
 Le Conseil fédéral fixe l’époque de l’entrée en vigueur de la présente
 loi.
-Date de l’entrée en vigueur: 1er janvier 1918106
+Date de l’entrée en vigueur: 1er janvier 1918112
 
-105
+111
 
 Introduit par le ch. I 6 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er mars 2000 (RO 1999 3071;
 FF 1998 2221).
-106 ACF du 20 avril 1917
-
-29
-
-721.80
+112 ACF du 20 avril 1917
 
 30
-
-Police des eaux et économie hydraulique
