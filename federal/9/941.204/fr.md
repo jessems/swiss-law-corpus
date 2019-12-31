@@ -5,1713 +5,876 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/607"
 title: "Ordonnance du 5 septembre 2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages (Ordonnance sur les déclarations de quantité, ODqua)"
 short: "ODqua"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/607/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-607-20190101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/607/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-607-20200101-fr-xml-11.xml"
+format: "akn"
 ---
 
 941.204
-Ordonnance
-sur les déclarations de quantité dans la vente en vrac et
-sur les préemballages
+
+Ordonnance<br>sur les déclarations de quantité dans la vente en vrac et <br>sur les préemballages
+
 (Ordonnance sur les déclarations de quantité, ODqua)
-du 5 septembre 2012 (Etat le 1er janvier 2019)
+
+du 5 septembre 2012 (État le 1<sup>er</sup> janvier 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 13, al. 3, 14, al. 2 à 4, 18, al. 2 et 19 de la loi fédérale du 17 juin 2011
-sur la métrologie1,
-vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
-(LETC)2,
+
+vu les art. 13, al. 3, 14, al. 2 à 4, 18, al. 2 et 19 de la loi fédérale du 17 juin 2011 <br>sur la métrologie[^1], <br>vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^2],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et champ d’application
 
-Art. 1
+<sup>1</sup>
 
-Objet et champ d’application
+La présente ordonnance règle:
 
-1 La présente ordonnance règle:
+- a. les déclarations de quantité pour les consommateurs dans la vente en vrac et sur les préemballages;
+- b. les exigences applicables aux bouteilles récipients-mesures;
+- c.[^3] les obligations des fabricants, des importateurs et d’autres personnes responsables;
+- d.[^4] les contrôles officiels des autorités.
 
-a.
+<sup>2</sup>
 
-les déclarations de quantité pour les consommateurs dans la vente en vrac et
-sur les préemballages;
+Ne sont pas soumis aux dispositions de la présente ordonnance:
 
-b.
+- a.[^5] les préemballages dont la quantité nominale est inférieure à 5 g ou 5 ml ou supérieure à 50 kg ou 50 l; restent toutefois soumis à l’ordonnance les préemballages d’épices, d’herbes aromatiques et de cannabis d’une quantité nominale inférieure à 5 g ou 5 ml;
+- b.[^6] les préemballages de médicaments des catégories de remise A et B au sens des art. 41 et 42 de l’ordonnance du 21 septembre 2018 sur les médicaments[^7] et de la catégorie de remise C selon l’art. 25 de l’ordonnance du 17 octobre 2001 sur les médicaments[^8];
+- c. les marchandises distribuées gratuitement ou qui font partie d’une prestation globale;
+- d. les cartouches d’encre et les toners pour imprimantes.
 
-les exigences applicables aux bouteilles récipients-mesures;
-
-c.
-
-les contrôles officiels des autorités.
-
-2 Ne sont pas soumis aux dispositions de la présente ordonnance:
-
-a.
-
-les préemballages dont la quantité nominale est inférieure à 5 g ou 5 ml;
-
-b.3 les préemballages de médicaments des catégories de remise A et B au sens
-des art. 41 et 42 de l’ordonnance du 21 septembre 2018 sur les médicaments4 et de la catégorie de remise C selon l’art. 25 de l’ordonnance du 17
-octobre 2001 sur les médicaments5;
-c.
-
-les marchandises distribuées gratuitement ou qui font partie d’une prestation
-globale;
-
-d.
-
-les cartouches d’encre et les toners pour imprimantes.
-
-RO 2012 5275
-1
-RS 941.20
-2
-RS 946.51
-3
-Nouvelle teneur selon le ch. II 5 de l’annexe 8 à l’O du 14 nov. 2018 sur les autorisations
-dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
-4
-RS 812.212.21
-5
-RO 2001 3420
-
-1
-
-941.204
-Art. 2
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Définitions
+###### Art. 2 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
 
-marchandise mesurable: une marchandise dont le prix de vente est calculé
-en fonction de la quantité vendue;
+- a. *marchandise mesurable:* une marchandise dont le prix de vente est calculé en fonction de la quantité vendue;
+- b. *préemballage:* une quantité de marchandise conditionnée dans un emballage de quelque nature qu’il soit, qui est mesurée et emballée hors de la présence du consommateur, de telle sorte que la quantité de la marchandise contenue ne puisse être modifiée sans qu’il y ait ouverture ou modification décelable de l’emballage;
+- c.[^9] *vente en vrac:*vente d’une marchandise qui n’est pas offerte dans un préemballage;
+- d. *emballage multiple:* plusieurs marchandises emballées identiques ou différentes qui sont regroupées dans un préemballage;
+- e. *quantité nominale:* quantité déclarée sur le préemballage de la marchandise contenue;
+- f. *contenu:* quantité effective de la marchandise contenue dans le préemballage;
+- g. *quantité nette:* quantité d’une marchandise sans l’emballage ou autre matériel d’emballage;
+- h. *poids égoutté:* poids d’une marchandise ferme après égouttage du liquide de couverture.
 
-b.
+###### Art. 3 Détermination de la quantité
 
-préemballage: une quantité de marchandise conditionnée dans un emballage
-de quelque nature qu’il soit, qui est mesurée et emballée hors de la présence
-du consommateur, de telle sorte que la quantité de la marchandise contenue
-ne puisse être modifiée sans qu’il y ait ouverture ou modification décelable
-de l’emballage;
+<sup>1</sup> Dans le commerce, les quantités de marchandises doivent être mesurées d’après le poids, le volume, la surface, la longueur ou le nombre de pièces. La quantité nette de marchandise est déterminante.
 
-c.
+<sup>2</sup>
 
-vente en vrac: vente d’une marchandise non préemballée;
+Dans la mesure où les conditions ambiantes influent sur le volume d’une marchandise, les températures ci-après sont déterminantes pour la détermination d’une quantité:
 
-d.
+- a. température en général 20 °C;
+- b. température pour les combustibles et les carburants 15 °C.
 
-emballage multiple: plusieurs marchandises emballées identiques ou différentes qui sont regroupées dans un préemballage;
+<sup>3</sup> Le poids est égal à l’indication de la balance sans correction de la poussée aérostatique.
 
-e.
+<sup>4</sup>
 
-quantité nominale: quantité déclarée sur le préemballage de la marchandise
-contenue;
+Le Département fédéral de justice et police (DFJP) peut prévoir:
 
-f.
+- a. qu’une quantité autre que la quantité nette soit déterminante, notamment lorsque le type usuel d’emballage d’une marchandise le demande;
+- b. une température autre que celles fixées à l’al. 2 soit déterminante pour les marchandises surgelées et congelées.
 
-contenu: quantité effective de la marchandise contenue dans le préemballage;
+###### Art. 4 Déclaration de la quantité
 
-g.
+<sup>1</sup> La quantité doit être déclarée en unités légales selon l’ordonnance du 23 novembre 1994 sur les unités[^10] ou en nombre de pièces.
 
-quantité nette: quantité d’une marchandise sans l’emballage ou autre matériel d’emballage;
+<sup>2</sup> La déclaration de la quantité doit être précise. Elle ne doit contenir aucune étendue de quantité ni termes comme «environ».
 
-h.
+<sup>3</sup> La quantité minimale déclarée doit être atteinte dans chaque cas. La déclaration d’une quantité minimale doit être reconnaissable comme telle.
 
-poids égoutté: poids d’une marchandise ferme après égouttage du liquide de
-couverture.
+<sup>4</sup> Une indication de quantité exprimée en unités non métriques, en usage à l’étranger, peut figurer en plus de la déclaration de quantité définie à l’al. 1.
 
-Art. 3
+# Chapitre 2 Vente en vrac
 
-Détermination de la quantité
+###### Art. 5 Mesurage de la quantité
 
-1 Dans le commerce, les quantités de marchandises doivent être mesurées d’après le
+<sup>1</sup> Les marchandises mesurables offertes dans la vente en vrac doivent être mesurées à l’aide d’un instrument de mesure satisfaisant aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^11] et aux dispositions d’exécution du DFJP. Si le consommateur est présent, il doit pouvoir observer la prise de mesure ou l’effectuer lui-même.[^12]
 
-poids, le volume, la surface, la longueur ou le nombre de pièces. La quantité nette de
-marchandise est déterminante.
-2 Dans la mesure où les conditions ambiantes influent sur le volume d’une marchan-
+<sup>2</sup> Le DFJP peut prévoir des exceptions, notamment pour les marchandises habituellement vendues à la pièce.
 
-dise, les températures ci-après sont déterminantes pour la détermination d’une quantité:
-a.
+###### Art. 6 Contrôle de la déclaration de quantité de marchandises partiellement emballées
 
-température en général
+Toute personne qui offre des marchandises partiellement emballées à la vente, qui sont conditionnées hors de la présence du consommateur, doit fournir à celui-ci la possibilité de contrôler ou de faire contrôler au point de vente, la quantité contenue au moyen d’un instrument de mesure approprié répondant aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^13] et aux dispositions d’exécution du DFJP.
 
-20 °C;
+###### Art. 7 Emplacement de la déclaration de quantité
 
-b.
+La déclaration de quantité peut figurer à un endroit autre que sur la marchandise, pour autant que la déclaration corresponde à la marchandise.
 
-température pour les combustibles et les carburants
+###### Art. 7a[^14] Légumes-fleurs sous film protecteur transparent
 
-15 °C.
+Les légumes-fleurs tels que les artichauts, les choux-fleurs et les brocolis sous film protecteur transparent peuvent être proposés à la vente selon les dispositions de la vente en vrac, même lorsqu’ils sont offerts dans un préemballage au sens de l’art. 2, let. b. Dans ce cas, les dispositions du chap. 3 ne sont pas applicables.
 
-3 Le poids est égal à l’indication de la balance sans correction de la poussée aéro-
+###### Art. 8 Débit de marchandises dans l’hôtellerie et la restauration et <br>dans les manifestations publiques
 
-statique.
-4 Le Département fédéral de justice et police (DFJP) peut prévoir:
+<sup>1</sup> Les boissons débitées en vrac dans l’hôtellerie et la restauration, dans les magasins de vente à l’emporter ou établissements analogues ainsi que dans les manifestations publiques, doivent être servies dans des récipients qui satisfont aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^15] et aux dispositions d’exécution du DFJP. Sont exclus les boissons chaudes, les cocktails et les boissons préparées avec de l’eau ou additionnées de glace.[^16]
 
-2
+<sup>2</sup> Aucune déclaration de quantité n’est requise pour les mets qui sont servis ou proposés en libre-service dans les entreprises de restauration, les magasins de vente à l’emporter ou des établissements analogues ainsi que dans les manifestations publiques, de même pour ceux qui sont vendus à l’emporter ou livrés.[^17]
 
-a.
+<sup>3</sup> Les établissements qui, selon l’al. 2, offrent des mets dans un restaurant libre-service en indiquant un prix unitaire correspondant sont tenus, pour déterminer le poids de la marchandise, d’utiliser un instrument de mesure qui satisfait aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure et aux dispositions d’exécution du DFJP. Le DFJP fixe les modalités relatives à la détermination du poids.
 
-qu’une quantité autre que la quantité nette soit déterminante, notamment
-lorsque le type usuel d’emballage d’une marchandise le demande;
+###### Art. 9 Déclarations de quantité sur les distributeurs automatiques
 
-b.
+<sup>1</sup> Les distributeurs automatiques doivent indiquer la quantité fournie.
 
-une température autre que celles fixées à l’al. 2 soit déterminante pour les
-marchandises surgelées et congelées.
+<sup>2</sup> Les distributeurs automatiques de boissons ou les récipients utilisés doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^18] et aux dispositions d’exécution du DFJP.
 
-O sur les déclarations de quantité
+<sup>3</sup> Les al. 1 et 2 ne s’appliquent pas aux boissons qui sont préparées avec de l’eau dans le distributeur telles que le café.
 
-Art. 4
+# Chapitre 3 Préemballages
 
-941.204
+## Section 1 Exigences générales applicables aux déclarations de quantité<br>et aux inscriptions
 
-Déclaration de la quantité
+###### Art. 10 Déclaration de la quantité selon la nature de la marchandise
 
-1 La quantité doit être déclarée en unités légales selon l’ordonnance du 23 novembre
+<sup>1</sup> Le volume nominal doit être indiqué comme quantité nominale pour les marchandises liquides, et le poids nominal pour les autres, à moins que les usages commerciaux prévoient la déclaration du poids nominal pour les marchandises liquides et la déclaration du volume nominal pour les autres.
 
-1994 sur les unités6 ou en nombre de pièces.
-2 La déclaration de la quantité doit être précise. Elle ne doit contenir aucune étendue
+<sup>2</sup> La surface ou la longueur peut être indiqué comme quantité nominale, en dérogation à l’al. 1, dans la mesure où cela correspond aux usages commerciaux.
 
-de quantité ni termes comme «environ».
-3 La quantité minimale déclarée doit être atteinte dans chaque cas. La déclaration
+<sup>3</sup> Lorsque le nombre de pièces contenu dans un préemballage de marchandises autres que des denrées alimentaires est important pour le consommateur, le nombre de pièces peut être déclaré comme quantité nominale. L’indication du nombre de pièces n’est pas nécessaire si le consommateur peut constater facilement lui-même le nombre de pièces contenues. Le DFJP peut spécifier les marchandises dont le nombre de pièces peut être indiqué.
 
-d’une quantité minimale doit être reconnaissable comme telle.
-4 Une indication de quantité exprimée en unités non métriques, en usage à l’étranger,
+<sup>4</sup> Le DFJP peut désigner les denrées alimentaires dont le nombre de pièces peut être indiqué comme quantité nominale.
 
-peut figurer en plus de la déclaration de quantité définie à l’al. 1.
+<sup>5</sup> Lorsque le contenu nominal est déclaré plusieurs fois, par exemple d’après le poids et le volume, chaque déclaration doit satisfaire aux exigences de la présente ordonnance.
 
-Chapitre 2
+###### Art. 11 Inscriptions
 
-Vente en vrac
+<sup>1</sup>
 
-Art. 5
+Les préemballages doivent porter les inscriptions suivantes:
 
-Mesurage de la quantité
+- a. la quantité nominale;
+- b. la désignation spécifique de la marchandise à laquelle se réfère la déclaration de quantité;
+- c. l’identité du fabricant ou de l’importateur responsable.
 
-1 Les marchandises mesurables offertes dans la vente en vrac doivent être mesurées
+<sup>2</sup>
 
-en présence du consommateur ou par celui-ci, à l’aide d’un instrument de mesure
-satisfaisant aux exigences de l’ordonnance du 15 février 2006 sur les instruments de
-mesure7 et aux dispositions d’exécution du DFJP.
-2 Le DFJP peut prévoir des exceptions, notamment pour les marchandises habituel-
+Sur les préemballages dont la quantité est déclarée d’après le poids ou le volume, la quantité nominale doit être exprimée en unités kilogramme ou gramme, litre, centilitre ou millilitre, suivie par la forme courte ou le nom de l’unité correspondante. L’inscription doit avoir les dimensions suivantes:
 
-lement vendues à la pièce.
-Art. 6
+- a. lorsque la quantité nominale est supérieure à 1000 g ou à 100 cl: au moins 6 mm;
+- b. lorsque la quantité nominale est supérieure à 200 g ou 20 cl, jusqu’à 1000 g ou 100 cl: au moins 4 mm;
+- c. lorsque la quantité nominale est supérieure à 50 g ou 5 cl, jusqu’à 200 g ou 20 cl: au moins 3 mm;
+- d. lorsque la quantité nominale est égale ou inférieure à 50 g ou égale ou inférieure à 5 cl: au moins 2 mm.
 
-Contrôle de la déclaration de quantité de marchandises partiellement
-emballées
+<sup>3</sup> Sur les préemballages de marchandises vendues à la surface, à la longueur ou au nombre de pièces, la déclaration de la quantité nominale doit avoir une hauteur minimale de 2 mm.
 
-Toute personne qui offre des marchandises partiellement emballées à la vente, qui
-sont conditionnées hors de la présence du consommateur, doit fournir à celui-ci la
-possibilité de contrôler ou de faire contrôler au point de vente, la quantité contenue
-au moyen d’un instrument de mesure approprié répondant aux exigences de
-l’ordonnance du 15 février 2006 sur les instruments de mesure8 et aux dispositions
-d’exécution du DFJP.
-Art. 7
+<sup>4</sup> Les inscriptions doivent être apposées de manière indélébile, à un endroit bien visible et parfaitement lisible. Elles doivent pouvoir être lues sans qu’il soit nécessaire d’ouvrir ou de déplier l’emballage.
 
-Emplacement de la déclaration de quantité
+###### Art. 12 Marque de conformité
 
-La déclaration de quantité peut figurer à un endroit autre que sur la marchandise,
-pour autant que la déclaration corresponde à la marchandise.
+La marque de conformité européenne prévue à l’annexe 1 peut être apposée sur les préemballages de même quantité nominale qui satisfont aux exigences de la Directive 76/211/CEE[^19].
 
-6
-7
-8
+## Section 2 Exigences applicables aux déclarations de quantité et aux inscriptions dans des cas spéciaux
 
-RS 941.202
-RS 941.210
-RS 941.210
+###### Art. 13 Emballages multiples
 
-3
+<sup>1</sup> Les préemballages multiples qui contiennent au moins deux emballages de la même marchandise non destinés à être vendus individuellement doivent porter la déclaration de la quantité nominale totale.
 
-941.204
-Art. 8
+<sup>2</sup> Les préemballages multiples qui contiennent au moins deux emballages de marchandises différentes non destinés à être vendus individuellement ou remplis de marchandises séparées doivent porter la déclaration de la quantité nominale de chaque marchandise.
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+<sup>3</sup>
 
-Débit de marchandises dans l’hôtellerie et la restauration et
-dans les manifestations publiques
+Les préemballages multiples qui contiennent au moins deux emballages munis d’une déclaration de quantité suffisante pour la vente individuelle doivent porter une des inscriptions supplémentaires suivantes:
 
-1 Les boissons vendues dans des contenants ouverts, débitées dans l’hôtellerie et la
+- a. le nombre et la quantité nominale de chaque emballage, ou
+- b. la quantité nominale totale de l’emballage multiple.
 
-restauration, dans les magasins de vente à l’emporter ou établissements analogues,
-ainsi que dans les manifestations publiques, doivent être servies dans des récipients
-qui satisfont aux exigences de l’ordonnance du 15 février 2006 sur les instruments
-de mesure9 et aux dispositions d’exécution du DFJP. Sont exclus les boissons
-chaudes, les cocktails et les boissons préparées avec de l’eau ou additionnées de
-glace.
-2 Aucune déclaration de quantité n’est requise pour les mets servis dans les entre-
+<sup>4</sup>
 
-prises de restauration, les magasins de vente à l’emporter ou établissements analogues ainsi que dans les manifestations publiques, vendus à l’emporter ou qui
-permettent au client de se servir lui-même.
-3 Les établissements qui, selon l’al. 2, offrent des mets dans un restaurant libre-
+La déclaration prévue à l’al. 3 n’est pas nécessaire:
 
-service en indiquant un prix unitaire correspondant sont tenus, pour déterminer le
-poids de la marchandise, d’utiliser un instrument de mesure qui satisfait aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure et aux
-dispositions d’exécution du DFJP. Le DFJP fixe les modalités relatives à la détermination du poids.
-Art. 9
+- a. si chaque emballage est visible, facilement dénombrable, et
+- b.
+  si les déclarations de la quantité nominale sont reconnaissables:
+  - 1. sur au moins un emballage, pour les emballages de même quantité nominale,
+  - 2. sur tous les emballages, pour les emballages de quantité nominale variable.
 
-Déclarations de quantité sur les distributeurs automatiques
-
-1 Les distributeurs automatiques doivent indiquer la quantité fournie.
-2 Les distributeurs automatiques de boissons ou les récipients utilisés doivent ré-
-
-pondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de
-mesure10 et aux dispositions d’exécution du DFJP.
-3 Les al. 1 et 2 ne s’appliquent pas aux boissons qui sont préparées avec de l’eau
-
-dans le distributeur telles que le café.
-
-Chapitre 3 Préemballages
-Section 1
-Exigences générales applicables aux déclarations de quantité
-et aux inscriptions
-Art. 10
-
-Déclaration de la quantité selon la nature de la marchandise
-
-1 Le volume nominal doit être indiqué comme quantité nominale pour les marchan-
-
-dises liquides, et le poids nominal pour les autres, à moins que les usages commerciaux prévoient la déclaration du poids nominal pour les marchandises liquides et la
-déclaration du volume nominal pour les autres.
-
-9
-10
-
-4
-
-RS 941.210
-RS 941.210
-
-O sur les déclarations de quantité
-
-941.204
-
-2 La surface ou la longueur peut être indiqué comme quantité nominale, en déroga-
-
-tion à l’al. 1, dans la mesure où cela correspond aux usages commerciaux.
-3 Lorsque le nombre de pièces contenu dans un préemballage de marchandises autres
-
-que des denrées alimentaires est important pour le consommateur, le nombre de
-pièces peut être déclaré comme quantité nominale. L’indication du nombre de pièces
-n’est pas nécessaire si le consommateur peut constater facilement lui-même le
-nombre de pièces contenues. Le DFJP peut spécifier les marchandises dont le
-nombre de pièces peut être indiqué.
-4 Le DFJP peut désigner les denrées alimentaires dont le nombre de pièces peut être
-
-indiqué comme quantité nominale.
-5 Lorsque le contenu nominal est déclaré plusieurs fois, par exemple d’après le poids
-
-et le volume, chaque déclaration doit satisfaire aux exigences de la présente ordonnance.
-Art. 11
-
-Inscriptions
-
-1 Les préemballages doivent porter les inscriptions suivantes:
-
-a.
-
-la quantité nominale;
-
-b.
-
-la désignation spécifique de la marchandise à laquelle se réfère la déclaration
-de quantité;
-
-c.
-
-l’identité du fabricant ou de l’importateur responsable.
-
-2 Sur les préemballages dont la quantité est déclarée d’après le poids ou le volume,
-
-la quantité nominale doit être exprimée en unités kilogramme ou gramme, litre,
-centilitre ou mililitre, suivie par la forme courte ou le nom de l’unité correspondante.
-L’inscription doit avoir les dimensions suivantes:
-a.
-
-lorsque la quantité nominale est supérieure à 1000 g ou à 100 cl: au moins
-6 mm;
-
-b.
-
-lorsque la quantité nominale est supérieure à 200 g ou 20 cl, jusqu’à 1000 g
-ou 100 cl: au moins 4 mm;
-
-c.
-
-lorsque la quantité nominale est supérieure à 50 g ou 5 cl, jusqu’à 200 g ou
-20 cl: au moins 3 mm;
-
-d.
-
-lorsque la quantité nominale est égale ou inférieure à 50 g ou égale ou inférieure à 5 cl: au moins 2 mm.
-
-3 Sur les préemballages de marchandises vendues à la surface, à la longueur ou au
-
-nombre de pièces, la déclaration de la quantité nominale doit avoir une hauteur
-minimale de 2 mm.
-4 Les inscriptions doivent être apposées de manière indélébile, à un endroit bien
-
-visible et parfaitement lisible. Elles doivent pouvoir être lues sans qu’il soit nécessaire d’ouvrir ou de déplier l’emballage.
-
-5
-
-941.204
-Art. 12
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Marque de conformité
-
-La marque de conformité européenne prévue à l’annexe 1 peut être apposée sur les
-préemballages de même quantité nominale qui satisfont aux exigences de la Directive 76/211/CEE11.
-
-Section 2
-Exigences applicables aux déclarations de quantité et aux inscriptions
-dans des cas spéciaux
-Art. 13
-
-Emballages multiples
-
-1 Les préemballages multiples qui contiennent au moins deux emballages de la
-
-même marchandise non destinés à être vendus individuellement doivent porter la
-déclaration de la quantité nominale totale.
-2 Les préemballages multiples qui contiennent au moins deux emballages de mar-
-
-chandises différentes non destinés à être vendus individuellement ou remplis de
-marchandises séparées doivent porter la déclaration de la quantité nominale de
-chaque marchandise.
-3 Les préemballages multiples qui contiennent au moins deux emballages munis
-
-d’une déclaration de quantité suffisante pour la vente individuelle doivent porter une
-des inscriptions supplémentaires suivantes:
-a.
-
-le nombre et la quantité nominale de chaque emballage; ou
-
-b.
-
-la quantité nominale totale de l’emballage multiple.
-
-4 La déclaration prévue à l’al. 3 n’est pas nécessaire:
-
-a.
-
-si chaque emballage est visible, facilement dénombrable; et
-
-b.
-
-si les déclarations de la quantité nominale sont reconnaissables:
-1. sur au moins un emballage, pour les emballages de même quantité nominale,
-2. sur tous les emballages, pour les emballages de quantité nominale variable.
-
-Art. 14
-
-Préemballages de menus
+###### Art. 14 Préemballages de menus
 
 Les préemballages multiples contenant des denrées alimentaires différentes et incluses séparément doivent porter la déclaration de la quantité nominale totale.
 
-11
+###### Art. 15 Préemballages de vins et de spiritueux
 
-6
+La quantité nominale des préemballages de vins et de spiritueux est régie par la Directive 2007/45/CE[^20], lorsque ces préemballages:
 
-Directive du Conseil du 20 janv. 1976 concernant le rapprochement des législations
-des Etats membres relatives au préconditionnement en masse ou en volume de certains
-produits en préemballages, JO L 46 du 21.2.1976, p.1; modifiée en dernier lieu par la Directive 2007/45/CE du Parlement européen et du Conseil, du 5 sept. 2007,
-JO L 247 du 21.09.2007, p.17
+- a. sont mis sur le marché dans l’Union européenne;
+- b. sont munis de la marque de conformité prévue à l’art. 12.
 
-O sur les déclarations de quantité
+###### Art. 16 Préemballages de marchandises déclarées d’après le poids égoutté
 
-Art. 15
+<sup>1</sup> Outre la déclaration de la quantité nominale totale, les denrées fermes conditionnées dans un milieu liquide doivent porter une déclaration du poids égoutté.
 
-941.204
+<sup>2</sup> On entend par milieu liquide l’eau, les solutions aqueuses de sucre et de sel, les jus de fruits et de légumes uniquement dans les fruits et légumes en conserve ou le vinaigre.
 
-Préemballages de vins et de spiritueux
+<sup>3</sup>
 
-La quantité nominale des préemballages de vins et de spiritueux est régie par la
-Directive 2007/45/CE12, lorsque ces préamballages:
-a
+La déclaration du poids égoutté doit être apposée à côté de la quantité nominale; elle doit être lisible, aisément reconnaissable et avoir une dimension au moins égale à celle-ci. Si, en plus, il convient d’indiquer le volume, celui-ci sera exprimé en ml comme suit:
 
-sont mis sur le marché dans l’Union européenne;
+- a. encadré par un rectangle sans l’unité ml, ou
+- b. portera l’abréviation ml, sans être encadré par un rectangle.
 
-b.
+###### Art. 17[^21] Préemballages de marchandises surgelées
 
-sont munis de la marque de conformité prévue à l’art. 12.
+La quantité nominale d’un produit surgelé indiquée exclut la glace qui ne fait pas partie de la marchandise.
 
-Art. 16
+###### Art. 18 Préemballages d’aérosols
 
-Préemballages de marchandises déclarées d’après le poids égoutté
+Outre la quantité nominale, la capacité totale doit être indiquée sur les préemballages d’aérosols. L’inscription doit être propre à empêcher toute confusion avec la quantité nominale du contenu.
 
-1 Outre la déclaration de la quantité nominale totale, les denrées fermes condition-
+## Section 3 Contenu des préemballages de même quantité nominale
 
-nées dans un milieu liquide doivent porter une déclaration du poids égoutté.
-2 On entend par milieu liquide l’eau, les solutions aqueuses de sucre et de sel, les jus
+###### Art. 19 Contenu déclaré d’après le poids ou le volume
 
-de fruits et de légumes uniquement dans les fruits et légumes en conserve ou le
-vinaigre.
-3 La déclaration du poids égoutté doit être apposée à côté de la quantité nominale;
+<sup>1</sup>
 
-elle doit être lisible, aisément reconnaissable et avoir une dimension au moins égale
-à celle-ci. Si, en plus, il convient d’indiquer le volume, celui-ci sera exprimé en ml
-comme suit:
-a.
+Les préemballages de même quantité nominale marqués d’après le poids ou le volume doivent satisfaire aux exigences ci-après au moment de leur première mise sur le marché:
 
-encadré par un rectangle sans l’unité ml; ou
+- a. la valeur moyenne du contenu des préemballages ne doit pas être inférieure à la quantité nominale;
+- b.[^22] la proportion des préemballages présentant un écart en moins supérieur à la valeur fixée aux al. 3 et 3<sup>bis</sup> ne doit pas dépasser 2,5 %;
+- c.[^23] aucun préemballage ne doit présenter un écart en moins supérieur de deux fois à la valeur fixée aux al. 3 et 3<sup>bis</sup>.
 
-b.
+<sup>2</sup> Les préemballages qui présentent un écart en moins supérieur de deux fois à l’écart toléré ne peuvent être mis sur le marché qu’à la condition que la déclaration de quantité soit modifiée.[^24]
 
-portera l’abréviation ml, sans être encadré par un rectangle.
+<sup>3</sup> Les valeurs des écarts tolérés en moins sont les suivantes:
 
-Art. 17
+| Quantité nominale Q<sub>n</sub> en g <br>ou ml | Écart toléré en moins |  |
+|---|---|---|
+|  | en % de Q<sub>n</sub> | en g ou ml |
+| 5 à 50 | 9 | – |
+| 50 à 100 | – | 4,5 |
+| 100 à 200 | 4,5 | – |
+| 200 à 300 | – | 9 |
+| 300 à 500 | 3 | – |
+| 500 à 1000 | – | 15 |
+| 1 000 à 10 000 | 1,5 | – |
+| 10 000 à 15 000 | – | 150 |
+| 15 000 à 50 000 | 1 | – |
 
-Préemballages de marchandises surgelées
+<sup>3bis</sup> Pour les préemballages d’épices, d’herbes aromatiques et de cannabis dont la quantité nominale est inférieure à 5 g ou 5 ml, l’écart toléré en moins est de 9 % de la quantité nominale.[^25]
 
-La quantité nominale d’un produit surgelé est égale au poids du produit sans la glace
-qui l’enrobe.
-Art. 18
+<sup>4</sup> Les écarts tolérés en moins indiqués en pour-cent doivent être arrondis vers le haut au dixième de gramme ou de millilitre.
 
-Préemballages d’aérosols
+###### Art. 20 Contenu déclaré d’après la longueur ou la surface
 
-Outre la quantité nominale, la capacité totale doit être indiquée sur les préemballages
-d’aérosols. L’inscription doit être propre à empêcher toute confusion avec la quantité nominale du contenu.
+<sup>1</sup> Le contenu moyen des préemballages de même quantité nominale marqués d’après la longueur ou la surface ne doit pas être inférieur à la quantité nominale.
 
-Section 3
+<sup>2</sup>
 
-Contenu des préemballages de même quantité nominale
+Les préemballages marqués d’après la longueur doivent satisfaire aux exigences suivantes:
 
-Art. 19
+- a. aucun écart en moins n’est toléré pour une longueur maximum de 5 m;
+- b. un écart maximum de 2 % est toléré lorsque la longueur est supérieure à 5 m.
 
-Contenu déclaré d’après le poids ou le volume
+<sup>3</sup> L’écart toléré en moins sur les préemballages marqués d’après la surface ne peut excéder 3 %.
 
-1 Les préemballages de même quantité nominale marqués d’après le poids ou le
+###### Art. 21 Contenu déclaré d’après le nombre de pièces
 
-volume doivent satisfaire aux exigences ci-après au moment de leur première mise
-sur le marché:
+Les préemballages de même quantité nominale marqués d’après le nombre de pièces doivent satisfaire aux exigences suivantes:
 
-12
+- a. le contenu des préemballages qui ne contiennent pas plus de 50 pièces ne doit pas être inférieur à la quantité nominale;
+- b.
+  pour les préemballages qui contiennent plus de 50 pièces:
+  - 1.[^26] le contenu moyen ne doit pas être inférieur à la quantité nominale, et
+  - 2. l’écart en moins ne doit pas dépasser 1 pièce par centaine entamée.
 
-Directive 2007/45/CE du Parlement européen et du Conseil du 5 sept. 2007 fixant les
-régles relatives aux quantités nominales des produits en préemballages, abrogeant les directives 75/106/CEE et 80/232/CEE du Conseil, et modifiant la directive 76/211/CEE du
-Conseil, de JO L 247, du 21.9.2007, p. 17.
+###### Art. 22 Contenu des préemballages déclarés d’après le poids égoutté
 
-7
+<sup>1</sup>
 
-941.204
+Lorsqu’ils sont mis pour la première fois sur le marché, les préemballages de même quantité nominale marqués d’après le poids égoutté doivent satisfaire aux exigences suivantes:
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+- a. le poids égoutté effectif ne doit pas être inférieur en moyenne au poids égoutté déclaré;
+- b.[^27] la proportion des préemballages présentant un écart en moins supérieur à la valeur fixée à l’art. 19, al. 3 et 3<sup>bis</sup>, ne doit pas dépasser 2,5 %;
+- c.[^28] aucun préemballage ne doit présenter un écart en moins supérieur de deux fois à la valeur fixée à l’art. 19, al. 3 et 3<sup>bis</sup>.
 
-a.
+<sup>2</sup> Les préemballages qui présentent un écart en moins supérieur de deux fois à la valeur fixée à l’art. 19, al. 3 et 3<sup>bis</sup>, ne peuvent être mis sur le marché qu’à la condition que la déclaration de quantité soit modifiée.[^29]
 
-la valeur moyenne du contenu des préemballages ne doit pas être inférieure à
-la quantité nominale;
+<sup>3</sup>
 
-b.
+Le DFJP fixe:
 
-la proportion des préemballages présentant un écart en moins supérieur à la
-valeur fixée à l’al. 3 doit être assez faible pour que, lors du contrôle officiel
-défini à l’art. 35, les prescriptions de la présente ordonnance soient respectées;
+- a. la procédure visant à déterminer le poids égoutté;
+- b. les intervalles à l’intérieur desquels les exigences définies à l’al. 1 doivent être satisfaites.
 
-c.
+###### Art. 23 Contenu des préemballages de marchandises surgelées
 
-aucun préemballage ne doit présenter un écart en moins supérieur de deux
-fois à la valeur fixée à l’al. 3.
+Le DFJP régle la procédure visant à déterminer le contenu des préemballages de marchandises surgelées.
 
-2 Les préemballages qui présentent un écart en moins supérieur de deux fois à la
+###### Art. 24 Contenu des préemballages de marchandises subissant une perte <br>de poids
 
-valeur fixée à l’al. 3 ne peuvent être mis sur le marché qu’à la condition que la
-déclaration de quantité soit modifiée.
-3 Les valeurs des écarts tolérés en moins sont les suivantes:
-Quantité nominale Qn en g
-ou ml
+<sup>1</sup>
 
-Écart toléré en moins
-en % de Qn
+Les préemballages de marchandises dont le contenu perd naturellement du poids avec le temps doivent satisfaire aux exigences applicables au contenu:
 
-en g ou ml
+- a. lors de leur première mise sur le marché dans un pays membre de l’Espace économique européen, s’ils ont été munis de la marque prévue à l’art. 3 de la Directive 76/211/CEE[^30];
+- b. lors de leur première mise sur le marché en Suisse dans les autres cas.
 
-5 à 50
-50 à 100
-100 à 200
-200 à 300
-300 à 500
-500 à 1000
-1 000 à 10 000
-10 000 à 15 000
-15 000 à 50 000
+<sup>2</sup> Le DFJP règle la procédure visant à calculer la perte de poids.
 
-9
-–
-4,5
-–
-3
-–
-1,5
-–
-1
+###### Art. 25 Contenu des préemballages d’aérosols
 
-–
-4,5
-–
-9
-–
-15
-–
-150
-–
+Le contenu des préemballages d’aérosols est composé de la substance active et du gaz propulseur.
 
-4 Les écarts tolérés en moins indiqués en pour-cent doivent être arrondis vers le haut
+###### Art. 26[^31] Contenu des bouteilles de gaz liquéfiés
 
-au dixième de gramme ou de millilitre.
-Art. 20
+Les bouteilles en matières telles que l’acier, l’aluminium ou le composite contenant des gaz liquéfiés comme le propane ou le butane doivent, en dérogation à l’art. 19, satisfaire aux exigences suivantes:
 
-Contenu déclaré d’après la longueur ou la surface
+- a. pour les bouteilles de gaz dont le contenu nominal n’excède pas 5 kg, un écart en moins de 3 % au plus du contenu est admis;
+- b. pour les bouteilles de gaz dont le contenu nominal est supérieur à 5 kg, un écart en moins de 200 g au plus est admis.
 
-1 Le contenu moyen des préemballages de même quantité nominale marqués d’après
+## Section 4 Contenu des préemballages de quantité nominale variable
 
-la longueur ou la surface ne doit pas être inférieur à la quantité nominale.
-2 Les préemballages marqués d’après la longueur doivent satisfaire aux exigences
+###### Art. 27
 
-suivantes:
-a.
+<sup>1</sup>
 
-aucun écart en moins n’est toléré pour une longueur maximum de 5 m;
+L’écart toléré en moins des préemballages de quantité nominale variable marqués d’après le poids ne doit pas dépasser les valeurs ci-après lorsqu’ils sont mis pour la première fois sur le marché:
 
-b.
+- a. 2,0 g lorsque le poids du préemballage est inférieur à 500 g;
+- b. 5,0 g lorsque le poids du préemballage se situe entre 500 g et moins de 2 kg;
+- c. 10,0 g lorsque le poids du préemballage se situe entre 2 kg et 10 kg.
 
-un écart maximum de 2 % est toléré lorsque la longueur est supérieure à
-5 m.
+<sup>2</sup> Il est interdit de tirer avantage systématiquement des écarts tolérés en moins. Le DFJP peut régler les modalités.
 
-3 L’écart toléré en moins sur les préemballages marqués d’après la surface ne peut
+# Chapitre 4 Bouteilles récipients-mesures
 
-excéder 3 %.
-
-8
-
-O sur les déclarations de quantité
-
-Art. 21
-
-941.204
-
-Contenu déclaré d’après le nombre de pièces
-
-Les préemballages de même quantité nominale marqués d’après le nombre de pièces
-doivent satisfaire aux exigences suivantes:
-a.
-
-le contenu des préemballages qui ne contiennent pas plus de 50 pièces ne
-doit pas être inférieur à la quantité nominale;
-
-b.
-
-pour les préemballages qui contiennent plus de 50 pièces:
-1. le contenu moyen ne doit pas être inférieur à la quantité nominale
-moyenne, et
-2. l’écart en moins ne doit pas dépasser 1 pièce par centaine entamée.
-
-Art. 22
-
-Contenu des préemballages déclarés d’après le poids égoutté
-
-1 Lorsqu’ils sont mis pour la première fois sur le marché, les préemballages de
-
-même quantité nominale marqués d’après le poids égoutté doivent satisfaire aux
-exigences suivantes:
-a.
-
-le poids égoutté effectif ne doit pas être inférieur en moyenne au poids
-égoutté déclaré;
-
-b.
-
-la proportion des préemballages qui présentent un écart en moins doit être
-telle que lors d’un contrôle officiel selon l’art. 35, un seul préemballage au
-maximum doit présenter un écart toléré en moins supérieur à deux fois la valeur fixée à l’art.19, al. 3;
-
-c.
-
-aucun préemballage ne doit présenter un écart toléré en moins supérieur à
-2,5 fois la valeur fixée à l’art. 19, al. 3.
-
-2 Les préemballages qui présentent un écart en moins supérieur à 2,5 fois la valeur
-
-fixée ne peuvent être mis sur le marché qu’à la condition que la déclaration de
-quantité soit modifiée.
-3 Le DFJP fixe:
-
-a.
-
-la procédure visant à déterminer le poids égoutté;
-
-b.
-
-les intervalles à l’intérieur desquels les exigences définies à l’al. 1 doivent
-être satisfaites.
-
-Art. 23
-
-Contenu des préemballages de marchandises surgelées
-
-Le DFJP régle la procédure visant à déterminer le contenu des préemballages de
-marchandises surgelées.
-
-9
-
-941.204
-Art. 24
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Contenu des préemballages de marchandises subissant une perte
-de poids
-
-1 Les préemballages de marchandises dont le contenu perd naturellement du poids
-
-avec le temps doivent satisfaire aux exigences applicables au contenu:
-a.
-
-lors de leur première mise sur le marché dans un pays membre de l’Espace
-économique européen, s’ils ont été munis de la marque prévue à l’art. 3 de la
-Directive 76/211/CEE13;
-
-b.
-
-lors de leur première mise sur le marché en Suisse dans les autres cas.
-
-2 Le DFJP règle la procédure visant à calculer la perte de poids.
-
-Art. 25
-
-Contenu des préemballages d’aérosols
-
-Le contenu des préemballages d’aérosols est composé de la substance active et du
-gaz propulseur.
-Art. 26
-
-Contenu des cylindres à air comprimé pour gas liquéfiés
-
-1 Les cylindres à air comprimé tels que les bouteilles en acier ou en aluminium pour
-
-gas liquéfiés comme le propane ou le butane doivent, en dérogation à l’art.19, satisfaire aux exigences suivantes:
-a.
-
-pour les cylindres dont le contenu nominal n’excède pas 5 kg, un écart en
-moins de 3%au plus du contenu est admis;
-
-b.
-
-pour les cylindres dont le contenu nominal est supérieur à 5 kg, un écart en
-moins de 200 g au plus est admis.
-
-2 Lors du contrôle du contenu, le poids du cylindre indiqué sur celui-ci est considéré
-comme poids de la tare.
-
-Section 4
-
-Contenu des préemballages de quantité nominale variable
-
-Art. 27
-1 L’écart toléré en moins des préemballages de quantité nominale variable marqués
-
-d’après le poids ne doit pas dépasser les valeurs ci-après lorsqu’ils sont mis pour la
-première fois sur le marché:
-a.
-
-2,0 g lorsque le poids du préemballage est inférieur à 500 g;
-
-b.
-
-5,0 g lorsque le poids du préemballage se situe entre 500 g et moins de 2 kg;
-
-c.
-
-10,0 g lorsque le poids du préemballage se situe entre 2 kg et 10 kg.
-
-2 Il est interdit de tirer avantage systématiquement des écarts tolérés en moins. Le
-
-DFJP peut régler les modalités.
-
-13
-
-10
-
-Voir note à l’art. 12.
-
-O sur les déclarations de quantité
-
-Chapitre 4
-
-Bouteilles récipients-mesures
-
-Art. 28
-
-Définition
-
-941.204
+###### Art. 28 Définition
 
 Sont considérés comme récipients-mesures les bouteilles:
-a.
 
-fabriquées en verre ou en toute autre matière présentant des qualités de rigidité et de stabilité et qui offre les mêmes garanties métrologiques que le
-verre;
+- a. fabriquées en verre ou en toute autre matière présentant des qualités de rigidité et de stabilité et qui offre les mêmes garanties métrologiques que le verre;
+- b. bouchées ou conçues pour être bouchées et destinées au stockage, au transport ou à la livraison de liquides;
+- c. qui ont une capacité nominale qui n’est pas inférieure à 5 cl ni supérieure à 5 l;
+- d. qui permettent, au moment du remplissage jusqu’à une certaine hauteur ou un certain pourcentage de leur capacité d’arasement, de mesurer leur contenu avec une exactitude suffisante.
 
-b.
+###### Art. 29 Marquage du volume
 
-bouchées ou conçues pour être bouchées et destinées au stockage, au transport ou à la livraison de liquides;
+<sup>1</sup> Les bouteilles récipients-mesures sont caractérisées par la capacité nominale, la capacité d’arasement, le vide et la capacité effective. Ces capacités sont toutes établies à la température de 20<sup>0</sup>C.
 
-c.
+<sup>2</sup> La capacité nominale est le volume de liquide indiqué sur la bouteille que celle-ci doit contenir dans des conditions normales.
 
-qui ont une capacité nominale qui n’est pas inférieure à 5 cl ni supérieure à
-5 l;
+<sup>3</sup> La capacité d’arasement correspond au volume de liquide que la bouteille contient quand elle est elle remplie à ras bord.
 
-d.
+<sup>4</sup> Le vide correspond à la différence entre la capacité nominale et la capacité à ras bord.
 
-qui permettent, au moment du remplissage jusqu’à une certaine hauteur ou
-un certain pourcentage de leur capacité d’arasement, de mesurer leur contenu avec une exactitude suffisante.
+<sup>5</sup> La capacité effective d’une bouteille est le volume de liquide qu’elle contient réellement quand elle est remplie exactement dans les conditions qui correspondent théoriquement à la capacité nominale.
 
-Art. 29
+###### Art. 30 Précision
 
-Marquage du volume
+<sup>1</sup> La distance entre le niveau de remplissage théorique à la capacité nominale et le plan d’arasement ainsi que le vide doivent être sensiblement constants pour toutes les bouteilles fabriquées conformément au même plan.
 
-1 Les bouteilles récipients-mesures sont caractérisées par la capacité nominale, la
+<sup>2</sup> Les bouteilles récipients-mesures ne doivent pas dépasser les erreurs maximales tolérées en plus ou en moins ci-après, c’est-à-dire la différence entre la capacité effective et la capacité nominale:
 
-capacité d’arasement, le vide et la capacité effective. Ces capacités sont toutes
-établies à la température de 200 C.
-2 La capacité nominale est le volume de liquide indiqué sur la bouteille que celle-ci
+| Capacité nominale <br>en ml | Erreurs maximales tolérées |  |
+|---|---|---|
+|  | en % du volume nominal | en ml |
+| de 50 à 100 | – | 3 |
+| de 100 à 200 | 3 | – |
+| de 200 à 300 | – | 6 |
+| de 300 à 500 | 2 | – |
+| de 500 à 1000 | – | 10 |
+| de 1000 à 5000 | 1 | – |
 
-doit contenir dans des conditions normales.
-3 La capacité d’arasement correspond au volume de liquide que la bouteille contient
+<sup>3</sup> L’erreur maximale tolérée pour la capacité à ras bords et pour la capacité nominale est identique.
 
-quand elle est elle remplie à ras bord.
-4 Le vide correspond à la différence entre la capacité nominale et la capacité à ras
+<sup>4</sup> La mise à profit systématique des tolérances est interdite.
 
-bord.
-5 La capacité effective d’une bouteille est le volume de liquide qu’elle contient
+###### Art. 31 Inscriptions
 
-réellement quand elle est remplie exactement dans les conditions qui correspondent
-théoriquement à la capacité nominale.
-Art. 30
+<sup>1</sup>
 
-Précision
+Une bouteille récipient-mesure doit porter de manière indélébile les inscriptions suivantes, à un endroit facilement lisible et visible:
 
-1 La distance entre le niveau de remplissage théorique à la capacité nominale et le
+- a.
+  sur la surface latérale, sur le jable ou sur le fond:
+  - 1. la capacité nominale exprimée en unités de mesure le litre, le centilitre ou le millilitre, suivis de la forme courte ou du nom de l’unité de mesure utilisée,
+  - 2. le signe d’identification unique du fabricant,
+  - 3. le signe spécial décrit à l’annexe 2;
+- b.
+  sur le fond ou sur le jable, de sorte qu’il n’y ait pas de confusion possible avec les inscriptions requises à la let. a, au moins une des indications suivantes:
+  - 1. la capacité d’arasement, exprimée en centilitres, mais non suivie du nom de l’unité de mesure utilisée ou de sa forme courte,
+  - 2. la distance en millimètres du plan d’arasement au niveau de remplissage théorique correspondant à la capacité nominale, avec l’abréviation mm.
 
-plan d’arasement ainsi que le vide doivent être sensiblement constants pour toutes
-les bouteilles fabriquées conformément au même plan.
+<sup>2</sup>
 
-11
+Les inscriptions prévues à l’al. 1, let. a, ch. 1 et b doivent avoir la hauteur minimale suivante:
 
-941.204
+- a. au moins 6 mm lorsque la capacité nominale est supérieure à 100 cl;
+- b. au moins 4 mm lorsque la capacité nominale est supérieure à 20 cl et jusqu’à 100 cl;
+- c. au moins 3 mm lorsque la capacité nominale est égale ou inférieure à 20 cl.
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+<sup>3</sup> D’autres inscriptions peuvent être portées sur la bouteille, à condition qu’elles ne donnent pas lieu à confusion avec les inscriptions prévues aux al. 1 et 2.
 
-2 Les bouteilles récipients-mesures ne doivent pas dépasser les erreurs maximales
+# Chapitre 5 Obligations des fabricants, des importateurs et autres personnes responsables
 
-tolérées en plus ou en moins ci-après, c’est-à-dire la différence entre la capacité
-effective et la capacité nominale:
-Capacité nominale
-en ml
-
-Erreurs maximales tolérées
-en % du volume nominal
-
-en ml
-
-de 50 à 100
-de 100 à 200
-de 200 à 300
-de 300 à 500
-de 500 à 1000
-de 1000 à 5000
-
-–
-3
-–
-2
-–
-1
-
-3
-–
-6
-–
-10
-–
-
-3 L’erreur maximale tolérée pour la capacité à ras bords et pour la capacité nominale
-est identique.
-4 La mise à profit systématique des tolérances est interdite.
-
-Art. 31
-
-Inscriptions
-
-1 Une bouteille récipient-mesure doit porter de manière indélébile les inscriptions
-
-suivantes, à un endroit facilement lisible et visible:
-a.
-
-sur la surface latérale, sur le jable ou sur le fond:
-1. la capacité nominale exprimée en unités de mesure le litre, le centilitre
-ou le millilitre, suivis de la forme courte ou du nom de l’unité de mesure utilisée,
-2. le signe d’identification unique du fabricant,
-3. le signe spécial décrit à l’annexe 2;
-
-b.
-
-sur le fond ou sur le jable, de sorte qu’il n’y ait pas de confusion possible
-avec les inscriptions requises à la let. a, au moins une des indications suivantes:
-1. la capacité d’arasement, exprimée en centilitres, mais non suivie du
-nom de l’unité de mesure utilisée ou de sa forme courte,
-2. la distance en millimètres du plan d’arasement au niveau de remplissage théorique correspondant à la capacité nominale, avec l’abréviation
-mm.
-
-2 Les inscriptions prévues à l’al. 1, let. a, ch. 1 et b doivent avoir la hauteur minimale
-
-suivante:
-a.
-
-au moins 6 mm lorsque la capacité nominale est supérieure à 100 cl;
-
-b.
-
-au moins 4 mm lorsque la capacité nominale est supérieure à 20 cl–100 cl;
-
-c.
-
-au moins 3 mm lorsque la capacité nominale est égale ou inférieure à 20 cl.
-
-3 D’autres inscriptions peuvent être portées sur la bouteille, à condition qu’elles ne
-
-donnent pas lieu à confusion avec les inscriptions prévues aux al. 1 et 2.
-12
-
-O sur les déclarations de quantité
-
-941.204
-
-Chapitre 5
-Obligations des fabricants, des importateurs et autres personnes
-responsables
-Art. 32
-
-Responsables
+###### Art. 32 Personnes responsables[^32]
 
 Sont responsables du respect des dispositions de la présente ordonnance:
-a.
 
-pour la vente en vrac: la personne physique ou morale qui vend en Suisse
-des marchandises mesurables destinées à la vente en vrac;
+- a. pour la vente en vrac: la personne physique ou morale qui vend en Suisse des marchandises mesurables destinées à la vente en vrac;
+- b.[^33]
+  pour les préemballages portant la marque de conformité européenne (art. 12) et les bouteilles récipients-mesures:
+  - 1. le fabricant, lorsque le préemballage ou la bouteille récipient-mesure a été fabriqué en Suisse, ou lorsque le préemballage ou la bouteille récipient-mesure a été fabriqué dans un pays membre de l’Espace économique européen et mis sur le marché en Suisse,
+  - 2. l’importateur, lorsque le préemballage ou la bouteille récipient-mesure a été fabriqué dans un pays tiers;
+- c.[^34] pour les préemballages ne portant pas la marque de conformité européenne (art. 12), la personne physique ou morale qui importe les préemballages en Suisse.
 
-b.
+###### Art. 33 Contrôle du contenu des préemballages
 
-pour les préemballages et les bouteilles récipients-mesures:
-1. le fabricant, lorsque le préemballage ou la bouteille récipient-mesure a
-été fabriqué en Suisse, ou lorsque le préemballage ou la bouteille récipient-mesure a été fabriqué dans un pays membre de l’Espace économique européen et mis sur le marché en Suisse,
-2. l’importateur, lorsque le préemballage ou la bouteille récipient-mesure
-a été fabriqué dans un pays tiers.
+<sup>1</sup> Les personnes responsables vérifient que le contenu d’un préemballage est exact.
 
-Art. 33
+<sup>2</sup> Lorsqu’un fabricant qui procède en Suisse au contrôle du contenu emploie un instrument de mesure celui-ci doit être approprié à la nature des opérations à effectuer et satisfaire aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^35] et aux dispositions d’exécution du DFJP.
 
-Contrôle du contenu des préemballages
+<sup>3</sup> Le contrôle peut être effectué par échantillonnage.
 
-1 Les personnes responsables vérifient que le contenu d’un préemballage est exact.
-2 Lorsqu’un fabricant qui procède en Suisse au contrôle du contenu emploie un
-instrument de mesure celui-ci doit être approprié à la nature des opérations à effectuer et satisfaire aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure14 et aux dispositions d’exécution du DFJP.
-3 Le contrôle peut être effectué par échantillonnage.
-4 Lorsque le contenu effectif n’est pas mesuré, le fabricant veille d’une autre façon à
+<sup>4</sup> Lorsque le contenu effectif n’est pas mesuré, le fabricant veille d’une autre façon à ce que le contenu soit conforme à la valeur indiquée.
 
-ce que le contenu soit conforme à la valeur indiquée.
-5 En ce qui concerne les importations en provenance de pays qui ne font pas partie
+<sup>5</sup> En ce qui concerne les importations en provenance de pays qui ne font pas partie de l’Espace économique européen, l’importateur peut, au lieu d’effectuer un contrôle, fournir la preuve qu’il s’est entouré de toutes les garanties lui permettant d’assumer sa responsabilité.
 
-de l’Espace économique européen, l’importateur peut, au lieu d’effectuer un contrôle, fournir la preuve qu’il s’est entouré de toutes les garanties lui permettant
-d’assumer sa responsabilité.
-6 Un contrôle n’est pas requis s’agissant des marchandises dont la quantité est indi-
+<sup>6</sup> Un contrôle n’est pas requis s’agissant des marchandises dont la quantité est indiquée d’après le volume, lorsque le fabricant de préemballages utilise et remplit des bouteilles récipients-mesures conformes aux exigences selon les art. 28 à 31.
 
-quée d’après le volume, lorsque le fabricant de préemballages utilise et remplit des
-bouteilles récipients-mesures conformes aux exigences selon les art. 28 à 31.
-7 S’agissant
+<sup>7</sup>
 
-de la fabrication de préemballages de même quantité nominale en
-Suisse, les résultats des contrôles doivent être conservés et gardés à la disposition de
-l’autorité compétente selon l’art. 34. Le délai de conservation des résultats est de:
-a.
+S’agissant de la fabrication de préemballages de même quantité nominale en Suisse, les résultats des contrôles doivent être conservés et gardés à la disposition de l’autorité compétente selon l’art. 34. Le délai de conservation des résultats est de:
 
-un an pour les marchandises pouvant être conservées au moins six mois;
+- a. un an pour les marchandises pouvant être conservées au moins six mois;
+- b. six mois au-delà de la durée de conservation pour les marchandises pouvant être conservées moins de six mois.
 
-b.
+<sup>8</sup> Le DFJP peut préciser les procédures de contrôle.
 
-six mois au-delà de la durée de conservation pour les marchandises pouvant
-être conservées moins de six mois.
+# Chapitre 6 Contrôles officiels
 
-8 Le DFJP peut préciser les procédures de contrôle.
-14
+###### Art. 34 Autorité compétente
 
-RS 941.210
+<sup>1</sup> Les cantons contrôlent que les dispositions de la présente ordonnance sont respectées, sous réserve de l’al. 2. Ils désignent l’autorité compétente à cet effet.
 
-13
+<sup>2</sup>
 
-941.204
+Les contrôles ci-après relèvent de la compétence de l’Institut fédéral de métrologie:
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+- a. contrôle des bouteilles récipients-mesures auprès des fabricants suisses;
+- b. contrôle des préemballages et des points de vente publics dans la mesure où c’est prévu dans le programme du DFJP selon l’al. 4.;
 
-Chapitre 6
+<sup>3</sup> L’Institut fédéral de métrologie surveille l’activité de contrôle des cantons.
 
-Contrôles officiels
+<sup>4</sup> Le DFJP établit chaque année un programme dans lequel il fixe les priorités des contrôles et de l’activité de surveillance incombant à l’Institut fédéral de métrologie. Celui-ci établit à l’intention du DFJP un rapport sur la mise en oeuvre du programme et sur l’activité des cantons.
 
-Art. 34
+<sup>5</sup> À la demande de l’Institut fédéral de métrologie, les services douaniers peuvent participer aux contrôles de préemballages et de bouteilles récipients-mesures.
 
-Autorité compétente
+###### Art. 35 Contrôle des préemballages et des bouteilles récipients-mesures
 
-1 Les cantons contrôlent que les dispositions de la présente ordonnance sont respec-
+<sup>1</sup>
 
-tées, sous réserve de l’al. 2. Ils désignent l’autorité compétente à cet effet.
-2 Les contrôles ci-après relèvent de la compétence de l’Institut fédéral de métrologie:
+L’autorité compétente contrôle par échantillonnage que les préemballages et les bouteilles récipients-mesures satisfassent aux dispositions de la présente ordonnance:
 
-a.
+- a. auprès du fabricant, si le produit a été fabriqué en Suisse;
+- b. auprès de la personne physique ou morale qui importe en Suisse les préemballages ou les bouteilles récipients-mesures, ou
+- c. à un autre niveau du commerce si les contrôles ne peuvent pas être effectués selon la let. a ou b.
 
-contrôle des bouteilles récipients-mesures auprès des fabricants suisses;
+<sup>1bis</sup> Les préemballages et les bouteilles récipients-mesures nécessaires au contrôle doivent être mis gratuitement à la disposition de l’autorité compétente.[^36]
 
-b.
+<sup>2</sup> Les contrôles des préemballages et des bouteilles récipients-mesures sont réglés respectivement aux annexes 3 et 4.
 
-contrôle des préemballages et des points de vente publics dans la mesure où
-c’est prévu dans le programme du DFJP selon l’al. 4.;
+<sup>3</sup>
 
-3 L’Institut fédéral de métrologie surveille l’activité de contrôle des cantons.
-4 Le DFJP établit chaque année un programme dans lequel il fixe les priorités des
+Les contrôles ont lieu:
 
-contrôles et de l’activité de surveillance incombant à l’Institut fédéral de métrologie.
-Celui-ci établit à l’intention du DFJP un rapport sur la mise en oeuvre du programme et sur l’activité des cantons.
-5 A la demande de l’Institut fédéral de métrologie, les services douaniers peuvent
+- a.
+  au moins une fois par an:
+  - 1. auprès des fabricants qui produisent principalement pour le commerce,
+  - 2. auprès des personnes définies à l’al. 1, let. b,
+  - 3. auprès des fabricants de bouteilles récipients-mesures;
+- b. au moins une fois tous les deux ans auprès des fabricants qui vendent principalement leurs préemballages aux consommateurs.
 
-participer aux contrôles de préemballages et de bouteilles récipients-mesures.
-Art. 35
+<sup>4</sup>
 
-Contrôle des préemballages et des bouteilles récipients-mesures
+Lorsque des préemballages ou des bouteilles récipients-mesures ne satisfont pas aux exigences de la présente ordonnance, l’autorité compétente propose à la personne concernée l’exécution d’une des mesures suivantes:
 
-1 L’autorité compétente contrôle par échantillonnage que les préemballages et les
+- a. le rétablissement de la conformité et la mise sur le marché;
+- b. la mise sur le marché à certaines conditions des préemballages ou des bouteilles récipients-mesures visés;
+- c. l’interdiction de mise sur le marché.
 
-bouteilles récipients-mesures satisfassent aux dispositions de la présente ordonnance:
-a.
+<sup>5</sup> Si la personne concernée s’oppose à la mesure proposée, l’autorité compétente rend une décision.
 
-auprès du fabricant, si le produit a été fabriqué en Suisse;
+<sup>6</sup> D’autres mesures selon l’art. 19 LETC sont réservées.
 
-b.
+###### Art. 36 Contrôle auprès des points de vente publics
 
-auprès de la personne physique ou morale qui importe en Suisse les préemballages ou les bouteilles récipients-mesures; ou
+L’autorité compétente contrôle par échantillonnage auprès des points de vente publics si:
 
-c.
+- a. la vente en vrac est effectuée selon les dispositions de la présente ordonnance;
+- b. les préemballages et les bouteilles récipients-mesures portent les inscriptions prescrites dans la présente ordonnance.
 
-à un autre niveau du commerce si les contrôles ne peuvent pas être effectués
-selon la let. a ou b.
+###### Art. 37[^37] Émoluments
 
-2 Les contrôles des préemballages et des bouteilles récipients-mesures sont réglés
+La perception des émoluments pour les contrôles prévus aux art. 35 et 36 est régie par l’ordonnance du 23 novembre 2005 sur les émoluments de vérification[^38] et par l’ordonnance du 5 juillet 2006 sur les émoluments de l’Institut fédéral de métrologie[^39].
 
-respectivement aux annexes 3 et 4.
-3 Les contrôles ont lieu:
+# Chapitre 7 Dispositions finales
 
-a.
+###### Art. 38 Abrogation du droit en vigueur
 
-au moins une fois par an:
-1. auprès des fabricants qui produisent principalement pour le commerce,
-2. auprès des personnes définies à l’al. 1, let. b,
-3. auprès des fabricants de bouteilles récipients-mesures;
+L’ordonnance du 8 juin 1998 sur les déclarations[^40] est abrogée.
 
-b.
+###### Art. 39 Modification du droit en vigueur
 
-au moins une fois tous les deux ans auprès des fabricants qui vendent principalement leurs préemballages aux consommateurs.
+…[^41]
 
-4 Lorsque des préemballages ou des bouteilles récipients-mesures ne satisfont pas
-aux exigences de la présente ordonnance, l’autorité compétente propose à la personne concernée l’exécution d’une des mesures suivantes:
+###### Art. 40 Dispositions transitoires
 
-a.
-14
+<sup>1</sup> Si, dans la vente en vrac, un emballage tel qu’une feuille de protection, un sac, un gobelet ou une barquette est requis pour des raisons d’hygiène, l’emballage pesé avec la marchandise peut, jusqu’au 31 décembre 2013, être compris dans le poids de la marchandise jusqu’à concurrence de 3 % ou de 3 g pour les poids nets inférieurs à 100 g. Dans la vente en vrac sur les stands de marché et au départ de la ferme avec des balances sans dispositif de tare, un délai de transition jusqu’au 31 décembre 2017 est applicable.
 
-le rétablissement de la conformité et la mise sur le marché;
+<sup>2</sup> Les préemballages fabriqués selon l’ancien droit peuvent être mis sur le marché jusqu’au 31 décembre 2014.
 
-O sur les déclarations de quantité
+###### Art. 41 Entrée en vigueur
 
-941.204
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2013.
 
-b.
-
-la mise sur le marché à certaines conditions des préemballages ou des bouteilles récipients-mesures visés;
-
-c.
-
-l’interdiction de mise sur le marché.
-
-5 Si la personne concernée s’oppose à la mesure proposée, l’autorité compétente
-
-rend une décision.
-6 D’autres mesures selon l’art. 19 LETC sont réservées.
-
-Art. 36
-
-Contrôle auprès des points de vente publics
-
-L’autorité compétente contrôle par échantillonnage auprès des points de vente
-publics si:
-a.
-
-la vente en vrac est effectuée selon les dispositions de la présente ordonnance;
-
-b.
-
-les préemballages et les bouteilles récipients-mesures portent les inscriptions
-prescrites dans la présente ordonnance.
-
-Art. 3715
-
-Émoluments
-
-La perception des émoluments pour les contrôles prévus aux art. 35 et 36 est régie
-par l’ordonnance du 23 novembre 2005 sur les émoluments de vérification16 et par
-l’ordonnance du 5 juillet 2006 sur les émoluments de l’Institut fédéral de métrologie17.
-
-Chapitre 7
-
-Dispositions finales
-
-Art. 38
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 8 juin 1998 sur les déclarations18 est abrogée.
-Art. 39
-
-Modification du droit en vigueur
-
-…19
-Art. 40
-
-Dispositions transitoires
-
-1 Si, dans la vente en vrac, un emballage tel qu’une feuille de protection, un sac, un
-
-gobelet ou une barquette est requis pour des raisons d’hygiène, l’emballage pesé
-avec la marchandise peut, jusqu’au 31 décembre 2013, être compris dans le poids de
-la marchandise jusqu’à concurrence de 3% ou de 3 g pour les poids nets inférieurs à
-15
-16
-17
-18
-19
-
-Nouvelle teneur selon le ch. II de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7245).
-RS 941.298.1
-RS 941.298.2
-[RO 1998 1614, 2010 2631 annexe ch. 5]
-Les mod. peuvent être consultées au RO 2012 5275.
-
-15
-
-941.204
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-100 g. Dans la vente en vrac sur les stands de marché et au départ de la ferme avec
-des balances sans dispositif de tare, un délai de transition jusqu’au 31 décembre
-2017 est applicable.
-2 Les préemballages fabriqués selon l’ancien droit peuvent être mis sur le marché
-
-jusqu’au 31 décembre 2014.
-Art. 41
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2013.
-
-16
-
-O sur les déclarations de quantité
-
-941.204
 Annexe 1
+
 (art. 12)
 
-Marque de conformité
-La marque de conformité ci-après est fixée à l’art. 3 et à l’annexe 1, ch. 3.3 de la
-directive 76/211/CEE20 et à l’annexe II de la directive 2009/34/CE21. La représentation graphique a une valeur purement informative.
+# Marque de conformité
 
-20
-21
+La marque de conformité ci-après est fixée à l’art. 3 et à l’annexe 1, ch. 3.3 de la directive 76/211/CEE[^42] et à l’annexe II de la directive 2009/34/CE[^43]. La représentation graphique a une valeur purement informative.
 
-Voir note à l’art. 12
-Directive 2009/34/CE du Parlement européen et du Conseil du 23 avril 2009 relative aux
-dispositions communes aux instruments de mesurage et aux méthodes de contrôle métrologique (refonte), JO L 106 du 28.4.2009, p. 7
-
-17
-
-941.204
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+[Bild]
 
 Annexe 2
+
 (art. 31)
 
-Marque spéciale pour les bouteilles récipients-mesures
-La marque spéciale représentée ci-après est fixée à l’art. 2 de la directive
-75/107/CEE22 et à l’annexe 1, ch. 3.3 de l’annexe I de la directive 2009/34/CE23.
-La représentation graphique n’a qu’une valeur informative.
+# Marque spéciale pour les bouteilles récipients-mesures
 
-22
+La marque spéciale représentée ci-après est fixée à l’art. 2 de la directive 75/107/CEE[^44] et à l’annexe 1, ch. 3.3 de l’annexe I de la directive 2009/34/CE[^45]. La représentation graphique n’a qu’une valeur informative.
 
-23
+[Bild]
 
-18
-
-Directive 75/107/CEE du Conseil du 19 déc. 1974 concernant le rapprochement des
-législations des Etats membres relatives aux bouteilles utilisées comme récipientsmesures, JO L 42, du 15.2.1975, p. 14
-Voir note à l’annexe 1
-
-O sur les déclarations de quantité
-
-941.204
 Annexe 3
+
 (art. 35)
 
-Contrôle officiel des préemballages de même quantité nominale
-1
+# Contrôle officiel des préemballages de même quantité nominale
 
-Symboles
+## 1 Généralités
+
+### 11 Symboles
 
 Au sens de la présente annexe, on entend par:
-D
 
-la quantité nominale déclarée sur un préemballage,
-
-P
-
-le contenu d’un préemballage,
-
-T
-
-l’écart toléré en moins pour un préemballage donné selon l’art. 19, al. 3,
-
-n
-
-le nombre de préemballages déjà mesurés pendant le déroulement d’un
-contrôle,
-
-F
-
-= P – D: l’écart entre le contenu et la quantité nominale d’un préemballage
-(valeur négative si le contenu est trop faible),
-
-SF(n) la somme algébrique des écarts F mesurés sur n préemballages,
-cT(n)
-
-le nombre maximum de préemballages pouvant présenter un écart F négatif
-supérieur à T, en fonction de n,
-
-N+(n) le nombre minimum de préemballages devant présenter un écart F positif ou
-nul, en fonction de n.
-
-2
-
-Lieu et date du contrôle par échantillonnage
-
-21
-
-Le contrôle par échantillonnage a lieu sur la chaîne de production ou dans
-l’entrepôt où sont stockés les préemballages soumis au contrôle.
-
-22
-
-La personne chargée du contrôle (contrôleur) fixe le lieu et la date du contrôle.
-
-3
-
-Lot
-
-31
-
-Détermination du lot
-
-311
-
-Le contrôleur détermine le lot de préemballages sur lequel sera prélevé
-l’échantillon.
-
-312
-
-Pour constituer le lot, il ne prend que des préemballages de même quantité
-nominale, de même modèle et de même fabrication.
-
-313
-
-Le fabricant ou les autres personnes qui font l’objet du contrôle doivent
-montrer spontanément au contrôleur tous les locaux où sont produits ou
-stockés les préemballages du type soumis au contrôle. En cas de stockage
-compact, ils doivent lui présenter un plan afin que le choix se fasse au hasard.
-
-32
-
-Nombre de pièces du lot
-19
-
-941.204
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-321
-
-Lorsque le contrôle est effectué sur la chaîne de production, le nombre de
-pièces du lot est égal à la production horaire maximale de la chaîne de production.
-
-322
-
-Dans les autres cas, le nombre de pièces du lot ne doit pas dépasser 10 000
-préemballages.
-
-4
-
-Echantillon
-
-41
-
-Nombre de pièces de l’échantillon
-
-411
-
-Si le lot contient plus de 100 pièces, le contrôleur y prélève un échantillon de
-27 pièces, dont deux feront office de pièces de réserve. Les pièces de réserve
-ne peuvent servir qu’à remplacer des pièces qui ne peuvent être mesurées en
-raison d’une erreur de manipulation commise lors du contrôle.
-
-412
-
-Si le lot contient entre 21 et 100 pièces, le contrôleur y prélève un échantillon constitué de 13 pièces.
-
-413
-
-Si le lot ne contient pas plus de 20 pièces, le contrôleur vérifie si chaque
-préemballage satisfait aux exigences fixées à l’art. 19.
-
-42
-
-Choix des pièces de l’échantillon
-
-421
-
-Le contrôleur choisit au hasard le nombre de pièces requises de l’échantillon.
-
-422
-
-Il peut aussi, si la demande lui en est faite, procéder à un tirage au sort.
-
-423
-
-Dans les deux cas, le choix doit s’étendre à l’ensemble du lot.
-
-424
-
-Si nécessaire, le fabricant ou les autres personnes qui font l’objet du contrôle
-fournissent au contrôleur l’assistance technique requise pour les opérations
-de manipulation.
-
-5
-
-Détermination du contenu
-
-51
-
-Afin de déterminer le contenu des préemballages en en détruisant le moins
-possible, le contrôleur procède, s’il le peut par mesurage du poids brut. Pour
-ce faire, il ne peut se servir de la tare que si l’une des conditions suivantes
-est remplie:
-a. la première tare mesurée est inférieure ou égale à 30 % de T; auquel cas
-la tare déterminante est égale à cette valeur unique;
-b la différence entre la plus petite et la plus grande des cinq premières
-tares mesurées est inférieure ou égale à 40 % de T, auquel cas la tare
-déterminante est égale à la moyenne de ces cinq valeurs.
-
-52
-
-Si le contrôleur ne peut pas procéder par mesurage du poids brut il procède:
-a. pour les contenus déclarés en poids, par mesurage du poids net;
-b. pour les contenus déclarés en volume, par mesurage du poids net ou du
-volume net.
-
-20
-
-O sur les déclarations de quantité
-
-941.204
-
-6
-
-Déroulement du contrôle
-
-61
-
-Documentation: le contrôleur inscrit les résultats des mesurages et les indications concernant le lot sur un document établi par l’Institut fédéral de métrologie.
-
-62
-
-Numérotation des préemballages: le contrôleur numérote les préemballages
-de l’échantillon dans l’ordre de saisie. Pour les lots contenant plus de 100
-pièces, les préemballages de réserve sont les numéros 7 et 17.
-
-63
-
-Mesurages
-
-631
-
-Le contrôleur mesure le contenu des préemballages, calcule à chaque fois la
-somme SF/T et reporte le point correspondant sur le graphique dans le document selon le ch. 61. Le DFJP détermine l’ordre dans lequel les préemballages sont mesurés.
-
-632
-
-Il mesure la tare du premier emballage et détermine si la condition fixée au
-ch. 51, let. a, est remplie; si c’est le cas, il poursuit le contrôle par mesurage
-du poids brut.
-
-633
-
-Si la condition fixée au ch. 51, let. a, n’est pas remplie, il mesure la tare de
-quatre autres préemballages et détermine si la condition fixée au ch. 51,
-let. b, est remplie; si ce n’est pas le cas, il poursuit le contrôle par mesurage
-du poids brut.
-
-634
-
-Si aucune des conditions fixées au ch. 51 n’est remplie, il poursuit le contrôle conformément au ch. 52.
-
-635
-
-Le contrôle est interrompu dès qu’il donne un résultat positif ou négatif.
-
-64
-
-Autres contrôles: le contrôleur vérifie en outre si les emballages et les inscriptions sont conformes aux dispositions de la présente ordonnance.
-
-7
-
-Résultat du contrôle et procédure en cas de
-non conformité du lot
-
-71
-
-Conformité du lot
-
-711
-
-Un lot contenant plus de 100 pièces est réputé conforme lorsque le résultat
-du contrôle est positif, à savoir lorsque la courbe reliant sur le graphique les
-points représentatifs des sommes consécutives SF/T coupe la droite AD,
-point D compris, sur le graphique dans le document selon le ch. 61 et lorsqu’aucune des conditions fixées au ch. 721 n’est remplie.
-
-712
-
-Un lot contenant entre 21 et 100 pièces est réputé conforme lorsque le résultat du contrôle est positif, à savoir lorsque la courbe reliant sur le graphique
-les points représentatifs des sommes consécutives SF/T coupe la droite
-AED, point D compris, sur le graphique dans le document selon le ch. 61, et
-lorsqu’aucune des conditions fixées au ch. 722 n’est remplie.
-
-72
-
-Non conformité du lot
-
-21
-
-941.204
-721
-
-Un lot contenant plus de 100 pièces est réputé non conforme lorsque le
-résultat du contrôle est négatif, à savoir:
-a. lorsque le nombre de préemballages présentant un écart en moins supérieur à T dépasse le nombre maximum admis cT(n) fixé dans le tableau
-ci-dessous, en fonction de n;
-
-b.
-c.
-
-722
-
-22
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Nombre de préemballages
-déjà mesurés n
-
-cT(n)
-
-N+(n)
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-1
-1
-1
-2
-2
-2
-2
-2
-3
-3
-3
-3
-3
-3
-3
-3
-3
-4
-4
-4
-4
-4
-4
-4
-4
-
-0
-0
-0
-0
-0
-0
-0
-0
-1
-1
-1
-2
-2
-3
-3
-3
-4
-4
-5
-5
-5
-6
-6
-6
-7
-
-lorsque le nombre de préemballages présentant un contenu supérieur ou
-égal à la valeur déclarée est inférieur au nombre minimum N+(n) fixé
-dans le tableau ci-dessus; ou
-lorsque la courbe reliant sur le graphique les points représentatifs des
-sommes consécutives SF/T coupe la droite brisée BCD, point D exclu,
-sur le graphique dans le document selon le ch. 61.
-
-Un lot contenant entre 21 et 100 pièces est réputé non conforme lorsque le
-résultat du contrôle est négatif, à savoir:
-a. lorsque la courbe reliant sur le graphique les points représentatifs des
-sommes consécutives SF/T coupe la droite brisée BCD, point D exclu;
-ou
-
-O sur les déclarations de quantité
-
-b.
-
-941.204
-
-lorsque le contrôle n’aboutit qu’au 13e préemballage et que le nombre
-de préemballages présentant un écart F positif est inférieur à 4.
-
-723
-
-Le ch. 73 est réservé.
-
-73
-
-Seconde évaluation
-
-731
-
-En cas de résultat négatif du contrôle et si une partie des mesurages n’a porté
-que sur le poids brut, le fabricant ou les autres personnes qui font l’objet du
-contrôle peuvent exiger que les préemballages du même échantillon soient
-ouverts et que leur poids ou leur volume net soit mesuré.
-
-732
-
-Le contrôleur procède dans ce cas à une seconde évaluation basée sur les
-poids ou les volumes nets. Seule cette seconde évaluation fait foi.
-
-74
-
-Procédure en cas de non conformité du lot
-
-741
-
-Si la seconde évaluation est aussi négative, un nouveau contrôle doit être
-fait, au plus tard dans un délai de six mois, sur un autre lot, si possible du
-même produit, auprès du fabricant ou des autres personnes qui ont fait
-l’objet du contrôle.
-
-742
-
-Si le nouveau contrôle donne encore un résultat négatif, le contrôleur contrôle les préemballages et les préemballages de réserve de l’échantillon qui
-n’ont pas encore été ouverts, détermine leur contenu et consigne les résultats
-dans un procès-verbal.
-
-743
-
-Lorsqu’un contrôle s’avère négatif selon les ch. 741 et 742, le contrôleur
-dénonce immédiatement le fabricant ou les autres personnes qui ont fait
-l’objet du contrôle.
-
-23
-
-941.204
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+- Q<sub>n</sub> la quantité nominale,
+- x<sub>i</sub> le contenu,
+- s l’écart-type,
+- <sub>[Bild]</sub> la valeur moyenne,
+- k le facteur de correction permettant de calculer l’intervalle de confiance sur la base de la variable aléatoire t de la distribution de Student, l’effectif du lot et l’échantillon.
+
+### 12 Type, lieu et date de contrôle
+
+- 121 Le contrôle des préemballages est effectué par échantillonnage.
+- 122 L’autorité compétente en vertu de l’art. 34 fixe le lieu et la date du contrôle.
+- 123 Le lieu du contrôle est défini selon l’art. 35, al. 1. L’échantillon est prélevé sur la ligne de production ou à l’endroit où sont stockés les préemballages soumis au contrôle.
+
+### 13 Lot de préemballages
+
+- 131 Le contrôleur détermine le lot de préemballages sur lequel sera prélevé l’échantillon.
+- 132 Afin de déterminer le lot, le fabricant ou toute autre personne auprès de laquelle le contrôle est effectué est tenu de montrer spontanément au contrôleur tous les locaux où sont produits ou stockés les préemballages du type soumis au contrôle.
+- 133
+  Le lot est constitué par l’ensemble des préemballages de même quantité nominale, de même modèle et de même fabrication, remplis ou stockés dans un même lieu, dans les limites suivantes:
+  - a. lorsque les préemballages sont contrôlés sur la ligne de production en fin de chaîne de remplissage, l’effectif du lot est égal au nombre de préemballages fabriqués en une heure, et ce, sans limitation d’effectif;
+  - b. dans les autres cas, l’effectif du lot est limité à 10 000 préemballages.
+- 134 Avant de procéder aux contrôles prévus au ch. 213, un nombre suffisant de préemballages doit être prélevé au hasard dans le lot afin que le contrôle qui requiert le plus grand échantillon puisse être effectué.
+
+### 14 Prélèvement de l’échantillon
+
+- 141 Le contrôleur veille à prélever un échantillon aléatoire, statistiquement représentatif du lot. Lorsque l’échantillon est prélevé sur la ligne de production en fin de chaîne de remplissage, le prélèvement se fait sur toute la production horaire conformément au ch. 133, let. a.
+- 142 Le fabricant ou toute autre personne auprès de laquelle le contrôle est effectué fournit au contrôleur l’assistance technique requise pour le prélèvement de l’échantillon.
+
+### 15 Calcul de la tare moyenne
+
+- 151 Afin de déterminer le contenu des préemballages, la tare est préalablement calculée.
+- 152
+  Est utilisé à cet effet:
+  - a. un matériel d’emballage non utilisé du même type que celui utilisé pour la production des préemballages, ou
+  - b. le matériel d’emballage utilisé et bien nettoyé des préemballages à contrôler.
+
+### 16 Autre contrôle
+
+- Le contrôleur vérifie que les préemballages portent les inscriptions prescrites par la présente ordonnance.
+
+### 17 Procédure en cas de rejet d’un lot
+
+- 171 Lorsqu’un lot non conforme est rejeté, le contrôle est effectué sur un autre lot, si possible du même produit et dans les mêmes conditions, auprès de la même personne responsable (art. 32) dans un délai de six mois au plus.
+- 172 Si le nouveau contrôle s’avère également négatif selon le ch. 171, le contrôleur dénonce immédiatement le fabricant ou toute autre personne auprès de laquelle le contrôle est effectué.
+
+## 2 Contrôle de préemballages déclarés d’après le poids ou le volume
+
+### 21 Généralités
+
+- 211 Le contenu effectif des préemballages peut être mesuré directement à l’aide d’instruments de pesage ou d’instruments de mesurage volumétrique ou, s’il s’agit d’un liquide, indirectement par pesage du produit préemballé et mesurage de sa masse volumique.
+- 212 Quelle que soit la méthode utilisée, l’erreur commise lors du mesurage du contenu effectif d’un préemballage ne doit pas dépasser un cinquième de l’écart toléré en moins correspondant à la quantité nominale du préemballage.
+- 213
+  Le contrôle des préemballages est effectué par échantillonnage et comprend deux parties:
+  - a. un contrôle portant sur le contenu effectif de chaque préemballage de l’échantillon, et
+  - b. un contrôle portant sur la moyenne des contenus effectifs de tous les préemballages de l’échantillon.
+- 214 Un lot de préemballages est considéré comme conforme lorsque les résultats des deux contrôles satisfont aux critères d’acceptation définis aux ch. 22 et 23.
+- 215 Dans la mesure du possible, les contrôles effectués ne doivent pas entraîner l’ouverture des préemballages (contrôles non destructifs).
+- Pour autant qu’ils soient indispensables, les contrôles entraînant l’ouverture et la destruction des préemballages (contrôles destructifs) doivent être limités au strict minimum. Ils sont moins efficaces que les contrôles non destructifs.
+
+### 22 Contrôle du contenu effectif de chaque préemballage
+
+- 221 Le contenu minimal admis est calculé en déduisant l’écart toléré en moins selon l’art. 19, al. 3 et 3<sup>bis</sup>, de la quantité nominale du préemballage.
+- 222 Les préemballages d’un lot dont le contenu effectif est inférieur au contenu minimal admis sont qualifiés de défectueux.
+- 223 *Contrôle non destructif de préemballages dont la quantité nominale n’excède pas 10 kg ou 10 l*
+- Le contrôle est effectué suivant les plans d’échantillonnage présentés dans les tableaux 1 et 2. Les lots ayant un effectif d’au moins 100 préemballages sont contrôlés conformément au plan d’échantillonnage double du tableau 1. Les lots ayant un effectif inférieur à 100 préemballages sont contrôlés conformément au plan d’échantillonnage simple du tableau 2.
+  - a. Lots avec un effectif d’au moins 100 préemballages
+  -
+    Le nombre de préemballages contrôlés en premier est égal à l’effectif du premier échantillon indiqué dans le plan d’échantillonnage:
+    - – Si le nombre de préemballages défectueux trouvés dans le premier échantillon est inférieur ou égal au premier critère d’acceptation, le lot est conforme.
+    - – Si le nombre de préemballages défectueux trouvés dans le premier échantillon est égal ou supérieur au premier critère de rejet, le lot n’est pas conforme et il est rejeté.
+    - – Si le nombre de préemballages défectueux trouvés dans le premier échantillon est compris entre le premier critère d’acceptation et le premier critère de rejet, un second échantillon, dont l’effectif est indiqué dans le plan d’échantillonnage, est contrôlé.
+  -
+    Le nombre de préemballages défectueux trouvés dans le premier et le second échantillons sont cumulés:
+    - – Si le nombre cumulé de préemballages défectueux est inférieur ou égal au second critère d’acceptation, le lot est conforme.
+    - – Si le nombre cumulé de préemballages défectueux est supérieur ou égal au second critère de rejet, le lot n’est pas conforme et il est rejeté.
+
+| Effectif du lot | Échantillon |  |  | Nombre de préemballages défectueux |  |
+|---|---|---|---|---|---|
+|  | Ordre | Effectif | Effectif cumulé | Critère d’acceptation | Critère de rejet |
+| 100 à 500 | 1. | 30 | 30 | 1 | 3 |
+|  | 2. | 30 | 60 | 4 | 5 |
+| 501 à 3200 | 1. | 50 | 50 | 2 | 5 |
+|  | 2. | 50 | 100 | 6 | 7 |
+| 3201 et plus | 1. | 80 | 80 | 3 | 7 |
+|  | 2. | 80 | 160 | 8 | 9 |
+
+- *Tableau 1:* Plan d’échantillonnage double pour le contrôle non destructif de préemballages dont la quantité nominale n’excède pas 10 kg ou 10 l sur un lot dont l’effectif est d’au moins 100 préemballages
+
+- b. Lots avec un effectif inférieur à 100 préemballages
+- Le nombre de préemballages contrôlés correspond à l’effectif de l’échantillon indiqué dans le plan d’échantillonnage.
+- Si le nombre de préemballages défectueux trouvés dans l’échantillon est inférieur ou égal au critère d’acceptation, le lot est conforme.
+- Si le nombre de préemballages défectueux trouvés dans l’échantillon est égal ou supérieur au critère de rejet, le lot n’est pas conforme et il est rejeté.
+
+| Effectif du lot | Effectif de l’échantillon | Nombre de préemballages défectueux |  |
+|---|---|---|---|
+|  |  | Critère d’acceptation | Critère de rejet |
+| 2 à 50 | 100 % de l’effectif du lot | 1 | 2 |
+| 51 à 99 | 100 % de l’effectif du lot | 2 | 3 |
+
+- *Tableau 2:* Plan d’échantillonnage simple pour le contrôle non destructif de préemballages dont la quantité nominale n’excède pas 10 kg ou 10 l sur un lot dont l’effectif est inférieur à 100 préemballages
+
+- 224 *Contrôle non destructif de préemballages dont la quantité nominale excède 10 kg ou 10 l mais pas 50 kg ou 50 l*
+- Le contrôle est effectué suivant le plan d’échantillonnage simple présenté dans le tableau 3.
+- Le nombre de préemballages contrôlés correspond à l’effectif de l’échantillon indiqué dans le plan d’échantillonnage.
+- Si le nombre de préemballages défectueux trouvés dans l’échantillon est inférieur ou égal au critère d’acceptation, le lot est conforme.
+- Si le nombre de préemballages défectueux trouvés dans l’échantillon est égal ou supérieur au critère de rejet, le lot n’est pas conforme et il est rejeté.
+
+| Effectif du lot | Effectif de l’échantillon | Nombre de préemballages défectueux |  |
+|---|---|---|---|
+|  |  | Critère d’acceptation | Critère de rejet |
+| < 20 | 100 % de l’effectif du lot | 0 | 1 |
+| ≥ 20 | 20 | 1 | 2 |
+
+- *Tableau 3:* Plan d’échantillonnage simple pour le contrôle non destructif de préemballages dont la quantité nominale excède 10 kg ou 10 l mais pas 50 kg ou 50 l
+- 225 *Contrôle destructif*
+- Le contrôle est effectué suivant le plan d’échantillonnage simple présenté dans le tableau 4.
+- Le nombre de préemballages contrôlés correspond à l’effectif de l’échantillon indiqué dans le plan d’échantillonnage.
+- Si le nombre de préemballages défectueux trouvés dans l’échantillon est inférieur ou égal au critère d’acceptation, le lot est conforme.
+- Si le nombre de préemballages défectueux trouvés dans l’échantillon est égal ou supérieur au critère de rejet, le lot n’est pas conforme et il est rejeté.
+
+| Effectif du lot | Effectif de l’échantillon | Nombre de préemballages défectueux |  |
+|---|---|---|---|
+|  |  | Critère d’acceptation | Critère de rejet |
+| < 100 | 5 | 0 | 1 |
+| ≥ 100 | 20 | 1 | 2 |
+
+- *Tableau 4:* Plan d’échantillonnage simple pour le contrôle destructif
+
+### 23 Contrôle de la valeur moyenne du contenu effectif des préemballages
+
+- 231 Les exigences relatives à la valeur moyenne du contenu selon l’art. 19, al. 1, let. a sont respectées et le lot est considéré comme acceptable dès lors que la moyenne <sub>[Bild]</sub> des contenus effectifs <sub>[Bild]</sub> de n préemballages de l’échantillon satisfait aux conditions suivantes:
+- *<sub>[Bild]</sub>**≥ Q**<sub>n</sub>**– k · s*
+- *k* représente le facteur de correction de l’échantillon, sachant que k = t/√n, t étant la variable aléatoire de la distribution de Student, et s représente l’écart-type des contenus effectifs <sub>[Bild]</sub> de l’échantillon comptant n préemballages.
+- 232 *Contrôle non destructif de préemballages dont la quantité nominale n’excède pas 10 kg ou 10 l*
+- Les valeurs pour l’acceptation du lot sont mentionnées dans le tableau 5 pour les lots avec un effectif d’au moins 100 préemballages et dans le tableau 6 pour les lots avec un effectif inférieur à 100 préemballages.
+  - a. Lots avec un effectif d’au moins 100 préemballages
+
+| Effectif du lot | Échantillon |  |  | Acceptation |
+|---|---|---|---|---|
+|  | Ordre | Effectif | Effectif cumulé |  |
+| 100 à 500 | 1. | 30 | 30 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* –*0.503 s* |
+|  | 2. | 30 | 60 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* –*0.344 s* |
+| 501 à 3200 | 1. | 50 | 50 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* *– 0.379 s* |
+|  | 2. | 50 | 100 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* –*0.262 s* |
+| 3201 et plus | 1. | 80 | 80 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* –*0.295 s* |
+|  | 2. | 80 | 160 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* –*0.207 s* |
+
+- *Tableau 5:* Plan d’échantillonnage double pour le contrôle non destructif de préemballages dont la quantité nominale n’excède pas 10 kg ou 10 l sur un lot dont l’effectif est d’au moins 100 préemballages
+- b. Lots avec un effectif inférieur à 100 préemballages
+
+| Effectif du lot | Effectif de l’échantillon | Acceptation |
+|---|---|---|
+| 2 à 99 | 100 % de l’effectif du lot | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* |
+
+- *Tableau 6:* Plan d’échantillonnage simple pour le contrôle non destructif de préemballages dont la quantité nominale n’excède pas 10 kg ou 10 l sur un lot dont l’effectif est inférieur à 100 préemballages
+
+- 233 *Contrôle non destructif de préemballages dont la quantité nominale excède 10 kg ou 10 l mais pas 50 kg ou 50 l*
+- Les valeurs pour l’acceptation du lot sont mentionnées dans le tableau 7.
+
+| Effectif du lot | Effectif de l’échantillon | Acceptation |
+|---|---|---|
+| < 20 | 100 % de l’effectif du lot | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* |
+| ≥ 20 | 20 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* *–**0.64* *s* |
+
+- *Tableau 7:* Plan d’échantillonnage simple pour le contrôle non destructif de préemballages dont la quantité nominale excède 10 kg ou 10 l mais pas 50 kg ou 50 l
+- 234 *Contrôle destructif*
+- Les valeurs pour l’acceptation du lot sont mentionnées dans le tableau 8.
+
+| Effectif du lot | Effectif de l’échantillon | Acceptation |
+|---|---|---|
+| < 100 | 5 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* –*1.803* *s* |
+| ≥ 100 | 20 | <sub>[Bild]</sub> ≥ *Q**<sub>n</sub>* –*0.64* *s* |
+
+- *Tableau 8:* Plan d’échantillonnage simple pour le contrôle destructif
+
+## 3 Contrôle de préemballages déclarés d’après la longueur, la surface ou le nombre de pièces
+
+- 31 Le contrôle des préemballages est effectué par échantillonnage et porte sur la valeur moyenne du contenu effectif de tous les préemballages de l’échantillon.
+- 32 Un lot de préemballages est considéré comme conforme lorsque les résultats du contrôle satisfont aux critères d’acceptation définis au ch. 33.
+- 33 Lors du contrôle de la valeur moyenne du contenu effectif, la condition <sub>[Bild]</sub> + a*·*R ≥ *Q*<sub>n</sub> doit être remplie en utilisant le facteur de probabilité a tel que défini dans le tableau 9. R est l’étendue des contenus x<sub>i</sub> de l’échantillon.
+
+| Effectif du lot | Effectif de l’échantillon | a |
+|---|---|---|
+| ≤ 50 | 3 | 1.0 |
+| 51 à 150 | 5 | 0.35 |
+| 151 à 500 | 8 | 0.2 |
+| 501 à 3200 | 13 | 0.15 |
+| 3201 à 10 000 | 20 | 0.1 |
+| 10 001 et plus | 30 | 0.085 |
+
+- *Tableau 9:* Exigences de conformité
+- 34 Pour les préemballages déclarés d’après la longueur et jusqu’à 5 m de long (Q<sub>n</sub> ≤ 5 m), le facteur de probabilité a = 0.
+- 35 Pour les préemballages déclarés d’après le nombre de pièces et jusqu’à 50 pièces (Q<sub>n</sub> ≤ 50), le facteur de probabilité a = 0.
+
+## 4 Contrôle de bouteilles de gaz
+
+### 41 Généralités
+
+- 411 Les exigences de l’art. 26 s’appliquent aux bouteilles de gaz. Le respect de ces exigences est contrôlé par échantillonnage.
+- 412 Le contrôle des bouteilles de gaz porte sur leur contenu effectif.
+- 413 Un lot de bouteilles de gaz est considéré comme conforme si les résultats du contrôle satisfont aux critères d’acceptation définis au ch. 43.
+- 414 Un échantillon de 20 bouteilles de gaz pleines issues du même lot est prélevé.
+
+### 42 Contrôle du contenu effectif des bouteilles de gaz
+
+- 421 Le contrôle du contenu des bouteilles de gaz prend en compte la valeur indiquant la tare de la bouteille de gaz qui est gravée, imprimée ou mentionnée d’une autre manière sur la bouteille de gaz. En l’absence de cette indication ou s’il y a des doutes quant à sa précision, les bouteilles de gaz sont vidées afin de déterminer la tare exacte.
+- 422 Tout d’abord, le poids brut de cinq des vingt bouteilles de gaz de l’échantillon est déterminé.
+- 423 Le contenu effectif est ensuite déterminé en déduisant la tare indiquée ou en vidant les bouteilles de gaz.
+- 424 Les bouteilles de gaz dont le contenu effectif est inférieur au contenu minimal admis selon l’art. 26 sont considérées comme défectueuses.
+
+### 43 Résultat du contrôle
+
+- 431 Si aucune des cinq premières bouteilles de gaz contrôlées n’est défectueuse, le lot est conforme.
+- 432 Si parmi les cinq premières bouteilles de gaz contrôlées cinq sont défectueuses, le lot n’est pas conforme et il est rejeté.
+- 433 Si parmi les cinq premières bouteilles de gaz contrôlées une à quatre sont défectueuses, six autres bouteilles de gaz du même échantillon doivent être contrôlées.
+- 434 Si parmi les onze bouteilles de gaz contrôlées quatre ou moins sont défectueuses, le lot est conforme.
+- 435 Si parmi les onze bouteilles de gaz contrôlées cinq ou plus sont défectueuses, le lot n’est pas conforme et il est rejeté.
+- 436 Le tableau 10 résume les ch. 431 à 435.
+
+| Nombre de bouteilles de gaz à contrôler |  |  | Nombre de bouteilles de gaz défectueuses |  |
+|---|---|---|---|---|
+| Ordre | Effectif | Effectif cumulé | Critère d’acceptation | Critère de rejet |
+| 1. | 5 | 5 | 0 | 5 |
+| 2. | 6 | 11 | 4 | 5 |
+
+- *Tableau 10:* Plan d’échantillonnage double pour le contrôle des bouteilles de gaz
 
 Annexe 4
+
 (art. 35)
 
-Contrôle officiel des bouteilles récipients-mesures
-1
+# Contrôle officiel des bouteilles récipients-mesures
 
-Choix des pièces de l’échantillon
+## 1 Choix des pièces de l’échantillon
 
-11
+- 11 Un échantillon de bouteilles du même modèle et de même fabrication est prélevé dans un lot correspondant, en principe, à la production d’une heure.
+- 12 Lorsque le résultat du contrôle effectué sur un lot correspondant à la production d’une heure n’est pas satisfaisant, le contrôleur effectue un deuxième examen, portant soit sur un autre échantillon prélevé sur un lot correspondant à une production d’une plus longue durée, soit sur les résultats inscrits sur les cartes de contrôle du fabricant, lorsque la fabrication de l’entreprise a fait l’objet d’un contrôle reconnu par l’Institut fédéral de métrologie.
+- 13 L’échantillon compte 35 bouteilles récipients-mesures.
 
-Un échantillon de bouteilles du même modèle et de même fabrication est
-prélevé dans un lot correspondant, en principe, à la production d’une heure.
+## 2 Mesurage du volume des bouteilles récipients-mesures <br>de l’échantillon
 
-12
+- 21 Les bouteilles récipients-mesures sont pesées vides.
+- 22 Elles sont ensuite remplies d’eau à 20 °C de masse volumique connue jusqu’au niveau de remplissage à contrôler (niveau défini par rapport à la distance indiquée depuis le plan d’arasement ou niveau du plan d’arasement, en fonction de l’inscription apposée conformément à l’art. 31, al. 1, let. b).
+- 23 Elles sont pesées pleines.
+- 24 Le contrôle est effectué à l’aide d’ un instrument de pesage légal approprié, qui satisfait aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^46] et aux dispositions d’exécution du DFJP.
+- 25 L’erreur de mesurage de la capacité doit être au plus égale au cinquième de l’erreur maximale tolérée correspondant à la capacité nominale de la bouteille récipient-mesure.
 
-Lorsque le résultat du contrôle effectué sur un lot correspondant à la production d’une heure n’est pas satisfaisant, le contrôleur effectue un deuxième
-examen, portant soit sur un autre échantillon prélevé sur un lot correspondant à une production d’une plus longue durée, soit sur les résultats inscrits
-sur les cartes de contrôle du fabricant, lorsque la fabrication de l’entreprise a
-fait l’objet d’un contrôle reconnu par l’Institut fédéral de métrologie.
+## 3 Exploitation des résultats
 
-13
+- 31
+  Sont calculés:
+  - a. la valeur moyenne <sub>[Bild]</sub> d’après la formule suivante, dans laquelle <sub>[Bild]</sub> représente la capacité mesurée de chacune des 35 bouteilles récipients-mesures de l’échantillon:
 
-L’échantillon compte 35 bouteilles récipients-mesures.
+[Bild]
 
-2
+- b. l’écart-type s de la capacité mesurée de l’échantillon d’après la formule suivante:
 
-Mesurage du volume des bouteilles récipients-mesures
-de l’échantillon
+[Bild]
 
-21
+- c. la limite supérieure de spécification T<sub>O</sub> (somme de la capacité nominale et de l’erreur maximale correspondant à cette capacité) ainsi que la limite inférieure de spécification T<sub>U</sub> (différence entre la capacité nominale et l’erreur maximale correspondante).
 
-Les bouteilles récipients-mesures sont pesées vides.
+- 32 Le lot est réputé conforme lorsque les valeurs pour la valeur moyenne et l’écart type satisfont en même temps aux trois inéquations suivantes:
 
-22
+[Bild]
 
-Elles sont ensuite remplies d’eau à 20° de masse volumique connue jusqu’au
-niveau de remplissage à contrôler.
+[Bild]
 
-23
+[Bild]
 
-Elles sont pesées pleines.
-
-24
-
-Le contrôle est effectué à l’aide d’ un instrument de pesage légal approprié,
-qui satisfait aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure24 et aux dispositions d’exécution du DFJP.
-
-25
-
-L’erreur de mesurage de la capacité doit être au plus égale au cinquième de
-l’erreur maximale tolérée correspondant à la capacité nominale de la bouteille récipient-mesure.
-
-3
-
-Exploitation des résultats
-
-31
-
-Sont calculés:
-a. la valeur moyenne ̅ d’après la formule suivante, dans laquelle
-représente la capacité mesurée de chacune des 35 bouteilles récipientsmesures de l’échantillon:
-
-̅=
-
-24
-
-24
-
-RS 941.210
-
-1
-35
-
-∑35
-=1
-
-941.204
-
-O sur les déclarations de quantité
-
-b.
-
-l’écart-type s de la capacité mesurée de l’échantillon d’après la formule
-suivante:
-
-=
-c.
-
-32
-
-1
-34
-
-∗ ∑35
-=1(
-
-− ̅ )2
-
-la limite supérieure de spécification TO (somme de la capacité nominale
-et de l’erreur maximale correspondant à cette capacité) ainsi que la limite inférieure de spécification TU (différence entre la capacité nominale et l’erreur maximale correspondante).
-
-Le lot est réputé conforme lorsque les valeurs pour la valeur moyenne et
-l’écart type satisfont en même temps aux trois inéquations suivantes:
-
-̅ + 1.57 ∗ ≤ TO
-̅ − 1.57 ∗ ≥ TU
-≤ 0.266 ∗ (TO − TU )
-
-25
-
-941.204
-
-26
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+[^1]: RS 941.20
+[^2]: RS 946.51
+[^3]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^4]: Introduite par le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^6]: Nouvelle teneur selon l’annexe 8 ch. II 5 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+[^7]: RS 812.212.21
+[^8]: RO 2001 3420
+[^9]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^10]: RS 941.202
+[^11]: RS 941.210
+[^12]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^13]: RS 941.210
+[^14]: Introduit par le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^15]: RS 941.210
+[^16]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^18]: RS 941.210
+[^19]: Directive du Conseil du 20 janv. 1976 concernant le rapprochement des législations des Etats membres relatives au préconditionnement en masse ou en volume de certains produits en préemballages, JO L 46 du 21.2.1976, p.1; modifiée en dernier lieu par la Directive 2007/45/CE du Parlement européen et du Conseil, du 5 sept. 2007, JO L 247 du 21.09.2007, p.17
+[^20]: Directive 2007/45/CE du Parlement européen et du Conseil du 5 sept. 2007 fixant les régles relatives aux quantités nominales des produits en préemballages, abrogeant les directives 75/106/CEE et 80/232/CEE du Conseil, et modifiant la directive 76/211/CEE du Conseil, de JO L 247, du 21.9.2007, p. 17.
+[^21]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^25]: Introduit selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^30]: Voir note à l’art. 12.
+[^31]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^34]: Introduite par le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^35]: RS 941.210
+[^36]: Introduit par le ch. I de l’O du 30 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3493).
+[^37]: Nouvelle teneur selon le ch. II de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7245).
+[^38]: RS 941.298.1
+[^39]: RS 941.298.2
+[^40]: [RO 1998 1614, 2010 2631 annexe ch. 5]
+[^41]: Les mod. peuvent être consultées au RO 2012 5275.
+[^42]: Voir note à l’art. 12
+[^43]: Directive 2009/34/CE du Parlement européen et du Conseil du 23 avril 2009 relative aux dispositions communes aux instruments de mesurage et aux méthodes de contrôle métrologique (refonte), JO L 106 du 28.4.2009, p. 7.
+[^44]: Directive 75/107/CEE du Conseil du 19 déc. 1974 concernant le rapprochement des législations des Etats membres relatives aux bouteilles utilisées comme récipients-mesures, JO L 42, du 15.2.1975, p. 14
+[^45]: Voir note à l’annexe 1
+[^46]: RS 941.210
