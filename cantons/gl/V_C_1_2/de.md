@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/1/2"
 title: "Verordnung zum Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/35461/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/194080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7121"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ V C/1/2
 Verordnung zum Gesetz über den Brandschutz und die
 Feuerwehr
 (Brandschutzverordnung)
-Vom 5. November 2013 (Stand 1. Januar 2014)
+Vom 5. November 2013 (Stand 1. Januar 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Verfassung des Kantons Glarus 1) sowie des Gesetzes über den Brandschutz und die Feuerwehr (Brandschutzgesetz)2),
@@ -36,8 +36,7 @@ Delegation von Regelungen an die Glarnersach
 
 Dem Verwaltungsrat der Glarnersach wird die Regelung folgender fachtechnischer Bereiche übertragen:
 a.
-Ausrichtung von Beiträgen zur freiwilligen Verbesserung des vorbeugenden Brandschutzes und Objektschutzes gegen Naturgefahren an
-Gebäuden sowie Verbesserung von Löschwasserversorgungen;
+Ausrichtung von Beiträgen zur freiwilligen Verbesserung des vorbeugenden Brandschutzes und Objektschutzes gegen Naturgefahren an Gebäuden sowie Verbesserung von Löschwasserversorgungen;
 b.
 Kontrolle und Reinigung von wärmetechnischen Anlagen;
 c.
@@ -276,10 +275,9 @@ GS VI C/1/1
 
 V C/1/2
 m.
+Art. 15
 
 ab 72'001 Franken
-
-Art. 15
 
 380 Franken
 
@@ -287,8 +285,7 @@ Bezug Feuerwehrersatzabgabe
 
 Die Feuerwehrersatzabgabe wird aufgrund der Veranlagung für die ordentlichen Kantons- und Gemeindesteuern des laufenden Jahres erhoben.
 2
-Verlegt eine ersatzpflichtige Person ihren Wohnsitz innerhalb des Kantons,
-so ist sie für das ganze Jahr in der bisherigen Wohngemeinde ersatzpflichtig.
+…… *
 3
 Für den Bezug der Feuerwehrersatzabgabe finden die Vorschriften des
 Steuergesetzes sinngemäss Anwendung.
@@ -303,8 +300,7 @@ Mit dem Solidaritätsausgleich werden die für das Feuerwehrwesen zur Verfügung
 betreiben können, welche die geforderten Sicherheitsstandards erfüllen. Der
 Ausgleich erfolgt über Beiträge an die Deckung des Defizites der Spezialfi nanzierung Feuerwehr, sofern diese:
 a.
-das Defizit nicht über eine Reserve «Verpflichtung Spezialfinanzierung»
-decken kann;
+das Defizit nicht über eine Reserve «Verpflichtung Spezialfinanzierung» decken kann;
 b.
 die Vorgaben des Brandschutzgesetzes erfüllt;
 c.
@@ -449,8 +445,8 @@ h.
 Pikettsold pro Stunde (Art. 19 Abs. 5)
 3.–
 i.
-Arbeitgeberentschädigung maximal pro Stunde (Art. 17
-Abs. 2)
+Arbeitgeberentschädigung maximal pro Stunde (Art.
+17 Abs. 2)
 40.–4)
 1
 
@@ -465,3 +461,53 @@ Entschädigung für Wartungsarbeiten nach ordentlichen Übungszeiten bzw. Interv
 In diesem Betrag sind allfällige gesetzliche Abgaben wie Mehrwertsteuer usw. enthalten.
 
 7
+
+V C/1/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+01.10.2019
+
+01.01.2020
+
+Art. 15 Abs. 2
+
+aufgehoben
+
+SBE 2019 31
+
+8
+
+V C/1/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 15 Abs. 2
+
+01.10.2019
+
+01.01.2020
+
+aufgehoben
+
+SBE 2019 31
+
+9
