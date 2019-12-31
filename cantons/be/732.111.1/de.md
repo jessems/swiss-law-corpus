@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.111.1"
 title: "Strassenverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132088/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/132090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23517"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 732.111.1
 
 Strassenverordnung (SV)
-vom 29.10.2008 (Stand 01.01.2011)
+vom 29.10.2008 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 30 Absatz 4 und 86 des Strassengesetzes vom 4. Juni 2008
@@ -118,8 +118,8 @@ Art. 7
 Konfliktlösung in der partnerschaftlichen Zusammenarbeit
 1
 Können sich die Beteiligten im Rahmen der partnerschaftlichen Zusammenarbeit über wesentliche Themen der Projektierung, des Baus, des Betriebs und
-des Unterhalts von Kantonsstrassen nicht einigen, so entscheidet die Bau-,
-Verkehrs- und Energiedirektion nach Anhörung beider Seiten endgültig.
+des Unterhalts von Kantonsstrassen nicht einigen, so entscheidet die Bau- und
+Verkehrsdirektion nach Anhörung beider Seiten endgültig. *
 2
 
 Das Strassenplanverfahren bleibt vorbehalten.
@@ -146,7 +146,7 @@ Art. 10
 Versorgungsrouten
 1 Bezeichnung
 1
-Die Kantons- und Gemeindestrassen, die als Versorgungsrouten für Ausnahmetransporte von unteilbaren Lasten dienen, werden im Anhang bezeichnet.
+Die Kantons- und Gemeindestrassen, die als Versorgungsrouten für Ausnahmetransporte von unteilbaren Lasten dienen, werden im Anhang 1 bezeichnet. *
 2
 
 Massgebend für die Zulässigkeit von Veränderungen an Versorgungsrouten
@@ -162,11 +162,11 @@ Tonnen Gesamtgewicht
 
 Typ I
 
-6,5
+6,50 *
 
 480
 
-5,2
+5,20 *
 
 732.111.1
 
@@ -183,49 +183,49 @@ Tonnen Gesamtgewicht
 
 Typ I reduziert
 
-6,5
+6,50 *
 
-5,2
+5,20 *
 
 320
 
 Typ II
 
-5,0
+5,00 *
 
-4,8
+4,80 *
 
 240
 
 Typ II plus
 
-5,0
+5,00 *
 
-5,2
+5,20 *
 
 240
 
 Typ III
 
-4,5
+4,50 *
 
-4,8
+4,80 *
 
 90
 
 Typ IV
 
-4,5
+4,50 *
 
-4,5
+4,50 *
 
 90
 
 Typ IV reduziert
 
-4,5
+4,50 *
 
-4,5
+4,50 *
 
 50
 
@@ -234,18 +234,16 @@ Typ IV reduziert
 Der Begriff des Gesamtgewichts in Absatz 2 versteht sich ohne Zugfahrzeuge.
 4
 
-Die Aufnahme einer Strasse in den Anhang oder die Zuordnung einer Strasse
-zu einem anderen Routentyp erfordert die Zustimmung der Standortgemeinde.
-Vorbehalten sind Fälle, in denen der Schutz erheblicher öffentlicher Interessen,
-insbesondere die Sicherstellung des erforderlichen Versorgungsnetzes, eine
-einseitige Anordnung durch den Kanton zwingend erfordert.
+Die Aufnahme einer Strasse in den Anhang 1 oder die Zuordnung einer
+Strasse zu einem anderen Routentyp erfordert die Zustimmung der
+Standortgemeinde. Vorbehalten sind Fälle, in denen der Schutz erheblicher öffentlicher Interessen, insbesondere die Sicherstellung des erforderlichen Versorgungsnetzes, eine einseitige Anordnung durch den Kanton zwingend erfordert. *
 Art. 11
 2 Offenhaltung
 1
 Versorgungsrouten sind dauernd offen zu halten.
 2
 
-Der Strassennetzplan zeigt den Stand der Umsetzung des Versorgungsroutenplans gemäss Anhang zu dieser Verordnung.
+Der Strassennetzplan zeigt den Stand der Umsetzung des Versorgungsroutenplans gemäss Anhang 1 zu dieser Verordnung. *
 3
 
 Bauten an Versorgungsrouten, welche das vorgeschriebene Lichtraumprofil,
@@ -622,8 +620,8 @@ den Winterdienst, die Instandhaltung sowie Kleinreparaturen.
 Art. 37
 Projektierungskredit, Delegation der Aufgabenbefugnis
 1
-Die Bau-, Verkehrs- und Energiedirektion bewilligt Ausgaben für die Kosten
-der Projektierung von Strassenbauten bis zu einer Höhe von einer Million Franken.
+Die Bau- und Verkehrsdirektion bewilligt Ausgaben für die Kosten der
+Projektierung von Strassenbauten bis zu einer Höhe von einer Million Franken. *
 Art. 38
 Beiträge an Park-and-ride- sowie Bike-and-ride- Anlagen
 1
@@ -686,7 +684,7 @@ Anordnung von Verkehrsmassnahmen
 1 Grundsatz
 1
 Verkehrsmassnahmen im Sinne des Strassenverkehrsgesetzes des Bundes
-vom 19. Dezember 1958 (SVG) 2) werden durch die zuständige Behörde gemäss Artikel 43 bis 45 verfügt, angeordnet, geändert oder aufgehoben.
+vom 19. Dezember 1958 (SVG)2) werden durch die zuständige Behörde gemäss Artikel 43 bis 45 verfügt, angeordnet, geändert oder aufgehoben.
 2
 
 Vorbehalten bleiben die Befugnisse der Polizeiorgane von Kanton und
@@ -979,8 +977,7 @@ Abstände vorschreiben.
 9 Nationalstrassen
 Art. 60
 1
-Die Bau-, Verkehrs- und Energiedirektion ist zuständig für den Abschluss von
-Leistungsvereinbarungen über Unterhalt und Betrieb der Nationalstrassen.
+Die Bau- und Verkehrsdirektion ist zuständig für den Abschluss von Leistungsvereinbarungen über Unterhalt und Betrieb der Nationalstrassen. *
 
 10 Übergangs- und Schlussbestimmungen
 Art. 61
@@ -1071,64 +1068,457 @@ Der Staatsschreiber: Nuspliger
 Beschluss
 29.10.2008
 27.10.2010
+13.11.2019
+13.11.2019
+13.11.2019
 
 Inkrafttreten
 01.01.2009
 01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
 
 Element
 Erlass
 Anhang 1
+Art. 7 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2, Tabelle, "Typ I" /
+"Durchfahrtsbreite
+(B) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ I" /
+"Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ I reduziert" / "Durchfahrtsbreite (B) in
+Metern"
+Art. 10 Abs. 2, Tabelle, "Typ I reduziert" / "Lichte
+Höhe (H) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ II" /
+"Durchfahrtsbreite
+(B) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ II" /
+"Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ II plus"
+/ "Durchfahrtsbreite (B) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ II plus"
+/ "Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ III" /
+"Durchfahrtsbreite
+(B) in Metern"
 
 Änderung
 Erstfassung
 Inhalt geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 08-124
 10-95
+19-070
+19-070
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
 
 21
 
 732.111.1
 
+Beschluss
+13.11.2019
+
+Inkrafttreten
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+
+01.01.2020
+
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. 10 Abs. 2, Tabelle, "Typ III" /
+"Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ IV" /
+"Durchfahrtsbreite
+(B) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ IV" /
+"Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ IV reduziert" / "Durchfahrtsbreite (B) in
+Metern"
+Art. 10 Abs. 2, Tabelle, "Typ IV reduziert" / "Lichte
+Höhe (H) in Metern"
+Art. 10 Abs. 4
+Art. 11 Abs. 2
+Art. 37 Abs. 1
+Art. 60 Abs. 1
+Anhang 1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+
+19-070
+
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+
+19-070
+19-070
+19-070
+19-070
+19-070
+
+732.111.1
+
+22
+
 Änderungstabelle - nach Artikel
 Element
 Erlass
-Anhang 1
+Art. 7 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2, Tabelle, "Typ I" /
+"Durchfahrtsbreite
+(B) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ I" /
+"Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ I reduziert" / "Durchfahrtsbreite (B) in
+Metern"
+Art. 10 Abs. 2, Tabelle, "Typ I reduziert" / "Lichte
+Höhe (H) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ II" /
+"Durchfahrtsbreite
+(B) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ II" /
+"Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ II plus"
+/ "Durchfahrtsbreite (B) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ II plus"
+/ "Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ III" /
+"Durchfahrtsbreite
+(B) in Metern"
 
 Beschluss
 29.10.2008
-27.10.2010
+13.11.2019
+13.11.2019
+13.11.2019
 
 Inkrafttreten
 01.01.2009
-01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
-Inhalt geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 08-124
+19-070
+19-070
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+23
+Element
+Art. 10 Abs. 2, Tabelle, "Typ III" /
+"Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ IV" /
+"Durchfahrtsbreite
+(B) in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ IV" /
+"Lichte Höhe (H)
+in Metern"
+Art. 10 Abs. 2, Tabelle, "Typ IV reduziert" / "Durchfahrtsbreite (B) in
+Metern"
+Art. 10 Abs. 2, Tabelle, "Typ IV reduziert" / "Lichte
+Höhe (H) in Metern"
+Art. 10 Abs. 4
+Art. 11 Abs. 2
+Art. 37 Abs. 1
+Art. 60 Abs. 1
+Anhang 1
+Anhang 1
+
+732.111.1
+Beschluss
+13.11.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+
+01.01.2020
+
+geändert
+
+19-070
+
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+27.10.2010
+13.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2011
+01.01.2020
+
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+
+19-070
+19-070
+19-070
+19-070
 10-95
+19-070
 
 1
 
 732.111.1-A1
 
 Anhang 1 zu Artikel 10
-(Stand 01.01.2011)
+(Stand 01.01.2020)
 
 Versorgungsrouten
+Der Begriff des Gesamtgewichts versteht sich ohne Zugfahrzeuge (Art. 10
+Abs. 3 SV).
+KW = Kraftwerk
+UW = Unterwerk
+
 1.
 
 Versorgungsrouten Typ I/Typ I reduziert
 
 Die nachgenannten Strassenstrecken müssen durchgehend mindestens eine
 Durchfahrtsbreite (B) von 6,50 m, eine lichte Höhe (H) von 5,20 m und eine
-Tragfähigkeit (G) für 4800 kN Gesamtgewicht resp. für 3200 kN bei Typ I reduziert (ohne Zugfahrzeuge) aufweisen:
+Tragfähigkeit (G) für 480 t Gesamtgewicht bzw. für 320 t bei Typ I reduziert
+aufweisen:
 1.1
+
 1.2
 
 1.3
@@ -1139,61 +1529,58 @@ Tragfähigkeit (G) für 4800 kN Gesamtgewicht resp. für 3200 kN bei Typ I reduz
 1.8
 1.9
 
-1.10
-
-(Auhafen – Balsthal) – Niederbipp – Wiedlisbach – Umfahrung Attiswil – (Solothurn – Grenchen) – Arch-Rüti bei Büren – Oberwil bei Büren – (Schnottwil).
-(Schnottwil) – Wengi – Rapperswil – Lätti (Brücke über die T6) – Schönbrunnen –
-Münchenbuchsee – Zollikofen, Bernstrasse – Worblaufen – Bern, Tiefenaustrasse – Henkerbrünnliplatz (manöv-rieren) – Neubrückstrasse – Bierhübeli –
-Neubrückstrasse – Brem-gartenstrasse – Murtenstrasse – neue Murtenstrasse –
-Gäbelbach – Frauenkappelen – Heggidorn – Mühleberg, KW bzw. Mühleberg –
-Gümmenen – Kriechenwil – (Grossgurmels).
+(Auhafen – Balsthal SO) – Niederbipp – Wiedlisbach – Umfahrung Attiswil – (Solothurn – Grenchen) – Arch – Rüti bei Büren – Oberwil bei Büren – (Schnottwil
+SO).
+(Schnottwil SO) – Wengi – Rapperswil – Lätti (Brücke über die T6) – Schönbrunnen – Münchenbuchsee – Zollikofen, Bernstrasse – Worblaufen – Bern, Tiefenaustrasse – Henkerbrünnliplatz (manövrieren) – Neubrückstrasse – Bierhübeli –
+Neubrückstrasse – Bremgartenstrasse – Murtenstrasse – neue Murtenstrasse –
+Gäbelbach – Frauenkappelen – Heggidorn – KW Mühleberg bzw. Mühleberg –
+Gümmenen – Kriechenwil – (Gurmels FR).
 Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Murtenstrasse – neue
-Murtenstrasse – Gäbelbach – Frauenkappelen – Mühleberg, KW.
-Wimmis, Bahnhof – Wimmis, UW.
-Burgistein/Wattenwil, Station – Wattenwil, UW / Typ I reduziert, (G = 3200 kN).
-Deisswil, UW – Umfahrungsstrasse von Ostermundigen – Verzweigung Rothus –
-Bolligenstrasse – Wegmühle – Bolligen, Station – Worblentalstrasse.
-(Krauchthal) – Hueb – Lutzeren – Bolligen, Bolligenstrasse – Worblentalstrasse –
+Murtenstrasse – Gäbelbach – Frauenkappelen – KW Mühleberg.
+Wimmis, Bahnhof – UW Wimmis.
+Burgistein/Wattenwil, Bahnhof – UW Wattenwil (Typ I reduziert).
+UW Deisswil – Umfahrungsstrasse von Ostermundigen – Verzweigung Rothus –
+Bolligenstrasse – Wegmühle – Bolligen, Bahnhof – Worblentalstrasse.
+Krauchthal – Hub – Lutzere – Bolligen, Bolligenstrasse – Worblentalstrasse –
 Ittigen, Worblentalstrasse – Worblaufenstrasse – Worblaufen.
-Schönbrunnen – Schüpfen – Lyss, Bernstrasse – Abzweigung beim Gasthof Bären – Kirchenfeldstrasse – Aarberg – Kallnach – (Fräschels).
-Biel, Industriegeleise Ost, Bözingen (bei Werkhof Kreis III) – Längfeldweg – Johann-Renfer-Strasse – Anschluss A5 – auf A5 nach Pieterlen bis Anschluss
-Lengnau – via Einfahrt Richtung Biel – Pieterlen, UW – Autobahn A5 (H = 4,80 m,
-Typ I reduziert).
-Biel, Bahnhof Mett – Jakobstrasse – Längfeldweg – Länggasse – Solothurnstrasse – (Trolleybus-Fahrleitung) – Johann-Renfer-Strasse – Anschluss A5 – auf A5
-nach Pieterlen bis Anschluss Lengnau – via Einfahrt Richtung Biel – Pieterlen
-UW – Autobahn A5 (H = 4,80 m [Trolleybus-Fahrleitung]! Typ I reduziert).
+Schönbrunnen – Schüpfen – Lyss, Bernstrasse – Abzweigung beim Gasthof
+Bären – Kirchenfeldstrasse – Aarberg – Kallnach – (Fräschels FR).
+Biel, Bözingen (Industriegleis Ost, Gassmann/SABAG) – Längfeldweg – JohannRenfer-Strasse – Anschluss A5 – auf A5 nach Pieterlen bis Anschluss Lengnau –
+via Einfahrt Richtung Biel – UW Pieterlen – Autobahn A5 (H = 4,80 m, Typ I reduziert).
 
 2
+1.10
+
 1.11
-
-732.111.1-A1
-
-1.15
-1.16
-
-(Birrfeld – St. Urban) – Roggwil – Wynau, Station – Verzweigung bei Punkt 448 –
-Kaltenherberg – Langenthal, Murgenthalstrasse – Aarwangenstrasse – Verzweigung Bahnhofstrasse – Aarwangenstrasse – Bahnhofstrasse – Bützbergstrasse –
-Ringstrasse – Industrieplatz – Bleienbachstrasse – Thörigen – Wynigen – Bickigen, UW – Burgdorf, Wynigenstrasse – Sägegasse – Emmentalstrasse – Oberburgstrasse – Oberburg – Krauchthalstrasse – Krauchthal – Lindental – Boll –
-Stettlen – Deisswil, UW.
-Kaltenherberg – Langenthal, Bern-Zürich-Strasse (Umfahrung) – Kreisverkehr
-Zürichstrasse/Industriestrasse (Gemeinde Thunstetten).
-(Solothurn – Biberist) – Bätterkinden – Schönbühl – Schönbrunnen, Anschluss an
-VS Typ I.
-Herzogenbuchsee (Bahnhof), Grubenweg – Geleise 51 VLG – Feldstrasse –
-Bahnfeldstrasse – Hofmattstrasse – Byfangweg – Wangenstrasse – Graben, KK.
-(Gunzgen – Wolfwil SO) – Schwarzhäusern – Bannwil, KW.
-Niederbipp – Holzhäusern – Bannwil, KW – Graben, KK.
-
-2.
-
-Versorgungsrouten Typ II/Typ II plus
 
 1.12
 1.13
 1.14
+1.15
+1.16
+1.17
 
-Die nachgenannten Strassen müssen durchgehend mindestens eine Durchfahrtsbreite (B) von 5,0 m, eine lichte Höhe (H) von 4,80 m resp. von 5,20 m bei
-Typ II plus und eine Tragfähigkeit (G) für 2400 kN Gesamtgewicht (ohne Zugfahrzeuge) aufweisen:
+2.
+
+732.111.1-A1
+Biel, Bahnhof Mett – Jakobstrasse – Längfeldweg – Länggasse – Solothurnstrasse – (Trolleybus-Fahrleitung, H = 4,80 m) – Johann-Renfer-Strasse – Anschluss
+A5 – auf A5 nach Pieterlen bis Anschluss Lengnau – via Einfahrt Richtung Biel –
+UW Pieterlen – Autobahn A5 (H = 4,80 m, Typ I reduziert).
+(Birrfeld – St. Urban LU) – Roggwil – Kaltenherberg – Langenthal, Murgenthalstrasse – Aarwangenstrasse – Verzweigung Bahnhofstrasse – Aarwangenstrasse – Bahnhofstrasse – Bützbergstrasse – Ringstrasse – Industrieplatz –
+Bleienbachstrasse – Thörigen – Wynigen – UW Bickigen – Burgdorf, Wynigenstrasse – Sägegasse – Emmentalstrasse – Oberburgstrasse – Oberburg –
+Krauchthalstrasse – Krauchthal – Lindental – Boll – Stettlen – UW Deisswil.
+Kaltenherberg – Langenthal, Bern-Zürich-Strasse (Umfahrung) – Kreisverkehr
+Zürichstrasse/Industriestrasse (Gemeinde Thunstetten).
+(Solothurn – Biberist SO) – Bätterkinden – Schönbühl – Schönbrunnen, Anschluss an Route Typ I.
+Herzogenbuchsee (Gleis Biblis) – Byfangweg – Wangenstrasse – KW Graben.
+(Gunzgen – Wolfwil SO) – Schwarzhäusern – KW Bannwil.
+Niederbipp – Holzhäusern – KW Bannwil – KW Graben.
+Langenthal (Güterbahnhof, Gleis L5) – Dammstrasse – Bützbergstrasse – BernZürich-Strasse, Anschluss an Route 1.12 – via Route 1.11 – UW Bickigen.
+
+Versorgungsrouten Typ II/Typ II plus
+
+Die nachgenannten Strassen müssen durchgehend mindestens eine Durchfahrtsbreite (B) von 5,00 m, eine lichte Höhe (H) von 4,80 m bzw. von 5,20 m
+bei Typ II plus und eine Tragfähigkeit (G) für 240 t Gesamtgewicht aufweisen:
 2.1
 2.2
 2.3
@@ -1204,42 +1591,40 @@ Typ II plus und eine Tragfähigkeit (G) für 2400 kN Gesamtgewicht (ohne Zugfahr
 2.8
 2.9
 2.10
+
 2.11
+
+Innertkirchen, Bahnhof MIB – KW Innertkirchen I.
+Innertkirchen, Bahnhof MIB – KW Innertkirchen II.
+Innertkirchen, Bahnhof MIB – Sustenpass-Strasse – KW Hopflauenen.
+Innertkirchen, Bahnhof MIB – Sustenpass-Strasse – Hopflauenen – KW Fuhren.
+Innertkirchen, Bahnhof MIB – Grimselstrasse – KW Handegg I, II und III (H = 4,35
+m).
+Innertkirchen, Bahnhof MIB – Grimselstrasse – KW Grimsel I und II (H = 4,35 m).
+Interlaken West, Güterbahnhof – Waldeggstrasse – Matten, Wychelstrasse –
+Hauptstrasse – Rugenstrasse – UW Wilderswil.
+Steffisburg, Industriegleis Schweizer AG (Schwäbis) – EBT-Verladerampe AMP –
+Mittelstrasse – UW Steffisburg (G = 160 t).
+Wichtrach, Bahnhof – Oberwichtrach – Niederwichtrach – UW Wichtrach.
+Bern, Güterbahnhof – Bahnstrasse – Weyermannsstrasse – Friedbühlstrasse –
+Schlossstrasse – Freiburgstrasse – Turnierstrasse – Weissensteinstrasse – Turnierstrasse – Köniz, Könizstrasse – UW Gasel.
+Bern, Güterbahnhof – Bahnstrasse – Warmbächliweg – Huberstrasse – Schlossstrasse.
+
+3
 2.12
 2.13
 2.14
-
-Innertkirchen, Station MIB – KW Innertkirchen I.
-Innertkirchen, Station MIB – KW Innertkirchen II.
-Innertkirchen, Station MIB – Sustenpass-Strasse – KW Hopflauenen.
-Innertkirchen, Station MIB – Sustenpass-Strasse – Hopflauenen – KW Fuhren.
-Innertkirchen, Station MIB – Grimselstrasse – KW Handegg I, II+III, H = 4,50 m.
-Innertkirchen, Station MIB – Grimselstrasse – KW Grimsel I und II, H = 4,50 m.
-Interlaken West, Güterbahnhof – Waldeggstrasse – Matten, Wychelstrasse –
-Hauptstrasse – Rugenstrasse – Wilderswil, UW.
-Steffisburg, Industriegeleise Schweizer AG (Schwäbis) – EBT-Verladerampe
-AMP – Mittelstrasse – Steffisburg, UW (G = 1600 kN).
-Wichtrach, Bahnhof – Oberwichtrach – Niederwichtrach – Wichtrach, UW.
-Bern, Güterbahnhof – Bahnstrasse – Weyermannsstrasse – Friedbühlstrasse –
-Schlossstrasse – Freiburgstrasse – neue Turnierstrasse – Weissensteinstrasse –
-Turnierstrasse – Köniz, Könizstrasse – Gasel, UW.
-Bern, Güterbahnhof – Bahnstrasse – Warmbächliweg – Huberstrasse – Schlossstrasse.
-Bern, Güterbahnhof – Bahnstrasse – Murtenstrasse – neue Murtenstrasse – Murtenstrasse – Niederbottigenstrasse – Riedbachstrasse – Oberbottigen, UW.
-Grosshöchstetten, Bahnhof – Grosshöchstetten, UW.
-Grosshöchstetten, Bahnhof – Zäziwil – Signau – Emmenmatt, UW (G = 1600 kN
-ausreichend).
-
-3
 2.15
 2.16
 2.17
 2.18
+
 2.19
 2.20
 2.21
-
 2.22
 2.23
+
 2.24
 2.25
 2.26
@@ -1254,142 +1639,174 @@ ausreichend).
 3.
 
 732.111.1-A1
-Mühleberg, KKW – Buttenried – Mühleberg, Wasserkraftwerk.
-Kallnach, KW – Route Typ I (Kerzers – Murten – Grossgurmels) – Kriechenwil –
+Bern, Güterbahnhof – Bahnstrasse – Murtenstrasse – neue Murtenstrasse –
+Murtenstrasse – Niederbottigenstrasse – Riedbachstrasse – UW Oberbottigen.
+Grosshöchstetten, Bahnhof – UW Grosshöchstetten.
+Grosshöchstetten, Bahnhof – Zäziwil – Signau – UW Emmenmatt (G = 160 t).
+Kernkraftwerk Mühleberg – Buttenried – Wasserkraftwerk Mühleberg.
+KW Kallnach – Route Typ I (Kerzers – Murten – Gurmels FR) – Kriechenwil –
 Gümmenen.
-Lyss, Bahnhof – Steinweg – Bielstrasse – Hauptstrasse – Hirschenplatz – Aarbergstrasse – Austrasse – Kappelen, UW.
-Brügg, Bahnhof – Bahnhofstrasse – Hauptstrasse – Orpund¬strasse – Zilwil –
-Orpund – Meinisberg – Anschluss Lengnau A5, Kreisverkehr – Brücke Ost –
-Pieterlen, UW.
-Brügg, Industriegeleise Fa. Notz – Moosweg (G = 1600 kN ausreichend).
-Biel, Chipotstrasse – Aarbergstrasse – Gurnigelstrasse – Bielstrasse – Aegertenstrasse – Portstrasse – Madretsch, UW.
-Biel, Portstrasse – Brügg, alte Bernstrasse – Anschluss Brügg – Autostrasse in
-Richtung Biel bis Anschluss Port (Einfahrt in verbotener Fahrtrichtung befahren) –
-Portstrasse – Erlenstrasse – Ringstrasse, Brügg, UW und KW (G = 1600 kN ausreichend).
-Biel/Mett, Bahnhof – Jakobstrasse – Längfeldweg – Mett, UW (G = 1600 kN ausreichend).
-(La Chaux-de-Fonds) – La Cibourg – Umfahrung Pont de l’Horloge für beide
+Lyss, Bahnhof – Steinweg – Bielstrasse – Hauptstrasse – Hirschenplatz –
+Aarbergstrasse – Austrasse – UW Kappelen.
+Brügg, Bahnhof – Bahnhofstrasse – Hauptstrasse – Orpundstrasse – Zilwil –
+Orpund – Meinisberg – Anschluss Lengnau A5, Kreisverkehr – Brücke Ost – UW
+Pieterlen.
+(aufgehoben)
+Biel, Chipotstrasse – Aarbergstrasse – Gurnigelstrasse – Bielstrasse – Aegertenstrasse – Portstrasse – UW Madretsch (H = 4,50 m).
+Anschluss A5, Biel Süd – Portstrasse – Erlenstrasse – Ringstrasse, KW und UW
+Brügg (H = 4,50 m).
+Biel, Mett, Bahnhof – Jakobstrasse – Längfeldweg – UW Mett (G = 160 t).
+(La Chaux-de-Fonds NE) – La Cibourg – Umfahrung Pont de l’Horloge für beide
 Richtungen (Richtung St-Imier via Gegenfahrbahn in verbotener Fahrtrichtung) –
-Renan – St-Imier, UW (G = 1200 kN ausreichend).
-Reconvilier, Bahnhof – Reconvilier, UW (G = 1600 kN ausreichend).
+Renan – UW St-Imier (G = 120 t).
+Reconvilier, Bahnhof – UW Reconvilier (G = 160 t).
 Reuchenette, Bahnhof – alte Kantonsstrasse (Richtung Biel) – Rue de Châtillon –
-Reuchenette, UW (G = 1600 kN).
-Court, Bahnhof – Bévilard – Strasse nach Champoz – Sorvilier, UW.
+UW Reuchenette (G = 160 t).
+Court, Bahnhof – Bévilard – Strasse nach Champoz – UW Sorvilier.
 (Marin NE) – Umfahrungsstrasse T10 Gampelen, Ins – (Sugiez FR).
-(Biberist – Gerlafingen) – Wiler – Utzenstorf – Zufahrt Carba Gas (Typ II plus, H =
-5,20 m).
+(Biberist – Gerlafingen SO) – Wiler b. U. – Landshut – UW Utzenstorf (Typ II
+plus).
 Bützberg, Kreisverkehr Zürichstrasse/Industriestrasse (Gemeinde Thunstetten) –
-Herzogenbuchsee – Kreisverkehr Bernstrasse/Maria-Waser-Strasse.
-Langenthal, Güterbahnhof – Langenthal, Industrieplatz – Lotzwilstrasse (Route
-Typ I) – Lotzwil, UW.
-Burgdorf, Bahnhof – Poststrasse – Gotthelfstrasse – Wynigenstrasse – Bickigen,
-UW.
-Madiswil, Bahnhof – Lindenholz, UW.
+Herzogenbuchsee – Oberönz – Bettenhausen, Anschluss an Route Typ I.
+Langenthal (Güterbahnhof, Gleis L5) – via Route 1.17 – Lotzwilstrasse – UW
+Lotzwil.
+(aufgehoben, neu Route 1.17)
+Madiswil, Bahnhof – UW Lindenholz.
 Wanzwil (Anschluss Route Typ I) – Röthenbach – Inkwil – (Subingen – Deitingen
-SO) – Wangen, UW.
+SO) – UW Wangen.
 
 Versorgungsrouten Typ III
 
-Die nachgenannten Strassen müssen durchgehend mindestens eine Durchfahrtsbreite (B) von 4,50 m, eine lichte Höhe (H) von 4,80 m und eine Tragfähigkeit (G) für 900 kN Gesamtgewicht (ohne Zugfahrzeuge) aufweisen:
+Die nachgenannten Strassen müssen durchgehend mindestens eine Durchfahrtsbreite (B) von 4,50 m, eine lichte Höhe (H) von 4,80 m und eine Tragfähigkeit (G) für 90 t Gesamtgewicht aufweisen:
 3.1
 
-Zweisimmen, Güterbahnhof – Zweisimmen, UW.
+Zweisimmen, Güterbahnhof – UW Zweisimmen.
 
 4
 3.2
 3.3
 3.4
+3.5
+3.6
+
+3.7
+3.8
+
+3.9
+
+3.10
+
+3.11
+3.12
+3.13
+
+3.14
+3.15
 
 732.111.1-A1
-
-Wimmis, Bahnhof – Simmenfluh, KW – Erlenbach, KW.
-Spiez, Bahnhof – Spiez, KW.
-Spiez, Bahnhof – Bahnhofstrasse – Thunstrasse – Simmentalstrasse – Industriestrasse – Lattigen, UW.
-Gebiet Thun
-3.5
+Wimmis, Bahnhof – KW Simmenfluh – KW Erlenbach.
+Spiez, Bahnhof – KW Spiez.
+Spiez, Bahnhof – Bahnhofstrasse – Thunstrasse – Simmentalstrasse – Industriestrasse – UW Lattigen.
 Thun, Güterbahnhof – Stockhornstrasse – Mittlere Strasse – Burgerstrasse –
-Adlerstrasse – Buchholzstrasse – Strättligenstrasse – Thun Süd, Buchholz, UW.
-3.6
+Adlerstrasse – Buchholzstrasse – Strättligenstrasse – Thun Süd, UW Buchholz.
 Thun, Güterbahnhof – Stockhornstrasse – Mittlere Strasse – Burgerstrasse –
 Adlerstrasse – Buchholzstrasse – Strättligenstrasse – Gwattstrasse – Seestrasse
 – Bahnhofplatz – Bahnhofstrasse – Maulbeerplatz – Aarestrasse – Scheibenstrasse – Thun, EW (Bahntransporte).
-3.7
-Steffisburg, Bahnhof – obere Bernstrasse – Schwäbisstrasse – Mittelstrasse –
-Steffisburg, UW.
-Gebiet Bern
-3.8
-Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Murtenstrasse – Zieglerstrasse – Eigerplatz – Seftigenstrasse – Wabern – Umfahrung Kehrsatz – Belp,
-UW.
-3.9
-Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Warmbäch-liweg – Huberstrasse – Schlossstrasse – Freiburgstrasse – neue Turnierstrasse, Rampe
-Richtung Köniz für beide Richtungen (Richtung Güterbahnhof in verbotener
-Fahrtrichtung) – Weissen-steinstrasse – Turnierstrasse – Köniz/Könizstrasse –
-Stationsstrasse – Schwarzenburgstrasse – Bündenackerstrasse – Wabersackerstrasse – Köniz, UW.
-3.10 Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Murtenstrasse – Bremgartenstrasse – Neubrückstrasse – Bierhübeli – Neubrückstrasse – Henkerbrünnliplatz (manövrieren) – Tiefenaustrasse – Tiefenaubrücke – Worblaufen –
-Worblentalstrasse – Papiermühle, Grauholzstrasse – Kappelisacker – Grauholzstrasse – Sand – Schönbühl, UW.
-Strassenzüge in der Stadt Bern zwischen den Unterwerken des EW Bern
-3.11 Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Murtenstrasse – Friedbühlstrasse – Schwarztorstrasse – Sulgeneckstrasse – EWB, UW Monbijou.
-3.12 Bern, Sulgeneckstrasse – EWB – Schwanengasse – Bundesgasse – Effingerstrasse – Friedbühlstrasse.
-3.13 Bern, Schwarztorstrasse – Zieglerstrasse – Eigerplatz – Eigerstrasse – Monbijoubrücke – Kirchenfeldstrasse – Thunstrasse – Ostring – Gantrischstrasse –
-Schosshalde, UW – Bürglenstrasse – Laubeggstrasse – Papiermühlestrasse –
-Wankdorf, UW – Papiermühlestrasse – Papiermühle – Worblentalstrasse – Worblaufens-trasse – Worblaufen.
-3.14 Bern, Tiefenaustrasse – Felsenaustrasse – Felsenau, KW – Tiefenaustrasse –
-Schützenmattstrasse – Engehaldenstrasse – Engehalde, UW.
-3.15 Bern, Wankdorfplatz – Winkelriedstrasse – Standstrasse – Nordring – Lorrainebrücke – Schützenmattstrasse – Henkerbrünnliplatz – Neubrückstrasse – Bierhübeli – Neubrückstrasse – UW Neubrück.
+Steffisburg, Bahnhof – Bernstrasse – Schwäbisstrasse – Mittelstrasse – UW
+Steffisburg.
+Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Murtenstrasse – Zieglerstrasse – Eigerplatz – Seftigenstrasse – Wabern – Umfahrung Kehrsatz – UW
+Belp.
+Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Warmbächliweg – Huberstrasse – Schlossstrasse – Freiburgstrasse – Turnierstrasse, Rampe Richtung
+Köniz für beide Richtungen (Richtung Güterbahnhof in verbotener Fahrtrichtung)
+– Weissensteinstrasse – Turnierstrasse – Köniz/Könizstrasse – Stationsstrasse –
+Schwarzenburgstrasse – Bündenackerstrasse – Wabersackerstrasse – UW Köniz.
+Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Murtenstrasse – Bremgartenstrasse – Neubrückstrasse – Bierhübeli – Neubrückstrasse – Henkerbrünnliplatz (manövrieren) – Tiefenaustrasse – Tiefenaubrücke – Worblaufen – Worblentalstrasse – Papiermühle, Grauholzstrasse – Kappelisacker – Grauholzstrasse
+– Sand – UW Schönbühl.
+Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Murtenstrasse –
+Friedbühlstrasse – Schwarztorstrasse – Sulgeneckstrasse – EWB, UW Monbijou.
+Bern, Sulgeneckstrasse – EWB – Schwanengasse – Bundesgasse – Effingerstrasse – Friedbühlstrasse.
+Bern, Schwarztorstrasse – Zieglerstrasse – Eigerplatz – Eigerstrasse – Monbijoubrücke – Kirchenfeldstrasse – Thunstrasse – Ostring – Gantrischstrasse – UW
+Schosshalde – Bürglenstrasse – Laubeggstrasse – Papiermühlestrasse – UW
+Wankdorf – Papiermühlestrasse – Papiermühle – Worblentalstrasse – Worblaufenstrasse – Worblaufen.
+Bern, Tiefenaustrasse – Felsenaustrasse – KW Felsenau – Tiefenaustrasse –
+Schützenmattstrasse – Engehaldenstrasse – UW Engehalde.
+Bern, Wankdorfplatz – Winkelriedstrasse – Standstrasse – Nordring – Lorrainebrücke – Schützenmattstrasse – Henkerbrünnliplatz – Neubrückstrasse – Bierhübeli – Neubrückstrasse – UW Neubrück.
 
 5
 
 732.111.1-A1
 
-3.16
+3.31
 
 Neue Murtenstrasse – Murtenstrasse – Niederbottigenstrasse – Kreisverkehr
-Riedbachstrasse – Niederbottigenstrasse (Unterführung H = 4,50) – Bottigenstrasse – Bernstrasse – Stöckackerstrasse – Holligen, UW – Stöckackerstrasse – Bethlehemstrasse – Bernstrasse – Weissensteinstrasse – neue
-Turnierstrasse – Schlossstrasse.
-3.17 Bern, neue Murtenstrasse – Gäbelbach – Niederbottigenstrasse – Riedbachstrasse – Brünnen, UW.
-3.18 Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Warmbächliweg – Fernheizwerk.
-Übriges Kantonsgebiet
-3.19 Kehrsatz, Bahnhof – Belpstrasse – Zimmerwaldstrasse – Niveaubahnübergang
+Riedbachstrasse – Niederbottigenstrasse (Unterführung H = 4,50 m) – Bottigenstrasse – Bernstrasse – Stöckackerstrasse – UW Holligen – Stöckackerstrasse – Bethlehemstrasse – Bernstrasse – Weissensteinstrasse – Turnierstrasse –
+Schlossstrasse.
+Bern, neue Murtenstrasse – Gäbelbach – Niederbottigenstrasse – Riedbachstrasse – UW Brünnen.
+Bern, Güterbahnhof Weyermannshaus – Bahnstrasse – Warmbächliweg – Fernheizwerk.
+Kehrsatz, Bahnhof – Belpstrasse – Zimmerwaldstrasse – Niveaubahnübergang
 GBS – Gemeindestrasse hinter Gemeindeverwaltung – UW.
-3.20 Kallnach, KW – Niederried – Radelfingen, KW.
-3.21 Kallnach, KW – Bargen – Aarberg, KW.
-3.22 Bätterkinden, Bahnhof Bätterkinden, UW.
-3.23 Arch – Leuzigen, UW.
-3.24 Sumiswald Grünen, Bahnhof – Sumiswald, UW.
-3.25 Langenthal, Güterbahnhof – Bützbergstrasse – Hasenmattstrasse – Aarwangenstrasse – Aarwangen – Wynau, KW.
-3.26 Langenthal, Güterbahnhof – Bützbergstrasse – Hasenmattstrasse – Aarwangenstrasse – Kreisverkehr Murgenthalstrasse.
-3.27 Herzogenbuchsee, Bahnhof – Bahnhofstrasse – Oberstrasse – Hegenstrasse –
-Luzernstrasse (Bahnübergang) – Herzogenbuchsee, UW.
-3.28 Kantonsgrenze Hüswil LU – Huttwil – Häusernmoos – Affoltern – Rinderbach –
-Hasle – Rüegsau – Oberburg, Anschluss Typ I.
-3.29 Aarwangen Schürhof – Bannwil, KW.
-3.30 Oberburg, Bahnhof – Bahnhofstrasse – Kaltberggässli – Lochbachstrasse –
-AMP-Brücke – AMP – Militärstrasse – Heimiswil, UW.
-3.31 Lyssach, Motelkreuzung – Zauggenried – Fraubrunnen.
+KW Kallnach – Niederried – KW Radelfingen.
+KW Kallnach – Bargen – KW Aarberg.
+Bätterkinden, Bahnhof – UW Bätterkinden.
+Arch, Anschluss an Route Typ I – UW Leuzigen.
+Sumiswald Grünen, Bahnhof – UW Sumiswald.
+Langenthal, Güterbahnhof – Bützbergstrasse – Hasenmattstrasse – Aarwangenstrasse – Aarwangen – KW Wynau.
+Langenthal, Güterbahnhof – Bützbergstrasse – Hasenmattstrasse – Aarwangenstrasse – Kreisverkehr Murgenthalstrasse – Anschluss an Route Typ I.
+(aufgehoben, neu Route 4.48)
+(Hüswil LU) – Huttwil – Häusernmoos – Affoltern – Rinderbach – Rüegsau –
+Hasle – Oberburg, Anschluss an Route Typ I.
+Aarwangen Schürhof – KW Bannwil.
+Oberburg, Bahnhof – Bahnhofstrasse – Kaltberggässli – Lochbachstrasse –
+AMP-Brücke – AMP – Militärstrasse – UW Heimiswil.
+Lyssach, Motelkreuzung – Zauggenried – Fraubrunnen.
 
 4.
 
 Versorgungsrouten Typ IV/Typ IV reduziert
 
+3.16
+
+3.17
+3.18
+3.19
+3.20
+3.21
+3.22
+3.23
+3.24
+3.25
+3.26
+3.27
+3.28
+3.29
+3.30
+
 Die nachgenannten Strassenstrecken müssen durchgehend mindestens eine
 Durchfahrtsbreite (B) von 4,50 m, eine lichte Höhe (H) von 4,50 m und eine
-Tragfähigkeit (G) von 900 kN Gesamtgewicht resp. von 500 kN bei Typ IV reduziert (ohne Zugfahrzeuge) aufweisen:
+Tragfähigkeit (G) von 90 t Gesamtgewicht bzw. von 50 t bei Typ IV reduziert
+aufweisen:
 4.1
+
 4.2
 4.3
+4.4
 
-Nationalstrasse A1, Kantonsgrenze AG/BE – Niederbipp – (Kriegstetten SO) –
-Kirchberg – Schönbühl – Verzweigung A1/A6, Wankdorf – Neufeld, Verzweigung
-A1/A12 – Kantonsgrenze BE/NE Kerzers.
-Nationalstrasse A5, Kantonsgrenze SO/BE – Lengnau – Biel – Twann – La Neuveville BE/NE.
+(Nationalstrasse A1, Oensingen SO) – Niederbipp – (Kriegstetten SO) – Kirchberg – Schönbühl – Verzweigung A1/A6, Wankdorf – Neufeld, Verzweigung
+A1/A12 – (Kerzers FR).
+(Nationalstrasse A5, Solothurn SO) – Lengnau – Biel – Twann – La Neuveville –
+(Le Landeron NE).
 Nationalstrasse A6, Verzweigung A1/A6, Wankdorf – Thun – Spiez.
+Nationalstrasse A8, Spiez – Krattigen (G = 90 t) / Krattigen – Anschluss Interlaken West (G = 50 t) / Anschluss Interlaken West – Anschluss Brienz – Brienzwiler
+– Brünig – (Lungern OW).
 
 6
-4.4
 4.5
 4.6
 4.7
+
 4.8
 4.9
+
 4.10
 4.11
 4.12
@@ -1410,78 +1827,92 @@ Nationalstrasse A6, Verzweigung A1/A6, Wankdorf – Thun – Spiez.
 4.27
 4.28
 4.29
+4.30
+4.31
+4.32
 
 732.111.1-A1
-Nationalstrasse A8, Spiez – Krattigen (G = 900 kN) / Krattigen – Anschluss Interlaken West (G = 500 kN) / Anschluss Interlaken West – Anschluss Brienz –
-Brienzwiler – Brünig – Kantonsgrenze BE/OW.
-Nationalstrasse A12, Verzweigung A1/A12 – Kantonsgren- ze BE/FR (Flamatt).
-Nationalstrasse A16, Biel, Verzweigung A5/A16 – Tavannes – Moutier – Kantonsgrenze BE/JU Choindez.
+Nationalstrasse A12, Verzweigung A1/A12 – (Flamatt FR).
+Nationalstrasse A16, Biel, Verzweigung A5/A16 – Tavannes – Moutier –
+(Choindez JU).
 A8, Anschluss Brienz – Kantonsstrasse Nr. 11 entlang Aare – Meiringen, Umfahrungsstrasse – Kirchet – Innertkirchen, Anschluss an die Susten- bzw. Grimselpass-Strasse zu den Anlagen der KWO.
-Interlaken West, Güterbahnhof – Wilderswil – Zweilütschinen – Burglauenen, KW
-– Grindelwald, UW (G = 500 kN).
+Interlaken West, Güterbahnhof – Wilderswil – Zweilütschinen – KW Burglauenen
+– UW Grindelwald (G = 50 t).
 Interlaken West, Güterbahnhof – Waldeggstrasse – Matten – Anschluss A8,
 nordseitige Ein- und Ausfahrt, Mittelstreifenüberfahrt – A8 – Ausfahrt Brienz –
-Axalpstrasse – Aaregg, UW Brienz – Wychelmatten (G = 1100 kN, H = 4,50 m).
-Interlaken West, Güterbahnhof – Därligen – Leissigen, UW – Krattigen (G = 500
-kN).
-Zweilütschinen, KW – Lauterbrunnen, UW (G = 500 kN).
-Frutigen, Bahnhof – Bahnhofstrasse – untere Bahnhofstrasse – Kanderstegstrasse – Umfahrungsstrasse Frutigen – Tellenfeld – Kandergrund, KW (G = 500 kN).
-Frutigen, alter Bahnhof – Adelboden, UW (G = 500 kN).
-Spiez, Bahnhof – Wimmis, UW (G = 500 kN).
-Wimmis, UW – Spiezmoos, UW – Industriegeleise Lattigen (G = 500 kN).
-Erlenbach – Boltigen – Zweisimmen – Saanenmöser – Saanen – Kantonsgrenze
-Rougemont VD (G = 500 kN).
-Zweisimmen, Bahnhof – St. Stephan – Lenk, UW (G = 500 kN).
-Zweisimmen, Bahnhof – Saanenmöser – Saanen – Gstaad, Umfahrung –
-Gstaad, UW – Innergsteig, KW (G = 500 kN).
-Schönried – Schiltmoos – Egg – Saanen, UW (G = 500 kN).
-Saanen, ab Route Typ IV reduziert – Saanen, UW.
-Thun Süd, Buchholz, UW – Weststrasse – Autobahnanschluss Thun Süd – Allmendingen, Kreuzstrasse – Stäghalten – Amsoldingen, UW (G = 500 kN).
-Thun, Gwatt – Spiez, KW (G = 500 kN).
-Steffisburg, Bahnhof – Bernstrasse – Kreisverkehr Stuckiplatz – Stockhornstrasse – Steffisburg – Schwarzenegg – Süderen – Oberei, UW (G = 500 kN).
-Steffisburg, Bahnhof – Thun, obere Bernstrasse – Burgstrasse – Hofstettenstrasse – Oberhofen, UW (G = 500 kN).
+Axalpstrasse – Aaregg, UW Brienz – Wychelmatten (G = 110 t, H = 4,50 m).
+Interlaken West, Güterbahnhof – Därligen – UW Leissigen – Krattigen (G = 50 t).
+KW Zweilütschinen – UW Lauterbrunnen (G = 50 t).
+Frutigen, Bahnhof – Bahnhofstrasse – untere Bahnhofstrasse – Kanderstegstrasse – Umfahrungsstrasse Frutigen – Tellenfeld – KW Kandergrund (G = 50 t).
+Frutigen, alter Bahnhof – UW Adelboden (G = 50 t).
+Spiez, Bahnhof – UW Wimmis (G = 50 t).
+UW Wimmis – UW Spiezmoos – Industriegleis Lattigen (G = 50 t).
+Erlenbach – Boltigen – Zweisimmen – Saanenmöser – Saanen – (Rougemont
+VD) (G = 50 t).
+Zweisimmen, Bahnhof – St. Stephan – UW Lenk (G = 50 t).
+Zweisimmen, Bahnhof – Saanenmöser – Saanen – Gstaad, Umfahrung – UW
+Gstaad – KW Innergsteig (G = 50 t).
+Schönried – Schiltmoos – Egg – UW Saanen (G = 50 t).
+Saanen, ab Route Typ IV reduziert – UW Saanen.
+Thun Süd, UW Buchholz – Weststrasse – Autobahnanschluss Thun Süd – Allmendingen, Kreuzstrasse – Stäghalten – UW Amsoldingen (G = 50 t).
+Thun, Gwatt, ab Anschluss an Route Typ III – KW Spiez (G = 50 t).
+Steffisburg, Bahnhof – Bernstrasse – Kreisverkehr Stuckiplatz – Stockhornstrasse – Steffisburg – Schwarzenegg – Süderen – UW Oberei (G = 50 t).
+Steffisburg, Bahnhof – Thun, obere Bernstrasse – Burgstrasse – Hofstettenstrasse – UW Oberhofen (G = 50 t).
 Steffisburg, Bahnhof – obere Bernstrasse – Heimberg – Anschluss A6, Kiesen (G
-= 500 kN).
-Boll – Worb, UW.
-Belp, UW – Toffen – Rümligen – Riggisberg – Wislisau – Schwarzenburg, UW (G
-= 500 kN).
-Wislisau – Rüschegg Gambach (G = 500 kN).
-Schüpfen, ab Anschluss Typ I – Schüpfen, Moos – Seewil, UW (G = 500 kN).
+= 50 t).
+Boll – UW Worb.
+UW Belp – Toffen – Rümligen – Riggisberg – Wislisau – UW Schwarzenburg (G
+= 50 t).
+Wislisau – Rüschegg Gambach (G = 50 t).
+Schüpfen, ab Anschluss Typ I – Schüpfen, Moos – UW Seewil (G = 50 t).
+(Grenchen SO, ab Route Typ I) – Lengnau, Bahnhof – Strasse nach Meinisberg –
+Scheidwegen – UW Pieterlen (G = 50 t).
+Anschluss A5, Biel Süd – Portstrasse – UW Madretsch .
+Ins, Anschluss an Route Typ II – Moosgasse – Brüttelen – KW Hagneck.
 
 7
-4.30
+4.33
+
+4.34
+
+4.35
+
+4.36
+4.37
+4.38
+4.39
+4.40
+4.41
+
+4.42
+4.43
+4.44
+4.45
+4.46
+4.47
+4.48
 
 732.111.1-A1
-
-(Grenchen ab Typ I, SO) – Lengnau, Bahnhof – Strasse nach Meinisberg –
-Scheidwegen – Pieterlen, UW (G = 500 kN).
-4.31 Brügg, Bahnhof – Bielstrasse – Brüggstrasse – Moosweg – Madretsch, UW (G =
-500 kN).
-4.32 Biel, Portstrasse – Schleusenbrücke – Port, Allmendstrasse – Längmatt – Ipsach
-– Täuffelen – Hagneck, KW (G = 500 kN).
-4.33 Biel, Güterbahnhof – Schwanengasse – Neumarktstrasse – Kanalgasse – AdamGöuffi-Strasse – Heilmann-Strasse – Bözingenstrasse – Solothurnstrasse – Johann-Renfer-Strasse – Autobahn A16 – Anschluss Frinvillier – Frinvillier – Orvin –
-Lamboing, UW (G = 500 kN).
-Strassenzüge in der Stadt Biel zwischen den Unterwerken des EW Biel
-4.34 Biel, Güterbahnhof – Schwanengasse – Brühlstrasse – Brühlplatz –
-Madretschstrasse – Blumenrain (Brücke 350 kN Gesamtzuggewicht) – Bermenstrasse – Brüggstrasse – Portstrasse – Aegertenstrasse – Nidau, Bielstrasse
-– Gurnigelstrasse – Guido-Müller-Platz – Aarbergstrasse – Biel, Aarbergstrasse –
-Ländtestrasse – Ländte, UW (G = 500 kN).
-4.35 Biel, Güterbahnhof – Jurastrasse – Dufourstrasse – Paul-Emile-Brandt-Strasse –
-Jakob-Stämpfli-Strasse – Mühlestrasse – Gottstattstrasse – Brüel, UW – Mühlestrasse – Poststrasse – Längfeldweg – Mett, UW (G = 500 kN).
-Übriges Kantonsgebiet
-4.36 Gampelen, Bahnhof – Gals – Erlach, UW (G = 500 kN).
-4.37 Gampelen, Bahnhof – Anschluss Gampelen T10.
-4.38 Tavannes, Bahnhof – Tramelan – Les Reussilles – Tramelan, UW (G = 500 kN).
-4.39 (La Chaux-de-Fonds) – La Ferrière – (Les Bois – Le Noirmont – usine électrique
-de la Goule) (G = 500 kN).
-4.40 (Gänsbrunnen SO) – Grandval – Anschluss Moutier Nord A16 – Moutier – Roches – Kantonsgrenze Choindez JU (G = 500 kN).
-4.41 Langenthal, Bützberstrasse – Kreisverkehr Drei Linden – Bützberg – Herzogenbuchsee, Kreisverkehr Bernstrasse/Maria-Waser-Strasse – Seeberg – St. Niklaus
+Biel, Güterbahnhof – Schwanengasse – Neumarktstrasse – Freiestrasse – Heilmann-Strasse – Bözingenstrasse – Solothurnstrasse – Johann-Renfer-Strasse –
+Autobahn A16 – Anschluss Frinvillier – Frinvillier – Orvin – UW Lamboing (G =
+50 t).
+Anschluss A5, Biel Süd – Portstrasse – Aegertenstrasse – Bielstrasse – Gurnigelstrasse – Guido-Müller-Platz – Aarbergstrasse – Ländtestrasse – UW Ländte.
+Biel, Güterbahnhof – Jurastrasse – Dufourstrasse – Paul-Emile-Brandt-Strasse –
+Jakob-Stämpfli-Strasse – Mühlestrasse – Gottstattstrasse – UW Brüel – Mühlestrasse – Poststrasse – Längfeldweg – UW Mett (G = 50 t).
+Gampelen, Bahnhof – Gals – UW Erlach (G = 50 t).
+Gampelen, Bahnhof – Anschluss Gampelen T10.
+Tavannes, Bahnhof – Tramelan – Les Reussilles – UW Tramelan (G = 50 t).
+(La Chaux-de-Fonds NE) – La Ferrière – (Les Bois JU – Le Noirmont – usine
+électrique de la Goule) (G = 50 t).
+(Gänsbrunnen SO) – Grandval – Anschluss Moutier Nord A16 – Moutier – Roches – (Choindez JU) (G = 50 t).
+Langenthal, Bützbergstrasse – Kreisverkehr Drei Linden – Bützberg – Herzogenbuchsee, Kreisverkehr Bernstrasse/Maria-Waser-Strasse – Seeberg – St. Niklaus
 – Umfahrungsstrasse Kirchberg – Motel – Kreuzung (Kreisverkehr) – Hindelbank
 – Schönbühl.
-4.42 Herzogenbuchsee – Röthenbach – Umfahrung Wangen a.A. – Brücke über Nationalstrasse A1 – Wiedlisbach (Route Typ I).
-4.43 Lotzwil, UW – Madiswil – Lindenholz, UW – Rohrbach – Huttwil, UW (G = 500
-kN).
-4.44 VS Typ I Roggwil – Roggwil, UW – (Murgenthal) (G = 500 kN).
-4.45 Schürhof ab Route Typ I – Schwarzhäusern, KW (G = 500 kN).
-4.46 Emmenmatt, UW – Trubschachen, UW – Kantonsgrenze BE/LU (G = 500 kN).
-4.47 Burgdorf, Buchmatt, Industriegeleise – Burgdorf, UW (G = 500 kN).
+Herzogenbuchsee – Röthenbach – Umfahrung Wangen a.A. – Brücke über Nationalstrasse A1 – Wiedlisbach (Anschluss an Route Typ I).
+UW Lotzwil – Madiswil – UW Lindenholz – Rohrbach – UW Huttwil (G = 50 t).
+Roggwil, ab Route Typ I – UW Roggwil (G = 50 t).
+Schürhof, ab Route Typ I – KW Schwarzhäusern (G = 50 t).
+UW Emmenmatt – UW Trubschachen – (Wiggen LU) (G = 50 t).
+Burgdorf, Buchmatt, Industriegleis – UW Burgdorf (G = 50 t).
+Herzogenbuchsee, Gleis Biblis – Wangenstrasse – Unterstrasse – Oberstrasse –
+Hegenstrasse – Bahnübergang – UW Herzogenbuchsee (Oberönz).
