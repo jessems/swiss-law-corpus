@@ -1,329 +1,443 @@
 ---
 jurisdiction: "ZG"
 number: "541.1"
-title: "Gesetz betreffend Massnahmen für Notlagen"
+title: "Gesetz betreffend den Schutz der Bevölkerung"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/111286/de"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/541.1/versions/2050/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20716"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 541.1
 
-Gesetz
-betreffend Massnahmen für Notlagen
-(Notorganisationsgesetz)
-Vom 22. Dezember 1983 (Stand 1. Oktober 2013)
+Gesetz<br>betreffend den Schutz der Bevölkerung
+
+(Bevölkerungsschutzgesetz; BevSG)
+
+Vom 26. September 2019 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung1),
+
+gestützt auf Art. 6 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002 (BZG)[^1], auf § 41 Abs. 1 Bst. b und auf § 84 der Kantonsverfassung[^2],
+
 beschliesst:
 
-1. Kantonale Notorganisation
-§ 1
-Zweck
-1
-Zur Sicherstellung der öffentlichen Dienste und zur Hilfeleistung in Notlagen, die sich mit der ordentlichen Organisation nicht bewältigen lassen,
-wird eine kantonale Notorganisation aufgebaut.
-§ 2
-Aufbau
-1
-Die Notorganisation besteht aus einem besonderen kantonalen Stab und
-aus den zugeteilten kantonalen Dienststellen.
-2
-In die Notorganisation können private Personen und Hilfsorganisationen
-einbezogen werden.
-3
-Die erforderlichen finanziellen Mittel zur Vorbereitung und Ausbildung
-werden im Rahmen des Voranschlages bewilligt.
-§ 3
-Organisation und Ausbildung
-1
-Der Regierungsrat regelt Organisation und Ausbildung und umschreibt die
-Aufgaben in einer Verordnung. Er kann die für die Notorganisation erforderlichen kantonalen Angestellten und Beamten zu Übungen aufbieten.
-2
-Er regelt die Entschädigung der beigezogenen privaten Personen und Organisationen.
-1)
+# 1. Allgemeines
 
-BGS 111.1
+###### § 1 Zweck
 
-GS 22, 457
+<sup>1</sup> Dieses Gesetz dient dem Schutz der Bevölkerung bei Grossereignissen, Katastrophen und in Notlagen.
 
-1
+<sup>2</sup> Es vollzieht das BZG[^3] in den Belangen des Bevölkerungsschutzes.
 
-541.1
-3
+###### § 2 Gegenstand
 
-Der Vollzug obliegt der Sicherheitsdirektion. *
+<sup>1</sup> Dieses Gesetz legt die Zuständigkeiten der Führungsorgane und der Partnerorganisationen fest, um im Falle von Grossereignissen, Katastrophen und Notlagen der Bevölkerung den bestmöglichen Schutz zu gewähren.
 
-§ 4
-Einsatz
-1
-Der Regierungsrat bestimmt den Einsatz der gesamten Notorganisation
-oder einzelner Teile.
-2
-Zur Behebung akuter Notlagen kann der Regierungsrat einen Einsatzleiter
-bezeichnen und ihm umschriebene Kompetenzen übertragen.
-3
-…*
+<sup>2</sup> Es regelt
 
-2. Gemeindliche Notorganisation
-§ 5
-Aufgaben der Gemeinde
-1
-Der Gemeinderat trifft die erforderlichen Massnahmen zur Sicherung der
-öffentlichen Dienste in Notzeiten sowie zur Behebung akuter Notlagen.
-2
-Der Gemeinderat hat eine gemeindliche Notorganisation aufzubauen.
-3
-…*
-§ 6
-Ausbildung
-1
-Der Gemeinderat ist für die Ausbildung der Organe der gemeindlichen Notorganisation verantwortlich.
-2
-Der Regierungsrat kann gemeindliche Organe sowie nötigenfalls Hilfsorganisationen und private Personen zu Kursen und Übungen des Kantons
-und des Bundes beiziehen.
-§ 7
-Kostentragung
-1
-Die Kosten der gemeindlichen Notorganisation, einschliesslich der Ausbildung, gehen zu Lasten der Gemeinde.
+- a) den Schutz, die Hilfeleistung und die Betreuung von Menschen;
+- b) die Einsatzbereitschaft im Hinblick auf eine Ereignisbewältigung;
+- c) die Handlungsfähigkeit der Behörden und der öffentlichen Verwaltung;
+- d) die lebenswichtige Grundversorgung der Bevölkerung;
+- e) den Erlass von Notrecht;
+- f) die Rückführung in die ordentliche Lage.
 
-3. Koordinierter Sanitätsdienst
-§ 8
-Grundsatz
-1
-Der Regierungsrat trifft die erforderlichen Massnahmen zur Sicherstellung
-der Behandlung und Pflege der Patienten in Notzeiten und in akuten Notlagen durch Koordination der Sanitätsdienste des Kantons und der Gemeinden, unter Einbezug der privaten sanitätsdienstlichen Organisationen und
-Einrichtungen.
-2
+<sup>3</sup> Es trägt dem Schutz der Tiere, Kulturgüter, Sachwerte und der Umwelt Rechnung.
 
-541.1
-2
+###### § 3 Begriffe
 
-Er kann die öffentlich- und privatrechtlichen Heilanstalten zur Aufnahme,
-Behandlung und Pflege von Patienten verpflichten.
-3
-Er koordiniert den zivilen Sanitätsdienst mit dem Sanitätsdienst der Armee.
-§ 9
-Medizinal- und Pflegepersonal
-1
-Nötigenfalls kann der Regierungsrat das Medizinal- und Pflegepersonal
-sowie weitere geeignete Personen im Rahmen des koordinierten Sanitätsdienstes aufbieten.
+<sup>1</sup> Für dieses Gesetz gelten folgende Begriffe:
 
-4. Obdachlose und Flüchtlinge
-§ 10
-Obdachlose
-1
-Obdachlose sind von den Gemeinden nach Weisungen des Regierungsrates
-aufzunehmen und zu betreuen.
-2
-Die Gemeinden können neben dem Zivilschutz auch private Organisationen heranziehen.
-3
-Die Kosten werden nach den Vorschriften von Bund und Kanton über die
-öffentliche Fürsorge getragen.
-§ 11
-Flüchtlinge
-1
-Die Betreuung von Flüchtlingen erfolgt nach Weisungen des Bundes.
-2
-Falls der Kanton vom Bund verpflichtet wird, Flüchtlinge aufzunehmen,
-weist er diese nach Rücksprache mit den Gemeinden und unter Berücksichtigung der räumlichen Verhältnisse den Gemeinden zu.
-3
-Die Kostentragung erfolgt nach Weisung des Bundes.
+- a) Organisationen: Als Organisationen gelten gemeindliche und kantonale Behörden sowie die Führungsorgane und Partnerorganisationen im Sinne von Art. 3 und 4 BZG[^4].
+- b) Alltagsereignis: Das Alltagsereignis ist ein Schadenereignis, das von den lokalen oder regionalen Partnerorganisationen selbstständig bewältigt werden kann.
+- c) Grossereignis: Das Grossereignis ist ein Schadenereignis, für dessen Bewältigung ein Zusammenwirken mehrerer Partnerorganisationen erforderlich ist und, wenn nötig, Mitglieder der Führungsorgane das Zusammenwirken der Partnerorganisationen koordinieren.
+- d) Katastrophe: Die Katastrophe ist ein Schadenereignis oder eine Krise, die so viele Schäden und Ausfälle verursacht oder erwarten lässt, dass die personellen und materiellen Mittel der Gemeinden bzw. des Kantons überfordert sind.
+- e) Notlage: Die Notlage ist eine Situation, die aus einer Entwicklung oder einem Ereignis entsteht und mit den ordentlichen Abläufen nicht wirkungsvoll bewältigt werden kann, weil sie die personellen und materiellen Mittel der Gemeinden bzw. des Kantons überfordert.
+- f) Notstand: Ein Notstand liegt vor, wenn eine Katastrophe oder eine Notlage über eine längere Zeit anhält und sich erheblich nachteilig auf die Bevölkerung auswirkt. Er kann nur mit Massnahmen behoben werden, die vom ordentlichen Recht abweichen.
+- g) Als Gemeinden im Sinn dieses Gesetzes gelten ausschliesslich die Einwohnergemeinden gemäss § 1 Abs. 1 Bst. a des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz, GG) vom 4. September 1980[^5].
 
-5. Katastrophenhilfe
-§ 12
-Aufgabe der Gemeinde
-1
-Die Organisation der Hilfe bei örtlichen Katastrophen obliegt dem
-Gemeinderat.
+###### § 4 Unterstützungspflicht
 
-3
+<sup>1</sup> Die Gemeinden und der Kanton sowie die Führungsorgane und Partnerorganisationen unterstützen sich gegenseitig in der Bewältigung von Grossereignissen, Katastrophen und Notlagen mit Personal, Material und Leistungen.
 
-541.1
-§ 13
-Katastrophenplan
-1
-Der Einsatz und die Zusammenarbeit aller Spontanhilfsmittel sowie weiterer Hilfsorgane erfolgt nach einem zwischen den Gemeinderäten und dem
-Regierungsrat festzulegenden Katastrophenplan. Der nahtlose Übergang
-von der Spontanhilfe zum Einsatz der Notorganisation ist dabei sicherzustellen.
+###### § 5 Mitwirkungs- und Duldungspflichten
 
-6. Trinkwasserversorgung in Notlagen1) *
-§ 13bis * Kantonale Aufgaben
-1
-Die Baudirektion führt mit Hilfe der Gemeinden und der Wasserversorgungen die Inventare über Wasserversorgungsanlagen und Wasservorkommen.
-2
-Die Sicherheitsdirektion koordiniert die Vorsorge für die Trinkwasserversorgung in Notlagen und bestimmt den Kostenteiler, falls sich die Einwohnergemeinden über ihre Anteile an gemeinsam zu beschaffendem Material
-nicht einigen können.
-§ 13ter * Gemeindliche und werkbezogene Aufgaben
-1
-Die Gemeinden stellen in ihrem Gebiet die Trinkwasserversorgung in Notlagen sicher und vollziehen die Vorschriften des Bundes.
-2
-Soweit die Wasserversorgung einem selbstständigen öffentlichen oder privaten Werk überlassen oder übertragen ist, wirkt dieses im Einvernehmen
-mit der Gemeinde beim Vollzug mit. Ein allfälliger Gemeindebeschluss
-bleibt vorbehalten.
+<sup>1</sup> Natürliche und juristische Personen können zur Einsatz- und Hilfeleistung und zur Verfügungsstellung von Ressourcen verpflichtet werden.
 
-7. Gemeinsame Bestimmungen
-§ 14
-Einsatz von materiellen und finanziellen Mitteln; Requisition
-1
-Der Regierungsrat und die Gemeinderäte sind befugt, für Hilfeleistungen
-nach diesem Gesetz die erforderlichen materiellen Mittel einzusetzen und
-die finanziellen Mittel für Sofortmassnahmen zur Hilfeleistung bereitzustellen. Die entsprechenden Kredite sind so bald als möglich einzuholen.
-2
-Falls materielle Mittel nicht durch Miete beschafft werden können, kann
-der Regierungsrat vom Requisitionsrecht Gebrauch machen.
-3
-Im Aktivdienst bleiben die Vorschriften des Bundes vorbehalten.
-1)
+<sup>2</sup> Für die Bewältigung von Grossereignissen, Katastrophen und Notlagen sowie für die Wiederherstellung des ordentlichen Zustands haben Grundeigentümerinnen und Grundeigentümer das Betreten und die Beanspruchung ihrer Grundstücke zu dulden.
 
-4
+# 2. Beschlussfähigkeit der Räte des Kantons und der Einwohnergemeinden
 
-Vgl. V zur Sicherstellung der Trinkwasserversorgung in Notlagen; SR 531.32.
+###### § 6 Beschlussfähigkeit der Räte
 
-541.1
-8. Straf- und Schlussbestimmungen
-§ 15
-Strafbestimmungen
-1
-Wer Vorschriften und Anordnungen der nach diesem Gesetz zuständigen
-Behörden zuwiderhandelt, wird gemäss Übertretungsstrafgesetz1) bestraft. *
-2
-Weitergehende Strafbestimmungen des Bundes bleiben vorbehalten.
-§ 16
-Geheimhaltung
-1
-Der Regierungsrat regelt die Massnahmen für die Geheimhaltung unter
-Vorbehalt der Bundesvorschriften. Die Verletzung der Geheimhaltung ist
-nach Art. 293 des Schweizerischen Strafgesetzbuches zu ahnden.
-§ 17
-Inkrafttreten
-1
-Das Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der
-Kantonsverfassung auf den vom Regierungsrat zu bestimmenden Zeitpunkt
-in Kraft.2)
-2
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
-Erlasse.
+<sup>1</sup> Ist der Kantons- oder der Regierungsrat bzw. der Grosse Gemeinderat oder Gemeinderat infolge Ausfalls der Mehrheit seiner Mitglieder auf unbestimmte Zeit nicht mehr beschlussfähig, so ist die Beschlussfähigkeit des Rats wiederherzustellen.
 
-1)
-2)
+<sup>2</sup> Bis zur Wiederherstellung ihrer Beschlussfähigkeit treffen die Räte die notwendigen Führungsentscheide in Unterbesetzung. Ein Beschluss benötigt die Mehrheit der anwesenden Räte.
 
-BGS 312.1
-Inkrafttreten am 1. März 1984
+<sup>3</sup> Für die Führungsentscheide in Unterbesetzung ziehen die Räte, soweit erforderlich, den kantonalen bzw. gemeindlichen Führungsstab mit beratender Stimme bei.
 
-5
+###### § 7 Verfahren und Zuständigkeit
 
-541.1
+<sup>1</sup> Die Wiederherstellung der Beschlussfähigkeit des Kantonsrats bzw. Grossen Gemeinderats erfolgt durch Nachrücken innert zehn Tagen. Das Nachrücken richtet sich nach dem Wahl- und Abstimmungsgesetz[^6].
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-22.12.1983
-22.12.1998
-25.11.1999
-25.11.1999
-25.11.1999
-25.11.1999
-30.09.2010
-23.05.2013
+<sup>2</sup> Die Wiederherstellung der Beschlussfähigkeit des Regierungsrats erfolgt durch das Büro des Kantonsrats. Dieses ernennt zu diesem Zweck die erforderliche Anzahl Personen zu interimistischen Mitgliedern des Regierungsrats.
 
-6
+<sup>3</sup> Die Wiederherstellung der Beschlussfähigkeit des Gemeinderats erfolgt durch den Regierungsrat. Dieser ernennt zu diesem Zweck die erforderliche Anzahl Personen zu interimistischen Mitgliedern des Gemeinderats.
 
-Inkrafttreten
-01.03.1984
-01.01.1999
-01.05.2000
-01.05.2000
-01.05.2000
-01.05.2000
-01.01.2011
-01.10.2013
+###### § 8 Verschiebung der Wahltermine und -fristen
 
-Element
-Erlass
-§ 3 Abs. 3
-§ 5 Abs. 3
-Titel 6.
-§ 13bis
-§ 13ter
-§ 4 Abs. 3
-§ 15 Abs. 1
+<sup>1</sup> Der Regierungsrat kann die Wahltermine verschieben[^7] und von den Fristen gemäss Wahl- und Abstimmungsgesetz[^8] abweichen, sofern die ordentliche Durchführung von Gesamterneuerungswahlen[^9] bzw. Ergänzungswahlen[^10] infolge eines Notstands als unmöglich oder stark gefährdet erscheint.
 
-Änderung
-Erstfassung
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
+<sup>2</sup> Die bisherigen Ratsmitglieder bleiben bis zur Durchführung der Gesamterneuerungswahlen bzw. Ergänzungswahlen im Amt.
 
-GS Fundstelle
-GS 22, 457
-GS 26, 191
-GS 26, 591
-GS 26, 591
-GS 26, 591
-GS 26, 591
-GS 30, 755
-GS 2013/052
+###### § 9 Pflicht zur Amtsausübung
 
-541.1
+<sup>1</sup> Ein Rücktritt ist während eines Notstands unzulässig, es sei denn, ein Verbleiben im Amt wäre aus wichtigen Gründen unzumutbar. Im Falle eines Rücktritts gelangen die §§ 6 und 7 zur Anwendung.
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 3 Abs. 3
-§ 4 Abs. 3
-§ 5 Abs. 3
-Titel 6.
-§ 13bis
-§ 13ter
-§ 15 Abs. 1
+<sup>2</sup> Die nachgerückten bzw. ernannten Personen sind zur Übernahme des Amts verpflichtet, sofern sie nicht aus wichtigen Gründen verhindert sind.
 
-Beschluss
-22.12.1983
-22.12.1998
-30.09.2010
-25.11.1999
-25.11.1999
-25.11.1999
-25.11.1999
-23.05.2013
+<sup>3</sup> Die Amtszeit der nachgerückten bzw. ernannten Personen endet, sobald genügend gewählte Behördenmitglieder wieder einsatzfähig sind oder die Behördenmitglieder ihr Amt nach Durchführung des ordentlichen Wahlverfahrens antreten können.
 
-Inkrafttreten
-01.03.1984
-01.01.1999
-01.01.2011
-01.05.2000
-01.05.2000
-01.05.2000
-01.05.2000
-01.10.2013
+# 3. Notstand und Notrecht
 
-Änderung
-Erstfassung
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
+###### § 10 Feststellung des Notstands
 
-GS Fundstelle
-GS 22, 457
-GS 26, 191
-GS 30, 755
-GS 26, 591
-GS 26, 591
-GS 26, 591
-GS 26, 591
-GS 2013/052
+<sup>1</sup> Der Regierungsrat stellt den Notstand fest.
 
-7
+<sup>2</sup> Der Regierungsrat bezeichnet die geografischen Notstandsgebiete und definiert Notstandsbereiche.
+
+<sup>3</sup> Der Regierungsrat kommuniziert der Bevölkerung die Feststellung des Notstands in geeigneter Form.
+
+###### § 11 Prüfung durch den Kantonsrat
+
+<sup>1</sup> Hebt der Regierungsrat den Notstand innert 30 Tagen nicht wieder auf, prüft der Kantonsrat, ob die Voraussetzungen zur Aufrechterhaltung des Notstands noch erfüllt sind.
+
+<sup>2</sup> Der Kantonsrat entscheidet innert 60 Tagen nach Ablauf der Frist gemäss Abs. 1 über die Aufrechterhaltung bzw. Aufhebung des Notstands.
+
+<sup>3</sup> Der Entscheid ergeht in Form eines einfachen Beschlusses.
+
+###### § 12 Erlass von Notrecht
+
+<sup>1</sup> Während eines Notstands kann der Regierungsrat zur Abwehr einer schweren Gefährdung der öffentlichen Sicherheit und Ordnung bestehende Erlasse einstweilen ganz oder teilweise ausser Kraft setzen und an deren Stelle Notverordnungen erlassen.
+
+<sup>2</sup> Der Regierungsrat setzt den Kantonsrat und die Gemeinden über das verordnete Notrecht unverzüglich in Kenntnis.
+
+<sup>3</sup> Die Notverordnungen sind im Amtsblatt oder in sonst wie geeigneter Form zu publizieren.
+
+###### § 13 Aufhebung des Notstands
+
+<sup>1</sup> Sind die Gründe, welche zur Feststellung des Notstands geführt haben, nicht mehr gegeben, hebt der Regierungsrat den Notstand unverzüglich auf. Vorbehalten bleibt die Aufhebung des Notstands durch den Kantonsrat (§ 11).
+
+<sup>2</sup> Die Aufhebung des Notstands ist im Amtsblatt oder in sonst wie geeigneter Form zu publizieren.
+
+<sup>3</sup> Über die Bewältigung und das Ende des Notstands erstellt der Regierungsrat einen Bericht, von dem der Kantonsrat Kenntnis nimmt.
+
+###### § 14 Wegfall des Notrechts
+
+<sup>1</sup> Wird in einem bestimmten Gebiet oder in einem bestimmten Bereich der Notstand aufgehoben, verlieren sämtliche Notverordnungen ihre Gültigkeit.
+
+<sup>2</sup> Wenn besondere Verhältnisse es nahelegen, kann der Regierungsrat mit Aufhebung des Notstands
+
+- a) die Gültigkeit der Notverordnungen in eigener Kompetenz um 60 Tage verlängern;
+- b) dem Kantonsrat beantragen, die Gültigkeit der Notverordnungen um maximal ein Jahr zu verlängern.
+
+<sup>3</sup> Die Verlängerung und der Verlust der Gültigkeit der Notverordnungen sind im Amtsblatt oder in sonst wie geeigneter Form zu publizieren.
+
+# 4. Zuständigkeiten bei Ereignissen
+
+###### § 15 Generelle Zuständigkeiten der Führungsorgane
+
+<sup>1</sup> In der ordentlichen Lage planen die gemeindlichen und kantonalen Führungsorgane (§§ 19 und 21) die Massnahmen zur Bewältigung von Grossereignissen, Katastrophen und Notlagen. Sie stellen die Einsatzbereitschaft sicher.
+
+<sup>2</sup> Sie ordnen bei Ereignissen im Sinn von § 1 Abs. 1 die notwendigen Massnahmen selbstständig an, sofern diese zum Schutz der Bevölkerung, Tiere, Kulturgüter, Sachwerte und der Umwelt unverzüglich getroffen werden müssen.
+
+<sup>3</sup> In dringenden Fällen kann jedes Mitglied eines Führungsorgans Massnahmen gemäss Abs. 2 selbstständig anordnen.
+
+###### § 16 Alltagsereignisse
+
+<sup>1</sup> Die Gemeinden sind für die Bewältigung von Alltagsereignissen auf ihrem Gemeindegebiet zuständig.
+
+<sup>2</sup> Die Bewältigung von Ereignissen richtet sich nach den gesetzlichen Grundlagen der jeweiligen Organisation.
+
+###### § 17 Grossereignisse
+
+<sup>1</sup> Die Partnerorganisationen bewältigen unter der Leitung einer Gesamteinsatzleiterin bzw. eines Gesamteinsatzleiters (GEL) das Ereignis.
+
+<sup>2</sup> Ist eine übergeordnete Koordination notwendig, insbesondere wenn mehrere Gemeinden betroffen sind, tragen die Mitglieder der Führungsorgane die Verantwortung für den Einsatz der Partnerorganisationen.
+
+###### § 18 Katastrophen und Notlagen
+
+<sup>1</sup> Der Regierungsrat ist verantwortlich für die Bewältigung von Katastrophen und Notlagen und trifft die strategischen Entscheide. Er kann damit eine Delegation oder ein einzelnes Mitglied des Regierungsrats betrauen.
+
+<sup>2</sup> Der Kernstab kantonaler Führungsstab (§ 19 Abs. 3), und wenn nötig der kantonale Führungsstab (§ 19 Abs. 1), führt und koordiniert den operativen Einsatz.
+
+# 5. Führungsstrukturen
+
+###### § 19 Kantonaler Führungsstab (KFS)
+
+<sup>1</sup> Dem kantonalen Führungsstab gehören mindestens an:
+
+- a) die Chefin oder der Chef;
+- b) eine Chefin oder ein Chef pro Führungsgrundgebiet;
+- c) eine Abteilungschefin oder ein Abteilungschef pro Partnerorganisation (Polizei, Feuerwehr, Gesundheitswesen, technische Betriebe, Zivilschutz) sowie für Verwaltung und Gerichte;
+- d) eine Vertretung der Staatsanwaltschaft;
+- e) die Kommandantin oder der Kommandant Kantonaler Territorial Verbindungsstab (KTVS-ZG).
+
+<sup>2</sup> Es sind pro Führungsstabsmitglied mindestens zwei Personen für die Stellvertretung vorzusehen.
+
+<sup>3</sup> Der Kernstab bildet sich aus Mitgliedern des kantonalen Führungsstabs. Bei Ereignissen, die eine schnelle Einsatzbereitschaft erfordern, kann die Leitung einem Mitglied übertragen werden.
+
+###### § 20 Wahl des kantonalen Führungsstabs
+
+<sup>1</sup> Der Regierungsrat wählt die Chefin oder den Chef des kantonalen Führungsstabs und mindestens zwei Personen für die Stellvertretung.
+
+<sup>2</sup> Das Obergericht bezeichnet die Vertretungen der Staatsanwaltschaft.
+
+<sup>3</sup> Die Sicherheitsdirektion ernennt die übrigen Mitglieder des Führungsstabs und ihre Stellvertretungen.
+
+###### § 21 Gemeindlicher Führungsstab (GFS)
+
+<sup>1</sup> Dem gemeindlichen Führungsstab gehören mindestens an:
+
+- a) die Chefin oder der Chef;
+- b) eine Chefin oder ein Chef pro Führungsgrundgebiet;
+- c) eine Chefin oder ein Chef pro Partnerorganisation (mindestens: Feuerwehr, technische Betriebe, Verwaltung);
+- d) eine Verbindungsperson zum kantonalen Führungsstab.
+
+<sup>2</sup> Es ist pro Funktion mindestens eine Stellvertretung vorzusehen.
+
+<sup>3</sup> Die Zivilschutzorganisation bestimmt eine Verbindungsoffizierin oder einen Verbindungsoffizier Zivilschutz und stellt Angehörige des Zivilschutzes für die Führungsunterstützung zur Verfügung.
+
+<sup>4</sup> Die Gemeinden können ihre Führungsstäbe zusammenlegen. Die Stabsstelle Notorganisation ist vorgängig anzuhören.
+
+<sup>5</sup> Die Gemeindeexekutive wählt den gemeindlichen Führungsstab.
+
+###### § 22 Stabsstelle Notorganisation
+
+<sup>1</sup> Die Stabsstelle der Notorganisation ist der Sicherheitsdirektion unterstellt.
+
+<sup>2</sup> Die Stabsstelle Notorganisation
+
+- a) ist Koordinationsstelle für alle Führungsorgane und Partnerorganisationen;
+- b) übernimmt Koordinationsaufgaben im Bereich Radioaktivität, Biologie, Chemie und Naturgefahren (ABCN);
+- c) koordiniert die Planung der Informations- und Kommunikations-Technik Notorganisation (IKT-NO);
+- d) bereitet die Arbeiten des KFS vor;
+- e) ist verantwortlich für die Ausbildung der Führungsorgane und der Gesamteinsatzleiterinnen bzw. Gesamteinsatzleiter (GEL);
+- f) unterstützt die Nachbearbeitung von Ereignissen.
+
+<sup>3</sup> Die Stabsstelle Notorganisation vergibt die Zugriffsrechte für die vom Bund zur Verfügung gestellten Informatiksysteme.
+
+###### § 23 Gesamteinsatzleiterinnen bzw. -leiter (GEL)
+
+<sup>1</sup> Die Stabsstelle Notorganisation ernennt für die Leitung der Schadenplätze bei Grossereignissen, Katastrophen und Notlagen Gesamteinsatzleiterinnen bzw. Gesamteinsatzleiter (GEL) und bildet diese in Zusammenarbeit mit den Partnerorganisationen aus.
+
+# 6. Führungs- und Einsatzmittel
+
+###### § 24 Alarmierung, Kommunikationsmittel und Führungsinfrastruktur
+
+<sup>1</sup> Die Polizei stellt bei Grossereignissen, Katastrophen und Notlagen die folgenden Leistungen sicher:
+
+- a) Notruf;
+- b) Alarmierung und Aufgebote;
+- c) Hotline und Informationstelefon;
+- d) Bevölkerungsinformation;
+- e) Sicherheitsfunknetz;
+- f) Lageverbund für den Informationsaustausch zwischen den Führungsorganen und Partnerorganisationen, den Gemeindeführungsstäben und den Bundesstellen.
+
+<sup>2</sup> Zudem gewährleistet die Polizei die Einsatzbereitschaft der Führungsräume in den Zuger Polizeiräumlichkeiten.
+
+<sup>3</sup> Die Führungsorgane und Partnerorganisationen bearbeiten im Alarmierungs- und Aufgebotssystem die Daten der zu alarmierenden Angehörigen in einem elektronisch gesicherten Umfeld und führen zu diesem Zweck Datenbestände.
+
+###### § 25 Technische Betriebe
+
+<sup>1</sup> Die technischen Betriebe gemäss Art. 3 Bst. d BZG[^11] stellen auf der Grundlage ihrer rechtlichen Verpflichtungen das Funktionieren ihrer Einrichtungen sicher.
+
+<sup>2</sup> Die Führungsorgane können Anordnungen betreffend Versorgungs- und Entsorgungsaufgaben treffen.
+
+<sup>3</sup> Der kantonale Führungsstab beauftragt die technischen Betriebe, Vorsorgepläne für verschiedene Ernstfallszenarien zu unterhalten.
+
+###### § 26 Material
+
+<sup>1</sup> Die Führungsorgane und Partnerorganisationen beschaffen und unterhalten ihr Material.
+
+<sup>2</sup> Die Stabsstelle Notorganisation koordiniert die Beschaffung des Materials für den kantonalen Führungsstab.
+
+# 7. Ausbildung
+
+###### § 27 Planung, Koordination und Ausbildungspflicht
+
+<sup>1</sup> Die Stabsstelle Notorganisation plant und koordiniert die Ausbildung der Führungsorgane wie auch die Ausbildung im Verbund mit den Führungsorganen und den Partnerorganisationen.
+
+<sup>2</sup> Die Stabsstelle Notorganisation bietet Angehörige der Partnerorganisationen und der Führungsorgane zu Ausbildungskursen auf.
+
+<sup>3</sup> Der Rettungsdienst des Kantons Zug (RDZ) ist zuständig für die Ausbildung der Angehörigen der mobilen Sanitätshilfsstelle.
+
+<sup>4</sup> Der Besuch der Kurse ist obligatorisch.
+
+###### § 28 Übungen
+
+<sup>1</sup> Die Stabsstelle Notorganisation organisiert mindestens alle fünf bis sieben Jahre Übungen, um das Zusammenwirken der Führungsorgane und der Partnerorganisationen im Verbund zu festigen.
+
+<sup>2</sup> Die Stabsstelle Notorganisation organisiert für die Führungsorgane mindestens je eine halbtägige Übung pro Jahr.
+
+# 8. Gesundheitswesen sowie psychische und physische Betreuung
+
+###### § 29 Gesundheitswesen
+
+<sup>1</sup> Die Spitäler gemäss § 3 Abs. 1 des Spitalgesetzes[^12] sind für die stationäre akut- und notfallmedizinische Versorgung zuständig.
+
+<sup>2</sup> Der RDZ stellt die notfallmedizinische Erstversorgung und den Transport von Verletzten und Erkrankten sicher.
+
+<sup>3</sup> Die ambulanten Einrichtungen mit einer gesundheitspolizeilichen Betriebsbewilligung sowie Personen, die über eine Berufsausübungsbewilligung verfügen oder die eine bewilligungspflichtige Tätigkeit gewerbsmässig verrichten, sind für die ambulante akutmedizinische Versorgung zuständig. Die Gesundheitsdirektion erlässt die entsprechenden Weisungen und erteilt Auflagen.
+
+<sup>4</sup> Die Aufgaben des Koordinierten Sanitätsdiensts (KSD) sind der Abteilung Gesundheitswesen des kantonalen Führungsstabs zugewiesen.
+
+###### § 30 Mobile Sanitätshilfsstelle
+
+<sup>1</sup> Der Stabsstelle Notorganisation ist die mobile Sanitätshilfsstelle administrativ zugewiesen.
+
+<sup>2</sup> Der RDZ betreut die mobile Sanitätshilfsstelle fachlich.
+
+###### § 31 Heilmittel
+
+<sup>1</sup> Die Gesundheitsdirektion bestimmt, wer für Grossereignisse, Katastrophen und Notlagen Vorräte an Medizinprodukten und Arzneimitteln bereitzuhalten hat.
+
+###### § 32 Geschütztes Spital
+
+<sup>1</sup> Der Regierungsrat ordnet die Inbetriebnahme eines geschützten Spitals oder mehrerer geschützter Spitäler an.
+
+###### § 33 Sanitätsstellen
+
+<sup>1</sup> Der kantonale Führungsstab ordnet die Inbetriebnahme der Sanitätsstellen an.
+
+###### § 34 Psychologische Hilfe
+
+<sup>1</sup> Die Zivilschutzorganisation führt ein Care Team.
+
+<sup>2</sup> Das Care Team leistet psychologische Nothilfe für Betroffene und Einsatzkräfte.
+
+<sup>3</sup> Die Gesundheitsdirektion regelt die weitergehende psychiatrische und psychologische Versorgung.
+
+###### § 35 Schutz suchende und flüchtende Personen
+
+<sup>1</sup> Schutz suchende und flüchtende Personen sind von den Gemeinden aufzunehmen.
+
+<sup>2</sup> Der kantonale Führungsstab weist Schutz suchende und flüchtende Personen den Gemeinden zu.
+
+<sup>3</sup> Die Gemeinden werden sowohl bei der Zuweisung als auch bei der Betreuung von der Zivilschutzorganisation unterstützt.
+
+# 9. Trinkwasser- und Notstromversorgung
+
+###### § 36 Notversorgung in den Gemeinden
+
+<sup>1</sup> Die Gemeinden stellen in ihrem Gebiet die Trinkwasserversorgung in Notlagen sicher.
+
+<sup>2</sup> Soweit die Wasserversorgung einem selbständigen öffentlichen oder privaten Werk oder einem Gemeinwesen übertragen ist, wirkt dieses im Einvernehmen mit der betroffenen Gemeinde beim Vollzug mit.
+
+###### § 37 Koordination und Aufsicht durch den Kanton
+
+<sup>1</sup> Die Baudirektion führt mit Hilfe der Gemeinden und der Wasserversorgungen die Inventare über Wasserversorgungsanlagen und Wasservorkommen.
+
+<sup>2</sup> Die Sicherheitsdirektion koordiniert die Vorsorge für die Trinkwasserversorgung in Notlagen und bestimmt den Kostenteiler, falls sich die Gemeinden über ihre Anteile an gemeinsam zu beschaffendem Material nicht einigen können.
+
+###### § 37a Notstromversorgung
+
+<sup>1</sup> Der Kanton und die Gemeinden sorgen dafür, dass ihre bevölkerungsschutzrelevanten Infrastrukturbauten, mindestens die Führungsstandorte der Führungsorgane, Polizeiposten und Feuerwehrdepots, über eine Notstromversorgung verfügen.
+
+# 10. Finanzielles
+
+###### § 38 Kostentragung
+
+<sup>1</sup> Die Investitions- und Betriebskosten der kantonalen Führungsinfrastruktur und der Verbundsysteme für die Informations- und Kommunikationstechnik sowie seine Einsatzkosten trägt der Kanton unter Vorbehalt von Abs. 3.
+
+<sup>2</sup> Die Gemeinden tragen die Kosten der kommunalen Führungsinfrastruktur.
+
+<sup>3</sup> Die Gemeinden beteiligen sich anteilsmässig an den Betriebskosten der Verbunds-, Informations- und Kommunikationssysteme.
+
+###### § 39 Bereitstellung von Mitteln
+
+<sup>1</sup> Die Gemeinden und der Kanton
+
+- a) mieten erforderliche private Mittel ein;
+- b) kaufen notwendige Verbrauchsmittel.
+
+<sup>2</sup> Ist deren Beschaffung zu marktüblichen Bedingungen nicht möglich, können die Führungsorgane diese zwangsweise beschaffen.
+
+###### § 40 Entschädigung
+
+<sup>1</sup> Die Partnerorganisationen, die Führungsorgane sowie Dritte werden nach § 7 Abs. 2 des Gesetzes über die Entschädigung der nebenamtlichen Behördenmitglieder (Nebenamtsgesetz)[^13] oder den Ansätzen der jeweiligen Gemeinde entschädigt.
+
+# 11. Rechtsschutz
+
+###### § 41 Rechtsschutz
+
+<sup>1</sup> Der Rechtsschutz in Bevölkerungsschutzsachen richtet sich nach dem Verwaltungsrechtspflegegesetz[^14].
+
+<sup>2</sup> Beschwerden haben keine aufschiebende Wirkung, sofern diese nicht ausdrücklich angeordnet worden ist.
+
+###### § 42 Haftung
+
+<sup>1</sup> Die Haftung für Handlungen im Rahmen dieses Gesetzes richtet sich nach dem Verantwortlichkeitsgesetz[^15].
+
+<sup>2</sup> Während eines Notstands können keine Begehren auf Schadenersatz oder Genugtuung eingereicht werden. Vor der Feststellung des Notstands eröffnete Verfahren gelten bis zu dessen offizieller Aufhebung als sistiert.
+
+<sup>3</sup> Allfällige Begehren auf Schadenersatz oder Genugtuung sind innert einem Jahr nach offizieller Aufhebung des Notstands und Kenntnis des Schadens sowie des ersatzpflichtigen Gemeinwesens einzureichen. Sämtliche Ansprüche verwirken innert der absoluten Frist gemäss § 11 Abs. 1 des Verantwortlichkeitsgesetzes ab der offiziellen Aufhebung des Notstands.
+
+###### § 43 Haftung für private Mittel
+
+<sup>1</sup> Für die Dauer der Beanspruchung von privaten Mitteln gemäss § 39 übernimmt der Staat die Haftung der Eigentümerin oder des Eigentümers bzw. der Halterin oder des Halters.
+
+<sup>2</sup> Allfällige Versicherungsansprüche der Eigentümerin oder des Eigentümers bzw. der Halterin oder des Halters gehen im Fall einer Haftung gemäss Abs. 1 auf den Staat über.
+
+# 12. Strafbestimmungen
+
+###### § 44 Strafbestimmungen
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig den Bestimmungen dieses Gesetzes oder den darauf gestützten Erlassen und Verfügungen zuwiderhandelt, wird mit Busse bestraft.
+
+<sup>2</sup> Strafbar ist, wer seinen Verhaltenspflichten gemäss diesem Gesetz, insbesondere zur Duldung einer Massnahme, Vornahme einer Hilfeleistung, Ausübung eines Amts oder einem Aufgebot zur Ausbildung, nicht nachkommt.
+
+<sup>3</sup> Eine juristische Person ist strafbar, sofern Widerhandlungen nach Abs. 1 innerhalb ihrer Organisation keiner natürlichen Person zugerechnet werden können.
+
+<sup>4</sup> In leichten Fällen kann auf die Strafe verzichtet werden.
+
+<sup>5</sup> Im Übrigen gelten die Bestimmungen des Übertretungsstrafgesetzes[^16].
+
+# 13. Vollzug
+
+###### § 45 Vollzug
+
+<sup>1</sup> Der Regierungsrat regelt die Einzelheiten der operativen Umsetzung.
+
+GS 2019/088
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 26.09.2019 | 01.01.2020 | Erlass | Erstfassung | GS 2019/088 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.09.2019 | 01.01.2020 | Erstfassung | GS 2019/088 |
+
+[^1]: SR 520.1
+[^2]: BGS 111.1
+[^3]: SR 520.1
+[^4]: SR 520.1
+[^5]: BGS 171.1
+[^6]: BGS 131.1
+[^7]: §§ 30 Abs. 3 und 60 Abs. 3 WAG
+[^8]: BGS 131.1
+[^9]: §§ 30 und 60 WAG
+[^10]: §§ 52, 57 und 62 WAG
+[^11]: SR 520.1
+[^12]: BGS 826.11
+[^13]: BGS 154.25
+[^14]: BGS 162.1
+[^15]: BGS 154.11
+[^16]: BGS 312.1
