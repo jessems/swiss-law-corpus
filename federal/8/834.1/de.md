@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 1. Januar 2019)
+vom 25. September 1952 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -464,7 +464,7 @@ Art. 16a50
 
 Höchstbetrag der Gesamtentschädigung
 
-1 Der Höchstbetrag der Gesamtentschädigung beträgt 24551 Franken im Tag.52
+1 Der Höchstbetrag der Gesamtentschädigung beträgt 245 Franken51 im Tag.52
 2 Der Bundesrat kann frühestens nach je zwei Jahren den Höchstbetrag der Gesamt-
 
 entschädigung auf Jahresbeginn der Lohnentwicklung anpassen, wenn sich das
@@ -479,12 +479,15 @@ Anspruchsberechtigte
 
 50
 51
+
 52
 53
 
 Eingefügt durch Ziff. I des BG vom 3. Okt. 1975, in Kraft seit 1. Jan. 1976
 (AS 1976 57; BBl 1975 I 1193).
-Betrag gemäss Art. 7 Abs. 1 der V 19 vom 21. Sept. 2018 über Anpassungen an die Lohnund Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2019 (AS 2018 3527).
+Entschädigung gemäss Art. 7 Abs. 1 der V 20 vom 13. Nov. 2019 über Anpassungen an
+die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2020
+(AS 2019 3753).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
@@ -559,8 +562,7 @@ Höchstbetrag
 
 1 Die
 
-Mutterschaftsentschädigung beträgt höchstens 19656 Franken im Tag. Artikel 16a Absatz 2 gilt sinngemäss.
-
+Mutterschaftsentschädigung beträgt höchstens 196 Franken56 im Tag. Artikel 16a Absatz 2 gilt sinngemäss.
 54
 55
 56
@@ -569,7 +571,9 @@ Mutterschaftsentschädigung beträgt höchstens 19656 Franken im Tag. Artikel 16
 
 SR 831.10
 Siehe auch SchlB der Änd. vom 3. Okt. 2003 am Schluss dieses Textes.
-Betrag gemäss Art. 7 Abs. 2 der V 19 vom 21. Sept. 2018 über Anpassungen an die Lohnund Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2019 (AS 2018 3527).
+Entschädigung gemäss Art. 7 Abs. 2 der V 20 vom 13. Nov. 2019 über Anpassungen an
+die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2020
+(AS 2019 3753).
 
 Erwerbsersatzgesetz
 
@@ -1078,9 +1082,9 @@ Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
 SR 831.10
 Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Betrag gemäss Art. 9 der V 19 vom 21. Sept. 2018 über Anpassungen an die Lohn- und
-Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2019 bis zum 31. Dez. 2020
-(AS 2018 3527).
+Beitrag gemäss Art. 9 der V 20 vom 13. Nov. 2019 über Anpassungen an die Lohn- und
+Preisentwicklung bei der AHV/IV/EO, in Kraft vom 1. Jan. 2020 bis zum 31. Dez. 2020
+(AS 2019 3753).
 Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 SR 830.1
 Fassung des zweiten Satzes gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den
