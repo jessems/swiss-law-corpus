@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/94042/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/94044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die obligatorische Krankenversicherung
 und die individuellen Prämienverbilligungen *
 (VüIPV)
-vom 16.11.2011 (Stand 01.01.2019)
+vom 16.11.2011 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 17 des kantonalen Gesetzes über die Krankenversicherung vom 22. Juni 1995 (KGKV);
@@ -156,21 +156,21 @@ Die Prozentsätze der individuellen Prämienverbilligung werden auf Grundlage de
 1
 
 Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht
-unter 60 Prozent der durchschnittlichen Referenzprämie. *
+unter 80 Prozent der durchschnittlichen Referenzprämie. *
 2
 
-Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 60 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis
+Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 50 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis
 (nachfolgend: Ausgleichskasse) zusätzliche finanzielle Unterstützung bis zu
-60 Prozent der durchschnittlichen Referenzprämie beantragen. *
+50 Prozent der durchschnittlichen Referenzprämie beantragen. *
 3
 
 Die Durchschnittsprämien gelten auch für Versicherte, die eine Versicherung mit Franchise abgeschlossen haben.
 4
 
 Empfängern von AHV/IV-Ergänzungsleistungen und Sozialhilfeempfängern wird eine Prämienverbilligung gewährt, die 100 Prozent der Referenzprämie entspricht. Das Anrecht auf Prämienverbilligung beginnt ab dem
-ersten Tag des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt wurden. Falls das Anrecht auf Ergänzungsleistungen oder
-Sozialhilfe beendet wird, bleibt das Anrecht auf Prämienverbilligung bis zum
-Ende des laufenden Jahres gültig. *
+ersten Tag des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt wurden. Bei Bekanntgabe des Endes des Anrechts auf Ergänzungsleistungen oder Sozialhilfe, erlischt das Anrecht auf eine 100-prozentige Prämienverbilligung drei Monate nach Beendigung des Anrechts auf
+Ergänzungsleistungen oder Sozialhilfe, spätestens jedoch am Ende des
+laufenden Jahres. *
 5
 
 Die individuelle Prämienverbilligung darf die tatsächliche obligatorische
@@ -209,7 +209,8 @@ Das massgebende Einkommen für eine Gewährung der finanziellen Unterstützung e
 a) * fünf Prozent des eingeschätzten Nettovermögens sowie die Beiträge
 für die verschiedenen, anerkannten individuellen Altersvorsorgen (3.
 Säule) bis zum Maximalbetrag des Angestelltenlohns, den im Ausland
-erworbenen Einkommens- und Vermögenselementen sowie der negativen Einkommen aus Liegenschaften dazugerechnet;
+erworbenen Einkommens- und Vermögenselementen, der negativen
+Einkommen aus Liegenschaften sowie der nicht verrechneten Verluste einer selbstständigen Erwerbstätigkeit dazugerechnet;
 b) * die aufgrund des Familienrechts oder einer Vereinbarung bezahlten
 Unterhaltsbeiträge sowie die erhaltenen Kapitalleistungen abgezogen.
 1bis
@@ -292,7 +293,11 @@ Massgebend ist das familiäre Verhältnis am 31. Dezember des Vorjahres,
 für welche eine individuelle Prämienverbilligung angestrebt wird.
 2
 
-Während des Jahres eingetretene Änderungen der familiären oder persönlichen Verhältnisse werden im folgenden Jahr berücksichtigt.
+Abweichend zu Absatz 2 wird die neue familiäre Situation ab Beginn des
+Monats, in dem ein Kind geboren oder adoptiert wird, berücksichtigt. *
+2bis
+
+Während des Jahres eingetretene Änderungen der familiären oder persönlichen Verhältnisse werden im folgenden Jahr berücksichtigt. Vorbehalten bleibt Absatz 2bis. *
 3
 
 Wenn sich seit der Mitteilung der Gewährung der individuellen Prämienverbilligung das massgebende Einkommen gegenüber dem vorangegangenen Jahr wesentlich und dauernd erhöht hat, beispielsweise bei Personen,
@@ -689,6 +694,12 @@ Beschluss
 07.11.2018
 07.11.2018
 07.11.2018
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
+13.11.2019
 
 14
 
@@ -734,6 +745,12 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -777,6 +794,12 @@ Art. 11 Abs. 2
 Art. 19 Abs. 3
 Art. 19 Abs. 4
 Art. 19 Abs. 5
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 6 Abs. 5
+Art. 8 Abs. 1, a)
+Art. 10 Abs. 2bis
+Art. 10 Abs. 3
 
 Änderung
 Erstfassung
@@ -820,6 +843,12 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 48/2011
@@ -863,6 +892,12 @@ RO/AGS 2018-065
 RO/AGS 2018-065
 RO/AGS 2018-065
 RO/AGS 2018-065
+RO/AGS 2019-093
+RO/AGS 2019-093
+RO/AGS 2019-093
+RO/AGS 2019-093
+RO/AGS 2019-093
+RO/AGS 2019-093
 
 832.105
 
@@ -878,10 +913,14 @@ Art. 5 Abs. 2
 Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 2
+Art. 6 Abs. 2
 Art. 6 Abs. 3
+Art. 6 Abs. 3
+Art. 6 Abs. 5
 Art. 6 Abs. 5
 Art. 8 Abs. 1
 Art. 8 Abs. 1
+Art. 8 Abs. 1, a)
 Art. 8 Abs. 1, a)
 Art. 8 Abs. 1, b)
 Art. 8 Abs. 1bis
@@ -897,6 +936,8 @@ Art. 9 Abs. 5
 Art. 9 Abs. 5, a)
 Art. 9 Abs. 5, b)
 Art. 9 Abs. 6
+Art. 10 Abs. 2bis
+Art. 10 Abs. 3
 Art. 10 Abs. 4
 Art. 10 Abs. 5
 Art. 10 Abs. 5
@@ -921,11 +962,15 @@ Beschluss
 19.02.2014
 19.02.2014
 07.11.2018
+13.11.2019
+07.11.2018
+13.11.2019
+18.09.2013
+13.11.2019
+18.09.2013
 07.11.2018
 18.09.2013
-18.09.2013
-07.11.2018
-18.09.2013
+13.11.2019
 18.09.2013
 22.10.2014
 02.11.2016
@@ -940,6 +985,8 @@ Beschluss
 02.11.2016
 02.11.2016
 02.11.2016
+13.11.2019
+13.11.2019
 18.09.2013
 18.09.2013
 22.10.2014
@@ -964,11 +1011,15 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2019
+01.01.2020
+01.01.2019
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2014
 01.01.2019
 01.01.2014
-01.01.2014
-01.01.2019
-01.01.2014
+01.01.2020
 01.01.2014
 01.01.2015
 01.01.2017
@@ -983,6 +1034,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2020
+01.01.2020
 01.01.2014
 01.01.2014
 01.01.2015
@@ -1011,7 +1064,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1024,6 +1081,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1050,11 +1109,15 @@ BO/Abl. 44/2014
 BO/Abl. 9/2014
 BO/Abl. 9/2014
 RO/AGS 2018-065
+RO/AGS 2019-093
+RO/AGS 2018-065
+RO/AGS 2019-093
+BO/Abl. 39/2013
+RO/AGS 2019-093
+BO/Abl. 39/2013
 RO/AGS 2018-065
 BO/Abl. 39/2013
-BO/Abl. 39/2013
-RO/AGS 2018-065
-BO/Abl. 39/2013
+RO/AGS 2019-093
 BO/Abl. 39/2013
 BO/Abl. 44/2014
 BO/Abl. 46/2016
@@ -1069,6 +1132,8 @@ BO/Abl. 46/2016
 BO/Abl. 46/2016
 BO/Abl. 46/2016
 BO/Abl. 46/2016
+RO/AGS 2019-093
+RO/AGS 2019-093
 BO/Abl. 39/2013
 BO/Abl. 39/2013
 BO/Abl. 44/2014
