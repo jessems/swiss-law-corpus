@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.11"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/131.11-103.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/131.11-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24059"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -595,7 +595,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 544 | Jugendschutz |
 | 5441 | Kinder- und Jugendheime |
 | 545 | Leistungen an Familien |
-| 5451 | Kinderkrippen und Kinderhorte |
+| 5451 | Kindertagesstätten \* und Kinderhorte |
 | 55 | Arbeitslosigkeit |
 | 552 | Leistungen an Arbeitslose |
 | 559 | Arbeitslosigkeit, Übriges |
@@ -611,7 +611,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 59 | Soziale Wohlfahrt, Übriges |
 | 592 | Hilfsaktionen im Inland |
 | 593 | Hilfsaktionen im Ausland |
+
 | 6 | Verkehr und Nachrichtenübermittlung |
+|---|---|
 | 61 | Strassenverkehr |
 | 611 | Nationalstrassen |
 | 612 | Hauptstrassen nach Bundesrecht |
@@ -622,10 +624,12 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 62 | Öffentlicher Verkehr |
 | 621 | Öffentliche Verkehrsinfrastruktur |
 | 622 | Regional- und Agglomerationsverkehr |
-| 629 | Öffentlicher Verkehr, Übriges |
 
-| 63 | Verkehr, Übriges |
+\*Redaktionell angepasst.
+
+| 629 | Öffentlicher Verkehr, Übriges |
 |---|---|
+| 63 | Verkehr, Übriges |
 | 631 | Schifffahrt |
 | 632 | Luft- und Raumfahrt |
 | 633 | Sonstige Transportsysteme |
@@ -633,8 +637,11 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 64 | Nachrichtenübermittlung |
 | 640 | Nachrichtenübermittlung |
 | 6401 | Kommunikationsnetzwerke/Glasfasernetze (Gemeindebetrieb) |
-| 7 | Umweltschutz und Raumordnung |
+
+## 7 Umweltschutz und Raumordnung
+
 | 71 | Wasserversorgung |
+|---|---|
 | 710 | Wasserversorgung |
 | 7100 | Wasserversorgung (allgemein) |
 | 7101 | Wasserwerk (Gemeindebetrieb) |
@@ -659,18 +666,17 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 77 | Übriger Umweltschutz |
 | 771 | Friedhof und Bestattung |
 | 7719 | Regionale Friedhoforganisation |
-| 779 | Umweltschutz, Übriges |
 
-| 79 | Raumordnung |
+| 779 | Umweltschutz, Übriges |
 |---|---|
+| 79 | Raumordnung |
 | 790 | Raumordnung |
 | 7909 | Regionale Planungsgruppen |
-
-## 8 Volkswirtschaft
-
+| 8 | Volkswirtschaft |
 | 81 | Landwirtschaft |
-|---|---|
+
 | 812 | Landwirtschaftliche Strukturverbesserungen |
+|---|---|
 | 813 | Landwirtschaftliche Produktionsverbesserungen Vieh |
 | 814 | Landwirtschaftliche Produktionsverbesserungen Pflanzen |
 | 818 | Alpwirtschaft |
@@ -778,7 +784,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 1061 | Roh- und Hilfsmaterial |
 | 1062 | Halb- und Fertigfabrikate |
 | 1063 | Angefangene Arbeiten |
-| 107 | Finanzanlagen |
+| 107<sup>[^11]</sup> | Langfristige Finanzanlagen |
 | 1070 | Aktien und Anteilscheine |
 | 1071 | Verzinsliche Anlagen |
 | 1072 | Langfristige Forderungen |
@@ -1210,7 +1216,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3439 | Übriger Liegenschaftsaufwand FV |
 | 344 | Wertberichtigungen Anlagen FV |
 | 3440 | Wertberichtigungen Finanzanlagen FV |
-| 3440.0 | Wertberichtigungen Wertschriften FV |
+| 3440.0<sup>[^11]</sup> | Wertberichtigungen übrige Finanzanlagen FV |
 | 3440.1 | Wertberichtigungen Darlehen FV |
 
 | 3440.2 | Wertberichtigungen Beteiligungen FV |
@@ -1498,21 +1504,26 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 
 <sup>444</sup> Wertberichtigungen Anlagen Finanzvermögen
 
-<sup>4440</sup> Marktwertanpassungen Wertschriften FV
+<sup>4440</sup>[^11]
 
-<sup>4441</sup> Marktwertanpassungen Darlehen FV
+Wertberichtigungen übrige Finanzanlagen FV
 
-<sup>4442</sup> Marktwertanpassungen Beteiligungen FV
+<sup>4441</sup>[^11]
 
-<sup>4443</sup> Marktwertanpassungen Liegenschaften FV
+Wertberichtigungen Darlehen FV
 
-- 4443.0 Marktwertanpassungen Grundstücke FV
-- 4443.4 Marktwertanpassungen Gebäude FV
+<sup>4442</sup>[^11]
 
-<sup>4449</sup> Marktwertanpassungen übrige Sachanlagen FV
+Wertberichtigungen Beteiligungen FV
 
-- 4449.6 Marktwertanpassungen Mobilien FV
-- 4449.9 Marktwertanpassungen übrige Sachanlagen FV
+<sup>4443</sup>[^11]
+
+Wertberichtigungen Liegenschaften FV
+
+- 4443.0 [^11] Wertberichtigungen Grundstücke FV
+- 4443.4 [^11] Wertberichtigungen Gebäude FV <sup>4449</sup>[^11] Wertberichtigungen übrige Sachanlagen FV
+- 4449.6 [^11] Wertberichtigungen Mobilien FV
+- 4449.9 [^11] Wertberichtigungen übrige Sachanlagen FV
 
 <sup>445</sup> Finanzertrag aus Darlehen und Beteiligungen des
 
@@ -1556,7 +1567,7 @@ Verwaltungsvermögens
 | 4510 | Entnahmen aus Spezialfinanzierungen des EK |
 | 4511 | Entnahmen aus Fonds EK |
 | 46 | Transferertrag |
-| 460 | Ertragsanteile |
+| 460<sup>[^11]</sup> | Ertragsanteile von Dritten |
 | 4600 | Anteil an Bundeserträgen |
 | 4600.5 | Anteil am Ertrag eidg. Mineralölsteuer |
 | 4601 | Anteil an Kantonserträgen und Konkordaten |
@@ -2095,7 +2106,7 @@ zweckfreies Eigenkapital × 100 Bilanzsumme – zweckgebundene Mittel
 
 Die Eigenkapitalquote wird aus den Beträgen der folgenden Sachgruppen der Bilanz gemäss Anhang 1 Ziff. 2 berechnet:
 
-Eigenkapitalquote (in %) = (299 + 294 + 2961 ) × 100 2 – 209 – 290 – 291 – 292 – 293
+Eigenkapitalquote (in %) = (299 + 294 + 2961) × 100 2 – 209 – 290 – 291 – 292 – 293
 
 ## 2.4 Investitionsanteil
 
@@ -2188,7 +2199,7 @@ Der Einwohnerbestand richtet sich nach der Einwohnerzahl gemäss § 8 lit. e des
 |---|---|---|---|
 | Mindeststandard |  | erweiterter Standard |  |
 | 29. Mietliegenschaften; bauliche Anpassungen bei unbefristetem Mietverhältnis |  |  | 15 |
-| 30. Mietliegenschaften; bauliche Anpassungen bei befristetem Mietverhältnis gemäss Mietvertrag |  |  | ~ |
+| 30. Mietliegenschaften; bauliche Anpassungen bei befristetem Mietverhältnis gemäss Mietvertrag |  |  | – |
 | 31. Kommunale Wohn- und Gewerbeliegenschaften |  | 33 |  |
 | 32. Kommunale Wohn- und Gewerbeliegenschaften bei Führung eines Liegenschaftenfonds gemäss § 8 |  |  | gem. § 23 Abs. 3 WBFV<sup>2</sup> |
 | 33. Waldungen |  | 40 |  |
@@ -2305,3 +2316,4 @@ Abgestufter Entschuldungsbeitrag (in Fr.)
 [^8]: Eingefügt durch RRB vom 5. Juli 2017 (OS 72, 567; ABl 2017-07-14). In Kraft seit 1. Januar 2018.
 [^9]: Eingefügt durch RRB vom 29. August 2018 (OS 73, 523; ABl 2018-09-07). In Kraft seit 1. Januar 2019.
 [^10]: Fassung gemäss RRB vom 29. August 2018 (OS 73, 523; ABl 2018-09-07). In Kraft seit 1. Januar 2019.
+[^11]: Fassung gemäss RRB vom 22. Mai 2019 (OS 74, 555; ABl 2019-05-31). In Kraft seit 1. Januar 2020.
