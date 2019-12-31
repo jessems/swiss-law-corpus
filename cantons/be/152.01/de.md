@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/128555/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/128563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.01.2019)
+vom 20.06.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -128,7 +128,7 @@ dem Gesetz über die Katastrophenhilfe und Gesamtverteidigung 1). *
 Art. 6
 Ausstand
 1
-Die Vorschriften des Personalgesetzes 2) und des Gesetzes über die Verwaltungsrechtspflege3) über den Ausstand gelten sinngemäss auch für Mitglieder
+Die Vorschriften des Personalgesetzes2) und des Gesetzes über die Verwaltungsrechtspflege3) über den Ausstand gelten sinngemäss auch für Mitglieder
 des Regierungsrates.
 2
 
@@ -314,24 +314,37 @@ nach Massgabe des Gesetzes.
 Die Erfüllung kantonaler Aufgaben kann nach Massgabe der Verfassung Privaten und Institutionen ausserhalb der Verwaltung übertragen werden.
 4
 
-Der Regierungsrat sorgt im Rahmen von Verfassung und Gesetz für eine
-zweckmässige Verwaltungsorganisation. Er passt sie veränderten Voraussetzungen an.
+Der Regierungsrat sorgt im Rahmen von Verfassung, Gesetz und Dekret für
+eine zweckmässige Verwaltungsorganisation. Er passt sie veränderten Voraussetzungen an. *
 Art. 21
 Aufgabenzuteilung
 1
-Der Regierungsrat bestimmt im Rahmen dieses Gesetzes durch Verordnung
-die Aufgaben der Direktionen und der Staatskanzlei sowie der Ämter und der
-ihnen gleichgestellten Organisationseinheiten.
-2
+Der Grosse Rat regelt in einem Dekret die Kernaufgaben der Direktionen und
+der Staatskanzlei und legt darin die Bezeichnungen der Direktionen fest. *
+1a
 
-Er kann die Zuweisung der einzelnen Aufgaben innerhalb der Ämter und der
-ihnen gleichgestellten Organisationseinheiten an das zuständige Mitglied des
-Regierungsrates (Direktorin, Direktor) übertragen.
+Er beachtet bei der Zuteilung von Zuständigkeitsbereichen und Aufgaben an
+die Direktionen insbesondere folgende Kriterien: *
+a
+b
+c
+
+Zusammenhang der Aufgaben,
+Zweckmässigkeit der Führung,
+sachliche und politische Ausgewogenheit unter den Direktionen.
 
 7
 
 152.01
 
+1b
+
+Der Regierungsrat bestimmt im Rahmen des Dekrets nach Absatz 1 die Aufgaben der Staatskanzlei, der Direktionen sowie der Ämter und der ihnen
+gleichgestellten Organisationseinheiten. *
+2
+
+Er kann die Zuteilung der einzelnen Aufgaben innerhalb der Ämter und der ihnen gleichgestellten Organisationseinheiten an das zuständige Mitglied des
+Regierungsrates (Direktorin, Direktor) übertragen. *
 Art. 21a * Abschluss von Programmvereinbarungen mit dem Bund
 1
 Für den Abschluss von Programmvereinbarungen mit dem Bund ist der Regierungsrat zuständig.
@@ -376,23 +389,23 @@ Führungsorientierung,
 Wirkungsorientierung,
 Leistungsorientierung,
 Kosten- und Erlösorientierung.
-2
-Der Regierungsrat und seine Mitglieder
-a
-b
-c
-
-schaffen und unterhalten moderne Führungs- und Organisationsinstrumente,
-bestimmen die Leitlinien ihrer Führung, geben der Verwaltung Ziele vor
-und setzen Prioritäten,
-beurteilen die Verwaltungstätigkeit und überprüfen periodisch die vorgegebenen Ziele,
 
 152.01
+2
 
 8
 
-d
+Der Regierungsrat und seine Mitglieder
 
+a
+
+schaffen und unterhalten moderne Führungs- und Organisationsinstrumente,
+b
+bestimmen die Leitlinien ihrer Führung, geben der Verwaltung Ziele vor
+und setzen Prioritäten,
+c
+beurteilen die Verwaltungstätigkeit und überprüfen periodisch die vorgegebenen Ziele,
+d
 sorgen für eine zweckmässige Delegation von Aufgaben, Kompetenzen
 und Verantwortung,
 e
@@ -403,21 +416,38 @@ sorgen für die Vermeidung von unnötigem Verwaltungsaufwand.
 2.2 Zentralverwaltung
 2.2.1 Allgemeines
 Art. 25
-Gliederung
+Gliederung und Bezeichnung *
 1
 Die Zentralverwaltung besteht aus sieben Direktionen und der Staatskanzlei.
 2
 
-Die Direktionen und die Staatskanzlei gliedern sich in Ämter und ihnen gleichgestellte Organisationseinheiten. Der Regierungsrat bezeichnet die Ämter und
-ihnen gleichgestellte Organisationseinheiten durch Verordnung.
+Die Direktionen und die Staatskanzlei gliedern sich in Ämter und ihnen gleichgestellte Organisationseinheiten. *
+2a
+
+Der Regierungsrat bezeichnet die Ämter und die ihnen gleichgestellten Organisationseinheiten durch Verordnung. *
 3
 
-Jede Direktion verfügt über ein Generalsekretariat.
+…*
 
 4
 
+…*
+
+Art. 25a * Direktionen
+1
+Jede Direktion verfügt über ein Generalsekretariat.
+2
+
 Der Regierungsrat kann die nähere Organisation der Ämter und der ihnen
 gleichgestellten Organisationseinheiten an das zuständige Mitglied des Regierungsrates (Direktorin, Direktor) übertragen.
+Art. 25b * Staatskanzlei
+1
+Innerhalb der kantonalen Verwaltung hat die Staatskanzlei die gleiche Stellung wie eine Direktion.
+
+9
+
+152.01
+
 Art. 26
 Generalsekretärin oder Generalsekretär
 1
@@ -429,65 +459,38 @@ Die Direktorin oder der Direktor kann sich in Kommissionen des Grossen Rats
 mit deren Einverständnis durch die Generalsekretärin, den Generalsekretär
 oder durch eine andere direktunterstellte Person vertreten lassen.
 
-2.2.2 Direktionen und Staatskanzlei
+2.2.2 … *
 Art. 27 *
-Volkswirtschaftsdirektion
-1
-Die Volkswirtschaftsdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem
-Gebiet der wirtschaftlichen Entwicklung, des Arbeitsmarktes, der Landwirtschaft einschliesslich der Berufsbildung, des Veterinärwesens sowie der Forstwirtschaft, des Naturschutzes, der Fischerei, der Jagd und in weiteren Umweltbereichen.
 
-9
-
-152.01
+…
 
 Art. 28 *
-Gesundheits- und Fürsorgedirektion
-1
-Die Gesundheits- und Fürsorgedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der Gesundheit und Sozialhilfe, der Opferhilfe, der Integration der ausländischen Bevölkerung, der Heilmittel-, Betäubungsmittel-,
-Lebensmittel- und Giftgesetzgebung sowie in Umweltbereichen.
+
+…
+
 Art. 29 *
-Justiz-, Gemeinde- und Kirchendirektion
-1
-Die Justiz-, Gemeinde- und Kirchendirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der Verfassungsgebung, der Gerichtsorganisation, der
-kirchlichen Angelegenheiten, des Gemeindewesens, der Raumplanung, der
-Baupolizei, des Kindes- und Erwachsenenschutzes, der Jugend- und Familienhilfe, der Verwaltungsrechtspflege, der beruflichen Vorsorge, des Notariatsund Anwaltswesens, der Stiftungsaufsicht und der kantonalen Sozialversicherung.
+
+…
+
 Art. 30 *
-Polizei- und Militärdirektion
-1
-Die Polizei- und Militärdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem
-Gebiet der polizeilichen Angelegenheiten, des Fahrzeugs- und Schiffsverkehrs,
-des Personenstands und des Bürgerrechtswesens, der Migration, des Justizvollzugs, des Militärs, des Bevölkerungs- und Zivilschutzes, der wirtschaftlichen
-Landesversorgung sowie des Sports. *
+
+…
+
 Art. 31 *
-Finanzdirektion
-1
-Die Finanzdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet des
-Finanzhaushalts, des Personalwesens, des Steuerwesens, der Informatik und
-Kommunikation und der Organisationsentwicklung.
+
+…
+
 Art. 32 *
-Erziehungsdirektion
-1
-Die Erziehungsdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der Bildung und der Kultur.
+
+…
+
 Art. 33 *
-Bau-, Verkehrs- und Energiedirektion
-1
-Die Bau-, Verkehrs- und Energiedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet des Bau- und Liegenschaftswesens, der Geoinformation
-und der Geodaten-Infrastruktur, des Strassen- und Wasserbaus, der Wassernutzung, des öffentlichen Verkehrs, der Energie, des Gewässerschutzes, des
-Abfalls, weiterer Umweltbereiche und der Umweltschutzkoordination. *
 
-152.01
+…
 
-10
+Art. 34 *
 
-Art. 34
-Staatskanzlei
-1
-Die Staatskanzlei erfüllt die ihr zugewiesenen Stabsfunktionen sowie Aufgaben auf dem Gebiet der politischen Planung, der politischen Rechte, der amtlichen Veröffentlichung von Erlassen, der Information der Öffentlichkeit, der
-Sprachen, der begleitenden Rechtsetzung, der Betreuung bernjurassischer
-Angelegenheiten, der Gleichstellung von Frau und Mann und der Archivierung. *
-2
-
-Innerhalb der kantonalen Verwaltung hat die Staatskanzlei die gleiche Stellung wie eine Direktion.
+…
 
 2.2.3 Planung, Koordination und externes Fachwissen
 Art. 35
@@ -506,6 +509,11 @@ Die Staatskanzlei plant und koordiniert die direktionsübergreifenden Geschäfte
 4
 
 Im übrigen sorgen alle Beteiligten von sich aus für eine rechtzeitige gegenseitige Information und geeignete Koordination der Verwaltungstätigkeit.
+
+152.01
+
+10
+
 Art. 36
 Mitberichte
 1
@@ -514,8 +522,8 @@ interessiert, so führt die hauptverantwortliche Stelle ein Mitberichtsverfahren
 durch.
 2
 
-Die Finanzdirektion nimmt nach Massgabe der Finanzhaushaltgesetzgebung
-Stellung zu Geschäften, die den Finanzhaushalt betreffen.
+Die für die Finanzen zuständige Direktion nimmt nach Massgabe der Finanzhaushaltsgesetzgebung Stellung zu Geschäften, die den Finanzhaushalt
+betreffen. *
 Art. 37
 Externes Fachwissen
 1
@@ -523,11 +531,6 @@ Der Regierungsrat, die Direktionen und die Staatskanzlei können Sachverständig
 2
 
 Sie können Kommissionen mit Sachverständigen oder Vertretungen bestimmter Bevölkerungsgruppen einsetzen. In jeder Kommission sind beide Geschlechter wenn möglich zu mindestens 30 Prozent vertreten.
-
-11
-
-152.01
-
 3
 
 Die spezifischen Bedürfnisse der französischsprachigen Minderheit werden
@@ -556,6 +559,10 @@ Art. 39 *
 
 …
 
+11
+
+152.01
+
 2.4 Dezentrale kantonale Verwaltung *
 Art. 39a * Verwaltungsregionen und Verwaltungskreise
 1
@@ -571,20 +578,14 @@ Das Kantonsgebiet wird wie folgt in fünf Verwaltungsregionen und in die entspre
 a
 b
 c
-d
 
 Verwaltungsregion Berner Jura: Verwaltungskreis Berner Jura,
 Verwaltungsregion Seeland: Verwaltungskreise Biel/Bienne und Seeland,
 Verwaltungsregion Emmental-Oberaargau: Verwaltungskreise Emmental
 und Oberaargau,
+d
 Verwaltungsregion Bern-Mittelland: Verwaltungskreis Bern-Mittelland,
-
-152.01
-
-12
-
 e
-
 Verwaltungsregion Oberland: Verwaltungskreise Thun, ObersimmentalSaanen, Frutigen-Niedersimmental und Interlaken-Oberhasli.
 4
 Die Zugehörigkeit der Gemeinden zu einem Verwaltungskreis wird in Anhang
@@ -610,12 +611,16 @@ beteiligten Person. *
 2
 
 Sind mehrere Personen an einem Verfahren beteiligt, so richtet sich die Sprache nach der Mehrheit der Parteien.
+
+152.01
 3
 
 a
 b
 c
 d
+
+12
 
 Massgeblich ist
 im Verwaltungs- sowie im Verwaltungsjustizverfahren die Sprache des am
@@ -629,10 +634,6 @@ in Strafsachen die Sprache der oder des Angeschuldigten.
 Art. 40a *
 1
 Die Finanzkontrolle ist ein selbstständiges Amt gemäss der besonderen Gesetzgebung über die Finanzkontrolle.
-
-13
-
-152.01
 
 3 Verschiedene Bestimmungen
 3.1 Vernehmlassungsverfahren und Rechtsetzung
@@ -658,6 +659,11 @@ Wahrung der Gemeindeautonomie
 Der Regierungsrat prüft bei allen Rechtsetzungsgeschäften, die er dem
 Grossen Rat unterbreitet, und bei allen Verordnungen, die er erlässt, ob den
 Gemeinden ein möglichst weiter Handlungsspielraum gewährt wird.
+
+13
+
+152.01
+
 Art. 43
 Verordnungen der Direktionen
 1
@@ -676,23 +682,17 @@ Versuchsverordnungen
 1
 Der Regierungsrat kann Versuchsverordnungen erlassen, wenn
 a
-b
-c
 
 die Regelungen zur Erprobung neuer oder veränderter Aufgaben oder
 neuer Formen, Abläufe und Organisationsformen des Verwaltungshandelns dienen;
+b
 die Verordnung im Rahmen eines begleiteten Pilotprojekts oder Reformvorhabens erlassen wird,
+c
 der Versuch einem Controlling und einer Evaluation unterliegt,
-
-152.01
 d
-2
-
-14
-
 die Verordnung für eine Dauer von höchstens fünf Jahren erlassen wird.
+2
 Die Versuchsverordnungen enthalten Bestimmungen über
-
 a
 b
 c
@@ -715,6 +715,10 @@ Der Regierungsrat informiert und dokumentiert den Grossen Rat umgehend
 5
 
 Der Grosse Rat kann auf Antrag des Regierungsrates eine Versuchsverordnung einmal um höchstens drei Jahre verlängern.
+
+152.01
+
+14
 
 3.2 Unvereinbarkeiten, Verwandtschaft und Schwägerschaft
 Art. 45
@@ -743,13 +747,6 @@ eingetragener Partnerschaft.
 2
 Ebensowenig dürfen die in Absatz 1 genannten Personen gleichzeitig Stellen
 in der kantonalen Verwaltung bekleiden, die zueinander im Verhältnis der unmittelbaren Über- und Unterordnung stehen.
-1)
-
-BSG 101.1
-
-15
-
-152.01
 
 3.3 Vertretungen
 Art. 47
@@ -763,6 +760,15 @@ vertreten, in deren Aufgabenbereich der Streitgegenstand fällt.
 Die Annahme eines Vergleichs oder die Erklärung des Abstandes bedürfen
 der Zustimmung der zuständigen Direktion oder der Staatskanzlei im Rahmen
 ihrer Ausgabenbefugnisse. Bei höheren Beträgen entscheidet der Regierungsrat endgültig.
+
+1)
+
+BSG 101.1
+
+15
+
+152.01
+
 Art. 48
 Kantonsvertreterinnen und Kantonsvertreter
 1
@@ -792,10 +798,6 @@ zertifizieren lassen.
 
 Der Regierungsrat kann das Nähere durch Verordnung regeln.
 
-152.01
-
-16
-
 Art. 48b * Befragungen
 1
 Die Direktionen und Ämter können zur Qualitätssicherung und zur Leistungsbeurteilung Befragungen der Bevölkerung, der Empfängerinnen und Empfänger staatlicher Leistungen sowie des Personals durchführen oder durch Dritte
@@ -806,6 +808,18 @@ Die Direktionen und Ämter können zur Beurteilung der Leistungen bzw. der
 Dienstleistungsqualität der Verwaltung Leistungsvergleiche innerhalb der
 Kantonsverwaltung und mit Amtsstellen anderer Verwaltungen durchführen
 oder sich an Leistungsvergleichen, die durch Dritte durchgeführt werden, beteiligen.
+
+152.01
+
+16
+
+Art. 48d *
+
+Bearbeitung von Personendaten bei der Nutzung der elektronischen Infrastruktur
+1
+Für die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur der kantonalen Verwaltung oder der im Auftrag des Kantons
+betriebenen elektronischen Infrastruktur anfallen, gelten die Bestimmungen von
+Artikel 12a bis 12e des Personalgesetzes sinngemäss auch für Daten von Personen, die nicht Angestellte oder Behördenmitglieder des Kantons sind.
 
 4 Schlussbestimmungen
 Art. 49
@@ -842,15 +856,15 @@ Verhältnis zum bisherigen Recht
 Aufgabenzuteilungen an die Direktionen, die Staatskanzlei, die Ämter und ihnen gleichgestellte Organisationseinheiten sowie Bezeichnungen dieser Organisationseinheiten nach diesem Gesetz und seinen Ausführungsbestimmungen
 gehen abweichenden Aufgabenzuteilungen und Bezeichnungen nach anderen
 im Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Erlassen vor.
+2
+
+Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die Aufgabenzuteilungen und Bezeichnungen von Organisationseinheiten in Gesetzen, Dekreten, Verordnungen und anderen Erlassen
+mit diesem Gesetz und seinen Ausführungsbestimmungen in Übereinstimmung.
 
 17
 
 152.01
 
-2
-
-Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die Aufgabenzuteilungen und Bezeichnungen von Organisationseinheiten in Gesetzen, Dekreten, Verordnungen und anderen Erlassen
-mit diesem Gesetz und seinen Ausführungsbestimmungen in Übereinstimmung.
 Art. 52
 Änderung von Erlassen
 1
@@ -872,31 +886,28 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1.
 2.
-3.
-4.
-5.
-6.
-7.
-8.
-
-1)
-2)
-3)
-
-4)
 
 Gesetz vom 5. Dezember 1977 über die Mitwirkungsrechte des Laufentals
 Gesetz vom 19. November 1975 über die Einleitung und Durchführung
 des Anschlussverfahrens des Amtsbezirks Laufen an einen benachbarten
 Kanton
-Gesetz vom 13. Mai 1992 über die Anpassung der Gesetzgebung an die
+3. Gesetz vom 13. Mai 1992 über die Anpassung der Gesetzgebung an die
 neuen Bezeichnungen der Direktionen des Regierungsrates (Anpassungsgesetzgebung)
-Dekret vom 16. November 1939 über die Einteilung des Kantons Bern in
+4. Dekret vom 16. November 1939 über die Einteilung des Kantons Bern in
 27 Amtsbezirke
-Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates
-Dekret vom 14. März 1853 über Aufhebung der Öffentlichkeit der Sitzungen des Regierungsrates
-Dekret vom 7. November 1989 über die Organisation der Staatskanzlei
-Dekret vom 23. März 1992 über die Organisation der Volkswirtschaftsdirektion
+5. Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates
+6. Dekret vom 14. März 1853 über Aufhebung der Öffentlichkeit der Sitzungen des Regierungsrates
+7. Dekret vom 7. November 1989 über die Organisation der Staatskanzlei
+8. Dekret vom 23. März 1992 über die Organisation der Volkswirtschaftsdirektion
+9. Dekret vom 8. September 1992 über die Organisation der Gesundheitsund Fürsorgedirektion
+10. Dekret vom 17. September 1992 über die Organisation der Justiz-,
+Gemeinde- und Kirchendirektion
+11. Dekret vom 17. März 1992 über die Organisation der Polizei- und Militärdirektion
+1)
+2)
+3)
+
+4)
 
 Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01
 BSG 153.02
@@ -905,26 +916,14 @@ Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistung
 BSG 152.04
 
 152.01
-9.
-10.
-11.
-12.
-13.
-14.
-15.
 
 18
 
-Dekret vom 8. September 1992 über die Organisation der Gesundheitsund Fürsorgedirektion
-Dekret vom 17. September 1992 über die Organisation der Justiz-,
-Gemeinde- und Kirchendirektion
-Dekret vom 17. März 1992 über die Organisation der Polizei- und Militärdirektion
-Dekret vom 17. September 1992 über die Organisation der Finanzdirektion
-Dekret vom 30. Juni 1992 über die Organisation der Erziehungsdirektion
-Dekret vom 17. September 1992 über die Organisation der Bau-, Verkehrs- und Energiedirektion
-Dekret vom 26. Februar 1952 betreffend die Amtssprache im Amtsbezirk
+12. Dekret vom 17. September 1992 über die Organisation der Finanzdirektion
+13. Dekret vom 30. Juni 1992 über die Organisation der Erziehungsdirektion
+14. Dekret vom 17. September 1992 über die Organisation der Bau-, Verkehrs- und Energiedirektion
+15. Dekret vom 26. Februar 1952 betreffend die Amtssprache im Amtsbezirk
 Biel
-
 Art. 54
 Inkrafttreten
 1
@@ -932,6 +931,19 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 2
 
 Die Inkraftsetzung kann zeitlich gestaffelt erfolgen.
+
+T1 Übergangsbestimmungen der Änderung vom 05.06.2019 *
+Art. T1-1 * Vorrang bei den Aufgabenzuteilungen und Bezeichnungen
+1
+Aufgabenzuteilungen an die Direktionen, die Staatskanzlei, die Ämter und die
+ihnen gleichgestellten Organisationseinheiten sowie Bezeichnungen dieser Organisationseinheiten nach den Ausführungsbestimmungen dieser Änderung
+gehen abweichenden Aufgabenzuteilungen und Bezeichnungen nach anderen
+zum Zeitpunkt des Inkrafttretens dieser Änderung geltenden Erlassen vor.
+Art. T1-2 * Gesetzestechnischer Nachvollzug
+1
+Der Regierungsrat wird ermächtigt, innert zwei Jahren seit Inkrafttreten dieser
+Änderung durch Verordnung die formalen und redaktionellen Anpassungen in
+Gesetzen, Dekreten und Grossratsbeschlüssen vorzunehmen.
 
 A1 zu Artikel 38 *
 Art. A1-1 *
@@ -973,8 +985,11 @@ Einwohnergemeinde
 Thunstetten,
 Einwohnergemeinde Ursenbach, Einwohnergemeinde Wynau.
 Deutschsprachiger Amtsbezirk Bern mit Hauptort Bern:
-a) Einwohnergemeinde Bern, Einwohnergemeinde Bolligen, Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Ittigen,
-Einwohnergemeinde Kirchlindach, Einwohnergemeinde Köniz,
+a) Einwohnergemeinde
+Bern,
+Einwohnergemeinde
+Bolligen,
+Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Ittigen, Einwohnergemeinde Kirchlindach, Einwohnergemeinde Köniz,
 Einwohnergemeinde Muri bei Bern, Einwohnergemeinde Oberbalm,
 Einwohnergemeinde Ostermundigen, Einwohnergemeinde Stettlen,
 Einwohnergemeinde Vechigen, Einwohnergemeinde Wohlen bei
@@ -1060,7 +1075,8 @@ Spiez, Einwohnergemeinde Frutigen, Einwohnergemeinde Kandergrund, Einwohnergemei
 a) * Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen,
 Einwohnergemeinde Brienz (BE), Gemischte Gemeinde Brienzwiler,
 Einwohnergemeinde Därligen, Einwohnergemeinde Grindelwald,
-Einwohnergemeinde Gsteigwiler, Einwohnergemeinde Gündlischwand, Einwohnergemeinde Habkern, Einwohnergemeinde Hofstetten bei Brienz, Einwohnergemeinde Interlaken, Gemischte
+Einwohnergemeinde Gsteigwiler,
+Einwohnergemeinde Gündlischwand, Einwohnergemeinde Habkern, Einwohnergemeinde Hofstetten bei Brienz, Einwohnergemeinde Interlaken, Gemischte
 Gemeinde
 Iseltwald,
 Einwohnergemeinde
@@ -1172,17 +1188,21 @@ Jaberg,
 Einwohnergemeinde
 Kaufdorf,
 Einwohnergemeinde Kehrsatz, Einwohnergemeinde Kirchdorf (BE),
-Einwohnergemeinde Kirchenthurnen, Einwohnergemeinde Lohnstorf,
-Einwohnergemeinde Mühlethurnen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Seftigen, Einwohnergemeinde Toffen, Einwohnergemeinde Uttigen,
+Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Seftigen, Einwohnergemeinde Thurnen,
+Einwohnergemeinde
+Toffen,
+Einwohnergemeinde
+Uttigen,
 Einwohnergemeinde Wald (BE), Einwohnergemeinde Wattenwil,
 23. Deutschsprachiger Amtsbezirk Signau mit Hauptort Langnau:
 a) Einwohnergemeinde Eggiwil, Einwohnergemeinde Langnau im Emmental, Einwohnergemeinde Lauperswil, Einwohnergemeinde Röthenbach im Emmental, Einwohnergemeinde Rüderswil, Einwohnergemeinde Schangnau, Einwohnergemeinde Signau, Einwohnergemeinde Trub, Einwohnergemeinde Trubschachen.
 24. Deutschsprachiger Amtsbezirk Thun mit Hauptort Thun:
 a) * Einwohnergemeinde Amsoldingen, Einwohnergemeinde Blumenstein, Einwohnergemeinde Buchholterberg, Einwohnergemeinde
 Eriz, Einwohnergemeinde Fahrni, Einwohnergemeinde Forst-Längenbühl, Einwohnergemeinde Heiligenschwendi, Einwohnergemeinde Heimberg, Einwohnergemeinde Hilterfingen, Einwohnergemeinde
-Homberg, Einwohnergemeinde Horrenbach-Buchen, Einwohnergemeinde Oberhofen am Thunersee, Einwohnergemeinde Oberlangenegg, Einwohnergemeinde Pohlern, Einwohnergemeinde Schwendibach, Einwohnergemeinde Sigriswil, Einwohnergemeinde Steffisburg, Einwohnergemeinde Stocken-Höfen Einwohnergemeinde Teuffenthal (BE), Einwohnergemeinde Thierachern, Einwohnergemeinde
-Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde
-Wachseldorn, Einwohnergemeinde Zwieselberg.
+Homberg, Einwohnergemeinde Horrenbach-Buchen, Einwohnergemeinde Oberhofen am Thunersee, Einwohnergemeinde Oberlangenegg, Einwohnergemeinde Pohlern, Einwohnergemeinde Sigriswil,
+Einwohnergemeinde Steffisburg, Einwohnergemeinde StockenHöfen Einwohnergemeinde Teuffenthal (BE), Einwohnergemeinde
+Thierachern, Einwohnergemeinde Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Wachseldorn, Einwohnergemeinde
+Zwieselberg.
 b) Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der
 anliegenden Gemeinden.
 
@@ -1208,7 +1228,7 @@ Einwohnergemeinde Oberbipp, Einwohnergemeinde Ochlenberg,
 Einwohnergemeinde Rumisberg, Einwohnergemeinde Seeberg,
 Einwohnergemeinde Thörigen, Einwohnergemeinde Walliswil bei
 Niederbipp, Einwohnergemeinde Walliswil bei Wangen, Einwohnergemeinde Wangen an der Aare, Einwohnergemeinde Wangenried,
-Einwohnergemeinde Wiedlisbach, Gemischte Gemeinde Wolfisberg.
+Einwohnergemeinde Wiedlisbach
 
 152.01
 
@@ -1254,8 +1274,11 @@ Einwohnergemeinde
 Orpund,
 Einwohnergemeinde
 Pieterlen,
-Einwohnergemeinde Port, Einwohnergemeinde Safnern, Einwohnergemeinde Scheuren, Einwohnergemeinde Schwadernau, Einwohnergemeinde Sutz-Lattrigen, Einwohnergemeinde Twann-Tüscherz.
-Dazu kommt das Gebiet des Bielersees bis zur Kantonsgrenze BernNeuenburg.
+Einwohnergemeinde Port, Einwohnergemeinde Safnern, Einwohnergemeinde
+Scheuren,
+Einwohnergemeinde
+Schwadernau,
+Einwohnergemeinde Sutz-Lattrigen, Einwohnergemeinde TwannTüscherz. Dazu kommt das Gebiet des Bielersees bis zur Kantonsgrenze Bern-Neuenburg.
 b) * Verwaltungskreis Seeland: Einwohnergemeinde Aarberg, Einwohnergemeinde Arch, Einwohnergemeinde Bargen (BE), Einwohnergemeinde Brüttelen, Einwohnergemeinde Büetigen, Einwohnergemeinde Bühl, Einwohnergemeinde Büren an der Aare, Einwohnergemeinde Diessbach bei Büren, Einwohnergemeinde Dotzigen, Einwohnergemeinde Epsach, Einwohnergemeinde Erlach, Einwohnergemeinde
 Finsterhennen, Einwohnergemeinde Gals, Einwohnergemeinde
 Gampelen, Einwohnergemeinde Grossaffoltern, Einwohnergemeinde
@@ -1288,27 +1311,15 @@ Einwohnergemeinde
 Bannwil,
 Einwohnergemeinde
 Berken,
-Einwohnergemeinde Bettenhausen, Einwohnergemeinde Bleienbach, Einwohnergemeinde Busswil bei Melchnau, Einwohnergemeinde Eriswil, Einwohnergemeinde Farnern, Einwohnergemeinde Gondiswil, Einwohnergemeinde Graben, Einwohnergemeinde Heimenhausen, Einwohnergemeinde Herzogenbuchsee, Einwohnergemeinde Huttwil, Einwohnergemeinde Inkwil, Einwohnergemeinde Langenthal, Einwohnergemeinde Lotzwil, Einwohnergemeinde Madiswil,
-Einwohnergemeinde Melchnau, Einwohnergemeinde Niederbipp,
-Einwohnergemeinde Niederönz, Einwohnergemeinde Obersteckholz,
-Einwohnergemeinde Oberbipp, Einwohnergemeinde Ochlenberg,
-Einwohnergemeinde Oeschenbach, Einwohnergemeinde Reisiswil,
-Einwohnergemeinde Roggwil (BE), Einwohnergemeinde Rohrbach,
-Einwohnergemeinde Rohrbachgraben, Einwohnergemeinde Rumisberg,
-Einwohnergemeinde
-Rütschelen,
-Einwohnergemeinde
-Schwarzhäusern, Einwohnergemeinde Seeberg, Einwohnergemeinde Thörigen, Einwohnergemeinde Thunstetten, Einwohnergemeinde
-Ursenbach,
-Einwohnergemeinde
-Walliswil
-bei
-Niederbipp,
+Einwohnergemeinde Bettenhausen, Einwohnergemeinde Bleienbach, Einwohnergemeinde Busswil bei Melchnau, Einwohnergemeinde Eriswil, Einwohnergemeinde Farnern, Einwohnergemeinde
+Gondiswil, Einwohnergemeinde Graben, Einwohnergemeinde Heimenhausen, Einwohnergemeinde Herzogenbuchsee, Einwohnergemeinde Huttwil, Einwohnergemeinde Inkwil, Einwohnergemeinde
+Langenthal, Einwohnergemeinde Lotzwil, Einwohnergemeinde Madiswil, Einwohnergemeinde Melchnau, Einwohnergemeinde Niederbipp, Einwohnergemeinde Niederönz, Einwohnergemeinde Obersteckholz, Einwohnergemeinde Oberbipp, Einwohnergemeinde Ochlenberg, Einwohnergemeinde Oeschenbach, Einwohnergemeinde
+Reisiswil, Einwohnergemeinde Roggwil (BE), Einwohnergemeinde
+Rohrbach, Einwohnergemeinde Rohrbachgraben, Einwohnergemeinde Rumisberg, Einwohnergemeinde Rütschelen, Einwohnergemeinde Schwarzhäusern, Einwohnergemeinde Seeberg, Einwohnergemeinde Thörigen, Einwohnergemeinde Thunstetten, Einwohnergemeinde Ursenbach, Einwohnergemeinde Walliswil bei Niederbipp,
 Einwohnergemeinde Walliswil bei Wangen, Einwohnergemeinde
 Walterswil (BE), Einwohnergemeinde Wangen an der Aare,
 Einwohnergemeinde Wangenried, Einwohnergemeinde Wiedlisbach,
-Gemischte Gemeinde Wolfisberg, Einwohnergemeinde Wynau,
-Einwohnergemeinde Wyssachen.
+Einwohnergemeinde Wynau, Einwohnergemeinde Wyssachen.
 
 29
 
@@ -1343,37 +1354,38 @@ Herbligen, Einwohnergemeinde Iffwil, Einwohnergemeinde Ittigen,
 Einwohnergemeinde Jaberg, Einwohnergemeinde Jegenstorf,
 Einwohnergemeinde Kaufdorf, Einwohnergemeinde Kehrsatz,
 Einwohnergemeinde Kiesen, Einwohnergemeinde Kirchdorf (BE),
-Einwohnergemeinde Kirchenthurnen, Einwohnergemeinde Kirchlindach, Einwohnergemeinde Konolfingen, Einwohnergemeinde Köniz,
-Einwohnergemeinde Kriechenwil, Einwohnergemeinde Landiswil,
-Einwohnergemeinde
-Laupen,
-Einwohnergemeinde
-Linden,
-Einwohnergemeinde Lohnstorf, Einwohnergemeinde Mattstetten,
+Einwohnergemeinde Kirchlindach, Einwohnergemeinde Konolfingen,
+Einwohnergemeinde Köniz, Einwohnergemeinde Kriechenwil,
+Einwohnergemeinde Landiswil, Einwohnergemeinde Laupen,
+Einwohnergemeinde Linden, Einwohnergemeinde Mattstetten,
 Einwohnergemeinde
 Meikirch,
 Einwohnergemeinde
 Mirchel,
 Einwohnergemeinde Moosseedorf, Einwohnergemeinde Mühleberg,
-Einwohnergemeinde Mühlethurnen, Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde
-Münsingen, Einwohnergemeinde Muri bei Bern, Einwohnergemeinde
-Neuenegg, Einwohnergemeinde Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Oberbalm, Einwohnergemeinde
-Oberdiessbach,
+Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde Münsingen, Einwohnergemeinde
+Muri bei Bern, Einwohnergemeinde Neuenegg, Einwohnergemeinde
+Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Oberbalm, Einwohnergemeinde Oberdiessbach, Einwohnergemeinde Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
+Oppligen,
 Einwohnergemeinde
-Oberhünigen,
-Einwohnergemeinde Oberthal, Einwohnergemeinde Oppligen,
-Einwohnergemeinde Ostermundigen, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Rüschegg, Einwohnergemeinde Stettlen, Einwohnergemeinde Toffen,
+Ostermundigen,
+Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen,
+Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen,
+Einwohnergemeinde Rüschegg, Einwohnergemeinde Stettlen,
+Einwohnergemeinde
+Thurnen,
+Einwohnergemeinde
+Toffen,
 Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde Schwarzenburg, Einwohnergemeinde
 Wald (BE), Einwohnergemeinde Walkringen, Einwohnergemeinde
-Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Wohlen bei Bern, Einwohnergemein-
+Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Wohlen bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zolliko-
 
 152.01
-
 5.
 
 32
 
-de Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil (BE).
+fen, Einwohnergemeinde Zuzwil (BE).
 Deutschsprachige Verwaltungsregion Oberland:
 a) * Verwaltungskreis
 Thun:
@@ -1388,14 +1400,11 @@ Horrenbach-Buchen,
 Einwohnergemeinde
 Oberhofen am Thunersee, Einwohnergemeinde Oberlangenegg,
 Einwohnergemeinde Pohlern, Einwohnergemeinde Reutigen,
-Einwohnergemeinde Schwendibach, Einwohnergemeinde Seftigen,
-Einwohnergemeinde Sigriswil, Einwohnergemeinde Steffisburg,
-Einwohnergemeinde Stocken-Höfen Einwohnergemeinde Teuffenthal
-(BE), Einwohnergemeinde Thierachern, Einwohnergemeinde Thun,
-Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf,
-Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Uttigen,
-Einwohnergemeinde Wachseldorn, Einwohnergemeinde Wattenwil,
-Einwohnergemeinde Zwieselberg. Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der anliegenden Gemeinden.
+Einwohnergemeinde
+Seftigen, Einwohnergemeinde
+Sigriswil,
+Einwohnergemeinde Steffisburg, Einwohnergemeinde StockenHöfen Einwohnergemeinde Teuffenthal (BE), Einwohnergemeinde
+Thierachern, Einwohnergemeinde Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Uttigen, Einwohnergemeinde Wachseldorn, Einwohnergemeinde Wattenwil, Einwohnergemeinde Zwieselberg. Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der anliegenden Gemeinden.
 b) * Verwaltungskreis Obersimmental-Saanen: Einwohnergemeinde Boltigen, Einwohnergemeinde Gsteig, Einwohnergemeinde Lauenen,
 Einwohnergemeinde Lenk, Einwohnergemeinde Saanen, Einwohnergemeinde St. Stephan, Einwohnergemeinde Zweisimmen.
 c) * Verwaltungskreis Frutigen-Niedersimmental: Einwohnergemeinde
@@ -2637,6 +2646,66 @@ Inkrafttreten
 
 01.01.2019
 
+07.03.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
 Element
 Art. A2-1 Abs. 1,
 4., a)
@@ -2653,6 +2722,36 @@ Art. A1-1 Abs. 1,
 13., a)
 Art. A2-1 Abs. 1,
 4., a)
+Art. 48d
+Art. 20 Abs. 4
+Art. 21 Abs. 1
+Art. 21 Abs. 1a
+Art. 21 Abs. 1b
+Art. 21 Abs. 2
+Art. 25
+Art. 25 Abs. 2
+Art. 25 Abs. 2a
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 25a
+Art. 25b
+Titel 2.2.2
+Art. 27
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 34
+Art. 36 Abs. 2
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+24., a)
 
 Änderung
 geändert
@@ -2686,9 +2785,119 @@ geändert
 
 18-100
 
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+19-049
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-067
+
+geändert
+
+19-067
+
 152.01
 
 40
+
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+Element
+Art. A1-1 Abs. 1,
+26., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+5., a)
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+geändert
+
+19-067
+
+41
+
+152.01
 
 Änderungstabelle - nach Artikel
 Element
@@ -2703,37 +2912,37 @@ Art. 17 Abs. 3
 Art. 17 Abs. 4
 Art. 17a
 Art. 20 Abs. 1
+Art. 20 Abs. 4
+Art. 21 Abs. 1
+Art. 21 Abs. 1a
+Art. 21 Abs. 1b
+Art. 21 Abs. 2
 Art. 21a
 Art. 22
 Art. 24
 Art. 24 Abs. 3
+Art. 25
+Art. 25 Abs. 2
+Art. 25 Abs. 2a
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 25a
+Art. 25b
+Titel 2.2.2
 Art. 27
 Art. 27
+Art. 27
 Art. 28
 Art. 28
 Art. 28
 Art. 28
 Art. 28
+Art. 28
+Art. 29
 Art. 29
 Art. 29
 Art. 29
 Art. 30
-Art. 30 Abs. 1
-Art. 31
-Art. 32
-Art. 33
-Art. 33 Abs. 1
-Art. 34 Abs. 1
-Titel 2.3
-Art. 38 Abs. 1
-Art. 38 Abs. 3
-Art. 38 Abs. 3
-Art. 38 Abs. 4
-Art. 38 Abs. 5
-Art. 39
-Titel 2.4
-Art. 39a
-Art. 39a Abs. 2
 
 Beschluss
 20.06.1995
@@ -2747,37 +2956,37 @@ Beschluss
 18.01.2016
 07.04.2009
 28.03.2006
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
 28.11.2006
 26.03.2002
 26.03.2002
 07.04.2009
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
+05.06.2019
 14.06.2005
 19.03.2014
+05.06.2019
 26.06.2003
 26.06.2003
 05.06.2005
 02.09.2009
 25.03.2013
+05.06.2019
 31.03.2008
 01.02.2012
 18.11.2013
+05.06.2019
 19.03.2014
-23.01.2018
-19.04.2004
-14.04.2003
-19.04.2004
-08.06.2015
-18.11.2013
-28.03.2006
-28.03.2006
-28.03.2006
-08.06.2015
-23.09.2012
-23.09.2012
-28.03.2006
-28.03.2006
-28.03.2006
-11.06.2009
 
 Inkrafttreten
 01.01.1996
@@ -2791,37 +3000,37 @@ Inkrafttreten
 01.01.2017
 01.11.2009
 01.01.2010
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2008
 01.01.2005
 01.01.2005
 01.11.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2006
 01.01.2015
+01.01.2020
 01.01.2004
 01.01.2004
 01.01.2006
 01.01.2010
 01.01.2015
+01.01.2020
 01.12.2008
 01.01.2013
 01.07.2014
+01.01.2020
 01.01.2015
-01.12.2018
-01.01.2005
-01.01.2004
-01.01.2005
-01.01.2016
-01.07.2014
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2016
-01.01.2013
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2009
-01.01.2011
 
 Änderung
 Erstfassung
@@ -2835,36 +3044,36 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
 aufgehoben
+Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 
 BAG-Fundstelle
@@ -2879,40 +3088,62 @@ BAG-Fundstelle
 16-048
 09-98
 08-134
+19-071
+19-071
+19-071
+19-071
+19-071
 07-88
 03-115
 03-115
 09-98
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
+19-071
 05-142
 14-81
+19-071
 03-111
 03-112
 05-106
 10-43
 14-80
+19-071
 08-102
 12-47
 14-44
+19-071
 14-81
-18-074
-04-72
-03-121
-04-72
-15-86
-14-44
-08-134
-08-134
-08-134
-15-86
-12-83
-12-83
-08-134
-08-134
-08-134
-09-147 | 10-44
 
-41
+152.01
 Element
+Art. 30
+Art. 30 Abs. 1
+Art. 31
+Art. 31
+Art. 32
+Art. 32
+Art. 33
+Art. 33
+Art. 33 Abs. 1
+Art. 34
+Art. 34 Abs. 1
+Art. 36 Abs. 2
+Titel 2.3
+Art. 38 Abs. 1
+Art. 38 Abs. 3
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 39
+Titel 2.4
+Art. 39a
+Art. 39a Abs. 2
 Art. 39a Abs. 5
 Art. 39a Abs. 6
 Art. 39b
@@ -2926,12 +3157,208 @@ Titel 3.4
 Art. 48a
 Art. 48b
 Art. 48c
+Art. 48d
 Art. 50 Abs. 1, f
 Art. 50 Abs. 1, g
 Art. 50 Abs. 1, h
+Titel T1
+Art. T1-1
+Art. T1-2
 Titel A1
 Art. A1-1
 Art. A1-1 Abs. 1
+
+42
+Beschluss
+05.06.2019
+23.01.2018
+19.04.2004
+05.06.2019
+14.04.2003
+05.06.2019
+19.04.2004
+05.06.2019
+08.06.2015
+05.06.2019
+18.11.2013
+05.06.2019
+28.03.2006
+28.03.2006
+28.03.2006
+08.06.2015
+23.09.2012
+23.09.2012
+28.03.2006
+28.03.2006
+28.03.2006
+11.06.2009
+23.09.2012
+23.09.2012
+28.03.2006
+28.03.2006
+28.03.2006
+01.12.1999
+01.12.1999
+26.03.2002
+08.09.2005
+26.03.2002
+26.03.2002
+26.03.2002
+26.03.2002
+07.03.2019
+11.06.2009
+26.03.2002
+26.03.2002
+05.06.2019
+05.06.2019
+05.06.2019
+12.11.2014
+12.11.2014
+28.10.2015
+
+Inkrafttreten
+01.01.2020
+01.12.2018
+01.01.2005
+01.01.2020
+01.01.2004
+01.01.2020
+01.01.2005
+01.01.2020
+01.01.2016
+01.01.2020
+01.07.2014
+01.01.2020
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2016
+01.01.2013
+01.01.2013
+01.01.2010
+01.01.2010
+01.01.2009
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2001
+01.01.2001
+01.01.2005
+01.01.2007
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2020
+01.01.2011
+01.01.2005
+01.01.2005
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2015
+01.01.2015
+01.01.2016
+
+Änderung
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+19-071
+18-074
+04-72
+19-071
+03-121
+19-071
+04-72
+19-071
+15-86
+19-071
+14-44
+19-071
+08-134
+08-134
+08-134
+15-86
+12-83
+12-83
+08-134
+08-134
+08-134
+09-147 | 10-44
+12-83
+12-83
+08-134
+08-134
+08-134
+00-29
+00-29
+03-115
+06-39
+03-115
+03-115
+03-115
+03-115
+19-049
+09-147 | 10-44
+03-115
+03-115
+19-071
+19-071
+19-071
+14-110
+14-110
+15-88
+
+43
+Element
 Art. A1-1 Abs. 1,
 1., a)
 Art. A1-1 Abs. 1,
@@ -2958,94 +3385,38 @@ Art. A1-1 Abs. 1,
 9., a)
 Art. A1-1 Abs. 1,
 9., a)
+Art. A1-1 Abs. 1,
+9., a)
+Art. A1-1 Abs. 1,
+10., a)
+Art. A1-1 Abs. 1,
+11., a)
+Art. A1-1 Abs. 1,
+12.
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
 
 152.01
 Beschluss
-23.09.2012
-23.09.2012
-28.03.2006
-28.03.2006
-28.03.2006
-01.12.1999
-01.12.1999
-26.03.2002
-08.09.2005
-26.03.2002
-26.03.2002
-26.03.2002
-26.03.2002
-11.06.2009
-26.03.2002
-26.03.2002
-12.11.2014
-12.11.2014
-28.10.2015
 07.11.2012
 
 Inkrafttreten
 01.01.2013
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2001
-01.01.2001
-01.01.2005
-01.01.2007
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2011
-01.01.2005
-01.01.2005
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2013
 
 Änderung
 geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
-12-83
-12-83
-08-134
-08-134
-08-134
-00-29
-00-29
-03-115
-06-39
-03-115
-03-115
-03-115
-03-115
-09-147 | 10-44
-03-115
-03-115
-14-110
-14-110
-15-88
 12-103
 
 08.08.2006
@@ -3144,66 +3515,12 @@ geändert
 
 13-100
 
-152.01
-Element
-Art. A1-1 Abs. 1,
-9., a)
-Art. A1-1 Abs. 1,
-10., a)
-Art. A1-1 Abs. 1,
-11., a)
-Art. A1-1 Abs. 1,
-12.
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-13., a)
-Art. A1-1 Abs. 1,
-14., a)
-Art. A1-1 Abs. 1,
-14., a)
-Art. A1-1 Abs. 1,
-14., a)
-Art. A1-1 Abs. 1,
-15., a)
-Art. A1-1 Abs. 1,
-16., a)
-Art. A1-1 Abs. 1,
-17., a)
-Art. A1-1 Abs. 1,
-18., a)
-Art. A1-1 Abs. 1,
-18., a)
-Art. A1-1 Abs. 1,
-19., a)
-Art. A1-1 Abs. 1,
-21., a)
-Art. A1-1 Abs. 1,
-21., a)
-Art. A1-1 Abs. 1,
-21., a)
-
-42
-Beschluss
 28.10.2015
 
-Inkrafttreten
 01.01.2016
 
-Änderung
 geändert
 
-BAG-Fundstelle
 15-88
 
 17.02.2003
@@ -3278,12 +3595,66 @@ geändert
 
 17-062
 
+152.01
+Element
+Art. A1-1 Abs. 1,
+13., a)
+Art. A1-1 Abs. 1,
+14., a)
+Art. A1-1 Abs. 1,
+14., a)
+Art. A1-1 Abs. 1,
+14., a)
+Art. A1-1 Abs. 1,
+15., a)
+Art. A1-1 Abs. 1,
+16., a)
+Art. A1-1 Abs. 1,
+17., a)
+Art. A1-1 Abs. 1,
+18., a)
+Art. A1-1 Abs. 1,
+18., a)
+Art. A1-1 Abs. 1,
+19., a)
+Art. A1-1 Abs. 1,
+21., a)
+Art. A1-1 Abs. 1,
+21., a)
+Art. A1-1 Abs. 1,
+21., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+24., a)
+Art. A1-1 Abs. 1,
+24., a)
+Art. A1-1 Abs. 1,
+24., a)
+
+44
+Beschluss
 28.11.2018
 
+Inkrafttreten
 01.01.2019
 
+Änderung
 geändert
 
+BAG-Fundstelle
 18-100
 
 19.02.1997
@@ -3382,67 +3753,12 @@ geändert
 
 10-111
 
-43
-Element
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-24., a)
-Art. A1-1 Abs. 1,
-24., a)
-Art. A1-1 Abs. 1,
-26., a)
-Art. A1-1 Abs. 1,
-26., a)
-Art. A1-1 Abs. 1,
-26., a)
-Art. A1-1 Abs. 1,
-26., a)
-Art. A1-1 Abs. 1,
-26., a)
-Titel A2
-Titel A2
-Art. A2-1
-Art. A2-1 Abs. 1,
-1., a)
-Art. A2-1 Abs. 1,
-1., a)
-Art. A2-1 Abs. 1,
-2., a)
-Art. A2-1 Abs. 1,
-2., b)
-Art. A2-1 Abs. 1,
-2., b)
-Art. A2-1 Abs. 1,
-2., b)
-Art. A2-1 Abs. 1,
-2., b)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-
-152.01
-Beschluss
 30.01.2001
 
-Inkrafttreten
 01.10.2001
 
-Änderung
 geändert
 
-BAG-Fundstelle
 01-54
 
 26.11.2003
@@ -3485,6 +3801,14 @@ geändert
 
 17-062
 
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
 08.08.2006
 
 01.01.2007
@@ -3501,12 +3825,75 @@ geändert
 
 13-97
 
-17.02.2003
+06.11.2019
 
-01.05.2003
+01.01.2020
 
 geändert
 
+19-067
+
+45
+Element
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Titel A2
+Titel A2
+Art. A2-1
+Art. A2-1 Abs. 1,
+1., a)
+Art. A2-1 Abs. 1,
+1., a)
+Art. A2-1 Abs. 1,
+2., a)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., b)
+
+152.01
+Beschluss
+17.02.2003
+
+Inkrafttreten
+01.05.2003
+
+Änderung
+geändert
+
+BAG-Fundstelle
 03-32
 
 16.10.2007
@@ -3540,6 +3927,14 @@ geändert
 geändert
 
 15-88
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
 
 28.03.2006
 12.11.2014
@@ -3625,66 +4020,12 @@ geändert
 
 08-59
 
-152.01
-Element
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-
-44
-Beschluss
 05.08.2008
 
-Inkrafttreten
 01.01.2009
 
-Änderung
 geändert
 
-BAG-Fundstelle
 08-105
 
 13.10.2009
@@ -3719,6 +4060,14 @@ geändert
 
 15-88
 
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
 16.10.2007
 
 01.01.2009
@@ -3727,12 +4076,66 @@ geändert
 
 07-139
 
+152.01
+Element
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., b)
+Art. A2-1 Abs. 1,
+5., c)
+
+46
+Beschluss
 29.04.2008
 
+Inkrafttreten
 01.01.2009
 
+Änderung
 geändert
 
+BAG-Fundstelle
 08-59
 
 05.08.2008
@@ -3863,16 +4266,56 @@ geändert
 
 18-100
 
-45
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+47
 Element
-Art. A2-1 Abs. 1,
-5., a)
-Art. A2-1 Abs. 1,
-5., a)
-Art. A2-1 Abs. 1,
-5., b)
-Art. A2-1 Abs. 1,
-5., c)
 Art. A2-1 Abs. 1,
 5., d)
 Art. A2-1 Abs. 1,
@@ -3889,38 +4332,6 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
-08-105
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-05.08.2008
-
-01.01.2009
-
-geändert
-
-08-105
-
-05.08.2008
-
-01.01.2009
-
-geändert
-
-08-105
-
-05.08.2008
-
-01.01.2009
-
-geändert
-
 08-105
 
 06.11.2013
