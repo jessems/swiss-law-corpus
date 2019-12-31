@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111.1"
 title: "Direktionsverordnung über die Fischerei"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/100149/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/100152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19550"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Fischerei (FiDV)
-vom 22.09.1995 (Stand 01.01.2015)
+vom 22.09.1995 (Stand 01.01.2020)
 
 Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes 1) in
 der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises
@@ -27,11 +27,23 @@ Schwand
 Personen, welche ein Angelfischerpatent lösen, wird das Reglement über die
 Fischerei abgegeben. Dieses enthält die zur Ausübung der Angelfischerei notwendigen Bestimmungen der FiDV. *
 
+A1 Anhang 1 *
+Art. A1-1 * Änderung vom 25. Oktober 2019
+1
+Die Änderung vom 25. Oktober 2019 wird in Anwendung von Artikel 5 des Publikationsgesetzes2) in der Bernischen Amtlichen Gesetzessammlung nur in der
+Form eines Verweises veröffentlicht.
+Die Änderung kann bei folgender Stelle bezogen werden:
+Fischereiinspektorat des Kantons Bern
+Schwand
+3110 Münsingen
+
 1)
 
 BSG 103.1
+BSG 103.1
 * Änderungstabellen am Schluss des Erlasses
 95-119
+2)
 
 923.111.1
 
@@ -48,6 +60,9 @@ Beschluss
 14.10.2008
 27.08.2009
 22.10.2014
+25.10.2019
+25.10.2019
+25.10.2019
 
 Inkrafttreten
 01.01.1996
@@ -59,6 +74,9 @@ Inkrafttreten
 01.01.2009
 01.11.2009
 01.01.2015
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -70,6 +88,9 @@ Ingress
 Ingress
 Ingress
 Ingress
+Ingress
+Titel A1
+Art. A1-1
 
 Änderung
 Erstfassung
@@ -81,6 +102,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 95-119
@@ -92,6 +116,9 @@ BAG-Fundstelle
 08-113
 09-94
 14-86 |15-14
+19-082
+19-082
+19-082
 
 3
 
@@ -108,6 +135,9 @@ Ingress
 Ingress
 Ingress
 Ingress
+Ingress
+Titel A1
+Art. A1-1
 
 Beschluss
 22.09.1995
@@ -119,6 +149,9 @@ Beschluss
 14.10.2008
 27.08.2009
 22.10.2014
+25.10.2019
+25.10.2019
+25.10.2019
 
 Inkrafttreten
 01.01.1996
@@ -130,6 +163,9 @@ Inkrafttreten
 01.01.2009
 01.11.2009
 01.01.2015
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -141,6 +177,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 95-119
@@ -152,3 +191,6 @@ BAG-Fundstelle
 08-113
 09-94
 14-86 |15-14
+19-082
+19-082
+19-082
