@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/181992/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/181993/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 über die Arbeitszeit in der kantonalen
 Verwaltung
-vom 29.11.2011 (Stand 01.01.2012)
+vom 29.11.2011 (Stand 01.01.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über das Personal des Staates Wallis vom 19. November 2010;
@@ -141,9 +141,12 @@ Die normale Arbeitszeit beträgt 8 Std. 24 pro Tag (indsutrielle Zeit 8.4
 Std.) beziehungsweise 42 Stunden pro Woche.
 2
 
-3
+Für Angestellte, die das flexible Rentenalter erreicht haben, wird die Wochenarbeitszeit pro rata temporis um eine Stunde herabgesetzt. *
+2bis
 
-Die DPM ist die Bezugsinstanz für die Arbeitszeit.
+Die Dienststelle für Personalmanagement ist die Bezugsinstanz für die
+Arbeitszeit. *
+3
 
 Art. 7
 
@@ -698,37 +701,57 @@ Es hebt alle vorgängigen, ihm widersprechenden Bestimmungen und Entscheide auf,
 Änderungstabelle - Nach Beschluss
 Beschluss
 29.11.2011
+18.12.2019
+18.12.2019
 
 14
 
 Inkrafttreten
 01.01.2012
+01.01.2020
+01.01.2020
 
 Element
 Erlass
+Art. 6 Abs. 2bis
+Art. 6 Abs. 3
 
 Änderung
 Erstfassung
+eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 50/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
 172.211
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 6 Abs. 2bis
+Art. 6 Abs. 3
 
 Beschluss
 29.11.2011
+18.12.2019
+18.12.2019
 
 Inkrafttreten
 01.01.2012
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
+eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 50/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
 15

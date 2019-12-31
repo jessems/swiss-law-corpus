@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/181992/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/181993/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 sur le temps de travail dans l'administration
 cantonale
-du 29.11.2011 (état 01.01.2012)
+du 29.11.2011 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi sur le personnel de l'Etat du Valais du 19 novembre 2010;
@@ -139,9 +139,13 @@ La durée de travail ordinaire est de 8h24 par jour (heures industrielles
 8h40), respectivement 42 heures par semaine.
 2
 
+La durée hebdomadaire du travail est réduite pro rata temporis d’une
+heure pour les collaborateurs qui ont atteint l’âge flexible de la retraite. *
+2bis
+
 3
 
-Le SRH est l’instance de référence en matière de temps de travail.
+Le SRH est l’instance de référence en matière de temps de travail. *
 
 Art. 7
 
@@ -708,26 +712,41 @@ l’administration cantonale du 14 novembre 2001.
 
 Tableau des modifications par date de décision
 Décision
-29.11.2011
 
-14
+Elément
+
+29.11.2011
 
 Entrée en
 vigueur
 01.01.2012
 
-Elément
+18.12.2019
+18.12.2019
+
+01.01.2020
+01.01.2020
+
+Art. 6 al. 2
+Art. 6 al. 3
+
+14
+
+Acte législatif
+bis
 
 Modification
 
 Source publication
 
-Acte législatif
-
 première
 version
+introduit
+modifié
 
 BO/Abl. 50/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
 172.211
 
@@ -744,13 +763,28 @@ Entrée en
 vigueur
 01.01.2012
 
+Art. 6 al. 2
+Art. 6 al. 3
+
+18.12.2019
+18.12.2019
+
+01.01.2020
+01.01.2020
+
+bis
+
 Modification
 
 Source publication
 
 première
 version
+introduit
+modifié
 
 BO/Abl. 50/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
 15
