@@ -3,122 +3,149 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/180996/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/229432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "pdf"
 ---
 
 711.1
 Gesetz
-zur Erhaltung und Förderung der Gesundheit
+zur Erhaltung und Förderung der Gesundheit *
 (Gesundheitsgesetz, GesG)
-vom 30. Mai 20071
+vom 30. Mai 2007 (Stand 1. Januar 2020)
 
-De r Landrat vo n Nid wa lden,
+Der Landrat von Nidwalden,
 gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des
-Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)6, des Bundesgesetzes vom
-28. September 2012 über die Bekämpfung übertragbarer Krankheiten
-des Menschen (Epidemiengesetz, EpG)2, des Bundesgesetzes vom
-15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)3, des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)5, des Bundesgesetzes vom 8. Oktober 2004
-über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)27 sowie des Bundesgesetzes vom 30. September
-2011 über die Forschung am Menschen (Humanforschungsgesetz,
-HFG)28,26
-b e sch li e s st:
-I.
+Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)1), des Bundesgesetzes vom
+18. März 2011 über die Psychologieberufe (Psychologieberufegesetz,
+PsyG)2), des Bundesgesetzes vom 30. September 2016 über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG)3), des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 4), des
+Bundesgesetzes vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG)5), des Bundesgesetzes vom
+8. Oktober 2004 über die Transplantation von Organen, Geweben und
+Zellen
+(Transplantationsgesetz)6),
+des
+Bundesgesetzes
+vom
+19. Juni 2015 über das elektronische Patientendossier (EPDG)7), des
+Bundesgesetzes vom 18. März 2016 über die Registrierung von
+Krebserkrankungen (Krebsregistrierungsgesetz, KRG) 8), des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
+Krankheiten des Menschen (Epidemiengesetz, EpG) 9) und des Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)10),
+beschliesst:
 
-ALLGEMEINE BESTIMMUNGEN
+SR 811.11
+SR 935.81
+3)
+SR 811.21
+4)
+SR 832.10
+5)
+SR 810.30
+6)
+SR 810.21
+7)
+SR 816.1
+8)
+SR 818.33
+9)
+SR 818.101
+10)
+SR 812.21
+1)
+2)
 
-Art. 1
-
-Zweck, Begriff
-
-Das Gesetz bezweckt die Gesundheit der Bevölkerung zu erhalten,
-zu fördern, wiederherzustellen und ihre Gefährdung zu verhindern. Der
-Eigenverantwortung und Wirtschaftlichkeit soll angemessen Rechnung
-getragen werden.
-1
-
-Die Gesundheit ist ein Zustand des vollständigen körperlichen, geistigen und sozialen Wohlergehens und nicht nur das Fehlen von Krankheit oder Gebrechen.
-2
-
-Art. 2
-1
-
-Geltungsbereich
-
-Dieses Gesetz regelt:
-
-Stand: 1. Juli 2016
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 711.1
+1 Allgemeine Bestimmungen
+Art. 1
+
+Zweck, Begriff
+
+Das Gesetz bezweckt die Gesundheit der Bevölkerung zu erhalten, zu
+fördern, wiederherzustellen und ihre Gefährdung zu verhindern. Der
+Eigenverantwortung und Wirtschaftlichkeit soll angemessen Rechnung
+getragen werden.
+1
+
+Die Gesundheit ist ein Zustand des vollständigen körperlichen, geistigen und sozialen Wohlergehens und nicht nur das Fehlen von Krankheit
+oder Gebrechen.
+2
+
+Art. 2
+
+Geltungsbereich
+
+Dieses Gesetz regelt:
 1.
+die Organisation und Zuständigkeit von Kanton und Gemeinden
+im Gesundheitswesen;
 2.
-3.
-4.
-5.
-6.
-7.
-
-Gesundheitsgesetz, GesG)
-
-die Organisation und Zuständigkeit von Kanton und Gemeinden im
-Gesundheitswesen;
 die Berufe im Gesundheitswesen;
+3.
 die Institutionen im Gesundheitswesen;
-die Patientenrechte und –pflichten;
+4.
+die Patientenrechte und -pflichten;
+5.
 die Gesundheitsförderung und Prävention;
+6.
 die Krankheitsbekämpfung;
+7.
 die Kontrolle und das Inverkehrbringen der Heilmittel.
+1
 
 Vorbehalten bleiben die Bestimmungen zum Gesundheitswesen in
 anderen kantonalen Erlassen sowie im interkantonalen, eidgenössischen und internationalen Recht.
 2
 
-II.
-
-ORGANISATION UND ZUSTÄNDIGKEIT
-
-A.
-
-Kanton
-
+2 Organisation und Zuständigkeit
+2.1 Kanton
 Art. 3
 
 Instanzen auf kantonaler Ebene
 
 Die Gesundheitsgesetzgebung wird beim Kanton insbesondere von
 folgenden Instanzen vollzogen:
-1. Regierungsrat;
-2. Direktion;
-3. Amt;
-4. Kantonsärztin oder Kantonsarzt;
-4a.26Kantonszahnärztin oder Kantonszahnarzt;
-5. Kantonsapothekerin oder Kantonsapotheker;
-6. Kantonstierärztin oder Kantonstierarzt;
-7. Kantonschemikerin oder Kantonschemiker;
-8. Fachstelle für Gesundheitsförderung und Prävention;
-9. Ethikkommission.
+1.
+Regierungsrat;
+2.
+Direktion;
+3.
+Amt;
+4.
+Kantonsärztin oder Kantonsarzt;
+4a. * Kantonszahnärztin oder Kantonszahnarzt;
+5.
+Kantonsapothekerin oder Kantonsapotheker;
+1
+
+2
+
+711.1
+6.
+7.
+8.
+9.
 Art. 4
 
+Kantonstierärztin oder Kantonstierarzt;
+Kantonschemikerin oder Kantonschemiker;
+Fachstelle für Gesundheitsförderung und Prävention;
+Ethikkommission.
 Regierungsrat
 
 Das öffentliche Gesundheitswesen steht unter der Aufsicht des Regierungsrates.
+1
+
 Art. 5
 
 Direktion
 
-Die Direktion leitet, koordiniert und überwacht im Rahmen der eidgenössischen und kantonalen Gesetzgebung das öffentliche Gesund1
+Die Direktion leitet, koordiniert und überwacht im Rahmen der eidgenössischen und kantonalen Gesetzgebung das öffentliche Gesundheitswesen. Sie vollzieht internationale und interkantonale Vereinbarungen. *
+1
 
-2
-
-Gesundheitsgesetz, GesG)
-
-711.1
-
-heitswesen. Sie vollzieht internationale und interkantonale Vereinbarungen.26
 Sie ist für alle Massnahmen, Verfügungen und Entscheide auf dem
 Gebiet des Gesundheitswesens zuständig, die nicht ausdrücklich einer
 anderen Instanz übertragen sind.
@@ -141,81 +168,102 @@ Art. 7
 Kantonsärztin oder Kantonsarzt
 
 Die Kantonsärztin oder der Kantonsarzt unterstützt die Direktion in humanmedizinischen Fragen und hat insbesondere:
-1. Massnahmen gegen übertragbare und andere Krankheiten zu ergreifen oder anzuordnen;
-2. die Gesundheitsbehörden der Gemeinden in humanmedizinischen
-Belangen zu unterstützen und zu beraten;
-3. das Amt bei der Überwachung der Berufsausübung zu unterstützen;
-4. Massnahmen zur Sicherung der Gesundheitsförderung und Prävention zu unterstützen;
-5. die Aufgaben im Rahmen des schulärztlichen Dienstes gemäss der
-Volksschulgesetzgebung7 zu erfüllen;
-6. die amtsärztlichen Aufgaben zu Gunsten der Untersuchungs- und
-Gerichtsbehörden zu erfüllen.
-Art. 7a
-Kantonszahnärztin oder Kantonszahnarzt26
-Die Kantonszahnärztin oder der Kantonszahnarzt unterstützt die Direktion in zahnmedizinischen Fragen und hat insbesondere die folgenden
-Aufgaben:
-1. die Aufsicht über die Schulzahnpflege;
-2. die Begutachtung von zahnärztlichen Behandlungsvorschlägen bei
-Bezügerinnen und Bezügern von Ergänzungsleistungen oder wirtschaftlicher Sozialhilfe sowie bei Gefängnisinsassen;
-Stand: 1. Juli 2016
+1.
+Massnahmen gegen übertragbare und andere Krankheiten zu ergreifen oder anzuordnen;
+2.
+die Gesundheitsbehörden der Gemeinden in humanmedizinischen Belangen zu unterstützen und zu beraten;
+3.
+das Amt bei der Überwachung der Berufsausübung zu unterstützen;
+4.
+Massnahmen zur Sicherung der Gesundheitsförderung und Prävention zu unterstützen;
+1
 
 3
 
 711.1
+5.
+
+die Aufgaben im Rahmen des schulärztlichen Dienstes gemäss
+der Volksschulgesetzgebung11) zu erfüllen;
+die amtsärztlichen Aufgaben zu Gunsten der Untersuchungs- und
+Gerichtsbehörden zu erfüllen.
+
+6.
+
+Art. 7a *
+
+Kantonszahnärztin oder Kantonszahnarzt
+
+Die Kantonszahnärztin oder der Kantonszahnarzt unterstützt die Direktion in zahnmedizinischen Fragen und hat insbesondere die folgenden
+Aufgaben:
+1.
+die Aufsicht über die Schulzahnpflege;
+2.
+die Begutachtung von zahnärztlichen Behandlungsvorschlägen
+bei Bezügerinnen und Bezügern von Ergänzungsleistungen oder
+wirtschaftlicher Sozialhilfe sowie bei Gefängnisinsassen;
 3.
-4.
-
-Gesundheitsgesetz, GesG)
-
 die Unterstützung und Beratung der kommunalen Gesundheitsbehörden in zahnmedizinischen Belangen;
+4.
 die Unterstützung des Amtes bei der Überwachung der Berufsausübung.
+1
 
 Art. 8
 
 Kantonsapothekerin oder Kantonsapotheker
 
 Die Kantonsapothekerin oder der Kantonsapotheker unterstützt die Direktion in pharmazeutischen Fragen und ist insbesondere zuständig für:
-1. die Heilmittelkontrolle mittels Betriebsinspektionen sowie Überwachung von Verkehr und Abgabe von Heilmitteln;
-2. die Überprüfung der Berufsausübungen im Zusammenhang mit
+1.
+die Heilmittelkontrolle mittels Betriebsinspektionen sowie Überwachung von Verkehr und Abgabe von Heilmitteln;
+2.
+die Überprüfung der Berufsausübungen im Zusammenhang mit
 Heilmitteln.
+1
+
 Art. 9
 
 Kantonstierärztin oder Kantonstierarzt
 
 Die Kantonstierärztin oder der Kantonstierarzt unterstützt die Direktion
 in veterinärmedizinischen Fragen und ist insbesondere zuständig für:
-1. die Aufsicht, Kontrolle und den Vollzug der Heilmittelgesetzgebung
-für den Tierarzneimittelbereich;
-2. die Erteilung der Berufsausübungsbewilligung der Veterinärmedizinerinnen und Veterinärmediziner und anderer Berufe zur Gesundheitspflege am Tier.
+1.
+die Aufsicht, Kontrolle und den Vollzug der Heilmittelgesetzgebung für den Tierarzneimittelbereich;
+2.
+die Erteilung der Berufsausübungsbewilligung der Veterinärmedizinerinnen und Veterinärmediziner und anderer Berufe zur Gesundheitspflege am Tier.
+1
+
+11)
+
+4
+
+NG 312.1, 312.11
+
+711.1
 Art. 10
 
 Kantonschemikerin oder Kantonschemiker
 
 Die Kantonschemikerin oder der Kantonschemiker unterstützt die Direktion insbesondere in Fragen betreffend Lebensmittel, Gebrauchsgegenstände und gefährliche Stoffe und nimmt die Aufgaben gemäss der
 kantonalen und eidgenössischen Gesetzgebung wahr.
-Art. 10a
-
-Ethikkommission26
-
-Die Direktion ernennt gestützt auf Art. 54 HFG28 eine Ethikkommission.
 1
 
-Der Regierungsrat kann den Beitritt zu einer überregionalen Ethikkommission beschliessen. Dabei nimmt die Direktion die dem Kanton
-zugewiesenen Aufgaben wahr.
+Art. 10a *
+
+Ethikkommission
+
+Die Direktion ernennt gestützt auf Art. 54 HFG12) eine Ethikkommission.
+1
+
+Der Regierungsrat kann den Beitritt zu einer überregionalen Ethikkommission beschliessen. Dabei nimmt die Direktion die dem Kanton zugewiesenen Aufgaben wahr.
 2
-
-4
-
-Gesundheitsgesetz, GesG)
 
 Art. 11
 
-711.1
-
 Koordinierter Sanitätsdienst
 
-Der Kanton sorgt für die medizinische Versorgung, die psychologische Betreuung und die sanitätsdienstliche Rettung bei Katastrophen
-oder in ausserordentlichen Lagen (koordinierter Sanitätsdienst).
+Der Kanton sorgt für die medizinische Versorgung, die psychologische
+Betreuung und die sanitätsdienstliche Rettung bei Katastrophen oder in
+ausserordentlichen Lagen (koordinierter Sanitätsdienst).
 1
 
 Die Direktion ist für Aufbau, Führung und Organisation des koordinierten Sanitätsdienstes sowie Unterhalt der benötigten Mittel zuständig.
@@ -228,12 +276,11 @@ Rettungsdienste
 
 Der Kanton sorgt für Rettungsdienste.
 
-Er stellt den Betrieb einer Sanitätsnotrufzentrale sowie die Notfallund Krankentransporte sicher.
+Er stellt den Betrieb einer Sanitätsnotrufzentrale sowie die Notfall- und
+Krankentransporte sicher.
 2
 
-Art. 12a
-
-26
+Art. 12a *
 
 Gemeinwirtschaftliche Leistungen
 1. Organisationen der Krankenpflege und
@@ -246,46 +293,97 @@ Hause auf dem gesamten Kantonsgebiet.
 
 Er kann gestützt auf eine Leistungsvereinbarung mit einer oder mehreren Organisationen der Krankenpflege und Hilfe zu Hause Kosten für
 gemeinwirtschaftliche Leistungen übernehmen, insbesondere für:
-1. den Zusatzweg bei Pflege von Personen in abgelegenen Gebieten
-durch Organisationen mit einer Behandlungspflicht;
-2. die Bereitstellung eines 24-Stundendienstes;
-3. die Gewährleistung eines Notfalldienstes;
-4. Sicherstellung der Ausbildung.
+1.
+den Zusatzweg bei Pflege von Personen in abgelegenen Gebieten durch Organisationen mit einer Behandlungspflicht;
+2.
+die Bereitstellung eines 24-Stundendienstes;
 2
 
-Der Regierungsrat schliesst unter dem Vorbehalt der vom Landrat
-bewilligten Kredite die Leistungsvereinbarung ab.
-3
+12)
 
-Die Kosten für anerkannte Pflegeleistungen, die von Organisationen
-der Krankenpflege und Hilfe zu Hause erbracht werden und nicht in
-Zusammenhang mit der Erfüllung des Grundversorgungsauftrages stehen, sind durch die Pflegetaxe gemäss Art. 28f des kantonalen Krankenversicherungsgesetzes20 gedeckt.
-4
-
-Stand: 1. Juli 2016
+SR 810.30
 
 5
 
 711.1
-Art. 12b
+3.
+4.
 
-Gesundheitsgesetz, GesG)
+die Gewährleistung eines Notfalldienstes;
+Sicherstellung der Ausbildung.
 
-2. psychiatrische Versorgung26
+Der Regierungsrat schliesst unter dem Vorbehalt der vom Landrat bewilligten Kredite die Leistungsvereinbarung ab.
+3
+
+Die Kosten für anerkannte Pflegeleistungen, die von Organisationen
+der Krankenpflege und Hilfe zu Hause erbracht werden und nicht in Zusammenhang mit der Erfüllung des Grundversorgungsauftrages stehen,
+sind durch die Pflegetaxe gemäss Art. 28f des kantonalen Krankenversicherungsgesetzes13) gedeckt.
+4
+
+Art. 12b *
+
+2. psychiatrische Versorgung
 
 Der Kanton kann zur Sicherstellung der psychiatrischen Versorgung
 gestützt auf eine Leistungsvereinbarung Kosten für gemeinwirtschaftliche Leistungen übernehmen.
 1
 
-Der Regierungsrat schliesst unter dem Vorbehalt der vom Landrat
-bewilligten Kredite die Leistungsvereinbarung ab. Der Landrat ist dabei
+Der Regierungsrat schliesst unter dem Vorbehalt der vom Landrat bewilligten Kredite die Leistungsvereinbarung ab. Der Landrat ist dabei
 nicht an die verfassungsmässige Finanzkompetenz gebunden.
 2
 
-B.
+Art. 12c *
 
-Gemeinden
+Kantonale Massnahmen
+1. Sicherstellung der medizinischen Grundversorgung
 
+Der Kanton kann den Aufbau und Betrieb ambulanter medizinischer
+Einrichtungen mit Beiträgen oder anderen geeigneten Massnahmen unterstützen, wenn die ambulante medizinische Grundversorgung der Bevölkerung nicht hinreichend gewährleistet ist.
+1
+
+Der Regierungsrat entscheidet im Rahmen der bewilligten Kredite über
+die Unterstützung; er kann mit Dritten Leistungsvereinbarungen abschliessen.
+2
+
+Art. 12d *
+
+2. Kostendämpfungsmassnahmen
+
+Der Kanton kann befristet Projekte unterstützen, wenn sie:
+1.
+Massnahmen vorsehen, die voraussichtlich geeignet sind, kostendämpfend oder kostensenkend auf die Gesundheitskosten einzuwirken; und
+2.
+sachlich hinreichend umschrieben sowie begründet sind.
+1
+
+Die Projekte sind mit einem Bericht abzuschliessen, der insbesondere
+die Wirkung der Massnahmen aufzeigt.
+2
+
+13)
+
+6
+
+NG 742.1
+
+711.1
+Der Regierungsrat entscheidet im Rahmen der bewilligten Kredite über
+die befristete Unterstützung von Projekten; er kann mit Dritten Leistungsvereinbarungen abschliessen.
+3
+
+Art. 12e *
+
+3. Pflege von Angehörigen zu Hause
+
+Der Kanton kann für die Pflege von Angehörigen zu Hause Entlastungsangebote sowie Informations- und Anlaufstellen mit Beiträgen oder
+anderen geeigneten Massnahmen unterstützen.
+1
+
+Der Regierungsrat entscheidet im Rahmen der bewilligten Kredite über
+die Unterstützung; er kann mit Dritten Leistungsvereinbarungen abschliessen.
+2
+
+2.2 Gemeinden
 Art. 13
 1
 
@@ -294,8 +392,7 @@ Politische Gemeinden
 
 Der Gemeinderat ist die örtliche Gesundheitsbehörde.
 
-Er hat die Anordnungen der kantonalen Gesundheitsbehörden zu
-vollziehen. Er kann hierfür die Polizeiorgane beiziehen.
+Er hat die Anordnungen der kantonalen Gesundheitsbehörden zu vollziehen. Er kann hierfür die Polizeiorgane beiziehen.
 2
 
 Art. 14
@@ -303,37 +400,42 @@ Art. 14
 2. Aufgaben
 
 Die politischen Gemeinden haben insbesondere folgende Aufgaben:
-1. Schutz der Wohnbevölkerung vor Gesundheitsgefährdungen;
-2. Anordnung von Massnahmen gegen gesundheitsschädliche Immissionen;
-3. Ausführung von Massnahmen gegen übertragbare Krankheiten,
+1.
+Schutz der Wohnbevölkerung vor Gesundheitsgefährdungen;
+2.
+Anordnung von Massnahmen gegen gesundheitsschädliche Immissionen;
+3.
+Ausführung von Massnahmen gegen übertragbare Krankheiten,
 einschliesslich Tierseuchen;
-4. Durchführung von Massnahmen und Projekten im Bereich Gesundheitsförderung und Prävention;
-5. Sicherstellung der bedarfsgerechten Pflegeversorgung aufgrund
-der kantonalen Pflegeheimplanung gemäss Art. 39 KVG5;
-6.19 Gewährleistung der spitalexternen Gesundheitspflege und der Hilfe
-zu Hause;
-7. Sicherstellung der Bestattungen.
+4.
+Durchführung von Massnahmen und Projekten im Bereich Gesundheitsförderung und Prävention;
+5.
+Sicherstellung der bedarfsgerechten Pflegeversorgung aufgrund
+der kantonalen Pflegeheimplanung gemäss Art. 39 KVG14);
+6. * Gewährleistung der spitalexternen Gesundheitspflege und der
+Hilfe zu Hause;
+7.
+Sicherstellung der Bestattungen.
+1
+
+14)
+
+SR 832.10
+
+7
+
+711.1
 Art. 15
 
 Schulgemeinden
 
-Die Schulgemeinden sind zuständig für den schulärztlichen und
-schulzahnärztlichen Dienst gemäss der Volksschulgesetzgebung7.
+Die Schulgemeinden sind zuständig für den schulärztlichen und schulzahnärztlichen Dienst gemäss der Volksschulgesetzgebung15).
 1
 
 Sie führen Projekte durch und setzen Massnahmen im Bereich Gesundheitsförderung und Prävention um.
 2
 
-6
-
-Gesundheitsgesetz, GesG)
-
-C.
-
-711.1
-
-Dritte
-
+2.3 Dritte
 Art. 16
 
 Aufgabenübertragung an Dritte
@@ -341,58 +443,62 @@ Aufgabenübertragung an Dritte
 Regierungsrat und der administrative Rat können Vollzugsaufgaben
 unter Vorbehalt der Verfügungsgewalt in Form von Leistungsaufträgen
 an Dritte übertragen.
-III.
+1
 
-BERUFE IM GESUNDHEITSWESEN
-
-A.
-
-Gemeinsame Bestimmungen
-
+3 Berufe im Gesundheitswesen
+3.1 Gemeinsame Bestimmungen
 Art. 17
 
 Gesundheitsfachpersonen
 
 Gesundheitsfachpersonen im Sinne dieses Gesetzes sind Personen,
 die einen bewilligungspflichtigen Beruf ausüben.
+1
+
 Art. 18
 
 Bewilligungspflicht
 
-Eine Bewilligung benötigt, wer in eigener fachlicher Verantwortung und
-gewerbsmässig:
-1. Krankheiten, Verletzungen oder sonstige Störungen der physischen
-und psychischen Gesundheit von Menschen und Tieren nach den
-Erkenntnissen der anerkannten Wissenschaften oder im Rahmen
-der wissenschaftlichen Forschung feststellt und behandelt;
-2. Gelenkmanipulationen mit Impulsen vornimmt oder kranke, verletzte oder sonst gesundheitlich beeinträchtigte Menschen mit instrumentellen Eingriffen behandelt, welche die Haut verletzen;
-3. die Geburtshilfe ausübt;
-4. komplementärmedizinische Tätigkeiten ausübt;
-5. Arzneimittel anwendet, abgibt und herstellt; davon ausgenommen
+Eine Bewilligung benötigt, wer privatwirtschaftlich in eigener fachlicher
+Verantwortung: *
+1.
+Krankheiten, Verletzungen oder sonstige Störungen der physischen und psychischen Gesundheit von Menschen und Tieren
+nach den Erkenntnissen der anerkannten Wissenschaften oder
+im Rahmen der wissenschaftlichen Forschung feststellt und behandelt;
+2.
+Gelenkmanipulationen mit Impulsen vornimmt oder kranke, verletzte oder sonst gesundheitlich beeinträchtigte Menschen mit instrumentellen Eingriffen behandelt, welche die Haut verletzen;
+3.
+die Geburtshilfe ausübt;
+4.
+komplementärmedizinische Tätigkeiten ausübt;
+5.
+Arzneimittel anwendet, abgibt und herstellt; davon ausgenommen
 ist die Anwendung nicht verschreibungspflichtiger Arzneimittel.
-Art. 19
-
-Ausnahmen von der Bewilligungspflicht
-1. unselbständige Tätigkeit
-
-Fachlich ausgebildete Personen bedürfen keiner Berufsausübungsbewilligung, wenn sie unselbständig tätig sind und:
-1.26 die Anforderungen an eine Berufsausübungsbewilligung noch nicht
-erfüllen und unter der Verantwortung und Aufsicht einer Fachperson mit der entsprechenden Bewilligung stehen (Fachassistenz);
-oder
 1
 
-Stand: 1. Juli 2016
+15)
 
-7
+8
+
+NG 312.1, 312.11
 
 711.1
+Art. 19 *
+
+Ausnahmen von der Bewilligungspflicht
+1. Fachassistenz
+
+Fachlich ausgebildete Personen bedürfen keiner Berufsausübungsbewilligung, wenn:
+1.
+sie unselbständig tätig sind;
 2.
+die Anforderungen an eine Berufsausübungsbewilligung noch
+nicht erfüllen; und
+3.
+unter der Verantwortung und Aufsicht einer Gesundheitsfachperson mit der entsprechenden Bewilligung stehen.
+1
 
-Gesundheitsgesetz, GesG)
-
-in eigener fachlicher Verantwortung in einer Institution des Gesundheitswesens gemäss Art. 38 Abs. 1 Ziff. 1-3 tätig sind.
-
-Die Fachperson hat dem Amt den Einsatz einer Fachassistenz gemäss Abs. 1 Ziff. 1 binnen 20 Tagen nach Beginn des Arbeitsverhältnisses zu melden.26
+Die Gesundheitsfachperson hat dem Amt den Einsatz der Fachassistenz binnen 20 Tagen nach Beginn des Arbeitsverhältnisses zu melden.
 2
 
 Art. 20
@@ -400,25 +506,62 @@ Art. 20
 2. bei Zulassung in anderem Kanton
 
 Gesundheitsfachpersonen, die zur Berufsausübung in anderen Kantonen zugelassen sind, benötigen keine Bewilligung:
-1. wenn sie von der behandelnden Fachperson im Kanton Nidwalden
-in Einzelfällen zugezogen werden;
-2. für die berufliche Besuchstätigkeit von ihrem Wohnort aus;
-3. wenn sie im Rahmen von Art. 35 MedBG6 einen universitären Medizinalberuf selbstständig ausüben.
+1.
+wenn sie von der behandelnden Fachperson im Kanton Nidwalden in Einzelfällen zugezogen werden;
+2.
+für die berufliche Besuchstätigkeit von ihrem Wohnort aus;
+3. * wenn sie privatwirtschaftlich in eigener fachlicher Verantwortung
+eine der folgenden Tätigkeiten ausüben:
+a)
+einen universitären Medizinalberuf im Rahmen von Art. 35
+Abs. 2 MedBG16);
+b)
+den Beruf der Psychotherapeutin oder des Psychotherapeuten im Rahmen von Art. 23 Abs. 1 PsyG17); oder
+c)
+einen Gesundheitsfachberuf im Rahmen von Art. 15 Abs. 2
+GesBG18).
+1
+
 Art. 21
 
 Bewilligungspflichtige Berufe
 
-Unter die Bewilligungspflicht fallen namentlich folgende Berufe:
-1. Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen
-und Chiropraktoren, Apothekerinnen und Apotheker, Tierärztinnen und
-Tierärzte sowie weitere universitäre Medizinalberufe;
-2. die Leistungserbringer gemäss KVG5;
-3. die vom Regierungsrat durch Verordnung bezeichneten Berufe mit
-besonderem Gefährdungspotential.
+Unter die Bewilligungspflicht fallen namentlich folgende Berufe: *
+1.
+die universitären Medizinalberufe gemäss MedBG19);
+2.
+die Psychotherapeutinnen und Psychotherapeuten gemäss
+PsyG20);
+3.
+die Gesundheitsfachberufe gemäss GesBG21);
+4.
+weitere Leistungserbringer gemäss KVG22);
 1
 
-Der Regierungsrat regelt durch Verordnung die fachlichen Voraussetzungen für die Erteilung der Berufsausübungsbewilligung und die
-Berufsausübung.
+SR 811.11
+SR 935.81
+18)
+SR 811.21
+19)
+SR 811.11
+20)
+SR 935.81
+21)
+SR 811.21
+22)
+SR 832.10
+16)
+17)
+
+9
+
+711.1
+5.
+
+die vom Regierungsrat durch Verordnung bezeichneten Berufe
+mit besonderem Gefährdungspotential.
+
+Der Regierungsrat regelt durch Verordnung die fachlichen Voraussetzungen für die Erteilung der Berufsausübungsbewilligung und die Berufsausübung.
 2
 
 Art. 22
@@ -434,83 +577,96 @@ mit genügender Ausbildung bewilligen.
 
 Der Regierungsrat regelt die Anforderungen an die Ausbildung.
 
-Wird die Stellvertretung durch eine Person wahrgenommen, die bereits zur Berufsausübung oder zur Stellvertretung in diesem Beruf zugelassen ist, genügt die Meldung an die Bewilligungsinstanz.
+Wird die Stellvertretung durch eine Person wahrgenommen, die bereits
+zur Berufsausübung oder zur Stellvertretung in diesem Beruf zugelassen ist, genügt die Meldung an die Bewilligungsinstanz.
 3
 
-8
-
-Gesundheitsgesetz, GesG)
-
 Art. 23
-
-711.1
 
 Meldepflichtige Tätigkeiten
 
 Der Regierungsrat kann nicht bewilligungspflichtige Tätigkeiten beziehungsweise Berufe:
-1. einer Meldepflicht unterstellen;
-2. verbieten, wenn diese eine Gefährdung von Leib und Leben zur
+1.
+einer Meldepflicht unterstellen;
+2.
+verbieten, wenn diese eine Gefährdung von Leib und Leben zur
 Folge haben.
+1
+
 Art. 24
 
 Bewilligungsvoraussetzungen
 
 Die Bewilligung wird erteilt, sofern die Bewerberin oder der Bewerber:
-1. die erforderlichen beruflichen Fähigkeiten ausweist;
-2. vertrauenswürdig ist;
-3. physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
-4. die geeigneten Räume und Einrichtungen zur Ausübung der Tätigkeit nachweist;
-5. eine Berufshaftpflichtversicherung nach Massgabe der Art und des
-Umfangs der Risiken abgeschlossen hat.
+1.
+die erforderlichen beruflichen Fähigkeiten ausweist;
+2.
+vertrauenswürdig ist;
+3.
+physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
+4.
+die geeigneten Räume und Einrichtungen zur Ausübung der Tätigkeit nachweist;
+5.
+eine Berufshaftpflichtversicherung nach Massgabe der Art und
+des Umfangs der Risiken abgeschlossen hat.
+1
+
 Art. 25
 
 Einschränkung der Bewilligung
 
 Die Bewilligung zur Berufsausübung kann mit bestimmten Einschränkungen fachlicher, zeitlicher und räumlicher Art oder mit Auflagen verbunden werden, soweit dies zur Sicherung einer qualitativ hochstehenden und zuverlässigen medizinischen Versorgung erforderlich ist.
+1
+
+10
+
+711.1
 Art. 26
 
 Verweis, Entzug der Bewilligung
 
 Die Bewilligung ist zu entziehen, wenn:
-1. ihre Voraussetzungen nicht mehr erfüllt sind;
-2. nachträglich Tatsachen bekannt werden, die eine Verweigerung
+1.
+ihre Voraussetzungen nicht mehr erfüllt sind;
+2.
+nachträglich Tatsachen bekannt werden, die eine Verweigerung
 der Bewilligung zur Folge gehabt hätten;
-3. die Inhaberin oder der Inhaber die Berufspflicht schwerwiegend
+3.
+die Inhaberin oder der Inhaber die Berufspflicht schwerwiegend
 verletzt und dabei Patientinnen oder Patienten gefährdet hat;
-4. wiederholte oder schwerwiegende Verstösse gegen dieses Gesetz
-oder die darauf stützenden Erlasse sowie gegen die in der Bewilligung enthaltenen Bedingungen und Auflagen vorkommen;
-5. eine missbräuchliche Ausnützung der beruflichen Stellung vorliegt.
+4.
+wiederholte oder schwerwiegende Verstösse gegen dieses Gesetz oder die darauf stützenden Erlasse sowie gegen die in der
+Bewilligung enthaltenen Bedingungen und Auflagen vorkommen;
+5.
+eine missbräuchliche Ausnützung der beruflichen Stellung vorliegt.
 1
 
-Der Entzug kann für die Berufsausübung ganz oder teilweise sowie
-auf bestimmte oder unbestimmte Zeit erfolgen.
+Der Entzug kann für die Berufsausübung ganz oder teilweise sowie auf
+bestimmte oder unbestimmte Zeit erfolgen.
 2
 
-Stand: 1. Juli 2016
-
-9
-
-711.1
-
-Gesundheitsgesetz, GesG)
-
-Bei den Tatbeständen gemäss Abs. 1 Ziff. 3-5 kann in leichten Fällen
+Bei den Tatbeständen gemäss Abs. 1 Ziff. 3–5 kann in leichten Fällen
 ein schriftlicher Verweis erteilt werden.
-4 Die Disziplinarmassnahmen für Medizinalpersonen richten sich nach
-Art. 43 MedBG6.26
 3
+
+Die Disziplinarmassnahmen für die bundesrechtlich geregelten Berufsgruppen gemäss Art. 43 MedBG23), Art. 30 PsyG24) und Art. 19 GesBG25)
+bleiben vorbehalten. *
+4
 
 Art. 27
 
 Erlöschen der Bewilligung, Unterbrechung
 
 Die Bewilligung erlischt:
-1. mit dem Tod;
-2.26 mit der Vollendung des 70. Altersjahres; die Bewilligung kann auf
+1.
+mit dem Tod;
+2. * mit der Vollendung des 70. Altersjahres; die Bewilligung kann auf
 Gesuch hin um jeweils zwei Jahre verlängert werden, sofern die
 Voraussetzungen für deren Erteilung gegeben sind;
-3. bei schriftlicher Verzichtserklärung gegenüber der Bewilligungsinstanz;
-4. aufgrund eines rechtskräftig verfügten Entzugs.
+3.
+bei schriftlicher Verzichtserklärung gegenüber der Bewilligungsinstanz;
+4.
+aufgrund eines rechtskräftig verfügten Entzugs.
 1
 
 Gesundheitsfachpersonen haben der Bewilligungsinstanz das vorübergehende Einstellen sowie die Wiederaufnahme der Tätigkeit mitzuteilen.
@@ -521,17 +677,26 @@ Art. 28
 Veröffentlichung
 
 Erteilung und Entzug der Bewilligung werden durch die Bewilligungsinstanz im Amtsblatt veröffentlicht.
+1
+
+SR 811.11
+SR 935.81
+25)
+SR 811.21
+23)
+24)
+
+11
+
+711.1
 Art. 29
 
 Aufsicht
 
-Die Bewilligungsinstanz hat die Aufsicht über die bewilligungspflichtigen
-Tätigkeiten. Sie führt die nötigen Kontrollen durch und trifft die notwendigen Massnahmen. Dazu ist ihr der Zugang zu den Räumlichkeiten,
-Einrichtungen und Aufzeichnungen zu gewähren.
-B.
+Die Bewilligungsinstanz hat die Aufsicht über die bewilligungspflichtigen Tätigkeiten. Sie führt die nötigen Kontrollen durch und trifft die notwendigen Massnahmen. Dazu ist ihr der Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren.
+1
 
-Rechte und Pflichten bei der Berufsausübung
-
+3.2 Rechte und Pflichten bei der Berufsausübung
 Art. 30
 
 Persönliche Berufsausübung, Sorgfaltspflicht
@@ -545,17 +710,12 @@ an die Grenzen der Kompetenzen, die sie im Rahmen ihrer Ausbildung
 sowie Weiter- und Fortbildung erworben haben.
 2
 
-10
-
-Gesundheitsgesetz, GesG)
-
 Art. 31
-
-711.1
 
 Vertragsfreiheit
 
-Den Gesundheitsfachpersonen steht es frei, eine Patientin oder einen Patienten zu behandeln.
+Den Gesundheitsfachpersonen steht es frei, eine Patientin oder einen
+Patienten zu behandeln.
 1
 
 2
@@ -564,16 +724,14 @@ Vorbehalten bleibt die Beistandspflicht gemäss Art. 36.
 
 Art. 32
 
-26
-
-Meldepflicht, Melderecht
+Meldepflicht, Melderecht *
 
 Gesundheitsfachpersonen haben aussergewöhnliche Todesfälle unverzüglich der Kantonspolizei zu melden.
 1
 
 Sie sind berechtigt, Wahrnehmungen, die auf ein Verbrechen gegen
 Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit
-schliessen lassen, der Kantonspolizei zu melden.26
+schliessen lassen, der Kantonspolizei zu melden. *
 2
 
 Art. 33
@@ -591,111 +749,118 @@ Art. 34
 
 Werbung
 
-Gesundheitsfachpersonen dürfen in der Öffentlichkeit über ihre
-Dienstleistungen informieren.
+Gesundheitsfachpersonen dürfen in der Öffentlichkeit über ihre Dienstleistungen informieren.
 1
 
-Verboten sind aufdringliche und irreführende Werbung sowie das
-Verwenden falscher oder irreführender Bezeichnungen.
+Verboten sind aufdringliche und irreführende Werbung sowie das Verwenden falscher oder irreführender Bezeichnungen.
 2
 
-C.
+12
 
-Besondere Bestimmungen für universitäre Medizinalberufe
-
+711.1
+3.3 Besondere Bestimmungen für universitäre Medizinalberufe
 Art. 35
 
 Meldepflicht
 
 Personen, die einen universitären Medizinalberuf ausüben, haben ansteckende Krankheiten und aussergewöhnliche Vorkommnisse betreffend die Gesundheit unverzüglich der Kantonsärztin oder dem Kantonsarzt beziehungsweise der Kantonstierärztin oder dem Kantonstierarzt zu
 melden.
+1
+
 Art. 36
 
 Beistandspflicht
 
 Personen, die einen universitären Medizinalberuf ausüben, sind verpflichtet, bei ernster und unmittelbarer Gefährdung von Personen Beistand zu leisten.
+1
 
-Stand: 1. Juli 2016
+Art. 37 *
 
-11
-
-711.1
-
-Gesundheitsgesetz, GesG)
-
-Notfalldienst26
+Notfalldienst
 1. Pflicht
-1 Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und
+
+Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und
 Tierärzte sowie Apothekerinnen und Apotheker mit einer Berufsausübungsbewilligung sind verpflichtet, sich persönlich an einem Notfalldienst zu beteiligen.
-2 Bei Vorliegen wichtiger Gründe kann der Berufsverband pflichtige Personen auf Gesuch hin von der Notfalldienstpflicht befreien oder davon
+1
+
+Bei Vorliegen wichtiger Gründe kann der Berufsverband pflichtige Personen auf Gesuch hin von der Notfalldienstpflicht befreien oder davon
 ausschliessen.
-3 Von der Notfalldienstpflicht befreite oder ausgeschlossene Personen
+2
+
+Von der Notfalldienstpflicht befreite oder ausgeschlossene Personen
 sind dieser zu unterstellen, wenn der Befreiungs- oder Ausschlussgrund
 weggefallen ist.
-4 Von der Notfalldienstpflicht befreite Personen können dieser wieder
-unterstellt werden, wenn dies zur Sicherstellung des Notfalldienstes
-notwendig ist.
-Art. 37
+3
 
-Art. 37a
+Von der Notfalldienstpflicht befreite Personen können dieser wieder
+unterstellt werden, wenn dies zur Sicherstellung des Notfalldienstes notwendig ist.
+4
+
+Art. 37a *
+
 2. Ersatzabgabe
-1 Pflichtige Personen, die keinen Notfalldienst leisten, haben dem Berufsverband eine Ersatzabgabe zu entrichten.
-2 Die Ersatzabgabe beträgt Fr. 500.- je Notfalldienst, höchstens jedoch
-Fr. 15‘000.- je Jahr.
-3 Sie wird verwendet für:
-1. die Organisation und Sicherstellung des Notfalldienstes des jeweiligen Berufsverbandes; und
-2. die Qualitätssicherung und –förderung des Notfalldienstes.
-Art. 37b
+
+Pflichtige Personen, die keinen Notfalldienst leisten, haben dem
+Berufsverband eine Ersatzabgabe zu entrichten.
+1
+
+Die Ersatzabgabe beträgt Fr. 500.– je Notfalldienst, höchstens jedoch
+Fr. 15'000.– je Jahr.
+2
+
+Sie wird verwendet für:
+1.
+die Organisation und Sicherstellung des Notfalldienstes des jeweiligen Berufsverbandes; und
+3
+
+13
+
+711.1
+2.
+
+die Qualitätssicherung und -förderung des Notfalldienstes.
+
+Art. 37b *
+
 3. Organisation
-1 Der Notfalldienst ist durch die Berufsverbände sicherzustellen. Sie erlassen ein Reglement.
-2 Die Mitwirkung am Notfalldienst ist auch für Nichtmitglieder verbindlich.
-3 Das Amt ist über die Organisation des Notfalldienstes zu informieren;
+
+Der Notfalldienst ist durch die Berufsverbände sicherzustellen. Sie erlassen ein Reglement.
+1
+
+2
+
+Die Mitwirkung am Notfalldienst ist auch für Nichtmitglieder verbindlich.
+
+Das Amt ist über die Organisation des Notfalldienstes zu informieren;
 dieses regelt die Organisation des Notfalldienstes unter Kostenfolge zu
 Lasten des Berufsverbandes, wenn dieser den Notfalldienst nicht sicherstellt.
+3
+
 Das Amt übt die Aufsicht über den Notfalldienst aus und entscheidet
 über Streitigkeiten im Zusammenhang mit diesem.
 4
 
-12
-
-Gesundheitsgesetz, GesG)
-
-IV.
-
-INSTITUTIONEN IM GESUNDHEITSWESEN
-
-A.22
-
-Betriebsbewilligung
-
-Art. 38
-
-22
-
-711.1
+4 Institutionen im Gesundheitswesen
+4.1 Betriebsbewilligung *
+Art. 38 *
 
 Bewilligungspflicht
 
 Eine Betriebsbewilligung benötigen:
-1. Spitäler;
-2. Pflegeheime und Pflegeabteilungen;
-3.26 Organisationen und Einrichtungen gemäss KVG5, insbesondere:
-a) Organisationen der Krankenpflege und Hilfe zu Hause (Spitex);
-b) Organisationen der Ergotherapie;
-c) Organisationen der Physiotherapie;
-d) Organisationen der Ernährungsberatung;
-e) Laboratorien;
-f)
-Abgabestellen für Mittel und Gegenstände;
-g) Geburtshäuser;
-h) Transport- und Rettungsunternehmen;
-i)
-Heilbäder;
-4. öffentliche Apotheken, Spitalapotheken, Heimapotheken sowie im
+1.
+Spitäler;
+2. * Pflegeheime;
+3. * die weiteren Organisationen und Einrichtungen gemäss Art. 35
+KVG26);
+4.
+öffentliche Apotheken, Spitalapotheken, Heimapotheken sowie im
 Versandhandel von Heilmitteln tätige Unternehmen;
-5. Drogerien;
-6. Detailhandelsgeschäfte, wenn sie Arzneimittel abgeben;
-7. Betriebe, welche Blut oder Blutprodukte nur lagern.
+5.
+Drogerien;
+6.
+Detailhandelsgeschäfte, wenn sie Arzneimittel abgeben;
+7.
+Betriebe, welche Blut oder Blutprodukte nur lagern.
 1
 
 Vorbehalten bleiben Betriebsbewilligungen für Privatapotheken gemäss Art. 84 sowie aufgrund der Spezialgesetzgebung.
@@ -705,32 +870,32 @@ Art. 39
 
 Aufsicht
 
-Die Bewilligungsinstanz hat die Aufsicht über die bewilligungspflichtigen
-Betriebe. Sie führt die nötigen Kontrollen durch und trifft die notwendigen Massnahmen. Dazu ist ihr der Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren.
+Die Bewilligungsinstanz hat die Aufsicht über die bewilligungspflichtigen Betriebe. Sie führt die nötigen Kontrollen durch und trifft die notwendigen Massnahmen. Dazu ist ihr der Zugang zu den Räumlichkeiten,
+Einrichtungen und Aufzeichnungen zu gewähren.
+1
+
+26)
+
+SR 832.10
+
+14
+
+711.1
 Art. 40
 
 Bewilligungsvoraussetzungen
 
 Die Bewilligung wird erteilt, wenn:
-1. eine oder mehrere verantwortliche Personen bezeichnet werden,
+1.
+eine oder mehrere verantwortliche Personen bezeichnet werden,
 welche über die notwendige berufliche und fachliche Eignung verfügen;
-1
-
-Stand: 1. Juli 2016
-
-13
-
-711.1
 2.
+das erforderliche fachliche und qualifizierte Personal zur Ausübung der Leistungserbringung gewährleistet ist;
 3.
-4.
-
-Gesundheitsgesetz, GesG)
-
-das erforderliche fachliche und qualifizierte Personal zur Ausübung
-der Leistungserbringung gewährleistet ist;
 die Institution über die zweckentsprechenden medizinischen Einrichtungen verfügt sowie die erforderlichen betrieblichen und hygienischen Voraussetzungen erfüllt sind;
+4.
 ein geeignetes Qualitätssicherungssystem vorhanden ist.
+1
 
 Der Regierungsrat regelt die weiteren Voraussetzungen, die Pflichten
 und das Verfahren für die Bewilligungserteilung durch Verordnung.
@@ -746,11 +911,8 @@ Die Bewilligungsinstanz entzieht eine Bewilligung, wenn deren Voraussetzungen ni
 Sie kann bei Verletzung der Pflichten oder bei anderen Unregelmässigkeiten die Bewilligung befristen.
 2
 
-B.
-
-Investitionsdarlehen für Pflegebetten22
-
-Art. 41a
+4.2 Investitionsdarlehen für Pflegebetten *
+Art. 41a *
 
 Grundsatz
 
@@ -766,33 +928,34 @@ Der Leistungserbringer hat die Investitionskosten, die nicht durch die
 Investitionsdarlehen gedeckt werden können, selber zu finanzieren.
 3
 
-Art. 41b
+Art. 41b *
 
 Voraussetzungen
 
 Investitionsdarlehen sind zu leisten, wenn:
-1. die Pflegebetten dem Bedarf gemäss kantonaler Pflegeheimplanung entspricht;
-2. das Projekt ausgearbeitet ist und das Baugesuch bei der Baubewilligungsbehörde eingereicht werden kann; und
-3. die neue Baute beziehungsweise die Erweiterung den Bedürfnissen der Pflegebedürftigen entspricht.
+1.
+die Pflegebetten dem Bedarf gemäss kantonaler Pflegeheimplanung entspricht;
+2.
+das Projekt ausgearbeitet ist und das Baugesuch bei der Baubewilligungsbehörde eingereicht werden kann; und
 1
 
-Mit dem Bau darf erst nach Beitragszusicherung durch den Kanton
-begonnen werden. Der Regierungsrat kann ausnahmsweise bewilligen,
-2
-
-14
-
-Gesundheitsgesetz, GesG)
+15
 
 711.1
+3.
 
+die neue Baute beziehungsweise die Erweiterung den Bedürfnissen der Pflegebedürftigen entspricht.
+
+Mit dem Bau darf erst nach Beitragszusicherung durch den Kanton begonnen werden. Der Regierungsrat kann ausnahmsweise bewilligen,
 dass mit dem Bau bereits vor Zusicherung der Investitionsbeiträge begonnen werden darf.
-Art. 41c
+2
+
+Art. 41c *
 
 Darlehenshöhe
 
 Der Kanton entrichtet je Pflegebett ein Investitionsdarlehen in der
-Höhe von Fr. 300‘000.-.
+Höhe von Fr. 300'000.–.
 1
 
 Diese Darlehenshöhe entspricht dem Stand des Zürcher Baukostenindexes von 100 Punkten (Basis April 2012 = 100 Punkte). Das auszubezahlende Darlehen ist jeweils gestützt auf den Stand des Baukostenindexes bei Einreichung des Gesuchs um Zusicherung von Investitionsdarlehen festzulegen.
@@ -802,19 +965,18 @@ Die Höhe des kantonalen Investitionsdarlehens ist höchstens auf 80
 Prozent der effektiven Baukosten und den Ansatz gemäss Abs. 1 begrenzt.
 3
 
-Art. 41d
+Art. 41d *
 
 Zuständigkeit
 
-Der Regierungsrat entscheidet über die Zusicherung von Investitionsdarlehen; er kann die Zusicherung mit Auflagen und Bedingungen
-verbinden.
+Der Regierungsrat entscheidet über die Zusicherung von Investitionsdarlehen; er kann die Zusicherung mit Auflagen und Bedingungen verbinden.
 1
 
 Er legt im Entscheid fest, für welchen Zweck die Baute zu verwenden
 ist.
 2
 
-Art. 41e
+Art. 41e *
 
 Rückzahlung
 
@@ -826,28 +988,27 @@ Je Betriebsjahr ist mindestens 1/33 des Darlehens zurückzuzahlen.
 Die ganzen oder anteilsmässigen Darlehensrückzahlungen haben jeweils bis spätestens am 31. Dezember zu erfolgen.
 2
 
-Art. 41f
+Art. 41f *
 
 Verfahren
 
 Der Regierungsrat erlässt die erforderlichen Bestimmungen zum Verfahren, insbesondere zur Gesuchseinreichung und zur Auszahlung der
 Investitionsdarlehen, in einer Verordnung.
+1
 
-Stand: 1. Juli 2016
-
-15
+16
 
 711.1
-Art. 41g
-
-Gesundheitsgesetz, GesG)
+Art. 41g *
 
 Rückzahlung bei Zweckentfremdung
 
 Die Leistungserbringer haben die bestehende Restschuld vollumfänglich und sofort zurückzuzahlen, wenn:
-1. die Baute, für die der Kanton Investitionsdarlehen geleistet hat, für
-einen anderen Zweck verwendet, zweckwidrig umgebaut, abgerissen oder Bedingungen und Auflagen nicht eingehalten werden; und
-2. diese Zweckentfremdung vor Ablauf von 33 Betriebsjahren erfolgt.
+1.
+die Baute, für die der Kanton Investitionsdarlehen geleistet hat,
+für einen anderen Zweck verwendet, zweckwidrig umgebaut, abgerissen oder Bedingungen und Auflagen nicht eingehalten werden; und
+2.
+diese Zweckentfremdung vor Ablauf von 33 Betriebsjahren erfolgt.
 1
 
 Die Restschuld ist am Ende desjenigen Monats fällig, in dem die
@@ -855,48 +1016,43 @@ Zweckentfremdung erfolgt.
 2
 
 Der Regierungsrat kann von der sofortigen Rückzahlung der Restschuld aus dem Investitionsdarlehen absehen, wenn:
-1. die Baute weiterhin für die Betreuung von Pflegebedürftigen verwendet wird; oder
-2. ein Härtefall vorliegt.
+1.
+die Baute weiterhin für die Betreuung von Pflegebedürftigen verwendet wird; oder
+2.
+ein Härtefall vorliegt.
 3
 
-V.
-
-PATIENTENRECHTE UND -PFLICHTEN
-
-A.
-
-Allgemeine Bestimmungen
-
+5 Patientenrechte und -pflichten
+5.1 Allgemeine Bestimmungen
 Art. 42
 
 Geltungsbereich
 
 Dieses Kapitel regelt die Rechte und Pflichten der Personen, welche
 durch Gesundheitsfachpersonen oder in Institutionen des Gesundheitswesens behandelt werden.
+1
+
 Art. 43
 
 Grundsätze
 
-Untersuchung und Behandlung von Patientinnen und Patienten haben sich nach den anerkannten Berufsgrundsätzen, der Verhältnismässigkeit und der Wirtschaftlichkeit zu richten.
+Untersuchung und Behandlung von Patientinnen und Patienten haben
+sich nach den anerkannten Berufsgrundsätzen, der Verhältnismässigkeit und der Wirtschaftlichkeit zu richten.
 1
 
-Die Patientinnen und Patienten haben Anspruch auf Achtung ihrer
-persönlichen Freiheit und ihrer Würde. Sie haben das Recht auf Information und Selbstbestimmung.
+Die Patientinnen und Patienten haben Anspruch auf Achtung ihrer persönlichen Freiheit und ihrer Würde. Sie haben das Recht auf Information und Selbstbestimmung.
 2
 
 Vorbehalten bleiben Zwangsmassnahmen, die dieses Gesetz oder
 andere Gesetze ausdrücklich vorsehen.
 3
 
-16
-
-Gesundheitsgesetz, GesG)
-
-Art. 43a
+17
 
 711.1
+Art. 43a *
 
-Palliative Behandlung und Betreuung26
+Palliative Behandlung und Betreuung
 
 Unheilbar kranke und sterbende Menschen haben Anspruch auf eine
 angemessene Behandlung und Betreuung mittels medizinischer, pflegerischer und begleitender Palliativmassnahmen, wenn eine kurative Behandlung als aussichtslos erscheint.
@@ -912,14 +1068,14 @@ Mitwirkung
 Patientinnen und Patienten obliegt die zumutbare Mitwirkung und Unterstützung im Rahmen der erforderlichen Behandlung.
 1
 
-Sie haben Auskünfte über ihren Gesundheitszustand, ihre Person
-und ihre Umgebung zu erteilen, soweit dies für die Behandlung und
+Sie haben Auskünfte über ihren Gesundheitszustand, ihre Person und
+ihre Umgebung zu erteilen, soweit dies für die Behandlung und
 Administration erforderlich ist.
 2
 
-Art. 45
+Art. 45 *
 
-Aufzeichnungen26
+Aufzeichnungen
 1. Grundsatz
 
 Im Rahmen der beruflichen Tätigkeit sind über die Behandlung Aufzeichnungen zu führen.
@@ -930,30 +1086,33 @@ und Art der Behandlung zu enthalten.
 2
 
 Die Aufzeichnungen sind während zehn Jahren aufzubewahren; vorbehalten bleiben längere Aufbewahrungsfristen, insbesondere gemäss
-Art. 40 HMG3 und Art. 35 Transplantationsgesetz27.
+Art. 40 HMG27) und Art. 35 Transplantationsgesetz28).
 3
 
-Art. 45a
+Art. 45a *
 
 2. bei Einstellung der Tätigkeit
 
-Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend oder
-endgültig einstellen, haben dies ihren Patientinnen und Patienten mitzuteilen.
+Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend oder endgültig einstellen, haben dies ihren Patientinnen und Patienten mitzuteilen.
 1
 
 Mit der Mitteilung ist der Hinweis auf die Wahlmöglichkeit der Patientinnen und Patienten zu verbinden, dass die sie betreffenden Aufzeichnungen entweder:
-1. an sie auszuhändigen sind; oder
-2. an eine von den Patientinnen und Patienten bezeichnete Gesundheitsfachperson weiterzuleiten sind.
+1.
+an sie auszuhändigen sind; oder
+2.
+an eine von den Patientinnen und Patienten bezeichnete Gesundheitsfachperson weiterzuleiten sind.
 2
 
-Stand: 1. Juli 2016
+27)
+28)
 
-17
+SR 812.21
+SR 810.21
+
+18
 
 711.1
-Art. 45b
-
-Gesundheitsgesetz, GesG)
+Art. 45b *
 
 3. im Todesfall
 
@@ -964,35 +1123,32 @@ Dieses ist unter Vorbehalt von Art. 46 Abs. 2 zuständig für die Mitteilung sow
 Mitteilung an die Patientinnen und Patienten kann durch Veröffentlichung im Amtsblatt oder in weiteren geeigneten Medien erfolgen.
 2
 
-Die Aufwendungen des Amtes werden in der Regel nach der Gebührengesetzgebung30 dem Nachlass belastet.
+Die Aufwendungen des Amtes werden in der Regel nach der Gebührengesetzgebung29) dem Nachlass belastet.
 3
 
-Art. 45c
+Art. 45c *
 
-Elektronische Gesundheitsdienste26
+Elektronisches Patientendossier
 
-Der Kanton kann zur Erprobung von elektronischen Gesundheitsdiensten (e-health-Dienste) Modellversuche durchführen beziehungsweise durch Dritte mit Bewilligung durchführen lassen.
+Der Regierungsrat trifft im Hinblick auf die Einführung des elektronischen Patientendossiers geeignete Massnahmen zur Steuerung, Koordination und Förderung der Zusammenarbeit im Gesundheitswesen.
 1
 
-Diese können eine erweiterte Nutzung der Versichertenkarte in der
-obligatorischen Krankenpflegeversicherung beinhalten, die über den
-Zweck und die Nutzungsmöglichkeiten von Art. 42a Abs. 2 und 4 KVG5
-hinausgeht.
+Er kann zu diesem Zweck:
+1.
+sich an Trägerschaften und Projekten beteiligen;
+2.
+Organisation und Vernetzung von Gemeinschaften steuern, koordinieren und fördern; oder
+3.
+im Rahmen der bewilligten Kredite finanzielle Mittel sprechen.
 2
-
-Für Modellversuche darf die AHV-Versichertennummer systematisch
-verwendet werden.
-3
-
-Der Regierungsrat regelt die Modellversuche gemäss Art. 16 der eidgenössischen Verordnung über die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK)29 in der Vollzugsverordnung.
-4
 
 Art. 46
 
 Einsicht in die Aufzeichnungen
 
-Patientinnen und Patienten beziehungsweise deren Vertretung können die Aufzeichnungen und deren Unterlagen einsehen oder Kopien
-davon verlangen.
+Patientinnen und Patienten beziehungsweise deren Vertretung können
+die Aufzeichnungen und deren Unterlagen einsehen oder Kopien davon
+verlangen.
 1
 
 Das Einsichtsrecht besteht nicht für persönliche Notizen der behandelnden Personen sowie für persönliche Angaben von Dritten.
@@ -1007,26 +1163,36 @@ der Institutionen des Gesundheitswesens und der Gesundheitsfachpersonen sind ver
 beruflichen Stellung anvertraut wurden oder von denen sie bei der Ausübung ihres Berufes Kenntnis erhielten.
 1
 
-18
-
-Gesundheitsgesetz, GesG)
-
-711.1
-
 Sie sind vom Berufsgeheimnis befreit:
-1. bei Einwilligung der oder des Berechtigten;
-2. bei schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im
-Sinne des Schweizerischen Strafgesetzbuches9;
-3. gegenüber den Strafverfolgungsbehörden in Bezug auf Wahrnehmungen, die auf ein Delikt gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen;
-4. im Rahmen ihrer Meldepflicht gemäss Art. 32;
+1.
+bei Einwilligung der oder des Berechtigten;
 2
 
-5.26 …
-Sofern die Patientin oder der Patient nicht andere Anweisungen gegeben hat oder aus den Umständen nicht auf einen Geheimhaltungswillen geschlossen werden muss, wird die Einwilligung vermutet für:
-1.21 Auskünfte an die nächsten Angehörigen und die vertretungsberechtigten Personen gemäss Art. 378 ZGB11;
-2. medizinisch notwendige Auskünfte an Gesundheitsfachpersonen,
-die zuweisen, mitbehandeln, nachbehandeln oder an der Therapie
-beteiligt sind.
+29)
+
+NG 265.5
+
+19
+
+711.1
+2.
+3.
+4.
+5. *
+
+bei schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im
+Sinne des Schweizerischen Strafgesetzbuches30);
+gegenüber den Strafverfolgungsbehörden in Bezug auf Wahrnehmungen, die auf ein Delikt gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen;
+im Rahmen ihrer Meldepflicht gemäss Art. 32;
+…
+
+Sofern die Patientin oder der Patient nicht andere Anweisungen gegeben hat oder aus den Umständen nicht auf einen Geheimhaltungswillen
+geschlossen werden muss, wird die Einwilligung vermutet für:
+1. * Auskünfte an die nächsten Angehörigen und die vertretungsberechtigten Personen gemäss Art. 378 ZGB31);
+2.
+medizinisch notwendige Auskünfte an Gesundheitsfachpersonen,
+die zuweisen, mitbehandeln, nachbehandeln oder an der
+Therapie beteiligt sind.
 3
 
 Art. 48
@@ -1034,16 +1200,19 @@ Art. 48
 Nächste Angehörige
 
 Nächste Angehörige sind:
-1. die Ehegattin oder der Ehegatte, die Lebenspartnerin oder der
-Lebenspartner beziehungsweise die Partnerin oder der Partner bei
-einer eingetragenen Partnerschaft;
-2. die Nachkommen;
-3. die Mutter und der Vater;
-4. die Geschwister.
-B.
+1.
+die Ehegattin oder der Ehegatte, die Lebenspartnerin oder der
+Lebenspartner beziehungsweise die Partnerin oder der Partner
+bei einer eingetragenen Partnerschaft;
+2.
+die Nachkommen;
+3.
+die Mutter und der Vater;
+4.
+die Geschwister.
+1
 
-Untersuchung, Behandlung und Pflege
-
+5.2 Untersuchung, Behandlung und Pflege
 Art. 49
 
 Aufklärung
@@ -1051,21 +1220,29 @@ Aufklärung
 Die behandelnden Personen haben unaufgefordert die Patientinnen
 und Patienten mit der gebotenen Sorgfalt sowie in verständlicher und
 geeigneter Form aufzuklären über:
-1. die diagnostischen Untersuchungen und die Diagnosen;
-2. die vorgeschlagene sowie andere mögliche Therapien;
-3. die Risiken und die Nebenwirkungen;
-4. die voraussichtliche Entwicklung des Gesundheitszustandes mit
+1.
+die diagnostischen Untersuchungen und die Diagnosen;
+2.
+die vorgeschlagene sowie andere mögliche Therapien;
+3.
+die Risiken und die Nebenwirkungen;
+4.
+die voraussichtliche Entwicklung des Gesundheitszustandes mit
 oder ohne vorgeschlagene Therapie;
-5. die Kostenfolgen und die Deckung durch die Krankenversicherung.
 1
 
-Stand: 1. Juli 2016
+30)
+31)
 
-19
+SR 311.0
+SR 210
+
+20
 
 711.1
+5.
 
-Gesundheitsgesetz, GesG)
+die Kostenfolgen und die Deckung durch die Krankenversicherung.
 
 Wenn sofortiges Handeln notwendig ist, kann die Aufklärung anschliessend erfolgen.
 2
@@ -1074,8 +1251,8 @@ Art. 50
 
 Einwilligung, Ausdehnung von Operationen
 
-Untersuchungen, Behandlungen und Pflege dürfen nur mit ausdrücklicher oder stillschweigender Einwilligung der aufgeklärten Patientin
-oder des aufgeklärten Patienten durchgeführt werden.
+Untersuchungen, Behandlungen und Pflege dürfen nur mit ausdrücklicher oder stillschweigender Einwilligung der aufgeklärten Patientin oder
+des aufgeklärten Patienten durchgeführt werden.
 1
 
 Zeigt sich im Verlauf einer Operation, dass sie über das von der Patientin oder dem Patienten bekannt gegebene Mass hinaus ausgedehnt
@@ -1084,24 +1261,27 @@ damit im Interesse und mit mutmasslicher Einwilligung der Patientin
 oder des Patienten gehandelt wird.
 2
 
-Art. 51
+Art. 51 *
 
-Urteilsunfähige Patientinnen und Patienten21
+Urteilsunfähige Patientinnen und Patienten
 
-Bei urteilsunfähigen Patientinnen und Patienten richtet sich die Reihenfolge der vertretungsberechtigten Personen, die Behandlung in dringlichen Fällen, die Behandlung einer psychischen Störung und das Einschreiten der Kindes- und Erwachsenenschutzbehörde nach den
-Art. 378 – 381 ZGB11.
-Art. 52
+Bei urteilsunfähigen Patientinnen und Patienten richtet sich die Reihenfolge der vertretungsberechtigten Personen, die Behandlung in
+dringlichen Fällen, die Behandlung einer psychischen Störung und das
+Einschreiten der Kindes- und Erwachsenenschutzbehörde nach den
+Art. 378–381 ZGB32).
+1
+
+Art. 52 *
 
 Urteilsfähige, nicht handlungsfähige Patientinnen und
-Patienten21
+Patienten
 
 Sind Patientinnen oder Patienten urteilsfähig, aber minderjährig oder
 umfassend verbeiständet, ist bei grösseren oder mit erheblichem Risiko
 verbundenen Eingriffen auch deren gesetzliche Vertretung zu informieren.
 1
 
-Diese Information kann unterbleiben, wenn die Patientin oder der Patient dies aus wichtigen Gründen verlangt oder der Verbeiständungsgrund in keinem Zusammenhang mit dem medizinischen Eingriff
-steht.
+Diese Information kann unterbleiben, wenn die Patientin oder der Patient dies aus wichtigen Gründen verlangt oder der Verbeiständungsgrund in keinem Zusammenhang mit dem medizinischen Eingriff steht.
 2
 
 Art. 53
@@ -1109,29 +1289,31 @@ Art. 53
 Ablehnung von Massnahmen
 
 Lehnen Patientinnen oder Patienten beziehungsweise die Vertretung
-eine medizinische Massnahme ab, haben sie dies auf Verlangen der
-behandelnden Person unterschriftlich zu bestätigen und diese beziehungsweise die Institution von der Haftung zu entbinden.
+eine medizinische Massnahme ab, haben sie dies auf Verlangen der behandelnden Person unterschriftlich zu bestätigen und diese beziehungsweise die Institution von der Haftung zu entbinden.
 1
 
-20
+32)
 
-Gesundheitsgesetz, GesG)
+SR 210
+
+21
 
 711.1
-
 Behandelnde Personen sind nicht verpflichtet, von Patientinnen und
 Patienten verlangte Massnahmen durchzuführen, die sie aus medizinischen, pflegerischen oder ethischen Gründen nicht verantworten können.
 2
 
-Art. 54
+Art. 54 *
 
-Sterbehilfe21
+Sterbehilfe
 
 Bei Fragen der Sterbehilfe sind die Richtlinien und Empfehlungen der
 Schweizerischen Akademie der Medizinischen Wissenschaften zu beachten.
-Art. 55
+1
 
-…21
+Art. 55 *
+
+…
 
 Art. 56
 
@@ -1141,18 +1323,18 @@ Urteilsfähige Patientinnen und Patienten sind auf Antrag vorzeitig zu
 entlassen, wenn nicht anzunehmen ist, dass sie sich oder andere gefährden.
 1
 
-Die vorzeitige Entlassung umfassend verbeiständeter oder urteilsunfähiger minderjähriger Patientinnen oder Patienten bedarf der Zustimmung der vertretungsberechtigten Person gemäss Art. 378 ZGB11.21
+Die vorzeitige Entlassung umfassend verbeiständeter oder urteilsunfähiger minderjähriger Patientinnen oder Patienten bedarf der Zustimmung der vertretungsberechtigten Person gemäss Art. 378 ZGB33). *
 2
 
 Die vorzeitige Entlassung von Patientinnen oder Patienten, die von einer Behörde eingewiesen wurden, ist nur mit deren Zustimmung zulässig.
 3
 
-Die Patientin oder der Patient, die gesetzliche Vertretung oder die
-einweisende Behörde haben schriftlich die Übernahme der Verantwortung für die vorzeitige Entlassung zu erklären.
+Die Patientin oder der Patient, die gesetzliche Vertretung oder die einweisende Behörde haben schriftlich die Übernahme der Verantwortung
+für die vorzeitige Entlassung zu erklären.
 4
 
-Vorschriften anderer Erlasse, insbesondere diejenigen über die fürsorgerische Unterbringung und über die übertragbaren Krankheiten
-bleiben vorbehalten.21
+Vorschriften anderer Erlasse, insbesondere diejenigen über die fürsorgerische Unterbringung und über die übertragbaren Krankheiten bleiben
+vorbehalten. *
 5
 
 Art. 57
@@ -1160,27 +1342,29 @@ Art. 57
 Vorzeitige Entlassung auf Anordnung
 
 Die zuständige ärztliche Person kann die vorzeitige Entlassung anordnen, wenn die Patientin oder der Patient:
-1. für den Behandlungserfolg ausschlaggebende Anordnungen der
+1.
+für den Behandlungserfolg ausschlaggebende Anordnungen der
 behandelnden Personen wiederholt grob missachtet;
-2. den Betrieb in schwerwiegender Weise vorsätzlich stört.
+2.
+den Betrieb in schwerwiegender Weise vorsätzlich stört.
 1
 
 Für die vorzeitige Entlassung behördlich eingewiesener Patientinnen
 oder Patienten ist die Einweisungsbehörde zuständig.
 2
 
+33)
+
+SR 210
+
+22
+
+711.1
 3
 
 Die vorzeitige Entlassung muss medizinisch zu verantworten sein.
 
-Stand: 1. Juli 2016
-
-21
-
-711.1
 Art. 58
-
-Gesundheitsgesetz, GesG)
 
 Freiwilliger Eintritt und Austritt psychisch kranker und
 suchtkranker Personen
@@ -1191,22 +1375,28 @@ Willen, sich untersuchen, behandeln und pflegen zu lassen, schriftlich
 zu erklären.
 1
 
-Die Zurückbehaltung freiwillig eingetretener Personen richtet sich
-nach Art. 427 ZGB11.21
+Die Zurückbehaltung freiwillig eingetretener Personen richtet sich nach
+Art. 427 ZGB34). *
 2
 
-Art. 59
+Art. 59 *
 
-Zwangsweise Einweisung und Entlassung21
+Zwangsweise Einweisung und Entlassung
 
 Für die zwangsweise Einweisung sowie die Entlassung zwangsweise
 eingewiesener Patientinnen oder Patienten gelten die Bestimmungen
-des ZGB11 über die fürsorgerische Unterbringung.
-Art. 60
-Einschränkung der Freiheit21
-1 Die Voraussetzungen für die Einschränkung der Bewegungsfreiheit,
+des ZGB35) über die fürsorgerische Unterbringung.
+1
+
+Art. 60 *
+
+Einschränkung der Freiheit
+
+Die Voraussetzungen für die Einschränkung der Bewegungsfreiheit,
 die Protokollierung der Einschränkung sowie die Information darüber
-richten sich nach Art. 383 f. ZGB11.
+richten sich nach Art. 383 f. ZGB36).
+1
+
 Der mündliche und schriftliche Verkehr der Patientin oder des Patienten mit ihren Angehörigen und Dritten kann ärztlicher Kontrolle unterstellt und eingeschränkt werden, sofern es zum Schutz der Patientin
 oder des Patienten sowie von Drittpersonen notwendig ist. Davon ausgenommen ist der Verkehr mit Behörden und Rechtsvertreterinnen oder
 Rechtsvertretern.
@@ -1217,119 +1407,160 @@ Art. 61
 Rechtsschutz
 
 Die Anordnung einer Massnahme gemäss Art. 60 kann mittels Beschwerde bei der für die gerichtliche Beurteilung von fürsorgerischen
-Unterbringungen zuständigen Instanz angefochten werden.21
+Unterbringungen zuständigen Instanz angefochten werden. *
 1
 
 Bei Zwangsmassnahmen kann die Patientin oder der Patient eine
 nachträgliche gerichtliche Überprüfung verlangen.
 2
 
-C.
+SR 210
+SR 210
+36)
+SR 210
+34)
+35)
 
-Transplantation und Obduktion
+23
 
+711.1
+5.3 Transplantation und Obduktion
 Art. 62
 
 Transplantation
 
 Die Transplantation von Organen, Geweben oder Zellen richtet sich
-nach den Bestimmungen des Transplantationsgesetzes4.
+nach den Bestimmungen des Transplantationsgesetzes37).
 1
-
-22
-
-Gesundheitsgesetz, GesG)
-
-711.1
 
 Der Regierungsrat regelt die Zuständigkeiten sowie die Organisation
 und Koordination im Zusammenhang mit Transplantationen.
 2
 
 Art. 63
+
 Obduktion
-1 Eine Obduktion darf vorgenommen werden, sofern die Zustimmung
+
+Eine Obduktion darf vorgenommen werden, sofern die Zustimmung
 der verstorbenen Person vorliegt oder an ihrer Stelle die Ehegattin oder
 der Ehegatte, die Lebenspartnerin oder der Lebenspartner, die Partnerin oder der Partner bei einer eingetragenen Partnerschaft oder die
 Nachkommen zustimmen. Sind diese nicht vorhanden, bedarf es der
 Zustimmung der übrigen nächsten Angehörigen.
-2 Vorbehalten bleibt die Obduktion auf Anordnung:
-1. der Strafverfolgungsbehörden;
-2. der Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine übertragbare Krankheit.
-3 Die nächsten Angehörigen und die gesetzliche Vertretung können
-Einsicht in den Obduktionsbefund verlangen.
-VI.
+1
 
-GESUNDHEITSFÖRDERUNG UND PRÄVENTION
+Vorbehalten bleibt die Obduktion auf Anordnung:
+1.
+der Strafverfolgungsbehörden;
+2.
+der Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine übertragbare Krankheit.
+2
 
+Die nächsten Angehörigen und die gesetzliche Vertretung können Einsicht in den Obduktionsbefund verlangen.
+3
+
+6 Gesundheitsförderung und Prävention
 Art. 64
+
 Grundsatz
-1 Der Kanton und die Gemeinden betreiben Gesundheitsförderung und
+
+Der Kanton und die Gemeinden betreiben Gesundheitsförderung und
 Prävention zur Verbesserung des Gesundheitszustandes der Einzelpersonen und der Gesamtbevölkerung insbesondere in den Bereichen
 Sucht, Gewalt, Sexualpädagogik, psychische Gesundheit, Ernährung,
 Bewegung und Entspannung.
-2 Die Gesundheitsförderung bezweckt, die Potentiale der Gesundheit
-zu erfassen und zu stärken. Sie setzt sowohl bei den Verhaltensweisen
-als auch bei den Verhältnissen an, in denen Einzelpersonen und die
-Gesamtbevölkerung leben.
-3 Die Prävention hat zum Ziel, Gesundheitsgefährdungen frühzeitig zu
+1
+
+Die Gesundheitsförderung bezweckt, die Potentiale der Gesundheit zu
+erfassen und zu stärken. Sie setzt sowohl bei den Verhaltensweisen als
+auch bei den Verhältnissen an, in denen Einzelpersonen und die Gesamtbevölkerung leben.
+2
+
+37)
+
+BBl 2004 5453
+
+24
+
+711.1
+Die Prävention hat zum Ziel, Gesundheitsgefährdungen frühzeitig zu
 erkennen, das Eintreten von Erkrankungen und Unfällen zu verhindern
 sowie das Ausmass von deren Folgen zu vermindern.
+3
+
 Art. 65
 
 Beiträge
 
 Der Kanton gewährt Beiträge im Rahmen des Voranschlags:
-1. an Projekte zur Gesundheitsförderung und Prävention;
-2. an die Erhebung von Grundlagen betreffend den Gesundheitszustand der Bevölkerung;
-Stand: 1. Juli 2016
-
-23
-
-711.1
+1.
+an Projekte zur Gesundheitsförderung und Prävention;
+2.
+an die Erhebung von Grundlagen betreffend den Gesundheitszustand der Bevölkerung;
 3.
-
-Gesundheitsgesetz, GesG)
-
 an Institutionen, die einen wichtigen Beitrag an die Gesundheitsförderung oder Prävention leisten.
+1
 
 Art. 66
+
 Strategie
-1 In der kantonalen Strategie für Gesundheitsförderung und Prävention
-werden unter Berücksichtigung der Bedürfnisse je nach betroffenem
-Bereich die Ziele und Schwerpunkte festgelegt.
-2 Die Strategie wird auf Antrag der Fachstelle für Gesundheitsförderung und Prävention vom Regierungsrat in der Regel für die Dauer von
-vier Jahren festgelegt.
-3 Die Strategie ist im Rahmen der Zusammenarbeit mit den beteiligten
+
+In der kantonalen Strategie für Gesundheitsförderung und Prävention
+werden unter Berücksichtigung der Bedürfnisse je nach betroffenem Bereich die Ziele und Schwerpunkte festgelegt.
+1
+
+Die Strategie wird auf Antrag der Fachstelle für Gesundheitsförderung
+und Prävention vom Regierungsrat in der Regel für die Dauer von vier
+Jahren festgelegt.
+2
+
+Die Strategie ist im Rahmen der Zusammenarbeit mit den beteiligten
 Kantonen zu koordinieren.
+3
+
 Art. 67
+
 Fachstelle für Gesundheitsförderung und Prävention
-1 Der Kanton führt eine Fachstelle für Gesundheitsförderung und Prävention (Fachstelle) für die Bereiche Strategie, Projektentwicklung,
--förderung und -umsetzung sowie Bildungs- und Öffentlichkeitsarbeit.
-2 Er kann die Fachstelle zusammen mit anderen Kantonen führen oder
+
+Der Kanton führt eine Fachstelle für Gesundheitsförderung und Prävention (Fachstelle) für die Bereiche Strategie, Projektentwicklung, -förderung und -umsetzung sowie Bildungs- und Öffentlichkeitsarbeit.
+1
+
+Er kann die Fachstelle zusammen mit anderen Kantonen führen oder
 Dritte damit beauftragen.
-3 Die Fachstelle:
-1. erarbeitet unter Beizug von Vertreterinnen und Vertretern von Gemeinden sowie von Fachpersonen die kantonale Strategie für Gesundheitsförderung und Prävention zuhanden des Regierungsrates
-und sorgt für deren Umsetzung;
-2. berät und unterstützt die Gemeinden bei der Umsetzung von
+2
+
+Die Fachstelle:
+1.
+erarbeitet unter Beizug von Vertreterinnen und Vertretern von
+Gemeinden sowie von Fachpersonen die kantonale Strategie für
+Gesundheitsförderung und Prävention zuhanden des Regierungsrates und sorgt für deren Umsetzung;
+2.
+berät und unterstützt die Gemeinden bei der Umsetzung von
 Massnahmen;
-3. vernetzt die relevanten Stellen und Personen.
-Art. 68
-Gemeinden
-1 Die politischen Gemeinden und die Schulgemeinden führen Projekte
-und Massnahmen nach ihren Bedürfnissen auf kommunaler Ebene
-durch.
-2 Sie sorgen für eine gemeinsame wirkungsvolle Organisation, in der
-die politischen Instanzen und die interessierten Organisationen angemessen vertreten sind.
-3 Jede Gemeinde bezeichnet eine Delegierte oder einen Delegierten
-für Gesundheitsförderung und Prävention. Diese werden von der Fachstelle periodisch zu einem Fachaustausch eingeladen.
-24
+3.
+vernetzt die relevanten Stellen und Personen.
+3
 
-Gesundheitsgesetz, GesG)
-
-Art. 69
+25
 
 711.1
+Art. 68
+
+Gemeinden
+
+Die politischen Gemeinden und die Schulgemeinden führen Projekte
+und Massnahmen nach ihren Bedürfnissen auf kommunaler Ebene
+durch.
+1
+
+Sie sorgen für eine gemeinsame wirkungsvolle Organisation, in der die
+politischen Instanzen und die interessierten Organisationen angemessen vertreten sind.
+2
+
+Jede Gemeinde bezeichnet eine Delegierte oder einen Delegierten für
+Gesundheitsförderung und Prävention. Diese werden von der Fachstelle
+periodisch zu einem Fachaustausch eingeladen.
+3
+
+Art. 69
 
 Beratung von werdenden Eltern und von Familien
 
@@ -1349,182 +1580,214 @@ Art. 70
 
 Schulärztlicher und schulzahnärztlicher Dienst
 
-Zur Überwachung der gesundheitlichen Verhältnisse und zur Prävention führen die Schulträger schulärztliche und schulzahnärztliche Dienste gemäss dem Volksschulgesetz7.
+Zur Überwachung der gesundheitlichen Verhältnisse und zur Prävention führen die Schulträger schulärztliche und schulzahnärztliche Dienste
+gemäss dem Volksschulgesetz38).
 1
 
 2
 
 Für die kantonalen Schulen obliegt diese Pflicht dem Kanton.
 
-Die Fachstelle wird für die Bereiche der Gesundheitsförderung und
-der Prävention beigezogen.
+Die Fachstelle wird für die Bereiche der Gesundheitsförderung und der
+Prävention beigezogen.
 3
 
-Art. 71
+Art. 71 *
 
-…26
+…
 
-Art. 72
-
-26
+Art. 72 *
 
 Verkauf von Tabak
 
 Es ist verboten, Tabak und Tabakerzeugnisse zu verkaufen:
-1. an Personen unter 18 Jahren;
-2. durch Automaten.
+1.
+an Personen unter 18 Jahren;
+2.
+durch Automaten.
 1
 
+38)
+
+NG 312.1, 312.11
+
+26
+
+711.1
 Vom Verbot ausgenommen sind Automaten, bei denen geeignete
 Massnahmen den Verkauf an Kinder und Jugendliche unter 18 Jahren
 ausschliessen.
 2
 
-VII.
-
-KRANKHEITSBEKÄMPFUNG
-
-A.
-
-Übertragbare Krankheiten
-
+7 Krankheitsbekämpfung
+7.1 Übertragbare Krankheiten
 Art. 73
+
 Allgemeine Hygiene
-1 Die Gemeinde wacht über die Erhaltung der Hygiene auf ihrem Gemeindegebiet.
-2 Sie führt regelmässig Kontrollen durch und ergreift die nötigen Massnahmen.
-Stand: 1. Juli 2016
 
-25
+Die Gemeinde wacht über die Erhaltung der Hygiene auf ihrem
+Gemeindegebiet.
+1
 
-711.1
+Sie führt regelmässig Kontrollen durch und ergreift die nötigen Massnahmen.
+2
+
 3
-
-Gesundheitsgesetz, GesG)
 
 Die Kosten gehen zu Lasten der Verursacherinnen und Verursacher.
 
-Art. 74
+Art. 74 *
 
-Massnahmen des Regierungsrates26
+Massnahmen des Regierungsrates
 
 Der Regierungsrat:
-1. sorgt für Impfungen gemäss Art. 21 Abs. 1 lit. c i.V.m. Art. 21
-Abs. 2 EpG2;
-2. erklärt Impfungen gestützt auf Art. 22 EpG für obligatorisch;
-3. ordnet gestützt auf Art. 40 EpG Massnahmen gegenüber der Bevölkerung und bestimmten Personengruppen an.
-Art. 75
-
-Durchführung von Massnahmen26
-
-Die Kantonsärztin oder der Kantonsarzt vollzieht alle dem Kanton
-aufgrund der Epidemiengesetzgebung2 zufallenden Aufgaben, soweit
-diese nicht einer anderen Instanz übertragen sind.
+1.
+sorgt für Impfungen gemäss Art. 21 Abs. 1 lit. c i.V.m. Art. 21
+Abs. 2 EpG39);
+2.
+erklärt Impfungen gestützt auf Art. 22 EpG für obligatorisch;
+3.
+ordnet gestützt auf Art. 40 EpG Massnahmen gegenüber der Bevölkerung und bestimmten Personengruppen an.
 1
 
-Die Direktion kann die Durchführung von Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten übertragen an:
-1. die Gesundheitsbehörde der Gemeinden;
-2. die Ärztinnen und Ärzte;
-3. die Apothekerinnen und Apotheker;
-4. Institutionen des Gesundheitswesens;
-5. weitere Organisationen.
-Der Kanton leistet Beiträge an die Kosten, die den Beauftragten durch
-die Aufgabenübertragung entstanden sind.
+Art. 75 *
+
+Durchführung von Massnahmen
+
+Die Kantonsärztin oder der Kantonsarzt vollzieht alle dem Kanton aufgrund der Epidemiengesetzgebung 40) zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
+1
+
+Die Direktion kann die Durchführung von Massnahmen zur Verhütung
+und Bekämpfung übertragbarer Krankheiten übertragen an:
+1.
+die Gesundheitsbehörde der Gemeinden;
+2.
+die Ärztinnen und Ärzte;
+3.
+die Apothekerinnen und Apotheker;
+4.
+Institutionen des Gesundheitswesens;
+5.
+weitere Organisationen.
 2
 
-Art. 76
+39)
+40)
 
-…26
+SR 818.101
+SR 818.101
 
-Art. 77
+27
 
-…26
+711.1
+Der Kanton leistet Beiträge an die Kosten, die den Beauftragten durch
+die Aufgabenübertragung entstanden sind.
+3
 
-B.
+Art. 76–77 *
 
-Bestattungen
+…
 
+7.2 Nicht übertragbare Krankheiten *
+Art. 77a *
+
+Krebsregister
+1. allgemein
+
+Der Kanton führt das kantonale Krebsregister nach dem Krebsregistrierungsgesetz41) selbständig oder gemeinsam mit anderen Kantonen
+aufgrund einer Leistungsvereinbarung.
+1
+
+Art. 77b *
+
+2. Datenbekanntgabe
+
+Die Gemeinden geben den Instanzen, die das kantonale Krebsregister
+oder das Schweizer Kinderkrebsregister führen, Daten nach Massgabe
+von Art. 32 Abs. 2 KRG42) jährlich unentgeltlich bekannt, soweit dies
+zum Nachweis der Qualität und zur Ergänzung der für die Registrierung
+erforderlichen Daten notwendig ist.
+1
+
+Die Übermittlung erfolgt über eine gesicherte elektronische Datenverbindung im elektronischen Abrufverfahren
+2
+
+7.3 Bestattungen
 Art. 78
 
 Zuständigkeit
 
-Bestattungen sind Aufgabe der politischen Gemeinden. Sie stellen
-genügend Friedhofplätze für ihre Einwohnerinnen und Einwohner sowie
+Bestattungen sind Aufgabe der politischen Gemeinden. Sie stellen genügend Friedhofplätze für ihre Einwohnerinnen und Einwohner sowie
 geeignete Aufbewahrungsräume bereit.
 1
 
-Der Regierungsrat regelt durch Verordnung insbesondere die Leichenschau, die Bestattungsarten, die Grabesruhe sowie die Aufsicht
-über die Friedhöfe und deren Anlage.
+Der Regierungsrat regelt durch Verordnung insbesondere die Leichenschau, die Bestattungsarten, die Grabesruhe sowie die Aufsicht über die
+Friedhöfe und deren Anlage.
 2
 
-26
-
-Gesundheitsgesetz, GesG)
-
 Art. 79
-
-711.1
 
 Ort der Bestattung
 
 Verstorbene werden auf einem Friedhof ihrer Wohnsitzgemeinde bestattet.
 1
 
-Auf Wunsch einer verstorbenen Person oder ihrer nächsten Angehörigen kann die Bestattung auch in einer anderen Gemeinde erfolgen,
-sofern diese zustimmt.
+41)
+42)
+
+SR 818.33
+SR 818.33
+
+28
+
+711.1
+Auf Wunsch einer verstorbenen Person oder ihrer nächsten Angehörigen kann die Bestattung auch in einer anderen Gemeinde erfolgen, sofern diese zustimmt.
 2
 
-Hatte die verstorbene Person keinen festen Wohnsitz oder kommt
-niemand für die Kosten des Rücktransportes in ihre Wohnsitzgemeinde
+Hatte die verstorbene Person keinen festen Wohnsitz oder kommt niemand für die Kosten des Rücktransportes in ihre Wohnsitzgemeinde
 auf, so wird sie in jener Gemeinde bestattet, in welcher der Tod eingetreten ist oder der Leichnam gefunden wurde.
 3
 
-Kosten26
+Art. 79a *
 
-Art. 79a
+Kosten
 
 Die notwendigen Kosten im Zusammenhang mit einer einfachen,
 schicklichen Bestattung gehen zu Lasten der Wohnsitzgemeinde beziehungsweise zu Lasten der Politischen Gemeinde gemäss Art. 79 Abs. 3,
 sofern diese:
-1. nicht aus dem Nachlass der verstorbenen Person beglichen werden können; und
-2. nicht anderweitig übernommen werden.
+1.
+nicht aus dem Nachlass der verstorbenen Person beglichen werden können; und
+2.
+nicht anderweitig übernommen werden.
 1
 
-Diese Kosten umfassen die Ausgaben für den Leichentransport, einen Standardsarg mit einfacher Ausstattung, die Kremation inklusive
-einfacher Urne sowie die eigentliche Bestattung.
+Diese Kosten umfassen die Ausgaben für den Leichentransport, einen
+Standardsarg mit einfacher Ausstattung, die Kremation inklusive einfacher Urne sowie die eigentliche Bestattung.
 2
 
-Machen mit der Bestattung beauftragte Dritte gegenüber der Politischen Gemeinde ausstehende Forderungen gemäss Abs. 1 geltend,
-haben sie hinreichende Inkassobemühungen darzutun.
+Machen mit der Bestattung beauftragte Dritte gegenüber der Politischen Gemeinde ausstehende Forderungen gemäss Abs. 1 geltend, haben sie hinreichende Inkassobemühungen darzutun.
 3
 
 Werden Kosten Dritter übernommen, geht deren Anspruch von Gesetzes wegen auf die Politische Gemeinde über.
-VIII.
+4
 
-HEILMITTEL
-
-A.
-
-Arzneimittel
-
-1.
-
-Herstellung
-
+8 Heilmittel
+8.1 Arzneimittel
+8.1.1 Herstellung
 Art. 80
 1
 
 Herstellungsbewilligung, Meldepflicht
 
-Die Bewilligungspflicht richtet sich nach dem Heilmittelgesetz3.
+Die Bewilligungspflicht richtet sich nach dem Heilmittelgesetz43).
 
-Stand: 1. Juli 2016
+43)
 
-27
+SR 812.21
+
+29
 
 711.1
-
-Gesundheitsgesetz, GesG)
-
 Bewilligungen zur Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis oder nach eigener Formel werden auf Antrag
 der Kantonsapothekerin oder des Kantonsapothekers vom Amt erteilt.
 2
@@ -1533,110 +1796,89 @@ Apotheken und Drogerien melden der Kantonsapothekerin oder dem
 Kantonsapotheker vor dem Inverkehrbringen die Zusammensetzung der
 nach eigener Formel in kleinen Mengen hergestellten Arzneimittel; die
 Arzneimittelinformationen und die dafür verwendeten Anpreisungen sind
-beizulegen.26
+beizulegen. *
 3
 
-2.
-
-Verschreibung, Anwendung und Abgabe
-
+8.1.2 Verschreibung, Anwendung und Abgabe
 Art. 81
 
 Verschreibung
 
 Verschreibungspflichtige Arzneimittel dürfen nur von Ärztinnen und
-Ärzten, Zahnärztinnen und Zahnärzten, Chiropraktorinnen und Chiropraktoren sowie Tierärztinnen und Tierärzten im Rahmen ihrer
-Zuständigkeit verschrieben werden.
-Art. 82
-
-…26
-
-Art. 83
-
-Abgabe und Anwendung verschreibungspflichtiger
-Arzneimittel26
-
-Die Abgabe und Anwendung verschreibungspflichtiger Arzneimittel
-richtet sich nach den Art. 24 HMG3 sowie Art. 27a und 27b VAM10.
+Ärzten, Zahnärztinnen und Zahnärzten, Chiropraktorinnen und Chiropraktoren sowie Tierärztinnen und Tierärzten im Rahmen ihrer Zuständigkeit verschrieben werden.
 1
 
-Apothekerinnen und Apotheker haben zu protokollieren, wenn sie in
-begründeten Ausnahmefällen ohne ärztliche Verschreibung ein verschreibungspflichtiges Arzneimittel abgeben.
+Art. 82 *
+
+…
+
+Art. 83 *
+
+Abgabe und Anwendung verschreibungspflichtiger
+Arzneimittel
+
+Die Abgabe und Anwendung verschreibungspflichtiger Arzneimittel
+richtet sich nach Art. 24 HMG44) sowie Art. 41 und 42 der eidgenössischen Verordnung über die Arzneimittel (Arzneimittelverordnung,
+VAM)45).
+1
+
+Die Direktion bestimmt in einer Ausführungsbestimmung die verschreibungspflichtigen Arzneimittel, die von Berufskategorien gemäss Art. 52
+VAM angewendet werden dürfen.
 2
 
-Die Direktion bestimmt die verschreibungspflichtigen Arzneimittel, die
-von Berufskategorien gemäss Art. 27a Abs. 2 VAM angewendet werden
-dürfen..
+Die Kantonsapothekerin oder der Kantonsapotheker kann Personen
+gemäss Art. 25 Abs. 1 lit. c HMG die Anwendung bestimmter verschreibungspflichtiger Arzneimittel gemäss Art. 24 Abs. 3 HMG bewilligen.
 3
 
-Art. 84
-
-26
+Art. 84 *
 
 Privatapotheke von Medizinalpersonen
 
-Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte sind mit
-Bewilligung des Amtes berechtigt, zur Abgabe von Arzneimitteln eine
-Privatapotheke zu führen.
+Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte sind mit Bewilligung des Amtes berechtigt, zur Abgabe von Arzneimitteln eine Privatapotheke zu führen.
 1
 
+44)
+45)
+
+SR 812.21
+SR 812.212.21
+
+30
+
+711.1
 Tierärztinnen und Tierärzte sind mit Bewilligung der Kantonstierärztin
 oder des Kantonstierarztes berechtigt, zur Abgabe von Tierarzneimitteln
 eine Privatapotheke zu führen.
 2
-
-28
-
-Gesundheitsgesetz, GesG)
-
-711.1
 
 Die Abgabe von Arzneimitteln ist nur für den eigenen Praxisbedarf für
 die behandelten Patientinnen und Patienten sowie für die behandelten
 Tiere gestattet. Der Handverkauf an Dritte und die Belieferung von Wiederverkäuferinnen und –verkäufern ist verboten.
 3
 
-Patientinnen und Patienten sowie Tierhalterinnen und Tierhalter sind
-in geeigneter Weise zu informieren, dass sie verschriebene Arzneimittel
+Patientinnen und Patienten sowie Tierhalterinnen und Tierhalter sind in
+geeigneter Weise zu informieren, dass sie verschriebene Arzneimittel
 auch in einer öffentlichen Apotheke beziehen können.
 4
 
-Art. 85
+Art. 85 *
 
-Abgabe nicht verschreibungspflichtiger Arzneimittel
+Abgabe nicht verschreibungspflichtiger Arzneimitte
 
-Eidgenössisch diplomierte Drogistinnen und Drogisten in Ortschaften
-ohne Apotheke dürfen mit Bewilligung13 des Amtes Arzneimittel der
-Kategorie C abgeben, wenn die nächste öffentliche Apotheke mit einem
-öffentlichen Verkehrsmittel nicht mit einem angemessenen Zeitaufwand
-erreichbar ist.
+Die Abgabe nicht verschreibungspflichtiger Arzneimittel richtet sich
+nach den Art. 25 HMG46) sowie Art. 43 und 44 VAM47).
 1
 
-Weitere Personen gestützt auf Art. 25 HMG3 dürfen nicht verschreibungspflichtige Arzneimittel gemäss der Liste des Schweizerischen
-Heilmittelinstituts abgeben.
-2
+Art. 86 *
 
-Art. 86
+…
 
-Abgabebeschränkung
+Art. 86a *
 
-Arzneimittel der Kategorien A und B dürfen nicht in Selbstbedienung
-angeboten werden.
-1
+Datenaustausch
 
-Arzneimittel der Kategorien C und D dürfen nur in Selbstbedienung
-angeboten werden, wenn eine Fachberatung gewährleistet ist.
-2
-
-3
-
-Arzneimittel der Kategorie E sind frei verkäuflich.
-
-Art. 86a
-
-Datenaustausch26
-
-Zur Bekämpfung des Missbrauchs von Betäubungsmitteln und psychotropen Stoffen sowie des Missbrauchs mit gefälschten oder mehrfach beschafften Rezepten können die Kantonsapothekerin oder der
+Zur Bekämpfung des Missbrauchs von Betäubungsmitteln und psychotropen Stoffen sowie des Missbrauchs mit gefälschten oder mehrfach
+beschafften Rezepten können die Kantonsapothekerin oder der
 Kantonsapotheker sowie die Kantonsärztin oder der Kantonsarzt mit
 den Apothekerinnen und Apothekern sowie den Ärztinnen und Ärzten
 Informationen über Personen, die Betäubungsmittel oder Heilmittel beziehen, austauschen.
@@ -1647,43 +1889,40 @@ umfassen und kann auch im Abrufverfahren erfolgen.
 2
 
 Der Regierungsrat regelt den Umfang des Datenaustausches, den
-Kreis der empfangs- oder zugriffsberechtigten Personen sowie die or3
+Kreis der empfangs- oder zugriffsberechtigten Personen sowie die organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten.
+3
 
-Stand: 1. Juli 2016
+8.2 Gemeinsame Bestimmungen für Arzneimittel und
+Medizinprodukte
+Art. 87 *
+46)
+47)
 
-29
+…
+
+SR 812.21
+SR 812.212.21
+
+31
 
 711.1
-
-Gesundheitsgesetz, GesG)
-
-ganisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten.
-B.
-
-Gemeinsame Bestimmungen für Arzneimittel und Medizinprodukte
-
-Art. 87
-
-…26
-
 Art. 88
 
 Aufsicht
 
-Die Kantonsapothekerin oder der Kantonsapotheker und die Kantonstierärztin oder der Kantonstierarzt sind je in ihrem Aufgabenbereich
-zuständig für die Marktüberwachung im Kompetenzbereich des Kantons.
-IX.
-
-RECHTSSCHUTZ UND STRAFBESTIMMUNGEN
-
-Art. 89
-
-Beschwerdeverfahren24
-
-Beschwerden gegen Verfügungen oder Entscheide, die in Anwendung dieses Erlasses ergehen, haben keine aufschiebende Wirkung.
+Die Kantonsapothekerin oder der Kantonsapotheker und die Kantonstierärztin oder der Kantonstierarzt sind je in ihrem Aufgabenbereich zuständig für die Marktüberwachung im Kompetenzbereich des Kantons.
 1
 
-Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz25.
+9 Rechtsschutz und Strafbestimmungen
+Art. 89 *
+
+Beschwerdeverfahren
+
+Beschwerden gegen Verfügungen oder Entscheide, die in Anwendung
+dieses Erlasses ergehen, haben keine aufschiebende Wirkung.
+1
+
+Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz48).
 2
 
 3
@@ -1695,40 +1934,42 @@ Art. 90
 Strafbestimmungen
 
 Unter Vorbehalt der Strafbestimmungen des Bundesrechts wird mit
-Busse bis Fr. 100'000.- bestraft, wer vorsätzlich oder fahrlässig gegen
-die Art. 18, 19, 30, 32, 34-38, 45, 47, 49, 50, 60, 63, 72, 80-81 und
-83-86 verstösst.26
+Busse bis 100'000 Franken bestraft, wer vorsätzlich oder fahrlässig gegen Art. 18, 19, 30, 32, 34–38, 45, 47, 49, 50, 60, 63, 72, 80–81 oder
+83–85 verstösst. *
 1
 
 2
 
 Versuch und Gehilfenschaft sind strafbar.
 
-Anstelle einer juristischen Person sind die natürlichen Personen
-strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht festgestellt werden, wird die juristische Person oder die
-Gesellschaft zur Bezahlung der Busse verurteilt.
+Anstelle einer juristischen Person sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können
+diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 3
 
-30
-
-Gesundheitsgesetz, GesG)
-
-X.
-
-711.1
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
+10 Übergangs- und Schlussbestimmungen
 Art. 91
 
 Vollzug
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+1
+
 Art. 92
 
 Änderung des Sozialhilfegesetzes
 
-Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)14 wird wie folgt geändert: ...
+Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)49) wird wie folgt geändert: …
+1
+
+48)
+49)
+
+NG 265.1
+NG 761.1, A 1997, 165, 626
+
+32
+
+711.1
 Art. 93
 
 Übergangsbestimmungen
@@ -1740,9 +1981,9 @@ bewilligungspflichtig, erlischt die erteilte Bewilligung mit dem Inkrafttreten d
 Ist ein Beruf weiterhin bewilligungspflichtig, bleibt die bisherige Bewilligung in Kraft.
 2
 
-Personen, die beim Inkrafttreten dieses Gesetzes einen bewilligungspflichtigen Beruf des Gesundheitswesens ausüben und über 70
-Jahre alt sind, müssen binnen drei Monaten ein Gesuch gemäss
-Art. 264 Abs. 1 Ziff. 2 einreichen.
+Personen, die beim Inkrafttreten dieses Gesetzes einen bewilligungspflichtigen Beruf des Gesundheitswesens ausüben und über 70 Jahre
+alt sind, müssen binnen drei Monaten ein Gesuch gemäss Art. 264 1
+Ziff. 2 einreichen.
 3
 
 Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes eine
@@ -1759,86 +2000,93 @@ die Voraussetzungen von Art. 72 Abs. 2 nicht erfüllen, sind noch ein
 Jahr nach Inkrafttreten dieses Gesetzes zugelassen.
 6
 
-Art. 93a
+Art. 93a *
 
-Übergangsbestimmung zur Änderung
-vom 22. Oktober 2014
-1. Investitionsdarlehen für Pflegebetten22
+Übergangsbestimmung zur Änderung vom 22. Oktober
+2014
+1. Investitionsdarlehen für Pflegebetten
 
-Der Kanton hat den Leistungserbringern die jährlich geschuldete
-Rückzahlungsrate für Investitionsdarlehen für Pflegebetten gemäss
-Art. 41c zu erlassen:
-1. zu 100 Prozent in den Jahren 2015 bis 2021;
-1
-
-Stand: 1. Juli 2016
-
-31
-
-711.1
+Der Kanton hat den Leistungserbringern die jährlich geschuldete Rückzahlungsrate für Investitionsdarlehen für Pflegebetten gemäss Art. 41c
+zu erlassen:
+1.
+zu 100 Prozent in den Jahren 2015 bis 2021;
 2.
-3.
-
-Gesundheitsgesetz, GesG)
-
 zu zwei Dritteln in den Jahren 2022 bis 2026;
+3.
 zu einem Drittel in den Jahren 2027 bis 2031.
+1
 
 Bei einer Zweckentfremdung gemäss Art. 41g hat der Leistungserbringer zusätzlich die jährlich geschuldeten Rückzahlungsraten, die der
 Kanton gemäss Abs. 1 erlassen hat, nachträglich ohne Zinsen dem
 Kanton zurückzuzahlen. Die Rückzahlungsraten sind am Ende desjenigen Monats fällig, in dem die Zweckentfremdung erfolgt.
 2
 
-Art. 93b
+33
 
-2. Investitionsbeiträge an Pflegeheime22
+711.1
+Art. 93b *
 
-Wurden an Pflegeheime vor Inkrafttreten der Änderung vom 22. Oktober
-2014 Investitionsbeiträge ausgerichtet, gelten für diese Beiträge weiterhin die Bestimmungen des Gesetzes vom 29. Januar 1997 über die
-Sozialhilfe (Sozialhilfegesetz)14 und der Vollziehungsverordnung vom
-28. Mai 1991 zum Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)23, insbesondere
-die Bestimmungen zur Zweckentfremdung.
-Art. 93c
+2. Investitionsbeiträge an Pflegeheime
+
+Wurden an Pflegeheime vor Inkrafttreten der Änderung vom 22. Oktober 2014 Investitionsbeiträge ausgerichtet, gelten für diese Beiträge
+weiterhin die Bestimmungen des Gesetzes vom 29. Januar 1997 über
+die Sozialhilfe (Sozialhilfegesetz)50) und der Vollziehungsverordnung
+vom 28. Mai 1991 zum Sozialhilfegesetz betreffend die Leistungen von
+Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)51), insbesondere die Bestimmungen zur Zweckentfremdung.
+1
+
+Art. 93c *
 
 3. bedingt rückzahlbare, zinslose Darlehen an Heime
-für Betagte22
+für Betagte
 
 Wurden an Heime für Betagte vor Inkrafttreten der Änderung vom 22.
 Oktober 2014 bedingt rückzahlbare, zinslose Darlehen ausgerichtet,
 gelten unter Vorbehalt von Abs. 2 und 3 weiterhin die Bestimmungen
-des Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)14 und der Vollziehungsverordnung vom 28. Mai 1991 zum Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)23.
+des Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)52) und der Vollziehungsverordnung vom 28. Mai 1991 zum Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)53).
 1
 
-Die bisherigen Bestimmungen kommen nur für diejenigen Pflegebetten zur Anwendung, die vor Inkrafttreten dieses Gesetzes erstellt wurden.
+Die bisherigen Bestimmungen kommen nur für diejenigen Pflegebetten
+zur Anwendung, die vor Inkrafttreten dieses Gesetzes erstellt wurden.
 2
 
 Die Amortisation der Darlehen hat ab Inkrafttreten der Änderung vom
 22. Oktober 2014 in jährlichen Raten zu erfolgen. Die Raten sind derart
 zu bemessen, dass die Darlehen per 31. Dezember 2032 vollständig
-getilgt sind. § 16 der Sozialhilfeverordnung 223 ist nicht mehr anwendbar.
+getilgt sind. § 16 der Sozialhilfeverordnung 2 54) ist nicht mehr anwendbar.
 3
 
-Art. 93d
+Art. 93d *
 
-4. Investitionsdarlehen an Ersatzbauten22
+4. Investitionsdarlehen an Ersatzbauten
 
 An Ersatzbauten von Leistungserbringern, die gemäss Art. 62 ff. des
-Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)14
+Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 55)
+bedingt rückzahlbare, zinslose Darlehen erhalten haben, werden einmalig Investitionsdarlehen gemäss Art. 41a ff. ausgerichtet.
 1
 
-32
-
-Gesundheitsgesetz, GesG)
-
-711.1
-
-bedingt rückzahlbare, zinslose Darlehen erhalten haben, werden einmalig Investitionsdarlehen gemäss Art. 41a ff. ausgerichtet.
 Die bei Gewährung der Investitionsdarlehen bestehende Restschuld
 aus dem bedingt rückzahlbaren, zinslosen Darlehen ist mit Inbetriebnahme des Ersatzbaus dem Kanton zurückzuzahlen.
 2
 
-Der Anspruch auf Investitionsdarlehen erlischt, wenn nicht binnen
-fünf Jahren nach Inkrafttreten der Änderung vom 22. Oktober 2014 eine
+NG 761.1, A 1997, 165, 626
+A 1991, 991, 1588
+52)
+NG 761.1, A 1997, 165, 626
+53)
+A 1991, 991, 1588
+54)
+A 1991, 991, 1588
+55)
+NG 761.1, A 1997, 165, 626
+50)
+51)
+
+34
+
+711.1
+Der Anspruch auf Investitionsdarlehen erlischt, wenn nicht binnen fünf
+Jahren nach Inkrafttreten der Änderung vom 22. Oktober 2014 eine
 rechtskräftige Baubewilligung für die Ersatzbaute vorliegt. Bei Erlöschen
 des Anspruchs sind bereits geleistete Investitionsdarlehen zurückzuzahlen.
 3
@@ -1849,12 +2097,18 @@ Aufhebung bisherigen Rechts
 
 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind
 aufgehoben, insbesondere:
-1. das Gesetz vom 29. April 1973 über das Gesundheitswesen (Gesundheitsgesetz)15;
-2. die Verordnung vom 10. Dezember 1997 über die Berufe der Gesundheitspflege (Gesundheitsverordnung)16;
-3. die Vollziehungsverordnung vom 27. März 1981 zum Gesetz über
-das Kantonsspital (Spitalverordnung)17;
-4. Art. 3 Abs. 2 Ziff. 3 und Art. 8 Abs. 1 des Gesetzes vom 27. April
-1969 über das Veterinärwesen18.
+1.
+das Gesetz vom 29. April 1973 über das Gesundheitswesen (Gesundheitsgesetz)56);
+2.
+die Verordnung vom 10. Dezember 1997 über die Berufe der Gesundheitspflege (Gesundheitsverordnung)57);
+3.
+die Vollziehungsverordnung vom 27. März 1981 zum Gesetz über
+das Kantonsspital (Spitalverordnung)58);
+4.
+Art. 3 Abs. 2 Ziff. 3 und Art. 8 Abs. 1 des Gesetzes vom 27. April
+1969 über das Veterinärwesen59).
+1
+
 Art. 95
 1
 
@@ -1868,83 +2122,1256 @@ Kenntnis zu bringen.
 
 3
 
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens1 fest.
+Der Regierungsrat legt den Zeitpunkt des Inkrafttretens60) fest.
 
-______________________
-1
+A 1973, 673
+A 1997, 2125; A 1998, 261
+58)
+A 1981, 394, 730
+59)
+NG 826.1
+60)
+Volksabstimmung vom 28. September 2008, A 2008, 1943, 1944, 2127; A 2009, 199;
+Datum des Inkrafttretens: 1. März 2009
+56)
+57)
 
-A 2007, 889; Volksabstimmung vom 28. September 2008, A 2008, 1943, 1944, 2127; A
-2009, 199; Datum des Inkrafttretens: 1. März 2009
-2
-SR 818.101
-3
-SR 812.21
-4
-BBl 2004 5453
-5
-SR 832.10
-6
-SR 811.11
-7
-NG 312.1, 312.11
-8
-Art. 55a KVG, SR 832.10
-9
-SR 311.0
-Stand: 1. Juli 2016
-
-33
+35
 
 711.1
-10
+Änderungstabelle - Nach Beschluss
+Beschluss Inkrafttreten Element
 
-Gesundheitsgesetz, GesG)
+Änderung
 
-www.samw.ch
-SR 210
-12
-Art.27 a Abs. 2 VAM, SR 812.212.21
-13
-Art. 25b VAM, SR 812.212.21
-14
-NG 761.1, A 1997, 165, 626
-15
-A 1973, 673
-16
-A 1997, 2125; A 1998, 261
-17
-A 1981, 394, 730
-18
-NG 826.1
-19
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit
-1. Januar 2011
-20
-NG 742.1
-21
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012,
-558; in Kraft seit 1. Januar 2013
-22
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1856, A 2015, 52;
-in Kraft seit 1. Januar 2015
-23
-A 1991, 991, 1588
-24
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-25
-NG 265.1
-26
-Fassung gemäss Landratsbeschluss vom 20. April 2016, A 2016, 707; in Kraft seit
-1. Juli 2016, A 2016, 1201
-27
-SR 810.21
-28
-SR 810.30
-29
-SR 832.105
-30
-NG 265.5
-11
+Fundstelle
 
-34
+30.05.2007 01.03.2009
+
+Erlass
+
+Erstfassung
+
+A 2007, 889; A 2008, 1943, 1944,
+2127; A 2009, 199
+
+09.06.2010 01.01.2011
+
+Art. 14 Abs. 1, 6. geändert
+
+A 2010, 1093, 1575
+
+14.12.2011 01.01.2013
+
+Art. 47 Abs. 3, 1. geändert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 51
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 52
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 54
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 55
+
+aufgehoben
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 56 Abs. 2
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 56 Abs. 5
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 58 Abs. 2
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 59
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 60
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+14.12.2011 01.01.2013
+
+Art. 61 Abs. 1
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+22.10.2014 01.01.2015
+
+Titel 4.1
+
+geändert
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 38
+
+totalrevidiert
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Titel 4.2
+
+geändert
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 41a
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 41b
+
+totalrevidiert
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 41c
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 41d
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 41e
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 41f
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 41g
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 93a
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 93b
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 93c
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+22.10.2014 01.01.2015
+
+Art. 93d
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+27.05.2015 01.01.2016
+
+Art. 89
+
+totalrevidiert
+
+A 2015, 881, 1338
+
+20.04.2016 01.07.2016
+
+Art. 3 Abs. 1, 4a. eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 5 Abs. 1
+
+geändert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 7a
+
+totalrevidiert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 10a
+
+eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 12a
+
+eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 12b
+
+eingefügt
+
+A 2016, 707
+
+36
+
+711.1
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+20.04.2016 01.07.2016
+
+Art. 27 Abs. 1, 2. geändert
+
+20.04.2016 01.07.2016
+
+Art. 32
+
+Titel geändert A 2016, 707
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 32 Abs. 2
+
+geändert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 37
+
+totalrevidiert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 37a
+
+eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 37b
+
+eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 43a
+
+eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 45
+
+totalrevidiert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 45a
+
+eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 45b
+
+totalrevidiert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 47 Abs. 2, 5. aufgehoben
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 71
+
+aufgehoben
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 72
+
+totalrevidiert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 74
+
+totalrevidiert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 75
+
+totalrevidiert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 76
+
+aufgehoben
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 77
+
+aufgehoben
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 79a
+
+eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 80 Abs. 3
+
+geändert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 82
+
+aufgehoben
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 84
+
+totalrevidiert
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 86a
+
+eingefügt
+
+A 2016, 707
+
+20.04.2016 01.07.2016
+
+Art. 87
+
+aufgehoben
+
+A 2016, 707
+
+25.09.2019 01.01.2020
+
+Erlasstitel
+
+geändert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 12c
+
+eingefügt
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 12d
+
+eingefügt
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 12e
+
+eingefügt
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 18 Abs. 1
+
+geändert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 19
+
+totalrevidiert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 20 Abs. 1, 3. geändert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 21 Abs. 1
+
+geändert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 26 Abs. 4
+
+geändert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 38 Abs. 1, 2. geändert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 38 Abs. 1, 3. geändert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 45c
+
+eingefügt
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Titel 7.2
+
+geändert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 77a
+
+eingefügt
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 77b
+
+eingefügt
+
+A 2019, 1624, 2215
+
+37
+
+711.1
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+25.09.2019 01.01.2020
+
+Art. 83
+
+totalrevidiert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 85
+
+totalrevidiert
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 86
+
+aufgehoben
+
+A 2019, 1624, 2215
+
+25.09.2019 01.01.2020
+
+Art. 90 Abs. 1
+
+geändert
+
+A 2019, 1624, 2215
+
+38
+
+711.1
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+Erlass
+
+30.05.2007 01.03.2009
+
+Erstfassung
+
+A 2007, 889; A 2008, 1943, 1944,
+2127; A 2009, 199
+
+Erlasstitel
+
+25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+Art. 3 Abs. 1, 4a. 20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 5 Abs. 1
+
+20.04.2016 01.07.2016
+
+geändert
+
+A 2016, 707
+
+Art. 7a
+
+20.04.2016 01.07.2016
+
+totalrevidiert
+
+A 2016, 707
+
+Art. 10a
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 12a
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 12b
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 12c
+
+25.09.2019 01.01.2020
+
+eingefügt
+
+A 2019, 1624, 2215
+
+Art. 12d
+
+25.09.2019 01.01.2020
+
+eingefügt
+
+A 2019, 1624, 2215
+
+Art. 12e
+
+25.09.2019 01.01.2020
+
+eingefügt
+
+A 2019, 1624, 2215
+
+Art. 14 Abs. 1, 6. 09.06.2010 01.01.2011
+
+geändert
+
+A 2010, 1093, 1575
+
+Art. 18 Abs. 1
+
+25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+Art. 19
+
+25.09.2019 01.01.2020
+
+totalrevidiert
+
+A 2019, 1624, 2215
+
+Art. 20 Abs. 1, 3. 25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+Art. 21 Abs. 1
+
+25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+Art. 26 Abs. 4
+
+25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+Art. 27 Abs. 1, 2. 20.04.2016 01.07.2016
+
+geändert
+
+A 2016, 707
+
+Art. 32
+
+20.04.2016 01.07.2016
+
+Titel geändert A 2016, 707
+
+Art. 32 Abs. 2
+
+20.04.2016 01.07.2016
+
+geändert
+
+A 2016, 707
+
+Art. 37
+
+20.04.2016 01.07.2016
+
+totalrevidiert
+
+A 2016, 707
+
+Art. 37a
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 37b
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Titel 4.1
+
+22.10.2014 01.01.2015
+
+geändert
+
+A 2014, 1856, A 2015, 52
+
+Art. 38
+
+22.10.2014 01.01.2015
+
+totalrevidiert
+
+A 2014, 1856, A 2015, 52
+
+Art. 38 Abs. 1, 2. 25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+Art. 38 Abs. 1, 3. 25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+Titel 4.2
+
+22.10.2014 01.01.2015
+
+geändert
+
+A 2014, 1856, A 2015, 52
+
+Art. 41a
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+Art. 41b
+
+22.10.2014 01.01.2015
+
+totalrevidiert
+
+A 2014, 1856, A 2015, 52
+
+Art. 41c
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+Art. 41d
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+Art. 41e
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+Art. 41f
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+39
+
+711.1
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+Art. 41g
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+Art. 43a
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 45
+
+20.04.2016 01.07.2016
+
+totalrevidiert
+
+A 2016, 707
+
+Art. 45a
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 45b
+
+20.04.2016 01.07.2016
+
+totalrevidiert
+
+A 2016, 707
+
+Art. 45c
+
+25.09.2019 01.01.2020
+
+eingefügt
+
+A 2019, 1624, 2215
+
+Art. 47 Abs. 2, 5. 20.04.2016 01.07.2016
+
+aufgehoben
+
+A 2016, 707
+
+Art. 47 Abs. 3, 1. 14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 51
+
+14.12.2011 01.01.2013
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+Art. 52
+
+14.12.2011 01.01.2013
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+Art. 54
+
+14.12.2011 01.01.2013
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+Art. 55
+
+14.12.2011 01.01.2013
+
+aufgehoben
+
+A 2011, 1743; A 2012, 558
+
+Art. 56 Abs. 2
+
+14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 56 Abs. 5
+
+14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 58 Abs. 2
+
+14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 59
+
+14.12.2011 01.01.2013
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+Art. 60
+
+14.12.2011 01.01.2013
+
+totalrevidiert
+
+A 2011, 1743; A 2012, 558
+
+Art. 61 Abs. 1
+
+14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 71
+
+20.04.2016 01.07.2016
+
+aufgehoben
+
+A 2016, 707
+
+Art. 72
+
+20.04.2016 01.07.2016
+
+totalrevidiert
+
+A 2016, 707
+
+Art. 74
+
+20.04.2016 01.07.2016
+
+totalrevidiert
+
+A 2016, 707
+
+Art. 75
+
+20.04.2016 01.07.2016
+
+totalrevidiert
+
+A 2016, 707
+
+Art. 76
+
+20.04.2016 01.07.2016
+
+aufgehoben
+
+A 2016, 707
+
+Art. 77
+
+20.04.2016 01.07.2016
+
+aufgehoben
+
+A 2016, 707
+
+Titel 7.2
+
+25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+Art. 77a
+
+25.09.2019 01.01.2020
+
+eingefügt
+
+A 2019, 1624, 2215
+
+Art. 77b
+
+25.09.2019 01.01.2020
+
+eingefügt
+
+A 2019, 1624, 2215
+
+Art. 79a
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 80 Abs. 3
+
+20.04.2016 01.07.2016
+
+geändert
+
+A 2016, 707
+
+Art. 82
+
+20.04.2016 01.07.2016
+
+aufgehoben
+
+A 2016, 707
+
+Art. 83
+
+25.09.2019 01.01.2020
+
+totalrevidiert
+
+A 2019, 1624, 2215
+
+Art. 84
+
+20.04.2016 01.07.2016
+
+totalrevidiert
+
+A 2016, 707
+
+Art. 85
+
+25.09.2019 01.01.2020
+
+totalrevidiert
+
+A 2019, 1624, 2215
+
+Art. 86
+
+25.09.2019 01.01.2020
+
+aufgehoben
+
+A 2019, 1624, 2215
+
+Art. 86a
+
+20.04.2016 01.07.2016
+
+eingefügt
+
+A 2016, 707
+
+Art. 87
+
+20.04.2016 01.07.2016
+
+aufgehoben
+
+A 2016, 707
+
+Art. 89
+
+27.05.2015 01.01.2016
+
+totalrevidiert
+
+A 2015, 881, 1338
+
+Art. 90 Abs. 1
+
+25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
+
+40
+
+711.1
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+Art. 93a
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+Art. 93b
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+Art. 93c
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+Art. 93d
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
+
+41
