@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.1/versions/6354/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.1/versions/8127/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 14.11.1991 (Fassung in Kraft getreten am 01.01.2013)
+vom 14.11.1991 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -369,6 +369,32 @@ Abgeklärt werden insbesondere die folgenden Einzelheiten:
 
 <sup>1</sup> Die Kosten aus diesem Gesetz werden unter den Gemeinden im Verhältnis ihrer zivilrechtlichen Bevölkerungszahl aufgeteilt.
 
+# 4a Bericht über die soziale Situation und die Armut
+
+###### Art. 34c Allgemeines
+
+<sup>1</sup> Der Staatsrat überweist dem Grossen Rat einmal pro Legislaturperiode einen Bericht über die soziale Situation und die Armut, welcher der Beobachtung der Entwicklung der Armutsproblematik im Kanton und der vorausschauenden Planung von Präventionsmassnahmen zugunsten der betroffenen Bevölkerungsgruppen dient.
+
+<sup>2</sup> Der Bericht wird vom Kantonalen Sozialamt erstellt. Er beinhaltet einen quantitativen und einen qualitativen Teil, die ein vielschichtiges Verständnis der Armutsproblematik ermöglichen. Er kann ausserdem eine Längsschnittanalyse der Lebensverläufe enthalten.
+
+###### Art. 34d Bearbeitung personenbezogener Daten
+
+<sup>1</sup> Der Bericht über die soziale Situation und die Armut basiert auf einer eigens dafür erstellten Datenbank, die folgende verfügbare Daten verwendet:
+
+- a) Steuerdaten, die von der Kantonalen Steuerverwaltung zur Verfügung gestellt werden;
+- b) in den Einwohnerregistern der Gemeinden verzeichnete Daten, die auf der kantonalen Informatikplattform gemäss Artikel 16 des Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle enthalten sind und vom Amt für Bevölkerung und Migration zur Verfügung gestellt werden;
+- c) Daten der Sozialhilfe, die vom Kantonalen Sozialamt zur Verfügung gestellt werden;
+- d) Daten in Zusammenhang mit den Ausbildungsbeiträgen, die vom Amt für Ausbildungsbeiträge zur Verfügung gestellt werden;
+- e) Daten in Zusammenhang mit den AHV/IV-Ergänzungsleistungen, die von der Kantonalen Sozialversicherungsanstalt zur Verfügung gestellt werden.
+
+<sup>2</sup> Die Dienststellen und Anstalten, welche die für die Erarbeitung des Berichts notwendigen Daten verarbeiten, übermitteln diese von Amtes wegen einmal pro Legislaturperiode an das für die Statistik zuständige Amt[^3].
+
+<sup>3</sup> Das für die Statistik zuständige Amt ist berechtigt, zur Erfüllung seiner Aufgaben in Zusammenhang mit der Erstellung des Berichts die AHV-Nummer zu verwenden. Es führt die erforderlichen Datenabgleiche durch und übermittelt die Ergebnisse in anonymisierter Form an das kantonale Sozialamt.
+
+<sup>4</sup> Das für die Statistik zuständige Amt bewahrt die Daten, die für die Erstellung des Berichts notwendig sind, während 15 Jahren in nicht anonymisierter Form auf, damit eine Längsschnittanalyse der Lebensverläufe über drei Legislaturperioden gemacht werden kann. Diese Daten dürfen ausschliesslich für die Erstellung des Berichts verwendet werden und müssen nach Ablauf der Aufbewahrungsfrist vernichtet werden.
+
+<sup>5</sup> Der Staatsrat legt fest, welche Daten übermittelt, wie sie übermittelt und wie lange sie aufbewahrt werden müssen und schreibt vor, welche Sicherheitsmassnahmen zu ergreifen sind, damit die Vertraulichkeit und der Schutz der verarbeiteten Daten gewährleistet werden.
+
 # 5 Rechtsmittel und Strafbestimmungen
 
 ###### Art. 35 Einsprache
@@ -422,7 +448,7 @@ Abgeklärt werden insbesondere die folgenden Einzelheiten:
 
 ###### Art. 43 Vollzug und Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^3]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^4]
 
 <sup>2</sup> Innerhalb von zwei Jahren nach der Promulgierung dieses Gesetzes müssen die Gemeinden alle für die Durchführung dieses Gesetzes erforderlichen Massnahmen treffen. Kommen die Gemeinden dieser Verpflichtung nicht nach, so bildet der Staatsrat die Sozialdienste und die Sozialkommissionen auf Kosten der Gemeinden.
 
@@ -504,6 +530,9 @@ BL/AGS 1991 f 657 / d 671
 | 13.09.2012 | Art. 22a | geändert | 01.01.2013 | 2012_085 |
 | 13.09.2012 | Art. 34 | geändert | 01.01.2013 | 2012_085 |
 | 13.09.2012 | Art. 37 | geändert | 01.01.2013 | 2012_085 |
+| 21.11.2019 | Abschnitt 4a | eingefügt | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 34c | eingefügt | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 34d | eingefügt | 01.01.2020 | 2019_091 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -566,6 +595,9 @@ BL/AGS 1991 f 657 / d 671
 | Art. 34a | eingefügt | 26.11.1998 | 01.01.2000 | BL/AGS 1998 f 574 / d 581 |
 | Art. 34b | eingefügt | 26.11.1998 | 01.01.2000 | BL/AGS 1998 f 574 / d 581 |
 | Art. 34b | geändert | 16.11.2009 | 01.01.2011 | 2009_123 |
+| Abschnitt 4a | eingefügt | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 34c | eingefügt | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 34d | eingefügt | 21.11.2019 | 01.01.2020 | 2019_091 |
 | Abschnitt 5 | geändert | 26.11.1998 | 01.01.2000 | BL/AGS 1998 f 574 / d 581 |
 | Art. 36 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 37 | geändert | 26.11.1998 | 01.01.2000 | BL/AGS 1998 f 574 / d 581 |
@@ -580,4 +612,5 @@ BL/AGS 1991 f 657 / d 671
 
 [^1]: Heute: Direktion für Gesundheit und Soziales.
 [^2]: Heute: Direktion für Gesundheit und Soziales.
-[^3]: Datum des Inkrafttretens: 1. Juli 1994, mit Ausnahme des Artikels 43 Abs. 2, der schon am 7. April 1992 in Kraft getreten ist (StRB 07.04.1992).
+[^3]: Heute: Amt für Statistik und Daten.
+[^4]: Datum des Inkrafttretens: 1. Juli 1994, mit Ausnahme des Artikels 43 Abs. 2, der schon am 7. April 1992 in Kraft getreten ist (StRB 07.04.1992).

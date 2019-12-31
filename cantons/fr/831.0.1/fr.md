@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.1/versions/6354/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.1/versions/8127/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'aide sociale
 
 (LASoc)
 
-du 14.11.1991 (version entrée en vigueur le 01.01.2013)
+du 14.11.1991 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -369,6 +369,32 @@ L'enquête porte en particulier sur les éléments suivants:
 
 <sup>1</sup> Les frais incombant aux communes en vertu de la présente loi sont répartis au prorata du chiffre de leur population dite légale.
 
+# 4a Rapport sur la situation sociale et la pauvreté
+
+###### Art. 34c En général
+
+<sup>1</sup> Le Conseil d'Etat transmet une fois par législature au Grand Conseil un rapport sur la situation sociale et la pauvreté, qui vise à suivre l'évolution de la question de la pauvreté dans le canton et à anticiper les mesures de prévention en faveur des populations concernées.
+
+<sup>2</sup> Le rapport est établi par le Service de l'action sociale. Il comprend une partie quantitative et une partie qualitative qui permettent de fournir une compréhension multidimensionnelle de la question de la pauvreté. Il peut en outre comprendre une analyse longitudinale des parcours de vie.
+
+###### Art. 34d Traitement de données à caractère personnel
+
+<sup>1</sup> Le rapport sur la situation sociale et la pauvreté se fonde sur une base de données spécialement créée qui s'appuie sur les données disponibles suivantes:
+
+- a) des données fiscales, fournies par le Service cantonal des contributions;
+- b) des données des registres communaux des habitants comprises sur la plate-forme informatique cantonale prévue à l'article 16 de la loi du 23 mai 1986 sur le contrôle des habitants, fournies par le Service de la population et des migrants;
+- c) des données de l'aide sociale, fournies par le Service de l'action sociale;
+- d) des données liées aux subsides de formation, fournies par le Service des subsides de formation;
+- e) des données des prestations complémentaires à l'AVS-AI, fournies par l'Etablissement cantonal des assurances sociales.
+
+<sup>2</sup> Les services et les établissements traitant des données nécessaires à l'élaboration du rapport les transmettent d'office, une fois par législature, au service chargé de la statistique[^3].
+
+<sup>3</sup> Dans l'accomplissement de ses tâches en lien avec l'établissement du rapport, le service chargé de la statistique est autorisé à faire usage du numéro AVS. Il procède aux appariements de données nécessaires et transmet les résultats obtenus, sous une forme anonymisée, au Service de l'action sociale.
+
+<sup>4</sup> Le service chargé de la statistique conserve pendant quinze ans les données nécessaires à l'établissement du rapport sous une forme non anonymisée, permettant ainsi l'analyse longitudinale des parcours de vie sur trois législatures. Ces données ne peuvent pas être utilisées à d'autres fins que l'établissement du rapport et doivent être détruites à la fin du délai de conservation.
+
+<sup>5</sup> Le Conseil d'Etat précise les données à transmettre, spécifie les modalités de transmission et la durée de conservation des données et édicte les mesures de sécurité à prendre afin que soient garanties la confidentialité et la protection des données traitées.
+
 # 5 Voies de droit et dispositions pénales
 
 ###### Art. 35 Réclamation
@@ -422,7 +448,7 @@ L'enquête porte en particulier sur les éléments suivants:
 
 ###### Art. 43 Exécution et entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi, dont il fixe la date d'entrée en vigueur.[^3]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi, dont il fixe la date d'entrée en vigueur.[^4]
 
 <sup>2</sup> Dans les deux ans qui suivent la promulgation de la présente loi, les communes ont l'obligation de prendre toutes les mesures nécessaires à son application. A défaut, le Conseil d'Etat crée les services sociaux et constitue les commissions sociales, aux frais des communes.
 
@@ -504,6 +530,9 @@ BL/AGS 1991 f 657 / d 671
 | 13.09.2012 | Art. 22a | modifié | 01.01.2013 | 2012_085 |
 | 13.09.2012 | Art. 34 | modifié | 01.01.2013 | 2012_085 |
 | 13.09.2012 | Art. 37 | modifié | 01.01.2013 | 2012_085 |
+| 21.11.2019 | Section 4a | introduit | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 34c | introduit | 01.01.2020 | 2019_091 |
+| 21.11.2019 | Art. 34d | introduit | 01.01.2020 | 2019_091 |
 
 # Tableau des modifications – Par article
 
@@ -566,6 +595,9 @@ BL/AGS 1991 f 657 / d 671
 | Art. 34a | introduit | 26.11.1998 | 01.01.2000 | BL/AGS 1998 f 574 / d 581 |
 | Art. 34b | introduit | 26.11.1998 | 01.01.2000 | BL/AGS 1998 f 574 / d 581 |
 | Art. 34b | modifié | 16.11.2009 | 01.01.2011 | 2009_123 |
+| Section 4a | introduit | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 34c | introduit | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 34d | introduit | 21.11.2019 | 01.01.2020 | 2019_091 |
 | Section 5 | modifié | 26.11.1998 | 01.01.2000 | BL/AGS 1998 f 574 / d 581 |
 | Art. 36 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 37 | modifié | 26.11.1998 | 01.01.2000 | BL/AGS 1998 f 574 / d 581 |
@@ -580,4 +612,5 @@ BL/AGS 1991 f 657 / d 671
 
 [^1]: Actuellement: Direction de la santé et des affaires sociales.
 [^2]: Actuellement: Direction de la santé et des affaires sociales.
-[^3]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 1994, à l'exception de l'art. 43 al. 2 déjà entré en vigueur le 7 avril 1992 (ACE 07.04.1992).
+[^3]: Actuellement: Service de la statistique et de la donnée.
+[^4]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 1994, à l'exception de l'art. 43 al. 2 déjà entré en vigueur le 7 avril 1992 (ACE 07.04.1992).
