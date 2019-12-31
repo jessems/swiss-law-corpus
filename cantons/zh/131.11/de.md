@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.11"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/134343/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/191061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24059"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ mung zu einem Geschäft die Abstimmungsfrage bekannt.
 der Gemeinde2 Die Stimmberechtigten erhalten einen vorgedruckten Stimmzetversammlung
 tel und Schreibzeug. Die Versammlungsleitung stellt die Anzahl ausgegebener Stimmzettel fest.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 1
 
@@ -127,7 +127,7 @@ jahres und mit der letzten Jahresrechnung.
 § 14. Verweigert das Budgetorgan die Aufnahme gebundener Aus- Prüfung gebungaben ins Budget, kann der Gemeindevorstand diesen Beschluss beim dener Ausgaben
 Bezirksrat aufsichtsrechtlich überprüfen lassen.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 3
 
@@ -215,7 +215,7 @@ d. der Gesamtbetrag die Wesentlichkeitsgrenze übersteigt.
 3 Die Bildung, Verwendung und Auflösung von Rückstellungen werden über die Aufwand- und Ausgabenkonten verbucht.
 4 Die Vorgänge gemäss Abs. 3 werden im Rückstellungsspiegel erläutert.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 5
 
@@ -309,7 +309,7 @@ ordnungsgemässen Buchführung und Aufbewahrung einzuhalten.
 formationsträger zulässig, namentlich Papier, Bildträger und Daten- a. Zulässigkeit
 träger.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 7
 
@@ -395,7 +395,7 @@ zerischen Prüfungsstandards der EXPERTsuisse*.
 
 *Bezugsquelle: www.expertsuisse.ch. Einsehbar beim Gemeindeamt des Kantons
 Zürich.
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 9
 
@@ -483,7 +483,7 @@ und
 b. die den beteiligten Gemeinden unter der Annahme ihres Zusammenschlusses auf der Grundlage eines rechnerischen Steuerfusses
 gemäss Abs. 2 in den vier Jahren vor dem Zusammenschluss durchschnittlich zugestanden hätten.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 11
 
@@ -555,7 +555,9 @@ seit 1. Januar 2018.
 Kraft seit 1. Januar 2019.
 10 Fassung gemäss RRB vom 29. August 2018 (OS 73, 523; ABl 2018-09-07). In
 Kraft seit 1. Januar 2019.
-1. 1. 19 - 103
+11 Fassung gemäss RRB vom 22. Mai 2019 (OS 74, 555; ABl 2019-05-31). In Kraft
+seit 1. Januar 2020.
+1. 10. 20 - 110
 
 13
 
@@ -706,7 +708,7 @@ Film und Kino
 Massenmedien
 Antennen- und Kabelanlagen (Gemeindebetrieb)
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 15
 
@@ -825,7 +827,7 @@ Alimentenbevorschussung und -inkasso
 Jugendschutz
 Kinder- und Jugendheime
 Leistungen an Familien
-Kinderkrippen und Kinderhorte
+Kindertagesstätten* und Kinderhorte
 Arbeitslosigkeit
 Leistungen an Arbeitslose
 Arbeitslosigkeit, Übriges
@@ -853,7 +855,6 @@ Hilfsaktionen im Ausland
 62
 621
 622
-629
 
 Verkehr und Nachrichtenübermittlung
 Strassenverkehr
@@ -866,11 +867,11 @@ Strassen, Übriges
 Öffentlicher Verkehr
 Öffentliche Verkehrsinfrastruktur
 Regional- und Agglomerationsverkehr
-Öffentlicher Verkehr, Übriges
-
-1. 1. 19 - 103
 
 131.11
+
+* Redaktionell angepasst.
+1. 10. 20 - 110
 
 17
 
@@ -878,6 +879,7 @@ Regional- und Agglomerationsverkehr
 
 Gemeindeverordnung (VGG)
 
+629
 63
 631
 632
@@ -887,6 +889,7 @@ Gemeindeverordnung (VGG)
 640
 6401
 
+Öffentlicher Verkehr, Übriges
 Verkehr, Übriges
 Schifffahrt
 Luft- und Raumfahrt
@@ -923,7 +926,6 @@ Kommunikationsnetzwerke/Glasfasernetze
 77
 771
 7719
-779
 
 Umweltschutz und Raumordnung
 Wasserversorgung
@@ -951,7 +953,6 @@ Luftreinhaltung und Klimaschutz
 Übriger Umweltschutz
 Friedhof und Bestattung
 Regionale Friedhoforganisation
-Umweltschutz, Übriges
 
 18
 
@@ -959,10 +960,12 @@ Gemeindeverordnung (VGG)
 
 131.11
 
+779
 79
 790
 7909
 
+Umweltschutz, Übriges
 Raumordnung
 Raumordnung
 Regionale Planungsgruppen
@@ -1031,7 +1034,7 @@ Fernwärmebetrieb Energie, Übriges (Gemeindebetrieb)
 8790
 8791
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 19
 
@@ -1144,7 +1147,7 @@ Sachgruppe Bezeichnung
 1043.2
 1044
 1045
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 Bilanz
 Aktiven
@@ -1189,7 +1192,7 @@ Aktive RA übriger betrieblicher Ertrag
 1061
 1062
 1063
-107
+10711
 1070
 1071
 1072
@@ -1229,7 +1232,7 @@ Handelswaren
 Roh- und Hilfsmaterial
 Halb- und Fertigfabrikate
 Angefangene Arbeiten
-Finanzanlagen
+Langfristige Finanzanlagen
 Aktien und Anteilscheine
 Verzinsliche Anlagen
 Langfristige Forderungen
@@ -1300,7 +1303,7 @@ Gemeindeverordnung (VGG)
 1441.1–9
 1442
 1442.0
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -1429,14 +1432,43 @@ Gemeindeverordnung (VGG)
 
 1455.1–9
 1456
-
-131.11
-
+1456.0
+1456.1–9
+1457
+1457.0
+1457.1–9
+1458
+1458.0
+1458.1–9
+146
+1460
+1460.0
+1460.1–9
+1461
+1461.0
+1461.1–9
+1462
+1462.0
+1462.1–9
+1463
+1463.0
+1463.1–9
+1464
+1464.0
+1464.1–9
+1465
+1465.0
+1465.1–9
+1466
 1466.0
 1466.1–9
 1467
 1467.0
 1467.1–9
+
+1. 10. 20 - 110
+
+131.11
 
 Eigenwirtschaftsbetriebe
 Beteiligungen an privaten Organisationen ohne Erwerbszweck
@@ -1475,38 +1507,7 @@ Investitionsbeiträge an private Haushalte
 Allgemeiner Haushalt
 Eigenwirtschaftsbetriebe
 
-1. 1. 19 - 103
-
 25
-
-1456.0
-1456.1–9
-1457
-1457.0
-1457.1–9
-1458
-1458.0
-1458.1–9
-146
-1460
-1460.0
-1460.1–9
-1461
-1461.0
-1461.1–9
-1462
-1462.0
-1462.1–9
-1463
-1463.0
-1463.1–9
-1464
-1464.0
-1464.1–9
-1465
-1465.0
-1465.1–9
-1466
 
 131.11
 
@@ -1620,7 +1621,7 @@ Gemeindeverordnung (VGG)
 2083
 2084
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -1778,7 +1779,7 @@ Gemeindeverordnung (VGG)
 3043
 3049
 305
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -1936,7 +1937,7 @@ Gemeindeverordnung (VGG)
 3162
 3169
 317
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -2091,9 +2092,9 @@ Gemeindeverordnung (VGG)
 3439
 344
 3440
-3440.0
+3440.011
 3440.1
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -2132,7 +2133,7 @@ Nicht baulicher Unterhalt Liegenschaften FV
 Übriger Liegenschaftsaufwand FV
 Wertberichtigungen Anlagen FV
 Wertberichtigungen Finanzanlagen FV
-Wertberichtigungen Wertschriften FV
+Wertberichtigungen übrige Finanzanlagen FV
 Wertberichtigungen Darlehen FV
 33
 
@@ -2248,7 +2249,7 @@ Gemeindeverordnung (VGG)
 364
 3640
 3640.0
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -2383,7 +2384,7 @@ Gemeindeverordnung (VGG)
 3700
 3701
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -2532,7 +2533,7 @@ Gemeindeverordnung (VGG)
 4011.1
 4011.2
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -2693,7 +2694,7 @@ Gemeindeverordnung (VGG)
 4410.9
 4411
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -2752,15 +2753,15 @@ Gewinne aus Verkäufen von Sachanlagen FV
 4432
 4439
 444
-4440
-4441
-4442
-4443
-4443.0
-4443.4
-4449
-4449.6
-4449.9
+444011
+444111
+444211
+444311
+4443.011
+4443.411
+444911
+4449.611
+4449.911
 445
 4450
 4451
@@ -2789,15 +2790,15 @@ Vergütung für Dienstwohnungen FV
 Vergütung für Benützungen Liegenschaften FV
 Übriger Liegenschaftenertrag FV
 Wertberichtigungen Anlagen Finanzvermögen
-Marktwertanpassungen Wertschriften FV
-Marktwertanpassungen Darlehen FV
-Marktwertanpassungen Beteiligungen FV
-Marktwertanpassungen Liegenschaften FV
-Marktwertanpassungen Grundstücke FV
-Marktwertanpassungen Gebäude FV
-Marktwertanpassungen übrige Sachanlagen FV
-Marktwertanpassungen Mobilien FV
-Marktwertanpassungen übrige Sachanlagen FV
+Wertberichtigungen übrige Finanzanlagen FV
+Wertberichtigungen Darlehen FV
+Wertberichtigungen Beteiligungen FV
+Wertberichtigungen Liegenschaften FV
+Wertberichtigungen Grundstücke FV
+Wertberichtigungen Gebäude FV
+Wertberichtigungen übrige Sachanlagen FV
+Wertberichtigungen Mobilien FV
+Wertberichtigungen übrige Sachanlagen FV
 Finanzertrag aus Darlehen und Beteiligungen des
 Verwaltungsvermögens
 Erträge aus Darlehen VV
@@ -2833,7 +2834,7 @@ Gemeindeverordnung (VGG)
 4510
 4511
 46
-460
+46011
 4600
 4600.5
 4601
@@ -2850,7 +2851,7 @@ Gemeindeverordnung (VGG)
 4612
 4613
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -2874,7 +2875,7 @@ Eigenkapital
 Entnahmen aus Spezialfinanzierungen des EK
 Entnahmen aus Fonds EK
 Transferertrag
-Ertragsanteile
+Ertragsanteile von Dritten
 Anteil an Bundeserträgen
 Anteil am Ertrag eidg. Mineralölsteuer
 Anteil an Kantonserträgen und Konkordaten
@@ -2998,7 +2999,7 @@ Gemeindeverordnung (VGG)
 4707
 4708
 48
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -3147,7 +3148,7 @@ Gemeindeverordnung (VGG)
 540
 5400
 541
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -3302,7 +3303,7 @@ Gemeindeverordnung (VGG)
 5750
 576
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -3454,7 +3455,7 @@ Gemeindeverordnung (VGG)
 636
 6360
 637
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -3598,7 +3599,7 @@ Gemeindeverordnung (VGG)
 6660
 667
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -3742,7 +3743,7 @@ Gemeindeverordnung (VGG)
 759
 7590
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 131.11
 
@@ -3930,7 +3931,7 @@ Aufwandüberschuss
 879
 8790
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 57
 
@@ -4003,10 +4004,11 @@ Bilanzsumme – zweckgebundene Mittel
 
 Die Eigenkapitalquote wird aus den Beträgen der folgenden Sachgruppen der
 Bilanz gemäss Anhang 1 Ziff. 2 berechnet:
-Eigenkapitalquote (in %) = (299 + 294 + 2961 ) × 100
+Eigenkapitalquote (in %) =
+(299 + 294 + 2961) × 100
 2 – 209 – 290 – 291 – 292 – 293
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 59
 
@@ -4071,7 +4073,7 @@ Einwohnerbestand
 Der Einwohnerbestand richtet sich nach der Einwohnerzahl gemäss § 8 lit. e des Finanzausgleichsgesetzes vom 12. Juli 20104 und § 1
 FAV5.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 61
 
@@ -4177,7 +4179,7 @@ Standard
 15
 Mietverhältnis
 30. Mietliegenschaften; bauliche Anpassungen bei befristetem
-~
+–
 Mietverhältnis gemäss Mietvertrag
 31. Kommunale Wohn- und Gewerbeliegenschaften
 33
@@ -4230,7 +4232,7 @@ BKP-Nr. 9)
 BKP = Baukostenplan
 WBFV = Wohnbauförderungsverordnung vom 1. Juni 2005
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 63
 
@@ -4363,7 +4365,7 @@ H+ Die Spitäler der Schweiz
 Betriebliches Rechnungswesen im Spital
 
 * Einsehbar beim Gemeindeamt des Kantons Zürich.
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 65
 
