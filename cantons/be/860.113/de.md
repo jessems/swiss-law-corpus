@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/102690/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/182806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.08.2019)
+vom 02.11.2011 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -556,12 +556,12 @@ Art. 29
 Minimal- und Maximaltarif
 1
 Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 43'000
-Franken erhoben und beträgt 0.78 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
+Franken erhoben und beträgt 0.79 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
 2
 
 Die Maximalgebühr wird ab einem massgebenden Einkommen von 160'000
 Franken erhoben und beträgt je Betreuungsstunde für Kindertagesstätten
-12.24 Franken und Tagesfamilien 9.41 Franken. *
+12.35 Franken und Tagesfamilien 9.49 Franken. *
 Art. 30
 Gebührenberechnung
 1
@@ -1107,8 +1107,8 @@ Anrechenbar sind die Normkosten für die gemäss Ermächtigung zugelassenen und 
 
 Die Normkosten für die Betreuung je Kind und Stunde betragen bei maximal
 neun Stunden pro Tag und 240 Tagen pro Jahr *
-a * in Kindertagesstätten 12.24 Franken und
-b * in Tagesfamilien 9.41 Franken.
+a * in Kindertagesstätten 12.35 Franken und
+b * in Tagesfamilien 9.49 Franken.
 3
 Die vollen Normkosten können nur geltend gemacht werden, sofern das
 Angebot bei Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr zur Verfügung steht.
@@ -1374,7 +1374,7 @@ Höchstbetrag der anrechenbaren Beiträge
 Der in den Ermächtigungen festgelegte Höchstbetrag besteht aus *
 a*
 
-einem Grundbetrag von 79.53 Franken multipliziert mit der Anzahl Kinder
+einem Grundbetrag von 80.25 Franken multipliziert mit der Anzahl Kinder
 und Jugendliche bis zum vollendeten zwanzigsten Altersjahr des entsprechenden Einzugsgebiets,
 b
 einem Zusatzbetrag gemäss Soziallastenindex und
@@ -1510,6 +1510,11 @@ Kinderbetreuung über das Gebühren- und das Betreuungsgutscheinsystem erfolgt, 
 Art. T4-5 *
 1
 Die Änderungen der Artikel 25 und 29 werden erst ab 1. August 2019 anwendbar.
+
+T5 Übergangsbestimmung der Änderung vom 03.02.2020 *
+Art. T5-1 *
+1
+Die Änderung des Artikels 29 wird erst ab 1. August 2020 anwendbar.
 
 Bern, 2. November 2011
 
@@ -2009,6 +2014,13 @@ Beschluss
 13.02.2019
 09.10.2019
 09.10.2019
+03.02.2020
+03.02.2020
+03.02.2020
+03.02.2020
+03.02.2020
+03.02.2020
+03.02.2020
 
 32
 Inkrafttreten
@@ -2040,6 +2052,13 @@ Inkrafttreten
 01.04.2019
 01.08.2019
 01.08.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Art. 34g
@@ -2070,6 +2089,13 @@ Art. T4-5
 Anhang 1a
 Art. 29 Abs. 1
 Art. 29 Abs. 2
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
+Art. 59 Abs. 1, a
+Titel T5
+Art. T5-1
 
 Änderung
 eingefügt
@@ -2100,6 +2126,13 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 19-009
@@ -2130,6 +2163,13 @@ BAG-Fundstelle
 19-009
 19-053
 19-053
+20-017
+20-017
+20-017
+20-017
+20-017
+20-017
+20-017
 
 33
 
@@ -2363,6 +2403,8 @@ Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
@@ -2401,8 +2443,6 @@ Art. 36 Abs. 1, c
 Art. 37 Abs. 2
 Art. 37 Abs. 2
 Art. 37 Abs. 2
-Art. 37 Abs. 2, a
-Art. 37 Abs. 2, a
 
 34
 Beschluss
@@ -2411,6 +2451,7 @@ Beschluss
 09.02.2018
 13.02.2019
 09.10.2019
+03.02.2020
 27.03.2012
 03.03.2014
 27.04.2015
@@ -2419,6 +2460,7 @@ Beschluss
 09.02.2018
 13.02.2019
 09.10.2019
+03.02.2020
 13.02.2019
 13.02.2019
 13.02.2019
@@ -2449,8 +2491,6 @@ Beschluss
 17.03.2012
 03.03.2014
 27.04.2015
-25.01.2016
-06.02.2017
 
 Inkrafttreten
 01.08.2016
@@ -2458,6 +2498,7 @@ Inkrafttreten
 01.01.2018
 01.04.2019
 01.08.2019
+01.01.2020
 01.08.2012
 01.08.2014
 01.08.2015
@@ -2466,6 +2507,7 @@ Inkrafttreten
 01.01.2018
 01.04.2019
 01.08.2019
+01.01.2020
 01.04.2019
 01.04.2019
 01.04.2019
@@ -2496,10 +2538,10 @@ Inkrafttreten
 01.01.2012
 01.01.2014
 01.01.2015
-01.01.2016
-01.01.2017
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2543,8 +2585,6 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
 16-010
@@ -2552,6 +2592,7 @@ BAG-Fundstelle
 18-017
 19-009
 19-053
+20-017
 12-32
 14-33
 15-38
@@ -2560,6 +2601,7 @@ BAG-Fundstelle
 18-017
 19-009
 19-053
+20-017
 19-009
 19-009
 19-009
@@ -2590,13 +2632,15 @@ BAG-Fundstelle
 12-32
 14-33
 15-38
-16-010
-17-014
 
 35
 Element
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
@@ -2604,6 +2648,7 @@ Art. 37 Abs. 2, b
 Art. 43a
 Art. 47 Abs. 1, c
 Art. 59 Abs. 1
+Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
@@ -2622,16 +2667,22 @@ Art. T4-2
 Art. T4-3
 Art. T4-4
 Art. T4-5
+Titel T5
+Art. T5-1
 Anhang 1a
 
 860.113
 Beschluss
-09.02.2018
-08.02.2019
 25.01.2016
 06.02.2017
 09.02.2018
 08.02.2019
+03.02.2020
+25.01.2016
+06.02.2017
+09.02.2018
+08.02.2019
+03.02.2020
 13.02.2019
 16.11.2016
 03.03.2014
@@ -2640,6 +2691,7 @@ Beschluss
 06.02.2017
 09.02.2018
 08.02.2019
+03.02.2020
 13.12.2017
 16.11.2016
 16.11.2016
@@ -2653,15 +2705,21 @@ Beschluss
 13.02.2019
 13.02.2019
 13.02.2019
+03.02.2020
+03.02.2020
 13.02.2019
 
 Inkrafttreten
-01.01.2018
-01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
 01.04.2019
 01.01.2017
 01.01.2014
@@ -2670,6 +2728,7 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2019
 01.01.2017
 01.01.2017
@@ -2683,6 +2742,8 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2020
+01.01.2020
 01.04.2019
 
 Änderung
@@ -2692,7 +2753,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2714,14 +2780,20 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
-18-017
-19-005
 16-010
 17-014
 18-017
 19-005
+20-017
+16-010
+17-014
+18-017
+19-005
+20-017
 19-009
 16-083
 14-33
@@ -2730,6 +2802,7 @@ BAG-Fundstelle
 17-014
 18-017
 19-005
+20-017
 17-071
 16-083
 16-083
@@ -2743,6 +2816,8 @@ BAG-Fundstelle
 19-009
 19-009
 19-009
+20-017
+20-017
 19-009
 
 1
