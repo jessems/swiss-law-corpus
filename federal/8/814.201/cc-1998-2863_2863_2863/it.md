@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20180601-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione delle acque
 814.201
 
 (OPAc)
-del 28 ottobre 1998 (Stato 1° giugno 2018)
+del 28 ottobre 1998 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 14 capoverso 7, 16, 19 capoverso 1, 27 capoverso 2, 36a capoverso 2, 46 capoverso 2, 47 capoverso 1 e 57 capoverso 4 della legge federale del
@@ -1998,7 +1998,7 @@ della trota, il riscaldamento non deve superare tale temperatura di più di
 c.
 
 l’immissione non deve far salire la temperatura del corso d’acqua al di sopra
-dei 25°C.
+dei 25 °C.
 
 3 L’autorità stabilisce in base alla situazione locale:
 
@@ -2159,25 +2159,17 @@ L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi 
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
 200887 sulla geoinformazione.
 Art. 5088
-Art. 51
 
-Risoluzioni, raccomandazioni e commissioni internazionali89
-
-1 Il Dipartimento è abilitato ad approvare, con l’accordo del Dipartimento federale
-
-dell’economia, della formazione e della ricerca, le risoluzioni e raccomandazioni
-derivanti dai seguenti accordi internazionali:90
 84
+
 85
 86
 87
 88
-89
 
-90
-
-Ottenibili presso l’Associazione svizzera di normazione (ASN), Bürglistrasse 29,
-8400 Winterthur; www.snv.ch
+Le norme possono essere consultate gratuitamente od ottenute a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1955).
 Introdotto dal n. 7 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
@@ -2185,18 +2177,20 @@ dal 1° lug. 2008 (RU 2008 2809).
 RS 510.620
 Abrogato dal n. III 2 dell’O del 12 ago. 2015, con effetto dal 1° ott. 2015
 (RU 2015 2903).
-Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
-(RU 2000 703).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4791).
 
 29
 
 814.201
+Art. 51
 
 Protezione dell’equilibrio ecologico
 
+Risoluzioni, raccomandazioni e commissioni internazionali89
+
+1 Il Dipartimento è abilitato ad approvare, con l’accordo del Dipartimento federale
+
+dell’economia, della formazione e della ricerca, le risoluzioni e raccomandazioni
+derivanti dai seguenti accordi internazionali:90
 a.
 
 Convenzione del 22 settembre 199291 per la protezione dell’ambiente marino dell’Atlantico del Nord-Est (Convenzione OSPAR);
@@ -2230,6 +2224,19 @@ Art. 51b
 Dati dei Cantoni
 
 I Cantoni devono devono trasmettere all’UFAM:
+
+89
+
+90
+91
+92
+93
+94
+
+95
+
+30
+
 a.
 
 ogni anno entro il 31 marzo: per ogni stazione di depurazione centrale sul
@@ -2241,26 +2248,11 @@ b.
 entro il 31 ottobre dello stesso anno civile: i conteggi finali di cui all’articolo 60b capoverso 2 LPAc, pervenuti entro il 30 settembre dell’anno civile
 in corso, unitamente alla domanda di indennità.
 
-Art. 51c
-
-Riscossione della tassa
-
-1 L’UFAM fattura alle parti assoggettate la tassa dovuta per l’anno civile in corso
-
-entro il 1° giugno. In caso di controversia sulla fattura, emana una decisione relativa
-all’emolumento.
-2 Su domanda del Cantone, l’UFAM può fatturare la tassa al Cantone a condizione
-
-che quest’ultimo dimostri di riscuotere la tassa presso le stazioni di depurazione sul
-91
-92
-93
-94
-
-95
-
-30
-
+Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 2000 703).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4791).
 FF 1993 III 722
 [RU 1965 395, 1979 93 art. 2. RU 2003 1934 art. 19 n. 1 lett. a]. Vedi ora la Conv. del
 12 apr. 1999 per la protezione del Reno (RS 0.814.284).
@@ -2272,8 +2264,19 @@ Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 20
 
 Protezione delle acque. O
 
+Art. 51c
+
 814.201
 
+Riscossione della tassa
+
+1 L’UFAM fattura alle parti assoggettate la tassa dovuta per l’anno civile in corso
+
+entro il 1° giugno. In caso di controversia sulla fattura, emana una decisione relativa
+all’emolumento.
+2 Su domanda del Cantone, l’UFAM può fatturare la tassa al Cantone a condizione
+
+che quest’ultimo dimostri di riscuotere la tassa presso le stazioni di depurazione sul
 proprio territorio secondo le stesse modalità applicate dall’UFAM. La domanda deve
 essere presentata all’UFAM entro il 31 marzo.
 3 Il termine di pagamento è di 60 giorni a partire dall’esigibilità. La tassa diventa
@@ -2317,14 +2320,6 @@ delle indennità globali per gli impianti e le installazioni per
 l’eliminazione dell’azoto (art. 61 cpv. 1 LPAc) è fissato in base alla quantità di
 tonnellate di azoto eliminata ogni anno.
 
-2 Se necessario ai fini dell’adempimento di accordi internazionali o decisioni prese
-
-da organizzazioni internazionali, si può tenere conto dell’entità e della complessità
-delle misure.
-3 L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interes-
-
-sato.
-
 96
 97
 
@@ -2341,9 +2336,17 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016
 31
 
 814.201
-Art. 52a99
 
 Protezione dell’equilibrio ecologico
+
+2 Se necessario ai fini dell’adempimento di accordi internazionali o decisioni prese
+
+da organizzazioni internazionali, si può tenere conto dell’entità e della complessità
+delle misure.
+3 L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interes-
+
+sato.
+Art. 52a99
 
 Eliminazione delle sostanze organiche in tracce negli impianti per le
 acque di scarico
@@ -2397,29 +2400,25 @@ d’acqua e delle rive di acque stagnanti incluse nella pianificazione.
 2 L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interes-
 
 sato.
+99
+100
+
+32
+
+Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+
+Protezione delle acque. O
+
 Art. 54b101
+
+814.201
 
 Attuazione di misure di rivitalizzazione
 
 1 L’ammontare delle indennità globali per le misure di rivitalizzazione delle acque
 
 (art. 62b cpv. 1 LPAc) è stabilito in funzione:
-
-99
-100
-101
-
-32
-
-Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
-Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-
-Protezione delle acque. O
-
-814.201
-
 a.
 
 della lunghezza del tratto che viene rivitalizzato o reso maggiormente accessibile mediante la rimozione di ostacoli;
@@ -2488,23 +2487,24 @@ Studi di base
 
 un’acqua importante al fine di stabilire le misure di risanamento (art. 64 cpv. 1
 LPAc) sono accordate qualora tali progetti interessino lo stato dell’acqua in questione e dei suoi affluenti.
-2 Le indennità per gli studi di base ammontano al 30 per cento dei costi computabili
+101
 
-e quelle per la compilazione di inventari cantonali degli impianti per l’approvvigionamento in acqua nonché delle falde freatiche (art. 64 cpv. 3 LPAc) al 40 per cento
-di tali costi.
-
-102
-103
-
-Vedi anche le disp. trans. della mod. del 4 mag. 2011 alla fine del presente testo.
-RS 721.100
+Introdotto dal n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011 (RU 2011 1955).
+Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+102 Vedi anche le disp. trans. della mod. del 4 mag. 2011 alla fine del presente testo.
+103 RS 721.100
 
 33
 
 814.201
-Art. 56
 
 Protezione dell’equilibrio ecologico
+
+2 Le indennità per gli studi di base ammontano al 30 per cento dei costi computabili
+
+e quelle per la compilazione di inventari cantonali degli impianti per l’approvvigionamento in acqua nonché delle falde freatiche (art. 64 cpv. 3 LPAc) al 40 per cento
+di tali costi.
+Art. 56
 
 Formazione di personale qualificato e informazione della
 popolazione
@@ -2565,7 +2565,13 @@ causati dal detentore.
 60 per cento dei costi di cui al capoverso 2.
 4 Ai fini della procedura si applicano per analogia gli articoli 61c e 61d.
 
+34
+
+Protezione delle acque. O
+
 Art. 58104
+
+814.201
 
 Costi computabili
 
@@ -2574,18 +2580,6 @@ Costi computabili
 per adempiere in modo adeguato il compito sussidiabile. Vi rientrano anche i costi
 per gli impianti pilota e, nel caso di rivitalizzazioni di acque, i costi per l’acquisto
 del terreno necessario.
-
-104
-
-34
-
-Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1955).
-
-Protezione delle acque. O
-
-814.201
-
 2 Non sono computabili in particolare le tasse e le imposte.
 
 Sezione 2:105 Procedura per la concessione di indennità globali
@@ -2641,6 +2635,22 @@ d.
 
 il controlling.
 
+104
+
+Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011
+(RU 2011 1955).
+105 Nuovo testo giusta il n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+106 Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011
+(RU 2011 1955).
+
+35
+
+814.201
+
+Protezione dell’equilibrio ecologico
+
 3 L’accordo programmatico è stipulato per una durata di:
 
 a.
@@ -2651,22 +2661,6 @@ dall’agricoltura;
 b.
 
 quattro anni per le indennità destinate ad altre misure.107
-
-105
-
-Nuovo testo giusta il n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-106 Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1955).
-107 Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1955).
-
-35
-
-814.201
-
-Protezione dell’equilibrio ecologico
 
 4 L’Ufficio federale competente emana direttive relative alla procedura in materia di
 
@@ -2724,11 +2718,13 @@ un termine adeguato, la cessazione della sottrazione allo scopo o il suo annulla
 lata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 1990108 sui
 sussidi (LSu).
 
-108
+107
+
+Nuovo testo giusta il n. I dell’O del 4 mag. 2011, in vigore dal 1° giu. 2011
+(RU 2011 1955).
+108 RS 616.1
 
 36
-
-RS 616.1
 
 Protezione delle acque. O
 
@@ -2827,10 +2823,11 @@ c.
 
 20 metri, per le acque stagnanti con una superficie superiore a 0,5 ettari.
 
-3 Invece dei criteri di cui all’articolo 54b capoverso 1 lettere a e b, l’ammontare delle
+3 Invece dei criteri di cui all’articolo 54b capoverso 1 lettere a e b, l’ammontare
 
-indennità per le rivitalizzazioni realizzate prima del 31 dicembre 2019 può essere
-stabilito in funzione dell’entità delle misure.113
+delle indennità per le rivitalizzazioni realizzate prima del 31 dicembre 2024 può
+essere stabilito in funzione dell’entità delle misure.113
+
 4 L’articolo 54b capoverso 5 non si applica alle rivitalizzazioni realizzate prima del
 31 dicembre 2015.
 
@@ -2848,9 +2845,9 @@ sottoprodotti.
 
 RU 2006 4291
 RU 2011 1955
-Nuovo testo giusta il n. I 4 dell’O del 28 gen. 2015 che adegua ordinanze nel settore
-ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019,
-in vigore dal 1° gen. 2016 (RU 2015 427).
+Nuovo testo giusta il n. I 1 dell’O del 17 apr. 2019 che adegua ordinanze in materia
+ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico
+2020–2024, in vigore dal 1° gen. 2020 (RU 2019 1487).
 114 RU 2011 2407
 
 38
@@ -3281,7 +3278,7 @@ valori numerici, di cui alla tabella del numero 22, non deve aumentare continuam
 mento, le acque superficiali non ne siano contaminate.
 3 L’apporto o il prelievo termico non deve provocare una variazione della tempera-
 
-tura di più di 3° C rispetto allo stato più prossimo a quello naturale; restano riservate
+tura di più di 3 °C rispetto allo stato più prossimo a quello naturale; restano riservate
 variazioni di temperatura in zone strettamente delimitate.
 4 L’infiltrazione delle acque di scarico non deve comportare per le acque sotterranee:
 
@@ -3989,12 +3986,12 @@ da 6.5 a 9.0; sono ammesse
 deroghe se la miscelazione
 nella canalizzazione è
 sufficiente.
-Al massimo 30°C. In estate Al massimo 60°C.
+Al massimo 30 °C. In estate Al massimo 60 °C.
 l’autorità può autorizzare su- Dopo la miscelazione, la
 peramenti minimi e di breve temperatura dell’acqua nella
 durata.
 canalizzazione non deve
-superare i 40°C.
+superare i 40 °C.
 30 cm
 ––
 20 mg/l
@@ -4712,8 +4709,8 @@ conto delle condizioni locali.
 6 In caso di immissione nella canalizzazione pubblica valgono le esigenze menzio-
 
 nate ai capoversi 1–3. Inoltre, la temperatura dell’acqua di scarico immessa non deve
-superare i 60°C, e la temperatura nella canalizzazione, a miscelazione avvenuta, non
-può superare i 40°C.
+superare i 60 °C, e la temperatura nella canalizzazione, a miscelazione avvenuta, non
+può superare i 40 °C.
 
 22
 
@@ -4724,7 +4721,7 @@ Raffreddamento a circuito chiuso
 circuito chiuso, non devono essere superati i seguenti valori:
 a.
 
-temperatura: 30°C;
+temperatura: 30 °C;
 
 b.
 
@@ -5132,7 +5129,6 @@ la rinuncia alla trasformazione dei prati permanenti in campi coltivati;
 f.
 
 l’obbligo di mantenere in permanenza il suolo coperto di vegetazione;
-
 RS 814.81
 
 69
