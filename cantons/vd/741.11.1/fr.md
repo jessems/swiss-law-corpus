@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.11.1"
 title: "RÈGLEMENT fixant la taxe des véhicules automobiles et des bateaux"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99277/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/189036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19420"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2014 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 22.11.2019
+Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2020 (Actuelle)
+Document généré le : 30.06.2020
 
 RÈGLEMENT
 741.11.1
@@ -62,7 +62,9 @@ Rabais 2
 
 s'applique.
 
-2 Modifié par le Règlement du 18.09.2013 entré en vigueur le 01.01.2014
+2
+
+Modifié par le règlement du 18.09.2013 entré en vigueur le 01.01.2014
 
 1
 
@@ -120,7 +122,7 @@ circulation B04 ou supérieur.
 
 Art. 6
 
-Barème pour les véhicules automobiles lourds de transport 1
+Barème pour les véhicules automobiles lourds de transport 1, 3
 
 1 La taxe est de CHF 560.- jusqu'à 4000 kg et CHF 140.- pour chaque tranche ou fraction de 1000 kg de
 
@@ -131,16 +133,21 @@ poids supplémentaire.
 redevance sur le trafic des poids lourds liée aux prestations peut être réduite de :
 a.
 
-20% pour la catégorie EURO 3 et
+20 % pour la catégorie EURO 5 et
 
 b.
 
-35% pour la catégorie EURO 4 et suivants.
+35 % pour la catégorie EURO 6 et suivants.
 
-3 Les catégories EURO 0, 1 et 2 ne bénéficient d'aucune réduction.
+3 Les catégories EURO 0, 1, 2, 3 et 4 ne bénéficient d'aucune réduction.
 
-1 Modifié par le Règlement du 16.12.2009 entré en vigueur le 01.01.2010
-2 Modifié par le Règlement du 18.09.2013 entré en vigueur le 01.01.2014
+1
+2
+3
+
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+Modifié par le règlement du 18.09.2013 entré en vigueur le 01.01.2014
+Modifié par le règlement du 13.11.2019 entré en vigueur le 01.01.2020
 
 2
 
@@ -340,15 +347,12 @@ Pour tout autre bateau : CHF 35.- jusqu'à 5 mètres et CHF 2.- par décimètre 
 
 c.
 
-Pour tout moteur : CHF 30.- jusqu'à 6 kW, CHF 4.- par kW supplémentaire jusqu'à 200 kW et
-CHF 8.- pour chaque kW supplémentaire. Pour les moteurs couplés, la puissance est
-additionnée. Pour les bateaux avant plusieurs moteurs non couplés, c'est le plus puissant qui
-est taxé ;
+Pour tout moteur : CHF 30.- jusqu'à 6 kW, CHF 4.- par kW supplémentaire jusqu'à 200 kW et CHF 8.pour chaque kW supplémentaire. Pour les moteurs couplés, la puissance est additionnée. Pour les
+bateaux avant plusieurs moteurs non couplés, c'est le plus puissant qui est taxé ;
 
 d.
 
-Pour un chaland : CHF 61.- jusqu'à 10 tonnes et CHF 1.- par tonne de charge utile
-supplémentaire ;
+Pour un chaland : CHF 61.- jusqu'à 10 tonnes et CHF 1.- par tonne de charge utile supplémentaire ;
 
 e.
 
@@ -379,7 +383,9 @@ e) Bateaux de tous genres
 
 CHF146.-
 
-1 Modifié par le Règlement du 16.12.2009 entré en vigueur le 01.01.2010
+1
+
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
 
 5
 
