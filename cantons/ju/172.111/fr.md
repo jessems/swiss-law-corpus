@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/48783/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/48784/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Décret
 d'organisation du Gouvernement et de l'administration
-cantonale
+cantonale (DOGA)13)
 du 27 avril 2016
 
 Le Parlement de la République et Canton du Jura,
@@ -1021,8 +1021,10 @@ b) la Section des constructions routières;
 19
 
 172.111
-c) la Section de l'entretien des routes;
-d) la Section des équipements d'exploitation et de sécurité.
+c)
+la Section de l'entretien des routes;
+14)
+d) la Section de l'Unité territoriale IX.
 Section des
 bâtiments et
 des domaines
@@ -1046,15 +1048,13 @@ Section de
 l'entretien des
 routes
 
-Art. 73 La Section de l'entretien des routes a les attributions suivantes :
+Art. 73 La Section de l'entretien des routes a les attributions suivantes 14) :
 
-Section des
-équipements
-d'exploitation
-et de sécurité
+Section de
+l'Unité territoriale
+IX14)
 
-Art. 74 La Section des équipements d'exploitation et de sécurité a les
-attributions suivantes :
+Art. 74 La Section de l'Unité territoriale IX a les attributions suivantes14) :
 
 a) construction des routes cantonales;
 b) exécution des tâches confiées par la Confédération dans le domaine de
@@ -1064,8 +1064,7 @@ par l'Etat;
 d) toute autre attribution conférée par la législation.
 
 a) entretien des routes cantonales;
-b) exécution des tâches confiées par la Confédération ou toute autre entité
-dans le domaine de l'entretien des routes nationales;
+b) …15)
 c) surveillance de l'entretien des routes communales;
 d) toute autre attribution conférée par la législation.
 
@@ -1621,6 +1620,11 @@ Article 75, lettre j : 1er janvier 2017
 2019
 11) Introduit par le ch. I du décret du 17 avril 2019, en vigueur depuis le 1 er août 2019
 12) Abrogée par le ch. I du décret du 26 juin 2019, en vigueur depuis le 1er octobre 2019
+13) Nouvelle teneur du titre selon le ch. I du décret du 2 octobre 2019, en vigueur depuis le
+1er janvier 2020
+14) Nouvelle teneur selon le ch. I du décret du 2 octobre 2019, en vigueur depuis le
+1er janvier 2020
+15) Abrogée par le ch. I du décret du 2 octobre 2019, en vigueur depuis le 1 er janvier 2020
 5)
 
 31
