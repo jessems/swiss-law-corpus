@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "fr"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/128208/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/128211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la protection des données * (LCPD)
-du 19.02.1986 (état au 01.06.2016)
+du 19.02.1986 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -50,13 +50,15 @@ Est considéré comme communication le fait de rendre des données personnelles 
 leur consultation ou de fournir des renseignements.
 6
 
-a
-b
+Sont considérés comme autorités au sens de la présente loi *
 
-Sont considérés comme autorités au sens de la présente loi:
-les services administratifs de l'Etat et des communes avec tous leurs collaborateurs;
+a*
+b*
+
+les services administratifs du canton et des communes avec tous leurs
+collaborateurs;
 les organes des collectivités et établissements ainsi que les personnes de
-droit privé dans la mesure où ils sont chargés d'une tâche publique.
+droit privé dans la mesure où ils sont chargés d'une tâche publique;
 
 * Tableaux des modifications à la fin du document
 1986 d 108 | f 112
@@ -65,11 +67,18 @@ droit privé dans la mesure où ils sont chargés d'une tâche publique.
 
 2
 
+c * les organes des Eglises nationales et de leurs entités régionales.
 7
+Sont considérées comme autorités de surveillance au sens de la présente
+loi *
+a*
+b*
 
-Les autorités de surveillance sont l’autorité cantonale de surveillance en vertu
-de l’article 32, ainsi que les autorités désignées par les communes et les autres
-corporations de droit communal en vertu de l’article 33, 1er alinéa. *
+l’autorité cantonale de surveillance au sens de l’article 32;
+les autorités désignées par les communes, les autres collectivités de droit
+communal ainsi que les Eglises nationales et leurs entités régionales au
+sens de l’article 33, alinéa 1.
+
 Art. 3
 Données particulièrement dignes de protection
 1
@@ -112,6 +121,10 @@ aux procédures pendantes civiles ou pénales, aux procédures pendantes
 de justice administrative, à l’exception des procédures administratives
 préalables au prononcé d’une décision, ainsi qu’aux recherches effectuées par les commissions d’enquête parlementaires.
 
+3
+
+152.04
+
 2 Traitement de données personnelles
 Art. 5
 
@@ -123,10 +136,6 @@ l'autorise expressément ou lorsqu'il sert à accomplir une tâche légale.
 2
 
 Le but du traitement doit être défini.
-
-3
-
-152.04
 
 3
 
@@ -170,6 +179,11 @@ accomplir les tâches que lui assigne la loi, traite ou fait traiter des donnée
 
 Lorsque plusieurs autorités traitent les données personnelles d'un même fichier, l'une d'entre elles doit être désignée pour veiller à la protection globale
 des données. Chaque autorité reste néanmoins responsable dans son domaine.
+
+152.04
+
+4
+
 Art. 9
 Acquisition
 1
@@ -182,11 +196,6 @@ dans la mesure où la présente loi ne s'y oppose pas.
 
 Lorsqu'il n'y a pas obligation légale de renseigner, le caractère facultatif de la
 réponse doit être souligné.
-
-152.04
-
-4
-
 4
 
 La base légale et le but du traitement doivent être communiqués aux personnes interrogées lorsque
@@ -230,16 +239,16 @@ la personne intéressée a donné son accord exprès ou que la communication ser
 Les données personnelles déjà contenues dans des publications officielles ou
 officiellement autorisées qui sont accessibles à tous peuvent être communiquées sur demande, à condition que l'ordre de publication soit respecté et que
 les données communiquées correspondent à celles qui ont été publiées.
-3
-
-Le Conseil-exécutif réglemente la communication de données personnelles
-pour des annuaires d'adresses ou autres ouvrages de référence similaires qui
-sont d'intérêt général ou ont une longue tradition.
 
 5
 
 152.04
 
+3
+
+Le Conseil-exécutif réglemente la communication de données personnelles
+pour des annuaires d'adresses ou autres ouvrages de référence similaires qui
+sont d'intérêt général ou ont une longue tradition.
 Art. 12
 2. par le contrôle des habitants
 1
@@ -281,15 +290,15 @@ En vue de préserver des intérêts publics majeurs ou des intérêts privés n�
 2
 
 Lorsque des données personnelles sont soumises à des dispositions spéciales imposant un secret plus strict, elles peuvent être communiquées uniquement si le destinataire est soumis à l'obligation de conserver le secret.
-Art. 14a * d à l’étranger
-1
-Aucune donnée personnelle ne peut être communiquée à l’étranger si la personnalité des personnes concernées devait s’en trouver gravement menacée,
-notamment du fait de l’absence d’une législation assurant un niveau de protection adéquat.
 
 152.04
 
 6
 
+Art. 14a * d à l’étranger
+1
+Aucune donnée personnelle ne peut être communiquée à l’étranger si la personnalité des personnes concernées devait s’en trouver gravement menacée,
+notamment du fait de l’absence d’une législation assurant un niveau de protection adéquat.
 2
 
 En dépit de l’absence d’une législation assurant un niveau de protection adéquat à l’étranger, des données personnelles peuvent être communiquées à
@@ -324,13 +333,19 @@ Toute autorité responsable peut traiter des données personnelles dans un but
 qui est sans relation directe avec les personnes intéressées notamment pour la
 recherche, la jurisprudence, la statistique et la planification si *
 a
+b
 
 dès que le but du traitement le permet, elle transforme les données personnelles en données anonymes, ou du moins les utilise sans référence
 directe aux personnes intéressées et si
-b
 elle communique les résultats du traitement de sorte que ces personnes
 ne soient pas identifiables.
+
+7
+
+152.04
+
 2
+
 L'autorité responsable peut communiquer des données personnelles en vue
 d'un traitement sans référence aux personnes intéressées à condition qu'elle
 ait la garantie que le destinataire
@@ -341,10 +356,6 @@ c
 répond aux exigences énumérées au premier alinéa;
 ne transmettra pas les données personnelles à des tiers et qu'il
 veillera à la sécurité des données.
-
-7
-
-152.04
 
 Art. 16
 Traitement sur mandat
@@ -383,8 +394,15 @@ Art. 18
 Registre
 1
 L’autorité de surveillance publie sur Internet un registre des fichiers établis
-dans le canton, dans la commune ou dans une autre collectivité de droit communal. *
+dans le canton, dans la commune ou autre collectivité de droit communal, ou
+au sein de l’Eglise nationale ou de l’une de ses entités régionales. *
+
+152.04
 2
+
+8
+
+Le registre contient pour chaque fichier les indications suivantes:
 
 a
 b
@@ -392,23 +410,16 @@ c
 d
 e
 
-Le registre contient pour chaque fichier les indications suivantes:
 base légale;
 autorités responsables;
 but du traitement et moyens mis en œuvre;
 nature et étendue des données personnelles traitées;
 données personnelles qui sont régulièrement communiquées à d'autres
 autorités ou à des personnes de droit privé, ainsi que leurs destinataires;
-
-152.04
 f
-3
-
-8
-
 durée normale de conservation des données personnelles.
+3
 Ne sont pas inscrits au registre les fichiers qui *
-
 a
 b
 
@@ -418,10 +429,11 @@ ont été publiés légalement.
 L’autorité responsable établit la partie du registre qui concerne ses fichiers selon les consignes de l’autorité de surveillance et la met à jour. *
 5
 
+Les communes et les autres collectivités de droit communal ainsi que les
+Eglises nationales et leurs entités régionales peuvent *
 a
-b
+b*
 
-Les communes et les autres collectivités de droit communal peuvent *
 réglementer la compétence en matière d’établissement et de mise à jour
 du registre en dérogation à l’alinéa 4;
 renoncer à la publication du registre sur Internet.
@@ -449,6 +461,11 @@ Art. 20
 Consultation du registre
 1
 Toute personne peut consulter le registre des fichiers.
+
+9
+
+152.04
+
 Art. 21
 
 Droit d'accès
@@ -457,16 +474,12 @@ a principe
 Toute personne peut exiger de l'autorité responsable des renseignements sur
 la nature des données traitées dans un fichier qui la concernent. Elle devra justifier de son identité.
 2
-3
 
 Nul ne peut d'emblée renoncer à ce droit.
 
+3
+
 Les renseignements sont donnés sous une forme généralement compréhensible et, sur demande, par écrit.
-
-9
-
-152.04
-
 4
 
 Si aucun intérêt public prépondérant ni aucun intérêt de tiers qui soit particulièrement digne de protection ne s'y oppose, la personne intéressée peut, sur
@@ -500,17 +513,6 @@ Autres droits
 Toute personne a le droit d'exiger la destruction de données personnelles
 ayant été traitées de façon illicite ou alors l'élimination des effets du traitement
 illicite.
-2
-
-Si la personne intéressée prouve un intérêt digne de protection, la décision
-devra être communiquée aux autorités et tierces personnes qu'elle aura désignées.
-Art. 25
-Responsabilité
-1
-L'Etat et les communes ainsi que les corporations, les établissements et les
-personnes de droit privé, dans la mesure où ils ont été chargés de tâches publiques, sont responsables des dommages que leurs autorités, leurs organes,
-leurs employés et leurs mandataires causent aux personnes intéressées en
-traitant des données personnelles de façon illicite.
 
 152.04
 
@@ -518,6 +520,24 @@ traitant des données personnelles de façon illicite.
 
 2
 
+Si la personne intéressée prouve un intérêt digne de protection, la décision
+devra être communiquée aux autorités et tierces personnes qu'elle aura désignées.
+Art. 25
+Responsabilité
+1
+Sont responsables des dommages que leurs autorités, leurs organes, leurs
+employés et leurs mandataires causent aux personnes intéressées en traitant
+des données personnelles de façon illicite *
+a*
+b*
+c*
+
+le canton;
+les communes;
+les autres collectivités, les établissements et les personnes de droit privé,
+dans la mesure où ils ont été chargés de tâches publiques ainsi que
+d * les Eglises nationales et leurs entités régionales.
+2
 Dans la mesure où la gravité de la violation le justifie et dans la mesure ou
 celle-ci ne peut pas être réparée d'une autre manière, la personne intéressée a
 droit à la réparation morale.
@@ -551,6 +571,10 @@ Art. 30 *
 
 …
 
+11
+
+152.04
+
 Art. 31 *
 Emolument
 1
@@ -565,23 +589,19 @@ Le Grand Conseil élit, sur proposition du Conseil-exécutif, un délégué ou u
 déléguée à la protection des données qui dirige l’autorité de surveillance cantonale. Il veille à ce que le délégué ou la déléguée maîtrise les deux langues officielles.*1)
 2
 
-1)
-
 La période de fonction du délégué ou de la déléguée est de quatre ans.
-* Texte remanié par la Commission de rédaction après le vote final
-
-11
-
-152.04
 
 3
 
 L’autorité cantonale de surveillance est administrativement rattachée à la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
 Art. 33
-b Communes et autres corporations de droit communal
+
+b Communes et autres collectivités de droit communal, Eglises
+nationales et leurs entités régionales *
 1
-Les communes et autres corporations de droit communal désignent pour leur
-domaine leur propre autorité de surveillance.
+Les communes et autres collectivités de droit communal ainsi que les Eglises
+nationales et leurs entités régionales désignent pour leur domaine leur propre
+autorité de surveillance. *
 2
 
 L'autorité de surveillance cantonale exerce la haute surveillance.
@@ -603,6 +623,14 @@ L’autorité cantonale de surveillance fixe chaque année ses objectifs de pres
 «mission-financement» et son budget et détermine ses produits et ses groupes
 de produits. Le Conseil-exécutif les reprend sans modification dans le plan intégré «mission-financement» et le budget du canton. Il peut les commenter à
 l’intention du Grand Conseil.
+1)
+
+* Texte remanié par la Commission de rédaction après le vote final
+
+152.04
+
+12
+
 4
 
 L’autorité cantonale de surveillance décide de l’engagement de personnel
@@ -613,13 +641,9 @@ s’appliquent aux investissements.
 5
 
 Les autorités de surveillance des communes et des autres collectivités de
-droit communal doivent disposer de compétences propres suffisantes en matière d’autorisation de dépenses qui ne peuvent pas être restreintes par des
-prescriptions ou injonctions d’autres autorités.
-
-152.04
-
-12
-
+droit communal ainsi que des Eglises nationales et de leurs entités régionales
+doivent disposer de compétences propres suffisantes en matière d’autorisation
+de dépenses qui ne peuvent pas être restreintes par des prescriptions ou injonctions d’autres autorités. *
 Art. 33b *
 
 Compte spécial de l’autorité cantonale de surveillance de la protection des données
@@ -637,26 +661,34 @@ a
 b
 c
 d
+e
+f
+g
+h
+i
+k
+1)
 
 tient à jour le registre des fichiers au sens de l’article 18;
 surveille l'application des dispositions sur la protection des données;
 se charge des contrôles préalables au sens de l’article 17a;
 traite sous la forme de dénonciations à l’autorité de surveillance les requêtes des personnes intéressées invoquant la violation des prescriptions
 de la présente loi;
-e
 conseille les personnes intéressées pour tout ce qui touche à leurs droits;
-f
 joue le rôle d'intermédiaire entre les personnes intéressées et les autorités responsables;
-g
 conseille les autorités responsables dans les questions touchant à la protection des données et présente des propositions d’améliorations;
-h
 contrôle la sécurité des données;
-i
 défend les intérêts des personnes qui ne peuvent pas être renseignées ou
 ne peuvent l’être que de manière très restreinte;
-k
 prend position sur les projets d’actes législatifs et d’autres mesures qui intéressent la protection des données;
+RSB 620.0
+
+13
+
+152.04
+
 l
+
 prend position sur des questions touchant à la protection des données
 lorsque des instances de recours ou de décision l'y invitent;
 m informe régulièrement le public de ses activités;
@@ -668,14 +700,6 @@ Dans la mesure où la législation spéciale peut restreindre les droits prévus
 la section IV, l’autorité de surveillance informe les personnes intéressées de
 l’examen effectué sur la base des requêtes prévues à l’alinéa 1, lettre d, même
 si elles n’en font pas la demande.
-1)
-
-RSB 620.0
-
-13
-
-152.04
-
 Art. 35
 Méthode de travail et procédure *
 1
@@ -710,6 +734,11 @@ L'autorité de surveillance est soumise à la même obligation de garder secrèt
 
 Elle est par ailleurs soumise au secret lorsque la nature de l'affaire ou des
 prescriptions particulières l'exigent.
+
+152.04
+
+14
+
 Art. 36a * Coopération avec d'autres collectivités
 1
 L'autorité cantonale de surveillance peut coopérer avec les organes de surveillance de la protection des données d'autres collectivités de droit public pour
@@ -723,11 +752,6 @@ signer.
 
 Les organes de surveillance de la protection des données d'autres collectivités de droit public peuvent assumer des tâches relevant de cette surveillance
 dans le canton de Berne, si un accord en ce sens a été conclu.
-
-152.04
-
-14
-
 4
 
 L'autorité cantonale de surveillance peut assumer des tâches relevant de la
@@ -745,7 +769,9 @@ Dans les cas d'intérêt général, l'autorité cantonale, après en avoir avert
 chef de la Direction compétente ou le chancelier d'Etat, informe le public.
 3
 
-Les communes et autres corporations de droit communal règlent les modalités de rapport de leurs autorités de surveillance.
+Les communes et autres collectivités de droit communal ainsi que les Eglises
+nationales et leurs entités régionales règlent les modalités de rapport de leurs
+autorités de surveillance. *
 
 7 Dispositions finales
 Art. 38 *
@@ -759,6 +785,10 @@ b
 habiliter les Directions à édicter de telles dispositions si l’objet de la réglementation revêt un caractère éminemment technique, qu’il est régi par
 des circonstances en constante évolution ou qu’il est de portée mineure;
 habiliter l’organe compétent de la Direction des finances à édicter des ordonnances administratives.
+
+15
+
+152.04
 
 Art. 39
 Entrée en vigueur
@@ -776,9 +806,9 @@ Au nom du Grand Conseil,
 le président: Rentsch
 le chancelier: Nuspliger
 
-15
-
 152.04
+
+16
 
 Tableau des modifications par date de décision
 Décision
@@ -818,6 +848,17 @@ Entrée en vigueur
 12.06.2009
 20.11.2012
 25.11.2015
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
 01.12.2008
 01.12.2008
@@ -844,6 +885,17 @@ Entrée en vigueur
 01.08.2009
 01.06.2013
 01.06.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -880,6 +932,17 @@ Art. 33b
 Art. 2 al. 7
 Art. 26
 Art. 12 al. 2
+Art. 2 al. 6
+Art. 2 al. 6, a
+Art. 2 al. 6, b
+Art. 2 al. 6, c
+Art. 2 al. 7
+Art. 2 al. 7, a
+Art. 2 al. 7, b
+Art. 18 al. 1
+Art. 18 al. 5
+Art. 18 al. 5, b
+Art. 25 al. 1
 
 première version
 abrogé
@@ -916,6 +979,17 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
 
 08-102
 08-102
@@ -942,10 +1016,76 @@ modifié
 09-61
 13-23
 16-035
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+
+17
+Décision
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+
+152.04
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 25 al. 1, a
+Art. 25 al. 1, b
+Art. 25 al. 1, c
+Art. 25 al. 1, d
+Art. 33
+Art. 33 al. 1
+Art. 33a al. 5
+Art. 37 al. 3
+
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
 
 152.04
 
-16
+18
 
 Tableau des modifications par disposition
 Elément
@@ -966,7 +1106,14 @@ Entrée en vigueur
 Texte législatif
 Titre de l'acte législatif
 Art. 2 al. 3
+Art. 2 al. 6
+Art. 2 al. 6, a
+Art. 2 al. 6, b
+Art. 2 al. 6, c
 Art. 2 al. 7
+Art. 2 al. 7
+Art. 2 al. 7, a
+Art. 2 al. 7, b
 Art. 4 al. 2, c
 Art. 12 al. 2
 Art. 14a
@@ -974,24 +1121,28 @@ Art. 15
 Art. 15 al. 1
 Art. 17a
 Art. 18 al. 1
+Art. 18 al. 1
 Art. 18 al. 3
 Art. 18 al. 4
 Art. 18 al. 5
+Art. 18 al. 5
+Art. 18 al. 5, b
+Art. 25 al. 1
+Art. 25 al. 1, a
+Art. 25 al. 1, b
+Art. 25 al. 1, c
+Art. 25 al. 1, d
 Art. 26
 Art. 27
 Art. 30
 Art. 31
 Art. 32
+Art. 33
+Art. 33 al. 1
 Art. 33a
+Art. 33a al. 5
 Art. 33b
 Art. 34
-Art. 35
-Art. 35 al. 3
-Art. 35 al. 4
-Art. 35 al. 5
-Art. 36a
-Art. 37 al. 1
-Art. 38
 
 première version
 modifié
@@ -1000,7 +1151,14 @@ modifié
 07-50
 
 31.03.2008
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 12.06.2009
+21.03.2018
+21.03.2018
+21.03.2018
 31.03.2008
 25.11.2015
 31.03.2008
@@ -1008,27 +1166,38 @@ modifié
 31.03.2009
 31.03.2008
 31.03.2008
+21.03.2018
 31.03.2008
 31.03.2008
 31.03.2008
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 20.11.2012
 31.03.2008
 15.03.1995
 31.03.2008
 31.03.2008
+21.03.2018
+21.03.2018
 31.03.2008
+21.03.2018
 11.06.2009
-31.03.2008
-31.03.2008
-31.03.2008
-31.03.2008
-31.03.2008
-05.06.2002
-31.03.2008
 31.03.2008
 
 01.12.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.08.2009
+01.01.2020
+01.01.2020
+01.01.2020
 01.12.2008
 01.06.2016
 01.12.2008
@@ -1036,23 +1205,27 @@ modifié
 01.01.2010
 01.12.2008
 01.12.2008
+01.01.2020
 01.12.2008
 01.12.2008
 01.12.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.06.2013
 01.12.2008
 01.01.1997
 01.12.2008
 01.12.2008
+01.01.2020
+01.01.2020
 01.12.2008
+01.01.2020
 01.04.2011
-01.12.2008
-01.12.2008
-01.12.2008
-01.12.2008
-01.12.2008
-01.01.2003
-01.12.2008
 01.12.2008
 
 modifié
@@ -1060,11 +1233,26 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
 titre modifié
 modifié
 introduit
 modifié
 modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -1072,19 +1260,22 @@ abrogé
 abrogé
 modifié
 modifié
-introduit
-introduit
-modifié
 titre modifié
 modifié
-modifié
-introduit
 introduit
 modifié
+introduit
 modifié
 
 08-102
+18-062
+18-062
+18-062
+18-062
 09-61
+18-062
+18-062
+18-062
 08-102
 16-035
 08-102
@@ -1092,21 +1283,83 @@ modifié
 09-146
 08-102
 08-102
+18-062
 08-102
 08-102
 08-102
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
 13-23
 08-102
 95-65
 08-102
 08-102
+18-062
+18-062
 08-102
+18-062
 09-147
 08-102
+
+19
+
+152.04
+
+Elément
+
+Décision
+
+Art. 35
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 35 al. 5
+Art. 36a
+Art. 37 al. 1
+Art. 37 al. 3
+Art. 38
+
+31.03.2008
+31.03.2008
+31.03.2008
+31.03.2008
+05.06.2002
+31.03.2008
+21.03.2018
+31.03.2008
+
+Entrée en vigueur
+01.12.2008
+01.12.2008
+01.12.2008
+01.12.2008
+01.01.2003
+01.12.2008
+01.01.2020
+01.12.2008
+
+Modification
+
+Référence ROB
+
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+
 08-102
 08-102
 08-102
 08-102
 02-69
 08-102
+18-062
 08-102
