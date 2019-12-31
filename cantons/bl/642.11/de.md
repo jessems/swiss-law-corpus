@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/7422/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. August 2018)
+Vom 13. Mai 2003 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
 beschliesst:
 
@@ -50,7 +50,7 @@ Schuleinstellungen
 Für die Bewilligung von Schuleinstellungen an einzelnen Tagen sind zuständig:
 a.
 die Schulleitung bei ungewöhnlichen Witterungsverhältnissen im Einzugsgebiet der Schule;
-1) GS 29.276, SGS 100
+1) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -88,7 +88,7 @@ Unterrichtszeiten, Stundenpläne
 1
 Eine Lektion dauert 45 Minuten.
 2
-Der Unterricht beginnt am Vormittag frühestens um 7.15 Uhr und endet am
+Der Unterricht beginnt am Vormittag frühestens um 07.15 Uhr und endet am
 Nachmittag spätestens um 17.15 Uhr. Lokale Gegebenheiten können berücksichtigt werden.
 3
 Die tägliche Unterrichtsdauer einschliesslich Freifächer darf für die einzelnen
@@ -150,7 +150,7 @@ Bei der Bildung von Parallelklassen ist diejenige Klassenzahl massgeblich,
 die bei der Berechnung die kleinste Differenz zur Richtzahl ergibt.
 2
 Klassen mit erweitertem Musikunterricht können gebildet werden, wenn die
-entsprechenden Voraussetzungen gemäss den Weisungen des Amtes für
+entsprechenden Voraussetzungen gemäss den Weisungen des Amts für
 Volksschulen erfüllt sind.
 § 10
 Doppelzählung fremdsprachiger Schülerinnen und Schüler
@@ -196,7 +196,7 @@ für Volksschulen Ausnahmen bewilligen.
 1
 Der Schule steht pro Klasse ein Deputat an Lehrpersonenlektionen für den
 Unterricht einschliesslich des Wahlpflichtfachunterrichtes, des Ergänzenden
-Angebotes sowie der Spezialfunktion für Klassenlehrpersonen zur Verfügung:
+Angebots sowie der Spezialfunktion für Klassenlehrpersonen zur Verfügung:
 a.
 1. bis 3. Klasse
 42 Lektionen;
@@ -245,14 +245,15 @@ Die Schulleitungen der Sekundarschulkreise unterbreiten dem Amt für Volksschule
 Schulräte darüber in Kenntnis.
 2
 Das Amt für Volksschulen bewilligt die Klassenbildung der Sekundarschulkreise und entscheidet in diesem Zusammenhang über die Zuweisung der
-Schüler und Schülerinnen zu den Sekundarschulstandorten innerhalb und ausserhalb des Sekundarschulkreises ihres Wohnortes (Klassenbildungsprozess). *
+Schüler und Schülerinnen zu den Sekundarschulstandorten innerhalb und ausserhalb des Sekundarschulkreises ihres Wohnorts (Klassenbildungsprozess). *
 2bis
 Mit der Bewilligung des Amts für Volksschulen ist die Klassenbildung abge schlossen. *
 3
 …*
 4
-Wird der Schüler oder die Schülerin dem üblichen Sekundarschulstandort zugewiesen, teilt die Schulleitung des Sekundarschulstandortes den Entscheid
-des Amtes für Volksschulen den Erziehungsberechtigten schriftlich und auf deren Begehren mittels Verfügung mit. *
+Wird der Schüler oder die Schülerin dem üblichen Sekundarschulstandort zugewiesen, teilt die Schulleitung des Sekundarschulstandorts den Entscheid des
+Amts für Volksschulen den Erziehungsberechtigten schriftlich und auf deren
+Begehren mittels Verfügung mit. *
 5
 Bei Zuweisungen an einen anderen als den üblichen Sekundarschulstandort
 innerhalb oder ausserhalb des Schulkreises hört das Amt für Volksschulen die
@@ -263,9 +264,9 @@ Verfügung mit. *
 Zuweisungen ausserhalb des Klassenbildungsprozesses gemäss § 13
 1
 Ausserhalb des Klassenbildungsprozesses gemäss § 13 entscheidet die
-Schulleitung des bisher besuchten Sekundarschulstandortes oder bei einem
-Zuzug die Schulleitung des Sekundarschulstandortes, an welchen die Anmeldung gerichtet wurde, über die Zuweisung von Schülerinnen und Schülern in
-eine Klasse:
+Schulleitung des bisher besuchten Sekundarschulstandorts oder bei einem Zuzug die Schulleitung des Sekundarschulstandortes, an welchen die Anmeldung
+gerichtet wurde, über die Zuweisung von Schülerinnen und Schülern in eine
+Klasse:
 a.
 am eigenen Standort;
 b.
@@ -275,9 +276,11 @@ Sie kann dem Amt für Volksschulen in Rücksprache mit der betroffenen
 Schulleitung eine Zuweisung an einen Sekundarschulstandort ausserhalb ihres
 Sekundarschulkreises beantragen.
 3
-Zuweisungen gemäss Absatz 1 Buchstabe a werden den Erziehungsberechtigten schriftlich und auf deren Begehren mittels Verfügung mitgeteilt.
+Zuweisungen gemäss Abs. 1 Bst. a werden den Erziehungsberechtigten
+schriftlich und auf deren Begehren mittels Verfügung mitgeteilt.
 4
-Bei Zuweisungen gemäss Absatz 1 Buchstabe b hört die zuweisende Schulleitung, bei Zuweisungen gemäss Absatz 2 das Amt für Volksschulen die Erziehungsberechtigten vorgängig an und teilt ihnen den Entscheid mittels Verfügung mit.
+Bei Zuweisungen gemäss Abs. 1 Bst. b hört die zuweisende Schulleitung, bei
+Zuweisungen gemäss Abs. 2 das Amt für Volksschulen die Erziehungsberechtigten vorgängig an und teilt ihnen den Entscheid mittels Verfügung mit.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -359,12 +362,12 @@ Die Anmeldung zum Übertritt in das Werkjahr oder für die Integrative Schulungs
 Die Schulleitung des Werkjahres hat in Bezug auf ihre Schülerinnen und
 Schüler insbesondere folgende Aufgaben:
 a.
-Sie teilt sie einem Schulort ihrer Schule zu;
+Sie teilt sie einem Schulort ihrer Schule zu.
 b.
-sie veranlasst bei Bedarf ihre Anmeldung bei der Invalidenversicherung
-durch die Erziehungsberechtigten;
+Sie veranlasst bei Bedarf ihre Anmeldung bei der Invalidenversicherung
+durch die Erziehungsberechtigten.
 c.
-sie sorgt für ihre Betreuung über die Mittagszeit.
+Sie sorgt für ihre Betreuung über die Mittagszeit.
 4
 Für verschiedene Betreuungsaufgaben wie Gemeinschaftskochen, Mittagszeit, Berufswahlvorbereitung und Nachbetreuung steht pro Klasse ein Pool von
 6,8 Lektionen zur Verfügung.
@@ -424,7 +427,7 @@ Regel in eine Klasse eingeteilt, die der Jahresstufe und dem Anforderungsniveau 
 2
 Fremdsprachige Schülerinnen und Schüler, die weniger als 3 Jahre eine
 Schule im deutschen Sprachgebiet besucht haben, haben Anspruch auf den
-Besuch eines Förderangebotes für Fremdsprachige.
+Besuch eines Förderangebots für Fremdsprachige.
 3
 Die Schulleitung entscheidet über die Aufnahme in einen Kurs in Deutsch als
 Zweitsprache, in einen Intensivkurs in Deutsch oder in eine Integrationsklasse.
@@ -438,7 +441,7 @@ Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
 3
 Pro Kurs stehen pro Schulwoche 2 Lektionen zur Verfügung.
 
-1) GS 35.0233, SGS 640.51
+1) SGS 640.51
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -456,7 +459,7 @@ und Schülern erteilt wird.
 2
 Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
 3
-Der Intensivkurs umfasst pro Schulwoche 6 bis 8 Lektionen.
+Der Intensivkurs umfasst pro Schulwoche 6–8 Lektionen.
 4
 Er dauert längstens 1 Jahr.
 5
@@ -529,7 +532,8 @@ j.
 den Einsatz der finanziellen Mittel;
 k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
 und der Gleichstellung der Geschlechter;
-l. * das Medienkonzept.
+l. * das Medienkonzept;
+m. * das Konzept über die Laufbahn inkl. der Betreuung von in der schulischen bzw. beruflichen Laufbahn gefährdeten Schülerinnen und Schüler.
 4.2 Interne Evaluation
 § 29
 Zielsetzung
@@ -547,7 +551,6 @@ c.
 die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 d.
 die Arbeit der Schulleitung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -561,13 +564,13 @@ Durchführung
 1
 Die Schülerinnen und Schüler, Erziehungsberechtigten, das nichtunterrichtende Schulpersonal, die Behörden und die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen.
 2
-Die Schulleitung führt die interne Evaluation im Auftrag des Schulrates durch.
+Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
 3
 Das System der internen Evaluation wird im Rahmen des Schulprogramms
 durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
 4
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
-Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
 4.3 Externe Evaluation
 § 32
 Zielsetzung
@@ -623,7 +626,7 @@ Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationst
 Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
 externen Evaluation fest.
 4
-Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amtes für Volksschulen einen Bericht, der seine
+Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amts für Volksschulen einen Bericht, der seine
 Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
 enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
 
@@ -679,7 +682,7 @@ Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre Kin
 § 39a * Kostenbeiträge der Erziehungsberechtigten
 1
 Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms als Beitrag an die Kosten von Schul veranstaltungen ausserhalb des Unterrichts sowie von Lagern die effektiven
-Kosten, jedoch maximal CHF 16 pro Tag. *
+Kosten, jedoch maximal CHF 16.– pro Tag. *
 2
 …*
 3
@@ -698,10 +701,10 @@ Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 a.
-Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
+Er nimmt zuhanden des Schulrats Stellung zur Organisation der Schulleitung.
 b.
-er arbeitet unter der Federführung der Schulleitung das Schulprogramm
-und schulinterne Erlasse aus;
+Er arbeitet unter der Federführung der Schulleitung das Schulprogramm
+und schulinterne Erlasse aus.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -712,8 +715,8 @@ GS 34.0968
 c.
 d.
 
-er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
-er nimmt zu wichtigen Fragen der Schule Stellung.
+Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
+Er nimmt zu wichtigen Fragen der Schule Stellung.
 
 § 42
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
@@ -740,16 +743,16 @@ Amtsauftrag
 Die Schulleitungen haben folgenden Auftrag:
 a.
 Sie sind für die pädagogischen, personellen, organisatorischen und
-administrativen Belange ihrer Schulen zuständig;
+administrativen Belange ihrer Schulen zuständig.
 b.
-sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
+Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
 c.
-sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
-Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
+Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
+Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
 d.
-sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
+Sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen.
 e.
-sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
+Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
 zusammen.
 2
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
@@ -785,48 +788,48 @@ Pflichtenheft
 Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 a.
 Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
-zu;
+zu.
 b.
-sie genehmigt die Stundenpläne;
+Sie genehmigt die Stundenpläne.
 c.
-sie besucht die Lehrerinnen und Lehrer im Unterricht;
+Sie besucht die Lehrerinnen und Lehrer im Unterricht.
 d.
-sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
-die Personalakten;
+Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
+die Personalakten.
 e.
-sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
+Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
 f.
-sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
-Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
+Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
+Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
 g.
-sie führt im Auftrag des Schulrates die interne Evaluation der Schule
-durch;
+Sie führt im Auftrag des Schulrats die interne Evaluation der Schule
+durch.
 h.
-sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
+Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Evaluation um.
 i.
-sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
-Mentoren bei;
+Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
+Mentoren bei.
 j.
-sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
+Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
 k.
-sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten
-in Schulfragen;
+Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten
+in Schulfragen.
 l.
-sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
-von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
-m. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
-und Anlässen beurlauben;
+Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
+von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
+m. Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
+und Anlässen beurlauben.
 n.
-sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
+Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb
-der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
+der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab.
 o.
-sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
-einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
+Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
+einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern.
 p.
-sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Ab rechnung der Schule und führt die Budgetkontrolle;
+Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
 q.
-sie leitet das Sekretariat der Schule;
+Sie leitet das Sekretariat der Schule.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -837,15 +840,15 @@ GS 34.0968
 
 r. *
 
-sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
-Busse gegenüber den Erziehungsberechtigten;
-s. * sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
+Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
+Busse gegenüber den Erziehungsberechtigten.
+s. * Sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
 § 45a * Jährliche Finanzkompetenz
 1
 Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens
-CHF 1000 pro Schule zulasten des Kantons.
+CHF 1'000.– pro Schule zulasten des Kantons.
 § 46 *
 Schulleitungskonferenz
 1
@@ -856,25 +859,25 @@ Die Schulleitungen der Sonderschulen und Einrichtungen der Sonderschulung genies
 Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplanten und laufenden Aktivitäten und hat folgende Aufgaben:
 a.
 Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die
-Sekundarschule betreffenden Erlassen Stellung;
+Sekundarschule betreffenden Erlassen Stellung.
 b.
-sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung der Sekundarschulkreise;
+Sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung der Sekundarschulkreise.
 c.
-sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss
+Sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss
 der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird,
 wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
 4
-Eine Vertretung des Amtes für Volksschulen nimmt an den Konferenzen teil.
+Eine Vertretung des Amts für Volksschulen nimmt an den Konferenzen teil.
 5
 Der Konferenzvorstand hat folgende Aufgaben:
 a.
 Er orientiert die Schulleitungen über geplante und laufende Aktivitäten
 und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei
-der operativen Unsetzung des Bildungsauftrags;
+der operativen Unsetzung des Bildungsauftrags.
 b.
-er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder;
+Er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder.
 c.
-er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
+Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zulasten des Kantons zu.
 6.2 Schulrat
 § 47
 Aufgaben
@@ -882,9 +885,9 @@ Aufgaben
 Der Schulrat hat insbesondere folgende Aufgaben:
 a.
 Er verabschiedet das Budget und die Abrechnung der Schule zuhanden
-des Amtes für Volksschulen;
+des Amts für Volksschulen.
 b.
-er legt auf Antrag der Schulleitung deren Organisation fest;
+Er legt auf Antrag der Schulleitung deren Organisation fest.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -894,25 +897,24 @@ GS 34.0968
 17
 c.
 
-er unterstützt die Lehrkräfte in ihrem Auftrag.
+Er unterstützt die Lehrkräfte in ihrem Auftrag.
 
 § 48
 Vertretung der Lehrerinnen und Lehrer
 1
-Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis
-2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wieder wahl ist möglich.
+Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist
+möglich.
 § 49
 Unterrichtsbesuche
 1
-Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer
-Schule nach vorheriger Absprache Unterrichtsbesuche durchführen.
+Die Mitglieder des Schulrats können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchführen.
 2
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
 § 50
 Jährliche Finanzkompetenz
 1
-Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1000
+Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1'000.–
 zulasten des Kantons.
 6.3 Amt für Volksschulen
 § 51
@@ -933,13 +935,13 @@ d.
 die Bewilligung und Beaufsichtigung der Privatschulen und der privaten
 Schulung auf der Sekundarstufe I;
 e.
-die Beurteilung der Schulleitungen im Unterricht zu Handen des Schulrats;
+die Beurteilung der Schulleitungen im Unterricht zuhanden des Schulrats;
 f.
 das Führen von jährlichen Betriebsgesprächen mit den Schulleitungen;
 g.
 die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen und des nicht unterrichtenden Schulpersonals;
 h.
-die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
+die Antragsstellung zu Lehrmitteln und Lehrplänen zuhanden des Bildungsrats;
 i.
 die Koordination der Inhalte der Schulfächer, der fachübergreifenden
 Themen und der überfachlichen Kompetenzen;
@@ -953,14 +955,13 @@ GS 34.0968
 
 j.
 
-die Koordination der kantonalen Leistungstests (Checks) und des Abschlusszertifikates am Ende der Volksschule sowie die Durchführung der
+die Koordination der kantonalen Leistungstests (Checks) und des Abschlusszertifikats am Ende der Volksschule sowie die Durchführung der
 Übertrittsprüfung;
 k.
 die Verantwortung für die Austauschprojekte;
 l.
 die Sicherstellung von Betreuungsangeboten für befristete Schulausschlüsse von Schülerinnen und Schüler, insbesondere TimeOut;
-m. die Sicherstellung des Angebotes BerufsWegBereitung (BWB) auf der
-Sekundarstufe I;
+m. die Sicherstellung des Angebots BerufsWegBereitung (BWB) auf der Sekundarstufe I;
 n.
 die Einsetzung der Fachpersonen und Mentorinnen und Mentoren auf Antrag der Schulleitung sowie der Expertinnen und Experten für die Begleitung von Sachgeschäften;
 o.
@@ -1014,7 +1015,7 @@ Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines
 Schülers.
 2
 Eingezogene Gegenstände sind nach dem Ende des Vormittagsunterrichtes,
-spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder
+spätestens nach dem Ende des Nachmittagsunterrichts der Schülerin oder
 dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
 3
 Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
@@ -1061,8 +1062,7 @@ GS 34.0968
 
 § 53c * Rechtliches Gehör
 1
-Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Absatz 1 Buchstaben d bis h, § 53 und § 53a vorgesehen ist, hat
-Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
+Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Abs. 1 Bst. d–h, § 53 und § 53a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
 2
 Vor der Verfügung von Disziplinarmassnahmen der Schulleitung und des
 Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhören.
@@ -1082,7 +1082,8 @@ Stelle mit Integrativer Schulung in Regelklassen gefördert. 1)
 
 § 54b * Übergangsbestimmung zur Änderung vom 23. Mai 2017
 1
-Im Schuljahr 2018/19 steht den Schulen pro Klasse gemäss § 11b Absatz 1 Buchstabe a ein Lektionendeputat von 41 Lektionen zur Verfügung.
+Im Schuljahr 2018/19 steht den Schulen pro Klasse gemäss
+§ 11b Abst. 1 Bst. a ein Lektionendeputat von 41 Lektionen zur Verfügung.
 
 9 Schlussbestimmungen
 § 55
@@ -1096,7 +1097,10 @@ b.
 Regierungsratsverordnung vom 4. Dezember 1984 3) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
 c.
 Verordnung vom 28. August 20014) über das Werkjahr.
-
+§ 56
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. August 2003 in Kraft.
 1)
 2)
 3)
@@ -1111,22 +1115,9 @@ GS 34.250, SGS 642.53
 
 GS 34.0968
 
+642.11
+
 21
-
-642.11
-
-§ 56
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. August 2003 in Kraft.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-22
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1525,7 +1516,7 @@ GS 34.0968
 
 642.11
 
-23
+22
 Beschluss
 
 Inkraft seit
@@ -1846,13 +1837,33 @@ aufgehoben
 
 GS 2018.065
 
+18.06.2019
+
+01.01.2020
+
+§ 28 Abs. 2, lit. l.
+
+geändert
+
+GS 2019.033
+
+18.06.2019
+
+01.01.2020
+
+§ 28 Abs. 2, lit. m.
+
+eingefügt
+
+GS 2019.033
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
 642.11
 
-24
+23
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2251,7 +2262,7 @@ GS 34.0968
 
 642.11
 
-25
+24
 Element
 
 Beschluss
@@ -2341,6 +2352,26 @@ GS 2015.097
 eingefügt
 
 GS 2015.097
+
+§ 28 Abs. 2, lit. l.
+
+18.06.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.033
+
+§ 28 Abs. 2, lit. m.
+
+18.06.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.033
 
 § 39a
 
