@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.100"
 title: "Arrêté d'exécution de la loi d'introduction des prescriptions fédérales sur la circulation routière"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61377/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/188102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11599"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi d'introduction
 des prescriptions fédérales sur la circulation routière
 
 Etat au
-er
-1 août 2013
+1er janvier 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière1);
@@ -39,11 +38,8 @@ régler la circulation sur toutes les routes sises à l'intérieur de l'agglomé
 communale, sous réserve de l'approbation du service des ponts et chaussées.
 2
 
-Les communes de Neuchâtel, de La Chaux-de-Fonds et du Locle appliquent,
-sous la haute surveillance du service des ponts et chaussées, la législation
-fédérale relative à la publicité sur les voies publiques ou à leurs abords, en
-localité au sens de l'article 50, alinéa 4, OSR, à l'exception de la publicité
-visible et lisible d'une autoroute ou d'une semi-autoroute.
+Abrogé.
+
 Art. 24) 1L'emploi de haut-parleurs destinés à renseigner les passagers d'un
 véhicule est autorisé.
 2
@@ -64,27 +60,18 @@ b) Service des
 ponts et
 chaussées
 
-Art. 35) 1Le service des ponts et chaussées applique la législation fédérale
-relative à la publicité sur les voies publiques ou à leurs abords, ainsi qu'au
-placement des signaux et à l'apposition des marques concernant la circulation.
-2
-
-L'article premier, alinéa 2, demeure réservé.
+Art. 35)
 
 RLN IV 229
-1)
-RS 741
-2)
-RSN 761.10
-3)
-er
-Teneur selon A du 10 mai 2000 (FO 2000 N° 37). L'A du 1 juillet 2009 (FO 2009 N° 26) a
-été annulé par arrêt du Tribunal fédéral (1C_386/2009) du 29 septembre 2010
-4)
-Teneur selon A du 10 mai 1989 (RLN XIV 229), A du 8 mars 1999
+1) RS 741
+2) RSN 761.10
+3) L'A du 1er juillet 2009 (FO 2009 N° 26) a été annulé par arrêt du Tribunal fédéral
+(1C_386/2009) du 29 septembre 2010. Teneur selon A du 1er avril 2020 (RSN 735.100; FO
+2020 N°14) avec effet rétroactif au 1er janvier 2020
+4) Teneur selon A du 10 mai 1989 (RLN XIV 229), A du 8 mars 1999
 (FO 1999 N° 20) et A du 10 mai 2000 (FO 2000 N° 37)
-5)
-Teneur selon A du 10 mai 1989 (RLN XIV 229)
+5) Abrogé par A du 1er avril 2020 (RSN 735.100; FO 2020 N° 14) avec effet rétroactif au 1 er
+janvier 2020
 
 1
 
@@ -155,12 +142,10 @@ provisoire ou définitive de ce service.
 2
 
 Teneur selon A du 10 mai 1989 (RLN XIV 229) et A du 22 décembre 2010 (FO 2010 N°51)
-er
-avec effet au 1 janvier 2011. Dans tout le texte, la désignation du département a été
+avec effet au 1er janvier 2011. Dans tout le texte, la désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
+1er août 2013.
 Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
 
 761.100
@@ -187,36 +172,7 @@ voies publiques
 ou à leurs
 abords
 
-Art. 710) 1Tout projet d'installation publicitaire sur les voies publiques ou à
-leurs abords est soumis à l'approbation de l'autorité communale compétente.
-2
-
-La demande est adressée à l'autorité communale compétente, au moyen d'un
-formulaire officiel, qui doit être signé par le maître d'ouvrage et par le
-propriétaire du fonds.
-3
-
-Dans les communes qui ne sont pas mentionnées à l'article premier, alinéa 2,
-du présent arrêté, l'autorité communale compétente rend une décision en
-application des règlements communaux. Si cette décision est négative, elle est
-notifiée au requérant par l'autorité communale compétente. Si elle est positive,
-cette dernière la transmet, avec le dossier, au service des ponts et chaussées.
-Celui-ci rend une décision en application de la législation fédérale relative à la
-publicité sur les voies publiques ou à leurs abords et notifie celle-ci et la
-décision communale au requérant, simultanément.
-4
-
-Lorsque l'installation publicitaire doit être implantée entre des alignements
-cantonaux, l'autorité communale compétente des villes mentionnées à l'article
-premier, deuxième alinéa, du présent arrêté, transmet le dossier au service
-des ponts et chaussées, qui formule un préavis en application de la législation
-fédérale relative à la publicité sur les voies publiques ou à leurs abords.
-5
-
-L'application de la législation fédérale et cantonale en
-d'aménagement du territoire et de constructions demeure réservée.
-
-matière
+Art. 710)
 
 4. Recours
 
@@ -235,26 +191,22 @@ décembre 1967;
 c) l'arrêté habilitant la police à interdire la conduite d'un cycle, d'un
 cyclomoteur ou d'un véhicule agricole, du 23 janvier 1968;
 d) toutes autres dispositions contraires.
-8)
 
-Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
-RLN V 452; actuellement L du 6 octobre 1992 (RSN 761.20)
-10)
-Teneur selon A du 10 mai 2000 (FO 2000 N° 37)
-11)
-Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 22 décembre 2010 (FO 2010 N° 51)
-er
-avec effet au 1 janvier 2011
-9)
-
-3
-
-761.100
 6. Exécution et
 publication
-
-4
 
 Art. 10 Le département est chargé de l'application du présent arrêté qui entre
 immédiatement en vigueur, fera l'objet d'un avis dans la Feuille officielle et
 sera inséré au Recueil de la législation neuchâteloise.
+
+8)
+
+Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
+RLN V 452; actuellement L du 6 octobre 1992 (RSN 761.20)
+10) Abrogé par A du 1er avril 2020 (RSN 735.100 ; FO 2020 N° 14) avec effet rétroactif au 1 er
+janvier 2020
+11) Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 22 décembre 2010 (FO 2010 N° 51)
+avec effet au 1er janvier 2011
+9)
+
+3
