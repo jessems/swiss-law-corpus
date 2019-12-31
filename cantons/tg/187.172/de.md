@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.172"
 title: "Verordnung des Kirchenrates zur Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.172/versions/1344/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.172/versions/1778/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18529"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Kirchenrates zur Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden
 
-vom 24.02.2010 (Stand 01.01.2011)
+vom 24.02.2010 (Stand 01.01.2020)
 
 # 1. Statistische Grundlagen
 
@@ -61,7 +61,7 @@ Die Statistik „Mitgliederzahlen der Kirchgemeinden“ wird vom Kirchenrat aufg
 
 ###### § 6 Mindestquotient für Baubeiträge
 
-<sup>1</sup> Der für die Ausrichtung von Baubeiträgen massgebende Mindestquotient beträgt bei Inkrafttreten dieser Verordnung: 3,0.
+<sup>1</sup> Der für die Ausrichtung von Baubeiträgen massgebende Mindestquotient beträgt 2.2. \*
 
 <sup>2</sup> Der Kirchenrat kann diesen Quotienten durch Beschluss geänderten Verhältnissen anpassen. Er fasst gegebenenfalls diesen Beschluss bis 30. Juni mit Wirkung ab dem Folgejahr und teilt ihn den Kirchgemeinden mit.
 
@@ -111,5 +111,6 @@ Die Statistik „Mitgliederzahlen der Kirchgemeinden“ wird vom Kirchenrat aufg
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 24.02.2010 | 01.01.2011 | Erstfassung | 9/2010 |
+| § 6 Abs. 1 | 28.05.2019 | 01.01.2020 | geändert | 23/2019 |
 
-[^1]: 187.19
+[^1]: RB 187.191
