@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2019"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2020"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4797/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "lexwork"
 ---
 
 131.732
 
-Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2019\*
+Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2020\*
 
-Vom 01.09.2015 (Stand 01.01.2019)
+Vom 01.09.2015 (Stand 01.01.2020)
 
 Der Kantonsrat von Solothurn
 
@@ -27,11 +27,11 @@ beschliesst:
 
 ###### § 1 Disparitätenausgleich
 
-<sup>1</sup> Die Abschöpfungsquote im Disparitätenausgleich (DAQ) beträgt 40 Prozent.
+<sup>1</sup> Die Abschöpfungsquote im Disparitätenausgleich (DAQ) beträgt 37 Prozent.\*
 
 ###### § 2 Mindestausstattung
 
-<sup>1</sup> Die massgebende Mindesthöhe des Steuerkraftindexes (SKI) beziehungsweise die Mindestausstattungsgrenze (MAG) beträgt 92.\*
+<sup>1</sup> Die massgebende Mindesthöhe des Steuerkraftindexes (SKI) beziehungsweise die Mindestausstattungsgrenze (MAG) beträgt 91.\*
 
 ###### § 3 Geografisch-topografischer Lastenausgleich
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>1</sup> Die Prozentanteile der einzelnen Städte betragen:
 
-- a)\* für Solothurn: 56.5 Prozent;
-- b)\* für Grenchen: 5.5 Prozent;
-- c)\* für Olten: 38 Prozent.
+- a)\* für Solothurn: 56.50 Prozent;
+- b)\* für Grenchen: 5.50 Prozent;
+- c)\* für Olten: 38.00 Prozent.
 
 ###### § 6 Dotation der Mittel
 
@@ -73,15 +73,11 @@ beschliesst:
 - d) für die Ausländerquote beim soziodemografischen Lastenausgleich: 4'500'000 Franken;
 - e) für die Zentrumslastenabgeltung: 1'000'000 Franken.
 
-# 2. Steuerungsgrössen zu den Übergangsbestimmungen
+# 2. …\*
 
-###### § 7 Härtefallausgleich für die ersten vier Vollzugsjahre
+###### § 7\* …
 
-<sup>1</sup> Die Grenze der unmittelbar gewährten Besserstellung in Prozenten des Staatssteueraufkommens (maximale Entlastungsgrenze) beträgt 5.5.
-
-<sup>2</sup> Die Grenze der unmittelbar zu tragenden Schlechterstellung in Prozenten des Staatssteueraufkommens (maximale Belastungsgrenze) beträgt 17.0.
-
-# 3. Steuerungsgrössen für die Jahre 2016 - 2019
+# 3. Steuerungsgrössen für die Jahre 2020 - 2023\*
 
 ###### § 8 Schülerpauschalen
 
@@ -126,6 +122,15 @@ GS 2015, 44
 | 04.09.2018 | 01.01.2019 | § 5 Abs. 1, a) | geändert | GS 2018, 19 |
 | 04.09.2018 | 01.01.2019 | § 5 Abs. 1, b) | geändert | GS 2018, 19 |
 | 04.09.2018 | 01.01.2019 | § 5 Abs. 1, c) | geändert | GS 2018, 19 |
+| 03.09.2019 | 01.01.2020 | Erlasstitel | geändert | GS 2019, 29 |
+| 03.09.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | GS 2019, 29 |
+| 03.09.2019 | 01.01.2020 | § 2 Abs. 1 | geändert | GS 2019, 29 |
+| 03.09.2019 | 01.01.2020 | § 5 Abs. 1, a) | geändert | GS 2019, 29 |
+| 03.09.2019 | 01.01.2020 | § 5 Abs. 1, b) | geändert | GS 2019, 29 |
+| 03.09.2019 | 01.01.2020 | § 5 Abs. 1, c) | geändert | GS 2019, 29 |
+| 03.09.2019 | 01.01.2020 | Titel 2. | aufgehoben | GS 2019, 29 |
+| 03.09.2019 | 01.01.2020 | § 7 | aufgehoben | GS 2019, 29 |
+| 03.09.2019 | 01.01.2020 | Titel 3. | geändert | GS 2019, 29 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -135,7 +140,10 @@ GS 2015, 44
 | Erlasstitel | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | Erlasstitel | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | Erlasstitel | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
+| Erlasstitel | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
+| § 1 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
+| § 2 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 3 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 3 Abs. 3 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 4 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
@@ -143,11 +151,17 @@ GS 2015, 44
 | § 5 Abs. 1, a) | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 5 Abs. 1, a) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, a) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
+| § 5 Abs. 1, a) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 5 Abs. 1, b) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, b) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
+| § 5 Abs. 1, b) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 5 Abs. 1, c) | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 5 Abs. 1, c) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, c) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
+| § 5 Abs. 1, c) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
+| Titel 2. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 29 |
+| § 7 | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 29 |
+| Titel 3. | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 
 [^1]: BGS 131.73.
 [^2]: BGS 413.111.
