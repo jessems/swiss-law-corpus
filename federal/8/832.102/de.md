@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)"
 short: "KVV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
