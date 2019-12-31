@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "455.1"
 title: "Ausführungsgesetz zum eidgenössischen Tierschutzgesetz"
 lang: "de"
-version: "2015-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/455.1/versions/1873/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/455.1/versions/2617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18665"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum eidgenössischen Tierschutzgesetz
 
 (AGTSchG)
 
-vom 19.12.2014 (Stand 01.09.2015)
+vom 19.12.2014 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -29,11 +29,9 @@ eingesehen das Einführungsgesetz zur Schweizerischen Strafprozessordnung vom 11
 
 eingesehen die Artikel 31 Absatz 3 Buchstabe a und 42 Absatz 2 der Kantonsverfassung;
 
-eingesehen Artikel 20 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
-
 eingesehen das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG);
 
-auf Antrag des Staatsrates,
+auf Antrag des Staatsrates, \*
 
 verordnet:[^1]
 
@@ -43,9 +41,9 @@ verordnet:[^1]
 
 <sup>1</sup> Das vorliegende Gesetz regelt den Vollzug der eidgenössischen Tierschutzgesetzgebung im Kanton.
 
-<sup>2</sup> Es enthält unter anderem kantonale Vorschriften über gefährliche Hunde und über die Fauna.
+<sup>2</sup> Es enthält ausserdem kantonale Vorschriften über die öffentliche Sicherheit in Verbindung mit Hunden und der Fauna. \*
 
-<sup>3</sup> Die Vorschriften des Bundesrechts und der kantonalen Spezialgesetzgebung bleiben vorbehalten.
+<sup>3</sup> Es gilt für alle auf Kantonsgebiet gehaltenen Hunde mit Ausnahme von Herdenschutzhunden im Sinne von Artikel 30, die ausschliesslich den Bestimmungen des Bundesrechts unterstellt sind. \*
 
 # 2 Zuständige Organe
 
@@ -74,14 +72,14 @@ verordnet:[^1]
 - a) der Staatsrat;
 - b) die für das Veterinärwesen, das Jagdwesen, die Fischerei und die Fauna zuständigen Departemente, Dienststellen und Ämter;
 - c) die amtlichen Tierärzte;
-- d) die praktizierenden Tierärzte;
-- e) die amtlichen Fachassistenten Fleisch;
+- d) \* die Tierärzte mit Bewilligung zur Ausübung des Tierarztberufs;
+- e) \* die amtlichen Fachexperten und Fachassistenten;
 - f) alle vom kantonalen Veterinäramt beauftragten Personen;
 - g) die Gemeindebehörden;
 - h) die Kantonspolizei, die Gemeindepolizeien und die interkommunalen Polizeien;
 - i) die kantonale Kommission für Tierversuche.
 
-<sup>2</sup> Die Vollzugsorgane üben die Befugnisse aus und ergreifen die Massnahmen, welche ihnen durch das vorliegende Gesetz oder die entsprechenden Dekrete zugewiesen werden. Sie arbeiten mit dem kantonalen Veterinäramt zusammen.
+<sup>2</sup> Die Vollzugsorgane üben die Befugnisse aus und ergreifen die Massnahmen, die ihnen durch das vorliegende Gesetz oder aus diesem abgeleiteten Erlassen zugewiesen werden. Sie arbeiten mit dem kantonalen Veterinäramt zusammen. \*
 
 <sup>3</sup> Sie sind verpflichtet, dem kantonalen Veterinäramt unverzüglich alle der Tierschutzgesetzgebung zuwiderlaufenden Fakten zu melden, mit Ausnahme von leichten Fällen.
 
@@ -89,7 +87,13 @@ verordnet:[^1]
 
 ###### Art. 6 Amtsgeheimnis
 
-<sup>1</sup> Die Vollzugsorgane sind für alle Angelegenheiten, von denen sie in der Ausübung ihrer Tätigkeit Kenntnis erlangen, an das Amtsgeheimnis gebunden.
+<sup>1</sup> Die Vollzugsorgane sind für alle Angelegenheiten, von denen sie in der Ausübung ihrer Tätigkeit Kenntnis erlangen, an das Amtsgeheimnis gebunden. \*
+
+<sup>2</sup> Sie müssen die Informationsquelle eines gemeldeten mutmasslichen Verstosses absolut vertraulich behandeln und dürfen die Herkunft der Information den kontrollierten Personen nicht offenlegen. \*
+
+###### Art. 6a \* Missbräuchliche Anzeige
+
+<sup>1</sup> Im Fall von missbräuchlichen oder unbegründeten Anzeigen kann das kantonale Veterinäramt dem Verursacher gemäss VVRG entsprechende Gebühren in Rechnung stellen.
 
 ###### Art. 7 Staatsrat
 
@@ -98,9 +102,9 @@ verordnet:[^1]
 - a) die Ernennung des Kantonstierarztes;
 - b) die Ernennung der amtlichen Tierärzte;
 - c) die Ernennung der kantonalen Kommission für Tierversuche;
-- d) die Ernennung der amtlichen Fachassistenten Fleisch.
+- d) \* die Ernennung der amtlichen Fachexperten und Fachassistenten Fleisch und Bienenzucht.
 
-<sup>2</sup> Der Staatsrat kann mit anderen Kantonen, öffentlich-rechtlichen oder privatrechtlichen Trägerschaften zusammenarbeiten und Vereinbarungen oder Verträge in bestimmten Bereichen, die mit dem Vollzug der Tierschutzgesetzgebung zusammenhängen, abschliessen.
+<sup>2</sup> Der Staatsrat kann mit anderen Kantonen, öffentlich-rechtlichen oder privatrechtlichen Trägerschaften zusammenarbeiten und Vereinbarungen oder Verträge in bestimmten Bereichen, die mit dem Vollzug der Tierschutzgesetzgebung zusammenhängen, abschliessen oder die Zuständigkeit für den Abschluss an den Kantonstierarzt delegieren. \*
 
 ###### Art. 8 Für das Veterinärwesen zuständiges Departement
 
@@ -140,13 +144,13 @@ verordnet:[^1]
 
 <sup>2</sup> Sie überwacht die durch die Jagdgesetzgebung geregelte Haltung geschützter Tiere.
 
-###### Art. 12 Amtliche Tierärzte
+###### Art. 12 Amtliche Fachexperten und Tierärzte \*
 
-<sup>1</sup> Das kantonale Veterinäramt erstellt das Pflichtenheft der amtlichen Tierärzte.
+<sup>1</sup> Das kantonale Veterinäramt erstellt das Pflichtenheft der amtichen Fachexperten und Tierärzte. \*
 
-###### Art. 13 Praktizierende Tierärzte
+###### Art. 13 Zugelassene Tierärzte \*
 
-<sup>1</sup> Die praktizierenden Tierärzte sind gehalten, die Aufgaben anzunehmen, die ihnen der Kantonstierarzt im Rahmen der Anwendung der Tierschutzmassnahmen überträgt.
+<sup>1</sup> Die zugelassenen Tierärzte sind gehalten, die Aufgaben anzunehmen, die ihnen der Kantonstierarzt im Rahmen der Anwendung der Tierschutzmassnahmen überträgt. \*
 
 ###### Art. 14 Amtliche Fachassistenten Fleisch
 
@@ -158,9 +162,9 @@ verordnet:[^1]
 
 <sup>1</sup> Die Gemeinden sind beim Vollzug der Tierschutzgesetzgebung zur Mitarbeit verpflichtet.
 
-<sup>2</sup> Die Gemeinden sind die zuständige Behörde in Sachen entlaufene Tiere, gemäss Artikel 720a des Schweizerischen Zivilgesetzbuches.
+<sup>2</sup> Die Gemeinden sind gemäss Artikel 720a des Schweizerischen Zivilgesetzbuches die zuständige Behörde in Sachen gefundene Tiere. \*
 
-<sup>3</sup> Die Gemeinden treffen die Sofortmassnahmen, die in Sachen Tierschutzgesetzgebung und in Sachen öffentliche Sicherheit im Zusammenhang mit der Tierhaltung notwendig sind.
+<sup>3</sup> Die Gemeinden treffen die Massnahmen, einschliesslich Sofortmassnahmen, die in Sachen Tierschutzgesetzgebung und in Sachen öffentliche Sicherheit im Zusammenhang mit der Tierhaltung notwendig sind. \*
 
 <sup>4</sup> Bei Baubewilligungsverfahren für Neu- und Umbauten von Unterkünften für Tiere muss der Gemeinderat die Vormeinung der Fachstellen des Kantons, namentlich des Veterinäramts, der Dienststelle für Landwirtschaft und der Dienststelle für Umweltschutz einholen und sich daran halten. Die Bewilligungen und Verfahren gemäss der Spezialgesetzgebung bleiben vorbehalten.
 
@@ -194,7 +198,7 @@ verordnet:[^1]
 
 <sup>3</sup> Die Kommission legt dem kantonalen Veterinäramt jährlich einen Tätigkeitsbericht vor.
 
-###### Art. 18 Kantonale Kommission für Tierversuche - Zusammensetzung
+###### Art. 18 Kantonale Kommission für Tierversuche - Zusammensetzung und Anforderungen \*
 
 <sup>1</sup> Wird eine kantonale Kommission ernannt, zählt diese höchstens zwölf Mitglieder, darunter mindestens:
 
@@ -206,7 +210,9 @@ verordnet:[^1]
 - f) ein Ethologe;
 - g) ein Wissenschaftler aus dem Hochschulbereich oder der Industrie, der Tierversuche durchführt.
 
-<sup>2</sup> Der Kantonstierarzt kann an den Sitzungen mit beratender Stimme teilnehmen.
+<sup>2</sup> Die Kommissionsmitglieder müssen sich an die in Artikel 149 TSchV definierten Kriterien halten. \*
+
+<sup>3</sup> Der Kantonstierarzt kann an den Sitzungen mit beratender Stimme teilnehmen. \*
 
 ## 2.4 Koordinationsorgan
 
@@ -273,7 +279,7 @@ verordnet:[^1]
 
 <sup>4</sup> Die offiziellen Tierheime sind verpflichtet, alle von den zuständigen Behörden gebrachten Heimtiere aufzunehmen. Handelt es sich um entlaufene Tiere, kommen die im Zivilgesetzbuch vorgesehenen Fristen zur Anwendung. Nach dieser Frist werden die Tiere in die alleinige Verantwortung des betroffenen Tierheims übergeben. Diese Kosten trägt das Tierheim.
 
-<sup>5</sup> Sie sind verpflichtet, das aufgenommene Tier unverzüglich bei der vom Kanton gewählten Datenbank für gefundene Tiere zu melden.
+<sup>5</sup> Sie sind verpflichtet, das aufgenommene gefundene Tier unverzüglich bei der von der Gemeinde gewählten Datenbank für gefundene Tiere zu melden. \*
 
 ###### Art. 25 Offizielle Tierheime - Leistungsvertrag
 
@@ -303,13 +309,13 @@ verordnet:[^1]
 
 <sup>1</sup> Ausstellungen und Werbung mit Tieren unterliegen einer Bewilligung durch das kantonale Veterinäramt.
 
-<sup>2</sup> Das Gesuch muss mindestens 20 Tage vor Beginn der Ausstellung oder Veranstaltung gestellt werden.
+<sup>2</sup> Das Gesuch muss mindestens 20 Tage vor Beginn der Ausstellung oder Veranstaltung gestellt werden. \*
 
 # 4 Hunde
 
 ###### Art. 28 Bundesgesetzgebung
 
-<sup>1</sup> Die Anforderungen bei der Hundehaltung, die Ausbildung der Hundehalter, der Einsatz von Hunden als Nutzhunde, Begleithunde oder Hunde für Tierversuche, der nötige Sozialkontakt, die Bewegung, die Unterkunft, die Böden, der Umgang mit Hunden, die Ausbildung im Schutzdienst, die Ausbildung von Jagdhunden, die Verwendung von Hilfsmitteln und Geräten, die Verantwortung der Personen, die Hunde halten oder ausbilden oder jeder anderen Person, die eine gewerbsmässige Tätigkeit im Zusammenhang mit Hunden ausübt, sowie die Meldung von Vorfällen werden grundsätzlich durch die Bundesgesetzgebung geregelt.
+<sup>1</sup> Die Anforderungen an die Haltung, den Einsatz von Hunden als Nutzhunde, Begleithunde oder Hunde für Tierversuche, den nötigen Sozialkontakt, die Bewegung, die Unterbringung, die Böden, den Umgang mit Hunden, die Schutzdienstausbildung, die Jagdhundeausbildung, die Verwendung von Hilfsmitteln und Geräten, die Verantwortung der Hundehalter oder -ausbilder oder jeder anderen Person, die eine gewerbsmässige Tätigkeit im Zusammenhang mit Hunden ausübt, sowie die Meldung von Vorfällen werden grundsätzlich durch die Bundesgesetzgebung geregelt. \*
 
 <sup>2</sup> Das vorliegende Gesetz enthält zusätzliche Vollzugsbestimmungen. Bei Bedarf kann der Staatsrat andere Vollzugsbestimmungen erlassen oder diese Kompetenz an das kantonale Veterinäramt delegieren, sofern die Bundesgesetzgebung nicht abschliessend ist.
 
@@ -338,7 +344,15 @@ verordnet:[^1]
 
 <sup>3</sup> Die Nachbargemeinden koordinieren ihre Vorschriften bezüglich Leinenpflicht in interkommunalen Erholungsgebieten.
 
-<sup>4</sup> Treibhunde, Herdenschutzhunde und Jagdhunde unterstehen während ihres Einsatzes nicht der Leinenpflicht. Als Herdenschutzhunde gelten nur Hunde, die als solche in der zentralen Datenbank eingetragen sind.
+<sup>4</sup> Treibhunde, Herdenschutzhunde und Jagdhunde unterstehen während ihres Einsatzes nicht der Leinenpflicht. Als Herdenschutzhunde gelten nur Hunde, die in einem mit der anerkannten Einrichtung geschlossenen Vertrag aufgeführt sind. \*
+
+###### Art. 30a \* Hundehalterausbildung
+
+<sup>1</sup> Wer nicht nachweisen kann, früher bereits einen Hund gehalten zu haben, muss eine spezielle praktische Ausbildung absolvieren.
+
+<sup>2</sup> Alle vom kantonalen Veterinäramt bezeichneten Halter haben eine Ausbildung zu absolvieren.
+
+<sup>3</sup> Der Inhalt, die Dauer und die Modalitäten der Ausbildung sowie die Fristen für ihre Durchführung und die Qualifikationen der damit beauftragten Ausbilder werden in einer Verordnung des Staatsrates geregelt.
 
 ###### Art. 31 Haftpflichtversicherung
 
@@ -348,7 +362,7 @@ verordnet:[^1]
 
 ###### Art. 32 Hundekot
 
-<sup>1</sup> Der Hundehalter ist verpflichtet, den Kot seines Hundes auf öffentlichem Grund einzusammeln und muss über das hierfür notwendige Material verfügen.
+<sup>1</sup> Der Hundehalter ist verpflichtet, den Kot seines Hundes einzusammeln und muss über das hierfür notwendige Material verfügen. \*
 
 <sup>2</sup> Die Gemeinden stellen die notwendigen Vorrichtungen zum Einsammeln und zur Entsorgung des Hundekots auf.
 
@@ -364,11 +378,11 @@ verordnet:[^1]
 
 ###### Art. 35 Streunende und entlaufene Hunde
 
-<sup>1</sup> Ein streunender oder entlaufener Hund wird von der Gemeinde übernommen. Er ist seinem Halter zurückzugeben.
+<sup>1</sup> Ein gefundener streunender oder entlaufener Hund wird von der Gemeinde übernommen. Er ist seinem Halter zurückzugeben. \*
 
 <sup>2</sup> Kann der Halter nicht innert vernünftiger Frist gefunden werden, wird der Hund in ein offizielles Tierheim gebracht.
 
-<sup>3</sup> Die Betreuungskosten bis zur Unterbringung im offiziellen Tierheim gehen zulasten der Gemeinde. Wird der Halter gefunden, hat er alle Kosten zu übernehmen.
+<sup>3</sup> Die Betreuungskosten bis zur Unterbringung durch das offizielle Tierheim gehen zulasten der Gemeinde. Wird der Halter gefunden, hat er alle Kosten zu übernehmen. \*
 
 ###### Art. 36 Ausbildung von Jagdhunden
 
@@ -577,11 +591,67 @@ CSW BO/Abl. 5/2015, 36/2015
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 19.12.2014 | 01.09.2015 | Erlass | Erstfassung | BO/Abl. 5/2015, 36/2015 |
+| 13.09.2019 | 01.01.2020 | Ingress | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 1 Abs. 2 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 1 Abs. 3 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 Abs. 1, d) | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 Abs. 1, e) | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 Abs. 2 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6 Abs. 1 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6 Abs. 2 | eingefügt | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6a | eingefügt | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 7 Abs. 1, d) | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 7 Abs. 2 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 12 | Titel geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 12 Abs. 1 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 13 | Titel geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 13 Abs. 1 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 15 Abs. 2 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 15 Abs. 3 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 | Titel geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 Abs. 2 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 Abs. 3 | eingefügt | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 24 Abs. 5 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 27 Abs. 2 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 28 Abs. 1 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 30 Abs. 4 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 30a | eingefügt | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 32 Abs. 1 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 35 Abs. 1 | geändert | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 35 Abs. 3 | geändert | RO/AGS 2020-016, 2020-017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 19.12.2014 | 01.09.2015 | Erstfassung | BO/Abl. 5/2015, 36/2015 |
+| Ingress | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 1 Abs. 2 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 1 Abs. 3 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 5 Abs. 1, d) | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 5 Abs. 1, e) | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 5 Abs. 2 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 6 Abs. 1 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 6 Abs. 2 | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-016, 2020-017 |
+| Art. 6a | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-016, 2020-017 |
+| Art. 7 Abs. 1, d) | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 7 Abs. 2 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 12 | 13.09.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 12 Abs. 1 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 13 | 13.09.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 13 Abs. 1 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 15 Abs. 2 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 15 Abs. 3 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 18 | 13.09.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 18 Abs. 2 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 18 Abs. 3 | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-016, 2020-017 |
+| Art. 24 Abs. 5 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 27 Abs. 2 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 28 Abs. 1 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 30 Abs. 4 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 30a | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-016, 2020-017 |
+| Art. 32 Abs. 1 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 35 Abs. 1 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
+| Art. 35 Abs. 3 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-016, 2020-017 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
