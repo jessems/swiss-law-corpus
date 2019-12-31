@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/61140/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/237078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 701
 Umweltschutzverordnung
 (USV)
-vom 15. Dezember 1998 (Stand 1. Januar 2019)
+vom 15. Dezember 1998 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz
@@ -25,7 +25,7 @@ beschliesst:
 
 Kantonale Umweltschutzfachstelle
 
-Die Dienststelle Umwelt und Energie 2 nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit
+Die Dienststelle Umwelt und Energie2 nimmt die Aufgaben der kantonalen Umweltschutzfachstelle gemäss Bundesrecht wahr und vollzieht den Umweltschutz, soweit
 nicht ausdrücklich etwas anderes geregelt ist.
 1
 
@@ -228,8 +228,7 @@ b.
 
 5
 
-überwacht die Einhaltung der Emissionsbegrenzungen und kann vom Inhaber einer stationären Anlage fallweise oder kontinuierlich eine Überwachung emissionsrelevanter Grössen, beispielsweise durch Emissions- oder Immissionsmessungen
-sowie auch durch die Erstellung von Stoffbilanzen, verlangen,
+überwacht die Einhaltung der Emissionsbegrenzungen und kann vom Inhaber einer stationären Anlage fallweise oder kontinuierlich eine Überwachung emissionsrelevanter Grössen, beispielsweise durch Emissions- oder Immissionsmessungen sowie auch durch die Erstellung von Stoffbilanzen, verlangen,
 erteilt die Zustimmung zu Umgehungsleitungen zum Schutz von Abgasreinigungsanlagen gemäss Artikel 16 LRV,
 ist Meldestelle für die Verwendung oder Abgabe von Brennstoffen der Qualität B
 gemäss Artikel 23 und Anhang 5 LRV.
@@ -252,8 +251,7 @@ Schadstoffausstosses auf die Hälfte des LRV-konformen Zustands zu erreichen.
 § 16
 
 Emissionsverbund
-Als Grundlage für die Berechnung der Emissionen eines Emissionsverbundes dient
-eine Emissionsbilanz, welche Emissionsmessungen und Emissionsberechnungen enthält.
+Als Grundlage für die Berechnung der Emissionen eines Emissionsverbundes dient eine Emissionsbilanz, welche Emissionsmessungen und Emissionsberechnungen enthält.
 1
 
 2
@@ -270,7 +268,8 @@ Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenö
 § 17a *
 
 Verbrennen von Wald-, Feld- und Gartenabfällen
-Das Verbrennen von Wald-, Feld- und Gartenabfällen ausserhalb von Anlagen ist in Lagen bis 1200 m ü. M. vom 1. November bis 31. März nicht gestattet.
+Das Verbrennen von Wald-, Feld- und Gartenabfällen ausserhalb von Anlagen ist in
+Lagen bis 1200 m ü. M. vom 1. November bis 31. März nicht gestattet.
 1
 
 2
@@ -289,12 +288,12 @@ Nr. 701
 § 18
 
 Publikumsveranstaltungen mit Schall und Laser
-Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 1996 6.
+Die Dienststelle Umwelt und Energie vollzieht die Bestimmungen nach der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 19966.
 1
 
 2
 
-Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei 7 beiziehen.
+Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei7 beiziehen.
 
 § 19 *
 
@@ -323,8 +322,9 @@ und führt ein Verzeichnis der Abfallanlagen.
 
 2
 
-Es bearbeitet die Abfallplanung und gibt insbesondere den betroffenen Gemeinden, Departementen, Dienststellen, Verbänden sowie den Betreibern grosser Abfallanlagen die
-Möglichkeit, sich zu äussern.
+Es bearbeitet die Abfallplanung und gibt insbesondere den betroffenen Gemeinden,
+Departementen, Dienststellen, Verbänden sowie den Betreibern grosser Abfallanlagen
+die Möglichkeit, sich zu äussern.
 3
 
 6
@@ -343,7 +343,7 @@ Nr. 701
 7
 Getränkeverpackungen
 
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz 8 vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli
+Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz8 vollzieht die Bestimmungen nach der eidgenössischen Verordnung über Getränkeverpackungen vom 5. Juli
 20009.
 1
 
@@ -428,8 +428,7 @@ Bei Sammelplätzen sind die Bestimmungen der technischen Verordnung über Abfäl
 
 § 27
 
-Gestaltung der Sammelplätze für ausgediente Strassenfahrzeuge und
-Baumaschinen
+Gestaltung der Sammelplätze für ausgediente Strassenfahrzeuge und Baumaschinen
 1
 Der Annahme- und der Verladeplatz für ausgediente Strassenfahrzeuge und Baumaschinen sind mit einem dichten und widerstandsfähigen Belag zu versehen und über
 einen Schlammsammler und Mineralölabscheider zu entwässern.
@@ -502,7 +501,7 @@ Sie entscheidet über das Sanierungsprojekt und ordnet die Sanierung an. *
 
 Sicherstellung der Kostendeckung
 Die Dienststelle Umwelt und Energie kann vom Verursacher oder von der Verursacherin eine Sicherstellung für die Deckung seines oder ihres voraussichtlichen Anteils an
-den Kosten für Untersuchung, Überwachung und Sanierung gemäss Artikel 32d bis Absätze 1 und 2 USG verlangen.
+den Kosten für Untersuchung, Überwachung und Sanierung gemäss Artikel 32dbis Absätze 1 und 2 USG verlangen.
 1
 
 § 32
@@ -576,7 +575,7 @@ Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 
 Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind.
 1
 
-Das Bau-, Umwelt- und Wirtschaftsdepartement 15 entscheidet über weiter gehende
+Das Bau-, Umwelt- und Wirtschaftsdepartement15 entscheidet über weiter gehende
 Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
 2
 
@@ -599,9 +598,10 @@ Die Dienststelle Umwelt und Energie berät Interessierte bei der Einrichtung von
 § 35
 
 Zuständigkeit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz
-1
 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht die Bestimmungen nach der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten
 besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung) vom 18. Mai 200516. *
+1
+
 2
 
 …*
@@ -633,12 +633,13 @@ Nr. 701
 
 2
 
-Die Strassenverwaltungsbehörde nimmt die Aufgaben im Zusammenhang mit der Verwendung von Auftaumitteln im öffentlichen Winterdienst wahr und erstellt für öffentliche Strassen, Wege und Plätze Routenverzeichnisse, in denen festgehalten wird, wo Auftaumittel verwendet werden dürfen und wie sie auszubringen sind.
+Die Strassenverwaltungsbehörde nimmt die Aufgaben im Zusammenhang mit der Verwendung von Auftaumitteln im öffentlichen Winterdienst wahr und erstellt für öffentliche Strassen, Wege und Plätze Routenverzeichnisse, in denen festgehalten wird, wo
+Auftaumittel verwendet werden dürfen und wie sie auszubringen sind.
 3
 
 Die Dienststelle Umwelt und Energie überwacht und vollzieht die Bestimmungen
-betreffend Lagerung und Verwendung von Dünger und gleichgestellten Erzeugnissen gemäss Anhang 2.6 der Chemikalien-Risikoreduktions-Verordnung, soweit keine anderen
-Zuständigkeiten festgelegt sind. *
+betreffend Lagerung und Verwendung von Dünger und gleichgestellten Erzeugnissen
+gemäss Anhang 2.6 der Chemikalien-Risikoreduktions-Verordnung, soweit keine anderen Zuständigkeiten festgelegt sind. *
 
 8 Schutz vor Schädigungen durch ausserordentliche
 Ereignisse
@@ -715,7 +716,7 @@ Emmen, Hochdorf, Sursee, Wolhusen, Willisau, Schüpfheim.
 
 Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
 
-Das Justiz- und Sicherheitsdepartement 18 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
+Das Justiz- und Sicherheitsdepartement18 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
 4
 
 § 43
@@ -764,8 +765,7 @@ für Bagatellfälle.
 
 2
 
-Das Aufgebot des Stützpunkts erfolgt durch die Einsatzleitzentrale der Luzerner Polizei
-auf Begehren der Orts- oder der Betriebsfeuerwehr oder der Polizei.
+Das Aufgebot des Stützpunkts erfolgt durch die Einsatzleitzentrale der Luzerner Polizei auf Begehren der Orts- oder der Betriebsfeuerwehr oder der Polizei.
 
 § 46
 
@@ -825,7 +825,7 @@ Regel innert einem Monat. *
 Bei Anfragen und ähnlichen Eingaben sind 90 Prozent der Fälle im Jahr innert 10
 Arbeitstagen zu erledigen. Bei Gesuchen sind 90 Prozent der Fälle im Jahr innert 30
 Arbeitstagen mit Entscheid zu erledigen.
-Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung 19
+Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung19
 genannten Fristen.
 2
 
@@ -875,7 +875,7 @@ Nr. 701
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 1999 in Kraft 22. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 1999 in Kraft22. Sie ist zu veröffentlichen.
 
 Vom Bund genehmigt am 24. Februar 1999.
 
@@ -931,6 +931,7 @@ Titel 8.2
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschlussdatum
 15.12.1998
@@ -979,6 +980,7 @@ Beschlussdatum
 18.11.2008
 08.09.2009
 29.10.2013
+15.10.2019
 
 Inkrafttreten
 01.01.1999
@@ -1027,6 +1029,7 @@ Inkrafttreten
 01.12.2008
 01.07.2009
 01.01.2014
+01.01.2020
 
 Änderung
 Erstfassung
@@ -1072,6 +1075,7 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1123,6 +1127,7 @@ G 2001 385
 G 2008 411
 G 2009 276
 G 2013 523
+G 2019-044
 
 18
 
@@ -1176,6 +1181,7 @@ Beschlussdatum
 09.01.2018
 09.01.2018
 20.11.2018
+15.10.2019
 
 Inkrafttreten
 01.01.1999
@@ -1224,6 +1230,7 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.01.2019
+01.01.2020
 
 Element
 Erlass
@@ -1272,6 +1279,7 @@ Titel 8.2
 § 46 Abs. 1
 § 46 Abs. 4
 § 38 Abs. 2
+Anhang 1
 
 Änderung
 Erstfassung
@@ -1320,6 +1328,7 @@ geändert
 geändert
 eingefügt
 geändert
+Inhalt geändert
 
 Fundstelle G
 G 1998 553
@@ -1368,13 +1377,10 @@ G 2018-006
 G 2018-006
 G 2018-006
 G 2018-077
-
-Nr. 701-A1
-
-1
+G 2019-044
 
 Anhang 1
-(Stand 01.01.2014)
+(Stand 01.01.2020)
 
 Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren
 1
@@ -1447,10 +1453,6 @@ Baubewilligungsverfahren (§ 196 PBG)
 1
 SR 725.116.2
 
-2
-
-Nr. 701-A1
-
 Nr.
 
 Anlagetyp*
@@ -1516,10 +1518,6 @@ SR 814.011
 3
 SRL Nr. 770
 
-Nr. 701-A1
-
-3
-
 3
 
 Wasserbau
@@ -1542,9 +1540,9 @@ Ausbeutung von Kies, Sand und anderem Material aus Gewässern von mehr
 als 50000 m3 pro Jahr (ohne einmalige
 Entnahme aus Gründen der Hochwassersicherheit)
 
-Projektbewilligungsverfahren (§§ 22 ff.
-Wasserbaugesetz vom 30. Januar
-1979 4)
+Projektbewilligungsverfahren (§§ 17 ff.
+Wasserbaugesetz vom 17. Juni 2019
+[WBG] 4)
 
 30.2
 
@@ -1582,7 +1580,7 @@ Kapazität von mehr als 20000 Einwohnergleichwerten
 40.8
 40.9
 
-Bewilligungsverfahren (§§ 34 ff. Wasserbaugesetz)
+Bewilligungsverfahren (§§ 29 ff. WBG)
 
 Projektbewilligungsverfahren (§ 25 Einführungsgesetz zum Bundesgesetz
 über den Umweltschutz vom 30. März
@@ -1602,10 +1600,6 @@ SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 6
 SRL Nr. 702
-
-4
-
-Nr. 701-A1
 
 6
 
@@ -1648,10 +1642,6 @@ PBG)
 Baubewilligungsverfahren (§ 196 PBG)
 
 Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011)
-
-Nr. 701-A1
-
-5
 
 7
 
@@ -1699,6 +1689,8 @@ Baubewilligungsverfahren (§ 196 PBG)
 70.12
 70.14
 
+∗
+
 Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t
 Sprengstoff- und Munitionsfabriken
 Schlächtereien und fleischverarbeitende
@@ -1712,13 +1704,8 @@ Produktionskapazität von mehr als
 50000 t im Jahr
 Spanplattenwerke
 
-∗
 Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011)
 ** Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
-
-6
-
-Nr. 701-A1
 
 8
 
