@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/310/versions/2458/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/310/versions/2525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32080"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsgesetz
 
 (FHG)
 
-Vom 01.06.2017 (Stand 01.01.2018)
+Vom 01.06.2017 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -554,45 +554,17 @@ beschliesst:
 
 <sup>3</sup> Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-# 5 Beteiligungen und Staatsbeiträge
+# 5 Beteiligungen \*
 
 ###### § 59 Beteiligungen
 
 <sup>1</sup> Der Regierungsrat sorgt für eine zielgerichtete, systematische und angemessene Steuerung und Aufsicht über die Beteiligungen des Kantons.
 
-###### § 60 Staatsbeiträge
+###### § 60 \* …
 
-<sup>1</sup> Staatsbeiträge werden als Subventionen oder Abgeltungen ausgerichtet und erfolgen entweder in Verfügungs- oder in Vertragsform.
+###### § 61 \* …
 
-<sup>2</sup> Die Direktionen sorgen für das Controlling der Staatsbeiträge in ihrem Zuständigkeitsbereich.
-
-###### § 61 Subventionen
-
-<sup>1</sup> Subventionen sind geldwerte, zweckgerichtete Hilfen des Staates, mit denen eine im öffentlichen Interesse liegende, freiwillig erbrachte Tätigkeit Dritter gefördert oder erhalten wird.
-
-<sup>2</sup> Ein Anspruch auf Subventionen besteht nicht.
-
-<sup>3</sup> Subventionen dürfen nur gewährt werden, wenn folgende Voraussetzungen erfüllt sind:
-
-- a. rechtliche Grundlage;
-- b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung;
-- c. Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
-- d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger;
-- e. Nachweis angemessener Eigenleistungen des Subventionsempfängers und Nutzung seiner Ertragsmöglichkeiten.
-
-<sup>4</sup> Die Gewährung von Subventionen kann mit Bedingungen und Auflagen verbunden werden. Subventionsverhältnisse sind so zu gestalten, dass die Aufgabe mit einem Mindestmass an öffentlichen Mitteln und Verwaltungsaufwand erfüllt wird.
-
-<sup>5</sup> Soll der laufende Aufwand eines Betriebes subventioniert werden, hat die zuständige Behörde für angemessene Mitsprache- und Einsichtsrechte zu sorgen.
-
-<sup>6</sup> Eine Subventionsverfügung darf auf höchstens 4 Jahre erlassen werden und wird in der Regel nicht indexiert.
-
-<sup>7</sup> Der Regierungsrat kann den Zeitpunkt von Subventionsauszahlungen der Finanz- und Liquiditätssituation des Kantons anpassen.
-
-<sup>8</sup> Die zuständige Direktion hat die Einhaltung der Auflagen und Bedingungen und die richtige Erfüllung der subventionierten Aufgabe zu überwachen. Allenfalls trifft sie die erforderlichen Massnahmen.
-
-###### § 62 Abgeltungen
-
-<sup>1</sup> Abgeltungen sind geldwerte Leistungen des Staates an Dritte zur Milderung oder zum Ausgleich von finanziellen Lasten, die diesen aus der Übertragung von kantonalen Aufgaben entstehen.
+###### § 62 \* …
 
 # 6 Zuständigkeiten
 
@@ -670,19 +642,29 @@ GS 2017.063
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5627)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5636)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 01.06.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.063 |
+| 27.06.2019 | 01.01.2020 | Titel 5 | geändert | GS 2019.079 |
+| 27.06.2019 | 01.01.2020 | § 60 | aufgehoben | GS 2019.079 |
+| 27.06.2019 | 01.01.2020 | § 61 | aufgehoben | GS 2019.079 |
+| 27.06.2019 | 01.01.2020 | § 62 | aufgehoben | GS 2019.079 |
+| 27.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.079 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 01.06.2017 | 01.01.2018 | Erstfassung | GS 2017.063 |
+| Titel 5 | 27.06.2019 | 01.01.2020 | geändert | GS 2019.079 |
+| § 60 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019.079 |
+| § 61 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019.079 |
+| § 62 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019.079 |
+| Anhang 1 | 27.06.2019 | 01.01.2020 | Inhalt geändert | GS 2019.079 |
 
 [^1]: SGS 100
 [^2]: Gesetz vom 16. Mai 2013 über die berufliche Vorsorge durch die basellandschaftliche Pensionskasse sowie dessen Änderung vom 20. Februar 2014, SGS 834.
