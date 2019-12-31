@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/118405/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/118409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der römisch- katholischen Kirchgemeinden
 des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2019)
+vom 06.06.2012 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung (KV) 1), Artikel 8 des Gesetzes
@@ -283,8 +283,8 @@ Dählenweg, von dessen Einmündung in den Dählenweg durch eine
 das Westsignal des Gurtens berührende Gerade bis zum Schnittpunkt mit der Gurtentalstrasse, von dort durch diese Strasse gegen
 Osten bis zur Grenze der Gemeinde Kehrsatz;
 c * die Einwohnergemeinden Belp, Ortschaft Gelterfingen der
-Einwohnergemeinde Kirchdorf, Kaufdorf, Kehrsatz, Kirchenthurnen,
-Niedermuhlern, Rümligen, Toffen und Wald BE.
+Einwohnergemeinde Kirchdorf, Kaufdorf, Kehrsatz, Ortschaft Kirchenthurnen der Einwohnergemeinde Thurnen, Niedermuhlern,
+Rümligen, Toffen und Wald (BE).
 14.12 Paroisse de langue française de Berne et environs: umfassend die Gebiete der zur Gesamtkirchgemeinde Bern und Umgebung zusammengeschlossenen Kirchgemeinden. Sie besteht aus allen römisch-katholischen
 Konfessionsangehörigen französischer Sprache. Die Mitglieder der französisch römisch-katholischen Kirchgemeinde können in die Kirchgemeinde des Wohnortes übertreten.
 2
@@ -303,8 +303,10 @@ Thun
 17. Kirchgemeinde Thun umfassend:
 a * die Einwohnergemeinden des Verwaltungskreises Thun ohne die
 Ortschaften Niederstocken und Oberstocken der Einwohnergemeinde Stocken-Höfen und Reutigen;
-b * vom Verwaltungskreis Bern-Mittelland die Gebiete der Einwohnergemeinden Gerzensee, Jaberg, Kirchdorf, Lohnstorf, Ortschaft Mühledorf BE der Einwohnergemeinde Kirchdorf, Mühlethurnen, Ortschaft
-Noflen der Einwohnergemeinde Kirchdorf, Riggisberg und Rüeggisberg.
+b * vom Verwaltungskreis Bern-Mittelland die Gebiete der Einwohnergemeinden Gerzensee, Jaberg, Kirchdorf, Ortschaft Lohnstorf der
+Einwohnergemeinde Thurnen, Ortschaft Mühledorf BE der
+Einwohnergemeinde Kirchdorf, Ortschaft Mühlethurnen der
+Einwohnergemeinde Thurnen, Ortschaft Noflen der Einwohnergemeinde Kirchdorf, Riggisberg und Rüeggisberg.
 
 411.31
 Art. A1-8
@@ -438,6 +440,10 @@ Inkrafttreten
 
 01.01.2019
 
+06.11.2019
+
+01.01.2020
+
 Element
 Erlass
 Art. A1-1 Abs. 1,
@@ -480,6 +486,8 @@ Art. A1-3 Abs. 1,
 9., a
 Art. A1-6 Abs. 1,
 14.4, b
+Art. A1-6 Abs. 1,
+14.11, c
 
 Änderung
 Erstfassung
@@ -565,9 +573,31 @@ geändert
 
 18-100
 
+geändert
+
+19-067
+
 411.31
+Beschluss
+06.11.2019
 
 10
+Inkrafttreten
+01.01.2020
+
+Element
+Art. A1-7 Abs. 1,
+17., b
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-067
+
+11
+
+411.31
 
 Änderungstabelle - nach Artikel
 Element
@@ -598,6 +628,8 @@ Art. A1-6 Abs. 1,
 14.8, b
 Art. A1-6 Abs. 1,
 14.11, c
+Art. A1-6 Abs. 1,
+14.11, c
 Art. A1-6 Abs. 2,
 15.
 Art. A1-6 Abs. 2,
@@ -610,8 +642,8 @@ Art. A1-7 Abs. 1,
 17., a
 Art. A1-7 Abs. 1,
 17., b
-Art. A1-10 Abs. 1,
-22.
+Art. A1-7 Abs. 1,
+17., b
 
 Beschluss
 06.06.2012
@@ -725,6 +757,14 @@ geändert
 
 17-062
 
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
 06.11.2013
 
 01.01.2014
@@ -773,10 +813,28 @@ geändert
 
 17-062
 
-06.11.2013
+06.11.2019
 
-01.01.2014
+01.01.2020
 
 geändert
 
+19-067
+
+411.31
+Element
+Art. A1-10 Abs. 1,
+22.
+
+12
+Beschluss
+06.11.2013
+
+Inkrafttreten
+01.01.2014
+
+Änderung
+geändert
+
+BAG-Fundstelle
 13-97
