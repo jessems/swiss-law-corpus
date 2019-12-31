@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG)"
 short: "NBG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20160101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 951.11
 
 (Nationalbankgesetz, NBG)
-vom 3. Oktober 2003 (Stand am 1. Januar 2016)
+vom 3. Oktober 2003 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 99, 100 und 123 der Bundesverfassung1,
@@ -247,37 +247,39 @@ Art. 15
 
 Auskunftspflicht
 
-1 Banken,
+1 Banken, Finanzmarktinfrastrukturen, Finanzinstitute nach Artikel 2 Absatz 1 des
 
-Finanzmarktinfrastrukturen, Effektenhändler sowie Bewilligungsträger
-nach Artikel 13 Absatz 2 des Kollektivanlagengesetzes vom 23. Juni 20065 sind
-verpflichtet, der Nationalbank statistische Angaben über ihre Tätigkeit zu liefern.6
+Finanzinstitutsgesetzes vom 15. Juni 20185 sowie Bewilligungsträger nach Artikel
+13 Absatz 2 des Kollektivanlagengesetzes vom 23. Juni 20066 sind verpflichtet, der
+Nationalbank statistische Angaben über ihre Tätigkeit zu liefern.7
 
-2 Soweit dies für die Analyse der Entwicklungen auf den Finanzmärkten, den Über-
-
-blick über den Zahlungsverkehr, die Erstellung der Zahlungsbilanz oder für die
-Statistik über die Auslandvermögen erforderlich ist, kann die Nationalbank bei
 4
 5
 6
+7
 
 4
 
 Fassung gemäss Anhang Ziff. 13 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+SR 954.1
 SR 951.31
-Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
-in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Fassung gemäss Anhang Ziff. II 12 des Finanzinstitutsgesetzes vom 15. Juni 2018, in
+Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 
 Nationalbankgesetz
 
 951.11
 
+2 Soweit dies für die Analyse der Entwicklungen auf den Finanzmärkten, den Über-
+
+blick über den Zahlungsverkehr, die Erstellung der Zahlungsbilanz oder für die
+Statistik über die Auslandvermögen erforderlich ist, kann die Nationalbank bei
 weiteren natürlichen oder juristischen Personen, namentlich bei Einrichtungen zur
 Herausgabe von Zahlungsinstrumenten oder zur Verarbeitung, Abrechnung und
 Abwicklung des Zahlungsverkehrs, Versicherungen, Einrichtungen der beruflichen
 Vorsorge sowie Anlage- und Holdinggesellschaften, statistische Daten über deren
-Geschäftstätigkeit erheben.7
+Geschäftstätigkeit erheben.8
 3 Die Nationalbank legt in einer Verordnung fest, welche Angaben in welchem
 
 zeitlichen Abstand geliefert werden müssen; ferner legt sie die Organisation und das
@@ -296,11 +298,11 @@ Artikel 14 Absatz 2 genannten Behörden und Organisationen weiterzuleiten.
 4 Die Nationalbank ist befugt, die erhobenen Daten mit den zuständigen schweizeri-
 
 schen Finanzmarktaufsichtsbehörden auszutauschen.
-5 Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 19928 über
+5 Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 19929 über
 
 den Datenschutz.
 
-1a. Abschnitt:9 Stabilität des Finanzsystems
+1a. Abschnitt:10 Stabilität des Finanzsystems
 Art. 16a
 1 Finanzmarktteilnehmer
 
@@ -308,6 +310,11 @@ sind verpflichtet, der Nationalbank auf Verlangen alle
 notwendigen Auskünfte zu erteilen und Unterlagen auszuhändigen, die diese zur
 Erfüllung ihrer Aufgabe gemäss Artikel 5 Absatz 2 Buchstabe e benötigt. Sie haben
 namentlich zu informieren über ihre:
+
+8
+9
+10
+
 a.
 
 Einschätzung der Marktentwicklung und Identifizierung der relevanten Risikofaktoren;
@@ -319,15 +326,6 @@ Exponierung gegenüber von der Nationalbank zu bestimmenden Risikofaktoren;
 c.
 
 Widerstandsfähigkeit gegenüber Beeinträchtigungen der Stabilität des Finanzsystems.
-
-2 Die Nationalbank informiert die FINMA über ihre Absicht, Auskünfte und Unter-
-
-lagen zu verlangen. Sie verzichtet auf die Beschaffung von Auskünften und Unter-
-
-7
-8
-9
-
 Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 SR 235.1
@@ -340,7 +338,9 @@ in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
 Kreditinstitute
 
-lagen, wenn die Informationen bereits anderweitig vorhanden oder leicht erhältlich
+2 Die Nationalbank informiert die FINMA über ihre Absicht, Auskünfte und Unter-
+
+lagen zu verlangen. Sie verzichtet auf die Beschaffung von Auskünften und Unterlagen, wenn die Informationen bereits anderweitig vorhanden oder leicht erhältlich
 sind, namentlich bei der FINMA.
 3 Sie orientiert den betroffenen Finanzmarktteilnehmer über:
 
@@ -382,7 +382,7 @@ und Giroguthaben bei der Nationalbank.
 lautenden Verbindlichkeiten der Banken nicht überschreiten. Als kurzfristige Verbindlichkeiten gelten Verbindlichkeiten auf Sicht oder mit einer Restlaufzeit von
 höchstens drei Monaten sowie Verbindlichkeiten aus kündbaren Kundeneinlagen
 (ohne gebundene Vorsorgegelder). Soweit der Gesetzeszweck es zulässt, können
-einzelne Kategorien von Verbindlichkeiten teilweise oder ganz von der Reservepflicht befreit werden.10
+einzelne Kategorien von Verbindlichkeiten teilweise oder ganz von der Reservepflicht befreit werden.11
 3 Die Nationalbank wendet die Vorschriften über die Mindestreserven sinngemäss
 
 auf Bankengruppen mit kollektiver Liquiditätshaltung an. Von Bankkonzernen kann
@@ -390,11 +390,8 @@ sie verlangen, dass sie die Mindestreserven auf konsolidierter Basis halten.
 4 Die Banken erbringen der Nationalbank regelmässig den Nachweis, dass sie Min-
 
 destreserven in der geforderten Höhe halten.
-5 Die Nationalbank regelt die Einzelheiten in einer Verordnung. Sie hört vorgängig
 
-die zuständige schweizerische Finanzmarktaufsichtsbehörde an.
-
-10
+11
 
 6
 
@@ -405,7 +402,10 @@ Nationalbankgesetz
 
 951.11
 
-3. Abschnitt:11
+5 Die Nationalbank regelt die Einzelheiten in einer Verordnung. Sie hört vorgängig
+die zuständige schweizerische Finanzmarktaufsichtsbehörde an.
+
+3. Abschnitt:12
 Überwachung systemisch bedeutsamer Finanzmarktinfrastrukturen
 Art. 19
 
@@ -413,7 +413,7 @@ Grundsatz
 
 1 Um die Stabilität des Finanzsystems zu schützen, überwacht die Nationalbank
 
-systemisch bedeutsame zentrale Gegenparteien, Zentralverwahrer und Zahlungssysteme nach Artikel 22 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201512
+systemisch bedeutsame zentrale Gegenparteien, Zentralverwahrer und Zahlungssysteme nach Artikel 22 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201513
 (FinfraG) (systemisch bedeutsame Finanzmarktinfrastrukturen).
 2 Unter
 
@@ -446,25 +446,16 @@ Bedeutung sind.
 3 Die Nationalbank kann bei systemisch bedeutsamen Finanzmarktinfrastrukturen
 
 direkte Prüfungen durchführen oder durch von den Finanzmarktinfrastrukturen nach
-Artikel 84 FinfraG13 beauftragte Prüfgesellschaften durchführen lassen.
+Artikel 84 FinfraG14 beauftragte Prüfgesellschaften durchführen lassen.
 4 Wird eine Prüfgesellschaft eingesetzt, so hat die Finanzmarktinfrastruktur dieser
 
 alle Informationen zu übermitteln, die sie zur Erfüllung ihrer Aufgaben benötigt.
 5 Die Nationalbank regelt die Einzelheiten in einer Verordnung.
 
-Art. 21
-
-Zusammenarbeit mit ausländischen Behörden
-
-Die Nationalbank kann zum Zweck der Überwachung systemisch bedeutsamer
-Finanzmarktinfrastrukturen:
-a.
-
-11
 12
 13
+14
 
-mit ausländischen Aufsichts- und Überwachungsbehörden zusammenarbeiten und diese um Informationen ersuchen;
 Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 SR 958.1
@@ -473,9 +464,19 @@ SR 958.1
 7
 
 951.11
-b.
+Art. 21
 
 Kreditinstitute
+
+Zusammenarbeit mit ausländischen Behörden
+
+Die Nationalbank kann zum Zweck der Überwachung systemisch bedeutsamer
+Finanzmarktinfrastrukturen:
+a.
+
+mit ausländischen Aufsichts- und Überwachungsbehörden zusammenarbeiten und diese um Informationen ersuchen;
+
+b.
 
 ausländischen Aufsichts- und Überwachungsbehörden nicht öffentlich zugängliche Informationen über systemisch bedeutsame Finanzmarktinfrastrukturen übermitteln, sofern diese Behörden:
 1. solche Informationen ausschliesslich zur direkten Beaufsichtigung oder
@@ -487,17 +488,17 @@ Art. 22
 
 Überprüfung von Auskunfts- und Mindestreservepflicht
 
-1 Bei der Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni
+1 Die Nationalbank fordert die Prüfgesellschaften und die zuständigen Aufsichts-
 
-200714 prüfen die Prüfgesellschaften die Einhaltung der Auskunftspflicht, bei den
-Banken zusätzlich die Einhaltung der Mindestreservepflicht. Sie halten das Ergebnis
-im Prüfbericht fest. Stellen sie Missstände fest, namentlich unrichtige Angaben oder
-Verstösse gegen die Mindestreservepflicht, so benachrichtigen sie die Nationalbank
-und die zuständige Aufsichtsbehörde.15
+organisationen auf, die Einhaltung der Auskunftspflicht, bei den Banken zusätzlich
+die Einhaltung der Mindestreservepflicht, zu prüfen und der Nationalbank Bericht zu
+erstatten. Stellen die Prüfgesellschaften und die zuständigen Aufsichtsorganisationen
+Missstände fest, namentlich unrichtige Angaben oder Verstösse gegen die Mindestreservepflicht, so benachrichtigen sie die Nationalbank und die zuständige Aufsichtsbehörde.15
 2 Die Nationalbank kann die Einhaltung der Auskunfts- und der Mindestreserve-
 
-pflicht selbst überprüfen oder durch Revisorinnen und Revisoren überprüfen lassen.
-Wird ein Verstoss gegen die Vorschriften festgestellt, so trägt die auskunfts- beziehungsweise mindestreservepflichtige Person die Kosten der Überprüfung.
+pflicht selbst überprüfen oder durch Prüfgesellschaften oder Aufsichtsorganisationen
+überprüfen lassen. Wird ein Verstoss gegen die Vorschriften festgestellt, so trägt die
+auskunfts- beziehungsweise mindestreservepflichtige Person die Kosten der Überprüfung.16
 3 Bei Widerhandlung gegen die Auskunftspflicht oder die Pflicht, die Mindestreser-
 
 ven nachzuweisen, oder bei Verhinderung einer von der Nationalbank angeordneten
@@ -508,31 +509,29 @@ Verwaltungsrechtliche Sanktionen
 
 1 Hält eine Bank die vorgeschriebenen Mindestreserven nicht, so hat sie der Natio-
 
-nalbank den Fehlbetrag für die Dauer zu verzinsen, während der der vorgeschriebene Mindestreservesatz unterschritten wurde. Die Nationalbank legt den massgeblichen Zinssatz fest; dieser kann bis zu 5 Prozentpunkte über dem Geldmarktsatz
-für Interbankkredite für die gleiche Periode liegen.
-2 Stellt
+nalbank den Fehlbetrag für die Dauer zu verzinsen, während der der vorgeschriebene Mindestreservesatz unterschritten wurde. Die Nationalbank legt den massge-
 
-die Nationalbank fest, dass eine systemisch bedeutsame Finanzmarktinfrastruktur die besonderen Anforderungen nach Artikel 23 FinfraG16 nicht erfüllt,
-so bringt sie dies der FINMA sowie den weiteren zuständigen in- und ausländischen
-Aufsichts- oder Überwachungsbehörden zur Kenntnis. Dabei beachtet sie die Voraussetzungen von Artikel 21 Buchstabe b dieses Gesetzes.17
-
-14
 15
 16
-17
 
 8
 
-SR 956.1
-Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
-in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-SR 958.1
-Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
-in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Fassung gemäss Anhang Ziff. II 12 des Finanzinstitutsgesetzes vom 15. Juni 2018, in
+Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+Fassung gemäss Anhang Ziff. II 12 des Finanzinstitutsgesetzes vom 15. Juni 2018, in
+Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 
 Nationalbankgesetz
 
 951.11
+
+blichen Zinssatz fest; dieser kann bis zu 5 Prozentpunkte über dem Geldmarktsatz
+für Interbankkredite für die gleiche Periode liegen.
+2 Stellt
+
+die Nationalbank fest, dass eine systemisch bedeutsame Finanzmarktinfrastruktur die besonderen Anforderungen nach Artikel 23 FinfraG17 nicht erfüllt,
+so bringt sie dies der FINMA sowie den weiteren zuständigen in- und ausländischen
+Aufsichts- oder Überwachungsbehörden zur Kenntnis. Dabei beachtet sie die Voraussetzungen von Artikel 21 Buchstabe b dieses Gesetzes.18
 
 3 Die Nationalbank kann zudem:
 
@@ -544,11 +543,11 @@ oder ein bestehendes Sichtkonto kündigen;
 b.
 
 bei Widersetzlichkeit gegen eine vollstreckbare Verfügung diese im Schweizerischen Handelsamtsblatt veröffentlichen oder in anderer Form bekannt
-machen, sofern sie die Massnahme vorher angedroht hat.18
+machen, sofern sie die Massnahme vorher angedroht hat.19
 
 Art. 24
 
-Strafbestimmung19
+Strafbestimmung
 
 1 Mit Busse bis zu 200 000 Franken wird bestraft, wer vorsätzlich:20
 
@@ -572,6 +571,12 @@ beurteilt.
 ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden (Art. 7
 des BG vom 22. März 1974 über das Verwaltungsstrafrecht), wenn:
 
+17
+18
+19
+20
+21
+
 a.
 
 die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom
@@ -582,39 +587,25 @@ b.
 
 für die Widerhandlungen gegen die Strafbestimmungen dieses Gesetzes oder
 der Finanzmarktgesetze nach Artikel 1 des Finanzmarktaufsichtsgesetzes
-vom 22. Juni 200722 eine Busse von höchstens 50 000 Franken in Betracht
-fällt.23
 
-4 Die Verfolgung von Widerhandlungen verjährt nach sieben Jahren.24
-
-18
-19
-
-20
-21
-22
-23
-24
-
+SR 958.1
+Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
+in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 Eingefügt durch Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 SR 313.0
-SR 956.1
-Eingefügt durch Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
-in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
-in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
 9
 
 951.11
 
 Kreditinstitute
+
+vom 22. Juni 200722 eine Busse von höchstens 50 000 Franken in Betracht
+fällt.23
+4 Die Verfolgung von Widerhandlungen verjährt nach sieben Jahren.24
 
 4. Kapitel: Aktienrechtliche Bestimmungen
 1. Abschnitt: Aufbau der Aktiengesellschaft
@@ -643,33 +634,41 @@ Anstalten des öffentlichen Rechts sowie für Kantonalbanken im Sinne von Artike
 des Bankengesetzes vom 8. November 193425.
 3 Die Eintragung wird verweigert, wenn die Erwerberin oder der Erwerber trotz
 
-Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen
-Namen und auf eigene Rechnung erworben zu haben und zu halten.
+Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen Namen und auf eigene Rechnung erworben zu haben und zu halten.
 Art. 2726
 
 Kotierungsbestimmungen
 
 Sind die Aktien der Nationalbank an einer schweizerischen Börse kotiert, so berücksichtigen die zuständigen Organe bei der Anwendung der Kotierungsbestimmungen,
 namentlich der Bestimmungen über Inhalt und Häufigkeit der finanziellen Berichterstattung und über die Ad-hoc-Publizität, die besondere Natur der Nationalbank.
-Art. 28
 
-Bekanntmachungen
-
-Die Einberufung der Generalversammlung sowie Bekanntmachungen an die Aktionärinnen und Aktionäre erfolgen durch Brief an die im Aktienbuch verzeichneten
-Adressen und durch einmalige Veröffentlichung im Schweizerischen Handelsamtsblatt.
-
+22
+23
+24
 25
 26
 
 10
 
+SR 956.1
+Eingefügt durch Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
+in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
+in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 SR 952.0
 Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
 Nationalbankgesetz
 
+Art. 28
+
 951.11
+
+Bekanntmachungen
+
+Die Einberufung der Generalversammlung sowie Bekanntmachungen an die Aktionärinnen und Aktionäre erfolgen durch Brief an die im Aktienbuch verzeichneten
+Adressen und durch einmalige Veröffentlichung im Schweizerischen Handelsamtsblatt.
 
 2. Abschnitt: Gewinnermittlung und Gewinnverteilung
 Art. 2927
@@ -705,18 +704,7 @@ zu verstetigen. Die Kantone werden vorgängig informiert.
 3 Der den Kantonen zufallende Anteil wird unter Berücksichtigung ihrer Wohn-
 
 bevölkerung verteilt. Der Bundesrat regelt die Einzelheiten nach Anhörung der Kantone.29
-Art. 32
 
-Liquidation
-
-1 Die Aktiengesellschaft Schweizerische Nationalbank kann mittels Bundesgesetz
-
-aufgelöst werden. Dieses regelt auch das Liquidationsverfahren.
-2 Wird die Nationalbank liquidiert, so erhalten die Aktionärinnen und Aktionäre den
-
-Nominalwert ihrer Aktien sowie einen angemessenen Zins für den Zeitraum nach
-dem Inkrafttreten des Auflösungsbeschlusses ausbezahlt. Weitere Rechte am Vermögen der Nationalbank stehen ihnen nicht zu. Das übrige Vermögen geht in das
-Eigentum der neuen Nationalbank über.
 27
 28
 29
@@ -730,8 +718,20 @@ Fassung gemäss Ziff. II 33 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanz
 11
 
 951.11
+Art. 32
 
 Kreditinstitute
+
+Liquidation
+
+1 Die Aktiengesellschaft Schweizerische Nationalbank kann mittels Bundesgesetz
+
+aufgelöst werden. Dieses regelt auch das Liquidationsverfahren.
+2 Wird die Nationalbank liquidiert, so erhalten die Aktionärinnen und Aktionäre den
+
+Nominalwert ihrer Aktien sowie einen angemessenen Zins für den Zeitraum nach
+dem Inkrafttreten des Auflösungsbeschlusses ausbezahlt. Weitere Rechte am Vermögen der Nationalbank stehen ihnen nicht zu. Das übrige Vermögen geht in das
+Eigentum der neuen Nationalbank über.
 
 5. Kapitel: Organisation
 1. Abschnitt: Organe
@@ -772,14 +772,18 @@ dem Präsidenten rechtzeitig vor Erlass der Einladung schriftlich eingereicht we
 3 Über Anträge zu Verhandlungsgegenständen, die nicht in der Einberufung ange-
 
 kündigt wurden, können keine Beschlüsse gefasst werden.
+
+12
+
+Nationalbankgesetz
+
 Art. 36
+
+951.11
 
 Befugnisse
 
 Der Generalversammlung stehen folgende Befugnisse zu:
-
-12
-
 a.
 
 Sie wählt fünf Mitglieder des Bankrats.
@@ -805,11 +809,7 @@ f.
 Sie kann dem Bundesrat zu Handen der Bundesversammlung die Änderung
 dieses Gesetzes oder die Auflösung der Nationalbank beantragen.
 
-Nationalbankgesetz
-
 Art. 37
-
-951.11
 
 Teilnahme
 
@@ -847,7 +847,13 @@ sidentin oder den Vizepräsidenten.
 4 Die Mitglieder des Bankrats sind wieder wählbar. Die gesamte Amtszeit eines
 
 Mitglieds darf zwölf Jahre nicht überschreiten.
+
+13
+
+951.11
 Art. 40
+
+Kreditinstitute
 
 Voraussetzungen
 
@@ -868,13 +874,6 @@ Rücktritt, Abberufung und Ersatzwahl
 
 Frist zurücktreten. Der Rücktritt ist gegenüber der Präsidentin oder dem Präsidenten
 des Bankrats zu erklären.
-
-13
-
-951.11
-
-Kreditinstitute
-
 2 Die vom Bundesrat gewählten Mitglieder sind so bald wie möglich, die von der
 
 Generalversammlung gewählten Mitglieder anlässlich der nächsten Generalversammlung zu ersetzen. Die Ersatzwahlen erfolgen für den Rest der Amtsdauer.
@@ -891,8 +890,6 @@ Aufgaben
 
 namentlich im Hinblick auf die Einhaltung von Gesetz, Reglementen und Weisungen.
 2 Im Besonderen hat er folgende Aufgaben:
-
-30
 
 14
 
@@ -930,8 +927,11 @@ Er bereitet die Generalversammlung vor und führt ihre Beschlüsse aus.
 h.
 
 Er stellt die Wahlvorschläge für die Mitglieder des Direktoriums und deren
-Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge
-zuhanden des Bundesrats stellen.
+Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge zuhanden des Bundesrats stellen.
+
+Nationalbankgesetz
+
+951.11
 
 i.
 
@@ -952,12 +952,6 @@ l.
 
 Er legt in einem Reglement die Regeln zur rechtsverbindlichen Zeichnung
 namens der Nationalbank fest.
-
-SR 172.220.1
-
-Nationalbankgesetz
-
-951.11
 
 3 Der Bankrat entscheidet in allen Angelegenheiten, die nach Gesetz oder Organisa-
 
@@ -1000,6 +994,16 @@ Abberufung und Ersatzwahl
 1 Ein Mitglied des Direktoriums oder eine Stellvertreterin oder ein Stellvertreter
 
 kann während der Amtsdauer vom Bundesrat auf Antrag des Bankrats des Amtes
+30
+
+SR 172.220.1
+
+15
+
+951.11
+
+Kreditinstitute
+
 enthoben werden, wenn die betreffende Person die Voraussetzungen für dessen
 Ausübung nicht mehr erfüllt oder eine schwere Verfehlung begangen hat.
 2 In einem solchen Fall hat der Bundesrat Ersatzwahlen nach Artikel 43 vorzuneh-
@@ -1021,12 +1025,7 @@ a.
 
 Es trifft die konzeptionellen und operativen geldpolitischen Entscheide.
 
-15
-
-951.11
 b.
-
-Kreditinstitute
 
 Es bestimmt die Zusammensetzung der notwendigen Währungsreserven,
 einschliesslich des Anteils an Gold.
@@ -1066,7 +1065,18 @@ reren natürlichen oder juristischen Personen bestehen. Die Revisorinnen und Rev
 
 Sinne von Artikel 727b OR31 erfüllen und vom Bankrat, vom Direktorium und den
 massgeblichen Aktionärinnen und Aktionären unabhängig sein.
+
+31
+
+16
+
+SR 220
+
+Nationalbankgesetz
+
 Art. 48
+
+951.11
 
 Aufgaben
 
@@ -1078,16 +1088,6 @@ entsprechen.
 
 bank Einsicht zu nehmen. Die Bank hat ihr alle üblichen Unterlagen bereit zu halten
 sowie alle Aufschlüsse zu erteilen, welche zur Erfüllung der Prüfungspflicht notwendig sind.
-
-31
-
-16
-
-SR 220
-
-Nationalbankgesetz
-
-951.11
 
 6. Abschnitt:
 Geheimhaltungspflicht, Informationsaustausch und Verantwortlichkeit
@@ -1128,22 +1128,10 @@ Zusammenarbeit mit ausländischen Zentralbanken
 
 schen Zentralbanken und der Bank für Internationalen Zahlungsausgleich (BIZ)
 zusammenarbeiten.
-2 Sie kann nicht öffentlich zugängliche Informationen über bestimmte Finanzmarkt-
-
-teilnehmer an ausländische Zentralbanken und die BIZ nur übermitteln, sofern:
 
 32
 33
 34
-
-a.
-
-diese Informationen ausschliesslich zur Erfüllung von Aufgaben verwendet
-werden, die denjenigen der Nationalbank entsprechen;
-
-b.
-
-die Geheimhaltung gewährleistet ist.
 
 Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
@@ -1155,9 +1143,22 @@ in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 17
 
 951.11
-Art. 50b35
 
 Kreditinstitute
+
+2 Sie kann nicht öffentlich zugängliche Informationen über bestimmte Finanzmarkt-
+
+teilnehmer an ausländische Zentralbanken und die BIZ nur übermitteln, sofern:
+a.
+
+diese Informationen ausschliesslich zur Erfüllung von Aufgaben verwendet
+werden, die denjenigen der Nationalbank entsprechen;
+
+b.
+
+die Geheimhaltung gewährleistet ist.
+
+Art. 50b35
 
 Zusammenarbeit mit internationalen Organisationen und Gremien
 
@@ -1197,18 +1198,12 @@ Verfügungen
 
 23 dieses Gesetzes, nach Artikel 8 des Bankengesetzes vom 8. November 193437
 sowie nach den Artikeln 23 und 25 FinfraG38 in Form einer Verfügung.39
-2 Auf
-
-Geldzahlung gerichtete rechtskräftige Verfügungen sind vollstreckbaren
-Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188940 über
-Schuldbetreibung und Konkurs gleichgestellt.
 
 35
 36
 37
 38
 39
-40
 
 18
 
@@ -1219,13 +1214,17 @@ SR 952.0
 SR 958.1
 Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
 in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-SR 281.1
 
 Nationalbankgesetz
 
-Art. 5341
-
 951.11
+
+2 Auf
+
+Geldzahlung gerichtete rechtskräftige Verfügungen sind vollstreckbaren
+Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188940 über
+Schuldbetreibung und Konkurs gleichgestellt.
+Art. 5341
 
 Rechtsschutz42
 
@@ -1256,11 +1255,7 @@ Art. 58
 
 1 Schuldbuchforderungen, die zum Zeitpunkt der Aufhebung des Eidgenössischen
 
-Schuldbuches in diesem eingetragen sind, werden von der Schweizerischen Nationalbank in Schuldverschreibungen der entsprechenden Emission umgewandelt und
-für den letzten eingetragenen Gläubiger kostenlos verwahrt.
-2 Auf die Bilanzierung von Schuldbuchforderungen, die beim Inkrafttreten dieses
-
-Gesetzes in Schuldverschreibungen umgewandelt werden, bleibt das bisherige Recht
+Schuldbuches in diesem eingetragen sind, werden von der Schweizerischen Natio40
 41
 42
 43
@@ -1268,6 +1263,7 @@ Gesetzes in Schuldverschreibungen umgewandelt werden, bleibt das bisherige Recht
 45
 46
 
+SR 281.1
 Fassung gemäss Anhang Ziff. 142 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015,
@@ -1287,6 +1283,11 @@ Aufgehoben durch Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Jun
 
 Kreditinstitute
 
+nalbank in Schuldverschreibungen der entsprechenden Emission umgewandelt und
+für den letzten eingetragenen Gläubiger kostenlos verwahrt.
+2 Auf die Bilanzierung von Schuldbuchforderungen, die beim Inkrafttreten dieses
+
+Gesetzes in Schuldverschreibungen umgewandelt werden, bleibt das bisherige Recht
 anwendbar. Sie dürfen vom letzten eingetragenen Gläubiger zu den Anschaffungskosten bilanziert werden. Sind diese höher als der Rückzahlungswert, so ist der
 Unterschied mindestens durch jährliche, auf die Laufzeit gleichmässig zu verteilende Abschreibungen zu tilgen. Sind sie niedriger, so darf der Unterschied höchstens
 in jährlich gleichmässigen Beträgen ausgeglichen werden.

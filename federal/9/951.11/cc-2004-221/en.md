@@ -4,8 +4,8 @@ sr: "951.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20160101-en-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20200101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
