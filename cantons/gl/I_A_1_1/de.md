@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/36859/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/193978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7326"
 format: "pdf"
 ---
 
 I A/1/1
 Verfassung des Kantons Glarus
-Vom 1. Mai 1988 (Stand 1. Januar 2018)
+Vom 1. Mai 1988 (Stand 1. Januar 2020)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den
 Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
@@ -198,9 +198,7 @@ Staatshaftung
 Kanton, Gemeinden und weitere Träger öffentlicher Aufgaben haften für
 den Schaden, den die für sie tätigen Personen durch eine Amtshandlung
 rechtswidrig verursacht haben. Das Gesetz regelt die Einzelheiten, namentlich die Ausdehnung der Haftpflicht, die Anwendbarkeit anderweitiger Haftungsnormen und den Rückgriff auf die Haftungsverursacher. *
-2
-…… *
-3
+2–3
 …… *
 1
 
@@ -425,7 +423,8 @@ a.
 er führt eine Kantonsschule;
 b.
 er führt und fördert Berufsschulen und Fortbildungskurse;
-c. * er fördert den ausserschulischen Musikunterricht.
+c. *
+er fördert den ausserschulischen Musikunterricht.
 4
 Der Kanton kann Aufgaben der Berufsbildung privaten Unternehmen,
 Wirtschafts- und Berufsverbänden oder andern Organisationen übertragen.
@@ -589,7 +588,7 @@ Finanzhaushalt
 
 Der Kanton, die Gemeinden und die andern öffentlich-rechtlichen Körperschaften müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit, der
 Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, der Wirkungsorientierung, der Zielorientierung und des Verbots der Zweckbindung
-von Hauptsteuern, unter Vorbehalt der kantonalen Bausteuer, führen. *
+von Hauptsteuern, unter Vorbehalt der Bausteuer, führen. *
 2
 Das Gesetz bestimmt die Einzelheiten der Ausgabenbefugnisse.
 3
@@ -664,18 +663,21 @@ Art. 57
 Inhalt des Stimmrechts
 
 Auf kantonaler Ebene hat jeder Stimmberechtigte das Recht:
-a. * an der Landsgemeinde oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
+a. *
+an der Landsgemeinde oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
 b.
 Anträge zuhanden der Landsgemeinde zu stellen;
 c.
 an der Landsgemeinde zu raten, zu mindern und zu mehren;
 d.
-an der Urne über Stellungnahmen des Kantons zuhanden des Bundes
-über die Errichtung von Atomanlagen auf dem Gebiet des Kantons
-Glarus und der angrenzenden Kantone abzustimmen.
+an der Urne über Stellungnahmen des Kantons zuhanden des
+Bundes über die Errichtung von Atomanlagen auf dem Gebiet des
+Kantons Glarus und der angrenzenden Kantone abzustimmen.
 2
 Auf Gemeindeebene hat jeder Stimmberechtigte das Recht:
-a. * an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
+a. *
+an der Gemeindeversammlung oder an der Urne zu wählen und,
+ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
 b.
 Anträge zuhanden der Gemeindeversammlung zu stellen;
 c.
@@ -837,7 +839,8 @@ Wahlbefugnisse
 Die Landsgemeinde ist zuständig für:
 a.
 die Wahl des Landammanns und des Landesstatthalters;
-b. * die Wahl der Gerichtspräsidenten und der weiteren Richter.
+b. *
+die Wahl der Gerichtspräsidenten und der weiteren Richter.
 1
 
 Art. 69 *
@@ -853,16 +856,16 @@ Sie erlässt zudem in der Form des Gesetzes alle grundlegenden und wichtigen Bes
 I A/1/1
 Sie ist im Weiteren zuständig für:
 a.
-die Zustimmung zu Konkordaten und andern Verträgen, wenn diese
-einen Gegenstand der Verfassung oder der Gesetzgebung oder eine
-Ausgabe nach Buchstabe b betreffen;
+die Zustimmung zu Konkordaten und andern Verträgen, wenn diese einen Gegenstand der Verfassung oder der Gesetzgebung oder
+eine Ausgabe nach Buchstabe b betreffen;
 b.
-Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den
-gleichen Zweck von mehr als 1 Million Franken und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck von
-mehr als 200 000 Franken im Jahr;
+Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für
+den gleichen Zweck von mehr als 1 Million Franken und über alle
+frei bestimmbaren wiederkehrenden Ausgaben für den gleichen
+Zweck von mehr als 200 000 Franken im Jahr;
 c.
-den freien Erwerb von Grundstücken als Anlage oder zur Vorsorge im
-Betrag von mehr als 5 Millionen Franken;
+den freien Erwerb von Grundstücken als Anlage oder zur Vorsorge
+im Betrag von mehr als 5 Millionen Franken;
 d.
 weitere durch den Landrat vorgelegte Beschlüsse;
 e.
@@ -1131,20 +1134,20 @@ a.
 die Beratung von Vorlagen und die Antragstellung zuhanden der
 Landsgemeinde;
 b.
-den Erlass von Verordnungen aufgrund von Ermächtigungen der Verfassung;
+den Erlass von Verordnungen aufgrund von Ermächtigungen der
+Verfassung;
 c.
 den Erlass von Verordnungen aufgrund von Ermächtigungen der
 Landsgemeinde;
 d.
-den Erlass von Einführungsbestimmungen zu Bundesrecht und von
-Ausführungsbestimmungen zu interkantonalem Recht, soweit diese
-keinen Gegenstand der Gesetzgebung betreffen;
+den Erlass von Einführungsbestimmungen zu Bundesrecht und
+von Ausführungsbestimmungen zu interkantonalem Recht, soweit
+diese keinen Gegenstand der Gesetzgebung betreffen;
 e.
-die Genehmigung oder die Kündigung interkantonaler Vereinbarungen
-und anderer Verträge, soweit nicht die Landsgemeinde oder der Regierungsrat zuständig ist;
+die Genehmigung oder die Kündigung interkantonaler Vereinbarungen und anderer Verträge, soweit nicht die Landsgemeinde
+oder der Regierungsrat zuständig ist;
 f.
-eine Rechtsetzung in dringlichen Fällen anstelle der Landsgemeinde;
-solche Erlasse gelten bis zur nächsten ordentlichen Landsgemeinde.
+eine Rechtsetzung in dringlichen Fällen anstelle der Landsgemeinde; solche Erlasse gelten bis zur nächsten ordentlichen Landsgemeinde.
 1
 
 1)
@@ -1159,13 +1162,16 @@ Art. 90
 Finanzbefugnisse
 
 Dem Landrat stehen zu:
-a. * die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Genehmigung des Finanzplans;
-b. * Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den
-gleichen Zweck, die 1 Million Franken, und über alle frei bestimmbaren
-wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr nicht übersteigen;
+a. *
+die Festsetzung des Budgets, die Prüfung und Abnahme der
+Jahresrechnung und die Genehmigung des Finanzplans;
+b. *
+Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für
+den gleichen Zweck, die 1 Million Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck,
+die 200 000 Franken im Jahr nicht übersteigen;
 c.
-der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge im
-Betrag von mehr als 600 000 Franken bis zu 5 Millionen Franken;
+der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge
+im Betrag von mehr als 600 000 Franken bis zu 5 Millionen Franken;
 d.
 Beschlüsse über die Aufnahme und Erneuerung langfristiger Anleihen.
 1
@@ -1180,27 +1186,28 @@ die Prüfung und Genehmigung des Protokolls der Landsgemeinde;
 b.
 die Einberufung ausserordentlicher Landsgemeinden;
 c.
-die Oberaufsicht über den Regierungsrat, die kantonale Verwaltung
-und die Gerichte, insbesondere durch Prüfung und Genehmigung des
-Amtsberichts;
+die Oberaufsicht über den Regierungsrat, die kantonale Verwaltung und die Gerichte, insbesondere durch Prüfung und Genehmigung des Amtsberichts;
 d.
-Beschlüsse über grundlegende oder allgemeinverbindliche Pläne sowie über Richtlinien für die Planung kantonaler Bauten, Werke und Anstalten;
+Beschlüsse über grundlegende oder allgemeinverbindliche Pläne
+sowie über Richtlinien für die Planung kantonaler Bauten, Werke
+und Anstalten;
 e.
 die Erteilung von Konzessionen, soweit das Gesetz nichts anderes
 vorsieht;
-f. * die Festlegung der Besoldungen und Taggelder sowie der Leistungen
-der Sozialversicherungen für die Behördenmitglieder und Angestellten
-des Kantons sowie für die Lehrpersonen des Kantons und der
-Gemeinden;
+f. *
+die Festlegung der Besoldungen und Taggelder sowie der Leistungen der Sozialversicherungen für die Behördenmitglieder und
+Angestellten des Kantons sowie für die Lehrpersonen des Kantons
+und der Gemeinden;
 g.
 der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und den Gerichten;
 h.
-das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen;
+das Recht der Begnadigung in den durch Gesetz vorgesehenen
+Fällen;
 i.
 die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche
 Ordnung im Kanton gestört ist oder Gefahr von aussen droht;
-k. * die Abnahme der Rechnungen und Geschäftsberichte der Kantonalen
-Sachversicherung.
+k. *
+die Abnahme der Rechnungen und Geschäftsberichte der Kantonalen Sachversicherung.
 1
 
 Art. 92
@@ -1210,16 +1217,17 @@ Mitwirkung im Bund
 Der Landrat kann für den Kanton im Bund mitwirken, indem er insbesondere:
 a.
 eine Standesinitiative einreicht;
-b.
-zusammen mit andern Kantonen ein Standesreferendum ergreift;
-c. * ……
 1
 
 19
 
 I A/1/1
+b.
+c. *
 Art. 93
 
+zusammen mit andern Kantonen ein Standesreferendum ergreift;
+……
 Übertragung von Befugnissen
 
 Der Landrat kann seine Befugnisse an den Regierungsrat übertragen, sofern die Ermächtigung auf ein bestimmtes Gebiet beschränkt und nach
@@ -1265,6 +1273,9 @@ Er leitet die Planung, Koordination und Information im Regierungsrat.
 Der Landesstatthalter ist der Stellvertreter des Landammanns.
 1
 
+20
+
+I A/1/1
 Art. 97 *
 
 Wahl des Landammanns und des Landesstatthalters
@@ -1273,15 +1284,11 @@ Der Landammann und der Landesstatthalter werden durch die Landsgemeinde aus dem 
 gewählt. Die Amtszeit beginnt mit der Landsgemeinde.
 2
 Erfolgt die Wahl im Lauf einer Amtszeit, so wird diese nicht angerechnet.
-1
-
-20
-
-I A/1/1
+3
 Der abtretende Landammann ist für die folgenden zwei Jahre weder als
 Landammann noch als Landesstatthalter, der abtretende Landesstatthalter
 nur als Landammann wählbar.
-3
+1
 
 Art. 98 *
 
@@ -1299,18 +1306,20 @@ Rechtssetzung
 
 Der Regierungsrat ist zuständig für:
 a.
-den Entwurf von Erlassen und Beschlüssen zuhanden des Landrates
-und der Landsgemeinde und die Durchführung von Vernehmlassungen
-hiezu;
-b. * den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von
-Verordnungen aufgrund von Ermächtigungen der Landsgemeinde oder
-des Landrates;
+den Entwurf von Erlassen und Beschlüssen zuhanden des Landrates und der Landsgemeinde und die Durchführung von Vernehmlassungen hiezu;
+b. *
+den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von
+Verordnungen aufgrund von Ermächtigungen der Landsgemeinde
+oder des Landrates;
 c.
-den Abschluss, die Änderung oder die Kündigung interkantonaler Vereinbarungen und anderer Verträge, soweit nicht der Landrat oder die
-Landsgemeinde zuständig ist;
+den Abschluss, die Änderung oder die Kündigung interkantonaler
+Vereinbarungen und anderer Verträge, soweit nicht der Landrat
+oder die Landsgemeinde zuständig ist;
 d.
-Verordnungen und Verfügungen in Notlagen und andern Fällen zeitlicher Dringlichkeiten, insbesondere zur raschen Einführung von Bundesrecht; diese Erlasse sind sobald als möglich dem Landrat oder der
-nächsten Landsgemeinde vorzulegen.
+Verordnungen und Verfügungen in Notlagen und andern Fällen
+zeitlicher Dringlichkeiten, insbesondere zur raschen Einführung
+von Bundesrecht; diese Erlasse sind sobald als möglich dem
+Landrat oder der nächsten Landsgemeinde vorzulegen.
 1
 
 Art. 100
@@ -1318,46 +1327,52 @@ Art. 100
 Finanzbefugnisse
 
 Dem Regierungsrat stehen zu:
-a. * der Entwurf des Budgets, die Führung der Jahresrechnung sowie die
-Aufstellung des Finanzplans;
-b. * Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den
-gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren
-wiederkehrenden Ausgaben für den gleichen Zweck, die 40 000 Franken im Jahr nicht übersteigen;
+a. *
+der Entwurf des Budgets, die Führung der Jahresrechnung sowie
+die Aufstellung des Finanzplans;
+b. *
+Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für
+den gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck,
+die 40 000 Franken im Jahr nicht übersteigen;
 c.
-der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge bis
-zum Betrag von 600 000 Franken;
-d.
-die Verwaltung des Kantonsvermögens, besonders die Anlage von
-Staatsgeldern sowie der ordentliche Unterhalt der kantonalen Gebäude und Einrichtungen;
-e.
-die Aufnahme von Krediten.
+der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge
+bis zum Betrag von 600 000 Franken;
 1
 
 21
 
 I A/1/1
+d.
+e.
 Art. 101
 
+die Verwaltung des Kantonsvermögens, besonders die Anlage von
+Staatsgeldern sowie der ordentliche Unterhalt der kantonalen Gebäude und Einrichtungen;
+die Aufnahme von Krediten.
 Sachbefugnisse
 
 Dem Regierungsrat obliegt es:
-a. * Verfassung, Gesetze, Verordnungen und Verträge zu vollziehen, soweit
-dafür nicht andere Organe zuständig sind;
-b. * Beschlüsse, Entscheide und Urteile anderer kantonaler Behörden zu
-vollstrecken, soweit dafür nicht andere Organe zuständig sind;
+a. *
+Verfassung, Gesetze, Verordnungen und Verträge zu vollziehen,
+soweit dafür nicht andere Organe zuständig sind;
+b. *
+Beschlüsse, Entscheide und Urteile anderer kantonaler Behörden
+zu vollstrecken, soweit dafür nicht andere Organe zuständig sind;
 c.
 die kantonalen öffentlichen Dienste zu leiten und zu beaufsichtigen;
-d. * über Verwaltungsbeschwerden zu entscheiden, soweit die Gesetzgebung es vorsieht;
+d. *
+über Verwaltungsbeschwerden zu entscheiden, soweit die Gesetzgebung es vorsieht;
 e.
-die Beziehungen zu den Behörden des Bundes, anderer Kantone oder
-Staaten wahrzunehmen;
+die Beziehungen zu den Behörden des Bundes, anderer Kantone
+oder Staaten wahrzunehmen;
 f.
-zu Vorlagen der Bundesbehörden Stellung zu nehmen, soweit im Einzelfall die Kompetenz nicht dem Landrat übertragen ist;
+zu Vorlagen der Bundesbehörden Stellung zu nehmen, soweit im
+Einzelfall die Kompetenz nicht dem Landrat übertragen ist;
 g.
 im Namen des Kantons Beschwerden und Klagen zu erheben;
 h.
-über Begnadigungsgesuche zu entscheiden, soweit nicht der Landrat
-zuständig ist.
+über Begnadigungsgesuche zu entscheiden, soweit nicht der
+Landrat zuständig ist.
 1
 
 5.2.2. Kantonale Verwaltung
@@ -1382,13 +1397,14 @@ Die Departemente und die Staatskanzlei sowie die ihnen nachgeordneten
 Verwaltungseinheiten bereiten die Geschäfte des Regierungsrates vor und
 führen sie aus. Durch Gesetz oder Verordnung können ihnen Geschäfte zur
 selbstständigen Erledigung zugewiesen werden.
-4
-Durch Gesetz können Verwaltungsaufgaben auf Organisationen und Personen des öffentlichen oder privaten Rechts übertragen werden. Dabei müssen der Rechtsschutz und die Aufsicht des Kantons sichergestellt sein.
 1
 
 22
 
 I A/1/1
+Durch Gesetz können Verwaltungsaufgaben auf Organisationen und Personen des öffentlichen oder privaten Rechts übertragen werden. Dabei müssen der Rechtsschutz und die Aufsicht des Kantons sichergestellt sein.
+4
+
 Art. 104 * Kommissionen
 Durch Gesetz, Verordnung oder Beschluss des Regierungsrates können
 Kommissionen eingesetzt werden, die den Regierungsrat oder die Departemente bei der Vorbereitung der Rechtsetzung, der Planung oder in besonderen Fragen beraten.
@@ -1411,9 +1427,9 @@ Art. 106
 Richterliche Unabhängigkeit
 
 Die Gerichte sind unabhängig und nur an Recht und Gesetz gebunden.
+2
 Sie dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalem Verfassungs- und Gesetzesrecht widersprechen.
 1
-2
 
 Art. 107 * ……
 5.3.1. Gerichte *
@@ -1424,24 +1440,25 @@ Kantonsgericht
 Das Kantonsgericht urteilt in Zivil-, Straf- und Jugendstrafsachen als erste
 Instanz durch: *
 a.
-zwei Zivilkammern, bestehend aus je einem Präsidenten und vier Mitgliedern;
+zwei Zivilkammern, bestehend aus je einem Präsidenten und vier
+Mitgliedern;
 b.
 die Strafkammer, bestehend aus dem Präsidenten und vier Mitgliedern;
 c.
-die Strafgerichtskommission, bestehend aus dem Präsidenten sowie
-zwei Mitgliedern der Strafkammer.
-2
+die Strafgerichtskommission, bestehend aus dem Präsidenten sowie zwei Mitgliedern der Strafkammer.
+1
+
+23
+
+I A/1/1
 Das Kantonsgericht hat zwei vollamtliche Präsidenten, die als Vorsitzende
 der Kammern und der Strafgerichtskommission sowie als Einzelrichter
 amten.
 3
 Die Präsidenten und die Mitglieder des Kantonsgerichts amten in den vom
 Gesetz vorgesehenen Fällen als Einzelrichter. *
-1
+2
 
-23
-
-I A/1/1
 Art. 109 * ……
 Art. 110 * Obergericht
 Das Obergericht urteilt in Zivil-, Straf- und Jugendstrafsachen als letzte
@@ -1479,6 +1496,9 @@ Art. 113 * Staats- und Jugendanwaltschaft
 Der Staats- und Jugendanwaltschaft obliegt die Strafverfolgung gegen Erwachsene sowie Jugendliche.
 1
 
+24
+
+I A/1/1
 Art. 114 * Organisation und Aufsicht
 Das Gesetz regelt die Organisation und die Zuständigkeiten der Staatsund Jugendanwaltschaft sowie die Befugnis von Verwaltungsstellen und
 Gemeindebehörden, Bussen auszusprechen.
@@ -1486,9 +1506,6 @@ Gemeindebehörden, Bussen auszusprechen.
 Der Regierungsrat hat die Aufsicht über die Strafverfolgung, wobei konkrete Weisungen zu einzelnen Verfahren ausgeschlossen sind.
 1
 
-24
-
-I A/1/1
 6. Gemeinden, Zweckverbände und Korporationen
 6.1. Stellung der Gemeinden und Zweckverbände
 Art. 115
@@ -1535,6 +1552,9 @@ oder Zweckverbänden zusammen.
 1
 2
 
+25
+
+I A/1/1
 Art. 118 * Bestandes- und Grenzänderungen
 Änderungen im Bestand der Gemeinden bedürfen der Zustimmung der
 betroffenen Stimmberechtigten und der Genehmigung durch die Landsgemeinde.
@@ -1543,9 +1563,6 @@ Bei Kirchgemeinden sowie bei Grenzänderungen genügt die Genehmigung
 durch den Landrat.
 1
 
-25
-
-I A/1/1
 Art. 119
 
 Gemeindeautonomie
@@ -1587,6 +1604,9 @@ Beschwerdeentscheid nach Massgabe des Gesetzes an das Verwaltungsgericht weiterz
 In Wahl- und Abstimmungssachen ist jeder Stimmberechtigte unter Vorbehalt gesetzlicher Ausnahmen beschwerdeberechtigt.
 1
 
+26
+
+I A/1/1
 6.2. Arten von Gemeinden *
 Art. 122 *
 Die Gemeinde nimmt alle öffentlichen Aufgaben wahr, für die weder
@@ -1597,16 +1617,10 @@ Jede Gemeinde umfasst die in ihrem Gebiet wohnhaften Personen.
 Die Gemeinde besorgt insbesondere auch alle Schulangelegenheiten, soweit das Gesetz nichts anderes bestimmt.
 1
 
-Art. 123 * ……
-
-26
-
-I A/1/1
-Art. 124 * ……
-Art. 125 * ……
-Art. 126 * ……
-Art. 126a * ……
+Art. 123–126a *
 Art. 127
+
+……
 
 Kirchgemeinde
 
@@ -1632,7 +1646,8 @@ die Stimmberechtigten;
 b.
 die Vorsteherschaft;
 c.
-die Geschäftsprüfungskommission der Gemeinde respektive ein Rechnungsprüfungsorgan einer Kirchgemeinde.
+die Geschäftsprüfungskommission der Gemeinde respektive ein
+Rechnungsprüfungsorgan einer Kirchgemeinde.
 2
 In der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde der Kirchenrat. *
 3
@@ -1640,6 +1655,9 @@ Die Gemeinden können ein Gemeindeparlament einführen. Es umfasst mindestens 20
 Gemeindeordnung selbst. *
 1
 
+27
+
+I A/1/1
 Art. 129
 
 Antragsrecht
@@ -1650,9 +1668,6 @@ in deren Zuständigkeit fallen. *
 Das Gesetz regelt die Zulässigkeit, die Form und das Verfahren der Behandlung der Anträge.
 1
 
-27
-
-I A/1/1
 Art. 130
 
 Gemeindeversammlung, Urnenwahl und Urnenabstimmung
@@ -1679,33 +1694,42 @@ Art. 131
 Befugnisse der Stimmberechtigten
 
 Die Stimmberechtigten sind insbesondere zuständig für:
-a. * die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
-b. * die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans;
-c. * die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten, soweit diese nicht der Vorsteherschaft übertragen ist;
+a. *
+die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
+b. *
+die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans;
+c. *
+die Wahl der übrigen Gemeindebehörden, Kommissionen und
+Angestellten, soweit diese nicht der Vorsteherschaft übertragen
+ist;
 d.
 den Erlass der Gemeindeordnung;
 e.
-den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht in
-bestimmten Angelegenheiten der Vorsteherschaft übertragen ist;
-f. * die Festsetzung des Budgets;
-g. * die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
-h.
-Ausgabenbeschlüsse und Beschlüsse über Erwerb, Veräusserung und
-Belastung von Grundstücken, soweit nach der Gemeindeordnung nicht
-die Vorsteherschaft zuständig ist;
-i.
-die Festsetzung des Gemeindesteuerfusses im Rahmen der kantonalen Steuergesetzgebung;
-k.
-Beschlüsse über die Vereinigung oder Auflösung der Gemeinde und
-über Grenzänderungen;
-l.
-Beschlüsse über die Mitgliedschaft in Zweckverbänden, über die Genehmigung und Änderung des Gründungsvertrags und des Organisationsstatuts sowie über den Abschluss weiterer Verträge;
+den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht
+in bestimmten Angelegenheiten der Vorsteherschaft übertragen
+ist;
+f. *
+die Festsetzung des Budgets;
+g. *
+die Genehmigung der Gemeinderechnungen und der zugehörigen
+Berichte der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
 1
 
 28
 
 I A/1/1
-m. weitere ihnen von der Vorsteherschaft vorgelegte Beschlüsse.
+Ausgabenbeschlüsse und Beschlüsse über Erwerb, Veräusserung
+und Belastung von Grundstücken, soweit nach der Gemeindeordnung nicht die Vorsteherschaft zuständig ist;
+i.
+die Festsetzung des Gemeindesteuerfusses im Rahmen der kantonalen Steuergesetzgebung;
+k.
+Beschlüsse über die Vereinigung oder Auflösung der Gemeinde
+und über Grenzänderungen;
+l.
+Beschlüsse über die Mitgliedschaft in Zweckverbänden, über die
+Genehmigung und Änderung des Gründungsvertrags und des Organisationsstatuts sowie über den Abschluss weiterer Verträge;
+m.
+weitere ihnen von der Vorsteherschaft vorgelegte Beschlüsse.
 2
 In den Gemeinden mit Gemeindeparlament sind die Stimmberechtigten obligatorisch zuständig für: *
 a.
@@ -1715,7 +1739,10 @@ die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
 c.
 den Erlass der Gemeindeordnung;
 d.
-Beschlüsse nach Absatz 1 Buchstabe h im Rahmen der Gemeindeordnung sowie die Beschlüsse nach Absatz 1 Buchstaben i, k und l.
+Beschlüsse nach Absatz 1 Buchstabe h im Rahmen der Gemeindeordnung sowie die Beschlüsse nach Absatz 1 Buchstaben i, k
+und l.
+h.
+
 Art. 132 * Dringliche Beschlussfassung
 Ein in die Zuständigkeit der Stimmberechtigten fallender Beschluss der
 Gemeinde kann in dringlichen Fällen ausnahmsweise stillschweigend gefasst werden, wenn der einstimmig gefasste Beschluss der Vorsteherschaft
@@ -1730,16 +1757,22 @@ vorsehen, dass die Vorsteherschaft zuständig ist für:
 a.
 bestimmte Gemeindeerlasse nach Artikel 131 Absatz 1 Buchstabe e;
 b.
-Beschlüsse nach Artikel 131 Absatz 1 Buchstabe h bis zu einem bestimmten Betrag;
-c. * den Abschluss bestimmter Verträge nach Artikel 131 Absatz 1 Buchstabe l.
+Beschlüsse nach Artikel 131 Absatz 1 Buchstabe h bis zu einem
+bestimmten Betrag;
+c. *
+den Abschluss bestimmter Verträge nach Artikel 131 Absatz 1 Buchstabe l.
 2
 Diese Erlasse und Beschlüsse unterstehen dem fakultativen Referendum;
 das Gesetz regelt Fristen und Quoren.
-3
+1
+
+29
+
+I A/1/1
 Gemeinden mit Gemeindeparlament bezeichnen in der Gemeindeordnung
 die Erlasse und Beschlüsse des Gemeindeparlaments, die dem fakultativen
 Referendum unterliegen oder die vom Gemeindeparlament den Stimmberechtigten zur Abstimmung vorgelegt werden.
-1
+3
 
 6.4. Korporationen
 Art. 134
@@ -1751,9 +1784,6 @@ Die Korporationen können ihr Vermögen selbstständig verwalten und nutzen, sow
 Sie stehen unter der Aufsicht des Regierungsrates.
 1
 
-29
-
-I A/1/1
 7. Kirche und Staat
 Art. 135
 
@@ -1788,6 +1818,9 @@ Die Verpflichtungen des Staates und der Gemeinden, die auf historischen
 Rechtstiteln beruhen, bleiben gewahrt.
 1
 
+30
+
+I A/1/1
 Art. 137
 
 Steuern und Beiträge
@@ -1804,19 +1837,15 @@ Art. 138
 Voraussetzungen
 
 Die Verfassung kann jederzeit ganz oder teilweise geändert werden.
-2
 Eine Verfassungsrevision darf nicht bundesrechtswidrig oder undurchführbar sein.
 3
 Jeder Stimmberechtigte sowie die Gemeinden und ihre Vorsteherschaften
 haben das Recht, zuhanden der Landsgemeinde Memorialsanträge auf Revision der Kantonsverfassung zu stellen.
-1
-
-30
-
-I A/1/1
+4
 Der Memorialsantrag auf eine Totalrevision ist in der Form der allgemeinen
 Anregung zu stellen.
-4
+1
+2
 
 Art. 139
 
@@ -1844,6 +1873,9 @@ Wird der Entwurf abgelehnt, so hat die Landsgemeinde anschliessend zu
 entscheiden, ob die Revision fortzusetzen ist.
 1
 
+31
+
+I A/1/1
 9. Schlussbestimmungen
 Art. 141
 1
@@ -1876,9 +1908,6 @@ mehr zulässigen Verfahren oder von einer nicht mehr zuständigen Behörde
 beschlossen worden sind.
 1
 
-31
-
-I A/1/1
 Art. 144
 
 Behörden und Beamte
@@ -1907,13 +1936,17 @@ Gemeinderecht
 Die bisherigen Bestimmungen über die Befugnisse der Stimmberechtigten
 und der Vorsteherschaften sowie über die Finanzordnung der Gemeinden
 bleiben bis zur gesetzlichen Neuordnung in Kraft.
-2
+1
+
+32
+
+I A/1/1
 Durch Gesetz oder durch Vereinbarung zwischen den Gemeinden ist innerhalb von vier Jahren nach Inkrafttreten dieser Verfassung zu bestimmen,
 welche Gemeinden oder Zweckverbände die Aufgaben der Wahlgemeinden
 übernehmen und welche Behörden und Amtsstellen dafür vorgesehen sind.
 3
 …… *
-1
+2
 
 Art. 146
 
@@ -1934,15 +1967,13 @@ Der Regierungsrat kann einzelne Bestimmungen oder Gruppen von Bestimmungen auf e
 1
 2
 
-32
-
-I A/1/1
 Art. 148 * Zusammenlegung von Gemeinden
 Ab dem 1. Januar 2011 bestehen im Kanton noch die folgenden drei
 Gemeinden in der Form der Einheitsgemeinde (Zusammenschluss von Orts-,
 Schulgemeinde und Tagwen):
 1.
-Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels und Mollis;
+Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen,
+Näfels und Mollis;
 2.
 Netstal, Riedern, Glarus und Ennenda;
 3.
@@ -1954,19 +1985,6 @@ Die Stimmberechtigten der zusammengeschlossenen Gemeinden bestimmen den Namen de
 4
 Soweit die einzelnen Gemeinden gemäss Absatz 1 sich nicht bis zum
 31. Dezember 2010 selber zusammenschliessen, erfolgt der Zusammenschluss ohne weitere Beschlussfassung auf den 1. Januar 2011.
-5
-Das Gemeindegesetz kann vorsehen, dass für eine Übergangsfrist von einer Amtsdauer Gemeinden, die gemäss Absatz 1 zusammengeschlossen
-werden, ein Anspruch auf mindestens einen Sitz in der Gemeindeexekutive
-zusteht. Der Anspruch kann für jede Gemeinde oder aber für eine Gemeindegruppe bestehen.
-1
-
-Art. 149 * Zusammenlegung der Schulgemeinden und der Ortsgemeinden
-Soweit die Schulgemeinden bis 31. Dezember 2010 noch nicht mit den entsprechenden Ortsgemeinden vereinigt sind, erfolgt dieser Zusammenschluss ohne weitere Beschlussfassung auf den 1. Januar 2011 zur Einheitsgemeinde im Rahmen von Artikel 148 Absatz 1.
-1
-
-Art. 150 * Zusammenlegung der Tagwen und der Ortsgemeinden
-Soweit die Tagwen bis 31. Dezember 2010 noch nicht mit den entsprechenden Ortsgemeinden vereinigt sind, erfolgt dieser Zusammenschluss
-ohne weitere Beschlussfassung auf den 1. Januar 2011 zur Einheitsgemeinde im Rahmen von Artikel 148 Absatz 1.
 1
 
 1)
@@ -1979,6 +1997,20 @@ Nidfurn, Leuggelbach und Haslen.
 33
 
 I A/1/1
+Das Gemeindegesetz kann vorsehen, dass für eine Übergangsfrist von einer Amtsdauer Gemeinden, die gemäss Absatz 1 zusammengeschlossen
+werden, ein Anspruch auf mindestens einen Sitz in der Gemeindeexekutive
+zusteht. Der Anspruch kann für jede Gemeinde oder aber für eine Gemeindegruppe bestehen.
+5
+
+Art. 149 * Zusammenlegung der Schulgemeinden und der Ortsgemeinden
+Soweit die Schulgemeinden bis 31. Dezember 2010 noch nicht mit den entsprechenden Ortsgemeinden vereinigt sind, erfolgt dieser Zusammenschluss ohne weitere Beschlussfassung auf den 1. Januar 2011 zur Einheitsgemeinde im Rahmen von Artikel 148 Absatz 1.
+1
+
+Art. 150 * Zusammenlegung der Tagwen und der Ortsgemeinden
+Soweit die Tagwen bis 31. Dezember 2010 noch nicht mit den entsprechenden Ortsgemeinden vereinigt sind, erfolgt dieser Zusammenschluss
+ohne weitere Beschlussfassung auf den 1. Januar 2011 zur Einheitsgemeinde im Rahmen von Artikel 148 Absatz 1.
+1
+
 Art. 151 * Aufhebung der Fürsorgegemeinden
 Mit Inkrafttreten von Artikel 29 Absatz 1 in der Fassung vom 7. Mai 2006
 werden die noch bestehenden Fürsorgegemeinden aufgehoben. Der Regierungsrat kann vorsehen, dass die Übernahme des Sozialwesens durch den
@@ -1997,16 +2029,6 @@ Art. 153 * Zuständigkeiten des Regierungsrates
 Fehlt es einer Einheitsgemeinde bei Inkrafttreten der Änderung vom 7. Mai
 2006 an den unerlässlichen Vorschriften, so trifft der Regierungsrat für die
 erforderliche Dauer die nötigen Anordnungen.
-2
-Der Regierungsrat als Aufsichtsbehörde nach Artikel 138 ff. Gemeindegesetz kann gestützt auf diese Verfassungsbestimmung alle Anordnungen treffen, welche in der Übergangsphase zwischen der Beschlussfassung durch
-die Landsgemeinde einerseits und der Errichtung von drei Einheitsgemeinden und der Übernahme der Aufgaben der bisherigen Fürsorgegemeinden
-und Vormundschaftsbehörden durch den Kanton bzw. der Auflösung der
-Fürsorgegemeinden andererseits erforderlich sind oder der reibungslosen
-und sparsamen Umsetzung der neuen Gemeindestruktur dienen. Er hat namentlich darauf zu achten, dass Aktiven möglichst erhalten, wirkungsvoll
-und sparsam eingesetzt, sowie bestimmungsgemäss bzw. nicht derart verwendet werden, dass es zum Nachteil anderer Gemeinden gereicht.
-3
-Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in
-Kraft.
 1
 
 1)
@@ -2016,6 +2038,17 @@ Kraft.
 ab 2013 Kindes- und Erwachsenenschutzbehörde (KESB)
 
 I A/1/1
+Der Regierungsrat als Aufsichtsbehörde nach Artikel 138 ff. Gemeindegesetz kann gestützt auf diese Verfassungsbestimmung alle Anordnungen treffen, welche in der Übergangsphase zwischen der Beschlussfassung durch
+die Landsgemeinde einerseits und der Errichtung von drei Einheitsgemeinden und der Übernahme der Aufgaben der bisherigen Fürsorgegemeinden
+und Vormundschaftsbehörden durch den Kanton bzw. der Auflösung der
+Fürsorgegemeinden andererseits erforderlich sind oder der reibungslosen
+und sparsamen Umsetzung der neuen Gemeindestruktur dienen. Er hat namentlich darauf zu achten, dass Aktiven möglichst erhalten, wirkungsvoll
+und sparsam eingesetzt, sowie bestimmungsgemäss bzw. nicht derart verwendet werden, dass es zum Nachteil anderer Gemeinden gereicht.
+3
+Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in
+Kraft.
+2
+
 Art. 154 * Zuständigkeiten der neuen Vorsteherschaften
 Das Gesetz kann bestimmen, dass die vor Ende der Amtsdauer 2006/2010
 gewählten Vorsteherschaften der drei am 1. Januar 2011 neu entstehenden
@@ -3850,6 +3883,16 @@ aufgehoben
 
 SBE 2017 25
 
+05.05.2019
+
+01.01.2020
+
+Art. 52 Abs. 1
+
+geändert
+
+SBE 2019 19
+
 40
 
 I A/1/1
@@ -4115,6 +4158,16 @@ geändert
 
 SBE XI/3 211
 
+Art. 52 Abs. 1
+
+05.05.2019
+
+01.01.2020
+
+geändert
+
+SBE 2019 19
+
 Art. 52 Abs. 3
 
 02.05.2004
@@ -4225,16 +4278,6 @@ geändert
 
 SBE X/4 236
 
-Art. 58 Abs. 1
-
-06.05.2007
-
-06.05.2007
-
-geändert
-
-SBE X/4 236
-
 41
 
 I A/1/1
@@ -4247,6 +4290,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 58 Abs. 1
+
+06.05.2007
+
+06.05.2007
+
+geändert
+
+SBE X/4 236
 
 Art. 58 Abs. 1
 
@@ -4648,16 +4701,6 @@ geändert
 
 SBE VIII/4 235
 
-Art. 86a Abs. 3
-
-05.05.2002
-
-01.07.2002
-
-geändert
-
-SBE VIII/4 235
-
 42
 
 I A/1/1
@@ -4670,6 +4713,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 86a Abs. 3
+
+05.05.2002
+
+01.07.2002
+
+geändert
+
+SBE VIII/4 235
 
 Art. 88 Abs. 1
 
@@ -5071,16 +5124,6 @@ totalrevidiert
 
 SBE VIII/4 235
 
-Art. 114
-
-02.05.2010
-
-01.01.2011
-
-totalrevidiert
-
-SBE XI/6 385
-
 43
 
 I A/1/1
@@ -5093,6 +5136,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 114
+
+02.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+SBE XI/6 385
 
 Art. 116 Abs. 2
 
@@ -5494,16 +5547,6 @@ totalrevidiert
 
 SBE V/3 133
 
-Art. 132
-
-04.05.2008
-
-01.01.2011
-
-totalrevidiert
-
-SBE X/7 494
-
 44
 
 I A/1/1
@@ -5516,6 +5559,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 132
+
+04.05.2008
+
+01.01.2011
+
+totalrevidiert
+
+SBE X/7 494
 
 Art. 133
 
