@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.211"
 title: "Verordnung über die Anstellung und Löhne der Lehrpersonen"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/4613/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/4614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung und Löhne der Lehrpersonen (VALL)
-Vom 13. Oktober 2004 (Stand 1. Mai 2019)
+Vom 13. Oktober 2004 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 17 Abs. 2, 24 Abs. 2, 26 Abs. 3, 28 Abs. 2,
@@ -600,6 +600,10 @@ SR 834.1
 SAR 411.210
 
 411.211
+§ 45a * c) Lohnstufen der Schulleitungen
+1 Das Departement Bildung, Kultur und Sport kann bei der Zuteilung der Lohnstufen
+der Schulleitungen korrigierend eingreifen, wenn sich bei der Einreihung der Löhne
+im Vergleich zu den anderen Schulen mit ähnlichen Strukturen und Schulleitungsmodellen wesentliche Differenzen ergeben.
 § 46
 Eingriff in die Lohnentwicklung
 1 Bei andauernd ungenügenden Leistungen oder mangelnder Bereitschaft, die im
@@ -629,16 +633,16 @@ Ausrichtung von einmaligen Prämien bis Fr. 5'000.– als Naturalgeschenke, in b
 oder in Form von bezahltem Urlaub bis maximal fünf Tage. Kriterien sind Qualität
 oder Quantität der Leistungen sowie das Arbeitsverhalten.
 2…*
+
+15
+
+411.211
 § 49
 Arbeitsmarktzulage
 1 Das Departement Bildung, Kultur und Sport klärt auf Antrag der Anstellungsbehörde ab, ob die Voraussetzungen für die ausnahmsweise Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen oder für einzelne Lehrpersonen gegeben
 sind.
 2 Der Regierungsrat entscheidet über die ausnahmsweise Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen oder für einzelne Lehrpersonen sowie
 über die Höhe und Zeitdauer dieser Arbeitsmarktzulage.
-
-15
-
-411.211
 § 50
 Lohnfortzahlung bei Krankheit und Unfall
 1 Arbeitsverhinderungen als Folge derselben oder anderer Krankheiten oder Unfälle
@@ -664,53 +668,41 @@ Schulen (Vollziehungsverordnung zum Lehrerbesoldungsdekret) vom 17. Dezember
 1971 1) und die Verordnung über das Verfahren zur Besetzung der Lehrstellen und
 zur Wahl der Lehrer an der Volksschule (Lehrerwahlverordnung) vom
 14. September 1987 2) aufgehoben.
-§ 53
-Änderung geltenden Rechts
-1 Die Verordnung zum Einreihungsplan vom 25. Oktober 2000 3) wird wie folgt
-geändert:
-Text im betreffenden Erlass eingefügt.
-2 Die Verordnung über die Staatsbeiträge an das Volksschulwesen vom 6. November
-1978 4) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 
 1)
 2)
-3)
-
-4)
 
 16
 
 AGS Bd. 7 S. 769; Bd. 11 S. 63; Bd. 12 S. 171; Bd. 13 S. 43, 169
 AGS Bd. 12 S. 257; Bd. 13 S. 571; Bd. 14 S. 43; 1997 S. 142, 241
-AGS 2000 S. 282; 2001 S. 39, 242; 2002 S. 185; 2003 S. 33, 127, 311; 2004 S. 42
-(SAR 165.131)
-AGS Bd. 9 S. 627; aufgehoben (AGS 2006 S. 215)
 
 411.211
-3 Die
-
-Verordnung über die psychologischen und ärztlichen Schuldienste vom
-25. April 1988 1) wird wie folgt geändert:
+§ 53
+Änderung geltenden Rechts
+1 Die Verordnung zum Einreihungsplan vom 25. Oktober 2000 1) wird wie folgt
+geändert:
 Text im betreffenden Erlass eingefügt.
-4 Die Verordnung über den Urlaub von Lehrkräften an öffentlichen Schulen (Urlaubsverordnung) vom 12. Mai 1975 2) wird wie folgt geändert:
+2 Die Verordnung über die Staatsbeiträge an das Volksschulwesen vom 6. November
+1978 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-5 Die Verordnung über die Volksschule vom 29. April 1985 3) wird wie folgt geändert:
+3 Die Verordnung über die psychologischen und ärztlichen Schuldienste vom
+25. April 1988 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-6 Die Verordnung über den Vollzug der Berufsbildungsgesetzgebung (Berufsbildungsverordnung) vom 23. Dezember 1985 4) wird wie folgt geändert:
+4 Die Verordnung über den Urlaub von Lehrkräften an öffentlichen Schulen (Urlaubsverordnung) vom 12. Mai 1975 4) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+5 Die Verordnung über die Volksschule vom 29. April 1985 5) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+6 Die Verordnung über den Vollzug der Berufsbildungsgesetzgebung (Berufsbildungsverordnung) vom 23. Dezember 1985 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 7 Die Verordnung über die Organisation der Kantonalen Schule für Berufsbildung in
-Aarau vom 28. September 1981 5) wird wie folgt geändert:
+Aarau vom 28. September 1981 7) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 8 Die Verordnung über die Schweizerischen Bauschule Aarau (SBA) vom
-12. September 2000 6) wird wie folgt geändert:
+12. September 2000 8) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 9 Die Verordnung über die Mittelschulen (Mittelschulverordnung) vom 28. Juni
-1995 7) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-10 Die Verordnung über die Sonderschulung vom 2. Mai 1988 8) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-11 Die Verordnung über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt vom 2. Dezember 1985 9) wird wie folgt geändert:
+1995 9) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
 1)
@@ -720,12 +712,15 @@ Text im betreffenden Erlass eingefügt.
 
 4)
 5)
+
 6)
 7)
-
 8)
 9)
 
+AGS 2000 S. 282; 2001 S. 39, 242; 2002 S. 185; 2003 S. 33, 127, 311; 2004 S. 42
+(SAR 165.131)
+AGS Bd. 9 S. 627; aufgehoben (AGS 2006 S. 215)
 AGS Bd. 12 S. 587; Bd. 13 S. 53, 281; Bd. 14 S. 125, 657 1995 S. 51; 1997 S. 387; 2003
 S. 247, 325 (SAR 405.111)
 AGS Bd. 9 S. 105; aufgehoben (AGS 2006 S. 268)
@@ -736,16 +731,22 @@ AGS Bd. 10 S. 436; aufgehoben (AGS 2004 S. 317)
 AGS 2000 S. 123; aufgehoben (AGS 2007 S. 420)
 AGS 1995 S. 77; 1996 S. 46; 1999 S. 132; 2000 S. 98; 2001 S. 26; 2002 S. 99, 151, 171;
 2003 S. 25, 77; 253; 2004 S. 73, 91 (SAR 423.111)
-AGS Bd. 12 S. 605; aufgehoben (AGS 2006 S. 231)
-AGS Bd. 11 S. 609; aufgehoben (AGS 2006 S. 216)
 
 17
 
 411.211
+10 Die Verordnung über die Sonderschulung vom 2. Mai 1988 1) wird wie folgt ge-
+
+ändert:
+Text im betreffenden Erlass eingefügt.
+11 Die Verordnung über die Verteilung der Kosten von Sonderschulung und Heim-
+
+aufenthalt vom 2. Dezember 1985 2) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
 12 Die
 
 Verordnung über die Aargauische Maturitätsschule für Erwachsene vom
-9. September 1991 1) wird wie folgt geändert:
+9. September 1991 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 54 *
 
@@ -783,6 +784,19 @@ Text im betreffenden Erlass eingefügt.
 Publikation von Änderungen
 1 Änderungen dieser Verordnung, welche eine Verschlechterung der Stellung der
 Lehrpersonen mit sich bringen, sind vier Monate vor ihrem Inkrafttreten zu publizieren.
+
+1)
+2)
+3)
+
+18
+
+AGS Bd. 12 S. 605; aufgehoben (AGS 2006 S. 231)
+AGS Bd. 11 S. 609; aufgehoben (AGS 2006 S. 216)
+AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
+(SAR 453.111)
+
+411.211
 § 63
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
@@ -796,12 +810,7 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-
-18
-
-AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
-(SAR 453.111)
+19
 
 411.211
 
@@ -870,6 +879,8 @@ Beschluss
 11.05.2011
 11.05.2011
 
+20
+
 Inkrafttreten
 01.01.2006
 01.09.2006
@@ -1126,8 +1137,6 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 
-19
-
 411.211
 Beschluss
 11.05.2011
@@ -1198,6 +1207,7 @@ Anhang I
 18.10.2017
 14.02.2018
 27.02.2019
+20.03.2019
 
 01.08.2013
 01.08.2013
@@ -1229,6 +1239,7 @@ Anhang I
 01.01.2018
 01.08.2018
 01.05.2019
+01.01.2020
 
 § 1 Abs. 2
 § 23 Abs. 1
@@ -1260,8 +1271,7 @@ Anhang I
 § 13 Abs. 2
 § 3 Abs. 1, lit. g)
 § 20 Abs. 2
-
-20
+§ 45a
 
 Änderung
 eingefügt
@@ -1306,6 +1316,7 @@ Inhalt geändert
 geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1349,6 +1360,9 @@ AGS 2017/5-21
 AGS 2017/9-17
 AGS 2018/4-12
 AGS 2019/2-03
+AGS 2019/6-01
+
+21
 
 411.211
 
@@ -1416,6 +1430,8 @@ Element
 § 37
 § 37 Abs. 1
 § 37 Abs. 1, lit. a)
+
+22
 
 Beschluss
 11.05.2011
@@ -1673,8 +1689,6 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 
-21
-
 411.211
 Element
 § 37 Abs. 1, lit. b)
@@ -1701,6 +1715,7 @@ Element
 § 41 Abs. 4
 § 43 Abs. 2
 § 43 Abs. 2bis
+§ 45a
 § 48 Abs. 2
 § 50 Abs. 2
 § 50 Abs. 3
@@ -1739,6 +1754,7 @@ Beschluss
 16.08.2006
 11.05.2011
 11.05.2011
+20.03.2019
 11.05.2011
 24.10.2012
 24.10.2012
@@ -1777,6 +1793,7 @@ Inkrafttreten
 01.01.2007
 01.08.2011
 01.08.2011
+01.01.2020
 01.08.2011
 01.01.2013
 01.01.2013
@@ -1808,8 +1825,6 @@ Anhang I
 01.08.2017
 01.08.2017
 
-22
-
 Änderung
 eingefügt
 eingefügt
@@ -1834,6 +1849,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -1879,6 +1895,7 @@ AGS 2006 S. 168
 AGS 2006 S. 168
 AGS 2011/3-30
 AGS 2011/3-30
+AGS 2019/6-01
 AGS 2011/3-30
 AGS 2012/7-24
 AGS 2012/7-24
@@ -1896,6 +1913,8 @@ AGS 2014/6-22
 AGS 2016/3-15
 AGS 2017/5-4
 AGS 2017/5-21
+
+23
 
 411.211
 
