@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.1"
 title: "Gesetz über die Berufsbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.1/versions/5192/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.1/versions/7194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4513"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Berufsbildung
 
 (BBiG)
 
-vom 13.12.2007 (Fassung in Kraft getreten am 01.08.2016)
+vom 13.12.2007 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -537,6 +537,8 @@ beschliesst:
 
 <sup>3</sup> Dieser Beitrag wird in Promille der für die Familienzulagen verbindlichen Lohnsummen berechnet. Der Beitragssatz wird vom Staatsrat festgesetzt.
 
+<sup>4</sup> Die Bestimmungen der AHV-Gesetzgebung gelten sinngemäss für die Haftung des Arbeitgebers (Art. 52 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung – AHVG), die Verrechnung (Art. 20 AHVG), die Höhe der Verzugs- und Vergütungszinsen, die Herabsetzung und den Erlass von Beiträgen (Art. 11 AHVG) sowie für den Bezug der Beiträge (Art. 14 bis 16 AHVG).
+
 ###### Art. 69 Arbeitgeberbeitrag – Überschuss
 
 <sup>1</sup> Übersteigen die Arbeitgeberbeiträge den Anteil zu Lasten der Arbeitgeber, so wird der Überschuss an eine Stiftung zurückerstattet, die zur Förderung der Berufsbildung, zur Vervollständigung und Verbesserung der technischen Einrichtungen der Berufsbildungszentren und Werkstätten der überbetrieblichen Kurse, zur Unterstützung von Informations- und Förderungskampagnen der Berufsbildung sowie zur Förderung der beruflichen Weiterbildung in all ihren Formen geschaffen wird.
@@ -548,6 +550,18 @@ beschliesst:
 ###### Art. 70 Arbeitgeberbeitrag – Inkasso und Einsprache
 
 <sup>1</sup> Der Staatsrat setzt die Modalitäten für das Einkassieren der Beiträge und das Einspracheverfahren fest.
+
+###### Art. 70a Steuerreform-Fonds
+
+<sup>1</sup> Es wird ein Fonds zur Förderung der Berufsbildung und der höheren Berufsbildung errichtet. Dieser Fonds kann mit den verfügbaren Mitteln insbesondere Folgendes mitfinanzieren:
+
+- a) die überbetrieblichen Kurse;
+- b) das Forum der Berufe START!;
+- c) Lehrbetriebsverbünde;
+- d) Bau- und Sanierungsarbeiten an den Gebäuden, die der Berufsbildung dienen;
+- e) Massnahmen für Jugendliche mit Schwierigkeiten.
+
+<sup>2</sup> Die Finanzierung des Fonds richtet sich nach dem Gesetz über die Umsetzung der Steuerreform.
 
 ## 3.3 Subventionen
 
@@ -656,6 +670,8 @@ beschliesst:
 | 31.05.2010 | Art. 78 | geändert | 01.01.2011 | 2010_066 |
 | 12.06.2012 | Art. 68 | geändert | 01.01.2013 | 2012_050 |
 | 05.02.2016 | Art. 35 | geändert | 01.08.2016 | 2016_017 |
+| 13.12.2018 | Art. 68 Abs. 4 | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 70a | eingefügt | 01.01.2020 | 2018_124 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -664,10 +680,12 @@ beschliesst:
 | Erlass | Grunderlass | 13.12.2007 | 01.01.2008 | 2007_136 |
 | Art. 35 | geändert | 05.02.2016 | 01.08.2016 | 2016_017 |
 | Art. 68 | geändert | 12.06.2012 | 01.01.2013 | 2012_050 |
+| Art. 68 Abs. 4 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 70a | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 77 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 78 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Heute: Volkswirtschaftsdirektion.
+[^1]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^2]: Heute: Amt für Berufsbildung.
 [^3]: Heute: Amt für Berufsberatung und Erwachsenenbildung.
 [^4]: Datum des Inkrafttretens: 1. Januar 2008 (StRB 29.01.2008).
