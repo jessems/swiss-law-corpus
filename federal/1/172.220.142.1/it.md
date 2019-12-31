@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/191"
 title: "Regolamento di previdenza del 3 dicembre 2007 della Cassa di previdenza del Settore dei PF per i collaboratori del Settore dei PF (RP-PF 1)"
 short: "RP-PF 1"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/191/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-191-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/191/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-191-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per i collaboratori del Settore dei PF
 172.220.142.1
 
 (RP-PF 1)
-del 9 novembre 2007 (Stato 1° gennaio 2019)
+del 9 novembre 2007 (Stato 1° gennaio 2020)
 
 L’organo paritetico della Cassa di previdenza del Settore dei PF (OP PF),
 visto l’articolo 32c capoverso 3 della legge del 24 marzo 20001
@@ -127,23 +127,24 @@ contributi al Fondo di garanzia LPP
 
 Il finanziamento delle spese amministrative, degli emolumenti dell’autorità di vigilanza e dei contributi al Fondo di garanzia LPP è oggetto di una convenzione di
 affiliazione separata tra il datore di lavoro e PUBLICA.
-Art. 10
 
-Obbligo di informazione e di comunicazione degli assicurati,
-beneficiari di rendite e dei superstiti
-
-1 Le persone impiegate da assicurare per la prima volta nonché gli assicurati, i
-
-beneficiari di rendite e i loro superstiti hanno l’obbligo di informare in maniera
-veritiera su tutti i fatti concernenti le relazioni con PUBLICA e di presentare tutti i
 2
 
 Cassa di previdenza del Settore dei PF per i collaboratori
 del Settore dei PF. R di previdenza
 
+Art. 10
+
 172.220.142.1
 
-documenti necessari. Alle riserve relative allo stato di salute si applicano gli articoli 15 e 16.
+Obbligo di informazione, di comunicazione e di collaborazione
+degli assicurati, dei beneficiari di rendite e dei superstiti4
+
+1 Le persone impiegate da assicurare per la prima volta nonché gli assicurati, i
+
+beneficiari di rendite e i loro superstiti hanno l’obbligo di informare in maniera
+veritiera su tutti i fatti concernenti le relazioni con PUBLICA e di presentare tutti i
+documenti necessari.5
 2 Gli assicurati e i beneficiari di rendite che hanno diritto a prestazioni di PUBLICA
 o i loro superstiti devono in particolare comunicare per scritto, senza indugio:
 
@@ -165,7 +166,7 @@ il decesso della persona assicurata o del beneficiario di rendita.
 
 PUBLICA devono inoltre comunicare spontaneamente per scritto e senza indugio le
 prestazioni e i proventi computabili ai sensi dell’articolo 77 capoverso 1, le loro
-modifiche, nonché i cambiamenti del grado di invalidità e dell’entità della rendita.4
+modifiche, nonché i cambiamenti del grado di invalidità e dell’entità della rendita.6
 4 I diritti nei confronti di altre assicurazioni o di altri responsabili devono essere
 comunicati spontaneamente per scritto e senza indugio a PUBLICA.
 
@@ -185,17 +186,17 @@ caso di un rifiuto di fornire informazioni o comunicazioni.
 3 Se la persona assicurata che ha presentato a PUBLICA una richiesta di versamento
 
 di prestazioni viola gli obblighi di informazione e di comunicazione che le incombono, PUBLICA sospende gli accertamenti concernenti il diritto alle prestazioni e
-decide in merito a tale diritto soltanto ad avvenuta ricezione delle informazioni
-necessarie.
-4 Se la persona assicurata o il beneficiario della rendita che ha diritto alle prestazioni
-
-di PUBLICA viola gli obblighi di informazione e di comunicazione che gli incombono, PUBLICA sospende il pagamento delle prestazioni fino ad avvenuta ricezione
-delle informazioni necessarie.
 
 4
+5
+6
 
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 21 mar. e 16 ott. 2019, approvata dal
+CF il 6 dic. 2019 e in vigore dal 1° gen. 2020 (RU 2019 4735).
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 21 mar. e 16 ott. 2019, approvata dal
+CF il 6 dic. 2019 e in vigore dal 1° gen. 2020 (RU 2019 4735).
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
-dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018
+dei PF il 13 e 14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018
 2465).
 
 3
@@ -204,18 +205,24 @@ dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 
 
 Consiglio federale e Amministrazione federale
 
+decide in merito a tale diritto soltanto ad avvenuta ricezione delle informazioni
+necessarie.
+4 Se la persona assicurata o il beneficiario della rendita che ha diritto alle prestazioni
+
+di PUBLICA viola gli obblighi di informazione e di comunicazione che gli incombono, PUBLICA sospende il pagamento delle prestazioni fino ad avvenuta ricezione
+delle informazioni necessarie.
 5 Le prestazioni sono in ogni caso pagate soltanto se l’avente diritto ha fornito tutti i
 
 documenti necessari alla valutazione del diritto alla prestazione. In caso di presentazione tardiva di questi documenti le prestazioni sono pagate senza interesse.
 Art. 12
 
-Obbligo di informazione di PUBLICA, certificato di previdenza5
+Obbligo di informazione di PUBLICA, certificato di previdenza7
 
 1 All’atto della sua ammissione a PUBLICA la persona assicurata riceve un certifi-
 
 cato di previdenza, nel quale figurano le indicazioni determinanti per la previdenza
 professionale dell’assicurato. Quest’ultimo riceve almeno una volta all’anno un
-certificato di previdenza.6
+certificato di previdenza.8
 2 PUBLICA informa adeguatamente almeno una volta all’anno le persone assicurate
 
 in merito alla propria organizzazione e al proprio finanziamento nonché sulla composizione dell’organo paritetico.
@@ -242,18 +249,9 @@ Le persone impiegate sono assicurate contro i rischi di decesso e di invalidità
 contare dal 1° gennaio successivo al compimento del 17° anno di età. Esse sono
 anche assicurate per la vecchiaia a contare dal 1° gennaio successivo al compimento
 del 21° anno di età.
-Art. 15
 
-Riserva relativa allo stato di salute
-
-1 Nel caso di nuove ammissioni la cui somma di rischio supera almeno un milione di
-
-franchi e di assicurati con un aumento di stipendio permanente di almeno 40 000
-franchi e una somma di rischio superiore ad almeno un milione di franchi,
-PUBLICA può applicare una riserva relativa allo stato di salute per la copertura dei
-
-5
-6
+7
+8
 
 4
 
@@ -267,72 +265,7 @@ del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-rischi di decesso e di invalidità. Un’eventuale riserva si applica al massimo per
-cinque anni.
-2 La protezione previdenziale acquisita con le prestazioni di uscita apportate non può
-
-essere sminuita da una nuova riserva relativa allo stato di salute.
-3 Nei casi di cui al capoverso 1, PUBLICA rileva tramite questionari lo stato di
-
-salute della persona da assicurare. Se l’informazione consente di presumere un
-rischio assicurativo più elevato, PUBLICA ordina entro tre mesi dalla ricezione
-dell’informazione un esame dello stato di salute presso il servizio medico.7
-4 Se è effettuato un esame dello stato di salute, PUBLICA procede a una copertura
-
-provvisoria ai sensi del capoverso 6 dal momento della costituzione o della modifica
-del rapporto di assicurazione fino a quello della ricezione del rapporto del servizio
-medico. In base al rapporto, PUBLICA decide con effetto retroattivo per quanto
-riguarda la copertura definitiva con o senza riserva. PUBLICA informa la persona
-assicurata in merito alla riserva.8
-5 La persona assicurata è in ogni caso tenuta a informare PUBLICA in merito a
-
-riserve relative allo stato di salute esistenti e applicate da precedenti istituti di previdenza.
-6 Se i pregiudizi alla salute indicati nella riserva provocano, entro il termine della
-
-riserva, il decesso della persona assicurata o un’incapacità al lavoro che ne determina l’invalidità, sussiste il diritto alle seguenti prestazioni nell’entità menzionata e
-oltre la durata della riserva:
-a.
-
-le prestazioni secondo la LPP (prestazione minima LPP); e
-
-b.
-
-nel quadro dell’assicurazione sovraobbligatoria: se del caso una rendita
-finanziata tramite il capitale di copertura disponibile.
-
-Art. 16
-
-Violazione dell’obbligo di denuncia
-
-1 Se nel questionario di cui all’articolo 15 capoverso 3 la persona assicurata comu-
-
-nica in maniera inesatta o sottace rischi di salute che conosceva o doveva conoscere
-oppure comunica in maniera inesatta o sottace riserve relative allo stato di salute
-applicate da precedenti istituti di previdenza, PUBLICA può limitare retroattivamente la copertura assicurativa alle prestazioni di cui all’articolo 15 capoverso 6.
-2 Il diritto di limitare la copertura assicurativa si estingue al termine di quattro setti-
-
-mane dal momento in cui PUBLICA ha avuto conoscenza della violazione dell’obbligo di denuncia.
-3 Se PUBLICA limita la copertura assicurativa fondandosi sul capoverso 1, si estin-
-
-gue parimenti l’obbligo di PUBLICA di fornire prestazioni per casi di previdenza
-già insorti, la cui realizzazione o entità sono state influenzate dalla violazione
-
-7
-8
-
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
-dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
-dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-
-5
-
-172.220.142.1
-
-Consiglio federale e Amministrazione federale
-
-dell’obbligo di denuncia. In un simile caso PUBLICA esige la restituzione delle
-prestazioni sovraobbligatorie qualora le abbia già fornite.
+Art. 15 e 169
 Art. 17
 
 Persone non ammesse nell’assicurazione
@@ -353,8 +286,8 @@ c.
 
 invalide ai sensi della LAI nella misura di almeno il 70 per cento;
 
-cbis.9 che continuano ad essere affiliate provvisoriamente all’istituto di previdenza
-tenuto a versare loro prestazioni d’invalidità ai sensi dell’articolo 26a LPP;
+cbis.10 che continuano ad essere affiliate provvisoriamente all’istituto di previdenza tenuto a versare loro prestazioni d’invalidità ai sensi dell’articolo 26a
+LPP;
 d.
 
 i cui stipendi annui sono inferiori all’importo minimo conformemente
@@ -380,37 +313,38 @@ a.
 con la cessazione del rapporto di lavoro, sempreché a quel momento non sia
 maturato un diritto a prestazioni di vecchiaia o di invalidità;
 
-b.10 con il compimento del 65° anno di età, fatto salvo l’articolo 18b;
-c.11 …
+b.11 con il compimento del 65° anno di età, fatto salvo l’articolo 18b;
+c.12 …
 2 Per quanto concerne i rischi di decesso e di invalidità la persona interessata rimane
 
 assicurata presso PUBLICA per la durata di un mese dalla cessazione del rapporto di
 lavoro. Le prestazioni corrispondono a quelle che erano assicurate al momento della
-cessazione del rapporto di lavoro. Se entro questo periodo viene costituito un nuovo
-rapporto di previdenza, la competenza spetta al nuovo istituto di previdenza.
-
 9
 10
-
 11
 
-6
+12
 
+Abrogati dal n. I della Dec. dell’OP PF del 21 mar. e 16 ott. 2019, approvata dal CF il 6
+dic. 2019, con effetto dal 1° gen. 2020 (RU 2019 4735).
 Introdotta dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar.
 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar. e 10 mag. 2011, approvate
+dal Consiglio dei PF il 6 e 7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-Abrogata dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, con effetto dal 1° lug. 2012
+Abrogata dal n. I della Dec. dell’OP PF del 31 mar. e 10 mag. 2011, approvata dal
+Consiglio dei PF il 6 e 7 lug. 2011 e dal CF il 19 ott. 2011, con effetto dal 1° lug. 2012
 (RU 2012 2091).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-Art. 18a12
+5
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
+cessazione del rapporto di lavoro. Se entro questo periodo viene costituito un nuovo
+rapporto di previdenza, la competenza spetta al nuovo istituto di previdenza.
+Art. 18a13
 
 Mantenimento della protezione previdenziale in caso di congedo non
 pagato
@@ -418,7 +352,7 @@ pagato
 Durante un congedo non pagato o parzialmente pagato, la persona assicurata può
 mantenere in tutto o in parte la copertura assicurativa avuta finora tenendo conto
 dell’articolo 29 e conformemente alle disposizioni del diritto del lavoro.
-Art. 18b13
+Art. 18b14
 
 Mantenimento della previdenza per la vecchiaia dopo il compimento
 del 65° anno di età
@@ -427,7 +361,7 @@ Se il rapporto di lavoro continua dopo il compimento del 65° anno di età, la p
 rapporto di lavoro, ma al massimo fino al compimento dei 70 anni. Su richiesta della
 persona assicurata è possibile rinunciare al mantenimento della previdenza per la
 vecchiaia.
-Art. 18c14
+Art. 18c15
 
 Mantenimento della previdenza in caso di riduzione dello stipendio
 annuo determinante
@@ -449,36 +383,37 @@ Stipendio annuo determinante
 1 Il datore di lavoro stabilisce lo stipendio annuo delle persone assicurate determi-
 
 nante per l’assicurazione e lo comunica a PUBLICA.
-2 I criteri decisivi per stabilire lo stipendio annuo determinante sono definiti dal
-
-datore di lavoro secondo principi uniformi per ogni categoria di persone assicurate e
-nell’osservanza delle disposizioni della LPP e delle sue disposizioni di esecuzione.
-
-12
 
 13
 
 14
 
-Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+15
+
+6
+
+Introdotto dal n. I delle Dec. dell’OP PF del 31 mar. e 10 mag. 2011, approvate dal
+Consiglio dei PF il 6 e 7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+Introdotto dal n. I delle Dec. dell’OP PF del 31 mar. e 10 mag. 2011, approvate dal
+Consiglio dei PF il 6 e 7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+Introdotto dal n. I delle Dec. dell’OP PF del 31 mar. e 10 mag. 2011, approvate dal
+Consiglio dei PF il 6 e 7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
 
-7
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+2 I criteri decisivi per stabilire lo stipendio annuo determinante sono definiti dal
 
+datore di lavoro secondo principi uniformi per ogni categoria di persone assicurate e
+nell’osservanza delle disposizioni della LPP e delle sue disposizioni di esecuzione.
 3 Lo stipendio annuo determinante non può superare il reddito soggetto ai contributi
 
-AVS della persona assicurata. Sono fatti salvi gli articoli 18a e 18c.15
+AVS della persona assicurata. Sono fatti salvi gli articoli 18a e 18c.16
 4 Il datore di lavoro può stabilire anticipatamente lo stipendio annuo determinante
 
 sulla base degli ultimi stipendi annui conosciuti. In questo caso devono essere prese
@@ -505,27 +440,21 @@ dell’importo di coordinamento.
 
 determinante, ma al massimo all’importo limite inferiore di cui all’articolo 8 capoverso 1 LPP.
 3 Nel caso delle persone assicurate parzialmente invalide per il calcolo del guadagno
-assicurato si applica per analogia l’articolo 21.16
+assicurato si applica per analogia l’articolo 21.17
 4 Il guadagno assicurato garantito immediatamente prima della riduzione funge da
 
-base di calcolo per il mantenimento del livello massimo di guadagno assicurato.17
-Art. 2118
+base di calcolo per il mantenimento del livello massimo di guadagno assicurato.18
+Art. 2119
 
 Occupazione a tempo parziale
 
 Nel caso delle persone assicurate occupate a tempo parziale lo stipendio annuo
-determinante corrisponde allo stipendio che sarebbe realizzato in caso di occupazione al 100 per cento. Il guadagno assicurato corrisponde allo stipendio annuo
-determinante diminuito dell’importo di coordinamento e convertito nel grado di
-occupazione determinante per l’assicurazione.
+determinante corrisponde allo stipendio che sarebbe realizzato in caso di occupa16
 
-15
-
-16
 17
-
 18
 
-8
+19
 
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
@@ -538,12 +467,16 @@ Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lu
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-Art. 22
+7
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
+zione al 100 per cento. Il guadagno assicurato corrisponde allo stipendio annuo
+determinante diminuito dell’importo di coordinamento e convertito nel grado di
+occupazione determinante per l’assicurazione.
+Art. 22
 
 Guadagno non assicurabile
 
@@ -572,6 +505,8 @@ contributi di risparmio di cui al capoverso 2 costituisce i rispettivi accrediti
 a.
 
 b.
+
+8
 
 piano standard per le persone impiegate fino al livello di funzione 9 e per le
 persone con compenso forfettario:
@@ -630,12 +565,19 @@ della persona impiegata del datore di lavoro (%) vecchiaia ( )
 29,10
 36,60
 
-9
-
 172.220.142.1
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+Graduazione delle età
+(classe di contributo)
+
 c.
 
-Consiglio federale e Amministrazione federale
+Contributo di risparmio Contributo di risparmio Totale degli accrediti di
+della persona impiegata del datore di lavoro (%) vecchiaia ( )
+(%)
 
 piano per i quadri 2 per le persone impiegate a partire dal livello di funzione 13:
 Graduazione delle età
@@ -663,7 +605,7 @@ della persona impiegata del datore di lavoro (%) vecchiaia (%)
 16,10
 19,55
 32,00
-39,55.19
+39,55.20
 
 3 L’età per determinare i contributi di risparmio e quindi gli accrediti di vecchiaia
 
@@ -696,18 +638,27 @@ Contributo volontario di risparmio (%) Contributo volontario di risparmio (%)
 3,00
 
 4,00
-6,00.20
+6,00.21
 
 2bis Gli assicurati nel piano per i quadri 1 possono optare tra i seguenti piani di
 previdenza complementari:
-
-19
 
 20
 
 21
 
-10
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
+dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018
+2465).
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
+dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018
+2465).
+
+9
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 Graduazione delle età
 (classe di contributo)
@@ -722,21 +673,7 @@ Contributo volontario di risparmio (%) Contributo volontario di risparmio (%)
 3,00
 
 4,00
-5,00.21
-
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
-dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018
-2465).
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
-dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018
-2465).
-Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF
-il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2465).
-
-172.220.142.1
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+5,00.22
 
 3 Gli assicurati nel piano per i quadri 2 possono optare tra i seguenti piani di previ-
 
@@ -754,11 +691,11 @@ Contributo volontario di risparmio (%) Contributo volontario di risparmio (%)
 2,00
 
 1,50
-3,50.22
+3,50.23
 
 4 Il datore di lavoro comunica a PUBLICA, se e quale piano di previdenza complementare ha scelto la persona assicurata, la modifica della sua entità o la rinuncia
-completa. La mutazione ha di volta in volta effetto dal primo giorno del mese successivo alla comunicazione.23
-5 ...24
+completa. La mutazione ha di volta in volta effetto dal primo giorno del mese successivo alla comunicazione.24
+5 ...25
 6 Il guadagno assicurato della persona assicurata costituisce la base di calcolo per
 
 determinare il contributo volontario di risparmio.
@@ -770,7 +707,7 @@ seguito a divorzio (art. 99 cpv. 2 primo periodo) riducono in misura proporziona
 conto del piano complementare (conto del PC). Per la gestione del conto del PC si
 applicano le stesse regole come per la gestione dell’avere di vecchiaia (art. 36). Il
 tasso di interesse per i contributi volontari di risparmio rispettivamente per il conto
-del PC è stabilito nell’allegato 1.25
+del PC è stabilito nell’allegato 1.26
 Art. 26
 
 Premio di rischio
@@ -779,19 +716,18 @@ Premio di rischio
 
 rischio, calcolato in percento del guadagno assicurato. La percentuale è uguale per
 tutte le età.
-2 Il premio di rischio è pagato dalla persona assicurata e dal datore di lavoro. La
-
-quota della persona assicurata al premio di rischio ammonta, indipendentemente dal
-piano in cui è assicurata, allo 0,55 per cento del guadagno assicurato. Il premio di
-rischio pagato dal datore di lavoro ammonta almeno allo 0,55 per cento.26
 
 22
-
 23
+
 24
 25
 26
 
+10
+
+Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF
+il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2465).
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
 dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018
 2465).
@@ -801,16 +737,18 @@ Abrogato dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 
 2013, con effetto dal 1° gen. 2013 (RU 2013 993).
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
-dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018
-2465).
 
-11
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
-Art. 27
 
-Consiglio federale e Amministrazione federale
+2 Il premio di rischio è pagato dalla persona assicurata e dal datore di lavoro. La
+
+quota della persona assicurata al premio di rischio ammonta, indipendentemente dal
+piano in cui è assicurata, allo 0,55 per cento del guadagno assicurato. Il premio di
+rischio pagato dal datore di lavoro ammonta almeno allo 0,55 per cento.27
+Art. 27
 
 Pagamento dei contributi di risparmio e del premio di rischio
 
@@ -852,7 +790,7 @@ Art. 28
 Obbligo di pagare i contributi e i premi in caso di entrata o uscita nel
 corso del mese, di congedo non pagato, di mantenimento della
 previdenza in caso di riduzione dello stipendio annuo determinante e
-di decesso27
+di decesso28
 
 1È
 
@@ -864,31 +802,30 @@ assicurata avviene il 15 del mese o dopo, i contributi sono dovuti a contare dal
 2 Non è dovuto alcun contributo per il mese corrente se la persona assicurata esce
 
 (ultimo giorno del rapporto di lavoro) prima del 15 del mese. Se l’uscita della persona assicurata avviene il 15 del mese o dopo, è dovuto l’intero contributo mensile.
-3 La normativa ai sensi dei capoversi 1 e 2 si applica per analogia in caso di congedo
-
-non pagato (art. 29) e di mantenimento della previdenza in caso di riduzione dello
-stipendio annuo determinante (art. 29a).28
-4 In caso di decesso della persona assicurata è dovuto il contributo per tutto il mese.
-
 27
 
 28
 
-12
-
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
+dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018
+2465).
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-Art. 29
+11
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
+3 La normativa ai sensi dei capoversi 1 e 2 si applica per analogia in caso di congedo
+
+non pagato (art. 29) e di mantenimento della previdenza in caso di riduzione dello
+stipendio annuo determinante (art. 29a).29
+4 In caso di decesso della persona assicurata è dovuto il contributo per tutto il mese.
+
+Art. 29
 
 Congedo
 
@@ -900,7 +837,7 @@ rimane immutata almeno per un mese.
 congedo, pagando oltre ai propri contributi di risparmio e al premio di rischio, anche
 la parte di contributi di risparmio e premio di rischio a carico del datore di lavoro. Se
 mantiene l’assicurazione solo per i rischi di decesso e di invalidità, l’avere di vecchiaia e il conto del PC sono rimunerati fino alla fine del congedo (vedi allegato 1).
-Art. 29a29
+Art. 29a30
 
 Contributi di risparmio e premio di rischio per il mantenimento della
 previdenza in caso di riduzione dello stipendio annuo determinante
@@ -920,43 +857,41 @@ Prestazioni di uscita apportate
 Le prestazioni di uscita di altri istituti di previdenza e gli averi di istituti di libero
 passaggio devono essere trasferiti in caso di ammissione a PUBLICA. Essi sono
 integralmente accreditati all’avere di vecchiaia della persona assicurata.
-Art. 3130
+
+29
+
+30
+
+12
+
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
+Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+172.220.142.1
+
+Art. 3131
 Art. 32
 
-Riscatto – disposizioni generali31
+Riscatto – disposizioni generali32
 
 1 Fatto salvo il capoverso 4, il riscatto delle prestazioni regolamentari è possibile
 
 entro i limiti stabiliti dalla LPP, conformemente all’allegato 3. Fatto salvo l’articolo 32b capoverso 2, sono determinanti l’età e il guadagno assicurato al momento
 del riscatto. Per le persone assicurate il cui stipendio annuo determinante è stabilito
-
-29
-
-30
-31
-
-Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-Abrogato dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il
-7 dic. 2016 e dal CF il 10 mag. 2017, con effetto il 1° gen. 2017 (RU 2017 3291).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-
-13
-
-172.220.142.1
-
-Consiglio federale e Amministrazione federale
-
 in base all’articolo 19 capoverso 4 è determinante il guadagno assicurato medio
-mensile moltiplicato per 12, calcolato al massimo sugli ultimi 12 mesi.32
-2 …33
+mensile moltiplicato per 12, calcolato al massimo sugli ultimi 12 mesi.33
+2 …34
 3 I beneficiari di prestazioni di vecchiaia possono riscattare le prestazioni regola-
 
 mentari soltanto nella misura in cui queste superano la protezione previdenziale
-esistente prima dell’insorgere dell’evento di previdenza vecchiaia.34
+esistente prima dell’insorgere dell’evento di previdenza vecchiaia.35
 4 I riscatti effettuati dopo l’insorgere dell’incapacità al lavoro che ha determinato
 
 l’invalidità sono rimborsati (art. 57 cpv. 3).
@@ -966,7 +901,7 @@ zioni, i riscatti possono essere effettuati soltanto dopo il rimborso di tali pr
 anticipati. Se l’importo anticipato non può essere rimborsato conformemente all’articolo 93 capoverso 2 lettera a, i riscatti possono essere effettuati nella misura in cui,
 unitamente ai prelievi anticipati, non superino le prestazioni massime ai sensi del
 presente regolamento.
-Art. 32a35
+Art. 32a36
 
 Riscatto mediante conferimento unico fino al compimento del 65°
 anno di età
@@ -974,18 +909,8 @@ anno di età
 Nel quadro dell’articolo 32 la persona assicurata può liberamente stabilire, entro 90
 giorni dall’ammissione nell’assicurazione, l’entità del primo riscatto. Trascorso
 questo termine l’importo minimo del riscatto ammonta a 5000 franchi. Se la somma
-residua possibile di riscatto è inferiore a 5000 franchi l’intero importo deve essere
-pagato in un solo versamento.
-Art. 32b36
 
-Riscatto mediante conferimento unico dopo il compimento del 65°
-anno di età
-
-1 Un riscatto dopo il compimento del 65° anno di età entro i limiti dell’articolo 32 è
-
-consentito, se la persona assicurata:
-a.
-
+31
 32
 
 33
@@ -996,11 +921,11 @@ a.
 
 36
 
-14
-
-non ha effettuato il riscatto massimo possibile fino al compimento del
-65° anno di età; e
-
+Abrogato dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il
+7 dic. 2016 e dal CF il 10 mag. 2017, con effetto il 1° gen. 2017 (RU 2017 3291).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
@@ -1013,16 +938,29 @@ dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 
 Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
 Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-b.
+13
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
+residua possibile di riscatto è inferiore a 5000 franchi l’intero importo deve essere
+pagato in un solo versamento.
+Art. 32b37
+
+Riscatto mediante conferimento unico dopo il compimento del 65°
+anno di età
+
+1 Un riscatto dopo il compimento del 65° anno di età entro i limiti dell’articolo 32 è
+
+consentito, se la persona assicurata:
+a.
+
+non ha effettuato il riscatto massimo possibile fino al compimento del
+65° anno di età; e
+
+b.
 
 ha mantenuto la previdenza per la vecchiaia ai sensi dell’articolo 18b dal
 compimento del 65° anno di età.
@@ -1042,7 +980,7 @@ c.
 
 l’avere di vecchiaia disponibile al momento del riscatto.
 
-Art. 32c37
+Art. 32c38
 Art. 33
 
 Aumento della rendita di vecchiaia in caso di pensionamento prima
@@ -1064,6 +1002,25 @@ unico pagamento diretto.
 
 a PUBLICA dopo il pensionamento della persona assicurata, esso viene rimborsato.
 
+37
+
+38
+
+14
+
+Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
+Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
+Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2091). Abrogato dal n.
+I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF il 13/14 dic.
+2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2465).
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+172.220.142.1
+
 Capitolo 5: Misure di risanamento
 Art. 34
 
@@ -1076,20 +1033,6 @@ legali.
 2 L’organo paritetico può prelevare dal datore di lavoro, dagli assicurati e, entro i
 
 limiti dell’articolo 65d capoverso 3 lettera b LPP, dai beneficiari di rendite un contributo di risanamento limitato, sempreché altre misure non consentano di raggiungere l’obiettivo. Il contributo del datore di lavoro deve essere almeno pari alla somma dei contributi degli assicurati.
-
-37
-
-Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2091). Abrogato dal n.
-I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF il 13/14 dic.
-2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2465).
-
-15
-
-172.220.142.1
-
-Consiglio federale e Amministrazione federale
-
 3 Il contributo di risanamento può essere prelevato soltanto con il consenso del
 
 datore di lavoro nella misura in cui serve a finanziare prestazioni sovraobbligatorie.
@@ -1140,6 +1083,12 @@ Pagamento dei contributi di risanamento
 persone assicurate sono dovuti per intero dal datore di lavoro.
 2 La deduzione della quota di contributo è effettuata:
 
+15
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
 a.
 
 mensilmente dallo stipendio delle persone assicurate;
@@ -1158,24 +1107,18 @@ Avere di vecchiaia
 2 L’avere di vecchiaia è composto:
 
 a.
-16
 
 dagli accrediti di vecchiaia ai sensi dell’articolo 24;
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
 b.
-
-172.220.142.1
 
 dalle prestazioni di uscita apportate ai sensi dell’articolo 30;
 
-c.38 dagli importi che sono stati accreditati ai sensi dell’articolo 99 capoverso 1
+c.39 dagli importi che sono stati accreditati ai sensi dell’articolo 99 capoverso 1
 in seguito a divorzio;
-d.39 dai riscatti ai sensi degli articoli 32a e 32b;
-dbis.40 ...
-dter.41 dai riacquisti dopo un divorzio, ai sensi dell’articolo 99 capoverso 2 terzo
+d.40 dai riscatti ai sensi degli articoli 32a e 32b;
+dbis.41 ...
+dter.42 dai riacquisti dopo un divorzio, ai sensi dell’articolo 99 capoverso 2 terzo
 periodo;
 e.
 
@@ -1201,25 +1144,16 @@ i prelievi anticipati nel quadro della promozione della proprietà d’abitazion
 o provenienti dal ricavo della realizzazione di pegni su averi di previdenza
 (art. 91);
 
-b.42 la quota di prestazione di uscita trasferita a favore del coniuge avente diritto
+b.43 la quota di prestazione di uscita trasferita a favore del coniuge avente diritto
 in seguito a divorzio (art. 99 cpv. 2 primo periodo );
-c.43 ...
-4 Per l’anno in corso gli accrediti di vecchiaia sono conteggiati senza interesse
-
-nell’avere di vecchiaia.
-5 L’interesse ai sensi dell’allegato 1 è calcolato in funzione dello stato dell’avere di
-
-vecchiaia alla fine dell’anno precedente e accreditato all’avere di vecchiaia alla fine
-dell’anno civile in corso.
-
-38
 39
-
 40
 
 41
+
 42
-43
+
+16
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
@@ -1232,19 +1166,20 @@ I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF il 13
 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2465).
 Introdotta dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF
 il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
-dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-Introdotta dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2091). Abrogata dal n.
-I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF il 13/14 dic.
-2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2465).
 
-17
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+c.44 ...
+4 Per l’anno in corso gli accrediti di vecchiaia sono conteggiati senza interesse
 
+nell’avere di vecchiaia.
+5 L’interesse ai sensi dell’allegato 1 è calcolato in funzione dello stato dell’avere di
+
+vecchiaia alla fine dell’anno precedente e accreditato all’avere di vecchiaia alla fine
+dell’anno civile in corso.
 6 Le prestazioni di uscita apportate e i riscatti sono rimunerati pro rata temporis per
 
 l’anno in corso (allegato 1). I pagamenti di cui al capoverso 3 sono rimunerati pro
@@ -1277,7 +1212,29 @@ ancora compiuto il 70° anno di età, la persona assicurata può esigere al post
 rendita di vecchiaia il trasferimento della prestazione di uscita all’istituto di previdenza del nuovo datore di lavoro. Se non ha ancora compiuto il 65° anno di età ed è
 annunciata all’assicurazione contro la disoccupazione o inizia un’attività lucrativa
 indipendente, può esigere al posto della rendita di vecchiaia il trasferimento della
-prestazione di uscita a un istituto di libero passaggio (art. 84).44
+prestazione di uscita a un istituto di libero passaggio (art. 84).45
+
+43
+44
+
+45
+
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
+dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
+Introdotta dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
+Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2091). Abrogata dal n.
+I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF il 13/14 dic.
+2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2465).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+
+17
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
 4 La persona assicurata deve chiedere per scritto a PUBLICA il trasferimento della
 
 prestazione di uscita al più tardi 30 giorni prima della fine del rapporto di lavoro. Se
@@ -1292,35 +1249,20 @@ Pensionamento parziale
 
 persona assicurata ha diritto a una prestazione parziale di vecchiaia corrispondente
 alla riduzione del grado di occupazione. Il grado di pensionamento parziale corrisponde alla riduzione del grado di occupazione.
-
-44
-
-18
-
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-172.220.142.1
-
 2 Dopo il compimento del 60° anno di età la persona assicurata può chiedere a una o
 
-più riprese una prestazione parziale di vecchiaia.45
+più riprese una prestazione parziale di vecchiaia.46
 3 In caso di pensionamento parziale, l’avere di vecchiaia nonché un eventuale avere
-
 su un conto del piano complementare (art. 25) sono convertiti proporzionalmente
 secondo l’articolo 39 in una prestazione parziale di vecchiaia. Le quote residue
 dell’avere di vecchiaia e dell’avere sul conto del piano complementare continuano
 ad essere gestite. Il guadagno assicurato residuo è calcolato conformemente alle
-disposizioni sull’occupazione a tempo parziale (art. 21).46
+disposizioni sull’occupazione a tempo parziale (art. 21).47
 4 L’articolo 37 capoversi 3 e 4 si applica per analogia se alla fine del rapporto di
 
 lavoro la persona assicurata ha diritto a una rendita parziale di vecchiaia e non ha
 ancora compiuto il 70° anno di età. È fatto salvo il mantenimento della previdenza di
-cui all’articolo 18c.47
+cui all’articolo 18c.48
 Art. 39
 
 Rendita di vecchiaia
@@ -1329,29 +1271,18 @@ Rendita di vecchiaia
 2 L’importo della rendita annuale di vecchiaia è stabilito in funzione dell’avere di
 
 vecchiaia esistente al momento del pensionamento ai sensi dell’articolo 36, aumentato di un eventuale avere proveniente dal conto del PC (art. 25) e moltiplicato per il
-tasso di conversione determinante per l’età di pensionamento al momento del pensionamento secondo l’allegato 4; in caso di divorzio è fatto salvo l’articolo 99 capoversi 4 e 5.48
+tasso di conversione determinante per l’età di pensionamento al momento del pensionamento secondo l’allegato 4; in caso di divorzio è fatto salvo l’articolo 99 capoversi 4 e 5.49
 3 Il tasso di conversione è stabilito con precisione mensile.
-
-Art. 40
-
-Prelievo di capitale
-
-1 All’atto del pensionamento, la persona assicurata può prelevare, sotto forma di
-
-liquidazione in capitale unica, fino al 50 per cento della somma dell’avere di vecchiaia secondo l’articolo 36 nonché della somma di un eventuale avere derivante dal
-conto del PC (art. 25). Se la comunicazione del prelievo di capitale è effettuata meno
-di tre mesi prima del pensionamento, i costi amministrativi sono fatturati alla persona assicurata conformemente al regolamento delle spese. La liquidazione in capitale
-è versata ad avvenuto pagamento dei costi amministrativi.
-2 Se al momento del pensionamento la persona assicurata desidera prelevare, sotto
-
-forma di liquidazione in capitale unica, più del 50 per cento di cui al capoverso 1, la
-45
 
 46
 
 47
 
 48
+
+49
+
+18
 
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
@@ -1365,19 +1296,31 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 
-19
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+Art. 40
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+Prelievo di capitale
 
+1 All’atto del pensionamento, la persona assicurata può prelevare, sotto forma di
+
+liquidazione in capitale unica, fino al 50 per cento della somma dell’avere di vecchiaia secondo l’articolo 36 nonché della somma di un eventuale avere derivante dal
+conto del PC (art. 25). Se la comunicazione del prelievo di capitale è effettuata meno
+di tre mesi prima del pensionamento, i costi amministrativi sono fatturati alla persona assicurata conformemente al regolamento delle spese. La liquidazione in capitale
+è versata ad avvenuto pagamento dei costi amministrativi.
+2 Se al momento del pensionamento la persona assicurata desidera prelevare, sotto
+
+forma di liquidazione in capitale unica, più del 50 per cento di cui al capoverso 1, la
 comunicazione di tale prelievo di capitale deve pervenire per scritto a PUBLICA al
 più tardi un anno prima del pensionamento. L’importo massimo possibile della
 liquidazione in capitale è pari al 100 per cento dell’avere esistente secondo il capoverso 1 al momento del pensionamento. La comunicazione del prelievo di capitale
-può essere revocata fino a un anno prima del pensionamento.49
+può essere revocata fino a un anno prima del pensionamento.50
 2bis Se il rapporto di lavoro di una persona assicurata che può percepire una liquidazione in capitale è sciolto dal datore di lavoro, senza che questa ne abbia colpa, la
 stessa può comunicare il prelievo di capitale o l’unica modifica di un prelievo di
-capitale già comunicato fino al pensionamento. Per il pagamento dei costi amministrativi si applica per analogia il capoverso 1.50
+capitale già comunicato fino al pensionamento. Per il pagamento dei costi amministrativi si applica per analogia il capoverso 1.51
 3 Nel caso degli assicurati coniugati il prelievo di una liquidazione unica in capitale
 
 presuppone il consenso scritto del coniuge, con firma autenticata. Invece di fare
@@ -1391,7 +1334,7 @@ ottenuta.
 
 cessivi le prestazioni che ne risultano non possono essere ritirate dalla previdenza
 sotto forma di capitale. Sono esclusi da questa limitazione i riacquisti in caso di
-divorzio secondo l’articolo 22d LFLP.51
+divorzio secondo l’articolo 22d LFLP.52
 Art. 41
 
 Diritto alla rendita per figli del beneficiario di una rendita di
@@ -1400,17 +1343,9 @@ vecchiaia
 1 I beneficiari di rendite di vecchiaia hanno diritto a una rendita per ogni figlio che
 
 avrebbe diritto a una rendita per orfani nel caso del loro decesso.
-2 Per i figli in formazione dopo il compimento del 18° anno di età deve essere for-
-
-nita spontaneamente ogni anno la prova della formazione. In assenza di questa prova
-il versamento della rendita per figli del beneficiario di una rendita di vecchiaia è
-sospeso.
-
-49
 50
 51
-
-20
+52
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
@@ -1420,12 +1355,18 @@ Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata d
 dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018
 2465).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-Art. 4252
+19
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
+2 Per i figli in formazione dopo il compimento del 18° anno di età deve essere for-
+
+nita spontaneamente ogni anno la prova della formazione. In assenza di questa prova
+il versamento della rendita per figli del beneficiario di una rendita di vecchiaia è
+sospeso.
+Art. 4253
 
 Entità della rendita per figli del beneficiario di una rendita
 di vecchiaia
@@ -1468,7 +1409,9 @@ verificò il decesso (art. 18 lett. d LPP).
 
 ogni caso versato come liquidazione unica in capitale secondo l’ordine seguente:
 
-52
+53
+
+20
 
 a.
 
@@ -1488,6 +1431,12 @@ d.
 
 ai figli che non hanno diritto alla rendita per orfani;
 
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
+dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
 e.
 
 ai genitori;
@@ -1500,14 +1449,7 @@ g.
 
 agli eredi legittimi, esclusi gli enti pubblici.
 
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
-dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-
-21
-
 172.220.142.1
-
-Consiglio federale e Amministrazione federale
 
 3 La liquidazione unica in capitale spetta in parti uguali a più aventi diritto dello
 
@@ -1551,19 +1493,29 @@ a.
 
 il matrimonio è durato almeno dieci anni; e
 
-b.53
-
-in seguito a divorzio gli è stata assegnata una rendita ai sensi dell’articolo
+b.54 in seguito a divorzio gli è stata assegnata una rendita ai sensi dell’articolo
 124e capoverso 1 oppure 126 capoverso 1 CC.
-
 5bis Il diritto del coniuge divorziato di cui al capoverso 5 sussiste fintantoché sarebbe
-dovuta la rendita assegnata in seguito a divorzio.54
+dovuta la rendita assegnata in seguito a divorzio.55
 6 L’entità della rendita per coniugi per il coniuge divorziato è retta dall’articolo 46
 
 capoverso 3.
 7 Il coniuge divorziato non ha diritto a una liquidazione unica di cui al capoverso 2.
 
+54
+55
+
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
+dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
+Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF
+il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
+
+21
+
+172.220.142.1
 Art. 45
+
+Consiglio federale e Amministrazione federale
 
 Diritto alla rendita per conviventi
 
@@ -1572,21 +1524,6 @@ Diritto alla rendita per conviventi
 di invalidità, il convivente superstite ha diritto a una corrispondente rendita se non
 percepisce nessuna rendita per coniugi o nessuna rendita corrente per conviventi da
 un istituto del secondo pilastro in virtù di un altro caso di previdenza e se:
-53
-54
-
-22
-
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
-dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF
-il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-172.220.142.1
-
 a.
 
 ha compiuto il 40° anno di età e ha ininterrottamente convissuto con la persona assicurata almeno negli ultimi cinque anni prima del decesso; oppure
@@ -1642,9 +1579,16 @@ ulteriori documenti come sentenze di divorzio o decisioni in materia di rendita.
 
 a.
 
+22
+
 in caso di matrimonio, di inizio di una convivenza ai sensi del presente articolo o di decesso del convivente superstite;
 
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
 b.
+
+172.220.142.1
 
 se il convivente superstite ha diritto a una rendita per coniugi in seguito al
 decesso del suo coniuge divorziato.
@@ -1652,13 +1596,7 @@ decesso del suo coniuge divorziato.
 8 Se l’accertamento delle condizioni al diritto suscita dubbi, segnatamente se vengo-
 
 no fatti valere simultaneamente diritti in virtù dell’articolo 49 (capitale garantito in
-caso di decesso), PUBLICA può erogare le prestazioni soltanto quando gli accerta23
-
-172.220.142.1
-
-Consiglio federale e Amministrazione federale
-
-menti sono ultimati. Non è dovuto un interesse per l’erogazione posticipata delle
+caso di decesso), PUBLICA può erogare le prestazioni soltanto quando gli accertamenti sono ultimati. Non è dovuto un interesse per l’erogazione posticipata delle
 prestazioni.
 Art. 46
 
@@ -1693,7 +1631,7 @@ della rendita per coniugi ai sensi della LPP (prestazione minima LPP).
 
 dell’AVS, supera l’importo delle pretese derivanti dalla sentenza di divorzio. Le
 rendite per superstiti dell’AVS sono conteggiate soltanto nella misura in cui queste
-superano un proprio diritto a una rendita di invalidità dell’AI o una rendita di vecchiaia dell’AVS.55
+superano un proprio diritto a una rendita di invalidità dell’AI o una rendita di vecchiaia dell’AVS.56
 Art. 47
 
 Diritto alla rendita per orfani
@@ -1705,15 +1643,22 @@ invalidità defunto hanno diritto a una rendita per orfani.
 
 diritto dell’assicurato defunto allo stipendio, al godimento ulteriore dello stipendio,
 alla rendita di vecchiaia o di invalidità.
+
+56
+
+Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
+dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
+
+23
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
 3 Il diritto alla rendita per orfani si estingue quando l’orfano muore o compie il
 
 18° anno di età. Esso sussiste tuttavia, ma al massimo sino al compimento del
 25° anno di età, fintanto che l’orfano:
-
-55
-
-24
-
 a.
 
 è a tirocinio o agli studi;
@@ -1721,14 +1666,6 @@ a.
 b.
 
 è incapace di guadagnare perché invalido per almeno il 70 per cento.
-
-Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
-dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-172.220.142.1
 
 4 Per i figli in formazione dopo il compimento del 18° anno di età deve essere forni-
 
@@ -1748,7 +1685,7 @@ a.
 al decesso di una persona assicurata che non ha ancora compiuto i 65 anni di
 età: a un sesto della rendita di invalidità assicurata;
 
-b.56 al decesso di un beneficiario di una rendita di vecchiaia o di invalidità: a un
+b.57 al decesso di un beneficiario di una rendita di vecchiaia o di invalidità: a un
 sesto della rendita di vecchiaia corrente o della rendita di invalidità assicurata; in caso di divorzio è fatto salvo l’articolo 99 capoverso 6 secondo periodo;
 c.
 
@@ -1770,36 +1707,34 @@ a.
 le persone fisiche che erano assistite in misura considerevole dalla persona
 assicurata;
 
-b.57 la persona che ha ininterrottamente convissuto con la persona assicurata
+b.58 la persona che ha ininterrottamente convissuto con la persona assicurata
 negli ultimi cinque anni prima del decesso o che deve provvedere al mantenimento di uno o più figli comuni, sempreché adempia le condizioni del
 diritto di cui all’articolo 45 capoversi 2 e 3;
 c.
+57
+58
+
+24
 
 i figli della persona assicurata;
-
-d.
-
-i genitori.
-
-2 Non sono aventi diritto le persone ai sensi del capoverso 1 lettere a e b che perce-
-
-piscono una rendita per coniugi o conviventi da un altro istituto di previdenza.
-
-56
-57
-
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
 
-25
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+d.
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+i genitori.
 
+2 Non sono aventi diritto le persone ai sensi del capoverso 1 lettere a e b che perce-
+
+piscono una rendita per coniugi o conviventi da un altro istituto di previdenza.
 3 Il capitale garantito in caso di decesso spetta in parti uguali a più aventi diritto
 
 dello stesso gruppo di beneficiari.
@@ -1821,7 +1756,7 @@ Art. 51
 
 Invalidità
 
-1 ...58
+1 ...59
 2 Ha diritto alle prestazioni di invalidità la persona assicurata che:
 
 a.
@@ -1847,24 +1782,22 @@ cento (art. 23 lett. c LPP).
 da un danno alla salute fisica, mentale o psichica, di compiere un lavoro ragionevolmente esigibile nella professione o nel campo di attività abituale. In caso di
 incapacità al lavoro di lunga durata possono essere prese in considerazione anche le
 mansioni esigibili in un’altra professione o campo di attività (art. 6 LPGA).
-4 In caso di pensionamento prima del compimento del 65° anno di età il diritto alla
-
-rendita di invalidità è dato unicamente se l’incapacità al lavoro che ha portato
-all’invalidità è insorta prima del pensionamento.
-
-58
-
-26
+59
 
 Abrogato dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar.
 2013, con effetto dal 1° gen. 2013 (RU 2013 993).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-Art. 5259
+25
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
+4 In caso di pensionamento prima del compimento del 65° anno di età il diritto alla
+
+rendita di invalidità è dato unicamente se l’incapacità al lavoro che ha portato
+all’invalidità è insorta prima del pensionamento.
+Art. 5260
 
 Nascita del diritto e inizio del pagamento
 
@@ -1876,7 +1809,7 @@ le pertinenti disposizioni della LAI (art. 26 cpv. 1 LPP).
 pagamento delle prestazioni di invalidità presuppone una decisione dell’AI
 passata in giudicato. Esso inizia alla cessazione del diritto della persona invalida alla
 continuazione del versamento dello stipendio da parte del datore di lavoro.
-Art. 52a60
+Art. 52a61
 
 Estinzione del diritto
 
@@ -1889,7 +1822,7 @@ b.
 
 nella misura in cui egli recupera la capacità al guadagno, fatto salvo l’articolo 52b capoversi 1 e 2.
 
-Art. 52b61
+Art. 52b62
 
 Diritto in caso di riduzione o soppressione della rendita AI
 
@@ -1916,10 +1849,11 @@ rendita (art. 26a cpv. 3 LPP).
 
 lettera a delle disposizioni finali della modifica del 18 marzo 2011 della LAI, il
 diritto alle prestazioni di invalidità si riduce o estingue nel momento in cui il beneficiario della rendita non percepisce alcuna rendita dell’AI o tale rendita è ridotta.
-
-59
 60
 61
+62
+
+26
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
@@ -1928,12 +1862,12 @@ Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF i
 Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar.
 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 
-27
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+Art. 5363
 
 172.220.142.1
-Art. 5362
-
-Consiglio federale e Amministrazione federale
 
 Esenzione dal pagamento dei contributi di risparmio e del premio di
 rischio
@@ -1961,7 +1895,7 @@ nascita del diritto alla rendita di invalidità sono prese in considerazione.
 
 vecchiaia costituito secondo il capoverso 2 che diviene nuovamente attiva con
 l’estinzione del diritto alla rendita di invalidità; in caso di divorzio è fatto salvo
-l’articolo 99 capoverso 3 primo periodo.63
+l’articolo 99 capoverso 3 primo periodo.64
 Art. 55
 
 Trattamento dell’avere proveniente dal conto del PC (art. 25) in caso
@@ -1991,21 +1925,19 @@ Art. 56
 Entità del diritto a una rendita di invalidità
 
 La persona invalida ha diritto:
-
-62
 63
-
-28
+64
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+27
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 a.
 
@@ -2033,12 +1965,12 @@ Calcolo della rendita di invalidità
 
 1 L’intera rendita di invalidità è calcolata secondo il tasso di conversione applicabile
 
-all’età ordinaria di pensionamento AVS (allegato 4). Fatto salvo l’articolo 99 capoverso 3 in caso di divorzio, sono computati come avere di vecchiaia:64
+all’età ordinaria di pensionamento AVS (allegato 4). Fatto salvo l’articolo 99 capoverso 3 in caso di divorzio, sono computati come avere di vecchiaia:65
 a.
 
 l’avere di vecchiaia secondo l’articolo 36 che la persona assicurata ha acquisito fino alla nascita del diritto alla prestazione di invalidità;
 
-b.65 la somma degli accrediti di vecchiaia secondo l’articolo 24 a contare dalla
+b.66 la somma degli accrediti di vecchiaia secondo l’articolo 24 a contare dalla
 nascita del diritto alla prestazione di invalidità fino al compimento del
 65° anno di età; è determinante ai fini dell’entità degli accrediti di vecchiaia
 il guadagno assicurato al momento dell’insorgere dell’incapacità al lavoro
@@ -2056,14 +1988,17 @@ la rimunerazione corrisponde alla differenza tra l’anno civile corrente e l’
 nascita della persona assicurata. Si applica l’articolo 36 capoversi 4 e 5.
 3 Nel calcolo dell’avere di vecchiaia secondo il capoverso 1 non sono presi in considerazione i riscatti effettuati e gli averi trasferiti da conti o polizze esistenti di libero
 passaggio dopo l’insorgere dell’incapacità al lavoro che ha portato all’invalidità.
-Tali riscatti e versamenti sono rimborsati.66
+Tali riscatti e versamenti sono rimborsati.67
 4 Se il diritto a una rendita di invalidità nasce nel corso di un congedo non pagato o
 
 di un congedo parzialmente pagato, l’ultimo guadagno assicurato prima dell’inizio
 del congedo è determinante per il calcolo della rendita di invalidità.
-64
+
 65
 66
+67
+
+28
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
@@ -2072,11 +2007,10 @@ Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata d
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il
 30 nov. 2018, in vigore il 1° gen. 2019 (RU 2018 4751).
 
-29
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
-
-Consiglio federale e Amministrazione federale
 
 5 Per il calcolo delle rendite per superstiti secondo gli articoli 46 capoverso 1 let-
 
@@ -2096,7 +2030,7 @@ che avrebbe diritto a una rendita per orfani nel caso del loro decesso.
 nita spontaneamente ogni anno la prova della formazione. In assenza di questa prova
 il versamento della rendita per figli del beneficiario di una rendita di invalidità è
 sospeso.
-Art. 5967
+Art. 5968
 
 Entità della rendita per figli del beneficiario di una rendita
 di invalidità
@@ -2126,22 +2060,20 @@ lavoro.
 4 La persona assicurata comunica a PUBLICA, al più tardi tre mesi prima della
 
 riscossione della rendita transitoria, secondo quali dei principi di calcolo seguenti
-intende finanziare la propria quota:68
-
-67
+intende finanziare la propria quota:69
 68
-
-30
+69
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+29
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 a.
 
@@ -2161,7 +2093,7 @@ con il riscatto della riduzione (allegato 5, tabella 2).
 4bis Se la comunicazione della persona assicurata perviene a PUBLICA meno di tre
 
 mesi prima della riscossione della rendita transitoria, i costi amministrativi sono
-fatturati alla persona assicurata conformemente al regolamento delle spese.69
+fatturati alla persona assicurata conformemente al regolamento delle spese.70
 5 In caso di decesso prima del raggiungimento dell’età AVS di un beneficiario della
 
 rendita che ha optato a favore del finanziamento secondo il capoverso 4 lettera b, le
@@ -2206,16 +2138,17 @@ rata non è più in grado di esercitare l’attività esercitata finora o un’a
 ragionevolmente esigibile e se in virtù della decisione dell’AI non ha diritto a una
 rendita.
 
-69
+70
+
+30
 
 Introdotto dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar.
 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 
-31
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
-
-Consiglio federale e Amministrazione federale
 
 3 È data invalidità professionale parziale se per motivi di salute una persona assicu-
 
@@ -2276,16 +2209,13 @@ Genere e entità delle prestazioni di invalidità professionale
 
 a.
 
-32
-
 una rendita di invalidità professionale;
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-b.
+31
 
 172.220.142.1
+b.
+
+Consiglio federale e Amministrazione federale
 
 una rendita AI di sostituzione.
 
@@ -2299,7 +2229,7 @@ di lavoro comunicano a PUBLICA il grado medio di occupazione.
 4 La rendita intera per figli complementare alla rendita di invalidità professionale
 
 corrisponde a un sesto della rendita intera di invalidità professionale; in caso di
-divorzio è fatto salvo l’articolo 99 capoverso 6 primo periodo.70
+divorzio è fatto salvo l’articolo 99 capoverso 6 primo periodo.71
 5 Il diritto alle prestazioni di invalidità professionale sussiste in misura pari al grado
 
 di invalidità professionale.
@@ -2331,17 +2261,20 @@ Sono fatte salve le disposizioni sulla liquidazione parziale.
 
 dei PF (art. 32f LPers) la procedura nonché i diritti delle persone assicurate e dei
 beneficiari di rendite sono retti dalle disposizioni legali e dal regolamento di liquidazione parziale.
-70
+
+71
+
+32
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 
-33
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
-172.220.142.1
 Art. 66
 
-Consiglio federale e Amministrazione federale
+172.220.142.1
 
 Erogazione delle prestazioni come liquidazione in capitale
 
@@ -2395,20 +2328,19 @@ Se PUBLICA è tenuta a fornire una prestazione anticipata perché l’istituto d
 perché l’avente diritto era assicurato da ultimo presso PUBLICA (art. 26 cpv. 4
 LPP), il diritto è limitato alle prestazioni minime LPP. Se risulta a posteriori che
 PUBLICA non era tenuta a fornire la prestazione, gli importi anticipati sono reclamati con interesse all’istituto di previdenza tenuto a fornire la prestazione.
+
+33
+
+172.220.142.1
 Art. 70
+
+Consiglio federale e Amministrazione federale
 
 Pagamento delle prestazioni
 
 1 Le prestazioni di PUBLICA sono versate sul conto bancario o postale designato
 
 dall’avente diritto. Tutti i versamenti sono effettuati esclusivamente su un unico
-34
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-172.220.142.1
-
 conto. I costi dovuti al versamento delle prestazioni su un conto estero possono
 essere addossati alla persona assicurata. Il versamento viene effettuato in ogni caso
 in franchi svizzeri.
@@ -2429,7 +2361,7 @@ fissata in maniera inesatta.
 2 Se ha fornito una prestazione di rendita troppo bassa, PUBLICA procede immedia-
 
 tamente al pagamento delle prestazioni arretrate in seguito alla rettifica senza interesse. Se PUBLICA è posta in mora, paga gli interessi di mora secondo l’allegato
-1.71
+1.72
 Art. 72
 
 Restituzione delle prestazioni ricevute indebitamente
@@ -2459,18 +2391,19 @@ di vita.
 
 spondente. Se questo non è rinviato interamente compilato a PUBLICA entro il
 termine impartito, il pagamento della rendita è sospeso senza altra comunicazione.
+72
 
-71
+34
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 
-35
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
-172.220.142.1
 Art. 75
 
-Consiglio federale e Amministrazione federale
+172.220.142.1
 
 Adeguamento all’evoluzione dei prezzi
 
@@ -2490,7 +2423,7 @@ dell’AI.
 
 zioni. La Commissione della Cassa disciplina i dettagli in un regolamento per i casi
 di rigore.
-Art. 7772
+Art. 7773
 
 Sovraindennizzo
 
@@ -2522,20 +2455,18 @@ prestazioni regolamentari, nei diritti della persona assicurata, dei suoi supers
 altri beneficiari ai sensi dell’articolo 49 nei confronti di terzi responsabili di detto
 evento.
 
-72
-
-36
+73
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
 dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018
 2465).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-Art. 79
+35
 
 172.220.142.1
+Art. 79
+
+Consiglio federale e Amministrazione federale
 
 Prestazioni volontarie nei casi di rigore
 
@@ -2590,11 +2521,12 @@ in quale forma ammessa (polizza di libero passaggio o conto di libero passaggio)
 intendono conservare la loro protezione previdenziale. La loro prestazione di uscita
 può essere trasferita al massimo a due istituti di libero passaggio.
 
-37
+36
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
-
-Consiglio federale e Amministrazione federale
 
 4 In assenza di comunicazione da parte della persona assicurata, PUBLICA trasferisce la prestazione di uscita alla fondazione dell’istituto collettore, al più presto
 dopo un termine di sei mesi e al più tardi dopo due anni.
@@ -2657,13 +2589,11 @@ inizia un’attività lucrativa indipendente.
 uscita presuppone il consenso scritto del coniuge, con firma autenticata. Invece di
 fare autenticare la firma, il coniuge può firmare personalmente presso PUBLICA la
 dichiarazione di consenso, prestando un documento ufficiale di identità.
-
-38
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+37
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 7 Sono fatte salve eventuali limitazioni legali di pagamento se negli ultimi tre anni
 
@@ -2672,7 +2602,7 @@ migliorare la propria protezione previdenziale.
 Art. 84
 
 Diritto in caso di cessazione intera o parziale del rapporto di lavoro
-dopo il compimento del 60° anno di età73
+dopo il compimento del 60° anno di età74
 
 1 Se, per motivi diversi dal decesso e dall’invalidità, il rapporto di lavoro di una
 
@@ -2683,7 +2613,7 @@ a.
 
 il trasferimento della prestazione di uscita all’istituto di previdenza del nuovo datore di lavoro;
 
-abis.74 il trasferimento della prestazione di uscita a un istituto di libero passaggio,
+abis.75 il trasferimento della prestazione di uscita a un istituto di libero passaggio,
 se è annunciata all’assicurazione contro la disoccupazione o inizia un’attività
 lucrativa indipendente; oppure
 b.
@@ -2695,8 +2625,8 @@ il prelievo delle prestazioni di vecchiaia.
 trasferimento della prestazione di uscita di cui al capoverso 1 lettera a solo se sono
 ammesse nell’assicurazione secondo il regolamento dell’istituto di previdenza del
 nuovo datore di lavoro e se mantengono la previdenza ai sensi dell’articolo 33b
-LPP.75
-Art. 84a76
+LPP.76
+Art. 84a77
 
 Diritto in caso di riduzione dello stipendio annuo determinante dopo
 il compimento del 60° anno di età
@@ -2705,13 +2635,15 @@ Se per motivi diversi dall’invalidità il suo stipendio annuo determinante si 
 dopo il compimento del 60° anno di età, la persona assicurata può optare, oltre alle
 possibilità di cui all’articolo 84, tra:
 
-73
-
 74
 
 75
 
 76
+
+77
+
+38
 
 a.
 
@@ -2734,12 +2666,12 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 Introdotto dall’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF
 il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
 
-39
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
-172.220.142.1
 Art. 85
 
-Consiglio federale e Amministrazione federale
+172.220.142.1
 
 Calcolo
 
@@ -2750,14 +2682,14 @@ alla prestazione di uscita secondo l’articolo 17 LFLP o all’avere di vecchia
 l’articolo 17 LFLP.
 2 Deduzione fatta dei prelievi anticipati per la proprietà d’abitazioni, del ricavo della
 realizzazione di pegni su averi di previdenza e dei pagamenti in seguito a divorzio,
-l’importo minimo ai sensi dell’articolo 17 LFLP si compone della somma:77
+l’importo minimo ai sensi dell’articolo 17 LFLP si compone della somma:78
 
 a.
 
 delle prestazioni di uscita portate con sé e dei riscatti effettuati dalla persona
 assicurata, entrambi con interesse;
 
-b.78 dei contributi di risparmio versati durante il periodo di contribuzione dalla
+b.79 dei contributi di risparmio versati durante il periodo di contribuzione dalla
 persona assicurata (art. 24 e 25) con interesse e aumentati del quattro per
 cento per anno di età a contare dal 20° anno di età, ma al massimo del 100
 per cento; è fatto salvo il capoverso 5;
@@ -2766,23 +2698,21 @@ c.
 gli eventuali riscatti effettuati dal datore di lavoro ai sensi dell’articolo 87,
 con interesse.
 
-2bis ...79
+2bis ...80
 3 Il tasso di interesse per la rimunerazione secondo il capoverso 2 è retto dalla LFLP.
 Per la durata di una copertura insufficiente esso può essere ridotto al tasso con cui
-viene rimunerato l’avere di vecchiaia.80
+viene rimunerato l’avere di vecchiaia.81
 4 Non sono computati (art. 17 cpv. 2 lett. f LFLP) i contributi eventualmente prele-
 
-vati per colmare la copertura insufficiente (art. 34).81
+vati per colmare la copertura insufficiente (art. 34).82
 
-77
 78
 79
-
 80
 
 81
 
-40
+82
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il
 30 nov. 2018, in vigore il 1° gen. 2019 (RU 2018 4751).
@@ -2799,16 +2729,17 @@ Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, app
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+39
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 5 Per i contributi di risparmio che la persona assicurata ha pagato al posto del datore
 
 di lavoro in caso di congedo non pagato di cui all’articolo 18a o di mantenimento
 della previdenza di cui all’articolo 18c, non viene calcolato un supplemento ai sensi
-del capoverso 2 lettera b.82
+del capoverso 2 lettera b.83
 Art. 86
 
 Rettifica delle prestazioni di uscita
@@ -2846,20 +2777,22 @@ c.
 
 l’entità dell’avere di vecchiaia secondo l’articolo 15 LPP;
 
-d.83 informazioni concernenti i prelievi anticipati per la promozione della proprietà d’abitazioni secondo gli articoli 91–97;
+d.84 informazioni concernenti i prelievi anticipati per la promozione della proprietà d’abitazioni secondo gli articoli 91–97;
 e.
 
 informazioni concernenti la costituzione in pegno del diritto alle prestazioni
 di previdenza ai sensi degli articoli 91 e 94;
 
-f.84 se del caso l’entità dell’avere di vecchiaia al compimento del 50° anno di
+f.85 se del caso l’entità dell’avere di vecchiaia al compimento del 50° anno di
 età;
 g.
 
-82
-
 83
+
 84
+85
+
+40
 
 se del caso l’entità dell’avere di vecchiaia in caso di matrimonio o al
 1° gennaio 1995;
@@ -2873,13 +2806,12 @@ dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 
-41
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
-
-h.85 informazioni concernenti i contributi che sono stati trasferiti in seguito a
+h.86 informazioni concernenti i contributi che sono stati trasferiti in seguito a
 divorzio secondo l’articolo 99 capoverso 1.
 Art. 89
 
@@ -2928,22 +2860,22 @@ ad uso proprio sono trattate nell’ordine della loro ricezione.
 
 minimo non si applica all’acquisto di quote di partecipazione a cooperative di
 costruzione e di partecipazioni analoghe.
-3 Il prelievo anticipato può essere fatto valere ogni cinque anni fino al compimento
 
-del 62° anno di età. Se prima dell’ammissione a PUBLICA la persona assicurata ha
-85
-
-42
+86
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+41
 
 172.220.142.1
 
-effettuato un prelievo anticipato presso un altro istituto di previdenza, gli anni trascorsi da quel momento devono essere presi in considerazione.86
+Consiglio federale e Amministrazione federale
+
+3 Il prelievo anticipato può essere fatto valere ogni cinque anni fino al compimento
+
+del 62° anno di età. Se prima dell’ammissione a PUBLICA la persona assicurata ha
+effettuato un prelievo anticipato presso un altro istituto di previdenza, gli anni trascorsi da quel momento devono essere presi in considerazione.87
 4 La persona assicurata può effettuare fino al 50° anno di età un prelievo anticipato
 
 pari all’entità della prestazione di uscita.
@@ -2994,7 +2926,14 @@ previdenza.
 
 2 L’importo prelevato anticipatamente può essere rimborsato fino:
 
-a.87 al compimento del 62° anno di età;
+a.88 al compimento del 62° anno di età;
+
+87
+
+88
+
+42
+
 b.
 
 al verificarsi di un altro caso di previdenza; oppure
@@ -3003,13 +2942,6 @@ c.
 
 al pagamento in contanti della prestazione di uscita.
 
-3 Se la persona assicurata rimborsa il prelievo anticipato, l’importo corrispondente è
-
-accreditato con valuta esatta all’avere di vecchiaia secondo l’articolo 36 capoverso 2
-86
-
-87
-
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
@@ -3017,15 +2949,17 @@ Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, app
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
 
-43
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+3 Se la persona assicurata rimborsa il prelievo anticipato, l’importo corrispondente è
 
+accreditato con valuta esatta all’avere di vecchiaia secondo l’articolo 36 capoverso 2
 lettera e. L’importo minimo del rimborso è di 10 000 franchi. Se il saldo del prelievo
 anticipato non ancora restituito è inferiore all’importo minimo, il rimborso deve
-essere effettuato in una rata unica.88
+essere effettuato in una rata unica.89
 Art. 94
 
 Costituzione in pegno
@@ -3081,22 +3015,20 @@ cui la persona assicurata ha fatto valere la sua pretesa.
 2 PUBLICA paga l’importo del prelievo anticipato dietro presentazione dei docu-
 
 menti corrispondenti e d’intesa con la persona assicurata, direttamente al venditore,
-al costruttore, al mutuante o agli aventi diritto ai sensi dell’articolo 1 capoverso 1
-lettera b OPPA.
-
-88
-
-44
+89
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
 dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018
 2465).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+43
 
 172.220.142.1
 
+Consiglio federale e Amministrazione federale
+
+al costruttore, al mutuante o agli aventi diritto ai sensi dell’articolo 1 capoverso 1
+lettera b OPPA.
 3 Il capoverso 2 si applica per analogia al pagamento in seguito alla realizzazione del
 
 pegno costituito sulla prestazione di previdenza.
@@ -3106,13 +3038,13 @@ volmente preteso entro sei mesi, PUBLICA stabilisce un ordine di priorità che d
 essere reso noto all’autorità di vigilanza.
 Art. 97
 
-Effetti sul diritto previdenziale89
+Effetti sul diritto previdenziale90
 
 1 In caso di pagamento di un prelievo anticipato o di realizzazione di un pegno, un
 
 avere proveniente dal conto del PC e, se necessario, l’avere di vecchiaia sono diminuiti nella misura dell’importo in questione e le prestazioni assicurate sono ridotte in
 maniera corrispondente. L’avere di vecchiaia ai sensi della LPP è ridotto nella
-medesima proporzione come la somma dell’avere di vecchiaia e di un avere proveniente dal conto del PC.90
+medesima proporzione come la somma dell’avere di vecchiaia e di un avere proveniente dal conto del PC.91
 2 Per evitare diminuzioni della protezione previdenziale consecutive a una riduzione
 
 delle prestazioni in caso di decesso e di invalidità, PUBLICA informa la persona
@@ -3123,10 +3055,10 @@ un’assicurazione privata.
 realizzazione di un pegno, l’importo corrispondente è accreditato con valuta esatta in
 maniera corrispondente alla riduzione di cui al capoverso 1. L’avere di vecchiaia ai
 sensi della LPP viene aumentato nella stessa proporzione della riduzione di cui al
-capoverso 1.91
+capoverso 1.92
 
 Capitolo 11: Divorzio
-Art. 9892
+Art. 9893
 
 Conguaglio della previdenza
 
@@ -3134,11 +3066,13 @@ Le pertinenti disposizioni del CC, del CPC, della LPP, della LFLP e le relative
 disposizioni di esecuzione si applicano al conguaglio della previdenza in caso di
 divorzio.
 
-89
 90
-
 91
+
 92
+93
+
+44
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
@@ -3150,12 +3084,12 @@ il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 329
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 
-45
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+Art. 9994
 
 172.220.142.1
-Art. 9993
-
-Consiglio federale e Amministrazione federale
 
 Effetti sul diritto previdenziale
 
@@ -3169,7 +3103,7 @@ previdenza del coniuge debitore.
 persona assicurata è dedotta da un avere proveniente dal conto del PC e, se necessario, dall’avere di vecchiaia. L’avere di vecchiaia ai sensi della LPP è ridotto nella
 medesima proporzione come la somma dell’avere di vecchiaia e di un avere proveniente dal conto del PC. La persona assicurata può effettuare un riacquisto nella
 misura della prestazione di uscita trasferita; in caso di riacquisto l’avere di vecchiaia
-secondo la LPP viene aumentato nella medesima proporzione della riduzione effettuata. È applicabile l’articolo 32 capoverso 4.94
+secondo la LPP viene aumentato nella medesima proporzione della riduzione effettuata. È applicabile l’articolo 32 capoverso 4.95
 3 Se in seguito a divorzio una quota di prestazione di uscita di una persona assicurata
 
 e invalida è trasferita a favore del coniuge avente diritto, tale trasferimento comporta
@@ -3195,10 +3129,8 @@ chiaia o invalidità oppure a una rendita per figli complementare alla rendita d
 divorzio non è pregiudicato dal conguaglio della previdenza. Se una rendita per i
 figli è rimasta intatta, la rendita per orfani è calcolata sulle stesse basi.
 
-93
 94
-
-46
+95
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
@@ -3206,10 +3138,11 @@ Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata d
 dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018
 2465).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+45
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 Capitolo 12: Contenzioso
 Art. 100
@@ -3225,29 +3158,31 @@ nale federale (art. 86 cpv. 1 lett. d LTF).
 
 Capitolo 13: Disposizioni finali
 Sezione 1: Disposizioni transitorie
-Art. 10195
+Art. 10196
 Art. 102
 
 Prestazioni assicurative secondo il diritto previgente
 
 1 Tutte le rendite, i supplementi fissi, le rendite transitorie e le rendite AI di sostitu-
 
-zione, fondati sul diritto previgente, sono trasferiti per lo stesso importo.96
+zione, fondati sul diritto previgente, sono trasferiti per lo stesso importo.97
 2 La riduzione delle rendite di vecchiaia consecutive all’ottenimento di una rendita
 
 transitoria secondo il diritto previgente è retta dal diritto previgente (allegato 7).
 3 Le rendite assegnate in seguito alla cessazione amministrativa ai sensi dell’arti-
 
 colo 32 degli Statuti della CFA e dell’articolo 43 degli Statuti della CPC sono convertite in rendite di vecchiaia di uguale entità al raggiungimento dell’età ordinaria
-dell’AVS.97
+dell’AVS.98
 4 Il presente regolamento si applica alle rendite fondate sul diritto previgente e
 
 trasferite ai sensi del capoverso 1 per quanto concerne:
 
-95
 96
-
 97
+
+98
+
+46
 
 a.
 
@@ -3267,11 +3202,10 @@ Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, app
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
 
-47
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
-
-Consiglio federale e Amministrazione federale
 
 c.
 
@@ -3289,7 +3223,7 @@ il calcolo del sovraindennizzo (art. 77):
 2. al raggiungimento dell’età ordinaria AVS da parte del beneficiario della
 rendita, oppure
 3. in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra
-assicurazione sociale.98
+assicurazione sociale.99
 
 Art. 103
 
@@ -3325,31 +3259,28 @@ persona che percepisce una rendita di invalidità insorta prima del 1° giugno 2
 diritto a una rendita AI di sostituzione ai sensi del presente regolamento, corrispondente al grado di invalidità professionale ancora esistente. Ciò si applica anche
 quando la persona non aveva alcun diritto a un supplemento fisso e il diritto a una
 rendita AI è stato ridotto per la prima volta con effetto a contare dall’entrata in
-vigore del presente regolamento.99
-
-98
+vigore del presente regolamento.100
 
 99
 
-48
-
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+100 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+47
 
 172.220.142.1
 
+Consiglio federale e Amministrazione federale
+
 3 Se il grado di invalidità professionale è ridotto in seguito a una decisione dell’AI o
 
-del servizio medico100, con effetto a contare dall’entrata in vigore del presente
+del servizio medico101, con effetto a contare dall’entrata in vigore del presente
 regolamento, l’entità della rendita AI di sostituzione fondata sul diritto previgente è
-ridotta in maniera corrispondente alla riduzione del grado di invalidità professionale.101
+ridotta in maniera corrispondente alla riduzione del grado di invalidità professionale.102
 4 Il diritto alla rendita AI di sostituzione fondato sul diritto previgente si estingue
 
 quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età
@@ -3371,11 +3302,11 @@ vigore del presente regolamento sono trasferite a rendite di invalidità di pari
 e 56) del diritto alla rendita nel caso delle rendite di invalidità e di invalidità professionale ai sensi dei capoversi 1 e 2. Esso si applica parimenti all’inizio (art. 62 e 52)
 e al calcolo (art. 63 e 57) del diritto alle prestazioni in seguito all’aumento del grado
 di invalidità o di invalidità professionale, sempreché tale aumento abbia effetto dopo
-l’entrata in vigore del presente regolamento.102
+l’entrata in vigore del presente regolamento.103
 4 Per le rendite di invalidità o di invalidità professionale ai sensi dei capoversi 1 e 2
 
 si applica il presente regolamento all’estinzione del diritto alla rendita (art. 62 cpv. 6
-e 52a).103
+e 52a).104
 5 Se il diritto a una rendita di invalidità o di invalidità professionale ai sensi dei
 
 capoversi 1 e 2 è ridotto in seguito a una decisione dell’AI o del servizio medico con
@@ -3383,29 +3314,30 @@ effetto a contare dall’entrata in vigore del presente regolamento, l’entità
 è ridotta in maniera corrispondente alla riduzione del diritto alla rendita. L’entità
 della rendita di invalidità insorta prima del 1° giugno 2003 rimane immutata se, con
 
-100
+101
 
 Nuova espr. gius il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 Di detta mod. é tenuto conto in tutto il presente testo.
-101 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
 102 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-103 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
+103 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+104 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 
-49
+48
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
-
 effetto a contare dall’entrata in vigore del presente regolamento, l’AI assegna per la
-prima volta una rendita o viene modificato per la prima volta il diritto alla rendita.104
-Art. 105105
+prima volta una rendita o viene modificato per la prima volta il diritto alla rendita.105
+Art. 105106
 
 Reinserimento di beneficiari di rendite di invalidità trasferite
 
@@ -3416,7 +3348,7 @@ viene calcolata per il giorno precedente l’entrata in vigore del presente rego
 Per il calcolo della prestazione di uscita (art. 54 cpv. 3) questo importo è preso in
 considerazione nell’avere di vecchiaia accumulato dall’entrata in vigore del presente
 regolamento secondo l’articolo 54 capoverso 2.
-Art. 106106
+Art. 106107
 Art. 107
 
 Garanzia secondo l’articolo 25 della legge su PUBLICA
@@ -3425,7 +3357,7 @@ Garanzia secondo l’articolo 25 della legge su PUBLICA
 
 regolamentari di risparmio del datore di lavoro e della persona impiegata siano stati
 versati per intero e corrispondentemente al grado di occupazione il giorno precedente l’entrata in vigore del presente regolamento.
-2 ...107
+2 ...108
 3I
 
 riscatti, i rimborsi di prelievi anticipati per la promozione della proprietà
@@ -3441,29 +3373,28 @@ una riduzione attuariale del diritto alla garanzia.
 
 cui al capoverso 4 e di restituzione o di riacquisto integrali prima del pensionamento, il diritto iniziale alla garanzia è ripristinato. Nel caso contrario è effettuata
 
-104
+105
 
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-105 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+106 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-106 Abrogato dal n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov.
-2018, con effetto dal 1° gen. 2019 (RU 2018 4751).
 107 Abrogato dal n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov.
 2018, con effetto dal 1° gen. 2019 (RU 2018 4751).
+108 Abrogato dal n. I della Dec. dell’OP PF del 24 set. 2018, approvata dal CF il 30 nov.
+2018, con effetto dal 1° gen. 2019 (RU 2018 4751).
 
-50
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+49
 
 172.220.142.1
 
+Consiglio federale e Amministrazione federale
+
 una riduzione attuariale del diritto originale alla garanzia in misura pari alla mancata
-restituzione o al mancato riacquisto.108
-Art. 107a109
+restituzione o al mancato riacquisto.109
+Art. 107a110
 
 Disposizioni transitorie relative alle modifiche del 31 marzo 2011 e
 del 10 maggio 2011
@@ -3478,7 +3409,7 @@ fiche del 31 marzo 2011 e del 10 maggio 2011 è retta per analogia dall’artico
 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta
 tra il 1° luglio 2008 e l’entrata in vigore della presente modifica decede prima del
 raggiungimento dell’età AVS.
-Art. 107b110
+Art. 107b111
 
 Disposizioni transitorie della modifica del 25 novembre 2013
 
@@ -3492,7 +3423,7 @@ analogia dall’articolo 102 capoverso 2.
 fiche del 25 novembre 2013 è retta per analogia dall’articolo 102 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° luglio
 2012 e l’entrata in vigore della presente modifica decede prima del raggiungimento
 dell’età AVS.
-Art. 107c111
+Art. 107c112
 
 Disposizioni transitorie della modifica del 1° dicembre 2016
 
@@ -3502,28 +3433,27 @@ fica del 1° dicembre 2016 una rendita o una liquidazione in capitale invece di 
 rendita vitalizia in seguito a divorzio hanno diritto a una rendita per superstiti secondo il diritto previgente.
 2 In seguito a divorzio, la quota della prestazione di uscita o la parte di rendita con-
 
-vertita in una rendita vitalizia o in capitale trasferita a favore di una persona assicu-
-
-108
+vertita in una rendita vitalizia o in capitale trasferita a favore di una persona assicurata dopo l’entrata in vigore della presente modifica non influenza il diritto alla
+garanzia ai sensi dell’articolo 107.
+109
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio
 dei PF il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
-109 Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
+110 Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
 Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
-110 Introdotto dall’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF
+111 Introdotto dall’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF
 il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
-111 Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF
+112 Introdotto dal n. I della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF
 il 7 dic. 2016 e dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 
-51
+50
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
-
-rata dopo l’entrata in vigore della presente modifica non influenza il diritto alla
-garanzia ai sensi dell’articolo 107.
 3 In seguito a divorzio, la quota della prestazione di uscita trasferita dopo l’entrata in
 
 vigore della presente modifica a favore del coniuge avente diritto determina una
@@ -3533,8 +3463,8 @@ riduzione attuariale del diritto alla garanzia ai sensi dell’articolo 107.
 sensi dell’articolo 102 capoverso 1, alla riduzione della prestazione d’uscita e delle
 prestazioni in seguito a divorzio si applica l’articolo 99 capoversi 3–5. La riduzione
 di tali rendite si calcola in funzione delle basi tecniche vigenti al momento del
-passaggio in giudicato della sentenza di divorzio.112
-Art.107d113
+passaggio in giudicato della sentenza di divorzio.113
+Art.107d114
 
 Disposizioni transitorie della modifica del 30 novembre 2017:
 adeguamento dei parametri tecnici con effetto dal 1° gennaio 2019 –
@@ -3552,7 +3482,7 @@ della realizzazione di pegni oppure in seguito a divorzio o scioglimento giudizi
 dell’unione domestica registrata, la garanzia di cui al capoverso 1 viene meno. La
 garanzia decade altresì in caso di uscita dalla cassa di previdenza dopo il 1° gennaio
 2019.
-Art.107e114
+Art.107e115
 
 Disposizioni transitorie della modifica del 30 novembre 2017:
 adeguamento dei parametri tecnici con effetto dal 1° gennaio 2019 –
@@ -3564,27 +3494,26 @@ parametri tecnici, gli averi di vecchiaia e gli averi provenienti dal conto del 
 persone che sono assicurate ininterrottamente dal 1° gennaio 2018 al 31 dicembre
 2018 nella Cassa di previdenza del Settore dei PF e che il 31 dicembre 2018 hanno
 almeno 60 anni vengono rivalutati conformemente ai capoversi 2-5.
+2 La rivalutazione avviene soltanto al momento del pensionamento e soltanto nella
 
-112
+misura in cui viene percepita una rendita di vecchiaia.
+
+113
 
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio
 dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018 (RU 2018
 2465).
-113 Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF
-il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2465).
 114 Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF
 il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2465).
+115 Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF
+il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2465).
 
-52
+51
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+Consiglio federale e Amministrazione federale
 
-2 La rivalutazione avviene soltanto al momento del pensionamento e soltanto nella
-
-misura in cui viene percepita una rendita di vecchiaia.
 3 Per la rivalutazione sono determinanti:
 
 a.
@@ -3656,20 +3585,20 @@ dell’articolo 55 capoverso 1 lettera b, la rivalutazione è ridotta proporzion
 31 dicembre 2018, la rivalutazione viene effettuata conformemente ai capoversi 1 e
 3–5 sulla parte dell’avere di vecchiaia disponibile al 31 dicembre 2018 e determinante per il calcolo della rendita di invalidità o di invalidità professionale. In caso di
 un avere proveniente dal conto del PC disponibile al 31 dicembre 2018, la rivalutazione viene effettuata ai sensi dei capoversi 1 e 3–5, se tale avere è conservato a
-
-53
-
-172.220.142.1
-
-Consiglio federale e Amministrazione federale
-
 favore di un futuro aumento della rendita di vecchiaia ai sensi dell’articolo 55 capoverso 1 lettera a.
 7 Se una persona assicurata decede dopo il 31 dicembre 2018, la rivalutazione viene
 effettuata conformemente ai capoversi 1 e 3–5 sull’avere di vecchiaia disponibile in
+52
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+172.220.142.1
+
 data 31 dicembre 2018 per il calcolo della rendita per superstiti. Se la rendita per
 coniugi o la rendita per conviventi è percepita interamente o parzialmente sotto
 forma di liquidazione unica in capitale, la rivalutazione è ridotta proporzionalmente.
-Art.107f115
+Art.107f116
 
 Disposizioni transitorie della modifica del 30 novembre 2017
 
@@ -3684,6 +3613,12 @@ fica del 30 novembre 2017 è retta per analogia dall’articolo 102 capoverso 4 
 b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° gennaio
 2015 e l’entrata in vigore della presente modifica decede prima del raggiungimento
 dell’età AVS.
+Art. 107g117
+
+Disposizione transitoria della modifica del 16 ottobre 2019
+
+Con l’entrata in vigore della modifica del 16 ottobre 2019 le riserve relative allo
+stato di salute esistenti decadono.
 
 Sezione 2: Entrata in vigore
 Art. 108
@@ -3696,23 +3631,24 @@ tratto di affiliazione. La loro validità è subordinata al consenso della parte
 al contratto di affiliazione e dell’organo paritetico nonché all’approvazione del
 Consiglio federale.
 
-115
-
-54
+116
 
 Introdotto dal n. I della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF
 il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2465).
+117 Introdotto dal n. I delle Dec. dell’OP PF del 21 mar./16 ott. 2019, approvate dal CF il 6
+dic. 2019 e in vigore dal 1° gen. 2020 (RU 2019 4735).
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+53
 
 172.220.142.1
 
-Allegato 1116
+Consiglio federale e Amministrazione federale
+
+Allegato 1118
 (art. 8)
 
 Interessi
-Stato 2017117
+Stato 2017119
 
 Art. 24 e 36
 
@@ -3789,12 +3725,28 @@ di uscita
 
 Nel 2017 l’interesse minimo LPP ammonta a: 1,00 %.
 
-116
+118
 
 Nuovo testo giusta il n. II cpv. 2 della Dec. dell’OP PF del 30 nov. 2017, approvata dal
 Consiglio dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° mag. 2018
 (RU 2018 2465).
-117 Gli interessi attuali sono disponibili sul sito di PUBLICA.
+119 Gli interessi attuali sono disponibili sul sito di PUBLICA.
+
+54
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+172.220.142.1
+
+Allegato 1a120
+
+120
+
+Introdotto dal n. II cpv. 3 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
+Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2091). Abrogato dal n.
+II cpv. 1 della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF il 13/14
+dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2465).
 
 55
 
@@ -3802,23 +3754,7 @@ Consiglio dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° 
 
 Consiglio federale e Amministrazione federale
 
-Allegato 1a118
-
-118
-
-56
-
-Introdotto dal n. II cpv. 3 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2091). Abrogato dal n.
-II cpv. 1 della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF il 13/14
-dic. 2017 e dal CF il 25 apr. 2018, con effetto dal 1° mag. 2018 (RU 2018 2465).
-
-172.220.142.1
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-Allegato 2119
+Allegato 2121
 (art. 27 cpv. 2)
 
 Quota della persona assicurata al contributo di risparmio
@@ -3973,8 +3909,6 @@ lavoro (%)
 
 22–34
 
-6,35
-
 10,30
 
 5,80
@@ -4011,7 +3945,11 @@ lavoro (%)
 
 25,30
 
-119
+121
+
+56
+
+6,35
 
 (almeno 0,55 %)
 
@@ -4019,13 +3957,11 @@ Nuovo testo giusta il n. II cpv. 2 della Dec. dell’OP PF del 30 nov. 2017, app
 Consiglio dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019
 (RU 2018 2465).
 
-57
-
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+Cassa di previdenza del Settore dei PF per i collaboratori del Settore dei PF. R di previdenza
 
-Allegato 3120
+Allegato 3122
 (art. 32)
 
 Tabella relativa al riscatto
@@ -4089,9 +4025,9 @@ Età
 40
 41
 42
-120
+122
 
-58
+57
 
 AV max.
 (in % GA)
@@ -4499,7 +4435,7 @@ dal 1° gen. 2019 (RU 2018 2465).
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF per i collaboratori del Settore dei PF. R di previdenza
+Consiglio federale e Amministrazione federale
 
 Standard (nessun
 PC)
@@ -4812,13 +4748,14 @@ Uomo, nato il 15 maggio 1980, guadagno assicurato = fr. 50 000.–, assicurato n
 1. Data del calcolo: 1° gennaio 2019
 avere di vecchiaia acquisito fr. 20 000.–  età LPP – 1 = 38  tasso = 239,25 %  riscatto max. = 239,25 % × 50 000 – 20 000 = fr. 99 625.–
 
-59
+58
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
-
-Allegato 4121
+Allegato 4123
 (art. 39, 46 e 57)
 
 Tassi di conversione
@@ -4854,20 +4791,19 @@ Tasso di conversione
 5,76 %
 5,96 %
 
-121
-
-60
+123
 
 Nuovo testo giusta il n. II cpv. 2 della Dec. dell’OP PF del 30 nov. 2017, approvata dal
 Consiglio dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019
 (RU 2018 2465).
 
+59
+
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+Consiglio federale e Amministrazione federale
 
-Allegato 5122
+Allegato 5124
 (art. 60 cpv. 4 lett. a e c)
 
 Rendita transitoria
@@ -4950,7 +4886,9 @@ nto della rendita
 
 6
 
-122
+124
+
+60
 
 60
 61
@@ -5015,11 +4953,10 @@ Nuovo testo giusta il n. II cpv. 2 della Dec. dell’OP PF del 30 nov. 2017, app
 Consiglio dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019
 (RU 2018 2465).
 
-61
-
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 b) età AVS 64
 
@@ -5082,6 +5019,17 @@ Mese
 29.30
 0.00
 
+Età all'inizio
+dell'ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
 6
 
 7
@@ -5130,17 +5078,6 @@ Mese
 4.20
 0.00
 
-Età all'inizio
-dell'ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
 Spiegazione:
 1. Gli importi che figurano nelle tabelle corrispondono alla riduzione della rendita
 per 1000 franchi di rendita transitoria ottenuta, se il beneficiario della rendita transitoria la finanzia personalmente per intero.
@@ -5153,9 +5090,6 @@ cento dei costi complessivi.
 Calcolo:
 Importo secondo la tabella 1a oppure b × quota del lavoratore × (RT al mese/1000)
 = riduzione a vita della rendita mensile di vecchiaia.
-
-62
-
 a.
 
 età AVS 65:
@@ -5165,11 +5099,11 @@ b.
 
 età AVS 64:
 179.20 × 0.5 × 2.32 = fr. 207.85
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+61
 
 172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 Tabella 2:
 Riscatto della riduzione della rendita mensile di vecchiaia in caso di riduzione
@@ -5211,6 +5145,9 @@ riscatta tale riduzione con un conferimento unico.
 Calcolo:
 (Fattore secondo la tabella 2 × riduzione mensile [secondo l’esempio 1] × 12) =
 quota del datore di lavoro = conferimento unico
+
+62
+
 a.
 
 età AVS 65:
@@ -5221,13 +5158,12 @@ b.
 età AVS 64:
 21.346 × 207.85 × 12 = fr. 53 241.20
 
-63
-
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
-Allegato 6123
+Allegato 6125
 (art. 60 cpv. 4 lett. b e 5)
 
 Rendita transitoria
@@ -5304,23 +5240,6 @@ Mese
 29.65
 0.00
 
-Età all'inizio
-dell'ottenimento della
-rendita
-
-Mese
-
-123
-
-64
-
-60
-61
-62
-63
-64
-65
-
 6
 
 7
@@ -5375,14 +5294,30 @@ Mese
 4.25
 0.00
 
+Età all'inizio
+dell'ottenimento della
+rendita
+
+Mese
+
+125
+
+60
+61
+62
+63
+64
+65
+
 Nuovo testo giusta il n. II cpv. 2 della Dec. dell’OP PF del 30 nov. 2017, approvata dal
 Consiglio dei PF il 13/14 dic. 2017 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019
 (RU 2018 2465).
 
+63
+
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+Consiglio federale e Amministrazione federale
 
 b) età AVS 64
 
@@ -5445,17 +5380,6 @@ Mese
 30.85
 0.00
 
-Età all'inizio
-dell'ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
 6
 
 7
@@ -5504,6 +5428,17 @@ Mese
 4.40
 0.00
 
+Età all'inizio
+dell'ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
 Spiegazione:
 1. Gli importi che figurano nelle tabelle corrispondono alla riduzione della rendita
 per 1000 franchi di rendita transitoria ottenuta, se la persona beneficiaria della
@@ -5515,6 +5450,9 @@ Esempio:
 La rendita transitoria ammonta a fr. 27 840.– all’anno (fr. 2320.– al mese). È richiesta a contare dal 60° anno di età. Il datore di lavoro finanzia il 50 per cento dei costi.
 Calcolo:
 Importo secondo le tabelle a oppure b × quota del datore di lavoro × (RT al mese/1000) = riduzione a vita della rendita mensile di vecchiaia.
+
+64
+
 a.
 
 età AVS 65:
@@ -5525,11 +5463,10 @@ b.
 età AVS 64:
 219.20 × 0.5 × 2.32 = fr. 254.25
 
-65
-
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 II. Riduzione della rendita per superstiti (art. 60 cpv. 5)
 Tasso per la riduzione posticipata all’anno (per la differenza tra l’età ordinaria di pensionamento AVS e l’età di
@@ -5575,14 +5512,13 @@ B. Calcolo/riduzione della rendita per orfani:
 La rendita per orfani ammonta a un sesto della rendita di vecchiaia ridotta, ovvero a
 fr. 952.85.
 
-66
+65
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+Consiglio federale e Amministrazione federale
 
-Allegato 7124
+Allegato 7126
 (art. 102 cpv. 2, 107a cpv. 1, 107b cpv. 1 e 107f cpv. 1)
 
 Rendita transitoria
@@ -5720,7 +5656,9 @@ rendita
 
 Mese
 
-124
+126
+
+66
 
 60
 61
@@ -5734,11 +5672,10 @@ dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, (RU 2014 3407). Aggiornato dal 
 della Dec. dell’OP PF del 30 nov. 2017, approvata dal Consiglio dei PF il 13/14 dic. 2017
 e dal CF il 25 apr. 2018, in vigore dal 1° gen. 2019 (RU 2018 2465).
 
-67
-
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 b) età AVS 64
 
@@ -5801,6 +5738,17 @@ Mese
 38.15
 0.00
 
+Età all'inizio
+dell'ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
 6
 
 7
@@ -5849,17 +5797,6 @@ Mese
 5.45
 0.00
 
-Età all'inizio
-dell'ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
 Spiegazione:
 1. Gli importi che figurano nelle tabelle corrispondono alla riduzione della rendita
 per 1000 franchi di rendita transitoria ottenuta, se il beneficiario della rendita transitoria la finanzia personalmente per intero.
@@ -5874,12 +5811,11 @@ Calcolo:
 Importo secondo le tabelle a oppure b × quota del lavoratore × (RT al mese/1000) =
 riduzione a vita della rendita mensile di vecchiaia.
 
-68
+67
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+Consiglio federale e Amministrazione federale
 
 a.
 
@@ -5963,6 +5899,21 @@ Mese
 36.30
 0.00
 
+Età all'inizio
+dell'ottenimento della
+rendita
+
+Mese
+
+68
+
+60
+61
+62
+63
+64
+65
+
 6
 
 7
@@ -6017,23 +5968,10 @@ Mese
 5.20
 0.00
 
-Età all'inizio
-dell'ottenimento della
-rendita
-
-Mese
-60
-61
-62
-63
-64
-65
-
-69
-
 172.220.142.1
 
-Consiglio federale e Amministrazione federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 b) età AVS 64
 
@@ -6096,6 +6034,17 @@ Mese
 37.40
 0.00
 
+Età all'inizio
+dell'ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
 6
 
 7
@@ -6144,17 +6093,6 @@ Mese
 5.35
 0.00
 
-Età all'inizio
-dell'ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
 Spiegazione:
 1. Gli importi che figurano nelle tabelle corrispondono alla riduzione della rendita
 per 1000 franchi di rendita transitoria ottenuta, se la persona beneficiaria della
@@ -6167,9 +6105,6 @@ La rendita transitoria ammonta a fr. 27 840.– all’anno (fr. 2320.– al mese
 Calcolo:
 Importo secondo le tabelle a oppure b × quota del datore di lavoro × (RT al mese/
 1000) = riduzione a vita della rendita mensile di vecchiaia.
-
-70
-
 a.
 
 età AVS 65:
@@ -6179,11 +6114,11 @@ b.
 
 età AVS 64:
 271.95 × 0.5 × 2.32 = fr. 315.45
+69
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+Consiglio federale e Amministrazione federale
 
 IV. Riduzione a vita della rendita mensile di vecchiaia insorta tra il
 1° gennaio 2015 e il 31 dicembre 2018 a partire dal raggiungimento dell’età
@@ -6257,6 +6192,18 @@ Mese
 33.20
 0.00
 
+Età all'inizio
+dell'ottenimento della
+rendita
+
+Mese
+60
+61
+62
+63
+64
+65
+
 6
 
 7
@@ -6310,18 +6257,6 @@ Mese
 61.85
 4.75
 0.00
-
-Età all'inizio
-dell'ottenimento della
-rendita
-
-Mese
-60
-61
-62
-63
-64
-65
 
 b) età AVS 64
 
@@ -6384,17 +6319,18 @@ Mese
 34.35
 0.00
 
-71
+Mese
+70
 
 172.220.142.1
-
-Consiglio federale e Amministrazione federale
 
 Età all'inizio
 dell'ottenimento
 della rendita
 
-Mese
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
 60
 61
 62
@@ -6467,9 +6403,6 @@ età AVS 64 (tabelle b): fr. 329.95
 Calcolo:
 Fattore secondo le tabelle a e b x (RT al mese/1000) = riduzione a vita della rendita
 mensile di vecchiaia.
-
-72
-
 a.
 
 196.40 × 2.21 = fr. 434.05
@@ -6478,12 +6411,13 @@ b.
 
 149.30 × 2.21 = fr. 329.95
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+71
 
 172.220.142.1
 
-Allegato 8125
+Consiglio federale e Amministrazione federale
+
+Allegato 8127
 (art. 5)
 
 Glossario ed elenco delle abbreviazioni
@@ -6559,24 +6493,25 @@ Legge federale del 18 giugno 2004 sull’unione domestica
 registrata di coppie omosessuali (Legge sull’unione domestica
 registrata), RS 211.231
 
-125
+OCPC 1
+
+Ordinanza del 25 aprile 2001 concernente l’assicurazione nel
+piano di base della Cassa pensioni della Confederazione,
+RU 2001 2327
+
+127
+
+72
 
 Aggiornato dal n. II cpv. 1 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
 Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2091) e dal n. II cpv.
 2 della Dec. dell’OP PF del 1° dic. 2016, approvata dal Consiglio dei PF il 7 dic. 2016 e
 dal CF il 10 mag. 2017, in vigore il 1° gen. 2017 (RU 2017 3291).
 
-73
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
-
-Consiglio federale e Amministrazione federale
-
-OCPC 1
-
-Ordinanza del 25 aprile 2001 concernente l’assicurazione nel
-piano di base della Cassa pensioni della Confederazione,
-RU 2001 2327
 
 OCPC 2
 
@@ -6633,4 +6568,10 @@ Capitale necessario per il versamento della rendita per orfani,
 calcolato al momento del decesso della persona assicurata (art.
 49)
 
+73
+
+172.220.142.1
+
 74
+
+Consiglio federale e Amministrazione federale
