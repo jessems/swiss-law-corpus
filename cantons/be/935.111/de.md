@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.111"
 title: "Gastgewerbeverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/99810/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/99813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19503"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.111
 
 Gastgewerbeverordnung (GGV)
-vom 13.04.1994 (Stand 01.01.2019)
+vom 13.04.1994 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9, 47 und 55 des Gastgewerbegesetzes vom 11. November
@@ -362,13 +362,37 @@ erteilt und überwacht.
 Die Bewilligungsbehörde oder die Gemeinde können die Bekanntgabe einer
 einheitlichen Telefonnummer verlangen, unter der jederzeit eine zuständige
 Person erreicht werden kann.
+Art. 18d1 * Prüfung und Ausbildung von Sicherheitspersonal
+1
+Die verantwortliche Person prüft anhand der Unterlagen gemäss Artikel 11
+Absatz 1 der Verordnung vom 20. November 2019 über das Erbringen von Sicherheitsdienstleistungen durch Private (SDPV)1) mindestens alle fünf Jahre,
+ob die Voraussetzungen gemäss Artikel 21a Absatz 1 Buchstabe a bis c GGG
+erfüllt sind.
+2
+
+Sie sorgt dafür, dass die Mitarbeiterinnen und Mitarbeiter im Sicherheitsbereich, namentlich Türsteherinnen und Türsteher, innerhalb von drei Monaten
+nach Stellenantritt eine aufgabenspezifische Grundausbildung absolviert haben. Ohne diese Grundausbildung dürfen die Mitarbeiterinnen und Mitarbeiter
+im Sicherheitsbereich nur in Begleitung einer Person tätig werden, welche die
+Grundausbildung absolviert hat.
+3
+
+Wird die Person für weniger als drei Monate angestellt, hat die Ausbildung vor
+Ausübung der Tätigkeit zu erfolgen.
 Art. 18e * Mehrere Betriebe
 1
 Eine verantwortliche Person kann mehr als einen Betrieb führen, sofern sie
 a
-b
+1)
 
 die zivilrechtliche Berechtigung nachweist,
+BSG 551.411
+
+935.111
+
+8
+
+b
+
 mehrmals pro Woche zu im Voraus bestimmten Zeiten in ihren Betrieben
 anwesend ist,
 c
@@ -386,11 +410,6 @@ Art. 18f * Sprache
 Spricht oder versteht die verantwortliche Person nur ungenügend Deutsch
 oder Französisch, ist sie bei allen Kontakten mit Behörden dafür besorgt, dass
 eine geeignete Person zur Übersetzung anwesend ist.
-
-935.111
-
-8
-
 Art. 18g * Fähigkeitsausweis 1. Grundsatz
 1
 Unter Vorbehalt von Artikel 19 ist für die Leitung eines Betriebs ein gastge werblicher Fähigkeitsausweis gemäss Absatz 2 erforderlich.
@@ -411,15 +430,24 @@ Art. 19
 Ein gastgewerblicher Fähigkeitsausweis oder eine andere anerkannte Ausbildung ist nicht erforderlich für *
 a*
 b*
+c*
+d*
+e*
+f*
 
 öffentliche Gastgewerbebetriebe von Spitälern, Alters- und Pflegeheimen,
 dem GGG unterstellte Begegnungsstätten, die mit ehrenamtlich tätigen
 Mitarbeiterinnen und Mitarbeitern geführt werden,
-c* …
-d * öffentliche Gastgewerbebetriebe ausserhalb von Ortschaften im Wanderoder Skigebiet mit nicht mehr als 50 Sitzplätzen und einem einfachen
+…
+öffentliche Gastgewerbebetriebe ausserhalb von Ortschaften im Wanderoder Skigebiet mit nicht mehr als 50 Sitzplätzen und einem einfachen
 Speiseangebot,
-e* …
-f* …
+…
+…
+
+9
+
+935.111
+
 g* …
 h* …
 i
@@ -441,11 +469,6 @@ arbeitsteilig organisiert ist und für die einzelnen Bereiche über entsprechend
 4
 Sie kann zum Nachweis der geeigneten Organisation ein Betriebskonzept mit
 Stellenbeschrieben verlangen. *
-
-9
-
-935.111
-
 Art. 20
 Anerkennung
 1
@@ -471,7 +494,17 @@ c*
 4
 
 Das beco stellt zudem auf Gesuch hin die Bescheinigungen aus, die nach
-dem Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit 2) erforderlich sind. *
+dem Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit2) erforderlich sind. *
+
+1)
+2)
+
+BSG 935.11
+SR 0.142.112.681
+
+935.111
+
+10
 
 5a Schutz vor Passivrauchen *
 Art. 20a * Öffentlich zugängliche Innenräume
@@ -497,16 +530,6 @@ Fumoirs sind abgeschlossene Nebenräume des Betriebs ohne eigene Ausschankeinric
 
 Der Hauptausschankraum eines Betriebs (Gaststube) darf nicht als Fumoir
 genutzt werden.
-1)
-2)
-
-BSG 935.11
-SR 0.142.112.681
-
-935.111
-
-10
-
 3
 
 Im Fumoir dürfen keine Leistungen angeboten werden, die im übrigen Betrieb
@@ -534,7 +557,11 @@ Die Fläche der Fumoirs eines Betriebs darf höchstens einen Drittel der Bodenfl
 Art. 20d * Zutritt zu Fumoirs
 1
 Der Zutritt zu Fumoirs ist Personen unter 18 Jahren verboten.
+
+11
 2
+
+935.111
 
 Das Zutrittsalter ist am Eingang deutlich anzuschreiben.
 
@@ -559,14 +586,9 @@ Degustationen,
 die Gratisabgabe an Vernissagen, Geschäftseröffnungen und dergleichen,
 die Bewirtung von Verwandten und Bekannten, die persönlich eingeladen
 worden sind,
-
-11
-
-935.111
+der Einschluss von Getränken in ein Gesamtangebot, sofern der Getränkeanteil im Verhältnis zum Gesamtangebot untergeordnet ist.
 
 d
-
-der Einschluss von Getränken in ein Gesamtangebot, sofern der Getränkeanteil im Verhältnis zum Gesamtangebot untergeordnet ist.
 
 Art. 22 *
 
@@ -599,7 +621,14 @@ die bisherige Betriebsbewilligung,
 eine Kopie des gastgewerblichen Fähigkeitsausweises,
 ein Auszug aus dem Strafregister,
 eine Kopie des Arbeitsvertrags, wenn der Betrieb im Angestelltenverhältnis geführt werden soll,
-e * der Nachweis der zivilrechtlichen Berechtigung, wenn die Eigentümerin
+
+935.111
+
+12
+
+e*
+
+der Nachweis der zivilrechtlichen Berechtigung, wenn die Eigentümerin
 oder der Eigentümer das Gesuchsformular nicht unterzeichnet hat.
 3
 Dem Gesuch um Eröffnung eines neuen Betriebs sind beizulegen
@@ -621,11 +650,6 @@ ein Situationsplan.
 4
 Dem Gesuch für eine Einzelbewilligung ist ein Jugendschutzkonzept und das
 allfällige Musikkonzept beizulegen. *
-
-935.111
-
-12
-
 5
 
 Auf Aufforderung der Gemeinde oder des Regierungsstatthalteramts sind insbesondere nachzureichen: *
@@ -662,6 +686,14 @@ Art. 28 *
 
 …
 
+1)
+
+Entspricht dem bisherigen Absatz 3
+
+13
+
+935.111
+
 8 Übergangs- und Schlussbestimmungen
 Art. 29
 Überzeitbewilligungen
@@ -680,14 +712,7 @@ Jahresbewilligung der Regierungsstatthalterin oder des Regierungsstatthalters
 werden die Abgaben ab 1. Juli 1994 nach neuem Recht bezogen.
 3
 
-1)
-
 Bereits früher bezahlte Abgaben werden angerechnet.
-Entspricht dem bisherigen Absatz 3
-
-13
-
-935.111
 
 Art. 31
 Aufhebung von Erlassen
@@ -717,15 +742,17 @@ Art. T2-1 *
 1
 Artikel 18f ist ab dem 1. Juli 2019 anwendbar.
 
+935.111
 Bern, 13. April 1994
 
+14
 Im Namen des Regierungsrates
 Der Präsident: Fehr
 Der Staatsschreiber: Nuspliger
 
-935.111
+15
 
-14
+935.111
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -948,7 +975,7 @@ BAG-Fundstelle
 18-066
 18-066
 
-15
+935.111
 Beschluss
 19.09.2018
 19.09.2018
@@ -991,8 +1018,9 @@ Beschluss
 19.09.2018
 19.09.2018
 19.09.2018
+20.11.2019
 
-935.111
+16
 Inkrafttreten
 01.01.2019
 01.01.2019
@@ -1035,6 +1063,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
 
 Element
 Art. 10a
@@ -1078,6 +1107,7 @@ Art. 25 Abs. 3, a
 Art. 25 Abs. 4
 Titel T2
 Art. T2-1
+Art. 18d1
 
 Änderung
 eingefügt
@@ -1119,6 +1149,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -1164,10 +1195,11 @@ BAG-Fundstelle
 18-066
 18-066
 18-066
+19-084
+
+17
 
 935.111
-
-16
 
 Änderungstabelle - nach Artikel
 Element
@@ -1200,6 +1232,7 @@ Art. 18b
 Titel 5
 Art. 18c
 Art. 18d
+Art. 18d1
 Art. 18e
 Art. 18f
 Art. 18g
@@ -1212,7 +1245,6 @@ Art. 19 Abs. 1, d
 Art. 19 Abs. 1, e
 Art. 19 Abs. 1, f
 Art. 19 Abs. 1, g
-Art. 19 Abs. 1, h
 
 Beschluss
 13.04.1994
@@ -1244,7 +1276,7 @@ Beschluss
 19.09.2018
 19.09.2018
 19.09.2018
-19.09.2018
+20.11.2019
 19.09.2018
 19.09.2018
 19.09.2018
@@ -1288,7 +1320,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
+01.01.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1335,13 +1367,13 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1376,7 +1408,7 @@ BAG-Fundstelle
 18-066
 18-066
 18-066
-18-066
+19-084
 18-066
 18-066
 18-066
@@ -1390,8 +1422,9 @@ BAG-Fundstelle
 18-066
 18-066
 
-17
+935.111
 Element
+Art. 19 Abs. 1, h
 Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 19 Abs. 3
@@ -1434,8 +1467,9 @@ Art. T1-1
 Titel T2
 Art. T2-1
 
-935.111
+18
 Beschluss
+19.09.2018
 20.03.2002
 19.09.2018
 19.09.2018
@@ -1479,6 +1513,7 @@ Beschluss
 19.09.2018
 
 Inkrafttreten
+01.01.2019
 01.06.2002
 01.01.2019
 01.01.2019
@@ -1522,6 +1557,7 @@ Inkrafttreten
 01.01.2019
 
 Änderung
+aufgehoben
 geändert
 aufgehoben
 eingefügt
@@ -1565,6 +1601,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+18-066
 02-24
 18-066
 18-066
