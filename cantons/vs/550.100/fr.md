@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2517/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2828/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>de la loi sur la police cantonale
 
 (OPol)
 
-du 20.12.2017 (état 01.01.2019)
+du 20.12.2017 (état 01.01.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -375,9 +375,9 @@ ordonne:[^1]
 
 <sup>1</sup> Les policiers éviteront, y compris hors service, tout comportement de nature à porter atteinte au crédit de leur fonction.
 
-###### Art. 44 Procédure disciplinaire relative au blâme
+###### Art. 44 Mesures administratives \*
 
-<sup>1</sup> Les dispositions de la loi sur le personnel de l'Etat du Valais s'appliquent lors d'une procédure disciplinaire relative au blâme.
+<sup>1</sup> Les dispositions de la loi sur le personnel de l'Etat du Valais s'appliquent pour les mesures administratives. \*
 
 ## 4.2 Auxiliaires de police
 
@@ -516,12 +516,16 @@ RCV BO/Abl. 52/2017
 | 20.12.2017 | 01.01.2018 | Acte législatif | première version | BO/Abl. 52/2017 |
 | 03.04.2019 | 01.01.2019 | Art. 58 al. 1, b) | abrogé | RO/AGS 2019-040 |
 | 03.04.2019 | 01.01.2019 | Art. 58 al. 2 | introduit | RO/AGS 2019-040 |
+| 18.12.2019 | 01.01.2020 | Art. 44 | titre modifié | RO/AGS 2020-011 |
+| 18.12.2019 | 01.01.2020 | Art. 44 al. 1 | modifié | RO/AGS 2020-011 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.12.2017 | 01.01.2018 | première version | BO/Abl. 52/2017 |
+| Art. 44 | 18.12.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-011 |
+| Art. 44 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 58 al. 1, b) | 03.04.2019 | 01.01.2019 | abrogé | RO/AGS 2019-040 |
 | Art. 58 al. 2 | 03.04.2019 | 01.01.2019 | introduit | RO/AGS 2019-040 |
 
