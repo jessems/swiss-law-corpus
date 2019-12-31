@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/118405/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/118409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses catholiques romaines du
 canton de Berne
-du 06.06.2012 (état au 01.01.2019)
+du 06.06.2012 (état au 01.01.2020)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
@@ -302,7 +302,8 @@ du Gurten jusqu'au point de jonction avec la Gurtentalstrasse, de là,
 par cette rue en direction de l'est jusqu'à la limite de la commune de
 Kehrsatz;
 c * la commune de Belp, la localité de Gelterfingen de la commune de
-Kirchdorf, les communes de Kaufdorf, de Kehrsatz, de Kirchenthurnen, de Niedermuhlern, de Rümligen, de Toffen et de Wald (BE).
+Kirchdorf, les communes de Kaufdorf et de Kehrsatz, la localité de
+Kirchenthurnen de la commune de Thurnen, les communes de Niedermuhlern, de Rümligen, de Toffen et de Wald (BE).
 14.12 Paroisse de langue française de Berne et environs: Elle englobe les territoires des paroisses qui composent la paroisse générale de Berne et environs. Elle comprend toutes les personnes de confession catholique romaine de langue française. Les membres de la paroisse catholique romaine de langue française peuvent passer dans la paroisse de leur lieu
 de domicile.
 
@@ -327,8 +328,9 @@ Région administrative germanophone de l'Oberland, Arrondissement administratif 
 a * les communes de l'arrondissement administratif de Thoune sans les
 localités de Niederstocken et d'Oberstocken de la commune de Stocken-Höfen et la commune de Reutigen,
 b * les communes de l'arrondissement administratif de Berne-Mittelland
-de Gerzensee, de Jaberg, de Kirchdorf, de Lohnstorf, la localité de
-Mühledorf BE de la commune de Kirchdorf, la commune de Mühlethurnen, la localité de Noflen de la commune de Kirchdorf, les communes de Riggisberg et de Rüeggisberg.
+de Gerzensee, de Jaberg, de Kirchdorf, la localité de Lohnstorf de la
+commune de Thurnen, la localité de Mühledorf BE de la commune
+de Kirchdorf, la localité de Mühlethurnen de la commune de Thurnen, la localité de Noflen de la commune de Kirchdorf, les communes de Riggisberg et de Rüeggisberg.
 Art. A1-8
 
 Arrondissement administratif du Haut-Simmental et de Gessenay
@@ -348,12 +350,13 @@ Frutigen, de Kandergrund, de Kandersteg et de Reichenbach im Kandertal.
 20. Kirchgemeinde Spiez: Elle comprend
 a
 les communes mixtes d'Aeschi bei Spiez, de Därstetten, de Diemtigen, d'Erlenbach im Simmental, de Krattigen, d'Oberwil im Simmental, de Spiez et de Wimmis,
-b
-les communes de l'arrondissement administratif de Thoune de Niederstocken, d'Oberstocken et de Reutigen.
 
 9
 
 411.31
+b
+
+les communes de l'arrondissement administratif de Thoune de Niederstocken, d'Oberstocken et de Reutigen.
 
 Art. A1-10 Arrondissement administratif d'Interlaken-Oberhasli
 1
@@ -451,6 +454,14 @@ Entrée en vigueur
 
 01.01.2019
 
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
 Elément
 
 Modification
@@ -492,6 +503,10 @@ Art. A1-3 al. 1, 9.,
 a
 Art. A1-6 al. 1,
 14.4, b
+Art. A1-6 al. 1,
+14.11, c
+Art. A1-7 al. 1,
+17., b
 
 première version
 modifié
@@ -563,6 +578,14 @@ modifié
 
 18-100
 
+modifié
+
+19-067
+
+modifié
+
+19-067
+
 11
 
 411.31
@@ -612,12 +635,16 @@ Art. A1-6 al. 1,
 14.8, b
 Art. A1-6 al. 1,
 14.11, c
+Art. A1-6 al. 1,
+14.11, c
 Art. A1-6 al. 2, 15.
 Art. A1-6 al. 2, 15.
 Art. A1-6 al. 2, 16.
 Art. A1-6 al. 2, 16.
 Art. A1-7 al. 1,
 17., a
+Art. A1-7 al. 1,
+17., b
 Art. A1-7 al. 1,
 17., b
 Art. A1-10 al. 1,
@@ -713,6 +740,14 @@ modifié
 
 17-062
 
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
 06.11.2013
 22.11.2017
 06.11.2013
@@ -744,6 +779,14 @@ modifié
 modifié
 
 17-062
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
 
 06.11.2013
 
