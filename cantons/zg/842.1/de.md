@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/109868/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/243175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20596"
 format: "pdf"
 ---
@@ -16,22 +16,20 @@ Kanton Zug
 Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung
 (EG KVG)
-Vom 29. Februar 1996 (Stand 1. Januar 2012)
+Vom 29. Februar 1996 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 97 des Bundesgesetzes über die Krankenversicherung
-(KVG)1) und § 41 Bst. b der Kantonsverfassung,
+(KVG)1) und § 41 Abs. 1 Bst. b der Kantonsverfassung, *
 beschliesst:
 
 1. Allgemeines
 § 1
 Geltungsbereich
 1
-Dieses Gesetz regelt den Vollzug der obligatorischen Krankenpflegeversi­
-cherung und sichert den Rechtsschutz.
+Dieses Gesetz regelt den Vollzug der obligatorischen Krankenpflegeversicherung und sichert den Rechtsschutz.
 2
-Für die Prämienverbilligung gilt das Gesetz betreffend individuelle Prämi­
-enverbilligung in der Krankenpflegeversicherung vom 15. Dezember
+Für die Prämienverbilligung gilt das Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung vom 15. Dezember
 19942).
 
 2. Organisation und Zuständigkeiten
@@ -60,7 +58,7 @@ Regierungsrat
 Der Regierungsrat ist zuständig für
 a) die Genehmigung von Tarifverträgen und die Festsetzung von Tarifen
 (Art. 46 ff. KVG),
-b) die Spital­ und Pflegeheimversorgung (Spitalliste, Art. 39 KVG),
+b) die Spital- und Pflegeheimversorgung (Spitalliste, Art. 39 KVG),
 c) die Einführung von Globalbudgets (Art. 51 KVG),
 d) Massnahmen zur Eindämmung der Kostenentwicklung (Art. 54 und
 55 KVG).
@@ -74,14 +72,11 @@ Die Gesundheitsdirektion nimmt unter Vorbehalt der Zuständigkeiten des
 Regierungsrates und der Gemeinden alle Aufgaben wahr, die gemäss KVG
 dem Kanton übertragen sind. *
 2
-Sie ist Meldestelle für Leistungserbringer, die sich nicht den Bestimmun­
-gen des KVG unterstellen (Art. 44 Abs. 2 KVG).
+Sie ist Meldestelle für Leistungserbringer, die sich nicht den Bestimmungen des KVG unterstellen (Art. 44 Abs. 2 KVG).
 § 5
 Gemeinden
 1
-Die Einwohnergemeinden sorgen für die Einhaltung der Versicherungs­
-pflicht und weisen versicherungspflichtige Personen ohne Versicherungs­
-schutz einem Krankenversicherer zu (Art. 6 KVG). *
+Die Einwohnergemeinden sorgen für die Einhaltung der Versicherungspflicht und weisen versicherungspflichtige Personen ohne Versicherungsschutz einem Krankenversicherer zu (Art. 6 KVG). Die Einwohnergemeinde kann die Aufgabe an Dritte übertragen. *
 2
 Bei der Umsetzung von Art. 64a KVG sind die Bürgergemeinden für die
 an ihrem Heimatort wohnenden Bürgerinnen und Bürger zuständig, die
@@ -104,33 +99,28 @@ sichergestellt.
 § 5b *
 Anforderungen an die Leistungserbringer
 1
-Leistungsaufträge können Spitälern erteilt werden, welche die bundes­
-rechtlichen Voraussetzungen erfüllen und zusätzlich
+Leistungsaufträge können Spitälern erteilt werden, welche die bundesrechtlichen Voraussetzungen erfüllen und zusätzlich
 a) die Aufnahmebereitschaft für Zuger Patientinnen und Patienten in der
 allgemeinen Abteilung garantieren, und zwar unabhängig von der
 Kostendeckung im konkreten Fall;
 b) eine auf langfristige Erfüllung des Leistungsauftrags ausgerichtete
 wirtschaftliche Grundausstattung nachweisen;
-c) sich im Rahmen der Aus­ und Weiterbildung des Spitalpersonals en­
-gagieren;
+c) sich im Rahmen der Aus- und Weiterbildung des Spitalpersonals engagieren;
 d) die konzeptionelle Nachbetreuung ihrer Patientinnen und Patienten
 über Schnittstellen wie zum Beispiel den Übergang ins Pflegeheim
 oder in die Rehabilitation gewährleisten;
 e) eine Kostenrechnung aufweisen, die eine sachgerechte Abgrenzung
 der Kosten für allfällige gemeinwirtschaftliche Leistungen, für die
-verschiedenen Versicherungsbereiche und für die weiteren Dienstleis­
-tungen ermöglicht.
+verschiedenen Versicherungsbereiche und für die weiteren Dienstleistungen ermöglicht.
 2
-Die Spitäler müssen die Anforderungen im Zeitpunkt der Auftragsertei­
-lung erfüllen oder zumindest auf den Zeitpunkt der Leistungserbringung zu­
-sichern.
+Die Spitäler müssen die Anforderungen im Zeitpunkt der Auftragserteilung erfüllen oder zumindest auf den Zeitpunkt der Leistungserbringung zusichern.
 § 5c *
 Leistungsaufträge
 1
 Die Leistungsaufträge werden nach medizinischen Leistungseinheiten und
-­gruppen erteilt.
+-gruppen erteilt.
 2
-Für Leistungseinheiten und ­gruppen können Bedingungen und Auflagen
+Für Leistungseinheiten und -gruppen können Bedingungen und Auflagen
 wie Mindestfallzahlen vorgesehen werden.
 3
 Die Leistungen müssen hinreichend und klar benannt und abgegrenzt sein
@@ -140,8 +130,7 @@ Ein marginaler Bedarf oder ein marginales Leistungsangebot muss für die
 Spitalliste nicht berücksichtigt werden, wenn die Versorgung dennoch
 gewährleistet ist.
 5
-Als Massnahmen zur regulativen Steuerung der Kosten und Mengen kön­
-nen insbesondere Mengenbegrenzungen (wie beispielsweise die maximale
+Als Massnahmen zur regulativen Steuerung der Kosten und Mengen können insbesondere Mengenbegrenzungen (wie beispielsweise die maximale
 Bettenkapazität oder Grenzkosten) vorgesehen werden.
 § 5d *
 Pflegeheime
@@ -163,8 +152,7 @@ zuständige kantonale Behörde (Durchführungsstelle).
 2
 Die Durchführungsstelle ist für die administrative Abwicklung zuständig.
 Sie gewährleistet insbesondere den Informationsfluss von den Versicherern
-zu den Gemeinden, wickelt die Zahlungen ab und führt die Liste der Ver­
-sicherten mit Leistungsaufschub.
+zu den Gemeinden, wickelt die Zahlungen ab und führt die Liste der Versicherten mit Leistungsaufschub.
 3
 Der Regierungsrat bezeichnet im Einvernehmen mit den Gemeinden die
 Revisionsstelle nach Art. 64a Abs. 3 KVG.
@@ -175,13 +163,10 @@ Schuldner, die betrieben werden.
 Leistungsaufschub
 1
 Die zuständige Gemeinde verfügt für Versicherte, die vom Versicherer
-betrieben werden, spätestens bei Vorliegen des Verlustscheines die Aufnah­
-me in die Liste nach Art. 64a Abs. 7 KVG (Leistungsaufschub). Ausgenom­
-men sind minderjährige Versicherte.
+betrieben werden, spätestens bei Vorliegen des Verlustscheines die Aufnahme in die Liste nach Art. 64a Abs. 7 KVG (Leistungsaufschub). Ausgenommen sind minderjährige Versicherte.
 2
-Leistungserbringer mit einer KVG­Zulassung sind im Hinblick auf eine
-konkrete Leistung berechtigt, Auskunft darüber zu erhalten, ob eine be­
-stimmte Person aktuell auf der Liste verzeichnet ist.
+Leistungserbringer mit einer KVG-Zulassung sind im Hinblick auf eine
+konkrete Leistung berechtigt, Auskunft darüber zu erhalten, ob eine bestimmte Person aktuell auf der Liste verzeichnet ist.
 3
 Der Regierungsrat regelt das Nähere.
 § 5g *
@@ -194,17 +179,15 @@ Die Gemeinden tragen die Kosten der Durchführungsstelle.
 § 5h *
 Rechtsmittel
 1
-Gegen Verfügungen der Gemeinden kann innert 20 Tagen seit der Mittei­
-lung bei der zuständigen Gemeinde schriftlich und begründet Einsprache er­
-hoben werden.
+Gegen Verfügungen der Gemeinden kann innert 20 Tagen seit der Mitteilung bei der zuständigen Gemeinde schriftlich und begründet Einsprache erhoben werden.
+
 4
 
 842.1
 2
 
 Gegen Einspracheentscheide der Gemeinden kann innert 30 Tagen seit der
-Mitteilung beim Verwaltungsgericht des Kantons Zug schriftlich und be­
-gründet Beschwerde geführt werden.
+Mitteilung beim Verwaltungsgericht des Kantons Zug schriftlich und begründet Beschwerde geführt werden.
 
 3a. Rechtspflege *
 § 6
@@ -216,10 +199,7 @@ das Verwaltungsgericht.
 § 6bis *
 Kostengutsprache
 1
-Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das Er­
-löschen des Anspruchs und die Rückerstattung richten sich nach den Be­
-stimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialver­
-sicherungsrechts vom 6. Oktober 2000 (ATSG)1).
+Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das Erlöschen des Anspruchs und die Rückerstattung richten sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)3).
 § 7
 Zivilrechtspflege
 1
@@ -241,10 +221,9 @@ oder eine Vertreterin der beteiligten Parteien.
 Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a) das Einführungsgesetz zum Bundesgesetz über die Kranken­ und Un­
-fallversicherung vom 19. November 19702);
-1)
-2)
+a) das Einführungsgesetz zum Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 19704);
+3)
+4)
 
 SR 830.1
 GS 20, 125
@@ -252,12 +231,12 @@ GS 20, 125
 5
 
 842.1
-§ 23 des Gesetzes über das Spitalwesen vom 20. Februar 19751).
+§ 23 des Gesetzes über das Spitalwesen vom 20. Februar 19755).
 
 b)
 § 10
 
-Änderung bisherigen Rechts2)
+Änderung bisherigen Rechts6)
 
 § 11
 Inkrafttreten
@@ -265,18 +244,17 @@ Inkrafttreten
 Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung rückwirkend auf den 1. Januar 1996 in Kraft.
 
-1)
-2)
+5)
+6)
 
 6
 
 GS 20, 545
-Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abge­
-druckt.
+Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
 
 842.1
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
 29.02.1996
 22.12.1998
@@ -300,6 +278,8 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
+29.11.2018
+29.11.2018
 
 Inkrafttreten
 01.01.1996
@@ -324,6 +304,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -348,6 +330,8 @@ Titel 3.
 § 5g
 § 5h
 Titel 3a.
+Ingress
+§ 5 Abs. 1
 
 Änderung
 Erstfassung
@@ -372,6 +356,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 25, 257
@@ -396,17 +382,21 @@ GS 31, 389
 GS 31, 389
 GS 31, 389
 GS 31, 389
+GS 2019/081
+GS 2019/081
 
 7
 
 842.1
 
-Änderungstabelle ­ Nach Artikel
+Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 § 2 Abs. 1, b)
 §4
 § 4 Abs. 1
+§ 5 Abs. 1
 § 5 Abs. 1
 § 5 Abs. 1
 § 5 Abs. 2
@@ -430,11 +420,13 @@ Titel 3a.
 
 Beschluss
 29.02.1996
+29.11.2018
 22.12.1998
 22.12.1998
 22.12.1998
 30.10.2008
 27.10.2011
+29.11.2018
 27.10.2011
 29.09.2011
 29.09.2011
@@ -454,11 +446,13 @@ Beschluss
 
 Inkrafttreten
 01.01.1996
+01.01.2020
 01.01.1999
 01.01.1999
 01.01.1999
 01.03.2009
 01.01.2012
+01.01.2020
 01.01.2012
 01.01.2012
 01.01.2012
@@ -479,7 +473,9 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -502,11 +498,13 @@ aufgehoben
 
 GS Fundstelle
 GS 25, 257
+GS 2019/081
 GS 26, 191
 GS 26, 191
 GS 26, 191
 GS 30, 1
 GS 31, 389
+GS 2019/081
 GS 31, 389
 GS 31, 319
 GS 31, 319
