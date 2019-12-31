@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.11"
 title: "Altersbetreuungs- und Pflegeverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/941.11/versions/2375/show_as_json"
+version: "2020-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/941.11/versions/2512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4176"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Altersbetreuungs- und Pflegeverordnung
 
 (APV)
 
-Vom 20.03.2018 (Stand 01.01.2019)
+Vom 20.03.2018 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -121,9 +121,9 @@ beschliesst:
 
 ###### § 10a \* Kostenrechnung und Leistungsstatistik
 
-<sup>1</sup> Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung und die Leistungsstatistik gemäss den Ziff. 7–10 und 12 der Erfassungsmethodik der Fachgruppe Monitoring vom Dezember 2018[^6].
+<sup>1</sup> Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung, die Anlagebuchhaltung und die Leistungsstatistik gemäss der Erfassungsmethodik der Fachgruppe Monitoring APH vom Dezember 2019[^6]. \*
 
-<sup>2</sup> Sie lassen sich die Einhaltung der Erfassungsmethodik durch die Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, ein.
+<sup>2</sup> Sie lassen sich die Einhaltung der Erfassungsmethodik durch eine akkreditierte Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, bis Ende Mai des Folgejahres ein. \*
 
 ###### § 11 Verspätete oder unvollständige Einreichung
 
@@ -204,6 +204,8 @@ GS 2018.020
 | 20.03.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.020 |
 | 06.02.2019 | 01.01.2019 | § 9 Abs. 1 | geändert | GS 2019.007 |
 | 06.02.2019 | 01.01.2019 | § 10a | eingefügt | GS 2019.007 |
+| 03.12.2019 | 01.01.2020 | § 10a Abs. 1 | geändert | GS 2019.072 |
+| 03.12.2019 | 01.01.2020 | § 10a Abs. 2 | geändert | GS 2019.072 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -212,13 +214,15 @@ GS 2018.020
 | Erlass | 20.03.2018 | 01.01.2018 | Erstfassung | GS 2018.020 |
 | § 9 Abs. 1 | 06.02.2019 | 01.01.2019 | geändert | GS 2019.007 |
 | § 10a | 06.02.2019 | 01.01.2019 | eingefügt | GS 2019.007 |
+| § 10a Abs. 1 | 03.12.2019 | 01.01.2020 | geändert | GS 2019.072 |
+| § 10a Abs. 2 | 03.12.2019 | 01.01.2020 | geändert | GS 2019.072 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 2018.005, SGS 941
 [^3]: GS 2018.005, SGS 941
 [^4]: GS 2018.005, SGS 941
 [^5]: GS 2018.005, SGS 941
-[^6]: https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-gesundheit/alter/pflegefinanzierung/pflegefinanzierung-dateien/2018_12_Erfassungsmethodik-APH_definitiv.pdf
+[^6]: https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-gesundheit/alter/pflegefinanzierung/pflegefinanzierung-dateien/2020_VO-Erfassungsmethodik-APH_B3-EM.pdf
 [^7]: GS 2015.088, SGS 143.51
 [^8]: GS 2018.005, SGS 941
 [^9]: GS 2018.005, SGS 941
