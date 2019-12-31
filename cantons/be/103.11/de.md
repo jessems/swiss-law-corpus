@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.11"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/129918/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/236242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23105"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 103.11
 
 Publikationsverordnung (PuV)
-vom 23.06.1993 (Stand 01.07.2014)
+vom 23.06.1993 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13, 20 und 29 des Publikationsgesetzes vom 18. Januar
-1993 (PuG1)),
-auf Antrag der Staatskanzlei,
+1993 (PuG)1),
+auf Antrag der Staatskanzlei, *
 beschliesst:
 
 1 Bernische Amtliche Gesetzessammlung (BAG)
@@ -86,118 +86,155 @@ Zeitpunkt des Inkrafttretens
 1
 Die Veröffentlichung erfolgt unter Hinweis auf das Inkrafttreten des Erlasses.
 
-2 Amtsblätter
-2.1 Erscheinen und Abonnement *
+2 Amtsblatt des Kantons Bern *
+2.1 … *
 Art. 4 *
 Erscheinen
 1
-Die Amtsblätter erscheinen wöchentlich.
-Art. 5 *
-Abonnement
-1
-Die Amtsblätter können abonniert werden.
-Art. 6 *
-
-…
-
-Art. 7 *
-
-…
-
-2.2 Veröffentlichungen im amtlichen Teil
-Art. 8 *
-Kantonale Behörden
-1
-Die Beziehungen zwischen den Kantonsbehörden und der Verlegerin oder
-dem Verleger werden in einem Verlagsvertrag geregelt.
+Das Amtsblatt des Kantons Bern (Amtsblatt) erscheint wöchentlich. *
 2
 
-Der Verlagsvertrag bezeichnet die Veröffentlichungen kantonaler Behörden,
-die kostenlos erfolgen.
+Es wird ausschliesslich in elektronischer Form herausgegeben. *
+
+3
+
+Die Einsichtnahme im Internet ist kostenlos. *
+
+4
+
+Das Amtsblatt wird auf der vom Bund betriebenen Publikationsplattform gemäss Artikel 5 Absatz 3 der eidgenössischen Verordnung vom 15. Februar
+2006 über das Schweizerische Handelsamtsblatt (Verordnung SHAB, VSHAB)2) veröffentlicht. *
+Art. 4a *
+Sprachen
+1
+Das Amtsblatt enthält Veröffentlichungen in deutscher und in französischer
+Sprache.
+2
+
+Die Veröffentlichung erfolgt in jener Amtssprache, in der die Meldung (Art. 4b)
+auf der Publikationsplattform eingeht.
 1)
+2)
 
 BSG 103.1
+SR 221.415
 
 3
 
 103.11
 
-Art. 9
-Bund, andere Kantone und Gemeinden
-1
-Der Bund, die andern Kantone und die Gemeinden verkehren direkt mit den
-Verlegerinnen und Verlegern.
-2
-
-Die Veröffentlichung erfolgt entgeltlich. Vorbehalten bleibt Artikel 10.
-
-Art. 10
-Veröffentlichungen im Vormundschaftswesen
-1
-Die Veröffentlichungen anderer Kantone in Vormundschaftssachen sind
-kostenlos, wenn sie minderbemittelte Personen mit Heimatort im Kanton Bern
-betreffen.
-2
-
-Diese Veröffentlichungen sind bei der Einsendung an die Verlegerinnen und
-Verleger besonders zu kennzeichnen.
-
-2.3 Inhalt des nichtamtlichen Teils
-Art. 11
-Grundsatz
-1
-Die Amtsblätter dürfen einen nichtamtlichen Teil enthalten, welcher vom amtlichen Teil klar zu trennen ist.
-2
-
-Für den nichtamtlichen Teil haben die Verleger den Grundsatz der konfessionellen und politischen Neutralität zu beachten. Vorbehalten bleibt Artikel 12.
 3
 
-Ausgeschlossen sind Inserate, welche die öffentliche Ruhe und Ordnung gefährden oder gegen die Sittlichkeit verstossen.
-Art. 12
-Politische Veröffentlichungen
+Soll eine Veröffentlichung in beiden Amtssprachen erfolgen, muss eine Meldung pro Amtssprache gemacht werden.
+Art. 4b *
+Meldung
 1
-Gestattet sind folgende politische Inserate, die nicht zugleich kommerzielle
-oder ähnliche Werbung enthalten dürfen:
-a
+Als Meldung gilt ein amtlicher Text in einer der Amtssprachen, der als Einheit
+zu veröffentlichen ist.
+Art. 5–7 *
 
-Ankündigungen von politischen Veranstaltungen wie Vorträge und Orientierungsversammlungen,
+…
+
+2.2 … *
+Art. 7a *
+Meldestellen
+1
+Meldestellen sind öffentliche Organe sowie Private, die berechtigt oder verpflichtet sind, Meldungen im Amtsblatt zu veröffentlichen. Dazu gehören
+a
 b
-Inserate, mit denen für oder gegen die Unterzeichnung von Initiativen, Referenden und Petitionen geworben wird,
-c * Veröffentlichungen im Zusammenhang mit Wahlen und Abstimmungen
-von Bund, Kanton, Amtsbezirken, Verwaltungsregionen und -kreisen sowie Gemeinden.
+c
+d
+
+die Organe des Kantons, seiner Anstalten und Körperschaften,
+die Organe der Gemeinden, ihrer Anstalten und von Körperschaften, die
+dem Gemeindegesetz vom 16. März 1998 (GG)2) unterstellt sind,
+die Organe des Bundes, anderer Kantone oder ausserkantonaler Gemeinden,
+Private, soweit ihnen von Kanton oder Gemeinden die Erfüllung öffentlicher Aufgaben übertragen ist oder sie aufgrund des Bundesrechts, des
+kantonalen Rechts oder des Gemeinderechts zur Veröffentlichung verpflichtet sind.
+
+Art. 7b *
+Verantwortung
+1
+Die Meldestellen sind für die inhaltliche und formelle Richtigkeit der Meldungen verantwortlich.
+Art. 7c *
+
+Meldeverfahren
+1. Grundsatz der Registrierung
+1
+Die Meldestellen registrieren sich selbst auf der Publikationsplattform.
 2
-Politische Veröffentlichungen müssen den Namen der für das Inserat verantwortlichen natürlichen oder juristischen Person, bei Gruppen ohne eigene
-Rechtspersönlichkeit den Namen mindestens einer verantwortlichen Person
-enthalten.
+
+Der Plattformbetreiber gibt den Meldestellen den Zugriff auf die Publikationsplattform frei. Im Zweifelsfall nimmt er vorher mit der zuständigen Stelle der
+Staatskanzlei Rücksprache.
+3
+
+Registrierte Meldestellen reichen ihre Meldungen elektronisch auf der Publikationsplattform ein.
+
+2)
+
+BSG 170.11
 
 103.11
 
 4
 
-Art. 13
-Beilagen
+Art. 7d *
+2. Ausnahme
 1
-Gesteckte Beilagen dürfen keinen politischen Inhalt aufweisen.
-Art. 14
-Abweisung unzulässiger Veröffentlichungen
-1
-Die Verlegerin oder der Verleger weist unzulässige Inserate oder Beilagen ab.
+Meldestellen, die nur vereinzelt im Amtsblatt publizieren, können auf eine Registrierung und somit auf einen Zugriff auf die Publikationsplattform verzichten.
 2
 
-Die Abweisung erfolgt auf Verlangen schriftlich. Sie ist zu begründen und mit
-einer Rechtsmittelbelehrung zu versehen.
-Art. 15
-Rechtsmittel
+Sie reichen ihre Meldungen bei der zuständigen Stelle der Staatskanzlei ein.
+
+Art. 7e *
+Datensicherheit
 1
-Gegen die Verfügung der Verlegerin oder des Verlegers kann bei der Staatskanzlei Beschwerde erhoben werden. *
+Die Daten des Amtsblatts werden mit einer elektronischen Signatur oder einem elektronischen Siegel gemäss Artikel 8 Absatz 2 VSHAB versehen.
 2
 
-…*
+Die Staatskanzlei bewahrt die Daten der veröffentlichten Meldungen, die ihr
+der Plattformbetreiber regelmässig zustellt, an einem sicheren Ort auf.
+Art. 7f *
+Publikationsgebühr
+1
+Die Publikationsgebühr beträgt 20 Franken pro Meldung.
+2
 
-3
+a
+b
+c
 
-Im übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über
-die Verwaltungsrechtspflege (VRPG)1). *
+Sie wird erhoben
+bei den Meldestellen gemäss Artikel 7a Absatz 1 Buchstaben b bis d,
+bei den Organen der kantonalen Anstalten und Körperschaften gemäss
+Artikel 7a Absatz 1 Buchstabe a,
+bei den Organen des Kantons gemäss Artikel 7a Absatz 1 Buchstabe a,
+wenn diese die Publikationsgebühr auf einen Dritten überwälzen können.
+
+Art. 7g *
+Zugriff auf Meldungen
+1
+Der Zugriff auf Meldungen über die Suchfunktion im Internet ist für eine unbestimmte Zeitdauer möglich, sofern die Meldestellen ihn nicht einschränken.
+2
+
+Wird eine Meldung sowohl im Schweizerische Handelsamtsblatt (SHAB) als
+auch im Amtsblatt veröffentlicht, richtet sich die Dauer des Zugriffs auf Meldungen gemäss Artikel 11 VSHAB.
+Art. 7h *
+Zugriff auf Meldungen mit Personendaten
+1
+Bei Meldungen mit Personendaten schränken die Meldestellen die Dauer der
+Zugriffsmöglichkeit über die Suchfunktion im Internet ein, jedoch nicht auf weniger als einen Monat. Der Zugriff über die Suchfunktion ist so lange zulässig, bis
+der Zweck der Veröffentlichung erfüllt ist.
+Art. 8–10 * …
+
+2.3 … *
+Art. 11–15 *
+
+…
+
+5
+
+103.11
 
 3 Bernische Systematische Gesetzessammlung (BSG)
 Art. 16 *
@@ -227,14 +264,8 @@ Bisherige Verträge
 1
 Die beim Inkrafttreten der Verordnung bestehenden Verträge gelten bis zum
 31. Dezember 1994 weiter.
-1)
-
-BSG 155.21
-
-5
 2
 
-103.11
 Sie können gemäss Artikel 6 Absatz 2 verlängert werden.
 
 Art. 21
@@ -278,6 +309,28 @@ Beschluss
 14.05.2014
 14.05.2014
 14.05.2014
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 
 Inkrafttreten
 01.01.1994
@@ -300,6 +353,28 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -322,6 +397,28 @@ Art. 17
 Art. 18
 Titel 4
 Art. 19
+Ingress
+Titel 2
+Titel 2.1
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 4a
+Art. 4b
+Art. 5
+Titel 2.2
+Art. 7a
+Art. 7b
+Art. 7c
+Art. 7d
+Art. 7e
+Art. 7f
+Art. 7g
+Art. 7h
+Art. 8
+Art. 9
+Art. 10
 
 Änderung
 Erstfassung
@@ -341,6 +438,28 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -366,27 +485,298 @@ BAG-Fundstelle
 14-49
 14-49
 14-49
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
 
 7
+Beschluss
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 
 103.11
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Titel 2.3
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+
+103.11
+
+8
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 1
 Art. 1a
 Art. 2 Abs. 1
 Art. 2 Abs. 2
+Titel 2
+Titel 2.1
 Titel 2.1
 Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 4a
+Art. 4b
+Art. 5
 Art. 5
 Art. 6
 Art. 7
+Titel 2.2
+Art. 7a
+Art. 7b
+Art. 7c
+Art. 7d
+Art. 7e
+Art. 7f
+Art. 7g
+Art. 7h
 Art. 8
+Art. 8
+Art. 9
+Art. 10
+Titel 2.3
+Art. 11
+Art. 12
 Art. 12 Abs. 1, c
+Art. 13
+Art. 14
+Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 2
+
+Beschluss
+23.06.1993
+18.09.2019
+14.05.2014
+14.05.2014
+14.05.2014
+14.05.2014
+18.09.2019
+14.05.2014
+18.09.2019
+14.05.2014
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+14.05.2014
+18.09.2019
+18.10.2006
+14.05.2014
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.10.2006
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+14.10.2009
+18.09.2019
+18.09.2019
+18.09.2019
+29.10.2008
+29.10.2008
+
+Inkrafttreten
+01.01.1994
+01.01.2020
+01.07.2014
+01.07.2014
+01.07.2014
+01.07.2014
+01.01.2020
+01.07.2014
+01.01.2020
+01.07.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.07.2014
+01.01.2020
+01.01.2007
+01.07.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2007
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2010
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2009
+01.01.2009
+
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+
+BAG-Fundstelle
+1993 d 443 | f 464
+19-051
+14-49
+14-49
+14-49
+14-49
+19-051
+14-49
+19-051
+14-49
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+14-49
+19-051
+06-107
+14-49
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+06-107
+19-051
+19-051
+19-051
+19-051
+19-051
+19-051
+09-119
+19-051
+19-051
+19-051
+08-122
+08-122
+
+9
+Element
 Art. 15 Abs. 3
 Art. 16
 Art. 17
@@ -394,21 +784,8 @@ Art. 18
 Titel 4
 Art. 19
 
+103.11
 Beschluss
-23.06.1993
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-18.10.2006
-14.05.2014
-18.10.2006
-14.10.2009
-29.10.2008
-29.10.2008
 29.10.2008
 14.05.2014
 14.05.2014
@@ -417,20 +794,6 @@ Beschluss
 14.05.2014
 
 Inkrafttreten
-01.01.1994
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.01.2007
-01.07.2014
-01.01.2007
-01.01.2010
-01.01.2009
-01.01.2009
 01.01.2009
 01.07.2014
 01.07.2014
@@ -439,20 +802,6 @@ Inkrafttreten
 01.07.2014
 
 Änderung
-Erstfassung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -461,20 +810,6 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
-1993 d 443 | f 464
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-06-107
-14-49
-06-107
-09-119
-08-122
-08-122
 08-122
 14-49
 14-49
