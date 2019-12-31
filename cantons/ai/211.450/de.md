@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.450"
 title: "Verordnung über die Schätzung von Grundstücken"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.450/versions/1522/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.450/versions/1709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/805"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Schätzung von Grundstücken
 
-vom 26.02.2007 (Stand 01.12.2014)
+vom 26.02.2007 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -124,9 +124,7 @@ beschliesst:
 
 <sup>1</sup> Die Steuerverwaltung hat das Recht, gegen das Ergebnis von Schätzungen Rechtsmittel zu ergreifen.
 
-###### Art. 12 Kostentragung
-
-<sup>1</sup> Bezüglich der Kosten der Grundstückschätzungen gelten die Bestimmungen der Verordnung betreffend die Gebühren der kantonalen Verwaltung und der Rechtspflege.
+###### Art. 12 \* …
 
 ###### Art. 13 Entschädigung Schätzungskommissionen
 
@@ -152,6 +150,7 @@ cGS -
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 4 Abs. 1 | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 5 | geändert | - |
+| 24.06.2019 | 01.01.2020 | Art. 12 | aufgehoben | 2019-18 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -161,5 +160,6 @@ cGS -
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 4 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 5 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 12 | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-18 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
