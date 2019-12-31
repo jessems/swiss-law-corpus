@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "849"
 title: "Verordnung über das Halten von Hunden"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/849/versions/2633/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/849/versions/3470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11061"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Halten von Hunden
 
-vom 10.12.1973 (Stand 01.01.2016)
+vom 10.12.1973 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -122,13 +122,15 @@ beschliesst:
 
 ###### § 11 \* Strafen
 
-<sup>1</sup> Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren. \*
+
+<sup>1<sup>bis</sup></sup> Bei Widerhandlungen gegen die §§ 2 und 3 erhebt die Luzerner Polizei Ordnungsbussen. Bei Widerhandlungen gegen den § 3 in Naturschutzgebieten, welche die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes[^4] bei ihrer Tätigkeit feststellen, erheben diese wie die Luzerner Polizei Ordnungsbussen. \*
 
 <sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 1828[^4] aufgehoben.
+<sup>1</sup> Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 1828[^5] aufgehoben.
 
 ###### § 13 Inkrafttreten
 
@@ -163,6 +165,8 @@ V XVIII 795
 | § 10 Abs. 1, e. | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 10 Abs. 1, f. | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 11 | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
+| § 11 Abs. 1 | 26.11.2019 | 01.01.2020 | geändert | G 2019-070 |
+| § 11 Abs. 1<sup>bis</sup> | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-070 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -191,8 +195,11 @@ V XVIII 795
 | 01.12.2006 | 01.01.2007 | § 11 | geändert | G 2006 373 |
 | 10.11.2015 | 01.01.2016 | § 7c Abs. 1 | geändert | G 2015 319 |
 | 10.11.2015 | 01.01.2016 | § 7d Abs. 1 | geändert | G 2015 319 |
+| 26.11.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | G 2019-070 |
+| 26.11.2019 | 01.01.2020 | § 11 Abs. 1<sup>bis</sup> | eingefügt | G 2019-070 |
 
 [^1]: SRL Nr. 848
 [^2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in § 7a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
 [^3]: SRL Nr. 848
-[^4]: Nullband 249 und Z III 185
+[^4]: SRL Nr. 725
+[^5]: Nullband 249 und Z III 185
