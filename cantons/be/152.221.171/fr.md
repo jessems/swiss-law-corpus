@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/127023/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/127025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des finances (Ordonnance
 d'organisation FIN, OO FIN)
-du 18.10.1995 (état au 01.03.2019)
+du 18.10.1995 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -437,7 +437,7 @@ Office d’informatique et d’organisation (OIO)
 L'OIO assume les tâches interdirectionnelles dans les domaines suivants,
 pour autant que la législation spéciale ne les confie pas à d'autres services: *
 a * les TIC, y compris la sécurité TIC,
-b * la sûreté de l'information,
+b * la sécurité de l'information,
 c * les marchés publics.
 d* …
 e* …
@@ -453,7 +453,7 @@ o* …
 p* …
 q* …
 2
-Il assume les tâches qui lui sont conférées par la législation spéciale, notam ment *
+Il assume les tâches qui lui sont conférées par la législation spéciale, notamment *
 a
 b
 
@@ -790,6 +790,7 @@ Décision
 24.01.2018
 24.01.2018
 23.01.2019
+20.11.2019
 
 12
 Entrée en vigueur
@@ -834,6 +835,7 @@ Entrée en vigueur
 01.03.2018
 01.03.2018
 01.03.2019
+01.01.2020
 
 Elément
 
@@ -882,6 +884,7 @@ Art. 11 al. 1, q
 Art. 11 al. 2
 Art. 11 al. 3
 Art. 1 al. 1, o
+Art. 11 al. 1, b
 
 modifié
 modifié
@@ -923,6 +926,7 @@ abrogé
 abrogé
 introduit
 introduit
+modifié
 modifié
 
 05-35
@@ -966,6 +970,7 @@ modifié
 18-012
 18-012
 19-004
+19-080
 
 13
 
@@ -1217,6 +1222,7 @@ Art. 11
 Art. 11 al. 1
 Art. 11 al. 1, a
 Art. 11 al. 1, b
+Art. 11 al. 1, b
 Art. 11 al. 1, c
 Art. 11 al. 1, d
 Art. 11 al. 1, e
@@ -1259,6 +1265,7 @@ Annexe 1
 24.01.2018
 24.01.2018
 24.01.2018
+20.11.2019
 24.01.2018
 24.01.2018
 24.01.2018
@@ -1302,6 +1309,7 @@ Entrée en vigueur
 01.03.2018
 01.03.2018
 01.03.2018
+01.01.2020
 01.03.2018
 01.03.2018
 01.03.2018
@@ -1330,6 +1338,7 @@ Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 modifié
@@ -1390,6 +1399,7 @@ Contenu modifié
 18-012
 18-012
 18-012
+19-080
 18-012
 18-012
 18-012
