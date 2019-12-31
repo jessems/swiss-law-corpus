@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordonnance du DFI du 1<sup>er</sup> décembre 2015 sur la déclaration d'observations en rapport avec les maladies transmissibles de l'homme (ODMT)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 sur la déclaration d’observations en rapport avec
 les maladies transmissibles de l’homme
-du 1er décembre 2015 (Etat le 1er janvier 2019)
+du 1er décembre 2015 (Etat le 1er janvier 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 19 de l’ordonnance du 29 avril 2015 sur les épidémies (OEp)1,
@@ -156,6 +156,62 @@ pathogènes devant être transmises sont énumérées à l’annexe 4.
 2 Les laboratoires assujettis à l’obligation de déclarer doivent transmettre, outre les
 
 données visées à l’al. 1, les données visées à l’art. 4, al. 2.
+Art. 5a2
+
+Déclarations de résultats d’analyses épidémiologiques
+
+1 Les résultats d’analyses épidémiologiques devant être déclarés sont énumérés à
+
+l’annexe 5.
+2 Les personnes assujetties à l’obligation de déclarer doivent transmettre, outre les
+
+données visées à l’al. 1, les données suivantes concernant leur personne:
+
+2
+
+2
+
+a.
+
+nom et prénom;
+
+b.
+
+numéros de téléphone et de télécopie;
+
+Introduit par le ch. I de l’O du DFI du 1er nov. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3583).
+
+Déclaration d’observations en rapport avec les maladies transmissibles
+de l’homme. O du DFI
+
+c.
+
+818.101.126
+
+adresse postale et adresse électronique.
+
+3 Les institutions assujetties à l’obligation de déclarer doivent transmettre, outre les
+
+données visées à l’al. 1, les données suivantes:
+a.
+
+nom de l’institution avec, le cas échéant, le nom du service et la fonction
+exercée par la personne à l’origine de la déclaration;
+
+b.
+
+nom et prénom de la personne chargée de fournir des informations (art. 12,
+al. 2, OEp);
+
+c.
+
+numéros de téléphone et de fax;
+
+d.
+
+adresse postale et adresse électronique.
+
 Art. 6
 
 Déclaration d’observations indiquant l’existence d’un danger pour
@@ -165,19 +221,7 @@ la santé publique
 décès, ou les contaminations qui sont inhabituels ou inattendus ou qui se multiplient
 et qui indiquent l’existence d’un danger pour la santé publique, en application de
 l’instrument de décision figurant à l’annexe 2 du règlement sanitaire international
-(2005) du 23 mai 2005 (RSI)2.
-
-2
-
-2
-
-RS 0.818.103
-
-Déclaration d’observations en rapport avec les maladies transmissibles
-de l’homme. O du DFI
-
-818.101.126
-
+(2005) du 23 mai 2005 (RSI)3.
 2 Elles doivent transmettre les données suivantes:
 
 a.
@@ -208,62 +252,71 @@ Obligation de déclarer du laboratoire
 2 S’il est fait appel à un laboratoire basé à l’étranger, la déclaration incombe au
 
 laboratoire ayant demandé l’analyse.
-Art. 8
+Art. 84
 
 Critères de déclaration
 
 Les critères liés à certains agents pathogènes applicables aux déclarations de résultats d’analyses cliniques, aux déclarations complémentaires aux résultats d’analyses
-cliniques et aux déclarations de résultats d’analyses de laboratoire sont énumérés
-aux annexes 1 à 3.
+cliniques, aux déclarations de résultats d’analyses de laboratoire et aux déclarations
+de résultats d’analyses épidémiologiques sont énumérés aux annexes 1 à 3 et 5.
+3
+4
+
+RS 0.818.103
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er nov. 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3583).
+
+3
+
+818.101.126
 Art. 9
+
+Lutte contre les maladies
 
 Moment de la déclaration
 
 1 Une observation doit être déclarée dès que les critères de déclaration fixés pour
 
-l’agent pathogène considéré dans les annexes 1, 2 ou 3 sont remplis.
+l’agent pathogène considéré dans les annexes 1, 2, 3 ou 5 sont remplis.5
 2 La déclaration doit être faite même s’il manque certaines données concernant
 
 l’observation ou la personne concernée. Les données manquantes sont communiquées le plus rapidement possible.
-Art. 10
+Art. 106
 
 Délais de déclaration
 
 1 Une observation doit être déclarée dans le délai fixé pour l’agent pathogène consi-
 
-déré dans les annexes 1, 2 ou 3. Les délais exprimés en heures s’appliquent aussi en
-dehors des jours ouvrables.
+déré dans les annexes 1, 2, 3 ou 5. Les délais exprimés en heures s’appliquent aussi
+en dehors des jours ouvrables.
 2 Si le médecin cantonal est tenu de transmettre une déclaration à l’Office fédéral de
 
 la santé publique (OFSP), les délais applicables sont les suivants:
 a.
 
-déclarations de résultats d’analyses cliniques: le délai fixé pour l’agent
-pathogène considéré dans l’annexe 1;
+déclarations de résultats d’analyses cliniques: le délai fixé pour l’agent pathogène considéré dans l’annexe 1;
 
 b.
 
-déclarations complémentaires aux résultats d’analyses cliniques: une semaine.
+déclarations complémentaires aux résultats d’analyses cliniques: une semaine;
 
-3
+c.
 
-818.101.126
+déclarations de résultats d’analyses épidémiologiques: le délai fixé pour les
+observations considérées dans l’annexe 5.
+
 Art. 11
-
-Lutte contre les maladies
 
 Procédures de déclaration pour les résultats cliniques
 
 1 Les résultats d’analyses cliniques doivent être déclarés au médecin cantonal du
 
 canton dans lequel la personne concernée est domiciliée ou séjourne. Si le lieu de
-domicile ou de séjour de la personne concernée n’est pas connu, le résultat est
-déclaré au médecin cantonal du canton dans lequel l’observation soumise à déclaration a été faite.
-2 L’annexe
+domicile ou de séjour de la personne concernée n’est pas connu, le résultat est déclaré au médecin cantonal du canton dans lequel l’observation soumise à déclaration a
+été faite.
+2 L’annexe 1 précise les résultats d’analyses cliniques devant être de surcroît décla-
 
-1 précise les résultats d’analyses cliniques devant être de surcroît
-déclarés directement à l’OFSP.
-
+rés directement à l’OFSP.
 3 Les
 
 déclarations électroniques doivent être adressées exclusivement à l’OFSP,
@@ -278,18 +331,38 @@ Procédures de déclaration pour les résultats d’analyses de laboratoire
 domiciliée ou séjourne. Si le lieu de domicile ou de séjour de la personne concernée
 n’est pas connu, le résultat est déclaré au médecin cantonal du canton dans lequel
 l’observation a été faite.
+5
+6
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er nov. 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3583).
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er nov. 2019, en vigueur depuis le
+1er janv. 2020 (RO 2019 3583).
+
+Déclaration d’observations en rapport avec les maladies transmissibles
+de l’homme. O du DFI
+
+818.101.126
+
 2 La déclaration des résultats d’analyses de laboratoire effectuées sur des échantillons environnementaux doit être faite simultanément à l’OFSP et au médecin cantonal du canton dans lequel l’échantillon a été prélevé.
 3 Les déclarations électroniques des résultats d’analyses de laboratoire doivent être
 
 adressées exclusivement à l’OFSP, lequel les retransmet sans délai aux médecins
 cantonaux.
-Art. 13
+Art. 13a7
 
-Transmission de statistiques sur les résultats d’analyses
-de laboratoire
+Procédures de déclaration pour les résultats d’analyses
+épidémiologiques
 
-Les statistiques sur les résultats d’analyses de laboratoire doivent être transmises à
-l’OFSP une fois par an jusqu’au 31 janvier de l’année suivante.
+1 Les résultats d’analyses épidémiologiques doivent être déclarés au médecin canto-
+
+nal du canton dans lequel se trouvent le médecin, l’hôpital ou l’institution de santé
+publique ou privée ayant fait l’observation.
+2 Les déclarations électroniques doivent être adressées exclusivement à l’OFSP, qui
+
+les transmet sans délai aux médecins cantonaux.
 Art. 14
 
 Procédures de déclaration pour les observations indiquant l’existence
@@ -304,15 +377,7 @@ déclaration au médecin cantonal compétent, qui en informe l’OFSP.
 ration d’observation indiquant l’existence d’un danger pour la santé publique, il en
 informe le service de sécurité aérienne. Celui-ci transmet la déclaration à l’exploitant de l’aéroport et au médecin en charge du service sanitaire de frontière de
 l’aéroport concerné. Ce dernier informe l’OFSP. Celui-ci informe le médecin cantonal compétent.
-
-4
-
-Déclaration d’observations en rapport avec les maladies transmissibles
-de l’homme. O du DFI
-
 Art. 15
-
-818.101.126
 
 Moyens de déclaration
 
@@ -326,7 +391,18 @@ de l’annexe 1 doivent être transmis par téléphone.
 3 Les capitaines de navire et les commandants de bord assurant un vol commercial
 
 international doivent communiquer leurs déclarations en utilisant le moyen de communication le plus efficace qu’ils ont à leur disposition.
+
+7
+
+Introduit par le ch. I de l’O du DFI du 1er nov. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3583).
+
+5
+
+818.101.126
 Art. 16
+
+Lutte contre les maladies
 
 Vérification du contenu des déclarations
 
@@ -336,24 +412,24 @@ Art. 17
 Abrogation d’un autre acte
 
 L’ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de
-laboratoire3 est abrogée.
+laboratoire8 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-3
+8
+
+6
 
 [RO 1999 1100, 2003 5205, 2006 105, 2013 3847]
 
-5
-
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
-Annexe 14
+Annexe 19
 (art. 2, al. 1)
 
 Déclarations de résultats d’analyses cliniques
@@ -372,8 +448,7 @@ déclaration
 
 1 Flambée de
 résultats
-d’analyses
-cliniques*
+d’analyses cliniques*
 
 cas de maladie ou de décès
 qui
@@ -399,9 +474,9 @@ demandé
 – nom et adresse de
 l’institution, si une institution est concernée
 
-4
+9
 
-6
+7
 
 Données sur la personne
 concernée
@@ -421,12 +496,12 @@ soumis à déclaration ou
 pas dans un délai de
 24 heures
 
-Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), les ch. I et II de l’O du DFI du 19 oct. 2016 (RO 2016 3841) et le ch. I de l’O du DFI
-du 10 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6671).
+Mise à jour par le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), les ch. I et II de l’O du DFI du 19 oct. 2016 (RO 2016 3841), le ch. I de l’O du DFI du
+10 nov. 2017 (RO 2017 6671) et le ch. II al. 1 de l’O du DFI du 1er nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3583).
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -443,10 +518,8 @@ déclaration
 Données sur la personne
 concernée
 
-2 Résultat
-exceptionnel
-d’analyses
-cliniques*
+2 Résultat exceptionnel
+d’analyses cliniques*
 
 résultat d’analyses cliniques
 2 heures,
@@ -498,9 +571,9 @@ d’infection
 facteurs de risque
 – mesures prises
 
-5
+10
 
-7
+8
 
 1 semaine
 
@@ -519,19 +592,18 @@ soumis à déclaration ou
 pas dans un délai de
 2 heures
 ** respecter les prescriptions d’emballage et
-d’expédition correspondant à l’agent
-pathogène présumé
+d’expédition correspondant à l’agent pathogène présumé
 * selon la définition
 européenne du cas de
 sida (décision
-2002/253/CE5)
+2002/253/CE10)
 
 Décision 2002/253/CE de la Commission du 19 mars 2002 établissant des définitions de cas pour la déclaration des maladies transmissibles au réseau communautaire en application de la décision n° 2119/98/CE du Parlement européen et du Conseil, JO L 86 du 3.4.2002, p. 44; modifiée en dernier lieu par la décision
 d’exécution 2012/506/UE, JO L 262 du 27.9.2012, p. 1.
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -550,8 +622,8 @@ concernée
 
 4 Charbon
 
-suspicion clinique et
 2 heures,
+suspicion clinique et
 avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
@@ -577,8 +649,7 @@ envoyer les échantillons au
 centre de référence désigné
 par l’OFSP
 * ou, en l’absence de
-signes cliniques spécifiques ou en cas de
-découverte fortuite,
+signes cliniques spécifiques ou en cas de découverte fortuite,
 au plus tard lors de
 l’obtention du résultat
 positif d’analyses de
@@ -637,7 +708,7 @@ domicile
 sexe, nationalité
 – activité professionnelle
 
-8
+9
 
 Déclaration à
 l’OFSP
@@ -647,7 +718,7 @@ Remarques
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -660,7 +731,7 @@ Données sur l’observation soumise à
 déclaration
 
 6 Entérobactéries résultat positif d’analyses de
-productrices de laboratoire
+productrices de laboratoire*
 carbapénèmases
 (EPC)
 
@@ -712,7 +783,7 @@ demandé
 – statut vaccinal
 – mesures prises
 
-9
+10
 
 Critères de déclaration
 
@@ -743,9 +814,15 @@ naissance, nationalité
 
 Remarques
 
+* ne pas déclarer: résultats positifs de la même
+espèce pour un même
+patient, si une première
+déclaration a déjà eu
+lieu (contrôle de suivi)
+
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -797,9 +874,9 @@ demandé
 – décours
 – exposition
 
-6
+11
 
-10
+11
 
 Cf. note relative au ch. 3
 
@@ -819,13 +896,11 @@ de MCJ (v-MCJ,
 s-MCJ, f-MCJ, i-MCJ)
 selon la définition européenne du cas de
 MCJ (décision
-2002/253/CE6) et selon
-la définition complémentaire du Centre
+2002/253/CE11) et selon la définition complémentaire du Centre
 européen de prévention
-et de contrôle des maladies; en cas de suspicion de v-MCJ, envoyer les échantillons ou
-les cadavres au centre
-de référence désigné
-par l’OFSP
+et de contrôle des maladies; en cas de suspicion de v-MCJ, envoyer les échantillons
+ou les cadavres au
+centre de référence désigné par l’OFSP
 
 – nom, prénom,
 non
@@ -838,7 +913,7 @@ sexe, nationalité
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -899,6 +974,7 @@ laboratoire spécifique*
 – diagnostic de laboratoire
 demandé
 – exposition
+– statut vaccinal
 – mesures prises
 
 – nom, prénom,
@@ -910,7 +986,7 @@ séjour
 – date de naissance,
 sexe, nationalité
 
-11
+12
 
 Déclaration à
 l’OFSP
@@ -934,7 +1010,7 @@ laboratoire
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -965,8 +1041,7 @@ demandé
 – comportements à risque ou
 facteurs de risque
 
-14 Méningoencéphalite
-verno-estivale
+14 Méningoencéphalite verno-estivale
 (FSME)
 
 résultat positif d’analyses de
@@ -987,8 +1062,7 @@ d’infection
 facteurs de risque
 
 – nom, nom, adresse non
-et numéro de
-téléphone; le cas
+et numéro de téléphone; le cas
 échéant: lieu de
 séjour
 – date de naissance,
@@ -1017,7 +1091,7 @@ demandé
 – exposition
 – statut vaccinal
 
-12
+13
 
 Critères de déclaration
 
@@ -1037,17 +1111,15 @@ sexe, nationalité
 Remarques
 
 * ou, en l’absence de
-signes cliniques
-spécifiques ou en cas
-de découverte fortuite,
-au plus tard lors de
+signes cliniques spécifiques ou en cas de découverte fortuite, au
+plus tard lors de
 l’obtention du résultat
 positif d’analyses de
 laboratoire
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -1106,10 +1178,7 @@ domicile
 – date de naissance,
 sexe, nationalité
 
-18 Infection
-invasive à
-Haemophilus
-influenzae
+18 Infection invasive à Haemophilus influenzae
 
 résultat positif d’analyses
 de laboratoire*
@@ -1130,7 +1199,7 @@ domicile
 – date de naissance,
 sexe, nationalité
 
-13
+14
 
 Déclaration à
 l’OFSP
@@ -1146,7 +1215,7 @@ urine exclue
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -1195,7 +1264,7 @@ laboratoire et
 demande du médecin cantonal
 de déclarer le cas*
 
-14
+15
 
 – diagnostic et manifestation
 – diagnostic de laboratoire
@@ -1236,7 +1305,7 @@ n’a pas encore été déclaré
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -1316,7 +1385,7 @@ sexe, nationalité
 * au moyen d’une
 analyse PCR
 
-15
+16
 
 24 heures
 
@@ -1328,7 +1397,7 @@ Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -1359,7 +1428,6 @@ lieu de domicile
 – exposition
 sexe, nationalité
 – appartenance à un groupe
-– pays d’origine
 de personnes à risque accru
 d’infection
 – comportements à risque ou
@@ -1378,7 +1446,7 @@ logie et
 pose d’un diagnostic de
 laboratoire spécifique**
 
-16
+17
 
 – diagnostic et manifestation
 – diagnostic de laboratoire
@@ -1420,8 +1488,7 @@ centre de référence désigné
 par l’OFSP
 * critère défini en fonction de l’épidémie
 ** ou, en l’absence de
-signes cliniques spécifiques ou en cas de
-découverte fortuite, au
+signes cliniques spécifiques ou en cas de découverte fortuite, au
 plus tard lors de
 l’obtention du résultat
 positif d’analyses de
@@ -1429,7 +1496,7 @@ laboratoire
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -1449,8 +1516,8 @@ concernée
 24 Fièvre de
 Crimée-Congo
 
-2 heures,
 suspicion clinique et
+2 heures,
 avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
@@ -1479,8 +1546,7 @@ du centre de référence
 relatives à l’emballage et à
 l’expédition
 * ou, en l’absence de
-signes cliniques spécifiques ou en cas de
-découverte fortuite, au
+signes cliniques spécifiques ou en cas de découverte fortuite, au
 plus tard lors de
 l’obtention du résultat
 positif d’analyses de
@@ -1518,14 +1584,13 @@ du centre de référence
 relatives à l’emballage et à
 l’expédition
 * ou, en l’absence de
-signes cliniques spécifiques ou en cas de
-découverte fortuite, au
+signes cliniques spécifiques ou en cas de découverte fortuite, au
 plus tard lors de
 l’obtention du résultat
 positif d’analyses de
 laboratoire
 
-17
+18
 
 Déclaration à
 l’OFSP
@@ -1535,7 +1600,7 @@ Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -1625,7 +1690,7 @@ risque accru d’infection
 – résultat d’analyses de
 laboratoire*
 
-18
+19
 
 Déclaration à
 l’OFSP
@@ -1641,7 +1706,7 @@ Remarques
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -1661,8 +1726,8 @@ concernée
 29 Fièvre de
 Marburg
 
-2 heures,
 suspicion clinique et
+2 heures,
 avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
@@ -1731,7 +1796,7 @@ l’obtention du résultat
 positif d’analyses de
 laboratoire
 
-19
+20
 
 24 heures
 
@@ -1745,7 +1810,7 @@ Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -1812,10 +1877,9 @@ laboratoire
 32 Coronavirus
 MERS
 
-2 heures,
 suspicion clinique* et
-avis du spécialiste en infectio- par téléphone
-logie et
+24 heures
+avis du spécialiste en infectiologie et
 pose d’un diagnostic de
 laboratoire spécifique et
 lien épidémiologique**
@@ -1827,7 +1891,6 @@ demandé
 – mesures prises
 
 – nom, prénom,
-oui
 adresse et numéro
 de téléphone; le cas
 échéant: lieu de
@@ -1836,25 +1899,25 @@ séjour
 sexe, nationalité
 – activité professionnelle
 
+non
+
 envoyer les échantillons au
 centre de référence désigné
 par l’OFSP
 * ou, en l’absence de
-signes cliniques
-spécifiques ou en cas
-de découverte fortuite,
-au plus tard lors de
+signes cliniques spécifiques ou en cas de découverte fortuite, au
+plus tard lors de
 l’obtention du résultat
 positif d’analyses de
 laboratoire
 ** critères définis en
 fonction de l’épidémie
 
-20
+21
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -1873,8 +1936,8 @@ concernée
 
 33 Peste
 
-2 heures,
 suspicion clinique et
+2 heures,
 avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
@@ -1969,7 +2032,7 @@ l’obtention du résultat
 positif d’analyses de
 laboratoire
 
-21
+22
 
 Déclaration à
 l’OFSP
@@ -1979,7 +2042,7 @@ Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -2058,7 +2121,7 @@ sexe, nationalité
 cantonal, envoyer un
 échantillon pour génotypage à un centre de référence désigné par l’OFSP
 
-22
+23
 
 Déclaration à
 l’OFSP
@@ -2070,7 +2133,7 @@ Remarques
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -2119,10 +2182,8 @@ par l’OFSP
 * critères définis en
 fonction de l’épidémie
 ** ou, en l’absence de
-signes cliniques
-spécifiques ou en cas
-de découverte fortuite,
-au plus tard lors de
+signes cliniques spécifiques ou en cas de découverte fortuite, au
+plus tard lors de
 l’obtention du résultat
 positif d’analyses de
 laboratoire
@@ -2178,7 +2239,7 @@ domicile
 – date de naissance,
 sexe, nationalité
 
-23
+24
 
 diagnostic et manifestation
 décours
@@ -2193,7 +2254,7 @@ Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -2257,7 +2318,7 @@ d’infection
 – comportements à risque ou
 facteurs de risque
 
-24
+25
 
 Déclaration à
 l’OFSP
@@ -2269,17 +2330,15 @@ envoyer les échantillons au
 centre de référence désigné
 par l’OFSP
 * ou, en l’absence de
-signes cliniques
-spécifiques ou en cas
-de découverte fortuite,
-au plus tard lors de
+signes cliniques spécifiques ou en cas de découverte fortuite, au
+plus tard lors de
 l’obtention du résultat
 positif d’analyses de
 laboratoire
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -2302,9 +2361,7 @@ début du traitement* avec au
 moins 3 antituberculeux
 différents**
 ou
-mise en évidence de
-mycobactéries du complexe
-tuberculosis dans le matériel
+mise en évidence de mycobactéries du complexe tuberculosis dans le matériel
 clinique
 
 1 semaine
@@ -2346,7 +2403,7 @@ domicile
 sexe, nationalité
 – activité professionnelle
 
-25
+26
 
 Déclaration à
 l’OFSP
@@ -2369,7 +2426,7 @@ laboratoire
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -2453,7 +2510,7 @@ séjour
 – date de naissance,
 sexe, nationalité
 
-26
+27
 
 Critères de déclaration
 
@@ -2471,9 +2528,9 @@ l’OFSP
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
-Annexe 27
+Annexe 212
 (art. 3, al. 1)
 
 Déclarations complémentaires aux résultats d’analyses cliniques
@@ -2516,9 +2573,9 @@ festation
 risque ou facteurs de
 risque
 
-7
+12
 
-27
+28
 
 Critères de déclaration
 
@@ -2529,20 +2586,19 @@ ou
 décès d’un cas de rougeole
 (suspecté)
 
-Mise à jour selon le ch. I de l’O du DFI du 10 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6671).
+Mise à jour par le ch. I de l’O du DFI du 10 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6671).
 
 Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
 Critères de déclaration
 
-3 Rubéole
-congénitale
+3 Rubéole congénitale
 
 infection rubéoleuse chez
 1 semaine
@@ -2585,7 +2641,7 @@ résultat du traitement*
 – résultats du traitement+
 – mesures prises
 
-28
+29
 
 Délai de
 déclaration
@@ -2617,9 +2673,9 @@ déclarer les résultats après
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
-Annexe 38
+Annexe 313
 (art. 4, al. 1)
 
 Déclarations de résultats d’analyses de laboratoire
@@ -2655,8 +2711,7 @@ considéré et qui pourraient requérir des
 mesures de protection de
 la santé publique*
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -2687,8 +2742,7 @@ requérir des mesures de
 protection de la santé
 publique*
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -2709,19 +2763,20 @@ correspondant à
 l’agent pathogène
 présumé
 
-8
+13
 
-29
+30
 
 2 heures,
 par téléphone
 
-Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), les ch. I et II de l’O du DFI du 19 oct. 2016 (RO 2016 3841), le ch. I des O du DFI du
-10 nov. 2017 (RO 2017 6671) et du 15 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5073).
+Mise à jour par le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), les ch. I et II de l’O du DFI du 19 oct. 2016 (RO 2016 3841), le ch. I des O du DFI du
+10 nov. 2017 (RO 2017 6671) et du 15 nov. 2018 (RO 2018 5073) et le ch. II al. 1 de l’O du DFI du 1er nov. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3583).
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -2733,17 +2788,11 @@ déclaration
 Données sur le résultat des
 analyses de laboratoire
 
-3 Bacillus
-anthracis
-
-résultat positif
-
 2 heures,
 par téléphone
 
-– résultat avec
-– nom, prénom et
-interprétation
+– résultat avec inter- – nom, prénom et
+prétation
 adresse; le cas
 – analyse: matériel,
 échéant: lieu de séméthode
@@ -2766,8 +2815,7 @@ méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -2828,7 +2876,10 @@ domicile
 – date de naissance,
 sexe
 
-30
+3 Bacillus anthra- résultat positif
+cis
+
+31
 
 Données sur la personne
 concernée
@@ -2854,7 +2905,7 @@ en vue d’enquêtes
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -2886,22 +2937,19 @@ désigné par l’OFSP en
 vue de caractériser la
 résistance
 
-7 Virus
-Chikungunya
+7 Virus Chikungunya
 
 résultat positif
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -2917,8 +2965,7 @@ résultat positif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -2928,6 +2975,10 @@ domicile
 – date de naissance,
 sexe
 
+* ne déclarer que les
+résultats des échantillons provenant
+des voies génitales
+
 9 Clostridium
 botulinum
 
@@ -2936,36 +2987,38 @@ résultat positif*
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
+
+envoyer les échantil* ne pas déclarer:
+lons à l’étranger, à l’un
+botulisme par blesdes laboratoires resure et botulisme
+commandés par l’OFSP
+infantile
 
 résultat négatif*
 
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
-31
+32
 
 Critères de déclaration
 
@@ -2977,20 +3030,9 @@ des échantillons
 
 Remarques
 
-* ne déclarer que les
-résultats des échantillons provenant
-des voies génitales
-envoyer les échantillons au centre de
-référence désigné par
-l’OFSP
-
-* ne pas déclarer:
-botulisme par blessure et botulisme
-infantile
-
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -3013,16 +3055,14 @@ résultat positif*
 
 24 heures
 
-– résultat avec
-– nom, prénom et
-interprétation: type,
+– résultat avec inter- – nom, prénom et
 adresse; le cas
-mise en évidence de
-échéant: lieu de
+prétation: type,
+échéant: lieu de sémise en évidence de
 la toxine
-séjour
-– analyse: matériel,
+jour
 – date de naissance,
+– analyse: matériel,
 méthode
 sexe
 
@@ -3032,20 +3072,17 @@ toxine*
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
-11 Coxiella
-burnetii
+11 Coxiella burnetii
 
 résultat positif*
 
@@ -3069,8 +3106,7 @@ résultat négatif**
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3080,7 +3116,7 @@ lieu de domicile
 – date de naissance,
 sexe
 
-32
+33
 
 Données sur la personne
 concernée
@@ -3109,7 +3145,7 @@ en vue d’enquêtes
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -3134,8 +3170,7 @@ résultat positif
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3155,8 +3190,7 @@ résultat négatif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3177,8 +3211,7 @@ résultat positif*
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3198,8 +3231,7 @@ résultat négatif*
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3211,13 +3243,13 @@ sexe
 
 13 Virus d’Ebola
 
-33
+34
 
 Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -3258,8 +3290,7 @@ résultat négatif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3277,8 +3308,7 @@ résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3300,15 +3330,13 @@ résultat positif
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3320,15 +3348,13 @@ résultat négatif*
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3337,7 +3363,7 @@ entérohémorrhagique
 (EHEC, VTEC
 ou STEC)
 
-34
+35
 
 Remarques
 
@@ -3353,7 +3379,7 @@ en vue d’enquêtes
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -3365,21 +3391,24 @@ déclaration
 Données sur le résultat des
 analyses de laboratoire
 
+Données sur la personne
+concernée
+
 17 Hantavirus
 
 résultat positif
 
 1 semaine
 
-– résultat avec
-– initiales du prénom
-interprétation: type,
-et du nom, lieu de
-si connu
-domicile
+– résultat avec interprétation: type, si
+connu
 – analyse: matériel,
-– date de naissance,
 méthode
+
+– initiales du prénom
+et du nom, lieu de
+domicile
+– date de naissance,
 sexe
 
 18 Haemophilus
@@ -3389,15 +3418,15 @@ résultat positif*
 
 1 semaine
 
-– résultat avec
-– initiales du prénom
-interprétation: type,
-et du nom, lieu de
-si connu
-domicile
+– résultat avec interprétation: type, si
+connu
 – analyse: matériel,
-– date de naissance,
 méthode
+
+– initiales du prénom
+et du nom, lieu de
+domicile
+– date de naissance,
 sexe
 
 * seulement à partir
@@ -3414,15 +3443,13 @@ résultat positif*
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3434,15 +3461,13 @@ résultat négatif**
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3455,15 +3480,13 @@ résultat positif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3474,10 +3497,7 @@ immunitaire
 20 Virus de
 l’hépatite B
 
-35
-
-Données sur la personne
-concernée
+36
 
 Transmission
 des échantillons
@@ -3486,7 +3506,7 @@ Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -3508,15 +3528,13 @@ résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3526,15 +3544,13 @@ l’hépatite E
 résultat positif au moyen 24 heures
 d’une analyse PCR
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3542,15 +3558,13 @@ résultat négatif**
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3591,8 +3605,7 @@ résultat positif*
 
 1 semaine
 
-– résultat avec
-interprétation:
+– résultat avec interprétation:
 type/sous-type, si
 connu
 – analyse: matériel,
@@ -3604,7 +3617,7 @@ domicile
 – date de naissance,
 sexe
 
-36
+37
 
 Transmission
 des échantillons
@@ -3623,7 +3636,7 @@ antigène rapide
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -3651,15 +3664,13 @@ résultat positif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3672,15 +3683,13 @@ résultat négatif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3689,15 +3698,13 @@ résultat positif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3706,22 +3713,19 @@ résultat négatif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
-25 Virus de
-Crimée-Congo
+25 Virus de Crimée-Congo
 
-37
+38
 
 Remarques
 
@@ -3732,7 +3736,7 @@ l’OFSP
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -3754,15 +3758,13 @@ résultat positif*
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3771,15 +3773,13 @@ résultat négatif*
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3787,16 +3787,14 @@ résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation: titre
-type, si connu
-– analyse: matériel,
-méthode
-
-– nom, prénom
+– résultat avec inter- – nom, prénom
+prétation: titre type,
 et adresse;
+si connu
 le cas échéant:
+– analyse: matériel,
 lieu de séjour
+méthode
 – date de naissance,
 sexe
 
@@ -3804,10 +3802,13 @@ résultat négatif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
+
+27 Legionella spp.
+
+39
 
 – nom, prénom
 et adresse;
@@ -3815,10 +3816,6 @@ le cas échéant:
 lieu de séjour
 – date de naissance,
 sexe
-
-27 Legionella spp.
-
-38
 
 Transmission
 des échantillons
@@ -3841,7 +3838,7 @@ en vue d’enquêtes
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -3853,31 +3850,38 @@ déclaration
 Données sur le résultat des
 analyses de laboratoire
 
-28 Listeria
-monocytogenes
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
+
+28 Listeria monocytogenes
 
 résultat positif
 
 24 heures
 
-– résultat avec
-– nom, prénom et
-interprétation: type,
-adresse; le cas
-si connu
-échéant: lieu de
+– résultat avec interprétation: type, si
+connu
 – analyse: matériel,
-séjour
 méthode
+
+– nom, prénom et
+adresse; le cas
+échéant: lieu de séjour
 – date de naissance,
 sexe
+
+envoyer les isolats au
+centre de référence
+désigné par l’OFSP.
 
 résultat négatif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3898,15 +3902,13 @@ résultat positif*
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -3920,15 +3922,13 @@ résultat négatif*
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance.
 sexe
 
@@ -3936,8 +3936,7 @@ résultat positif*
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -3948,25 +3947,12 @@ lieu de séjour
 – date de naissance,
 sexe
 
-29 Virus de
-Marburg
+29 Virus de Marburg
 
 30 Virus de la
 rougeole
 
-39
-
-Données sur la personne
-concernée
-
-Transmission
-des échantillons
-
-Remarques
-
-envoyer les isolats au
-centre de référence
-désigné par l’OFSP.
+40
 
 envoyer les échantillons avec un résultat
 positif au moyen d’une
@@ -3974,13 +3960,15 @@ analyse PCR à un
 centre de référence
 désigné par l’OFSP
 
+Remarques
+
 * ne pas déclarer les
 évaluations du statut
 immunitaire
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -4006,15 +3994,13 @@ résultat positif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4027,15 +4013,13 @@ résultat négatif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4047,17 +4031,14 @@ résultat positif*
 
 24 heures
 
-– résultat avec
-interprétation:
-espèce, profil de
-résistance**
+– résultat avec interprétation: espèce,
+profil de résistance**
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4084,13 +4065,13 @@ approfondi
 Mycobacterium
 tuberculosis
 
-40
+41
 
 Remarques
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -4112,8 +4093,7 @@ résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -4130,17 +4110,13 @@ résultat positif*
 
 24 heures
 
-– résultat avec
-interprétation:
-sérogroupe, si
-connu
+– résultat avec interprétation: sérogroupe, si connu
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4151,39 +4127,31 @@ résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation:
-espèce, si connue
-– analyse: matériel,
-méthode
-
-– initiales du prénom
+– résultat avec inter- – initiales du prénom
+prétation: espèce, si
 et du nom, lieu de
+connue
 domicile
+– analyse: matériel,
 – date de naissance,
+méthode
 sexe
 
 36 Virus de la
-variole
-(Variola /
-Vaccinia)
+variole (Variola / Vaccinia)
 
 résultat positif *
 
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation:
-augmentation du
-titre
+– résultat avec interprétation: augmentation du titre
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4192,19 +4160,17 @@ résultat négatif*
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
-41
+42
 
 Transmission
 des échantillons
@@ -4232,7 +4198,7 @@ l’OFSP
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -4244,14 +4210,6 @@ déclaration
 Données sur le résultat des
 analyses de laboratoire
 
-Données sur la personne
-concernée
-
-Transmission
-des échantillons
-
-Remarques
-
 37 Virus de la
 poliomyélite
 
@@ -4259,27 +4217,16 @@ résultat positif*
 
 24 heures
 
-– résultat avec
-interprétation: type
-(type sauvage,
-souche vaccinale)
-– analyse: matériel,
-méthode
-
-– nom, prénom, et
+– résultat avec inter- – nom, prénom, et
 adresse; le cas
-échéant: lieu de
-séjour
+prétation: type (type
+sauvage, souche
+échéant: lieu de sévaccinale)
+jour
+– analyse: matériel,
 – date de naissance,
 sexe
-
-envoyer les échantillons au centre de
-référence désigné par
-l’OFSP
-
-ne pas déclarer: les
-évaluations du statut
-immunitaire
+méthode
 
 38 Prions
 
@@ -4287,16 +4234,14 @@ résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 – date de l’autopsie
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 – date de décès
@@ -4307,15 +4252,39 @@ résultat positif*
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
+résultat négatif
+
+24 heures
+
+– résultat avec interprétation
+– analyse: matériel,
+méthode
+
+43
+
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
+
+Remarques
+
+envoyer les échantillons au centre de
+référence désigné par
+l’OFSP
+
+ne pas déclarer: les
+évaluations du statut
+immunitaire
+
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4327,19 +4296,9 @@ l’OFSP
 évaluations du statut
 immunitaire
 
-résultat négatif
-
-24 heures
-
-– résultat avec
-interprétation
-– analyse: matériel,
-méthode
-
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4347,11 +4306,9 @@ envoyer les échantillons au centre de
 référence désigné par
 l’OFSP
 
-42
-
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -4378,15 +4335,13 @@ résultat positif
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4404,9 +4359,8 @@ immunitaire
 
 24 heures
 
-– résultat avec
-interprétation:
-espèce, type
+– résultat avec interprétation: espèce,
+type
 – analyse: matériel,
 méthode
 
@@ -4432,8 +4386,7 @@ résultat négatif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -4448,21 +4401,21 @@ résultat positif*
 
 1 semaine
 
-– résultat avec
-– initiales du prénom
-interprétation: type,
-et du nom, lieu de
-si connu
-domicile
+– résultat avec interprétation: type, si
+connu
 – analyse: matériel,
-– date de naissance,
 méthode
+
+– initiales du prénom
+et du nom, lieu de
+domicile
+– date de naissance,
 sexe
 
 42 Streptococcus
 pneumoniae
 
-43
+44
 
 * seulement à la
 demande de l’OFSP
@@ -4482,7 +4435,7 @@ urine exclue
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -4508,15 +4461,13 @@ résultat positif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4529,15 +4480,13 @@ résultat négatif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4549,9 +4498,7 @@ résultat positif
 
 24 heures
 
-– résultat avec
-interprétation:
-espèce
+– résultat avec interprétation: espèce
 – analyse: matériel,
 méthode
 
@@ -4571,8 +4518,7 @@ résultat négatif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -4600,7 +4546,7 @@ sexe
 45 Treponema
 pallidum
 
-44
+45
 
 Remarques
 
@@ -4611,7 +4557,7 @@ en vue d’enquêtes
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -4633,8 +4579,7 @@ résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -4658,8 +4603,7 @@ méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4674,9 +4618,8 @@ résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation:
-type, si connu
+– résultat avec interprétation: type, si
+connu
 – analyse: matériel,
 méthode
 
@@ -4697,15 +4640,13 @@ résultat positif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4718,15 +4659,13 @@ résultat négatif
 2 heures,
 par téléphone
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
 – nom, prénom et
 adresse; le cas
-échéant: lieu de
-séjour
+échéant: lieu de séjour
 – date de naissance,
 sexe
 
@@ -4734,7 +4673,7 @@ envoyer les échantillons au centre de
 référence désigné par
 l’OFSP
 
-45
+46
 
 Transmission
 des échantillons
@@ -4743,7 +4682,7 @@ Remarques
 
 818.101.126
 
-Lutte contre les maladies
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
 
@@ -4766,8 +4705,7 @@ résultat positif*
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -4785,8 +4723,7 @@ résultat négatif**
 
 1 semaine
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -4806,8 +4743,7 @@ résultat positif
 
 24 heures
 
-– résultat avec
-interprétation
+– résultat avec interprétation
 – analyse: matériel,
 méthode
 
@@ -4820,7 +4756,7 @@ sexe
 
 51 Virus Zika
 
-46
+47
 
 Transmission
 des échantillons
@@ -4837,12 +4773,11 @@ centre de référence
 
 Remarques
 
-Déclaration d’observations en rapport
-avec les maladies transmissibles de l’homme. O du DFI
-
 818.101.126
 
-Annexe 49
+Lutte contre les maladies
+
+Annexe 414
 (art. 5, al. 1)
 
 Statistiques sur les résultats d’analyses de laboratoire
@@ -4905,16 +4840,75 @@ Virus Zika
 Nombre total de tests effectués durant une année civile
 (par méthode et par mois), dont nombre de résultats positifs.
 
-9
+14
 
-Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), le ch. II de
-l’O du DFI du 19 oct. 2016 (RO 2016 3841) et le ch. I de l’O du DFI du 10 nov. 2017, en
-vigueur depuis le 1er janv. 2018 (RO 2017 6671).
+48
 
-47
+Mise à jour par le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), le ch. II de l’O du
+DFI du 19 oct. 2016 (RO 2016 3841) et le ch. I de l’O du DFI du 10 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6671).
 
 818.101.126
 
-48
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+
+Annexe 515
+(art. 5a, al. 1)
+
+Déclarations de résultats d’analyses épidémiologiques
+Liste des observations que les médecins, les hôpitaux et les autres institutions de santé publiques ou privées doivent déclarer aux médecins cantonaux compétents.
+Observation
+
+Critères de déclaration
+
+1 Flambée
+≥ 3 patients qui présend’Enterococcus
+tent
+faecium résistant – un résultat positif
+à la vancomycine
+d’analyse de labora(ERV) en milieu
+toire pour ERV
+hospitalier
+et
+– un lien épidémiologique
+
+15
+
+49
+
+Délai de
+déclaration
+
+Données sur l’observation soumise à déclaration
+
+24 heures* – Caractéristiques épidémiologiques:
+– date du début de la flambée
+– typage de l’agent pathogène
+– exposition
+– nombre de patients concernés,
+– mesures prises,
+– nom et adresse de l’établissement
+concerné
+
+Déclaration
+à l’OFSP
+également
+
+Remarques
+
+non
+
+L’évolution de la situation épidémiologique
+est actualisée à la demande du médecin cantonal. Ceci concerne notamment:
+– le nombre de patients concernés
+– les mesures mises en œuvre
+– la fin de la flambée
+* Après réception des résultats du troisième
+patient
+
+Introduite par le ch. II al. 2 de l’O du DFI du 1er nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3583).
+
+818.101.126
+
+50
 
 Lutte contre les maladies

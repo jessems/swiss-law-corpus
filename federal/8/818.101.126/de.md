@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Verordnung des EDI vom 1. Dezember 2015 über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen (VMüK)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20190101-de-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20200101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über die Meldung von Beobachtungen übertragbarer
 Krankheiten des Menschen
-vom 1. Dezember 2015 (Stand am 1. Januar 2019)
+vom 1. Dezember 2015 (Stand am 1. Januar 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 19 der Epidemienverordnung vom 29. April 20151 (EpV),
@@ -149,6 +149,59 @@ einzelnen Krankheitserreger sind in Anhang 4 aufgeführt.
 2 Meldepflichtige Laboratorien müssen zusätzlich zu den Angaben nach Absatz 1
 
 die Angaben nach Artikel 4 Absatz 2 übermitteln.
+Art. 5a2
+
+Meldungen von epidemiologischen Befunden
+
+1 Die zu meldenden epidemiologischen Befunde sind in Anhang 5 aufgeführt.
+2 Meldepflichtige Personen müssen zusätzlich zu den Angaben nach Absatz 1 Fol-
+
+gendes zu ihrer Person übermitteln:
+
+2
+
+2
+
+a.
+
+Vorname und Name;
+
+b.
+
+Telefon- und Faxnummer;
+
+c.
+
+Adresse und E-Mail-Adresse.
+Eingefügt durch Ziff. I der V des EDI vom 1. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3583).
+
+Meldung von Beobachtungen übertragbarer Krankheiten des Menschen.
+V des EDI
+
+818.101.126
+
+3 Meldepflichtige Institutionen müssen zusätzlich zu den Angaben nach Absatz 1
+
+Folgendes übermitteln:
+a.
+
+Bezeichnung der Institution, gegebenenfalls der Abteilung und der Funktion
+der meldenden Person;
+
+b.
+
+Vorname und Name der zuständigen Ansprechperson für Auskünfte (Art. 12
+Abs. 2 EpV);
+
+c.
+
+Telefon- und Faxnummer;
+
+d.
+
+Adresse und E-Mail-Adresse.
+
 Art. 6
 
 Meldungen von Beobachtungen, die auf eine Gefahr
@@ -158,19 +211,7 @@ für die öffentliche Gesundheit hinweisen
 
 und Luftfahrzeugen müssen Ereignisse wie Krankheits- oder Todesfälle oder Kontaminationen, die ungewöhnlich oder unerwartet sind oder gehäuft auftreten und auf
 eine Gefahr für die öffentliche Gesundheit hinweisen, in Anwendung des Entscheidungsschemas nach Anlage 2 der Internationalen Gesundheitsvorschriften (2005)
-vom 23. Mai 20052 (IGV) melden.
-
-2
-
-2
-
-SR 0.818.103
-
-Meldung von Beobachtungen übertragbarer Krankheiten des Menschen.
-V des EDI
-
-818.101.126
-
+vom 23. Mai 20053 (IGV) melden.
 2 Sie müssen folgende Angaben übermitteln:
 
 a.
@@ -202,29 +243,43 @@ Meldepflichtiges Laboratorium
 2 Bei Aufträgen an ein Laboratorium im Ausland ist das auftraggebende Laborato-
 
 rium meldepflichtig.
-Art. 8
+Art. 84
 
 Meldekriterien
 
 Die erregerspezifischen Kriterien für die Meldungen von klinischen Befunden, die
-Ergänzungsmeldungen von klinischen Befunden und die Meldungen von laboranalytischen Befunden sind in den Anhängen 1–3 festgehalten.
+Ergänzungsmeldungen von klinischen Befunden, die Meldungen von laboranalytischen Befunden und die Meldung von epidemiologischen Befunden sind in den
+Anhängen 1–3 sowie 5 festgehalten.
+
+3
+4
+
+SR 0.818.103
+Fassung gemäss Ziff. I der V des EDI vom 1. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3583).
+
+3
+
+818.101.126
 Art. 9
+
+Krankheitsbekämpfung
 
 Zeitpunkt der Meldung
 
 1 Eine Beobachtung muss gemeldet werden, sobald die erregerspezifischen Melde-
 
-kriterien nach Anhang 1, 2 oder 3 erfüllt sind.
+kriterien nach Anhang 1, 2, 3 oder 5 erfüllt sind.5
 2 Sie muss auch gemeldet werden, wenn einzelne Angaben zur Beobachtung oder
 
 zur Person fehlen. Fehlende Angaben sind so rasch als möglich nachzumelden.
-Art. 10
+Art. 106
 
 Meldefristen
 
-1 Eine Beobachtung ist innerhalb der erregerspezifischen Frist nach Anhang 1, 2
+1 Eine Beobachtung ist innerhalb der erregerspezifischen Frist nach Anhang 1, 2, 3
 
-oder 3 zu melden. Meldefristen mit Stundenangaben gelten auch ausserhalb der
+oder 5 zu melden. Meldefristen mit Stundenangaben gelten auch ausserhalb der
 Werktage.
 2 Muss die Kantonsärztin oder der Kantonsarzt eine Meldung an das Bundesamt für
 
@@ -236,7 +291,12 @@ Anhang 1;
 
 b.
 
-für Ergänzungsmeldungen zu klinischen Befunden: eine Woche.
+für Ergänzungsmeldungen zu klinischen Befunden: eine Woche;
+
+c.
+
+für Meldungen zu epidemiologischen Befunden: die spezifischen Fristen in
+Bezug auf die Beobachtung nach Anhang 5.
 
 Art. 11
 
@@ -246,13 +306,6 @@ Meldewege für klinische Befunde
 
 gemeldet werden, in dem die betroffene Person ihren Wohnsitz hat oder sich aufhält.
 Ist der Wohnsitz oder Aufenthaltsort der betroffenen Person unbekannt, so muss der
-
-3
-
-818.101.126
-
-Krankheitsbekämpfung
-
 Befund der Kantonsärztin oder dem Kantonsarzt des Kantons gemeldet werden, in
 dem die meldepflichtige Beobachtung gemacht wurde.
 2 Anhang 1 legt fest, welche klinischen Befunde zusätzlich direkt dem BAG gemel-
@@ -269,6 +322,22 @@ Meldewege für laboranalytische Befunde
 
 oder dem Kantonsarzt des Kantons gemeldet werden, in dem die betroffene Person
 ihren Wohnsitz hat oder sich aufhält. Ist der Wohnsitz oder Aufenthaltsort der betroffenen Person unbekannt, so muss der Befund der Kantonsärztin oder dem Kantonsarzt des Kantons gemeldet werden, in dem die Beobachtung gemacht wurde.
+
+5
+6
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 1. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3583).
+Fassung gemäss Ziff. I der V des EDI vom 1. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3583).
+
+Meldung von Beobachtungen übertragbarer Krankheiten des Menschen.
+V des EDI
+
+818.101.126
+
 2 Laboranalytische Befunde aufgrund von Umweltproben müssen dem BAG und
 
 gleichzeitig der Kantonsärztin oder dem Kantonsarzt des Kantons gemeldet werden,
@@ -283,6 +352,18 @@ Art. 13
 
 Statistiken zu laboranalytischen Befunden müssen jährlich bis zum 31. Januar des
 Folgejahres dem BAG übermittelt werden.
+Art. 13a7
+
+Meldewege für epidemiologische Befunde
+
+1 Epidemiologische Befunde müssen der Kantonsärztin oder dem Kantonsarzt des
+
+Kantons gemeldet werden, in dem sich die Ärztin oder der Arzt, das Spital oder die
+öffentliche und private Institution des Gesundheitswesens befindet, welche die
+Beobachtung gemacht hat.
+2 Elektronische Meldungen müssen ausschliesslich an das BAG gerichtet werden;
+
+dieses leitet sie unverzüglich an die Kantonsärztinnen und Kantonsärzte weiter.
 Art. 14
 
 Meldewege für Beobachtungen, die auf eine Gefahr
@@ -299,15 +380,7 @@ werbsmässigen Luftverkehr eine Beobachtung, die auf eine Gefahr für die öffen
 Flugsicherungsdienst leitet die Meldung an den Flughafenhalter sowie die zuständige Flughafengrenzärztin oder den zuständigen Flughafengrenzarzt weiter. Diese
 oder dieser informiert das BAG. Dieses informiert die zuständige Kantonsärztin oder
 den zuständigen Kantonsarzt.
-
-4
-
-Meldung von Beobachtungen übertragbarer Krankheiten des Menschen.
-V des EDI
-
 Art. 15
-
-818.101.126
 
 Meldemittel
 
@@ -315,6 +388,18 @@ Meldemittel
 
 per Post, Kurier oder Fax oder in dem vom BAG bezeichneten System elektronisch
 übermittelt werden.
+
+7
+
+Eingefügt durch Ziff. I der V des EDI vom 1. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3583).
+
+5
+
+818.101.126
+
+Krankheitsbekämpfung
+
 2 Klinische Befunde, die nach Anhang 1 innerhalb von zwei Stunden zu melden
 
 sind, müssen telefonisch übermittelt werden.
@@ -330,7 +415,7 @@ Art. 17
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 13. Januar 19993 über Arzt- und Labormeldungen
+Die Verordnung des EDI vom 13. Januar 19998 über Arzt- und Labormeldungen
 wird aufgehoben.
 Art. 18
 
@@ -338,17 +423,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-3
+8
+
+6
 
 [AS 1999 1100, 2003 5205, 2006 105, 2013 3847]
-
-5
 
 818.101.126
 
 Krankheitsbekämpfung
 
-Anhang 14
+Anhang 19
 (Art. 2 Abs. 1)
 
 Meldungen von klinischen Befunden
@@ -374,9 +459,9 @@ Schutz der öffentlichen
 Gesundheit erfordern
 könnten.
 
-4
+9
 
-6
+8
 
 Meldefrist,
 spezifisches
@@ -418,8 +503,8 @@ die im Einzelfall nicht
 oder nicht innert
 24 Stunden meldepflichtig sind.
 
-Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841) und Ziff. I der V des EDI
-vom 10. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6671).
+Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841), Ziff. I der V des EDI vom
+10. Nov. 2017 (AS 2017 6671) und Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3583).
 
 818.101.126
 
@@ -488,9 +573,9 @@ Wohnort
 Geschlecht, Staatsangehörigkeit
 – Herkunftsland
 
-5
+10
 
-7
+9
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -525,7 +610,7 @@ Nein
 
 * gemäss der Europäischen Falldefinition für
 Aids (Entscheidung
-2002/253/EG5).
+2002/253/EG10).
 
 Entscheidung 2002/253/EG der Kommission vom 19. März 2002 zur Festlegung von Falldefinitionen für die Meldung übertragbarer Krankheiten an das Gemeinschaftsnetz gemäss der Entscheidung Nr. 2119/98/EG des Europäischen Parlaments und des Rates, ABl. L 86 vom 3.4.2002, S. 44; zuletzt geändert durch
 Durchführungsbeschluss 2012/506/EU, ABl. L 262 vom 27.9.2012, S. 1.
@@ -615,12 +700,8 @@ Geschlecht, Staatsangehörigkeit
 
 Ja
 
-Nicht melden: Wund–und
+Nicht melden: Wund- und
 Säuglingsbotulismus.
-Proben sind an das vom
-BAG bezeichnete Referenzzentrum zu senden.
-
-5a Brucellose
 
 Positiver laboranalytischer
 Befund
@@ -647,7 +728,14 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-8
+5a Brucellose
+
+10
+
+Proben sind an eines der
+vom BAG empfohlenen
+Laboratorien im Ausland zu
+senden.
 
 818.101.126
 
@@ -671,12 +759,14 @@ zusätzlich
 direkt an das
 BAG
 
+Bemerkungen
+
 6 Carbapenemase
 bildende
 Enterobacteriaceae
 
 Positiver laboranalytischer
-Befund
+Befund*
 
 1 Woche
 
@@ -701,6 +791,11 @@ Geschlecht, Staatsangehörigkeit
 – berufliche Tätigkeit
 
 Nein
+
+* Nicht melden: positive
+Befunde derselben Spezies bei derselben Patientin bzw. bei demselben Patienten nach
+erfolgter Erstmeldung
+(Verlaufskontrollen)
 
 7 Chikunguna-Fieber
 
@@ -755,9 +850,7 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-9
-
-Bemerkungen
+11
 
 818.101.126
 
@@ -815,7 +908,7 @@ Formen von CJK
 (vCJK, sCJK, fCJK,
 iCJK), gemäss der europäischen Falldefinition
 für CJK (Entscheidung
-2002/253/EG6) sowie
+2002/253/EG11) sowie
 den ergänzenden Falldefinitionen des Europäischen Zentrums für die
 Prävention und die Kontrolle von Krankheiten.
 Bei Verdacht auf vCJK
@@ -838,9 +931,9 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-6
+11
 
-10
+12
 
 Positiver laboranalytischer
 Befund
@@ -864,7 +957,7 @@ Meldekriterien
 
 12 EbolaFieber
 
-11
+13
 
 Meldefrist,
 spezifisches
@@ -916,6 +1009,7 @@ Veranlassung einer erregerspezifischen Labordiagnostik*
 –
 –
 –
+–
 
 – Vorname, Name,
 Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
@@ -930,6 +1024,7 @@ telefonisch
 Diagnose und Manifestation
 veranlasste Labordiagnostik
 Exposition
+Impfstatus
 Massnahmen
 
 Bemerkungen
@@ -939,12 +1034,12 @@ BAG bezeichnete Referenzzentrum zu senden.
 Die Anweisungen des
 Referenzzentrums betreffend Verpackungs- und
 Versandbestimmungen sind
-einzuhalten.
-* der bei fehlender,
+einzuhalten
+* oder bei fehlender,
 unspezifischer Klinik
-bzw. einem Zufallsbefund spätestens bei
+bzw. einem Zufallsbefund: spätestens bei
 Vorliegen des positiven
-laboranalytischen Befundes.
+laboranalytischen Befundes
 
 818.101.126
 
@@ -1046,7 +1141,7 @@ Geschlecht, Staatsangehörigkeit
 
 Ja
 
-12
+14
 
 Klinischer Verdacht*
 oder
@@ -1165,7 +1260,7 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-13
+15
 
 Bemerkungen
 
@@ -1253,7 +1348,7 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-14
+16
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -1353,7 +1448,7 @@ Nein
 
 * bei einer PCR-Analyse
 
-15
+17
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -1411,7 +1506,6 @@ Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko
 Wohnort
 – Geburtsdatum,
 Geschlecht, Staatsangehörigkeit
-– Herkunftsland
 
 Nein
 
@@ -1419,7 +1513,7 @@ Nein
 HIV-Testkonzepts des
 BAG (Laborbefund mit
 Viruslast und Resistenz), dazu Anzahl
-CD4- T-Zellen.
+CD4-T-Zellen
 
 23 Influenza A
 HxNy
@@ -1455,7 +1549,7 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-16
+18
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -1562,7 +1656,7 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-17
+19
 
 818.101.126
 
@@ -1664,7 +1758,7 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-18
+20
 
 Meldekriterien
 
@@ -1782,7 +1876,7 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-19
+21
 
 818.101.126
 
@@ -1793,25 +1887,6 @@ Beobachtung
 Meldekriterien
 
 31 MeningokokkenErkrankung, invasive
-
-Klinischer Verdacht und
-24 StunVeranlassung einer erreger- den
-spezifischen Labordiagnostik* **
-
-32 MERSKlinischer Verdacht* und
-Coronavirus Rücksprache mit Fachärztin
-oder Facharzt für Infektiologie und
-Veranlassung einer erregerspezifischen Labordiagnostik und
-Epidemiologischer Zusammenhang**
-
-20
-
-Meldefrist,
-spezifisches
-Meldemittel
-
-2 Stunden,
-telefonisch
 
 Angaben zur meldepflichtigen Beobachtung
 
@@ -1824,6 +1899,10 @@ direkt an das
 BAG
 
 Bemerkungen
+
+Klinischer Verdacht und
+24 StunVeranlassung einer erreger- den
+spezifischen Labordiagnostik* **
 
 –
 –
@@ -1855,6 +1934,11 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
+32 MERSKlinischer Verdacht* und
+24 StunCoronavirus Veranlassung einer erreger- den
+spezifischen Labordiagnostik und
+Epidemiologischer Zusammenhang**
+
 –
 –
 –
@@ -1866,16 +1950,23 @@ Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
 Geschlecht, Staatsangehörigkeit
 – berufliche Tätigkeit
 
-Ja
+Nein
 
 Proben sind an das vom
 BAG bezeichnete Referenzzentrum zu senden.
 * oder bei fehlender,
 unspezifischer Klinik
-bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
-Befundes.
+bzw. einem Zufallsbefund: spätestens bei
+Vorliegen des positiven
+laboranalytischen Befundes.
 ** Kriterien werden in
 Abhängigkeit der Epidemie definiert.
+
+22
+
+Meldefrist,
+spezifisches
+Meldemittel
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -2008,7 +2099,7 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
-21
+23
 
 818.101.126
 
@@ -2102,7 +2193,7 @@ ein vom BAG bezeichnetes
 Referenzzentrum gesendet
 werden.
 
-22
+24
 
 818.101.126
 
@@ -2221,7 +2312,7 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-23
+25
 
 Diagnose und Manifestation
 Verlauf
@@ -2300,7 +2391,7 @@ Geschlecht, Staatsangehörigkeit
 
 Ja
 
-24
+26
 
 Meldekriterien
 
@@ -2421,7 +2512,7 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-25
+27
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -2502,7 +2593,7 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-26
+28
 
 Bemerkungen
 
@@ -2514,7 +2605,7 @@ bezeichnete Referenzzentrum zu senden.
 
 Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
 
-Anhang 27
+Anhang 212
 (Art. 3 Abs. 1)
 
 Ergänzungsmeldungen von klinischen Befunden
@@ -2552,9 +2643,9 @@ Tod eines Masern(Verdachts-)Falls
 – Vorname, Name
 – Geburtsdatum, Geschlecht
 
-7
+12
 
-27
+29
 
 Meldefrist
 
@@ -2606,7 +2697,7 @@ die Kantonsärztin
 oder den Kantonsarzt, das Behandlungsresultat zu
 melden.*
 
-28
+30
 
 Meldefrist
 
@@ -2657,7 +2748,7 @@ bei einer multiresistenten Tuberkulose
 
 Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
 
-Anhang 38
+Anhang 313
 (Art. 4 Abs. 1)
 
 Meldungen von laboranalytischen Befunden
@@ -2731,14 +2822,15 @@ erfordern könnten.*
 2 Aussergewöhnlicher
 laboranalytischer Befund
 
-8
+13
 
-29
+31
 
 Bemerkungen
 
 Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841), Ziff. I der V des EDI vom
-10. Nov. 2017 (AS 2017 6671) und vom 15. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5073).
+10. Nov. 2017 (AS 2017 6671), vom 15. Nov. 2018 (AS 2018 5073) und Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2020, in Kraft seit 1. Jan. 2019
+(AS 2019 3583).
 
 818.101.126
 
@@ -2834,7 +2926,7 @@ Material, Methode
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
 
-30
+32
 
 Angaben zum laboranalytischen Befund
 
@@ -2862,6 +2954,8 @@ epidemiologische Abklärungen.
 Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
 
 Beobachtung
+
+Meldekriterien
 
 Meldefrist
 
@@ -2923,35 +3017,34 @@ Material, Methode
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
 
+2 Stunden, – Resultat mit
+telefonisch
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+2 Stunden, – Resultat mit
+telefonisch
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
 9 Clostridium botulinum Positiver Befund*
 
-2 Stunden, – Resultat mit
-telefonisch
-Interpretation
-– Untersuchung:
-Material, Methode
+Negativer
+Befund*
 
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-Negativer Befund*
-
-2 Stunden, – Resultat mit
-telefonisch
-Interpretation
-– Untersuchung:
-Material, Methode
-
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-31
-
-Meldekriterien
+33
 
 Angaben zur betroffenen Person
 
@@ -2963,13 +3056,15 @@ Bemerkungen
 * Zu melden sind
 lediglich Resultate aus Proben
 des Genitaltrakts.
-Proben sind an das
-vom BAG bezeichnete Referenzzentrum
-weiterzuleiten.
+Proben sind an
+eines der vom
+BAG empfohlenen
+Laboratorien im
+Ausland weiterzuleiten.
 
 * Nicht melden:
 Wund- und
-Säuglingsbotulismus.
+Säuglingsbotulismus
 
 818.101.126
 
@@ -3058,7 +3153,7 @@ epidemiologische Abklärungen.
 
 11 Coxiella burnetii
 
-32
+34
 
 Weiterleitung von
 Proben
@@ -3137,7 +3232,7 @@ STEC)
 
 Negativer Befund*
 
-33
+35
 
 * Proben sind
 ausschliesslich
@@ -3284,7 +3379,7 @@ Typ, falls bekannt – Geburtsdatum, Geschlecht
 – Untersuchung:
 Material, Methode
 
-34
+36
 
 Bemerkungen
 
@@ -3401,7 +3496,7 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
-35
+37
 
 Weiterleitung von
 Proben
@@ -3507,7 +3602,7 @@ Aufenthaltsort
 Typs HxNy (neuer
 Subtyp mit pandemischem Potenzial)
 
-36
+38
 
 Weiterleitung von
 Proben
@@ -3565,7 +3660,7 @@ Negativer Befund*
 
 26 Lassa-Virus
 
-37
+39
 
 Angaben zum laboranalytischen Befund
 
@@ -3683,7 +3778,7 @@ Material, Methode
 
 29 Marburg-Virus
 
-38
+40
 
 Angaben zur betroffenen Person
 
@@ -3735,7 +3830,9 @@ Beobachtung
 
 30 Masernvirus
 
-39
+31 MERS-Coronavirus
+
+41
 
 Meldekriterien
 
@@ -3744,6 +3841,9 @@ Meldefrist
 Angaben zum laboranalytischen Befund
 
 Angaben zur betroffenen Person
+
+Weiterleitung von
+Proben
 
 Negativer Befund*
 
@@ -3787,8 +3887,39 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
-Weiterleitung von
-Proben
+Positiver Befund
+
+2 Stunden, – Resultat mit
+telefonisch
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+Proben sind an das
+vom BAG bezeichnete Referenzzentrum
+weiterzuleiten.
+
+Negativer Befund
+
+2 Stunden, – Resultat mit
+telefonisch
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und
+Adresse; gegebenenfalls
+Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+Proben sind an das
+vom BAG bezeichnete Referenzzentrum
+weiterzuleiten.
 
 Bemerkungen
 
@@ -3873,7 +4004,7 @@ Material, Methode
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
 
-40
+42
 
 Meldekriterien
 
@@ -3961,7 +4092,7 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
-41
+43
 
 Meldekriterien
 
@@ -4101,7 +4232,7 @@ weiterzuleiten.
 
 40 Rötelnvirus
 
-42
+44
 
 * Nicht melden:
 Abklärungen
@@ -4176,7 +4307,7 @@ Material, Methode
 
 42 Streptococcus pneumoniae
 
-43
+45
 
 Bemerkungen
 
@@ -4209,7 +4340,7 @@ Positiver Befund
 
 45 Treponema pallidum
 
-44
+46
 
 Angaben zum laboranalytischen Befund
 
@@ -4407,7 +4538,7 @@ Proben sind an das
 vom BAG bezeichnete Referenzzentrum
 weiterzuleiten.
 
-45
+47
 
 Weiterleitung von
 Proben
@@ -4480,7 +4611,7 @@ Aufenthaltsort
 
 51 Zika-Virus
 
-46
+48
 
 Weiterleitung von
 Proben
@@ -4501,7 +4632,7 @@ V des EDI
 
 818.101.126
 
-Anhang 49
+Anhang 414
 (Art. 5 Abs. 1)
 
 Statistiken zu laboranalytischen Befunden
@@ -4565,16 +4696,74 @@ Zika-Virus
 Gesamttotal aller durchgeführten Tests eines Kalenderjahrs (nach
 Methode und Monat), davon die Anzahl der positiven Befunde.
 
-9
+14
 
 Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V
 des EDI vom 19. Okt. 2016 (AS 2016 3841) und Ziff. I der V des EDI vom
 10. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6671).
 
-47
+49
 
 818.101.126
 
-48
-
 Krankheitsbekämpfung
+
+Anhang 515
+(Art. 5a Abs. 1)
+
+Meldungen von epidemiologischen Befunden
+Liste der Beobachtungen, die Ärztinnen und Ärzte, Spitäler und andere öffentliche und private Institutionen des Gesundheitswesens den zuständigen Kantonsärztinnen und Kantonsärzten melden müssen.
+Beobachtung
+
+Meldekriterien
+
+Meldefrist
+
+Angaben zur meldepflichtigen Beobachtung
+
+1 Ausbruch von
+Vancomycinresistenten
+Enterokokken
+(VRE) in Spitälern
+
+≥ 3 Patientinnen und
+Patienten mit
+– positiven laboranalytischen Befunden
+für VRE
+und
+– einem epidemiologischen Zusammenhang
+
+24 Stunden*
+
+Nein
+– Epidemiologische Merkmale:
+– Beginn des Ausbruchs
+– Typisierung des Erregers
+– Exposition
+– Anzahl der betroffenen Patientinnen und Patienten
+– getroffene Massnahmen
+– Name und Adresse der betroffenen
+Einrichtung
+
+15
+
+50
+
+Meldung
+Bemerkungen
+zusätzlich
+direkt an das
+BAG
+
+Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 1. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3583).
+
+Auf Anfrage der Kantonsärztin oder des
+Kantonsarztes ist über die Entwicklung der
+epidemiologischen Situation im Spital zu
+informieren. Dies betrifft insbesondere:
+– die Anzahl der betroffenen Patientinnen
+und Patienten
+– die getroffenen Massnahmen
+– das Ende des Ausbruchs
+* nach Vorliegen des Befundes der dritten
+Patientin oder des dritten Patienten
