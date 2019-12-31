@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "455.1"
 title: "Ausführungsgesetz zum eidgenössischen Tierschutzgesetz"
 lang: "fr"
-version: "2015-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/455.1/versions/1873/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/455.1/versions/2617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18665"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur la protection des animaux
 
 (LALPA)
 
-du 19.12.2014 (état 01.09.2015)
+du 19.12.2014 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -27,13 +27,11 @@ vu le code de procédure pénale suisse du 5 octobre 2007 (CPP);
 
 vu la loi d'application du code de procédure pénale suisse du 11 février 2009 (LACPP);
 
-vu les articles 31 alinéa 3 lette a et 42 alinéa 2 de la Constitution cantonale;
-
-vu l'article 20 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
+vu les articles 31 alinéa 3 lettre a et 42 alinéa 2 de la Constitution cantonale;
 
 vu la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA);
 
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, \*
 
 ordonne:[^1]
 
@@ -43,9 +41,9 @@ ordonne:[^1]
 
 <sup>1</sup> La présente loi règle l'exécution de la législation fédérale sur la protection des animaux dans le canton.
 
-<sup>2</sup> Elle contient en outre des prescriptions cantonales concernant les chiens dangereux et la faune.
+<sup>2</sup> Elle contient en outre des prescriptions cantonales concernant la sécurité publique en lien avec les chiens et la faune. \*
 
-<sup>3</sup> Les prescriptions du droit fédéral et de la législation cantonale spéciale demeurent réservées.
+<sup>3</sup> Elle s'applique à tous les chiens détenus sur le territoire cantonal, à l'exception des chiens de protection des troupeaux au sens de l'article 30, lesquels sont exclusivement soumis aux dispositions du droit fédéral. \*
 
 # 2 Organes compétents
 
@@ -74,14 +72,14 @@ ordonne:[^1]
 - a) le Conseil d'Etat;
 - b) les départements, services et offices chargés du domaine vétérinaire, de la chasse, de la pêche et de la faune;
 - c) les vétérinaires officiels;
-- d) les vétérinaires praticiens;
-- e) les assistants officiels viandes;
+- d) \* les vétérinaires au bénéfice d'une autorisation de pratiquer la médecine vétérinaire;
+- e) \* les experts et assistants officiels;
 - f) toute personne mandatée par l'Office vétérinaire cantonal;
 - g) les autorités communales;
 - h) les polices cantonale, communales et intercommunales;
 - i) la commission cantonale pour les expériences sur animaux.
 
-<sup>2</sup> Les organes d'exécution exercent les attributions et prennent les mesures qui leur sont dévolues par la présente loi ou par les décrets qui en découlent. Ils collaborent avec l'Office vétérinaire cantonal.
+<sup>2</sup> Les organes d'exécution exercent les attributions et prennent les mesures qui leur sont dévolues par la présente loi ou par les actes qui en découlent. Ils collaborent avec l'Office vétérinaire cantonal. \*
 
 <sup>3</sup> Ils sont obligés de signaler sans délai à l'Office vétérinaire cantonal tout fait qui paraît contraire à la législation sur la protection des animaux, à l'exception des cas de peu de gravité.
 
@@ -89,7 +87,13 @@ ordonne:[^1]
 
 ###### Art. 6 Secret de fonction
 
-<sup>1</sup> Les organes d'exécution sont tenus au secret de fonction pour toutes les affaires qui sont portées à leur connaissance dans l'exercice de leur fonction.
+<sup>1</sup> Les organes d'exécution sont tenus au secret de fonction pour toutes les affaires qui sont portées à leur connaissance dans l'exercice de leur fonction. \*
+
+<sup>2</sup> Ils doivent traiter de manière absolument confidentielle la source de toute information leur signalant une infraction présumée et devront s'abstenir d’en révéler la provenance aux personnes contrôlées. \*
+
+###### Art. 6a \* Dénonciation abusive
+
+<sup>1</sup> En cas de dénonciation abusive ou injustifiée, l'Office vétérinaire cantonal peut, en vertu de la LPJA, facturer des émoluments au dénonciateur fautif.
 
 ###### Art. 7 Conseil d'Etat
 
@@ -98,9 +102,9 @@ ordonne:[^1]
 - a) la nomination du vétérinaire cantonal;
 - b) la nomination des vétérinaires officiels;
 - c) la nomination de la commission cantonale pour les expériences sur les animaux;
-- d) la nomination des assistants officiels viandes.
+- d) \* la nomination des experts officiels, assistants officiels viandes et en apiculture.
 
-<sup>2</sup> Le Conseil d'Etat peut collaborer avec d'autres cantons, des entités de droit public ou de droit privé et conclure des conventions ou des contrats dans certains domaines relevant de l'exécution de la législation sur la protection des animaux.
+<sup>2</sup> Le Conseil d'Etat peut collaborer avec d'autres cantons, des entités de droit public ou de droit privé et conclure ou déléguer au vétérinaire cantonal la compétence de conclure des conventions ou des contrats dans certains domaines relevant de l'exécution de la législation sur la protection des animaux. \*
 
 ###### Art. 8 Département en charge du domaine vétérinaire
 
@@ -140,13 +144,13 @@ ordonne:[^1]
 
 <sup>2</sup> Il surveille la détention d'animaux protégés réglée par la législation sur la chasse.
 
-###### Art. 12 Vétérinaires officiels
+###### Art. 12 Experts et vétérinaires officiels \*
 
-<sup>1</sup> L'Office vétérinaire cantonal établit le cahier des charges des vétérinaires officiels.
+<sup>1</sup> L'Office vétérinaire cantonal établit le cahier des charges des experts et des vétérinaires officiels. \*
 
-###### Art. 13 Vétérinaires praticiens
+###### Art. 13 Vétérinaires autorisés à pratiquer \*
 
-<sup>1</sup> Les vétérinaires praticiens sont tenus d'accepter les tâches qui leur sont confiées par le vétérinaire cantonal dans le cadre de l'application des mesures de protection des animaux.
+<sup>1</sup> Les vétérinaires autorisés à pratiquer sont tenus d'accepter les tâches qui leur sont confiées par le vétérinaire cantonal dans le cadre de l'application des mesures de protection des animaux. \*
 
 ###### Art. 14 Assistants officiels viandes
 
@@ -158,9 +162,9 @@ ordonne:[^1]
 
 <sup>1</sup> Les communes doivent collaborer à l'exécution de la législation sur la protection des animaux.
 
-<sup>2</sup> Les communes sont l'autorité compétente en matière d'animaux perdus conformément à l'article 720a du Code civil suisse.
+<sup>2</sup> Les communes sont l'autorité compétente en matière d'animaux trouvés conformément à l'article 720a du Code civil suisse. \*
 
-<sup>3</sup> Les communes prennent les mesures d'urgence qui s'imposent en matière de protection des animaux et en matière de sécurité publique en lien avec la détention d'animaux.
+<sup>3</sup> Les communes prennent les mesures, y compris d'urgence, qui s'imposent en matière de protection des animaux et en matière de sécurité publique en lien avec la détention d'animaux. \*
 
 <sup>4</sup> Lors des procédures d'octroi d'autorisations de construire relatives à l'aménagement et à la construction d'abris pour animaux, le conseil communal doit demander un préavis aux services spécialisés du canton, notamment à l'Office vétérinaire cantonal, au Service de l'agriculture et au Service de la protection de l'environnement et s'y conformer. Les autorisations et procédures selon la législation spéciale demeurent réservées.
 
@@ -194,7 +198,7 @@ ordonne:[^1]
 
 <sup>3</sup> La commission présente un rapport d'activité annuel à l'Office vétérinaire cantonal.
 
-###### Art. 18 Commission cantonale pour les expériences sur animaux - Composition
+###### Art. 18 Commission cantonale pour les expériences sur animaux \*
 
 <sup>1</sup> Si une commission cantonale est nommée, celle-ci compte au maximum douze membres, dont au moins:
 
@@ -206,7 +210,9 @@ ordonne:[^1]
 - f) un éthologue;
 - g) un scientifique de l'enseignement supérieur ou de l'industrie réalisant des expériences sur animaux.
 
-<sup>2</sup> Le vétérinaire cantonal peut assister aux séances avec voix consultative.
+<sup>2</sup> Les membres de la commission doivent respecter les critères définis à l'article 149 de l'OPAn. \*
+
+<sup>3</sup> Le vétérinaire cantonal peut assister aux séances avec voix consultative. \*
 
 ## 2.4 Organe de coordination
 
@@ -273,7 +279,7 @@ ordonne:[^1]
 
 <sup>4</sup> Les refuges officiels ont l'obligation d'accueillir tous les animaux de compagnie amenés par les autorités compétentes. S'il s'agit d'animaux perdus, les délais prévus par le Code civil suisse sont applicables. Passé ce délai, les animaux sont placés sous l'unique responsabilité du refuge concerné, à ses frais.
 
-<sup>5</sup> Ils ont l'obligation d'annoncer sans délai l'animal perdu recueilli à la banque de données des animaux trouvés choisie par le canton.
+<sup>5</sup> Ils ont l'obligation d'annoncer sans délai l'animal trouvé recueilli à la banque de données des animaux trouvés choisie par la commune. \*
 
 ###### Art. 25 Refuges officiels - Contrat de prestations
 
@@ -303,13 +309,13 @@ ordonne:[^1]
 
 <sup>1</sup> Les expositions et la publicité au moyen d'animaux sont soumises à l'autorisation de l'Office vétérinaire cantonal.
 
-<sup>2</sup> La demande doit être adressée au moins vingt jours avant le début de l'exposition ou de l'événement.
+<sup>2</sup> La demande doit être adressée au moins 20 jours avant le début de l'exposition ou de l'événement. \*
 
 # 4 Chiens
 
 ###### Art. 28 Législation fédérale
 
-<sup>1</sup> Les conditions de détention de chiens, la formation de détenteurs de chiens, l'utilisation des chiens comme chiens utilitaires, de compagnie ou de laboratoire, les contacts sociaux nécessaires, les conditions de mouvement, le logement, les sols, la manière de traiter les chiens, la formation au travail de défense, la formation des chiens de chasse, l'utilisation de moyens auxiliaires et d'appareils, la responsabilité des détenteurs et des éducateurs de chiens ou de toute autre personne exerçant une activité professionnelle en relation avec les chiens, ainsi que l'annonce des accidents sont réglés principalement par la législation fédérale.
+<sup>1</sup> Les conditions de détention, l'utilisation de chiens comme chiens utilitaires, de compagnie ou de laboratoire, les contacts sociaux nécessaires, les conditions de mouvement, le logement, les sols, la manière de traiter les chiens, la formation au travail de défense, la formation des chiens de chasse, l'utilisation de moyens auxiliaires et d'appareils, la responsabilité des détenteurs et des éducateurs de chiens ou de toute autre personne exerçant une activité professionnelle en relation avec les chiens, ainsi que l'annonce des accidents sont réglés principalement par la législation fédérale. \*
 
 <sup>2</sup> La présente loi contient des dispositions d'exécution supplémentaires. Au besoin le Conseil d'Etat peut édicter d'autres dispositions d'exécution ou déléguer cette compétence à l'Office vétérinaire cantonal pour autant que la législation fédérale ne soit pas exhaustive.
 
@@ -338,7 +344,15 @@ ordonne:[^1]
 
 <sup>3</sup> Les communes voisines coordonnent leurs prescriptions concernant l'obligation de tenir les chiens en laisse dans les zones de délassement intercommunales.
 
-<sup>4</sup> Les chiens de conduite de troupeaux, les chiens de protection de troupeaux et les chiens de chasse ne sont pas soumis à l'obligation d'être tenus en laisse pendant leur engagement. Seuls sont considérés chiens de protection des troupeaux les chiens inscrits comme tels à la banque de données centrale.
+<sup>4</sup> Les chiens de conduite de troupeaux, les chiens de protection de troupeaux et les chiens de chasse ne sont pas soumis à l'obligation d'être tenus en laisse pendant leur engagement. Seuls les chiens visés par un contrat conclu avec l'institution reconnue sont considérés chiens de protection des troupeaux. \*
+
+###### Art. 30a \* Formation des détenteurs
+
+<sup>1</sup> Toute personne ne pouvant démontrer avoir détenu un chien par le passé est tenue de suivre une formation spécifique et pratique.
+
+<sup>2</sup> Tout détenteur désigné par l'Office vétérinaire cantonal est tenu de suivre une formation.
+
+<sup>3</sup> Le contenu de la formation, sa durée, ses modalités, ainsi que les délais pour l'effectuer et les qualifications des éducateurs en charge de celle-ci font l'objet d'une ordonnance du Conseil d'Etat.
 
 ###### Art. 31 Assurance responsabilité civile
 
@@ -348,7 +362,7 @@ ordonne:[^1]
 
 ###### Art. 32 Excréments canins
 
-<sup>1</sup> Le détenteur du chien a l'obligation de ramasser les excréments de son chien sur la voie publique et doit disposer du matériel nécessaire à cet effet.
+<sup>1</sup> Le détenteur du chien a l'obligation de ramasser les excréments de son chien et doit disposer du matériel nécessaire à cet effet. \*
 
 <sup>2</sup> Les communes mettent en place le dispositif nécessaire à la collecte et à l'élimination des excréments canins.
 
@@ -364,11 +378,11 @@ ordonne:[^1]
 
 ###### Art. 35 Chiens errants et perdus
 
-<sup>1</sup> Un chien errant ou perdu est pris en charge par la commune. Il doit être restitué à son détenteur.
+<sup>1</sup> Lorsqu'un chien errant ou perdu est trouvé, il est pris en charge par la commune. Il doit être restitué à son détenteur. \*
 
 <sup>2</sup> Si le détenteur ne peut être trouvé dans un délai raisonnable, le chien est amené à un refuge officiel.
 
-<sup>3</sup> Les frais de prise en charge jusqu'au placement dans le refuge officiel sont à la charge de la commune. Si le détenteur est trouvé, il doit s'acquitter de tous les frais.
+<sup>3</sup> Les frais de prise en charge jusqu'au placement par le refuge officiel sont à la charge de la commune. Si le détenteur est trouvé, il doit s'acquitter de tous les frais. \*
 
 ###### Art. 36 Formation de chiens de chasse
 
@@ -577,11 +591,67 @@ RCV BO/Abl. 5/2015, 36/2015
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 19.12.2014 | 01.09.2015 | Acte législatif | première version | BO/Abl. 5/2015, 36/2015 |
+| 13.09.2019 | 01.01.2020 | Préambule | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 1 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 1 al. 3 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 al. 1, d) | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 al. 1, e) | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 5 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6 al. 2 | introduit | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 6a | introduit | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 7 al. 1, d) | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 7 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 12 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 12 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 13 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 13 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 15 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 15 al. 3 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 18 al. 3 | introduit | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 24 al. 5 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 27 al. 2 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 28 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 30 al. 4 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 30a | introduit | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 32 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 35 al. 1 | modifié | RO/AGS 2020-016, 2020-017 |
+| 13.09.2019 | 01.01.2020 | Art. 35 al. 3 | modifié | RO/AGS 2020-016, 2020-017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 19.12.2014 | 01.09.2015 | première version | BO/Abl. 5/2015, 36/2015 |
+| Préambule | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 1 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 1 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 5 al. 1, d) | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 5 al. 1, e) | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 5 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 6 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 6 al. 2 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-016, 2020-017 |
+| Art. 6a | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-016, 2020-017 |
+| Art. 7 al. 1, d) | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 7 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 12 | 13.09.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 12 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 13 | 13.09.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 13 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 15 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 15 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 18 | 13.09.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 18 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 18 al. 3 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-016, 2020-017 |
+| Art. 24 al. 5 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 27 al. 2 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 28 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 30 al. 4 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 30a | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-016, 2020-017 |
+| Art. 32 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 35 al. 1 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
+| Art. 35 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-016, 2020-017 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
