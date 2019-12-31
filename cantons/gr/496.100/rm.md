@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/46107/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/46108/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart la protecziun da la natira e
 da la patria (ONPGR)
-dals 18-04-2011 (versiun dals 01-12-2012)
+dals 18-04-2011 (versiun dals 01-01-2020)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 18 d'avrigl 2011
@@ -423,22 +423,22 @@ ch'ina documentaziun professiunala è vegnida furnida.
 5. Disposiziuns penalas
 Art. 30
 
-Procedura da multas disciplinaras
-1. princip
+Procedura da multas disciplinaras tenor il dretg chantunal
+1. princip *
 1
-Surpassaments da las disposiziuns chantunalas da la protecziun dals bulieus pon
-vegnir chastiads en ina procedura da multas disciplinaras a norma da la lescha
-introductiva tar il cudesch da procedura penala svizzer (LItCPP) dals 16 da zercladur
-20101).
+Surpassaments da las disposiziuns chantunalas da la protecziun dals bulieus e da
+las plantas pon vegnir chastiads en ina procedura da multas disciplinaras a norma da
+la lescha introductiva tar il cudesch da procedura penala svizzer (LItCPP) dals 16 da
+zercladur 20101). *
 2
-Ils imports da las multas èn inditgads en l'agiunta 3.
+Ils imports da las multas èn inditgads en l'agiunta 3. *
 Art. 31
 2. organs cumpetents
 1
-Il dretg d'incassar multas disciplinaras han ils organs da la polizia, dal servetsch
+Autorisads d'incassar multas disciplinaras èn ils organs da la polizia, dal servetsch
 forestal, da la surveglianza da chatscha e da pestga, da las guardias federalas da
 cunfin sco er las survegliadras ed ils survegliaders auxiliars per la protecziun da las
-plantas e dals bulieus.
+plantas e dals bulieus. *
 Art. 32
 3. refusa e denunzia
 1
@@ -463,14 +463,24 @@ Art. 34
 1
 Ils formulars en la procedura da multas disciplinaras ston cuntegnair almain las
 indicaziuns tenor l'agiunta 4.
-
+Art. 34a *
+Procedura da multas disciplinaras tenor il dretg federal
+1
+Ils organs designads en l'artitgel 31 èn cumpetents per incassar multas disciplinaras
+tenor la legislaziun federala davart las multas disciplinaras 2).
 1)
+2)
 
 DG 350.100
+CS 741.03; CS 741.031
 
 9
 
 496.100
+2
+
+La procedura sa drizza tenor la lescha federala davart las multas disciplinaras 3).
+
 6. Disposiziuns finalas
 Art. 35
 Aboliziun dal dretg vertent
@@ -478,29 +488,31 @@ Aboliziun dal dretg vertent
 Cun l'entrada en vigur da questa ordinaziun vegnan abolids ils suandants relaschs:
 a)
 disposiziuns executivas tar l'ordinaziun davart la protecziun da la natira e da la
-patria dals 16 da december 19851);
+patria dals 16 da december 19852);
 b)
-ordinaziun davart la protecziun dals bulieus (OPB) dals 9 da december 1996 2);
+ordinaziun davart la protecziun dals bulieus (OPB) dals 9 da december 1996 3);
 c)
 reglament per las survegliadras e per ils survegliaders auxiliars en servetsch
-da la protecziun da las plantas e dals bulieus dals 7 da fanadur 1975 3);
+da la protecziun da las plantas e dals bulieus dals 7 da fanadur 1975 4);
 d)
 reglament per pajar contribuziuns a las mesiras per la protecziun da la natira e
-da la patria dals 19 da favrer 19914).
+da la patria dals 19 da favrer 19915).
 Art. 36
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur ensemen cun lescha chantunala davart la
-protecziun da la natira e da la patria (LNPGR)5).
+protecziun da la natira e da la patria (LNPGR)6).
 
-1)
+3)
 2)
 3)
 4)
 5)
+6)
 
 10
 
+CS 741.03
 CUL 1985, 1587
 CUL 1996, 3786
 CUL 1975, 849
@@ -519,6 +531,12 @@ Conclus
 25-09-2012
 25-09-2012
 25-09-2012
+10-12-2019
+10-12-2019
+10-12-2019
+10-12-2019
+10-12-2019
+10-12-2019
 
 Entrada en vigur
 01-05-2011
@@ -529,6 +547,12 @@ Entrada en vigur
 01-12-2012
 01-12-2012
 01-12-2012
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 
 Element
 relasch
@@ -539,6 +563,12 @@ Art. 4 al. 3
 Art. 6 al. 3
 Art. 7 al. 4
 Art. 8 al. 3
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 34a
+Agiunta 3
 
 Modificaziun
 emprima versiun
@@ -549,9 +579,21 @@ midada
 midada
 midada
 midada
+midada dal titel
+midada
+midada
+midada
+integraziun
+midada dal num e dal
+cuntegn
 
 Publicaziun en la CUL
--
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
 
 11
 
@@ -567,6 +609,12 @@ Art. 8 al. 3
 Art. 12 al. 1
 Art. 12 al. 3
 Art. 12 al. 5
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 34a
+Agiunta 3
 
 12
 
@@ -579,6 +627,12 @@ Conclus
 05-07-2011
 05-07-2011
 05-07-2011
+10-12-2019
+10-12-2019
+10-12-2019
+10-12-2019
+10-12-2019
+10-12-2019
 
 Entrada en vigur
 01-05-2011
@@ -589,6 +643,12 @@ Entrada en vigur
 01-08-2011
 01-08-2011
 01-08-2011
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 
 Modificaziun
 emprima versiun
@@ -599,9 +659,21 @@ midada
 midada
 midada
 integraziun
+midada dal titel
+midada
+midada
+midada
+integraziun
+midada dal num e dal
+cuntegn
 
 Publicaziun en la CUL
--
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
 
 496.100-A1
 
@@ -725,14 +797,17 @@ lindorna bella
 496.100-A3
 
 Agiunta 3: Glista da las multas per surpassaments da las
-disposiziuns da la protecziun dals bulieus (art. 30 al. 2)
-(versiun dals 01-12-2012)
+disposiziuns chantunalas da la protecziun dals bulieus e da
+las plantas (art. 30 al. 2)
+(versiun dal 1. da schaner 2020)
 
-1. Rimnar bulieus en territoris da protecziun dals bulieus
+1. Surpassaments da las disposiziuns da la protecziun dals
+bulieus
+1.1. Rimnar bulieus en territoris da protecziun dals bulieus
 400.–
-2. Rimnar bulieus durant il temp da schanetg
+1.2. Rimnar bulieus durant il temp da schanetg
 200.–
-3. Surpassar la quantitad admessa:
+1.3. Surpassar la quantitad admessa:
 fin 1/2 kg
 50.–
 fin 1 kg
@@ -745,17 +820,36 @@ fin 4 kg
 400.–
 fin 5 kg
 500.–
-Sche la restricziun da la quantitad vegn surpassada per passa 5 kg, inizieschan ils
-organs da surveglianza la procedura penala davant autoritads administrativas.
-4. Rimnar en gruppas da passa 3 persunas per persuna
+Sche la restricziun da la quantitad vegn surpassada per passa 5 kg, inizieschan
+ils organs da surveglianza la procedura penala davant autoritads administrativas.
+1.4. Rimnar en gruppas da passa 3 persunas
+per persuna
 100.–
-5. Duvrar rastels, zappins ed auters guaffens
+1.5. Duvrar rastels, zappins ed auters guaffens
 200.–
-6. Destruir aposta bulieus
+1.6. Destruir aposta bulieus
 200.–
-Sch'i vegnan ademplids plirs causals, vegnan las multas cumuladas.
+
+2. Surpassaments da las disposiziuns da la protecziun da las
+plantas
+2.1. Cleger, chavar ora e strair ora senza autorisaziun betg dapli che tschintg plantas
+en territoris da protecziun da las plantas (art. 21 al. 1 LNPGR1)
+400.–
+2.2. Cleger, chavar ora, strair ora, manar davent, offrir, vender, cumprar u destruir
+senza autorisaziun betg dapli che tschintg plantas selvadias tenor
+l'agiunta 2
+100.–
+1
+
+DG 496.000
 
 1
+
+496.100-A3
+
+Sch'i vegnan ademplids plirs causals, vegnan las multas cumuladas.
+
+2
 
 496.100-A4
 

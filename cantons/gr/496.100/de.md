@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/46107/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/46108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 496.100
 
 Kantonale Natur- und Heimatschutzverordnung (KNHV)
-Vom 18. April 2011 (Stand 1. Dezember 2012)
+Vom 18. April 2011 (Stand 1. Januar 2020)
 
-Gestützt auf Art. 45 der Kantonsverfassung 1)
+Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 18. April 2011
 
 1. Allgemeine Bestimmungen
@@ -32,30 +32,28 @@ für die Bereiche Denkmalschutz und Archäologie das Amt für Kultur.
 3
 Das Amt für Natur und Umwelt ist zuständig für die Gewährung der landwirtschaftlichen Beiträge für ökologische Ausgleichsflächen von besonderer Qualität
 und die Vernetzung von ökologischen Ausgleichsflächen (Öko-Qualitätsbeiträge).
-Art. 2
-Natur- und Heimatschutzkommission
-1
-Die Präsidentin oder der Präsident und die Mitglieder der Natur- und Heimat schutzkommission werden von der Regierung auf eine Amtsdauer von vier Jahren
-gewählt. Die Kommission setzt sich aus höchstens neun Mitgliedern zusammen.
-2
-Bei der Zusammensetzung der Kommission sind die verschiedenen Aufgabenbereiche gemäss Artikel 1 des Kantonalen Natur- und Heimatschutzgesetzes 2) zu berücksichtigen.
-3
-Die Kommission wird von der Präsidentin oder dem Präsidenten einberufen, wenn
-ein Antrag eines Departementes oder einer Gemeinde vorliegt oder die Geschäfte es
-erfordern. Das Sekretariat wird von der Kantonalen Denkmalpflege geführt.
+
 1)
-2)
 
 BR 110.100
-BR 496.000
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 496.100
+Art. 2
+Natur- und Heimatschutzkommission
+1
+Die Präsidentin oder der Präsident und die Mitglieder der Natur- und Heimatschutzkommission werden von der Regierung auf eine Amtsdauer von vier Jahren
+gewählt. Die Kommission setzt sich aus höchstens neun Mitgliedern zusammen.
+2
+Bei der Zusammensetzung der Kommission sind die verschiedenen Aufgabenbereiche gemäss Artikel 1 des Kantonalen Natur- und Heimatschutzgesetzes 1) zu berücksichtigen.
+3
+Die Kommission wird von der Präsidentin oder dem Präsidenten einberufen, wenn
+ein Antrag eines Departementes oder einer Gemeinde vorliegt oder die Geschäfte es
+erfordern. Das Sekretariat wird von der Kantonalen Denkmalpflege geführt.
 4
-
 Wird die Kommission von einer Gemeinde zur Begutachtung beigezogen, kann sie
 ihren Aufwand der Gemeinde in Rechnung stellen. Für die Verrechnung der Kosten
 für die Mitglieder der Kommission gelten die Ansätze gemäss den Bestimmungen
@@ -74,7 +72,7 @@ Die Höhe der Ersatzpflicht wird anhand der Richtlinien der Regierung ermittelt.
 2
 Die Höhe der Ersatzabgabe entspricht den durchschnittlichen Kosten für gleichwertigen Realersatz.
 3
-Die Ersatzabgabe wird einer Spezialfinanzierung im Sinne eines Biotop- und Land schaftsschutzfonds zugewiesen. *
+Die Ersatzabgabe wird einer Spezialfinanzierung im Sinne eines Biotop- und Landschaftsschutzfonds zugewiesen. *
 Art. 5
 Reduktion oder Befreiung von der Ersatzpflicht
 1
@@ -82,7 +80,16 @@ Gesuche um Reduktion oder Befreiung von der Ersatzpflicht bei Eingriffen in
 kantonal geschützte Landschaften sind der Fachstelle einzureichen.
 2
 Die Fachstelle prüft die Gesuche und stellt der Regierung Antrag.
+
+1)
+
+2
+
+BR 496.000
+
+496.100
 3
+
 Dem Gesuch wird entsprochen, wenn nachgewiesen werden kann, dass von den
 Verursachenden des Eingriffs in den letzten zehn Jahren auf freiwilliger Basis Leistungen zugunsten der Landschaft erbracht worden sind, welche die Höhe der Ersatzpflicht ganz oder teilweise abdecken.
 Art. 6
@@ -96,9 +103,6 @@ richten.
 Die Fachstelle prüft eingehende Gesuche. Die Zuständigkeit für die Gewährung
 von Mitteln richtet sich nach Artikel 21. *
 
-2
-
-496.100
 2.2. NATURSCHUTZ
 2.2.1. Biotopschutz
 Art. 7
@@ -111,17 +115,21 @@ den Grundlagen des Amtes für Wald ermittelt.
 3
 Die Höhe der Ersatzabgabe entspricht den durchschnittlichen Kosten für gleichwertigen Realersatz.
 4
-Die Ersatzabgabe wird einer Spezialfinanzierung im Sinne eines Biotop- und Land schaftsschutzfonds zugewiesen. *
+Die Ersatzabgabe wird einer Spezialfinanzierung im Sinne eines Biotop- und Landschaftsschutzfonds zugewiesen. *
 Art. 8
 Verwendung der Ersatzabgabe
 1
-Die Ersatzabgabe wird für Projekte zur Neuschaffung, Wiederherstellung und Aufwertung von schutzwürdigen Biotopen einschliesslich Projektierung und Landerwerb verwendet. Die Verwendung der Mittel erfolgt soweit möglich in derselben Re gion, wobei Fruchtfolgeflächen soweit möglich zu schonen sind.
+Die Ersatzabgabe wird für Projekte zur Neuschaffung, Wiederherstellung und Aufwertung von schutzwürdigen Biotopen einschliesslich Projektierung und Landerwerb verwendet. Die Verwendung der Mittel erfolgt soweit möglich in derselben Region, wobei Fruchtfolgeflächen soweit möglich zu schonen sind.
 2
 Gesuche um Freigabe von Mitteln für Ersatzmassnahmen sind an die Fachstelle zu
 richten.
 3
 Die Fachstelle prüft eingehende Gesuche. Die Zuständigkeit für die Gewährung
 von Mitteln richtet sich nach Artikel 21. *
+
+3
+
+496.100
 Art. 9
 Hecken und Feldgehölze
 1
@@ -133,11 +141,8 @@ Die Fläche der Hecken und der Feldgehölze wird von der Verbindungslinie von
 Stockmitte zu Stockmitte der äussersten Bäume oder bei Sträuchern vom Zentrum
 der Stockausschläge (bestockte Fläche) und zusätzlich einem Streifen von 2 m Breite (Heckensaum) gebildet. Die Flächenausdehnung der Hecken und Feldgehölze sowie deren Ersatz werden nach Anhang 1 ermittelt.
 3
-Die Pflege der Hecken und Feldgehölze erfolgt in Absprache und nach den Anwei sungen des zuständigen Forstdienstes. Dieser kontrolliert die Heckenpflegeleistungen im Rahmen seiner hoheitlichen Aufgaben.
+Die Pflege der Hecken und Feldgehölze erfolgt in Absprache und nach den Anweisungen des zuständigen Forstdienstes. Dieser kontrolliert die Heckenpflegeleistungen im Rahmen seiner hoheitlichen Aufgaben.
 
-3
-
-496.100
 2.2.2. Artenschutz
 Art. 10
 Kantonal geschützte Pflanzen und Tiere
@@ -162,6 +167,10 @@ sowie das mutwillige Zerstören von Pilzen sind nicht zulässig.
 5
 Die Fachstelle kann in Einzelfällen zu wissenschaftlichen oder zu Lehrzwecken
 Ausnahmen von den Verboten und Beschränkungen nach den Absätzen 1 bis 3 bewilligen. *
+
+4
+
+496.100
 Art. 13
 Aufsicht
 1
@@ -172,9 +181,6 @@ Die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz werde
 vom Departement für die Dauer von jeweils vier Jahren gewählt. Sie haben in der
 Ausübung ihrer Tätigkeit Dritten gegenüber die Stellung eines nebenamtlichen Mitarbeitenden des Kantons und erhalten vom Departement einen Ausweis.
 
-4
-
-496.100
 3. Heimatschutz
 3.1. DENKMALPFLEGE
 Art. 14
@@ -201,22 +207,19 @@ eine sachgerechte Durchführung gewährleistet ist.
 2
 Der Einsatz von Metalldetektoren zur Suche von vermuteten archäologischen Gegenständen durch Dritte bedarf der Bewilligung der Fachstelle.
 
+5
+
+496.100
 4. Kantonsbeiträge
 Art. 17
 Gesuche
 1
-Beitragsgesuche sind vor Beginn allfälliger Arbeiten oder Massnahmen bei der
-zuständigen Fachstelle mit den erforderlichen Unterlagen einzureichen.
+Beitragsgesuche sind vor Beginn allfälliger Arbeiten oder Massnahmen bei der zuständigen Fachstelle mit den erforderlichen Unterlagen einzureichen.
 2
-Mit Arbeiten und Massnahmen darf erst nach dem Beitragsentscheid durch die
-zuständige Behörde begonnen werden.
+Mit Arbeiten und Massnahmen darf erst nach dem Beitragsentscheid durch die zuständige Behörde begonnen werden.
 3
 In dringenden Fällen kann die für die Beitragsgewährung zuständige Behörde den
 vorzeitigen Beginn der Arbeiten bewilligen. Diese Bewilligung verleiht keinen Anspruch auf die Beitragsgewährung.
-
-5
-
-496.100
 Art. 18
 Wesentliche Änderungen
 1
@@ -228,8 +231,7 @@ Art. 19
 Verwirkung
 1
 Die Beitragsgewährung entfällt, wenn Arbeiten oder Massnahmen vor der Beitragszusicherung begonnen wurden oder wesentliche Änderungen am Vorhaben
-während der Realisierung nicht vorgängig von der für die Beitragsgewährung
-zuständigen Behörde bewilligt wurden.
+während der Realisierung nicht vorgängig von der für die Beitragsgewährung zuständigen Behörde bewilligt wurden.
 Art. 20
 Begutachtung
 1
@@ -250,7 +252,11 @@ Bemessung der Beiträge
 1
 Die Höhe des Kantonsbeitrages sowie die Einzelheiten der Beitragsgewährung
 werden mit Verfügung oder im Rahmen einer Leistungsvereinbarung geregelt.
+6
+
+496.100
 2
+
 Als anrechenbare Kosten gelten diejenigen Aufwendungen, welche in unmittelbarem Zusammenhang mit den Bestrebungen des Natur- und Landschaftsschutzes stehen.
 Art. 23
 2. Pärke
@@ -262,10 +268,6 @@ den Park einbezogen ist, angemessen an den Kosten beteiligen.
 3
 Die Höhe des Kantonsbeitrages sowie die Einzelheiten der Beitragsgewährung
 werden im Rahmen einer Leistungsvereinbarung mit der Parkträgerschaft geregelt.
-
-6
-
-496.100
 Art. 24
 
 3. Massnahmen des Heimatschutzes
@@ -299,6 +301,10 @@ ausserordentlichen Fällen höhere Beiträge gewähren.
 3
 Der Kantonsbeitrag an den Erwerb von archäologischen Fundstellen beläuft sich
 auf höchstens 50 Prozent des amtlichen Schätzwertes des Grundstücks.
+
+7
+
+496.100
 Art. 27
 4. Forschung, Öffentlichkeitsarbeit
 1
@@ -308,13 +314,9 @@ und deren Auswertung.
 Die Kantonsbeiträge an Forschungsvorhaben sowie an Massnahmen zur Sensibilisierung der Öffentlichkeit für die Belange des Natur- und Heimatschutzes belaufen
 sich auf höchstens 35 Prozent der anrechenbaren Kosten.
 3
-Die Kantonsbeiträge an Forschungsvorhaben werden in der Regel aufgrund der fi nanziellen Möglichkeiten der Gesuchstellenden sowie aufgrund der Leistungen der
+Die Kantonsbeiträge an Forschungsvorhaben werden in der Regel aufgrund der finanziellen Möglichkeiten der Gesuchstellenden sowie aufgrund der Leistungen der
 Gemeinden, sowie anderer öffentlich-rechtlicher Körperschaften und Institutionen
 festgelegt.
-
-7
-
-496.100
 Art. 28
 Bedingungen und Auflagen
 1
@@ -323,8 +325,7 @@ Auflagen und Bedingungen verknüpft:
 a)
 das Objekt ist in einem dem Beitragszweck entsprechenden Zustand zu erhalten;
 b)
-Änderungen des Zustandes des Objektes bedürfen der Zustimmung der
-zuständigen Fachstelle;
+Änderungen des Zustandes des Objektes bedürfen der Zustimmung der zuständigen Fachstelle;
 c)
 die Weisungen der zuständigen Fachstelle sind zu befolgen;
 d)
@@ -343,26 +344,12 @@ Die Schlusszahlung erfolgt nach Prüfung der Schlussabrechnung und der Ablieferu
 5. Strafbestimmungen
 Art. 30
 
-Ordnungsbussenverfahren
-1. Grundsatz
+Ordnungsbussenverfahren nach kantonalem Recht
+1. Grundsatz *
 1
-Übertretungen der Pilzschutzbestimmungen des Kantons können nach Massgabe
-des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EGzStPO) vom
-16. Juni 20101) im Ordnungsbussenverfahren geahndet werden.
-2
-Die Bussenbeiträge sind in Anhang 3 aufgeführt.
-Art. 31
-2. Zuständige Organe
-1
-Zur Erhebung von Ordnungsbussen berechtigt sind die Organe der Polizei, des
-Forstdienstes, der Jagd- und Fischereiaufsicht, der eidgenössischen Grenzwacht sowie die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz.
-Art. 32
-3. Ablehnung und Verzeigung
-1
-Die zuständigen Organe sind verpflichtet, der Täterin oder dem Täter mitzuteilen,
-dass sie oder er das Ordnungsbussenverfahren ablehnen kann.
-2
-Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab, wird das Strafverfahren vor Verwaltungsbehörden durchgeführt.
+Übertretungen der Pilz- und Pflanzenschutzbestimmungen des Kantons können
+nach Massgabe des Einführungsgesetzes zur Schweizerischen Strafprozessordnung
+(EGzStPO) vom 16. Juni 20101) im Ordnungsbussenverfahren geahndet werden. *
 1)
 
 8
@@ -370,6 +357,22 @@ Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab, wird das Stra
 BR 350.100
 
 496.100
+2
+
+Die Bussenbeträge sind in Anhang 3 aufgeführt. *
+
+Art. 31
+2. Zuständige Organe
+1
+Zur Erhebung von Ordnungsbussen ermächtigt sind die Organe der Polizei, des
+Forstdienstes, der Jagd- und Fischereiaufsicht, der eidgenössischen Grenzwacht sowie die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz. *
+Art. 32
+3. Ablehnung und Verzeigung
+1
+Die zuständigen Organe sind verpflichtet, der Täterin oder dem Täter mitzuteilen,
+dass sie oder er das Ordnungsbussenverfahren ablehnen kann.
+2
+Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab, wird das Strafverfahren vor Verwaltungsbehörden durchgeführt.
 Art. 33
 4. Bezahlung
 1
@@ -386,6 +389,12 @@ Art. 34
 1
 Die Formulare im Ordnungsbussenverfahren müssen mindestens die Angaben nach
 Anhang 4 enthalten.
+Art. 34a *
+Ordnungsbussenverfahren nach Bundesrecht
+1
+Die in Artikel 31 bezeichneten Organe sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung1).
+2
+Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes 2).
 
 6. Schlussbestimmungen
 Art. 35
@@ -393,34 +402,45 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
 a)
-Ausführungsbestimmungen zur Verordnung über den Natur- und Heimatschutz vom 16. Dezember 19851);
+Ausführungsbestimmungen zur Verordnung über den Natur- und Heimatschutz vom 16. Dezember 19853);
+1)
+2)
+3)
+
+SR 741.03; SR 741.031
+SR 741.03
+AGS 1985, 1587
+
+9
+
+496.100
 b)
+c)
+d)
+
 Verordnung über den Schutz der Pilze (Pilzschutzverordnung, PSV) vom
 9. Dezember 19962);
-c)
 Reglement für die Hilfsaufseher im Dienste des Pflanzen- und Pilzschutzes
 vom 7. Juli 19753);
-d)
 Reglement für die Ausrichtung von Beiträgen an Massnahmen des Natur- und
 Heimatschutzes vom 19. Februar 19914).
+
 Art. 36
 Inkrafttreten
 1
-Diese Verordnung tritt zusammen mit dem Kantonalen Natur- und Heimatschutzgesetz (KNHG) in Kraft 5).
+Diese Verordnung tritt zusammen mit dem Kantonalen Natur- und Heimatschutzgesetz (KNHG) in Kraft5).
 
-1)
 2)
 3)
 4)
 5)
 
-AGS 1985, 1587
+10
+
 AGS 1996, 3786
 AGS 1975, 849
 AGS 1991, 2747
 1. Mai 2011
-
-9
 
 496.100
 
@@ -434,8 +454,12 @@ Beschluss
 25.09.2012
 25.09.2012
 25.09.2012
-
-10
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
 
 Inkrafttreten
 01.05.2011
@@ -446,6 +470,12 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.12.2012
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Element
 Erlass
@@ -456,6 +486,12 @@ Art. 4 Abs. 3
 Art. 6 Abs. 3
 Art. 7 Abs. 4
 Art. 8 Abs. 3
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 34a
+Anhang 3
 
 Änderung
 Erstfassung
@@ -466,9 +502,22 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Name und Inhalt geändert
 
 AGS Fundstelle
--
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
+
+11
 
 496.100
 
@@ -482,6 +531,14 @@ Art. 8 Abs. 3
 Art. 12 Abs. 1
 Art. 12 Abs. 3
 Art. 12 Abs. 5
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 34a
+Anhang 3
+
+12
 
 Beschluss
 18.04.2011
@@ -492,6 +549,12 @@ Beschluss
 05.07.2011
 05.07.2011
 05.07.2011
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
 
 Inkrafttreten
 01.05.2011
@@ -502,6 +565,12 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
@@ -512,11 +581,20 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Name und Inhalt geändert
 
 AGS Fundstelle
--
-
-11
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
+2019-030
 
 496.100-A1
 
@@ -633,15 +711,19 @@ Weinbergschnecke
 
 496.100-A3
 
-Anhang 3: Bussenliste bei Übertretungen der
-Pilzschutzbestimmungen (Art. 30 Abs. 2)
-(Stand 1. Dezember 2012)
+Anhang 3: Bussenliste bei Übertretungen der Pilz- und
+Pflanzenschutzbestimmungen (Art. 30 Abs. 2)
+(Stand 1. Januar 2020)
 
-1. Pilzsammeln in Pilzschutzgebieten
+1.
+
+Übertretungen der Pilzschutzbestimmungen
+
+1.1. Pilzsammeln in Pilzschutzgebieten
 400.–
-2. Pilzsammeln während der Schonzeit
+1.2. Pilzsammeln während der Schonzeit
 200.–
-3. Überschreitung der zulässigen Menge:
+1.3. Überschreitung der zulässigen Menge:
 bis 1/2 kg
 50.–
 bis 1 kg
@@ -656,7 +738,7 @@ bis 5 kg
 500.–
 Bei einer Überschreitung der Mengenbeschränkung um über 5 kg leiten die
 Ordnungsorgane das Strafverfahren vor Verwaltungsbehörden ein.
-4. Sammeln
+1.4. Sammeln
 in
 Gruppen
 von
@@ -666,11 +748,27 @@ als
 Personen
 je Person
 100.–
-5. Gebrauch von Rechen, Hacken und anderen Geräten
+1.5. Gebrauch von Rechen, Hacken und anderen Geräten
 200.–
-6. Mutwilliges Zerstören von Pilzen
+1.6. Mutwilliges Zerstören von Pilzen
 200.–
+
+2.
+
+Übertretungen der Pflanzenschutzbestimmungen
+
+2.1. Unberechtigtes Pflücken, Ausgraben und Ausreissen von nicht mehr als fünf
+Pflanzen in Pflanzenschutzgebieten (Art. 21 Abs. 1 KNHG1)
+400.–
+2.2. Unberechtigtes Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten,
+Verkaufen, Kaufen oder Vernichten von nicht mehr als fünf wild lebenden
+Pflanzen gemäss Anhang 2
+100.–
 Bei Erfüllung mehrerer Tatbestände werden die Bussen kumuliert.
+
+1
+
+BR 496.000
 
 1
 
