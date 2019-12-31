@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.111"
 title: "Verordnung über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/5944/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/5946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1559"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Geoinformation im Kanton Aargau (Kantonale
 Geoinformationsverordnung, KGeoIV)
-Vom 16. November 2011 (Stand 1. Juli 2019)
+Vom 16. November 2011 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 16 Abs. 3,
@@ -796,6 +796,7 @@ Anhang 01
 10.04.2019
 10.04.2019
 10.04.2019
+04.09.2019
 
 01.01.2014
 01.01.2015
@@ -834,6 +835,7 @@ Anhang 01
 01.07.2019
 01.07.2019
 01.07.2019
+01.01.2020
 
 Anhang 03
 Anhang 01
@@ -872,6 +874,7 @@ Anhang 02
 § 25 Abs. 2, lit. e)
 § 25 Abs. 2, lit. f)
 § 25a
+Anhang 01
 
 Änderung
 geändert
@@ -933,6 +936,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/7-27
@@ -992,6 +996,7 @@ AGS 2019/3-08
 AGS 2019/3-08
 AGS 2019/3-08
 AGS 2019/3-08
+AGS 2019/6-06
 
 17
 
@@ -1140,6 +1145,7 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
 Anhang 02
 Anhang 02
 Anhang 02
@@ -1156,6 +1162,7 @@ Anhang 03
 18.10.2017
 22.08.2018
 26.09.2018
+04.09.2019
 31.10.2012
 05.11.2014
 19.10.2016
@@ -1172,6 +1179,7 @@ Anhang 03
 01.01.2018
 01.01.2019
 01.01.2019
+01.01.2020
 01.01.2013
 01.01.2015
 01.01.2017
@@ -1243,6 +1251,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2017/8-5
@@ -1294,6 +1303,7 @@ AGS 2017/5-30
 AGS 2017/9-18
 AGS 2018/6-5
 AGS 2018/7-8
+AGS 2019/6-06
 AGS 2012/7-27
 AGS 2014/6-16
 AGS 2016/7-24
@@ -1304,13 +1314,18 @@ AGS 2013/7-27
 AGS 2016/7-24
 
 740.111
-Anhang 1 1 (Stand 1. Januar 2019)
+Anhang 1 1 (Stand 1. Januar 2020)
 Katalog der Geobasisdaten nach kantonalem Recht
 
-3-AG Aufgehoben.
-4-AG Gemeindeverbände
+1-AG Bezirke
 
-1
+2-AG Kreise des Kantons Aargau
+
+Kanton
+[zuständige
+Fachstelle]
+
+Kanton
 
 SAR 110.000 §§ 102, 103 DVI ARP VA
 SAR 153.100 § 36
@@ -1319,38 +1334,14 @@ SAR 153.100 § 37
 DVI ARP VA
 SAR 117.110 § 2
 
-A
-
-•
-
-A
-
-•
-
-SAR 171.100 §§ 74 ff.
-
-A
-
-Kanton
-[zuständige
-Fachstelle]
-
-Kanton
-
-DVI GA
-
 Gemeinde
 
-ÖREB-Kataster
-
+Zugangsberechtigungsstufe
 Download-Dienst
 
-2-AG Kreise des Kantons Aargau
-
 Zuständige Stelle
-Zugangsberechtigungsstufe
 
-1-AG Bezirke
+ÖREB-Kataster
 
 Rechtsgrundlage
 
@@ -1360,7 +1351,18 @@ Identifikator
 
 Bezeichnung
 
-Anhang 1 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November
+A
+
+•
+
+A
+
+•
+
+3-AG Aufgehoben.
+4-AG Aufgehoben.
+
+1 Anhang 1 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November
 
 2011 (SAR 740.111)
 1
@@ -1625,16 +1627,6 @@ Ortsbildschutzobjekte
 (kommunal)
 37-AG Materialabbau
 
-SAR 713.100 § 40
-
-[BVU ALG NL]
-
-SAR 713.100 § 63
-
-SAR 713.100 § 63
-
-•
-
 A
 
 •
@@ -1648,6 +1640,16 @@ A
 BVU AfB
 
 B
+
+•
+
+SAR 713.100 § 40
+
+[BVU ALG NL]
+
+SAR 713.100 § 63
+
+SAR 713.100 § 63
 
 •
 
@@ -1693,6 +1695,16 @@ BVU ATB
 740.111
 44-AG Rechtsgültige Projekte
 Kantonsstrassen
+45-AG Baulinien Kantonsstrassen
+(kantonale
+Nutzungsplanung)
+46-AG Gewässernetz
+
+SAR 713.100 §§ 93
+Abs. 1, 94, 95
+SAR 751.120 § 1
+SAR 713.100 §§ 10, 93
+Abs. 1, 111 Abs. 2
 
 BVU ATB
 
@@ -1700,20 +1712,11 @@ A
 
 •
 
-45-AG Baulinien Kantonsstrassen
-
-SAR 713.100 §§ 93
-Abs. 1, 94, 95
-SAR 751.120 § 1
-SAR 713.100 §§ 10, 111
-
 BVU AVK
 
 A
 
 •
-
-46-AG Gewässernetz
 
 SAR 713.100 § 114
 
@@ -1754,12 +1757,10 @@ Kantonsstrassen
 7
 
 740.111
-52-AG Einzelobjekte (ErweiteSAR 740.100 § 19
-rungen und Mehranforderungen gemäss DM.01-AVAG)
-(Erweiterung von 56)
-53-AG Nachführungskreise der
-SAR 740.100 § 20
-amtlichen Vermessung
+
+8
+
+•
 
 DVI ARP VA
 
@@ -1823,15 +1824,18 @@ SAR 773.200 § 14 Abs. 1
 
 [BVU AE]
 
-8
-
-•
-
 DVI ARP VA
 
 A
 
 •
+
+52-AG Einzelobjekte (ErweiteSAR 740.100 § 19
+rungen und Mehranforderungen gemäss DM.01-AVAG)
+(Erweiterung von 56)
+53-AG Nachführungskreise der
+SAR 740.100 § 20
+amtlichen Vermessung
 
 A
 
@@ -1854,13 +1858,13 @@ Schadendienste
 63-AG Eignungskarte
 Erdwärmenutzung
 
+•
+
 SAR 781.200 § 12
 
 DGS AVS
 
 A
-
-•
 
 SAR 781.200 § 15
 SAR 781.211 § 30
@@ -1941,9 +1945,6 @@ Tankanlagen
 
 740.111
 69-AG Aufgehoben.
-70-AG Strukturverbesserungen
-Land- und Forstwirtschaft
-
 DFR LWAG
 SSR
 
@@ -1997,6 +1998,8 @@ BVU AW
 
 A
 
+70-AG Strukturverbesserungen
+Land- und Forstwirtschaft
 71-AG Bewirtschaftungsvereinbarungen (Abgeltung
 ökologischer Leistungen)
 72-AG Massnahmenpläne zur
@@ -2021,6 +2024,30 @@ SAR 931.111 § 31 Abs. 3
 •
 
 740.111
+A
+
+•
+
+A
+
+•
+
+BVU AW SJF
+
+A
+
+•
+
+BVU AW SJF
+
+A
+
+•
+
+BVU ATB
+
+B
+
 77-AG Kantonales Waldareal
 
 SAR 931.100 § 30
@@ -2061,30 +2088,6 @@ lit. a, d, 9
 SAR 991.100 §§ 1, 4
 SAR 991.111 §§ 6 Abs. 1
 lit. c, 7 Abs. 1 lit. a, 9
-
-A
-
-•
-
-A
-
-•
-
-BVU AW SJF
-
-A
-
-•
-
-BVU AW SJF
-
-A
-
-•
-
-BVU ATB
-
-B
 
 [BVU ATB]
 
