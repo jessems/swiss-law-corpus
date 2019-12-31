@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "551.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/551.11/versions/1652/show_as_json"
+version: "2020-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/551.11/versions/2542/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18545"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeiverordnung \*
 
 (PolV)
 
-vom 19.06.2012 (Stand 01.10.2019)
+vom 19.06.2012 (Stand 01.01.2020)
 
 # 1. Allgemeine Bestimmungen
 
@@ -97,7 +97,7 @@ vom 19.06.2012 (Stand 01.10.2019)
 
 <sup>1</sup> Die Kantonspolizei betreibt das Sicherheitsfunknetz POLYCOM.
 
-<sup>2</sup> Sie stellt die Nutzung durch die Partnerorganisationen gemäss Artikel 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz[^1] sicher.
+<sup>2</sup> Sie stellt die Nutzung durch die Partnerorganisationen gemäss Art. 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz[^1] sicher.
 
 <sup>3</sup> Die Kosten werden von den Nutzern anteilsmässig getragen.
 
@@ -168,9 +168,9 @@ vom 19.06.2012 (Stand 01.10.2019)
 
 ###### § 22 Altersbedingte Beendigung des Dienstverhältnisses
 
-<sup>1</sup> Das Dienstverhältnis von Polizistinnen und Polizisten endet grundsätzlich auf Ende des Monats, in welchem das 60. Altersjahr vollendet wird.
+<sup>1</sup> Das Dienstverhältnis von Polizistinnen und Polizisten endet auf Ende desjenigen Monats, in dem das 62. Altersjahr vollendet wird. \*
 
-<sup>2</sup> Auf Wunsch der Polizistinnen oder Polizisten und im Einvernehmen mit dem Polizeikommando endet das Dienstverhältnis spätestens am Ende des Monats, in welchem das 62. Altersjahr vollendet wird. Das Departement kann auf entsprechenden Antrag ausnahmsweise eine abweichende Regelung treffen.
+<sup>2</sup> Auf Wunsch der Polizistinnen oder Polizisten und im Einvernehmen mit dem Polizeikommando endet das Dienstverhältnis spätestens auf Ende desjenigen Monats, in dem das 65. Altersjahr vollendet wird. Das Departement kann auf Antrag ausnahmsweise eine abweichende Regelung treffen. \*
 
 <sup>3</sup> Der Zeitpunkt für die Beendigung des Dienstverhältnisses ist dem Polizeikommando mindestens drei Monate im Voraus schriftlich mitzuteilen.
 
@@ -184,7 +184,7 @@ vom 19.06.2012 (Stand 01.10.2019)
 
 ###### § 24 Amtsgeheimnis und Ausstandspflicht
 
-<sup>1</sup> Das Amtsgeheimnis und die Ausstandspflicht richten sich nach den §§ 76 und 77 RSV.
+<sup>1</sup> Das Amtsgeheimnis und die Ausstandspflicht richten sich nach § 76 und § 77 RSV.
 
 <sup>2</sup> Aussagen als Partei, Zeuge, Sachverständige oder Auskunftsperson sind nur mit Ermächtigung des Polizeikommandos erlaubt.
 
@@ -353,9 +353,9 @@ vom 19.06.2012 (Stand 01.10.2019)
 
 <sup>1</sup> Die Gemeinden erhalten auf Ersuchen folgende Aufgaben und Kompetenzen übertragen:
 
-- 1. Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz[^9] und der Ordnungsbussenverordnung[^10] (Ziffern 200 bis 259);
-- 2. Überwachung des fahrenden Verkehrs auf den definierten Gemeindestrassen, -wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss der Ordnungsbussenverordnung (Ziffern 301, 304, 605, 611, 612, 613, 620, 621, 902 und 906);
-- 3. Verkehrsdienst, sofern eine Bewilligung im Sinne von Artikel 67 Absatz 3 der Signalisationsverordnung[^11] vorliegt;
+- 1. Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz[^9] und der Ordnungsbussenverordnung[^10] (Ziff. 200 bis Ziff. 259);
+- 2. Überwachung des fahrenden Verkehrs auf den definierten Gemeindestrassen, -wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss der Ordnungsbussenverordnung (Ziff. 301, Ziff. 304, Ziff. 605, Ziff. 611, Ziff. 612, Ziff. 613, Ziff. 620, Ziff. 621, Ziff. 902 und Ziff. 906);
+- 3. Verkehrsdienst, sofern eine Bewilligung im Sinne von Art. 67 Abs. 3 der Signalisationsverordnung[^11] vorliegt;
 - 4. Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden[^12];
 - 5. Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung[^13];
 - 6. Überwachung der öffentlichen Ordnung und Sicherheit auf durch die Gemeinde definierten Wegen und Plätzen;
@@ -397,6 +397,8 @@ ABl. 25/2012
 | Erlasstitel | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
 | § 21 | 24.09.2019 | 01.10.2019 | Titel geändert | 39/2019 |
 | § 21 Abs. 1 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 22 Abs. 1 | 27.08.2019 | 01.01.2020 | geändert | 35/2019 |
+| § 22 Abs. 2 | 27.08.2019 | 01.01.2020 | geändert | 35/2019 |
 | § 34 Abs. 1 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
 | § 34 Abs. 2 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
 | § 34 Abs. 3 | 24.09.2019 | 01.10.2019 | eingefügt | 39/2019 |
@@ -414,13 +416,13 @@ ABl. 25/2012
 [^1]: SR 520.1
 [^2]: RB 177.112
 [^3]: RB 551.1
-[^4]: SR 741.03
-[^5]: SR 741.031
+[^4]: SR 314.1
+[^5]: SR 314.11
 [^6]: RB 641.2
 [^7]: RB 814.04
 [^8]: SR 812.121
-[^9]: SR 741.03
-[^10]: SR 741.031
+[^9]: SR 314.1
+[^10]: SR 314.11
 [^11]: SR 741.21
 [^12]: RB 641.2
 [^13]: RB 814.04
