@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "833"
 title: "Kantonale Betäubungsmittelverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/833/versions/2217/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/833/versions/3467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11109"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Betäubungsmittelverordnung
 
-vom 03.12.2013 (Stand 01.01.2015)
+vom 03.12.2013 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -53,6 +53,10 @@ beschliesst:
 <sup>1</sup> Der Veterinärdienst ist zuständig für den Vollzug der Betäubungsmittelgesetzgebung in Betrieben nach Artikel 30 Absatz 1 der Verordnung über die Tierarzneimittel vom 18. August 2004[^4].
 
 <sup>2</sup> Er kann Weisungen über die Durchführung der Betäubungsmittelkontrolle in seinem Zuständigkeitsbereich erlassen.
+
+###### § 4a \* Luzerner Polizei
+
+<sup>1</sup> Die Luzerner Polizei erhebt bei Widerhandlungen gegen das eidgenössische Betäubungsmittelrecht, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen.
 
 # 3 Betäubungsmittelmissbrauch
 
@@ -148,12 +152,14 @@ G 2013 624
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 03.12.2013 | 01.01.2014 | Erstfassung | G 2013 624 |
+| § 4a | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-068 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 03.12.2013 | 01.01.2014 | Erlass | Erstfassung | G 2013 624 |
+| 26.11.2019 | 01.01.2020 | § 4a | eingefügt | G 2019-068 |
 
 [^1]: SR 812.121
 [^2]: SRL Nr. 20
