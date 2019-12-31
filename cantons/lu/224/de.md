@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "224"
 title: "Kantonsratsbeschluss über die Grundbuchkreise"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/62727/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/62728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11880"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 224
 Kantonsratsbeschluss
 über die Grundbuchkreise
-vom 3. November 2014 (Stand 1. Juni 2015)
+vom 3. November 2014 (Stand 1. Januar 2020)
 
 Der Kantonsrat des Kantons Luzern,
 gestützt auf § 93e Absatz 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001,
@@ -22,12 +22,12 @@ beschliesst:
 § 1
 
 Grundbuchkreis Luzern West
-Der Grundbuchkreis Luzern West umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken,
-Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau,
-Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden,
-Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim,
-Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen
-und Zell.
+Der Grundbuchkreis Luzern West umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich,
+Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee,
+Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach,
+Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach,
+Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und
+Zell. *
 1
 
 2
@@ -79,18 +79,23 @@ Nr. 224
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 1
 
 Beschlussdatum
 03.11.2014
+18.06.2019
 
 Inkrafttreten
 01.06.2015
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 K 2014 3131 | G 2015 12
+G 2019-026
 
 4
 
@@ -99,15 +104,20 @@ Nr. 224
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 03.11.2014
+18.06.2019
 
 Inkrafttreten
 01.06.2015
+01.01.2020
 
 Element
 Erlass
+§ 1 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 K 2014 3131 | G 2015 12
+G 2019-026
