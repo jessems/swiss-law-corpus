@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "923.012"
 title: "Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei"
 lang: "de"
-version: "2007-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/923.012/versions/1577/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/923.012/versions/1720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1280"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei
 
-vom 21.11.2006 (Stand 01.01.2007)
+vom 21.11.2006 (Stand 01.01.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -82,15 +82,9 @@ beschliesst:
 
 <sup>3</sup> Wegen ungebührlichen Verhaltens kann die Fischereiprüfungskommission die Ausstellung des Fähigkeitsausweises verweigern oder nachträglich den Fähigkeitsausweis aberkennen.
 
-# V. Gebühren
+# V. … \*
 
-###### Art. 9 Gebühren
-
-<sup>1</sup> Für die Teilnahme an der Prüfung ist eine Gebühr von Fr. 20.-- bis Fr. 100.-- zu entrichten, welche vom Bau- und Umweltdepartement festgelegt wird.
-
-<sup>2</sup> Die Gebühr ist gleichzeitig mit der Anmeldung der Landesbuchhaltung einzuzahlen.
-
-<sup>3</sup> Wird ein Kandidat nicht zur Prüfung zugelassen oder kann er aus entschuldbaren Gründen zur Prüfung nicht antreten, kann die Gebühr ganz oder teilweise zurückerstattet werden.
+###### Art. 9 \* …
 
 ###### Art. 10 Inkrafttreten
 
@@ -103,11 +97,15 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 21.11.2006 | 01.01.2007 | Erlass | Erstfassung | - |
+| 17.09.2019 | 01.01.2020 | Titel V. | aufgehoben | 2019-25 |
+| 17.09.2019 | 01.01.2020 | Art. 9 | aufgehoben | 2019-25 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.2006 | 01.01.2007 | Erstfassung | - |
+| Titel V. | 17.09.2019 | 01.01.2020 | aufgehoben | 2019-25 |
+| Art. 9 | 17.09.2019 | 01.01.2020 | aufgehoben | 2019-25 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
