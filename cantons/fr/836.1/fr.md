@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.1/versions/5568/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.1/versions/6353/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les allocations familiales
 
 (LAFC)
 
-du 26.09.1990 (version entrée en vigueur le 01.01.2013)
+du 26.09.1990 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -155,13 +155,13 @@ Décrète:
 
 <sup>1</sup> L'allocation mensuelle pour enfant est fixée au minimum à:
 
-- a) 245 francs pour chacun des deux premiers enfants;
-- b) 265 francs pour le troisième enfant et chacun des suivants;
+- a) 265 francs pour chacun des deux premiers enfants;
+- b) 285 francs pour le troisième enfant et chacun des suivants;
 
 <sup>2</sup> L'allocation mensuelle de formation professionnelle est fixée au minimum à:
 
-- a) 305 francs pour chacun des deux premiers enfants;
-- b) 325 francs pour le troisième enfant et chacun des suivants.
+- a) 325 francs pour chacun des deux premiers enfants;
+- b) 345 francs pour le troisième enfant et chacun des suivants.
 
 <sup>2<sup>bis</sup></sup> Pour les enfants résidant à l'étranger, l'allocation pour enfant et l'allocation de formation professionnelle sont réduites selon le pouvoir d'achat dans le pays de résidence.
 
@@ -380,12 +380,12 @@ BL/AGS 1990 f 428 / d 436
 | 14.11.2002 | Art. 34 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 35 | modifié | 01.01.2003 | 2002_120 |
 | 10.02.2004 | Art. 8 | modifié | 01.04.2004 | 2004_021 |
-| 13.01.2006 | Art. 12 | modifié | 01.03.1991 | 2006/2 (f) |
+| 13.01.2006 | Art. 12 | modifié | 01.03.1991 | 2006/2 |
 | 12.05.2006 | Art. 18 | modifié | 01.07.2006 | 2006_036 |
 | 26.06.2006 | Art. 7 | modifié | 01.01.2007 | 2006_058 |
 | 26.06.2006 | Art. 9 | modifié | 01.01.2007 | 2006_058 |
 | 06.10.2006 | Art. 42 | modifié | 01.01.2007 | 2006_120 |
-| 14.11.2007 | Art. 39 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 39 | modifié | 01.01.2008 | 2008_001 |
 | 08.10.2008 | Préambule | modifié | 01.01.2009 | 2008_117 |
 | 08.10.2008 | Art. 2 | modifié | 01.01.2009 | 2008_117 |
 | 08.10.2008 | Art. 5 | modifié | 01.01.2009 | 2008_117 |
@@ -421,6 +421,10 @@ BL/AGS 1990 f 428 / d 436
 | 12.06.2012 | Art. 29 | modifié | 01.01.2013 | 2012_050 |
 | 12.06.2012 | Art. 34 | modifié | 01.01.2013 | 2012_050 |
 | 12.06.2012 | Art. 35 | modifié | 01.01.2013 | 2012_050 |
+| 13.12.2018 | Art. 19 al. 1, a) | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 19 al. 1, b) | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 19 al. 2, a) | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 19 al. 2, b) | modifié | 01.01.2020 | 2018_124 |
 
 # Tableau des modifications – Par article
 
@@ -442,12 +446,16 @@ BL/AGS 1990 f 428 / d 436
 | Art. 8 | modifié | 10.02.2004 | 01.04.2004 | 2004_021 |
 | Art. 8 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 9 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
-| Art. 12 | modifié | 13.01.2006 | 01.03.1991 | 2006/2 (f) |
+| Art. 12 | modifié | 13.01.2006 | 01.03.1991 | 2006/2 |
 | Art. 16 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 17 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 18 | modifié | 12.05.2006 | 01.07.2006 | 2006_036 |
 | Art. 18 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 19 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
+| Art. 19 al. 1, a) | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 19 al. 1, b) | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 19 al. 2, a) | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 19 al. 2, b) | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 20 | abrogé | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 21 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 21 | modifié | 12.06.2012 | 01.01.2013 | 2012_050 |
@@ -474,7 +482,7 @@ BL/AGS 1990 f 428 / d 436
 | Art. 37 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 159 |
 | Art. 39 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 39 | modifié | 23.11.1994 | 01.04.1995 | BL/AGS 1994 f 596 / d 601 |
-| Art. 39 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 39 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 40 | modifié | 25.09.1991 | 01.01.1992 | AGS 1991 d 455 |
 | Art. 40 | modifié | 23.11.1994 | 01.04.1995 | AGS 1994 d 601 |
 | Art. 41 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
