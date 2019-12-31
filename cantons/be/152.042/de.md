@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.042"
 title: "Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/134503/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/134504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24115"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Informations- und Telekommunikationstechnik der
 Kantonsverwaltung (ICTV)
-vom 24.01.2018 (Stand 01.03.2018)
+vom 24.01.2018 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1 des Gesetzes vom 20 Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) 1),
@@ -37,7 +37,7 @@ Sie hat zum Ziel, die Effektivität, Effizienz und Steuerung des Einsatzes der
 ICT sicherzustellen.
 3
 
-Vorbehalten bleiben Vorschriften der besonderen Gesetzgebung und über besondere Aspekte wie Informationssicherheit und Datenschutz (ISDS) oder Beschaffungen.
+Vorbehalten bleiben Vorschriften der besonderen Gesetzgebung und über besondere Aspekte wie Informationssicherheit und Datenschutz (ISDS) oder Beschaffungen. *
 Art. 2
 Geltungsbereich
 1
@@ -311,8 +311,7 @@ a
 erhebt es die Anforderungen der DIR/STA/JUS und konzipiert die Leistungen,
 b
 steuert und koordiniert es die Leistungserbringerinnen,
-c
-gewährleistet es den Informationssicherheitsgrundschutz für die ICTGrundversorgung.
+c * gewährleistet es den Informationssicherheitsgrundschutz für die ICTGrundversorgung.
 2
 Es beschafft zentral Leistungen für die ICT-Grundversorgung und für Konzernapplikationen. Betriebsleistungen beschafft es grundsätzlich bei externen Anbieterinnen, mit Ausnahme des Supports der ersten Ebene.
 Art. 14
@@ -479,18 +478,28 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 24.01.2018
+20.11.2019
+20.11.2019
 
 Inkrafttreten
 01.03.2018
+01.01.2020
+01.01.2020
 
 Element
 Erlass
+Art. 1 Abs. 3
+Art. 13 Abs. 1, c
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 18-012
+19-080
+19-080
 
 11
 
@@ -499,15 +508,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 3
+Art. 13 Abs. 1, c
 
 Beschluss
 24.01.2018
+20.11.2019
+20.11.2019
 
 Inkrafttreten
 01.03.2018
+01.01.2020
+01.01.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 18-012
+19-080
+19-080
