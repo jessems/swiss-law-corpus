@@ -3,594 +3,355 @@ jurisdiction: "NW"
 number: "512.1"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/181130/de"
+version: "2020-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/512.1/versions/877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32124"
-format: "pdf"
+format: "lexwork"
 ---
 
 512.1
-Gesetz
-über den direkten Finanzausgleich
-(Finanzausgleichsgesetz, FAG12)
-vom 17. April 20021
 
-De r Landrat vo n Nid wa lden,
+Gesetz<br>über den direkten Finanzausgleich
+
+(Finanzausgleichsgesetz, FAG)
+
+vom 29.05.2019 (Stand 01.01.2020)
+
+Der Landrat von Nidwalden,
+
 gestützt auf Art. 33 und 60 der Kantonsverfassung,
-b e sch li e s st:
-I.
-Art. 1
-
-ALLGEMEINE BESTIMMUNGEN
-Ziele
-
-Der direkte Finanzausgleich hat folgende Ziele:
-1. gegenseitige Annäherung der Finanzkraft der Gemeinden;
-2. Verminderung der Steuerfussunterschiede zwischen den Gemeinden;
-3. Belastungsausgleich zu Gunsten überdurchschnittlich belasteter
-Gemeinden;
-4. Stärkung der Gemeindeautonomie.
-Art. 2
-
-Instrumente
-
-Der direkte Finanzausgleich hat folgende Instrumente:
-1. Finanzkraftausgleich;
-2.12 Normausgleich für die Volksschule;
-3. Belastungsausgleich Wildbachverbauungen und Naturkatastrophen.
-Art. 3
-
-Begriffe
-1. Gemeinde
-
-In diesem Gesetz wird, wo nicht etwas anderes bestimmt ist, für die Politische Gemeinde und Schulgemeinde zusammen die Bezeichnung
-«Gemeinde» verwendet.
-
-Stand: 1. Januar 2015
-
-1
-
-512.1
-Art. 4
-
-Finanzausgleichsgesetz, FAG
-
-2. Steuererträge und Abgeltungen12
-
-Als Nettosteuererträge gelten:
-1. der Ertrag der einfachen Steuer (je Einheit) der Einkommenssteuern, der Vermögenssteuern und der Nach- und Strafsteuern der natürlichen Personen;
-2. der nach Abs. 2 gewichtete Ertrag der Gewinnsteuern, der Kapitalsteuern sowie der Nachsteuern und Steuerstrafen der juristischen
-Personen, geteilt durch 3.6 für die Steuerperioden 2008 bis 2010
-sowie durch 2.4 ab Steuerperiode 2011;
-3. die anteilsmässigen Verzugszinsen;
-4. die anteilsmässigen Ertragsminderungen.
-1
-
-Die Erträge der juristischen Personen gemäss Abs. 1 Ziff. 2 werden
-aufgrund des Steuerbelastungsunterschieds zwischen natürlichen und
-juristischen Personen mit 0.6 gewichtet. Der Regierungsrat wird ermächtigt, die Gewichtung um höchstens 10 Prozent zu erhöhen oder zu
-reduzieren, um eine Veränderung des Steuerbelastungsunterschieds
-auszugleichen.
-2
-
-Als Sondererträge gelten 50 Prozent der Abgeltungen für gemeinwirtschaftliche Leistungen der Gemeinden, geteilt durch den gewichteten Steuerfuss gemäss Art. 12 Abs. 3.
-3
-
-Erhalten mehrere Gemeinden Sondererträge gemäss Abs. 3, werden
-diese den betreffenden Gemeinden unter Berücksichtigung der Einwohnerzahlen angerechnet, wobei der Freibetrag je Einwohnerin und Einwohner bei allen betroffenen Gemeinden gleich hoch ist; die Anrechnung erfolgt zu höchstens 50 Prozent.
-4
-
-Die übrigen Steuern und Erträge der Gemeinden werden nicht berücksichtigt.
-5
-
-Art. 5
-
-3. Finanzkraftfaktor und –index
-
-Der Finanzkraftfaktor der Gemeinde ergibt sich aus der Teilung der
-Steuererträge und Abgeltungen gemäss Art. 4 durch die Anzahl der
-Einwohnerinnen und Einwohner.
-2 Das gewogene kantonale Mittel des Finanzkraftfaktors ergibt sich aus
-der Teilung der Erträge aller Gemeinden gemäss Art. 4 durch die Einwohnerzahl des Kantons.
-3 Der Finanzkraftindex ergibt sich aus der Teilung des Finanzkraftfaktors der Gemeinde durch das gewogene kantonale Mittel.
-1
-
-2
-
-Finanzausgleichsgesetz, FAG
-
-512.1
-
-Art. 6
-Berechnungsgrundlagen
-1 Für die Berechnung der Finanzausgleichsbeiträge an die Gemeinden
-sowie die Finanzierungsleistungen des Kantons und der finanzstarken
-Politischen Gemeinden sind die Daten des Vorjahres massgebend.
-2 Für
-die Einwohnerzahlen ist die kantonale Einwohnerstatistik
-(Schweizerinnen und Schweizer sowie Personen mit Niederlassungsoder Jahresaufenthaltsbewilligung) vom 31. Dezember des Vorjahres
-heranzuziehen.
-II.
-
-FINANZIERUNG DES DIREKTEN FINANZAUSGLEICHS
-
-Art. 7
-Grundsatz
-1 Die Mittel für den direkten Finanzausgleich werden vom Kanton und
-den finanzstarken Politischen Gemeinden erbracht.
-2 Die Politischen Gemeinden, deren Finanzkraftindex 90 Prozent des
-gewogenen kantonalen Mittels übersteigt, haben für den direkten Finanzausgleich Leistungen zu erbringen.
-Art. 8
-Leistungen des Kantons
-1 Der Kanton stellt für den direkten Finanzausgleich jährlich 16 Prozent
-des Nettoertrages der einfachen Steuer des Vorjahres zur Verfügung;
-Art. 21 Abs. 2 bleibt vorbehalten.12
-2 Durch einen Finanzbeschluss des Landrates oder durch die Gesetzgebung können dem Finanzausgleich weitere Mittel zugewiesen werden.
-Art. 9
-Leistungen der Gemeinden
-Die Leistungen der finanzstarken Politischen Gemeinden entsprechen
-dem Produkt von Abgabesatz, Finanzkraftfaktor und Einwohnerzahl.
-Art. 10
-
-Abgabesatz
-
-Der Abgabesatz richtet sich nach dem Finanzkraftindex gemäss der
-nachstehenden Tabelle:
-1
 
-Stand: 1. Januar 2015
+beschliesst:
 
-3
+# 1 Allgemeine Bestimmungen
 
-512.1
+###### Art. 1 Ziele
 
-Finanzausgleichsgesetz, FAG
+<sup>1</sup> Der direkte Finanzausgleich hat folgende Ziele:
 
-Finanzkraftindex
-90 Indexpunkte
-für die nächsten 5 Indexpunkte, je zusätzlich
-für die nächsten 5 Indexpunkte, je zusätzlich
-für die nächsten 10 Indexpunkte, je zusätzlich
-für die nächsten 10 Indexpunkte, je zusätzlich
-für die nächsten 10 Indexpunkte, je zusätzlich
-für die nächsten 10 Indexpunkte, je zusätzlich
-für die nächsten 10 Indexpunkte, je zusätzlich
-für die nächsten 10 Indexpunkte, je zusätzlich
-für die nächsten 20 Indexpunkte, je zusätzlich
-ab 181 Indexpunkten
-2
+- 1. gegenseitige Annäherung der Finanzkraft der Gemeinden;
+- 2. Verminderung der Steuerfussunterschiede zwischen den Gemeinden;
+- 3. Belastungsausgleich zu Gunsten überdurchschnittlich belasteter Gemeinden;
+- 4. Stärkung der Gemeindeautonomie.
 
-Abgabesatz in Prozenten
-4.600
-0.368
-0.414
-0.460
-0.506
-0.552
-0.598
-0.644
-0.690
-0.736
-57.73012
+###### Art. 2 Gemeinde
 
-...6
+<sup>1</sup> Wird in diesem Gesetz der Begriff «Gemeinde» verwendet, umfasst dies unter Vorbehalt abweichender Regelungen die Politische Gemeinde und die Schulgemeinde gemeinsam.
 
-Der Regierungsrat wird ermächtigt, die Prozentsätze gemäss Abs. 1
-um höchstens 10 Prozent zu erhöhen oder zu reduzieren. Er kann eine
-Erhöhung beschliessen, wenn die Finanzkraftausgleichsbeiträge nicht
-ausreichen, die Finanzkraft der bezugsberechtigten Gemeinden auf
-mindestens 75 Indexpunkte anzuheben; eine Reduktion kann er beschliessen, wenn die Mittel für die Finanzkraftausgleichsbeiträge mehr
-betragen, als für die Anhebung der beitragsberechtigten Gemeinden auf
-82 Indexpunkte erforderlich ist.
-3
+###### Art. 3 Instrumente
 
-III.
+<sup>1</sup> Der direkte Finanzausgleich wird mit folgenden vier Instrumenten umgesetzt:
 
-VERTEILUNG DER FINANZAUSGLEICHSMITTEL
+- 1. Normausgleich Volksschule gemäss Art. 17 ff.;
+- 2. Normausgleich Wohnbevölkerung gemäss Art. 20 ff.;
+- 3. Lastenausgleich für den Schutz vor Naturereignissen gemäss Art. 22 ff.;
+- 4. Finanzkraftausgleich gemäss Art. 25 ff.
 
-A.
+###### Art. 4 Massgebende Berechnungsgrundlagen
 
-Verhältnis der Ausgleichsmittel
+<sup>1</sup> Für die Berechnung des direkten Finanzausgleichs sind die Daten der genehmigten Jahresrechnungen des Jahres vor der Festsetzung gemäss Art. 28 massgebend.
 
-Art. 11
+<sup>2</sup> Für die Einwohnerzahlen ist die kantonale Einwohnerstatistik (Schweizerinnen und Schweizer sowie Personen mit Niederlassungs- oder Jahresaufenthaltsbewilligung) vom 31. Dezember des Rechnungsjahres gemäss Abs. 1 heranzuziehen.
 
-Grundsatz
+<sup>3</sup> Für die Schülerzahlen ist diejenige Bildungsstatistik für die Volksschule massgebend, die letztmals vor der Festsetzung des direkten Finanzausgleichs gemäss Art. 28 erstellt wurde.
 
-Für den Finanzausgleich stehen zur Verfügung:
-1. mindestens 55 Prozent der Finanzausgleichsmittel für den Finanzkraftausgleich;
-2. höchstens 10 Prozent der Finanzausgleichsmittel für den Belastungsausgleich Wildbachverbauungen und Naturkatastrophen, unter Vorbehalt von Art. 21 Abs. 2;
-12
-3. die verbleibenden Finanzausgleichsmittel für den Normausgleich
-für die Volksschule.
+###### Art. 5 Begriffe 1. Nettosteuererträge je Einheit a) allgemein
 
-4
+<sup>1</sup> Die Nettosteuererträge je Einheit ergeben sich aus der Summe der Nettosteuererträge der natürlichen Personen je Einheit und der gewichteten Nettosteuererträge der juristischen Personen je Einheit.
 
-Finanzausgleichsgesetz, FAG
+<sup>2</sup> Bei der Berechnung werden nur die in Art. 6 und 7 aufgeführten Erträge berücksichtigt.
 
-B.
+###### Art. 6 b) natürliche Personen
 
-512.1
+<sup>1</sup> Die Nettosteuererträge der natürlichen Personen ergeben sich aus den Erträgen des Kantons je Gemeinde aus:
 
-Finanzkraftausgleichs-Beiträge
+- 1. der Einkommenssteuer, der Vermögenssteuer, der Quellensteuer und der Nach- und Strafsteuer der natürlichen Personen abzüglich Wertberichtigungen; und
+- 2. dem Anteil der natürlichen Personen an Verzugszinsen und Bussen abzüglich Ertragsminderungen und Verwaltungskosten.
 
-Art. 12
+<sup>2</sup> Die Nettosteuererträge der natürlichen Personen je Einheit ergeben sich aus den Nettosteuererträgen gemäss Abs. 1 geteilt durch den jeweils massgebenden Kantonssteuerfuss.
 
-Grundsatz
+###### Art. 7 c) juristische Personen
 
-Der Finanzkraftausgleich wird an Gemeinden entrichtet, die:
-1. eine vom Regierungsrat festgelegte Mindestanzahl an Einwohnerinnen und Einwohnern nicht erreichen;
-2. den Finanzkraftindex von 82 Punkten des gewogenen kantonalen
-Mittels nicht erreichen.
-1
+<sup>1</sup> Die Nettosteuererträge der juristischen Personen ergeben sich aus dem Anteil des Kantons an den Erträgen je Gemeinde aus:
 
-Der Finanzkraftausgleich wird den ausgleichsberechtigten Gemeinden unter Berücksichtigung der Einwohnerzahl ausgerichtet, höchstens
-jedoch bis zur durchschnittlichen Einwohnerzahl aller Gemeinden.
-2
+- 1. der Gewinnsteuer, der Kapitalsteuer sowie der Nach- und Strafsteuer der juristischen Personen abzüglich Wertberichtigungen; und
+- 2. dem Anteil der juristischen Personen an Verzugszinsen und Bussen abzüglich Ertragsminderungen und Verwaltungskosten.
 
-Der Finanzkraftausgleich wird auf der Basis des gewichteten Steuerfusses der Gemeinden entrichtet. Dieser Steuerfuss wird unter Berücksichtigung des Nettosteuerertrages der Gemeinden gemäss Art. 4
-Abs. 1 und der Sondererträge gemäss Art. 4 Abs. 3 berechnet.12
-3
+<sup>2</sup> Diese Nettosteuererträge werden gestützt auf den jeweils massgebenden Kantonsanteil am Ertrag der Gewinn- und Kapitalsteuer auf 100 Prozent hochgerechnet. Dieser Betrag wird durch 2.4 geteilt; dieser Teiler gilt bei einem ordentlichen Gewinnsteuersatz von 6 Prozent; er wird bei abweichenden Gewinnsteuersätzen verhältnismässig angepasst.
 
-Der Finanzkraftausgleich wird entrichtet, bis höchstens 82 Indexpunkte erreicht sind. Reichen die Mittel nicht aus, wird der Finanzkraftausgleich bis zu einem einheitlichen Indexpunkt entrichtet.
-4
+<sup>3</sup> Die gewichteten Nettosteuererträge der juristischen Personen je Einheit ergeben sich aufgrund der Gewichtung der Nettosteuersteuererträge gemäss Abs. 2 mit dem Faktor 0.45. Der Regierungsrat wird ermächtigt, diesen Faktor bei der Festsetzung des direkten Finanzausgleichs um höchstens 0.05 zu erhöhen oder zu reduzieren, um eine Veränderung des Steuerbelastungsunterschieds zwischen natürlichen und juristischen Personen auszugleichen.
 
-Art. 13
+###### Art. 8 2. Finanzkraftfaktor
 
-Berechnung
-1. aufgrund einer Mindesteinwohnerzahl
+<sup>1</sup> Der Finanzkraftfaktor der Gemeinde ergibt sich aus der Teilung der Nettosteuererträge je Einheit durch die Einwohnerzahl der Gemeinde.
 
-Die beitragsberechtigten Gemeinden erhalten je fehlende Einwohnerin oder Einwohner als Basisausgleich einen Betrag bis zum Finanzkraftfaktor, der dem Indexpunkt gemäss Art. 12 Abs. 4 entspricht.
-1
+<sup>2</sup> Das gewogene kantonale Mittel des Finanzkraftfaktors ergibt sich aus der Teilung der Nettosteuererträge je Einheit aller Gemeinden durch die Einwohnerzahl des Kantons.
 
-Dieser Betrag wird mit dem gewichteten Steuerfuss der Gemeinden
-vervielfacht.7
-2
+###### Art. 9 3. Finanzkraftindex
 
-Art. 14
+<sup>1</sup> Der Finanzkraftindex ergibt sich aus der Teilung des Finanzkraftfaktors der Gemeinde durch das gewogene kantonale Mittel.
 
-2. aufgrund des Finanzkraftfaktors
+###### Art. 10 4. gewichteter Steuerfuss
 
-Die Leistung der Finanzkraftausgleichs-Beiträge an die Gemeinden
-richtet sich nach der Differenz zwischen dem Finanzkraftfaktor der berechtigten Gemeinde und dem Finanzkraftfaktor, der dem Indexpunkt
-gemäss Art. 12 Abs. 4 entspricht.
-1
+<sup>1</sup> Der gewichtete Steuerfuss entspricht der Summe der Nettosteuererträge aller Gemeinden geteilt durch die Nettosteuererträge je Einheit aller Gemeinden.
 
-Dieser Beitrag wird mit dem gewichteten Steuerfuss der Gemeinden
-vervielfacht.7
-2
+# 2 Finanzierung des direkten Finanzausgleichs
 
-Beträgt der Gesamtsteuerfuss einer Gemeinde weniger als die
-durchschnittliche Steuerbelastung aller Gemeinden des Vorjahres, richtet sich der Finanzkraftausgleich nach dem tatsächlichen Gesamtsteuer3
+###### Art. 11 Allgemein
 
-Stand: 1. Januar 2015
+<sup>1</sup> Die Mittel für den direkten Finanzausgleich werden vom Kanton und den finanzstarken Politischen Gemeinden erbracht.
 
-5
+<sup>2</sup> Die jährlich zur Verfügung stehenden Finanzausgleichsmittel sind gemäss Art. 15 begrenzt.
 
-512.1
+###### Art. 12 Leistungen der Gemeinden 1. Leistungspflicht
 
-Finanzausgleichsgesetz, FAG
+<sup>1</sup> Die Politischen Gemeinden, deren Finanzkraftindex 90 Prozent des gewogenen kantonalen Mittels übersteigt, haben für den direkten Finanzausgleich Leistungen zu erbringen.
 
-fuss der betreffenden Gemeinde. Der Gesamtsteuerfuss wird aufgrund
-der Steuerfüsse für natürliche Personen der Gemeinde berechnet.7
-Art. 15
+<sup>2</sup> Die Leistungen der finanzstarken Politischen Gemeinden entsprechen dem Produkt von:
 
-Aufteilung
+- 1. Einwohnerzahl gemäss Art. 4 Abs. 2;
+- 2. Finanzkraftfaktor gemäss Art. 8 Abs. 1;
+- 3. Abgabesatz gemäss Art. 13.
 
-Die Aufteilung der Finanzkraftausgleichs-Beiträge einer Gemeinde auf
-die Politische Gemeinde und die Schulgemeinde erfolgt im Verhältnis
-des aufgrund des Steuerertrages gewichteten Steuerfusses aller Politischen Gemeinden und Schulgemeinden.
-C.
+###### Art. 13 2. Abgabesatz
 
-Normausgleich für die Volksschule12
+<sup>1</sup> Der Abgabesatz richtet sich nach dem Finanzkraftindex gemäss der nachstehenden Tabelle:
 
-Art. 16
+| Finanzkraftindex | Abgabesatz in Prozenten |
+|---|---|
+| 90 Indexpunkte | 4.400 |
+| für die nächsten 5 Indexpunkte, je zusätzlich | 0.352 |
+| für die nächsten 5 Indexpunkte, je zusätzlich | 0.396 |
+| für die nächsten 10 Indexpunkte, je zusätzlich | 0.440 |
+| für die nächsten 10 Indexpunkte, je zusätzlich | 0.484 |
+| für die nächsten 10 Indexpunkte, je zusätzlich | 0.528 |
+| für die nächsten 10 Indexpunkte, je zusätzlich | 0.572 |
+| für die nächsten 10 Indexpunkte, je zusätzlich | 0.616 |
+| für die nächsten 10 Indexpunkte, je zusätzlich | 0.660 |
+| für die nächsten 20 Indexpunkte, je zusätzlich | 0.704 |
+| ab 181 Indexpunkten | 55.220 |
 
-Grundsatz12
+###### Art. 14 Leistungen des Kantons 1. Grundsatz
 
-Der Normausgleich für die Volksschule wird entrichtet, wenn der
-Normaufwand den Normertrag je Schülerin oder Schüler übersteigt. Als
-Normaufwand wird ein vom Regierungsrat festgelegter Anteil des IstAufwandes gemäss Art. 17 einbezogen.
-1
+<sup>1</sup> Der Kanton stellt für den direkten Finanzausgleich jährlich 15 Prozent der Nettosteuererträge je Einheit gemäss Art. 5 Abs. 1 zur Verfügung.
 
-Reichen die verfügbaren Mittel gemäss Art. 11 Ziff. 3 nicht aus, wird
-der Normausgleich der anspruchsberechtigten Gemeinden anteilsmässig gekürzt.
-2
+###### Art. 15 2. Obergrenze, Kürzung
 
-Art. 17
+<sup>1</sup> Überschreiten die Finanzausgleichsmittel der Politischen Gemeinden und des Kantons zusammen die Obergrenze gemäss Abs. 2, werden die Leistungen des Kantons um denjenigen Betrag gekürzt, der die Obergrenze übersteigt.
 
-Nettoaufwand12
+<sup>2</sup> Die Obergrenze ergibt sich aus dem Betrag von 19 Mio. Franken (Grundbetrag) zuzüglich eines variablen Anteils. Der variable Anteil beträgt 20 Prozent der kantonalen und kommunalen Finanzausgleichsmittel, die zusammen den Grundbetrag überschreiten.
 
-Der Aufwand je Schülerin oder Schüler wird aufgrund der ordentlichen Aufwendungen der Erfolgsrechnung und der Investitionsrechnung
-aller Gemeinden für den Bereich Bildung nach der funktionalen Gliederung des Bundes ermittelt. Bei den Schulgemeinden wird zusätzlich die
-Entschädigung des Schulrates berücksichtigt.
-1
+<sup>3</sup> Der Regierungsrat wird ermächtigt, die Obergrenze bei der Festsetzung des direkten Finanzausgleichs um höchstens 0.5 Mio. Franken zu erhöhen. Er ist dabei nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
 
-Beim Aufwand werden die betrieblichen Abschreibungen im Umfang
-gemäss der Vollzugsverordnung zum Gemeindefinanzhaushaltgesetz
-berücksichtigt. Rückstellungen sowie Beträge zur Deckung von Ausgaben, die in einer finanzstarken Gemeinde nicht durch Gemeindesteuern
-gedeckt werden, werden nicht berücksichtigt.
-2
+# 3 Verteilung der Finanzausgleichsmittel
 
-Die Erträge werden vom Aufwand abgezogen, wobei die Nettosteuererträge und die Sondererträge gemäss Art. 4 sowie die Finanzausgleichsbeträge nicht berücksichtigt werden.
-3
+## 3.1 Verhältnis der Ausgleichsmittel
 
-6
+###### Art. 16 Grundsatz
 
-Finanzausgleichsgesetz, FAG
+<sup>1</sup> Für den direkten Finanzausgleich stehen zur Verfügung:
 
-Art. 18
+- 1. für den Normausgleich Volksschule 5.4 Mio. Franken, vorbehalten bleibt eine Kürzung gemäss Art. 19;
+- 2. für den Normausgleich Wohnbevölkerung 1.3 Mio. Franken;
+- 3. für den Lastenausgleich für den Schutz vor Naturereignissen höchstens 10 Prozent der gesamten Finanzausgleichsmittel;
+- 4. für den Finanzkraftausgleich die verbleibenden Finanzausgleichsmittel.
 
-512.1
+## 3.2 Normausgleich Volksschule
 
-Normertrag
+###### Art. 17 Anspruchsberechtigung
 
-Der Normertrag der einzelnen Schulgemeinden umfasst die Normertragsgruppe Steuererträge und Abgeltungen sowie den Anteil der
-Schulgemeinde am Finanzkraftausgleich des laufenden Jahres.
-1
+<sup>1</sup> Die Finanzausgleichsmittel für den Normausgleich Volksschule werden ausgerichtet an:
 
-Wird die Volksschule von der politischen Gemeinde geführt, umfasst
-der Normertrag die Normertragsgruppe Steuererträge und Abgeltungen
-sowie den Anteil für den Bereich Bildung der politischen Gemeinde am
-Finanzkraftausgleich des laufenden Jahres.12
-2
+- 1. Schulgemeinden;
+- 2. Politische Gemeinden, sofern die Schulgemeinde aufgehoben wurde.
 
-Die Ermittlung des Normertrages Steuererträge und Abgeltungen
-wird aufgrund der folgenden Faktoren berechnet:
-1. Steuererträge und Abgeltungen gemäss Art. 4;
-2. aufgrund des Steuerertrages gewichteter Steuerfuss für den Bereich Bildung, wobei die Berechnung des Steuerfussanteils aufgrund des Verhältnisses des Nettoaufwandes zwischen dem Bereich Bildung nach der funktionalen Gliederung des Bundes zuzüglich der Entschädigung des Schulrates und dem Total der übrigen
-Bereiche erfolgt;
-3. Faktor 1,1; mit dem Faktor 1,1 wird eine Abweichung vom kantonalen Mittel der Steuerbelastung aller Gemeinden im Bereich Bildung
-berücksichtigt.12
-3
+<sup>2</sup> Anspruch haben diejenigen Gemeinden, deren Schülerzahl geteilt durch die Einwohnerzahl (Schülerquote) über der durchschnittlichen Schülerquote aller Gemeinden liegt.
 
-D.
+###### Art. 18 Beiträge
 
-Belastungsausgleich Wildbachverbauungen und
-Naturkatastrophen
+<sup>1</sup> Die anspruchsberechtigten Gemeinden erhalten je Schülerin und Schüler über der massgebenden Schülerzahl einen Beitrag (beitragsberechtigte Schülerzahl). Die massgebende Schülerzahl ergibt sich aus dem Produkt aus der durchschnittlichen Schülerquote und der jeweiligen Einwohnerzahl der Gemeinde.
 
-Art. 19
+<sup>2</sup> Zur Berechnung des Beitrags je Schülerin oder Schüler werden die für den Normausgleich Volksschule zur Verfügung stehenden Finanzausgleichsmittel durch die Summe der beitragsberechtigten Schülerzahlen aller Gemeinden geteilt.
 
-Grundsatz
+###### Art. 19 Begrenzung
 
-Der Belastungsausgleich Wildbachverbauungen und Naturkatastrophen
-wird an Gemeinden entrichtet, deren Aufwand den durchschnittlichen
-Aufwand aller Gemeinden je Einwohnerin oder Einwohner übersteigt.
-Art. 20
+<sup>1</sup> Die für den Normausgleich Volksschule zur Verfügung stehenden Finanzausgleichsmittel sind zusätzlich begrenzt.
 
-Aufwand9
+<sup>2</sup> Diese Obergrenze ergibt sich aus der Multiplikation der Summe der beitragsberechtigten Schülerzahlen aller Gemeinden mit dem durchschnittlichen Nettoaufwand.
 
-Der Aufwand der Gemeinden für Wildbachverbauungen und Naturkatastrophen wird wie folgt berechnet:
-1. Abschreibungen für Wildbachverbauungen;
-2. Abschreibungen für die aktivierten Räumungskosten sowie Wertberichtigungen auf Anlagen, die durch Naturkatastrophen beschädigt
-wurden;
-3. Aufwand für die Verzinsung der Buchwerte gemäss Ziffer 1 und 2.
-1
+<sup>3</sup> Der durchschnittliche Nettoaufwand je Schülerin oder Schüler wird aufgrund der ordentlichen Aufwände und Erträge der Erfolgsrechnung aller Gemeinden für den Bereich Bildung nach der funktionalen Gliederung[^1] ermittelt.
 
-Stand: 1. Januar 2015
+## 3.3 Normausgleich Wohnbevölkerung
 
-7
+###### Art. 20 Anspruchsberechtigung
 
-512.1
+<sup>1</sup> Die Finanzausgleichsmittel für den Normausgleich Wohnbevölkerung werden an die Politischen Gemeinden ausgerichtet.
 
-Finanzausgleichsgesetz, FAG
+<sup>2</sup> Anspruch haben diejenigen Politischen Gemeinden, deren Einwohnerzahl unter 70 Prozent der durchschnittlichen Einwohnerzahl aller Politischen Gemeinden liegt.
 
-Die Abschreibungen werden gemäss der Vollzugsverordnung zum
-Gemeindefinanzhaushaltgesetz vorgenommen. Bis zur Einführung der
-neuen Rechnungslegung gemäss Art. 91 des Gemeindefinanzhaushaltgesetzes10 gelten für Nettoinvestitionen ab 2010 und für Investitionen,
-welche vor dem Inkrafttreten dieses Gesetze getätigt wurden, folgende
-Abschreibungssätze:
-1. 4 Prozent für Nettoinvestitionen gemäss Abs. 1 Ziff. 1;
-2. 10 Prozent für Aufwendungen gemäss Abs. 1 Ziff. 2.
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden für bereits
-erfolgte Investitionen die Restabschreibungsdauer und die Abschreibung durch die einzelnen Gemeinden neu festgelegt. Diese Festlegung
-bedarf der Genehmigung durch die Finanzdirektion.
-2
+###### Art. 21 Beiträge
 
-Für die Berechnung des Zinsaufwandes gemäss Abs. 1 Ziff. 3 werden vom Buchwert des Vorjahres die zweckgebundenen zinslosen Darlehen abgezogen.
-3
+<sup>1</sup> Aus den für den Normausgleich Wohnbevölkerung zur Verfügung stehenden Mitteln werden 0.3 Mio. Franken der Politischen Gemeinde mit der kleinsten Einwohnerzahl vorab zugewiesen.
 
-Der Regierungsrat legt den für die Berechnung des Zinsaufwandes
-anwendbaren Zinssatz fest.
-4
+<sup>2</sup> Aus den verbleibenden Finanzausgleichsmitteln des Normausgleichs Wohnbevölkerung erhalten alle anspruchsberechtigten Politischen Gemeinden je Einwohnerin oder Einwohner unter der durchschnittlichen Einwohnerzahl einen Beitrag.
 
-Art. 21
+<sup>3</sup> Zur Berechnung dieses Beitrags je Einwohnerin oder Einwohner werden die Finanzausgleichsmittel, die nach Abzug gemäss Abs. 1 für den Normausgleich Wohnbevölkerung zur Verfügung stehen, durch die Summe der Einwohnerinnen und Einwohner gemäss Abs. 2 geteilt.
 
-Berechnung
+## 3.4 Lastenausgleich für den Schutz vor Naturereignissen
 
-Der Belastungsausgleich entspricht der Differenz zwischen dem Aufwand gemäss Art. 20 je Einwohnerin oder Einwohner der betreffenden
-Gemeinde und dem durchschnittlichen Aufwand aller Gemeinden je
-Einwohnerin oder Einwohner.
-1
+###### Art. 22 Anspruchsberechtigung
 
-Reichen die ordentlich verfügbaren Mittel gemäss Art. 11 Ziff. 2 nicht
-aus, hat der Kanton zu Gunsten des Belastungsausgleichs Wildbachverbauungen und Naturkatastrophen die weiteren erforderlichen Mittel
-zu leisten.12
-2
+<sup>1</sup> Die Finanzausgleichsmittel für den Lastenausgleich für den Schutz vor Naturereignissen werden an die Politischen Gemeinden ausgerichtet.
 
-IV.
+<sup>2</sup> Anspruch haben diejenigen Politischen Gemeinden, deren Aufwand für bauliche und technische Massnahmen zum Schutz von Menschen, Tieren und erheblichen Sachwerten vor Naturereignissen den durchschnittlichen Aufwand aller Politischen Gemeinden je Einwohnerin oder Einwohner übersteigt.
 
-VERFAHREN
+###### Art. 23 Massgebender Aufwand
 
-Art. 22
+<sup>1</sup> Der massgebende Aufwand der Politischen Gemeinden für bauliche und technische Massnahmen wird wie folgt berechnet:
 
-Orientierung
+- 1. Abschreibungen für bauliche Massnahmen gemäss Art. 40 des Gesetzes über die Gewässer (Gewässergesetz, GewG)[^2];
+- 2. Abschreibungen für technische Massnahmen gemäss Art. 22 des Einführungsgesetzes zum Bundesgesetz über den Wald (Kantonales Waldgesetz, kWaG)[^3];
+- 3. Aufwand für die Verzinsung der Buchwerte gemäss Ziff. 1 und 2.
 
-Die zuständige Direktion teilt den Gemeinden rechtzeitig zuhanden der
-Erstellung des Voranschlages mit, welche Leistungen für den Finanzausgleich beziehungsweise welche Finanzausgleichsbeiträge zu erwarten sind.
+<sup>2</sup> Die Abschreibungen werden gemäss der Gemeindefinanzhaushaltgesetzgebung[^4] vorgenommen.
 
-8
+<sup>3</sup> Für die Berechnung des Zinsaufwandes gemäss Abs. 1 Ziff. 3 werden vom Buchwert gemäss dem massgebenden Rechnungsjahr die zweckgebundenen zinslosen Darlehen abgezogen. Der Regierungsrat legt den für die Berechnung des Zinsaufwandes anwendbaren Zinssatz fest.
 
-Finanzausgleichsgesetz, FAG
+###### Art. 24 Beiträge
 
-Art. 23
+<sup>1</sup> Der Lastenausgleich entspricht dem Produkt aus der Einwohnerzahl der betreffenden Gemeinde und der Differenz zwischen dem Aufwand gemäss Art. 23 je Einwohnerin oder Einwohner der betreffenden Gemeinde sowie dem durchschnittlichen Aufwand aller Gemeinden je Einwohnerin oder Einwohner.
 
-512.1
+<sup>2</sup> Reichen die für den Lastenausgleich für den Schutz vor Naturereignissen zur Verfügung stehenden Mittel nicht aus, erfolgt eine anteilsmässige Kürzung.
 
-Festsetzung
+## 3.5 Finanzkraftausgleich
 
-Die Leistungen der finanzstarken politischen Gemeinden für den Finanzausgleich werden durch den Regierungsrat festgesetzt.
-Art. 24
+###### Art. 25 Anspruchsberechtigung
 
-Kürzung, Verweigerung und Rückforderung
+<sup>1</sup> Die Finanzausgleichsmittel werden an Gemeinden ausgerichtet, die einen Finanzkraftindex unter 90 Punkten und unter dem massgebenden Finanzkraftindex aufweisen.
 
-Der Regierungsrat hat Finanzausgleichsbeiträge zu kürzen oder zu
-verweigern, wenn die Gemeinden:
-1. die Einsichtnahme in die Berechnungsunterlagen behindern oder
-verwehren;
-2. gegen Vorschriften der Gesetzgebung über den Gemeindehaushalt
-und das Rechnungswesen der Gemeinden verstossen;
-3. die durch die Finanzlage und die Steuerbelastung gebotene Beschränkung der Ausgaben nicht einhalten;
-4. durch Steuern Ausgaben decken, die auf anderem Wege bestritten
-werden können;
-5. wiederholt mehr Steuern beziehen, als notwendig sind;
-6. wiederholt weniger Steuern beziehen, als zur Deckung des Finanzbedarfes nach Abzug der direkten Finanzausgleichsbeiträge noch
-nötig wären.
-1
+<sup>2</sup> Der massgebende Finanzkraftindex wird jährlich anhand der für den Finanzkraftausgleich zur Verfügung stehenden Finanzausgleichsmittel berechnet.
 
-Unter den gleichen Voraussetzungen kann der Regierungsrat bereits
-ausbezahlte Finanzausgleichsbeiträge zurückfordern.
-2
+###### Art. 26 Berechnung
 
-Art. 25
+<sup>1</sup> Die Leistung der Finanzkraftausgleichsbeiträge an die Gemeinden richtet sich nach der Differenz zwischen dem massgebenden Finanzkraftfaktor und dem Finanzkraftfaktor der berechtigten Gemeinde. Dieser Betrag wird mit der Einwohnerzahl der Gemeinde und dem gewichteten Steuerfuss vervielfacht.
 
-Rechtsmittel
+<sup>2</sup> Der massgebende Finanzkraftfaktor ergibt sich aus der Multiplikation des massgebenden Finanzkraftindexes mit dem gewogenen kantonalen Mittel des Finanzkraftfaktors.
 
-Entscheide des Regierungsrates über die Festsetzung der Finanzierungsleistungen finanzstarker Politischer Gemeinden und über die Verteilung
-von Finanzausgleichsbeiträgen können durch den administrativen Rat einer betroffenen Gemeinde binnen 20 Tagen nach erfolgter Zustellung mit
-Beschwerde beim Verwaltungsgericht angefochten werden.
-V.
+###### Art. 27 Zuteilung innerhalb der Gemeinde
 
-AUFSICHT UND WIRKSAMKEITSPRÜFUNG12
+<sup>1</sup> Die Finanzkraftausgleichsbeiträge werden je Gemeinde zu 40 Prozent an die Politische Gemeinde und zu 60 Prozent an die Schulgemeinde zugeteilt.
 
-Art. 26
+# 4 Verfahren
 
-Vorprüfung von Ausgabenbeschlüssen
+###### Art. 28 Festsetzung
 
-Gemeinden, die im laufenden Jahr oder im Vorjahr Finanzkraftausgleichs-Beiträge oder einen Normausgleich für die Volksschule erhalten
-haben, müssen Investitionsvorhaben und wiederkehrende Aufwendungen, deren jährliche Folgekosten mehr als 15 Prozent des Nettoertrages
-der einfachen Steuer des Vorjahres betragen, der zuständigen Direktion
-zur Vorprüfung einreichen. Die Einreichung zusammen mit den notwen1
+<sup>1</sup> Die Leistungen der finanzstarken Politischen Gemeinden für den direkten Finanzausgleich und die Verteilung der Finanzausgleichsbeiträge werden durch den Regierungsrat jeweils für das nachfolgende Jahr festgesetzt.
 
-Stand: 1. Januar 2015
+<sup>2</sup> Die Festsetzung hat vor der Beschlussfassung über das Budget in den Gemeinden zu erfolgen.
 
-9
+###### Art. 29 Ein- und Auszahlungen
 
-512.1
+<sup>1</sup> Die Einzahlungen durch die finanzstarken Gemeinden erfolgen im September.
 
-Finanzausgleichsgesetz, FAG
+<sup>2</sup> Die Auszahlungen durch den Kanton erfolgen zu je 50 Prozent im April und September.
 
-digen Unterlagen hat vor der definitiven Beschlussfassung durch den
-administrativen Rat oder die Gemeindeversammlung zu erfolgen.12
-Zuhanden der Vorprüfung sind in jedem Fall die Finanzpläne sowohl
-der Politischen Gemeinde als auch der Schulgemeinde einzureichen;
-die zuständige Direktion legt fest, welche weiteren Unterlagen einzureichen sind.
-2
+###### Art. 30 Kürzung, Verweigerung, Rückforderung
 
-Art. 27
+<sup>1</sup> Der Regierungsrat hat Finanzausgleichsbeiträge zu kürzen oder zu verweigern, wenn die Gemeinden:
 
-Stellungnahme des Regierungsrates
+- 1. die Einsichtnahme in die Berechnungsunterlagen behindern oder verwehren;
+- 2. gegen Vorschriften der Gemeindefinanzhaushaltgesetzgebung[^5] verstossen;
+- 3. die durch die Finanzlage und die Steuerbelastung gebotene Beschränkung der Ausgaben nicht einhalten;
+- 4. durch Steuern Ausgaben decken, die auf anderem Wege bestritten werden können;
+- 5. wiederholt mehr Steuern beziehen, als notwendig sind;
+- 6. wiederholt weniger Steuern beziehen, als zur Deckung des Finanzbedarfes nach Abzug der direkten Finanzausgleichsbeiträge noch nötig wären.
 
-Der Regierungsrat nimmt zum Vorhaben nach erfolgter Prüfung zuhanden des administrativen Rates Stellung. Ist die Realisierung des
-Vorhabens entweder sachlich oder zeitlich nicht vordringlich, hat der
-Regierungsrat eine ablehnende Stellungnahme abzugeben.
-1
+<sup>2</sup> Unter den gleichen Voraussetzungen kann der Regierungsrat bereits ausbezahlte Finanzausgleichsbeiträge zurückfordern.
 
-Zusammen mit der ablehnenden Stellungnahme hat der Regierungsrat der Gemeinde mitzuteilen, in welchem Umfang und für welchen Zeitraum der Finanzkraftausgleich beziehungsweise der Normausgleich für
-die Volksschule gekürzt wird, sofern das Vorhaben trotzdem verwirklicht
-wird.12
-2
+###### Art. 31 Rechtsmittel
 
-Art. 27a
+<sup>1</sup> Entscheide des Regierungsrates über die Festsetzung der Finanzierungsleistungen finanzstarker Politischer Gemeinden und über die Verteilung von Finanzausgleichsbeiträgen können durch den administrativen Rat einer betroffenen Gemeinde binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
-Wirksamkeitsprüfung12
+<sup>2</sup> Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz[^6].
 
-Der Regierungsrat überprüft alle vier Jahre die Auswirkungen dieses
-Gesetzes und unterbreitet dem Landrat einen Bericht und allfällige Anträge.
-VI.
+# 5 Aufsicht und Wirksamkeitsprüfung
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+###### Art. 32 Ausgabenbeschlüsse 1. Vorprüfungspflicht
 
-Art. 28
+<sup>1</sup> Gemeinden, die im laufenden Jahr oder im Vorjahr Beiträge aus dem Normausgleich Volksschule, Normausgleich Wohnbevölkerung oder dem Finanzkraftausgleich erhalten haben, müssen Investitionsvorhaben und wiederkehrende Aufwendungen, deren jährliche Folgekosten mehr als 15 Prozent der Nettosteuererträge je Einheit gemäss Art. 5 betragen, der Direktion zur Vorprüfung einreichen.
 
-…12
+<sup>2</sup> Das Gesuch um Vorprüfung und die notwendigen Unterlagen sind vor der definitiven Beschlussfassung durch den administrativen Rat oder die Stimmberechtigten einzureichen.
 
-Art. 29
+<sup>3</sup> Zuhanden der Vorprüfung sind insbesondere die Finanzpläne der Politischen Gemeinde und der Schulgemeinde einzureichen. Die Direktion legt im Einzelfall fest, welche weiteren Unterlagen einzureichen sind.
 
-Anpassung bisherigen Rechts
-1. Wasserrechtsgesetz
+###### Art. 33 2. Stellungnahme des Regierungsrates
 
-Das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz)2 wird wie folgt geändert: ...
-Art. 30
+<sup>1</sup> Der Regierungsrat nimmt zum Vorhaben nach erfolgter Prüfung zuhanden des administrativen Rates Stellung. Ist die Realisierung des Vorhabens entweder sachlich oder zeitlich nicht vordringlich, hat der Regierungsrat eine ablehnende Stellungnahme abzugeben.
 
-2. Wasserrechtsverordnung
+<sup>2</sup> Zusammen mit der ablehnenden Stellungnahme hat der Regierungsrat der Gemeinde mitzuteilen, in welchem Umfang und für welchen Zeitraum der direkte Finanzausgleich gekürzt wird, sofern das Vorhaben trotzdem verwirklicht wird.
 
-Die Paragrafen 47-47h der Vollziehungsverordnung vom 6. Juli 1968
-zum Gesetz über die Rechte am Wasser (Wasserrechtsverordnung)3
-werden aufgehoben.
+###### Art. 34 Wirksamkeitsprüfung
 
-10
+<sup>1</sup> Der Regierungsrat überprüft alle vier Jahre die Auswirkungen dieses Gesetzes und unterbreitet dem Landrat einen Bericht und allfällige Anträge.
 
-Finanzausgleichsgesetz, FAG
+# 6 Vollzugs , Übergangs- und Schlussbestimmungen
 
-Art. 31
+###### Art. 35 Vollzug
 
-512.1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 
-Vollzug
+###### Art. 36 Übergangsbestimmungen 1. mildernde Übergangsbeiträge
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 32
+<sup>1</sup> Der Kanton richtet zur finanziellen Abfederung zusätzliche Beiträge an diejenigen Gemeinden aus, die im ersten Jahr nach Inkrafttreten dieses Gesetzes weniger Mittel aus dem Finanzausgleich erhalten als bei der letzten Festsetzung vor der Umstellung.
 
-Aufhebung bisherigen Rechts
+<sup>2</sup> Als mildernde Übergangsbeiträge stehen zur Verfügung:
 
-Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind
-aufgehoben, insbesondere das Gesetz vom 30. April 1972 über den Finanzausgleich4 und die Vollziehungsverordnung vom 4. Juli 1990 zum
-Gesetz über den Finanzausgleich (Finanzausgleichsverordnung)5.
-Art. 33
+- 1. 1 Mio. Franken im ersten Jahr nach dem Inkrafttreten dieses Gesetzes;
+- 2. 0.5 Mio. Franken im zweiten Jahr nach Inkrafttreten dieses Gesetzes.
 
-Inkrafttreten
+<sup>3</sup> Die Verteilung an die Gemeinden erfolgt im Verhältnis der erstmaligen Reduktion der Finanzausgleichsbeiträge.
 
-1
+###### Art. 37 2. Festsetzung für das erste Jahr nach Inkrafttreten
 
-Dieses Gesetz untersteht dem fakultativen Referendum.
+<sup>1</sup> Für das erste Jahr nach Inkrafttreten dieses Gesetzes setzt der Regierungsrat die Leistungen der finanzstarken Politischen Gemeinden für den direkten Finanzausgleich und die Verteilung der Finanzausgleichsbeiträge zu Jahresbeginn fest.
 
-2
+<sup>2</sup> Für die Berechnung dieses direkten Finanzausgleichs sind grundsätzlich die Daten der letzten genehmigten Jahresrechnungen massgebend. Führt die Auflösung von Einzelwertberichtigungen zu einem wesentlichen Mehrertrag, kann der Regierungsrat diesen bei der Berechnung ausklammern.
 
-Es tritt auf den 1. Januar 2003 in Kraft.
+<sup>3</sup> Für die Schülerzahlen ist die Bildungsstatistik für die Volksschule des letzten abgeschlossenen Schuljahres massgebend.
 
-_____________________
-1
+###### Art. 38 3. Wirksamkeitsprüfung
 
-A 2001, 569, 1178
-NG 631.1
-3
-NG 631.11
-4
-A 1972, 725
-5
-A 1990, 1276, 1545
-6
-Fassung gemäss Landratsbeschluss vom 27. Juni 2007, A 2007, 1130, 1580; in Kraft
-seit 1. Januar 2008
-7
-Fassung gemäss Landratsbeschluss vom 27. Juni 2007, A 2007, 1134, 1580; in Kraft
-seit 1. Januar 2008
-8
-Fassung gemäss Landratsbeschluss vom 28. Mai 2008, A 2008, 1033, 1845; in Kraft
-seit 1. Januar 2009
-9
-Fassung gemäss Landratsbeschluss vom 21. Oktober 2009, A 2009, 1853, A 2010, 71;
-in Kraft seit 1. Januar 2010
-10
-NG 171.2
-11
-Fassung gemäss Landratsbeschluss vom 17. März 2010, A 2010, 501, 1348; in Kraft
-seit 1. Januar 2011
-12
-Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1122, 1578; in Kraft
-seit 1. Januar 2015
-2
+<sup>1</sup> Die erste Wirksamkeitsprüfung nach Inkrafttreten dieses Gesetzes erfolgt im Jahr 2023.
 
-Stand: 1. Januar 2015
+###### Art. 39 Aufhebung bisherigen Rechts
 
-11
+<sup>1</sup> Das Gesetz vom 17. April 2002 über den direkten Finanzausgleich (Finanzausgleichsgesetz, FAG)[^7] wird aufgehoben.
+
+###### Art. 40 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^8].
+
+A 2019, 916, 1395
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.05.2019 | 01.01.2020 | Erlass | Erstfassung | A 2019, 916, 1395 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.05.2019 | 01.01.2020 | Erstfassung | A 2019, 916, 1395 |
+
+[^1]: Harmonisiertes Rechnungsmodell vom 25. Januar 2008 der kantonalen Finanzdirektorinnen und Finanzdirektoren
+[^2]: NG 631.1
+[^3]: NG 831.1
+[^4]: NG 171.2
+[^5]: NG 171.2
+[^6]: NG 265.1
+[^7]: A 2001, 569, 1178
+[^8]: In Kraft seit 1. Januar 2020
