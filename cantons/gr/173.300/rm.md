@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.300"
 title: "Verordnung über die Organisation des Verwaltungsgerichtes"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50917/rm"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/183053/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9621"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la dretgira
 administrativa (ODA)
-dals 05-12-2008 (versiun dals 01-01-2018)
+dals 05-12-2008 (versiun dals 01-01-2020)
 
 sa basond sin l'art. 14 LOG1)
 relaschada da la dretgira administrativa ils 5 da december 2008
@@ -23,11 +23,10 @@ Art. 1
 Presidi, incumbensas
 1
 La dretgira cumplessiva vegn presidiada da la presidenta u dal president. Ella:
-a)
-ademplescha las incumbensas che vegnan attribuidas ad ella tras la lescha
+a) * ademplescha las incumbensas che vegnan attribuidas ad ella tras la Lescha
 davart l'organisaziun giudiziala2);
 b)
-surveglia la cumissiun d'expropriaziun 3);
+surveglia la cumissiun d'expropriaziun3);
 c)
 ademplescha las incumbensas che stattan en connex cun il post da mediaziun e
 cun la dretgira da cumpromiss tenor il dretg federal d'assicuranza sociala 4);
@@ -36,17 +35,14 @@ elegia las cumissiuns giudizialas per la durada da la perioda d'uffizi;
 e)
 approvescha il preventiv ed il quint da la dretgira administrativa per mauns dal
 cussegl grond;
-f)
-deliberescha il rapport annual per mauns dal cussegl grond 5);
-g)
-suttametta a la cumissiun da gestiun dal cussegl grond las dumondas per ils
+f) * deliberescha il rapport da gestiun per mauns dal Cussegl grond 5);
+g) * suttametta a la Cumissiun da gestiun dal Cussegl grond las dumondas per ils
 credits posteriurs necessaris tenor il dretg da finanzas 6);
 h)
 suttametta al cussegl grond las dumondas per stgaffir plazzas;
-i)
-fixescha ils princips da la salarisaziun da las actuaras e dals actuars ad hoc da
-la dretgira administrativa sco er ils princips d'ulteriuras indemnisaziuns en
-enclegientscha cun l'uffizi chantunal da persunal;
+i) * fixescha ils princips da la salarisaziun da las actuaras e dals actuars ad hoc da
+la Dretgira administrativa sco er ils princips d'ulteriuras indemnisaziuns en
+enclegientscha cun l'Uffizi chantunal da persunal;
 
 1)
 2)
@@ -56,11 +52,11 @@ enclegientscha cun l'uffizi chantunal da persunal;
 6)
 
 DG 173.000
-cf. art. 14 LOG, DG 173.000
+cf. art. 20 LOG, DG 173.000
 cf. art. 21 LExpr, DG 803.100
 cf. art. 2 ss. LItPMC, DG 370.300
-cf. art. 59 al. 2 LOG, DG 173.000
-cf. art. 23 LFSF, DG 710.100
+cf. art. 68 al. 2 LOG, DG 173.000
+cf. art. 20 LFC, DG 710.100
 
 * tabellas da las modificaziuns a la fin dal relasch
 
@@ -104,8 +100,7 @@ c)
 polizia da persunas estras;
 d)
 polizia da mastergn;
-e)
-register funsil;
+e) * …
 f)
 acquist da bains immobigliars tras persunas a l'exteriur;
 g)
@@ -114,15 +109,16 @@ h)
 ulteriura polizia;
 i)
 dretg dal persunal;
-j)
-dretg d'advocatura e da notariat;
+j) * dretg da notariat;
 k)
 educaziun e cultura;
 l)
 dretg davart las vias;
 m) submissiuns, economia da las auas, servetschs publics;
-n)
-chaussas publicas.
+n) * chaussas publicas;
+o) * responsabladad dal stadi;
+p) * princip da transparenza;
+q) * ulteriur dretg administrativ.
 Art. 4
 2. chombra
 1
@@ -133,18 +129,22 @@ b)
 assicuranza cunter accidents;
 c)
 assicuranza cunter la dischoccupaziun;
-d)
-prevenziun professiunala;
-e)
-prestaziuns supplementaras, urden da cumpensaziun dal gudogn;
-f)
-supplements da famiglia;
 2
 
 173.300
-g)
+d)
+e)
+f)
+g) *
+h) *
+i) *
 
-agid a victimas.
+prevenziun professiunala;
+prestaziuns supplementaras, urden da cumpensaziun dal gudogn;
+supplements da famiglia;
+agid a victimas;
+agid social;
+giurisdicziun gratuita.
 
 Art. 5
 3. chombra
@@ -156,12 +156,9 @@ b)
 assicuranza da malsauns;
 c)
 assicuranza militara;
-d)
-fatgs da sanadad;
-e)
-agid social;
-f)
-procedura gratuita.
+d) * fatgs da sanadad.
+e) * …
+f) * …
 Art. 6
 4. chombra
 1
@@ -178,13 +175,12 @@ e)
 taglia federala directa;
 f)
 taglia da baselgia;
-g)
-taxas da cura e taxas per promover il turissem;
+g) * taxas da giasts, taxas d'alloschament e taxas per promover il turissem;
 h)
 expropriaziun;
 i) * valitaziun uffiziala;
-j)
-agid en cas da catastrofas, pumpiers, protecziun civila.
+j) * agid en cas da catastrofas, pumpiers, protecziun civila;
+k) * dretg d'advocatura.
 Art. 7
 5. chombra
 1
@@ -203,18 +199,19 @@ f)
 dretg forestal;
 g)
 donns vi d'edifizis e donns elementars;
-h)
-agricultura.
+h) * agricultura;
+i) * construcziun da vias e construcziun idraulica;
+j) * register funsil.
+
+3
+
+173.300
 Art. 8
 Attribuziun en cas da dubi
 1
 Sche pliras chombras vegnan en dumonda per tractar ina dispita, fixeschan lur
 parsuras en enclegientscha vicendaivla, tge chombra ch'è cumpetenta. Sch'i na dat
 nagina cunvegna, attribuescha la dretgira cumplessiva il cas.
-
-3
-
-173.300
 Art. 9
 Cumposiziun
 1
@@ -261,6 +258,9 @@ f)
 en cas cun preschientscha da las partidas: organisar la tractativa a bucca cun
 agid da la chanzlia e manar la tractativa a bucca.
 
+4
+
+173.300
 3. Cumissiuns
 Art. 12
 Geners
@@ -274,9 +274,6 @@ c)
 la cumissiun d'informatica.
 2
 La dretgira cumplessiva po nominar autras cumissiuns permanentas u temporaras.
-4
-
-173.300
 Art. 13 *
 
 …
@@ -299,8 +296,8 @@ giurisdicziun.
 Art. 16
 Cumissiun d'informatica
 1
-La cumissiun d'informatica sa cumpona d'ina derschadra u d'in derschader e da
-duas actuaras respectivamain da dus actuars.
+La Cumissiun d'informatica sa cumpona d'ina derschadra u d'in derschader sco er
+da mintgamai ina persuna da l'actuariat e da la chanzlia. *
 2
 Ella è responsabla per l'informatisaziun da la dretgira. Ella fixescha las prioritads e
 las reglas d'utilisaziun sin quest champ.
@@ -320,9 +317,11 @@ persunal, cun resalva da las cumpetenzas da la dretgira cumplessiva;
 b)
 preparar las fatschentas ch'èn resalvadas a la dretgira cumplessiva ed a la
 cumissiun administrativa;
-c)
-sa participar a las sesidas dal cussegl grond davart il preventiv, davart il quint
-e davart il rapport annual da la dretgira;
+5
+
+173.300
+c) * sa participar a las sesidas dal Cussegl grond davart il preventiv, davart il quint
+e davart il rapport da gestiun da la dretgira;
 d)
 contactar las cumissiuns dal cussegl grond ch'èn responsablas per la dretgira
 administrativa sco er ils uffizis da l'administraziun chantunala;
@@ -337,12 +336,7 @@ controllar cuntinuadamain la chargia da lavur che sto vegnir liquidada da las
 chombras sco er da las singulas commembras e dals singuls commembers;
 h)
 manar e survegliar l'actuariat e la chanzlia;
-
-5
-
-173.300
 i)
-
 coordinar l'engaschament d'actuaras e d'actuars en enclegientscha cun las
 parsuras e cun ils parsuras da las chombras;
 j) * engaschar actuaras ed actuars ad hoc en enclegientscha cun las parsuras ed ils
@@ -352,12 +346,12 @@ occupar las duas plazzas da praticum d'in mez onn;
 l)
 garantir la controlla dals credits e procurar per in'utilisaziun spargnusa ed
 economica dals credits e per in sistem da controlla intern adequat;
-m) elavurar ils sbozs dal preventiv, dal quint annual e dal rapport annual;
+m) * elavurar ils sbozs dal preventiv, dal quint annual e dal rapport da gestiun;
 n)
 far expensas en il rom dal preventiv approvà e dal dretg chantunal da finanzas.
 2
-La presidenta u il president po surdar a la vicepresidenta u al vicepresident
-incumbensas tenor l'alinea 1. *
+La presidenta u il president po surdar incumbensas tenor l'alinea 1 ad in'autra
+derschadra u ad in auter derschader. *
 Art. 18
 Distgargia
 1
@@ -385,29 +379,28 @@ c)
 avair quità da la biblioteca da la dretgira;
 d)
 avair quità da la EED en collavuraziun cun l'uffizi d'informatica;
+1)
+
+6
+
+cf. art. 17 da questa ordinaziun
+
+173.300
 e)
+
 surpigliar ulteriuras incumbensas che vegnan attribuidas dal presidi.
+
 Art. 20
 
 Salarisaziun
 1. actuaras ed actuars
 1
-Las actuaras ed ils actuars en plazza fixa vegnan classifitgads en la classa da salari
-24 tenor la lescha chantunala dal persunal2). *
+Las actuaras ed ils actuars en plazza fixa vegnan classifitgads maximalmain en la
+classa da salari 24 tenor la Lescha chantunala dal persunal 1). *
 2
 Al cumenzament da la relaziun da lavur fixescha la dretgira cumplessiva il salari
 inizial tenor las disposiziuns dal dretg chantunal dal persunal.
-1)
-2)
-
-6
-
-cf. art. 17 da questa ordinaziun
-DG 170.400
-
-173.300
 3
-
 La presidenta u il president decida mintga onn sin basa dal dretg chantunal dal
 persunal davart l'augment dal salari sco er davart premias da prestaziun e davart
 premias spontanas.
@@ -448,6 +441,13 @@ Art. 24
 Surveglianza
 1
 La chanzlia da la dretgira vegn survegliada da la presidenta u dal president.
+1)
+
+DG 170.400
+
+7
+
+173.300
 Art. 25
 Salarisaziun
 1
@@ -458,15 +458,7 @@ chantunala dal persunal1).
 Per fixar il salari al cumenzament da la relaziun da lavur e per determinar pli tard
 l'augment dal salari valan las medemas cumpetenzas sco per las actuaras e per ils
 actuars2).
-1)
-2)
 
-DG 170.400
-cf. art. 20 al. 2 e 3 da questa ordinaziun
-
-7
-
-173.300
 7. Posts da servetsch da l'administraziun chantunala
 Art. 26
 Excorporaziun d'incumbensas spezialas
@@ -475,15 +467,15 @@ En enclegientscha cun il departament cumpetent po la dretgira administrativa
 incumbensar tscherts posts da servetsch da l'administraziun chantunala cun
 activitads che na tutgan betg a ses sectur central, sco:
 a)
-l'incasso da las taxas da dretgira 1);
+l'incasso da las taxas da dretgira3);
 b)
-las dumondas dal dretg dal persunal ed ils fatgs da salari 2);
+las dumondas dal dretg dal persunal ed ils fatgs da salari 4);
 c)
-la delegaziun da la responsabladad per la EED3);
+la delegaziun da la responsabladad per la EED5);
 d)
-il quità da las localitads da dretgira (mantegniment, nettegiament) 4);
+il quità da las localitads da dretgira (mantegniment, nettegiament) 6);
 e) * l'incasso da pretensiuns da restituziun nunpajadas concernent la giurisdicziun
-gratuita5).
+gratuita7).
 2
 Ensemen cun ils posts da servetsch regla la dretgira administrativa l'indemnisaziun
 da lur custs.
@@ -495,6 +487,26 @@ Preventiv e quint annual
 Ensemen cun la scheffa u cun il schef da la chanzlia e cun l'administraziun da
 finanzas elavura la presidenta u il president il preventiv ed il quint annual per mauns
 da la cumissiun administrativa respectivamain dal cussegl grond.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+8
+
+DG 170.400
+cf. art. 20 al. 2 e 3 da questa ordinaziun
+administraziun da finanzas
+uffizi da persunal
+uffizi d'informatica
+uffizi da construcziun auta
+administraziun da taglia
+
+173.300
 Art. 28
 Surveglianza dals credits
 1
@@ -511,21 +523,6 @@ Per secturs spezials po la presidenta u il president er surdar ad in'actuara u a
 actuar l'autorisaziun da suttascriver ensemen cun ina collavuratura u cun in
 collavuratur da la chanzlia.
 
-1)
-2)
-3)
-4)
-5)
-
-8
-
-administraziun da finanzas
-uffizi da persunal
-uffizi d'informatica
-uffizi da construcziun auta
-administraziun da taglia
-
-173.300
 9. Publicitad
 Art. 30
 Publicaziuns
@@ -536,8 +533,8 @@ impurtantas en furma anonimisada.
 Da medema maniera ed uschenavant che quai è prescrit publitgescha la dretgira
 sentenzias ed orientescha davart tractativas giudizialas publicas.
 3
-Mintga onn vegnan las decisiuns las pli impurtantas publitgadas en furma stampada
-en la «Pratica da la dretgira administrativa» (PDA).
+Mintga onn vegnan las decisiuns las pli impurtantas publitgadas en la «Pratica da la
+dretgira administrativa dal chantun Grischun» (PDA). *
 
 10. Disposiziun finala
 Art. 31
@@ -561,6 +558,34 @@ Conclus
 09-04-2013
 09-04-2013
 26-09-2017
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
 
 10
 
@@ -575,6 +600,34 @@ Entrada en vigur
 01-05-2013
 01-05-2013
 01-01-2018
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 
 Element
 relasch
@@ -587,6 +640,34 @@ Art. 17 al. 2
 Art. 20 al. 1
 Art. 26 al. 1, e)
 Art. 6 al. 1, i)
+Art. 1 al. 1, a)
+Art. 1 al. 1, f)
+Art. 1 al. 1, g)
+Art. 1 al. 1, i)
+Art. 3 al. 1, e)
+Art. 3 al. 1, j)
+Art. 3 al. 1, n)
+Art. 3 al. 1, o)
+Art. 3 al. 1, p)
+Art. 3 al. 1, q)
+Art. 4 al. 1, g)
+Art. 4 al. 1, h)
+Art. 4 al. 1, i)
+Art. 5 al. 1, d)
+Art. 5 al. 1, e)
+Art. 5 al. 1, f)
+Art. 6 al. 1, g)
+Art. 6 al. 1, j)
+Art. 6 al. 1, k)
+Art. 7 al. 1, h)
+Art. 7 al. 1, i)
+Art. 7 al. 1, j)
+Art. 16 al. 1
+Art. 17 al. 1, c)
+Art. 17 al. 1, m)
+Art. 17 al. 2
+Art. 20 al. 1
+Art. 30 al. 3
 
 Modificaziun
 emprima versiun
@@ -599,63 +680,258 @@ integraziun
 midada
 integraziun
 midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+midada
+aboliziun
+aboliziun
+midada
+midada
+integraziun
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2017-035
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
 
 173.300
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1, a)
+Art. 1 al. 1, f)
+Art. 1 al. 1, g)
+Art. 1 al. 1, i)
+Art. 3 al. 1, e)
+Art. 3 al. 1, j)
+Art. 3 al. 1, n)
+Art. 3 al. 1, o)
+Art. 3 al. 1, p)
+Art. 3 al. 1, q)
+Art. 4 al. 1, g)
+Art. 4 al. 1, h)
+Art. 4 al. 1, i)
+Art. 5 al. 1, d)
+Art. 5 al. 1, e)
+Art. 5 al. 1, f)
+Art. 6 al. 1, g)
 Art. 6 al. 1, i)
+Art. 6 al. 1, j)
+Art. 6 al. 1, k)
+Art. 7 al. 1, h)
+Art. 7 al. 1, i)
+Art. 7 al. 1, j)
 Art. 12 al. 1, a)
 Art. 13
 Art. 14
+Art. 16 al. 1
 Art. 17 al. 1
+Art. 17 al. 1, c)
 Art. 17 al. 1, j)
+Art. 17 al. 1, m)
+Art. 17 al. 2
 Art. 17 al. 2
 Art. 20 al. 1
+Art. 20 al. 1
 Art. 26 al. 1, e)
+Art. 30 al. 3
 
 Conclus
 05-12-2008
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
 26-09-2017
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
+21-02-2020
 09-04-2013
 09-04-2013
 09-04-2013
+21-02-2020
 09-04-2013
+21-02-2020
 09-04-2013
+21-02-2020
 09-04-2013
+21-02-2020
 09-04-2013
+21-02-2020
 09-04-2013
+21-02-2020
 
 Entrada en vigur
 01-01-2009
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 01-01-2018
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
 01-05-2013
 01-05-2013
 01-05-2013
+01-01-2020
 01-05-2013
+01-01-2020
 01-05-2013
+01-01-2020
 01-05-2013
+01-01-2020
 01-05-2013
+01-01-2020
 01-05-2013
+01-01-2020
 
 Modificaziun
 emprima versiun
 midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+midada
 aboliziun
 aboliziun
-aboliziun
+midada
 midada
 midada
 integraziun
 midada
 integraziun
+integraziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada
+midada
+integraziun
+midada
 
 Publicaziun en la CUL
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
 2017-035
--
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
+2020-005
 
 11
