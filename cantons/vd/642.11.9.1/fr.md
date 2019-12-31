@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/96639/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/192439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 13.12.2019
+Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2020 (Actuelle)
+Document généré le : 23.12.2020
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -23,7 +23,6 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu les articles 25, alinéas 2, 3 et 5, et 263 de la loi du 4 juillet 2000 sur les impôts directs
 cantonaux (LI) [A]
 vu le préavis du Département des finances
-
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
@@ -63,7 +62,6 @@ périodes fiscales 2001-2002 et 2003.
 2 Dès la période fiscale 2004, les données du recensement fédéral des bâtiments et logements de 2000
 
 servent de base de calcul des valeurs locatives au sens de l'article 25, alinéas 2 et 3 LI.
-
 2
 
 Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
@@ -117,52 +115,20 @@ règlement.
 sont des éléments qui, s'ils sont réalisés, ont chacun pour effet une réduction de 10 % de la valeur
 locative.
 
+2
+
+Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
+
+2
+
 Art. 4
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19
 
 1 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est
 
 fixé à 23% (indice 123) pour la période fiscale 2001-2002, respectivement à 27% (indice 127) pour la
 période fiscale 2003.
-
-2
-1
-3
-4
-5
-6
-7
-8
-9
-10
-12
-13
-14
-15
-16
-17
-18
-
-Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
-Modifié par le règlement du 19.02.2003 entré en vigueur le 01.01.2003
-Modifié par le règlement du 23.02.2005 entré en vigueur le 01.01.2005
-Modifié par le règlement du 01.02.2006 entré en vigueur le 01.01.2006
-Modifié par le règlement du 21.11.2007 entré en vigueur le 01.01.2008
-Modifié par le règlement du 10.09.2008 entré en vigueur le 01.01.2008
-Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
-Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
-Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
-Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
-Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
-Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
-Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
-
-2
 
 2 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 2000 est
 
@@ -209,7 +175,7 @@ fixé à :
 
 -
 
-19 % (indice 119) pour la période fiscale 2019.
+19% (indice 119) pour les périodes fiscales 2019 à 2020.
 
 3…
 4…
@@ -217,21 +183,51 @@ fixé à :
 Art. 5
 1 Le règlement du 21 novembre 1986 sur la détermination de la valeur locative est abrogé.
 
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.01.2003
+Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
+3
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.01.2005
+4
+Modifié par le règlement du 01.02.2006 entré en vigueur le 01.01.2006
+5
+Modifié par le règlement du 21.11.2007 entré en vigueur le 01.01.2008
+6
+Modifié par le règlement du 10.09.2008 entré en vigueur le 01.01.2008
+7
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+8
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+9
+Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
+10 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+12 Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+13 Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
+14 Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
+15 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+16 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+17 Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
+18 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
+19 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+1
+2
+
+3
+
 Art. 6
 1 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le
 
 1er janvier 2001.
 
-Annexes 11, 16
+Annexes 11, 16, 19
 1. Tableau 3a Coefficient communal
-
-11
-16
 
 Modifié par le règlement du 09.05.2012 entré en vigueur le 01.05.2012
 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+19 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+11
+16
 
-3
+4
 
 Tableau 3a Coefficient
 communal
@@ -606,8 +602,10 @@ Jongny
 1.03
 Jorat-Menthue (dès l'an 2012)
 0.81
-Jorat-Mézières (dès l'an 2017)
+Jorat-Mézières (jusqu’au 31.12.2019)
 0.92
+Jorat-Mézières (dès l'an 2020)
+0.88
 Jouxtens-Mézery
 1.05
 Juriens
@@ -628,9 +626,9 @@ Lonay
 1.10
 Longirod
 0.98
+
 Lovatens
 0.77
-
 Lucens
 0.77
 Luins
@@ -709,9 +707,9 @@ Moudon
 0.82
 Mur (jusqu’au 31.12.11)
 0.80
+
 Mutrux
 0.85
-
 Naz (jusqu’au 31.12.11)
 0.85
 Neyruz-sur-Moudon (jusqu’au 31.12.12) 0.77
@@ -790,9 +788,8 @@ Prangins
 1.10
 La Praz
 0.77
-Premier
-0.77
 
+Premier
 Préverenges
 Prévonloup
 Prilly
@@ -831,6 +828,7 @@ Saint-Saphorin (Lavaux)
 Saint-Saphorin-sur-Morges
 (jusqu’au 31.12.11)
 
+0.77
 1.10
 0.77
 1.04
@@ -870,12 +868,11 @@ Saint-Saphorin-sur-Morges
 
 Saint-Sulpice
 Sainte-Croix
-La Sarraz
 
 1.10
 0.66
-0.97
 
+La Sarraz
 Sarzens (jusqu’au 31.12.16)
 Sassel (jusqu’au 31.12.11)
 Saubraz
@@ -916,8 +913,8 @@ Le Vaud
 Vaugondry (jusqu’au 31.12.11)
 Vaulion
 Vaux-sur-Morges
-Vevey
 
+0.97
 0.77
 0.72
 0.98
@@ -958,8 +955,9 @@ Vevey
 0.81
 0.67
 0.99
-0.99
 
+Vevey
+0.99
 Veytaux
 0.96
 Vich
