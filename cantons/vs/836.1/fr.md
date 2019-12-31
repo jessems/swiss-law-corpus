@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/2470/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/2745/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur les allocations familiales
 
 (LALAFam)
 
-du 11.09.2008 (état 01.01.2019)
+du 11.09.2008 (état 01.01.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -116,7 +116,7 @@ ordonne:[^1]
 
 <sup>1</sup> L'allocation de ménage du Fonds cantonal pour la famille est une prestation versée une fois par année en décembre aux familles avec des revenus modestes domiciliées dans le canton, avec charge d'enfant.
 
-<sup>2</sup> L'allocation de ménage s'élève à 1'350 francs.
+<sup>2</sup> Le Conseil d’Etat détermine le montant de l’allocation de ménage en fonction de la situation financière des familles concernées. \*
 
 <sup>3</sup> L'aide unique pour enfant malade ou accidenté est une prestation unique destinée à soutenir les familles confrontées à des soins ou à un traitement hospitalier de longue durée d'un enfant. \*
 
@@ -453,7 +453,7 @@ ordonne:[^1]
 - c) les revenus de la fortune;
 - d) les dons et legs.
 
-<sup>2</sup> Le taux de contribution fixé chaque année par le Conseil d'Etat n'excède pas 0.2 pour cent des salaires AVS déclarés.
+<sup>2</sup> Le taux de contribution fixé chaque année par le Conseil d'Etat n'est pas inférieur à 0,15 pour cent et n'excède pas 0,2 pour cent des salaires AVS déclarés. \*
 
 ###### Art. 47 Fonds de réserve
 
@@ -613,6 +613,8 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 | 15.06.2018 | 01.01.2019 | Art. 45b | introduit | RO/AGS 2018-062, 2018-063 |
 | 15.06.2018 | 01.01.2019 | Art. 48a | introduit | RO/AGS 2018-062, 2018-063 |
 | 15.06.2018 | 01.01.2019 | Art. 55 al. 3 | introduit | RO/AGS 2018-062, 2018-063 |
+| 12.03.2020 | 01.01.2020 | Art. 10 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 46 al. 2 | modifié | RO/AGS 2020-065, 2020-066 |
 
 # Tableau des modifications par disposition
 
@@ -626,6 +628,7 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 4 al. 3 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 9 al. 1<sup>bis</sup> | 13.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012; 3/2013 |
 | Art. 10 | 15.06.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-062, 2018-063 |
+| Art. 10 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 10 al. 3 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 10 al. 4 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 10 al. 5 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
@@ -649,6 +652,7 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 45b | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 46 al. 1, a) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
 | Art. 46 al. 1, b) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
+| Art. 46 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
 | Art. 48a | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 49 al. 2 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
 | Art. 55 al. 3 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |

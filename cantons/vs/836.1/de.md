@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/2470/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/2745/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die Familienzulagen
 
 (AGFamZG)
 
-vom 11.09.2008 (Stand 01.01.2019)
+vom 11.09.2008 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -116,7 +116,7 @@ verordnet:[^1]
 
 <sup>1</sup> Die Haushaltszulage des kantonalen Familienfonds ist eine jährliche Leistung, die im Monat Dezember an die Familien mit niedrigem Einkommen und Kinderlasten ausgerichtet wird, die ihren Wohnsitz im Kanton haben.
 
-<sup>2</sup> Die Haushaltszulage beträgt 1'350 Franken.
+<sup>2</sup> Der Staatsrat entscheidet unter Berücksichtigung der finanziellen Situation der betroffenen Familien über die Höhe der Haushaltszulage. \*
 
 <sup>3</sup> Die einmalige Hilfe für ein krankes oder verunfalltes Kind ist eine einmalige Leistung zur Unterstützung von Familien, die mit der längeren Pflege oder einem längeren Spitalaufenthalt eines Kindes konfrontiert sind. \*
 
@@ -453,7 +453,7 @@ verordnet:[^1]
 - c) die Erträge aus dem Vermögen;
 - d) Schenkungen und Vermächtnisse.
 
-<sup>2</sup> Der jährlich vom Staatsrat festgelegte Beitragssatz darf 0.2 Prozent der deklarierten AHV-Löhne nicht übersteigen.
+<sup>2</sup> Der jährlich vom Staatsrat festgelegte Beitragssatz beträgt mindestens 0,15 Prozent und höchstens 0,2 Prozent der deklarierten AHV-Löhne. \*
 
 ###### Art. 47 Reservefonds
 
@@ -613,6 +613,8 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 | 15.06.2018 | 01.01.2019 | Art. 45b | eingefügt | RO/AGS 2018-062, 2018-063 |
 | 15.06.2018 | 01.01.2019 | Art. 48a | eingefügt | RO/AGS 2018-062, 2018-063 |
 | 15.06.2018 | 01.01.2019 | Art. 55 Abs. 3 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 12.03.2020 | 01.01.2020 | Art. 10 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2020 | Art. 46 Abs. 2 | geändert | RO/AGS 2020-065, 2020-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -626,6 +628,7 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 4 Abs. 3 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 9 Abs. 1<sup>bis</sup> | 13.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012; 3/2013 |
 | Art. 10 | 15.06.2018 | 01.01.2019 | Titel geändert | RO/AGS 2018-062, 2018-063 |
+| Art. 10 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 10 Abs. 3 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 10 Abs. 4 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 10 Abs. 5 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
@@ -649,6 +652,7 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 45b | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 46 Abs. 1, a) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
 | Art. 46 Abs. 1, b) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
+| Art. 46 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
 | Art. 48a | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 49 Abs. 2 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
 | Art. 55 Abs. 3 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
