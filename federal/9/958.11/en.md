@@ -4,8 +4,8 @@ sr: "958.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 lang: "en"
-version: "2019-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190831/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190831-en-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20200101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Financial Market Infrastructures and Market Conduct
 in Securities and Derivatives Trading
 (Financial Market Infrastructure Ordinance, FMIO)
-of 25 November 2015 (Status as of 31 August 2019)
+of 25 November 2015 (Status as of 1 January 2020)
 
 The Swiss Federal Council,
 based on the Financial Market Infrastructure Act of 19 June 20151 (FMIA),
@@ -63,6 +63,7 @@ Definitions
 tificated securities, derivatives, and intermediated securities which are publicly
 offered for sale in the same structure and denomination or are placed with more than
 20 clients, insofar as they have not been created especially for individual counterparties.
+
 2 Derivatives are deemed to comprise financial contracts whose price is derived
 
 specifically from:
@@ -211,9 +212,9 @@ any change in audit firm or in the competent foreign supervisory authority
 with respect to any subsidiary, branch or representation abroad.
 
 2 It may only report any changes in its articles of association to the commercial
+
 register and put any changes in regulations into effect following FINMA's approval
 of the changes in question.
-
 Art. 6
 
 Business area
@@ -270,11 +271,12 @@ internal audit function.
 
 members. These may not belong to the bodies described in paragraph 1 letters a
 and c.
-
 3 The body for governance, supervision and control shall set out the basic risk man-
 
 agement principles and determine the risk tolerance of the financial market infrastructure. This body shall have its work evaluated regularly.
-4 The financial market infrastructure shall define, implement and maintain a compensation policy that promotes sound and effective risk management and does not
+4 The financial market infrastructure shall define, implement and maintain a com-
+
+pensation policy that promotes sound and effective risk management and does not
 create incentives to relax risk standards.
 5 It must have mechanisms in place that allow it to establish the needs of participants
 
@@ -347,11 +349,12 @@ Art. 10
 Guarantee of irreproachable business conduct
 (Art. 9 paras. 2 and 3 FMIA)
 
-1 The authorisation application for a new financial market infrastructure must contain the following information and documentation in particular on the members of
+1 The authorisation application for a new financial market infrastructure must con-
+
+tain the following information and documentation in particular on the members of
 the board and executive management in accordance with Article 9 paragraph 2
 FMIA and on the owners of a qualified participation in accordance with Article 9
 paragraph 3 FMIA:
-
 a.
 
 natural persons:
@@ -377,12 +380,11 @@ fiduciary basis for a third party, and whether they have granted options or simi
 rights with respect to this participation.
 
 3 The financial market infrastructure must submit to FINMA within 60 days of the
+
 end of the financial year a list of all qualified participants in the financial market
 infrastructure. This list shall contain details on the identity and participation rate of
 all qualified participants as at the relevant closing date, as well as any changes
-relative to the prior-year closing date. In addition, the information and documenta-
-
-5
+relative to the prior-year closing date. In addition, the information and documenta5
 
 958.11
 
@@ -522,15 +524,17 @@ c.
 
 for central securities depositories: CHF 5 million;
 
-d.
-
-for trade repositories: CHF 500,000;
 7
 
 958.11
-e.
 
 Financial Market Infrastructures
+
+d.
+
+for trade repositories: CHF 500,000;
+
+e.
 
 for payment systems: CHF 1.5 million.
 
@@ -563,10 +567,13 @@ reporting, communication and training.
 
 sets out the recovery point objective and the recovery time objective for the business
 processes that are necessary for operations.
-3 It shall set out the options for the recovery of the business processes that are necessary for operations.
-4 The strategy detailed in Article 13 paragraph 1 FMIA must be approved by the
-body responsible for governance, supervision and control.
 
+3 It shall set out the options for the recovery of the business processes that are neces-
+
+sary for operations.
+4 The strategy detailed in Article 13 paragraph 1 FMIA must be approved by the
+
+body responsible for governance, supervision and control.
 Art. 15
 
 IT systems
@@ -589,8 +596,8 @@ arrangements are in place for identifying security deficiencies and being able
 to respond to them appropriately.
 
 2 The financial market infrastructure shall take appropriate measures to ensure that
-business-relevant data can be recovered in the event of loss.
 
+business-relevant data can be recovered in the event of loss.
 Art. 16
 
 International business
@@ -599,13 +606,16 @@ International business
 1 The report that a financial market infrastructure must submit to FINMA prior to
 
 commencing activity abroad must contain all the necessary information and documentation for evaluating the activity in question, namely:
-a.
 
 8
 
-a business plan that describes in particular the nature of the planned businesses and the organisational structure;
-
 Financial Market Infrastructure O
+
+958.11
+
+a.
+
+a business plan that describes in particular the nature of the planned businesses and the organisational structure;
 
 b.
 
@@ -622,8 +632,6 @@ the audit firm;
 e.
 
 the supervisory authority in the host country.
-
-958.11
 
 2 The financial market infrastructure must also notify FINMA of:
 
@@ -690,16 +698,16 @@ d.
 
 the criteria for the suspension and exclusion of a participant;
 
-e.
-
-the rules and procedures that apply in the event of a default or outage of a
-participant;
-
 9
 
 958.11
 
 Financial Market Infrastructures
+
+e.
+
+the rules and procedures that apply in the event of a default or outage of a
+participant;
 
 f.
 
@@ -735,9 +743,11 @@ foreign supervisory authorities and central banks for stabilisation, restructuri
 winding-up.
 
 2 The recovery plan shall in particular describe the measures to be taken and the
+
 resources required for their implementation. It must be approved by the body
 responsible for governance, supervision and control.
 3 The financial market infrastructure shall describe, upon submission of the plan,
+
 what measures it is preparing or has already implemented to improve its
 resolvability both in Switzerland and abroad (Art. 21).
 4 It shall submit to FINMA annually, and by the end of the second quarter of the
@@ -747,8 +757,8 @@ same documents should also be submitted if changes make a reworking necessary or
 if FINMA demands such a submission.
 
 5 FINMA shall grant the financial market infrastructure an appropriate period for the
-preparatory implementation of the measures envisaged in the resolution plan.
 
+preparatory implementation of the measures envisaged in the resolution plan.
 Art. 21
 
 Measures to improve resolvability
@@ -762,15 +772,16 @@ a.
 structural improvements and unbundling by means of:
 1. amendments to the legal structure to create business-aligned legal entities,
 2. the creation of legally independent service units,
-3. the elimination or minimisation of de facto compulsory government
-support, particularly by creating an independent management structure,
 
 Financial Market Infrastructure O
 
+3.
 4.
 
 958.11
 
+the elimination or minimisation of de facto compulsory government
+support, particularly by creating an independent management structure,
 the reduction of geographical or balance sheet asymmetries;
 
 b.
@@ -831,6 +842,12 @@ b.
 
 a trading supervisory body;
 
+11
+
+958.11
+
+Financial Market Infrastructures
+
 c.
 
 a body responsible for the admission of securities to trading;
@@ -838,19 +855,18 @@ a body responsible for the admission of securities to trading;
 d.
 
 an appeal body.
-11
-
-958.11
-
-Financial Market Infrastructures
 
 2 The bodies that fulfil the regulatory and supervisory tasks of the trading venue
+
 must be independent of the business management of the trading venue, both organisationally and with respect to personnel. They must have sufficient organisational,
 personnel and financial resources.
-3 Both issuers and investors must be appropriately represented in the body responsible for the admission of securities to trading.
-4 The trading venue shall set out in its regulations the tasks and powers of the various bodies, as well as the representation of issuers and investors in the body that is
-responsible for the admission of securities to trading.
+3 Both issuers and investors must be appropriately represented in the body responsi-
 
+ble for the admission of securities to trading.
+4 The trading venue shall set out in its regulations the tasks and powers of the vari-
+
+ous bodies, as well as the representation of issuers and investors in the body that is
+responsible for the admission of securities to trading.
 Art. 25
 
 Approval of regulations
@@ -883,9 +899,11 @@ Pre-trade transparency
 1 The trading venue shall publish the information communicated via its trading
 
 facilities on pre-trade transparency for shares throughout normal trading hours.
+
 2 For each share, the five best bid and offer prices as well as the volume of orders
 
 are to be published.
+
 3 Paragraphs 1 and 2 also apply for actionable indications of interest.
 4 The trading venue may make provision for exceptions in its regulations for:
 
@@ -922,19 +940,19 @@ Post-trade transparency
 
 respect to transactions executed via the trading venue in accordance with its regulations.
 2 Post-trade information with respect to transactions that were carried out on the
+
 trading venue outside of normal business hours are to be published by the trading
 venue prior to the start of trading on the trading day following execution of the
 transaction in question.
 3 Paragraph 1 also applies to transactions that were conducted outside of the trading
-
 venue insofar as they were carried out during the course of the trading day on the
 most important market for the securities in question or during the normal trading
 hours of the trading venue. Otherwise, the information is to be published immediately prior to the beginning of the ordinary trading hours of the trading venue, or at the
 latest prior to the start of the next trading day on the most important market for these
 securities.
 4 The trading venue may make provision for later publication in its regulations in the
-case of:
 
+case of:
 a.
 
 large-volume transactions in accordance with Article 27 paragraph 4 letter d;
@@ -1027,11 +1045,13 @@ Guarantee of orderly trading
 (Art. 30 FMIA)
 
 1 The trading venue shall set transparent rules and procedures for fair, efficient and
+
 orderly trading, as well as objective criteria for the effective execution of orders. It
 must have measures in place to ensure the robust management of technical processes
 and the operation of its systems.
-2 It must possess effective systems, procedures and arrangements to ensure in particular that its trading facilities:
+2 It must possess effective systems, procedures and arrangements to ensure in partic-
 
+ular that its trading facilities:
 a.
 
 are robust and equipped with sufficient capacity to deal with peak volumes
@@ -1067,9 +1087,9 @@ g.
 are regularly reviewed with a view to ensuring that the requirements under
 letters a to f are met.
 
-3 It must possess written agreements with all participants holding a special function,
+3 It must enter into an agreement, in writing or in another form that that allows for its
 
-in particular participants that pursue a market-making strategy in the trading venue.
+proof by text, with all participants holding a special function, in particular partici-
 
 14
 
@@ -1077,11 +1097,11 @@ Financial Market Infrastructure O
 
 958.11
 
-It shall maintain systems and procedures that ensure compliance with the regulations
-on the part of these participants.
+pants that pursue a market-making strategy in the trading venue. It shall maintain
+systems and procedures that ensure that these participants comply with the regulations.3
 4 It may also prescribe in its regulations that participants must flag up short-selling
-positions in its trading facility.
 
+positions in its trading facility.
 Art. 31
 
 Algorithmic trading and high-frequency trading
@@ -1135,7 +1155,10 @@ system being reached, and
 trading venue.
 
 3 In order to take account of the additional burden on system capacity, the trading
+
 venue may make provision for higher fees for:
+
+3
 
 a.
 
@@ -1149,17 +1172,23 @@ c.
 
 participants with:
 1. an infrastructure intended to minimise delays in order transfer,
-2. a system that can decide on order initiation, generation, routing or
-execution, and
-3. a high intraday number of price offers, orders or cancellations.
+
+Amended by Annex 1 No II 14 of the Financial Institutions Ordinance of 6 Nov. 2019, in
+force since 1 Jan. 2020 (AS 2019 4633).
 
 15
 
 958.11
-Art. 32
 
 Financial Market Infrastructures
 
+2.
+3.
+Art. 32
+
+a system that can decide on order initiation, generation, routing or
+execution, and
+a high intraday number of price offers, orders or cancellations.
 Supervision of trading
 (Art. 31 para. 2 FMIA)
 
@@ -1170,9 +1199,10 @@ out its tasks.
 
 functioning of the trading supervisory systems must also be guaranteed
 without restriction even in the event of high data volumes.
-3 The trading supervisory body shall monitor trading in such a way that forms of
-conduct in accordance with Articles 142 and 143 FMIA can be identified irrespective of whether they are attributable to manual, automated or algorithmic trading.
 
+3 The trading supervisory body shall monitor trading in such a way that forms of
+
+conduct in accordance with Articles 142 and 143 FMIA can be identified irrespective of whether they are attributable to manual, automated or algorithmic trading.
 Art. 33
 
 Admission of securities by a stock exchange
@@ -1181,11 +1211,9 @@ Admission of securities by a stock exchange
 1 The stock exchange shall guarantee that all securities admitted to trading and all
 
 listed securities can be traded in a fair, efficient and orderly manner.
-
 2 In the case of derivatives, it shall ensure in particular that the way in which
 
 derivatives trading is structured facilitates orderly pricing.
-
 3 The stock exchange shall take the necessary measures to review the securities
 
 listed and admitted to trading for their fulfilment of the admission and listing
@@ -1199,9 +1227,11 @@ Admission of securities by a multilateral trading facility
 
 multilateral trading facility shall guarantee that all securities admitted to
 trading can be traded in a fair, efficient and orderly manner.
+
 2 In the case of derivatives, it shall ensure in particular that the way in which deriva-
 
 tives trading is structured facilitates orderly pricing.
+
 3 The multilateral trading facility shall take the necessary measures to review the
 
 securities admitted to trading for their fulfilment of the admission requirements.
@@ -1211,24 +1241,20 @@ Appeal body
 (Art. 37 paras. 1 to 3 FMIA)
 
 1 The appeal body shall be independent in its adjudication and bound only by the
+
 law.
 2 The members may not belong to the body responsible for the admission of securi-
 
 ties to trading, nor may they be in an employment relationship or any other contractual relationship with the trading venue that could lead to conflicts of interest.
 
-3 The provisions of the Federal Supreme Court Act of 17 June 20053 on recusal
-apply to the members of the independent appeal body.
-
-3
-
 16
-
-SR 173.110
 
 Financial Market Infrastructure O
 
 958.11
 
+3 The provisions of the Federal Supreme Court Act of 17 June 20054 on recusal
+apply to the members of the independent appeal body.
 4 The regulations concerning the independent appeal body shall contain guidelines
 
 with respect to composition, election, organisation and proceedings before the
@@ -1251,17 +1277,17 @@ whose underlying instruments are securities admitted to trading on a trading ven
 to transactions executed on behalf of a client.
 
 4 FINMA shall regulate what information is necessary and in what form it must be
-
 recorded.
+
 Art. 37
 
 Reporting duty of participants
 (Art. 39 FMIA)
 
 1 The participants admitted to a trading venue shall report all transactions they
+
 execute involving securities admitted to trading on a trading venue. In particular, the
 following must be reported:
-
 a.
 
 the name and number of purchased or sold securities;
@@ -1279,6 +1305,7 @@ d.
 the details necessary to identify the beneficial owner.
 
 2 The reporting duty also applies to transactions in derivatives whose underlying
+
 instruments are securities admitted to trading on a trading venue.
 3 The reporting duty applies not only to transactions on own account, but also to
 
@@ -1287,19 +1314,28 @@ transactions executed on behalf of a client.
 
 a.
 
+4
+
 transactions in securities admitted to trading on a trading venue in Switzerland and in derivatives with such securities as their underlying instruments,
 provided the information in question is regularly communicated to the trading venue on the basis of an agreement in accordance with Article 32 paragraph 3 FMIA or within the framework of an exchange of information between FINMA and the competent foreign supervisory authority if:
-1. they were executed by the branch of a Swiss securities dealer or by a
-foreign admitted participant, and
-2. the branch or the foreign participant is authorised to trade by the relevant foreign supervisory authority and is obliged to submit a report in
-the corresponding state or in its state of domicile;
+
+SR 173.110
 
 17
 
 958.11
-b.
 
 Financial Market Infrastructures
+
+1.
+2.
+
+b.
+
+they were executed by the branch of a Swiss securities firm5 or by a
+foreign admitted participant, and
+the branch or the foreign participant is authorised to trade by the relevant foreign supervisory authority and is obliged to submit a report in
+the corresponding state or in its state of domicile;
 
 transactions in foreign securities admitted to trading on a trading venue in
 Switzerland and in derivatives with such securities as their underlying instruments that are executed on a recognised foreign trading venue.
@@ -1317,15 +1353,19 @@ Authorisation and recognition conditions
 
 The authorisation and recognition conditions that apply to the operator of an
 organised trading facility are based on the financial market acts pursuant to Article 1
-paragraph 1 of the Financial Market Supervision Act of 22 June 20074.
+paragraph 1 of the Financial Market Supervision Act of 22 June 20076.
 Art. 39
 
 Organisation and prevention of conflicts of interest
 (Art. 44 FMIA)
 
-1 The operator of an organised trading facility shall issue regulations on the organisation of trading and monitor compliance with the statutory and regulatory provisions, as well as the trading process.
+1 The operator of an organised trading facility shall issue regulations on the organi-
+
+sation of trading and monitor compliance with the statutory and regulatory provisions, as well as the trading process.
 2 It shall keep a chronological record of all orders and transactions carried out
+
 through the organised trading facility.
+
 3 In the event of agreements being made according to discretionary rules, identical
 
 client orders may be matched only if best execution can be guaranteed. Exceptions
@@ -1340,25 +1380,30 @@ The operator of an organised trading facility shall set transparent rules and pr
 effective execution of orders. It must have measures in place to ensure the robust
 management of technical processes and the operation of its systems in accordance
 with Article 30 paragraphs 2 to 4.
+
+5
+
+6
+
+18
+
+Term in accordance with Annex 1 No II 14 of the Financial Institutions Ordinance of
+6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633). This amendment has been made
+throughout the text.
+SR 956.1
+
+Financial Market Infrastructure O
+
 Art. 41
+
+958.11
 
 Algorithmic trading and high-frequency trading
 (Art. 45 FMIA)
 
 In order to prevent disruptions to its trading facility, the operator of an organised
 trading facility must take effective measures in accordance with Article 31.
-
-4
-
-18
-
-SR 956.1
-
-Financial Market Infrastructure O
-
 Art. 42
-
-958.11
 
 Pre-trade transparency
 (Art. 46 paras. 2 and 3 FMIA)
@@ -1374,7 +1419,10 @@ Art. 43
 Post-trade transparency for securities
 (Art. 46 paras. 1 and 2 FMIA)
 
-1 In the case of multilateral trading, Article 28 paragraphs 1 and 4 as well as Article 29 apply by analogy.
+1 In the case of multilateral trading, Article 28 paragraphs 1 and 4 as well as Arti-
+
+cle 29 apply by analogy.
+
 2 In the case of bilateral trading, aggregated publication at the end of the trading day
 
 shall suffice.
@@ -1413,18 +1461,17 @@ Collateral
 1 If predefined thresholds are exceeded, the central counterparty shall call in initial
 
 margins and variation margins at least once a day.
-
-2 It shall avoid concentration risks in the collateral and shall ensure that it can have
-
-prompt access to the collateral.
-
 19
 
 958.11
 
 Financial Market Infrastructures
 
+2 It shall avoid concentration risks in the collateral and shall ensure that it can have
+
+prompt access to the collateral.
 3 It shall make provision for procedures by means of which it can review the models
+
 and parameters on which its risk management is based, and shall conduct these
 reviews on a regular basis.
 4 If the central counterparty holds its own assets or the collateral and assets of partic-
@@ -1448,8 +1495,8 @@ Capital adequacy
 1 The central counterparty must hold total capital in the amount 8.0% (minimum
 
 capital requirement) to underpin credit risks, non-counterparty-related risks, market
-risks and operational risks in accordance with Article 42 CAO5. FINMA may demand additional capital in accordance with Article 45 CAO. Titles 1 to 3 CAO apply
-to the calculation.6
+risks and operational risks in accordance with Article 42 CAO7. FINMA may demand additional capital in accordance with Article 45 CAO. Titles 1 to 3 CAO apply
+to the calculation.8
 2 The dedicated capital in accordance with Article 53 paragraph 2 letter c FMIA
 
 shall amount to at least 25% of the required capital set out in Title 3 CAO.
@@ -1467,12 +1514,13 @@ procured if its capital no longer fulfils the requirements set out in paragraphs
 The plan must be approved by the body responsible for governance, supervision and
 control.
 6 If its capital falls short of 110% of the requirements set out in paragraphs 1 to 4,
+
 the central counterparty shall immediately inform FINMA and its audit firm, and
 shall provide FINMA with a plan that sets out how the threshold can once again be
 adhered to.
 
-5
-6
+7
+8
 
 20
 
@@ -1490,7 +1538,7 @@ Risk diversification
 (Art. 51 FMIA)
 
 The central counterparty shall monitor credit risks vis-à-vis an individual counterparty or a group of associated counterparties based on the calculation principles set
-out in Section 4 of Chapter 1 of Title 4 CAO7.
+out in Section 4 of Chapter 1 of Title 4 CAO9.
 Art. 50
 
 Liquidity
@@ -1550,9 +1598,10 @@ b.
 the other participant has an obligation towards the indirect participant to assume the latter's collateral and positions.
 
 2 If a transfer cannot take place by the deadline set by the central counterparty, the
+
 central counterparty may take all precautions in accordance with its regulations to
 actively manage the risks with respect to the positions in question, including the
-7
+9
 
 SR 952.03
 
@@ -1614,10 +1663,11 @@ prompt access to the collateral.
 and parameters on which its risk management is based, and shall conduct these
 reviews on a regular basis.
 
-4 If it holds its own assets or the collateral and assets of participants with third parties, it shall minimise the associated risks. In particular, it shall hold the collateral
+4 If it holds its own assets or the collateral and assets of participants with third par-
+
+ties, it shall minimise the associated risks. In particular, it shall hold the collateral
 and assets with creditworthy financial intermediaries which, insofar as possible, are
 subject to supervision.
-
 Art. 55
 
 Exchange-of-value settlement
@@ -1640,9 +1690,9 @@ Capital adequacy
 1 The central securities depository must hold total capital in the amount 8.0% (min-
 
 imum capital requirement) to underpin credit risks, non-counterparty-related risks,
-market risks and operational risks in accordance with Article 42 CAO8. FINMA may
-demand additional capital in accordance with Article 45 CAO. Titles 1 to 3 CAO
-apply to the calculation.9
+market risks and operational risks in accordance with Article 42 CAO10. FINMA
+may demand additional capital in accordance with Article 45 CAO. Titles 1 to 3
+CAO apply to the calculation.11
 2 For all other matters, Article 48 paragraphs 3 to 6 apply by analogy.
 
 Art. 57
@@ -1651,7 +1701,7 @@ Risk diversification
 (Art. 66 FMIA)
 
 The central securities depository shall monitor credit risks vis-à-vis an individual
-counterparty or a group of associated counterparties based on the calculation principles set out in Section 4 of Chapter 1 of Title 4 CAO10.
+counterparty or a group of associated counterparties based on the calculation principles set out in Section 4 of Chapter 1 of Title 4 CAO12.
 Art. 58
 
 Liquidity
@@ -1691,9 +1741,9 @@ doing so, it shall apply collateral discounts (haircuts) to the liquidity that w
 appropriate even under extreme but plausible market conditions. It shall diversify its
 sources of liquidity.
 
-8
-9
 10
+11
+12
 
 SR 952.03
 Amended by Attachment No 2 to the Ordinance of 11 May 2016, in force since
@@ -1856,7 +1906,9 @@ Art. 64
 Procedure
 (Art. 77 and 78 FMIA)
 
-1 The access of authorities shall be structured in line with the communication protocols, data exchange standards and reference data that are commonplace at the international level.
+1 The access of authorities shall be structured in line with the communication proto-
+
+cols, data exchange standards and reference data that are commonplace at the international level.
 2 The authorities must take suitable measures to ensure that only the employees who
 
 directly require the data for exercising their activities gain access to the data.
@@ -1941,9 +1993,10 @@ b.
 
 when a payment is settled.
 
-3 Payment systems that use a common settlement infrastructure shall establish
-identical times for:
+3 Payment
 
+systems that use a common settlement infrastructure shall establish
+identical times for:
 a.
 
 the entry of payment orders into the system of the common settlement
@@ -1981,10 +2034,11 @@ prompt access to the collateral.
 
 and parameters on which its risk management is based, and shall conduct these
 reviews on a regular basis.
-5 If it holds its own assets or the collateral and assets of participants with third parties, it shall minimise the associated risks. In particular, it shall hold the collateral
+5 If it holds its own assets or the collateral and assets of participants with third par-
+
+ties, it shall minimise the associated risks. In particular, it shall hold the collateral
 and assets with creditworthy financial intermediaries which, insofar as possible, are
 subject to supervision.
-
 Art. 68
 
 Fulfilment of payment obligations
@@ -2066,12 +2120,10 @@ Voluntary authorisation return
 (Art. 86 FMIA)
 
 1 Systemically important financial market infrastructures shall draw up a plan as to
-
 how their systemically important business processes are to be terminated in an
 orderly way in the event of a voluntary cessation of business. The orderly winddown plan shall take into account the period of time required for the participants to
 sign up to an alternative financial market infrastructure. It must be approved by the
 body responsible for governance, supervision and control.
-
 2 Paragraph 1 also applies if the cessation of a systemically important business
 
 process does not lead to the return of the authorisation.
@@ -2097,9 +2149,9 @@ serve the purpose of providing the financing or collateral required under the
 system's rules.
 
 2 A payment or transfer order may not be revoked either by a participant in the
+
 system or by a third party from the time set out in Article 62 paragraph 4 letter a
 FMIA and Article 66 paragraph 2 letter a of this Ordinance.
-
 Art. 74
 
 Primacy of agreements in the event of insolvency
@@ -2115,6 +2167,7 @@ Financial Market Infrastructure O
 958.11
 
 2 The transfer of receivables and liabilities is understood to mean in particular the
+
 assignment, cancellation, refounding via agreement and the closure of a position and
 subsequent reopening of an equivalent position.
 3 In the event of a transfer of a position, any collateral in the form of securities or
@@ -2149,7 +2202,9 @@ d.
 contracts on swap transactions relating to currencies, precious metals, loans
 and securities, book-entry securities, commodities and their indices.
 
-2 The financial market infrastructure shall ensure that new agreements or
+2 The
+
+financial market infrastructure shall ensure that new agreements or
 amendments to existing agreements which are subject to foreign law or envisage a
 foreign jurisdiction are agreed only if the counterparty recognises a postponement of
 the termination of agreements in accordance with Article 30a BankA.
@@ -2362,7 +2417,7 @@ after the expiry of 18 months: for all other derivatives transactions concluded 
 Art. 86
 
 Transactions not covered
-(Art. 94 para. 4 and Art. 97 para. 2 FMIA)11
+(Art. 94 para. 4 and Art. 97 para. 2 FMIA)13
 
 1 Transactions with counterparties that are subject to the clearing duty for the first
 
@@ -2371,6 +2426,7 @@ not need to be cleared through a central counterparty if they were concluded pri
 subjection to the clearing duty.
 
 2 Derivatives transactions with counterparties which have their registered office or
+
 domicile in Switzerland to which the derivatives trading provisions do not apply do
 not have to be cleared through a central counterparty.
 3 Derivatives transactions in which a covered bond issuer or a legal entity of a cover
@@ -2378,7 +2434,7 @@ not have to be cleared through a central counterparty.
 pool for covered bonds is involved do not have to be cleared via a central
 counterparty if the following prerequisites are met:
 
-11
+13
 
 32
 
@@ -2414,7 +2470,7 @@ linked to the cover pool.
 
 e.
 
-The cover pool's collateral ratio is at least 102%.12
+The cover pool's collateral ratio is at least 102%.14
 
 Art. 87
 
@@ -2438,7 +2494,7 @@ indirect repercussions of fluctuations in interest rates, inflation rates, curre
 c.
 
 are recognised as hedging transactions according to an accounting standard
-that is recognised under Article 1 of the Ordinance of 21 November 201213
+that is recognised under Article 1 of the Ordinance of 21 November 201215
 on Recognised Accounting Standards; or
 
 d.
@@ -2455,8 +2511,8 @@ Thresholds
 
 derivatives transactions of non-financial counterparties:
 
-12
-13
+14
+15
 
 a.
 
@@ -2587,13 +2643,14 @@ traded via a trading venue or an organised trading facility are to be reported b
 counterparty closest to the central counterparty in the transaction chain.
 
 3 The definition of selling counterparty shall be based on conventional industry and
+
 recognised international standards, whereby agreement on another interpretation
 remains reserved.
 4 A counterparty may submit data to a trade repository in Switzerland or abroad
+
 without the approval of, or without informing, its counterparty or an end client, as
 long as this is done in fulfilment of the duties set out in Title 3 FMIA, whereby
 Article 105 paragraph 4 FMIA remains reserved.
-
 Art. 93
 
 Content of reports
@@ -2631,6 +2688,7 @@ business days of the conclusion of the OTC derivatives transaction in question.
 latest within three business days of the transaction being concluded.
 
 3 The deadlines that apply for complex transactions and small counterparties shall be
+
 extended by one business day.
 
 35
@@ -2640,9 +2698,9 @@ extended by one business day.
 Financial Market Infrastructures
 
 4 The counterparties may agree that an OTC derivatives transaction should also be
-
 considered confirmed if one of the counterparties does not raise any objection to a
 unilateral confirmation.
+
 Art. 96
 
 Portfolio reconciliation
@@ -2683,7 +2741,9 @@ Dispute resolution
 (Art. 108 lit. c FMIA)
 
 1 The place of jurisdiction and the applicable law for any disputes must be agreed at
+
 the latest when an OTC derivatives transaction is concluded.
+
 2 Procedures are to be set out in the agreement:
 
 a.
@@ -2788,7 +2848,7 @@ be properly documented and approved by the management body, the executive manage
 
 Financial Market Infrastructures
 
-Art. 10014
+Art. 10016
 
 Duty to exchange collateral
 (Art. 110 FMIA)
@@ -2808,17 +2868,20 @@ A variation margin that is suitable for protecting the transaction partners
 from the ongoing risk of market price changes following execution of the
 transaction.
 
-2 The duty to supply an initial margin applies only to counterparties whose
+2 The
+
+duty to supply an initial margin applies only to counterparties whose
 aggregated month-end average gross position of OTC derivatives not cleared
 through a central counterparty, including derivatives in accordance with Article 107
 paragraph 2 letter b of the FinMIA, is greater than CHF 8 billion at group or
 financial or insurance group level for the months of March, April and May of the
 year; in this regard, intra-group transactions are not counted several times from the
 viewpoint of each group company.
+
 3 The duty under paragraph 2 always applies for the entirety of the subsequent
 
 calendar year.
-Art. 100a15
+Art. 100a17
 
 Exceptions to the duty to exchange collateral
 (Art. 110 FinMIA)
@@ -2841,11 +2904,12 @@ interest in another currency at a predefined time and according to a predefined
 method.
 
 3 If one of the counterparties to a derivatives transaction is a covered bond issuer or
+
 a legal entity of a cover pool for covered bonds, that counterparty may, subject to the
 conditions set out in Article 86 paragraph 3, agree with its counterparty that:
 
-14
-15
+16
+17
 
 38
 
@@ -2864,7 +2928,7 @@ Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 37
 
 Financial Market Infrastructure O
 
-Art. 100b16
+Art. 100b18
 
 958.11
 
@@ -2876,9 +2940,9 @@ Initial margin reduction
 insurance group or a group is determined taking all of the group companies into
 account.
 3 In the case of intra-group transactions, the initial margin may be reduced by no
-more than CHF 10 million.
 
-Art. 10117
+more than CHF 10 million.
+Art. 10119
 
 Timing of initial margin calculation and payment
 (Art. 110 FinMIA)
@@ -2888,21 +2952,20 @@ Timing of initial margin calculation and payment
 the execution of the derivatives transaction. It must be recalculated regularly, but at
 least every ten business days.
 2 If both of the counterparties are in the same time zone, the calculation is to be
-
 based on the previous day's netting set. If the two counterparties are not in the same
 time zone, the calculation is to be based on the netting set transactions that were
 executed on the previous day before 4pm in the earlier of the two time zones.
-
 3 The initial margin is to be paid on the respective calculation day according to
 
 paragraph 1. The customary timeframes apply for settlement.
-Art. 101a18
+Art. 101a20
 
 Timing of variation margin calculation and payment
 (Art. 110 FinMIA)
 
 1 Variation margins are to be recalculated at least every business day.
 2 The basis of the calculation is the valuation of the outstanding transaction in
+
 accordance with Article 109 of the FinMIA. For all other matters, Article 101
 paragraph 2 is applicable by analogy.
 3 Variation margins are to be paid on the respective calculation day according to
@@ -2912,16 +2975,14 @@ paragraph 1. The customary timeframes apply for settlement.
 days after the calculation day if:
 a.
 
-16
-17
 18
+19
+20
 
 A counterparty not obliged to pay an initial margin provided additional
 collateral before the calculation day and the following conditions are met:
 1. the additional collateral was calculated taking account of a 99% onetailed confidence interval for the valuation of the OTC derivatives
 transactions to be secured for the relevant margin period of risk,
-2. the margin period of risk is at least as many days as the number of days
-between the calculation day and the variation margin payment day,
 
 Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
 Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
@@ -2933,9 +2994,14 @@ Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 37
 
 Financial Market Infrastructures
 
+2.
+
+b.
+
+the margin period of risk is at least as many days as the number of days
+between the calculation day and the variation margin payment day,
 whereby the calculation day and payment day also have to be counted;
 or
-b.
 
 The counterparties paid initial margins taking account of a margin period of
 risk spanning at least the following periods:
@@ -2945,19 +3011,23 @@ variation margin payment day, and
 2. the period deemed necessary to replace the OTC derivatives transaction
 concerned or to hedge the resulting risks.
 
-Art. 10219
+Art. 10221
 
 Treatment of initial margins
 (Art. 110 FinMIA)
 
 1 No reciprocal offsetting may apply to initial margins.
 2 Initial margins paid in cash must be held with a central bank or a Swiss bank
+
 independent of the paying counterparty or an independent foreign bank subject to
 appropriate regulation and supervision.
+
 3 Initial margins not paid in cash may be held by the receiving counterparty or by a
+
 third party mandated by the counterparty. The third party may be the paying
 counterparty.
 4 The use of initial margins for other purposes is not permissible. This does not
+
 apply to the reutilisation of initial margins paid in cash by a custodial third party,
 provided it is contractually ensured that the reutilisation does not adversely affect
 the security and its usability.
@@ -2987,8 +3057,7 @@ Calculation of initial margins
 the individual derivatives transactions. Derivatives transactions that form the object
 of a netting agreement concluded between the counterparties («netting set») may be
 pooled.
-
-19
+21
 
 40
 
@@ -3046,14 +3115,14 @@ risk factor cannot be clearly identified in the transaction in question.
 5 Financial
 
 counterparties that use a market risk model approach approved by
-FINMA in accordance with Article 88 CAO20 for calculating positions according to
+FINMA in accordance with Article 88 CAO22 for calculating positions according to
 risk weighting, or that use a market model approved by FINMA in accordance with
-Articles 50a to 50d of the Insurance Oversight Ordinance of 9 November 200521 for
+Articles 50a to 50d of the Insurance Oversight Ordinance of 9 November 200523 for
 calculating solvency as part of the Swiss Solvency Test (SST), may calculate the
 initial margin payment on that basis so long as no internationally harmonised standard model that is recognised throughout the industry has been established. FINMA
 shall regulate the technical criteria that the model approach or the market model
 must meet.
-6 …22
+6 …24
 
 Art. 104
 
@@ -3062,9 +3131,9 @@ Admissible collateral for initial and variation margins
 
 1 The following count as admissible collateral:
 
-20
-21
 22
+23
+24
 
 a.
 
@@ -3079,7 +3148,6 @@ Monetary Fund, the ESM and multilateral development banks;
 c.
 
 high-quality debt securities of companies;
-
 SR 952.03
 SR 961.011
 Repealed by No I of the O of 5 July 2017, with effect from 1 Aug. 2017 (AS 2017 3715).
@@ -3096,7 +3164,7 @@ high-quality mortgage bonds (Pfandbriefe) and other covered debt securities;
 
 e.
 
-shares of a major index in accordance with Article 4 letter b CAO23, including convertible bonds;
+shares of a major index in accordance with Article 4 letter b CAO25, including convertible bonds;
 
 f.
 
@@ -3106,16 +3174,14 @@ g.
 
 money market funds;
 
-h.24 Units in securities funds in accordance with Article 53 of the Federal Act of
-23 June 200625 on Collective Investment Schemes, if:
+h.26 Units in securities funds in accordance with Article 53 of the Federal Act of
+23 June 200627 on Collective Investment Schemes, if:
 1. the units are valued daily, and
 2. the securities funds invest solely in assets in accordance with letters a
 to g or in derivatives that hedge such assets.
 2 Collateral is deemed to be high value if it is highly liquid, has a strong track record
-
 of preserving its value even in a period of stress and can be monetised within an
 appropriate period.
-
 3 Resecuritisation positions are not admissible as collateral.
 4 The collateral must be valued anew each day.
 
@@ -3139,17 +3205,19 @@ b.
 
 The currency of non-cash variation margins provided is different from the
 currencies agreed in the derivatives contract, the netting framework
-agreement or the credit support annex for variation margins.26
+agreement or the credit support annex for variation margins.28
 
 3 Counterparties may ascertain the discounts that apply using their own estimates of
+
 market price and exchange rate volatility if they meet the qualitative and quantitative
 minimum standards in accordance with Annex 5.
+
 4 They shall take measures to:
 
-23
-24
 25
 26
+27
+28
 
 42
 
@@ -3183,7 +3251,7 @@ Cross-border transactions
 
 apply, subject to the exemption envisaged in paragraphs 2, 2bis and 2ter, if the foreign
 counterparty of the Swiss counterparty which has the duty to exchange collateral
-would also be subject to this duty if it had its registered office in Switzerland.27
+would also be subject to this duty if it had its registered office in Switzerland.29
 
 2 No collateral has to be exchanged if the foreign counterparty:
 
@@ -3208,11 +3276,11 @@ not definitely legally enforceable at all times; or
 b.
 
 Agreements on the separation of collateral are not in line with internationally
-recognised standards.28
+recognised standards.30
 
 2ter It can dispense with requiring the foreign counterparty to pay initial margins and
-variation margins if the conditions under paragraph 2bis letter a or b are met and:
 
+variation margins if the conditions under paragraph 2bis letter a or b are met and:
 a.
 
 An independent legal review showed that the acceptance of initial or
@@ -3224,7 +3292,7 @@ b.
 The unsecured transactions concluded and outstanding after the entry into
 force of the duty to call for the payment of initial margins and variation
 margins account for less than 2.5% of all OTC derivatives transactions,
-whereby intra-group transactions are not to be included in the calculation.29
+whereby intra-group transactions are not to be included in the calculation.31
 
 3 The other risk mitigation duties that would require the involvement of the counterparty may be fulfilled unilaterally insofar as this corresponds to recognised international standards.
 
@@ -3238,9 +3306,9 @@ Intra-group transactions
 cle 111 letter c FMIA.
 2 Furthermore, Article 91 applies.
 
-27
-28
 29
+30
+31
 
 Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
 Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
@@ -3340,9 +3408,9 @@ Art. 113
 Documentation
 (Art. 116 FMIA)
 
-1 Financial and non-financial counterparties shall regulate in writing the processes
+1 Financial and non-financial counterparties shall regulate, in writing or in another
 
-with which they ensure fulfilment of the duties with respect to:
+form that that allows for proof by text, the processes with which they ensure fulfilment of the duties with respect to:32
 a.
 
 clearing via a central counterparty (Art. 97 FMIA);
@@ -3363,10 +3431,10 @@ e.
 
 trading via trading venues and organised trading facilities (Art. 112 FMIA).
 
-2 Non-financial counterparties which do not want to trade in derivatives may set
+2 Non-financial counterparties which do not want to trade in derivatives may set out
 
-forth this resolution in writing, in which case they are exempt from the duty set out
-in paragraph 1.
+this resolution in writing or in another form that that allows for proof by text, in
+which case they are exempt from the duty set out in paragraph 1.33
 3 Financial counterparties appointed by other financial or non-financial counterpar-
 
 ties to implement their duties shall regulate the corresponding processes in accordance with paragraph 1 by analogy.
@@ -3376,24 +3444,24 @@ Auditing and notifications
 (Art. 116 and 117 FMIA)
 
 1 In the case of non-financial counterparties, the auditor shall review whether these
+
 counterparties have taken measures, in particular to comply with the derivatives
 trading duties set out in Article 113 paragraph 1 letters a to e.
+
 2 When carrying out its audit, it shall take account of the principles of risk-oriented
 
 review and materiality.
-
-3 The auditor in accordance with Article 727 of the Swiss Code of Obligations30
+3 The auditor in accordance with Article 727 of the Swiss Code of Obligations34
 
 (CO) shall set out the results of its audit in a comprehensive report for the board of
 directors in accordance with Article 728b paragraph 1 CO.
+32
+33
 
-4 The auditor in accordance with Article 727a CO shall inform the responsible body
-
-of the audited company of the results of the audit.
-
-30
-
-SR 220
+Amended by Annex 1 No II 14 of the Financial Institutions Ordinance of 6 Nov. 2019, in
+force since 1 Jan. 2020 (AS 2019 4633).
+Amended by Annex 1 No II 14 of the Financial Institutions Ordinance of 6 Nov. 2019, in
+force since 1 Jan. 2020 (AS 2019 4633).
 
 45
 
@@ -3401,6 +3469,9 @@ SR 220
 
 Financial Market Infrastructures
 
+4 The auditor in accordance with Article 727a CO shall inform the responsible body
+
+of the audited company of the results of the audit.
 5 If the auditor identifies violations of the provisions on derivatives trading, it shall
 
 incorporate these into its report in accordance with paragraphs 3 and 4. It shall set a
@@ -3410,6 +3481,7 @@ deadline for rectification of the reported violations.
 audit period and no derivatives transactions are outstanding at the end of this period,
 the reports required under paragraphs 3 and 4 may be waived.
 7 The auditor shall report the violations to the FDF if the company does not remedy
+
 the violations in accordance with paragraph 5 by the deadline set, or if it repeats
 these violations.
 
@@ -3420,11 +3492,15 @@ Disclosure of Shareholdings
 
 Art. 115
 1 The equity securities of a company having its registered office abroad are deemed
+
 to be mainly listed in Switzerland if the company has to fulfil at least the same
 duties for its listing and maintenance of its listing on a stock exchange in Switzerland as companies having their registered office in Switzerland.
 2 The stock exchange shall publish which equity securities of companies having their
+
 registered office abroad are mainly listed in Switzerland.
+
 3 Companies having their registered office abroad whose equity securities are mainly
+
 listed in Switzerland must publish the current total number of equity securities
 issued and the associated voting rights.
 
@@ -3450,11 +3526,15 @@ whenever such an offer is made by any party.
 
 2 The fee is calculated as a proportion of the value of the transaction:
 
+a.
+34
+
 46
 
-a.
-
 0.05% for amounts up to CHF 250 million;
+SR 220
+
+Financial Market Infrastructure O
 
 b.
 
@@ -3464,11 +3544,10 @@ c.
 
 0.01% for the part in excess of CHF 625 million.
 
-Financial Market Infrastructure O
-
 958.11
 
 3 The fee shall amount to at least CHF 50,000 and a maximum of CHF 250,000. In
+
 special cases, the fee may be reduced or increased by up to 50% depending on the
 scope and complexity of the transaction in question.
 4 If securities listed on the stock exchange are offered for exchange, the total amount
@@ -3477,6 +3556,7 @@ of the offer shall be ascertained on the basis of the volume-weighted average cl
 price over the last 60 trading days prior to submission of the offer, or prior to the
 offer being reported to the Swiss Takeover Board. For illiquid or unlisted securities,
 the fee shall be ascertained on the basis of the auditor's valuation.
+
 5 In special cases, in particular if the target company or a qualified shareholder
 
 causes the Swiss Takeover Board an unusual amount of work, the Swiss Takeover
@@ -3492,7 +3572,6 @@ Fees for other decisions
 
 circumstances relating to takeovers, particularly on whether or not a duty to make an
 offer exists. It may also levy a fee for reviewing requests for information.
-
 2 The fee shall amount to up to CHF 50,000 depending on the scope and complexity
 
 of the case in question.
@@ -3543,6 +3622,7 @@ and inform the remaining shareholders that they may participate in the proceedin
 In this respect, it shall set a timeframe of at least three months, beginning on the day
 of the first announcement.
 2 The announcement shall be published three times in the Swiss Official Gazette of
+
 Commerce. In special cases, the court may arrange for appropriate publication in
 another manner.
 3 If shareholders participate in the proceedings, they shall be independent of the
@@ -3656,9 +3736,9 @@ scope than those referred to in paragraph 1 letters b and c and paragraph 2 lett
 this is compatible with the interests of investors.
 
 4 It is assumed that Article 142 paragraph 1 letter a and Article 143 paragraph 1
+
 FMIA are not violated if the purchase price paid on a separate trading line is a
 maximum of 2% higher than:
-
 a.
 
 the last closing price achieved on the regular trading line; or
@@ -3702,15 +3782,15 @@ consolidated closing accounts.
 
 a.
 
-a securities dealer who was commissioned prior to the start of the buyback
-programme, and the security dealer's decisions are made within the
-parameters originally prescribed by the issuer without the latter having any
-further influence;
+a securities firm that was commissioned prior to the start of the buyback
+programme, and the security firm's decisions are made within the parameters
+originally prescribed by the issuer without the latter having any further
+influence;
 
 b.
 
 a trading unit that is segregated with information barriers, insofar the issuer
-itself is a securities dealer.
+itself is a securities firm.
 
 3 The parameters under paragraph 2 letter a must have been set prior to publication
 
@@ -3767,7 +3847,7 @@ higher than the market price;
 c.
 
 the maximum period during which the securities transactions can be carried
-out and the identity of the securities dealer responsible for carrying them out
+out and the identity of the securities firm responsible for carrying them out
 are published before the start of trading with the securities to be stabilised;
 
 d.
@@ -3805,7 +3885,7 @@ tasks rather than for investment purposes by:
 2. the SNB,
 3. the BIS, and
 4. multilateral development banks in accordance with Article 63
-paragraph 2 letter c CAO31.
+paragraph 2 letter c CAO35.
 
 2 Paragraph 1 may also be declared applicable to securities transactions carried out
 
@@ -3813,7 +3893,7 @@ by the following parties as long as the transactions are carried out in connecti
 public tasks and not for investment purposes, and as long as reciprocal rights are
 granted and an exception does not stand in contradiction to the legislative purpose:
 
-31
+35
 
 a.
 
@@ -3870,32 +3950,32 @@ Title 4
 
 Transitional and Final Provisions
 
-Art. 12932
+Art. 12936
 
 Financial market infrastructures
 
 1 The duties set out in Article 27, Article 28 paragraphs 2 to 4, Article 30 paragraphs
 
-2 and 3, Article 31, Article 40 second sentence, and Articles 41 to 43 must be fulfilled no later than 1 January 2018.33
+2 and 3, Article 31, Article 40 second sentence, and Articles 41 to 43 must be fulfilled no later than 1 January 2018.37
 
 1bis The record-keeping and disclosure duties set out in Article 36 paragraph 2 and
 Article 37 paragraph 1 letter d and paragraph 2 must be fulfilled no later than
 1 October 2018. Facts occurring between 1 January 2018 and 30 September 2018
 that come under these duties are to be recorded and retroactively reported no later
-than 31 December 2018.34
-1ter Foreign branches of Swiss securities dealers and foreign participants on a trading
+than 31 December 2018.38
+1ter Foreign branches of Swiss securities firms and foreign participants on a trading
 
-venue must fulfil their duties under Article 36 paragraph 2 and Article 37 paragraph 1 letter d and paragraph 2 no later than 1 January 2019.35
+venue must fulfil their duties under Article 36 paragraph 2 and Article 37 paragraph 1 letter d and paragraph 2 no later than 1 January 2019.39
 2 The exemption from the reporting duty set out in Article 37 paragraph 4 may be
 
 claimed up to 31 December 2017 without an agreement in accordance with Article
 32 paragraph 3 FMIA or an exchange of information between FINMA and the
 competent foreign supervisory authority.
 
-32
-33
-34
-35
+36
+37
+38
+39
 
 52
 
@@ -3929,7 +4009,7 @@ the person obliged to report is a small financial counterparty or a nonfinancial
 c.
 
 by 1 January 2024: for derivatives transactions outstanding at this point in
-all other cases.36
+all other cases.40
 
 2 The deadlines set out in paragraph 1 shall be extended by six months in each case
 
@@ -3962,15 +4042,14 @@ point.
 cle 109 FMIA shall apply to outstanding derivatives transactions 12 months after the
 entry into force of this Ordinance.
 3 The duty to exchange collateral in accordance with Article 110 of the FinMIA
-
 applies only to derivatives transactions concluded after the duties under paragraphs 4
-and 5bis have entered into force.37
+and 5bis have entered into force.41
 4 The duty to exchange variation margins shall apply:
 
 a.
 
-36
-37
+40
+41
 
 from 1 September 2016: for counterparties whose aggregated month-end average gross position of non-centrally-cleared OTC derivatives at group or financial or insurance group level for the months of March, April and May
 2016 is greater than CHF 3,000 billion;
@@ -4010,14 +4089,13 @@ d.
 is greater than CHF 750 billion for each of the months of March, April and
 May 2019: from 1 September 2019;
 
-e.
-
-Is greater than CHF 8 billion for each of the months of March, April and
-May 2020: from 1 September 2020.38
-
+dbis.42 is greater than CHF 50 billion for each of the months of March, April and
+May 2020: from 1 September 2020.
+e.43 is greater than CHF 8 billion for each of the months of March, April and
+May 2020: from 1 September 2021.44
 5bis The duty to exchange collateral applies from 4 January 2020 for non-centrally
 cleared OTC derivatives transactions that are options on individual equities, index
-options or similar equity derivatives such as derivatives on baskets of equities.39
+options or similar equity derivatives such as derivatives on baskets of equities.45
 6 FINMA may extend the timeframes set out in this Article in order to take account
 
 of recognised international standards and foreign legal developments.
@@ -4027,28 +4105,31 @@ Auditing
 
 The duty to have an audit performed by the auditors in accordance with Article 114
 shall apply 12 months following the entry into force of this Ordinance.
-Art. 13340
+Art. 13346
 
 Occupational pension schemes and investment foundations
 
 1 For occupational pension schemes and investment foundations in accordance with
 
-Articles 48 to 60a of the Federal Act of 25 June 198241 on Occupational Old Age,
+Articles 48 to 60a of the Federal Act of 25 June 198247 on Occupational Old Age,
 Survivors' and Invalidity Pension Provision, the clearing duty set out in Article 97 of
 the FinMIA shall not apply up to 30 September 2020 for derivatives transactions that
 these institutions enter into with a view to reducing risk in accordance with
-Article 87.42
-2 The Federal Department of Home Affairs may extend the timeframe set out in this
-paragraph 1 in order to take account of recognised international standards and foreign legal developments.
-
-38
-39
-40
-41
+Article 87.48
 42
+43
+44
+45
+46
+47
+48
 
 54
 
+Inserted by Annex 1 No II 14 of the Financial Institutions Ordinance of 6 Nov. 2019, in
+force since 1 Jan. 2020 (AS 2019 4633).
+Amended by Annex 1 No II 14 of the Financial Institutions Ordinance of 6 Nov. 2019, in
+force since 1 Jan. 2020 (AS 2019 4633).
 Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
 Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
 Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
@@ -4058,9 +4139,12 @@ Amended by No I of the FDFA O of 28 June 2019, in force since 31 Aug. 2019
 
 Financial Market Infrastructure O
 
-Art. 134
-
 958.11
+
+2 The Federal Department of Home Affairs may extend the timeframe set out in this
+
+paragraph 1 in order to take account of recognised international standards and foreign legal developments.
+Art. 134
 
 Amendment of other legislative instruments
 
@@ -4082,9 +4166,9 @@ Annex 1
 
 Amendment of other legislative instruments
 The legislative instruments below are amended as follows:
-…43
+…49
 
-43
+49
 
 56
 
@@ -4092,16 +4176,9 @@ The amendments may be consulted under AS 2015 5413.
 
 57
 
-Field «level of reporting» exhibits the value T
-Field «level of reporting» exhibits the value P
-
-Code for identifying nonreporting counterparty
-
-2 ID of non-reporting
-counterparty
-
-44
-45
+50
+51
+52
 
 Code for identifying the
 reporting counterparty
@@ -4120,18 +4197,6 @@ Contracting parties
 
 Permitted values
 
-M M O
-
-Legal Entity Identifier (LEI) consisting of
-20 characters, validity may already have
-lapsed
-If LEI is not available: Business Identifier
-Code (BIC) in accordance with ISO
-9362:2014 consisting of 11 characters
-If neither LEI nor BIC is available:
-internal code consisting of a maximum of
-50 characters
-
 M M M ID of reporting counterparty
 
 T
@@ -4145,6 +4210,15 @@ U: Under reservation
 O: Optional
 N: Not applicable
 
+Code for identifying the reporting
+counterparty
+
+Additional explanations
+
+Corrected by Annex 1 No II 14 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+Field «level of reporting» exhibits the value T
+Field «level of reporting» exhibits the value P
+
 1 ID of reporting counterparty
 
 Contracting parties
@@ -4152,35 +4226,18 @@ Contracting parties
 Field
 
 Legend for column «Validation for T / P / V»:
-T: Reporting of an individual transaction44
-P: Reporting of a position45
+T: Reporting of an individual transaction51
+P: Reporting of a position52
 V: Reporting of a valuation
 
 Data to be reported to trade repositories
 
 Financial Market Infrastructure O
 
-Code for identifying the reporting
-counterparty
-
-Additional explanations
-
-Annex 2
+Annex 250
 (Art. 93)
 
 958.11
-
-58
-
-46
-47
-48
-49
-
-SR 952.0
-SR 954.1
-SR 961.01
-SR 951.31
 
 Type of business activities of
 reporting counterparty
@@ -4188,28 +4245,10 @@ reporting counterparty
 5 Corporate sector of
 reporting counterparty
 
-M M N
+58
 
-For financial counterparties:
-– A = Banks in accordance with Article
-1 paragraph 1 of the Banking Act of
-8 November 193446
-– B = Securities dealers in accordance
-with Article 2 letter d of the Stock
-Exchange Act of 24 March 199547
-– C = Insurance and reinsurance
-companies in accordance with Article
-2 paragraph 1 letter a of the Insurance
-Oversight Act of 17 December 200448
-– D = Group parent companies of a
-financial or insurance group or of a
-financial or insurance conglomerate
-– E = Fund managers and portfolio
-managers of collective investment
-schemes in accordance with Article
-13 paragraph 2 letters a and f of the
-Collective Investment Schemes Act of
-23 June 200649
+SR 952.0
+SR 954.1
 
 Text consisting of a maximum of 500
 characters
@@ -4219,24 +4258,57 @@ office, consisting of a full
 address, city and country of the
 reporting counterparty
 
-Permitted values
-
 4 Registered office of
 reporting counterparty
 
-V
+53
+54
 
 Text consisting of a maximum of 100
 characters
 
-P
+M M N
+
+For financial counterparties:
+– A = Banks in accordance with Article
+1 paragraph 1 of the Banking Act of
+8 November 193453
+– B = Securities firms in accordance
+with Article 41 of the Financial
+Institutions Act of 15 June 201854
+(FinIA)
+– C = Insurance and reinsurance
+companies in accordance with Article
+
+Legal Entity Identifier (LEI) consisting of
+20 characters, validity may already have
+lapsed
+If LEI is not available: Business Identifier
+Code (BIC) in accordance with ISO
+9362:2014 consisting of 11 characters
+If neither LEI nor BIC is available:
+internal code consisting of a maximum of
+50 characters
 
 Company or name of reporting M M N
 counterparty
 
-T
+Permitted values
 
 3 Name of reporting
+counterparty
+
+V
+
+M M O
+
+P
+
+Code for identifying nonreporting counterparty
+
+T
+
+2 ID of non-reporting
 counterparty
 
 Validation for
@@ -4253,10 +4325,12 @@ Additional explanations
 
 59
 
-50
+55
+56
 
 Field
 
+SR 961.01
 SR 831.40
 
 Data to be reported
@@ -4271,13 +4345,22 @@ V
 
 Validation for
 
+2 paragraph 1 letter a of the Insurance
+Oversight Act of 17 December 200455
+– D = Group parent companies of a
+financial or insurance group or of a
+financial or insurance conglomerate
+– E = Managers of collective assets und
+fund management companies in
+accordance with Articles 24 and 32
+FinIA
 – F = Collective investment schemes in
 accordance with the Collective
 Investment Schemes Act
 – G = Occupational pension schemes
 and investment foundations in
 accordance with Article 48 et seq. of
-the Federal Act of 25 June 198250 on
+the Federal Act of 25 June 198256 on
 Occupational Old Age, Survivors' and
 Invalidity Pension Provision
 Non-financial counterparties:
@@ -4292,12 +4375,6 @@ household appliances, etc.)
 – L = Healthcare
 – M = Consumer service (travel, media,
 etc.)
-– N = Telecommunications
-– O = Utilities (electricity, water, etc.)
-– P = Technology (software and
-hardware)
-For central counterparties:
-– Q = Central counterparty
 
 Permitted values
 
@@ -4323,7 +4400,16 @@ counterparty
 
 60
 
-9 Clearing threshold
+8 ID of clearing member of Code for identifying the
+reporting counterparty
+clearing member of the
+reporting counterparty
+
+Data to be reported
+
+Field
+
+Financial Market Infrastructures
 
 P
 
@@ -4342,6 +4428,13 @@ NM = Non-financial counterparty under
 Article 93 paragraph 3 FMIA
 Q = Central counterparty
 
+– N = Telecommunications
+– O = Utilities (electricity, water, etc.)
+– P = Technology (software and
+hardware)
+For central counterparties:
+– Q = Central counterparty
+
 Permitted values
 
 U
@@ -4351,17 +4444,6 @@ U
 N
 
 Additional explanations
-
-958.11
-
-Y = The reporting counterparty has
-exceeded the threshold in accordance
-with Article 100 FMIA at the time of
-reporting.
-N = The reporting counterparty has not
-exceeded the threshold in accordance
-with Article 100 FMIA at the time of
-reporting.
 
 Legal Entity Identifier (LEI) consisting of Must be indicated if the reporting
 20 characters, validity may already have counterparty is not a clearing member
@@ -4380,6 +4462,28 @@ T
 
 Validation for
 
+958.11
+
+61
+
+Details of the product code of
+the contract
+
+11 ID of product
+
+M M N
+
+Taxonomy of the product code M M N
+of the contract
+
+V
+
+10 Product taxonomy
+
+Section 2a — Contract type
+
+P
+
 Indication as to whether the
 M M N
 reporting counterparty exceeds
@@ -4387,59 +4491,19 @@ the clearing threshold at the
 time of reporting in accordance
 with Articles 98 or 99 FMIA
 
-8 ID of clearing member of Code for identifying the
-reporting counterparty
-clearing member of the
-reporting counterparty
-
-Data to be reported
-
-Field
-
-Financial Market Infrastructures
-
-61
-
-Indication of type of underlying M M N
-
-M M N
-
-12 Asset category
-
-V
-
-Details of the product code of
-the contract
-
-P
-
-11 ID of product
-
 T
+
+9 Clearing threshold
 
 Validation for
 
-Taxonomy of the product code M M N
-of the contract
-
 Data to be reported
-
-10 Product taxonomy
-
-Section 2a — Contract type
 
 Field
 
 Financial Market Infrastructure O
 
 Additional explanations
-
-CO = Commodity / energy
-CR = Credit
-CU = Currency
-EQ = Equity security
-IR = Interest rate
-OT = Other derivative
 
 Valid code as per taxonomy used
 
@@ -4463,25 +4527,38 @@ C = Classification of Financial
 Instruments (CFI) in accordance with ISO
 10962:2015
 
+Y = The reporting counterparty has
+exceeded the threshold in accordance
+with Article 100 FMIA at the time of
+reporting.
+N = The reporting counterparty has not
+exceeded the threshold in accordance
+with Article 100 FMIA at the time of
+reporting.
+
 Permitted values
 
 958.11
 
+62
+
 Details of type of contract
 
-Taxonomy of the underlying
-instrument of the contract
+M M N
 
-Details of the underlying code
-of the contract
+V
 
 13 Type of contract
 
-14 Underlying taxonomy
+P
 
-15 ID of underlying
+Indication of type of underlying M M N
 
-62
+T
+
+12 Asset category
+
+Validation for
 
 Data to be reported
 
@@ -4489,23 +4566,60 @@ Field
 
 Financial Market Infrastructures
 
+CD = Contract for difference (CFD)
+FR = Forward rate agreement
+FU = Future
+FW = Forward
+OP = Option
+SW = Swap
+SB = Spreadbet
+EX = Exotic product
+
+CO = Commodity / energy
+CR = Credit
+CU = Currency
+EQ = Equity security
+IR = Interest rate
+OT = Other derivative
+
+Permitted values
+
+Additional explanations
+
+958.11
+
+Taxonomy of the underlying
+instrument of the contract
+
+Details of the underlying code
+of the contract
+
+14 Underlying taxonomy
+
+15 ID of underlying
+
 P
 
 V
 
-M M N
+B = Buyer
+S = Seller
 
 M M N
+Indication whether the
+reporting counterparty is acting
+as buyer or seller
 
-M M N
+Valid code as per taxonomy used
 
-T
+17 Side of reporting counterparty
 
-Validation for
+63
 
 Additional explanations
 
-Valid code as per taxonomy used
+To be determined in accordance with
+recognised international standards
 
 ISIN in accordance with ISO 6166:2013 The order of the permitted values
 If ISIN is not available: Country code in corresponds to the expected value
@@ -4523,34 +4637,60 @@ or in the case of indices for which no
 ISIN is available: full name of index
 In all other cases: the value «NA»
 
-CD = Contract for difference (CFD)
-FR = Forward rate agreement
-FU = Future
-FW = Forward
-OP = Option
-SW = Swap
-SB = Spreadbet
-EX = Exotic product
-
 Permitted values
 
-958.11
+A unique trade ID provided by M M M Text with a maximum of 52 characters
+the reporting counterparty at
+the request of the other
+counterparty
+
+M M N
+
+M M N
+
+T
+
+Validation for
+
+16 Trade ID
+
+Section 2b — Transaction details
 
 Data to be reported
 
-Permitted values
+Field
+
+Financial Market Infrastructure O
+
+958.11
 
 The currency in which the price U
 is expressed, if applicable
 
+Current reference value of the
+contract
+
+In the case of swap transactions O
+and currency forward
+transactions, the current second
+reference value of the contract
+
 21 Currency of price
 
-63
+22 Nominal value 1
+
+23 Nominal value 2
+
+64
 
 The manner in which the price M O
 is expressed
 
 20 Price quotation
+
+O
+
+M U
 
 O
 
@@ -4568,17 +4708,32 @@ N
 
 N
 
+N
+
+N
+
 18 Compression (numerical Indication whether the contract M O
 reduction of outstanding results from such a
 contracts)
 compression exercise
 
-To be determined in accordance with
-recognised international standards
+T
+
+Validation for
+V
+
+Data to be reported
+P
+
+Field
+
+Financial Market Infrastructures
 
 Additional explanations
 
-958.11
+Decimal value
+
+Decimal value
 
 In the cases of prices given as absolute
 values, the currency of the price in
@@ -4593,87 +4748,46 @@ percentage value.
 
 Decimal value
 
+Must be indicated if the field «amount»
+exhibits the value 1
+
 Y = The amount reported is the remaining In the case of positions that remain as a
 transaction or position amount following result of netting transactions, this field
-remains empty.
 compression.
+remains empty.
 N = The reported transaction or position
 does not result from compression.
 
-B = Buyer
-S = Seller
+Permitted values
 
-M M N
-Indication whether the
-reporting counterparty is acting
-as buyer or seller
-
-V
-
-17 Side of reporting counterparty
-
-P
-
-A unique trade ID provided by M M M Text with a maximum of 52 characters
-the reporting counterparty at
-the request of the other
-counterparty
-
-T
-
-Validation for
-
-16 Trade ID
-
-Section 2b — Transaction details
-
-Field
-
-Financial Market Infrastructure O
-
-In the case of swap transactions O
-and currency forward
-transactions, the current second
-reference value of the contract
-
-Currency of nominal value
+958.11
 
 Currency of nominal value. In U
 the case of interest rate
 derivative contracts, this is the
 nominal currency of Leg 2.
 
-23 Nominal value 2
-
-24 Currency of denomination 1
-
 25 Currency of denomination 2
 
-64
+65
 
-27 Price multiplier
+Indication whether the contract M M N
+is settled in physical form or in
+cash
 
-N
-
-N
-
-U
-
-U
-
-U
-
-N
-
-N
+29 Type of delivery
 
 M M N
 
-O
+Number of reported contracts
 
-M U
+N
 
-V
+28 Amount
+
+U
+
+N
 
 The number of units of the
 M M N
@@ -4682,13 +4796,22 @@ contained in a trading lot, e.g.
 the number of derivatives
 represented by one exchangetraded contract
 
+U
+
+U
+
+M M N
+
+V
+
+27 Price multiplier
+
 26 Currency to be delivered Currency to be delivered, if
 applicable
 
-Current reference value of the
-contract
+Currency of nominal value
 
-22 Nominal value 1
+24 Currency of denomination 1
 
 T
 
@@ -4700,7 +4823,13 @@ Data to be reported
 
 Field
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
+
+C = Cash settlement
+P = Physical settlement
+O = Optional for the counterparty
+
+Decimal value
 
 Decimal value
 
@@ -4715,12 +4844,12 @@ international standard
 Currency in accordance with ISO
 4217:2008 or other recognised
 international standard
-
-Decimal value
-
-Decimal value
 
 Permitted values
+
+The value «0» is permissible only if the
+field «Type of report» exhibits the value
+«C».
 
 Must be indicated if the contract is settled
 in cash
@@ -4738,15 +4867,9 @@ In the case of interest rate derivative
 contracts, this is the nominal currency of
 Leg 1.
 
-Must be indicated if the field «amount»
-exhibits the value 1
-
 Additional explanations
 
 958.11
-
-Date on which the contract was M M N
-concluded
 
 Date when obligations under
 the contract come into effect
@@ -4762,39 +4885,47 @@ contract terminates
 Last date for settlement of
 underlyings
 
-30 Conclusion date
-
-31 Effective date
-
 32 Maturity date
 
 33 Termination date
 
 34 Date of settlement
+O
+O
 
-65
+35 Market value of contract Valuation of contract at mark to O
+market or mark to model prices
 
-Indication whether the contract M M N
-is settled in physical form or in
-cash
+Currency in which the mark to O
+market or mark to model price
+valuation was effected
 
-29 Type of delivery
+66
 
-V
+36 Currency in which the
+current mark to market
+value of the contract is
+expressed
 
 O
 
 O
-
-N
-
-N
 
 Data format in accordance with ISO
 8601:2004
 
 Data format in accordance with ISO
 8601:2004
+
+M Currency in accordance with ISO
+4217:2008 or other recognised
+international standard
+
+M Decimal value
+
+N
+
+N
 
 Data format in accordance with ISO
 8601:2004
@@ -4808,13 +4939,15 @@ Data format in accordance with ISO
 
 U
 
-The value «0» is permissible only if the
-field «Type of report» exhibits the value
-«C».
-
 Additional explanations
 
 958.11
+
+Must be provided in the case of a
+valuation report
+
+Must be provided in the case of a
+valuation report
 
 This field should be used in the event of
 early expiry (report via «Type of report»
@@ -4830,27 +4963,24 @@ If the information is not expressed in
 UTC, this should be indicated to the trade
 repository
 
-C = Cash settlement
-P = Physical settlement
-O = Optional for the counterparty
-
-Decimal value
-
 Permitted values
 
 N
 
 M O
 
-M M N
+V
+
+31 Effective date
 
 P
 
-Number of reported contracts
+Date on which the contract was M M N
+concluded
 
 T
 
-28 Amount
+30 Conclusion date
 
 Validation for
 
@@ -4858,7 +4988,7 @@ Data to be reported
 
 Field
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
 O
 
@@ -4876,7 +5006,7 @@ prices
 
 39 Type of valuation
 
-66
+67
 
 O
 
@@ -4886,26 +5016,15 @@ Date of last valuation at mark
 to market or mark to model
 prices
 
+O
+
+O
+
+P
+
 37 Date of valuation
 
-O
-
-O
-
-Currency in which the mark to O
-market or mark to model price
-valuation was effected
-
-36 Currency in which the
-current mark to market
-value of the contract is
-expressed
-O
-
-O
-
-35 Market value of contract Valuation of contract at mark to O
-market or mark to model prices
+T
 
 Permitted values
 
@@ -4918,23 +5037,15 @@ M Time format in accordance with ISO
 M Data format in accordance with ISO
 8601:2004
 
-M Currency in accordance with ISO
-4217:2008 or other recognised
-international standard
-
-M Decimal value
-
 V
 
 Validation for
-P
 
 Data to be reported
-T
 
 Field
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
 
 Must be provided in the case of a
 valuation report
@@ -4951,25 +5062,20 @@ repository
 Must be provided in the case of a
 valuation report
 
-Must be provided in the case of a
-valuation report
-
-Must be provided in the case of a
-valuation report
-
 Additional explanations
 
 958.11
 
-67
+68
 
-41 Types of collateralisation If collateralisation was
 U
+41 Types of collateralisation If collateralisation was
 effected, it must be indicated
 whether this took place on the
 basis of a collateralisation
 annex to a framework
 agreement or pledge agreement
+
 U
 
 P
@@ -4992,7 +5098,7 @@ Data to be reported
 
 Field
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
 CSA = Collateralisation annex to a
 framework agreement («Credit Support
@@ -5046,7 +5152,7 @@ reported trade, if applicable
 43 Version of framework
 agreement
 
-68
+69
 
 N
 
@@ -5116,7 +5222,7 @@ Data to be reported
 
 Field
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
 
 Must be provided in the case of a
 centrally cleared transaction
@@ -5180,9 +5286,7 @@ if applicable
 
 53 Interest practice leg 2
 
-69
-
-U
+70
 
 Details of the fixed interest rate U
 that applies to leg 1 or details
@@ -5195,26 +5299,28 @@ rate, if applicable
 
 U
 
-U
-
-U
-
-U
-
-U
-
 Indication of the type of
 interest rate of leg 2
-
-U
-
-P
 
 49 Interest type leg 2
 
 U
 
 T
+
+U
+
+U
+
+U
+
+U
+
+U
+
+U
+
+P
 
 N
 
@@ -5243,7 +5349,7 @@ Section 2d — Interest rates
 
 Field
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
 Must be provided for interest rate swaps
 
@@ -5291,7 +5397,7 @@ Permitted values
 
 958.11
 
-70
+71
 
 58 Forward exchange rate
 
@@ -5353,7 +5459,7 @@ T
 
 Field
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
 
 Decimal value
 
@@ -5422,7 +5528,7 @@ provided in field 60
 
 61 Commodity details
 
-71
+72
 
 Type of commodities
 underlying the contract
@@ -5465,7 +5571,7 @@ Data to be reported
 
 Field
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
 Additional explanations
 
@@ -5501,11 +5607,13 @@ Permitted values
 
 958.11
 
-72
+73
 
 U
 
 U
+
+N
 
 N
 
@@ -5523,24 +5631,26 @@ Identification of last delivery
 profile according to the
 delivery periods per day
 
-N
+U
 
 64 Load type
 
 U
 
-U
+Energy Identification Code (EIC)
+consisting of 16 characters
 
 Indication of the border(s) or
 border crossing(s) of a
 transport contract
 
+N
+
 Additional explanations
 
 63 Interconnection point
 
-Energy Identification Code (EIC)
-consisting of 16 characters
+U
 
 CO = Coal
 EL = Electricity
@@ -5559,10 +5669,6 @@ details» line exhibits the value «NG» or
 «EL»
 
 U
-
-U
-
-N
 
 V
 
@@ -5588,7 +5694,7 @@ Energy
 
 Field
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
 
 Delivery start date and time
 
@@ -5610,13 +5716,13 @@ time
 
 68 Quantity unit
 
-73
+74
 
 Data to be reported
 
 Field
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
 U
 
@@ -5702,7 +5808,7 @@ amount
 72 Strike price (cap/floor
 rate)
 
-74
+75
 
 73 Seniority
 
@@ -5762,7 +5868,7 @@ Data to be reported
 
 Field
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
 
 SR = Senior/not subordinate
 SB = Subordinate
@@ -5815,7 +5921,7 @@ past credit events
 
 77 Index factor
 
-75
+76
 
 78 Report type
 
@@ -5907,9 +6013,9 @@ Data to be reported
 
 Field
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
-76
+77
 
 Field
 
@@ -5919,7 +6025,7 @@ transaction or a position
 
 Data to be reported
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
 
 T
 
@@ -5972,13 +6078,13 @@ Additional explanations
 
 958.11
 
-77
+78
 
 Field
 
 Data to be reported
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
 T
 
@@ -6031,7 +6137,7 @@ Permitted values
 
 958.11
 
-78
+79
 
 79 Report level
 
@@ -6039,7 +6145,7 @@ Field
 
 Data to be reported
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
 
 P
 
@@ -6078,7 +6184,7 @@ Additional explanations
 
 958.11
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
 Annex 3
 (Art. 103 para. 4)
@@ -6115,19 +6221,19 @@ The gross replacement value of a netting set is the sum of the market values
 of all transactions in accordance with Article 109 FMIA and Article 99
 FMIO with positive values in the netting set.
 
-79
+80
 
 958.11
 
-Financial Market Infrastructures
+Financial Market Infrastructure O
 
-Annex 451
+Annex 457
 (Art. 105 para. 1)
 
 Discounts (haircuts) on collateral
 Rating class as per
 Annexes 2 to 4
-CA52O
+CA58O
 
 Term to
 maturity
@@ -6193,7 +6299,7 @@ average)
 
 6
 
-≥ 5 year
+> 5 year
 
 6
 
@@ -6212,7 +6318,7 @@ short-dated debt
 securities
 and ≤ 5
 years
-≥ 5 years
+> 5 years
 3 or 4, or 2 or 3 ≤ 1 Jahr
 for short-dated
 debt securities > 1 year
@@ -6227,17 +6333,17 @@ n.a.
 
 Securities that would be classified in rating classes 6 or 7 in accordance with Annex 2 CAO are generally not recognised as collateral.
 
-51
-52
-
-80
+57
+58
 
 Amended by No II of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
 SR 952.03
 
+81
+
 958.11
 
-Financial Market Infrastructure O
+Financial Market Infrastructures
 
 Annex 5
 (Art. 105 para. 3)
@@ -6302,11 +6408,12 @@ The survey period for determining the haircut must amount to at least one
 year. Where individual daily observations with different weightings are taken into account, the weighted average observation period must be at least a
 year (i.e. the weighted average time lag for the individual figures may not be
 less than a year).
-81
+
+82
+
+Financial Market Infrastructure O
 
 958.11
-
-Financial Market Infrastructures
 
 1.5.6
 
@@ -6358,6 +6465,12 @@ sources; and
 
 2.4.5
 
-the accuracy and appropriateness of the volatility assumptions
+the accuracy and appropriateness of the volatility assumptions.
 
-82
+83
+
+958.11
+
+84
+
+Financial Market Infrastructures
