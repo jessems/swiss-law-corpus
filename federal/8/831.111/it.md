@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF)"
 short: "OAF"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20190101-it-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20200101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.111
 
 (OAF)1
-del 26 maggio 1961 (Stato 1° gennaio 2019)
+del 26 maggio 1961 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -284,12 +284,12 @@ Aliquota di contribuzione per l’AVS/AI
 1I
 
 contributi degli assicurati che esercitano un’attività lucrativa ammontano al
-9,8 per cento del reddito determinante. Gli assicurati devono versare almeno il
-contributo minimo di 922 franchi annui.
+10,1 per cento del reddito determinante. Gli assicurati devono versare almeno il
+contributo minimo di 950 franchi annui.
 
 2 Gli assicurati che non esercitano un’attività lucrativa pagano un contributo, com-
 
-preso tra 922 e 23 050 franchi annui, sulla base della loro sostanza e del reddito
+preso tra 950 e 23 750 franchi annui, sulla base della loro sostanza e del reddito
 conseguito in forma di rendita. Il contributo è calcolato come segue:
 Sostanza o reddito annuo conseguito in forma
 di rendita moltiplicato per 20
@@ -308,14 +308,14 @@ Franchi
 
 Franchi
 
-922
-980
-3 332
-23 050
+950
+1 010
+3 434
+23 750
 
 –
-98
-147
+101
+151,50
 –
 
 meno di
@@ -325,7 +325,7 @@ Art. 1429
 550 000
 550 000
 1 750 000
-8 400 000 e oltre
+8 450 000 e oltre
 
 Base di calcolo dei contributi, anno contributivo
 
@@ -355,7 +355,7 @@ Durante l’anno contributivo gli assicurati possono versare periodicamente acco
 31
 
 Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I
-dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3531).
+dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3757).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 1359).
 RS 831.101
