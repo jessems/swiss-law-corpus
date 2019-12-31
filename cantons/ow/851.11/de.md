@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/66033/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/66035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zum
 Krankenversicherungsgesetz
-vom 28. Januar 1999 (Stand 1. Januar 2018)
+vom 28. Januar 1999 (Stand 1. Januar 2020)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 7 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19991),
 beschliesst:
@@ -135,16 +135,16 @@ Festlegung *
 1
 
 Die kantonalen Richtprämien für Erwachsene und junge Erwachsene
-entsprechen 90 Prozent der vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). *
+entsprechen 85 Prozent der vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). *
 2
 
 Die kantonalen Richtprämien für Kinder, welche am 1. Januar des Anspruchsjahres 18 Jahre und jünger sind, entsprechen den vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). *
 3
 
-Bei Personen, welche Ergänzungsleistungen zur AHV/IV beziehen oder
-Empfänger von Unterstützungsleistungen der Gemeinden sind, gelten die
-vom Eidgenössischen Departement des Innern festgelegten kantonalen
-Durchschnittsprämien (inkl. Unfalldeckung) als kantonale Richtprämien. *
+Die Richtprämien bei Personen, welche Ergänzungsleistungen zur
+AHV/IV beziehen oder Empfänger von Unterstützungsleistungen der
+Gemeinden sind, richten sich nach den entsprechenden Bestimmungen
+des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG). *
 
 3
 
@@ -206,18 +206,18 @@ GDB 641.4
 
 Personen, welche Anspruch auf eine Prämienverbilligung für Kinder haben und über ein anrechenbares Einkommen von weniger als
 Fr. 50 000.– verfügen, erhalten mindestens eine Prämienverbilligung von
-50 Prozent der kantonalen Richtprämie (Mindestanspruch) pro Kind. *
+80 Prozent der kantonalen Richtprämie (Mindestanspruch) pro Kind. *
 5
 
 Personen, welche Anspruch auf eine Prämienverbilligung für Kinder haben und über ein anrechenbares Einkommen von weniger als
 Fr. 50 000.– verfügen, erhalten ab dem vierten Kind die maximale Prämienverbilligung für diese Kinderprämien. *
 6
 
-Die Berechnung der Prämienverbilligung erfolgt aufgrund der letzten definitiven und rechtskräftigen Steuerveranlagung (Bemessungsperiode),
-die zum Zeitpunkt der Verfügung über die Prämienverbilligung im Kanton
-bekannt ist. Für Neuzuzüger, neu in die Steuerpflicht Eintretende und neu
-gemeinsam oder separat besteuerte Personen soll im ersten Anspruchsjahr auf die Deklaration für die erste Steuerperiode abgestellt werden. Nötigenfalls kann die Prämienverbilligung auch ermessensweise festgelegt
-werden, dabei sind insbesondere Einkommen, Vermögen und Lebensaufwand zu berücksichtigen. *
+Grundlage für die Berechnung (Bemessungsperiode) der Prämienverbilligung ist die vorletzte Steuerperiode im Sinne der kantonalen Steuergesetzgebung. Für Neuzuzüger und neu gemeinsam oder separat besteuerte Personen soll im ersten Anspruchsjahr auf die erste Steuerperiode abgestellt werden. Nötigenfalls kann die Prämienverbilligung auch ermessensweise festgelegt werden, dabei sind insbesondere Einkommen, Vermögen und Lebensaufwand zu berücksichtigen. *
+6a
+
+Neu in die Steuerpflicht Eintretende erhalten im ersten Anspruchsjahr
+die kantonale Richtprämie für Kinder. Im Folgejahr wird auf die erste Steuerveranlagung abgestellt. *
 7
 
 Das Anspruchsjahr entspricht dem Jahr, für welches die Krankenkassenprämien geschuldet sind. *
@@ -233,8 +233,7 @@ das Total der Einkünfte (Art. 18 bis 20, Art. 21, Art. 22 Abs. 1, Art.
 22a, Art. 23, Art. 24 (ohne Kapitalleistungen aus Vorsorge gemäss
 Art. 40 StG), Art. 25, Art. 29 bis 34 und Art. 35 Abs. 1 Bst. d (ohne
 Einkäufe) und f StG);
-b.
-unter Abzug der Berufsauslagen bei unselbstständiger Erwerbstätigkeit (Art. 28 StG);
+b. * unter Abzug der Berufsauslagen bei unselbstständiger Erwerbstätigkeit (Art. 28 und Art. 35 Abs. 1 Bst. o StG);
 c.
 unter Abzug der Unterhaltsbeiträge und dauernden Lasten (Art. 35
 Abs. 1 Bst. b und c StG);
@@ -249,16 +248,16 @@ Bst. l StG);
 g.
 unter Abzug eines Betrags von Fr. 7 000.– für verheiratete Paare,
 die in ungetrennter Ehe leben;
-h.
-unter Abzug eines Betrags von Fr. 7 000.– pro Kind für Personen,
-welche Anspruch auf eine Prämienverbilligung für Kinder haben;
 5
 
 851.11
+h.
 i.
 j.
 k.
 
+unter Abzug eines Betrags von Fr. 7 000.– pro Kind für Personen,
+welche Anspruch auf eine Prämienverbilligung für Kinder haben;
 unter Aufrechnung von 10 Prozent des steuerbaren Vermögens (Art.
 43 bis 54 StG);
 unter Aufrechnung eines allfälligen Liegenschaftsverlusts (Art. 23
@@ -289,23 +288,22 @@ Personen, die durch Naturereignisse, Todesfall, Unfall, Krankheit oder
 Arbeitslosigkeit in ihrer Zahlungsfähigkeit stark beeinträchtigt sind, können beantragen, dass ihnen eine Prämienverbilligung nach der wirtschaftlichen Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird. *
 5
 
-Entsprechen die Steuerfaktoren der Bemessungsperiode offensichtlich
-nicht den wirtschaftlichen Verhältnissen im Anspruchsjahr, kann die zuständige kantonale Stelle die Prämienverbilligung von Amtes wegen oder
-auf Antrag ermessensweise festlegen. Dabei sind insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand zu berücksichtigen. *
+Hat sich das anrechenbare Einkommen im Jahr nach der vorletzten
+Steuerperiode um 25 Prozent verringert, wird dies nur berücksichtigt,
+wenn die anspruchsberechtigte Person innert 30 Tagen seit Zustellung
+der Verfügung, welche auf der vorletzten Steuerperiode beruht, ein begründetes Gesuch einreicht. Die zuständige kantonale Stelle verfügt nach
+Vorliegen der entsprechenden, rechtskräftigen Steuerveranlagung neu. *
 6
 
-Zeigt sich, dass die definitiven und rechtskräftigen Steuerfaktoren des
-Anspruchsjahres offensichtlich höher sind als die Steuerfaktoren der Bemessungsperiode, kann die zu Unrecht ausgerichtete Prämienverbilligung
-von der zuständigen kantonalen Stelle nachträglich zurückgefordert werden. *
+…*
+
+7
+
+…*
 
 6
 
 851.11
-7
-
-Offensichtlich ist eine Veränderung insbesondere, wenn die Diskrepanz
-zwischen den Einkommensverhältnissen des Anspruchsjahres verglichen
-mit den wirtschaftlichen Verhältnissen der Bemessungsperiode mindestens 25 Prozent beträgt. *
 2.3. Verfahren
 Art. 9 *
 
@@ -346,20 +344,19 @@ wirtschaftlichen Leistungsfähigkeit im Sinne von Art. 8 Abs. 4 dieser Verordnun
 können sie erst im Folgejahr berücksichtigt werden. *
 5
 
-Personen, welche das vollständig ausgefüllte und unterschriebene Anmeldeformular gemäss Absatz 1 bis 15. Januar des Anspruchsjahres an
-die zuständige kantonale Stelle einreichen, erhalten bis Ende März desselben Jahres eine Prämienverbilligungsverfügung. *
+…*
 
-7
-
-851.11
 6
 
 Die zuständigen Stellen der Einwohnergemeinden haben die Antragsformulare für sozialhilfeberechtigte Personen und für Personen, welche Ereignisse im Sinne von Art. 8 Abs. 4 dieser Verordnung geltend machen,
-bis 31. Oktober bei der zuständigen kantonalen Stelle einzureichen. *
+bis 30. November bei der zuständigen kantonalen Stelle einzureichen. *
 7
 
 Werden Ansprüche nicht fristgerecht geltend gemacht oder die erforderlichen Angaben nicht fristgerecht eingereicht und liegen dafür keine besonderen Gründe vor, so gelten die Ansprüche auf Prämienverbilligung als
 verwirkt. *
+7
+
+851.11
 Art. 11 *
 
 …
@@ -400,9 +397,6 @@ Ungeachtet der Regelung in Absatz 2 ist der Mindestanspruch gemäss
 Art. 2 Abs. 3 EG KVG und Art. 7 Abs. 3 und 4 dieser Verordnung immer
 an den Versicherer zu zahlen, bei welchem die Kinder und jungen Erwachsenen versichert sind. Kommt auf diese Weise die Auszahlung des
 Mindestanspruches zum Tragen, so sind die übrigen Prämienverbilligungen gemäss Absatz 2 anteilsmässig zu kürzen. *
-8
-
-851.11
 4
 
 Die auszuzahlende Prämienverbilligung ist so auf den Betrag aufzurunden, dass er einer monatlichen Prämienverbilligung entspricht, welche auf
@@ -413,8 +407,11 @@ Für Leistungen nach dieser Verordnung sind weder Vergütungs- noch
 Verzugszinsen geschuldet. *
 6
 
+8
+
 Beiträge unter Fr. 100.– werden nicht ausbezahlt. *
 
+851.11
 Art. 15
 
 Auskunftspflicht *
@@ -456,14 +453,6 @@ Datenaustausch
 Der Datenaustausch richtet sich nach den Vorgaben des Bundes über
 den Datenaustausch für die Prämienverbilligung, insbesondere nach der
 Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI)5).
-4)
-5)
-
-GDB 137.1
-SR 832.102.2
-9
-
-851.11
 2
 
 Die Versicherer melden der zuständigen kantonalen Stelle den gesamten Versichertenbestand per 1. Januar bis spätestens am 15. Februar
@@ -473,6 +462,16 @@ Verordnung über die Krankenversicherung (KVV) 6) zu enthalten.
 
 Die zuständige kantonale Stelle meldet den Versicherern den gesamten
 Verfügungsbestand per 31. Dezember jedes Jahres.
+4)
+5)
+6)
+
+GDB 137.1
+SR 832.102.2
+SR 832.102
+9
+
+851.11
 4
 
 Auf Anfrage der zuständigen kantonalen Stelle hat der Versicherer Auskunft zu erteilen, ob eine bestimmte Person bei ihm KVG-versichert ist
@@ -497,8 +496,8 @@ Rückerstattungspflicht
 Unrechtmässig ausbezahlte Prämienbeiträge sind von der Person, Behörde oder Stelle zurückzuerstatten, welche sie bezogen hat.
 2
 
-Eine zu Unrecht ausgerichtete Prämienverbilligung gemäss Art. 8 Abs. 6
-dieser Verordnung ist von der anspruchsberechtigten Person zurückzuerstatten. *
+…*
+
 3
 
 Die Rückforderung verjährt ein Jahr nach dem Tag, an dem die zuständige kantonale Stelle Kenntnis von der Unrechtmässigkeit hat, spätestens
@@ -517,22 +516,18 @@ zuständigen kantonalen Stelle zurückerstatten. *
 
 Gegen den Rückerstattungsentscheid kann Einsprache im Sinne von
 Art. 13 dieser Verordnung erhoben werden. *
-6)
-
-10
-
-SR 832.102
-
-851.11
 2.4. Rechtsschutz
 Art. 17
+1
 
 Rechtsschutz bei der Prämienverbilligung
 
-1
-
 Gegen Einspracheentscheide gemäss Art. 13 dieser Verordnung kann
 innert 30 Tagen schriftlich und begründet beim kantonalen Verwaltungsgericht Beschwerde erhoben werden. *
+
+10
+
+851.11
 3. Schluss- und Übergangsbestimmungen
 Art. 17a *
 
@@ -575,22 +570,23 @@ die Vollziehungsverordnung zum Krankenversicherungsgesetz vom
 b.
 die Ausführungsbestimmungen über die Prämienverbilligung in der
 Krankenversicherung vom 27. Februar 19968).
+Art. 19
+1
 
 7)
 8)
-
-OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
-OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
-11
-
-851.11
-Art. 19
-1
+9)
 
 Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 9)
 
+OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
+OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
+Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
+11
+
+851.11
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1999, 65
 geändert durch
@@ -618,15 +614,18 @@ vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32),
 vom 3. Februar 2015, Kantonsratssitzung vom 12. März 2015 (23.15.02),
 in Kraft seit 1. April 2015 (OGS 2015, 10),
 - Nachtrag vom 6. Dezember 2017 (OGS 2017, 64), Botschaft und Vorlage des Regierungsrats vom 17. Oktober 2017, Sitzung des Kantonsrats
-vom 6. Dezember 2017 (23.17.05), in Kraft seit 1. Januar 2018
+vom 6. Dezember 2017 (23.17.05), in Kraft seit 1. Januar 2018,
+- Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz
+vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28.
+Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 28),
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 29), Botschaft und Vorlage des
+Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und
+28. Juni 2019 (23.19.05), in Kraft seit 1. Januar 2020 (OGS 2019, 29)
 Die Änderung der Verordnung durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016,
 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25.
 September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
-9)
 
 12
-
-Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
 
 851.11
 
@@ -1083,6 +1082,12 @@ Fundstelle
 06.12.2017
 06.12.2017
 06.12.2017
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
 
 01.01.2014
 01.04.2015
@@ -1094,17 +1099,12 @@ Fundstelle
 01.01.2018
 01.01.2018
 01.01.2018
-
-Art. 16 Abs. 5
-Art. 6 Abs. 2
-Art. 14 Abs. 1
-Art. 16 Abs. 6
-Art. 17 Abs. 1
-Art. 1 Abs. 2
-Art. 3 Abs. 1, e.
-Art. 4 Abs. 3
-Art. 4 Abs. 5
-Art. 17a
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 eingefügt
 geändert
@@ -1116,6 +1116,12 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 OGS 2013, 27
 OGS 2015, 10
@@ -1127,6 +1133,64 @@ OGS 2017, 64
 OGS 2017, 64
 OGS 2017, 64
 OGS 2017, 64
+OGS 2019, 28
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+28.06.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Art. 16 Abs. 5
+Art. 6 Abs. 2
+Art. 14 Abs. 1
+Art. 16 Abs. 6
+Art. 17 Abs. 1
+Art. 1 Abs. 2
+Art. 3 Abs. 1, e.
+Art. 4 Abs. 3
+Art. 4 Abs. 5
+Art. 17a
+Art. 7 Abs. 4
+Art. 5 Abs. 1
+Art. 5 Abs. 3
+Art. 7 Abs. 6
+Art. 7 Abs. 6a
+Art. 7a Abs. 1,
+b.
+Art. 8 Abs. 5
+Art. 8 Abs. 6
+Art. 8 Abs. 7
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 16 Abs. 2
+
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
 
 15
 
@@ -1162,7 +1226,9 @@ Titel 2.1.
 Art. 5
 Art. 5
 Art. 5 Abs. 1
+Art. 5 Abs. 1
 Art. 5 Abs. 2
+Art. 5 Abs. 3
 Art. 5 Abs. 3
 Art. 6 Abs. 2
 Art. 6 Abs. 2
@@ -1179,8 +1245,6 @@ Art. 7 Abs. 1, a.
 Art. 7 Abs. 1, b.
 Art. 7 Abs. 1, b.
 Art. 7 Abs. 2
-Art. 7 Abs. 2
-Art. 7 Abs. 3
 
 28.01.1999
 25.04.2013
@@ -1201,8 +1265,10 @@ Art. 7 Abs. 3
 16.12.1999
 25.04.2013
 25.04.2013
+28.06.2019
 25.04.2013
 25.04.2013
+28.06.2019
 16.12.1999
 02.12.2005
 12.03.2015
@@ -1218,8 +1284,6 @@ Art. 7 Abs. 3
 01.07.2011
 25.04.2013
 25.01.2008
-25.04.2013
-02.12.2005
 
 01.01.1999
 01.01.2014
@@ -1240,8 +1304,10 @@ Art. 7 Abs. 3
 01.01.2000
 01.01.2014
 01.01.2014
+01.01.2020
 01.01.2014
 01.01.2014
+01.01.2020
 01.01.2000
 01.01.2006
 01.04.2015
@@ -1257,8 +1323,6 @@ Art. 7 Abs. 3
 01.01.2012
 01.01.2014
 01.01.2008
-01.01.2014
-01.01.2006
 
 Erstfassung
 geändert
@@ -1279,8 +1343,10 @@ geändert
 aufgehoben
 Titel geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1295,8 +1361,6 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
 geändert
 
 OGS 1999, 65
@@ -1318,8 +1382,10 @@ OGS 2013, 27
 OGS 1999, 125
 OGS 2013, 27
 OGS 2013, 27
+OGS 2019, 29
 OGS 2013, 27
 OGS 2013, 27
+OGS 2019, 29
 OGS 1999, 125
 OGS 2005, 85
 OGS 2015, 10
@@ -1335,8 +1401,6 @@ OGS 2013, 27
 OGS 2011, 86
 OGS 2013, 27
 OGS 2008, 13
-OGS 2013, 27
-OGS 2005, 85
 
 16
 
@@ -1352,18 +1416,28 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 7 Abs. 2
 Art. 7 Abs. 3
+Art. 7 Abs. 3
+Art. 7 Abs. 4
 Art. 7 Abs. 4
 Art. 7 Abs. 5
 Art. 7 Abs. 6
+Art. 7 Abs. 6
+Art. 7 Abs. 6a
 Art. 7 Abs. 7
 Art. 7a
+Art. 7a Abs. 1,
+b.
 Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 8 Abs. 3
 Art. 8 Abs. 4
 Art. 8 Abs. 5
+Art. 8 Abs. 5
 Art. 8 Abs. 6
+Art. 8 Abs. 6
+Art. 8 Abs. 7
 Art. 8 Abs. 7
 Art. 9
 Art. 9 Abs. 1
@@ -1376,37 +1450,76 @@ Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10 Abs. 4
 Art. 10 Abs. 5
+Art. 10 Abs. 5
+Art. 10 Abs. 6
 Art. 10 Abs. 6
 Art. 10 Abs. 7
 Art. 11
 Art. 12
 Art. 13 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 14 Abs. 3
-Art. 14 Abs. 4
-Art. 14 Abs. 5
-Art. 14 Abs. 5
-Art. 14 Abs. 6
-Art. 15
-Art. 15 Abs. 1
 
 25.04.2013
+02.12.2005
 25.04.2013
 25.04.2013
+28.06.2019
 25.04.2013
 25.04.2013
+28.06.2019
+28.06.2019
 25.04.2013
+25.04.2013
+28.06.2019
+
+01.01.2014
+01.01.2006
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2020
+
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+OGS 2013, 27
+OGS 2005, 85
+OGS 2013, 27
+OGS 2013, 27
+OGS 2019, 28
+OGS 2013, 27
+OGS 2013, 27
+OGS 2019, 29
+OGS 2019, 29
+OGS 2013, 27
+OGS 2013, 27
+OGS 2019, 29
+
 25.04.2013
 25.04.2013
 02.12.2005
 25.04.2013
 25.04.2013
+28.06.2019
 25.04.2013
+28.06.2019
 25.04.2013
+28.06.2019
 02.12.2005
 18.01.2005
 25.04.2013
@@ -1418,37 +1531,24 @@ Art. 15 Abs. 1
 25.04.2013
 25.04.2013
 25.04.2013
+28.06.2019
 25.04.2013
+28.06.2019
 25.04.2013
 02.12.2005
 02.12.2005
 02.12.2005
-02.12.2005
-26.01.2007
-25.04.2013
-12.03.2015
-25.04.2013
-25.04.2013
-25.04.2013
-16.12.1999
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
 
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2006
 01.01.2014
 01.01.2014
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2007
 01.01.2005
 01.01.2014
@@ -1460,37 +1560,24 @@ Art. 15 Abs. 1
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2014
 01.01.2007
 01.01.2007
 01.01.2006
-01.01.2007
-01.01.2007
-01.01.2014
-01.04.2015
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2000
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 totalrevidiert
 geändert
 geändert
@@ -1502,37 +1589,24 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
+geändert
 eingefügt
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-Titel geändert
 geändert
 
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 OGS 2005, 85
 OGS 2013, 27
 OGS 2013, 27
+OGS 2019, 29
 OGS 2013, 27
+OGS 2019, 29
 OGS 2013, 27
+OGS 2019, 29
 OGS 2005, 85
 OGS 2005, 12
 OGS 2013, 27
@@ -1544,23 +1618,13 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
+OGS 2019, 29
 OGS 2013, 27
+OGS 2019, 29
 OGS 2013, 27
 OGS 2005, 85
 OGS 2005, 85
 OGS 2005, 85
-OGS 2005, 85
-OGS 2007, 6
-OGS 2013, 27
-OGS 2015, 10
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 1999, 125
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
 17
 
 851.11
@@ -1575,9 +1639,22 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Art. 14 Abs. 5
+Art. 14 Abs. 6
+Art. 15
+Art. 15 Abs. 1
 Art. 15 Abs. 2
 Art. 15a
 Art. 15b
+Art. 16 Abs. 2
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 16 Abs. 4
@@ -1586,10 +1663,23 @@ Art. 16 Abs. 6
 Art. 17 Abs. 1
 Art. 17a
 
+02.12.2005
+26.01.2007
+25.04.2013
+12.03.2015
+25.04.2013
+25.04.2013
+25.04.2013
+16.12.1999
 25.04.2013
 25.04.2013
 25.04.2013
 25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+28.06.2019
 25.04.2013
 25.04.2013
 25.04.2013
@@ -1597,10 +1687,23 @@ Art. 17a
 12.03.2015
 06.12.2017
 
+01.01.2007
+01.01.2007
+01.01.2014
+01.04.2015
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2000
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2020
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1609,9 +1712,22 @@ Art. 17a
 01.01.2018
 
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1619,10 +1735,23 @@ eingefügt
 geändert
 eingefügt
 
+OGS 2005, 85
+OGS 2007, 6
+OGS 2013, 27
+OGS 2015, 10
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 1999, 125
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2019, 29
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
