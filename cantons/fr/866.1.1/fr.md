@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.1"
 title: "Gesetz über die Beschäftigung und den Arbeitsmarkt"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.1/versions/5939/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.1/versions/8126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'emploi et le marché du travail
 
 (LEMT)
 
-du 06.10.2010 (version entrée en vigueur le 01.01.2011)
+du 06.10.2010 (version entrée en vigueur le 01.01.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -122,15 +122,15 @@ Décrète:
 - b) établir et transmettre les communications et rapports requis par les autorités fédérales dans ses domaines de compétence;
 - c) élaborer les rapports de gestion requis par la Direction.
 
-###### Art. 8 Offices régionaux de placement
+###### Art. 8 Offices régionaux de placement (ORP)
 
-<sup>1</sup> Les offices régionaux de placement (ci-après: les offices régionaux) sont institués, gérés et surveillés conformément aux dispositions de la LACI.
+<sup>1</sup> Les offices régionaux de placement (ci-après: les ORP) sont institués, gérés et surveillés conformément aux dispositions de la LACI.
 
 <sup>2</sup> Ils sont à la disposition des demandeurs et demandeuses d'emploi et des chômeurs et chômeuses ainsi que des entreprises à la recherche de personnel.
 
 <sup>3</sup> Ils exercent des tâches de conseil, de contrôle, de placement et de décision dans les domaines pour lesquels la compétence leur en a été déléguée. Ils assurent également un contact permanent avec les employeurs et employeuses.
 
-<sup>4</sup> Le Conseil d'Etat décide du nombre des offices régionaux, après consultation de la Commission cantonale de l'emploi et du marché du travail.
+<sup>4</sup> Le Conseil d'Etat décide du nombre des ORP, après consultation de la Commission cantonale de l'emploi et du marché du travail.
 
 ###### Art. 9 Logistique des mesures de marché du travail
 
@@ -176,7 +176,7 @@ Décrète:
 
 ###### Art. 14 Médecins-conseils
 
-<sup>1</sup> Le service chargé des questions médicales désigne un ou une médecin-conseil ou plusieurs médecins-conseils en matière de médecine, santé et hygiène du travail.
+<sup>1</sup> Le service chargé des questions médicales[^3] désigne un ou une médecin-conseil ou plusieurs médecins-conseils en matière de médecine, santé et hygiène du travail.
 
 <sup>2</sup> Les médecins-conseils s'engagent à exercer leur mandat en toute indépendance et conformément aux règles d'éthique professionnelle.
 
@@ -188,19 +188,19 @@ Décrète:
 
 <sup>6</sup> Les médecins-conseils collaborent avec les autres institutions d'assurances sociales, en particulier avec les autorités compétentes en matière d'assurance-invalidité et d'aide sociale.
 
-###### Art. 15 Commission cantonale de l'emploi et du marché du travail – Institution, organisation et statut
+###### Art. 15 Commission cantonale de l'emploi et du marché du travail (CEMT) – Institution, organisation et statut
 
-<sup>1</sup> Il est institué, sous le nom de Commission cantonale de l'emploi et du marché du travail (ci-après: la Commission), une commission traitant des questions de l'emploi et du marché du travail ainsi que du chômage et de l'insertion des demandeurs et demandeuses d'emploi non couverts par la LACI.
+<sup>1</sup> Il est institué, sous le nom de Commission cantonale de l'emploi et du marché du travail (ci-après: la CEMT), une commission traitant des questions de l'emploi et du marché du travail ainsi que du chômage et de l'insertion des demandeurs et demandeuses d'emploi non couverts par la LACI.
 
-<sup>2</sup> La Commission est composée de quinze membres. Ils sont nommés par le Conseil d'Etat, sur la proposition des partenaires sociaux et de la Direction. Parmi ces membres, quatre personnes représentent les associations patronales, quatre personnes représentent les associations de travailleurs et travailleuses, deux personnes représentent les districts et les communes et cinq personnes représentent l'Etat, président ou présidente compris-e.
+<sup>2</sup> La CEMT est composée de quinze membres. Ils sont nommés par le Conseil d'Etat, sur la proposition des partenaires sociaux et de la Direction. Parmi ces membres, quatre personnes représentent les associations patronales, quatre personnes représentent les associations de travailleurs et travailleuses, deux personnes représentent les districts et les communes et cinq personnes représentent l'Etat, président ou présidente compris-e.
 
-<sup>3</sup> La Commission est présidée par le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice responsable de la politique de l'emploi, du marché du travail et de la lutte contre le chômage. Elle est rattachée administrativement à la Direction, et le Service en assure le secrétariat.
+<sup>3</sup> La CEMT est présidée par le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice responsable de la politique de l'emploi, du marché du travail et de la lutte contre le chômage. Elle est rattachée administrativement à la Direction, et le Service en assure le secrétariat.
 
-<sup>4</sup> La Caisse publique de chômage, le service chargé de la formation professionnelle[^3] et le service chargé de l'orientation professionnelle[^4] sont également représentés dans la Commission, avec voix consultative.
+<sup>4</sup> La Caisse publique de chômage, le service chargé de la statistique[^4], le service chargé de la formation professionnelle[^5] et le service chargé de l'orientation professionnelle[^6] sont également représentés dans la CEMT, avec voix consultative.
 
-###### Art. 16 Commission cantonale de l'emploi et du marché du travail – Attributions et compétences
+###### Art. 16 CEMT– Attributions et compétences
 
-<sup>1</sup> La Commission assume les tâches attribuées aux commissions tripartites instituées par la LACI. Elle est compétente dans le domaine de la politique contractuelle et la politique relative au placement.
+<sup>1</sup> La CEMT assume les tâches attribuées aux commissions tripartites instituées par la LACI. Elle est compétente dans le domaine de la politique contractuelle et la politique relative au placement.
 
 <sup>2</sup> Elle exerce en outre les attributions suivantes:
 
@@ -216,17 +216,17 @@ Décrète:
 - j) elle est informée sur les conclusions du rapport de révision du Fonds cantonal de l'emploi établi à l'attention de la Direction;
 - k) elle assume les autres tâches confiées par la présente loi.
 
-###### Art. 17 Commission cantonale de l'emploi et du marché du travail – Fonctionnement
+###### Art. 17 CEMT– Fonctionnement
 
-<sup>1</sup> La Commission se réunit au moins deux fois par année et aussi souvent que le président ou la présidente l'estime nécessaire. En outre, elle doit être convoquée à la demande de trois membres.
+<sup>1</sup> La CEMT se réunit au moins deux fois par année et aussi souvent que le président ou la présidente l'estime nécessaire. En outre, elle doit être convoquée à la demande de trois membres.
 
 <sup>2</sup> Elle ne peut délibérer que si la majorité des membres est présente.
 
-<sup>3</sup> La Commission prend ses décisions à la majorité des membres qui se prononcent, le vote du président ou de la présidente départageant en cas d'égalité de voix.
+<sup>3</sup> La CEMT prend ses décisions à la majorité des membres qui se prononcent, le vote du président ou de la présidente départageant en cas d'égalité de voix.
 
-###### Art. 18 Commission cantonale de l'emploi et du marché du travail – Bureaux
+###### Art. 18 CEMT– Bureaux
 
-<sup>1</sup> La Commission peut s'organiser en bureaux, selon les domaines d'attribution et de compétence à traiter.
+<sup>1</sup> La CEMT peut s'organiser en bureaux, selon les domaines d'attribution et de compétence à traiter.
 
 <sup>2</sup> Elle édicte les règles de fonctionnement de ces bureaux.
 
@@ -290,7 +290,7 @@ Décrète:
 
 ###### Art. 28 Places vacantes
 
-<sup>1</sup> En cas de chômage prononcé et persistant et à la requête de la Commission cantonale de l'emploi et du marché du travail, le Conseil d'Etat peut introduire l'obligation d'annoncer au Service les places vacantes dans les branches, les professions ou les régions particulièrement touchées.
+<sup>1</sup> En cas de chômage prononcé et persistant et à la requête de la CEMT, le Conseil d'Etat peut introduire l'obligation d'annoncer au Service les places vacantes dans les branches, les professions ou les régions particulièrement touchées.
 
 <sup>2</sup> Les annonces se font simultanément à toute publication dans les médias, au moyen de la formule officielle.
 
@@ -302,7 +302,7 @@ Décrète:
 
 <sup>2</sup> L'annonce se fait au moyen de la formule officielle, au plus tard le jour où la résiliation des rapports de travail est notifiée aux travailleurs et travailleuses.
 
-<sup>3</sup> Le Service veille à ce que les employeurs et employeuses élaborent un plan social dans la mesure où celui-ci est prévu par le droit fédéral ou une convention collective de travail. Il met ses services à leur disposition afin d'assurer l'insertion professionnelle des travailleurs et travailleuses, notamment par l'envoi de collaborateurs et collaboratrices des offices régionaux dans les entreprises concernées.
+<sup>3</sup> Le Service veille à ce que les employeurs et employeuses élaborent un plan social dans la mesure où celui-ci est prévu par le droit fédéral ou une convention collective de travail. Il met ses services à leur disposition afin d'assurer l'insertion professionnelle des travailleurs et travailleuses, notamment par l'envoi de collaborateurs et collaboratrices des ORP dans les entreprises concernées.
 
 <sup>4</sup> Les dispositions pénales prévues par la législation fédérale en cas d'infraction au devoir d'annoncer sont réservées.
 
@@ -316,10 +316,10 @@ Décrète:
 
 <sup>1</sup> Le Service assume notamment les compétences suivantes:
 
-- a) exercer les compétences décisionnelles prévues dans la LACI, ainsi que les autres attributions qui lui sont conférées par la législation fédérale, dans la mesure où celles-ci n'ont pas été déléguées aux offices régionaux;
-- b) organiser, gérer et surveiller les offices régionaux, conformément à la législation fédérale;
-- c) veiller à l'exécution du mandat de prestations fédéral des offices régionaux et de la logistique des mesures relatives au marché du travail;
-- d) coordonner et approuver les actions des offices régionaux et arrêter les directives d'exécution;
+- a) exercer les compétences décisionnelles prévues dans la LACI, ainsi que les autres attributions qui lui sont conférées par la législation fédérale, dans la mesure où celles-ci n'ont pas été déléguées aux ORP;
+- b) organiser, gérer et surveiller les ORP, conformément à la législation fédérale;
+- c) veiller à l'exécution du mandat de prestations fédéral des ORP et de la logistique des mesures relatives au marché du travail;
+- d) coordonner et approuver les actions des ORP et arrêter les directives d'exécution;
 - e) déléguer aux communes la compétence de procéder à l'inscription et à la désinscription des demandeurs et demandeuses d'emploi, dans la mesure où le droit fédéral ne s'y oppose pas;
 - f) établir un projet cadre des mesures relatives au marché du travail conformément au droit fédéral et en assurer le financement sur la base des subventions versées par la Confédération et de la part cantonale allouée par l'intermédiaire du Fonds cantonal de l'emploi;
 - g) mettre à la disposition des demandeurs et demandeuses d'emploi une offre suffisante de mesures de qualification, de perfectionnement et de reconversion professionnels et s'assurer de leur saine gestion financière;
@@ -333,30 +333,32 @@ Décrète:
 
 <sup>2</sup> Il exerce toutes les compétences qui ne sont pas attribuées expressément à une autre autorité.
 
-###### Art. 32 Compétences des offices régionaux – En général
+<sup>3</sup> Le Service peut déléguer certaines tâches cantonales, sous réserve qu'il ne s'agisse pas de tâches découlant de l'exécution de la législation fédérale.
 
-<sup>1</sup> Les offices régionaux exécutent le mandat de prestations défini par les autorités fédérales compétentes. Ils sont notamment compétents pour:
+###### Art. 32 Compétences des ORP – En général
 
-- a) procéder à l'inscription et à la désinscription des demandeurs et demandeuses d'emploi, dans la mesure où cette compétence n'a pas été déléguée, et examiner, à titre préliminaire, leur aptitude au placement. La procédure est réglée par le règlement;
+<sup>1</sup> Les ORP exécutent le mandat de prestations défini par les autorités fédérales compétentes. Ils sont notamment compétents pour:
+
+- a) procéder à l'inscription et à la désinscription des demandeurs et demandeuses d'emploi et examiner, à titre préliminaire, leur aptitude au placement; la procédure est définie dans le règlement;
 - b) conseiller les demandeurs et demandeuses d'emploi et les chômeurs et chômeuses dans leurs démarches en vue de retrouver un emploi;
 - c) placer les demandeurs et demandeuses d'emploi et les chômeurs et chômeuses et repourvoir les places que les employeurs et employeuses annoncent vacantes;
 - d) assigner les intéressé-e-s aux mesures relatives au marché du travail susceptibles de favoriser une insertion rapide et durable;
-- e) exercer les contrôles nécessaires en vue de lutter contre les abus des employeurs et employeuses, des demandeurs et demandeuses d'emploi et des chômeurs et chômeuses;
+- e) exercer les contrôles nécessaires en vue de lutter contre les abus des employeurs et employeuses, des demandeurs et demandeuses d'emploi et des chômeurs et chômeuses[^7];
 - f) signaler les abus des entreprises, des collectivités publiques et des associations à but non lucratif.
 
-<sup>2</sup> Les offices régionaux veillent à collaborer efficacement avec la Commission cantonale de l'emploi et du marché du travail ainsi qu'avec les milieux concernés de leur région.
+<sup>2</sup> Les ORP veillent à collaborer efficacement avec la CEMT ainsi qu'avec les milieux concernés de leur région.
 
-###### Art. 33 Compétences des offices régionaux – Coordination
+###### Art. 33 Compétences des ORP – Coordination
 
-<sup>1</sup> Les offices régionaux coordonnent leurs activités avec les services sociaux régionaux et spécialisés en vue de faciliter le placement des demandeurs et demandeuses d'emploi. Une convention détermine le contenu et les modalités de cette collaboration.
+<sup>1</sup> Les ORP coordonnent leurs activités avec les services sociaux régionaux et spécialisés en vue de faciliter le placement des demandeurs et demandeuses d'emploi. Une convention détermine le contenu et les modalités de cette collaboration.
 
 <sup>2</sup> Ils coordonnent également leurs activités avec le service chargé de l'orientation professionnelle et de la formation en vue de faciliter l'insertion des demandeurs et demandeuses d'emploi, notamment lorsqu'une réorientation professionnelle est nécessaire.
 
-<sup>3</sup> Dans le cadre de la coordination, les offices régionaux peuvent échanger les données concernant les demandeurs et demandeuses d'emploi avec les services concernés.
+<sup>3</sup> Dans le cadre de la coordination, les ORP peuvent échanger les données concernant les demandeurs et demandeuses d'emploi avec les services concernés, conformément aux dispositions du droit fédéral[^8].
 
-###### Art. 34 Compétences des offices régionaux – Responsabilité
+###### Art. 34 Compétences des ORP – Responsabilité
 
-<sup>1</sup> L'Etat assume la responsabilité des offices régionaux envers la Confédération, conformément à la législation fédérale.
+<sup>1</sup> L'Etat assume la responsabilité des ORP envers la Confédération, conformément à la législation fédérale.
 
 ###### Art. 35 Caisse publique de chômage – Organisation
 
@@ -372,11 +374,11 @@ Décrète:
 
 <sup>1</sup> L'Etat assume la responsabilité de la Caisse publique envers la Confédération, conformément à la législation fédérale.
 
-###### Art. 37 Caisse publique de chômage – Usagers
+###### Art. 37 Caisse publique de chômage – Usagers et usagères
 
-<sup>1</sup> La Caisse publique est ouverte à toutes les personnes domiciliées sur le territoire du canton ainsi qu'à toutes les personnes travaillant ou ayant travaillé en dernier lieu dans le canton.
+<sup>1</sup> La Caisse publique est ouverte à toutes les personnes domiciliées sur le territoire du canton ainsi qu'aux frontaliers et frontalières assurés qui travaillent dans le canton.
 
-<sup>2</sup> Elle est, en outre, à la disposition des entreprises situées dans le canton pour verser les indemnités en cas de réduction de l'horaire de travail et d'intempéries.
+<sup>2</sup> Elle est, en outre, à la disposition des entreprises situées dans le canton pour verser à l'intention de tous les travailleurs et toutes les travailleuses touchés, quel que soit leur lieu de domicile, les indemnités en cas de réduction de l'horaire de travail et d'intempéries.
 
 <sup>3</sup> Elle est seule compétente pour verser les indemnités en cas d'insolvabilité.
 
@@ -473,7 +475,7 @@ Décrète:
 
 ###### Art. 50 Protection des jeunes travailleurs
 
-<sup>1</sup> Le Conseil d'Etat règle les procédures relatives aux annonces et autres autorisations prévues par le droit fédéral sur la protection des jeunes travailleurs.[^5]
+<sup>1</sup> Le Conseil d'Etat règle les procédures relatives aux annonces et autres autorisations prévues par le droit fédéral sur la protection des jeunes travailleurs.
 
 ###### Art. 51 Approbation du règlement d'entreprise
 
@@ -519,7 +521,7 @@ Décrète:
 
 ###### Art. 57 Organisme de coordination
 
-<sup>1</sup> La collaboration entre les autorités et les organisations représentatives des employeurs et des travailleurs est assurée par la Commission cantonale de l'emploi et du marché du travail.
+<sup>1</sup> La collaboration entre les autorités et les organisations représentatives des employeurs et des travailleurs est assurée par la CEMT.
 
 <sup>2</sup> Celle-ci exerce les attributions suivantes:
 
@@ -565,9 +567,9 @@ Décrète:
 
 <sup>2</sup> A ce titre, il édicte des contrats-types pour les travailleurs et travailleuses agricoles et le service de maison ou pour les branches dans lesquelles cela s'avère nécessaire.
 
-###### Art. 63 Contrats-types de travail – Compétences de la Commission cantonale de l'emploi et du marché du travail
+###### Art. 63 Contrats-types de travail – Compétences de la CEMT
 
-<sup>1</sup> La Commission cantonale de l'emploi et du marché du travail remplit les tâches qui lui sont assignées par la législation fédérale (art. 360b CO).
+<sup>1</sup> La CEMT remplit les tâches qui lui sont assignées par la législation fédérale (art. 360b CO).
 
 <sup>2</sup> Elle doit en outre:
 
@@ -609,7 +611,7 @@ Décrète:
 
 - a) il effectue, par le biais de la surveillance du marché du travail, tous les contrôles qui ne sont pas expressément confiés à une autre autorité par le droit fédéral ou le droit cantonal, en sollicitant, au besoin, le concours des autorités communales ou d'autres instances étatiques;
 - b) il prend les sanctions administratives prévues par le droit fédéral;
-- c) il transmet les rapports de contrôle et ses décisions à la Commission cantonale de l'emploi et du marché du travail;
+- c) il transmet les rapports de contrôle et ses décisions à la CEMT;
 - d) il tranche les litiges, en particulier ceux qui sont mentionnés à l'article 360b al. 5 CO;
 - e) il remplit toutes les autres tâches qui ne sont pas expressément confiées à un autre organe par la présente loi.
 
@@ -617,11 +619,11 @@ Décrète:
 
 ###### Art. 68 Compétences du service chargé de l'application du droit des étrangers
 
-<sup>1</sup> Le service chargé de l'application du droit des étrangers[^6] est l'autorité compétente en matière de procédure d'annonce au sens de la législation fédérale.
+<sup>1</sup> Le service chargé de l'application du droit des étrangers[^9] est l'autorité compétente en matière de procédure d'annonce au sens de la législation fédérale.
 
 <sup>2</sup> Il reçoit en particulier l'annonce qui ne serait pas formulée en ligne directement auprès des autorités fédérales compétentes.
 
-<sup>3</sup> Il informe la Commission cantonale de l'emploi et du marché du travail, dans un délai de deux jours, de chaque annonce qui lui est transmise et enregistre sans tarder l'annonce complète dans le Système d'information central sur la migration (Symic).
+<sup>3</sup> Il informe la CEMT, dans un délai de deux jours, de chaque annonce qui lui est transmise et enregistre sans tarder l'annonce complète dans le Système d'information central sur la migration (Symic).
 
 ###### Art. 69 Mesures de contrainte administrative
 
@@ -633,15 +635,15 @@ Décrète:
 
 ###### Art. 70 Conseil d'Etat
 
-<sup>1</sup> Le Conseil d'Etat définit périodiquement, sur la proposition de la Commission cantonale de l'emploi et du marché du travail, la stratégie de l'Etat en matière de lutte contre le travail au noir.
+<sup>1</sup> Le Conseil d'Etat définit périodiquement, sur la proposition de la CEMT, la stratégie de l'Etat en matière de lutte contre le travail au noir.
 
-###### Art. 71 Commission cantonale de l'emploi et du marché du travail
+###### Art. 71 CEMT
 
-<sup>1</sup> La Commission cantonale de l'emploi et du marché du travail définit les objectifs et plans d'action cantonaux en matière de lutte contre le travail au noir.
+<sup>1</sup> La CEMT définit les objectifs et plans d'action cantonaux en matière de lutte contre le travail au noir.
 
 ###### Art. 72 Service – Tâches et attributions
 
-<sup>1</sup> Le Service effectue les contrôles prévus par le droit fédéral par le biais de la surveillance du marché du travail.
+<sup>1</sup> Le Service effectue les contrôles prévus par le droit fédéral par le biais de la surveillance du marché du travail et assure la coordination des actions de lutte contre le travail au noir.
 
 <sup>2</sup> En cas de besoin, il peut recourir aux services d'experts ou d'expertes externes à l'administration.
 
@@ -653,11 +655,11 @@ Décrète:
 
 ###### Art. 73 Service – Compétences
 
-<sup>1</sup> Le Service prononce les sanctions en matière de marché public et d'aides financières prévues par le droit fédéral et le droit cantonal, sur la base des infractions constatées par les autorités administratives et judiciaires dans les domaines contrôlés. Les autorités compétentes lui fournissent les informations nécessaires à l'établissement de l'existence d'aides financières fédérales ou cantonales octroyées aux entreprises concernées.
+<sup>1</sup> Le Service prononce des mesures de contrainte administrative au sens de l'article 77 de la présente loi et des sanctions administratives au sens de l'article 77a.
 
 <sup>2</sup> Le code de procédure et de juridiction administrative (CPJA) est applicable à ses décisions.
 
-<sup>3</sup> Le Service transmet une copie des sanctions prononcées à l'autorité fédérale compétente, aux autorités cantonales concernées et à la Commission cantonale de l'emploi et du marché du travail, à charge pour elle de la transmettre aux organes paritaires concernés.
+<sup>3</sup> Le Service transmet une copie des sanctions prononcées à l'autorité fédérale compétente, aux autorités cantonales concernées et à la CEMT, à charge pour elle de la transmettre aux organes paritaires concernés.
 
 ###### Art. 74 Contrôles
 
@@ -665,9 +667,70 @@ Décrète:
 
 <sup>2</sup> Ils sont accomplis conformément aux dispositions du droit fédéral.
 
+###### Art. 74a Surveillance du marché du travail – Qualité d'agent et d'agente
+
+<sup>1</sup> Les inspecteurs et inspectrices de la surveillance du marché du travail (ci-après: les inspecteurs et inspectrices SMT) ont la qualité d'agent et d'agente de la police judiciaire au sens du code de procédure pénale (CPP).
+
+###### Art. 74b Subordination dans l'activité judiciaire
+
+<sup>1</sup> Dans le cadre de leur activité judiciaire au sens des articles 74a al. 1 et 74e al. 2 de la présente loi, les inspecteurs et inspectrices SMT sont subordonnés fonctionnellement à l'autorité pénale saisie, à défaut au ou à la procureur‑e général‑e.
+
+###### Art. 74c Prestation de serment
+
+<sup>1</sup> Les inspecteurs et inspectrices SMT rattachés à la Direction prêtent serment ou font la promesse solennelle devant le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice de ladite Direction.
+
+<sup>2</sup> Afin d'exercer leur activité judiciaire, ils prêtent serment ou font la promesse solennelle devant le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice en charge de la Police cantonale.
+
+###### Art. 74d Tâches
+
+<sup>1</sup> Les inspecteurs et inspectrices SMT ont la tâche de prévenir, d'enquêter, de constater, de sanctionner et de dénoncer les infractions aux législations sur le travail, sur les travailleurs détachés et sur le travail au noir.
+
+<sup>2</sup> Le Conseil d'Etat arrête dans le règlement les modalités de service concernant les inspecteurs et inspectrices SMT.
+
+###### Art. 74e Attributions
+
+<sup>1</sup> Conformément au droit fédéral en matière de lutte contre le travail au noir, les inspecteurs et inspectrices SMT ont le droit de:
+
+- a) pénétrer dans une entreprise ou dans tout autre lieu de travail pendant les heures de travail des personnes qui y sont employées;
+- b) exiger des employeurs et employeuses ou des travailleurs et travailleuses les renseignements nécessaires;
+- c) consulter ou copier les documents nécessaires;
+- d) contrôler l'identité des travailleurs et travailleuses;
+- e) contrôler les permis de séjour et de travail.
+
+<sup>2</sup> Aux conditions prévues par le CPP, ils peuvent au surplus:
+
+- a) surveiller et observer toute personne suspectée d'exercer du travail au noir ou tout lieu où une telle activité est suspectée;
+- b) auditionner toute personne suspectée d'exercer du travail au noir, de même que les plaignants et plaignantes et des personnes appelées à donner des renseignements (art. 157ss CPP);
+- c) sur délégation du Ministère public, auditionner des témoins;
+- d) séquestrer des éléments de preuves (art. 263ss CPP).
+
+<sup>3</sup> Ils ne peuvent faire usage ni de la force ni de mesures de contrainte en dehors des mesures prévues à l'alinéa 2 et de celles qui sont mentionnées à l'article 77 de la présente loi.
+
+###### Art. 74f Légitimation
+
+<sup>1</sup> Les inspecteurs et inspectrices SMT sont tenus de justifier de leur qualité officielle.
+
+<sup>2</sup> Ils sont munis à cet effet d'une carte de légitimation qu'ils présentent d'office; cette obligation ne s'applique pas en cas de surveillance et d'observation au sens de l'article 74e al. 2 let. a de la présente loi.
+
+###### Art. 74g Plainte
+
+<sup>1</sup> Toute personne qui a sujet de se plaindre d'une mesure prise par un inspecteur ou une inspectrice SMT ou d'un acte qui s'y rapporte peut, dans un délai de dix jours, s'adresser à la Direction.
+
+<sup>2</sup> Celle-ci se prononce sur le bien-fondé de la plainte.
+
+<sup>3</sup> Sa décision peut faire l'objet d'un recours au Tribunal cantonal.
+
+<sup>4</sup> Demeure réservé le recours prévu par le CPP contre les actes de procédure au sens de l'article 74e al. 2 de la présente loi.
+
+###### Art. 74h Equipement
+
+<sup>1</sup> Les inspecteurs et inspectrices SMT reçoivent de l'Etat l'équipement nécessaire à l'accomplissement de leurs tâches.
+
+<sup>2</sup> Ils n'ont pas le droit d'être armés pour leur service.
+
 ###### Art. 75 Délégation des activités de contrôle
 
-<sup>1</sup> Sur la proposition de la Commission cantonale de l'emploi et du marché du travail, les activités de contrôle peuvent être déléguées conformément au droit fédéral.
+<sup>1</sup> Sur la proposition de la CEMT, les activités de contrôle, à l'exception des activités judiciaires au sens de l'article 74e al. 2 de la présente loi, peuvent être déléguées conformément au droit fédéral.
 
 <sup>2</sup> Les modalités de la délégation des tâches de contrôle sont réglées dans un mandat de prestations entre le Service et les tiers délégués.
 
@@ -675,23 +738,55 @@ Décrète:
 
 <sup>4</sup> Lorsque l'activité de contrôle est déléguée à des tiers, le Service s'assure que les personnes procédant aux contrôles ne se trouvent pas dans un rapport de concurrence économique directe avec les personnes contrôlées.
 
+###### Art. 75a Légitimation des tiers
+
+<sup>1</sup> Les tiers exerçant l'activité de contrôle sur délégation au sens de l'article 75 de la présente loi sont soumis à assermentation au sens de l'article 74c al. 1 et bénéficient d'une carte de légitimation au sens de l'article 74f.
+
+<sup>2</sup> Sauf disposition contraire dans le mandat de prestations prévu à l'article 75 al. 2 ou dans le règlement, les inspecteurs du tiers mandaté sont soumis aux mêmes droits et obligations que les inspecteurs et inspectrices SMT.
+
 ###### Art. 76 Procès-verbal de contrôle et rapport de dénonciation
 
 <sup>1</sup> Le procès-verbal de contrôle est établi et communiqué conformément aux prescriptions de la loi fédérale. Il est transmis sans délai au Service, lequel établit un rapport de dénonciation.
 
-<sup>2</sup> Le rapport de dénonciation indique les diverses infractions constatées et l'identité des personnes impliquées. Il est transmis avec le procès-verbal de contrôle à la Commission cantonale de l'emploi et du marché du travail et aux autorités appelées à statuer.
+<sup>2</sup> Le rapport de dénonciation indique les diverses infractions constatées et l'identité des personnes impliquées. Il est transmis avec le procès-verbal de contrôle à la CEMT et aux autorités appelées à statuer.
 
-<sup>3</sup> La Commission cantonale de l'emploi et du marché du travail transmet le rapport de dénonciation aux commissions paritaires concernées.
+<sup>3</sup> La CEMT transmet le rapport de dénonciation aux commissions paritaires concernées.
 
-<sup>4</sup> Dans son rapport de dénonciation, le Service invite les autorités concernées à statuer sur les infractions constatées. Celles-là informent le Service et la Commission cantonale de l'emploi et du marché du travail de leurs décisions et des sanctions prononcées conformément au droit fédéral, en vue du prononcé des sanctions relevant de la compétence du Service (art. 73 al. 1 de la présente loi).
+<sup>4</sup> Dans son rapport de dénonciation, le Service invite les autorités concernées à statuer sur les infractions constatées. Celles-là informent le Service et la CEMT de leurs décisions et des sanctions prononcées conformément au droit fédéral, en vue du prononcé des sanctions relevant de la compétence du Service (art. 73 al. 1 de la présente loi).
 
-<sup>5</sup> La Commission cantonale de l'emploi et du marché du travail informe les autorités paritaires concernées des sanctions prononcées.
+<sup>5</sup> La CEMT informe les autorités paritaires concernées des sanctions prononcées.
 
 ###### Art. 77 Mesures de contrainte administrative
 
-<sup>1</sup> En cas de suspicion de travail au noir et si l'entreprise refuse de collaborer à l'établissement des faits, le Service peut ordonner la suspension immédiate de l'activité de cette entreprise.
+<sup>1</sup> En cas de suspicion de travail au noir ou si l'entreprise refuse de collaborer à l'établissement des faits, le Service peut ordonner:
 
-<sup>2</sup> La procédure de suspension est prévue dans le règlement.
+- a) l'interdiction d'accès à un lieu de travail à toute entreprise suspectée de ne pas respecter les dispositions en matière de travail au noir;
+- b) la suspension immédiate de l'activité d'une entreprise.
+
+<sup>1a</sup> Les inspecteurs et inspectrices SMT sont autorisés à prononcer à titre provisoire et de manière simplifiée les mesures prévues à l'alinéa 1.
+
+<sup>1b</sup> Celui ou celle qui confie des travaux directement à des personnes en les rémunérant pour leur travail fait office d'employeur. Les inspecteurs et inspectrices SMT sont autorisés à prononcer à titre provisoire les mesures prévues à l'alinéa 1.
+
+<sup>2</sup> Toute mesure provisoire fait ensuite l'objet d'une décision rendue par le Service.
+
+<sup>3</sup> La procédure concernant les alinéas 1, 1a, 1b et 2 est prévue dans le règlement.
+
+<sup>4</sup> En cas d'intervention de plusieurs autorités sur un lieu de travail et si aucune autorité pénale n'est saisie, le préfet compétent peut prendre en charge la coordination des activités et ordonner les mesures prévues aux alinéas 1a et 1b.
+
+###### Art. 77a Sanctions administratives
+
+<sup>1</sup> Sur la base des infractions constatées par les autorités administratives et judiciaires dans les domaines contrôlés, le Service prononce les sanctions suivantes:
+
+- a) une exclusion des futurs marchés publics et une éventuelle diminution des aides financières accordées à l'employeur ou à l'employeuse concerné‑e en vertu du droit fédéral et du droit cantonal au sens de l'article 13 LTN;
+- b) une amende à l'encontre de l'entreprise incriminée et/ou, en cas de sous-traitance avérée, à l'encontre de l'entreprise contractante au sens de l'article 5 LDét, allant jusqu'à:
+  -  20 % du prix final de l'offre en cas de marché public, ou
+  -  1'000'000 de francs dans les autres cas.
+
+<sup>2</sup> Les autorités compétentes lui fournissent les informations nécessaires à l'établissement de l'existence d'aides financières fédérales ou cantonales octroyées aux entreprises concernées.
+
+<sup>3</sup> En cas d'infractions répétées, le Service peut prononcer de manière définitive les mesures provisoires prévues à l'article 77 al. 1 de la présente loi.
+
+<sup>4</sup> Celui ou celle qui favorise le travail au noir tel qu'il est traité par la présente section est susceptible d'être sanctionné‑e au sens des alinéas 1 à 3.
 
 ###### Art. 78 Emoluments et frais
 
@@ -711,35 +806,35 @@ Décrète:
 
 <sup>3</sup> Elles sont destinées aux personnes qui ont épuisé leurs indemnités de chômage fédérales et/ou qui n'en remplissent pas les conditions.
 
-<sup>4</sup> Les mesures au sens de la présente section sont octroyées selon les mêmes normes qualitatives que celles qui sont destinées aux chômeurs et chômeuses pris en charge par la loi fédérale, mais sont quantitativement limitées aux quotas dont disposent les offices régionaux.
+<sup>4</sup> Les mesures au sens de la présente section sont octroyées selon les mêmes normes qualitatives que celles qui sont destinées aux chômeurs et chômeuses pris en charge par la loi fédérale, mais sont quantitativement limitées aux quotas dont disposent les ORP.
 
 ###### Art. 80 Quotas
 
 <sup>1</sup> Le Service arrête les quotas selon son budget annuel, lequel est établi en fonction de la fortune, des ressources et des charges du Fonds cantonal de l'emploi.
 
-<sup>2</sup> Ces quotas sont répartis entre les offices régionaux et la structure de prise en charge mentionnée à l'article 86 al. 2 de la présente loi, sur proposition du Service avalisée par la Commission cantonale de l'emploi et du marché du travail, en tenant compte notamment de la population légale du district et du nombre de demandeurs et demandeuses d'emploi ayant épuisé leurs indemnités.
+<sup>2</sup> Ces quotas sont répartis entre les ORP et la structure de prise en charge mentionnée à l'article 86 al. 2 de la présente loi, sur proposition du Service avalisée par la CEMT, en tenant compte notamment de la population légale du district et du nombre de demandeurs et demandeuses d'emploi ayant épuisé leurs indemnités.
 
-<sup>3</sup> Les offices régionaux et la structure précitée assurent une saine gestion des quotas.
+<sup>3</sup> Les ORP et la structure précitée assurent une saine gestion des quotas.
 
 ###### Art. 81 Conditions d'octroi
 
 <sup>1</sup> Le règlement fixe les conditions et les critères d'octroi des mesures cantonales d'insertion professionnelle.
 
-<sup>2</sup> Les bénéficiaires peuvent prétendre aux mesures cantonales après une période d'inscription à l'office régional de trois mois au moins.
+<sup>2</sup> Les bénéficiaires peuvent prétendre aux mesures cantonales après une période d'inscription à l'ORP de trois mois au moins.
 
 ###### Art. 82 Autorité compétente
 
-<sup>1</sup> L'office régional est l'autorité compétente pour octroyer les mesures cantonales en fonction de critères de priorité.
+<sup>1</sup> L'ORP est l'autorité compétente pour octroyer les mesures cantonales en fonction de critères de priorité.
 
 <sup>2</sup> Le règlement prévoit la procédure d'octroi des mesures.
 
-<sup>3</sup> Sur requête du demandeur ou de la demandeuse d'emploi, l'office régional rend une décision statuant sur l'octroi, qui est soumise aux dispositions de la procédure administrative.
+<sup>3</sup> Sur requête du demandeur ou de la demandeuse d'emploi, l'ORP rend une décision statuant sur l'octroi, qui est soumise aux dispositions de la procédure administrative.
 
-<sup>4</sup> La décision de l'office régional peut faire l'objet d'une opposition auprès du Service, dans un délai de trente jours.
+<sup>4</sup> La décision de l'ORP peut faire l'objet d'une opposition auprès du Service, dans un délai de trente jours.
 
 ###### Art. 83 Suspension et exclusion du droit aux prestations
 
-<sup>1</sup> Quiconque refuse une mesure ordonnée par l'autorité compétente, contrevient à son contrat de placement, en ce sens qu'il ne se présente pas à l'office régional pour l'entretien de conseil et de contrôle ou s'abstient de rechercher un emploi selon les directives établies par l'office, voit son droit aux prestations suspendu ou exclu, à moins que la mesure ne puisse être raisonnablement exigée, notamment dans le cadre de la collaboration interinstitutionnelle.
+<sup>1</sup> Quiconque refuse une mesure ordonnée par l'autorité compétente, contrevient à son contrat de placement, en ce sens qu'il ne se présente pas à l'ORP pour l'entretien de conseil et de contrôle ou s'abstient de rechercher un emploi selon les directives établies par l'ORP, voit son droit aux prestations suspendu ou exclu, à moins que la mesure ne puisse être raisonnablement exigée, notamment dans le cadre de la collaboration interinstitutionnelle.
 
 <sup>2</sup> L'exclusion du droit est prononcée lorsque la personne bénéficiaire abandonne la mesure de manière injustifiée ou doit la quitter à la suite de la notification d'un licenciement pour faute.
 
@@ -753,26 +848,26 @@ Décrète:
 
 <sup>1</sup> L'Etat octroie les mesures cantonales suivantes:
 
-- a) la clarification des aptitudes professionnelles et l'encadrement par les offices régionaux;
-- b) les programmes de qualification auprès d'entreprises, de collectivités publiques ou d'associations à but non lucratif;
+- a) la clarification des aptitudes professionnelles et l'encadrement par les ORP;
+- b) les programmes d'emploi auprès d'entreprises ou de collectivités publiques;
 - c) les programmes organisés sous la forme de location de services, dont la gestion peut être confiée à un organisme privé à but non lucratif;
 - d) les mesures instituées en vue de compléter l'offre en faveur de groupes spécifiques de chômeurs et chômeuses, au sens de l'article 31 al. 1 let. i de la présente loi.
 
-<sup>2</sup> Les prestations au sens de l'alinéa 1 let. b sont en principe accordées pour une durée définie par le règlement et peuvent être prolongées si l'objectif d'insertion le justifie. Elles sont limitées à une année au maximum, soit pour la durée complète du délai cadre cantonal, lequel commence à courir le premier jour à partir duquel la personne bénéficiaire participe à un programme de qualification.
+<sup>2</sup> Les prestations au sens de l'alinéa 1 let. b sont en principe accordées pour une durée définie par le règlement et peuvent être prolongées si l'objectif d'insertion le justifie. Elles sont limitées à une année au maximum, soit pour la durée complète du délai cadre cantonal, lequel commence à courir le premier jour à partir duquel la personne bénéficiaire participe à un programme d'emploi.
 
 <sup>3</sup> Une fois le délai cadre cantonal épuisé, les prestations ne peuvent être accordées à nouveau avant l'écoulement d'un délai de deux ans.
 
-###### Art. 85 Encadrement des bénéficiaires – Office régional
+###### Art. 85 Encadrement des bénéficiaires – ORP
 
-<sup>1</sup> L'office régional compétent clarifie les aptitudes professionnelles des bénéficiaires, les conseille, les contrôle et les place selon les modalités prévues pour les demandeurs et demandeuses d'emploi soumis au droit fédéral.
+<sup>1</sup> L'ORP compétent clarifie les aptitudes professionnelles des bénéficiaires, les conseille, les contrôle et les place selon les modalités prévues pour les demandeurs et demandeuses d'emploi soumis au droit fédéral.
 
-<sup>2</sup> Un objectif professionnel d'insertion ou de qualification est établi, lequel tient compte des qualifications de la personne concernée, de ses aspirations professionnelles et, en priorité, des postes disponibles sur le marché du travail.
+<sup>2</sup> Un objectif professionnel d'insertion est établi, lequel tient compte des qualifications de la personne concernée, de ses aspirations professionnelles et, en priorité, des postes disponibles sur le marché du travail.
 
 <sup>3</sup> L'encadrement des bénéficiaires pris en charge sur la base de la collaboration avec les autorités compétentes en matière d'aide sociale est adapté aux besoins particuliers de ceux-là.
 
 ###### Art. 86 Encadrement des bénéficiaires – Structure particulière de prise en charge de certains bénéficiaires
 
-<sup>1</sup> Le Service collabore avec le service chargé des questions sociales[^7] et les autres services sociaux compétents, pour rechercher des solutions d'insertion professionnelle intégrant notamment l'octroi de mesures cantonales en faveur des demandeurs et demandeuses d'emploi bénéficiant ou ayant bénéficié d'autres prestations sociales cantonales ou communales.
+<sup>1</sup> Le Service collabore avec le service chargé des questions sociales[^10] et les autres services sociaux compétents, pour rechercher des solutions d'insertion professionnelle intégrant notamment l'octroi de mesures cantonales en faveur des demandeurs et demandeuses d'emploi bénéficiant ou ayant bénéficié d'autres prestations sociales cantonales ou communales.
 
 <sup>2</sup> Dans ce but, le Service et le service chargé des questions sociales organisent et conduisent une structure de prise en charge et de suivi des demandeurs et demandeuses d'emploi concernés.
 
@@ -792,31 +887,31 @@ Décrète:
 
 <sup>2</sup> A cet effet, il détermine le nombre de mesures cantonales qui peuvent être réalisées.
 
-###### Art. 89 Programme de qualification – Notion
+###### Art. 89 Programme d'emploi – Notion
 
-<sup>1</sup> Le programme de qualification consiste en une occupation qualifiante de durée déterminée auprès d'entreprises, de collectivités publiques ou d'associations à but non lucratif.
+<sup>1</sup> Le programme d'emploi consiste en une occupation professionnelle de durée déterminée auprès d'entreprises ou de collectivités publiques.
 
-<sup>2</sup> Est réputée qualifiante l'occupation qui permet au demandeur ou à la demandeuse d'emploi de compléter ses connaissances professionnelles ou ses compétences sociales ou d'en acquérir de nouvelles par un accompagnement soutenu sur la place de travail, auquel peuvent s'ajouter des cours théoriques.
+<sup>2</sup> …
 
-<sup>3</sup> Les exigences auxquelles doivent satisfaire les associations à but non lucratif et les collectivités publiques pour organiser des programmes sont les mêmes que celles qui sont requises pour l'organisation de mesures financées par l'assurance-chômage obligatoire.
+<sup>3</sup> Les exigences auxquelles doivent satisfaire les collectivités publiques pour organiser des programmes sont les mêmes que celles qui sont requises pour l'organisation de mesures financées par l'assurance-chômage obligatoire.
 
-###### Art. 90 Programme de qualification – Bénéficiaires
+###### Art. 90 Programme d'emploi – Bénéficiaires
 
-<sup>1</sup> L'office régional peut placer dans des programmes de qualification les bénéficiaires qui, malgré les démarches entreprises, n'ont pu se réinsérer durablement sur le marché du travail.
+<sup>1</sup> L'ORP peut placer dans des programmes d'emploi les bénéficiaires qui, malgré les démarches entreprises, n'ont pu se réinsérer durablement sur le marché du travail.
 
-<sup>2</sup> Un plan de formation est établi par l'office régional et l'organisateur de la mesure. Il définit les objectifs de qualification visés en faveur de la personne bénéficiaire.
+<sup>2</sup> Un plan de formation est établi par l'ORP et l'organisateur de la mesure. Il définit les objectifs professionnels visés en faveur de la personne bénéficiaire.
 
-###### Art. 91 Programme de qualification – Obligations de l'organisateur
+###### Art. 91 Programme d'emploi – Obligations de l'organisateur
 
-<sup>1</sup> L'organisateur du programme de qualification s'engage à former le demandeur ou la demandeuse d'emploi sur sa place de travail en lui assurant un encadrement adéquat.
+<sup>1</sup> L'organisateur du programme d'emploi s'engage à former le demandeur ou la demandeuse d'emploi sur sa place de travail en lui assurant un encadrement adéquat.
 
 <sup>2</sup> La prise en charge des frais d'encadrement et du salaire est fixée dans le règlement.
 
 <sup>3</sup> Le règlement en définit également les conditions (âge des bénéficiaires et durée de la mesure) ainsi que le montant maximal pour lequel le Fonds cantonal de l'emploi peut contribuer à la prévoyance professionnelle des bénéficiaires.
 
-###### Art. 92 Programme de qualification – Conditions à remplir par l'entreprise
+###### Art. 92 Programme d'emploi – Conditions à remplir par l'entreprise
 
-<sup>1</sup> Une entreprise peut organiser des programmes de qualification aux conditions suivantes:
+<sup>1</sup> Une entreprise peut organiser des programmes d'emploi aux conditions suivantes:
 
 - a) ne pas avoir procédé, durant les dix-huit derniers mois, à des licenciements économiques, soit à des licenciements dus à des facteurs d'ordre économique et indépendants de la personne du travailleur ou de la travailleuse concerné-e. Un licenciement consécutif à une restructuration de l'entreprise n'est pas assimilé à un licenciement économique;
 - b) respecter les conventions collectives de travail, les contrats-types de travail et les usages professionnels et locaux.
@@ -835,7 +930,7 @@ Décrète:
 
 ###### Art. 94 Subventions
 
-<sup>1</sup> Sur la proposition de la Commission cantonale de l'emploi et du marché du travail, le Conseil d'Etat encourage, par le versement de subventions au paiement des primes d'assurance, les chômeurs et chômeuses et les bénéficiaires de mesures cantonales d'insertion professionnelle à s'assurer pour la perte de gain en cas de maladie.
+<sup>1</sup> Sur la proposition de la CEMT, le Conseil d'Etat encourage, par le versement de subventions au paiement des primes d'assurance, les chômeurs et chômeuses et les bénéficiaires de mesures cantonales d'insertion professionnelle à s'assurer pour la perte de gain en cas de maladie.
 
 <sup>2</sup> La procédure, le montant des subventions et le cercle des bénéficiaires sont fixés par le règlement.
 
@@ -847,7 +942,7 @@ Décrète:
 
 <sup>2</sup> Par emploi de proximité, on entend notamment une relation de travail à temps partiel ou de durée limitée fondée sur un contrat écrit ou oral et dont le salaire est payé directement au travailleur ou à la travailleuse.
 
-<sup>3</sup> Le Conseil d'Etat peut, sur la proposition de la Commission cantonale de l'emploi et du marché du travail, étendre le système du chèque emploi à d'autres emplois, dans la mesure où le besoin est avéré.
+<sup>3</sup> Le Conseil d'Etat peut, sur la proposition de la CEMT, étendre le système du chèque emploi à d'autres emplois, dans la mesure où le besoin est avéré.
 
 ###### Art. 96 Compétences du Service
 
@@ -878,33 +973,33 @@ Décrète:
 
 ###### Art. 99 En matière d'assurance-chômage
 
-<sup>1</sup> Le Service public de l'emploi, l'Office cantonal de l'assurance-invalidité ainsi que le Service de l'action sociale et les services sociaux régionaux sont les partenaires d'une collaboration interinstitutionnelle en exécutant la législation fédérale qui la prévoit.
+<sup>1</sup> Le service chargé de l'emploi et de la lutte contre le chômage[^11], l'Office cantonal de l'assurance-invalidité ainsi que le service chargé des questions sociales[^12] et les services sociaux régionaux sont les partenaires d'une collaboration interinstitutionnelle en exécutant la législation fédérale qui la prévoit.
 
 <sup>2</sup> Les partenaires collaborent étroitement dans le cadre de l'objectif commun de l'insertion, en particulier dans les domaines de l'évaluation, de la qualification, du placement et de l'insertion des personnes concernées.
 
-<sup>3</sup> Les partenaires instaurent un outil informatique sécurisé qui est nécessaire à l'exécution des tâches leur incombant. L'outil sert au recueil et à l'échange des données saisies par les partenaires, à leur conservation et à leur traitement. Il ne contient aucune donnée accessible au public.
+<sup>3</sup> Les partenaires instaurent un outil informatique sécurisé qui est nécessaire à l'exécution des tâches leur incombant. L'outil sert au recueil et à l'échange des données saisies par les partenaires, à leur conservation et à leur traitement. Il ne contient aucune donnée accessible au public[^13].
 
 <sup>4</sup> Les partenaires s'échangent les informations nécessaires, dans les limites fixées par les dispositions légales relatives à la protection des données.
 
 ###### Art. 100 Bénéficiaires
 
-<sup>1</sup> Les demandeurs et demandeuses d'emploi et les chômeurs et chômeuses suivis par les offices régionaux de placement, les assuré-e-s au sens de la loi fédérale sur l'assurance-invalidité (LAI) et les personnes bénéficiant de l'aide sociale au sens de la loi cantonale sur l'aide sociale (LASoc) (ci-après: les bénéficiaires) peuvent bénéficier de la collaboration interinstitutionnelle, à la condition qu'ils aient accepté, par consentement écrit, d'y participer.
+<sup>1</sup> Les demandeurs et demandeuses d'emploi et les chômeurs et chômeuses suivis par les ORP, les assuré-e-s au sens de la loi fédérale sur l'assurance-invalidité (LAI) et les personnes bénéficiant de l'aide sociale au sens de la loi cantonale sur l'aide sociale (LASoc) (ci-après: les bénéficiaires) peuvent bénéficier de la collaboration interinstitutionnelle, à la condition qu'ils aient accepté, par consentement écrit, d'y participer.
 
 ## 4.2 Moyens et financement
 
-###### Art. 101 Système électronique d'information
+###### Art. 101 Systèmes électroniques d'information
 
-<sup>1</sup> Le Service et les offices régionaux assument dans le canton la saisie et la mise à jour électroniques des données du système électronique de la Confédération (PLASTA).
+<sup>1</sup> Le Service et les ORP assument dans le canton la saisie et la mise à jour électroniques des données du système d'information en matière de placement et de statistique du marché du travail (PLASTA).
 
-<sup>2</sup> Le Service se dote en outre d'un système d'information utile à la gestion de l'ensemble de ses propres activités, de celles de l'inspection du travail et de la surveillance du marché du travail ainsi que de celles de l'observatoire du marché du travail.
+<sup>2</sup> Le Service se dote en outre d'un autre système d'information, indépendant du système PLASTA, utile à la gestion de l'ensemble de ses propres activités, des activités de l'inspection du travail et de la surveillance du marché du travail ainsi que de celles de l'observatoire du marché du travail[^14].
 
-<sup>3</sup> Les données de ce système sont accessibles aux autorités instituées par la présente loi.
+<sup>3</sup> Sur demande écrite et motivée, les données du système mentionné à l'alinéa 2 sont accessibles aux autorités instituées par la présente loi.
 
 ###### Art. 102 Travail détaché et lutte contre le travail au noir
 
 <sup>1</sup> Le financement est réglé conformément au droit fédéral.
 
-<sup>2</sup> Lorsque l'activité de contrôle est déléguée, la rémunération est fixée pour chaque contrôle exécuté. Le montant de la rémunération est fixé dans le mandat de prestations.
+<sup>2</sup> Lorsque l'activité de contrôle est déléguée, le montant de la rémunération est fixé dans le mandat de prestations, selon les exigences de l'alinéa 1.
 
 ###### Art. 103 Fonds cantonal de l'emploi – Organisation et affectation
 
@@ -916,14 +1011,17 @@ Décrète:
 - d) au financement ou cofinancement de projets de recherche relatifs au marché de l'emploi;
 - e) au financement, sous réserve des subventions fédérales, des frais d'investissements et de gestion du Service et de la Caisse publique;
 - f) au financement des organes de médiation en matière de LACI;
-- g) au financement des structures instituées pour les demandeurs et demandeuses d'emploi bénéficiant ou ayant bénéficié d'autres prestations sociales cantonales ou communales, ainsi que pour les jeunes en difficulté d'insertion professionnelle, sous réserve de leur financement par l'assurance-chômage.
+- g) au financement des structures instituées pour les demandeurs et demandeuses d'emploi bénéficiant ou ayant bénéficié d'autres prestations sociales cantonales ou communales, ainsi que pour les jeunes en difficulté d'insertion professionnelle, sous réserve de leur financement par l'assurance-chômage;
+- h) au financement des structures instituées pour les demandeurs et demandeuses d'emploi âgés de 50 ans et plus ainsi que pour les jeunes en difficulté d'insertion professionnelle, sous réserve de leur financement par l'assurance-chômage;
+- i) au financement de mesures de préformation.
 
 <sup>2</sup> Le Fonds cantonal de l'emploi est alimenté:
 
 - a) par un versement porté au budget de l'Etat, correspondant au moins à la contribution des communes mentionnée sous la lettre c;
 - b) par les intérêts du capital;
 - c) par une contribution des communes de 15 francs par habitant;
-- d) par des dons, des legs et toute autre contribution.
+- d) par des dons, des legs et toute autre contribution;
+- e) par un montant provenant de la taxe sur le financement des mesures d'accompagnement de la réforme fiscale en faveur des mesures prévues à l'alinéa 1 let. h.
 
 <sup>3</sup> Le Conseil d'Etat est compétent pour réduire la contribution des communes, selon les besoins du Fonds. Il peut également l'augmenter, jusqu'à concurrence de 20 francs par habitant, après en avoir informé les communes. Dans ce cas, le versement du canton (al. 2 let. a) est modifié de la même manière.
 
@@ -949,7 +1047,7 @@ Décrète:
 
 ###### Art. 107 En matière de mesures cantonales d'insertion professionnelle
 
-<sup>1</sup> Les décisions des offices régionaux en matière de mesures cantonales d'insertion professionnelle peuvent faire l'objet d'une opposition auprès du Service.
+<sup>1</sup> Les décisions des ORP en matière de mesures cantonales d'insertion professionnelle peuvent faire l'objet d'une opposition auprès du Service.
 
 <sup>2</sup> Pour le surplus, les dispositions de la LPGA sont applicables par analogie.
 
@@ -983,14 +1081,14 @@ Décrète:
 
 ###### Art. 112 En général
 
-<sup>1</sup> Sera puni-e d'une amende de 10'000 francs au plus:
+<sup>1</sup> Sera puni‑e d'une amende de 100'000 francs au plus:
 
 - a) celui ou celle qui, par des indications fausses ou incomplètes, ou d'une autre manière, aura obtenu des prestations auxquelles il ou elle n'a pas droit;
 - b) celui ou celle qui, en violation de son obligation de renseigner, aura sciemment fourni des informations inexactes ou refusé de les fournir;
 - c) celui ou celle qui aura violé l'obligation de garder le secret;
 - d) celui ou celle qui, en qualité d'organe d'exécution, aura violé ses obligations pour se procurer un avantage ou procurer à un tiers un avantage illicite.
 
-<sup>2</sup> Sont réservés les crimes ou délits passibles d'une peine plus lourde selon le code pénal suisse ou la législation spéciale de la Confédération.
+<sup>2</sup> Sont réservés les crimes ou délits passibles d'une peine plus lourde selon le code pénal suisse ou la législation fédérale spéciale.
 
 <sup>3</sup> Les autorités pénales transmettent au Service une copie des jugements rendus en la matière.
 
@@ -1004,9 +1102,25 @@ Décrète:
 
 ###### Art. 114 En matière de LTr
 
-<sup>1</sup> Le juge de police est compétent pour connaître des infractions aux prescriptions de la LTr, des ordonnances fédérales y relatives et de la présente loi.
+<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la présente loi et à la loi sur la justice.
 
-<sup>2</sup> Le for et la poursuite pénale se déterminent d'après les règles de la loi sur la justice.
+<sup>2</sup> …
+
+###### Art. 114a En matière de LTN – Contravention
+
+<sup>1</sup> Est passible d'une amende de 100'000 francs au plus toute personne qui intentionnellement:
+
+- a) s'oppose ou fait entrave aux contrôles du respect des obligations en matière d'annonce ou d'autorisation conformément au droit des assurances sociales, des étrangers et de l'imposition à la source;
+- b) s'oppose ou fait entrave aux contrôles prévus à l'article 74e al. 1 let. a de la présente loi;
+- c) enfreint l'obligation de collaborer visée à l'article 8 LTN.
+
+<sup>2</sup> Celui ou celle qui favorise le travail au noir tel qu'il est traité par la section 2.9 de la présente loi est susceptible d'être sanctionné‑e au sens de l'alinéa 1.
+
+###### Art. 114b En matière de LTN – Procédure
+
+<sup>1</sup> Le Service est compétent pour prononcer l'amende prévue par la loi fédérale.
+
+<sup>2</sup> Pour le surplus, la loi sur la justice est applicable.
 
 ## 4.6 Emoluments et frais
 
@@ -1046,9 +1160,15 @@ Décrète:
 
 ###### Art. 119 Entrée en vigueur et referendum
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^8]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^15]
 
 <sup>2</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
+
+**Approbation**
+
+La présente loi a été approuvée par le Conseil fédéral le 20.06.2018, avec des réserves concernant les articles 32 al. 1 let. e, 33 al. 3, 99 al. 3 et 101 al. 2 (ROF INFO 2022-07).
+
+La modification du 12.09.2019 a été approuvée par le Département fédéral de l'économie, de la formation et de la recherche le 06.11.2019 (ROF INFO 2019-46).
 
 2010_105
 
@@ -1057,18 +1177,261 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 06.10.2010 | Acte | acte de base | 01.01.2011 | 2010_105 |
+| 13.12.2018 | Art. 103 al. 1, g) | modifié | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103 al. 1, h) | introduit | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103 al. 2, e) | introduit | 01.01.2020 | 2018_124 |
+| 12.09.2019 | Art. 8 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 8 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 8 al. 4 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 al. 4 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 16 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 16 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 17 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 17 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 17 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 18 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 18 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 28 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 29 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 al. 1, a) | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 al. 1, b) | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 al. 1, c) | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 al. 1, d) | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 al. 3 | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 32 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 32 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 32 al. 1, a) | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 32 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 33 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 33 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 33 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 34 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 34 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 37 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 37 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 37 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 57 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 63 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 63 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 67 al. 1, c) | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 68 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 70 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 71 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 71 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 72 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 73 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 73 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74a | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74b | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74c | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74d | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74e | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74f | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74g | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74h | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 75 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 75a | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 76 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 76 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 76 al. 4 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 76 al. 5 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 al. 1, a) | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 al. 1, b) | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 al. 1a | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 al. 1b | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 al. 3 | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 al. 4 | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77a | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 79 al. 4 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 80 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 80 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 81 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 82 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 82 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 82 al. 4 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 83 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 84 al. 1, a) | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 84 al. 1, b) | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 84 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 85 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 85 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 85 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 85 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 89 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 89 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 89 al. 2 | abrogé | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 89 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 90 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 90 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 90 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 91 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 91 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 92 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 92 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 94 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 95 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 95 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 96 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 96 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 96 al. 4 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 97 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 100 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 101 | titre modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 101 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 101 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 101 al. 3 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 102 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 103 al. 1, i) | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 107 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 112 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 112 al. 2 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 114 al. 1 | modifié | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 114 al. 2 | abrogé | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 114a | introduit | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 114b | introduit | 01.01.2020 | 2019_073 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.10.2010 | 01.01.2011 | 2010_105 |
+| Art. 8 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 8 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 8 al. 4 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 al. 4 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 16 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 16 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 17 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 17 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 17 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 18 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 18 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 28 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 29 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 al. 1, a) | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 al. 1, b) | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 al. 1, c) | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 al. 1, d) | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 al. 3 | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 32 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 32 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 32 al. 1, a) | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 32 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 33 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 33 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 33 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 34 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 34 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 37 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 37 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 37 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 57 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 63 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 63 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 67 al. 1, c) | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 68 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 70 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 71 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 71 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 72 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 73 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 73 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74a | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74b | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74c | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74d | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74e | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74f | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74g | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74h | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 75 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 75a | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 76 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 76 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 76 al. 4 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 76 al. 5 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 al. 1, a) | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 al. 1, b) | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 al. 1a | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 al. 1b | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 al. 3 | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 al. 4 | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77a | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 79 al. 4 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 80 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 80 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 81 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 82 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 82 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 82 al. 4 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 83 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 84 al. 1, a) | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 84 al. 1, b) | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 84 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 85 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 85 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 85 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 85 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 89 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 89 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 89 al. 2 | abrogé | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 89 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 90 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 90 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 90 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 91 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 91 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 92 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 92 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 94 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 95 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 95 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 96 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 96 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 96 al. 4 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 97 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 100 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 101 | titre modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 101 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 101 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 101 al. 3 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 102 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 103 al. 1, g) | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103 al. 1, h) | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103 al. 1, i) | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 103 al. 2, e) | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 107 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 112 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 112 al. 2 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 114 al. 1 | modifié | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 114 al. 2 | abrogé | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 114a | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 114b | introduit | 12.09.2019 | 01.01.2020 | 2019_073 |
 
-[^1]: Actuellement: Direction de l'économie et de l'emploi.
+[^1]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 [^2]: Actuellement: Service public de l'emploi.
-[^3]: Actuellement: Service de la formation professionnelle.
-[^4]: Actuellement: Service de l'orientation professionnelle et de la formation des adultes.
-[^5]: OLT 5; RS 822.115.
-[^6]: Actuellement: Service de la population et des migrants.
-[^7]: Actuellement: Service de l'action sociale.
-[^8]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2011 (ACE 30.11.2010).
+[^3]: Actuellement: Service de la santé publique.
+[^4]: Actuellement: Service de la statistique et de la donnée.
+[^5]: Actuellement: Service de la formation professionnelle.
+[^6]: Actuellement: Service de l'orientation professionnelle et de la formation des adultes.
+[^7]: Approuvé par le Conseil fédéral le 20.06.2018 avec la réserve suivante: "l'article 32 al. 1 let. e LEMT doit être interprété conformément au droit fédéral dans le sens que les compétences de contrôle de l'organe de compensation sont réservées" (ROF INFO 2022-07).
+[^8]: Approuvé par le Conseil fédéral le 20.06.2018 avec la réserve suivante: "l'article 33 al. 3 doit être interprété conformément à l'article 85 let. f LACI ainsi qu'aux prescriptions de l'ordonnance sur le système d'information en matière de placement et de statistique du marché du travail du 1<sup>er</sup> novembre 2006 (Ordonnance PLASTA; RS 823.114) dans la mesure où il concernerait des données traitées dans le système PLASTA "(ROF INFO 2022-07).
+[^9]: Actuellement: Service de la population et des migrants.
+[^10]: Actuellement: Service de l'action sociale.
+[^11]: Actuellement: Service public de l'emploi.
+[^12]: Actuellement: Service de l'action sociale
+[^13]: Approuvé par le Conseil fédéral le 20.06.2018 avec la réserve suivante: "l'article 99 al. 3 doit être interprété conformément à l'article 85 let. f LACI ainsi qu'aux prescriptions de l'ordonnance sur le système d'information en matière de placement et de statistique du marché du travail du 1<sup>er</sup> novembre 2006 (Ordonnance PLASTA; RS 823.114) dans la mesure où il concernerait des données traitées dans le système PLASTA " (ROF INFO 2022-07).
+[^14]: Approuvé par le Conseil fédéral le 20.06.2018 avec la réserve suivante: "l'article 101 al. 2 doit être interprété conformément à l'article 85 let. f LACI ainsi qu'aux prescriptions de l'ordonnance sur le système d'information en matière de placement et de statistique du marché du travail du 1<sup>er</sup> novembre 2006 (Ordonnance PLASTA; RS 823.114) dans la mesure où il concernerait des données traitées dans le système PLASTA " (ROF INFO 2022-07).
+[^15]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2011 (ACE 30.11.2010).

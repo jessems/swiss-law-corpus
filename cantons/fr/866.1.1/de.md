@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.1"
 title: "Gesetz über die Beschäftigung und den Arbeitsmarkt"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.1/versions/5939/show_as_json"
+version: "2020-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.1/versions/8126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Beschäftigung und den Arbeitsmarkt
 
 (BAMG)
 
-vom 06.10.2010 (Fassung in Kraft getreten am 01.01.2011)
+vom 06.10.2010 (Fassung in Kraft getreten am 01.01.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -122,15 +122,15 @@ beschliesst:
 - b) Es verfasst und übermittelt die von den Bundesbehörden verlangten Mitteilungen und Berichte in seinem Zuständigkeitsbereich .
 - c) Es verfasst die von der Direktion verlangten Tätigkeitsberichte.
 
-###### Art. 8 Regionale Arbeitsvermittlungszentren
+###### Art. 8 Regionale Arbeitsvermittlungszentren (RAV)
 
-<sup>1</sup> Die regionalen Arbeitsvermittlungszentren (regionale Zentren) werden gemäss den Bestimmungen des AVIG errichtet, geführt und beaufsichtigt.
+<sup>1</sup> Die regionalen Arbeitsvermittlungszentren (RAV) werden gemäss den Bestimmungen des AVIG errichtet, geführt und beaufsichtigt.
 
 <sup>2</sup> Sie stehen den Stellensuchenden und den Arbeitslosen sowie den Unternehmen, die Personal suchen, zur Verfügung.
 
 <sup>3</sup> Sie beraten, kontrollieren und vermitteln die Stellensuchenden und erlassen Verfügungen in ihren Zuständigkeitsbereichen. Sie gewährleisten den ständigen Kontakt mit den Arbeitgeberinnen und Arbeitgebern.
 
-<sup>4</sup> Der Staatsrat entscheidet nach Anhören der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt über die Zahl der regionalen Arbeitsvermittlungszentren.
+<sup>4</sup> Der Staatsrat entscheidet nach Anhören der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt über die Zahl der RAV.
 
 ###### Art. 9 Logistik der arbeitsmarktlichen Massnahmen
 
@@ -176,7 +176,7 @@ beschliesst:
 
 ###### Art. 14 Vertrauensärztinnen und Vertrauensärzte
 
-<sup>1</sup> Das für Gesundheitsfragen zuständige Amt bezeichnet im Bereich der Arbeitsmedizin, des Gesundheitsschutzes und der Hygiene am Arbeitsplatz eine oder mehrere Vertrauensärztinnen oder einen oder mehrere Vertrauensärzte.
+<sup>1</sup> Das für Gesundheitsfragen zuständige Amt[^3] bezeichnet im Bereich der Arbeitsmedizin, des Gesundheitsschutzes und der Hygiene am Arbeitsplatz eine oder mehrere Vertrauensärztinnen oder einen oder mehrere Vertrauensärzte.
 
 <sup>2</sup> Die Vertrauensärztinnen und Vertrauensärzte verpflichten sich, ihren Auftrag unabhängig und in Beachtung der Berufsethik zu erfüllen.
 
@@ -188,19 +188,19 @@ beschliesst:
 
 <sup>6</sup> Die Vertrauensärztinnen und Vertrauensärzte arbeiten mit den übrigen Sozialversicherungseinrichtungen, insbesondere mit den für die Invalidenversicherung und die Sozialhilfe zuständigen Behörden, zusammen.
 
-###### Art. 15 Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt – Errichtung, Organisation und Stellung
+###### Art. 15 Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt (BAMK) – Errichtung, Organisation und Stellung
 
-<sup>1</sup> Es wird eine kantonale Kommission für die Beschäftigung und den Arbeitsmarkt geschaffen; diese behandelt Fragen der Beschäftigung und des Arbeitsmarkts sowie der Arbeitslosigkeit und der Eingliederung von Stellensuchenden, die keine Leistungen gemäss AVIG beanspruchen können.
+<sup>1</sup> Es wird eine kantonale Kommission für die Beschäftigung und den Arbeitsmarkt (BAMK) geschaffen; diese behandelt Fragen der Beschäftigung und des Arbeitsmarkts sowie der Arbeitslosigkeit und der Eingliederung von Stellensuchenden, die keine Leistungen gemäss AVIG beanspruchen können.
 
-<sup>2</sup> Die Kommission setzt sich aus fünfzehn Mitgliedern zusammen. Sie werden vom Staatsrat auf Vorschlag der Sozialpartner und der Direktion bezeichnet. Vier Mitglieder vertreten die Arbeitgebervereinigungen, vier die Arbeitnehmervereinigungen, zwei die Bezirke und die Gemeinden und fünf Mitglieder, darunter die Präsidentin oder der Präsident, den Staat.
+<sup>2</sup> Die BAMK setzt sich aus fünfzehn Mitgliedern zusammen. Sie werden vom Staatsrat auf Vorschlag der Sozialpartner und der Direktion bezeichnet. Vier Mitglieder vertreten die Arbeitgebervereinigungen, vier die Arbeitnehmervereinigungen, zwei die Bezirke und die Gemeinden und fünf Mitglieder, darunter die Präsidentin oder der Präsident, den Staat.
 
-<sup>3</sup> Die Kommission wird von der Vorsteherin oder dem Vorsteher der Direktion präsidiert. Sie ist der Direktion administrativ zugewiesen, das Amt führt das Sekretariat.
+<sup>3</sup> Die BAMK wird von der Vorsteherin oder dem Vorsteher der Direktion präsidiert. Sie ist der Direktion administrativ zugewiesen, das Amt führt das Sekretariat.
 
-<sup>4</sup> Die Öffentliche Arbeitslosenkasse, das für die Berufsbildung zuständige Amt[^3] und das für die Berufsberatung zuständige Amt[^4] sind mit beratender Stimme in der Kommission vertreten.
+<sup>4</sup> Die Öffentliche Arbeitslosenkasse, das für die Statistik zuständige Amt[^4], das für die Berufsbildung zuständige Amt[^5] und das für die Berufsberatung zuständige Amt[^6] sind mit beratender Stimme in der BAMK vertreten.
 
-###### Art. 16 Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt – Befugnisse und Kompetenzen
+###### Art. 16 BAMK – Befugnisse und Kompetenzen
 
-<sup>1</sup> Die Kommission erfüllt die Aufgaben der tripartiten Kommissionen gemäss AVIG. Sie ist für den Bereich der Vertrags- und Arbeitsvermittlungspolitik zuständig.
+<sup>1</sup> Die BAMK erfüllt die Aufgaben der tripartiten Kommissionen gemäss AVIG. Sie ist für den Bereich der Vertrags- und Arbeitsvermittlungspolitik zuständig.
 
 <sup>2</sup> Sie hat ferner folgende Befugnisse:
 
@@ -216,17 +216,17 @@ beschliesst:
 - j) Sie wird über die Schlussfolgerungen des zuhanden der Direktion verfassten Revisionsberichts über den kantonalen Beschäftigungsfonds informiert.
 - k) Sie erfüllt alle weiteren Aufgaben, die ihr durch dieses Gesetz übertragen werden.
 
-###### Art. 17 Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt – Arbeitsweise
+###### Art. 17 BAMK – Arbeitsweise
 
-<sup>1</sup> Die Kommission tagt mindestens zweimal im Jahr und so oft es die Präsidentin oder der Präsident für nötig erachtet. Sie muss ausserdem einberufen werden, wenn drei Mitglieder dies verlangen.
+<sup>1</sup> Die BAMK tagt mindestens zweimal im Jahr und so oft es die Präsidentin oder der Präsident für nötig erachtet. Sie muss ausserdem einberufen werden, wenn drei Mitglieder dies verlangen.
 
 <sup>2</sup> Sie ist nur verhandlungsfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
-<sup>3</sup> Die Kommission trifft ihre Entscheidungen mit der Mehrheit der stimmenden Mitglieder. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+<sup>3</sup> Die BAMK trifft ihre Entscheidungen mit der Mehrheit der stimmenden Mitglieder. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
 
-###### Art. 18 Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt – Unterkommissionen
+###### Art. 18 BAMK – Unterkommissionen
 
-<sup>1</sup> Die Kommission kann sich für die Bearbeitung unterschiedlicher Zuständigkeits- und Kompetenzbereiche in Unterkommissionen aufteilen.
+<sup>1</sup> Die BAMK kann sich für die Bearbeitung unterschiedlicher Zuständigkeits- und Kompetenzbereiche in Unterkommissionen aufteilen.
 
 <sup>2</sup> Sie legt die Arbeitsweise dieser Unterkommissionen fest.
 
@@ -290,7 +290,7 @@ beschliesst:
 
 ###### Art. 28 Freie Stellen
 
-<sup>1</sup> Bei andauernder erheblicher Arbeitslosigkeit kann der Staatsrat auf Ersuchen der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt verlangen, dass die freien Stellen in besonders betroffenen Branchen, Berufen oder Regionen dem Amt gemeldet werden müssen.
+<sup>1</sup> Bei andauernder erheblicher Arbeitslosigkeit kann der Staatsrat auf Ersuchen der BAMK verlangen, dass die freien Stellen in besonders betroffenen Branchen, Berufen oder Regionen dem Amt gemeldet werden müssen.
 
 <sup>2</sup> Die Meldung muss gleichzeitig mit der Ausschreibung in den Medien auf dem dafür vorgesehenen Formular gemacht werden.
 
@@ -298,11 +298,11 @@ beschliesst:
 
 ###### Art. 29 Meldung von Entlassungen und Betriebsschliessungen
 
-<sup>1</sup> Die Arbeitgeberinnen und Arbeitgerber müssen dem Amt die Entlassungen und die Betriebsschliessungen nach den Bestimmungen der einschlägigen Bundesgesetzgebung melden, sobald sechs Arbeitnehmerinnen und Arbeitnehmer betroffen sind.
+<sup>1</sup> Die Arbeitgeberinnen und Arbeitgeber müssen dem Amt die Entlassungen und die Betriebsschliessungen nach den Bestimmungen der einschlägigen Bundesgesetzgebung melden, sobald sechs Arbeitnehmerinnen und Arbeitnehmer betroffen sind.
 
 <sup>2</sup> Die Meldung muss spätestens am Tag, an dem den Arbeitnehmerinnen und Arbeitnehmern die Kündigung mitgeteilt wird, mit dem dafür vorgesehenen Formular gemacht werden.
 
-<sup>3</sup> Das Amt sorgt dafür, dass die Arbeitgeberinnen und Arbeitgeber einen Sozialplan ausarbeiten, sofern ein solcher im Bundesrecht oder in einem Gesamtarbeitsvertrag vorgesehen wird. Es stellt ihnen seine Dienste zur Verfügung, um die berufliche Eingliederung der Arbeitnehmerinnen und Arbeitnehmer zu gewährleisten, insbesondere indem es die Mitarbeiterinnen und Mitarbeiter seiner regionalen Zentren in die betroffenen Betriebe sendet.
+<sup>3</sup> Das Amt sorgt dafür, dass die Arbeitgeberinnen und Arbeitgeber einen Sozialplan ausarbeiten, sofern ein solcher im Bundesrecht oder in einem Gesamtarbeitsvertrag vorgesehen wird. Es stellt ihnen seine Dienste zur Verfügung, um die berufliche Eingliederung der Arbeitnehmerinnen und Arbeitnehmer zu gewährleisten, insbesondere indem es die Mitarbeiterinnen und Mitarbeiter seiner RAV in die betroffenen Betriebe sendet.
 
 <sup>4</sup> Die bundesrechtlichen Strafbestimmungen über Verletzungen der Meldepflicht bleiben vorbehalten.
 
@@ -316,10 +316,10 @@ beschliesst:
 
 <sup>1</sup> Das Amt hat namentlich folgende Befugnisse:
 
-- a) Es übt die Entscheidbefugnisse nach AVIG sowie alle weiteren Befugnisse aus, die ihm von der Bundesgesetzgebung übertragen werden, soweit diese nicht an die regionalen Zentren abgetreten werden.
-- b) Es organisiert, leitet und überwacht die regionalen Zentren gemäss der Bundesgesetzgebung.
-- c) Es sorgt für den Vollzug des Leistungsauftrags, den der Bund den regionalen Zentren und der Logistik der arbeitsmarktlichen Massnahmen erteilt.
-- d) Es koordiniert und genehmigt die Tätigkeit der regionalen Zentren und erlässt die Weisungen für den Vollzug.
+- a) Es übt die Entscheidbefugnisse nach AVIG sowie alle weiteren Befugnisse aus, die ihm von der Bundesgesetzgebung übertragen werden, soweit diese nicht an die RAV abgetreten werden.
+- b) Es organisiert, leitet und überwacht die RAV gemäss der Bundesgesetzgebung.
+- c) Es sorgt für den Vollzug des Leistungsauftrags, den der Bund den RAV und der Logistik der arbeitsmarktlichen Massnahmen erteilt.
+- d) Es koordiniert und genehmigt die Tätigkeit der RAV und erlässt die Weisungen für den Vollzug.
 - e) Es überträgt die Befugnis für die An- und Abmeldung der Stellensuchenden an die Gemeinden, soweit das Bundesrecht dem nicht entgegensteht.
 - f) Es erstellt einen Rahmenplan über die arbeitsmarktlichen Massnahmen gemäss Bundesrecht und stellt deren Finanzierung mit Hilfe der Beiträge des Bundes und des über den kantonalen Beschäftigungsfonds gewährten Beitrags des Kantons sicher.
 - g) Es bietet den Stellensuchenden ausreichend Massnahmen zur Qualifizierung, Weiterbildung und Umschulung an und sorgt für die zweckmässige Verwaltung der dazu eingesetzten finanziellen Mittel.
@@ -333,30 +333,32 @@ beschliesst:
 
 <sup>2</sup> Es nimmt alle Aufgaben wahr, die nicht ausdrücklich einer anderen Behörde zugewiesen werden.
 
-###### Art. 32 Befugnisse der regionalen Zentren – Im Allgemeinen
+<sup>3</sup> Das Amt kann gewisse kantonale Aufgaben delegieren, sofern es sich nicht um Aufgaben im Rahmen des Vollzugs der Bundesgesetzgebung handelt.
 
-<sup>1</sup> Die regionalen Zentren vollziehen den von den zuständigen Bundesbehörden festgelegten Leistungsauftrag. Sie haben namentlich folgende Befugnisse:
+###### Art. 32 Befugnisse der RAV – Im Allgemeinen
 
-- a) Sie sind für die An- und Abmeldung der Stellensuchenden zuständig, soweit diese Befugnis nicht delegiert wurde, und nehmen eine Vorprüfung der Vermittlungsfähigkeit dieser Personen vor. Das Reglement legt das Verfahren fest.
+<sup>1</sup> Die RAV vollziehen den von den zuständigen Bundesbehörden festgelegten Leistungsauftrag. Sie haben namentlich folgende Befugnisse:
+
+- a) Sie sind für die An- und Abmeldung der Stellensuchenden zuständig und nehmen eine Vorprüfung der Vermittlungsfähigkeit dieser Personen vor. Das Reglement legt das Verfahren fest.
 - b) Sie beraten die Stellensuchenden und Arbeitslosen bei der Arbeitssuche.
 - c) Sie vermitteln den stellensuchenden und arbeitslosen Personen Arbeit und besetzen die von den Arbeitgeberinnen und Arbeitgebern gemeldeten freien Stellen wieder.
 - d) Sie weisen die Betroffenen den arbeitsmarktlichen Massnahmen zu, die geeignet sind, eine rasche und dauerhafte Eingliederung zu begünstigen.
-- e) Sie kontrollieren Arbeitgeberinnen und Arbeitgeber sowie Stellensuchende und Arbeitslose, um Missbräuche zu bekämpfen.
+- e) Sie kontrollieren Arbeitgeberinnen und Arbeitgeber sowie Stellensuchende und Arbeitslose, um Missbräuche zu bekämpfen[^7].
 - f) Sie weisen auf Missbräuche seitens der Unternehmen, der öffentlich-rechtlichen Körperschaften und der nicht gewinnorientierten Institutionen hin.
 
-<sup>2</sup> Die regionalen Zentren sorgen für eine wirksame Zusammenarbeit mit der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt und den betroffenen Kreisen in ihrer Region.
+<sup>2</sup> Die RAV sorgen für eine wirksame Zusammenarbeit mit der BAMK und den betroffenen Kreisen in ihrer Region.
 
-###### Art. 33 Befugnisse der regionalen Zentren – Koordination
+###### Art. 33 Befugnisse der RAV – Koordination
 
-<sup>1</sup> Die regionalen Zentren koordinieren ihre Tätigkeit mit den regionalen Sozialdiensten und jenen Sozialdiensten, die darauf spezialisiert sind, die Vermittlung von Stellensuchenden zu fördern. Der Inhalt und die Modalitäten dieser Zusammenarbeit werden in einer Vereinbarung geregelt.
+<sup>1</sup> Die RAV koordinieren ihre Tätigkeit mit den regionalen Sozialdiensten und jenen Sozialdiensten, die darauf spezialisiert sind, die Vermittlung von Stellensuchenden zu fördern. Der Inhalt und die Modalitäten dieser Zusammenarbeit werden in einer Vereinbarung geregelt.
 
 <sup>2</sup> Sie koordinieren ausserdem ihre Tätigkeit mit den für Berufsberatung und Berufsbildung zuständigen Ämtern, um die berufliche Eingliederung der Stellensuchenden zu erleichtern, namentlich wenn eine berufliche Umschulung nötig ist.
 
-<sup>3</sup> Im Rahmen der Koordination ihrer Tätigkeit können die regionalen Zentren mit den betroffenen Dienststellen Daten der Stellensuchenden austauschen.
+<sup>3</sup> Im Rahmen der Koordination ihrer Tätigkeit können die RAV gemäss den Bestimmungen des Bundesrechts mit den betroffenen Dienststellen Daten der Stellensuchenden austauschen[^8].
 
-###### Art. 34 Befugnisse der regionalen Zentren – Haftung
+###### Art. 34 Befugnisse der RAV – Haftung
 
-<sup>1</sup> Der Staat haftet für die regionalen Zentren dem Bund gegenüber gemäss Bundesgesetzgebung.
+<sup>1</sup> Der Staat haftet für die RAV dem Bund gegenüber gemäss Bundesgesetzgebung.
 
 ###### Art. 35 Öffentliche Arbeitslosenkasse – Organisation
 
@@ -374,9 +376,9 @@ beschliesst:
 
 ###### Art. 37 Öffentliche Arbeitslosenkasse – Bezügerinnen und Bezüger
 
-<sup>1</sup> Die Öffentliche Kasse steht allen Personen offen, die ihren Wohnsitz im Kanton Freiburg haben oder die im Kanton Freiburg arbeiten oder zuletzt gearbeitet haben.
+<sup>1</sup> Die Öffentliche Kasse steht allen Personen offen, die ihren Wohnsitz im Kanton Freiburg haben, sowie den versicherten Grenzgängerinnen und Grenzgängern, die im Kanton Freiburg arbeiten.
 
-<sup>2</sup> Sie steht ausserdem den Unternehmen im Kanton zur Auszahlung der Kurzarbeits- und Schlechtwetterentschädigungen zur Verfügung.
+<sup>2</sup> Sie steht ausserdem den Unternehmen im Kanton zur Auszahlung der Kurzarbeits- und Schlechtwetterentschädigungen für alle betroffenen Arbeitnehmerinnen und Arbeitnehmer, unabhängig von deren Wohnort, zur Verfügung.
 
 <sup>3</sup> Sie ist allein zuständig für die Auszahlung der Insolvenzentschädigungen.
 
@@ -473,7 +475,7 @@ beschliesst:
 
 ###### Art. 50 Jugendarbeitsschutz
 
-<sup>1</sup> Der Staatsrat regelt die Verfahren für die Meldungen und Bewilligungen nach der Bundesgesetzgebung über den Jugendarbeitsschutz.[^5]
+<sup>1</sup> Der Staatsrat regelt die Verfahren für die Meldungen und Bewilligungen nach der Bundesgesetzgebung über den Jugendarbeitsschutz.
 
 ###### Art. 51 Genehmigung der Betriebsordnung
 
@@ -519,7 +521,7 @@ beschliesst:
 
 ###### Art. 57 Koordinationsstelle
 
-<sup>1</sup> Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt gewährleistet die Zusammenarbeit zwischen den Behörden und den Arbeitgeber- und Arbeitnehmerorganisationen.
+<sup>1</sup> Die BAMK gewährleistet die Zusammenarbeit zwischen den Behörden und den Arbeitgeber- und Arbeitnehmerorganisationen.
 
 <sup>2</sup> Sie hat folgende Aufgaben:
 
@@ -565,9 +567,9 @@ beschliesst:
 
 <sup>2</sup> Er erlässt Normalarbeitsverträge für Arbeitnehmerinnen und Arbeitnehmer in der Landwirtschaft und im Hausdienst sowie in den Wirtschaftszweigen, in denen ein Bedarf besteht.
 
-###### Art. 63 Normalarbeitsverträge – Befugnisse der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt
+###### Art. 63 Normalarbeitsverträge – Befugnisse der BAMK
 
-<sup>1</sup> Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt erfüllt ihre Aufgaben gemäss Bundesgesetzgebung (Art. 360b OR).
+<sup>1</sup> Die BAMK erfüllt ihre Aufgaben gemäss Bundesgesetzgebung (Art. 360b OR).
 
 <sup>2</sup> Sie muss ferner:
 
@@ -609,7 +611,7 @@ beschliesst:
 
 - a) Es führt über die Arbeitsmarktüberwachung alle Kontrollen durch, die nicht ausdrücklich einer anderen, durch die eidgenössische oder kantonale Gesetzgebung bezeichneten Behörde übertragen werden. Es kann bei Bedarf die Unterstützung der Gemeindebehörden oder anderer staatlicher Behörden anfordern.
 - b) Es entscheidet über Verwaltungssanktionen gemäss der Bundesgesetzgebung.
-- c) Es leitet die Kontrollberichte und seine Verfügungen an die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt weiter.
+- c) Es leitet die Kontrollberichte und seine Verfügungen an die BAMK weiter.
 - d) Es entscheidet über Streitigkeiten, insbesondere über die Streitfälle nach Artikel 360b Abs. 5 OR.
 - e) Es erfüllt alle übrigen Aufgaben, die durch dieses Gesetz nicht ausdrücklich einer anderen Behörde übertragen werden.
 
@@ -617,11 +619,11 @@ beschliesst:
 
 ###### Art. 68 Befugnisse des für den Vollzug des Ausländerrechts zuständigen Amts
 
-<sup>1</sup> Das für den Vollzug des Ausländerrechts zuständige Amt[^6] ist für das Meldeverfahren im Sinne der Bundesgesetzgebung zuständig.
+<sup>1</sup> Das für den Vollzug des Ausländerrechts zuständige Amt[^9] ist für das Meldeverfahren im Sinne der Bundesgesetzgebung zuständig.
 
 <sup>2</sup> Es empfängt insbesondere alle Meldungen, die nicht direkt den zuständigen Bundesbehörden elektronisch zugestellt werden.
 
-<sup>3</sup> Es informiert die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt innert zwei Tagen über jede Meldung, die ihm zugestellt wird, und registriert die vollständige Meldung unverzüglich im Zentralen Migrationsinformationssystem (ZEMIS).
+<sup>3</sup> Es informiert die BAMK innert zwei Tagen über jede Meldung, die ihm zugestellt wird, und registriert die vollständige Meldung unverzüglich im Zentralen Migrationsinformationssystem (ZEMIS).
 
 ###### Art. 69 Zwangsmassnahmen der Verwaltungsbehörden
 
@@ -633,15 +635,15 @@ beschliesst:
 
 ###### Art. 70 Staatsrat
 
-<sup>1</sup> Der Staatsrat legt auf Antrag der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt periodisch die Strategie des Kantons bei der Bekämpfung der Schwarzarbeit fest.
+<sup>1</sup> Der Staatsrat legt auf Antrag der BAMK periodisch die Strategie des Kantons bei der Bekämpfung der Schwarzarbeit fest.
 
-###### Art. 71 Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt
+###### Art. 71 BAMK
 
-<sup>1</sup> Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt definiert die Ziele und Aktionspläne des Kantons bei der Bekämpfung der Schwarzarbeit.
+<sup>1</sup> Die BAMK definiert die Ziele und Aktionspläne des Kantons bei der Bekämpfung der Schwarzarbeit.
 
 ###### Art. 72 Amt – Aufgaben
 
-<sup>1</sup> Das Amt führt mit Hilfe der Arbeitsmarktüberwachung Kontrollen gemäss der Bundesgesetzgebung durch.
+<sup>1</sup> Das Amt führt mit Hilfe der Arbeitsmarktüberwachung Kontrollen gemäss der Bundesgesetzgebung durch und stellt die Koordination der Massnahmen zur Bekämpfung der Schwarzarbeit sicher.
 
 <sup>2</sup> Bei Bedarf kann es die Dienste aussenstehender Fachpersonen beanspruchen.
 
@@ -653,11 +655,11 @@ beschliesst:
 
 ###### Art. 73 Amt – Befugnisse
 
-<sup>1</sup> Das Amt verfügt Sanktionen im Bereich des öffentlichen Beschaffungswesens und der Finanzhilfen gemäss den Gesetzgebungen des Bundes und des Kantons. Es stützt sich dabei auf die von den Verwaltungs- und Gerichtsbehörden festgestellten Verstösse in den kontrollierten Bereichen. Die zuständigen Behörden liefern ihm die nötigen Informationen, damit es feststellen kann, ob die betroffenen Unternehmen Finanzhilfen des Bundes oder des Kantons erhalten.
+<sup>1</sup> Das Amt spricht Massnahmen des Verwaltungszwangs im Sinne von Artikel 77 und Verwaltungssanktionen im Sinne von Artikel 77a dieses Gesetzes aus.
 
 <sup>2</sup> Es erlässt seine Verfügungen nach dem Gesetz über die Verwaltungsrechtspflege (VRG).
 
-<sup>3</sup> Das Amt stellt der zuständigen Bundesbehörde, den betreffenden kantonalen Behörden und der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt eine Kopie seiner Verfügungen zu. Die Kommission leitet diese an die betreffenden paritätischen Organe weiter.
+<sup>3</sup> Das Amt stellt der zuständigen Bundesbehörde, den betreffenden kantonalen Behörden und der BAMK eine Kopie seiner Verfügungen zu. Die BAMK leitet diese an die betreffenden paritätischen Organe weiter.
 
 ###### Art. 74 Kontrollen
 
@@ -665,9 +667,70 @@ beschliesst:
 
 <sup>2</sup> Sie werden gemäss den Bestimmungen der Bundesgesetzgebung ausgeführt.
 
+###### Art. 74a Arbeitsmarktüberwachung – Eigenschaft als Beamtin oder Beamter der Gerichtspolizei
+
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung haben die Eigenschaft von Beamtinnen und Beamten der Gerichtspolizei im Sinne der Strafprozessordnung (StPO).
+
+###### Art. 74b Unterstellung bei der gerichtspolizeilichen Tätigkeit
+
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung unterstehen bei der Ausführung ihrer gerichtspolizeilichen Aufgaben im Sinne von Artikel 74a Abs. 1 und 74e Abs. 2 dieses Gesetzes der mit der Sache befassten Behörde der Strafrechtspflege oder, falls keine Strafrechtspflegebehörde damit befasst ist, der Generalstaatsanwältin oder dem Generalstaatsanwalt.
+
+###### Art. 74c Vereidigung
+
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung sind der Direktion unterstellt und leisten den Eid oder das feierliche Versprechen vor der Direktionsvorsteherin oder dem Direktionsvorsteher.
+
+<sup>2</sup> Für die Erfüllung ihrer gerichtspolizeilichen Aufgaben leisten sie den Eid oder das feierliche Versprechen vor der Vorsteherin oder dem Vorsteher der für die Kantonspolizei zuständigen Direktion.
+
+###### Art. 74d Aufgaben
+
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung haben die Aufgabe, Verstössen gegen das Arbeitsgesetz, das Entsendegesetz und das Schwarzarbeitsgesetz vorzubeugen, sie festzustellen, zu untersuchen, zu sanktionieren und anzuzeigen.
+
+<sup>2</sup> Der Staatsrat erlässt im Reglement die Dienstmodalitäten der Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung.
+
+###### Art. 74e Befugnisse
+
+<sup>1</sup> Gemäss Bundesrecht über die Bekämpfung der Schwarzarbeit haben die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung die Befugnis:
+
+- a) Betriebe oder Arbeitsplätze während der Arbeitszeit der dort tätigen Personen zu betreten;
+- b) von den Arbeitgeberinnen und Arbeitgebern sowie den Arbeitnehmerinnen und Arbeitnehmern alle erforderlichen Auskünfte zu verlangen;
+- c) alle erforderlichen Unterlagen zu konsultieren und zu kopieren;
+- d) die Identität der Arbeitnehmerinnen und Arbeitnehmer zu überprüfen;
+- e) sich die Aufenthalts- und Arbeitsbewilligungen vorweisen zu lassen.
+
+<sup>2</sup> Unter den in der StPO vorgesehenen Voraussetzungen dürfen sie ausserdem:
+
+- a) jede der Schwarzarbeit verdächtigte Person und jeden Ort, an dem eine derartige Tätigkeit vermutet wird, überwachen und observieren;
+- b) jede der Schwarzarbeit verdächtigte Person sowie die Klägerschaft und Auskunftspersonen einvernehmen (Art. 157 ff. StPO);
+- c) im Auftrag der Staatsanwaltschaft Zeugen einvernehmen;
+- d) Beweismittel beschlagnahmen (Art. 263 ff. StPO).
+
+<sup>3</sup> Sie dürfen weder Gewalt noch Zwangsmassnahmen anwenden, die über die Massnahmen nach Absatz 2 und Artikel 77 dieses Gesetzes hinausgehen.
+
+###### Art. 74f Ausweis
+
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung haben sich auszuweisen.
+
+<sup>2</sup> Sie haben zu diesem Zweck einen Dienstausweis, den sie unaufgefordert vorweisen; diese Pflicht gilt nicht im Falle einer Überwachung und einer Observation im Sinne von Artikel 74e Abs. 2 Bst. a dieses Gesetzes.
+
+###### Art. 74g Aufsichtsbeschwerde
+
+<sup>1</sup> Wer Grund hat, sich über eine Massnahme einer Inspektorin oder eines Inspektors der Arbeitsmarktüberwachung oder über eine Handlung im Zusammenhang damit zu beschweren, kann sich innert zehn Tagen an die Direktion wenden.
+
+<sup>2</sup> Die Direktion entscheidet über die Begründetheit der Beschwerde.
+
+<sup>3</sup> Ihr Entscheid kann mit Beschwerde beim Kantonsgericht angefochten werden.
+
+<sup>4</sup> Vorbehalten bleibt die Beschwerde gemäss der StPO gegen Verfahrenshandlungen im Sinne von Artikel 74e Abs. 2 dieses Gesetzes.
+
+###### Art. 74h Ausrüstung
+
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung erhalten vom Staat die für die Erfüllung ihrer Aufgaben erforderliche Ausrüstung.
+
+<sup>2</sup> Sie leisten ihren Dienst unbewaffnet.
+
 ###### Art. 75 Delegation der Kontrolltätigkeiten
 
-<sup>1</sup> Die Kontrolltätigkeiten können auf Antrag der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt gemäss der Bundesgesetzgebung delegiert werden.
+<sup>1</sup> Die Kontrolltätigkeiten können auf Antrag der BAMK gemäss der Bundesgesetzgebung delegiert werden; davon ausgenommen sind die gerichtspolizeilichen Tätigkeiten im Sinne von Artikel 74e Abs. 2 dieses Gesetzes.
 
 <sup>2</sup> Die Delegation von Kontrolltätigkeiten wird im Einzelnen in einem Leistungsauftrag zwischen dem Amt und dem beauftragten Dritten geregelt.
 
@@ -675,23 +738,55 @@ beschliesst:
 
 <sup>4</sup> Wird die Kontrolltätigkeit an Dritte delegiert, so stellt das Amt sicher, dass die kontrollierenden Personen in keinem direkten wirtschaftlichen Konkurrenzverhältnis zu den kontrollierten Personen stehen.
 
+###### Art. 75a Legitimation Dritter
+
+<sup>1</sup> Dritte, denen die Kontrolltätigkeit im Sinne von Artikel 75 dieses Gesetzes delegiert wurde, müssen sich nach Artikel 74c Abs. 1 vereidigen lassen und erhalten einem Legitimationsausweis nach Artikel 74f.
+
+<sup>2</sup> Sofern im Leistungsauftrag nach Artikel 75 Abs. 2 oder im Reglement nichts anderes vorgesehen ist, haben die Inspektorinnen und Inspektoren von beauftragten Dritten dieselben Rechte und Pflichten wie die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung.
+
 ###### Art. 76 Kontrollprotokoll und Anzeigerapport
 
 <sup>1</sup> Das Kontrollprotokoll wird gemäss den Vorschriften des Bundesgesetzes verfasst und weitergeleitet. Es wird unverzüglich an das Amt weitergeleitet, das gegebenenfalls einen Anzeigerapport erstellt.
 
-<sup>2</sup> Der Anzeigerapport informiert über die festgestellten Verstösse und die Identität der betroffenen Personen. Er wird zusammen mit dem Kontrollprotokoll an die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt und an die Entscheidbehörden weitergeleitet.
+<sup>2</sup> Der Anzeigerapport informiert über die festgestellten Verstösse und die Identität der betroffenen Personen. Er wird zusammen mit dem Kontrollprotokoll an die BAMK und an die Entscheidbehörden weitergeleitet.
 
-<sup>3</sup> Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt leitet den Anzeigerapport an die betreffenden paritätischen Kommissionen weiter.
+<sup>3</sup> Die BAMK leitet den Anzeigerapport an die betreffenden paritätischen Kommissionen weiter.
 
-<sup>4</sup> In seinem Anzeigerapport ersucht das Amt die betreffenden Behörden, über die festgestellten Verstösse zu entscheiden. Diese informieren das Amt und die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt über ihre Entscheide und die ausgesprochenen Sanktionen gemäss den Vorschriften des Bundesrechts, damit das Amt die Sanktionen aussprechen kann, die in seinen Zuständigkeitsbereich fallen (Art. 73 Abs. 1 dieses Gesetzes).
+<sup>4</sup> In seinem Anzeigerapport ersucht das Amt die betreffenden Behörden, über die festgestellten Verstösse zu entscheiden. Diese informieren das Amt und die BAMK über ihre Entscheide und die ausgesprochenen Sanktionen gemäss den Vorschriften des Bundesrechts, damit das Amt die Sanktionen aussprechen kann, die in seinen Zuständigkeitsbereich fallen (Art. 73 Abs. 1 dieses Gesetzes).
 
-<sup>5</sup> Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt informiert die betreffenden paritätischen Kommissionen über die ausgesprochenen Sanktionen.
+<sup>5</sup> Die BAMK informiert die betreffenden paritätischen Kommissionen über die ausgesprochenen Sanktionen.
 
 ###### Art. 77 Zwangsmassnahmen der Verwaltungsbehörden
 
-<sup>1</sup> Besteht ein Verdacht auf Schwarzarbeit und weigert sich der Betrieb, bei der Feststellung des Sachverhalts mitzuwirken, so kann das Amt umgehend die Einstellung des Betriebs anordnen.
+<sup>1</sup> Besteht ein Verdacht auf Schwarzarbeit oder weigert sich der Betrieb, bei der Feststellung des Sachverhalts mitzuwirken, so kann das Amt:
 
-<sup>2</sup> Das Einstellungsverfahren wird im Reglement festgelegt.
+- a) jedem Betrieb, bei dem vermutet wird, dass er die Bestimmungen gegen Schwarzarbeit nicht einhält, den Zugang zu einem Arbeitsort verbieten;
+- b) umgehend die Einstellung des Betriebs anordnen.
+
+<sup>1a</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung können vorsorglich und vereinfacht die Massnahmen nach Absatz 1 verfügen.
+
+<sup>1b</sup> Eine Person, die eine Arbeit direkt an Personen vergibt und sie für ihre Arbeit bezahlt, handelt als Arbeitgeber. Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung sind ermächtigt, provisorische Massnahmen nach Absatz 1 zu verfügen.
+
+<sup>2</sup> Für jede vorsorgliche Massnahme muss das Amt anschliessend eine Verfügung erlassen.
+
+<sup>3</sup> Das Verfahren gemäss den Absätzen 1, 1a, 1b und 2 wird im Reglement festgelegt.
+
+<sup>4</sup> Bei einem Einsatz von mehreren Behörden an einem Arbeitsort kann die zuständige Oberamtfrau oder der zuständige Oberamtmann, falls keine Behörde der Strafrechtspflege mit der Sache befasst ist, die Koordination der Tätigkeiten übernehmen und die Massnahmen nach den Absätzen 1a und 1b anordnen.
+
+###### Art. 77a Verwaltungssanktionen
+
+<sup>1</sup> Gestützt auf die von den Verwaltungs- und Gerichtsbehörden festgestellten Verstösse in den kontrollierten Bereichen verfügt das Amt die folgenden Sanktionen:
+
+- a) einen Ausschluss von künftigen Aufträgen des öffentlichen Beschaffungswesens und eine allfällige Kürzung der gewährten Finanzhilfen gemäss den Gesetzgebungen des Bundes und des Kantons im Sinne von Artikel 13 BGSA;
+- b) eine Busse, die dem beschuldigten Unternehmen und/oder, im Falle einer erwiesenen Weitervergabe an Subunternehmen, dem Erstunternehmer im Sinne von Artikel 5 EntsG auferlegt wird und bis zu
+  -  20 % der bereinigten Angebotssumme bei Aufträgen des öffentlichen Beschaffungswesens oder
+  -  1'000'000 Franken in allen anderen Fällen beträgt.
+
+<sup>2</sup> Die zuständigen Behörden liefern ihm die nötigen Informationen, damit es feststellen kann, ob die betroffenen Unternehmen Finanzhilfen des Bundes oder des Kantons erhalten.
+
+<sup>3</sup> Bei wiederholten Verstössen kann das Amt die vorsorglichen Massnahmen nach Artikel 77 Abs. 1 dieses Gesetzes definitiv verfügen.
+
+<sup>4</sup> Wer Schwarzarbeit nach diesem Abschnitt fördert, kann mit Sanktionen im Sinne der Absätze 1–3 belegt werden.
 
 ###### Art. 78 Gebühren und Kosten
 
@@ -711,35 +806,35 @@ beschliesst:
 
 <sup>3</sup> Sie sind für Personen bestimmt, die ihren Anspruch auf Arbeitslosenentschädigung des Bundes ausgeschöpft haben oder die die Voraussetzungen für diese Entschädigung nicht erfüllen.
 
-<sup>4</sup> Die Massnahmen im Sinne dieses Abschnitts werden gemäss denselben qualitativen Grundsätzen bewilligt wie die Massnahmen für Arbeitslose, die gemäss Bundesgesetz entschädigt werden, sind aber für jedes regionale Zentrum kontingentiert.
+<sup>4</sup> Die Massnahmen im Sinne dieses Abschnitts werden gemäss denselben qualitativen Grundsätzen bewilligt wie die Massnahmen für Arbeitslose, die gemäss Bundesgesetz entschädigt werden, sind aber für jedes RAV kontingentiert.
 
 ###### Art. 80 Kontingente
 
 <sup>1</sup> Das Amt legt die Kontingente gestützt auf sein Jahresbudget fest, das unter Berücksichtigung des Vermögens, der Einnahmen und der Ausgaben des kantonalen Beschäftigungsfonds aufgestellt wird.
 
-<sup>2</sup> Diese Kontingente werden auf Vorschlag des Amts im Einvernehmen mit der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt namentlich im Verhältnis zur zivilrechtlichen Bevölkerung der Bezirke und der Anzahl Stellensuchenden, die ihren Anspruch auf Entschädigungen des Bundes ausgeschöpft haben, auf die regionalen Zentren und die Betreuungseinrichtung nach Artikel 86 Abs. 2 dieses Gesetzes verteilt.
+<sup>2</sup> Diese Kontingente werden auf Vorschlag des Amts im Einvernehmen mit der BAMK namentlich im Verhältnis zur zivilrechtlichen Bevölkerung der Bezirke und der Anzahl Stellensuchenden, die ihren Anspruch auf Arbeitslosenentschädigung ausgeschöpft haben, auf die RAV und die Betreuungseinrichtung nach Artikel 86 Abs. 2 dieses Gesetzes verteilt.
 
-<sup>3</sup> Die regionalen Zentren und die erwähnte Betreuungseinrichtung sorgen für die zweckmässige Nutzung der Kontingente.
+<sup>3</sup> Die RAV und die erwähnte Betreuungseinrichtung sorgen für die zweckmässige Nutzung der Kontingente.
 
 ###### Art. 81 Voraussetzungen für die Bewilligungserteilung
 
 <sup>1</sup> Das Reglement legt die Voraussetzungen und Kriterien für die Gewährung von kantonalen Massnahmen zur beruflichen Eingliederung fest.
 
-<sup>2</sup> Die Leistungsempfängerinnen und -empfänger können eine kantonale Massnahme beantragen, wenn sie seit mindestens drei Monaten beim regionalen Zentrum angemeldet sind.
+<sup>2</sup> Die Leistungsempfängerinnen und -empfänger können eine kantonale Massnahme beantragen, wenn sie seit mindestens drei Monaten beim RAV angemeldet sind.
 
 ###### Art. 82 Zuständige Behörde
 
-<sup>1</sup> Das regionale Zentrum ist für die Gewährung der kantonalen Massnahmen zuständig. Es wendet dabei Prioritätskriterien an.
+<sup>1</sup> Das RAV ist für die Gewährung der kantonalen Massnahmen zuständig. Es wendet dabei Prioritätskriterien an.
 
 <sup>2</sup> Das Reglement legt das Verfahren für die Gewährung der Massnahmen fest.
 
-<sup>3</sup> Auf Antrag der stellensuchenden Person erlässt das regionale Zentrum eine Verfügung gemäss den Vorschriften des Verwaltungsverfahrens.
+<sup>3</sup> Auf Antrag der stellensuchenden Person erlässt das RAV eine Verfügung gemäss den Vorschriften des Verwaltungsverfahrens.
 
-<sup>4</sup> Die Verfügung des regionalen Zentrums kann innert dreissig Tagen mit Einsprache an das Amt angefochten werden.
+<sup>4</sup> Die Verfügung des RAV kann innert dreissig Tagen mit Einsprache an das Amt angefochten werden.
 
 ###### Art. 83 Einstellung und Entzug des Leistungsanspruchs
 
-<sup>1</sup> Die Einstellung oder der Entzug des Leistungsanspruchs wird verfügt, wenn eine Person eine von der zuständigen Behörde angeordnete Massnahme ablehnt oder gegen den Vermittlungsvertrag verstösst, indem sie einem Beratungsgespräch im regionalen Zentrum fernbleibt oder keine Bemühungen um Arbeit nach den Weisungen des Amtes macht, es sei denn, die Massnahme sei unzumutbar, insbesondere im Falle der interinstitutionellen Zusammenarbeit.
+<sup>1</sup> Die Einstellung oder der Entzug des Leistungsanspruchs wird verfügt, wenn eine Person eine von der zuständigen Behörde angeordnete Massnahme ablehnt oder gegen den Vermittlungsvertrag verstösst, indem sie einem Beratungsgespräch im RAV fernbleibt oder keine Bemühungen um Arbeit nach den Weisungen des RAV macht, es sei denn, die Massnahme sei unzumutbar, insbesondere im Falle der interinstitutionellen Zusammenarbeit.
 
 <sup>2</sup> Der Leistungsanspruch wird entzogen, wenn die betreffende Person eine Massnahme ohne entschuldbare Gründe abbricht oder wenn sie durch eigenes Verschulden entlassen wird.
 
@@ -753,26 +848,26 @@ beschliesst:
 
 <sup>1</sup> Der Staat bietet die folgenden kantonalen Massnahmen an:
 
-- a) Abklärung der beruflichen Fähigkeiten und Betreuung durch die regionalen Zentren;
-- b) Qualifizierungsprogramme bei Unternehmen, öffentlich-rechtlichen Körperschaften und nicht gewinnorientierten Institutionen;
+- a) Abklärung der beruflichen Fähigkeiten und Betreuung durch die RAV;
+- b) Beschäftigungsprogramme bei Unternehmen und öffentlich-rechtlichen Körperschaften;
 - c) Programme, die in Form eines Personalverleihs organisiert werden und deren Verwaltung einer privaten, nicht gewinnorientierten Körperschaft übertragen werden kann;
 - d) Massnahmen zur Ergänzung des Angebots für besondere Gruppen von Arbeitslosen im Sinne von Artikel 31 Bst. i dieses Gesetzes.
 
-<sup>2</sup> Die Leistungen nach Absatz 1 Bst. b werden in der Regel für die im Reglement festgelegte Dauer gewährt und können verlängert werden, falls das Eingliederungsziel dies rechtfertigt. Die Leistungen sind auf längstens ein Jahr beschränkt. Dies entspricht der vollen Rahmenfrist des Kantons, die von dem Tag an zu laufen beginnt, an dem die Leistungsempfängerin oder der Leistungsempfänger ein Qualifizierungsprogramm antritt.
+<sup>2</sup> Die Leistungen nach Absatz 1 Bst. b werden in der Regel für die im Reglement festgelegte Dauer gewährt und können verlängert werden, falls das Eingliederungsziel dies rechtfertigt. Die Leistungen sind auf längstens ein Jahr beschränkt. Dies entspricht der vollen Rahmenfrist des Kantons, die von dem Tag an zu laufen beginnt, an dem die Leistungsempfängerin oder der Leistungsempfänger ein Beschäftigungsprogramm antritt.
 
 <sup>3</sup> Nach Ablauf der kantonalen Rahmenfrist können erst nach einer Wartezeit von zwei Jahren wieder Leistungen gewährt werden.
 
-###### Art. 85 Betreuung der Leistungsempfängerinnen und -empfänger – Regionales Zentrum
+###### Art. 85 Betreuung der Leistungsempfängerinnen und -empfänger – RAV
 
-<sup>1</sup> Das zuständige regionale Zentrum klärt die beruflichen Fähigkeiten der Leistungsempfängerinnen und -empfänger ab, berät, kontrolliert und vermittelt sie gemäss den Modalitäten, die für die dem Bundesrecht unterstehenden Stellensuchenden gelten.
+<sup>1</sup> Das zuständige RAV klärt die beruflichen Fähigkeiten der Leistungsempfängerinnen und -empfänger ab, berät, kontrolliert und vermittelt sie gemäss den Modalitäten, die für die dem Bundesrecht unterstehenden Stellensuchenden gelten.
 
-<sup>2</sup> Für die betreffenden Personen wird ein berufliches Eingliederungs- oder Qualifizierungsziel festgesetzt, das ihren Qualifikationen und Berufswünschen, in erster Linie aber den auf dem Arbeitsmarkt zur Verfügung stehenden Arbeitsplätzen Rechnung trägt.
+<sup>2</sup> Für die betreffenden Personen wird ein berufliches Eingliederungsziel festgesetzt, das ihren Qualifikationen und Berufswünschen, in erster Linie aber den auf dem Arbeitsmarkt zur Verfügung stehenden Arbeitsplätzen Rechnung trägt.
 
-<sup>3</sup> Das regionale Zentrum stimmt die Betreuung von Leistungsempfängerinnen und –empfängern, die im Rahmen der Zusammenarbeit mit den für Soziales zuständigen Behörden aufgenommen werden, auf die besonderen Bedürfnisse dieser Personen ab.
+<sup>3</sup> Das RAV stimmt die Betreuung von Leistungsempfängerinnen und –empfängern, die im Rahmen der Zusammenarbeit mit den für Soziales zuständigen Behörden aufgenommen werden, auf die besonderen Bedürfnisse dieser Personen ab.
 
 ###### Art. 86 Betreuung der Leistungsempfängerinnen und -empfänger – Besondere Betreuungseinrichtung für bestimmte Leistungsempfängerinnen und -empfänger
 
-<sup>1</sup> Das Amt arbeitet mit dem für Soziales zuständigen Amt[^7] und den übrigen zuständigen Sozialdiensten zusammen, um nach Lösungen für die berufliche Eingliederung von Stellensuchenden zu suchen, die andere Sozialleistungen des Kantons oder der Gemeinden beziehen oder bezogen haben. Zu diesem Zweck können namentlich kantonale Massnahmen eingesetzt werden.
+<sup>1</sup> Das Amt arbeitet mit dem für Soziales zuständigen Amt[^10] und den übrigen zuständigen Sozialdiensten zusammen, um nach Lösungen für die berufliche Eingliederung von Stellensuchenden zu suchen, die andere Sozialleistungen des Kantons oder der Gemeinden beziehen oder bezogen haben. Zu diesem Zweck können namentlich kantonale Massnahmen eingesetzt werden.
 
 <sup>2</sup> Das Amt und das für Soziales zuständige Amt organisieren und verwalten eine Betreuungseinrichtung für die betroffenen Stellensuchenden.
 
@@ -792,31 +887,31 @@ beschliesst:
 
 <sup>2</sup> Zu diesem Zweck legt es die Zahl der kantonalen Massnahmen fest, die durchgeführt werden können.
 
-###### Art. 89 Qualifizierungsprogramm – Begriff
+###### Art. 89 Beschäftigungsprogramm – Begriff
 
-<sup>1</sup> Ein Qualifizierungsprogramm ist eine befristete, qualifizierende Beschäftigung bei einem Unternehmen, einer öffentlich-rechtlichen Körperschaft oder einer nicht gewinnorientierten Institution.
+<sup>1</sup> Ein Beschäftigungsprogramm ist eine befristete, berufliche Beschäftigung bei einem Unternehmen oder einer öffentlich-rechtlichen Körperschaft.
 
-<sup>2</sup> Eine Beschäftigung gilt als qualifizierend, wenn sie der stellensuchenden Person ermöglicht, dank einer intensiven Begleitung am Arbeitsplatz, die mit Theoriekursen ergänzt werden kann, ihre beruflichen Kenntnisse oder sozialen Fähigkeiten zu verbessern oder neue Kenntnisse und Fähigkeiten zu erwerben.
+<sup>2</sup> …
 
-<sup>3</sup> Die nicht gewinnorientierten Institutionen und öffentlich-rechtlichen Körperschaften müssen für die Organisation von Qualifizierungsprogrammen dieselben Anforderungen erfüllen wie für die Organisation von Massnahmen, die von der obligatorischen Arbeitslosenversicherung finanziert werden.
+<sup>3</sup> Die öffentlich-rechtlichen Körperschaften müssen für die Organisation von Beschäftigungsprogrammen dieselben Anforderungen erfüllen wie für die Organisation von Massnahmen, die von der obligatorischen Arbeitslosenversicherung finanziert werden.
 
-###### Art. 90 Qualifizierungsprogramm – Leistungsempfängerinnen und -empfänger
+###### Art. 90 Beschäftigungsprogramm – Leistungsempfängerinnen und -empfänger
 
-<sup>1</sup> Das regionale Zentrum kann Leistungsempfängerinnen und -empfängern, denen es trotz ihrer Bemühungen nicht gelungen ist, sich dauerhaft auf dem Arbeitsmarkt wieder einzugliedern, Qualifizierungsprogramme vermitteln.
+<sup>1</sup> Das RAV kann Leistungsempfängerinnen und -empfängern, denen es trotz ihrer Bemühungen nicht gelungen ist, sich dauerhaft auf dem Arbeitsmarkt wieder einzugliedern, Beschäftigungsprogramme vermitteln.
 
-<sup>2</sup> Das regionale Zentrum und der Anbieter der Massnahme stellen einen Ausbildungsplan auf. Dieser definiert die Qualifizierungsziele der Leistungsempfängerin oder des Leistungsempfängers.
+<sup>2</sup> Das RAV und der Anbieter der Massnahme stellen einen Ausbildungsplan auf. Dieser definiert die beruflichen Ziele der Leistungsempfängerin oder des Leistungsempfängers.
 
-###### Art. 91 Qualifizierungsprogramm – Pflichten der Anbieter
+###### Art. 91 Beschäftigungsprogramm – Pflichten der Anbieter
 
-<sup>1</sup> Die Anbieter von Qualifizierungsprogrammen verpflichten sich, Stellensuchende am Arbeitsplatz auszubilden und ihren Bedürfnissen entsprechend zu betreuen.
+<sup>1</sup> Die Anbieter von Beschäftigungsprogrammen verpflichten sich, Stellensuchende am Arbeitsplatz auszubilden und ihren Bedürfnissen entsprechend zu betreuen.
 
 <sup>2</sup> Die Übernahme der Betreuungs- und Lohnkosten wird im Reglement festgelegt.
 
 <sup>3</sup> Das Reglement legt ebenfalls die Bedingungen (Alter der Leistungsempfängerinnen und -empfänger und Dauer der Massnahme) sowie den Höchstbetrag des kantonalen Beschäftigungsfonds an die berufliche Vorsorge der Leistungsempfängerinnen und –empfänger fest.
 
-###### Art. 92 Qualifizierungsprogramm – Anforderungen an Unternehmen
+###### Art. 92 Beschäftigungsprogramm – Anforderungen an Unternehmen
 
-<sup>1</sup> Ein Unternehmen kann Qualifizierungsprogramme durchführen, wenn es:
+<sup>1</sup> Ein Unternehmen kann Beschäftigungsprogramme durchführen, wenn es:
 
 - a) in den letzten 18 Monaten keine Angestellten aus wirtschaftlichen Gründen entlassen hat, also keine Kündigungen ausgesprochen hat, die auf wirtschaftliche Faktoren zurückzuführen sind und in keinem Zusammenhang mit der Person der betroffenen Arbeitnehmerinnen und Arbeitnehmer stehen. Die Entlassung infolge einer Umstrukturierung des Unternehmens gilt nicht als Entlassung aus wirtschaftlichen Gründen;
 - b) sich an Gesamt- und Normalarbeitsverträge hält und berufs- und ortsübliche Arbeitsbedingungen bietet.
@@ -835,7 +930,7 @@ beschliesst:
 
 ###### Art. 94 Beiträge
 
-<sup>1</sup> Auf Antrag der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt ermuntert der Staatsrat die Arbeitslosen und die Personen, die an kantonalen Massnahmen zur beruflichen Eingliederung teilnehmen, eine Erwerbsausfallversicherung bei Krankheit abzuschliessen, indem er Beiträge an die Versicherungsprämien leistet.
+<sup>1</sup> Auf Antrag der BAMK ermuntert der Staatsrat die Arbeitslosen und die Personen, die an kantonalen Massnahmen zur beruflichen Eingliederung teilnehmen, eine Erwerbsausfallversicherung bei Krankheit abzuschliessen, indem er Beiträge an die Versicherungsprämien leistet.
 
 <sup>2</sup> Das Verfahren, die Höhe der Beiträge und der Kreis der Leistungsempfängerinnen und -empfänger werden im Reglement festgelegt.
 
@@ -843,15 +938,15 @@ beschliesst:
 
 ###### Art. 95 Definition
 
-<sup>1</sup> Service Check ist ein System, das den Arbeitgeberinnen und Arbeitgebern, die gelegentlich oder regelmässig Personen zur Ausführung persönlicher Dienstleistungen beschäftigen, die administrativen Schritte zur Anmeldung bei den Sozialversicherungen und zur Erhebung der Quellensteuer erleichtert.
+<sup>1</sup> Der Service Check ist ein System, das den Arbeitgeberinnen und Arbeitgebern, die gelegentlich oder regelmässig Personen zur Ausführung persönlicher Dienstleistungen beschäftigen, die administrativen Schritte zur Anmeldung bei den Sozialversicherungen und zur Erhebung der Quellensteuer erleichtert.
 
 <sup>2</sup> Als persönliche Dienstleistung gilt insbesondere eine Teilzeitbeschäftigung oder eine befristete Tätigkeit, die auf einem schriftlichen oder mündlichen Vertrag beruht und deren Lohn der Arbeitskraft direkt ausgezahlt wird.
 
-<sup>3</sup> Der Staatsrat kann bei Bedarf auf Antrag der kantonalen Kommission für die Beschäftigung und die Beschäftigung das System Service Check auf andere Tätigkeiten ausdehnen.
+<sup>3</sup> Der Staatsrat kann bei Bedarf auf Antrag der BAMK das Service-Check-System auf andere Tätigkeiten ausdehnen.
 
 ###### Art. 96 Befugnisse des Amts
 
-<sup>1</sup> Das Amt führt ein System Service Check ein und stellt dessen Verwaltung und Kontrolle sicher. Zu diesem Zweck:
+<sup>1</sup> Das Amt führt ein Service-Check-System ein und stellt dessen Verwaltung und Kontrolle sicher. Zu diesem Zweck:
 
 - a) arbeitet es mit den Behörden, die für den Vollzug der Gesetzgebung über die Sozialversicherungen zuständig sind, und mit den Privatversicherungen zusammen;
 - b) stellt es eine Struktur auf, die dafür zuständig ist, die Sozialabgaben und die Quellensteuern aus Arbeitsverhältnissen im Bereich der persönlichen Dienstleistungen mit Schecks einzukassieren;
@@ -860,13 +955,13 @@ beschliesst:
 
 <sup>2</sup> Das Amt kann das Einkassieren und das Einzahlen einer privaten, nicht gewinnorientierten Institution übertragen.
 
-<sup>3</sup> Es kann für Dienstleistungen im Zusammenhang mit Service Check Verwaltungsgebühren erheben.
+<sup>3</sup> Es kann für Dienstleistungen im Zusammenhang mit dem Service Check Verwaltungsgebühren erheben.
 
-<sup>4</sup> Das Amt sorgt dafür, dass das System Service Check in der Öffentlichkeit und bei den interessierten Kreisen bekannt wird.
+<sup>4</sup> Das Amt sorgt dafür, dass das Service-Check-System in der Öffentlichkeit und bei den interessierten Kreisen bekannt wird.
 
 ###### Art. 97 Buchführungsbericht
 
-<sup>1</sup> Das Amt unterbreitet der Direktion jeweils auf Ende des Kalenderjahres einen Buchführungsbericht über seine Tätigkeit im Zusammenhang mit Service Check.
+<sup>1</sup> Das Amt unterbreitet der Direktion jeweils auf Ende des Kalenderjahres einen Buchführungsbericht über seine Tätigkeit im Zusammenhang mit dem Service Check.
 
 # 4 Verschiedene Bestimmungen
 
@@ -878,33 +973,33 @@ beschliesst:
 
 ###### Art. 99 Im Bereich der Arbeitslosenversicherung
 
-<sup>1</sup> Das Amt für den Arbeitsmarkt, die Kantonale Invalidenversicherungsstelle sowie das Kantonale Sozialamt oder die regionalen Sozialdienste sind Partner der interinstitutionellen Zusammenarbeit gemäss Bundesgesetzgebung.
+<sup>1</sup> Das für die Beschäftigung und die Bekämpfung der Arbeitlosigkeit zuständige Amt[^11], die Kantonale Invalidenversicherungsstelle sowie das für Soziales zuständige Amt[^12] oder die regionalen Sozialdienste sind Partner der interinstitutionellen Zusammenarbeit gemäss Bundesgesetzgebung.
 
 <sup>2</sup> Die Partner arbeiten zur Erreichung des Eingliederungsziels eng zusammen. Die Zusammenarbeit bezieht sich insbesondere auf den Bereich der Abklärung, der Qualifizierung, der Vermittlung und der Eingliederung der betroffenen Personen.
 
-<sup>3</sup> Die Partner schaffen die für die Ausführung ihrer Aufgaben nötige gesicherte Informatikanwendung an. Die Anwendung dient der Sammlung und dem Austausch der von den Partnern erfassten Daten sowie der Aufbewahrung und Bearbeitung. Sie enthält keine öffentlich zugänglichen Daten.
+<sup>3</sup> Die Partner schaffen die für die Ausführung ihrer Aufgaben nötige gesicherte Informatikanwendung an. Die Anwendung dient der Sammlung und dem Austausch der von den Partnern erfassten Daten sowie der Aufbewahrung und Bearbeitung. Sie enthält keine öffentlich zugänglichen Daten[^13].
 
 <sup>4</sup> Die Partner tauschen die notwendigen Informationen aus; sie beachten dabei die Gesetzesbestimmungen über den Datenschutz.
 
 ###### Art. 100 Leistungsempfängerinnen und -empfänger
 
-<sup>1</sup> Die Stellensuchenden und Arbeitslosen, die von den regionalen Arbeitsvermittlungszentren betreut werden, die Versicherten im Sinne des Bundesgesetzes über die Invalidenversicherung (IVG) und die Personen, die Sozialhilfe im Sinne des kantonalen Sozialhilfegesetzes (SHG) erhalten, können in den Genuss der interinstitutionellen Zusammenarbeit kommen, wenn sie der Teilnahme schriftlich zustimmen.
+<sup>1</sup> Die Stellensuchenden und Arbeitslosen, die von den RAV betreut werden, die Versicherten im Sinne des Bundesgesetzes über die Invalidenversicherung (IVG) und die Personen, die Sozialhilfe im Sinne des kantonalen Sozialhilfegesetzes (SHG) erhalten, können in den Genuss der interinstitutionellen Zusammenarbeit kommen, wenn sie der Teilnahme schriftlich zustimmen.
 
 ## 4.2 Mittel und Finanzierung
 
-###### Art. 101 Elektronisches Informationssystem
+###### Art. 101 Elektronische Informationssysteme
 
-<sup>1</sup> Das Amt und die regionalen Zentren sind im Kanton für die elektronische Erfassung und Nachführung der Daten des Informationssystems des Bundes (AVAM) zuständig.
+<sup>1</sup> Das Amt und die RAV sind im Kanton für die elektronische Erfassung und Nachführung der Daten des Informationssystems für die Arbeitsvermittlung und die Arbeitsmarktstatistik (AVAM) zuständig.
 
-<sup>2</sup> Das Amt verfügt über ein Informationssystem, mit dem die eigenen Aktivitäten sowie die Aktivitäten des Arbeitsinspektorats, der Arbeitsmarktüberwachung und des Organs zur Beobachtung des Arbeitsmarkts verwaltet werden können.
+<sup>2</sup> Das Amt verfügt über ein weiteres, vom AVAM unabhängiges Informationssystem, mit dem die eigenen Aktivitäten sowie die Aktivitäten des Arbeitsinspektorats, der Arbeitsmarktüberwachung und des Organs zur Beobachtung des Arbeitsmarkts verwaltet werden können[^14].
 
-<sup>3</sup> Die Daten dieses Systems sind den durch dieses Gesetz eingesetzten Behörden zugänglich.
+<sup>3</sup> Die Daten des Systems nach Absatz 2 sind den durch dieses Gesetz eingesetzten Behörden auf begründetes schriftliches Gesuch hin zugänglich.
 
 ###### Art. 102 Entsendung von Arbeitnehmerinnen und Arbeitnehmern und Bekämpfung der Schwarzarbeit
 
 <sup>1</sup> Die Finanzierung richtet sich nach der Bundesgesetzgebung.
 
-<sup>2</sup> Wird die Kontrolltätigkeit delegiert, so wird die Entschädigung für jede durchgeführte Kontrolle ausgerichtet. Die Höhe der Entschädigung wird im Leistungsauftrag festgelegt.
+<sup>2</sup> Wird die Kontrolltätigkeit delegiert, so wird die Höhe der Entschädigung gemäss den Anforderungen in Absatz 1 im Leistungsauftrag festgelegt.
 
 ###### Art. 103 Kantonaler Beschäftigungsfonds – Organisation und Verwendung
 
@@ -916,14 +1011,17 @@ beschliesst:
 - d) die Finanzierung oder Mitfinanzierung von Forschungsprojekten über den Arbeitsmarkt;
 - e) die Finanzierung der Investitions- und Verwaltungskosten des Amts und der Öffentlichen Kasse unter Vorbehalt der Bundesbeiträge;
 - f) die Finanzierung der Mediationsstelle für Streitigkeiten im Zusammenhang mit dem AVIG;
-- g) die Finanzierung der Einrichtungen für Stellensuchende, die andere Sozialleistungen des Kantons oder der Gemeinden beziehen oder bezogen haben, und für Jugendliche mit Schwierigkeiten bei der beruflichen Eingliederung, soweit diese Einrichtungen nicht durch die Arbeitslosenversicherung finanziert werden.
+- g) die Finanzierung der Einrichtungen für Stellensuchende, die andere Sozialleistungen des Kantons oder der Gemeinden beziehen oder bezogen haben, und für Jugendliche mit Schwierigkeiten bei der beruflichen Eingliederung, soweit diese Einrichtungen nicht durch die Arbeitslosenversicherung finanziert werden;
+- h) die Finanzierung der Einrichtungen für Stellensuchende ab 50 Jahren und für Jugendliche mit Schwierigkeiten bei der beruflichen Eingliederung, unter Vorbehalt der Finanzierung durch die Arbeitslosenversicherung;
+- i) die Finanzierung von Berufsvorbereitungsmassnahmen.
 
 <sup>2</sup> Der Beschäftigungsfonds wird gespeist durch:
 
 - a) einen in den Voranschlag des Staats aufgenommene Beitrag, der mindestens gleich hoch ist wie der Beitrag der Gemeinden nach Buchstabe c;
 - b) die Kapitalzinsen;
 - c) einen Beitrag der Gemeinden von 15 Franken pro Einwohner;
-- d) Geschenke, Vermächtnisse und andere Beiträge.
+- d) Geschenke, Vermächtnisse und andere Beiträge;
+- e) einen Betrag aus der Abgabe für die Finanzierung der Begleitmassnahmen zur Steuerreform. Dieser Betrag wird zugunsten der Massnahmen gemäss Absatz 1 Bst. h eingesetzt.
 
 <sup>3</sup> Der Staatsrat kann, je nach den Bedürfnissen des Fonds, den Beitrag der Gemeinden senken. Er kann den Beitrag auf höchstens 20 Franken pro Einwohner erhöhen, nachdem die Gemeinden informiert wurden. In diesem Fall wird der Beitrag des Kantons (Abs. 2 Bst. a) auf dieselbe Weise verändert.
 
@@ -949,7 +1047,7 @@ beschliesst:
 
 ###### Art. 107 Im Bereich der kantonalen Massnahmen zur beruflichen Eingliederung
 
-<sup>1</sup> Verfügungen der regionalen Zentren über kantonale Massnahmen zur beruflichen Eingliederung können mit Einsprache an das Amt angefochten werden.
+<sup>1</sup> Verfügungen der RAV über kantonale Massnahmen zur beruflichen Eingliederung können mit Einsprache an das Amt angefochten werden.
 
 <sup>2</sup> Ausserdem gelten die Bestimmungen des ATSG sinngemäss.
 
@@ -983,7 +1081,7 @@ beschliesst:
 
 ###### Art. 112 Im Allgemeinen
 
-<sup>1</sup> Mit einer Busse von bis zu 10'000 Franken wird bestraft,
+<sup>1</sup> Mit einer Busse von bis zu 100'000 Franken wird bestraft:
 
 - a) wer durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht Leistungen erwirkt;
 - b) wer die Auskunftspflicht verletzt, indem er wissentlich irrführende Angaben macht oder die Auskunft verweigert;
@@ -1004,9 +1102,25 @@ beschliesst:
 
 ###### Art. 114 Für Widerhandlungen gegen das ArG
 
-<sup>1</sup> Die Polizeirichterin oder der Polizeirichter beurteilt Widerhandlungen gegen das ArG, die einschlägigen Bundesverordnungen und dieses Gesetz.
+<sup>1</sup> Die Verfolgung und die Beurteilung der Widerhandlungen richten sich nach diesem Gesetz und nach dem Justizgesetz.
 
-<sup>2</sup> Gerichtsstand und Strafverfolgung richten sich nach dem Justizgesetz.
+<sup>2</sup> …
+
+###### Art. 114a Für Widerhandlungen gegen das BGSA – Übertretung
+
+<sup>1</sup> Mit einer Busse von bis zu 100'000 Franken wird bestraft, wer vorsätzlich:
+
+- a) die Kontrollen der Einhaltung der Melde- und Bewilligungspflichten gemäss Sozialversicherungs-, Ausländer- und Quellensteuerrecht vereitelt oder sich ihnen widersetzt;
+- b) die Kontrollen nach Artikel 74e Abs. 1 Bst. a dieses Gesetzes vereitelt oder sich ihnen widersetzt;
+- c) gegen die Mitwirkungspflicht nach Artikel 8 BGSA verstösst.
+
+<sup>2</sup> Wer Schwarzarbeit nach dem Abschnitt 2.9 dieses Gesetzes fördert, kann mit Sanktionen im Sinne des Absatzes 1 belegt werden.
+
+###### Art. 114b Für Widerhandlungen gegen das BGSA – Verfahren
+
+<sup>1</sup> Das Amt verhängt die Bussen nach dem Bundesgesetz.
+
+<sup>2</sup> Im Übrigen gilt das Justizgesetz.
 
 ## 4.6 Gebühren und Kosten
 
@@ -1046,9 +1160,15 @@ beschliesst:
 
 ###### Art. 119 Inkrafttreten und Referendum
 
-<sup>1</sup> Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest.[^8]
+<sup>1</sup> Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest.[^15]
 
 <sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
+
+**Genehmigung**
+
+Dieses Gesetz wurde am 20.06.2018 vom Bundesrat mit Vorbehalten zu den Artikeln 32 Abs. 1 Bst. e, 33 Abs. 3, 99 Abs. 3 und 101 Abs. 2 genehmigt (ASF INFO 2022-07).
+
+Die Änderung vom 12.09.2019 wurde am 06.11.2019 vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung genehmigt (ASF INFO 2019-46).
 
 2010_105
 
@@ -1057,18 +1177,261 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 06.10.2010 | Erlass | Grunderlass | 01.01.2011 | 2010_105 |
+| 13.12.2018 | Art. 103 Abs. 1, g) | geändert | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103 Abs. 1, h) | eingefügt | 01.01.2020 | 2018_124 |
+| 13.12.2018 | Art. 103 Abs. 2, e) | eingefügt | 01.01.2020 | 2018_124 |
+| 12.09.2019 | Art. 8 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 8 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 8 Abs. 4 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 15 Abs. 4 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 16 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 16 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 17 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 17 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 17 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 18 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 18 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 28 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 29 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 Abs. 1, a) | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 Abs. 1, b) | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 Abs. 1, c) | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 Abs. 1, d) | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 31 Abs. 3 | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 32 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 32 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 32 Abs. 1, a) | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 32 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 33 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 33 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 33 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 34 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 34 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 37 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 37 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 37 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 57 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 63 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 63 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 67 Abs. 1, c) | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 68 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 70 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 71 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 71 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 72 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 73 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 73 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74a | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74b | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74c | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74d | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74e | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74f | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74g | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 74h | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 75 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 75a | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 76 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 76 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 76 Abs. 4 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 76 Abs. 5 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 Abs. 1, a) | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 Abs. 1, b) | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 Abs. 1a | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 Abs. 1b | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 Abs. 3 | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77 Abs. 4 | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 77a | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 79 Abs. 4 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 80 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 80 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 81 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 82 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 82 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 82 Abs. 4 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 83 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 84 Abs. 1, a) | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 84 Abs. 1, b) | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 84 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 85 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 85 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 85 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 85 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 89 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 89 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 89 Abs. 2 | aufgehoben | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 89 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 90 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 90 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 90 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 91 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 91 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 92 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 92 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 94 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 95 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 95 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 96 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 96 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 96 Abs. 4 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 97 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 100 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 101 | Titel geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 101 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 101 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 101 Abs. 3 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 102 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 103 Abs. 1, i) | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 107 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 112 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 112 Abs. 2 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 114 Abs. 1 | geändert | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 114 Abs. 2 | aufgehoben | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 114a | eingefügt | 01.01.2020 | 2019_073 |
+| 12.09.2019 | Art. 114b | eingefügt | 01.01.2020 | 2019_073 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.10.2010 | 01.01.2011 | 2010_105 |
+| Art. 8 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 8 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 8 Abs. 4 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 15 Abs. 4 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 16 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 16 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 17 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 17 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 17 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 18 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 18 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 28 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 29 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 Abs. 1, a) | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 Abs. 1, b) | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 Abs. 1, c) | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 Abs. 1, d) | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 31 Abs. 3 | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 32 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 32 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 32 Abs. 1, a) | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 32 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 33 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 33 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 33 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 34 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 34 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 37 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 37 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 37 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 57 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 63 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 63 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 67 Abs. 1, c) | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 68 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 70 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 71 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 71 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 72 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 73 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 73 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74a | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74b | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74c | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74d | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74e | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74f | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74g | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 74h | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 75 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 75a | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 76 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 76 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 76 Abs. 4 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 76 Abs. 5 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 Abs. 1, a) | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 Abs. 1, b) | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 Abs. 1a | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 Abs. 1b | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 Abs. 3 | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77 Abs. 4 | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 77a | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 79 Abs. 4 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 80 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 80 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 81 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 82 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 82 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 82 Abs. 4 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 83 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 84 Abs. 1, a) | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 84 Abs. 1, b) | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 84 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 85 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 85 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 85 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 85 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 89 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 89 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 89 Abs. 2 | aufgehoben | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 89 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 90 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 90 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 90 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 91 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 91 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 92 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 92 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 94 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 95 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 95 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 96 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 96 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 96 Abs. 4 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 97 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 100 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 101 | Titel geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 101 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 101 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 101 Abs. 3 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 102 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 103 Abs. 1, g) | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103 Abs. 1, h) | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 103 Abs. 1, i) | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 103 Abs. 2, e) | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 107 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 112 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 112 Abs. 2 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 114 Abs. 1 | geändert | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 114 Abs. 2 | aufgehoben | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 114a | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
+| Art. 114b | eingefügt | 12.09.2019 | 01.01.2020 | 2019_073 |
 
-[^1]: Heute: Volkswirtschaftsdirektion.
+[^1]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^2]: Heute: Amt für den Arbeitsmarkt.
-[^3]: Heute: Amt für Berufsbildung.
-[^4]: Heute: Amt für Berufsberatung und Erwachsenenbildung.
-[^5]: ArGV 5; SR 822.115.
-[^6]: Heute: Amt für Bevölkerung und Migration.
-[^7]: Heute: Kantonales Sozialamt.
-[^8]: Datum des Inkrafttretens: 1. Januar 2011 (StRB: 30.11.2010).
+[^3]: Heute: Amt für Gesundheit.
+[^4]: Heute: Amt für Statistik und Daten.
+[^5]: Heute: Amt für Berufsbildung.
+[^6]: Heute: Amt für Berufsberatung und Erwachsenenbildung.
+[^7]: Am 20.06.2018 vom Bundesrat mit folgendem Vorbehalt genehmigt: "Der Artikel 32 Abs. 1 Bst. e BAMG muss gemäss dem Bundesrecht ausgelegt werden, in dem Sinn, dass die Befugnisse der Ausgleichsstelle vorbehalten bleiben" (ASF INFO 2022-07).
+[^8]: Am 20.06.2018 vom Bundesrat mit folgendem Vorbehalt genehmigt: "Der Artikel 33a Abs. 3 muss gemäss dem Artikel 85 Bst. f AVIG und den Vorschriften der Verordnung über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik vom 1. November 2006 (AVAM-Verordnung) ausgelegt werden, soweit er die im AVAM-System bearbeiteten Daten betrifft" (ASF INFO 2022-07).
+[^9]: Heute: Amt für Bevölkerung und Migration.
+[^10]: Heute: Kantonales Sozialamt.
+[^11]: Heute: Amt für den Arbeitsmarkt.
+[^12]: Heute: Kantonales Sozialamt.
+[^13]: Am 20.06.2018 vom Bundesrat mit folgendem Vorbehalt genehmigt: "Der Artikel 99 Abs. 3 muss gemäss dem Artikel 85 Bst. f AVIG und den Vorschriften der Verordnung über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik vom 1. November 2006 (AVAM-Verordnung) ausgelegt werden, soweit er die im AVAM-System bearbeiteten Daten betrifft" (ASF INFO 2022-07).
+[^14]: Am 20.06.2018 vom Bundesrat mit folgendem Vorbehalt genehmigt:: "Der Artikel 101 Abs. 2 muss gemäss dem Artikel 85 Bst. f AVIG und den Vorschriften der Verordnung über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik vom 1. November 2006 (AVAM-Verordnung) ausgelegt werden, soweit er die im AVAM-System bearbeiteten Daten betrifft" (ASF INFO 2022-07).
+[^15]: Datum des Inkrafttretens: 1. Januar 2011 (StRB: 30.11.2010).
