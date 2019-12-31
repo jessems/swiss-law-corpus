@@ -4,26 +4,26 @@ sr: "0.916.443.961.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/274"
 title: "Accord du 17 novembre 2010 entre la Confédération suisse et la Nouvelle-Zélande sur les mesures sanitaires applicables au commerce d'animaux vivants et de produits animaux (avec annexes)"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/274/20150701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-274-20150701-fr-xml-1.xml"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/274/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-274-20200101-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.916.443.961.41
 
-RO **2012**2043; FF **2011** 1315
+RO **2012** 2043; FF **2011** 1315
 
-Traduction*[^1]*
+Traduction
 
 Accord<br>entre la Confédération suisse et la Nouvelle-Zélande <br>sur les mesures sanitaires applicables au <br>commerce d’animaux vivants et de produits animaux
 
 Conclu le 17 novembre 2010
 
-Approuvé par l’Assemblée fédérale le 8 mars 2011[^2]
+Approuvé par l’Assemblée fédérale le 8 mars 2011[^1]
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> mai 2012
 
-(Etat le 1<sup>er</sup><sup>er</sup>
+(Etat le 1<sup>er</sup> janvier 2020)
 
 *Préambule*
 
@@ -39,7 +39,7 @@ considérant:
 
 *reconnaissant* que leurs législations respectives visent à atteindre une protection sanitaire comparable et qu’il convient de les mettre à jour au fur et à mesure des changements, afin de faire face aux risques sanitaires sur leurs territoires respectifs;
 
-*considérant que* la Confédération suisse et la Communauté européenne ont conclu, le 21 juin 1999, un Accord relatif aux échanges de produits agricoles[^3] (ci-après dénommé «Accord Suisse-CE») et que la Nouvelle-Zélande et la Communauté européenne ont signé à Bruxelles, le 17 décembre 1996, un Accord relatif aux mesures sanitaires applicables au commerce d’animaux vivants et de produits animaux (ci-après dénommé «Accord Nouvelle-Zélande-CE»);
+*considérant que* la Confédération suisse et la Communauté européenne ont conclu, le 21 juin 1999, un Accord relatif aux échanges de produits agricoles[^2] (ci-après dénommé «Accord Suisse-CE») et que la Nouvelle-Zélande et la Communauté européenne ont signé à Bruxelles, le 17 décembre 1996, un Accord relatif aux mesures sanitaires applicables au commerce d’animaux vivants et de produits animaux (ci-après dénommé «Accord Nouvelle-Zélande-CE»);
 
 *reconnaissant* les points communs de leurs procédures et l’utilité d’appliquer les mesures sanitaires dans leurs échanges d’animaux vivants et de produits animaux de la même manière que dans leurs échanges avec l’Union européenne;
 
@@ -47,13 +47,13 @@ considérant:
 
 que l’annexe 11 de l’Accord Suisse-CE définit les législations applicables à la mise sur le marché d’animaux vivants, de spermes, ovules et embryons animaux et de produits animaux, et que ces législations produisent des effets identiques à ceux de la législation de l’Union européenne;
 
-que la Confédération suisse, la Principauté de Liechtenstein et la Communauté européenne ont conclu, le 27 septembre 2007, un accord additionnel en vue d’étendre à la Principauté de Liechtenstein l’Accord Suisse-CE[^4];
+que la Confédération suisse, la Principauté de Liechtenstein et la Communauté européenne ont conclu, le 27 septembre 2007, un accord additionnel en vue d’étendre à la Principauté de Liechtenstein l’Accord Suisse-CE[^3];
 
 que l’Accord Nouvelle-Zélande-CE définit les mesures sanitaires et zoosanitaires applicables aux échanges d’animaux vivants, de spermes, ovules et embryons animaux et de produits animaux entre la Nouvelle-Zélande et la Union européenne;
 
 *convenant*que l’Accord Nouvelle-Zélande-CE et l’Accord Suisse-CE doivent être utilisés pour régler les aspects sanitaires et zoosanitaires liés au commerce et faciliter les échanges bilatéraux d’animaux vivants et de produits animaux entre la Suisse et la Nouvelle-Zélande;
 
-*réaffirmant* leurs droits et leurs devoirs découlant de la Convention sur l’application des mesures sanitaires et phytosanitaires (ci-après dénommée «convention SPS») définis à l’annexe 1A.4 de l’Accord du 15 avril 1994 instituant l’Organisation mondiale du commerce[^5] (ci-après dénommé «Accord OMC»);
+*réaffirmant* leurs droits et leurs devoirs découlant de la Convention sur l’application des mesures sanitaires et phytosanitaires (ci-après dénommée «convention SPS») définis à l’annexe 1A.4 de l’Accord du 15 avril 1994 instituant l’Organisation mondiale du commerce[^4] (ci-après dénommé «Accord OMC»);
 
 *désireuses* de faciliter le commerce d’animaux vivants et de produits animaux entre la Suisse et la Nouvelle-Zélande en protégeant la santé publique et la santé animale et de répondre ainsi aux attentes des consommateurs en matière de sécurité sanitaire des denrées alimentaires;
 
@@ -100,7 +100,7 @@ Au sens du présent Accord, on entend par:
 
 <sup>2.</sup> Si une Partie revendique un statut particulier pour une épizootie ou une maladie déterminée, elle peut demander à l’autre Partie de reconnaître ce statut. Le pays importateur peut exiger du pays exportateur des garanties additionnelles adaptées au statut convenu et applicables aux importations d’animaux vivants et de produits animaux. Les garanties relatives à certaines épizooties sont précisées à l’annexe IV.
 
-###### Art. 7 Equivalence
+###### Art. 7 Équivalence
 
 <sup>1.</sup>
 
@@ -143,7 +143,7 @@ Pour constater si une mesure sanitaire du pays exportateur et/ou son effet corre
 Pour renforcer la confiance dans l’application du présent Accord, les deux Parties ont le droit de soumettre les mesures du pays exportateur à un contrôle et à une vérification, lesquels peuvent comprendre:
 
 - a) la vérification de l’ensemble ou d’une partie des programmes de contrôle mis en oeuvre par les autorités compétentes, qui peut inclure également, si elles sont jugées appropriées, des vérifications des programmes de surveillance et de contrôle;
-- b) des contrôles sur place; et
+- b) des contrôles sur place, et
 - c) des contrôles aux frontières.
 
 <sup>2.</sup> Les procédures visées à l’al. 1, let. a et b doivent être appliquées conformément aux dispositions fixées à l’annexe VI.
@@ -173,7 +173,7 @@ Les Parties s’informent:
 
 <sup>4.</sup> Si une Partie a des craintes fondées que la santé de l’homme ou de l’animal est menacée, elle demandera la tenue de consultations entre les Parties dès que possible, mais au plus tard dans les 14 jours. Dans ce cas, les deux Parties garantissent la transmission de toutes les informations utiles pour éviter une perturbation des échanges et pour trouver une solution acceptable pour les deux Parties.
 
-###### Art. 13 Echange d’informations et communication des résultats de recherches scientifiques et des données scientifiques
+###### Art. 13 Échange d’informations et communication des résultats de recherches scientifiques et des données scientifiques
 
 <sup>1.</sup> Les Parties procèdent de manière analogue et systématique à des échanges d’informations utiles à l’exécution du présent Accord, aux fins de fournir des garanties, de créer une confiance mutuelle et de prouver l’efficacité des programmes contrôlés. Ces échanges peuvent être réalisés, le cas échéant, sous la forme d’échanges entre fonctionnaires.
 
@@ -208,15 +208,15 @@ En cas de menace sérieuse pour la santé de l’homme et de l’animal, les Par
 Le champ d’application territorial du présent Accord est:
 
 - a) Pour la Nouvelle-Zélande: le territoire néozélandais, à l’exclusion du territoire de Tokelau;
-- b) Pour la Suisse: territoire suisse, y compris les enclaves douanières étrangères de Büsingen et Campione.
+- b) Pour la Suisse: territoire suisse, y compris les enclaves douanières étrangères de Büsingen et Campione[^5].
 
 <sup>2.</sup> Le présent Accord est applicable également à la Principauté de Liechtenstein conformément au Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse[^6] (désigné ci-après «Traité douanier»). Il n’est plus applicable si l’Accord Suisse-CE ou ledit traité douanier est abrogé.
 
 ###### Art. 17 Consultations
 
-A la demande écrite d’une d’entre elles, les Parties ouvrent sans tarder des consultations visant à trouver une solution rapide, appropriée et satisfaisante pour les deux Parties si la Partie demanderesse estime:
+À la demande écrite d’une d’entre elles, les Parties ouvrent sans tarder des consultations visant à trouver une solution rapide, appropriée et satisfaisante pour les deux Parties si la Partie demanderesse estime:
 
-- a) qu’un engagement pris dans le cadre du présent Accord n’a pas été respecté, n’est pas respecté ou ne serait pas respecté; ou
+- a) qu’un engagement pris dans le cadre du présent Accord n’a pas été respecté, n’est pas respecté ou ne serait pas respecté, ou
 - b) qu’il existe une incertitude dans l’interprétation ou l’application du présent Accord.
 
 ###### Art. 18 Dispositions finales
@@ -522,11 +522,11 @@ Nouvelle redevance maximale = redevance d’inspection selon l’annexe VII x (1
 
 * calculé sur une base courante pour la Nouvelle-Zélande et publié par la *Reserve Bank of New Zealand*
 
-[^1]: Texte original allemand
-[^2]: Art. 1, al. 1, let. b de l’AF du 8 mars 2012 (RO 2012 2029)
-[^3]: RS 0.916.026.81
-[^4]: RS 0.916.026.812
-[^5]: RS 0.632.20
+[^1]: Art. 1, al. 1, let. b de l’AF du 8 mars 2012 (RO 2012 2029)
+[^2]: RS 0.916.026.81
+[^3]: RS 0.916.026.812
+[^4]: RS 0.632.20
+[^5]: Par note du 13 juillet 2021, la Suisse a informé le Gouvernement de la Nouvelle-Zélande que la commune de Campione d’ltalia ne fait plus partie du territoire douanier suisse depuis le 1er janvier 2020, tout en demeurant une enclave italienne en Suisse et que le présent Accord ne s’applique donc plus à Campione d’Italia à compter du 1er janvier 2020. À cette date est entré en vigueur un arrangement bilatéral italo-suisse (RS 0.631.252.945.45) reconnaissant l’intégration de cette enclave italienne dans l’espace douanier de l’Union européenne (RO 2021 464).
 [^6]: RS 0.631.112.514
 [^7]: Selon l’accord Suisse-CE (pour la Suisse;RS 0.916.026.81) et dans l’accord Nouvelle-Zélande-CE (pour la Nouvelle-Zélande).
 [^8]: Fixées dans l’accord Suisse-CE (pour la Suisse) et dans l’accord Nouvelle-Zélande-CE (pour la Nouvelle-Zélande).

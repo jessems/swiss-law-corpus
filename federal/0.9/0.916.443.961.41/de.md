@@ -4,8 +4,8 @@ sr: "0.916.443.961.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/274"
 title: "Abkommen vom 17. November 2010 zwischen der Schweizerischen Eidgenossenschaft und Neuseeland über veterinärhygienische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen (mit Anhängen)"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/274/20150701/de/xml/fedlex-data-admin-ch-eli-cc-2012-274-20150701-de-xml-1.xml"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/274/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2012-274-20200101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. März 2011[^1]
 
 In Kraft getreten durch Notenaustausch am 1. Mai 2012
 
-(Stand am 1. Juli 2015)
+(Stand am 1. Januar 2020)
 
 *Präambel*
 
@@ -206,9 +206,9 @@ Ist die Gesundheit von Mensch und Tier ernsthaft bedroht, so sind die Parteien b
 Der räumliche Geltungsbereich dieses Abkommens ist:
 
 - (a) Neuseeland: Staatsgebiet von Neuseeland. Ausgenommen ist das Territorium von Tokelau;
-- (b) Schweiz: Staatsgebiet der Schweiz, einschliesslich der Zollanschlussgebiete Büsingen und Campione.
+- (b) Schweiz: Staatsgebiet der Schweiz, einschliesslich der Zollanschlussgebiete Büsingen und Campione[^5].
 
-<sup>2.</sup> Dieses Abkommen findet auch für das Fürstentum Liechtenstein Anwendung gemäss dem Vertrag vom 29. März 1923[^5] zwischen der Schweiz und dem Fürstentum Liechtenstein über den Anschluss des Fürstentum Liechtensteins an das schweizerische Zollgebiet (Zollvertrag). Es findet keine Anwendung mehr, wenn das Abkommen Schweiz-EG oder der Zollvertrag nicht mehr in Kraft sind.
+<sup>2.</sup> Dieses Abkommen findet auch für das Fürstentum Liechtenstein Anwendung gemäss dem Vertrag vom 29. März 1923[^6] zwischen der Schweiz und dem Fürstentum Liechtenstein über den Anschluss des Fürstentum Liechtensteins an das schweizerische Zollgebiet (Zollvertrag). Es findet keine Anwendung mehr, wenn das Abkommen Schweiz-EG oder der Zollvertrag nicht mehr in Kraft sind.
 
 ###### Art. 17 Beratungen
 
@@ -258,7 +258,7 @@ Anhang I
 
 # Lebende Tiere und tierische Erzeugnisse
 
-| Lebende Tiere und tierische Erzeugnisse | Geltungsbereich<sup>[^6]</sup> |
+| Lebende Tiere und tierische Erzeugnisse | Geltungsbereich<sup>[^7]</sup> |
 |---|---|
 | 1. Lebende Rinder und Schweine | Richtlinie 64/432/EWG des Rates vom 26. Juni 1964 zuletzt geändert durch den Beschluss 2009/976/EU der Kommission vom 15. Dezember 2009 |
 | 2. Rindersperma | Richtlinie 88/407/EWG des Rates vom 14. Juni 1988 zuletzt geändert durch die Richtlinie 2008/73/EG des Rates vom 15. Juli 2008 |
@@ -307,7 +307,7 @@ Anhang III
 
 # Krankheiten, für welche Regionalisierungsbeschlüsse anerkannt sind
 
-**Gesetzliche Grundlage**[^7]
+**Gesetzliche Grundlage**[^8]
 
 | Krankheit | Schweiz | Neuseeland |
 |---|---|---|
@@ -337,11 +337,11 @@ Anhang V
 
 Für Sendungen von lebenden Tieren und/oder tierischen Erzeugnissen im Verkehr zwischen beiden Parteien werden, sofern in Anhang IV nicht anders vereinbart, amtliche Gesundheitszeugnisse ausgestellt, welche auch zusätzliche Garantien, falls vorhanden, gemäss Anhang IV aufführen.
 
-Falls nicht anderweitig in diesem oder in Anhang IV vereinbart, wird Neuseeland gemäss Entscheidung 2003/56/EG der Kommission vom 24. Januar 2003 mit Veterinärbescheinigungen für die Einfuhr lebender Tiere und tierischer Erzeugnisse aus Neuseeland (ABl.L 22 vom 25.1.2003, S. 38) zertifizieren.[^8]
+Falls nicht anderweitig in diesem oder in Anhang IV vereinbart, wird Neuseeland gemäss Entscheidung 2003/56/EG der Kommission vom 24. Januar 2003 mit Veterinärbescheinigungen für die Einfuhr lebender Tiere und tierischer Erzeugnisse aus Neuseeland (ABl.L 22 vom 25.1.2003, S. 38) zertifizieren.[^9]
 
 Falls nicht anderweitig in diesem oder in Anhang IV vereinbart, wird die Schweiz für äquivalente Gebiete oder Teilgebiete folgende Musterbescheinigung verwenden:
 
-- «Das hier beschriebene lebende Tier oder tierische Erzeugnis erfüllt die Rechtsvorschriften und Anforderungen der Schweiz, die den Rechtsvorschriften und Anforderungen von Neuseeland gleichgestellt sind, wie in dem Abkommen zwischen Neuseeland und der Schweizerischen Eidgenossenschaft über veterinärhygienische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen festgelegt, insbesondere im Einklang mit (Schweizer Rechtsvorschrift … einfügen)».
+- «Das hier beschriebene lebende Tier oder tierische Erzeugnis erfüllt die Rechtsvorschriften und Anforderungen der Schweiz, die den Rechtsvorschriften und Anforderungen von Neuseeland gleichgestellt sind, wie in dem Abkommen zwischen Neuseeland und der Schweizerischen Eidgenossenschaft über veterinärhygienische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen festgelegt, insbesondere im Einklang mit (Schweizer Rechtsvorschrift ... einfügen)».
 
 Für die in Anhang IV als nicht äquivalent anerkannten Produkte (oder solche abgedeckt durch die Entscheidung der Kommission 2003/56/EG vom 24. Januar 2003, zuletzt geändert durch die Entscheidung 2006/855/EG der Kommission vom 24. August 2006 zur Änderung der Entscheidung 2003/56/EG mit Veterinärbescheinigungen für die Einfuhr lebender Tiere und tierischer Erzeugnisse aus Neuseeland) hat die Ausfuhrpartei die Zertifizierungsvorschriften und Bescheinigungen der Einfuhrpartei einzuhalten.
 
@@ -458,15 +458,15 @@ Anhang VII
 
 ## A. Grenzkontrollen von Sendungen von Tieren und tierischen Erzeugnissen
 
-| Art der Grenzkontrolle<sup>[^9]</sup> | Frequenz (%) |
+| Art der Grenzkontrolle<sup>[^10]</sup> | Frequenz (%) |
 |---|---|
 | 1. Dokumentenprüfungen und Nämlichkeitskontrollen |  |
 | Beide Parteien werden Dokumentenprüfungen durchführen. | 100 |
-| Nämlichkeitskontrollen bedeuten eine bestätigende Kontrolle im Ermessen[^10] der sanitarischen Behörden um sicherzustellen, dass die sanitarischen Zeugnisse/Dokumente oder andere von der sanitarischen Gesetzgebung vorgesehenen Dokumente mit den Produkten in der Sendung<sup>[^11]</sup> übereinstimmen. Bei versiegelten Containern können diese Nämlichkeitskontrollen auch nur darin bestehen zu prüfen, ob die Siegel unversehrt sind und dass die Identifikationsdokumente des Containers und die Siegelnummer mit den mitgeführten sanitarischen Dokumenten und Zeugnissen übereinstimmen. |  |
+| Nämlichkeitskontrollen bedeuten eine bestätigende Kontrolle im Ermessen[^11] der sanitarischen Behörden um sicherzustellen, dass die sanitarischen Zeugnisse/Dokumente oder andere von der sanitarischen Gesetzgebung vorgesehenen Dokumente mit den Produkten in der Sendung<sup>[^12]</sup> übereinstimmen. Bei versiegelten Containern können diese Nämlichkeitskontrollen auch nur darin bestehen zu prüfen, ob die Siegel unversehrt sind und dass die Identifikationsdokumente des Containers und die Siegelnummer mit den mitgeführten sanitarischen Dokumenten und Zeugnissen übereinstimmen. |  |
 | 2. Physische Kontrollen (inkl. zufällig oder geplant) |  |
 | Lebende Tiere ausser Bienen und Hummeln | 100 |
 | Bienenköniginnen und kleine Völker von Hummeln | 100 |
-| Pakete von Bienen und Hummeln | 50[^12] |
+| Pakete von Bienen und Hummeln | 50[^13] |
 | Sperma/Eizellen/Embryonen | 10 |
 | Zum Verzehr bestimmte tierische Erzeugnisse, welche in Anhang V der Entscheidung 97/132/EG aufgeführt sind | 1 |
 | Nicht zum Verzehr bestimmte tierische Erzeugnisse, welche in Anhang V der Entscheidung 97/132/EG aufgeführt sind | 1 |
@@ -482,11 +482,11 @@ Falls nicht anderweitig vereinbart, werden Gebühren so festgelegt, dass sie nur
 
 #### 1 Lebende Tiere und Keimmaterial:
 
-Inspektionsgebühren werden gemäss Anhang V der Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl.L 165 vom 30.4.2004, S. 1) erhoben.[^13]
+Inspektionsgebühren werden gemäss Anhang V der Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl.L 165 vom 30.4.2004, S. 1) erhoben.[^14]
 
 #### 2 Tierische Erzeugnisse:
 
-Inspektionsgebühren werden gemäss Anhang V der Verordnung (EG) Nr. 882/2004 mit einem Nachlass von 22,5 % erhoben[^14]. Für die Durchfuhr von Waren durch die Schweiz in ein Land ausserhalb der Europäischen Union werden jedoch Inspektionsgebühren gemäss Anhang V der Verordnung (EG) Nr. 882/2004 ohne Nachlass erhoben.
+Inspektionsgebühren werden gemäss Anhang V der Verordnung (EG) Nr. 882/2004 mit einem Nachlass von 22,5 % erhoben[^15]. Für die Durchfuhr von Waren durch die Schweiz in ein Land ausserhalb der Europäischen Union werden jedoch Inspektionsgebühren gemäss Anhang V der Verordnung (EG) Nr. 882/2004 ohne Nachlass erhoben.
 
 ### B. IIFür Neuseeland
 
@@ -530,13 +530,14 @@ Neue Maximalgebühr = Inspektionsgebühr gemäss Annex VII x (1 + durchschnittli
 [^2]: SR 0.916.026.81
 [^3]: SR 0.916.026.812
 [^4]: SR 0.632.20
-[^5]: SR 0.631.112.514
-[^6]: Festgelegt im Abkommen Schweiz–EG (für die Schweiz; SR 0.916.026.81) und dem Abkommen Neuseeland–EG (für Neuseeland).
-[^7]: Festgelegt im Abkommen Schweiz–EG (für die Schweiz) und dem Abkommen Neuseeland–EG (für Neuseeland).
+[^5]: In einer Note vom 13. Juli 2021 teilte die Schweiz der Regierung Neuseelands mit, dass die Gemeinde Campione d’Italia ab dem 1. Januar 2020 nicht mehr zum schweizerischen Zollgebiet gehört, auch wenn sie weiterhin eine italienische Enklave in der Schweiz ist, und dass dieses Abkommen daher ab dem 1. Januar 2020 nicht mehr für Campione d’Italia gilt. An diesem Tag trat ein bilaterales italienisch-schweizerisches Abkommen (SR 0.631.252.945.45) in Kraft, das die Integration dieser italienischen Enklave in das Zollgebiet der Europäischen Union anerkennt (AS 2021 464).
+[^6]: SR 0.631.112.514
+[^7]: Festgelegt im Abkommen Schweiz–EG (für die Schweiz; SR 0.916.026.81) und dem Abkommen Neuseeland–EG (für Neuseeland).
 [^8]: Festgelegt im Abkommen Schweiz–EG (für die Schweiz) und dem Abkommen Neuseeland–EG (für Neuseeland).
-[^9]: Die Gesundheitsbehörde kann diese Tätigkeiten, einschliesslich der physischen Inspektionen, gemäss den Rechtserlassen des Importlandes an eine zuständige Person oder Agentur übertragen.
-[^10]: Gemäss der Gesetzgebung des Importlandes.
-[^11]: Für den Zweck dieses Anhangs bedeutet «Sendung» die Produktmenge des gleichen Typs, welche durch das gleiche Veterinärzeugnis oder Veterinärdokument oder anderen im Veterinärrecht vorgesehenen Dokumenten abgedeckt ist und mit demselben Transportmittel und aus dem gleichen Drittland oder Gebiet eines solchen Landes stammt. «Selbes Transportmittel» bedeutet die Beförderung (beispielsweise Schiff, Flugzeug).
-[^12]: Enthalten Sendungen von Bienen weniger als 130 Pakete, werden 50 % der Sendung einer Kontrolle unterzogen. Enthalten Sendungen mehr als 130 Pakete, werden 65 zufällig ausgewählte Pakete der Sendung einer Kontrolle unterzogen.
-[^13]: Festgelegt im Abkommen Schweiz–EG (für die Schweiz) und dem Abkommen Neuseeland–EG (für Neuseeland).
-[^14]: Berechnet unter der Annahme, dass die Frequenz der physischen Kontrollen für Einfuhren Neuseelands nur 10 % der für andere Drittländer geltenden normalen Frequenz physischer Kontrollen beträgt und angenommen, dass die Kosten für die physischen Kontrollen 25 % der Gesamtkosten ausmachen.
+[^9]: Festgelegt im Abkommen Schweiz–EG (für die Schweiz) und dem Abkommen Neuseeland–EG (für Neuseeland).
+[^10]: Die Gesundheitsbehörde kann diese Tätigkeiten, einschliesslich der physischen Inspektionen, gemäss den Rechtserlassen des Importlandes an eine zuständige Person oder Agentur übertragen.
+[^11]: Gemäss der Gesetzgebung des Importlandes.
+[^12]: Für den Zweck dieses Anhangs bedeutet «Sendung» die Produktmenge des gleichen Typs, welche durch das gleiche Veterinärzeugnis oder Veterinärdokument oder anderen im Veterinärrecht vorgesehenen Dokumenten abgedeckt ist und mit demselben Transportmittel und aus dem gleichen Drittland oder Gebiet eines solchen Landes stammt. «Selbes Transportmittel» bedeutet die Beförderung (beispielsweise Schiff, Flugzeug).
+[^13]: Enthalten Sendungen von Bienen weniger als 130 Pakete, werden 50 % der Sendung einer Kontrolle unterzogen. Enthalten Sendungen mehr als 130 Pakete, werden 65 zufällig ausgewählte Pakete der Sendung einer Kontrolle unterzogen.
+[^14]: Festgelegt im Abkommen Schweiz–EG (für die Schweiz) und dem Abkommen Neuseeland–EG (für Neuseeland).
+[^15]: Berechnet unter der Annahme, dass die Frequenz der physischen Kontrollen für Einfuhren Neuseelands nur 10 % der für andere Drittländer geltenden normalen Frequenz physischer Kontrollen beträgt und angenommen, dass die Kosten für die physischen Kontrollen 25 % der Gesamtkosten ausmachen.
