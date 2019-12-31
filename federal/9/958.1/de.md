@@ -5,3774 +5,1874 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Bundesgesetz vom 19. Juni 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturgesetz, FinfraG)"
 short: "FinfraG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20190101-de-pdf-a-1.pdf"
-format: "pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2015-853-20200101-de-xml-4.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Finanzmarktinfrastrukturen und
-das Marktverhalten im Effekten- und Derivatehandel
-
 958.1
+
+Bundesgesetz<br>über die Finanzmarktinfrastrukturen und <br>das Marktverhalten im Effekten- und Derivatehandel
 
 (Finanzmarktinfrastrukturgesetz, FinfraG)
-vom 19. Juni 2015 (Stand am 1. Januar 2019)
+
+vom 19. Juni 2015 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 95 und 98 Absätze 1 und 2 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 3. September 20142,
+
+gestützt auf die Artikel 95 und 98 Absätze 1 und 2 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 3. September 2014[^2],
+
 beschliesst:
 
-1. Titel: Allgemeine Bestimmungen
-Art. 1
+# 1. Titel: Allgemeine Bestimmungen
 
-Gegenstand und Zweck
+###### Art. 1 Gegenstand und Zweck
 
-1 Dieses
+<sup>1</sup> Dieses Gesetz regelt die Organisation und den Betrieb von Finanzmarktinfrastrukturen sowie die Verhaltenspflichten der Finanzmarktteilnehmerinnen und ‑teilnehmer beim Effekten- und Derivatehandel.
 
-Gesetz regelt die Organisation und den Betrieb von Finanzmarktinfrastrukturen sowie die Verhaltenspflichten der Finanzmarktteilnehmerinnen und
--teilnehmer beim Effekten- und Derivatehandel.
+<sup>2</sup> Es bezweckt die Gewährleistung der Funktionsfähigkeit und der Transparenz der Effekten- und Derivatemärkte, der Stabilität des Finanzsystems, des Schutzes der Finanzmarktteilnehmerinnen und -teilnehmer sowie der Gleichbehandlung der Anlegerinnen und Anleger.
 
-2 Es bezweckt die Gewährleistung der Funktionsfähigkeit und der Transparenz der
-
-Effekten- und Derivatemärkte, der Stabilität des Finanzsystems, des Schutzes der
-Finanzmarktteilnehmerinnen und -teilnehmer sowie der Gleichbehandlung der Anlegerinnen und Anleger.
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In diesem Gesetz gelten als:
-a.
 
-Finanzmarktinfrastruktur:
-1. eine Börse (Art. 26 Bst. b),
-2. ein multilaterales Handelssystem (Art. 26 Bst. c),
-3. eine zentrale Gegenpartei (Art. 48),
-4. ein Zentralverwahrer (Art. 61),
-5. ein Transaktionsregister (Art. 74),
-6. ein Zahlungssystem (Art. 81);
+- a.
+  *Finanzmarktinfrastruktur:*
+  - 1. eine Börse (Art. 26 Bst. b),
+  - 2. ein multilaterales Handelssystem (Art. 26 Bst. c),
+  - 3. eine zentrale Gegenpartei (Art. 48),
+  - 4. ein Zentralverwahrer (Art. 61),
+  - 5. ein Transaktionsregister (Art. 74),
+  - 6. ein Zahlungssystem (Art. 81);
+- b. *Effekten:* vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, Wertrechte, Derivate und Bucheffekten;
+- c. *Derivate* *oder Derivatgeschäfte:* Finanzkontrakte, deren Wert von einem <br> oder mehreren Basiswerten abhängt und die kein Kassageschäft darstellen;
+- d. *Teilnehmer:* jede Person, welche die Dienstleistungen einer Finanzmarktinfrastruktur direkt in Anspruch nimmt;
+- e*.* *indirekte Teilnehmer:*jede Person, welche die Dienstleistungen einer Finanzmarktinfrastuktur indirekt über einen Teilnehmer in Anspruch nimmt;
+- f. *Kotierung:* Zulassung einer Effekte zum Handel an einer Börse nach einem standardisierten Verfahren, in dem von der Börse festgelegte Anforderungen an den Emittenten und an die Effekte geprüft werden;
+- g.
+  *Abrechnung (Clearing):* Verarbeitungsschritte zwischen dem Abschluss und der Abwicklung eines Geschäfts, insbesondere:
+  - 1. die Erfassung, Abstimmung und Bestätigung der Transaktionsdaten,
+  - 2. die Übernahme der Verpflichtungen durch eine zentrale Gegenpartei oder andere Risikominderungsmassnahmen,
+  - 3. die Verrechnung (Netting) von Geschäften,
+  - 4. die Abstimmung und Bestätigung der abzuwickelnden Zahlungen und Effektenüberträge;
+- h. *Abwicklung (Settlement):* Erfüllung der bei Geschäftsabschluss eingegangenen Verpflichtungen, namentlich durch die Überweisung von Geld oder die Übertragung von Effekten;
+- i. *ö**ffentliche Kaufangebote:* Angebote zum Kauf oder zum Tausch von Aktien, Partizipations- oder Genussscheinen oder von anderen Beteiligungspapieren (Beteiligungspapiere), die sich öffentlich an Inhaberinnen und Inhaber von Aktien oder von anderen Beteiligungspapieren richten;
+- j. *Insiderinformation:* vertrauliche Information, deren Bekanntwerden geeignet ist, den Kurs von Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, erheblich zu beeinflussen.
 
-b.
+###### Art. 3 Konzernobergesellschaften und wesentliche Gruppengesellschaften
 
-Effekten: vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, Wertrechte, Derivate und Bucheffekten;
+<sup>1</sup>
 
-c.
+Den Artikeln 88–92 unterstehen, soweit sie nicht im Rahmen der Aufsicht über das Einzelinstitut der Konkurszuständigkeit der Eidgenössischen Finanzmarktaufsicht (FINMA) unterstehen:
 
-Derivate oder Derivatgeschäfte: Finanzkontrakte, deren Wert von einem oder mehreren Basiswerten abhängt und die kein Kassageschäft darstellen;
+- a. in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe;
+- b. diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche Gruppengesellschaften).
 
-AS 2015 5339
-1
-SR 101
-2
-BBl 2014 7483
+<sup>2</sup> Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
 
-1
+<sup>3</sup> Die FINMA bezeichnet die wesentlichen Gruppengesellschaften und führt darüber ein Verzeichnis. Dieses ist öffentlich zugänglich.
 
-958.1
+# 2. Titel: Finanzmarktinfrastrukturen
 
-Finanzmarktinfrastrukturen
+## 1. Kapitel: Gemeinsame Bestimmungen
 
-d.
+### 1. Abschnitt: Bewilligungsvoraussetzungen und Pflichten <br>für alle Finanzmarktinfrastrukturen
 
-Teilnehmer: jede Person, welche die Dienstleistungen einer Finanzmarktinfrastruktur direkt in Anspruch nimmt;
+###### Art. 4 Bewilligungspflicht
 
-e.
+<sup>1</sup> Finanzmarktinfrastrukturen benötigen eine Bewilligung der FINMA.
 
-indirekte Teilnehmer: jede Person, welche die Dienstleistungen einer Finanzmarktinfrastuktur indirekt über einen Teilnehmer in Anspruch nimmt;
+<sup>2</sup> Ein Zahlungssystem benötigt nur dann eine Bewilligung der FINMA, wenn die Funktionsfähigkeit des Finanzmarkts oder der Schutz der Finanzmarktteilnehmerinnen und -teilnehmer es erfordern und das Zahlungssystem nicht durch eine Bank betrieben wird.
 
-f.
+<sup>3</sup> Finanzmarktinfrastrukturen, die durch die Schweizerische Nationalbank (SNB) oder in ihrem Auftrag betrieben werden, sind im Umfang dieser Tätigkeit von der Bewilligung und der Aufsicht durch die FINMA ausgenommen.
 
-Kotierung: Zulassung einer Effekte zum Handel an einer Börse nach einem
-standardisierten Verfahren, in dem von der Börse festgelegte Anforderungen
-an den Emittenten und an die Effekte geprüft werden;
+<sup>4</sup> Die Finanzmarktinfrastruktur darf sich erst nach Erteilung der Bewilligung durch die FINMA in das Handelsregister eintragen lassen.
 
-g.
+###### Art. 5 Bewilligungsvoraussetzungen
 
-Abrechnung (Clearing): Verarbeitungsschritte zwischen dem Abschluss und
-der Abwicklung eines Geschäfts, insbesondere:
-1. die Erfassung, Abstimmung und Bestätigung der Transaktionsdaten,
-2. die Übernahme der Verpflichtungen durch eine zentrale Gegenpartei
-oder andere Risikominderungsmassnahmen,
-3. die Verrechnung (Netting) von Geschäften,
-4. die Abstimmung und Bestätigung der abzuwickelnden Zahlungen und
-Effektenüberträge;
+Anspruch auf die Bewilligung hat, wer die Voraussetzungen dieses Abschnitts und die für die einzelnen Finanzmarktinfrastrukturen anwendbaren zusätzlichen Voraussetzungen erfüllt.
 
-h.
+###### Art. 6 Zusätzliche Anforderungen an systemisch bedeutsame <br>Finanzmarktinfrastrukturen
 
-Abwicklung (Settlement): Erfüllung der bei Geschäftsabschluss eingegangenen Verpflichtungen, namentlich durch die Überweisung von Geld oder
-die Übertragung von Effekten;
+Systemisch bedeutsame Finanzmarktinfrastrukturen (Art. 22) haben zusätzlich zu den Voraussetzungen nach Artikel 5 die Anforderungen des 2. Abschnitts zu erfüllen.
 
-i.
+###### Art. 7 Änderung der Tatsachen
 
-öffentliche Kaufangebote: Angebote zum Kauf oder zum Tausch von Aktien, Partizipations- oder Genussscheinen oder von anderen Beteiligungspapieren (Beteiligungspapiere), die sich öffentlich an Inhaberinnen und Inhaber von Aktien oder von anderen Beteiligungspapieren richten;
+<sup>1</sup> Die Finanzmarktinfrastruktur meldet der FINMA jegliche Änderung von Tatsachen, die der Bewilligung oder der Genehmigung zugrunde liegen.
 
-j.
+<sup>2</sup> Sind die Änderungen von wesentlicher Bedeutung, so hat die Finanzmarktinfrastruktur für die Weiterführung der Tätigkeit vorgängig die Bewilligung oder Genehmigung der FINMA einzuholen.
 
-Insiderinformation: vertrauliche Information, deren Bekanntwerden geeignet
-ist, den Kurs von Effekten, die an einem Handelsplatz in der Schweiz zum
-Handel zugelassen sind, erheblich zu beeinflussen.
+<sup>3</sup> Diese Bestimmung findet auf anerkannte ausländische Finanzmarktinfrastrukturen sinngemäss Anwendung.
 
-Art. 3
+###### Art. 8 Organisation
 
-Konzernobergesellschaften und wesentliche Gruppengesellschaften
+<sup>1</sup> Die Finanzmarktinfrastruktur muss eine juristische Person nach schweizerischem Recht mit Sitz und Hauptverwaltung in der Schweiz sein.
 
-1 Den Artikeln 88–92 unterstehen, soweit sie nicht im Rahmen der Aufsicht über das
+<sup>2</sup> Sie muss angemessene Regeln zur Unternehmensführung festlegen und so organisiert sein, dass sie die gesetzlichen Pflichten erfüllen kann. Sie muss namentlich besondere Organe für die Geschäftsführung einerseits und für die Oberleitung, Aufsicht und Kontrolle anderseits bestimmen und die Befugnisse zwischen diesen Organen so abgrenzen, dass eine sachgemässe und unabhängige Überwachung der Geschäftsführung gewährleistet ist. Sie legt die Aufgaben und Kompetenzen in den Statuten und im Organisationsreglement fest.
 
-Einzelinstitut der Konkurszuständigkeit der Eidgenössischen Finanzmarktaufsicht
-(FINMA) unterstehen:
-a.
+<sup>3</sup> Sie identifiziert, misst, steuert und überwacht ihre Risiken und sorgt für ein wirksames internes Kontrollsystem. Sie bestellt insbesondere eine von der Geschäftsführung unabhängige interne Revision und eine von operativen Geschäftseinheiten getrennte Compliance.
 
-in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe;
+###### Art. 9 Gewähr
 
-b.
+<sup>1</sup> Die Finanzmarktinfrastruktur und die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen Gewähr für eine einwandfreie Geschäftstätigkeit bieten.[^3]
 
-diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche
-Gruppengesellschaften).
+<sup>2</sup> Die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen.
 
-2 Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
-3 Die FINMA bezeichnet die wesentlichen Gruppengesellschaften und führt darüber
+<sup>3</sup> Die an einer Finanzmarktinfrastruktur qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt.
 
-ein Verzeichnis. Dieses ist öffentlich zugänglich.
+<sup>4</sup> Als an einer Finanzmarktinfrastruktur qualifiziert beteiligt gilt, wer an ihr direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen beteiligt ist oder ihre Geschäftstätigkeit auf andere Weise massgebend beeinflussen kann.
 
-2
+<sup>5</sup> Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 4 an einer nach schweizerischem Recht organisierten Finanzmarktinfrastruktur erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht, über- oder unterschritten werden.
 
-Finanzmarktinfrastrukturgesetz
+<sup>6</sup> Die Finanzmarktinfrastruktur meldet der FINMA die Personen, welche die Voraussetzungen nach Absatz 5 erfüllen, sobald sie davon Kenntnis hat. Sie hat der FINMA mindestens einmal jährlich eine Aufstellung der an ihr qualifiziert Beteiligten einzureichen.
 
-958.1
+###### Art. 10 Nebendienstleistungen
 
-2. Titel: Finanzmarktinfrastrukturen
-1. Kapitel: Gemeinsame Bestimmungen
-1. Abschnitt:
-Bewilligungsvoraussetzungen und Pflichten
-für alle Finanzmarktinfrastrukturen
-Art. 4
+<sup>1</sup> Eine juristische Person darf nur eine Finanzmarktinfrastruktur betreiben. Davon ausgenommen ist der Betrieb eines multilateralen Handelssystems durch eine Börse.
 
-Bewilligungspflicht
+<sup>2</sup> Für die Ausübung einer Nebendienstleistung, für die nach den Finanzmarktgesetzen nach Artikel 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^4] (Finanzmarktgesetze) eine Bewilligung oder Genehmigung eingeholt werden muss, bedarf es einer entsprechenden Bewilligung oder Genehmigung der FINMA und der Einhaltung der zusätzlichen Bewilligungsvoraussetzungen.
 
-1 Finanzmarktinfrastrukturen benötigen eine Bewilligung der FINMA.
-2 Ein Zahlungssystem benötigt nur dann eine Bewilligung der FINMA, wenn die
+<sup>3</sup> Erhöht die Ausübung einer Nebendienstleistung, die nach den Finanzmarktgesetzen keiner Bewilligung oder Genehmigung bedarf, die Risiken einer Finanzmarktinfrastruktur, so kann die FINMA organisatorische Massnahmen oder die Bereitstellung zusätzlicher Eigenmittel und ausreichender Liquidität verlangen.
 
-Funktionsfähigkeit des Finanzmarkts oder der Schutz der Finanzmarktteilnehmerinnen und -teilnehmer es erfordern und das Zahlungssystem nicht durch eine Bank
-betrieben wird.
-3 Finanzmarktinfrastrukturen,
+###### Art. 11 Auslagerungen
 
-die durch die Schweizerische Nationalbank (SNB)
-oder in ihrem Auftrag betrieben werden, sind im Umfang dieser Tätigkeit von der
-Bewilligung und der Aufsicht durch die FINMA ausgenommen.
+<sup>1</sup> Will die Finanzmarktinfrastruktur wesentliche Dienstleistungen wie das Risikomanagement auslagern, so bedarf dies der vorgängigen Genehmigung der FINMA. Handelt es sich um eine von der SNB als systemisch bedeutsam bezeichnete Finanzmarktinfrastruktur, so hat die FINMA vorgängig die SNB anzuhören.
 
-4 Die Finanzmarktinfrastruktur darf sich erst nach Erteilung der Bewilligung durch
+<sup>2</sup> Die Finanzmarktinfrastruktur regelt in einer schriftlichen Vereinbarung mit dem Dienstleistungserbringer die gegenseitigen Rechte und Pflichten.
 
-die FINMA in das Handelsregister eintragen lassen.
-Art. 5
+<sup>3</sup> Lagert die Finanzmarktinfrastruktur Dienstleistungen aus, so bleibt sie für die Erfüllung der Pflichten aus diesem Gesetz verantwortlich.
 
-Bewilligungsvoraussetzungen
+###### Art. 12 Mindestkapital
 
-Anspruch auf die Bewilligung hat, wer die Voraussetzungen dieses Abschnitts und
-die für die einzelnen Finanzmarktinfrastrukturen anwendbaren zusätzlichen Voraussetzungen erfüllt.
-Art. 6
+<sup>1</sup> Das Mindestkapital der Finanzmarktinfrastruktur muss voll einbezahlt sein.
 
-Zusätzliche Anforderungen an systemisch bedeutsame
-Finanzmarktinfrastrukturen
+<sup>2</sup> Der Bundesrat legt die Höhe des Mindestkapitals fest.
 
-Systemisch bedeutsame Finanzmarktinfrastrukturen (Art. 22) haben zusätzlich zu
-den Voraussetzungen nach Artikel 5 die Anforderungen des 2. Abschnitts zu erfüllen.
-Art. 7
+###### Art. 13 Geschäftskontinuität
 
-Änderung der Tatsachen
+<sup>1</sup> Eine Finanzmarktinfrastruktur muss über eine angemessene Strategie verfügen, um den Geschäftsbetrieb bei Eintreten von Schadenereignissen aufrechterhalten oder zeitgerecht wiederherstellen zu können.
 
-1 Die Finanzmarktinfrastruktur meldet der FINMA jegliche Änderung von Tatsa-
+<sup>2</sup> Hält eine Finanzmarktinfrastruktur Vermögenswerte und Positionen von Teilnehmern, so hat sie durch angemessene Verfahren dafür zu sorgen, dass diese bei Entzug oder Rückgabe der Bewilligung umgehend übertragen oder abgewickelt werden können.
 
-chen, die der Bewilligung oder der Genehmigung zugrunde liegen.
-2 Sind die Änderungen von wesentlicher Bedeutung, so hat die Finanzmarktinfra-
+###### Art. 14 Informationstechnische Systeme
 
-struktur für die Weiterführung der Tätigkeit vorgängig die Bewilligung oder Genehmigung der FINMA einzuholen.
-3 Diese Bestimmung findet auf anerkannte ausländische Finanzmarktinfrastrukturen
+<sup>1</sup>
 
-sinngemäss Anwendung.
-Art. 8
+Eine Finanzmarktinfrastruktur betreibt informationstechnische Systeme, welche:
 
-Organisation
+- a. die Erfüllung der Pflichten aus diesem Gesetz sicherstellen und ihren Tätigkeiten angemessen sind;
+- b. über wirksame Notfallvorkehrungen verfügen; und
+- c. die Kontinuität ihrer Geschäftstätigkeit gewährleisten.
 
-1 Die Finanzmarktinfrastruktur muss eine juristische Person nach schweizerischem
+<sup>2</sup> Sie sieht Vorkehrungen zum Schutz der Integrität und Vertraulichkeit von Informationen ihrer Teilnehmer und von deren Transaktionen vor.
 
-Recht mit Sitz und Hauptverwaltung in der Schweiz sein.
-3
+###### Art. 15 Finanzgruppen
 
-958.1
+<sup>1</sup> Ist eine Finanzmarktinfrastruktur Teil einer Finanzgruppe, so kann die FINMA ihre Bewilligung vom Bestehen einer angemessenen konsolidierten Aufsicht durch eine Finanzmarktaufsichtsbehörde abhängig machen.
 
-Finanzmarktinfrastrukturen
+<sup>2</sup>
 
-2 Sie muss angemessene Regeln zur Unternehmensführung festlegen und so organi-
+Als Finanzgruppe im Sinne dieses Gesetzes gelten zwei oder mehrere Unternehmen:
 
-siert sein, dass sie die gesetzlichen Pflichten erfüllen kann. Sie muss namentlich
-besondere Organe für die Geschäftsführung einerseits und für die Oberleitung,
-Aufsicht und Kontrolle anderseits bestimmen und die Befugnisse zwischen diesen
-Organen so abgrenzen, dass eine sachgemässe und unabhängige Überwachung der
-Geschäftsführung gewährleistet ist. Sie legt die Aufgaben und Kompetenzen in den
-Statuten und im Organisationsreglement fest.
-3 Sie identifiziert, misst, steuert und überwacht ihre Risiken und sorgt für ein wirk-
+- a. von denen mindestens eines als Finanzmarktinfrastruktur tätig ist;
+- b. die hauptsächlich im Finanzbereich tätig sind; und
+- c. die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen.
 
-sames internes Kontrollsystem. Sie bestellt insbesondere eine von der Geschäftsführung unabhängige interne Revision und eine von operativen Geschäftseinheiten
-getrennte Compliance.
-Art. 9
+<sup>3</sup> Die Vorschriften des Bankengesetzes vom 8. November 1934[^5] über Finanzgruppen gelten sinngemäss.
 
-Gewähr
+###### Art. 16 Schutz vor Verwechslung und Täuschung
 
-1 Die Finanzmarktinfrastruktur und die mit der Verwaltung und Geschäftsführung
+<sup>1</sup> Die Bezeichnung der Finanzmarktinfrastruktur darf nicht zu Verwechslung oder Täuschung Anlass geben.
 
-der Finanzmarktinfrastruktur betrauten Personen müssen Gewähr für eine einwandfreie Geschäftsführung bieten.
-2 Die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur be-
+<sup>2</sup> Die Bezeichnungen «Börse», «Multilaterales Handelssystem», «Multilateral Trading Facility», «MTF», «Zentrale Gegenpartei», «Central Counterparty», «CCP», «Effektenabwicklungssystem», «Securities Settlement System», «SSS», «Zentralverwahrer», «Central Securities Depository», «CSD», «Transaktionsregister», «Trade Repository» und «TR» dürfen im Zusammenhang mit dem Anbieten von Finanzdienstleistungen nur für die entsprechenden, diesem Gesetz unterstellten Finanzmarktinfrastrukturen verwendet werden.
 
-trauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion
-erforderlichen fachlichen Qualifikationen aufweisen.
-3 Die
-
-an einer Finanzmarktinfrastruktur qualifiziert Beteiligten müssen ebenfalls
-einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum
-Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt.
-
-4 Als an einer Finanzmarktinfrastruktur qualifiziert beteiligt gilt, wer an ihr direkt
-
-oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen beteiligt ist
-oder ihre Geschäftstätigkeit auf andere Weise massgebend beeinflussen kann.
-5 Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt
-
-eine qualifizierte Beteiligung nach Absatz 4 an einer nach schweizerischem Recht
-organisierten Finanzmarktinfrastruktur erwirbt oder veräussert. Diese Meldepflicht
-besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert
-wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen
-erreicht, über- oder unterschritten werden.
-6 Die Finanzmarktinfrastruktur meldet der FINMA die Personen, welche die Vo-
-
-raussetzungen nach Absatz 5 erfüllen, sobald sie davon Kenntnis hat. Sie hat der
-FINMA mindestens einmal jährlich eine Aufstellung der an ihr qualifiziert Beteiligten einzureichen.
-Art. 10
-
-Nebendienstleistungen
-
-1 Eine juristische Person darf nur eine Finanzmarktinfrastruktur betreiben. Davon
-
-ausgenommen ist der Betrieb eines multilateralen Handelssystems durch eine Börse.
-2 Für
-
-die Ausübung einer Nebendienstleistung, für die nach den Finanzmarktgesetzen nach Artikel 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20073
-
-3
-
-4
-
-SR 956.1
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-(Finanzmarktgesetze) eine Bewilligung oder Genehmigung eingeholt werden muss,
-bedarf es einer entsprechenden Bewilligung oder Genehmigung der FINMA und der
-Einhaltung der zusätzlichen Bewilligungsvoraussetzungen.
-3 Erhöht die Ausübung einer Nebendienstleistung, die nach den Finanzmarktgeset-
-
-zen keiner Bewilligung oder Genehmigung bedarf, die Risiken einer Finanzmarktinfrastruktur, so kann die FINMA organisatorische Massnahmen oder die
-Bereitstellung zusätzlicher Eigenmittel und ausreichender Liquidität verlangen.
-Art. 11
-
-Auslagerungen
-
-1 Will die Finanzmarktinfrastruktur wesentliche Dienstleistungen wie das Risikoma-
-
-nagement auslagern, so bedarf dies der vorgängigen Genehmigung der FINMA.
-Handelt es sich um eine von der SNB als systemisch bedeutsam bezeichnete Finanzmarktinfrastruktur, so hat die FINMA vorgängig die SNB anzuhören.
-2 Die Finanzmarktinfrastruktur regelt in einer schriftlichen Vereinbarung mit dem
-
-Dienstleistungserbringer die gegenseitigen Rechte und Pflichten.
-3 Lagert
-
-die Finanzmarktinfrastruktur Dienstleistungen aus, so bleibt sie für die
-Erfüllung der Pflichten aus diesem Gesetz verantwortlich.
-Art. 12
-
-Mindestkapital
-
-1 Das Mindestkapital der Finanzmarktinfrastruktur muss voll einbezahlt sein.
-2 Der Bundesrat legt die Höhe des Mindestkapitals fest.
-
-Art. 13
-
-Geschäftskontinuität
-
-1 Eine Finanzmarktinfrastruktur muss über eine angemessene Strategie verfügen, um
-
-den Geschäftsbetrieb bei Eintreten von Schadenereignissen aufrechterhalten oder
-zeitgerecht wiederherstellen zu können.
-2 Hält eine Finanzmarktinfrastruktur Vermögenswerte und Positionen von Teilneh-
-
-mern, so hat sie durch angemessene Verfahren dafür zu sorgen, dass diese bei Entzug oder Rückgabe der Bewilligung umgehend übertragen oder abgewickelt werden
-können.
-Art. 14
-
-Informationstechnische Systeme
-
-1 Eine Finanzmarktinfrastruktur betreibt informationstechnische Systeme, welche:
-
-a.
-
-die Erfüllung der Pflichten aus diesem Gesetz sicherstellen und ihren Tätigkeiten angemessen sind;
-
-b.
-
-über wirksame Notfallvorkehrungen verfügen; und
-
-c.
-
-die Kontinuität ihrer Geschäftstätigkeit gewährleisten.
-
-2 Sie sieht Vorkehrungen zum Schutz der Integrität und Vertraulichkeit von Infor-
-
-mationen ihrer Teilnehmer und von deren Transaktionen vor.
-
-5
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-Art. 15
-
-Finanzgruppen
-
-1 Ist eine Finanzmarktinfrastruktur Teil einer Finanzgruppe, so kann die FINMA ihre
-
-Bewilligung vom Bestehen einer angemessenen konsolidierten Aufsicht durch eine
-Finanzmarktaufsichtsbehörde abhängig machen.
-2 Als Finanzgruppe im Sinne dieses Gesetzes gelten zwei oder mehrere Unterneh-
-
-men:
-a.
-
-von denen mindestens eines als Finanzmarktinfrastruktur tätig ist;
-
-b.
-
-die hauptsächlich im Finanzbereich tätig sind; und
-
-c.
-
-die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer
-Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind,
-Gruppengesellschaften beizustehen.
-
-3 Die Vorschriften des Bankengesetzes vom 8. November 19344 über Finanzgruppen
-
-gelten sinngemäss.
-Art. 16
-
-Schutz vor Verwechslung und Täuschung
-
-1 Die Bezeichnung der Finanzmarktinfrastruktur darf nicht zu Verwechslung oder
-
-Täuschung Anlass geben.
-2 Die Bezeichnungen «Börse», «Multilaterales Handelssystem», «Multilateral Tra-
-
-ding Facility», «MTF», «Zentrale Gegenpartei», «Central Counterparty», «CCP»,
-«Effektenabwicklungssystem», «Securities Settlement System», «SSS», «Zentralverwahrer», «Central Securities Depository», «CSD», «Transaktionsregister»,
-«Trade Repository» und «TR» dürfen im Zusammenhang mit dem Anbieten von
-Finanzdienstleistungen nur für die entsprechenden, diesem Gesetz unterstellten
-Finanzmarktinfrastrukturen verwendet werden.
-Art. 17
-
-Auslandgeschäft
+###### Art. 17 Auslandgeschäft
 
 Eine Finanzmarktinfrastruktur erstattet der FINMA Meldung, bevor sie:
-a.
 
-im Ausland eine Tochtergesellschaft, eine Zweigniederlassung oder eine
-Vertretung errichtet, erwirbt oder aufgibt;
+- a. im Ausland eine Tochtergesellschaft, eine Zweigniederlassung oder eine Vertretung errichtet, erwirbt oder aufgibt;
+- b. eine qualifizierte Beteiligung an einer ausländischen Gesellschaft erwirbt oder aufgibt.
 
-b.
+###### Art. 18 Diskriminierungsfreier und offener Zugang
 
-eine qualifizierte Beteiligung an einer ausländischen Gesellschaft erwirbt
-oder aufgibt.
+<sup>1</sup> Die Finanzmarktinfrastruktur gewährt einen diskriminierungsfreien und offenen Zugang zu ihren Dienstleistungen.
 
-Art. 18
+<sup>2</sup>
 
-Diskriminierungsfreier und offener Zugang
+Sie kann den Zugang beschränken, sofern:
 
-1 Die Finanzmarktinfrastruktur gewährt einen diskriminierungsfreien und offenen
+- a. dadurch die Sicherheit oder die Effizienz gesteigert wird und diese Wirkung durch andere Massnahmen nicht erreicht werden kann; oder
+- b. die Eigenschaften des möglichen Teilnehmers den Geschäftsbetrieb der Finanzmarktinfrastruktur oder ihrer Teilnehmer gefährden könnten.
 
-Zugang zu ihren Dienstleistungen.
-2 Sie kann den Zugang beschränken, sofern:
+###### Art. 19 Dokumentations- und Aufbewahrungspflichten
 
-4
+Die Finanzmarktinfrastruktur zeichnet die erbrachten Dienstleistungen, die angewendeten Verfahren und Prozesse sowie die ausgeübten Tätigkeiten auf und bewahrt sämtliche Aufzeichnungen während zehn Jahren auf.
 
-6
+###### Art. 20 Vermeidung von Interessenkonflikten
 
-SR 952.0
+Die Finanzmarktinfrastruktur trifft wirksame organisatorische Massnahmen zur Feststellung, Verhinderung, Beilegung und Überwachung von Interessenkonflikten.
 
-Finanzmarktinfrastrukturgesetz
+###### Art. 21 Veröffentlichung wesentlicher Informationen
 
-958.1
+<sup>1</sup>
 
-a.
+Die Finanzmarktinfrastruktur veröffentlicht regelmässig alle für die Teilnehmer, die Emittenten und die Öffentlichkeit wesentlichen Informationen, namentlich:
 
-dadurch die Sicherheit oder die Effizienz gesteigert wird und diese Wirkung
-durch andere Massnahmen nicht erreicht werden kann; oder
+- a. Informationen über ihre Organisation;
+- b. die Voraussetzungen für die Teilnahme;
+- c. die Rechte und Pflichten der Teilnehmer und Emittenten.
 
-b.
+<sup>2</sup> Sie orientiert sich dabei an anerkannten internationalen Standards.
 
-die Eigenschaften des möglichen Teilnehmers den Geschäftsbetrieb der Finanzmarktinfrastruktur oder ihrer Teilnehmer gefährden könnten.
+### 2. Abschnitt: Besondere Anforderungen für systemisch bedeutsame<br>Finanzmarktinfrastrukturen
 
-Art. 19
+###### Art. 22 Systemisch bedeutsame Finanzmarktinfrastrukturen und<br>Geschäftsprozesse
 
-Dokumentations- und Aufbewahrungspflichten
+<sup>1</sup>
 
-Die Finanzmarktinfrastruktur zeichnet die erbrachten Dienstleistungen, die angewendeten Verfahren und Prozesse sowie die ausgeübten Tätigkeiten auf und bewahrt
-sämtliche Aufzeichnungen während zehn Jahren auf.
-Art. 20
+Zentrale Gegenparteien, Zentralverwahrer und Zahlungssysteme sind systemisch bedeutsam, wenn:
 
-Vermeidung von Interessenkonflikten
+- a. ihre Nichtverfügbarkeit, namentlich aufgrund technischer oder operationeller Probleme oder finanzieller Schwierigkeiten, zu schwerwiegenden Verlusten, Liquiditätsengpässen oder operationellen Problemen bei Finanzintermediären oder anderen Finanzmarktinfrastrukturen führen oder schwerwiegende Störungen an den Finanzmärkten zur Folge haben kann; oder
+- b. Zahlungs- oder Lieferschwierigkeiten einzelner Teilnehmer über sie auf andere Teilnehmer oder verbundene Finanzmarktinfrastrukturen übertragen werden können und bei diesen zu schwerwiegenden Verlusten, Liquiditätsengpässen oder operationellen Problemen führen oder schwerwiegende Störungen an den Finanzmärkten zur Folge haben können.
 
-Die Finanzmarktinfrastruktur trifft wirksame organisatorische Massnahmen zur
-Feststellung, Verhinderung, Beilegung und Überwachung von Interessenkonflikten.
-Art. 21
+<sup>2</sup>
 
-Veröffentlichung wesentlicher Informationen
+Ein Geschäftsprozess einer Finanzmarktinfrastruktur nach Absatz 1 ist systemisch bedeutsam, wenn:
 
-1 Die Finanzmarktinfrastruktur veröffentlicht regelmässig alle für die Teilnehmer,
+- a. seine Nichtverfügbarkeit zu schwerwiegenden Verlusten, Liquiditätsengpässen oder operationellen Problemen bei Finanzintermediären oder anderen Finanzmarktinfrastrukturen führen oder schwerwiegende Störungen an den Finanzmärkten zur Folge haben kann; und
+- b. die Teilnehmer den Geschäftsprozess kurzfristig nicht substituieren können.
 
-die Emittenten und die Öffentlichkeit wesentlichen Informationen, namentlich:
-a.
+###### Art. 23 Besondere Anforderungen
 
-Informationen über ihre Organisation;
+<sup>1</sup> Systemisch bedeutsame Finanzmarktinfrastrukturen müssen zur Absicherung der von ihnen ausgehenden Risiken für die Stabilität des Finanzsystems besondere Anforderungen erfüllen.
 
-b.
+<sup>2</sup> Die besonderen Anforderungen müssen anerkannten internationalen Standards Rechnung tragen. Sie können die vertraglichen Grundlagen, die verwendeten Zahlungsmittel, das Risikomanagement, die Geschäftskontinuität und die informationstechnischen Systeme betreffen.
 
-die Voraussetzungen für die Teilnahme;
+<sup>3</sup> Die SNB regelt die Einzelheiten in einer Verordnung.
 
-c.
+<sup>4</sup>
 
-die Rechte und Pflichten der Teilnehmer und Emittenten.
+Die SNB kann nach Anhörung der FINMA systemisch bedeutsame Finanzmarktinfrastrukturen mit Sitz im Ausland, die nach Artikel 19 Absatz 2 des Nationalbankgesetzes vom 3. Oktober 2003[^6] (NBG) unter die Überwachung der SNB fallen, von der Einhaltung der besonderen Anforderungen befreien, wenn:
 
-2 Sie orientiert sich dabei an anerkannten internationalen Standards.
+- a. sie im Ausland einer gleichwertigen Aufsicht und Überwachung unterliegen; und
+- b. die für die Aufsicht und Überwachung zuständigen Behörden mit der SNB nach Artikel 21 Absatz 2 NBG[^7] zusammenarbeiten.
 
-2. Abschnitt:
-Besondere Anforderungen für systemisch bedeutsame
-Finanzmarktinfrastrukturen
-Art. 22
+###### Art. 24 Stabilisierungs- und Abwicklungsplanung
 
-Systemisch bedeutsame Finanzmarktinfrastrukturen und
-Geschäftsprozesse
+<sup>1</sup> Eine systemisch bedeutsame Finanzmarktinfrastruktur erstellt einen Stabilisierungsplan. Darin legt sie dar, mit welchen Massnahmen sie sich im Fall einer Krise nachhaltig so stabilisieren will, dass sie ihre systemisch bedeutsamen Geschäftsprozesse fortführen kann.
 
-1 Zentrale Gegenparteien, Zentralverwahrer und Zahlungssysteme sind systemisch
+<sup>2</sup> Die FINMA erstellt einen Abwicklungsplan und legt darin dar, wie eine von ihr angeordnete Sanierung oder Liquidation der systemisch bedeutsamen Finanzmarktinfrastruktur durchgeführt werden kann. Sie hört die SNB zum Abwicklungsplan an.
 
-bedeutsam, wenn:
-a.
+<sup>3</sup> Die Finanzmarktinfrastruktur reicht der FINMA den Stabilisierungsplan sowie die für die Erstellung des Abwicklungsplans erforderlichen Informationen ein.
 
-ihre Nichtverfügbarkeit, namentlich aufgrund technischer oder operationeller
-Probleme oder finanzieller Schwierigkeiten, zu schwerwiegenden Verlusten,
-Liquiditätsengpässen oder operationellen Problemen bei Finanzintermediären oder anderen Finanzmarktinfrastrukturen führen oder schwerwiegende Störungen an den Finanzmärkten zur Folge haben kann; oder
+<sup>4</sup> Sie setzt die im Abwicklungsplan vorgesehenen Massnahmen vorbereitend um, soweit dies für die ununterbrochene Weiterführung der systemisch bedeutsamen Geschäftsprozesse notwendig ist.
 
-b.
+### 3. Abschnitt: Bewilligungsverfahren
 
-Zahlungs- oder Lieferschwierigkeiten einzelner Teilnehmer über sie auf andere Teilnehmer oder verbundene Finanzmarktinfrastrukturen übertragen
-werden können und bei diesen zu schwerwiegenden Verlusten, Liquiditätsengpässen oder operationellen Problemen führen oder schwerwiegende Störungen an den Finanzmärkten zur Folge haben können.
-7
+###### Art. 25
 
-958.1
+<sup>1</sup> Die FINMA informiert die SNB über Bewilligungsgesuche von zentralen Gegenparteien, Zentralverwahrern und Zahlungssystemen.
 
-Finanzmarktinfrastrukturen
+<sup>2</sup> Die SNB bezeichnet nach Anhörung der FINMA durch Verfügung die systemisch bedeutsamen Finanzmarktinfrastrukturen und deren systemisch bedeutsame Geschäftsprozesse nach Artikel 22. Sie legt zudem durch Verfügung fest, welche besonderen Anforderungen nach Artikel 23 die einzelne systemisch bedeutsame Finanzmarktinfrastruktur erfüllen muss, und beurteilt, ob sie diese erfüllt.
 
-2 Ein Geschäftsprozess einer Finanzmarktinfrastruktur nach Absatz 1 ist systemisch
+<sup>3</sup> Erfüllt die systemisch bedeutsame Finanzmarktinfrastruktur die besonderen Anforderungen, so erteilt die FINMA die Bewilligung, wenn auch die übrigen Bewilligungsvoraussetzungen erfüllt sind.
 
-bedeutsam, wenn:
-a.
+<sup>4</sup> Die FINMA genehmigt nach Anhörung der SNB den Stabilisierungsplan einer systemisch bedeutsamen Finanzmarktinfrastruktur nach Artikel 24.
 
-seine Nichtverfügbarkeit zu schwerwiegenden Verlusten, Liquiditätsengpässen oder operationellen Problemen bei Finanzintermediären oder anderen
-Finanzmarktinfrastrukturen führen oder schwerwiegende Störungen an den
-Finanzmärkten zur Folge haben kann; und
+<sup>5</sup> Gelangt die SNB zum Schluss, dass eine Finanzmarktinfrastruktur nicht systemisch bedeutsam ist, so teilt sie dies der FINMA mit. Sind die allgemeinen Bewilligungsvoraussetzungen erfüllt, so erteilt die FINMA die Bewilligung.
 
-b.
+<sup>6</sup> Bei Gesuchen um Anerkennung ausländischer zentraler Gegenparteien findet das Verfahren sinngemäss Anwendung.
 
-die Teilnehmer den Geschäftsprozess kurzfristig nicht substituieren können.
+## 2. Kapitel: Handelsplätze, organisierte Handelssysteme und Strombörsen
 
-Art. 23
+### 1. Abschnitt: Handelsplätze
 
-Besondere Anforderungen
-
-1 Systemisch bedeutsame Finanzmarktinfrastrukturen müssen zur Absicherung der
-
-von ihnen ausgehenden Risiken für die Stabilität des Finanzsystems besondere
-Anforderungen erfüllen.
-2 Die
-
-besonderen Anforderungen müssen anerkannten internationalen Standards
-Rechnung tragen. Sie können die vertraglichen Grundlagen, die verwendeten Zahlungsmittel, das Risikomanagement, die Geschäftskontinuität und die informationstechnischen Systeme betreffen.
-
-3 Die SNB regelt die Einzelheiten in einer Verordnung.
-4 Die SNB kann nach Anhörung der FINMA systemisch bedeutsame Finanzmarkt-
-
-infrastrukturen mit Sitz im Ausland, die nach Artikel 19 Absatz 2 des Nationalbankgesetzes vom 3. Oktober 20035 (NBG) unter die Überwachung der SNB fallen, von
-der Einhaltung der besonderen Anforderungen befreien, wenn:
-a.
-
-sie im Ausland einer gleichwertigen Aufsicht und Überwachung unterliegen;
-und
-
-b.
-
-die für die Aufsicht und Überwachung zuständigen Behörden mit der SNB
-nach Artikel 21 Absatz 2 NBG6 zusammenarbeiten.
-
-Art. 24
-
-Stabilisierungs- und Abwicklungsplanung
-
-1 Eine
-
-systemisch bedeutsame Finanzmarktinfrastruktur erstellt einen Stabilisierungsplan. Darin legt sie dar, mit welchen Massnahmen sie sich im Fall einer
-Krise nachhaltig so stabilisieren will, dass sie ihre systemisch bedeutsamen Geschäftsprozesse fortführen kann.
-
-2 Die FINMA erstellt einen Abwicklungsplan und legt darin dar, wie eine von ihr
-
-angeordnete Sanierung oder Liquidation der systemisch bedeutsamen Finanzmarktinfrastruktur durchgeführt werden kann. Sie hört die SNB zum Abwicklungsplan an.
-3 Die Finanzmarktinfrastruktur reicht der FINMA den Stabilisierungsplan sowie die
-
-für die Erstellung des Abwicklungsplans erforderlichen Informationen ein.
-4 Sie setzt die im Abwicklungsplan vorgesehenen Massnahmen vorbereitend um,
-
-soweit dies für die ununterbrochene Weiterführung der systemisch bedeutsamen
-Geschäftsprozesse notwendig ist.
-5
-6
-
-8
-
-SR 951.11
-Heute: nach Art. 21 Bst. b NBG.
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-3. Abschnitt: Bewilligungsverfahren
-Art. 25
-1 Die FINMA informiert die SNB über Bewilligungsgesuche von zentralen Gegen-
-
-parteien, Zentralverwahrern und Zahlungssystemen.
-2 Die SNB bezeichnet nach Anhörung der FINMA durch Verfügung die systemisch
-
-bedeutsamen Finanzmarktinfrastrukturen und deren systemisch bedeutsame Geschäftsprozesse nach Artikel 22. Sie legt zudem durch Verfügung fest, welche
-besonderen Anforderungen nach Artikel 23 die einzelne systemisch bedeutsame
-Finanzmarktinfrastruktur erfüllen muss, und beurteilt, ob sie diese erfüllt.
-3 Erfüllt die systemisch bedeutsame Finanzmarktinfrastruktur die besonderen Anfor-
-
-derungen, so erteilt die FINMA die Bewilligung, wenn auch die übrigen Bewilligungsvoraussetzungen erfüllt sind.
-4 Die FINMA genehmigt nach Anhörung der SNB den Stabilisierungsplan einer
-
-systemisch bedeutsamen Finanzmarktinfrastruktur nach Artikel 24.
-5 Gelangt die SNB zum Schluss, dass eine Finanzmarktinfrastruktur nicht syste-
-
-misch bedeutsam ist, so teilt sie dies der FINMA mit. Sind die allgemeinen Bewilligungsvoraussetzungen erfüllt, so erteilt die FINMA die Bewilligung.
-6 Bei Gesuchen um Anerkennung ausländischer zentraler Gegenparteien findet das
-
-Verfahren sinngemäss Anwendung.
-
-2. Kapitel:
-Handelsplätze, organisierte Handelssysteme und Strombörsen
-1. Abschnitt: Handelsplätze
-Art. 26
-
-Begriffe
+###### Art. 26 Begriffe
 
 In diesem Gesetz gelten als:
-a.
 
-Handelsplatz: eine Börse oder ein multilaterales Handelssystem;
+- a. *Handelsplatz*: eine Börse oder ein multilaterales Handelssystem;
+- b. *Börse*: eine Einrichtung zum multilateralen Handel von Effekten, an der Effekten kotiert werden und die den gleichzeitigen Austausch von Angeboten unter mehreren Teilnehmern sowie den Vertragsabschluss nach nichtdiskretionären Regeln bezweckt;
+- c. *multilaterales Handelssystem*: eine Einrichtung zum multilateralen Handel von Effekten, die den gleichzeitigen Austausch von Angeboten unter mehreren Teilnehmern sowie den Vertragsabschluss nach nichtdiskretionären Regeln bezweckt, ohne Effekten zu kotieren.
 
-b.
+###### Art. 27 Selbstregulierung
 
-Börse: eine Einrichtung zum multilateralen Handel von Effekten, an der Effekten kotiert werden und die den gleichzeitigen Austausch von Angeboten
-unter mehreren Teilnehmern sowie den Vertragsabschluss nach nichtdiskretionären Regeln bezweckt;
+<sup>1</sup> Der Handelsplatz gewährleistet unter Aufsicht der FINMA eine eigene, seiner Tätigkeit angemessene Regulierungs- und Überwachungsorganisation.
 
-c.
+<sup>2</sup>
 
-multilaterales Handelssystem: eine Einrichtung zum multilateralen Handel
-von Effekten, die den gleichzeitigen Austausch von Angeboten unter mehreren Teilnehmern sowie den Vertragsabschluss nach nichtdiskretionären Regeln bezweckt, ohne Effekten zu kotieren.
+Die dem Handelsplatz übertragenen Regulierungs- und Überwachungsaufgaben müssen durch unabhängige Stellen wahrgenommen werden. Die leitenden Personen dieser Stellen müssen:
 
-Art. 27
+- a. Gewähr für eine einwandfreie Geschäftstätigkeit bieten;
+- b. einen guten Ruf geniessen; und
+- c. die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen.
 
-Selbstregulierung
+<sup>3</sup> Die Wahl der Personen nach Absatz 2 bedarf der Genehmigung der FINMA.
 
-1 Der Handelsplatz gewährleistet unter Aufsicht der FINMA eine eigene, seiner
+<sup>4</sup> Der Handelsplatz unterbreitet seine Reglemente und deren Änderungen der FINMA zur Genehmigung.
 
-Tätigkeit angemessene Regulierungs- und Überwachungsorganisation.
-9
+###### Art. 28 Organisation des Handels
 
-958.1
+<sup>1</sup> Der Handelsplatz erlässt ein Reglement zur Organisation eines geordneten und transparenten Handels.
 
-Finanzmarktinfrastrukturen
+<sup>2</sup> Er führt chronologische Aufzeichnungen über sämtliche bei ihm getätigten Aufträge und Geschäfte sowie über die ihm gemeldeten Geschäfte. Zu erfassen sind namentlich Zeitpunkt, beteiligte Teilnehmer, Effekten, Stückzahl oder Nominalwert und Preis der gehandelten Effekten.
 
-2 Die dem Handelsplatz übertragenen Regulierungs- und Überwachungsaufgaben
+###### Art. 29 Vor- und Nachhandelstransparenz
 
-müssen durch unabhängige Stellen wahrgenommen werden. Die leitenden Personen
-dieser Stellen müssen:
-a.
+<sup>1</sup> Der Handelsplatz veröffentlicht die aktuellen Geld- und Briefkurse für Aktien und andere Effekten sowie die Tiefe der Handelspositionen zu diesen Kursen (Vorhandelstransparenz).
 
-Gewähr für eine einwandfreie Geschäftstätigkeit bieten;
+<sup>2</sup> Er veröffentlicht zudem umgehend Informationen zu den am Handelsplatz getätigten Abschlüssen und zu den ihm gemeldeten ausserhalb des Handelsplatzes getätigten Abschlüssen in sämtlichen zum Handel zugelassenen Effekten (Nachhandelstransparenz). Zu veröffentlichen sind namentlich der Preis, das Volumen und der Zeitpunkt der Abschlüsse.
 
-b.
+<sup>3</sup>
 
-einen guten Ruf geniessen; und
+Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards und der ausländischen Rechtsentwicklung:
 
-c.
+- a. für welche anderen Effekten die Vorhandelstransparenz gilt;
+- b. Ausnahmen von der Vor- und Nachhandelstransparenz, insbesondere im Zusammenhang mit Effektengeschäften, die ein grosses Volumen aufweisen, oder die von der SNB getätigt werden.
 
-die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen.
+###### Art. 30 Sicherstellung eines geordneten Handels
 
-3 Die Wahl der Personen nach Absatz 2 bedarf der Genehmigung der FINMA.
-4 Der
+<sup>1</sup> Der Handelsplatz, der eine technische Plattform betreibt, muss über ein Handelssystem verfügen, das auch bei hoher Handelstätigkeit einen geordneten Handel gewährleistet.
 
-Handelsplatz unterbreitet seine Reglemente und deren Änderungen der
-FINMA zur Genehmigung.
-Art. 28
+<sup>2</sup> Er trifft wirksame Vorkehrungen, um Störungen in seinem Handelssystem zu vermeiden.
 
-Organisation des Handels
+###### Art. 31 Überwachung des Handels
 
-1 Der Handelsplatz erlässt ein Reglement zur Organisation eines geordneten und
+<sup>1</sup> Der Handelsplatz überwacht die Kursbildung und die am Handelsplatz getätigten Abschlüsse so, dass das Ausnützen von Insiderinformationen, Kurs- und Marktmanipulationen sowie andere Gesetzes- und Reglementsverletzungen aufgedeckt werden können. Zu diesem Zweck untersucht er zudem die ihm gemeldeten oder anderweitig zur Kenntnis gebrachten, ausserhalb des Handelsplatzes getätigten Abschlüsse.
 
-transparenten Handels.
-2 Er führt chronologische Aufzeichnungen über sämtliche bei ihm getätigten Auf-
+<sup>2</sup> Bei Verdacht auf Gesetzesverletzungen oder sonstige Missstände benachrichtigt die für die Überwachung des Handels zuständige Stelle (Handelsüberwachungsstelle) die FINMA. Betreffen die Gesetzesverletzungen Straftatbestände, so informiert sie zusätzlich unverzüglich die zuständige Strafverfolgungsbehörde.
 
-träge und Geschäfte sowie über die ihm gemeldeten Geschäfte. Zu erfassen sind
-namentlich Zeitpunkt, beteiligte Teilnehmer, Effekten, Stückzahl oder Nominalwert
-und Preis der gehandelten Effekten.
-Art. 29
+<sup>3</sup> Die FINMA, die zuständige Strafverfolgungsbehörde, die Übernahmekommission und die Handelsüberwachungsstelle tauschen Informationen aus, die sie im Rahmen der Zusammenarbeit und zur Erfüllung ihrer Aufgaben benötigen. Sie verwenden die erhaltenen Informationen ausschliesslich zur Erfüllung ihrer jeweiligen Aufgaben.
 
-Vor- und Nachhandelstransparenz
+###### Art. 32 Zusammenarbeit zwischen Handelsüberwachungsstellen
 
-1 Der Handelsplatz veröffentlicht die aktuellen Geld- und Briefkurse für Aktien und
+<sup>1</sup>
 
-andere Effekten sowie die Tiefe der Handelspositionen zu diesen Kursen (Vorhandelstransparenz).
-2 Er veröffentlicht zudem umgehend Informationen zu den am Handelsplatz getätig-
+Inländische Handelsüberwachungsstellen unterschiedlicher Handelsplätze regeln vertraglich den kostenlosen gegenseitigen Austausch von Handelsdaten, sofern an den betreffenden Handelsplätzen:
 
-ten Abschlüssen und zu den ihm gemeldeten ausserhalb des Handelsplatzes getätigten Abschlüssen in sämtlichen zum Handel zugelassenen Effekten (Nachhandelstransparenz). Zu veröffentlichen sind namentlich der Preis, das Volumen und der
-Zeitpunkt der Abschlüsse.
-3 Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards
+- a. identische Effekten zum Handel zugelassen sind; oder
+- b. Effekten zum Handel zugelassen sind, die die Preisfindung von Effekten, die am anderen Handelsplatz zum Handel zugelassen sind, beeinflussen.
 
-und der ausländischen Rechtsentwicklung:
-a.
+<sup>2</sup> Sie verwenden die erhaltenen Daten ausschliesslich zur Erfüllung ihrer jeweiligen Aufgaben.
 
-für welche anderen Effekten die Vorhandelstransparenz gilt;
+<sup>3</sup>
 
-b.
+Inländische Handelsüberwachungsstellen können den gegenseitigen Informationsaustausch mit ausländischen Handelsüberwachungsstellen vereinbaren, sofern:
 
-Ausnahmen von der Vor- und Nachhandelstransparenz, insbesondere im Zusammenhang mit Effektengeschäften, die ein grosses Volumen aufweisen,
-oder die von der SNB getätigt werden.
+- a. die Voraussetzungen gemäss Absatz 1 erfüllt sind; und
+- b. die betreffende ausländische Handelsüberwachungsstelle einer gesetzlichen Geheimhaltungspflicht unterliegt.
 
-Art. 30
+###### Art. 33 Einstellung des Handels
 
-Sicherstellung eines geordneten Handels
+<sup>1</sup> Stellt eine Börse den Handel in einer Effekte, die an ihr kotiert ist, auf Initiative des Emittenten oder aufgrund ausserordentlicher Umstände ein, so veröffentlicht sie diesen Entscheid umgehend.
 
-1 Der Handelsplatz, der eine technische Plattform betreibt, muss über ein Handels-
+<sup>2</sup> Wird der Handel in einer Effekte eingestellt, so stellen auch alle anderen Handelsplätze, an denen die betroffene Effekte zum Handel zugelassen ist, den Handel ein.
 
-system verfügen, das auch bei hoher Handelstätigkeit einen geordneten Handel
-gewährleistet.
-2 Er
+###### Art. 34 Zulassung von Teilnehmern
 
-trifft wirksame Vorkehrungen, um Störungen in seinem Handelssystem zu
-vermeiden.
+<sup>1</sup> Der Handelsplatz erlässt ein Reglement über die Zulassung, die Pflichten und den Ausschluss von Teilnehmern und beachtet dabei insbesondere den Grundsatz der Gleichbehandlung.
 
-10
+<sup>2</sup>
 
-Finanzmarktinfrastrukturgesetz
+Als Teilnehmer einer Börse oder eines multilateralen Handelssystems können zugelassen werden:
 
-Art. 31
+- a.[^8] Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^9] (FINIG);
+- b. weitere von der FINMA nach Artikel 3 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^10] (FINMAG) Beaufsichtigte, sofern der Handelsplatz sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen erfüllen wie Wertpapierhäuser[^11];
+- c. von der FINMA nach Artikel 40 bewilligte ausländische Teilnehmer;
+- d. die SNB.
 
-958.1
+###### Art. 35 Zulassung von Effekten durch eine Börse
 
-Überwachung des Handels
+<sup>1</sup> Die Börse erlässt ein Reglement über die Zulassung von Effekten zum Handel, insbesondere über die Kotierung von Effekten.
 
-1 Der Handelsplatz überwacht die Kursbildung und die am Handelsplatz getätigten
+<sup>2</sup>
 
-Abschlüsse so, dass das Ausnützen von Insiderinformationen, Kurs- und Marktmanipulationen sowie andere Gesetzes- und Reglementsverletzungen aufgedeckt
-werden können. Zu diesem Zweck untersucht er zudem die ihm gemeldeten oder
-anderweitig zur Kenntnis gebrachten, ausserhalb des Handelsplatzes getätigten
-Abschlüsse.
-2 Bei Verdacht auf Gesetzesverletzungen oder sonstige Missstände benachrichtigt
+Dieses trägt anerkannten internationalen Standards Rechnung und enthält insbesondere Vorschriften:
 
-die für die Überwachung des Handels zuständige Stelle (Handelsüberwachungsstelle) die FINMA. Betreffen die Gesetzesverletzungen Straftatbestände, so informiert sie zusätzlich unverzüglich die zuständige Strafverfolgungsbehörde.
-3 Die FINMA, die zuständige Strafverfolgungsbehörde, die Übernahmekommission
+- a.[^12] über die Anforderungen an die Effekten und die Emittenten sowie die Pflichten des Emittenten, der von ihm Beauftragten und von Dritten im Zusammenhang mit der Kotierung oder der Zulassung der Effekten zum Handel;
+- b. über die Offenlegung von Informationen, auf welche die Anlegerinnen und Anleger für die Beurteilung der Eigenschaften der Effekten und die Qualität des Emittenten angewiesen sind;
+- c. über die Pflichten des Emittenten, der von ihm Beauftragten und von Dritten während der Dauer der Kotierung oder der Zulassung der Effekten zum Handel;
+- d. nach denen zur Zulassung von Beteiligungspapieren und Anleihensobligationen die Artikel 7 und 8[^13] des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^14] (RAG) einzuhalten sind.
 
-und die Handelsüberwachungsstelle tauschen Informationen aus, die sie im Rahmen
-der Zusammenarbeit und zur Erfüllung ihrer Aufgaben benötigen. Sie verwenden die
-erhaltenen Informationen ausschliesslich zur Erfüllung ihrer jeweiligen Aufgaben.
-Art. 32
+<sup>2bis</sup> Die Prospektpflicht richtet sich ausschliesslich nach den Artikeln 35–57 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^15].[^16]
 
-Zusammenarbeit zwischen Handelsüberwachungsstellen
+<sup>3</sup> Die Börse überwacht die Einhaltung des Reglements und ergreift bei Verstössen die vertraglich vorgesehenen Sanktionen.
 
-1 Inländische
+###### Art. 36 Zulassung von Effekten durch ein multilaterales Handelssystem
 
-Handelsüberwachungsstellen unterschiedlicher Handelsplätze regeln
-vertraglich den kostenlosen gegenseitigen Austausch von Handelsdaten, sofern an
-den betreffenden Handelsplätzen:
-a.
+<sup>1</sup> Das multilaterale Handelssystem erlässt ein Reglement über die Zulassung von Effekten zum Handel. Es legt darin insbesondere fest, welches die Anforderungen an die Effekten und die Emittenten oder Dritte im Zusammenhang mit der Zulassung zum Handel sind.[^17]
 
-identische Effekten zum Handel zugelassen sind; oder
+<sup>2</sup> Es überwacht die Einhaltung des Reglements und ergreift bei Verstössen die vertraglich vorgesehenen Sanktionen.
 
-b.
+<sup>3</sup> Die Prospektpflicht richtet sich ausschliesslich nach den Artikeln 35–57 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^18].[^19]
 
-Effekten zum Handel zugelassen sind, die die Preisfindung von Effekten, die
-am anderen Handelsplatz zum Handel zugelassen sind, beeinflussen.
+###### Art. 37 Beschwerdeinstanz
 
-2 Sie verwenden die erhaltenen Daten ausschliesslich zur Erfüllung ihrer jeweiligen
+<sup>1</sup>
 
-Aufgaben.
-3 Inländische Handelsüberwachungsstellen können den gegenseitigen Informations-
+Der Handelsplatz bestellt eine unabhängige Beschwerdeinstanz, die in folgenden Fällen angerufen werden kann:
 
-austausch mit ausländischen Handelsüberwachungsstellen vereinbaren, sofern:
-a.
+- a. bei Verweigerung der Zulassung eines Teilnehmers;
+- b. bei Verweigerung der Zulassung einer Effekte;
+- c. bei Ausschluss eines Teilnehmers;
+- d. bei Widerruf der Effektenzulassung.
 
-die Voraussetzungen gemäss Absatz 1 erfüllt sind; und
+<sup>2</sup> Er regelt deren Organisation und Verfahren.
 
-b.
+<sup>3</sup> Die Organisationsstruktur, die Verfahrensvorschriften und die Ernennung der Mitglieder der Beschwerdeinstanz bedürfen der Genehmigung durch die FINMA.
 
-die betreffende ausländische Handelsüberwachungsstelle einer gesetzlichen
-Geheimhaltungspflicht unterliegt.
+<sup>4</sup> Nach der Durchführung des Beschwerdeverfahrens kann Klage beim Zivilgericht erhoben werden.
 
-Art. 33
+###### Art. 38 Aufzeichnungspflicht der Teilnehmer
 
-Einstellung des Handels
+Die an einem Handelsplatz zugelassenen Teilnehmer zeichnen die Aufträge und die von ihnen getätigten Geschäfte mit allen Angaben auf, die für deren Nachvollziehbarkeit und für die Beaufsichtigung ihrer Tätigkeit erforderlich sind.
 
-1 Stellt eine Börse den Handel in einer Effekte, die an ihr kotiert ist, auf Initiative
+###### Art. 39 Meldepflicht der Teilnehmer
 
-des Emittenten oder aufgrund ausserordentlicher Umstände ein, so veröffentlicht sie
-diesen Entscheid umgehend.
-2 Wird der Handel in einer Effekte eingestellt, so stellen auch alle anderen Handels-
+<sup>1</sup> Die an einem Handelsplatz zugelassenen Teilnehmer haben die für die Transparenz des Effektenhandels erforderlichen Meldungen zu erstatten.
 
-plätze, an denen die betroffene Effekte zum Handel zugelassen ist, den Handel ein.
+<sup>2</sup> Die FINMA legt fest, welche Informationen wem in welcher Form weiterzuleiten sind.
 
-11
+<sup>3</sup> Die SNB ist im Rahmen der Erfüllung ihrer öffentlichen Aufgaben von der Meldepflicht ausgenommen.
 
-958.1
-Art. 34
+###### Art. 40 Bewilligung ausländischer Teilnehmer
 
-Finanzmarktinfrastrukturen
+<sup>1</sup>
 
-Zulassung von Teilnehmern
+Die FINMA erteilt einem ausländischen Teilnehmer, welcher an einem Schweizer Handelsplatz teilnehmen will, in der Schweiz aber keinen Sitz hat, eine Bewilligung, wenn:
 
-1 Der Handelsplatz erlässt ein Reglement über die Zulassung, die Pflichten und den
+- a. er einer angemessenen Regulierung und Aufsicht untersteht;
+- b. er der Schweizer Regulierung gleichwertige Verhaltens-, Aufzeichnungs- und Meldepflichten erfüllt;
+- c. er sicherstellt, dass seine Aktivitäten von den Aktivitäten von allfällig bewilligten Schweizer Einheiten getrennt sind; und
+- d.
+  die zuständigen Aufsichtsbehörden:
+  - 1. keine Einwände gegen dessen Tätigkeit in der Schweiz erheben,
+  - 2. der FINMA Amtshilfe leisten.
 
-Ausschluss von Teilnehmern und beachtet dabei insbesondere den Grundsatz der
-Gleichbehandlung.
-2 Als
+<sup>2</sup> Sie kann die Bewilligung verweigern, wenn der Staat, in dem der ausländische Teilnehmer seinen Sitz hat, den Schweizer Teilnehmern weder tatsächlichen Zugang zu seinen Märkten gewährt noch die gleichen Wettbewerbsmöglichkeiten bietet wie inländischen Handelsteilnehmern. Vorbehalten bleiben abweichende internationale Verpflichtungen.
 
-Teilnehmer einer Börse oder eines multilateralen Handelssystems können
-zugelassen werden:
-a.
+<sup>3</sup> Ein ausländischer Teilnehmer, der bereits an einem Schweizer Handelsplatz teilnimmt, teilt der FINMA mit, wenn er Teilnehmer eines weiteren Schweizer Handelsplatzes werden möchte. Diesfalls hat die ausländische Aufsichtsbehörde zu bestätigen, dass sie keine Einwände gegen die Ausweitung der Tätigkeit des ausländischen Teilnehmers in der Schweiz erhebt.
 
-Effektenhändler nach Artikel 2 Buchstabe d des Börsengesetzes vom
-24. März 19957;
+<sup>4</sup> Für die Teilnahme an geldpolitischen Operationen mit der SNB bedarf es keiner Bewilligung der FINMA.
 
-b.
+###### Art. 41 Anerkennung ausländischer Handelsplätze
 
-weitere von der FINMA nach Artikel 3 des Finanzmarktaufsichtsgesetzes
-vom 22. Juni 20078 (FINMAG) Beaufsichtigte, sofern der Handelsplatz sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen
-erfüllen wie Effektenhändler;
+<sup>1</sup> Handelsplätze mit Sitz im Ausland haben die Anerkennung der FINMA einzuholen, bevor sie von der FINMA beaufsichtigten Schweizer Teilnehmern direkten Zugang zu ihren Einrichtungen gewähren.
 
-c.
+<sup>2</sup>
 
-von der FINMA nach Artikel 40 bewilligte ausländische Teilnehmer;
+Die FINMA erteilt die Anerkennung, wenn:
 
-d.
+- a. der ausländische Handelsplatz einer angemessenen Regulierung und Aufsicht untersteht; und
+- b.
+  die zuständigen ausländischen Aufsichtsbehörden:
+  - 1. keine Einwände gegen die grenzüberschreitende Tätigkeit des ausländischen Handelsplatzes erheben,
+  - 2. zusichern, dass sie die FINMA benachrichtigen, wenn sie bei Schweizer Teilnehmern Gesetzesverletzungen oder sonstige Missstände feststellen, und
+  - 3. der FINMA Amtshilfe leisten.
 
-die SNB.
+<sup>3</sup>
 
-Art. 35
+Ein ausländischer Handelsplatz gilt als anerkannt, wenn die FINMA feststellt, dass:
 
-Zulassung von Effekten durch eine Börse
+- a. der Staat, in dem der Handelsplatz seinen Sitz hat, seine Handelsplätze angemessen reguliert und beaufsichtigt; und
+- b. die Voraussetzungen nach Absatz 2 Buchstabe b erfüllt sind.
 
-1 Die Börse erlässt ein Reglement über die Zulassung von Effekten zum Handel,
+<sup>4</sup> Die FINMA kann die Anerkennung verweigern, wenn der Staat, in dem der ausländische Handelsplatz seinen Sitz hat, den Schweizer Handelsplätzen weder tatsächlichen Zugang zu seinen Märkten gewährt noch die gleichen Wettbewerbsmöglichkeiten bietet wie inländischen Handelsplätzen. Vorbehalten bleiben abweichende internationale Verpflichtungen.
 
-insbesondere über die Kotierung von Effekten.
-2 Dieses trägt anerkannten internationalen Standards Rechnung und enthält insbe-
+### 2. Abschnitt: Organisierte Handelssysteme
 
-sondere Vorschriften:
-a.
-
-über die Handelbarkeit der Effekten;
-
-b.
-
-über die Offenlegung von Informationen, auf welche die Anlegerinnen und
-Anleger für die Beurteilung der Eigenschaften der Effekten und die Qualität
-des Emittenten angewiesen sind;
-
-c.
-
-über die Pflichten des Emittenten, der von ihm Beauftragten und von Dritten
-während der Dauer der Kotierung oder der Zulassung der Effekten zum
-Handel;
-
-d.
-
-nach denen zur Zulassung von Beteiligungspapieren und Anleihensobligationen die Artikel 7 und 89 des Revisionsaufsichtsgesetzes vom 16. Dezember 200510 (RAG) einzuhalten sind.
-
-3 Die Börse überwacht die Einhaltung des Reglements und ergreift bei Verstössen
-
-die vertraglich vorgesehenen Sanktionen.
-Art. 36
-
-Zulassung von Effekten durch ein multilaterales Handelssystem
-
-1 Das multilaterale Handelssystem erlässt ein Reglement über die Zulassung von
-
-Effekten zum Handel. Es legt darin insbesondere fest, welche Informationen zu
-7
-8
-9
-10
-
-12
-
-SR 954.1
-SR 956.1
-Artikel 8 Abs. 1 Bst. c und d sind nie in Kraft getreten.
-SR 221.302
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-veröffentlichen sind, damit die Anlegerinnen und Anleger die Eigenschaften der
-Effekten und die Qualität des Emittenten beurteilen können.
-2 Es überwacht die Einhaltung des Reglements und ergreift bei Verstössen die ver-
-
-traglich vorgesehenen Sanktionen.
-Art. 37
-
-Beschwerdeinstanz
-
-1 Der Handelsplatz bestellt eine unabhängige Beschwerdeinstanz, die in folgenden
-
-Fällen angerufen werden kann:
-a.
-
-bei Verweigerung der Zulassung eines Teilnehmers;
-
-b.
-
-bei Verweigerung der Zulassung einer Effekte;
-
-c.
-
-bei Ausschluss eines Teilnehmers;
-
-d.
-
-bei Widerruf der Effektenzulassung.
-
-2 Er regelt deren Organisation und Verfahren.
-3 Die Organisationsstruktur, die Verfahrensvorschriften und die Ernennung der Mit-
-
-glieder der Beschwerdeinstanz bedürfen der Genehmigung durch die FINMA.
-4 Nach der Durchführung des Beschwerdeverfahrens kann Klage beim Zivilgericht
-
-erhoben werden.
-Art. 38
-
-Aufzeichnungspflicht der Teilnehmer
-
-Die an einem Handelsplatz zugelassenen Teilnehmer zeichnen die Aufträge und die
-von ihnen getätigten Geschäfte mit allen Angaben auf, die für deren Nachvollziehbarkeit und für die Beaufsichtigung ihrer Tätigkeit erforderlich sind.
-Art. 39
-
-Meldepflicht der Teilnehmer
-
-1 Die an einem Handelsplatz zugelassenen Teilnehmer haben die für die Transparenz
-
-des Effektenhandels erforderlichen Meldungen zu erstatten.
-2 Die FINMA legt fest, welche Informationen wem in welcher Form weiterzuleiten
-
-sind.
-3 Die SNB ist im Rahmen der Erfüllung ihrer öffentlichen Aufgaben von der Melde-
-
-pflicht ausgenommen.
-Art. 40
-
-Bewilligung ausländischer Teilnehmer
-
-1 Die FINMA erteilt einem ausländischen Teilnehmer, welcher an einem Schweizer
-
-Handelsplatz teilnehmen will, in der Schweiz aber keinen Sitz hat, eine Bewilligung,
-wenn:
-a.
-
-er einer angemessenen Regulierung und Aufsicht untersteht;
-
-b.
-
-er der Schweizer Regulierung gleichwertige Verhaltens-, Aufzeichnungsund Meldepflichten erfüllt;
-
-13
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-c.
-
-er sicherstellt, dass seine Aktivitäten von den Aktivitäten von allfällig bewilligten Schweizer Einheiten getrennt sind; und
-
-d.
-
-die zuständigen Aufsichtsbehörden:
-1. keine Einwände gegen dessen Tätigkeit in der Schweiz erheben,
-2. der FINMA Amtshilfe leisten.
-
-2 Sie kann die Bewilligung verweigern, wenn der Staat, in dem der ausländische
-
-Teilnehmer seinen Sitz hat, den Schweizer Teilnehmern weder tatsächlichen Zugang
-zu seinen Märkten gewährt noch die gleichen Wettbewerbsmöglichkeiten bietet wie
-inländischen Handelsteilnehmern. Vorbehalten bleiben abweichende internationale
-Verpflichtungen.
-3 Ein ausländischer Teilnehmer, der bereits an einem Schweizer Handelsplatz teil-
-
-nimmt, teilt der FINMA mit, wenn er Teilnehmer eines weiteren Schweizer Handelsplatzes werden möchte. Diesfalls hat die ausländische Aufsichtsbehörde zu
-bestätigen, dass sie keine Einwände gegen die Ausweitung der Tätigkeit des ausländischen Teilnehmers in der Schweiz erhebt.
-4 Für die Teilnahme an geldpolitischen Operationen mit der SNB bedarf es keiner
-
-Bewilligung der FINMA.
-Art. 41
-
-Anerkennung ausländischer Handelsplätze
-
-1 Handelsplätze mit Sitz im Ausland haben die Anerkennung der FINMA einzu-
-
-holen, bevor sie von der FINMA beaufsichtigten Schweizer Teilnehmern direkten
-Zugang zu ihren Einrichtungen gewähren.
-2 Die FINMA erteilt die Anerkennung, wenn:
-
-a.
-
-der ausländische Handelsplatz einer angemessenen Regulierung und Aufsicht untersteht; und
-
-b.
-
-die zuständigen ausländischen Aufsichtsbehörden:
-1. keine Einwände gegen die grenzüberschreitende Tätigkeit des ausländischen Handelsplatzes erheben,
-2. zusichern, dass sie die FINMA benachrichtigen, wenn sie bei Schweizer Teilnehmern Gesetzesverletzungen oder sonstige Missstände feststellen, und
-3. der FINMA Amtshilfe leisten.
-
-3 Ein ausländischer Handelsplatz gilt als anerkannt, wenn die FINMA feststellt,
-
-dass:
-a.
-
-der Staat, in dem der Handelsplatz seinen Sitz hat, seine Handelsplätze angemessen reguliert und beaufsichtigt; und
-
-b.
-
-die Voraussetzungen nach Absatz 2 Buchstabe b erfüllt sind.
-
-4 Die FINMA kann die Anerkennung verweigern, wenn der Staat, in dem der aus-
-
-ländische Handelsplatz seinen Sitz hat, den Schweizer Handelsplätzen weder tatsächlichen Zugang zu seinen Märkten gewährt noch die gleichen Wettbewerbs-
-
-14
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-möglichkeiten bietet wie inländischen Handelsplätzen. Vorbehalten bleiben abweichende internationale Verpflichtungen.
-
-2. Abschnitt: Organisierte Handelssysteme
-Art. 42
-
-Begriff
+###### Art. 42 Begriff
 
 Als organisiertes Handelssystem gilt eine Einrichtung zum:
-a.
 
-multilateralen Handel von Effekten oder anderen Finanzinstrumenten, die
-den Austausch von Angeboten sowie den Vertragsabschluss nach diskretionären Regeln bezweckt;
+- a. multilateralen Handel von Effekten oder anderen Finanzinstrumenten, die den Austausch von Angeboten sowie den Vertragsabschluss nach diskretionären Regeln bezweckt;
+- b. multilateralen Handel von Finanzinstrumenten, die keine Effekten sind, die den Austausch von Angeboten sowie den Vertragsabschluss nach nichtdiskretionären Regeln bezweckt;
+- c. bilateralen Handel von Effekten oder anderen Finanzinstrumenten, die den Austausch von Angeboten bezweckt.
 
-b.
+###### Art. 43 Bewilligungs- oder Anerkennungspflicht
 
-multilateralen Handel von Finanzinstrumenten, die keine Effekten sind, die
-den Austausch von Angeboten sowie den Vertragsabschluss nach nichtdiskretionären Regeln bezweckt;
+<sup>1</sup> Wer ein organisiertes Handelssystem betreibt, bedarf einer Bewilligung als Bank oder Wertpapierhaus oder einer Bewilligung oder Anerkennung als Handelsplatz.
 
-c.
+<sup>2</sup>
 
-bilateralen Handel von Effekten oder anderen Finanzinstrumenten, die den
-Austausch von Angeboten bezweckt.
+Keiner Bewilligung bedarf der Betrieb eines organisierten Handelssystems innerhalb einer Finanzgruppe, wenn er durch eine juristische Person erfolgt, die:
 
-Art. 43
+- a. direkt von einer Finanzmarktinfrastruktur beherrscht wird; und
+- b. der konsolidierten Aufsicht durch die FINMA untersteht.
 
-Bewilligungs- oder Anerkennungspflicht
-
-1 Wer ein organisiertes Handelssystem betreibt, bedarf einer Bewilligung als Bank
-
-oder Effektenhändler oder einer Bewilligung oder Anerkennung als Handelsplatz.
-2 Keiner Bewilligung bedarf der Betrieb eines organisierten Handelssystems inner-
-
-halb einer Finanzgruppe, wenn er durch eine juristische Person erfolgt, die:
-a.
-
-direkt von einer Finanzmarktinfrastruktur beherrscht wird; und
-
-b.
-
-der konsolidierten Aufsicht durch die FINMA untersteht.
-
-Art. 44
-
-Organisation und Vermeidung von Interessenkonflikten
+###### Art. 44 Organisation und Vermeidung von Interessenkonflikten
 
 Wer ein organisiertes Handelssystem betreibt, muss:
-a.
 
-dieses von den übrigen Geschäftstätigkeiten getrennt betreiben;
+- a. dieses von den übrigen Geschäftstätigkeiten getrennt betreiben;
+- b. wirksame organisatorische Massnahmen zur Feststellung, Verhinderung, Beilegung und Überwachung von Interessenkonflikten treffen;
+- c. bei der Tätigung von Eigengeschäften über das von ihm betriebene organisierte Handelssystem sicherstellen, dass die Kundeninteressen umfassend gewahrt werden.
 
-b.
+###### Art. 45 Sicherstellung eines geordneten Handels
 
-wirksame organisatorische Massnahmen zur Feststellung, Verhinderung,
-Beilegung und Überwachung von Interessenkonflikten treffen;
+<sup>1</sup> Wer ein organisiertes Handelssystem betreibt, muss sicherstellen, dass dieses auch bei hoher Handelstätigkeit einen geordneten Handel gewährleistet.
 
-c.
+<sup>2</sup> Er trifft wirksame Vorkehrungen, um Störungen im Handelssystem zu vermeiden.
 
-bei der Tätigung von Eigengeschäften über das von ihm betriebene organisierte Handelssystem sicherstellen, dass die Kundeninteressen umfassend
-gewahrt werden.
+###### Art. 46 Handelstransparenz
 
-Art. 45
+<sup>1</sup> Wer ein organisiertes Handelssystem betreibt, veröffentlicht Informationen zu den am Handelssystem getätigten Abschlüssen, namentlich den Preis, das Volumen und den Zeitpunkt der Abschlüsse.
 
-Sicherstellung eines geordneten Handels
+<sup>2</sup> Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards und der ausländischen Rechtsentwicklung Ausnahmen von dieser Veröffentlichungspflicht, insbesondere im Zusammenhang mit Geschäften, die ein grosses Volumen aufweisen, oder die von der SNB getätigt werden.
 
-1 Wer ein organisiertes Handelssystem betreibt, muss sicherstellen, dass dieses auch
+<sup>3</sup> Er kann in Übereinstimmung mit anerkannten internationalen Standards die Ausdehnung der Veröffentlichungspflicht auf die Vorhandelstransparenz vorsehen.
 
-bei hoher Handelstätigkeit einen geordneten Handel gewährleistet.
-2 Er trifft wirksame Vorkehrungen, um Störungen im Handelssystem zu vermeiden.
+### 3. Abschnitt: Strombörsen
 
-15
+###### Art. 47
 
-958.1
-Art. 46
+<sup>1</sup> Der Bundesrat kann für Börsen, die dem Handel mit Stromderivaten dienen, und den Handel an diesen Börsen Vorschriften erlassen, die von diesem Gesetz abweichen, um den Besonderheiten des Strommarkts Rechnung zu tragen, insbesondere um das öffentliche Interesse an einer gesicherten Stromversorgung zu wahren.
 
-Finanzmarktinfrastrukturen
+<sup>2</sup> Er kann die FINMA ermächtigen, im Einvernehmen mit der Elektrizitätskommission in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Bestimmungen zu erlassen.
 
-Handelstransparenz
+## 3. Kapitel: Zentrale Gegenparteien
 
-1 Wer ein organisiertes Handelssystem betreibt, veröffentlicht Informationen zu den
+### 1. Abschnitt: Allgemeine Bestimmungen
 
-am Handelssystem getätigten Abschlüssen, namentlich den Preis, das Volumen und
-den Zeitpunkt der Abschlüsse.
-2 Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards
+###### Art. 48 Begriff
 
-und der ausländischen Rechtsentwicklung Ausnahmen von dieser Veröffentlichungspflicht, insbesondere im Zusammenhang mit Geschäften, die ein grosses
-Volumen aufweisen, oder die von der SNB getätigt werden.
-3 Er kann in Übereinstimmung mit anerkannten internationalen Standards die Aus-
+Als zentrale Gegenpartei gilt eine Einrichtung, die gestützt auf einheitliche Regeln und Verfahren zwischen Gegenparteien eines Effektengeschäfts oder eines anderen Kontrakts über Finanzinstrumente tritt und somit als Käufer für jeden Verkäufer und als Verkäufer für jeden Käufer fungiert.
 
-dehnung der Veröffentlichungspflicht auf die Vorhandelstransparenz vorsehen.
+###### Art. 49 Sicherheiten
 
-3. Abschnitt: Strombörsen
-Art. 47
-1 Der Bundesrat kann für Börsen, die dem Handel mit Stromderivaten dienen, und
+<sup>1</sup> Die zentrale Gegenpartei verlangt von ihren Teilnehmern angemessene Sicherheiten, insbesondere in Form von Ersteinschusszahlungen (*Initial Margins*), Nachschusszahlungen (*Variation Margins*) und Beiträgen an den Ausfallfonds (*Default Fund*).
 
-den Handel an diesen Börsen Vorschriften erlassen, die von diesem Gesetz abweichen, um den Besonderheiten des Strommarkts Rechnung zu tragen, insbesondere um das öffentliche Interesse an einer gesicherten Stromversorgung zu wahren.
-2 Er kann die FINMA ermächtigen, im Einvernehmen mit der Elektrizitätskom-
+<sup>2</sup>
 
-mission in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Bestimmungen zu erlassen.
+Diese Sicherheiten sind mindestens so zu bemessen, dass:
 
-3. Kapitel: Zentrale Gegenparteien
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 48
+- a. die Nachschusszahlungen eines Teilnehmers die laufenden Kreditrisiken aufgrund realisierter Marktpreisveränderungen decken;
+- b. die Ersteinschusszahlungen eines Teilnehmers die potenziellen Kreditrisiken, die sich bei dessen Ausfall für eine zentrale Gegenpartei aufgrund der erwarteten Marktpreisveränderungen ergeben, mit hoher Wahrscheinlichkeit decken;
+- c. die Ersteinschusszahlungen, Nachschusszahlungen und Ausfallfondsbeiträge ausreichen, um den Verlust zu decken, der beim Ausfall des Teilnehmers, gegenüber dem die zentrale Gegenpartei die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen entsteht.
 
-Begriff
+<sup>3</sup> Die zentrale Gegenpartei akzeptiert ausschliesslich Sicherheiten, die liquide sind und nur geringe Kredit- und Marktrisiken aufweisen. Sie bewertet die Sicherheiten vorsichtig.
 
-Als zentrale Gegenpartei gilt eine Einrichtung, die gestützt auf einheitliche Regeln
-und Verfahren zwischen Gegenparteien eines Effektengeschäfts oder eines anderen
-Kontrakts über Finanzinstrumente tritt und somit als Käufer für jeden Verkäufer und
-als Verkäufer für jeden Käufer fungiert.
-Art. 49
+###### Art. 50 Erfüllung der Zahlungsverpflichtungen
 
-Sicherheiten
+<sup>1</sup> Die zentrale Gegenpartei und ihre Teilnehmer erfüllen ihre gegenseitigen Zahlungsverpflichtungen durch die Übertragung von bei einer Zentralbank gehaltenen Sichtguthaben.
 
-1 Die zentrale Gegenpartei verlangt von ihren Teilnehmern angemessene Sicherhei-
+<sup>2</sup> Ist dies unmöglich oder nicht praktikabel, so verwenden sie ein Zahlungsmittel mit geringen Kredit- und Liquiditätsrisiken. Die zentrale Gegenpartei minimiert und überwacht diese Risiken laufend.
 
-ten, insbesondere in Form von Ersteinschusszahlungen (Initial Margins), Nachschusszahlungen (Variation Margins) und Beiträgen an den Ausfallfonds (Default
-Fund).
-2 Diese Sicherheiten sind mindestens so zu bemessen, dass:
+###### Art. 51 Eigenmittel und Risikoverteilung
 
-a.
+<sup>1</sup> Die zentrale Gegenpartei muss einzeln und auf konsolidierter Basis über angemessene Eigenmittel verfügen und ihre Risiken angemessen verteilen.
 
-16
+<sup>2</sup> Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit und der Risiken fest und bestimmt die Anforderungen an die Risikoverteilung.
 
-die Nachschusszahlungen eines Teilnehmers die laufenden Kreditrisiken
-aufgrund realisierter Marktpreisveränderungen decken;
+###### Art. 52 Liquidität
 
-Finanzmarktinfrastrukturgesetz
+<sup>1</sup>
 
-958.1
+Die zentrale Gegenpartei muss über Liquidität verfügen, die ausreicht, um:
 
-b.
+- a. ihren Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem sie die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen; und
+- b. ihre Dienstleistungen und Tätigkeiten ordnungsgemäss ausführen zu können.
 
-die Ersteinschusszahlungen eines Teilnehmers die potenziellen Kreditrisiken, die sich bei dessen Ausfall für eine zentrale Gegenpartei aufgrund
-der erwarteten Marktpreisveränderungen ergeben, mit hoher Wahrscheinlichkeit decken;
+<sup>2</sup> Sie legt ihre Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an.
 
-c.
+###### Art. 53 Verfahren bei Ausfall eines Teilnehmers
 
-die Ersteinschusszahlungen, Nachschusszahlungen und Ausfallfondsbeiträge
-ausreichen, um den Verlust zu decken, der beim Ausfall des Teilnehmers,
-gegenüber dem die zentrale Gegenpartei die grösste Risikoposition aufweist,
-unter extremen, aber plausiblen Marktbedingungen entsteht.
+<sup>1</sup> Die zentrale Gegenpartei sieht Massnahmen zur Begrenzung der Kredit- und Liquiditätsrisiken vor, welche beim Ausfall eines Teilnehmers entstehen.
 
-3 Die zentrale Gegenpartei akzeptiert ausschliesslich Sicherheiten, die liquide sind
+<sup>2</sup>
 
-und nur geringe Kredit- und Marktrisiken aufweisen. Sie bewertet die Sicherheiten
-vorsichtig.
-Art. 50
+Sie verwendet zur Deckung allfälliger Verluste beim Ausfall eines Teilnehmers die Sicherheiten und Eigenmittel in folgender Reihenfolge:
 
-Erfüllung der Zahlungsverpflichtungen
+- a. Einschusszahlungen des ausgefallenen Teilnehmers;
+- b. Ausfallfondsbeiträge des ausgefallenen Teilnehmers;
+- c. zugeordnete Eigenmittel der zentralen Gegenpartei;
+- d. Ausfallfondsbeiträge der nicht ausgefallenen Teilnehmer.
 
-1 Die zentrale Gegenpartei und ihre Teilnehmer erfüllen ihre gegenseitigen Zah-
+<sup>3</sup>
 
-lungsverpflichtungen durch die Übertragung von bei einer Zentralbank gehaltenen
-Sichtguthaben.
-2 Ist dies unmöglich oder nicht praktikabel, so verwenden sie ein Zahlungsmittel mit
+Sie sieht Regeln vor, wie weitergehende Verluste gedeckt werden. Sie darf nicht:
 
-geringen Kredit- und Liquiditätsrisiken. Die zentrale Gegenpartei minimiert und
-überwacht diese Risiken laufend.
-Art. 51
+- a. die von nicht ausgefallenen Teilnehmern geleisteten Einschusszahlungen verwenden, um Verluste aufgrund des Ausfalls eines anderen Teilnehmers zu decken;
+- b. die Sicherheiten von indirekten Teilnehmern verwenden, um Verluste aufgrund des Ausfalls eines Teilnehmers oder eines anderen indirekten Teilnehmers zu decken; oder
+- c. den bei ihr hinterlegten über die Einschussforderung hinausgehenden Überschuss eines indirekten Teilnehmers nach Artikel 59 Absatz 3 verwenden, um Verluste aufgrund des Ausfalls eines Teilnehmers oder eines anderen indirekten Teilnehmers zu decken.
 
-Eigenmittel und Risikoverteilung
+###### Art. 54 Segregierung
 
-1 Die zentrale Gegenpartei muss einzeln und auf konsolidierter Basis über angemes-
+<sup>1</sup>
 
-sene Eigenmittel verfügen und ihre Risiken angemessen verteilen.
-2 Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit
+Die zentrale Gegenpartei muss:
 
-und der Risiken fest und bestimmt die Anforderungen an die Risikoverteilung.
-Art. 52
+- a. ihre eigenen Vermögenswerte, Forderungen und Verpflichtungen von den Sicherheiten, Forderungen und Verpflichtungen ihrer Teilnehmer trennen; und
+- b. Sicherheiten, Forderungen und Verpflichtungen eines Teilnehmers von denjenigen anderer Teilnehmer trennen.
 
-Liquidität
+<sup>2</sup>
 
-1 Die zentrale Gegenpartei muss über Liquidität verfügen, die ausreicht, um:
+Sie bietet ihren Teilnehmern die Möglichkeit:
 
-a.
+- a. eigene Sicherheiten, Forderungen und Verpflichtungen von denjenigen der indirekten Teilnehmer zu trennen;
+- b. die Sicherheiten, Forderungen und Verpflichtungen der indirekten Teilnehmer gemeinsam (Omnibus-Kunden-Kontentrennung) oder gesondert (Einzelkunden-Kontentrennung) zu halten und aufzuzeichnen.
 
-ihren Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem sie die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen; und
+###### Art. 55 Übertragbarkeit
 
-b.
+<sup>1</sup> Die zentrale Gegenpartei stellt sicher, dass bei Ausfall eines Teilnehmers Sicherheiten, Forderungen und Verpflichtungen, die der Teilnehmer für Rechnung eines indirekten Teilnehmers hält, auf einen vom indirekten Teilnehmer benannten anderen Teilnehmer übertragen werden können.
 
-ihre Dienstleistungen und Tätigkeiten ordnungsgemäss ausführen zu können.
+<sup>2</sup>
 
-2 Sie legt ihre Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumen-
+Ein Teilnehmer gilt als ausgefallen, wenn:
 
-ten mit geringem Markt- und Kreditrisiko an.
-Art. 53
+- a. er innerhalb der von der zentralen Gegenpartei festgesetzten Frist die Zulassungsvoraussetzungen, welche die finanzielle Leistungsfähigkeit des Teilnehmers betreffen, nicht erfüllt; oder
+- b. ein Zwangsliquidationsverfahren zum Zwecke der Generalexekution über ihn eröffnet wurde.
 
-Verfahren bei Ausfall eines Teilnehmers
+### 2. Abschnitt: Interoperabilitätsvereinbarungen
 
-1 Die
+###### Art. 56 Diskriminierungsfreier Zugang
 
-zentrale Gegenpartei sieht Massnahmen zur Begrenzung der Kredit- und
-Liquiditätsrisiken vor, welche beim Ausfall eines Teilnehmers entstehen.
+<sup>1</sup> Zentrale Gegenparteien können Vereinbarungen über die interoperable Abrechnung von Finanztransaktionen (Interoperabilitätsvereinbarungen) schliessen.
 
-2 Sie verwendet zur Deckung allfälliger Verluste beim Ausfall eines Teilnehmers die
+<sup>2</sup> Eine zentrale Gegenpartei hat das Gesuch einer anderen zentralen Gegenpartei betreffend den Abschluss einer Interoperabilitätsvereinbarung anzunehmen, es sei denn, der Abschluss dieser Vereinbarung gefährdet die Sicherheit und die Effizienz der Abrechnung.
 
-Sicherheiten und Eigenmittel in folgender Reihenfolge:
-a.
+###### Art. 57 Genehmigung
 
-Einschusszahlungen des ausgefallenen Teilnehmers;
-17
+<sup>1</sup> Der Abschluss einer Interoperabilitätsvereinbarung unterliegt der Genehmigung durch die FINMA.
 
-958.1
+<sup>2</sup>
 
-Finanzmarktinfrastrukturen
+Die Interoperabilitätsvereinbarung wird genehmigt, wenn:
 
-b.
+- a. die jeweiligen Rechte und Pflichten der zentralen Gegenparteien geregelt sind;
+- b. die zentralen Gegenparteien über angemessene Verfahren und Instrumente zur Bewirtschaftung der Risiken, die aus der Interoperabilitätsvereinbarung entstehen, verfügen;
+- c. die zentrale Gegenpartei die aus der Interoperabilitätsvereinbarung entstehenden Kredit- und Liquiditätsrisiken deckt, indem sie von der anderen zentralen Gegenpartei umgehend angemessene Sicherheiten verlangt;
+- d. die zentralen Gegenparteien von der FINMA bewilligt oder anerkannt sind;
+- e. die Behörden, die für die Aufsicht und Überwachung der ausländischen zentralen Gegenpartei zuständig sind, mit den zuständigen Schweizer Behörden zusammenarbeiten.
 
-Ausfallfondsbeiträge des ausgefallenen Teilnehmers;
+<sup>3</sup> Sofern eine der an der Interoperabilitätsvereinbarung beteiligten zentralen Gegenparteien systemisch bedeutsam ist, holt die FINMA vor der Genehmigung die Zustimmung der SNB ein.
 
-c.
+<sup>4</sup> Weitet eine an einer Interoperabilitätsvereinbarung beteiligte zentrale Gegenpartei ihre Tätigkeit auf einen neuen Handelsplatz aus und werden damit keine neuen Risiken begründet, so bedarf die Interoperabilitätsvereinbarung keiner neuen Genehmigung.
 
-zugeordnete Eigenmittel der zentralen Gegenpartei;
+### 3. Abschnitt: Teilnehmer
 
-d.
+###### Art. 58 Preisbekanntgabe
 
-Ausfallfondsbeiträge der nicht ausgefallenen Teilnehmer.
+Die Teilnehmer einer zentralen Gegenpartei, die indirekten Teilnehmern den Zugang zu einer zentralen Gegenpartei ermöglichen, machen die Preise für die Dienstleistungen, die sie im Zusammenhang mit der Abrechnung erbringen, öffentlich bekannt.
 
-3 Sie sieht Regeln vor, wie weitergehende Verluste gedeckt werden. Sie darf nicht:
+###### Art. 59 Segregierung
 
-a.
+<sup>1</sup> Ein Teilnehmer einer zentralen Gegenpartei trennt bei der zentralen Gegenpartei und in eigenen Konten geführte eigene Vermögenswerte, Forderungen und Verpflichtungen von den Sicherheiten, Forderungen und Verpflichtungen der indirekten Teilnehmer.
 
-die von nicht ausgefallenen Teilnehmern geleisteten Einschusszahlungen
-verwenden, um Verluste aufgrund des Ausfalls eines anderen Teilnehmers
-zu decken;
+<sup>2</sup> Er bietet den indirekten Teilnehmern die Möglichkeit, die Sicherheiten, Forderungen und Verpflichtungen gemeinsam mit denjenigen anderer indirekter Teilnehmer (Omnibus-Kunden-Kontentrennung) oder gesondert (Einzelkunden-Kontentrennung) zu halten und aufzuzeichnen.
 
-b.
+<sup>3</sup> Wählt ein indirekter Teilnehmer die Einzelkunden-Kontentrennung, so muss der Teilnehmer jeden über die Einschussforderung an den indirekten Teilnehmer hinausgehenden Überschuss bei der zentralen Gegenpartei hinterlegen und von den Einschusszahlungen anderer indirekter Teilnehmer unterscheiden.
 
-die Sicherheiten von indirekten Teilnehmern verwenden, um Verluste aufgrund des Ausfalls eines Teilnehmers oder eines anderen indirekten Teilnehmers zu decken; oder
+<sup>4</sup> Ein Teilnehmer einer zentralen Gegenpartei macht die Kosten und die Einzelheiten zum Umfang des durch die Kontenführung nach Absatz 2 gewährten Schutzes öffentlich bekannt.
 
-c.
+### 4. Abschnitt: Anerkennung ausländischer zentraler Gegenparteien
 
-den bei ihr hinterlegten über die Einschussforderung hinausgehenden Überschuss eines indirekten Teilnehmers nach Artikel 59 Absatz 3 verwenden,
-um Verluste aufgrund des Ausfalls eines Teilnehmers oder eines anderen indirekten Teilnehmers zu decken.
+###### Art. 60
 
-Art. 54
+<sup>1</sup>
 
-Segregierung
+Eine zentrale Gegenpartei mit Sitz im Ausland muss die Anerkennung der FINMA einholen, bevor sie:
 
-1 Die zentrale Gegenpartei muss:
+- a. beaufsichtigten Schweizer Teilnehmern direkten Zugang zu ihrer Einrichtung gewährt;
+- b. Dienstleistungen für eine Schweizer Finanzmarktinfrastruktur erbringt;
+- c. mit einer schweizerischen zentralen Gegenpartei eine Interoperabilitätsvereinbarung eingeht.
 
-a.
+<sup>2</sup>
 
-ihre eigenen Vermögenswerte, Forderungen und Verpflichtungen von den
-Sicherheiten, Forderungen und Verpflichtungen ihrer Teilnehmer trennen;
-und
+Die FINMA erteilt die Anerkennung, wenn:
 
-b.
+- a. die ausländische zentrale Gegenpartei einer angemessenen Regulierung und Aufsicht untersteht; und
+- b.
+  die zuständigen ausländischen Aufsichtsbehörden:
+  - 1. keine Einwände gegen die grenzüberschreitende Tätigkeit der ausländischen zentralen Gegenpartei erheben,
+  - 2. zusichern, dass sie die FINMA benachrichtigen, wenn sie bei Schweizer Teilnehmern Gesetzesverletzungen oder sonstige Missstände feststellen, und
+  - 3. der FINMA Amtshilfe leisten.
 
-Sicherheiten, Forderungen und Verpflichtungen eines Teilnehmers von denjenigen anderer Teilnehmer trennen.
+<sup>3</sup> Sie kann die Anerkennung verweigern, wenn der Staat, in dem die ausländische zentrale Gegenpartei ihren Sitz hat, den schweizerischen zentralen Gegenparteien weder tatsächlichen Zugang zu ihren Märkten gewährt noch die gleichen Wettbewerbsmöglichkeiten bietet wie inländischen zentralen Gegenparteien. Vorbehalten bleiben abweichende internationale Verpflichtungen.
 
-2 Sie bietet ihren Teilnehmern die Möglichkeit:
+<sup>4</sup> Sie kann eine ausländische zentrale Gegenpartei von der Einholung der Anerkennung befreien, sofern dadurch der Schutzzweck dieses Gesetzes nicht beeinträchtigt wird.
 
-a.
+## 4. Kapitel: Zentralverwahrer
 
-eigene Sicherheiten, Forderungen und Verpflichtungen von denjenigen der
-indirekten Teilnehmer zu trennen;
+### 1. Abschnitt: Allgemeine Bestimmungen
 
-b.
+###### Art. 61 Begriffe
 
-die Sicherheiten, Forderungen und Verpflichtungen der indirekten Teilnehmer gemeinsam (Omnibus-Kunden-Kontentrennung) oder gesondert (Einzelkunden-Kontentrennung) zu halten und aufzuzeichnen.
+<sup>1</sup> Als Zentralverwahrer gilt der Betreiber einer zentralen Verwahrungsstelle oder eines Effektenabwicklungssystems.
 
-Art. 55
+<sup>2</sup> Als zentrale Verwahrungsstelle gilt eine Einrichtung, die gestützt auf einheitliche Regeln und Verfahren Effekten und andere Finanzinstrumente zentral verwahrt.
 
-Übertragbarkeit
+<sup>3</sup> Als Effektenabwicklungssystem gilt eine Einrichtung, die gestützt auf einheitliche Regeln und Verfahren, Geschäfte mit Effekten und anderen Finanzinstrumenten abrechnet und abwickelt.
 
-1 Die zentrale Gegenpartei stellt sicher, dass bei Ausfall eines Teilnehmers Sicher-
+###### Art. 62 Grundsätze der Verwahrung, Verbuchung und Übertragung<br>von Effekten
 
-heiten, Forderungen und Verpflichtungen, die der Teilnehmer für Rechnung eines
-indirekten Teilnehmers hält, auf einen vom indirekten Teilnehmer benannten anderen Teilnehmer übertragen werden können.
-2 Ein Teilnehmer gilt als ausgefallen, wenn:
+<sup>1</sup> Der Zentralverwahrer gewährleistet eine sachgerechte und rechtskonforme Verwahrung, Verbuchung und Übertragung von Effekten.
 
-18
+<sup>2</sup> Er untersagt seinen Teilnehmern das Überziehen von Effektenkonten für bei ihm zentral verwahrte Effekten.
 
-a.
+<sup>3</sup> Er prüft täglich, ob die Anzahl der von einem Emittenten bei ihm ausgegebenen Effekten der Anzahl der Effekten entspricht, die auf den Effektenkonten der Teilnehmer erfasst sind.
 
-er innerhalb der von der zentralen Gegenpartei festgesetzten Frist die Zulassungsvoraussetzungen, welche die finanzielle Leistungsfähigkeit des Teilnehmers betreffen, nicht erfüllt; oder
+<sup>4</sup>
 
-b.
+Er legt den Zeitpunkt fest, ab welchem:
 
-ein Zwangsliquidationsverfahren zum Zwecke der Generalexekution über
-ihn eröffnet wurde.
+- a. eine Weisung für einen Effektenübertrag nicht mehr abgeändert oder widerrufen werden kann;
+- b. ein Effektenübertrag abgewickelt ist.
 
-Finanzmarktinfrastrukturgesetz
+<sup>5</sup> Er überträgt die Effekten wenn möglich in Echtzeit, spätestens aber am Ende des Valutatages.
 
-958.1
+###### Art. 63 Abwicklungsfristen
 
-2. Abschnitt: Interoperabilitätsvereinbarungen
-Art. 56
+<sup>1</sup> Der Zentralverwahrer legt die Fristen fest, innert welcher die Teilnehmer ihre Effektengeschäfte in seinem System abzuwickeln haben. Er orientiert sich dabei insbesondere an internationalen Usanzen und den Bedürfnissen seiner Teilnehmer.
 
-Diskriminierungsfreier Zugang
+<sup>2</sup> Er ermöglicht seinen Teilnehmern die Abwicklung von Geschäften innerhalb der von ihm festgelegten Fristen.
 
-1 Zentrale Gegenparteien können Vereinbarungen über die interoperable Abrech-
+<sup>3</sup> Er überwacht, dass die Geschäfte innerhalb der vorgesehenen Fristen abgewickelt werden. Bei verspäteter Abwicklung ergreift er die vertraglich vereinbarten Sanktionen.
 
-nung von Finanztransaktionen (Interoperabilitätsvereinbarungen) schliessen.
-2 Eine zentrale Gegenpartei hat das Gesuch einer anderen zentralen Gegenpartei
+###### Art. 64 Sicherheiten
 
-betreffend den Abschluss einer Interoperabilitätsvereinbarung anzunehmen, es sei
-denn, der Abschluss dieser Vereinbarung gefährdet die Sicherheit und die Effizienz
-der Abrechnung.
-Art. 57
+<sup>1</sup> Der Zentralverwahrer deckt Risiken, die bei einer Kreditgewährung entstehen, durch geeignete Massnahmen.
 
-Genehmigung
+<sup>2</sup> Er akzeptiert ausschliesslich Sicherheiten, die liquide sind und nur geringe Kredit- und Marktrisiken aufweisen. Er bewertet die Sicherheiten vorsichtig.
 
-1 Der Abschluss einer Interoperabilitätsvereinbarung unterliegt der Genehmigung
+###### Art. 65 Erfüllung der Zahlungsverpflichtungen
 
-durch die FINMA.
-2 Die Interoperabilitätsvereinbarung wird genehmigt, wenn:
+<sup>1</sup> Der Zentralverwahrer ermöglicht die Abwicklung von Zahlungen im Zusammenhang mit bei ihm verwahrten oder verbuchten Effekten durch Übertragung von bei einer Zentralbank gehaltenen Sichtguthaben.
 
-a.
+<sup>2</sup> Ist dies unmöglich oder nicht praktikabel, so verwendet er ein Zahlungsmittel, das keine oder nur geringe Kredit- und Liquiditätsrisiken aufweist. Er minimiert und überwacht diese Risiken laufend.
 
-die jeweiligen Rechte und Pflichten der zentralen Gegenparteien geregelt
-sind;
+###### Art. 66 Eigenmittel und Risikoverteilung
 
-b.
+<sup>1</sup> Der Zentralverwahrer muss einzeln und auf konsolidierter Basis über angemessene Eigenmittel verfügen und seine Risiken angemessen verteilen.
 
-die zentralen Gegenparteien über angemessene Verfahren und Instrumente
-zur Bewirtschaftung der Risiken, die aus der Interoperabilitätsvereinbarung
-entstehen, verfügen;
+<sup>2</sup> Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit und der Risiken fest und bestimmt die Anforderungen an die Risikoverteilung.
 
-c.
+###### Art. 67 Liquidität
 
-die zentrale Gegenpartei die aus der Interoperabilitätsvereinbarung entstehenden Kredit- und Liquiditätsrisiken deckt, indem sie von der anderen
-zentralen Gegenpartei umgehend angemessene Sicherheiten verlangt;
+<sup>1</sup>
 
-d.
+Der Zentralverwahrer muss über Liquidität verfügen, die ausreicht, um:
 
-die zentralen Gegenparteien von der FINMA bewilligt oder anerkannt sind;
+- a. seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem er die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen; und
+- b. seine Dienstleistungen und Tätigkeiten ordnungsgemäss ausführen zu können.
 
-e.
+<sup>2</sup> Er legt seine Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an.
 
-die Behörden, die für die Aufsicht und Überwachung der ausländischen
-zentralen Gegenpartei zuständig sind, mit den zuständigen Schweizer Behörden zusammenarbeiten.
-
-3 Sofern eine der an der Interoperabilitätsvereinbarung beteiligten zentralen Gegen-
-
-parteien systemisch bedeutsam ist, holt die FINMA vor der Genehmigung die Zustimmung der SNB ein.
-4 Weitet eine an einer Interoperabilitätsvereinbarung beteiligte zentrale Gegenpartei
-
-ihre Tätigkeit auf einen neuen Handelsplatz aus und werden damit keine neuen
-Risiken begründet, so bedarf die Interoperabilitätsvereinbarung keiner neuen Genehmigung.
-
-3. Abschnitt: Teilnehmer
-Art. 58
-
-Preisbekanntgabe
-
-Die Teilnehmer einer zentralen Gegenpartei, die indirekten Teilnehmern den Zugang
-zu einer zentralen Gegenpartei ermöglichen, machen die Preise für die Dienstleistungen, die sie im Zusammenhang mit der Abrechnung erbringen, öffentlich bekannt.
-19
-
-958.1
-Art. 59
-
-Finanzmarktinfrastrukturen
-
-Segregierung
-
-1 Ein Teilnehmer einer zentralen Gegenpartei trennt bei der zentralen Gegenpartei
-
-und in eigenen Konten geführte eigene Vermögenswerte, Forderungen und Verpflichtungen von den Sicherheiten, Forderungen und Verpflichtungen der indirekten
-Teilnehmer.
-2 Er bietet den indirekten Teilnehmern die Möglichkeit, die Sicherheiten, Forderun-
-
-gen und Verpflichtungen gemeinsam mit denjenigen anderer indirekter Teilnehmer
-(Omnibus-Kunden-Kontentrennung) oder gesondert (Einzelkunden-Kontentrennung) zu halten und aufzuzeichnen.
-3 Wählt ein indirekter Teilnehmer die Einzelkunden-Kontentrennung, so muss der
-
-Teilnehmer jeden über die Einschussforderung an den indirekten Teilnehmer hinausgehenden Überschuss bei der zentralen Gegenpartei hinterlegen und von den
-Einschusszahlungen anderer indirekter Teilnehmer unterscheiden.
-4 Ein Teilnehmer einer zentralen Gegenpartei macht die Kosten und die Einzelheiten
-
-zum Umfang des durch die Kontenführung nach Absatz 2 gewährten Schutzes
-öffentlich bekannt.
-
-4. Abschnitt: Anerkennung ausländischer zentraler Gegenparteien
-Art. 60
-1 Eine zentrale Gegenpartei mit Sitz im Ausland muss die Anerkennung der FINMA
-
-einholen, bevor sie:
-a.
-
-beaufsichtigten Schweizer Teilnehmern direkten Zugang zu ihrer Einrichtung gewährt;
-
-b.
-
-Dienstleistungen für eine Schweizer Finanzmarktinfrastruktur erbringt;
-
-c.
-
-mit einer schweizerischen zentralen Gegenpartei eine Interoperabilitätsvereinbarung eingeht.
-
-2 Die FINMA erteilt die Anerkennung, wenn:
-
-a.
-
-die ausländische zentrale Gegenpartei einer angemessenen Regulierung und
-Aufsicht untersteht; und
-
-b.
-
-die zuständigen ausländischen Aufsichtsbehörden:
-1. keine Einwände gegen die grenzüberschreitende Tätigkeit der ausländischen zentralen Gegenpartei erheben,
-2. zusichern, dass sie die FINMA benachrichtigen, wenn sie bei Schweizer Teilnehmern Gesetzesverletzungen oder sonstige Missstände feststellen, und
-3. der FINMA Amtshilfe leisten.
-
-3 Sie kann die Anerkennung verweigern, wenn der Staat, in dem die ausländische
-
-zentrale Gegenpartei ihren Sitz hat, den schweizerischen zentralen Gegenparteien
-weder tatsächlichen Zugang zu ihren Märkten gewährt noch die gleichen Wettbe20
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-werbsmöglichkeiten bietet wie inländischen zentralen Gegenparteien. Vorbehalten
-bleiben abweichende internationale Verpflichtungen.
-4 Sie kann eine ausländische zentrale Gegenpartei von der Einholung der Anerken-
-
-nung befreien, sofern dadurch der Schutzzweck dieses Gesetzes nicht beeinträchtigt
-wird.
-
-4. Kapitel: Zentralverwahrer
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 61
-
-Begriffe
-
-1 Als Zentralverwahrer gilt der Betreiber einer zentralen Verwahrungsstelle oder
-
-eines Effektenabwicklungssystems.
-2 Als zentrale Verwahrungsstelle gilt eine Einrichtung, die gestützt auf einheitliche
-
-Regeln und Verfahren Effekten und andere Finanzinstrumente zentral verwahrt.
-3 Als Effektenabwicklungssystem gilt eine Einrichtung, die gestützt auf einheitliche
-Regeln und Verfahren, Geschäfte mit Effekten und anderen Finanzinstrumenten
-abrechnet und abwickelt.
-
-Art. 62
-
-Grundsätze der Verwahrung, Verbuchung und Übertragung
-von Effekten
-
-1 Der Zentralverwahrer gewährleistet eine sachgerechte und rechtskonforme Ver-
-
-wahrung, Verbuchung und Übertragung von Effekten.
-2 Er untersagt seinen Teilnehmern das Überziehen von Effektenkonten für bei ihm
-
-zentral verwahrte Effekten.
-3 Er prüft täglich, ob die Anzahl der von einem Emittenten bei ihm ausgegebenen
-
-Effekten der Anzahl der Effekten entspricht, die auf den Effektenkonten der Teilnehmer erfasst sind.
-4 Er legt den Zeitpunkt fest, ab welchem:
-
-a.
-
-eine Weisung für einen Effektenübertrag nicht mehr abgeändert oder widerrufen werden kann;
-
-b.
-
-ein Effektenübertrag abgewickelt ist.
-
-5 Er überträgt die Effekten wenn möglich in Echtzeit, spätestens aber am Ende des
-
-Valutatages.
-Art. 63
-
-Abwicklungsfristen
-
-1 Der Zentralverwahrer legt die Fristen fest, innert welcher die Teilnehmer ihre
-
-Effektengeschäfte in seinem System abzuwickeln haben. Er orientiert sich dabei
-insbesondere an internationalen Usanzen und den Bedürfnissen seiner Teilnehmer.
-
-21
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-2 Er ermöglicht seinen Teilnehmern die Abwicklung von Geschäften innerhalb der
-
-von ihm festgelegten Fristen.
-3 Er überwacht, dass die Geschäfte innerhalb der vorgesehenen Fristen abgewickelt
-
-werden. Bei verspäteter Abwicklung ergreift er die vertraglich vereinbarten Sanktionen.
-Art. 64
-
-Sicherheiten
-
-1 Der Zentralverwahrer deckt Risiken, die bei einer Kreditgewährung entstehen,
-
-durch geeignete Massnahmen.
-2 Er akzeptiert ausschliesslich Sicherheiten, die liquide sind und nur geringe Kredit-
-
-und Marktrisiken aufweisen. Er bewertet die Sicherheiten vorsichtig.
-Art. 65
-
-Erfüllung der Zahlungsverpflichtungen
-
-1 Der Zentralverwahrer ermöglicht die Abwicklung von Zahlungen im Zusammen-
-
-hang mit bei ihm verwahrten oder verbuchten Effekten durch Übertragung von bei
-einer Zentralbank gehaltenen Sichtguthaben.
-2 Ist dies unmöglich oder nicht praktikabel, so verwendet er ein Zahlungsmittel, das
-
-keine oder nur geringe Kredit- und Liquiditätsrisiken aufweist. Er minimiert und
-überwacht diese Risiken laufend.
-Art. 66
-
-Eigenmittel und Risikoverteilung
-
-1 Der Zentralverwahrer muss einzeln und auf konsolidierter Basis über angemessene
-
-Eigenmittel verfügen und seine Risiken angemessen verteilen.
-2 Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit
-
-und der Risiken fest und bestimmt die Anforderungen an die Risikoverteilung.
-Art. 67
-
-Liquidität
-
-1 Der Zentralverwahrer muss über Liquidität verfügen, die ausreicht, um:
-
-a.
-
-seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem er die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen; und
-
-b.
-
-seine Dienstleistungen und Tätigkeiten ordnungsgemäss ausführen zu können.
-
-2 Er legt seine Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumen-
-
-ten mit geringem Markt- und Kreditrisiko an.
-Art. 68
-
-Verfahren bei Ausfall eines Teilnehmers
+###### Art. 68 Verfahren bei Ausfall eines Teilnehmers
 
 Der Zentralverwahrer sieht Massnahmen zur Begrenzung der Kredit- und Liquiditätsrisiken vor, die beim Ausfall eines Teilnehmers entstehen.
 
-22
+###### Art. 69 Segregierung
 
-Finanzmarktinfrastrukturgesetz
+<sup>1</sup>
 
-Art. 69
+Der Zentralverwahrer muss:
 
-958.1
+- a. seine eigenen Vermögenswerte von den Effekten seiner Teilnehmer trennen; und
+- b. die Effekten eines Teilnehmers von denjenigen anderer Teilnehmer trennen.
 
-Segregierung
+<sup>2</sup>
 
-1 Der Zentralverwahrer muss:
+Er bietet seinen Teilnehmern die Möglichkeit:
 
-a.
+- a. eigene Effekten von denjenigen der indirekten Teilnehmer zu trennen;
+- b. die Effekten der indirekten Teilnehmer gemeinsam (Omnibus-Kunden-Kontentrennung) oder gesondert (Einzelkunden-Kontentrennung) zu halten und aufzuzeichnen.
 
-seine eigenen Vermögenswerte von den Effekten seiner Teilnehmer trennen;
-und
+### 2. Abschnitt: Verbindungen von Zentralverwahrern
 
-b.
-
-die Effekten eines Teilnehmers von denjenigen anderer Teilnehmer trennen.
-
-2 Er bietet seinen Teilnehmern die Möglichkeit:
-
-a.
-
-eigene Effekten von denjenigen der indirekten Teilnehmer zu trennen;
-
-b.
-
-die Effekten der indirekten Teilnehmer gemeinsam (Omnibus-KundenKontentrennung) oder gesondert (Einzelkunden-Kontentrennung) zu halten
-und aufzuzeichnen.
-
-2. Abschnitt: Verbindungen von Zentralverwahrern
-Art. 70
-
-Begriff
+###### Art. 70 Begriff
 
 Als Verbindungen von Zentralverwahrern gelten Vereinbarungen:
-a.
 
-zwischen Zentralverwahrern über die gegenseitige Ausführung von Zahlungs- und Übertragungsaufträgen (interoperable Verbindungen);
+- a. zwischen Zentralverwahrern über die gegenseitige Ausführung von Zahlungs- und Übertragungsaufträgen (interoperable Verbindungen);
+- b. über die direkte oder indirekte Teilnahme eines Zentralverwahrers an einem anderen Zentralverwahrer (Zugangsverbindungen).
 
-b.
+###### Art. 71 Genehmigung
 
-über die direkte oder indirekte Teilnahme eines Zentralverwahrers an einem
-anderen Zentralverwahrer (Zugangsverbindungen).
+<sup>1</sup>
 
-Art. 71
+Die Errichtung folgender Verbindungen von Zentralverwahrern bedarf der Genehmigung der FINMA:
 
-Genehmigung
+- a. interoperabler Verbindungen;
+- b. Zugangsverbindungen, bei der ein Zentralverwahrer für den anderen Dienstleistungen erbringt, die er für andere Teilnehmer nicht erbringt.
 
-1 Die Errichtung folgender Verbindungen von Zentralverwahrern bedarf der Ge-
+<sup>2</sup>
 
-nehmigung der FINMA:
-a.
+Diese wird erteilt, wenn die Zentralverwahrer:
 
-interoperabler Verbindungen;
+- a. zu ihrem eigenen Schutz und zum Schutz ihrer Teilnehmer über Regeln, Verfahren und Kontrollen verfügen, mit denen sie die Risiken aus ihrer Verbindung erfassen, begrenzen und überwachen;
+- b. ihre Aufzeichnungen auf ihre Korrektheit hin überprüfen, indem sie sie abgleichen; und
+- c. ihre Rechte und Pflichten sowie gegebenenfalls die Rechte und Pflichten ihrer Teilnehmer in einer schriftlichen Vereinbarung regeln.
 
-b.
+<sup>3</sup> Sofern ein an der Verbindung von Zentralverwahrern beteiligter Zentralverwahrer systemisch bedeutsam ist, muss die FINMA vor der Genehmigung die Zustimmung der SNB einholen.
 
-Zugangsverbindungen, bei der ein Zentralverwahrer für den anderen Dienstleistungen erbringt, die er für andere Teilnehmer nicht erbringt.
+###### Art. 72 Meldung
 
-2 Diese wird erteilt, wenn die Zentralverwahrer:
+Die Errichtung von Zugangsverbindungen, bei denen ein Zentralverwahrer für den anderen dieselben Dienstleistungen erbringt wie für andere Teilnehmer, muss der FINMA gemeldet werden.
 
-a.
+### 3. Abschnitt: Segregierung durch den Teilnehmer
 
-zu ihrem eigenen Schutz und zum Schutz ihrer Teilnehmer über Regeln,
-Verfahren und Kontrollen verfügen, mit denen sie die Risiken aus ihrer Verbindung erfassen, begrenzen und überwachen;
+###### Art. 73
 
-b.
+<sup>1</sup> Ein Teilnehmer eines Zentralverwahrers trennt beim Zentralverwahrer und in eigenen Konten geführte eigene Vermögenswerte, Forderungen und Verpflichtungen von den Effekten, Forderungen und Verpflichtungen der indirekten Teilnehmer.
 
-ihre Aufzeichnungen auf ihre Korrektheit hin überprüfen, indem sie sie abgleichen; und
+<sup>2</sup> Er bietet den indirekten Teilnehmern die Möglichkeit, die Effekten, Forderungen und Verpflichtungen gemeinsam mit denjenigen anderer indirekter Teilnehmer (Omnibus-Kunden-Kontentrennung) oder gesondert (Einzelkunden-Kontentrennung) zu halten und aufzuzeichnen.
 
-c.
+<sup>3</sup> Wählt ein indirekter Teilnehmer die Einzelkunden-Kontentrennung, so muss der Teilnehmer jeden über die Einschussforderung an den indirekten Teilnehmer hinausgehenden Überschuss beim Zentralverwahrer hinterlegen und von den Einschusszahlungen anderer indirekter Teilnehmer unterscheiden.
 
-ihre Rechte und Pflichten sowie gegebenenfalls die Rechte und Pflichten ihrer Teilnehmer in einer schriftlichen Vereinbarung regeln.
+<sup>4</sup> Ein Teilnehmer eines Zentralverwahrers macht die Kosten und die Einzelheiten zum Umfang des durch die Kontenführung nach Absatz 2 gewährten Schutzes öffentlich bekannt.
 
-3 Sofern ein an der Verbindung von Zentralverwahrern beteiligter Zentralverwahrer
+## 5. Kapitel: Transaktionsregister
 
-systemisch bedeutsam ist, muss die FINMA vor der Genehmigung die Zustimmung
-der SNB einholen.
+### 1. Abschnitt: Allgemeine Bestimmungen
 
-23
+###### Art. 74 Begriff
 
-958.1
-Art. 72
+Als Transaktionsregister gilt eine Einrichtung, die Daten zu Transaktionen mit Derivaten, welche ihr nach Artikel 104 gemeldet werden, zentral sammelt, verwaltet und aufbewahrt.
 
-Finanzmarktinfrastrukturen
-
-Meldung
-
-Die Errichtung von Zugangsverbindungen, bei denen ein Zentralverwahrer für den
-anderen dieselben Dienstleistungen erbringt wie für andere Teilnehmer, muss der
-FINMA gemeldet werden.
-
-3. Abschnitt: Segregierung durch den Teilnehmer
-Art. 73
-1 Ein
-
-Teilnehmer eines Zentralverwahrers trennt beim Zentralverwahrer und in
-eigenen Konten geführte eigene Vermögenswerte, Forderungen und Verpflichtungen
-von den Effekten, Forderungen und Verpflichtungen der indirekten Teilnehmer.
-
-2 Er bietet den indirekten Teilnehmern die Möglichkeit, die Effekten, Forderungen
-
-und Verpflichtungen gemeinsam mit denjenigen anderer indirekter Teilnehmer
-(Omnibus-Kunden-Kontentrennung) oder gesondert (Einzelkunden-Kontentrennung) zu halten und aufzuzeichnen.
-3 Wählt ein indirekter Teilnehmer die Einzelkunden-Kontentrennung, so muss der
-
-Teilnehmer jeden über die Einschussforderung an den indirekten Teilnehmer hinausgehenden Überschuss beim Zentralverwahrer hinterlegen und von den Einschusszahlungen anderer indirekter Teilnehmer unterscheiden.
-4 Ein Teilnehmer eines Zentralverwahrers macht die Kosten und die Einzelheiten
-
-zum Umfang des durch die Kontenführung nach Absatz 2 gewährten Schutzes
-öffentlich bekannt.
-
-5. Kapitel: Transaktionsregister
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 74
-
-Begriff
-
-Als Transaktionsregister gilt eine Einrichtung, die Daten zu Transaktionen mit
-Derivaten, welche ihr nach Artikel 104 gemeldet werden, zentral sammelt, verwaltet
-und aufbewahrt.
-Art. 75
-
-Datenaufbewahrung
+###### Art. 75 Datenaufbewahrung
 
 Das Transaktionsregister zeichnet die gemeldeten Daten auf und bewahrt sie während mindestens zehn Jahren nach der Fälligkeit des Kontrakts auf.
-Art. 76
 
-Datenveröffentlichung
+###### Art. 76 Datenveröffentlichung
 
-1 Das Transaktionsregister veröffentlicht gestützt auf die gemeldeten Daten regel-
+<sup>1</sup> Das Transaktionsregister veröffentlicht gestützt auf die gemeldeten Daten regelmässig in aggregierter und anonymisierter Form die offenen Positionen, Transaktionsvolumen und Werte nach Derivatkategorien.
 
-mässig in aggregierter und anonymisierter Form die offenen Positionen, Transaktionsvolumen und Werte nach Derivatkategorien.
+<sup>2</sup> Es kann weitere Daten veröffentlichen, sofern diese aggregiert und anonymisiert werden.
 
-24
+###### Art. 77 Datenzugang für inländische Behörden
 
-Finanzmarktinfrastrukturgesetz
+<sup>1</sup>
 
-958.1
+Das Transaktionsregister gewährt folgenden Behörden kostenlos Zugang zu den Daten, die sie für die Erfüllung ihrer Aufgaben benötigen:
 
-2 Es kann weitere Daten veröffentlichen, sofern diese aggregiert und anonymisiert
+- a. der FINMA;
+- b. der SNB;
+- c. anderen schweizerischen Finanzmarktaufsichtsbehörden;
+- d. der Elektrizitätskommission.
 
-werden.
-Art. 77
+<sup>2</sup> Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards den Zugang zu Daten, die Transaktionen von Zentralbanken betreffen.
 
-Datenzugang für inländische Behörden
+###### Art. 78 Datenzugang für ausländische Behörden
 
-1 Das Transaktionsregister gewährt folgenden Behörden kostenlos Zugang zu den
+<sup>1</sup>
 
-Daten, die sie für die Erfüllung ihrer Aufgaben benötigen:
-a.
+Das Transaktionsregister gewährt einer ausländischen Finanzmarktaufsichtsbehörde kostenlos Zugang zu den Daten, die diese für die Erfüllung ihrer Aufgaben benötigt, wenn in einer Vereinbarung über die Zusammenarbeit zwischen den zuständigen schweizerischen und ausländischen Aufsichtsbehörden bestätigt worden ist, dass folgende Voraussetzungen erfüllt sind:
 
-der FINMA;
+- a. Die ausländische Finanzmarktaufsichtsbehörde unterliegt einer gesetzlichen Geheimhaltungspflicht.
+- b. Die Weiterleitung der Daten durch die ausländische Finanzmarktaufsichtsbehörde an andere ausländische Behörden ist nur dann zulässig, wenn bei einer Übermittlung an eine Strafbehörde die Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^20] über internationale Rechtshilfe in Strafsachen möglich ist.
+- c. Die inländischen Behörden gemäss Artikel 77 Absatz 1 erhalten unmittelbaren Zugang zu Transaktionsregistern im Staat der ausländischen Finanzmarktaufsichtsbehörde.
 
-b.
+<sup>2</sup> Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards den Zugang zu Daten, die Transaktionen von Zentralbanken betreffen.
 
-der SNB;
+###### Art. 79 Datenübermittlung an Private
 
-c.
+<sup>1</sup> Das Transaktionsregister darf Privaten Daten in aggregierter und anonymisierter Form übermitteln.
 
-anderen schweizerischen Finanzmarktaufsichtsbehörden;
+<sup>2</sup> Die Übermittlung von Daten an Private, die deren eigene Transaktionen betreffen, ist uneingeschränkt zulässig.
 
-d.
+### 2. Abschnitt: Anerkennung ausländischer Transaktionsregister
 
-der Elektrizitätskommission.
+###### Art. 80
 
-2 Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards
+<sup>1</sup> Ein Transaktionsregister mit Sitz im Ausland muss die Anerkennung der FINMA einholen, bevor es Meldungen nach Artikel 104 entgegennimmt.
 
-den Zugang zu Daten, die Transaktionen von Zentralbanken betreffen.
-Art. 78
+<sup>2</sup>
 
-Datenzugang für ausländische Behörden
+Die FINMA erteilt die Anerkennung, wenn:
 
-1 Das
+- a. das ausländische Transaktionsregister einer angemessenen Regulierung und Aufsicht untersteht; und
+- b.
+  die zuständigen ausländischen Aufsichtsbehörden:
+  - 1. keine Einwände gegen die grenzüberschreitende Tätigkeit des ausländischen Transaktionsregisters erheben,
+  - 2. zusichern, dass sie die FINMA benachrichtigen, wenn sie bei Schweizer Teilnehmern Gesetzesverletzungen oder sonstige Missstände feststellen,
+  - 3. der zuständigen Schweizer Finanzmarktaufsichtsbehörde bestätigen, dass die Voraussetzungen von Artikel 78 Absatz 1 Buchstaben b und c erfüllt sind.
 
-Transaktionsregister gewährt einer ausländischen Finanzmarktaufsichtsbehörde kostenlos Zugang zu den Daten, die diese für die Erfüllung ihrer Aufgaben
-benötigt, wenn in einer Vereinbarung über die Zusammenarbeit zwischen den zuständigen schweizerischen und ausländischen Aufsichtsbehörden bestätigt worden
-ist, dass folgende Voraussetzungen erfüllt sind:
-a.
+<sup>3</sup>
 
-Die ausländische Finanzmarktaufsichtsbehörde unterliegt einer gesetzlichen
-Geheimhaltungspflicht.
+Ein Transaktionsregister gilt als anerkannt, wenn die FINMA feststellt, dass:
 
-b.
+- a. der Staat, in dem das Transaktionsregister seinen Sitz hat, seine Transaktionsregister angemessen reguliert und beaufsichtigt; und
+- b. die Voraussetzungen nach Absatz 2 Buchstabe b erfüllt sind.
 
-Die Weiterleitung der Daten durch die ausländische Finanzmarktaufsichtsbehörde an andere ausländische Behörden ist nur dann zulässig, wenn bei
-einer Übermittlung an eine Strafbehörde die Rechtshilfe nach dem Bundesgesetz vom 20. März 198111 über internationale Rechtshilfe in Strafsachen
-möglich ist.
+<sup>4</sup> Die FINMA kann die Erteilung der Anerkennung verweigern, wenn der Staat, in dem das ausländische Transaktionsregister seinen Sitz hat, den schweizerischen Transaktionsregistern weder tatsächlichen Zugang zu seinen Märkten gewährt noch die gleichen Wettbewerbsmöglichkeiten bietet wie den Transaktionsregistern des betreffenden Staates. Vorbehalten bleiben abweichende internationale Verpflichtungen.
 
-c.
+## 6. Kapitel: Zahlungssysteme
 
-Die inländischen Behörden gemäss Artikel 77 Absatz 1 erhalten unmittelbaren Zugang zu Transaktionsregistern im Staat der ausländischen Finanzmarktaufsichtsbehörde.
+###### Art. 81 Begriff
 
-2 Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards
+Als Zahlungssystem gilt eine Einrichtung, die gestützt auf einheitliche Regeln und Verfahren Zahlungsverpflichtungen abrechnet und abwickelt.
 
-den Zugang zu Daten, die Transaktionen von Zentralbanken betreffen.
-Art. 79
+###### Art. 82 Pflichten
 
-Datenübermittlung an Private
+Der Bundesrat kann spezifische Pflichten für Zahlungssysteme festlegen, namentlich hinsichtlich Eigenmittel, Risikoverteilung und Liquidität, falls dies zur Umsetzung anerkannter internationaler Standards notwendig ist. Vorbehalten bleibt die Zuständigkeit der SNB nach Artikel 23 zur Festlegung besonderer Anforderungen an systemisch bedeutsame Zahlungssysteme.
 
-1 Das Transaktionsregister darf Privaten Daten in aggregierter und anonymisierter
+## 7. Kapitel: Aufsicht und Überwachung
 
-Form übermitteln.
-2 Die Übermittlung von Daten an Private, die deren eigene Transaktionen betreffen,
+###### Art. 83 Zuständigkeiten
 
-ist uneingeschränkt zulässig.
+<sup>1</sup> Aufsichtsbehörde ist die FINMA. Systemisch bedeutsame Finanzmarktinfrastrukturen unterliegen zudem der Überwachung durch die SNB.
 
-11
+<sup>2</sup> Die FINMA beaufsichtigt die Einhaltung der Bewilligungsvoraussetzungen und Pflichten, soweit deren Einhaltung nicht durch die Überwachung der besonderen Anforderungen nach Artikel 23 durch die SNB erfasst wird.
 
-SR 351.1
+<sup>3</sup> FINMA und SNB wirken bei ihrer Aufsichts- und Überwachungstätigkeit über systemisch bedeutsame Finanzmarktinfrastrukturen zusammen, informieren sich gegenseitig regelmässig und vermeiden Überschneidungen bei der Ausübung ihrer Aufgaben. Bei der Zusammenarbeit mit ausländischen Aufsichts- und Überwachungsbehörden stimmen sie sich bei der Wahrnehmung ihrer Pflichten sowie bei der Kommunikation ab.
 
-25
+###### Art. 84 Prüfung
 
-958.1
+<sup>1</sup> Die Finanzmarktinfrastrukturen und Finanzgruppen haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 RAG[^21] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG[^22] zu beauftragen.
 
-Finanzmarktinfrastrukturen
+<sup>2</sup> Sie müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR)[^23] prüfen lassen.
 
-2. Abschnitt: Anerkennung ausländischer Transaktionsregister
-Art. 80
-1 Ein Transaktionsregister mit Sitz im Ausland muss die Anerkennung der FINMA
+<sup>3</sup> Die FINMA kann direkte Prüfungen bei den Finanzmarktinfrastrukturen durchführen.
 
-einholen, bevor es Meldungen nach Artikel 104 entgegennimmt.
-2 Die FINMA erteilt die Anerkennung, wenn:
+###### Art. 85 Stimmrechtssuspendierung
 
-a.
+Zur Durchsetzung von Artikel 9 Absätze 3 und 5 kann die FINMA das Stimmrecht suspendieren, das an Aktien oder Anteile gebunden ist, die von qualifiziert Beteiligten gehalten werden.
 
-das ausländische Transaktionsregister einer angemessenen Regulierung und
-Aufsicht untersteht; und
+###### Art. 86 Freiwillige Rückgabe der Bewilligung
 
-b.
+<sup>1</sup> Die Finanzmarktinfrastruktur, die eine Bewilligung zurückgeben will, hat der FINMA einen Auflösungsplan zur Genehmigung vorzulegen.
 
-die zuständigen ausländischen Aufsichtsbehörden:
-1. keine Einwände gegen die grenzüberschreitende Tätigkeit des ausländischen Transaktionsregisters erheben,
-2. zusichern, dass sie die FINMA benachrichtigen, wenn sie bei Schweizer Teilnehmern Gesetzesverletzungen oder sonstige Missstände feststellen,
-3. der zuständigen Schweizer Finanzmarktaufsichtsbehörde bestätigen,
-dass die Voraussetzungen von Artikel 78 Absatz 1 Buchstaben b und c
-erfüllt sind.
+<sup>2</sup>
 
-3 Ein Transaktionsregister gilt als anerkannt, wenn die FINMA feststellt, dass:
+Der Auflösungsplan muss Angaben enthalten über:
 
-a.
+- a. die Abwicklung der finanziellen Verpflichtungen;
+- b. die dafür bereitgestellten Mittel;
+- c. die dafür verantwortliche Person.
 
-der Staat, in dem das Transaktionsregister seinen Sitz hat, seine Transaktionsregister angemessen reguliert und beaufsichtigt; und
+<sup>3</sup> Eine Finanzmarktinfrastruktur wird von der FINMA aus der Aufsicht entlassen, wenn sie den Pflichten aus dem Auflösungsplan nachgekommen ist.
 
-b.
+###### Art. 87 Entzug der Bewilligung
 
-die Voraussetzungen nach Absatz 2 Buchstabe b erfüllt sind.
+<sup>1</sup>
 
-4 Die FINMA kann die Erteilung der Anerkennung verweigern, wenn der Staat, in
+In Ergänzung zu Artikel 37 FINMAG[^24] kann die FINMA einer Finanzmarktinfrastruktur die Bewilligung oder die Anerkennung entziehen, wenn diese:
 
-dem das ausländische Transaktionsregister seinen Sitz hat, den schweizerischen
-Transaktionsregistern weder tatsächlichen Zugang zu seinen Märkten gewährt noch
-die gleichen Wettbewerbsmöglichkeiten bietet wie den Transaktionsregistern des
-betreffenden Staates. Vorbehalten bleiben abweichende internationale Verpflichtungen.
+- a. nicht binnen zwölf Monaten von der Bewilligung Gebrauch macht;
+- b. in den sechs vorhergehenden Monaten keine nur mit der Bewilligung zulässige Dienstleistung ausgeübt hat;
+- c. den Auflösungsplan nicht einhält.
 
-6. Kapitel: Zahlungssysteme
-Art. 81
+<sup>2</sup> Der Entzug der Bewilligung bewirkt die Auflösung der juristischen Person. Die FINMA bezeichnet die Liquidatorin oder den Liquidator und überwacht seine Tätigkeit. Vorbehalten bleiben die insolvenzrechtlichen Bestimmungen nach dem 8. Kapitel.
 
-Begriff
+## 8. Kapitel: Insolvenzrechtliche Bestimmungen
 
-Als Zahlungssystem gilt eine Einrichtung, die gestützt auf einheitliche Regeln und
-Verfahren Zahlungsverpflichtungen abrechnet und abwickelt.
-Art. 82
+###### Art. 88 Insolvenzmassnahmen
 
-Pflichten
+<sup>1</sup> Für Finanzmarktinfrastrukturen gelten die Artikel 24–37 und 37*d*–37*g* mit Ausnahme von Artikel 37*g* Absatz 4<sup>bis</sup> des Bankengesetzes vom 8. November 1934[^25] sinngemäss, sofern das vorliegende Gesetz keine abweichenden Bestimmungen enthält.[^26]
 
-Der Bundesrat kann spezifische Pflichten für Zahlungssysteme festlegen, namentlich
-hinsichtlich Eigenmittel, Risikoverteilung und Liquidität, falls dies zur Umsetzung
-anerkannter internationaler Standards notwendig ist. Vorbehalten bleibt die Zuständigkeit der SNB nach Artikel 23 zur Festlegung besonderer Anforderungen an
-systemisch bedeutsame Zahlungssysteme.
-26
+<sup>2</sup> Im Falle von systemisch bedeutsamen Finanzmarktinfrastrukturen hört die FINMA die SNB an, bevor sie Insolvenzmassnahmen ergreift.
 
-Finanzmarktinfrastrukturgesetz
+###### Art. 89 Systemschutz
 
-958.1
+<sup>1</sup> Die FINMA informiert die zentralen Gegenparteien, die Zentralverwahrer und die Zahlungssysteme im In- und Ausland, soweit möglich und soweit sie betroffen sind, über Insolvenzmassnahmen, die sie gegen einen Teilnehmer ergreifen will und die dessen Verfügungsmacht beschränken, und über den genauen Zeitpunkt des Inkrafttretens.
 
-7. Kapitel: Aufsicht und Überwachung
-Art. 83
+<sup>2</sup>
 
-Zuständigkeiten
+Die Weisung eines Teilnehmers, gegen den eine solche Insolvenzmassnahme angeordnet wurde, an eine zentrale Gegenpartei, einen Zentralverwahrer oder ein Zahlungssystem ist rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:
 
-1 Aufsichtsbehörde ist die FINMA. Systemisch bedeutsame Finanzmarktinfrastruk-
+- a. vor Anordnung der Massnahme eingebracht und nach den Regeln der Finanzmarktinfrastruktur unabänderlich wurde; oder
+- b. an dem nach den Regeln der Finanzmarktinfrastruktur definierten Geschäftstag ausgeführt wurde, in dessen Verlauf die Massnahme angeordnet wurde, und die Finanzmarktinfrastruktur nachweist, dass sie von der Anordnung der Massnahme keine Kenntnis hatte oder haben musste.
 
-turen unterliegen zudem der Überwachung durch die SNB.
-2 Die FINMA beaufsichtigt die Einhaltung der Bewilligungsvoraussetzungen und
+<sup>3</sup>
 
-Pflichten, soweit deren Einhaltung nicht durch die Überwachung der besonderen
-Anforderungen nach Artikel 23 durch die SNB erfasst wird.
-3 FINMA und SNB wirken bei ihrer Aufsichts- und Überwachungstätigkeit über
+Absatz 2 findet Anwendung, wenn:
 
-systemisch bedeutsame Finanzmarktinfrastrukturen zusammen, informieren sich
-gegenseitig regelmässig und vermeiden Überschneidungen bei der Ausübung ihrer
-Aufgaben. Bei der Zusammenarbeit mit ausländischen Aufsichts- und Überwachungsbehörden stimmen sie sich bei der Wahrnehmung ihrer Pflichten sowie bei
-der Kommunikation ab.
-Art. 84
+- a. die Finanzmarktinfrastruktur in der Schweiz bewilligt ist;
+- b. die ausländische Finanzmarktinfrastruktur in der Schweiz anerkannt oder überwacht ist und sie Schweizer Teilnehmern direkten Zugang zu ihrer Einrichtung gewährt; oder
+- c. der Teilnahmevertrag Schweizer Recht untersteht.
 
-Prüfung
+<sup>4</sup>
 
-1 Die Finanzmarktinfrastrukturen und Finanzgruppen haben eine von der Eidgenös-
+Absatz 2 gilt sinngemäss für:
 
-sischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG12 zugelassene
-Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG13 zu beauftragen.
-2 Sie müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von
+- a. Finanzmarktinfrastrukturen nach Artikel 4 Absatz 3;
+- b. Zahlungssysteme, die durch Banken betrieben werden.
 
-einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der
-ordentlichen Revision des Obligationenrechts (OR)14 prüfen lassen.
-3 Die FINMA kann direkte Prüfungen bei den Finanzmarktinfrastrukturen durchfüh-
+###### Art. 90 Vorrang von Vereinbarungen bei Insolvenz eines Teilnehmers
 
-ren.
-Art. 85
+<sup>1</sup>
 
-Stimmrechtssuspendierung
+Von Insolvenzmassnahmen, die gegen einen Teilnehmer einer zentralen Gegenpartei angeordnet werden, unberührt bleiben im Voraus geschlossene Vereinbarungen zwischen der zentralen Gegenpartei und dem Teilnehmer über:
 
-Zur Durchsetzung von Artikel 9 Absätze 3 und 5 kann die FINMA das Stimmrecht
-suspendieren, das an Aktien oder Anteile gebunden ist, die von qualifiziert Beteiligten gehalten werden.
-Art. 86
+- a. die Aufrechnung von Forderungen, einschliesslich der vereinbarten Methode und der Wertbestimmung;
+- b. die freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, deren Wert objektiv bestimmbar ist;
+- c. die Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, deren Wert objektiv bestimmbar ist.
 
-Freiwillige Rückgabe der Bewilligung
+<sup>2</sup> Nach Aufrechnung oder Verwertung durch die zentrale Gegenpartei nach Absatz 1 Buchstaben a und b verbleibende Ansprüche des Teilnehmers werden zu Gunsten seiner Kunden und indirekten Teilnehmer abgesondert.
 
-1 Die
+<sup>3</sup> Vorbehalten bleiben abweichende Anordnungen im Rahmen des Aufschubs der Beendigung von Verträgen durch die FINMA.
 
-Finanzmarktinfrastruktur, die eine Bewilligung zurückgeben will, hat der
-FINMA einen Auflösungsplan zur Genehmigung vorzulegen.
+###### Art. 91 Vorrang von Vereinbarungen bei Insolvenz eines indirekten <br>Teilnehmers
 
-2 Der Auflösungsplan muss Angaben enthalten über:
+<sup>1</sup> Von Insolvenzmassnahmen, die gegen einen indirekten Teilnehmer einer zentralen Gegenpartei angeordnet werden, unberührt bleiben im Voraus geschlossene Vereinbarungen im Sinne von Artikel 90 Absatz 1 Buchstaben a-c zwischen dem Teilnehmer und dem indirekten Teilnehmer.
 
-12
-13
-14
+<sup>2</sup> Nach Aufrechnung oder Verwertung durch den Teilnehmer im Sinne von Artikel 90 Absatz 1 Buchstaben a und b verbleibende Ansprüche des indirekten Teilnehmers werden zu Gunsten seiner Kunden und indirekten Teilnehmer abgesondert.
 
-a.
+<sup>3</sup> Absätze 1 und 2 gelten auch bei Insolvenzmassnahmen gegen den indirekten Teilnehmer eines anderen indirekten Teilnehmers.
 
-die Abwicklung der finanziellen Verpflichtungen;
+<sup>4</sup> Vorbehalten bleiben abweichende Anordnungen im Rahmen des Aufschubs der Beendigung von Verträgen durch die FINMA.
 
-b.
+###### Art. 92 Aufschub der Beendigung von Verträgen
 
-die dafür bereitgestellten Mittel;
+Schiebt die FINMA die Beendigung von Verträgen und die Ausübung von Rechten zu deren Beendigung auf, so berücksichtigt sie die Auswirkungen auf die Finanzmärkte sowie den sicheren und geordneten Betrieb der betroffenen Finanzmarktinfrastruktur, von deren Teilnehmern und anderer mit ihr verbundener Finanzmarktinfrastrukturen.
 
-SR 221.302
-SR 956.1
-SR 220
+# 3. Titel: Marktverhalten
 
-27
+## 1. Kapitel: Handel mit Derivaten
 
-958.1
-c.
+### 1. Abschnitt: Allgemeine Bestimmungen
 
-Finanzmarktinfrastrukturen
+###### Art. 93 Geltungsbereich
 
-die dafür verantwortliche Person.
+<sup>1</sup> Dieses Kapitel gilt unter Vorbehalt der nachfolgenden Bestimmungen für Finanzielle und Nichtfinanzielle Gegenparteien, die ihren Sitz in der Schweiz haben.
 
-3 Eine Finanzmarktinfrastruktur wird von der FINMA aus der Aufsicht entlassen,
+<sup>2</sup>
 
-wenn sie den Pflichten aus dem Auflösungsplan nachgekommen ist.
-Art. 87
+Als Finanzielle Gegenparteien gelten:
 
-Entzug der Bewilligung
+- a. Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^27];
+- b.[^28] Wertpapierhäuser nach Artikel 41 FINIG[^29];
+- c. Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^30];
+- d. Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder eines Finanz- oder Versicherungskonglomerats;
+- e.[^31] Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 2 Absatz 1 Buchstaben c und d FINIG;
+- f. kollektive Kapitalanlagen nach dem Kollektivanlagengesetz vom 23. Juni 2006;
+- g. Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48‒53*k* des Bundesgesetzes vom 25. Juni 1982[^32] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 
-1 In Ergänzung zu Artikel 37 FINMAG15 kann die FINMA einer Finanzmarkt-
+<sup>3</sup> Als Nichtfinanzielle Gegenparteien gelten Unternehmen, die nicht Finanzielle Gegenparteien sind.
 
-infrastruktur die Bewilligung oder die Anerkennung entziehen, wenn diese:
-a.
+<sup>4</sup>
 
-nicht binnen zwölf Monaten von der Bewilligung Gebrauch macht;
+Folgende Einrichtungen unterstehen nur der Meldepflicht gemäss Artikel 104:
 
-b.
+- a. multilaterale Entwicklungsbanken;
+- b. Organisationen einschliesslich Sozialversicherungseinrichtungen, die sich im Besitz von Bund, Kantonen oder Gemeinden befinden oder für die eine Haftung des Bundes, des jeweiligen Kantons oder der jeweiligen Gemeinde besteht und soweit es sich nicht um eine Finanzielle Gegenpartei handelt.
 
-in den sechs vorhergehenden Monaten keine nur mit der Bewilligung zulässige Dienstleistung ausgeübt hat;
+<sup>5</sup> Der Bundesrat kann Schweizer Niederlassungen von ausländischen Finanzmarktteilnehmern den Bestimmungen dieses Kapitels unterstellen, wenn sie keiner gleichwertigen Regulierung unterstehen.
 
-c.
+###### Art. 94 Ausnahmen
 
-den Auflösungsplan nicht einhält.
+<sup>1</sup>
 
-2 Der Entzug der Bewilligung bewirkt die Auflösung der juristischen Person. Die
+Dieses Kapitel gilt nicht für:
 
-FINMA bezeichnet die Liquidatorin oder den Liquidator und überwacht seine Tätigkeit. Vorbehalten bleiben die insolvenzrechtlichen Bestimmungen nach dem
-8. Kapitel.
+- a. Bund, Kantone und Gemeinden;
+- b. die SNB;
+- c. die Bank für Internationalen Zahlungsausgleich.
 
-8. Kapitel: Insolvenzrechtliche Bestimmungen
-Art. 88
+<sup>2</sup> Der Bundesrat kann aus Gründen der Verhältnismässigkeit und unter Berücksichtigung anerkannter internationaler Standards weitere öffentliche Einrichtungen oder Finanzmarktteilnehmer vom Geltungsbereich dieses Kapitels ganz oder teilweise ausnehmen.
 
-Insolvenzmassnahmen
+<sup>3</sup>
 
-1 Für Finanzmarktinfrastrukturen gelten die Artikel 24–37 und 37d–37g mit Aus-
+Nicht als Derivate im Sinne dieses Kapitels gelten:
 
-nahme von Artikel 37g Absatz 4bis des Bankengesetzes vom 8. November 193416
-sinngemäss, sofern das vorliegende Gesetz keine abweichenden Bestimmungen
-enthält.17
-2 Im Falle von systemisch bedeutsamen Finanzmarktinfrastrukturen hört die FINMA
+- a. strukturierte Produkte wie kapitalgeschützte Produkte, Produkte mit Maximalrendite und Zertifikate;
+- b. die Effektenleihe (*securities lending and borrowing*);
+- c.
+  Derivatgeschäfte in Bezug auf Waren, die:
+  - 1. physisch geliefert werden müssen,
+  - 2. nicht nach Wahl einer Partei bar abgerechnet werden können, und
+  - 3. nicht auf einem Handelsplatz oder auf einem organisierten Handelssystem gehandelt werden.
 
-die SNB an, bevor sie Insolvenzmassnahmen ergreift.
-Art. 89
+<sup>4</sup> Der Bundesrat kann Derivate von Bestimmungen dieses Kapitels ausnehmen, wenn dies international anerkannten Standards entspricht.
 
-Systemschutz
-
-1 Die FINMA informiert die zentralen Gegenparteien, die Zentralverwahrer und die
-
-Zahlungssysteme im In- und Ausland, soweit möglich und soweit sie betroffen sind,
-über Insolvenzmassnahmen, die sie gegen einen Teilnehmer ergreifen will und die
-dessen Verfügungsmacht beschränken, und über den genauen Zeitpunkt des Inkrafttretens.
-2 Die
-
-Weisung eines Teilnehmers, gegen den eine solche Insolvenzmassnahme
-angeordnet wurde, an eine zentrale Gegenpartei, einen Zentralverwahrer oder ein
-Zahlungssystem ist rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:
-
-15
-16
-17
-
-28
-
-SR 956.1
-SR 952.0
-Fassung gemäss Anhang Ziff. 3 des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3263; BBl 2017 4125).
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-a.
-
-vor Anordnung der Massnahme eingebracht und nach den Regeln der Finanzmarktinfrastruktur unabänderlich wurde; oder
-
-b.
-
-an dem nach den Regeln der Finanzmarktinfrastruktur definierten Geschäftstag ausgeführt wurde, in dessen Verlauf die Massnahme angeordnet wurde,
-und die Finanzmarktinfrastruktur nachweist, dass sie von der Anordnung der
-Massnahme keine Kenntnis hatte oder haben musste.
-
-3 Absatz 2 findet Anwendung, wenn:
-
-a.
-
-die Finanzmarktinfrastruktur in der Schweiz bewilligt ist;
-
-b.
-
-die ausländische Finanzmarktinfrastruktur in der Schweiz anerkannt oder
-überwacht ist und sie Schweizer Teilnehmern direkten Zugang zu ihrer Einrichtung gewährt; oder
-
-c.
-
-der Teilnahmevertrag Schweizer Recht untersteht.
-
-4 Absatz 2 gilt sinngemäss für:
-
-a.
-
-Finanzmarktinfrastrukturen nach Artikel 4 Absatz 3;
-
-b.
-
-Zahlungssysteme, die durch Banken betrieben werden.
-
-Art. 90
-
-Vorrang von Vereinbarungen bei Insolvenz eines Teilnehmers
-
-1 Von Insolvenzmassnahmen, die gegen einen Teilnehmer einer zentralen Gegenpar-
-
-tei angeordnet werden, unberührt bleiben im Voraus geschlossene Vereinbarungen
-zwischen der zentralen Gegenpartei und dem Teilnehmer über:
-a.
-
-die Aufrechnung von Forderungen, einschliesslich der vereinbarten Methode
-und der Wertbestimmung;
-
-b.
-
-die freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, deren Wert objektiv bestimmbar ist;
-
-c.
-
-die Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, deren Wert
-objektiv bestimmbar ist.
-
-2 Nach Aufrechnung oder Verwertung durch die zentrale Gegenpartei nach Absatz 1
-
-Buchstaben a und b verbleibende Ansprüche des Teilnehmers werden zu Gunsten
-seiner Kunden und indirekten Teilnehmer abgesondert.
-3 Vorbehalten bleiben abweichende Anordnungen im Rahmen des Aufschubs der
-
-Beendigung von Verträgen durch die FINMA.
-Art. 91
-
-Vorrang von Vereinbarungen bei Insolvenz eines indirekten
-Teilnehmers
-
-1 Von Insolvenzmassnahmen, die gegen einen indirekten Teilnehmer einer zentralen
-
-Gegenpartei angeordnet werden, unberührt bleiben im Voraus geschlossene Vereinbarungen im Sinne von Artikel 90 Absatz 1 Buchstaben a-c zwischen dem Teilnehmer und dem indirekten Teilnehmer.
-
-29
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-2 Nach Aufrechnung oder Verwertung durch den Teilnehmer im Sinne von Artikel
-
-90 Absatz 1 Buchstaben a und b verbleibende Ansprüche des indirekten Teilnehmers
-werden zu Gunsten seiner Kunden und indirekten Teilnehmer abgesondert.
-3 Absätze
-
-1 und 2 gelten auch bei Insolvenzmassnahmen gegen den indirekten
-Teilnehmer eines anderen indirekten Teilnehmers.
-
-4 Vorbehalten bleiben abweichende Anordnungen im Rahmen des Aufschubs der
-
-Beendigung von Verträgen durch die FINMA.
-Art. 92
-
-Aufschub der Beendigung von Verträgen
-
-Schiebt die FINMA die Beendigung von Verträgen und die Ausübung von Rechten
-zu deren Beendigung auf, so berücksichtigt sie die Auswirkungen auf die Finanzmärkte sowie den sicheren und geordneten Betrieb der betroffenen Finanzmarktinfrastruktur, von deren Teilnehmern und anderer mit ihr verbundener Finanzmarktinfrastrukturen.
-
-3. Titel: Marktverhalten
-1. Kapitel: Handel mit Derivaten
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 93
-
-Geltungsbereich
-
-1 Dieses Kapitel gilt unter Vorbehalt der nachfolgenden Bestimmungen für Finanzi-
-
-elle und Nichtfinanzielle Gegenparteien, die ihren Sitz in der Schweiz haben.
-2 Als Finanzielle Gegenparteien gelten:
-
-18
-19
-20
-21
-
-30
-
-a.
-
-Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November
-193418;
-
-b.
-
-Effektenhändler nach Artikel 2 Buchstabe d des Börsengesetzes vom
-24. März 199519;
-
-c.
-
-Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1
-Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 200420;
-
-d.
-
-Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder
-eines Finanz- oder Versicherungskonglomerats;
-
-e.
-
-Fondsleitungen und Vermögensverwalter kollektiver Kapitalanlagen nach
-Artikel 13 Absatz 2 Buchstaben a und f des Kollektivanlagengesetzes vom
-23. Juni 200621;
-
-f.
-
-kollektive Kapitalanlagen nach dem Kollektivanlagengesetz vom 23. Juni
-2006;
-SR 952.0
-SR 954.1
-SR 961.01
-SR 951.31
-
-Finanzmarktinfrastrukturgesetz
-
-g.
-
-958.1
-
-Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48‒53k des Bundesgesetzes vom 25. Juni 198222 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge.
-
-3 Als
-
-Nichtfinanzielle Gegenparteien gelten Unternehmen, die nicht Finanzielle
-Gegenparteien sind.
-
-4 Folgende Einrichtungen unterstehen nur der Meldepflicht gemäss Artikel 104:
-
-a.
-
-multilaterale Entwicklungsbanken;
-
-b.
-
-Organisationen einschliesslich Sozialversicherungseinrichtungen, die sich
-im Besitz von Bund, Kantonen oder Gemeinden befinden oder für die eine
-Haftung des Bundes, des jeweiligen Kantons oder der jeweiligen Gemeinde
-besteht und soweit es sich nicht um eine Finanzielle Gegenpartei handelt.
-
-5 Der Bundesrat kann Schweizer Niederlassungen von ausländischen Finanzmarkt-
-
-teilnehmern den Bestimmungen dieses Kapitels unterstellen, wenn sie keiner
-gleichwertigen Regulierung unterstehen.
-Art. 94
-
-Ausnahmen
-
-1 Dieses Kapitel gilt nicht für:
-
-a.
-
-Bund, Kantone und Gemeinden;
-
-b.
-
-die SNB;
-
-c.
-
-die Bank für Internationalen Zahlungsausgleich.
-
-2 Der Bundesrat kann aus Gründen der Verhältnismässigkeit und unter Berücksichti-
-
-gung anerkannter internationaler Standards weitere öffentliche Einrichtungen oder
-Finanzmarktteilnehmer vom Geltungsbereich dieses Kapitels ganz oder teilweise
-ausnehmen.
-3 Nicht als Derivate im Sinne dieses Kapitels gelten:
-
-a.
-
-strukturierte Produkte wie kapitalgeschützte Produkte, Produkte mit Maximalrendite und Zertifikate;
-
-b.
-
-die Effektenleihe (securities lending and borrowing);
-
-c.
-
-Derivatgeschäfte in Bezug auf Waren, die:
-1. physisch geliefert werden müssen,
-2. nicht nach Wahl einer Partei bar abgerechnet werden können, und
-3. nicht auf einem Handelsplatz oder auf einem organisierten Handelssystem gehandelt werden.
-
-4 Der
-
-Bundesrat kann Derivate von Bestimmungen dieses Kapitels ausnehmen,
-wenn dies international anerkannten Standards entspricht.
-Art. 95
-
-Erfüllung von Pflichten unter ausländischem Recht
+###### Art. 95 Erfüllung von Pflichten unter ausländischem Recht
 
 Die Pflichten dieses Kapitels gelten auch dann als erfüllt, wenn:
-22
 
-SR 831.40
+- a. sie unter ausländischem Recht erfüllt werden, das von der FINMA als gleichwertig anerkannt worden ist; und
+- b. eine zur Erfüllung des Geschäfts beanspruchte ausländische Finanzmarktinfrastruktur von der FINMA anerkannt worden ist.
 
-31
+###### Art. 96 Informationsfluss innerhalb der Gruppe
 
-958.1
+Gegenparteien dürfen mit ihren Gruppengesellschaften und Zweigniederlassungen im Ausland alle Daten austauschen, die zur unmittelbaren Erfüllung der Pflichten aus diesem Kapitel notwendig sind.
 
-Finanzmarktinfrastrukturen
+### 2. Abschnitt: Abrechnung über eine zentrale Gegenpartei
 
-a.
+###### Art. 97 Abrechnungspflicht
 
-sie unter ausländischem Recht erfüllt werden, das von der FINMA als
-gleichwertig anerkannt worden ist; und
+<sup>1</sup> Gegenparteien haben Geschäfte mit Derivaten nach Artikel 101, die sie nicht über einen Handelsplatz handeln (OTC-Derivatgeschäfte), über eine durch die FINMA bewilligte oder anerkannte zentrale Gegenpartei abzurechnen.
 
-b.
+<sup>2</sup> Diese Pflicht gilt nicht bei Geschäften mit kleinen Gegenparteien oder bei Geschäften solcher Gegenparteien untereinander.
 
-eine zur Erfüllung des Geschäfts beanspruchte ausländische Finanzmarktinfrastruktur von der FINMA anerkannt worden ist.
+<sup>3</sup> Eine Gegenpartei darf davon ausgehen, dass die Erklärung ihrer Gegenpartei über deren Parteieigenschaft richtig ist, soweit keine widersprechenden Hinweise bestehen.
 
-Art. 96
+<sup>4</sup> Der Bundesrat kann in Ergänzung zur Pflicht nach Artikel 112 anordnen, dass alle über einen Handelsplatz oder ein organisiertes Handelssystem gehandelten Derivatgeschäfte über eine durch die FINMA bewilligte oder anerkannte zentrale Gegenpartei abgerechnet werden.
 
-Informationsfluss innerhalb der Gruppe
+<sup>5</sup> Die FINMA kann im Einzelfall die Abrechnung über eine nicht anerkannte zentrale Gegenpartei erlauben, sofern dadurch der Schutzzweck dieses Gesetzes nicht beeinträchtigt wird.
 
-Gegenparteien dürfen mit ihren Gruppengesellschaften und Zweigniederlassungen
-im Ausland alle Daten austauschen, die zur unmittelbaren Erfüllung der Pflichten
-aus diesem Kapitel notwendig sind.
+###### Art. 98 Kleine Nichtfinanzielle Gegenparteien
 
-2. Abschnitt: Abrechnung über eine zentrale Gegenpartei
-Art. 97
+<sup>1</sup> Eine Nichtfinanzielle Gegenpartei gilt als klein, wenn alle ihre über 30 Arbeitstage berechneten gleitenden Durchschnittsbruttopositionen in den massgebenden ausstehenden OTC-Derivatgeschäften unter den Schwellenwerten liegen.
 
-Abrechnungspflicht
+<sup>2</sup> Übersteigt eine der nach Absatz 1 berechneten Durchschnittsbruttopositionen einer bestehenden kleinen Nichtfinanziellen Gegenpartei den massgebenden Schwellenwert, so gilt diese Gegenpartei nach vier Monaten ab dem Zeitpunkt des Übersteigens nicht mehr als klein.
 
-1 Gegenparteien haben Geschäfte mit Derivaten nach Artikel 101, die sie nicht über
+<sup>3</sup> Für die Berechnung der Durchschnittsbruttoposition werden Derivatgeschäfte zur Reduzierung von Risiken nicht einberechnet, wenn sie unmittelbar mit der Geschäftstätigkeit oder der Liquiditäts- oder Vermögensbewirtschaftung der Gegenpartei oder der Gruppe verbunden sind.
 
-einen Handelsplatz handeln (OTC-Derivatgeschäfte), über eine durch die FINMA
-bewilligte oder anerkannte zentrale Gegenpartei abzurechnen.
-2 Diese Pflicht gilt nicht bei Geschäften mit kleinen Gegenparteien oder bei Ge-
+###### Art. 99 Kleine Finanzielle Gegenparteien
 
-schäften solcher Gegenparteien untereinander.
-3 Eine Gegenpartei darf davon ausgehen, dass die Erklärung ihrer Gegenpartei über
+<sup>1</sup> Eine Finanzielle Gegenpartei gilt als klein, wenn ihre über 30 Arbeitstage berechnete gleitende Durchschnittsbruttoposition aller ausstehender OTC-Derivatgeschäfte unter dem Schwellenwert liegt.
 
-deren Parteieigenschaft richtig ist, soweit keine widersprechenden Hinweise bestehen.
-4 Der Bundesrat kann in Ergänzung zur Pflicht nach Artikel 112 anordnen, dass alle
+<sup>2</sup> Übersteigt die Durchschnittsbruttoposition nach Absatz 1 einer bestehenden kleinen Finanziellen Gegenpartei den Schwellenwert, so gilt diese Gegenpartei nach vier Monaten ab dem Zeitpunkt des Übersteigens nicht mehr als klein.
 
-über einen Handelsplatz oder ein organisiertes Handelssystem gehandelten Derivatgeschäfte über eine durch die FINMA bewilligte oder anerkannte zentrale Gegenpartei abgerechnet werden.
-5 Die FINMA kann im Einzelfall die Abrechnung über eine nicht anerkannte zentra-
+###### Art. 100 Schwellenwerte
 
-le Gegenpartei erlauben, sofern dadurch der Schutzzweck dieses Gesetzes nicht
-beeinträchtigt wird.
-Art. 98
+<sup>1</sup> Für die Durchschnittsbruttopositionen ausstehender OTC-Derivatgeschäfte von Nichtfinanziellen Gegenparteien gelten Schwellenwerte nach Derivatkategorie.
 
-Kleine Nichtfinanzielle Gegenparteien
+<sup>2</sup> Für die Durchschnittsbruttoposition aller ausstehenden OTC-Derivatgeschäfte von Finanziellen Gegenparteien gilt ein einziger Schwellenwert.
 
-1 Eine Nichtfinanzielle Gegenpartei gilt als klein, wenn alle ihre über 30 Arbeitstage
+<sup>3</sup> Ist die Gegenpartei Teil einer vollkonsolidierten Gruppe, so werden bei der Berechnung der Durchschnittsbruttopositionen auch alle von ihr oder anderen Gegenparteien geschlossenen gruppeninternen OTC-Derivatgeschäfte einberechnet.
 
-berechneten gleitenden Durchschnittsbruttopositionen in den massgebenden ausstehenden OTC-Derivatgeschäften unter den Schwellenwerten liegen.
-2 Übersteigt eine der nach Absatz 1 berechneten Durchschnittsbruttopositionen einer
+<sup>4</sup>
 
-bestehenden kleinen Nichtfinanziellen Gegenpartei den massgebenden Schwellenwert, so gilt diese Gegenpartei nach vier Monaten ab dem Zeitpunkt des Übersteigens nicht mehr als klein.
-3 Für die Berechnung der Durchschnittsbruttoposition werden Derivatgeschäfte zur
+Der Bundesrat bestimmt:
 
-Reduzierung von Risiken nicht einberechnet, wenn sie unmittelbar mit der Geschäftstätigkeit oder der Liquiditäts- oder Vermögensbewirtschaftung der Gegenpartei oder der Gruppe verbunden sind.
-32
+- a. für Nichtfinanzielle Gegenparteien, wie die Schwellenwerte für die jeweilige Derivatkategorie berechnet werden und deren Höhe;
+- b. welche Derivatgeschäfte Nichtfinanzieller Gegenparteien bei der Berechnung der Schwellenwerte nicht zu berücksichtigen sind;
+- c. den Schwellenwert für Finanzielle Gegenparteien.
 
-Finanzmarktinfrastrukturgesetz
+###### Art. 101 Erfasste Derivate
 
-Art. 99
+<sup>1</sup>
 
-958.1
+Die FINMA regelt, welche Derivate über eine zentrale Gegenpartei abgerechnet werden müssen. Sie berücksichtigt dabei:
 
-Kleine Finanzielle Gegenparteien
+- a. den Grad von deren rechtlicher und operationeller Standardisierung;
+- b. deren Liquidität;
+- c. deren Handelsvolumen;
+- d. die Verfügbarkeit von Preisbildungsinformationen in der jeweiligen Kategorie;
+- e. die mit ihnen verbundenen Gegenparteirisiken.
 
-1 Eine Finanzielle Gegenpartei gilt als klein, wenn ihre über 30 Arbeitstage berech-
+<sup>2</sup> Sie trägt dabei anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung. Sie kann die Einführung der Abrechnungspflicht nach Derivatkategorie zeitlich staffeln.
 
-nete gleitende Durchschnittsbruttoposition aller ausstehender OTC-Derivatgeschäfte
-unter dem Schwellenwert liegt.
-2 Übersteigt die Durchschnittsbruttoposition nach Absatz 1 einer bestehenden kleinen Finanziellen Gegenpartei den Schwellenwert, so gilt diese Gegenpartei nach vier
-Monaten ab dem Zeitpunkt des Übersteigens nicht mehr als klein.
+<sup>3</sup>
 
-Art. 100
+Keine Abrechnungspflicht kann auferlegt werden für:
 
-Schwellenwerte
+- a. Derivate, die von keiner bewilligten oder anerkannten zentralen Gegenpartei abgerechnet werden;
+- b. Währungsswaps und -termingeschäfte, soweit sie Zug um Zug (*payment versus payment*) abgewickelt werden.
 
-1 Für
+###### Art. 102 Grenzüberschreitende Geschäfte
 
-die Durchschnittsbruttopositionen ausstehender OTC-Derivatgeschäfte von
-Nichtfinanziellen Gegenparteien gelten Schwellenwerte nach Derivatkategorie.
+Die Pflicht, über eine zentrale Gegenpartei abzurechnen, besteht auch dann, wenn die ausländische Gegenpartei der abrechnungspflichtigen Schweizer Gegenpartei abrechnungspflichtig wäre, wenn sie ihren Sitz in der Schweiz hätte.
 
-2 Für die Durchschnittsbruttoposition aller ausstehenden OTC-Derivatgeschäfte von
+###### Art. 103 Gruppeninterne Geschäfte
 
-Finanziellen Gegenparteien gilt ein einziger Schwellenwert.
-3 Ist die Gegenpartei Teil einer vollkonsolidierten Gruppe, so werden bei der Be-
+Derivatgeschäfte müssen nicht über eine zentrale Gegenpartei abgerechnet werden, wenn:
 
-rechnung der Durchschnittsbruttopositionen auch alle von ihr oder anderen Gegenparteien geschlossenen gruppeninternen OTC-Derivatgeschäfte einberechnet.
-4 Der Bundesrat bestimmt:
+- a. beideGegenparteien in dieselbe Vollkonsolidierung einbezogen sind;
+- b. beide Gegenparteien geeigneten zentralisierten Risikobewertungs-, -mess- und -kontrollverfahren unterliegen; und
+- c. die Geschäfte nicht in Umgehung der Abrechnungspflicht erfolgen.
 
-a.
+### 3. Abschnitt: Meldung an ein Transaktionsregister
 
-für Nichtfinanzielle Gegenparteien, wie die Schwellenwerte für die jeweilige
-Derivatkategorie berechnet werden und deren Höhe;
+###### Art. 104 Meldepflicht
 
-b.
+<sup>1</sup> Derivatgeschäfte müssen einem von der FINMA bewilligten oder anerkannten Transaktionsregister gemeldet werden.
 
-welche Derivatgeschäfte Nichtfinanzieller Gegenparteien bei der Berechnung der Schwellenwerte nicht zu berücksichtigen sind;
+<sup>2</sup>
 
-c.
+Zur Meldung verpflichtet sind:
 
-den Schwellenwert für Finanzielle Gegenparteien.
+- a. bei Geschäften zwischen einer Finanziellen und einer Nichtfinanziellen Gegenpartei: die Finanzielle Gegenpartei;
+- b.
+  bei Geschäften zwischen zwei Finanziellen Gegenparteien:
+  - 1. die Finanzielle Gegenpartei, die nicht klein ist nach Artikel 99,
+  - 2. die verkaufende Gegenpartei bei einem Geschäft zwischen zwei kleinen oder zwei nicht kleinen Finanziellen Gegenparteien;
+- c. die Gegenpartei mit Sitz in der Schweiz, wenn die ausländische Gegenpartei nicht meldet.
 
-Art. 101
+<sup>3</sup> Handelt es sich um ein Geschäft zwischen Nichtfinanziellen Gegenparteien, gilt Absatz 2 Buchstaben b und c sinngemäss. Ein Geschäft zwischen kleinen Nichtfinanziellen Gegenparteien muss nicht gemeldet werden.
 
-Erfasste Derivate
+<sup>4</sup> Wird das Geschäft zentral abgerechnet, so erfolgt die Meldung durch die zentrale Gegenpartei. Sofern eine anerkannte ausländische zentrale Gegenpartei die Meldungen nicht erstattet, verbleibt die Meldepflicht bei den Gegenparteien.
 
-1 Die FINMA regelt, welche Derivate über eine zentrale Gegenpartei abgerechnet
+<sup>5</sup> Für die Erstattung der Meldung können Dritte beigezogen werden.
 
-werden müssen. Sie berücksichtigt dabei:
-a.
+<sup>6</sup> Besteht kein Transaktionsregister, so bestimmt der Bundesrat die Stelle, der die Meldung zu erstatten ist.
 
-den Grad von deren rechtlicher und operationeller Standardisierung;
+###### Art. 105 Zeitpunkt und Inhalt der Meldung
 
-b.
+<sup>1</sup> Die Meldung ist spätestens am auf den Abschluss, die Änderung oder die Beendigung des Derivatgeschäfts folgenden Arbeitstag zu erstatten.
 
-deren Liquidität;
+<sup>2</sup>
 
-c.
+Für jedes Geschäft sind mindestens zu melden:
 
-deren Handelsvolumen;
+- a. die Identität der Gegenparteien, insbesondere deren Firma und Sitz;
+- b. die Art;
+- c. die Fälligkeit;
+- d. der Nominalwert;
+- e. der Preis;
+- f. das Abwicklungsdatum;
+- g. die Währung.
 
-d.
+<sup>3</sup> Der Bundesrat kann die Meldung weiterer Angaben vorsehen und regelt das Format der Meldung.
 
-die Verfügbarkeit von Preisbildungsinformationen in der jeweiligen Kategorie;
+<sup>4</sup> Die Meldung an ein anerkanntes ausländisches Transaktionsregister kann weitergehende Angaben enthalten. Handelt es sich dabei um Personendaten, so ist dafür die Zustimmung der betroffenen Person einzuholen.
 
-e.
+###### Art. 106 Aufbewahrung der Belege
 
-die mit ihnen verbundenen Gegenparteirisiken.
+Gegenparteien müssen die Belege über ihre Derivatgeschäfte nach den Vorschriften von Artikel 958*f* OR[^33] aufbewahren.
 
-2 Sie
+### 4. Abschnitt: Risikominderung
 
-trägt dabei anerkannten internationalen Standards und der ausländischen
-Rechtsentwicklung Rechnung. Sie kann die Einführung der Abrechnungspflicht
-nach Derivatkategorie zeitlich staffeln.
+###### Art. 107 Pflichten
 
-3 Keine Abrechnungspflicht kann auferlegt werden für:
+<sup>1</sup> Für OTC-Derivatgeschäfte, die nicht über eine durch die FINMA bewilligte oder anerkannte zentrale Gegenpartei abgerechnet werden müssen, sind die Pflichten dieses Abschnitts einzuhalten.
 
-a.
+<sup>2</sup>
 
-Derivate, die von keiner bewilligten oder anerkannten zentralen Gegenpartei
-abgerechnet werden;
+Diese Pflichten gelten nicht bei:
 
-33
+- a. Derivatgeschäften mit Gegenparteien nach den Artikeln 93 Absatz 4 und 94 Absatz 1;
+- b.[^34] Währungsswaps und -termingeschäften, soweit sie Zug um Zug (*payment versus payment*) abgewickelt werden;
+- c. freiwillig über eine durch die FINMA bewilligte oder anerkannte zentrale Gegenpartei abgerechneten Derivatgeschäften.
 
-958.1
+<sup>3</sup> Der Bundesrat kann aus Gründen der Verhältnismässigkeit und unter Berücksichtigung anerkannter internationaler Standards weitere vollumfängliche oder teilweise Ausnahmen vorsehen.
 
-Finanzmarktinfrastrukturen
-
-b.
-
-Währungsswaps und -termingeschäfte, soweit sie Zug um Zug (payment
-versus payment) abgewickelt werden.
-
-Art. 102
-
-Grenzüberschreitende Geschäfte
-
-Die Pflicht, über eine zentrale Gegenpartei abzurechnen, besteht auch dann, wenn
-die ausländische Gegenpartei der abrechnungspflichtigen Schweizer Gegenpartei
-abrechnungspflichtig wäre, wenn sie ihren Sitz in der Schweiz hätte.
-Art. 103
-
-Gruppeninterne Geschäfte
-
-Derivatgeschäfte müssen nicht über eine zentrale Gegenpartei abgerechnet werden,
-wenn:
-a.
-
-beide Gegenparteien in dieselbe Vollkonsolidierung einbezogen sind;
-
-b.
-
-beide Gegenparteien geeigneten zentralisierten Risikobewertungs-, -messund -kontrollverfahren unterliegen; und
-
-c.
-
-die Geschäfte nicht in Umgehung der Abrechnungspflicht erfolgen.
-
-3. Abschnitt: Meldung an ein Transaktionsregister
-Art. 104
-
-Meldepflicht
-
-1 Derivatgeschäfte müssen einem von der FINMA bewilligten oder anerkannten
-
-Transaktionsregister gemeldet werden.
-2 Zur Meldung verpflichtet sind:
-
-a.
-
-bei Geschäften zwischen einer Finanziellen und einer Nichtfinanziellen Gegenpartei: die Finanzielle Gegenpartei;
-
-b.
-
-bei Geschäften zwischen zwei Finanziellen Gegenparteien:
-1. die Finanzielle Gegenpartei, die nicht klein ist nach Artikel 99,
-2. die verkaufende Gegenpartei bei einem Geschäft zwischen zwei kleinen
-oder zwei nicht kleinen Finanziellen Gegenparteien;
-
-c.
-
-die Gegenpartei mit Sitz in der Schweiz, wenn die ausländische Gegenpartei
-nicht meldet.
-
-3 Handelt es sich um ein Geschäft zwischen Nichtfinanziellen Gegenparteien, gilt
-
-Absatz 2 Buchstaben b und c sinngemäss. Ein Geschäft zwischen kleinen Nichtfinanziellen Gegenparteien muss nicht gemeldet werden.
-4 Wird das Geschäft zentral abgerechnet, so erfolgt die Meldung durch die zentrale
-
-Gegenpartei. Sofern eine anerkannte ausländische zentrale Gegenpartei die Meldungen nicht erstattet, verbleibt die Meldepflicht bei den Gegenparteien.
-5 Für die Erstattung der Meldung können Dritte beigezogen werden.
-6 Besteht kein Transaktionsregister, so bestimmt der Bundesrat die Stelle, der die
-
-Meldung zu erstatten ist.
-34
-
-Finanzmarktinfrastrukturgesetz
-
-Art. 105
-
-958.1
-
-Zeitpunkt und Inhalt der Meldung
-
-1 Die Meldung ist spätestens am auf den Abschluss, die Änderung oder die Beendi-
-
-gung des Derivatgeschäfts folgenden Arbeitstag zu erstatten.
-2 Für jedes Geschäft sind mindestens zu melden:
-
-a.
-
-die Identität der Gegenparteien, insbesondere deren Firma und Sitz;
-
-b.
-
-die Art;
-
-c.
-
-die Fälligkeit;
-
-d.
-
-der Nominalwert;
-
-e.
-
-der Preis;
-
-f.
-
-das Abwicklungsdatum;
-
-g.
-
-die Währung.
-
-3 Der Bundesrat kann die Meldung weiterer Angaben vorsehen und regelt das For-
-
-mat der Meldung.
-4 Die Meldung an ein anerkanntes ausländisches Transaktionsregister kann weiter-
-
-gehende Angaben enthalten. Handelt es sich dabei um Personendaten, so ist dafür
-die Zustimmung der betroffenen Person einzuholen.
-Art. 106
-
-Aufbewahrung der Belege
-
-Gegenparteien müssen die Belege über ihre Derivatgeschäfte nach den Vorschriften
-von Artikel 958f OR23 aufbewahren.
-
-4. Abschnitt: Risikominderung
-Art. 107
-
-Pflichten
-
-1 Für OTC-Derivatgeschäfte, die nicht über eine durch die FINMA bewilligte oder
-
-anerkannte zentrale Gegenpartei abgerechnet werden müssen, sind die Pflichten
-dieses Abschnitts einzuhalten.
-2 Diese Pflichten gelten nicht bei:
-
-a.
-
-Derivatgeschäften mit Gegenparteien nach den Artikeln 93 Absatz 4 und 94
-Absatz 1;
-
-b.
-
-Währungsswaps und -termingeschäften;
-
-c.
-
-freiwillig über eine durch die FINMA bewilligte oder anerkannte zentrale
-Gegenpartei abgerechneten Derivatgeschäften.
-
-3 Der Bundesrat kann aus Gründen der Verhältnismässigkeit und unter Berücksichti-
-
-gung anerkannter internationaler Standards weitere vollumfängliche oder teilweise
-Ausnahmen vorsehen.
-23
-
-SR 220
-
-35
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-Art. 108
-
-Minderung des operationellen Risikos und des Gegenparteirisikos
+###### Art. 108 Minderung des operationellen Risikos und des Gegenparteirisikos
 
 Gegenparteien erfassen, beobachten und mindern operationelle Risiken und Gegenparteirisiken aus Derivatgeschäften nach Artikel 107 Absatz 1. Sie haben insbesondere:
-a.
 
-die Vertragsbedingungen der Derivatgeschäfte rechtzeitig zu bestätigen;
+- a. die Vertragsbedingungen der Derivatgeschäfte rechtzeitig zu bestätigen;
+- b. über Verfahren zu verfügen, um die Portfolios aufeinander abzustimmen und die damit verbundenen Risiken zu beherrschen, ausser die Gegenpartei ist eine kleine Nichtfinanzielle Gegenpartei;
+- c. über Verfahren zu verfügen, um Meinungsverschiedenheiten zwischen Parteien frühzeitig zu erkennen und auszuräumen;
+- d. regelmässig, aber mindestens zweimal jährlich eine Portfoliokompression durchzuführen, soweit dies zur Verringerung ihres Gegenparteirisikos angezeigt ist und soweit sie 500 oder mehr nicht zentral abgerechnete OTC-Derivatgeschäfte offenstehen haben.
 
-b.
+###### Art. 109 Bewertung ausstehender Geschäfte
 
-über Verfahren zu verfügen, um die Portfolios aufeinander abzustimmen und
-die damit verbundenen Risiken zu beherrschen, ausser die Gegenpartei ist
-eine kleine Nichtfinanzielle Gegenpartei;
+<sup>1</sup> Gegenparteien haben Derivate auf der Basis der aktuellen Kurse täglich zu bewerten.
 
-c.
+<sup>2</sup> Diese Pflicht gilt nicht bei Geschäften mit kleinen Gegenparteien.
 
-über Verfahren zu verfügen, um Meinungsverschiedenheiten zwischen Parteien frühzeitig zu erkennen und auszuräumen;
+<sup>3</sup> Sofern die Marktbedingungen eine Bewertung zu Marktpreisen nicht zulassen, ist eine Bewertung nach Bewertungsmodellen vorzunehmen. Die Bewertungsmodelle müssen angemessen und in der Praxis anerkannt sein.
 
-d.
+<sup>4</sup> Nichtfinanzielle Gegenparteien können für die Bewertung Dritte beiziehen.
 
-regelmässig, aber mindestens zweimal jährlich eine Portfoliokompression
-durchzuführen, soweit dies zur Verringerung ihres Gegenparteirisikos angezeigt ist und soweit sie 500 oder mehr nicht zentral abgerechnete OTCDerivatgeschäfte offenstehen haben.
+###### Art. 110 Austausch von Sicherheiten
 
-Art. 109
+<sup>1</sup> Gegenparteien mit Ausnahme der kleinen Nichtfinanziellen Gegenparteien haben angemessene Sicherheiten auszutauschen.
 
-Bewertung ausstehender Geschäfte
+<sup>2</sup> Sie müssen in der Lage sein, die Sicherheiten von eigenen Vermögenswerten angemessen zu trennen.
 
-1 Gegenparteien haben Derivate auf der Basis der aktuellen Kurse täglich zu bewer-
+<sup>3</sup> Abreden über die freihändige Verwertung von nach Absatz 1 ausgetauschten Sicherheiten, deren Wert objektiv bestimmbar ist, bleiben auch in einem Zwangsvollstreckungsverfahren und bei Insolvenzmassnahmen gegen den Sicherungsgeber bestehen.
 
-ten.
-2 Diese Pflicht gilt nicht bei Geschäften mit kleinen Gegenparteien.
-3 Sofern die Marktbedingungen eine Bewertung zu Marktpreisen nicht zulassen, ist
+<sup>4</sup> Der Bundesrat regelt die Anforderungen an den Austausch von Sicherheiten.
 
-eine Bewertung nach Bewertungsmodellen vorzunehmen. Die Bewertungsmodelle
-müssen angemessen und in der Praxis anerkannt sein.
-4 Nichtfinanzielle Gegenparteien können für die Bewertung Dritte beiziehen.
-
-Art. 110
-
-Austausch von Sicherheiten
-
-1 Gegenparteien mit Ausnahme der kleinen Nichtfinanziellen Gegenparteien haben
-
-angemessene Sicherheiten auszutauschen.
-2 Sie
-
-müssen in der Lage sein, die Sicherheiten von eigenen Vermögenswerten
-angemessen zu trennen.
-
-3 Abreden
-
-über die freihändige Verwertung von nach Absatz 1 ausgetauschten
-Sicherheiten, deren Wert objektiv bestimmbar ist, bleiben auch in einem Zwangsvollstreckungsverfahren und bei Insolvenzmassnahmen gegen den Sicherungsgeber
-bestehen.
-
-4 Der Bundesrat regelt die Anforderungen an den Austausch von Sicherheiten.
-
-Art. 111
-
-Gruppeninterne Geschäfte
+###### Art. 111 Gruppeninterne Geschäfte
 
 Es müssen keine Sicherheiten ausgetauscht werden, wenn:
 
-36
+- a. beideGegenparteien in dieselbe Vollkonsolidierung einbezogen sind;
+- b. beide Gegenparteien geeigneten zentralisierten Risikobewertungs-, -mess- und -kontrollverfahren unterliegen;
+- c. keine rechtlichen oder tatsächlichen Hindernisse für die unverzügliche Übertragung von Eigenmitteln oder die Rückzahlung von Verbindlichkeiten bestehen; und
+- d. die Geschäfte nicht in Umgehung der Pflicht zum Austausch von Sicherheiten erfolgen.
 
-a.
+### 5. Abschnitt: Handel über Handelsplätze und organisierte Handelssysteme
 
-beide Gegenparteien in dieselbe Vollkonsolidierung einbezogen sind;
+###### Art. 112 Pflicht
 
-b.
+<sup>1</sup>
 
-beide Gegenparteien geeigneten zentralisierten Risikobewertungs-, -messund -kontrollverfahren unterliegen;
+Gegenparteien haben alle Derivate nach Artikel 113 zu handeln über einen von der FINMA:
 
-Finanzmarktinfrastrukturgesetz
+- a. bewilligten oder anerkannten Handelsplatz; oder
+- b. bewilligten oder anerkannten Betreiber eines organisierten Handelssystems.
 
-958.1
+<sup>2</sup> Diese Pflicht gilt nicht bei Geschäften mit kleinen Gegenparteien oder bei Geschäften solcher Gegenparteien untereinander.
 
-c.
+###### Art. 113 Erfasste Derivate
 
-keine rechtlichen oder tatsächlichen Hindernisse für die unverzügliche Übertragung von Eigenmitteln oder die Rückzahlung von Verbindlichkeiten bestehen; und
+<sup>1</sup>
 
-d.
+Die FINMA regelt, welche Derivate über einen Handelsplatz oder ein Handelssystem nach Artikel 112 Absatz 1 gehandelt werden müssen. Sie berücksichtigt dabei:
 
-die Geschäfte nicht in Umgehung der Pflicht zum Austausch von Sicherheiten erfolgen.
+- a. den Grad von deren rechtlicher und operationeller Standardisierung;
+- b. deren Liquidität;
+- c. deren Handelsvolumen;
+- d. die Verfügbarkeit von Preisbildungsinformationen in der jeweiligen Kategorie;
+- e. die mit ihnen verbundenen Gegenparteirisiken.
 
-5. Abschnitt:
-Handel über Handelsplätze und organisierte Handelssysteme
-Art. 112
+<sup>2</sup> Sie trägt dabei anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung. Sie kann die Einführung der Pflicht, über einen Handelsplatz oder ein Handelssystem zu handeln, nach Derivatekategorie zeitlich staffeln.
 
-Pflicht
+<sup>3</sup>
 
-1 Gegenparteien haben alle Derivate nach Artikel 113 zu handeln über einen von der
+Keine Pflicht, nach Artikel 112 zu handeln, kann auferlegt werden für:
 
-FINMA:
-a.
+- a. Derivate, die von keinem entsprechenden Handelsplatz oder Handelssystem zum Handel zugelassen sind;
+- b. Währungsswaps und -termingeschäfte, soweit sie Zug um Zug (*payment versus payment*) abgewickelt werden.
 
-bewilligten oder anerkannten Handelsplatz; oder
+###### Art. 114 Grenzüberschreitende Geschäfte
 
-b.
+Die Pflicht, Derivatgeschäfte nach Artikel 112 zu handeln, besteht auch dann, wenn die ausländische Gegenpartei der pflichtigen Schweizer Gegenpartei dieser Pflicht unterstehen würde, wenn sie ihren Sitz in der Schweiz hätte.
 
-bewilligten oder anerkannten Betreiber eines organisierten Handelssystems.
-
-2 Diese Pflicht gilt nicht bei Geschäften mit kleinen Gegenparteien oder bei Ge-
-
-schäften solcher Gegenparteien untereinander.
-Art. 113
-
-Erfasste Derivate
-
-1 Die FINMA regelt, welche Derivate über einen Handelsplatz oder ein Handelssys-
-
-tem nach Artikel 112 Absatz 1 gehandelt werden müssen. Sie berücksichtigt dabei:
-a.
-
-den Grad von deren rechtlicher und operationeller Standardisierung;
-
-b.
-
-deren Liquidität;
-
-c.
-
-deren Handelsvolumen;
-
-d.
-
-die Verfügbarkeit von Preisbildungsinformationen in der jeweiligen Kategorie;
-
-e.
-
-die mit ihnen verbundenen Gegenparteirisiken.
-
-2 Sie
-
-trägt dabei anerkannten internationalen Standards und der ausländischen
-Rechtsentwicklung Rechnung. Sie kann die Einführung der Pflicht, über einen
-Handelsplatz oder ein Handelssystem zu handeln, nach Derivatekategorie zeitlich
-staffeln.
-
-3 Keine Pflicht, nach Artikel 112 zu handeln, kann auferlegt werden für:
-
-a.
-
-Derivate, die von keinem entsprechenden Handelsplatz oder Handelssystem
-zum Handel zugelassen sind;
-
-b.
-
-Währungsswaps und -termingeschäfte, soweit sie Zug um Zug (payment
-versus payment) abgewickelt werden.
-
-37
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-Art. 114
-
-Grenzüberschreitende Geschäfte
-
-Die Pflicht, Derivatgeschäfte nach Artikel 112 zu handeln, besteht auch dann, wenn
-die ausländische Gegenpartei der pflichtigen Schweizer Gegenpartei dieser Pflicht
-unterstehen würde, wenn sie ihren Sitz in der Schweiz hätte.
-Art. 115
-
-Gruppeninterne Geschäfte
+###### Art. 115 Gruppeninterne Geschäfte
 
 Die Pflicht, nach Artikel 112 zu handeln, gilt nicht, wenn:
-a.
 
-beide Gegenparteien in dieselbe Vollkonsolidierung einbezogen sind;
+- a. beideGegenparteien in dieselbe Vollkonsolidierung einbezogen sind;
+- b. beide Gegenparteien geeigneten zentralisierten Risikobewertungs-, -mess- und -kontrollverfahren unterliegen; und
+- c. der Handel nicht in Umgehung dieser Pflicht erfolgt.
 
-b.
+### 6. Abschnitt: Prüfung
 
-beide Gegenparteien geeigneten zentralisierten Risikobewertungs-, -messund -kontrollverfahren unterliegen; und
+###### Art. 116 Zuständigkeiten
 
-c.
+<sup>1</sup> Die Revisionsstellen nach den Artikeln 727 und 727*a* OR[^35] prüfen im Rahmen ihrer Revision, ob die Gegenparteien die Bestimmungen dieses Kapitels einhalten.
 
-der Handel nicht in Umgehung dieser Pflicht erfolgt.
+<sup>2</sup> Bei den Beaufsichtigten richtet sich die Prüfung nach den Finanzmarktgesetzen.
 
-6. Abschnitt: Prüfung
-Art. 116
+<sup>3</sup> Vorbehalten bleiben abweichende Bestimmungen zur Aufsicht und Oberaufsicht der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge.
 
-Zuständigkeiten
+###### Art. 117 Berichterstattung und Anzeige
 
-1 Die Revisionsstellen nach den Artikeln 727 und 727a OR24 prüfen im Rahmen
+<sup>1</sup> Die Prüfgesellschaften erstatten der FINMA Bericht.
 
-ihrer Revision, ob die Gegenparteien die Bestimmungen dieses Kapitels einhalten.
-2 Bei den Beaufsichtigten richtet sich die Prüfung nach den Finanzmarktgesetzen.
-3 Vorbehalten bleiben abweichende Bestimmungen zur Aufsicht und Oberaufsicht
+<sup>2</sup> Für die Revisionsstellen gelten bei Verstössen gegen Pflichten dieses Kapitels die Anzeigepflichten nach Artikel 728*c* Absätze 1 und 2 OR[^36].
 
-der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge.
-Art. 117
+<sup>3</sup> Trifft das Unternehmen trotz erfolgter Anzeige durch die Revisionsstelle keine angemessenen Massnahmen, so meldet die Revisionsstelle die Verstösse dem Eidgenössischen Finanzdepartement.
 
-Berichterstattung und Anzeige
+## 2. Kapitel: Positionslimiten für Warenderivate
 
-1 Die Prüfgesellschaften erstatten der FINMA Bericht.
-2 Für die Revisionsstellen gelten bei Verstössen gegen Pflichten dieses Kapitels die
+###### Art. 118 Positionslimiten
 
-Anzeigepflichten nach Artikel 728c Absätze 1 und 2 OR25.
-3 Trifft das Unternehmen trotz erfolgter Anzeige durch die Revisionsstelle keine
+<sup>1</sup> Der Bundesrat kann für die Grösse der Nettopositionen in Warenderivaten, die eine Person halten darf, Limiten einführen, soweit dies für eine geordnete Preisbildung und Abwicklung sowie für die Herstellung von Konvergenz zwischen den Preisen am Derivatmarkt und denjenigen am Basismarkt notwendig ist. Er berücksichtigt dabei anerkannte internationale Standards und die ausländische Rechtsentwicklung.
 
-angemessenen Massnahmen, so meldet die Revisionsstelle die Verstösse dem Eidgenössischen Finanzdepartement.
+<sup>2</sup>
 
-2. Kapitel: Positionslimiten für Warenderivate
-Art. 118
+Er regelt für die Positionslimiten:
 
-Positionslimiten
+- a. die Bemessung der Nettopositionen;
+- b. die Ausnahmen für Positionen, die für eine Nichtfinanzielle Gegenpartei gehalten werden und dazu dienen, die Risiken zu reduzieren, die unmittelbar mit ihrer Geschäftstätigkeit oder ihrer Liquiditäts- oder Vermögensbewirtschaftung verbunden sind;
+- c. die für die Transparenz des Warenderivathandels erforderlichen Meldepflichten.
 
-1 Der Bundesrat kann für die Grösse der Nettopositionen in Warenderivaten, die eine
+<sup>3</sup> Die FINMA bestimmt die Positionslimiten für die einzelnen Warenderivate.
 
-Person halten darf, Limiten einführen, soweit dies für eine geordnete Preisbildung
-und Abwicklung sowie für die Herstellung von Konvergenz zwischen den Preisen
+###### Art. 119 Überwachung
 
-24
-25
+<sup>1</sup>
 
-38
+Der Handelsplatz überwacht zur Durchsetzung von Positionslimiten die offenen Positionen. Er kann von jedem Teilnehmer verlangen, dass:
 
-SR 220
-SR 220
+- a. dieser ihm Zugang gewährt zu allen für die Durchsetzung der Positionslimiten notwendigen Informationen;
+- b. dieser Positionen auflöst oder reduziert, wenn die Positionslimiten überschritten sind.
 
-Finanzmarktinfrastrukturgesetz
+<sup>2</sup> Für Betreiber von organisierten Handelssystemen und deren Kunden gilt Absatz 1 sinngemäss.
 
-958.1
+## 3. Kapitel: Offenlegung von Beteiligungen
 
-am Derivatmarkt und denjenigen am Basismarkt notwendig ist. Er berücksichtigt
-dabei anerkannte internationale Standards und die ausländische Rechtsentwicklung.
-2 Er regelt für die Positionslimiten:
+###### Art. 120 Meldepflicht
 
-a.
+<sup>1</sup> Wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten Aktien oder Erwerbs- oder Veräusserungsrechte bezüglich Aktien einer Gesellschaft mit Sitz in der Schweiz, deren Beteiligungspapiere ganz oder teilweise in der Schweiz kotiert sind, oder einer Gesellschaft mit Sitz im Ausland, deren Beteiligungspapiere ganz oder teilweise in der Schweiz hauptkotiert sind, erwirbt oder veräussert und dadurch den Grenzwert von 3, 5, 10, 15, 20, 25, 33⅓, 50 oder 66⅔ Prozent der Stimmrechte, ob ausübbar oder nicht, erreicht, unter- oder überschreitet, muss dies der Gesellschaft und den Börsen, an denen die Beteiligungspapiere kotiert sind, melden.
 
-die Bemessung der Nettopositionen;
+<sup>2</sup> Dieser Meldepflicht unterstehen Finanzintermediäre nicht, die für Rechnung Dritter Aktien oder Erwerbs- oder Veräusserungsrechte erwerben oder veräussern.
 
-b.
+<sup>3</sup> Meldepflichtig ist zudem, wer die Stimmrechte an Beteiligungspapieren nach Absatz 1 nach freiem Ermessen ausüben kann.
 
-die Ausnahmen für Positionen, die für eine Nichtfinanzielle Gegenpartei gehalten werden und dazu dienen, die Risiken zu reduzieren, die unmittelbar
-mit ihrer Geschäftstätigkeit oder ihrer Liquiditäts- oder Vermögensbewirtschaftung verbunden sind;
+<sup>4</sup>
 
-c.
+Dem Erwerb oder der Veräusserung gleichgestellt sind:
 
-die für die Transparenz des Warenderivathandels erforderlichen Meldepflichten.
+- a. die erstmalige Kotierung von Beteiligungspapieren;
+- b. die Umwandlung von Partizipations- oder Genussscheinen in Aktien;
+- c. die Ausübung von Wandel- oder Erwerbsrechten;
+- d. Veränderungen des Gesellschaftskapitals; und
+- e. die Ausübung von Veräusserungsrechten.
 
-3 Die FINMA bestimmt die Positionslimiten für die einzelnen Warenderivate.
+<sup>5</sup> Als indirekter Erwerb gelten namentlich auch alle Vorgänge, die im Ergebnis das Stimmrecht über die Beteiligungspapiere vermitteln können. Ausgenommen ist die Erteilung von Vollmachten ausschliesslich zur Vertretung an einer Generalversammlung.
 
-Art. 119
+###### Art. 121 Meldepflicht für organisierte Gruppen
 
-Überwachung
+Eine vertraglich oder auf andere Weise organisierte Gruppe muss die Meldepflicht nach Artikel 120 als Gruppe erfüllen und Meldung erstatten über:
 
-1 Der Handelsplatz überwacht zur Durchsetzung von Positionslimiten die offenen
+- a. die Gesamtbeteiligung;
+- b. die Identität der einzelnen Mitglieder;
+- c. die Art der Absprache;
+- d. die Vertretung.
 
-Positionen. Er kann von jedem Teilnehmer verlangen, dass:
-a.
+###### Art. 122 Mitteilung an die FINMA
 
-dieser ihm Zugang gewährt zu allen für die Durchsetzung der Positionslimiten notwendigen Informationen;
+Haben die Gesellschaft oder die Börsen Grund zur Annahme, dass eine Aktionärin oder ein Aktionär ihrer oder seiner Meldepflicht nicht nachgekommen ist, so teilen sie dies der FINMA mit.
 
-b.
+###### Art. 123 Kompetenzen der FINMA
 
-dieser Positionen auflöst oder reduziert, wenn die Positionslimiten überschritten sind.
+<sup>1</sup>
 
-2 Für Betreiber von organisierten Handelssystemen und deren Kunden gilt Absatz 1
+Die FINMA erlässt Bestimmungen über:
 
-sinngemäss.
+- a. den Umfang der Meldepflicht;
+- b. die Behandlung von Erwerbs- und Veräusserungsrechten;
+- c. die Berechnung der Stimmrechte;
+- d. die Frist, innerhalb derer der Meldepflicht nachgekommen werden muss;
+- e. die Frist, innerhalb derer eine Gesellschaft Veränderungen der Besitzverhältnisse nach Artikel 120 zu veröffentlichen hat.
 
-3. Kapitel: Offenlegung von Beteiligungen
-Art. 120
+<sup>2</sup>
 
-Meldepflicht
+Die FINMA kann aus wichtigen Gründen Ausnahmen oder Erleichterungen von der Melde- oder Veröffentlichungspflicht vorsehen, insbesondere wenn die Geschäfte:
 
-1 Wer
+- a. von kurzfristiger Natur sind;
+- b. mit keiner Absicht verbunden sind, das Stimmrecht auszuüben; oder
+- c. an Bedingungen geknüpft sind.
 
-direkt, indirekt oder in gemeinsamer Absprache mit Dritten Aktien oder
-Erwerbs- oder Veräusserungsrechte bezüglich Aktien einer Gesellschaft mit Sitz in
-der Schweiz, deren Beteiligungspapiere ganz oder teilweise in der Schweiz kotiert
-sind, oder einer Gesellschaft mit Sitz im Ausland, deren Beteiligungspapiere ganz
-oder teilweise in der Schweiz hauptkotiert sind, erwirbt oder veräussert und dadurch
-den Grenzwert von 3, 5, 10, 15, 20, 25, 33⅓, 50 oder 66⅔ Prozent der Stimmrechte,
-ob ausübbar oder nicht, erreicht, unter- oder überschreitet, muss dies der Gesellschaft und den Börsen, an denen die Beteiligungspapiere kotiert sind, melden.
+<sup>3</sup> Wer Effekten erwerben will, kann über Bestand oder Nichtbestand einer Offenlegungspflicht einen Entscheid der FINMA einholen.
 
-2 Dieser Meldepflicht unterstehen Finanzintermediäre nicht, die für Rechnung Drit-
+###### Art. 124 Informationspflicht der Gesellschaft
 
-ter Aktien oder Erwerbs- oder Veräusserungsrechte erwerben oder veräussern.
-3 Meldepflichtig
+Die Gesellschaft muss die ihr mitgeteilten Informationen über die Veränderungen bei den Stimmrechten veröffentlichen.
 
-ist zudem, wer die Stimmrechte an Beteiligungspapieren nach
-Absatz 1 nach freiem Ermessen ausüben kann.
+## 4. Kapitel: Öffentliche Kaufangebote
 
-4 Dem Erwerb oder der Veräusserung gleichgestellt sind:
+###### Art. 125 Geltungsbereich
 
-a.
+<sup>1</sup>
 
-die erstmalige Kotierung von Beteiligungspapieren;
+Die Bestimmungen dieses Kapitels sowie Artikel 163 gelten für öffentliche Kaufangebote für Beteiligungspapiere von Gesellschaften (Zielgesellschaften):
 
-39
+- a. mit Sitz in der Schweiz, deren Beteiligungspapiere mindestens teilweise an einer Börse in der Schweiz kotiert sind;
+- b. mit Sitz im Ausland, deren Beteiligungspapiere mindestens teilweise an einer Börse in der Schweiz hauptkotiert sind.
 
-958.1
+<sup>2</sup>
 
-Finanzmarktinfrastrukturen
+Ist im Zusammenhang mit einem öffentlichen Kaufangebot gleichzeitig schweizerisches und ausländisches Recht anwendbar, so kann auf die Anwendung der Vorschriften des schweizerischen Rechts verzichtet werden, soweit:
 
-b.
+- a. die Anwendung des schweizerischen Rechts zu einem Konflikt mit dem ausländischen Recht führen würde; und
+- b. das ausländische Recht einen Schutz der Anlegerinnen und Anleger gewährleistet, der demjenigen des schweizerischen Rechts gleichwertig ist.
 
-die Umwandlung von Partizipations- oder Genussscheinen in Aktien;
+<sup>3</sup> Die Gesellschaften können vor der Kotierung ihrer Beteiligungspapiere gemäss Absatz 1 in ihren Statuten festlegen, dass ein Übernehmer nicht zu einem öffentlichen Kaufangebot nach den Artikeln 135 und 163 verpflichtet ist.
 
-c.
+<sup>4</sup> Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 3 in ihre Statuten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionärinnen und Aktionäre im Sinne von Artikel 706 OR[^37] bewirkt.
 
-die Ausübung von Wandel- oder Erwerbsrechten;
+###### Art. 126 Übernahmekommission
 
-d.
+<sup>1</sup> Die FINMA bestellt nach Anhörung der Börsen eine Kommission für öffentliche Kaufangebote (Übernahmekommission). Diese Kommission setzt sich aus sachverständigen Vertreterinnen und Vertretern der Wertpapierhäuser, der kotierten Gesellschaften und der Anlegerinnen und Anleger zusammen. Organisation und Verfahren der Übernahmekommission sind der FINMA zur Genehmigung zu unterbreiten.
 
-Veränderungen des Gesellschaftskapitals; und
+<sup>2</sup> Die Bestimmungen, die nach diesem Gesetz von der Übernahmekommission erlassen werden, bedürfen der Genehmigung durch die FINMA.
 
-e.
+<sup>3</sup> Die Übernahmekommission überprüft die Einhaltung der Bestimmungen über öffentliche Kaufangebote (Übernahmesachen) im Einzelfall.
 
-die Ausübung von Veräusserungsrechten.
+<sup>4</sup> Sie berichtet der FINMA einmal jährlich über ihre Tätigkeit.
 
-5 Als indirekter Erwerb gelten namentlich auch alle Vorgänge, die im Ergebnis das
+<sup>5</sup> Die Übernahmekommission kann von den Parteien in Verfahren in Übernahmesachen Gebühren erheben. Der Bundesrat regelt die Gebühren. Er berücksichtigt dabei den Wert der Transaktionen und den Schwierigkeitsgrad des Verfahrens.
 
-Stimmrecht über die Beteiligungspapiere vermitteln können. Ausgenommen ist die
-Erteilung von Vollmachten ausschliesslich zur Vertretung an einer Generalversammlung.
-Art. 121
+<sup>6</sup> Die Börsen tragen die Kosten, die nicht durch die Gebühren gedeckt sind.
 
-Meldepflicht für organisierte Gruppen
+###### Art. 127 Pflichten des Anbieters
 
-Eine vertraglich oder auf andere Weise organisierte Gruppe muss die Meldepflicht
-nach Artikel 120 als Gruppe erfüllen und Meldung erstatten über:
-a.
+<sup>1</sup> Der Anbieter muss das Angebot mit wahren und vollständigen Informationen im Prospekt veröffentlichen.
 
-die Gesamtbeteiligung;
+<sup>2</sup> Er muss die Besitzerinnen und Besitzer von Beteiligungspapieren derselben Art gleich behandeln.
 
-b.
+<sup>3</sup> Die Pflichten des Anbieters gelten für alle, die mit ihm in gemeinsamer Absprache handeln.
 
-die Identität der einzelnen Mitglieder;
+###### Art. 128 Prüfung des Angebots
 
-c.
+<sup>1</sup> Der Anbieter muss das Angebot vor der Veröffentlichung einer von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a*Absatz 1 RAG[^38] zugelassenen Prüfgesellschaft oder einem Wertpapierhaus zur Prüfung unterbreiten.
 
-die Art der Absprache;
+<sup>2</sup> Die Prüfstelle prüft, ob das Angebot dem Gesetz und den Ausführungsbestimmungen entspricht.
 
-d.
+###### Art. 129 Rücktrittsrecht der Verkäuferin oder des Verkäufers
 
-die Vertretung.
+Die Verkäuferin oder der Verkäufer kann von Verträgen zurücktreten oder bereits abgewickelte Verkäufe rückgängig machen, wenn diese auf der Grundlage eines untersagten Angebots abgeschlossen oder getätigt worden sind.
 
-Art. 122
+###### Art. 130 Veröffentlichung des Ergebnisses des Angebots und <br>Fristverlängerung
 
-Mitteilung an die FINMA
+<sup>1</sup> Der Anbieter muss das Ergebnis des öffentlichen Kaufangebots nach Ablauf der Angebotsfrist veröffentlichen.
 
-Haben die Gesellschaft oder die Börsen Grund zur Annahme, dass eine Aktionärin
-oder ein Aktionär ihrer oder seiner Meldepflicht nicht nachgekommen ist, so teilen
-sie dies der FINMA mit.
-Art. 123
+<sup>2</sup> Werden die Bedingungen des Angebots erfüllt, so muss der Anbieter die Angebotsfrist für diejenigen Inhaberinnen und Inhaber von Aktien und anderen Beteiligungspapieren verlängern, die bisher das Angebot nicht angenommen haben.
 
-Kompetenzen der FINMA
-
-1 Die FINMA erlässt Bestimmungen über:
-
-a.
-
-den Umfang der Meldepflicht;
-
-b.
-
-die Behandlung von Erwerbs- und Veräusserungsrechten;
-
-c.
-
-die Berechnung der Stimmrechte;
-
-d.
-
-die Frist, innerhalb derer der Meldepflicht nachgekommen werden muss;
-
-e.
-
-die Frist, innerhalb derer eine Gesellschaft Veränderungen der Besitzverhältnisse nach Artikel 120 zu veröffentlichen hat.
-
-2 Die FINMA kann aus wichtigen Gründen Ausnahmen oder Erleichterungen von
-
-der Melde- oder Veröffentlichungspflicht vorsehen, insbesondere wenn die Geschäfte:
-a.
-
-von kurzfristiger Natur sind;
-
-b.
-
-mit keiner Absicht verbunden sind, das Stimmrecht auszuüben; oder
-
-c.
-
-an Bedingungen geknüpft sind.
-
-3 Wer Effekten erwerben will, kann über Bestand oder Nichtbestand einer Offen-
-
-legungspflicht einen Entscheid der FINMA einholen.
-40
-
-Finanzmarktinfrastrukturgesetz
-
-Art. 124
-
-958.1
-
-Informationspflicht der Gesellschaft
-
-Die Gesellschaft muss die ihr mitgeteilten Informationen über die Veränderungen
-bei den Stimmrechten veröffentlichen.
-
-4. Kapitel: Öffentliche Kaufangebote
-Art. 125
-
-Geltungsbereich
-
-1 Die
-
-Bestimmungen dieses Kapitels sowie Artikel 163 gelten für öffentliche
-Kaufangebote für Beteiligungspapiere von Gesellschaften (Zielgesellschaften):
-a.
-
-mit Sitz in der Schweiz, deren Beteiligungspapiere mindestens teilweise an
-einer Börse in der Schweiz kotiert sind;
-
-b.
-
-mit Sitz im Ausland, deren Beteiligungspapiere mindestens teilweise an einer Börse in der Schweiz hauptkotiert sind.
-
-2 Ist im Zusammenhang mit einem öffentlichen Kaufangebot gleichzeitig schweize-
-
-risches und ausländisches Recht anwendbar, so kann auf die Anwendung der Vorschriften des schweizerischen Rechts verzichtet werden, soweit:
-a.
-
-die Anwendung des schweizerischen Rechts zu einem Konflikt mit dem ausländischen Recht führen würde; und
-
-b.
-
-das ausländische Recht einen Schutz der Anlegerinnen und Anleger gewährleistet, der demjenigen des schweizerischen Rechts gleichwertig ist.
-
-3 Die Gesellschaften können vor der Kotierung ihrer Beteiligungspapiere gemäss
-
-Absatz 1 in ihren Statuten festlegen, dass ein Übernehmer nicht zu einem öffentlichen Kaufangebot nach den Artikeln 135 und 163 verpflichtet ist.
-4 Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 3 in ihre Sta-
-
-tuten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionärinnen und
-Aktionäre im Sinne von Artikel 706 OR26 bewirkt.
-Art. 126
-
-Übernahmekommission
-
-1 Die FINMA bestellt nach Anhörung der Börsen eine Kommission für öffentliche
-
-Kaufangebote (Übernahmekommission). Diese Kommission setzt sich aus sachverständigen Vertreterinnen und Vertretern der Effektenhändler, der kotierten Gesellschaften und der Anlegerinnen und Anleger zusammen. Organisation und Verfahren
-der Übernahmekommission sind der FINMA zur Genehmigung zu unterbreiten.
-2 Die Bestimmungen, die nach diesem Gesetz von der Übernahmekommission erlas-
-
-sen werden, bedürfen der Genehmigung durch die FINMA.
-3 Die
-
-Übernahmekommission überprüft die Einhaltung der Bestimmungen über
-öffentliche Kaufangebote (Übernahmesachen) im Einzelfall.
-
-4 Sie berichtet der FINMA einmal jährlich über ihre Tätigkeit.
-
-26
-
-SR 220
-
-41
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-5 Die Übernahmekommission kann von den Parteien in Verfahren in Übernahme-
-
-sachen Gebühren erheben. Der Bundesrat regelt die Gebühren. Er berücksichtigt
-dabei den Wert der Transaktionen und den Schwierigkeitsgrad des Verfahrens.
-6 Die Börsen tragen die Kosten, die nicht durch die Gebühren gedeckt sind.
-
-Art. 127
-
-Pflichten des Anbieters
-
-1 Der Anbieter muss das Angebot mit wahren und vollständigen Informationen im
-
-Prospekt veröffentlichen.
-2 Er muss die Besitzerinnen und Besitzer von Beteiligungspapieren derselben Art
-
-gleich behandeln.
-3 Die Pflichten des Anbieters gelten für alle, die mit ihm in gemeinsamer Absprache
-
-handeln.
-Art. 128
-
-Prüfung des Angebots
-
-1 Der Anbieter muss das Angebot vor der Veröffentlichung einer von der Eidgenös-
-
-sischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG27 zugelassenen
-Prüfgesellschaft oder einem Effektenhändler zur Prüfung unterbreiten.
-2 Die Prüfstelle prüft, ob das Angebot dem Gesetz und den Ausführungsbestimmun-
-
-gen entspricht.
-Art. 129
-
-Rücktrittsrecht der Verkäuferin oder des Verkäufers
-
-Die Verkäuferin oder der Verkäufer kann von Verträgen zurücktreten oder bereits
-abgewickelte Verkäufe rückgängig machen, wenn diese auf der Grundlage eines
-untersagten Angebots abgeschlossen oder getätigt worden sind.
-Art. 130
-
-Veröffentlichung des Ergebnisses des Angebots und
-Fristverlängerung
-
-1 Der Anbieter muss das Ergebnis des öffentlichen Kaufangebots nach Ablauf der
-
-Angebotsfrist veröffentlichen.
-2 Werden die Bedingungen des Angebots erfüllt, so muss der Anbieter die Ange-
-
-botsfrist für diejenigen Inhaberinnen und Inhaber von Aktien und anderen Beteiligungspapieren verlängern, die bisher das Angebot nicht angenommen haben.
-Art. 131
-
-Zusätzliche Bestimmungen
+###### Art. 131 Zusätzliche Bestimmungen
 
 Die Übernahmekommission erlässt zusätzliche Bestimmungen über:
 
-27
+- a. die Voranmeldung eines Angebots vor seiner Veröffentlichung;
+- b. den Inhalt und die Veröffentlichung des Angebotsprospekts sowie über die Bedingungen, denen ein Angebot unterworfen werden kann;
+- c. die Regeln der Lauterkeit für öffentliche Kaufangebote;
+- d. die Prüfung des Angebots durch eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 RAG[^39] zugelassene Prüfgesellschaft oder einen Wertpapierhaus;
+- e. die Angebotsfrist und deren Verlängerung, die Bedingungen des Widerrufs und der Änderungen des Angebots sowie die Rücktrittsfrist für den Verkäufer;
+- f. das Handeln in gemeinsamer Absprache mit Dritten;
+- g. ihr Verfahren.
 
-42
+###### Art. 132 Pflichten der Zielgesellschaften
 
-a.
+<sup>1</sup> Der Verwaltungsrat der Zielgesellschaft (Art. 125 Abs. 1) legt den Inhaberinnen und Inhabern von Beteiligungspapieren einen Bericht vor, in dem er zum Angebot Stellung nimmt. Die im Bericht enthaltenen Informationen müssen wahr und vollständig sein. Der Verwaltungsrat der Zielgesellschaft veröffentlicht den Bericht.
 
-die Voranmeldung eines Angebots vor seiner Veröffentlichung;
+<sup>2</sup> Er darf von der Veröffentlichung des Angebots bis zur Veröffentlichung des Ergebnisses keine Rechtsgeschäfte beschliessen, mit denen der Aktiv- oder Passivbestand der Gesellschaft in bedeutender Weise verändert würde. Beschlüsse der Generalversammlung unterliegen dieser Beschränkung nicht und dürfen ausgeführt werden, unabhängig davon, ob sie vor oder nach der Veröffentlichung des Angebots gefasst wurden.
 
-b.
+<sup>3</sup>
 
-den Inhalt und die Veröffentlichung des Angebotsprospekts sowie über die
-Bedingungen, denen ein Angebot unterworfen werden kann;
+Die Übernahmekommission erlässt Bestimmungen über:
 
-SR 221.302
+- a. den Bericht des Verwaltungsrates der Zielgesellschaft;
+- b. über die Massnahmen, die unzulässigerweise darauf abzielen, einem Angebot zuvorzukommen oder dessen Erfolg zu verhindern.
 
-Finanzmarktinfrastrukturgesetz
+###### Art. 133 Konkurrierende Angebote
 
-958.1
+<sup>1</sup> Bei konkurrierenden Angeboten müssen die Inhaberinnen und Inhaber von Beteiligungspapieren der Zielgesellschaft das Angebot frei wählen können.
 
-c.
+<sup>2</sup> Die Übernahmekommission erlässt Bestimmungen über die konkurrierenden Angebote und deren Auswirkungen auf das erste Angebot.
 
-die Regeln der Lauterkeit für öffentliche Kaufangebote;
+###### Art. 134 Meldepflicht
 
-d.
+<sup>1</sup> Der Anbieter oder wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten über eine Beteiligung von mindestens 3 Prozent der Stimmrechte, ob ausübbar oder nicht, der Zielgesellschaft oder gegebenenfalls einer andern Gesellschaft, deren Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekommission und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft melden.
 
-die Prüfung des Angebots durch eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG28 zugelassene Prüfgesellschaft
-oder einen Effektenhändler;
+<sup>2</sup> Eine vertraglich oder auf andere Weise organisierte Gruppe untersteht dieser Meldepflicht nur als Gruppe.
 
-e.
+<sup>3</sup> Die Übernahmekommission kann die Person derselben Pflicht unterstellen, die von der Veröffentlichung des Angebots an bis zum Ablauf der Angebotsfrist direkt, indirekt oder in gemeinsamer Absprache mit Dritten einen gewissen Prozentsatz von Beteiligungspapieren der Zielgesellschaft oder einer anderen Gesellschaft, deren Beteiligungspapiere zum Tausch angeboten werden, kauft oder verkauft.
 
-die Angebotsfrist und deren Verlängerung, die Bedingungen des Widerrufs
-und der Änderungen des Angebots sowie die Rücktrittsfrist für den Verkäufer;
+<sup>4</sup> Haben die Gesellschaft oder die Börsen Grund zur Annahme, dass eine Inhaberin oder ein Inhaber von Beteiligungspapieren ihrer oder seiner Meldepflicht nicht nachgekommen ist, so teilen sie dies der Übernahmekommission mit.
 
-f.
+<sup>5</sup> Die Übernahmekommission erlässt Bestimmungen über Umfang, Form und Frist der Meldung und den für die Anwendung von Absatz 3 relevanten Prozentsatz.
 
-das Handeln in gemeinsamer Absprache mit Dritten;
+###### Art. 135 Pflicht zur Unterbreitung des Angebots
 
-g.
+<sup>1</sup> Wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten Beteiligungspapiere erwirbt und damit zusammen mit den Papieren, die er bereits besitzt, den Grenzwert von 33⅓ Prozent der Stimmrechte einer Zielgesellschaft, ob ausübbar oder nicht, überschreitet, muss ein Angebot unterbreiten für alle kotierten Beteiligungspapiere der Gesellschaft. Die Zielgesellschaften können in ihren Statuten den Grenzwert bis auf 49 Prozent der Stimmrechte anheben.
 
-ihr Verfahren.
+<sup>2</sup>
 
-Art. 132
+Der Preis des Angebots muss mindestens gleich hoch sein wie der höhere der folgenden Beträge:
 
-Pflichten der Zielgesellschaften
+- a. der Börsenkurs;
+- b. der höchste Preis, den der Anbieter in den zwölf letzten Monaten für Beteiligungspapiere der Zielgesellschaft bezahlt hat.
 
-1 Der Verwaltungsrat der Zielgesellschaft (Art. 125 Abs. 1) legt den Inhaberinnen
+<sup>3</sup> Hat die Gesellschaft mehrere Arten von Beteiligungspapieren ausgegeben, so müssen die Preise für die verschiedenen Arten von Beteiligungspapieren in einem angemessenen Verhältnis zueinander stehen.
 
-und Inhabern von Beteiligungspapieren einen Bericht vor, in dem er zum Angebot
-Stellung nimmt. Die im Bericht enthaltenen Informationen müssen wahr und vollständig sein. Der Verwaltungsrat der Zielgesellschaft veröffentlicht den Bericht.
-2 Er darf von der Veröffentlichung des Angebots bis zur Veröffentlichung des Er-
+<sup>4</sup> Die FINMA erlässt Bestimmungen über die Angebotspflicht. Die Übernahmekommission hat ein Antragsrecht.
 
-gebnisses keine Rechtsgeschäfte beschliessen, mit denen der Aktiv- oder Passivbestand der Gesellschaft in bedeutender Weise verändert würde. Beschlüsse der
-Generalversammlung unterliegen dieser Beschränkung nicht und dürfen ausgeführt
-werden, unabhängig davon, ob sie vor oder nach der Veröffentlichung des Angebots
-gefasst wurden.
-3 Die Übernahmekommission erlässt Bestimmungen über:
+<sup>5</sup>
 
-a.
+Gibt es hinreichende Anhaltspunkte dafür, dass eine Person ihrer Angebotspflicht nicht nachkommt, so kann die Übernahmekommission bis zur Klärung und gegebenenfalls Erfüllung der Angebotspflicht:
 
-den Bericht des Verwaltungsrates der Zielgesellschaft;
+- a. das Stimmrecht und die damit zusammenhängenden Rechte dieser Person suspendieren; und
+- b. dieser Person verbieten, direkt, indirekt oder in gemeinsamer Absprache mit Dritten weitere Aktien sowie Erwerbs- oder Veräusserungsrechte bezüglich Aktien der Zielgesellschaft zu erwerben.
 
-b.
+###### Art. 136 Ausnahmen von der Angebotspflicht
 
-über die Massnahmen, die unzulässigerweise darauf abzielen, einem Angebot zuvorzukommen oder dessen Erfolg zu verhindern.
+<sup>1</sup>
 
-Art. 133
+Die Übernahmekommission kann in berechtigten Fällen Ausnahmen von der Angebotspflicht gewähren, namentlich wenn:
 
-Konkurrierende Angebote
+- a. die Stimmrechte innerhalb einer vertraglich oder auf andere Weise organisierten Gruppe übertragen werden. Die Gruppe untersteht in diesem Fall der Angebotspflicht nur als Gruppe;
+- b. die Überschreitung aus einer Verringerung der Gesamtzahl der Stimmrechte der Gesellschaft resultiert;
+- c. der Grenzwert nur vorübergehend überschritten wird;
+- d. die Beteiligungspapiere unentgeltlich oder, im Rahmen einer Kapitalerhöhung, vorzugsweise gezeichnet werden;
+- e. die Beteiligungspapiere zu Sanierungszwecken erworben werden.
 
-1 Bei konkurrierenden Angeboten müssen die Inhaberinnen und Inhaber von Betei-
+<sup>2</sup> Die Angebotspflicht entfällt, wenn die Stimmrechte durch Schenkung, Erbgang, Erbteilung, eheliches Güterrecht oder Zwangsvollstreckung erworben werden.
 
-ligungspapieren der Zielgesellschaft das Angebot frei wählen können.
-2 Die
+###### Art. 137 Kraftloserklärung der restlichen Beteiligungspapiere
 
-Übernahmekommission erlässt Bestimmungen über die konkurrierenden
-Angebote und deren Auswirkungen auf das erste Angebot.
-Art. 134
+<sup>1</sup> Verfügt der Anbieter nach Ablauf der Angebotsfrist über mehr als 98 Prozent der Stimmrechte der Zielgesellschaft, so kann er binnen einer Frist von drei Monaten vom Gericht verlangen, die restlichen Beteiligungspapiere für kraftlos zu erklären. Der Anbieter muss zu diesem Zweck gegen die Gesellschaft Klage erheben. Die restlichen Aktionärinnen und Aktionäre können dem Verfahren beitreten.
 
-Meldepflicht
+<sup>2</sup> Die Gesellschaft gibt diese Beteiligungspapiere erneut aus und übergibt sie dem Anbieter gegen Entrichtung des Angebotspreises oder Erfüllung des Austauschangebots zugunsten der Eigentümerinnen und Eigentümer der für kraftlos erklärten Beteiligungspapiere.
 
-1 Der Anbieter oder wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten
+###### Art. 138 Aufgaben der Übernahmekommission
 
-über eine Beteiligung von mindestens 3 Prozent der Stimmrechte, ob ausübbar oder
-nicht, der Zielgesellschaft oder gegebenenfalls einer andern Gesellschaft, deren
-Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekom-
+<sup>1</sup> Die Übernahmekommission trifft die zum Vollzug der Bestimmungen dieses Kapitels und seiner Ausführungsbestimmungen notwendigen Verfügungen und überwacht die Einhaltung der gesetzlichen und reglementarischen Vorschriften. Sie kann die Verfügungen veröffentlichen.
 
-28
+<sup>2</sup> Personen und Gesellschaften, die einer Meldepflicht nach Artikel 134 unterstehen, sowie Personen und Gesellschaften, die nach Artikel 139 Absätze 2 und 3 Parteistellung haben können, müssen der Übernahmekommission alle Auskünfte erteilen und Unterlagen herausgeben, die diese zur Erfüllung ihrer Aufgabe benötigt.
 
-SR 221.302
+<sup>3</sup> Erhält die Übernahmekommission Kenntnis von Verletzungen der Bestimmungen dieses Kapitels oder von sonstigen Missständen, so sorgt sie für die Wiederherstellung des ordnungsgemässen Zustandes und für die Beseitigung der Missstände.
 
-43
+<sup>4</sup> Erhält die Übernahmekommission Kenntnis von gemeinrechtlichen Verbrechen und Vergehen sowie Widerhandlungen gegen dieses Gesetz, so benachrichtigt sie unverzüglich die zuständigen Strafverfolgungsbehörden.
 
-958.1
+###### Art. 139 Verfahren vor der Übernahmekommission
 
-Finanzmarktinfrastrukturen
+<sup>1</sup> Für das Verfahren der Übernahmekommission gelten unter Vorbehalt der nachfolgenden Ausnahmen die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^40].
 
-mission und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft melden.
-2 Eine
+<sup>2</sup>
 
-vertraglich oder auf andere Weise organisierte Gruppe untersteht dieser
-Meldepflicht nur als Gruppe.
+Im Verfahren in Übernahmesachen haben Parteistellung:
 
-3 Die Übernahmekommission kann die Person derselben Pflicht unterstellen, die von
+- a. der Anbieter;
+- b. die Personen, die mit dem Anbieter in gemeinsamer Absprache handeln; und
+- c. die Zielgesellschaft.
 
-der Veröffentlichung des Angebots an bis zum Ablauf der Angebotsfrist direkt,
-indirekt oder in gemeinsamer Absprache mit Dritten einen gewissen Prozentsatz von
-Beteiligungspapieren der Zielgesellschaft oder einer anderen Gesellschaft, deren
-Beteiligungspapiere zum Tausch angeboten werden, kauft oder verkauft.
-4 Haben die Gesellschaft oder die Börsen Grund zur Annahme, dass eine Inhaberin
+<sup>3</sup> Aktionärinnen und Aktionäre mit mindestens drei Prozent der Stimmrechte an der Zielgesellschaft, ob ausübbar oder nicht, haben ebenfalls Parteistellung, wenn sie diese bei der Übernahmekommission beanspruchen.
 
-oder ein Inhaber von Beteiligungspapieren ihrer oder seiner Meldepflicht nicht
-nachgekommen ist, so teilen sie dies der Übernahmekommission mit.
-5 Die Übernahmekommission erlässt Bestimmungen über Umfang, Form und Frist
+<sup>4</sup> Auf Verfahren in Übernahmesachen bei der Übernahmekommission sind die gesetzlichen Bestimmungen über den Stillstand der Fristen nicht anwendbar.
 
-der Meldung und den für die Anwendung von Absatz 3 relevanten Prozentsatz.
-Art. 135
+<sup>5</sup> Die Einreichung von Rechtsschriften durch Telefax oder auf elektronische Weise ist im Schriftverkehr mit der Übernahmekommission zulässig und wird für die Einhaltung von Fristen anerkannt.
 
-Pflicht zur Unterbreitung des Angebots
+###### Art. 140 Beschwerdeverfahren vor der FINMA
 
-1 Wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten Beteiligungs-
+<sup>1</sup> Verfügungen der Übernahmekommission können innert einer Frist von fünf Börsentagen bei der FINMA angefochten werden.
 
-papiere erwirbt und damit zusammen mit den Papieren, die er bereits besitzt, den
-Grenzwert von 33⅓ Prozent der Stimmrechte einer Zielgesellschaft, ob ausübbar
-oder nicht, überschreitet, muss ein Angebot unterbreiten für alle kotierten Beteiligungspapiere der Gesellschaft. Die Zielgesellschaften können in ihren Statuten den
-Grenzwert bis auf 49 Prozent der Stimmrechte anheben.
-2 Der Preis des Angebots muss mindestens gleich hoch sein wie der höhere der
+<sup>2</sup> Die Anfechtung hat schriftlich bei der FINMA zu erfolgen und ist zu begründen. Die Übernahmekommission leitet in diesem Fall ihre Akten der FINMA weiter.
 
-folgenden Beträge:
-a.
+<sup>3</sup> Artikel 139 Absätze 1, 4 und 5 ist auf das Beschwerdeverfahren vor der FINMA anwendbar.
 
-der Börsenkurs;
+###### Art. 141 Beschwerdeverfahren vor dem Bundesverwaltungsgericht
 
-b.
+<sup>1</sup> Gegen Entscheide der FINMA in Übernahmesachen kann nach Massgabe des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^41] beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
-der höchste Preis, den der Anbieter in den zwölf letzten Monaten für Beteiligungspapiere der Zielgesellschaft bezahlt hat.
+<sup>2</sup> Die Beschwerde ist innerhalb von zehn Tagen nach Eröffnung des Entscheids einzureichen. Sie hat keine aufschiebende Wirkung.
 
-3 Hat die Gesellschaft mehrere Arten von Beteiligungspapieren ausgegeben, so müs-
+<sup>3</sup> Auf Verfahren in Übernahmesachen vor Bundesverwaltungsgericht sind die gesetzlichen Bestimmungen über den Stillstand der Fristen nicht anwendbar.
 
-sen die Preise für die verschiedenen Arten von Beteiligungspapieren in einem angemessenen Verhältnis zueinander stehen.
-4 Die FINMA erlässt Bestimmungen über die Angebotspflicht. Die Übernahme-
+## 5. Kapitel: Insiderhandel und Marktmanipulation
 
-kommission hat ein Antragsrecht.
-5 Gibt es hinreichende Anhaltspunkte dafür, dass eine Person ihrer Angebotspflicht
+###### Art. 142 Ausnützen von Insiderinformationen
 
-nicht nachkommt, so kann die Übernahmekommission bis zur Klärung und gegebenenfalls Erfüllung der Angebotspflicht:
+<sup>1</sup>
 
-44
+Unzulässig handelt, wer eine Insiderinformation, von der er weiss oder wissen muss, dass es eine Insiderinformation ist, oder eine Empfehlung, von der er weiss oder wissen muss, dass sie auf einer Insiderinformation beruht:
 
-a.
+- a. dazu ausnützt, Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen;
+- b. einem anderen mitteilt;
+- c. dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten abzugeben.
 
-das Stimmrecht und die damit zusammenhängenden Rechte dieser Person
-suspendieren; und
+<sup>2</sup>
 
-b.
+Der Bundesrat erlässt Vorschriften über die zulässige Verwendung von Insiderinformationen, insbesondere im Zusammenhang mit:
 
-dieser Person verbieten, direkt, indirekt oder in gemeinsamer Absprache mit
-Dritten weitere Aktien sowie Erwerbs- oder Veräusserungsrechte bezüglich
-Aktien der Zielgesellschaft zu erwerben.
+- a. Effektengeschäften zur Vorbereitung eines öffentlichen Kaufangebots;
+- b. einer besonderen Rechtsstellung des Informationsempfängers.
 
-Finanzmarktinfrastrukturgesetz
+###### Art. 143 Marktmanipulation
 
-Art. 136
+<sup>1</sup>
 
-958.1
+Unzulässig handelt, wer:
 
-Ausnahmen von der Angebotspflicht
+- a. Informationen öffentlich verbreitet, von denen er weiss oder wissen muss, dass sie falsche oder irreführende Signale für das Angebot, die Nachfrage oder den Kurs von Effekten geben, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind;
+- b. Geschäfte oder Kauf- oder Verkaufsaufträge tätigt, von denen er weiss oder wissen muss, dass sie falsche oder irreführende Signale für das Angebot, die Nachfrage oder den Kurs von Effekten geben, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind.
 
-1 Die
+<sup>2</sup>
 
-Übernahmekommission kann in berechtigten Fällen Ausnahmen von der
-Angebotspflicht gewähren, namentlich wenn:
-a.
+Der Bundesrat erlässt Vorschriften über zulässige Verhaltensweisen, insbesondere im Zusammenhang mit:
 
-die Stimmrechte innerhalb einer vertraglich oder auf andere Weise organisierten Gruppe übertragen werden. Die Gruppe untersteht in diesem Fall der
-Angebotspflicht nur als Gruppe;
+- a. Effektengeschäften zum Zweck der Preisstabilisierung;
+- b. Rückkaufprogrammen für eigene Effekten.
 
-b.
+## 6. Kapitel: Instrumente der Marktaufsicht
 
-die Überschreitung aus einer Verringerung der Gesamtzahl der Stimmrechte
-der Gesellschaft resultiert;
+###### Art. 144 Stimmrechtssuspendierung und Zukaufsverbot
 
-c.
+Bestehen hinreichende Anhaltspunkte dafür, dass eine Person ihren Meldepflichten nach den Artikeln 120 und 121 nicht nachkommt, so kann die FINMA, bis zur Klärung und gegebenenfalls bis zur Erfüllung der Meldepflicht:
 
-der Grenzwert nur vorübergehend überschritten wird;
+- a. das Stimmrecht und die damit zusammenhängenden Rechte dieser Person suspendieren; und
+- b. dieser Person verbieten, direkt, indirekt oder in gemeinsamer Absprache mit Dritten weitere Aktien sowie Erwerbs- oder Veräusserungsrechte bezüglich Aktien der betroffenen Gesellschaft zu erwerben.
 
-d.
+###### Art. 145 Aufsichtsinstrumente gemäss FINMAG
 
-die Beteiligungspapiere unentgeltlich oder, im Rahmen einer Kapitalerhöhung, vorzugsweise gezeichnet werden;
+Die Aufsichtsinstrumente nach den Artikeln 29 Absatz 1, 30, 32, 34 und 35 FINMAG[^42] sind auf sämtliche Personen anwendbar, welche die Artikel 120, 121, 124, 142 oder 143 dieses Gesetzes verletzen.
 
-e.
+###### Art. 146 Auskunftspflicht
 
-die Beteiligungspapiere zu Sanierungszwecken erworben werden.
+Personen, die nach Artikel 134 einer Meldepflicht unterliegen oder nach Artikel 139 Absätze 2 und 3 Parteistellung haben können, haben der FINMA alle Auskünfte zu erteilen und Unterlagen herauszugeben, die sie zur Erfüllung ihrer Aufgabe benötigt.
 
-2 Die Angebotspflicht entfällt, wenn die Stimmrechte durch Schenkung, Erbgang,
+# 4. Titel: Straf- und Schlussbestimmungen
 
-Erbteilung, eheliches Güterrecht oder Zwangsvollstreckung erworben werden.
-Art. 137
+## 1. Kapitel: Strafbestimmungen
 
-Kraftloserklärung der restlichen Beteiligungspapiere
+###### Art. 147 Verletzung des Berufsgeheimnisses
 
-1 Verfügt der Anbieter nach Ablauf der Angebotsfrist über mehr als 98 Prozent der
+<sup>1</sup>
 
-Stimmrechte der Zielgesellschaft, so kann er binnen einer Frist von drei Monaten
-vom Gericht verlangen, die restlichen Beteiligungspapiere für kraftlos zu erklären.
-Der Anbieter muss zu diesem Zweck gegen die Gesellschaft Klage erheben. Die
-restlichen Aktionärinnen und Aktionäre können dem Verfahren beitreten.
-2 Die Gesellschaft gibt diese Beteiligungspapiere erneut aus und übergibt sie dem
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-Anbieter gegen Entrichtung des Angebotspreises oder Erfüllung des Austauschangebots zugunsten der Eigentümerinnen und Eigentümer der für kraftlos erklärten
-Beteiligungspapiere.
-Art. 138
+- a. ein Geheimnis offenbart, das ihm oder ihr in seiner oder ihrer Eigenschaft als Organ, Angestellte oder Angestellter, Beauftragte oder Beauftragter oder Liquidatorin oder Liquidator einer Finanzmarktinfrastruktur anvertraut worden ist oder das sie oder er in dieser Eigenschaft wahrgenommen hat;
+- b. zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
+- c. ein ihr oder ihm unter Verletzung von Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
 
-Aufgaben der Übernahmekommission
+<sup>2</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.
 
-1 Die
+<sup>3</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.[^43]
 
-Übernahmekommission trifft die zum Vollzug der Bestimmungen dieses
-Kapitels und seiner Ausführungsbestimmungen notwendigen Verfügungen und
-überwacht die Einhaltung der gesetzlichen und reglementarischen Vorschriften. Sie
-kann die Verfügungen veröffentlichen.
+<sup>4</sup> Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
 
-2 Personen und Gesellschaften, die einer Meldepflicht nach Artikel 134 unterstehen,
+<sup>5</sup> Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
 
-sowie Personen und Gesellschaften, die nach Artikel 139 Absätze 2 und 3 Parteistellung haben können, müssen der Übernahmekommission alle Auskünfte erteilen und
-Unterlagen herausgeben, die diese zur Erfüllung ihrer Aufgabe benötigt.
-3 Erhält die Übernahmekommission Kenntnis von Verletzungen der Bestimmungen
-
-dieses Kapitels oder von sonstigen Missständen, so sorgt sie für die Wiederherstellung des ordnungsgemässen Zustandes und für die Beseitigung der Missstände.
-4 Erhält
-
-die Übernahmekommission Kenntnis von gemeinrechtlichen Verbrechen
-und Vergehen sowie Widerhandlungen gegen dieses Gesetz, so benachrichtigt sie
-unverzüglich die zuständigen Strafverfolgungsbehörden.
-45
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-Art. 139
-
-Verfahren vor der Übernahmekommission
-
-1 Für das Verfahren der Übernahmekommission gelten unter Vorbehalt der nach-
-
-folgenden Ausnahmen die Bestimmungen des Verwaltungsverfahrensgesetzes vom
-20. Dezember 196829.
-2 Im Verfahren in Übernahmesachen haben Parteistellung:
-
-a.
-
-der Anbieter;
-
-b.
-
-die Personen, die mit dem Anbieter in gemeinsamer Absprache handeln; und
-
-c.
-
-die Zielgesellschaft.
-
-3 Aktionärinnen und Aktionäre mit mindestens drei Prozent der Stimmrechte an der
-
-Zielgesellschaft, ob ausübbar oder nicht, haben ebenfalls Parteistellung, wenn sie
-diese bei der Übernahmekommission beanspruchen.
-4 Auf
-
-Verfahren in Übernahmesachen bei der Übernahmekommission sind die
-gesetzlichen Bestimmungen über den Stillstand der Fristen nicht anwendbar.
-
-5 Die Einreichung von Rechtsschriften durch Telefax oder auf elektronische Weise
-
-ist im Schriftverkehr mit der Übernahmekommission zulässig und wird für die
-Einhaltung von Fristen anerkannt.
-Art. 140
-
-Beschwerdeverfahren vor der FINMA
-
-1 Verfügungen der Übernahmekommission können innert einer Frist von fünf Bör-
-
-sentagen bei der FINMA angefochten werden.
-2 Die Anfechtung hat schriftlich bei der FINMA zu erfolgen und ist zu begründen.
-
-Die Übernahmekommission leitet in diesem Fall ihre Akten der FINMA weiter.
-3 Artikel 139 Absätze 1, 4 und 5 ist auf das Beschwerdeverfahren vor der FINMA
-
-anwendbar.
-Art. 141
-
-Beschwerdeverfahren vor dem Bundesverwaltungsgericht
-
-1 Gegen
-
-Entscheide der FINMA in Übernahmesachen kann nach Massgabe des
-Verwaltungsgerichtsgesetzes vom 17. Juni 200530 beim Bundesverwaltungsgericht
-Beschwerde geführt werden.
-2 Die Beschwerde ist innerhalb von zehn Tagen nach Eröffnung des Entscheids
-
-einzureichen. Sie hat keine aufschiebende Wirkung.
-3 Auf Verfahren in Übernahmesachen vor Bundesverwaltungsgericht sind die ge-
-
-setzlichen Bestimmungen über den Stillstand der Fristen nicht anwendbar.
-
-29
-30
-
-46
-
-SR 172.021
-SR 173.32
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-5. Kapitel: Insiderhandel und Marktmanipulation
-Art. 142
-
-Ausnützen von Insiderinformationen
-
-1 Unzulässig handelt, wer eine Insiderinformation, von der er weiss oder wissen
-
-muss, dass es eine Insiderinformation ist, oder eine Empfehlung, von der er weiss
-oder wissen muss, dass sie auf einer Insiderinformation beruht:
-a.
-
-dazu ausnützt, Effekten, die an einem Handelsplatz in der Schweiz zum
-Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete
-Derivate einzusetzen;
-
-b.
-
-einem anderen mitteilt;
-
-c.
-
-dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz in der Schweiz zum
-Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten
-abzugeben.
-
-2 Der Bundesrat erlässt Vorschriften über die zulässige Verwendung von Insiderin-
-
-formationen, insbesondere im Zusammenhang mit:
-a.
-
-Effektengeschäften zur Vorbereitung eines öffentlichen Kaufangebots;
-
-b.
-
-einer besonderen Rechtsstellung des Informationsempfängers.
-
-Art. 143
-
-Marktmanipulation
-
-1 Unzulässig handelt, wer:
-
-a.
-
-Informationen öffentlich verbreitet, von denen er weiss oder wissen muss,
-dass sie falsche oder irreführende Signale für das Angebot, die Nachfrage
-oder den Kurs von Effekten geben, die an einem Handelsplatz in der
-Schweiz zum Handel zugelassen sind;
-
-b.
-
-Geschäfte oder Kauf- oder Verkaufsaufträge tätigt, von denen er weiss oder
-wissen muss, dass sie falsche oder irreführende Signale für das Angebot, die
-Nachfrage oder den Kurs von Effekten geben, die an einem Handelsplatz in
-der Schweiz zum Handel zugelassen sind.
-
-2 Der Bundesrat erlässt Vorschriften über zulässige Verhaltensweisen, insbesondere
-
-im Zusammenhang mit:
-a.
-
-Effektengeschäften zum Zweck der Preisstabilisierung;
-
-b.
-
-Rückkaufprogrammen für eigene Effekten.
-
-47
-
-958.1
-
-Finanzmarktinfrastrukturen
-
-6. Kapitel: Instrumente der Marktaufsicht
-Art. 144
-
-Stimmrechtssuspendierung und Zukaufsverbot
-
-Bestehen hinreichende Anhaltspunkte dafür, dass eine Person ihren Meldepflichten
-nach den Artikeln 120 und 121 nicht nachkommt, so kann die FINMA, bis zur
-Klärung und gegebenenfalls bis zur Erfüllung der Meldepflicht:
-a.
-
-das Stimmrecht und die damit zusammenhängenden Rechte dieser Person
-suspendieren; und
-
-b.
-
-dieser Person verbieten, direkt, indirekt oder in gemeinsamer Absprache mit
-Dritten weitere Aktien sowie Erwerbs- oder Veräusserungsrechte bezüglich
-Aktien der betroffenen Gesellschaft zu erwerben.
-
-Art. 145
-
-Aufsichtsinstrumente gemäss FINMAG
-
-Die Aufsichtsinstrumente nach den Artikeln 29 Absatz 1, 30, 32, 34 und 35
-FINMAG31 sind auf sämtliche Personen anwendbar, welche die Artikel 120, 121,
-124, 142 oder 143 dieses Gesetzes verletzen.
-Art. 146
-
-Auskunftspflicht
-
-Personen, die nach Artikel 134 einer Meldepflicht unterliegen oder nach Artikel 139
-Absätze 2 und 3 Parteistellung haben können, haben der FINMA alle Auskünfte zu
-erteilen und Unterlagen herauszugeben, die sie zur Erfüllung ihrer Aufgabe benötigt.
-
-4. Titel: Straf- und Schlussbestimmungen
-1. Kapitel: Strafbestimmungen
-Art. 147
-
-Verletzung des Berufsgeheimnisses
-
-1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
-
-a.
-
-ein Geheimnis offenbart, das ihm oder ihr in seiner oder ihrer Eigenschaft
-als Organ, Angestellte oder Angestellter, Beauftragte oder Beauftragter oder
-Liquidatorin oder Liquidator einer Finanzmarktinfrastruktur anvertraut worden ist oder das sie oder er in dieser Eigenschaft wahrgenommen hat;
-
-b.
-
-zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
-
-c.
-
-ein ihr oder ihm unter Verletzung von Buchstabe a offenbartes Geheimnis
-weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
-
-2 Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder
-
-einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.
-3 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
-31
-
-48
-
-SR 956.1
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-4 Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen
-
-oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
-5 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
-
-Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
-Art. 148
-
-Verletzung der Bestimmungen über den Schutz vor Verwechslung
-und Täuschung und der Meldepflichten
+###### Art. 148 Verletzung der Bestimmungen über den Schutz vor Verwechslung und Täuschung und der Meldepflichten
 
 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
-a.
 
-gegen die Bestimmung über den Schutz vor Verwechslung und Täuschung
-(Art. 16) verstösst;
+- a. gegen die Bestimmung über den Schutz vor Verwechslung und Täuschung (Art. 16) verstösst;
+- b. die nach den Artikeln 9 und 17 vorgeschriebenen Meldungen an die Aufsichtsbehörden nicht, falsch oder zu spät erstattet.
 
-b.
-
-die nach den Artikeln 9 und 17 vorgeschriebenen Meldungen an die Aufsichtsbehörden nicht, falsch oder zu spät erstattet.
-
-Art. 149
-
-Verletzung von Aufzeichnungs- und Meldepflichten
+###### Art. 149 Verletzung von Aufzeichnungs- und Meldepflichten
 
 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
-a.
 
-die Aufzeichnungspflicht nach Artikel 38 verletzt;
+- a. die Aufzeichnungspflicht nach Artikel 38 verletzt;
+- b. die Meldepflicht nach Artikel 39 verletzt.
 
-b.
-
-die Meldepflicht nach Artikel 39 verletzt.
-
-Art. 150
-
-Verletzung von Pflichten betreffend den Derivatehandel
+###### Art. 150 Verletzung von Pflichten betreffend den Derivatehandel
 
 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
-a.
 
-die Abrechnungspflicht nach Artikel 97 verletzt;
+- a. die Abrechnungspflicht nach Artikel 97 verletzt;
+- b. die Meldepflicht nach Artikel 104 verletzt;
+- c. die Risikominderungspflichten nach den Artikeln 107–110 verletzt;
+- d. die Pflicht nach Artikel 112 verletzt.
 
-b.
+###### Art. 151 Verletzung von Meldepflichten
 
-die Meldepflicht nach Artikel 104 verletzt;
+<sup>1</sup>
 
-c.
+Mit Busse bis zu 10 Millionen Franken wird bestraft, wer vorsätzlich:
 
-die Risikominderungspflichten nach den Artikeln 107–110 verletzt;
+- a. die Meldepflicht nach Artikel 120 oder 121 verletzt;
+- b. als Inhaberin oder Inhaber einer qualifizierten Beteiligung an einer Zielgesellschaft den Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft nicht meldet (Art. 134).
 
-d.
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 100 000 Franken bestraft.
 
-die Pflicht nach Artikel 112 verletzt.
+###### Art. 152 Verletzung der Angebotspflicht
 
-Art. 151
+Mit Busse bis zu 10 Millionen Franken wird bestraft, wer vorsätzlich einer rechtskräftig festgestellten Pflicht zur Unterbreitung eines Angebots (Art. 135) keine Folge leistet.
 
-Verletzung von Meldepflichten
+###### Art. 153 Pflichtverletzungen durch die Zielgesellschaft
 
-1 Mit Busse bis zu 10 Millionen Franken wird bestraft, wer vorsätzlich:
+<sup>1</sup>
 
-a.
+Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
-die Meldepflicht nach Artikel 120 oder 121 verletzt;
+- a. den Inhaberinnen und Inhabern von Beteiligungspapieren die vorgeschriebene Stellungnahme zu einem Angebot nicht erstattet oder diese nicht veröffentlicht (Art. 132 Abs. 1);
+- b. in dieser Stellungnahme unwahre oder unvollständige Angaben macht (Art. 132 Abs. 1).
 
-b.
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
 
-als Inhaberin oder Inhaber einer qualifizierten Beteiligung an einer Zielgesellschaft den Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft nicht meldet (Art. 134).
+###### Art. 154 Ausnützen von Insiderinformationen
 
-2 Wer fahrlässig handelt, wird mit Busse bis zu 100 000 Franken bestraft.
+<sup>1</sup>
 
-Art. 152
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als Organ oder Mitglied eines Leitungs- oder Aufsichtsorgans eines Emittenten oder einer den Emittenten beherrschenden oder von ihm beherrschten Gesellschaft oder als eine Person, die aufgrund ihrer Beteiligung oder aufgrund ihrer Tätigkeit bestimmungsgemäss Zugang zu Insiderinformationen hat, sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation:
 
-Verletzung der Angebotspflicht
+- a. dazu ausnützt, Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen;
+- b. einem anderen mitteilt;
+- c. dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten abzugeben.
 
-Mit Busse bis zu 10 Millionen Franken wird bestraft, wer vorsätzlich einer rechtskräftig festgestellten Pflicht zur Unterbreitung eines Angebots (Art. 135) keine
-Folge leistet.
+<sup>2</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer durch eine Handlung nach Absatz 1 einen Vermögensvorteil von mehr als einer Million Franken erzielt.
 
-49
+<sup>3</sup> Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung, die ihm von einer Person nach Absatz 1 mitgeteilt oder abgegeben wurde oder die er sich durch ein Verbrechen oder Vergehen verschafft hat, dazu ausnützt, Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, zu erwerben oder zu veräussern oder daraus abgeleitete Derivate einzusetzen.
 
-958.1
+<sup>4</sup> Mit Busse wird bestraft, wer nicht zu den Personen nach den Absätzen 1–3 gehört und sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung dazu ausnützt, Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen.
 
-Finanzmarktinfrastrukturen
+###### Art. 155 Kursmanipulation
 
-Art. 153
+<sup>1</sup>
 
-Pflichtverletzungen durch die Zielgesellschaft
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer in der Absicht, den Kurs von Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, erheblich zu beeinflussen, um daraus für sich oder für einen anderen einen Vermögensvorteil zu erzielen:
 
-1 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
+- a. wider besseren Wissens falsche oder irreführende Informationen verbreitet;
+- b. Käufe und Verkäufe von solchen Effekten tätigt, die beidseitig direkt oder indirekt auf Rechnung derselben Person oder zu diesem Zweck verbundener Personen erfolgen.
 
-a.
+<sup>2</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer durch eine Handlung nach Absatz 1 einen Vermögensvorteil von mehr als einer Million Franken erzielt.
 
-den Inhaberinnen und Inhabern von Beteiligungspapieren die vorgeschriebene Stellungnahme zu einem Angebot nicht erstattet oder diese nicht veröffentlicht (Art. 132 Abs. 1);
+###### Art. 156 Zuständigkeit
 
-b.
+<sup>1</sup> Verfolgung und Beurteilung der Handlungen nach den Artikeln 154 und 155 unterstehen der Bundesgerichtsbarkeit. Eine Übertragung der Zuständigkeit zur Verfolgung und Beurteilung auf die kantonalen Behörden ist ausgeschlossen.
 
-in dieser Stellungnahme unwahre oder unvollständige Angaben macht
-(Art. 132 Abs. 1).
+<sup>2</sup> Verfolgung und Beurteilung der Handlungen nach Artikel 147 obliegen den Kantonen.
 
-2 Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
+## 2. Kapitel: Schlussbestimmungen
 
-Art. 154
+### 1. Abschnitt: Vollzug
 
-Ausnützen von Insiderinformationen
+###### Art. 157
 
-1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als Organ
+<sup>1</sup> Der Bundesrat vollzieht dieses Gesetz.
 
-oder Mitglied eines Leitungs- oder Aufsichtsorgans eines Emittenten oder einer den
-Emittenten beherrschenden oder von ihm beherrschten Gesellschaft oder als eine
-Person, die aufgrund ihrer Beteiligung oder aufgrund ihrer Tätigkeit bestimmungsgemäss Zugang zu Insiderinformationen hat, sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation:
-a.
+<sup>2</sup> Er erlässt die Ausführungsbestimmungen.
 
-dazu ausnützt, Effekten, die an einem Handelsplatz in der Schweiz zum
-Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete
-Derivate einzusetzen;
+### 2. Abschnitt: Änderung anderer Erlasse
 
-b.
+###### Art. 158
 
-einem anderen mitteilt;
-
-c.
-
-dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz in der Schweiz zum
-Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten
-abzugeben.
-
-2 Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer durch eine
-
-Handlung nach Absatz 1 einen Vermögensvorteil von mehr als einer Million Franken erzielt.
-3 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer sich oder
-
-einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation
-oder eine darauf beruhende Empfehlung, die ihm von einer Person nach Absatz 1
-mitgeteilt oder abgegeben wurde oder die er sich durch ein Verbrechen oder Vergehen verschafft hat, dazu ausnützt, Effekten, die an einem Handelsplatz in der
-Schweiz zum Handel zugelassen sind, zu erwerben oder zu veräussern oder daraus
-abgeleitete Derivate einzusetzen.
-4 Mit Busse wird bestraft, wer nicht zu den Personen nach den Absätzen 1–3 gehört
-
-und sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine
-Insiderinformation oder eine darauf beruhende Empfehlung dazu ausnützt, Effekten,
-die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen.
-
-50
-
-Finanzmarktinfrastrukturgesetz
-
-Art. 155
-
-958.1
-
-Kursmanipulation
-
-1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer in der
-
-Absicht, den Kurs von Effekten, die an einem Handelsplatz in der Schweiz zum
-Handel zugelassen sind, erheblich zu beeinflussen, um daraus für sich oder für einen
-anderen einen Vermögensvorteil zu erzielen:
-a.
-
-wider besseren Wissens falsche oder irreführende Informationen verbreitet;
-
-b.
-
-Käufe und Verkäufe von solchen Effekten tätigt, die beidseitig direkt oder
-indirekt auf Rechnung derselben Person oder zu diesem Zweck verbundener
-Personen erfolgen.
-
-2 Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer durch eine
-
-Handlung nach Absatz 1 einen Vermögensvorteil von mehr als einer Million Franken erzielt.
-Art. 156
-
-Zuständigkeit
-
-1 Verfolgung
-
-und Beurteilung der Handlungen nach den Artikeln 154 und 155
-unterstehen der Bundesgerichtsbarkeit. Eine Übertragung der Zuständigkeit zur
-Verfolgung und Beurteilung auf die kantonalen Behörden ist ausgeschlossen.
-
-2 Verfolgung und Beurteilung der Handlungen nach Artikel 147 obliegen den Kan-
-
-tonen.
-
-2. Kapitel: Schlussbestimmungen
-1. Abschnitt: Vollzug
-Art. 157
-1 Der Bundesrat vollzieht dieses Gesetz.
-2 Er erlässt die Ausführungsbestimmungen.
-
-2. Abschnitt: Änderung anderer Erlasse
-Art. 158
 Die Änderung anderer Erlasse wird im Anhang geregelt.
 
-3. Abschnitt: Übergangsbestimmungen
-Art. 159
+### 3. Abschnitt: Übergangsbestimmungen
 
-Finanzmarktinfrastrukturen
+###### Art. 159 Finanzmarktinfrastrukturen
 
-1 Finanzmarktinfrastrukturen,
+<sup>1</sup> Finanzmarktinfrastrukturen, welche bei Inkrafttreten dieses Gesetzes über eine Bewilligung oder Anerkennung verfügen, müssen innert eines Jahres ab Inkrafttreten dieses Gesetzes ein neues Bewilligungs- oder Anerkennungsgesuch stellen. Das Bewilligungs- oder Anerkennungsverfahren beschränkt sich auf die Prüfung der neuen Anforderungen. Bis zum Entscheid über die Bewilligung oder Anerkennung können sie ihre Tätigkeit fortführen.
 
-welche bei Inkrafttreten dieses Gesetzes über eine
-Bewilligung oder Anerkennung verfügen, müssen innert eines Jahres ab Inkrafttreten dieses Gesetzes ein neues Bewilligungs- oder Anerkennungsgesuch stellen. Das
-51
+<sup>2</sup> Finanzmarktinfrastrukturen, die neu diesem Gesetz unterstehen, melden sich innert sechs Monaten ab Inkrafttreten dieses Gesetzes bei der FINMA. Sie müssen innert eines Jahres ab Inkrafttreten dieses Gesetzes dessen Anforderungen genügen und ein Bewilligungs- oder Anerkennungsgesuch stellen. Bis zum Entscheid über die Bewilligung oder Anerkennung können sie ihre Tätigkeit fortführen.
 
-958.1
+<sup>3</sup> In besonderen Fällen kann die FINMA die Fristen nach den Absätzen 1 und 2 erstrecken.
 
-Finanzmarktinfrastrukturen
+###### Art. 160 Ausländische Teilnehmer an einem Handelsplatz
 
-Bewilligungs- oder Anerkennungsverfahren beschränkt sich auf die Prüfung der
-neuen Anforderungen. Bis zum Entscheid über die Bewilligung oder Anerkennung
-können sie ihre Tätigkeit fortführen.
-2 Finanzmarktinfrastrukturen, die neu diesem Gesetz unterstehen, melden sich innert
+Ausländische Teilnehmer an einem Handelsplatz, die bei Inkrafttreten dieses Gesetzes über eine Bewilligung der FINMA als ausländische Börsenmitglieder verfügen, bedürfen keiner neuen Bewilligung. Sie müssen die Anforderungen dieses Gesetzes innert eines Jahres ab dessen Inkrafttreten erfüllen.
 
-sechs Monaten ab Inkrafttreten dieses Gesetzes bei der FINMA. Sie müssen innert
-eines Jahres ab Inkrafttreten dieses Gesetzes dessen Anforderungen genügen und ein
-Bewilligungs- oder Anerkennungsgesuch stellen. Bis zum Entscheid über die Bewilligung oder Anerkennung können sie ihre Tätigkeit fortführen.
-3 In besonderen Fällen kann die FINMA die Fristen nach den Absätzen 1 und 2
+###### Art. 161 Interoperabilitätsvereinbarungen
 
-erstrecken.
-Art. 160
+Interoperabilitätsvereinbarungen, welche bei Inkrafttreten dieses Gesetzes bestehen, bedürfen keiner erneuten Genehmigung durch die FINMA.
 
-Ausländische Teilnehmer an einem Handelsplatz
+###### Art. 162 Derivatehandel
 
-Ausländische Teilnehmer an einem Handelsplatz, die bei Inkrafttreten dieses Gesetzes über eine Bewilligung der FINMA als ausländische Börsenmitglieder verfügen,
-bedürfen keiner neuen Bewilligung. Sie müssen die Anforderungen dieses Gesetzes
-innert eines Jahres ab dessen Inkrafttreten erfüllen.
-Art. 161
+Der Bundesrat bestimmt, welche Derivatgeschäfte, die bei Inkrafttreten dieses Gesetzes noch offen sind, den Melde- und Risikominderungspflichten unterstehen.
 
-Interoperabilitätsvereinbarungen
+###### Art. 163 Pflicht zur Unterbreitung eines Angebots
 
-Interoperabilitätsvereinbarungen, welche bei Inkrafttreten dieses Gesetzes bestehen,
-bedürfen keiner erneuten Genehmigung durch die FINMA.
-Art. 162
+<sup>1</sup> Wer am 1. Februar 1997 direkt, indirekt oder in gemeinsamer Absprache mit Dritten über Beteiligungspapiere verfügte, die ihm die Kontrolle über mehr als 33⅓ Prozent, aber weniger als 50 Prozent der Stimmrechte einer Zielgesellschaft verliehen, muss ein Angebot für alle kotierten Beteiligungspapiere der Gesellschaft unterbreiten, wenn er Beteiligungspapiere erwirbt und damit den Grenzwert von 50 Prozent der Stimmrechte überschreitet.
 
-Derivatehandel
+<sup>2</sup> Absatz 1 gilt auch für Beteiligungen, die am 1. Mai 2013 erstmals von den Bestimmungen über die öffentlichen Kaufangebote erfasst wurden.
 
-Der Bundesrat bestimmt, welche Derivatgeschäfte, die bei Inkrafttreten dieses
-Gesetzes noch offen sind, den Melde- und Risikominderungspflichten unterstehen.
-Art. 163
+### 4. Abschnitt: Referendum und Inkrafttreten
 
-Pflicht zur Unterbreitung eines Angebots
+###### Art. 164
 
-1 Wer am 1. Februar 1997 direkt, indirekt oder in gemeinsamer Absprache mit
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Dritten über Beteiligungspapiere verfügte, die ihm die Kontrolle über mehr als
-33⅓ Prozent, aber weniger als 50 Prozent der Stimmrechte einer Zielgesellschaft
-verliehen, muss ein Angebot für alle kotierten Beteiligungspapiere der Gesellschaft
-unterbreiten, wenn er Beteiligungspapiere erwirbt und damit den Grenzwert von
-50 Prozent der Stimmrechte überschreitet.
-2 Absatz 1 gilt auch für Beteiligungen, die am 1. Mai 2013 erstmals von den Best-
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten unter Vorbehalt von Absatz 3.
 
-immungen über die öffentlichen Kaufangebote erfasst wurden.
+<sup>3</sup> Die Artikel 112–115 (Pflicht, über einen Handelsplatz oder ein organisiertes Handelssystem zu handeln), setzt er erst in Kraft, wenn dies nach der internationalen Entwicklung angezeigt ist.
 
-4. Abschnitt: Referendum und Inkrafttreten
-Art. 164
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten unter Vorbehalt von Absatz 3.
-
-52
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
-3 Die Artikel 112–115 (Pflicht, über einen Handelsplatz oder ein organisiertes Han-
-
-delssystem zu handeln), setzt er erst in Kraft, wenn dies nach der internationalen
-Entwicklung angezeigt ist.
-Inkrafttreten: 1. Januar 201632
-Art. 112–115: 1. August 201733
-
-32
-33
-
-BRB vom 25. Nov. 2015
-V vom 5. Juli 2017 (AS 2017 3713).
-
-53
-
-958.1
-
-Finanzmarktinfrastrukturen
+Inkrafttreten: 1. Januar 2016[^44] <br>Art. 112–115: 1. August 2017[^45]
 
 Anhang
+
 (Art. 158)
 
-Änderung anderer Erlasse
+# Änderung anderer Erlasse
+
 Die nachstehenden Erlasse werden wie folgt geändert:
-…34
 
-34
+…[^46]
 
-54
-
-Die Änderungen können unter AS 2015 5339 konsultiert werden.
+[^1]: SR 101
+[^2]: BBl 2014 7483
+[^3]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^4]: SR 956.1
+[^5]: SR 952.0
+[^6]: SR 951.11
+[^7]: Heute: nach Art. 21 Bst. b NBG.
+[^8]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^9]: SR 954.1
+[^10]: SR 956.1
+[^11]: Ausdruck gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^12]: Fassung gemäss Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^13]: Artikel 8 Abs. 1 Bst. c und d sind nie in Kraft getreten.
+[^14]: SR 221.302
+[^15]: SR 950.1
+[^16]: Eingefügt durch Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^17]: Fassung gemäss Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^18]: SR 950.1
+[^19]: Eingefügt durch Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^20]: SR 351.1
+[^21]: SR 221.302
+[^22]: SR 956.1
+[^23]: SR 220
+[^24]: SR 956.1
+[^25]: SR 952.0
+[^26]: Fassung gemäss Anhang Ziff. 3 des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^27]: SR 952.0
+[^28]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^29]: SR 954.1
+[^30]: SR 961.01
+[^31]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^32]: SR 831.40
+[^33]: SR 220
+[^34]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^35]: SR 220
+[^36]: SR 220
+[^37]: SR 220
+[^38]: SR 221.302
+[^39]: SR 221.302
+[^40]: SR 172.021
+[^41]: SR 173.32
+[^42]: SR 956.1
+[^43]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^44]: BRB vom 25. Nov. 2015
+[^45]: V vom 5. Juli 2017 (AS 2017 3713).
+[^46]: Die Änderungen können unter AS 2015 5339 konsultiert werden.
