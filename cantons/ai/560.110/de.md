@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "560.110"
 title: "Verordnung zum Hundegesetz"
 lang: "de"
-version: "2006-09-12"
-source: "https://ai.clex.ch/api/de/texts_of_law/560.110/versions/1078/show_as_json"
+version: "2020-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/560.110/versions/2152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1282"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Hundegesetz
 
 (HuV)
 
-vom 21.11.2005 (Stand 12.09.2006)
+vom 21.11.2005 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -27,11 +27,11 @@ beschliesst:
 
 ###### Art. 1 Ansätze
 
-<sup>1</sup> Für jeden über drei Monate alten Hund ist vom Halter[^1] eine Hundesteuer von Fr. 80.--, für einen landwirtschaftlichen Hofhund Fr. 50.-- pro Jahr zu entrichten.
+<sup>1</sup> Der Hundehalter [^1] entrichtet jährlich eine Hundesteuer. Sie beträgt Fr. 50.-- für einen landwirtschaftlichen Hofhund und Fr. 80.-- für einen anderen Hund. \*
 
-<sup>2</sup> Beim Halten von mehreren Hunden im gleichen Haushalt beträgt die Hundesteuer in jedem Fall für jeden weiteren Hund Fr. 160.-- pro Jahr.
+<sup>2</sup> Werden mehrere Hunde im gleichen Haushalt gehalten, beträgt die Hundesteuer für den zweiten und jeden weiteren Hund je Fr. 160.-- pro Jahr. \*
 
-<sup>3</sup> Für gewerbsmässige Hundezuchten sowie für Tierheime im Sinne der Richtlinien des Bundesamtes für Veterinärwesen kann vom Bezirksrat eine pauschale Hundesteuer von Fr. 600.-- pro Jahr festgelegt werden.
+<sup>3</sup> Für Hundezuchten und Tierheime, die über eine Bewilligung für den gewerbsmässigen Umgang mit Tieren nach der eidgenössischen Tierschutzgesetzgebung verfügen, beträgt die Hundesteuer pauschal Fr. 600.-- pro Jahr. \*
 
 ###### Art. 2 Abgabejahr
 
@@ -41,11 +41,14 @@ beschliesst:
 
 <sup>1</sup> Keine Hundesteuer wird erhoben für:
 
-- a) Diensthunde der Armee, Polizei und Zollorgane;
-- b) Lawinen- und Blindenhunde;
+- a) \* Diensthunde, die in der Armee, bei der Polizei oder beim Grenzwachtkorps eingesetzt werden;
+- a<sup>bis</sup>) \* geprüfte Schweisshunde der Wildhut und der Jagdaufseher, die vom Kanton mit der Nachsuche auf angeschossenes oder verletztes Wild beauftragt sind;
+- b) \* Behinderten- und Blindenführhunde, für welche die Eidgenössische Invalidenversicherung Leistungen erbringt;
+- b<sup>bis</sup>) \* Gelände- und Lawinensuchhunde mit einer Einsatzverpflichtung der Alpinen Rettung Schweiz (ARS) sowie Such- und Rettungshunde mit einer Einsatzverpflichtung des Schweizerischen Vereins für Such- und Rettungshunde (REDOG);
 - c) Hunde, für welche die Hundesteuer des laufenden Abgabejahres bereits in einem anderen Bezirk bezahlt worden ist;
-- d) Hunde, die während des Abgabejahres als Ersatz für eingegangene Hunde angeschafft worden sind;
-- e) Appenzeller Sennenhunde mit anerkanntem Abstammungsausweis (Schweizerisch kynologische Gesellschaft).
+- d) \* Hunde, die während des Abgabejahres als Ersatz für verstorbene Hunde angeschafft worden sind;
+- e) \* Appenzeller Sennenhunde mit einem von der Schweizerischen Kynologischen Gesellschaft anerkannten Abstammungsausweis;
+- f) \* Hunde, die weniger als drei Monate alt sind.
 
 ###### Art. 4 Aufteilung des Steuerertrages
 
@@ -53,29 +56,49 @@ beschliesst:
 
 # II. Kennzeichnung und Registrierung
 
-###### Art. 5 Kennzeichnung
+###### Art. 5 Zuständigkeit \*
 
-<sup>1</sup> Hunde von im Kanton wohnhaften Haltern sind nach den Vorschriften der Tierseuchengesetzgebung des Bundes zu kennzeichnen. Die diesbezügliche Kontrolle obliegt dem Bezirk.
+<sup>1</sup> Zuständige Stelle für die Registrierung von Hundehaltern nach der eidgenössischen Tierseuchenverordnung ist der Bezirk. \*
 
-<sup>2</sup> Vor dem 1. Januar 2006 geborene Hunde sind bis spätestens 31. Dezember 2006 zu kennzeichnen und zu registrieren. Sie können bis zu diesem Zeitpunkt nach den bisherigen Vorschriften kontrollmässig erfasst werden.
+<sup>2</sup> … \*
 
-###### Art. 6 Registrierung
+###### Art. 6 Meldepflichten der Hundehalter \*
 
-<sup>1</sup> Die Standeskommission bestimmt eine Stelle, bei welcher die mit der Kennzeichnung erhobenen Daten zu melden und zu erfassen sind.
+<sup>1</sup> Der Hundehalter meldet dem Bezirk: \*
 
-<sup>2</sup> Registrierte Hundehalter müssen Änderungen ihres Namens oder ihrer Adresse sowie Name und Adresse eines neuen Halters ihres registrierten Hundes dieser Stelle umgehend melden.
+- a) \* das Halten eines Hundes, der mehr als drei Monate alt ist;
+- b) \* den Halterwechsel;
+- c) \* den Tod des Hundes;
+- d) \* die Namens- oder Adressänderung des Hundehalters;
+- e) \* den Beginn einer Schutzdienstausbildung des Hundes.
 
-<sup>3</sup> Dem Kantonstierarzt, der Kantonspolizei und den Bezirken wird der kostenlose Zugang zu den registrierten Daten der Hundehaltung gewährleistet.
+<sup>2</sup> … \*
 
-###### Art. 7 Abgabe des Hundeausweises
+<sup>3</sup> … \*
 
-<sup>1</sup> Die Standeskommission bestimmt eine Stelle, die für die Abgabe des Hundeausweises zuständig ist.
+###### Art. 7 Kontrollen des Bezirks \*
 
-###### Art. 8 Vorlage des Hundeausweises
+<sup>1</sup> Der Bezirk kontrolliert stichprobenweise, ob die Einträge in der Hundedatenbank, welche die Hundehalter vornehmen müssen, vollständig und richtig sind. \*
 
-<sup>1</sup> Der Hundehalter ist verpflichtet, den Organen der Seuchenpolizei, dem Kantonstierarzt, der Kantonspolizei und Funktionären der Bezirke den Hundeausweis vorzulegen.
+<sup>2</sup> Er ändert fehlerhafte und ergänzt fehlende Einträge. \*
+
+###### Art. 8 Meldungen an das Veterinäramt \*
+
+<sup>1</sup> Der Bezirk meldet dem Veterinäramt: \*
+
+- a) \* Hundehalter, die ihrer Pflicht zu Einträgen oder Änderungen in der Hundedatenbank nach einer Mahnung durch den Bezirk nicht nachkommen;
+- b) \* Hunde, die nicht gekennzeichnet sind;
+- c) \* Hunde, die coupierte Ohren oder Ruten oder von Geburt an verkürzte Ruten haben, ohne dass ein Eintrag in der Hundedatenbank besteht.
 
 # III. Übrige Bestimmungen
+
+###### Art. 8a \* Meldung von Vorfällen
+
+<sup>1</sup> Vorfälle, bei denen ein Hund Menschen oder Tieren erhebliche Verletzungen, insbesondere offene Wunden, zufügt, oder bei denen er ein übermässiges Aggressionsverhalten zeigt, sind dem Bezirk zu melden.
+
+<sup>2</sup> Meldepflichtig sind neben dem nach der eidgenössischen Tierschutzgesetzgebung meldepflichtigen Personenkreis die Kantonspolizei und die Staatsanwaltschaft.
+
+<sup>3</sup> Der Bezirk leitet die Meldungen an das Veterinäramt weiter und orientiert es über seine Massnahmen bei solchen Vorfällen.
 
 ###### Art. 9 Vorschriften der Alp- sowie Jagdgesetzgebung
 
@@ -105,12 +128,74 @@ cGS -
 | 12.09.2006 | 12.09.2006 | Art. 11 | aufgehoben | - |
 | 12.09.2006 | 12.09.2006 | Art. 12 | aufgehoben | - |
 | 12.09.2006 | 12.09.2006 | Art. 13 | geändert | - |
+| 02.12.2019 | 01.01.2020 | Art. 1 Abs. 1 | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 1 Abs. 2 | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 1 Abs. 3 | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 3 Abs. 1, a) | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 3 Abs. 1, a<sup>bis</sup>) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 3 Abs. 1, b) | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 3 Abs. 1, b<sup>bis</sup>) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 3 Abs. 1, d) | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 3 Abs. 1, e) | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 3 Abs. 1, f) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 5 | Titel geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 5 Abs. 1 | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 5 Abs. 2 | aufgehoben | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 | Titel geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 Abs. 1 | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 Abs. 1, a) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 Abs. 1, b) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 Abs. 1, c) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 Abs. 1, d) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 Abs. 1, e) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 Abs. 2 | aufgehoben | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 6 Abs. 3 | aufgehoben | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 7 | Titel geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 7 Abs. 1 | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 7 Abs. 2 | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 8 | Titel geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 8 Abs. 1 | geändert | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 8 Abs. 1, a) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 8 Abs. 1, b) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 8 Abs. 1, c) | eingefügt | 2019-46 |
+| 02.12.2019 | 01.01.2020 | Art. 8a | eingefügt | 2019-46 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.2005 | 01.01.2006 | Erstfassung | - |
+| Art. 1 Abs. 1 | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 1 Abs. 2 | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 1 Abs. 3 | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 3 Abs. 1, a) | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 3 Abs. 1, a<sup>bis</sup>) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 3 Abs. 1, b) | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 3 Abs. 1, b<sup>bis</sup>) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 3 Abs. 1, d) | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 3 Abs. 1, e) | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 3 Abs. 1, f) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 5 | 02.12.2019 | 01.01.2020 | Titel geändert | 2019-46 |
+| Art. 5 Abs. 1 | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 5 Abs. 2 | 02.12.2019 | 01.01.2020 | aufgehoben | 2019-46 |
+| Art. 6 | 02.12.2019 | 01.01.2020 | Titel geändert | 2019-46 |
+| Art. 6 Abs. 1 | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 6 Abs. 1, a) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 6 Abs. 1, b) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 6 Abs. 1, c) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 6 Abs. 1, d) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 6 Abs. 1, e) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 6 Abs. 2 | 02.12.2019 | 01.01.2020 | aufgehoben | 2019-46 |
+| Art. 6 Abs. 3 | 02.12.2019 | 01.01.2020 | aufgehoben | 2019-46 |
+| Art. 7 | 02.12.2019 | 01.01.2020 | Titel geändert | 2019-46 |
+| Art. 7 Abs. 1 | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 7 Abs. 2 | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 8 | 02.12.2019 | 01.01.2020 | Titel geändert | 2019-46 |
+| Art. 8 Abs. 1 | 02.12.2019 | 01.01.2020 | geändert | 2019-46 |
+| Art. 8 Abs. 1, a) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 8 Abs. 1, b) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 8 Abs. 1, c) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 8a | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
 | Art. 11 | 12.09.2006 | 12.09.2006 | aufgehoben | - |
 | Art. 12 | 12.09.2006 | 12.09.2006 | aufgehoben | - |
 | Art. 13 | 12.09.2006 | 12.09.2006 | geändert | - |
