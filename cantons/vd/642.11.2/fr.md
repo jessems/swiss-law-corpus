@@ -3,245 +3,134 @@ jurisdiction: "VD"
 number: "642.11.2"
 title: "RÈGLEMENT sur la déduction des frais relatifs aux immeubles privés"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/116075/fr"
+version: "2020-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/642.11.2?id=2b6dad22-dd98-4f32-a03f-552acd08bfd6"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21209"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2019 jusqu'au 31.12.2019 (Actuelle)
-Document généré le : 19.12.2019
-
 RÈGLEMENT
-642.11.2
+
 sur la déduction des frais relatifs aux immeubles privés
+
 (RDFIP)
-du 8 janvier 2001
+
+du 4 décembre 2019
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 36, alinéa 1, lettre b et 36, alinéa 3 de la loi du 4 juillet 2000 sur les impôts directs
-cantonaux (LI) [A]
-vu le préavis du Département des finances
+
+vu l'article 36, alinéa 1, lettre b et 36, alinéa 3 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^1]
+
+vu le préavis du Département des finances et des relations extérieures
 
 arrête
-[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-Chapitre I
+###### Art. 1 Objet du règlement
 
-Objet du règlement
+<sup>1</sup> Le présent règlement arrête les dispositions d'application relatives à la déduction :
 
-Art. 1
-1 Le présent règlement arrête les dispositions d'application relatives à la déduction :
+- a. des frais d'entretien d'immeubles privés ;
+- b. des investissements destinés à économiser l'énergie et à ménager l'environnement ;
+- c. des frais de démolition en vue d'une construction de remplacement.
 
-a.
+###### Art. 2 Frais d'entretien
 
-des frais d'entretien d'immeubles privés;
+<sup>1</sup> Le contribuable qui possède des immeubles privés peut déduire les frais nécessaires à leur entretien, les primes d'assurances relatives à ces immeubles et les frais d'administration par des tiers (art. 36, al. 1, let. b de la loi du 4 juillet 2000 sur les impôts directs cantonaux, LI)[^1].
 
-b.
+<sup>2</sup> Constituent également des immeubles les parts de copropriété d'un immeuble (art. 655, al. 2, ch. 4 CC[^2]).
 
-des investissements destinés à économiser l'énergie et à ménager l'environnement.
+###### Art. 3 Investissements destinés à économiser l'énergie et à ménager l'environnement
 
-Chapitre II
-Art. 2
+<sup>1</sup> Sont réputés investissements destinés à économiser l'énergie et à ménager l'environnement les frais encourus en vue de rationaliser la consommation d'énergie ou de recourir aux énergies renouvelables. Ces investissements concernent le remplacement d'éléments de construction ou d'installations vétustes et l'adjonction d'éléments de construction ou d'installations dans des bâtiments existants.
 
-Frais effectifs ou forfaitaires d'entretien d'immeubles
-privés
+<sup>2</sup> Si les mesures sont subventionnées par la collectivité publique, le contribuable ne peut déduire que les frais qu'il assume lui-même.
 
-Frais effectifs
+###### Art. 4 Mesures
 
-1 Le contribuable qui possède des immeubles privés peut déduire les frais nécessaires à leur entretien,
+<sup>1</sup> Sont en particulier considérés comme mesures en faveur de l'utilisation rationnelle de l'énergie et du recours aux énergies renouvelables :
 
-les primes d'assurances relatives à ces immeubles et les frais d'administration par des tiers (art. 36, al.
-1, let. b de la loi du 4 juillet 2000 sur les impôts directs cantonaux, LI) [A] .
-2 Constituent également des immeubles les parts de copropriété d'un immeuble (art. 655, al. 2, ch. 4
+- a. les mesures tendant à réduire les déperditions énergétiques de l'enveloppe du bâtiment, par exemple :
+  - 1. isolation thermique des sols, murs, toits et plafonds jouxtant l'extérieur, des locaux non chauffés ou le terrain,
+  - 2. remplacement des fenêtres par des modèles améliorés sur le plan énergétique,
+  - 3. pose de colmatages,
+  - 4. installation de sas non chauffés,
+  - 5. renouvellement de jalousies ou de volets à rouleau ;
+- b. les mesures en faveur de l'utilisation rationnelle de l'énergie dans les installations du bâtiment, par exemple :
+  - 1. renouvellement du générateur de chaleur, à l'exception de son renouvellement par des chauffages électriques fixes à résistances,
+  - 2. remplacement des chauffe-eau (à l'exception du remplacement des chauffe-eau à circulation par des chauffe-eau centraux),
+  - 3. raccordement à un réseau de chauffage à distance,
+  - 4. pose de pompes à chaleur, d'installations à couplage chaleur-force et d'équipements alimentés aux énergies renouvelables,
+  - 5. pose et renouvellement d'installations servant avant tout à l'utilisation rationnelle de l'énergie, notamment :
 
-CC) [B] .
+| - | dispositifs de réglage, vannes thermostatiques de radiateurs, pompes de recirculation, ventilateurs, |
+|---|---|
+| - | isolation thermique des conduites, de la robinetterie ou de la chaudière, |
+| - | dispositifs de mesure servant à l'enregistrement de la consommation et l'optimisation du fonctionnement, |
+| - | appareils liés au décompte individuel des frais de chauffage et d'eau chaude, |
 
-[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+  - 6. assainissement de cheminée lié au renouvellement d'un générateur de chaleur,
+  - 7. mesures de récupération de la chaleur, par exemple dans des installations de ventilation et de climatisation ;
+- c. les analyses énergétiques et les plans-directeurs de l'énergie ;
+- d. le renouvellement d'appareils ménagers gros consommateurs d'énergie, tels que cuisinières, fours, réfrigérateurs, congélateurs, lave-vaisselle, lave-linge, équipements d'éclairage, etc., qui font partie de la valeur de l'immeuble.
 
-[B] Code civil suisse du 10.12.1907 (RS 210)
+<sup>2</sup> Le taux de déduction pour les mesures en faveur de l'utilisation rationnelle de l'énergie et du recours aux énergies renouvelables se monte à 100 %.
 
-1
+###### Art. 5 Frais de démolition en vue d'une construction de remplacement
 
-Art. 3
+<sup>1</sup> Sont réputés frais de démolition déductibles engagés en vue d'une construction de remplacement les frais de démontage d'installations, les frais de démolition proprement dits du bâtiment existant, ainsi que les frais d'enlèvement et d'élimination des déchets de chantier.
 
-Déduction forfaitaire 1, 2
+<sup>2</sup> Ne sont notamment pas déductibles les frais d'assainissement des sites contaminés et les frais liés aux déplacements de terrain, aux défrichements, aux travaux de terrassement et aux travaux d'excavation en vue d'une construction de remplacement.
 
-1 Au lieu du montant effectif des frais et primes ainsi que des investissements destinés à économiser
+<sup>3</sup> Le contribuable doit mentionner les frais déductibles, ventilés en frais de démontage, frais de démolition proprement dits, frais d'enlèvement et frais d'élimination, dans un décompte séparé adressé à l'autorité fiscale compétente.
 
-l'énergie et à ménager l'environnement (art. 6 à 9 du présent règlement), qui sont assimilés aux frais
-d'entretien, le contribuable peut faire valoir une déduction forfaitaire (art. 36, al. 3 LI) [A] .
+<sup>4</sup> Les frais de démolition ne sont déductibles que si la construction de remplacement est exécutée par le même contribuable.
 
-2 Pour les immeubles affectés au logement du contribuable, la déduction forfaitaire est fixée au 20% de
+###### Art. 6 Construction de remplacement
 
-la valeur locative.
+<sup>1</sup> Est réputée construction de remplacement une construction qui, à l'issue de la démolition d'un bâtiment d'habitation ou d'un bâtiment à affectation mixte, est érigée dans un délai approprié sur le même terrain et présente une affectation similaire.
 
-3 Pour les autres immeubles de la fortune privée, la déduction forfaitaire est de 10% du rendement brut
+###### Art. 7 Frais pouvant être reportés sur les deux périodes fiscales suivantes
 
-des loyers.
+<sup>1</sup> Si les coûts d'investissement destinés à économiser l'énergie et à ménager l'environnement ou les frais de démolition en vue d'une construction de remplacement ne peuvent pas être entièrement pris en considération du point de vue fiscal durant l'année au cours de laquelle ils ont été engagés, le solde peut être reporté sur la période fiscale suivante.
 
-4 Si l'âge du bâtiment est supérieur à 20 ans au début de la période fiscale, les déductions prévues aux
+<sup>2</sup> Si les frais reportés ne peuvent pas non plus être entièrement pris en considération du point de vue fiscal pendant cette période fiscale, le solde peut être reporté sur la période fiscale suivante.
 
-alinéas 2 et 3 sont respectivement de 30% et de 20%.
+<sup>3</sup> Les dépenses peuvent être reportées si le revenu net est négatif.
 
-5 La déduction forfaitaire est exclue lorsque le rendement brut des loyers dépasse 150'000 francs.
+<sup>4</sup> Si des frais sont reportés sur une période fiscale suivante, il n'est pas possible de faire valoir une déduction forfaitaire pendant cette période fiscale.
 
-[A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+<sup>5</sup> En cas de déménagement en Suisse ou de transfert de la propriété de l'immeuble après exécution de la construction de remplacement, le contribuable conserve le droit de déduire le solde des frais pouvant être reportés. Cela s'applique aussi en cas de départ à l'étranger si l'immeuble reste la propriété du contribuable.
 
-Art. 4
+###### Art. 8 Déduction forfaitaire
 
-Liberté de choisir du contribuable
+<sup>1</sup> Le contribuable peut faire valoir une déduction forfaitaire au lieu des frais effectifs:
 
-1 Le contribuable peut choisir, lors de chaque période fiscale et pour chaque immeuble, entre la
+- a. d'entretien ;
+- b. de remise en état d'immeubles acquis récemment ;
+- c. d'administration par des tiers ;
+- d. d'investissements destinés à économiser l'énergie et à ménager l'environnement;
+- e. de démolition en vue d'une construction de remplacement ;
+- f. de primes d'assurances.
 
-déduction des frais effectifs et la déduction forfaitaire.
+<sup>2</sup> Pour les immeubles affectés au logement du contribuable, la déduction forfaitaire est fixée au 20 % de la valeur locative.
 
-Art. 5
+<sup>3</sup> Pour les autres immeubles de la fortune privée, la déduction forfaitaire est de 10 % du rendement brut des loyers.
 
-Exceptions
+<sup>4</sup> Si l'âge du bâtiment est supérieur à 20 ans au début de la période fiscale, les déductions prévues aux alinéas 2 et 3 sont respectivement de 30 % et de 20 %.
 
-1 La déduction forfaitaire n'entre pas en ligne de compte pour des immeubles utilisés par des tiers
+<sup>5</sup> La déduction forfaitaire est exclue lorsque le rendement brut des loyers dépasse 150'000 francs.
 
-principalement à des fins commerciales.
+<sup>6</sup> Une déduction forfaitaire est exclue si l'immeuble est utilisé par des tiers principalement à des fins commerciales.
 
-Chapitre III
-Art. 6
+<sup>7</sup> Le contribuable peut choisir, lors de chaque période fiscale et pour chaque immeuble, entre la déduction des frais effectifs et la déduction forfaitaire.
 
-Investissements destinés à économiser l'énergie et à
-ménager l'environnement
+###### Art. 9 Abrogation d'un autre acte
 
-Définition
+<sup>1</sup> Le règlement du 8 janvier 2001 sur les frais relatifs aux immeubles privés est abrogé.
 
-1 Sont réputés investissements destinés à économiser l'énergie et à ménager l'environnement les frais
+###### Art. 10 Entrée en vigueur
 
-encourus en vue de rationaliser la consommation d'énergie ou de recourir aux énergies renouvelables.
-Ces investissements concernent le remplacement d'éléments de construction ou d'installations
-vétustes et l'adjonction d'éléments de construction ou d'installations dans des bâtiments existants.
+<sup>1</sup> Le Département des finances et des relations extérieures est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2020.
 
-Art. 7
-
-Exception
-
-1 Si les mesures mentionnées à l'article 6 sont subventionnées par la collectivité publique, le
-
-contribuable ne peut faire valoir la déduction que sur les frais qu'il doit lui-même supporter.
-
-Art. 8
-
-Mesures
-
-1 Sont en particulier considérés comme mesures en faveur de l'utilisation rationnelle de l'énergie et du
-
-recours aux énergies renouvelables :
-1
-2
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 31.12.2018
-Modifié par le règlement du 16.01.2019 entré en vigueur le 01.01.2019
-
-2
-
-a.
-
-b.
-
-les mesures tendant à réduire les déperditions énergétiques de l'enveloppe du bâtiment, par exemple
-:
-1.
-
-isolation thermique des sols, murs, toits et plafonds jouxtant l'extérieur, des locaux non
-chauffés ou le terrain,
-
-2.
-
-remplacement des fenêtres par des modèles améliorés sur le plan énergétique,
-
-3.
-
-pose de colmatages,
-
-4.
-
-installation de sas non chauffés,
-
-5.
-
-renouvellement de jalousies ou de volets à rouleau;
-
-les mesures en faveur de l'utilisation rationnelle de l'énergie dans les installations du bâtiment, par
-exemple :
-1.
-
-renouvellement du générateur de chaleur, à l'exception de son renouvellement par des
-chauffages électriques fixes à résistances,
-
-2.
-
-remplacement des chauffe-eau (à l'exception du remplacement des chauffe-eau à circulation
-par des chauffe-eau centraux),
-
-3.
-
-raccordement à un réseau de chauffage à distance,
-
-4.
-
-pose de pompes à chaleur, d'installations à couplage chaleur-force et d'équipements alimentés
-aux énergies renouvelables,
-
-5.
-
-pose et renouvellement d'installations servant avant tout à l'utilisation rationnelle de l'énergie,
-notamment :
--
-
-dispositifs de réglage, vannes thermostatiques de radiateurs, pompes de recirculation,
-ventilateurs,
-
--
-
-isolation thermique des conduites, de la robinetterie ou de la chaudière,
-
--
-
-dispositifs de mesure servant à l'enregistrement de la consommation et l'optimisation du
-fonctionnement,
-
--
-
-appareils liés au décompte individuel des frais de chauffage et d'eau chaude,
-
-6.
-
-assainissement de cheminée lié au renouvellement d'un générateur de chaleur,
-
-7.
-
-mesures de récupération de la chaleur, par exemple dans des installations de ventilation et de
-climatisation;
-
-c.
-
-les analyses énergétiques et les plans-directeurs de l'énergie;
-
-d.
-
-le renouvellement d'appareils ménagers gros consom-mateurs d'énergie, tels que cuisinières, fours,
-réfrigérateurs, congélateurs, lave-vaisselle, lave-linge, équipements d'éclairage, etc., qui font partie de
-la valeur de l'immeuble.
-
-3
-
-Art. 9
-
-Taux de déduction
-
-1 Le taux de déduction pour les mesures en faveur de l'utilisation rationnelle de l'énergie et du recours
-
-aux énergies renouvelables se monte à 100%.
-
-Art. 10
-1 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le
-
-1er janvier 2001.
-
-4
+[^1]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^2]: Code civil suisse du 10 décembre 1907, RS 210
