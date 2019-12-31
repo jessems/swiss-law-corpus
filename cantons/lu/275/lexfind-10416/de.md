@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/55349/de"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/55352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 275
 Verordnung
 über die Staatsanwaltschaft
-vom 14. Dezember 2010 (Stand 1. August 2016)
+vom 14. Dezember 2010 (Stand 1. Januar 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4
@@ -399,7 +399,7 @@ die Tätigkeit der Staatsanwaltschaft.
 Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien
 durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im
 polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt
-Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 15.
+Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 200715.
 
 14
 
@@ -468,11 +468,10 @@ Nr. 275
 9
 
 Abteilung 3 (Sitz Sursee)
-Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil,
-Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil,
-Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil,
-Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon,
-Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
+Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden,
+Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch,
+Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach,
+Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell. *
 1
 
 10
@@ -501,6 +500,7 @@ Ingress
 § 14 Abs. 1, b.
 § 14 Abs. 1, d.
 § 14 Abs. 3
+§ A1-3 Abs. 1
 
 Beschlussdatum
 14.12.2010
@@ -523,6 +523,7 @@ Beschlussdatum
 03.12.2013
 27.11.2012
 21.01.2011
+20.08.2019
 
 Inkrafttreten
 01.01.2011
@@ -545,6 +546,7 @@ Inkrafttreten
 01.01.2014
 01.01.2013
 01.02.2011
+01.01.2020
 
 Änderung
 Erstfassung
@@ -567,6 +569,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2010 350
@@ -589,6 +592,7 @@ G 2016 83
 G 2013 624
 G 2012 319
 G 2011 47
+G 2019-036
 
 Nr. 275
 
@@ -616,6 +620,7 @@ Beschlussdatum
 13.10.2015
 13.10.2015
 24.05.2016
+20.08.2019
 
 Inkrafttreten
 01.01.2011
@@ -638,6 +643,7 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.08.2016
+01.01.2020
 
 Element
 Erlass
@@ -660,6 +666,7 @@ Ingress
 § 5 Abs. 4
 § 5 Abs. 5
 § 14 Abs. 1, a.
+§ A1-3 Abs. 1
 
 Änderung
 Erstfassung
@@ -681,6 +688,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -704,3 +712,4 @@ G 2015 248
 G 2015 248
 G 2015 248
 G 2016 83
+G 2019-036
