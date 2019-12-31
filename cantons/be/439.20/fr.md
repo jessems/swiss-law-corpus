@@ -1,110 +1,58 @@
 ---
 jurisdiction: "BE"
 number: "439.20"
-title: "Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997"
+title: "Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/180798/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/253583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32098"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Arrêté du Conseil-exécutif concernant l'adhésion à l'accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires
 
-439.20
+du 11.12.2019 (état au 01.01.2020)
 
-Arrêté du Grand Conseil
-concernant l'adhésion du canton de Berne à l'Accord intercantonal
-universitaire du 20 février 1997
-du 17.06.1997 (état au 01.01.1998)
+Le Conseil-exécutif du canton de Berne,
 
-Le Grand Conseil du canton de Berne,
-vu l'article 62, 1er alinéa, lettre b et l'article 74, 2e alinéa, lettre 1 de la
-Constitution du canton de Berne du 6 juin 1993 1),
-sur proposition du Conseil-exécutif,
+vu l'article 64, alinéa 1 de la loi du 5 septembre 1996 sur l'Université (LUni)[^1],
+
+sur proposition de la Direction de l'instruction publique,
+
 arrête:
-Art. 1
-1
-Le canton de Berne adhère à l'Accord intercantonal universitaire du 20 février
-1997, qui est publié sous le numéro RSB 439.20-1.
-Art. 2
-1
-La Direction de l'instruction publique est habilitée à notifier cette adhésion au
-Secrétariat général de la Conférence suisse des directeurs cantonaux de
-l'instruction publique.
-Art. 3
-1
-Les obligations financières et les revenus découlant dudit accord sont inscrits
-dans le budget et dans le Compte d'Etat.
-Art. 4
-1
-Le Conseil-exécutif est habilité à résilier l'accord conformément à l'article 24
-si l'adaptation des montants et/ou des déductions induit un alourdissement
-considérable des charges du canton.
-Art. 5
-1
-Le présent arrêté est soumis à la votation facultative. Il doit être inséré dans
-le Recueil officiel des lois bernoises.
 
-1)
+###### Art. 1 Adhésion
 
-RSB 101.1
-* Tableaux des modifications à la fin du document
-97-138
+<sup>1</sup> Le canton de Berne adhère à l'accord intercantonal du 27 juin 2019 sur les contributions aux coûts de formation des hautes écoles universitaires (accord intercantonal universitaire, AIU), qui est publié sous le numéro ROB 20-007 .
 
-439.20
-Berne, 17 juin 1997
+###### Art. 2 Représentation du canton
 
-2
-Au nom du Grand Conseil,
-le président: Seiler
-le vice-chancelier: Krähenbühl
+<sup>1</sup> Le canton de Berne est représenté à la Conférence des cantons signataires par le directeur ou la directrice de l'instruction publique et de la culture.
 
-3
+###### Art. 3 Abrogation
 
-439.20
+<sup>1</sup> L'arrêté du Grand Conseil concernant l'adhésion du canton de Berne à l'Accord intercantonal universitaire du 20 février 1997[^2] est abrogé et retiré du Recueil systématique des lois bernoises.
+
+<sup>2</sup> A la date d'entrée en vigueur de l'accord intercantonal du 27 juin 2019 sur les contributions aux coûts de formation des hautes écoles universitaires (accord intercantonal universitaire, AIU), l'accord intercantonal universitaire du 20 février 1997[^3] sera retiré du Recueil systématique des lois bernoises.
+
+###### Art. 4 Entrée en vigueur
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2020.
+
+Berne, le 11 décembre 2019 Au nom du Conseil-exécutif, le président: Ammann le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-17.06.1997
 
-Entrée en
-vigueur
-01.01.1998
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-97-138
-
-439.20
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 11.12.2019 | 01.01.2020 | Texte législatif | première version | 20-006 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 11.12.2019 | 01.01.2020 | première version | 20-006 |
 
-Texte législatif
-
-17.06.1997
-
-Entrée en
-vigueur
-01.01.1998
-
-Modification
-
-Référence ROB
-
-première version
-
-97-138
+[^1]: RSB 436.11
+[^2]: RSB 439.20
+[^3]: RSB 439.20-1
