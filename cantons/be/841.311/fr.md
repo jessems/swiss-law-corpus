@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/103643/fr"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/103647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2019)
+du 16.09.2009 (état au 01.01.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -29,7 +29,7 @@ Art. 1
 Définition du foyer
 1
 Sont considérées comme des foyers les institutions qui disposent d’une autorisation cantonale d’exploiter en vertu de l’ordonnance du 18 septembre 1996
-sur les foyers et les ménages privés prenant en charge des personnes tributaires de soins (ordonnance sur les foyers, OFoy) 3) ou de l’ordonnance du 4
+sur les foyers et les ménages privés prenant en charge des personnes tributaires de soins (ordonnance sur les foyers, OFoy)3) ou de l’ordonnance du 4
 juillet 1979 réglant le placement d’enfants4).
 2
 
@@ -109,13 +109,13 @@ place de la liste des hôpitaux et établissements médico-sociaux du canton de
 Berne (art. 2, al. 1, lit. a), les montants journaliers maximaux reconnus au titre
 de dépenses sont les suivants: *
 a * Degré de soins 0:
-CHF 162.60
+CHF 164.00
 b * Degré de soins 1:
-CHF 164.50
+CHF 165.40
 c * Degré de soins 2:
-CHF 177.30
+CHF 177.80
 d * Degrés de soins 3 à 12:
-CHF 184.20
+CHF 187.00
 2
 Les soins requis sont attribués au moyen du système d’évaluation BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem [Système de classification
 en degrés de soins et de décompte des prestations concernant les résidants])
@@ -376,7 +376,7 @@ quelle mesure les conditions prévues à l’alinéa 1, lettre d sont remplies. 
 5
 
 Lorsque l’attestation du besoin est démontrée par un rapport médical succinct
-de dix lignes au plus, au sens de l’alinéa 2, lettre b, les frais pour les prestations au sens de l’alinéa 1 sont remboursés à un tarif horaire de 46 francs au
+de dix lignes au plus, au sens de l’alinéa 2, lettre b, les frais pour les presta tions au sens de l’alinéa 1 sont remboursés à un tarif horaire de 46 francs au
 maximum, avec un forfait de déplacement journalier de 5 francs. *
 6
 
@@ -560,7 +560,7 @@ les transports vers le centre de soins médicaux le plus proche,
 les transports vers des structures de jour (art. 19).
 2
 Les frais d’utilisation d’un moyen de transport public en deuxième classe sont
-remboursés pour les transports au sens de l’alinéa 1, lettres c et d. Si la maladie ou le handicap de la personne assurée l’oblige à recourir à un autre moyen
+remboursés pour les transports au sens de l’alinéa 1, lettres c et d. Si la mala die ou le handicap de la personne assurée l’oblige à recourir à un autre moyen
 de transport, les frais occasionnés sont remboursés.
 Art. 23
 
@@ -639,7 +639,7 @@ Art. 28
 Les dispositions de l’ordonnance concernant la remise de moyens auxiliaires
 par l’assurance-invalidité s’appliquent par analogie au remboursement des frais
 de réparation, d’adaptation et de renouvellement ainsi qu’à celui des dépenses
-résultant d’un entraînement particulier à l’emploi de moyens auxiliaires ou d’ap pareils de soins.
+résultant d’un entraînement particulier à l’emploi de moyens auxiliaires ou d’appareils de soins.
 Art. 29
 Participation aux coûts au sens de l’article 64 LAMal
 1
@@ -794,9 +794,9 @@ Les actes législatifs suivants sont modifiés:
 2.
 
 Ordonnance du 10 septembre 1980 sur l’aide au recouvrement et les
-avances de contributions d’entretien pour enfants: 2)
+avances de contributions d’entretien pour enfants:2)
 Ordonnance du 18 décembre 2002 concernant le système d’information
-sur les données relatives aux immeubles (Ordonnance GRUDIS): 3)
+sur les données relatives aux immeubles (Ordonnance GRUDIS):3)
 
 Art. 36
 Entrée en vigueur
@@ -1107,6 +1107,10 @@ Décision
 14.11.2018
 14.11.2018
 14.11.2018
+30.10.2019
+30.10.2019
+30.10.2019
+30.10.2019
 
 841.311
 Entrée en vigueur
@@ -1148,6 +1152,10 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -1189,6 +1197,10 @@ Art. 15 al. 2
 Art. 15 al. 2, a
 Art. 15 al. 2, b
 Art. 15 al. 3
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 1, c
@@ -1232,6 +1244,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 
 15-78
 16-064
@@ -1271,6 +1287,10 @@ modifié
 18-084
 18-084
 18-084
+19-064
+19-064
+19-064
+19-064
 
 841.311
 
@@ -1293,6 +1313,8 @@ Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
@@ -1301,6 +1323,8 @@ Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
@@ -1318,10 +1342,6 @@ Art. 4 al. 1
 Art. 5
 Art. 5
 Art. 6 al. 1
-Art. 10 al. 1
-Art. 10 al. 2
-Art. 14
-Art. 14 al. 3
 
 16.09.2009
 26.10.2011
@@ -1335,18 +1355,22 @@ Art. 14 al. 3
 19.10.2016
 13.12.2017
 14.11.2018
+30.10.2019
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
+30.10.2019
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
+30.10.2019
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
+30.10.2019
 17.09.2014
 08.11.2017
 08.11.2017
@@ -1360,10 +1384,6 @@ Art. 14 al. 3
 11.08.2010
 26.10.2011
 08.11.2017
-08.11.2017
-08.11.2017
-04.12.2013
-04.12.2013
 
 Entrée en vigueur
 01.01.2010
@@ -1378,18 +1398,22 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2020
 01.01.2015
 01.01.2018
 01.01.2018
@@ -1403,16 +1427,16 @@ Entrée en vigueur
 01.01.2011
 01.01.2012
 01.01.2018
-01.01.2018
-01.01.2018
-01.01.2014
-01.01.2014
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1449,10 +1473,6 @@ modifié
 modifié
 titre modifié
 modifié
-modifié
-modifié
-titre modifié
-modifié
 
 09-108
 11-127
@@ -1466,18 +1486,22 @@ modifié
 16-064
 17-067
 18-084
+19-064
 15-78
 16-064
 17-067
 18-084
+19-064
 15-78
 16-064
 17-067
 18-084
+19-064
 15-78
 16-064
 17-067
 18-084
+19-064
 14-84
 17-055
 17-055
@@ -1491,10 +1515,6 @@ modifié
 10-63
 11-127
 17-055
-17-055
-17-055
-14-9
-14-9
 
 21
 
@@ -1504,6 +1524,10 @@ Elément
 
 Décision
 
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 14
+Art. 14 al. 3
 Art. 15 al. 2
 Art. 15 al. 2, a
 Art. 15 al. 2, b
@@ -1543,6 +1567,10 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+08.11.2017
+08.11.2017
+04.12.2013
+04.12.2013
 13.12.2017
 13.12.2017
 13.12.2017
@@ -1583,6 +1611,10 @@ Annexe 1
 17.09.2014
 
 Entrée en vigueur
+01.01.2018
+01.01.2018
+01.01.2014
+01.01.2014
 01.04.2018
 01.04.2018
 01.04.2018
@@ -1627,6 +1659,10 @@ Modification
 Référence ROB
 
 modifié
+modifié
+titre modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -1665,6 +1701,10 @@ introduit
 introduit
 Contenu modifié
 
+17-055
+17-055
+14-9
+14-9
 17-071
 17-071
 17-071
