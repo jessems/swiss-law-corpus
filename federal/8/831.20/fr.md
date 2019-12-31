@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI)"
 short: "LAI"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20190101-fr-pdf-a.pdf"
+version: "2020-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20200101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
