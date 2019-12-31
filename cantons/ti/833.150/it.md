@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "833.150"
 title: "Regolamento sull’organizzazione dei preparativi, dell’allarme e dell’intervento in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato"
 lang: "it"
-version: "2019-10-04"
-source: "https://www.lexfind.ch/tolv/115494/it"
+version: "2020-01-01"
+source: "https://www.lexfind.ch/tolv/115497/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21153"
 format: "pdf"
 ---
@@ -118,8 +118,8 @@ a) Personale
 1Le prestazioni dei Corpi pompieri sono indennizzate conformemente al Decreto esecutivo
 Art. 12
 che stabilisce le indennità per gli interventi dei Corpi pompieri.
-2Le prestazioni dei funzionari del Dipartimento sono fatturate conformemente al Decreto esecutivo
-concernente le tasse ed il recupero spese in materia di protezione delle acque.
+2Le tasse e le spese computabili sono fissate nel tariffario per le prestazioni in materia ambientale
+emanato dalla Divisione ambiente del Dipartimento del territorio.3
 3Le prestazioni di consulenti esterni e di altri enti o ditte chiamati ad intervenire sono indennizzate
 secondo le tariffe a regia di categoria.
 4Le prestazioni della polizia sono fatturate in base al tariffario del Decreto esecutivo concernente le
@@ -135,14 +135,16 @@ c. veicolo di soccorso chimico, da fr. 500.- a fr. 1’000.- per un intervento d
 mezza a dipendenza del materiale impiegato. In seguito per ogni ulteriore ora d’impiego o
 frazione da fr. 300.- a fr. 600.- a dipendenza del materiale impiegato.
 2Per la posa di barriere galleggianti è dovuta la seguente tariffa:
-a. fino a ml 50, fr. 390.-;
 2
+3
 
 2
 
-Cpv. modficato dal R 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
+Cpv. modificato dal R 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
+Cpv. modificato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 451.
 
 833.150
+a. fino a ml 50, fr. 390.-;
 b. per ogni ulteriore 50 ml o frazione, fr. 130.-.
 3Per l’impiego del materiale assorbente è dovuto un importo da fr. 35.- a fr. 100.- il sacco, a
 dipendenza del tipo di materiale utilizzato.
@@ -151,20 +153,21 @@ al prezzo d’acquisto.
 5Le spese di eliminazione del materiale asportato quale misura di risanamento sono conteggiate in
 base alle tariffe vigenti.
 c) Tassa di cancelleria
-Art. 143 Per ogni intervento è prelevata una tassa da franchi 100.-- a franchi 500.--.
+Art. 144 Per ogni intervento è prelevata una tassa da franchi 100.-- a franchi 500.--.
 Disposizione finale
 1È abrogato il Decreto esecutivo per l’organizzazione dell’allarme e dell’intervento in caso
 Art. 15
 di inquinamento con idrocarburi e altri materiali nocivi per le acque e per il conteggio delle spese degli
 interventi dello Stato del 20 marzo 1984.
 2Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
-Cantone Ticino dopo l’approvazione federale4, ed entra immediatamente in vigore.5
+Cantone Ticino dopo l’approvazione federale5, ed entra immediatamente in vigore.6
+
 Pubblicato nel BU 1995, 299.
 
 Art. modificato dal R 2.10.2013; in vigore dal 1.1.2014 - BU 2013, 407.
 Approvazione federale: 26 maggio 1995.
-5 Entrata in vigore: 9 giugno 1995 - BU 1995, 299.
-3
+6 Entrata in vigore: 9 giugno 1995 - BU 1995, 299.
 4
+5
 
 3
