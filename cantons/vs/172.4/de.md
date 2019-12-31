@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2011-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/1635/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/2581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend die Besoldung der Angestellten des Staates Wallis
 
-vom 12.11.1982 (Stand 01.07.2011)
+vom 12.11.1982 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -256,13 +256,69 @@ verordnet:
 
 <sup>2</sup> Zulagen werden jedoch nur unter Voraussetzung gewährt, dass die besonderen Umstände wie Erschwernisse und Belastungen von vorübergehender Natur nicht in der Grundbesoldung bereits berücksichtigt sind.
 
-# 5 Arbeitszeit
+# 5 Berufliche Vorsorge \*
+
+###### Art. 26a \* Berufliche Vorsorge
+
+<sup>1</sup> Das dem vorliegenden Gesetz unterstellte Personal ist gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der PKWAL versichert.
+
+<sup>2</sup> Vorbehalten bleiben spezialgesetzliche Bestimmungen sowie die im Gesetz PKWAL vorgesehenen Übergangsbestimmungen.
+
+###### Art. 26b \* Massgebendes Gehalt
+
+<sup>1</sup> Das massgebende Jahresgehalt der monatlich entlöhnten Angestellten besteht aus dem Grundgehalt, allfälligen Erfahrungsanteilen, der individuellen Erhöhung aufgrund der Leistung sowie der Leistungsprämie von bis zu höchstens 5 Prozent. Der 13. Monatslohn und allfällige Gratifikationen sind nicht versichert.
+
+<sup>2</sup> Das massgebende Jahresgehalt der nicht monatlich entlöhnten Angestellten besteht aus dem ausbezahlten Bruttogehalt. Der 13. Monatslohn und allfällige Gratifikationen sind nicht versichert.
+
+###### Art. 26c \* Versichertes Gehalt
+
+<sup>1</sup> Das versicherte Gehalt entspricht dem massgebenden Gehalt abzüglich eines Koordinationsbetrages.
+
+<sup>2</sup> Der Koordinationsbetrag entspricht 15 Prozent des massgebenden Gehaltes.
+
+<sup>3</sup> Das versicherte Gehalt dient als Basis für die Festlegung der Beiträge und Leistungen. Für die nicht monatlich entlöhnten Angestellten werden die Beiträge auf Basis des ausbezahlten Bruttogehalts abzüglich eines Koordinationsbetrages von 15 Prozent berechnet. Für letztere entspricht das versicherte Jahresgehalt der Kumulation der ausbezahlten Bruttogehälter der letzten 12 Monate, abzüglich des Koordinationsfaktors. Diese Bestimmung findet analoge Anwendung auf die variablen Bestandteile des Gehalts, mit Ausnahme der Leistungsprämien.
+
+<sup>4</sup> Das versicherte Gehalt wird an jede Änderung des massgebenden Gehalts angepasst.
+
+<sup>5</sup> Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen auf dem Verordnungswege.
+
+###### Art. 26d \* Referenzrentenalter
+
+<sup>1</sup> Das Referenzrentenalter für sämtliche Angestellten entspricht dem gesetzlichen AHV-Rentenalter.
+
+<sup>2</sup> Für das Personal der Strafanstalten und der Kantonspolizei entspricht das Referenzalter dem gesetzlichen AHV-Rentenalter mit einem Vorbezug von zwei Jahren.
+
+###### Art. 26e \* Flexibles Rentenalter
+
+<sup>1</sup> Der Staat Wallis bietet seinen Angestellten die Möglichkeit eines flexiblen Rentenalters zwischen 58 und 70 Jahren an.
+
+<sup>2</sup> Der Staatsrat kann auf dem Verordnungswege die Ausführungsbestimmungen für die Einführung des flexiblen Rentenalters festlegen.
+
+###### Art. 26f \* Beginn einer möglichen Mitgliedschaft bei der Vorsorgeeinrichtung
+
+<sup>1</sup> Der Staatsrat legt in einer Verordnung fest, ab welchem Zeitpunkt das Personal frühestens bei seiner beruflichen Vorsorgeeinrichtung versichert werden kann.
+
+###### Art. 26g \* Finanzierung der Vorsorge
+
+<sup>1</sup> Die Arbeitgeberbeiträge für die Altersvorsorge, die Risikoversicherung und die Deckung der administrativen Kosten der PKWAL machen insgesamt mindestens 13 Prozent und höchstens 15,5 Prozent der versicherbaren Lohnsumme aus. Ihre Höhe richtet sich nach den 57 Prozent der Finanzierung der Beiträge zulasten des Staates Wallis, der Risikostruktur und der Altersstruktur der Angestellten, den langfristigen Ertragsaussichten, der Änderung des technischen Zinssatzes und des Umwandlungssatzes sowie der Wirtschaftslage des Staates Wallis.
+
+<sup>1<sup>bis</sup></sup> Die Versicherten der OPK erhalten die Möglichkeit, aus mindestens drei verschiedenen Sparmodellen auszuwählen. Durch höhere Sparbeiträge können sie ihre Altersgutschriften verbessern. Die zusätzlichen Sparbeiträge gehen ausschliesslich zu Lasten des Arbeitnehmers.
+
+<sup>2</sup> Für das Personal der Strafanstalten und der Kantonspolizei beträgt der in Absatz 1 genannte Prozentsatz mindestens 14 Prozent und höchstens 16,5 Prozent.
+
+###### Art. 26h \* AHV-Überbrückungsrenten und ihre Finanzierung
+
+<sup>1</sup> Für den Fall, dass der Rücktritt vor dem Referenzrentenalter angetreten wird, ist eine AHV-Überbrückungsrente vorgesehen.
+
+<sup>2</sup> Der maximale globale Grenzbetrag der AHV-Überbrückungsrente, der für den Finanzierungsanteil des Arbeitgebers im Sinne von Absatz 3 massgebend ist, entspricht bei einer Mitgliedschaftsdauer von mindestens 20 Jahren bei der PKWAL drei jährlichen maximalen AHV-Renten. Dies gilt für alle Angestellten mit Ausnahme des Personals der Strafanstalten und der Kantonspolizei, für welche die Grenze 5 jährlichen maximalen AHV-Renten entspricht.
+
+<sup>3</sup> Innerhalb dieser Begrenzung wird die Finanzierung der AHV-Überbrückungsrente paritätisch zu je 50 Prozent durch den Arbeitgeber und 50 Prozent durch den Angestellten sichergestellt.
 
 ###### Art. 27 \* …
 
 ###### Art. 27a \* Herabsetzung des Beschäftigungsgrades
 
-<sup>1</sup> Der Staatsrat kann auf dem Verordnungswege für den Angestellten auf sein Gesuch hin die Möglichkeit vorsehen, seinen Beschäftigungsgrad in den letzten fünf Jahren vor Erreichung der statutarischen Alterslimite um höchstens 20 Prozent herabzusetzen.
+<sup>1</sup> Der Staatsrat sieht auf dem Verordnungswege die Möglichkeit sowie die Bedingungen, insbesondere die maximale Dauer, vor, auf Gesuch eines Angestellten hin dessen Beschäftigungsgrad um höchstens 20 Prozent zu reduzieren, sobald dieser das flexible Rentenalter erreicht hat. Das Personal der Strafanstalten und der Kantonspolizei kann diese Möglichkeit um 2 Jahre vorziehen. \*
 
 <sup>2</sup> Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung zur Folge.
 
@@ -428,6 +484,16 @@ CSW RO/AGS 1982 f 65 | d 67
 | 19.11.2010 | 01.07.2011 | Art. 27 | aufgehoben | BO/Abl. 48/2010, 26/2011 |
 | 19.11.2010 | 01.07.2011 | Art. 28 | aufgehoben | BO/Abl. 48/2010, 26/2011 |
 | 19.11.2010 | 01.07.2011 | Art. 30 Abs. 2 | aufgehoben | BO/Abl. 48/2010, 26/2011 |
+| 14.12.2018 | 01.01.2020 | Titel 5 | geändert | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26a | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26b | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26c | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26d | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26e | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26f | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26g | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26h | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 27a Abs. 1 | geändert | RO/AGS 2019-105, 2019-106 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -490,8 +556,18 @@ CSW RO/AGS 1982 f 65 | d 67
 | Art. 22 | 20.06.1995 | 01.01.1996 | aufgehoben | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 23 | 20.06.1995 | 01.01.1996 | aufgehoben | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 24 | 20.06.1995 | 01.01.1996 | aufgehoben | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Titel 5 | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 26a | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 26b | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 26c | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 26d | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 26e | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 26f | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 26g | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 26h | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
 | Art. 27 | 19.11.2010 | 01.07.2011 | aufgehoben | BO/Abl. 48/2010, 26/2011 |
 | Art. 27a | 20.06.1995 | 01.01.1996 | eingefügt | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 27a Abs. 1 | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
 | Art. 28 | 19.11.2010 | 01.07.2011 | aufgehoben | BO/Abl. 48/2010, 26/2011 |
 | Art. 29 Abs. 3 | 20.06.1995 | 01.01.1996 | eingefügt | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 30 Abs. 2 | 20.06.1995 | 01.01.1996 | eingefügt | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |

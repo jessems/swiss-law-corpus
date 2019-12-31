@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Angestellten des Staates Wallis"
 lang: "fr"
-version: "2011-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/1635/show_as_json"
+version: "2020-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/2581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>fixant le traitement des employés de l'Etat du Valais
 
-du 12.11.1982 (état 01.07.2011)
+du 12.11.1982 (état 01.01.2020)
 
 vu les articles 41 alinéa 1 lettre d et 42 de la Constitution cantonale;
 
@@ -254,13 +254,69 @@ ordonne:
 
 <sup>2</sup> Les indemnités sont accordées seulement si elles ne sont pas déjà prises en considération dans le traitement de base. Elles ne sont notamment pas allouées pour des tâches supplémentaires qui sont de nature temporaire.
 
-# 5 Durée du travail
+# 5 Prévoyance professionnelle \*
+
+###### Art. 26a \* Prévoyance professionnelle
+
+<sup>1</sup> Le personnel régi par la présente loi est assuré contre les conséquences économiques de la vieillesse, de l’invalidité et du décès auprès de CPVAL.
+
+<sup>2</sup> Demeurent réservées les dispositions légales spéciales ainsi que les dispositions transitoires prévues dans la loi régissant la Caisse de prévoyance du Canton du Valais CPVAL.
+
+###### Art. 26b \* Traitement déterminant
+
+<sup>1</sup> Le traitement annuel déterminant des employés rémunérés au mois est représenté par le traitement de base, les parts d’expérience, les augmentations progressives liées à la prestation et la prime de performance jusqu’à un maximum de 5 pour cent. Le 13<sup>e</sup> salaire et les gratifications éventuelles ne sont pas assurés.
+
+<sup>2</sup> Le traitement annuel déterminant des employés non rémunérés au mois est représenté par le traitement brut servi. Le 13<sup>e</sup> salaire et les gratifications éventuelles ne sont pas assurés.
+
+###### Art. 26c \* Traitement assuré
+
+<sup>1</sup> Le traitement assuré est égal au traitement déterminant réduit d’un montant de coordination.
+
+<sup>2</sup> Le montant de coordination est égal à 15 pour cent du traitement déterminant.
+
+<sup>3</sup> Le traitement assuré sert de base à la détermination des cotisations et des prestations. Pour les employés non rémunérés au mois, les cotisations sont calculées sur la base du traitement brut servi diminué d’un montant de coordination de 15 pour cent. Pour ces derniers, le traitement assuré annuel correspond au cumul des traitements bruts servis au cours des 12 derniers mois, diminué du facteur de coordination. Cette disposition est applicable par analogie aux éléments variables du traitement, à l’exclusion des primes de performance.
+
+<sup>4</sup> Le traitement assuré est adapté à chaque modification du traitement déterminant.
+
+<sup>5</sup> Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance.
+
+###### Art. 26d \* Age de référence de la retraite
+
+<sup>1</sup> L'âge de référence pour la retraite de tous les employés correspond à l’âge de retraite légal AVS.
+
+<sup>2</sup> Pour le personnel des établissements pénitentiaires et de la police cantonale, l’âge de référence correspond à l’âge de retraite légal AVS avec une anticipation de 2 ans.
+
+###### Art. 26e \* Age de la retraite flexible
+
+<sup>1</sup> L’Etat du Valais donne la possibilité à ses employés d’avoir un âge flexible de retraite entre 58 et 70 ans.
+
+<sup>2</sup> Le Conseil d’Etat peut fixer par voie d’ordonnance les mesures d’accompagnement liées à l’introduction de l’âge de la retraite flexible.
+
+###### Art. 26f \* Début de l’affiliation possible à l’institution de prévoyance
+
+<sup>1</sup> Le Conseil d’Etat détermine, par voie d’ordonnance, à partir de quand au plus tôt le personnel peut être assuré auprès de son institution de prévoyance professionnelle.
+
+###### Art. 26g \* Financement de la prévoyance
+
+<sup>1</sup> Les cotisations patronales pour la prévoyance vieillesse, l’assurance risque et la couverture des frais administratifs de CPVAL représentent globalement au moins 13 pour cent et au plus 15,5 pour cent de la masse salariale assurable. Leur montant est déterminé en fonction de la part de 57 pour cent du financement des cotisations à charge de l’Etat du Valais, de la structure des risques et de la structure des âges des employés, des perspectives de rendement à long terme, de la modification du taux d’intérêt technique et des taux de conversion ainsi que de la situation économique de l’Etat du Valais.
+
+<sup>1<sup>bis</sup></sup> Les assurés de la CPO peuvent choisir au minimum entre 3 modèles d'épargne différents. Ils peuvent améliorer leurs bonifications de vieillesse grâce à des cotisations d'épargne plus élevées. Les cotisations d'épargne supplémentaires sont exclusivement à la charge de l'employé.
+
+<sup>2</sup> Pour le personnel des établissements pénitentiaires et de la police cantonale, le taux mentionné à l’alinéa 1 est au moins de 14 pour cent et au plus 16,5 pour cent.
+
+###### Art. 26h \* Rentes pont AVS et leur financement
+
+<sup>1</sup> Une rente pont AVS est prévue pour les cas où la retraite est prise avant l’âge de référence de la retraite.
+
+<sup>2</sup> La limite maximale globale de la rente pont AVS, déterminante pour la part de financement par l’employeur au sens de l’alinéa 3, correspond, pour une durée d’affiliation d’au moins 20 ans auprès de CPVAL, à 3 rentes annuelles maximales AVS pour tous les employés, à l’exception du personnel des établissements pénitentiaires et de la police cantonale pour lequel la limite correspond à 5 rentes annuelles maximales de l’AVS.
+
+<sup>3</sup> Dans cette limite, le financement de la rente pont AVS est assumé de manière paritaire à raison de 50 pour cent par l’employeur et de 50 pour cent par l’employé.
 
 ###### Art. 27 \* …
 
 ###### Art. 27a \* Réduction d'activité
 
-<sup>1</sup> Par voie d'ordonnance, le Conseil d'Etat peut prévoir la possibilité pour l'employé de réduire, à sa demande, son taux d'activité de 20 pour cent au maximum dans les cinq ans précédant l'âge de la retraite statutaire.
+<sup>1</sup> Par voie d'ordonnance, le Conseil d'Etat prévoit la possibilité et les conditions, notamment la durée maximale, pour l'employé de réduire, à sa demande, son taux d'activité de 20 pour cent au maximum, dès le début de l’âge flexible de retraite, anticipé de deux ans pour le personnel des établissements pénitentiaires et de la police cantonale. \*
 
 <sup>2</sup> Cette réduction entraîne une diminution correspondante du traitement.
 
@@ -426,6 +482,16 @@ RCV RO/AGS 1982 f 65 | d 67
 | 19.11.2010 | 01.07.2011 | Art. 27 | abrogé | BO/Abl. 48/2010, 26/2011 |
 | 19.11.2010 | 01.07.2011 | Art. 28 | abrogé | BO/Abl. 48/2010, 26/2011 |
 | 19.11.2010 | 01.07.2011 | Art. 30 al. 2 | abrogé | BO/Abl. 48/2010, 26/2011 |
+| 14.12.2018 | 01.01.2020 | Titre 5 | modifié | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26a | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26b | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26c | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26d | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26e | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26f | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26g | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 26h | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 27a al. 1 | modifié | RO/AGS 2019-105, 2019-106 |
 
 # Tableau des modifications par disposition
 
@@ -488,8 +554,18 @@ RCV RO/AGS 1982 f 65 | d 67
 | Art. 22 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 23 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 24 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Titre 5 | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 26a | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 26b | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 26c | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 26d | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 26e | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 26f | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 26g | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 26h | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
 | Art. 27 | 19.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 26/2011 |
 | Art. 27a | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. 27a al. 1 | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
 | Art. 28 | 19.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 26/2011 |
 | Art. 29 al. 3 | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 30 al. 2 | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
