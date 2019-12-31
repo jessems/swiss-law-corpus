@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "432.22"
 title: "Bibliotheksförderungsverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://zh.odat.ch/cc/432.22-075.html"
+version: "2020-01-01"
+source: "https://zh.odat.ch/cc/432.22-107.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23824"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,7 +32,7 @@ Diese Verordnung regelt die Förderung von Gemeinde- und Volksschulbibliotheken 
 
 ###### § 3 b. Volksschulbibliotheken
 
-<sup>1</sup> In Volksschulbibliotheken stehen Bücher und andere Medien zur Verfügung, die den Unterricht der Lehrpersonen unterstützen und die Lesekompetenz, die Lesefreude und das selbstständige Arbeiten der Schülerinnen und Schüler fördern. Das Angebot trägt zu einem bewussten Umgang mit Information und Medien bei.
+<sup>1</sup> In Volksschulbibliotheken stehen Bücher und andere Medien zur Verfügung, die den Unterricht der Lehrpersonen unterstützen und die Lese- und Medienkompetenz, die Lesefreude sowie das selbstständige Arbeiten der Schülerinnen und Schüler fördern. Das Angebot trägt zu einem bewussten Umgang mit Informationen und Medien bei.[^4]
 
 <sup>2</sup> Sie werden von den Schulgemeinden errichtet, betrieben und finanziert.
 
@@ -47,21 +47,22 @@ Diese Verordnung bezweckt,
 
 <sup>1</sup> Der Vollzug dieser Verordnung obliegt dem Amt für Jugend und Berufsberatung (Amt), soweit keine anderen Zuständigkeiten vorgesehen sind.
 
-<sup>2</sup> Das Amt
+<sup>2</sup> Das Amt[^4]
 
 - a. erarbeitet Konzepte und Empfehlungen für die Wahrnehmung der Aufgaben gemäss § 4 lit. a und koordiniert entsprechende kommunale und regionale Bestrebungen,
 - b. informiert Gemeinde- und Volksschulbibliotheken über wesentliche Entwicklungen im Bereich des Bibliothekswesens,
-- c. berät Bibliothekarinnen und Bibliothekare sowie Trägerschaften von Gemeinde- und Volksschulbibliotheken bei bibliothekstechnischen und betrieblichen Fragen,
+- c. berät Bibliothekarinnen und Bibliothekare sowie Trägerschaften von Gemeinde- und Volksschulbibliotheken in bibliothekstechnischen und betrieblichen Fragen sowie in Fragen der Weiterentwicklung der Bibliothek,
 - d. informiert über Weiterbildungsangebote für das Personal der Gemeinde- und Volksschulbibliotheken und kann bei der Organisation entsprechender Angebote durch Dritte mitwirken oder selber solche durchführen,
 - e. erhebt die Daten für die kantonale und nationale Bibliothekenstatistik,
-- f. vertritt in interkantonalen und nationalen Gremien die Anliegen der Gemeinde- und Volksschulbibliotheken im Kanton, soweit diese Aufgabe nicht durch andere Amtsstellen oder Behörden wahrgenommen wird,
-- g. führt das Sekretariat der Bibliothekskommission.
+- f. vertritt in interkantonalen und nationalen Gremien die Anliegen der Gemeinde- und Volksschulbibliotheken im Kanton,
+- g. führt das Sekretariat der Bibliothekskommission,
+- h. fördert den fachlichen Austausch zwischen Gemeinde- und Volksschulbibliotheken sowie deren Vernetzung.
 
 <sup>3</sup> Das Amt koordiniert seine Arbeit mit den zuständigen Fachstellen anderer Verwaltungseinheiten, der Zentralbibliothek Zürich und Dritten.
 
 ###### § 6 Bibliothekskommission – a. Bestellung und Konstituierung
 
-<sup>1</sup> Die Bibliothekskommission (Kommission) besteht aus höchstens neun Mitgliedern. Die Bildungsdirektion ernennt dafür Fachpersonen aus dem Bereich des Bibliothekswesens, darunter eine Vertreterin oder einen Vertreter der Zentralbibliothek Zürich.
+<sup>1</sup> Die Bibliothekskommission (Kommission) besteht aus höchstens neun Mitgliedern. Die Bildungsdirektion ernennt dafür Fachpersonen aus dem Bibliothekswesen und aus bibliotheksnahen Bereichen. Der Kommission gehört eine Vertreterin oder ein Vertreter der Zentralbibliothek Zürich an.[^4]
 
 <sup>2</sup> Die Amtsdauer der Mitglieder beträgt vier Jahre. Die Wiederwahl ist zweimal möglich.
 
@@ -75,7 +76,7 @@ Die Kommission
 
 - a. berät die Bildungsdirektion und das Amt in Fragen der Gemeinde- und Volksschulbibliotheken,
 - b. nimmt zuhanden der Bildungsdirektion Stellung zu Rechtsetzungsvorhaben des Bundes und des Kantons, welche die Gemeinde- und Volksschulbibliotheken betreffen,
-- c. begutachtet Konzepte, Empfehlungen und Projekte des Amtes oder regt solche an,
+- c. [^4] berät das Amt bei der Erarbeitung von Konzepten und Empfehlungen sowie bei der Planung und Durchführung von Projekten oder regt Konzepte, Empfehlungen oder Projekte an,
 - d. nimmt Stellung zu den Inhalten der Ausbildungskurse der Zentralbibliothek Zürich für Bibliothekarinnen und Bibliothekare gemäss § 9,
 - e. stellt Antrag zur Ausrichtung von Subventionen gemäss § 10.
 
@@ -87,7 +88,7 @@ Die Kommission
 
 ###### § 9 Ausbildungskurse
 
-<sup>1</sup> Die Bildungsdirektion sorgt für Ausbildungskurse für das Personal der Gemeinde- und Volksschulbibliotheken an. Sie arbeitet dabei mit der Zentralbibliothek Zürich zusammen.
+<sup>1</sup> Die Bildungsdirektion sorgt für Ausbildungskurse für das Personal der Gemeinde- und Volksschulbibliotheken. Sie arbeitet dabei mit der Zentralbibliothek Zürich zusammen.[^4]
 
 <sup>2</sup> Die Inhalte und Zielsetzungen der Kurse werden nach den Vorgaben der anerkannten schweizerischen Fachorganisationen für das Bibliothekswesen festgelegt. Die Kommission wird vorgängig angehört.
 
@@ -95,12 +96,12 @@ Die Kommission
 
 ###### § 10 Subventionen
 
-<sup>1</sup> Zur Erreichung des Zwecks gemäss § 4 kann die Bildungsdirektion Subventionen gemäss § 2 des Kulturförderungsgesetzes vom 1. Februar 1970[^4] ausrichten, insbesondere
+<sup>1</sup> Zur Erreichung des Zwecks gemäss § 4 kann die Bildungsdirektion Subventionen gemäss § 14 BiG[^3] ausrichten, insbesondere[^4]
 
 - a. an Gemeindebibliotheken, die überkommunale Aufgaben im Rahmen des Bibliotheksnetzes erfüllen (Regionalbibliotheken),
 - b. für Projekte im Bereich der Gemeinde- und Volksschulbibliotheken mit überkommunaler Bedeutung,
 - c. für Fachpublikationen im Bereich der Gemeinde- und Volksschulbibliotheken,
-- d. für Publikationen und andere Massnahmen zur Leseförderung,
+- d. für Publikationen und andere Massnahmen zur Leseförderung und zur Förderung der Medienkompetenz,
 - e. an Institutionen, die wichtige Leistungen für die Gemeinde- und Volksschulbibliotheken im Kanton erbringen,
 - f. für Aus- und Weiterbildungsangebote Dritter für das Personal der Gemeinde- und Volksschulbibliotheken.
 
@@ -109,4 +110,5 @@ Die Kommission
 [^1]: OS 66, 578; Begründung siehe ABl 2011, 2250.
 [^2]: Inkrafttreten: 1. November 2011.
 [^3]: LS 410.1.
-[^4]: LS 440.1.
+[^4]: Fassung gemäss RRB vom 6. November 2019 (OS 74, 604; ABl 2019-11-15). In Kraft seit 1. Januar 2020.
+[^5]: LS 440.1.
