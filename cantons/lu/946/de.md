@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "946"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/946/versions/3265/show_as_json"
+version: "2020-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/946/versions/3485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Waldverordnung
 
 (KWaV)
 
-vom 24.08.1999 (Stand 01.07.2018)
+vom 24.08.1999 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -45,6 +45,8 @@ beschliesst:
 - b. Erteilung von Nutzungsbewilligungen für das Fällen von Bäumen im Wald,
 - c. Prüfung der Abschusspläne der Jagdgesellschaften zur Regulierung der Wildbestände nach wildbiologischen Grundsätzen,
 - d. Beratung der Waldeigentümerinnen und -eigentümer zur Wahrung der Waldfunktionen.
+
+<sup>4</sup> Die Dienststelle Verkehr und Infrastruktur nimmt die in den §§ 17 bis 17b KWaG der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr, soweit es sich nicht um waldbauliche Massnahmen nach § 17a Absatz 2 KWaG handelt. \*
 
 # 2 Schutz des Waldes vor Eingriffen
 
@@ -153,15 +155,23 @@ beschliesst:
 
 # 3 Schutz vor Naturereignissen
 
-###### § 12
+###### § 12 Schutzziele \*
 
-<sup>1</sup> Die Planungsgrundlagen für den Schutz vor Naturereignissen, insbesondere Gefahrenkataster und Gefahrenkarten, sind in der Richt- und Nutzungsplanung zu berücksichtigen.
+<sup>1</sup> Die in § 2 der Gewässerverordnung[^4] festgelegten Ziele des Hochwasserschutzes für verschiedene Objektkategorien gelten sinngemäss auch für den Schutz vor Massenbewegungen. \*
 
-<sup>2</sup> Massnahmen gemäss § 17 Absatz 2 KWaG können angeordnet werden, wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Planung und die Koordination von Massnahmen zum Schutz vor Naturereignissen gemäss Artikel 19 des Bundesgesetzes über den Wald[^4] obliegen der Dienststelle Verkehr und Infrastruktur. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Für die Projektierung und Ausführung der Massnahmen zur Sicherung von Gefahrengebieten sowie für das Bewilligungsverfahren gelten sinngemäss die §§ 19–25 des Wasserbaugesetzes[^5]. Die in diesem Gesetz der zuständigen Dienststelle übertragenen Aufgaben nimmt die Dienststelle Verkehr und Infrastruktur wahr. \*
+<sup>4</sup> … \*
+
+###### § 12<sup>bis</sup> \* Massnahmenplanung der Gemeinden
+
+<sup>1</sup> Besteht für ein von der Gemeinde geplantes Einzelprojekt ein Anspruch auf Bundesgelder, leitet die Dienststelle Verkehr und Infrastruktur die Projektunterlagen zusammen mit ihrer Stellungnahme an den Bund weiter. Bei einem Projekt, welches über eine Programmvereinbarung mit dem Bund mitfinanziert wird, beurteilt die Dienststelle den Anspruch auf Bundesgelder selber.
+
+###### § 12<sup>ter</sup> \* Vernehmlassung
+
+<sup>1</sup> Den interessierten kantonalen Stellen ist Gelegenheit zu geben, zu Massnahmen zur Sicherung von Gefahrengebieten innert der gesetzten Frist Stellung zu nehmen.
 
 # 4 Pflege und Nutzung des Waldes
 
@@ -212,7 +222,7 @@ beschliesst:
 
 ###### § 18 \* Verfahren
 
-<sup>1</sup> Bedarf die Veräusserung oder die Teilung von Privatwald zugleich einer Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht[^6], fällt die Dienststelle Landwirtschaft und Wald einen Gesamtentscheid.
+<sup>1</sup> Bedarf die Veräusserung oder die Teilung von Privatwald zugleich einer Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht[^5], fällt die Dienststelle Landwirtschaft und Wald einen Gesamtentscheid.
 
 ###### § 19 Feuern im Wald oder am Waldrand
 
@@ -222,9 +232,9 @@ beschliesst:
 
 ###### § 20 \* Wildschäden
 
-<sup>1</sup> Zur Beurteilung der Wildschäden führt die Dienststelle Landwirtschaft und Wald Erhebungen durch und wertet die Resultate unter Berücksichtigung der Bestandeserhebungen nach § 21 Absatz 3 des Kantonalen Jagdgesetzes[^7] aus. Sie ordnet nach Anhörung der Revierkommissionen die erforderlichen Massnahmen an.
+<sup>1</sup> Zur Beurteilung der Wildschäden führt die Dienststelle Landwirtschaft und Wald Erhebungen durch und wertet die Resultate unter Berücksichtigung der Bestandeserhebungen nach § 21 Absatz 3 des Kantonalen Jagdgesetzes[^6] aus. Sie ordnet nach Anhörung der Revierkommissionen die erforderlichen Massnahmen an.
 
-<sup>2</sup> Treten trotz Regulierung der Wildbestände Wildschäden auf, erarbeitet die Dienststelle Landwirtschaft und Wald ein Konzept gemäss Artikel 31 der Verordnung über den Wald[^8].
+<sup>2</sup> Treten trotz Regulierung der Wildbestände Wildschäden auf, erarbeitet die Dienststelle Landwirtschaft und Wald ein Konzept gemäss Artikel 31 der Verordnung über den Wald[^7].
 
 # 5 Förderungsmassnahmen
 
@@ -276,13 +286,13 @@ beschliesst:
 
 ###### § 25 \* Rechtsmittel
 
-<sup>1</sup> Die Entscheide des Vorstandes der Landwirtschaftlichen Kreditkasse des Kantons Luzern können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^9] angefochten werden.
+<sup>1</sup> Die Entscheide des Vorstandes der Landwirtschaftlichen Kreditkasse des Kantons Luzern können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^8] angefochten werden.
 
 # 7 Forstorganisation \*
 
 ###### § 26 \* Waldgenossenschaften \*
 
-<sup>1</sup> Die Bildung von Waldgenossenschaften richtet sich nach den §§ 58–61 der Kantonalen Landwirtschaftsverordnung[^10].
+<sup>1</sup> Die Bildung von Waldgenossenschaften richtet sich nach den §§ 58–61 der Kantonalen Landwirtschaftsverordnung[^9].
 
 ###### § 26a \* Übertragung von Aufgaben
 
@@ -301,24 +311,24 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Beschluss über die Höhe der Beitragsleistungen an die Besoldungskosten des Kantons für das Forstpersonal vom 28. Juli 1969[^11],
-- b. Vollziehungsverordnung zum Forstgesetz (Forstverordnung) vom 22. September 1969[^12],
-- c. Tarif über die Entschädigung von Arbeiten der kantonalen Forstverwaltung vom 26. Juni 1981[^13],
-- d. Vollzugsverordnung zum Bundesgesetz über den Wald betreffend forstliche Investitionskredite vom 25. November 1994[^14].
+- a. Beschluss über die Höhe der Beitragsleistungen an die Besoldungskosten des Kantons für das Forstpersonal vom 28. Juli 1969[^10],
+- b. Vollziehungsverordnung zum Forstgesetz (Forstverordnung) vom 22. September 1969[^11],
+- c. Tarif über die Entschädigung von Arbeiten der kantonalen Forstverwaltung vom 26. Juni 1981[^12],
+- d. Vollzugsverordnung zum Bundesgesetz über den Wald betreffend forstliche Investitionskredite vom 25. November 1994[^13].
 
 ###### § 28 Änderung von Erlassen
 
 <sup>1</sup> In den nachfolgenden Erlassen sind die Bezeichnungen Kantonsoberforstamt bzw. Oberforstamt und Kantonsoberförster durch Kantonsforstamt und Kantonsförsterin oder Kantonsförster zu ersetzen:
 
-- a. Verordnung über die versuchsweise Einführung des Modells der «Wirkungsorientierten Verwaltung» (WOV) und der «Leistungsorientierten Spitäler» (LOS) im Kanton Luzern (WOV/LOS-Verordnung) vom 19. Dezember 1995[^15],
-- b. Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 22. August 1995[^16],
-- c. Verordnung zum Schutze des Eigentals vom 12. Oktober 1967[^17],
-- d. Kantonale Landwirtschaftsverordnung vom 3. November 1998[^18],
-- e. Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom 12. Juni 1958[^19].
+- a. Verordnung über die versuchsweise Einführung des Modells der «Wirkungsorientierten Verwaltung» (WOV) und der «Leistungsorientierten Spitäler» (LOS) im Kanton Luzern (WOV/LOS-Verordnung) vom 19. Dezember 1995[^14],
+- b. Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 22. August 1995[^15],
+- c. Verordnung zum Schutze des Eigentals vom 12. Oktober 1967[^16],
+- d. Kantonale Landwirtschaftsverordnung vom 3. November 1998[^17],
+- e. Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom 12. Juni 1958[^18].
 
 ###### § 29 Inkrafttreten
 
-<sup>1</sup> Die Verordnung tritt am 1. September 1999 in Kraft.[^20] Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. September 1999 in Kraft.[^19] Sie ist zu veröffentlichen.
 
 K 1999 2099 | G 1999 271
 
@@ -332,6 +342,7 @@ K 1999 2099 | G 1999 271
 | § 1a | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 262 |
 | § 1a Abs. 2 | 23.01.2009 | 01.04.2009 | geändert | G 2009 5 |
 | § 1a Abs. 3 | 11.02.2014 | 01.03.2014 | eingefügt | G 2014 33 |
+| § 1a Abs. 4 | 15.10.2019 | 01.01.2020 | eingefügt | G 2019-044 |
 | § 2 Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 262 |
 | § 3 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 262 |
 | § 4 | 23.03.2004 | 01.04.2004 | geändert | G 2004 262 |
@@ -341,8 +352,15 @@ K 1999 2099 | G 1999 271
 | § 7 | 23.03.2004 | 01.04.2004 | geändert | G 2004 262 |
 | § 8 | 23.03.2004 | 01.04.2004 | geändert | G 2004 262 |
 | § 9 | 23.03.2004 | 01.04.2004 | geändert | G 2004 262 |
+| § 12 | 15.10.2019 | 01.01.2020 | Titel geändert | G 2019-044 |
+| § 12 Abs. 1 | 15.10.2019 | 01.01.2020 | geändert | G 2019-044 |
+| § 12 Abs. 2 | 15.10.2019 | 01.01.2020 | aufgehoben | G 2019-044 |
 | § 12 Abs. 3 | 23.01.2009 | 01.04.2009 | geändert | G 2009 5 |
+| § 12 Abs. 3 | 15.10.2019 | 01.01.2020 | aufgehoben | G 2019-044 |
 | § 12 Abs. 4 | 23.01.2009 | 01.04.2009 | eingefügt | G 2009 5 |
+| § 12 Abs. 4 | 15.10.2019 | 01.01.2020 | aufgehoben | G 2019-044 |
+| § 12<sup>bis</sup> | 15.10.2019 | 01.01.2020 | eingefügt | G 2019-044 |
+| § 12<sup>ter</sup> | 15.10.2019 | 01.01.2020 | eingefügt | G 2019-044 |
 | § 12a | 12.06.2018 | 01.07.2018 | eingefügt | G 2018-038 |
 | § 15 | 11.02.2014 | 01.03.2014 | geändert | G 2014 33 |
 | § 16 | 11.02.2014 | 01.03.2014 | geändert | G 2014 33 |
@@ -395,24 +413,31 @@ K 1999 2099 | G 1999 271
 | 12.06.2018 | 01.07.2018 | Titel 7 | geändert | G 2018-038 |
 | 12.06.2018 | 01.07.2018 | § 26 | Titel geändert | G 2018-038 |
 | 12.06.2018 | 01.07.2018 | § 26a | eingefügt | G 2018-038 |
+| 15.10.2019 | 01.01.2020 | § 1a Abs. 4 | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 | Titel geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 Abs. 1 | geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 Abs. 2 | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 Abs. 3 | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 Abs. 4 | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12<sup>bis</sup> | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12<sup>ter</sup> | eingefügt | G 2019-044 |
 
 [^1]: SRL Nr. 945
 [^2]: SRL Nr. 945. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 2, 5, 6, 11, 19, 21, 23 und 24 die Bezeichnung «Kantonsforstamt» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
-[^4]: SR 921.0
-[^5]: SRL Nr. 760
-[^6]: SR 211.412.11
-[^7]: SRL Nr. 725
-[^8]: SR 921.01
-[^9]: SRL Nr. 40
-[^10]: SRL Nr. 903
-[^11]: V XVII 752 (SRL Nr. 107)
-[^12]: V XVII 759 (SRL Nr. 946)
-[^13]: K 1981 732 (SRL Nr. 947)
-[^14]: G 1994 421 (SRL Nr. 948)
-[^15]: SRL Nr. 36a
-[^16]: SRL Nr. 37
-[^17]: SRL Nr. 714
-[^18]: SRL Nr. 903
-[^19]: SRL Nr. 244
-[^20]: Vom Bund genehmigt am 17. Dezember 1999.
+[^4]: SRL Nr. 760a
+[^5]: SR 211.412.11
+[^6]: SRL Nr. 725
+[^7]: SR 921.01
+[^8]: SRL Nr. 40
+[^9]: SRL Nr. 903
+[^10]: V XVII 752 (SRL Nr. 107)
+[^11]: V XVII 759 (SRL Nr. 946)
+[^12]: K 1981 732 (SRL Nr. 947)
+[^13]: G 1994 421 (SRL Nr. 948)
+[^14]: SRL Nr. 36a
+[^15]: SRL Nr. 37
+[^16]: SRL Nr. 714
+[^17]: SRL Nr. 903
+[^18]: SRL Nr. 244
+[^19]: Vom Bund genehmigt am 17. Dezember 1999.
