@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2019-07-20"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/1998/show_as_json"
+version: "2020-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/2061/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild
 
-Vom 21. Dezember 2011 (Stand 20. Juli 2019)
+Vom 21. Dezember 2011 (Stand 1. Januar 2020)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -61,6 +61,8 @@ verfügt:
 - g) § 19 Abs. 1 EG Waldgesetz in Verbindung mit § 3 Abs. 3 Bst. b und § 14 Abs. 1 und 2 des Gesetzes über den Natur- und Landschaftsschutz vom 1. Juli 1993[^11] betreffend Unterzeichnung der Waldnaturschutzverträge mit den Waldeigentümerinnen und Waldeigentümern respektive Erlass entsprechender Verfügungen sowie Erstellung von Nutzungs-, Pflege- oder Bewirtschaftungsplänen;
 - h) §§ 20 Abs. 1 und 29 Abs. 1 Bst. i EG Waldgesetz betreffend Auftragserteilung sowie Mitfinanzierung von Forschungsarbeiten bis zum Betrag von Fr. 150'000.–;
 - i) § 26 Abs. 2 EG Waldgesetz betreffend Erlass von Bewertungsrichtlinien und Festlegung von Pauschalansätzen;
+- i.1) \* § 27 Abs. 4 EG Waldgesetz betreffend Bewilligung zum Zusammenschluss von Waldeigentumsberechtigten zu einer beförsterten Betriebsgemeinschaft oder zum vertraglichen Anschluss an ein Forstrevier;
+- i.2) \* § 27 Abs. 5 EG Waldgesetz betreffend Führung eines Verzeichnisses der Forstrevierzugehörigkeit;
 - j) § 28 Abs. 1 Bst. d EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 4 der Delegationsverordnung (DelV) vom 28. November 2017[^12] betreffend Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht übersteigt;
 - k) § 28 Abs. 1 Bst. e EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 5 DelV betreffend Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht übersteigt;
 - l) § 28 Abs. 1 Bst. f EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 6 DelV betreffend Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht übersteigt;
@@ -115,6 +117,8 @@ GS 31, 367
 | 10.07.2019 | 20.07.2019 | Ziff. 1b Abs. 1, c) | geändert | GS 2019/043 |
 | 10.07.2019 | 20.07.2019 | Ziff. 1b Abs. 1, d) | geändert | GS 2019/043 |
 | 10.07.2019 | 20.07.2019 | Ziff. 1b Abs. 1, e) | geändert | GS 2019/043 |
+| 11.12.2019 | 01.01.2020 | Ziff. 1b Abs. 1, i.1) | eingefügt | GS 2019/091 |
+| 11.12.2019 | 01.01.2020 | Ziff. 1b Abs. 1, i.2) | eingefügt | GS 2019/091 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -154,6 +158,8 @@ GS 31, 367
 | Ziff. 1b Abs. 1, c) | 10.07.2019 | 20.07.2019 | geändert | GS 2019/043 |
 | Ziff. 1b Abs. 1, d) | 10.07.2019 | 20.07.2019 | geändert | GS 2019/043 |
 | Ziff. 1b Abs. 1, e) | 10.07.2019 | 20.07.2019 | geändert | GS 2019/043 |
+| Ziff. 1b Abs. 1, i.1) | 11.12.2019 | 01.01.2020 | eingefügt | GS 2019/091 |
+| Ziff. 1b Abs. 1, i.2) | 11.12.2019 | 01.01.2020 | eingefügt | GS 2019/091 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.2
